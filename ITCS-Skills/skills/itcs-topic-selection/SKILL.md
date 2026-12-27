@@ -25,19 +25,19 @@ give the community a new *idea*, or a stronger *result* on an existing idea?"**
 - If the main takeaway is *"they finally proved / improved / tightened X"* — that is a
   STOC/FOCS/SODA signal, however elegant.
 
-Both are valuable; ITCS is simply the venue whose PC is briefed to weight the first over the
-second. When your paper has both a new idea *and* deep technical results, you have a genuine
+Both are valuable; ITCS is simply the venue whose call asks for the first. (It also names new
+techniques, new applications of known techniques, and bold preliminary visions.) When your paper has both a new idea *and* deep technical results, you have a genuine
 choice, and the calendar and community fit break the tie.
 
 ## Sibling-venue routing table
 
 | Signal in your project | Better home | Why |
 |---|---|---|
-| A **new model, definition, question, or connection** with a first result showing it is alive | **ITCS** | The conceptual-novelty venue; "innovation" is the selection criterion, not a bonus |
+| A **new model, definition, question, or connection** with a first result showing it is alive | **ITCS** | The conceptual-novelty venue; the call asks for innovative agendas, so novelty is not a bonus |
 | The **deepest/tightest theorem of the year** on an established question | **STOC / FOCS** | Depth-first general theory flagships; polish and difficulty are rewarded |
 | A **new or improved algorithm / data structure**, discrete-algorithms flavor | **SODA** | Algorithms-centered; the ACM-SIAM discrete-algorithms community |
 | A **complexity** result centered on classes, lower bounds, circuit/proof complexity | **CCC** | Computational Complexity Conference; specialist depth |
-| A broad EATCS-scope algorithms/automata/logic result, single September-ish cycle | **ICALP** | Track A/B breadth; European TCS flagship |
+| A broad EATCS-scope algorithms/automata/logic result (ICALP 2027: Track A February 2027; Track B 15 Sep 2026 and February 2027, [EATCS](https://eatcs.org/index.php/future-icalps), read 2026-12-28) | **ICALP** | Track A/B breadth; European TCS flagship |
 | A **cryptography** result with a formal model and reductions | **TCC / CRYPTO / Eurocrypt** | Crypto-specialist venues; TCC especially for foundational crypto |
 | A result too long, too incremental-over-your-own-prior, or needing full journal treatment | **A journal (JACM/SICOMP/ToC/...)** | No conference deadline or page pressure; simultaneous journal submission is even allowed alongside ITCS |
 

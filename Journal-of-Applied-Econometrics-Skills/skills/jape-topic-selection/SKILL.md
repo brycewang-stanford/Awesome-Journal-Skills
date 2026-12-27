@@ -51,7 +51,7 @@ Pattern-match the project against recurring candidate shapes:
 
 ## Choosing a Replication Article target
 
-The track rewards replications of *prominent* papers — results people teach, cite, or build policy on. Screen a target on four points: (i) the original's data are archived (ideally in the JAE Data Archive) or otherwise reconstructible; (ii) the claim is sharp enough that confirm/qualify/overturn is decidable; (iii) you can separate data-revision effects from coding differences from genuine fragility; (iv) a negative result would still be informative — JAE's track publishes failures as well as successes, which is rare and worth exploiting. Replicating an obscure paper, or one whose data are gone, fails the screen however careful the execution.
+The track rewards replications of *prominent* papers — results people teach, cite, or build policy on. The section covers papers from JAE itself and, per its page, regular papers in Econometrica, AER (not Papers & Proceedings), JPE, QJE, REStat, REStud, Journal of Econometrics, JBES, and the Economic Journal; the replication paper may run to **12 double-spaced pages**. Screen a target on four points: (i) the original's data are archived (ideally in the JAE Data Archive) or otherwise reconstructible; (ii) the claim is sharp enough that confirm/qualify/overturn is decidable; (iii) you can separate data-revision effects from coding differences from genuine fragility; (iv) a negative result would still be informative — JAE's track publishes failures as well as successes, which is rare and worth exploiting. Replicating an obscure paper, or one whose data are gone, fails the screen however careful the execution.
 
 ## Worked fit assessment: two candidates (illustrative)
 

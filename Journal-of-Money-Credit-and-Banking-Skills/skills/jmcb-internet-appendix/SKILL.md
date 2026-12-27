@@ -15,7 +15,7 @@ description: Use when deciding what belongs in the online appendix vs. the 40-pa
 
 ## The JMCB appendix logic
 
-JMCB explicitly **excludes the online appendix from the recommended 40-page limit** (检索于 2026-06；以官网为准), which makes the appendix the pressure valve for a tight main text — but the journal's replication heritage means the appendix is also where **verifiability lives**. The discipline is twofold: the **main text must remain self-contained** (a reader who never opens the appendix still believes the result), and the **appendix must map cleanly back** (every appendix table answers a question the main text raised). Material that is *load-bearing* for the headline belongs in the body; material that *supports or verifies* belongs in the appendix.
+JMCB explicitly **excludes the online appendix from the recommended 40-page length** (检索于 2026-06；以官网为准), which makes the appendix the pressure valve for a tight main text — but the journal's replication heritage means the appendix is also where **verifiability lives**. The discipline is twofold: the **main text must remain self-contained** (a reader who never opens the appendix still believes the result), and the **appendix must map cleanly back** (every appendix table answers a question the main text raised). Material that is *load-bearing* for the headline belongs in the body; material that *supports or verifies* belongs in the appendix.
 
 ## What goes where
 
@@ -32,7 +32,7 @@ JMCB explicitly **excludes the online appendix from the recommended 40-page limi
 ## Replication and data path
 
 - **State the data/code plan early.** Given JMCB's archive history, referees expect a clear answer on what will be deposited.
-- **Restricted data:** if bank/central-bank/supervisory data cannot be shared, request a **data exemption at submission** (检索于 2026-06；以官网为准) and document the access path (RDC, central-bank data room, register) so a replicator could in principle obtain it.
+- **Restricted data:** if bank/central-bank/supervisory data cannot be shared, request a **data exemption at submission** in a document labelled "Data Waiver Request" (检索于 2026-12-27；以官网为准) and document the access path (RDC, central-bank data room, register) so a replicator could in principle obtain it.
 - **What the package can contain:** code, constructed-variable definitions, crosswalks, and any non-restricted inputs; state explicitly what is withheld and why.
 - Keep a table-by-table map from each appendix exhibit to the main-text claim it supports.
 
@@ -74,7 +74,7 @@ Authors sometimes use the appendix to bury a check that did not go their way. JM
 
 ## Worked vignette (illustrative)
 
-A monetary-transmission paper runs 18 robustness specifications and a 12-page model derivation, blowing past the 40-page recommendation. The fix: keep the headline IRF, the heterogeneity-by-capital cut, and the two checks that defuse the shock-contamination and demand objections in the body (under the page cap), and move the full derivation, the other 16 robustness runs, the RSSD merger crosswalk, and the convergence diagnostics to the online appendix — each section opening with one sentence tying it to a main-text claim. The body is now self-contained at ~38 pages, and a referee can verify any step by appendix section number. The data section states which inputs are public and documents the supervisory-panel access path for the restricted one.
+A monetary-transmission paper runs 18 robustness specifications and a 12-page model derivation, blowing past the 40-page recommendation. The fix: keep the headline IRF, the heterogeneity-by-capital cut, and the two checks that defuse the shock-contamination and demand objections in the body (within the recommended length), and move the full derivation, the other 16 robustness runs, the RSSD merger crosswalk, and the convergence diagnostics to the online appendix — each section opening with one sentence tying it to a main-text claim. The body is now self-contained at ~38 pages, and a referee can verify any step by appendix section number. The data section states which inputs are public and documents the supervisory-panel access path for the restricted one.
 
 ## Output format
 

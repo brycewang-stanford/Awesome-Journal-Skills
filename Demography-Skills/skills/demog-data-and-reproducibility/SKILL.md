@@ -25,7 +25,7 @@ stall.
    a **persistent identifier** (DOI or accession number).
 2. **Persistent identifiers + FAIR repository.** Because Demography hosts no repository, deposit data
    and materials in a **FAIR-aligned repository** (e.g., ICPSR/openICPSR, Harvard Dataverse, Zenodo,
-   OSF) and cite it with a permanent link — not a personal website or generic cloud folder. Find one
+   Dryad) and cite it with a permanent link — not a personal website or generic cloud folder. Find one
    via FAIRsharing.org or re3data.org.
 3. **Reproducible code (encouraged).** Provide code that regenerates the results, with **software
    versions recorded** and **informative comments** explaining each step. Treat this as expected, not

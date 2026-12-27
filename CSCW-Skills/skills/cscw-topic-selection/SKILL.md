@@ -36,7 +36,7 @@ Ask three questions of the project's core claim:
 | Large-scale social-media measurement with no design or cooperative-work stake | ICWSM | Measurement-first culture; CSCW wants the collaboration consequence drawn out |
 | A designed artifact where the argument is the design process itself | DIS | Design-research epistemology has its own reviewing home |
 | Smaller-scope group-work study wanting a community conversation | GROUP | Same intellectual family, different scale and pacing |
-| A mature line needing unlimited space and no conference tie | TOCHI or a social-science journal | CSCW already runs journal review, but PACMHCI CSCW papers carry a conference presentation expectation |
+| A mature line that wants a journal with no conference tie | TOCHI or a social-science journal | CSCW already runs journal review with no page cap, and presenting is encouraged, not required; a ToCHI acceptance in CSCW scope can still earn a CSCW slot |
 | Governance/harms analysis where accountability frameworks are the core | FAccT | Policy-normative reviewing culture fits better |
 
 The **CHI/CSCW boundary** is the one most authors get wrong, in both directions.
@@ -81,7 +81,7 @@ Run this before committing to the venue:
 [Nearest neighbor] Name the ONE venue you'd choose if CSCW rejected the framing,
                    and why its reviewers differ.
 [Regime check]     Confirm the current submission pathway (rolling into
-                   PACM HCI/CSCW, or ToCHI, as of 2026-11-24) before planning dates.
+                   PACM HCI/CSCW, or ToCHI, as of 2026-12-27) before planning dates.
 ```
 
 ## Fit verdict format
@@ -95,6 +95,6 @@ Run this before committing to the venue:
 [Framing repair] <the single change that would most improve CSCW fit>
 ```
 
-Facts here reflect cscw.acm.org and the rolling CFP as checked on 2026-11-24; the
+Facts here reflect cscw.acm.org and the rolling CFP as checked on 2026-12-27; the
 venue is mid-transition, so re-verify submission mechanics whenever routing advice
 turns into a plan.

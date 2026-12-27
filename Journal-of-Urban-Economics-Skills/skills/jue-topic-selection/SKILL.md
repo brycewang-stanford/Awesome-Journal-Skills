@@ -34,11 +34,11 @@ JUE publishes work where **space is constitutive of the economics**, not a label
 ## Choosing the article format
 
 - **Full JUE article** — a complete contribution: design, mechanism, magnitudes, robustness, policy reading.
-- **JUE Insight** (title prefix "JUE Insight:") — a focused, well-identified short result. Cap ≤6,000 words and ≤5 exhibits (each exhibit below five buys +200 words; a zero-exhibit paper ≤7,000 words) (检索于 2026-12-27；以官网为准). Use it for a single sharp finding (a clean policy evaluation, a measurement contribution) that does not need a full model. The track was launched to publish timely, tightly-identified short papers; do not pad a Insights-sized result into a full article to look weightier.
+- **JUE Insight** (title prefix "JUE Insight:") — a focused, well-identified short result. Cap ≤6,000 words and ≤5 exhibits (each exhibit below five buys +200 words; a zero-exhibit paper ≤7,000 words) (检索于 2026-12-27；以官网为准). Use it for a single sharp finding (a clean policy evaluation, a measurement contribution) that does not need a full model. JUE holds the track to the same review process and quality standards as longer articles; do not pad an Insight-sized result into a full article to look weightier.
 
 ## What gets desk-rejected at JUE
 
-JUE is a high-volume field flagship and the editors desk-reject freely. The recurring desk-reject patterns are worth designing against from the start:
+The Guide lets the editors reject without outside review. The patterns below are this pack's reading and are worth designing against from the start:
 
 - **No spatial mechanism** — a result that uses geographic units but whose economics is a-spatial (a labor or finance result that happens to be measured by city).
 - **Setting mistaken for contribution** — "the first study of [city/country]" with no new mechanism, design, data, or magnitude.
@@ -48,7 +48,7 @@ JUE is a high-volume field flagship and the editors desk-reject freely. The recu
 
 ## Timeliness and the JUE Insight niche
 
-The Insights track was built for results that are sharp and timely — a clean evaluation of a recent policy, a measurement contribution, a decisive null. If your finding is one well-identified estimate that does not need a model and would lose force if delayed by a multi-year full-article cycle, Insights is the right home. Reserve the full article for contributions that need a model, a battery of mechanisms, or a quantitative-spatial counterfactual. Misjudging this — padding an Insights result or compressing a full contribution — is itself a fit error referees notice.
+The JUE Insight track suits results that are sharp and timely — a clean evaluation of a recent policy, a measurement contribution, a decisive null. If your finding is one well-identified estimate that does not need a model and would lose force if delayed by a multi-year full-article cycle, JUE Insight is the right home. Reserve the full article for contributions that need a model, a battery of mechanisms, or a quantitative-spatial counterfactual. Misjudging this — padding an Insight result or compressing a full contribution — is itself a fit error referees notice.
 
 ## Worked vignette (illustrative)
 

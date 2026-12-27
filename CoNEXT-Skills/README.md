@@ -12,8 +12,8 @@ camera-ready plus an optional ACM reproducibility badge.
 
 Official basis re-read on **2026-12-27** by direct fetch: the CoNEXT 2027 call, submission
 instructions, committee and open-access pages, and the CoNEXT 2026 and 2025 calls. `dl.acm.org`
-and `acm.org` still refuse automated fetches (403), so PACMNET editorial and series facts keep their
-2026-07-09 date. **The next open deadline is the CoNEXT 2027 June cycle** (registration 28 May 2027,
+and `acm.org` still refuse automated fetches (403), so the PACMNET journal-home, series and award
+facts keep their 2026-07-09 date (the editorials were read through Crossref on 2026-12-28). **The next open deadline is the CoNEXT 2027 June cycle** (registration 28 May 2027,
 submission 4 June 2027). The full trail, including what is still unverified, is in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
@@ -170,9 +170,9 @@ distinguishable:
    source map (e.g., PACMNET publication, the two-cycle dates, the one-shot revision, the badge
    opt-in rule).
 2. **Reported facts** — read only via secondary renderings and labeled as such (e.g., the
-   June 2025 cycle submission and acceptance counts).
-3. **Unverifiable-at-check-time items** — explicitly marked 待核实 or "not published" (e.g., the
-   2027 artifact-evaluation dates, 2027 APC rates, the full-year acceptance rate).
+   18.35% PACMNET acceptance rate for 2025, read in a search result).
+3. **Items not published** — labelled with the check date (e.g., the 2027 artifact-evaluation
+   dates, 2027 APC rates, the 2026 acceptance rate; checked 2026-12-28).
 
 If any statement presents class 2 or 3 material in class 1 voice, treat it as a bug and fix it
 against the live official pages.

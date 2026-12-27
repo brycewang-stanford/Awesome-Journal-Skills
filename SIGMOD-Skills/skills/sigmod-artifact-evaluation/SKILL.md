@@ -45,10 +45,10 @@ artifacts fail these in predictable ways:
 
 ## Hardware honesty
 
-Data-management experiments often need big machines. ARI evaluations have
-historically accommodated this via cloud credits or author-provided access in
-some editions — but the current edition's policy must be checked, not
-assumed. Regardless of policy:
+Data-management experiments often need big machines. The ARI pages (read
+2026-12-28) offer no cloud credits; for artifacts that need cloud deployment
+they suggest open platforms such as CloudLab and Chameleon Cloud. Check the
+current edition's policy. Regardless of policy:
 
 - State minimum and recommended hardware in the README's first screen.
 - Provide a reduced-scale mode (smaller scale factor, fewer threads) that

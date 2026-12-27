@@ -24,10 +24,12 @@ four-area flagship's bar. Confirm volatile specifics on the official pages (检�
 - **Review model.** **Double-anonymous** peer review for Articles, Special Issues, Forums, and
   Commentaries, by **one to three referees, one of whom is the editor or a designate**. **Commentary
   Responses** undergo **single-anonymous** review.
-- **Decision categories.** Accept / minor revision / major revision (revise-and-resubmit) / reject —
-  exact labels vary; treat a major revision as a genuine, scoped invitation.
+- **Decision categories.** Usual journal practice: accept / minor revision / major revision
+  (revise-and-resubmit) / reject. The pages in the source map do not list the Annals' own labels; treat a major revision as a genuine, scoped invitation.
 
 ## What gets a paper desk-rejected or rejected early
+
+The pages in the source map publish no such list; these are this pack's reading of the scope and limits.
 
 | Trigger | Why it fails | Pre-empt with |
 |---------|--------------|---------------|
@@ -91,5 +93,5 @@ single enthusiastic review rarely carries a paper, and a fixable methods gap nee
 
 ## Supplementary resources
 
-- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — editorial structure, review model, decision categories
+- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — editorial structure and review model
 - [`../../resources/README.md`](../../resources/README.md) — shared reviewer-objection-checklist background

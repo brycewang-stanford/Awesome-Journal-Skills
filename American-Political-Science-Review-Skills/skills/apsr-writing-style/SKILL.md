@@ -1,12 +1,13 @@
 ---
 name: apsr-writing-style
-description: Use when drafting or polishing an American Political Science Review (APSR) manuscript so it reads for the whole discipline, follows the APSA Style Manual, and fits the word caps (most Articles < 11,000 words; Research Notes < 7,000; abstract <= 150 words). Tightens prose and format; it does not invent content.
+description: Use when drafting or polishing an American Political Science Review (APSR) manuscript so it reads for the whole discipline, uses Chicago 17th author-date references, and fits the expected lengths (most Articles < 11,000 words; Research Notes < 7,000; abstract <= 150 words). Tightens prose and format; it does not invent content.
 ---
 
 # Writing Style (apsr-writing-style)
 
-An APSR paper must be readable by a political scientist outside its subfield, formatted to the **APSA
-Style Manual for Political Science**, and disciplined to the word cap. This skill is about reaching the
+An APSR paper must be readable by a political scientist outside its subfield, formatted with
+**Chicago 17th author-date references** (the submission page also points to the APSA Style Manual), and
+disciplined to the expected length (APSR states "no strict word limit"). This skill is about reaching the
 discipline and respecting the format — not about generating claims.
 
 ## When to trigger
@@ -69,7 +70,7 @@ abstract before anyone reads the methods section.
   manuscript, no obvious self-references ("as we showed in…"), strip identifying file metadata.
 - **Abstract**: **≤ 150 words**, stating question, approach, and finding.
 
-## Fit the word cap (counts include tables/figures/footnotes; excludes references + appendices)
+## Fit the word cap (counts include tables/figures/footnotes; exclude references + supplementary material)
 
 - Move balance tables, full specs, and extended robustness to the **online appendix**.
 - Cut throat-clearing and literature dumps; engage the debate, not every paper (see

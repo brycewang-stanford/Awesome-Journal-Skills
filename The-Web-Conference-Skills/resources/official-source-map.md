@@ -1,7 +1,8 @@
 # Official Source Map - The Web Conference (WWW)
 
 Access date: 2026-07-08 (original build). WWW 2027 site and calls, plus the archived WWW 2026
-calls, **re-verified 2026-12-27** by direct fetch (HTTP 200) of the pages listed below.
+calls, re-read 2026-12-27; the open items were **re-verified 2026-12-28** by direct fetch
+(HTTP 200) of the pages listed below.
 
 **Edition status, checked 2026-12-27.** The newest published call is **The ACM Web Conference
 2027** (Dublin, Ireland, May 10-14, 2027; Royal Convention Centre; workshops/tutorials/Web4All
@@ -20,8 +21,9 @@ deadline- or policy-sensitive advice.
 **Access-method note.** On 2026-07-08 the build environment's gateway refused direct fetches,
 so the 2026 facts were first read through search-engine renderings. On 2026-12-27 the
 `www2027.thewebconf.org`, `www2026.thewebconf.org`, `thewebconf.org` and `iw3c2.org` pages were
-read directly. `acm.org` and `dl.acm.org` returned HTTP 403 (bot check), so the ACM authorship
-policy itself was **not** read; the two proceedings DOIs were confirmed through Crossref. The
+read directly. `acm.org` and `dl.acm.org` returned HTTP 403 (bot check). The ACM authorship policy
+(source J) was therefore read on 2026-12-28 in an Internet Archive capture of 2026-11-11; the two
+proceedings DOIs were confirmed through Crossref. The
 SIGWEB venue announcement (source 10) now returns HTTP 404.
 
 ## WWW 2027 sources (current edition)
@@ -32,10 +34,13 @@ SIGWEB venue announcement (source 10) now returns HTTP 404.
 | B | https://www2027.thewebconf.org/important-dates/ | All 2027 dates, including industry (same as research), demo, workshop, tutorial, PhD symposium and resource deadlines. | 2026-12-27, direct |
 | C | https://www2027.thewebconf.org/ | Dates and venue; the November 3, 2026 notice on preprints during review; the October 1, 2026 notice that Web4Good is not featured in 2027. | 2026-12-27, direct |
 | D | https://www2027.thewebconf.org/reviewer-guidelines/ | 8168 valid submissions across twelve research tracks; at least three reviews per paper; no generative AI in reviewing; one-page rebuttal; wrong-track papers can often be transferred; authors must follow ACM's policy on disclosing AI use. | 2026-12-27, direct |
-| E | https://www2027.thewebconf.org/call-for-industry-submissions/ | Industry papers use the same OpenReview long/short forms with "Industry Paper: Yes"; 8 + references + appendix, at most 12 pages; double-blind, but company information needed to evaluate the work may stay. | 2026-12-27, direct |
+| E | https://www2027.thewebconf.org/call-for-industry-submissions/ | Industry papers use the same OpenReview long/short forms with "Industry Paper: Yes"; 8 + references + appendix, at most 12 pages; double-blind, but company information needed to evaluate the work may stay; accepted industry papers are part of the main proceedings. | 2026-12-28, direct |
 | F | https://www2027.thewebconf.org/resource-submissions/ | Separate Resource Track: at most 4 pages including references, single-blind and not anonymous, deadline December 17, 2026, Companion Proceedings, ethics section required. | 2026-12-27, direct |
 | G | https://www2027.thewebconf.org/organising-committee/ and https://www2027.thewebconf.org/scientific-committee/ | General Chairs Cathal Gurrin, Owen Conlan, Klaus Schoeffmann, Min Zhang; Program Committee Chairs Luca Rossetto, Nicola Ferro, Jochen L. Leidner, Helen Huang, Lizi Liao. | 2026-12-27, direct |
 | H | https://thewebconf.org/ | Series list: 2027 Dublin; 2028 Edmonton (date to be decided); ACM/SIGWEB event since 2022. | 2026-12-27, direct |
+| J | https://web.archive.org/web/20261111060031/https://www.acm.org/publications/policies/new-acm-policy-on-authorship | ACM Policy on Authorship, "Updated on May 14, 2026": when AI use must be described, author accountability, ORCID. | 2026-12-28, Internet Archive capture of 2026-11-11 (acm.org HTTP 403) |
+
+Rows A, B, C, D and E were re-read directly on 2026-12-28.
 
 ## Verified 2027-edition facts used in the skills
 
@@ -72,8 +77,11 @@ SIGWEB venue announcement (source 10) now returns HTTP 404.
   guidelines describe a one-page rebuttal (source D). The 2026 call said there would be no
   interactive rebuttal (source 2).
 - **LLMs:** cannot be authors; may be used to rephrase text; authors are responsible (source A),
-  and must follow ACM's authorship policy on disclosing AI use (sources A, D). Reviewers may not
-  use generative AI at all (source D).
+  and must follow ACM's authorship policy on AI use (sources A, D). That policy, updated May 14,
+  2026 (source J), asks for a detailed description in the methods section when AI was used to
+  conduct the research (design, data, experiments, code, analysis, figures) and no longer requires
+  disclosure of AI used only to assist with writing. Reviewers may not use generative AI at all
+  (source D).
 - **Ethics:** a section on ethical data use and/or informed consent is encouraged where
   appropriate; if an ethics board reviewed the work, say so and give the approval reference
   (source A).
@@ -153,22 +161,35 @@ SIGWEB venue announcement (source 10) now returns HTTP 404.
   committee since 2022; there is **no standing editor-in-chief** — general and
   program chairs rotate per edition (sources 10, 11).
 
-## 待核实 — still open after the 2026-12-27 re-read
+## Former open items — state on 2026-12-28
 
-- **ACM authorship / generative-AI policy text**: acm.org returned HTTP 403, so where and how AI
-  use must be disclosed was not read; the WWW 2027 pages only point to it.
-- **Rebuttal upload format** in OpenReview (character limits, revised-PDF permission): the 2027
-  pages give the window, the interactive discussion and "one-page rebuttal", nothing more.
-- **WWW 2027 registration fees** and final camera-ready/TAPS instructions: not published on the
-  pages read.
-- **WWW 2027 artifact-badging call** (its own deadline and form): badging chairs are named, but no
-  2027 badging page was found; the 2026 page is the latest instruction.
+No fact is left without an official reading. Four items wait for WWW 2027 pages that do not exist
+yet; recheck them each cycle.
+
+- **ACM authorship / generative-AI policy text**: read (source J); see "LLMs" above.
+- **Rebuttal upload format**: the research call and the reviewer guidelines give the window
+  (December 15-20), the interactive discussion and a "one-page rebuttal"; they state no character
+  limit and do not say whether a revised PDF may be uploaded.
+- **WWW 2027 registration fees**: not published; https://www2027.thewebconf.org/attending/ says
+  "Coming Soon". Recheck each cycle. For scale, the 2026 early-bird author prices were $1,100 (ACM
+  member) or $1,200 (non-member) for the main conference and $1,450 or $1,600 for all five days
+  (https://www2026.thewebconf.org/attending/registration.html).
+- **WWW 2027 camera-ready/TAPS instructions**: not published; the call gives only the final-version
+  date, January 31, 2027. Recheck each cycle.
+- **WWW 2027 artifact-badging page** (its own deadline and form): not published; the call says a
+  subcommittee checks the artifacts of all accepted papers for availability and relatedness to the
+  paper after notification. The 2026 page is the latest instruction. Recheck each cycle.
 - **Whether 2027 short papers go to the main proceedings**: the 2026 call said so; the 2027 call
-  does not repeat it.
-- **Acceptance rates** for 2026 or 2027 — never state a number without a live source.
-- Settled 2026-12-27 (were 待核实): 2027 chairs; rebuttal type (non-interactive in 2026,
-  interactive in 2027); presentation and registration obligations; APC amounts; ethics-section
-  wording; Resource Track existence.
+  does not say, only that all accepted papers get the same maximum length in the proceedings.
+- **Acceptance rates**: the 2026 and 2027 pages read state none. The official 2026 lists show 676
+  accepted research papers (https://www2026.thewebconf.org/accepted/research-tracks.html), 122
+  short papers (https://www2026.thewebconf.org/accepted/short-papers.html) and 57 industry papers
+  (https://www2026.thewebconf.org/accepted/industry.html), our count by paper ID, with no
+  submission total. The 2027 reviewer guidelines report 8168 valid submissions; decisions are due
+  January 4, 2027. Never quote a rate without an official source. Recheck each cycle.
+- Settled 2026-12-27: 2027 chairs; rebuttal type (non-interactive in 2026, interactive in 2027);
+  presentation and registration obligations; APC amounts; ethics-section wording; Resource Track
+  existence.
 
 ## Still cycle-volatile (recheck every edition)
 
@@ -187,7 +208,7 @@ python3 tools/venue_rules.py --check fails if the two disagree.
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "The Web Conference 2027",
-  "verified": "2026-12-27",
+  "verified": "2026-12-28",
   "rules": {
     "main_text_pages_max": {"value": 8, "source": "https://www2027.thewebconf.org/research-track-papers/", "note": "WWW 2027 long research paper: 8 self-contained main pages, then references and optional appendix, at most 12 pages in total. Short papers: 4 pages including references and appendix"},
     "page_limit_includes_references": {"value": false, "source": "https://www2027.thewebconf.org/research-track-papers/", "note": "references sit outside the 8 main pages but inside the 12-page total; short papers count them"},
@@ -198,8 +219,8 @@ python3 tools/venue_rules.py --check fails if the two disagree.
     "portal": {"value": "OpenReview (ACM.org/TheWebConf/2027); complete profile for every author", "source": "https://www2027.thewebconf.org/research-track-papers/"},
     "supplement_policy": {"value": "optional appendix inside the same PDF and the 12-page total; reviewers need not read past page 8", "source": "https://www2027.thewebconf.org/research-track-papers/"},
     "preprint_policy": {"value": "work already on arXiv/SSRN may be submitted without citing it; authors asked not to post papers under review on preprint servers during the review period", "source": "https://www2027.thewebconf.org/"},
-    "llm_policy": {"value": "LLMs cannot be authors; may be used to rephrase text; authors responsible for all content and bound by ACM's authorship policy on AI-use disclosure", "source": "https://www2027.thewebconf.org/research-track-papers/"},
-    "conditional_statements": {"value": ["ai_use_disclosure", "ethics_approval"], "source": "https://www2027.thewebconf.org/reviewer-guidelines/", "note": "AI use: as ACM's authorship policy requires (policy page itself not readable on 2026-12-27). Ethics: if a review board assessed the work, state it with the approval reference (research call)"},
+    "llm_policy": {"value": "LLMs cannot be authors; may be used to rephrase text; authors responsible for all content and bound by ACM's authorship policy: AI used to conduct research is described in the methods section, AI used only to assist writing needs no disclosure", "source": "https://www2027.thewebconf.org/research-track-papers/", "note": "the disclosure part is the ACM policy text (source J, https://web.archive.org/web/20261111060031/https://www.acm.org/publications/policies/new-acm-policy-on-authorship)"},
+    "conditional_statements": {"value": ["ai_use_disclosure", "ethics_approval"], "source": "https://www2027.thewebconf.org/reviewer-guidelines/", "note": "AI use: only when AI was used to conduct the research, described in the methods section (ACM policy, updated 2026-05-14, read in an archive capture). Ethics: if a review board assessed the work, state it with the approval reference (research call)"},
     "data_code_policy": {"value": "code and data release after review strongly encouraged; optional Artifacts Available badge needs a DOI-bearing archival deposit", "source": "https://www2027.thewebconf.org/research-track-papers/"},
     "apc": {"value": "none if the corresponding author's institution is in ACM Open; otherwise $500 (ACM/SIG member) or $750 (non-member), 2027 subsidised rate", "source": "https://www2027.thewebconf.org/research-track-papers/"},
     "abstract_words_max": {"value": null, "note": "not stated in the WWW 2027 call as of 2026-12-27"},

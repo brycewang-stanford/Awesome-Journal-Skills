@@ -21,8 +21,8 @@ wiley.com (several independent queries per fact). Change found on 2026-11-24: th
 - **https://onlinelibrary.wiley.com/journal/10.1111/(ISSN)1467-9965/homepage/ForAuthors.html** and
   **https://onlinelibrary.wiley.com/page/journal/14679965/homepage/forauthors.html** — Wiley author
   guidelines / For Authors pages. The pack uses these as the live source for the theorem-first fit rule,
-  mathematically rigorous style, numerical-experiments-only-when-theory-supported rule, single-blind
-  review path, self-contained proofs, appendix-for-detailed-mathematics convention, and Research
+  mathematically rigorous style, numerical-experiments-with-rigorous-analysis rule, single-blind
+  review path, appendix-for-detailed-mathematics convention, and Research
   Exchange LaTeX upload designations. **Re-checked 2026-11-24 (search-engine rendering):** manuscripts
   are single-blind peer reviewed; papers go to review only if the Editor-in-Chief judges they meet the
   quality and relevance requirements; "A 100–200 word abstract" is required (minimum **100**, maximum
@@ -97,12 +97,38 @@ wiley.com (several independent queries per fact). Change found on 2026-11-24: th
 - Re-open the Wiley product/editorial-board pages before naming the editor or editorial-board members.
 - Re-open Wiley open-access/APC pages before quoting any fee or open-access charge.
 
-## UNVERIFIED / verify-before-quoting
+## Settled on 2026-12-28
 
-- **Keywords and JEL / AMS-MSC classification requirements:** not surfaced in the search-engine rendering
-  of the Wiley author guidelines on 2026-11-24 (live page HTTP 403); keep as "where requested".
-- **"No submission fee":** carried from the 2026-06-20 read; not separately re-confirmed on 2026-11-24.
-- Bachelier Finance Society affiliation and member-access wording: not re-read on 2026-11-24.
+The complete author guidelines were read as archived 2024-10-08
+(https://web.archive.org/web/20241008033948/https://onlinelibrary.wiley.com/page/journal/14679965/homepage/forauthors.html),
+and the current page was **re-verified 2026-12-28** through search-engine renderings (live page HTTP 403), which
+repeat the keyword, abstract, ORCID and practitioner-point rules.
+
+- **Keywords:** up to **seven (7)**, on the title page; the page carries its own suggested keyword list.
+- **JEL and AMS/MSC codes:** the author guidelines do not mention either. Treat them as optional.
+- **ORCID:** the journal requires the submitting author (only) to provide an ORCID iD at submission.
+- **Practitioner points:** optional, no more than three.
+- **Cover letter:** not mandatory; may be supplied.
+- **Preprints:** papers posted on non-commercial preprint servers such as arXiv are considered.
+- **Conflicts of interest:** all authors must disclose potential sources of conflict.
+- **Submission fee:** the guidelines mention none. The charges they list are color figures in print and the optional
+  open-access APC (USD 4,230 / GBP 2,850 / EUR 3,520, rendering of the open-access page on 2026-12-28).
+- **Proofs:** the guidelines ask for "a mathematically rigorous style" and for detailed mathematical analysis in an
+  Appendix "wherever possible". They state no "self-contained" or "full proofs" requirement (same wording in the copy
+  archived 2023-01-21); the pack's full-proof bar is advice.
+- **Empirical and numerical work:** new statistical methods and novel computational methods are welcomed. Numerical
+  experiments are "encouraged, if accompanied by a rigorous analysis in support of theoretical developments".
+  Empirical results are appropriate "to the extent that they illustrate a statistical technique, validate a model or
+  provide insight into a financial problem"; papers resting mainly on empirical results derived with standard
+  approaches, and routine applications of computational methods to financial data, are not considered.
+- **Data:** the journal "expects you to archive all the data from which your published results are derived in a public
+  repository"; authors who cannot or do not intend to share say so in the Data Availability Statement.
+- **References:** APA 6th edition, author-date (archived copy; re-check the live page).
+- **Footnotes:** the archived copy contradicts itself: "footnotes to the text are not allowed", but elsewhere brief
+  footnotes without references may be listed at the end of the paper. The current page's rendering (2026-12-28) shows
+  the end-of-paper list.
+- **Bachelier Finance Society:** https://www.bachelierfinance.org/journals, read directly 2026-12-28, still states the
+  affiliation and free online access for members.
 
 ## Machine-readable submission rules
 
@@ -112,16 +138,19 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "Mathematical Finance",
-  "verified": "2026-11-24",
+  "verified": "2026-12-28",
   "rules": {
     "review_mode": {"value": "single-blind", "source": "https://onlinelibrary.wiley.com/page/journal/14679965/homepage/forauthors.html", "note": "identifying information is acceptable; Editor-in-Chief screens before review"},
     "abstract_words_max": {"value": 200, "source": "https://onlinelibrary.wiley.com/page/journal/14679965/homepage/forauthors.html", "note": "a 100-200 word abstract is required; read via search-engine rendering (live page HTTP 403)"},
     "abstract_format": {"value": "either", "source": "https://onlinelibrary.wiley.com/page/journal/14679965/homepage/forauthors.html"},
     "portal": {"value": "Wiley Research Exchange (LaTeX uploads designated 'Main Document - LaTeX .tex File')", "source": "https://onlinelibrary.wiley.com/page/journal/14679965/homepage/forauthors.html"},
-    "data_code_policy": {"value": "all accepted manuscripts publish a Data Availability Statement (theory papers use the 'no datasets generated or analysed' template); data/code sharing encouraged", "source": "https://onlinelibrary.wiley.com/page/journal/14679965/homepage/forauthors.html", "note": "the statement is required at publication; not listed in required_statements because the initial-submission requirement is not stated"},
+    "data_code_policy": {"value": "all accepted manuscripts publish a Data Availability Statement (theory papers use the 'no datasets generated or analysed' template); the journal expects data behind published results to be archived in a public repository", "source": "https://onlinelibrary.wiley.com/page/journal/14679965/homepage/forauthors.html", "note": "the statement is required at publication; not listed in required_statements because the initial-submission requirement is not stated; repository expectation read in the copy archived 2024-10-08"},
     "apc": {"value": "optional open access: USD 4,230 / GBP 2,850 / EUR 3,520 (excl. tax)", "source": "https://onlinelibrary.wiley.com/page/journal/14679965/homepage/fundedaccess.html"},
-    "jel_codes_required": {"value": null, "note": "not stated on the official pages read as of 2026-11-24"},
-    "keywords_required": {"value": null, "note": "not stated on the official pages read as of 2026-11-24"}
+    "jel_codes_required": {"value": null, "note": "the author guidelines do not mention JEL or AMS/MSC codes (full text archived 2024-10-08; renderings 2026-12-28)"},
+    "keywords_required": {"value": true, "source": "https://onlinelibrary.wiley.com/page/journal/14679965/homepage/forauthors.html", "note": "listed among the title-page items: 'Up to seven keywords'"},
+    "keywords_max": {"value": 7, "source": "https://onlinelibrary.wiley.com/page/journal/14679965/homepage/forauthors.html"},
+    "cover_letter": {"value": "optional", "source": "https://onlinelibrary.wiley.com/page/journal/14679965/homepage/forauthors.html", "note": "'not mandatory'; archived 2024-10-08"},
+    "preprint_policy": {"value": "papers posted on non-commercial preprint servers (e.g. arXiv) are considered; update the preprint with a link to the final article", "source": "https://onlinelibrary.wiley.com/page/journal/14679965/homepage/forauthors.html", "note": "archived 2024-10-08"}
   }
 }
 ```

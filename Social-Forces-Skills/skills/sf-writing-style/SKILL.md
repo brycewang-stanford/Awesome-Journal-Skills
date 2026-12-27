@@ -70,7 +70,7 @@ and clarity gate:
 | Subfield jargon undefined | Define on first use; spell out acronyms | Audience spans the discipline |
 | "The data show…" with no claim | Lead with the claim, support with data | Argument-first prose reads broad |
 
-Calibration (hedged): the cap is roughly 10,000 words including text, endnotes, and references, with
+Calibration (hedged): the cap is 10,000 words including text, endnotes, and references, with
 Chicago 17th-edition author-date required at final submission and an English abstract without references
 (no abstract length is stated). Confirm the limits against the current guidelines.
 

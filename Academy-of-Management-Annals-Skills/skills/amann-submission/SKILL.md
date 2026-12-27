@@ -1,6 +1,6 @@
 ---
 name: amann-submission
-description: Use when running the final pre-submission preflight for an Academy of Management Annals (Annals) proposal or invited full review via the Manuscript Central portal — proposal-vs-invited-review route, deadlines, formatting, CV, and anonymity. Final checks; it does not draft content.
+description: Use when running the final pre-submission preflight for an Academy of Management Annals (Annals) proposal or invited full review via the Manuscript Central portal — proposal-vs-invited-review route, deadlines, formatting, and anonymity. Final checks; it does not draft content.
 ---
 
 # Submission Preflight (amann-submission)
@@ -9,20 +9,20 @@ description: Use when running the final pre-submission preflight for an Academy 
 
 - A deadline is near — last check before uploading a proposal to Manuscript Central
 - A proposal was accepted and you are submitting the invited full review
-- Confirming format, CV, and anonymity requirements for the right route
+- Confirming format and anonymity requirements for the right route
 - Unsure which files the portal expects for a proposal vs. a full review
 
 ## Process facts (source map re-verified 2026-11-24；以官网为准 — re-confirm on the AOM/Annals pages)
 
 - **Publisher / venue.** Annals is the Academy of Management's review-of-the-field journal, published by the **Academy of Management** on its own platform (journals.aom.org) — the official AOM pages re-read 2026-11-24 make no mention of Taylor & Francis. It is distinct from AMR (original theory) and AMJ (empirical). Submission is via **Manuscript Central**: `https://mc.manuscriptcentral.com/aomannals`.
-- **Two routes, in order.** (1) **Proposal** — the mandatory gate: **≤5 pages, single-spaced, 1-inch margins, 12pt**, with the four headings (Focus of the review / Related reviews / Review scope and process / New insights); references and visuals do not count. (2) **Invited full review** — submitted only after a proposal is accepted; typically **~50 pages** of text plus tables/figures/refs.
+- **Two routes, in order.** (1) **Proposal** — the mandatory gate: **≤5 pages, single-spaced, 1-inch margins, 12pt**, with the four headings (Focus of the review / Related reviews / Review scope and process / New insights); references and visuals do not count. (2) **Invited full review** — submitted only after a proposal is accepted; typically **~50 pages** of text plus tables/figures/refs, with no fixed limit; the first draft is due about **3 months** after acceptance (Annals FAQ, 2026-12-28).
 - **Deadlines.** Proposals are on a twice-yearly cycle — **April 1 and October 1**; not reviewed until the deadline passes; decisions **~6 weeks after** the deadline. Two issues publish per year (January and July).
 - **Anonymity.** **Proposals are double-blind** (reviewed by the Associate Editors) — anonymize the proposal. The **invited full review forgoes double-blind** (read by the Associate Editor and Editor), so anonymity requirements differ between the two routes — confirm current rules on the portal.
-- **CV.** A current CV may be required for the **editors' eyes only** (not seen by reviewers) — confirm at submission (待核实).
+- **CV.** Author CVs are **not required and should not be submitted** (Annals FAQ, 2026-12-28).
 - **Style / format.** Follow the **AOM Editorial Style Guide** (Word file, Times New Roman 12 pt, double-spaced body; abstract **≤200 words** with the title on page 2; footnotes, not endnotes; three levels of bold headings; title page only for accepted papers) — re-verified 2026-11-24 on aom.org. The proposal itself follows the proposal rules above (single-spaced).
 - **AI policy.** Work must be the authors' own; disclose any AI use **in the cover letter and in the article acknowledgements**, and confirm you have read AOM's AI policy (re-verified 2026-11-24).
 - **Cover letter.** Not required, but recommended (Manuscript Central directions, re-verified 2026-11-24).
-- **Fees / APC.** **AOM does not charge any fees for author submissions** (re-verified 2026-11-24; beware predatory sites claiming to act for Annals — submit only via `mc.manuscriptcentral.com/aomannals`). Any OA charge for an accepted article is 待核实; do not assert an amount.
+- **Fees / APC.** **AOM does not charge any fees for author submissions** (re-verified 2026-11-24; beware predatory sites claiming to act for Annals — submit only via `mc.manuscriptcentral.com/aomannals`). The Hijacked Journal Checker lists `aomannals.com` as a hijacked version of the journal (read 2026-12-28); AOM's own warning names no domain. There is **no APC**: AOM does not support Gold, author-funded open access; Green self-archiving follows a 12-month embargo on the Version of Record (AOM open-access page, 2026-12-28).
 
 ## Preflight checklist
 
@@ -34,7 +34,7 @@ description: Use when running the final pre-submission preflight for an Academy 
 
 ### Front matter
 - [ ] Title, abstract (review-style — contribution to the field), and keywords present
-- [ ] Author affiliations complete; CV prepared if required (editors-only)
+- [ ] Author affiliations complete; no CV uploaded
 
 ### Anonymity & declarations
 - [ ] Proposal anonymized for double-blind review (proposal route)
@@ -42,7 +42,7 @@ description: Use when running the final pre-submission preflight for an Academy 
 - [ ] Confirmed not under review elsewhere (and no earlier Annals proposal on the same literature); AI not listed as an author; any AI use disclosed in cover letter + acknowledgements
 
 ### Volatile re-confirms
-- [ ] Portal specifics, CV requirement, OA charge — re-checked on AOM/Annals pages (portal, no-fee rule, house style and anonymity re-verified 2026-11-24)
+- [ ] Portal specifics re-checked on AOM/Annals pages (portal, no-fee rule, house style and anonymity re-verified 2026-11-24; CV and open-access rules 2026-12-28)
 
 ## Automated preflight (run this first)
 
@@ -82,7 +82,7 @@ it lists as *not checked* still needs the manual items below.
 【Deadline】targeting April 1 / October 1? <which>
 【Proposal headings】Focus / Related reviews / Scope & process / New insights present? Y/N
 【Anonymity】proposal anonymized (double-blind); full-review rule confirmed? Y/N
-【CV】prepared if required (editors-only)? Y/N
+【CV】left out (not wanted)? Y/N
 【Volatile re-confirms】portal / fee / style / anonymity checked on AOM page? Y/N
 【Next step】submit via Manuscript Central → amann-review-process for what to expect
 ```

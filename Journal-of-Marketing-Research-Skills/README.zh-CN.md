@@ -29,11 +29,11 @@
 | 方法跨度       | 行为实验**与**计量/结构式建模同处一刊                         | 技能栈必须同时服务两类文章，而非单一流派                    |
 | 核心门槛       | **双重门槛**：方法严谨**且**实质性/理论性贡献                 | 巧方法无洞见、或有洞见但识别薄弱，都会被拒                  |
 | 统计报告       | 强制报告**精确 p 值（三位小数）、标准误、效应量**             | 星号 /“p<.05” / 不报标准误都属不合规                       |
-| 篇幅           | **50 页**全包含正文上限（Web Appendix 不计入）               | 把补充分析放进不限页数的 Web Appendix                      |
+| 篇幅           | **50 页**全包含正文上限（Web Appendix 不计入）               | 把直接相关的补充分析放进 Web Appendix（官方未写明页数上限）                      |
 | Web Appendix   | 一等公民：单独 PDF，表/图以 **"W" 前缀** 标号                 | 可复现材料放在此处，标为“Table W1”                         |
 | 透明度         | AMA 研究透明度政策；标题页须含**数据可得性声明**              | 应随时准备应编辑要求分享代码、量表、材料                    |
-| 评审           | **双盲匿名**；达到 Revise/Accept 需两份独立评审              | 完整匿名；首轮直接录用几乎闻所未闻                          |
-| 引用体例       | **AMA 作者-年份**（“Thorelli 1960”），参考文献不设上限       | 不是 APA 数字制；请把文献管理器配置为 AMA 体例             |
+| 评审           | **双盲匿名**；达到 Revise/Accept 需两份独立评审              | 完整匿名；不要指望首轮直接录用                              |
+| 引用体例       | **AMA 作者-年份**（“Thorelli 1960”），参考文献不设上限       | 既非 APA，也非数字编号制；请把文献管理器配置为 AMA 体例             |
 
 通用的"科研写作"或"社科方法"技能包无法覆盖这些约束。
 
@@ -139,7 +139,7 @@ jmr-rebuttal（R&R 答复）
 ## 相关链接
 
 - [awesome-journal-skills](https://github.com/brycewang-stanford/awesome-journal-skills) —— 期刊专用技能包索引
-- [Academy-of-Management-Journal-Skills](https://github.com/brycewang-stanford) —— 《美国管理学会会刊》(AMJ)
+- [Academy-of-Management-Journal-Skills](https://github.com/brycewang-stanford/awesome-journal-skills/tree/main/Academy-of-Management-Journal-Skills) —— 《美国管理学会会刊》(AMJ)
 
 ---
 

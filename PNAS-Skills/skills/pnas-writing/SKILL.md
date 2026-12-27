@@ -1,6 +1,6 @@
 ---
 name: pnas-writing
-description: Use to structure a PNAS main text and hold its length — Title, Significance Statement, Abstract, Introduction, Results, Discussion, in-text Materials and Methods, references — and to choose the required Classification (Biological/Physical/Social Sciences + minor subject) and keywords at submission.
+description: Use to structure a PNAS main text and hold its length — Title, Abstract, Significance Statement, Introduction, Results, Discussion, in-text Materials and Methods, references — and to choose the required Classification (Biological/Physical/Social Sciences + minor subject) and keywords at submission.
 ---
 
 # Main-Text Writing & Structure (pnas-writing)
@@ -15,12 +15,12 @@ description: Use to structure a PNAS main text and hold its length — Title, Si
 
 ## PNAS main-text order
 
-A PNAS research article runs, in order:
+The order PNAS recommends for the manuscript file ([submission page](https://www.pnas.org/author-center/submitting-your-manuscript), checked 2026-12-28; other headings are allowed):
 
 1. **Title** — declarative, specific, parseable by a non-specialist.
 2. **Author list & affiliations.**
-3. **Significance Statement** — ≤120 words (`pnas-significance`); submitted separately but part of the article.
-4. **Abstract** — ~250-word single paragraph (`pnas-abstract`).
+3. **Abstract** — single paragraph of at most 250 words (`pnas-abstract`).
+4. **Significance Statement** — 50–120 words (`pnas-significance`).
 5. **Introduction** — the gap and why it matters broadly; end on what you found.
 6. **Results** — argument-ordered (below).
 7. **Discussion** — interpretation and broader significance; PNAS also permits a **combined "Results and Discussion."**
@@ -33,16 +33,17 @@ PNAS keeps a **Materials and Methods** section in the main text — unlike *Cell
 
 ## Length budget
 
-- Research Reports have a **preferred length of 6 pages and a maximum of 12 pages**; a standard 6-page article is roughly **4,000 words, 50 references, and 4 medium-size figures/tables** (PNAS author center, re-verified 2026-11-23). Budget the **whole package** — abstract, Significance Statement, main text, figures/tables, and references — against the page allowance.
-- **Confirm the current word/character/page caps and the figure-table allowance in PNAS author guidelines** before finalizing; treat any number here as a working target, not a rule.
+- Research Reports have a **preferred length of 6 pages and a maximum of 12 pages**; a standard 6-page article is roughly **4,000 words, 50 references, and 4 medium-size figures/tables** (PNAS author center, re-verified 2026-12-27). Budget the **whole package** — abstract, Significance Statement, main text, figures/tables, and references — against the page allowance.
+- The page maximum is the rule; the word, reference and figure counts are PNAS's own example of what fits in 6 pages. **Confirm the current page cap in the PNAS author guidelines** before finalizing.
 - Over-length material (extended methods, supporting figures/tables, supplementary text) → **SI Appendix**.
 
 ## Classification + keywords (required at submission)
 
 PNAS requires a **Classification** for every research article:
 
-- **Major category — exactly one division:** **Biological Sciences**, **Physical Sciences**, or **Social Sciences**.
-- **Minor subject area:** one (sometimes a permitted second) subject within that division (e.g., Biological Sciences → Genetics; Physical Sciences → Applied Physical Sciences; Social Sciences → Economic Sciences). Pick from the PNAS list.
+- **Major category:** **Biological Sciences**, **Physical Sciences**, or **Social Sciences**.
+- **Minor subject area:** one subject within that division (e.g., Biological Sciences → Genetics; Physical Sciences → Applied Physical Sciences; Social Sciences → Economic Sciences). Pick from the PNAS list.
+- **Dual classification** is permitted between major categories; within one major category it is exceptional and needs Editorial Board approval.
 - **Keywords:** at least three and no more than five (PNAS main-manuscript template).
 
 Choose the classification that matches the **handling and review community** you want, consistent with the venue call in `pnas-fit` and the editor choice in `pnas-track`/`pnas-submission`.
@@ -66,7 +67,7 @@ Each Results paragraph: **claim sentence first**, then evidence (figure callout 
 ## Output format
 
 ```
-【Order check】 Title / authors / Significance / Abstract / Intro / Results / Discussion / Materials and Methods / refs — gaps?
+【Order check】 Title / authors / Abstract / Significance / Intro / Results / Discussion / Materials and Methods / refs — gaps?
 【Methods location】 in main text? yes (FIX if missing) — extended detail in SI Appendix?
 【Length】 package within budget? N vs cap (confirm guidelines)
 【Classification】 major (Bio/Phys/Social) + minor subject chosen? + keywords (3–5)?

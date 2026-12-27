@@ -30,6 +30,7 @@ or public institutional pages linked to the same editorial transition.
 | 10 | https://misq.umn.edu/pages/publication_policies | MISQ Policies for Publication: published by the Regents of the University of Minnesota; quarterly (March, June, September, December); double-anonymous review; no fee to submit; authors agree to review up to three papers a year; no reject-and-resubmit decision; duplicate-submission ban; provenance disclosure of related work; AIS Code of Research Conduct; data rights and provenance certification; research-transparency declaration at submission, with final acceptance contingent on senior-editor and transparency-editor review; on acceptance all versions of the manuscript must be removed from personal and institutional websites | 2026-11-24 (Internet Archive snapshot of 2026-03-05) |
 | 11 | https://misq.umn.edu/design-science-in-information-systems-research.html | Foundational MISQ design-science genre and Hevner, March, Park, Ram (2004) design-science guidelines | 2026-06-21 |
 | 12 | https://misq.umn.edu/author-resources | Four IS research traditions recognized by MISQ: behavioral, design science, economics, and organizational | 2026-06-21 |
+| 13 | https://aisnet.org/research/seniorscholarsbasket/ | MIS Quarterly is on the AIS Senior Scholars' List of Premier Journals (statement dated February 2023; formerly the "Basket") | 2026-12-28 |
 
 ## Verified facts encoded in the pack
 
@@ -49,13 +50,28 @@ or public institutional pages linked to the same editorial transition.
 
 ## Bounded live-check rules
 
-- Do not encode a fixed abstract word cap for MISQ: the 2026-10-20 guidelines snapshot (#5) still shows none. The confirmed rule here is first-page abstract plus 5-10 keywords.
+- Do not encode a fixed abstract word cap for MISQ: the 2026-12-16 guidelines snapshot (#5) still shows none. The confirmed rule here is first-page abstract plus 5-10 keywords.
 - Do not encode impact factor or acceptance-rate numbers as policy. Treat third-party metrics as contextual only.
-- No MISQ-specific generative-AI policy was found on the pages above as of 2026-11-24; do not invent one.
+- No MISQ-specific generative-AI policy was found on the pages above as of 2026-12-28; do not invent one.
 
-## UNVERIFIED / 待核实
+## Settled on 2026-12-28
 
-- **Live page not fetched directly.** misq.umn.edu answered HTTP 403 to every automated request on 2026-11-24; the facts above come from the newest Internet Archive captures of the official pages plus search-engine rendering of misq.umn.edu. Re-open the live Submission Guidelines page in a browser before relying on a page cap.
+misq.umn.edu still answers automated requests with HTTP 403. The pages were **re-verified 2026-12-28** in newer
+Internet Archive captures: submission guidelines 2026-12-16, publication policies 2026-11-22, review process
+2026-07-20, editorial board 2026-04-27, FAQ 2026-05-03, Word template 2026-04-16. No page cap, fee or format changed.
+
+- **Abstract length:** neither the guidelines nor the Word template states a word cap.
+- **Editorial structure:** the review-process page lists Associate Editors, Senior Editors, Transparency Editors and
+  the Editor-in-Chief. The EIC screens each submission and assigns a Senior Editor, who decides each round. No
+  area-editor desk is described. (#2)
+- **Timing:** 0-3 external reviewers; initial decision in about 3-5 months. (#2)
+- **Editor-in-Chief term:** January 2024 - December 2028. (#7)
+- **Generative AI:** the guidelines and policies pages state no rule. The 2026 call for the Indigenous Theory
+  Development issue refers authors to "the prevailing policy at MISQ" on its website
+  (https://misq.umn.edu/pages/call_for_papers_indigenous_theory_development, archived 2026-05-01). Recheck each cycle.
+- **Open access:** optional, under the authors' preferred Creative Commons license, for **USD 5,000**
+  (https://misq.umn.edu/pages/faqs, archived 2026-05-03).
+- **Impact factor and acceptance rate:** not stated on the pages above; the pack quotes none.
 
 ## Machine-readable submission rules
 
@@ -65,7 +81,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "MIS Quarterly",
-  "verified": "2026-11-24",
+  "verified": "2026-12-28",
   "rules": {
     "main_text_pages_max": {
       "value": 55,
@@ -101,7 +117,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     },
     "abstract_words_max": {
       "value": null,
-      "note": "not stated on the official pages as of 2026-11-24"
+      "note": "not stated in the guidelines (captured 2026-12-16) or the Word template"
     },
     "reference_style": {
       "value": "APA 7th edition",
@@ -119,6 +135,11 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
       "value": "none",
       "source": "https://misq.umn.edu/pages/publication_policies"
     },
+    "apc": {
+      "value": "no publication fee stated for subscription articles; optional open access (Creative Commons) USD 5,000",
+      "source": "https://misq.umn.edu/pages/faqs",
+      "note": "read as archived 2026-05-03"
+    },
     "supplement_policy": {
       "value": "Supplementary materials generally discouraged; all primary evidence and main claims must fit within the page limit, and material outside it is not reviewed",
       "source": "https://misq.umn.edu/pages/submission_guidelines"
@@ -133,7 +154,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     },
     "llm_policy": {
       "value": null,
-      "note": "no MISQ-specific generative-AI policy found on the official pages as of 2026-11-24"
+      "note": "no generative-AI rule in the guidelines (captured 2026-12-16) or the policies page (captured 2026-11-22)"
     }
   }
 }

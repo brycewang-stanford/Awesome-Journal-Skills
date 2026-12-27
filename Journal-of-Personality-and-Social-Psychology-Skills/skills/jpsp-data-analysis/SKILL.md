@@ -24,7 +24,7 @@ execution and reporting; design lives in `jpsp-study-design`.
    intervals**, not just p-values/stars; state the **substantive magnitude**, per JARS.
 2. **Internal meta-analysis across studies.** Pool the comparable effects from all studies (including
    any reported only in the supplement) into a **random-effects estimate with a forest plot**;
-   report heterogeneity. This is the package's strongest summary and an explicit section expectation.
+   report heterogeneity. This is the package's strongest summary and an explicit IRGP expectation.
 3. **Accessible results sections.** Write results for readers with **general statistical expertise**;
    relegate complex justification to tables, notes, or supplements (IRGP house rule; verify).
 4. **Honest robustness.** Show specifications that could *break* an effect (alternative measures,

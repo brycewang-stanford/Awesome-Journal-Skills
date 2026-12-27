@@ -27,8 +27,7 @@ top-three-standard referee.
 - Prefer figures where a relationship is visual: event-time cumulative returns, sorted
   portfolios, factor loadings. Show confidence bands; avoid chartjunk; use vector output
   (PDF/EPS).
-- Move mechanical robustness grids to the supplementary replication package rather than padding
-  in-paper exhibits, keeping the main identification logic self-contained.
+- Move mechanical robustness grids to the internet appendix rather than padding in-paper exhibits, keeping the main identification logic self-contained.
 - For theory papers, use figures to clarify comparative statics or equilibrium regions, not to
   decorate algebra; keep proofs compact so they do not eat the page budget.
 - Respect the formatting baseline (at least 12-point font, at least 1.5 line spacing) and
@@ -49,8 +48,8 @@ The body lands near eight exhibit pages, leaving room for the argument the refer
 - Accepted general-interest finance papers tend toward six to ten body exhibits with a
   substantial internet appendix carrying the robustness battery; conventions differ by
   subfield, so sample recent RoF issues before fixing your own count.
-- Supplementary material is hosted via OUP alongside the article and the replication
-  package; confirm appendix naming and hosting mechanics against the journal's current
+- The replication package goes to the Review of Finance Dataverse after acceptance; confirm
+  internet-appendix naming and hosting mechanics against the journal's current
   author guidelines.
 
 ## Referee objections to exhibits and the conforming fix

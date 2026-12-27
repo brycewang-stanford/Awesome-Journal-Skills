@@ -29,7 +29,7 @@ badge instructions before advising authors — the mechanics and dates are cycle
 - Display artifact badges correctly: if the artifact earned Available/Functional/Reusable, place
   the awarded badges and the artifact DOI as the instructions specify, make the archived deposit
   (Zenodo, FigShare or similar) public, and point the Data Availability section at its DOI.
-- Confirm registration and presentation: the ISSTA 2027 pages (checked 2026-11-24) do not yet state
+- Confirm registration and presentation: the ISSTA 2027 pages (checked 2026-12-27) do not yet state
   the registration or presentation requirement for Singapore — verify the current policy rather
   than assuming either in-person or remote.
 

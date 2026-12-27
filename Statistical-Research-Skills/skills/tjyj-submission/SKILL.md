@@ -31,6 +31,7 @@ Build two sets of author–year keys, from in-text citations and from the biblio
 - Check [blind files](../tjyj-anonymity/SKILL.md) and the guide’s four-person byline limit. For larger teams the guide suggests group authorship; the authors must resolve credit themselves.
 - Verify [AI disclosure](../tjyj-ai-disclosure/SKILL.md) and the [submission-time material inventory](../tjyj-replication/SKILL.md) separately. Do not mark either complete on the basis of manuscript text.
 - Direct the author to the journal’s online system. The copyright agreement (《论文著作权转让书》) requires the author’s own decision, but G item 6 treats choosing “不同意签署” as **withdrawing the submission** (“视为放弃向本刊投稿”). Tell the author this before they choose, and never tick the box for them. Distinguish an automated reply after upload from an editorial receipt after format screening.
+- Warn the author about impersonation. The editors’ notice of 2026-10-30 on the journal home page (read 2026-12-28) says people posing as the office e-mail authors about a “已发表论文质量复查” or “编委申请” to obtain fees or personal data. The journal runs no such review and charges nothing from submission to acceptance; its official site is `tjyj.cbpt.cnki.net/portal`.
 
 Return **blocking items**, **recommendations** and **not verified**, each keyed to a page or file. Report what the deterministic checker cannot see, especially the second language, both length scopes and actual author confirmations.
 

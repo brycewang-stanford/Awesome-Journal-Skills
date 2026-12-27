@@ -47,7 +47,8 @@ the soundness and strength of the analysis. Pick technique by methodology:
 
 - Every assumption used is invoked explicitly where the proof needs it.
 - Long proofs go to an **e-companion** (which must not be longer than the manuscript);
-  the main text keeps the key idea and a proof sketch.
+  the main text keeps the key idea and a proof sketch. In a Focused Technical paper, proofs
+  must stay in the paper itself.
 - Constants and rates are tracked, not hidden in "O(·)" when tightness is claimed.
 
 ## Methodology pushback patterns and the OR fix

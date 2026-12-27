@@ -17,7 +17,7 @@ description: Use when responding to a revise-and-resubmit or referee report for 
 Unlike journals where revisions are textual, an ExpEcon R&R often requires **collecting new data** — an added control treatment, more matching groups for power, or a robustness condition. Plan the response around that fact.
 
 1. **Triage every comment** into: (a) **new data needed** (new treatment / more sessions), (b) **re-analysis** (correct inference unit, MHT correction, new test), (c) **clarification** (already in the paper, surface it), (d) **respectful disagreement** (with evidence). Most letters are mostly (b)–(c); isolate the (a) items because they set the timeline and budget.
-2. **Address the gate concerns first and decisively.** A deception worry is existential: either prove the procedure is not deception under the ESA definition, or re-run without it — there is no middle path. A power/unit concern: re-analyze at the session/matching-group level and report MDE; if truly underpowered, run additional sessions rather than argue.
+2. **Address the gate concerns first and decisively.** A deception worry is existential: either prove the procedure is not deception (withholding, not misstating), or re-run without it — there is no middle path. A power/unit concern: re-analyze at the session/matching-group level and report MDE; if truly underpowered, run additional sessions rather than argue.
 3. **For each new-data request, decide and justify.** Run it if it sharpens identification or power; if not, explain precisely why the existing design already answers the question (and offer a cheaper analysis that addresses the underlying worry). Never silently ignore a request for a treatment.
 4. **Re-deposit the package.** New sessions mean updated data, instructions, and z-Tree/oTree code in the repository; keep the replication deposit in sync with the revised paper.
 
@@ -27,7 +27,7 @@ Unlike journals where revisions are textual, an ExpEcon R&R often requires **col
 |-----------------|------------------|------|
 | "Add a control treatment that isolates X" | usually run it — it is the cleanest answer | new sessions |
 | "Underpowered / wrong inference unit" | re-analyze at group level; add sessions if MDE not met | re-analysis ± data |
-| "Could be deception / demand effects" | prove non-deception per ESA definition, or re-run | possibly fatal |
+| "Could be deception / demand effects" | prove non-deception from the instructions, or re-run | possibly fatal |
 | "Comprehension/confusion confound" | report pass rates; re-analyze excluding failers | re-analysis |
 | "Why not JEBO/GEB?" | sharpen the methods contribution in framing | text only |
 | "More structural estimation" | add if it identifies a parameter; else decline with reason | analysis |

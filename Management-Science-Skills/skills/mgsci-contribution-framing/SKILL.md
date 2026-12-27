@@ -24,7 +24,7 @@ Write the contribution on three axes:
 
 ## Make the fit case explicit
 
-Because ambiguous-fit papers are discussed across the editorial team and many are redirected, frame the contribution so the home **Department** is obvious *and* the cross-department payoff is stated. If your result speaks to operations *and* finance, or to a behavioral mechanism *and* a market outcome, say so — that breadth is the argument for Management Science over Operations Research, M&SOM, or Marketing Science.
+Because the Department Editor you name first screens the paper for fit and may pass it to a better-suited one, frame the contribution so the home **Department** is obvious *and* the cross-department payoff is stated. If your result speaks to operations *and* finance, or to a behavioral mechanism *and* a market outcome, say so — that breadth is the argument for Management Science over Operations Research, M&SOM, or Marketing Science.
 
 ## Calibrate magnitude honestly
 

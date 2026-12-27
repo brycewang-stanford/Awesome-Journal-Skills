@@ -70,7 +70,7 @@ conditions may withdraw the paper for revision elsewhere.
 
 The '27 cycle allows roughly eleven weeks from notification (March 16, 2027) to the
 final paper (June 3, 2027); in the '26 cycle the artifact deadline landed in the middle
-of that window (the '27 artifact dates are 待核实). A workable split for a conditional
+of that window (the '27 artifact dates are not published). A workable split for a conditional
 accept:
 
 - **Week 1** — decode the mandate list with all coauthors; send the shepherd a scoped

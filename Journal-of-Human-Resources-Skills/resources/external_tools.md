@@ -93,15 +93,16 @@ published work and may require comparative estimation and sensitivity tests.
 | Item | Note |
 |------|------|
 | Submission portal | http://jhr.msubmit.net — do NOT email the editor/office directly |
-| Submission fee | Nonrefundable; $175 on the live Authors page ($150 in the Sept-2024 PDF) — verify before paying; hardship exemption may be requested |
+| Submission fee | Nonrefundable; $175 (Authors page, verified 2026-12-27; it was $150 until August 2025); hardship exemption may be requested |
 | Length | Page-count limit (40 pp incl. refs/tables/figs; 50 if double-spaced), not word count |
+| AI disclosure | Disclose any and all AI use in the study and manuscript at submission (Editorial Policies, July 2025) |
 | Review | Single-anonymous; fast desk-reject possible without outside review |
 | Replication deposit | Required for accepted papers; CC0 in ICPSR/Dataverse/institutional repo |
 | Publisher | University of Wisconsin Press (IRP, UW-Madison) |
 
 ## 8. Cautions
 1. **Scope first.** JHR is empirical microeconomics, NOT "HR management." Out-of-scope (management/personnel) papers are desk-rejected and the fee is **not refunded**. Confirm fit before paying.
-2. **Verify volatile specifics** (Editor, fee amount, page limit, deposit rules) on the official page — they change; the Editor changes on 2026-07-01.
+2. **Verify volatile specifics** (Editor, fee amount, page limit, deposit rules) on the official page — they change.
 3. **Respect data licenses**; restricted data (FSRDC, CMS/ResDAC, registry data) require formal access and IRB/disclosure review (disclose IRB status per author).
 4. **Match estimator to design** — plain TWFE on staggered timing is a known pitfall.
 5. **Build the CC0 package as you go**, not at the end; resolve any proprietary-data waiver at the time of initial submission.

@@ -16,7 +16,7 @@ description: Use when drafting the response to a Human Relations (HR) R&R after 
 
 ## Mindset for an HR revision
 
-HR review is **developmental and theory-first**. Reviewers and the handling editor (under Co-Editors-in-Chief **Smriti Anand and Penny Dick**, 检索于 2026-06；以官网为准) took the idea seriously; the winning posture is **gracious, responsive, and intellectually serious**. The central question they will ask is "did the *theoretical contribution mature*?" — consistent with HR's gate of a "unique and substantive theoretical contribution." A letter that reads as a checklist of mechanical robustness additions — adequate at some quantitative-leaning venues — will underperform here if the theoretical insight and the social-relational argument have not sharpened.
+HR review is **developmental and theory-first**. Reviewers and the handling editor (under Co-Editors-in-Chief **Smriti Anand and Penny Dick**, 检索于 2026-06；以官网为准) took the idea seriously; the winning posture is **gracious, responsive, and intellectually serious**. The central question they will ask is "did the *theoretical contribution mature*?" — consistent with HR's demand for "a strong theoretical and/or empirical contribution." A letter that reads as a checklist of mechanical robustness additions — adequate at some quantitative-leaning venues — will underperform here if the theoretical insight and the social-relational argument have not sharpened.
 
 ## Structure of the response
 

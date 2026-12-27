@@ -111,5 +111,5 @@ theory, empirical work, or practice. Do not overclaim.
 - Numbered in its own series (Table IA.1, Figure IA.1, ...), self-contained, matching the main text's reporting conventions.
 
 ## Replication package (JFE data-and-code-sharing policy)
-- For papers originally submitted on/after 1 July 2021: **code and non-proprietary data are mandatory** at acceptance, deposited to **Mendeley Data** (or a domain repository) and linked from ScienceDirect.
+- For accepted papers: **code and non-proprietary data are mandatory**, deposited to **Mendeley Data** (or a domain repository) and linked from ScienceDirect.
 - Document the access path for restricted data (CRSP, Compustat, etc.); request any exemption in the **cover letter** of the initial submission.

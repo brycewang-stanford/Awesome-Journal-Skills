@@ -39,19 +39,21 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Research Articles are tightly length-limited (3,000 words of main text): the advance must be stated and validated in a compact narrative. The extended online format allows up to 6,000 words if the cover letter justifies it.
 - The opening paragraph must frame the scientific problem broadly and state the advance in one sentence accessible to a physicist reading a biology paper and vice versa.
 - Science uses a single-paragraph unstructured abstract of 125 words or less, without citations or abbreviations; the abstract itself is a critical triage document — editors and readers outside the field rely on it heavily.
-- The `science-skills` pack also prepares a one-sentence summary, but the official pages checked did not confirm that it is required at initial submission.
+- Science's manuscript instructions do not ask for a one-sentence summary (archive copies of 2025, read 2026-12-28); the `science-skills` pack keeps it only as an optional drafting aid.
 - Main display items (3 to 5; up to 6 in the extended format) must tell the story; Supplementary Materials accommodate validation and protocols but should not carry results essential to the main claim.
 - Main-text references are limited to about 50 (up to 100 in the extended format); citation choices signal field positioning.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Official author guidelines: https://www.science.org/content/page/science-information-authors and https://www.science.org/content/page/instructions-preparing-initial-manuscript (depth-pack source map verified 2026-11-23, through search renderings and 2025 archive copies because science.org refuses automated reads).
-- Verified essentials, as of that date:
+- Official author guidelines: https://www.science.org/content/page/science-information-authors and https://www.science.org/content/page/instructions-preparing-initial-manuscript (depth-pack source map verified 2026-11-23, policies 2026-12-28, through search renderings and 2025 archive copies because science.org refuses automated reads).
+- Verified essentials, as of those dates:
   - Research Article: main text at most 3,000 words, 3 to 5 display items, about 50 main-text references. Extended online format: up to 6,000 words, 6 display items, 100 references.
   - Abstract at most 125 words; title at most 96 characters including spaces.
   - Acknowledgments must carry Funding, Author contributions, Competing interests, and Data and materials availability. A cover letter is required.
-  - No required author charge on the subscription route (recorded 2026-06-23). Not verified: whether review is single- or double-anonymized, open-access charges, and the AI-use policy.
+  - Subscription journal: the editorial policies list no paid open-access option or APC. Color figures cost USD 650 for the first and USD 450 for each further one (author page, archive copy of 2025-08-08); confirm the amounts.
+  - Review is single-anonymized in effect: reviewers are not disclosed, and author names appear on the manuscript (https://www.science.org/content/page/science-information-reviewers, archive copy of 2025-08-03; the page does not use the term).
+  - AI: declare drafting, translation, or data-visualization editing in the Acknowledgments, and coding or analysis in the methods, with model name and version. Language editing needs no declaration; AI-made illustrative figures need the editor's agreement (https://www.science.org/content/page/science-journals-editorial-policies, archive copy of 2026-06-14).
 - For the full workflow install `science-skills` (the Science-Skills pack).
 - Re-check community repository expectations, and any field-specific reporting guidelines.
 - Re-check ethics/consent/registration requirements and AI-use disclosure.

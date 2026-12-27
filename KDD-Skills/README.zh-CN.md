@@ -21,7 +21,7 @@
 Datasets & Benchmarks / AI for Sciences 四个 track 的
 **Second Cycle（Cycle 2，开放中）** CFP、KDD 2027 FAQ、artifact badging 征集与组委会页面，
 以及 ACM Digital Library 的 proceedings 记录（KDD 2026 页面于 2026-07-08 读取，
-作为历史保留）。完整来源与所有 待核实 条目见
+作为历史保留）。完整来源、复查清单与仅剩的一条 待核实 见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## 已核验的 KDD 2027 锚点
@@ -30,7 +30,7 @@ Datasets & Benchmarks / AI for Sciences 四个 track 的
 |---|---|---|
 | 届次 | KDD 2027，2027-08-01 至 08-05，美国圣何塞 San Jose McEnery Convention Center（KDD 2026 已于 2026-08-09 至 13 在济州举行） | 每届变化 |
 | 投稿周期 | **Cycle 2（开放中）：abstract 2027-01-18、正文 2027-01-25**、rebuttal 2027-03-22 至 04-04、通知 2027-05-03、camera-ready 2027-05-17，均为 AoE 当日结束；Cycle 1（已截止）：abstract 2026-07-19、正文 2026-07-26、通知 2026-11-14 | 每周期 |
-| 投稿格式 | ACM 双栏，`\documentclass[sigconf,anonymous,review]{acmart}`，至多 8 页正文 + references + 不限页的可选 appendix；Research 双盲，ADS / D&B / AI4Sciences 单盲 | 每周期 |
+| 投稿格式 | ACM 双栏，`\documentclass[sigconf,anonymous,review]{acmart}`，至多 8 页正文 + references + 不限页的可选 appendix；Research 双盲，ADS / D&B / AI4Sciences 单盲（去掉 `anonymous` 选项） | 每周期 |
 | 每位作者投稿上限（Cycle 2） | Research **5**（Cycle 1 为 7；从未在顶级会议发表过的作者仅限 **1** 篇）、ADS 5、AI for Sciences 4、Datasets & Benchmarks 2 | 每周期 |
 | Proceedings 预算 | 共 12 页：9 页正文 + references 与 appendix 合计 3 页以内 | 每周期 |
 | ADS 门槛 | 必须量化 post-launch 表现，缺失即 desk reject | 每周期 |
@@ -39,8 +39,8 @@ Datasets & Benchmarks / AI for Sciences 四个 track 的
 | 平台 | OpenReview，全体作者 profile 须完整（近五年任职、DBLP、ORCID 等） | 每周期 |
 | 出版 | ACM DL；ACM Open 机构作者免 APC，其余作者 2027 年补贴后 APC 为 ACM/SIG 会员 500 美元、非会员 750 美元（可申请豁免） | 每年 |
 
-Blue Sky 征稿、注册费等无法在线核实的条目，在来源地图中一律
-标注 待核实，绝不臆测。
+Blue Sky 征稿与注册费官方尚未公布（2026-12-28 查看）；来源地图列出
+这些及其他需复查的条目，绝不臆测。
 
 ## Skills
 
@@ -94,7 +94,7 @@ Blue Sky 征稿、注册费等无法在线核实的条目，在来源地图中�
 ## Resources
 
 - [`resources/official-source-map.md`](resources/official-source-map.md)：全部官方
-  URL 与访问日期、已核验事实清单、待核实登记表。
+  URL 与访问日期、已核验事实清单、复查清单与 待核实 登记表。
 - [`resources/external_tools.md`](resources/external_tools.md)：各 track CFP、
   OpenReview group、ACM DL 入口与逐周期作者核查清单。
 - [`resources/exemplars/library.md`](resources/exemplars/library.md)：经 DOI 核验的
@@ -146,7 +146,7 @@ claude plugin install kdd-skills
   的盲审方式、rebuttal 机制与 ACM Open 条款都会随周期调整。
 - 给出任何与截稿相关的建议前，必须重开**指定 cycle 的指定 track** 的 CFP——在这个
   会议上，"KDD 的 CFP"这个说法天然歧义。
-- 来源地图中标注 待核实 的条目（Blue Sky 征稿、注册费），在向作者陈述前必须
+- 来源地图复查清单中的条目（Blue Sky 征稿、注册费），在向作者陈述前必须
   在线核实。
 - 若 CFP 页面与 OpenReview 公告冲突，以较新的 OpenReview 指示或 chair 直接沟通为准，
   并记录该冲突。

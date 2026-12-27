@@ -17,8 +17,8 @@ four structural facts that make ICDM strategy different from its ACM and SIAM si
    format; after acceptance it is **designated Regular or Short**. In 2026 both
    designations kept a ten-page limit, so "short" was a designation rather than a forced
    compression — but earlier editions shortened short papers, so check each cycle.
-4. **A new two-track split in 2026.** For the first time the edition runs an **Applied
-   Track (single-blind)** and a CCC-sponsored **Blue Sky Track** alongside the
+4. **A new Applied Track in 2026.** The edition adds an **Applied Track
+   (single-blind)**, and keeps a **Blue Sky Track** (CCC-sponsored in 2026), alongside the
    triple-blind Research Track — so the anonymity regime now depends on the track.
 
 Official basis checked on **2026-07-09**: the ICDM 2026 site (26th edition, Nov 12-15,
@@ -26,9 +26,9 @@ Official basis checked on **2026-07-09**: the ICDM 2026 site (26th edition, Nov 
 the CCC Blue Sky Track call, the IEEE ICDM awards roster, IEEE Xplore proceedings, and
 dblp. The host domain returned 403 to automated fetches on 2026-07-09, so facts were
 first verified through search renderings and cross-checked against dblp and the awards
-site; on **2026-11-24** the calls, important dates, author instructions and committee were
+site; on **2026-11-24** and again on **2026-12-27** the calls, important dates, author instructions and committee were
 **re-verified by direct fetch** (which removed a non-existent abstract deadline and
-confirmed the camera-ready date, chairs and checklist). The exact source map, the access-method note, and every fact left 待核实, are in
+confirmed the camera-ready date, chairs and checklist). The exact source map, the access-method note, and the one item left 待核实 (ICDM 2027 dates), are in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## Verified 2026-edition anchors
@@ -45,11 +45,12 @@ confirmed the camera-ready date, chairs and checklist). The exact source map, th
 | Submission extras | **Reproducibility checklist** at submission; no preprint posting/publicizing during review (earlier preprints may stay) | Per edition |
 | Rebuttal | **None** described in the 2026 calls | Per edition |
 | Publication | IEEE CS Press proceedings, indexed on IEEE Xplore and dblp; in-person presentation (online session with recorded backup only if unable to travel) plus a poster for every paper | Per year |
+| Registration (2026) | One author registration per paper: USD 1,000 (IEEE member) / 1,250 (non-member), reference amounts; non-refundable | Per edition |
 | Chairs (2026) | General: Claudia Plant, Xiaochun Yang; PC: Danai Koutra, Xiaofeng Gao | Per edition |
 
 ICDM 2026 has met (November 12-15, Shenyang). No official ICDM 2027 site or call was found
-on 2026-11-24 (aggregators list Brisbane, unverified), so the 2026 rules stay the labelled
-prior; fees and any future rebuttal remain 待核实 in the source map.
+on 2026-12-27, so the 2026 rules stay the labelled prior. A University of Queensland page says
+Brisbane won the bid to host ICDM 2027; its dates remain 待核实.
 
 ## Skills
 
@@ -59,7 +60,7 @@ Routing and planning:
   plus the track fork (Research vs Applied vs Blue Sky), and neighbor routing to KDD,
   SDM, CIKM, WSDM, WWW, and the ML flagships from ICDM's June-deadline seat.
 - [`icdm-workflow`](skills/icdm-workflow/SKILL.md) — the single-deadline pipeline:
-  abstract-then-paper offsets, the long summer wait to the August notification, and the
+  backward offsets from the June paper deadline, the long summer wait to the August notification, and the
   branch for a short-paper acceptance.
 
 Building the paper:
@@ -105,7 +106,7 @@ Review phase and after:
 ## Resources
 
 - [`resources/official-source-map.md`](resources/official-source-map.md) — every official
-  URL with access date, the access-method note, the verified-facts list, and the 待核实
+  URL with access date, the access-method note, the verified-facts list, and the open-items
   register.
 - [`resources/external_tools.md`](resources/external_tools.md) — track calls, IEEE Xplore,
   the awards site, dblp, and per-edition author checks.
@@ -150,7 +151,7 @@ structured output format so results compose across skills.
   not the CFP: where any statement here conflicts with the current edition's official
   instructions, the official instructions win, always.
 - Facts are dated. Everything specific was checked on 2026-07-09 and re-verified on
-  2026-11-24 against the sources in the source map; unstable items (deadlines, fees, chairs, rebuttal mechanics) are phrased
+  2026-12-27 against the sources in the source map; unstable items (deadlines, fees, chairs, rebuttal mechanics) are phrased
   as edition-volatile or 待核实 rather than asserted.
 - No text here should be pasted into a paper. The worked example is fictional by design,
   and the exemplar library records positioning patterns, not reusable prose.
@@ -158,12 +159,12 @@ structured output format so results compose across skills.
 ## Maintenance notes
 
 - Every dated fact above is a **2026-edition anchor, not a rule**. ICDM re-sets tracks
-  (the Applied and Blue Sky tracks were new in 2026), review model per track, page
+  (the Applied Track was new in 2026), review model per track, page
   handling, short-paper mechanics, and any response policy between editions.
 - Before deadline-sensitive advice, reopen the **track-specific** call — Research and
   Applied now differ on anonymity, so "the ICDM CFP" is ambiguous at this venue.
-- Facts marked 待核实 (a future rebuttal window, the Applied camera-ready date conflict,
-  fees, ICDM 2027)
+- Facts marked 待核实 (the ICDM 2027 dates) and facts reset each edition (a future rebuttal
+  window, fees)
   must be verified live before being stated to an author as fact.
 - If a call page and an IEEE Xplore or committee page disagree, prefer the newer official
   instruction and record the conflict.

@@ -15,7 +15,7 @@ before finalizing.
 | Tier | 2027 constraint | Review status | Belongs here |
 |---|---|---|---|
 | Main part | ≤ 8 pages, UAI template | Read by everyone, judged on all four criteria | Claims, assumptions, method, key evidence, limitations |
-| Appendix | Unlimited, same PDF, after references | Part of the reviewed submission; consulted when reviewers verify | Full proofs, protocols, extra experiments, derivations |
+| Appendix | Unlimited, same PDF, after references | Same file as the paper, but reviewers "primarily base their assessment" on the main part | Full proofs, protocols, extra experiments, derivations |
 | Supplementary ZIP | ≤ 50 MB, separate upload | Explicitly optional for reviewers | Code, data, generators, logs, checkpoints |
 
 Between the main part and the references sits uncounted back matter. In 2027 that is the
@@ -23,8 +23,9 @@ mandatory AI-use statement; contributions and acknowledgements are optional and 
 at camera-ready.
 
 Two structural consequences follow. First, because the appendix travels inside the
-reviewed PDF, UAI has no "the reviewers never saw my proofs" excuse — but also no mercy
-for identity leaks buried on appendix page 30. Second, because the ZIP is officially
+reviewed PDF, your proofs are in front of the reviewers — but the 2027 instructions still
+ask for enough detail, proofs or proof sketches included, in the main part — and there is
+no mercy for identity leaks buried on appendix page 30. Second, because the ZIP is officially
 optional reading, nothing decision-critical may live only there.
 
 ## Placement heuristics

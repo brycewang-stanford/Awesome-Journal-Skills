@@ -22,7 +22,7 @@ Research. The series is open access, and no author-side publication fee is state
 PMLR pages; registration is the cost to plan for. Recent anchors, useful for citing prior UAI work correctly
 and for knowing what your own entry will look like: UAI 2021 = PMLR v161, 2022 = v180,
 2023 = v216, 2024 = v244, 2025 = v286, 2026 = v337. The 2027 volume number is assigned by
-PMLR (待核实 until the volume page exists).
+PMLR; look it up once the volume page exists.
 
 ```bibtex
 @inproceedings{deshpande24a,
@@ -119,8 +119,8 @@ to Google Scholar, DBLP, and every future citation. Sweep these pairs:
       which PMLR renders from LaTeX — check the escaped form).
 - [ ] Author name spellings and diacritics ↔ each author's canonical publishing name;
       a dropped accent forks a Scholar profile.
-- [ ] Author order ↔ what the group actually agreed; camera-ready is the last cheap
-      moment to fix it.
+- [ ] Author list and order in the PDF ↔ the OpenReview record. Both were final at the
+      submission deadline (UAI 2027); acceptance does not reopen them.
 - [ ] Abstract in the form ↔ abstract in the PDF after final edits.
 - [ ] Repository URL in the paper ↔ the tagged release, not the moving main branch.
 - [ ] BibTeX self-entry drafted for your own website ↔ the volume's eventual format

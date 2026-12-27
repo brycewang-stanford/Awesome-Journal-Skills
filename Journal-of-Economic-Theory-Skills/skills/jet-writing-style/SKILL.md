@@ -13,8 +13,8 @@ description: Use when applying the Journal of Economic Theory (JET) house style 
 
 ## JET house style
 
-- **Typeset in LaTeX, Elsevier `elsarticle` class.** Source must be editable `.tex`; PDF is not
-  accepted as a source file. Use proper theorem environments (`amsthm`): Definition, Assumption,
+- **Typeset in LaTeX; Elsevier `elsarticle` is a safe default class, not a rule we found in the Guide.**
+  Source must be editable Word or `.tex`; PDF is not accepted as a source file. Use proper theorem environments (`amsthm`): Definition, Assumption,
   Proposition, Lemma, Theorem, Corollary, Proof.
 - **Theorem-proof structure, not narrative-empirical.** Set up the environment and primitives, state
   assumptions, then results, then proofs (heavy ones to an appendix). The reader should be able to read
@@ -24,7 +24,7 @@ description: Use when applying the Journal of Economic Theory (JET) house style 
 - **References.** First submission can use any complete, consistent reference format. JET's proof-stage
   style is **name-year / author-year**; `elsarticle-harv` is the safest LaTeX default. **References
   cited in the abstract must be given in full.** Keep **unpublished results / personal communications
-  out of the reference list.**
+  out of the reference list** (the February 2024 Guide says they are "not recommended" there).
 - **Abstract / keywords / Highlights.** Keep the abstract to **250 words or fewer**, supply **1-7
   English keywords**, and include Highlights only if you can make **3-5 bullets** of **85 characters or
   fewer** each. The February 2024 Guide also asks for up to 6 JEL codes (current
@@ -94,7 +94,7 @@ that bounds it. Run this transformation on every hedge word in the abstract and 
 
 ## Anti-patterns
 
-- Submitting PDF source instead of `.tex`
+- Submitting PDF source instead of editable `.tex` or Word
 - Mixed reference styles, or abstract citations abbreviated to "et al."
 - Symbol reuse and notation drift between statement and proof
 - An empirical-paper voice (data-story framing) imposed on a theory result
@@ -102,7 +102,7 @@ that bounds it. Run this transformation on every hedge word in the abstract and 
 ## Output format
 
 ```
-【Format】elsarticle .tex, amsthm environments? [Y/N]
+【Format】editable .tex (elsarticle a safe default) or Word; theorem environments? [Y/N]
 【Notation】one symbol ↔ one object, body=proof? [Y/N]
 【References】author-year ready; abstract refs in full; no personal comms? [Y/N]
 【Metadata】≤250-word abstract; 1-7 keywords; Highlights compliant if used? [Y/N]

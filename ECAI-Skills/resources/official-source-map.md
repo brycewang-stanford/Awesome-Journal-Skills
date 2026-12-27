@@ -1,9 +1,10 @@
 # Official Source Map - ECAI
 
 Access date: 2026-07-09 (older editions); ECAI 2027 home, main-track call, PAIS call,
-Important Dates and author FAQ **re-verified 2026-12-27** by direct page loads
+Important Dates and author FAQ **re-verified 2026-12-27** by direct page loads; home page,
+main-track call, Important Dates and the IJCAI-ECAI 2026 committee pages read 2026-12-28
 
-**Edition status, checked 2026-12-27.** The live edition is **ECAI 2027**, a **standalone**
+**Edition status, checked 2026-12-28.** The live edition is **ECAI 2027**, a **standalone**
 ECAI and the **30th**: **Athens, Greece, 2-7 October 2027** (pre-conference 2-3 October at the
 School of Science, NKUA; main conference 4-7 October at the Megaron Athens International
 Conference Center), with the **15th PAIS**. Its **main-track call is published** (announced on
@@ -14,9 +15,10 @@ Dates page (source 17). The rules below and the rules block are ECAI 2027's.
 rebuttal 15-18 June and notification 15 July 2027. Those dates are **superseded**: all current
 pages give the abstract on **26 April** and the full paper on **30 April 2027**.
 
-**Not published yet (2026-12-27):** the ECAI 2027 LaTeX template ("will be published soon"),
+**Not published yet (2026-12-28):** the ECAI 2027 LaTeX template ("will be published soon"),
 the publisher and licence, the main-track submission site (opens 14 February 2027), the
-length limit of the author response, the journal track, registration fees, and the final
+length limit of the author response, the journal-track call (its AIJ/JAIR eligibility window, 15
+March 2026 – 30 June 2027, and the 16 July 2027 notification are on the Important Dates page), registration fees, and the final
 ORCID requirements.
 
 This map records the official and cross-check sources used for ECAI-specific facts in this
@@ -87,7 +89,8 @@ The Important Dates page lists the demo track under PAIS, while its own call
   purpose is to supply extra submission material.
 - **Resubmissions:** a revised version of a paper rejected in the previous 12 months from a
   double-blind archival conference must include one anonymised PDF with a 1-page cover letter,
-  the previous reviews and the previous submission.
+  the previous reviews and the previous submission (at most one previous conference, the most
+  recent; source 14, read 2026-12-28).
 - **Concurrent submission** is barred from the full-paper deadline to final notification.
   Non-anonymous preprints are allowed; actively promoting a submission on social media in ways
   meant to reveal its identity to reviewers results in desk rejection.
@@ -122,8 +125,9 @@ Roni Stern.
 | 14 | https://ecai2027.org/calls/main-track.html | ECAI 2027 main-track call: dates (23:59 AoE), length, template, abstract registration, submission limit, two-phase double-blind review, reciprocal reviewing, ethics, generative AI, supplement, resubmission document, policies, in-person rule, program chairs | re-verified 2026-12-27 |
 | 15 | https://ecai2025.org/call-for-papers/ | ECAI 2025 (28th, Bologna, 25-30 Oct 2025), the last standalone call: double-blind via the ECAI LaTeX template's `doubleblind` option, no acknowledgements at submission; at most 7 pages plus at most 1 extra page for references; English; abstract registration (around 100-300 words, plain text) required before the paper deadline; EasyChair submission; abstract 29 Apr, paper 6 May 2025, rebuttal 23-25 Jun 2025 (72 hours), notification 10 Jul 2025, camera-ready 26 Aug 2025; supplementary material (technical appendix, code, data) up to 50MB, not published; no links to web supplements; optional ethics statement; optional resubmission dossier; per-author cap of 8; generative-AI text only if documented, polishing allowed; one author registered by the early deadline; open-access IOS Press proceedings; programme chairs Inês Lynce and Aniello Murano | checked 2026-11-23 |
 | 16 | https://ecai2027.org/calls/pais-track.html | PAIS 2027 (15th) call: single-blind review; abstract 26 Apr, paper 30 Apr, notification 16 Jul 2027 (23:59 AoE); 7 pages plus 2 for references and ethics statement; ECAI 2027 template; same 5 / 3 submission limit; chairingtool submission link; chairs | checked 2026-12-27 |
-| 17 | https://ecai2027.org/important-dates.html | ECAI 2027 Important Dates, "All deadlines are 23:59 AoE": main track, PAIS, tutorials, workshops, journals, registration, camera-ready 27 Aug 2027 | checked 2026-12-27 |
+| 17 | https://ecai2027.org/important-dates.html | ECAI 2027 Important Dates, "All deadlines are 23:59 AoE": main track, PAIS, tutorials, workshops, journals (AIJ/JAIR eligibility window 15 March 2026 – 30 June 2027; notification 16 July 2027), registration, camera-ready 27 Aug 2027 | checked 2026-12-27; re-read 2026-12-28 |
 | 18 | https://tinyurl.com/3jjemw6f | ECAI 2027 author FAQ, a public Google document linked from the main-track call ("The Call for Papers above takes precedence if anything here differs"): 9 pages in total, resubmission PDF, author list fixed on 26 April 2027, reviewer nomination, AI use, ethics statement optional | checked 2026-12-27 |
+| 19 | https://2026.ijcai.org/conference-committee/ + https://2026.ijcai.org/program-committee/ | IJCAI-ECAI 2026 rosters: Conference Chair Francesca Toni, Program Chair Diego Calvanese, Local Arrangement Chairs Tanja Schultz, Frank Kirchner and Monika Michaelis, and the track chairs by name. Area chairs and SPC members are not listed. | 2026-12-28 |
 
 ## Verified facts used in skills
 
@@ -210,11 +214,11 @@ exception on record is IJCAI-ECAI 2026's USD 100 non-primary submission fee (sou
 - **Whether the edition is standalone (FAIA/IOS Press, `ecai.cls`, PAIS) or joint with IJCAI
   (IJCAI proceedings and format)** — this flips the publisher, template, page budget, and process.
 - All dates and AoE cutoffs; the exact page budget (7+1 in 2024/2025, 7+2 in 2026 and 2027).
-- Summary-reject and rebuttal mechanics; area-chair/SPC structure (**待核实** for 2026 rosters).
+- Summary-reject and rebuttal mechanics; area-chair/SPC structure (2026 rosters: source 19).
 - Supplementary-material and appendix allowances, artifact/reproducibility expectations.
-- Still open for ECAI 2027 on 2026-12-27 (**待核实**): template files, publisher and licence (do not
+- Not published for ECAI 2027 on 2026-12-28; recheck before the site opens: template files, publisher and licence (do not
   assume FAIA), the main-track submission system, response length, registration fees, camera-ready
-  page allowance and forms, final ORCID requirements, journal track.
+  page allowance and forms, final ORCID requirements, the journal-track call (dates: source 17).
 
 ## Machine-readable submission rules
 
@@ -225,7 +229,7 @@ python3 tools/venue_rules.py --check fails if the two disagree.
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "ECAI",
-  "verified": "2026-12-27",
+  "verified": "2026-12-28",
   "rules": {
     "main_text_pages_max": {"value": 7, "source": "https://ecai2027.org/calls/main-track.html", "note": "ECAI 2027 main track (PAIS 2027 has the same limit); overlength papers may be rejected without review"},
     "page_limit_includes_references": {"value": false, "source": "https://ecai2027.org/calls/main-track.html", "note": "ECAI 2027: up to 2 additional pages for references and, if needed, an ethics statement (9 pages in total)"},
@@ -233,11 +237,11 @@ python3 tools/venue_rules.py --check fails if the two disagree.
     "abstract_words_max": {"value": 300, "soft": true, "source": "https://ecai2027.org/calls/main-track.html", "note": "ECAI 2027: the registered abstract should normally be around 100-300 words, plain text; placeholders not permitted"},
     "keywords_required": {"value": true, "source": "https://ecai2027.org/calls/main-track.html", "note": "entered in the submission system with the abstract by April 26, 2027 AoE; no maximum published"},
     "keywords_max": {"value": null, "note": "not published yet for ECAI 2027"},
-    "template": {"value": "ECAI 2027 LaTeX template, double-blind option; files not published yet on 2026-12-27", "source": "https://ecai2027.org/calls/main-track.html"},
+    "template": {"value": "ECAI 2027 LaTeX template, double-blind option; files not published yet on 2026-12-28", "source": "https://ecai2027.org/calls/main-track.html"},
     "file_format": {"value": "PDF, self-contained", "source": "https://ecai2027.org/calls/main-track.html", "note": "ECAI 2027"},
     "language": {"value": "English", "source": "https://ecai2027.org/calls/main-track.html", "note": "ECAI 2027"},
     "portal": {"value": null, "note": "ECAI 2027 main-track submission site not published yet; it opens February 14, 2027. PAIS 2027 links chairingtool"},
-    "submission_fee": {"value": null, "note": "the ECAI 2027 call mentions none; not stated as of 2026-12-27"},
+    "submission_fee": {"value": null, "note": "the ECAI 2027 call mentions none; not stated as of 2026-12-28"},
     "anonymized_supplement_required": {"value": true, "source": "https://ecai2027.org/calls/main-track.html", "note": "supplement is optional, but must be anonymised if supplied (ECAI 2027 main track)"},
     "supplement_policy": {"value": "optional, up to 50 MB, anonymised; read at reviewers' discretion; no links that supply extra submission material", "source": "https://ecai2027.org/calls/main-track.html", "note": "ECAI 2027"},
     "preprint_policy": {"value": "non-anonymous preprints allowed; the submission must be anonymised; promoting it in ways intended to reveal its identity to reviewers results in desk rejection", "source": "https://ecai2027.org/calls/main-track.html", "note": "ECAI 2027"},

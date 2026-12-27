@@ -40,7 +40,7 @@ desk rejection). Make the audit trail mechanical:
 
 ```bash
 # LaTeX: generate the tracked-changes PDF from the submitted vs revised source
-latexdiff --type=CULINECHASE submitted/main.tex revised/main.tex > diff.tex \
+latexdiff --type=CULINECHBAR submitted/main.tex revised/main.tex > diff.tex \
   && latexmk -pdf diff.tex
 # Sanity: confirm the revision still respects CHI length norms after additions
 texcount -inc -sum revised/main.tex | tail -3

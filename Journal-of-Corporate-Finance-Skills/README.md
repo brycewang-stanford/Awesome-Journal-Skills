@@ -24,14 +24,14 @@ JCF imposes constraints that differ materially from a top-5 general-interest jou
 | Constraint              | JCF                                                                       | Implication                                                       |
 |-------------------------|---------------------------------------------------------------------------|------------------------------------------------------------------|
 | Scope                   | Empirical **and** theoretical **corporate finance**                       | A pure asset-pricing or accounting paper is off-fit              |
-| Format                  | Full-length **or** "shorter format" papers; **no fixed length** (待核实)  | A clean single result can go as a shorter paper                  |
+| Format                  | Full-length **or** "shorter format" papers; **no length limit stated**    | A clean single result can go as a shorter paper                  |
 | Submission system       | **Editorial Manager** via ScienceDirect                                   | Not Editorial Express or ScholarOne                              |
 | Fee                     | **US$340 non-refundable**, paid up front; no refund on desk reject        | Budget it; clearing the desk screen matters                      |
 | Review model            | **Single anonymized (single-blind)**; min. two reviewers                  | Do **not** anonymize the manuscript                             |
 | Desk policy             | **Active desk rejection** without full review                             | Contribution + identification must be legible on page one        |
 | Abstract                | **≤ 250 words**, no references; 1–7 keywords                              | A long or citation-heavy abstract reads as off-template          |
-| References              | **Author-date**; "your paper, your way" at first submission               | Any consistent style with full elements + DOIs; styled at revision |
-| Data policy             | **Elsevier Option C** (data-availability statement)                       | No JFE-Data-Archive-style mandatory archive (待核实)             |
+| References              | "Your paper, your way": any consistent style at submission               | Full elements + DOIs; journal style applied at proof stage       |
+| Data policy             | **Elsevier Option C** (data-availability statement)                       | No JFE-Data-Archive-style mandatory archive stated in the Guide  |
 | Perks                   | Free integrated **SSRN** preprint posting at submission                   | Optional immediate public preprint with DOI                      |
 
 Generic "scientific writing" or "econ writing" packs do not address these constraints. Volatile specifics (current editors, exact fee, abstract cap, data policy) change — **verify them on the official Guide for Authors**.
@@ -72,7 +72,7 @@ mkdir -p ~/.codex/skills && cp -R skills/jcf-* ~/.codex/skills/
 | `jcf-data-analysis` | WRDS-era panels, fixed effects, clustering, robustness |
 | `jcf-tables-figures` | Self-contained tables and event-study/CAR figures |
 | `jcf-contribution-framing` | A crisp "what's new and why it matters" that clears the desk screen |
-| `jcf-writing-style` | ≤250-word abstract, keywords, author-date references |
+| `jcf-writing-style` | ≤250-word abstract, keywords, consistent references |
 | `jcf-replication-and-data-policy` | Elsevier Option C data-availability statement and archive |
 | `jcf-review-process` | Single-anonymized model, two+ reviewers, declarations |
 | `jcf-submission` | Editorial Manager preflight, US$340 fee, declarations |
@@ -80,24 +80,24 @@ mkdir -p ~/.codex/skills && cp -R skills/jcf-* ~/.codex/skills/
 
 ---
 
-## Key JCF Facts (verified 2026-06-01; re-confirm on the official guide)
+## Key JCF Facts (verified 2026-06-21, fee, review and limits again 2026-11-24; re-confirm on the official guide)
 
 - **Publisher**: Elsevier. **Submission**: Editorial Manager, via the ScienceDirect "Submit your article" link.
 - **Fee**: US$340.00 non-refundable submission fee, paid during submission; not refunded on desk rejection.
 - **Review**: single anonymized (single-blind); minimum two reviewers; active desk-rejection policy.
 - **Abstract**: ≤ 250 words; 1–7 keywords; no references in the abstract.
-- **References**: author-date (Harvard); "your paper, your way" (consistent style) at first submission, full Elsevier styling at revision.
+- **References**: "your paper, your way" (any consistent style) at submission; the journal applies its style at proof stage. Author-date is what published JCF articles use, so it is a safe default.
 - **Data**: Elsevier "Research Data" Option C — state availability; deposit/cite code and data or explain why not.
-- **Co-Editors-in-Chief**: Kristine Hankins (University of Kentucky) and Heitor Almeida (University of Illinois at Urbana-Champaign); Co-Editors include Morten Bennedsen, Simi Kedia, Evgeny Lyandres, Xuan Tian, and Tracy Wang (re-verify the live roster — see source map).
+- **Co-Editors-in-Chief**: Kristine Hankins (University of Kentucky) and Heitor Almeida (University of Illinois at Urbana-Champaign); Co-Editors include Morten Bennedsen, R. Iyer, Simi Kedia, Evgeny Lyandres, Tracy Wang, and Alminas Žaldokas (board page read 2026-06-21; re-verify the live roster — see source map).
 - **Perk**: free integrated SSRN preprint posting at submission.
 
-Items that could not be fully verified (e.g., a hard length limit, a separate revision fee, the current APC) are marked **待核实** in [`resources/official-source-map.md`](resources/official-source-map.md) and are not treated as load-bearing.
+The Guide states no length limit and no separate revision fee; the full text read is the September 2023 edition, because the current page refuses automated reads. Items that still need a check in the live Guide are marked **待核实** in [`resources/official-source-map.md`](resources/official-source-map.md) and are not treated as load-bearing.
 
 ---
 
 ## Resources
 
-- [`resources/official-source-map.md`](resources/official-source-map.md) — every used fact, its official URL, and an accessed date (2026-06-01); unverified items marked 待核实.
+- [`resources/official-source-map.md`](resources/official-source-map.md) — every used fact, its official URL, and an accessed date (2026-06-21, later dates per row); unverified items marked 待核实.
 - [`resources/external_tools.md`](resources/external_tools.md) — data sources (Compustat/CRSP/SDC/DealScan), Stata/R/Python packages, and the design toolkit for empirical corporate finance.
 
 ---

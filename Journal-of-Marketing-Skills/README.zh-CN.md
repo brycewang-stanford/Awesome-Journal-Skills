@@ -30,7 +30,7 @@
 | 读者           | 学者、教育者、管理者、政策制定者、消费者、社会                    | 面向广义读者的"桥梁"定位，而非小众专家读物                  |
 | 数据立场       | "大帐篷"：实验、田野、问卷、访谈、观察、二手数据；欢迎**实证优先** | 无单一方法被优待；由现象主导                                |
 | 反增量主义     | 复制既有理论、或把已有发现套用到新情境，会被拒                    | 仅"新情境"不构成贡献                                        |
-| 方法定位       | 方法服务于实质问题；对"不必要的复杂分析"予以反制                  | 为建模而建模请投 Marketing Science / JMR                   |
+| 方法定位       | 方法服务于实质问题；不服务于问题的复杂分析是减分项                  | 为建模而建模请投 Marketing Science / JMR                   |
 | 统计报告       | 须报告真实 p 值、标准误**和**效应量                              | "p < .05" 阈值写法不合规                                    |
 | 篇幅           | 硬性 **50 页**上限，除网络附录外一切计入                          | 表、图、参考文献、印刷版附录均计入                          |
 | 透明度         | 在有条件录用时向 **JM Dataverse** 提交复现包                      | 数据+代码（或定性材料）处理主编可见、评审人不可见           |
@@ -120,7 +120,7 @@ jm-rebuttal
 ### 资源
 
 - [`resources/external_tools.md`](resources/external_tools.md) —— 营销研究数据（NielsenIQ / Circana / Prolific / Qualtrics / Sawtooth / 田野实验合作方）与分析软件（R lavaan / PROCESS / Stata reghdfe / DiD / 选择模型）
-- [`resources/official-source-map.md`](resources/official-source-map.md) —— 每条已核实事实背后的 AMA/SAGE/JM 官方链接（访问于 2026-06-20）与 live-check 项
+- [`resources/official-source-map.md`](resources/official-source-map.md) —— 每条已核实事实背后的 AMA/SAGE/JM 官方链接（首次访问于 2026-06-20，投稿规则于 2026-12-27 复核）与 live-check 项
 
 ---
 
@@ -131,7 +131,7 @@ jm-rebuttal
 | 核心贡献       | **实质性** + 管理相关性                | 方法导向的实证严谨           | 分析/计量建模                | 跨学科消费者理论                 |
 | 方法侧重       | "大帐篷"、实证优先                     | 测量、模型、方法             | 形式化/博弈论与结构模型      | 消费者行为实验/理论              |
 | 读者           | 管理者、政策、社会 + 学者              | 营销研究者                   | 建模者、分析师               | 消费者研究者（广义社会科学）     |
-| 所有者/出版方  | AMA / SAGE                            | AMA / SAGE                   | INFORMS                      | 牛津大学出版社 / ACR             |
+| 所有者/出版方  | AMA / SAGE                            | AMA / SAGE                   | INFORMS                      | 牛津大学出版社 / JCR 非营利法人（政策委员会）             |
 
 若你的论文以建模或方法推进为核心、而非实质性营销洞见，请投 **Marketing Science** 或 **JMR**；若是跨学科消费者理论，请投 **JCR**。
 

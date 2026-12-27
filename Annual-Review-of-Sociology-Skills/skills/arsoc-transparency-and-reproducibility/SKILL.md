@@ -40,7 +40,7 @@ Sociology reviews are rarely strict PRISMA systematic reviews, but a *near*-PRIS
 
 If the review contributes a meta-analysis or bibliometric study:
 
-- **Deposit data + code** in a public repository (OSF, Dataverse, Zenodo) so the synthesis is reproducible; cite the DOI. Annual Reviews asks for a data-availability statement in such cases and FAIR deposit in public databases.
+- **Deposit data + code** in a public repository (Dataverse, Zenodo) so the synthesis is reproducible; cite the DOI. Annual Reviews asks for a data-availability statement in such cases and FAIR deposit in public databases.
 - **State the protocol:** inclusion criteria, effect-size extraction, coding rules, weighting, heterogeneity and publication-bias diagnostics.
 - **Pool only commensurable studies** — never reduce qualitative or theoretical work to a spurious effect size (see `arsoc-tables-figures`).
 - **Make the coding reproducible:** a second coder could re-derive your study-level codes from your codebook.

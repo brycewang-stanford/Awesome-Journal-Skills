@@ -1,9 +1,10 @@
 # Official Source Map - ICCV
 
 Access date: 2026-07-08 (2025-cycle sources); ICCV 2027 call, dates and committee
-**re-verified 2026-12-27** by direct page loads of `iccv.thecvf.com`
+**re-verified 2026-12-27** by direct page loads of `iccv.thecvf.com`; the open items checked
+again on **2026-12-28**
 
-**Edition status, checked 2026-12-27.** The **ICCV 2027 Call for Papers is live** (posted
+**Edition status, checked 2026-12-28.** The **ICCV 2027 Call for Papers is live** (posted
 December 26, 2026 according to the site's announcements; source 17), with a full date chain
 (source 15). The **ICCV 2027 Author Guidelines are not**: the page the call links to for
 "complete dual submission guidelines and prior work policies" loads but reads "This document
@@ -85,7 +86,7 @@ paper** (in 2025 both were due the same day), and the clock is **AoE** (2025 use
 |---|---|---|---|
 | 1 | https://iccv.thecvf.com/Conferences/2025/CallForPapers | ICCV 2025 identity and scope; OpenReview as the submission venue. | 2026-07-08 |
 | 2 | https://iccv.thecvf.com/Conferences/2025/Dates | **ICCV 2025 only.** 2025 deadline chain: paper registration March 3, 2025; paper **and** supplementary submission March 7, 2025, 11:59pm HST; reviews released May 9, 2025; author rebuttals due May 16, 2025; main-conference paper decisions June 25, 2025, 11:59pm HST (all times Pacific/Honolulu). | re-verified 2026-11-23 |
-| 3 | https://iccv.thecvf.com/Conferences/2025/AuthorGuidelines | 8-page limit including figures and tables, extra pages for cited references only; papers not anonymized, not on the template, or over eight pages excluding references are rejected without review; one-page rebuttal PDF on the author-kit template, anonymous and without external links; anonymity rules including "do not cite your public codebase — say code will be made publicly available"; arXiv posting not an anonymity violation; media embargo until acceptance with removal as the sanction; GitHub documents not treated as publications under dual submission; optional supplementary material that reviewers are encouraged but not obliged to read, code encouraged but not required; author LLM policy — authors "may use any tools they find productive" but are responsible for misrepresentation, inaccuracy or plagiarism, and papers citing non-existent material are rejected, possibly without review. Still the newest published ICCV author guidelines. | re-verified 2026-12-27 |
+| 3 | https://iccv.thecvf.com/Conferences/2025/AuthorGuidelines | 8-page limit including figures and tables, extra pages for cited references only; papers not anonymized, not on the template, or over eight pages excluding references are rejected without review; one-page rebuttal PDF on the author-kit template, anonymous and without external links; anonymity rules including "do not cite your public codebase — say code will be made publicly available"; arXiv posting not an anonymity violation; media embargo until acceptance with removal as the sanction; GitHub documents not treated as publications under dual submission; optional supplementary material that reviewers are encouraged but not obliged to read, code encouraged but not required; author LLM policy — authors "may use any tools they find productive" but are responsible for misrepresentation, inaccuracy or plagiarism, and papers citing non-existent material are rejected, possibly without review. Supplementary PDFs have no formatting requirement; videos, proofs, extra figures and tables are allowed; a "supplementary file size limit" is mentioned but its value is not given. No limitations or ethics section is required. A dataset claimed as a contribution must be available by the camera-ready. Still the newest published ICCV author guidelines. | re-verified 2026-12-28 |
 | 4 | https://iccv.thecvf.com/Conferences/2025/ReviewerGuidelines | Reviewer-side rules: LLMs prohibited for writing reviews or meta-reviews (local or API); reviewers instructed on anonymity and arXiv. | 2026-07-08 |
 | 5 | https://iccv.thecvf.com/Conferences/2025/Changes | The 2025 process changes: single submission deadline for paper + supplementary (replacing the historical two-deadline scheme, shortening the decision timeline); every author required to review unless holding another role, with exemptions for those new to or outside the vision community; 25-submission cap per author with desk rejection of the excess; strict review-deadline enforcement (late reviewers face desk rejection of all authored papers); definition of highly irresponsible reviewing (one-sentence reviews, LLM-generated reviews, irrelevant reviews, reviews overlooking substantial parts of a paper). | 2026-07-08 |
 | 6 | https://iccv.thecvf.com/Conferences/2025/SubmissionCheckList | The official author-side submission checklist page for 2025. | 2026-07-08 |
@@ -100,7 +101,7 @@ paper** (in 2025 both were due the same day), and the clock is **AoE** (2025 use
 | 15 | https://iccv.thecvf.com/Conferences/2027 and https://iccv.thecvf.com/Conferences/2027/Dates | ICCV 2027 official site: Hong Kong Convention and Expo Center; meeting Sunday October 3 – Thursday October 7, 2027 (workshops/tutorials Oct 3–4, main conference Oct 5–7; the home page venue line says October 2–8); the full deadline chain in the table above; announcements dating the Call for Papers to December 26. | re-verified 2026-12-27 |
 | 16 | https://iccv.thecvf.com/Conferences/2027/Committees | ICCV 2027 organizing committee: General Chairs Gang Hua (Inspiren), Nuria Oliver (Data-pop Alliance), Walter Scheirer (University of Notre Dame); Program Chairs Derek Hoiem (UIUC), Adriana Kovashka (University of Pittsburgh), Philippos Mordohai (Stevens Institute of Technology), Marcus Rohrbach (TU Darmstadt), Ping Tan (HKUST), Jingyi Yu (ShanghaiTech University). | re-verified 2026-12-27 |
 | 17 | https://iccv.thecvf.com/Conferences/2027/CallForPapers | ICCV 2027 Call for Papers: topic list, dates, OpenReview group (https://openreview.net/group?id=thecvf.com/ICCV/2027/Conference), dual-submission window, submission-limit notice, mandatory reviewer service, publication and patent disclosure, LLM usage, contemporaneous work. States no page limit, template, anonymity wording, fee or rebuttal format. Links the IEEE submission policies (source 19). | checked 2026-12-27 |
-| 18 | https://iccv.thecvf.com/Conferences/2027/AuthorGuidelines | ICCV 2027 Author Guidelines: placeholder reading "This document is not yet available." | checked 2026-12-27 |
+| 18 | https://iccv.thecvf.com/Conferences/2027/AuthorGuidelines | ICCV 2027 Author Guidelines: placeholder reading "This document is not yet available." | checked 2026-12-28 |
 | 19 | https://conferences.ieeeauthorcenter.ieee.org/author-ethics/guidelines-and-policies/submission-policies/ | IEEE submission policies, linked from the ICCV 2027 call: multiple submission and prior publication, disclosure of AI-generated content in the acknowledgments section (editing and grammar help exempt but recommended), statement of ethics oversight and consent for human or animal subjects. | checked 2026-12-27 |
 
 ## Verified 2025-cycle facts used in the skills
@@ -156,12 +157,15 @@ paper** (in 2025 both were due the same day), and the clock is **AoE** (2025 use
   roughly 0.56% of submissions — consistent across community trackers and press,
   not re-read from an official statistics page.
 
-## Not found / cycle-volatile (待核实 every cycle)
+## Not stated, not yet published or open (2026-12-28; recheck each cycle)
 
-- ICCV 2025 camera-ready deadline, final-version page allowance and IEEE forms — not found.
-- Supplementary-material size caps and permitted file types for 2025.
-- ICCV 2025 attendance figures.
-- ICCV 2027, still unpublished on 2026-12-27: page limit and reference rule, author kit,
+- ICCV 2025 camera-ready: the 2025 Dates page lists no camera-ready deadline, and the 2025 Author
+  Guidelines state no final-version page allowance or IEEE form (read 2026-12-28).
+- ICCV 2025 supplement: the Author Guidelines mention a file size limit without its value and list
+  no permitted file types (source 3).
+- ICCV 2025 attendance: **待核实**. A web search on 2026-12-28 found no official figure; attendees'
+  own reports say about 7,000.
+- ICCV 2027, still unpublished on 2026-12-28: page limit and reference rule, author kit,
   anonymity and preprint wording, author-side LLM rule, rebuttal length and format,
   supplement size and file types, the per-author submission limit (promised by February 1,
   2027), reviewer guidelines and penalties, camera-ready page allowance, registration and
@@ -176,9 +180,9 @@ python3 tools/venue_rules.py --check fails if the two disagree.
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "ICCV",
-  "verified": "2026-12-27",
+  "verified": "2026-12-28",
   "rules": {
-    "main_text_pages_max": {"value": null, "note": "ICCV 2027 page limit not published yet (Author Guidelines 'not yet available' on 2026-12-27). ICCV 2025 allowed eight pages including figures and tables, excluding references, and rejected longer papers without review"},
+    "main_text_pages_max": {"value": null, "note": "ICCV 2027 page limit not published yet (Author Guidelines 'not yet available' on 2026-12-28). ICCV 2025 allowed eight pages including figures and tables, excluding references, and rejected longer papers without review"},
     "page_limit_includes_references": {"value": null, "note": "not published yet for ICCV 2027; ICCV 2025 allowed extra pages containing only cited references"},
     "review_mode": {"value": "double-blind", "source": "https://iccv.thecvf.com/Conferences/2025/AuthorGuidelines", "note": "ICCV 2025 rule (last published guidelines); the ICCV 2027 call does not restate it"},
     "portal": {"value": "OpenReview, group thecvf.com/ICCV/2027/Conference; enrollment March 4, paper March 11, supplement March 18, 2027 (all AoE)", "source": "https://iccv.thecvf.com/Conferences/2027/CallForPapers", "note": "ICCV 2027"},
@@ -188,8 +192,8 @@ python3 tools/venue_rules.py --check fails if the two disagree.
     "llm_policy": {"value": "ICCV 2027 call links the IEEE submission policies: AI-generated text, figures, images or code must be disclosed in the acknowledgments (system, sections, level of use); editing and grammar help is exempt but disclosure is recommended", "source": "https://conferences.ieeeauthorcenter.ieee.org/author-ethics/guidelines-and-policies/submission-policies/", "note": "ICCV-specific author rule for 2027 not published yet; ICCV 2025 allowed any tools, held authors responsible, and rejected papers citing non-existent material. The 2027 call bars reviewers and chairs from uploading submissions to services that save or train on them, and says the conference will use LLMs in selected parts of reviewing"},
     "required_statements": {"value": null, "note": "not published yet for ICCV 2027; ICCV 2025 listed none for the manuscript"},
     "conditional_statements": {"value": ["ai_use_disclosure"], "source": "https://conferences.ieeeauthorcenter.ieee.org/author-ethics/guidelines-and-policies/submission-policies/", "note": "only if the paper contains AI-generated content (IEEE policy linked from the ICCV 2027 call); keep the wording anonymous and confirm placement in the 2027 Author Guidelines"},
-    "submission_fee": {"value": null, "note": "not stated on the official pages as of 2026-12-27"},
-    "abstract_words_max": {"value": null, "note": "not stated on the official pages as of 2026-12-27"}
+    "submission_fee": {"value": null, "note": "not stated on the official pages as of 2026-12-28"},
+    "abstract_words_max": {"value": null, "note": "not stated on the official pages as of 2026-12-28"}
   }
 }
 ```

@@ -9,8 +9,10 @@ Decide the venue before drafting. PerCom — the IEEE International Conference o
 and Communications — is IEEE's flagship for **human-centric ubiquitous computing**: activity
 recognition, context-awareness, wearable and mobile sensing, and smart environments. Its papers are
 IEEE Xplore proceedings read for a **pervasive-computing contribution grounded in real human use**.
-A technically strong paper whose real lesson is about network protocols, low-power hardware, or a
-pure ML model is respected and then rejected as out of scope.
+The 2027 call also lists protocols and architectures for pervasive communications, battery-less
+systems, and AI methods as topics, but asks that impact be shown in pervasive computing and
+communications applications, and it desk-rejects papers that do not address the area. A strong paper
+whose lesson is only about networking, hardware, or an ML model usually has a better home elsewhere.
 
 ## The routing question that matters most
 

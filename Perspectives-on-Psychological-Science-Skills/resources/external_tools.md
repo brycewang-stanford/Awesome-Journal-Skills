@@ -19,7 +19,8 @@ reproducible meta-science** — not data collection.
 
 | Tool or source | Use |
 |----------------|-----|
-| **OSF (Open Science Framework)** | preregister the sampling frame + coding scheme; deposit coded data, coding manual, and scripts |
+| **OSF Registries** | preregister the sampling frame + coding scheme (no OSF project needed) |
+| **Zenodo / Dataverse / Figshare** | deposit coded data, coding manual, and scripts. Not OSF for a new deposit: no new OSF projects since 2026-11-16, and all become read-only after 2027-02-19 (https://www.cos.io/osf-changes, read 2026-12-28) |
 | **AsPredicted** | lightweight preregistration of a meta-science protocol |
 | **GitHub + Zenodo** | version analysis scripts; mint a citable DOI for the code release |
 | **metafor / meta / dmetar (R)** | effect-size pooling, heterogeneity, and bias diagnostics — only for a genuine meta-analysis with a superordinate message |
@@ -31,7 +32,7 @@ reproducible meta-science** — not data collection.
 
 | Tool or source | Use |
 |----------------|-----|
-| **APA Style (current edition)** | references, statistics, table/figure formatting (confirm edition on SAGE pages) |
+| **APA Style (7th edition)** | references, statistics, table/figure formatting (edition named in the APS submission guidelines, read 2026-12-28) |
 | **Reference manager (Zotero / EndNote)** | accurate, complete APA references; attribute ideas to originators |
 | **Diagramming tool** | the conceptual/framework figure — PoPS's signature exhibit |
 

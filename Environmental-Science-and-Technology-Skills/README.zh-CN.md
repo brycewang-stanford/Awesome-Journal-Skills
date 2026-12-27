@@ -40,7 +40,7 @@ ES&T 的约束不同于纯化学期刊或泛科学期刊：
 | 姊妹刊 | **ES&T Letters**——紧急、高影响力的短篇结果 | 按紧迫程度选刊 |
 
 易变的具体信息（确切字数上限与计数口径、投稿系统名称、盲审模式、现任编辑、指标、APC）会变化——
-未直接核实项在 [`resources/official-source-map.md`](resources/official-source-map.md) 中标记 **待核实**。
+各项的读取日期见 [`resources/official-source-map.md`](resources/official-source-map.md)。
 **请以官方页面为准。**
 
 ### 文章类型（字数上限已于 2026-11-24 复核）
@@ -135,7 +135,7 @@ est-revision-and-rebuttal
 ### 资源
 
 - [`resources/external_tools.md`](resources/external_tools.md) — 环境数据源（EPA / PubChem / NIST / MassBank / GenBank）、仪器与 QA/QC、迁移转化模型，及 R / Python / 可复现工具
-- [`resources/official-source-map.md`](resources/official-source-map.md) — 每条事实背后的 ACS / ES&T 官方 URL，未核实项标 待核实
+- [`resources/official-source-map.md`](resources/official-source-map.md) — 每条事实背后的 ACS / ES&T 官方 URL 及读取日期
 
 ---
 
@@ -143,7 +143,7 @@ est-revision-and-rebuttal
 
 - 不替你写出可直接投稿的稿件
 - 不模拟任何特定编辑或评审人的口味
-- 不臆断易变元数据（确切字数上限/计数口径、投稿系统名称、盲审模式、编辑、指标、APC）——请以官方页面为准；未核实项标 待核实
+- 不臆断易变元数据（确切字数上限/计数口径、投稿系统名称、盲审模式、编辑、指标、APC）——请以官方页面为准
 - 不替你判断你的工作是否具有环境意义——那是研究者的判断
 
 ---

@@ -9,16 +9,18 @@ description: Use when assembling the data and code package for a The Journal of 
 
 - The paper is empirical (or has simulations/experiments) and you are heading toward acceptance, or want to build the package early
 - An R&R or conditional acceptance asks you to prepare the data + code deposit
-- You need to write the README and a data-availability statement to JLE standard
+- You need to write the README and document how each dataset can be obtained
 - Some data are restricted (sealed court records, proprietary firm data) and you must plan the deposit around that
 
 ## Why this matters at JLE
 
 JLE's stated policy is to publish empirical/simulation/experimental papers **only if the data are clearly and precisely documented and readily available to any researcher for replication**, and authors of accepted papers must provide the **data, programs, and other computation details sufficient to permit replication, prior to publication** (检索于 2026-12-27；以官网为准; verify on journals.uchicago.edu/journals/jle/data-policy). This is a **pre-publication** requirement, not an acceptance-day formality. JLE does not run the AEA-style openICPSR pipeline; it says it does not review or test the code itself, and posts the materials on its own website; the obligation is documentation and availability — so build a package any researcher could re-run, and treat it as a gate, not a chore. Law-and-economics data raise distinctive access issues (court records, sealed cases, regulatory filings, proprietary market data) that you must plan for explicitly.
 
-## What the package must contain
+## What the package should contain
 
-| Component | Requirement |
+JLE's policy itself asks for the data set(s), the programs behind the final models, a description of how intermediate data were built, and a Readme PDF. The rest of this table is good practice that makes the package re-runnable.
+
+| Component | What to include |
 |-----------|-------------|
 | **Data files** | All data used to produce the results, documented; or, for restricted data, a precise access path |
 | **Analysis + transformation code** | Every script from raw legal/regulatory data → cleaned data → each table/figure |
@@ -79,7 +81,7 @@ The reproducibility obligation is the same in every row: someone who legitimatel
 
 ## Worked vignette (illustrative)
 
-A paper on judge assignment uses individual case records the court provides only under a data-use agreement. The author cannot redistribute them, so the package deposits: (i) all cleaning and analysis code; (ii) a documented access path (the court's data-request form, the DUA terms, the ~10-week wait); (iii) a synthetic case file with the same schema so `run_all` executes end-to-end and a verifier can confirm the logic; and (iv) the judge-leniency leave-out construction script. The hand-coded ruling-type variable ships with its coding manual and a 200-case inter-coder reliability table. Any researcher who obtains the records can reproduce every exhibit — the JLE standard.
+A paper on judge assignment uses individual case records the court provides only under a data-use agreement. The author cannot redistribute them, so the package deposits: (i) all cleaning and analysis code; (ii) a documented access path (the court's data-request form, the DUA terms, the ~10-week wait); (iii) a synthetic case file with the same schema so `run_all` executes end-to-end and a verifier can confirm the logic; and (iv) the judge-leniency leave-out construction script. The hand-coded ruling-type variable ships with its coding manual and a 200-case inter-coder reliability table. Any researcher who obtains the records can reproduce every exhibit.
 
 ## Output format
 

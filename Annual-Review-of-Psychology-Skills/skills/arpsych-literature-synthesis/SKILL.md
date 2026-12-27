@@ -27,7 +27,7 @@ Even a narrative review benefits from a near-systematic search you can describe:
 5. **Stopping rule** — saturation: new searches surface only papers already in the matrix.
 6. **Record the protocol** — terms, databases, dates, inclusion/exclusion — even for a narrative review; mandatory if you report a meta-analysis (→ `arpsych-transparency-and-reproducibility`).
 
-> Document the search *as you go*, not from memory afterward. ARPsych's transparency expectations and any meta-analytic component both depend on a search log you can reproduce (检索于 2026-06；以官网为准).
+> Document the search *as you go*, not from memory afterward. A defensible account of coverage and any meta-analytic component both depend on a search log you can reproduce.
 
 ## The evidence matrix (one row per study/finding)
 

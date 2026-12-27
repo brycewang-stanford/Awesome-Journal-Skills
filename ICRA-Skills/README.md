@@ -13,8 +13,8 @@ Official basis re-checked on **2026-12-27**: the ICRA 2027 (Seoul) call, registr
 and announcement pages, the ICRA 2026 (Vienna) call and final-submission pages, and the
 IEEE RAS policy, reviewer and RA-L pages. The `ieee-icra.org` and `ieee-ras.org` sites
 sometimes refuse scripted fetches; they were read as Wayback Machine snapshots (dates in
-the map) and then checked against the live pages. PaperPlaza was read directly. The full trail — including everything still marked
-待核实 — is in [`resources/official-source-map.md`](resources/official-source-map.md).
+the map) and then checked against the live pages. PaperPlaza was read directly. The full trail — including the items to
+recheck each cycle — is in [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## What makes ICRA different from its siblings
 
@@ -30,8 +30,8 @@ These venue mechanics, verified for the 2027 cycle, drive the advice in the skil
   January decision. Objections must be pre-answered in the paper, and the video
   attachment functions as the asynchronous rebuttal.
 - **The video is a first-class artifact.** Up to 180 seconds and 20 MB, uploaded
-  only in fixed windows (one of which closes *after* the paper deadline), watched
-  by reviewers before they read — with its own review-form field.
+  only in fixed windows (one of which closes *after* the paper deadline), often
+  watched by reviewers before they read.
 - **Tight page geometry, no appendix.** ICRA 2026 and 2027 allow 8 pages *total
   including references*, at submission and in the final version. There is no
   supplementary PDF; everything load-bearing lives in the body.
@@ -68,7 +68,7 @@ These venue mechanics, verified for the 2027 cycle, drive the advice in the skil
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Primary sources with URLs, access and snapshot dates, verified ICRA 2027 facts, and the explicit 待核实 list. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Primary sources with URLs, access and snapshot dates, verified ICRA 2027 facts, and the recheck-each-cycle list. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces plus five author-side verification passes (geometry, anonymity, video, evidence, timing). |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Five DOI-verified ICRA papers (2000-2018) across five topic lanes, with self-check questions and a venue-misattribution guard. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional slip-regrasping abstract and introduction rebuilt from demo-speak to the ICRA arc, before → after. |
@@ -144,7 +144,9 @@ ICRA-Skills/
   (RAS reviewer page). IEEE Xplore publication after eCF copyright transfer.
 - ICRA 2026 (June 1-5, 2026, Vienna) is over. Its final papers were due March 31, 2026,
   an extended deadline.
-- No official ICRA 2028 page was found as of 2026-12-27.
+- ICRA 2028: Rio de Janeiro, Brazil, May 15-19, 2028
+  ([RAS venue list](https://www.ieee-ras.org/conferences-workshops/fully-sponsored/icra/icra-venues-and-archive/),
+  read 2026-12-28). No ICRA 2028 site or call is published yet.
 - RA-L pathway: rolling submission, 6 pages including references (+2 at USD
   175/page), ~3-month first decision, conference presentation via transfer within
   270 days of acceptance (ICRA 2027 window: March 1 - December 31, 2026).
@@ -156,10 +158,10 @@ The pack keeps three classes of statement distinguishable:
 1. **Verified ICRA 2027 facts** — carry dates/caps and trace to a numbered row in
    the source map (e.g., the 8-page total, the video specs).
 2. **Reported facts** — found only in secondary renderings or aggregators and
-   labeled as such (e.g., historical acceptance rates).
-3. **Unverifiable-at-check-time items** — marked 待核实 and phrased as questions
-   (e.g., every ICRA 2028 date and rule, any extension of the ICRA 2027 final-paper
-   date).
+   labeled as such (the pack currently quotes no acceptance rate).
+3. **Not-yet-published items** — listed in the source map to recheck each cycle
+   (e.g., the ICRA 2028 deadline and rules, any extension of the ICRA 2027 final-paper
+   date). An item no official source could confirm is marked 待核实.
 
 If a skill ever presents class 2 or 3 material as class 1, treat it as a bug and
 fix it against the live official pages.

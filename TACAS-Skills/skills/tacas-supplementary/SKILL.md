@@ -33,7 +33,8 @@ tool-demonstration) **excludes references and a clearly marked end appendix**. C
 - Keep the **soundness claim, the core algorithm, and the headline comparison in the body** — they
   are decision-critical.
 - Full proofs, per-benchmark tables, and secondary material go to the **appendix** (at the end,
-  clearly marked) or a **supplementary website**, with explicit forward references.
+  clearly marked), with explicit forward references. A **supplementary website** was allowed by the 2026
+  TACAS page, but the 2027 call does not mention one; check the current call before relying on it.
 - Do not use the appendix or artifact to smuggle in a result that would not otherwise fit — an
   argument that only closes with out-of-body material reads as unreviewable. Appendices are read at
   the reviewer's discretion.

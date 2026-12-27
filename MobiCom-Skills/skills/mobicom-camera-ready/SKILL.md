@@ -1,6 +1,6 @@
 ---
 name: mobicom-camera-ready
-description: Use when preparing an accepted MobiCom paper for publication — de-anonymizing into the double-column final version, discharging every rebuttal and revision promise, completing ACM rights and metadata, coordinating the artifact-badge timeline, and planning the in-person presentation for the Austin program.
+description: Use when preparing an accepted MobiCom paper for publication — de-anonymizing into the double-column final version, discharging every rebuttal and revision promise, completing ACM rights and metadata, coordinating the artifact-badge timeline, and planning the in-person presentation for the Athens program (October 18-22, 2027).
 ---
 
 # MobiCom Camera-Ready
@@ -44,8 +44,11 @@ Continuing reviewers and readers hold you to the record. Before finalizing:
 
 ## Format holds at 12 double-column pages
 
-The final paper keeps the **double-column geometry** and the page discipline (the exact final
-page allowance and any extra-page option are 待核实 — confirm on the acceptance instructions).
+The final paper keeps the **double-column geometry** and the page discipline. The MobiCom 2027
+camera-ready page is not posted (checked 2026-12-28). In 2026 the final version could use **at most 13
+pages** including figures and tables, then unlimited references and appendices
+([2026 camera-ready page](https://www.sigmobile.org/mobicom/2026/camready.html)). Plan for 12 until
+the 2027 instructions say otherwise.
 Figures still count; references and appendices remain outside the body cap
 (`mobicom-supplementary`). Do not let de-anonymization (a longer author block, added
 acknowledgments) silently push the body over.
@@ -54,7 +57,7 @@ acknowledgments) silently push the body over.
 
 ```text
 Publication checklist (dates on the acceptance instructions; the 2027 camera-ready page was
-not yet published on 2026-11-24 — 待核实):
+not yet published on 2026-12-28):
   [ ] ACM eRights form completed; correct copyright/licensing selected
   [ ] title, authors, affiliations, abstract entered to match the PDF exactly
   [ ] ACM classification / keywords set
@@ -76,7 +79,10 @@ so a badge you earned actually appears on the published version.
 MobiCom 2027 is in **Athens, Greece, October 18-22, 2027**. By submitting, the authors agreed
 that **at least one author registers and attends to present**. The TPC picks a subset of papers
 for full talks; the rest give shorter **lightning talks followed by posters** — all accepted
-papers are equal. Registration fees and remote options are 待核实. Plan early:
+papers are equal. The 2027 registration page is not posted (checked 2026-12-28), and the
+CFP offers no remote option. In 2026 each main-track paper needed its own non-student author registration
+($1,200 ACM member / $1,400 non-member, early;
+[2026 registration page](https://www.sigmobile.org/mobicom/2026/registration.html)). Plan early:
 
 - Designate the presenter and confirm travel and registration against the program dates.
 - Build the talk around the **mechanism and its measured evidence**, the same arc as the

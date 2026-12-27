@@ -80,7 +80,7 @@ evidence.
 
 The Econometric Society Data and Code Availability Policy is strictly enforced for papers
 with empirical, experimental, **and/or simulation** results (verify current text and the
-role of the Data Editor; pure-theory papers may be exempt if requested at initial
+role of the Data Editor; papers with no such results are outside the policy; other exemptions must be requested at initial
 submission). The ES Data Editor runs a pre-acceptance reproducibility check; the README must
 be a **PDF** (Social Science Data Editors' template). Build the package as you go, not at the
 end.
@@ -114,9 +114,9 @@ end.
   50% of production cost — verify current amounts).
 - Main text **≤45 pages incl. references and appendices**; **Supplemental Appendix ≤25 pages**;
   abstract **≤150 words**; JEL codes optional.
-- **Supplemental Material** is a first-class component: full proofs, Monte Carlo, and
-  additional results live there (it does not count toward the 45-page limit).
-- Acceptance rate is low (~6–9%); long review times and multiple demanding rounds are normal;
+- The supplemental appendix holds non-essential additional results and robustness only; the paper
+  with its in-paper appendices (proofs of the main results) must be self-contained within 45 pages.
+- Acceptance rate is low (~5–9%, an estimate; ES publishes counts, not a rate); long review times and multiple demanding rounds are normal;
   the handling co-editor and referees read proofs closely; **conditional acceptance** precedes
   final acceptance, with the ES **Data Editor** running a reproducibility check at that stage.
 

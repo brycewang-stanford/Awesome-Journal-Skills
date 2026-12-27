@@ -106,6 +106,7 @@ Theory papers are evaluated on logical and formal soundness:
    a JEP-family journal or Psychological Science. Data here only motivate or constrain the theory.
 2. **Engage the rival models.** Reviewers are usually the rival modelers; cite their current, strongest form.
 3. **Share your model code.** For a computational model, prepare your own simulation/fitting code with a
-   README (this is the model's code, not a shared empirical-analysis pipeline; there is no dataset to deposit).
+   README (this is the model's code, not a shared empirical-analysis pipeline), and state in the paper whether it is
+   posted to a trusted repository (required for quantitative or simulation methods; submission guidelines).
 4. **Verify limits.** Length (15,000-word soft threshold), abstract, APA edition, and fees change —
    confirm on the current author page before you submit.

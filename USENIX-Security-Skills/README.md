@@ -8,11 +8,11 @@ threat-model-faithful evidence, assembling the 13-page-plus-appendices submissio
 surviving the two-cycle HotCRP review and shepherding process, and delivering the
 open-access camera-ready plus the two-phase artifact evaluation.
 
-Official basis first checked on 2026-07-08 and **re-verified 2026-11-24** by direct fetch
-of the USENIX Security '27 Call for Papers, the '27 Preliminary Call for Artifacts, the '27
+Official basis first checked on 2026-07-08 and **re-verified 2026-12-28** by direct fetch
+of the USENIX Security '27 Call for Papers (revised for Cycle 2 in December 2026), the '27 Preliminary Call for Artifacts, the '27
 symposium page and the '26 Call for Papers. The pack now describes **USENIX Security '27**
 (Denver, August 11–13, 2027); its Cycle 2 is the open door (registration Jan 19, papers
-Jan 26, 2027, AoE). The full trail, including everything still marked 待核实, is in
+Jan 26, 2027, AoE). The full trail, including the items not published yet, is in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## What makes USENIX Security different from its siblings
@@ -21,8 +21,8 @@ These venue mechanics, verified for the '27 cycles, drive most of the advice in 
 skills — and most of the mistakes made by authors arriving from other conferences:
 
 - **Two submission cycles a year, each a full HotCRP pipeline.** Every cycle opens with a
-  mandatory paper **registration** a week before the paper deadline (fixed title, authors
-  with ORCIDs, topics); an unregistered paper cannot be uploaded. Each author may submit at
+  mandatory paper **registration** a week before the paper deadline (title, authors
+  with ORCIDs, abstract, topics; no major change afterwards); an unregistered paper cannot be uploaded. Each author may submit at
   most **seven papers per cycle**, and a '27 Cycle-1 reject may not enter '27 Cycle 2. "When do we submit?" is a strategic choice, not
   a fixed date.
 - **Major Revision is gone.** Beginning '26 the venue retired the Invited-Major-Revision
@@ -39,7 +39,8 @@ skills — and most of the mistakes made by authors arriving from other conferen
   reject on ethical grounds, so disclosure expectations and IRB/human-subjects documentation
   for live-system work can still sink a technically sound paper.
 - **AI tools are allowed, fabrication is misconduct.** The '27 CFP permits AI assistance
-  but treats hallucinated references or invented results as grounds for desk rejection.
+  but treats hallucinated references or invented results as grounds for desk rejection. Since
+  Cycle 2 every submission needs an **AI Usage Statement** in the HotCRP form.
 - **Two-phase artifact evaluation with three independent badges** — Artifacts Available
   (mandatory), Artifacts Functional, and Results Reproduced (both optional, after finals).
 - **Open access, no author fee.** USENIX publishes proceedings and talk recordings freely
@@ -69,7 +70,7 @@ skills — and most of the mistakes made by authors arriving from other conferen
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Ten official sources with URLs and access dates; the access-method note; verified '27 facts and '26 history; the explicit 待核实 list. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Fourteen official sources with URLs and access dates; the access-method note; verified '27 facts and '26 history; the items to recheck each cycle. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces (HotCRP, CFP, Call for Artifacts, ethics, proceedings) plus the author-side verification passes to run before upload. |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Five verified USENIX Security '24 Distinguished Paper Award winners across five topic × evidence-shape lanes, with self-check questions and an anti-misattribution guide. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional certificate-pinning measurement abstract and introduction rebuilt to the USENIX Security bar, before → after. |
@@ -149,7 +150,7 @@ USENIX-Security-Skills/
   strongly encouraged · unlimited appendices at submission · **20 pages total** at
   camera-ready.
 - **Policies**: at most 7 papers per author per cycle · SoK papers solicited ("SoK: "
-  prefix), no Replication submissions in '27 · AI tools allowed, fabrication is misconduct.
+  prefix), no Replication submissions in '27 · AI tools allowed, fabrication is misconduct, AI Usage Statement mandatory from Cycle 2.
 - **History**: USENIX Security '26 (35th) met at the Baltimore Marriott Waterfront,
   August 12–14, 2026, under Elissa Redmiles and Ben Stock; its Ethics appendix was mandatory.
 - **Proceedings**: USENIX open access, no author fee.
@@ -162,9 +163,9 @@ distinguishable:
 1. **Verified '27-cycle facts** — carry dates/caps and trace to a numbered source in
    the source map (e.g., the 13-page body, the Jan 26, 2027 Cycle-2 deadline).
 2. **Reported facts** — found in secondary sources and labeled as such.
-3. **Unverifiable-at-check-time items** — explicitly marked 待核实 and phrased as questions
-   to resolve, never as facts (e.g., the '27 rebuttal format, the '27 presentation format,
-   the '27 Cycle-2 HotCRP URL).
+3. **Items not published yet** — listed in the source map to recheck each cycle and phrased as
+   questions to resolve, never as facts (e.g., the '27 presentation format and registration
+   fees).
 
 If you find any statement in the skills that presents class 2 or 3 material as class 1,
 treat it as a bug and fix it against the live official pages.
@@ -174,9 +175,9 @@ treat it as a bug and fix it against the live official pages.
 - Every date and cap above is a **cycle snapshot**; reopen the current
   `usenix.org/conference/usenixsecurity<NN>` pages and the per-cycle HotCRP site before
   giving deadline-sensitive advice.
-- Items that could not be verified live on 2026-11-24 are marked 待核实 in the source map —
-  notably the '27 rebuttal format, the '27 presentation format, and the '27 Cycle-2 HotCRP
-  URL. Do not state these as facts until confirmed.
+- On 2026-12-28 the '27 presentation format was undecided and the registration fees were not
+  posted. The call sets no rebuttal length or format; read the HotCRP instructions when the
+  window opens.
 - USENIX Security chairs rotate per edition and policy is re-set annually; treat
   editor-style continuity assumptions (carried over from journal packs) as errors here.
 - **Major Revision was retired for '26 and stays retired in '27** — if a skill or a memory

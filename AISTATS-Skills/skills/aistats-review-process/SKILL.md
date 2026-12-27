@@ -1,6 +1,6 @@
 ---
 name: aistats-review-process
-description: Use when explaining or planning around AISTATS peer review, OpenReview review release, author-reviewer discussion, reviewer volunteer expectations, reviewer confidentiality, decision criteria, meta-review dynamics, the statistician-heavy reviewer pool, and PMLR proceedings outcomes.
+description: Use when explaining or planning around AISTATS peer review, OpenReview review release, author-reviewer discussion, reciprocal-reviewer obligations, reviewer confidentiality, decision criteria, meta-review dynamics, the statistician-heavy reviewer pool, and PMLR proceedings outcomes.
 ---
 
 # AISTATS Review Process
@@ -55,8 +55,8 @@ process claims.
   comprehensive one.
 - Decision: the meta-review synthesizes; one unanswered correctness objection outweighs
   several resolved clarity complaints.
-- Reviewer-volunteer expectations for submitting authors have appeared in recent cycles;
-  confirm the current CFP rather than assuming either way.
+- Reciprocal reviewing is a 2027 rule (each submission nominates an author); reopen the CFP for
+  later cycles rather than assuming it carries over.
 
 ## Output format
 

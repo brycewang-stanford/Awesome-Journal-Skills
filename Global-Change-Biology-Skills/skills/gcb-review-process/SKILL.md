@@ -1,6 +1,6 @@
 ---
 name: gcb-review-process
-description: Use to understand how a Global Change Biology (GCB) manuscript is judged — high desk-rejection screening for scope and significance, single-anonymized peer review with at least two independent reviewers, and the decision categories. Sets expectations and informs preparation; it does not contact editors or predict outcomes.
+description: Use when you need to understand how a Global Change Biology (GCB) manuscript is judged — high desk-rejection screening for scope and significance, single-anonymized peer review with at least two independent reviewers, and the decision categories. Sets expectations and informs preparation; it does not contact editors or predict outcomes.
 ---
 
 # Review Process (gcb-review-process)
@@ -26,8 +26,8 @@ page before submission.
 2. **Expert peer review.** Single anonymized, with **at least two independent reviewers**, who assess
    mechanism, design, inference, uncertainty, and reproducibility. In 2023, 17% of reviewed manuscripts
    were accepted, with a decision after 52 days on average.
-3. **Reviewer access to data.** Reviewers may request access to data during evaluation — have the
-   archive/availability ready.
+3. **Reviewer access to data.** GCB does not require data at first submission, but be prepared in case a
+   reviewer asks — have the archive/availability ready.
 4. **Decision categories.** Accept (rare on first pass), **minor / major revision**, or **reject**;
    editors weigh reviewer assessments and fit.
 

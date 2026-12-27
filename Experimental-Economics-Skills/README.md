@@ -33,7 +33,7 @@ Manual use: start with [`skills/expecon-workflow/SKILL.md`](skills/expecon-workf
 ## Default Workflow
 
 ```text
-expecon-workflow → expecon-topic-selection → expecon-literature-positioning → expecon-identification → expecon-theory-model → expecon-robustness → expecon-tables-figures → expecon-writing-style → expecon-replication-package → expecon-referee-strategy → expecon-submission → expecon-rebuttal
+expecon-workflow → expecon-topic-selection → expecon-literature-positioning → expecon-theory-model → expecon-identification → expecon-robustness → expecon-tables-figures → expecon-writing-style → expecon-replication-package → expecon-referee-strategy → expecon-submission → expecon-rebuttal
 ```
 
 ## Skills

@@ -9,7 +9,7 @@ description: Use when deciding which jpube-* sub-skill to invoke next, or when s
 
 This is the router. It does not replace any specialized skill. It tells you **which jpube-* skill to use at the current stage** of a manuscript aimed at the *Journal of Public Economics* (JPubE).
 
-Default assumption: unless the user says otherwise, treat the target as JPubE — Elsevier's flagship field journal in **public economics / public finance**, founded in **1972 by Tony Atkinson** and currently edited by **Nathaniel Hendren (MIT)** and **Wojciech Kopczuk (Columbia)**. The journal covers the economic role of government — taxation, public expenditure, social insurance, redistribution, externalities, public goods, and fiscal policy — applying modern theory and quantitative methods to policy questions of interest to an international readership. Operational tells you are at JPubE and not a free top-5 generalist: a **US$165 submission fee** (US$82.50 for students; waived for Elsevier article-transfer submissions), submission via **Editorial Manager**, **single anonymized** review with a minimum of two reviewers, a **250-word abstract cap**, required highlights, **author-date** references, Elsevier **Option C** research-data routing, an optional **SSRN preprint**, and **one appeal per submission**. Live-check the official Guide for Authors before upload.
+Default assumption: unless the user says otherwise, treat the target as JPubE — Elsevier's flagship field journal in **public economics / public finance**, founded in **1972 by Tony Atkinson** and currently edited by **Nathaniel Hendren (MIT)** and **Wojciech Kopczuk (Columbia)**. The journal covers the economic role of government — taxation, public expenditure, social insurance, redistribution, externalities, public goods, and fiscal policy — applying modern theory and quantitative methods to policy questions of interest to an international readership. Operational tells you are at JPubE and not a free top-5 generalist: a **USD 250 submission fee** (student discount; waived for Elsevier article-transfer submissions), submission via **Editorial Manager**, **single anonymized** review with a minimum of two reviewers, a **250-word abstract cap**, required highlights, **author-date** references, Elsevier **Option C** research-data routing, an optional **SSRN preprint**, and **one appeal per submission**. Live-check the official Guide for Authors before upload.
 
 ## When to trigger
 
@@ -77,5 +77,5 @@ A user arrives with a clean event-study **DID = −0.06** on a benefit-reform ta
 ## Anti-patterns
 
 - **Do not** skip framing and jump to identification — JPubE referees judge the public-finance contribution first
-- **Do not** budget zero for the **US$165** fee (it is real, unlike many free generalist journals) unless you are transferring within Elsevier
+- **Do not** budget zero for the **USD 250** fee (it is real, unlike many free generalist journals) unless you are transferring within Elsevier
 - **Do not** let `jpube-rebuttal` draft a letter before the revised manuscript exists, and do not waste the single allowed appeal on a weak case

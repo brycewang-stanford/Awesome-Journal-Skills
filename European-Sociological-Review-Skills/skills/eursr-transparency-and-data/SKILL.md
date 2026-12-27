@@ -30,7 +30,8 @@ of the instructions; treat specifics as volatile.
 - **Statement at first submission**: the package itself is not required then and is not part of review, but
   authors "must clearly state in their initial submission that they either meet this standard or claim an
   exemption". An anonymized package link for reviewers is welcome but optional.
-- **Where it goes**: a third-party repository such as OSF, Dataverse or a CESSDA archive, linked from the
+- **Where it goes**: a third-party repository such as Dataverse or a CESSDA archive (ESR also names OSF, which
+  accepts no new projects since 2026-11-16), linked from the
   DAS on the title page. The published article carries the DAS in the endmatter under "Data availability".
 - **Exemption**: research using qualitative data (interviews, participant observation) is not required
   to submit a replication package.
@@ -46,7 +47,7 @@ of the instructions; treat specifics as volatile.
 - **Archive the harmonization/recoding code** (ISCED/CASMIN, ISCO/ISEI/EGP) — it is part of the result.
 - **README** documenting data sources and versions, run order, expected outputs, runtime, and any
   access restrictions.
-- Deposit in a citable third-party repository (ESR names OSF, Dataverse and CESSDA archives such as GESIS)
+- Deposit in a citable third-party repository (ESR names Dataverse and CESSDA archives such as GESIS)
   and link it in the DAS.
 
 ## Transparency posture by data type (ESR)
@@ -110,12 +111,12 @@ redistributed and how to obtain it — exactly what ESR's mandate expects.
 【Initial submission states】standard met / exemption claimed? [Y/N]
 【Package contents】master script + data/access path + harmonization code + seeds + README? [Y/N]
 【Restricted data handled】code shared + documented access route? [Y/N]
-【Policy check】current ESR DAS + replication wording/dates confirmed? [Y/N/待核实]
+【Policy check】current ESR DAS + replication wording/dates confirmed? [Y/N/需复核]
 【Next】eursr-review-process
 ```
 
 ## Supplementary resources
 
-- [`../../resources/external_tools.md`](../../resources/external_tools.md) — repositories (OSF / Zenodo / GESIS), reproducibility tooling
+- [`../../resources/external_tools.md`](../../resources/external_tools.md) — repositories (Dataverse / Zenodo / GESIS), reproducibility tooling
 - [`../../resources/code/`](../../resources/code/) — master-script + pinned-version skeleton to base the package on
 - [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — ESR Data Availability + replication policy and effective dates

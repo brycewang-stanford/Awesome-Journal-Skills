@@ -20,8 +20,8 @@ python3 ../../../shared-resources/ml-conference-methods/code/check_repro_package
     /path/to/anonymous-artifact-mirror
 ```
 
-The checker verifies generic package hygiene (README/manifest presence, obvious
-identity leaks, structure). Treat a pass as necessary, never sufficient.
+The checker only looks for a README, an environment file, a run script, and a config
+directory; it does not look for identity leaks. Treat a pass as necessary, never sufficient.
 
 ## What the generic kit cannot check — do these by hand
 

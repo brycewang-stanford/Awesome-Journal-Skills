@@ -44,8 +44,9 @@ deadline (August 16 → September 9 in 2026).
 
 ## The no-rebuttal posture
 
-- Historically ICDM has **no author-response window**; whether the current edition adds one is
-  待核实 (see `icdm-author-response`). Assume none when planning.
+- Historically ICDM has **no author-response window**, and the 2026 Research and Applied Track calls
+  describe none (read 2026-12-27; see `icdm-author-response`). Assume none when planning, and recheck
+  each cycle.
 - This makes the submitted PDF and cited artifact your *only* argument. Every likely reviewer
   question — baseline fairness, leakage, variance, scale — must be pre-answered on the page.
 - A weakness "left for the rebuttal" is a weakness left unaddressed.
@@ -54,7 +55,8 @@ deadline (August 16 → September 9 in 2026).
 
 ```text
 1. Find the decision line: Accept / Accept-as-Short / Reject.
-2. If Accept-as-Short, read reviews for WHAT to cut vs keep - the mechanism stays.
+2. If Accept-as-Short, check the page limit (ten in 2026); only if the call shortens Short
+   papers, read reviews for WHAT to cut vs keep - the mechanism stays.
 3. Cluster review concerns: correctness, baselines, novelty, scale, clarity, validity.
 4. Separate factual misreadings (fixable in camera-ready framing) from real gaps
    (need new experiments -> next venue).
@@ -64,7 +66,7 @@ deadline (August 16 → September 9 in 2026).
 
 ## Vignette: reading an Accept-as-Short correctly
 
-A paper comes back "accepted as a short paper": reviewers found the mechanism novel but felt one
+In an edition that shortens Short papers (2026 did not), a paper comes back "accepted as a short paper": reviewers found the mechanism novel but felt one
 of three experiments was under-developed. The wrong read is disappointment; the right read is a
 scoping instruction. The team keeps the mechanism and its strongest experiment in the short body,
 moves the two weaker experiments and all protocol detail to the cited repository, and ships a

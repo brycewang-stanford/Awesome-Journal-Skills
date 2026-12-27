@@ -1,6 +1,6 @@
 ---
 name: psci-submission
-description: Use when running the final pre-submission preflight for Psychological Science via Manuscript Central — word-format compliance, the 150-word structured abstract, APA 7th-edition style, anonymization, the Research Transparency Statement, and open data/materials with DOIs. Final checks; it does not draft content.
+description: Use when running the final pre-submission preflight for Psychological Science via Manuscript Central — word-format compliance, the 150-word abstract, APA 7th-edition style, anonymization, the Research Transparency Statement, and open data/materials with DOIs. Final checks; it does not draft content.
 ---
 
 # Submission Preflight (psci-submission)
@@ -26,13 +26,14 @@ official page first.
   references**.
 - **Abstract:** **150 words**, stating **sample sizes, participant populations, and design limitations**;
   **five to seven keywords** directly under it (APS Manuscript Structure page).
-- **Style:** **APA 7th edition**; **tables/figures embedded** in the text.
+- **Style:** **APA 7th edition**; **tables/figures embedded** in the text (they may sit at the end
+  of the manuscript at initial submission; accepted manuscripts must embed them).
 - **Open science (since 1 Jan 2024):** **open data + materials required** (justified case-by-case
   exemptions); **Research Transparency Statement** between Intro and Methods, now also carrying
   **conflicts of interest, funding, AI use and ethics**; **DOIs** for shared content; preregistration
   reported and weighed; online samples need a bot/AI-response screening statement in the Method.
 - **Types:** Research Article; Registered Reports (Stage 1/2; intro and discussion ≤ 1,000 words
-  each); RR with Existing Data; Commentary / Reply (≤ 1,000 words, ~20 references, one figure or table).
+  each); RR with Existing Data (no prior access to the data); Commentary / Reply (≤ 1,000 words, ~20 references, one figure or table).
 
 ## Preflight checklist
 
@@ -40,11 +41,11 @@ official page first.
 - [ ] Intro + Discussion (+ footnotes/acks/appendices) **≤ 2,000 words combined**
 - [ ] Method + Results readable (≤ ~2,500 words)
 - [ ] Abstract **150 words**: sample sizes + populations + design limitations; 5–7 keywords below it
-- [ ] ~40 references; APA 7th edition; tables/figures **embedded** near discussion
+- [ ] ~40 references; APA 7th edition; tables/figures **embedded** near discussion (required from revision on)
 
 ### Anonymization (for review)
 - [ ] No author names/affiliations in the manuscript
-- [ ] Repository / preregistration links **anonymized** (e.g., OSF anonymized view)
+- [ ] Repository / preregistration links **anonymized** (e.g., Dataverse Anonymous Preview URL, Figshare private link, OSF Registries anonymized view-only link)
 - [ ] Identifying file metadata stripped
 
 ### Open science
@@ -70,7 +71,7 @@ Method+Results: 2,310 words → PASS (readable, < ~2,500)
 Abstract:   148 words; states N = 240 and N = 300, undergraduate + online
             adult samples, and the single-culture limitation → PASS
 Exhibits:   2 figures (dot + 95% CI), embedded near first mention, APA 7th → PASS
-Anonymize:  no names; OSF anonymized-view links; PDF metadata stripped → PASS
+Anonymize:  no names; anonymized repository links; PDF metadata stripped → PASS
 Open sci:   data + materials + scripts each have a DOI; Transparency
             Statement sits between Intro and Methods → PASS
 Stats:      every primary result carries d and a 95% CI; SESOI-based power → PASS
@@ -83,8 +84,8 @@ Verdict:    ready to upload to Manuscript Central.
 |---------|-----------|-----------|
 | Combined Intro+Discussion 2,150 words | word-format check | move a Discussion paragraph to supplement; tighten |
 | Abstract 165 words, no limitation stated | abstract check | cut to 150; add one design-limitation clause |
-| Exhibits collected at end | placement check | embed each near its first discussion |
-| OSF link shows author name | anonymization check | switch to anonymized view before upload |
+| Exhibits still at the end in a revision | placement check | embed each near its first discussion |
+| Repository link shows author name | anonymization check | switch to an anonymized link before upload |
 | "Data on request" instead of a DOI | open-science check | deposit and mint a persistent identifier |
 
 > Volatile specifics (exact word counts, abstract length, accepted categories, current editor) change.
@@ -116,7 +117,7 @@ it lists as *not checked* still needs the manual items below.
 
 - Submitting over the 2,000-word combined budget
 - Abstract missing sample sizes/populations/limitations or over 150 words
-- Tables/figures at the end instead of embedded
+- Tables/figures at the end instead of embedded in a revision or accepted manuscript
 - Missing or non-anonymized open-science links during masked review
 - No Research Transparency Statement
 

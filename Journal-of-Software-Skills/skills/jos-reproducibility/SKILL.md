@@ -6,7 +6,7 @@ description: 当你要为投向《软件学报》(Journal of Software, JOS) 的�
 # 《软件学报》可复现性与实验可重复 (Journal of Software Reproducibility)
 
 《软件学报》(Journal of Software, JOS) 的软件学科审稿人越来越看重结果能否被他人重复。虽然
-本刊尚无公开的强制 artifact 评审轨道（现状 **待核实**，见
+本刊尚无公开的强制 artifact 评审轨道（2026-12-27 已读官网，见
 [`jos-artifact-evaluation`](../jos-artifact-evaluation/SKILL.md)），但提供可复现材料能显著增强
 说服力。本技能给出让实验可重复的工程做法（来源见
 [`resources/official-source-map.md`](../../resources/official-source-map.md)）。
@@ -117,6 +117,6 @@ Software) 审稿人说明：
 一部分：能被他人重复得到的结果，天然比"只有作者本人跑得出来"的结果更可信。把可复现当作
 从实验设计之初就贯穿到定稿的一条主线，而非投稿前临时补的材料，才能真正经得起审稿人的核验。
 
-> 提醒：本刊是否在特定专刊要求代码/数据可用性、以及归档渠道要求，属 **待核实**，请以
+> 提醒：本刊是否在特定专刊要求代码/数据可用性、以及归档渠道要求，逐期核对（2026-12-27 在征的专刊没有要求），请以
 > 《软件学报》(Journal of Software) 编辑部与专刊征稿页为准。工具适配见
 > [`resources/code/README.md`](../../resources/code/README.md)。

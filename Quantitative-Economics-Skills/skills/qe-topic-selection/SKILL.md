@@ -47,7 +47,7 @@ The sweet spot is a paper where the **method and the answer reinforce each other
 
 ## Routing a project across the Econometric Society trio
 
-The three ES journals are open-access siblings; the fit test routes a project among them by what the contribution primarily *is*.
+The three ES journals are siblings; the fit test routes a project among them by what the contribution primarily *is*.
 
 | Project shape | Best ES home | Tell |
 |---------------|--------------|------|

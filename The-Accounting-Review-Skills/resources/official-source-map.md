@@ -31,6 +31,7 @@ instead of being asserted from stale snippets.
 - **Submission system:** Editorial Manager at https://www.editorialmanager.com/accr. (#2, #5)
 - **Submission fee:** non-refundable; **$285 AAA members / $680 non-members** per the current Guide for Authors (re-verified 2026-11-24 against the live AAA Guide-for-Authors page), paid via the AAA portal at submission; beginning June 1, 2026, half of the fee is refunded on a desk rejection. (#1, #2)
 - **Length:** initial submissions and revisions should not exceed **55 pages** including references, figures, tables, and appendices; 12-pt Times New Roman, double-spaced, 1-inch margins, serially numbered pages. (#1, #3)
+- **Online appendix (read 2026-12-28):** the page limit applies to all submissions; an online appendix is "only ... offered when the editor concludes" that specific material belongs in the paper but not in the printed version, typically near the end of the review, and TAR does not treat it as a repository for extra tables. The AAA-wide guide lets authors *propose* one of reasonable length for material reviewers need. (#1, #3)
 - **Abstract:** no more than **150 words**; the article file begins with the abstract. (#3)
 - **AI disclosure:** every submission carries an AI disclosure statement (titled "Declaration of Generative AI and AI-Assisted Technologies in the Writing Process") placed immediately after the abstract and before the body, stating whether AI tools were used and, if so, the tools, extent and reasons; updated on every resubmission; AI used for data generation/analysis is also described in the methods section. (#2, #3)
 - **Review model:** **double-blind** peer review; manuscripts passing initial screening go to an editor and a **minimum of two reviewers**; protecting author and reviewer anonymity is described as one of the most critical goals of the process. (Among AAA journals, only the Journal of Financial Reporting uses single-blind review.) (#1, #2)
@@ -40,7 +41,7 @@ instead of being asserted from stale snippets.
 - **Author-byline cap:** no more than **10 authors** on the byline. (#2)
 - **Research-integrity timing rule:** an Expression of Concern may be issued if an institutional investigation exceeds **180 days**. (#2)
 - **ORCID + COI:** ORCID iD required for all authors; a completed Conflict of Interest form required at submission, conflicts stated in the cover letter, and a financial COI disclosure for each author on the separate title page; plagiarism-detection and Research Signals screening applied. (#1, #2, #3)
-- **IRB / human subjects:** approval or exemption noted in a manuscript footnote and a copy uploaded at initial submission for experimental, survey and interview work (relevant to TAR's behavioral/experimental stream). (#1, #3)
+- **IRB / human subjects:** approval or exemption noted in a manuscript footnote and a copy uploaded at initial submission, with an anonymous copy of the full instrument (read 2026-12-28), for experimental, survey and interview work (relevant to TAR's behavioral/experimental stream). (#1, #3)
 - **Keywords / JEL:** keywords (minimum of three, maximum of 10), JEL classifications and a Data Availability Statement go on the **final** title page after acceptance; they are not initial-submission requirements. (#3)
 
 ## Bounded live-check rules

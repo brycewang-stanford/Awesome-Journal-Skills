@@ -33,7 +33,7 @@ If two or more of these describe the draft, fix upstream (`jppm-topic-selection`
 ## Reading the decision letter
 
 - **Weight the AE/editor synthesis** over any single review; it defines the revision contract.
-- **"Strengthen the policy contribution"** — the most common JPP&M R&R theme. It rarely means more words; it means sharper stakeholder mapping, decision-unit magnitudes, or evidence on the contested margin.
+- **"Strengthen the policy contribution"** — a frequent JPP&M R&R theme. It rarely means more words; it means sharper stakeholder mapping, decision-unit magnitudes, or evidence on the contested margin.
 - **"Identification concerns"** — for evaluations, expect requests for modern DiD estimators, pre-trend sensitivity, placebo tests, or an added design leg.
 - **"Consider firm response / unintended effects"** — a request to close the loop on strategic reactions or backfire outcomes, often satisfiable with supplementary data or bounded analysis.
 - **"Tone down the advocacy"** — recalibrate claim verbs and acknowledge trade-offs; this is cheap to fix and expensive to ignore.

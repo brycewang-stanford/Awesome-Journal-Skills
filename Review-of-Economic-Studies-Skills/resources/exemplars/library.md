@@ -41,7 +41,7 @@ empirical/field work. For each, ask the self-check before claiming your paper is
 ### Contract / incentive theory under asymmetric information (microeconomic theory)
 
 - **Stiglitz, "Incentives and Risk Sharing in Sharecropping," REStud 1974, 41(2):219–255.**
-  Verified: `academic.oup.com/restud/article-abstract/41/2/219/1582329`.
+  Verified: `doi.org/10.2307/2296714`.
   - **Why it is an exemplar:** explains a centuries-old institution (sharecropping) as the equilibrium
     compromise between risk-sharing and incentives — a small model whose lesson travels to labor, credit,
     and the theory of the firm. See [`../../skills/restud-theory-model/SKILL.md`](../../skills/restud-theory-model/SKILL.md).

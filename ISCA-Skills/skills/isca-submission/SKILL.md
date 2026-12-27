@@ -75,9 +75,9 @@ venues:
 # Mechanical anonymity + format pass on the final PDF
 pdfinfo paper.pdf | grep -Ei 'author|creator|producer'     # metadata fields
 pdftotext paper.pdf - | grep -nEi \
-  'github\.com/(?!anonymous)|gitlab|acknowledg|funded by|grant' | head
+  'github\.com/|gitlab|acknowledg|funded by|grant' | head  # AI-use statement is fine
 pdftotext -f 1 -l 1 paper.pdf - | head -5                  # no names under title
-pdffonts paper.pdf | awk '$5=="no"'                        # non-embedded fonts
+pdffonts paper.pdf | awk 'NR>2 && $(NF-4)=="no"'           # non-embedded fonts
 # body-page count: note the page where references begin, compare to 11
 pdftotext paper.pdf - | grep -n 'REFERENCES\|References' | head -1
 ```

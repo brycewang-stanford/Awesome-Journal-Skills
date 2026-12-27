@@ -58,7 +58,7 @@ substitute ablations: which component of the pipeline buys which capability.
 - Instrument the system itself — logs are free evidence and reviewers trust
   event-level data over recollection.
 - IRB/ethics approval, compensation, and demographic reporting are expected whenever
-  humans touch the system; plan approval months before the March deadline (see
+  humans touch the system; plan approval months before the spring deadline (see
   `uist-workflow`).
 
 ## Ablations for systems: which component buys which capability

@@ -91,11 +91,17 @@ the self-check question before claiming your paper is "TACAS-shaped."
 | Regular tool | Clarke, Kroening & Lerda, "A Tool for Checking ANSI-C Programs" (CBMC) | TACAS 2004 | Bounded model checker for C |
 | Regular tool | de Moura & Bjørner, "Z3: An Efficient SMT Solver" | TACAS 2008 | SMT solver / reusable infrastructure |
 | Regular tool | Kant et al., "LTSmin: ...Language-Independent Model Checking" | TACAS 2015 | Model-checking platform |
+| Case study (by title) | Beyer, Chien, Huang, Lee & Lemberger, "A Case Study in Firmware Verification: Applying Formal Methods to Intel TDX Module" | TACAS 2026 | Industrial firmware verification; ETAPS 2026 Distinguished Paper |
+| Short paper | Cassano, Castro, Fervari & D'Argenio, "AKR: A Model Checker for an Adaptative Probabilistic Knowing-How Logic" | TACAS 2026 | 8-page tool paper |
 
 > **Case-study and tool-demonstration exemplars:** these categories are prized at TACAS but their
-> canonical instances are edition-specific rather than field-defining single names. Draw a
-> case-study or tool-demo exemplar from the **current TACAS proceedings on Springer LNCS** and
-> verify it on dblp before using it, rather than attributing one from memory (**待核实**).
+> canonical instances are edition-specific rather than field-defining single names. The two TACAS 2026
+> rows above were checked on 2026-12-27 against the
+> [TACAS 2026 accepted-paper list](https://etaps.org/2026/conferences/tacas/), the
+> [ETAPS awards page](https://etaps.org/awards/best-paper/) and Springer's Crossref chapter records
+> (DOIs 10.1007/978-3-032-22749-2_3 and 10.1007/978-3-032-22752-2_30). ETAPS does not publish the
+> submission category of each paper, so the labels come from the title and the length. For another
+> exemplar, use the **current TACAS proceedings** and verify it there, not from memory.
 
 ---
 

@@ -26,8 +26,8 @@ JIE imposes constraints that differ materially from a general-interest top-5 jou
 | Audience                | International economists — trade **and** international macro/finance              | The paper must speak to one of these two halves clearly          |
 | Originality gate        | Original in **motivation or modelling structure**                                | A re-run of a known design on new data is off-fit                |
 | Submission system       | **Editorial Manager** (Elsevier)                                                 | Not Editorial Express / ScholarOne — different upload flow       |
-| Submission fee          | **USD 190 / EUR 169.20 / JPY 20,660** (USD 95 if all authors are PhD students)   | Budget for it; VAT added for relevant European authors           |
-| Expedited path          | **Prior Review Process (PRP)** carrying AER/Econometrica/JPE/QJE/REStud letters+reports | Select 'PRP' as Article Type; no extra fee                       |
+| Submission fee          | **USD 190** (USD 95 if all authors are PhD students)   | Budget for it; VAT added for relevant European authors           |
+| Expedited path          | **Prior Review Process (PRP; the Guide says Previously-Reviewed Papers)** carrying AER/Econometrica/JPE/QJE/REStud letters+reports | Select 'PRP' as Article Type; no extra fee                       |
 | Submission types        | Regular, **Short Paper** (≤6,000 words, ≤5 exhibits), or PRP                     | Pick the type that fits the contribution                         |
 | Review model            | **Single anonymized**; suitable manuscripts typically go to at least two reviewers | Calibrate expectations before first submission                   |
 | Abstract                | **≤ 150 words**, factual, single paragraph, references avoided                    | A long, citation-heavy abstract is off-template                  |
@@ -36,7 +36,7 @@ JIE imposes constraints that differ materially from a general-interest top-5 jou
 | Data / code             | **Mandatory deposit** of programs and data in the JIE secure repository           | Build the Mendeley Data package as you go                        |
 | Editor fit              | Suggest an **Editor or Co-Editor** whose profile matches the paper                 | Trade vs macro/finance routing matters                          |
 
-Acceptance for regular submissions has historically run ~10-15%, with desk rejects around 25% (per Editor Costas Arkolakis's site). The official Guide for Authors and editorial-board pages were refreshed on 2026-06-20 for this pack; still verify fee amounts, editor roster, and portal links on the live pages before upload.
+Acceptance for regular submissions has historically run ~10-15%, with desk rejects around 25% (per Editor Costas Arkolakis's site). The official Guide for Authors and editorial-board pages were last re-verified on 2026-12-27 for this pack; still verify fee amounts, editor roster, and portal links on the live pages before upload.
 
 ---
 

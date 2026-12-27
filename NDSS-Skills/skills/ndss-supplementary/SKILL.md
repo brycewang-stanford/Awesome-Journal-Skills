@@ -20,7 +20,7 @@ because nothing obliges a reviewer to read past them.
 | Proofs of stated theorems, protocol message formats | Appendix | Verification material — reviewers check it if inclined |
 | Full config matrices, extra target versions, per-vantage breakdowns | Appendix | Robustness depth backing an in-body summary row |
 | Additional case studies repeating the in-body pattern | Appendix (or cut) | Repetition earns no Round-2 points |
-| Artifact description | 2-page appendix added at camera-ready if AE passed | Defined by the Call for Artifacts; not part of submission |
+| Artifact description | 2-page appendix, due with the artifact and added to the camera-ready if AE passed | Defined by the Call for Artifacts; not part of the paper submission |
 
 ## The dependency test
 

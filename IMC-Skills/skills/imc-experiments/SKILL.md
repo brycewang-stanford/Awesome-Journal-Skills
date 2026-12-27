@@ -49,7 +49,7 @@ At IMC this is design, and it is a review gate (`imc-submission`):
 [Human data]   for traffic/DNS/user data, obtain IRB approval/exemption; minimize and anonymize
 [Belmont]      argue respect for persons (consent where owed), beneficence (risk vs. benefit),
                justice (who bears risk vs. benefits)
-[Disclosure]   for vulnerability/exposure findings, plan responsible disclosure and a timeline
+[Disclosure]   for vulnerability findings, schedule responsible disclosure to finish before submission
 [Consent]      for volunteer vantage points, obtain informed consent and protect participants
 ```
 

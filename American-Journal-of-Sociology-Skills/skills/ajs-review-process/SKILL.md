@@ -1,6 +1,6 @@
 ---
 name: ajs-review-process
-description: Use to understand how the American Journal of Sociology (AJS) evaluates a manuscript — its distinctive student-run, double-blind review out of the University of Chicago Department of Sociology, the "preject" screen, reviewer assignment by a Manuscript Assignment Board, and decision categories. Sets expectations and shapes the paper to survive review; it does not contact editors.
+description: Use to understand how the American Journal of Sociology (AJS) evaluates a manuscript — its double-blind review with student-run reviewer assignment, run out of the University of Chicago Department of Sociology, the "preject" screen, reviewer assignment by a Manuscript Assignment Board, and decision categories. Sets expectations and shapes the paper to survive review; it does not contact editors.
 ---
 
 # Review Process (ajs-review-process)
@@ -23,8 +23,9 @@ pages before submission.
    manuscript with a **separate cover page** (see `ajs-submission`). AJS **will not knowingly use
    reviewers in the author's network** (current colleagues, coauthors, PhD cohort, etc.).
 2. **Three levels of editorship.** The **editorial board is the entire faculty of the UChicago
-   Department of Sociology**; there is an editor, and a student tier (Associate Editors) supervising
-   Assistant Editors.
+   Department of Sociology**; **consulting editors** are frequent outside reviewers; and the **associate
+   editors** (two graduate students, two or three faculty) form with the editor-in-chief the **executive
+   board**, which discusses the reviews and decides.
 3. **Student-run assignment.** On first submission, a **Manuscript Assignment Board** (Assistant
    Editors under graduate-student Associate Editors) reads a **blinded** manuscript to infer
    substantive area and method, then finds reviewers who can speak to it — **not restricted to cited
@@ -67,7 +68,7 @@ The preject screen is AJS's signature gate; these profiles get declined without 
 
 Orienting expectations, not guarantees; confirm timelines and categories against the journal's current submission guidelines.
 
-- **An R&R is success, not a near-miss.** For a promising paper it is the normal route; the letter typically asks for theoretical deepening, not just more robustness, and the editor adjudicates reviewer disagreement.
+- **An R&R is success, not a near-miss.** For a promising paper it is the normal route; the letter typically asks for theoretical deepening, not just more robustness, and the executive board adjudicates reviewer disagreement.
 - **Craftsmanship is judged.** Referees read for whether the construction holds under pressure — a thin theory section sinks an empirically clean paper.
 - **Generalist, cross-method reviewers.** The Assignment Board recruits readers beyond your citation list, so an argument legible only to your subfield is a liability the process exposes.
 

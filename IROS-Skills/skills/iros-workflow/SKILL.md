@@ -1,6 +1,6 @@
 ---
 name: iros-workflow
-description: Use when planning an IROS project timeline from venue fit through the spring paper deadline, the separate video deadline, the summer review silence, the June notification, the July camera-ready, IEEE Xplore publication, registration, and presentation, with backward-planning offsets for a real-robot paper on the fall IEEE/RSJ calendar.
+description: Use when planning an IROS project timeline from venue fit through the spring paper deadline, the separate video deadline, the spring review silence, the June notification, the July camera-ready, IEEE Xplore publication, registration, and presentation, with backward-planning offsets for a real-robot paper on the fall IEEE/RSJ calendar.
 ---
 
 # IROS Workflow
@@ -23,10 +23,10 @@ edition ran a spring submission into an autumn conference:
 - Paper deadline in **early spring** (2026: March 2).
 - Video attachment a few days later (2026: March 7 on the dates page, March 5 in the CFP text) — a
   distinct cutoff, not tied to the paper.
-- A long **summer review silence**, then notification in **mid-June** (2026: June 16).
+- A long **spring review silence**, then notification in **mid-June** (2026: June 16).
 - **Camera-ready in July** (2026: July 16, also the author-registration deadline), then the conference
   in **late September/October** (2026: Sept 27 - Oct 1, Pittsburgh; 2027: Sept 27 - Oct 1, Florence —
-  call not yet published on 2026-11-24).
+  call not yet published on 2026-12-28).
 
 Knowing you are on the fall calendar changes routing: a project that misses IROS's spring deadline has
 CoRL and the next ICRA as nearer alternatives than waiting a full IROS year.

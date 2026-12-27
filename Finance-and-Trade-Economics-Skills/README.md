@@ -19,7 +19,7 @@ This repository is opinionated. It is **not** a generic Chinese-economics writin
 
 ## Why a Separate Finance-and-Trade-Economics Skill Stack?
 
-《财贸经济》 imposes constraints that differ materially from general economics journals:
+《财贸经济》 differs materially from general economics journals. The discipline scope and the length row are official; the other rows are this pack's reading of the journal, not published requirements:
 
 | Constraint | Finance & Trade Economics | Implication |
 |---|---|---|
@@ -119,7 +119,7 @@ cte-rebuttal
 ### Resources
 
 - [`skills/cte-submission/templates/manuscript_template.md`](skills/cte-submission/templates/manuscript_template.md) — Standard manuscript skeleton (abstract, variable table, references)
-- [`skills/cte-submission/templates/checklist.md`](skills/cte-submission/templates/checklist.md) — 8-section pre-submission self-check
+- [`skills/cte-submission/templates/checklist.md`](skills/cte-submission/templates/checklist.md) — 9-section pre-submission self-check
 - [`resources/external_tools.md`](resources/external_tools.md) — Finance data sources (CNKI / CSMAR / WIND / CEIC / 工业企业 / 海关 / yearbooks) + Stata / R / Python packages
 - [`resources/official-source-map.md`](resources/official-source-map.md) — Official facts (sponsor, editor, fees, blind review) with verification dates
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) — Paradigm-calibrating classics by method × topic

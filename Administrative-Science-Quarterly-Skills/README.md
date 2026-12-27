@@ -140,7 +140,7 @@ If the manuscript is purely conceptual with no data, an AMR-style stack fits bet
 
 - It does not write a submission-ready manuscript for you
 - It does not simulate specific reviewers' preferences
-- It does not track ASQ's acceptance rate, impact factor, or current editorial team — verify volatile details on the journal's official page
+- It does not track ASQ's acceptance rate, impact factor, or editorial team live — the dated values in `resources/official-source-map.md` can go stale, so verify them on the journal's official page
 - It does not judge whether your theoretical contribution is genuinely original — that is the researcher's call
 
 ---

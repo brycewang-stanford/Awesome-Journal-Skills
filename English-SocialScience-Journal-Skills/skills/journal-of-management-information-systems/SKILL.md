@@ -13,7 +13,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## When to trigger
 
-- The author names JMIS (or the AIS Senior Scholars' Basket) as the target venue.
+- The author names JMIS (or the AIS Senior Scholars' List of Premier Journals, the former Basket) as the target venue.
 - An IS paper centered on the management, value, governance, or strategy of information systems needs a Basket home.
 - A behavioral, economic, or design IS paper with a managerial orientation needs the right IS outlet.
 - The author needs JMIS's desk-reject risks and a credible Basket / INFORMS alternative list before submitting.
@@ -42,12 +42,12 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Official author guidelines: https://jmis-web.org/info-for-contributors (facts below from the JMIS depth pack's source map, verified 2026-11-24 on the live page; the Taylor & Francis instructions page could not be read).
+- Official author guidelines: https://jmis-web.org/info-for-contributors (facts below from the JMIS depth pack's source map, verified 2026-12-27 on the live page; the Taylor & Francis instructions page could not be read).
 - Verified essentials, as of that date:
   - Submit by email to jmis@fdu.edu with the subject line "JMIS Submission", not through a portal: a fully anonymized paper (Word or PDF) plus a separate cover letter with the title page, affiliations, brief biographies, and funding sources.
   - Double-blind review; complete manuscript of no more than 50 double-spaced pages, with figures and tables at the end of the same file. A separate online appendix is allowed, and survey instruments not in the paper go in a separate anonymized attachment.
   - Abstract of up to 150 words with no citations, plus key words; alphabetized reference list. The exact house style (numbered list, cited in the text as [9]) is required once a paper is accepted.
-  - Not stated on the page: submission fee, data/code policy, AI-use policy.
+  - Not stated on the page: submission fee, data/code policy, AI-use policy. The [Taylor & Francis AI policy](https://taylorandfrancis.com/our-policies/ai-policy/) applies: name any generative-AI tool and version in the article, with how and why it was used.
 - For the full workflow install `jmis-skills`.
 - Re-check the page and abstract limits, anonymization, and reference style.
 - Re-check the current open-science, data/code availability, and disclosure/ethics policies.

@@ -72,8 +72,8 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Official call: http://icdm2026.neu.edu.cn/CallforResearchTrack/list.htm (depth-pack source map, verified 2026-11-24; re-read 2026-12-27); proceedings: https://www.computer.org/csdl/proceedings/icdm
-- Verified essentials for ICDM 2026 (Shenyang, November 12-15, 2026, now held), as of 2026-11-24; no official ICDM 2027 call was found:
+- Official call: http://icdm2026.neu.edu.cn/CallforResearchTrack/list.htm (depth-pack source map, verified 2026-12-27); proceedings: https://www.computer.org/csdl/proceedings/icdm
+- Verified essentials for ICDM 2026 (Shenyang, November 12-15, 2026, now held), as of 2026-12-27; no official ICDM 2027 call was found:
   - At most 10 pages in IEEE two-column format, references and appendices included; longer papers are rejected without review.
   - The Research Track is triple-blind; the Applied Track, new in 2026, is single-blind. A paper goes to one track only.
   - A reproducibility checklist is required at submission. The calls describe no rebuttal.

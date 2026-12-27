@@ -19,7 +19,7 @@ Information Retrieval）** 投稿的 12 个 agent skills。SIGIR 是搜索、排
 官方依据于 **2026-12-27 重新核验**：SIGIR 2027 官网（第 50 届，2027 年 7 月 19-24 日，
 美国加州圣何塞）的首页、重要日期页、全部轨道征稿页（Short、Industry、Low Resource
 Environments 为 11 月之后新发布）、政策页、卫星会场政策与主席页面；2026-07-08 核验的
-SIGIR 2026（墨尔本）页面作为历史保留。精确来源与全部 待核实 条目见
+SIGIR 2026（墨尔本）页面作为历史保留。精确来源与尚未公布的条目见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## 已核验的 SIGIR 2027 锚点
@@ -40,8 +40,8 @@ SIGIR 2026（墨尔本）页面作为历史保留。精确来源与全部 待核
 | 主席 | 大会主席 Yi Zhang、Yi Fang、Chenyan Xiong；程序主席 Mounia Lalmas、Qiaozhu Mei、Mark Sanderson | 每届 |
 | 出版 | ACM DL，经 e-rights + TAPS | 每年 |
 
-长文与短文是否有 rebuttal、APC 金额与注册费在 2026-12-27 仍未说明，已在来源图中标注 待核实，
-不作断言。
+SIGIR 2027 页面未说明长文与短文是否有 rebuttal，也未给出 APC 金额与注册费（2026-12-28 重查），
+已在来源图中列出，不作断言。ACM 2027 年会议论文 APC：机构不在 ACM Open 时，会员 $500、非会员 $750。
 
 ## Skills 一览
 
@@ -90,7 +90,7 @@ SIGIR 2026（墨尔本）页面作为历史保留。精确来源与全部 待核
 ## Resources
 
 - [`resources/official-source-map.md`](resources/official-source-map.md)：全部来源
-  URL、访问日期、已核验事实与 待核实 清单。
+  URL、访问日期、已核验事实与尚未公布事项清单。
 - [`resources/external_tools.md`](resources/external_tools.md)：各轨道页面、OpenReview
   groups、ACM 写作管线与 IR 工具栈（trec_eval、ir_measures、ir_datasets、Anserini 等）。
 - [`resources/exemplars/library.md`](resources/exemplars/library.md)：六篇经 DOI 核验的
@@ -142,7 +142,7 @@ claude plugin install sigir-skills
   以官方页面为准。
 - 所有具体事实核验于 2026-12-27（SIGIR 2027），且按"周期锚点"措辞。SIGIR 在 2025→2026
   之间重组过轨道（Resource & Reproducibility 拆分），2027 又将后者更名，未来同样可能变化。
-- 标注 待核实 的条目（rebuttal、费用、部分轨道的 camera-ready 页数）在向作者陈述
+- 列为尚未公布的条目（rebuttal、注册费、部分投稿链接）在向作者陈述
   之前必须在线核实。
 - 包内文字不应粘贴进论文；worked example 是刻意虚构的，exemplar library 记录的是
   定位模式而非可复用文句。

@@ -14,7 +14,7 @@ is what lets authors time their effort correctly.
 
 | Phase | 2026 dates | Author-side reality |
 |---|---|---|
-| Abstract deadline | March 26 | Drives bidding and reviewer matching |
+| Abstract deadline | March 26 | Drives AC and reviewer assignment |
 | Full paper deadline | March 31 | Submission freezes |
 | Review writing | April - mid-May | Silence; nothing actionable |
 | Reviews released | May 22 | Read-only day one; no same-day replies |
@@ -102,7 +102,7 @@ order shapes what survives:
 
 Score arithmetic is a poor predictor at a young venue: with wide reviewer
 calibration variance and only a preliminary 29% accept rate quoted by the 2026 chairs, a 5-5-8 with an
-engaged champion routinely beats a flat 6-6-6. Optimize for giving one reviewer
+engaged champion can beat a flat 6-6-6. Optimize for giving one reviewer
 the material to argue your case in the discussion you cannot see, rather than for
 moving every score by one point.
 
@@ -111,7 +111,7 @@ moving every score by one point.
 - Mine the reviews for the bin-D items; they transfer to any venue.
 - The calendar is forgiving: a July 8 COLM decision precedes the autumn ICLR
   deadline and the following spring's NeurIPS cycle.
-- COLM 2027's dates are not published (待核实). If they stay near late March, the runway is
+- COLM 2027's dates are not published (checked 2026-12-28). If they stay near late March, the runway is
   about eight months. A rejected paper earns no admission credit, so without a credited
   co-author it enters the 2027 random draw.
 - Re-run `colm-topic-selection` honestly — a common COLM reject pattern is a paper
@@ -122,7 +122,7 @@ moving every score by one point.
 - All dates above; the phase structure itself (COLM has already adjusted process
   details in each of its three editions).
 - Reviewer-form contents, score scales, and any final acceptance-rate figures (none
-  published; 待核实).
+  published as of 2026-12-28; the 2026 chairs quote a preliminary 29%).
 - Reciprocal-reviewing thresholds and enforcement.
 
 ## Output format

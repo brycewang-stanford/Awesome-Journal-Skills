@@ -30,7 +30,7 @@ yet: treat these as the latest known rules, and take the next cycle's from its o
   and registers on TPMS; failure may mean desk rejection.
 - **AI use.** ACM no longer asks you to disclose AI help with *writing*. AI used to conduct the
   research (code, data, analysis, artifacts) must be described in detail in the methods section,
-  per the ACM policy the call links (text as quoted in the PLDI 2027 call, read 2026-12-27).
+  per the ACM policy the call links (updated May 14, 2026; read 2026-12-28 in an Internet Archive copy).
 - **Full double-blind.** Since POPL 2023 this replaced the older lightweight regime:
   reviewers never see author names, and identities are revealed only after
   conditional-acceptance decisions, only for the papers that made it.

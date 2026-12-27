@@ -2,7 +2,8 @@
 
 Canonical sources for every Journal of Business Venturing (JBV) claim made in this skill pack.
 Sources were checked on **2026-06-20**. APC, metrics, Co-Editors-in-Chief, review model, abstract,
-keyword, highlights and generative-AI rules **re-verified 2026-11-24**. Live-check the ScienceDirect
+keyword, highlights and generative-AI rules **re-verified 2026-11-24**; length, data policy, declarations
+and APC **re-verified 2026-12-27**. Live-check the ScienceDirect
 journal home, Guide for Authors, editorial-board page, and open-access page before final submission
 because mastheads, metrics, APCs, and author instructions can change.
 
@@ -39,8 +40,7 @@ through the 2026-05-01 capture); CiteScore **15.4** (was 16.6) and Impact Factor
   AI-assisted technologies in the manuscript preparation process"; CRediT roles.
 - **https://www.sciencedirect.com/journal/journal-of-business-venturing/about/editorial-board** —
   Editorial-board page. Confirms current editorial-board structure: **307 editors and editorial-board
-  members in 27 countries/regions** (2026-06-20; the 2026-11-24 search rendering shows 307 members but
-  26 countries/regions — see 待核实), current Co-Editors-in-Chief Sophie Bacq and Simon Parker, and Area
+  members in 27 countries/regions** (2026-06-20; later renderings differ — see the open items below), current Co-Editors-in-Chief Sophie Bacq and Simon Parker, and Area
   Editors organized by domains such as Digital, AI and Entrepreneurship; Economics of Entrepreneurship;
   Entrepreneurship in Family Firms; Finance and Entrepreneurship; Gender and Entrepreneurship; and
   additional topical areas.
@@ -89,7 +89,7 @@ through the 2026-05-01 capture); CiteScore **15.4** (was 16.6) and Impact Factor
 | Publisher/platform is Elsevier / ScienceDirect | ScienceDirect journal home |
 | Print ISSN 0883-9026; Online ISSN 1873-2003 | ScienceDirect journal home |
 | Current Co-Editors-in-Chief are Sophie Bacq and Simon Parker | ScienceDirect journal home; editorial-board page |
-| Current board structure includes area editors and 307 editors/board members in 27 countries/regions | ScienceDirect editorial-board page |
+| Current board structure includes area editors organized by domain (member count open, see below) | ScienceDirect editorial-board page |
 | Double-anonymized review; suitable papers typically go to at least two reviewers | Guide for Authors |
 | Initial suitability screen by editors; editors make final accept/reject decision | Guide for Authors |
 | Editable source files required; PDF is not an acceptable source file | Guide for Authors |
@@ -120,19 +120,32 @@ through the 2026-05-01 capture); CiteScore **15.4** (was 16.6) and Impact Factor
 - Do not state acceptance rates, desk-rejection rates, or fixed timeline guarantees unless the current
   ScienceDirect page or Elsevier dashboard provides the exact metric.
 
-## UNVERIFIED / 待核实 (as of 2026-11-24)
+## UNVERIFIED / 待核实 (as of 2026-12-27)
 
-- Editorial-board country count: 27 countries/regions on 2026-06-20 vs 26 in the 2026-11-24 search
-  rendering (307 members in both); the page itself could not be opened (captcha).
-- Guide-for-Authors items not surfaced by the 2026-11-24 search rendering and therefore carried from
-  the 2026-06-20 check: separate title page, research-data Option C, data availability statement,
-  graphical abstract (encouraged), competing-interest declaration, reference style.
+- **Editorial-board count: 待核实.** Renderings of the board page disagree: 307 members in 27
+  countries/regions (2026-06-20), 307 in 26 (2026-11-24), 277 in 25 (2026-12-27). The page itself
+  answers HTTP 403 and has no archive capture. The skills do not use the number.
+- **What the 40-page limit counts: 待核实.** The rendering of the current Guide does not say whether
+  references, tables, figures and appendices are included (four searches, 2026-12-27). It says only that
+  the anonymized manuscript file contains references and tables. The older 35-page rule (archive
+  2024-02-21) counted title page, abstract, tables and figures, and excluded references.
 
-- Manuscript length: search renderings of the Guide for Authors read 2026-12-27 say Original Article
-  submissions are "typically no more than 40 pages" (double-spaced, 12-point Times New Roman, 1-inch
-  margins), but the search tool flagged the rendering as possibly several years old and it does not say
-  whether references and exhibits count. The 2024-02-21 Internet Archive capture of the same page gave a
-  different rule (35 double-spaced pages, references excluded). Read the live guide for the current limit.
+## Settled on 2026-12-27 (search-engine renderings of the current Guide, https://www.sciencedirect.com/journal/journal-of-business-venturing/publish/guide-for-authors)
+
+- **Manuscript length:** Original Articles are "typically no more than 40 pages", double-spaced,
+  12-point Times New Roman, 1-inch margins. The rendering is newer than the 2024-02-21 Internet
+  Archive capture (35 pages excluding references, 100-word abstract, five keywords), because it
+  already carries the 250-word abstract. The archive of 2023-10-14 has the same old rules as 2024-02-21, so
+  the search tool's age label (about 1,170 days) is not the date of the text.
+- **Research data:** Option C applies: deposit, cite and link the data, or explain why they cannot
+  be shared. A data statement is encouraged at submission.
+- **Competing interests:** the declarations tool must always be completed, with "I have nothing to
+  declare" where that applies.
+- **Files:** separate title page and anonymized manuscript; acknowledgments on the title page only.
+- **Graphical abstract** encouraged; **references** numbered in square brackets, journal style
+  applied at proof stage.
+- **APC:** USD 4,210 excluding taxes in Elsevier's price list, prices as of 2 December 2026
+  (https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx, read directly).
 
 ## Machine-readable submission rules
 
@@ -142,20 +155,20 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "Journal of Business Venturing",
-  "verified": "2026-11-24",
+  "verified": "2026-12-27",
   "rules": {
     "abstract_words_max": {"value": 250, "source": "https://www.sciencedirect.com/journal/journal-of-business-venturing/publish/guide-for-authors"},
     "keywords_required": {"value": true, "source": "https://www.sciencedirect.com/journal/journal-of-business-venturing/publish/guide-for-authors"},
     "keywords_min": {"value": 1, "source": "https://www.sciencedirect.com/journal/journal-of-business-venturing/publish/guide-for-authors"},
     "keywords_max": {"value": 7, "source": "https://www.sciencedirect.com/journal/journal-of-business-venturing/publish/guide-for-authors"},
     "review_mode": {"value": "double-blind", "source": "https://www.sciencedirect.com/journal/journal-of-business-venturing/publish/guide-for-authors", "note": "double-anonymized; separate title page and anonymized manuscript"},
-    "required_statements": {"value": ["keywords"], "source": "https://www.sciencedirect.com/journal/journal-of-business-venturing/publish/guide-for-authors", "note": "competing-interest declaration, CRediT statement and data availability statement were confirmed on 2026-06-20 but not re-surfaced on 2026-11-24"},
-    "separate_upload_statements": {"value": ["highlights"], "source": "https://www.sciencedirect.com/journal/journal-of-business-venturing/publish/guide-for-authors", "note": "3 to 5 bullets, maximum 85 characters each including spaces, required at submission"},
+    "required_statements": {"value": ["keywords"], "source": "https://www.sciencedirect.com/journal/journal-of-business-venturing/publish/guide-for-authors", "note": "CRediT roles are also asked of the corresponding author; a data statement is encouraged (Option C)"},
+    "separate_upload_statements": {"value": ["highlights", "conflict_of_interest"], "source": "https://www.sciencedirect.com/journal/journal-of-business-venturing/publish/guide-for-authors", "note": "3 to 5 bullets, maximum 85 characters each including spaces, required at submission; the declarations tool must always be completed, even with nothing to declare; without a separate declaration file, the title page must carry the declaration"},
     "conditional_statements": {"value": ["ai_use_disclosure"], "source": "https://www.sciencedirect.com/journal/journal-of-business-venturing/publish/guide-for-authors", "note": "only if generative AI was used in manuscript preparation"},
     "portal": {"value": "Editorial Manager (https://www.editorialmanager.com/jbv/), entered from the journal home via https://submit.elsevier.com/JBV", "source": "https://www.sciencedirect.com/journal/journal-of-business-venturing", "note": "read 2026-12-27 in the 2026-10-20 archived journal home; the code jbvi is Journal of Business Venturing Insights, a different journal"},
-    "apc": {"value": "USD 4,210 excluding taxes for optional gold OA (personalized at submission); none on the subscription route", "source": "https://www.sciencedirect.com/journal/journal-of-business-venturing"},
+    "apc": {"value": "USD 4,210 excluding taxes for optional gold OA (personalized at submission); none on the subscription route", "source": "https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx", "note": "Elsevier price list, prices as of 2 December 2026"},
     "llm_policy": {"value": "declare generative-AI use in manuscript preparation at submission in a dedicated declaration section", "source": "https://www.sciencedirect.com/journal/journal-of-business-venturing/publish/guide-for-authors"},
-    "main_text_pages_max": {"value": null, "note": "a page guideline exists but its current figure and what it counts are not confirmed; see the manuscript-length item under UNVERIFIED"},
+    "main_text_pages_max": {"value": 40, "soft": true, "source": "https://www.sciencedirect.com/journal/journal-of-business-venturing/publish/guide-for-authors", "note": "Original Article, 'typically no more than 40 pages', double-spaced, 12-point Times New Roman, 1-inch margins; read via search-engine rendering on 2026-12-27; whether references and exhibits count is not stated there"},
     "main_text_words_max": {"value": null, "note": "no main-text word limit stated on the official pages as of 2026-11-24"}
   }
 }

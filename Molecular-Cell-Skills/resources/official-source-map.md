@@ -1,7 +1,8 @@
 # Molecular Cell Official Source Map
 
 Primary source map for Molecular Cell-specific facts in this pack. **Article types, limits, submission and
-revision requirements, policies, fees, review model, editor, and portal re-verified 2026-12-27.**
+revision requirements, policies, fees, review model, editor, and portal re-verified 2026-12-27; STAR Methods headings and Resource, Technology and Matters Arising
+rules checked 2026-12-28.**
 Live www.cell.com web pages refuse automated reads (HTTP 403), so each was read either as a **search rendering**
 of the official page or as a dated **Wayback Machine snapshot**, as marked. The journal's **Final File
 Requirements PDF** (#7) opened normally and was read directly in full. Re-verify volatile items
@@ -24,7 +25,7 @@ Requirements PDF** (#7) opened normally and was read directly in full. Re-verify
 | 11 | https://www.cell.com/molecular-cell/editors-and-staff | Editor-in-Chief | 2026-12-27 | search rendering |
 | 12 | https://www.editorialmanager.com/molecular-cell | Submission portal | 2026-12-27 | direct (login page) |
 | 13 | https://www.cell.com/figureguidelines | Figure widths, resolution, fonts | 2026-12-27 | search rendering |
-| 14 | https://www.cell.com/star-methods | STAR Methods | 2026-07-16 | not readable this time (HTTP 403) |
+| 14 | https://www.cell.com/pb-assets/journals/research/cell/methods/Methods_Guide_general-1678470557763.pdf | STAR Methods guide for authors, dated April 10, 2026: headings, Key Resources Table, formatting | 2026-12-28 | direct (PDF) |
 
 ## Verified facts
 
@@ -37,6 +38,7 @@ Requirements PDF** (#7) opened normally and was read directly in full. Re-verify
 ### Article types and limits
 - **Article:** main text no more than **7,000 words**, including main figure legends and excluding STAR Methods, supplemental item legends, and references; up to **7** display items. (#3, #7)
 - **Short Article:** up to **4,000 words** (title, authors, affiliations, summary, and figure legends included) and up to **4** display items. (#3, #7)
+- **Resource:** for datasets useful to the community; "should be formatted like research articles". No separate limit is given. **Technology:** needs a Design section and detailed bench protocols in a Methods S1 PDF. **Matters Arising:** challenges the main conclusion of a Molecular Cell paper; length follows the Article or Short Article format; no revisions are allowed. (#3, search rendering 2026-12-28)
 - **Review:** about 5,000 words. **Perspective:** 2,000–5,000 words, about 30 key references and at most 100. **Preview / spotlight:** about 1,000 words, up to 10 references, one figure. **Letter:** up to 1,000 words, 10 references, one supplemental figure. Front-matter proposals go to the editors. (#3)
 - **Minireview** is not among the article types surfaced; the earlier "~3,000 words, ≤35 references" entry had no source and was removed. (#3)
 
@@ -53,12 +55,12 @@ Requirements PDF** (#7) opened normally and was read directly in full. Re-verify
 - **Limitations of the Study:** Research and Resource Articles should include this subsection in the Discussion; Technology Articles also need a Design section after the Introduction. (#7)
 - **Author Contributions:** a dedicated section, right after the Acknowledgments, is required for all primary research papers; CRediT is encouraged. (#7)
 - **Resource Availability** is a **main-text section** after the Discussion and before the Acknowledgments, not part of STAR Methods. It is required for research articles and contains Lead Contact (exactly one, also a corresponding author), Materials Availability, and Data and Code Availability. (#2, #5, #7)
-- **STAR Methods** follows the figure legends and tables. (#2, #7)
+- **STAR Methods** follows the figure legends and tables. (#2, #7) It has a Key Resources Table and **four standard headings**: Experimental Model and Study Participant Details; Method Details (required for every manuscript); Quantification and Statistical Analysis; Additional Resources. Omit a heading other than Method Details if it does not apply. Author-added subheadings go at most two levels deep, at most 45 characters, unnumbered. There is no word limit. The format is required for acceptance, not for the first submission. (#14)
 - **Highlights:** each no more than 85 characters including spaces. The count differs by page: "up to four" on the final-submission page, "3–4 bullet points" in the Final File Requirements; three or four satisfies both. **eTOC blurb:** no more than 50 words, third person. Both go in one separate Word file. (#6, #7)
 - **Graphical abstract:** required with the final submission; Cell Press asks for a 1200 × 1200 pixel square at 300 dpi. (#6, #7)
 - **Supplement:** no strict limit on supplemental items, but no more than 20 supplemental figures is recommended. (#7)
 - **File format:** an editable main document, preferably Word; LaTeX is accepted with the PDF, .tex, and supporting files. (#7)
-- **References:** superscript numbers in consecutive order; only published or in-press work; each entry has the author list, year, article title, journal abbreviation, volume, pages, and DOI. (#7)
+- **References:** superscript numbers in consecutive order; only published or in-press work, plus preprints that carry identifying information and a persistent identifier such as a DOI (cite the published version once it exists; revision page, search rendering 2026-12-28); each entry has the author list, year, article title, journal abbreviation, volume, pages, and DOI. (#5, #7)
 - **Figures:** 85 mm (one column), 114 mm (1.5), 174 mm (full width); text about 6–8 pt. (#13)
 - **Revision time:** Cell Press recommends two to three months. Revised papers inactive for more than one year are withdrawn. (#2, #10)
 
@@ -72,12 +74,11 @@ Requirements PDF** (#7) opened normally and was read directly in full. Re-verify
 - **Hybrid journal.** No publication fee under the subscription route, but color figures cost USD 1,000 for the first and USD 275 for each additional one; color charges are waived with open access. (#9)
 - **Open-access APC:** USD 10,400 (excluding tax). (#1, #9)
 
-## UNVERIFIED / verify before quoting
-- Limits for Resource and Technology articles and for Matters Arising: not shown in the renderings read.
+## Not stated or not re-read
+- Word and item limits specific to Technology articles: none shown in the article-types text or the Final File Requirements.
 - Author-list cutoff ("et al.") in the reference list: no rule found.
 - Launch year (1997) and publication frequency: recorded on 2026-07-16, not re-read.
 - Submission fee: none mentioned on the pages read.
-- Exact current STAR Methods heading names: page #14 could not be read this time.
 
 ## Machine-readable submission rules
 
@@ -87,7 +88,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "Molecular Cell",
-  "verified": "2026-12-27",
+  "verified": "2026-12-28",
   "rules": {
     "review_mode": {"value": "single-blind", "source": "https://www.cell.com/information-for-authors/after-you-submit", "note": "'single-anonymous'; archive snapshot 2025-08-05"},
     "main_text_words_max": {"value": 7000, "source": "https://www.cell.com/molecular-cell/information-for-authors/article-types", "note": "Article: includes main figure legends; excludes STAR Methods, supplemental item legends and references. Short Article: 4,000"},
@@ -97,7 +98,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     "abstract_format": {"value": "unstructured", "source": "https://www.cell.com/molecular-cell/information-for-authors/revise-manuscript", "note": "single paragraph"},
     "keywords_max": {"value": 10, "soft": true, "source": "https://www.cell.com/molecular-cell/information-for-authors/revise-manuscript", "note": "a revision-stage component"},
     "keywords_required": {"value": null, "note": "listed among the revision components as 'up to 10'; not stated as mandatory at first submission"},
-    "references_max": {"value": null, "note": "no cap for Articles in the text surfaced; the live article-types page could not be read in full (HTTP 403)"},
+    "references_max": {"value": null, "note": "no cap for Articles in the article-types text (search rendering, 2026-12-28; live page HTTP 403) or in the Final File Requirements PDF"},
     "separate_upload_statements": {"value": ["conflict_of_interest"], "source": "https://www.cell.com/molecular-cell/information-for-authors/submit-manuscript", "note": "completed declaration of interests form at submission"},
     "conditional_statements": {"value": ["ai_use_disclosure", "data_availability", "author_contributions", "highlights", "graphical_abstract"], "source": "https://www.cell.com/molecular-cell/information-for-authors", "note": "AI use: only if AI tools were used. The others are needed at revision or final submission, not at first submission; data availability sits in the Resource Availability section"},
     "cover_letter": {"value": "required", "source": "https://www.cell.com/molecular-cell/information-for-authors/submit-manuscript", "note": "listed under what to prepare for submission; seen by editors only"},

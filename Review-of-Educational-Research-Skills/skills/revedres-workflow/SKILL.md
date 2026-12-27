@@ -55,7 +55,7 @@ Default assumption: unless the user says otherwise, treat the target as RER and 
 ## Anti-patterns
 
 - Searching and screening with no written protocol, then back-fitting inclusion rules to a convenient set — reviewers read this as a fishing expedition
-- Treating the review as an annotated bibliography (no framework) — the named RER failure mode
+- Treating the review as an annotated bibliography (no framework) — not the integrative review RER asks for
 - Vote-counting significant vs. non-significant studies instead of weighing by effect size, design quality, and estimand
 - Importing primary-research instincts: there is no "identification" or "replication package" of your own data — you **appraise** the included studies and report **your** synthesis's reproducibility
 - Confusing RER with AERJ / *AERA Open* (primary research), *Educational Researcher* (short commentary/policy), *Review of Research in Education* (commissioned thematic volumes), or *Psychological Bulletin* (psychology reviews)

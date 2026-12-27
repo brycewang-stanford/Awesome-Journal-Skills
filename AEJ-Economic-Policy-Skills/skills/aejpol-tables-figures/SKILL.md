@@ -14,7 +14,7 @@ description: "Use when building or revising exhibits for an AEJ: Economic Policy
 
 ## AEA / AEJ: Policy exhibit norms
 
-- **Report standard errors (or confidence intervals), not significance asterisks/boldface.** Put SEs in parentheses below estimates; the reader judges significance from the SE/CI. This is the house convention to follow.
+- **Report standard errors (or confidence intervals), not significance asterisks/boldface.** Put SEs in parentheses below estimates; the reader judges significance from the SE/CI. The style guide bans the asterisks; avoiding boldface as a substitute is this pack's advice.
 - **Self-contained.** Title and notes let an exhibit be read without the text: sample, units, estimator, clustering level, what is controlled, and what the number means in policy terms.
 - **Self-contained and anonymized.** Submissions must now be author-anonymized (AEA RCT, fall 2026), so exhibit notes must not name the authors, their institutions, identifying study sites, or personal file paths/URLs.
 - **Figures** are the workhorse for policy communication: event-study plots with CIs, RDD plots with binned means and the fitted discontinuity, dose-response or cost-benefit curves with uncertainty bands. Vector output; ≥300 dpi raster only if unavoidable; readable greyscale.
@@ -55,7 +55,7 @@ See a full fitted-result → exhibit chain in the [JF execution walkthrough](../
 
 ## Anti-patterns
 
-- Significance stars and bold "***" — disallowed by AEA house style here
+- Significance stars ("***") — disallowed by the AEJ: Policy style guide
 - A coefficient table with no translation into the policy magnitude
 - A 12-column kitchen-sink table where the policy spec is buried
 - Figures with point estimates but no confidence bands

@@ -112,7 +112,7 @@ famous bound — not against their fame today.
 ## Cycle-volatility warnings
 
 - Topic lists in CFPs drift (quantum, fairness, and AI-theory items have been
-  moving targets); the live CFP wording is the only citable scope (待核实).
+  moving targets); the live CFP wording is the only citable scope.
 - Deadline geometry among STOC/FOCS/SODA/CCC shifts by weeks year to year;
   verify each venue's current dates before committing the calendar.
 

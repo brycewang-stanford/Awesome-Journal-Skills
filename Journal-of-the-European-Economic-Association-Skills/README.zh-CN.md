@@ -11,7 +11,7 @@ JEEA 是**欧洲经济学会（EEA）旗下的综合性期刊**，由**牛津大
 **或**理论/结构）、理论模型打磨、稳健性、图表与写作，进入其 **DCAS 数据与代码政策**——即由 **JEEA 数据编辑
 在正式接收前核验**、并发布于 JEEA Zenodo 社区的复现包——再到单盲投稿与 R&R 回复。
 
-**官方依据核验日期：2026-06-20**：EEA 投稿、费用与数据编辑页；Oxford Academic 的 About、Author
+**官方依据核验日期：2026-06-20**（投稿、费用、Author Guidelines 与 Editorial Board 页已于 2026-11-23 复核）：EEA 投稿、费用与数据编辑页；Oxford Academic 的 About、Author
 Guidelines 与 Editorial Board 页；DCAS 背书；以及 JEEA Zenodo 社区。来源见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
@@ -25,7 +25,7 @@ Guidelines 与 Editorial Board 页；DCAS 背书；以及 JEEA Zenodo 社区。�
 | 投稿费（€100，2026-02 起） | 通过 EEA 会员资料页支付；若投稿作者及全部合作者均位于中低收入国家则豁免 |
 | 单盲评审、由 co-editor 主导 | 审稿人知晓作者；co-editor 以综合性契合度做 desk-reject |
 | DCAS 数据与代码政策 | JEEA 数据编辑在**正式接收前**核验复现；复现包发布于 JEEA Zenodo 社区 |
-| 排版规范 | 报告标准误 / 置信集；附线上附录；最终图件需 alt text |
+| 呈现方式 | 投稿时为图片、图形与表格提供 alt text；线上附录不得承载理解正文所必需的内容；报告标准误 / 置信集而非星号（本包建议） |
 
 ## 快速开始
 

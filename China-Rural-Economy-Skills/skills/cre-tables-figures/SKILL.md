@@ -1,6 +1,6 @@
 ---
 name: cre-tables-figures
-description: Use when finalizing regression tables and figures for a 《中国农村经济》 manuscript. Enforces the journal's official table and figure 体例, footnote conventions, column-count discipline, and figure aesthetics. 本技能服务于《中国农村经济》(China Rural Economy, CRE)。
+description: Use when finalizing regression tables and figures for a 《中国农村经济》 manuscript. Enforces the journal's official table and figure 体例, footnote conventions, column-count discipline, and figure aesthetics. 本技能服务于《中国农村经济》(Chinese Rural Economy, CRE)。
 ---
 
 # 表格与图形（cre-tables-figures）
@@ -22,7 +22,7 @@ description: Use when finalizing regression tables and figures for a 《中国�
 变量          农业投资  农业投资  农业投资
 ───────────────────────────────────────────
 确权×确权后  0.062***  0.051***  0.048***
-              (0.018)   (0.017)   (0.019)
+             （0.018） （0.017） （0.019）
               ......
 ───────────────────────────────────────────
 控制变量        未控制     已控制    已控制
@@ -39,7 +39,7 @@ R²               0.184     0.226     0.231
 - **主表不超过 6 列**（经验值；极端情况 7 列，绝不 8 列）
 - **线条**：上下横线 1.5 磅，其余横线与内部竖线 0.5 磅（官方示例表用细竖线分隔变量列），左右不封边
 - 显著性标记 `*** ** *` 统一用三档
-- 标准误在系数下方括号内，**不要用 t 值或 z 值**
+- 标准误放系数下方括号内，或与系数分列 / 合为一列（官方体例均允许，视表宽而定）；**不要用 t 值或 z 值**（经验建议）
 - 控制变量、固定效应行写"已控制 / 未控制"（官方示例写法），注明固定效应层级
 - 变量名用**中文**，名称与出现顺序在变量表、回归表、正文中完全一致；表内括号用全角"（）"
 - 表号 + 表名在表上方，注释在表下方

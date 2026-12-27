@@ -28,7 +28,7 @@ therefore must clear four gates:
    endogeneity, or a clean analytical structure.
 3. **Contribution-bearing.** The answer changes how the field thinks, not just confirms an obvious
    prior; "significance of the contribution" is the explicit bar.
-4. **Feasible under TAR norms.** It fits the 55-page initial limit and the data-authenticity /
+4. **Feasible under TAR norms.** It fits the 55-page limit and the data-authenticity /
    code-access regime (you can describe the data and share the processing code).
 
 ## Where TAR sits versus neighbors

@@ -14,7 +14,7 @@ description: Use when revising the prose, abstract, and introduction of a Journa
 
 ## The JEEA writing bar
 
-JEEA is **general interest**, so the writing must make **both the substantive question and the result legible early** to an economist outside the subfield. The introduction arc that works: **question → why it is hard (clean identification needed, or a disciplined model) → approach → headline result with its uncertainty → mechanism → contribution & lesson → brief roadmap.** Two house rules: the **headline estimate appears early with units and a standard error / confidence set, never a significance asterisk**, and the **abstract is short and answer-first** (state the finding, not just the topic). This is a late-stage polish — write the intro **last**, after identification, the model, and robustness have settled.
+JEEA is **general interest**, so the writing must make **both the substantive question and the result legible early** to an economist outside the subfield. The introduction arc that works: **question → why it is hard (clean identification needed, or a disciplined model) → approach → headline result with its uncertainty → mechanism → contribution & lesson → brief roadmap.** Two habits to keep: the **headline estimate appears early with units and a standard error / confidence set, never a significance asterisk**, and the **abstract is short and answer-first** (state the finding, not just the topic). This is a late-stage polish — write the intro **last**, after identification, the model, and robustness have settled.
 
 ## The introduction arc
 
@@ -52,7 +52,7 @@ The abstract is the co-editor's first (and sometimes only) read, so it must do t
 3. **Sentence 3 — the headline finding with its magnitude** (and, where natural, its uncertainty) — the answer, not the topic.
 4. **Sentence 4 — the lesson/contribution** that travels beyond the setting.
 
-Avoid "this paper studies / examines / investigates" openings; lead with what you found. Keep it within the JEEA author-guideline length (confirm on the live OUP page).
+Avoid "this paper studies / examines / investigates" openings; lead with what you found. JEEA's author guidelines state no abstract length (re-verified 2026-11-23); keep it short.
 
 ## Worked vignette (illustrative)
 
@@ -62,7 +62,7 @@ A draft abstract reads: "This paper studies the relationship between trade expos
 
 - Leading the intro with the estimator or the model's solver instead of the question
 - An abstract that names the topic but never states the finding
-- "Significant at the 1% level (\*\*\*)" anywhere — JEEA forbids significance asterisks; report the SE/CI
+- "Significant at the 1% level (\*\*\*)" anywhere — it hides the magnitude; report the SE/CI
 - Over-signposting ("Section 2… Section 3…") doing the work the argument should do
 - Throat-clearing and a survey-style literature recital in the intro
 - Over-claiming a general lesson the result does not support

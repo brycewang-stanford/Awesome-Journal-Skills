@@ -7,7 +7,7 @@ description: Use when auditing a MICRO submission before HotCRP upload — the 1
 
 Run this audit against the exact PDF headed to HotCRP. Anchors below are the MICRO
 2026 (59th) cycle — CFP and submission guidelines at `microarch.org/micro59/submit/`,
-checked 2026-07-08 and re-verified 2026-11-24 (MICRO 2027 not yet announced). Every
+checked 2026-07-08 and re-verified 2026-12-27 (MICRO 2027 not yet announced). Every
 number is a snapshot; reopen the current cycle's pages.
 
 ## Three traps that are specifically MICRO's
@@ -17,8 +17,8 @@ number is a snapshot; reopen the current cycle's pages.
    to a working day by assuming AoE. Convert to every co-author's timezone in writing
    during deadline week.
 2. **The abstract deadline is a registration gate, one week early.** No abstract in
-   HotCRP by the first date means no paper submission at all. Register placeholders
-   for every plausible paper; withdrawing is free, adding late is impossible.
+   HotCRP by the first date means no paper submission at all. Register
+   a near-final title and abstract for every paper you may submit; adding one late is impossible.
 3. **No appendix. At all.** The 2026 guidelines allow at most 11 pages of content
    plus unlimited references — and explicitly permit **no appendix**. Anything you
    planned to park after the references must be cut, absorbed into the 11 pages, or
@@ -31,8 +31,8 @@ number is a snapshot; reopen the current cycle's pages.
 | Content length | ≤ 11 pages, everything except references | Inspected; overlength rejected |
 | References | Unlimited pages | Must name **all authors — no "et al."** per entry |
 | Appendix | Forbidden | No parking space exists |
-| Fonts | Minimum 9pt everywhere, figures included | Checked visually, not just by tool |
-| Page numbers | **Required** on the submission | Unusual — most venues strip them |
+| Fonts | Minimum 9pt text and captions; 8pt references; figures must be legible in print | Checked visually, not just by tool |
+| Page numbers and banner | Page numbers and the submission-number confidentiality banner **required** | Unusual — most venues strip page numbers |
 | Template | MICRO 2026 LaTeX template strongly encouraged | Geometry edits and `\vspace` squeezing barred |
 | Inspection | Visual **and** automated | Passing the HotCRP format checker is *not* clearance |
 
@@ -66,7 +66,7 @@ exiftool paper.pdf | grep -iE "author|creator"
 
 ## HotCRP sequencing for deadline week
 
-1. **T-8 days (abstract deadline):** register title, abstract, authors, topics,
+1. **T-7 days (abstract deadline):** register title, abstract, authors, topics,
    conflicts. Topic checkboxes drive reviewer assignment — pick for the mechanism,
    not the application domain.
 2. **T-3:** freeze the evaluation; regenerate all figures from the run archive so
@@ -79,7 +79,7 @@ exiftool paper.pdf | grep -iE "author|creator"
 
 ## What the abstract registration should actually contain
 
-The T-8 abstract is not a formality — reviewers bid on it and topic-matching runs
+The T-7 abstract is not a formality — reviewers bid on it and topic-matching runs
 from it. Three failure modes to avoid at the registration gate:
 
 - **Placeholder prose** ("we study caches") attracts mismatched bidders whose
@@ -101,11 +101,12 @@ MICRO 2026 opened an inaugural **Industry Track** with its own CFP and a review
 process tailored to production constraints (`micro59/submit/industrial.php`). If the
 paper's value is deployment evidence rather than a new general mechanism, route it
 there deliberately — do not let a production paper be judged by main-track novelty
-rules. Verified 2026-11-24: same deadlines as the main track; **single-blind** (all
+rules. Verified 2026-12-27: same deadlines as the main track; **single-blind** (all
 affiliations disclosed); first author and a majority of authors must be current
 industry employees; internship projects go to the main track; a brief statement
-justifying the Industry Track is required at submission; general MICRO formatting
-rules and page limits apply. Its review-form details remain 待核实.
+justifying the Industry Track is required at submission; the general MICRO formatting
+rules and page limits apply, i.e. 11 pages excluding references. The track call
+publishes no review form (read 2026-12-27).
 
 ## If something goes wrong at the wire
 
@@ -149,7 +150,7 @@ it lists as *not checked* still needs the manual items below.
 [Clock] deadline in EDT: <local equivalents per author>
 [Abstract gate] registered by T-7: yes / no
 [Pages] content: N/11 · references: N (unlimited) · appendix present: must be "no"
-[Format] 9pt floor / page numbers / template intact / no vspace hacks: pass-fail each
+[Format] 9pt floor / page numbers / banner / template intact / no vspace hacks: pass-fail each
 [References] entries with "et al.": N (must be 0)
 [Anonymity] artifact links anonymized-or-removed / metadata clean / no acks: pass-fail
 [Track] main / industry — one-line justification

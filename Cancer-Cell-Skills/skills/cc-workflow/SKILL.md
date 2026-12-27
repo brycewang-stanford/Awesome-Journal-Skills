@@ -63,7 +63,7 @@ Default assumption: unless the user says otherwise, treat the target as **Cancer
 
 ## Differences vs. JAMA-style clinical packs
 
-If the work is a clinical trial or epidemiological cohort with patient-level outcomes as the core unit, a clinical-trial pack (CONSORT / STROBE / registration) fits better. Cancer Cell's unit is a **mechanism validated across systems**, not a trial endpoint.
+If the work is a clinical trial or epidemiological cohort whose only result is a patient-level outcome, a clinical-trial pack (CONSORT / STROBE / registration) fits better. Cancer Cell does publish clinical trials, but those that yield **biological insight**, not a trial endpoint alone.
 
 ## Worked routing example
 

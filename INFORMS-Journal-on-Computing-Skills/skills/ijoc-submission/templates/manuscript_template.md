@@ -6,7 +6,7 @@ A concise title naming the mechanism or contribution.
 
 ## Abstract
 
-State the question, design or review frame, key finding, and implication. Re-check any journal-specific word limit.
+State the question, design or review frame, key finding, and implication. At most 300 words, non-technical language, no formulas or mathematical notation.
 
 ## 1. Introduction
 

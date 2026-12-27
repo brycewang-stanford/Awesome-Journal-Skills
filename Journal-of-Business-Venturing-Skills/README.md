@@ -15,7 +15,7 @@ Agent skill stack for manuscripts targeted at the **Journal of Business Venturin
 
 This repository is opinionated. It is **not** a generic "management writing" toolbox. It is a **JBV-specific** stack built around JBV's defining bar: a paper must illuminate the **entrepreneurial phenomenon in its myriad of forms** and make a clear theoretical contribution to entrepreneurship — entrepreneurship must be *central*, not an incidental empirical setting. It covers phenomenon-driven topic selection, multidisciplinary theory development (economics, psychology, sociology), literature positioning in the entrepreneurship conversation, methodologically pluralistic design and analysis (econometrics on novel venture datasets, experiments, qualitative process work, mixed methods), theoretical-contribution framing, Elsevier house-style exhibits and prose, Editorial Manager submission under double-anonymized review, area-editor review routing, and R&R rebuttals.
 
-> Durable norms only. Editors, area-editor domains, APCs, metrics, and policies change — always verify on the official JBV Guide for Authors (ScienceDirect), editorial-board page, open-access page, and Editorial Manager portal. `resources/official-source-map.md` was refreshed on 2026-06-20.
+> Durable norms only. Editors, area-editor domains, APCs, metrics, and policies change — always verify on the official JBV Guide for Authors (ScienceDirect), editorial-board page, open-access page, and Editorial Manager portal. `resources/official-source-map.md` was refreshed on 2026-12-27.
 
 ---
 
@@ -32,7 +32,7 @@ JBV imposes constraints that differ materially from general management or econom
 | Routing                 | **Area editors / handling editors** under the Co-EICs shape review | Fit with the relevant domain shapes routing and outcome          |
 | Review                  | **Double-anonymized**; minimum two reviewers                       | Anonymize fully (no names, affiliations, acknowledgements)       |
 | Submission              | Elsevier **Editorial Manager**; flexible references at submission  | Separate title page + anonymized manuscript; co-submit Data in Brief/MethodsX |
-| Declarations            | Competing-interest **and** generative-AI disclosure required       | Both mandatory at submission                                     |
+| Declarations            | Competing-interest declaration always; generative-AI disclosure if AI was used | Complete the declarations tool even with nothing to declare |
 | Data                    | Elsevier **Option C** research-data policy                         | Deposit/cite/link data or explain why data cannot be shared      |
 
 Generic "scientific writing" or "social-science methods" packs do not address these constraints.
@@ -117,7 +117,7 @@ jbv-rebuttal
 
 ### Resources
 
-- [`resources/official-source-map.md`](resources/official-source-map.md) — every used fact + official URL + accessed date; refreshed 2026-06-20
+- [`resources/official-source-map.md`](resources/official-source-map.md) — every used fact + official URL + accessed date; refreshed 2026-12-27
 - [`resources/external_tools.md`](resources/external_tools.md) — entrepreneurship data sources (GEM / PSED / Kauffman / PitchBook / Crunchbase / Kickstarter) and analysis software (Stata survival/panel, R `fixest`/`survival`, NVivo, fsQCA, G*Power)
 
 ---
@@ -128,7 +128,7 @@ jbv-rebuttal
 - **Multidisciplinary by design** — grounded in economics, psychology, and sociology, and welcoming anthropology, geography, history, and multiple functional areas.
 - **Area-editor / handling-editor routing** — manuscripts are routed under the current Co-Editors-in-Chief; fit with the relevant entrepreneurship domain matters.
 - **Theories, narratives, and interpretations** — JBV elevates interesting narrative and interpretive theorizing alongside hypothesis-testing.
-- **FT50 / discipline-defining flagship** — a high theory bar; off-topic or insufficiently theorized work is commonly desk-rejected.
+- **FT50 / discipline-defining flagship** — a high theory bar; off-topic or insufficiently theorized work risks a desk reject.
 - **Built-in co-submission** — Data in Brief / MethodsX artifacts attach in the Editorial Manager workflow.
 
 ---

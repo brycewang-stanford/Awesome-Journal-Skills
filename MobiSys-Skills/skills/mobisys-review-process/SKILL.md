@@ -67,8 +67,8 @@ the organizing-committee page before making process claims — the mechanics are
 
 ```text
 [Current stage] submitted / round-1 / round-2 reviews / rebuttal / decision / camera-ready
-[Decision actors] <reviewers / AC / chairs>
+[Decision actors] <TPC reviewers / PC chairs / shepherd>
 [Likely leverage] <contribution / on-device evidence / energy-latency rigor / clarity>
-[Forbidden moves] <identity leak / out-of-scope new results in rebuttal>
+[Forbidden moves] <undeclared conflict / out-of-scope new results in rebuttal>
 [Next response move] <one action>
 ```

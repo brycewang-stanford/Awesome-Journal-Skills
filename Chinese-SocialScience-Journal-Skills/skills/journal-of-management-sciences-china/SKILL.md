@@ -52,8 +52,8 @@ description: Use when targeting 《管理科学学报》(Journal of Management S
 - 官方投稿指南：https://jmsc.tju.edu.cn/jmsc/site/menu/20070624153255001?id=20070624153255001 （2026-12-27 直接读取，与深度包来源表一致）；刊文范围：https://jmsc.tju.edu.cn/jmsc/site/menu/20070624153321001?id=20070624153321001 。
 - 截至该日已核实：双盲审稿，至少两位匿名审稿人；上传稿须去除中英文作者、单位和基金信息。
 - 全文以不超过 **8000 字**为宜，有价值的综述可放宽至 12000 字（含图表）；摘要不超过 300 字，关键词 3–8 个；Word 或 PDF 格式。长证明须据此精简。
-- 鼓励（不强制）提供原始数据和代码；投稿指南写刊用后按规定付酬，未见版面费条款，也未提 JEL 与 AI 政策，向编辑部确认。
-- 唯一官网为 jmsc.tju.edu.cn，从未授权第三方代投或收费发表；冒名诈骗多发。完整投稿流程请安装 `journal-of-management-sciences-in-china-skills`。
+- 鼓励（不强制）提供原始数据和代码；不收审稿费（主办方国自然委管理科学部刊物页：https://www.nsfc.gov.cn/p1/2857/3206/65653.html ，2026-12-27 读取，页面无日期）；投稿指南写刊用后按规定付酬，未见版面费条款，也未提 JEL 与 AI 政策，向编辑部确认。
+- 唯一官网为 jmsc.tju.edu.cn，从未授权第三方代投或收费发表。编辑部 2025-12-01 声明（https://jmsc.tju.edu.cn/jmsc/news/view/20251201163215001 ）称网上有冒充本刊的虚假网站及中介机构（未列网址），2026-08-31 通告（https://jmsc.tju.edu.cn/jmsc/news/view/20260831145355001 ）又提醒假“学术质量复核”邮件；官方邮箱只有 jmsc@tju.edu.cn（均 2026-12-28 查阅）。完整投稿流程请安装 `journal-of-management-sciences-in-china-skills`。
 - 若本 skill 与最新官方要求冲突，以官方要求为准
 
 ## 投稿前自检

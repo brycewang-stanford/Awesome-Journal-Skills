@@ -15,7 +15,7 @@ description: Use when anticipating the objections a World Development (WD) manus
 
 ## The WD review reality
 
-WD review is **double-anonymized**: at least two independent referees, who cannot see who you are (and you cannot see them). Because WD is multidisciplinary, the referee pool is **heterogeneous in method and standard** — a single paper may be read by an applied economist who wants tighter identification and a development sociologist who wants richer context and reflexivity. The strategic implication: **a WD paper must satisfy more than one evidentiary culture at once.** A paper that is bulletproof to one referee community but illegible or naive to the other is the classic WD split-decision that stalls.
+WD review is **double-anonymized**: suitable papers typically go to at least two independent referees, who cannot see who you are (and you cannot see them). Because WD is multidisciplinary, the referee pool is **heterogeneous in method and standard** — a single paper may be read by an applied economist who wants tighter identification and a development sociologist who wants richer context and reflexivity. The strategic implication: **a WD paper must satisfy more than one evidentiary culture at once.** A paper that is bulletproof to one referee community but illegible or naive to the other is the classic WD split-decision that stalls.
 
 Anonymize hard, too — WD's double-blind model means self-citation patterns, "in our previous work," named local institutions, or a give-away acknowledgments line can unmask you and prejudice review.
 

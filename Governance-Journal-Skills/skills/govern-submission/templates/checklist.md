@@ -33,7 +33,7 @@ page before relying on it (检索于 2026-12-27；以官网为准).
 ## 4. Data Availability Statement (required)
 - [ ] **Data Availability Statement completed** (the author page does not say where it goes; follow the portal)
 - [ ] Statement matches the correct case: openly available / restricted-with-access / not applicable
-- [ ] If shared: a **DOI-citable repository** named (Harvard Dataverse / OSF / Zenodo), with the DOI/URL
+- [ ] If shared: a **DOI-citable repository** named (Harvard Dataverse / Zenodo), with the DOI/URL
 - [ ] If restricted: reason given + exact access route (application, provider contact, data-use agreement)
 - [ ] Replication master script reproduces every table/figure; README + seeds + pinned versions included
 - [ ] Synthetic data provided where the real data cannot be shared (where feasible)

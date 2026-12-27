@@ -54,7 +54,7 @@ description: Use when deciding which cie-* sub-skill to invoke next, or when seq
 
 - "我有干净政策冲击 + 厚稳健性 + 落地政策" → 本刊正中
 - "TWFE + 交错处理但不谈异质性偏误" → `cie-did-identification`
-- "机制只有三步中介" → `cie-mechanism`（编委对其有保留，见江艇 2022）
+- "机制只有三步中介" → `cie-mechanism`（方法上受质疑，见江艇 2022）
 - "审稿人又要我补稳健性" → `cie-robustness`
 - "主表只报星号不报量级" → `cie-tables-figures`
 

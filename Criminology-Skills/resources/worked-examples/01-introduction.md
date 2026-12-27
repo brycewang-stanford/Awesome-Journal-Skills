@@ -129,5 +129,5 @@ Mapped to the skill checklists:
   spelled on first use (`crim-writing-style`).
 
 > Next: benchmark against real, web-verified *Criminology* papers whose intros execute this
-> turning-point / mechanism-first arc, and see [`../code/`](../code/) for the within-person and
-> survival command chains referenced above.
+> turning-point / mechanism-first arc, and see [`../code/`](../code/) for the panel fixed-effects
+> and causal-design command chains (it holds no survival-model script).

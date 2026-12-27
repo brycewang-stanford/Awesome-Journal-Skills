@@ -14,16 +14,16 @@ description: "Use when running the final pre-submission preflight for the Americ
 
 ## Process facts (re-verified 2026-11-24 on the official AEA pages；以官网为准)
 
-- AEJ: Micro is one of the AEA's four field journals (founded 2009 — 待核实, quarterly); submission is through **ScholarOne Manuscripts** as a PDF (under 10 MB when reasonably possible). Editor (re-verified 2026-11-24): **Navin Kartik** (Yale, since Fall 2025); coeditors Ali, Bonatti, Rozen, Xu — re-verify the masthead before submission.
+- AEJ: Micro is one of the AEA's four field journals (first issue February 2009, quarterly); submission is through **ScholarOne Manuscripts** as a PDF (under 10 MB when reasonably possible). Editor (re-verified 2026-11-24): **Navin Kartik** (Yale); coeditors Ali, Bonatti, Rozen, Xu — re-verify the masthead before submission.
 - **Author-anonymized submission (changed fall 2026):** the AEA has launched a three-year randomized controlled trial of author-anonymized ("double-blind") reviewing across the AER, AER: Insights and the four AEJs, and the submission guidelines now require **anonymized manuscripts** for every submission: title and abstract at the top of the first page; author names, affiliations, contact information and the acknowledgement footnote in a separate PDF labelled "title page"; self-citations by name, never "my/our previous work"; no identifying locations, IRB approvals, or personal-website links; no RCT-registration entry in the reference list; supplementary appendix and response letters anonymized. The editorial-policy page still describes single-blind review (the control arm), so plan for either.
-- **Abstract:** **100 words or fewer** (required). JEL classification customary per AEA practice (not stated as a rule on the current AEJ pages); keywords expected.
+- **Abstract:** **100 words or fewer** (required). JEL classification customary per AEA practice (not stated as a rule on the current AEJ pages); keywords likewise.
 - **Length:** strongly recommended **not to exceed 45 pages**, including figures, tables, references, and in-paper appendices, at a minimum of **12-point font, 1.5 spacing, 1-inch margins** (references may be single spaced); all pages numbered. Average article: 36–37 typeset pages.
 - **Cover letter:** not required — use it (preferably the form field) only for coeditor conflicts or data-access limitations. Any AI use in preparing the manuscript must be briefly described during submission.
 - **Submission fee:** AEA members **$200** (high-income) / **$100** (middle-income) / **$0** (low-income); nonmembers **$300 / $200 / $0**; scaled by membership and country income classification. Papers rejected without review are refunded **50%**. (Amounts **volatile** — confirm on the AEA submissions page.)
 - **Publication fee:** **$15 per typeset page** assessed at page proofs (papers first submitted on or after Feb 1, 2024) — distinct from the submission fee.
 - **Data & code:** the **AEA Data and Code Availability Policy** (administered by the **AEA Data Editor**, Lars Vilhuber) applies to papers with **empirical work, simulations, or experimental work**; deposit to the **AEA Data and Code Repository (openICPSR)**; verified before acceptance. Pure-theory papers still deposit numerical/simulation code.
 - **House style:** AEA style; proofs in appendix where long; numerical examples to illustrate; report **standard errors in parentheses (the style guide says not to use significance asterisks)** for empirical/experimental work; tables at most 9 columns.
-- **What to expect after submit:** a co-editor screens for fit and may **desk-reject** without referees; otherwise expert referees verify the proofs. Choose JEL codes that route the paper to a co-editor in the right subfield (see `aejmic-referee-strategy`).
+- **What to expect after submit:** a co-editor screens for fit and may **desk-reject** without referees; otherwise expert referees verify the proofs. The editor assigns the co-editor, so make the subfield plain in the title, abstract and JEL codes (see `aejmic-referee-strategy`).
 
 ## Preflight checklist
 
@@ -74,7 +74,7 @@ it lists as *not checked* still needs the manual items below.
 ## Anti-patterns
 
 - Abstract over 100 words, or missing JEL codes
-- Significance asterisks, or a load-bearing proof exiled to supplementary files
+- Significance asterisks, or the proof of a formal result placed only in the Supplemental Appendix
 - Treating the data/code deposit as a post-acceptance afterthought (the Data Editor checks before acceptance)
 - Confusing the submission fee with the later $15/page publication charge
 - Leaving author names, affiliations, the acknowledgement footnote, or "our previous work" in the manuscript PDF — submissions must now be anonymized

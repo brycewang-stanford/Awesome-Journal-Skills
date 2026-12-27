@@ -36,7 +36,7 @@ USENIX Security is likely the right seat.
 | An auditable systems/measurement artifact | **USENIX Security** | Open-science + AE culture rewards reusable evidence |
 | Broad security with strong theory/formal framing | IEEE S&P (Oakland) | S&P's remit spans foundational and policy-adjacent security |
 | Applied crypto, or a topic in a CCS-strong subcommunity | ACM CCS | Deep applied-crypto and large PC coverage |
-| Network/protocol-centered, or wants a specific spring slot | NDSS | Network-and-distributed-systems framing, one annual cycle |
+| Network/protocol-centered | NDSS | Network-and-distributed-systems framing; two annual cycles too (NDSS 2027: summer and fall) |
 | Privacy-defining (PETs, anonymity, disclosure control) | PETS/PoPETs | Privacy-specialist reviewers |
 | Human-subjects / usability-centered | SOUPS | Usable-security expert pool |
 | Offense/PoC or exploit-forward | WOOT (or S&P/CCS) | Offensive-research venue |

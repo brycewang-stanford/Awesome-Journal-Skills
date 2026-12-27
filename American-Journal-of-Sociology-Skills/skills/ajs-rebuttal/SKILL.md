@@ -25,8 +25,10 @@ Both reward calm, specific, evidence-based engagement over defensiveness. Verify
 3. **Concede or contest, explicitly.** If you agree, show the change. If you disagree, give a
    reasoned, evidence-based case — never ignore a point.
 4. **Reconcile conflicting reviewers.** When two anonymous reviewers disagree, adjudicate openly and
-   explain your choice; the editor decides, so make the reasoning legible.
-5. **Keep double-blind discipline** in any re-uploaded files (the revision is still anonymized).
+   explain your choice; the executive board (editor-in-chief + associate editors) decides, so make the
+   reasoning legible.
+5. **Keep double-blind discipline** in any re-uploaded files (the revision is still anonymized) **and in the
+   response memo itself**: AJS says the revision memo must not reveal your identity to the referees.
 
 ## Author Reply to a Comment (AJS-distinctive)
 
@@ -45,7 +47,7 @@ For each reviewer point, decide deliberately; the editor reads your reasoning, s
 | A change that strengthens the paper | concede; cite the location |
 | Deepening the theory (common at AJS) | concede and lead with it up front |
 | A change that would weaken the paper | contest with reasoned evidence |
-| Two reviewers disagree | adjudicate openly; the editor decides |
+| Two reviewers disagree | adjudicate openly; the executive board decides |
 
 ## Calibration with a quick example (hedged)
 

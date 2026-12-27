@@ -25,7 +25,7 @@ description: Use when running the final pre-submission preflight for an INFORMS 
 - **Resubmission:** a paper IJOC rejected may not return without written permission from the area editor or the Editor-in-Chief.
 - **Format:** single-column, **1.5-spaced, 12-point font, 1-inch margins, no footnotes**; **LaTeX strongly preferred** (`JOC-template.tex` in the Author Portal); MS Word accepted; PDF for the main document.
 - **Editor-in-chief:** **Andrea Lodi** (Cornell Tech / Technion), effective 2026-01-01, succeeding Alice E. Smith; per the INFORMS announcement and 2026 masthead (检索于 2026-12-27；投稿前以官网为准).
-- **Open access:** optional INFORMS Open Option, **US$3,000** in the February 2026 snapshot (an undated rendering shows US$3,150), assessed at production (not a submission fee); standard publication has no APC.
+- **Open access:** optional INFORMS Open Option, **US$3,150** (search rendering of the live guidelines, 2026-12-27; US$3,000 in the February 2026 snapshot), assessed at production (not a submission fee); standard publication has no APC.
 
 ## Preflight checklist
 

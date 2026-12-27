@@ -83,7 +83,7 @@ as you go. Check licenses and current access terms before use.
   in-text ordering convention is **chronological, then alphabetical within a year** (a, b disambiguation),
   with **"et al." for three or more authors** — not purely alphabetical
 - Typesetting: LaTeX (TeX Live / MacTeX, Overleaf); JOLE accepts LaTeX with `.bib`/`.bst` rules and
-  Biblatex/Biber (required directive line) — confirm current guidance
+  a directive line for Biblatex/Biber; the official checklist also says authors are not using Biber, so prefer BibTeX
 - Title page must carry **all co-authors' names, institutions, and emails** (single-blind review)
 
 ## 7. Process & portal

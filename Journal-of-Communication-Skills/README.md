@@ -45,7 +45,7 @@ JoC's constraints differ from a field journal or a methods journal:
 | Distinctive format    | **JoC Forum** — review essays on three or more books (3,000–6,000 words)        | Contact the Forum editors first; not a short-article slot        |
 
 Volatile specifics (editors and term, exact caps, fee/APC, policy wording) change — items not directly
-confirmed are marked **待核实** in [`resources/official-source-map.md`](resources/official-source-map.md).
+confirmed are marked **需复核** in [`resources/official-source-map.md`](resources/official-source-map.md).
 **Verify on the official journal page.**
 
 ### Submission formats
@@ -141,7 +141,7 @@ plan your Open Science Badge materials. The **JoC Forum** is only for multi-book
 ### Resources
 
 - [`resources/external_tools.md`](resources/external_tools.md) — communication data sources (ANES / CES / Pew / HINTS / GDELT / Media Cloud) + R / SPSS-PROCESS / Mplus / Python and qualitative/CAQDAS tooling
-- [`resources/official-source-map.md`](resources/official-source-map.md) — official OUP / ICA URLs behind every fact, with 待核实 markers on unverified items
+- [`resources/official-source-map.md`](resources/official-source-map.md) — official OUP / ICA URLs behind every fact, with 需复核 markers on unverified items
 
 ---
 
@@ -149,7 +149,7 @@ plan your Open Science Badge materials. The **JoC Forum** is only for multi-book
 
 - It does not write a submittable manuscript for you
 - It does not simulate any specific editor's or reviewer's taste
-- It does not assert volatile metadata (current editors and term, exact caps, fee/APC, policy wording) — verify on the official page; unverified items are marked 待核实
+- It does not assert volatile metadata (current editors and term, exact caps, fee/APC, policy wording) — verify on the official page; unverified items are marked 需复核
 - It does not decide whether your question is of general significance to communication — that is the researcher's call
 
 ---

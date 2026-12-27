@@ -43,14 +43,14 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Official author guidelines: https://jhr.uwpress.org/content/authors (verified 2026-11-24 in the depth pack), with the Editorial Policies PDF: https://journals.uwpress.wisc.edu/PDFs/JHR-Editorial-Policies.pdf (September 2024).
-- Verified essentials, as of 2026-11-24:
+- Official author guidelines: https://jhr.uwpress.org/content/authors (verified 2026-12-27 in the depth pack), with the Editorial Policies PDF: https://journals.uwpress.wisc.edu/JHR/admin/JHR-Editorial-Policies-July-2025.pdf (July 2025, read 2026-12-28; it replaces the September 2024 file).
+- Verified essentials, as of 2026-12-27:
   - Single-anonymous review: reviewers see author names.
   - At most 40 pages including references, tables, and figures (12-point, 1.5 spacing), or 50 pages if double-spaced; overflow goes in an online appendix.
   - Fee USD 175, nonrefundable, also for out-of-scope papers; no fee for invited revisions.
-  - A disclosure statement for each author and a data availability statement go before the body, with a data-archive plan in a footnote. Request any replication-policy exemption at initial submission.
+  - A disclosure statement for each author and a data availability statement go before the body, with a data-archive plan in a footnote. Disclose any and all AI use in the study and the manuscript at submission. Request any replication-policy exemption at initial submission.
 - For the full workflow install `jhr-skills`.
-- Re-check the fee (the older policies PDF still says USD 150) and the deposit rules on the day you submit.
+- Re-check the fee (the USD 150 in the September 2024 policies PDF is the old amount) and the deposit rules on the day you submit.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
@@ -83,6 +83,6 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <does the identification clear JHR's applied-micro bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <submission system / fee / JEL / data-code policy / exhibits>
+[Official items to re-check] <submission system / fee / JEL / data-code policy / AI disclosure / exhibits>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

@@ -28,8 +28,8 @@ short papers ≤2), so this is a real allocation problem, not a dumping ground.
 - The **evaluation platform description** sufficient to trust the numbers (topology, hardware,
   scale).
 
-Reviewers are not required to read appendices or run artifacts to reach a decision; if acceptance
-hinges on it, it is body content.
+The call does not say that reviewers must read appendices or run artifacts, so assume they may not;
+if acceptance hinges on it, it is body content.
 
 ## What the appendix is for
 

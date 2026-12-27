@@ -103,4 +103,4 @@ re-analysis** answers both the methods and over-reach objections, keeping datase
 ## Supplementary resources
 
 - [`../../resources/external_tools.md`](../../resources/external_tools.md) — statistics packages for requested re-analyses
-- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — review model and decision categories
+- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — review model and editorial decision

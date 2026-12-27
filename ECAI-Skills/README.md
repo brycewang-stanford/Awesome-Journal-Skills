@@ -13,7 +13,7 @@ one — that survives a broad reviewer pool; packaging the **double-blind** subm
 Official basis: the **ECAI 2027 main-track call, PAIS call, Important Dates and author FAQ, checked
 2026-12-27**, with the IJCAI-ECAI 2026 and ECAI 2025 calls (2026-11-23) and older editions, FAIA
 volumes and dblp (2026-07-09) as background. The full trail, including how each page was read and
-everything still marked 待核实, is in
+the items ECAI 2027 has not published yet, is in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
 > **Live edition: ECAI 2027** — the 30th ECAI, **standalone**, **Athens, Greece, 2-7 October 2027**,
@@ -84,7 +84,7 @@ authors arriving from an ML venue, a software-engineering conference, or a journ
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Eighteen sources with URLs and access dates; the ECAI 2027 dates and rules; earlier editions as history; the explicit 待核实 list. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Nineteen sources with URLs and access dates; the ECAI 2027 dates and rules; earlier editions as history; the list of items not published yet. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces for ECAI 2027 and earlier editions, plus cross-check sources and author-side verification passes. |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Five web-verified ECAI/PAIS Outstanding-Paper honorees across five contribution shapes, with self-check questions and a sibling-confusion guard. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional planning-with-learning paper's abstract and introduction rebuilt to the ECAI arc, before → after. |
@@ -166,10 +166,10 @@ distinguishable:
 
 1. **Verified facts, labelled by edition** — carry dates/budgets and trace to a numbered source in
    the source map (e.g. the ECAI 2027 dates and 7+2 budget, the FAIA Vol. 392 for ECAI 2024).
-2. **Reported facts** — read only via secondary renderings and labeled as such (e.g. exact organizer
-   rosters, acceptance figures given as context).
-3. **Unverifiable-at-check-time items** — explicitly marked 待核实 (e.g. the ECAI 2027
-   template files, publisher, submission-site address and response length).
+2. **Reported facts** — read only via secondary renderings and labeled as such (e.g. acceptance
+   figures given as context).
+3. **Items not published yet** — labelled with the check date (e.g. the ECAI 2027 template
+   files, publisher, submission-site address and response length; checked 2026-12-28).
 
 If any statement presents class 2 or 3 material in class 1 voice, treat it as a bug and fix it
 against the live official pages.

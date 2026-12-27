@@ -11,8 +11,9 @@
 >
 > **Use principle (zero hallucination):** this file gives **design positioning only**. It does not
 > reproduce or invent findings, coefficients, or formal results — read the original on Cambridge Core
-> before citing any claim or number. For IO-specific scope, policy, and a "do-not-misattribute" list, see
-> [`../official-source-map.md`](../official-source-map.md).
+> before citing any claim or number. For IO-specific scope and policy, see
+> [`../official-source-map.md`](../official-source-map.md); the "do-not-misattribute" list is at the bottom of
+> this file.
 
 ---
 

@@ -11,7 +11,7 @@ volatile items against the official author pages (检索于 2026-12-27；以官�
 6. **Replication hygiene.** Non-replicating effects flagged, not reviewed as settled.
 7. **Exhibits.** One conceptual framework figure makes the spine visible; synthesis table compresses the evidence; permissions secured for reproduced exhibits (see `arpsych-tables-figures`).
 8. **Voice.** Authoritative yet accessible to an adjacent psychologist; abstract and intro written last; substantive future-directions close (see `arpsych-writing-style`).
-9. **Transparency.** Search documented; any meta-analysis reproducible with deposited data/code (OSF DOI) (see `arpsych-transparency-and-reproducibility`).
+9. **Transparency.** Search documented; any meta-analysis reproducible with deposited data/code (repository DOI) (see `arpsych-transparency-and-reproducibility`).
 10. **Length.** Within the length assigned in the invitation letter, figures and tables included, and the Production Editor's reference maximum.
 11. **Prep & references.** Double-spaced, 12-point; references complete, accurate, and in Annual Reviews Harvard (name-and-year) style; abstract at most 150 words; at most 6 keywords.
 12. **Declarations.** Conflict-of-interest / potential-bias disclosure and funding prepared; AI not listed as an author, and any AI use noted in Acknowledgments.

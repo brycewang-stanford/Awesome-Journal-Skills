@@ -16,7 +16,7 @@ the `osdi27.usenix.hotcrp.com` deadlines page, plus the OSDI '26 conference page
 Artifacts (the latest published artifact call). The original 2026-07-08 pass — OSDI '26 CFP
 and author requirements, the USENIX blog posts on OSDI's annual cadence and the retirement of
 USENIX ATC — was read through search-engine renderings because `usenix.org` then returned
-HTTP 403; the full trail, including everything still marked 待核实, is in
+HTTP 403; the full trail, including everything not yet published for '27, is in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## What makes OSDI different from other venues
@@ -28,7 +28,7 @@ and most of the mistakes made by authors arriving from ACM or ML conferences:
   the event begins** — every OSDI paper since the 1990s is a free PDF on `usenix.org`.
   There is no paywall, no ACM DL fee, and no author publication charge.
 - **Submission runs on HotCRP**, not OpenReview or CMT, with USENIX's local-time
-  convention: OSDI '27 abstracts are due **December 1, 2026** and papers **December 8,
+  convention: OSDI '27 abstracts were due **December 1, 2026** and papers **December 8,
   2026**, both **5:59 pm EST (2:59 pm PST)**, not Anywhere-on-Earth midnight.
 - **12 reviewed pages, references free, no appendices in the PDF.** Unlimited reference
   pages, but no appendix material in the submitted PDF; new in '27, **supplementary
@@ -51,7 +51,7 @@ and most of the mistakes made by authors arriving from ACM or ML conferences:
 - **Artifact evaluation via the sysartifacts community**, after conditional acceptance.
   The latest published call (OSDI '26) evaluated only the **Artifacts Available** badge —
   a deliberate narrowing from the earlier Available / Functional / Reproduced triple; the
-  OSDI '27 call is not yet published (待核实).
+  OSDI '27 call is not yet published (checked 2026-12-28; recheck each cycle).
 - **Both OS flagships are now annual.** OSDI has run yearly since 2021 and SOSP yearly
   since 2024, so a December OSDI miss retargets within months, not years.
 - **Best-paper lineage**: the **Jay Lepreau Best Paper Award**, inaugurated at OSDI '08.
@@ -62,7 +62,7 @@ and most of the mistakes made by authors arriving from ACM or ML conferences:
 | --- | --- |
 | [`osdi-topic-selection`](skills/osdi-topic-selection/SKILL.md) | Apply the built-and-measured test, choose Research vs Operational Systems track, and route between OSDI, SOSP, NSDI, FAST, EuroSys, and ATC. |
 | [`osdi-workflow`](skills/osdi-workflow/SKILL.md) | Run the December-to-July year: title registration, submission, the silent review window, artifact deadline, shepherded final papers, Baltimore. |
-| [`osdi-writing-style`](skills/osdi-writing-style/SKILL.md) | Build the systems narrative — pain point, abstraction, mechanism, measurement — inside 12 pages that reviewers are told to down-rank for padding. |
+| [`osdi-writing-style`](skills/osdi-writing-style/SKILL.md) | Build the systems narrative — pain point, abstraction, mechanism, measurement — inside 12 pages, without padding (the OSDI '26 CFP told reviewers to down-rank it; the '27 CFP does not repeat that). |
 | [`osdi-related-work`](skills/osdi-related-work/SKILL.md) | Cover the six systems literature lanes, exploit USENIX's free proceedings for verification, and keep own-prior-work anonymous under the renamed-system rule. |
 | [`osdi-experiments`](skills/osdi-experiments/SKILL.md) | Design an evaluation that answers research questions: mature baselines, realistic workloads, scalability, tail behavior, and component breakdowns. |
 | [`osdi-reproducibility`](skills/osdi-reproducibility/SKILL.md) | Record hardware, configuration, workload, and measurement provenance while experiments run, so the artifact and the paper cannot drift apart. |
@@ -71,13 +71,13 @@ and most of the mistakes made by authors arriving from ACM or ML conferences:
 | [`osdi-submission`](skills/osdi-submission/SKILL.md) | Final HotCRP audit: the two December deadlines, EST/PST cutoffs, 12-page check, institution-level anonymization, renamed-system rule, eight-submission cap, senior-reviewer nomination. |
 | [`osdi-review-process`](skills/osdi-review-process/SKILL.md) | Model the double-blind PC pipeline with no rebuttal: what reviewers see, how conditional acceptance and shepherding work, where author leverage lives. |
 | [`osdi-author-response`](skills/osdi-author-response/SKILL.md) | Operate in a no-rebuttal regime: pre-empt objections in the submission, then treat the shepherd revision letter as the real author response. |
-| [`osdi-camera-ready`](skills/osdi-camera-ready/SKILL.md) | Deliver the June final paper: 14 pages plus references, the artifact appendix (rules 待核实 for '27), de-anonymization, USENIX open-access publication, presenter duties. |
+| [`osdi-camera-ready`](skills/osdi-camera-ready/SKILL.md) | Deliver the June final paper: 14 pages plus references, the artifact appendix (an OSDI '26 rule; no '27 rule published), de-anonymization, USENIX open-access publication, presenter duties. |
 
 ## Resources
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Twelve official sources with URLs and access dates, verified OSDI '27 facts with OSDI '26 history, the access-method note, and the explicit 待核实 list. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Fourteen official sources with URLs and access dates, verified OSDI '27 facts with OSDI '26 history, the access-method note, and the list of items OSDI '27 has not published. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces (USENIX pages, HotCRP, sysartifacts) plus author-side verification passes to run before upload. |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Five dblp/USENIX-verified OSDI papers across two decades and five system classes, with self-check questions and a sibling-venue misattribution guard. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional storage-system abstract and introduction rebuilt into the OSDI design-narrative arc, before → after. |
@@ -147,7 +147,8 @@ OSDI-Skills/
   and Junfeng Yang (Columbia University).
 - 2027 pipeline: abstract registration **December 1, 2026** · complete papers
   **December 8, 2026** (both 5:59 pm EST / 10:59 pm UTC, on HotCRP) · notification
-  **March 16, 2027** · final papers **June 3, 2027**. Artifact dates 待核实 (call not yet out).
+  **March 16, 2027** · final papers **June 3, 2027**. Both submission
+  deadlines have passed. Artifact dates are not published (call not out on 2026-12-28).
 - Format: **12 pages** including figures and tables plus unlimited references at
   submission; **no appendices** in the submitted PDF; optional **supplementary files**;
   **14 pages** plus references for accepted papers.
@@ -170,8 +171,8 @@ distinguishable:
    the source map (e.g., the 12-page body, the December 8, 2026 deadline, the senior
    reviewer nomination).
 2. **Reported facts** — found only in secondary renderings and labeled as such.
-3. **Unverifiable-at-check-time items** — explicitly marked 待核实 and phrased as
-   questions to resolve, never as facts (e.g., the OSDI '27 artifact badges, whether the
+3. **Items not yet published** — listed as such in the source map, to recheck each
+   cycle, never stated as facts (e.g., the OSDI '27 artifact badges, whether the
    early review round runs, registration rates).
 
 If any statement in the skills presents class 2 or 3 material as class 1, treat it as a

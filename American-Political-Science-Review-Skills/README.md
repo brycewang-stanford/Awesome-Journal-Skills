@@ -44,13 +44,13 @@ APSR's constraints differ from a field journal or a methods journal:
 | Distinctive tracks    | Registered Reports + Replications and Reappraisals + Syntheses                | Choose the right track up front                                  |
 
 Volatile specifics (editors and term, exact caps, fee/APC, policy wording) change — items not directly
-confirmed are marked **待核实** in [`resources/official-source-map.md`](resources/official-source-map.md).
+confirmed are marked **需复核** in [`resources/official-source-map.md`](resources/official-source-map.md).
 **Verify on the official journal page.**
 
 ### Five publication tracks
 
 - **Regular Articles** — most **< 11,000 words**; the discipline's main research format.
-- **Research Notes** — focused contributions, **< 7,000 words** (see 待核实 on the exact cap).
+- **Research Notes** — focused contributions, **< 7,000 words** (see 需复核 on the exact cap).
 - **Replications and Reappraisals** — replicate, reproduce, or reassess prior findings.
 - **Syntheses** — integrative pieces that consolidate a literature or debate.
 - **Registered Reports** — Stage 1 design + analysis plan reviewed and accepted **before** results.
@@ -129,7 +129,7 @@ track; if you are reassessing a published finding, consider **Replications and R
 | `apsr-research-design`               | Defend the design — causal inference, case selection, experiments, formal     |
 | `apsr-data-analysis`                 | Analysis norms, uncertainty, robustness, multiple-method triangulation        |
 | `apsr-tables-figures`                | Accessible, self-contained exhibits in APSA style                             |
-| `apsr-writing-style`                 | APSA Style Manual; reach the whole discipline within the word cap             |
+| `apsr-writing-style`                 | Chicago 17th author-date; reach the whole discipline within the word cap      |
 | `apsr-transparency-and-data-policy`  | APSR Dataverse reproducibility package; qualitative transparency; exemptions  |
 | `apsr-review-process`                | Double-anonymous review, desk screening, track choice, decision categories    |
 | `apsr-submission`                    | Editorial Manager preflight (anonymization, word count, ORCID, abstract)      |
@@ -138,7 +138,7 @@ track; if you are reassessing a published finding, consider **Replications and R
 ### Resources
 
 - [`resources/external_tools.md`](resources/external_tools.md) — political-science data sources (ANES / CCES / V-Dem / CSES / COW / ACLED / Manifesto Project) + R / Stata / Python and qualitative/CAQDAS tooling
-- [`resources/official-source-map.md`](resources/official-source-map.md) — official APSA / Cambridge URLs behind every fact, with 待核实 markers on unverified items
+- [`resources/official-source-map.md`](resources/official-source-map.md) — official APSA / Cambridge URLs behind every fact, with 需复核 markers on unverified items
 
 ---
 
@@ -146,7 +146,7 @@ track; if you are reassessing a published finding, consider **Replications and R
 
 - It does not write a submittable manuscript for you
 - It does not simulate any specific editor's or reviewer's taste
-- It does not assert volatile metadata (current editors and term, exact caps, fee/APC, policy wording) — verify on the official page; unverified items are marked 待核实
+- It does not assert volatile metadata (current editors and term, exact caps, fee/APC, policy wording) — verify on the official page; unverified items are marked 需复核
 - It does not decide whether your question is of general disciplinary significance — that is the researcher's call
 
 ---

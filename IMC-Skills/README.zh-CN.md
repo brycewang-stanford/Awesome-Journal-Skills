@@ -12,7 +12,7 @@ Contribution Award（社区贡献奖）**。
 papers、submission instructions 与 committees 页面（本包现以 **IMC 2027** 为准：美国佐治亚州亚特兰大，
 2027 年 10 月 25-29 日）；作为上一届的 IMC 2026 页面；IMC 2025 的 call；IMC HotCRP 站点；SIGCOMM 的
 IMC 事件页；以及 ACM Digital Library 的 IMC proceedings（`dl.acm.org` 在核验环境中仍返回 403）。
-完整记录（含所有 待核实 项）见
+2026-12-27 再次读取 IMC 2027 各页，规则与日期无变化，未决条目已逐一处理。完整记录见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 > 命名冲突提醒：“IMC” 也指 Leeds 的 *International Medieval Congress*、*Indian Management
@@ -28,7 +28,7 @@ IMC 事件页；以及 ACM Digital Library 的 IMC proceedings（`dl.acm.org` �
   数据集、ground truth 与方法 —— 而非新系统或新协议。系统出色而测量单薄的论文属 SIGCOMM/NSDI；
   技术朴素却揭示网络真实规律的论文才是 IMC 形态。
 - **每年两个截止日，含 One-Shot-Revision 轮。** IMC 设两个投稿截止日（IMC 2027：cycle 1 为
-  2026-11-17，cycle 2 为 2027-04-07），IMC 2027 并新增 **简短 rebuttal 阶段**。决定为 Accept、
+  2026-11-17，cycle 2 为 2027-04-07），IMC 2027 并新增 **简短 rebuttal 阶段**（面向进入第 2 轮评审的论文）。决定为 Accept、
   **One-Shot-Revision** 或 Reject。One-Shot-Revision
   是 **严格受限** 的返修：数条具体 action point、需一名审稿人 champion、由原审稿人在下一截止日
   复审 —— 不是开放式 major revision。
@@ -45,7 +45,7 @@ IMC 事件页；以及 ACM Digital Library 的 IMC proceedings（`dl.acm.org` �
   的标志性特征。
 - **走 ACM 路线、double-blind、篇幅较宽。** IMC 使用 **ACM `acmart` 模板**、**double-blind** 评审、
   上传参考文献 **BBL**，篇幅相对宽松（IMC 2027：技术内容 **≤13 页**，short paper ≤6 页，参考文献/附录
-  不限）。不要沿用 IEEE 双栏习惯。
+  不限）。不要沿用 IEEE 模板。
 
 ## Skills
 
@@ -57,7 +57,7 @@ IMC 事件页；以及 ACM Digital Library 的 IMC proceedings（`dl.acm.org` �
 | [`imc-related-work`](skills/imc-related-work/SKILL.md) | 覆盖测量文献 lane，对照既有数据集与观测点定位，保持 delta 与自引匿名。 |
 | [`imc-experiments`](skills/imc-experiments/SKILL.md) | 让证据匹配论断：有代表性的观测点、ground truth、纵向稳定性、合乎伦理的主动测量、面向变化互联网的诚实混杂控制。 |
 | [`imc-reproducibility`](skills/imc-reproducibility/SKILL.md) | 构建可用性证据：artifact 可用性声明、带 provenance 的数据集发布、无法原样重跑之测量的可复现性。 |
-| [`imc-supplementary`](skills/imc-supplementary/SKILL.md) | 划分正文与附录/artifact，把决策关键证据与 Ethics 讨论留在评审正文内。 |
+| [`imc-supplementary`](skills/imc-supplementary/SKILL.md) | 划分正文与附录/artifact，把决策关键证据留在正文，把三个强制章节（Ethics、Open Science、Generative AI）放在附录。 |
 | [`imc-submission`](skills/imc-submission/SKILL.md) | HotCRP 终审：注册、`acmart` + BBL、double-blind 清扫、Ethics 章节、artifact 声明、周期选择、desk-reject 分诊。 |
 | [`imc-review-process`](skills/imc-review-process/SKILL.md) | 建模流程 —— double-blind、多轮评审、Accept/One-Shot-Revision/Reject、champion 规则、early reject、shepherding —— 及作者杠杆点。 |
 | [`imc-author-response`](skills/imc-author-response/SKILL.md) | 撰写 rebuttal，以及标志性的 One-Shot-Revision 再投：面向同一批审稿人处理受限的 action point 集合。 |
@@ -68,7 +68,7 @@ IMC 事件页；以及 ACM Digital Library 的 IMC proceedings（`dl.acm.org` �
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 十个带 URL 与访问日期的来源；已核验 2026 事实；访问方式说明；明确的 待核实 清单。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 十四个带 URL 与访问日期的来源；已核验 2027 事实；访问方式说明；已处理条目与按周期变动条目。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 官方入口与网关阻断时的交叉核对来源，以及作者端核查清单。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 经网络核验的 IMC 论文，覆盖多种测量贡献形态，附自检问题与同类会议防混淆。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 虚构审查测量研究的摘要与引言按 IMC 弧线重写，before → after。 |
@@ -138,7 +138,8 @@ IMC-Skills/
 - 格式：**`acmart`、double-blind、上传 BBL**；full paper 技术内容 **≤13 页**，short paper **≤6 页**，
   参考文献/附录不限。三个强制附录章节：**Ethics**、**Open Science**、**Generative AI**。
 - 投稿站点：按 cycle 分开的 HotCRP 实例（`imc2027-cycle1.hotcrp.com`，之后为 `imc2027-cycle2` 与
-  Replicability EoI 用的 `imc2027-repro`）。
+  Replicability EoI 用的 `imc2027-repro`；后两者在 2026-12-27 尚未开放，而 cycle 1 实例也列出了 EoI
+  截止时间）。
 - 上一届（历史）：IMC 2026 于 2026 年 10 月 12-16 日在德国卡尔斯鲁厄举行，篇幅同为 13/6 页。
 - 数据集/artifact：投稿时 **可用性声明**，录用后 **shepherding**，公开发布可竞争 **Community
   Contribution Award**；并设经 EoI 筛选的 **Replicability Track**。
@@ -151,8 +152,8 @@ IMC-Skills/
    强制 Ethics 章节、artifact 声明、Community Contribution Award）。
 2. **转述事实** —— 仅经二手渲染读到并如实标注（自 2026-11-23 直接复核起，IMC 2027 的注册日与
    camera-ready 日期已属核验事实）。
-3. **核验期不可确定项** —— 明确标为 待核实（如是否颁发正式 ACM 复现徽章、
-   public-review 传统当前状态、录用率、完整 PC 名单）。
+3. **核验期不可确定项** —— 明确标为 待核实。截至 2026-12-27 无未决条目；官方页面未说明的事项
+   （artifact 徽章、public review、录用率）记录在 source map 中。
 
 若任何陈述以第 1 类口吻呈现第 2/3 类内容，视为 bug，对照官方页面修正。
 

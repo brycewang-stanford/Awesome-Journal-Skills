@@ -7,7 +7,7 @@ files。
 
 官方依据核验日期：2026-06-01。已核验 OUP general instructions、RES journal page、RES
 submissions、Editorial Express、RES review process、RES submission-fee policy 与 RES replication
-policy。精确来源与 `待核实` 项见 `resources/official-source-map.md`。
+policy。精确来源、后续复核记录，以及官方页面未说明的事项见 `resources/official-source-map.md`。
 
 ## Skills
 
@@ -33,5 +33,5 @@ policy。精确来源与 `待核实` 项见 `resources/official-source-map.md`�
 ## 维护说明
 
 - 给出投稿级建议前必须重新打开 RES/OUP 官方页面。
-- 不要断言 peer-review blinding model；本包将其标为 `待核实`。
+- 不要断言 peer-review blinding model：RES 与 OUP 的期刊页面均未说明（2026-12-28 查阅）。这些页面也没有本刊自己的 AI 规则，但 OUP 面向旗下全部期刊的 AI 披露政策适用。
 - Editor、fee、页数措辞、template files 与 replication-policy 细节均可能变化。

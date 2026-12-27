@@ -24,7 +24,7 @@ what that sentence *is about*:
 | A metatheoretic result, calculus, logic | POPL | The formalism explains a deployed mechanism or design choice |
 | Compiler/runtime performance engineering | PLDI | The insight is the design trade-off, not the speedup |
 | Typed/functional language technique | ICFP | The audience is OO/imperative/multi-paradigm practice |
-| A provocative vision without full evidence | Onward! (same SPLASH building) | Evidence has matured past position-paper strength |
+| A provocative vision without full evidence | Onward! (at SPLASH through 2026; no 2027 track listed on 2026-12-28) | Evidence has matured past position-paper strength |
 | OO language design, European community | ECOOP (AITO, not PACMPL) | PACMPL journal publication or the SPLASH audience matters |
 | Testing/analysis practice at SE scale | ISSTA / ICSE / FSE | The finding changes how *languages* are designed, not just tools |
 | Human factors of programming | CHI or OOPSLA's human-aspects lane | The methodology meets study-design scrutiny (`oopsla-experiments`) |
@@ -47,7 +47,7 @@ what that sentence *is about*:
 - The evaluation *is* the contribution and it's a speedup: PLDI's
   benchmark-first culture is the better courtroom.
 - The theorem stands alone without an implementation story: POPL.
-- The idea needs permission to be speculative: Onward!, and return to OOPSLA
+- The idea needs permission to be speculative: Onward! in a year that runs it, and return to OOPSLA
   a volume later with evidence — a deliberate SPLASH-internal pipeline.
 - The novelty is a product description: no SIGPLAN venue; consider an
   industry track or experience venue outside the family.

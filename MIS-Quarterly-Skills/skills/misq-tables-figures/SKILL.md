@@ -14,7 +14,7 @@ description: Use when designing the exhibits for a MIS Quarterly manuscript — 
 
 ## Every exhibit costs page budget
 
-Unlike journals that exclude exhibits from the limit, MISQ page limits **count text, tables, figures, references, and appendices together**, and supplementary materials are discouraged. So each exhibit must earn its space: consolidate, remove decorative figures, and keep only what carries the argument. Plan the exhibit set against the category budget (e.g., 50 pp for a Research Article).
+Unlike journals that exclude exhibits from the limit, MISQ page limits **count text, tables, figures, references, and appendices together**, and supplementary materials are discouraged. So each exhibit must earn its space: consolidate, remove decorative figures, and keep only what carries the argument. Plan the exhibit set against the category budget (e.g., 55 pp for a Research Article).
 
 ## Choose exhibits by tradition
 
@@ -27,7 +27,7 @@ Unlike journals that exclude exhibits from the limit, MISQ page limits **count t
 
 ## Make each exhibit self-contained
 
-A reviewer should understand a table or figure without hunting through the text: complete titles, defined variables/constructs, units, sample size, and notes for estimator, SE clustering, and significance. For design-science evaluation tables, name the baselines and the metric. Follow the MISQ Style Guide for table/figure presentation and APA 7th conventions.
+A reviewer should understand a table or figure without hunting through the text: complete titles, defined variables/constructs, units, sample size, and notes for estimator, SE clustering, and significance. For design-science evaluation tables, name the baselines and the metric. Follow the MISQ submission guidelines for table/figure presentation and APA 7th conventions.
 
 ## Figures that carry the contribution
 
@@ -57,7 +57,7 @@ See a full fitted-result → exhibit chain in the [JF execution walkthrough](../
 - [ ] Economics: main + robustness tables and an identification figure
 - [ ] Design science: architecture figure, design-principles table, evaluation/ablation tables
 - [ ] Qualitative: a Gioia-style data structure exhibit
-- [ ] APA 7 / MISQ Style Guide formatting
+- [ ] APA 7 / MISQ submission guidelines formatting
 
 ## Anti-patterns
 
@@ -82,6 +82,6 @@ Use this as a second-pass capability check. First lock the IS phenomenon, artifa
 【Exhibit set】tables + figures, by tradition
 【Page-budget impact】fits / trim N exhibits
 【Self-contained?】notes/baselines/units present
-【Style】APA 7 / MISQ Style Guide compliant
+【Style】APA 7 / MISQ submission guidelines compliant
 【Next step】misq-writing-style
 ```

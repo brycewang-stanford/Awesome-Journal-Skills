@@ -22,8 +22,8 @@ reading (June 24 / July 1 then; June 23 / June 30 now), so they can move again.
   the final paper quietly damages your reviewer match.
 - **Reciprocal reviewer (new in 2028).** Each submission must nominate one
   qualified potential reviewer; area chairs decide whether the nominee joins
-  the PC. Eligibility details are promised in the submission instructions
-  (待核实).
+  the PC. Eligibility details are promised in the submission instructions,
+  which are not posted yet (checked 2026-12-27).
 - **10 + 2 page format.** Main text ≤ 10 pages *inclusive of all figures, tables,
   and appendices*; up to 2 additional pages may contain **only references**.
   There is no unlimited appendix: anything reviewers must see lives inside the 10.
@@ -76,7 +76,7 @@ the submission:
   explain why in both the submission form and the paper (industrial
   confidentiality, human-subjects limits); ICSE 2027 asked for a **Data
   Availability** section after the Conclusion, and the 2028 Open Science page
-  is not yet posted (待核实), so keep that section.
+  is not yet posted (404 on 2026-12-27), so keep that section.
 - Sharing is not formally mandatory for acceptance — but the Verifiability and
   Transparency criterion is one of the five scored criteria and one reviewer
   checks any attached or linked artifact, so an empty

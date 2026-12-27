@@ -10,7 +10,7 @@
 
 官方依据核验日期：**2026-12-27**。已直接阅读 EDBT/ICDT 2027（Lille）host 站点（research call、
 日期、审稿人指南与学术不端指南、chairs、LaTeX 模板）、EDBT Association 站点 `edbt.org`，以及
-OpenProceedings 的 EDBT 2027 卷页面；完整记录（含所有 待核实 项）见
+OpenProceedings 的 EDBT 2027 卷页面；完整记录（含官方尚未公布或未写明的条目，2026-12-28 复查）见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 > 缩写冲突提醒：**EDBT 是数据库会议**，不是 EDTM（IEEE 电子器件技术与制造会议）或其他相似缩写的
@@ -22,14 +22,14 @@ OpenProceedings 的 EDBT 2027 卷页面；完整记录（含所有 待核实 项
 ICDE 或 ICDT 理论侧转投作者最常犯的错误：
 
 - **在 OpenProceedings.org 上开放获取，而非付费墙 DL。** EDBT 论文发表于 **OpenProceedings.org**，
-  采用 **CC-BY-NC-ND 4.0** 许可、**版权归作者所有**、每期有 **ISBN**。（平台由 ICDT 与 EDBT
-  共同创立、被 DBLP/Scholar/SCOPUS 收录两点来自早前核验，本次未重新核验。）**无 ACM/IEEE 付费墙**。这是与
-  SIGMOD/ICDE（ACM DL / IEEE Xplore）及 PVLDB 最鲜明的区别。
+  采用 **CC-BY-NC-ND 4.0** 许可、**版权归作者所有**、每期有 **ISBN**。平台由 ICDT 与 EDBT
+  共同创立，各卷收录于 DBLP 与 Google Scholar，EDBT 论文集全部收录于 SCOPUS。**无付费墙，也不转让版权**。这是与
+  SIGMOD/ICDE（ACM DL / IEEE Xplore）最鲜明的区别；PVLDB 同样开放获取，ACM 自 2026 年起也已全面开放获取。
 - **多轮滚动模型，而非单一年度截止。** 自 2022 起 EDBT 每年设 **三个投稿/发表 cycle**。作者按成熟度
   选择 cycle；三个 cycle 录用的论文都在同一届会议上报告。
 - **真实的 cycle 内 revise-and-resubmit。** 每个 cycle 流程为：投稿 → **author feedback phase** →
   **accept / revise / reject** → **revised submission** → 对返修稿的 **accept / reject**。revise
-  是原审稿人在同一 cycle 内的真正复审 —— 更接近期刊 R&R 而非一次性 rebuttal。
+  是同一 cycle 内真正的第二轮评审 —— 更接近期刊 R&R 而非一次性 rebuttal。
 - **论文类型是一等公民。** EDBT 区分 **Regular** 研究论文、**Experiments & Analysis** 论文
   （以基准测试/可重复性为独立贡献）、**short** 短文与 **Vision** 论文 —— 各有篇幅预算与评审预期。
 - **欧洲数据库系统范畴，理论交给隔壁 ICDT。** EDBT 奖励“扩展”数据库技术：系统、应用数据管理与
@@ -61,7 +61,7 @@ ICDE 或 ICDT 理论侧转投作者最常犯的错误：
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 十四个带 URL 与访问日期的来源；已核验的 EDBT 2027 事实；访问方式说明；明确的 待核实 清单；机器可读规则。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 十六个带 URL 与访问日期的来源；已核验的 EDBT 2027 事实；访问方式说明；未公布/未写明条目清单；机器可读规则。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 官方入口与网关阻断时的交叉核对来源，以及作者端核查清单。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 经核验的 EDBT 论文，覆盖多种贡献形态，附自检问题与对 SIGMOD/VLDB/ICDE/ICDT 的混淆防护。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 虚构 query-optimization 研究的摘要与引言按 EDBT 弧线重写，before → after。 |
@@ -124,7 +124,7 @@ EDBT-Skills/
 - EDBT 2027 为**第 30 届**：**EDBT/ICDT 2027 联合会议**，法国 Lille，**2027 年 4 月 6-9 日**。
   EDBT 2026（第 29 届）已于 2026 年 3 月 24-27 日在芬兰 Tampere 举办。
 - **EDBT 2027 cycle 截止日：** **2026-02-04**、**2026-06-10**、**2026-10-07**，均已过；cycle 3
-  返修稿截止 **2027-01-04**。截至 2026-12-27 尚无 EDBT 2028 call。
+  返修稿截止 **2027-01-04**。截至 2026-12-28 尚无 EDBT 2028 call。
 - 出版：**OpenProceedings.org**，open access，**CC-BY-NC-ND 4.0**。评审：**Microsoft CMT**，
   **单盲**，每年三个 cycle，cycle 内 **accept/revise/reject**。篇幅上限：**Regular** 与
   **Experiments & Analysis** ≤12 页，**short** 与 **Vision** ≤6 页，参考文献均不限。模板为 ACM
@@ -136,9 +136,9 @@ EDBT-Skills/
 
 1. **已核验 EDBT 2027 事实** —— 追溯到 source map 中的编号来源（如篇幅上限、单盲评审、Artifacts
    小节、各 cycle 全部日期、Lille 届）。
-2. **转述事实** —— 早前核验时读到、本次未重新核验并如实标注（如收录情况、无 APC 的说法）。
-3. **核验期不可确定项** —— 明确标为 待核实（如 EDBT 2028 的地点与日期、2027 camera-ready 说明与
-   注册费）。
+2. **转述事实** —— 早前核验时读到、本次未重新核验并如实标注（如 EDBT/ICDT 2026 workshop 论文集卷号）。
+3. **官方未公布或未写明项** —— 注明核查日期（如 EDBT 2028 的地点与日期、2027 camera-ready 说明与
+   注册费、是否收取 APC；2026-12-28 核查）。
 
 若任何陈述以第 1 类口吻呈现第 2/3 类内容，视为 bug，对照官方页面修正。
 

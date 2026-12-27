@@ -6,7 +6,7 @@ description: 当你收到《软件学报》(Journal of Software, JOS) 的外审�
 # 《软件学报》审稿意见答复与修回 (Journal of Software Author Response)
 
 收到《软件学报》(Journal of Software, JOS) 的"修改后再审"意见后，修回说明（答复审稿人）的
-质量往往决定下一轮是录用还是退稿。本刊大修常由原外审专家复审，敷衍会被识别。本技能给出
+质量往往决定下一轮是录用还是退稿。复审是否由原外审专家执行，官网没有写明，但敷衍会被识别。本技能给出
 逐条回应的结构与分寸（流程背景见 [`jos-review-process`](../jos-review-process/SKILL.md)）。
 
 ## 一、修回总原则
@@ -115,6 +115,6 @@ description: 当你收到《软件学报》(Journal of Software, JOS) 的外审�
 [ ] 英文摘要已润色（若被指出）
 ```
 
-> 提醒：本刊修回轮数、复审是否为原审专家等属流程细节，可能因稿而异，属 **待核实**；请以
+> 提醒：本刊修回轮数、复审是否为原审专家等投稿指南没有写明（2026-12-27 已读），可能因稿而异；请以
 > 《软件学报》(Journal of Software) 编辑部与责任编委的具体通知为准。定稿见
 > [`jos-camera-ready`](../jos-camera-ready/SKILL.md)。

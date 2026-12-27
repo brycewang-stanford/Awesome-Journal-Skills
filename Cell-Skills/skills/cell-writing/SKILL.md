@@ -1,6 +1,6 @@
 ---
 name: cell-writing
-description: Use to structure a Cell Article and hold its length — Summary, Introduction, Results, Discussion, STAR Methods, figure legends, references — with main-text length and display-item budgets, and Results subheadings driving the single arc.
+description: Use when structuring a Cell Article and holding its length — Summary, Introduction, Results, Discussion, Resource Availability, figure legends, STAR Methods, references — with main-text length and display-item budgets, and Results subheadings driving the single arc.
 ---
 
 # Main-Text Writing & Structure (cell-writing)
@@ -14,24 +14,25 @@ description: Use to structure a Cell Article and hold its length — Summary, In
 
 ## Cell Article structure (in order)
 
-1. **Summary** — single paragraph, ≤ ~150 words (`cell-summary`).
+1. **Summary** — single paragraph, ≤ 150 words (`cell-summary`).
 2. **Introduction** — ≈3–4 short paragraphs setting up the hypothesis (`cell-framing`).
 3. **Results** — the bulk; organized by the arc, **with descriptive subheadings**.
-4. **Discussion** — concise interpretation, limitations, significance; does **not** re-list results.
-5. **STAR Methods** — Structured, Transparent, Accessible Reporting (separate skill, `cell-star-methods`).
+4. **Discussion** — concise interpretation, significance; does **not** re-list results; closes with a "Limitations of the study" subsection.
+5. **Resource Availability** — lead contact, materials, data and code (`cell-star-methods`, `cell-data`); followed by Acknowledgments, Author Contributions, and Declaration of Interests.
 6. **Figure legends** — each stands alone (title + per-panel + statistics).
-7. **References** — author–date style (`cell-citation`).
-8. **Supplemental information** — supporting figures/tables/videos.
+7. **STAR Methods** — Structured, Transparent, Accessible Reporting (separate skill, `cell-star-methods`).
+8. **References** — numbered superscript style (`cell-citation`).
+9. **Supplemental information** — supporting figures/tables/videos.
 
 > Cell does **not** use a free-text Methods section — methods live in **STAR Methods** with a Key Resources Table. This is non-negotiable for Cell Press.
 
 ## Length and display-item budget
 
-- **Main text** ≈ **45,000 characters including spaces** (this typically counts Introduction, Results, Discussion, **and figure legends**, but not STAR Methods/references) — a working target; confirm the current cap.
-- **Display items**: up to ~**7–8** figures/tables typical for a Cell Article; additional supporting items go to Supplemental Information.
-- STAR Methods and references are outside the main-text character budget but have their own expectations.
+- **Research article**: under **7,000 words**, including the title page, Summary and main figure legends but excluding STAR Methods, supplemental legends and references (Cell article types and final file requirements, 2026-12-28). **Short article**: up to 4,000 words and 4 display items.
+- **Display items**: no more than **seven** figures and/or tables; additional supporting items go to Supplemental Information, with no more supplemental figures than main items and at most twice as many supplemental items in total (14 for 7).
+- STAR Methods and references are outside the main-text word budget but have their own expectations.
 
-> Numbers are working targets. The principle is fixed: Cell Articles are full stories but tightly written; supporting detail goes to Supplemental Information and STAR Methods.
+> The principle behind the limits: Cell Articles are full stories but tightly written; supporting detail goes to Supplemental Information and STAR Methods.
 
 ## Results: subheadings that carry the arc
 
@@ -63,10 +64,10 @@ description: Use to structure a Cell Article and hold its length — Summary, In
 ## Output format
 
 ```
-【Sections present】 Summary / Intro / Results / Discussion / STAR Methods / legends / refs
+【Sections present】 Summary / Intro / Results / Discussion / Resource Availability / legends / STAR Methods / refs
 【Methods format】 free-text (FIX → STAR Methods) / STAR Methods (ok)
-【Main-text length】 ~N chars incl. legends → over/under ~45,000
-【Display items】 N → within ~7–8? main vs Supplemental split
+【Main-text length】 N words incl. legends → over/under 7,000
+【Display items】 N → within 7? main vs Supplemental split
 【Results subheadings】 claim-style + argument-ordered? yes/no
 【Discussion】 interpretive (not a recap)? limitations stated? yes/no
 【Next】 cell-figures

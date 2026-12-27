@@ -33,8 +33,8 @@ State explicitly why the paper is RAST rather than a sibling, because referees a
 |---------|-------------------|--------------------------------|
 | **TAR** (AAA) | Contribution-to-the-literature bar; method-agnostic; archival-dominated | The contribution is broad-significance accounting with no special modeling angle |
 | **JAR** (Chicago Booth) | Identification-first; posts a data-and-code package; Registered Reports | The paper lives or dies on a sharp causal design and reproducibility is the headline |
-| **JAE** (Elsevier) | Economics-of-accounting; contracting and capital markets; JAE data archive | A contracting/positive-accounting question in the JAE house style |
-| **CAR** (CPA Canada) | Broad, methodologically catholic accounting | A solid but not frontier-defining accounting study |
+| **JAE** (Elsevier) | Economics-of-accounting; contracting and capital markets | A contracting/positive-accounting question in the JAE house style |
+| **CAR** (CAAA) | Broad, methodologically catholic accounting | A solid but not frontier-defining accounting study |
 
 RAST's edge: it welcomes **analytical modeling on equal footing** and rewards papers that connect a model to data — use that to justify the venue.
 

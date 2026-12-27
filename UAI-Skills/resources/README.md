@@ -9,7 +9,7 @@ tooling.
 
 | Resource | Use it to... |
 | --- | --- |
-| [`official-source-map.md`](official-source-map.md) | Trace every 2027-cycle fact (dates, caps, criteria, PMLR volumes) to its official URL and access date, and see exactly which items remain 待核实. |
+| [`official-source-map.md`](official-source-map.md) | Trace every 2027-cycle fact (dates, caps, criteria, PMLR volumes) to its official URL and access date, and see exactly which items are not yet posted for 2027. |
 | [`external_tools.md`](external_tools.md) | Open the live AUAI/OpenReview/PMLR surfaces and run the five author-side verification passes before upload. |
 | [`exemplars/library.md`](exemplars/library.md) | Position against metadata-verified UAI papers across five lanes (Monte Carlo, causal estimation, conformal, discovery, applied BDL) without misattributing sibling PMLR venues. |
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | Watch a fictional causal-discovery opening get rebuilt to UAI's four review criteria, move by move. |

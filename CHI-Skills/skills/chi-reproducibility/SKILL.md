@@ -31,7 +31,7 @@ would otherwise raise (`chi-supplementary`).
 - Ship the analysis pipeline: raw-to-clean transformation, exclusions with counts and
   reasons, and the exact statistical models. Pin versions (R/Python, packages).
 - Preregistration (OSF, AsPredicted) is increasingly normal for confirmatory CHI
-  studies; during review, link an **anonymized view** only — a named OSF project is
+  studies; during review, link an **anonymized view** only — a named OSF page is
   an anonymization violation (`chi-submission`).
 - Report every measured variable somewhere, including ones that showed nothing;
   selective reporting discovered later damages more than a null result ever would.
@@ -53,7 +53,7 @@ Qualitative work cannot ship a replication button; it can ship an audit trail:
 
 Never promise what consent cannot deliver. The honest ladder, top rung you can reach:
 
-1. Full de-identified dataset in a persistent repository (OSF, institutional archive).
+1. Full de-identified dataset in a persistent repository (Zenodo, Dataverse, institutional archive).
 2. Partial release: quantitative measures public, recordings withheld.
 3. Aggregate data plus instruments and codebook.
 4. No data, documented reason (consent scope, re-identification risk, community

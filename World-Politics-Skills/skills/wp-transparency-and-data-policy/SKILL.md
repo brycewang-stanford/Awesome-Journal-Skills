@@ -60,7 +60,7 @@ not stall.
 
 ## Replication-objection patterns and the venue-specific fix
 
-The deposit is checked against the published numbers, so the failures here are about reproducibility
+The deposit must let others replicate the published numbers, so the failures here are about reproducibility
 and provenance rather than design.
 
 | Objection at deposit/replication | The fix this skill drives |

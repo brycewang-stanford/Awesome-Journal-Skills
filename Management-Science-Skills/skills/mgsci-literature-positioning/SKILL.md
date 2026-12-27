@@ -14,7 +14,7 @@ description: Use when positioning a Management Science (INFORMS) manuscript in i
 
 ## Position into a Department's conversation
 
-Management Science routes every paper into a **Department** (Accounting; Behavioral Economics and Decision Analysis; Business Strategy; Data Science; Finance; Information Systems; Operations Management; Optimization and Decision Analytics; Revenue Management & Market Analytics; Stochastic Models and Simulation; Marketing/Organizations as applicable). The literature you engage **signals your Department** to the desk-screening editor. Position into the stream whose Department Editor will handle you, and cite the work that editor and their reviewers consider canonical.
+Management Science routes every paper into a **Department** (Accounting; Behavioral Economics and Decision Analysis; Data Science; Entrepreneurship and Innovation; Finance; Healthcare Management; Information Systems; Market Design, Platform, and Demand Analytics; Marketing; Operations Management; Optimization and Decision Analytics; Organizations; Stochastic Models and Simulation; Strategy; Sustainability). The literature you engage **signals your Department** to the desk-screening editor. Position into the stream whose Department Editor will handle you, and cite the work that editor and their reviewers consider canonical.
 
 - **Analytical lane:** engage the modeling lineage — the prior models you generalize, relax, or overturn. State precisely what your assumptions/results change relative to the closest model, not just "we add X."
 - **Empirical lane:** engage the empirical conversation and the theory it tests; show what identification, setting, or mechanism you add over the closest prior studies.

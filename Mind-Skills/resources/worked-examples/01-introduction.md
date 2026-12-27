@@ -111,8 +111,8 @@ Mapped to this pack's skill checklists:
 - **A live debate with a steelmanned target** — the intention-first view is stated in its **strongest**
   form before being opposed, as [`mind-literature-positioning`](../../skills/mind-literature-positioning/SKILL.md)
   requires; the nearest competitor (the deception reply) is placed, not hidden.
-- **The argument is explicit and checkable** — numbered premises (P1)–(P3) → conclusion (C), the form
-  Mind accepts (deductive, defending the premises), with the **load-bearing premise (P3) named** so the
+- **The argument is explicit and checkable** — numbered premises (P1)–(P3) → conclusion (C), a common
+  form (deductive, defending the premises), with the **load-bearing premise (P3) named** so the
   reader knows where the weight falls — straight from
   [`mind-thesis-and-argument`](../../skills/mind-thesis-and-argument/SKILL.md).
 - **The strongest objection is anticipated and answered in the intro**, in the opponent's voice, per

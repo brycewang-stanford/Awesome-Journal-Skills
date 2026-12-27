@@ -42,7 +42,7 @@ After: "Keeley (1990) ties charter value to risk-taking; Boyd and De Nicolò (20
 ## Bibliography economics under the page ceiling
 
 - Every reference must be load-bearing: it either anchors a delta, supplies a method, or documents a fact you use. Courtesy citations cost cap pages at RoF without buying goodwill.
-- Cite the published version once a working paper appears in print, in Chicago style throughout.
+- Cite the published version once a working paper appears in print, in one consistent style throughout.
 - For a general-interest venue spanning empirical and theoretical finance, include at least one anchor from each side when the paper bridges them — a theory-only or evidence-only reference list signals field-journal framing.
 - When two literatures could claim the paper, position in the one where the contribution is largest and acknowledge the other in a single sentence.
 

@@ -6,16 +6,16 @@
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Journal](https://img.shields.io/badge/journal-ISR-1b3a6b)](https://pubsonline.informs.org/journal/isre)
-[![Index](https://img.shields.io/badge/index-Basket%20of%20Eight%20%7C%20INFORMS-1f6feb)](https://pubsonline.informs.org/journal/isre)
+[![Index](https://img.shields.io/badge/index-AIS%20Premier%20List%20%7C%20INFORMS-1f6feb)](https://pubsonline.informs.org/journal/isre)
 [![Claude Code](https://img.shields.io/badge/agent-Claude%20Code-cc785c)](https://github.com/anthropics/claude-code)
 
 English | [简体中文](README.zh-CN.md)
 
-Agent skill stack for manuscripts targeted at **Information Systems Research (ISR)** — the INFORMS quarterly at the intersection of technology, organizations, economics, and society, and a member of the IS field's **Senior Scholars' Basket of Eight**.
+Agent skill stack for manuscripts targeted at **Information Systems Research (ISR)** — the INFORMS quarterly at the intersection of technology, organizations, economics, and society, and one of the eleven journals on the AIS **Senior Scholars' List of Premier Journals** (the former Basket of Eight, extended in February 2023).
 
-This repository is opinionated. It is **not** a generic "IS writing" toolbox. It is an **ISR-specific** stack built around ISR's defining identity: a **sociotechnical** and **intradisciplinary** mission that houses **both** rigorous behavioral/empirical research **and** analytical economic, econometric, and design-science modeling as **co-equal** first-class genres under one cover. It covers fit-driven topic selection, behavioral or analytical mechanism building, literature positioning that **bridges IS silos**, multimethod research design and analysis, the mandatory ~500-word contribution statement, INFORMS house-style exhibits and prose, ScholarOne submission with required editor/reviewer nominations, the Senior-Editor-led review process, and R&R rebuttals.
+This repository is opinionated. It is **not** a generic "IS writing" toolbox. It is an **ISR-specific** stack built around ISR's defining identity: a **sociotechnical** and **intradisciplinary** mission that houses **both** rigorous behavioral/empirical research **and** analytical economic, econometric, and design-science modeling as **co-equal** first-class genres under one cover. It covers fit-driven topic selection, behavioral or analytical mechanism building, literature positioning that **bridges IS silos**, multimethod research design and analysis, the mandatory contribution statement (fewer than 500 words), INFORMS house-style exhibits and prose, ScholarOne submission with required editor/reviewer nominations, the Senior-Editor-led review process, and R&R rebuttals.
 
-> Durable norms first. Current page limits, nomination counts, review model, ORCID requirement, and Open Option fee were refreshed from official INFORMS pages on 2026-06-20. Always re-check the live ISR submission guidelines before uploading.
+> Durable norms first. Current page limits, nomination counts, review model, ORCID requirement, and Open Option fee were refreshed from official INFORMS pages on 2026-06-20 (fee re-checked 2026-12-27: US$3,450). Always re-check the live ISR submission guidelines before uploading.
 
 ---
 
@@ -31,8 +31,8 @@ ISR imposes constraints that differ materially from single-paradigm or generic m
 | IT artifact             | Must do load-bearing theoretical work                               | If any tool would do, it is not yet an IS contribution            |
 | Length                  | **32 pages of text**, **38 pages total**; overflow → electronic companion | Tighter than many peers; proofs/items go online                   |
 | Abstract                | **300 words** maximum                                               | Lead with the contribution                                        |
-| Review                  | **Double-anonymized**; **Senior-Editor-led** with an EIC fit gate   | Reviewers advise; the SE decides                                  |
-| Cover letter            | **~500-word contribution statement** (since June 1, 2023) + **editor/reviewer nominations** | Boilerplate or missing statements are returned                    |
+| Review                  | **Double-anonymized**; **Senior-Editor-led** with editorial screening | Reviewers advise; the SE decides                                  |
+| Cover letter            | **Contribution statement, fewer than 500 words** (since June 1, 2023); editor/reviewer nominations are entered in ScholarOne | Papers without the statement do not move forward                  |
 | Format                  | Double-spaced, ≥11-pt, 1-inch margins; INFORMS author-date style    | Verify current specifics                                          |
 | Publisher               | **INFORMS** (OR/economics lineage), quarterly                        | An OR/economics heritage uncommon among behavioral journals       |
 
@@ -109,11 +109,11 @@ isr-rebuttal
 | `isr-literature-positioning` | Joining an IS conversation; bridging behavioral/economic/design-science silos     |
 | `isr-methods`                | Matching genre (behavioral/analytical/DSR/multimethod) to the question            |
 | `isr-data-analysis`          | Identification & validity (empirical), proof discipline (analytical), DSR evaluation |
-| `isr-contribution-framing`   | Explicit contribution to IS + the mandatory ~500-word contribution statement      |
+| `isr-contribution-framing`   | Explicit contribution to IS + the mandatory contribution statement (fewer than 500 words)      |
 | `isr-tables-figures`         | INFORMS-style exhibits; main-text vs electronic-companion split under the page cap |
 | `isr-writing-style`          | Front-loaded contribution, intuition-before-algebra, INFORMS author-date style    |
 | `isr-submission`             | ScholarOne preflight: anonymization, contribution statement, editor nominations   |
-| `isr-review-process`         | The EIC fit gate and Senior-Editor-led process; reading a decision letter         |
+| `isr-review-process`         | Editorial screening and the Senior-Editor-led process; reading a decision letter         |
 | `isr-rebuttal`               | Multi-round R&R revision and point-by-point response to the SE                     |
 
 ### Resources
@@ -130,7 +130,7 @@ isr-rebuttal
 | Field              | IS (sociotechnical, intradisciplinary)       | IS                                | IS                            | Broad management / OR              |
 | Genre identity     | Behavioral **and** analytical/DSR, co-equal  | Stronger **design-science** identity | IS, distinct conventions    | Management/OR, not IS-specific     |
 | Publisher          | INFORMS                                       | MISRC / U. Minnesota              | Taylor & Francis              | INFORMS                            |
-| Fee note           | INFORMS Open Option $3,000 after acceptance   | —                                 | —                             | $79 original-submission fee (2025) |
+| Fee note           | INFORMS Open Option $3,450 after acceptance   | —                                 | —                             | $79 original-submission fee (2025) |
 
 If your contribution is a built artifact seeking the design-science genre's home, weigh **MISQ**; if the IS angle is incidental to a generic OR/economics core, weigh **Management Science**.
 

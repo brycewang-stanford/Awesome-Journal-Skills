@@ -1,6 +1,6 @@
 ---
 name: jmsc-proofs
-description: Use when stating and proving propositions / theorems for a 《管理科学学报》 (Journal of Management Sciences in China) manuscript — ensuring each result has a precise statement, a complete proof (in appendix), and that the logical chain has no gaps. A model without proven properties is rejected here. Use after jmsc-model-building.
+description: Use when stating and proving propositions / theorems for a 《管理科学学报》 (Journal of Management Sciences in China) manuscript — ensuring each result has a precise statement, a complete proof (in appendix), and that the logical chain has no gaps. A model without proven properties is treated as unfinished in this pack. Use after jmsc-model-building.
 ---
 
 # 命题与证明（jmsc-proofs）
@@ -14,7 +14,7 @@ description: Use when stating and proving propositions / theorems for a 《管�
 
 ## 核心：模型必须产出可证明的性质
 
-本刊**有模型无证明 = 拒**。模型的价值由它能证明的性质来体现：最优解的存在唯一、最优策略的结构（阈值型/单调）、比较静态、均衡的存在与刻画、界与近似比。
+本包把**有模型无证明**当作没写完（本包判断，官网没有这条规则）。模型的价值由它能证明的性质来体现：最优解的存在唯一、最优策略的结构（阈值型/单调）、比较静态、均衡的存在与刻画、界与近似比。
 
 ## 命题表述规范
 
@@ -50,11 +50,11 @@ description: Use when stating and proving propositions / theorems for a 《管�
 - 一阶条件当充分条件用（没验二阶/凸性）
 - 引用一个不存在或对不上的"经典结论"
 
-## 本刊证明环节审稿期待与退稿模式
+## 证明环节常见问题与修法
 
-《管理科学学报》在命题-证明环节把关最严："有模型无证明"几乎必拒。下表对齐本刊高频退稿语与修法：
+下表是本包整理的命题-证明环节常见问题与修法，不是本刊公布的退稿理由：
 
-| 退稿信号 | 根因 | 本刊期望的修法 |
+| 退稿信号 | 根因 | 修法 |
 |----------|------|----------------|
 | "命题表述含糊/不可证伪" | 用"通常更优"等模糊词 | 把条件与结论分写，给出能想象反例的精确断言 |
 | "证明有跳步/'显然'" | 关键步骤无依据 | 补出每步依据，技术性引理单列并证 |

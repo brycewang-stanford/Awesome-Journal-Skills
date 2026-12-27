@@ -13,7 +13,7 @@ description: Use when running the final pre-submission preflight for an Administ
 
 > Volatile specifics (length norms, abstract cap, named editors) change over time. Treat them as durable norms and **verify the current Manuscript Submission Guidelines** at journals.sagepub.com/author-instructions/asq and the live portal at https://mc.manuscriptcentral.com/asq before submitting.
 >
-> **Fees.** ASQ is a *hybrid* journal with **no submission fee and no mandatory publication fee**. Optional gold open access costs an article processing charge (APC) of **US$3,000**, billed only *after* acceptance if you opt in. Do not budget a submission fee — there is none.
+> **Fees.** ASQ is a *hybrid* journal with **no submission fee and no mandatory publication fee**. Optional gold open access costs an article processing charge (APC) — **US$3,000** when read on 2026-05-30, not re-confirmed on 2026-12-28, so check Sage's current Sage Choice price list — billed only *after* acceptance if you opt in. The no-submission-fee statement also dates from 2026-05-30; confirm in ScholarOne.
 >
 > **Reference style: APA.** As of January 2025, ASQ uses **APA style** for in-text citations and the reference list (this changed from its older in-house ASQ style — verify you are on the current APA convention).
 

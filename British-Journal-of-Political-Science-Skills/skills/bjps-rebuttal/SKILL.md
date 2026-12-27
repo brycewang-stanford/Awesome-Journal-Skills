@@ -93,4 +93,4 @@ entry with the location of every change so the editor can verify quickly.
 
 ## Supplementary resources
 
-- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — decision categories and double-blind revision policy
+- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — double-blind model, referee count, and appeals

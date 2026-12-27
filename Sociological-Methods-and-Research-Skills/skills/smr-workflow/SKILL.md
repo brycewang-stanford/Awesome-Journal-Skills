@@ -36,7 +36,7 @@ Use the resource layer when routing:
 - `resources/official-source-map.md` before any review-model, abstract-limit, citation-style,
   data-policy, or fee claim.
 
-Never answer a volatile submission question from memory. If the source map marks a fact 待核实, say so
+Never answer a volatile submission question from memory. If the source map marks a fact 需复核, say so
 and recheck the official SAGE page before advising a final submission.
 
 ## Stop conditions
@@ -89,7 +89,7 @@ portal mechanics.
 Keep these SMR constants loaded while routing, reverifying volatile ones on live pages:
 
 - A **SAGE** social-science methodology journal (qualitative, quantitative, survey) — distinct from
-  *Sociological Methodology* (ASA annual), *Psychological Methods* (APA), and *Political Analysis*.
+  *Sociological Methodology* (ASA), *Psychological Methods* (APA), and *Political Analysis*.
 - Submission via **ScholarOne Manuscripts**; **double-anonymized** review (separate title page).
 - **ASA** in-text and reference style; **DataCite** for dataset references; abstract **≤150 words with
   no parenthetical citations** (检索于 2026-12-27；以官网为准).

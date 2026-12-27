@@ -14,7 +14,7 @@ description: Use when the identification argument is the bottleneck for a Journa
 
 ## The JEEA identification bar
 
-JEEA spans **theory and empirics**, so "identification" means different things by branch — but in every case the **mapping from assumptions/data to the object of interest must be explicit and defended**, and credible enough for a general-interest readership and a co-editor who is not a subfield specialist. JEEA's house norms reinforce this: report **standard errors and confidence sets** (no significance asterisks/boldface for significance) and make the empirical strategy reproducible for the **JEEA Data Editor's pre-acceptance replication check** (DCAS). Pick the branch and make the argument legible.
+JEEA spans **theory and empirics**, so "identification" means different things by branch — but in every case the **mapping from assumptions/data to the object of interest must be explicit and defended**, and credible enough for a general-interest readership and a co-editor who is not a subfield specialist. Report **standard errors and confidence sets** (this pack advises against significance asterisks/boldface) and make the empirical strategy reproducible for the **JEEA Data Editor's pre-acceptance replication check** (DCAS). Pick the branch and make the argument legible.
 
 ## Branch paths
 
@@ -37,7 +37,7 @@ JEEA spans **theory and empirics**, so "identification" means different things b
 - **Source of the result:** distinguish a genuinely new mechanism from a re-parameterization; route to `jeea-theory-model` for generality and proof discipline.
 
 ### Branch D: Experimental / own-data
-- **Pre-registration** in a recognized registry; report deviations and the explicit estimand.
+- **Pre-registration** in a recognized registry (JEEA encourages it for RCTs, lab or field, but does not require it); report deviations and the explicit estimand.
 - Randomization balance; attrition (Lee bounds if differential); multiple-hypothesis adjustment; external-validity discussion.
 
 ## Execution bridge (StatsPAI / Stata MCP)

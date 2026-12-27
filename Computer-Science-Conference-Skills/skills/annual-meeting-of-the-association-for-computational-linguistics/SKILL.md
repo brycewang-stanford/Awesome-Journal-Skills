@@ -64,7 +64,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 - Official call: https://2027.aclweb.org/calls/main/ with the submission rules at https://aclrollingreview.org/cfp (ACL 2027, 65th Annual Meeting, Kyoto, August 17-22, 2027). Both pages re-read 2026-12-27, after the `acl-skills` depth pack's 2026-11-23 check.
 - Verified essentials, as of 2026-12-27:
-  - Route: submit to ACL Rolling Review (January 2027 cycle, deadline January 4, 2027, UTC-12), then commit the reviewed paper to ACL 2027; papers reviewed in an earlier cycle may also be committed. Commitment is due March 15 and notification May 7, 2027. All authors complete reviewer registration by January 6, 2027.
+  - Route: submit to ACL Rolling Review (January 2027 cycle, deadline January 4, 2027, UTC-12), then commit the reviewed paper to ACL 2027; papers reviewed in an earlier cycle may also be committed. Commitment is due March 15 and notification May 7, 2027. The ACL call sets reviewer registration for all authors by January 6, 2027, while https://aclrollingreview.org/authors says it is no longer compulsory for all authors (both read 2026-12-28); complete any form OpenReview shows by that date.
   - Length: 8 content pages long or 4 short, plus unlimited references; one extra page at camera-ready; official ACL style files, unmodified.
   - Required: a Limitations section (desk reject if missing) and the Responsible NLP checklist, which also records AI use. Review is double-blind; non-anonymous preprints are allowed.
   - Since the October 2026 cycle, only a submission that names a qualified service contributor is guaranteed review; the others enter a lottery.

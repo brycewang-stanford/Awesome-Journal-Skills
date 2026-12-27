@@ -1,6 +1,6 @@
 ---
 name: sf-review-process
-description: Use to understand how Social Forces (SF) evaluates a manuscript — double-anonymized review via ScholarOne, what expert reviewers weigh (rigor, general significance, theoretical grounding), the typical decision categories, and the journal's reported review timeline. Sets expectations and shapes the paper to survive review; it does not contact editors.
+description: Use when you need to understand how Social Forces (SF) evaluates a manuscript — double-anonymized review via ScholarOne, what expert reviewers weigh (rigor, general significance, theoretical grounding), the typical decision categories, and the journal's reported review timeline. Sets expectations and shapes the paper to survive review; it does not contact editors.
 ---
 
 # Review Process (sf-review-process)

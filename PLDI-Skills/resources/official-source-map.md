@@ -2,7 +2,8 @@
 
 Access date: 2026-07-08. The PLDI 2027 pages (home, papers call and FAQ, artifact track,
 organizing committee, HotCRP) and the PLDI 2025/2026 papers tracks were **re-verified
-2026-12-27** by direct `curl` fetch of the live official pages.
+2026-12-27** by direct `curl` fetch of the live official pages; the papers call, dates,
+registration and artifact pages were **re-verified 2026-12-28**.
 
 **Edition status, checked 2026-12-27.** The latest published call is **PLDI 2027** (48th
 edition, June 5-11, 2027, Hyatt Regency Atlanta, part of FCRC). Its submission deadline,
@@ -25,7 +26,8 @@ below are first-hand. `dl.acm.org`, `pacmpl.acm.org` and `www.acm.org` returned 
 the ACM policy pages were **not** read directly; ACM's open-access and AI wording is taken from
 the text the PLDI 2027 call itself reproduces. The original 2026-07-08 pass read everything
 through search-engine renderings because the SIGPLAN sites then returned 403; rows that still
-carry only that date have not been re-read since.
+carry only that date have not been re-read since. On **2026-12-28** ACM's Policy on Authorship was read in an
+Internet Archive copy of 2026-11-11 (row 21); `www.acm.org` itself was not pressed.
 
 ## Primary official sources
 
@@ -49,6 +51,9 @@ carry only that date have not been re-read since.
 | 16 | https://pldi27.sigplan.org/track/pldi-2027-pldi-research-artifacts | PLDI 2027 artifact evaluation: voluntary, after acceptance, single-anonymous, judged against the **submitted** version; badges Functional, Reusable, Available (Zenodo snapshot, or upload to the ACM through Conference Publishing); reviewer phase deadlines March 31 and April 23, 2027. The author-side Call for Artifacts was still "We will update this page in the coming weeks". | 2026-12-27 (direct fetch) |
 | 17 | https://pldi2027.hotcrp.com/ | PLDI 2027 submission site; "Submissions are currently closed" on 2026-12-27. | 2026-12-27 (direct fetch) |
 | 18 | https://www.sigplan.org/Resources/Policies/Republication/ | SIGPLAN Republication Policy: no substantially identical simultaneous submissions; a paper holding a major/minor revision decision still counts as under submission; closely related prior publications must be cited and disclosed to the chair. | 2026-12-27 (direct fetch) |
+| 19 | https://blog.sigplan.org/2026/07/20/sigplan-budget/ | SIGPLAN Treasurer's post of July 20, 2026: SIGPLAN agreed "to help pay the Article Processing Charge (APC) for anyone who needs financial help and is not covered by ACM Open". Fee goal for POPL, PLDI, ICFP and SPLASH: about US$300 a day for ACM members at the early rate, before tax, with 20% off for students. | 2026-12-28 (direct fetch) |
+| 20 | https://sigplan.org/PACMPL/pacmpl_procedures.pdf | The Procedures of PACMPL, version 2.1 (2023-08-23): SIGPLAN covers the charge when authors are unable to pay. Its 400 USD rate is superseded by row 13. | 2026-12-28 (direct fetch) |
+| 21 | https://www.acm.org/publications/policies/new-acm-policy-on-authorship | ACM Policy on Authorship, updated May 14, 2026: AI used to conduct research must be described in the methods section; AI help with writing needs no disclosure; ORCID required before eRights. | 2026-12-28 (Internet Archive copy of 2026-11-11) |
 
 ## Verified facts used in the skills
 
@@ -97,8 +102,9 @@ carry only that date have not been re-read since.
 - Presentation is invited, not required; remote presentations will not be possible.
 - Open access: no APC for authors at ACM Open institutions (the PLDI 2026 call specified the *corresponding* author); otherwise the
   subsidized rate for conferences scheduled in 2027 is **$500 for ACM/SIG members and $750 for
-  non-members**. ACM grants financial or discretionary waivers, described as rare. ORCIDs are
-  required for every co-author.
+  non-members**. ACM grants financial or discretionary waivers, described as rare. SIGPLAN has
+  agreed to help pay for authors who need it and are outside ACM Open (rows 19, 20); the PLDI
+  2027 call does not mention this, so ask the chairs. ORCIDs are required for every co-author.
 - Up to 10% of accepted papers may be Distinguished Papers.
 - Leadership (one-cycle fact): General Chair Satish Chandra; Associate Editor ("Program
   Chair") Zhendong Su.
@@ -123,20 +129,26 @@ carry only that date have not been re-read since.
 - PLDI has no standing editor-in-chief; PACMPL has an editorial board, but acceptance
   decisions for Issue PLDI come from that year's PLDI review process.
 
-## 待核实 (looked for, not confirmed; list re-checked 2026-12-27)
+## Not published yet or not stated (list re-checked 2026-12-28)
 
-- PLDI 2028 dates, location, and submission deadline: nothing published. The November
-  pattern is an extrapolation, not a fact.
-- PLDI 2027 artifact **registration and submission dates** for authors: the Call for
-  Artifacts page was still being updated.
-- Rebuttal length cap: the PLDI 2027 call gives the window but no word limit.
-- PLDI 2027 registration fees.
-- Whether SIGPLAN itself still pays the APC for authors who cannot: the 2026-07-08 journal-page
-  rendering said so (at a 400 USD rate), but the PLDI 2027 call mentions only ACM waivers, and
-  the ACM pages were unreadable on 2026-12-27. Do not promise it.
-- Settled 2026-12-27: PLDI 2027 dates and venue; the 2026 camera-ready date, volume number and
-  accepted count; the AI policy; conditional acceptance; supplementary-material rules; no
-  abstract registration; presentation wording.
+Recheck each cycle:
+
+- PLDI 2028 dates, location, and submission deadline: nothing published
+  (https://conf.researchr.org/home/pldi-2028 still returns HTTP 404). The November pattern is an
+  extrapolation, not a fact.
+- PLDI 2027 artifact **registration and submission dates** for authors: the Call for Artifacts tab
+  still says "We will update this page in the coming weeks", and the deadlines page of the linked
+  site, https://pldi27ae.hotcrp.com/, lists no date.
+- PLDI 2027 registration fees: the registration page is still empty. The SIGPLAN-wide goal is in
+  row 19.
+
+Not stated by the PLDI 2027 call (read 2026-12-28): a length limit for the author response, and a
+size limit for supplementary material.
+
+Settled 2026-12-28: SIGPLAN's help with the APC (rows 19, 20). Settled 2026-12-27: PLDI 2027
+dates and venue; the 2026 camera-ready date, volume number and accepted count; the AI policy;
+conditional acceptance; supplementary-material rules; no abstract registration; presentation
+wording.
 
 ## Still cycle-volatile (recheck every year)
 
@@ -154,7 +166,7 @@ python3 tools/venue_rules.py --check fails if the two disagree.
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "PLDI 2027",
-  "verified": "2026-12-27",
+  "verified": "2026-12-28",
   "rules": {
     "main_text_pages_max": {"value": 20, "source": "https://pldi27.sigplan.org/track/pldi-2027-papers", "note": "PLDI 2027 rules (latest published call; deadline Nov 12, 2026 has passed, no PLDI 2028 call yet): counts the AI Use section, excludes the Data-Availability Statement, references and supplementary material (appendices)"},
     "page_limit_includes_references": {"value": false, "source": "https://pldi27.sigplan.org/track/pldi-2027-papers"},
@@ -171,7 +183,7 @@ python3 tools/venue_rules.py --check fails if the two disagree.
     "anonymized_supplement_required": {"value": true, "source": "https://pldi27.sigplan.org/track/pldi-2027-papers"},
     "preprint_policy": {"value": "home page and arXiv posting allowed; do not publicize broadly or contact Review Committee members; no concurrent submission (SIGPLAN Republication Policy)", "source": "https://pldi27.sigplan.org/track/pldi-2027-papers"},
     "data_code_policy": {"value": "voluntary artifact evaluation after acceptance; Data-Availability Statement in the submission", "source": "https://pldi27.sigplan.org/track/pldi-2027-papers"},
-    "apc": {"value": "none for ACM Open institutions; otherwise $500 (ACM/SIG members) or $750 (non-members) for 2027 conferences, rare ACM waivers", "source": "https://pldi27.sigplan.org/track/pldi-2027-papers"},
+    "apc": {"value": "none for ACM Open institutions; otherwise $500 (ACM/SIG members) or $750 (non-members) for 2027 conferences; ACM waivers rare; SIGPLAN says it helps authors in need who are outside ACM Open", "source": "https://pldi27.sigplan.org/track/pldi-2027-papers", "note": "the SIGPLAN help is stated at https://blog.sigplan.org/2026/07/20/sigplan-budget/ (read 2026-12-28), not in the call; ask the chairs"},
     "abstract_words_max": {"value": null, "note": "not stated in the PLDI 2027 call (read 2026-12-27)"},
     "submission_fee": {"value": null, "note": "the PLDI 2027 call mentions none (read 2026-12-27)"}
   }

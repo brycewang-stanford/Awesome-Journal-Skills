@@ -36,9 +36,11 @@ When reviewers conflict, the editor usually signals whose view governs — follo
 
 ## Why ETP papers get desk-rejected
 
+The guidelines name papers that are out of scope or otherwise unsuitable. The first three patterns below are this pack's reading of that.
+
 - **Fit**: a strategy/finance/general-management paper with entrepreneurship as mere setting
 - **Thin theory**: a mechanism that "could be about any firm"
-- **Missing practice mandate**: no credible implications-for-practice contribution
+- **Weak practical payoff**: no credible implications for practice (not a stated ground, but it weakens the case)
 - **Anonymization failure**: author identity leaks, mishandled under double-anonymized review
 - **Length/format**: over the page limit, an abstract that misses the 100-word rule, or non-APA references; the guidelines say non-conforming papers may be returned
 
@@ -63,7 +65,7 @@ The developmental culture means editors expect a serious, responsive revision; a
 - **Satisfying all reviewers equally** while ignoring the editor's prioritization
 - **Reopening settled points** in a minor R&R
 - **Fighting an unwinnable R&R** when the premise itself was rejected
-- **Ignoring the practice mandate** in the revision because the theory got most reviewer ink
+- **Ignoring the practice section** in the revision because the theory got most reviewer ink
 
 ## Worked vignette (illustrative)
 

@@ -53,8 +53,8 @@ storage server, evaluated on a real multi-tenant testbed under production-derive
   on the fast path). Concealing the cost signals the evaluation will not be trusted.
 - **Novelty-as-contribution.** "Novel, ML-inspired" is asserted, not motivated; ATC rewards a design
   justified by the deployment constraint, not by adjectives.
-- **No artifact posture** — a double-blind ATC reviewer expects a runnable, anonymized artifact and
-  a path to the headline numbers.
+- **No artifact posture** — the ATC 2027 call values submissions more highly with an artifact; offer
+  a runnable, anonymized one and a path to the headline numbers.
 
 ---
 

@@ -14,8 +14,8 @@ cycle, on-device latency and memory, sensor ground truth, and long-term deployme
 Official basis re-checked on **2026-12-27** by direct fetch: the SenSys 2027 home, Call-for-Papers,
 Call-for-Artifacts and committee pages on `sensys.acm.org`, the 2026 pages, the HotCRP sites, the
 Test-of-Time page, and the CPS-IoT Week 2027 site. dblp and the ACM Digital Library, used for
-exemplar verification, were last read on 2026-07-09. The full trail — including everything still
-marked 待核实 — is in [`resources/official-source-map.md`](resources/official-source-map.md).
+exemplar verification, were last read on 2026-07-09. The full trail — including everything
+not published yet — is in [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## What makes SenSys unlike its siblings
 
@@ -70,7 +70,7 @@ venue:
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Official sources with URLs and access dates, the verified-fact list, the access-method note, and the explicit 待核实 register. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Official sources with URLs and access dates, the verified-fact list, the access-method note, and the list of items not published yet. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces plus five author-side verification passes (round/clock, format, blindness, resubmission, artifact/deployment). |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Five venue-verified SenSys Test-of-Time papers across five contribution types, each with a self-check, plus the directed-diffusion / Glossy / TinyDB misattribution guard. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional batteryless-classifier paper's abstract and introduction rebuilt into the SenSys measured-behavior arc, before → after. |
@@ -131,7 +131,7 @@ SenSys-Skills/
 
 ## 2026-27 anchor facts (dated snapshot, not standing rules)
 
-- **SenSys 2026** — the first merged edition — was held **May 11-14, 2026 in Saint-Malo,
+- **SenSys 2026** — the first edition under the merged name — was held **May 11-14, 2026 in Saint-Malo,
   France**; its program is complete and its proceedings are in the ACM DL.
 - **SenSys 2027** is scheduled **May 17-20, 2027 in Boulder, Colorado, USA**. Both paper deadlines
   have passed: **June 5, 2026** (`sensys27.hotcrp.com`) and **November 5, 2026**
@@ -150,8 +150,8 @@ Three classes of statement are kept distinguishable throughout the pack:
    two-deadline model and its dates, the 12/6-page format, the template, the ethics and AI-use rules).
 2. **Reported facts** — carried by a single secondary source and labeled as such (e.g., the
    March 30, 2027 camera-ready date, which only the CPS-IoT Week site gives).
-3. **待核实 items** — explicitly marked and phrased as questions (every SenSys 2028 date and rule,
-   the APC amount, artifact dates for second-deadline papers).
+3. **Items not published or not stated** — listed with the check date (every SenSys 2028 date and
+   rule, an APC amount on the call, artifact dates for second-deadline papers).
 
 A statement of class 2 or 3 presented as class 1 anywhere in the skills is a bug; fix it against
 the live pages.

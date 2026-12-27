@@ -20,16 +20,19 @@ detailed and the bar rises across rounds. Verify current specifics on the offici
 the durable shape is:
 
 - A handling editor (an **Editor** — AMR is mid-transition: **Aseem Kaul** (University of Minnesota) and **Jill Perry-Smith** (Emory University) are the incoming Editors, whose team began receiving new submissions on 1 July 2026, while **Kris Byron** (Georgia State University) is still listed as Editor on the current editorial-team page as of 2026-11-23; verify the current slate on the AOM AMR editorial-team pages — or an action editor) assigns the paper to reviewers expert in your conversation. AOM's public author page says designated reviewers advise the editor and that revisions may continue through multiple rounds; it does not publish an exact AMR reviewer count or acceptance rate, so do not quote one unless AOM publishes it.
-- Reviews focus on the things AMR exists to protect: a genuine **theoretical contribution** (Whetten's What/How/Why/Who-Where-When, AMR 1989, DOI 10.5465/amr.1989.4308371), **construct clarity** (Suddaby, AMR 2010, DOI 10.5465/amr.2010.0419), and the **logical soundness** of the argument — not data (there is none). Reviewers do not ask about identification, sample size, robustness, or measurement validity; those are AMJ/ASQ/SMJ criteria.
-- Decisions are commonly: **Reject**; **Reject & Resubmit** (encouraged to rebuild, treated
-  as a fresh submission); **Major Revision (R&R)**; less often **Minor Revision**; rarely an
-  immediate **Accept**.
+- Reviews focus on the things AMR exists to protect: a genuine **theoretical contribution** (Whetten's What/How/Why/Who-Where-When, AMR 1989, DOI 10.5465/amr.1989.4308371), **construct clarity** (Suddaby, AMR 2010, DOI 10.5465/amr.35.3.zok346), and the **logical soundness** of the argument — not data (there is none). Reviewers do not ask about identification, sample size, robustness, or measurement validity; those are AMJ/ASQ/SMJ criteria.
+- AOM's author page names three reviewer recommendations: approve, send back for revision, or
+  **reject**; it publishes no finer list. Expect labels such as **Major Revision (R&R)** or
+  **Minor Revision** in a letter; an immediate **Accept** is rare. A rejected paper, or one that
+  overlaps it significantly, cannot be submitted to AMR again. An idea from it can come back only as an
+  entirely new paper with a different theoretical framing and a substantially different theoretical
+  question, with the earlier submission declared (or if the letter itself invites a resubmission).
 - An R&R is an invitation, not a promise. Multiple rounds are normal at AMR.
 
 ## Desk-reject triggers specific to AMR
 
-The editor screens for fit and contribution before sending a paper out. Most common AMR desk
-rejects: (1) "this is an empirical paper"; (2) incremental theory; (3) a literature review
+The editor screens for fit and contribution before sending a paper out. Likely AMR desk
+rejects (pack judgment; AOM publishes no ranked list): (1) "this is an empirical paper"; (2) incremental theory; (3) a literature review
 with no original move; (4) construct proliferation (relabeling); (5) untestable-in-principle
 or tautological propositions; (6) poor fit/scope or anonymization failures.
 
@@ -57,7 +60,7 @@ or tautological propositions; (6) poor fit/scope or anonymization failures.
 
 ## Checklist
 
-- [ ] Decision type identified (Reject / R&R / Reject & Resubmit / Minor)
+- [ ] Decision type identified (Reject / R&R / Minor), in the letter's own words
 - [ ] The editor's stated priorities are extracted and ranked
 - [ ] Each reviewer comment tagged: theory-substance vs. presentation
 - [ ] Comments mapped to the skill that addresses them (theory / logic / positioning / contribution)
@@ -75,7 +78,7 @@ or tautological propositions; (6) poor fit/scope or anonymization failures.
 ## Output format
 
 ```
-【Decision type】Reject / Reject & Resubmit / Major (R&R) / Minor
+【Decision type】Reject / Major (R&R) / Minor (use the letter's wording)
 【Editor's priorities】ranked list
 【Comment triage】substance: [...] | presentation: [...]
 【Skill mapping】comment → amr-* skill

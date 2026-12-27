@@ -112,7 +112,7 @@ readership.]
 | **Recombinant DNA** | | Addgene #______ |
 | **Software and Algorithms** | | RRID:SCR______ / DOI |
 
-### Experimental Model and Subject Details
+### Experimental Model and Study Participant Details
 [Organisms/strains/cell lines: sex, age, source, passage, authentication, mycoplasma; expression hosts;
 participants + ethics (IRB/IACUC, consent, protocol numbers).]
 

@@ -6,7 +6,7 @@
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Journal](https://img.shields.io/badge/journal-MISQ-7a1f2b)](https://misq.umn.edu/)
-[![Index](https://img.shields.io/badge/index-AIS%20Senior%20Scholars'%20Basket-1f6feb)](https://misq.umn.edu/)
+[![Index](https://img.shields.io/badge/index-AIS%20Senior%20Scholars'%20List-1f6feb)](https://aisnet.org/research/seniorscholarsbasket/)
 [![Claude Code](https://img.shields.io/badge/agent-Claude%20Code-cc785c)](https://github.com/anthropics/claude-code)
 
 [English](README.md) | 简体中文
@@ -15,7 +15,7 @@
 
 本仓库是有立场的。它**不是**通用的"技术写作"或"社科方法"工具箱，而是围绕 MISQ 的核心特征打造的 **MISQ 专用**技能栈：MISQ 在**四大 IS 研究传统——行为学（behavioral）、设计科学（design science）、经济学（economics）、组织学（organizational）——之间是多元并立的**，并鼓励在其中任一传统（含跨传统融合）内做出严谨的理论贡献。尤为关键的是，MISQ 是 **IS 设计科学研究的标志性主场**（Hevner 等 2004 一脉），这一贡献模式在多数只接受行为学研究的顶级期刊中是缺位的。技能栈覆盖：分传统的选题、理论/设计理论构建、文献定位、与体裁匹配的研究设计与分析、贡献提炼、受页数限制约束的图表与文风、ScholarOne 投稿与多元透明度承诺、Senior-Editor/Associate-Editor 双盲评审流程，以及多轮修改。
 
-> 仅描述持久规范。主编、费用、确切页数限制、摘要格式及各项政策会变化 —— 请务必以 MISQ 官方投稿/instructions 页面与当前版本的 MISQ Style Guide 为准。
+> 仅描述持久规范。主编、费用、确切页数限制、摘要格式及各项政策会变化 —— 请务必以 MISQ 官方当前版本的投稿指南与政策页面为准。
 
 ---
 
@@ -27,13 +27,13 @@
 |------------|---------------------------------------------------------------------|------------------------------------------------------------|
 | 学科       | 信息系统 —— IT 人工物（artifact）必须居于核心                       | IT 仅作点缀的管理/经济/CS 文章不契合                       |
 | 范式       | **多元并立**：行为学、设计科学、经济学、组织学                     | 先定传统，它决定了体裁、方法与贡献形态                     |
-| 标志体裁   | 一等公民的 **Design Science（设计科学）**通道（Hevner 等 2004）     | 既要构建*也要评估* IT 人工物；设计原则才是贡献             |
+| 标志体裁   | 一等公民的 **Design Science（设计科学）**传统（Hevner 等 2004）     | 既要构建*也要评估* IT 人工物；设计原则才是贡献             |
 | 篇幅       | **按页**计的限制，且**把一切都算进去**（正文、表、图、参考文献、附录） | 超长稿件会被退回；不鼓励补充材料                           |
 | 体裁分类   | Research Article（55 页）、Research Note（30 页）、Methods Article（55 页）、Theory Development（55 页）、Theory-Generative Research Synthesis（65 页）、Issues & Opinions（30 页）、Research Commentary（30 页，受邀） | 投稿前自行选定体裁 |
 | 透明度     | 多元、按体裁定制的透明度承诺，于投稿时上传                          | 程序/代码须足以支持复现；并非单一强制标准                 |
 | 评审       | **双盲**；SE + AE 初审后再送外审；**Senior Editor 拥有决定权**      | 稿件不得含任何身份信息；多轮修改是常态                     |
 | 服务义务   | 投稿即同意：若被邀请，每年最多为期刊评审**三篇**稿件               | 一项互惠义务                                              |
-| 体例       | MISQ Style Guide；APA 第 7 版；正文引用**以被引信息领起，而非作者名** | 据此配置你的文献管理器 |
+| 体例       | MISQ 投稿指南；APA 第 7 版；正文引用**以被引信息领起，而非作者名** | 据此配置你的文献管理器 |
 
 通用的"科研写作"或"社科方法"技能包无法覆盖这些约束。
 
@@ -117,7 +117,7 @@ misq-rebuttal（修改答复）
 
 ### 资源
 
-- [`resources/official-source-map.md`](resources/official-source-map.md) —— 每条 MISQ 事实及其官方 URL，访问日期 2026-06-01，未核实项标注为 待核实
+- [`resources/official-source-map.md`](resources/official-source-map.md) —— 每条 MISQ 事实及其官方 URL，最近复核于 2026-12-28，并列出页面未说明的事项
 - [`resources/external_tools.md`](resources/external_tools.md) —— 分传统的 IS 研究工具（平台/数字痕迹数据、PLS/CB-SEM、因果计量、设计科学的构建/评估工具栈）
 
 ---

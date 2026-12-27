@@ -18,14 +18,16 @@ arriving from a single-round conference is that a good-but-incomplete measuremen
 - Review proceeds in **several rounds**. Papers with a **consensus for rejection are notified
   early**, so authors can move the work to another venue without waiting for the full cycle.
 - **New for IMC 2027:** a short **rebuttal phase** after the early-reject cut (cycle 1: 26 Jan -
-  2 Feb 2027), for clarifying specific reviewer concerns before the final decision; the
-  submission instructions describe it as applying to Round 2 papers.
-- First decisions fall into **Accept**, **One-Shot-Revision**, or **Reject**. Reviewers weigh the
+  2 Feb 2027), for clarifying specific reviewer concerns before the final decision. It covers
+  papers that reach Round 2; the cycle 2 date table lists no rebuttal period (read 2026-12-27).
+- First decisions fall into **Accept**, **One-Shot-Revision**, or **Reject**. Expect
+  reviewers to weigh the
   significance of the measurement finding, the credibility of vantage points and ground truth, the
   soundness of methodology, honesty about limitations and confounds, the **Ethics** treatment, and
   artifact availability.
-- Accepted papers may be **shepherded** by PC members — notably to ensure the **artifacts promised
-  in the availability declaration are actually made available**.
+- Accepted papers are **shepherded** by PC members, who check that the paper reflects the issues the
+  PC raised and that the **artifacts promised in the availability declaration are actually made
+  available**. Shepherd approval is required before the paper counts as accepted.
 
 ## The One-Shot-Revision, precisely
 
@@ -33,7 +35,7 @@ arriving from a single-round conference is that a good-but-incomplete measuremen
 |---|---|
 | Trigger | At least **one reviewer champion** advocating the work's relevance and timeliness |
 | Scope | Up to **3 additions/changes** — a bounded, concrete action list, not "revise broadly" |
-| Resubmission | To the **next deadline** in the two-deadline cycle |
+| Resubmission | To the **next cycle**, at its later One-Shot-Revision date (cycle 1 papers: 28 Apr 2027) |
 | Re-review | By the **same reviewers**, against the action points |
 
 The strategic reading: a One-Shot-Revision is a **contract**. It is granted because someone
@@ -78,8 +80,9 @@ gets caught, not skimmed.
 [Initial reviews]    factual corrections, clarifying vantage-point coverage, ethics clarifications
 [One-Shot-Revision]  the strongest lever: execute the bounded action points exactly, for the
                      same reviewers, and show each one done
-[Shepherding]        deliver the promised artifact; this is about availability, not new science
-[After reject]       no appeal; reroute to a sibling venue or a journal
+[Shepherding]        fix the issues the PC raised and deliver the promised artifact; no new experiments
+                     with required results are asked here
+[After reject]       no appeal route is published; reroute to a sibling venue or a journal
 ```
 
 ## Misreadings to avoid

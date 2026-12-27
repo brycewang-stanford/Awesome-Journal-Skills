@@ -15,7 +15,7 @@
 | 范围 | 主张必须服务于 international macroeconomics, finance, development, policy, exchange rates, sovereign risk, and IMF-relevant evidence |
 | 同门边界 | 说明为什么不是 Journal of International Economics, JIMF, JMCB, and Economic Policy |
 | 证据标准 | 设计、模型、综述或质性证据必须匹配 policy-facing international macro evidence with transparent country coverage and model assumptions |
-| 来源纪律 | 当前流程事实必须有来源，或明确标记 待核实 |
+| 来源纪律 | 当前流程事实须在来源地图中有出处；期刊未说明的事项也列在其中 |
 
 ## 快速开始
 
@@ -55,7 +55,7 @@ imfer-workflow → imfer-topic-selection → imfer-literature-positioning → im
 - [`resources/official-source-map.md`](resources/official-source-map.md) — 官方 URL 与易变信息
 - [`resources/external_tools.md`](resources/external_tools.md) — 数据库、方法与软件工具
 - [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) — 虚构引言改写示例
-- [`resources/exemplars/library.md`](resources/exemplars/library.md) — 真实论文槽位与来源纪律
+- [`resources/exemplars/library.md`](resources/exemplars/library.md) — 按主题列出的五篇已核实 IMFER 论文
 - [`resources/code/`](resources/code/) — 适用时使用的实证代码脚手架
 
 ## 许可

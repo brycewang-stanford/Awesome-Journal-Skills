@@ -43,7 +43,7 @@ Whatever the lane, the design must (a) be able to support the specific claim and
 
 ## Reproducibility is designed in, not bolted on
 
-Management Science verifies data and code for accepted papers before publication (Data and Code Disclosure Policy, articles on/after July 1, 2019). Design your pipeline — analytical numerics or empirical estimation — so a single master script regenerates every result from raw inputs.
+Management Science verifies data and code for accepted papers before publication (Data and Code Disclosure Policy, effective June 1, 2019; revised April 20, 2026). Design your pipeline — analytical numerics or empirical estimation — so a single master script regenerates every result from raw inputs.
 
 ## Department-fit map: which lane bar applies
 
@@ -53,7 +53,7 @@ Because Management Science is the multidisciplinary INFORMS flagship of many dep
 |----------------------|--------------------------|
 | Optimization and Decision Analytics | Provable structure or bounds, not just a solver run |
 | Stochastic Models and Simulation | Honest confidence intervals; analytical structure where possible |
-| Behavioral and Decision Analysis | Pre-registration, manipulation/attention checks, power |
+| Behavioral Economics and Decision Analysis | Pre-registration, manipulation/attention checks, power |
 | Finance / Accounting (empirical) | Credible exogenous variation; clustered SE |
 
 ## Worked micro-example (illustrative): designing an operations field experiment

@@ -32,7 +32,7 @@ You submitted and revised in the standard ACM template; PACMMOD format enters
 
 | Item restored | Detail to get right |
 |---|---|
-| Author block | Order agreed by all authors; affiliations current, not thesis-era |
+| Author block | Same author list as submitted (SIGMOD 2028 allows no changes); affiliations current, not thesis-era |
 | Funding | Grant numbers reinstated after months of enforced absence |
 | Acknowledgements | Colleagues and shepherd thanked; forbidden during review, expected now |
 | Artifact links | Anonymous mirrors swapped for the canonical public repository |
@@ -56,6 +56,8 @@ travel, and talk preparation against the conference date.
 ## Post-acceptance checklist
 
 ```text
+[ ] Final paper within 13 two-column pages excluding references, no appendix
+    (SIGMOD 2028), then ported to PACMMOD format
 [ ] PACMMOD-format PDF compiles clean; all floats re-inspected post-port
 [ ] Accepted-version wording preserved where the revision letter promised it
 [ ] Author block, funding, acknowledgements restored and proofread

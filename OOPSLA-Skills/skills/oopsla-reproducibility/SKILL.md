@@ -9,10 +9,10 @@ OOPSLA carries a particular historical burden here: the venue itself
 published the papers showing that sloppy runtime measurement produces wrong
 conclusions — Georges, Buytaert & Eeckhout's statistical-rigor paper (OOPSLA
 2007) and the DaCapo suite's methodology argument (OOPSLA 2006); see
-`resources/exemplars/library.md`. Reviewers steeped in that lineage apply the
+`resources/exemplars/library.md`. Reviewers steeped in that lineage may well use the
 SIGPLAN Empirical Evaluation Guidelines
-(`sigplan.org/Resources/EmpiricalEvaluation/`) as a working checklist, and
-the two-round model gives them a Minor/Major Revision lever to demand rigor
+(`sigplan.org/Resources/EmpiricalEvaluation/`) as a checklist, although the 2027
+call does not cite them, and the two-round model gives them a Minor/Major Revision lever to demand rigor
 rather than merely complain about it. Reproducibility work done before
 Round N is cheaper than the revision it preempts.
 

@@ -1,7 +1,8 @@
 # NM&S Official Source Map
 
 Primary and authoritative sources behind the New Media & Society (NM&S)-specific facts injected into
-this skill pack. Submission rules, AI policy, and editors **re-verified 2026-12-27**.
+this skill pack. Submission rules, AI policy, and editors read 2026-12-27; the open-access price
+**re-verified 2026-12-28**.
 
 **How the sources were read on 2026-12-27.** SAGE pages return HTTP 403 (bot check) to a direct request.
 The Submission Guidelines were read in full from an Internet Archive capture dated **2026-12-18**, after
@@ -96,7 +97,10 @@ Re-check volatile items on the live SAGE pages before a live submission.
 
 ## UNVERIFIED / live-check items
 
-- **Open-access fee amount:** not on the pages read.
+- **Open-access fee amount:** settled 2026-12-28: USD 4,170 / GBP 3,058, excluding tax, in the Sage Choice
+  price list 2026 (https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx, read in
+  an Internet Archive capture of 2026-10-13; sagepub.com refused a direct read). The list is annual;
+  recheck each year.
 - **Decision categories and time to decision:** not stated in the guidelines.
 - **Submission volume and rejection rate:** no figure found on a readable official page.
 - **Special-issue proposals:** closed "currently"; this may reopen.
@@ -109,7 +113,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "New Media & Society",
-  "verified": "2026-12-27",
+  "verified": "2026-12-28",
   "rules": {
     "total_words_max": {"value": 8000, "source": "https://journals.sagepub.com/author-instructions/nms", "note": "all text incl. notes, references, tables and charts; stated both as a maximum and as a target, with submissions more than a few hundred words beyond not considered (archive capture 2026-12-18)"},
     "abstract_words_max": {"value": 150, "soft": true, "source": "https://journals.sagepub.com/author-instructions/nms", "note": "worded as 'an unstructured abstract of 150 words'"},
@@ -124,7 +128,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     "reference_style": {"value": "SAGE Harvard", "source": "https://journals.sagepub.com/author-instructions/nms"},
     "file_format": {"value": "Word for manuscript and title page; no template; figures at 300 dpi", "source": "https://journals.sagepub.com/author-instructions/nms"},
     "submission_fee": {"value": "none to submit or publish", "source": "https://journals.sagepub.com/author-instructions/nms"},
-    "apc": {"value": null, "note": "optional open access is for a fee; the amount was not on the pages read"},
+    "apc": {"value": "none on the subscription route; optional Sage Choice open access USD 4,170 / GBP 3,058 (2026 list, excluding tax)", "source": "https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx"},
     "portal": {"value": "Sage Track / ScholarOne (https://mc.manuscriptcentral.com/nms)", "source": "https://journals.sagepub.com/author-instructions/nms"},
     "data_code_policy": {"value": "encouraged: share data in a public repository, include a data-availability statement, cite the data", "source": "https://journals.sagepub.com/author-instructions/nms"},
     "supplement_policy": {"value": "hosted online; survey and panel studies disclose sampling, weighting, question wording, recruitment and attrition details there", "source": "https://journals.sagepub.com/author-instructions/nms"},

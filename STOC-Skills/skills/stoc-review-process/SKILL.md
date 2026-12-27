@@ -108,8 +108,8 @@ Because the process has no author-visible stages between upload and decision
   submissions. All-full-time-student papers are eligible for the **Danny Lewin Best
   Student Paper Award** ($500) only if the box on the submission form is ticked
   (checked 2026-12-27).
-- **Reject.** At a venue accepting a modest fraction of submissions (exact rate
-  per cycle: 待核实), rejection frequently reads "true and correct, but not
+- **Reject.** At a venue accepting a modest fraction of submissions (STOC 2026:
+  212 papers from about 800 submissions, roughly a quarter), rejection frequently reads "true and correct, but not
   STOC-scale." The reviews distinguish which axis failed — correctness doubts
   demand repair; significance doubts demand either a stronger result or a
   better-matched venue (`stoc-topic-selection`); breadth doubts often just mean

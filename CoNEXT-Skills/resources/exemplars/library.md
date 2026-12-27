@@ -40,7 +40,7 @@ top of the distribution across systems, measurement, architecture, and wireless.
 
 ### Systems + programmable data plane — stateful packet processing
 
-- **Scholz et al. / Chiesa et al., "Millions of Low-latency State Insertions on ASIC Switches,"
+- **Caiazzi, Scazzariello & Chiesa, "Millions of Low-latency State Insertions on ASIC Switches,"
   CoNEXT 2023** (PACMNET; DOI 10.1145/3629144). Verified: ACM DL PACMNET / dblp; **CoNEXT 2023 Best
   Paper** (KTH NSLab). Builds a key-value data structure that supports very high-rate state
   insertion on commodity ASIC switches for stateful in-network processing.
@@ -89,7 +89,7 @@ top of the distribution across systems, measurement, architecture, and wireless.
 ### Wireless / mobile systems — low-power networking
 
 - **Chen, Ghaderi, Rubenstein & Zussman, "Maximizing Broadcast Throughput Under Ultra-Low-Power
-  Constraints," CoNEXT 2016** (DOI 10.1145/2999572.3004861). Verified: ACM DL / dblp; **CoNEXT
+  Constraints," CoNEXT 2016** (DOI 10.1145/2999572.2999608). Verified: ACM DL / dblp; **CoNEXT
   2016 Best Paper** (Columbia WiMNet). Optimizes broadcast throughput for energy-harvesting,
   ultra-low-power wireless nodes.
   - **Why it is an exemplar:** it pairs a **crisp analytical model with a real hardware

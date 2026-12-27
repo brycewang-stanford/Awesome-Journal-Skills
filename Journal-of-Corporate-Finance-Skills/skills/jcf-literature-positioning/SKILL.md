@@ -25,8 +25,8 @@ Then state the **marginal contribution** against the closest two or three papers
 
 ## Reference handling (verified)
 
-- In-text citations are **author-date (Harvard-style)**, name and year in parentheses, e.g., (Campbell and Peden, 2005).
-- At first submission JCF runs **"your paper, your way"** — references may be in **any consistent style** as long as required elements (authors, titles, year, volume, pages/article number) are present; **DOIs encouraged**. Full Elsevier reference styling applies at revision/acceptance.
+- **Author-date** citations, e.g., (Campbell and Peden, 2005), are the safe default: published JCF articles use them. The Guide text we could read does not name the journal's citation style (待核实).
+- At first submission JCF runs **"your paper, your way"** — references may be in **any consistent style** as long as required elements (authors, titles, year, volume, pages/article number) are present; **DOIs encouraged**. The journal applies its reference style at proof stage.
 
 ## Positioning checklist
 

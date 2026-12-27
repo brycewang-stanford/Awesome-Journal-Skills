@@ -66,7 +66,7 @@ not see.
 ## Hedged logistics
 
 - The final-page allowance for camera-ready, registration pricing, and ACM rights-form mechanics are
-  not stated in the 2027 Main Track call (待核实); confirm against the decision email and the
+  not stated in the 2027 Main Track call (read 2026-12-28); confirm against the decision email and the
   proceedings instructions rather than a prior year.
 
 ## Output format

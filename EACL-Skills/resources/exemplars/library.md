@@ -8,7 +8,7 @@
 > a sibling *ACL venue) were **omitted**. It is deliberately a short, verified list (5 verified > 15
 > guessed).
 >
-> **Sibling-confusion guard:** EACL is **not** ACL, EMNLP, NAACL, AACL, TACL, or LREC-COLING. The ACL
+> **Sibling-confusion guard:** EACL is **not** ACL, EMNLP, NAACL, AACL, TACL, LREC, or COLING. The ACL
 > Anthology hosts all of them, and the shared identifiers are a trap: the legacy prefix **`E`** (e.g.
 > `E17-`) *is* EACL, but the modern `YYYY.eacl-*` / `YYYY.findings-eacl-*` slugs sit right next to
 > `YYYY.acl-*`, `YYYY.emnlp-*`, and `YYYY.naacl-*`. A paper's Anthology ID must literally say `eacl`.
@@ -122,7 +122,7 @@ were excluded. Common traps to guard against:
   Anthology ID is `YYYY.acl-*`, `YYYY.emnlp-*`, `YYYY.naacl-*`, or `YYYY.findings-emnlp-*` is a sibling
   venue, not EACL — several famous NLP papers with "European" author lists live at ACL or EMNLP.
 - **LREC / COLING confusion.** European resources and multilingual papers frequently appear at
-  LREC-COLING, which is *not* an EACL edition even though the community overlaps.
+  LREC or COLING (joint in 2024), which are *not* EACL editions even though the community overlaps.
 - **TACL papers presented at EACL.** TACL articles can be *presented* at an EACL meeting but are published
   in the TACL journal track — cite them as TACL, not as EACL proceedings.
 

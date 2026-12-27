@@ -35,7 +35,7 @@ introduction on [`../worked-examples/01-introduction.md`](../worked-examples/01-
 ### Close reading + form (early modern poetics, formalist method)
 
 - **Colleen Ruth Rosenfeld, "The Contingency of Form in Renaissance Poetics," PMLA 2023, 138(5).**
-  Verified: `cambridge.org/core/journals/pmla/article/abs/contingency-of-form-in-renaissance-poetics/161D7158A997A33BB2B135CF33329F79`; DOI `10.1632/S0030812923000974`.
+  Verified: `cambridge.org/core/journals/pmla/article/abs/contingency-of-form-in-renaissance-poetics/161D7158A997A33BB2B135CF33329F79`; DOI `10.1632/S0030812923000962`.
   - **Why it is an exemplar:** a humanist-schoolroom exercise (metaphrasis) is read as harboring a
     *theory of form* — formalist close reading made into a transferable critical claim, the kind of
     reading-into-argument move `pmla-argument-development` describes.

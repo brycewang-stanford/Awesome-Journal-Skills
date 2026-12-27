@@ -1,6 +1,6 @@
 ---
 name: revedres-submission
-description: Use when running the final pre-submission preflight for a Review of Educational Research (RER) manuscript via Manuscript Central — masking, APA 7, the 150-word abstract, file set, and reporting-standard attachments. Checks readiness to submit; it does not negotiate scope (revedres-editor-strategy) or handle the decision letter (revedres-revision).
+description: Use when running the final pre-submission preflight for a Review of Educational Research (RER) manuscript via Manuscript Central — masking, APA 7, the 150-word abstract, file set, and reporting-standard checks. Checks readiness to submit; it does not negotiate scope (revedres-editor-strategy) or handle the decision letter (revedres-revision).
 ---
 
 # Submission Preflight (revedres-submission)
@@ -10,7 +10,7 @@ description: Use when running the final pre-submission preflight for a Review of
 - The review is complete and you are about to upload to Manuscript Central
 - You need a last pass on masking, APA 7, the abstract limit, and the file set
 - You are unsure which files RER expects (blinded vs. unblinded title page, bios)
-- You want to confirm reporting-standard attachments before the portal flags an incomplete submission
+- You want to confirm the reporting-standard checks are done (RER says to consult PRISMA and the APA standards; it does not list a checklist upload)
 
 ## RER intake at a glance (检索于 2026-12-27；以官网为准)
 
@@ -89,7 +89,7 @@ it lists as *not checked* still needs the manual items below.
 - Leaving author names in the body or blinding ordinary *published* self-citations (over-anonymizing)
 - A 200+-word abstract, or one written like a single-study report
 - Missing the unblinded title page or Author Bios → an **incomplete** submission
-- No PRISMA/MARS checklist attached for a systematic review/meta-analysis
+- PRISMA/MARS checklist not worked through for a systematic review/meta-analysis
 - Submitting past 65 pages when large tables could go in a "Supplementary File for Review"
 - Asserting length/editor facts from memory instead of re-checking the official pages
 

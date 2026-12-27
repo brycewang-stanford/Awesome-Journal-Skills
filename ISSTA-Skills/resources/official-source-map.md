@@ -2,11 +2,12 @@
 
 Access date: 2026-07-09. ISSTA 2027 call, important dates, organizing committee, template,
 page limit, review process, open-science, generative-AI and open-access/APC policy
-**re-verified 2026-11-24** against the live conf.researchr.org pages (direct fetch); the
+**re-verified 2026-11-24** against the live conf.researchr.org pages (direct fetch) and the 2027
+pages read again **2026-12-27** (no rule or research-track date had changed); the
 ISSTA 2026 call, dates, artifact-evaluation call and SPLASH/ISSTA 2026 home were re-read the
 same day as history.
 
-**Edition status, checked 2026-11-24.** The latest published edition is **ISSTA 2027**, the
+**Edition status, checked 2026-12-27.** The latest published edition is **ISSTA 2027**, the
 36th ACM SIGSOFT International Symposium on Software Testing and Analysis, **Singapore,
 September 7-10, 2027**. Its Research Papers call and Important Dates page are live, so this
 pack now describes ISSTA 2027: mandatory abstract **January 8, 2027**, full paper **January
@@ -15,7 +16,7 @@ reject) **April 20, 2027**, major-revision submission **May 20, 2027**, final no
 **June 17, 2027**, camera ready **July 22, 2027** (all AoE). ISSTA 2026 (SPLASH/ISSTA 2026,
 Oakland, California, October 4-9, 2026) has met; its rows below are kept as labelled history.
 No ISSTA 2027 artifact-evaluation call is posted yet (the 2027 site lists only Research
-Papers, Workshops and Journal-First tracks); the following ISSTA edition has not been announced.
+Papers, Workshops and Journal-First tracks); the following ISSTA edition has no page (`issta-2028` returns 404).
 
 This map records the official and archival sources behind every ISSTA-specific fact in this
 pack. ISSTA policies are cycle-specific and the submission model in particular has changed
@@ -46,6 +47,8 @@ from the earlier check.
 | 10 | https://issta2026.hotcrp.com/ | The ISSTA 2026 HotCRP submission site (history). | 2026-11-24 |
 | 11 | https://dl.acm.org/doi/proceedings/10.1145/3650212 | ISSTA 2024 (33rd) proceedings volume in the ACM Digital Library — a conference-proceedings volume; the 2026 and 2027 calls say papers now appear in PACMSE ("like last year"). HTTP 403 on 2026-11-24; carried from 2026-07-09. | 2026-07-09 |
 | 12 | https://www.sigsoft.org/awards/impactPaperAward.html | The ACM SIGSOFT Impact Paper Award (papers at SIGSOFT-sponsored conferences at least 11 years before the award year) used to source the verified exemplars. | 2026-11-24 |
+| 13 | https://conf.researchr.org/track/issta-2027/issta-2027-journal-first | ISSTA 2027 Journal-First track, the first in ISSTA's history (TOSEM, TSE, EMSE papers): submission May 7, 2027, notification June 4, 2027; the presenter must register and present in person. | 2026-12-27 |
+| 14 | https://conf.researchr.org/track/issta-2027/issta-2027-workshops | Workshop proposals were due December 15, 2026; notification January 5, 2027. | 2026-12-27 |
 
 ## Verified ISSTA 2027 facts used in skills
 
@@ -64,12 +67,13 @@ from the earlier check.
   model is real ISSTA history but its exact shape is cycle-specific.
 - **Two-phase review (new in 2027):** each submission is first read by two reviewers; if both are
   negative it is rejected early, otherwise a third reviewer is added. Each paper therefore gets
-  two or three PC reviews (more on disagreement), handled by an area chair. (ISSTA 2026 promised
-  at least three.)
+  two or three PC reviews (more on disagreement), handled by an area chair. (The same call's research-areas
+  paragraph says at least three, read 2026-12-28; ISSTA 2026 promised at least three.)
 - **Submission cap (new in 2027):** at most 7 submissions per author per edition.
 - Three submission kinds: Research Papers, Experience Papers, Replicability Studies; the latter two
   add "(Experience Paper)" or "(Replicability Study)" to the title. Each paper chooses one primary
-  (and optionally a secondary) research area out of eight.
+  (and optionally a secondary) research area out of eight; the eighth is "Empirical and User Studies
+  of Testing and Analysis Processes".
 - Format: ACM `acmart` with `acmsmall` (single-column), `screen`, `review`, `anonymous`; 18 pages
   for everything except references and the Data Availability section — every section, figure and
   appendix counts; exceeding it is a desk rejection. (Older editions used the two-column `sigconf`
@@ -89,8 +93,9 @@ from the earlier check.
   awarding up to two ACM badges among Functional, Reusable and Available; "Available" needs a
   DOI-issuing archive (Zenodo, FigShare, Dryad or similar), not a bare GitHub link. The ISSTA 2027
   call says positively evaluated replicability-study artifacts are eligible for the Results
-  Reproduced badge, while the 2026 AE call says Results Validated badges are not awarded through
-  AE — 待核实 until the 2027 AE call appears.
+  Reproduced badge. The 2026 AE call says Results Validated badges are not awarded through AE,
+  because they reflect a later study confirming the results, not the quality of an artifact. Recheck
+  when the 2027 AE call appears.
 
 ## Organizers and fee model
 
@@ -103,15 +108,16 @@ from the earlier check.
   and US$350 for non-members, payable at camera-ready (source 1). Registration is a separate cost.
   (Corrects the earlier "no APC" statement in this pack.)
 
-## UNVERIFIED / 待核实
+## Not stated or not posted (official pages read 2026-12-27; recheck each cycle)
 
-- ISSTA 2027 artifact-evaluation call (dates, badge set, whether Results Reproduced is offered) —
-  not posted on 2026-11-24.
-- ISSTA 2027 registration fees, attendance/presentation requirement wording, and co-location
-  (none stated on the 2027 pages as of 2026-11-24).
-- ISSTA 2027 APC amount (call says it will be announced).
-- Removed from this list on 2026-11-24: ISSTA 2027 location, dates and deadlines (now confirmed,
-  sources 2-4) and the 2027 organizers (confirmed, source 4).
+- **ISSTA 2027 artifact-evaluation call**: not posted (the expected track address returns 404 and the
+  site menu lists no such track). Its dates and badge set are therefore unknown.
+- **APC amount for 2027**: the call says fees "will be announced as soon as possible".
+- **Registration fees**: not published on the ISSTA 2027 site.
+- **Attendance**: the Research Papers call speaks of acceptance "for presentation at the conference"
+  but states no registration or in-person rule. The Journal-First call does require the presenter to
+  register and present in person; do not extend that rule to research papers.
+- **Co-location**: the ISSTA 2027 home page names no co-located conference.
 
 ## Still cycle-volatile (do not carry forward)
 
@@ -129,7 +135,7 @@ python3 tools/venue_rules.py --check fails if the two disagree.
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "ISSTA 2027",
-  "verified": "2026-11-24",
+  "verified": "2026-12-27",
   "rules": {
     "main_text_pages_max": {"value": 18, "source": "https://conf.researchr.org/track/issta-2027/issta-2027-research-papers", "note": "ISSTA 2027; includes appendix; excludes the Data Availability section and references (unlimited); strict, over-length papers desk-rejected"},
     "page_limit_includes_references": {"value": false, "source": "https://conf.researchr.org/track/issta-2027/issta-2027-research-papers"},
@@ -142,8 +148,8 @@ python3 tools/venue_rules.py --check fails if the two disagree.
     "supplement_policy": {"value": "anonymized supplemental material upload or a link to an anonymized repository (e.g. anonymous.4open.science)", "source": "https://conf.researchr.org/track/issta-2027/issta-2027-research-papers"},
     "llm_policy": {"value": "ACM Policy on Authorship (May 14, 2026): describe AI use in the research in the methods section; writing assistance need not be disclosed; fabricated citations desk-rejected; prompt injection prohibited", "source": "https://conf.researchr.org/track/issta-2027/issta-2027-research-papers"},
     "apc": {"value": "open access in PACMSE; APC only for authors not covered by ACM OPEN (waivers available); 2027 amount to be announced, 2026 was US$250 ACM members / US$350 non-members", "source": "https://conf.researchr.org/track/issta-2027/issta-2027-research-papers"},
-    "abstract_words_max": {"value": null, "note": "not stated on the official pages as of 2026-11-24"},
-    "preprint_policy": {"value": null, "note": "not stated in the ISSTA 2027 call as of 2026-11-24"}
+    "abstract_words_max": {"value": null, "note": "not stated on the official pages as of 2026-12-27"},
+    "preprint_policy": {"value": null, "note": "not stated in the ISSTA 2027 call as of 2026-12-27"}
   }
 }
 ```

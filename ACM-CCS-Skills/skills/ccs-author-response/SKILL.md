@@ -57,7 +57,7 @@ attackers cannot achieve. Reply skeleton:
   read for whether the central threat-model or ethics objection was actually resolved.
 - Never paste new experimental results the reviewers cannot verify; describe what exists and
   anchor it in the submission.
-- Answer the ethics reviewer directly and early; an unaddressed disclosure concern outweighs
+- Answer ethics concerns directly and early; an unaddressed disclosure concern outweighs
   resolved technical nits at decision time.
 
 ## Output format

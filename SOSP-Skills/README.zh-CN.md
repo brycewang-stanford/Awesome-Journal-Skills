@@ -15,7 +15,7 @@ author guidelines、sosp26 HotCRP deadlines 页、sysartifacts 的 SOSP 2025/202
 artifact-evaluation 页面、SIGOPS 年度化公告、SIGOPS Hall of Fame、ACM Digital
 Library 的 SOSP proceedings 以及 dblp。每条逐年变化的事实都能在
 [`resources/official-source-map.md`](resources/official-source-map.md) 中追溯到
-URL；无法当场钉死的条目一律标注 **待核实**，绝不臆测。SOSP、HotCRP 与 sysartifacts 页面
+URL；尚未公布或官方未说明的条目在该文件中单独列出，绝不臆测。SOSP、HotCRP 与 sysartifacts 页面
 均在该日直接读取。
 
 ## SOSP 的独特之处
@@ -67,7 +67,7 @@ URL；无法当场钉死的条目一律标注 **待核实**，绝不臆测。SOS
 
 | 资源 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 本包全部事实的官方 URL，2026-12-27 复核，含读取方式、机器可读规则与待核实清单。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 本包全部事实的官方 URL，2026-12-27 复核，含读取方式、机器可读规则与尚未公布事项清单。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 在线官方系统（CFP、HotCRP、sysartifacts、ACM DL、Hall of Fame）及作者侧检查清单与"禁止推断"规则。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 按"问题 × principle"组织的已核验 SOSP 经典，以及绝不能归到 SOSP 名下的 OSDI/ATC/EuroSys 名作。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 一篇虚构系统论文的摘要与引言按 SOSP 首页弧线逐步重写的前后对照。 |
@@ -95,7 +95,7 @@ APC（ACM/SIG 会员 250 美元，非会员 350 美元）。
 ```text
 SOSP-Skills/
 ├── .claude-plugin/
-│   ├── plugin.json           # 插件清单（sosp-skills，v0.1.0，MIT）
+│   ├── plugin.json           # 插件清单（sosp-skills，v1.2.0，MIT）
 │   └── marketplace.json      # marketplace 条目，声明全部 12 个 skill 路径
 ├── assets/cover.svg          # 封面图
 ├── skills/                   # 12 个 skill，每目录一个 SKILL.md

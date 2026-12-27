@@ -79,8 +79,8 @@ as unknown until it is posted. Two planning consequences:
   or an owner string leaks identity under double-blind review.
 - **Skipping the mock review** forfeits the one chance to hear "your evaluation is within-subject"
   from a friend instead of a reviewer — and there is no revision to fix it.
-- **Treating the rebuttal as a revision** and planning to "add the experiment then" — the process
-  neither expects nor permits it.
+- **Treating the rebuttal as a revision** and planning to "add the experiment then" — the 2027
+  call says additional experiments "are not expected" and limits the rebuttal to clarification.
 
 ## Coordination notes
 

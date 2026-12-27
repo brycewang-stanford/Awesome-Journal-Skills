@@ -33,7 +33,7 @@ PoPS exhibits **summarize or conceptualize across the literature**; they do not 
 
 ## The conceptual figure is PoPS's signature
 
-Because the readership is cross-area, the **framework figure carries disproportionate weight**: it is what a psychologist from another area remembers and reuses. Invest in one diagram that renders the spine cleanly — a taxonomy tree, a theory flow, or the reframe — so a reader who recalls nothing else can reconstruct the argument. Design for legibility in the published format and confirm current figure specs and color policy on the author pages (检索于 2026-06；以官网为准).
+Because the readership is cross-area, the **framework figure carries disproportionate weight**: it is what a psychologist from another area remembers and reuses. Invest in one diagram that renders the spine cleanly — a taxonomy tree, a theory flow, or the reframe — so a reader who recalls nothing else can reconstruct the argument. Design for legibility in the published format and follow the [APS figure guidelines](https://www.psychologicalscience.org/publications/aps-figure-format-style-guidelines): raster images at least 300 pixels per inch, graphs as editable vector files, and avoid yellow lines, which may not show up well (检索于 2026-12-27；以官网为准).
 
 ## Meta-science exhibits: show the practice, not a vibe
 
@@ -45,7 +45,7 @@ A reform argument lands when the reader *sees* the prevalence:
 
 ## Reproduced vs. re-drawn figures
 
-When a figure from a reviewed paper is central, prefer a **re-drawn synthesis figure** (your own panel placing several studies on common axes) over copying one paper's exhibit — it serves the argument and avoids consensus-by-accident. If you reproduce an original figure, attribute it and secure any permission SAGE requires (检索于 2026-06；以官网为准).
+When a figure from a reviewed paper is central, prefer a **re-drawn synthesis figure** (your own panel placing several studies on common axes) over copying one paper's exhibit — it serves the argument and avoids consensus-by-accident. If you reproduce an original figure, attribute it and include the copyright owner's permission, as the APS guidelines require (检索于 2026-12-27；以官网为准).
 
 ## Checklist
 
@@ -56,7 +56,7 @@ When a figure from a reviewed paper is central, prefer a **re-drawn synthesis fi
 - [ ] Any meta-science/forest exhibit pools only commensurable estimates; sampling frame disclosed
 - [ ] Captions/notes are self-contained and APA-styled (what / unit / how to read / sources)
 - [ ] Every cell sources to a paper in the evidence matrix; meta-science data/code depositable
-- [ ] Figure specs / color policy / permissions confirmed against current SAGE author pages (volatile)
+- [ ] Figure specs and permissions checked against the APS figure guidelines
 
 ## Anti-patterns
 
@@ -76,6 +76,6 @@ When a figure from a reviewed paper is central, prefer a **re-drawn synthesis fi
 【Meta-science exhibit】sampling frame disclosed; coding reproducible? Y/N · N/A
 【Forest plot】pools only commensurable estimates (or omitted)? Y/N · N/A
 【Sourcing】every cell traces to the evidence matrix? Y/N
-【APA/specs/permissions】captions APA; specs + permissions confirmed on SAGE pages? Y/N · 待核实
+【APA/specs/permissions】captions APA; specs + permissions checked on APS pages? Y/N
 【Next step】→ ppsych-writing-style (weave exhibits into the synthesis prose)
 ```

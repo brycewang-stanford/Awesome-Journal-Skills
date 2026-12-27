@@ -28,7 +28,7 @@ The *Journal of Econometrics* rewards **substantive methodological contributions
 
 - A purely empirical payoff is **not** the contribution here; the methodological advance is. If the only novelty is an application, the paper is out of scope (see `joe-topic-selection`).
 - If the contribution is a clean theorem with no application, consider adding an econometric anchor and illustration — pure statistical theory may be steered toward a statistics-oriented venue.
-- If the work fits an active **Themed or Annals Issue**, frame the contribution to that theme's question (see `joe-review-process`).
+- If the work fits an active **Themed Issue** (or an Annals Issue you were invited to), frame the contribution to that theme's question (see `joe-review-process`).
 
 ## Anti-patterns
 
@@ -44,7 +44,7 @@ Use this as a second-pass capability check. First lock the estimand or theorem, 
 
 - **Primary move:** Translate the result into who learns what, which mechanism changes, and which rival explanation is ruled out; keep the claim narrower than the evidence.
 - **Decision ledger:** return `claim / evidence / blocker / next edit` rows so the next pass can patch the manuscript directly.
-- **Neighbor test:** compare against Econometric Theory for proof-first work, JBES for applied statistical methods, Quantitative Economics for economics-theory methods; if the neighboring outlet has the stronger audience claim, recommend re-routing before polishing.
+- **Neighbor test:** compare against Econometric Theory for proof-first work, JBES for applied statistical methods, Quantitative Economics for quantitative and computational economics; if the neighboring outlet has the stronger audience claim, recommend re-routing before polishing.
 - **Verification floor:** before submission-ready advice, re-open `resources/official-source-map.md` for volatile rules and name the one unresolved fact that could change the recommendation.
 
 ## Output format

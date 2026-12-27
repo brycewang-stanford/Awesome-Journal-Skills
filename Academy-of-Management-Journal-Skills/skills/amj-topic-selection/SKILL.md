@@ -16,14 +16,14 @@ description: Use when scoping or sanity-checking a research question for an Acad
 
 AMJ's mission is "to publish empirical research that tests, extends, or builds management theory and contributes to management practice," and it judges every paper on three criteria: a strong **empirical** contribution, a meaningful **theoretical** contribution, and **practical relevance**. The fit test below operationalizes those criteria.
 
-1. **Phenomenon-grounded but theory-driven.** AMJ wants real organizational phenomena (micro OB, macro/strategy, HR, entrepreneurship, organizational theory) examined through a theoretical lens. A purely descriptive or purely methodological paper does not fit.
+1. **Phenomenon-grounded but theory-driven.** AMJ wants real organizational phenomena (micro OB, macro/strategy, HR, entrepreneurship, organizational theory) examined through a theoretical lens. A purely descriptive paper does not fit. Methodological papers are welcome only "if they include both theoretical and empirical contributions" (manuscript type "AMJ Research Methods").
 2. **A theoretical mechanism, not just an empirical association.** Ask: *why* would A affect B, and *when*? If you can only say "they are correlated," you have a topic, not yet an AMJ paper.
 3. **Original data and a defensible design are feasible.** AMJ is empirical and welcomes *all* empirical methods — qualitative, quantitative, field, laboratory, meta-analytic, and mixed. If you cannot get suitable data of *any* of these kinds, it is an AMR idea (theory-only, no data), not an AMJ idea.
 4. **Surprise or tension.** The strongest AMJ questions sit on a tension between theories, a counterintuitive boundary condition, or an unresolved debate — not a confirmation of the obvious.
 
 ## Choosing the divisional home
 
-AMJ routes manuscripts to divisional action editors. Knowing your home sharpens framing:
+The editor assigns the action editor; you do not choose a division. The division names below are this pack's shorthand, but knowing your home sharpens framing:
 
 | If your core construct is...                    | Likely division / framing            |
 |-------------------------------------------------|--------------------------------------|
@@ -56,7 +56,7 @@ Frame the question in the vocabulary of its home division and cite that division
 
 - **Gap-spotting**: "No study has examined X in context Y." A gap is not a contribution; AMJ wants a theoretical reason the gap matters.
 - **Borrowed phenomenon, no theory**: an interesting dataset with no theoretical question behind it.
-- **Wrong venue**: a purely conceptual idea (belongs at AMR) or a pure methods/measurement paper.
+- **Wrong venue**: a purely conceptual idea (belongs at AMR) or a methods/measurement paper without both a theoretical and an empirical contribution.
 - **Over-scoping**: three theories and ten constructs in one paper — pick the one tension you can defend.
 - **Context as the only novelty**: "same model, new country/industry" without a theoretical reason the context changes the mechanism.
 

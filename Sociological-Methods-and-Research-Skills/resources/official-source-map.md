@@ -42,7 +42,7 @@ at least 5 keywords, statements on the title page, and no cover-letter reviewer 
 | Title | At most **20** words |
 | Abstract | At most **150** words, "no parenthetical citations". SMR's examples: "In their 2015 article, Smith et al. found…" is acceptable; "Smith et al. (2015) found…" and "(Smith et al. 2015)" are **not** |
 | Length | "SMR does not have target numbers for word count, tables, or figures"; typical articles are around 10,000 words and "typically contain up to six figures/tables" (**6**; guidance, not a cap) |
-| Format | Word, LaTeX, or PDF; double-spaced, readable (e.g., 12 point) type, 1¼-inch margins; **footnotes rather than endnotes**; tables and figures in the text near first citation |
+| Format | Word, LaTeX, or PDF; double-spaced, readable (e.g., 12 point) type, 1¼-inch margins; **footnotes rather than endnotes**; tables and figures in the text near first citation; table titles above, figure titles below. Appendices are published as online supplements unless authors make a case for a short printed one |
 | Review | "double-anonymized peer review"; self-citations in the third person preferred; "[Anonymized for peer review]" for institutional details |
 | Back matter, before References, anonymized, in this order | **Preregistration statement (required for all)**; **code, materials, and data availability statement (required)**; institutional review and consent (human participants); acknowledgements (required when third-party writing help was used); **declaration of conflicting interests (required)**; generative-AI declaration (only if used) |
 | Funding statement | Required at **conditional acceptance**; funding details are entered in ScholarOne at submission |
@@ -74,8 +74,9 @@ at least 5 keywords, statements on the title page, and no cover-letter reviewer 
 
 ## Explicitly NOT applicable (checked, to avoid misattribution)
 
-- **Sociological Methodology** (the **ASA annual**, also SAGE-published) is a *different* venue with a
-  different editorial model and cadence. Do **not** conflate it with **Sociological Methods &
+- **Sociological Methodology** (the **ASA** methods journal, also SAGE-published) is a *different* venue with a
+  different editorial model and cadence: two issues a year (February and August) since volume 51 in 2021, per the
+  issue records at https://api.crossref.org/journals/0081-1750/works (read 2026-12-28), no longer an annual. Do **not** conflate it with **Sociological Methods &
   Research**, and do not attribute SM papers/policies to SMR.
 - **Psychological Methods** (APA) and **Political Analysis** (poli-sci methods) are neighboring methods
   journals, **not** SMR. Their length, style, and review policies do not transfer.

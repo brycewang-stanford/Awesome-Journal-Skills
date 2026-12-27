@@ -1,6 +1,6 @@
 ---
 name: icalp-review-process
-description: Use when reasoning about how an ICALP (EATCS) submission is evaluated, covering lightweight double-blind review, the separate Track A and Track B program committees, the asymmetric author interaction (Track B rebuttal vs Track A correctness-only contact), correctness-driven acceptance, the single accept/reject decision, and how ICALP's process differs from STOC/FOCS/SODA.
+description: Use when reasoning about how an ICALP (EATCS) submission is evaluated, covering lightweight double-blind review, the separate Track A and Track B program committees, the asymmetric author interaction (Track B rebuttal vs Track A clarification-only contact), correctness-driven acceptance, the single accept/reject decision, and how ICALP's process differs from STOC/FOCS/SODA.
 ---
 
 # ICALP Review Process
@@ -10,28 +10,35 @@ correctness-centered**: a paper is accepted or rejected in one round (no journal
 revision), and the reviewers' overriding job is to judge whether the **theorems are significant and
 the proofs are correct**. The most consequential thing to internalize is that the two tracks run
 **different processes** — Track B gives you a rebuttal (and, since ICALP 2027, a choice of two
-submission rounds), Track A generally does not.
+submission rounds), Track A does not.
 
 ## Process model
 
 - Submission and review run on **HotCRP**, on **separate servers per track**, under **lightweight
   double-blind**: identities are hidden for an unbiased first read, self-references are third person,
   but the regime is deliberately not adversarial about de-anonymization.
+- In ICALP 2027 the PC chairs see author names and may supply them during the discussion when
+  required; after the decisions, PC members see the authors of all submitted papers.
 - Each paper is refereed by the track's **program committee** (often with sub-reviewers who are
   subject experts), who weigh the **significance** of the result, the **correctness and depth** of the
   proofs, the **improvement over prior bounds**, and clarity.
 - **Track A** (Algorithms, Complexity and Games): ICALP 2027 co-chairs **Saket Saurabh** and
-  **Jukka Suomela** (verified 2026-11-24; ICALP 2026: Sayan Bhattacharya and Danupon Nanongkai). In
-  ICALP 2026 authors were contacted **only if a correctness issue** had to be resolved — otherwise
-  there was no interaction; the ICALP 2027 Track A call is not yet posted.
+  **Jukka Suomela** (verified 2026-12-27; ICALP 2026: Sayan Bhattacharya and Danupon Nanongkai).
+  There is **no rebuttal**: the committee "may contact authors to clarify a question or resolve a
+  misunderstanding". Notification: 20 April 2027.
 - **Track B** (Automata, Logic, Semantics and Theory of Programming): ICALP 2027 co-chairs **Manuel
   Bodirsky** and **Ichiro Hasuo** (ICALP 2026: Michael Benedikt). There is a **rebuttal period** in
-  each round (ICALP 2027 round 1: 5-9 November 2026; ICALP 2026: 21-24 March) where authors respond
+  each round (ICALP 2027 round 2: 1-5 April 2027; round 1: 5-9 November 2026) where authors respond
   to initial reviews. Since ICALP 2027 Track B runs **two rounds**; a round-1 decision is final, with
   no carry-over to round 2.
-- Decisions are **accept / reject**; accepted papers publish open-access in **LIPIcs**.
-- Reviewers are bound to confidentiality and, under the ICALP 2027 call, may not pass submissions to
-  external AI tools.
+- In both tracks the chairs may, at the committee's request, invite authors to an **optional short
+  online conversation**, for clarification only.
+- Decisions are **accept / reject**; accepted papers publish open-access in **LIPIcs**. ICALP 2026
+  accepted 190 of 628 submissions (Track A 155 of 523, Track B 35 of 105); ICALP 2027 Track B round 1
+  accepted 29 of 110.
+- Under both ICALP 2027 February calls, PC members and reviewers **may use AI tools**, third-party
+  services included, and authors must permit it as a condition of submission. Reviews state how AI was
+  used. Authors are expected to contribute reviews in proportion to their submissions.
 
 ## Reading a decision against the criteria
 
@@ -66,7 +73,7 @@ A vague proof sketch with "details omitted" and no full version is caught, not t
 
 ```text
 [Before submission]  track choice + clean model + complete proofs      (largest lever)
-[Track A]            essentially none post-submission except a correctness clarification if asked
+[Track A]            essentially none post-submission except a clarification if asked
 [Track B rebuttal]   correct factual misreadings; point to the exact lemma answering an objection
 [After reject]       no appeal; reroute to a sibling venue or journal, having fixed the mathematics
 ```
@@ -88,8 +95,8 @@ proof can.
 ## Misreadings to avoid
 
 - **Expecting a revision round** — there is none; the submission is the artifact of record.
-- **Assuming a Track A rebuttal** — in ICALP 2026 Track A contacted authors only for correctness; do
-  not bank on responding unless the ICALP 2027 Track A call says otherwise.
+- **Assuming a Track A rebuttal** — the ICALP 2027 Track A call has none, only clarification contact at
+  the committee's initiative; do not bank on responding.
 - **Treating a Track B round-1 reject as a free practice run** — it cannot be resubmitted to round 2.
 - **Treating "details in the full version" as sufficient without the full version** — reviewers must
   be able to check the proof at submission time.
@@ -100,7 +107,7 @@ proof can.
 
 ```text
 [Process stage] pre-submission / under review / Track B rebuttal / notified
-[Track] A (correctness-contact only) / B (rebuttal)
+[Track] A (clarification contact only) / B (rebuttal)
 [Decision criterion] significance / correctness / improvement-over-prior / clarity
 [Proof-check risk] any headline theorem whose full proof a referee cannot currently verify?
 [Leverage plan] the next-stage action that can actually change the outcome

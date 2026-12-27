@@ -82,7 +82,7 @@ self-check question before claiming your paper is "ICML-shaped."
 ### Deep reinforcement learning algorithm (RL method)
 
 - **Haarnoja, Zhou, Abbeel & Levine, "Soft Actor-Critic: Off-Policy Maximum Entropy Deep
-  Reinforcement Learning with a Stochastic Actor," ICML 2018, PMLR 80:1856–1865.**
+  Reinforcement Learning with a Stochastic Actor," ICML 2018, PMLR 80:1861–1870.**
   Verified: `proceedings.mlr.press/v80/haarnoja18b.html` (PMLR v80 = ICML 2018).
   - **Why it is an exemplar:** derives an algorithm from the maximum-entropy RL framework, then
     targets the two failure modes practitioners actually hit (sample complexity and brittle
@@ -112,7 +112,7 @@ self-check question before claiming your paper is "ICML-shaped."
 | Generative models | Arjovsky, Chintala & Bottou, "Wasserstein GAN" | 2017, v70:214–223 | Theory-grounded GAN objective |
 | Meta-learning | Finn, Abbeel & Levine, "MAML" | 2017, v70:1126–1135 | Gradient-based meta-learning |
 | Interpretability | Koh & Liang, "Influence Functions" | 2017, v70:1885–1894 | Influence-function analysis |
-| Reinforcement learning | Haarnoja et al., "Soft Actor-Critic" | 2018, v80:1856–1865 | Max-entropy off-policy RL |
+| Reinforcement learning | Haarnoja et al., "Soft Actor-Critic" | 2018, v80:1861–1870 | Max-entropy off-policy RL |
 | Self-supervised learning | Chen et al., "SimCLR" | 2020, v119:1597–1607 | Contrastive representation learning |
 
 ---

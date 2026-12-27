@@ -12,24 +12,24 @@ description: "Use when running the final pre-submission preflight for an America
 - Confirming title/byline/front matter, JEL codes, and disclosure statements are in order
 - Confirming the paper is data-policy-ready should it advance
 
-## Process facts (official AEA pages checked 2026-06-20; re-verified 2026-11-23)
+## Process facts (official AEA pages checked 2026-06-20; re-verified 2026-12-27)
 
 - AEJ: Applied is one of the four **American Economic Journals**, published by the **American Economic Association (AEA)**, quarterly; submission is through the **AEA online submission system**.
 - **Author-anonymized submission (changed fall 2026):** the AEA has launched a three-year randomized controlled trial of author-anonymized ("double-blind") reviewing across the AER, AER: Insights and the four AEJs, and the submission guidelines now require **anonymized manuscripts** for every submission: title and abstract at the top of the first page; author names, affiliations, contact information and the acknowledgement footnote moved to a separate PDF labelled **"title page"**; self-citations by name without "my/our"; no identifying study sites, IRB approvals, personal-website links, or RCT-registration reference-list entries; supplementary appendices and response letters anonymized. (The editorial-policy page still describes single-blind review; papers in the control arm are reviewed that way.)
 - **AEA templates** may be used, in "review mode"; Chicago Manual author-date preferred for bibliographic software; PDF under 10 MB when reasonably possible.
 - **Submission fee:** AEA members: high-income USD 200, middle-income USD 100, low-income USD 0. Nonmembers: high-income USD 300, middle-income USD 200, low-income USD 0. Papers rejected without review receive a 50 percent refund.
 - **Publication fee:** accepted papers first submitted on or after 1 February 2024 are assessed USD 15 per typeset page at proofs.
-- **Length/front matter:** abstract of **100 or fewer words**; JEL codes customary (not stated as a rule on the current AEJ pages); title and abstract on the first page of the anonymized manuscript; recommended maximum equivalent to 40 pages at 11-point/1.5 spacing/1-inch margins or 45 pages at 12-point/1.5 spacing/1-inch margins.
-- **Editor (re-verified 2026-11-23):** Raymond Fisman (Boston University), lead-editor term beginning January 2026; coeditors Marika Cabral, Richard Hornbeck, Peter Hull, Xavier Jaravel, and Namrata Kala (Leah Boustan and Nicholas Ryan completed their terms in 2026); **Data Editor:** Lars Vilhuber (Cornell). Re-verify the masthead on the AEA editors page before submission.
+- **Length/front matter:** abstract of **100 or fewer words**; JEL codes customary (not stated as a rule on the current AEJ pages); title and abstract on the first page of the anonymized manuscript; recommended maximum equivalent to 40 pages at 11-point/1.5 spacing/1-inch margins or 45 pages at 12-point/1.5 spacing/1-inch margins, counting figures, tables, references and appendices.
+- **Editor (re-verified 2026-12-27):** Raymond Fisman (Boston University), lead-editor term beginning January 2026; coeditors Marika Cabral, Richard Hornbeck, Peter Hull, Xavier Jaravel, and Namrata Kala (Leah Boustan and Nicholas Ryan completed their terms in 2026); **Data Editor:** Lars Vilhuber (Cornell). Re-verify the masthead on the AEA editors page before submission.
 - **Data & code:** the AEA **Data and Code Availability Policy** applies; papers offered R&R are asked to submit their data replication package at resubmission, and accepted papers must clear the Data Editor's compliance/reproducibility check before publication (`aeja-replication-package`).
-- One paper under review at a time per AEA rules; AI cannot be listed as an author.
+- The paper may not be under consideration at another journal; AI cannot be listed as an author.
 
 ## Preflight checklist
 
 ### Front matter
 - [ ] Manuscript PDF anonymized: title + abstract on page 1, no names/affiliations/acknowledgement footnote; self-citations by name, no "our previous work"; no identifying sites, IRB approvals, or personal links
 - [ ] Separate **"title page" PDF** with names, affiliations, contact information and the acknowledgement footnote, which includes author emails, author-order statement, funding/grants, acknowledgments, IRB details, and RCT registration where applicable
-- [ ] **JEL codes** assigned; keywords listed; abstract is 100 words or fewer
+- [ ] **JEL codes** assigned (customary); abstract is 100 words or fewer
 
 ### Format & exhibits
 - [ ] Length within the AEJ: Applied recommendation or consciously justified

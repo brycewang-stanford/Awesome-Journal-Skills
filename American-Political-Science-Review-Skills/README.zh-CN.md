@@ -41,13 +41,13 @@ APSR 的约束不同于领域刊或方法刊：
 | 特色通道 | Registered Reports + 复现与再评估 + 综述（Syntheses） | 投稿前选对通道 |
 
 易变的具体信息（编辑与任期、确切篇幅上限、费用/APC、政策措辞）会变化——未直接核实项在
-[`resources/official-source-map.md`](resources/official-source-map.md) 中标记 **待核实**。
+[`resources/official-source-map.md`](resources/official-source-map.md) 中标记 **需复核**。
 **请以官方页面为准。**
 
 ### 五种发表通道
 
 - **Regular Articles（常规论文）**——多数 **< 11,000 词**；学科主力研究形式。
-- **Research Notes（研究札记）**——聚焦型贡献，**< 7,000 词**（确切上限见 待核实）。
+- **Research Notes（研究札记）**——聚焦型贡献，**< 7,000 词**（确切上限见 需复核）。
 - **Replications and Reappraisals（复现与再评估）**——复现、再现或重新评估既有发现。
 - **Syntheses（综述/整合）**——整合某一文献或论争的整合性文章。
 - **Registered Reports（注册报告）**——在**得到结果之前**先评审并接受第一阶段设计 + 分析计划。
@@ -126,7 +126,7 @@ apsr-rebuttal
 | `apsr-research-design` | 为设计辩护——因果推断、案例选择、实验、形式化 |
 | `apsr-data-analysis` | 分析规范、不确定性、稳健性、多方法三角互证 |
 | `apsr-tables-figures` | APSA 体例下可读、自洽的图表 |
-| `apsr-writing-style` | APSA 体例手册；在字数上限内触达整个学科 |
+| `apsr-writing-style` | Chicago 第 17 版作者—年份引注；在字数上限内触达整个学科 |
 | `apsr-transparency-and-data-policy` | APSR Dataverse 可复现材料包；定性透明度；豁免情形 |
 | `apsr-review-process` | 双向匿名评审、桌面筛查、通道选择、决定类别 |
 | `apsr-submission` | Editorial Manager 投稿前检查（匿名化、字数、ORCID、摘要） |
@@ -135,7 +135,7 @@ apsr-rebuttal
 ### 资源
 
 - [`resources/external_tools.md`](resources/external_tools.md) — 政治学数据源（ANES / CCES / V-Dem / CSES / COW / ACLED / Manifesto Project）+ R / Stata / Python 与定性/CAQDAS 工具
-- [`resources/official-source-map.md`](resources/official-source-map.md) — 每条事实背后的 APSA / 剑桥官方 URL，未核实项标 待核实
+- [`resources/official-source-map.md`](resources/official-source-map.md) — 每条事实背后的 APSA / 剑桥官方 URL，未核实项标 需复核
 
 ---
 
@@ -143,7 +143,7 @@ apsr-rebuttal
 
 - 不替你写出可直接投稿的稿件
 - 不模拟任何特定编辑或评审人的口味
-- 不臆断易变元数据（现任编辑与任期、确切上限、费用/APC、政策措辞）——请以官方页面为准；未核实项标 待核实
+- 不臆断易变元数据（现任编辑与任期、确切上限、费用/APC、政策措辞）——请以官方页面为准；未核实项标 需复核
 - 不替你判断你的问题是否具有全学科的普遍意义——那是研究者的判断
 
 ---

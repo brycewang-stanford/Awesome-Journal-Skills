@@ -1,12 +1,12 @@
 ---
 name: fcr-figures-and-tables
-description: Use when building tables and figures for a Field Crops Research (FCR) manuscript so exhibits are self-contained, quantitatively complete, and agronomically informative — yield and response curves, AMMI/GGE biplots, observed-vs-simulated plots, and weather-vs-phenology series. FCR exhibits must show units, error (SED/LSD), and sample structure. Designs exhibits; it does not run the analysis.
+description: Use when building tables and figures for a Field Crops Research (FCR) manuscript so exhibits are self-contained, quantitatively complete, and agronomically informative — yield and response curves, AMMI/GGE biplots, observed-vs-simulated plots, and weather-vs-phenology series. Exhibits should show units, error (SED/LSD), and sample structure. Designs exhibits; it does not run the analysis.
 ---
 
 # Figures & Tables (fcr-figures-and-tables)
 
-Exhibits are where an agronomy reviewer checks whether the result is real and general. At FCR every
-exhibit must be **self-contained** and **quantitatively complete**: units, sample/replication, and a
+Exhibits are where an agronomy reviewer checks whether the result is real and general. Every
+exhibit should be **self-contained** and **quantitatively complete**: units, sample/replication, and a
 measure of **error or variability** (SE, **SED, or LSD**) belong on the exhibit itself.
 
 ## When to trigger

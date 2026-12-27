@@ -1,6 +1,6 @@
 # External Tools - NAACL
 
-Access date: 2026-07-08 (edition links re-checked 2026-11-24)
+Access date: 2026-07-08 (edition links re-checked 2026-12-27)
 
 The surfaces below are where NAACL work actually happens. Because the chapter
 skips years and per-edition sites appear with little lead time, the first tool
@@ -11,8 +11,8 @@ is always the calendar check, not the style file.
 - Chapter home and news: https://naacl.org/
 - Current edition site: https://2027.naacl.org/ (San Francisco, June 1-5,
   2027) and its call: https://2027.naacl.org/calls/main_conference_papers/
-  (ARR October 2026 cycle; commitment December 23, 2026, shared with
-  COLING 2027)
+  (ARR October 2026 cycle; commitment December 23, 2026, now passed;
+  shared with COLING 2027)
 - Historical anchors: https://2025.naacl.org/ and https://2024.naacl.org/
 - ARR portal and policy: https://aclrollingreview.org/ (CFP, dates, author
   guide)

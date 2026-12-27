@@ -9,8 +9,9 @@ computation**, not large-scale data work. Check licenses and current access term
 
 ## 1. Typesetting (the JET house format)
 
-- **LaTeX with the Elsevier `elsarticle` document class** — the standard for JET theory papers.
-  Source files must be editable `.tex`; PDF is not accepted as a source file.
+- **LaTeX with the Elsevier `elsarticle` document class** — the usual choice for theory papers.
+  The class is a safe default, not a rule we found in the Guide. Source files must be editable Word or
+  LaTeX; PDF is not accepted as a source file.
 - **Reference style**: first submission may use any complete, consistent reference format; JET's
   proof-stage style is name-year / author-year. `elsarticle-harv` is the safest LaTeX default.
 - Distributions: TeX Live / MacTeX; **Overleaf** for collaborative drafting.
@@ -22,7 +23,8 @@ computation**, not large-scale data work. Check licenses and current access term
 ## 2. Reference managers
 
 - Zotero, BibTeX / BibLaTeX, EndNote — set to the Elsevier name-year / author-year style.
-- Keep **unpublished results / personal communications out of the reference list** (JET norm);
+- Keep **unpublished results / personal communications out of the reference list** ("not
+  recommended" there in the February 2024 Guide; they may be mentioned in the text);
   cite working papers only where genuinely load-bearing.
 - **References cited in the abstract must be given in full** — store complete entries, not "et al."
 
@@ -73,4 +75,4 @@ When a paper includes numerical examples, simulations, or computed equilibria:
    USD 3,190 — the APC applies only if you choose open access after acceptance.
 3. **Theory-first scope gate**: an empirical/computational result with no theoretical contribution is
    off-fit regardless of execution quality.
-4. **Submit editable `.tex`**, not PDF source; embed full abstract references.
+4. **Submit editable Word or `.tex` source**, not PDF; embed full abstract references.

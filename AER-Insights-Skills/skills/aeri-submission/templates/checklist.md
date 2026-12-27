@@ -35,8 +35,10 @@ editor) on the official AEA pages.
 - [ ] AI is not listed as an author; AI use disclosed during submission if applicable
 
 ## 6. Supplemental Appendix
-- [ ] Carries everything pushed out of the main text (extra results, proofs,
-      robustness, derivations, full balance/heterogeneity)
+- [ ] Carries only nonessential material pushed out of the main text (extra results,
+      robustness, extensions, full balance/heterogeneity)
+- [ ] Proofs of formal results, data sources, variable definitions, and methods are in the
+      paper itself (in-paper appendices count toward the word cap)
 - [ ] Appendix results are reproducible (in scope for the data editor)
 
 ## 7. Data & code
@@ -44,7 +46,7 @@ editor) on the official AEA pages.
 - [ ] Replication package assembled (master script, README per AEA/SSDE template,
       exhibit→code map, pinned versions, seeds) — see `aeri-replication-package`
 - [ ] Restricted data: access statement + runnable code prepared
-- [ ] Deposit target is the AEA Data and Code Repository (openICPSR)
+- [ ] Deposit target is an open trusted repository, normally the AEA Data and Code Repository (openICPSR)
 
 ## 8. Fees & declarations
 - [ ] **Submission fee** ready for the correct member/income band (re-confirm amount)

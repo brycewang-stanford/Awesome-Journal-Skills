@@ -1,12 +1,11 @@
 # External Tools - FOCS
 
-Access date: 2026-07-08
+Access date: 2026-07-08; FOCS 2026 pages re-read by direct fetch 2026-12-27
 
 Official surfaces for the FOCS author workflow, plus the author-side checks
 this venue actually rewards. FOCS rules are re-issued each edition; open the
-live cycle's pages before relying on anything here. (At the access date the
-official domains answered only via search renderings in this environment —
-see the access-method note in `official-source-map.md`.)
+live cycle's pages before relying on anything here (see the access-method
+note in `official-source-map.md`).
 
 ## Official surfaces
 
@@ -53,7 +52,7 @@ see the access-method note in `official-source-map.md`.)
 - Do not assume notification or camera-ready dates from history; the 2026
   ones (July 3 / October 1, 2026) were only published on the FOCS 2026 home
   page, not in the original CFP, and the 2027 ones are not yet published.
-- Do not carry STOC's format numbers (twelve-page window, ToC rule) into
+- Do not carry STOC 2027's rules (twelve-page window, no anonymity) into
   FOCS advice: the FOCS 2026 guaranteed set is abstract + references + ten
   pages, and the two venues' CFPs differ in exactly such details.
 - If official pages conflict, the newest CFP or direct PC-chair

@@ -104,6 +104,9 @@ and `tools/match_venues.py` marks it `°` — a visible gap rather than a silent
   with `python3 tools/venue_rules.py --write && python3 tools/vendor_shared.py --write`.
   Include only rules read from an official page that day. A limit the venue words as
   guidance ("about", "preferably no more than") gets `"soft": true`.
+  If an official page of a blind-review venue lets part of the acknowledgments stay in the
+  anonymous file, add `blind_acknowledgments`: `"funding-without-institution"` or
+  `"ai-disclosure-only"`. Leave it out when the page is silent.
 - **Shared resources are vendored.** Never edit anything under a pack's
   `resources/shared/` or `Research-Toolkit-Skills/resources/preflight/`. Edit the
   original under `shared-resources/` (or `tools/preflight.py`) and run

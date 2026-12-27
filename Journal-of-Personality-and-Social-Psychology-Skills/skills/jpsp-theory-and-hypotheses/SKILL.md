@@ -5,7 +5,8 @@ description: Use when building the theoretical argument and deriving testable hy
 
 # Theory & Hypotheses (jpsp-theory-and-hypotheses)
 
-JPSP's first gate is **theoretical innovation**: reviewers ask whether the paper's *underlying ideas*
+The first gate is **theoretical innovation**, as set out in the IRGP review model (ASC asks for a major
+theoretical contribution **and/or discovery**): reviewers ask whether the paper's *underlying ideas*
 are interesting and generative enough, often **independent of** how strong the data are. A package of
 well-run studies with a thin idea will not clear the bar. This skill builds the theory and the
 hypotheses each study tests; the studies themselves are designed in `jpsp-study-design`.

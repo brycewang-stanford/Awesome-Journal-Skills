@@ -25,8 +25,8 @@ Pick the row whose **method × question** is closest to yours, then study how th
 *credibly identified or carefully measured* result answer a *substantive applied* economic question — the
 REStat bar (see [`../../skills/restat-topic-selection/SKILL.md`](../../skills/restat-topic-selection/SKILL.md)
 and [`../../skills/restat-writing-style/SKILL.md`](../../skills/restat-writing-style/SKILL.md)). For each, ask
-the self-check question before claiming your paper is "REStat-shaped." Remember REStat's house norm: report
-**standard errors** (stars permitted, but never instead of the SE)
+the self-check question before claiming your paper is "REStat-shaped." Remember the economics convention: report
+**standard errors** (stars never instead of the SE)
 ([`restat-tables-figures`](../../skills/restat-tables-figures/SKILL.md)).
 
 ---

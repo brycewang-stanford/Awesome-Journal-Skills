@@ -37,7 +37,7 @@ A strong topic commits to one genre's logic (or a principled mix) rather than st
 
 ## Worked reframe: effect → conceptual contribution
 
-The single most common desk-reject pattern is a real, replicable effect that never becomes a theoretical claim. Rewrite the pitch until the *understanding gained* is the headline, not the effect.
+A common desk-reject pattern is a real, replicable effect that never becomes a theoretical claim. Rewrite the pitch until the *understanding gained* is the headline, not the effect.
 
 - **Before (effect-first, curiosity):** "Across five studies, consumers choose smaller portions when a menu uses handwritten fonts." — A robust finding, but the editor cannot see which conversation about consumption it changes.
 - **After (contribution-first, JCR register):** "We show that perceived human effort cues in marketing materials activate a reciprocity-based consumption norm, leading consumers to self-regulate intake — extending effort-based theories of value from acquisition to consumption restraint." — Now the font effect is evidence for a theoretical move (effort → reciprocity → self-regulation) that advances an identifiable literature.

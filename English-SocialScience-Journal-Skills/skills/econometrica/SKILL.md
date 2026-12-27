@@ -23,7 +23,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Econometric theory: estimation, inference, identification, asymptotics, nonparametrics, time series, panel, and high-dimensional methods.
 - Economic theory: decision theory, game theory, mechanism and market design, general equilibrium, with general theorems.
 - Highly rigorous structural econometrics where the identification and estimation argument is itself a contribution.
-- Empirical work only when paired with a genuine new method or identification result, not standard applied designs.
+- Empirical and applied work is within the journal's stated scope ("all branches of economics", https://www.econometricsociety.org/publications/econometrica/about, read 2026-12-28); in this skill's judgment it fares best when paired with a genuine new method or identification result, not standard applied designs.
 
 ## Method & evidence bar
 
@@ -35,7 +35,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Structure & house style
 
 - The introduction states the formal problem, the gap in existing theory, the precise contribution (theorem/estimator/identification result), and how it improves on prior results.
-- Definitions, assumptions, propositions, and theorems are stated formally in the main text; long proofs and derivations move to appendices and supplementary material.
+- Definitions, assumptions, propositions, and theorems are stated formally in the main text; long proofs move to the in-paper appendix, and the supplemental appendix holds only non-essential additional results and robustness.
 - Econometrica caps the supplemental appendix, requires the main paper to be self-contained, and enforces a replication standard; the title page carries a short abstract and keywords, and JEL codes are optional.
 - Notation must be consistent and economical; exhibits (where present) support a method's properties (size, power, coverage) rather than a topical narrative.
 
@@ -45,7 +45,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Official author guidelines: https://www.econometricsociety.org/publications/econometrica/information-authors/instructions-submitting-articles (read 2026-12-27, with the policies page https://www.econometricsociety.org/publications/econometrica/editorial-procedures-and-policies).
 - Verified essentials, as of that date:
   - At most 45 pages including references and appendices (at least 12-pt font, 1.5 spacing, 1.25-inch margins); supplemental appendix at most 25 pages; exceptions need the Editor's permission before submission; abstract at most 150 words; keywords required.
-  - Full author affiliations go on the title page, so the manuscript is not anonymized; the instructions do not name a review model.
+  - Full author affiliations go on the title page, so the manuscript is not anonymized; review is single-anonymized (Wiley's Author Compliance Tool, https://authors.wiley.com/asset/ACT.xlsx, read 2026-12-28; the society's pages name no model).
   - The submitting author must be an Econometric Society member; non-refundable fee of US$125 (regular member) or US$50 (only if all coauthors qualify for the student rate); authors in low-income countries are exempt if all coauthors qualify. Accepted papers also pay a publication fee of 50% of the production cost per page. Submission is through Editorial Express.
   - Papers with empirical, experimental or simulation results provide data, code and a README before acceptance, and the Data Editor checks reproducibility; exemptions must be requested at initial submission.
   - Each author completes a financial-disclosure form. Experimental papers include full instructions at submission, and studies that generate their own data must be preregistered (data collection begun before 2026 is exempt).

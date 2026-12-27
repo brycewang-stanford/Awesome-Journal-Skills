@@ -1,6 +1,6 @@
 # Cancer Cell (Cell Press) Manuscript Template
 
-> Cell Press article structure. Verify current word/figure limits, required sections, and reference style on the official Cancer Cell author page — they change and are intentionally not hard-coded here.
+> Cell Press article structure. Sections follow the order in the Final File Requirements; an initial submission needs no fixed format. Verify current word/figure limits, required sections, and reference style on the official Cancer Cell author page — they change.
 
 ## Title
 > [Concise, specific title naming the mechanism and cancer context]
@@ -15,7 +15,7 @@
 - Designate the **Lead Contact**.
 
 ## Summary
-> One paragraph (verify current word limit). Structure as a mechanistic arc:
+> One paragraph, ≤150 words, no citations. Structure as a mechanistic arc:
 > 1. Context / gap (1 sentence).
 > 2. Approach — systems used (cells / in vivo / human).
 > 3. Core finding — the mechanism, with direction (X regulates Y).
@@ -68,9 +68,34 @@
 
 ---
 
+## Resource availability
+- **Lead contact:** [name + email]
+- **Materials availability:** [plasmids / cell lines / mouse strains availability]
+- **Data and code availability:**
+  - Data: deposited at [repository]; accession [#]; public as of publication date.
+  - Code: original code deposited at [repository] with DOI [#].
+  - Any additional information available from the lead contact on request.
+
+## Acknowledgments
+> Funding sources and grant numbers; non-author contributors.
+
+## Author contributions
+> CRediT-style (Conceptualization, Methodology, Investigation, Writing, etc.).
+
+## Declaration of interests
+> Competing interests, or "The authors declare no competing interests."
+
+## Declaration of generative AI and AI-assisted technologies in the manuscript preparation process
+> Only if generative AI was used in the writing process.
+
+## Figure legends
+> Per figure: panel-by-panel; `n` (biological unit), statistical test, error-bar definition, scale bars, markers/treatments. Main tables and their legends follow.
+
 ## STAR Methods
 
 ### Key Resources Table
+> For the final files, also upload the completed table as a separate Word document.
+
 | Reagent or Resource | Source | Identifier (RRID) |
 |---------------------|--------|-------------------|
 | Antibodies | | |
@@ -84,14 +109,6 @@
 | Oligonucleotides / sgRNAs / primers | | (sequences) |
 | Recombinant DNA / plasmids | | (Addgene #) |
 | Software and algorithms | | (version + RRID) |
-
-### Resource availability
-- **Lead contact:** [name + email]
-- **Materials availability:** [plasmids / cell lines / mouse strains availability]
-- **Data and code availability:**
-  - Data: deposited at [repository]; accession [#]; public as of publication date.
-  - Code: original code deposited at [repository] with DOI [#].
-  - Any additional information available from the lead contact on request.
 
 ### Experimental model and study participant details
 - Cell lines (origin, sex, authentication, mycoplasma status, passage range).
@@ -109,21 +126,9 @@
 
 ---
 
-## Figure legends
-> Per figure: panel-by-panel; `n` (biological unit), statistical test, error-bar definition, scale bars, markers/treatments.
-
 ## Supplemental information
 - Supplemental figures and tables (cohorts, screen hits, mutation lists).
 - Full-length uncropped blots with MW markers.
-
-## Acknowledgments
-> Funding sources and grant numbers; non-author contributors.
-
-## Author contributions
-> CRediT-style (Conceptualization, Methodology, Investigation, Writing, etc.).
-
-## Declaration of interests
-> Competing interests, or "The authors declare no competing interests."
 
 ## References
 > Cell Press reference style (verify current format).

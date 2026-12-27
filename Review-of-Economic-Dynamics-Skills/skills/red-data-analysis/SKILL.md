@@ -13,7 +13,7 @@ description: Use when building or auditing the quantitative analysis behind a Re
 
 ## What RED-quality analysis looks like
 
-RED is method-defined, so "data analysis" usually means **disciplining a dynamic model**, and for
+RED publishes contributions to dynamic economics, so "data analysis" usually means **disciplining a dynamic model**, and for
 **purely theoretical** papers it is lighter — focus there on **numerical examples and reproducible
 computation** that illustrate the result rather than estimate it.
 

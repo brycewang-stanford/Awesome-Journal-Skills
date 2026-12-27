@@ -105,7 +105,7 @@ Mapped to the skill checklists:
   the positioning skill requires.
 - **Author-date references** ("a canonical cross-country study," rendered as `Author (Year)` in a real
   draft), consistent with REStud house style; never numbered.
-- **Economy** — five short paragraphs; main text carries intuition while full proofs/robustness go to the
+- **Economy** — five short paragraphs; main text carries intuition and key proofs (or a sketch) while remaining proofs/robustness go to the
   online appendix, consistent with the ~45-page discipline. Verify the current page and abstract limits on
   the journal's official author guidelines before submission (do not rely on this file for policy).
 

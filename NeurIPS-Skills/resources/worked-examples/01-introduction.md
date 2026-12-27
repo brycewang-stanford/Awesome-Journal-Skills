@@ -85,7 +85,7 @@ decision), fictional datasets, fictional numbers — used only to show the arc.
 >
 > We contribute **Gradient-Free Routing (GFR)**, a general MoE gating method, together with a theory
 > result: under a bounded-drift assumption we prove an O(√T) regret bound for the router relative to the
-> oracle loss-minimizing assignment. This is a **General + Theory** contribution, which fits NeurIPS
+> oracle loss-minimizing assignment. This is a **General** contribution supported by theory, which fits NeurIPS
 > because it changes how the routing sub-problem is *posed*, not just its leaderboard number. *(Step 3 —
 > contribution type and why it fits NeurIPS; ties to `neurips-topic-selection`.)*
 >
@@ -114,7 +114,7 @@ Mapped to the skill checklists:
   the `neurips-experiments` audit (strong baseline, mechanism-isolating ablation, robustness under
   shift, multiple seeds).
 - **No "state of the art."** Comparisons name the baseline, metric, and setting; claims are falsifiable.
-- **Contribution type is explicit** (General + Theory), setting reviewer expectations as
+- **Contribution type is explicit** (General, one of the handbook's listed types), setting reviewer expectations as
   `neurips-topic-selection` requires — and the "why NeurIPS" sentence argues it reframes the routing
   sub-problem, not that it tops a leaderboard.
 - **Limitations are stated in the abstract and the intro** (bounded-drift assumption, small scale, no

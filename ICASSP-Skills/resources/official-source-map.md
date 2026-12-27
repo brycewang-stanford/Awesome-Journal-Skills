@@ -48,6 +48,7 @@ re-read; its row keeps the older date.
 | 22 | https://2026.ieeeicassp.org/eventtype/important-dates/ | ICASSP 2026 notification, camera-ready and registration dates. | 2026-12-27, direct |
 | 23 | https://open.ieee.org/author-guidelines-for-artificial-intelligence-ai-generated-text/ | IEEE rule on disclosing AI-generated content in the acknowledgments. | 2026-12-27, direct |
 | 24 | https://dblp.org/db/conf/icassp/ | ICASSP proceedings index used to confirm every exemplar's edition and year (e.g. `conf/icassp/PanayotovCPK15`). | 2026-07-09 (bot-check page on 2026-12-27, not re-read) |
+| 25 | https://signalprocessingsociety.org/our-story/news-updates/2026/06/meet-icassp-2026-organizers-ana-isabel-perez-neira-and-xavier-mestre | ICASSP 2026 organizers' interview (June 2026): "nearly 11,200 regular paper submissions", "close to 4,800 papers" accepted overall, 32,987 reviews (2.96 per paper), 6,207 reviewers. | 2026-12-27, direct |
 
 ## ICASSP 2027 format rules (sources 2-6)
 
@@ -153,27 +154,38 @@ date is "one week after the conference deadline (i.e. 23 September 2026)".
 
 - Barcelona, 4-8 May 2026; paper deadline 17 September 2025; notification 16 January 2026; final
   paper 28 January 2026 (the kit page printed 13 February); registration 13 February 2026.
+- **Selectivity:** nearly 11,200 regular submissions, close to 4,800 papers accepted overall, about 43% by
+  those rounded figures (source 25). The accepted count is given "overall", so it may include papers
+  outside the regular track; treat the ratio as approximate. The society's interview gives no percentage itself.
 - Same 4+1 format, 9-paper cap, single-blind review and week-long rebuttal as 2027. The kit required
   the copyright form before review; 2027 moved it to after acceptance. OJSP APC was US$1795.
 
 ## Corrected on 2026-12-27
 
-- ICASSP 2027 paper deadline: "~16 September 2026 (待核实)" became **23 September 2026** (sources 1,
+- ICASSP 2027 paper deadline: "~16 September 2026" (unverified) became **23 September 2026** (sources 1,
   3, 7, 15).
 - PDF eXpress as a submission and camera-ready gate had no official support and was removed.
 - A conflict-of-interest statement and the ethics statement are both required in the paper; the pack
   named only the ethics statement (source 8).
-- The AI policy was 待核实; IEEE's disclosure rule and ICASSP's LLM rule are now recorded.
+- The AI policy was an open item; IEEE's disclosure rule and ICASSP's LLM rule are now recorded.
 - The rebuttal is read by the chairs, not returned to the reviewers (source 9).
 - A paid open-access option for the proceedings paper had no official support and was removed.
 
-## Not re-verified / not found (待核实)
+- Acceptance rate: "no official figure" became the ICASSP 2026 counts in source 25; the unsourced
+  "near half" was dropped.
+- The ICASSP 2026 rebuttal end date (22 December 2025), a search rendering, was dropped: it is on none
+  of the official pages read (sources 18, 19, 22 and the 2026 editorial policies).
 
-- ICASSP 2026 rebuttal end date (22 December 2025) was a 2026-07-09 search rendering and is on none
-  of the pages read today. The 2027 rebuttal dates and length limit were not found.
-- Acceptance rate: no official figure was found. The pack's "near half" is unsourced background.
-- Whether the portal accepts a multimedia file with the paper; no 2027 page read mentions one.
-- ICASSP 2028 deadlines, page limits, portal, statements and review mode.
+## Not stated on the official pages (read 2026-12-27; recheck each cycle)
+
+- **ICASSP 2027 rebuttal dates and length limit:** the call, dates page, paper kit, portal and editorial
+  policies give only a week-long window ("at least one week") before decisions. The review emails and
+  the portal carry the dates.
+- **Multimedia file with the paper:** the 2027 paper kit, portal and submission instructions describe
+  no such upload.
+- **ICASSP 2028:** the site has a home page, an organizing-committee page and a patrons page; no call,
+  deadline, page limit, portal, statement list or review mode is published.
+- **A percentage acceptance rate for any edition:** only the rounded ICASSP 2026 counts (source 25).
 
 ## Machine-readable submission rules
 

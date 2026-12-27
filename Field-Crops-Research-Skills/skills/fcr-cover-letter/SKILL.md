@@ -14,7 +14,7 @@ letter invites a fast desk rejection.
 
 - Preparing the submission package and need the cover letter
 - Pitching a Review or Opinion proposal to the Editors-in-Chief first
-- Explaining why a borderline design (e.g., one season at several locations) still fits scope
+- Explaining how the design (e.g., one season at several locations) meets the two-seasons-or-locations rule
 
 ## What an FCR cover letter must do
 
@@ -73,7 +73,7 @@ originality, data availability, and AI disclosure — letting the editor tick ev
 
 - A letter that summarises the abstract but never states **scope fit**
 - Claiming novelty without the quantitative finding or its general relevance
-- Hiding a single-site/single-season limitation instead of justifying it
+- Hiding that the trial ran in only one season at one site (the repetition rule has no stated exception)
 - Overstating impact; emotional or boilerplate appeals
 - Forgetting originality, data-availability, or AI-disclosure statements
 

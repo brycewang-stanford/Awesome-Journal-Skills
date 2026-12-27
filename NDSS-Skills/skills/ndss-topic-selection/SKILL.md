@@ -30,7 +30,7 @@ before a word is drafted; the cheapest rejection is the one you never submit int
 | Signal in your project | Better first target | Why |
 | --- | --- | --- |
 | Networked/distributed adversary, deployable result | **NDSS** | Exactly the center of scope |
-| Systematization (SoK) ambition | IEEE S&P | The labeled SoK lane lives there, not at NDSS |
+| Systematization (SoK) ambition | IEEE S&P | S&P has a labeled SoK lane; NDSS takes SoK papers in its regular scope, prefix optional |
 | Broad systems security, OS/hardware depth | USENIX Security | Its community leans systems-artifact |
 | Applied-crypto protocol with proofs as the core | CCS or a crypto venue | Proof-first work fits their PC composition |
 | Privacy as the primary lens, PET construction | PETS | Dedicated reviewer pool, journal-style rounds |

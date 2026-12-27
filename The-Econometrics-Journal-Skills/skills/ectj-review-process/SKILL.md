@@ -6,7 +6,7 @@ description: Use when interpreting or planning around The Econometrics Journal's
 # EctJ Review Process
 
 Use this to plan around the RES review pipeline. Do not infer the peer-review blinding model;
-the current official pages reviewed for this pack do not name it.
+the RES pages and the OUP instructions (both read 2026-12-28) do not name it.
 
 ## Process model
 

@@ -27,12 +27,12 @@ Conference strategy unlike its ML and mining siblings:
    DOI-bearing deposit. In 2027, authors outside ACM Open institutions pay a subsidised
    APC of $500 (ACM/SIG members) or $750.
 
-Official basis checked on **2026-12-27**: the WWW 2027 site (Dublin, May 10-14, 2027) —
+Official basis checked on **2026-12-28**: the WWW 2027 site (Dublin, May 10-14, 2027) —
 research, industry and resource calls, important dates, reviewer guidelines and
 committee pages — plus the WWW 2026 calls (35th edition, Dubai, postponed mid-cycle to
 June 29 - July 3, 2026) and the series history, all read directly. ACM's own policy
-pages refused automated reads. The full method note, source list, and every fact left
-待核实 are in
+pages refused automated reads, so the authorship policy was read in an Internet Archive
+capture. The full method note, source list, and the items not yet published are in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## Verified 2027-edition anchors
@@ -51,9 +51,10 @@ pages refused automated reads. The full method note, source list, and every fact
 | Publication | ACM DL; 12 pages/8 content for all accepted papers; one standard-rate registration per paper; optional Artifacts Available badge | Per edition |
 | Governance | ACM/SIGWEB + steering committee since 2022; IW3C2 ran 1994-2022; renamed The Web Conference in 2018 | Historical |
 
-Registration fees, acceptance rates, the exact rebuttal form and ACM's AI-disclosure
-wording could not be verified and are flagged 待核实 in the source map rather than
-guessed.
+As of 2026-12-28 the 2027 site publishes no registration fees, acceptance rate or badging
+page, and gives no rebuttal character limit. ACM's authorship policy (updated May 14, 2026)
+asks for a methods-section description when AI was used to conduct the research, and no longer
+requires disclosure of AI used only to assist with writing.
 
 ## Skills
 
@@ -111,7 +112,7 @@ Review phase and after:
 
 - [`resources/official-source-map.md`](resources/official-source-map.md) — every
   source URL with access date, the verified-fact list, the access-method note, and
-  the 待核实 register.
+  the items to recheck each cycle.
 - [`resources/external_tools.md`](resources/external_tools.md) — official venue,
   proceedings, and platform links with per-edition author checks.
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) — five
@@ -165,8 +166,8 @@ a structured output block so results compose.
   tracks (Web4Good in 2026 only) come and go.
 - Re-verify the submission platform per track: the series switched research
   tracks from OpenReview to EasyChair for 2026 and back to OpenReview for 2027.
-- Items marked 待核实 in the source map (fees, rebuttal form, acceptance rates, ACM
-  AI-disclosure wording) must be confirmed live before being stated to
+- Items the source map lists as not yet published (fees, camera-ready instructions, badging
+  page, acceptance rates) must be confirmed live before being stated to
   an author as fact.
 - When sources conflict, the newest official edition page or direct chair
   communication controls; record the conflict and the access date in the source map.

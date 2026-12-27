@@ -90,7 +90,7 @@ high-deposit banks lowered lending margins 28 bp more than low-deposit banks; sa
 
 ## Pipeline discipline from raw pull to exhibit
 
-One reproducible path, because RoF can hold publication until programs arrive:
+One reproducible path, because RoF holds publication until the replication package is approved:
 
 ```text
 raw/        immutable vendor pulls (Datastream, Bankscope, CRSP), dated

@@ -4,7 +4,7 @@
 > appeared in *Current Anthropology* (UChicago Press for the Wenner-Gren Foundation), with year and
 > volume(issue):pages and a `10.1086/...` DOI. Checks used the journal's UChicago Press article records
 > (`journals.uchicago.edu/doi/...`), JSTOR, and Semantic Scholar listings. Candidates that could **not**
-> be confirmed as CA were **omitted**; items where only the author was uncertain are marked **待核实**. A
+> be confirmed as CA were **omitted**. A
 > short verified list is preferred over a long uncertain one.
 >
 > **The CA✩ tell.** Many classic CA Major Articles literally carry **"[and Comments and Reply]"** in
@@ -21,8 +21,8 @@
 >
 > **Use principle (zero hallucination):** this file gives **design and craft positioning only**. It does
 > not reproduce or invent findings, coefficients, quotations, or community details — read the original on
-> the UChicago Press platform before citing any result. For CA-specific policy and the do-not-misattribute
-> list, see [`../official-source-map.md`](../official-source-map.md).
+> the UChicago Press platform before citing any result. For CA-specific policy, see
+> [`../official-source-map.md`](../official-source-map.md); the do-not-misattribute list is at the end of this file.
 
 ---
 
@@ -87,21 +87,20 @@ commentary-worthy claim, and (2) defends its evidence on its own methodological 
   - **Self-check:** does your language analysis show what the discourse *indexes* about culture, beyond its
     form (see `curranthro-data-analysis`: linguistic row)?
 
-### Comparative method / theory — CA✩ format (author 待核实)
+### Comparative method / theory — CA✩ format
 
-- **"The Comparative Method in Anthropology [and Comments and Reply]," CA 1994, 35(5).**
-  Verified as CA with the CA✩ comment format: UChicago Press DOI `10.1086/204317`. **Lead author 待核实** —
-  confirm the byline and page range on the UChicago Press record before citing.
+- **Mace & Pagel, "The Comparative Method in Anthropology [and Comments and Reply]," CA 1994,
+  35(5):549–564.**
+  Verified as CA with the CA✩ comment format: UChicago Press DOI `10.1086/204317` (Crossref record).
   - **Why it is an exemplar:** a methodological Major Article on comparison itself, published with
     international Comments and a Reply — useful for seeing how a *methods* argument earns the CA✩ Treatment.
 
-### Biological / physical anthropology (life-history synthesis) — Wenner-Gren symposium supplement (待核实)
+### Biological / physical anthropology (life-history synthesis) — Wenner-Gren symposium supplement
 
-- **"Plasticity in Human Life History Strategy: Implications for Contemporary Human Variation and the
-  Evolution of Genus Homo," CA 2012, 53(S6).**
-  Verified as CA: UChicago Press DOI `10.1086/667410`. This is a **Wenner-Gren symposium supplement (S6)**
-  piece (a special-issue format, *not* the standard CA✩ commented Major Article). **Authors 待核实** —
-  confirm the byline and pages on the UChicago Press record before citing.
+- **Kuzawa & Bragg, "Plasticity in Human Life History Strategy: Implications for Contemporary Human Variation and the
+  Evolution of Genus Homo," CA 2012, 53(S6):S369–S382.**
+  Verified as CA: UChicago Press DOI `10.1086/667410` (Crossref record). This is a **Wenner-Gren symposium supplement (S6)**
+  piece (a special-issue format, *not* the standard CA✩ commented Major Article).
   - **Why it is an exemplar:** ties a *biological* synthesis (life-history plasticity) to claims about
     contemporary human variation and evolution that sociocultural readers can use — biology made legible
     across the discipline (see `curranthro-research-design`: biological mode). Note it sits in a supplement,
@@ -117,8 +116,8 @@ commentary-worthy claim, and (2) defends its evidence on its own methodological 
 | Reflexive | Disciplinary critique | Strathern, "Out of Context" | 1987, 28(3):251–281 | Yes |
 | Archaeology | Theory / inference | Earle & Preucel, "Processual Archaeology and the Radical Critique" | 1987, 28(4):501–538 | Yes |
 | Linguistic | Programmatic synthesis | Duranti, "Language as Culture in U.S. Anthropology" | 2003, 44(3):323–347 | Standard article |
-| Comparative / theory | Methods | "The Comparative Method in Anthropology" (author 待核实) | 1994, 35(5) | Yes |
-| Biological | Life-history synthesis | "Plasticity in Human Life History Strategy" (authors 待核实) | 2012, 53(S6) | Supplement (no CA✩) |
+| Comparative / theory | Methods | Mace & Pagel, "The Comparative Method in Anthropology" | 1994, 35(5):549–564 | Yes |
+| Biological | Life-history synthesis | Kuzawa & Bragg, "Plasticity in Human Life History Strategy" | 2012, 53(S6):S369–S382 | Supplement (no CA✩) |
 
 ---
 
@@ -128,8 +127,6 @@ commentary-worthy claim, and (2) defends its evidence on its own methodological 
   not CA**. A common misattribution given its prominence in anthropology.
 - Any famous "anthropology classic" you half-remember as having "comments" — confirm it is the **CA✩**
   format on the UChicago Press record, not a *different* journal's debate section, before adding it.
-- For two entries above, only the byline is uncertain (marked **待核实**); the **journal, year, volume, and
-  DOI are verified as CA**, but confirm authors/pages on the UChicago Press article record before citing.
 
 Before adding any new paper to this library, confirm it on the UChicago Press platform
 (`journals.uchicago.edu/doi/10.1086/...`) with volume/issue/pages and the DOI, note whether it carries the

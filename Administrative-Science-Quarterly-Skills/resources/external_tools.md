@@ -60,13 +60,13 @@ and keep an exportable record of the first-order → second-order → aggregate-
 
 | Tool | Notes |
 |------|-------|
-| Zotero | Open-source; group libraries; SAGE/ASQ author–date styles available |
+| Zotero | Open-source; group libraries; APA style available |
 | EndNote | Broad journal style support |
 | Mendeley | PDF management; reference syncing |
 | BibTeX/BibLaTeX | For LaTeX workflows |
 
-ASQ uses an author–date citation style; confirm the exact CSL/EndNote style against the
-current guidelines.
+ASQ has followed APA style for in-text citations and reference lists since January 2025; confirm
+against the current guidelines.
 
 ## 6. Writing, typesetting & figures
 

@@ -19,14 +19,15 @@ JOLE publishes papers containing **empirical, simulation, or experimental** resu
 - **Deposit target:** after acceptance, authors upload **data, programs, and sufficient documentation to permit replication (in electronic form) to JOLE's Dataverse Repository — prior to publication.** The deposit is part of the path to print, not an optional extra.
 - **Minimum for econometric / simulation papers:** the **dataset(s)** and the **programs used to run the final models**, plus a **description of how intermediate datasets and programs were used to build the final dataset** from the raw inputs. In other words, document the full chain from raw data to estimation, not just the last regression.
 - **Policy lineage:** JOLE **adopted the AER (American Economic Review) data-availability policy in February 2009**, applying to articles submitted after that date. If you know the AER/AEA model, JOLE's expectations will be familiar.
-- **Proprietary or restricted data:** authors must **notify the editor at submission** if the data are proprietary or the requirements otherwise cannot be met. Do not wait until acceptance to disclose this — flag it in the cover letter (see jole-submission, jole-review-process). Even with restricted data, you are generally expected to provide the **programs** and enough documentation for a qualified replicator to reproduce results given access.
+- **Proprietary or restricted data:** authors must **notify the editor at submission** if the data are proprietary or the requirements otherwise cannot be met. Do not wait until acceptance to disclose this — flag it in the cover letter (see jole-submission, jole-review-process). With an approved exemption the **programs** are still required, and the Readme must say how others can obtain the data.
+- **Experimental papers:** the **original instructions** are due in full as an appendix **at submission**, with subject eligibility or selection summarized in the manuscript. Programs, configuration files and raw data follow with the final version. ([Data Policy](https://www.journals.uchicago.edu/journals/jole/data-policy), read 2026-12-27.)
 - **Ethics:** operate under UChicago Press / COPE guidelines, with explicit attention to **confidential data and research on vulnerable / human subjects**.
 
 ## Building the package (do this as you go)
 
 1. **One master script** (`run_all`) that regenerates **every table and figure** from the analysis data.
 2. **Document the chain** from raw inputs → cleaning → intermediate files → final estimation dataset, matching the policy's "intermediate datasets/programs" requirement.
-3. **README** describing data sources, access conditions, software/package versions, run order, and expected outputs.
+3. **Readme PDF** documenting each file, plus data sources, access conditions, software/package versions, run order, and expected outputs.
 4. **Pin the environment** (Stata `ssc`/`net` versions, `renv.lock`, `requirements.txt`) and **set/report seeds** for bootstrap, randomization inference, and simulation.
 5. **Restricted data:** include the code and a clear description of how to obtain access (e.g., FSRDC, register agreements); provide synthetic or public extracts where licensing permits.
 6. **Stage early:** assemble this alongside the analysis so the post-acceptance Dataverse upload is a packaging step, not a reconstruction.
@@ -36,7 +37,7 @@ JOLE publishes papers containing **empirical, simulation, or experimental** resu
 - [ ] Data + programs + documentation prepared for the **JOLE Dataverse Repository**
 - [ ] Master script regenerates **all** tables and figures
 - [ ] Raw → intermediate → final data chain documented (per AER-style policy)
-- [ ] README with sources, access terms, software versions, run order
+- [ ] Readme **PDF** documenting each file, with sources, access terms, software versions, run order
 - [ ] Seeds set and reported; environment pinned
 - [ ] **Proprietary/restricted data flagged to the editor at submission**, with code + access path provided
 - [ ] Human-subjects / confidential-data handling consistent with COPE / UChicago Press ethics

@@ -35,7 +35,7 @@ evaluation.
   Major Revision round: the letter that answers reviewers must not name authors, institutions,
   or reveal a repository owner (`../../skills/fse-author-response/SKILL.md`).
 - **A Data Availability statement exists and is honest.** It matches what the anonymized archive
-  actually contains; "available upon request" is a scored weakness, not a neutral placeholder
+  actually contains; "available upon request" reads as a weakness, not a neutral placeholder
   (`../../skills/fse-reproducibility/SKILL.md`).
 - **Empirical provenance is pinned.** For mining or LLM studies, record repository SHAs, the
   corpus extraction date, model identifiers with dates, and cache raw model outputs — a package

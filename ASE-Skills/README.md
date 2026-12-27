@@ -12,12 +12,12 @@ ACM-badged artifact in the dual IEEE/ACM-sponsored proceedings.
 
 Official basis: the pack now targets **ASE 2027** (42nd edition, El Paso, Texas, October 24-28,
 2027), whose research-track call, Important Dates and organizing committee were **re-verified on
-2026-11-24** by direct fetch of `conf.researchr.org`. The ASE 2026 (Munich) and ASE 2025 (Seoul)
+2026-12-27** by direct fetch of `conf.researchr.org`. The ASE 2026 (Munich) and ASE 2025 (Seoul)
 pages, the ASE HotCRP sites, the ACM Artifact Review and Badging policy, and the ASE Most
 Influential Paper award pages were checked on 2026-07-09 (then via search-engine renderings,
 because `conf.researchr.org` returned 403) and cross-checked against dblp (ASE proceedings under
 the historical series key `conf/kbse`), the ACM Digital Library and IEEE Xplore; the full trail,
-including everything still marked 待核实, is in
+including the items still unpublished for 2027, is in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
 > Acronym-collision warning: "ASE" also names the *Association for Science Education* and the
@@ -65,13 +65,13 @@ and most of the mistakes made by authors arriving from ICSE, FSE, ISSTA, or an M
 | [`ase-review-process`](skills/ase-review-process/SKILL.md) | Model the pipeline — double-anonymous review, the early-rejection gate, Accept/Major revision/Reject, the criteria-bound revision — and where author leverage exists. |
 | [`ase-author-response`](skills/ase-author-response/SKILL.md) | Write both turns: the rebuttal that first survives the early-rejection gate and the revision summary-of-changes that maps every criterion to a change. |
 | [`ase-artifact-evaluation`](skills/ase-artifact-evaluation/SKILL.md) | Convert the accepted paper's tool into ACM Artifacts Available / Reusable badges on the artifact track's own deadline. |
-| [`ase-camera-ready`](skills/ase-camera-ready/SKILL.md) | De-anonymize systematically, spend the extra page on feedback, permanentize the Data Availability link, and pass dual IEEE-Xplore/ACM-DL production checks. |
+| [`ase-camera-ready`](skills/ase-camera-ready/SKILL.md) | De-anonymize systematically, spend the extra page on feedback, permanentize the Data Availability link, and pass the publisher's production checks (IEEE for 2027). |
 
 ## Resources
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Fourteen sources with URLs and access dates; verified ASE 2027 facts; the access-method note; the explicit 待核实 list. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Sixteen sources with URLs and access dates; verified ASE 2027 facts; the access-method note; the list of items to recheck each cycle. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces plus cross-check sources for when the gateway blocks a direct fetch, and author-side verification passes. |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Five archival-verified ASE papers across five contribution shapes — Most Influential Paper honorees — with self-check questions. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional flaky-test-repair tool's abstract and introduction rebuilt to the ASE arc, before → after. |
@@ -133,8 +133,8 @@ ASE-Skills/
 
 ## ASE 2027 anchor facts (cycle snapshot, not permanent rules)
 
-- ASE 2027 is the **42nd** edition: El Paso, Texas, USA, **October 24-28, 2027**. Paper submission
-  **10 March 2027**; early-rejection notification **19 May 2027**; author response **19-24 May
+- ASE 2027 is the **42nd** edition: El Paso, Texas, USA, **October 24-28, 2027**. Abstract
+  submission **4 March 2027**; paper submission **10 March 2027**; early-rejection notification **19 May 2027**; author response **19-24 May
   2027**; initial notification **10 June 2027**; major-revision submission **8 July 2027**; final
   notification **27 July 2027**; camera-ready **11 August 2027** (AoE); portal `ase2027.hotcrp.com`.
   Program Co-Chairs Jie M. Zhang and Aldeida Aleti; General Chair Marcelo F. Frias.
@@ -155,10 +155,10 @@ distinguishable:
    map (e.g., the 10+2 budget, the IEEEtran requirement for 2027, the early-rejection gate, the
    Available/Reusable badges).
 2. **Reported facts** — read only via secondary renderings and labeled as such (e.g., the ASE 2025
-   acceptance rate reported by a community tracker).
-3. **Unverifiable-at-check-time items** — explicitly marked 待核实 (e.g., the ASE 2027 abstract
-   deadline, the 2027 NIER/Tools/Journal-First/artifact calls, whether 2027 papers are also indexed
-   in the ACM DL, whether Functional/Reproduced badges are offered).
+   acceptance counts, read in a copy of the proceedings front matter).
+3. **Items not published at check time** — listed in the source map to recheck each cycle (e.g., the
+   2027 NIER/Tools/Journal-First/artifact calls, registration fees, whether 2027 papers are also
+   indexed in the ACM DL).
 
 If any statement presents class 2 or 3 material in class 1 voice, treat it as a bug and fix it
 against the live official pages.
@@ -169,8 +169,8 @@ against the live official pages.
   including the required template (IEEE vs. ACM), the deadline count, and the artifact badges — so
   verify before anything else each year.
 - ASE has no standing editor-in-chief; chairs rotate per edition under IEEE and ACM SIGSOFT. The
-  dual sponsorship, not a single society, is why proceedings land in both IEEE Xplore and the ACM
-  DL.
+  dual sponsorship, not a single society, is why the publisher of record alternates; whether 2027
+  papers are also indexed in the ACM DL is unconfirmed.
 - When adding exemplar papers, follow the verification recipe at the end of
   [`resources/exemplars/library.md`](resources/exemplars/library.md) — a familiar tool name is not
   proof of an ASE placement (dblp indexes ASE under `conf/kbse`).

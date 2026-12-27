@@ -9,8 +9,8 @@
 # Worked Example: A JAMA-Style Structured Abstract + Introduction (before → after)
 
 This demonstrates the **JAMA Original Investigation opening**: the **Key Points box**, the
-**structured abstract** with JAMA's exact heading set (Importance / Objective / Design,
-Setting, and Participants / Interventions / Main Outcomes and Measures / Results /
+**structured abstract** with JAMA's submission heading set (Importance / Objective / Design /
+Setting / Participants / Intervention(s) / Main Outcome(s) and Measure(s) / Results /
 Conclusions and Relevance / Trial Registration), and an IMRaD Introduction that ends in a
 single pre-specified objective — written for a general clinician audience, free of spin.
 Every requirement below is drawn from this pack's own skill files; the bracketed source
@@ -40,8 +40,8 @@ medical admission.
 
 - **Block-paragraph abstract** ignoring JAMA's structured headings — a named anti-pattern
   ([`jama-structured-abstract`](../../skills/jama-structured-abstract/SKILL.md)).
-- **No Key Points box** (Question / Findings / Meaning), which many JAMA article types
-  require ([`jama-structured-abstract`](../../skills/jama-structured-abstract/SKILL.md)).
+- **No Key Points box** (Question / Findings / Meaning), which JAMA requires for
+  research and review manuscripts ([`jama-structured-abstract`](../../skills/jama-structured-abstract/SKILL.md)).
 - **Spin:** "markedly reduced" and "safe and well tolerated" with no numbers, no 95% CIs,
   and no harms data ([`jama-writing-style`](../../skills/jama-writing-style/SKILL.md)).
 - **Conclusion overreaches** ("should be widely adopted") beyond the evidence
@@ -66,14 +66,15 @@ medical admission.
 >
 > **Findings** &nbsp;In this randomized clinical trial of 1842 older adults, 90-day
 > all-cause readmission was 18.3% with pharmacist-led review vs 23.1% with usual care, a
-> statistically significant difference (hazard ratio, 0.76 [95% CI, 0.63-0.92]).
+> statistically significant difference.
 >
 > **Meaning** &nbsp;Among older adults discharged after an acute medical admission, a
 > pharmacist-led medication review reduced 90-day readmission; replication and
 > cost-effectiveness assessment are warranted before broad implementation.
 
 *(Question / Findings / Meaning, each one restrained sentence; Findings names the design
-and the key number with its 95% CI; Meaning does not overstate — per
+and the basic numbers and says the difference is significant, with no CI or P value, as JAMA
+asks; Meaning does not overstate — per
 [`jama-structured-abstract`](../../skills/jama-structured-abstract/SKILL.md).)*
 
 ---
@@ -87,16 +88,19 @@ and the key number with its 95% CI; Meaning does not overstate — per
 > **Objective** &nbsp;To determine whether a pharmacist-led medication review at discharge,
 > compared with usual care, reduces 90-day all-cause hospital readmission among older adults.
 >
-> **Design, Setting, and Participants** &nbsp;Multicenter, parallel-group, randomized
-> clinical trial at 6 hospitals. Adults aged 65 years or older discharged after an acute
-> medical admission were enrolled from January 2023 to June 2024 and followed for 90 days
-> (final follow-up September 2024). Of 2104 screened, 1842 were randomized.
+> **Design** &nbsp;Parallel-group randomized clinical trial, enrolling from January 2023 to
+> June 2024, with 90 days of follow-up (final follow-up September 2024).
 >
-> **Interventions** &nbsp;Participants were randomized 1:1 to a pharmacist-led medication
+> **Setting** &nbsp;Multicenter; 6 hospitals.
+>
+> **Participants** &nbsp;Adults aged 65 years or older discharged after an acute medical
+> admission. Of 2104 screened, 1842 were randomized.
+>
+> **Intervention(s)** &nbsp;Participants were randomized 1:1 to a pharmacist-led medication
 > review with reconciliation and a follow-up telephone call (n = 921) or to usual discharge
 > care (n = 921).
 >
-> **Main Outcomes and Measures** &nbsp;The pre-specified primary outcome was all-cause
+> **Main Outcome(s) and Measure(s)** &nbsp;The pre-specified primary outcome was all-cause
 > hospital readmission within 90 days. Secondary outcomes included emergency department
 > visits and a composite of adverse drug events; all were pre-specified.
 >
@@ -113,8 +117,8 @@ and the key number with its 95% CI; Meaning does not overstate — per
 > compared with usual care. These findings support further evaluation, including
 > cost-effectiveness, before broad implementation.
 >
-> **Trial Registration** &nbsp;ClinicalTrials.gov Identifier: NCT00000000 *(fictional
-> placeholder)*
+> **Trial Registration** &nbsp;ClinicalTrials.gov, NCT00000000,
+> https://clinicaltrials.gov *(fictional placeholder number)*
 
 ---
 
@@ -172,7 +176,7 @@ Mapped to this pack's skill checklists:
 ### Note on observational studies (STROBE)
 
 Had this been a **cohort** rather than a trial, the same skills require swapping
-**Interventions** for **Exposures** in the abstract, dropping the Trial Registration line,
+**Intervention(s)** for **Exposure(s)** in the abstract, dropping the Trial Registration line,
 using **associational language** ("was associated with," not "reduced"), reporting
 **both unadjusted and adjusted** estimates, and following **STROBE** with a participant-flow
 diagram instead of CONSORT

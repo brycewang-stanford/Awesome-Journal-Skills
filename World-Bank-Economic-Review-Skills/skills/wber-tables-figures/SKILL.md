@@ -65,7 +65,7 @@ See a full fitted-result → exhibit chain in the [JF execution walkthrough](../
 - [ ] Design diagnostics (balance / pre-trends / density / first stage) shown as exhibits
 - [ ] Event-study, RD, and dose-response shown as figures, not buried in tables
 - [ ] Notes are self-contained: sample, source, estimator, clustering, units
-- [ ] Main-text exhibits trimmed to load-bearing ones; secondary ones in the appendix (40-page cap)
+- [ ] Main-text exhibits trimmed to load-bearing ones; secondary ones in the supplementary online appendix (an in-paper appendix counts toward the 40 pages)
 
 ## Anti-patterns
 
@@ -74,7 +74,7 @@ See a full fitted-result → exhibit chain in the [JF execution walkthrough](../
 - Coefficients reported with no baseline mean or policy-unit translation
 - An event-study or RD presented as a table when the figure tells the story
 - Notes that omit the data source, clustering, or units
-- Pushing the paper over 40 pages with redundant exhibits that belong in the appendix
+- Pushing the paper over 40 pages with redundant exhibits that belong in the supplementary online appendix
 
 ## Worked vignette (illustrative)
 
@@ -97,6 +97,6 @@ If either reader is lost, the exhibit set has failed. The note line is the bridg
 【Policy-unit translation】effect as share of mean / pp / cost per outcome? [state]
 【Figures】event-study / RD / dose-response as figures? [Y/N]
 【Self-contained notes】source + estimator + clustering + units? [Y/N]
-【Page-cap discipline】main exhibits trimmed; secondary in appendix? [Y/N]
+【Page-cap discipline】main exhibits trimmed; secondary in supplementary online appendix? [Y/N]
 【Next step】wber-writing-style
 ```

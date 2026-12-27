@@ -22,12 +22,12 @@ Verify volatile specifics on the official pages before relying on them
 - [ ] Length not gratuitous.
 
 ## 5. Anonymization (double-anonymous)
-- [ ] No names/affiliations/acknowledgments in the PDF.
+- [ ] Separate title-page file holds all names, affiliations, and acknowledgments; none in the PDF.
 - [ ] Self-citations neutral; PDF metadata scrubbed.
 
 ## 6. Disclosures & resubmission
-- [ ] Prior JFQA rejection (if any) disclosed in the cover letter — avoids the one-year ban.
-- [ ] Conflict-of-interest and data-source disclosures ready.
+- [ ] Prior JFQA rejection (if any): cover letter references the rejected paper and says why this is a new paper — avoids the one-year ban.
+- [ ] Funding/support information, any competing interests (Cambridge policy requires authors to declare them), and data-source disclosures ready.
 - [ ] Not under review elsewhere.
 
 ## 7. Code/data archive
@@ -36,4 +36,5 @@ Verify volatile specifics on the official pages before relying on them
 
 ## 8. Portal & fee
 - [ ] Editorial Manager account (separate from Cambridge Core) set up.
-- [ ] $350 fee ready (credit card); aware only $275 is refundable if not sent to a reviewer.
+- [ ] Corresponding author's ORCID iD linked or at hand (required at submission).
+- [ ] $350 fee prepaid (credit card) before submitting, Transaction ID at hand; aware only $275 is refundable if not sent to a reviewer.

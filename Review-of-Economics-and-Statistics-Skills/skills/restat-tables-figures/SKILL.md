@@ -1,6 +1,6 @@
 ---
 name: restat-tables-figures
-description: Use when building or revising the exhibits of a The Review of Economics and Statistics (REStat) manuscript so the main result is legible in one table or figure in AEA/REStat house style. Designs publication-grade exhibits; it does not run the underlying estimation.
+description: Use when building or revising the exhibits of a The Review of Economics and Statistics (REStat) manuscript so the main result is legible in one table or figure in standard economics style. Designs publication-grade exhibits; it does not run the underlying estimation.
 ---
 
 # Tables & Figures (restat-tables-figures)
@@ -14,11 +14,11 @@ description: Use when building or revising the exhibits of a The Review of Econo
 
 ## The REStat exhibit bar
 
-A REStat reader should grasp the **headline estimate from one main exhibit** — a table or, increasingly, an event-study / RD / coefficient-stability figure with a confidence band. REStat follows **standard economics house style**: significance **stars are permitted**, but **standard errors are expected in parentheses** and the exhibit must stand on its own. Every table and figure carries a **self-contained note** stating the sample, the specification, the unit of observation, the inference (clustering level), and what the reader should take away. The main paper is **self-contained**; supporting detail goes to the **online appendix** (no size restriction for regular papers, ≤20 pages for Short Papers; main paper ≤45 pages at acceptance; source map re-verified 2026-11-23).
+A REStat reader should grasp the **headline estimate from one main exhibit** — a table or, increasingly, an event-study / RD / coefficient-stability figure with a confidence band. The guidelines ask for captions and legends that can be understood without the text, no vertical rules, and each table or figure on its own page; they say nothing on stars or standard errors. By economics convention, put **standard errors in parentheses** and never let stars replace them. Every table and figure carries a **self-contained note** stating the sample, the specification, the unit of observation, the inference (clustering level), and what the reader should take away. The main paper is **self-contained**; supporting detail goes to the **online appendix** (no size restriction for regular papers, ≤20 pages for Short Papers; main paper ≤45 pages at acceptance; source map re-verified 2026-11-23).
 
 ## Exhibit design rules
 
-| Element | REStat-compliant practice |
+| Element | Recommended practice |
 |---------|---------------------------|
 | Headline result | One main table or one figure a reader can read in 30 seconds |
 | Standard errors | In parentheses below coefficients; clustering stated in the note |
@@ -60,7 +60,7 @@ See a full fitted-result → exhibit chain in the [JF execution walkthrough](../
 ## Anti-patterns
 
 - A wall of coefficients with no single readable headline exhibit
-- Stars with no standard errors (REStat expects the SE shown)
+- Stars with no standard errors (readers expect the SE shown)
 - Table notes that force the reader back into the text to learn the specification
 - Decorative figures without confidence bands or a clear takeaway
 - Overstuffed main paper that should have pushed detail to the online appendix

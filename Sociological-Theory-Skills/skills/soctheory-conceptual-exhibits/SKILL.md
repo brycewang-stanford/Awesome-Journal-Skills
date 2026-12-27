@@ -1,6 +1,6 @@
 ---
 name: soctheory-conceptual-exhibits
-description: Use when building the figures and typologies of a Sociological Theory (ST) manuscript — mechanism diagrams, process models, 2x2 typologies, and concept maps that carry theoretical work (never regression tables or data plots). Designs conceptual exhibits; it does NOT build the underlying theory (soctheory-theory-construction) or write the prose (soctheory-writing-style).
+description: Use when building the figures and typologies of a Sociological Theory (ST) manuscript — mechanism diagrams, process models, 2x2 typologies, and concept maps that carry theoretical work (not regression tables or data plots). Designs conceptual exhibits; it does NOT build the underlying theory (soctheory-theory-construction) or write the prose (soctheory-writing-style).
 ---
 
 # Conceptual Exhibits: Typologies, Mechanism Diagrams, Process Models (soctheory-conceptual-exhibits)
@@ -10,14 +10,15 @@ description: Use when building the figures and typologies of a Sociological Theo
 - The theory is built and you need a figure or typology to make it legible
 - Your figure is "boxes and arrows" with no readable mechanism
 - A typology's cells are not all distinct, defined concepts
-- You are tempted to include a data plot or a results table (ST has neither)
+- You are tempted to include a data plot or a results table (a sign the paper is turning empirical)
 
-> Every exhibit at ST is **conceptual**. There are no regression tables, no scatterplots, no
-> coefficient figures — ST does not test, so it has nothing to plot. The exhibit must carry
+> Plan every exhibit as **conceptual**: no regression tables, no scatterplots, no coefficient
+> figures. This is the pack's rule, not a written ST ban; the editors desk-reject papers that are
+> "primarily empirical in aims and goals." The exhibit must carry
 > *theoretical* work: it shows a mechanism, a process, or a classification that the prose alone
 > conveys less clearly.
 
-## The exhibit types ST uses
+## The exhibit types to use
 
 | Exhibit | Carries | Design rule |
 |---------|---------|-------------|
@@ -60,8 +61,8 @@ mechanisms only, never coefficients or significance.
 
 ## Format notes
 
-- Figures should meet the publisher's resolution/format requirements; confirm exact specs on
-  the SAGE/ST author page (检索于 2026-06；以官网为准).
+- Number figures consecutively, give each a caption, and mark its place in the text with a note such as
+  "Fig. 1 about here." The ST guidelines state no resolution or file type (检索于 2026-12-28；以官网为准).
 - Figures and tables count toward ST's overall length limit (all material is inclusive of the
   word cap; see `soctheory-writing-style` / `soctheory-submission`), so an exhibit must earn its
   space against the cap, not just against the page.
@@ -79,7 +80,7 @@ mechanisms only, never coefficients or significance.
 ## Anti-patterns
 
 - Boxes-and-arrows with undefined labels or unlabeled arrows
-- A data plot or regression table imported from an empirical template (impossible at ST)
+- A data plot or regression table imported from an empirical template
 - A 2x2 with a forced or empty cell, revealing mis-chosen dimensions
 - A figure that merely restates a sentence, adding nothing
 - Labels in the figure that differ from the concept names in the text

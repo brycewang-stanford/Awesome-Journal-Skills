@@ -7,8 +7,9 @@ description: Use when deciding what lives in the ISSTA 18-page body versus the a
 
 Use this when deciding where each piece of content belongs. ISSTA's 18-page limit counts appendices
 against the total, so there is no unlimited appendix to absorb overflow: the body must stand on its
-own, and the artifact — not a separate PDF supplement — is where extra material goes. Reopen the
-current call to confirm whether any in-PDF appendix or separate upload is permitted this cycle.
+own, and the artifact is where extra material goes. An in-PDF appendix is allowed but uses the 18 pages; for
+everything else the ISSTA 2027 call accepts an anonymized repository link or an upload in the
+submission form's Supplementary Materials field.
 
 ## The split rule
 

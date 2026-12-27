@@ -9,7 +9,7 @@ tuned to PLDI's badge culture.
 
 | Resource | Use it to... |
 | --- | --- |
-| [`official-source-map.md`](official-source-map.md) | Trace every venue fact in this pack to a dated official URL, see the access-method caveat, and find the 待核实 list before giving deadline-sensitive advice. |
+| [`official-source-map.md`](official-source-map.md) | Trace every venue fact in this pack to a dated official URL, see the access-method caveat, and find the not-yet-published list before giving deadline-sensitive advice. |
 | [`exemplars/library.md`](exemplars/library.md) | Position a draft against venue-verified PLDI papers, from classic proceedings (DART, Valgrind, Csmith, Halide) to the PACMPL Issue PLDI era, with sibling-venue traps documented. |
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | Watch a fictional compiler paper's abstract and introduction get rewritten from product-announcement style to PLDI's design-insight-plus-benchmark-rigor arc. |
 | [`external_tools.md`](external_tools.md) | Jump to HotCRP, PACMPL, dblp, Zenodo, acmart, and the SIGPLAN Empirical Evaluation Guidelines with author-side checks attached. |

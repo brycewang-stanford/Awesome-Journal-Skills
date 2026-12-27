@@ -1,6 +1,6 @@
 ---
 name: jmcb-submission
-description: Use when running the final pre-submission preflight for a Journal of Money, Credit and Banking (JMCB) manuscript via Editorial Express — the page limit, the submission fee, the title-page/format rules, the data-exemption request, and house citation style. Final checks; it does not draft content.
+description: Use when running the final pre-submission preflight for a Journal of Money, Credit and Banking (JMCB) manuscript via Editorial Express — the page recommendation, the submission fee, the title-page/format rules, the data-exemption request, and house citation style. Final checks; it does not draft content.
 ---
 
 # Submission Preflight (jmcb-submission)
@@ -14,20 +14,20 @@ description: Use when running the final pre-submission preflight for a Journal o
 
 ## Process facts (检索于 2026-06；以官网为准 — re-confirm on the OSU/Wiley pages)
 
-- **Owner/publisher:** the journal is owned by the **Ohio State University Department of Economics** and published by **Wiley-Blackwell**; it appears ~7 issues/year. Online content is on Wiley Online Library (ISSN 1538-4616).
+- **Owner/publisher:** published by **Wiley-Blackwell** on behalf of **The Ohio State University**, with the editorial office in its Department of Economics; seven issues a year. Online content is on Wiley Online Library (ISSN 1538-4616).
 - **Submission portal:** submissions go through **Editorial Express** (editorialexpress.com/jmcb), *not* Wiley's ScholarOne or Editorial Manager — a common point of confusion for authors used to other Wiley journals.
-- **Submission fee:** **US$150 for subscribers / US$200 for non-subscribers** (re-verified 2026-11-24 on the OSU submission-instructions page；以官网为准), paid at submission. If an editor declines **without consulting referees**, the fee is refunded **minus US$50** for administrative costs. **No fee for resubmissions** of invited revisions.
+- **Submission fee:** **US$150 for subscribers / US$200 for non-subscribers** (re-verified 2026-12-27 on the OSU submission-instructions page；以官网为准), paid at submission. If an editor declines **without consulting referees**, the fee is refunded **minus US$50** for administrative costs. **No fee for resubmissions** of invited revisions.
 - **Length:** the journal **strongly recommends manuscripts not exceed ~40 pages** with 1.5 line spacing, where the count **includes references, tables, and figures but excludes the online appendix**; excessively long submissions may be summarily rejected.
-- **Data/replication:** consistent with JMCB's archive heritage, expect a data/code expectation; if data are restricted, **request a data exemption at submission** and document the access path.
+- **Data/replication:** authors of accepted papers send final files, data and code to the editorial office; if the data cannot be made public, **request a data exemption at submission** in a written explanation labelled "Data Waiver Request" and document the access path.
 - **Citation style:** author-year in text; reference list alphabetical by author then chronological.
-- **Editors (re-verified 2026-11-24 on the OSU JMCB Boards page):** Pok-Sang Lam (Ohio State), Kenneth D. West (Wisconsin), Luc Laeven (ECB), and Jing Cynthia Wu (Illinois Urbana-Champaign). Sanjay Chugh and Robert DeYoung, listed in the 2026-06 version of this pack, no longer appear on the Editors list. Re-verify the current desks on the OSU board before tailoring a cover letter.
+- **Editors (re-verified 2026-12-27 on the OSU JMCB Boards page):** Pok-Sang Lam (Ohio State), Kenneth D. West (Wisconsin), Luc Laeven (ECB), and Jing Cynthia Wu (Illinois Urbana-Champaign). Sanjay Chugh and Robert DeYoung, listed in the 2026-06 version of this pack, no longer appear on the Editors list. Re-verify the current desks on the OSU board before tailoring a cover letter.
 
 ## Preflight checklist
 
 ### Format & length
 - [ ] Manuscript within the **~40-page recommendation** (incl. references, tables, figures; excl. online appendix), 1.5 spacing
 - [ ] **PDF** for the manuscript and the cover letter; mathematics survives PDF conversion intact
-- [ ] **Title page** with author names, titles, and affiliations (confirm whether an anonymized version is also needed — blinding policy 待核实)
+- [ ] **Title page** with author names, titles, and affiliations (review is single-anonymized per Wiley's journal page, read 2026-12-28; do not anonymize)
 - [ ] Tables and figures self-contained (units, shock size, horizon on IRFs; FE/clustering/N on tables)
 - [ ] **Author-year citations**; reference list alphabetical then chronological
 - [ ] Online appendix prepared separately; main text self-contained
@@ -50,7 +50,7 @@ A frequent author error is confusing the **submission fee** with the **Open Acce
 | | Submission fee | Open Access APC |
 |---|---|---|
 | When | At submission, before review | Only if accepted *and* you choose OA |
-| Amount (待核实) | US$150 subscriber / US$200 non-subscriber | ≈US$3,990 / £2,690 / €3,330 |
+| Amount (re-checked 2026-12-27) | US$150 subscriber / US$200 non-subscriber | ≈US$3,990 / £2,690 / €3,330 |
 | Refundable | Minus US$50 if desk-rejected without referees; waived for resubmissions | n/a |
 | Required? | Yes, to enter review | No — only for the OA option; default publication has no APC |
 
@@ -86,7 +86,7 @@ it lists as *not checked* still needs the manual items below.
 
 - Submitting through the wrong system (ScholarOne/Editorial Manager) because it is a Wiley journal — JMCB uses **Editorial Express**
 - Blowing past ~40 pages by forgetting that references, tables, and figures count toward it
-- Treating the **Open Access APC** (≈US$3,990, 待核实) as if it were the submission-time fee — they are different charges
+- Treating the **Open Access APC** (US$3,990, re-checked 2026-12-27) as if it were the submission-time fee — they are different charges
 - Restricted-data results with no data-exemption request and no access path
 - A cover letter that does not say why this is a JMCB paper rather than a JME/JBF paper
 
@@ -94,7 +94,7 @@ it lists as *not checked* still needs the manual items below.
 
 - **Page count surprise.** Authors counting only body text discover at upload that references and exhibits push them past ~40 pages. Verify the *full* count, with the online appendix split out, before you start the submission.
 - **Math that breaks in PDF.** The guidelines warn that mathematics must survive PDF conversion; check that no equation renders as a missing glyph in the final file.
-- **Title page completeness.** Names, titles, and affiliations are expected on the title page; confirm whether a separate anonymized file is also required (blinding policy 待核实).
+- **Title page completeness.** Names, titles, and affiliations are expected on the title page; review is single-anonymized, so no separate anonymized file is needed.
 - **Cover letter as PDF.** Both the manuscript and the cover letter are submitted as PDFs through Editorial Express.
 
 ## Output format

@@ -15,7 +15,7 @@ description: Use when drafting or polishing prose for a Journal of Applied Econo
 
 - **Summary (abstract): no more than 100 words.** It must be understandable without reference to the rest of the paper and **contain no citations** — state the finding plainly and cut every reference.
 - **Up to six keywords.** **Title without abbreviations.**
-- **Numbered sections/subsections.**
+- **Clear sections and, if needed, subsections**; number equations consecutively.
 - **Conflict-of-interest statement required.**
 - **Acknowledgments must not thank the anonymous reviewers** (review is single-blind).
 - **References: any consistent style.** JAE accepts references "in any style or format, as long as it is consistent throughout the manuscript," reinforced by **Free Format** first submission — pick one style, apply it uniformly, and do not stall on a template.
@@ -33,7 +33,7 @@ Before (128 words, 2 citations): "A large literature following [A 2004]
 and [B 2015] has examined exchange-rate pass-through... Our paper uses
 state-of-the-art local projection methods with HAC corrections..."
 
-After (78 words, 0 citations): "We estimate exchange-rate pass-through
+After (56 words, 0 citations): "We estimate exchange-rate pass-through
 to import prices using monthly micro data on 1,900 product lines,
 2002–2023. Twelve-month pass-through is 0.31 (s.e. 0.06), about half
 the aggregate consensus; the gap closes once invoicing-currency
@@ -42,7 +42,7 @@ the discrepancy. Data and programs are available in the Journal of
 Applied Econometrics Data Archive."
 ```
 
-The closing archive sentence is idiomatic for this venue and costs nine words.
+The closing archive sentence is idiomatic for this venue and costs thirteen words.
 
 ## Reporting estimates in JAE prose
 
@@ -63,7 +63,7 @@ The closing archive sentence is idiomatic for this venue and costs nine words.
 【Summary】≤100 words, no citations, self-contained? [Y/N]
 【Numbers】headline estimates carry s.e./CI in prose? [Y/N]
 【Keywords】≤6? title free of abbreviations? [Y/N]
-【Structure】numbered sections/subsections? [Y/N]
+【Structure】clear sections/subsections; equations numbered? [Y/N]
 【Declarations】COI present; reviewers not thanked? [Y/N]
 【Refs】one consistent style? [Y/N]
 ```

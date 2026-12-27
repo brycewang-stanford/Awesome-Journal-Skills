@@ -22,16 +22,16 @@ The single most distinctive AEJ: Applied differentiator is the **AEA Data and Co
 |-----------|-------------|
 | **Data files** | All data used, *unzipped*, in open/documented formats; or, for restricted data, a precise access path |
 | **Analysis + transformation code** | Every script from raw data → cleaned data → each table/figure |
-| **Master script** | One `run_all` that regenerates every exhibit from raw inputs |
-| **README** | AEA README template: data sources, access, computational requirements, run instructions, exhibit-to-code mapping |
-| **Data Availability Statement (DAS)** | States provenance and access terms for each dataset; required in the paper |
+| **Master script** | One `run_all` that regenerates every exhibit from raw inputs (strongly encouraged; without one, give exact step-by-step instructions) |
+| **README** | PDF in the top directory; the AEA-endorsed template is strongly encouraged: data sources, access, computational requirements, run instructions, exhibit-to-code mapping |
+| **Data Availability Statement (DAS)** | States provenance and access terms for each dataset; required in the README or an online appendix |
 | **Instruments** | Survey instruments / experiment instructions for own-data studies |
 
 ## Handling restricted or proprietary data
 
 - You **cannot** deposit restricted data, but you **must** still deposit all code and document the exact access procedure (provider, application steps, cost, approximate wait).
 - Provide a small **synthetic or public extract** so the code runs and the Data Editor can verify logic where possible.
-- Declare any **restricted-data or exemption request at the earliest opportunity** — limited-access arrangements are at editor/Data-Editor discretion and must be flagged, not discovered at the check.
+- Declare any **data-sharing constraint at the time of submission** — the [policy](https://www.aeaweb.org/journals/data/data-code-policy) requires it, and the Data Editor may verify the constraint before acceptance.
 
 ## Reproducibility hygiene (build as you go)
 
@@ -47,11 +47,11 @@ The single most distinctive AEJ: Applied differentiator is the **AEA Data and Co
 
 - [ ] One `run_all` master script regenerates every table and figure from raw data
 - [ ] All data deposited unzipped (or restricted-data access path fully documented + synthetic extract provided)
-- [ ] README follows the AEA template with a complete exhibit-to-code map
+- [ ] README in PDF (AEA-endorsed template encouraged) with a complete exhibit-to-code map
 - [ ] Data Availability Statement written for every dataset, with access terms
 - [ ] Software/package versions pinned; seeds set and reported
 - [ ] No absolute paths; runs clean on a fresh checkout
-- [ ] Restricted-data / exemption requests declared early, not at the check
+- [ ] Restricted-data constraints declared at submission, not at the check
 - [ ] Own-data studies include survey instruments / experiment instructions
 
 ## Anti-patterns
@@ -70,7 +70,7 @@ The single most distinctive AEJ: Applied differentiator is the **AEA Data and Co
 【README】AEA template + exhibit-to-code map complete? [Y/N]
 【DAS】written for every dataset with access terms? [Y/N]
 【Reproducibility】versions pinned + seeds set + no absolute paths + clean fresh run? [Y/N]
-【Restricted/exemption】declared early? [Y/N/NA]
+【Restricted/exemption】declared at submission? [Y/N/NA]
 【Next step】aeja-referee-strategy (or aeja-submission)
 ```
 

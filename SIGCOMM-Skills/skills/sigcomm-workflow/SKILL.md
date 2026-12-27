@@ -14,9 +14,10 @@ SIGCOMM is a conference, not a journal: it has no standing editor-in-chief. The 
 Program Chairs (SIGCOMM 2027: General Chairs Kanchana Kanchanasut and Jim Kurose; Program
 Chairs Ranjita Bhagwan, Nate Foster, Aurojit Panda and Scott Shenker, checked 2026-12-27), and
 the visible cost is registration. SIGCOMM 2027 papers publish in **PACMNET** (Proceedings of the
-ACM on Networking). The SIGCOMM 2027 pages state no APC. A search rendering of ACM's APC page gives
-2027 "Proceedings of the ACM" rates of $500 (ACM/SIG member) / $750 (non-member), but the page could
-not be read directly (待核实): confirm it there, and check whether your institution is in ACM Open. Chairs rotate yearly, so re-check the
+ACM on Networking). The SIGCOMM 2027 pages state no APC. ACM's 2027 rate for "Proceedings of
+the ACM" articles is $500 (ACM/SIG member author) / $750 (no member author) unless your institution
+is in ACM Open (https://dl.acm.org/journal/pacmnet/open-access, search rendering of 2026-12-28; the page
+refuses direct reads, so confirm the rate there before budgeting). Chairs rotate yearly, so re-check the
 current organization page.
 
 ## Milestones
@@ -36,7 +37,7 @@ current organization page.
   consensus review explains it.
 - **Revision and final version**: shepherd approval, de-anonymization; official publication date
   **July 18th, 2027** for papers accepted after a minor revision. The final-version deadline and
-  PACMNET format are 待核实.
+  final format are not published (checked 2026-12-28).
 - **Artifact evaluation and presentation**: AEC badges, public release, a video and an
   in-person discussion-session presentation for authors who accept the invitation (plus a plenary
   talk for a small subset), August

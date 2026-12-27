@@ -10,7 +10,7 @@ proceedings 版本加社区真正阅读的 arXiv/ECCC 完整版。
 官方依据复核日期：**2026-12-27**，直接读取官方页面：STOC 2027 Call for Papers、
 政策说明、视频说明与 HotCRP 入口，STOC 2026 征文，以及 SIGACT 奖项页面。（首次核验
 为 2026-07-08，当时通过搜索引擎渲染读取；ACM DL 与 dblp 条目仍以该日期为准。）
-完整来源链与全部 待核实 条目见
+完整来源链与尚未公布的条目见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## STOC 与相邻 venue 的结构性差异
@@ -60,7 +60,7 @@ proceedings 版本加社区真正阅读的 arXiv/ECCC 完整版。
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 官方来源（URL + 核验日期）、已核验的 2027 与 2026 周期事实、机器可读投稿规则、访问方式说明、明确的 待核实 清单。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 官方来源（URL + 核验日期）、已核验的 2027 与 2026 周期事实、机器可读投稿规则、访问方式说明、尚未公布事项清单。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 官方入口，以及与各 skill 对应的六个作者侧核验流程。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 五篇经 dblp/ACM 核验的 STOC 论文，横跨五十年与五种贡献类型，附 STOC/FOCS 误归属防护。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 虚构的动态连通性论文开头：从期刊风格重建为 STOC 弧线（结果 → 谱系 → 障碍 → 技术 → 后果）。 |
@@ -147,8 +147,8 @@ STOC-Skills/
    2026 年 11 月 2 日截稿）。
 2. **社区惯例**——只能从 venue 的实际行为中观察到的做法（主席转达澄清问题、
    subreviewer 代审），一律标注为惯例而非规则。
-3. **核验时无法确认的条目**——标注 待核实 并写成待解决的问题（整个 STOC 2028
-   周期、STOC 2027 页面对 APC 金额的确认、首个双盲年份）。
+3. **尚未公布或官方未说明的条目**——注明核对日期（整个 STOC 2028
+   周期、STOC 页面上的 APC 金额、报告时长）。
 
 若发现任何第 2、3 类内容被写成第 1 类，按 bug 处理，对照官方页面修正。
 

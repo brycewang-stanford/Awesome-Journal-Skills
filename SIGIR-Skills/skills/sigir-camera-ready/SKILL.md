@@ -34,7 +34,7 @@ Two SIGIR-specific pressure points hide in that table:
   counts everything except references inside the limit. SIGIR 2027 gives accepted
   full papers **one extra page** (10 plus references), short papers one (5 plus references) and
   Resource papers one (7 plus references); industry papers stay at 10. The other calls mention no
-  extra page (待核实). The generative-AI disclosure is outside the limit. Beyond that
+  extra page (read 2026-12-28). The generative-AI disclosure is outside the limit. Beyond that
   allowance, something you wrote must shrink to make room.
 - **The anonymity aliases must be unwound consistently.** A paper that called its
   system "ANON-RANK" in review must not leave one stale alias in a figure caption or
@@ -108,10 +108,11 @@ California**; no pre-recorded videos (policies page, checked 2026-12-27). Papers
 author risk removal from the proceedings. The **Tianjin satellite** serves people who cannot travel to
 the United States: choose it during normal registration at the same fee, first come first served. A
 presenter with a visa problem who misses a place is offered special registration where possible, or
-remote participation. The fee schedule is not published (待核实).
+remote participation. The fee schedule is not published yet (checked 2026-12-28).
 
-An APC applies to authors outside ACM Open unless waived; SIGIR gives no amount (待核实), so check your
-institution's ACM Open status before e-rights. Read the acceptance email as the controlling document, and
+An APC applies to authors outside ACM Open unless waived; SIGIR gives no amount. ACM's 2027
+conference rate is $500 (ACM/SIG member) or $750 (non-member). Check your institution's ACM Open status
+before e-rights. Read the acceptance email as the controlling document, and
 budget for travel and visas early: July is conference high season in the IR calendar.
 
 ## Timeline discipline
@@ -130,5 +131,5 @@ budget for travel and visas early: July is conference high season in the IR cale
 [De-anonymization] aliases unwound y/n, repo public y/n, provenance restored y/n
 [Metadata] CCS final / keywords final / ORCIDs attached / abstract == PDF
 [Artifacts] run files frozen / license present / archival DOI minted
-[Registration] at least one author registered by April 30, 2027? requirement confirmed from acceptance email? y/n (fees 待核实)
+[Registration] at least one author registered by April 30, 2027? requirement confirmed from acceptance email? y/n (fees: live registration page)
 ```

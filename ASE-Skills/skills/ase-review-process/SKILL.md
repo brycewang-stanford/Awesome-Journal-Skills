@@ -50,8 +50,8 @@ bounded step from done.
 ## How ASE differs from its siblings
 
 - **vs. ESEC/FSE:** FSE papers are **PACMSE journal articles** with a Major Revision round and heavy
-  double-anonymity into the response letter. ASE is a **conference** (dual IEEE/ACM, proceedings in
-  IEEE Xplore *and* ACM DL) whose Revision is criteria-bound but lighter-weight, and whose center of
+  double-anonymity into the response letter. ASE is a **conference** (dual IEEE/ACM; the
+  publisher of record alternates) whose Revision is criteria-bound but lighter-weight, and whose center of
   gravity is *automation* rather than broad empirical SE. Do not assume shared calendars, templates,
   or that ASE's Revision equals PACMSE's Major Revision.
 - **vs. ICSE:** ICSE runs its own multi-cycle structure on the IEEE side; ASE's early-rejection +

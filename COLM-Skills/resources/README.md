@@ -8,10 +8,10 @@ lineage, a rebuilt first page, and the LM-specific reproducibility tooling notes
 
 | Resource | Use it to... |
 | --- | --- |
-| [`official-source-map.md`](official-source-map.md) | Trace every COLM fact in the pack to a dated official source, see the access-method caveat, and read the explicit 待核实 list. |
+| [`official-source-map.md`](official-source-map.md) | Trace every COLM fact in the pack to a dated official source, see the access-method caveat, and read the open and recheck list. |
 | [`exemplars/library.md`](exemplars/library.md) | Study the eight Outstanding Papers of COLM's first two editions — the clearest signal of what this young venue celebrates — with venue-attribution guards. |
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | Watch a fictional leaderboard-style LLM-evaluation first page get rebuilt into COLM shape: phenomenon first, contamination addressed, models pinned, claims scoped. |
-| [`external_tools.md`](external_tools.md) | Open the live official surfaces and run the five author-side verification passes. |
+| [`external_tools.md`](external_tools.md) | Open the live official surfaces and run the six author-side verification passes. |
 | [`code/README.md`](code/README.md) | Reach the shared ML-conference reproducibility kit and see the five LM-specific checks it cannot make for you. |
 
 ## Scope note
@@ -19,7 +19,7 @@ lineage, a rebuilt first page, and the LM-specific reproducibility tooling notes
 COLM publishes on OpenReview, not through the ACL Anthology or PMLR, and it is three
 editions old — do not import ARR mechanics, PMLR forms, or mature-venue folklore.
 Where a question is not answered by a dated source in the source map, the honest
-answer is 待核实.
+answer is that the official pages do not state it.
 
 ## Suggested route
 

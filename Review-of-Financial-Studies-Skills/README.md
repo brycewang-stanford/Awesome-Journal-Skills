@@ -109,7 +109,7 @@ rfs-rebuttal
 | `rfs-internet-appendix`       | What lives in the journal-hosted IA vs. the main paper               |
 | `rfs-writing-style`           | Contribution framing + prose polish (novelty legible early)          |
 | `rfs-submission`              | SFS Editorial Express preflight + cover letter + manuscript template |
-| `rfs-referee-strategy`        | Suggested/opposed referees + objection pre-mortem                    |
+| `rfs-referee-strategy`        | Preferred editor, referees to avoid + objection pre-mortem           |
 | `rfs-rebuttal`                | Multi-round R&R response-letter structure                            |
 
 ### Resources

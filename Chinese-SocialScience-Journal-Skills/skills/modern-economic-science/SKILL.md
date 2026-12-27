@@ -1,6 +1,6 @@
 ---
 name: modern-economic-science
-description: Use when targeting 《当代经济科学》(Modern Economic Science — 教育部主管、西安交通大学主办的综合性经济学双月刊, 1979 年创刊, 双向匿名审稿、不收版面费) or deciding whether a Chinese econ/finance manuscript fits this venue. Encodes the journal's fit, framing, anonymous-review/fee-free policy, abstract/keyword house style, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting 《当代经济科学》(Modern Economic Science — 教育部主管、西安交通大学主办的综合性经济学双月刊, 1979 年创刊, 双向匿名审稿) or deciding whether a Chinese econ/finance manuscript fits this venue. Encodes the journal's fit, framing, anonymous-review policy, abstract/keyword/length rules, AI-use disclosure, official-submission re-check, and desk-reject heuristics.
 ---
 
 # 《当代经济科学》投稿（modern-economic-science）
@@ -11,16 +11,22 @@ description: Use when targeting 《当代经济科学》(Modern Economic Science
 
 这个 skill 是**定位 / 选刊 / 改写框架**工具，不替代该刊最新官方投稿须知。正式投稿前必须重新核对官网、采编系统或编辑部发布的最新模板。
 
-## 关键事实（主办、刊期与审稿模式核验于 2026-12-27；费用、摘要、关键词、标题与审稿周期为 2026-05 记录，本次未能复核；以官网最新《投稿须知》为准）
+## 关键事实（投稿须知读取于 2026-12-27，官网页面最后修改于 2026-08-11）
 
-- **主管/主办**：教育部主管、西安交通大学主办；综合性经济学双月刊，1979 年创刊（CN 61-1400/F）；CSSCI 来源期刊。
-- **审稿模式**：实行**双向匿名专家审稿**，**仅受理采编系统来稿**。
-- **费用**：版面费、审稿费均为 **0 元/篇**（以官网最新为准）。
-- **审稿周期**：约 **1–3 个月**（以采编系统反馈为准）。
-- **摘要**：客观反映重要内容，篇幅一般**不超过 200 字**。
-- **关键词**：每篇 **3–8 组**为宜。
-- **标题**：一般**不超过 20 字**。
-- **投稿方式**：官网采编系统 **jjkx.xjtu.edu.cn**。
+- **主管/主办**：教育部主管、西安交通大学主办；综合性经济学双月刊，1979 年创刊（ISSN 1002-2848，CN 61-1400/F）；CSSCI 来源期刊；主编冯根福。
+- **审稿模式**：**双向匿名专家审稿**；审理中可能要求提供原始数据、处理过程和程序代码（涉密除外）。
+- **正文**：以 **20000 字左右**为宜；标题层级不超过 4 级；注释用脚注，每页单独编号。
+- **摘要**：一般为 **300 字左右**，写清研究目的、方法和结论，不用非通识缩略语。
+- **关键词**：**4–8 个**，按反映主题的重要性从大到小排列。
+- **标题**：准确、简明；须知未规定字数上限。
+- **参考文献**：顺序编码制，按 GB/T 7714-2015；严禁堆砌文献和虚假引用。
+- **作者信息**：所有署名作者的简介与联系方式、多人合著的具体贡献、基金项目（一般不超过 3 个）均置于首页、单独列出；投稿后署名不得修改。
+- **创新点简介**：文后附研究价值及创新点简介，300 字左右。
+- **英文信息**：作者姓名、单位、摘要和关键词均须译成英文。
+- **AI 使用**：不接受 AI 工具署名或撰写的稿件，也不接受以 AI 生成内容直接作为研究成果；凡使用 AI，投稿时须如实披露工具名称、版本、使用环节及生成内容，并留存提示词和输入输出记录（依据《西安交通大学期刊中心关于规范使用生成式人工智能的声明》，2026-08-10 发布）。
+- **费用**：投稿须知未写版面费或审稿费（2026-12-27 读取）；此前所记“0 元/篇”未找到官方出处，请向编辑部确认。
+- **审稿周期**：投稿须知未写。
+- **投稿方式**：**仅受理采编系统来稿**，官网 **jjkx.xjtu.edu.cn**；投稿模板在官网“作者园地”下载。
 
 ## 触发时机
 
@@ -56,12 +62,12 @@ description: Use when targeting 《当代经济科学》(Modern Economic Science
 ## 官方核验清单
 
 - 正式给出投稿格式/流程建议前，先读取 `../../resources/source-basis.md` 和 `../../resources/official-source-map.md`，从其中的官方来源锚点或同一主办/出版体系入口开始核验，并在回答中说明核验日期。
-- 核对官网/采编系统的匿名、摘要、关键词、JEL/中图分类号和参考文献要求
-- 确认是否需要数据、程序或补充材料
-- 官方页面：期刊官网与投稿入口 https://jjkx.xjtu.edu.cn （由脚本渲染，本次未能读到投稿须知正文）；西安交通大学的期刊介绍 https://www.xjtu.edu.cn/info/1093/2221362.htm （2026-12-27 读取，发布于 2022-05-27）
-- **谨防疑似冒用**：Crossref 上有 29 篇英文文章以 ISSN 1002-2848 和 “Modern Economic Science” 刊名登记，DOI 前缀 10.65967，与冒用《科学学研究》ISSN 的是同一登记方（“Future Research Domain”，2026-12-27 查询）。只从西安交通大学的官网入口投稿。
-- 截至该日已核实：双月刊，1979 年创刊，教育部主管、西安交通大学主办；双向匿名审稿；编辑部电话 029-82657048、邮箱 djkx@mail.xjtu.edu.cn。篇幅、摘要、关键词与费用**未核实**，请在浏览器中打开官网投稿须知确认
-- 核对是否要求匿名正文、作者信息页、基金信息单列、数据/程序/补充材料、版权协议或不收费声明
+- 投稿须知未提 JEL 分类号和中图分类号；以采编系统的填写项为准
+- 预先备好原始数据、处理过程和程序代码，审理中可能要求提供
+- 官方页面：期刊官网与投稿入口 https://jjkx.xjtu.edu.cn （页面由脚本渲染；“投稿须知”“联系我们”两栏正文于 2026-12-27 经页面自身调用的公开数据接口读取，浏览器中可直接打开）；期刊中心的 AI 使用声明 https://qkzx.xjtu.edu.cn/info/1099/3615.htm （2026-12-27 读取）；西安交通大学的期刊介绍 https://www.xjtu.edu.cn/info/1093/2221362.htm （2026-12-27 读取，发布于 2022-05-27）
+- **谨防疑似冒用**：Crossref 上有 29 篇英文文章以 ISSN 1002-2848 和 “Modern Economic Science” 刊名登记，DOI 前缀 10.65967，与冒用《科学学研究》ISSN 的是同一登记方（“Future Research Domain”，2026-12-27 查询）。[Hijacked Journal Checker 清单](https://docs.google.com/spreadsheets/d/1ak985WGOgGbJRJbZFanoktAN_UFeExpE/)把 `www.moderneconomicscience.com` 列为本刊的仿冒站（2026-12-28 查阅）。只从西安交通大学的官网入口投稿。
+- 编辑部联系方式（官网“联系我们”，最后修改于 2025-07-10）：电话 029-82668504、029-82657048，公共邮箱 djkx@xjtu.edu.cn；学校 2022 年介绍页所列的 djkx@mail.xjtu.edu.cn 与官网不一致，以官网为准
+- 费用与审稿周期：须知未写，投稿前向编辑部确认
 - 若本 skill 与最新官方要求冲突，以官方要求为准
 
 ## 投稿前自检
@@ -69,6 +75,9 @@ description: Use when targeting 《当代经济科学》(Modern Economic Science
 - [ ] 一句话说明为什么这篇稿件属于《当代经济科学》的核心读者范围
 - [ ] 引言前 3 段已经出现本刊关心的问题层级、理论/机制和主要证据
 - [ ] 文献综述至少对话 2-3 篇本刊或同层级中文期刊近年同主题文章
+- [ ] 正文约 20000 字、摘要约 300 字、关键词 4–8 个，文后附 300 字左右创新点简介
+- [ ] 首页单列作者简介（含贡献说明）与基金项目，正文内无作者身份信息
+- [ ] AI 使用情况已披露，提示词与输入输出记录已留存
 - [ ] 方法、数据、图表和参考文献格式已按最新官方稿约复核
 - [ ] 政策/管理启示从本文证据推出，而不是泛泛口号
 

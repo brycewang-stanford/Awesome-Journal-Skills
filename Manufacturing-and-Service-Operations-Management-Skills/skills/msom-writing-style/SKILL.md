@@ -18,7 +18,7 @@ M&SOM readers are operations researchers, but the journal prizes **clarity** and
 
 ## Write the mandatory structured abstract
 
-The abstract is **structured, ≤ 300 words, and free of technical jargon**, with three required subsections: **Problem definition**, **Methodology-results**, and **Managerial implications**. Draft each as one or two plain sentences. The Managerial-implications subsection is required — never drop it or fill it with notation.
+The abstract is **structured, ≤ 300 words, and free of technical jargon**, with three required subsections: **Problem definition**, **Methodology/results**, and **Managerial implications**. Draft each as one or two plain sentences. The Managerial-implications subsection is required — never drop it or fill it with notation.
 
 ## Control notation and structure
 

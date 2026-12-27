@@ -80,8 +80,8 @@ request*, or *cannot be released because <specific reason: license, privacy, ToS
 "Code will be made available" with no object and no date is the pattern reviewers
 have learned to distrust.
 
-Note: no dedicated COLM reproducibility checklist or artifact-certification track
-was verifiable for the 2026 cycle (checked 2026-07-08, 待核实 each edition) — this
+Note: the COLM 2026 CFP, Author Guide and FAQ mention no reproducibility checklist and
+no artifact-certification track (read 2026-12-28; recheck each edition) — this
 discipline is enforced by reviewers, not by a form, which in practice makes it
 *more* visible in scores, not less.
 

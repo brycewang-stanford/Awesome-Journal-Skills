@@ -13,7 +13,7 @@ English | [简体中文](README.zh-CN.md)
 
 Agent skill stack for manuscripts targeted at **Physical Review Letters (PRL)** — the American Physical Society's premier physics *letters* journal, publishing short, high-impact communications across **all** of physics (condensed matter, AMO, particle/nuclear, gravitation/astro, statistical/soft, quantum information, and more).
 
-This repository is opinionated. It is **not** a generic physics-writing toolbox. It is a **PRL-specific** stack built around the journal's defining constraint: a result that is **important** and of **broad interest** to physicists, communicated **concisely** within a strict deductible length limit, with detail pushed to Supplemental Material.
+This repository is opinionated. It is **not** a generic physics-writing toolbox. It is a **PRL-specific** stack built around the journal's defining constraint: a result that meets at least one of **PRL's four acceptance criteria** and is written for physicists in general, communicated **concisely** within a strict deductible length limit, with detail pushed to Supplemental Material.
 
 ---
 
@@ -23,19 +23,19 @@ PRL imposes constraints that differ materially from the specialized Physical Rev
 
 | Constraint            | Physical Review Letters                                          | Implication                                                          |
 |-----------------------|-----------------------------------------------------------------|----------------------------------------------------------------------|
-| The gate              | Importance **AND** broad interest (both required)               | A correct-but-incremental result is rejected on breadth grounds      |
+| The gate              | At least **one of four** criteria: new area or avenue; critical problem; high-impact method; unusual interest to PRL's broad audience | A correct-but-incremental result that meets none is off-fit |
 | Audience              | All of physics, not just your subfield                          | The opening and abstract must read out-of-subfield                   |
 | Length                | Short — on the order of ~3750 words / ~4 pages (verify)         | Substantially shorter than a PR article; ruthless trimming required  |
 | Length counting       | **Deductible budget**: figures + tables + equations count (refs/abstract do not) | An extra figure can cost a paragraph of text                         |
 | Figures               | A few high-impact figures only                                  | Fig. 1 must convey the central result at a glance                    |
 | Supplemental Material | Hosts derivations, extended data, methods detail                | The Letter must **stand alone** without it                           |
 | Central claim         | Exactly **one** headline result                                 | "Kitchen-sink" Letters reporting everything are off-fit              |
-| Cover letter          | Must justify importance + broad interest                        | Missing the breadth argument is the most common miss                 |
+| Cover letter          | Explains why the paper suits PRL: name the criterion met and the audience | A letter that only restates the abstract wastes the chance |
 | Process               | APS editors + referees; selective                               | May decline a correct Letter on importance/breadth; appeal routes exist |
 
 Generic "scientific writing" packs do not address the deductible length budget, the importance/breadth gate, or the stand-alone-Letter rule.
 
-> Volatile specifics (current word/figure/reference limits, length formula, classification scheme, portal URL, fees) change — always verify on the official APS / PRL author page.
+> Volatile specifics (current word limit, length formula, classification scheme, portal URL, fees) change — always verify on the official APS / PRL author page.
 
 ---
 
@@ -103,14 +103,14 @@ prl-revision
 | Skill                    | Purpose                                                                  |
 |--------------------------|--------------------------------------------------------------------------|
 | `prl-workflow`           | Router — decides which sub-skill to invoke next                          |
-| `prl-scope-fit`          | The importance + broad-interest gate; PRL vs. PR A–E / PR Research        |
+| `prl-scope-fit`          | The acceptance-criteria gate; PRL vs. PR A–E / PR Research                |
 | `prl-results-framing`    | One-claim narrative, opening that front-loads significance, abstract craft |
 | `prl-methods`            | Trust-minimum methods in the body; full detail to Supplemental Material   |
 | `prl-figures`            | A few high-impact figures; lead figure conveys the result at a glance     |
 | `prl-supplementary`      | Partition derivations / extended data to SM; keep the Letter stand-alone  |
 | `prl-writing-style`      | APS house style, concision, defined notation, out-of-subfield readability |
-| `prl-length-management`  | Fit the deductible budget (text + figures + equations + references)       |
-| `prl-cover-letter`       | Justify importance + broad interest to the editors                        |
+| `prl-length-management`  | Fit the deductible budget (text + figures + tables + equations; references do not count) |
+| `prl-cover-letter`       | Show the editors which acceptance criterion is met, and for whom          |
 | `prl-submission`         | Pre-submission preflight + Letter template (length, format, files, metadata) |
 | `prl-referee-strategy`   | Suggested / opposed referees; pre-empt likely objections                  |
 | `prl-revision`           | Referee-report response, resubmission, and the APS appeal route           |
@@ -127,7 +127,7 @@ prl-revision
 
 | Dimension          | Physical Review Letters             | Phys. Rev. A–E / PR Research        |
 |--------------------|-------------------------------------|-------------------------------------|
-| The gate           | Importance **+ broad interest**     | Rigor + subfield relevance          |
+| The gate           | At least one of PRL's four criteria | Rigor + subfield relevance          |
 | Audience           | All of physics                      | The specific subfield               |
 | Length             | Short, strict deductible limit      | Generous; full archival treatment   |
 | Methods            | Trust-minimum in body; rest to SM   | Full methods in the body            |

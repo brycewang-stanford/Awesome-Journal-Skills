@@ -46,8 +46,8 @@ AEJ: Micro's constraints differ materially from an empirical flagship and from s
 | Abstract              | **≤100 words**                                                  | A long abstract fails the format check                                 |
 | Data / replication    | **AEA Data and Code Availability Policy** (AEA Data Editor; openICPSR) | Empirical/simulation/experimental work verified **before acceptance**; theory deposits numerical-example code |
 
-Volatile specifics — the **current submission fee**, the exact **JEL-requirement wording**, and the
-**founding-year** statement — are confirmed for 2026-11-24 where possible and otherwise marked **待核实**. See
+The **submission fee** and the **founding year** (first issue February 2009) were confirmed on the AEA pages on
+2026-12-28. The AEJ: Micro pages state no **JEL-code** requirement. Recheck volatile details before submitting. See
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
 > **Submission fee vs. publication fee, do not conflate:** AEJ: Micro charges a **submission fee** (AEA
@@ -135,7 +135,7 @@ aejmic-rebuttal                (R&R response letter, anonymized)
 ### Resources
 
 - [`resources/README.md`](resources/README.md) — capability layer index; theory vs. empirical-subset split
-- [`resources/official-source-map.md`](resources/official-source-map.md) — official AEA / AEJ: Micro URLs behind every fact, with `待核实` flags
+- [`resources/official-source-map.md`](resources/official-source-map.md) — official AEA / AEJ: Micro URLs behind every fact, plus what the pages do not state
 - [`resources/external_tools.md`](resources/external_tools.md) — LaTeX/proof toolchain plus the structural/empirical/experimental kit
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) — real, web-verified AEJ: Micro papers by area (`10.1257/mic` DOI stem)
 - [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) — before→after theory-paper introduction in AEJ: Micro style
@@ -160,7 +160,7 @@ aejmic-rebuttal                (R&R response letter, anonymized)
 
 - It does not write a submittable proof or manuscript for you
 - It does not check whether your theorem is correct — that is the author's and referees' job
-- It does not assert volatile metadata (current fee, exact JEL wording, founding year) — these are marked `待核实` or dated 2026-11-24; verify on the official AEA page
+- It does not assert volatile metadata (current fee, editors) as permanent — each is dated in the source map; verify on the official AEA page
 - It does not judge whether your contribution is genuinely original or broadly interesting — that is the researcher's call
 
 ---

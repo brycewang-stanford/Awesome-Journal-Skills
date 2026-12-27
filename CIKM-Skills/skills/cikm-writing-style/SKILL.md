@@ -56,9 +56,10 @@ and the one ablation that isolates the mechanism.
 
 ## Anonymity and disclosure in prose
 
-Double-blind style at CIKM includes third-person self-citation ("Cao et al.
-proposed", even when Cao is an author) and de-identified system prose for applied
-papers — the deployment must stay describable without becoming attributable. The
+Double-blind style on the Full and Short tracks includes third-person self-citation
+("Cao et al. proposed", even when Cao is an author) and de-identified system prose — a
+deployment must stay describable without becoming attributable. Applied Research, Resource
+and Demo papers were single-blind in 2026, so name the authors and the deployment there. The
 GenAI Usage Disclosure section is also prose: write it in the same factual register
 as the experiments ("evaluation scripts drafted with a code assistant, reviewed and
 tested by the authors; manuscript text human-written"), not as legal boilerplate.
@@ -122,5 +123,5 @@ evasion or, worse, an invitation to imagine failures the authors never tested.
 [Pinned terms] <cross-lane words defined at first use>
 [Claim-evidence gaps] <sentences promising more than the tables hold>
 [Cut list] <what leaves the PDF to make the appendix-inclusive budget>
-[Compliance prose] <self-citation person, deployment de-identification, GenAI section tone>
+[Compliance prose] <self-citation person, deployment de-identification (Full/Short only), GenAI section tone>
 ```

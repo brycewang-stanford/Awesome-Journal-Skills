@@ -50,7 +50,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
   - Every accepted paper publishes a Data Availability Statement; purely theoretical papers use the no-new-data wording.
   - Submit through Wiley Research Exchange, with LaTeX uploaded as "Main Document - LaTeX .tex File" together with a PDF version. Open access is optional and paid.
 - For the full workflow install `mathfin-skills`.
-- Not verified: length limit and MSC/JEL codes; supply classification codes where the form asks for them.
+- The guidelines mention no MSC or JEL codes (archive snapshot of 2024-10-08; current page re-checked 2026-12-28 in search renderings); supply them where the form asks. Not verified: length limit.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
@@ -59,7 +59,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - [ ] The contribution is stated as a new theorem / model / method with proofs, not as an empirical finding.
 - [ ] Assumptions are precise and the results are positioned against the prior math-finance literature.
 - [ ] Proofs are complete and correct; numerical methods are analyzed, not just shown.
-- [ ] Formatting, classification codes, and any supplementary material match the current official guide.
+- [ ] Formatting, any classification codes the form asks for, and any supplementary material match the current official guide.
 
 ## Common desk-reject triggers
 

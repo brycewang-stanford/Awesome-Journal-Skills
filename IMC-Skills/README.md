@@ -15,7 +15,8 @@ the IMC 2027 home, call for papers, submission instructions, and committees page
 targets **IMC 2027**, Atlanta, Georgia, USA, October 25-29, 2027); the IMC 2026 pages as the
 previous cycle; the IMC 2025 call; the IMC HotCRP sites; the SIGCOMM IMC event page; and the ACM
 Digital Library IMC proceedings (`dl.acm.org` still returns 403 from the verification
-environment). The full trail, including everything still marked 待核实, is in
+environment). The IMC 2027 pages were read again on 2026-12-27 without changes, and the open
+items were settled. The full trail is in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
 > Name-collision warning: "IMC" is also the Leeds *International Medieval Congress* and an *Indian
@@ -34,7 +35,7 @@ conference:
   modest technique that reveals something real about the network is IMC-shaped.
 - **Two deadlines a year, with a One-Shot-Revision round.** IMC runs two submission deadlines
   (IMC 2027: cycle 1 17 Nov 2026, cycle 2 7 Apr 2027), and IMC 2027 adds a **short rebuttal
-  phase**. Decisions are Accept, **One-Shot-Revision**, or Reject. A One-Shot-Revision is a *tightly bounded* revise-and-resubmit — a few concrete
+  phase** for papers that reach Round 2. Decisions are Accept, **One-Shot-Revision**, or Reject. A One-Shot-Revision is a *tightly bounded* revise-and-resubmit — a few concrete
   action points, a required reviewer champion, re-judged by the same reviewers at the next
   deadline — not an open-ended major revision.
 - **Ethics is a gate, not a footnote.** A **mandatory Ethics appendix section** is required;
@@ -54,7 +55,7 @@ conference:
 - **The ACM path, double-blind, generous body.** IMC uses the **ACM `acmart` template**,
   **double-blind** review, a **BBL upload** of the references, and a comparatively generous
   budget (IMC 2027: **up to 13 pages** of technical content + unlimited references/appendices;
-  short papers up to 6). Do not carry an IEEE two-column habit across.
+  short papers up to 6). Do not carry an IEEE template across.
 
 ## Skills
 
@@ -66,7 +67,7 @@ conference:
 | [`imc-related-work`](skills/imc-related-work/SKILL.md) | Cover the measurement literature lanes, position against prior datasets and vantage points, and keep the delta and self-citations double-blind. |
 | [`imc-experiments`](skills/imc-experiments/SKILL.md) | Match evidence to claim: representative vantage points, ground truth, longitudinal stability, ethical active measurement, and honest confounds for a moving Internet. |
 | [`imc-reproducibility`](skills/imc-reproducibility/SKILL.md) | Build the availability story: the artifact-availability declaration, dataset release with provenance, and reproducibility for measurements that cannot be re-run identically. |
-| [`imc-supplementary`](skills/imc-supplementary/SKILL.md) | Split content between the reviewed body and the appendix/artifact, keeping decision-critical evidence and the Ethics discussion in the reviewed pages. |
+| [`imc-supplementary`](skills/imc-supplementary/SKILL.md) | Split content between the reviewed body and the appendix/artifact, keeping decision-critical evidence in the body and the three mandatory sections (Ethics, Open Science, Generative AI) in the appendix. |
 | [`imc-submission`](skills/imc-submission/SKILL.md) | Final HotCRP audit: registration, `acmart` + BBL, double-blind sweep, the Ethics section, the artifact declaration, cycle choice, and desk-risk triage. |
 | [`imc-review-process`](skills/imc-review-process/SKILL.md) | Model the pipeline — double-blind, multi-round review, Accept / One-Shot-Revision / Reject, the champion rule, early reject, shepherding — and where author leverage exists. |
 | [`imc-author-response`](skills/imc-author-response/SKILL.md) | Write the rebuttal and, distinctively, the One-Shot-Revision resubmission that addresses a bounded set of action points for the same reviewers. |
@@ -77,7 +78,7 @@ conference:
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Ten sources with URLs and access dates; verified 2026 facts; the access-method note; the explicit 待核实 list. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Fourteen sources with URLs and access dates; verified 2027 facts; the access-method note; the settled and cycle-volatile items. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces plus cross-check sources for when the gateway blocks a direct fetch, and author-side verification passes. |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Web-verified IMC papers across measurement contribution shapes, with self-check questions and sibling-venue guards. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional censorship-measurement study's abstract and introduction rebuilt to the IMC arc, before → after. |
@@ -152,7 +153,8 @@ IMC-Skills/
   content, short papers **up to 6**, + unlimited references/appendices. Three mandatory appendix
   sections: **Ethics**, **Open Science**, **Generative AI**.
 - Submission sites: cycle-specific HotCRP instances (`imc2027-cycle1.hotcrp.com`, then
-  `imc2027-cycle2` and `imc2027-repro` for the Replicability EoI).
+  `imc2027-cycle2` and `imc2027-repro` for the Replicability EoI; neither was open on 2026-12-27, and
+  the cycle 1 instance also lists the EoI deadline).
 - Previous cycle (history): IMC 2026 was held in Karlsruhe, Germany, October 12-16, 2026, with the
   same 13/6-page budget.
 - Datasets/artifacts: **availability declaration** at submission, **shepherding** after
@@ -170,9 +172,9 @@ distinguishable:
 2. **Reported facts** — read only via secondary renderings and labeled as such (since the
    2026-11-23 direct re-read, the IMC 2027 registration and camera-ready dates are verified, not
    reported).
-3. **Unverifiable-at-check-time items** — explicitly marked 待核实 (e.g., whether formal ACM
-   reproducibility badges are awarded, the public-review tradition's
-   current status, acceptance rate, and the full PC roster).
+3. **Unverifiable-at-check-time items** — explicitly marked 待核实. None is open as of 2026-12-27; the
+   source map records what the official pages do not state (artifact badges, public review,
+   acceptance rate).
 
 If any statement presents class 2 or 3 material in class 1 voice, treat it as a bug and fix it
 against the live official pages.

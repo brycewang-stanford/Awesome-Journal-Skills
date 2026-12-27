@@ -58,7 +58,8 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Confirm the key resources table format for this submission cycle.
 - Re-check funding and author-contribution statement requirements.
 - Verify data/code/reagent deposition requirements (GEO for sequencing, PDB for structures, cell-line authentication).
-- Confirm the journal's preprint policy (not verified) and license options.
+- Preprints: only the original submitted version of primary research may be posted; later versions, including the accepted one, are not supported (https://www.cell.com/cancer-cell/information-for-authors/journal-policies, search rendering read 2026-12-28).
+- Confirm license options.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check

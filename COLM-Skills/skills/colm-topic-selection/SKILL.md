@@ -1,6 +1,6 @@
 ---
 name: colm-topic-selection
-description: Use when deciding whether language-model research belongs at COLM or should route to ACL/EMNLP, ICLR, NeurIPS, ICML, or a workshop — applying the object-of-study test, matching against COLM's CFP lanes (training, data, evaluation, inference, safety), and weighing the trade-offs of a young venue before writing begins.
+description: Use when deciding whether language-model research belongs at COLM or should route to ACL/EMNLP, ICLR, NeurIPS, ICML, or a workshop — applying the object-of-study test, matching against COLM's CFP lanes (training, data, evaluation, science of LMs, inference, safety), and weighing the trade-offs of a young venue before writing begins.
 ---
 
 # COLM Topic Selection
@@ -34,10 +34,10 @@ is a task result, it does not.
 | Your project's center of gravity | Better home | Why not COLM |
 |---|---|---|
 | A training method, data effect, evaluation artifact, inference algorithm, or safety property *of LMs* | **COLM** | — |
-| A linguistic phenomenon, an NLP task, an annotation resource, a multilingual application | ACL or EMNLP | The finding is about language or a task, not about the model class |
+| A linguistic phenomenon, an NLP task, an annotation resource, a multilingual application | ACL or EMNLP | The finding is about language or a task, not about the model class (multilinguality and low-resource languages *in LMs* are a named COLM topic) |
 | A representation-learning idea tested beyond language (vision, RL, graphs) | ICLR | Generality is the point; the LM is one instance |
 | A learning-theoretic result, an optimizer, a probabilistic method where LMs are one benchmark | NeurIPS or ICML | The LM is an experiment, not the subject |
-| A serving/systems contribution (kernels, scheduling, memory) with modeling untouched | MLSys or a systems venue | Reviewers there can evaluate throughput claims properly |
+| A serving/systems contribution (kernels, scheduling, memory) with modeling untouched | MLSys or a systems venue | Reviewers there can evaluate throughput claims properly (COLM does list "Engineering for large LMs" and compute-efficient LMs, so work tied to LM training or inference behavior is in scope) |
 | An early-stage probe, negative result, or position piece not ready for archival review | A COLM or *CL workshop | Archival COLM review will demand completeness the work does not have yet |
 
 Boundary cases worth naming: **multimodal models** fit COLM when the language model
@@ -46,9 +46,9 @@ is central to the question (a 2025 Outstanding Paper is a VLM-failure analysis);
 rather than ships a product; **benchmark papers** fit when the benchmark comes with a
 validity argument, not just difficulty.
 
-## COLM's declared lanes (2026 CFP, checked 2026-07-08)
+## COLM's declared lanes (2026 CFP, checked 2026-12-28)
 
-The CFP's non-exhaustive topics cluster into lanes; name yours before framing:
+The CFP's 17 non-exhaustive topics cluster into lanes; name yours before framing:
 
 - **Training** — fine-tuning, instruction tuning, reinforcement learning, prompt
   tuning, in-context learning.
@@ -57,8 +57,13 @@ The CFP's non-exhaustive topics cluster into lanes; name yours before framing:
   oversight, protocols and metrics, human and machine evaluation, bias/equity/misuse
   measurement.
 - **Safety** — security, privacy, misinformation, adversarial attacks and defenses.
-- Plus inference/generation, interpretability, and multimodal LM work, all visible in
-  the accepted lists of 2024-2025.
+- **Science of LMs** — scaling laws, limitations, interpretability, training dynamics,
+  learning theory for LMs.
+- **Algorithms and engineering** — learning and inference algorithms, compute-efficient
+  LMs, distributed training and inference.
+- **LMs in context** — human mind, brain, philosophy, laws; tools and code; multilinguality
+  and fairness; the world (factuality, retrieval, reasoning); multimodal; embodiment;
+  interactions; diverse domains and novel applications.
 
 The award lineage (see `resources/exemplars/library.md`) tilts toward measurement,
 analysis, and evaluation critique: five of the eight Outstanding Papers from the
@@ -121,7 +126,7 @@ the system around.
 ```text
 [Routing] COLM / ACL-EMNLP / ICLR / NeurIPS-ICML / systems venue / workshop first
 [Object-of-study test] passes / fails — <what the LM is in this project>
-[CFP lane] training / data / evaluation / inference / safety / interpretability
+[CFP lane] training / data / evaluation / safety / science of LMs / algorithms and engineering / LMs in context
 [Nearest COLM neighbors] <two accepted papers>
 [Young-venue risk accepted] yes / no — <one-line reason>
 [Next action] <framing fix, evidence fix, or venue switch>

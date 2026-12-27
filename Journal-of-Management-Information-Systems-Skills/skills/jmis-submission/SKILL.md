@@ -12,16 +12,17 @@ description: Use when running the final pre-submission preflight for a Journal o
 - Confirming the paper is double-blind-ready and inside the page/abstract limits
 - The team assumed a ScholarOne/T&F portal and needs the actual intake route
 
-## Process facts (source map re-verified 2026-11-24 on jmis-web.org; re-confirm on jmis-web.org / tandfonline)
+## Process facts (source map re-verified 2026-12-27 on jmis-web.org; re-confirm on jmis-web.org / tandfonline)
 
 - JMIS is the Taylor & Francis (Routledge) quarterly founded in 1984 and edited by **Vladimir Zwass** (Fairleigh Dickinson University); Online ISSN 1557-928X.
 - **Intake is by email, not a portal.** Manuscripts are submitted to the EIC at **jmis@fdu.edu** with the subject line **"JMIS Submission"**, as MS Word or PDF attachments. There is no ScholarOne/T&F submission system at the intake stage. (检索于 2026-06；以官网为准.)
 - **Review is double-anonymized.** The manuscript file must be **fully anonymized** so authors are not identifiable anywhere in the work; self-references may remain in the reference list (written so they do not reveal authorship).
 - **Length:** the complete manuscript should **not exceed 50 pages**; text in **12-point, double-spaced, left-justified**, pages numbered.
 - **Abstract:** **up to 150 words**, with **no citations**; include a set of **keywords/phrases**.
-- **References:** numbered in brackets (e.g., **[9]**) with an **alphabetized reference list** — an IEEE-like numbered style, not author-date.
-- **Attachments:** a cover letter (author affiliations, postal/email addresses and phone numbers, corresponding author, brief biographies, and the paper's title page with all author names and **funding sources**) sent separately from the anonymized paper; **online appendixes** may be submitted separately; **survey instruments** must be provided as separate anonymized attachments if not in the paper.
-- No submission fee is stated in the author guidelines. **待核实** if a fee or APC appears at acceptance.
+- **References:** numbered in brackets (e.g., **[9]**) with an **alphabetized reference list** — an IEEE-like numbered style, not author-date. An original submission only needs its list alphabetized; the exact style is adjusted if the paper is accepted.
+- **Attachments:** a cover letter (author affiliations, postal/email addresses and phone numbers, corresponding author, brief biographies, and the paper's title page with all author names and **funding sources**) goes as a second attachment to the same email, not inside the anonymized paper; **online appendixes** may be submitted separately; **survey instruments** must be provided as separate anonymized attachments if not in the paper. You may also nominate non-conflicting reviewers (optional).
+- **Fees:** the author guidelines state no submission fee (read 2026-12-27). JMIS is a hybrid journal: optional open access may carry an APC, with the amount in Taylor & Francis's APC finder, and there is no APC if you do not choose open access (T&F About page, 2026-05-28 snapshot).
+- **AI use:** the contributor page has no AI rule; the Taylor & Francis policy requires a statement in the article naming the tool, version, how it was used and why, and bars AI authorship (read 2026-12-27).
 
 ## Preflight checklist
 
@@ -33,8 +34,9 @@ description: Use when running the final pre-submission preflight for a Journal o
 ### Format & length
 - [ ] Complete manuscript **≤50 pages**; **12pt, double-spaced, left-justified**; pages numbered
 - [ ] **Abstract ≤150 words, no citations**; keywords/phrases included
-- [ ] References in **numbered bracketed [n]** style with an **alphabetized list**; formats correct for periodicals/books/chapters/proceedings
+- [ ] Reference list **alphabetized** (required at first submission); **numbered bracketed [n]** citations and the periodical/book/chapter/proceedings formats are due by acceptance, and worth using from the start
 - [ ] Core claims established in the body; appendixes carry support only
+- [ ] Tables/figures at the end of the same file, with their placement indicated in the text
 - [ ] Tables/figures legible (grayscale-safe), with self-contained notes
 
 ### Files & intake
@@ -42,7 +44,7 @@ description: Use when running the final pre-submission preflight for a Journal o
 - [ ] Separate cover letter (affiliations, contact, brief bios)
 - [ ] Separate online appendix / survey-instrument attachments as needed
 - [ ] Email to **jmis@fdu.edu**, subject **"JMIS Submission"**
-- [ ] Confirmed the paper is not under review elsewhere
+- [ ] Confirmed the paper is not under review at any other journal or proceedings
 - [ ] Re-read once asking "could a referee guess who wrote this?" — answer is no
 - [ ] Current intake address re-checked on jmis-web.org (process facts are volatile)
 
@@ -52,7 +54,7 @@ Because JMIS is published by Taylor & Francis, authors reasonably assume the sub
 
 ## A two-file discipline for double-blind
 
-Keep the package as two deliberately separated parts. (1) The **anonymized manuscript** — no names, affiliations, emails, funding IDs, acknowledgments, or revealing self-citations, and with document metadata stripped (a leftover author name in PDF/Word properties defeats blinding). (2) The **cover letter**, sent separately, carrying the identifying information (affiliations, contact, brief bios) the anonymized file must not. Survey instruments and online appendixes ride as additional **anonymized** attachments. Treat anything that could de-anonymize the authors in the manuscript file as a defect to fix before sending.
+Keep the package as two deliberately separated parts. (1) The **anonymized manuscript** — no names, affiliations, emails, funding IDs, acknowledgments, or revealing self-citations, and with document metadata stripped (a leftover author name in PDF/Word properties defeats blinding). (2) The **cover letter**, a separate attachment to the same email, carrying the identifying information (affiliations, contact, brief bios) the anonymized file must not. Survey instruments and online appendixes ride as additional **anonymized** attachments. Treat anything that could de-anonymize the authors in the manuscript file as a defect to fix before sending.
 
 ## Automated preflight (run this first)
 
@@ -81,7 +83,7 @@ it lists as *not checked* still needs the manual items below.
 - Submitting through a Taylor & Francis / ScholarOne portal — JMIS intake is the EIC's email
 - An identifiable manuscript (names, affiliations, funding) sent into a double-blind process
 - A manuscript over 50 pages, or an abstract over 150 words / with citations
-- Author-date references when JMIS requires numbered brackets
+- Leaving author-date references in place through acceptance, when JMIS publishes numbered brackets
 - Bundling the cover letter into the anonymized file, or omitting survey-instrument attachments
 - Measuring page count on a single-spaced draft, then overrunning once 12pt double-spacing is applied
 - A stray citation in the abstract, or a [n] that does not map to the alphabetized reference list

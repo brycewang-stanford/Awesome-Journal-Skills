@@ -14,7 +14,7 @@ description: Use when running the final pre-submission preflight for a The Accou
 
 > Always re-verify current limits, the fee, and required files on the official TAR Editorial Policy,
 > Guide for Authors, and the AAA Manuscript Preparation Guide before submitting — specifics change.
-> As of 2026-06-01 the verified key specs are below; the fee and roster are flagged 待核实.
+> The key specs below were re-verified on 2026-11-24.
 
 ## Verified TAR/AAA specs (confirm current values)
 
@@ -23,7 +23,8 @@ description: Use when running the final pre-submission preflight for a The Accou
   references, figures, tables, and appendices (re-verified 2026-11-24).
 - **Format:** 12-pt Times New Roman, double-spaced, 1-inch margins, serially numbered pages.
 - **Abstract:** **no more than 150 words**, beginning the article file.
-- **AI disclosure statement:** required — tools used, extent, and reasons — placed **immediately
+- **AI disclosure statement:** required — whether AI tools were used and, if so, tools, extent, and
+  reasons — placed **immediately
   after the abstract and before the body**; must be updated on resubmission.
 - **Style:** **The Chicago Manual of Style (16th ed.)** for citations/references; Webster's
   Collegiate Dictionary for spelling.
@@ -37,11 +38,13 @@ description: Use when running the final pre-submission preflight for a The Accou
 - **Plagiarism screening:** applied to all manuscripts.
 - **Submission caps:** an individual author is limited to **eight (8) first-round submissions** over a
   rolling 24-month period (R&R papers do not count); **no more than 10 authors** on the byline.
-- **Fee (verified 2026-06-22):** non-refundable submission fee of **$285 AAA members / $680 non-members**
-  per the current Guide for Authors, paid via the AAA portal at submission (this is separate from the
+- **Fee (re-verified 2026-11-24):** non-refundable submission fee of **$285 AAA members / $680 non-members**
+  per the current Guide for Authors, paid via the AAA portal at submission; half is refunded on a desk
+  rejection from June 1, 2026 (this is separate from the
   optional open-access Article Publishing Charge) — re-confirm the current amount before submitting.
 - **IRB:** human-subjects documentation required for experimental/survey work — approval/exemption
-  noted in a manuscript footnote and a copy of the IRB approval/exemption uploaded at initial submission.
+  noted in a manuscript footnote and a copy of the IRB approval/exemption uploaded at initial submission,
+  with an anonymous copy of the full instrument.
 - **Data authenticity (re-verified 2026-11-24):** for TAR manuscripts **conditionally accepted on or
   after July 1, 2026**, authors must submit a separate, editors-only **Data Description Disclosures**
   list and **all computer code** (extraction, cleaning, construction, analysis) documented well enough
@@ -67,11 +70,12 @@ description: Use when running the final pre-submission preflight for a The Accou
 - [ ] Separate title page (Word, not PDF) with authors, affiliations, acknowledgments, and a financial
       COI disclosure for every author
 
-### Data authenticity & code access (by data type)
+### Data authenticity & code access (by data type; prepare now, due at conditional acceptance)
 
-- [ ] **Public databases:** precise data description **+** processing computer code prepared
-- [ ] **Abstracted public data:** abstraction methodology **+** code prepared
-- [ ] **Privately collected data:** sufficient detail / corroborating third parties documented
+- [ ] **Subscription databases:** precise databases and download dates **+** processing computer code prepared
+- [ ] **Data collected from public sources:** collection decisions and dates **+** code prepared
+- [ ] **Proprietary data:** collection process, authenticity checks, data-sharing agreement and a
+      third-party contact for verification documented
 - [ ] Variable-definitions appendix and reproducible sample-selection steps included
 - [ ] Download/collection dates recorded for the Data Description Disclosures list and fully documented
       code ready for conditional acceptance (TAR, from July 1, 2026)
@@ -80,7 +84,7 @@ description: Use when running the final pre-submission preflight for a The Accou
 
 - [ ] **ORCID** linked for every author
 - [ ] **Conflict of Interest** form completed for each author
-- [ ] **IRB/human-subjects** documentation ready (experiments/surveys)
+- [ ] **IRB/human-subjects** documentation and anonymized instrument ready (experiments/surveys/interviews)
 - [ ] Within the **8 first-round submissions / 24-month** per-author cap
 - [ ] **≤ 10 authors** on the byline
 - [ ] No concurrent submission; prior working-paper/conference versions disclosed
@@ -126,7 +130,7 @@ it lists as *not checked* still needs the manual items below.
 - Self-identifying language ("in our 2019 study") left intact, defeating double-blind review.
 - AI disclosure missing or placed in the wrong location (it must follow the abstract).
 - Reference list in APA or a reference-manager default rather than Chicago (16th ed.).
-- No processing code prepared, violating the data-authenticity policy.
+- No processing code prepared, although all code is due at conditional acceptance.
 - Exceeding 55 pages by forgetting references/tables/figures/appendices count toward it.
 - Submitting past the 8-in-24-months cap or with more than 10 authors.
 
@@ -135,9 +139,9 @@ it lists as *not checked* still needs the manual items below.
 ```
 【Anonymization】pass / fix: ...
 【Format & front matter】abstract ≤150 / AI disclosure placed / Chicago refs: pass / fix ...
-【Data authenticity】public-db / abstracted / private — code & description ready? yes/no
+【Data authenticity】subscription / public-source / proprietary / human-subjects — code & description ready? yes/no
 【Forms & caps】ORCID / COI / IRB / 8-in-24 / ≤10 authors: complete? ...
-【Fee】paid via AAA portal? (amount 待核实)
+【Fee】paid via AAA portal? (USD 285 member / 680 non-member; re-check)
 【Article type & routing】selected ...
 【Next step】await decision → tar-review-process; on R&R → tar-rebuttal
 ```
@@ -145,4 +149,4 @@ it lists as *not checked* still needs the manual items below.
 ## Resources
 
 - [`../../resources/external_tools.md`](../../resources/external_tools.md) — accounting data sources, archival/analytical software, and the data-authenticity package
-- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — official AAA/TAR URLs behind every verified fact (accessed 2026-06-01)
+- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — official AAA/TAR URLs behind every verified fact (re-verified 2026-11-24)

@@ -26,7 +26,7 @@ track.
 - Current AAAI author kit and formatting files.
 - Anonymous PDF, no acknowledgments in review copy, no identity-revealing supplemental files.
 - Reproducibility checklist uploaded in its own submission field (AAAI-27 moved it out of the PDF).
-- Supplementary ZIPs for technical appendix, multimedia appendix, and code/data.
+- Supplementary files: technical appendix as a PDF, multimedia and code/data as ZIPs.
 - Rebuttal draft within the current character limit, with no URLs if the current FAQ forbids them.
 - Role of any AI system documented in the manuscript, and every reference checked to exist.
 - Camera-ready source package, copyright transfer, registration, and in-person presentation plan.

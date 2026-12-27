@@ -14,9 +14,9 @@
 
 官方依据核验日期：**2026-12-27**。新版官网 `manu46.magtech.com.cn/prai`（`prai.hfcas.ac.cn` 跳转至此）与旧版
 `manu46.magtech.com.cn/Jweb_prai` 的投稿指南、编委会、伦理声明和下载文件均已直接阅读；CNKI 与 CCF 目录为
-2026-07-09 核对。完整记录（含全部 **待核实** 项）见
-[`resources/official-source-map.md`](resources/official-source-map.md)。官网未写明的版面费、审稿匿名方式、影响因子
-等一律标 **待核实**，本包不杜撰。
+2026-07-09 核对。完整记录（含官网未规定的事项）见
+[`resources/official-source-map.md`](resources/official-source-map.md)。版面费、审稿匿名方式、影响因子
+等官网没有写明（2026-12-27 已读），本包不杜撰。
 
 > 名称辨析：本刊《模式识别与人工智能》英文作 Pattern Recognition and Artificial Intelligence
 > (PR&AI)，与 Elsevier 的英文期刊 *Pattern Recognition* 及 *IEEE TPAMI* 是**不同期刊**，请勿混淆。
@@ -56,7 +56,7 @@
 
 | 路径 | 内容 |
 |---|---|
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 官方与交叉来源、访问方式说明、已核验事实与全部 **待核实** 项 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 官方与交叉来源、访问方式说明、已核验事实与官网未规定的事项 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 官网/投稿系统/CCF 目录入口与作者侧自查工具 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 如何自行挑选与核验本刊范文（不杜撰篇目属性） |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 虚构示例：中文摘要+引言"改前→改后" |
@@ -64,5 +64,5 @@
 
 ## 许可
 
-MIT License · Copyright (c) 2026 Bryce Wang。事实性内容以官网当期《投稿指南》为准，标 **待核实**
-者不作定论。
+MIT License · Copyright (c) 2026 Bryce Wang。事实性内容以官网当期《投稿指南》为准，官网
+未写明者不作定论。

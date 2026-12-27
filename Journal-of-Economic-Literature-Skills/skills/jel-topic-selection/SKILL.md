@@ -52,7 +52,7 @@ A JEL survey is organized by a **question about the field**, not by a topic labe
 ## Anti-patterns
 
 - "No one has written a survey of X" used as the *sole* justification — absence is not importance
-- Surveying your own research program under a neutral-sounding title (self-promotion; JEL referees punish this hard)
+- Surveying your own research program under a neutral-sounding title (self-promotion; expect referees to object)
 - Picking a field so new that the survey freezes a moving target
 - A scope so broad the article becomes a list; a scope so narrow it is a field-journal review
 - Confusing "topic" (a label) with "animating question" (what the survey argues about the field)

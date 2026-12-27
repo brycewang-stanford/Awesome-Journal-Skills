@@ -67,7 +67,7 @@ before use, and confirm volatile process facts on rje.org.
 - Pin software and package versions (`requirements.txt`, recorded `ssc`/`net` versions, `renv.lock`)
 - One master script regenerating every table and figure (structural estimation can be slow — cache intermediate objects and document runtime)
 - Set and report random seeds for simulation, bootstrap, and starting values in non-convex structural optimization
-- **No official RJE data/code-deposit (replication-package) requirement was located — 待核实.** Build a clean package anyway; see `rje-replication-and-data-policy`.
+- **RJE encourages data sharing but states no data/code-deposit requirement** (Wiley Journal Finder and rje.org, read 2026-12-28). Build a clean package anyway; see `rje-replication-and-data-policy`.
 
 ## 6. Writing & references
 - Reference managers: Zotero, BibTeX/BibLaTeX, EndNote — set to **author-date** style with **no page numbers in in-text cites** and **no issue numbers** in journal references (RJE Style Guide)
@@ -77,11 +77,11 @@ before use, and confirm volatile process facts on rje.org.
 ## 7. Process & portal
 | Item | Note |
 |------|------|
-| Submission portal | **Wiley Research Exchange** — `wiley.atyponrex.com/journal/RAND` (mandatory since April 23, 2025; replaced Editorial Express / e-submit) |
-| Submission fee | **US$200 per article** (Wiley "For Authors" guidelines: paid via the journal's PayPal link before submitting, proof uploaded as "Supplementary Material Not for Review"; read via search-engine rendering 2026-11-24 because the Wiley page refuses automated access); **non-refundable as of January 1, 2026** (rje.org) — re-confirm in the portal |
+| Submission portal | **Wiley Research Exchange** — `wiley.atyponrex.com/journal/RAND` (all new submissions; those started before April 23, 2025 stay in Editorial Express) |
+| Submission fee | **US$200 per article** (Wiley "For Authors" guidelines: paid via the journal's PayPal link before submitting, proof uploaded as "Supplementary Material Not for Review"; read via search-engine rendering 2026-12-28 because the Wiley page refuses automated access); **non-refundable as of January 1, 2026** (rje.org) — re-confirm in the portal |
 | Page caps | Main text <=40 pp; appendices+refs <=10 pp; total <=50 pp; double-spaced |
 | Abstract | <=100 words |
-| Review | Editor screen → two anonymous referees → handling Editor |
+| Review | Editor screen → two anonymous referees → handling Editor; **single anonymized** (Wiley Journal Finder, read 2026-12-28) |
 | Publisher | RAND in partnership with **Wiley** |
 
 ## 8. Cautions

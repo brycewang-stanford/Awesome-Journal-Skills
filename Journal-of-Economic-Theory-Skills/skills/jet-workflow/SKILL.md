@@ -18,8 +18,8 @@ The *Journal of Economic Theory* is Elsevier's flagship general economic-theory 
 mechanism design, information economics, decision theory, game theory, matching, market design,
 political economy, finance and macro/monetary theory. Empirical, experimental, quantitative, or
 computational work is welcome **only when firmly grounded in theory**. House style is
-theorem-proof, typeset in LaTeX (Elsevier `elsarticle`). Review is **single anonymized
-(single-blind)** with a floor of **at least two referees** after an editor desk screen.
+theorem-proof, usually typeset in LaTeX (Elsevier `elsarticle` is a safe default). Review is **single anonymized
+(single-blind)** with **typically at least two referees** after an editor desk screen.
 
 ## Default order
 
@@ -42,7 +42,7 @@ jet-replication-and-data-policy (Option C data statement; reproducible computati
         ▼
 jet-review-process           (what single-anonymized refereeing expects)
         ▼
-jet-submission               (Editorial Manager preflight, .tex source, AI disclosure)
+jet-submission               (Editorial Manager preflight, editable .tex/Word source, AI disclosure)
         ▼
 jet-rebuttal                 (response letter on an R&R)
 ```

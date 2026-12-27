@@ -22,13 +22,14 @@ AOM author page, but the durable shape is:
    two pages. Tell the reader what theory cannot currently do and that this paper fixes it.
 2. **Theoretical development.** Constructs defined → assumptions → relationships +
    mechanisms → propositions (each earned by argument). This is the body and the bulk.
-3. **The conceptual model / figure** integrated where it clarifies the argument.
+3. **The conceptual model / figure** discussed where it clarifies the argument (in the file, AOM
+   wants tables and figures at the end, with an "Insert Figure 1 Here" note in the text).
 4. **Discussion.** Contribution (what's new, differentiated), boundary conditions, and
    implications for theory, future research, and practice.
 
 There is **no methods, results, or data section** — AMR is theory-only. The reasoning *is*
 the contribution, so make the *Why* vivid (Whetten, AMR 1989, DOI 10.5465/amr.1989.4308371);
-define constructs precisely and consistently (Suddaby, AMR 2010, DOI 10.5465/amr.2010.0419).
+define constructs precisely and consistently (Suddaby, AMR 2010, DOI 10.5465/amr.35.3.zok346).
 Exemplar to study for narrative: Oliver's "Strategic Responses to Institutional Processes"
 (AMR 1991, DOI 10.5465/amr.1991.4279002) — puzzle → typology → propositions → implications,
 no methods, no results.

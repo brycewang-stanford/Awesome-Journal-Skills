@@ -42,7 +42,8 @@ The editor's letter is the **priority signal**: it tells you which referee conce
 - [ ] Each "done" response cites the exact section/table/page and the new result
 - [ ] Decisive identification/robustness evidence quoted with numbers and SEs
 - [ ] Tone gracious and concrete; disagreements argued with evidence
-- [ ] Replication package updated to match the revised exhibits (`aeja-replication-package`)
+- [ ] Replication package updated to match the revised exhibits and submitted with the revision (`aeja-replication-package`)
+- [ ] Response letters to referees anonymized (AEA submission guidelines)
 - [ ] A short cover note to the editor summarizing how the binding concerns were resolved
 
 ## Worked vignette (illustrative)

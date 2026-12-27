@@ -19,8 +19,10 @@ JBES is run by a **rotating panel of Joint Editors with no single Editor-in-Chie
 Fan**, **Michael Kolesár**, and **Dacheng Xiu** per the official T&F search snippet. Practical
 consequence: unlike a single-Editor-in-Chief journal, **field fit and cover-letter targeting** matter,
 because a handling Joint Editor whose expertise matches your method is more likely to evaluate and route
-it well. Submission platform, review-anonymity model, and timelines are live-page checks; do not assert
-them from this pack alone.
+it well. Review is **double-anonymous**: the authors upload an anonymous PDF and a PDF with author details
+(JBES instructions, 2022 snapshot; ASA Style Guide, April 2025). The T&F journal page reports 15 days on
+average to a first decision, desk rejections included, 104 days to the first post-review decision, and a 14%
+acceptance rate (search rendering, 2026-12-27).
 
 ## What method referees scrutinize
 
@@ -37,15 +39,15 @@ discussion paper, which shapes how the contribution should be pitched.
 
 - [ ] Cover letter targets the method to a plausible handling Co-Editor's expertise
 - [ ] The three referee axes (validity / relevance / reproducibility) each addressed
-- [ ] No claims about platform, review-anonymity model, or timeline without checking live T&F instructions
+- [ ] Anonymous version checked for names, affiliations, acknowledgments and funding
 - [ ] Considered whether the paper fits the discussion-paper format
 - [ ] ASA editorial/ethics norms (not AEA Data Editor norms) assumed
 
 ## Anti-patterns
 
 - Assuming a single Editor-in-Chief and writing a generic cover letter
-- Asserting a blinding model or timeline the official page does not confirm
-- Submitting strong theory with no application (or vice versa) to a methods-with-empirics journal
+- Treating the review as single-blind; JBES is double-anonymous
+- Submitting theory with no clear empirical relevance, or an application with no methodological novelty, to a methods-with-empirics journal
 - Expecting an AEA-style mandatory pre-publication replication check; JBES follows ASA policy
 
 
@@ -55,7 +57,7 @@ Run this as a concrete capability pass. First lock the statistical estimand, ide
 
 - **Primary move:** Turn likely reviewer objections into a ledger with response evidence, manuscript location, and the decision-maker who must be convinced first.
 - **Decision ledger:** return `claim / evidence / blocker / next edit` rows so the next pass can patch the manuscript directly.
-- **Sibling comparison:** compare against Journal of Econometrics for theory-heavy methods, Econometric Theory for proof-first work, Quantitative Economics for economics-theory methods; if the neighboring outlet has the stronger audience claim, recommend re-routing before polishing.
+- **Sibling comparison:** compare against Journal of Econometrics for theory-heavy methods, Econometric Theory for proof-first work, Quantitative Economics for quantitative and computational economics; if the neighboring outlet has the stronger audience claim, recommend re-routing before polishing.
 - **Verification floor:** before submission-ready advice, re-open `resources/official-source-map.md` for volatile rules and name the one unresolved fact that could change the recommendation.
 
 ## Output format
@@ -63,7 +65,7 @@ Run this as a concrete capability pass. First lock the statistical estimand, ide
 ```
 【Editor model】multi-Co-Editor; targeted handling editor: ...
 【Three axes】validity / relevance / reproducibility addressed? [Y/N each]
-【Live-page items】platform / review model / timeline checked if relevant? [Y/N]
+【Anonymity】anonymous PDF + PDF with author details ready? [Y/N]
 【Discussion paper?】plausible fit considered? [Y/N]
 【Next step】jbes-submission
 ```

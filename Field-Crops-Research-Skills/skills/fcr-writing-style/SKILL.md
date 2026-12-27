@@ -16,7 +16,7 @@ generating claims.
 - Drafting the introduction, results, or discussion, or doing a final polish
 - Writing the **abstract** (≤ 400 words) and the **highlights** (3–5 bullets)
 - Tightening a verbose results or discussion section
-- Aligning citations and units to the Elsevier/FCR style before submission
+- Making citations and units consistent before submission
 
 ## Structure & section discipline
 

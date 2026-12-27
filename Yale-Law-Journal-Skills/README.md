@@ -43,8 +43,8 @@ YLJ's constraints differ from a peer-reviewed journal and even from other law re
 | Disclosures | One supplementary **[TITLE]_DISCLOSURES** file: conflicts, data, IRB, **AI use** | Prepare it before upload; empirical data go to YLJ's Dataverse within 48 hours |
 | Online companion | **YLJ Forum** (since 2005; relaunched 2014) | Short, timely pieces and responses go online |
 
-Volatile specifics (exact caps per volume, fee, season dates, portal mechanics) change — items not
-directly confirmed are marked **待核实** in [`resources/official-source-map.md`](resources/official-source-map.md).
+Volatile specifics (exact caps per volume, fee, season dates, portal mechanics) change — what
+YLJ's pages state, and what they leave unstated, is recorded with dates in [`resources/official-source-map.md`](resources/official-source-map.md).
 **Verify on the official journal page.**
 
 ### Publication tracks
@@ -142,7 +142,7 @@ recent YLJ article, route to `ylj-revision-and-editing` for the **Forum** path.
 ### Resources
 
 - [`resources/external_tools.md`](resources/external_tools.md) — legal-research databases (Westlaw / Lexis / HeinOnline / SSRN / CourtListener / Congress.gov / govinfo) + Bluebook and cite-checking tooling
-- [`resources/official-source-map.md`](resources/official-source-map.md) — official YLJ URLs behind every fact, with 待核实 markers on unverified items
+- [`resources/official-source-map.md`](resources/official-source-map.md) — official YLJ URLs behind every fact, with a note where YLJ's pages are silent
 - [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) — a before→after YLJ introduction (fictional, illustrative)
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) — real, web-verified YLJ pieces by contribution type, with a sibling-review guardrail
 
@@ -152,7 +152,7 @@ recent YLJ article, route to `ylj-revision-and-editing` for the **Forum** path.
 
 - It does not write a submittable manuscript for you
 - It does not simulate any specific student editor's or committee's taste
-- It does not assert volatile metadata (exact caps per volume, fee, season dates, portal mechanics) — verify on the official page; unverified items are marked 待核实
+- It does not guarantee volatile metadata (exact caps per volume, fee, season dates, portal mechanics) — the dated values here must be re-checked on the official page
 - It does not decide whether your claim is of general significance — that is the author's call
 - It does not give legal advice; it is a scholarship-craft toolkit
 

@@ -33,7 +33,7 @@ the self-check question before claiming your paper is "NeurIPS-shaped." Model yo
 
 ### A new architecture/model that reframes a task (general method)
 
-- **Vaswani, Shazeer, Parmar, Uszkoreit, Jones, Gomez, Kaiser & Polosukhin, "Attention Is All You Need," NeurIPS 2017.**
+- **Vaswani, Shazeer, Parmar, Uszkoreit, Jones, Gomez, Kaiser & Polosukhin, "Attention Is All You Need," NIPS 2017.**
   Verified: `proceedings.neurips.cc/paper/2017/hash/3f5ee243547dee91fbd053c1c4a845aa-Abstract.html`.
   - **Why it is an exemplar:** replaces an entire modeling paradigm (recurrence/convolution for
     sequence transduction) with a single mechanism (self-attention), and the contribution is the

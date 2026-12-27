@@ -14,7 +14,7 @@ description: Use when building the exhibits for a Journal of Consumer Research (
 
 ## Remember the JCR page-counting convention
 
-JCR caps the manuscript at **60 double-spaced pages**, and crucially **tables and figures are embedded and count toward that cap** (the cap covers title, abstract, main text with tables/figures embedded, appendices, and references). So exhibits are not "free" the way they are at venues that exclude them — design them to **earn their space**. Move overflow stimuli, full instruments, additional study tables, and supplementary plots to the **web appendix** (max 40 MB), which is distinct from a manuscript appendix and does **not** count toward the cap.
+JCR caps the manuscript at **60 double-spaced pages**, and crucially **tables and figures are embedded and count toward that cap** (the cap covers title, Consumer Relevance and Contribution Statement, abstract and keywords, main text with tables/figures embedded, Data and Materials Availability Statement, appendices, and references). So exhibits are not "free" the way they are at venues that exclude them — design them to **earn their space**. Move overflow stimuli, full instruments, additional study tables, and supplementary plots to the **web appendix** (max 40 MB), which is distinct from a manuscript appendix and does **not** count toward the cap.
 
 ## Exhibits for the experimental package
 

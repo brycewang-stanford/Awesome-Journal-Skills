@@ -6,7 +6,8 @@ anonymization, open-science and Research Transparency Statement requirements, AI
 Editor-in-Chief **re-verified 2026-11-24** against the live APS pages (submission guidelines,
 Manuscript Structure page, badges page, editorial-board page and APS editorial policies), all read
 directly with `curl` (the SAGE author-instructions page still returns a Cloudflare challenge). Changes
-found on 2026-11-24 are listed under "Re-verification 2026-11-24" below. Re-verify volatile items (editor, word/format
+found on 2026-11-24 are listed under "Re-verification 2026-11-24" below. The same APS pages were read
+again on **2026-12-28**: limits, article types and editor unchanged, details added below. Re-verify volatile items (editor, word/format
 rules, open-science requirements, accepted manuscript types) on the official page before relying on
 them — journal policies change, and Psychological Science substantially revised its open-science
 requirements effective 1 January 2024.
@@ -93,6 +94,18 @@ requirements effective 1 January 2024.
   acknowledgments + appendices), Method/Results excluded (≤ ~2,500 words advised), 150-word abstract,
   ~40 references, article types, anonymized initial review, Manuscript Central portal, EiC Vazire.
 
+## Re-read 2026-12-28 (submission guidelines; details added)
+
+- **Registered Report with Existing Data** is open only to authors who "have not yet had access to the data"
+  (bias-control level 4; the statement reports level 4 or 5). Levels 2-3 are considered only in exceptional
+  cases, after a pre-submission inquiry.
+- **Meta-analyses** and other forms of evidence synthesis are "typically not considered".
+- **Exhibit placement:** accepted manuscripts must embed figures near their discussion; "for initial
+  submissions, tables and figures may be placed at the end of the manuscript". The Manuscript Structure page
+  says figures should be embedded in original submissions too; the pack follows the submission guidelines.
+- **Review tiers:** usually at least two editorial-team members read first, then external review, then
+  conditional acceptance followed by STAR transparency and computational-reproducibility checks.
+
 ## Live-check / 需复核 items
 
 - **Editorial term**: **Simine Vazire** (University of Melbourne) is confirmed as Editor-in-Chief on the
@@ -124,10 +137,11 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     "keywords_required": {"value": true, "source": "https://www.psychologicalscience.org/publications/ms-structure-guidelines"},
     "references_max": {"value": 40, "soft": true, "source": "https://www.psychologicalscience.org/publications/psychological_science/ps-submissions", "note": "Research Articles; 'not a hard-and-fast limit'. Commentaries/Replies: 20"},
     "review_mode": {"value": "double-blind", "source": "https://www.psychologicalscience.org/publications/psychological_science/ps-submissions", "note": "for initial review manuscripts must be anonymized as to authors and originating institutions; an anonymized version is uploaded"},
+    "blind_acknowledgments": {"value": "funding-without-institution", "source": "https://www.psychologicalscience.org/publications/psychological_science/ps-submissions", "note": "the Research Transparency Statement, with its Funding line, is a section of the manuscript, and the version for initial review must be anonymized 'as to authors and originating institutions'. The page does not say separately how to word grants there"},
     "required_statements": {"value": ["data_availability", "code_availability", "conflict_of_interest", "funding", "ai_use_disclosure", "ethics_approval", "keywords"], "source": "https://www.psychologicalscience.org/publications/psychological_science/ps-submissions", "note": "all inside the single Research Transparency Statement required for every empirical manuscript (preregistration, materials, data, analysis scripts, conflicts of interest, funding, artificial intelligence, ethics), placed between the Introduction and the Methods per the submission guidelines (the Manuscript Structure page says between Abstract and Introduction)"},
     "conditional_statements": {"value": ["reporting_guideline"], "source": "https://www.psychologicalscience.org/publications/psychological_science/ps-submissions", "note": "online samples: Method statement on preventing/detecting automated or AI-generated responses; ML studies: REFORMS checklist; neuroimaging: OHBM reporting checklists"},
     "reference_style": {"value": "APA Publication Manual, 7th edition", "source": "https://www.psychologicalscience.org/publications/psychological_science/ps-submissions"},
-    "file_format": {"value": ".doc, .docx, .rtf, .pdf or .tex (with a PDF conversion); tables and figures embedded", "source": "https://www.psychologicalscience.org/publications/psychological_science/ps-submissions"},
+    "file_format": {"value": ".doc, .docx, .rtf, .pdf or .tex (with a PDF conversion); tables and figures embedded (may sit at the end at initial submission)", "source": "https://www.psychologicalscience.org/publications/psychological_science/ps-submissions"},
     "portal": {"value": "http://mc.manuscriptcentral.com/psci", "source": "https://www.psychologicalscience.org/publications/psychological_science/ps-submissions"},
     "data_code_policy": {"value": "since 1 January 2024: open data, materials and analysis scripts required in a trusted repository at submission, with case-by-case exemptions justified in the Research Transparency Statement; persistent identifiers; limits on transparency are a factor in editorial decisions", "source": "https://www.psychologicalscience.org/publications/psychological_science/ps-submissions"},
     "llm_policy": {"value": "disclose any AI use in the research or manuscript in the Research Transparency Statement (editors judge appropriateness); AI cannot be an author", "source": "https://www.psychologicalscience.org/publications/psychological_science/ps-submissions"},

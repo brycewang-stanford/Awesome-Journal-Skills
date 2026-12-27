@@ -1,6 +1,6 @@
 ---
 name: ceq-abstract-english
-description: Use when writing or polishing the English abstract and contribution statement for a 《经济学(季刊)》 (China Economic Quarterly, CEQ) manuscript — producing a tight English abstract (≤ ~100 words per the journal's guideline) that reads to a field economist and benchmarks the contribution against specific papers. Use at the polish stage, after identification and results are final.
+description: Use when writing or polishing the English abstract and contribution statement for a 《经济学(季刊)》 (China Economic Quarterly, CEQ) manuscript — producing a tight English abstract (≤ 100 words per the journal's guideline) that reads to a field economist and benchmarks the contribution against specific papers. Use at the polish stage, after identification and results are final.
 ---
 
 # 英文摘要与贡献陈述（ceq-abstract-english）
@@ -13,9 +13,9 @@ description: Use when writing or polishing the English abstract and contribution
 
 ## 为什么重要
 
-CEQ 很多读者**只读英文摘要 + 图**（见 `ceq-figures`）。英文摘要 = 你的门面。它必须让 field 经济学家在 100 词内看懂：**问什么、怎么识别、发现什么、相对谁是新的**。CEQ 规范：英文摘要不超过约 100 个单词，三个中英文关键词，三个 JEL 号（详见 `resources/journal-profile.md`）。
+CEQ 很多读者**只读英文摘要 + 图**（见 `ceq-figures`）。英文摘要 = 你的门面。它必须让 field 经济学家在 100 词内看懂：**问什么、怎么识别、发现什么、相对谁是新的**。CEQ 规范：英文摘要不超过 100 个单词，三个中英文关键词，三个 JEL 号（详见 `resources/journal-profile.md`）。
 
-## 五句法（控制在 ~100 词）
+## 五句法（控制在 100 词以内）
 
 1. **问题**：研究的因果问题（一句，去本土包装）。
 2. **设计**：识别来源（"Using the staggered rollout of …, we …"）。
@@ -42,7 +42,7 @@ CEQ 很多读者**只读英文摘要 + 图**（见 `ceq-figures`）。英文摘�
 
 ## 自检清单
 
-- [ ] 英文摘要 ≤ ~100 词（按官网规范复核）
+- [ ] 英文摘要 ≤ 100 词（按官网规范复核）
 - [ ] 五要素齐：问题/设计/发现/机制/贡献
 - [ ] 主结果量化、带单位与方向
 - [ ] 贡献对标具体文献，无 "enrich/fill the gap" 套话
@@ -58,7 +58,7 @@ CEQ 很多读者**只读英文摘要 + 图**（见 `ceq-figures`）。英文摘�
 
 ## CEQ 英文摘要的诊断—修法表
 
-CEQ 不少读者只读英文摘要+图，摘要是国际索引里的门面。下表把常见症状映射到 field 可读的修法。词数与关键词/JEL 数量以编辑部最新稿约为准（现行约 ≤100 词、3 关键词、3 JEL）。
+CEQ 不少读者只读英文摘要+图，摘要是国际索引里的门面。下表把常见症状映射到 field 可读的修法。词数与关键词/JEL 数量以编辑部最新稿约为准（现行 ≤100 词、3 关键词、3 JEL）。
 
 | 症状 | field 审稿人反应 | 修法 |
 |------|------------------|------|
@@ -66,7 +66,7 @@ CEQ 不少读者只读英文摘要+图，摘要是国际索引里的门面。下
 | 通篇 significant 无数字 | "效应多大？" | 量化主结果带单位与方向 |
 | 罗列方法不说识别 | "因果凭什么？" | 一句点明外生变异来源 |
 | 贡献=enrich/fill gap | "相对谁新？" | 对标具体文献写差异 |
-| 超 ~100 词 | 超规、信息冗余 | 删机制以外的修饰，压回限额 |
+| 超 100 词 | 超规、信息冗余 | 删机制以外的修饰，压回限额 |
 
 ## 微型走查：把中式直译改成 field 摘要
 

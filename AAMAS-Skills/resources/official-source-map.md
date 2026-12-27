@@ -3,6 +3,8 @@
 Access date: 2026-07-09. AAMAS 2027 call, submission instructions, Q&A, Findings, reciprocal
 reviewer, reviewer, AAAI-track, Blue Sky, demonstration and organisation pages
 **re-verified 2026-12-27** by direct fetch; AAMAS 2026 pages re-read the same day in Wayback Machine snapshots.
+Home, main-track call, instructions, Q&A, Findings, reviewer, AAAI-track, Blue Sky, calls index and
+attendance pages **re-verified 2026-12-28** by direct fetch.
 
 This map records the official sources used for AAMAS-specific facts in this pack. AAMAS is
 organized by the International Foundation for Autonomous Agents and Multiagent Systems
@@ -101,8 +103,11 @@ found. The rules below are AAMAS 2027 rules unless labelled 2026. Do not project
   of description, one of references, one of technical requirements) and a video of at most 5
   minutes; **not** double-blind. Student projects attach a supervisor endorsement note, which is
   outside the page limit.
+- **Doctoral Consortium** (home page, read 2026-12-28): abstract
+  31 December 2026; submission 8 January 2027; notification 1 February; camera-ready 11 February
+  2027. **Competition proposals** were due 5 December 2026, with notification on 24 December.
 - **JAAMAS track.** The organisation page names a JAAMAS Track Chair (Paolo Turrini), but no
-  2027 call or date was on the Calls page on 2026-12-27.
+  2027 call or date was on the Calls page on 2026-12-28.
 - **Chairs.** General Chairs William Yeoh and Neil Yorke-Smith; Programme Chairs Matteo Baldoni
   and Fei Fang.
 
@@ -131,18 +136,23 @@ found. The rules below are AAMAS 2027 rules unless labelled 2026. Do not project
 - "Blue Sky papers are at most 4 pages including references" was wrong for both cycles:
   references are extra.
 - AAMAS 2026 camera-ready was February 18, 2026, not February 11, 2026.
-- AAMAS 2027 host city, dates, deadlines, limits and track list, previously 待核实, are settled.
+- AAMAS 2027 host city, dates, deadlines, limits and track list, previously unverified, are settled.
 
-## 待核实 (looked for on 2026-12-27, not settled)
+## Not stated on the AAMAS 2027 pages (read 2026-12-28; recheck each cycle)
 
-- Whether AAMAS 2027 reviews are made public. The 2026 instructions said so for accepted papers; the
-  2027 pages read do not say either way.
-- AAMAS 2027 camera-ready page budget and form mechanics: no camera-ready instructions page was
-  linked from the site.
-- AAMAS 2027 JAAMAS track call and dates.
-- Whether a rebuttal may contain new results: the 2027 pages give the rebuttal dates but no such rule.
-- Any reproducibility-checklist field: reproducibility is a stated review criterion, but no checklist
-  is mentioned on the pages read.
+- **Public reviews:** the [instructions](https://warwick.ac.uk/fac/sci/dcs/aamas2027/guidelines-and-policies/instructions/),
+  [Q&A](https://warwick.ac.uk/fac/sci/dcs/aamas2027/guidelines-and-policies/qa/) and [main-track call](https://warwick.ac.uk/fac/sci/dcs/aamas2027/calls/call-for-main-track/) do not
+  say whether reviews become public. The 2026 instructions said so for accepted papers.
+- **Camera-ready page budget and forms:** only the date (25 January 2027) is given, plus the rule that
+  supplementary material must be referenced in the camera-ready.
+- **JAAMAS track:** a track chair is named, but the calls index and the home-page dates list carry no
+  2027 call or date.
+- **New results in a rebuttal:** the pages give the rebuttal dates and no rule on content.
+- **Reproducibility checklist:** none is mentioned; reproducibility is a review criterion only.
+
+**Conflict inside the site.** The reviewer guidelines say "8 pages, excluding references and
+appendices"; the Q&A says an appendix in the main paper counts toward the 8 pages, and the instructions allow
+extra pages for bibliographic references only. Follow the Q&A and the instructions.
 
 ## Organization and fee model
 
@@ -169,7 +179,7 @@ python3 tools/venue_rules.py --check fails if the two disagree.
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "AAMAS 2027",
-  "verified": "2026-12-27",
+  "verified": "2026-12-28",
   "rules": {
     "main_text_pages_max": {"value": 8, "source": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/guidelines-and-policies/instructions/", "note": "AAMAS 2027 main track (submission closed 8 October 2026; no 2028 call yet); reference-only pages are extra, but an appendix inside the PDF counts toward the 8 pages; Blue Sky is 4 pages plus references"},
     "page_limit_includes_references": {"value": false, "source": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/guidelines-and-policies/instructions/"},

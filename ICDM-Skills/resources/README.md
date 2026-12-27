@@ -11,7 +11,7 @@ any econometrics kit.
 | --- | --- |
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | See a before-to-after abstract/introduction rewrite into the ICDM first-page arc for a data-mining methods paper. Illustrative fictional paper; no policy invented. |
 | [`exemplars/library.md`](exemplars/library.md) | Benchmark against real ICDM papers verified through the IEEE ICDM 10-Year Highest-Impact Award roster, and avoid KDD/CIKM/WSDM/SDM misattribution. |
-| [`official-source-map.md`](official-source-map.md) | Confirm current-edition ICDM track calls, review model, format, and policy sources before giving submission-ready advice. Includes the access-method note and the 待核实 register. |
+| [`official-source-map.md`](official-source-map.md) | Confirm current-edition ICDM track calls, review model, format, and policy sources before giving submission-ready advice. Includes the access-method note and the open-items register. |
 | [`external_tools.md`](external_tools.md) | Open official track calls, IEEE Xplore proceedings, the awards site, and dblp. |
 | [`code/README.md`](code/README.md) | Use the shared ML-conference reproducibility kit: experiment matrix, artifact checklist, and a dependency-free smoke checker for anonymous reproduction packages. This is not an econometrics kit. |
 

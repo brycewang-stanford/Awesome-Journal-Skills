@@ -62,10 +62,10 @@ missed registration can forfeit the paper slot even if the PDF is ready. For HPC
 | Trigger | Severity at HPCA | Repair window |
 |---|---|---|
 | Missed registration step | Lost paper slot | None after the cutoff |
-| Overlength main text | Desk reject | None after the deadline |
-| Template tampering | Desk reject or chair flag | None |
+| Overlength main text | Breaks the 11-page rule; assume rejection | None after the deadline |
+| Template tampering | Breaks the format rules; assume a chair flag | None |
 | Reference omits authors | Reject per CFP | Only before the deadline |
-| Identity leak in PDF or artifact link | Desk reject | None |
+| Identity leak in PDF or artifact link | Breaks double-blind; assume rejection | None |
 | Missing AI-use disclosure or "AI use" appendix | Policy flag | Fixable before the deadline |
 
 ## Final-week sequence for a simulation-plus-silicon paper

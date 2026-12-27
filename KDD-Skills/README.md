@@ -23,7 +23,7 @@ Official basis re-verified on **2026-12-27**: the KDD 2027 site (August 1-5, 202
 San Jose McEnery Convention Center, San Jose, USA), the KDD 2027 Research, ADS,
 Datasets & Benchmarks and AI for Sciences track CFPs for the open **Second Cycle**, the
 KDD 2027 FAQ, artifact-badging call and organizing committee, and the ACM Digital Library proceedings record (KDD 2026 pages were first
-read on 2026-07-08 and are kept as history). The exact source map, including every
+read on 2026-07-08 and are kept as history). The exact source map, including the items to recheck and the one
 fact left 待核实, is in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
@@ -33,7 +33,7 @@ fact left 待核实, is in
 |---|---|---|
 | Edition | KDD 2027, Aug 1-5, 2027, San Jose McEnery Convention Center, San Jose, USA (KDD 2026 met Aug 9-13, 2026 in Jeju) | Per edition |
 | Cycles | **Cycle 2 (open): abstract 2027-01-18, paper 2027-01-25**, rebuttal 2027-03-22 to 04-04, notification 2027-05-03, camera-ready 2027-05-17, all end-of-day AoE; Cycle 1 (closed): abstract 2026-07-19, paper 2026-07-26, notification 2026-11-14 | Per cycle |
-| Submission format | ACM double-column, `\documentclass[sigconf,anonymous,review]{acmart}`, up to 8 content pages + refs + optional appendix with no page limit; Research double-blind, ADS / D&B / AI4Sciences single-blind | Per cycle |
+| Submission format | ACM double-column, `\documentclass[sigconf,anonymous,review]{acmart}`, up to 8 content pages + refs + optional appendix with no page limit; Research double-blind, ADS / D&B / AI4Sciences single-blind (drop `anonymous`) | Per cycle |
 | Per-author cap (Cycle 2) | Research **5** (was 7 in Cycle 1; **1** for authors never published at a top-tier venue), ADS 5, AI for Sciences 4, Datasets & Benchmarks 2 | Per cycle |
 | Proceedings budget | 12 pages total: 9 content + up to 3 for references and appendix | Per cycle |
 | ADS gate | Quantified post-launch performance required; absence = desk reject | Per cycle |
@@ -42,8 +42,8 @@ fact left 待核实, is in
 | Platform | OpenReview, complete profiles for all authors (5-year affiliations, DBLP, ORCID, ...) | Per cycle |
 | Publication | ACM DL; no APC from ACM Open institutions, otherwise 2027 subsidized APC USD 500 (ACM/SIG member) / USD 750 (non-member) unless waived | Per year |
 
-The Blue Sky call, registration fees, and other unverifiable items are explicitly
-flagged 待核实 in the source map rather than guessed.
+The Blue Sky call and registration fees are not posted (checked 2026-12-28); the source
+map lists these and the other items to recheck rather than guessing.
 
 ## Skills
 
@@ -102,7 +102,7 @@ Review phase and after:
 ## Resources
 
 - [`resources/official-source-map.md`](resources/official-source-map.md) — every
-  official URL with access date, the verified-facts list, and the 待核实 register.
+  official URL with access date, the verified-facts list, and the recheck and 待核实 lists.
 - [`resources/external_tools.md`](resources/external_tools.md) — track CFPs,
   OpenReview groups, ACM DL links, and per-cycle author checks.
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) — DOI-verified
@@ -159,7 +159,7 @@ with a structured output format so results compose across skills.
   between cycles.
 - Before deadline-sensitive advice, reopen the **track-specific** CFP for the
   **named cycle** — "the KDD CFP" is ambiguous at this venue by construction.
-- Facts marked 待核实 in the source map (Blue Sky call, registration fees) must be
-  verified live before being stated to an author as fact.
+- Items on the source map's recheck list (Blue Sky call, registration fees) must be
+  checked live before being stated to an author as fact.
 - If a CFP page and an OpenReview announcement disagree, prefer the newer OpenReview
   instruction or direct chair communication, and record the conflict.

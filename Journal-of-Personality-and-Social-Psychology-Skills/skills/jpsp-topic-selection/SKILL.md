@@ -26,13 +26,15 @@ cause of a desk re-route or rejection — each section is edited separately.
 
 > Borderline cases (e.g., self-regulation, identity, culture) can fit more than one section. Decide by
 > the **theoretical question** the paper answers, name the section in the cover letter, and confirm the
-> live per-section remit (待核实 on exact wording).
+> live per-section remit (re-check the exact wording).
 
 ## Step 2 — Test JPSP-scale fit
 
 1. **Theoretical contribution.** New theory + evidence; using theory to explain a new phenomenon;
    novel connections between theories; a new mechanism; conditions/moderators that reconcile
    conflicting findings; a new construct shown to matter. A lone "X affects Y" effect is not enough.
+   ASC also accepts a major **empirical discovery** shown with rigorous methods and evidence of the
+   psychological processes behind it.
 2. **Generative.** Does it open questions, not just close one? JPSP papers seed literatures.
 3. **Multi-study capable.** Can the idea sustain **several related studies** converging on the claim?
    If it is inherently one study, JPSP is likely the wrong format.
@@ -47,7 +49,7 @@ cause of a desk re-route or rejection — each section is edited separately.
 
 ## Borderline routing: when two sections both seem to fit
 
-The most common section-choice errors at JPSP. Decide by the **theoretical question**, name the section in the cover letter, and confirm live remits against the submission guidelines (待核实).
+The most common section-choice errors at JPSP. Decide by the **theoretical question**, name the section in the cover letter, and confirm live remits against the submission guidelines.
 
 | If the paper is about… | Tempting wrong call | Decide by |
 |------------------------|---------------------|-----------|

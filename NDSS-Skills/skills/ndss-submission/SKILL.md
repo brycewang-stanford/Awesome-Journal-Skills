@@ -15,7 +15,7 @@ next cycle's own site on its call rather than assuming the URL pattern.
 Deadlines are **11:59 PM Anywhere-on-Earth (UTC-12)** — the most forgiving timezone, which
 is exactly why missing it is unforgivable. NDSS 2027 papers were due **May 6, 2026**
 (summer) and **August 19, 2026** (fall); both cycles have closed and the NDSS 2028 call was
-not yet published on 2026-11-24.
+not yet published on 2026-12-28.
 Upload a complete candidate PDF a day early; HotCRP allows revision until the deadline, and
 a placeholder in the system beats a perfect PDF stuck in a build error at 11:58.
 
@@ -64,9 +64,9 @@ Abstract, title, topics, and conflicts steer reviewer assignment — treat them 
 not paperwork. The abstract in the form must match the PDF verbatim (mismatches surface at
 Round 1 and read as sloppiness). Declare conflicts by the CFP's definition, completely: a
 missed conflict discovered later taints the review; an invented one to dodge a feared
-reviewer is misconduct. List every coauthor with correct emails at submission — quiet
-author-list edits after the deadline are a chairs-permission matter at security venues,
-not an author right.
+reviewer is misconduct. List every coauthor with correct emails at submission — the CFP
+allows no added author after the deadline for any reason, and any other author-list change
+under review needs the Program Chairs' approval.
 
 ## Final 48 hours, in order
 

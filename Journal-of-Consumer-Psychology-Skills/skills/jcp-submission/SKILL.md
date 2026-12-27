@@ -42,10 +42,10 @@ description: Use when running the final pre-submission preflight for a Journal o
 
 ### Open science & disclosures
 - [ ] Pre-registration links included where studies were registered; deviations described
-- [ ] **Data + materials + analysis code** deposited (OSF / ResearchBox / repository) with a review-accessible (anonymized) link
+- [ ] **Data + materials + analysis code** deposited with a review-accessible (anonymized) link: ResearchBox, or a Dataverse that offers anonymous preview URLs; OSF only for a project you already have (no new OSF projects since 2026-11-16, and all become read-only after 2027-02-19, https://www.cos.io/osf-changes, read 2026-12-28)
 - [ ] All conditions and measures disclosed; sample-size determination and exclusion rules stated
 - [ ] Ethics/IRB certification; conflicts of interest (write "Conflicts of interest: none" if none); funding, including a statement if there was none; who collected and analyzed the data
-- [ ] Confirmed the paper is not under review elsewhere; AI not listed as an author
+- [ ] Confirmed the paper is not under review elsewhere; AI not listed as an author, and AI use disclosed in the Acknowledgments, Methods, or figure captions as [Wiley's AI guidelines](https://www.wiley.com/en-us/publish/article/ai-guidelines/) require
 
 ## Automated preflight (run this first)
 

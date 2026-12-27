@@ -1,6 +1,6 @@
 ---
 name: itcs-reproducibility
-description: Use to make an ITCS paper's mathematics independently checkable — complete proofs of every central claim, self-contained definitions, pinned dependencies on prior results, and a matching full version on arXiv/ECCC/ePrint — the pure-theory analogue of a reproducibility package.
+description: Use when making an ITCS paper's mathematics independently checkable — complete proofs of every central claim, self-contained definitions, pinned dependencies on prior results, and a matching full version on arXiv/ECCC/ePrint — the pure-theory analogue of a reproducibility package.
 ---
 
 # ITCS Reproducibility
@@ -8,8 +8,8 @@ description: Use to make an ITCS paper's mathematics independently checkable —
 "Reproducibility" at a pure-theory venue means one thing: **a competent, skeptical reader can
 verify every central claim from the paper alone.** There is no code to rerun and no dataset to
 re-mine — the analogue of a reproducibility package is a **complete, self-contained, correctly
-attributed proof**. ITCS makes this concrete in its call: submissions must include **complete
-proofs of all central claims** (in an appendix if needed). This skill is the discipline that
+attributed proof**. ITCS makes this concrete in its call: submissions should include "**clear
+proofs of all central claims**" (in an appendix if needed). This skill is the discipline that
 makes the mathematics checkable, which — since ITCS has **no rebuttal** — is also your only
 defense against a reviewer who gets stuck.
 

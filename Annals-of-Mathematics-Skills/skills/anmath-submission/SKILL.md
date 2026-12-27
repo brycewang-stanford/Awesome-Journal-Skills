@@ -89,8 +89,9 @@ description: Use when running the final pre-submission preflight for an Annals o
   encouraged and BibTeX preferred; the `aomart` class is optional.
 - Holiday notice on the portal (read 2026-12-27): the office is closed until **4 January 2027**; please
   send no status queries before 31 January 2027.
-- The portal warns that manuscripts generated largely by AI, or claiming major open problems without
-  valid new methods, can lead to limits on an author's ability to submit.
+- The portal warns that repeated out-of-scope or substandard submissions, including manuscripts
+  generated largely by AI or claiming major open problems without valid new methods, can lead to
+  limits on an author's ability to submit.
 - Be prepared for a long review — allow a year or more as a planning assumption; the journal states no timeline.
 - Keep the exact submitted source under version control for later `latexdiff` revisions.
 

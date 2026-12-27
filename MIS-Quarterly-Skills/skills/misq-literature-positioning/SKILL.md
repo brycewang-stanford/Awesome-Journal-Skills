@@ -29,7 +29,7 @@ The positioning must make clear the IT artifact is theorized, not incidental. If
 | **JMIS** | Management of IS, often technical/economic | Management-of-IT and technical-economic papers |
 | **JAIS** | AIS flagship, theory-forward, methodologically diverse | Theory-heavy or methodologically novel IS work |
 
-(Confirm current scopes; venue emphases shift — treat boundaries as 待核实.)
+(Confirm current scopes; venue emphases shift — this table is the pack's reading, not a rule stated by the journals.)
 
 ## Position against the reference disciplines
 

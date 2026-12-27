@@ -24,8 +24,8 @@ Principles、Conference Committee 与 IJCAI COI policy。精确来源见
   与日志整理成可复现证据。
 - `ijcai-reproducibility`：按 convincing / credible / irreproducible 口径补强理论、
   算法、数据集与计算实验。
-- `ijcai-supplementary`：整理 Technical Appendix、ZIP 与 Resubmission File，控制截止、
-  格式、大小与匿名风险。
+- `ijcai-supplementary`：整理 Technical Appendix、ZIP 与 Resubmission File（2026 年要求，2027 年官方页面
+  未要求），控制截止、格式、大小与匿名风险。
 - `ijcai-review-process`：解释 Phase 1 summary reject、完整评审、PC/SPC/AC 角色、
   ethics、保密与 COI。
 - `ijcai-writing-style`：压缩 7 页正文，强化 broad AI significance、自洽表述、匿名写法、

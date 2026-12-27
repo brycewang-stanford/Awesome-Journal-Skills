@@ -16,10 +16,10 @@ description: Use to finalize Science display items — panel/word budget, column
 
 Design figures to render at final print width without rescaling text:
 
-- **1 column** ≈ 5.5 cm wide
-- **2 columns** ≈ 12 cm wide
-- **Full page** ≈ 18 cm wide
-- Minimum font in the final figure: **~6 pt** (sans-serif, e.g., Helvetica/Arial). Text must stay legible after reduction.
+- **1 column** = 5.7 cm wide
+- **2 columns** = 12.1 cm wide
+- **3 columns** = 18.4 cm wide
+- Font in the final figure: *Science* asks for **about 7 pt** after reduction and never below **5 pt** (sans-serif, Helvetica preferred). This pack uses **≥6 pt** as its check.
 - Line weights ≥ 0.5 pt; avoid hairlines that vanish in print.
 
 ## Show the data, not just the summary
@@ -66,7 +66,7 @@ Use this as a second-pass capability check. First lock the broad discovery claim
 
 ```
 【Item count】 N (budget: standard 3–5 / extended ≤6) → ok / over
-【Sizing】 designed at 5.5 / 12 / 18 cm? fonts ≥6 pt? yes/no
+【Sizing】 designed at 5.7 / 12.1 / 18.4 cm? fonts ≥6 pt? yes/no
 【Data shown】 points + n + defined error bars? yes/no
 【Colorblind-safe】 yes/no (palette used)
 【Integrity】 scale bars / uncropped blots in SM / source data kept? yes/no

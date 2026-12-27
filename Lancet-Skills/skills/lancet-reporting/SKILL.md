@@ -14,12 +14,12 @@ description: Use to select and apply the correct EQUATOR reporting guideline for
 
 ## Pick the guideline by study type (via EQUATOR)
 
-The Lancet requires the appropriate [EQUATOR Network](https://www.equator-network.org/) reporting guideline and a completed checklist on submission.
+The Lancet requires reports to conform to the appropriate [EQUATOR Network](https://www.equator-network.org/) reporting guideline; submit the completed checklist with the paper.
 
-| Study type | Guideline | Mandatory diagram |
+| Study type | Guideline | Diagram |
 |------------|-----------|-------------------|
 | Randomized controlled trial | **[CONSORT](https://www.consort-spirit.org/)** (+ extensions: cluster, non-inferiority, pragmatic, harms, PRO) | **CONSORT flow diagram** (enrollment → allocation → follow-up → analysis) |
-| Observational (cohort, case-control, cross-sectional) | **[STROBE](https://www.strobe-statement.org/)** | Participant flow / selection diagram |
+| Observational (cohort, case-control, cross-sectional) | **[STROBE](https://www.strobe-statement.org/)** | Participant flow / selection diagram (recommended) |
 | Systematic review / meta-analysis | **[PRISMA](https://www.prisma-statement.org/)** (+ PRISMA-P for protocols) | **PRISMA flow diagram** (records → screened → included) |
 | Trial / review **protocol** | **SPIRIT** (trials) / **PRISMA-P** (reviews) | — |
 | Diagnostic accuracy | **STARD** | Patient flow |

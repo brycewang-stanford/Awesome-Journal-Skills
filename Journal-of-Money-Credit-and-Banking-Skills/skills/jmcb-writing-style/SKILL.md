@@ -11,7 +11,7 @@ description: Use when the prose — abstract, introduction, and the policy frami
 - The introduction reaches the contribution only on page three
 - The prose is technically correct but reads like a working paper, not a policy-relevant article
 - Results are described ("the coefficient is significant") rather than interpreted (what it means for transmission/policy)
-- The paper is at the 40-page cap and the writing is the place to recover space
+- The paper is at the recommended 40 pages and the writing is the place to recover space
 
 ## The JMCB voice
 
@@ -29,7 +29,7 @@ Write the JMCB intro as a tight funnel — aim for roughly this arc in the first
 
 ## The abstract
 
-- ≤ ~150 words is a safe target (待核实 — confirm the current limit on the official page); lead with the question and the headline magnitude, not the method.
+- ≤ ~150 words is a safe target (this pack's advice: the OSU submission instructions state no abstract limit, read 2026-12-27); lead with the question and the headline magnitude, not the method.
 - Name the mechanism and the policy implication. A JMCB abstract that omits the policy payoff undersells the paper.
 
 ## Prose discipline

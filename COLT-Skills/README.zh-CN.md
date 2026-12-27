@@ -29,16 +29,16 @@ COLT 在结构上与大型实证类 ML 会议差异很大，本包围绕这些�
   open-problem 短文；提出一个参数化精确的好问题本身就是被认可的贡献形式。
 
 官方依据：COLT 2027 Call for Papers 与主页，已于 2026-12-27 直接加载官网复核
-（re-verified 2026-12-27）；COLT 2026 页面作为历史锚点保留；PMLR 卷页（v247 = COLT
-2024、v291 = COLT 2025）于 2026-07-08 经搜索摘录核验。无法钉死的信息——包括 CFP
-标注为"coming soon"的 2027 投稿系统与 style 文件——一律标注 待核实，绝不硬写。完整来源表见
+（re-verified 2026-12-27）；COLT 2026 页面作为历史锚点保留；PMLR 卷页为 v247 = COLT
+2024、v291 = COLT 2025、v336 = COLT 2026。尚未公布的信息——包括 CFP
+标注为"coming soon"的 2027 投稿系统与 style 文件——一律注明尚未公布，绝不硬写。完整来源表见
 `resources/official-source-map.md`。
 
 ## Skills
 
 投稿流水线：
 
-- `colt-submission`：核查 CMT 就绪、12 页 PMLR 正文、单 PDF 组装、双匿名格式、
+- `colt-submission`：核查投稿系统就绪（2025-2026 为 CMT）、12 页 PMLR 正文、单 PDF 组装、双匿名格式、
   AI usage 小节、投稿上限、parallel-submission 禁令及 STOC 2027 例外，以及 AoE 截稿前一周的有序检查。
 - `colt-supplementary`：设计 PDF 内不限页的证明附录——正文/附录切分、restatable
   环境的定理复述、引理排序、便于审稿人核验的结构。
@@ -99,7 +99,7 @@ COLT-Skills/
 ├── assets/cover.svg          封面图
 ├── resources/
 │   ├── README.md             资源索引与建议工作流
-│   ├── official-source-map.md  已核验来源、访问日期与 待核实 清单
+│   ├── official-source-map.md  已核验来源、访问日期与尚未公布事项清单
 │   ├── external_tools.md     官方链接与"禁止推断"规则
 │   ├── exemplars/library.md  经 PMLR 核验的 COLT 论文（结果类型 × 技术）
 │   ├── worked-examples/01-introduction.md  虚构的首页改写示例
@@ -111,7 +111,7 @@ COLT-Skills/
 
 - 本包中以事实口吻陈述的内容均对照官方来源核验（COLT 2027 CFP 于 2026-12-27 复读）；
   尚未发布的信息——2027 届投稿系统与 style 包、camera-ready 日期、
-  open problems 征稿、注册规则、PMLR 卷号——在技能文本与来源表中一律标注 待核实。
+  open problems 征稿、注册规则、2027 届 PMLR 卷号——在技能文本与来源表中一律注明尚未公布。
 - COLT 每届随新 CFP 重新发布全部规则。请把 2026 事实当作历史锚点：CFP 也可能在周期中途修订
   （2027 CFP 于 2026-12-22 修订过）。任何涉及 deadline 的行动前，务必重开 learningtheory.org 与当年 CFP，冲突处以官方现行
   文本为准。
@@ -158,5 +158,5 @@ COLT-Skills/
   条款。
 - 更新示例论文时，须确认 PMLR 卷落地页写明 Conference on Learning Theory——
   PMLR 卷号在多个会议间交错。
-- 每年新 CFP 发布后，把 `resources/official-source-map.md` 的核验日期与 待核实
+- 每年新 CFP 发布后，把 `resources/official-source-map.md` 的核验日期与尚未公布事项
   清单整体滚动一次，再回填各技能中的周期性事实。

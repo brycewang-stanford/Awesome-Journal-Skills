@@ -1,6 +1,6 @@
 ---
 name: jcf-submission
-description: Use when running the final pre-submission preflight for the Journal of Corporate Finance (JCF) via Editorial Manager — the US$340 non-refundable fee, single-anonymized (non-anonymized) manuscript, ≤250-word abstract, author-date "your paper, your way" references, Option C data statement, declarations, and the optional free SSRN preprint. Final checks; it does not draft content.
+description: Use when running the final pre-submission preflight for the Journal of Corporate Finance (JCF) via Editorial Manager — the US$340 non-refundable fee, single-anonymized (non-anonymized) manuscript, ≤250-word abstract, "your paper, your way" references, Option C data statement, declarations, and the optional free SSRN preprint. Final checks; it does not draft content.
 ---
 
 # Submission Preflight (jcf-submission)
@@ -18,18 +18,18 @@ description: Use when running the final pre-submission preflight for the Journal
 - Published by **Elsevier**; submission via **Editorial Manager**, reached from the ScienceDirect **"Submit your article"** link.
 - A **US$340.00 non-refundable submission fee** is paid during submission; the paper is **considered only after payment**, and **desk-rejected articles are not refunded** (a handling fee, separate from any open-access APC).
 - Review is **single anonymized (single-blind)** — submit a **non-anonymized** manuscript with author names and affiliations.
-- **Abstract ≤ 250 words**; **1–7 keywords**; in-text **author-date** citations; **"your paper, your way"** references (consistent style, DOIs encouraged) at first submission.
+- **Abstract ≤ 250 words**; **1–7 keywords**; **"your paper, your way"** references (any consistent style, DOIs encouraged); the journal applies its style at proof stage.
 - **Research data = Elsevier Option C**: include a **data-availability statement** at submission.
-- A **competing-interest declaration** and a **generative-AI disclosure** are required; **free SSRN preprint posting** is offered.
+- A **competing-interest declaration** is required, and a **generative-AI disclosure** if such tools were used to prepare the manuscript; **free SSRN preprint posting** is offered.
 
 ## Preflight checklist
 
 - [ ] US$340 fee ready (budgeted as **non-refundable**, no refund on desk reject), via Editorial Manager
 - [ ] Author names/affiliations **included** (do not anonymize)
 - [ ] Abstract ≤ 250 words, no references, abbreviations defined; 1–7 keywords
-- [ ] In-text author-date citations; reference list consistent; DOIs added
+- [ ] In-text citations and reference list consistent; DOIs added
 - [ ] Tables/figures self-contained (FE, clustering, notes)
-- [ ] Competing-interest declaration + generative-AI disclosure completed
+- [ ] Competing-interest declaration completed; generative-AI disclosure if such tools were used
 - [ ] Elsevier Option C data-availability statement included (see jcf-replication-and-data-policy)
 - [ ] Decide on the free SSRN preprint posting
 
@@ -40,8 +40,8 @@ Work the EM screens in order; partially completed submissions stall silently:
 1. Article type — full-length original manuscript versus shorter format paper; choose deliberately, it frames length expectations.
 2. Title/abstract/keyword entry — paste the ≤250-word abstract; EM metadata must match the PDF exactly.
 3. Author roster — every author with affiliation and email; the manuscript is non-anonymized, so consistency matters.
-4. Declarations — competing interests, generative-AI disclosure, funding, and the Option C data-availability statement.
-5. File upload — manuscript, exhibits per current guidelines, any internet appendix as supplementary material.
+4. Declarations — competing interests, funding, and the Option C data-availability statement; a generative-AI disclosure, if needed, goes in the manuscript in a new section before the references.
+5. File upload — editable manuscript source (.docx or .tex; the current Guide does not accept a PDF as a source file), figures as separate files, other exhibits per current guidelines, any internet appendix as supplementary material.
 6. Fee payment — US$340, paid in-flow; the submission is not considered until it clears.
 7. PDF approval — actually open the EM-built PDF; figure corruption and missing appendices are caught here or by the desk.
 
@@ -50,8 +50,8 @@ Work the EM screens in order; partially completed submissions stall silently:
 A typical complete JCF package — confirm against the journal's current author guidelines for required file types:
 
 ```text
-main.pdf               # title page, abstract (≤250w), body, references, exhibits
-declarations           # CoI + generative-AI disclosure via the EM declarations step
+main.tex / main.docx   # editable source, a PDF is not accepted as source file; title page, abstract (≤250w), body, AI statement if AI was used, references, exhibits
+declarations           # competing interests, via the EM declarations step
 data_statement.txt     # Option C wording (see jcf-replication-and-data-policy)
 internet_appendix.pdf  # IA tables/figures numbered IA.1, IA.2, …
 cover_letter.pdf       # one-paragraph pitch + fit to the JCF remit
@@ -95,14 +95,14 @@ it lists as *not checked* still needs the manual items below.
 
 - Anonymizing the manuscript (JCF is single-blind, not double-blind).
 - Forgetting the US$340 fee is **not refunded** even if desk-rejected.
-- An abstract over 250 words; asserting a hard page limit (none stated, 待核实).
+- An abstract over 250 words; asserting a hard page limit (none in the full September 2023 Guide; recheck the live Guide).
 
 ## Output
 
 ```
 【Fee】US$340 ready, non-refundable understood? [Y/N]
 【Manuscript】non-anonymized; abstract ≤250w; keywords 1–7? [Y/N]
-【Refs】author-date, consistent, DOIs? [Y/N]
+【Refs】consistent, DOIs? [Y/N]
 【Declarations】CoI + AI + Option C DAS? [Y/N each]
 【Next】await desk screen → jcf-rebuttal on R&R
 ```

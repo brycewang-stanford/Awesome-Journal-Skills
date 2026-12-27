@@ -15,7 +15,7 @@ description: Use to assemble a reproducible replication package for a RAND Journ
 
 Be precise, because RJE's posture differs from data-mandate journals:
 
-- **No formal data/code-deposit (replication-package) requirement was located on any official RJE page.** The supplementary-material page (rje.org/sup-mat.html) addresses only **author-hosted supporting files**, not a mandated replication archive or Data Availability Statement. Treat a formal mandate as **unspecified — 待核实**; re-check the Wiley author guidelines and rje.org before relying on either presence or absence.
+- **Data sharing is encouraged; no data/code deposit is required on any official RJE page read.** [Wiley's Journal Finder](https://www.wiley.com/en-gb/journal-finder/journal/rand) lists the data-sharing policy as "Encourages" (read 2026-12-28). The supplementary-material page (rje.org/sup-mat.html) addresses only **author-hosted supporting files**, not a mandated replication archive or Data Availability Statement. The rje.org submissions page states no mandate either (read 2026-12-28). Recheck both before submission.
 - **Supporting information is discouraged "as a general rule."** When provided, it is **hosted via author-maintained links (1999–2007) or through Wiley (2007–present)** — the journal **does not host materials directly** — is **posted online without editing or typesetting**, may be **assessed critically by reviewers**, and **may be declined**.
 
 So: there is no openICPSR-style deposit step to plan for here (unlike AEA journals or the QJE Dataverse), but reproducibility still matters to referees, and anything you do attach is governed by the discouraging supporting-information rule.
@@ -63,7 +63,7 @@ Suppose your article estimates a dynamic entry model on FSRDC data and demand on
 
 ## Anti-patterns
 
-- Assuming an AER/QJE-style mandatory deposit exists at RJE (none confirmed — 待核实)
+- Assuming an AER/QJE-style mandatory deposit exists at RJE (the policy is "Encourages")
 - Dumping core estimates into discouraged, possibly-declined supporting information
 - An unreproducible structural pipeline with unrecorded seeds/starting values
 - Promising to share restricted data you are not licensed to release
@@ -71,7 +71,7 @@ Suppose your article estimates a dynamic entry model on FSRDC data and demand on
 ## Output format
 
 ```
-【RJE mandate】formal deposit required? NOT confirmed (待核实) — verify on rje.org/Wiley
+【RJE mandate】deposit encouraged, not required (read 2026-12-28); rechecked on rje.org/Wiley? [Y/N]
 【Master script】run_all regenerates all exhibits + counterfactuals? [Y/N]
 【Environment pinned】versions + seeds + starting values recorded? [Y/N]
 【Restricted data】access + construction documented? [Y/N]

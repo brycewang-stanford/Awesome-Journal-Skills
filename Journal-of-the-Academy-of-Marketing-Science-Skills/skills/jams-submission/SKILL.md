@@ -20,11 +20,11 @@ description: Use when running the final pre-submission preflight for a Journal o
 - **Submission portal:** Springer **Editorial Manager** for JAMS (reached via the journal's "Submit manuscript" link). Online submission only.
 - **Review model:** **double-anonymized** (double-blind) — the manuscript file must be fully anonymized; author identities and reviewer identities are mutually concealed.
 - **Citation style:** **APA** author–date is JAMS house style (Instructions for Authors; its in-text examples omit the comma: "(Thompson 1990)").
-- **Co-Editors-in-Chief:** Stephanie M. Noble and Charles H. Noble (University of Tennessee), named as current editors on the AMS JAMS page (re-verified 2026-12-27; their June 2024 start date was recorded earlier and not re-checked; AMS is taking nominations until March 31, 2027 for the 2029–2032 editor term).
+- **Co-Editors-in-Chief:** Stephanie M. Noble and Charles H. Noble (University of Tennessee), named as current editors on the AMS JAMS page (re-verified 2026-12-27; their term began on [June 1, 2024](https://haslam.utk.edu/news/journal-editorship-q-a-with-charles-noble-and-stephanie-noble/); AMS is taking nominations until March 31, 2027 for the 2029–2032 editor term).
 - **Abstract:** **up to 150 words**, no undefined abbreviations or unspecified references; the Instructions do not ask for a structured abstract. **4 to 6 keywords.**
 - **Length / page limit:** no page or word limit — the Instructions say only that "manuscript length should be reasonable for the contribution offered". 12-point type, double-spaced, 1" margins, numbered pages.
 - **Data & code:** the AMS **Research Data and Source Code Policy** requires a **data availability statement** in all original research and strongly encourages depositing data and source code (R, Python, SAS, SPSS syntax); publicly available data must be cited (re-verified 2026-12-27).
-- **Fees:** the Instructions for Authors mention **no submission fee** (not confirmed on the live Springer page — check at submission), and there is no APC on the subscription route; **Open Access (Hybrid OA)** is optional and carries an article-processing charge for accepted articles only — the Springer hybrid OA APC is **£3,090 GBP / $4,990 USD / €3,990 EUR** (plus applicable VAT/local tax) as shown in a search rendering of Springer's page on 2026-12-27 (often covered by Springer transformative agreements). Re-verify the current APC before submission.
+- **Fees:** the Instructions for Authors do **not mention a submission fee** (2023 PDF, the newest edition found, read 2026-12-27; the live Springer page could not be opened, so check at submission), and there is no APC on the subscription route; **Open Access (Hybrid OA)** is optional and carries an article-processing charge for accepted articles only — the Springer hybrid OA APC is **£3,090 GBP / $4,990 USD / €3,990 EUR** (plus applicable VAT/local tax) as shown in a search rendering of Springer's page on 2026-12-27 (often covered by Springer transformative agreements). Re-verify the current APC before submission.
 
 ## Pre-submission checklist
 
@@ -39,12 +39,12 @@ description: Use when running the final pre-submission preflight for a Journal o
 - [ ] Abstract ≤ 150 words; 4–6 keywords supplied
 - [ ] Tables/figures self-contained, with effect sizes and uncertainty (not stars only)
 - [ ] Conceptual model figure matches the hypothesis list
-- [ ] Article type follows the official guidelines (length, structure)
+- [ ] Length "reasonable for the contribution offered" (JAMS publishes no page or word limit)
 
 ### Files for Editorial Manager
 - [ ] Anonymized main manuscript (text + exhibits, or as the portal specifies)
-- [ ] **Separate title page** with all authors, affiliations, ORCID iDs, acknowledgments, funding
-- [ ] Cover letter (fit to JAMS; theoretical **and** managerial contribution; not under review elsewhere)
+- [ ] **Separate title page** with all authors, affiliations, ORCID iDs (if available), acknowledgments, funding
+- [ ] Cover letter (fit to JAMS; contribution to marketing theory and practice; not under review elsewhere)
 - [ ] Supplementary/online appendix file(s) for material kept out of the main text
 
 ### Declarations & transparency
@@ -89,8 +89,8 @@ it lists as *not checked* still needs the manual items below.
 
 - Self-identifying language ("in our 2019 study") or a link that reveals identity in the blinded file
 - Wrong (non-APA) citation style straight from a reference manager
-- A missing or generic cover letter that omits the managerial contribution JAMS expects
-- No data/code availability statement, or no plan for a repository deposit
+- A missing or generic cover letter that omits what the paper adds to marketing theory or practice
+- No data availability statement (required), or no thought given to a repository deposit (strongly encouraged)
 - Treating the optional OA APC as a mandatory submission fee
 - Submitting an abstract longer than 150 words, or quoting a page limit JAMS does not publish
 - Generic keyword/area choices that misroute the manuscript to the wrong editor

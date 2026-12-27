@@ -103,6 +103,6 @@ self-check question to run against your own draft.
 | Control & strategy | Simons 1990 | Management control systems |
 | Experimental/JDM | Libby, Bloomfield & Nelson 2002 | Financial-accounting judgment |
 
-Twelve entries across five traditions and nine topic areas — a deliberate cross-section of the AOS
+Fourteen entries across the five sections above and eleven topic areas — a deliberate cross-section of the AOS
 canon, not a census. Before adding any paper, confirm it on the ScienceDirect AOS article page (ISSN
 0361-3682), check it is not actually from MAR / AAAJ / CPA / TAR, and update the check date above.

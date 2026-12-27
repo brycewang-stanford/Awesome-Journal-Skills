@@ -108,9 +108,11 @@ To keep the list zero-hallucination, the following well-known papers were **excl
 - **Helmert, "The Fast Downward Planning System" (2006)** — published in the **Journal of Artificial
   Intelligence Research (JAIR)**, a journal, not the AAAI conference.
 - **Moravčík et al., "DeepStack" (2017)** — published in **Science**, not AAAI.
-- **Richter, Helmert & Westphal, "Landmarks Revisited" (AAAI-08)** — plausibly AAAI-2008 main conference,
-  but a direct `ojs.aaai.org/index.php/AAAI` article page was **not confirmed** before search quota was
-  exhausted; omitted pending a clean check rather than attributed on memory.
+- **Richter, Helmert & Westphal, "Landmarks Revisited" (AAAI 2008, pp. 975-982)** - this one **is** an
+  AAAI main-conference paper: Proceedings of the 23rd AAAI Conference. Checked 2026-12-28 on the
+  [authors' group copy](https://ai.dmi.unibas.ch/papers/richter-et-al-aaai2008.pdf) and its
+  [bibliographic record](https://researchr.org/publication/RichterHW08); the aaai.org article page was
+  not read. It stays in this section only because it used to be listed here as unconfirmed.
 
 Before adding any new paper to this library, confirm it on `ojs.aaai.org/index.php/AAAI` (article page,
 with the conference number / year) — **not** a workshop, symposium, IJCAI, NeurIPS, ICML, ICLR, ACL,

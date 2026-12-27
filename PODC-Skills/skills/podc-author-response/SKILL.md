@@ -1,23 +1,21 @@
 ---
 name: podc-author-response
-description: Use when writing an ACM PODC rebuttal/author response, if the cycle runs one — covering how to correct a proof misreading, supply a missing lemma or bound within the anonymity envelope, prioritize soundness questions over taste, and behave correctly given that PODC has no revision round to fall back on.
+description: Use when writing an ACM PODC rebuttal/author response, which PODC 2027 offers for every reviewed submission — covering how to correct a proof misreading, supply a missing lemma or bound, prioritize soundness questions over taste, and behave correctly given that PODC has no revision round to fall back on.
 ---
 
 # PODC Author Response
 
-Write the response only if the cycle has one — and confirm first. PODC does **not always** run an
-author-response/rebuttal phase, and whether the 2026 cycle does is **待核实**; check the call before
-planning around one. If there is no rebuttal, all of this energy belongs *before* the deadline in the
-submission itself (`podc-experiments`, `podc-reproducibility`). If there is a rebuttal, it is short,
-high-stakes, and about the **proof**, not about persuasion.
+PODC 2027 gives every reviewed submission a rebuttal: "authors will have a chance to submit a rebuttal
+responding to the reviews" ([call](https://www.podc.org/podc2027/call-for-papers/), read 2026-12-27).
+The dates are still "TBD" and no length limit is stated. The PODC 2026 call described no rebuttal, so
+confirm the phase again for any later edition. The response is high-stakes and about the **proof**, not
+about persuasion.
 
-## First: is there a rebuttal at all?
+## First: check the window
 
-- Confirm on the current call / HotCRP whether a response phase exists and its length limit.
-- If none: there is no second chance this cycle — the decision is on the submission as written. Skip
-  to the "no-rebuttal" note below.
-- If one exists: it is typically a brief, one-round text response to the reviews, still under
-  lightweight double-blind (do not de-anonymize in the response).
+- Watch the call and the submission site for the rebuttal dates and any length limit.
+- Keep a proof-owner among the authors free between the 8 February 2027 deadline and the decision.
+- There is no revision round after it: the decision rests on the submission plus this answer.
 
 ## What a PODC rebuttal can and cannot do
 
@@ -54,13 +52,12 @@ Answer each reviewer on the axis they actually raised (`podc-review-process`):
 Spend the limited length on the **soundness and model questions** that can actually flip a vote, not
 on the subjective ones that cannot.
 
-## Stay inside the anonymity envelope
+## Identity and links
 
-- The response is still **double-blind**: do not reveal author names, affiliations, prior-work
-  authorship ("in our earlier paper"), or grant/institution identifiers.
-- If you must reference your own prior work to answer a question, keep it third-person, as in the
-  submission (`podc-related-work`).
-- Do not link to a de-anonymizing arXiv page or repository in the response.
+- PODC 2027 submissions are **not anonymous**, so you may refer to your own prior work and public full
+  version directly. If a later edition restores double-blind review, keep the response anonymous.
+- A link is no substitute for the answer: state the lemma or bound in the response itself.
+- If AI tools were used substantively in new material, disclose it as the call requires for the paper.
 
 ## Tone and structure
 
@@ -72,7 +69,7 @@ on the subjective ones that cannot.
 - **Stay brief.** Respect the length limit; a focused response on the two pivotal points beats a
   point-by-point wall that buries them.
 
-## If there is no rebuttal (the common case)
+## If the paper is rejected, or an edition has no rebuttal
 
 - The decision is final on the submitted paper; there is no mechanism to add the missing lemma now.
 - Channel the lesson into the resubmission: close the flagged gap, prove the matching lower bound, or
@@ -81,18 +78,18 @@ on the subjective ones that cannot.
 
 ## Common failures
 
-- **Planning a rebuttal that does not exist this cycle** — confirm first.
+- **Assuming the 2027 rebuttal carries over** to a later edition — confirm first.
 - **Arguing significance** instead of answering the correctness question.
 - **Promising a fix** as if there were a revision round to deliver it in.
-- **De-anonymizing** in the response text or a linked page.
+- **Answering by link** instead of in the response text.
 - **Ignoring the reviewer's actual axis** and answering a different objection.
 
 ## Output format
 
 ```text
-[Rebuttal exists?] yes (length limit: <n>) / no — confirmed on the call
+[Rebuttal window] <dates and length limit once announced> — confirmed on the call
 [Pivotal points] the 1-2 corrections that can actually flip a vote
 [Per-review answers] review point -> axis -> concrete, verifiable response (or clean concession)
-[Anonymity] response free of author identity and de-anonymizing links?
-[If no rebuttal] resubmission/reroute plan; corrected arXiv full version posted?
+[Self-contained] every answer stated in the response, not only linked?
+[If rejected] resubmission/reroute plan; corrected arXiv full version posted?
 ```

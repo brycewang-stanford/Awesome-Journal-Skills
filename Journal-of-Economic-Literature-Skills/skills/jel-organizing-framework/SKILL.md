@@ -14,7 +14,7 @@ description: Use when imposing an analytical structure or taxonomy on a literatu
 
 ## Why the spine is the whole game at JEL
 
-The single most-cited reason JEL surveys fail is that they are **annotated bibliographies**: paper-after-paper summaries with no organizing idea. A great JEL survey **imposes a structure the field did not have** — a taxonomy, a unifying framework, a sequence of questions, or a simple model — that makes scattered work legible. The framework is the contribution; the citations are the evidence. Choose the spine deliberately:
+A common reason surveys fail is that they are **annotated bibliographies**: paper-after-paper summaries with no organizing idea. A great JEL survey **imposes a structure the field did not have** — a taxonomy, a unifying framework, a sequence of questions, or a simple model — that makes scattered work legible. The framework is the contribution; the citations are the evidence. Choose the spine deliberately:
 
 | Spine type | Organizes the field by | Best when |
 |-----------|------------------------|-----------|

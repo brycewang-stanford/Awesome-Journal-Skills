@@ -24,11 +24,11 @@ description: Use as the final preflight before submitting to Science (AAAS) — 
 - [ ] Results ordered by argument, claim-first paragraphs.
 
 ### Abstract & summary
-- [ ] One-sentence summary ≤ ~125 characters, not a title paraphrase.
-- [ ] Abstract ≤ ~125 words, no subheadings/citations, ≥1 quantified result.
+- [ ] Optional: one-sentence summary ≤ ~125 characters, not a title paraphrase (*Science* does not ask for it).
+- [ ] Abstract ≤ ~125 words, no subheadings/citations/abbreviations, ≥1 quantified result.
 
 ### Figures & display items
-- [ ] Within item budget; sized to 5.5/12/18 cm; fonts ≥ 6 pt.
+- [ ] Within item budget; sized to 5.7/12.1/18.4 cm; fonts ≥ 6 pt.
 - [ ] Data shown (points + n); error bars defined; scale bars present.
 - [ ] Colorblind-safe; uncropped key blots + source data retained.
 
@@ -48,20 +48,22 @@ description: Use as the final preflight before submitting to Science (AAAS) — 
 - [ ] Full author lists; journal abbreviations; all in-text numbers resolve.
 
 ### Required files & metadata
-- [ ] Main text (with title, one-sentence summary, abstract, refs).
+- [ ] Main text (with title, authors and affiliations, abstract, refs, embedded figures), preferably .docx.
+- [ ] Combined PDF: main manuscript, figures, tables, and supplementary materials in one file.
 - [ ] Figures at required resolution + figure legends.
 - [ ] Supplementary Materials (Materials and Methods, supp figs/tables, captions).
 - [ ] Cover letter (significance-forward).
 - [ ] Author list, affiliations, ORCIDs, corresponding author.
 - [ ] Author contributions (CRediT), competing interests, funding.
-- [ ] Suggested/opposed reviewers (if used).
+- [ ] Suggested/opposed reviewers (up to 5 of each, with name and email).
 
 ## Final integrity sweep
 
 - [ ] No over-claiming beyond the evidence (re-read the abstract and last paragraph).
 - [ ] Every figure's n, error bar, and test are defined in its legend.
 - [ ] All accession numbers/DOIs are live and correct.
-- [ ] Manuscript is anonymized only if double-blind is requested (Science is typically single-blind — confirm).
+- [ ] Manuscript is **not** anonymized: authors and affiliations go on the opening page. Reviewers stay anonymous to authors.
+- [ ] AI use declared where required, with model name and version: drafting, translation, or data-figure editing in the Acknowledgments; coding or analysis in the methods; a note in the cover letter. No AI-made illustrative figures without the editor's agreement ([editorial policies](https://www.science.org/content/page/science-journals-editorial-policies), archive capture of 2026-06-14, read 2026-12-28).
 
 ## Templates
 

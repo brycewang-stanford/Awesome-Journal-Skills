@@ -70,6 +70,7 @@ them — journal pages change.
     rule on authors' use of AI tools.
 - **https://static.primary.prod.gcms.the-infra.com/static/site/poq/document/replication-data-policy.pdf?node=f2c0e754d766f219942f** — POQ Replication Data Policy, updated October 1, 2024; read directly 2026-12-27. At minimum
   a data file, a codebook per data file, a script that produces all tables and figures, and a readme.
+  The deposit goes to the POQ editorial team for review before release; the policy does not say that POQ re-runs the code.
   Qualitative work is held to the same standard. Exemption or embargo requests go in at submission
   (preferred) or right after an R&R invitation, with the documents listed in the policy.
 - **https://static.primary.prod.gcms.the-infra.com/static/site/poq/document/appendix-a-aapor-required-disclosure-instructions-template.pdf?node=b8e8dd9608f1f330b6cf** — Appendix A template; read directly 2026-12-27. Every article or note must have one, for each

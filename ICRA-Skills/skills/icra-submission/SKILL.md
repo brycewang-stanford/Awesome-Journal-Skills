@@ -8,8 +8,8 @@ description: Use when auditing an ICRA paper for upload — PaperPlaza account a
 Final-gate audit for a direct ICRA conference submission on PaperPlaza
 (`ras.papercept.net`), the RAS submission system used across ICRA, IROS, and RA-L.
 Everything here is anchored to the ICRA 2027 call (re-read 2026-12-27), whose
-submission is closed. No ICRA 2028 call exists yet; the numbers move, so open the
-current year's "call for papers" page before trusting any of them.
+submission is closed. ICRA 2028 is set for Rio de Janeiro, May 15-19, 2028, but its call
+is not published (checked 2026-12-28); the numbers move, so open the current year's "call for papers" page before trusting any of them.
 
 ## Hard limits (ICRA 2027 values — reverify each year)
 

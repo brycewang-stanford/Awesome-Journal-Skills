@@ -23,12 +23,12 @@ Verified journal facts live in [`resources/journal-profile.md`](resources/journa
 
 ## Why a Separate Stack?
 
-《中国工业经济》 imposes constraints that differ from sibling economics journals (经济研究 / 管理世界 / 金融研究 / 世界经济):
+《中国工业经济》 imposes constraints that differ from sibling economics journals (经济研究 / 管理世界 / 金融研究 / 世界经济). The abstract, notes and reproducibility rows come from the official guide; the other rows are this pack's reading, not stated rules:
 
 | Constraint | China Industrial Economics | Implication |
 |------------|----------------------------|-------------|
 | Profile | Empirical engineering (实证工程化) | Pure-theory or single-table empirics off-fit |
-| Identification | Multi-period DID / event study | TWFE on staggered timing without heterogeneity-robust estimators = desk reject |
+| Identification | Multi-period DID / event study | TWFE on staggered timing without heterogeneity-robust estimators = likely rejection |
 | Mechanism | Split-channel / moderation | Three-step mediation is suspect (Jiang 2022) |
 | Heterogeneity | Multi-dimensional + economic meaning | "East/central/west" alone is too thin |
 | Robustness | The arms race — done in full | A thin robustness section gets returned |
@@ -36,7 +36,7 @@ Verified journal facts live in [`resources/journal-profile.md`](resources/journa
 | Policy | Actionable: who, which node, what | Differs from 经济研究's significance-level implications |
 | Abstract | 450–500 chars, 3–5 keywords | Lead with the contribution |
 | Notes | Footnotes (页下注) + 实引 references | Endnotes / in-text-only citations off-style |
-| Reproducibility | Data + code on acceptance | Have them ready before submitting |
+| Reproducibility | Data + code after initial screening, again on acceptance | Have them ready before submitting |
 
 ---
 

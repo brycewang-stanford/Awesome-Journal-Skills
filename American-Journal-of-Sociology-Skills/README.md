@@ -21,7 +21,7 @@ ethnographic, network, and formal scholarship across sociology and related socia
 This repository is opinionated. It is **not** a generic social-science writing toolbox and it is
 **not** the American Sociological Review (ASR) pack renamed. AJS and ASR are both sociology flagships
 but very different journals: different publisher (UChicago Press vs. SAGE/ASA), different house style
-(AJS's own vs. the ASA Style Guide), a distinctive **student-run double-blind** review, a **$30
+(AJS's own vs. the ASA Style Guide), **double-blind** review with **student-run** reviewer assignment, a **$30
 submission fee**, **no fixed word cap**, and a long **Comment-and-Reply** tradition.
 
 ---
@@ -38,8 +38,8 @@ AJS's constraints differ from ASR and from field/methods journals:
 | Review model          | **Double-blind**, student-run assignment; no reviewers from the author's network | Anonymize the manuscript; cover page is a **separate file**    |
 | Fee                   | **$30 submission fee**; waived for **sole-author graduate students**           | Budget the fee unless the waiver applies                         |
 | Length                | **No fixed word cap**; concision encouraged (referees may need more time over ~18,000 words) | Long is tolerated, not rewarded; **abstract ~150 words**  |
-| Style                 | **AJS's own author-date house style**                                          | **Not** the ASA Style Guide; confirm forms on the prep pages     |
-| Transparency          | **No advertised mandatory editor-verified replication deposit**                | Document well; verify current policy before claiming any deposit gate |
+| Style                 | **AJS's own author-date house style**                                          | **Not** the ASA Style Guide; confirm forms in the Instructions   |
+| Transparency          | **Analytic code expected** (AJS Dataverse) for numerical papers; no editor-verified deposit | State at first submission what you will share; explain if code is withheld |
 | Distinctive features  | **Comment-and-Reply** tradition; substantial **book-review** section; Roger V. Gould Prize | Choose the right piece type up front                  |
 
 Volatile specifics (current editor and term, the exact fee/waiver, length and abstract expectations,
@@ -50,8 +50,8 @@ live-checked in a browser immediately before upload.
 
 ### AJS vs. ASR at a glance
 
-- **AJS** — UChicago Press; theory-forward, comparative-historical strength; double-blind, student-run
-  review; $30 fee (grad sole-author waiver); no word cap; **own house style**; Comment-and-Reply.
+- **AJS** — UChicago Press; theory-forward, comparative-historical strength; double-blind review,
+  student-run reviewer assignment; $30 fee (grad sole-author waiver); no word cap; **own house style**; Comment-and-Reply.
 - **ASR** — SAGE / ASA; discipline-wide flagship; masked review; $25 fee (ASA student waiver);
   ~15,000-word cap; **ASA Style Guide**.
 
@@ -132,7 +132,7 @@ usually sharpens late.
 | `ajs-tables-figures`           | AJS exhibit conventions; discrete numbering; mandatory figure alt text        |
 | `ajs-writing-style`            | AJS's own author-date house style (NOT the ASA Style Guide); generalist-legible prose |
 | `ajs-data-and-transparency`    | Documentation and sharing; do not over-state requirements (no verified deposit) |
-| `ajs-review-process`           | Double-blind, student-run review; the "preject"; decision categories          |
+| `ajs-review-process`           | Double-blind review, student-run assignment; the "preject"; decision categories          |
 | `ajs-submission`               | Editorial Manager preflight ($30 fee, separate cover page, abstract, alt text)|
 | `ajs-rebuttal`                 | R&R response letter + author Reply in the Comment-and-Reply tradition         |
 

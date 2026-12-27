@@ -38,10 +38,10 @@ GCB's constraints differ from a regional ecology journal or a conservation journ
 | Premium on            | **Mechanism + broad relevance**, not local description                         | A single-site result with no mechanism is off-fit                 |
 | Distinct from         | **Conservation practice** (action/management)                                  | GCB wants mechanism/ecosystems, not conservation prescriptions    |
 | Publisher             | **Wiley**                                                                       | Submitted via Wiley **Research Exchange**, not Editorial Manager   |
-| Review model          | **Single anonymized**; at least two independent reviewers                      | Pre-empt expert concerns and data-access requests                 |
+| Review model          | **Single anonymized**; at least two independent reviewers                      | Pre-empt expert concerns; have data ready to share                |
 | Length                | Research Articles **up to 8,000 words** of main body                           | Abstract and references not counted; justify any excess           |
 | Abstract              | **300-word limit**; **6–10 keywords or phrases**                               | State aim, approach, quantified result, conclusion                |
-| Graphical abstract    | **Required with revised/accepted manuscripts** — driver-to-response mechanism  | Not a site map or phylogeny                                       |
+| Graphical abstract    | **Required with revised/accepted manuscripts**, not at first submission        | Pack advice: show the driver-to-response mechanism, not a site map |
 | Data & code           | **Archived in a public repo with a DOI** as a condition of publication         | **"Available on request" is not enough** — deposit before publication |
 
 Volatile specifics (exact caps, accepted article types, fee/APC, policy wording, review model) change.

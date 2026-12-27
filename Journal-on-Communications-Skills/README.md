@@ -13,9 +13,9 @@
 
 官方依据复核日期：**2026-12-27**。本刊官网已迁至 **`www.joconline.com.cn`**，投稿系统为
 `txxb.portal.founderss.cn`；旧的 `infocomm-journal.com` 地址已不再是本刊页面，请勿使用。关键事实均
-据新官网与 CCF 分级目录直接读取，完整记录（含全部 **待核实** 项）见
-[`resources/official-source-map.md`](resources/official-source-map.md)。影响因子、AI 使用披露政策等
-未能确认的事项标 **待核实**，本包不杜撰。
+据新官网与 CCF 分级目录直接读取，完整记录（含官网未规定的事项与 **待核实** 项）见
+[`resources/official-source-map.md`](resources/official-source-map.md)。影响因子数值与 AI 使用披露政策
+官网没有写明（2026-12-27 已读）；正文模版未能读到，标 **待核实**，本包不杜撰。
 
 > 名称辨析：本刊《通信学报》英文作 **Journal on Communications (JOC)**，与《中国通信》
 > (China Communications)、《电子学报》(Acta Electronica Sinica) 等是**不同期刊**，请勿混淆。

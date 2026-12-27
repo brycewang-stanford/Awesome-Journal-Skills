@@ -16,8 +16,8 @@ published in IEEE Xplore.
 - **September** — full-paper deadline on the CMS portal (ICASSP 2026: 17 Sep 2025; ICASSP 2027:
   23 Sep 2026, moved from 16 Sep). ICASSP 2028 has no published deadline yet.
 - **Autumn/early winter** — single-blind technical-committee review.
-- **Before notification** — optional rebuttal window of about a week (2026 cycle: reported to ~22 Dec
-  2025; 2027 dates not published on the pages read).
+- **Before notification** — optional rebuttal window of about a week (neither the 2026 nor the
+  2027 dates are on the official pages read).
 - **January** — notification (2027: 13 Jan), then the final paper two weeks later (2027: 27 Jan)
   with the IEEE copyright form.
 - **February** — author registration (2027: 10 Feb); missing it withdraws the paper.
@@ -92,5 +92,5 @@ Grand Challenge     -> 2-page paper via the challenge (January deadlines), prese
 ## Currency note
 
 The 2026 and 2027 dates were read on 2026-12-27 (see
-`../../resources/official-source-map.md`), except the 2026 rebuttal date (2026-07-09 rendering).
+`../../resources/official-source-map.md`).
 Nothing carries from Toronto to Tokyo automatically — open the 2028 call when it appears.

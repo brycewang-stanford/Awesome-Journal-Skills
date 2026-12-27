@@ -15,7 +15,7 @@
 
 本仓库是有立场的。它**不是**通用的"运营"或"供应链写作"工具箱，**也不**面向分析型 OR/优化研究。它是围绕 JOM 核心标准打造的 **JOM 专用**技能栈：一项*实证*研究，且**运营必须是研究问题的核心，而不只是研究的情境** ——"是观察使研究成为实证 (it is the observation that renders the research empirical)"。覆盖范围包括：以运营为核心的选题、先验的 OM 理论构建、面向 OM/SCM 学术对话的文献定位、实证设计（问卷、档案/二手数据、田野、案例、实验、干预式研究）、数据分析与效度、兼顾学术与实践的双重贡献提炼、符合 APA 体例的图表与文风、通过 Wiley ReX 的"按 Department 路由 + 投稿信协议 + 必备清单"投稿、非对称的双盲评审流程，以及多轮 R&R 答复。
 
-> 仅描述持久规范。共同主编、Department 名单、版面费、APC、摘要字数限制及确切篇幅规则会变化 —— 请务必以 ASCM/JOM 官方页面、Wiley JOM 作者指南与当前作者资源页面为准。未在权威页面确认的事项，在 [`resources/official-source-map.md`](resources/official-source-map.md) 中标记为 **待核实**。
+> 仅描述持久规范。共同主编、Department 名单、版面费、APC、摘要字数限制及确切篇幅规则会变化 —— 请务必以 ASCM/JOM 官方页面、Wiley JOM 作者指南与当前作者资源页面为准。未在权威页面确认的事项，在 [`resources/official-source-map.md`](resources/official-source-map.md) 中标记为 **需复核**。
 
 ---
 
@@ -120,9 +120,9 @@ jom-rebuttal（R&R 答复）
 ### 资源
 
 - [`skills/jom-submission/templates/cover_letter_template.md`](skills/jom-submission/templates/cover_letter_template.md) —— 含 Department + 评审推荐 + 披露协议的 JOM 投稿信
-- [`skills/jom-submission/templates/checklist.md`](skills/jom-submission/templates/checklist.md) —— 10 类投稿前自检（必备清单）
+- [`skills/jom-submission/templates/checklist.md`](skills/jom-submission/templates/checklist.md) —— 10 类投稿前自检（JOM 官方投稿清单须另行填写提交）
 - [`resources/external_tools.md`](resources/external_tools.md) —— 实证 OM 数据源（Compustat / Panjiva / FactSet Revere / Qualtrics / Prolific / IMSS-GMRG-HPM）与分析软件（Mplus / R lavaan / Stata reghdfe 与 csdid / NVivo）
-- [`resources/official-source-map.md`](resources/official-source-map.md) —— 每条期刊事实及其官方 URL 与访问日期；未核实项标记为 **待核实**
+- [`resources/official-source-map.md`](resources/official-source-map.md) —— 每条期刊事实及其官方 URL 与访问日期；未核实项标记为 **需复核**
 
 ---
 

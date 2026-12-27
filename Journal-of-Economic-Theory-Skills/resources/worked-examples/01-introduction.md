@@ -10,8 +10,8 @@
 
 This demonstrates the **JET introduction arc** from `jet-contribution-framing` and `jet-writing-style`:
 **the question theoretically posed → the result stated as a theorem → why it matters (the delta from
-prior theory) → what it does *not* claim (scope guardrail) → subfield signal**, with the JET rule that
-a desk editor and two expert referees must **see the theoretical contribution on the first page**. A
+prior theory) → what it does *not* claim (scope guardrail) → subfield signal**, with this pack's advice that
+a desk editor and the expert referees should **see the theoretical contribution on the first page**. A
 JET introduction is *not* a data-story arc — it is a precise statement of *what is now known that was
 not before*. The lead deliverable is a **theorem (or a genuinely new model / characterization)**, not a
 regression coefficient (`jet-topic-selection` scope gate).

@@ -17,9 +17,9 @@ description: Use when results may be fragile or when multiple-testing / out-of-s
 
 RFS punishes **fragile results** and, in cross-sectional asset pricing, **undisciplined multiple testing**. Build the battery proactively — a result that only the authors can reproduce in one specification is treated as no result.
 
-Two RFS-specific mechanisms raise the bar above JF/JFE:
+Two RFS mechanisms raise the bar:
 - **Public code release is a condition of publication.** Referees and post-publication readers can and do re-run your code. A robustness claim you cannot reproduce from the released code is a liability, not a footnote — design the battery so the released scripts regenerate every check.
-- **Registered Reports neutralize the multiple-testing critique by construction.** Because RFS offers **pre-results review** (the format it pioneered in finance), pre-specifying the hypothesis and the test *before* seeing outcomes is the strongest possible answer to "you data-mined this." Even outside the Registered Report track, pre-specification is the RFS-preferred defense. The q-factor spanning logic of Hou, Xue, and Zhang (2015) "Digesting Anomalies" (RFS 28(3)) is a model for confronting the anomaly zoo head-on.
+- **Registered Reports neutralize the multiple-testing critique by construction.** RFS pioneered **pre-results review** in finance (no RFS call is open, checked 2026-12-27), and pre-specifying the hypothesis and the test *before* seeing outcomes is the strongest possible answer to "you data-mined this." Even outside the Registered Report track, pre-specification is a strong defense. The q-factor spanning logic of Hou, Xue, and Zhang (2015) "Digesting Anomalies" (RFS 28(3)) is a model for confronting the anomaly zoo head-on.
 
 ### A. General-fragility battery (all empirical papers)
 - **Alternative specifications**: different FE, control sets, functional forms — show the coefficient is stable.

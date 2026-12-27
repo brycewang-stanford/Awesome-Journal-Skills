@@ -3,8 +3,8 @@
 Access date: 2026-07-09
 
 Use these tools after reopening the current ACM MM cycle pages. ACM MM rules change by
-edition, and access to `*.acmmm.org` may be gated (direct fetches returned HTTP 403 at
-check time — read via search renderings and cross-check ACM DL / OpenReview / dblp).
+edition. Direct fetches of `*.acmmm.org` returned HTTP 403 on 2026-07-09 but answered
+normally on 2026-11-24 and 2026-12-28; cross-check ACM DL / OpenReview / dblp if blocked.
 
 ## Official workflow
 

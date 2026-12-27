@@ -21,7 +21,8 @@ page before relying on them.
   Academy; awards the Brian Barry Prize.
 - **Portal:** Editorial Manager (`editorialmanager.com/bjpols`; confirmed on the Cambridge
   "Submitting your materials" page 2026-12-27).
-- **Review model:** **double-blind** — anonymize the manuscript; provide a separate title page.
+- **Review model:** **double-blind** — anonymize the manuscript. A separate title page is
+  Cambridge's general advice; the journal's own pages do not mention one (see Declarations).
 - **Formats:** **Research Articles** (generally 4,000–10,000 words; longer only "in exceptional
   circumstances"), **Letters** (up to 4,000 words), **Comments** (occasional replies to BJPS pieces).
   Everything counts — notes, tables, captions, abstract — **except the appendix and the bibliography**.
@@ -62,7 +63,7 @@ page before relying on them.
 - [ ] No links to personal/university websites; no obvious self-references ("as we showed in…")
 - [ ] Identifying **file metadata stripped** (document properties, comments)
 - [ ] Anonymized pre-analysis plan / OSF link if preregistration is referenced
-- [ ] Separate (non-anonymous) title page prepared as a distinct file
+- [ ] Separate (non-anonymous) title page prepared as a distinct file (Cambridge's general advice; the journal's own pages do not mention one)
 
 ### Format & metadata
 - [ ] In-text author-date citations; **Cambridge A** reference list, consistent and complete

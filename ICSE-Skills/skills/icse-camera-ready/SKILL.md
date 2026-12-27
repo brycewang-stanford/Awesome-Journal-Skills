@@ -80,7 +80,7 @@ integrity problem; disclosed corrections are routine science.
 The ICSE 2028 call states that at least one author of each accepted paper
 must register and present, and assumes an in-person conference (virtual
 presentation only if the event turns virtual or hybrid). Other items were not
-published for the 2028 cycle at check time (2026-12-27) and are 待核实 on the
+published for the 2028 cycle on 2026-12-27; check them on the
 live pages once acceptance emails go out:
 
 - The exact submission system/vendor instructions (the dates are posted:
@@ -121,5 +121,5 @@ citation graphs are built from whichever version spreads first.
 [De-anonymization] sweep results; availability links now DOI-permanent
 [Production gate] table above -> pass/fail per row
 [Change log] accepted -> camera-ready diffs; disclosed items
-[Obligations] deadline / registration / presentation — verified or 待核实 with owner
+[Obligations] deadline / registration / presentation — confirmed or still open, with owner
 ```

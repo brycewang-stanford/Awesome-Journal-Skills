@@ -33,6 +33,8 @@ invitations (which would show file-size caps) are not visible to guests.
 | 8 | https://eccv.ecva.net/Conferences/2026/AuthorContributionTypes | One primary Contribution Type per paper (Algorithms/General, Theory/Foundational, Applied/Systems, Datasets/Benchmarks, Concept & Feasibility); Dataset Release Policy. | 2026-12-27 (direct) |
 | 9 | https://eccv.ecva.net/Conferences/2026/WhatIsNew and https://eccv.ecva.net/Conferences/2026/ReviewerGuide | 2026 enforcement regime, reviewer LLM ban, reviewing timeline, minimum of three reviews per paper. | 2026-12-27 (direct) |
 | 10 | https://eccv.ecva.net/Conferences/2026/Registration | Every paper covered by a full (not student, not virtual) registration of a listed author; one registration covers up to 2 papers; main-conference authors registered by July 17, 2026; fees. | 2026-12-27 (direct) |
+| 10a | https://eccv.ecva.net/Conferences/2026/AcceptedPapers | ECCV 2026 accepted-papers list ("preliminary pending publisher checks"): 2,834 entries. | 2026-12-27 (direct) |
+| 10b | https://www.kth.se/en/eecs/nyheter/kth-played-a-key-role-in-bringing-eccv-back-to-sweden-after-32-years-1.1496376 | KTH news item: ECCV 2026 received 10,473 paper submissions, with more than 2,800 papers in the main programme. | 2026-12-27 (direct) |
 | 11 | https://docs.google.com/document/d/1DCMcCdtZbrYtG1oi7qeT8--D3GPc9mLg/edit | Camera-ready instructions from the ECCV 2026 Publication Chairs, linked from source 2: Meteor upload, at most 15 pages excluding references and at least 6, single upload, Licence-to-Publish signed online, supplementary material folder. | 2026-12-27 (direct) |
 | 12 | https://openreview.net/group?id=thecvf.com/ECCV/2026/Conference | Official ECCV 2026 OpenReview conference group. | 2026-07-08 |
 | 13 | https://link.springer.com/conference/eccv | Springer LNCS as the ECCV proceedings series (version of record); ECCV 2024 = 18th European Conference, Milan, Sept 29 - Oct 4, 2024; LNCS volumes 15059-15147; 2,387 papers from 8,585 submissions; volume editors Leonardis, Ricci, Roth, Russakovsky, Sattler, Varol. | 2026-07-08 |
@@ -94,24 +96,29 @@ invitations (which would show file-size caps) are not visible to guests.
 ## Corrected on 2026-12-27
 
 - Conference end date: September 12, not September 13 (sources 1, 2).
-- Edition number: 19th (was 待核实).
+- Edition number: 19th.
 - Profile completion deadline: finally March 6, not March 2.
 - Rebuttal new-results rule, camera-ready page basis, licence mechanics, reproducibility checklist
-  (optional guide only) and in-person presentation duty: settled above (were 待核实).
+  (optional guide only) and in-person presentation duty: settled above.
 
 ## Reported facts (not re-verified on a primary page)
 
+- ECCV 2026: 2,834 accepted papers on the official list (source 10a) of 10,473 submissions reported
+  by KTH (source 10b), about 27.1%. The ECCV pages read state no submission count, and a
+  WASP post seen only in search results gives 2,883 accepted.
 - ECCV 2024 acceptance arithmetic: 2,387 of 8,585 (~27.8%), from Springer volume front-matter
   summaries as rendered in search results on 2026-07-08.
 - About 93 workshops at ECCV 2026, from a workshop-page rendering on 2026-07-08; the live page on
   2026-12-27 shows 92 project-page links.
 
-## 待核实 (to verify before relying)
+## Not stated or not published (read 2026-12-27)
 
-- Supplementary-material size caps and allowed file formats on OpenReview: not stated on the policy
-  pages, and the form itself is not visible to guests.
-- ECCV 2026 submission and acceptance counts: not found on the pages read.
-- Everything about ECCV 2028: host, dates, deadlines, platform, page rules.
+- **Supplement size cap and allowed file types: not stated** in the Submission Policies or the
+  author FAQs (sources 4, 6). The OpenReview submission invitation has expired, so the form cannot
+  be read either. The FAQs do say that supplementary PDFs have no format requirement and may be
+  double-column.
+- **ECCV 2028:** no host, date, deadline, platform or page rule is published
+  (https://eccv.ecva.net/Conferences/2028 returns 404). Recheck each cycle.
 
 ## Cycle-volatile by construction
 

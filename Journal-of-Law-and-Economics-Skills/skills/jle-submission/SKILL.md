@@ -101,7 +101,7 @@ An author about to submit a tort-reform paper runs the preflight and catches thr
 ```
 【Front matter】title page named (NOT anonymized) + abstract ≤150 words? [Y/N]
 【Style】consistent citations; SEs + clustering in exhibits? [Y/N]
-【Length】live instructions page checked for a limit? [Y/N — else 待核实]
+【Length】no limit is stated in the instructions (checked 2026-12-28); live page rechecked? [Y/N]
 【Fee】US$100 ready to pay (non-refundable)? [Y/N]
 【Replication readiness】package buildable + DAS drafted? [Y/N]
 【Declarations】JLE disclosure form per coauthor; AI-use footnote if needed; not under review elsewhere? [Y/N]
@@ -117,4 +117,3 @@ Right before pressing submit, confirm the four items most likely to trigger an a
 - [`templates/checklist.md`](templates/checklist.md) — pre-submission self-check
 - [`templates/manuscript_template.md`](templates/manuscript_template.md) — lightweight manuscript scaffold
 - [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — official UChicago Press / JLE URLs behind every fact
-```

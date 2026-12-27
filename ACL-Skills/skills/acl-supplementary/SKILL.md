@@ -56,7 +56,7 @@ which makes this section the cheapest goodwill in the whole submission.
 
 ## Archive rules and hygiene
 
-- Upload software/data as .tgz or .zip in the OpenReview fields; personal
+- Upload software as a single .tgz or .zip and data as a separate one in the OpenReview fields; personal
   cloud-storage links are barred, and any external page must be anonymous and
   untracked.
 - Strip authorship trails: git history, notebook metadata, absolute paths with

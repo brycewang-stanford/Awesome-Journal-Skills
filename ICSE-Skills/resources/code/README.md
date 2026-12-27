@@ -30,8 +30,9 @@ python3 ../../../shared-resources/ml-conference-methods/code/check_repro_package
 
 - **Everything decision-critical is inside the 10 pages** — the package is
   evidence, not overflow (see `../../skills/icse-supplementary/SKILL.md`).
-- **The Data Availability section exists after the Conclusion** and matches
-  what the package actually contains (`../../skills/icse-reproducibility/SKILL.md`).
+- **The Data Availability section exists after the Conclusion** (ICSE 2027
+  wording; the 2028 policy page is not posted yet) and matches what the package
+  actually contains (`../../skills/icse-reproducibility/SKILL.md`).
 - **Mining provenance is pinned** — repo SHAs, corpus extraction date, and the
   extracted dataset archived, not just the queries.
 - **LLM evidence is cached** — raw model responses stored, model identifiers

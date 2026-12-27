@@ -30,7 +30,7 @@ description: Use when choosing and applying a theory-construction method for an 
 
 ## Building each component well
 
-- **Constructs**: a good construct is *necessary* (the theory cannot be stated without it), *distinct* (not a synonym), and has a clear domain and scope conditions (Suddaby's construct-clarity criteria, AMR 2010, DOI 10.5465/amr.2010.0419). Define what it excludes, not only what it includes. Construct domain is the conceptual analog of avoiding a contaminated sample — but done in argument, not data cleaning.
+- **Constructs**: a good construct is *necessary* (the theory cannot be stated without it), *distinct* (not a synonym), and has a clear domain and scope conditions (Suddaby's construct-clarity criteria, AMR 2010, DOI 10.5465/amr.35.3.zok346). Define what it excludes, not only what it includes. Construct domain is the conceptual analog of avoiding a contaminated sample — but done in argument, not data cleaning.
 - **Relationships**: derive, don't assert. Each link should follow from the constructs and an explicit mechanism. Specify form (causal / recursive / moderating / mediating / constitutive).
 - **Mechanisms**: name the engine — the *why* that makes theory explanatory rather than descriptive (Whetten, AMR 1989, DOI 10.5465/amr.1989.4308371). Prefer mechanisms with micro-foundations — actors doing things for stated reasons — over black-box "is associated with."
 - **Boundary conditions**: state the contextual, temporal, and level limits. Strong theory specifies its own scope; this is contribution, not hedging.

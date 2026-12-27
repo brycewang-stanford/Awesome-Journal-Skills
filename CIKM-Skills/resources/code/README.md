@@ -27,8 +27,8 @@ The smoke checker knows nothing about this venue's habits, so verify by hand:
 - **KG snapshot pinning** — upstream dump date, extraction queries, per-relation
   counts (see `../../skills/cikm-reproducibility/SKILL.md`).
 - **Anonymity of the artifact itself** — commit authors, hostnames, notebook
-  metadata; CIKM review is double-blind and the artifact is part of the submission
-  surface.
+  metadata; Full and Short Research review is double-blind and the artifact is part of the
+  submission surface (Applied, Resource and Demo were single-blind in 2026).
 - **GenAI-disclosure consistency** — generated code/data/labels in the package must
   match what the paper's GenAI Usage Disclosure section declares.
 - **Budget reality** — nothing decision-critical may live only in the artifact,

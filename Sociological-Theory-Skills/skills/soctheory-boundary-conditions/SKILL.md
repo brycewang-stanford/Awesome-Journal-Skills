@@ -49,7 +49,7 @@ implying…") and protects the contribution:
 - It does not claim to explain phenomena outside the substantive domain.
 - It does not claim the mechanism is the *only* one operating, only that it is operative and
   consequential.
-- It does not claim empirical confirmation (ST does not test) — only theoretical adequacy.
+- It does not claim empirical confirmation (a theory paper does not test) — only theoretical adequacy.
 - It does not claim to subsume the rival theories it engages, unless argued for in
   `soctheory-argument-development`.
 

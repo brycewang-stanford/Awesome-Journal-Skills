@@ -66,7 +66,7 @@ computation, or a well-powered experiment. Check licenses and current terms befo
   `requirements.txt`, recorded Gambit/oTree versions), set and report random seeds for any simulation
   or randomization, and ship a `run_all` script that regenerates every numerical example, figure, and
   experimental table from raw data or solver inputs.
-- Archive on a stable repository (Mendeley Data, Zenodo, OSF) with a README.
+- Archive on a stable repository (Mendeley Data, Zenodo, Dataverse) with a README. OSF: no new OSF projects since 2026-11-16, and all become read-only after 2027-02-19 (https://www.cos.io/osf-changes, read 2026-12-28).
 
 ## 7. References & disclosure
 

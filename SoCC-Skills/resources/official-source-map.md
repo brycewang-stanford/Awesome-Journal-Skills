@@ -27,7 +27,7 @@ this collection). Official pages were therefore read through **WebSearch renderi
 URLs** (snippets and cached text) and cross-checked across at least two independent surfaces:
 the SoCC HotCRP deadlines page, the ACM Digital Library SoCC proceedings, dblp's `conf/cloud`
 stream, and wikicfp/PaperPilot deadline mirrors. Facts that could not be pinned to a primary
-rendering plus one cross-check are labeled **待核实**. Name-collision guard: **IEEE SoCC** is the
+rendering plus one cross-check are labeled as open; on 2026-12-27 none was left. Name-collision guard: **IEEE SoCC** is the
 *IEEE International System-on-Chip Conference* (`ieee-socc.org`), an unrelated hardware venue —
 **no fact in this pack derives from it**; this pack is exclusively the ACM Symposium on Cloud
 Computing at `acmsocc.org`.
@@ -135,9 +135,12 @@ corresponding author's institution is in ACM Open (source 15), and USD 500 / USD
 - Whether a later edition runs a **dedicated artifact-evaluation track** and which ACM badges it
   offers (none announced for 2026).
 - The AI-disclosure wording, the reserve-reviewer policy and the paper categories.
-- **SoCC 2027: 待核实, all of it** (dates, venue, rounds, rules, chairs) — nothing is published.
-- The ACM charge as applied to SoCC: no SoCC page states one, so **待核实** with the edition. The
-  ACM-wide 2026 and 2027 prices were read directly on other ACM conference sites (sources 15-16).
+- **SoCC 2027: nothing is published** (dates, venue, rounds, rules, chairs). On 2026-12-27
+  https://acmsocc.org/2027/ returned 404 and the conference archive at https://acmsocc.org/ listed 2026
+  as its latest edition. Recheck each cycle.
+- The ACM charge: the SoCC 2026 home, call, registration, officers and awards pages do not state one (read
+  2026-12-27). The ACM-wide 2026 and 2027 prices were read directly on other ACM conference sites
+  (sources 15-16); recheck the rate each cycle.
 - Settled 2026-12-27: the 2026 General Chairs, the PC Co-Chairs, the AI-use rule, and the industry
   and vision categories. No poster track is described in the 2026 call.
 

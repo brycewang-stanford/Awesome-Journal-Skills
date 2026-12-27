@@ -51,7 +51,7 @@ A proposition that cannot fill *warrant* and *rebuttal* is an assertion, not a t
 
 ## Handling rivals without data
 
-Because ST does not test, you adjudicate rivals **theoretically**:
+Because a theory paper does not test, you adjudicate rivals **theoretically**:
 
 | Rival situation | Theoretical move |
 |-----------------|------------------|

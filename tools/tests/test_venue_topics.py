@@ -66,6 +66,10 @@ class TestCleanTitle(unittest.TestCase):
                             "                    An Intergenerational Perspective"),
             "The Effect of Education Policy on Crime: An Intergenerational Perspective")
 
+    def test_a_title_escaped_twice_leaves_no_entity_names_behind(self):
+        self.assertEqual(fvt.clean_title("China&amp;rsquo;s <i>firms</i>"),
+                         "China\u2019s firms")
+
 
 class TestDblpRules(unittest.TestCase):
     """Four rules, each an equality. DBLP's own search is fuzzy; this must not be."""
@@ -362,10 +366,20 @@ class TestStatedIssns(unittest.TestCase):
         self.assertEqual(fvt._issns_in(Path("/nonexistent/x.md")), set())
 
 
-class TestCleanTitle(unittest.TestCase):
-    def test_a_title_escaped_twice_leaves_no_entity_names_behind(self):
-        self.assertEqual(fvt.clean_title("China&amp;rsquo;s <i>firms</i>"),
-                         "China\u2019s firms")
+class TestCutShort(unittest.TestCase):
+    """A list that stopped at an unread page is not the venue's list."""
+
+    def titles(self, ending):
+        page = {"message": {"items": [{"title": ["Deep sea fishing"]}], "next-cursor": "x"}}
+        with unittest.mock.patch.object(fvt, "_CUT_SHORT", set()) as cut, \
+                unittest.mock.patch.object(fvt, "fetch", side_effect=[page, ending]):
+            return fvt._crossref_titles_for("0000-0001", 400), set(cut)
+
+    def test_an_unread_page_marks_the_source(self):
+        self.assertEqual(self.titles(fvt.Declined("HTTP 503"))[1], {"0000-0001"})
+
+    def test_a_definite_no_does_not(self):
+        self.assertEqual(self.titles(fvt.Refused("HTTP 404"))[1], set())
 
 
 class TestDeriveTopics(unittest.TestCase):

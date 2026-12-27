@@ -4,7 +4,7 @@
 > an **IEEE TCDE award citation** or an institutional press release naming the ICDE award,
 > then cross-checked for the ICDE edition, author list, and year. Papers that could not be
 > cleanly confirmed as **ICDE** (as opposed to a SIGMOD or VLDB sibling) were **omitted and
-> documented below**. This is deliberately a short, verified list — six confirmed anchors beat
+> documented below**. This is deliberately a short, verified list — three confirmed anchors beat
 > a long guessed one.
 >
 > **Sibling-confusion guard:** ICDE is **not** SIGMOD and **not** VLDB. The three venues
@@ -14,8 +14,9 @@
 >
 > **Use principle (zero hallucination):** this file gives **positioning guidance only**. It
 > does not reproduce or invent results, throughput numbers, or table values — read the
-> original on IEEE Xplore before citing anything. For ICDE-specific policy and the
-> do-not-misattribute list, see [`../official-source-map.md`](../official-source-map.md).
+> original on IEEE Xplore before citing anything. For ICDE-specific policy, see
+> [`../official-source-map.md`](../official-source-map.md); the do-not-misattribute list is the
+> omissions section below.
 
 ---
 

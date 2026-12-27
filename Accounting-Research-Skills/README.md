@@ -13,7 +13,7 @@ English | [简体中文](README.zh-CN.md)
 
 Agent skill stack for manuscripts targeted at **《会计研究》 (Accounting Research)** — the flagship journal of the Accounting Society of China (中国会计学会), the only accounting title among CSSCI sources, and an NSFC management-science Class-A journal (monthly; founded 1980; ISSN 1003-2886; CN 11-1078/F).
 
-This repository is opinionated. It is **not** a generic empirical-finance toolbox. It is an **Accounting-Research-specific** stack built around the journal's defining bar: **archival capital-market empirics with accurate institutional / standard-setting detail and an information mechanism — distinguished from generic corporate finance.**
+This repository is opinionated. It is **not** a generic empirical-finance toolbox. It is an **Accounting-Research-specific** stack built around one kind of paper: **archival capital-market empirics with accurate institutional / standard-setting detail and an information mechanism — distinguished from generic corporate finance.** That focus is this pack's choice: the official guide accepts empirical and normative research alike and encourages normative papers.
 
 Verified journal facts live in [`resources/journal-profile.md`](resources/journal-profile.md) with source links.
 

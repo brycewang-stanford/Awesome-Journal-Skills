@@ -2,11 +2,11 @@
 
 ## Title
 
-A concise title naming the mechanism or contribution.
+A concise title naming the mechanism or contribution, at most 15 words.
 
 ## Abstract
 
-State the question, design or review frame, key finding, and implication. Re-check any journal-specific word limit.
+State the question, design or review frame, key finding, and implication. At most 250 words, entered in the portal field only; do not put it in the main document.
 
 ## 1. Introduction
 

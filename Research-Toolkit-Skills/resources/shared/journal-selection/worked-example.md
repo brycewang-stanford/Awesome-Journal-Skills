@@ -181,8 +181,8 @@ order, go back to step 2 and add a rung that will realistically take the paper.
 ## What this example is not
 
 It is not evidence that the matcher works. That is what
-[`eval/RESULTS.md`](eval/RESULTS.md) is for, on 861 held-out papers, and it reports
-R@10 = 65.4% from a bare title — which is to say the shortlist above is a good case, and
+[`eval/RESULTS.md`](eval/RESULTS.md) is for, on 859 held-out papers, and it reports
+R@10 = 65.3% from a bare title — which is to say the shortlist above is a good case, and
 a bare-title query on a thinner discipline would not look like this.
 
 ---

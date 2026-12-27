@@ -29,7 +29,7 @@ Because the contribution must **travel across departments**, avoid sub-field jar
 ## Citation and format house style
 
 - **Author-year (name–date)** in-text citations, e.g., (Norman 1977) or Norman (1977); alphabetical reference list in INFORMS/journal style.
-- Manuscripts double- or 1.5-spaced, **11-pt font, 1-inch margins**; PDF preferred for submission.
+- Manuscripts double- or 1.5-spaced, **11-pt font, 1-inch margins**; submitted as a PDF.
 - Keep prose active and direct; cut throat-clearing and redundant restatement.
 
 ## Length discipline
@@ -38,7 +38,7 @@ There is no formal limit at initial submission, but brevity is rewarded and **in
 
 ## Worked micro-example (illustrative): tightening a platform-competition draft
 
-Because Management Science is the broad multidisciplinary INFORMS flagship, the Department Editor first reading your prose may be from another field entirely. An Information Systems / Business Strategy submission models two-sided platform competition with an empirical test. The draft abstract opens: "We study the interaction between cross-side network effects and seller multi-homing under heterogeneous buyer search costs." A reader cannot tell what was found.
+Because Management Science is the broad multidisciplinary INFORMS flagship, the Department Editor first reading your prose may be from another field entirely. An Information Systems / Strategy submission models two-sided platform competition with an empirical test. The draft abstract opens: "We study the interaction between cross-side network effects and seller multi-homing under heterogeneous buyer search costs." A reader cannot tell what was found.
 
 Front-loaded rewrite (numbers illustrative): "When buyer search costs fall by half, the equilibrium flips from single- to multi-homing and platform commissions drop from 15% to about 9%; a marketplace lowering friction should expect thinner take rates, not fatter." Now result, mechanism, and decision lever land in one sentence a finance or operations reader also grasps. The discipline: claim the qualitative flip robustly, but treat the 9% as illustrative of direction, not a forecast.
 

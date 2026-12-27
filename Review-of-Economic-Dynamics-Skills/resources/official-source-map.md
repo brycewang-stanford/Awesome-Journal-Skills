@@ -94,8 +94,9 @@ Internet Archive snapshots, with the fee cross-checked in a current search-engin
 
 ## Scope note encoded in skills
 
-- The Guide describes RED as the official journal of the Society for Economic Dynamics, open to any area of
-  economics that meets its standards; the SED page describes applications of dynamic economic theory, with
+- The Guide describes RED as the official journal of the Society for Economic Dynamics, publishing "meritorious
+  original contributions to dynamic economics" with a scope "intended to be broad", in any area of economics that
+  meets its standards; the SED page describes applications of dynamic economic theory, with
   related measurement and empirical papers welcome. The pack's "method and lens" framing is its own synthesis.
 
 ## Machine-readable submission rules

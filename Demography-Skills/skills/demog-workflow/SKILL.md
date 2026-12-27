@@ -27,7 +27,7 @@ study that merely uses demographic data in passing.
 | Short response/perspective on published work or a debate | **Commentary** (<= 2,000 words) | `demog-literature-positioning` + `demog-writing-style` |
 
 > Word caps are **main-text** counts (exclude abstract, keywords, footnotes, acknowledgments). Confirm
-> current caps on the official page (see 待核实).
+> current caps on the official page.
 
 ## Routing map (stage -> skill)
 

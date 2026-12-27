@@ -70,8 +70,8 @@ review. Audit for:
 
 Interspeech allows the PDF to be **revised for a short window after the submission
 deadline** — in 2027, submissions close 9 February and paper updates are accepted
-until 16 February (2026: 25 February → 4 March). The 2027 pages give the date but not what
-may change (待核实): in 2026 only the PDF, media files, title and abstract could be updated,
+until 16 February (2026: 25 February → 4 March). The 2027 author pages give the date but do not state
+what may change (read 2026-12-28): in 2026 only the PDF, media files, title and abstract could be updated,
 with topics and authors frozen, and in 2027 the author list is frozen at the deadline. Plan for it deliberately:
 
 | Days after deadline | Sanctioned use of the update window |
@@ -121,8 +121,9 @@ bidding on the metadata you froze, and wholesale content swaps invite chair scru
 Portal fields outlive the PDF — the Archive entry, review assignment, and
 program are generated from them:
 
-- **Title**: identical to the PDF, punctuation included; it freezes at the
-  deadline in most cycles.
+- **Title**: identical to the PDF, punctuation included; treat it as final at the
+  deadline (2026 still allowed title and abstract edits in the update window; the 2027
+  pages do not say).
 - **Abstract**: paste from the PDF source, not from an old draft; reviewers bid
   on this text.
 - **Authors + order**: complete and final; the list is frozen at the deadline and the PDF must
@@ -144,7 +145,8 @@ program are generated from them:
 - Portal outage or personal emergency at the cutoff: email the Technical Program
   Chairs immediately with evidence; discretion exists but shrinks by the hour.
 - Wrong file uploaded and the deadline passed: the paper-update window is your
-  sanctioned repair channel for the PDF — but metadata errors need a chair email.
+  sanctioned repair channel for the PDF — but the 2027 pages do not say whether metadata
+  can change then, so email the chairs about metadata errors.
 - Discovered identity leak after the deadline: update the PDF within the window
   and document the fix; do not silently hope.
 

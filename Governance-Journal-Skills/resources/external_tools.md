@@ -74,8 +74,8 @@ licenses and current access terms before use, and verify any *Governance*-specif
 ## 3. Transparency, preregistration & deposit
 - Replication/reproduction package + a **Data Availability Statement** are central for *Governance*:
   state whether materials are available and how to access them (see `govern-transparency-and-data`)
-- DOI-citable repositories (recommended): **OSF**, **Harvard Dataverse**, **Zenodo**; **QDR** for
-  access-controlled qualitative data
+- DOI-citable repositories (recommended): **Harvard Dataverse**, **Zenodo**; **QDR** for
+  access-controlled qualitative data. OSF: no new OSF projects since 2026-11-16, and all become read-only after 2027-02-19 (https://www.cos.io/osf-changes, read 2026-12-28)
 - Preregistration / pre-analysis plans: **OSF Registries**, EGAP, AsPredicted — *Governance* allows an
   **anonymized pre-analysis plan** as supplementary material; mark registered vs. exploratory analyses
 

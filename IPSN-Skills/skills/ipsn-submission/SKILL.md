@@ -64,8 +64,8 @@ identifying hardware imagery.
 ## Dataset and artifact at submission
 
 - Provide an **anonymized** dataset/firmware link or archive, and state what will be released after
-  acceptance. IPSN's artifact and Best Research Artifact culture makes a missing release story a
-  scored weakness, not a neutral choice.
+  acceptance. The SenSys 2027 call sets no penalty for a missing release story, but in a
+  community with this artifact culture reviewers tend to notice it.
 - Log **energy/latency measurement conditions** and **ground truth** now; these cannot be
   reconstructed at review time.
 
@@ -79,7 +79,7 @@ identifying hardware imagery.
 | Topics that do not match the contribution (platform paper tagged as an estimator, or the reverse) | Reviewer mismatch | Fix the topic choices before the deadline |
 | Short paper outside the visions/experiences/tools/datasets/benchmarks category | Wrong paper type | Submit as a full paper |
 | Human-participant study without an ethical statement | Missing required statement | Add it in generic wording, no institution named |
-| No dataset/firmware release story | Scored against the paper | Add an anonymized package + a release statement |
+| No dataset/firmware release story | Reviewer concern, not a stated rule | Add an anonymized package + a release statement |
 | Same work under review elsewhere | Dual-submission exposure | Withdraw one venue; verify the current concurrent-submission wording |
 
 ## Final-week order of operations

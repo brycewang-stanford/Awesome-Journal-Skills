@@ -73,8 +73,8 @@ The rewrite names the unit, the spatial inference, the mechanism split, and the 
 
 - Abstract should be 150-250 words.
 - Provide 4-6 keywords and JEL classification codes.
-- Include Statements/Declarations where required by Springer.
-- LLMs cannot be authors; disclose LLM use if applicable.
+- Include a "Statements and Declarations" section with Competing Interests; submissions without it are returned as incomplete.
+- LLMs cannot be authors; document LLM use in the Methods section (AI-assisted copy editing is exempt).
 - Use editable LaTeX source or Word files.
 
 ## Output format

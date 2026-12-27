@@ -92,4 +92,4 @@ evidence. This grid keeps the posture honest; confirm mechanics against the curr
 ## Supplementary resources
 
 - [`../../resources/external_tools.md`](../../resources/external_tools.md) — reproducibility tooling, repositories, and geomasking options
-- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — T&F data-availability and AAG ethics references
+- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — T&F data-sharing policy and required statements

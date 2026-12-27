@@ -54,8 +54,8 @@ to re-verify.
 | Over 18 pages (excluding references) | Desk reject | None after the deadline |
 | Template/format non-compliance | Desk reject possible | None |
 | Fabricated or unverifiable reference | Desk reject | None |
-| Author identity leak in PDF or metadata | Desk reject | None |
-| Missing `review`/`anonymous` options | Chair flag | Only before the deadline |
+| Author identity leak in PDF or metadata | Double-anonymity violation; the 2027 call names no penalty | Only before the deadline |
+| Missing `review`/`anonymous` options | The 2027 call strongly encourages them; without `anonymous` the author block shows | Only before the deadline |
 | Evaluation without real subjects or a baseline | Review-stage loss | Fixable only before submission |
 
 ## Final-week sequence for a testing/analysis paper

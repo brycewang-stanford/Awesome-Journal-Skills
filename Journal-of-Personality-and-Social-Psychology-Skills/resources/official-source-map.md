@@ -8,7 +8,10 @@ submission-guidelines page (https://www.apa.org/pubs/journals/psp/submit, "Date 
 2026") and the journal home page. APA's Incapsula bot wall returns an empty challenge page to direct
 `curl`/WebFetch, so the guidelines were **read via the r.jina.ai reader rendering** of the live URL,
 and the journal home page (editors, ISSN) via its Internet Archive snapshot of 2026-11-15. Changes
-found on 2026-11-24 are listed under "Re-verification 2026-11-24" below. Re-verify volatile
+found on 2026-11-24 are listed under "Re-verification 2026-11-24" below. On 2026-12-28 the guidelines were
+read again in the Internet Archive snapshot of 2026-09-16
+(https://web.archive.org/web/20260916084447/https://www.apa.org/pubs/journals/psp/submit) and the home page
+in that of 2026-12-24; the facts added then are marked with that date. Re-verify volatile
 items (current section editors and term, exact word/abstract caps, study caps, fee/APC, TOP-level and
 data-policy wording, accepted manuscript types) on the official page before relying on them — APA
 journal pages and section editorial teams change. JPSP's three sections are **independently edited**
@@ -26,8 +29,8 @@ one section may not hold for another.
   not known to the other); **abstract maximum of 250 words**; ASC limits the **introduction +
   discussion (introduction, any study introductions, Discussion, and General Discussion) to no more
   than 3,500 words** (worded as "we strongly recommend" on the 2026 guidelines page); IRGP limits the **introduction + discussion to no more than 5,000 words in
-  total**; tables and figures are **embedded in the manuscript text** and information in tables does
-  not count toward the word limit; authors must adhere to the **Journal Article Reporting Standards
+  total**; IRGP and PPID ask for tables and figures
+  **embedded in the manuscript text**, and IRGP does not count information in tables toward its limit; authors must adhere to the **Journal Article Reporting Standards
   (JARS)**; APA Style follows the **Publication Manual (7th edition)**; **Transparency and Openness
   Promotion (TOP) Guidelines at Level 2 (Requirement)** effective **July 1, 2021**; articles must
   **state whether data, code, and study materials are posted to a trusted repository** and **whether
@@ -57,7 +60,12 @@ one section may not hold for another.
     any prior rejection from any JPSP section; ethical treatment of human subjects; published work
     using the same data; supplemental material).
   - **All sections:** disclose **prior uses of the data** in the cover letter; **cumulative line
-    numbers** on all submissions; tables and figures embedded; CRediT roles selected at submission.
+    numbers** on all submissions; CRediT roles selected at submission. "Rejection by one section editor
+    is considered rejection by all", so a rejected manuscript must not go to another section (2026-12-28).
+  - **Embedding and supplements (2026-12-28):** IRGP and PPID each instruct authors to embed tables and
+    figures in the text; ASC gives no such instruction. The supplement's table of contents is an IRGP rule.
+  - **ASC criterion (2026-12-28):** a "major theoretical contribution and/or discovery demonstrated with
+    rigorous methods"; a discovery paper needs evidence of the psychological processes involved.
   - **Transparency and openness:** **TOP Level 2** (effective July 1, 2021) for citation, data/code/
     materials transparency, design and analysis transparency, and preregistration; a Method subsection
     titled **"Transparency and Openness"**; links also in the author note; articles must state whether
@@ -103,7 +111,8 @@ one section may not hold for another.
   **established in 1965**, published **monthly** by the **American Psychological Association**; it is
   divided into **three independently edited sections** (ASC — domains of social behavior in which
   cognition plays a major role; IRGP — psychological and structural features of interaction in dyads
-  and groups; PPID — all aspects of personality psychology); **2024 impact factor 6.7**; the
+  and groups; PPID — all aspects of personality psychology); **2024 impact factor 6.7** (the APA home page
+  archived 2026-12-24 shows **6.8**, 5-year 9.1); the
   house format is **a lengthy introduction and literature review followed by several related studies
   that explore different aspects of a theory or test multiple competing hypotheses** (the long-format,
   multi-study norm). The journal's most-cited paper is a methods piece on mediation/moderation cited
@@ -147,13 +156,14 @@ one section may not hold for another.
 - **IRGP "accept with revision" first-round option and triage model.** From the December-2023 SPSP
   announcement only; the 2026 APA guidelines page confirms IRGP's 5-study and 5,000-word rules but
   does not restate the decision categories. Section-specific; confirm before relying. 需复核.
-- **Open-access APC amount.** Submission is free (confirmed 2026-11-24); the guidelines mention an
-  APC for gold open access but give no figure. 需复核.
 - **IRGP editorship.** The editorial-board page links a call for editor nominations for IRGP
   (checked 2026-11-24); the incoming editor and start date are not yet named. 需复核.
 - *Resolved 2026-11-24 and removed from this list:* PPID length rules (journal-wide "no formal word
   limit"), the ≤ 200-word ASC limitations statement, the masking question (masked review for all
-  submissions, all sections) and the submission fee (none).
+  submissions, all sections) and the submission fee (none). *Resolved 2026-12-28:* the gold open-access
+  APC is **USD 3,500** for all APA subscription-based journals, per
+  https://www.apa.org/pubs/journals/resources/open-access as archived 2026-11-30
+  (https://web.archive.org/web/20261130185335/https://www.apa.org/pubs/journals/resources/open-access).
 - **Time-to-decision, desk-rejection / triage rates, reviewers per paper.** Not stated as fixed
   numbers. 需复核.
 
@@ -180,7 +190,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     "portal": {"value": "Editorial Manager, one portal per section: https://www.editorialmanager.com/asc/default.aspx (ASC), /irg/ (IRGP), /pid/ (PPID)", "source": "https://www.apa.org/pubs/journals/psp/submit"},
     "data_code_policy": {"value": "TOP Level 2 (Requirement) since July 1, 2021: state whether data, code and materials are posted to a trusted repository (or the legal/ethical reason they are not); data kept available for at least five years after publication", "source": "https://www.apa.org/pubs/journals/psp/submit"},
     "submission_fee": {"value": "none (submitting a manuscript for peer review is free of charge)", "source": "https://www.apa.org/pubs/journals/psp/submit"},
-    "apc": {"value": null, "note": "an APC applies only to the gold open-access option; the amount is not stated on the official pages as of 2026-11-24"},
+    "apc": {"value": "USD 3,500, only if optional gold open access is chosen", "source": "https://www.apa.org/pubs/journals/resources/open-access", "note": "APA-wide page (all APA subscription-based journals) as archived 2026-11-30"},
     "llm_policy": {"value": "generative-AI use in drafting must be disclosed in the method section and cited; AI cannot be an author", "source": "https://www.apa.org/pubs/journals/psp/submit"},
     "preprint_policy": {"value": "preprints are allowed; prior dissemination described in the author note (2-4 sentences)", "source": "https://www.apa.org/pubs/journals/psp/submit"}
   }

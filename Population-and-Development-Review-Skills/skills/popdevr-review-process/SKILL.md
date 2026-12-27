@@ -30,7 +30,7 @@ referees, with a first decision typically around **three months** after submissi
 4. **Time to decision.** Authors can expect written comments and a decision roughly **three months** after
    submission (a norm, not a guarantee, per the author guidelines).
 5. **Decision and revision.** Standard scholarly outcomes (reject / revise-and-resubmit / accept);
-   confirm exact categories and any timelines on the official page. 待核实.
+   the guidelines list no decision categories (read 2026-12-28).
 
 ## Shape the paper to pass
 

@@ -82,8 +82,8 @@ current access terms before use.
 - One master script (`run_all`) regenerating every table/figure; pin software versions; set seeds.
 
 ## 6. Writing & references
-- Reference managers: Zotero, BibTeX/BibLaTeX, EndNote — set to **author-date (Harvard)** style
-- "Your paper, your way" at first submission: any consistent style with all required elements; DOIs encouraged; full Elsevier styling at revision
+- Reference managers: Zotero, BibTeX/BibLaTeX, EndNote — **author-date** is a safe default (published JCF articles use it)
+- "Your paper, your way": any consistent style with all required elements; DOIs encouraged; the journal applies its style at proof stage
 - Free integrated **SSRN** preprint posting is offered at submission (Elsevier/SSRN perk)
 
 ## 7. Process & portal
@@ -93,7 +93,7 @@ current access terms before use.
 | Submission fee | **US$340 non-refundable**, paid during submission; not refunded on desk reject — verify current amount |
 | Review model | **Single-anonymized (single-blind)**; minimum two reviewers; active desk-rejection |
 | Abstract | **≤ 250 words**; 1–7 keywords; no references in abstract |
-| Declarations | Generative-AI disclosure + competing-interest declaration required |
+| Declarations | Competing-interest declaration required; generative-AI disclosure if such tools were used |
 | Publisher | Elsevier |
 
 ## 8. Cautions

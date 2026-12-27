@@ -99,7 +99,7 @@ If a panel does not serve the figure's one-sentence title, move it to the supple
 - [ ] Scale bars on all micrographs; channels/markers labeled
 - [ ] Legends give `n`, test, error-bar definition
 - [ ] In vivo / human validation panels present where claims need them
-- [ ] Graphical abstract (if used) conveys the mechanism at a glance
+- [ ] Graphical abstract (asked for in the final files) conveys the mechanism at a glance
 
 ## Anti-patterns
 

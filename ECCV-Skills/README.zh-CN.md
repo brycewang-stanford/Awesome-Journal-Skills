@@ -11,13 +11,13 @@
 Papers、Submission Policies、作者模板、What's New、FAQ、Suggested Practices、
 Reviewer Guide、Registration 页面，以及 camera-ready 说明。SpringerLink 的 ECCV
 论文集系列、ECVA papers 门户与 OpenReview group 上次核验为 2026-07-08。
-完整的来源链——URL、访问日期、"仅为转述"的事实与全部**待核实**
+完整的来源链——URL、访问日期、"仅为转述"的事实与官方页面未说明的
 条目——见 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 **周期状态（2026-12-27）：** ECCV 2026（第 19 届，瑞典马尔默，9 月 8–12 日，Malmö
 Arena 与 Malmömässan）已经举办，Springer 论文集各卷已出版。本包把 2026 规则作为
 最新已公布的锚点，用于复盘、改投，以及 **ECCV 2028** 的整周期规划（2028 的一切
-细节均未公布，待核实）。
+细节均未公布，请在 eccv.ecva.net 复查）。
 
 ## 本包依据的核心事实
 
@@ -28,7 +28,7 @@ Arena 与 Malmömässan）已经举办，Springer 论文集各卷已出版。本
   11 月截止日。
 - **三段式投稿链，走 CET 时钟。** 注册 2 月 26 日 → 正文 3 月 5 日晚
   11 点 **CET**（不是 AoE；聚合站因时区换算相差一天）→ 补充材料 3 月
-  12 日。CVF 系姊妹会议已取消的"补充材料晚一周"结构在 ECCV 仍然保留。
+  12 日。"补充材料晚一周"的结构与 CVPR 2027 相同；ICCV 2025 则是同日提交。
 - **Springer LNCS 版式。** 单栏 14 页，**图表计入页数**，超出部分只允许
   参考文献，正文 PDF 不得含附录；模板自 2024 年后已更换。与任何双栏 CVF 版式的页面经济学
   完全不同。
@@ -44,7 +44,8 @@ Arena 与 Malmömässan）已经举办，Springer 论文集各卷已出版。本
   15 页；出版以一位署名作者的 full registration 为前提；开放获取副本经 Springer 和/或 ECVA
   在会前不早于约四周上线；免费镜像在 ecva.net，而非 openaccess.thecvf.com。
 - **规模锚点（转述级）。** ECCV 2024（米兰，第 18 届）：LNCS 第 15059–15147
-  卷，8,585 篇投稿录用 2,387 篇。
+  卷，8,585 篇投稿录用 2,387 篇。ECCV 2026：官方录用列表 2,834 篇，KTH 报道投稿
+  10,473 篇（约 27.1%）。
 - **生态。** 2026 年列出约 93 个 workshop（9 月 8–9 日）；ECVA 的 Koenderink
   Prize 每届授予十年前发表于 ECCV 的论文——本包将其用作"耐久性"品味
   信号，而非规则。
@@ -70,7 +71,7 @@ Arena 与 Malmömässan）已经举办，Springer 论文集各卷已出版。本
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 十五条来源及访问日期，"已核验/转述/待核实"三级分级，以及访问方式披露。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 十七条来源及访问日期，"已核验/转述/官方未说明"三级分级，以及访问方式披露。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 官方在线入口，加五个作者侧核验流程（时钟、模板、政策、审稿义务、出版记录）。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 五篇经 Springer 溯源核验的 ECCV 范文（COCO、SSD、Perceptual Losses、NeRF、RAFT），附自检问题与三大会误归属防呆清单。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 一篇虚构稀疏视角重建论文的首页，改写前 → 改写后，附迁移清单。 |
@@ -109,10 +110,10 @@ skill 路径）、双语 README、MIT `LICENSE`，以及 `assets/cover.svg`
 1. **已核验的 2026 周期事实**——可追溯到 source map 的编号条目（CET 截止
    链、含图表的 14 页规则、参考文献占页的一页 rebuttal、审稿义务执法、
    Springer/ECVA 出版路径）。
-2. **转述级事实**——多个二手渲染一致但未在原始页面重验（2024 录用数据、
+2. **转述级事实**——多个二手渲染一致但未在原始页面重验（2024 与 2026 录用数据、
    93 个 workshop）。
-3. **待核实条目**——以开放问题的形式表述（补充材料大小上限、2026 投稿与
-   录用数量，以及 2028 的全部流程）。
+3. **官方未说明的条目**——以开放问题的形式表述（2026 页面未给出的补充材料大小
+   上限，以及 2028 的全部流程）。
 
 任何 skill 把第 2/3 级材料当第 1 级陈述都是 bug，应对照在线页面修正。
 
@@ -130,8 +131,8 @@ skill 路径）、双语 README、MIT `LICENSE`，以及 `assets/cover.svg`
   本会等两年，所以 `eccv-workflow` 教的是把 CVPR 的 11 月截止与
   ICCV 的奇数年 3 月截止当作显式退路的改投三角。
 - **补充材料机制不同。** 2026 年 ECCV 保留了"正文冻结后一周再交补充
-  材料"的结构，而 CVF 姊妹会议已改为同日提交——两边的打包节奏不能
-  互相套用。
+  材料"的结构，CVPR 2027 也是如此，而 ICCV 2025 是同日提交——打包节奏须按
+  各会当届日期核对，不能互相套用。
 
 ## 维护说明
 

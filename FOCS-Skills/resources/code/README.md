@@ -27,7 +27,7 @@ qpdf --show-encryption submission.pdf          # expect: not encrypted
 # (b) Statement freeze: hash all formal statements in two source trees
 #     (submission vs arXiv full version; rerun at camera-ready)
 for d in sub-src full-src; do
-  awk '/\\begin{(theorem|lemma|corollary|proposition)/,/\\end{/' $d/*.tex \
+  awk '/\\begin{(restatable|theorem|lemma|corollary|proposition)/,/\\end{(restatable|theorem|lemma|corollary|proposition)/' $d/*.tex \
     | tr -d ' \n' | sha256sum
 done
 

@@ -12,8 +12,8 @@
 - 投稿指南（含常见问题）：https://www.jos.org.cn/jos/site/menu/20210909102616001
 - 收费标准：https://www.jos.org.cn/jos/news/view/20210909161234001
 - 排版样例 2026 年版、投稿声明、保密审查单：从首页"作者园地"下载
-- 过刊 / 当期目录浏览：http://www.jos.org.cn/jos/ch/reader/issue_query.aspx
-- 网站服务与投稿查询说明：https://www.jos.org.cn/jos/ch/reader/view_fixed_content.aspx?id=service_info
+- 过刊 / 当期目录浏览：https://www.jos.org.cn/jos/ch/reader/issue_query.aspx
+- 网站服务与投稿查询说明：https://www.jos.org.cn/jos/site/menu/20210909105053001
 - 编辑部邮箱：jos@iscas.ac.cn
 
 ## 专刊 / 学术活动入口
@@ -42,7 +42,7 @@
 
 ## 不要臆测（Do not infer）
 
-- 不要臆测**录用率**、**影响因子**数值——官方未明示者标 **待核实**；费用以官网收费标准为准。
+- 不要臆测**录用率**、**影响因子**数值——官网均未给出（2026-12-27 已读）；费用以官网收费标准为准。
 - 不要沿用旧的**主编 / 编委会**名单——本届任期至 2026 年 12 月，以官网编委会页面为准。
 - 不要假设摘要字数为硬性上限——投稿指南未作规定；篇幅在投稿时不限，修改阶段由编辑部提出。
 - 若不同页面口径冲突，以**官网投稿指南与作者园地的最新版本**为准，并记录冲突。

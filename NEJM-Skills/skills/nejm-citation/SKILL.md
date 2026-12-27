@@ -16,10 +16,10 @@ description: Use to convert references to NEJM's Vancouver / ICMJE numbered styl
 
 - **Numbered, in order of appearance** in the text; in-text citations are superscript numbers (e.g., text.¹ or text.²,³).
 - A **single reference list** numbered in citation order — not alphabetical.
-- **Author lists**: the Vancouver/ICMJE convention lists the first **six authors then "et al."** when there are more than six. NEJM uses a limited author list of this kind — confirm the exact cutoff in the current author guidelines.
+- **Author lists**: list **all authors when there are six or fewer**; with **seven or more, list the first three, then "et al."** This is NEJM's own rule ([new manuscripts page](https://www.nejm.org/author-center/new-manuscripts), archive copy of 2025-07-07, read 2026-12-28), and it differs from the common Vancouver "first six" cutoff.
 - **Journal titles abbreviated** per **NLM / Index Medicus** abbreviations.
 - Include volume, issue/pages (or article identifier), and year; include the **DOI** where available.
-- Keep the reference list within the article-type cap (an Original Article runs a **limited list, on the order of ~40**).
+- Keep the reference list within the article-type cap (an Original Article: **up to 40 references**; a Brief Report: up to 25).
 
 ## Reference formats (shape)
 
@@ -41,7 +41,7 @@ description: Use to convert references to NEJM's Vancouver / ICMJE numbered styl
 | "(Smith et al., 2021)"            | superscript number, e.g., "…outcome.¹²"        |
 | "Smith, J. (2021)."               | "Smith J. … 2021;…"                            |
 | Alphabetical reference list       | ordered by first appearance                    |
-| ">6 authors all listed"           | first six authors, then **et al.**             |
+| ">6 authors all listed"           | first three authors, then **et al.**           |
 | Full journal name                 | NLM abbreviation                               |
 
 ## Tooling
@@ -64,9 +64,9 @@ Use this as a second-pass capability check. First lock the clinical question, po
 ```
 【Style detected】 author-date / other-numbered → Vancouver/ICMJE
 【Numbering】 by appearance? single list, not alphabetical? yes/no
-【Author lists】 first six then et al. (confirm cutoff)? yes/no
+【Author lists】 ≤6 all listed; ≥7 first three then et al.? yes/no
 【Journal abbreviations】 NLM/Index Medicus applied? yes/no
-【Reference count】 N vs ~40 cap (article-type) → ok / over
+【Reference count】 N vs 40 cap (article-type) → ok / over
 【Unresolved/duplicate refs】 [...]
 【Next】 nejm-submission
 ```
@@ -76,4 +76,4 @@ Use this as a second-pass capability check. First lock the clinical question, po
 - **Do not** leave author–date citations anywhere in an NEJM manuscript.
 - **Do not** alphabetize the reference list — order is by appearance.
 - **Do not** spell out full journal names — use NLM abbreviations.
-- **Do not** list all authors when there are more than six — use "et al." per the convention.
+- **Do not** list all authors when there are more than six — give the first three, then "et al."

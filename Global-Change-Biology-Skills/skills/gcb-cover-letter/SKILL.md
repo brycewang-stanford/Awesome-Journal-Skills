@@ -1,12 +1,12 @@
 ---
 name: gcb-cover-letter
-description: Use when writing the cover-letter content for a Global Change Biology (GCB) submission, which the journal collects as short answers to set questions rather than a free-form letter. The answers must convince the editor, in a paragraph or two, that the paper shows a mechanistic global-change advance of broad relevance that fits GCB's scope and article type. Structures the letter; it does not overstate the findings.
+description: Use when writing the required short answers to the set questions, or the optional cover letter, for a Global Change Biology (GCB) submission. The answers must convince the editor, in a paragraph or two, that the paper shows a mechanistic global-change advance of broad relevance that fits GCB's scope and article type. Structures the letter; it does not overstate the findings.
 ---
 
 # Cover Letter (gcb-cover-letter)
 
-The cover letter is the editor's first filter at a high-desk-rejection journal. In a short letter it
-must establish **scope fit**, the **global-change mechanism and advance**, and **broad relevance** —
+The submission answers, with the abstract, are the editor's first filter at a high-desk-rejection
+journal. They, and any letter, must establish **scope fit**, the **global-change mechanism and advance**, and **broad relevance** —
 enough for the editor to send it out rather than desk-reject. Keep it honest; reviewers will check.
 
 **The questions are required; the letter is optional.** The current guidelines say you may submit a cover

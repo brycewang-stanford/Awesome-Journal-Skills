@@ -7,8 +7,8 @@
 > 不引入外部判断。具体格式与投稿要求以本包 [`official-source-map.md`](../official-source-map.md) 为准。
 
 《财经研究》刊发**中文实证经济学/财政金融**研究。一篇合格的引言应当：**现象先行**（点明一个中国
-现实问题，而非从文献综述起笔），把**识别策略**摆在台面上（《财经研究》编委对准实验设计有明确偏好
-排序，见 [`cfe-identification`](../../skills/cfe-identification/SKILL.md)），讲清**机制**与**异质性**
+现实问题，而非从文献综述起笔），把**识别策略**摆在台面上（《财经研究》近年实证论文多用准实验设计；
+建议的优先顺序见 [`cfe-identification`](../../skills/cfe-identification/SKILL.md)），讲清**机制**与**异质性**
 （见 [`cfe-mechanism`](../../skills/cfe-mechanism/SKILL.md)、
 [`cfe-heterogeneity`](../../skills/cfe-heterogeneity/SKILL.md)），并把**贡献写成相对前人的"增量"**而非
 空洞套话（见 [`cfe-style`](../../skills/cfe-style/SKILL.md)）。

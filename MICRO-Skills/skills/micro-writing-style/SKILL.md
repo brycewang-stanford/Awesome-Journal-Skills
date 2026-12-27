@@ -40,7 +40,7 @@ pages (references are unlimited and free).
 | Evaluation | 3.0 | Headline result, ablations, sensitivity, overhead accounting |
 | Related work + conclusion | 1.5 | Deltas against nearest mechanisms |
 
-Squeezing tricks (`\vspace`, tightened lists, sub-9pt figure text) are barred by the
+Squeezing tricks (`\vspace`, tightened lists) and text under 9pt (8pt references) are barred by the
 guidelines and checked visually — recover space by cutting content, not leading.
 
 ## Sentence-level calibration

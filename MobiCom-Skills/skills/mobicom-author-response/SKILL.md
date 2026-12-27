@@ -1,6 +1,6 @@
 ---
 name: mobicom-author-response
-description: Use when writing a MobiCom rebuttal after round-two reviews or executing a one-shot revision — triaging reviewer points by severity, fitting a factual, concession-honest rebuttal into its length limit, and turning a required-changes list into a change-highlighted revision with a change summary that the same reviewers can verify.
+description: Use when writing a MobiCom rebuttal after round-two reviews or executing a one-shot revision — triaging reviewer points by severity, fitting a factual, concession-honest rebuttal into its length limit, and turning a required-changes list into a revision with a change summary that reviewers can verify item by item.
 ---
 
 # MobiCom Author Response
@@ -18,10 +18,10 @@ Read all reviews once for facts, then sort every point:
 |---|---|---|
 | Factual error | reviewer misread the paper | correct crisply, cite the section/figure |
 | Answerable question | a real gap you can address in the space/time | answer with the specific evidence |
-| Valid weakness | a fair criticism you cannot fully fix now | concede honestly; state what you will/can do |
+| Valid weakness | a fair criticism you cannot fully fix now | concede honestly; point to what the submission already shows, without promising new work |
 | Scope disagreement | reviewer wanted a different paper | acknowledge; defend the chosen scope briefly |
 
-The same reviewers usually carry the paper forward (`mobicom-review-process`), so credibility
+The same reviewers may read the paper again (`mobicom-review-process`), so credibility
 compounds — a fair concession is worth more than winning every argument.
 
 ## Writing the rebuttal
@@ -39,7 +39,7 @@ Rebuttal structure (fit to 500 words):
   2. Correct factual misreadings with a section/figure pointer.
   3. Answer the highest-severity questions with concrete evidence (a number, a
      condition), not a promise to "consider it."
-  4. Concede real weaknesses plainly; say what is fixable and what is out of scope.
+  4. Concede real weaknesses plainly; say what is out of scope, without promising new work.
   5. Do not introduce a new contribution or new claims the reviewers cannot check.
 ```
 
@@ -63,7 +63,8 @@ elsewhere unless withdrawn.
 
 ```text
 Revision packet:
-  - change-highlighted PDF (edits visibly marked)
+  - whatever the notification's instructions ask for; a change-highlighted PDF helps
+    reviewers but the CFP does not require one
   - change summary mapping EACH required item -> the visible change that addresses it
     (the 2027 CFP requires reporting the prior reviewers' major concerns and how each was
     addressed, kept anonymous)
@@ -81,8 +82,8 @@ Revision packet:
 ## Consistency across the arc
 
 Your rebuttal, revision, and camera-ready are read as one record by continuing reviewers.
-Contradicting an earlier response — walking back a conceded weakness, or dropping a promised
-experiment — is a memorable red flag. Keep a running log of every commitment made.
+Contradicting an earlier response — walking back a conceded weakness, or skipping a required
+change — is a memorable red flag. Keep a running log of every commitment made.
 
 ## Output format
 

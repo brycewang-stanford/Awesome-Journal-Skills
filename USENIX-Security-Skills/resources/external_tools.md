@@ -1,11 +1,11 @@
 # External Tools - USENIX Security
 
-Access date: 2026-07-08 (re-verified 2026-11-24 for USENIX Security '27)
+Access date: 2026-07-08 (re-verified 2026-12-28 for USENIX Security '27)
 
 Use these tools after reopening the current USENIX Security cycle pages. The venue runs two
 submission cycles per year and re-sets rules per edition, so verify before acting. See the
 access-method note in [`official-source-map.md`](official-source-map.md): usenix.org fetched
-directly on 2026-11-24 (it had returned 403 on 2026-07-08).
+directly on 2026-11-24 and 2026-12-28 (it had returned 403 on 2026-07-08).
 
 ## Official workflow surfaces
 
@@ -15,7 +15,8 @@ directly on 2026-11-24 (it had returned 403 on 2026-07-08).
 - USENIX Security '26 home (history): https://www.usenix.org/conference/usenixsecurity26
 - USENIX Security '26 Call for Papers: https://www.usenix.org/conference/usenixsecurity26/call-for-papers
 - USENIX Security '26 Call for Artifacts: https://www.usenix.org/conference/usenixsecurity26/call-for-artifacts
-- Per-cycle HotCRP sites (pattern): https://sec27cycle1.usenix.hotcrp.com/ (Cycle 2 site not yet linked on 2026-11-24)
+- Per-cycle HotCRP sites (pattern): https://sec27cycle1.usenix.hotcrp.com/ and https://sec27cycle2.usenix.hotcrp.com/ (Cycle 2 not yet open for submissions on 2026-12-28)
+- Guidance for machine-learning papers: https://www.usenix.org/conference/usenixsecurity27/submitting-ml-work-usenix-security
 - Community artifact-evaluation instructions: https://secartifacts.github.io/usenixsec2026/instructions
 - Ethics guidance the '27 CFP points to: https://www.usenix.org/conference/usenixsecurity26/call-for-papers#ethics
 - Proceedings / open-access papers: https://www.usenix.org/conferences/byname/108
@@ -28,11 +29,11 @@ Run each pass before the relevant deadline; do not infer any of it from a previo
 - **Cycle and portal**: confirm which cycle you are targeting and register on that cycle's
   HotCRP site — both cycles' sites can be live in overlapping windows.
 - **Registration record**: title, abstract (the real one), full author list, topics, and
-  conflicts entered before the registration deadline; these freeze a week before the paper
-  deadline.
-- **Format**: unaltered USENIX Security LaTeX template, ≤ 13-page body, the "Ethical
-  Considerations" and "Open Science" appendices present and in order before the references, no
-  whitespace tampering.
+  conflicts entered before the registration deadline; no major change to title, authors or topics
+  is allowed afterwards.
+- **Format**: unaltered USENIX Security LaTeX template, ≤ 13-page body, the mandatory "Open
+  Science" appendix present and the strongly encouraged "Ethical Considerations" appendix
+  considered, no whitespace tampering.
 - **Anonymity**: author identity, self-references, funding acknowledgements, GitHub/repo links,
   and PDF metadata all stripped; artifact pointers go to an anonymous mirror.
 - **Ethics + Open Science content**: disclosure timeline and IRB/equivalent documented where
@@ -43,7 +44,7 @@ Run each pass before the relevant deadline; do not infer any of it from a previo
 
 ## Do not infer
 
-- Do not infer '28 dates from '27; '27 dates were re-verified on 2026-11-24.
+- Do not infer '28 dates from '27; '27 dates were re-verified on 2026-12-28.
 - Do not assume the same page limits, appendix rules, artifact phases, or decision categories
   without reopening the current CFP and Call for Artifacts.
 - Do not assume Major Revision still exists — it was retired for '26 in favor of shepherding.

@@ -10,8 +10,8 @@ description: 在向《通信学报》(Journal on Communications, JOC) 正式提�
 有限公司主办，是通信学科的中文旗舰**月刊**（每月 25 日出版），聚焦通信理论与技术、无线/移动通信、网络与交换、
 信息安全与密码、信号处理。它按期刊稿件走**初审→外审→终审**三审制，因此投稿被当作一篇要经受
 编辑初审、专家外审、编委会终审的完整学术论文来评判。以下事实于 2026-12-27 据新官网
-与 CCF 分级目录直接复核（见 `resources/official-source-map.md`），凡本刊未公开
-确认的数字均标注 **待核实**，请以投稿系统内最新《投稿须知》为准。
+与 CCF 分级目录直接复核（见 `resources/official-source-map.md`），本刊未公开
+的数字不写，请以投稿系统内最新《投稿须知》为准。
 
 ## 〇、投稿就绪审计输出模板
 
@@ -39,6 +39,8 @@ description: 在向《通信学报》(Journal on Communications, JOC) 正式提�
   `https://txxb.portal.founderss.cn/`。旧的 `infocomm-journal.com` 与 `cbpt.infocomm-journal.com`
   已停用，**不要再打开或提交信息**；编辑部邮箱 `txxb@bjxintong.com.cn`；
   电话 010-53878169 / 53859522 / 53878236。
+- **认准官网**：Hijacked Journal Checker 清单把使用本刊 ISSN 的 `jocs.review` 列为仿冒站（2026-12-28 查阅），
+  只从 `www.joconline.com.cn` 进入投稿系统。
 - **作者信息要写全**：本刊双盲评审，但须知要求稿件中作者信息"务必补充完整，匿名审稿时会自动删掉"，
   由系统在外审前去除作者与基金信息。不要自行删掉作者、单位或基金，只需保证正文行文不暴露身份。
   运行自动预检时对本刊加 `--no-blind`，否则完整的作者信息会被误报为匿名违规。
@@ -123,7 +125,7 @@ description: 在向《通信学报》(Journal on Communications, JOC) 正式提�
 
 ## 六点六、投稿材料清单
 
-在投稿系统上传前，备齐以下材料（具体以系统提示为准，**待核实** 附加项）：
+在投稿系统上传前，备齐以下材料（综合投稿须知与审稿流程页；系统若另有要求，以系统提示为准）：
 
 - [ ] 稿件正文 Word 版与 PDF 版（按官方正文模版，含中英文摘要与关键词，作者与基金信息完整）。
 - [ ] 图表源文件（矢量优先，保证清晰与黑白可辨）。
@@ -155,7 +157,7 @@ Before working through this checklist by hand, run the repository's deterministi
 on the actual file (`.tex`, `.md`, `.docx` or `.pdf`):
 
 ```bash
-python3 tools/preflight.py paper.pdf --venue jonc-skills   # from a clone of the AJS repository
+python3 tools/preflight.py paper.pdf --venue jonc-skills --no-blind   # from a clone of the AJS repository
 ```
 
 It reports, with a location for each finding:

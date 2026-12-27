@@ -23,6 +23,11 @@ Ask the two questions separately and honestly:
    a static vision benchmark or a gridworld, the robot is decoration. NeurIPS, ICML,
    or ICLR will serve that paper better and reach a larger methods audience.
 
+This two-axis test is the pack's own. CoRL's stated scope test is relevance to robot
+learning through *intent* (a learning question for physical robots) or *outcome* (the
+learned solution evaluated mainly on physical robots, realistic simulation possibly
+accepted); out-of-scope papers can be desk-rejected (reviewer instructions, read 2026-12-28).
+
 Only a yes-yes project is CoRL-shaped. A yes-no project is an ML paper; a no-yes
 project is a robotics-systems paper; a no-no project needs rethinking, not routing.
 
@@ -42,7 +47,7 @@ project is a robotics-systems paper; a no-no project needs rethinking, not routi
 ## Signals from the venue itself
 
 - The CoRL 2026 Call for Papers (https://www.corl.org/contributions/call-for-papers,
-  read 2026-07-08) frames the conference around the role of machine learning in
+  read 2026-12-28) frames the conference around the role of machine learning in
   robotics; the community's recent proceedings (PMLR v270 for 2024, v305 for 2025)
   are dominated by manipulation, locomotion, humanoid, VLA-model, and sim-to-real
   work.
@@ -51,29 +56,29 @@ project is a robotics-systems paper; a no-no project needs rethinking, not routi
   because the grounding on hardware *was* the claim. See
   `../../resources/exemplars/library.md`.
 - CoRL is young (first edition 2017, Mountain View; the 2026 Austin edition is the
-  10th) and single-track in spirit: it publishes far fewer papers than ICRA/IROS,
+  10th) and calls itself selective and single-track: it publishes far fewer papers than ICRA/IROS,
   so incremental fits that would survive at a mega-conference get filtered here.
 
-## Timing reality for 2026-11-24
+## Timing reality for 2026-12-28
 
 The CoRL 2026 cycle is over (paper deadline May 28, 2026; conference November
 9–12). Routing decisions made today are about the **next** deadlines, so build the
 comparison calendar forward:
 
 ```text
-Routing calendar as of 2026-11-24 (verify each venue's own pages):
-  CoRL 2027        — not announced (no venue, dates or CFP); 2026 closed May 28  [待核实]
-  RSS 2027         — Stage 1 Extended Abstract due December 4, 2026 (Athens, July 2027)
+Routing calendar as of 2026-12-28 (verify each venue's own pages):
+  CoRL 2027        — not announced (no venue, dates or CFP); 2026 closed May 28
+  RSS 2027         — Stage 1 Extended Abstract closed December 4, 2026 (Athens, July 6-11, 2027)
   ICRA 2027        — direct-submission deadline has passed (historically mid-September)
   IROS 2027        — Florence, Sept 27 - Oct 1, 2027; call not yet published (historically ~March)
-  ICML 2027        — full papers January 22, 2027
+  ICML 2027        — abstracts January 14, full papers January 22, 2027
   RA-L (journal)   — rolling; pairs with ICRA/IROS presentation options
 ```
 
 A learning-heavy project that is ready now typically weighs ICML 2027 (if the sim
-evidence stands alone) against the RSS 2027 two-stage track (if a hypothesis and
-method are ready but hardware results are still coming) against waiting for CoRL
-2027 (if the paper genuinely needs both audiences).
+evidence stands alone) against IROS 2027 (once its call is out) against waiting for CoRL
+2027 (if the paper genuinely needs both audiences). RSS 2027 is open only to projects
+whose Stage 1 abstract went in by December 4, 2026.
 
 ## Common misroutes seen in review
 

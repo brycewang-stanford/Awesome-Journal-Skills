@@ -45,7 +45,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Official author guidelines: https://www.sciencedirect.com/journal/journal-of-banking-and-finance/publish/guide-for-authors (verified 2026-11-24 through a search rendering, because the live page blocks automated reads).
 - Verified essentials, as of that date:
   - Review is double-anonymized: upload the title page separately and leave author details and acknowledgements out of the manuscript.
-  - Abstract of at most 150 words (seen again in a search rendering on 2026-12-27; a June 2026 reading recorded 250, so check the live guide); 1-7 keywords; Highlights are encouraged. No length limit was recorded.
+  - Abstract of at most 150 words (seen again in a search rendering on 2026-12-28); 1-7 keywords; Highlights are encouraged. No length limit was recorded.
   - The submission fee is US$350 for unsolicited new manuscripts, non-refundable. Submit through Editorial Manager (https://www.editorialmanager.com/jbf/).
   - Declare generative-AI use in a section before the references. Data must be deposited in a repository and linked at submission, or the reason for not sharing stated (search rendering, 2026-12-27).
 - For the full workflow install `jbf-skills`.

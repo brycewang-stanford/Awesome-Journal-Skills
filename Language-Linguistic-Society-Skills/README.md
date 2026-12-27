@@ -140,12 +140,12 @@ several times before writing-style; the account that explains the pattern usuall
 | `lang-tables-figures` | Numbered examples, Leipzig glossing, IPA, trees/tableaux, figure alt text |
 | `lang-writing-style` | General-audience prose; LSA Journals Style Sheet; front-load the claim |
 | `lang-submission` | ScholarOne preflight — anonymization, word limits, glossing, style, open access |
-| `lang-review-process` | Double-anonymous review; desk-return filters; decision categories |
+| `lang-review-process` | Double-anonymous review; desk-return risks; decision categories |
 | `lang-rebuttal` | R&R response letter + Perspectives author Rejoinder |
 
 ### Resources
 
-- [`resources/external_tools.md`](resources/external_tools.md) — the linguistics stack (Praat, ELAN/FLEx, Montreal Forced Aligner, R/`lme4`/`brms`, corpora like CHILDES/BNC/Buckeye, IPA/Leipzig glossing tools, archives, OSF)
+- [`resources/external_tools.md`](resources/external_tools.md) — the linguistics stack (Praat, ELAN/FLEx, Montreal Forced Aligner, R/`lme4`/`brms`, corpora like CHILDES/BNC/Buckeye, IPA/Leipzig glossing tools, archives)
 - [`resources/official-source-map.md`](resources/official-source-map.md) — official LSA / CUP / Style Sheet URLs behind every fact, with live-check notes
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) — well-known *Language* articles by subfield, with a sibling-journal guard
 - [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) — an annotated *Language*-style introduction (before → after)

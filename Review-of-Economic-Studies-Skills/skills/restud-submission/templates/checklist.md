@@ -16,14 +16,16 @@ the current specifics on the journal's official author guidelines page before su
 ## 2. Title page (REStud does not ask for an anonymized manuscript)
 
 - [ ] Each author's first name, initial(s), surname, department, and institution on the title page
-- [ ] Corresponding author's contact details; acknowledgements / funding included
+- [ ] Corresponding author's contact details
+- [ ] Acknowledgements before the references, with separate Funding and Conflict of interest sections
+- [ ] Generative-AI use, if any, disclosed in the Acknowledgements and the cover letter (OUP-wide policy)
 - [ ] Self-citations phrased neutrally ("Smith (2020) shows") as a matter of style
 - [ ] Abstract ≤150 words; keywords present
 
 ## 3. Format
 
 - [ ] Single clean PDF for review — no tracked changes, comments, or draft watermarks (LaTeX/Word supplied only at acceptance)
-- [ ] References in **Harvard author-date** style — not numbered
+- [ ] References in **Harvard author-date** style — not numbered (published-article practice; the guidelines name no style)
 - [ ] Every in-text citation appears in the reference list, and vice versa
 - [ ] Equations numbered; every symbol glossed in words on first use
 - [ ] Within the **~45-page limit** (incl. title page, tables, figures, references, appendices; 1.5-spaced, 12pt, ≥1in margins) — verify current limit on restud.com
@@ -41,7 +43,7 @@ the current specifics on the journal's official author guidelines page before su
 
 ## 5. Online appendix
 
-- [ ] Full proofs routed to the online appendix / supplementary file (main text has sketches)
+- [ ] Remaining proofs routed to the online appendix / supplementary file (main text has the proofs of key results, or at least sketches)
 - [ ] Supplementary robustness and derivations in the appendix, not the main text
 - [ ] Appendix results numbered to match the main text
 
@@ -59,7 +61,7 @@ the current specifics on the journal's official author guidelines page before su
 - [ ] Main result stated in one sentence of economics before the setup
 - [ ] Each proposition glossed verbally (economic force, comparative static)
 - [ ] Assumptions defended as standard / minimal / relaxable
-- [ ] Complete, correct proofs in the online appendix
+- [ ] Proofs of key results, or at least a sketch, in the main paper; complete, correct proofs available in the appendix
 
 ## 8. Files & portal (Editorial Express — editorialexpress.com/restud)
 
@@ -67,7 +69,7 @@ the current specifics on the journal's official author guidelines page before su
 - [ ] Online Appendix (≤30 pages)
 - [ ] Cover letter only if substantive (COI / data-access limits / related submissions)
 - [ ] Disclosure / conflict statement per current policy
-- [ ] Suggested / opposed referees ready (genuine experts; conflicts only for opposed)
+- [ ] Suggested / opposed referees ready, if the portal asks (genuine experts; conflicts only for opposed)
 - [ ] Replication materials planned — the **Data Editor (Andrea Moro) runs a DCAS reproducibility check before publication**; deposit at Zenodo
 - [ ] Proprietary-data exemption (if any) requested in the cover letter at first submission (not considered later)
 - [ ] Submission fee ready: **USD 250** (or **USD 150** if every author is a student / within 6 yrs of PhD / in a low-or-middle-income economy; evidence required; rate effective 1 June 2026) — verify on restud.com

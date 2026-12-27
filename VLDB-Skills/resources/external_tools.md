@@ -31,7 +31,8 @@ volume's own pages.
   plus the PDF/A and font-embedding rules at camera-ready time.
 - Cover-page completeness under single-blind review: author names and affiliations
   MUST be on the first page (Vol 20 wording).
-- The artifact URL and availability statement if you want the ACM badge, and the
+- The supplemental-material URL, or the written reason for its absence (one of the two is
+  mandatory; meeting the availability requirement earns the ACM badge), and the
   Reproducibility Evaluation requirements if the paper is EA&B.
 - Revision logistics if a revise verdict is possible on your timeline: the 2.5-month
   window, the one-shot rule, and what the reviewers' required-changes list demands.

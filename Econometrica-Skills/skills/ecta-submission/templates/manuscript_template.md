@@ -6,8 +6,8 @@ paper by expanding the application section and the identification discussion. Us
 
 > Econometrica constraints to keep in view while drafting: the main text must fit
 > **≤45 pages including references and appendices** (font ≥12pt, line spacing ≥1.5, margins
-> ≥1.25in); the **Supplemental Appendix is ≤25 pages** and further **Supplemental Material**
-> (full proofs, Monte Carlo detail) is unrestricted; the abstract is **≤150 words**.
+> ≥1.25in); the **supplemental appendix is ≤25 pages** and holds only
+> non-essential additional results and robustness (the paper must be self-contained without it); the abstract is **≤150 words**.
 
 ---
 
@@ -59,7 +59,7 @@ paper by expanding the application section and the identification discussion. Us
 
 - **Theorem 1.** *Under Assumptions 1–2, [precise conclusion: identification / existence].*
 
-  *Proof sketch.* [Architecture + the hard step. Full proof in Supplemental Material §A.] ∎
+  *Proof sketch.* [Architecture + the hard step. Full proof in Appendix A.] ∎
 
 > Interpretation paragraph: what the result means, what is surprising, which assumption does the work.
 
@@ -101,16 +101,15 @@ paper by expanding the application section and the identification discussion. Us
 ## Appendix A. Proof of Theorem 1
 ## Appendix B. Proof of Theorem 2
 
-> Full, complete proofs. In the submitted paper these (if long) live in the **Supplemental
-> Material** (Supplemental Appendix ≤25 pages, plus unrestricted online Supplemental
-> Material), cross-referenced from the body — they do not count toward the 45-page limit.
+> Full, complete proofs of the main results, cross-referenced from the body. These in-paper
+> appendices **count toward the 45-page limit**; the paper must be self-contained with them.
 
-## Supplemental Material
+## Supplemental Material (≤25 pages, non-essential material only)
 
-- Full proofs of all results not fully proven in the body.
-- Complete Monte Carlo design and additional simulations.
+- Proofs of secondary results the main paper does not depend on.
+- Additional simulations and robustness.
 - Additional theorems / extensions.
-- Data and Code Availability (Econometric Society policy): provenance, environment,
+- Separately, outside the page limits: Data and Code Availability (Econometric Society policy): provenance, environment,
   exhibit↔script map, PDF README; Data Editor reproducibility check at conditional
   acceptance; Zenodo deposit (verify current policy).
 

@@ -1,6 +1,6 @@
 ---
 name: nejm-writing
-description: Use to structure and tighten an NEJM Original Article into terse IMRAD — short main text (~2700 words), limited references, claim-first results, and a sober discussion with explicit limitations and calibrated clinical implications. Enforces NEJM's plain, concise house style.
+description: Use to structure and tighten an NEJM Original Article into terse IMRAD — short main text (2,700 words at most), up to 40 references, claim-first results, and a sober discussion with explicit limitations and calibrated clinical implications. Enforces NEJM's plain, concise house style.
 ---
 
 # Main-Text Writing (nejm-writing)
@@ -15,10 +15,10 @@ description: Use to structure and tighten an NEJM Original Article into terse IM
 ## Article type first
 
 - **Original Article** — definitive trials / major studies; full IMRAD; structured abstract.
-- **Brief Report** — a smaller but important finding; substantially shorter; fewer items.
+- **Brief Report** — a clinical case report on 1–3 patients or a single family, not a short trial report; at most 2,000 words and 3 tables and figures.
 - **Review** — commissioned/vetted clinical synthesis (different structure).
 
-Confirm length and reference caps against the current author guidelines. For an Original Article, design for a **short main text (often ~2700 words)** and a **limited reference list (on the order of ~40)** — NEJM is deliberately terse.
+Confirm length and reference caps against the current author guidelines. For an Original Article, the caps are **2,700 words** (excluding abstract, figure legends and table notes), **5 tables and figures** and **40 references**; NEJM says manuscripts far over the word limit are returned unread.
 
 ## IMRAD, the NEJM way
 
@@ -50,7 +50,7 @@ Design, setting, participants (eligibility), intervention/comparator, randomizat
 
 The fastest way to lose a clinical reviewer is a Discussion that outruns the data. Match every implication sentence to the strength of the design: a single trial supports a conclusion in its population, not a universal recommendation. Surrogate outcomes do not license patient-outcome claims.
 
-## A word budget that fits ~2700
+## A word budget that fits 2,700
 
 A workable allocation — a craft split, not a journal rule: Introduction ≈300–400 words; Methods ≈700–800 (detail pushed to protocol/appendix); Results ≈800–900; Discussion ≈600–700 including limitations. Cut inside the overrunning section first; the Discussion compresses, the Results rarely do.
 
@@ -70,8 +70,8 @@ The rewrite deletes filler, evicts interpretation to the Discussion, and replace
 
 ```
 【Article type】 Original Article / Brief Report / Review
-【Main-text length】 N words vs target (~2700 for Original Article) → ok / over
-【Reference count】 N vs ~40 cap → ok / over
+【Main-text length】 N words vs cap (2,700 for Original Article) → ok / over
+【Reference count】 N vs 40 cap → ok / over
 【IMRAD check】 intro=question? methods→protocol? results claim-first+CI? discussion sober?
 【Limitations paragraph present】 yes/no
 【Over-claiming flags】 [...] (causal language / extrapolation / surrogate→outcome)

@@ -19,7 +19,7 @@ editors-in-chief in consultation with the editorial team**. The decisive questio
 
 ## How CI review works
 
-1. **Editorial reading is central.** Beyond external referees, the **editors-in-chief read in
+1. **Editorial reading is central.** Submissions are peer-reviewed, and the **editors-in-chief read in
    consultation with the editorial team** — the essay must persuade serious generalist critics, not
    only subfield specialists.
 2. **The ambition bar.** CI seeks "cutting-edge thought" and the "best critical thought in the arts

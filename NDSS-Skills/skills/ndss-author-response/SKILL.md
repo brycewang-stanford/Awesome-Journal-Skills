@@ -29,7 +29,8 @@ skeptical-but-engaged review, not the enthusiast or the write-off.
 - **Point, don't reargue.** "Table 3, row 4 reports the adaptive variant: success drops to
   X% at cost Y" beats three paragraphs of prose. Every claim in the response should have a
   coordinate in the paper or a concrete new number.
-- **New results are allowed to be small.** A single clarifying experiment run during the
+- **Keep any new result small.** The CFP does not say whether a rebuttal may carry new results;
+  check the HotCRP instructions first. Where allowed, a single clarifying experiment run during the
   window, honestly labeled, moves discussions; a promised future experiment moves nothing.
 - **Concede precisely.** "Correct — our measurement cannot distinguish A from B; we will
   weaken §5.2's claim accordingly" earns trust that the contested points then spend.

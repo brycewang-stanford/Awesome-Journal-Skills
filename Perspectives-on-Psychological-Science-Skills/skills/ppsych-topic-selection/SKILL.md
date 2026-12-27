@@ -32,6 +32,7 @@ A contribution belongs in PoPS when it passes all four. If it fails one, route a
 | Broad, integrative/theoretical/meta-science, provocative, coherent | PoPS-shaped | → `ppsych-proposal-and-commissioning` |
 | A single well-run empirical study | Wrong venue | *Psychological Science* (or a specialty journal) |
 | A formal, comprehensive meta-analysis with no superordinate message | Wrong venue | *Psychological Bulletin* / a review journal |
+| A contribution to statistics or technical methods | Wrong venue (检索于 2026-12-28) | *Advances in Methods and Practices in Psychological Science* |
 | Invited, exhaustive subfield survey for specialists | Wrong venue | *Annual Review of Psychology* (invited) |
 | A short, non-technical sketch of one finding for a broad audience | Wrong venue | *Current Directions in Psychological Science* |
 | Cooperative (special issue / adversarial collaboration / multilab) or miscellaneous | PoPS, but **proposal required** | → `ppsych-proposal-and-commissioning` |

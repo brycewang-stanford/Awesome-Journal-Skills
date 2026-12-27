@@ -50,7 +50,7 @@ maps to an earlier skill — fix it before the editor sees the paper:
 | No environmental significance | "clean lab result, no real-system relevance" | `est-topic-selection` |
 | Novelty is incremental occurrence | "another dataset, no new insight" | `est-literature-positioning` |
 | Out of scope for ES&T | better suited to a specialist title | `est-topic-selection` |
-| Wrong article type / over caps | exceeds word/figure budget | `est-submission` |
+| Wrong article type / over caps | exceeds the word limit | `est-submission` |
 | Missing TOC graphic or SI | submission incomplete | `est-figures-and-tables`, `est-reporting-and-reproducibility` |
 
 ## Worked micro-example (illustrative — predicting a decision on an LCA paper)

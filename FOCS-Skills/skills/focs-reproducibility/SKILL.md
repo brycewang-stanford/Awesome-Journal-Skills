@@ -41,7 +41,7 @@ diffing labeled statements:
 ```bash
 # extract_statements.sh — run against any two versions of the source
 for src in "$1" "$2"; do
-  awk '/\\begin{(theorem|lemma|corollary)/,/\\end{(theorem|lemma|corollary)/' \
+  awk '/\\begin{(restatable|theorem|lemma|corollary|proposition)/,/\\end{(restatable|theorem|lemma|corollary|proposition)/' \
       "$src"/*.tex | tr -d ' \n' | sha256sum
 done
 # identical hashes => no drift in any formal statement

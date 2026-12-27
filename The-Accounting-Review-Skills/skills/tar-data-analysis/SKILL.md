@@ -39,14 +39,18 @@ description: Use when running and reporting the estimation for a The Accounting 
 
 ## Data-authenticity & code access (a TAR-specific requirement)
 
-TAR requires authors to enable confirmation of data authenticity, with differentiated rules:
+TAR requires authors to enable confirmation of data authenticity at conditional acceptance, with
+rules that differ by data type:
 
-- **Publicly available databases** (Compustat, CRSP, I/B/E/S, Audit Analytics): provide a precise
-  description of the data **and** access to the **computer code** used to process it.
-- **Data abstracted from public sources** (hand-collected from filings, PCAOB reports): provide the
-  **abstraction methodology** plus code access.
-- **Privately collected data** (proprietary field data, experiments): provide enough detail for
-  reader confidence; **corroborating third parties** are acceptable.
+- **Subscription databases** (Compustat, CRSP, I/B/E/S, Audit Analytics): name the precise databases
+  and download dates **and** submit the **computer code** used to process the data.
+- **Data collected from public sources** (hand-collected from filings, PCAOB reports): describe the
+  **collection decisions and dates** and submit the code.
+- **Proprietary data**: describe the collection process, the authenticity checks and the data-sharing
+  agreement; be able to provide **third-party verification** of the source if AAA asks for it in a
+  misconduct investigation.
+- **Experiments, surveys, interviews**: describe the collection process; instruments and protocols are
+  due at **initial submission**.
 
 Under the AAA Data Integrity and Research Record policy (re-verified 2026-11-24 on the Guide for
 Authors), TAR manuscripts **conditionally accepted on or after July 1, 2026** must supply a separate,
@@ -72,7 +76,8 @@ Run the battery, don't just enumerate it. Full map:
   exact `suggest_function` for each.
 - **Exhibits:** `etable` / `did_summary_to_latex` from the handle — no retyped numbers.
 
-Keep the decisive checks in the body and the exhaustive battery in the appendix. See the
+Keep the decisive checks in the body and summarize the rest in footnotes: appendices count toward the
+55 pages, and TAR does not use online appendices as a repository for extra tables. See the
 executed chain in the [JF execution walkthrough](../../../Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md).
 ## Checklist
 
@@ -91,7 +96,7 @@ executed chain in the [JF execution walkthrough](../../../Journal-of-Finance-Ski
 - **TWFE on staggered adoption** ignoring heterogeneous-treatment-effect bias.
 - **Robustness theater**: many tables that never vary the thing a skeptic doubts.
 - **Unreproducible sample**: screens and merges that no one can rebuild from the raw data.
-- **No processing code** ready, in violation of the data-authenticity policy.
+- **No processing code** ready, although all code is due at conditional acceptance.
 
 ## Output format
 
@@ -101,7 +106,7 @@ executed chain in the [JF execution walkthrough](../../../Journal-of-Finance-Ski
 【Focal measure】construction + alternative proxy: pass/issues
 【Robustness】alt measures / samples / placebo / pre-trends ...
 【Economic magnitude】coefficient means ... in accounting terms
-【Data authenticity】public-db / abstracted / private — code & description ready? yes/no
+【Data authenticity】subscription / public-source / proprietary / human-subjects — code & description ready? yes/no
 【Open issues for reviewers】...
 【Next step】tar-contribution-framing
 ```

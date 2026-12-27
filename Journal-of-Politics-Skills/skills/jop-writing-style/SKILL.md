@@ -1,11 +1,11 @@
 ---
 name: jop-writing-style
-description: Use when shaping prose, length, and formatting for a The Journal of Politics (JOP) manuscript. JOP counts pages, not words — Research Article <= 35 and Short Article <= 14, double-spaced 12-point, inclusive of notes, references, and exhibits — and follows the JOP Style Guide under double-blind review. Polishes and fits to length; it does not draft the substance.
+description: Use when shaping prose, length, and formatting for a The Journal of Politics (JOP) manuscript. JOP counts pages, not words — Research Article <= 35 and Short Article <= 14, double-spaced 12-point, inclusive of notes, references, and exhibits — and follows the JOP Style Guide under double-blind review. Flags prose and length problems for the author to fix; it does not write or rewrite text, which JOP bars AI tools from doing.
 ---
 
 # Writing Style & Length (jop-writing-style)
 
-JOP's binding constraint is **pages, not words**. The same paper that clears an APSR or AJPS word cap can
+JOP's binding constraint is **pages, not words**. The same paper that clears an AJPS word cap can
 still overflow JOP's **35-page** (Research Article) or **14-page** (Short Article) budget — because the
 count is **double-spaced, 12-point** and **includes notes, references, and exhibits**. This skill makes
 the paper read for a general audience and **fit the page**, in **JOP Style Guide** form, kept anonymous.
@@ -45,7 +45,8 @@ the paper read for a general audience and **fit the page**, in **JOP Style Guide
 ## Anti-patterns
 
 - Editing to a word target and discovering the page count is over at submission
-- Hiding overflow in dense single-spaced tables to "save pages" (violates the format spec)
+- Hiding overflow in dense tables to "save pages": tables and figures may be single-spaced (July 2025
+  archived Instructions), but text, footnotes, and references may not
 - Subfield jargon that loses the general JOP reader
 - Pasting in AI-drafted or AI-rewritten prose: JOP bars AI from "writing or rewriting text and generating
   arguments", and any other AI use (copyediting included) must be disclosed. An agent using this skill should

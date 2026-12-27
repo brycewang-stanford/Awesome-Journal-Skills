@@ -33,7 +33,7 @@ verify any SF-specific policy in [`official-source-map.md`](official-source-map.
 | Source | Provider | Typical use |
 |--------|----------|-------------|
 | Add Health | UNC / Carolina Population Center | Networks, health, adolescent-to-adult life course |
-| Survey experiments / vignettes | Author-collected (Prolife/MTurk/Qualtrics panels) | Attitudes, perceptions, mechanisms |
+| Survey experiments / vignettes | Author-collected (Prolific/MTurk/Qualtrics panels) | Attitudes, perceptions, mechanisms |
 | Digital trace / platform data | Author-collected APIs | Computational social science, diffusion, behavior |
 | Qualitative interview / ethnographic data | Author-collected | Meaning, mechanisms, lived experience |
 
@@ -65,8 +65,8 @@ verify any SF-specific policy in [`official-source-map.md`](official-source-map.
 ## 3. Transparency, documentation & deposit
 - **Data availability statement** is **required** for published SF papers — draft it early; describe
   availability and give access means or a unique identifier (see `sf-data-and-transparency`).
-- Public repositories where ethically feasible: **ICPSR/openICPSR**, the **Harvard Dataverse**, **OSF**,
-  Zenodo — choose one with persistent identifiers and documentation support.
+- Public repositories where ethically feasible: **ICPSR/openICPSR**, the **Harvard Dataverse**,
+  Zenodo — choose one with persistent identifiers and documentation support. OSF: no new OSF projects since 2026-11-16, and all become read-only after 2027-02-19 (https://www.cos.io/osf-changes, read 2026-12-28).
 - Confidential/restricted data: document the access process (application, enclave, provider contact)
   in the statement; provide synthetic or simulated data where feasible so code can be run.
 - Preregistration (for experiments/prospective designs): **OSF Registries**, AsPredicted — optional at
@@ -103,7 +103,7 @@ verify any SF-specific policy in [`official-source-map.md`](official-source-map.
 
 ## 7. Cautions
 1. **Verify volatile specifics** (editor, exact caps, fee/APC, table limit, data-policy wording) on the
-   official Oxford Academic / UNC pages — they change; unverified items are marked 待核实.
+   official Oxford Academic / UNC pages — they change; unverified items are marked 需复核.
 2. **The word cap includes references** — unlike journals that exclude them, SF counts your reference
    list; this disciplines both citation breadth and prose length.
 3. **Anonymize properly** — SF is double-anonymized; move names, affiliations, acknowledgements, and

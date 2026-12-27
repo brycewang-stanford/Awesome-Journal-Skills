@@ -55,8 +55,8 @@ successor Important Dates page.
 
 - IPSN's last standalone edition was **IPSN 2024** (Hong Kong). The live target is **SenSys** at CPS-IoT
   Week. SenSys 2027 (Boulder, Colorado, May 17-20, 2027) had paper deadlines on **June 5** and
-  **November 5, 2026**; both have passed. The SenSys 2028 deadlines are **待核实** (no call published as
-  of 2026-12-27) — confirm before planning.
+  **November 5, 2026**; both have passed. No SenSys 2028 call is published as
+  of 2026-12-27 — recheck before planning.
 - **Deployment lead time is the hidden critical path.** Unlike a software paper, a sensing paper's
   schedule is bounded by physical access (a bridge closure window, a field season, a hardware
   fabrication run). Missing a deadline can cost the next slot *and* a deployment window.
@@ -84,7 +84,7 @@ successor Important Dates page.
 
 ```text
 [Current stage] idea / evidence / deployment / writing / submitted / resubmission / accepted
-[Venue + framing] successor (SenSys) edition + IP/SPOTS style, with the next deadline (or 待核实)
+[Venue + framing] successor (SenSys) edition + IP/SPOTS style, with the next deadline (or "not published")
 [Critical path] <three tasks that determine readiness — often deployment-bound>
 [Risk register] <page budget / anonymity / evidence-realism / energy accounting / artifact / deployment window>
 [Owner map] <task -> person or role>

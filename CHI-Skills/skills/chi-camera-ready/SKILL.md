@@ -19,13 +19,14 @@ final double-column PDF plus HTML for the Digital Library. You reviewed in
 single-column; TAPS produces the publication look. Consequences:
 
 - Hand-tuned spacing, hacked floats, and non-standard packages that survived your
-  local build can fail in TAPS. Compile with the current `acmart` class settings
+  local build can fail in TAPS. Compile with `acmart` v2.18 or newer (CHI 2027 instructions) and its class settings
   early, and budget a round trip for TAPS errors before January 14.
 - The HTML edition means your content must survive reflow: content buried in
   absolutely-positioned figures or images-of-text will degrade or vanish.
 - De-anonymize deliberately: restore authors, affiliations, ORCIDs (get every
   coauthor's ORCID before January), acknowledgements, grant numbers, and re-link
-  repositories and OSF projects under real identities.
+  repositories and preregistrations under real identities. An existing OSF project
+  becomes read-only after 2027-02-19, so finish any changes to it first.
 
 ## The accessibility pass is required work
 
@@ -42,7 +43,7 @@ invent descriptions you never wrote.
 | Color | No claim readable only through color; check contrast | Figures |
 | Math | Real math markup, not inline images | Source |
 | Links | Meaningful link text, not raw URLs mid-sentence | Source |
-| Video captions | Closed captions (SRT/SBV/VTT) on every video file | PCS upload |
+| Video captions | Closed captions (.srt or .sbv, per the CHI 2027 video guide) on every video file | PCS upload |
 
 ```latex
 % Every figure needs a Description; acmart warns, TAPS and PCS expect it.
@@ -93,8 +94,8 @@ registration with the presentation video. Practical notes:
 - Registration: the CHI 2027 call requires **at least one author of each accepted
   paper to register by the March 4 deadline**, or the work is withdrawn from the ACM
   Digital Library. Authors who do not attend in person may instead upload a
-  presentation video by the same date; registration rates are on the registration
-  page, not the call.
+  presentation video by the same date; registration rates
+  were not published as of 2026-12-28.
 
 ## Sequence for a calm January–March
 

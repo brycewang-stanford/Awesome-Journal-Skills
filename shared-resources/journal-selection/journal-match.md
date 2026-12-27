@@ -78,7 +78,7 @@ vocabulary.
 ([`discipline-adjacency.tsv`](discipline-adjacency.tsv), derived from the venue graph —
 a labour paper reaches general `economics` and `economics/public` automatically) are
 boosted, but a strong match elsewhere still surfaces. Getting Step 1 right is worth a
-lot — a correct discipline lifts recall@10 from 65.4% to 77.7%, and to 84.6% if you
+lot — a correct discipline lifts recall@10 from 65.3% to 77.8%, and to 84.5% if you
 trust it enough to filter — but a wrong guess under a hard filter deletes the right
 answer outright, which is why the default is soft.
 
@@ -232,7 +232,7 @@ not a measurement. See [`rt-ladder-ev`](../../Research-Toolkit-Skills/skills/rt-
 *Runs on: [`tools/match_venues.py`](../../tools/match_venues.py) (step 2) and
 [`tools/ladder_ev.py`](../../tools/ladder_ev.py) (step 6).
 Stable index: [`venue-index.tsv`](venue-index.tsv) (758 venues) and
-[`ladder.tsv`](ladder.tsv) (1,555 adjacency edges) — both generated from the repository;
+[`ladder.tsv`](ladder.tsv) (1,557 adjacency edges) — both generated from the repository;
 regenerate when packs are added. Retrieval quality is measured in
 [`eval/`](eval/README.md). Volatile facts: each pack's `resources/official-source-map.md`.
 Part of the cross-journal capability layer — the loop is **pick** (this file) → **execute**

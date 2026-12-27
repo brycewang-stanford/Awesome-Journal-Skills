@@ -31,15 +31,15 @@ reaching population scientists and respecting the format — not about generatin
 ## Format to the house style
 
 - **References**: **loosely APA** (author-date); keep one consistent style (manage with Zotero/BibTeX).
-  Articles **recommend <= 75 references**; Notes/Commentaries **<= 15**. References excluded from the
-  word count.
+  Articles **recommend <= 75 references**; Notes/Commentaries **<= 15**. They are listed after
+  the main text; the official word-count exclusions do not name them.
 - **Front matter**: **abstract <= 200 words**; **up to 5 keywords/phrases**; **3-5 highlights**, each a
   complete sentence **<= 85 characters** including spaces.
 - **Spelling**: Merriam-Webster conventions.
 - **Anonymize**: review is **double-blind** — avoid self-identifying references ("as we showed in…")
   and strip identifying file metadata (see `demog-submission`).
 
-## Fit the limits (main-text counts exclude abstract, keywords, footnotes, acknowledgments, references)
+## Fit the limits (main-text counts exclude abstract, keywords, footnotes, acknowledgments)
 
 - Move full life tables, sensitivity grids, and extended results to the **online appendix**.
 - Cut throat-clearing and literature dumps; engage the demographic conversation, not every paper (see

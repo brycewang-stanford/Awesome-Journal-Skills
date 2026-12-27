@@ -9,7 +9,7 @@ Use this after acceptance. INFOCOM papers publish in the **IEEE INFOCOM Proceedi
 Xplore**, so the camera-ready is an **IEEE production step** with hard mechanical gates: the IEEE
 **electronic Copyright Form (eCF)** and **PDF eXpress** validation, plus an **author-registration**
 requirement. Reopen the current Final Paper Submission Guidelines, the decision email, and the
-registration page before advising (INFOCOM 2026 final paper: 9 Jan 2026, US ET). As of 2026-12-27
+registration page before advising (INFOCOM 2026 final paper: 9 Jan 2026, US ET). As of 2026-12-28
 the INFOCOM 2027 final-paper guidelines and camera-ready date were not on the public site; the
 mechanics below are the 2026 ones unless marked 2027.
 
@@ -32,7 +32,7 @@ mechanics below are the 2026 ones unless marked 2027.
   uploaded, and the paper must be presented. The 2027 page lists author registration by 27 January at
   US$1,450 (ComSoc member), US$1,500 (IEEE/sister society), US$1,700 (non-member). "One registration
   covers up to three main-conference papers" is the INFOCOM **2026** rule; the 2027 pages read on
-  2026-12-27 do not state a ratio.
+  2026-12-28 do not state a ratio.
 - **Integrate reviewer-required changes** from the reviews faithfully — without strengthening claims
   beyond what was evaluated.
 - **Permanentize any release:** if you released an artifact, replace any anonymized link with a
@@ -59,7 +59,8 @@ mechanics below are the 2026 ones unless marked 2027.
 [PDF eXpress] final PDF validated through IEEE PDF eXpress and uploaded to EDAS
 [Registration] at least one author registered at the full rate; papers-per-registration ratio
              checked (INFOCOM 2026: up to three)
-[Metadata]   title, authors+ORCID, abstract, and indexing terms match the final PDF in EDAS
+[Metadata]   title, authors+ORCID, abstract, and indexing terms match the final PDF in EDAS;
+             author list and order must be identical to the EDAS metadata (INFOCOM 2027 guidelines)
 [References] complete and consistent; DOIs where available; within the reference allowance
 [Figures]    vector where possible; readable in print; captions self-contained
 [Links]      any artifact/data link resolves from a logged-out browser

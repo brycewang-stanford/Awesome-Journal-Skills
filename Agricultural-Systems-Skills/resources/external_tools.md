@@ -58,7 +58,7 @@ licenses and current access terms before use, and verify any AgSy-specific polic
 | Long-term experiments & farm networks | Various | Calibration/validation data for systems models |
 
 ## 4. Reproducibility for data *and* models (AgSy applies Elsevier's research-data policy)
-- Deposit research data **and code/models** in a repository (Mendeley Data, Zenodo, OSF, or a domain repository),
+- Deposit research data **and code/models** in a repository (Mendeley Data, Zenodo, Dataverse, or a domain repository),
   cite and link the dataset in the article; if data cannot be shared, **state why** (see
   `agsy-reproducibility-and-data-policy`).
 - Document **model version, parameter sets, calibration data, and run scripts**; pin software versions

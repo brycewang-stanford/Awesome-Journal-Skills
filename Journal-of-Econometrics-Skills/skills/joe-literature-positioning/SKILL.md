@@ -32,7 +32,7 @@ Then tie each claimed gap to a citation and, ideally, to a Monte Carlo compariso
 
 - Identify the **single nearest method** and write one sentence: "Unlike X (Author, year), which assumes/achieves ___, we ___."
 - Map the **lineage**: the classical result, the modern refinements, and where you sit.
-- Use **Elsevier reference style** (numbered or author-year, CSL-compatible); cite datasets with the `[dataset]` tag where relevant.
+- Use one consistent reference style (the journal's own is author-year); cite datasets with the `[dataset]` tag where relevant.
 - Pre-empt the "special case" objection: show explicitly that prior results are nested or that your conditions are not implied by theirs.
 
 ## Anti-patterns
@@ -49,7 +49,7 @@ Use this as a second-pass capability check. First lock the estimand or theorem, 
 
 - **Primary move:** Map incumbent conversation, unresolved tension, this manuscript's delta, and the sibling-venue omission a referee might notice.
 - **Decision ledger:** return `claim / evidence / blocker / next edit` rows so the next pass can patch the manuscript directly.
-- **Neighbor test:** compare against Econometric Theory for proof-first work, JBES for applied statistical methods, Quantitative Economics for economics-theory methods; if the neighboring outlet has the stronger audience claim, recommend re-routing before polishing.
+- **Neighbor test:** compare against Econometric Theory for proof-first work, JBES for applied statistical methods, Quantitative Economics for quantitative and computational economics; if the neighboring outlet has the stronger audience claim, recommend re-routing before polishing.
 - **Verification floor:** before submission-ready advice, re-open `resources/official-source-map.md` for volatile rules and name the one unresolved fact that could change the recommendation.
 
 ## Output format

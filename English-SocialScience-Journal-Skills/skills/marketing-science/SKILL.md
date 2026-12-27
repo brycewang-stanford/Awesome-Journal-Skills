@@ -65,7 +65,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - An analytical model whose results are mechanical or have no managerial/marketing payoff.
 - A structural/empirical paper with unaddressed endogeneity or unidentified parameters.
 - A reduced-form regression with no model and no credible source of variation, offered as quantitative marketing.
-- A purely behavioral or substantive paper with no modeling content.
+- A behavioral or substantive paper that neither reports significant empirical findings nor informs mathematical models. (The guidelines do consider empirical papers without a modeling contribution, and behavioral papers that lead to models.)
 
 ## Re-routing decision
 

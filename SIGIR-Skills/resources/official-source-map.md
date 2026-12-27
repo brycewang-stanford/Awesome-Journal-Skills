@@ -2,7 +2,8 @@
 
 Access date: 2026-07-08 (SIGIR 2026 cycle); second pass 2026-11-24. Every SIGIR 2027 call, the policies
 page, the satellite policy and the chairs pages were **re-verified 2026-12-27** against the live
-sigir2027.org site (direct `curl`, HTTP 200, read in full); the pack describes SIGIR 2027.
+sigir2027.org site (direct `curl`, HTTP 200, read in full); the full, short, policies and track pages were read again and
+**re-verified 2026-12-28**. The pack describes SIGIR 2027.
 
 **Edition status, checked 2026-12-27.** The live edition is **SIGIR 2027**, the 50th International ACM
 SIGIR Conference on Research and Development in Information Retrieval, **in person in San Jose,
@@ -141,7 +142,8 @@ the exact official pages, because direct fetches were blocked in that environmen
   `easychair.org/my/conference?conf=sigir2027`; Demonstrations, tutorials and workshops each print their
   own EasyChair link, so start from the track page (sources 3-5, 8-14, 16).
 - **APC:** papers from ACM Open institutions pay none; other authors pay unless they get a waiver (source
-  6). SIGIR states no amount; another ACM 2027 call quotes the ACM-wide subsidised rate (source 17).
+  6). SIGIR states no amount; ACM's 2027 subsidised rate for conference papers is **$500** (ACM/SIG
+  member) or **$750** (non-member), as quoted in another ACM 2027 call (source 17).
 - **Leadership:** General Chairs Yi Zhang, Yi Fang, Chenyan Xiong; Program Chairs Mounia Lalmas, Qiaozhu
   Mei, Mark Sanderson (sources 3, 15). SIGIR has **no standing editor-in-chief**.
 - SIGIR proceedings are published by **ACM in the Digital Library** (source 19).
@@ -153,15 +155,21 @@ the exact official pages, because direct fetches were blocked in that environmen
   Reproducibility split from Resources; Low Resource Environments and Industry tracks; OpenReview
   per-track groups; Resources/LRE dates February 5 / April 2 / April 29, 2026 (sources H1-H11).
 
-## Not found / still cycle-volatile (待核实 every cycle)
+## Not stated or not published yet (state confirmed 2026-12-28; recheck each cycle)
 
-- Whether SIGIR 2027 full or short papers have an **author rebuttal or discussion phase**: neither call
-  nor the policies page mentions one, and only the Resources call states there is none. Assert neither.
-- **Short papers' reviewer nomination** details ("More details to follow", source 4).
-- **Submission links** for Industry, Reproducibility and Replicability ("link to come") and the Doctoral
-  Colloquium system ("TBC").
-- Which passage governs the generative-AI disclosure placed after page 9 (see the first fact above).
-- **Registration fees**, the APC amount as stated by SIGIR, tutorial day, and any artifact badging.
+- **Author rebuttal or discussion phase** for full or short papers: the two calls and the policies page
+  (sources 3, 4, 6) do not mention one. Only the Resources call speaks to it, and says there is none.
+  Assert neither for full and short papers.
+- **Short papers' reviewer nomination** details: "More details to follow" (source 4).
+- **Submission links** for Industry ("will be announced"), Reproducibility and Replicability ("to come")
+  and the Doctoral Colloquium system ("TBC").
+- **Page limit of the generative-AI disclosure:** the policies page and the full-paper call's own page-limit
+  sentence both exclude it, but the call's desk-rejection list still names any content other than
+  references after page 9 (see the first fact above). Ask the program chairs, or fit it in page 9.
+- **Registration fees** and the **tutorial day**: no registration page exists yet (HTTP 404) and the
+  tutorials call gives no day.
+- **Artifact badging:** no SIGIR 2027 page read offers badges. The Reproducibility page only borrows
+  ACM's badging terminology.
 - Previously listed SIGIR 2026 full/short deadlines (trackers: abstract January 15 / paper January 22,
   2026) were never confirmed on an official page; they are moot.
 - A SIGIR-family **revise-and-resubmit** route surfaced only in SIGIR-AP CFP renderings; treat R&R as a
@@ -175,11 +183,12 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "SIGIR 2027",
-  "verified": "2026-12-27",
+  "verified": "2026-12-28",
   "rules": {
     "main_text_pages_max": {"value": 9, "source": "https://sigir2027.org/pages/submit-full.html", "note": "SIGIR 2027 full papers: figures, tables, proofs, appendices and acknowledgements count; references and the required generative-AI disclosure do not; camera-ready 10 + references. Other SIGIR 2027 tracks: Short 4 (5 at camera-ready), Industry papers 10, Resources 6, Demonstrations 4, Reproducibility and Replicability 9, Perspectives 9"},
     "page_limit_includes_references": {"value": false, "source": "https://sigir2027.org/pages/submit-full.html"},
     "review_mode": {"value": "double-blind", "source": "https://sigir2027.org/pages/submit-full.html", "note": "SIGIR 2027 full and short papers; Resources, Demonstrations and Industry are single-anonymous"},
+    "blind_acknowledgments": {"value": "ai-disclosure-only", "source": "https://sigir2027.org/pages/policies.html", "note": "SIGIR 2027: generative-AI use 'must be fully disclosed in a dedicated section (e.g. the Acknowledgements)'; the submission stays anonymous"},
     "keywords_required": {"value": true, "source": "https://sigir2027.org/pages/submit-full.html", "note": "ACM CCS concepts and keywords required for review (full and short papers)"},
     "required_statements": {"value": ["keywords"], "source": "https://sigir2027.org/pages/submit-full.html", "note": "CCS concepts and keywords in the submitted PDF"},
     "conditional_statements": {"value": ["ai_use_disclosure"], "source": "https://sigir2027.org/pages/policies.html", "note": "required if generative AI created text, tables, figures, code, data or citations: a dedicated section naming the tool and its use; does not count toward the page limit"},
@@ -189,7 +198,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     "data_code_policy": {"value": "links to code and artifacts welcome but must use anonymous repositories; identifying links are desk-rejected", "source": "https://sigir2027.org/pages/submit-full.html"},
     "llm_policy": {"value": "ACM policy on the use of AI: AI tools cannot be authors; content-creating use must be disclosed in a dedicated section; reviewers may not create reviews with AI", "source": "https://sigir2027.org/pages/policies.html"},
     "preprint_policy": {"value": "allowed: drafts on the web, arXiv and talks; the submission itself stays anonymous", "source": "https://sigir2027.org/pages/policies.html"},
-    "apc": {"value": "none for ACM Open institutions; otherwise an APC applies unless waived; amount not stated by SIGIR 2027", "source": "https://sigir2027.org/pages/policies.html"},
+    "apc": {"value": "none for ACM Open institutions; otherwise an APC applies unless waived; amount not stated by SIGIR 2027 (ACM's 2027 conference rate: USD 500 member, USD 750 non-member)", "source": "https://sigir2027.org/pages/policies.html"},
     "abstract_words_max": {"value": null, "note": "not stated for full or short papers on the SIGIR 2027 pages read 2026-12-27"}
   }
 }

@@ -45,7 +45,7 @@ already endorsed.
 
 ### 4. OpenVLA: An Open-Source Vision-Language-Action Model (CoRL 2024)
 
-- Kim et al. PMLR volume 270 (Munich cycle; page numbers 待核实).
+- Kim et al. PMLR 270:2679–2713 (Munich cycle).
 - Volume page: https://proceedings.mlr.press/v270/
 - Why: the open-weights counterpart to the closed VLA wave — artifact release
   (weights, code, fine-tuning recipes) as a first-class contribution the
@@ -80,12 +80,14 @@ already endorsed.
 - RT-**1** (the predecessor of RT-2) was also published at **RSS**; only RT-2 is
   the CoRL entry. Check before citing the pair.
 - PMLR hosts many venues; a `proceedings.mlr.press` URL alone does not imply
-  CoRL. Volume anchors verified for this pack: v78 = 2017, v164 = 2021,
+  CoRL. Volume anchors verified for this pack: v78 = 2017, v87 = 2018,
+  v100 = 2019, v155 = 2020, v164 = 2021,
   v205 = 2022, v229 = 2023, v270 = 2024, v305 = 2025.
-- The CoRL 2025 **Best Paper** (as opposed to Best Student Paper) was reported
-  in organizer/social sources as the "UniFP" loco-manipulation work; its exact
-  title and PMLR record were not pinned down on 2026-07-08 — 待核实 before
-  citing it as an award anchor.
+- CoRL 2025 gave two **Best Paper** awards, distinct from the Best Student Paper:
+  Zhi et al., "Learning a Unified Policy for Position and Force Control in Legged
+  Loco-Manipulation" (PMLR 305:652–669), and Tian et al., "Fabrica: Dual-Arm Assembly of
+  General Multi-Part Objects via Integrated Planning and Learning"
+  ([awards page](https://2025.corl.org/program/awards), read 2026-12-28).
 
 ## Self-check questions when benchmarking against an exemplar
 

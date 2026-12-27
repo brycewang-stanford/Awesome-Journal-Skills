@@ -12,7 +12,7 @@ to factual errors and reviewers' concrete questions, with no new results; or
 an **interactive rebuttal** — the same 750-word text, then a HotCRP comment
 with new results or material the reviewers explicitly requested, plus a
 revised manuscript PDF. There is no later revision round. The 2027 Cycle 2
-text window was five days — reviews out Feb 11, rebuttal due Feb 16, 2027,
+text window is five days — reviews out Feb 11, rebuttal due Feb 16, 2027,
 interactive period Feb 17-26 — so the work is mostly done before reviews
 arrive or it does not get done.
 

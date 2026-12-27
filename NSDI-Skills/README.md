@@ -15,7 +15,7 @@ the NSDI '27 fall HotCRP deadline clock; the NSDI '26 conference page, CFP and
 multiple-deadlines process page; the empty NSDI '28 placeholder page; and the USENIX Test of
 Time awards page. The original 2026-07-08 pass (including dblp's NSDI stream for exemplar
 verification) was read through search-engine renderings because `usenix.org` and `dblp.org`
-then returned HTTP 403. The full trail — including everything still marked 待核实 — is in
+then returned HTTP 403. The full trail — including the items to recheck each cycle — is in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## The mechanics that make NSDI unlike its siblings
@@ -77,7 +77,7 @@ of the mistakes made by authors arriving from single-deadline venues:
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Twelve official sources with URLs and access dates, the verified-fact list, the access-method note, and the explicit 待核实 register. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Sixteen official sources with URLs and access dates, the verified-fact list, the access-method note, and the recheck-each-cycle list. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces plus five author-side verification passes (clock, budget, blindness, status, revision). |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Five venue-verified NSDI papers (2007-2020) across five system classes, each with a self-check, plus the Raft/B4/Chord/Spanner/Tor misattribution guard. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional RPC-retry system's abstract and introduction rebuilt into the NSDI operational-evidence arc, before → after. |
@@ -154,8 +154,9 @@ NSDI-Skills/
   author across deadlines. Format: 12 pages + references + appendices, double-blind.
 - Program Co-Chairs: Marcos K. Aguilera (NVIDIA) and Justine Sherry (Carnegie Mellon
   University and Amazon Prime Video).
-- **NSDI '26** (23rd) ran May 4-6, 2026, Renton, WA. **NSDI '28**: placeholder page only
-  on 2026-11-24 — no dates.
+- **NSDI '26** (23rd) ran May 4-6, 2026, Renton, WA. **NSDI '28** (25th): May 9-11, 2028,
+  Hyatt Regency Santa Clara, Santa Clara, CA ([USENIX conference list](https://www.usenix.org/conferences),
+  read 2026-12-28); no CFP or deadlines yet.
 
 ## Fact discipline
 
@@ -166,9 +167,9 @@ Three classes of statement are kept distinguishable throughout the pack:
    one-shot-revision requirements).
 2. **Reported facts** — carried only by secondary renderings and labeled as such
    (e.g., the Spark Best Paper via the Apache project).
-3. **待核实 items** — explicitly marked and phrased as questions (e.g., the '27
-   '28 dates, registration rates, whether a rebuttal phase exists beyond the CFP's
-   silence).
+3. **Not-stated or not-yet-published items** — listed in the source map to recheck (e.g., the
+   NSDI '28 deadlines, the '27 registration rates, a rebuttal phase, on which the CFP is
+   silent). An item no official source could confirm is marked 待核实.
 
 A statement of class 2 or 3 presented as class 1 anywhere in the skills is a bug;
 fix it against the live pages.

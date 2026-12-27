@@ -109,8 +109,8 @@ also model what "influence a decade later" looks like at this venue.
 | Locality lower bound | Kuhn, Moscibroda & Wattenhofer | PODC 2004 | LOCAL-model distributed-graph lower bounds |
 
 > Five verified papers across five contribution shapes, spanning PODC's two great model families —
-> **shared memory** (wait-free hierarchy, failure detectors) and **message passing** (population
-> protocols, consensus impossibility, LOCAL lower bounds). Note that PODC 2004 alone produced two of
+> **shared memory** (wait-free hierarchy) and **message passing or pairwise interaction** (failure
+> detectors, population protocols, consensus impossibility, LOCAL lower bounds). Note that PODC 2004 alone produced two of
 > them (pp. 290-299 and 300-309), a reminder that a single program can define multiple subfields.
 
 ---

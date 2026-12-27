@@ -11,7 +11,7 @@ committee attempts to build and, where a badge requires it, reproduce your headl
 Reopen the current Call for Artifacts for this edition's exact badge set and dates. As of
 2026-12-27 the latest published call is SIGCOMM 2025's, which awarded **two** badges —
 Artifacts Available and Artifacts Evaluated - Functional — with no Results Reproduced badge;
-the SIGCOMM 2027 call is 待核实. The 2027 CFP confirms the process is voluntary, for papers
+the SIGCOMM 2027 call is not published (checked 2026-12-28). The 2027 CFP confirms the process is voluntary, for papers
 accepted to the PACMNET SIGCOMM issue, and has no influence on acceptance.
 
 ## Badge selection is claim calibration

@@ -11,17 +11,18 @@ roboticsproceedings.org.
 
 Official basis first checked on **2026-07-08** (RSS 2026, read via search-engine
 renderings because `roboticsconference.org` returned HTTP 403) and **re-verified and
-moved to RSS 2027 on 2026-11-24** by direct fetch of the RSS 2027 site, Call for Papers,
+moved to RSS 2027 on 2026-11-24, re-read 2026-12-27** by direct fetch of the RSS 2027 site, Call for Papers,
 Author FAQ, Reviewer Guidelines and committee pages, plus the archived RSS 2026 call;
 the roboticsproceedings.org volume archive, the dblp RSS index and the RSS Foundation
-award pages complete the basis. The full trail — including everything still marked 待核实 — is in
+award pages complete the basis. The full trail — including what RSS has not published yet — is in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
-## Where the cycle stands (as of 2026-11-24)
+## Where the cycle stands (as of 2026-12-27)
 
 RSS 2027 — the 23rd edition — runs **July 6–11, 2027 in Athens, Greece** (Megaron Athens
-International Conference Centre), and its call is out. **The first deadline is close:
-the Stage 1 Extended Abstract is due December 4, 2026** (11:59pm AoE). Then: Stage 1
+International Conference Centre), and its call is out. **The
+first deadline has passed: the Stage 1 Extended Abstract was due December 4, 2026** (11:59pm
+AoE). Next: Stage 1
 decision (reject or invitation to rebuttal) February 5, 2027; rebuttal February 12;
 Stage 2 decision (reject or Extension Charter) February 26; final paper April 16;
 supplementary material April 19; acceptance notification April 30; camera-ready May 14,
@@ -32,8 +33,9 @@ supplementary material April 19; acceptance notification April 30; camera-ready 
 These verified venue mechanics drive the advice in the skills:
 
 - **One track, one audience.** Every accepted paper is presented to the whole
-  conference. The decision question at the Area Chair meeting is not just "is this
-  sound?" but "must the field hear this?" — which is why the pack pushes so hard on
+  conference. We read the bar as not just "is this
+  sound?" but "must the field hear this?" (the 2027 review form scores *Value of
+  Hypothesis*) — which is why the pack pushes so hard on
   a single falsifiable claim.
 - **A science bar, not a demo bar.** The venue's name is a thesis. "We built it and
   it works" needs an extractable insight — a mechanism isolated, a bottleneck
@@ -54,8 +56,8 @@ These verified venue mechanics drive the advice in the skills:
   excluding references in 2026 (after 2021, 2022 and 2025 ran with no hard limit), and
   5 + 1 at Stage 1 / 8 + references at Stage 2 in 2027.
 - **LLMs allowed, fabricated citations fatal.** RSS 2027 permits LLM use by authors and
-  reviewers, encourages (but does not require) disclosure, and desk-rejects papers with
-  hallucinated references after automated checks.
+  reviewers, encourages (but does not require) disclosure, and bans fabricated
+  content: hallucinated references may bring desk rejection or withdrawal.
 - **Free proceedings, no author fee.** Every RSS paper since 2005 is open-access at
   roboticsproceedings.org with a `10.15607/RSS.*` DOI. There is no APC; the cost
   model is registration.
@@ -88,7 +90,7 @@ These verified venue mechanics drive the advice in the skills:
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Thirteen primary sources with URLs and access dates, the access-method note, verified RSS 2027 facts, the RSS 2026 history, the explicit 待核实 list, and the machine-readable rules block. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Sixteen primary sources with URLs and access dates, the access-method note, verified RSS 2027 facts, the RSS 2026 history, the recheck list, and the machine-readable rules block. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces plus five author-side verification passes (edition, format, anonymity, review mechanics, post-decision). |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Five proceedings-verified RSS papers (2005-2023), four of them Test of Time recipients, each with a self-check question and a misattribution guard. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional bimanual-cloth paper rewritten from demo report to falsifiable claim, before → after, mapped to the skills. |
@@ -109,7 +111,7 @@ Or use the files directly: each `skills/rss-*/SKILL.md` is a standalone instruct
 file whose frontmatter `description` tells an agent when to fire. Typical invocations:
 
 - "Is this project actually an RSS paper or an ICRA paper?" → `rss-topic-selection`
-- "Audit our Extended Abstract against the December 4 deadline" → `rss-submission`
+- "Audit our final paper against the April 16 deadline" → `rss-submission`
 - "We were invited to rebut the Metareview — due February 12" → `rss-author-response`
 - "Cut the supplementary video" → `rss-supplementary`
 - "We got in — what changes for the final version?" → `rss-camera-ready`
@@ -150,16 +152,16 @@ RSS-Skills/
   two-stage shepherding with a Metareview, rebuttal and Extension Charter; signed
   reviews published for accepted papers. Program Chair 2027: Amanda Prorok
   (Cambridge); General Chair: Matei Ciocarlie (Columbia, Program Chair in 2026).
-- AI: LLM use permitted, disclosure encouraged, hallucinated citations desk-rejected.
+- AI: LLM use permitted, disclosure encouraged, hallucinated citations risk desk rejection.
 - History: RSS 2026 (Sydney, July 13-17, 2026) used a single January deadline (abstract
   January 23, paper January 30), 8 pages excluding references, and a threshold-gated
-  one-page rebuttal (April 3) before April 27 decisions.
+  one-page rebuttal (March 27) before April 27 decisions.
 - Publication: free open-access at **roboticsproceedings.org**, DOIs
   `10.15607/RSS.<year>.<vol>.<paper>`; no author fee anywhere in the pipeline.
 - Award lineage used for exemplars: Test of Time (Square Root SAM; SARSOP; the
   RRT*/PRM* optimality paper; deep-learned grasp detection) and the Early Career
   Award / Spotlight series.
-- RSS 2028: nothing posted as of 2026-11-24.
+- RSS 2028: nothing posted as of 2026-12-27.
 
 ## Fact discipline
 
@@ -170,7 +172,7 @@ Three classes of statement are kept distinguishable throughout the pack:
    Charter, signed reviews, the LLM policy).
 2. **Patterns** — labeled as such where used for planning (e.g., the July-conference
    rhythm assumed for 2028).
-3. **Unverified items** — marked 待核实 and phrased as questions (rebuttal format,
+3. **Unpublished items** — stated as unpublished with a check date (rebuttal format,
    in-person requirements, registration fees, acceptance rates).
 
 If any skill presents class 2 or 3 material as class 1, treat it as a bug and repair

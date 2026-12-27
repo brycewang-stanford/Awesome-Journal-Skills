@@ -1,7 +1,7 @@
 # 《中国行政管理》官方来源核查表（official source map）
 
 > 期刊：《中国行政管理》（Chinese Public Administration），ISSN 1006-0863，CN 11-1145/D
-> 核查日期：官网规则页与维普期刊页 re-verified 2026-12-27；第三方费用线索仍为 2026-06-22 检索，未重读。
+> 核查日期：投稿须知、稿件规范、审稿流程、联系方式、订阅须知、理事会邀请函、本刊启事 re-verified 2026-12-28（http 直连）；其余官网页与维普期刊页读于 2026-12-27；第三方费用线索仍为 2026-06-22 检索，未重读。
 
 ## 读取方式（2026-12-27）
 
@@ -44,7 +44,7 @@
 ## 只有非官方来源的事项
 
 - **主编**：维普期刊页记为解亚红（2026-12-27）。官网审稿流程提到"执行主编"和"主编"两个职务，但没有给姓名，故本包不写作官方事实。
-- **费用**：2026-06-22 第三方投稿导航称不收版面费、审稿费。官网上述页面**既没有写收费，也没有写不收费**，仍为待核实。
+- **费用**：官网投稿须知、稿件规范、审稿流程、联系方式、订阅须知、理事会邀请函和本刊启事**没有写明作者收费或免费**（2026-12-28 读取）。"不收版面费、审稿费"只见于第三方投稿导航（2026-06-22），没有官方依据；投稿前可向编辑部 010-63093464 确认。
 
 ## 官网查过但没有写明的事项（2026-12-27）
 
@@ -63,7 +63,7 @@
 ## 待复核清单
 
 - [ ] 投稿系统内的投稿协议、栏目清单和附件要求（需登录）。
-- [ ] 费用政策的官方文本。
+- [x] 费用政策的官方文本：官网没有（2026-12-28 读取上列页面）。
 - [ ] 规则页是否仍与编辑部现行做法一致（页面无日期）。
 
 ## Machine-readable submission rules
@@ -74,7 +74,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "中国行政管理 (Chinese Public Administration)",
-  "verified": "2026-12-27",
+  "verified": "2026-12-28",
   "rules": {
     "title_chars_max": {"value": 20, "soft": true, "source": "http://www.cpaj.com.cn/gaojian.shtml", "note": "一般不超过二十个字"},
     "abstract_chars_max": {"value": 300, "soft": true, "source": "http://www.cpaj.com.cn/gaojian.shtml", "note": "一般在200-300字; covers purpose, method, main content and conclusion, no self-evaluation. No length is given for the English abstract"},
@@ -86,7 +86,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     "reference_style": {"value": "numbered with Arabic numerals in order of appearance, listed after the text; articles need author, title, journal, issue; books need author, title, place, publisher, date, pages", "source": "http://www.cpaj.com.cn/gaojian.shtml", "note": "the site does not name GB/T 7714"},
     "file_format": {"value": "DOC or DOCX", "source": "http://www.cpaj.com.cn/notices.shtml"},
     "portal": {"value": "在线投稿 link on http://www.cpaj.com.cn/notices.shtml (register, choose one column, submit once; a mobile number is mandatory)", "source": "http://www.cpaj.com.cn/notices.shtml", "note": "the link opens http://118.31.110.250:8090/DM/ - an unencrypted page on a bare IP address"},
-    "submission_fee": {"value": null, "note": "no fee clause, and no statement that it is free, on the official pages read 2026-12-27; 'no fees' appears only on third-party sites"},
+    "submission_fee": {"value": null, "note": "no fee clause, and no statement that it is free, on the official pages read 2026-12-28; 'no fees' appears only on third-party sites"},
     "main_text_chars_max": {"value": null, "note": "not stated on the official pages read 2026-12-27"},
     "references_max": {"value": null, "note": "not stated on the official pages read 2026-12-27"},
     "jel_codes_required": {"value": null, "note": "the 稿件规范 mentions neither JEL codes nor a CLC number (read 2026-12-27)"},

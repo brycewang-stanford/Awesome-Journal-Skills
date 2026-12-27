@@ -68,6 +68,6 @@ A working list of registries, reporting standards, software, and references usef
 ## 9. Notes
 
 1. **Prospective registration** is mandatory for clinical trials; retrospective registration may make a trial ineligible — disclose timing honestly.
-2. The Lancet requires a **structured abstract** (Background, Methods, Findings, Interpretation, Funding) ≤ ~300 words, a **Research in context** panel for original Articles, a **Declaration of interests**, a **role of the funding source** statement, and a **data sharing statement** — confirm current requirements before submission.
+2. The Lancet requires a **structured abstract** (Background, Methods, Findings, Interpretation, Funding) ≤300 words, a **Research in context** panel for original Articles, a **Declaration of interests**, a **role of the funding source** statement, and a **data sharing statement** — confirm current requirements before submission.
 3. Family fit: if the work is rigorous but not practice-changing for a broad global audience, consider *Lancet Global Health*, *Lancet Public Health*, a Lancet specialty title, or *EClinicalMedicine* (open access).
 4. Keep the protocol, SAP, and de-identified data ready; editors, statistical reviewers, and the data-sharing policy can require them.

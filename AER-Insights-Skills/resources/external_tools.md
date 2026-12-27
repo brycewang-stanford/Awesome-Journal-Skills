@@ -27,7 +27,7 @@ specifics on the official AEA pages.
 |--------|----------|-------------|
 | AEA RCT Registry | AEA | Pre-registration of field experiments |
 | AsPredicted | Wharton Credibility Lab | Pre-registration of lab/online studies |
-| OSF Registries | Center for Open Science | Pre-registration + materials hosting |
+| OSF Registries | Center for Open Science | Pre-registration, with files attached to the registration |
 | oTree / Qualtrics / Prolific | Various | Running lab-in-the-field, online experiments and surveys |
 
 > A short experiment paper reports **one pre-registered primary estimand** in-text;
@@ -44,8 +44,8 @@ specifics on the official AEA pages.
 ### Structural / theory (kept minimal for the short format)
 - Python: `numpy`/`scipy`, `numba`/`jax`, `estimagic` (MSM/MLE), `QuantEcon`
 - Julia: `Optim.jl`, `JuMP`, `QuantEcon.jl`; MATLAB: Dynare, CompEcon
-- Report only the one identifying moment and one counterfactual in-text; estimation
-  detail to the appendix
+- Report only the one identifying moment and one counterfactual in-text; nonessential
+  estimation detail to the Supplemental Appendix
 
 ### Reproducibility tooling (build for the AEA Data Editor)
 - Pin versions: `requirements.txt`/`conda` (Python), `renv.lock` (R),
@@ -62,12 +62,12 @@ specifics on the official AEA pages.
 | Causal empirical | one design diagnostic in-text (pre-trends / density / first-stage / balance); robustness battery to appendix | `csdid`, `rdrobust`, `ivreghdfe`, `boottest` |
 | Experiment | pre-registration; primary estimand; attrition bounds | AEA RCT Registry, `ritest`, OSF |
 | Structural | one identifying moment + sensitivity in-text; recovery MC in appendix | `estimagic`, `QuantEcon`, SMM/MSM code |
-| Theory | minimal model; one headline result + intuition in-text; proofs in appendix | LaTeX, symbolic checks |
+| Theory | minimal model; one headline result + intuition in-text; proofs in an in-paper appendix (counts toward the cap) | LaTeX, symbolic checks |
 
 ## 4. Figures & tables (AER: Insights house rules)
 - **≤5 exhibits, each ≤1 page**; each exhibit costs 200 words of the main-text budget.
-- **No asterisks or boldface** for significance — report standard errors / confidence
-  sets in the cell or note (AEA-wide convention).
+- **No significance asterisks**; standard errors in parentheses (AEA style guide). Avoid
+  boldface for significance too (pack advice).
 - Lean **visual**: event-study plots, RD plots, treatment-effect figures that are
   self-reading; avoid dense multi-panel tables.
 

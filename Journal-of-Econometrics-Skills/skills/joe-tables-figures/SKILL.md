@@ -10,11 +10,11 @@ description: Use when building the Monte Carlo tables and theory-illustrating fi
 - Monte Carlo results exist but the tables are dense, unlabeled, or hard to compare across methods
 - Size and power are mixed into one block so distortion is invisible
 - Figures show output but not the *behavior* the theorems predict (rates, coverage, distributions)
-- You are formatting exhibits for a PDF-only initial submission and want them print-legible
+- You are formatting exhibits for the submission and want them print-legible
 
 ## What JoE exhibits must do
 
-At the *Journal of Econometrics* the exhibits are the **empirical backbone of a methods paper**: they have to let a referee verify, at a glance, that the estimator is well-behaved and the test controls size. Initial submission is a **single PDF** (~40 pages, ≥1.5 spacing, 11pt), so tables and figures must be readable inline at that density; structured formatting and source files are handled at revision/acceptance. Build self-contained exhibits whose notes state the DGP, sample sizes, replication count, and nominal level.
+At the *Journal of Econometrics* the exhibits are the **empirical backbone of a methods paper**: they have to let a referee verify, at a glance, that the estimator is well-behaved and the test controls size. The working length norm is ~40 pages at ≥1.5 spacing and 11pt (Editorial Express resubmission form), so tables and figures must be readable inline at that density. New submissions through Editorial Manager need editable source files, and the Guide asks for tables as editable text, not images. Build self-contained exhibits whose notes state the DGP, sample sizes, replication count, and nominal level.
 
 ## Monte Carlo table conventions
 
@@ -34,8 +34,8 @@ At the *Journal of Econometrics* the exhibits are the **empirical backbone of a 
 ## Formatting notes
 
 - Number tables and figures, call them out in order, and give each a self-contained caption.
-- Math in captions/notes in LaTeX via the **elsarticle** class for consistency with the manuscript.
-- At submission everything lives in the single PDF; keep source and high-res files staged for acceptance.
+- Math in captions/notes in LaTeX, in the manuscript's own class, for consistency with the manuscript.
+- New submissions upload editable source files; only the Editorial Express resubmission form puts everything in a single PDF. Keep high-res figure files staged either way.
 
 ## Execution bridge (StatsPAI / Stata MCP)
 
@@ -64,6 +64,6 @@ See a full fitted-result → exhibit chain in the [JF execution walkthrough](../
 【Estimator table】bias / RMSE / coverage? [Y/N]
 【Notes】DGP / n / reps / tuning stated? [Y/N]
 【Theory figures】coverage-vs-n / power curves / limiting-dist check? [list]
-【Print quality】vector, grayscale-safe, legible in single PDF? [Y/N]
+【Print quality】vector, grayscale-safe, legible at print size? [Y/N]
 【Next step】joe-writing-style
 ```

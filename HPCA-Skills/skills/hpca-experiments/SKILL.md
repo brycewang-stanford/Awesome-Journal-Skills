@@ -53,7 +53,7 @@ less believable, not more.
 
 Report **per-workload results**, not only a geomean. Mark the workloads where the
 mechanism helps, is neutral, and hurts, and explain the losses. Sensitivity studies
-(cache size, core count, bandwidth) belong in the paper or appendix, because the
+(cache size, core count, bandwidth) belong in the paper (an appendix counts toward the 11 pages), because the
 first reviewer question is "does this hold off your chosen point?"
 
 ## Pre-submission audit

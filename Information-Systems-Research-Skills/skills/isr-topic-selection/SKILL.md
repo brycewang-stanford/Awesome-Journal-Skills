@@ -27,7 +27,7 @@ ISR is methodologically pluralistic and publishes, as **co-equal first-class gen
 
 ## Fit vs. neighboring venues
 
-- **ISR vs. MISQ**: both Basket-of-Eight; MISQ carries a stronger **design-science genre identity**. ISR welcomes DSR but as one of several co-equal genres.
+- **ISR vs. MISQ**: both on the AIS Senior Scholars' premier list; MISQ carries a stronger **design-science genre identity**. ISR welcomes DSR but as one of several co-equal genres.
 - **ISR vs. JMIS**: overlapping scope, different editorial conventions.
 - **ISR vs. Management Science**: MS is the broader INFORMS management/OR journal; if the IS angle is incidental, MS may fit better.
 

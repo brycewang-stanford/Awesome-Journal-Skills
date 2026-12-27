@@ -48,7 +48,7 @@ no data), but real:
 # Mechanical pass on the submission PDF
 pdfinfo paper.pdf | grep -Ei 'author|creator|producer'     # scrub metadata identity
 pdftotext paper.pdf - | grep -nEi 'thank|acknowledg|grant|supported by|our (previous|prior|earlier) (work|paper)' | head
-pdftotext paper.pdf - | grep -nEi '\\bwe (previously|earlier) (showed|proved)\\b' | head
+pdftotext paper.pdf - | grep -nEi '\bwe (previously|earlier) (showed|proved)\b' | head
 ```
 
 - **Remove** author names, affiliations, emails, and acknowledgements/funding lines from the PDF.

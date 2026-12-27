@@ -81,7 +81,7 @@ terms before use, and verify any APSR-specific policy in
   (biblatex `style=chicago-authordate`, per the APSR Cambridge guidelines; the APSA Style Manual is also
   referenced); keep a single consistent style
 - Typesetting: LaTeX (TeX Live / MacTeX, Overleaf) or Word; prepare a **double-anonymous** manuscript
-  (no identifying metadata, no obvious self-references) plus a separate title page
+  (no identifying metadata, no obvious self-references); author details go in Editorial Manager
 - Include a **word count on the front page**; an ORCID iD for the corresponding author
 
 ## 6. Process & portal
@@ -97,7 +97,7 @@ terms before use, and verify any APSR-specific policy in
 
 ## 7. Cautions
 1. **Verify volatile specifics** (editors, exact caps, fee/APC, accepted tracks, data-policy wording)
-   on the official APSA/Cambridge pages — they change; unverified items are marked 待核实.
+   on the official APSA/Cambridge pages — they change; unverified items are marked 需复核.
 2. **Anonymize properly** — APSR is double-anonymous; strip author metadata and obvious self-references.
 3. **Match method to subfield** — APSR judges quantitative, qualitative, formal, and interpretive work
    on its own terms; do not force a single template onto every paper.

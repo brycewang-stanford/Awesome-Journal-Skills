@@ -8,7 +8,7 @@ description: Use when preparing or auditing a CoRL OpenReview submission — the
 This is the pre-upload audit for a CoRL paper. The numbers below are the CoRL 2026
 requirements as read on 2026-07-08 and re-verified on 2026-11-24 from the official
 Instruction for Authors and Call for Papers (corl.org); the 2026 cycle is over and
-CoRL 2027 was not yet announced on 2026-11-24, so apply this skill to a 2027-cycle
+CoRL 2027 was not yet announced on 2026-12-28, so apply this skill to a 2027-cycle
 draft after re-opening the new year's pages — CoRL re-issues its
 instructions annually and has changed page accounting between cycles.
 
@@ -20,7 +20,7 @@ instructions annually and has changed page accounting between cycles.
 | Abstract registration | May 25, 2026, 23:59 AoE | Separate, earlier than the paper; authors frozen after it |
 | Paper deadline | May 28, 2026, 23:59 AoE (a Thursday) | Supplementary zip due June 4, 2026 |
 | Main text | 8 pages, **including a mandatory Limitations section** | Limitations counts toward the limit — budget for it |
-| Not counted | Acknowledgments, references, optional appendix | Appendix rides in the same PDF |
+| Not counted | Acknowledgments, references, optional appendix | Appendix goes in the main PDF or in the supplement |
 | Template | `corl_2026` LaTeX class | Camera-ready later flips to `[final]` mode |
 | Review model | Double-anonymous | Applies to paper, supplementary, and any linked site |
 | Supplementary | Encouraged; single zip; video ≤ 250 MB (strict), ~3 min suggested | See `corl-supplementary` for content strategy |
@@ -62,7 +62,7 @@ self-citation), sweep the modalities specific to this field:
 pdftotext main.pdf - | grep -nEi 'github\.io|github\.com|wandb|acknowledg|our (lab|group|university)' | head
 pdfinfo main.pdf | grep -Ei 'author|creator|producer'
 grep -RnEi 'hostname|/home/|api_key' supplementary/code/ | head
-stat -c '%n %s' supplementary/video.mp4      # must be <= 250 MB (2026 strict cap)
+wc -c < supplementary/video.mp4              # bytes; must be <= 250 MB (2026 strict cap)
 pdftotext main.pdf - | grep -ci 'limitation' # 0 hits => missing mandatory section
 ```
 
@@ -103,14 +103,14 @@ pdftotext main.pdf - | grep -ci 'limitation' # 0 hits => missing mandatory secti
 ```text
 [ ] Abstract registered by the abstract deadline (title/authors stable)
 [ ] Main text <= 8 pages WITH Limitations section included and substantive
-[ ] References + appendix after main text, same PDF, uncounted
+[ ] References after main text; appendix after them or in the supplement; uncounted
 [ ] corl_2026 template unmodified; compiles with no page-limit tricks
 [ ] Anonymity sweep passed: text, figures, video frames, links, metadata
 [ ] Supplementary video <= 250 MB, ~3 min, anonymized end to end
 [ ] Code/data (if included) scrubbed of identities, paths, and keys
 [ ] OpenReview form: authors, conflicts, keywords, abstract synced with PDF
 [ ] Dual-submission status confirmed with every coauthor in writing
-[ ] GenAI-policy disclosure handled per the current instructions [待核实]
+[ ] GenAI use briefly disclosed in the submission form (2026 rule)
 ```
 
 ## Re-verify each cycle

@@ -12,7 +12,7 @@ NAACL 2023, no NAACL 2026 — so a NAACL plan is really a plan for entering
 the *ACL Rolling Review machine at a moment that leaves a NAACL commitment
 open, with named fallbacks for when the calendar shifts under you.
 
-## The calendar reality (re-verified 2026-11-24)
+## The calendar reality (re-verified 2026-12-27)
 
 - Most recent editions: NAACL 2024 (Mexico City, June 16-21, 2024) and
   NAACL 2025 (Albuquerque, April 29 - May 4, 2025).
@@ -20,8 +20,8 @@ open, with named fallbacks for when the calendar shifts under you.
   names the **ARR October 2026 cycle** (submission and all-author reviewer
   registration October 12, 2026; meta-reviews December 18, 2026; NAACL
   commitment **December 23, 2026**; notification February 10, 2027;
-  camera-ready March 3, 2027; all 11:59 pm UTC-12). Papers reviewed in
-  earlier ARR cycles may also commit.
+  camera-ready March 3, 2027; all 11:59 pm UTC-12). The commitment deadline has
+  passed; the next ARR cycle (January 4, 2027) feeds ACL 2027.
 - **Shared cycle with COLING 2027.** At commitment authors must name one
   primary conference (NAACL or COLING) and may opt in to consideration by
   the other; the primary choice cannot be changed afterwards, and the
@@ -65,8 +65,9 @@ Reviews arrive; now the genuinely NAACL-specific decision:
 
 1. **Strong package, NAACL window open** → commit to NAACL.
 2. **Strong package, no NAACL window soon** → commit to the nearest
-   fitting sibling (EMNLP, EACL, AACL, or ACL) rather than letting reviews
-   age a year; NAACL loyalty is not worth a stale paper.
+   fitting sibling (EMNLP, EACL, AACL, or ACL): ARR reviews can be committed
+   only within 6 months of the meta-review release
+   (https://aclrollingreview.org/authors, read 2026-12-28).
 3. **Fixable weaknesses** → revise and resubmit to a later ARR cycle with a
    change summary, timed so the *new* reviews land before the NAACL
    commitment deadline.
@@ -99,7 +100,8 @@ fatal.
 - **Announcement risk:** feeding cycles for a new edition can be announced
   with little slack; subscribe to the chapter's channels and recheck the
   ARR dates page monthly once an edition is expected.
-- **Pool-depth risk:** post-gap commitment pools are deep; a borderline
+- **Pool-depth risk:** post-gap commitment pools may be deep (a planning assumption, not a
+  published figure; only reviews under 6 months old can commit); a borderline
   package should strengthen or reroute, not hope.
 - **Single-point compliance risk:** desk rejects (template, Limitations,
   checklist) burn the whole cycle — ten weeks lost, not ten days.

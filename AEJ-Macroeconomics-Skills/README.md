@@ -19,14 +19,14 @@ Twelve agent skills for manuscripts targeted at the **American Economic Journal:
 **both** quantitative-theoretical work (DSGE, heterogeneous-agent / HANK, structural estimation) **and**
 identified-empirical work (SVAR, local projections, narrative and high-frequency identification) — judged
 on **quantitative discipline and policy relevance**. It encodes the AEA submission process: the
-membership-scaled submission fee, author-anonymized submission (the AEA's 2026 review RCT), JEL codes, the ≤100-word abstract, the ~40-page
+membership-scaled submission fee, author-anonymized submission (the AEA's 2026 review RCT), customary JEL codes, the ≤100-word abstract, the ~40-page
 length guidance, per-coauthor disclosure, and the AEA Data Editor's pre-publication reproducibility check
 (covering simulation and model-solution code) deposited at the AEA Data and Code Repository on openICPSR.
 
 **Official basis checked 2026-06; re-verified 2026-11-24:** AEJ: Macro submission guidelines, editorial policy, and editors pages;
 the AEA Data and Code Availability Policy and Office of the AEA Data Editor; the AEA disclosure policy. See
 [`resources/official-source-map.md`](resources/official-source-map.md). Volatile facts (fees, page charge,
-editors, length guidance, policy dates) are marked "检索于 2026-06；以官网为准" — verify on the official AEA
+editors, length guidance, policy dates) are marked with their check date ("检索于 …；以官网为准") — verify on the official AEA
 pages before relying on a specific number.
 
 ## Why a separate stack?

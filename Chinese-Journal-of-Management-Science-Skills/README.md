@@ -29,7 +29,7 @@ CJMS's constraints differ in kind from both its mathematical sibling and the emp
 | Deliverable | Model + algorithm/method + calibrated computation or real-data test | Pure regressions and pure theorems are both off-strand |
 | Strands | Optimization / forecasting / financial engineering side by side | Advice must branch by strand; validation bars differ |
 | Length | Papers capped at 12 pages (official guide; what counts is not stated) | Exhibit density is a design constraint, not an afterthought |
-| Style | Prescribed section order, CLC number, equation-editor formulas; no official abstract length | Form review rejects before content review begins |
+| Style | Prescribed section order, CLC number, equation-editor formulas; no official abstract length | Papers not revised to the official writing guidance may be published late |
 | References | Sequential coding (顺序编码制), no unpublished sources, first three authors then "et al" | Citation order must follow argument order |
 | Portal | www.zgglkx.com only; editorial office warns against agent submission | No email or third-party submission |
 | Fees/timeline | No amounts on the official site; two official pages disagree on when an unanswered submission is free to go elsewhere (6 vs 4 months) | Re-check announcements at submission; never rely on third-party numbers |
@@ -120,7 +120,7 @@ cjms-rebuttal
 ### Resources
 
 - [`resources/external_tools.md`](resources/external_tools.md) — strand-by-strand toolkit (solvers and test libraries; decomposition-forecasting stack; financial databases; sequential-coding reference tools)
-- [`resources/official-source-map.md`](resources/official-source-map.md) — official zgglkx.com / CAS URLs behind every verified fact (checked 2026-12-27), with an honest 待核实 ledger for fee amounts and anonymity mode
+- [`resources/official-source-map.md`](resources/official-source-map.md) — official zgglkx.com / CAS URLs behind every verified fact (checked 2026-12-27), with a ledger of what the official pages do not state (fee amounts, anonymity mode) and what is still unverified
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) — URL-verified CJMS papers by topic × form, with sister-journal disambiguation
 - [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) — before → after CJMS-style introduction (fictional shipping-alliance optimization paper)
 - [`resources/code/`](resources/code/) — vendored Stata + Python causal-inference skeleton for the empirical strand

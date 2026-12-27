@@ -17,7 +17,7 @@ JF favors an accessible body within the **60-page limit**. Put the **3–6 decis
 
 ## Multiple testing — a JF-salient concern
 
-JF published the canonical "factor zoo" critique (**Harvey, Liu & Zhu, "…and the Cross-Section of Expected Returns," JF**). Reviewers therefore expect:
+The canonical "factor zoo" critique is **Harvey, Liu & Zhu, "…and the Cross-Section of Expected Returns" (2016, RFS, not JF)**. Expect reviewers to ask for:
 - An honest account of **how many specifications/signals were tried**.
 - **Adjusted thresholds** (e.g., higher t-cutoffs, FDR control) for any discovery mined from many candidates, not the naive 1.96.
 - Pre-registration-style discipline in framing (no HARKing).
@@ -47,7 +47,7 @@ The cultural signal at JF: 3–6 decisive checks plus a deep Internet Appendix r
 
 ## Worked vignette — surviving the factor-zoo critique
 
-*Illustrative numbers.* An anomaly paper reports a long-short spread of 0.58%/month, raw t = 3.2, found after screening (honestly disclosed) ~40 candidate signals. JF's published "factor zoo" lens (Harvey, Liu & Zhu) means t = 3.2 is **not** automatically decisive:
+*Illustrative numbers.* An anomaly paper reports a long-short spread of 0.58%/month, raw t = 3.2, found after screening (honestly disclosed) ~40 candidate signals. The "factor zoo" lens (Harvey, Liu & Zhu) means t = 3.2 is **not** automatically decisive:
 
 - Disclose the search: "We examined 40 supplier-network signals; we report the survivor." HARKing the count down to one is a fatal credibility error if a referee reconstructs it.
 - Apply an adjusted threshold: with ~40 tests an illustrative FDR-style cutoff sits near t ≈ 3.1–3.4, so the body must show the adjusted alpha (say 41 bps, t = 2.9 after FF5 + momentum), not the raw spread.

@@ -13,9 +13,9 @@ description: Use when preparing the data-availability statement and code/data ar
 
 ## JCF data policy (verified; re-confirm on the official guide)
 
-JCF follows **Elsevier "Research Data" Option C**. Authors are **required to state data availability at submission** and are **encouraged to deposit research data — including software, code, models, and algorithms — in a relevant repository** and cite/link it, or provide a statement explaining why the data cannot be shared.
+JCF follows **Elsevier "Research Data" Option C**. Authors are **required to state data availability at submission** and to **deposit research data — including software, code, models, and algorithms — in a relevant repository** and cite/link it, or, if that is not possible, to state why the data cannot be shared.
 
-There is **no dedicated JFE-Data-Archive-style mandatory replication-package mandate** for JCF (待核实 / none found): the policy is the standard **Elsevier data-availability-statement** framework, **not** a finance-society mandatory code/data archive.
+There is **no dedicated JFE-Data-Archive-style mandatory replication-package mandate** for JCF (none in the full September 2023 Guide or in renderings of the current one, read 2026-12-28): the policy is the standard **Elsevier data-availability-statement** framework, **not** a finance-society mandatory code/data archive.
 
 ## What this means in practice
 

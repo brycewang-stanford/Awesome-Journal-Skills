@@ -8,13 +8,13 @@ verified Letters. Pair these with the relevant `skills/prl-*/SKILL.md`.
 
 | Resource | Use it to... |
 | --- | --- |
-| [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | See a before→after rewrite of a Letter **abstract + opening** in PRL house style (one central claim, finding-first, the importance + broad-interest gate, out-of-subfield readability, within the ~3750-word / ~4-page limit). Illustrative **fictional** Letter — no real-paper facts, no invented policy. |
+| [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | See a before→after rewrite of a Letter **abstract + opening** in PRL house style (one central claim, finding-first, the acceptance-criteria gate, out-of-subfield readability, within the ~3750-word / ~4-page limit). Illustrative **fictional** Letter — no real-paper facts, no invented policy. |
 | [`exemplars/library.md`](exemplars/library.md) | Benchmark against **real, web-verified PRL Letters** organized by subfield × method, each carrying its `10.1103/PhysRevLett...` DOI. Design positioning only — no fabricated numbers; siblings (PRX, PRD/C/B/A/E, RMP, Phys. Lett. B, Nature Physics) explicitly excluded. |
-| [`external_tools.md`](external_tools.md) | External tools and services referenced by the pack — including where to confirm the **live** PRL length/abstract limits and submission categories on the official APS / PRL author page. |
+| [`external_tools.md`](external_tools.md) | External tools and services referenced by the pack — including where to confirm the **live** PRL length limit and submission categories on the official APS / PRL author page. |
 
 ## Authoritative source
 
-PRL-specific policy (the length deductible, abstract limit, Letter article type, REVTeX/format
+PRL-specific policy (the length deductible, abstract length guidance, Letter article type, REVTeX/format
 expectations, Supplemental Material, and subject classification) is **volatile** and lives on the
 **official APS / PRL author pages** — `journals.aps.org/prl` — not duplicated here. Always verify the
 current limit and categories there before submitting; the in-pack skills
@@ -36,7 +36,7 @@ which the `skills/` plus the two resources above already cover.
 ## Suggested workflow
 
 1. **Gate the result first** with [`../skills/prl-scope-fit`](../skills/prl-scope-fit/SKILL.md): does it
-   pass *both* importance and broad interest? If not, retarget to a specialized Physical Review journal.
+   meet at least one of PRL's four acceptance criteria? If not, retarget to a specialized Physical Review journal.
 2. **Frame the one central claim** with
    [`../skills/prl-results-framing`](../skills/prl-results-framing/SKILL.md) and polish prose with
    [`../skills/prl-writing-style`](../skills/prl-writing-style/SKILL.md); model the abstract + opening on
@@ -49,5 +49,5 @@ which the `skills/` plus the two resources above already cover.
    [`exemplars/library.md`](exemplars/library.md); make the editorial case with
    [`../skills/prl-cover-letter`](../skills/prl-cover-letter/SKILL.md) and run the final check with
    [`../skills/prl-submission`](../skills/prl-submission/SKILL.md).
-5. **Confirm live policy** (length formula, abstract limit, categories) on the official APS / PRL author
+5. **Confirm live policy** (length formula, abstract length guidance, categories) on the official APS / PRL author
    page — see [`external_tools.md`](external_tools.md).

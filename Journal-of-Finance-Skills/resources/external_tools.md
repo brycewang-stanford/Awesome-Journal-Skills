@@ -84,8 +84,8 @@ license and your institution's data-use agreement; verify current access on the 
 ## 5. Submission & verification
 
 - JF submissions: the AFA's Editorial Express portal, via the "Submit a Paper" link on afajof.org/submissions (verified 2026-11-23).
-- Submission fee / AFA membership norms: confirm the current amount and any membership requirement on the official AFA / JF author page before submitting.
-- Replication package: prepare code + data-construction scripts; JF expects a data-availability statement and a sharable package on acceptance.
+- Submission fee: AFA membership lowers the fee but is not required to submit; confirm the current amount on the official AFA / JF author page before submitting.
+- Replication package: prepare code + data-construction scripts; JF asks for a disclosure plan at initial submission and the materials generally within 30 days of conditional acceptance.
 
 ## 6. Notes & good practice
 

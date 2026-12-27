@@ -6,10 +6,10 @@ description: Use when preparing an OSDI artifact for sysartifacts-run evaluation
 # OSDI Artifact Evaluation
 
 Package the system for the artifact evaluation committee (AEC). The OSDI '27 Call for
-Artifacts was not published on 2026-11-24 (`usenix.org/conference/osdi27/call-for-artifacts`
+Artifacts was not published on 2026-12-28 (`usenix.org/conference/osdi27/call-for-artifacts`
 returned 404), so everything cycle-specific below is the **latest published call, OSDI
-'26** (re-read 2026-11-24) — and 2026 changed the rules, so check the live '27 call
-before optimizing for the wrong target. OSDI '27 badges and dates are 待核实.
+'26** (re-read 2026-12-28) — and 2026 changed the rules, so check the live '27 call
+before optimizing for the wrong target. OSDI '27 badges and dates are not published.
 
 ## How OSDI AE is wired
 
@@ -33,7 +33,7 @@ before optimizing for the wrong target. OSDI '27 badges and dates are 待核实.
 |---|---|
 | OSDI '21–'25 (sysartifacts calls) | Artifacts Available, Artifacts Functional, Results Reproduced |
 | **OSDI '26** | **Artifacts Available only** |
-| OSDI '27 | 待核实 — call not yet published (2026-11-24) |
+| OSDI '27 | Not published (checked 2026-12-28; recheck each cycle) |
 
 This is the pack's sharpest example of cycle volatility. In 2026 the AEC judged one
 thing: that the artifacts have been **made available for retrieval, permanently and
@@ -109,8 +109,8 @@ what a good artifact looks like:
 ## From badge to Artifact Appendix
 
 Under the OSDI '26 rules, papers passing evaluation could add up to **two pages** of
-Artifact Appendix to the final paper (`osdi-camera-ready`; whether OSDI '27 keeps it,
-with final papers due June 3, 2027, is 待核实): a standard-format description of
+Artifact Appendix to the final paper (`osdi-camera-ready`; OSDI '27, with final
+papers due June 3, 2027, has published no such rule yet): a standard-format description of
 scope, requirements, and reproduction steps. Write it by condensing the README the
 AEC just validated — it is the only reviewed-adjacent appendix OSDI has had, and it
 outlives the conference as the artifact's citable front door.

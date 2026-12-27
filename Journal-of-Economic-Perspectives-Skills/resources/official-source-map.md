@@ -5,7 +5,8 @@ this skill pack. JEP is published by the **American Economic Association (AEA)**
 published 1987, and is free to read. **All pages below re-verified 2026-12-27**, opened
 directly and read in full on www.aeaweb.org, except where an entry says otherwise
 (previous pass: 2026-06-22). Re-check volatile items (editors, address, policy wording)
-before relying on them. Items the official pages do not settle are marked **需复核**.
+before relying on them. The proposal guidelines and the editorial policy were
+**re-verified 2026-12-28**. Points the official pages do not state are listed near the end.
 
 ## Official AEA / JEP pages
 
@@ -104,7 +105,7 @@ before relying on them. Items the official pages do not settle are marked **需�
 - Data and code: "at conditional acceptance" -> **prior to acceptance**.
 - Assistant Managing Editor: Bradley Waldraff -> **Emma Bender**.
 - House style: "AEA house style applied by the copyeditor" was stated as fact; no JEP page
-  says so -> marked unverified.
+  says so -> recorded below as not stated.
 - Proposal length keeps the page's own range, 2–5 pages.
 
 ## Not stated by the official pages (read in full 2026-12-27)
@@ -115,9 +116,10 @@ before relying on them. Items the official pages do not settle are marked **需�
   JEP style page exists; the editors settle these with invited authors.
 - **Blinding.** The process described is editor-led, with no mention of referees.
 
-## Unverified items (需复核)
-
-- Whether copyeditors convert accepted articles to AEA house style (likely, not stated).
+- **Copyediting style.** The [proposal guidelines](https://www.aeaweb.org/journals/jep/submissions) say the
+  Managing Editor sends a full set of suggested edits; neither they nor the
+  [editorial policy](https://www.aeaweb.org/journals/jep/editorial-policy) says which house style is applied
+  (both read directly 2026-12-28). A search of aeaweb.org the same day found a style guide for JEL, none for JEP.
 
 ## Machine-readable submission rules
 
@@ -127,7 +129,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "Journal of Economic Perspectives",
-  "verified": "2026-12-27",
+  "verified": "2026-12-28",
   "rules": {
     "separate_upload_statements": {"value": ["disclosure_statement"], "source": "https://www.aeaweb.org/journals/jep/editorial-policy", "note": "one per author, also when there is nothing to disclose; covers funding, interested parties, and IRB status"},
     "conditional_statements": {"value": ["ai_use_disclosure"], "source": "https://www.aeaweb.org/journals/jep/editorial-policy", "note": "if AI software was used in preparing the manuscript, including drafting or editing text, describe it briefly during submission"},

@@ -41,8 +41,9 @@ before trusting any number below.
 
 ## Anonymity gate
 
-- The submission must be fully anonymized: no names, affiliations, acknowledgements, or
-  self-revealing "in our prior work we showed" citations.
+- The submission must be fully anonymized: no names, affiliations, thanks or grants, or
+  self-revealing "in our prior work we showed" citations. An Acknowledgements section may hold only
+  the generative-AI disclosure.
 - Under ACL policy (in ARR, from February 15, 2024) there is **no anonymity period**: a non-anonymous preprint is allowed at
   any time. But declare preprint status at submission; choosing "no non-anonymous preprint"
   earns award eligibility and borderline priority — then posting one anyway before meta-review
@@ -58,7 +59,7 @@ before trusting any number below.
 | Resubmission link | Prior ARR submission ID + change summary | Unacknowledged resubmission → desk reject |
 | Preprint declaration | Matches what is actually on arXiv | Broken "no preprint" pledge → desk reject |
 | Dual submission | Not under review anywhere archival | Violation → reject at ARR or EACL |
-| AI assistance disclosure | Checklist item answered honestly | Undisclosed generative-AI use → policy breach |
+| AI assistance disclosure | Checklist item answered honestly, details in the Acknowledgements | Undisclosed generative-AI use → policy breach |
 
 ## If you submit to ARR now: rules that changed in October 2026
 

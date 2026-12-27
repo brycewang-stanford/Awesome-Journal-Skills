@@ -67,8 +67,9 @@ HRI full-paper review is **double-blind**; positioning must not de-anonymize you
   relationship without identifying the authors; do not attach an identifying tech report.
 - Do not remove necessary self-citations to avoid detection — a missing obvious reference is itself
   a signal. Anonymize the *phrasing*, not the *scholarship*.
-- Watch acknowledgments, grant numbers, and platform/lab names elsewhere in the paper that a
-  related-work reviewer might connect to an author (see `hri-submission`).
+- Watch acknowledgments, grant numbers, and institution/lab names elsewhere in the paper that a
+  related-work reviewer might connect to an author (see `hri-submission`); the robot itself need not
+  be hidden.
 
 ## Placement and length
 

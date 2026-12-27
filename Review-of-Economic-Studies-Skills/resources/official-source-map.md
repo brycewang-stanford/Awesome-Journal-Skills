@@ -1,6 +1,6 @@
 # REStud Official Source Map
 
-Primary sources consulted to make this skill pack specific to **The Review of Economic Studies (REStud)** — published by Oxford University Press (OUP) for the Review of Economic Studies Ltd. Each entry lists what it verifies. **Access date for all entries: 2026-05-30.** Submission rules, fees, data-editor and masthead **re-verified 2026-11-23** against the live restud.com Submissions and Editorial Board pages, the REStud Data Editor site and the OUP general instructions (all fetched directly). Changes found: the Data Editor is now **Andrea Moro** (Vanderbilt), not Miklós Koren; the abstract cap (**150 words**), keywords requirement and **30-page** Online Appendix cap are now stated; and the official title-page rules require author names and affiliations, so the pack's former "double-anonymous" claim was removed. Numbers, fees, editors, and policies change — always re-verify on the official pages before relying on a specific figure.
+Primary sources consulted to make this skill pack specific to **The Review of Economic Studies (REStud)** — published by Oxford University Press (OUP) for the Review of Economic Studies Ltd. Each entry lists what it verifies. **Access date for all entries: 2026-05-30.** Submission rules, fees, data-editor and masthead **re-verified 2026-11-23** against the live restud.com Submissions and Editorial Board pages, the REStud Data Editor site and the OUP general instructions (all fetched directly). Changes found: the Data Editor is now **Andrea Moro** (Vanderbilt), not Miklós Koren; the abstract cap (**150 words**), keywords requirement and **30-page** Online Appendix cap are now stated; and the official title-page rules require author names and affiliations, so the pack's former "double-anonymous" claim was removed. Numbers, fees, editors, and policies change — always re-verify on the official pages before relying on a specific figure. **Re-verified 2026-12-28:** the restud.com Submissions page was read again directly (fees, limits and policies unchanged) and the OUP general instructions were read from the Internet Archive snapshot of 2025-12-21 (<https://web.archive.org/web/20251221022754/https://academic.oup.com/restud/pages/General_Instructions>) and on the current page with a page reader (same rules).
 
 ## Journal identity, aims & scope, history
 
@@ -37,13 +37,13 @@ Primary sources consulted to make this skill pack specific to **The Review of Ec
 ## Submission mechanics, fee, anonymity, references, length
 
 - **Submissions (restud.com)** — <https://www.restud.com/submissions/>
-  **Re-verified 2026-11-23:** USD 250 standard / USD 150 reduced (every author a current student, within six years of the PhD, or resident in a World Bank low- or middle-income economy; evidence required), effective 1 June 2026; resubmissions exempt except reject-and-resubmits; fee due even without full review. "With effect from 1st July 2022, papers should be under 45 pages" including title page, tables, figures, references and appendices (exceptions requested before submission); **Online Appendix should not exceed 30 pages**; 1.5-spaced 12-point text, ≥1-inch margins; single PDF; **abstract of no more than 150 words**; **keywords required**; title page gives each author's first name, initial(s), surname, department and institution (no anonymized version requested; blind review not mentioned); cover letter must carry any data/code-policy exemption request at first submission (not considered later); DCAS v1.0 endorsed; portal Editorial Express. No AI-use policy stated.
+  **Re-verified 2026-11-23:** USD 250 standard / USD 150 reduced (every author a current student, within six years of the PhD, or resident in a World Bank low- or middle-income economy; evidence required), effective 1 June 2026; resubmissions exempt except reject-and-resubmits; fee due even without full review. "With effect from 1st July 2022, papers should be under 45 pages" including title page, tables, figures, references and appendices (exceptions requested before submission); **Online Appendix should not exceed 30 pages**; 1.5-spaced 12-point text, ≥1-inch margins; single PDF; **abstract of no more than 150 words**; **keywords required**; title page gives each author's first name, initial(s), surname, department and institution (no anonymized version requested; blind review not mentioned); cover letter must carry any data/code-policy exemption request at first submission (not considered later); DCAS v1.0 endorsed; portal Editorial Express. No AI-use policy stated. **Re-read 2026-12-28:** acknowledgements go at the end of the text before the references, not in footnotes; funding bodies and conflict-of-interest declarations go in separate **Funding** and **Conflict of interest** sections (the page heads this block "The following guidance is suggested only").
   Verifies: **USD 250** new-submission fee; **reduced USD 150** when every author is (i) a current student, (ii) within six years of the PhD, or (iii) resident in a World Bank low/middle-income economy; supporting evidence required for the reduced rate; **~45-page limit** including title page, tables, figures, references, appendices; 1.5-spaced 12-pt text, ≥1-inch margins; editors pre-screen before refereeing. (**Fee CORRECTED 2026-06-23**: effective **1 June 2026** the fee rose to **USD 250** new / **USD 150** reduced — the prior USD 200 / 120 schedule, in force 1 July 2023–31 May 2026, is now stale. Confirmed via restud.com Submissions page and the manusights 2026 submission guide; re-confirm the live figure before paying.)
 - **Instructions to Authors (OUP)** — <https://academic.oup.com/restud/pages/general_instructions>
   Verifies: submission portal **Editorial Express** (<http://editorialexpress.com/restud>); **JEL classification required**; data access policy exists; self-archiving embargo (24 months standard / 12 months for some funders). **Re-verified 2026-11-23:** "Authors should provide the relevant JEL codes upon submission"; 24 / 12-month embargo unchanged; no review-model statement.
 - **E-submit / Editorial Express portal** — <http://editorialexpress.com/restud> (also <https://editorialexpress.com/cgi-bin/e-editor/e-submit.cgi?dbase=restud>)
   The live submission system.
-- **Reference / review style** — confirmed via the OUP instructions and the journal's published articles: **Harvard author-date** referencing. **CORRECTED 2026-11-23:** the earlier "double-anonymous refereeing" label is not supported — neither restud.com/submissions nor the OUP instructions mention blind review, and the restud.com title-page rules require each author's name and affiliation, so authors should not anonymize. (Reference style not re-read today; re-verify the live style guide.)
+- **Reference / review style** — **Harvard author-date** referencing, as used in the journal's published articles. **CORRECTED 2026-11-23:** the earlier "double-anonymous refereeing" label is not supported — neither restud.com/submissions nor the OUP instructions mention blind review, and the restud.com title-page rules require each author's name and affiliation, so authors should not anonymize. **2026-12-28:** neither page names a reference style, so author-date rests on the published articles.
 
 ## Data & code availability / replication
 
@@ -62,7 +62,7 @@ Primary sources consulted to make this skill pack specific to **The Review of Ec
 ## Selectivity (secondary)
 
 - **Card & DellaVigna, "What do Editors Maximize?"** — <https://eml.berkeley.edu/~sdellavi/wp/CardDellaVignaEditorsDec17.pdf>
-  Verifies (secondary, academic study): REStud desk-rejects roughly **20–23%** of initial submissions — markedly lower than QJE (~61%) and REStat (~56%).
+  Verifies (secondary, academic study): REStud desk-rejected **20%** of initial submissions — markedly lower than QJE (60%) and REStat (54%). **Corrected 2026-12-28** from the paper itself (previously 20–23%, ~61%, ~56%); the REStud sample is submissions from 2005 to 2013, so it is not a current rate.
 
 ## Representative / landmark REStud papers (exemplars used in skills)
 
@@ -72,14 +72,16 @@ Primary sources consulted to make this skill pack specific to **The Review of Ec
   Foundation of the Ramsey–Cass–Koopmans model.
 - **Mirrlees, "An Exploration in the Theory of Optimum Income Taxation," REStud 38(2), 1971, 175–208** — <https://academic.oup.com/restud/article-abstract/38/2/175/1527903>
   Nobel-cited; the canonical REStud optimal-taxation theory paper.
-- **Stiglitz, "Incentives and Risk Sharing in Sharecropping," REStud 41(2), 1974, 219–255** — <https://academic.oup.com/restud/article-abstract/41/2/219/1531732> (JSTOR <https://www.jstor.org/stable/2296714>)
+- **Stiglitz, "Incentives and Risk Sharing in Sharecropping," REStud 41(2), 1974, 219–255** — <https://doi.org/10.2307/2296714> (JSTOR <https://www.jstor.org/stable/2296714>; the OUP article id is unconfirmed, 2026-12-28)
   Landmark contract-theory / information-economics paper.
 
 ## UNVERIFIED items (do not assert as fact)
 
 - ~~Exact abstract word limit~~ — **resolved 2026-11-23**: restud.com/submissions states "no more than 150 words".
-- **Review model** — no official page states single- or double-blind (checked 2026-11-23); the title page carries author names, so do not anonymize. A secondary 2026 comparative study reportedly lists REStud as single-blind; not encoded as a rule.
-- **Median review timeline / overall acceptance rate** — no authoritative single figure located (desk-reject ~20–23% is the only well-sourced selectivity number, and it is from a secondary academic study).
+- **Review model** — no official page states single- or double-blind (restud.com Submissions and OUP instructions, both read 2026-12-28). The sister journal REStud: Insights states single-anonymized review, but that rule is not transferred here; the title page carries author names, so do not anonymize. A secondary 2026 comparative study reportedly lists REStud as single-blind; not encoded as a rule.
+- **AI use** — neither restud.com/submissions nor the OUP instructions for the journal state a rule (read 2026-12-28). OUP's publisher-wide policy (<https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors>, read 2026-12-28) covers authors of its journals: disclose generative-AI use at initial submission in the cover letter and the Acknowledgements (tool and version, how used, the author's checking), and in the methodology where AI was part of the method; spelling or grammar correction and reference formatting are exempt. The sister journal REStud: Insights has its own AI wording, which is not transferred here.
+- **Open-access and colour charges** — optional open access costs **£5,200** excluding taxes (lookup data on OUP's charges page, <https://academic.oup.com/pages/open-research/open-access/charges-licences-and-self-archiving>, archive copy of 2026-05-18, <https://web.archive.org/web/20260518115828/https://academic.oup.com/pages/open-research/open-access/charges-licences-and-self-archiving>; recheck the live form). Printed colour images cost £350 / $600 / €525 each (OUP instructions, read 2026-12-28).
+- **Median review timeline / overall acceptance rate** — no authoritative single figure located (the 20% desk-reject share for 2005–2013 submissions is the only well-sourced selectivity number, and it is from a secondary academic study).
 - Precise **effective date** of the original REStud data policy — the Data Editor role is documented "since 2019"; an earlier 2018 adoption appears in secondary write-ups but was not confirmable on a primary page, so it is omitted from the skills.
 - ~~Whether the fee or page limit has changed~~ — **resolved 2026-11-23**: USD 250 / 150 from 1 June 2026; 45-page limit (since 1 July 2022) unchanged.
 
@@ -91,7 +93,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "The Review of Economic Studies",
-  "verified": "2026-11-23",
+  "verified": "2026-12-28",
   "rules": {
     "main_text_pages_max": {"value": 45, "source": "https://www.restud.com/submissions/", "note": "under 45 pages including title page, tables, figures, references and appendices; 1.5-spaced 12-pt, >= 1-inch margins; Online Appendix (max 30 pages) separate"},
     "page_limit_includes_references": {"value": true, "source": "https://www.restud.com/submissions/"},
@@ -99,14 +101,16 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     "keywords_required": {"value": true, "source": "https://www.restud.com/submissions/"},
     "jel_codes_required": {"value": true, "source": "https://academic.oup.com/restud/pages/general_instructions", "note": "JEL codes provided upon submission"},
     "required_statements": {"value": ["keywords", "jel_codes"], "source": "https://www.restud.com/submissions/", "note": "JEL requirement per the OUP general instructions; data/code exemption requests must be in the cover letter at first submission"},
-    "review_mode": {"value": null, "note": "not stated on the official pages as of 2026-11-23; the title page must give author names and affiliations, so do not anonymize"},
+    "conditional_statements": {"value": ["funding", "conflict_of_interest", "ai_use_disclosure"], "source": "https://www.restud.com/submissions/", "note": "AI statement only if generative AI was used, per the OUP-wide policy (see llm_policy); funding bodies and conflict-of-interest declarations go in separate Funding and Conflict of interest sections; the page calls its format guidance 'suggested only'"},
+    "review_mode": {"value": null, "note": "not stated on the official pages as of 2026-12-28; the title page must give author names and affiliations, so do not anonymize"},
     "submission_fee": {"value": "USD 250 standard / USD 150 reduced if every author is a current student, within six years of the PhD, or resident in a World Bank low- or middle-income economy (from 1 June 2026); resubmissions exempt except reject-and-resubmit", "source": "https://www.restud.com/submissions/"},
     "portal": {"value": "Editorial Express (editorialexpress.com/restud)", "source": "https://www.restud.com/submissions/"},
     "file_format": {"value": "single PDF containing title page, abstract, text, figures and tables", "source": "https://www.restud.com/submissions/"},
     "supplement_policy": {"value": "Online Appendix should not exceed 30 pages", "source": "https://www.restud.com/submissions/"},
     "data_code_policy": {"value": "Data and Code Availability Policy (DCAS v1.0): code and data to reproduce results for accepted papers; Data Editor pre-publication check; exemptions only via cover letter at first submission", "source": "https://www.restud.com/submissions/"},
-    "preprint_policy": {"value": "post-print self-archiving after a 24-month embargo (12 months where funders require)", "source": "https://academic.oup.com/restud/pages/general_instructions"},
-    "llm_policy": {"value": null, "note": "not stated on the official pages as of 2026-11-23"}
+    "preprint_policy": {"value": "preprints allowed and do not prevent submission; post-print self-archiving after a 24-month embargo (12 months where funders require)", "source": "https://academic.oup.com/restud/pages/general_instructions"},
+    "apc": {"value": "GBP 5,200 excluding taxes, only if open access is chosen after acceptance", "source": "https://academic.oup.com/pages/open-research/open-access/charges-licences-and-self-archiving", "note": "from the charge lookup data in the 2026-05-18 archive copy, read 2026-12-28; recheck the live form"},
+    "llm_policy": {"value": "OUP policy: disclose generative-AI use at initial submission in the cover letter and the Acknowledgements; spelling/grammar correction and reference formatting exempt", "source": "https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors", "note": "publisher-wide; restud.com and the OUP instructions for the journal state no AI rule of their own"}
   }
 }
 ```

@@ -21,7 +21,7 @@ sub-area and whether the benchmarking is scientifically correct.
 | When does it fail? | Failure cases under the real condition | Ablation isolating the mechanism |
 | Is the gain real? | Uncertainty over sessions **and** seeds | Uncertainty over seeds; significance where small |
 
-The single most common WACV revision request is "you compared against baselines at their
+A predictable revision request is "you compared against baselines at their
 defaults, not under your constraint." Pre-empt it: an Applications claim is only supported if
 the baselines were given the same power/data/latency budget you operated under.
 

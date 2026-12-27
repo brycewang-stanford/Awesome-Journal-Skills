@@ -10,10 +10,10 @@
 
 This demonstrates the **PRL opening arc** from `prl-results-framing` —
 **general physics context → open question/gap → what this Letter shows (the central claim) → why it
-matters broadly** — together with the `prl-scope-fit` two-part gate (**importance AND broad interest**),
+matters broadly** — together with the `prl-scope-fit` gate (**meets a PRL criterion, and is interesting beyond the subfield**),
 the `prl-writing-style` rule that the opening must be readable **out-of-subfield**, and the hard
 `prl-length-management` reality that a Letter is short (on the order of **~3750 words / ~4 journal pages
-including figures, equations, and references — verify the current limit on the APS author page**).
+including figures and equations, references excluded — verify the current limit on the APS author page**).
 
 **Illustrative Letter (fictional):** *"Acoustic Topological Pumping of Heat Across a Disordered
 Interface."* Fictional result: a measured, quantized phonon heat current that survives strong disorder.
@@ -46,7 +46,7 @@ Interface."* Fictional result: a measured, quantized phonon heat current that su
 - **Importance/breadth not argued** — an editor cannot tell why this clears the `prl-scope-fit` gate, or
   why a non-phononics physicist should read it. There is no "prior belief changed."
 - **Literature tour + over-signposted roadmap** ("Section II ... Section III ...") burns the scarce
-  length budget that `prl-length-management` says figures and references are already competing for; a
+  length budget that `prl-length-management` says figures and equations are already competing for; a
   Letter barely has numbered sections.
 - **Jargon-first opening** ("phononic metamaterial," "modulation scheme") with no out-of-subfield gloss.
 
@@ -91,7 +91,7 @@ Mapped to the skill checklists:
   ("abstract leads with the finding"; "exactly one primary claim").
 - **Opening executes the four moves** — context → gap → claim → broad significance — and reaches the
   result inside the first paragraph, not after a literature tour (`prl-results-framing` opening pattern).
-- **Clears the two-part `prl-scope-fit` gate explicitly:** *importance* = a new effect (quantized,
+- **Clears the `prl-scope-fit` gate explicitly:** *importance* = a new effect (quantized,
   disorder-protected heat pumping), and *broad interest* = a named out-of-subfield audience (photonics,
   electronics, materials) plus the prior belief changed ("scattering would wash it out"). The "neighbor
   test" and "displacement test" both pass.
@@ -105,5 +105,5 @@ Mapped to the skill checklists:
   counted; **verify the current limit on the APS author page**). Fabrication and the full disorder sweep would go to Supplemental Material per `prl-methods`.
 
 > Next: see [`../exemplars/library.md`](../exemplars/library.md) for **real, web-verified** PRL Letters
-> whose abstracts and openings execute this arc, and confirm the live length/abstract limits and
+> whose abstracts and openings execute this arc, and confirm the live length limit, abstract guidance and
 > submission categories on the official APS / PRL author page (see [`../external_tools.md`](../external_tools.md)).

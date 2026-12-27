@@ -1,6 +1,6 @@
 # External Tools - RSS
 
-Access date: 2026-07-08; re-verified 2026-11-24 (site now serving RSS 2027).
+Access date: 2026-07-08; re-verified 2026-12-27 (site now serving RSS 2027).
 
 Open these surfaces after confirming which RSS edition is live. `roboticsconference.org`
 is rebound to the newest edition each cycle: it showed 2026 content in July 2026 and

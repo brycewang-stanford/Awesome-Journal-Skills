@@ -28,7 +28,7 @@ the statements must be in order. Verify volatile specifics on the Wiley author p
 - **Article types:** Research Article (typically ~8,000–10,000 words), Notes & Commentary (short),
   Data & Perspectives. Book reviews are committee-written or invited; Archives is not open to submissions.
 - **Front matter:** an abstract is required. An older Wiley instructions page asks for **150 words** and a title
-  within 70 characters; the current author guidelines state no limit. 待核实.
+  within 70 characters; the current author guidelines state no limit (read 2026-12-28).
 - **Fees:** **no author fees** — no submission fee and **no article-processing charge (APC)** under the
   standard model (open-access/Online Open options carry a separate optional Wiley APC, USD 3,190 in
   Wiley's December 2026 price list).

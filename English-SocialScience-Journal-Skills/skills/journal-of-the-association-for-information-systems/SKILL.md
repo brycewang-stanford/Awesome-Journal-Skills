@@ -42,7 +42,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Official author guidelines: https://aisel.aisnet.org/jais/authorinfo.html (read 2026-11-24, as recorded in the depth pack's source map).
+- Official author guidelines: https://aisel.aisnet.org/jais/authorinfo.html (read 2026-12-28, as recorded in the depth pack's source map).
 - Verified essentials, as of that date:
   - Double-blind review; APA 7th edition references; at least one author must be an AIS member.
   - More than 65 pages including everything is not sent out for review; research, theory, literature-review and foundational papers over 15,000 words may be returned for shortening. Research Perspectives run about 10,000 words, Policy and Impact articles 5,000-7,000.
@@ -50,6 +50,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
   - A Generative AI transparency document goes on a separate page of the cover letter for every new and revised submission.
 - For the full workflow install `jais-skills`.
 - Not stated on the pages read: abstract word limit, keyword count, and any publication charge.
+- Check the manuscript category first: Research Articles that primarily develop and test constructs, and literature reviews that only summarize a field or test theory by meta-analysis, are not considered.
 - Re-check the manuscript-category descriptions and the data policy (SEM papers supply the full correlation or covariance matrix).
 - If the live official instructions conflict with this skill, the official instructions win.
 

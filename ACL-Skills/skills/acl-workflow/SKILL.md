@@ -110,8 +110,8 @@ cycle N reviews weak?
   -> commit the stronger package to the next eligible conference
 ```
 
-Budget one loop into any plan that matters: the modal strong ACL paper today
-has seen two cycles. Skipping the revision note is a desk reject; a
+Budget one loop into any plan that matters; even a strong paper may need a second
+cycle. Skipping the revision note is a desk reject; a
 meta-review score of 1.5 bars the next cycle, and a score of 1 bars resubmission
 altogether.
 

@@ -40,7 +40,7 @@ grep -nE 'et al\.|\b[A-Z]\.\s*[A-Z][a-z]+' references.bib | head -40
 # DOI coverage: entries without a doi/url field
 grep -c '@' references.bib; grep -ciE 'doi *=|url *=' references.bib
 # PDF-side: confirm links are live (count of URI annotations)
-pdftk paper.pdf dump_data 2>/dev/null | grep -c URI || true
+pdftk paper.pdf dump_data_annots 2>/dev/null | grep -c URI || true
 ```
 
 ## Double-blind sweep, ASPLOS flavor

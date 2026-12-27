@@ -15,7 +15,7 @@ evaluators at work March 8 - April 8; results April 16; badges for **Availabilit
 which evaluators stay anonymous but authors do not; and a small number of Distinguished
 Artifact Awards for exceptional packages. The MLSys 2027 call confirms a voluntary,
 post-acceptance AE under the ACM policy that does not influence acceptance, but the 2027 Call
-for Artifact Evaluations was not published on 2026-12-27, so its dates are 待核实.
+for Artifact Evaluations was not published on 2026-12-27; recheck https://mlsys.org/2027/calls/artifacts for its dates.
 
 ## Badge strategy — decide the target first
 

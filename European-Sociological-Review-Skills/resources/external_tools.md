@@ -72,8 +72,8 @@ licenses and current access terms before use, and verify any ESR-specific policy
 ## 5. Writing, references & reproducibility
 - Reference managers: Zotero, BibTeX/BibLaTeX, EndNote — format to OUP/ESR **author-date** style
 - Prepare a **completely anonymous** manuscript (no author identity, no identifying acknowledgments)
-- Repositories for the **replication package**: OSF, Zenodo, GESIS Data Archive (citable DOI); ESR itself names OSF,
-  Dataverse and the CESSDA archives
+- Repositories for the **replication package**: Dataverse, Zenodo, GESIS Data Archive (citable DOI). ESR itself names OSF,
+  Dataverse and the CESSDA archives, but OSF no longer takes new deposits: no new OSF projects since 2026-11-16, and all become read-only after 2027-02-19 (https://www.cos.io/osf-changes, read 2026-12-28)
 - Master script + pinned versions + seeds + archived harmonization code (see `resources/code/`)
 
 ## 6. Process & portal
@@ -90,9 +90,9 @@ licenses and current access terms before use, and verify any ESR-specific policy
 
 ## 7. Cautions
 1. **Verify volatile specifics** (editor and term, exact caps, policy dates, OA charges) on the official
-   OUP/ECSR pages — they change. Unverified items are 待核实.
-2. **Establish measurement equivalence** before any cross-national latent comparison — it is ESR's most
-   common fatal design flaw.
+   OUP/ECSR pages — they change. Unverified items are 需复核.
+2. **Establish measurement equivalence** before any cross-national latent comparison — non-equivalent
+   scales can sink the whole comparison.
 3. **Handle few clusters honestly** — ~20-30 countries cannot support strong macro-level inference with
    naive SEs; use df-aware or Bayesian methods.
 4. **Plan the replication package early** — for statistical/computational work it is a condition of

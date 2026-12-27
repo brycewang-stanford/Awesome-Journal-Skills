@@ -123,7 +123,7 @@ review-killing at every CVF venue.
 ## Reverify each cycle
 
 - Page cap and reference-overflow wording in the 2027 author kit.
-- Any new required sections (limitations, ethics; none verified for 2025, 待核实 for 2027), and
+- Any new required sections (limitations, ethics; the 2025 Author Guidelines require none, 2027 not published), and
   the IEEE rule, linked from the 2027 call, that AI-generated content is disclosed in the
   acknowledgments (`iccv-submission`).
 - Template version pinned to the current cycle's official kit.

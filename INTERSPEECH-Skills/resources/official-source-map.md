@@ -3,16 +3,18 @@
 Access date: 2026-07-08. The Interspeech 2027 home page, Call for Papers, Industry Track call,
 Prepare a Submission page, Submit a Paper page, Interspeech 2027 Policy, author guidelines,
 paper kit, committees, Special Sessions, Challenges and Show & Tell pages were **re-verified
-2026-12-27** by direct fetch.
+2026-12-27** by direct fetch. The call, Submit a Paper, Policy, Prepare a Submission, guidelines,
+Show & Tell and Industry Track pages were read again **2026-12-28** (direct fetch), and ISCA's
+reviewer criteria were read the same day in a Wayback snapshot.
 
-**Edition status, checked 2026-12-27.** The live edition is **Interspeech 2027**, São Paulo,
+**Edition status, checked 2026-12-28.** The live edition is **Interspeech 2027**, São Paulo,
 Brazil, **29 August – 2 September 2027**, theme "Speech, Society, and Minorities". The author
 pages and the paper kit are now published (on 2026-11-24 they were still announced as "soon").
 The submission portal (Microsoft CMT) opens **19 January 2027**; paper submission closes **9
 February 2027**; paper update closes **16 February 2027**; rebuttal period **13–20 April 2027**;
 acceptance notification **2 June 2027**; camera-ready **9 June 2027**. **Time zone:** the
 Industry Track and Show & Tell calls state 23:59 anywhere on Earth (AoE); the main-track call
-states no time zone, so AoE for the main track is 待核实 — submit early. Still unpublished: the
+states no time zone (read 2026-12-28), so do not assume AoE there; submit early. Still unpublished: the
 CMT link, the submission form section, rebuttal mechanics and registration tiers. Interspeech
 2026 (Sydney) has met; its rows are kept as labelled history.
 
@@ -47,8 +49,10 @@ read again with `curl` (HTTP 200) and the paper kit ZIP was downloaded and its `
 `README.txt` read; text inside HTML comments was ignored (the Submit a Paper page still carries a
 commented-out 2026 form list, which is not cited here). `interspeech2027.org/robots.txt` allows
 general access with "use=reference" and disallows a list of training crawlers. On the same day
-`isca-speech.org` refused the request (HTTP 403, user agent flagged), so ISCA's reviewer criteria
-and ethics code were not opened; what is quoted from them comes from the 2027 pages and kit. The
+`isca-speech.org` refused the request (HTTP 403, user agent flagged), so ISCA's
+ethics code was not opened; what is quoted from it comes from the 2027 pages and kit. The refusal was
+not worked around: on **2026-12-28** the reviewer criteria were read in the Wayback Machine snapshot of
+2026-11-01 (source 23). The
 2026-11-24 re-read **corrected two 2026
 facts** the renderings had carried: the regular format was 4 pages + **up to 2** pages for
 references, acknowledgments and AI-use disclosure (not +1), and Interspeech 2026 **no longer
@@ -81,6 +85,8 @@ rows were not re-read.
 | 20 | https://interspeech2027.org/program/special-sessions/ and https://interspeech2027.org/program/challenges/ | Eight pre-selected Special Sessions and three Challenges; they follow the main instructions and review, accept regular papers only, and are chosen in the submission form. | 2026-12-27 |
 | 21 | https://interspeech2027.org/calls/call_show_and_tell/ | Show & Tell: submission 09 Mar 2027 (23:59 AoE), paper of at most 2 pages excluding references plus a video of at most 5 minutes (MP4, at most 1080p, at most 300 MB); notification 02 Jun, camera-ready 09 Jun 2027. | 2026-12-27 |
 | 22 | https://interspeech2027.org/calls/call_for_satellite_events/ and https://interspeech2027.org/calls/call_for_tutorials/ | Satellite events, two steps: ISCA endorsement request by 08 Jan 2027 (the procedure takes about two weeks), then the proposal to the Interspeech Satellite Events Committee by 01 Feb 2027, decision 22 Feb. Tutorial proposals: 05 Feb 2027, notification 02 Apr. Neither page states a time zone. | 2026-12-27 |
+| 23 | https://isca-speech.org/Reviewing (read as http://web.archive.org/web/20261101182018/https://isca-speech.org/Reviewing) | ISCA reviewer criteria that the 2027 policy points to; self-nomination through the ISCA reviewer portal. | 2026-12-28 (Wayback snapshot of 2026-11-01; the live page returns HTTP 403) |
+| 24 | https://2027.ieeeasli.org/about/ | Sibling venue: IEEE ASLI (International Conference on Audio, Speech, and Language Intelligence) is "a newly established, top-tier conference formed by merging the core activities of IEEE ASRU and IEEE SLT"; the 2027 site gives 29 November - 4 December 2027, Singapore. | 2026-12-28 |
 
 ## Verified Interspeech 2027 facts used in the skills
 
@@ -115,6 +121,16 @@ rows were not re-read.
 - Reviewing duty (source 15): if any co-author meets ISCA's reviewer criteria, at least one must
   accept and complete the requested reviews; the camera-ready form asks who did. Papers that do
   not fulfil this are rejected.
+- ISCA's reviewer criteria (source 23): at least one earlier paper at Interspeech, ICASSP, ICPhS or a
+  related conference, **and two or more** of: a PhD; at least one first-author article in a
+  speech-related journal; at least three first-author papers at Interspeech, ICASSP, ASRU, SLT or major
+  NLP conferences; at least 100 citations on first-authored papers; h-index of at least 7 and i10-index
+  of at least 10; a recommendation by an ISCA, ACL or IEEE Fellow, an IEEE Senior Member, or a current
+  or past Area Chair.
+- Review criteria stated in the call (source 2). Regular papers: novelty, technical correctness,
+  clarity of presentation, significance, quality of references. Long Papers: depth of contribution,
+  originality, technical correctness, clarity, quality of references, potential long-term impact. The
+  review form itself is not published.
 - Desk rejections (sources 2, 14): not using the 2027 LaTeX template, missing AI-disclosure
   section, papers entirely developed or written by AI, non-existing references, format
   violations, exceeding the first-author cap. Papers that reveal the authors are rejected
@@ -145,21 +161,21 @@ rows were not re-read.
   generative AI only for editing/polishing, disclosed in a dedicated section before the
   references; no anonymity period for preprints (sources 5, 6, 13).
 
-## Not found / cycle-volatile (待核实 every cycle)
+## Recheck each cycle (current state read 2026-12-28)
 
-- **Main-track time zone** — not stated on the main call; AoE is stated only for the Industry
+- **Main-track time zone** — the main call does not state one; AoE is stated only for the Industry
   Track and Show & Tell.
-- **CMT link and submission-form fields for 2027** — "coming soon" / "to come" on 2026-12-27.
-- **What the 2027 paper-update window allows** — the pages give the date (16 February 2027) but
-  not the scope; the 2026 scope (PDF, media, title and abstract, with topics and authors frozen)
+- **CMT link and submission-form fields for 2027** — still "coming soon" / "to come".
+- **What the 2027 paper-update window allows** — the author pages give the date (16 February 2027) but
+  do not state the scope; the 2026 scope (PDF, media, title and abstract, with topics and authors frozen)
   is history. The 2027 author list is frozen at the submission deadline.
-- **2027 rebuttal mechanics** (length caps, new results, who reads responses) beyond the 13–20
-  April window.
-- **2027 registration tiers and fees**, including the "light" full rate.
-- **ISCA's reviewer criteria** (https://isca-speech.org/Reviewing) — cited by the 2027 pages, not
-  readable on 2026-12-27 (HTTP 403).
+- **2027 rebuttal mechanics** — the author pages state the 13–20 April window only: no length cap,
+  format or rule on new results.
+- **2027 registration tiers and fees** — not posted; the policy names a "light" full rate without a price.
 - **Detailed Show & Tell guidelines** — "will be published soon".
-- Best Student Paper eligibility details per edition.
+- **Best Student Paper eligibility** — not stated on the 2027 pages read.
+- **Acceptance rates** — not stated on the 2027 pages; the only figure is the Long Paper target
+  "below 30%".
 
 Resolved on 2026-12-27 (previously on this list): the 2027 paper kit and template, CMT as the 2027
 system, abstract length, AI-disclosure section, preprint rule, paper-coverage rule and
@@ -174,7 +190,7 @@ python3 tools/venue_rules.py --check fails if the two disagree.
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "Interspeech 2027",
-  "verified": "2026-12-27",
+  "verified": "2026-12-28",
   "rules": {
     "main_text_pages_max": {"value": 4, "source": "https://interspeech2027.org/calls/call_for_papers/", "note": "Interspeech 2027 regular and Industry Track papers: up to 4 content pages in two columns, appendices included, plus 2 pages for the AI-use disclosure, references and acknowledgments only (6 in all); Long Paper track up to 8 + 2 (10 in all)"},
     "page_limit_includes_references": {"value": false, "source": "https://interspeech2027.org/calls/call_for_papers/"},
@@ -186,7 +202,7 @@ python3 tools/venue_rules.py --check fails if the two disagree.
     "template": {"value": "Interspeech 2027 Paper Kit, LaTeX only (Interspeech27.cls); Word not accepted; layout must not be modified", "source": "https://interspeech2027.org/for_authors/prepare-a-submission/"},
     "file_format": {"value": "PDF plus a .bib file with all references", "source": "https://interspeech2027.org/for_authors/prepare-a-submission/"},
     "reference_style": {"value": "IEEE (IEEEtran BibTeX style; manual thebibliography not allowed)", "source": "https://interspeech2027.org/for_authors/Interspeech27_Paper_Kit.zip"},
-    "portal": {"value": "Microsoft CMT; opens 19 January 2027 (link not yet published on 2026-12-27)", "source": "https://interspeech2027.org/for_authors/submit-a-paper/"},
+    "portal": {"value": "Microsoft CMT; opens 19 January 2027 (link not yet published on 2026-12-28)", "source": "https://interspeech2027.org/for_authors/submit-a-paper/"},
     "language": {"value": "English", "source": "https://interspeech2027.org/calls/call_for_papers/"},
     "preprint_policy": {"value": "no anonymity period; online versions should note that the paper was submitted for review to Interspeech; the submission itself must be anonymous", "source": "https://interspeech2027.org/for_authors/submission-policy/"},
     "llm_policy": {"value": "AI may be used for editing and polishing, not to produce a significant part of the manuscript, and cannot be a co-author; use or non-use must be disclosed in a mandatory section; papers entirely developed or written by AI and papers citing non-existing references are desk-rejected", "source": "https://interspeech2027.org/for_authors/prepare-a-submission/", "note": "the editing-and-polishing scope is quoted from ISCA policy in the 2027 paper kit"},

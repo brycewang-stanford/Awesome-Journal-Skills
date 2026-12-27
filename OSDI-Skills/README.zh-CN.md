@@ -12,7 +12,7 @@ sysartifacts artifact badge。
 deadlines 页，以及 OSDI '26 会议主页与 Call for Artifacts（最新已发布的 artifact 征集）。
 最初 2026-07-08 的核验（OSDI '26 CFP 与作者要求、USENIX 关于 OSDI 年度化与 USENIX ATC
 停办的官方博客）因 `usenix.org` 当时返回 HTTP 403，是通过搜索引擎渲染读取的；完整来源链与
-所有 待核实 条目见 [`resources/official-source-map.md`](resources/official-source-map.md)。
+OSDI '27 尚未公布的事项见 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## OSDI 与其他会议的关键差异
 
@@ -38,7 +38,7 @@ deadlines 页，以及 OSDI '26 会议主页与 Call for Artifacts（最新已�
   **Operational Systems track**（标题以 "(Operational Systems)" 结尾）。
 - **Artifact evaluation 由 sysartifacts 社区承担**，在 conditional accept 之后进行。
   最新已发布的征集（OSDI '26）只评 **Artifacts Available** 一枚 badge——相比早年
-  Available / Functional / Reproduced 三枚是刻意收窄；OSDI '27 征集尚未发布（待核实）。
+  Available / Functional / Reproduced 三枚是刻意收窄；OSDI '27 征集尚未发布（2026-12-28 查看，每届需重查）。
 - **两大 OS 旗舰现在都是年会。** OSDI 自 2021 年、SOSP 自 2024 年起每年举办，
   12 月投 OSDI 未中，几个月内即可转投，不必再等两年。
 - **最佳论文传统**：**Jay Lepreau Best Paper Award**，自 OSDI '08 设立。
@@ -49,7 +49,7 @@ deadlines 页，以及 OSDI '26 会议主页与 Call for Artifacts（最新已�
 | --- | --- |
 | [`osdi-topic-selection`](skills/osdi-topic-selection/SKILL.md) | 做"已构建且已测量"检验，选 Research 或 Operational Systems track，并在 OSDI、SOSP、NSDI、FAST、EuroSys、ATC 之间路由。 |
 | [`osdi-workflow`](skills/osdi-workflow/SKILL.md) | 管理 12 月到 7 月的整年：题目注册、投稿、静默评审期、artifact 截止、shepherding 终稿、巴尔的摩会期。 |
-| [`osdi-writing-style`](skills/osdi-writing-style/SKILL.md) | 在评审被明确要求对注水论文降档的前提下，用 12 页写出痛点 → 抽象 → 机制 → 测量的系统叙事。 |
+| [`osdi-writing-style`](skills/osdi-writing-style/SKILL.md) | 在不注水的前提下（OSDI '26 CFP 要求评审对注水论文降档，'27 CFP 未再写明），用 12 页写出痛点 → 抽象 → 机制 → 测量的系统叙事。 |
 | [`osdi-related-work`](skills/osdi-related-work/SKILL.md) | 覆盖六条系统文献线，利用 USENIX 免费论文集做核对，并按"系统改名"规则匿名处理自己的前作。 |
 | [`osdi-experiments`](skills/osdi-experiments/SKILL.md) | 设计回答研究问题的评测：成熟 baseline、真实负载、可扩展性、尾延迟与组件分解。 |
 | [`osdi-reproducibility`](skills/osdi-reproducibility/SKILL.md) | 在实验运行时同步记录硬件、配置、负载与测量出处，保证论文与 artifact 不漂移。 |
@@ -58,13 +58,13 @@ deadlines 页，以及 OSDI '26 会议主页与 Call for Artifacts（最新已�
 | [`osdi-submission`](skills/osdi-submission/SKILL.md) | HotCRP 终审：12 月双截止、EST/PST 时刻、12 页核查、机构级匿名、系统改名规则、单作者 8 篇上限、资深审稿人提名。 |
 | [`osdi-review-process`](skills/osdi-review-process/SKILL.md) | 建模无 rebuttal 的双盲 PC 流程：评审看什么、conditional acceptance 与 shepherding 如何运作、作者杠杆在哪。 |
 | [`osdi-author-response`](skills/osdi-author-response/SKILL.md) | 在无 rebuttal 体制下工作：投稿时预答异议，把 shepherd 的修改函当作真正的 author response 来回。 |
-| [`osdi-camera-ready`](skills/osdi-camera-ready/SKILL.md) | 交付 6 月终稿：14 页加参考文献、artifact appendix（'27 规则待核实）、去匿名、USENIX 开放获取发表与报告义务。 |
+| [`osdi-camera-ready`](skills/osdi-camera-ready/SKILL.md) | 交付 6 月终稿：14 页加参考文献、artifact appendix（OSDI '26 规则；'27 尚未公布）、去匿名、USENIX 开放获取发表与报告义务。 |
 
 ## Resources 一览
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 12 个官方来源（URL + 核验日期）、已核验的 OSDI '27 事实与 OSDI '26 历史、访问方式说明与明确的 待核实 清单。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 14 个官方来源（URL + 核验日期）、已核验的 OSDI '27 事实与 OSDI '26 历史、访问方式说明与 OSDI '27 尚未公布事项清单。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 官方在线入口（USENIX 页面、HotCRP、sysartifacts）与投稿前的作者侧自检清单。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 5 篇经 dblp/USENIX 核验的 OSDI 论文，横跨二十年与五类系统，附自检问题与兄弟会议误归防护。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 一篇虚构存储系统论文的摘要与引言，按 OSDI 设计叙事弧线做 before → after 重写。 |
@@ -129,8 +129,8 @@ OSDI-Skills/
   Baltimore Inner Harbor。Program Co-Chairs：Philip Levis（Stanford University 与 Google）、
   Junfeng Yang（Columbia University）。
 - 2027 流水线：摘要注册 **2026-12-01** · 全文投稿 **2026-12-08**（均为 5:59 pm EST /
-  10:59 pm UTC，HotCRP）· 通知 **2027-03-16** · 终稿 **2027-06-03**。artifact 日期待核实
-  （征集尚未发布）。
+  10:59 pm UTC，HotCRP）· 通知 **2027-03-16** · 终稿 **2027-06-03**。两个投稿截止
+  均已过。artifact 日期未公布（截至 2026-12-28 征集尚未发布）。
 - 版式：投稿正文 **12 页**（含图表），参考文献不限页，投稿 PDF **不得含附录**，可另交
   **补充文件**；录用终稿 **14 页** 另加参考文献。
 - 政策：双盲评审，Research track 机构须匿名，arXiv 预印本须使用不同系统名，单作者至多
@@ -148,7 +148,7 @@ OSDI-Skills/
 1. **已核验的 OSDI '27 事实** —— 带日期/上限，可追溯到 source map 中的编号来源
    （如 12 页正文、2026-12-08 截止、资深审稿人提名）。
 2. **转述事实** —— 仅见于二手渲染并如实标注。
-3. **核验时无法确认的条目** —— 明确标注 待核实，写成待解决的问题而非事实
+3. **尚未公布的条目** —— 在来源图中单列，每届重查，不写成事实
    （如 OSDI '27 artifact badge、早期评审轮是否启用、注册费）。
 
 若发现任何 skill 把第 2、3 类当第 1 类陈述，请视为 bug，对照官方在线页面修正。

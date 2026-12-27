@@ -24,8 +24,8 @@ reviewers — closer to a journal R&R — and that you get exactly **one** shot 
   by the same reviewers" for a final accept/reject. Only a select number of papers get this option,
   and the paper stays under review at CoNEXT meanwhile.
 - **Rejected papers are barred for 12 months** from the initial submission, at *any* CoNEXT deadline.
-- The calls do not mention shepherding or published public reviews; treat either as unconfirmed unless
-  the decision email says so.
+- The calls do not mention shepherding or published public reviews (2027 call read 2026-12-28); expect
+  neither unless the decision email says so.
 - Accepted papers publish in **PACMNET**, scheduled to the closest issue, so final metadata,
   camera-ready compliance, and reproducibility follow-through matter as much as the initial verdict.
 

@@ -60,7 +60,7 @@ time bash run_minimal_demo.sh               # the five-minute budget is literal
 At the publication-ready stage (February for CHI 2027), rebuild the artifact set
 under real names for permanence, not for review:
 
-- Deposit in a persistent home — the DL supplemental record, OSF, Zenodo, an
+- Deposit in a persistent home — the DL supplemental record, Zenodo, Figshare, an
   institutional archive — with a DOI; a lab URL is a dead link in five years.
 - License deliberately: code (MIT/Apache/GPL), data and instruments (CC BY or
   CC BY-NC), and record third-party constraints (stimuli copyrights, model terms
@@ -94,5 +94,5 @@ they punish is discovering the gap themselves after the README implied completen
 [Claims map] present in README: yes/no · claims covered: <n>/<n>
 [Five-minute test] cold demo ran in <time> / failed at <step>
 [Anonymity] archive clean: yes/no — <channels checked>
-[Release plan] home: <DL/OSF/Zenodo> · license: <code/data> · consent re-check owner: <name>
+[Release plan] home: <DL/Zenodo/Figshare> · license: <code/data> · consent re-check owner: <name>
 ```

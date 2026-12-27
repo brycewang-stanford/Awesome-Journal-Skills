@@ -33,7 +33,7 @@ Treat the package as a deliverable engineered for both.
 
 ## Repository and hygiene
 
-- Deposit in a **trusted, persistent repository** (OSF, Harvard Dataverse, Zenodo, or OpenICPSR are commonly used by ESA authors) and cite the **DOI** in the paper.
+- Deposit in a **trusted, persistent repository** (Harvard Dataverse, Zenodo, or OpenICPSR are commonly used by ESA authors) and cite the **DOI** in the paper. The ESA policy page also names OSF, but no new OSF projects can be created since 2026-11-16; existing ones become read-only after 2027-02-19 (https://www.cos.io/osf-changes, read 2026-12-28).
 - Anonymize subject identifiers; never include payment records with identifying info.
 - Pin every dependency and software version; a package that does not run on a clean machine fails the policy.
 - Match repository contents to the paper exactly — no stale scripts, no figures the code cannot produce.

@@ -70,7 +70,7 @@ JUE values papers that bear on urban policy, but the implication must be *earned
 
 ## The abstract test
 
-The fastest fit diagnostic for a JUE submission is the abstract deletion test: cross out every spatial word and read what remains. If the abstract still describes a coherent, complete result, the paper is probably not a JUE paper — the geography is a label, not the economics. A JUE abstract should collapse without its spatial terms because capitalization, sorting, agglomeration, or market access *is* the result. Rewrite until the spatial mechanism is structurally necessary to the sentences, then confirm the four-beat arc (question → design → magnitude → implication) survives within the word limit (检索于 2026-06；以官网为准 for the exact count).
+The fastest fit diagnostic for a JUE submission is the abstract deletion test: cross out every spatial word and read what remains. If the abstract still describes a coherent, complete result, the paper is probably not a JUE paper — the geography is a label, not the economics. A JUE abstract should collapse without its spatial terms because capitalization, sorting, agglomeration, or market access *is* the result. Rewrite until the spatial mechanism is structurally necessary to the sentences, then confirm the four-beat arc (question → design → magnitude → implication) survives within the 250-word maximum (检索于 2026-12-27；以官网为准).
 
 ## Worked vignette (illustrative)
 

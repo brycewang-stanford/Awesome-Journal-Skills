@@ -31,8 +31,9 @@ description: Use when running the final Mathematical Finance submission prefligh
 
 ### Metadata and declarations
 
-- [ ] Title, abstract (100–200 words, structured or unstructured, written so the editor can match referees — Wiley author guidelines, re-checked 2026-11-24), keywords
-- [ ] JEL and AMS/MSC classifications where requested
+- [ ] Title, abstract (100–200 words, structured or unstructured, written so the editor can match referees — Wiley author guidelines, re-checked 2026-12-28), up to seven keywords
+- [ ] ORCID iD of the submitting author (required at submission)
+- [ ] JEL and AMS/MSC classifications if useful (the author guidelines do not mention them: full text archived October 2024, and nothing in the renderings of the current page read 2026-12-28)
 - [ ] Data Availability Statement
 - [ ] Funding, conflicts, acknowledgements
 - [ ] Open Access choice and APC implications checked if relevant — *Mathematical Finance* is a hybrid Wiley journal with **no submission fee**; optional OA APC is **USD 4,230 / GBP 2,850 / EUR 3,520** as of 2026-11-24 (was USD 3,840 / GBP 2,590 / EUR 3,190 on 2026-06-22; re-verify on Wiley's APC page; may be covered by an institutional agreement). Editor-in-Chief as of 2026-11-24: **Rama Cont** (University of Oxford).
@@ -67,7 +68,7 @@ reports against your labels.
 
 ## Cover letter for a theorem-first venue
 
-Three short paragraphs suffice: (1) the financial-modelling problem and the main theorem in
+A cover letter is optional (author guidelines, archived October 2024). If you send one, three short paragraphs suffice: (1) the financial-modelling problem and the main theorem in
 plain words; (2) the methodological novelty — which hypothesis is weakened or which object is
 new — naming the one or two closest papers; (3) declarations: not under review elsewhere, any
 overlap with a thesis chapter or proceedings version disclosed, and suggested non-conflicted

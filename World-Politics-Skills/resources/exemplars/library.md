@@ -2,8 +2,8 @@
 
 > **Verified via web search, access date 2026-06-08.** Every paper below was checked against
 > **Cambridge Core's *World Politics* article pages** (`cambridge.org/core/journals/world-politics/...`)
-> to confirm it actually appeared in *World Politics* (Cambridge University Press; the journal is
-> sponsored by the Princeton Institute for International and Regional Studies), with year and
+> to confirm it actually appeared in *World Politics* (Cambridge hosted it through 2022, Johns
+> Hopkins University Press publishes it since 2023; the journal is sponsored by the Princeton Institute for International and Regional Studies), with year and
 > volume(issue). Candidates that could not be fully verified *as World Politics* were **omitted** — this
 > is deliberately a short, clean list rather than a long, uncertain one.
 >
@@ -80,7 +80,7 @@ Politics* is theory-forward and method-pluralist.
 
 ### Review essay that synthesizes a literature (World Politics publishes these)
 
-- **Schedler-adjacent field synthesis — "The Era of Electoral Authoritarianism," *World Politics* 2012,
+- **Morse, "The Era of Electoral Authoritarianism," *World Politics* 2012,
   64(1): 161–198.**
   Verified: `cambridge.org/core/journals/world-politics/article/abs/era-of-electoral-authoritarianism/207FD78FC7E5A3A9B2C6BD7FC1194559`.
   - **Why it is an exemplar:** a **review essay** that takes stock of work on electoral authoritarianism
@@ -112,7 +112,7 @@ Politics* is theory-forward and method-pluralist.
 | Democratic stability in divided societies | Lijphart, "Consociational Democracy" | 1969, 21(2) | Conceptual typology |
 | Resource curse / democratization | Ross, "Does Oil Hinder Democracy?" | 2001, 53(3) | Cross-national statistics |
 | Authoritarian durability | Lachapelle, Levitsky, Way & Casey, "Social Revolution and Authoritarian Durability" | 2020, 72(4) | Comparative-historical |
-| Electoral authoritarianism (state of the field) | "The Era of Electoral Authoritarianism" | 2012, 64(1) | Review essay |
+| Electoral authoritarianism (state of the field) | Morse, "The Era of Electoral Authoritarianism" | 2012, 64(1) | Review essay |
 | Critical junctures / institutional change | Capoccia & Kelemen, "The Study of Critical Junctures" | 2007, 59(3) | Methodological |
 
 ---
@@ -135,6 +135,7 @@ Politics*:
   under the journal in search; omitted pending a clean article-page confirmation.
 
 Before adding any new paper to this library, confirm it on
-`cambridge.org/core/journals/world-politics` (an article page carrying the volume/issue) and update the
+`cambridge.org/core/journals/world-politics` (through Vol. 74 / 2022) or Project MUSE
+(`muse.jhu.edu/journal/208`, from Vol. 75 / 2023), on an article page carrying the volume/issue, and update the
 access-date header. If web verification is unavailable, add the row as **待核实 / TO VERIFY** with **no
 attribution** until checked. **When in doubt, omit.**

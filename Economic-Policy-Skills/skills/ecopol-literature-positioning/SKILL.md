@@ -15,7 +15,7 @@ description: Use when staking an Economic Policy (EP) manuscript's contribution 
 
 ## EP positions on two frontiers at once
 
-Most economics journals ask you to position against one literature — the academic frontier. EP asks for **two simultaneous positions**, because the paper is published with two discussants (one academic, one policy) and read by both audiences:
+Most economics journals ask you to position against one literature — the academic frontier. EP asks for **two simultaneous positions**, because the paper is published with the comments of two discussants, who cover both academic and policy perspectives, and read by both audiences:
 
 1. **The academic frontier** — the peer-reviewed work on the mechanism/method. Standard, but keep it lean: EP prose is accessible, so the lit review is a paragraph that names the gap, not a survey.
 2. **The policy-debate frontier** — what policymakers, central banks, the European Commission, the IMF, the OECD, CEPR/CESifo policy outlets currently believe and argue. EP rewards a paper that moves *this* conversation. Cite the live debate (a Commission proposal, an ECB position, a current reform) so the policy discussant sees you in their world.

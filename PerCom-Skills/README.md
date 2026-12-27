@@ -158,8 +158,8 @@ distinguishable:
    map (e.g., the 9+1 IEEEtran budget, the double-blind rebuttal model, the 18 Sep 2026 deadline).
 2. **Reported facts** — read only via secondary renderings and labeled as such (e.g., the
    ~14-15% historical acceptance rate).
-3. **Unverifiable-at-check-time items** — explicitly marked 待核实 (e.g., the PerCom 2027 artifact
-   dates, registration fees, any AI-disclosure policy on pages that could not be read).
+3. **Unverifiable-at-check-time items** — explicitly marked 待核实 (the PerCom 2027 camera-ready
+   instructions, registration fees, and acceptance rate).
 
 If any statement presents class 2 or 3 material in class 1 voice, treat it as a bug and fix it
 against the live official pages.

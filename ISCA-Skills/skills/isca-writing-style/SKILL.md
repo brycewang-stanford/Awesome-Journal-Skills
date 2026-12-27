@@ -21,8 +21,8 @@ Before drafting, complete this sentence and pin it above the desk:
 > <mechanism> yields <behavioral consequence>, which we demonstrate by <instrument>.
 
 Every section either supports that sentence or gets cut. Papers with two ideas do
-worse than either idea alone at this venue — the review form's "key contribution"
-box forces a choice, and reviewers make it less charitably than authors would.
+worse than either idea alone at this venue — reviewers summarize one key contribution,
+and they choose it less charitably than authors would.
 
 ## The load-bearing motivation section
 

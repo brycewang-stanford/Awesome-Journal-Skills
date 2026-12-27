@@ -66,7 +66,7 @@ For each, ask the self-check question before claiming your paper is "MobiCom-sha
 
 - **De Couto, Aguayo, Bicket & Morris, "A High-Throughput Path Metric for Multi-Hop
   Wireless Routing" (ETX), MobiCom 2003, San Diego, CA.** Verified: dblp MobiCom 2003; the
-  MIT PDOS `grid:mobicom03` record. SIGMOBILE Test-of-Time lineage.
+  MIT PDOS `grid:mobicom03` record.
   - **Why it is an exemplar:** shows that minimum-hop-count routing loses throughput on
     lossy 802.11 links and replaces it with **expected transmission count**, validated on a
     **29-node testbed** — a mechanism justified by over-the-air measurement, not simulation.

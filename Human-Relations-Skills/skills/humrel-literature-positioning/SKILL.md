@@ -23,7 +23,7 @@ HR expects the literature to be marshalled into an **argument that earns the con
 
 ## Make the contribution legible at the scoping screen
 
-Because HR screens for "a unique and substantive theoretical contribution" before full review, the positioning must be visible early: the introduction should let a handling editor see, within a page or two, *which conversation* you advance and *how*. A buried or hedged contribution is a scoping-screen risk.
+Because HR screens for fit and contribution ("a strong theoretical and/or empirical contribution") before full review, the positioning must be visible early: the introduction should let a handling editor see, within a page or two, *which conversation* you advance and *how*. A buried or hedged contribution is a scoping-screen risk.
 
 ## Sibling differentiation — write the boundary explicitly
 

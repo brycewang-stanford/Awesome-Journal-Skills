@@ -19,11 +19,11 @@ description: Use when running the final pre-submission preflight for the Journal
 - The manuscript must **begin with a title page** giving **all co-authors' names, institutions, and email addresses**, followed by a **100-word abstract**.
 - Review is **single-blind** (single-anonymized): referees are anonymous but know the author's identity, so **do NOT anonymize the manuscript and do NOT anonymize references**. This is the opposite of double-blind journals.
 - JOLE does **not normally publish articles exceeding 20,000 words**, counting a **full-page table or figure as 500 words** toward that total.
-- References use **University of Chicago Press author-date (Chicago)** style; in-text citations are ordered **chronologically, then alphabetically within the same year** (a, b disambiguation), with **"et al." for three or more authors**. LaTeX is accepted (`.bib`/`.bst` rules; Biblatex/Biber supported with a required directive line).
+- References use **University of Chicago Press author-date (Chicago)** style; in-text citations are ordered **chronologically, then alphabetically within the same year** (a, b disambiguation), with **"et al." for three or more authors**. LaTeX is accepted (`.bib`/`.bst` rules; the official LaTeX page gives a directive line for Biblatex/Biber, but its checklist says authors are not using Biber, so BibTeX is safer).
 - Text and figures are preferred as **separate files** (or a single combined file). Operates under UChicago Press / **COPE** ethics guidelines.
 - **LLM disclosure (manuscripts submitted after October 1, 2024):** if an LLM was used to write or substantially rewrite the manuscript, say so in the **acknowledgment footnote** and give details in the **online appendix**; other substantial uses (e.g., generating hypotheses or data) must be **cited in the text**, with the exact prompts in the text or, if numerous, in the online appendix. Grammar/typo fixes and routine code generation need no disclosure.
 - **Prior Review Process:** a paper reviewed previously at one or more Top-5 journals (Econometrica, AER, QJE, JPE, REStud) **and no other journals** can request expedited review by uploading all prior correspondence (referee reports and decision letters) — see the official prior-review page.
-- Authors must attach a statement disclosing any **direct funding** that contributed to the research (published with the article if accepted) and declare any conflicts of interest.
+- Authors must attach a statement disclosing any **direct funding** that contributed to the research (published with the article if accepted) and declare any conflicts of interest. The instructions do not say whether this is a footnote or a separate upload (read 2026-12-27); put it in the acknowledgment footnote and follow the portal prompt.
 - The direct Editorial Manager shell can display portal-status banners; enter through the live official instructions route and follow the prompts shown in that session.
 
 ## Preflight checklist
@@ -36,7 +36,7 @@ description: Use when running the final pre-submission preflight for the Journal
 - [ ] References in **Chicago author-date**; in-text **chronological then alphabetical within a year**; **"et al." for 3+ authors**
 - [ ] Text and figures prepared as separate files (or one combined file) per current guidance
 - [ ] Tables and figures numbered, called out in order, with self-contained notes
-- [ ] If LaTeX, `.bib`/`.bst` and the Biber directive line are correct
+- [ ] If LaTeX, `.bib` and any non-standard `.bst` are uploaded; BibTeX preferred over Biber
 
 ### NOT anonymized (single-blind — required)
 
@@ -55,7 +55,7 @@ description: Use when running the final pre-submission preflight for the Journal
 ### Declarations & fee
 
 - [ ] **Submission fee ready** ($100 SOLE / $175 non-member) — decision is withheld until paid
-- [ ] Conflict-of-interest / disclosure consistent with AEA Disclosure Policy; **direct-funding statement** attached
+- [ ] Conflicts of interest declared as the JOLE instructions require; **direct-funding statement** attached
 - [ ] **LLM use** disclosed per the post-October-2024 policy (acknowledgment footnote + online appendix; in-text citation and prompts for substantive uses), or none to disclose
 - [ ] If eligible and wanted: **Prior Review Process** requested in the cover letter with all Top-5 correspondence in one PDF
 - [ ] **Editor notified at submission if data are proprietary** or replication cannot be met

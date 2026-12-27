@@ -10,12 +10,12 @@ two-stage, double-blind Softconf submission inside the tight **6+1-page** double
 (IEEE template for DAC 2027); navigating a **single-shot, TPC-driven, accept/reject** review; and
 delivering the camera-ready for IEEE Xplore and the ACM Digital Library.
 
-Official basis re-checked on **2026-11-24**: the DAC 2027 (64th) home page, Call for Contributions,
+Official basis re-checked on **2026-12-27**: the DAC 2027 (64th) home page, Call for Contributions,
 Research Manuscript Submissions page (format, rules, AI policy, timeline, FAQ), Engineering Track
 page and Committees page on `dac.com/2027`, and the `softconf.com/dac27/research` portal, all fetched
 directly. The original 2026-07-09 build read the DAC 2026 pages via search-engine renderings and
-cross-checked them against the ACM DL DAC proceedings and dblp; the full trail, including everything
-still marked 待核实, is in [`resources/official-source-map.md`](resources/official-source-map.md).
+cross-checked them against the ACM DL DAC proceedings and dblp; the full trail, including what
+the official pages leave unstated, is in [`resources/official-source-map.md`](resources/official-source-map.md).
 
 > Name-collision warnings: **ASP-DAC** (Asia and South Pacific DAC) and **DATE** (Design, Automation
 > and Test in Europe) are *distinct* EDA conferences with their own calls — no fact here derives from
@@ -28,7 +28,7 @@ These venue mechanics, verified for the DAC 2027 cycle, drive most of the advice
 of the mistakes made by authors arriving from a computer-architecture venue, an ML venue, or an SE
 conference:
 
-- **Two peer-reviewed paper tracks, different review models.** DAC hosts a double-blind, archival
+- **Two submission tracks, different review models.** DAC hosts a double-blind, archival
   **Research Manuscript** track *and* an industry-facing **Engineering Track** (front-end/back-end
   design, IP, systems and software) run by a separate Engineering Track Committee, with no
   manuscript and no publication. Choosing the track is the
@@ -76,7 +76,7 @@ conference:
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Thirteen sources with URLs and access dates; verified DAC 2027 facts (with DAC 2026 as history); the access-method note; the 待核实 list; the machine-readable rules block. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Thirteen sources with URLs and access dates; verified DAC 2027 facts (with DAC 2026 as history); the access-method note; the list of unstated items; the machine-readable rules block. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Official DAC/IEEE-CEDA/ACM-DL/Softconf surfaces, EDA benchmark suites and open flows, and author-side verification passes. |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Four archival-verified DAC papers (Chaff, ABC rewriting, logic-obfuscation security, DREAMPlace) across four EDA subfields, with self-check questions. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional congestion-aware-router study's abstract and introduction rebuilt to the DAC QoR arc, before → after. |
@@ -164,8 +164,8 @@ distinguishable:
    (e.g., the 6+1 budget, the IEEE template, double-blind review, the November manuscript deadline).
 2. **Reported facts** — read only via secondary renderings and labeled as such (e.g., DAC 2026
    history read via search renderings).
-3. **Unverifiable-at-check-time items** — explicitly marked 待核实 (e.g., the full DAC 2027 TPC
-   roster, the final-version IEEE copyright-notice wording, whether a 2027 LBR call appears).
+3. **Items the official pages do not state** — listed as such in the source map with the read date
+   (e.g., the DAC 2027 TPC roster, the final-version IEEE copyright-notice wording, any 2027 LBR call).
 
 If any statement presents class 2 or 3 material in class 1 voice, treat it as a bug and fix it
 against the live official pages.

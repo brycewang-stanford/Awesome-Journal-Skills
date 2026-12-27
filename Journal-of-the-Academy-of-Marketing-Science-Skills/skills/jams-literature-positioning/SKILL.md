@@ -20,7 +20,7 @@ Position on three axes at once:
 
 1. **Theoretical gap** — what the existing framework cannot explain (a missing mediator, an untested boundary condition, a contradiction between two streams you reconcile).
 2. **Empirical gap** — what has not been measured, identified, or estimated credibly (a construct never validated, an endogeneity never addressed, a relationship never quantified in real units).
-3. **Managerial gap** — a decision the field cannot yet guide. JAMS's positioning is incomplete without this; "managers currently lack a basis for X" is a legitimate, expected gap statement here.
+3. **Managerial gap** — a decision the field cannot yet guide. The positioning is stronger with this; "managers currently lack a basis for X" is a legitimate gap statement here.
 
 ## Defend against the two predictable challenges
 

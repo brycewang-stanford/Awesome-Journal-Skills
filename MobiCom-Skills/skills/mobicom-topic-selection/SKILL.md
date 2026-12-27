@@ -8,7 +8,9 @@ description: Use when deciding whether a project belongs at MobiCom or a sibling
 MobiCom is the ACM SIGMOBILE flagship for **mobile computing and wireless networking** —
 the radio, protocol, and mobility side of mobile. The fastest way to waste a rolling
 deadline is to submit a paper whose real contribution belongs one venue over. This skill is
-a **fit and routing** tool, not a substitute for the current CFP scope list.
+a **fit and routing** tool, not a substitute for the current CFP scope list: the 2027 CFP also
+lists sensing, wearable/health/XR, mobile AI, edge/IoT, and mobile security topics, so read the
+test and table below as tie-breakers, not exclusions.
 
 ## The fit test
 

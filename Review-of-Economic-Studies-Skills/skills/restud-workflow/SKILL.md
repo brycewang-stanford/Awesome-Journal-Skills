@@ -14,7 +14,7 @@ Default assumption: unless the user names a different venue, the manuscript targ
 ## REStud-specific anchors (carry these through every stage)
 
 - **Identity:** founded 1933, theory and applied weighted equally; home of the **REStud Tour** (former May Meetings, annual since 1989) for promising young economists — calibrate ambition to that bar.
-- **Submission:** **Editorial Express** portal, **USD 250 fee** (reduced **USD 150** if every author is a student / within 6 years of PhD / in a low-or-middle-income economy; rate effective 1 June 2026), title page with author names (no anonymization requested), **Harvard author-date** references, JEL codes, **~45-page** limit, **≤150-word** abstract, **≤30-page** Online Appendix; editors desk-reject ~20–23% before refereeing.
+- **Submission:** **Editorial Express** portal, **USD 250 fee** (reduced **USD 150** if every author is a student / within 6 years of PhD / in a low-or-middle-income economy; rate effective 1 June 2026), title page with author names (no anonymization requested), author-date references (published-article practice), JEL codes, **~45-page** limit, **≤150-word** abstract, **≤30-page** Online Appendix; editors pre-screen before refereeing (20% desk-rejected among 2005–2013 submissions, per one academic study).
 - **Replication:** the **Data Editor (Andrea Moro, Vanderbilt)** runs a **DCAS** pre-publication reproducibility check; packages deposit at **Zenodo**.
 - **Editors (2026):** Joint Managing Editors include Jan De Loecker, Antonio Penta, Jakub Steiner (verify the full current roster).
 
@@ -49,7 +49,7 @@ For a typical REStud-track manuscript, prefer this order:
 1. `restud-topic-selection` — fix the one-sentence original contribution *before* anything else
 2. `restud-literature-positioning` — locate the contribution against the closest 3–5 papers
 3. `restud-identification` — for empirical papers, stress-test the design; if it fails here, no later skill saves the paper
-4. `restud-theory-model` — for theory papers (or empirical papers with a model), build the model and route proofs to the online appendix
+4. `restud-theory-model` — for theory papers (or empirical papers with a model), build the model, keep key proofs (or a sketch) in the paper, and route the rest to the online appendix
 5. `restud-robustness` — anticipate the checks the demanding median REStud referee will require
 6. `restud-tables-figures` — finalize exhibits so each one carries a result
 7. `restud-writing-style` — only now polish prose, abstract, and introduction

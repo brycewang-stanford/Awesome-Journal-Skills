@@ -11,7 +11,7 @@ This is the router. It does not replace any specialized skill; it tells you **wh
 
 Default assumption: unless the user says otherwise, treat the target as **MIS Quarterly (MISQ)** — a leading information systems journal published by the MIS Research Center (MISRC), Carlson School of Management, University of Minnesota, and an official journal of the Association for Information Systems (AIS). It appears quarterly (March, June, September, December). MISQ is deliberately **pluralistic across four IS research traditions — behavioral, design science, economics, and organizational** — and rewards a rigorous theory contribution within any of them, including cross-tradition blends. So the first routing question is not "is the method sound?" but **"which tradition is this paper, and did the author pick the matching manuscript category?"**
 
-> Editorial team and policies change: Susan A. (Sue) Brown (University of Arizona, Eller College of Management) is the 14th Editor-in-Chief (term began Jan 1, 2024; exact end date 待核实); verify the current masthead and the category page-limit table at misq.umn.edu. Treat any acceptance-rate or impact-factor figure as 待核实.
+> Editorial team and policies change: Susan A. (Sue) Brown (University of Arizona, Eller College of Management) is the 14th Editor-in-Chief (term January 2024 – December 2028); verify the current masthead and the category page-limit table at misq.umn.edu. The MISQ pages read state no acceptance rate or impact factor; do not quote one as policy.
 
 ## When to trigger
 
@@ -55,7 +55,7 @@ Default assumption: unless the user says otherwise, treat the target as **MIS Qu
 
 ## Decision shortcuts
 
-- "I built a tool/model but have no theory story" → `misq-topic-selection` then `misq-theory-development` (design-science track)
+- "I built a tool/model but have no theory story" → `misq-topic-selection` then `misq-theory-development` (design-science tradition)
 - "My intro says 'no one has studied X'" → `misq-literature-positioning`
 - "Single-source, single-wave, self-report survey" → `misq-data-analysis` (common-method bias)
 - "Archival IT event; treatment may be endogenous" → `misq-methods` then `misq-data-analysis`

@@ -1,4 +1,4 @@
-<!-- Vendored from shared-resources/empirical-methods/code (Stata 18 MP verified, 2026-06) for American-Journal-of-Sociology-Skills self-containment. Do not edit commands here; edit the canonical source. -->
+<!-- Vendored from shared-resources/empirical-methods/code (Stata 18 MP verified, 2026-06) for Language-Linguistic-Society-Skills self-containment. Do not edit commands here; edit the canonical source. -->
 # Code Template Library (Stata + Python)
 
 > Adapted from the verified Economic-Research-Journal-Skills/resources/code library (Stata 18 MP, 2026-06); translated to English and made venue-neutral.
@@ -11,18 +11,18 @@ A reproducible code skeleton for empirical causal-inference research, venue-neut
 
 ## How to use
 
-1. Organize the project as below, with the scripts in this directory under `code/`:
+1. Organize the project as below, with the `.do` files from `stata/` placed directly in `code/`:
 
 ```
 project/
   ├── data/raw/         raw data (read-only)
   ├── data/clean/       cleaned data
-  ├── code/             <- scripts in this directory
+  ├── code/             <- the .do files from stata/ (no subfolder)
   ├── output/tables/
   └── output/figures/
 ```
 
-2. Open `stata/00_master.do`, change `global root` to your project root, and uncomment the dependency-install block on the first run.
+2. Open `code/00_master.do`, change `global root` to your project root, and uncomment the dependency-install block on the first run.
 3. Run `do code/00_master.do` for a one-click pass: clean -> describe -> identify -> mechanism -> robustness -> export tables/figures.
 
 Throughout the scripts, illustrative names are kept generic: `Y` (outcome), `D` / `treat` (treatment), `id` (unit), `year`, `gvar` (first treated period), and a `controls` list (`size lev roa age group`).

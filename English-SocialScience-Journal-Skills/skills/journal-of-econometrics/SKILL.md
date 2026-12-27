@@ -45,7 +45,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Official author guidelines: https://www.sciencedirect.com/journal/journal-of-econometrics/publish/guide-for-authors and the journal's own page https://sites.google.com/view/journalofeconometrics/guidelines (verified 2026-11-24 in the Journal of Econometrics depth pack's source map; ScienceDirect blocks automated reads, so its guide was read through search renderings).
 - Verified essentials, as of that date:
   - Single-anonymized review; non-refundable US$75 fee for new submissions and for resubmissions after more than one year, with proof of payment.
-  - Abstract at most 250 words. Keyword limits conflict between official pages (1-7 versus at most 5), so 5 or fewer is safe.
+  - Abstract at most 250 words. 1-7 keywords (re-read 2026-12-28; the maximum of 5 on the elsevier.com copy is the January 2024 wording).
   - Regular submissions are full-length papers or short papers under 15 pages; Themed Issues take regular submissions; "how to" papers and Annals Issues are invited.
   - Portal: the Editorial Express page is for resubmissions only, and new submissions go through Editorial Manager, but the journal's own page still names Editorial Express for everything. Start from the ScienceDirect link.
 - For the full workflow install `joe-skills`.

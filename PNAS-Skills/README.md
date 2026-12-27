@@ -13,7 +13,7 @@ English | [简体中文](README.zh-CN.md)
 
 Agent skill stack for manuscripts targeted at **PNAS** (Proceedings of the National Academy of Sciences) — the broad-coverage multidisciplinary journal of the U.S. National Academy of Sciences.
 
-This pack is opinionated. It is **not** a generic "scientific writing" toolbox. It is a **PNAS-specific** stack that encodes the journal's editorial bar — **high quality and broad significance, more accepting than Science/Nature** — and the concrete conventions that follow: the unique **submission tracks** (Direct vs Contributed by an NAS member), the mandatory **≤120-word Significance Statement**, the **Biological/Physical/Social Sciences classification** system, the **~250-word self-contained abstract**, **in-text Materials and Methods**, PNAS **numbered references** in order of appearance, statistics and reproducibility reporting, and mandatory data/code availability.
+This pack is opinionated. It is **not** a generic "scientific writing" toolbox. It is a **PNAS-specific** stack that encodes the journal's editorial bar — **high quality and broad significance, more accepting than Science/Nature** — and the concrete conventions that follow: the unique **submission tracks** (Direct vs Contributed by an NAS member), the mandatory **≤120-word Significance Statement**, the **Biological/Physical/Social Sciences classification** system, the **≤250-word self-contained abstract**, **in-text Materials and Methods**, PNAS **numbered references** in order of appearance, statistics and reproducibility reporting, and mandatory data/code availability.
 
 ---
 
@@ -24,13 +24,13 @@ PNAS imposes constraints that differ materially from field journals — and from
 | Constraint                | PNAS                                                          | Implication                                                  |
 |---------------------------|--------------------------------------------------------------|-------------------------------------------------------------|
 | Editorial bar             | High quality + broad significance; **more accepting** than Science/Nature | Values solid important science, not only the flashiest result |
-| Submission track          | **Direct** (editor-assigned) vs **Contributed** (NAS member, ≈2/yr, arranges ≥2 reviewers) | The track shapes handling and reviewer choice — pick it early |
+| Submission track          | **Direct** (editor-assigned) vs **Contributed** (NAS member, two per year, names ≥2 reviewers who have agreed) | The track shapes handling and reviewer choice — pick it early |
 | Significance Statement    | Mandatory, **≤120 words**, for a non-specialist               | Missing/weak or just-the-abstract-again hurts at triage      |
-| Abstract                  | **~250 words**, single self-contained paragraph, quantified   | Do **not** use a Science ≤125-word abstract or one-sentence summary |
+| Abstract                  | **≤250 words**, single self-contained paragraph, quantified   | Do **not** use a Science ≤125-word abstract or one-sentence summary |
 | Classification            | One division (**Biological / Physical / Social**) + minor subject + keywords | Required at submission                                       |
 | Methods location          | **Materials and Methods kept in the main text**               | Unlike Science Reports / Cell, do not strip Methods out      |
-| References                | Numbered, in order of appearance, full author lists           | Author–date must be converted                               |
-| Data & code               | Data Availability Statement + deposition with accession/DOI; "on request" not acceptable | No accession numbers = not submission-ready                 |
+| References                | Numbered, in order of appearance; *et al.* above five authors | Author–date must be converted                               |
+| Data & code               | Data Availability Statement + deposition with accession/DOI; "on request" not acceptable | Data sharing plans at submission; public deposit by publication                 |
 
 Generic "scientific writing" packs do not encode these venue constraints.
 
@@ -82,7 +82,7 @@ pnas-data           (data / code availability + deposition)
         ▼
 pnas-significance   (≤120-word Significance Statement — high-value)
         ▼
-pnas-abstract       (~250-word self-contained abstract — polish)
+pnas-abstract       (≤250-word self-contained abstract — polish)
         ▼
 pnas-citation       (PNAS numbered style — polish)
         ▼
@@ -103,12 +103,12 @@ pnas-rebuttal       (after review)
 | `pnas-fit`          | Broad-significance bar; PNAS vs Science/Nature vs field journal           |
 | `pnas-track`        | **Direct vs Contributed (NAS member)** submission track — unique to PNAS  |
 | `pnas-significance` | The mandatory **≤120-word Significance Statement** for a broad audience   |
-| `pnas-abstract`     | **~250-word** self-contained abstract; distinct from the significance statement |
+| `pnas-abstract`     | **≤250-word** self-contained abstract; distinct from the significance statement |
 | `pnas-writing`      | Structure, length, **classification + keywords**, **Methods in-text**     |
-| `pnas-figures`      | Column sizing (9/11.4/18 cm), fonts, show-the-data, colorblind-safe        |
+| `pnas-figures`      | Column sizing (9/11/18 cm), fonts, show-the-data, colorblind-safe        |
 | `pnas-statistics`   | Effect size + CI + n + test; replication; randomization; reproducibility   |
 | `pnas-data`         | Data Availability Statement, repository deposition, accession/DOI, code    |
-| `pnas-citation`     | PNAS numbered style, order of appearance, full author lists                |
+| `pnas-citation`     | PNAS numbered style, order of appearance, *et al.* above five authors      |
 | `pnas-submission`   | Full preflight checklist + cover-letter template                          |
 | `pnas-rebuttal`     | Decision triage, experiment prioritization, point-by-point response        |
 
@@ -127,9 +127,9 @@ pnas-rebuttal       (after review)
 | Bar                | High quality + broad significance; **more accepting** | Top-1% broad significance        | Top-1% broad significance         |
 | Submission track   | **Direct vs Contributed (NAS member)** | Single route                     | Single route                      |
 | Plain-language artifact | **Significance Statement ≤120 words** | One-sentence summary             | Summary paragraph                 |
-| Abstract           | **~250 words**, self-contained         | ≤ ~125 words                     | Summary-paragraph convention      |
+| Abstract           | **≤250 words**, self-contained         | ≤ ~125 words                     | Summary-paragraph convention      |
 | Methods            | **In the main text** (Materials and Methods) | Supplementary (Reports)          | Methods section conventions       |
-| References         | Numbered, order of appearance, full author lists | Numbered, order of appearance    | Different numbered convention     |
+| References         | Numbered, order of appearance, *et al.* above five authors | Numbered, order of appearance    | Different numbered convention     |
 
 For Science, see the sibling [Science-Skills](https://github.com/brycewang-stanford/awesome-journal-skills/tree/main/Science-Skills) pack. For Nature, see [nature-skills](https://github.com/Yuan1z0825/nature-skills).
 

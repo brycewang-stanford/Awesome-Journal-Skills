@@ -1,6 +1,6 @@
 ---
 name: infocom-review-process
-description: Use when reasoning about how an IEEE INFOCOM submission is evaluated, covering the large-scale double-blind pipeline, automated paper-reviewer assignment, the two-tier TPC and early-reject phase, the (traditional) absence of an author rebuttal, TPC discussion, and how INFOCOM's process differs from SIGCOMM and NSDI.
+description: Use when reasoning about how an IEEE INFOCOM submission is evaluated, covering the large-scale double-blind pipeline, automated paper-reviewer assignment, the TPC and early-reject phase, the (traditional) absence of an author rebuttal, TPC discussion, and how INFOCOM's process differs from SIGCOMM and NSDI.
 ---
 
 # INFOCOM Review Process
@@ -21,9 +21,9 @@ because you likely never get a turn to reply.
   the submitted manuscript, not on topic tags, so make the title, abstract, and introduction state the
   subarea plainly; choose accurate EDAS topics too.
 - **Early-reject phase.** INFOCOM 2027 posts an **early-reject notification (9 Oct 2026)** weeks
-  before the final acceptance notification (8 Dec 2026). Papers that are out of scope, violate the
-  double-blind/length rules, or draw uniformly weak initial scores are cut here without reaching the
-  full discussion.
+  before the final acceptance notification (8 Dec 2026). The 2027 pages do not publish the
+  criteria; expect uniformly weak initial scores to end here without the full discussion. Papers that
+  break the double-blind or length rules are rejected without review.
 - **TPC discussion and final decision** (INFOCOM 2026: 8 Dec 2025). Surviving papers are debated by
   the assigned TPC members, often with an area/vice chair moderating, and accepted or rejected.
 - Accepted papers publish in the **IEEE INFOCOM Proceedings and IEEE Xplore**.
@@ -32,7 +32,7 @@ because you likely never get a turn to reply.
 
 | Decision | What it means | Author move |
 |---|---|---|
-| Early reject | Screened out before full discussion: scope, compliance, or uniformly low scores | Do not appeal; diagnose honestly and reroute or substantially rework |
+| Early reject | Screened out before full discussion; criteria are not published, so check for uniformly low scores, poor scope fit, or a compliance problem | Do not appeal; diagnose honestly and reroute or substantially rework |
 | Reject (final) | Survived the screen but lost in discussion: a real weakness the reviewers agreed on | Reframe or reroute (SIGCOMM/NSDI/ICNP or a journal); fix the named weakness before resubmitting |
 | Accept | Contribution and evidence hold | Camera-ready + IEEE Xplore production; register an author |
 

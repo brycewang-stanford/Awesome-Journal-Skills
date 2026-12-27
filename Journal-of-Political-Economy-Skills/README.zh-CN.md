@@ -13,7 +13,7 @@
 
 面向 **《政治经济学杂志》（Journal of Political Economy, JPE）** 投稿的智能体（agent）Skill 技能栈 —— 该刊由芝加哥大学出版社（University of Chicago Press）出版，是经济学“五大刊”（top-five）之一，植根于芝加哥学派的价格理论传统，并设有子刊（JPE: Microeconomics、JPE: Macroeconomics）。
 
-本仓库立场鲜明，**不是**通用的经济学写作工具箱，而是一套 **JPE 专属** 技能栈，围绕该刊的核心提问 ——*“经济理论预测了什么，证据是否印证了它？”*—— 展开：以机制为驱动的选题、作者-年份制（author-date）文献定位、可信的因果识别、结构估计与价格理论建模、对竞争性机制的稳健性检验、具有经济含义的图表、JPE 行文规范、符合 AEA 标准的复制包（replication package）、审稿人预判、投稿前自检与 R&R 回复信。
+本仓库立场鲜明，**不是**通用的经济学写作工具箱，而是一套 **JPE 专属** 技能栈，围绕该刊的核心提问 ——*“经济理论预测了什么，证据是否印证了它？”*—— 展开：以机制为驱动的选题、作者-年份制（author-date）文献定位、可信的因果识别、结构估计与价格理论建模、对竞争性机制的稳健性检验、具有经济含义的图表、JPE 行文规范、符合 DCAS 标准的复制包（replication package）、审稿人预判、投稿前自检与 R&R 回复信。
 
 > **准确性说明。** 易变的具体信息 —— 现任编委、确切的投稿费、精确的字数/格式上限、最新的数据/代码政策 —— 会随时间变化。本技能栈描述该刊**持久稳定**的规范，并提示你在期刊官网核对当前数据。
 
@@ -34,7 +34,7 @@ JPE 虽属五大刊，但其办刊口味与 QJE / Econometrica / REStud 存在�
 | 参考文献           | 作者-年份制（Chicago / 芝加哥大学出版社）                  | 数字/方括号引用不符合该刊体例                          |
 | 格式               | 理论与实证融合；证明与稳健性放入附录                      | 在线附录承载繁重材料                                  |
 | 流程               | Editorial Manager 投稿系统；收取投稿费（请核实）           | 选择性强、要求高；缴费或获豁免之前不公布评审决定      |
-| 复制               | 录用论文须提交数据/代码（AEA 标准；请核实）                | 期望可复现的主控脚本 + README                         |
+| 复制               | 录用论文须提交数据/代码（JPE 数据编辑，DCAS）                | 期望可复现的主控脚本 + README                         |
 
 通用的“科研写作”或“经济学写作”技能包无法覆盖上述约束。
 
@@ -111,9 +111,9 @@ jpe-rebuttal
 | `jpe-robustness`               | 设定稳健性 + 竞争性机制的甄别                                          |
 | `jpe-tables-figures`           | 符合芝加哥大学出版社风格、具备经济可读性的图表                         |
 | `jpe-writing-style`            | 简练、以经济学为先的行文 + 作者-年份制体例                             |
-| `jpe-replication-package`      | 符合 AEA 数据编辑标准的数据/代码包与 README                           |
+| `jpe-replication-package`      | 面向 JPE 数据编辑（DCAS 标准）的数据/代码包与 README                           |
 | `jpe-referee-strategy`         | 预判：价格理论 / 一般均衡 / 识别方面的反对意见                         |
-| `jpe-submission`               | Editorial Manager 投稿前自检（格式、文献、费用、匿名）                 |
+| `jpe-submission`               | Editorial Manager 投稿前自检（格式、文献、费用、单盲评审）                 |
 | `jpe-rebuttal`                 | R&R 回复信结构与修订计划                                              |
 
 ### 资源

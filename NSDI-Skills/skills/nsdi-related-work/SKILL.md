@@ -18,7 +18,7 @@ evasion, and the venue's open-access record removes every excuse for both.
 | Same technique, other domain | broad systems + ML-systems venues | What the networked setting breaks or changes |
 | Measurement/characterization basis | IMC, NSDI measurement papers | Which observed phenomena motivated the design |
 | Deployed/industrial precedent | operational-track papers, provider tech reports | What production experience the design inherits or contradicts |
-| Early/idea-stage neighbors | HotNets, frontiers-track papers | That the idea's grown-up form differs from the sketch |
+| Early/idea-stage neighbors | HotNets and other workshop papers | That the idea's grown-up form differs from the sketch |
 
 Both **cohorts of the current edition** count as literature: NSDI posts spring
 accepted-paper lists months before the symposium (e.g.,
@@ -67,7 +67,9 @@ reviewer who wrote the churn section.
 
 - **Self-citations stay, in third person.** "We extend Ballast [12]" reveals; "This
   work extends Ballast [12]" written as if by strangers does not. Omitting your own
-  prior paper to hide identity is explicitly against the CFP.
+  prior paper to hide identity is explicitly against the CFP. Exception: when the submission
+  extends your own workshop paper, cite it anonymously in the PDF and give the full citation
+  and the differences on the submission form.
 - **Concurrent NSDI submissions** are cited with the CFP's fixed sentence: "Under
   submission. Details omitted for double-blind reviewing."
 - **Tech reports and arXiv versions of your own work**: cite in third person like any

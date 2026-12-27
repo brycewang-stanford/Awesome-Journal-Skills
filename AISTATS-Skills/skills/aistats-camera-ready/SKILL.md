@@ -16,7 +16,7 @@ authors.
 - Apply the current final-page limit. AISTATS 2027 allows a 9-page camera-ready body,
   excluding references, the AI Use Statement, the reproducibility checklist, and appendices;
   switch to author–year citations and include the completed checklist. The 2027
-  camera-ready deadline was still "to be announced" on 2026-11-23.
+  camera-ready deadline was still "to be announced" on 2026-12-28.
 - Check PMLR formatting, title/abstract metadata, author order, bibliography, appendix
   placement, and any required release or copyright forms.
 - Resolve reviewer and meta-review concerns without changing the accepted contribution beyond

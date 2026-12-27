@@ -21,7 +21,7 @@ still online cites the 16th, and the superseded 2021 guide the 17th; ignore both
 ## Style & citation norms
 
 1. **Chicago notes, as endnotes.** Numbered consecutively, superscript after punctuation; full
-   citation at first mention, then surname, short title, page (CMOS **13.37** in the 18th ed.). Not
+   citation at first mention, then surname, short title, page (CMOS **13.32–36** in the 18th ed.). Not
    author-date, **no bibliography**, no "op. cit."; unlike CMOS, CAA still uses **"Ibid."** for the single
    work cited in the note just before. CAA's preparation page asks for place of publication and publisher
    in the full note, while its newer Style Guide drops the place: follow one consistently.

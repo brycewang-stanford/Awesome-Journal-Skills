@@ -25,7 +25,8 @@ write tightly enough to fit ASC's 3,500-word or IRGP's 5,000-word intro+discussi
 | **PPID** | "as succinctly as possible" — journal states "no formal word limit" | cover letter required |
 | All | **abstract ≤ 250 words**, up to five keywords | ASC: a ≤200-word statement of limitations must follow the abstract |
 
-Tables/figures are embedded and **not counted** toward the word limit — use exhibits to carry detail.
+IRGP does **not count** information in tables toward its limit; ASC exempts the table of limitations. IRGP and
+PPID ask for tables/figures embedded in the text. Use exhibits to carry detail.
 
 ## Writing the long-format manuscript
 
@@ -63,7 +64,7 @@ The craft at JPSP is allocating a *fixed* intro+discussion budget across a multi
 | General Discussion | ~35% | Interpretation, the **internal meta-analysis** takeaway, scope |
 | Limitations statement | ~10% (if required) | Internal/construct/statistical/external validity, for nonspecialists |
 
-Method and complex statistics are **not** in this budget: push them to embedded tables, notes, and the supplement, which do not count toward the word limit.
+Method and complex statistics are **not** in this budget: push them to tables, notes, and the supplement; the section caps cover only the introduction and discussion.
 
 ## Worked example: an ASC abstract under 250 words
 

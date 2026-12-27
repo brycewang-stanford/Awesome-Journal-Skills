@@ -8,9 +8,15 @@
 
 ## Abstract
 
-> One paragraph (verify the current word limit). State: (1) the strategy question, (2) the theoretical lens / argument, (3) the data and identification approach, (4) the key finding, (5) the contribution to strategy theory. No citations.
+### Research summary
 
-**Keywords:** [e.g., competitive advantage; dynamic capabilities; endogeneity; alliances] (follow current guideline count)
+> One paragraph, up to 125 words, no citations. State: (1) the strategy question, (2) the theoretical lens / argument, (3) the data and identification approach, (4) the key finding, (5) the contribution to strategy theory.
+
+### Managerial summary
+
+> One paragraph, up to 125 words, no citations, in plain language for practitioners.
+
+**Keywords:** [e.g., competitive advantage; dynamic capabilities; endogeneity; alliances] (five keywords)
 
 ## 1. Introduction
 
@@ -79,8 +85,12 @@
 
 ## References
 
-> Current SMJ/Wiley reference style. Every in-text citation in the list and vice versa; cite recent relevant SMJ work.
+> APA 7th edition. Every in-text citation in the list and vice versa; cite recent relevant SMJ work.
 
-## Online Appendix / Supplementary Materials
+## Tables and Figures
+
+> At the end, after the references, in order of mention; mark positions in the text with "INSERT TABLE 1 HERE". No asterisks or significance cutoffs.
+
+## Online Appendix (separate file)
 
 > Secondary tables, additional robustness, variable construction details, data-availability information.

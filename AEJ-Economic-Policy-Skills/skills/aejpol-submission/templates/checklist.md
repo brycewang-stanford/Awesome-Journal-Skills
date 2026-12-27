@@ -3,7 +3,7 @@
 An 8-section checklist to run before submitting to the *American Economic Journal: Economic Policy*
 via the AEA ScholarOne system. Pair with [`../SKILL.md`](../SKILL.md) and the
 [`../../../resources/official-source-map.md`](../../../resources/official-source-map.md).
-Volatile items (fee, codes, editors) — official AEA pages re-verified 2026-11-24; re-confirm at submission.
+Volatile items (fee, codes, editors) — official AEA pages re-verified 2026-12-27; re-confirm at submission.
 
 ## 1. Policy fit & contribution
 - [ ] A specific policy lever is named (instrument + who is affected)
@@ -47,10 +47,10 @@ Volatile items (fee, codes, editors) — official AEA pages re-verified 2026-11-
 - [ ] Data and Code Availability Statement drafted (public vs. restricted; sources cited)
 - [ ] AEA Disclosure Statement PDF for every author (funding / interested parties / IRB; incomplete submissions are not reviewed)
 - [ ] Submission fee ready / eligible category confirmed (verify current amount)
-- [ ] Not under review elsewhere; AI not listed as an author
+- [ ] Not under review elsewhere; AI not listed as an author; any AI use described in the submission form
 
 ## 8. Reproducibility readiness (for conditional acceptance)
 - [ ] Master script regenerates every exhibit and in-text number
 - [ ] Software / package / `.ado` versions pinned; seeds set and reported
 - [ ] Restricted-data access path documented; shareable code/extracts ready
-- [ ] Deposit target = AEA Data and Code Repository (openICPSR); README per AEA Data Editor template
+- [ ] Deposit target = AEA Data and Code Repository (openICPSR); README in PDF (AEA-endorsed template encouraged)

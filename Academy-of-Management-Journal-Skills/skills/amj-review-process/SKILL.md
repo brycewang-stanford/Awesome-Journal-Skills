@@ -16,9 +16,9 @@ description: Use when you need to understand or set expectations for the Academy
 
 ## How AMJ review works (durable norms)
 
-1. **Submission & routing.** The editor (or an associate/action editor) screens the manuscript and routes it to an action editor in the relevant division. Submission is via ScholarOne (mc.manuscriptcentral.com/AMJ) with all author identifiers removed for blind review.
+1. **Submission & routing.** The editor screens the manuscript and assigns it to an action editor. Submission is via ScholarOne (mc.manuscriptcentral.com/AMJ) with all author identifiers removed for blind review.
 2. **Desk decision.** Manuscripts that are off-fit, atheoretical, fatally underpowered, or that miss one of AMJ's three criteria (empirical contribution, theoretical contribution, practical relevance) may be desk-rejected without external review. A clear theoretical contribution and appropriate design are what get a paper past the desk.
-3. **External peer review.** Typically several (often three) reviewers in the focal conversation evaluate the theoretical contribution, design rigor, and analysis; AMJ aims to return developmental feedback within roughly 60 days.
+3. **External peer review.** Three reviewers in the focal conversation evaluate the theoretical contribution, design rigor, and analysis; AMJ aims to return developmental feedback within roughly 60 days.
 4. **Action editor synthesis.** The action editor weighs the reviews, forms an independent judgment, and writes the decision letter. The editor's letter — not a vote count — drives the outcome.
 5. **Decision.** Common outcomes: reject; reject with encouragement to resubmit as new; major revision (R&R); minor revision; (rarely) accept. A first-round acceptance is essentially unheard of.
 

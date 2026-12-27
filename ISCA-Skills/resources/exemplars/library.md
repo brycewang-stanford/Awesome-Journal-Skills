@@ -3,7 +3,7 @@
 > **Verified 2026-07-08.** Every paper below is a winner of the **ACM SIGARCH /
 > IEEE-CS TCCA Influential ISCA Paper Award**, taken from the SIGARCH award page
 > (https://www.sigarch.org/benefit/awards/acm-sigarchieee-cs-tcca-influential-isca-paper-award/,
-> read via search rendering — the gateway blocked direct fetches; see the
+> first read via search rendering, re-read directly 2026-12-27; see the
 > access-method note in [`../official-source-map.md`](../official-source-map.md)).
 > The award is presented annually at ISCA to a paper from a past ISCA judged to
 > have had the greatest impact in the intervening years — which makes the winner

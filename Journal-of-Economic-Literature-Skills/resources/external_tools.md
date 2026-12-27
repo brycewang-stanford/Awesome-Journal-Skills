@@ -42,7 +42,7 @@ process specifics on the official AEA JEL pages.
 
 - **AEA EconLit JEL Codes** (`aeaweb.org/econlit/jelCodes.php`) — the authoritative
   list, maintained by JEL. Structure: a **letter** (20 top categories), a
-  **two-digit** subcategory, a **three-character** detailed code. Assign detailed
+  **two-character** subcategory, a **three-character** detailed code. Assign detailed
   codes top-down and verify each against the current list (see
   `jel-classification-system`).
 
@@ -59,7 +59,8 @@ meta-analysis with its assumptions:
 ## 5. Writing & typesetting
 - **LaTeX** (TeX Live / MacTeX / Overleaf) or Word, per the AEA/JEL Style Guide.
 - Follow the AEA/JEL **Style Guide** for references and formatting; AEA house style
-  is applied at acceptance. Keep references published, archival, or author-provided.
+  is applied at acceptance. References are author-date (Chicago), and data sources used go in the
+  reference list.
 
 ## 6. Process & portal (verify on the official AEA JEL pages — 检索于 2026-12-27)
 | Item | Note |

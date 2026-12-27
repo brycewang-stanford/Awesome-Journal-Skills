@@ -21,7 +21,7 @@ done — promised fixes that are not yet real read as evasive to this referee po
 - The **co-editor's letter is the controlling document.** Identify which points the co-editor
   treats as essential vs. which are referee suggestions left to your judgment. Address the
   co-editor's essential points fully and first.
-- An R&R at Econometrica is a genuine opportunity (the acceptance rate is ~6–9%, and R&R is
+- An R&R at Econometrica is a genuine opportunity (the acceptance rate is an estimated ~5–9%, and R&R is
   the common path to publication) but signals **substantial remaining work** and likely
   **another round**, followed by **conditional acceptance** and the Data Editor stage. Plan
   accordingly; do not do the minimum.
@@ -37,7 +37,7 @@ We thank you and the referees for [specific, sincere]. The main changes are:
 (1) [most important fix — e.g., closed the gap in the proof of Theorem 2],
 (2) [added the limiting-distribution / uniform result requested],
 (3) [added Monte Carlo design X showing finite-sample size control].
-All changes are marked in the revision; new proofs are in Supplemental Material §...
+All changes are marked in the revision; new proofs are in Appendix §...
 
 — Response to the Co-Editor —
 [CE point 1] ... [CE point 2] ...
@@ -71,8 +71,8 @@ All changes are marked in the revision; new proofs are in Supplemental Material 
   letter, text, and tables must agree (see `ecta-replication-package`). At conditional
   acceptance the ES **Data Editor** will re-run this code, so it must reproduce bit-for-bit.
 - Watch the **45-page** body limit: a revision that adds results can push the body over the
-  cap — move the overflow (proofs, extra Monte Carlo) into the Supplemental Material rather
-  than cutting content.
+  cap — move non-essential overflow (extra Monte Carlo, robustness, secondary results) into the
+  ≤25-page supplemental appendix; proofs the main results need stay in the paper.
 - Re-check **theorem numbering and cross-references** after reorganizing — added results shift numbers.
 - If a fix changes a result, trace it through: identification → asymptotics → simulations → text.
 - Keep a marked-changes version; keep a clean version; keep the response letter in sync with both.
@@ -107,6 +107,6 @@ All changes are marked in the revision; new proofs are in Supplemental Material 
 【New evidence added】[design/result ...]
 【Push-backs (with argument)】[...]
 【Package re-run + consistent】yes/no (Data Editor will re-run at conditional acceptance)
-【Body ≤45pp after revision】yes/no — overflow moved to Supplemental Material: [...]
+【Body ≤45pp after revision】yes/no — non-essential overflow moved to Supplemental Material: [...]
 【Status】response letter drafted → re-submit via Editorial Express
 ```

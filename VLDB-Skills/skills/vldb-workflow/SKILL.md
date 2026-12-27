@@ -59,7 +59,7 @@ execute converts positive signal into a rejection.
 ## Group-level calendar management
 
 - Track every member's live submissions against the two-per-month and
-  twelve-per-year caps in one shared sheet.
+  twelve-per-volume caps in one shared sheet.
 - Stagger related papers across months so a shared infrastructure fix does
   not block two deadlines at once.
 - Log every cycle's dates the moment reviews arrive: decision on the ~15th,
@@ -70,8 +70,8 @@ execute converts positive signal into a rejection.
 
 Publication precedes presentation by months. After acceptance: registration,
 visa lead time for the conference country (Greece for Vol 20's VLDB 2027),
-and speaker assignment — obligations and pricing are cycle-specific (待核实
-on the conference site).
+and speaker assignment — obligations and pricing are cycle-specific
+(VLDB 2027 pricing 待核实 on the conference site).
 
 ## Output format
 

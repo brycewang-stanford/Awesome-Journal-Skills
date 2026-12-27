@@ -6,7 +6,7 @@ description: Use when packaging a CAV (Computer Aided Verification) artifact for
 # CAV Artifact Evaluation
 
 Use this for the artifact track. CAV artifact evaluation is run by a dedicated **Artifact Evaluation
-Committee (AEC)**, and since **CAV 2027** it runs in **two rounds** (verified 2026-11-24 on
+Committee (AEC)**, and since **CAV 2027** it runs in **two rounds** (verified 2026-12-27 on
 `https://conferences.i-cav.org/2027/artifacts/`):
 
 - **Round 1 — Tool Papers, mandatory.** The artifact is reviewed in parallel with the paper and must
@@ -31,12 +31,12 @@ earned by AEC members actually running your package.
 |---|---|---|
 | Available | The artifact is permanently, publicly retrievable | Deposit in a **DOI-issuing archival repository** (Zenodo, figshare, Software Heritage) |
 | Functional | The artifact is documented, consistent, complete, and exercisable | A clean-machine install, a working run, and documented expected outputs |
-| Reusable | Quality significantly exceeds Functional; others can build on it | Functional **plus** a reuse license, clear structure, and easy-to-adapt docs; requires Available |
+| Reusable | Quality significantly exceeds Functional; others can build on it | Functional **plus** a reuse license, clear structure, and easy-to-adapt docs |
 
 Available is a low-cost, high-value badge (archive the package with a DOI). Functional and Reusable
 require the AEC's own run to succeed, so the failure mode is almost always "it did not build/run on
-their machine," not "the idea was weak." Reusable additionally requires that the artifact already be
-Available.
+their machine," not "the idea was weak." The CAV 2027 page says Reusable subsumes Functional; it does
+not make Available a precondition (read 2026-12-28).
 
 ## How the AEC evaluates (two phases per round)
 

@@ -10,7 +10,7 @@ description: Use when building or revising the exhibits of a Financial Managemen
 - The main result is settled and must be made readable at a glance
 - Tables are dense, over-decimaled, or bury the headline coefficient among a dozen columns
 - An event-study / first-stage / portfolio-sort plot needs to carry the design visually
-- You are preparing exhibits for the FMA→ScholarOne submission and want them house-style clean
+- You are preparing exhibits for the FMA→Wiley submission and want them house-style clean
 
 ## The FM exhibit bar
 
@@ -87,7 +87,8 @@ A draft's Table 4 sweeps every control combination across 12 columns, the headli
 
 A few presentation details are set by the publisher rather than the field, and they save a copyediting round if handled early:
 
-- **Figure resolution and format** must meet Wiley's print specs; export figures as vector (PDF/EPS) where possible. (Exact specs 待核实 on the author guidelines.)
+- **Figure resolution and format** should suit print; export figures as vector (PDF/EPS) where possible. The [Wiley Author Guidelines](https://web.archive.org/web/20240605175612/https://onlinelibrary.wiley.com/page/journal/1755053x/homepage/forauthors.html) (archive of June 2024, read 2026-12-27) state no resolution or file-type spec.
+- **Numbering and placement** (same page): tables in Roman numerals, figures in Arabic numerals, each on a separate page at the end of the text, with a marginal note where each belongs.
 - **Table layout** should survive single-column print without truncation; very wide tables get reformatted or pushed to landscape.
 - **Colors** that distinguish series in a figure should also be distinguishable in grayscale, since print and many readers are monochrome.
 - **Self-contained notes** are not just good craft here; they are what the copyeditor relies on to typeset the exhibit correctly.

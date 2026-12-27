@@ -1,9 +1,9 @@
 ---
 name: jams-contribution-framing
-description: Use when stating the contribution of a Journal of the Academy of Marketing Science (JAMS) manuscript — discharging JAMS's dual mandate of a theoretical AND a managerial contribution and defending against "incremental." Frames the contribution; it does not run the analysis (jams-data-analysis) or polish the prose (jams-writing-style).
+description: Use when stating the contribution of a Journal of the Academy of Marketing Science (JAMS) manuscript — making a theoretical and, where the topic allows, a managerial contribution explicit and defending against "incremental." Frames the contribution; it does not run the analysis (jams-data-analysis) or polish the prose (jams-writing-style).
 ---
 
-# Contribution Framing, Dual Mandate (jams-contribution-framing)
+# Contribution Framing, Theory and Practice (jams-contribution-framing)
 
 ## When to trigger
 
@@ -12,14 +12,14 @@ description: Use when stating the contribution of a Journal of the Academy of Ma
 - The discussion lists implications generically with no decision a manager would change
 - You need to draft the explicit contribution sentences for the intro and discussion
 
-## JAMS's contribution bar has two parts — both required
+## Aim for both parts of the contribution
 
-JAMS exists to **advance the science and practice of marketing**. That dual purpose is structural, not rhetorical: a JAMS contribution statement must do two things at once, and the paper is incomplete if either is missing.
+JAMS judges manuscripts on their potential contribution to "the advancement of the science **and/or** practice of marketing" ([Instructions for Authors](https://media.springer.com/full/springer-instructions-for-authors-assets/pdf/11747_Instructions%20for%20Authors%20-%202023.pdf), read 2026-12-28), so it does not formally require both. It does require "fundamentally new insights that advance the field". This pack advises stating both parts, because that is the stronger case:
 
 1. **Theoretical contribution.** A *new, consequential* understanding of a marketing relationship — a mechanism, a contingency/boundary condition, a reconciliation of competing frameworks, or a validated construct the field lacked. Not "we confirmed X in setting Y."
-2. **Managerial contribution.** A concrete way a marketer, sales leader, channel partner, or policy maker can act differently. At JAMS this is **expected and weighted**, not a courtesy paragraph — it is the journal's historic identity and a frequent point of reviewer pushback.
+2. **Managerial contribution.** A concrete way a marketer, sales leader, channel partner, or policy maker can act differently. Treat it as a real part of the argument, not a courtesy paragraph.
 
-Write both explicitly in the introduction and revisit both in the discussion. If you can only write one, the paper is not yet a JAMS paper. A theory-only paper drifts toward the modeling/consumer siblings; a managerial-only paper reads as a trade article.
+Write both explicitly in the introduction and revisit both in the discussion. If you can only write one, make it strong enough to stand alone and check the fit again: a theory-only paper drifts toward the modeling/consumer siblings; a managerial-only paper reads as a trade article.
 
 ## Make each contribution concrete
 
@@ -62,7 +62,7 @@ Draft these explicitly and reuse them verbatim in the intro and discussion:
 3. *Boundary/guardrail:* "This holds when [moderator]; managers should not apply it when [reversal condition]."
 4. *Scope of the claim:* "We do not claim [overreach the design cannot support]."
 
-If sentence 1 or 2 will not write, the paper is not yet a JAMS paper; if sentence 4 is hard, the claim is probably overreaching.
+If sentence 1 or 2 will not write, the framing is not ready; if sentence 4 is hard, the claim is probably overreaching.
 
 ## Checklist
 
@@ -77,7 +77,7 @@ If sentence 1 or 2 will not write, the paper is not yet a JAMS paper; if sentenc
 ## Anti-patterns
 
 - **Relevance boilerplate**: "managers should pay attention to X" with no decision or magnitude
-- **Theory without practice**, or **practice without new insight** — JAMS needs both
+- **Theory without practice**, or **practice without new insight** — the first is allowed by the journal's "and/or" but is the weaker case; the second fails its "fundamentally new insights" criterion
 - **Contribution = method**: leading with the estimator/model instead of the marketing insight
 - **New-context framing** dressed up as a contribution
 - **Over-claiming** beyond what the effect sizes and design support

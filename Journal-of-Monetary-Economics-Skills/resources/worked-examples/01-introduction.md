@@ -13,7 +13,7 @@ and `jme-topic-selection`): **macro/policy question → why it matters for monet
 of the shock or mechanism → headline estimate with magnitude and interval → what it identifies and against
 which rival → contribution with a policy or conceptual payoff → brief roadmap.** The governing rule from
 `jme-writing-style` is **lead with the macro question and the number, demote the method to a tool**; note the
-JME abstract convention (≤100 words, may not begin with "This paper" or "We") that the surrounding prose
+pack's abstract target (≤100 words, not beginning with "This paper" or "We"; the Guide cap is 250) that the surrounding prose
 should match in discipline.
 
 **Illustrative paper (fictional):** *"Forward Guidance at the Effective Lower Bound: High-Frequency Evidence

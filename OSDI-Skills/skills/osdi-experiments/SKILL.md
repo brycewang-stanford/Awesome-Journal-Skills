@@ -26,7 +26,7 @@ experiment set from them. Every OSDI evaluation ultimately answers versions of:
 
 An evaluation organized as RQ1–RQ4 with one experiment cluster each reads as an
 argument; a tour of every benchmark you happened to run reads as padding, which the
-OSDI '26 CFP explicitly invited reviewers to down-rank.
+OSDI '26 CFP explicitly invited reviewers to down-rank (the '27 CFP does not repeat it).
 
 ## Baselines that fight back
 

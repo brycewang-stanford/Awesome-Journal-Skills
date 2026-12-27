@@ -79,7 +79,7 @@ identification and inference table stakes referenced below.
 
 ### Analytical game-theoretic model of a platform market (analytical-economic)
 
-- **Zhang, Cheng, Yu & Tan, "To Partner or Not to Partner? The Partnership Between Platforms and Data Brokers in Two-Sided Markets," ISR 2024, 36(3):1437–1460.**
+- **Zhang, Cheng, Yu & Tan, "To Partner or Not to Partner? The Partnership Between Platforms and Data Brokers in Two-Sided Markets," ISR 2025, 36(3):1437–1460.**
   Verified: `pubsonline.informs.org/doi/10.1287/isre.2022.0470`.
   - **Why it is an exemplar:** a transparent game-theoretic model where agents, payoffs, and the information
     structure (the data broker's role) are the theory; the comparative statics — e.g., that rising privacy
@@ -110,7 +110,7 @@ identification and inference table stakes referenced below.
 | Online reviews / user-generated content | Forman, Ghose & Wiesenfeld, "Reviewer Identity Disclosure" | 2008, 19(3) | Archival econometrics |
 | Digital / gig labor markets | Chen & Horton, "Are Online Labor Markets Spot Markets for Tasks?" | 2016, 27(2) | Online field experiment |
 | Recommender systems / algorithmic curation | Lee & Hosanagar, "How Do Recommender Systems Affect Sales Diversity?" | 2019, 30(1) | Randomized field experiment |
-| Platform economics / privacy & data brokers | Zhang, Cheng, Yu & Tan, "To Partner or Not to Partner?" | 2024, 36(3) | Analytical game theory |
+| Platform economics / privacy & data brokers | Zhang, Cheng, Yu & Tan, "To Partner or Not to Partner?" | 2025, 36(3) | Analytical game theory |
 | IS design theory / decision-support artifacts | Walls, Widmeyer & El Sawy, "Design Theory for Vigilant EIS" | 1992, 3(1) | Design science |
 
 ---

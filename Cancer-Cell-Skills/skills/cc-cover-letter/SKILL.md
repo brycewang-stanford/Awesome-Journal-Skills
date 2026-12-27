@@ -27,7 +27,7 @@ Cell Press allows a short editorial inquiry before full submission. Use it to te
 3. **Why Cancer Cell** — fit with the journal's mechanism + translational scope and interest to its readership.
 4. **Evidence strength** — note the orthogonal validation (cells + in vivo + human/patient data) that supports the claim.
 5. **Novelty vs. closest prior work** — one sentence on what is new and why now.
-6. **Declarations** — original, not under consideration elsewhere; preprint status; any prior editorial communication or transfer; related manuscripts in press.
+6. **Declarations** — original, not under consideration elsewhere; preprint status (only the original submitted version may be posted, per the [journal policies](https://www.cell.com/cancer-cell/information-for-authors/journal-policies), 2026-12-28); any prior editorial communication or transfer; related manuscripts in press.
 7. **Reviewer suggestions / exclusions** — see below.
 8. **Close** — corresponding author and contact.
 

@@ -60,7 +60,7 @@ editorial office checks this first and sends the paper back for changes. Verify 
   applies to the **accepted** final version. At acceptance authors sign either the standard licence
   (exclusive licence to OUP, no charge, author keeps copyright) or an open-access one.
 - **Fee:** the author guidelines **mention no submission fee**. Open access is **optional and charged**
-  (CC BY-NC-ND); the amount is on OUP's charges page (not verified here), and Read and Publish funding
+  (CC BY-NC-ND; GBP 3,187 excluding tax on OUP's charges page, snapshot of 2026-05-18), and Read and Publish funding
   requires the corresponding author's qualifying institution to be their primary affiliation **at
   submission**.
 
@@ -156,5 +156,5 @@ it lists as *not checked* still needs the manual items below.
 
 ## Supplementary resources
 
-- [`../../resources/external_tools.md`](../../resources/external_tools.md) — ScholarOne, LaTeX `lineno`, anonymization, the MIND Stylesheet
+- [`../../resources/external_tools.md`](../../resources/external_tools.md) — ScholarOne, LaTeX `lineno`, anonymization, the MIND house style
 - [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — official Mind URLs behind every fact in this pack

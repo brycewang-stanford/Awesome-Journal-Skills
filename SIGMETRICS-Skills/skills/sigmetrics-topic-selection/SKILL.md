@@ -11,7 +11,8 @@ performance-evaluation contribution**: a stochastic/queueing model with a **prov
 **principled measurement study**, or a **learning-for-systems** algorithm with guarantees. A
 technically strong paper whose real lesson is a *built system* (route to NSDI/OSDI), a *pure network
 measurement* (route to IMC), or a *learning-theory result with no systems payoff* (route to
-NeurIPS/COLT) is respected and then rejected as out of scope.
+NeurIPS/COLT) usually finds a better-matched audience elsewhere, although the call's Systems,
+Measurement, and Learning tracks do not rule such work out.
 
 ## The routing question that matters most
 
@@ -28,7 +29,7 @@ a bigger dataset.
 | The contribution is a **built system**; the design/implementation is the point | **NSDI / OSDI / SIGCOMM** | Systems-building venues; the SIGMETRICS **Systems** track takes such work only with modeling and performance analysis ahead of the empirical validation |
 | The whole paper is **network measurement** (Internet, CDN, topology, traffic) | **IMC** | The dedicated network-measurement venue; two deadlines a year |
 | Networking with a systems/protocol contribution | **SIGCOMM / NSDI / INFOCOM** | Networking-systems scope |
-| A **learning-theory** result with no systems performance payoff | **NeurIPS / ICML / COLT** | Learning venues; SIGMETRICS Learning track wants a systems angle or systems-relevant guarantees |
+| A **learning-theory** result with no systems performance payoff | **NeurIPS / ICML / COLT** | Learning venues are the natural audience; the SIGMETRICS Learning track does list learning theory and algorithm design, so it stays an option |
 | A study too deep for 20 body pages, or wanting a revision handled by the same referees | **Performance Evaluation / TON / QUESTA** | Journals with ordinary revision rounds; check each journal's own length limit |
 
 ## Contribution shapes SIGMETRICS rewards
@@ -62,7 +63,8 @@ Two quick tests sharpen a borderline verdict:
 - **Measurement & Applied Modeling:** the core is data from a real system + a methodology/model.
 - **Systems:** the core is a system's design, implementation, or practical evaluation, with a modeling or
   performance-analysis contribution. ML-heavy systems papers are steered to Learning.
-- **Learning:** the core is a learning algorithm with analysis, applied to or for systems.
+- **Learning:** the core is the design and analysis of a learning algorithm, or learning tools applied to
+  systems.
 - **Operational Systems:** the core is a deployed, in-use system; you may reveal its name/org.
 
 Pick **one**; a second only for genuinely interdisciplinary work (e.g. a learning-theoretic result

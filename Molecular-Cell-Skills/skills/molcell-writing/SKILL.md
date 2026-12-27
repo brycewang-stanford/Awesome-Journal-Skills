@@ -20,8 +20,8 @@ description: Use to structure a Molecular Cell Article and hold its length — S
 4. **Discussion** — concise interpretation, model, limitations; does **not** re-list results. Include a **Limitations of the Study** subsection (asked for in the final files of Research and Resource Articles).
 5. **Resource Availability** — Lead Contact, Materials Availability, Data and Code Availability (`molcell-data`).
 6. **Acknowledgments, Author Contributions, Declaration of Interests, Declaration of Generative AI** (the last only if AI was used).
-7. **Supplemental information titles and legends; figure legends** — each stands alone (title + per-panel + statistics); **tables**.
-8. **STAR Methods** — Structured, Transparent, Accessible Reporting (`molcell-star-methods`).
+7. **Main figure legends** — each stands alone (title + per-panel + statistics); then **main tables**.
+8. **STAR Methods** — Structured, Transparent, Accessible Reporting (`molcell-star-methods`); then titles and legends for supplemental videos and Excel files.
 9. **References** — Cell Press numbered style (`molcell-citation`).
 
 > This is the revision-stage and final format. The **first submission has no fixed format**: a title, author details, an abstract, and enough experimental detail for editors to judge the work.
@@ -70,7 +70,7 @@ description: Use to structure a Molecular Cell Article and hold its length — S
 ```
 【Sections present】 Summary / Intro / Results / Discussion / STAR Methods / legends / refs
 【Methods format】 free-text (FIX → STAR Methods) / STAR Methods (ok)
-【Main-text length】 ~N words incl. main legends → over/under ~7,000 (or ~4,000 Short Article)
+【Main-text length】 ~N words incl. main legends → over/under 7,000 (or 4,000 Short Article)
 【Display items】 N → within 7 (Short Article: 4)? main vs Supplemental split
 【Results subheadings】 molecular-claim style + proof-ordered? yes/no
 【Discussion】 interpretive (model + excluded alternative)? limitations stated? yes/no

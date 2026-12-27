@@ -54,8 +54,8 @@ conference as certification. Consequences for positioning:
   is a "concurrent and independent work" paragraph stating both results'
   deltas — PCs routinely accept parallel discoveries when the relationship is
   cleanly disclosed.
-- Your own posting strategy: SODA permits arXiv dissemination before and during
-  review (2027 CFP, checked 2026-07-08), so establishing priority early is free.
+- Your own posting strategy: SODA 2027 lets authors share ideas and draft versions
+  "as they normally would" (checked 2026-12-28; the 2023 call named arXiv), so establishing priority early is free.
 
 ## Self-citation under lightweight double-blind
 

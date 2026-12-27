@@ -15,7 +15,7 @@ a way that **travels beyond the focal case**. Sharpen the so-what without over-c
 - Drafting the final paragraph of the Introduction and the implications part of the Discussion
 - A reviewer said the work is "sound but the conservation relevance is unclear" or "too local"
 - Translating a statistical result into a management or policy recommendation
-- Deciding whether the framing fits an **Essay** or **Conservation Practice and Policy** instead
+- Deciding whether the framing fits an **Essay** or **Practice and Policy** instead
 
 ## Build the conservation argument
 

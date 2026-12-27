@@ -53,7 +53,7 @@ skeptic believe the variation is as-good-as-random conditional on controls.
 - Show **parallel pre-trends** for any DiD; report dynamic (event-time) effects.
 - Defend the **exclusion restriction** for any IV — relevance is not enough.
 - Pre-commit the main specification; relegate alternatives to robustness (see `tar-data-analysis`).
-- Plan the **data-authenticity** trail now: the processing code for the sample is part of submission.
+- Plan the **data-authenticity** trail now: all code is due at conditional acceptance.
 
 ## Execution bridge (StatsPAI / Stata MCP)
 

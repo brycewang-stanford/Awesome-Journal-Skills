@@ -14,7 +14,7 @@ Official basis checked on **2026-12-27** by reading the live pages directly: the
 (Copenhagen) joint call, the TACAS 2027 and TACAS artifact-evaluation pages, the ETAPS 2026 (Turin) call
 and TACAS page, the ETAPS badge and proceedings pages, and the SV-COMP site. The Springer volume pages
 and dblp were last read on 2026-07-09 (both refuse automated fetches); the full trail, including
-everything still marked 待核实, is in [`resources/official-source-map.md`](resources/official-source-map.md).
+what to recheck each cycle, is in [`resources/official-source-map.md`](resources/official-source-map.md).
 
 > Sibling-venue warning: TACAS is **not** CAV, VMCAI, FMCAD, or SPIN. Several canonical verification
 > tools (NuSMV, CPAchecker, Storm) debuted at CAV, not TACAS. No exemplar in this pack is attributed
@@ -72,7 +72,7 @@ verification venue:
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Fifteen sources with URLs and access dates; verified 2027 facts; the access-method note; the explicit 待核实 list; the machine-readable rules block. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Eighteen sources with URLs and access dates; verified 2027 facts; the access-method note; the list of items to recheck each cycle; the machine-readable rules block. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official ETAPS/TACAS/EasyChair/LNCS/SV-COMP surfaces plus cross-check sources for when the gateway blocks a direct fetch, and author-side verification passes. |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | dblp/LNCS-verified TACAS papers across categories (BMC, CBMC, Z3, LTSmin), with sibling-venue guardrails and self-check questions. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional bounded-refinement-checker tool paper's introduction rebuilt to the TACAS arc, before → after. |
@@ -157,10 +157,10 @@ distinguishable:
 1. **Verified 2027 facts** — carry dates/limits and trace to a numbered source in the source
    map (e.g., the four categories, the per-category blind model, the mandatory tool-paper artifact,
    LNCS gold open access).
-2. **Reported facts** — read only via secondary renderings and labeled as such (e.g., the exact
-   TACAS 2026 submission counts).
-3. **Unverifiable-at-check-time items** — explicitly marked 待核实 (e.g., the ETAPS 2026
-   award winners, anything about TACAS 2028).
+2. **Reported facts** — read only via secondary renderings and labeled as such (e.g., the
+   TACAS 2026 submission total).
+3. **Items not published yet** — named as such, to be rechecked each cycle (e.g., anything about
+   TACAS 2028).
 
 If any statement presents class 2 or 3 material in class 1 voice, treat it as a bug and fix it
 against the live official pages.

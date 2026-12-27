@@ -70,7 +70,7 @@ before submitting.
 - [ ] **Anonymization** strategy protects vulnerable/criminalized interlocutors; limits stated
 - [ ] **Heritage / NAGPRA / repatriation** obligations met for remains, objects, and biological samples
 - [ ] Competing obligations (to people, communities, scholarship, profession) weighed and explained
-- [ ] **Ethics statement** included in the submission
+- [ ] **Ethics account** included in the manuscript text (no separate statement is asked for)
 
 ## 8. Copyright & originality
 
@@ -78,4 +78,4 @@ before submitting.
       co-held community materials, archival images, others' media)
 - [ ] Original, unpublished, not under review elsewhere; preprint status checked vs. CA/UChicago policy
 - [ ] Files staged: anonymized/main `.doc`/`.rtf` manuscript + separate TIFF/EPS figures + title-page
-      info + ethics statement + any forms
+      info + cover letter + any forms

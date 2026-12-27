@@ -23,8 +23,10 @@ reviews are commissioned in the normal path; the SACs reread what exists.
 
 Consequences worth internalizing:
 
-- Your reviews are portable. A package that misses one NAACL can commit to
-  a later *ACL venue — or, since NAACL skips years, may *have* to.
+- Your reviews are portable, for 6 months after the meta-review release
+  (https://aclrollingreview.org/authors, read 2026-12-28). A package that
+  misses one NAACL can commit to another *ACL venue inside that window — or,
+  since NAACL skips years, may *have* to.
 - The response window is your only chance to change the text of the record;
   commitment is argument-free (aside from brief venue-specific forms some
   editions allow — verify per edition).
@@ -54,12 +56,12 @@ accordingly.
 ## The skipped-year effect on committee behavior
 
 Because the chapter stands down when ACL meets in the Americas (no 2023, no
-2026 edition), each NAACL arrives after a gap in which reviewed-but-uncommitted
-packages accumulate. Expect commitment windows with unusually deep pools and
-SACs choosing among multiple cycles' worth of papers. Practical reading: a
-merely adequate package faces more competition at NAACL commitment than the
-same package would at an annual venue's, and freshness of the reviews (did
-the field move since?) becomes a real, if unwritten, factor.
+2026 edition), NAACL can arrive after a gap. Packages cannot pile up over a
+whole skipped year, since reviews are committable for only 6 months, but
+papers from an earlier cycle inside that window may commit alongside the
+feeding cycle's. This pack's own planning assumption, not an official
+statement: expect a deep pool, and expect freshness of the reviews (did the
+field move since?) to matter.
 
 **Shared-cycle commitment (NAACL 2027).** NAACL 2027 and COLING 2027 draw on
 the same ARR October 2026 cycle. At commitment (December 23, 2026) each paper
@@ -81,7 +83,7 @@ the historical example:
 4. Mid-December: meta-review synthesized; the package is now complete and
    frozen — this exact bundle is what every later reader sees.
 5. Turn of the year: authors commit the package to NAACL 2025 (or hold it,
-   or take it elsewhere; the reviews do not expire with the cycle).
+   or take it elsewhere; the reviews outlive the cycle, for 6 months).
 6. January: SACs rank committed packages; program chairs set the
    Main/Findings/reject lines under capacity constraints.
 7. Early February: final versions due for both acceptance tiers.
@@ -104,8 +106,8 @@ Then: response effort = (sac_optics severity) x (fixability),
 
 ## Stage-by-stage leverage summary
 
-1. **Before upload:** venue-preference and language/topic fields shape which
-   reviewer pool and eventual SAC lane you enter.
+1. **Before upload:** the area and language/topic fields shape which reviewer
+   pool you enter; the preferred-venue field does not (it is non-binding).
 2. **Response window:** the only writable moment; optimize the record.
 3. **Commitment:** choose venue and timing — the one strategic decision that
    is entirely yours.

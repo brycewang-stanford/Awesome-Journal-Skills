@@ -18,10 +18,10 @@ psychology, and it is one of the field's leaders on **open science**.
 
 This repository is opinionated. It is **not** a generic psychology-writing toolbox and it is **not** a
 relabeled social-science pack. It is **Psychological Science-specific**: a tight **short-report**
-format, a **150-word structured abstract**, **APA 7th-edition** style with embedded exhibits,
+format, a content-bearing **150-word abstract**, **APA 7th-edition** style with embedded exhibits,
 demanding statistics (effect sizes + confidence intervals, sample-size justification, full
 disclosure), and the journal's **post-2024 open-science regime** — required open data and materials
-plus a graded **Research Transparency Statement**.
+plus an editorially weighed **Research Transparency Statement**.
 
 **FT50:** on the list since the Financial Times revised it in April 2026 ([USC Libraries](https://libguides.usc.edu/blogs/marshall/financial-times-50), [McMaster University Library](https://libguides.mcmaster.ca/ft-top50); read 2026-12-27).
 
@@ -34,17 +34,17 @@ Its constraints differ sharply from a long-format social-science journal:
 | Constraint            | Psychological Science                                                          | Implication                                                       |
 |-----------------------|--------------------------------------------------------------------------------|------------------------------------------------------------------|
 | Format                | **Intro + Discussion + Footnotes + Acks + Appendices ≤ 2,000 words combined**; Method + Results excluded (≤ ~2,500) | Tight reasoning; no sprawling lit review |
-| Abstract              | **150 words**, must state **sample sizes, populations, and design limitations** | A structured, content-bearing abstract                          |
-| Style                 | **APA 7th edition**; **tables/figures embedded** in text                       | Not end-of-manuscript exhibits                                   |
+| Abstract              | **150 words**, must state **sample sizes, populations, and design limitations** | A content-bearing abstract                                      |
+| Style                 | **APA 7th edition**; **tables/figures embedded** in text                       | End placement is allowed only at initial submission              |
 | Publisher / owner     | **SAGE** / **APS**                                                             | Submitted via **Manuscript Central** (`/psci`); anonymized       |
 | Open science          | **Open data + materials required** (case-by-case exemptions) since **1 Jan 2024** | Plan deposits + DOIs before submission                        |
-| Transparency          | **Research Transparency Statement** between Intro and Methods, **graded** in review | "Limits on transparency will be a factor in editorial decisions" |
+| Transparency          | **Research Transparency Statement** between Intro and Methods, **weighed** in review | "Limits on transparency will be a factor in editorial decisions" |
 | Preregistration       | **Quality factored into editorial decisions** (badges retired)                 | Preregister well; report it honestly                             |
 | Statistics            | **Effect sizes + CIs**, sample-size justification / power, full disclosure      | Stars-only reporting won't pass                                  |
 | Formats               | Research Article · Registered Reports (Stage 1/2) · RR with Existing Data · Commentary (≤1,000) | Pick the right one up front                             |
 
 Volatile specifics (editor, exact word format, open-science wording, accepted types) change — items
-not directly confirmed are marked **待核实** in
+not directly confirmed are marked **需复核** in
 [`resources/official-source-map.md`](resources/official-source-map.md). **Verify on the official page.**
 
 ---
@@ -120,16 +120,16 @@ psci-rebuttal
 | `psci-study-design`                    | Power / sample-size justification, preregistration, confound control          |
 | `psci-data-analysis`                   | Effect sizes + CIs, full disclosure, no p-hacking / HARKing                   |
 | `psci-tables-figures`                  | APA 7th exhibits embedded in the text                                          |
-| `psci-writing-style`                   | APA style within the 2,000-word format; the 150-word structured abstract       |
+| `psci-writing-style`                   | APA style within the 2,000-word format; the 150-word abstract                  |
 | `psci-open-science-and-transparency`   | Required open data/materials, the Research Transparency Statement, DOIs        |
-| `psci-review-process`                  | Anonymized review; transparency + preregistration as graded factors            |
+| `psci-review-process`                  | Anonymized review; transparency + preregistration as decision factors          |
 | `psci-submission`                      | Manuscript Central preflight (format, abstract, anonymization, transparency)   |
 | `psci-rebuttal`                        | R&R response-letter strategy for multiple reviewers + editor                   |
 
 ### Resources
 
-- [`resources/external_tools.md`](resources/external_tools.md) — preregistration (OSF), repositories (OSF/Dataverse/Zenodo), power analysis (G*Power/`simr`), effect-size/CI tooling, `papaja`
-- [`resources/official-source-map.md`](resources/official-source-map.md) — official APS / SAGE URLs behind every fact, with 待核实 markers
+- [`resources/external_tools.md`](resources/external_tools.md) — preregistration (OSF), repositories (Dataverse/ICPSR/Zenodo), power analysis (G*Power/`simr`), effect-size/CI tooling, `papaja`
+- [`resources/official-source-map.md`](resources/official-source-map.md) — official APS / SAGE URLs behind every fact, with 需复核 markers
 
 ---
 
@@ -137,7 +137,7 @@ psci-rebuttal
 
 - It does not write a submittable manuscript for you
 - It does not simulate any specific editor's or reviewer's taste
-- It does not assert volatile metadata (current editor, exact word format, open-science wording) — verify on the official page; unverified items are marked 待核实
+- It does not assert volatile metadata (current editor, exact word format, open-science wording) — verify on the official page; unverified items are marked 需复核 in the source map
 - It does not decide whether your finding is robust and important enough — that is the researcher's call
 
 ---

@@ -50,8 +50,8 @@ each accepted paper must be covered by a co-author with a **full registration** 
 full rate counts). Student and retired rates do not cover a paper — a student covering one
 must pay a full registration. One full registration covers **at most 4 papers**. A no-show
 without reasons accepted by the program chairs is removed from the proceedings and the
-Archive. The 2027 tiers, fees and cutoffs were not yet published on 2026-12-27 (待核实;
-2026 early-bird closed 15 July and standard 16 August).
+Archive. The 2027 tiers, fees and cutoffs were not yet published on 2026-12-28 (2026
+early-bird closed 15 July and standard 16 August).
 Budget note: the 2027 pages mention no
 article-processing charge and the ISCA Archive is open access, so registration and
 travel are the costs to plan for.

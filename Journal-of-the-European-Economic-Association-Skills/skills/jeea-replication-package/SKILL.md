@@ -20,7 +20,7 @@ JEEA **endorses DCAS — the Data and Code Availability Standard — and applies
 
 ```
 replication/
-  README.md            <- the map: data sources, software/versions, how to run, what each output is
+  README.pdf           <- the map (JEEA asks for a PDF): data sources, software/versions, how to run, what each output is
   data/
     raw/               raw data (read-only) OR access instructions if restricted
     clean/             generated; rebuilt by code
@@ -46,8 +46,9 @@ replication/
 - [ ] Software versions and packages pinned and recorded
 - [ ] Every seed set and reported (simulation / bootstrap / RI)
 - [ ] README maps each output to the script that produces it (paper-matching names)
-- [ ] Restricted data: access instructions + exemption/limited-access request stated at submission
+- [ ] Restricted data: access instructions + exemption/limited-access request stated at submission, in the cover letter
 - [ ] Partial-check scope documented; simplified versions + summary outputs shipped where needed
+- [ ] README exported as **PDF**; JEEA's data checklist filled in
 - [ ] Package ZIP readied for JEEA's online data submission platform and later Zenodo community deposit
 
 ## Anti-patterns

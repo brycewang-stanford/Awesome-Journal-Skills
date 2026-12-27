@@ -7,7 +7,7 @@ description: Use when deciding which jmis-* sub-skill to invoke next, or when se
 
 ## Overview
 
-This is the router. It tells you **which jmis-* skill to use at the current stage** of a manuscript aimed at the *Journal of Management Information Systems* (JMIS) — the Taylor & Francis (Routledge) quarterly founded in 1984 and edited since its founding by **Vladimir Zwass** (Fairleigh Dickinson University). JMIS is one of the IS field's "Senior Scholars' basket" top journals, but it has a distinctive center of gravity: the **management and economics of information systems and technology** — IS strategy and IT business value, e-commerce and digital platforms, IT economics, decision support and business analytics, the economics of security and privacy, and the managerial use of emerging technology. Methodologically it is broad: econometrics on firm/platform data, surveys, experiments, analytical/design-science modeling, and data science.
+This is the router. It tells you **which jmis-* skill to use at the current stage** of a manuscript aimed at the *Journal of Management Information Systems* (JMIS) — the Taylor & Francis (Routledge) quarterly founded in 1984 and edited since its founding by **Vladimir Zwass** (Fairleigh Dickinson University). JMIS is on the AIS Senior Scholars' List of Premier Journals (the former "basket of eight", 11 journals since February 2023), but it has a distinctive center of gravity: the **management and economics of information systems and technology** — IS strategy and IT business value, e-commerce and digital platforms, IT economics, decision support and business analytics, the economics of security and privacy, and the managerial use of emerging technology. Methodologically it is broad: econometrics on firm/platform data, surveys, experiments, analytical/design-science modeling, and data science.
 
 Default assumption: unless the user says otherwise, treat the target as JMIS. Operational tells that you are at JMIS and not a sibling: submission is **by email to the Editor-in-Chief at jmis@fdu.edu** (subject line "JMIS Submission"), *not* through a ScholarOne or Taylor & Francis portal; review is **double-anonymized**; references use **numbered bracketed citations [9] with an alphabetized list** (an IEEE-like numbering, unlike the author-date style of MISQ/ISR); the complete manuscript is capped at **≤50 pages**; the abstract is **≤150 words with no citations**. (检索于 2026-06；以官网为准.)
 
@@ -67,8 +67,8 @@ JMIS spans several research styles, and the binding constraint differs by style.
 
 - **JMIS**: management **and economics** of IS/technology; email-to-EIC submission; double-anonymized; numbered bracketed references; ≤50pp. Distinctive economics-of-IS and e-commerce/platform emphasis (Zwass's IJEC lineage).
 - **MISQ**: basket sibling with a stronger **design-science genre identity** and theory/method conventions; ScholarOne; author-date style — different house norms.
-- **ISR**: INFORMS quarterly, **sociotechnical and intradisciplinary**, behavioral and analytical co-equal; ScholarOne; mandatory ~500-word contribution statement.
-- **JAIS**: AIS flagship, broad IS theory; AIS e-Library submission.
+- **ISR**: INFORMS quarterly, **sociotechnical and intradisciplinary**, behavioral and analytical co-equal; ScholarOne; mandatory cover-letter contribution statement (fewer than 500 words).
+- **JAIS**: AIS flagship, broad IS theory; submission through ScholarOne.
 - **Management Science**: INFORMS, broad management/OR (not IS-specific); charges a submission fee.
 
 ## Anti-patterns

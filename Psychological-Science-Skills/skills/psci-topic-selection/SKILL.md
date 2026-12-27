@@ -25,17 +25,18 @@ A strong Psychological Science paper usually clears all four:
 2. **Robustness.** Adequately powered, with a credible design and analysis; the result should not hinge
    on researcher degrees of freedom (see `psci-study-design`, `psci-data-analysis`).
 3. **Open-science ready.** You can share data and materials (or justify a documented exemption) and,
-   ideally, preregister — these are now **requirements/graded factors**, not extras.
+   ideally, preregister — these are now **requirements or editorial factors**, not extras.
 4. **Fits the format.** The argument can be made with a **≤ 2,000-word** Introduction + Discussion and
    a focused Method/Results. If it needs a sprawling narrative, it is the wrong venue or wrong framing.
 
 ## Manuscript type
 
 - **Research Article** — completed, well-powered empirical study (novel, replication, or extension).
+  Meta-analyses and other evidence syntheses are typically not considered.
 - **Registered Report (Stage 1)** — strong prospective design; reviewed and accepted **before** data,
   which protects against publication bias and is ideal for confirmatory or replication work.
-- **Registered Report with Existing Data** — confirmatory analysis on data you have not yet analyzed
-  for this purpose; declare data provenance honestly.
+- **Registered Report with Existing Data** — confirmatory analysis on existing data you have **not yet
+  had access to** (not merely not yet analyzed); report the bias-control level (4 or 5).
 - **Commentary / Reply** — a brief, focused response to a published paper (≤ 1,000 words).
 
 ## Fit scoring — worked example (illustrative)
@@ -62,7 +63,7 @@ Candidate B (strong): two preregistered studies (N = 240; N = 300),
 |-------------------|-------------|-----|
 | Completed, powered, results in hand | Research Article | standard high-impact empirical slot |
 | Designed but not yet run, confirmatory | Registered Report (Stage 1) | protects against publication bias; strongest credibility |
-| A confirmatory test on un-analyzed existing data | RR with Existing Data | declare provenance honestly |
+| A confirmatory test on existing data you have not accessed | RR with Existing Data | prior access rules this route out |
 | A focused critique of a published paper | Commentary / Reply | brief, bounded (confirm current limit) |
 | A replication of a famous fragile finding | Article or RR | Short Reports / standalone PDRs are retired |
 

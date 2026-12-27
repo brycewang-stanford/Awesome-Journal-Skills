@@ -60,6 +60,9 @@ Length, abstract, keywords, title-page declarations, ORCID, fees, preprints, AI 
 - **https://journals.sagepub.com/doi/full/10.1177/03091325231195984** — 2023 editorial (search rendering):
   review articles and reports in environmental geography pass to the sister journal *Progress in
   Environmental Geography*.
+- **https://doi.org/10.1191/030913297673302122** — Gillian Rose (1997), "Situating knowledges: positionality,
+  reflexivities and other tactics", PiHG 21(3): 305-320; placement confirmed in the publisher's DOI record on
+  2026-12-27.
 - **https://journals.sagepub.com/editorial-board/phg** — PiHG Editorial Board (current editors and board;
   the masthead rotates — confirm the current slate here). A search rendering on 2026-12-27 still showed an
   older slate on this page.
@@ -97,11 +100,16 @@ Length, abstract, keywords, title-page declarations, ORCID, fees, preprints, AI 
 ## Live-check / 待核实 items
 
 - **Where a non-use AI declaration goes**: not stated in what could be read. For actual AI use, Sage's policy asks
-  for disclosure on the title page and within the main manuscript. 待核实.
-- **Open-access APC amount**: open access is optional; no figure was read. 待核实.
+  for disclosure on the title page and within the main manuscript. Two more searches of journals.sagepub.com on
+  2026-12-27 showed only that *published* papers carry the declaration near the end. 待核实.
+- **Open-access APC amount**: open access is optional. Sage's hybrid open-access page (archive snapshot of
+  2026-12-07) says the rate for each title is in its "Sage Choice pricing" 2026 price list; that spreadsheet
+  returned HTTP 403, is not archived, and its search rendering did not reach this title. 待核实.
 - **Search documentation for systematic reviews**: the guidelines state no such requirement; documenting the
   search is this pack's advice, not a PiHG rule.
-- **Desk-rejection rate, time-to-decision**: not stated as fixed numbers. 待核实.
+- **Desk-rejection rate, time-to-decision**: the Submission Guidelines do not state either figure, read 2026-12-27
+  (archive snapshot and search rendering). They say manuscripts may be desk rejected and are reviewed as rapidly as
+  possible.
 
 ## Machine-readable submission rules
 
@@ -130,7 +138,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     "language": {"value": "English", "source": "https://journals.sagepub.com/author-instructions/phg"},
     "submission_fee": {"value": "none; no fee to publish either", "source": "https://journals.sagepub.com/author-instructions/phg"},
     "portal": {"value": "Sage Track (https://mc.manuscriptcentral.com/pihg)", "source": "https://in.sagepub.com/en-in/sas/journal/progress-human-geography"},
-    "apc": {"value": null, "note": "open access is optional via SAGE Choice; no amount is stated on the pages read 2026-12-27"},
+    "apc": {"value": null, "note": "open access is optional via SAGE Choice; the amount is in the Sage Choice 2026 price list, which could not be opened on 2026-12-27"},
     "keywords_max": {"value": null, "note": "the guidelines give only a minimum of 5"}
   }
 }

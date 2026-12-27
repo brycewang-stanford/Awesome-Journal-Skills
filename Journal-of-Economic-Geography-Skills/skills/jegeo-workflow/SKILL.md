@@ -48,7 +48,7 @@ Operational tells that you are at JEG and not a sibling: submission is via **Sch
 6. `jegeo-tables-figures` — maps that argue, not decorate
 7. `jegeo-writing-style` — make it land for economists and geographers at once (intro last)
 8. `jegeo-replication-package` — assemble shareable spatial data + code
-9. `jegeo-referee-strategy` — anticipate the cross-disciplinary referee pair
+9. `jegeo-referee-strategy` — anticipate objections from both disciplines
 10. `jegeo-submission` — ScholarOne preflight + double-anonymous scrub
 11. `jegeo-rebuttal` — after the decision letter
 

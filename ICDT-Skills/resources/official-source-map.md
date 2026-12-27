@@ -22,13 +22,15 @@ same deadlines, format, tracks and anonymity rule, but it gives 6-9 April for IC
 rebuttal dates, no AI-use section and no conflict-of-interest section**. This map follows the event
 site (sources 1, 2), which has all three. The event site loads its pages into a frame; the text
 of source 1 was fetched as `contents/ICDT_CFP.html` on the same host. This replaces the 2026-07-09 pass, which read all of
-these through search renderings. Facts that no official page settles are labeled **待核实**.
+these through search renderings. Facts that the official pages
+do not state are listed as such below.
 
 ## Edition status on 2026-12-27
 
 - **ICDT 2027 is the newest published call.** Both cycles are closed; the second notification was
   due on 1 December 2026.
-- **No ICDT 2028 call was found** (`https://edbticdt2028.github.io/` was HTTP 404). The rules below
+- **No ICDT 2028 call was found**: `https://edbticdt2028.github.io/` was HTTP 404, and the EDBT
+  Association's conference list (source 16) ends with Lille, 6-9 April 2027. The rules below
   are ICDT 2027 rules, for planning only.
 
 > Name-collision warning: several unrelated events also abbreviate to "ICDT" — the SID
@@ -55,6 +57,7 @@ these through search renderings. Facts that no official page settles are labeled
 | 13 | https://databasetheory.org/node/153 | ICDT 2026 Test-of-Time Award call for nominations | 2026-07-09 (search rendering) |
 | 14 | https://cmt3.research.microsoft.com/ICDT2027 | ICDT 2027 submission portal (address confirmed by source 1; the site itself needs a login and was not opened) | 2026-07-09 |
 | 15 | https://easychair.org/cfp/ICDT2026 | ICDT 2026 call mirror used for cross-checking dates | 2026-07-09 |
+| 16 | https://www.edbt.org/ | EDBT Association: next conference is EDBT/ICDT 2027 (Lille); its edition list has no 2028 entry | 2026-12-27 (direct) |
 
 ## Verified 2026/2027 facts used in skills
 
@@ -128,8 +131,8 @@ editions.
 
 - "The first cycle carries a revision option (Accept / Revise / Reject)" -> neither the ICDT 2026 nor
   the ICDT 2027 call has one; Cycle 2 of ICDT 2027 has a rebuttal window (sources 1, 2, 5).
-- "ICDT 2026 dates 24-27 March vs 9-14 March 待核实" -> 24-27 March 2026 (sources 6, 7).
-- "Generative-AI policy 待核实" -> ACM Policy on Authorship applies (source 1).
+- "ICDT 2026 dates 24-27 March vs 9-14 March", left open -> 24-27 March 2026 (sources 6, 7).
+- Generative-AI policy, left open -> ACM Policy on Authorship applies (source 1).
 - "Submission portal: Microsoft CMT" for both years -> CMT for ICDT 2027, EasyChair for ICDT 2026
   (sources 1, 5).
 - "PODS's single annual cycle" -> PODS runs two cycles, with a revision phase (source 10).
@@ -137,12 +140,14 @@ editions.
 - "ORCIDs expected" -> optional (source 8).
 - Added: the conflict-of-interest rule and its desk rejection (source 1).
 
-## Still cycle-volatile (list re-checked 2026-12-27; marked 待核实 where unconfirmed)
+## Not stated on the official pages (read 2026-12-27; recheck each cycle)
 
-- The whole ICDT 2028 cycle: host, dates, chair, portal, and whether a rebuttal runs (**待核实**).
-- The length and form of the ICDT 2027 rebuttal, and whether a changed PDF is accepted (**待核实**;
-  the call gives only the dates).
-- The camera-ready deadline and final page limit (**待核实**; not on the call or the dates page).
+- The whole ICDT 2028 cycle: no host, dates, chair or portal is published (sources 1, 16).
+- The length and form of the ICDT 2027 rebuttal, and whether a changed PDF is accepted: the call and the
+  dates page give only the window, 3-7 November 2026 (sources 1, 2).
+- The ICDT camera-ready deadline and final page limit: neither the call nor the dates page gives them
+  (the camera-ready dates listed there are the EDBT tracks').
+- Any artifact or reproducibility recognition for ICDT papers: the call mentions none (source 1).
 - Any abstract length limit (not stated in the call).
 - The ICDT 2027 best-paper recipients (not announced on the event site as of 2026-12-27).
 

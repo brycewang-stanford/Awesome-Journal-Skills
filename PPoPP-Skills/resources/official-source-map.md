@@ -1,6 +1,7 @@
 # Official Source Map - PPoPP
 
-Access date: 2026-07-09; **re-verified 2026-12-27** (rows dated below).
+Access date: 2026-07-09; **re-verified 2026-12-27** (rows dated below); the 2027 call, dates
+and registration pages **re-verified 2026-12-28**.
 
 This map records the official and cross-check sources used for PPoPP-specific facts in this pack.
 PPoPP is the **ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming**, held
@@ -8,10 +9,10 @@ inside the co-located **HPCA/CGO/PPoPP/CC** week and sponsored by ACM SIGPLAN. I
 submission-round count, page budget, and artifact process are decided per edition. Reopen the current-cycle call, the Important Dates page, the HotCRP deadlines
 page, and the artifact-evaluation page before giving submission-ready advice.
 
-**Edition status, checked 2026-12-27:** the newest published call is **PPoPP 2027** (the 32nd).
+**Edition status, checked 2026-12-28:** the newest published call is **PPoPP 2027** (the 32nd).
 Submission (August 3, 2026), response, notification, and artifact evaluation have passed; the final
-paper is due January 15, 2027. No PPoPP 2028 call was found: `ppopp28.sigplan.org` reset the
-connection, so its absence is not proven. Every rule below is a PPoPP 2027 rule unless labeled.
+paper is due January 15, 2027. No PPoPP 2028 site exists yet: https://conf.researchr.org/home/PPoPP-2028
+returns HTTP 404 and `ppopp28.sigplan.org` does not answer. Every rule below is a PPoPP 2027 rule unless labeled.
 
 ## Access method note
 
@@ -56,6 +57,8 @@ and keep the 2026-07-09 date, when they were read through search-engine renderin
   year and venue, not only a DOI link.
 - **Appendices are not allowed.** Supplementary material (proofs, source code) may be submitted as
   PDF or ZIP and is read at the reviewers' discretion.
+- **Evaluation criteria:** "technical merit and accessibility"; submissions should motivate the problem,
+  compare with existing work, and state contributions precisely (source 1, read 2026-12-28).
 - **Review is double-blind**, with a Program Committee and an Extended Review Committee; conflicts
   follow the SIGPLAN review policy; TPMS may be used. Own work is cited in the third person,
   references are not anonymized, and drafts may be posted on the web and presented in talks. The call
@@ -98,12 +101,13 @@ analogue is the per-edition General/Program Chairs appointed by ACM SIGPLAN. PPo
 conference proceedings papers (ACM DL), not journal articles; the costs are conference registration
 and, without ACM Open coverage, the APC above.
 
-## Still cycle-volatile (verify every year) / 待核实
+## Not published or not stated (state confirmed 2026-12-28; recheck each cycle)
 
-- Everything about **PPoPP 2028**: number of rounds, dates, page budget, venue.
-- Exact **camera-ready page allowance** (whether an extra page is granted): the 2027 call does not say.
-- Any **length limit on the author response**: not stated in the 2027 call; check the HotCRP form.
-- Registration fees and presentation obligations.
+- **PPoPP 2028:** no call, dates, venue or page budget; its researchr page returns HTTP 404.
+- **Registration fees for 2027:** https://ppopp27.sigplan.org/attending/registration is an empty page.
+- The PPoPP 2027 call does **not state** a camera-ready page allowance, a length limit on the author
+  response, or an author-registration or in-person presentation rule (source 1, read 2026-12-28).
+  The decision email and the HotCRP form control those.
 - Removed on 2026-12-27 (now settled): the fall round (none listed for 2027), a separate abstract
   deadline (none), the generative-AI policy, 2027 chairs, appendix policy, and the 2027 acceptance
   figure. The earlier claims of a word-capped rebuttal and a CGO-shared artifact track had no source.
@@ -117,12 +121,13 @@ python3 tools/venue_rules.py --check fails if the two disagree.
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "PPoPP 2027",
-  "verified": "2026-12-27",
+  "verified": "2026-12-28",
   "rules": {
     "main_text_pages_max": {"value": 10, "source": "https://ppopp27.sigplan.org/track/PPoPP-2027-papers", "note": "PPoPP 2027: text and figures, excluding references; appendices are not allowed"},
     "page_limit_includes_references": {"value": false, "source": "https://ppopp27.sigplan.org/track/PPoPP-2027-papers"},
     "abstract_words_max": {"value": 400, "source": "https://ppopp27.sigplan.org/track/PPoPP-2027-papers", "note": "the call asks for an abstract of 100-400 words"},
     "review_mode": {"value": "double-blind", "source": "https://ppopp27.sigplan.org/track/PPoPP-2027-papers"},
+    "blind_acknowledgments": {"value": "ai-disclosure-only", "source": "https://ppopp27.sigplan.org/track/PPoPP-2027-papers", "note": "PPoPP 2027: generative-AI use 'must be fully disclosed in the Acknowledgments section of the paper'; submissions with undisclosed AI content may be desk-rejected"},
     "template": {"value": "ACM acmart with the sigplan option, two columns, 10-point font; captions at least 9 pt, figure and table fonts at least 8 pt; no space squeezing", "source": "https://ppopp27.sigplan.org/track/PPoPP-2027-papers"},
     "file_format": {"value": "PDF, printable on both A4 and US letter", "source": "https://ppopp27.sigplan.org/track/PPoPP-2027-papers"},
     "portal": {"value": "HotCRP (ppopp27-summer.hotcrp.com); PPoPP 2027 closed to submissions on 3 August 2026 and no 2028 call was found", "source": "https://ppopp27.sigplan.org/track/PPoPP-2027-papers"},

@@ -57,30 +57,29 @@ rules and a waiver path exists for confidential data. Practical tooling:
 - One master script (`run_all`) that regenerates **every table, figure, and Monte Carlo number**
 - Record seeds, wall-clock runtime, hardware, and total simulation replications
 - Containerize heavy simulations where helpful (`Docker`); archive on a stable repository
-  (Zenodo, OSF, or the journal's supplementary-material system). **Note: JBES does NOT use the
+  (Zenodo, Dataverse, or the journal's supplementary-material system). **Note: JBES does NOT use the
   JAE Data Archive (that belongs to the Journal of Applied Econometrics, a separate Wiley
-  journal); check live T&F instructions before asserting stricter JBES-specific enforcement.**
+  journal); the 2022 JBES instructions ask that data sets be made available as an online supplement.**
 
 ## 5. Tables, figures & typesetting (methods papers)
 - Simulation tables: `kableExtra`/`modelsummary` (R), `stargazer`, `esttab`/`estout` (Stata),
   `pandas.Styler.to_latex` (Python); report size/power side-by-side across DGPs and sample sizes
 - Figures: size-power curves, coverage plots, empirical-vs-nominal QQ plots, sampling
   distributions; vector output (PDF/EPS); avoid chartjunk
-- Typesetting: LaTeX (TeX Live / MacTeX / Overleaf); confirm current T&F/JBES style on the
-  live author-instruction page before filing
+- Typesetting: LaTeX (TeX Live / MacTeX / Overleaf); 12-point, fully double-spaced, letter-size pages
+  ("article" style in LaTeX), per the ASA Style Guide (April 2025)
 
 ## 6. References & process
-- Reference managers: Zotero, BibTeX/BibLaTeX — set to the journal's required style after the live
-  T&F check
-- Process specifics (submission platform, fee, length limit, review model) are live-page preflight
-  items; confirm on the JBES instructions-for-authors page before relying on them
+- Reference managers: Zotero, BibTeX/BibLaTeX — set to ASA author-date style
+- Process specifics (length, abstract, review model, submission site, fee notice) are in
+  `official-source-map.md` with source dates; read the fee amount on the live JBES page
 
 ## 7. Cautions
 1. **Verify volatile specifics** (fee, length, review model, deposit rules, portal) on the official
    JBES page before filing.
 2. **Match the asymptotics to the DGP** — report Monte Carlo standard errors, not just point
    rejection rates; show where the method breaks (small n, heavy tails, dependence).
-3. **An empirical application is part of scope** — a pure derivation with no application is
-   off-fit for JBES.
+3. **Clear empirical relevance is part of scope**, usually shown in an application — a pure
+   derivation with no empirical motivation is off-fit for JBES.
 4. **Build the reproducible supplement as you go**, not at the end; ASA expects code+data to
    demonstrate the published results.

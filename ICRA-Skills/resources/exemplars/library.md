@@ -89,8 +89,8 @@ Each entry ends with a self-check question to ask of your own draft.
   pp. 6292-6299.**
   Verified: DOI `10.1109/ICRA.2018.8463162`.
   - **Why it is an exemplar:** a learning-method paper that earned its ICRA slot by
-    grounding the RL contribution in robotics tasks (simulated manipulation with a
-    physical-robot demonstration), showing how learning work is framed for a
+    grounding the RL contribution in robotics tasks (multi-step manipulation such
+    as block stacking, evaluated in simulation), showing how learning work is framed for a
     robotics reviewer pool rather than an ML one — the routing question in
     [`../../skills/icra-topic-selection/SKILL.md`](../../skills/icra-topic-selection/SKILL.md).
   - **Self-check:** if your paper is learning-first, does the robotics framing

@@ -16,8 +16,8 @@ June 21-24, 2027**): the FAccT 2027 Call for Papers, Author Guide, and Reviewer 
 facctconference.org home page; the FAccT Blog posts on the 2027 timeline and process changes; and
 the OpenReview FAccT 2027 group, all read directly. FAccT 2026 pages (CFP, committees, CRAFT and
 Doctoral Colloquium calls) were re-read as history; the ACM DL still returned 403, so the FAccT '26
-proceedings DOI was confirmed through Crossref. The full trail, including everything still marked
-待核实, is in [`resources/official-source-map.md`](resources/official-source-map.md).
+proceedings DOI was confirmed through Crossref. The full trail, including the one item still marked
+待核实 (the 2027 Program Chair list), is in [`resources/official-source-map.md`](resources/official-source-map.md).
 
 > Lineage note: the venue was **FAT\*** in 2018-2020 (FAT\* 2018 published in **PMLR vol 81**; FAT\*
 > 2019 was the first ACM DL proceedings) and has been **FAccT** since 2021. The dblp key is still
@@ -84,7 +84,7 @@ of the mistakes made by authors arriving from a pure-ML, HCI, or law background:
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Ten sources with URLs and access dates; verified 2026 facts; the access-method note; the explicit 待核实 list. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Twenty-two sources with URLs and access dates; verified 2027 facts; the access-method note; the open and recheck register. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces plus cross-check sources for when the gateway blocks a direct fetch, and author-side verification passes. |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Five archival-verified FAccT/FAT\* papers across five contribution shapes and disciplines, with self-check questions and a sibling-confusion guard. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional benefits-audit study's abstract and introduction rebuilt to the FAccT arc, before → after. |
@@ -147,8 +147,9 @@ FAccT-Skills/
 
 ## FAccT 2027 anchor facts (cycle snapshot, not permanent rules)
 
-- FAccT 2027 is the **10th** annual conference: **Porto, Portugal**, **June 21-24, 2027**. Abstract
-  registration **27 Oct 2026**; paper **3 Nov 2026** (both passed as of 2026-11-24); first-round
+- FAccT 2027 is the **10th** annual conference: **Hilton Porto Gaia, Vila Nova de
+  Gaia (Porto), Portugal**, **June 21-24, 2027**. Abstract
+  registration **27 Oct 2026**; paper **3 Nov 2026** (both passed); first-round
   decisions (Accept / Revise major or minor / Reject) **22 Dec 2026**; revision + rebuttal
   **28 Jan 2027**; final notification **23 Mar 2027**; camera-ready **TBD**. Program Chairs per the
   CFP: Remi Denton, David Leslie, Aurelia Tamò-Larrieux, Isabel Valera (a blog byline names a
@@ -175,9 +176,9 @@ distinguishable:
    Statement).
 2. **Reported facts** — read only via secondary surfaces and labeled as such (e.g., the FAccT '26
    proceedings DOI, confirmed through Crossref because the ACM DL refuses automated access).
-3. **Unverifiable-at-check-time items** — explicitly marked 待核实 (e.g., the conflicting 2027
-   Program Chair lists, the 2027 camera-ready date, General Chairs, the 2027 CRAFT/Doctoral-Colloquium
-   calls, and any 2027 APC subsidy).
+3. **Open items** — two official pages conflict (the 2027 Program Chair lists, 待核实), or nothing is
+   published as of 2026-12-28 (the 2027 camera-ready date, General Chairs, the 2027
+   CRAFT/Doctoral-Colloquium calls, any 2027 APC subsidy).
 
 If any statement presents class 2 or 3 material in class 1 voice, treat it as a bug and fix it against
 the live official pages.

@@ -1,6 +1,6 @@
 # External Tools - CHI
 
-Access date: 2026-07-08
+Access date: 2026-07-08; CHI 2027 papers, review-process, and publication-ready pages re-read 2026-12-28
 
 Everything in this pack is a snapshot of the CHI 2027 cycle (with CHI 2026 outcome
 data as the historical anchor). Open the live pages below before acting on any date,
@@ -17,7 +17,7 @@ threshold, or form; where the live pages disagree with this pack, the live pages
   Anonymization Policy, CHI Publication Formats, and the publication-ready author
   instructions (all under https://chi2027.acm.org/)
 - Previous cycle (anchor data and outcome reports): https://chi2026.acm.org/
-- Next cycle (announced, no call yet at the 2026-11-24 check): https://chi2028.acm.org/
+- Next cycle (announced, no call yet at the 2026-12-28 check): https://chi2028.acm.org/
 - CHI Steering Committee (standing policies, incl. the ADR rubric):
   https://chi.acm.org/
 - SIGCHI author guides (accessibility, videos):
@@ -57,8 +57,14 @@ Run in this order against the live pages before each milestone:
   tracked-changes resubmission.
 - `pdfinfo` / `pdftotext` (poppler) for metadata and identity-leak sweeps.
 - `ffmpeg` / `ffprobe` for video-figure encoding, caption muxing, and QA.
-- OSF's anonymized-view links (and equivalent anonymous-repository services) for
-  double-blind material sharing.
+- For double-blind sharing: [Anonymous GitHub](https://anonymous.4open.science/) for code
+  (redacts the terms you list in text files; PDFs and images pass unchanged) and
+  [Figshare private links](https://info.figshare.com/user-guide/how-to-use-private-links/)
+  for data and materials (author metadata removed; clean the files yourself).
+- OSF: anonymized view-only links still work for registrations (embargo them during
+  review). No new OSF projects since 2026-11-16; existing ones become read-only after
+  2027-02-19 and get no new anonymous links from then
+  (https://www.cos.io/osf-changes, read 2026-12-28).
 - The shared ML-conference reproducibility kit in this repository (see
   `code/README.md`) for smoke-checking anonymous artifact packages.
 
@@ -68,7 +74,8 @@ Run in this order against the live pages before each milestone:
   CHI has changed review structure, desk-reject criteria, and length policy
   repeatedly in recent years.
 - Do not assume ML-conference conventions apply: CHI has no OpenReview, no separate
-  supplement deadline, no short rebuttal text box, and no posted artifact badges.
+  supplement deadline, no short rebuttal text box, and no described artifact-badge
+  process (the publication-ready page only says supplements inform ACM badging).
 - Do not assume the previous cycle's reviewer-routing scheme survives into the current
   one (CHI 2026 subcommittees → CHI 2027 descriptors).
 - If official surfaces disagree (conference site vs SIGCHI guide vs PCS form), treat

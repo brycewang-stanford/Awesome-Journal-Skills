@@ -14,7 +14,7 @@ description: Use when building or revising the exhibits of a Journal of Health E
 
 ## The JHE exhibit bar
 
-At JHE the **main health-policy estimate should be findable in seconds**, and the exhibits should let a health economist judge both the *magnitude* and the *institutional plausibility* of the result. No JHE rule on significance stars was found in the pages read (待核实), but **standard errors in parentheses are the load-bearing object** and clustering must be stated. Two exhibit duties are specific to this journal: (1) a **descriptive/institutional exhibit** that shows the health setting — the coverage gap, the spending distribution (it is skewed — show it), the policy timeline — so readers trust the variation; and (2) the **identification figure** (event-study leads, RD continuity, first stage) that makes the design visible before the table.
+At JHE the **main health-policy estimate should be findable in seconds**, and the exhibits should let a health economist judge both the *magnitude* and the *institutional plausibility* of the result. JHE states no rule on significance stars (2023 Guide in full, current tables section; read 2026-12-27), but **standard errors in parentheses are the load-bearing object** and clustering must be stated. Two exhibit duties are specific to this journal: (1) a **descriptive/institutional exhibit** that shows the health setting — the coverage gap, the spending distribution (it is skewed — show it), the policy timeline — so readers trust the variation; and (2) the **identification figure** (event-study leads, RD continuity, first stage) that makes the design visible before the table.
 
 | Exhibit | What it must show | Common failure |
 |---------|-------------------|----------------|

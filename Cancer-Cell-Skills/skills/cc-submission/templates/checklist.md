@@ -12,16 +12,16 @@
 
 ## Manuscript files & format
 
-- [ ] Manuscript in required format (DOC/DOCX or PDF), with line and page numbers
+- [ ] Manuscript in required format (DOC/DOCX or PDF), with page numbers (line numbers optional)
 - [ ] Figures at required resolution/format; numbered and cited in order
 - [ ] Supplemental items packaged and referenced in text
-- [ ] Graphical abstract file at required size/resolution (if used)
+- [ ] Graphical abstract file, 1200 × 1200 px at 300 dpi (final files; not needed at initial submission)
 - [ ] Cover letter prepared
-- [ ] Highlights and eTOC blurb included
+- [ ] Highlights and eTOC blurb included (final files; not needed at initial submission)
 
 ## Front matter
 
-- [ ] Summary leads with the discovery; within current word limit; no hype words
+- [ ] Summary leads with the discovery; ≤150 words; no hype words
 - [ ] Summary states orthogonal validation and a calibrated significance line
 - [ ] Highlights are results (not aims/methods), within count and length
 - [ ] eTOC blurb is broad-audience, present tense, accurate
@@ -34,7 +34,7 @@
 - [ ] Cell lines: source, STR authentication, RRID (Cellosaurus); mycoplasma-negative stated
 - [ ] Commonly misidentified lines flagged (ICLAC) and use justified
 - [ ] Organisms/strains, plasmids (Addgene/RRID), software (version + RRID) listed
-- [ ] Lead contact and materials-availability statements present
+- [ ] Resource availability section (main text, between Discussion and Acknowledgments) has lead contact, materials availability, and data and code availability
 
 ## Animal rigor (if applicable)
 
@@ -83,6 +83,7 @@
 - [ ] Competing-interests declaration complete
 - [ ] Funding statement complete
 - [ ] Author contributions (CRediT-style) stated
+- [ ] Generative-AI declaration section after Declaration of interests, if AI was used in writing
 - [ ] All author affiliations correct; corresponding author and ORCIDs set
 
 ## Consistency & portal

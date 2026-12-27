@@ -9,7 +9,7 @@ packages that a demo-culture venue expects.
 
 | Resource | Use it to... |
 | --- | --- |
-| [`official-source-map.md`](official-source-map.md) | Trace every UIST fact in the pack to a primary URL with its 2026-07-08 access date, including the access-method note and the explicit 待核实 list. |
+| [`official-source-map.md`](official-source-map.md) | Trace every UIST fact in the pack to a primary URL with its access date (last re-verified 2026-12-28), including the access-method note and the items to recheck each cycle. |
 | [`external_tools.md`](external_tools.md) | Open the live official surfaces (CFP, Author Guide, PCS, ACM DL, TAPS) and run the five author-side verification passes. |
 | [`exemplars/library.md`](exemplars/library.md) | Benchmark against six DL/dblp-verified UIST papers, 2000-2023, four carrying the Lasting Impact Award — the venue's own definition of its contribution bar. |
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | Watch a fictional haptics-glove abstract and introduction rebuilt from motivation-essay shape into the UIST capability → mechanism → evidence arc. |

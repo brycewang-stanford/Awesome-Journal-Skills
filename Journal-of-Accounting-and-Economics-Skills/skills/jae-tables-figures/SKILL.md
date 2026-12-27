@@ -40,7 +40,7 @@ Keep figures clean, labeled, and grayscale-legible; Elsevier renders single-colu
 
 ## Elsevier house style
 
-JAE follows Elsevier author-date (Harvard) referencing and numbered sections (1, 1.1, 1.1.1). Number tables/figures in citation order, reference each in the text, and keep the in-text discussion interpreting—not merely repeating—the numbers. Remember the manuscript also requires **Highlights** (2-5 bullets, ≤125 characters each) summarizing the findings.
+JAE follows Elsevier author-date (Harvard) referencing and numbered sections (1, 1.1, 1.1.1). Number tables/figures in citation order, reference each in the text, and keep the in-text discussion interpreting—not merely repeating—the numbers. Remember the manuscript also requires **Highlights** (3-5 bullets, ≤85 characters each) summarizing the findings.
 
 ## Execution bridge (StatsPAI / Stata MCP)
 
@@ -90,6 +90,6 @@ Use this as a second-pass capability check. First lock the economic mechanism, a
 【Exhibit list】vars / sample / descriptives / corr / main / mechanism / robustness / figures
 【Each main table note】sample, period, FE, SE clustering, sig. definitions
 【Figures】event-study CARs / DiD dynamics / comparative statics
-【Highlights drafted?】2-5 bullets ≤125 chars
+【Highlights drafted?】3-5 bullets ≤85 chars
 【Next step】jae-writing-style
 ```

@@ -1,6 +1,6 @@
 ---
 name: rof-submission
-description: Use when running a Review of Finance submission preflight for Editorial Express, regular versus Fast-Track fee choice, 60-page cap, 150-word abstract, double-blind anonymity, Chicago references, cover-letter disclosure, and code-sharing exceptions.
+description: Use when running a Review of Finance submission preflight for Editorial Express, regular versus Fast-Track fee choice, 60-page cap, 150-word abstract, double-blind anonymity, consistent references, cover-letter disclosure, and code-sharing exceptions.
 ---
 
 # Review of Finance Submission
@@ -20,6 +20,8 @@ Press. Re-verify volatile figures on the official pages before paying or submitt
   Fast-Track EUR 800 (Fast-Track resubmission EUR 400). Slow-decision refunds: regular EUR 175
   / EUR 150 (members) if a decision takes over 120 days; Fast-Track EUR 550 (decision > 14
   days) or EUR 725 (decision > 120 days).
+- Check that Fast-Track is open: it is unavailable from 7 December 2026 to 11 January 2027, and RoF
+  may treat a Fast-Track submission as regular (refunding the difference) when it has too many.
 - Disclose any AI-tool use in the cover letter and acknowledge it in the manuscript (RoF LLM
   policy, updated 30 October 2026); papers whose methods use LLM/agent outputs must also report
   the model name, version, and access dates. Never leave hidden text or embedded instructions
@@ -31,12 +33,16 @@ Press. Re-verify volatile figures on the official pages before paying or submitt
   1.5-inch top/bottom margins, submitted as a PDF with the first page numbered page 1.
 - Remove author-identifying references, acknowledgements, grants, repository links, and file
   metadata for double-blind review.
-- Check Chicago-style citations and references.
-- Prepare cover-letter disclosures: confirm the paper is not under simultaneous review
-  elsewhere and disclose any prior RoF rejection — either omission triggers desk rejection
-  and a two-year submission ban. Request any code-sharing exception here, at initial
+- Check that citations and references are consistent: RoF accepts any bibliography format at initial
+  submission (its house format applies after conditional acceptance); Chicago is a safe default.
+- Confirm the paper is not under review elsewhere (simultaneous submission means a two-year ban)
+  and was not previously rejected by RoF: rejected papers cannot be resubmitted, and doing so
+  without acknowledging it means desk rejection without refund plus a two-year ban. If the paper
+  is a very different one that is related to a rejected paper, acknowledge that in the cover
+  letter. Request any code-sharing exception here, at initial
   submission, since it cannot be added later.
-- Stage code/data materials and the Data Availability Statement.
+- Stage code/data materials and the Data Availability Statement (the package itself is requested
+  only after acceptance).
 
 See `templates/cover_letter.md` and `templates/checklist.md` for skeletons.
 
@@ -57,16 +63,16 @@ disclosures — make a desk screen the likely outcome.
 | Page count | <=60 total incl. appendices, bibliography, exhibits | appendix tables added after the last count |
 | Abstract | <=150 words with the finding stated | counting keywords or JEL line by mistake |
 | Anonymity | no names, grants, repos; metadata scrubbed | acknowledgement footnote surviving from the working-paper version |
-| Disclosure | prior-RoF-rejection and no-parallel-submission statements present | omission triggers desk rejection plus the two-year ban |
+| Disclosure | not under review elsewhere; not a paper RoF already rejected; any related rejected paper acknowledged | parallel submission or an unacknowledged resubmission draws the two-year ban |
 | AI use | any AI-tool use disclosed in the cover letter and acknowledged in the manuscript; no hidden text | LLM-generated data or prompts used in the method but not reported with model/version/dates |
-| Code policy | proprietary-data exception requested in this cover letter | exception deferred to later (the policy expects it at initial submission) |
+| Code policy | any exception requested in this cover letter (proprietary data alone needs none if a pseudo-dataset and logs are supplied) | exception deferred to later (the policy allows it only at initial submission) |
 | Format | 12-pt minimum, 1.5 spacing, required margins, PDF starting at page 1 | LaTeX class silently compiling at 11-pt |
 
 ## Final-hour sequence
 
 1. Recount pages with the final bibliography and appendices compiled in.
 2. Regenerate the PDF, strip author metadata, and open it on a clean machine to confirm.
-3. Re-read the cover letter for the two disclosure sentences and any code-sharing
+3. Re-read the cover letter for any needed disclosure sentences and any code-sharing
    exception paragraph.
 4. Confirm the Editorial Express account, the fee route (member vs. non-member, regular
    vs. Fast-Track), and payment details.
@@ -77,13 +83,14 @@ disclosures — make a desk screen the likely outcome.
 
 - Anonymized manuscript PDF: the only file referees see — title page without names,
   first page numbered 1, internet-appendix material clearly separated if included.
-- Cover letter to the editor: disclosures (including any AI-tool use), any code-sharing exception, optional context
+- Cover letter to the editor, only when there is something to disclose (RoF: "No cover letter is
+  typically necessary"): disclosures (including any AI-tool use), any code-sharing exception, optional context
   on closely related own work (kept non-identifying in the manuscript itself).
-- Supplementary files where applicable: internet appendix and any pre-staged replication
-  material, packaged for OUP hosting rather than an external archive link (which would
-  break anonymity anyway).
+- Supplementary files where applicable: internet appendix. The replication package is not needed at
+  submission; after acceptance it goes to the Review of Finance Dataverse. Do not link an external
+  archive (it would break anonymity anyway).
 - Fee payment confirmation on the chosen track; for Fast-Track the 14-day clock runs from
-  valid payment, so pay and upload the same day. Confirm the exact upload slots on
+  the later of editor assignment and confirmed payment, so pay and upload the same day. Confirm the exact upload slots on
   Editorial Express and the journal's current author guidelines — interfaces change.
 
 ## Automated preflight (run this first)

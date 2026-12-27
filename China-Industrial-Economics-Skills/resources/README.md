@@ -11,7 +11,7 @@
 | [审稿人异议清单](shared/empirical-methods/reviewer-objection-checklist.md) | 顶刊审稿人按识别策略（DID/IV/RDD/DML/匹配/机制）真实提出的攻击点及预防答法。起表前自检设计。 |
 | [报告规范](shared/empirical-methods/reporting-standards.md) | 现代推断与报告的底线：聚类标准误、弱工具诊断、多重检验校正、DID/RDD 报告、可复现。 |
 | [execution-with-mcp](shared/empirical-methods/execution-with-mcp.md) | **从指导到“已拟合、已审计”的结果。** 把各设计族 / 审稿异议映射到本环境可调用的 StatsPAI / Stata MCP 工具，使本包实证 skill 真正*跑出*现代 DID / 弱工具稳健 CI / 多重检验校正并报告数字（解析/结构/定性工作在该工具链外）。 |
-| [`official-source-map.md`](official-source-map.md) | 该刊的官方事实（费用、字数、盲审、数据政策、参考文献体例），区分 [官]/[经验值]。 |
+| [`official-source-map.md`](official-source-map.md) | 该刊的官方事实（费用、字数、盲审、数据政策、参考文献体例），区分官网直读与待复核。 |
 | [`worked-examples/`](worked-examples/01-introduction.md) | 该刊房风格的引言 before→after 改写示例（示意性、虚构）。 |
 | [`exemplars/library.md`](exemplars/library.md) | 该刊真实、经联网核实的代表作（按方法×主题），附姊妹刊辨析。 |
 

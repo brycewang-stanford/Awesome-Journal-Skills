@@ -9,7 +9,7 @@
 > rather than a long, uncertain one.
 >
 > **Sibling-confusion warning.** ESR is **not** the *American Sociological Review* (ASR, ASA/SAGE), the
-> *American Journal of Sociology* (AJS), *European Societies* (the other ESA-linked journal), the
+> *American Journal of Sociology* (AJS), *European Societies* (the European Sociological Association's journal), the
 > *European Journal of Sociology / Archives Européennes de Sociologie* (Cambridge), *Sociological
 > Methods & Research*, or *Social Forces*. ESR is the **quantitative-sociology flagship of the European
 > Consortium for Sociological Research (ECSR)**, published by OUP.
@@ -126,7 +126,7 @@ article page with volume/issue. When sourcing new exemplars, watch these sibling
 - **American Sociological Review (ASR)** and **American Journal of Sociology (AJS)** — US flagships; many
   "classic" stratification and mobility papers (e.g., Pager's audit work, Brand & Xie on returns to
   college) are in ASR/AJS, **not ESR**. Do not import an ASR exemplar here.
-- **European Societies** — the journal of the European Sociological Association (ESA), Taylor & Francis;
+- **European Societies** — the journal of the European Sociological Association (ESA), MIT Press since 2025 (earlier Taylor & Francis);
   a different venue from ESR despite the similar name.
 - **European Journal of Sociology / Archives Européennes de Sociologie** — Cambridge University Press, a
   more theoretical/historical venue; **not ESR**.

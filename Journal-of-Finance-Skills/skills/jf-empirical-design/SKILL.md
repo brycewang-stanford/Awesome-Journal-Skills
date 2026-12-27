@@ -28,7 +28,7 @@ description: Use when designing or stress-testing an asset-pricing test for a Th
 
 JF asset-pricing referees engage the JF-published canon — **Sharpe (1964) CAPM, Fama–French (1992), Jegadeesh–Titman (1993) momentum, Carhart (1997)** — and expect you to benchmark against the right factors (recall the FF three-factor model is JFE 1993). They also expect:
 - **Errors-in-variables / Shanken correction** on Fama–MacBeth standard errors where betas are estimated.
-- **Multiple-testing discipline**: a new anomaly must survive the "factor zoo" critique (Harvey, Liu & Zhu, JF) — adjusted t-thresholds, not the naive 1.96.
+- **Multiple-testing discipline**: a new anomaly must survive the "factor zoo" critique (Harvey, Liu & Zhu 2016, RFS) — adjusted t-thresholds, not the naive 1.96.
 - **Out-of-sample** evidence for predictability claims, not just in-sample fit.
 - **Economic magnitude** (Sharpe gain, alpha in bps), since JF writes for a general-interest reader.
 - Exhaustive specifications go to the **Internet Appendix** (bundled in the same PDF; see `jf-internet-appendix`), keeping the body within 60 pages.

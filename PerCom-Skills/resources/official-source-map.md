@@ -36,7 +36,7 @@ and are followed.
 | 1 | https://percom.org/wp-content/uploads/2026/09/CFP_PerCom_2027_v3.pdf | PerCom 2027 CFP, current version: extended dates, chairs, presentation modes | 2026-12-27 (direct PDF) |
 | 2 | https://percom.org/call-for-papers/ | PerCom 2027 full call: format, double-blind and desk-reject rules, three TPC members, rebuttal, artifact option, registration rule | 2026-07-09; re-read 2026-12-27 (Internet Archive snapshot of 2026-06-01, before the date extension) |
 | 3 | https://percom2027.hotcrp.com/ | PerCom 2027 HotCRP site; `/deadlines` shows the extended registration and submission cutoffs | 2026-07-09; re-read 2026-12-27 (direct) |
-| 4 | https://percom.org/dates/ | PerCom 2027 dates; camera-ready still shown as "February, 2027 (exact date will be announced)" | 2026-07-09; re-read 2026-12-27 (search rendering only) |
+| 4 | https://percom.org/dates/ | PerCom 2027 dates; camera-ready still shown as "February, 2027 (exact date will be announced)"; artifact submission, feedback, and badge notification dates all "TBA" | 2026-07-09; re-read 2026-12-27 (search rendering only) |
 | 5 | https://percom.org/ | PerCom 2027 home: Goa, India, 8-12 March 2027; 7 December 2026 news item with the camera-ready dates | 2026-07-09; re-read 2026-12-27 (Internet Archive snapshots of 2026-12-04 and 2026-12-20) |
 | 6 | https://percom.org/call-for-artifacts/ | PerCom **2026** Call for Artifacts: badges, extra pages, dates | 2026-12-27 (Internet Archive snapshot of 2026-03-06) |
 | 7 | https://percom.org/camera-ready-preparation/ | PerCom **2026** camera-ready: template options, extra pages, registration ratio | 2026-12-27 (Internet Archive snapshot of 2026-01-30) |
@@ -47,6 +47,7 @@ and are followed.
 | 12 | https://www.ubicomp.org/ubicomp-iswc-2025/imwut_papers/ | Neighboring venue: UbiComp/ISWC and IMWUT | 2026-07-09 (not re-read) |
 | 13 | https://www.hkust-gz.edu.cn/2026/03/21/hkustgz-wins-landmark-awards-at-ieee-percom-2026/ | PerCom 2026 Test of Time Award for LANDMARC (PerCom 2003) | 2026-07-09 (not re-read) |
 | 14 | https://sensys.acm.org/2026/ | IPSN and IoTDI merged into SenSys from the 2026 edition | 2026-12-27 (direct) |
+| 15 | https://conferences.ieeeauthorcenter.ieee.org/author-ethics/guidelines-and-policies/submission-policies/ | IEEE submission policies for conference authors: AI-generated text, figures, images, or code must be disclosed in the acknowledgments section, naming the AI system, the sections, and the level of use; editing and grammar help is exempt, though disclosure is recommended | 2026-12-27 (direct) |
 
 ## Verified 2026/2027 facts used in skills
 
@@ -63,6 +64,10 @@ and are followed.
   pages** of technical content (text, figures, tables, appendices) **plus up to 1 additional page for
   references only** (source 2). The `compsocconf` option and US letter appear in the PerCom 2026
   camera-ready instructions (source 7), not in the 2027 call.
+- **Scope:** the call lists systems and infrastructures, theory and modeling, communication protocols
+  and architectures, battery-less systems, applications, user-level interaction, security and ethics,
+  and intersections with IoT and AI; impact must be shown in pervasive computing and communications
+  applications (source 2 and percom.org's CFP PDF, read 2026-12-28).
 - **Review is double-blind**, with own work cited in the third person. **Posting on arXiv is not a
   violation.** Desk-reject reasons are: incomplete papers; anonymity violations (names, affiliations,
   institutional or funding references, links to external content that reveal identity); formatting
@@ -73,13 +78,17 @@ and are followed.
   consensus (source 2).
 - **Presentation and registration:** accepted papers are posters with either a full ("interactive") or
   a brief ("spotlight") talk. A full registration and in-person presentation are required, or the paper
-  is excluded from the proceedings, IEEE Xplore, and the best-paper award (sources 1, 2).
+  is excluded from the proceedings, IEEE Xplore, and the best-paper award (sources 1, 2). Remote or
+  pre-recorded presentation is considered case by case, only when all authors have special circumstances
+  such as visa or health problems (source 5).
 - **Optional artifact submission:** authors of accepted PerCom 2027 papers may submit an artifact, and
   artifacts count among the best-paper criteria (source 2). The **PerCom 2026** call awarded
   **Artifact-Certified** and **Result-Certified** badges, allowed two extra pages for an Artifacts
   section, and had no bearing on acceptance (source 6).
 - **Camera-ready (PerCom 2026):** at most two extra pages at EUR 150 each; one full registration covers
   two accepted papers; PDF eXpress and IEEE copyright form (source 7).
+- **AI use:** the PerCom 2027 call states no rule, but papers are published by IEEE, whose policy requires
+  AI-generated content to be disclosed in the acknowledgments (source 15).
 - **Chairs (2027):** General Co-Chairs Jiannong Cao and Sandip Chakraborty; **TPC Chair Delphine
   Reinhardt**; TPC Vice-Chairs Franca Delmastro, Dong Ma, and Tristan Braud (sources 1, 2).
 - **Awards:** **Mark Weiser Best Paper Award**; selected papers are invited to a special issue of the
@@ -114,14 +123,16 @@ annual deadline**, a **rebuttal round**, and IEEE Xplore proceedings.
 ## Still cycle-volatile (verify every year)
 
 - Every PerCom 2028 date and rule: no call found as of 2026-12-27.
-- PerCom 2027 camera-ready instructions, artifact-evaluation dates and rules, and registration fees: the live pages could not be
-  read (**待核实**).
-- A **generative-AI policy**, ethics-statement requirement, or open-data requirement: none appears in
-  the PerCom 2027 call text that could be read; the live HTML site could not be searched for a
-  separate policy page (**待核实**).
+- PerCom 2027 camera-ready instructions and registration fees (**待核实**): the live pages answer
+  automated reads with a bot check, the newest archived copies are the PerCom 2026 instructions and an
+  empty registration page, and searches show no 2027 fee (tried 2026-12-27).
+- PerCom 2027 artifact dates: the Dates page says "TBA" (source 4). Recheck each cycle.
+- A PerCom **generative-AI rule**, ethics-statement requirement, or open-data requirement: the PerCom
+  2027 call states none (archived page and CFP PDF, read 2026-12-27). The IEEE AI disclosure rule applies
+  (source 15).
 - Page budget, template options, rebuttal length, and the "weak accept" wording.
 - Acceptance rate: historically reported around **14-15%** by secondary sources; the PerCom 2027
-  figure is **待核实**.
+  figure is **待核实** (no official text found by search; percom.org refuses automated reads).
 
 Settled 2026-12-27: the 2027 chair roster and the existence of an optional artifact track.
 
@@ -147,7 +158,8 @@ python3 tools/venue_rules.py --check fails if the two disagree.
     "supplement_policy": {"value": "appendices count toward the 9 pages; links to external content that reveal the authors' identity are a desk-reject reason", "source": "https://percom.org/call-for-papers/"},
     "abstract_words_max": {"value": null, "note": "not stated in the PerCom 2027 call text read 2026-12-27"},
     "required_statements": {"value": null, "note": "no required statement appears in the PerCom 2027 call text read 2026-12-27; an ethics or open-data statement is community practice only"},
-    "llm_policy": {"value": null, "note": "not checkable: none appears in the PerCom 2027 call text (archived page and CFP PDF), but the live percom.org pages were unreadable on 2026-12-27, so a separate policy page cannot be ruled out"},
+    "llm_policy": {"value": "IEEE policy: AI-generated content (text, figures, images, code) must be disclosed in the acknowledgments section, naming the AI system, the sections and the level of use; editing and grammar help exempt, disclosure recommended", "source": "https://conferences.ieeeauthorcenter.ieee.org/author-ethics/guidelines-and-policies/submission-policies/", "note": "publisher policy; the PerCom 2027 call text itself states no AI rule (read 2026-12-27)"},
+    "conditional_statements": {"value": ["ai_use_disclosure"], "source": "https://conferences.ieeeauthorcenter.ieee.org/author-ethics/guidelines-and-policies/submission-policies/", "note": "only when the article contains AI-generated content; placed in the acknowledgments section"},
     "keywords_required": {"value": null, "note": "not stated in the PerCom 2027 call text read 2026-12-27"},
     "cover_letter": {"value": null, "note": "not mentioned in the PerCom 2027 call text read 2026-12-27"},
     "submission_fee": {"value": null, "note": "not checkable: no fee appears in the call text, and the PerCom 2027 registration page was unreadable on 2026-12-27; accepted papers need a full registration"}

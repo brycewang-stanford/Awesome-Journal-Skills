@@ -15,7 +15,7 @@ description: Use when calibrating expectations and choreography for the Research
 
 ## How Research Policy review actually works
 
-RP runs a **double-blind** process (re-verified 2026-11-24): with no single Editor-in-Chief, each submission goes to a **Handling Editor** matched to its area (innovation systems, science/technology policy, entrepreneurship and innovation, university-industry interactions, R&D management, or innovation methodology), who manages the referees and the decision. Before referees, there is a **desk screen** that tests two things: whether the paper is genuinely innovation studies (the out-of-scope filter for econ/management-only papers) and whether the substantive contribution is plausible. Surviving that, expect a small number of expert referees and the standard reject / major-revision / minor-revision / accept ladder. Treat all timeline numbers as volatile and verify on the live journal pages (待核实).
+RP runs a **double-blind** process (re-verified 2026-11-24): with no single Editor-in-Chief, each submission goes to the **Handling Editor** the authors selected as the best match for its area (innovation systems, science/technology policy, entrepreneurship and innovation, university-industry interactions, R&D management, or innovation methodology), who manages the referees and the decision. Before referees, there is a **desk screen** that tests two things: whether the paper is genuinely innovation studies (the out-of-scope filter for econ/management-only papers) and whether the substantive contribution is plausible. Surviving that, expect a small number of expert referees and the standard reject / major-revision / minor-revision / accept ladder. The journal home reported 24 days from submission to first decision, 111 days to a decision after review and 469 days to acceptance (2026-10-17 archive capture, read 2026-12-28). The official pages disagree on outcomes: the RP FAQ says about half of new submissions are desk-rejected, about 40% of the rest are rejected after review or withdrawn, and just under 10% are published (search rendering 2026-12-28), while the 2024 guide said about one third desk-rejected, one third rejected after review and one third accepted. Recheck each cycle.
 
 ## What RP referees reward vs. punish
 
@@ -49,7 +49,7 @@ RP runs a **double-blind** process (re-verified 2026-11-24): with no single Edit
 - [ ] Article-type choice (full vs. Research Note) is revisited against the contribution's size
 - [ ] Referee points are triaged into must-fix / framing / discretionary before drafting
 - [ ] A sibling-venue decision, if any, is made on substance, not just impact factor
-- [ ] Timeline/odds claims are marked 待核实, not asserted as fixed
+- [ ] Timeline/odds claims carry their source and date, not asserted as fixed
 
 ## Anti-patterns
 

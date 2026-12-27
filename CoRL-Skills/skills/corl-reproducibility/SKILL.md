@@ -81,8 +81,8 @@ outcomes); retrofitting an audit trail after reviews ask for it is impossible.
   text (corl.org author instructions, read 2026-07-08). Plan the public homes of
   artifacts before the October camera-ready deadline, and prefer DOI-stamped
   archives for anything you cite as permanent.
-- No formal reproducibility checklist was verified for the 2026 cycle in this
-  pack (待核实) — but reviewer expectations enforce one informally; use the
+- The CoRL 2026 author instructions mention no reproducibility checklist (read
+  2026-12-28) — but reviewer expectations enforce one informally; use the
   manifest above regardless of what the form requires.
 
 ## Availability statement patterns

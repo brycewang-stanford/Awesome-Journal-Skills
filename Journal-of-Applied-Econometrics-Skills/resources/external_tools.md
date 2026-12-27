@@ -17,7 +17,9 @@ before use.
 
 Archive format rules: every dataset needs a **plain-text ASCII readme**; data should be
 **plain ASCII / CSV** text — proprietary binary formats (Stata `.dta`, SAS datasets) are
-**not** acceptable on their own; ship the **programs** that regenerate every result.
+**not** acceptable on their own. The archive invites programs, and JAE's
+replication page makes any specialized programs a precondition for publication: ship the **programs** that
+regenerate every result.
 
 ## 2. Statistical software and reproducibility tooling
 

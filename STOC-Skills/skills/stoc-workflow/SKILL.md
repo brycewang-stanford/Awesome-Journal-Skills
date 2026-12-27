@@ -80,7 +80,7 @@ broken proof for arriving on time.
    full version by camera-ready; STOC 2027 instead posts the submissions themselves.
 3. Prepare the TheoryFest talk: one theorem, one technique, one open problem;
    rehearse to the announced slot length. Poster/workshop add-ons follow the
-   program announcement (待核实 per cycle).
+   program announcement each cycle.
 4. Register: one author of each accepted paper is expected to register and present.
    If travel restrictions may leave no author able to attend, contact the program chair
    3–4 weeks before the conference (STOC 2027 CFP).

@@ -16,10 +16,11 @@ search-engine renderings of the exact URLs and cross-checked against OpenReview,
 PMLR volume pages, and organizer statements. On **2026-11-24** the author,
 rebuttal, registration, committee and home pages were **re-verified by direct
 fetch**, correcting the deadlines and the conference day split; the full trail —
-including everything still marked 待核实 — lives in
+including the one item still marked 待核实 (2026 author-registration rule and
+fees) — lives in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
-## Where the cycle stands (as of 2026-11-24)
+## Where the cycle stands (as of 2026-12-28)
 
 - **CoRL 2026 has run its full course.** Abstract May 25 and paper May 28, 2026
   (supplementary June 4); reviews and early rejections August 4; the **one-page
@@ -28,8 +29,8 @@ including everything still marked 待核实 — lives in
   edition met in **Austin, Texas — main conference November 9–11, workshops
   November 12, 2026** (all deadlines AoE).
 - **CoRL 2027 is not announced yet**: no location, dates or call on corl.org as
-  of 2026-11-24. Teams starting fresh should plan with the 2026 rules as a
-  labelled prior (a late-May deadline has been the recent pattern); the routing
+  of 2026-12-28. Teams starting fresh should plan with the 2026 rules as a
+  labelled prior (the paper deadline was May 28 in 2026 but April 30 in 2025); the routing
   and workflow skills cover that branch explicitly.
 
 ## What makes CoRL unlike its neighbors
@@ -80,7 +81,7 @@ including everything still marked 待核实 — lives in
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Ten official sources with URLs and access dates, the access-method note, verified vs reported facts, and the 待核实 list. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Sixteen official sources with URLs and access dates, the access-method note, verified vs reported facts, and the open and recheck list. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces plus five verification passes to run each cycle. |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Six PMLR-verified exemplars (Chen in-hand RL, SayCan, RT-2, OpenVLA, VideoMimic, AnyPlace) with misattribution guards and a verification recipe. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional force-aware imitation paper's abstract/introduction, before → after, mapped to the pack's standards. |
@@ -159,9 +160,9 @@ purpose:
    source in the source map (the May 28 deadline, the September 4 notification,
    the 250 MB video cap).
 2. **Reported facts** — read only through secondary or rendering-level
-   provenance and labeled as such (the numeric score scale).
-3. **待核实 items** — unresolved at check time and phrased as questions, never
-   as facts (2026 PMLR volume number, registration rules, CoRL 2027 dates).
+   provenance and labeled as such (the headcount of the first CoRL).
+3. **Open items** — not published yet (2026 PMLR volume number, CoRL 2027 dates) or
+   not readable (2026 author-registration rule and fees, 待核实); never stated as facts.
 
 If any skill statement presents class 2 or 3 material as class 1, treat it as a
 bug and fix it against the live pages.
@@ -172,8 +173,8 @@ bug and fix it against the live pages.
   rules annually — reopen the live year-site before deadline-sensitive advice.
 - The page-accounting rule (what the 8 pages include) and the rebuttal format
   have both changed across CoRL's short history; never carry them forward.
-- Expect corl.org to block automated fetches; use the search-rendering +
-  cross-check method documented in the source map, and record access dates.
+- corl.org has answered direct fetches since 2026-11-24 (it returned 403 in July 2026);
+  read the pages first-hand and record access dates.
 - When adding exemplars, follow the recipe in
   [`resources/exemplars/library.md`](resources/exemplars/library.md) — a PMLR
   URL alone does not prove the venue, and RSS/CoRL misattribution is endemic.

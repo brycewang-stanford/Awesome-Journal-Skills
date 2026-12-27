@@ -1,6 +1,6 @@
 ---
 name: jme-writing-style
-description: Use when applying Journal of Monetary Economics (JME) house style — the 100-word abstract that may not begin with "This paper" or "We", author-date references with journal titles spelled out, double-spaced 12-point formatting with line numbers, footnotes not endnotes, up to five keywords, and at least one JEL code.
+description: Use when applying Journal of Monetary Economics (JME) house style — an abstract drafted to 100 words (Guide cap 250) that does not begin with "This paper" or "We", author-date references, double-spaced 12-point formatting with line numbers, footnotes not endnotes, up to five keywords, and at least one JEL code.
 ---
 
 # JME House Style (jme-writing-style)
@@ -8,17 +8,18 @@ description: Use when applying Journal of Monetary Economics (JME) house style �
 ## When to trigger
 
 - The abstract is over 100 words or begins with "This paper" / "We"
-- References are numbered or use abbreviated journal titles
+- References are numbered, inconsistent, or missing required elements
 - You are unsure of the manuscript formatting JME requires at submission
 - Final polish before the Editorial Manager preflight
 
-## Implementing JME style (verified specifics)
+## Implementing JME style (sources noted per item)
 
-- **Abstract**: **no more than 100 words**, and it **must not start with "This paper" or "We."** Open with the finding or the question instead. (Source status, 2026-11-24: this is the JME style checklist, whose jmeonline.org host is now offline; the current Elsevier Guide for Authors caps abstracts at 250 words. Writing to 100 satisfies both.)
-- **References**: **author-date** style ("Smith (1992) reported that..."; "(e.g., Smith et al., 1969)"). **Journal titles are spelled out in full — never abbreviated.** The **reference list appears after appendices but before tables and figures.**
-- **Formatting**: manuscripts **double-spaced, 12-point type, 1-inch margins**, with **line numbers** on both submissions and final manuscripts.
-- **Notes**: use **footnotes**, numbered consecutively with **superscript Arabic numerals — not endnotes.**
-- **Keywords / classification**: up to **five keywords** and **at least one JEL (Journal of Economic Literature) classification code** are required by the JME style checklist (the Elsevier Guide allows 1-7 keywords; five or fewer satisfies both).
+- **Abstract**: the current Elsevier Guide allows **at most 250 words** (read 2026-12-27). Draft to **100 words** and do **not** start with "This paper" or "We": that is the older JME style checklist, whose jmeonline.org host is offline, and it satisfies both. Open with the finding or the question instead.
+- **References**: **author-date** style ("Smith (1992) reported that..."; "(e.g., Smith et al., 1969)"). The current Guide accepts **any consistent style at submission**, applies the journal style at proof, and abbreviates journal names per the LTWA (search-engine rendering read 2026-12-28); the older checklist's rule that titles be spelled out in full is superseded. JME **does not publish appendices**: move them to supplementary material. Place **figures and tables in the text near their first mention**, not at the back ([For Authors](https://sites.google.com/view/journal-of-monetary-economics/for-authors), read 2026-12-27).
+- **Formatting**: manuscripts **double-spaced, 12-point type, 1-inch margins**, with **line numbers** (the line-number rule comes from the older JME style checklist; the current For Authors page does not repeat it).
+- **Notes**: use **footnotes**, numbered consecutively with **superscript Arabic numerals — not endnotes** (older JME style checklist).
+- **Keywords / classification**: up to **five keywords** and **at least one JEL (Journal of Economic Literature) classification code** per the older JME style checklist. The current Guide asks for **1-7 keywords**, so five or fewer satisfies both. The December 2023 Guide asked for up to 6 JEL codes; the current JEL wording is 待核实 (that section did not surface on 2026-12-27).
+- **Highlights** (required at submission): a separate editable file with "highlights" in its name, **3 to 5 bullets of at most 85 characters** each.
 - **Tables and figures**: numbered consecutively with Arabic numerals.
 - **Length**: accepted papers must not exceed **40 pages** of text/references/footnotes, with no more than **10 tables and figures** combined (online supplements exempt) — write to that target.
 - **AI declaration**: include a declaration of any use of generative AI in manuscript preparation, per Elsevier policy.
@@ -36,9 +37,9 @@ JME readers are macroeconomists and central bankers. The intro should state the 
 
 ## Checklist
 
-- [ ] Abstract ≤ 100 words and does **not** begin with "This paper" or "We"
-- [ ] References author-date; journal titles spelled out in full
-- [ ] Reference list after appendices, before tables/figures
+- [ ] Abstract drafted to ≤ 100 words (Guide cap 250) and does **not** begin with "This paper" or "We"
+- [ ] References author-date, one consistent style, all required elements present
+- [ ] Figures and tables placed near first mention; appendices moved to supplementary material
 - [ ] Double-spaced, 12-point, 1-inch margins, **line numbers** on
 - [ ] Footnotes (superscript Arabic), not endnotes
 - [ ] Up to five keywords and ≥ one JEL code
@@ -58,7 +59,7 @@ Treat this skill as an executable review pass, not a prose hint. First lock the 
 
 ```
 【Abstract】word count + first word (≤100, not "This paper"/"We")? Y/N
-【References】author-date, full journal titles? Y/N
+【References】author-date, consistent and complete? Y/N
 【Formatting】double-spaced 12pt, line numbers, footnotes? Y/N
 【Keywords/JEL】≤5 keywords + ≥1 JEL code? Y/N
 【AI declaration】present if used? Y/N

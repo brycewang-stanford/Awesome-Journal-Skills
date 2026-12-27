@@ -20,7 +20,7 @@ ARPsych is run by its **Editor**, Susan T. Fiske (Annual Reviews page archived 2
 
 | Lever | How to manage it |
 |-------|------------------|
-| **Assigned length** | It is in the invitation and includes figures/tables; keep to it. If the topic truly needs more, negotiate *early*, not at delivery (检索于 2026-06；以官网为准) |
+| **Assigned length** | It is in the invitation and includes figures/tables; keep to it. If the topic truly needs more, negotiate *early*, not at delivery (检索于 2026-12-27；以官网为准) |
 | **Due date** | Annual volumes are scheduled; a late review can slip a whole year. Calendar backward from the production deadline |
 | **Scope boundary** | Confirm with the Editor what neighboring commissioned reviews cover, to avoid overlap or gaps |
 | **Balance concerns** | If the topic is contested, signal early how you will cover rival camps even-handedly |

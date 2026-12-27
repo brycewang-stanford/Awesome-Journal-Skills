@@ -9,7 +9,7 @@ The orchestrator for a Journal of Educational Psychology (JEP) submission. JEP i
 outlet for **original, primary psychological research on learning and instruction across all ages**.
 Its defining features are **masked review**, an **educational-relevance bar** (the result must matter
 for real learners in real settings), and a credibility regime built on **APA 7th**, **JARS reporting
-standards**, and a required **Transparency and Openness** subsection — the router makes sure each is
+standards** (encouraged), and a required **Transparency and Openness** subsection — the router makes sure each is
 handled from the start, then sends you to the matching skill.
 
 ## When to trigger
@@ -25,7 +25,7 @@ handled from the start, then sends you to the matching skill.
 |-----------|------|-----------|
 | Completed experiment / field trial / longitudinal study | **Primary empirical article** | main pipeline below |
 | Several studies building one cumulative claim | **Multi-study article** | each study must add inference, not repeat |
-| Cluster-randomized / classroom intervention, not yet run | **Prospective field trial** | pull `jedpsych-study-design` + `jedpsych-review-process` forward; consider preregistration |
+| Cluster-randomized / classroom intervention, not yet run | **Prospective field trial** | pull `jedpsych-study-design` + `jedpsych-review-process` forward; consider preregistration or a **Registered Report** (JEP invites them) |
 | Exceptionally important synthesis | **Meta-analysis** | follow APA MARS; `jedpsych-data-analysis` (meta route) |
 | Reliability/validity of one test | **Usually out of scope** | JEP does not typically publish single-instrument validation |
 

@@ -33,14 +33,14 @@ own house style** (not the ASA Style Guide). Verify volatile items on the live p
   assignment is handled by a **Manuscript Assignment Board of Assistant Editors supervised by
   graduate-student Associate Editors** who study the blinded manuscript to set substantive area/method.
 - **Submission fee:** **$30** per new submission; **waived for graduate students submitting as sole
-  authors** (proof of status may be requested). Confirm the current amount and waiver workflow on the
+  authors** (proof of status may be requested). The editorial office sends payment details after submission. Confirm the current amount and waiver workflow on the
   official page.
 - **Abstract:** **~150 words** (as close to 150 as possible); must state the question/puzzle, identify
   the data, and indicate findings. **No abstract → not sent to reviewers.**
 - **Length:** **no fixed word cap**; be concise (referees may need more time over ~18,000 words).
   A **word count including text, notes, and references must be included in the cover letter**
   (re-verified 2026-11-24). Live-check current guidance before upload.
-- **Style:** **AJS's own author-date house style** (name + year; "et al." for 3+); **NOT the ASA Style
+- **Style:** **AJS's own author-date house style** (name + year; three authors in full at first mention, "et al." for 4+); **NOT the ASA Style
   Guide**. Notes start at "1"; acknowledgment note on the cover sheet with an asterisk; footnotes or
   endnotes both fine.
 - **Figures:** **alt text required for every figure** at submission, with the captions.
@@ -51,7 +51,7 @@ own house style** (not the ASA Style Guide). Verify volatile items on the live p
 ### Fee & files
 - [ ] $30 submission fee ready (or sole-author grad-student waiver + proof of status)
 - [ ] Manuscript file (Word/PDF/LaTeX) **with no cover page inside it**
-- [ ] **Separate cover page** file (names, affiliations, acknowledgments)
+- [ ] **Separate cover page** file (names, affiliations, acknowledgment note)
 - [ ] Cover letter states the word count (text + notes + references)
 
 ### Anonymity (double-blind)
@@ -63,8 +63,9 @@ own house style** (not the ASA Style Guide). Verify volatile items on the live p
 - [ ] Abstract present, ~150 words, states question + data + findings
 - [ ] AJS house-style citations/notes/references (NOT ASA Style Guide)
 - [ ] Serif ≥11 pt, double-spaced, ≥1-in margins
-- [ ] Post-text sections in order: notes, references, tables, figures, appendices
+- [ ] Sections in order: abstract, text, references, notes (if endnotes), tables, figures
 - [ ] Alt text for every figure, with captions
+- [ ] Numerical paper: statement on whether data can be shared; if code will not be shared, explain why now
 - [ ] Originality statement prepared if the paper overlaps prior work
 - [ ] Not under review elsewhere (concurrent submission violates Press ethics)
 
@@ -77,7 +78,7 @@ Recurring pre-review failures specific to AJS's portal and double-blind model. C
 | Cover page or identifying metadata left in the file | separate cover page; strip document properties and tracked comments |
 | Formatted to ASA Style Guide | convert to AJS author-date house style |
 | No abstract | add ~150 words: question + data + findings |
-| Fee unpaid / wrong waiver assumption | pay $30, or claim sole-author grad waiver only if eligible |
+| Fee unpaid / wrong waiver assumption | pay $30 when the office contacts you, or claim sole-author grad waiver only if eligible |
 | Prejected pre-review (opinion piece, current-event take, or no dialogue with current sociology) | frame original sociological research in explicit dialogue with current literature |
 
 ## Calibration (AJS-specific posture, hedged)
@@ -117,7 +118,7 @@ it lists as *not checked* still needs the manual items below.
 ## Output format
 
 ```
-【Fee】$30 paid or sole-author grad waiver (+proof)? [Y/N]
+【Fee】$30 ready or sole-author grad waiver (+proof)? [Y/N]
 【Files】manuscript clean of cover page + separate cover page file? [Y/N]
 【Anonymized】text + self-refs + file metadata clean? [Y/N]
 【Abstract】~150 words, states question/data/findings? [Y/N]

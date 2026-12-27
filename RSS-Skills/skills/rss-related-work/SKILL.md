@@ -34,6 +34,8 @@ Rewrite tour-style paragraphs into claim-anchored contrasts:
 
 One contrast sentence per nearest neighbor; the neighbor set is usually 3-5 papers,
 not 30. Everything else earns at most a grouped citation.
+RSS 2027 sets two levels: Stage 1 cites only literature directly tied to the problem and novelty;
+the Stage 2 paper must carry a complete, comprehensive related work section.
 
 ## arXiv concurrency in a fast field
 
@@ -55,7 +57,7 @@ neighbors:
   your exact rig, in a sentence that only makes sense if it is yours, de-anonymizes
   as surely as a name. Describe hardware provenance generically at submission and
   restore attribution at camera-ready.
-- Unpublished own work needed for the argument: include as anonymized supplement,
+- Unpublished own work needed for the argument: include as anonymized supplement (Stage 2 only),
   not as a citation to a findable preprint.
 
 ## Coverage protocol (an hour, well spent)
@@ -91,7 +93,7 @@ A repeatable sweep that catches the misses reviewers catch:
   and declare rather than gamble — workshop archival status varies.
 - Same-cycle submissions to sibling venues with shared content are the routing
   hazard of the packed robotics calendar (`rss-workflow`); resolve before, not after,
-  the abstract deadline.
+  the Stage 1 deadline.
 
 ## Vignette: positioning a contact-rich manipulation claim
 

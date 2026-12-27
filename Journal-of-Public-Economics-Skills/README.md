@@ -27,10 +27,10 @@ JPubE imposes constraints that differ materially from a free generalist top-5 or
 | Premium on | A policy-relevant parameter + a welfare interpretation | A bare coefficient with no welfare payoff reads as thin |
 | Identification bar | Bunching / RKD / RDD / reform DID / policy IV, design visible | OLS + controls is desk-vulnerable |
 | Review model | **Single anonymized** (reviewers hidden; **authors known**), ≥ 2 reviewers | Do not strip your name expecting blind review |
-| Submission fee | **US$165** (US$82.50 student; waived on Elsevier transfer) | Budget for it — unlike free generalist journals |
+| Submission fee | **USD 250** (student discount; waived on Elsevier transfer) | Budget for it — unlike free generalist journals |
 | Abstract | **250 words** maximum | A 300-word abstract is off-template |
 | Short paper track | **≤ 6,000 words**, up to **five exhibits** | A focused result can use the expedited track |
-| References | Author-date (name-and-year) | Numbered/footnote styles read as off-template |
+| References | Any consistent style at submission; journal style is author-date (name-and-year) | Author-date saves rework; Elsevier applies it at proof stage |
 | Source files | Editable Word (single-column) or LaTeX `.tex` (double-column LaTeX-only) | A PDF-only submission is non-compliant |
 | Research data | Elsevier **Option C**: deposit/cite/link data or explain why data cannot be shared | Restricted public data need a precise access statement |
 | Preprint | Optional **SSRN** posting at submission, no effect on outcome | A free dissemination option, not a strategic lever |
@@ -113,7 +113,7 @@ jpube-rebuttal
 | `jpube-writing-style` | 250-word abstract, author-date, welfare translation |
 | `jpube-replication-and-data-policy` | Elsevier research-data framework + reproducible package |
 | `jpube-review-process` | Single-anonymized review, Editorial Manager, SSRN, appeals |
-| `jpube-submission` | Editorial Manager preflight + US$165 fee |
+| `jpube-submission` | Editorial Manager preflight + USD 250 fee |
 | `jpube-rebuttal` | Revision response-letter and one-appeal strategy |
 
 ### Resources

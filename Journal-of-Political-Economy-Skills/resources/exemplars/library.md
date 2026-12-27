@@ -112,8 +112,7 @@ the venue — most are *not* JPE. They are listed only as guardrails against the
 misattribution that the `jpe-literature-positioning` skill warns about:
 
 - **Becker, "A Theory of the Allocation of Time" (1965)** — verified to be in *The Economic Journal*
-  75(299):493–517 (DOI `10.2307/2228949`), **not JPE**. Frequently cited as "JPE 1965" (including in some
-  of this pack's own skill prose); the venue is *The Economic Journal*. Becker's *JPE* antecedents that
+  75(299):493–517 (DOI `10.2307/2228949`), **not JPE**. Frequently cited as "JPE 1965"; the venue is *The Economic Journal*. Becker's *JPE* antecedents that
   *are* verified above are "Crime and Punishment" (1968) and the work in this list — cite those when you
   want the JPE lineage.
 - **Acemoglu, Johnson & Robinson, "The Colonial Origins of Comparative Development" (2001)** — *American

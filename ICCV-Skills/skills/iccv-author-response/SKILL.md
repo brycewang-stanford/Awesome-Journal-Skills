@@ -108,8 +108,8 @@ vanishes from the paper is remembered by exactly the people who requested it.
 
 ## Reverify each cycle
 
-- The ICCV 2027 rebuttal length, template and link rules — 待核实 until the Author
-  Guidelines are posted (the window, May 5-12 AoE, is published).
+- The ICCV 2027 rebuttal length, template and link rules — not published until the Author
+  Guidelines are posted (checked 2026-12-28; the window, May 5-12 AoE, is published).
 - Template location in the current author kit.
 - Whether any interactive discussion with reviewers exists (2025 was one PDF, no
   back-and-forth).

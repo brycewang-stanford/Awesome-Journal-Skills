@@ -14,7 +14,7 @@ description: Use when articulating and differentiating the theoretical contribut
 
 ## The AMR contribution bar
 
-AMR seeks "novel, insightful, and carefully crafted conceptual articles that challenge
+AMR seeks "novel, insightful and carefully crafted conceptual articles that challenge
 conventional wisdom." Whetten's classic AMR editorial, "What Constitutes a Theoretical
 Contribution?" (1989, DOI 10.5465/amr.1989.4308371), is the rubric: a complete contribution
 specifies the **What** (constructs), **How** (relationships), **Why** (the underlying logic),
@@ -36,14 +36,14 @@ after it, theory can X" is not yet a contribution.
 
 ## Differentiation: contribution vs. prior work
 
-The single most common AMR rejection reason is "contribution not differentiated from prior
+A common AMR rejection reason (experience, not an AOM statistic) is "contribution not differentiated from prior
 work." Defend against it explicitly:
 
 - **Name the closest prior theory** and state, concretely, how yours differs — not "we go
   further" but *in what specific respect*.
 - **Distinguish from relabeling**: if a reviewer could map your construct one-to-one onto
   an existing one, you have a synonym, not a contribution (cf. Suddaby on construct clarity,
-  AMR 2010, DOI 10.5465/amr.2010.0419).
+  AMR 2010, DOI 10.5465/amr.35.3.zok346).
 - **Distinguish from incremental moderation**: "we add a moderator" is usually an empirical
   contribution, not a theoretical one. AMR wants a change in the *theory*, not a new
   contingency to test.

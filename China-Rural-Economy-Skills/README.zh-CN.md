@@ -5,7 +5,7 @@
 </p>
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
-[![Journal](https://img.shields.io/badge/期刊-中国农村经济-c0392b)](https://www.cssn.cn/)
+[![Journal](https://img.shields.io/badge/期刊-中国农村经济-c0392b)](https://zgncjj.ajcass.com/)
 [![Index](https://img.shields.io/badge/索引-CSSCI-1f6feb)](https://www.cssn.cn/)
 [![Workflow](https://img.shields.io/badge/工作流-识别+机制+异质性-blue)](skills/cre-workflow)
 [![Claude Code](https://img.shields.io/badge/agent-Claude%20Code-cc785c)](https://github.com/anthropics/claude-code)
@@ -20,7 +20,7 @@
 
 ## 为什么要为《中国农村经济》单独做一套 Skills？
 
-《中国农村经济》的约束维度与综合性经济学期刊**显著不同**：
+《中国农村经济》的约束维度与综合性经济学期刊**显著不同**（除注明官网者外，下表为本包经验判断）：
 
 | 维度       | 《中国农村经济》要求             | 隐含含义                                          |
 |----------|-----------------------|---------------------------------------------|
@@ -120,7 +120,7 @@ cre-rebuttal
 ### 附属资源
 
 - [`skills/cre-submission/templates/manuscript_template.md`](skills/cre-submission/templates/manuscript_template.md) —— 稿件结构骨架（中英摘要、变量定义表、参考文献格式）
-- [`skills/cre-submission/templates/checklist.md`](skills/cre-submission/templates/checklist.md) —— 投稿前 8 类自检清单
+- [`skills/cre-submission/templates/checklist.md`](skills/cre-submission/templates/checklist.md) —— 投稿前 9 类自检清单
 - [`resources/external_tools.md`](resources/external_tools.md) —— 三农数据资源（CFPS / CHFS / CLDS / 农村固定观察点 / 农业农村部统计等）+ Stata / R / Python 包速查
 
 ---

@@ -12,8 +12,8 @@ registration page, copyright instructions, and presentation rules before advisin
 
 - Replace anonymous placeholders with full authors, affiliations, acknowledgements, funding,
   and approved contribution statements if the current kit permits them.
-- Confirm that accepted-paper author order may be changed only within current rules; IJCAI
-  cycles commonly forbid adding or removing authors after the author-information deadline.
+- Check the author list. IJCAI 2027 lets authors be reordered during the camera-ready period, but
+  not added or removed after the author-information deadline (submission-process page).
 - Rebuild in the current IJCAI style without margin, font, spacing, or bibliography hacks.
 - Ensure ethics, limitations, reproducibility, data, and artifact statements match what was
   promised at submission and in the response.
@@ -25,8 +25,11 @@ registration page, copyright instructions, and presentation rules before advisin
   Camera-ready is due May 7, 2027 for the main track; AI4Science May 24, AI for Social Good
   May 28, AI and Health and AI, the Arts and Creativity June 1, 2027 (23:59 AoE).
 - Keep the Use of AI statement in the final version, switch line numbers off, and look up the
-  final page allowance in the acceptance notification and at proceedings.ijcai.org/info (the site's
-  certificate had expired when checked on 2026-12-27) rather than assuming 7+2.
+  final page allowance in the acceptance notification and at proceedings.ijcai.org/info (the site
+  could not be read directly on 2026-12-27) rather than assuming 7+2. For IJCAI 2026 that page
+  allowed up to 2 extra pages at USD 300 each and did not publish supplementary material
+  ([Wayback snapshot, 12 August 2026](https://web.archive.org/web/20260812105445/https://proceedings.ijcai.org/info));
+  no 2027 figure is published yet.
 - Release code/data only after checking anonymity no longer matters, licenses are valid, and
   promised artifacts are ready.
 
@@ -98,8 +101,8 @@ artifact matches what reviewers saw.
 - "Final PDF still says anonymous." Replace every blind placeholder before upload; chairs may
   reject non-compliant camera-ready files.
 - "Author list changed." Revert to the locked set; obtain chair approval before any exception.
-- "Formatting was altered to fit." Restore the official style and move overflow to the
-  appendix, since proceedings consistency is enforced.
+- "Formatting was altered to fit." Restore the official style and cut to the page allowance.
+  Do not count on an appendix: the 2026 proceedings did not publish supplementary material.
 
 ## Output format
 

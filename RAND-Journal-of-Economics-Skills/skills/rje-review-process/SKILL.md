@@ -16,7 +16,7 @@ description: Use to understand and plan around The RAND Journal of Economics (RJ
 RJE uses an **editor-screened, then two-anonymous-referee** model (source: rje.org/submissions.html):
 
 1. **Editor screen.** Each manuscript is first assigned to an Editor on the Board of Editors who **quickly reviews it and may desk-reject** before any refereeing. The current **Editor-in-Chief is Craig Bond (RAND)**; handling Editors include IO specialists such as Gary Biglaiser, Ying Fan, Alessandro Gavazza, Jean-François Houde, Julian Wright, and Jidong Zhou. Because the front screen is explicit and fast, the **first page of the article and the cover letter must make the IO contribution legible immediately**.
-2. **Two anonymous referees.** Manuscripts that survive the screen go to **two referees who are anonymous to authors**. (Whether author identity is concealed from referees — single vs double blind — is **待核实**; do not assume double-blind.)
+2. **Two anonymous referees.** Manuscripts that survive the screen go to **two referees who are anonymous to authors**. Review is **single anonymized** ([Wiley Journal Finder](https://www.wiley.com/en-gb/journal-finder/journal/rand), read 2026-12-28), so referees can see who the authors are.
 3. **Handling Editor decision.** The handling Editor reads the reports and the article and issues the decision (reject / R&R / rare accept).
 
 ## What clears the screen at the IO flagship
@@ -54,13 +54,13 @@ Framed this way, desk-reject risk is low; the same content with a methods-first 
 
 - The two anonymous referees apply IO field norms: they probe identification of structural primitives, conduct assumptions, and counterfactual credibility.
 - The handling Editor synthesizes the reports and weights them — the decision letter, not any single report, is the binding document for any revision.
-- Anonymity of referees to authors is confirmed; whether author identity is concealed from referees is unconfirmed — confirm against the journal's current author guidelines rather than assuming double-blind.
+- Referees are anonymous to authors, but authors are not anonymous to referees (single anonymized). Do not blind the manuscript.
 
 ## Anti-patterns
 
 - Treating RJE like a general-interest journal and burying the IO hook
 - Assuming a slow, multi-reviewer process — RJE leans on a **fast editor screen + two referees**
-- Asserting the review is double-blind and writing the article around that (待核实)
+- Treating the review as double-blind and stripping author identity from the article
 - A defensive, sprawling cover letter the screening Editor cannot skim
 
 ## Output format

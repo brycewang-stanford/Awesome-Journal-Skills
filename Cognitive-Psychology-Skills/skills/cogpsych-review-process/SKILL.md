@@ -17,14 +17,14 @@ the common rejection reasons. Confirm the current process on the official page (
 - Interpreting a decision letter and setting expectations
 - Deciding how to fit a long, model-driven program to a demanding review
 
-## How review works (typical Elsevier journal pattern)
+## How review works
 
-1. **Editorial triage.** A handling editor assesses theoretical impact, scope, and fit; thin,
-   single-effect, or atheoretical submissions may be **rejected without external review** at this
+1. **Editorial triage.** The editor first screens for suitability (guide for authors): expect
+   a read of theoretical impact, scope, and fit; thin, single-effect, or atheoretical submissions may be **rejected without external review** at this
    long-form, model-driven venue.
-2. **Expert peer review.** Typically multiple referees with cognitive-modeling and experimental
-   expertise. Expect detailed scrutiny of model specification, identifiability/recovery, model
-   comparison, experimental confounds, and the strength of the inference.
+2. **Expert peer review.** Single-anonymized; suitable papers typically go to at least two reviewers, and
+   editors decide (guide for authors). Expect cognitive-modeling and experimental
+   expertise, and detailed scrutiny of model specification, identifiability/recovery, model comparison, experimental confounds, and the strength of the inference.
 3. **Reproducibility is checked.** Reviewers may attempt to run model/analysis code; fits that don't
    regenerate, or undocumented model choices, weaken the paper (see
    `cogpsych-open-science-and-transparency`).
@@ -32,8 +32,8 @@ the common rejection reasons. Confirm the current process on the official page (
    often go through **substantial, sometimes multiple, revision rounds** — added experiments, recovery
    analyses, or model comparisons are common requests.
 
-> Verify the review model (single- vs. double-anonymized), referee count, and timelines on the journal's
-> current guide for authors — these are volatile (检索于 2026-06；以官网为准).
+> Steps 3–4 describe common practice, not stated policy. Review model and reviewer minimum were re-confirmed
+> 2026-11-24 (search rendering); recheck the current guide for authors (以官网为准).
 
 ## Shape the paper to pass
 
@@ -45,7 +45,7 @@ the common rejection reasons. Confirm the current process on the official page (
 
 ## Desk-reject and decline-without-review patterns
 
-The long-form, model-driven identity means many submissions never reach external review. Recognize these
+The long-form, model-driven identity means a wrong-shaped submission may not reach external review. Recognize these
 shapes and pre-empt them:
 
 | Pattern an editor sees | Likely outcome | Pre-empt it by |

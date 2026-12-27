@@ -15,10 +15,10 @@ Agent skill stack for manuscripts targeted at the **Journal of Business & Econom
 
 This repository is opinionated. It is **not** a generic econometrics-writing toolbox. It is a **JBES-specific** stack built around the journal's defining demand — **methods with empirics**: a new or improved statistical/econometric method (machine-learning and data-science adaptations and computational improvements explicitly welcomed) that carries **clear empirical relevance** and usually a **substantive empirical application**. Pure theory without empirical motivation, or pure applications without methodological novelty, are off-scope.
 
-> **Check live T&F instructions before filing.** The source map was refreshed on 2026-06-20. The pack
-> hard-codes stable official facts (scope, ASA ownership, current Joint Editors, and ASA reproducibility
-> expectations) but does **not** hard-code submission platform, fee, length/abstract limits, review model,
-> or formatting rules that require the live T&F author-instruction page.
+> **Check live T&F instructions before filing.** The source map was last verified on 2026-12-27. The live
+> T&F page refuses automated reads, so the submission rules here (35 pages, 200-word abstract,
+> double-anonymous review) come from a 2022 archive snapshot of the JBES instructions and the April 2025
+> ASA Style Guide. **JBES introduces submission fees on January 6, 2027**; the amount is not confirmed.
 
 ---
 
@@ -28,7 +28,7 @@ JBES imposes constraints that differ materially from a general-interest economic
 
 | Constraint | JBES | Implication |
 |---|---|---|
-| Core demand | A method **and** an application, together | One-legged papers (pure theory / pure application) are off-scope |
+| Core demand | A method with clear empirical relevance, usually shown in an application | One-legged papers (pure theory / pure application) are off-scope |
 | Method scope | New/improved methods, incl. **ML / data science** & computation | Off-the-shelf ML with no econometric novelty is off-fit |
 | Evidence | **Asymptotics + Monte Carlo + a substantive application** | A derivation with a toy illustration reads as unfinished |
 | Owning body | **American Statistical Association (ASA)** | Follows ASA data-sharing/ethics policy, not the AEA Data Editor regime |
@@ -120,7 +120,7 @@ jbes-rebuttal
 ### Resources
 
 - [`resources/external_tools.md`](resources/external_tools.md) — simulation engines, method-family libraries (Stata / R / Python), application data (FRED / CRSP / IPUMS), and reproducibility tooling
-- [`resources/official-source-map.md`](resources/official-source-map.md) — current official-source map, refreshed 2026-06-20, with submission-only facts intentionally not encoded until the live T&F page is opened
+- [`resources/official-source-map.md`](resources/official-source-map.md) — current official-source map, last verified 2026-12-27, with the source and date of every submission rule
 
 ---
 
@@ -129,7 +129,7 @@ jbes-rebuttal
 | Dimension | JBES | General economics journal | Pure statistics journal |
 |---|---|---|---|
 | Lead with | A method **with** an application | An empirical/theoretical finding | A theorem |
-| Empirical application | Required (part of scope) | Is the paper | Often optional |
+| Empirical application | Usual; clear empirical relevance required | Is the paper | Often optional |
 | Methodological novelty | Required | Often absent | Required |
 | Data/ethics regime | ASA policy | AEA Data Editor (econ) | Journal-specific |
 
@@ -139,7 +139,7 @@ jbes-rebuttal
 
 - It does not write a submittable manuscript for you
 - It does not simulate any specific Co-Editor's or referee's taste
-- It does not assert submission-only metadata (platform, exact fee, length limits, review model, formatting rules) unless the live T&F author instructions have been opened
+- It does not state the submission-fee amount or the APC; read both on the live T&F page
 - It does not judge whether your method is genuinely novel — that is the researcher's call
 
 ---

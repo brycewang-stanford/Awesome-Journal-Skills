@@ -48,7 +48,7 @@ JAMS also publishes purely conceptual / framework articles, and the bar is highe
 - Deliver a **genuinely new organizing structure** — a typology, a process model, a set of propositions, or an integrative framework that reconciles competing streams — not a summary of what is known.
 - State **propositions** (not testable hypotheses) with the logic that generates each, and specify the conditions under which the framework applies.
 - Make the **research agenda** concrete: what the framework lets future empirical work test that it could not test before.
-- Carry the framework to a **managerial reading** — even a conceptual JAMS paper should tell a decision maker how the framework changes how they think about a marketing problem.
+- Carry the framework to a **managerial reading** — even a conceptual paper is stronger when it tells a decision maker how the framework changes the way they think about a marketing problem.
 
 ## Avoid the construct-validity traps at the theory stage
 

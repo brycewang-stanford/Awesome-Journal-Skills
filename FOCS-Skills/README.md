@@ -10,24 +10,22 @@ the case, clearing the HotCRP audit, waiting out a no-rebuttal summer review,
 and converting acceptance into an IEEE Xplore proceedings entry plus the
 public arXiv/ECCC full version that the community treats as the real record.
 
-Official basis checked on **2026-07-08**: the FOCS 2026 conference site and
+Official basis first checked on 2026-07-08 and re-read by direct fetch on
+**2026-11-24 and 2026-12-27**: the FOCS 2026 conference site and
 Call for Papers at `focs.computer.org/2026/`, the FOCS 2026 HotCRP portal,
 the call for workshops, IEEE TCMF award pages, IEEE Xplore / IEEE CS Digital
 Library proceedings records, dblp entries, and university announcements of
-recent Machtey Awards. Direct fetches of the official domains were blocked in
-the verification environment, so pages were verified via search-engine
-renderings of the exact URLs and cross-checked across TCMF, IEEE Xplore,
-dblp, and community blogs; the full trail — including everything still marked
-待核实 — is in [`resources/official-source-map.md`](resources/official-source-map.md).
+recent Machtey Awards. The July pass read the official pages only through
+search-engine renderings; the full trail, with the date and method per source — including what the official
+pages leave unstated — is in [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## Where the 2026 cycle stands (as of the check date)
 
 FOCS 2026 (67th edition, New York, November 8–11, 2026) closed submissions on
-**April 1, 2026, 5 PM EDT** — so this pack teaches the *live* post-submission
-phases of the current cycle (the summer review wait, the July 31 workshop-
-proposal deadline, camera-ready preparation once dates publish) alongside
-backward planning for a FOCS 2027 attempt. Re-checked 2026-11-24: FOCS 2026 has
-met; FOCS 2027 is announced for San Diego, November 8–11, 2027 (PC chair Yuval
+**April 1, 2026, 5 PM EDT** and has met, so this pack uses that cycle as a
+worked record (summer review wait, July 31 workshop-proposal deadline,
+October 1 camera-ready) alongside backward planning for a FOCS 2027 attempt.
+Re-checked 2026-12-27: FOCS 2027 is announced for San Diego, November 8–11, 2027 (PC chair Yuval
 Rabani), but its CFP is not yet published. Every 2026 fact is labeled a cycle snapshot, not a permanent rule.
 
 ## The venue mechanics that drive this pack
@@ -39,13 +37,14 @@ Rabani), but its CFP is not yet published. Every 2026 fact is labeled a cycle sn
 - **You submit the paper, not a teaser.** The CFP encourages the full
   version, complete proofs included, as the submission itself; there is no
   separate supplement channel at all.
-- **Double-blind veteran.** FOCS has required anonymized submissions since at
-  least the 2023 cycle — years ahead of its ACM sibling — with purpose
+- **Double-blind veteran.** FOCS has required anonymized submissions since the
+  2022 cycle — ahead of its ACM sibling, whose 2024–2026 CFPs required it and
+  whose STOC 2027 dropped it — with purpose
   language aimed at unbiased first judgment, not undiscoverable authorship.
 - **An IEEE venue running SIGACT rules.** Sponsorship is IEEE TCMF, but the
   prior/simultaneous-publication policy is SIGACT's, and proceedings land in
   IEEE Xplore — a seam that trips authors who read only one society's rules.
-- **No rebuttal.** Nothing between the April upload and the decision; your
+- **No rebuttal** (since FOCS 2022, which had one). Nothing between the April upload and the decision; your
   submission is your entire side of the conversation.
 - **The spring beat of a two-flagship year.** FOCS takes April submissions
   for a fall conference; STOC takes November submissions for a June one. The
@@ -61,7 +60,7 @@ Rabani), but its CFP is not yet published. Every 2026 fact is labeled a cycle sn
 | Skill | What it does |
 | --- | --- |
 | [`focs-topic-selection`](skills/focs-topic-selection/SKILL.md) | Run the consequence/obstacle/durability significance test, use the broaden-the-reach lane safely, and route among FOCS, STOC, SODA, CCC, ITCS, CRYPTO, QIP, COLT, and journals. |
-| [`focs-workflow`](skills/focs-workflow/SKILL.md) | Manage the live 2026 post-submission phases and backward-plan a 2027 attempt against the April rhythm, with owner assignments and the STOC beat integrated. |
+| [`focs-workflow`](skills/focs-workflow/SKILL.md) | Use the completed 2026 cycle as a worked record and backward-plan a 2027 attempt against the April rhythm, with owner assignments and the STOC beat integrated. |
 | [`focs-writing-style`](skills/focs-writing-style/SKILL.md) | Budget the guaranteed pages, pair informal and formal statements via `thm-restate`, write the obstacle paragraph, and keep prose double-blind-safe. |
 | [`focs-related-work`](skills/focs-related-work/SKILL.md) | Build lineage tables, pin arXiv/ECCC versions, verify `conf/focs/` vs `conf/stoc/` attributions, and handle concurrent preprints generously. |
 | [`focs-experiments`](skills/focs-experiments/SKILL.md) | Scope computation by the referee question it triggers — proof-bearing case checks, discovered objects, honest illustrations — and re-route benchmark evidence. |
@@ -71,13 +70,13 @@ Rabani), but its CFP is not yet published. Every 2026 fact is labeled a cycle sn
 | [`focs-submission`](skills/focs-submission/SKILL.md) | Final HotCRP audit: the EDT deadline clock, the ten-page window, the format floor, the PDF-encryption ban, the blind sweep, and the IEEE/SIGACT policy seam. |
 | [`focs-review-process`](skills/focs-review-process/SKILL.md) | Model the TCMF-sponsored PC, subreferee delegation, the three committee questions, FOCS's double-blind history, and what each outcome actually means. |
 | [`focs-author-response`](skills/focs-author-response/SKILL.md) | Operate a no-rebuttal venue: pre-emptive objection discharge, the narrow legitimate uses of chair contact, and the disciplined autumn resubmission memo. |
-| [`focs-camera-ready`](skills/focs-camera-ready/SKILL.md) | Deliver the IEEE proceedings version and the public full version in sync, reverse the anonymization completely, and prepare the New York talk and award-eligibility file. |
+| [`focs-camera-ready`](skills/focs-camera-ready/SKILL.md) | Deliver the IEEE proceedings version and the public full version in sync, reverse the anonymization completely, and prepare the conference talk and award-eligibility file. |
 
 ## Resources
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Thirteen sources with URLs and access dates, the verified 2026-cycle fact list, the access-method note, and the 待核实 register. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Numbered sources with URLs and access dates, the verified 2026-cycle fact list, the access-method note, and the list of unstated items. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces plus six author-side checks keyed to the skills. |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Award-anchored exemplars (Test of Time + Machtey lineages) with self-checks and a FOCS/STOC misattribution guard. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional expander-decomposition opening resequenced from journal pacing to the ten-page window. |
@@ -134,7 +133,7 @@ FOCS-Skills/
 - Format: no length bound; full version encouraged; abstract + references +
   first **ten pages** guaranteed reading; 11-point-plus single-column,
   1-inch margins, letter paper; PDF free of copy/print security restrictions.
-- **Double-blind** reviewing (FOCS practice since at least 2023); SIGACT
+- **Double-blind** reviewing (FOCS practice since 2022); SIGACT
   prior/simultaneous-publication policy; full papers with proofs expected
   public (arXiv/ECCC) by camera-ready.
 - **AI policy:** substantive LLM/generative-AI use must be disclosed in an "AI
@@ -145,6 +144,7 @@ FOCS-Skills/
   proposals due July 31, 2026 AoE to workshop chairs Dakshita Khurana and
   Sam Hopkins; decisions August 14, 2026.
 - Sibling beat: STOC 2026 was due November 4, 2025 and met June 22–26, 2026.
+  STOC 2027 was due November 2, 2026 and meets June 6–10, 2027.
 
 ## Fact discipline
 
@@ -154,7 +154,7 @@ The pack keeps three kinds of statement separable:
    source map (the April 1 deadline, the ten-page window).
 2. **Community customs** — how the venue is observed to behave (subreferee
    delegation, arXiv-first posting norms), labeled as customs.
-3. **待核实 items** — explicitly listed in the source map and phrased as
+3. **Unstated or unpublished items** — explicitly listed in the source map and phrased as
    questions in the skills (camera-ready format, attendance duties, the
    FOCS 2027 CFP).
 
@@ -166,7 +166,7 @@ live pages.
 - Every number above is a **2026-cycle snapshot**. Deadlines, the window
   size, anonymity wording, and award mechanics can all move; reopen
   `focs.computer.org/<year>/` before advising on a live deadline.
-- **FOCS 2027 (checked 2026-11-24):** San Diego, November 8–11, 2027;
+- **FOCS 2027 (checked 2026-12-27):** San Diego, November 8–11, 2027;
   General Chairs Russell Impagliazzo and Shachar Lovett; PC chair Yuval
   Rabani (FOCS 2026 business meeting). No CFP, deadline or format yet
   (`focs.computer.org/2027/` returns 404). The April-deadline rhythm is a

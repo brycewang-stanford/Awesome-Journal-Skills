@@ -69,9 +69,9 @@ The page count is **typeset against the official template** (one column, 11-pt, 
 ## 4. Submission & Process
 
 - **Submission portal**: ScholarOne Manuscripts at `mc.manuscriptcentral.com/msom` — single PDF.
-- **Department routing**: you choose a primary editorial Department and name **2 preferred Department Editors**; respect the Manufacturing-and-Supply-Chain first/second-choice rule.
+- **Department routing**: you choose a primary editorial Department and name **2 preferred Department Editors**; respect the Manufacturing-and-Supply-Chain first/second-choice rule. Also required: 6 preferred reviewers, 3 preferred Associate Editors, up to 5 keywords, submitting author's ORCID iD.
 - **Double-anonymous**: remove all author names, affiliations, and acknowledgments from the manuscript PDF.
-- **Structured abstract**: ≤ 300 words with Problem definition / Methodology-results / Managerial implications.
+- **Structured abstract**: ≤ 300 words with Problem definition; Methodology/results; Managerial implications.
 
 ## 5. Reproducibility & Transparency
 

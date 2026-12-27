@@ -136,7 +136,7 @@ Mapped to the skill checklists:
   strong AAMAS fit rather than a single-agent scheduling/systems re-route
   (`aamas-topic-selection` fit test).
 - **8-page discipline** - proofs and the full strategic-deviation protocol live in the
-  appendix while the body carries the argument (`aamas-writing-style`: the 8-page body plus
+  supplementary appendix (an appendix inside the PDF counts toward the 8 pages) while the body carries the argument (`aamas-writing-style`: the 8-page body plus
   unlimited references).
 
 > Next: see [`../exemplars/library.md`](../exemplars/library.md) for **real, dblp-verified

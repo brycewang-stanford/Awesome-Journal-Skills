@@ -18,11 +18,11 @@ M&SOM judges manuscripts on **importance, originality, clarity, validity, and re
 
 ## Managerial relevance is a required, sectioned component
 
-M&SOM requires a **structured abstract** (≤ 300 words, no technical jargon): **Problem definition**, **Methodology-results**, and **Managerial implications**. Managerial relevance is therefore not optional framing — it is an explicitly sectioned deliverable. Write the contribution paragraph and the abstract so each required section is answerable in one or two plain-language sentences a practitioner could follow.
+M&SOM requires a **structured abstract** (≤ 300 words, no technical jargon): **Problem definition**, **Methodology/results**, and **Managerial implications**. Managerial relevance is therefore not optional framing — it is an explicitly sectioned deliverable. Write the contribution paragraph and the abstract so each required section is answerable in one or two plain-language sentences a practitioner could follow.
 
 ## Route the contribution to the right Department
 
-Frame the contribution in the vocabulary of your target Department (supply chain, services/revenue management, sustainability/health, operational innovation, analytics, or practice). If the work is field-driven, consider whether the **Practice Platform** is the better home; a perspective piece is an **OM Forum** banner article, not a standard contribution.
+Frame the contribution in the vocabulary of your target Department (supply chain, services/revenue management, sustainability/health, operational innovation, analytics, or AI in operations). Field-driven work belongs in the matching department, since the **Practice Platform** takes only invited practitioner papers; a perspective piece is an **OM Forum** banner article, also by invitation, not a standard contribution.
 
 ## Checklist
 
@@ -67,7 +67,7 @@ Vignette: a staffing model for a hospital emergency department where physicians 
 【Operational decision changed】...
 【Structure / identified effect】...
 【Managerial implication】plain language ...
-【Structured abstract】Problem definition / Methodology-results / Managerial implications (≤300 words)
+【Structured abstract】Problem definition; Methodology/results; Managerial implications (≤300 words)
 【Department fit】...
 【Next step】msom-tables-figures
 ```

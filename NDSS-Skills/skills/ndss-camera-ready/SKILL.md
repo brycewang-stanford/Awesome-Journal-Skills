@@ -1,6 +1,6 @@
 ---
 name: ndss-camera-ready
-description: Use when converting an accepted NDSS paper into the final open-access version — satisfying Minor/Major Revision conditions, de-anonymizing, restoring disclosure specifics, adding earned artifact badges, and meeting the Internet Society proceedings and camera-ready requirements by the January deadline.
+description: Use when converting an accepted NDSS paper into the final open-access version — satisfying Minor/Major Revision conditions, de-anonymizing, restoring disclosure specifics, adding earned artifact badges, and meeting the Internet Society proceedings and camera-ready requirements by the cycle's deadline (NDSS 2027 summer September 30, 2026; fall February 7, 2027).
 ---
 
 # NDSS Camera-Ready
@@ -17,7 +17,7 @@ re-verified 2026-11-24).
 | Decision | Precondition to camera-ready |
 | --- | --- |
 | Accept | None — proceed to the checklist |
-| Minor Revision | Make exactly the requested changes; a shepherd or the chairs confirm they are satisfactory |
+| Minor Revision | Make exactly the requested changes; the shepherd(s) confirm they are satisfactory |
 | Major Revision (now accepted) | The re-review already judged the revision-task list fulfilled; carry those changes into the final version faithfully — do not quietly walk any of them back |
 
 Treat any shepherd or revision-task list as binding text. Diff your final PDF against the
@@ -40,15 +40,17 @@ enter:
 ## Add earned artifact badges
 
 If artifact evaluation passed, place the earned badges (Available / Functional / Reproduced)
-on the first page using the provided badge style (`ndssbadges.sty` in the 2026 tooling) and
-add the 2-page artifact appendix. Badges you did not earn do not appear — the committee's
+on the first page using the provided badge style (`ndssbadges.sty`) and
+add the 2-page artifact appendix. For NDSS 2027 the appendix does not count toward the
+18-page camera-ready limit, so the PDF may reach 20 pages
+([secartifacts NDSS 2027 call](https://secartifacts.github.io/ndss2027/call), read 2026-12-28). Badges you did not earn do not appear — the committee's
 report is the source of truth, not your ambition.
 
 ## Final production checklist
 
 ```text
 [ ] Revision/shepherd conditions all discharged (item-by-item diff)
-[ ] Current NDSS camera-ready template; body still within the limit after de-anon growth
+[ ] Current NDSS camera-ready template; within the 18-page camera-ready limit (artifact appendix extra)
 [ ] Authors, affiliations, ORCIDs, acknowledgments, funding present and correct
 [ ] Disclosure specifics restored and accurate (vendors, CVEs, dates, advisories)
 [ ] Ethics Considerations section retained and consistent with the published claims
@@ -70,8 +72,10 @@ proceedings publish; there is no embargo to wait out.
 ## Present in Seoul
 
 NDSS 2027 meets in Seoul, 22-26 March 2027 — the venue's first move off its long San Diego
-February footing. Confirm attendance/presentation requirements on the current logistics
-page (registration opened October 2026), and plan the talk for a room that will read the
+February footing. The call requires accepted papers to be presented under the "conference
+participation policy", whose text is not linked (read 2026-12-28): ask the chairs early if nobody can
+travel. Early-bird registration ends **January 15, 2027** ($1,400 symposium only, $840 for students;
+[registration page](https://www.ndss-symposium.org/ndss2027/attend/registration-information/)). Plan the talk for a room that will read the
 free paper afterward: lead with the adversary and the finding, not the related work.
 
 ## Output format

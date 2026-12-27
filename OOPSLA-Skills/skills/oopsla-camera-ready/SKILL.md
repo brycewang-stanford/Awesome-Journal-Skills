@@ -68,8 +68,9 @@ Accepted papers present in person at SPLASH; for 2027 that means registering
 for Prague (October 10–15) and preparing for a PL audience that has already
 had access to the published April article for months in the OOPSLA1 case —
 the talk should assume the paper is *read*, and spend its minutes on the
-mechanism and the demo, not the related-work slide. An accepted-paper poster
-is additionally encouraged at SPLASH and is cheap conference-hallway leverage.
+mechanism and the demo, not the related-work slide. SPLASH 2027 has
+a poster session on October 14, 2027, but no call for posters yet (read 2026-12-28);
+watch for one if a poster would help.
 
 ## Output format
 
@@ -77,6 +78,6 @@ is additionally encouraged at SPLASH and is cheap conference-hallway leverage.
 [Issue target] OOPSLA1 / OOPSLA2, volume <n>
 [Reconciliation] <rows total / rows satisfied / escalations>
 [De-anonymization] complete: names, ORCID, acks, statement, links
-[Rights] form status + license line + APC/waiver status (待核实 items flagged)
-[Talk] registration, slot, poster decision
+[Rights] form status + license line + APC/waiver status (hardship waivers go through ACM eRights)
+[Talk] registration, slot, poster if a call opens
 ```

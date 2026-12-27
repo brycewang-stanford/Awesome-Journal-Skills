@@ -5,7 +5,7 @@ description: Use when preparing the released software, code, data, and reproduci
 
 # SMR Software and Reproducibility
 
-Use this to meet SMR's defining expectation: a methods paper should ship a **method other people can
+SMR's Open Science Policy requires code and materials; this skill aims further, at a **method other people can
 run**. SMR readers adopt methods, so released, documented software and a reproducible pipeline are
 not optional extras — a beautiful estimator with no usable code is a method no one will use, and
 reviewers know it.

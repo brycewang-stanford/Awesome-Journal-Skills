@@ -23,14 +23,18 @@ round. Rank objections by what they cost you downstream:
 | Coverage attack ("claims exceed the languages/domains tested") | Recurring killer for Americas-flavored papers | Concede scope or cite the table that grants it |
 | Novelty doubt | Damaging but survivable if excitement holds | Answer with a two-sentence delta statement |
 | Presentation complaints | Cheap to fix, cheap to promise | Batch into one short commitment list |
-| Requests for infeasible new experiments | Low — ARR forbids judging you on promises alone | Scope honestly; run only what fits the window |
+| Requests for infeasible new experiments | Usually low if you scope the claim honestly | Scope honestly; run only small add-ons that answer the question |
 
 ## Reply mechanics that fit ARR
 
 - Anchor every factual claim to a coordinate the reviewer can check in the
   version they read: section, table, appendix, line of the checklist.
-- New numbers are admissible only if they can be produced inside the window
-  and stated in the response text itself; anything else is a camera-ready
+- ARR allows one general response plus one response per review, at most 5K
+  characters each, text only: an external link or image is a desk-reject ground
+  (https://aclrollingreview.org/authors, read 2026-12-28).
+- New numbers are admissible only as minor add-ons in direct response to a
+  reviewer's question (an ablation, a setting, another baseline); unsolicited
+  or substantial new results are not allowed. Anything else is a camera-ready
   promise, labeled as such.
 - Keep anonymity intact — no lab names, no repository owners, no "as we
   showed at last year's workshop in Oaxaca."
@@ -105,7 +109,7 @@ job well.
 ## Timing inside the cycle
 
 1. Day 0-1: triage all reviews; classify by the table above; assign owners.
-2. Day 1-3: run only the experiments that fit the window and change a score.
+2. Day 1-3: run only the small experiments a reviewer asked for that fit the window.
 3. Day 3-4: draft, cross-check coordinates against the submitted PDF.
 4. Final day: trim each reply toward its single decisive point; submit well
    before the AoE cutoff — OpenReview outages at deadlines are routine.

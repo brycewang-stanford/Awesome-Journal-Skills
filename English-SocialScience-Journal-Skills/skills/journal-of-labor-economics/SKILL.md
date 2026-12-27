@@ -49,7 +49,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
   - Fee USD 100 for SOLE members, USD 175 for non-members; nonrefundable, even on desk rejection. A cover letter is required.
   - Attach a statement of direct funding and conflicts of interest; disclose substantive LLM use. Papers reviewed only at top-5 journals may use the Prior Review Process: https://www.journals.uchicago.edu/journals/jole/prior-review.
 - For the full workflow install `jole-skills`.
-- Re-check the data policy (accepted papers deposit data and programs in the JOLE Dataverse; last read 2026-06-20): https://www.journals.uchicago.edu/journals/jole/data-policy.
+- Re-check the data policy (accepted papers deposit data and programs in the JOLE Dataverse; last read 2026-12-27 by search rendering and an archive snapshot of 2025-06-27): https://www.journals.uchicago.edu/journals/jole/data-policy.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check

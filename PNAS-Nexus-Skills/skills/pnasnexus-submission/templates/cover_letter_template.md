@@ -23,7 +23,7 @@ We submit our manuscript, **"[Declarative title],"** for consideration in *PNAS 
 **[Open-access statement.]** We understand PNAS Nexus is a fully open-access journal and have arranged for the article processing charge [via institutional Read & Publish funding / our grant from [funder] / and request consideration for a waiver/discount because [reason]]. We intend to publish under **[CC BY 4.0 / CC BY-NC 4.0]** [, as required by our funder [funder]].
 
 **[Transfer paragraph — include only if applicable, otherwise delete:]**
-This manuscript is being transferred from *PNAS*, which declined it for reasons of scope/priority rather than scientific soundness. The prior PNAS reviews are included with this submission; we have [addressed them as summarized in the attached response / left them for the editor's consideration].
+This manuscript is being transferred from *PNAS*, which declined it for reasons of scope/priority rather than scientific soundness. The prior PNAS reviews are included with this submission; we have [revised the manuscript; our revisions and responses to the reviewers are set out below / not revised the manuscript because [reason]].
 
 **[Reviewers.]** We respectfully suggest the following reviewers with relevant expertise: [names + expertise]. We request that [name] not review this work because [brief reason].
 

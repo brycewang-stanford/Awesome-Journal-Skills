@@ -15,8 +15,8 @@ description: Use when understanding how the Journal of Business Venturing (JBV) 
 ## How JBV review works
 
 - **Area-editor routing**: ScienceDirect lists current Co-Editors-in-Chief Sophie Bacq and Simon Parker and an editorial-board structure with area editors by domain. Fit with the relevant area shapes both routing and outcome — make your home conversation obvious so the paper reaches a sympathetic, expert editor.
-- **Double-anonymized review**: suitable manuscripts are sent to a **minimum of two reviewers**; neither side sees identities. Off-fit or insufficiently theorized papers may be **desk-rejected** by the editor before review — common at this FT50 flagship.
-- **The bar**: reviewers and the handling editor judge whether the paper advances theory about the **entrepreneurial phenomenon**, not just whether the method is clean. "Entrepreneurship is only the setting" is a frequent reject rationale.
+- **Double-anonymized review**: suitable manuscripts are sent to a **minimum of two reviewers**; neither side sees identities. Off-fit or insufficiently theorized papers may be **desk-rejected** by the editor before review.
+- **The bar**: reviewers and the handling editor judge whether the paper advances theory about the **entrepreneurial phenomenon**, not just whether the method is clean. "Entrepreneurship is only the setting" is a likely reject rationale.
 
 ## Likely decision outcomes
 
@@ -47,7 +47,7 @@ description: Use when understanding how the Journal of Business Venturing (JBV) 
 
 ## Desk-reject pattern map (read before submitting)
 
-The editor screens before review; these are the recurring grounds for a desk-reject at an entrepreneurship flagship, with the pre-emptive fix.
+The editor screens before review; these are likely grounds for a desk-reject (this pack's reading, not a published list), with the pre-emptive fix.
 
 | Desk-reject trigger                                       | Pre-emptive fix before upload                                                       |
 |-----------------------------------------------------------|-------------------------------------------------------------------------------------|

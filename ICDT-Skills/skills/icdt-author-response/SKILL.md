@@ -11,9 +11,9 @@ window for Cycle 2 (3-7 November 2026) and none for Cycle 1; the ICDT 2026 call 
 **no revise-and-resubmit decision** in either call. So the rebuttal must *contain* the missing
 argument, not promise it.
 
-> Confirm the interaction model for the live cycle on the current call. The call does not state the
-> length or form of a rebuttal, or whether a changed PDF is accepted (**待核实**) — read the
-> instructions sent with the reviews.
+> Confirm the interaction model for the live cycle on the current call. The ICDT 2027 call and
+> dates page do not state the length or form of a rebuttal, or whether a changed PDF is accepted (read
+> 2026-12-27) — follow the instructions sent with the reviews.
 
 The triage below also serves the one path back into the venue after a Cycle-1 reject: a Cycle-2
 submission that the reviewers explicitly requested.

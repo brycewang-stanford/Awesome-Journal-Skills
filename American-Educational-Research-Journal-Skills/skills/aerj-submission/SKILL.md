@@ -39,13 +39,13 @@ volatile specifics on the official page before relying on them.
   references, editable; figure captions on their own sheet; one high-quality file per figure.
 - **Appendices:** count toward the 50 pages. Anything beyond goes in a separate file headed "ONLINE
   SUPPLEMENTARY MATERIALS" with "online" in the file name.
-- **ORCID:** not mentioned in the guidelines text read on 2026-12-27; have an iD ready in case ScholarOne asks (待核实).
+- **ORCID:** the AERJ guidelines do not mention it (read 2026-12-28); have an iD ready in case ScholarOne asks.
 - **AI use:** the AERJ guidelines do not mention AI. Sage's publisher-wide policy requires material AI use
   (e.g., analysis, coding, literature synthesis, translation, code, figures) to be disclosed on the title page
   **and** in the main manuscript; spelling, grammar, and formatting help is exempt.
-- **Fee:** the SAGE guidelines state there is **no fee to publish or submit**; gold OA via **SAGE Choice** is available for a fee.
-- **Decision timeline / acceptance rate / AERA-membership-to-submit:** not stated in the pack source map
-  — treat as **待核实/需复核** and confirm on the live SAGE author-instructions and AERA journal pages.
+- **Fee:** the SAGE guidelines state there is **no fee to publish or submit**; gold OA via **SAGE Choice** is optional (USD 3,640 on Sage's 2026 price list; recheck each year).
+- **Decision timeline / acceptance rate / AERA-membership-to-submit:** not stated in the SAGE author
+  guidelines (read 2026-12-28); do not quote a figure.
 
 ## Preflight checklist
 
@@ -130,7 +130,7 @@ abstract limits against the journal's current submission guidelines.
 ## Referee/editor pushback the preflight pre-empts
 
 - *"This is not anonymized."* → Strip text, self-citation, and file-metadata identifiers before upload.
-- *"The paper reads too narrow for AERJ."* → State the dominant education lens and field-wide stake in the cover letter.
+- *"The paper reads too narrow for AERJ."* → State the dominant education lens and field-wide stake in the introduction (the guidelines do not mention a cover letter; repeat it there only if you send one).
 - *"Reporting materials missing."* → Have the AERA-standard reporting and data-availability plan ready
   at submission, not after acceptance.
 

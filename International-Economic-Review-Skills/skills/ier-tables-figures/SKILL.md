@@ -26,7 +26,7 @@ IER exhibits serve a **rigor-leaning, broad audience**, so each one must answer 
 | Regression table (applied) | Show the design's answer | Report economic magnitudes and CIs, not just coefficients; group by threat, not by control |
 | Event-study figure | Show pre-trends are flat | Leads and lags with CIs; reference line at treatment |
 
-### House-style discipline
+### Exhibit discipline (this pack's advice)
 
 - **Report standard errors and confidence/coverage sets, not significance asterisks.** A rigor journal wants the precision shown, not thresholded — strip `***/**/*` and report SEs in parentheses and economic magnitudes in the text.
 - **Self-contained notes.** Every table/figure note states the sample, the estimator, the unit of observation, the inference method, and what each column varies — a referee should not need the text to read the exhibit.
@@ -44,7 +44,7 @@ A draft presents a 12-column regression table with three sets of controls and st
 
 ### Why no asterisks at a rigor journal
 
-The case against significance stars is not stylistic at IER — it is methodological. A rigor-leaning readership wants the *precision* of an estimate (its standard error or confidence set) shown directly, so the reader judges economic and statistical significance themselves, rather than having a coarse three-level threshold imposed by the author. Stars also encourage the very specification search the robustness section is meant to rule out. Report the SE in parentheses, state the economic magnitude in the text, and let the confidence interval do the work the stars used to do. This aligns with the broader econometric-society house norm and is the safer default even where the exact style guideline is 待核实.
+The case against significance stars is not stylistic at IER — it is methodological. A rigor-leaning readership wants the *precision* of an estimate (its standard error or confidence set) shown directly, so the reader judges economic and statistical significance themselves, rather than having a coarse three-level threshold imposed by the author. Stars also encourage the very specification search the robustness section is meant to rule out. Report the SE in parentheses, state the economic magnitude in the text, and let the confidence interval do the work the stars used to do. This aligns with the broader econometric-society house norm and is the safer default; the IER style guidelines themselves say nothing about asterisks (read 2026-12-27).
 
 ### Figures earn their place by showing what a table cannot
 
@@ -97,7 +97,7 @@ See a full fitted-result → exhibit chain in the [JF execution walkthrough](../
 【Exhibit inventory】each exhibit → the one question it answers
 【Parameter table】identifying moment + SE/sensitivity per estimate? [Y/N]
 【Mechanism figure】comparative static / mechanism made visible? [Y/N]
-【House style】no asterisks; SEs/CIs shown; magnitudes in text? [Y/N]
+【Exhibit style】no asterisks; SEs/CIs shown; magnitudes in text? [Y/N]
 【Notes】self-contained (sample/estimator/unit/inference)? [Y/N]
 【Page budget】main-text exhibits within the ≤50pp ceiling? [Y/N]
 【Verdict】carries-the-argument / needs-work

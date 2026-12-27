@@ -85,7 +85,7 @@ The country set is design-driven, the measures are comparable, and the design sp
 ## Calibration anchors
 
 - **Measurement equivalence is the comparative gate.** A cross-national claim built on non-equivalent
-  scales is the most common fatal design flaw at ESR.
+  scales is a fatal design flaw.
 - **The adjudication sentence is the test.** If you can't write "if the rival were true the pattern
   would look like ___," the comparison/panel does not yet earn the contribution.
 - **Identification honesty travels.** Stating plainly what observational European data can and cannot

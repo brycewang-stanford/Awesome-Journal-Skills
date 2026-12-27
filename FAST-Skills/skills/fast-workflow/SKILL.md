@@ -13,7 +13,8 @@ than a plain accept/reject conference.
 
 FAST is a USENIX conference: it has **no standing editor-in-chief** and **no article-processing
 charge**. Rotating leadership is the per-edition Program Co-Chairs and the program committee, and
-the cost model is registration plus USENIX membership — proceedings are open access. Chairs and the
+the cost is one full-price (non-student) author registration per accepted paper; USENIX membership is
+not required, and proceedings are open access. Chairs and the
 Artifact Evaluation Committee rotate yearly; re-check the current committee page rather than carrying
 a name forward (FAST '28 Program Co-Chairs: Ali R. Butt and Danny Harnik; its PC and AEC were still TBA
 on 2026-12-27).

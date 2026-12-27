@@ -8,7 +8,7 @@ description: Use when splitting an ICALP (EATCS) theory paper between the first 
 Since ICALP 2026 there is **no page limit**: authors are encouraged to submit the **full version**,
 but the **first ten pages after the title page** must clearly present the merits, main contributions,
 and key concepts and technical ideas, and material beyond the abstract, references and those ten
-pages is read **at the committee's discretion** (ICALP 2027 Track B call, verified 2026-11-24; the
+pages is read **at the committee's discretion** (both ICALP 2027 calls, verified 2026-12-27; the
 15-page extended-abstract-plus-appendix rule was ICALP 2025's). In this skill, the "body" means those
 first ten pages and the "appendix / full version" means everything after them. The whole game is
 deciding **what goes where**: the first ten pages must let a referee *judge and follow* the paper; the

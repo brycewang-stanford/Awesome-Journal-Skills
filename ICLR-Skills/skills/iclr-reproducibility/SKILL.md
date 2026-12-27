@@ -24,7 +24,8 @@ not just headline scores.
 ## Common ICLR weak points
 
 - Single-seed wins on unstable benchmarks.
-- Missing comparison to strong open-source baselines or recent OpenReview/arXiv work.
+- Missing comparison to strong open-source baselines or published prior work (the 2027 Reviewer
+  Guidelines do not require comparison to arXiv-only papers or to those published in the last two months).
 - Ambiguous data leakage, test-set tuning, or prompt selection.
 - Scaling claims without enough model sizes, tasks, or compute reporting.
 - Ablations that remove multiple mechanisms at once.

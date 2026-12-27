@@ -128,7 +128,7 @@ smj-rebuttal
 | Dimension          | Strategic Management Journal      | AMJ / ASQ (general management)     | AMR (theory only)        |
 |--------------------|-----------------------------------|------------------------------------|--------------------------|
 | Core question      | Firm performance & advantage      | Broad organizational phenomena     | Conceptual advance       |
-| Data               | Required (or strong qual/formal)  | Required                           | None                     |
+| Data               | Usual; qualitative, verbal-theory, and formal work also welcome | Required                           | None                     |
 | Identification bar | Very high (endogeneity central)   | High                               | N/A                      |
 | Contribution test  | Advances **strategy** theory      | Advances management/OB theory      | New theory itself        |
 | Most common reject  | Unaddressed endogeneity; off-strategy contribution | Fit / theory | Insufficient theoretical novelty |
@@ -139,7 +139,7 @@ smj-rebuttal
 
 - It does not write a submission-ready manuscript for you
 - It does not simulate a specific editor's or reviewer's preferences
-- It does not track SMJ's rejection rate, impact factor, or current editorial board (verify those on the official page)
+- It does not track SMJ's acceptance rate, impact factor, or editorial board live (dated values are in `resources/official-source-map.md`; verify them on the official page)
 - It does not judge whether your contribution is genuinely novel — that is your call as the researcher
 
 ---

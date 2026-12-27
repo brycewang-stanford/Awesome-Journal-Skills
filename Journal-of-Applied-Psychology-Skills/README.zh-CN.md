@@ -20,7 +20,7 @@
 **JAP 专属**：一道**双重关卡**——既要有真正的 **I-O 理论贡献**，又要有 **测量/设计的严谨性**
 （构念效度、共同方法偏差控制、嵌套/多层数据）；配套的定量工具箱（实验室与现场实验、多波次现场研究、
 **SEM**、**HLM**、中介/调节、**元分析**）；**匿名（masked）评审**；**APA 第 7 版**体例；以及该刊的
-**TOP** 开放科学框架（数据、材料与代码的可得性；预注册纳入考量）。
+**TOP** 开放科学框架（披露数据、材料与代码是否公开；报告预注册情况）。
 
 ---
 
@@ -35,16 +35,16 @@
 | 测量 | **构念效度、信度、测量等价、CMV 控制** | 先报告测量模型，再谈结构模型 |
 | 层次 | 个体/团队/组织；**多层与跨层**模型 | 建模嵌套（ICC/r_wg）；分析层次即理论 |
 | 出版方 / 所有者 | **美国心理学会（APA）** | 通过 **Editorial Manager**（`/apl`）投稿；匿名评审 |
-| 体例 | **APA 第 7 版**；结构化摘要 | 效应量 + 置信区间、拟合指数、精确 p 值 |
-| 开放科学 | **TOP 框架**（自 2021-11-01）：数据/材料/代码 + 声明 | 投稿前规划存储与 DOI；披露数据复用 |
-| 预注册 | **纳入**评审考量 | 认真预注册，如实报告 |
+| 体例 | **APA 第 7 版**；摘要 ≤ 250 词，关键词至多 5 个 | 效应量 + 置信区间、拟合指数、精确 p 值 |
+| 开放科学 | **TOP 框架**（自 2021-11-01）：说明数据/材料/代码是否已公开 | 撰写 “Transparency and openness” 小节；披露数据复用 |
+| 预注册 | **须报告情况**（TOP 二级；投稿时提供匿名副本） | 认真预注册，如实报告 |
 | 文章类型 | 特稿 · 研究报告 · 理论建构 · 综述 · 质性 · 元分析 | 投稿前选对类型 |
 
-易变的具体信息（编辑、篇幅上限、摘要字数、确切 TOP 等级/措辞、文章类型）会变化——未直接核实项在
-[`resources/official-source-map.md`](resources/official-source-map.md) 中标 **待核实**。
+易变的具体信息（编辑、篇幅上限、摘要字数、确切 TOP 等级/措辞、文章类型）会变化——各项的核对日期见
+[`resources/official-source-map.md`](resources/official-source-map.md)。
 **请以官方页面为准。**
 
-官方依据核对于 **2026-06**（检索于 2026-06；以官网为准）。
+官方依据核对于 **2026-06**，投稿规则于 **2026-11-24** 重新核实（以官网为准）。
 
 ---
 
@@ -119,16 +119,16 @@ joap-rebuttal
 | `joap-study-design` | 构念效度、CMV 对策、多层/嵌套设计、检验力 |
 | `joap-data-analysis` | SEM/CFA、HLM、带 bootstrap CI 的中介、元分析、充分披露 |
 | `joap-tables-figures` | APA 第 7 版表 1、路径/CFA 图、多层结果表、森林/漏斗图 |
-| `joap-writing-style` | APA 第 7 版体例；贡献前置叙事；结构化摘要 |
-| `joap-open-science-and-transparency` | TOP 数据/材料/代码、数据可得性声明、DOI、数据复用披露 |
+| `joap-writing-style` | APA 第 7 版体例；贡献前置叙事；摘要 ≤ 250 词 |
+| `joap-open-science-and-transparency` | TOP 数据/材料/代码、“Transparency and openness” 小节、DOI、数据复用披露 |
 | `joap-review-process` | 匿名评审；双重关卡；责任编辑制；桌拒模式 |
 | `joap-submission` | Editorial Manager 投稿前检查（体例、匿名化、透明度、图表） |
 | `joap-rebuttal` | 面向多位评审 + 责任编辑的 R&R 回应信策略 |
 
 ### 资源
 
-- [`resources/external_tools.md`](resources/external_tools.md) — SEM/HLM/元分析软件（`lavaan`、Mplus、`lme4`、`metafor`/`psychmeta`）、CMV 与等价性工具、预注册（OSF）、数据仓库（OSF/ICPSR/Dataverse/Zenodo）、`papaja`
-- [`resources/official-source-map.md`](resources/official-source-map.md) — 每条事实背后的 APA 官方 URL，未核实项标 待核实
+- [`resources/external_tools.md`](resources/external_tools.md) — SEM/HLM/元分析软件（`lavaan`、Mplus、`lme4`、`metafor`/`psychmeta`）、CMV 与等价性工具、预注册（OSF）、数据仓库（ICPSR/Dataverse/Zenodo）、`papaja`
+- [`resources/official-source-map.md`](resources/official-source-map.md) — 每条事实背后的 APA 官方 URL，附核对日期
 - [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) — 一个 before→after 的 JAP 引言（虚构教学论文）
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) — 按方法 × 主题整理的、经网络核实的真实 JAP 论文，附同类刊辨析
 
@@ -149,7 +149,7 @@ joap-rebuttal
 
 - 不替你写出可直接投稿的稿件
 - 不模拟任何特定编辑或评审人的口味
-- 不臆断易变元数据（现任编辑、篇幅上限、确切 TOP 等级）——请以官方页面为准；未核实项标 待核实
+- 不臆断易变元数据（现任编辑、篇幅上限、确切 TOP 等级）——请以官方页面为准
 - 不替你判断你的理论贡献是否足够新颖——那是研究者的判断
 
 ---

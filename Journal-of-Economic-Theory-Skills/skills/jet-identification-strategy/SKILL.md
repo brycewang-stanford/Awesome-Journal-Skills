@@ -15,7 +15,7 @@ description: Use when hardening the assumptions, results, and proof architecture
 
 JET is **theory-first**: there is no data design to identify. The credibility of a JET paper rests on
 **assumptions that are explicit and minimal, results stated precisely, and proofs an expert can
-check** — refereed single-blind by **at least two** reviewers who will verify each step.
+check** — refereed single-blind by **typically at least two** reviewers who will verify each step.
 
 ## The theory checklist
 

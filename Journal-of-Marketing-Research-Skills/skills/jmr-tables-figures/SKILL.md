@@ -14,7 +14,7 @@ description: Use when building exhibits for a Journal of Marketing Research (JMR
 
 ## The 50-page split is the first decision
 
-JMR's **50-page limit** is all-inclusive of title, abstract, keywords, text, footnotes, references, tables, and figures. The **Web Appendix does not count** toward it. So every exhibit is a budget decision:
+JMR's **50-page limit** is all-inclusive of title, abstract, keywords, text, footnotes, references, tables, figures, and print appendices. The **Web Appendix does not count** toward it. So every exhibit is a budget decision:
 
 - **Main text**: the exhibits a reader needs to follow the core argument — the key result table(s), the main interaction/mediation figure, the model summary, the design figure.
 - **Web Appendix**: everything supplementary — full descriptive tables, robustness, additional studies, estimation details, full stimuli. Label these with a **'W' prefix**: "Table W1", "Figure W1" — a JMR/AMA-specific convention. The Web Appendix is a **single separate PDF**.

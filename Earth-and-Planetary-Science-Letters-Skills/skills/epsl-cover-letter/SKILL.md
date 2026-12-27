@@ -31,7 +31,7 @@ jobs: state the frontier advance, demonstrate letters fit, and make the editor's
    suggest reviewers from each — it tells the editor you understand how EPSL will referee it.
 5. **State integrity basics.** Original work, not under consideration elsewhere, all authors approve,
    preprint status if any, data deposited (name the repositories), competing interests declared.
-6. **Suggest clean reviewers.** Several qualified names with no recent co-authorship, shared
+6. **Suggest clean reviewers.** Several qualified names (the April 2024 guide asked for five; re-check) with no recent co-authorship, shared
    institution, or advising ties; opposed reviewers named soberly with a one-line reason if needed.
 
 ## The subject editor's silent questions

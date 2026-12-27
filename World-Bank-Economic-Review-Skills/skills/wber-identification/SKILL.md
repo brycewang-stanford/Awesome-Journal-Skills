@@ -15,7 +15,7 @@ description: Use when the causal identification argument is the bottleneck for a
 
 ## The WBER identification bar
 
-WBER demands the **same identification rigor as a top applied-micro field journal** — and then one more thing that siblings let slide: the **mapping from the local causal estimate to a development-policy lesson** must be argued, not assumed. A pristine ITT from one trial is necessary but not sufficient; the WBER referee asks "what does this imply for a finance ministry deciding whether to scale this?" So state the estimand, name the identifying assumption, show the diagnostic that could have failed, **and** address external validity, general equilibrium, and scaling. Inference must match the design (clustering at the assignment level; few-cluster corrections). Report standard errors and confidence intervals — not significance asterisks.
+WBER demands the **same identification rigor as a top applied-micro field journal** — and then one more thing that siblings let slide: the **mapping from the local causal estimate to a development-policy lesson** must be argued, not assumed. A pristine ITT from one trial is necessary but not sufficient; the WBER referee asks "what does this imply for a finance ministry deciding whether to scale this?" So state the estimand, name the identifying assumption, show the diagnostic that could have failed, **and** address external validity, general equilibrium, and scaling. Inference must match the design (clustering at the assignment level; few-cluster corrections). Report standard errors and confidence intervals, not stars alone (craft advice; WBER has no asterisk rule).
 
 ## Design paths
 
@@ -68,7 +68,7 @@ run end-to-end (synthetic data, real returns) is in the [JF execution walkthroug
 - [ ] Modern estimator used where TWFE or 2SLS would bias
 - [ ] Inference clustered at the assignment level; few-cluster corrected
 - [ ] External validity, GE, and scaling/fiscal cost explicitly addressed
-- [ ] SEs and CIs reported (no asterisks); claim never exceeds what the design identifies
+- [ ] SEs and CIs reported (not stars alone); claim never exceeds what the design identifies
 
 ## Anti-patterns
 

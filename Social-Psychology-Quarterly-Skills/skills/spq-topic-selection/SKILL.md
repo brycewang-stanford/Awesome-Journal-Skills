@@ -44,8 +44,8 @@ A strong SPQ paper usually clears all four:
 
 - **Article** — full study, developed theory and evidence, **≤ 10,000 words** (all parts, excl.
   supplementary materials).
-- **Note** — one crisp contribution (a decisive experiment, a focused replication/extension, a
-  measurement advance), **≤ 5,000 words**. Faster to read; do not pad it toward Article length.
+- **Note** — one crisp contribution (a new empirical test of existing theory, a replication, a theoretical
+  contribution, or a methodological advance), **≤ 5,000 words**. Faster to read; do not pad it toward Article length.
 
 ## Anti-patterns
 

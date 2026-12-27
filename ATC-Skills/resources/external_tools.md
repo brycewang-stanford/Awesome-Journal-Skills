@@ -15,8 +15,8 @@ confuse this ATC with the *American Transplant Congress* or an *Academic Tax Con
 - ATC 2027 home (Rennes, 28 June – 1 July 2027): https://atc.sigops.org/2027/
 - ATC 2027 call for papers: https://atc.sigops.org/2027/call-for-papers/
 - ATC 2027 organizers: https://atc.sigops.org/2027/organizers/
-- ATC 2027 submission HotCRP: https://atc27.hotcrp.com/ (its `/deadlines` page was empty on
-  2026-11-24)
+- ATC 2027 submission HotCRP: https://atc27.hotcrp.com/ (on 2026-12-28 its `/deadlines`
+  page showed registration by 12 January and submission by 19 January AoE, printed with the year 2026)
 - ACM Open Access program (publication + APC terms): https://www.acm.org/publications/openaccess
   (blocked from the verification environment on 2026-11-24)
 
@@ -56,7 +56,7 @@ confuse this ATC with the *American Transplant Congress* or an *Academic Tax Con
   PC chairs. Operational Systems Track papers may identify the organization.
 - Resubmission of a rejected paper: prior-submission information plus an anonymized change summary
   (about one page) on the form.
-- Artifact-evaluation intent; the ATC 2027 artifact call (badges, dates) is 待核实.
+- Artifact-evaluation intent; the ATC 2027 artifact call (badges, dates) was not published on 2026-12-28.
 
 ## Do not infer
 

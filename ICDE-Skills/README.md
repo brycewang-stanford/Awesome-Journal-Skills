@@ -15,7 +15,7 @@ Research Papers, its Important Dates page, Submission Guidelines and officers pa
 directly on the live site in November); the ICDE 2026 research call and important-dates page
 (history: the two-phase Revise & Resubmit model); the IEEE TCDE Influential Paper Award records
 used for exemplar verification; and the IEEE TKDE relationship pages. Exact URLs, dated facts,
-the edition status (no ICDE 2028 site or call yet), and the 待核实 ledger live in
+the edition status (no ICDE 2028 site or call yet), and the list of items not stated or not yet published live in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## Why ICDE needs its own pack
@@ -23,7 +23,8 @@ the edition status (no ICDE 2028 site or call yet), and the 待核实 ledger liv
 - **Two rounds, and only two.** ICDE 2027 took research papers in Round 1 (June 11, 2026) and
   Round 2 (November 11, 2026; rebuttal January 8-15, notification February 10, 2027), both at
   5:00 PM Pacific Time. A paper rejected in Round 1 is **not** eligible for Round 2 — it waits
-  a whole edition (1-year rule). Choosing the
+  a whole edition (1-year rule), unless it was desk-rejected for COI, length, or formatting
+  errors. Choosing the
   round is therefore a genuine commitment, not a convenience, and this pack teaches the
   arithmetic.
 - **Single-blind, not double-anonymous.** Author names stay on the paper. Every anonymity reflex
@@ -68,7 +69,7 @@ Beyond the skills, [`resources/`](resources/README.md) carries:
   papers (SpatialHadoop, 10-Year award 2025; the Bw-Tree, Ten-Year award 2023; Alibaba PolarDB,
   2024 industry best paper) plus a documented list of famous papers that are *not* ICDE papers.
 - [`resources/official-source-map.md`](resources/official-source-map.md) — every verified fact
-  with its URL and access date, the access-method note, and the 待核实 ledger.
+  with its URL and access date, the access-method note, and the list of items not stated or not yet published.
 - [`resources/external_tools.md`](resources/external_tools.md) — live official surfaces and
   do-not-infer rules.
 - [`resources/code/README.md`](resources/code/README.md) — the shared artifact smoke-check kit,
@@ -77,7 +78,7 @@ Beyond the skills, [`resources/`](resources/README.md) carries:
 ## Quick-start scenarios
 
 - **"We missed both ICDE 2027 rounds — what now?"** Start with `icde-workflow`: Round 2 closed
-  on November 11, 2026 and no ICDE 2028 call exists yet (checked 2026-11-24), so either plan
+  on November 11, 2026 and no ICDE 2028 call exists yet (checked 2026-12-28), so either plan
   for ICDE 2028 Round 1 once its dates appear or route to SIGMOD 2028 / PVLDB.
 - **"Is this an ICDE paper or a SIGMOD/VLDB paper?"** `icde-topic-selection` first, always; the
   scopes overlap almost entirely, so the answer is usually calendar geometry and house culture,
@@ -101,7 +102,7 @@ Beyond the skills, [`resources/`](resources/README.md) carries:
 | ICDE 2027 Round 1 paper deadline | June 11, 2026 (closed) | ICDE 2027 important dates |
 | ICDE 2027 Round 2 paper deadline | November 11, 2026 (closed); rebuttal January 8-15, notify February 10, 2027 | ICDE 2027 important dates |
 | Deadline clock | 5:00 PM Pacific Time | ICDE 2027 important dates |
-| Round 1 reject → Round 2 | Not eligible; waits for ICDE 2028 Round 1 | ICDE 2027 guidelines |
+| Round 1 reject → Round 2 | Not eligible; waits for ICDE 2028 Round 1 (exception: desk rejects for COI, length, or formatting errors) | ICDE 2027 guidelines |
 | Review model | Single-blind, area chair + ≥3 reviewers, rebuttal, Accept/Reject only | ICDE 2027 call |
 | Revision | None in 2027 (2026 had Revise & Resubmit, ~4-week window) | ICDE 2027 / 2026 calls |
 | Page budget | 12 pages + unlimited references, IEEE format, no appendix | ICDE 2027 call |
@@ -110,7 +111,7 @@ Beyond the skills, [`resources/`](resources/README.md) carries:
 | TKDE relationship | Best-paper extension invitation + TKDE Poster track | ICDE 2026 TKDE pages |
 | ICDE 2026 | Montréal, Canada, May 4-8, 2026 | icde2026.github.io |
 | ICDE 2027 | Copenhagen, Denmark, May 17-21, 2027 | icde2027.github.io |
-| ICDE 2028 | Not announced (no site or call as of 2026-11-24) | ieee-icde.org |
+| ICDE 2028 | Not announced (no site or call as of 2026-12-28) | ieee-icde.org |
 
 ## Installation
 
@@ -146,12 +147,12 @@ ICDE-Skills/
 
 ## Fact discipline
 
-Every deadline, page count, and policy statement in this pack carries one of two labels:
-verified against a named official URL (last re-check 2026-11-24), or explicitly marked 待核实.
+Every deadline, page count, and policy statement in this pack is verified against a named
+official URL (last re-check 2026-12-28), or listed as not stated or not yet published.
 The July build's open questions — the ICDE 2027 revision model, Round 1 dates, CMT URL, page
-limit and author cap — are now confirmed on the live pages; what remains (ICDE 2028 anything,
-an ICDE 2027 reproducibility/badge track, the rebuttal length) sits in the source map's 待核实
-section rather than guessed.
+limit and author cap — are now confirmed on the live pages; ICDE 2028 is not
+announced, and the ICDE 2027 pages state neither a reproducibility/badge track nor a rebuttal
+length limit; the source map lists these rather than guessing.
 
 ## Maintenance notes
 

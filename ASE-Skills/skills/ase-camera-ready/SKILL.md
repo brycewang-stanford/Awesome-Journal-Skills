@@ -1,14 +1,15 @@
 ---
 name: ase-camera-ready
-description: Use when preparing the ASE (IEEE/ACM Automated Software Engineering) camera-ready after acceptance or a successful revision, covering systematic de-anonymization, the extra content page, the mandatory Data Availability finalization, the correct IEEE/ACM template and metadata, permanentized artifact links, and dual IEEE-Xplore/ACM-DL production checks.
+description: Use when preparing the ASE (IEEE/ACM Automated Software Engineering) camera-ready after acceptance or a successful revision, covering systematic de-anonymization, the extra content page, the mandatory Data Availability finalization, the correct IEEE/ACM template and metadata, permanentized artifact links, and the publisher's production checks (IEEE for ASE 2027).
 ---
 
 # ASE Camera-Ready
 
 Deliver the final version after an Accept or a met Revision. ASE camera-ready has three jobs that
 trip authors up: **de-anonymize systematically**, **spend the extra content page well**, and pass
-**dual production checks** — because the paper is indexed in **both IEEE Xplore and the ACM Digital
-Library**, the metadata and template must satisfy the sponsoring publisher's pipeline. Every
+**the publisher's production checks** — the ASE 2027 publication of record is the **IEEE Digital
+Library** (ACM Digital Library indexing is not confirmed), so the metadata and template must satisfy
+that publisher's pipeline. Every
 requirement below is a one-cycle snapshot; reopen the current camera-ready instructions first.
 
 ## Systematic de-anonymization
@@ -39,7 +40,8 @@ criteria you met become visible in the final paper.
 - The statement moves from an **anonymized** link to the **permanent, DOI-archived** location.
 - Confirm the archive is public and the DOI resolves; deposit in Zenodo / figshare / Software
   Heritage before submitting camera-ready if you have not already.
-- Keep it after the Conclusions and within the (now +1) page budget.
+- Keep it after the Conclusions, in the up to 2 pages it shares with the references (ASE 2027: 11
+  content pages + 2), not in the 11 content pages.
 
 ## Template and metadata (IEEE/ACM dual)
 
@@ -51,14 +53,14 @@ criteria you met become visible in the final paper.
 - Complete the **rights/copyright** step (the e-rights form) and paste the correct rights block into
   the paper.
 - Fill **indexing metadata** (title, authors, abstract, CCS concepts / keywords) accurately — this
-  feeds both IEEE Xplore and the ACM DL records; mismatches cause production delays.
+  feeds the digital-library record (IEEE for ASE 2027); mismatches cause production delays.
 - Embed all fonts; check figures render and that the PDF passes the publisher's automated checker
   (e.g., an IEEE PDF eXpress-style or ACM validation step, per the edition's instructions).
 
 ## If your paper earned an artifact badge
 
-- Ensure the **badge** is reflected per the instructions so it appears on the front page in both
-  proceedings surfaces (see `ase-artifact-evaluation`).
+- Ensure the **badge** is reflected per the edition's instructions; how ASE 2027 displays badges is
+  not published yet (see `ase-artifact-evaluation`).
 - The badged artifact's DOI should match the Data Availability Statement.
 
 ## Camera-ready checklist
@@ -68,7 +70,7 @@ criteria you met become visible in the final paper.
 [Extra page]  review feedback incorporated (not padding); met revision criteria visible
 [Data Avail]  permanent DOI archive, resolves, after Conclusions, within budget
 [Template]    correct edition template/class options; rights block pasted
-[Metadata]    title/authors/abstract/keywords/CCS accurate for IEEE Xplore + ACM DL
+[Metadata]    title/authors/abstract/keywords/CCS accurate for the publisher's record
 [Production]  fonts embedded; figures render; passes the publisher's PDF checker
 [Badge]       artifact badge reflected if earned; DOI matches Data Availability
 ```

@@ -24,7 +24,7 @@ a broader OS/distributed/networking result, a general-systems venue fits better.
 |---|---|---|
 | Core lesson is storage: file system, SSD/NVM, KV/object store, cache, dedup, reliability, crash consistency, and the next FAST deadline is reachable | **USENIX FAST** | The storage-specialized flagship; storage reviewer pool and evidence norms |
 | Broad OS / kernel / VM / runtime result; storage is one component | **OSDI / SOSP** | General-systems flagships; storage is not the whole point |
-| General systems, practical/deployment flavor, or a storage result also of broad systems interest | **USENIX ATC** | Broad systems scope; overlaps FAST but not storage-specialized |
+| General systems, practical/deployment flavor, or a storage result also of broad systems interest | **ATC** (ACM SIGOPS; USENIX ended its own ATC after 2025) | Broad systems scope; overlaps FAST but not storage-specialized |
 | The heart is the network or distributed protocol (even for a storage service) | **NSDI** | Networked-systems focus |
 | European-systems framing, or a systems result across the stack | **EuroSys** | General-systems venue with a different community and calendar |
 | Early idea, position, or a provocative measurement not yet a full study | **HotStorage** | Storage workshop for work-in-progress and vision |

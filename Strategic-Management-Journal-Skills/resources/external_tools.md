@@ -89,11 +89,11 @@ This document lists data sources, software, and tools commonly used for empirica
 ### Reference management
 | Tool | Note |
 |------|------|
-| Zotero | Free, open; set to the SMJ/Wiley reference style |
+| Zotero | Free, open; set to APA 7th edition |
 | EndNote | Broad journal style support |
 | Mendeley | Elsevier product |
 
-> Verify the current SMJ reference style on the official Author Guidelines and apply the matching citation-style file rather than a manager default.
+> SMJ uses APA 7th edition (Author Guidelines, 23 May 2025). Apply that style file rather than a manager default, and re-check the live guidelines.
 
 ### Manuscript & exhibits
 - LaTeX (TeX Live / MacTeX; Overleaf for collaboration) or Word, per author preference
@@ -102,7 +102,7 @@ This document lists data sources, software, and tools commonly used for empirica
 
 ### Reproducibility
 - Git + GitHub/GitLab for code versioning
-- Keep a clean replication folder (code + variable construction + data provenance) — useful for review and any data-availability statement
+- Keep a clean replication folder (code + variable construction + data provenance) — SMJ editors and reviewers may ask for data and programs during review
 - Plagiarism/originality: iThenticate (publisher-side) is commonly used; keep self-citation transparent
 
 ## 5. Notes & cautions

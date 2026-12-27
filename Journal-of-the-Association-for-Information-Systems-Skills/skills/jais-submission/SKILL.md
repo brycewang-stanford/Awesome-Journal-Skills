@@ -19,7 +19,7 @@ description: Use when running the final pre-submission preflight of a Journal of
 - **Reference style:** **APA 7th edition** (Information for Authors page and JAIS Style Guide, re-verified 2026-11-24; the older Format page still says 6th — follow the 7th). JAIS exceptions: DOIs not routinely used.
 - **Membership:** at least one author must be an **AIS member** (re-verified 2026-11-24).
 - **Review-copy formatting:** for the review version, **double-space** the document and use **Times New Roman 12 pt**.
-- **Body:** "text, tables, and figures only"; the body must "function as a standalone document"; links/multimedia go in appendices; complex materials in separate files.
+- **Body:** "text, tables, and figures only"; the body "should represent a stand-alone document"; links/multimedia go in appendices; complex materials in separate files.
 - **Fees / OA:** JAIS follows AIS **Green Open Access** (authors may self-archive with no embargo; articles free to AIS members); **no article processing charge** is stated. Copyright is transferred to AIS prior to publication.
 
 ## Declare the right category and check the length budget
@@ -28,14 +28,14 @@ Self-select among JAIS's seven categories and confirm the budget (检索于 2026
 - **Research Articles / Theory / Literature Reviews / Foundational Research** — over **~15,000 words** "are very likely to receive extra scrutiny… and may be returned to be shortened."
 - **Research Perspectives** — approximately **10,000 words.**
 - **Editorials** — **6,000–8,000 words** (typically invited).
-- **Policy and Impact** — **5,000–7,000 words.**
+- **Policy and Impact** — **5,000–7,000 words**; consult the section's Senior Editor before submitting.
 - **Absolute ceiling:** "Manuscripts that exceed **65 pages including everything** will not be sent out for review."
 
-> Confirm the abstract word limit on the live style guide — it is **待核实** from the public format page.
+> No abstract word limit or keyword count is stated on the Information for Authors, Format or Policies pages or in the Style Guide (read 2026-12-27). Keep the abstract concise and follow what the ScholarOne form asks for.
 
 ## Confirm the category one last time
 
-The single most consequential field in the JAIS submission form is the category, because it determines the Senior Editor, the reviewer pool, and the bar. Re-confirm at submission that the declared category still matches the paper after all revisions: a paper that drifted from an empirical test toward a construct-development contribution should move from Research Article to Theory; a synthesis that grew a forward-looking theoretical payoff may now be a Literature Review. A category mismatch is the most avoidable cause of a fit-screen return — fix it here, not after a rejection.
+The category is declared in the cover letter, not in the review system, which has no field for it. It is the most consequential choice you make, because it shapes the Senior Editor, the reviewer pool, and the bar. Re-confirm at submission that the declared category still matches the paper after all revisions: a paper that drifted from an empirical test toward a construct-development contribution should move from Research Article to Theory; a synthesis that grew a forward-looking theoretical payoff may now be a Literature Review. A category mismatch is the most avoidable cause of a fit-screen return — fix it here, not after a rejection.
 
 ## Double-blind anonymization
 
@@ -46,7 +46,7 @@ The single most consequential field in the JAIS submission form is the category,
 
 ## Cover letter and data materials JAIS expects
 
-- [ ] **Cover letter** (required) giving the manuscript **category**, the **word count including references and appendices**, **2-3 nominated Senior Editors** from the board plus **every Senior Editor with whom any author has a conflict of interest**, closely related research / dataset reuse, and any prior JAIS submission history
+- [ ] **Cover letter** (required) giving the manuscript **category**, the **word count including references and appendices**, **2-3 nominated Senior Editors** from the board (including the section's own Senior Editor for a category that has one) plus **every Senior Editor with whom any author has a conflict of interest**, closely related research / dataset reuse, and any prior JAIS submission history
 - [ ] Cover letter does **not** suggest reviewers — letters that do are returned for removal (re-verified 2026-11-24)
 - [ ] **Generative AI transparency document** completed and appended to the cover letter on a separate page (every new and revised submission)
 - [ ] **SEM studies:** full **correlation or covariance matrix plus descriptives** included as an appendix
@@ -58,12 +58,12 @@ The single most consequential field in the JAIS submission form is the category,
 - [ ] Category declared and within its length budget; ≤65pp absolute
 - [ ] Body is self-contained (text/tables/figures); appendices/multimedia in separate files
 - [ ] Double-spaced, Times New Roman 12 pt for the review copy; APA 7th references
-- [ ] First page elements (title, abstract, keywords) prepared per the style guide (counts 待核实)
+- [ ] First page elements (title, abstract, keywords) prepared (the author pages state no word or keyword count)
 - [ ] Statement that the paper is not under review elsewhere; prior versions disclosed
 
 ## Open-access and rights expectations to confirm before you submit
 
-JAIS follows the AIS **Green Open Access** model: authors of accepted papers may self-archive the accepted version with no embargo, and articles are free to AIS members. There is no stated article processing charge, but **copyright is transferred to AIS prior to publication** via the Copyright Release form, with certain author rights retained. Confirm the current rights and OA terms on the policies page before submitting, and make sure your coauthors and any funder mandates are compatible with green self-archiving rather than gold OA. These are policy facts that shift, so treat specifics as **待核实** at submission time.
+JAIS follows the AIS **Green Open Access** model: authors of accepted papers may self-archive the accepted version with no embargo, and articles are free to AIS members. There is no stated article processing charge, but **copyright is transferred to AIS prior to publication** via the Copyright Release form, with certain author rights retained. Confirm the current rights and OA terms on the policies page before submitting, and make sure your coauthors and any funder mandates are compatible with green self-archiving rather than gold OA. These terms were re-read on 2026-12-27; policy facts shift, so check the page again at submission time.
 
 ## Automated preflight (run this first)
 
@@ -104,7 +104,7 @@ it lists as *not checked* still needs the manual items below.
 【Cover letter】category + word count + 2-3 SE nominations + conflicted SEs + related research + GenAI transparency page; no reviewer suggestions: ready
 【SEM matrix + data】correlation/covariance + descriptives; anonymized data on request: ready/gaps
 【Body standalone】text/tables/figures only; appendices separate: yes/fix
-【Source status】verified URL / 待核实 (abstract limit)
+【Source status】verified URL / 待核实 / not stated officially (abstract limit)
 【Next skill】jais-review-process
 ```
 

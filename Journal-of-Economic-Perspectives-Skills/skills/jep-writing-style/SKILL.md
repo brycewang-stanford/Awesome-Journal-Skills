@@ -14,7 +14,7 @@ description: Use when revising sentence-level voice and the abstract/opening for
 
 ## The JEP voice
 
-JEP prose is **engaging, clear, and authoritative-but-readable** — the famous "no abstract math in the body" feel. It sounds like a knowledgeable economist explaining something fascinating to a smart colleague from another field: confident, plain, and never showing off. Run this *after* the narrative arc and balance are set; voice polish before structure is wasted.
+JEP prose is **engaging, clear, and authoritative-but-readable** — JEP asks for work that is scholarly without relying too heavily on mathematical notation. It sounds like a knowledgeable economist explaining something fascinating to a smart colleague from another field: confident, plain, and never showing off. Run this *after* the narrative arc and balance are set; voice polish before structure is wasted.
 
 ## Sentence-level rules
 
@@ -67,5 +67,5 @@ JEP prose is **engaging, clear, and authoritative-but-readable** — the famous 
 【Opening hook】[puzzle / fact / example / debate]
 【First-page test】question + stakes + rough answer by p.1? [Y/N]
 【Front matter】abstract / JEL / keywords as the editors ask? [Y/N]
-【Next step】jep-balance-and-objectivity
+【Next step】jep-editor-strategy
 ```

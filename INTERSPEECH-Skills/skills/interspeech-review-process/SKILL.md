@@ -24,6 +24,9 @@ Program Chairs — the 2027 shape below is a snapshot, not a constitution.
 | Notification | 2 Jun [5 Jun] | yes |
 | Camera-ready | 9 Jun [19 Jun] | yes |
 
+Exact dates are from the official calls; the month-only rows and the reviewer count are our
+estimates, not published by Interspeech.
+
 Desk rejection happens before any of this for not using the 2027 LaTeX template, a missing
 "Generative AI Use Disclosure" section, other format violations, papers entirely developed or
 written by AI, non-existing references, and exceeding the first-author cap (2027 author pages).
@@ -34,10 +37,12 @@ submission. That is why area choice is a strategy decision, not a form field.
 
 ## What reviewers are scored on
 
-ISCA-style review forms ask for judgments along familiar axes — novelty/relevance,
-technical correctness, quality of evaluation, clarity, and reference coverage —
-plus a listen to any audio. Exact form wording per cycle is 待核实; what is stable
-is the community's calibration:
+The [2027 call](https://interspeech2027.org/calls/call_for_papers/) names the criteria
+(read 2026-12-28). Regular papers: novelty, technical correctness, clarity of
+presentation, significance, and quality of references. Long Papers: depth of
+contribution, originality, technical correctness, clarity, quality of references, and
+potential long-term impact. The review form itself is not published. What is stable is the
+community's calibration:
 
 - "Not convincing" (evaluation too thin, no significance, wrong baseline) is the
   modal complaint — more than "not novel."
@@ -112,9 +117,9 @@ that co-author before you submit; the authors must name them at camera-ready.
 Interspeech operates at thousands-of-submissions scale with a large volunteer
 reviewer pool, which explains the texture of the process: short reviews,
 area-local calibration, no negotiation rounds, and a program committee that
-packs a five-day, many-parallel-session program. Publicly posted acceptance
-rates vary by edition and are not restated here (待核实 per cycle) — but the
-planning implication is stable: the process is one-shot per year, so the
+packs a five-day, many-parallel-session program. The 2027 pages
+state no acceptance rate beyond the Long Paper target "below 30%" (read 2026-12-28).
+The planning implication is stable: the process is one-shot per year, so the
 February version of the paper is the paper.
 
 ## Output format

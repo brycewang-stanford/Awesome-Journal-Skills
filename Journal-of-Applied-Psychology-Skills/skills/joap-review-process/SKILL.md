@@ -26,9 +26,9 @@ gate works lets you pre-empt the standard rejection reasons.
    writes the decision; the editor's letter is the rubric you must satisfy on revision.
 4. **External review** assesses the theoretical contribution, construct validity and measurement,
    design and causal warrant, analysis (SEM/HLM/mediation/meta-analysis), and transparency.
-5. **Transparency is weighed.** TOP-aligned data/materials/code sharing and preregistration factor into
-   evaluation; opacity is a mark against the paper.
-6. **Decisions.** Reject, major/minor revise-and-resubmit, or accept; expect a demanding R&R, often
+5. **Transparency is disclosed.** The paper states whether data, materials and code are posted and whether
+   it was preregistered; not following the journal's methods checklist can lead to desk rejection.
+6. **Decisions** (typical categories; the official pages read do not list them). Reject, major/minor revise-and-resubmit, or accept; expect a demanding R&R, often
    across multiple rounds, before acceptance.
 
 ## The dual gate (what gets papers in)
@@ -39,7 +39,7 @@ gate works lets you pre-empt the standard rejection reasons.
 | Construct validity / measurement | Are the constructs validly measured? | `joap-study-design` |
 | Causal / inferential warrant | Does the design support the claim (CMV, nesting)? | `joap-study-design`, `joap-data-analysis` |
 | Analytic rigor | SEM fit, indirect-effect CIs, multilevel done right? | `joap-data-analysis` |
-| Transparency | Data/materials/code shared under TOP? | `joap-open-science-and-transparency` |
+| Transparency | Data/materials/code status disclosed under TOP? | `joap-open-science-and-transparency` |
 
 ## Desk-reject and decline-without-review patterns
 
@@ -52,7 +52,7 @@ official page, but recognize these shapes:
 | Cross-sectional single-source self-report | desk reject (rigor) | add temporal/source separation or an experimental leg |
 | Better fit for a sibling venue | desk reject (fit) | make the I-O micro/measurement contribution explicit |
 | Mediation by Sobel/steps; OLS on nested data | thin-method flag | modern indirect-effect CIs; multilevel models |
-| "Data available on request," no DOIs | returned for compliance | deposit with persistent IDs before submitting |
+| No "Transparency and openness" subsection, or methods checklist not followed | desk-reject risk | write the subsection and work through the checklist |
 
 ## Worked micro-example (illustrative triage)
 
@@ -74,7 +74,7 @@ Counter-case: same finding, one cross-sectional single-source survey, no prereg,
   bear the causal/cumulative claim. Either alone usually loses.
 - A causal leg (experiment or field experiment) attached to a field study converts "interesting
   correlation" into "credible mechanism."
-- Transparency is weighed, not pass/fail — a candid exemption with an access path reads better than
+- The TOP rule for data, code and materials is disclosure — a candid exemption with an access path reads better than
   silent opacity; preregistration *quality* matters more than mere presence.
 - Expect multiple R&R rounds; reviewers test alternative explanations and measurement rivals hard.
 
@@ -100,4 +100,4 @@ Counter-case: same finding, one cross-sectional single-source survey, no prereg,
 
 ## Supplementary resources
 
-- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — masked review model, TOP weighting, action-editor process
+- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — masked review model, TOP levels, article types

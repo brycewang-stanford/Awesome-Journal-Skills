@@ -20,7 +20,7 @@ letter only if the submission site or the PC asks for one.
   case, a new simulation, a validated assumption — never a vague promise.
 - Correct factual misreadings first; a reviewer who misread a lemma or a plot is often persuadable.
 - Preserve **double-anonymity** in anything that circulates before decision (the Operational
-  Systems Track excepted).
+  Systems Track may name the deploying organization or system, never the authors).
 
 ## The change ledger for a Resubmit (the distinctive SIGMETRICS move)
 

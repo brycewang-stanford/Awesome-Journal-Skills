@@ -42,13 +42,13 @@ rules:
 ## Concurrent work and arXiv
 
 Security has an active preprint and embargoed-disclosure culture; collisions
-are common. Handle per the current CFP's wording (待核实 each cycle), with
-these stable norms:
+are common. The 2027 CFP has no concurrent-work rule (read 2026-12-27;
+recheck each cycle), so follow these community norms:
 
 - Work public after your submission date is concurrent; note it in the
   camera-ready without being forced to claim priority battles in review.
-- Your own preprint: check the cycle's anonymity policy before linking
-  anything; never cite your preprint in a way that deanonymizes.
+- Your own preprint: the 2027 CFP allows arXiv posting during review but not wide
+  advertising; never cite your preprint in a way that deanonymizes.
 - A vendor advisory or incident report covering "your" vulnerability is not
   a research paper, but reviewers expect it acknowledged and differenced.
 
@@ -71,7 +71,8 @@ versions of the same title differ in content and year.
 ```bash
 # For each load-bearing citation:
 # 1. dblp is the venue authority for conf/sp and siblings
-curl -s "https://dblp.org/search/publ/api?q=<title>&format=json" | jq '.result.hits.hit[].info | {title, venue, year}'
+#    (on 2026-12-28 dblp answered scripts with a bot check; if jq fails, search https://dblp.org in a browser)
+curl -sG "https://dblp.org/search/publ/api" --data-urlencode "q=<title>" -d format=json | jq '.result.hits.hit[].info | {title, venue, year}'
 # 2. Cross-check pages/DOI on IEEE Xplore for S&P papers
 # 3. Cite the peer-reviewed version; mention the preprint only if content differs
 ```

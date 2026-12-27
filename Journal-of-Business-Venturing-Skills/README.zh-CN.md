@@ -15,7 +15,7 @@
 
 本仓库立场鲜明，**不是**通用的"管理学写作"工具箱，而是**专为 JBV** 打造的技能栈，围绕 JBV 的核心门槛构建：论文必须照亮**各种形态的创业现象(entrepreneurial phenomenon)**，并对创业理论做出明确贡献 —— 创业必须是**核心**，而非顺带的实证场景。技能覆盖：现象驱动的选题、跨学科理论发展(经济学、心理学、社会学)、在创业对话中的文献定位、方法多元的研究设计与分析(新创企业数据计量、实验、质性过程研究、混合方法)、理论贡献的框定、爱思唯尔体例的图表与文风、在双盲评审下经 Editorial Manager 投稿、领域/处理编辑评审流程，以及 R&R 答复信。
 
-> 仅沉淀持久规范。编辑团队、领域编辑分工、开放获取费(APC)、指标和政策都会变化 —— 请始终以 ScienceDirect 官方《作者指南》、编辑委员会页、开放获取页与 Editorial Manager 门户为准。`resources/official-source-map.md` 已于 2026-06-20 刷新。
+> 仅沉淀持久规范。编辑团队、领域编辑分工、开放获取费(APC)、指标和政策都会变化 —— 请始终以 ScienceDirect 官方《作者指南》、编辑委员会页、开放获取页与 Editorial Manager 门户为准。`resources/official-source-map.md` 已于 2026-12-27 刷新。
 
 ---
 
@@ -32,7 +32,7 @@ JBV 的约束与一般管理学或经济学期刊有实质差异：
 | 稿件分流       | 共同主编之下由**领域/处理编辑**组织评审                      | 与相关创业领域的契合度影响分流与结果                       |
 | 评审           | **双盲(double-anonymized)**；至少两位审稿人                  | 须彻底匿名(去除姓名、单位、致谢)                           |
 | 投稿系统       | 爱思唯尔 **Editorial Manager**；首投引用格式灵活             | 单独标题页 + 匿名稿件；可同时投 Data in Brief / MethodsX   |
-| 声明           | 须同时提供**竞争性利益声明**与**生成式 AI 使用声明**         | 投稿时两者均为强制                                         |
+| 声明           | **竞争性利益声明**必填；使用过生成式 AI 时须另作**AI 使用声明** | 即使无利益冲突也须填写声明工具                             |
 | 数据           | 爱思唯尔 **Option C** 研究数据政策                           | 存储/引用/链接数据，或说明为何无法共享                     |
 
 通用的"科技写作"或"社会科学方法"技能包无法覆盖这些约束。
@@ -110,14 +110,14 @@ jbv-rebuttal
 | `jbv-data-analysis`         | 生存/选择/面板估计、样本流失、内生性、稳健性                          |
 | `jbv-contribution-framing`  | 对创业理论的明确贡献 + 边界条件                                       |
 | `jbv-tables-figures`        | 创业数据表、过程模型、交互效应图(爱思唯尔体例)                        |
-| `jbv-writing-style`         | 现象前置的论证、主动语态、爱思唯尔作者-年份引用体例                   |
+| `jbv-writing-style`         | 现象前置的论证、主动语态、爱思唯尔引用体例(录用后为方括号数字编号)                   |
 | `jbv-submission`            | Editorial Manager 投稿预检 + 匿名、声明、同步投稿                     |
 | `jbv-review-process`        | JBV 领域编辑评审/决议如何运作；读懂决议信                             |
 | `jbv-rebuttal`              | 多轮 R&R 修改与逐条答复信                                             |
 
 ### 资源
 
-- [`resources/official-source-map.md`](resources/official-source-map.md) —— 每条所用事实 + 官方 URL + 访问日期；2026-06-20 已刷新
+- [`resources/official-source-map.md`](resources/official-source-map.md) —— 每条所用事实 + 官方 URL + 访问日期；2026-12-27 已刷新
 - [`resources/external_tools.md`](resources/external_tools.md) —— 创业数据源(GEM / PSED / Kauffman / PitchBook / Crunchbase / Kickstarter)与分析软件(Stata 生存/面板、R `fixest`/`survival`、NVivo、fsQCA、G*Power)
 
 ---
@@ -128,7 +128,7 @@ jbv-rebuttal
 - **天然跨学科** —— 立足经济学、心理学与社会学，并欢迎人类学、地理学、历史学及多个职能领域。
 - **领域/处理编辑分流** —— 稿件由当前共同主编体系下的领域编辑组织评审；与相关创业领域的契合度很关键。
 - **理论、叙事与诠释** —— JBV 在假设检验之外，也推崇有趣的叙事性与诠释性理论化。
-- **FT50 / 学科定义级旗舰** —— 理论门槛高；偏题或理论化不足的稿件常被直接拒稿(desk reject)。
+- **FT50 / 学科定义级旗舰** —— 理论门槛高；偏题或理论化不足的稿件有被直接拒稿(desk reject)的风险。
 - **内置同步投稿** —— Data in Brief / MethodsX 附件可在 Editorial Manager 流程中一并提交。
 
 ---

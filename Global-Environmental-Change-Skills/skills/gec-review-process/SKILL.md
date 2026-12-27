@@ -1,6 +1,6 @@
 ---
 name: gec-review-process
-description: Use to understand how Global Environmental Change (GEC) evaluates a manuscript — double-anonymized review, editorial screening for scope and social-science fit, the role of multiple external reviewers, and the decision categories. Sets expectations and shapes the paper to survive review; it does not contact editors.
+description: Use when you need to understand how Global Environmental Change (GEC) evaluates a manuscript — double-anonymized review, editorial screening for scope and social-science fit, the role of multiple external reviewers, and the decision categories. Sets expectations and shapes the paper to survive review; it does not contact editors.
 ---
 
 # Review Process (gec-review-process)

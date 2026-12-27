@@ -53,8 +53,8 @@ submission-system URL, graphical-abstract specs, and article-type consultation r
 - **Short communication** — a focused contribution, **~4,000 words**.
 - **Perspective** — a forward-looking opinion piece, **~2,000 words**, under **rapid review**.
 - **Comment** — a short response to published work, **~1,000 words**.
-- **Review article** — usually method-application focused rather than descriptive synthesis; consult the
-  editors first where the guide requires pre-submission advice.
+- **Review article** — usually method-application focused rather than descriptive synthesis; submit only
+  after consulting the editors (this applies to Perspectives too).
 
 ---
 

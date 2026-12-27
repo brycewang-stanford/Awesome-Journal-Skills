@@ -38,7 +38,7 @@ description: Use when running the final delivery preflight for a commissioned An
 
 ### Transparency
 - [ ] Search account documented (databases, terms, dates, in/out) — near-PRISMA where applicable
-- [ ] Any meta-analysis: effect data + code reproducible and depositable (OSF DOI)
+- [ ] Any meta-analysis: effect data + code reproducible and depositable (repository DOI)
 
 ### Declarations
 - [ ] Conflict-of-interest / potential-bias disclosure prepared per Annual Reviews policy

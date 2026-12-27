@@ -14,7 +14,7 @@ describes **CCS 2027 (Atlanta, USA, October 11-15, 2027)**; first-cycle abstract
 **January 11, 2027** and full papers **January 15, 2027** (11:59 PM AoE). CCS 2026 (The Hague,
 November 15-19, 2026) has met and is kept as labelled history. The site's news log still calls the
 posted call a draft to be finalized, so reopen it before each deadline. The full trail, including
-everything still marked 待核实, is in
+what the organizers have not yet published, is in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## What makes CCS different from its siblings
@@ -36,8 +36,8 @@ conferences:
   (CCS 2027), bibliography and appendices included.
 - **R0 triage is new in 2027.** Track chairs reject clearly immature papers shortly after the
   full-paper deadline, so contribution, evaluation, and readability must be evident at once.
-- **Anonymized submission with third-person self-citation.** Papers not properly anonymized may
-  be rejected without review.
+- **Anonymized submission with third-person self-citation.** Papers not properly anonymized are
+  desk-rejected without review.
 - **An "Open Science" appendix is mandatory** (2027): after the body and bibliography, list
   every artifact needed to evaluate the paper and how to reach it, or state that none is needed.
   The anonymous URL must be in the paper and on HotCRP by the full-paper deadline; its content may
@@ -52,8 +52,9 @@ conferences:
 - **Withdrawal is restricted** after the full-paper stage: exceptional circumstances only, with
   Program Chair approval.
 - **Decisions are not binary.** Accept, minor revision (revise within the cycle), or reject.
-- **Optional post-acceptance artifact evaluation** awards ACM badges — Artifacts Available,
-  Functional, Reusable, and Results Reproduced — printed on the paper's first page.
+- **Optional post-acceptance artifact evaluation.** CCS 2026 awarded ACM badges — Artifacts Available,
+  Functional, Reusable, and Results Reproduced — printed on the paper's first page; the 2027 call for
+  artifacts is not out yet.
 - **The reviewers are adversarial.** A SIGSAC PC attacks your threat model, looks for the
   assumption that makes the attack easy, and expects defenses to face an adaptive attacker.
 
@@ -70,7 +71,7 @@ conferences:
 | [`ccs-supplementary`](skills/ccs-supplementary/SKILL.md) | Split content between the 12-page body and appendices — including the ethics section — by review status, not convenience. |
 | [`ccs-artifact-evaluation`](skills/ccs-artifact-evaluation/SKILL.md) | Package attacks, defenses, and measurements for the ACM badge ladder with one command per headline result. |
 | [`ccs-submission`](skills/ccs-submission/SKILL.md) | Final HotCRP audit: abstract registration, page and template checks, anonymity sweep, ethics section, cap, and dual-submission triage. |
-| [`ccs-review-process`](skills/ccs-review-process/SKILL.md) | Model the two-cycle pipeline, the decision categories, the ethics reviewer, and where author leverage exists. |
+| [`ccs-review-process`](skills/ccs-review-process/SKILL.md) | Model the two-cycle pipeline, the decision categories, ethics scrutiny, and where author leverage exists. |
 | [`ccs-author-response`](skills/ccs-author-response/SKILL.md) | Map objections onto threat model, evidence, and ethics, and answer with anonymous, evidence-anchored rebuttals for the meta-reviewer. |
 | [`ccs-camera-ready`](skills/ccs-camera-ready/SKILL.md) | Convert acceptance into a correct ACM DL entry: de-anonymization, rights forms, badge placement, disclosure timing, and presentation. |
 
@@ -78,7 +79,7 @@ conferences:
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Official sources with URLs and access dates; the CCS 2027 calendar; the 2026-to-2027 change table; the explicit 待核实 list. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Official sources with URLs and access dates; the CCS 2027 calendar; the 2026-to-2027 change table; the list of points not yet published. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces plus author-side verification passes to run before upload. |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Six metadata-verified CCS papers (four Test-of-Time winners) across six contribution types, with self-check questions and an anti-misattribution guide. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional side-channel abstract and introduction rebuilt to the CCS first-page arc, before → after. |
@@ -158,7 +159,9 @@ ACM-CCS-Skills/
   when needed · up to **7 papers per author per cycle** · first-cycle rejects cannot return the
   same year.
 - Optional artifact evaluation; accepted papers publish open access in the ACM Digital Library.
-  Authors outside ACM Open institutions may need to pay an APC; the 2027 amount is not published yet.
+  Authors outside ACM Open institutions may need to pay an APC; the CCS call gives no 2027 amount. Another ACM call
+  ([EuroSys 2027](https://2027.eurosys.org/cfp.html), read 2026-12-28) quotes ACM's subsidized rate: USD 500 ACM/SIG members,
+  750 non-members.
 
 **CCS 2026 (history, closed):** The Hague, November 15-19, 2026. Cycle A abstract Jan 7 / paper
 Jan 14 / notification Apr 9; Cycle B abstract Apr 22 / paper Apr 29 / notification Jul 17, 2026. APC
@@ -171,8 +174,8 @@ This pack separates three classes of statement, and the skills keep them disting
 1. **Verified edition-labelled facts** — carry dates/caps and trace to a numbered source in the
    source map (e.g., the 12-page body, the two-cycle structure, the cycle deadlines).
 2. **Reported facts** — found only in secondary sources and labeled as such.
-3. **Unverifiable-at-check-time items** — explicitly marked 待核实 and phrased as questions to
-   resolve, never as facts (e.g., the 2027 APC amount, the CCS 2027 call for artifacts).
+3. **Points not stated or not yet published on 2026-12-28** — listed as such in the source map,
+   never as facts (e.g., the CCS 2027 rebuttal format, the CCS 2027 call for artifacts).
 
 If you find any statement in the skills that presents class 2 or 3 material as class 1, treat
 it as a bug and fix it against the live official pages.
@@ -181,9 +184,9 @@ it as a bug and fix it against the live official pages.
 
 - Every date and cap above is a snapshot of **CCS 2027 as posted on 2026-12-27**; reopen the current
   `sigsac.org/ccs/CCS<year>` CFP and the cycle's HotCRP site before deadline-sensitive advice.
-- Items that could not be verified live on 2026-12-27 are marked 待核实 in the source map —
-  notably the 2027 APC amount, the exact rebuttal format, the HotCRP submission links, and the
-  2027 call for artifacts. Do not state these as facts until confirmed.
+- The source map lists what the official pages did not state on 2026-12-28: the exact rebuttal
+  format, the HotCRP submission links, registration pricing and the 2027 call for artifacts. Do not
+  state these as facts until they are published.
 - CCS chairs and policy re-set every edition and can differ between the two cycles; treat
   editor-style continuity assumptions (carried over from journal packs) as errors here.
 - When adding exemplar papers, follow the verification recipe at the end of

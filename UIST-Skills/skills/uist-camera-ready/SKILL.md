@@ -106,7 +106,9 @@ whose submission compiled through local hacks:
 ## Conference logistics start now
 
 - Registration and the presenting author: the 2026 CFP says only that the talk is
-  "delivered by one or more authors of the paper" (any remote option 待核实); 2026
+  "delivered by one or more authors of the paper", calls the conference fully in-person and
+  states no remote option (read 2026-12-28); full papers got 12 minutes (10 + 2 for
+  questions) and short papers 8 (6 + 2); 2026
   full-conference registration ran $900-$1,250 for ACM/SIGCHI members and non-members
   depending on date. Start visa paperwork as soon as notification lands — for UIST 2026
   (Detroit, November 2-5) or UIST 2027 (Vienna, October 26-29, 2027) it can take longer

@@ -19,7 +19,10 @@ acceptance** and online appendices without size restriction; the guidelines add 
 newer Internet Archive copy, captured 2026-12-07
 (<https://web.archive.org/web/20261207173139/https://direct.mit.edu/rest/pages/submission-guidelines>):
 limits, fee and author rules unchanged; the page adds an AI rule for referees and a comments
-and corrections policy. The editorial-info page was not re-read that day.
+and corrections policy. **2026-12-28:** that copy was read in full again for the two open items below, and the
+editorial-info page was read from its 2026-11-29 archive copy
+(<https://web.archive.org/web/20261129143536/https://direct.mit.edu/rest/pages/editorial-info>):
+co-chairs and editors unchanged.
 
 Use this map as a provenance ledger. MIT Press pages are the governing source for
 submission rules, editorial information, and data/code policy. Because these pages
@@ -101,7 +104,7 @@ uploading a manuscript or paying a fee.
 |------|--------|
 | Publisher / journal home: MIT Press Direct | MIT Press journal home |
 | Editorial home / Dataverse affiliation: Harvard Kennedy School | Harvard Dataverse API; MIT Press editorial info |
-| Current co-chairs: Will Dobbie and Tavneet Suri (re-verified 2026-11-23; Fisman no longer listed) | MIT Press editorial-info page |
+| Current co-chairs: Will Dobbie and Tavneet Suri (re-verified 2026-12-28 from the 2026-11-29 archive copy; Fisman no longer listed) | MIT Press editorial-info page |
 | Single-anonymized (single-blind) review | MIT Press submission guidelines, peer-review taxonomy |
 | Generative-AI disclosure by all authors (tools, models, versions, purposes) | MIT Press submission guidelines |
 | Main paper <=45 pages at acceptance (encouraged at submission); online appendices unrestricted | MIT Press submission guidelines |
@@ -111,15 +114,16 @@ uploading a manuscript or paying a fee.
 | Abstract <=100 words, JEL-suitable, with EconLit classification number(s) | MIT Press submission guidelines |
 | Short Papers <=6000 words and <=5 exhibits (+200 words per unused exhibit); Short-Paper online appendix <=20 pages; manuscript self-contained | MIT Press submission guidelines |
 | Submission fee US$125, nonrefundable, for new submissions; waivers for individual subscribers and majority low/lower-middle-income author teams | MIT Press submission guidelines; Editorial Express fee step |
-| Proprietary data flagged at submission; hold fee until policy compliance is confirmed | MIT Press submission-guidelines snippets |
+| Proprietary data indicated at submission; compliance questions go to the editors; no fee hold is stated | MIT Press submission guidelines |
 | Data/code/README posted before publication to permit replication | MIT Press submission-guidelines snippets |
 | Replication archive is REStat Harvard Dataverse, not openICPSR or JAE | Harvard Dataverse API |
 | Most pre-volume-92 articles were outside the data-availability-policy period | Harvard Dataverse API |
 
 ## Operational notes for this pack
 
-- The pack should state the **US$125** fee as a new-submission fee and keep the
-  proprietary-data hold as an explicit pre-payment gate.
+- The pack should state the **US$125** fee as a new-submission fee, paid online at the time of
+  submission. It is nonrefundable, so authors with doubts about proprietary data should write to
+  the editors before they submit. That is advice, not a journal rule.
 - The pack should state that empirical papers need data/code/README materials before
   publication and should route users to the **REStat Harvard Dataverse**.
 - The pack should not claim a dedicated pre-acceptance reproducibility verifier unless
@@ -129,15 +133,16 @@ uploading a manuscript or paying a fee.
 - The pack should not name a full editorial board beyond the co-chairs unless the live
   MIT Press Editorial Info page has been consulted in the submission pass.
 
-## UNVERIFIED / 待核实
+## Settled on 2026-12-28 (guidelines, archive copy of 2026-12-07, read in full)
 
-- **Proprietary-data fee hold.** The 2026-06-20 snippets said proprietary-data papers
-  should hold the fee until the editorial office confirms compliance. The full guidelines
-  text read on 2026-11-23 says only that proprietary data must be indicated at submission
-  and that authors with compliance questions should write to the editors; the hold is
-  kept in the skills as a cautious practice but is not confirmed on the page.
-- **"Notes" as a separate category.** The 2026-11-23 guidelines name regular papers and
-  Short Papers only; the skills' Article / Note / Short Paper split is not confirmed.
+- **Proprietary-data fee hold: not a journal rule.** The page says to indicate proprietary data at
+  submission, to write to the editors with remaining compliance questions, and to pay the fee online at
+  the time of submission. It does not ask authors to hold the fee. The skills no longer say it does.
+- **"Notes" as a separate category: does not exist.** The page names full-length papers, Short Papers, and
+  comments and corrections on published REStat papers. "Note" was removed from the skills.
+- **Exhibits and front matter.** The page asks for captions and legends understandable without the text, no
+  vertical rules, labelled axes, and each table or figure on a separate page. It says nothing about
+  significance stars, standard errors in parentheses, or keywords, so the skills call those convention.
 
 ## Machine-readable submission rules
 
@@ -147,7 +152,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "The Review of Economics and Statistics",
-  "verified": "2026-12-27",
+  "verified": "2026-12-28",
   "rules": {
     "abstract_words_max": {"value": 100, "source": "https://direct.mit.edu/rest/pages/submission-guidelines"},
     "jel_codes_required": {"value": true, "source": "https://direct.mit.edu/rest/pages/submission-guidelines", "note": "EconLit classification number(s) required with the abstract; editors are assigned by JEL code"},

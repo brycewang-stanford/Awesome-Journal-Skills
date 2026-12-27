@@ -17,8 +17,8 @@ PDF entirely*.
 | Home | Best for | Constraint |
 |---|---|---|
 | Extended technical report (arXiv or institutional) | Full proofs, extra experiments, parameter sweeps, tuning details | Cite it from the paper by version; single-blind review makes this uncomplicated |
-| Artifact repository | Configs, raw results, additional plots, per-workload breakdowns | Must be tagged so cited numbers stay stable |
-| The paper itself | Anything a reviewer needs to *judge* the claims | The only place reviewers are obliged to look |
+| Artifact repository | Configs, raw results, additional plots, per-workload breakdowns | Supplemental material is mandatory at submission (public archival URL, or explain why not); tag it so cited numbers stay stable |
+| The paper itself | Anything a reviewer needs to *judge* the claims | Do not count on links: reviewers consider the supplemental material, but the claims are judged here |
 
 Because PVLDB review is single-blind, posting the extended report under your
 own names is normal practice, not an anonymity hazard — the inverse of the

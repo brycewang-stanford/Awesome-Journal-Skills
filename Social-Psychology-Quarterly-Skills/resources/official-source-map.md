@@ -70,7 +70,8 @@ wording that may have changed after this refresh.
 - **SAGE SPQ Submission Guidelines, "Preparation of Manuscripts"** — Verifies double-spaced
   manuscripts, preferred 12-point type, margins of at least 1-1/4 inches, **Article** initial submissions
   of **10,000 words or less** including all parts and excluding supplementary materials,
-  **Notes** of **5,000 words or less**, and optional online-only appendices with no word
+  **Notes** of **5,000 words or less** (new empirical tests of existing theory, replications, theoretical
+  contributions, or methodological advances), and optional online-only appendices with no word
   limit for methods, procedures, data, code, instruments, supplemental analyses, or
   discussion.
 - **SAGE SPQ Submission Guidelines, title page / abstract / style sections** — Verifies that
@@ -120,7 +121,8 @@ wording that may have changed after this refresh.
   from acceptance to online publication **69 days** (snapshot 2025-11-18).
 - **ASA annual report for 2025** — 161 submissions, 119 of them new; 66 percent of new submissions sent for peer
   review; acceptance rate 14.5 percent on ASA's definition (accepted manuscripts over all decisions); 9.9 weeks
-  on average from submission to decision.
+  on average from submission to decision. Decisions it reports: rejected, revise and resubmit (sometimes a second
+  one), accepted subject to minor changes, accepted unconditionally.
 - **SAGE SPQ Submission Guidelines, masking procedure** — Verifies the practical review gate:
   the manuscript must arrive blinded, and an under-blinded file is temporarily rejected for
   reformatting before review resumes.

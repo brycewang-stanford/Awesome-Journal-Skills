@@ -31,8 +31,8 @@ deep-learning systems result.
 | Track | 2026 review | Best for |
 |---|---|---|
 | Research | Triple-blind | A novel mining algorithm/mechanism with baselines and scale evidence |
-| Applied | Single-blind (new in 2026) | A deployed/industrial system with measured real-world impact |
-| Blue Sky | CCC-sponsored | A visionary, forward-looking position with a research agenda |
+| Applied | Single-blind (new in 2026) | A deployed system, a novel or interdisciplinary application, a new dataset or benchmark, or a comprehensive experimental analysis |
+| Blue Sky | Single-blind (CCC-sponsored in 2026) | A visionary, forward-looking position with a research agenda |
 
 If a project is a deployed system whose contribution is the deployment and its measured
 outcomes, the Applied Track fits and spares you the triple-blind anonymization burden. If
@@ -45,6 +45,7 @@ the contribution is the algorithm and the deployment is illustrative, stay on Re
 | Named mining mechanism + baselines + scaling curve | Core fit — the house genre |
 | Anomaly/graph/pattern/stream mining with a discovery-validity argument | Core fit |
 | Deployed system with quantified impact, deployment is the point | Applied Track |
+| New dataset/benchmark, or a broad experimental comparison of existing methods | Applied Track (2026 scope) |
 | Pure statistical/theoretical mining analysis | Better served at SDM |
 | Broad deep-learning method, little mining specificity | Route to an ML flagship |
 | Database-systems or query contribution | Route to ICDE/SIGMOD/VLDB |

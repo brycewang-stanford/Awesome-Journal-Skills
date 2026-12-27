@@ -66,14 +66,15 @@ one where the first fifteen minutes succeed:
 
 ```text
 artifact/
-  README.md            # claims -> badge(s) sought; hardware/software needs up front
-  GETTING_STARTED.md   # <=30 min smoke path: build, tiny topology, one sanity result
+  README.md            # claims -> badge(s) sought; hardware/software needs up front; the '27 call
+                       # requires two sections: "Getting Started Instructions" (<=30 min smoke
+                       # path: build, tiny topology, one sanity result) and "Detailed Instructions"
   CLAIMS.md            # paper claim -> experiment -> script -> expected output ± variance
   setup/               # topology recipes: containers/CloudLab profile/VM configs
   traces/              # shippable traces or synthetic generators + fidelity notes
   experiments/<id>/    # one runnable unit per paper experiment (run.sh + provenance)
   figures/Makefile     # regenerate paper figures from logs (fresh or shipped)
-LICENSE                # explicit license; unlicensed code is not "available"
+LICENSE                # explicit license; advisable for reuse, not a badge condition
 ```
 
 NSDI-specific packaging notes:
@@ -90,7 +91,7 @@ NSDI-specific packaging notes:
 ## Dry-run protocol before submission
 
 The single highest-yield hour: a lab member who did not build the artifact follows
-`GETTING_STARTED.md` on a machine you did not prepare.
+the "Getting Started Instructions" on a machine you did not prepare.
 
 1. Fresh VM or container, no lab dotfiles, no cached dependencies.
 2. Stopwatch on: record where the reader stalls, every undocumented assumption, and
@@ -125,7 +126,7 @@ The single highest-yield hour: a lab member who did not build the artifact follo
 
 ```text
 [Badge plan] sought badges + honest basis for each
-[Fifteen-minute test] GETTING_STARTED verified on a clean machine? time observed
+[Fifteen-minute test] Getting Started Instructions verified on a clean machine? time observed
 [Scale strategy] downscale config + surviving-trends statement present?
 [Trace shippability] per-dataset: ship / substitute / withhold (documented)
 [Community Award] public release date vs final-papers deadline

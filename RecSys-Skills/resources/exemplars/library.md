@@ -71,7 +71,7 @@ ask the self-check before calling your paper "RecSys-shaped."
 
 ### Counterfactual / off-policy recommendation (causal evaluation)
 
-- **Bonner & Vasile, "Causal Embedding for Recommendation," RecSys 2018 (Best Long Paper).**
+- **Bonner & Vasile, "Causal Embeddings for Recommendation," RecSys 2018 (Best Long Paper).**
   Verified on ACM DL / dblp (12th ACM Conference on Recommender Systems, Vancouver).
   - **Why it is an exemplar:** frames recommendation as an **intervention** and optimizes for the
     incremental effect of a recommendation rather than logged clicks — the counterfactual framing
@@ -112,7 +112,7 @@ ask the self-check before calling your paper "RecSys-shaped."
 | Evaluation methodology / reproducibility | Ferrari Dacrema, Cremonesi & Jannach, "Are We Really Making Much Progress?" | 13th / 2019 | Tuned-baseline re-evaluation |
 | Deployed industrial system | Covington, Adams & Sargin, "DNNs for YouTube Recommendations" | 10th / 2016 | Offline + production A/B |
 | Top-N algorithm | Christakopoulou & Karypis, "Local Item-Item Models" | 10th / 2016 | Offline ranking metrics |
-| Counterfactual / off-policy | Bonner & Vasile, "Causal Embedding for Recommendation" | 12th / 2018 | Logged-feedback / interventional |
+| Counterfactual / off-policy | Bonner & Vasile, "Causal Embeddings for Recommendation" | 12th / 2018 | Logged-feedback / interventional |
 | Conversational / user modeling | Zhang et al., "Towards Empathetic Conversational RecSys" | 18th / 2024 | Beyond-accuracy + user metrics |
 | Beyond-accuracy risk control | De Toni et al., "You Don't Bring Me Flowers" | 19th / 2025 | Distribution-free risk guarantee |
 

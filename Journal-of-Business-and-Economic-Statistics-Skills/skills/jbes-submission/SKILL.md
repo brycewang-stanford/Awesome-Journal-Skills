@@ -12,24 +12,34 @@ description: Use when running the final pre-submission preflight for the Journal
 - Confirming the data/code supplement and declarations are ready
 - Drafting the cover letter for a multi-Co-Editor journal
 
-## Process facts (verified 2026-06-20, with live-T&F preflight required)
+## Process facts (verified 2026-12-27)
 
 - JBES is published by **Taylor & Francis on behalf of the American Statistical Association (ASA)**; it
   is offered as **Open Select** / hybrid open access.
 - Current Joint Editors are **Yingying Fan**, **Michael Kolesár**, and **Dacheng Xiu** per the official
   T&F search snippet; target the cover letter accordingly (see jbes-review-process).
-- The live T&F author-instruction page must be opened before declaring a submission ready. This pack
-  does not hard-code platform, fees, manuscript length, abstract limit, review anonymity model, or
-  required citation style from indirect evidence.
+- **Submission fees start on January 6, 2027** (T&F journal page, search rendering 2026-12-27). The amount
+  is not confirmed (待核实): the page it links to could not be read, and T&F and ASA searches on 2026-12-28 gave no amount. T&F fees are non-refundable and are not
+  charged again for an invited revision.
+- **Length:** a typical paper has no more than **35 pages**, including abstract, tables, references and
+  figures. Accepted papers rarely exceed 30 double-spaced pages. (JBES instructions, archive snapshot 2022-10-08.)
+- **Abstract:** at most **200 words**. **Key words:** three to five.
+- **Review:** **double-anonymous**. Upload one anonymous PDF and one PDF with author details.
+- **Format:** 12-point, fully double-spaced, letter-size pages, one-inch margins; ASA author-date references;
+  tables and figures in the body. (ASA Style Guide, April 2025, and the 2022 instructions.)
+- **Submission site:** the T&F Submission Portal, reached from the JBES home page (snapshot 2025-07-11).
+- The live T&F instructions page refuses automated reads. Open it in a browser and confirm the fee amount and
+  the page limit before filing.
 
 ## Preflight checklist
 
 ### Files & format
-- [ ] Manuscript prepared per the **live** JBES instructions (format, length, abstract, and file rules)
+- [ ] At most 35 double-spaced pages, all included; abstract at most 200 words; three to five key words
 - [ ] Theorems precise and self-contained; heavy proofs in an appendix
 - [ ] Tables/figures numbered, called out in order, with self-contained notes (see jbes-tables-figures)
-- [ ] References in the journal's required style after live T&F check
-- [ ] If the live page requires anonymization, the manuscript and PDF metadata are anonymized
+- [ ] References in ASA author-date style
+- [ ] Two PDFs: an anonymous one (names, affiliations, acknowledgments, funding and PDF metadata removed; own work cited in the third person) and one with author details
+- [ ] Fee amount read on the live page if submitting on or after January 6, 2027
 
 ### Supplement (ASA expectation)
 - [ ] Data-and-code supplement assembled (see jbes-replication-and-data-policy)
@@ -38,7 +48,7 @@ description: Use when running the final pre-submission preflight for the Journal
 
 ### Declarations
 - [ ] Conflict-of-interest / funding disclosures prepared per ASA/T&F ethics policy
-- [ ] Confirmed the paper is not under review elsewhere
+- [ ] Written declaration: not published or under review elsewhere, and approved by all co-authors
 - [ ] Proprietary/restricted data flagged with access steps and any waiver request
 
 ### Cover letter
@@ -70,8 +80,9 @@ it lists as *not checked* still needs the manual items below.
 
 ## Anti-patterns
 
-- Asserting the platform, fee, length limit, or review-anonymity model without checking the live page
-- Submitting strong theory with no empirical application (off-scope at a methods-with-empirics journal)
+- Quoting a submission-fee amount that was not read on the live page
+- Uploading only one PDF, or leaving acknowledgments and funding in the anonymous version
+- Submitting strong theory with no clear empirical relevance (off-scope at a methods-with-empirics journal)
 - Omitting the data/code supplement that ASA policy expects
 - A generic cover letter that ignores the multi-Co-Editor model
 - Budgeting an APC figure that was never officially confirmed
@@ -81,15 +92,15 @@ it lists as *not checked* still needs the manual items below.
 
 | What gets a JBES submission bounced early | Fix this skill enforces |
 |----|----|
-| Strong theory, no empirical application | Add the substantive macro/finance/micro case; the empirics requirement is real, not optional |
+| Strong theory, no empirical application | Add the substantive macro/finance/micro case; the scope asks for clear empirical relevance, and most articles show it in an application |
 | An off-the-shelf method on new data, no methodological increment | Reframe around the novel adaptation, or re-route to an applied economics journal |
 | Data/code supplement missing | Assemble it per ASA expectation before pressing submit (see jbes-replication-and-data-policy) |
 | Generic cover letter to a single "Editor" | Target a plausible handling Co-Editor; there is no single Editor-in-Chief |
 | APC budgeted from a non-official figure | Treat the charge as Open Select/optional and confirm; do not assume a number |
 
 Calibration anchor (hedged): JBES is published by **Taylor & Francis on behalf of the ASA** as Open
-Select (hybrid OA). Treat platform, fees, length and abstract limits, review-anonymity model, and
-citation style as live-page preflight items; do not infer them from other T&F journals.
+Select (hybrid OA). Treat the submission-fee amount and the current page limit as live-page preflight
+items; do not infer them from other T&F journals.
 
 ## Submission pass for Journal of Business & Economic Statistics
 
@@ -97,14 +108,15 @@ Run this as a concrete capability pass. First lock the statistical estimand, ide
 
 - **Primary move:** Treat current official instructions as volatile; verify portal, file format, anonymity, length, data, ethics, and disclosure requirements before saying ready.
 - **Decision ledger:** return `claim / evidence / blocker / next edit` rows so the next pass can patch the manuscript directly.
-- **Sibling comparison:** compare against Journal of Econometrics for theory-heavy methods, Econometric Theory for proof-first work, Quantitative Economics for economics-theory methods; if the neighboring outlet has the stronger audience claim, recommend re-routing before polishing.
+- **Sibling comparison:** compare against Journal of Econometrics for theory-heavy methods, Econometric Theory for proof-first work, Quantitative Economics for quantitative and computational economics; if the neighboring outlet has the stronger audience claim, recommend re-routing before polishing.
 - **Verification floor:** before submission-ready advice, open the live T&F instructions and name the one
   submission-only fact that could change the recommendation.
 
 ## Output format
 
 ```
-【Live T&F facts checked】platform / fee / length / abstract / review model / style? [Y/N]
+【Rules met】<=35 pp / abstract <=200 words / 3-5 key words / two PDFs / ASA style? [Y/N]
+【Fee】amount read on the live page (fees start 2027-01-06)? [Y/N]
 【Manuscript】theorems + exhibits + references ready? [Y/N]
 【Supplement】code+data + data availability statement + seeds? [Y/N]
 【Declarations】COI / funding / not-under-review / restricted-data? [Y/N]

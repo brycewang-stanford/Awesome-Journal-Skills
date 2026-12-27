@@ -27,7 +27,7 @@ Conference                            Mar 20-24, 2027        Jan 31-Feb 4, 2026
 The 2027 call lists **one submission date and no fall round**, although its HotCRP site is named
 `ppopp27-summer`. One paragraph of that call still says the response period was October 6–8; its
 Important Dates list and the dates page both say **October 13–15**. The next open gate belongs to
-PPoPP 2028, whose call was not found on 2026-12-27 (待核实).
+PPoPP 2028, whose call was not published on 2026-12-28.
 
 ## Backward plan from the deadline
 
@@ -56,7 +56,7 @@ final figures.
 
 - **Accepted for a talk:** proceed to the artifact round and the camera-ready.
 - **Automatic poster consideration:** a paper not accepted for a regular presentation is
-  **automatically considered for the poster track**, with a **two-page summary in the proceedings**
+  **automatically considered for the poster track**, with a **two-page summary in the proceedings** if the poster is accepted
   — a real, citable outcome. Decide in advance whether you would take it.
 - **Rejected outright:** reroute via `ppopp-topic-selection` (CGO/PLDI/ASPLOS/SC or a later PPoPP
   round) rather than resubmitting unchanged.
@@ -74,7 +74,7 @@ final figures.
 - Camera-ready (**PPoPP 2027: 15 January 2027**) de-anonymizes, completes ACM rights/metadata, and
   fixes the artifact DOI and any earned badges — see `ppopp-camera-ready`.
 - Presentation happens inside the co-located week. The 2027 call states no author-registration or
-  in-person rule (待核实), so read the acceptance email.
+  in-person rule (read 2026-12-28), so read the acceptance email.
   Registration and travel for the HPCA/CGO/PPoPP/CC venue are shared logistics — book early.
 
 ## Calibration and reverify

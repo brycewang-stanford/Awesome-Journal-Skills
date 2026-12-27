@@ -14,7 +14,7 @@ The pack routes a manuscript from venue fit and a sharp question, through credib
 policy** — the replication package the **JEEA Data Editor verifies before formal acceptance**, posted to the
 JEEA Zenodo community — and on through single-blind submission and the R&R rebuttal.
 
-**Official basis checked 2026-06-20**: EEA submission, fee, and data-editor pages; Oxford Academic
+**Official basis checked 2026-06-20** (submission, fee, Author Guidelines, and Editorial Board pages re-verified 2026-11-23): EEA submission, fee, and data-editor pages; Oxford Academic
 About, Author Guidelines, and Editorial Board pages; the DCAS endorsement; and the JEEA Zenodo
 community. Sources are in [`resources/official-source-map.md`](resources/official-source-map.md).
 
@@ -28,7 +28,7 @@ community. Sources are in [`resources/official-source-map.md`](resources/officia
 | Submission fee (€100, eff. Feb 2026) | Paid through the EEA membership profile; waived if the submitting author and all coauthors are LMIC-based |
 | Single-blind review, co-editor-led | Referees see the authors; the co-editor desk-rejects on general-interest fit |
 | DCAS data & code policy | JEEA Data Editor verifies replication **before** formal acceptance; package on the JEEA Zenodo community |
-| House presentation | Report standard errors / confidence sets; online appendix; alt text for figures in final files |
+| Presentation | Alt text for images, graphs, and tables at submission; online appendix not essential to the main article; standard errors / confidence sets rather than stars (pack advice) |
 
 ## Quick Start
 

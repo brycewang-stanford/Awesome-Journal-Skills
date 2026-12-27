@@ -9,7 +9,8 @@ This is the audit to run in the final week before the Papers deadline. Numbers b
 are the UIST 2026 rules, the latest published (re-verified 2026-11-24 against the live
 `uist.acm.org/2026/cfp/`): abstracts March 24, paper PDF March 31, materials April 9, all
 11:59 pm AoE. UIST 2027 (Vienna, October 26-29, 2027) has announced abstract March 31,
-full paper April 7 and supplementary materials April 9 deadlines, but its CFP and
+full paper April 7 and supplementary materials April 9 deadlines, each at 5:00 PM Vienna
+time rather than 11:59 pm AoE, but its CFP and
 Author Guide are not yet published — apply this skill to a 2027 submission only after
 re-reading that year's Author Guide, and expect the numbers to move.
 
@@ -25,7 +26,7 @@ structure the week:
    drifts from the final paper lands you with mismatched reviewers, the least
    fixable submission error.
 2. **Paper deadline.** The paper PDF (< 20 MB). The body is frozen now.
-3. **Materials deadline (nine days later in 2026).** Video figure, supplementary
+3. **Materials deadline (nine days later in 2026, only two days later in 2027).** Video figure, supplementary
    files, alt text for every figure/subfigure/table, and video subtitles; all files
    together < 300 MB. This slot is for the materials only, not for paper edits.
 
@@ -78,7 +79,8 @@ unzip -l supplement.zip | grep -Ei '\.git|DS_Store|/Users/|/home/' | head
 5. **T-1d:** upload everything, then re-download from PCS and open cold — the
    re-downloaded copy is what reviewers see. Confirm the PCS abstract matches the
    PDF abstract word for word.
-6. **T-0:** buffer only. AoE means UTC-12; convert once, write it on the wall.
+6. **T-0:** buffer only. Convert the deadline once and write it on the wall: 2026 used AoE
+   (UTC-12), 2027 uses 5:00 PM Vienna time.
 
 ## PCS form fields worth drafting early
 
@@ -101,7 +103,7 @@ ahead rather than composing in the upload session:
 
 | Failure | Prevention |
 |---|---|
-| Video upload stalls or exceeds an unpublished cap | Upload media a full day early; keep a lower-bitrate export ready |
+| Video upload stalls or exceeds the cap (2026: < 250 MB video, < 300 MB in all) | Upload media a full day early; keep a lower-bitrate export ready |
 | Final LaTeX rebuild shifts the paper past the limit | Freeze the body two days out; late edits go to the appendix |
 | PDF metadata carries an author name from a home template | Mechanical sweep on the exact export, every export |
 | PCS abstract diverges from a last-minute PDF abstract edit | One person owns both texts; diff them at T-1d |

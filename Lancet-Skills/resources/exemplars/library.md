@@ -16,7 +16,7 @@
 > **Use principle (zero hallucination):** this file gives **design positioning only**. With one exception
 > noted inline (a single primary-outcome figure quoted from the verified source), it does not reproduce or
 > invent specific findings — read the original on `thelancet.com` before citing any number. For
-> Lancet-specific submission and policy facts, see [`../official-source-map.md`](../external_tools.md).
+> Lancet-specific submission and policy facts, see [`../official-source-map.md`](../official-source-map.md).
 
 ---
 

@@ -2,8 +2,10 @@
 
 Access date: 2026-07-09; the INFOCOM 2026 and INFOCOM 2027 official pages were **re-verified
 2026-12-27** against the live sites (direct fetch). Rows still dated 2026-07-09 only were not re-read.
+The INFOCOM 2027 authors, submission-guidelines and registration pages and the site map were read again
+**2026-12-28**.
 
-**Edition status, checked 2026-12-27.** INFOCOM 2027 (46th, Honolulu, 24-27 May 2027) is the
+**Edition status, checked 2026-12-28.** INFOCOM 2027 (46th, Honolulu, 24-27 May 2027) is the
 **newest published call and its submission cycle is closed**: papers were due 31 July 2026 and
 acceptance notifications 8 December 2026. **No INFOCOM 2028 call is published** (no
 `infocom2028.ieee-infocom.org` host exists), so there is no open deadline. The rules below and in the
@@ -34,7 +36,7 @@ unrelated products or services that share the name.
 | 2 | https://infocom2027.ieee-infocom.org/call-papers | INFOCOM 2027 CFP: abstract 24 Jul 2026, full paper 31 Jul 2026 (AoE), early-reject 9 Oct 2026, acceptance 8 Dec 2026; EDAS N34810 | 2026-12-27 (direct) |
 | 3 | https://infocom2027.ieee-infocom.org/submission-guidelines | INFOCOM 2027 format, 10/9-page budget, double-blind, preprint policy, extended-report ban, AI disclosure, approval statement, code/data encouragement, five-paper cap | 2026-12-27 (direct) |
 | 4 | https://infocom2027.ieee-infocom.org/committees | INFOCOM 2027 organizing and TPC chairs | 2026-12-27 (direct) |
-| 5 | https://infocom2027.ieee-infocom.org/registration | INFOCOM 2027 author-registration rates and additional page charge | 2026-12-27 (direct) |
+| 5 | https://infocom2027.ieee-infocom.org/registration | INFOCOM 2027 author-registration rates and additional page charge | 2026-12-28 (direct) |
 | 6 | https://infocom2027.ieee-infocom.org/authors/call-demos-and-posters | INFOCOM 2027 demo/poster call (separate rules and deadline) | 2026-12-27 (direct) |
 | 7 | https://edas.info/N34810 | INFOCOM 2027 main-conference EDAS portal (closed) | 2026-12-27 (login redirect; number from source 2) |
 | 8 | https://infocom2026.ieee-infocom.org/ | INFOCOM 2026 (45th) home: Tokyo, Japan, 18-21 May 2026 | 2026-07-09; re-read 2026-12-27 (direct) |
@@ -90,7 +92,8 @@ unrelated products or services that share the name.
   considered (sources 3, 9). EDAS metadata, including the author
   list, may change until the paper submission deadline and not after it (source 3).
 - **Registration (2027):** at least one author, students included, pays a **full-rate** registration
-  before the final upload, and the paper must be presented. Author rates listed: US$1,450 ComSoc
+  before the final upload, and the paper must be presented (sources 3, 5). The author list and its
+  order in the camera-ready must match the EDAS metadata (source 3). Author rates listed: US$1,450 ComSoc
   member, US$1,500 IEEE/sister-society member, US$1,700 non-member; additional page charge US$100
   per page (source 5). "One registration covers up to three papers" is an INFOCOM **2026** rule
   (source 11) and was not found on the 2027 pages.
@@ -127,9 +130,11 @@ one author must register and present for the paper to enter IEEE Xplore.
 
 ## Still cycle-volatile (verify every year)
 
-- Every INFOCOM 2028 date and rule: **not published** as of 2026-12-27.
-- The INFOCOM 2027 final-paper guidelines, camera-ready date, and papers-per-registration ratio: not
-  found on the public 2027 pages as of 2026-12-27 (**待核实**).
+- Every INFOCOM 2028 date and rule: **not published** as of 2026-12-28.
+- INFOCOM 2027 final paper: the 2027 site (site map, authors, submission-guidelines and registration
+  pages, read 2026-12-28) has **no final-paper page and states no camera-ready date or
+  papers-per-registration ratio**. It does state that author registration is due by **27 January 2027**
+  (source 5). Recheck; the INFOCOM 2026 values (source 11) are history only.
 - Whether the next cycle keeps the early-reject phase, or adds an author rebuttal.
 - The exact page-budget wording, IEEEtran revision, author cap, AI-disclosure wording, and
   extended-report ban.
@@ -147,7 +152,7 @@ python3 tools/venue_rules.py --check fails if the two disagree.
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "IEEE INFOCOM 2027",
-  "verified": "2026-12-27",
+  "verified": "2026-12-28",
   "rules": {
     "main_text_pages_max": {"value": 9, "source": "https://infocom2027.ieee-infocom.org/submission-guidelines", "note": "INFOCOM 2027 main conference (cycle closed; newest published call): everything except references, appendices included; 10 pages in total"},
     "page_limit_includes_references": {"value": false, "source": "https://infocom2027.ieee-infocom.org/submission-guidelines", "note": "INFOCOM 2027: the 9-page limit excludes references, but the whole paper including references may not exceed 10 pages"},

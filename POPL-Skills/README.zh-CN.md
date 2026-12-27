@@ -12,7 +12,7 @@ informal-to-formal 论证坡道、在 full double-blind 下通过每年唯一的
 官方依据核验日期：**2026-12-27**，直接读取官方页面：POPL 2027 research-papers call 与
 FAQ、important dates、组委会、artifact track、HotCRP 首页，以及 POPL 2026 papers track。
 ACM Digital Library 上的 PACMPL 页面与各 exemplar 的 dblp 记录最近一次读取为
-2026-07-08（ACM DL 拒绝自动抓取）。完整证据链（含所有 待核实 条目）见
+2026-07-08（ACM DL 拒绝自动抓取）。完整证据链（含尚未公布的条目）见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 **时间状态：** POPL 2027 的投稿截止 **2026 年 7 月 9 日 11:59 PM AoE 已过**，核验当日
@@ -96,8 +96,8 @@ Chair 为 Armando Solar-Lezama，Program Chair 为 Sharon Shoham。2027 年新�
 
 ## Resources
 
-- [`resources/official-source-map.md`](resources/official-source-map.md)——17 条
-  带日期的官方来源、已核验事实清单、待核实登记表、访问方式说明，以及机器可读规则块。
+- [`resources/official-source-map.md`](resources/official-source-map.md)——21 条
+  带日期的官方来源、已核验事实清单、尚未公布事项清单、访问方式说明，以及机器可读规则块。
 - [`resources/exemplars/library.md`](resources/exemplars/library.md)——6 篇经
   dblp/ACM DL 核验的里程碑论文，从 Cousot & Cousot 1977 到 PACMPL 2(POPL) 的
   RustBelt，外加 LICS/JCSS/FPCA/CGO 误归属陷阱。

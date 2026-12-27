@@ -46,7 +46,7 @@ wrong signals you have not read the style sheet — fix it before submitting.
 
 ## Anti-patterns
 
-- Footnote-style bibliographic citations (the most common JAAR style error)
+- Footnote-style bibliographic citations (a frequent slip for authors trained on footnotes)
 - A footnote apparatus so heavy it blows the word budget
 - Inconsistent transliteration or undefined foreign terms
 - Reference-list entries that don't match the in-text author-date keys
@@ -84,12 +84,12 @@ An author submits a study of a Kabbalistic commentary with 78 footnotes, 60 of t
 migrated from a dissertation. The JAAR pass:
 
 - **Bibliographic notes go in-text.** Note 12 ("Scholem, *Major Trends*, 205–6") becomes
-  `(Scholem 1941, 205–6)` in the sentence; the note disappears. After conversion, only 11 notes
+  `(Scholem 1941, 205–6)` in the sentence; the note disappears. After conversion, only 18 notes
   survive — all genuinely substantive (a manuscript-variant aside, a definitional caveat on *sefirot*).
 - **Foreign terms.** *Ein Sof*, *tiqqun*, *devequt* are italicized and glossed on first use under a
   single declared transliteration system, so a non-Hebraist religion-studies reader can follow — a
   point `jaar-writing-style` also enforces.
-- **Budget effect.** Cutting 49 citation-only notes returns words to the body, easing the length
+- **Budget effect.** Cutting 60 citation-only notes returns words to the body, easing the length
   ceiling that `jaar-structure-and-exposition` tracks (notes count toward it); every surviving in-text
   key now matches an alphabetized, year-keyed entry, and "Works Consulted" but never cited are removed.
 

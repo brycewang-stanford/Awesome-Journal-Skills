@@ -1,6 +1,6 @@
 ---
 name: ipsn-camera-ready
-description: Use when preparing an accepted IPSN-lineage paper for camera-ready, covering de-anonymization, the ACM template, which publisher's rights and metadata rules apply (ACM for SenSys regular papers, IEEE for the last IPSN), integrating required changes without scope creep, permanentizing dataset/firmware links, and the artifact-award handoff.
+description: Use when preparing an accepted IPSN-lineage paper for camera-ready, covering de-anonymization, the ACM template, which publisher's rights and metadata rules apply (ACM for SenSys regular papers, IEEE for the last IPSN), integrating required changes without scope creep, permanentizing dataset/firmware links, and the artifact-badge handoff.
 ---
 
 # IPSN Camera Ready
@@ -24,7 +24,9 @@ successor author instructions, the decision email, and the artifact/registration
   **DOI** once assigned. For an ACM-published paper add the **CCS concepts** and the ACM rights text;
   for an IEEE-published one follow the IEEE copyright form and leave the ACM blocks out.
 - **Plan the open-access cost:** ACM proceedings are open access since January 1, 2026. Authors outside
-  an ACM Open institution pay an APC unless they get a waiver.
+  an ACM Open institution pay an APC unless they get a waiver. The SenSys 2027 call gives no
+  amount; ACM's general rate for 2027 conferences is USD 500 for ACM/SIG members and USD 750 for
+  non-members.
 - **Integrate required changes** from the reviews faithfully — without strengthening claims beyond
   what was evaluated (no new "state-of-the-art" the reviewers never saw).
 - **Permanentize the dataset/firmware:** replace every anonymized link with a public, licensed,
@@ -63,7 +65,7 @@ naming the power-measurement instrument and clock, restore the real board name i
 and point the release statement at the now-public DOI-archived dataset — without expanding the
 detection claim the reviewers accepted.
 
-## Artifact-award handoff
+## Artifact-badge handoff
 
 The camera-ready and the artifact evaluation are separate deadlines. Do not wait for the artifact
 result to finalize the paper, but do make the paper's release statement consistent with the badges

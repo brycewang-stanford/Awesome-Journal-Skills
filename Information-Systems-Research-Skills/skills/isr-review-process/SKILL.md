@@ -1,6 +1,6 @@
 ---
 name: isr-review-process
-description: Use to understand how Information Systems Research (ISR) handles a submission — the EIC fit gate, the Senior-Editor-led process with an Associate Editor and reviewers, double-anonymized review, and how to read an ISR decision letter. Sets expectations and interprets letters; it does not draft the response (isr-rebuttal).
+description: Use to understand how Information Systems Research (ISR) handles a submission — editorial screening, the Senior-Editor-led process with an Associate Editor and reviewers, double-anonymized review, and how to read an ISR decision letter. Sets expectations and interprets letters; it does not draft the response (isr-rebuttal).
 ---
 
 # Review Process (isr-review-process)
@@ -16,7 +16,7 @@ description: Use to understand how Information Systems Research (ISR) handles a 
 
 ISR uses an INFORMS-style **Senior-Editor-led** process, not departmental area editors:
 
-1. **EIC fit gate.** The Editor-in-Chief (currently Suprateek Sarker) makes an initial **editorial fit** assessment against ISR's sociotechnical, intradisciplinary mission. Papers that are off-fit (single-paradigm with no IS contribution, IT-as-wallpaper, or a generic reference-discipline paper) can be returned here — which is exactly why the **~500-word contribution statement** in your cover letter is read first.
+1. **Screening.** The submission is checked for completeness and provenance, and the editors (the EIC, currently Suprateek Sarker, with the SE and AE) weigh the cover letter's **contribution statement (fewer than 500 words)** as part of screening. Off-fit papers (no IS contribution, IT-as-wallpaper, or a generic reference-discipline paper) are at most risk here.
 2. **Senior Editor (SE).** A fitting paper is assigned to a **Senior Editor** who owns the paper and ultimately makes the **final decision**.
 3. **Associate Editor (AE).** The SE works with an **Associate Editor**, who solicits **2-3 reviewers** and integrates their recommendations.
 4. **Reviewers.** Provide detailed assessments under **double-anonymized** review.

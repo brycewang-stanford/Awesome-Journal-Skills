@@ -47,7 +47,7 @@ ICDM referees read "efficient" and "scalable" as claims to be tested. Convert th
 | Adjective (avoid) | Measured claim (prefer) |
 |---|---|
 | "scalable" | "constant per-edge latency as the stream grows 100x (Fig. 2)" |
-| "efficient" | "linear in |E|, sub-linear memory in the number of edges" |
+| "efficient" | "linear in \|E\|, sub-linear memory in the number of edges" |
 | "outperforms baselines" | "matches the batch detector's top-k ranking at 1/10 the memory" |
 | "robust" | "ranking quality within one std over 20 seeds across noise levels" |
 

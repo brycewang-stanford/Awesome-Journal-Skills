@@ -75,9 +75,15 @@ is the most common post-publication complaint at ACM venues.
   Check your institution's ACM Open status before budgeting — this surprises industrial
   and non-Western labs most.
 - Presentation is mandatory: every accepted KDD 2027 paper needs its own, distinct Full Conference
-  (5-day) in-person registration at the standard (non-student) rate. Waiver criteria and
-  registration pricing are not on the CFPs (待核实): confirm both against the
-  acceptance email and the current conference pages.
+  (5-day) in-person registration at the standard (non-student) rate. The amounts and
+  the registration deadline are not posted (checked 2026-12-28): take them from the
+  acceptance email and the conference pages.
+- APC waivers follow the
+  [ACM waiver policy](https://www.acm.org/publications/policies/policy-on-discretionary-open-access-apc-waivers)
+  (read 2026-12-28 in a Wayback snapshot of 2026-11-11). Geographic waivers are automatic. A
+  hardship waiver is requested by the corresponding author in the eRights system after acceptance and
+  must show genuine inability to pay; being a student or unaffiliated is not enough, and a paper with
+  a co-author from a for-profit company is not eligible.
 
 ## Worked example: spending the ninth page
 
@@ -114,7 +120,7 @@ The heuristic: the ninth page pays review debts before it buys new real estate.
 
 - KDD 2027 **Cycle 2** camera-ready is due **May 17, 2027** (AoE), two weeks after the May 3
   notification (CFPs, re-verified 2026-12-27). The Cycle 1 call prints no camera-ready day
-  (待核实: use the acceptance email); the badging call sets **January 4, 2027** (AoE) for
+  (read 2026-12-28; use the acceptance email); the badging call sets **January 4, 2027** (AoE) for
   Cycle 1 artifacts, "at the same time as the camera-ready version".
 - "Artifacts Available" badge: submit the artifact with the camera-ready, deposit it in an
   archival repository with a DOI, and add the "Resource Availability" statement with that DOI

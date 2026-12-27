@@ -12,7 +12,9 @@ OpenReview, arXiv, and workshop work, so the related-work strategy must survive 
 
 - Identify the closest prior method, theory result, dataset, benchmark, or analysis paper.
 - Separate "uses a similar component" from "solves the same scientific problem."
-- Track concurrent arXiv/OpenReview work and discuss it when a reasonable reviewer would expect it.
+- Track concurrent arXiv/OpenReview work and cite it when you know it. The ICLR 2027 Reviewer
+  Guidelines encourage the citation but do not require comparison to arXiv-only papers or to papers
+  published in the last two months, and say its absence cannot be a basis for rejection.
 - Compare against strong open-source and widely used baselines, not only papers that are convenient.
 - Explain differences in assumptions, data access, compute budget, evaluation metric, and failure
   mode.

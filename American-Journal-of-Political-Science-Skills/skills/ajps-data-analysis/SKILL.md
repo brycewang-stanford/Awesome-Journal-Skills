@@ -1,12 +1,12 @@
 ---
 name: ajps-data-analysis
-description: Use when executing and reporting the analysis for an American Journal of Political Science (AJPS) manuscript. AJPS will have a third-party verifier re-run your exact code against the numerical results in the main text before publication, so analyze reproducibly from the first line. Guides analysis and reporting norms; it does not fabricate results.
+description: Use when executing and reporting the analysis for an American Journal of Political Science (AJPS) manuscript. AJPS will have a third-party verifier re-run your exact code against the results reported in the text and supporting materials before publication, so analyze reproducibly from the first line. Guides analysis and reporting norms; it does not fabricate results.
 ---
 
 # Data Analysis (ajps-data-analysis)
 
 AJPS reviewers are methodologically sophisticated, and after acceptance an **independent third-party
-verifier re-runs your code** against the numbers in the main text before the article is published (see
+verifier re-runs your code** against the numbers in the text and supporting materials before the article is published (see
 `ajps-replication-and-verification`). Analyze as if both facts are true — because they are. This skill
 covers execution and reporting; design choices live in `ajps-research-design`.
 
@@ -44,8 +44,8 @@ covers execution and reporting; design choices live in `ajps-research-design`.
   jittered plots) — the verifier needs identical draws.
 - Record exact **software versions** (e.g., "R 4.3.2", "Stata/MP 18.0") and pin packages
   (`renv.lock` / `requirements.txt` / logged `ssc`/`net` installs).
-- Keep the manuscript's table/figure numbers matched to script outputs — the verifier checks the
-  **numerical results in the main text** line by line.
+- Keep the manuscript's table/figure numbers matched to script outputs — the verifier checks that
+  the code reproduces the **results in the text and supporting materials**.
 
 ## Analysis-decision checklist a quantitative AJPS referee runs
 
@@ -62,7 +62,7 @@ names the estimand (ITT on a 0-100 scale), the primary contrast, and one moderat
 Result: **+7.4 points (95% CI 3.1-11.7), randomization-inference p = 0.004** *(illustrative)*. A knowledge
 interaction that was *not* pre-specified as confirmatory goes to an exploratory subsection, flagged, with a
 multiple-comparison note. Every number is emitted by one seeded master script, so the AJPS verifier's
-re-run reproduces the main-text figures exactly.
+re-run reproduces the reported figures exactly.
 
 ## Referee-pushback patterns and the venue-specific fix
 
@@ -73,7 +73,7 @@ re-run reproduces the main-text figures exactly.
 - *"I cannot reproduce Table 2 from your code."* -> Fatal at AJPS verification; rebuild the master script so
   every number regenerates with fixed seeds and pinned versions.
 
-Calibration anchor: AJPS's independent verifier re-runs deposited code against the main-text numbers before
+Calibration anchor: AJPS's independent verifier re-runs deposited code against the reported results before
 publication, so "it works on my machine" is not enough — confirm the live verification wording against the
 journal's current guidelines.
 

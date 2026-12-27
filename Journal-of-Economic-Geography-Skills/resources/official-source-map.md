@@ -38,7 +38,7 @@ Primary source map for facts used in the JEG skill pack, **re-verified 2026-12-2
 ## Corrections made on 2026-12-27
 
 - **Editors:** the pack listed five "Editors-in-Chief" (Harald Bathelt, Kristian Behrens, Neil Coe, Simona Iammarino, William R. Kerr) and called the actual Editors a "co-editor layer". The official board page and the December 2026 home page list De la Roca, Faulconbridge, Gibbons, Iammarino and Ross as **the** Editors, and no Editors-in-Chief. Neil Coe is an Editorial Board member (University of Sydney, not NUS).
-- **Submission fee and section choice** added (the fee was marked 待核实).
+- **Submission fee and section choice** added (the fee had been unverified).
 - **File format:** the pack accepted an anonymized PDF; the guidelines ask for an editable file.
 - **Referee pairing:** "almost always pairs an economist and a geographer" is not an official statement and is now labelled as a planning assumption.
 - **"No significance asterisks"** was listed as house style; the guidelines have no such rule. It is now labelled as craft advice.
@@ -48,7 +48,7 @@ Primary source map for facts used in the JEG skill pack, **re-verified 2026-12-2
 - **Fee for the Geography section:** no fee surfaced, but the full current text could not be opened. Confirm in the portal.
 - **Fee waivers:** none surfaced.
 - **Author AI-use disclosure and cover letter:** no rule found in the guidelines read (the current page says OUP's own screening tools may use generative AI).
-- **Open-access charge:** 待核实. Listed on a separate OUP page that could not be read.
+- **Open-access charge:** an open-access licence is optional and carries a charge, which a Read and Publish agreement may cover (guidelines, archive 2026-02-10). **The amount is 待核实.** OUP's [charges page](https://web.archive.org/web/20260518115828/https://academic.oup.com/pages/open-research/open-access/charges-licences-and-self-archiving) (archive 2026-05-18) gives journal prices through an interactive form, whose journal list is empty in the archived copy, and in a linked spreadsheet, https://global.oup.com/fdscontent/academic/xls/openaccess/charges.xlsx, which returned an empty response to an automated read on 2026-12-27 and has no archived copy.
 - Sibling boundaries (Journal of Urban Economics, Regional Studies, Economic Geography, Journal of International Economics) are inferred from scope.
 - Exemplar articles must be verified in the official archive or DOI page before being cited as real examples.
 
@@ -79,7 +79,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     "preprint_policy": {"value": "preprints allowed; working papers posted before acceptance and not updated afterwards", "source": "https://academic.oup.com/joeg/pages/General_Instructions"},
     "cover_letter": {"value": null, "note": "not stated in the guidelines read"},
     "llm_policy": {"value": null, "note": "no author AI-use rule found in the guidelines read"},
-    "apc": {"value": null, "note": "not checked: the guidelines refer to a separate OUP charges page that could not be read on 2026-12-27 (blocked live and in the archive)"}
+    "apc": {"value": null, "note": "open access is optional and charged; the amount is in OUP's online charge form and charges.xlsx, neither readable on 2026-12-27"}
   }
 }
 ```

@@ -24,7 +24,7 @@
 
 **官方依据核于 2026-12**（检索于 2026-12；以官网为准）。易变的具体信息（编辑与任期、确切上限、复现政策
 日期、开放获取费用）会变化——未直接核实项在
-[`resources/official-source-map.md`](resources/official-source-map.md) 中标 **待核实**。
+[`resources/official-source-map.md`](resources/official-source-map.md) 中标 **需复核**。
 **请以官方页面为准。**
 
 ---
@@ -129,7 +129,7 @@ eursr-rebuttal
 
 - [`resources/code/`](resources/code/) — 可复现的 Stata + Python 因果推断脚手架（复现包的基础）
 - [`resources/external_tools.md`](resources/external_tools.md) — 欧洲数据（ESS / EU-SILC / SOEP / EVS）、ISCED/ISEI/EGP 协调编码、多层 / SEM / 面板软件
-- [`resources/official-source-map.md`](resources/official-source-map.md) — 每条事实背后的 OUP / ECSR 官方 URL，未核实项标 待核实
+- [`resources/official-source-map.md`](resources/official-source-map.md) — 每条事实背后的 OUP / ECSR 官方 URL，未核实项标 需复核
 - [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) — 一篇 ESR 风格引言的 before→after（虚构）
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) — 经网络核实的真实 ESR 论文，按方法 × 主题组织
 
@@ -142,7 +142,7 @@ eursr-rebuttal
 | **欧洲社会学评论（ESR）** | ECSR / OUP | **本技能包**——欧洲定量社会学旗舰；比较与纵向 |
 | 美国社会学评论（ASR） | ASA / SAGE | 美国综合旗舰；含理论与质性的全方法；Sage Track，$25 费 |
 | 美国社会学杂志（AJS） | 芝加哥大学 | 美国综合；更偏理论/质性广度 |
-| European Societies | ESA / Taylor & Francis | ESA 期刊；范围更广，非 ECSR 的定量旗舰 |
+| European Societies | ESA / MIT Press | ESA 期刊；范围更广，非 ECSR 的定量旗舰 |
 | European Journal of Sociology | 剑桥大学出版社 | 更偏理论/历史；非以定量为主 |
 | Sociological Methods & Research | SAGE | 方法刊，非实质性定量文章 |
 
@@ -152,7 +152,7 @@ eursr-rebuttal
 
 - 不替你写出可直接投稿的稿件
 - 不模拟任何特定编辑或评审人的口味
-- 不臆断易变元数据（现任编辑与任期、确切上限、政策日期、开放获取费用）——请以官方页面为准；未核实项标 待核实
+- 不臆断易变元数据（现任编辑与任期、确切上限、政策日期、开放获取费用）——请以官方页面为准；未核实项标 需复核
 - 不替你判断你的问题是否具备可迁移的比较机制——那是研究者的判断
 
 ---

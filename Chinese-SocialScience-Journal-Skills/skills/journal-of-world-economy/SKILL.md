@@ -46,7 +46,7 @@ description: Use when targeting 《世界经济》(The Journal of World Economy)
 ## 官方核验清单
 
 - 正式给出投稿格式/流程建议前，先读取 `../../resources/source-basis.md` 和 `../../resources/official-source-map.md`，从其中的官方来源锚点或同一主办/出版体系入口开始核验，并在回答中说明核验日期。
-- 官方投稿须知：https://sjjj.magtech.com.cn/CN/column/column6.shtml ；唯一投稿入口 www.jweonline.cn（跳转至该站）。以下据 `Journal-of-World-Economy-Skills/resources/official-source-map.md`（核验日期 2026-11-23），并于 2026-12-27 对照该页及“下载中心”的《致作者（新）》《稿件体例调整规范》重读
+- 官方投稿须知：https://sjjj.magtech.com.cn/CN/column/column6.shtml ；唯一投稿入口 www.jweonline.cn（跳转至该站）。以下据 `Journal-of-World-Economy-Skills/resources/official-source-map.md`（核验日期 2026-12-27），并于 2026-12-27 对照该页及“下载中心”的《致作者（新）》《稿件体例调整规范》重读
 - 截至该日已核实：双向匿名审稿；关键词 3~5 个，内容提要官网未规定字数；论文最好不超过 2 万字，标题（含副标题）不超过 26 字；不向作者收取任何费用；终审通过后一周内按可复现政策提交数据与代码
 - 勿串刊：“内容提要 400—500 字、关键词 5—6 个、1.2 万—2.5 万字”是《世界经济与政治》的要求，不是本刊的
 - 完整投稿流程：安装 `journal-of-world-economy-skills`（入口 `jwe-workflow`）

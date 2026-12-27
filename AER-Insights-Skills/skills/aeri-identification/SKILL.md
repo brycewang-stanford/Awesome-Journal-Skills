@@ -25,7 +25,7 @@ A short paper has **no room to rescue a weak design** with pages of robustness. 
 - Inference clustered at the assignment level; few-cluster fixes (wild-cluster bootstrap).
 
 ### Branch B: Experiment (own data)
-- Pre-registration in a recognized registry; report deviations.
+- Field experiments must be registered in the **AEA RCT Registry**, with the AEA RCT ID supplied at submission; report deviations from the pre-analysis plan.
 - Randomization balance, attrition (Lee bounds if differential), pre-specified primary estimand, multiple-hypothesis control if more than one outcome.
 - The headline is one pre-registered effect — resist reporting every arm in-text.
 

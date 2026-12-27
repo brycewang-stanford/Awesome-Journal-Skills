@@ -34,9 +34,9 @@ For technique and system papers, the video is often how reviewers judge whether 
 actually works. Treat it as a first-class deliverable:
 
 ```text
-[Length]     keep to the customary short length; lead with the contribution, not a long intro
+[Length]     keep it short; lead with the contribution, not a long intro
 [Content]    show the real interaction on real data, at usable speed; caption what to watch
-[Quality]    legible resolution, readable text, no stutter; a required codec/container
+[Quality]    legible resolution, readable text, no stutter; a widely playable codec/container; 300 MB per file at most
 [AI use]     say in the supplement if AI helped make the video (required for VIS 2027)
 [Anonymity]  if double-blind, strip affiliation slates, voice-over names, visible usernames,
              desktop clutter, and watermarked project URLs

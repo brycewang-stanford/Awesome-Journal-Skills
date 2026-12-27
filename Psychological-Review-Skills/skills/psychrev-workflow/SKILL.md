@@ -123,5 +123,5 @@ Hard rule: G6–G8 are polish gates — they stay closed until G4 holds.
 - **Do not** treat Psychological Review as a venue for empirical reports; route data papers elsewhere.
 
 > Volatile specifics (editor, exact length/abstract limits, portal URL, fees, APA edition,
-> acceptance rate) change or could not be machine-verified — see
+> rejection rate) change — see
 > `resources/official-source-map.md` and confirm on the official APA Psychological Review page.

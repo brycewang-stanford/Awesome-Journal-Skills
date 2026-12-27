@@ -42,7 +42,7 @@ If removing the SM breaks the argument, the partition is wrong — pull the esse
 
 - Mirror the Letter's logic: order SM sections to match the order they are cited.
 - Give SM sections their own clear headings (S1, S2, ...) and self-contained captions.
-- SM references: include the works the SM itself needs; follow current APS practice on how SM citations are counted and listed (verify).
+- SM references: list every reference cited in the SM in the reference section of the Letter itself (PRL author page); references do not count against the length limit.
 - Label SM figures/tables distinctly (Fig. S1, Table S1) to avoid confusion with the Letter.
 - Keep the SM honest: it is peer-reviewed alongside the Letter, not a place to hide weak results.
 
@@ -55,7 +55,7 @@ If removing the SM breaks the argument, the partition is wrong — pull the esse
 - [ ] SM figures/tables labeled S1, S2, ... distinctly
 - [ ] Derivations, extended data, secondary controls live in SM
 - [ ] SM is internally consistent in notation with the Letter
-- [ ] SM citation handling follows current APS practice
+- [ ] Every reference cited in the SM also appears in the Letter's reference list
 
 ## Anti-patterns
 

@@ -19,7 +19,7 @@ commentaries — factor that into any data/material reuse plan.
 - Working with vulnerable, criminalized, Indigenous, or displaced communities
 - Handling human remains, sacred objects, genetic/biological samples, or cultural heritage
 - Deciding what materials, transcripts, images, or data can — and cannot — be shared
-- Preparing the manuscript's ethics statement and handling the Wenner-Gren copyright assignment
+- Preparing the manuscript's account of research ethics and handling the Wenner-Gren copyright assignment
 
 ## Ethics core (anchor every decision here)
 

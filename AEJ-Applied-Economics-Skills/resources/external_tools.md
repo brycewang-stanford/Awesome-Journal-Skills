@@ -26,7 +26,7 @@ pages before use.
 |--------|----------|-------------|
 | AEA RCT Registry | AEA | Pre-registration of field experiments |
 | AsPredicted | Wharton Credibility Lab | Pre-registration of lab/online studies |
-| OSF Registries | Center for Open Science | Pre-registration + materials hosting |
+| OSF Registries | Center for Open Science | Pre-registration (data, code and materials go in the openICPSR deposit) |
 | SurveyCTO / Qualtrics / oTree / Prolific | Various | Field/lab/online data collection |
 
 > Pre-register own-data studies and keep instruments/instructions; the AEA data
@@ -69,10 +69,10 @@ pages before use.
 - Online appendix for supplementary tables/figures, kept separate from the main paper.
 
 ## 5. Writing & references
-- Reference managers: Zotero, BibTeX/BibLaTeX. AEA uses an author-date (Chicago-ish)
+- Reference managers: Zotero, BibTeX/BibLaTeX. AEA uses an author-date (Chicago)
   house style; keep references complete and consistent.
 - Typesetting: LaTeX (TeX Live / MacTeX / Overleaf) or Word; the AEA provides LaTeX
-  templates for accepted manuscripts.
+  templates, usable at submission in review mode.
 
 ## 6. Process & portal (check official AEA pages before submission)
 | Item | Note |
@@ -92,7 +92,7 @@ pages before use.
    documentation early; document restricted-data access and provide a synthetic
    extract where possible.
 3. **Respect data licenses**; for restricted/administrative data, document the exact
-   access procedure and flag any exemption at the earliest opportunity.
+   access procedure and note the constraint at submission.
 4. **Match diagnostics to the design** — balance/attrition for RCTs; pre-trends and
    heterogeneity-robust estimators for DID; density/bandwidth for RD; first-stage
    and exclusion for IV.

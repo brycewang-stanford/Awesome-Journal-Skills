@@ -6,7 +6,7 @@ description: 当你在为《自动化学报》(Acta Automatica Sinica, AAS) 撰�
 # 《自动化学报》相关工作与文献综述
 
 本技能帮你为《自动化学报》(Acta Automatica Sinica, AAS) 写出**以 delta 为先**的相关工作与综述。
-AAS 只发表创新性成果，初审对"重复前人、无新意"很敏感，相关工作是证明创新性的主战场。以下方法于
+《投稿须知》要求稿件为作者本人的创造性劳动成果，相关工作是证明创新性的主战场。以下方法于
 2026-07-09 核验框架（见 `resources/official-source-map.md`）。
 
 ## 一、delta 优先原则

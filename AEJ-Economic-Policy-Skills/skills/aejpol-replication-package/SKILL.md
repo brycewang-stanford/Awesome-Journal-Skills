@@ -12,19 +12,20 @@ description: "Use when assembling the data and code deposit for an AEJ: Economic
 - Some data are proprietary or restricted and you need a compliant access path
 - The AEA Data Editor returned the package with required changes
 
-## The AEA reproducibility regime (检索于 2026-06；以官网为准)
+## The AEA reproducibility regime (检索于 2026-12-28；以官网为准)
 
-AEJ: Policy is an AEA journal and follows the **AEA Data and Code Availability Policy**. For accepted papers, authors deposit data, code, and documentation in the **AEA Data and Code Repository at openICPSR**, and the **AEA Data Editor** (Lars Vilhuber) runs a **reproducibility check before the paper is published**, not after. A **Data and Code Availability Statement** is required. Build the deposit to pass on the first pass.
+AEJ: Policy is an AEA journal and follows the **AEA Data and Code Availability Policy**. For accepted papers, authors deposit data, code, and documentation in the **AEA Data and Code Repository at openICPSR** (strongly encouraged; another trusted repository may be acceptable after contacting the Data Editor), and the **AEA Data Editor** (Lars Vilhuber) runs a **reproducibility check before the paper is published**, not after. A **Data and Code Availability Statement** is required. Build the deposit to pass on the first pass.
 
 ### What the deposit must contain
-- **All code** that produces every table, figure, and in-text number, organized so a single master script (`run_all`) regenerates the results from the analysis data.
+- **All code** that produces every table, figure, and in-text number, including the programs that build the analysis data from raw data (required even when the raw data cannot be shared). A single master script (`run_all`) is strongly encouraged; without one, give exact step-by-step instructions.
 - **Data** that can be shared, in the repository; for data that cannot, the exact **provenance and access instructions** (see restricted-data path below).
-- A **README** following the AEA Data Editor's template: data sources and citations, data-availability statement, computational requirements (software + versions + packages), runtime, the map from code files to exhibits, and instructions to reproduce.
+- A **README in PDF** in the top directory (the Social Science Data Editors' template is strongly encouraged, not required): data sources and citations, data-availability statement, computational requirements (software + versions + packages), runtime, the map from code files to exhibits, and instructions to reproduce.
 - **Dependencies pinned**: Stata `.ado` versions, R `renv.lock`, Python `requirements.txt`/`conda` env; seeds set and reported for any simulation/bootstrap/randomization inference.
 
 ### Restricted / proprietary data path
 - State the **Data Availability Statement** clearly: which data are public, which are restricted, and how a replicator obtains the restricted parts (provider, application process, cost, approximate wait).
 - Provide everything that *can* be shared (cleaning and analysis code, derived public extracts, synthetic or example data) so the Data Editor can verify the pipeline even without the raw restricted file.
+- Note any constraint on sharing the data **at submission** (in the cover letter); the [policy](https://www.aeaweb.org/journals/data/data-code-policy) requires it and the Data Editor may verify it before acceptance.
 - Confirm the access path is real and current — the Data Editor verifies it.
 - Note any partial-reproducibility scope (e.g., one table from confidential data) in the README.
 
@@ -34,8 +35,8 @@ Submissions must now be author-anonymized (AEA RCT, fall 2026), so do not link a
 ## Checklist
 
 - [ ] Data and Code Availability Statement drafted (public vs. restricted, sources cited)
-- [ ] One master script regenerates every exhibit and in-text number from analysis data
-- [ ] README follows the AEA Data Editor template (sources, requirements, runtime, code→exhibit map)
+- [ ] One master script (or exact step-by-step instructions) regenerates every exhibit and in-text number; raw-to-analysis code included
+- [ ] README in PDF, template encouraged (sources, requirements, runtime, code→exhibit map)
 - [ ] Software, package, and `.ado` versions pinned; seeds set and reported
 - [ ] Restricted data: provenance + concrete access instructions + shareable code/extracts provided
 - [ ] Deposit targets the AEA Data and Code Repository at openICPSR

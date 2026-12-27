@@ -9,9 +9,9 @@ description: Use when deciding which tar-* sub-skill to invoke next, or when seq
 
 This is the router. It does not replace any specialized skill; it tells you **which tar-* skill to use right now** for your TAR manuscript.
 
-Default assumption: unless the user says otherwise, treat the target as **The Accounting Review (TAR)** — the flagship journal of the American Accounting Association (AAA, aaahq.org), covering archival/empirical and analytical accounting across financial accounting, capital markets, auditing and assurance, management accounting, taxation, and accounting information systems. TAR's stated policy is explicitly **open to all rigorous research methods** and names no preferred methodology; the single overriding publication criterion is the **significance of the contribution to the accounting literature**. In practice the published mix is dominated by large-sample archival/empirical work, alongside a substantial experimental stream and analytical/theory papers (待核实 as a characterization, not policy). The action editor and a minimum of two reviewers will ask "what do we learn about accounting that we did not know?" as hard as "is identification clean?"
+Default assumption: unless the user says otherwise, treat the target as **The Accounting Review (TAR)** — the flagship journal of the American Accounting Association (AAA, aaahq.org), covering archival/empirical and analytical accounting across financial accounting, capital markets, auditing and assurance, management accounting, taxation, and accounting information systems. TAR's stated policy is explicitly **open to all rigorous research methods** and names no preferred methodology; the single overriding publication criterion is the **significance of the contribution to the accounting literature**. In practice the published mix is dominated by large-sample archival/empirical work, alongside a substantial experimental stream and analytical/theory papers (our characterization, not policy). The action editor and a minimum of two reviewers will ask "what do we learn about accounting that we did not know?" as hard as "is identification clean?"
 
-> Editorial team: Senior Editor **Mohan Venkatachalam (Duke, Fuqua)** — sitting since June 2026, succeeding Kathryn Kadous (Emory); named Lead Editors (Hribar, Maydew, Mittendorf, Rennekamp) handle assignments, decision letters, desk rejections, and appeals; Ad hoc Editors cover specialized topics/methods. Submission fee ($285 member / $680 non-member, re-verified 2026-06-23) and full roster — 待核实; confirm on the official AAA pages.
+> Editorial team: Senior Editor **Mohan Venkatachalam (Duke, Fuqua)** — sitting since June 2026, succeeding Kathryn Kadous (Emory); named Lead Editors (Hribar, Maydew, Mittendorf, Rennekamp) handle assignments, decision letters, desk rejections, and appeals; Ad hoc Editors cover specialized topics/methods. Submission fee: $285 member / $680 non-member (re-verified 2026-11-24). Re-check both on the official AAA pages.
 
 ## When to trigger
 
@@ -69,24 +69,28 @@ When every routing symptom above is cleared, the Editorial Manager package shoul
 
 ```text
 editorialmanager.com/accr upload set (TAR, double-blind)
-├── manuscript.pdf         # <=55 pages initial; Chicago Manual of Style;
+├── manuscript.pdf         # <=55 pages incl. exhibits; Chicago Manual of
+│                          # Style; AI disclosure after the abstract;
 │                          # no author names, acknowledgments, or
 │                          # self-identifying citations       gaps → tar-writing-style / tar-tables-figures
-├── title-page.pdf         # separate file: authors, affiliations,
-│                          # ORCID iDs, acknowledgments        gaps → tar-submission
-├── online-appendix.pdf    # robustness tests and variable
-│                          # definitions cited from the text   gaps → tar-data-analysis
-├── data-authenticity/     # code that rebuilds the sample from
-│                          # raw sources (e.g., Compustat pull
-│                          # -> final panel)                   gaps → tar-data-analysis
-└── disclosures/           # AI-use disclosure; submission fee
-                           # $285 member / $680 non-member
-                           # (待核实 on the AAA pages)          gaps → tar-submission
+├── title-page.docx        # separate Word file (no PDF): authors,
+│                          # affiliations, acknowledgments,
+│                          # financial COI per author          gaps → tar-submission
+├── instrument/            # anonymized, with the IRB approval or
+│                          # exemption (human subjects only)   gaps → tar-submission
+└── forms/                 # COI form per author; cover letter
+                           # stating conflicts; submission fee
+                           # $285 member / $680 non-member     gaps → tar-submission
+
+keep ready, due at conditional acceptance (from July 1, 2026)
+└── data-authenticity/     # Data Description Disclosures list and
+                           # all code (e.g., Compustat pull
+                           # -> final panel -> tables)         gaps → tar-data-analysis
 ```
 
 ## Difference vs. JAR / JAE and the AAA family
 
-- **TAR**: AAA flagship; open to all rigorous methods, contribution-to-the-literature is the bar; double-blind review; Editorial Manager at editorialmanager.com/accr; 55-page initial limit; Chicago Manual of Style.
+- **TAR**: AAA flagship; open to all rigorous methods, contribution-to-the-literature is the bar; double-blind review; Editorial Manager at editorialmanager.com/accr; 55-page limit (initial and revised); Chicago Manual of Style.
 - **JAR** (Journal of Accounting Research, Chicago Booth) and **JAE** (Journal of Accounting and Economics, Elsevier) are the other two "top-3" archival accounting journals but are separately owned and run their own review and style norms — use a venue-specific stack.
 - **Journal of Financial Reporting** is the one AAA journal using **single-blind** review; TAR is **double-blind**.
 

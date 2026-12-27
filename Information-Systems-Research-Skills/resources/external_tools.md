@@ -72,8 +72,8 @@ author name and year. Reconcile final details against the current official ISR e
 ## 4. Submission & Process
 
 - **Submission portal**: INFORMS ScholarOne / Manuscript Central (verify the current ISR link on the official INFORMS/ISR site).
-- **Contribution statement**: prepare the **~500-word contribution statement** required in every cover letter (effective June 1, 2023).
-- **Editor/reviewer nominations**: be ready to nominate **2 Senior Editors**, **2 Associate Editors**, and
+- **Contribution statement**: prepare the **contribution statement (fewer than 500 words)** required in every cover letter (effective June 1, 2023).
+- **Editor/reviewer nominations** (entered in ScholarOne Steps 1 and 4): be ready to nominate **2 Senior Editors**, **2 Associate Editors**, and
   **5 preferred reviewers including at least 2 ERB members**, with conflicts screened.
 - **Electronic companion**: keep proofs, measurement items, and supplementary analyses in a separable online appendix (text capped at 32 pages, 38 total).
 - **ORCID / disclosures**: the submitting author must provide an ORCID ID; prepare conflict-of-interest,

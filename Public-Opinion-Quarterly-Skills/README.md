@@ -39,13 +39,13 @@ POQ's constraints differ from a general social-science journal or a pure methods
 | Response rates        | Computed **per AAPOR Standard Definitions** (RR1–RR6), with the calculation shown | A bare percentage is not enough                              |
 | Publisher / affiliate | **Oxford University Press** / **AAPOR**                                        | Submitted via **ScholarOne Manuscripts**                         |
 | Review model          | **Double-blind**, typically 2–3 referees                                      | Anonymize the manuscript; the AE may request code/data in review |
-| Length                | **Article ≤ 6,500**; **Note < 3,000**; **Polls in Context ≤ 2,500** words     | Caps count text + notes; figures/tables/appendices excluded      |
+| Length                | **Article ≤ 6,500**; **Note < 3,000**; **Polls in Context ≤ 2,500** words     | Caps count text + notes; figures/tables/references/appendices excluded |
 | Transparency          | **Replication package to POQ's Harvard Dataverse**, archived before typesetting | Build it as you go; it must reproduce every table and figure   |
 | Data statement        | **Data Availability Statement** required in the endmatter **on acceptance**   | Plan the DAS and any embargo / restricted-data path              |
 | First submission      | Any conventional citation format; PDF or Word; **exact p-values** in all tables; **alt text** under each figure legend | Stars alone are not enough; write the alt text before upload |
 
 Volatile specifics (editors and term, exact caps, section names, fee/APC, embargo, policy wording)
-change — items not directly confirmed are marked **待核实** in
+change — items not directly confirmed are marked **需复核** (re-check) in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 **Verify on the official journal page.**
 
@@ -144,7 +144,7 @@ gate, not an afterthought.
 ### Resources
 
 - [`resources/external_tools.md`](resources/external_tools.md) — survey data sources (ANES / GSS / CES / Pew / Eurobarometer / ESS) + complex-survey, weighting, measurement, and pretesting tooling
-- [`resources/official-source-map.md`](resources/official-source-map.md) — official OUP / AAPOR URLs behind every fact, with 待核实 markers on unverified items
+- [`resources/official-source-map.md`](resources/official-source-map.md) — official OUP / AAPOR URLs behind every fact, with 需复核 (re-check) markers on unverified items
 
 ---
 
@@ -152,7 +152,7 @@ gate, not an afterthought.
 
 - It does not write a submittable manuscript for you
 - It does not simulate any specific editor's or referee's taste
-- It does not assert volatile metadata (current editors and term, exact caps, section names, fee/APC, policy wording) — verify on the official page; unverified items are marked 待核实
+- It does not assert volatile metadata (current editors and term, exact caps, section names, fee/APC, policy wording) — verify on the official page; unverified items are marked 需复核 in the source map
 - It does not decide whether your contribution is to opinion or to survey validity — that is the researcher's call
 
 ---

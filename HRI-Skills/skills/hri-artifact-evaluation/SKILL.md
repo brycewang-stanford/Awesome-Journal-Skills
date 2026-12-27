@@ -52,7 +52,7 @@ one-command reproduction. Assemble:
 - **Document the environment.** For analysis code, a `README` with dependency versions and a single
   entry point; a container helps if the toolchain is heavy.
 - **License it** (an OSI-approved code license; a documented data-use/consent basis for the data).
-- **Archive with a DOI** (OSF, Zenodo, figshare, or Software Heritage) rather than a personal
+- **Archive with a DOI** (Zenodo, figshare, or Software Heritage) rather than a personal
   homepage, so the link is permanent and citable.
 
 ## Human-subjects constraints on the artifact

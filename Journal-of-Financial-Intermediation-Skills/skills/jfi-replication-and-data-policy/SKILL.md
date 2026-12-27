@@ -17,9 +17,10 @@ algorithms, protocols, and methods** — not just datasets. Authors are required
 
 - **Deposit research data in a relevant repository and cite/link it**, or explain why data cannot be
   shared.
-- Provide a **Data Statement** on data availability when relevant; it is supported in the submission flow
-  and published with the article.
 - Cite datasets in the text and reference list using the **`[dataset]` tag**.
+
+A **Data Statement** on data availability is encouraged, not required; it is supported in the submission
+flow and published with the article.
 
 Crucially, JFI has **no journal-specific mandatory replication-code archive** — there is no equivalent of
 the Journal of Applied Econometrics Data Archive or the American Economic Review replication mandate. Do

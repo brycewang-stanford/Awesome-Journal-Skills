@@ -37,7 +37,7 @@ description: Use when running the final preflight for a Journal of International
 - [ ] Main document and Web Appendix free of names, affiliations, acknowledgments, grant numbers
 - [ ] Self-citations neutralized ("prior research shows (Author 2021)") — no "our earlier study"
 - [ ] File metadata scrubbed (PDF/DOCX author properties, tracked-changes identities)
-- [ ] Data/preregistration links routed through anonymized views (no personal OSF handles)
+- [ ] Data/preregistration links routed through anonymized views (e.g., anonymized view-only link for an OSF registration; for data a private [ResearchBox](https://researchbox.org/), the AMA policy's own example, which hides author names; no named accounts)
 - [ ] Country-partner details that identify the team (a named university's panel in one country) generalized
 
 ## Package assembly

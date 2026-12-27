@@ -1,6 +1,6 @@
 ---
 name: podc-review-process
-description: Use when reasoning about how an ACM PODC submission is evaluated — covering lightweight double-blind review, a program committee that reads proofs, the accept/reject decision with no journal-style revision round, the Brief Announcements track's lighter bar, and how PODC's process differs from DISC, SPAA, and the sequential-theory venues STOC/FOCS/SODA.
+description: Use when reasoning about how an ACM PODC submission is evaluated — covering the PODC 2027 model of non-anonymous, publicly posted submissions, a program committee that reads proofs, a rebuttal for every reviewed submission, the accept/reject decision with no journal-style revision round, the Brief Announcements track's lighter bar, and how PODC's process differs from DISC, SPAA, and the sequential-theory venues STOC/FOCS/SODA.
 ---
 
 # PODC Review Process
@@ -9,22 +9,27 @@ Model the pipeline before interpreting any single review. PODC's process is **pr
 single-shot**: a specialized program committee reads your model and your proof, and the decision is
 **accept or reject** — there is **no Major Revision, no journal-style R&R**. The most consequential
 mental shift for authors arriving from a software-engineering or ML venue is that there is no second
-read to fix a gap in; everything that would go into a revision must be in the initial submission.
+read to fix a gap in; everything that would go into a revision must be in the
+initial submission. Facts below are from the PODC 2027 call, read 2026-12-27.
 
 ## Process model
 
-- Submission and review run on **HotCRP** with **lightweight double-blind** anonymity: identities
-  are hidden from reviewers (no author names/affiliations/emails in the submission), a change from
-  PODC's historically single-blind practice.
+- **Submissions are not anonymous:** reviewers see names and affiliations, and the organizers post
+  every submission publicly soon after the deadline. PODC 2026 was lightweight double-blind. Reviews
+  and committee deliberations stay confidential.
 - Each paper is read by program-committee members (often with external subreviewers for specific
-  subareas) who weigh: the **significance** of the result, the **correctness of the proof**, the
+  subareas). The 2027 call's primary criterion is what the submission teaches the PODC community about
+  distributed computing, with significant weight on exposition and clarity. In practice they weigh: the **significance** of the result, the **correctness of the proof**, the
   **precision and honesty of the model/assumptions**, **novelty** against known bounds, and clarity.
-- The committee reads the abstract and the **first 10 pages** as guaranteed; deeper proofs are read
-  at its discretion — so the merits case must land in those pages (`podc-supplementary`).
+- The body is at most **15 pages** excluding references; appendices are read at the committee's
+  discretion. Papers may be rejected if the importance is not clear from the beginning of the paper
+  (`podc-supplementary`).
+- **Reviewers may use AI tools** to assist, mainly to find potential issues; they indicate that use, and
+  humans make all decisions.
 - Decisions are **accept / reject**. Accepted regular papers publish in the ACM proceedings (≤10
   pages); Brief Announcements (≤3 pages) are a separate, lighter-bar track.
-- There is typically **no revision round**; whether a **rebuttal / author-response** phase runs
-  varies by cycle (**待核实** for 2026 — confirm on the call).
+- There is **no revision round**, but **every reviewed submission may send a rebuttal** (dates TBD).
+  The 2026 call described none.
 
 ## What a PODC reviewer actually checks
 
@@ -51,7 +56,7 @@ there is no revision to repair it — which is why `podc-experiments` (the assum
 - **vs. STOC/FOCS/SODA:** these judge **sequential** algorithms and complexity; a PODC paper's value
   must live in the *distributed* difficulty (faults, asynchrony, locality, concurrency) or it will
   be read as a mislabeled sequential result.
-- **vs. software-engineering / ML venues:** no artifact evaluation, no rebuttal-driven Major
+- **vs. software-engineering / ML venues:** no artifact evaluation, no Major
   Revision, no empirical-benchmark culture. The object of review is the **proof**.
 
 ## Where author leverage actually exists
@@ -60,19 +65,19 @@ there is no revision to repair it — which is why `podc-experiments` (the assum
 [Before submission]  topic tags + a precise abstract -> reviewers who know your model   (largest lever)
 [Track choice]       regular vs. Brief Announcement -> match the bar to the result's completeness
 [In the submission]  a self-contained proof and an honest model box -> pre-empt the soundness reject
-[Rebuttal, if any]   correct a factual misreading or supply a missing lemma/bound (待核实 it exists)
+[Rebuttal]           correct a factual misreading or supply a missing lemma/bound
 [After reject]       no appeal; revise the proof and reroute to DISC/SPAA/a focused venue or a journal
 ```
 
 Because there is no revision round, the leverage is almost entirely **pre-submission**. The single
-highest-value action is closing every proof and declaring every assumption *before* 16 February.
+highest-value action is closing every proof and declaring every assumption *before* 8 February 2027.
 
 ## Reading a decision
 
 | Outcome | What it means | Author move |
 |---|---|---|
 | Accept | Result, proof, and model hold | Camera-ready (≤10 pages) + arXiv full version; do not weaken claims |
-| Accept as Brief Announcement (if offered) | The idea is valued but not a full regular paper this cycle | Publish the ≤3-page BA; develop the full paper for a later venue |
+| Invited as Brief Announcement | The idea is valued but not a full regular paper this cycle | Publish the ≤3-page BA; develop the full paper for a later venue |
 | Reject — soundness | A proof gap or undeclared assumption | Fix the proof; do not resubmit unchanged |
 | Reject — significance/novelty | Known bound, or the delta is too small | Strengthen (a matching lower bound?) or reroute |
 
@@ -81,16 +86,15 @@ highest-value action is closing every proof and declaring every assumption *befo
 - **Expecting a revision round** — there is none; the submission is the whole case.
 - **Treating a preprint as forbidden** — arXiv posting is allowed; only concurrent *submission*
   elsewhere is the dual-submission problem.
-- **Assuming a rebuttal exists** — confirm per cycle (待核实 for 2026).
-- **Under- or over-anonymizing** — follow the lightweight double-blind wording, neither leaking
-  identity nor stripping citations.
+- **Treating the rebuttal as a revision** — it answers the reviews; it does not reopen the paper.
+- **Anonymizing out of habit** — PODC 2027 requires names and affiliations.
 
 ## Output format
 
 ```text
-[Process stage] pre-submission / under review / (rebuttal if any) / decided
-[Anonymity model] lightweight double-blind — submission clean of author identity?
+[Process stage] pre-submission / under review / rebuttal / decided
+[Review model] not anonymous (PODC 2027) — author block complete? public posting agreed?
 [Reviewer-axis map] each review point -> correctness | significance | model-honesty | novelty | tightness
-[Leverage plan] the pre-submission or (rebuttal) action that can actually change the outcome
-[Forbidden moves] identity leak / claiming a revision round that does not exist / unsupported optimality
+[Leverage plan] the pre-submission or rebuttal action that can actually change the outcome
+[Forbidden moves] prompt injection / claiming a revision round that does not exist / unsupported optimality
 ```

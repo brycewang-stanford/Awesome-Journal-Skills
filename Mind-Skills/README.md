@@ -46,7 +46,7 @@ Mind's constraints differ from an empirical journal or a generic writing guide:
 | Fee                   | **No submission fee** stated; optional OA charge after acceptance             | Do not budget a submission fee                                   |
 
 Volatile specifics (editors and term, exact caps, OA charges, house-style details, accepted content
-types) change — items not directly confirmed are marked **待核实** in
+types) change — items not directly confirmed are listed under "Not verified / live-check items" in
 [`resources/official-source-map.md`](resources/official-source-map.md). **Verify on the official
 journal page.**
 
@@ -142,7 +142,7 @@ answering the strongest objection is much of the contribution, so expect to revi
 ### Resources
 
 - [`resources/external_tools.md`](resources/external_tools.md) — philosophy reference works (SEP / IEP / PhilPapers / JSTOR), logic and argument-mapping tools, LaTeX `lineno`, the MIND house style
-- [`resources/official-source-map.md`](resources/official-source-map.md) — official OUP / Mind URLs behind every fact, with 待核实 markers on unverified items
+- [`resources/official-source-map.md`](resources/official-source-map.md) — official OUP / Mind URLs behind every fact, with unverified items listed separately
 
 ---
 
@@ -151,7 +151,7 @@ answering the strongest objection is much of the contribution, so expect to revi
 - It does not write a submittable article — let alone the philosophy — for you
 - It does not simulate any specific editor's or referee's taste
 - It does not treat philosophy as empirical: there is **no data, no statistics, no archives** here
-- It does not assert volatile metadata (current editors and term, exact caps, OA charges, house-style details) — verify on the official page; unverified items are marked 待核实
+- It does not assert volatile metadata (current editors and term, exact caps, OA charges, house-style details) — verify on the official page; unverified items are listed in the source map
 - It does not decide whether your thesis is significant or your argument sound — that is the philosopher's work
 
 ---

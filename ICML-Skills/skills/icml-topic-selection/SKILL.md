@@ -24,8 +24,10 @@ position argument.
 
 - A domain deployment with little ML novelty.
 - A benchmark win without mechanism or fair baselines.
-- A position or argument paper better suited to the ICML Position Papers contribution type.
-- A replication, survey, dataset report, or engineering system better matched to another venue.
+- A position or argument paper written as a standard research paper instead of for the ICML Position
+  Papers contribution type.
+- A replication, survey, or engineering report better matched to another venue. (Datasets and
+  benchmarks have their own ICML 2027 contribution type.)
 - A paper that needs more than appendices or supplement to make the main contribution intelligible.
 
 ## Routing decisions
@@ -62,7 +64,7 @@ deciding.
 ```text
 [Fit] High / Medium / Low
 [Recommended route] ICML main / ICML position / workshop / another conference / journal
-[Contribution type] method / theory / evaluation / systems / trustworthy ML / application-driven / position
+[Contribution type] General / Theory / Application-driven / Concept and Feasibility / Negative Results / Datasets, Evaluations, and Benchmarks / Position Papers
 [Why ICML] <one sentence>
 [Upgrade needed] <evidence, framing, related work, artifacts, impact, or reroute>
 ```

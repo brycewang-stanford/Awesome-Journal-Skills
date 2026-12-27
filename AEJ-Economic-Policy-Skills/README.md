@@ -25,7 +25,7 @@ into a clear policy takeaway without overclaiming**.
 
 It is **not** a generic applied-microeconomics toolbox. It is an AEJ: Policy-specific methodology stack.
 
-Official basis checked **2026-06** and **re-verified 2026-11-24** against the AEA / AEJ: Policy pages (journal home, submission
+Official basis checked **2026-06** and **re-verified 2026-12-27** against the AEA / AEJ: Policy pages (journal home, submission
 guidelines, AEA Data and Code Availability Policy, AEA Disclosure Policy). See
 [`resources/official-source-map.md`](resources/official-source-map.md). Volatile facts (submission fee,
 editors, exact format limits) are tagged *(检索于 2026-06；以官网为准)* and marked **待核实** where a primary
@@ -41,7 +41,7 @@ AEJs, and the AER (rows marked **[official]** are verified against AEA sources):
 | Constraint | AEJ: Economic Policy | Implication |
 |---|---|---|
 | Through-line | A **policy question** with a welfare / cost-benefit / distributional reading | A clean estimate with no policy "so what" is off-fit |
-| Scope [official] | Economic analysis **of policy** (public econ, environment/energy, health, education, labor/welfare, regulation, dev/political economy) | Pure methods or no-policy applied micro is off-fit |
+| Scope [official] | Role of **economic policy** in economic outcomes (public, urban/regional, environmental and natural-resource economics; policy aspects of health, education, welfare, political institutions; law and economics; regulation) | Pure methods or no-policy applied micro is off-fit |
 | Identification | Credible quasi-experimental / RCT evaluation of the policy | TWFE-on-staggered / OLS+controls draws fast pushback |
 | Welfare reading | Estimate → MVPF / cost-benefit / incidence | "This is welfare-improving" asserted is not enough |
 | Review [official] | **Author-anonymized submission** via ScholarOne (AEA RCT, launched fall 2026) | Names, affiliations and acknowledgements go in a separate title page |

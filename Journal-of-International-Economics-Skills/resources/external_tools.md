@@ -64,7 +64,7 @@ model toolkits. Check licenses and current access terms before use.
 
 | Design | Core checks | Tools |
 |--------|-------------|-------|
-| Gravity (PPML) | Multilateral-resistance / importer×exporter×time FE, zeros retained, Santos Silva–Tenreyro diagnostics | `ppmlhdfe`, `fixest::fepois` |
+| Gravity (PPML) | Multilateral-resistance (importer×time and exporter×time) FE, zeros retained, Santos Silva–Tenreyro diagnostics | `ppmlhdfe`, `fixest::fepois` |
 | Trade-policy shock (tariffs, RTAs) | Pre-trends, staggered-adoption estimators, lagged-effects of agreements | `csdid`, `reghdfe`, `fixest` |
 | Shift-share / Bartik exposure (e.g., China shock) | Exogeneity of shares vs shifts, Adao–Kolesar–Morales inference, Borusyak–Hull–Jaravel | `ssaggregate`, custom |
 | Exchange-rate pass-through / pricing | Currency-of-invoicing controls, horizon-specific local projections | `lpirf`, `arch` |
@@ -84,9 +84,9 @@ model toolkits. Check licenses and current access terms before use.
 ## 7. Writing, references & process
 - Reference managers: Zotero, BibTeX/BibLaTeX, EndNote. JIE applies its reference style at the **proof stage**, so submit in any consistent style with all required elements (author names, title, year, volume, article number/pages); **DOIs encouraged**
 - Abstract: **150 words max**, factual, single paragraph, references avoided; **1-7 keywords**
-- Submission portal: **Editorial Manager**; non-refundable fee **USD 190 / EUR 169.20 / JPY 20,660** (USD 95 if all authors are PhD students); the **Prior Review Process (PRP)** carries decision letters + referee reports from AER/Econometrica/JPE/QJE/REStud at no extra fee
+- Submission portal: **Editorial Manager**; non-refundable fee **USD 190** (USD 95 if all authors are PhD students); the **Prior Review Process (PRP)** carries decision letters + referee reports from AER/Econometrica/JPE/QJE/REStud at no extra fee
 - Short Papers: **≤6,000 words** and **≤5 exhibits**, with the required word-count PDF; do not apply this cap to regular submissions
-- Prepare JEL classification codes only if the live submission system asks for them; the current Guide-confirmed metadata are the abstract and **1-7 keywords**
+- Prepare up to 6 JEL codes (January 2024 Guide; current wording 待核实); the current Guide-confirmed metadata are the abstract and **1-7 keywords**
 
 ## 8. Cautions
 1. **Verify volatile specifics** (fee, editors, deposit rules, portal URL) on the official Guide for Authors before upload.

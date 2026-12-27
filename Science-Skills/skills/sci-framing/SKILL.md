@@ -38,16 +38,12 @@ Editors favor work that is timely. Name explicitly which applies:
 
 If none apply, the work may be correct but not *Science-timely* → revisit `sci-fit`.
 
-## Worked micro-rewrite: opening paragraph
-
-**Before (background-first, field-internal):**
-
-> "The Wnt signaling pathway has been extensively studied since its
+## Title discipline
 
 - **Declarative and specific** beats vague and grand. "X regulates Y by Z" > "Insights into the regulation of Y."
 - Avoid "Towards", "A study of", "Investigating", "Novel".
 - Keep it parseable by a non-specialist; the noun phrase should carry the advance.
-- Science titles are short (often < 90 characters). No question marks unless the question is the point.
+- Science titles are short (96 characters maximum, spaces included). No question marks unless the question is the point.
 
 ## Narrative anti-frames (rewrite these)
 
@@ -70,7 +66,7 @@ The move is not spin: the occluded state and the superfamily conservation must b
 ## Editor/referee expectation checklist for framing
 
 - [ ] The first 150 words contain the advance, stated so a non-specialist grasps the stakes.
-- [ ] The "why now" is explicit and matches one of the five triggers below — editors screen for timeliness.
+- [ ] The "why now" is explicit and matches one of the five triggers above — editors screen for timeliness.
 - [ ] The general claim is demonstrated by a specific result, not asserted in the closing paragraph.
 - [ ] The title is declarative and parseable by an outside-field editor.
 - [ ] No superlatives doing the work that data should ("unprecedented", "paradigm-shifting").
@@ -81,7 +77,7 @@ The move is not spin: the occluded state and the superfamily conservation must b
 【One-sentence advance】 "We show that ... which means ..."
 【Why-now trigger】 which of the 5 applies
 【Intro 3-paragraph skeleton】 gap / why-now / advance+implication
-【Working title】 declarative, < 90 chars
+【Working title】 declarative, ≤ 96 chars
 【Risk】 is the implication demonstrated or asserted? (link back to sci-fit if asserted)
 【Next】 sci-writing
 ```

@@ -17,7 +17,7 @@ CFP 截止日。
 sustainable reviewing 政策与 Responsible NLP checklist。此前（2026-07-08）
 核验过 ACL 2026 官方 calls（第 64 届年会，San Diego，2026 年 7 月 2-7 日）、
 作者指南、OpenReview 的 ARR cycle groups、\*ACL camera-ready FAQ，以及 ACL
-Anthology 政策页。完整来源清单、访问方式说明与仍标注 待核实 的条目见
+Anthology 政策页。完整来源清单、访问方式说明与每届须复查的事项见
 `resources/official-source-map.md`。
 
 ## ACL 投稿的特殊之处
@@ -79,7 +79,7 @@ Anthology 政策页。完整来源清单、访问方式说明与仍标注 待核
 
 | 路径 | 内容 |
 | --- | --- |
-| `resources/official-source-map.md` | 已核验来源（URL + 访问日期）、网关访问方式说明与 待核实 条目 |
+| `resources/official-source-map.md` | 已核验来源（URL + 访问日期）、网关访问方式说明与每届须复查的事项 |
 | `resources/external_tools.md` | ARR / OpenReview / Anthology 官方入口与分阶段作者自查清单 |
 | `resources/exemplars/library.md` | 按贡献类型组织的 6 篇已核验 ACL 主会范文，附兄弟会议误归属防护 |
 | `resources/worked-examples/01-introduction.md` | 虚构论文的摘要与引言 before/after 改写，示范 ACL 行文 |
@@ -132,9 +132,9 @@ venue 自己的方式把两段分开处理。
 推理大多可迁移，但本包的校准、日期与届次政策都是 ACL 的。兄弟会议请使用
 对应的包（若存在）。
 
-**标注 待核实 的条目怎么处理？** 表示构建时网关无法直接打开官方页面加以
-钉死。在你亲自打开官方页面之前把它当作未知；source map 精确列出了这些
-条目。
+**标注 待核实 的条目怎么处理？** 表示没有官方页面可以确认。在你亲自打开
+官方页面之前把它当作未知。截至 2026-12-28，本包没有带此标记的 ACL 事实；主办方尚未
+公布的事项列在 source map 中。
 
 ## 维护说明
 
@@ -143,7 +143,7 @@ venue 自己的方式把两段分开处理。
 - 本包中的 ACL 2026 事实（日期、theme、commitment 窗口）来自一场已于
   2026-07-07 闭幕的会议，是历史锚点而非长期规则。ACL 2027 的
   日期现已全部公布；注册费、commitment 链接以及 industry、demo、SRW 的 call 截至
-  2026-12-27 尚未发布。
+  2026-12-28 尚未发布。
 - checklist 措辞、preprint 激励、页数政策、审稿表单与 Findings 的报告形式
   都按届变化；与本包冲突时一律以官方页面为准。
 - 新增范文时务必确认 Anthology 页面的 venue 行写的是 ACL 年会主会论文集——

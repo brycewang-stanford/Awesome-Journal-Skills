@@ -36,8 +36,8 @@ fetches, so a browser (or a search-engine rendering as a fallback) may be requir
    (rebuttal, then Accept/Reject only) — exactly the detail that drifts between editions.
 5. Confirm the **page limit and IEEE template** on the guidelines page (ICDE 2027: 12 pages
    plus references and the AI-content acknowledgment, no appendix; re-declared each edition),
-   the per-author cap (5 per round in 2027), and that supplemental material is attached where
-   the call expects it.
+   the per-author cap (5 per round in 2027), and that supplemental material is given as an
+   openly accessible URL (or its absence explained in the form).
 6. For the **TKDE lanes**, check whether the best-paper extension invitation and the TKDE
    Poster track are both running for this edition before promising anyone a journal path.
 
@@ -50,6 +50,7 @@ fetches, so a browser (or a search-engine rendering as a fallback) may be requir
   call.
 - Do not treat ICDE as double-blind because its database siblings vary; verify the anonymity
   line each edition.
-- Do not assume a round-1 rejection can re-enter round 2 — as of ICDE 2027 it cannot.
+- Do not assume a round-1 rejection can re-enter round 2 — as of ICDE 2027 it cannot,
+  except after a desk reject for COI, length, or formatting errors.
 - Where the call, important-dates, and guidelines pages disagree, treat the newest statement
   as controlling, record the conflict, and ask the program chairs if it is deadline-relevant.

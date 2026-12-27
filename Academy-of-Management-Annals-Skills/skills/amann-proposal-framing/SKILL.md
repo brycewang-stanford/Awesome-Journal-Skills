@@ -20,13 +20,13 @@ Annals uses a **two-step, proposal-first process**. You do **not** submit a full
 - **Four required sections, with these exact headings:**
   1. **Focus of the review** — the literature and the animating problem.
   2. **Related reviews** — what reviews already exist and why yours is *not* redundant.
-  3. **Review scope and process** — boundaries, inclusion logic, how you will gather and synthesize the corpus.
+  3. **Review scope and process** — boundaries, inclusion logic, how you gathered and synthesized the corpus. The proposal must be "grounded in work already completed on the review (rather than work you plan to do in the future)" (2026-12-28).
   4. **New insights** — the integrative contribution, the "attitude," and the agenda the review will produce.
 - **Deadlines.** Proposals are accepted on a twice-yearly cycle — **April 1 and October 1**. Submissions are not reviewed until the deadline passes; decision letters arrive **~6 weeks after the deadline**.
 - **Who reviews the proposal.** Proposals are **double-blind peer-reviewed by the Associate Editors**. (The invited full review later forgoes double-blind and is read only by the AE and Editor — see `amann-review-process`.)
-- **Portal.** Submit via Manuscript Central: `https://mc.manuscriptcentral.com/aomannals`. A current CV may be requested for the editors' eyes only — confirm at submission time (待核实).
+- **Portal.** Submit via Manuscript Central: `https://mc.manuscriptcentral.com/aomannals`. Do not upload a CV: the Annals FAQ says author CVs are not required and should not be submitted (2026-12-28).
 
-> The ≤5-page proposal is the single most consequential document in the Annals lifecycle: it is the gate. A strong proposal earns an invitation before you sink months into reading and drafting; a weak one ends the project regardless of how good the eventual review would have been. Treat it as a high-stakes argument, not an outline.
+> The ≤5-page proposal is the single most consequential document in the Annals lifecycle: it is the gate. A strong proposal, resting on a search you have already done, earns an invitation before you sink months into drafting; a weak one ends the project regardless of how good the eventual review would have been. Treat it as a high-stakes argument, not an outline.
 
 ## What each heading must accomplish
 
@@ -34,7 +34,7 @@ Annals uses a **two-step, proposal-first process**. You do **not** submit a full
 |---------|-----------------|----------------|
 | **Focus of the review** | Name the literature and the *problem with the field* (from `amann-topic-selection`), not just the topic | A topic label ("a review of X") with no problem |
 | **Related reviews** | Show command of prior reviews and stake the *delta* — what yours does that none did | Claiming "no review exists" instead of differentiating from the ones that do |
-| **Review scope and process** | State boundaries, inclusion/exclusion logic, databases, and the synthesis method (narrative / systematic / bibliometric) | Vague "we will read the literature" with no transparent process |
+| **Review scope and process** | State boundaries, inclusion/exclusion logic, databases, and the synthesis method (narrative / systematic / bibliometric) | "We will read the literature": a plan instead of work already done, with no transparent process |
 | **New insights** | Lead with the *integrative framework* and the agenda — the new way of seeing the field, with attitude | A promise of "comprehensive coverage" and no new organizing idea |
 
 The center of gravity is **New insights**: Associate Editors are deciding whether this review will *reorganize* the field, not whether it will summarize it. A proposal that nails coverage but offers no framework is the most common proposal-stage reject.
@@ -45,11 +45,11 @@ The center of gravity is **New insights**: Associate Editors are deciding whethe
 - [ ] Uses the four required headings verbatim: Focus / Related reviews / Review scope and process / New insights
 - [ ] "Focus" states a *problem with the field*, not a topic label
 - [ ] "Related reviews" differentiates from existing reviews (delta), not "none exists"
-- [ ] "Review scope and process" names boundaries, inclusion logic, databases, and synthesis method
+- [ ] "Review scope and process" names boundaries, inclusion logic, databases, and synthesis method, as work already completed
 - [ ] "New insights" leads with the integrative framework + agenda + the critical "attitude"
 - [ ] Targeted at the correct April 1 / October 1 window
 - [ ] Balance addressed if you are a contributor to the literature
-- [ ] Portal, CV requirement, and any current specifics re-confirmed (检索于 2026-06；以官网为准 / 待核实)
+- [ ] No CV attached; portal and any current specifics re-confirmed on the official page
 
 ## Anti-patterns
 
@@ -70,6 +70,6 @@ The center of gravity is **New insights**: Associate Editors are deciding whethe
 【Length check】≤5pp single-spaced, 1-in margins, 12pt (refs/visuals excluded)? Y/N
 【Deadline】targeting April 1 / October 1? <which>
 【Balance note】<how author's own work is handled, if a contributor>
-【Open verifications】portal / CV / specifics re-confirmed on official page? Y/N
-【Next skill】→ amann-literature-synthesis (begin systematic reading) after invitation
+【Open verifications】portal / specifics re-confirmed on official page? Y/N
+【Next skill】→ amann-literature-synthesis (before the proposal if the search is not done; complete coverage after invitation)
 ```

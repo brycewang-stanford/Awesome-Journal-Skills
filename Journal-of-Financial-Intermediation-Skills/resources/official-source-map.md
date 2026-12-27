@@ -112,10 +112,15 @@ Loutskina** and **Joao Santos** (Managing Editor also shown on the 2026-10-15 ho
 
 ## UNVERIFIED / verify-before-quoting
 
-- Guide for Authors text is from the **2026-03-28** Internet Archive capture (the newest available; live
-  page HTTP 403 on 2026-11-24). Only the US$500 fee, desk-rejection and transfer wording were re-confirmed
-  on 2026-11-24 via search-engine rendering; re-open the live Guide before relying on the abstract,
-  keyword, highlights or declaration wording.
+- **Settled: current Guide, re-verified 2026-12-28** by search-engine renderings of the sciencedirect.com page (live
+  page HTTP 403): abstract at most 250 words; 1 to 7 English keywords; Highlights as a separate editable file, 3-5
+  bullets of at most 85 characters; the declarations tool must be completed; APC USD 3,820 excluding taxes (journal
+  insights page); US$500 fee for all new submissions, paid before consideration, no refund on desk rejection, no
+  second fee for transferred manuscripts.
+- **Changed since the 2026-03-28 capture:** the Guide now allows some AI-generated images. Explanatory visuals such as
+  flow charts, and data visualizations produced reproducibly from the underlying data, are allowed; AI-created images
+  must be disclosed in each caption and in the general AI statement. AI must not create or alter images that represent
+  primary observed or experimental data. (rendering, 2026-12-28)
 - Full Associate Editor roster (from the 2026-04-08 capture; not re-read live).
 
 ## Machine-readable submission rules
@@ -126,7 +131,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "Journal of Financial Intermediation",
-  "verified": "2026-11-24",
+  "verified": "2026-12-28",
   "rules": {
     "review_mode": {"value": "single-blind", "source": "https://www.sciencedirect.com/journal/journal-of-financial-intermediation/publish/guide-for-authors", "note": "'single anonymized review'; author identity not hidden; read via Internet Archive capture of 2026-03-28"},
     "abstract_words_max": {"value": 250, "source": "https://www.sciencedirect.com/journal/journal-of-financial-intermediation/publish/guide-for-authors"},
@@ -141,7 +146,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     "portal": {"value": "Elsevier Editorial Manager (https://www.editorialmanager.com/jfi/)", "source": "https://www.sciencedirect.com/journal/journal-of-financial-intermediation/publish/guide-for-authors"},
     "data_code_policy": {"value": "Elsevier Option C: deposit research data in a repository and cite/link it, or state why it cannot be shared; data statement encouraged at submission", "source": "https://www.sciencedirect.com/journal/journal-of-financial-intermediation/publish/guide-for-authors"},
     "preprint_policy": {"value": "optional free SSRN posting offered during submission; public once the paper passes initial desk review", "source": "https://www.sciencedirect.com/journal/journal-of-financial-intermediation/publish/guide-for-authors"},
-    "llm_policy": {"value": "declare generative-AI use in manuscript preparation in a section before the references at first submission; basic grammar/spelling tools exempt; no AI-generated or AI-altered images", "source": "https://www.sciencedirect.com/journal/journal-of-financial-intermediation/publish/guide-for-authors"},
+    "llm_policy": {"value": "declare generative-AI use in manuscript preparation in a section before the references at first submission; basic grammar/spelling tools exempt; AI-created images disclosed in each caption and in the AI statement; no AI-created or AI-altered images of primary observed or experimental data", "source": "https://www.sciencedirect.com/journal/journal-of-financial-intermediation/publish/guide-for-authors", "note": "image rule read via search-engine rendering on 2026-12-28"},
     "jel_codes_required": {"value": null, "note": "not stated on the official pages as of 2026-11-24"}
   }
 }

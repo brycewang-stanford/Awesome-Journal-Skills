@@ -126,9 +126,9 @@ no embargo), a non-archival workshop presentation, or a rejected earlier ARR cyc
 the same paper. What is: a concurrent NeurIPS/journal submission of substantially the
 same content, and quietly hoping the calendars never collide. When any prior version of
 the paper exists — arXiv, workshop, previous ARR cycle — the OpenReview form has fields
-for saying so; fill them as disclosures, not confessions, because chairs check overlap
-mechanically and forgiveness for a declared overlap is routine while discovery of an
-undeclared one is not.
+for saying so; fill them. Declaring does not excuse an overlap: the ARR call rejects any
+paper that overlaps significantly with published or forthcoming archival work "without
+exception", allows no overlap in stated contributions, and caps re-used text at 10% of tokens.
 
 ## Fix order for the final 72 hours
 

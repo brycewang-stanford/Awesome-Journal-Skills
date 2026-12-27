@@ -13,7 +13,7 @@ artifact.
 Official basis checked on **2026-12-27**: the EDBT/ICDT 2027 (Lille) host site (research call,
 dates, reviewer and misconduct guidelines, chairs, LaTeX template), the EDBT Association site
 `edbt.org`, and the OpenProceedings EDBT 2027 volume, all read directly. The full trail, including
-everything still marked 待核实, is in
+the items not stated or not yet published on 2026-12-28, is in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
 > Acronym-collision warning: **EDBT is a databases conference.** It is not EDTM (IEEE Electron
@@ -27,15 +27,16 @@ and most of the mistakes made by authors arriving from SIGMOD, VLDB, ICDE, or th
 
 - **Open access on OpenProceedings.org, not a paywalled DL.** EDBT proceedings are published on
   **OpenProceedings.org** under a **CC-BY-NC-ND 4.0** license with **copyright retained by authors**
-  and an **ISBN** per volume number. (That ICDT and EDBT founded the platform, and its
-  DBLP/Scholar/SCOPUS indexing, are reported from an earlier pass, not re-verified.) There is **no ACM/IEEE paywall**. This is the sharpest
-  contrast with SIGMOD/ICDE (ACM DL / IEEE Xplore) and PVLDB.
+  and an **ISBN** per volume number. ICDT and EDBT started the platform; its volumes are listed in
+  DBLP and Google Scholar, and all EDBT proceedings are in SCOPUS. There is **no paywall and no
+  copyright transfer**. This is the sharpest contrast with SIGMOD/ICDE (ACM DL / IEEE Xplore); PVLDB
+  is open access too, and ACM went fully open access in 2026.
 - **A multiple-cycle rolling model, not one annual deadline.** Since 2022 EDBT runs **three
   submission/publication cycles per year**. You pick the cycle that fits your readiness;
   papers accepted in all three cycles present at the same conference.
 - **A real in-cycle revise-and-resubmit.** Each cycle runs submit → **author feedback phase** →
   **accept / revise / reject** → **revised submission** → **accept / reject** on the revision. A
-  *revise* is a genuine second read by the same reviewers within the cycle — closer to a journal
+  *revise* is a genuine second round of reviews within the cycle — closer to a journal
   R&R than to a one-shot rebuttal.
 - **Paper shapes are first-class.** EDBT distinguishes **Regular** research papers, **Experiments &
   Analysis** papers (a benchmarking/repeatability contribution in its own right), **short** papers,
@@ -72,7 +73,7 @@ and most of the mistakes made by authors arriving from SIGMOD, VLDB, ICDE, or th
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Fourteen sources with URLs and access dates; verified EDBT 2027 facts; the access-method note; the explicit 待核实 list; machine-readable rules. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Sixteen sources with URLs and access dates; verified EDBT 2027 facts; the access-method note; the list of items not stated or not yet published; machine-readable rules. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces plus cross-check sources for when the gateway blocks a direct fetch, and author-side verification passes. |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Verified EDBT papers across contribution shapes, with self-check questions and a sibling-confusion guard against SIGMOD/VLDB/ICDE/ICDT. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional query-optimization study's abstract and introduction rebuilt to the EDBT arc, before → after. |
@@ -139,7 +140,7 @@ EDBT-Skills/
 - EDBT 2027 is the **30th** edition: the **EDBT/ICDT 2027 Joint Conference**, Lille, France,
   **6-9 April 2027**. EDBT 2026 (29th) was held in Tampere, Finland, 24-27 March 2026.
 - **EDBT 2027 cycle deadlines:** **4 Feb 2026**, **10 Jun 2026**, and **7 Oct 2026**. All have
-  passed; cycle 3 revisions are due **4 Jan 2027**. No EDBT 2028 call was published as of 2026-12-27.
+  passed; cycle 3 revisions are due **4 Jan 2027**. No EDBT 2028 call was published as of 2026-12-28.
 - Publication: **OpenProceedings.org**, open access, **CC-BY-NC-ND 4.0**. Review: **Microsoft CMT**,
   **single-blind**, three cycles per year, in-cycle **accept/revise/reject**. Page limits:
   **Regular** and **Experiments & Analysis** ≤12, **short** and **Vision** ≤6, each + unlimited
@@ -153,9 +154,9 @@ distinguishable:
 1. **Verified EDBT 2027 facts** — trace to a numbered source in the source map (e.g., page limits,
    single-blind review, the Artifacts section, every cycle date, the Lille edition).
 2. **Reported facts** — read in an earlier pass and not re-verified, labeled as such (e.g.,
-   indexing, the absence of an article-processing charge).
-3. **Unverifiable-at-check-time items** — explicitly marked 待核实 (e.g., the EDBT 2028 host and
-   dates, the 2027 camera-ready instructions and registration fees).
+   the EDBT/ICDT 2026 workshop volume number).
+3. **Items not stated or not published** — labelled with the check date (e.g., the EDBT 2028 host and
+   dates, the 2027 camera-ready instructions and registration fees, any article-processing charge).
 
 If any statement presents class 2 or 3 material in class 1 voice, treat it as a bug and fix it
 against the live official pages.

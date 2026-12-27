@@ -5,8 +5,8 @@ description: Use when packaging code, data, samplers, solvers, and logs for a UA
 
 # UAI Artifact Evaluation
 
-UAI's 2027 pages (checked 2026-12-27) mention no separate artifact-evaluation track or badge
-system (later cycles: 待核实). What they do say is sharper than a badge: code
+UAI's 2027 pages (checked 2026-12-28) mention no separate artifact-evaluation track or badge
+system (recheck each cycle). What they do say is sharper than a badge: code
 and data release is strongly encouraged, a 50 MB anonymous ZIP rides with the submission,
 and papers are judged on whether claims are "supported by convincing evidence." The artifact's job is to
 convert a skeptical probabilistic-ML reviewer's spot-check into confirmation.
@@ -46,6 +46,7 @@ are quieter than PDF leaks, so build from a clean export:
 
 ```bash
 # Build an anonymous artifact from a clean tree, never from the working repo
+mkdir -p /tmp/uai-artifact
 git archive --format=tar HEAD | tar -x -C /tmp/uai-artifact
 cd /tmp/uai-artifact
 grep -rniE 'university|\.edu|author|thanks|grant' --include='*.py' --include='*.md' . | head
@@ -95,8 +96,8 @@ paths, no acknowledgement of infrastructure that identifies an institution.
 - For licensed or private datasets, include the loader, the preprocessing pipeline, the
   schema, and summary statistics, and state access terms in the README.
 - Never bypass a data-use agreement to help reviewers; explain the constraint instead.
-  A stated limitation is a clarity point, a violated license is misconduct under the
-  AUAI code of conduct.
+  A stated limitation costs a clarity point at most; a violated license is a legal and
+  ethical problem of its own.
 
 ## Licensing notes
 

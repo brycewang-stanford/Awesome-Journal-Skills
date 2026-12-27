@@ -7,7 +7,7 @@
 > and page range — as opposed to a sibling venue (USENIX Security, CCS, NDSS,
 > EuroS&P, or a co-located SPW workshop). Papers that could not be cleanly
 > confirmed as **main-conference S&P** were omitted and documented below.
-> It is deliberately a short, verified list (6 verified > 20 guessed).
+> It is deliberately a short, verified list (5 verified > 20 guessed).
 >
 > **Sibling-confusion guard:** S&P is **not** USENIX Security, CCS, NDSS, or
 > EuroS&P. Many famous security papers live in those venues; a "SP" string in
@@ -66,7 +66,7 @@ Ask the self-check question before claiming your paper is "Oakland-shaped."
 ### Attack — hardware / microarchitecture
 
 - **Kocher et al., "Spectre Attacks: Exploiting Speculative Execution," IEEE
-  S&P 2019, pp. 1–19.** Verified: dblp `conf/sp/Kocher0HFGGHHL19`.
+  S&P 2019, pp. 1–19.** Verified: DOI 10.1109/SP.2019.00002.
   - **Why an exemplar:** an existence proof against real CPUs with a clearly
     stated attacker model (co-resident code reading victim memory), the kind
     of hardware-pinned result whose reproducibility depends on exact silicon

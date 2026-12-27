@@ -29,7 +29,7 @@ description: "Use when running the final pre-submission preflight for American E
 - [ ] **≤5 exhibits** (figures + tables), **each ≤1 page**
 - [ ] **Abstract ≤100 words**
 - [ ] **No asterisks/boldface for significance**; SEs / confidence sets reported
-- [ ] Supplemental Appendix carries everything pushed out of the main text
+- [ ] Supplemental Appendix carries only nonessential material; proofs of formal results, data sources, variable definitions, and methods are in the paper itself
 
 ### Author metadata & declarations
 - [ ] Manuscript anonymized: title + abstract on the first page; no names, affiliations, contact details, or acknowledgement footnote; self-citations by name; no identifying sites/IRB/links

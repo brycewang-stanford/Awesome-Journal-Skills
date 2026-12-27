@@ -18,7 +18,7 @@ QE runs **editor/coeditor-managed external peer review**. The handling coeditor 
 
 ## Gates between submission and acceptance
 
-1. **Membership + fee gate** — at least one author must be an ES member; the submission fee (US$100 / US$50 student) is paid at submission unless transferring from Econometrica or invited (low-income-country exemption applies).
+1. **Membership + fee gate** — at least one author must be an ES member; the submission fee (US$100 / US$50 student) is paid at submission unless transferring from Econometrica or invited (low-income-country exemption applies; the student rate and the exemption require all coauthors to qualify).
 2. **Desk screen** — handling coeditor decides whether to send out; a desk reject is fast and the fee is **not refunded** when rejected without review.
 3. **External refereeing** — one or more referees / an AE; the coeditor synthesizes.
 4. **Revision rounds** — the coeditor's letter sets binding vs. optional points; revise offers run ~12 months.
@@ -26,7 +26,7 @@ QE runs **editor/coeditor-managed external peer review**. The handling coeditor 
 
 ## The Econometrica-transfer route
 
-A paper previously rejected by *Econometrica* can be submitted to QE with the **option to transfer** the coeditor decision letter, referee reports, and cover letters directly from Econometrica. The QE process is **fully independent** of Econometrica; the transfer **waives the QE submission fee** (other publication fees still apply); the paper needs a cover letter explaining how it differs and how the prior referee comments were addressed. Use this when the Econometrica reports are constructive and the paper's fit is genuinely the empirical/quantitative QE lane.
+A paper previously rejected by *Econometrica* can be submitted to QE with the **option to transfer** the coeditor decision letter, referee reports, and cover letters directly from Econometrica; this is not available if Econometrica desk-rejected the paper without referee reports. The QE process is **fully independent** of Econometrica; the transfer **waives the QE submission fee** (other publication fees still apply); the paper needs a cover letter explaining how it differs and how the prior referee comments were addressed. Use this when the Econometrica reports are constructive and the paper's fit is genuinely the empirical/quantitative QE lane.
 
 ## Checklist
 

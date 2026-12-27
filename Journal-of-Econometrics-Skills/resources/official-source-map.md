@@ -20,6 +20,11 @@ official pages before submitting.
 superseded. The **USD $75** non-refundable submission fee (new submissions and resubmissions over one
 year; no exceptions) was re-confirmed via search-engine rendering of the Guide.
 
+**Keywords, declarations and portal pages re-verified 2026-12-28.** The Google Sites guidelines page and the Editorial Express `dbase=je` page were read
+directly (unchanged). The current Guide was read again via search-engine rendering limited to
+sciencedirect.com, and compared with the full text of its **January 2024 edition**
+(https://web.archive.org/web/20240125234911/https://www.sciencedirect.com/journal/journal-of-econometrics/publish/guide-for-authors).
+
 ## Official journal pages
 
 - **https://www.sciencedirect.com/journal/journal-of-econometrics/publish/guide-for-authors** —
@@ -29,8 +34,8 @@ year; no exceptions) was re-confirmed via search-engine rendering of the Guide.
   two reviewers; the submission fee is **USD $75**, nonrefundable, for new submissions and resubmissions
   over one year, with no exceptions (the elsevier.com mirror adds that proof of payment is uploaded
   before submitting); abstracts concise and factual and **not exceeding 250 words**, stating purpose,
-  main findings and principal conclusions; **1 to 7 keywords** in English (the elsevier.com mirror
-  still says a maximum of 5 — see open issues). From the 2026-06-20 read (not re-rendered on
+  main findings and principal conclusions; **1 to 7 keywords** in English (the maximum of 5 on the
+  elsevier.com mirror is the wording of the January 2024 edition). From the 2026-06-20 read (not re-rendered on
   2026-11-24): the **Submit your article** link points to **Editorial Manager**; regular full-length
   papers, short papers under 15 pages, themed issues, invited "how to" papers, and Annals Issues;
   no student discounts/refunds and VAT for European authors; initial source files editable
@@ -76,26 +81,44 @@ year; no exceptions) was re-confirmed via search-engine rendering of the Guide.
   ScienceDirect journal homepage and Wikipedia (above), accessed 2026-06-01; the aims-and-scope text
   was unchanged in the 2026-10-17 capture.
 
-## Open issues to confirm live (UNVERIFIED / 待核实)
+## Conflicts between official pages, and volatile items
 
 - **Portal routing is an official-page conflict, not an inference.** ScienceDirect links new JoE
   submissions to **Editorial Manager** (as of the 2026-06-20 read; the Editorial Manager `econom` site is
   live on 2026-11-24). The Editorial Express `dbase=je` page says it is for resubmissions only. The JoE
   Google Sites Guidelines page still says all submissions are made through **Editorial Express**
-  (re-read 2026-11-24). This pack tells users to start from ScienceDirect/current official links for new
+  (both pages re-read directly 2026-12-28, unchanged). This pack tells users to start from ScienceDirect/current official links for new
   submissions and to use Editorial Express for resubmission/track materials when the live official page
   directs them there.
 - **~40-page / PDF-only guidance is Editorial Express-form guidance.** Treat it as a practical
   resubmission-flow norm, not as a ScienceDirect Guide hard limit for new submissions.
 - **Masthead read from an archive capture.** The Managing Editor / Co-Editor structure above comes from
   the 2026-10-17 Internet Archive capture of the ScienceDirect page because the live page and the
-  editorial-board page returned HTTP 403 on 2026-11-24. Confirm on the live board page before naming a
+  editorial-board page returned HTTP 403 on 2026-11-24. A search rendering of the board page on 2026-12-28
+  again shows Michael Jansson as Managing Editor. Editors rotate: recheck the board page before naming a
   handling editor.
-- **Keyword count.** Search-engine rendering of the ScienceDirect Guide gives 1 to 7 keywords; the
-  elsevier.com mirror of the Guide says a maximum of 5. Not resolved on 2026-11-24.
-- **Editable-source-file, VAT, and Data in Brief / MethodsX details** were read on 2026-06-20 and could
-  not be re-rendered on 2026-11-24.
-- **Replication policy is encouragement-first.** The official guide verifies dataset citation,
+- **Keyword count (settled 2026-12-28): 1 to 7.** The current ScienceDirect Guide says 1 to 7 (renderings of
+  2026-11-24 and 2026-12-28). The "maximum of 5" on the elsevier.com mirror matches the January 2024 edition
+  word for word, so it is the older rule.
+- **Declarations (settled 2026-12-28).** The current Guide says Elsevier's declarations tool must always be
+  completed, also with nothing to declare, and the resulting Word file (.doc/.docx) uploaded with the
+  submission. Use of AI tools in preparing the manuscript is declared at first submission in a new section
+  before the reference list; basic grammar, spelling and reference checks are exempt; AI cannot be an author.
+  The work must not be published or under consideration elsewhere.
+- **JEL codes.** The January 2024 edition has a "Classification codes" section that only links to the AEA
+  JEL list; it does not say codes are required. The current section was not rendered.
+- **Reference format.** The January 2024 edition has no strict reference format at submission: any style is
+  accepted if consistent, and Elsevier applies the journal style at proof. That style is author-year, not
+  numbered. The edition does not mention LaTeX or `elsarticle`, which is Elsevier's general class and not a
+  JoE requirement found here (archive copy above, read 2026-12-28).
+- **Annals Issues are by invitation.** The journal home (2026-10-17 capture) lists them under invited papers;
+  open submissions are Regular papers, including those for Themed Issues.
+- **VAT and student discounts** are confirmed in the January 2024 edition: VAT is added for authors from
+  European countries, and there are no student discounts or refunds. SSRN posting is an optional choice made
+  in Editorial Manager during submission. The editable-source-file and Data in Brief / MethodsX details rest
+  on the 2026-06-20 read.
+- **Replication policy is encouragement-first.** The January 2024 edition "encourages" authors to share data
+  and code and to state data availability in the submission. The official guide verifies dataset citation,
   data-linking support, and Data in Brief / MethodsX co-submission. The pack should recommend a
   strong archive and data-availability statement, while avoiding any claim that JoE has a universal
   Data-Editor-vetted archive comparable to JAE or Econometric Society journals.
@@ -108,7 +131,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "Journal of Econometrics",
-  "verified": "2026-11-24",
+  "verified": "2026-12-28",
   "rules": {
     "abstract_words_max": {
       "value": 250,
@@ -138,17 +161,40 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
       "value": "Editorial Manager (editorialmanager.com/econom) for new submissions; Editorial Express (dbase=je) for resubmissions; the JoE Google Sites page still names Editorial Express for all submissions",
       "source": "https://editorialexpress.com/cgi-bin/e-editor/e-submit.cgi?dbase=je"
     },
+    "keywords_required": {
+      "value": true,
+      "source": "https://www.sciencedirect.com/journal/journal-of-econometrics/publish/guide-for-authors"
+    },
+    "keywords_min": {
+      "value": 1,
+      "source": "https://www.sciencedirect.com/journal/journal-of-econometrics/publish/guide-for-authors"
+    },
     "keywords_max": {
-      "value": null,
-      "note": "ScienceDirect Guide (search-engine rendering) says 1 to 7; the elsevier.com mirror says at most 5; unresolved as of 2026-11-24"
+      "value": 7,
+      "source": "https://www.sciencedirect.com/journal/journal-of-econometrics/publish/guide-for-authors",
+      "note": "current Guide, search-engine renderings of 2026-11-24 and 2026-12-28; the maximum of 5 on the elsevier.com mirror is the January 2024 wording"
     },
     "jel_codes_required": {
       "value": null,
-      "note": "not stated on the official pages read as of 2026-11-24"
+      "note": "the January 2024 Guide only links to the JEL list under Classification codes; the current section was not rendered on 2026-12-28"
     },
     "required_statements": {
       "value": null,
-      "note": "the Guide could not be read in full on 2026-11-24 (HTTP 403), so required declarations at initial submission are unconfirmed"
+      "note": "no unconditional in-manuscript statement found in the Guide text read on 2026-12-28; see conditional and separate-upload statements"
+    },
+    "separate_upload_statements": {
+      "value": ["conflict_of_interest"],
+      "source": "https://www.sciencedirect.com/journal/journal-of-econometrics/publish/guide-for-authors",
+      "note": "Word file from Elsevier's declarations tool, always completed, also with nothing to declare; search-engine rendering 2026-12-28"
+    },
+    "conditional_statements": {
+      "value": ["ai_use_disclosure"],
+      "source": "https://www.sciencedirect.com/journal/journal-of-econometrics/publish/guide-for-authors",
+      "note": "if AI tools were used in preparing the manuscript, declare it at first submission in a new section before the references"
+    },
+    "llm_policy": {
+      "value": "AI tools cannot be authors; use in manuscript preparation is declared in a section before the references at first submission; basic grammar, spelling and reference checks exempt",
+      "source": "https://www.sciencedirect.com/journal/journal-of-econometrics/publish/guide-for-authors"
     }
   }
 }

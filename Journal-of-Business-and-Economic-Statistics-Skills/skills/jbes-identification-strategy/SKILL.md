@@ -77,7 +77,7 @@ A hypothetical JBES paper proposes a debiased estimator for a structural elastic
 | "The asymptotic distribution is asserted without full conditions." | List every regularity condition the limit theorem uses, each motivated |
 | "The robust variance claim is unproven." | Prove consistency of the variance estimator and confirm coverage in simulation |
 
-Calibration anchor (hedged): at JBES, "identification" usually means **valid inference for the target under stated conditions**, not a causal-design narrative — but the conditions must be plausible for business/economic data, since a real application is part of scope. Where a condition's necessity is uncertain, state it as sufficient and flag the gap.
+Calibration anchor (hedged): at JBES, "identification" usually means **valid inference for the target under stated conditions**, not a causal-design narrative — but the conditions must be plausible for business/economic data, since clear empirical relevance is part of scope. Where a condition's necessity is uncertain, state it as sufficient and flag the gap.
 
 ## Output format
 

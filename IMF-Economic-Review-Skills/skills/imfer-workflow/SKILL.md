@@ -7,7 +7,7 @@ description: Use when deciding which imfer-* sub-skill to invoke next, or when s
 
 ## Overview
 
-This is the router. It tells you **which imfer-* skill to use at the current stage** of a manuscript aimed at *IMF Economic Review* (IMFER) — the **International Monetary Fund's flagship scholarly journal**, published by **Palgrave Macmillan / Springer Nature** for the IMF, and the successor to *IMF Staff Papers*. IMFER's center of gravity is **international macroeconomics and finance with strong policy relevance**: exchange rates and capital flows, global imbalances, financial crises and contagion, sovereign debt, monetary and fiscal policy in open economies, IMF-program-relevant questions, and international spillovers. A distinctive pipeline is the **Jacques Polak Annual Research Conference (ARC)**, whose papers often appear as IMFER special issues.
+This is the router. It tells you **which imfer-* skill to use at the current stage** of a manuscript aimed at *IMF Economic Review* (IMFER) — the **International Monetary Fund's flagship scholarly journal**, published by **Palgrave Macmillan / Springer Nature** for the IMF, and the successor to *IMF Staff Papers*. IMFER's center of gravity is **international macroeconomics and finance with strong policy relevance**: exchange rates and capital flows, global imbalances, financial crises and contagion, sovereign debt, monetary and fiscal policy in open economies, IMF-program-relevant questions, and international spillovers. The journal also carries calls for the IMF's **Jacques Polak Annual Research Conference (ARC)** and for conference-linked special issues.
 
 Operational tells you are at IMFER and not a sibling or generic field journal: the audience is **part academic, part policy/institutional** — a referee reads as both a frontier researcher and someone who could brief an IMF mission; review is **double-blind** (anonymize the main file); house style is the **Chicago Manual of Style** with American spelling; the abstract is italicized and **JEL codes** are required. Editor-in-chief: **Jesús Fernández-Villaverde** (检索于 2026-12-27；以官网为准). Re-verify volatile specifics on the Springer Nature IMFER pages.
 
@@ -86,6 +86,6 @@ elif exhibits_or_significance:       -> imfer-tables-figures
 elif results_fragile:                -> imfer-robustness
 elif model_loose:                    -> imfer-theory-model
 elif identification_shaky:           -> imfer-identification
-elif claim_or_positioning_fuzzy:     -> imfer-contribution / imfer-literature-positioning
+elif claim_or_positioning_fuzzy:     -> imfer-literature-positioning
 else:                                -> imfer-topic-selection
 ```

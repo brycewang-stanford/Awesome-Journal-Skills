@@ -44,13 +44,16 @@ authoritative zone list.
 | Dataset/model cards, datasheets | Text appendix + ZIP | provenance reviewers expect, anonymized |
 | Mandatory Paper Checklist | Template-specified slot | desk-reject risk if missing or misplaced |
 | Runnable code, configs, logs | Separate ZIP | review-only artifact, not body pages |
-| Broader-impact discussion | Main body | a NeurIPS norm reviewers look for, not appendix-only |
+| Broader-impact discussion | Anywhere in the paper, within the page limit | no "broader impacts" section is required, but the checklist asks about societal impact |
 
-## Datasets & Benchmarks supplement note
+## Evaluations & Datasets supplement note
 
-For a Datasets & Benchmarks track submission, the datasheet, license, intended-use statement, and
+For an Evaluations & Datasets (E&D, formerly Datasets & Benchmarks) track submission, the datasheet, license, intended-use statement, and
 hosting/maintenance plan are not optional appendix garnish; they are part of what reviewers score.
-Keep them anonymized for review and stage a de-anonymized public version for release. Hedge the exact
+Keep them anonymized for review (the 2026 E&D default is double-blind; authors whose dataset
+cannot be anonymized select single-blind on the form) and stage a de-anonymized public version for release.
+Dataset authors must also submit a Croissant metadata file; the 2026 call asks for its core and
+Responsible AI fields. Hedge the exact
 required documentation to the current year's track call.
 
 ## Worked vignette: a benchmark paper

@@ -154,8 +154,8 @@ distinguishable:
    map (e.g., the IEEEtran 10/9-page budget, the EDAS double-blind rule, the early-reject date).
 2. **Reported facts** — read only via secondary renderings and labeled as such (e.g., historical
    acceptance rates from statistics mirrors).
-3. **Unverifiable-at-check-time items** — explicitly marked 待核实 or "not published" (e.g., the
-   INFOCOM 2027 camera-ready date, any INFOCOM 2028 date).
+3. **Not-yet-published items** — explicitly marked "not published" (e.g., the INFOCOM 2027
+   camera-ready date, any INFOCOM 2028 date), or 待核实 when no official source could confirm them.
 
 If any statement presents class 2 or 3 material in class 1 voice, treat it as a bug and fix it
 against the live official pages.

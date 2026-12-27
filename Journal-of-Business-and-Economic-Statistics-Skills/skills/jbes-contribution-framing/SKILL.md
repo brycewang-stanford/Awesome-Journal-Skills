@@ -55,7 +55,7 @@ A hypothetical JBES paper builds a conformal prediction interval for synthetic-c
 | "You claim generality the proof does not deliver." | Scope the claim to the conditions actually proved and simulated |
 
 Calibration anchor (hedged): a JBES contribution is the **method-plus-application arc**, not either pole
-— theory-and-methods-style work still owes a substantive application and applications-and-case-studies
+— theory-and-methods-style work still needs clear empirical relevance, usually a substantive application, and applications-and-case-studies
 work still owes a methodological increment. Confirm any current ASA/T&F section taxonomy against the
 live author guidelines.
 

@@ -30,7 +30,7 @@ One or two sentences answering the question, **calibrated to the evidence**. Nam
 
 ## Hard constraints
 
-- [ ] ≤ ~250 words across the four sections (confirm against current guidelines).
+- [ ] ≤ 250 words across the four sections (confirm against current guidelines).
 - [ ] Four headed sections present: Background / Methods / Results / Conclusions.
 - [ ] Primary outcome reported with **effect estimate + 95% CI** (not P alone).
 - [ ] Analysis population (ITT) and per-group n stated.

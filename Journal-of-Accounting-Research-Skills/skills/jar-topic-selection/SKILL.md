@@ -22,7 +22,7 @@ JAR publishes original research in all areas of accounting and accounting-relate
 - **Setting with leverage?** Is there a shock, rule change, threshold, or staggered adoption you can exploit? "We run a panel regression of Y on X" with no identifying variation is a weak JAR start.
 - **Economic magnitude?** Would a referee see the estimate as economically (not just statistically) meaningful?
 - **Marginal contribution?** Does it move beyond a known result, an out-of-sample replication, or a mechanical mediator?
-- **Data/code feasibility?** Because JAR **requires** posted data and code, confirm you can build a reproducible package from licensed sources (you usually cannot redistribute raw WRDS data).
+- **Data/code feasibility?** Because JAR **requires** a data description and posted code, confirm you can build a reproducible package from licensed sources (you usually cannot redistribute raw WRDS data).
 
 ## Sourcing strong JAR questions
 

@@ -9,7 +9,7 @@ so an agent can ground CIKM guidance without inventing venue facts.
 
 | Resource | What it is for |
 | --- | --- |
-| [`official-source-map.md`](official-source-map.md) | The verified CIKM 2026 fact base: five-track lineup, page budgets with appendices counted inside, EasyChair mechanics, GenAI-disclosure rule, dates — each with URL and access date, plus everything explicitly left 待核实. Read before any deadline- or policy-sensitive answer. |
+| [`official-source-map.md`](official-source-map.md) | The verified CIKM 2026 fact base: five-track lineup, page budgets with appendices counted inside, EasyChair mechanics, GenAI-disclosure rule, dates — each with URL and access date, plus the items the official pages do not state yet. Read before any deadline- or policy-sensitive answer. |
 | [`exemplars/library.md`](exemplars/library.md) | Six dblp-verified CIKM papers spanning the IR × mining × KM lane combinations (TAGME → BERT4Rec), each with a positioning lesson and self-check — plus the named misattribution traps (KDD/SIGIR/WSDM/ICDM/NeurIPS classics that are *not* CIKM). |
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | A before → after rewrite of a fictional abstract + introduction into CIKM's tri-lane register. Entirely fictional content; no policy stated. |
 | [`external_tools.md`](external_tools.md) | The live official surfaces (host site, per-track calls, policies page, EasyChair, ACM DL, dblp) and what to re-check on each. |

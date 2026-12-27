@@ -1,6 +1,6 @@
 ---
 name: cre-submission
-description: Use when running the final pre-submission preflight for 《中国农村经济》 — format, word count, double-blind, references, anti-plagiarism, author info, and supplementary files. 本技能服务于《中国农村经济》(China Rural Economy, CRE)。
+description: Use when running the final pre-submission preflight for 《中国农村经济》 — format, word count, double-blind, references, anti-plagiarism, author info, and supplementary files. 本技能服务于《中国农村经济》(Chinese Rural Economy, CRE)。
 ---
 
 # 投稿前 Preflight（cre-submission）
@@ -18,9 +18,9 @@ description: Use when running the final pre-submission preflight for 《中国�
 ### 格式
 
 - [ ] 稿件为 DOC 或 DOCX 格式（官网未写明格式，体例按 Word 排版；以系统提示为准）
-- [ ] 章节编号使用 一、二、三（一级）→（一）、（二）（二级）→ 1、2、3（三级）
+- [ ] 章节编号使用 一、二、三（一级）→（一）、（二）（二级）→ 1. 2. 3.（三级）
 - [ ] 图表编号连续且与正文引用对应
-- [ ] 公式独立成行，居中，右侧带编号 (1) (2) ...
+- [ ] 公式独立成行，居中，编号右对齐，用全角（1）（2）……
 - [ ] 参考文献按官网《体例规范》排列（先中文后英文，手工编号，见下）
 
 ### 字数与摘要
@@ -80,8 +80,7 @@ description: Use when running the final pre-submission preflight for 《中国�
 - 双向匿名审稿；初审不超过 1 个月，进度在系统内查询。编辑部：ruraleconomy@cass.org.cn，010-85195649。
 - 一稿多投、多发的，本刊十年内拒绝违规作者来稿。
 - 注册并完善作者信息
-- 选择"研究类型 / 栏目"务必准确（实证 / 理论 / 综述 / 调查）
-- 单次上传文件大小有限制，过大附件分开提交
+- 系统内的栏目 / 研究类型选项与单次上传大小限制需登录后查看，官网公开页面未说明（未核实）；以系统页面为准
 
 ## 反模式
 
@@ -108,7 +107,7 @@ description: Use when running the final pre-submission preflight for 《中国�
 ## 附属资源
 
 - [`templates/manuscript_template.md`](templates/manuscript_template.md) — 标准稿件结构骨架（中英摘要、变量定义表、参考文献格式）
-- [`templates/checklist.md`](templates/checklist.md) — 投稿前 8 类自检清单（格式 / 作者信息 / 摘要 / 结构 / 内容 / 图表 / 文献 / 系统）
+- [`templates/checklist.md`](templates/checklist.md) — 投稿前 9 类自检清单（格式 / 作者信息 / 摘要 / 结构 / 内容 / 图表 / 文献 / 实证专项 / 系统）
 - [`../../resources/external_tools.md`](../../resources/external_tools.md) — 三农数据资源（CFPS / CHFS / CLDS / 农村固定观察点 / 农业农村部统计等）与统计软件包速查
 
 ## Automated preflight (run this first)

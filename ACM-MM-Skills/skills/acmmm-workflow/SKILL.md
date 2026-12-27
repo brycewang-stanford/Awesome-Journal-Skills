@@ -18,7 +18,7 @@ the July decision, so the work clusters at the front and the back.
 | Abstract | Mar 25 | Abstract registered in OpenReview | `acmmm-submission` |
 | Paper | Apr 1 | 6–8 sigconf pages, anonymous, final PDF | `acmmm-submission` |
 | Supplement | Apr 8 | Media/appendix package, anonymous, plays | `acmmm-supplementary` |
-| Rebuttal | ~Jun 4 | Anonymous response, small confirmatory results | `acmmm-author-response` |
+| Rebuttal | ~Jun 4 | Anonymous response from submitted evidence | `acmmm-author-response` |
 | Notification | Jul 9 (Jul 7 on CFP) | Decision + tier | `acmmm-review-process` |
 | Camera-ready | Aug 6 | De-anonymized ACM version, artifact released | `acmmm-camera-ready` |
 | Conference | Nov 10–14 | Registered; media-ready talk/poster | `acmmm-camera-ready` |
@@ -26,7 +26,7 @@ the July decision, so the work clusters at the front and the back.
 Treat these dates as the 2026 snapshot; reopen the current site each cycle. Note the 2026
 notification date was listed inconsistently (July 7 on the CFP vs. July 9 elsewhere). ACM MM
 2027 meets 8–12 November 2027 in Hong Kong; its call and deadlines were not yet published on
-2026-11-24.
+2026-12-28.
 
 ## Front-loaded work (before April)
 
@@ -52,9 +52,11 @@ Apr 8:  supplement packaged, anonymous, media plays for a stranger
 
 ## The long gap and the rebuttal
 
-Between April and June, prepare the confirmatory experiments a reviewer is likely to ask for
-(the missing baseline, the extra ablation) so the June rebuttal is a matter of *reporting*
-results, not scrambling to run them.
+Put the confirmatory experiments a reviewer is likely to want (the missing baseline, the extra
+ablation) in the April submission: the 2026 review guidelines bar reviewers from asking for new
+results in the rebuttal and base the recommendation on the original paper. Between April and
+June, index where each likely objection is already answered, and run extra experiments for the
+camera-ready or a resubmission.
 
 ## Back end (July–November)
 
@@ -70,7 +72,7 @@ results, not scrambling to run them.
 | Risk | Where it bites | Mitigation |
 |---|---|---|
 | Missing the abstract deadline | Mar 25 forecloses the paper | Register the abstract days early |
-| Wrong track blinding | Desk reject | Confirm the track call before formatting |
+| Wrong track blinding | Desk reject if authors show on a double-blind track | Confirm the track call before formatting |
 | Fusion not shown to matter | Reviews / rebuttal | Run the leave-one-modality-out ablation pre-submission |
 | User study not recruited in time | Perceptual claim unbacked | Start recruiting before April |
 | Broken anonymous media link | Lost evidence in review | Test the mirror from a clean machine |

@@ -14,8 +14,8 @@ description: Use when choosing a submission route or understanding how peer revi
 
 ## How JDE review works
 
-JDE is the **leading field journal in development economics** (Elsevier), edited by Editor-in-Chief
-**K. Macours**, with a team of Co-Editors (e.g., Siwan Anderson, Samuel Bazzi, Craig McIntosh, Mauricio Romero) listed on the ScienceDirect masthead (re-verified 2026-11-24). Review is
+JDE is the **leading field journal in development economics** (Elsevier), edited by Co-Editors-in-Chief
+**Lorenzo Casaburi** (from 1 November 2026) and **Karen Macours** (checked 2026-12-28), with a team of Co-Editors (e.g., Siwan Anderson, Samuel Bazzi, Craig McIntosh, Mauricio Romero) listed on the ScienceDirect masthead (re-verified 2026-11-24). Review is
 **single-anonymized** — referees know the author's identity; the author does not know the referees. It
 is highly selective: ~**1,300 submissions a year**, only about **a quarter sent for review**, and roughly
 **6-8% published**. Submission is via **Editorial Manager**.
@@ -28,7 +28,7 @@ the current APC is **USD 4,400** excluding taxes (ScienceDirect, as captured 202
 ## The three routes
 
 ### Full-length (standard)
-The default track. No fixed length limit; an extensive online appendix is expected. Full single-anonymized review with multiple referees and R&R rounds.
+The default track. No length limit seen in the current pages, but the January 2024 Guide capped submissions at 60 pages including exhibits and references (confirm on the live Guide). An extensive online appendix is common practice. Full single-anonymized review with multiple referees and R&R rounds.
 
 ### Short-paper (limited-revision) track
 Modeled on **AER: Insights**: at most **6,000 words**, at most **5 exhibits** (tables or figures), and an
@@ -51,7 +51,7 @@ A **permanent** track (piloted 2018-2019 with **BITSS**) for prospective empiric
 |-----------------------------------------------------------------|----------------|----------------------------------------------------------|
 | RCT not yet run; want the design locked and bias-proofed        | Pre-results    | Stage 1 accepted in principle before results exist       |
 | One sharp result, ≤ 6,000 words, ≤ 5 exhibits, self-contained   | Short-paper    | Fast (~6–8 wk), limited revision, editor decides         |
-| Rich design + theory + extensive heterogeneity and robustness   | Full-length    | No length cap; extensive online appendix expected        |
+| Rich design + theory + extensive heterogeneity and robustness   | Full-length    | Most room (January 2024 Guide: 60 pages; confirm); online appendix usual |
 | Quasi-experiment already estimated, needs full empirical defense | Full-length    | Multiple referees, multiple R&R rounds                   |
 
 ## Worked routing example (illustrative)

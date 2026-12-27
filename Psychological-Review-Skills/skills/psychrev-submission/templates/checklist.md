@@ -2,7 +2,7 @@
 
 Psychological Review is a **theory journal**: the contribution is a new theory, formal/
 computational model, or major synthesis — never an empirical report. Data appear only to
-**motivate or constrain** the theory. There is no experimental dataset or empirical
+**motivate or constrain** the theory. A purely theoretical paper has no experimental dataset or
 replication package to deposit (for computational models, you share your **own model code**).
 Review mode, abstract/keyword limits, length rule, fees and AI policy were re-verified on the
 APA submission-guidelines page on 2026-11-24; still re-check the live page before submitting
@@ -24,13 +24,14 @@ APA submission-guidelines page on 2026-11-24; still re-check the live page befor
 - [ ] No fixed upper length; texts > 15,000 words include a justification
 - [ ] Equations numbered; notation defined at first use
 - [ ] Manuscript in Word / Open Office (LaTeX: ZIP of .tex + .bib/.bbl, plus a PDF)
-- [ ] Any empirical work reported: "Transparency and openness" subsection at TOP disclosure level
+- [ ] Any empirical, quantitative, or simulation work reported: "Transparency and openness" subsection at TOP disclosure level
 
 ## 3. Masking (only if you choose masked review; open review is the default)
 
 - [ ] No author names, affiliations, or identifying phrases in the body
 - [ ] Self-citations neutral ("prior research (Author, 2019)"), never "our earlier study"
 - [ ] Acknowledgments and funding identifiers removed (added after acceptance)
+- [ ] No IRB institution names; links to data, code, or preregistrations are anonymized (view-only)
 - [ ] Document file properties scrubbed of author metadata
 - [ ] File names free of author/institution names
 
@@ -55,7 +56,7 @@ APA submission-guidelines page on 2026-11-24; still re-check the live page befor
 - [ ] Each figure is a model/architecture diagram or a simulation-of-model-behavior plot — never an experiment
 - [ ] Every diagram box is a defined construct/module; every arrow a specified process
 - [ ] Simulation captions disclose parameters and whether they were fit or set a priori
-- [ ] (Computational models) author's own model code prepared, reproduces figures/fits, with a README
+- [ ] (Computational models) author's own model code prepared, reproduces figures/fits, with a README; the paper says whether it is in a trusted repository
 - [ ] Figure numbering and labels match the text exactly
 
 ## 7. References
@@ -79,6 +80,6 @@ APA submission-guidelines page on 2026-11-24; still re-check the live page befor
 - [ ] Prior conference/preprint version disclosed if required; generative-AI use disclosed in the method section and cited
 - [ ] Similarity check run; self-overlap disclosed
 - [ ] Registered in Editorial Manager (editorialmanager.com/rev — verify); correct article type (Theoretical article vs. Theoretical Note)
-- [ ] Fees: submission is free; APC only if you choose gold open access
+- [ ] Fees: submission is free; APC (USD 3,500) only if you choose gold open access
 - [ ] Files staged: manuscript (masked if chosen) + title page or cover letter + model code/forms if applicable
 - [ ] Within portal file-size and file-type limits

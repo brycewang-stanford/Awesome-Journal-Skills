@@ -27,7 +27,7 @@ the **page budget** and to start the replication package early.
 | Lots of robustness / derivations / SI | keep main text lean | `jop-tables-figures` + Online Appendix (≤ 25 pp) |
 | Empirical/formal results to deposit | replication package | `jop-replication-and-data-policy` early |
 
-> JOP caps **pages** (double-spaced, 12-pt), not words. A paper that clears an APSR/AJPS word cap can
+> JOP caps **pages** (double-spaced, 12-pt), not words. A paper that clears an AJPS word cap can
 > still blow the 35-page budget — decide the category before you write.
 
 ## Routing map (stage → skill)

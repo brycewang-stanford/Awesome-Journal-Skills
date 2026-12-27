@@ -10,7 +10,7 @@ English | [简体中文](README.zh-CN.md)
 
 Twelve agent skills for manuscripts targeted at **Journal of the Association for Information Systems (JAIS)**. The pack is tuned to information systems theory, digital innovation, sociotechnical systems, methods, and cumulative IS scholarship; it keeps the manuscript distinct from MIS Quarterly, Information Systems Research, JMIS, and Management Science and emphasizes theory-forward IS research with method fit and clear community contribution.
 
-**Official basis checked 2026-06** (re-check volatile details before submission): see [`resources/official-source-map.md`](resources/official-source-map.md).
+**Official basis checked 2026-12-28** (re-check volatile details before submission): see [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## Why a separate stack?
 

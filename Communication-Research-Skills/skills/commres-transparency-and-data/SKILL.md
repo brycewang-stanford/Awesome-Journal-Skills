@@ -96,6 +96,6 @@ features** (frame proportions per article) so modeling re-runs without raw text.
 
 ## Supplementary resources
 
-- [`../../resources/external_tools.md`](../../resources/external_tools.md) — reproducibility tooling and repositories (OSF, Dataverse, QDR)
+- [`../../resources/external_tools.md`](../../resources/external_tools.md) — reproducibility tooling and repositories (Dataverse, Zenodo, QDR)
 - [`../../resources/code/`](../../resources/code/) — master-script + seed-discipline skeleton
 - [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — data-availability and open-practices policy

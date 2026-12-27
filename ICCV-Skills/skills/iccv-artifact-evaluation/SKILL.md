@@ -105,8 +105,8 @@ this phase, not at upload.
 
 - The availability-statement and repo-citation wording in the current Author
   Guidelines.
-- Supplement size limits that constrain review-time code (待核实 for 2025 and
-  2027).
+- Supplement size limits that constrain review-time code (value not stated for 2025,
+  not published for 2027; checked 2026-12-28).
 - Any artifact checklist or badge program the 2027 chairs may introduce.
 
 ## Output format

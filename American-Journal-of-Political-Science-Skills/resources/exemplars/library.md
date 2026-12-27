@@ -16,8 +16,8 @@
 > **Use principle (zero hallucination):** this file gives **design positioning only**. It does not
 > reproduce or invent findings, coefficients, or quotations — read the original on Wiley before citing any
 > result. For AJPS-specific policy (10,000-word cap, double-blind, the pre-publication third-party
-> verification differentiator) and the do-not-misattribute list, see
-> [`../official-source-map.md`](../official-source-map.md).
+> verification differentiator), see
+> [`../official-source-map.md`](../official-source-map.md); the do-not-misattribute list is at the end of this file.
 
 ---
 
@@ -48,7 +48,7 @@ self-check before claiming your paper is "AJPS-shaped."
 
 ### Design validation / regression discontinuity (methods + American politics)
 
-- **Eggers, Folke, Fowler, Hainmueller, Hall & Snyder, "On the Validity of the Regression Discontinuity Design for Estimating Electoral Effects: New Evidence from Over 40,000 Close Races," AJPS 2015, 59(1):259–274.**
+- **Eggers, Fowler, Hainmueller, Hall & Snyder, "On the Validity of the Regression Discontinuity Design for Estimating Electoral Effects: New Evidence from Over 40,000 Close Races," AJPS 2015, 59(1):259–274.**
   Verified: Wiley `10.1111/ajps.12127` + `ideas.repec.org/a/wly/amposc/v59y2015i1p259-274.html`.
   - **Why it is an exemplar:** stress-tests whether the **close-election RD design** is valid by checking
     for manipulation/sorting across tens of thousands of races in many settings — turning a methodological

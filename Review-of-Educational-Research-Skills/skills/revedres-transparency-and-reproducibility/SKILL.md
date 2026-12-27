@@ -22,7 +22,7 @@ RER directs authors of systematic reviews and meta-analyses to specific reportin
 
 - **PRISMA** — the systematic-review/meta-analysis reporting checklist and flow diagram. Report against every applicable item; include the flow diagram (see `revedres-tables-figures`).
 - **APA "Reporting Standards for Research in Psychology"** (the JARS family, incl. **MARS** for meta-analyses) — RER's submission guidance cites the *American Psychologist* reporting-standards article. Use MARS to ensure the meta-analysis reports its eligibility, search, coding, effect-size metric, model, and heterogeneity/bias analyses completely.
-- **PRISMA-P** for the protocol (see `revedres-proposal-and-commissioning`); **PROSPERO/OSF** registration cited.
+- Good practice, not named in RER's guidelines: **PRISMA-P** for the protocol (see `revedres-proposal-and-commissioning`); **PROSPERO/OSF** registration cited.
 
 ## Coding reliability: report it, don't assert it
 
@@ -34,7 +34,7 @@ RER directs authors of systematic reviews and meta-analyses to specific reportin
 ## Open materials: make the synthesis re-runnable
 
 - **Share the search artifacts**: full strings per database, dates, and the screening decisions/PRISMA counts.
-- **Share the coding dataset and codebook** (de-identified as needed) on OSF or a repository, with a DOI.
+- **Share the coding dataset and codebook** (de-identified as needed) in a public repository (e.g., Zenodo, Dataverse, ICPSR), with a DOI. OSF still takes registrations, but not new deposits: no new OSF projects since 2026-11-16, and all become read-only after 2027-02-19 (https://www.cos.io/osf-changes, read 2026-12-28).
 - **Share the analysis code** (R `metafor`/`meta`, Stata `meta`, or Python) so the pooled estimates, moderators, and bias diagnostics are reproducible from the shared data.
 - **Distinguish preregistered from exploratory** analyses, and flag/justify every deviation from the protocol.
 - Note: RER publishes no original empirical data of *yours*; the open-materials obligation is on the **review's own** search, coding, and synthesis — your reproducible contribution.
@@ -47,7 +47,7 @@ RER directs authors of systematic reviews and meta-analyses to specific reportin
 - [ ] Inter-coder reliability quantified (κ/ICC) and reported, not asserted
 - [ ] Codebook included; conflict-resolution procedure stated
 - [ ] Search strings, dates, and screening counts reported in full
-- [ ] Coding dataset + analysis code shared (OSF/repository, with DOI) where possible
+- [ ] Coding dataset + analysis code shared (public repository, with DOI) where possible
 - [ ] Preregistered vs. exploratory analyses clearly distinguished
 
 ## Anti-patterns

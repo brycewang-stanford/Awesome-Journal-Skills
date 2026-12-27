@@ -45,6 +45,8 @@ IEEE *IP-over-Sensor-Network* workshop; neither is this IPSN, and no fact here d
 | 7 | https://sensys.acm.org/2025/cfp.html | SenSys 2025 as the first combined event; SenSys/IPSN/IoTDI merger; accepted 2025 papers publish in ACM SenSys proceedings | 2026-07-09; re-read 2026-12-27 (direct fetch) |
 | 8 | https://sensys.acm.org/2026/cfp.html | SenSys 2026 = "ACM/IEEE Conference on Embedded Artificial Intelligence and Sensing Systems" (merges SenSys+IPSN+IoTDI); second-deadline paper date 13 Nov 2025 AoE | 2026-07-09; re-read 2026-12-27 (direct fetch) |
 | 8a | https://sensys.acm.org/2027/cfp.html , https://sensys.acm.org/2027/cfe.html and https://sensys.acm.org/2027/ | SenSys 2027 call, call for artifacts, and home page: the newest successor rules | 2026-12-27 (direct fetch) |
+| 8b | https://sensys.acm.org/2025/awards.html , https://sensys.acm.org/2026/awards.html and https://sensys.acm.org/tot/ | SenSys awards after the merger: no artifact award in 2025 or 2026; Test of Time Awards, including two IPSN 2005 papers in 2025 | 2026-12-27 (direct fetch) |
+| 8c | https://conferences.sigcomm.org/imc/2027/cfp/ | ACM's notice on open access for 2027, as printed in another ACM conference call: subsidized APC of USD 500 / 750 for all conferences scheduled for 2027 (ACM's own pages returned HTTP 403) | 2026-12-27 (direct fetch) |
 | 9 | https://cps-iot-week2026.inria.fr/ and https://cps-iot-week-2027.sigbed.org/ | CPS-IoT Week 2026 (Saint Malo, France, May 11-14, 2026) and 2027 (Boulder, Colorado) | 2026-07-09; both read 2026-12-27 (direct fetch) |
 | 10 | https://dblp.org/db/conf/ipsn/index.html ; https://ieeexplore.ieee.org | dblp IPSN series and IEEE Xplore for exemplar/edition verification and the two-publisher footprint | 2026-07-09 |
 
@@ -108,7 +110,8 @@ IEEE *IP-over-Sensor-Network* workshop; neither is this IPSN, and no fact here d
   wording). Under the ACM Policy on Authorship, AI used to conduct the research is described in the
   methods section; AI writing assistance needs no disclosure.
 - **Publication cost:** ACM is fully open access since January 1, 2026. Authors at ACM Open
-  institutions pay nothing; others pay an APC unless waived. The call gives no amount. Regular papers
+  institutions pay nothing; others pay an APC unless waived. The call gives no amount; ACM's
+  2027 conference rate is USD 500 (members) or 750 (non-members) (source 8c). Regular papers
   publish with ACM, demo/poster abstracts with IEEE.
 - **Attendance:** one full (non-student) registration per paper and one author presenting in person.
 - **Artifact evaluation:** submission December 1, 2026, notification January 15, 2027, for
@@ -125,15 +128,20 @@ TPC Co-Chairs Brano Kusy and Jeremy Gummeson, not split by track), appointed und
 SIGBED, and IEEE. IPSN's cost model was conference registration; the successor adds the ACM
 open-access charge described above.
 
-## Still volatile / to verify (待核实; re-checked 2026-12-27)
+## Settled and still volatile (re-checked 2026-12-27)
 
-- **SenSys 2028** dates, location, deadlines, format and review rules — 待核实; nothing is published.
-  Do not carry the SenSys 2027 dates forward.
-- Whether the **Best Research Artifact Award** persists under SenSys — 待核实; the SenSys 2027 call for
-  papers and call for artifacts do not mention it.
-- The APC amount for successor authors outside ACM Open — 待核实; not on the call.
-- Whether IPSN ever had a formal **Test of Time / Impact** award — 待核实 (not confirmed to a
-  primary source at check time).
+- **SenSys 2028**: nothing is published (https://sensys.acm.org/2028/ returns HTTP 404 and no
+  CPS-IoT Week 2028 site was found). Recheck each cycle and do not carry the SenSys 2027 dates forward.
+- **Best Research Artifact Award**: not continued so far. The SenSys 2025 and SenSys 2026 awards pages
+  list no artifact award, and the SenSys 2027 calls mention none (sources 8a, 8b).
+- **APC for authors outside ACM Open**: the SenSys 2027 call gives no amount. ACM's subsidized 2027
+  rate is USD 500 for ACM/SIG members and USD 750 for non-members, and ACM's text says it "will
+  apply to all conferences scheduled for 2027" (source 8c). The SenSys call adds that ACM SIGMOBILE
+  plans to support a small number of papers that need help with the fee.
+- **IPSN Test of Time / Impact award**: the IPSN home pages of 2019-2024 and the awards pages of
+  2022-2024 list none. **SenSys** has had a Test of Time Award since 2014, and after the merger it
+  covers IPSN papers: in 2025 it went to two IPSN 2005 papers, *Telos* and *A scheme for robust
+  distributed sensor fusion based on average consensus* (source 8b).
 - Removed 2026-12-27 (now verified): the successor's dates, page budget and template; the end of the
   IP/SPOTS split; the absence of a rebuttal or revision round; the badge set; the AI policy; the IPSN
   2024 chairs and overall acceptance count.
@@ -162,7 +170,7 @@ these are the rules of its successor, SenSys 2027.
     "llm_policy": {"value": "ACM Policy on Authorship: describe AI used in the research in the methods section; AI writing assistance needs no disclosure", "source": "https://sensys.acm.org/2027/cfp.html"},
     "supplement_policy": {"value": "optional appendices of any length in the PDF, outside the page cap; reviewers are not required to read them", "source": "https://sensys.acm.org/2027/cfp.html"},
     "data_code_policy": {"value": "artifact evaluation for conditionally accepted papers; authors may seek any of three independent ACM badges", "source": "https://sensys.acm.org/2027/cfe.html"},
-    "apc": {"value": "ACM open access: no charge for authors at ACM Open institutions, otherwise an APC unless waived; amount not stated on the call", "source": "https://sensys.acm.org/2027/cfp.html"}
+    "apc": {"value": "ACM open access: no charge for authors at ACM Open institutions, otherwise an APC unless waived; ACM's subsidized rate for 2027 conferences is USD 500 (ACM/SIG members) / 750 (non-members)", "source": "https://conferences.sigcomm.org/imc/2027/cfp/", "note": "the SenSys 2027 call (https://sensys.acm.org/2027/cfp.html) states the APC but no amount; the amount is ACM's general 2027 notice, read in the IMC 2027 call"}
   }
 }
 ```

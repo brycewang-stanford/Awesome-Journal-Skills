@@ -8,7 +8,7 @@ description: Use when drafting or strengthening the policy-implications section 
 ## 触发时机
 
 - 文末政策建议只有"建议政府重视财税 / 金融改革"
-- 政策建议是"加强、完善、推进、深化"四件套套话（本刊退稿雷区"政策含义空泛"）
+- 政策建议是"加强、完善、推进、深化"四件套套话（常见退稿风险"政策含义空泛"）
 - 审稿人指出"政策含义太薄 / 与本文证据脱节"
 
 ## 本刊政策含义的定位

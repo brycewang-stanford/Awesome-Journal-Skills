@@ -36,7 +36,7 @@ The decisive question: **what is the strongest evidence you can honestly produce
 | A system running in production with measurable post-launch outcomes | ADS | **Quantified post-launch performance — its absence is a desk reject (KDD 2027 CFP)**; ADS is single-blind; lessons learned expected |
 | A dataset/benchmark others will build on, with licenses and baselines | Datasets & Benchmarks | Documentation, provenance, maintenance story; code and data available for review at submission (KDD 2027 Cycle 2) |
 | Mining/ML advancing a natural-science question | AI for Sciences | Scientific validity alongside method quality; domain co-authors preferred; full papers only in KDD 2027 Cycle 2 |
-| A provocative direction without full evidence | Blue Sky | Named for KDD 2027, but no call or deadline was posted on 2026-12-27 (待核实); wait for its own CFP |
+| A provocative direction without full evidence | Blue Sky | Named for KDD 2027, but no call or deadline was posted on 2026-12-28; wait for its own CFP |
 
 Two frequent mis-forks:
 

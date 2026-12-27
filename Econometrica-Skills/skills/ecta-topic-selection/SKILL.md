@@ -15,8 +15,10 @@ description: Use when judging whether a result is general, deep, and method-driv
 ## What Econometrica rewards
 
 Econometrica (Econometric Society / Wiley; founded 1933) is the field's flagship for
-**econometric methods and rigorous economic theory**, not applied "top-5" causal-inference
-papers. Its charter is the *unification of the theoretical-quantitative and the
+**econometric methods and rigorous economic theory**. Its stated scope is wider: original articles in
+all branches of economics, "theoretical and empirical, abstract and applied"
+([About page](https://www.econometricsociety.org/publications/econometrica/about)). The fit test below
+is this pack's judgment, not a journal rule. Its charter is the *unification of the theoretical-quantitative and the
 empirical-quantitative approaches, penetrated by constructive and rigorous thinking*. It
 prizes **generality and elegance over narrow application**; the product is a durable
 methodological or theoretical advance. Before investing, classify the paper:
@@ -29,10 +31,9 @@ methodological or theoretical advance. Before investing, classify the paper:
 | Structural / empirical | A method or identification argument that is itself the contribution, applied with rigor | Rust (1987, nested fixed point); Heckman (1979, selection) |
 
 A paper that is "policy evaluation with off-the-shelf DID/RDD" or "a clever application with
-no new method" is off-fit, however well executed — redirect it to a general-interest applied
-journal (AER / QJE / JPE / REStud). **This is the single most common Econometrica mismatch
-and a desk-reject trigger**: at the eligibility/co-editor screen, "pure applied work lacking
-a methodological or identification innovation" is routinely returned. The right question is
+no new method" is, in this pack's judgment, usually a poor fit, however well executed — consider a
+general-interest applied journal (AER / QJE / JPE / REStud). **No official page excludes such papers**,
+but expect the Co-Editor to ask what is new beyond the application. The right question is
 not "is this an important answer?" but "is the *estimator, theorem, or identification
 argument* itself the contribution?"
 
@@ -70,7 +71,7 @@ Avoid "we propose a method and show it works." Name the theorem and the assumpti
 - [ ] Every assumption is used somewhere in the argument and is defensible
 - [ ] Clear payoff: what becomes possible / characterizable that was not before
 - [ ] Honest placement: is this Econometrica-deep (method/theorem), or general-interest-applied (AER/QJE/JPE/REStud)?
-- [ ] The contribution survives the eligibility screen: a *new method/theorem/identification result*, not an off-the-shelf application
+- [ ] The contribution survives the fit test above: a *new method/theorem/identification result*, not an off-the-shelf application
 - [ ] A concrete behavioral or inferential consequence is stated, not just a formal property
 
 ## Anti-patterns

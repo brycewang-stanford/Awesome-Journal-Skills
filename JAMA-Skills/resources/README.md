@@ -9,7 +9,7 @@ Pair these with the relevant [`../skills/jama-*/SKILL.md`](../skills/).
 
 | Resource | Use it to... |
 | --- | --- |
-| [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | See a before→after rewrite of a JAMA clinical-research **structured abstract + Key Points box + Introduction** in JAMA house style (Importance / Objective / Design, Setting, and Participants / … ; CONSORT for trials, STROBE for observational; spin removed). Illustrative **fictional** study; derived only from this pack's own skills. |
+| [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | See a before→after rewrite of a JAMA clinical-research **structured abstract + Key Points box + Introduction** in JAMA house style (Importance / Objective / Design / Setting / Participants / … ; CONSORT for trials, STROBE for observational; spin removed). Illustrative **fictional** study; derived only from this pack's own skills. |
 | [`exemplars/library.md`](exemplars/library.md) | Benchmark against **real, web-verified JAMA papers** organized by topic × design. Design positioning only — no fabricated numbers. Verified access date 2026-06-08. |
 | [`external_tools.md`](external_tools.md) | Reporting guidelines (EQUATOR: CONSORT/STROBE/PRISMA/STARD), trial/protocol registries, statistical software, AMA-style reference tools, and figure/integrity utilities referenced by the pack. |
 
@@ -25,13 +25,11 @@ design.
 
 ## JAMA-specific policy source
 
-A venue-specific **`official-source-map.md`** (authoritative JAMA submission, data-sharing,
-and editorial-policy facts, plus a do-not-misattribute list) is the intended home for
-JAMA-specific policy. **It is not yet present in this directory** — until it is added, do
-**not** cite JAMA-specific limits, fees, editors, or policy from memory; verify everything
-against JAMA's official **Instructions for Authors** and the ICMJE Recommendations (see the
-notes in [`external_tools.md`](external_tools.md)). When `official-source-map.md` is added,
-link it from the table above.
+JAMA submission, data-sharing, and editorial-policy facts, with sources and dates, are in
+[`official-source-map.md`](official-source-map.md). Do **not** cite JAMA-specific limits,
+fees, editors, or policy from memory; use the map and confirm against JAMA's official
+**Instructions for Authors** and the ICMJE Recommendations (see the notes in
+[`external_tools.md`](external_tools.md)).
 
 ## Suggested workflow
 

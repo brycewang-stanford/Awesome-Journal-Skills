@@ -20,11 +20,11 @@ Default assumption: unless the user states otherwise, the target is **NEJM** (th
 
 ## The single most important gate
 
-NEJM **rejects the large majority of submissions without external review**. The editorial bar is **practice-changing clinical impact backed by methodological rigor**, not merely a sound study. So the first question is never "is the analysis right?" — it is **"would this change how clinicians practice, and is it definitive enough to do so?"** Route to `nejm-fit` first, always.
+NEJM **publishes fewer than 5% of submitted research reports**, and editors can decline a paper without peer review. The editorial bar is **practice-changing clinical impact backed by methodological rigor**, not merely a sound study. So the first question is never "is the analysis right?" — it is **"would this change how clinicians practice, and is it definitive enough to do so?"** Route to `nejm-fit` first, always.
 
 ## How NEJM differs from Lancet / JAMA / BMJ
 
-- **NEJM**: famously **terse and plain**; Original Articles run a short main text (often ~2700 words); very high bar; **single-blind** review; favors large, definitive, practice-changing trials and landmark studies.
+- **NEJM**: famously **terse and plain**; Original Articles run at most 2,700 words; very high bar; authors are **not anonymized** for review; favors large, definitive, practice-changing trials and landmark studies.
 - **The Lancet**: similarly high bar, broader global-health and advocacy framing, structured abstract conventions of its own.
 - **JAMA**: high bar with a strong structured-abstract and key-points discipline; large US clinical audience.
 - **BMJ**: open-access, strong methods/registration culture, patient-partnership and open-data emphasis.
@@ -34,7 +34,7 @@ All four enforce ICMJE policy (trial registration, disclosures, data sharing), s
 ## Article types (route by type)
 
 - **Original Article** — definitive trials / major studies; full IMRAD; structured abstract.
-- **Brief Report** — a smaller but important finding; shorter.
+- **Brief Report** — a clinical case report on 1–3 patients or a single family; at most 2,000 words. Not a short trial report.
 - **Review Article** — commissioned or vetted clinical synthesis.
 - **Perspective / Editorial / Correspondence** — opinion and short-form; not original data.
 
@@ -84,8 +84,8 @@ NEJM ROUTING TRIAGE — complete top to bottom, stop at the first NO
         NO → nejm-study-design (surface this before any writing)
 [ ] G3  Correct EQUATOR checklist chosen; flow diagram drafted?
         NO → nejm-reporting
-[ ] G4  Main text terse IMRAD, near the ~2700-word Original
-        Article norm, discussion free of over-claims?
+[ ] G4  Main text terse IMRAD, within the 2,700-word Original
+        Article cap, discussion free of over-claims?
         NO → nejm-writing
 [ ] G5  CIs alongside P values; ITT stated; subgroups
         pre-specified and not over-read?

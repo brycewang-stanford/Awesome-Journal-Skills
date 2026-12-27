@@ -16,7 +16,7 @@ for papers and organizers page, the `atc27.hotcrp.com` site, the ATC 2026 home p
 HotCRP clock, the sysartifacts ATC 2026 page, the USENIX ATC '25 artifact call, the USENIX sunset
 announcement, and the ACM SIGOPS conference list. The original 2026-07-09 pass read `sigops.org`
 and `usenix.org` through search-engine renderings because they then returned 403. The full trail,
-including everything still marked 待核实, is in
+including what the organizers have not stated or published, is in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
 > **USENIX ATC is retired.** USENIX ended the USENIX Annual Technical Conference after **USENIX
@@ -84,9 +84,9 @@ NSDI, from an older USENIX ATC cycle, or even from ATC 2026:
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Fourteen sources with URLs and access dates; verified ATC 2027 facts; ATC 2026 and USENIX ATC history; the access-method note; the explicit 待核实 list. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Fifteen sources with URLs and access dates; verified ATC 2027 facts; ATC 2026 and USENIX ATC history; the access-method note; the list of points not stated or not yet published. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces (SIGOPS CFP, ATC HotCRP, USENIX legacy pages, ACM DL) plus cross-check sources for when the gateway blocks a direct fetch. |
-| [`resources/exemplars/library.md`](resources/exemplars/library.md) | Verified USENIX ATC papers across contribution shapes — Test-of-Time and Best-Paper honorees — with self-check questions and sibling-venue guards. |
+| [`resources/exemplars/library.md`](resources/exemplars/library.md) | Verified USENIX ATC papers across contribution shapes — two of them Best Paper honorees — with self-check questions and sibling-venue guards. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional storage-cache paper's opening two pages (abstract + introduction) rebuilt to the ATC arc, before → after. |
 | [`resources/code/README.md`](resources/code/README.md) | Adapter to the shared replication-package tooling, plus the ATC-specific checks the generic kit cannot make. |
 
@@ -152,7 +152,8 @@ ATC-Skills/
 - ATC 2027 is the **second ACM SIGOPS Annual Technical Conference**: **Le Couvent des Jacobins,
   Rennes, France, 28 June – 1 July 2027**. General Chair David Bromberg; PC Chairs Vijay
   Chidambaram and Peter Pietzuch; AE Chairs Miguel Matos and Valerio Schiavoni.
-- **Dates:** submission **19 January 2027** (AoE, no extensions); author response **3-5 April
+- **Dates:** submission **19 January 2027** (AoE, no extensions; HotCRP also lists registration by
+  12 January, which the call does not mention); author response **3-5 April
   2027** (72 hours); notification **27 April 2027**; camera-ready **28 May 2027**. HotCRP:
   `atc27.hotcrp.com`.
 - **Review:** two rounds, the first based on the first two pages; optional author response for
@@ -173,8 +174,8 @@ distinguishable:
    (e.g., the first-two-pages round, the 12/6-page budget including appendices, the two-paper cap).
 2. **Reported facts** — read only via secondary renderings and labeled as such (e.g., past
    submission volumes).
-3. **Unverifiable-at-check-time items** — explicitly marked 待核实 (e.g., the ATC 2027 artifact
-   call and badge set, the camera-ready page allowance, the exact APC applied to ATC papers).
+3. **Points not stated or not yet published on 2026-12-28** — listed as such in the source map (e.g.,
+   the ATC 2027 artifact call and badge set, the camera-ready page allowance, an APC figure in the call).
 
 If any statement presents class 2 or 3 material in class 1 voice, treat it as a bug and fix it
 against the live official pages.

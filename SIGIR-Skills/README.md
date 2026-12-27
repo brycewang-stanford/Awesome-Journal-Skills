@@ -27,7 +27,7 @@ edition, July 19-24, 2027, San Jose, California, USA): the home page, Important 
 every track call (Short Papers, Industry and Low Resource Environments are new since
 November), the policies page, the satellite policy, and the chairs pages; the SIGIR 2026 (Melbourne) pages
 checked 2026-07-08 are kept as history. The exact source list — including the
-access-method note and every fact left 待核实 — is in
+access-method note and every item not published yet — is in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## Verified SIGIR 2027 anchors
@@ -48,8 +48,9 @@ access-method note and every fact left 待核实 — is in
 | Chairs | General: Yi Zhang, Yi Fang, Chenyan Xiong; Program: Mounia Lalmas, Qiaozhu Mei, Mark Sanderson | Per edition |
 | Publication | ACM Digital Library via e-rights + TAPS | Per year |
 
-Any rebuttal phase for full or short papers, the APC amount and registration fees were not
-stated on 2026-12-27 and are flagged 待核实 in the source map rather than asserted.
+SIGIR's pages state no rebuttal phase for full or short papers, no APC amount and no registration
+fees (rechecked 2026-12-28); the source map lists them. ACM's 2027 conference APC is $500 (ACM/SIG
+member) or $750 (non-member) outside ACM Open.
 
 ## Skills
 
@@ -108,7 +109,7 @@ Review phase and after:
 
 - [`resources/official-source-map.md`](resources/official-source-map.md) — every
   source URL with access date, verified facts, the access-method disclosure, and
-  the 待核实 register.
+  the list of items not stated or not published yet.
 - [`resources/external_tools.md`](resources/external_tools.md) — per-track pages,
   OpenReview groups, ACM authoring pipeline, and the IR tooling stack.
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) — six
@@ -151,7 +152,7 @@ output block so results compose.
 - Facts are dated 2026-12-27 (SIGIR 2027) and phrased as cycle anchors. SIGIR
   restructured its own track lineup between 2025 and 2026 (Resource & Reproducibility
   split) and renamed the latter for 2027 — assume it can again.
-- Facts marked 待核实 (rebuttal mechanics, fees, some camera-ready allowances) must be verified live before being stated to an author as fact.
+- Items listed as not published (rebuttal mechanics, registration fees, some submission links) must be verified live before being stated to an author as fact.
 - No text here should be pasted into a paper; the worked example is fictional by
   design and the exemplar library records positioning patterns, not reusable prose.
 

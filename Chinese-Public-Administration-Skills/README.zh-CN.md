@@ -20,9 +20,9 @@
 
 ## 为什么要为《中国行政管理》单独做一套 Skills？
 
-《中国行政管理》的约束维度与经济学期刊（如《经济研究》）、与国际公共管理顶刊（JPART / PAR / Governance）都**显著不同**：
+《中国行政管理》的约束维度与经济学期刊（如《经济研究》）、与国际公共管理顶刊（JPART / PAR / Governance）都**显著不同**。下表是本包对该刊取向的归纳，不是官网条文；官方要求见 [`resources/official-source-map.md`](resources/official-source-map.md)：
 
-| 维度       | 《中国行政管理》要求                          | 隐含含义                                       |
+| 维度       | 《中国行政管理》取向                          | 隐含含义                                       |
 |----------|--------------------------------------|------------------------------------------|
 | 学科定位    | 公共行政 / 政府治理 / 公共政策             | 偏纯经济学 / 纯管理学的稿件不适合                  |
 | 理论框架    | 须有公共管理理论定位（治理、新公共管理/新公共服务、政策过程）| "数据 + 回归"而无理论框架会被认为脱离学科          |
@@ -117,7 +117,7 @@ cpa-rebuttal
 ### 附属资源
 
 - [`skills/cpa-submission/templates/manuscript_template.md`](skills/cpa-submission/templates/manuscript_template.md) —— 公共管理稿件结构骨架（摘要、理论框架、研究设计、编码 / 变量表、参考文献）
-- [`skills/cpa-submission/templates/checklist.md`](skills/cpa-submission/templates/checklist.md) —— 投稿前 8 类自检清单
+- [`skills/cpa-submission/templates/checklist.md`](skills/cpa-submission/templates/checklist.md) —— 投稿前 9 类自检清单
 - [`resources/external_tools.md`](resources/external_tools.md) —— 公共管理数据资源（CGSS / CFPS / 政府开放数据 / 政策文本库等）+ Stata / Python / R / NVivo 包速查
 
 ---

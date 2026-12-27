@@ -60,8 +60,8 @@ assume the next cycle changes something again.
 
 - Do not project the 2026 or 2027 dates, the short response window, the 10-page limit, or
   the Industrial Track's existence onto a later cycle without reopening mlsys.org.
-- Do not assume camera-ready limits or presentation obligations — neither is on a public
-  page for 2026 or 2027 (see the 待核实 list in
+- Do not assume a camera-ready deadline or a presentation obligation — neither is on a public
+  page for 2026 or 2027 (see the open and recheck list in
   `official-source-map.md`).
 - If the CFP, OpenReview instructions, and an organizer email disagree, the newest
   organizer communication controls; record the conflict and the date you resolved it.

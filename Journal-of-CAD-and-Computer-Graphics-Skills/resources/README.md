@@ -8,7 +8,7 @@ Graphics, JCAD&CG) 的技能提供支撑材料：帮助作者按图形学/CAD �
 
 | 资源 | 用途 |
 |---|---|
-| [`official-source-map.md`](official-source-map.md) | 核实本刊投稿系统、审稿流程、栏目、格式与周期等事实的官方与交叉来源，含访问方式说明与全部 **待核实** 项 |
+| [`official-source-map.md`](official-source-map.md) | 核实本刊投稿系统、审稿流程、栏目、格式与周期等事实的官方与交叉来源，含访问方式说明与官网未写明的项目 |
 | [`external_tools.md`](external_tools.md) | 官网/投稿系统/CCF 目录等入口，以及查重、参考文献、图形结果呈现、演示视频、投稿材料、可复现的作者侧自查工具 |
 | [`exemplars/library.md`](exemplars/library.md) | 如何为本刊挑选与核验图形学/CAD 范文（只给方法与定位，不杜撰具体篇目属性） |
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | 一份虚构图形学示例论文的中文摘要与引言"改前→改后"，示范本刊首页范式 |

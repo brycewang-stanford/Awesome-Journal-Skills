@@ -54,8 +54,9 @@ skill covers execution and reporting norms; design decisions live in `jmf-resear
 | Selection | Within-couple FE, sibling, PSM+sensitivity, or honest scoping | "Effect of" language on raw associations |
 | Magnitude | Effect in family units (months to divorce) + CI | Stars only, no substantive size |
 
-For the flagship journal of the National Council on Family Relations, the fastest desk-reject-adjacent
-outcome is an analysis that ignores the survey design or the dependence built into couple and family data.
+For the flagship journal of the National Council on Family Relations, an analysis that ignores the survey design
+or the dependence built into couple and family data is an easy target for reviewers. The JMF Style Guide also asks
+for the number of observations lost to each exclusion criterion, reported in the main text.
 
 ## Worked micro-example (illustrative)
 

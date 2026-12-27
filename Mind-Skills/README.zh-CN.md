@@ -42,7 +42,7 @@ Mind 的约束不同于经验类期刊，也不同于泛用写作指南：
 | 费用 | 未列**投稿费**；接受后有可选开放获取收费 | 不要预算投稿费 |
 
 易变的具体信息（编辑与任期、确切上限、开放获取收费、体例细节、所收稿件类型）会变化——未直接核实项
-在 [`resources/official-source-map.md`](resources/official-source-map.md) 中标记 **待核实**。
+在 [`resources/official-source-map.md`](resources/official-source-map.md) 的 “Not verified / live-check items” 一节单独列出。
 **请以官方页面为准。**
 
 ### Mind 发表的稿件类型
@@ -135,7 +135,7 @@ mind-revision-and-response
 ### 资源
 
 - [`resources/external_tools.md`](resources/external_tools.md) — 哲学参考工具（SEP / IEP / PhilPapers / JSTOR）、逻辑与论证图工具、LaTeX `lineno`、MIND house style
-- [`resources/official-source-map.md`](resources/official-source-map.md) — 每条事实背后的 OUP / Mind 官方 URL，未核实项标 待核实
+- [`resources/official-source-map.md`](resources/official-source-map.md) — 每条事实背后的 OUP / Mind 官方 URL，未核实项单独列出
 
 ---
 
@@ -144,7 +144,7 @@ mind-revision-and-response
 - 不替你写出可直接投稿的论文——更不替你做哲学
 - 不模拟任何特定编辑或审稿人的口味
 - 不把哲学当作经验科学：这里**没有数据、没有统计、没有档案**
-- 不臆断易变元数据（现任编辑与任期、确切上限、开放获取收费、体例细节）——请以官方页面为准；未核实项标 待核实
+- 不臆断易变元数据（现任编辑与任期、确切上限、开放获取收费、体例细节）——请以官方页面为准；未核实项在来源表中单独列出
 - 不替你判断你的论点是否重要、论证是否可靠——那是哲学家自己的工作
 
 ---
@@ -152,7 +152,7 @@ mind-revision-and-response
 ## 相关
 
 - [awesome-journal-skills](https://github.com/brycewang-stanford/awesome-journal-skills) — 期刊专属技能包索引
-- [Oxford Academic 上的 Mind](https://academic.oup.com/mind) — 出版方主页、各期、预印文章
+- [Oxford Academic 上的 Mind](https://academic.oup.com/mind) — 出版方主页、各期、提前在线发表的文章（advance articles）
 - [Mind General Instructions](https://academic.oup.com/mind/pages/General_Instructions) — 作者指南、投稿、体例
 - [Why submit to Mind](https://academic.oup.com/mind/pages/why-submit) — 三向匿名评审、质量唯一标准
 

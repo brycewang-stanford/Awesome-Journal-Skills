@@ -1,6 +1,6 @@
 ---
 name: ahr-review-process
-description: Use to understand how The American Historical Review (AHR) evaluates a manuscript — double-blind anonymous review by at least six scholars, a six-to-eight-month timeline, an 8-10% acceptance rate, and the large commissioned book/media review section. Sets expectations and shapes the article to survive review; it does not contact editors.
+description: Use when you need to understand how The American Historical Review (AHR) evaluates a manuscript — double-blind anonymous review by at least six scholars, a six-to-eight-month timeline, an 8-10% acceptance rate, and the large commissioned book/media review section. Sets expectations and shapes the article to survive review; it does not contact editors.
 ---
 
 # Review Process (ahr-review-process)
@@ -87,7 +87,7 @@ signal than to a clean rejection at a journal this selective.
 - The commissioned review section is large (on the order of hundreds of reviews a year, spanning books,
   exhibits, films, podcasts, and digital history) and is **separate** from the research-article track;
   reviews are assigned, not solicited by would-be reviewers.
-- Timeline and acceptance figures are volatile; the six-to-eight-month target and single-digit acceptance
+- Timeline and acceptance figures are volatile; the six-to-eight-month target and roughly 8–10% acceptance
   rate cited here should be reconfirmed against the journal's current submission guidelines.
 
 ## Output format

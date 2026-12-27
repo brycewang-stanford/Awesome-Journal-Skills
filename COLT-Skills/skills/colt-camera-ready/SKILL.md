@@ -7,19 +7,19 @@ description: Use when converting an accepted COLT (Conference on Learning Theory
 
 Use this after a COLT acceptance. COLT proceedings are published electronically in the
 Proceedings of Machine Learning Research (PMLR) — verified against the COLT 2027 CFP
-(2026-12-27) and PMLR volume pages (2026-07-08). The COLT 2027 call also lets authors
+and PMLR volume pages (both read 2026-12-27). The COLT 2027 call also lets authors
 opt out of the proceedings in favour of a 1-page extended abstract that points to an
 open-access archival version of the full paper reviewed for COLT. The camera-ready instructions arrive with the
 acceptance notification; they, not this file, control exact dates and forms.
 
-## Recent volume anchors (verified 2026-07-08)
+## Recent volume anchors (v291 and v336 verified 2026-12-27, v247 on 2026-07-08)
 
 | Edition | PMLR volume | Location | Volume editors |
 |---|---|---|---|
 | COLT 2024 (37th) | v247 | Edmonton, Canada | Shipra Agrawal, Aaron Roth |
 | COLT 2025 (38th) | v291 | Lyon, France | Nika Haghtalab, Ankur Moitra |
-| COLT 2026 (39th) | not yet verified (待核实) | San Diego, USA | program chairs Steve Hanneke, Tor Lattimore |
-| COLT 2027 (40th) | announced with acceptance (待核实) | Tokyo, Japan | program chairs Ruth Urner, Wouter Koolen |
+| COLT 2026 (39th) | [v336](https://proceedings.mlr.press/v336/) | San Diego, USA | Steve Hanneke, Tor Lattimore |
+| COLT 2027 (40th) | not assigned yet | Tokyo, Japan | program chairs Ruth Urner, Wouter Koolen |
 
 Volume editors are the program chairs of that edition; the pairing rotates every year.
 The COLT 2027 volume number and camera-ready deadline were not yet published on
@@ -30,10 +30,10 @@ The COLT 2027 volume number and camera-ready deadline were not yet published on
 - Replace the template's `anon` option (the COLT 2026 sample file uses `final`) so the author block renders; verify the running
   head and PDF metadata now carry real names.
 - Restore acknowledgements, funding lines, and any statements the anonymous version cut.
-  These lines add length — recheck where the body boundary falls if the current
-  instructions still enforce a body limit at camera-ready (待核实 per cycle).
+  These lines add length — recheck where the body boundary falls. The COLT 2027
+  call states no camera-ready page limit (read 2026-12-27); follow the acceptance instructions.
 - Keep the "AI usage" section accurate if revisions used a model; whether it must appear in
-  the proceedings version is not stated in the COLT 2027 call (待核实).
+  the proceedings version is not stated in the COLT 2027 call (read 2026-12-27).
 - Rewrite defensive third-person self-citations ("the authors of [12] showed") back
   into honest first person where it reads better.
 - Swap anonymized or omitted repository links for stable public URLs, and test each
@@ -83,7 +83,8 @@ your own BibTeX consistent with it:
 
 - The COLT 2027 call requires at least one author of each accepted paper to attend in
   person to present; the registration requirement, talk versus poster format, and
-  any exception are not yet published (待核实) — the acceptance email and the
+  any exception are not stated in the call (read 2026-12-27). At COLT 2026 every accepted paper had
+  a 10-minute talk and a poster. The acceptance email and the
   registration page at learningtheory.org control.
 - COLT is single-track: your talk or poster is seen by the whole community, so slide
   preparation deserves more lead time than at parallel-session venues.

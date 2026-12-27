@@ -88,7 +88,7 @@ and analytical transparency — before any prose is written.
 
 ## Anti-patterns
 
-- Treating EPSL as a general geoscience outlet — a sound regional dataset with no process insight is the classic desk decline
+- Treating EPSL as a general geoscience outlet — a sound regional dataset with no process insight is a likely desk decline
 - Planning companion papers; EPSL explicitly discourages them
 - Self-selecting "Frontiers Paper" without an editor's invitation
 - Discovering the 6,500-word main-text cap after the draft is 9,000 words

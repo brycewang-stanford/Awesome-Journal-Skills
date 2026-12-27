@@ -12,7 +12,7 @@ with no revisions allowed in the industry track) — three weeks in which the te
 paper*. That design rewards teams that treat the window as an engineering sprint
 with a triage phase, and punishes teams that spend it composing indignation.
 The dates and the window's name are published; response length, file format, and what a
-revised PDF may change are not stated in the 2027 call (待核实), so read the chairs'
+revised PDF may change are not stated in the 2027 call or guidelines (read 2026-12-28), so read the chairs'
 email and the HotCRP form when the window opens.
 
 ## Day 1-2: triage before any writing or computing

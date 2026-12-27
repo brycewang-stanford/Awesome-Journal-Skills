@@ -161,8 +161,8 @@ distinguishable:
    map (e.g., the three rolling deadlines, the 20-page acmsmall budget, the Resubmit rule).
 2. **Reported facts** — read only via secondary renderings and labeled as such (e.g.,
    historical acceptance-rate figures).
-3. **Unverifiable-at-check-time items** — explicitly marked 待核实 or "not published" (e.g.,
-   any SIGMETRICS 2028 date, current-cycle acceptance rates).
+3. **Unverifiable-at-check-time items** — explicitly marked "not published" (e.g.,
+   any SIGMETRICS 2028 date, SIGMETRICS 2027 acceptance figures).
 
 If any statement presents class 2 or 3 material in class 1 voice, treat it as a bug and fix it
 against the live official pages.

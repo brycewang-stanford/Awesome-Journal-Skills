@@ -37,7 +37,7 @@ relying on any number.
   conflict is declared; also confirm LLM-generated text is identified in the paper and the
   ethics-review certification is ready for human-subject work.
 - **Status pass.** Confirm which round you are in and what the notification means: an early
-  rejection after round 1 is terminal for this cycle; a round-2 outcome precedes the rebuttal.
+  rejection after round 1 is terminal for this cycle; round-2 reviews precede the rebuttal.
 - **Rebuttal-scope pass.** Confirm the current rebuttal length limit (500 words in 2027) and
   the rule on new results (directly-responsive only, or promised for camera-ready); accepted
   papers are conditional pending anonymous shepherding.

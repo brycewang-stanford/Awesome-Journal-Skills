@@ -1,6 +1,6 @@
 ---
 name: cre-topic-selection
-description: Use when a 《中国农村经济》 manuscript is at the topic-selection stage and the 三农 scope fit, theoretical grounding, marginal-contribution sentences, or venue match are unsettled. Produces the contribution-sentence template and the 三农-fit checklist. 本技能服务于《中国农村经济》(China Rural Economy, CRE)。
+description: Use when a 《中国农村经济》 manuscript is at the topic-selection stage and the 三农 scope fit, theoretical grounding, marginal-contribution sentences, or venue match are unsettled. Produces the contribution-sentence template and the 三农-fit checklist. 本技能服务于《中国农村经济》(Chinese Rural Economy, CRE)。
 ---
 
 # 中国农村经济选题（cre-topic-selection）
@@ -13,7 +13,7 @@ description: Use when a 《中国农村经济》 manuscript is at the topic-sele
 
 ## 三个硬约束
 
-《中国农村经济》对选题的硬约束：
+本包对《中国农村经济》选题的硬约束（经验判断，官网未逐条规定）：
 
 1. **三农场景**：选题必须真正落在农业经济、农村发展或农民 / 农户行为上，第一段就要说明"为什么这是一个农村问题、为什么现在做"（非三农稿件的例外见下"选题范围自检"）
 2. **理论贡献 + 政策现实并重**：仅有"现象 + 描述统计 + 政策"不够，要能挂上一支理论（农户行为、土地制度、农业产业组织、发展经济学、农村金融等），同时回应乡村振兴 / 粮食安全等政策现实

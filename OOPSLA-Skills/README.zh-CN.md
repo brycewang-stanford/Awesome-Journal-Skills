@@ -16,7 +16,7 @@ artifact-evaluation call，以及 `oopsla27.hotcrp.com` 首页与 deadlines 页
 `oopsla26.hotcrp.com`、TYPES/announce CFP、SPLASH 2026 页面、PACMPL
 Vol. 10 Issue OOPSLA1 卷首材料、SIGPLAN 系列页面与 Empirical Evaluation
 Guidelines）核验于 2026-07-08，当时网关返回 HTTP 403，经搜索引擎渲染读取；
-完整证据链（含所有仍标注 待核实 的条目）见
+完整证据链（含仅剩的一条 待核实）见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## OOPSLA 的结构性特点
@@ -56,8 +56,8 @@ Guidelines）核验于 2026-07-08，当时网关返回 HTTP 403，经搜索引�
 
 评审为 double-anonymous、多阶段；Review Committee 两位主席兼任该卷的
 PACMPL Associate Editors，逐卷轮换（2027 年为 Nadia Polikarpova 与 Ilya
-Sergey；2026 年为 Anders Møller 与 Işıl Dillig）。截至 2026-11-24，OOPSLA
-2027 Round 1 已截止（author response 为 2026 年 12 月 1–5 日），**下一个
+Sergey；2026 年为 Anders Møller 与 Işıl Dillig）。截至 2026-12-28，OOPSLA
+2027 Round 1 已截止（2026-12-18 通知，修改稿 2027-01-22 截止），**下一个
 入口是 Round 2（2027-04-07）**。
 
 ## 12 个 Skills（按战役顺序）
@@ -99,7 +99,7 @@ Sergey；2026 年为 Anders Møller 与 Işıl Dillig）。截至 2026-11-24，O
 ## Resources
 
 - [`resources/official-source-map.md`](resources/official-source-map.md)：
-  每条事实的 URL、核验日期与 待核实 清单。
+  每条事实的 URL、核验日期，以及复查清单与 待核实 清单。
 - [`resources/external_tools.md`](resources/external_tools.md)：在用系统
   （轨道页、HotCRP、artifact 轨道、ACM DL）及各自要检查的事项。
 - [`resources/exemplars/library.md`](resources/exemplars/library.md)：6 篇
@@ -121,7 +121,7 @@ Sergey；2026 年为 Anders Møller 与 Işıl Dillig）。截至 2026-11-24，O
 - *"四月截稿前帮我审一遍稿子。"* → `oopsla-submission`（格式/匿名/
   声明）、`oopsla-reproducibility`（四支柱清单）、`oopsla-supplementary`
   （分层检查）。
-- *"论文进了 OOPSLA2，去奥克兰之前要做什么？"* →
+- *"论文进了 OOPSLA2，去布拉格之前要做什么？"* →
   `oopsla-camera-ready`，然后 `oopsla-artifact-evaluation`。
 
 ## 与兄弟包的关系
@@ -138,7 +138,8 @@ Sergey；2026 年为 Anders Møller 与 Işıl Dillig）。截至 2026-11-24，O
   投稿问题；这些轨道有独立的 call 与标准，请经
   [`resources/external_tools.md`](resources/external_tools.md) 去官方页面。
 - 涉及金额（APC、注册费）与日期的问题，先查 source map（2027 年 ACM
-  补贴 APC 为会员 500 美元、非会员 750 美元；注册费仍 待核实），再打开官方
+  补贴 APC 为会员 500 美元、非会员 750 美元；SPLASH 2027 三日会议早鸟注册费为 ACM 会员
+  19,000 捷克克朗、非会员 21,000 捷克克朗），再打开官方
   页面确认，不要凭本包内容直接作答。
 - 引用任何 OOPSLA 论文前，按 `oopsla-related-work` 的流程在 dblp 或
   ACM DL 上核对 venue 归属；本仓库的 exemplars 清单展示了误归属的典型。
@@ -152,4 +153,4 @@ Sergey；2026 年为 Anders Møller 与 Işıl Dillig）。截至 2026-11-24，O
   SPLASH 日期页；source map 里写明了构建时哪些可直接核验、哪些不可。
 - 轮次截稿、页数上限、response 窗口机制、artifact 轨道排期、APC 金额与
   主席人选均逐卷轮换。官方页面一开放，最先要清零的就是 source map 里的
-  待核实 登记表。
+  复查清单。

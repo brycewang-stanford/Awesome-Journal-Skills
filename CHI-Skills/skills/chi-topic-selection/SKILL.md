@@ -9,9 +9,8 @@ CHI accepts almost every topic that touches people and computing, so "is this in
 scope?" is rarely the real question. The decisions that actually shape the outcome
 are: *which contribution type is this paper*, and *which expertise should review it*.
 Both are declared at submission time in PCS, and both are strategy, not paperwork —
-CHI 2026 rejected roughly three quarters of 6,730 completed submissions, and a large
-share of early rejections trace to papers pitched at the wrong reviewer community
-inside CHI itself.
+CHI 2026 rejected roughly three quarters of 6,730 completed submissions, and scope was
+the most frequent desk-reject reason at CHI 2027 (141 of 608; source map, row 19).
 
 ## Start with the human, not the system
 

@@ -4,7 +4,8 @@ An opinionated, venue-specific stack of twelve Claude agent skills for authors t
 **Review of Economic Dynamics (RED)** — the journal of the **Society for Economic Dynamics (SED)**,
 published by **Elsevier** (ISSN 1094-2025, quarterly, since 1998).
 
-RED's scope is defined by **method and lens rather than subfield**: dynamic, quantitative economics —
+This pack reads RED's scope as **method and lens rather than subfield** (its own synthesis; the Guide
+invites contributions in any area of economics that meet its standards): dynamic, quantitative economics —
 dynamic general-equilibrium models, growth, business cycles, labor, monetary and fiscal policy, and
 international macro — studied through **theoretical, computational, or empirical dynamic models**.
 Heavily computational quantitative-macro work is squarely in scope. These skills encode RED's actual
@@ -15,10 +16,9 @@ norms so a manuscript clears the desk screen and respects the journal's code-fir
 - **A real per-submission fee.** The current Elsevier Guide lists USD **195** standard; USD **100** if
   all coauthors are full-time students at submission; the first invited resubmission pays again;
   **waived for second-and-later resubmissions**. The
-  review process does not begin until the fee is received — unusual versus most top general-interest
-  economics journals.
+  review process does not begin until the fee is received.
 - **Run by a scholarly community, not a generalist masthead.** The SED — the macro/dynamics community
-  behind the SED Annual Meetings — owns the journal.
+  behind the SED Annual Meetings — has RED as its official journal.
 - **Code-first replication.** A dedicated *Availability of Data and Computer Code* policy covers
   **computational as well as empirical** papers; archives are posted on the RED site and indexed as a
   citable **RePEc "Computer Codes"** series. README requirements are specific (software/OS, execution

@@ -7,8 +7,8 @@ description: Use when designing or auditing IEEE PerCom empirical evaluations, c
 
 Use this before submission when the evaluation is not yet locked. PerCom reviewers are ubicomp
 empiricists; the evaluation is where a sensing idea is won or lost, and — because the review is a
-single round with a bounded rebuttal — **the evaluation must be complete at submission** (you
-cannot add experiments in the rebuttal). The organizing principle is **evidence proportional to the
+single round with a bounded rebuttal — **the evaluation must be complete at submission** (the
+call says additional experiments are not expected in the rebuttal). The organizing principle is **evidence proportional to the
 claim**, tested on **people and conditions a skeptic would accept**.
 
 ## Evaluation audit
@@ -72,7 +72,7 @@ plan: collect from a diverse participant set over multiple days of free-living; 
 **leave-one-subject-out**; report macro-F1 and per-class recall with confidence intervals across
 subjects; run both models on the same folds with an equal, documented tuning budget; add an ablation
 against classical features; and state external validity (population, device) as a bounded limitation
-— every number traceable to a logged run in the artifact, because the rebuttal cannot add a run.
+— every number traceable to a logged run in the artifact, because the rebuttal is not the place to add a run.
 
 ## Reporting floor
 

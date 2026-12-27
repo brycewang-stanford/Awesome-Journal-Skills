@@ -24,6 +24,8 @@ submission.
 ## Official author guidelines (Wiley)
 
 - **https://onlinelibrary.wiley.com/page/journal/10991255/homepage/forauthors.html** — JAE Author Guidelines (re-checked 2026-11-24 via search-engine rendering; adds: the 35-page limit is double-line spaced at 12-point font and submissions over 50 pages are automatically rejected; a rejected paper cannot be resubmitted unless invited). Verifies: 100-word summary (no citations); up to six (6) keywords; 35-page article limit with online appendices excluded; references "in any style or format, as long as it is consistent throughout the manuscript"; single-blind peer review by anonymous reviewers in addition to the Editor; mandatory JAE Data Archive deposit for accepted papers unless confidential; no more than three papers from the same author under review at once; cover letter not mandatory; submit via Editorial Express; Research Articles and Replication Articles categories; "Free Format" first submission. Live Wiley page should be re-opened in a browser when preparing an upload; facts are cross-confirmed via the Internet Archive snapshot below.
+- **https://onlinelibrary.wiley.com/page/journal/10991255/homepage/news.html** — JAE News page, Replication Section (read 2026-12-28 in the Internet Archive capture of 2024-11-18, https://web.archive.org/web/20241118174016/https://onlinelibrary.wiley.com/page/journal/10991255/homepage/news.html; a search-engine rendering on 2026-12-28 agrees on the length). Verifies: replication papers are 12 pages maximum, double spaced, counting tables and figures but not the title page and references; the section covers papers from JAE and regular papers from Econometrica, American Economic Review (except Papers & Proceedings), Journal of Political Economy, Quarterly Journal of Economics, Review of Economics and Statistics, Review of Economic Studies, Journal of Econometrics, Journal of Business and Economic Statistics and Economic Journal; successful and unsuccessful replications are both in scope; comments on papers in other journals are not considered; data sets and any specialized computer programs are "a precondition for publication".
+- **https://authorservices.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx** — Wiley's hybrid open-access price list (updated 2026-12-23, read directly 2026-12-28). Verifies: optional open-access APC for JAE of USD 4,230 / GBP 2,800 / EUR 3,570.
 - **http://web.archive.org/web/20231203052231/https://onlinelibrary.wiley.com/page/journal/10991255/homepage/forauthors.html** — Internet Archive snapshot (2023-12-03) of the same official guidelines. Cross-confirms the 100-word summary, 35-page limit, single-blind "anonymous reviewers in addition to the Editor," Editor-in-Chief final authority, Data Archive deposit requirement, Editorial Express at editorialexpress.com/jae, and three-papers-under-review cap.
 
 ## Submission system
@@ -45,11 +47,15 @@ submission.
 
 ## Bounded live-check rules
 
+- Review model: the author guidelines and Wiley's journal page (https://www.wiley.com/en-us/journal-finder/journal/jae, 'Single Anonymized') agree on
+  single-blind; Wiley's Author Compliance Tool (https://authors.wiley.com/asset/ACT.xlsx) lists 'Double
+  anonymized'. Read 2026-12-28. The pack follows the first two; check the live guidelines before upload.
 - What is confirmed for author costs: no submission fee is encoded; non-OA publication is free to
   authors under the source-map facts. Check the Wiley funded-access page only if choosing optional
   open access.
 - Editor-in-Chief Barbara Rossi is the only editor name treated as load-bearing. Do not name co-editors,
   associate editors, or a managing editor unless the live Wiley editorial-board page is open.
+- The 35-page cap is for Research Articles; replication papers have a 12-page maximum.
 - Use the 35-page article cap rather than inventing a separate body word-count limit.
 - The Internet Archive snapshot dated 2023-12-03 is a fallback for author-guideline facts; re-open the
   current Wiley page before relying on any volatile number.
@@ -64,7 +70,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
   "venue": "Journal of Applied Econometrics",
   "verified": "2026-11-24",
   "rules": {
-    "main_text_pages_max": {"value": 35, "source": "https://onlinelibrary.wiley.com/page/journal/10991255/homepage/forauthors.html", "note": "double-line spaced, 12-point font; online appendices excluded; submissions over 50 pages are rejected automatically; read via search-engine rendering"},
+    "main_text_pages_max": {"value": 35, "source": "https://onlinelibrary.wiley.com/page/journal/10991255/homepage/forauthors.html", "note": "double-line spaced, 12-point font; online appendices excluded; submissions over 50 pages are rejected automatically; read via search-engine rendering. Replication papers: 12 pages maximum including tables and figures"},
     "abstract_words_max": {"value": 100, "source": "https://onlinelibrary.wiley.com/page/journal/10991255/homepage/forauthors.html", "note": "a summary that stands alone and cites no other work"},
     "keywords_max": {"value": 6, "source": "https://onlinelibrary.wiley.com/page/journal/10991255/homepage/forauthors.html", "note": "up to six keywords"},
     "review_mode": {"value": "single-blind", "source": "https://onlinelibrary.wiley.com/page/journal/10991255/homepage/forauthors.html", "note": "anonymous reviewers in addition to the Editor"},
@@ -74,6 +80,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     "reference_style": {"value": "any style, consistent throughout the manuscript", "source": "https://onlinelibrary.wiley.com/page/journal/10991255/homepage/forauthors.html"},
     "data_code_policy": {"value": "accepted papers deposit all non-confidential data in the JAE Data Archive (plain ASCII/CSV with an ASCII readme; programs encouraged); confidential data need a readme explaining how to obtain them", "source": "http://qed.econ.queensu.ca/jae/author-instructions.html"},
     "submission_fee": {"value": "none", "source": "https://editorialexpress.com/cgi-bin/e-editor/e-submit.cgi?dbase=jae", "note": "the e-submit workflow has no fee step; no fee encoded in the guidelines"},
+    "apc": {"value": "USD 4,230 / GBP 2,800 / EUR 3,570, only if open access is chosen", "source": "https://authorservices.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx", "note": "hybrid price list updated 2026-12-23, read 2026-12-28"},
     "jel_codes_required": {"value": null, "note": "not stated on the official pages as of 2026-11-24"},
     "llm_policy": {"value": null, "note": "not stated on the official pages as of 2026-11-24"}
   }

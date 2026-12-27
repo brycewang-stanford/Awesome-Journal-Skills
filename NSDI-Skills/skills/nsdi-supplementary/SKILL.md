@@ -102,8 +102,8 @@ appendix — demote by evidence role:
 - [ ] Every appendix pointed to from the body; no orphan claims.
 - [ ] Auxiliary uploads anonymized (metadata, paths, owners) and actually critical.
 - [ ] Revision packets: highlighted PDF + change memo present, issue-complete.
-- [ ] Combined upload sizes within whatever HotCRP enforces this cycle (check the
-      form; caps 待核实).
+- [ ] Combined upload sizes within whatever HotCRP enforces this cycle (the '27
+      CFP states no size cap, read 2026-12-28; the form shows it).
 
 ## Cross-container consistency
 

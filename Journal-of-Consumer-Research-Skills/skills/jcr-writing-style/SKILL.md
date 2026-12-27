@@ -18,7 +18,7 @@ JCR's audience spans **psychology, anthropology, sociology, economics, marketing
 
 Front-load the contribution. The opening should make the consumer-behavior question, the conceptual stakes, and the "what we learn" vivid before the reader reaches the studies. Carry one explicit contribution sentence into the introduction and discussion (see `jcr-contribution-framing`).
 
-## House style: Chicago, Word, and the abstract
+## House style: Chicago, file format, and the abstract
 
 - JCR follows its **style guide**, and for anything not covered, the **Chicago Manual of Style** — including **title capitalization** and **author-date referencing** (note: Chicago, **not APA**, which is unusual among behavioral/marketing journals). Configure your reference manager to a Chicago author-date style and reconcile against the JCR style guide.
 - The manuscript is uploaded in **Word, Rich Text, or PDF** (LaTeX users upload a PDF).
@@ -30,7 +30,7 @@ JCR uses **double-anonymized** review, so the writing itself must not leak ident
 
 - Remove affiliations, author notes, acknowledgments, and identifying URLs from the manuscript.
 - Use generic phrasing such as "a large public university" instead of naming your institution or field site.
-- Phrase self-citations neutrally (third person); self-citation is allowed only if the cited work is publicly available.
+- Phrase self-citations neutrally (third person); self-cite by name only work that is publicly available or was presented at a conference/workshop.
 
 ## Paragraph-level polish pass
 
@@ -68,7 +68,7 @@ For the abstract, use a four-sentence skeleton: consumer problem; theoretical ga
 ```
 【Front-loading】insight before method? yes/fix
 【Interdisciplinary legibility】jargon defined? pass/fix
-【House style】Chicago title-case + author-date; Word; abstract ≤200 words
+【House style】Chicago title-case + author-date; Word/RTF/PDF; abstract ≤200 words
 【Anonymization】affiliations/acknowledgments/URLs removed; generic site phrasing
 【Next step】jcr-submission
 ```

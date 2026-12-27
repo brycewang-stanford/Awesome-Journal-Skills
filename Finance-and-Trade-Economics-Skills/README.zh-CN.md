@@ -12,17 +12,17 @@
 
 [English](README.md) | 简体中文
 
-面向 **《财贸经济》** 投稿的 Agent Skill 工具栈。该刊由**中国社会科学院财经战略研究院**主办（月刊，创刊 1980），是财经领域的顶级 CSSCI 来源期刊，聚焦**财政、税收、金融、贸易、流通、消费**等宏观与应用经济学议题，偏好紧扣中国重大财经政策现实、有严谨因果识别（DID / IV / RDD / DML）与清晰机制检验的实证研究。本工具栈覆盖**财经选题、文献综述、因果识别、机制分析、异质性、表格、政策含义、投稿规范、修改回复**等环节，配套 CNKI / CSMAR / WIND / CEIC 等财经数据与 Stata / R / Python 模板。
+面向 **《财贸经济》** 投稿的 Agent Skill 工具栈。该刊由**中国社会科学院财经战略研究院**主办（月刊，创刊 1980），是财经领域的顶级 CSSCI 来源期刊，聚焦**财政、税收、金融、贸易、流通、消费**等宏观与应用经济学议题，偏好紧扣中国重大财经政策现实、有严谨因果识别（DID / IV / RDD / DML）与清晰机制检验的实证研究。本工具栈覆盖**财经选题、文献综述、因果识别、机制分析、异质性、表格、政策含义、投稿规范、修改回复**等环节，配套 CNKI / CSMAR / WIND / CEIC 等财经数据资源说明与 Stata / Python 模板。
 
-本仓库刻意**不通用**——它是面向《财贸经济》编委审稿口味的方法论沉淀，不是泛化的"中文经济学写作助手"。
+本仓库刻意**不通用**——它是专门面向《财贸经济》投稿的方法论沉淀，不是泛化的"中文经济学写作助手"。
 
 ---
 
 ## 为什么要为《财贸经济》单独做一套 Skills？
 
-《财贸经济》的约束维度与综合性经济学期刊**显著不同**：
+《财贸经济》的约束维度与综合性经济学期刊**显著不同**。表中"学科定位"的领域范围和"字数"一行出自官网，其余为本包的经验判断，并非官方要求：
 
-| 维度 | 《财贸经济》要求 | 隐含含义 |
+| 维度 | 《财贸经济》 | 隐含含义 |
 |---|---|---|
 | 学科定位 | 财政税收、金融、贸易、流通，及城市房地产、产业、服务、旅游、信息与电商等应用经济学领域 | 脱离财经场景的"通用"实证不适合 |
 | 选题 | 理论贡献 + 一项具体的中国财经政策现实 | 第一段就要说明"为什么是财经问题、为什么现在做" |
@@ -120,7 +120,7 @@ cte-rebuttal
 ### 附属资源
 
 - [`skills/cte-submission/templates/manuscript_template.md`](skills/cte-submission/templates/manuscript_template.md) —— 稿件结构骨架（中英摘要、变量定义表、参考文献格式）
-- [`skills/cte-submission/templates/checklist.md`](skills/cte-submission/templates/checklist.md) —— 投稿前 8 类自检清单
+- [`skills/cte-submission/templates/checklist.md`](skills/cte-submission/templates/checklist.md) —— 投稿前 9 类自检清单
 - [`resources/external_tools.md`](resources/external_tools.md) —— 财经数据资源（CNKI / CSMAR / WIND / CEIC / 工业企业 / 海关 / 统计年鉴等）+ Stata / R / Python 包速查
 - [`resources/official-source-map.md`](resources/official-source-map.md) —— 官方事实（主办、主编、费用、匿名评审）及核验日期
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) —— 校准本刊实证范式的经典文献（按方法×主题）

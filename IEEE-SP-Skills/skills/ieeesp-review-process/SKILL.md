@@ -102,7 +102,7 @@ this." Classify each review point by whether it disputes the **claim**, the
 
 ```text
 [Stage] pre-submission / round 1 / rebuttal / interactive period / decision wait / shepherding
-[Next transition] <date from current cycle pages> (待核实 if unverified)
+[Next transition] <date from current cycle pages> (say so if unverified)
 [Survival read] early-reject risk: low / med / high (why)
 [Objection forecast] claim: <..> · evidence: <..> · ethics: <..>
 [Rebuttal mode] non-interactive / interactive (requested items listed?)

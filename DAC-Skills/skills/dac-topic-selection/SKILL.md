@@ -8,7 +8,7 @@ description: Use when deciding whether an EDA or chip-design project belongs at 
 Decide the venue *and the track* before drafting. DAC — the ACM/IEEE **Design Automation
 Conference**, "The Chips to Systems Conference" — is the premier forum for **electronic design
 automation (EDA)** and chip/system design. Its distinguishing structural fact, absent from the
-academic architecture venues, is that DAC hosts **two peer-reviewed paper tracks with different
+academic architecture venues, is that DAC hosts **two submission tracks with different
 review models**: the double-blind, archival **Research Manuscript** track and the industry-facing
 **Engineering Track**. Picking the wrong track wastes a full cycle just as surely as picking the
 wrong conference.
@@ -31,8 +31,8 @@ wrong conference.
 | Novel algorithm/technique with QoR gains vs prior art, generalizable | **Research Manuscript** | Double-blind, archival in IEEE Xplore + ACM DL; judged on novelty + evidence |
 | An empirical or ML-for-EDA study that changes what the field believes | **Research Manuscript** | Archival research contribution |
 | A real tapeout/flow experience, tool-deployment lesson, or methodology from industry | **Engineering Track** | Practitioner audience; separate Engineering Track Committee; no manuscript, no publication |
-| Front-end design, back-end design, IP, or embedded SW/HW practice you want peers to learn from | **Engineering Track** | Its named scope; not required to out-QoR a baseline |
-| Result too early/small for archival novelty but timely | **Late Breaking Results** (if the cycle runs one) | Short poster-style track DAC 2026 ran; DAC 2027 lists none as of 2026-11-24 (待核实) |
+| Front-end design, back-end design, IP, or systems and software practice you want peers to learn from | **Engineering Track** | Its named scope; not required to out-QoR a baseline |
+| Result too early/small for archival novelty but timely | **Late Breaking Results** (if the cycle runs one) | Short poster-style track DAC 2026 ran; the [DAC 2027 call](https://dac.com/2027/authors/call-for-contributions) lists none as of 2026-12-27; recheck each cycle |
 
 The trap for academics: submitting a solid-but-incremental flow improvement to the Research track
 where it dies on novelty, when the Engineering Track would have welcomed it as a practice lesson.
@@ -85,7 +85,7 @@ the archival citation record.
            -> 3+ recent papers = a reviewer pool exists; 0 = mismatch or ICCAD/DATE fit
 [Benchmarks] does a standard suite exist for your problem (ISPD, EPFL, ISCAS/ITC, TAU, CircuitNet)?
            -> reviewers expect it; a private-benchmark-only evaluation is a scored weakness
-[Calendar] DAC manuscript deadline is mid-November (DAC 2027: Nov 18, 2026); ICCAD is later, ASP-DAC is January, DATE differs
+[Calendar] DAC manuscript deadline is mid-November (DAC 2027: Nov 18, 2026); ICCAD, ASP-DAC and DATE each set their own dates: check each call
            -> route to the nearest honest fit rather than idling a cycle
 ```
 

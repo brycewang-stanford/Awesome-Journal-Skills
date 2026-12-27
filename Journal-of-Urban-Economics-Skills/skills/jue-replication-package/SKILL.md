@@ -21,6 +21,8 @@ JUE will publish a paper only if the data and code are **clearly documented and 
 2. **A description of how intermediate datasets and programs** were used to build the final dataset(s);
 3. **The complete set of code** from raw data to final results — except where code would reveal confidential information about the data.
 
+**Experimental papers** must also include, at submission, the original instructions in full as an appendix and a description of any pilots, practice trials, and quizzes ([policy page](https://web.archive.org/web/20240122085647/https://www.sciencedirect.com/journal/journal-of-urban-economics/about/policies-and-guidelines), archived 2024-01-22).
+
 **Proprietary / confidential data:** authors may request an exemption from providing data and/or code. The request must be made in the **cover letter at initial submission**, saying whether and how independent researchers can obtain the data; the editors may decline to review the paper, and exceptions are not considered later. Even with an exemption, document the pipeline and provide whatever code does not reveal confidential information so the path to results is auditable.
 
 ## Spatial-data deposits are harder than they look

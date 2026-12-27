@@ -86,8 +86,9 @@ The ACM sigconf format is tight, and submission is 8 content pages:
 ## Anonymity phrasing
 
 - Research Track: "our production system at a large e-commerce platform" is fine;
-  naming the company usually is not — and internal system codenames are as
-  identifying as the company name.
+  the KDD 2027 call also lets you name organizations that provided datasets, hosted
+  experiments, or deployed the solution, but never as your own affiliation — internal
+  system codenames can identify you just as well.
 - Cite your own prior work in third person, and check the referenced repository's
   README carries no author trace (`kdd-artifact-evaluation`).
 

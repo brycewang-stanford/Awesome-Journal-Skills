@@ -1,6 +1,6 @@
 ---
 name: icdm-workflow
-description: Use when planning an ICDM (IEEE International Conference on Data Mining) project timeline from venue fit through the abstract and full-paper deadlines, the long summer wait to the August notification, the no-rebuttal review, the possible short-paper acceptance branch, IEEE camera-ready, and in-person presentation on a single annual deadline.
+description: Use when planning an ICDM (IEEE International Conference on Data Mining) project timeline from venue fit through the full-paper deadline, the long summer wait to the August notification, the no-rebuttal review, the possible short-paper acceptance branch, IEEE camera-ready, and in-person presentation on a single annual deadline.
 ---
 
 # ICDM Workflow
@@ -12,9 +12,10 @@ work backwards from the paper deadline.
 
 ICDM is an IEEE conference, not a journal: there is no standing editor-in-chief and no
 article-processing charge. The rotating analogue is the per-edition **General Chairs and
-Program (PC) Co-Chairs**, appointed anew each year (2026 chairs 待核实 on the committee
-page); the cost model is **registration**, and at least one author must present in person
-for the paper to appear in the IEEE proceedings.
+Program (PC) Co-Chairs**, appointed anew each year (2026: General Chairs Claudia Plant and
+Xiaochun Yang; PC Chairs Danai Koutra and Xiaofeng Gao); the cost model is **registration** (2026: one
+author registration per paper, USD 1,000 for IEEE members and 1,250 for non-members, non-refundable),
+and at least one author must present in person for the paper to appear in the IEEE proceedings.
 
 ## Milestones (2026 anchors — verify live)
 
@@ -40,7 +41,7 @@ for the paper to appear in the IEEE proceedings.
 | 3 | Full draft compiled in IEEE two-column, measured against the 10-page all-inclusive cap |
 | 2 | Internal mock review by a data-mining-minded reader |
 | 1 | Triple-blind sweep, anonymized artifact export, appendix trimmed inside the cap |
-| 0 | Abstract, then full paper on the submission system before AoE |
+| 0 | Full paper and reproducibility checklist on the submission system before AoE |
 
 These offsets are heuristics — anchor every one to the current official timetable, never a
 prior edition's calendar.
@@ -77,7 +78,7 @@ prior edition's calendar.
 ## Output format
 
 ```text
-[Current stage] fit / experiments / writing / abstract / submission / waiting / decision / camera-ready
+[Current stage] fit / experiments / writing / submission / waiting / decision / camera-ready
 [Track] Research / Applied / Blue Sky
 [Next official deadline] <date and source, or unknown>
 [Critical path] <three tasks that determine readiness>

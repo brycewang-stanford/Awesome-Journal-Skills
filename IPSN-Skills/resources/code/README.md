@@ -47,11 +47,11 @@ Treat the script as a layout smoke test only. Venue policy still comes from the 
   leak identity easily: strip lab watermarks from board photos and scope screenshots, anonymize
   firmware-repo owners and dataset/DOI links, and rename testbed/building identifiers
   (`../../skills/ipsn-submission/SKILL.md`).
-- **DOI-archived datasets target the Best Research Artifact Award.** Deposit datasets and firmware in
+- **DOI-archived datasets target the Artifacts Available badge.** Deposit datasets and firmware in
   a DOI-issuing archive (Zenodo / IEEE DataPort / figshare) with an open license; that, plus
-  evaluator-proof reuse docs, is what the IPSN Best Research Artifact Award and ACM badges reward
+  evaluator-proof reuse docs, is what the ACM badges reward
   after acceptance (`../../skills/ipsn-artifact-evaluation/SKILL.md`).
-- **Route to the successor.** IPSN merged into SenSys; the artifact deadline, badge set, and award
+- **Route to the successor.** IPSN merged into SenSys; the artifact deadline and badge set
   are the successor venue's — confirm them on the current SenSys call, not an archived IPSN page.
 
 This is not the econometrics/Stata kit used by the journal packs in this repository, and IPSN

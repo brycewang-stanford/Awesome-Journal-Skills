@@ -30,7 +30,7 @@ the organization of the state — not as a single-country administrative report.
    is it a competent single-country description with no general contribution?
 3. **External review by ≥ 2 referees.** Papers passing the desk go to **at least two** referees who
    review anonymously. (检索于 2026-12-27；以官网为准.)
-4. **Decision categories**: **reject**, **revise and resubmit (R&R)**, or **accept**. As at peer venues,
+4. **Typical decision categories** (the pages read do not list them): **reject**, **revise and resubmit (R&R)**, or **accept**. As at peer venues,
    a first-round outright accept is rare; the realistic good outcome is an R&R.
 5. **Editor's role.** The co-editors (**Paolo Graziano and Adam Sheingate**, verified 2026-12-27;
    re-verify the masthead before submission) make the final decision: they adjudicate the referee reports, weigh fit and contribution, and write the decision letter

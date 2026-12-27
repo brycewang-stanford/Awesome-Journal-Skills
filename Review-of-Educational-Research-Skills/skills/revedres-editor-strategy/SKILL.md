@@ -20,7 +20,7 @@ The co-editor team is changing (检索于 2026-12-27；以官网为准). The out
 
 Two questions decide the manuscript:
 
-1. **Is it genuinely integrative and advancing?** RER explicitly does not want annotated bibliographies or thin stock-takes. Reviewers ask: does the framework reorganize the field and move theory or policy?
+1. **Is it genuinely integrative and advancing?** RER asks for critical, integrative reviews with "conceptualizations, interpretations, and syntheses"; an annotated bibliography or thin stock-take falls short of that. Reviewers ask: does the framework reorganize the field and move theory or policy?
 2. **Is the review itself rigorous?** For systematic reviews/meta-analyses: documented exhaustive search (PRISMA), reliable coding, defensible models, risk-of-bias, and sensitivity analysis. Process rigor is not negotiable.
 
 Consult the **Guidelines for Reviewers** RER publishes — they state the criteria your manuscript is judged on; write *to* them.

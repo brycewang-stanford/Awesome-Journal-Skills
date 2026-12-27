@@ -27,7 +27,7 @@ A pure asset-pricing test, a macro paper with no firm decision, or an accounting
 
 ## Full-length vs. shorter format
 
-JCF explicitly invites **shorter format papers** alongside full articles, with **no fixed maximum length stated** (待核实 — no numeric ceiling found). Use the shorter format for a clean, well-identified single result; reserve full length for a multi-mechanism study with extensive robustness.
+JCF explicitly invites **shorter format papers** alongside full articles, with **no fixed maximum length stated** (none in the full September 2023 Guide; recheck the live Guide). Use the shorter format for a clean, well-identified single result; reserve full length for a multi-mechanism study with extensive robustness.
 
 ## Desk-rejection screen (self-check)
 

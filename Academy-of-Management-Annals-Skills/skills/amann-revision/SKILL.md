@@ -1,6 +1,6 @@
 ---
 name: amann-revision
-description: Use when responding to an Academy of Management Annals (Annals) proposal decision or full-review referee letter — framework/attitude asks, coverage gaps, balance complaints, and accessibility. Drafts the response letter and revision plan; it does not run the portal preflight (amann-submission) or redesign the framework from scratch (amann-organizing-framework).
+description: Use when responding to an Academy of Management Annals (Annals) proposal decision or full-review editor letter — framework/attitude asks, coverage gaps, balance complaints, and accessibility. Drafts the response letter and revision plan; it does not run the portal preflight (amann-submission) or redesign the framework from scratch (amann-organizing-framework).
 ---
 
 # Revision & Response for a Review (amann-revision)
@@ -8,8 +8,8 @@ description: Use when responding to an Academy of Management Annals (Annals) pro
 ## When to trigger
 
 - A proposal decision letter arrived (invited / revise-and-resubmit / declined)
-- A full-review referee letter arrived (major revision is the norm for a long review)
-- Referees flagged "no real framework," missing streams, imbalance, or "reads like a list"
+- A full-review letter from the Associate Editor or Editor arrived (major revision is the norm for a long review)
+- The editors flagged "no real framework," missing streams, imbalance, or "reads like a list"
 - You need a point-by-point response letter for a review article, not a primary paper
 
 ## First: which letter is this?
@@ -29,7 +29,7 @@ Triage every point into one bucket:
 | **Attitude / agenda** | "this is descriptive; take a position" / "the agenda is generic" | add the critical position and a framework-tied agenda (`amann-writing-style`) |
 | **Coverage gap** | "you omit the X stream / author Y" | almost always *concede and integrate*; place the work in the right cell; re-run saturation (`amann-literature-synthesis`) |
 | **Balance / fairness** | "this slights school Z / over-cites the author" | steelman the slighted side; re-audit self-citation (`amann-evidence-standards`) |
-| **Appraisal accuracy** | "you mischaracterize study W" | correct it precisely — reviewed authors often referee |
+| **Appraisal accuracy** | "you mischaracterize study W" | correct it precisely — the reviewed authors will read it |
 | **Scope** | "too broad / too narrow" | renegotiate with the editor (`amann-editor-strategy`); rescope deliberately, not by random cuts |
 
 ## Writing the response letter
@@ -50,7 +50,7 @@ Triage every point into one bucket:
 - [ ] "Descriptive" answered by adding a critical position + framework-tied agenda
 - [ ] Coverage gaps conceded and integrated into the right cell; saturation re-run
 - [ ] Balance complaints answered by demonstrable steelmanning + self-citation re-audit
-- [ ] Mischaracterizations corrected precisely (reviewed authors may be the referees)
+- [ ] Mischaracterizations corrected precisely (the reviewed authors will read them)
 - [ ] Scope conflicts routed to the editor for adjudication
 - [ ] Point-by-point letter: quote-then-respond, with section/page/table locations
 - [ ] Framework, coverage, and balance re-audited after all additions
@@ -61,7 +61,7 @@ Triage every point into one bucket:
 - Answering a "be more provocative" ask with the same neutral prose
 - Defending an omission rather than adding the missing stream (a review gap is a real defect)
 - Answering a balance complaint with assertions of fairness instead of revised, steelmanned text
-- Mischaracterizing or dismissing a reviewed author who is likely your referee
+- Mischaracterizing or dismissing a reviewed author, who will read the published review
 - Bloating scope to satisfy every "also cover…" until the review no longer finishes
 
 ## Output format

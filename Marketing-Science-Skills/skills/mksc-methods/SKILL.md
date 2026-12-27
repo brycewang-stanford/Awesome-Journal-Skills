@@ -14,7 +14,7 @@ description: Use when the empirical/analytical approach is the bottleneck for a 
 
 ## Choose the genre that fits the claim
 
-Marketing Science is methodologically plural around a modeling core: structural econometrics, analytical models, econometric/statistical analysis, ML tools, surveys, and experiments — all judged by whether they develop, test, or rigorously apply a formal model.
+Marketing Science is methodologically plural around a modeling core: structural econometrics, analytical models, econometric/statistical analysis, ML tools, surveys, and experiments — and they read strongest when they develop, test, or rigorously apply a formal model.
 
 | Claim / goal                                   | Approach that earns it                                            |
 |------------------------------------------------|-------------------------------------------------------------------|
@@ -25,7 +25,7 @@ Marketing Science is methodologically plural around a modeling core: structural 
 | Heterogeneous treatment effects tied to a model| Causal ML (double/debiased ML, causal forests) disciplined by theory |
 | Causal effect from field variation             | Field experiment / quasi-experiment as identifying variation      |
 
-A field experiment or quasi-experiment is welcome **when it identifies a model primitive or validates a mechanism**, not as a stand-alone reduced-form result.
+A field experiment or quasi-experiment is strongest **when it identifies a model primitive or validates a mechanism**. The guidelines do consider empirical papers that report significant findings without a specific modeling contribution, so a stand-alone result has to carry the paper on its substantive importance.
 
 ## Make the model estimable and identified
 
@@ -61,12 +61,12 @@ wants. A run end-to-end (synthetic data, real returns) is in the
 - [ ] Identifying variation/instruments named and exogeneity defended
 - [ ] Normalizations and substantive vs. convenience assumptions separated
 - [ ] Computation (solver, fixed point, starting values, multiple equilibria) planned
-- [ ] Any experiment/quasi-experiment tied to a model primitive, not free-standing
+- [ ] Any experiment/quasi-experiment tied to a model primitive, or its stand-alone importance argued
 
 ## Anti-patterns
 
 - A structural model "estimated" with no stated moments or instruments.
-- Reduced-form regressions presented as the whole contribution at MKSC.
+- Routine reduced-form regressions presented as the whole contribution at MKSC.
 - Ignoring multiplicity of equilibria or optimizer convergence.
 - Treating convenience assumptions as if they were innocuous.
 

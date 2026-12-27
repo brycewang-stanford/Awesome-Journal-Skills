@@ -61,8 +61,8 @@ cheaper mistake at this venue.
 - Name one owner for the measurement harness and a different owner for the
   anonymity sweep; both jobs fail under shared custody.
 - Keep a submissions ledger across the group: PACMMOD's exclusivity rule
-  and the 10-papers-per-author annual cap are portfolio constraints, not
-  per-paper ones.
+  and the per-author caps (SIGMOD 2028: 10 across all rounds, 3 per round) are
+  portfolio constraints, not per-paper ones.
 - Archive the exact submitted PDF, the CMT confirmation, and the frozen
   artifact snapshot; the revision letter must quote and diff against them.
 - Pre-agree the reject plan (PVLDB? ICDE? rework?) while everyone is calm;

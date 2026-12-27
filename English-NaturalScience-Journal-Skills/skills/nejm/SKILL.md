@@ -49,13 +49,13 @@ The New England Journal of Medicine, published by the Massachusetts Medical Soci
 - Verified essentials, as of 2026-11-23 unless another date is given:
   - Original Article: at most 2,700 words (excluding abstract, figure legends, and table notes), 5 tables and figures combined, and 40 references; structured abstract of at most 250 words.
   - Trials: registration before enrollment, ICMJE data-sharing statement, and (for all interventional trials) protocol and statistical analysis plan with the submission.
-  - ICMJE disclosure form; any AI use described in both the cover letter and the submitted work; a cover letter is otherwise optional (archive copy of 2025-07-07).
-  - No submission or publication fees (archive copy of 2026-07-31). The peer-review model was not verified.
+  - Each author's ICMJE disclosure form is filed through CONVEY during revision, before acceptance, not at first submission (https://www.nejm.org/author-center/revised-manuscripts, archive copy of 2025-06-16, read 2026-12-28). Any AI use is described in both the cover letter and the submitted work; a cover letter is otherwise optional (archive copy of 2025-07-07).
+  - No submission or publication fees (archive copy of 2026-07-31). At least two peer reviewers; the NEJM pages read name no blinding model, but authors are not anonymized: the title page lists them (archive copies, read 2026-12-28).
 - For the full workflow install `nejm-skills`.
-- Confirm trial registration: registry name, trial number, and date of registration (must be prior to first patient enrollment) must be stated in the Methods.
+- Confirm trial registration: the registration number goes in the abstract, and the registry name and number in the manuscript; registration must precede first patient enrollment.
 - For randomized trials, include the CONSORT-format flow diagram and provide the CONSORT checklist information in the manuscript or supplementary appendix.
 - Re-check article-type requirements: Original Article, Special Article, Brief Report, Clinical Problem-Solving, Clinical Practice Review, Other Review, Perspective, Sounding Board — each has distinct format and length norms.
-- Verify competing-interests disclosures: NEJM requires comprehensive conflict-of-interest forms for all authors and sometimes for editorialists; the ICMJE form is typically used.
+- Verify competing-interests disclosures: every author files the ICMJE form at revision, and NEJM posts the forms with the article; a separate, stricter policy covers reviews and editorials.
 - Confirm data-sharing: NEJM adheres to the ICMJE data-sharing policy — trials must include a data-sharing statement specifying what data will be shared, with whom, and when.
 - Check AI-use disclosure, IRB/ethics approval, informed consent documentation, and any DSMB (Data Safety Monitoring Board) statement for trials.
 - If the live official instructions conflict with this skill, the official instructions win.

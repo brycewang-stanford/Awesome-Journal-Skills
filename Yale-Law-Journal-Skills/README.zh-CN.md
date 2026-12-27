@@ -40,8 +40,8 @@ YLJ 的约束既不同于同行评审期刊，也不同于其他法律评论：
 | 披露文件 | 单独上传一份 **[TITLE]_DISCLOSURES**：利益冲突、数据、IRB、**AI 使用** | 投稿前备好；实证数据须在 48 小时内上传至 YLJ Dataverse |
 | 在线栏目 | **YLJ Forum**（2005 年首创，2014 年重启） | 短小、及时的文章与回应在线发表 |
 
-易变细节（各卷确切上限、费用、季节窗口、门户机制）会变化——未经直接确认的条目在
-[`resources/official-source-map.md`](resources/official-source-map.md) 中标注 **待核实**。**请以官网为准。**
+易变细节（各卷确切上限、费用、季节窗口、门户机制）会变化——官网写明了什么、哪些没有说明，都带日期记录在
+[`resources/official-source-map.md`](resources/official-source-map.md)。**请以官网为准。**
 
 ### 发表类型（tracks）
 
@@ -137,7 +137,7 @@ ylj-footnotes-and-cite-check    （贯穿全程；最终核验）
 ### 资源
 
 - [`resources/external_tools.md`](resources/external_tools.md) — 法律检索数据库（Westlaw / Lexis / HeinOnline / SSRN / CourtListener / Congress.gov / govinfo）与 Bluebook、核引工具
-- [`resources/official-source-map.md`](resources/official-source-map.md) — 每条事实背后的官方 YLJ 链接，未确认项标注 待核实
+- [`resources/official-source-map.md`](resources/official-source-map.md) — 每条事实背后的官方 YLJ 链接；官网未说明之处会注明
 - [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) — YLJ 引言改写前后对照（虚构、示例）
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) — 按贡献类型整理的真实、经检索核实的 YLJ 文章，附姊妹评论混淆防护
 
@@ -147,7 +147,7 @@ ylj-footnotes-and-cite-check    （贯穿全程；最终核验）
 
 - 不替你写出可投稿的成稿
 - 不模拟任何特定学生编辑或委员会的口味
-- 不断言易变元数据（各卷确切上限、费用、季节窗口、门户机制）——请以官网为准；未确认项标注 待核实
+- 不担保易变元数据（各卷确切上限、费用、季节窗口、门户机制）——查阅日期见来源表，投稿前请在官网复核
 - 不替你判断主张是否具有通识意义——这是作者的判断
 - 不提供法律意见；它是论文写作工具包
 

@@ -73,7 +73,7 @@ law-review market runs on Scholastica multi-submit + expedite. Check licenses an
 ## 7. Cautions
 
 1. **Verify volatile specifics** (length guidance, fee, channel, expedite/seven-day policy) on the
-   official HLR submissions page — they change; unverified items are marked 待核实 / (检索于 2026-06；以官网为准).
+   official HLR submissions page — they change (检索于 2026-12-27；以官网为准).
 2. **Run the full preemption set** before drafting — skipping SSRN is the costliest mistake.
 3. **Cite primary over secondary** and **pin every proposition** — the source-pull verifies each footnote.
 4. **Archive web sources** (Perma.cc) with access dates — link rot surfaces at proofs.

@@ -16,25 +16,25 @@ description: Use when running the final pre-submission preflight for an Internat
 
 - IER is owned by the **University of Pennsylvania Department of Economics** and **Osaka University's Institute of Social and Economic Research (ISER)**, published with Wiley; founded **1960** as a forum for modern quantitative economics. It appears **five times a year** (Feb, May, Aug, Oct, Dec). Editor (re-verified 2026-06-22): **Dirk Krueger** (Penn); Co-editor **Masaki Aoyagi** (Osaka, ISER) — re-verify before naming in a cover letter.
 - **Portal:** submission is through **Editorial Express** (editorialexpress.com/ier) — *not* ScholarOne/Manuscript Central. Verify the live link before submitting.
-- **Submission fee:** **US$150 (or ¥15,000)**, payable at submission. **The manuscript is not reviewed until the fee is received.** No student waiver is stated on the page (待核实).
-- **Length:** **not more than 50 pages**, single-sided, **double-spaced**. Manuscripts must conform to the style guidelines (available on request from the editorial office).
+- **Submission fee:** **US$150 (or ¥15,000)**, paid right after the electronic submission. **The manuscript is not reviewed until the fee is received.** The submissions page states no student waiver (read 2026-12-27).
+- **Length:** **not more than 50 pages**, single-sided, **double-spaced**. Manuscripts must conform to the style guidelines ([online](https://economics.sas.upenn.edu/ier/submissions/style-guidelines), or on request from either office). They put a single appendix before the references, inside the manuscript; the Penn pages do not mention a separate online appendix (read 2026-12-28).
 - **Copyright:** assignment to the University of Pennsylvania and Osaka University is a publication condition.
-- **Data policy:** the **AER data availability policy (effective Jan 1, 2022)** applies; deposit is post-acceptance, but **proprietary or restricted data must be flagged to the Editor at the time of submission**.
-- **Abstract and style (re-verified 2026-11-24, Penn IER "Style Guidelines" page):** first page carries title, authors, affiliations and an **abstract of not more than 100 words**; acknowledgments go in Footnote 1; appendix before the references; author-date citations with page numbers where applicable; alphabetical, double-spaced reference list. The **peer review model** is still **待核实** (not stated on the official pages).
-- **Open Access** is optional at acceptance with an article processing charge (Wiley lists it around US$3,570 / £2,330 / €3,010; verify the current amount — 检索于 2026-06；以官网为准). This APC is *separate* from and additional to the US$150 submission fee; do not conflate them.
+- **Data policy:** the **AER data availability policy (effective Jan 1, 2022)** applies; deposit is post-acceptance, but **proprietary or restricted data must be flagged to the Editor at the time of submission**. At first submission you also tick a box accepting the data-sharing statement, and experimental papers attach the original instructions in full as an appendix ([policy](https://economics.sas.upenn.edu/ier/submissions/data-availability-policy)).
+- **Abstract and style (re-verified 2026-11-24, Penn IER "Style Guidelines" page):** first page carries title, authors, affiliations and an **abstract of not more than 100 words**; acknowledgments go in Footnote 1; appendix before the references; author-date citations with page numbers where applicable; alphabetical, double-spaced reference list. The review is **single-anonymized**: referees know the authors ([Wiley Author Compliance Tool](https://authors.wiley.com/asset/ACT.xlsx), read 2026-12-27).
+- **Open Access** is optional at acceptance with an article processing charge (US$3,750 / £2,450 / €3,160 on Wiley's [APC list](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx) of 23 December 2026). This APC is *separate* from and additional to the US$150 submission fee; do not conflate them.
 
 ### The two-cost structure that trips up first-time submitters
 
-IER has an unusual cost profile worth flagging to the user up front: a **submission fee** of US$150 paid at submission (and the paper is genuinely not reviewed until it clears — this is a hard gate, not a formality), and a **separate, optional Open-Access APC** of several thousand dollars only if the author chooses OA at acceptance. Non-OA publication does not incur the APC. Many authors confuse the two; the submission fee is small and mandatory, the APC is large and optional. Budget and plan for the right one.
+IER has an unusual cost profile worth flagging to the user up front: a **submission fee** of US$150 paid right after submitting (and the paper is genuinely not reviewed until it clears — this is a hard gate, not a formality), and a **separate, optional Open-Access APC** of several thousand dollars only if the author chooses OA at acceptance. Non-OA publication does not incur the APC. Many authors confuse the two; the submission fee is small and mandatory, the APC is large and optional. Budget and plan for the right one.
 
 ## Preflight checklist
 
 ### Format & length
 - [ ] Manuscript **≤50 pages**, **double-spaced**, single-sided
-- [ ] Conforms to the IER style guidelines (request from the editorial office if not held); references in IER style (author-date in text; alphabetical list per the Penn "Style Guidelines" page)
-- [ ] Figures and tables legible, self-contained notes, **no significance asterisks** (SEs/confidence sets instead)
+- [ ] Conforms to the IER style guidelines ([Penn page](https://economics.sas.upenn.edu/ier/submissions/style-guidelines)); references in IER style (author-date in text; alphabetical list per the Penn "Style Guidelines" page)
+- [ ] Figures and tables legible, self-contained notes, **no significance asterisks** (SEs/confidence sets instead; this pack's advice, the IER guide states no rule)
 - [ ] Abstract **≤100 words** on the first page with title, authors and affiliations (JEL/keywords not required by the IER pages — add them only as a courtesy)
-- [ ] Online/supplemental appendix carries long proofs and secondary exhibits so the main text fits the ceiling
+- [ ] Online/supplemental appendix carries long proofs and secondary exhibits so the manuscript fits the ceiling
 
 ### Files & fee for Editorial Express
 - [ ] Main manuscript PDF; supplementary/online appendix as a separate file
@@ -43,6 +43,7 @@ IER has an unusual cost profile worth flagging to the user up front: a **submiss
 
 ### Declarations & policy
 - [ ] **Proprietary/restricted data flagged to the Editor at submission** (AER-policy requirement)
+- [ ] Data-sharing statement accepted in the submission form; experimental papers: original instructions attached in full as an appendix
 - [ ] Replication deposit plan ready for conditional acceptance (README PDF, repository, data availability statement) — see `ier-replication-package`
 - [ ] Confirmed the paper is not under review elsewhere; AI not listed as an author
 - [ ] Cover letter makes the general-interest case and draws the sibling boundary (from `ier-referee-strategy`)
@@ -53,7 +54,7 @@ The ≤50-page, double-spaced ceiling is tighter than it looks — double spacin
 
 ### Portal and format confirmation before upload
 
-Because IER uses Editorial Express rather than the ScholarOne/Manuscript Central system most economists default to, confirm the live portal URL and the exact upload format it expects before the deadline. Verify the current style-guideline requirements (request them from the editorial office if you do not hold them), since exact abstract length and reference format are 待核实 and can change. A last-minute discovery that the portal or format differs from expectation is an avoidable delay on a paper that is otherwise ready.
+Because IER uses Editorial Express rather than the ScholarOne/Manuscript Central system most economists default to, confirm the live portal URL and the exact upload format it expects before the deadline. Check the [style guidelines](https://economics.sas.upenn.edu/ier/submissions/style-guidelines) once more: as of 2026-12-27 they set a 100-word abstract and author-date references, and both can change. A last-minute discovery that the portal or format differs from expectation is an avoidable delay on a paper that is otherwise ready.
 
 ## Automated preflight (run this first)
 

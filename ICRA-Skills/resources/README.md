@@ -8,7 +8,7 @@ model the house style on a worked example, and scaffold a robotics artifact.
 
 | Resource | Use it to... |
 | --- | --- |
-| [`official-source-map.md`](official-source-map.md) | Trace every venue fact in the pack to a source URL with an access date, see what remains 待核实, and read the access-method caveat for the `ieee-icra.org` year-sites. |
+| [`official-source-map.md`](official-source-map.md) | Trace every venue fact in the pack to a source URL with an access date, see what to recheck each cycle, and read the access-method caveat for the `ieee-icra.org` year-sites. |
 | [`external_tools.md`](external_tools.md) | Open the live official surfaces (year-site, PaperPlaza, RA-L pages, IEEE Xplore) and run the five pre-upload verification passes. |
 | [`exemplars/library.md`](exemplars/library.md) | Benchmark against five DOI-verified ICRA papers across five topic lanes, and avoid the LOAM/ORB-SLAM/KITTI venue misattributions. |
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | See a fictional robotics abstract + introduction rebuilt from demo-speak into the ICRA task-physics-numbers arc, before → after. |

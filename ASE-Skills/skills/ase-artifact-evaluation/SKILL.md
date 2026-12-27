@@ -1,14 +1,14 @@
 ---
 name: ase-artifact-evaluation
-description: Use when preparing an accepted ASE (IEEE/ACM Automated Software Engineering) paper's tool and data for the Artifact Evaluation track, targeting the ACM Artifacts Available and Artifacts Reusable badges on the track's own deadline, with the badge shown on the paper's front page in both IEEE Xplore and the ACM Digital Library.
+description: Use when preparing an accepted ASE (IEEE/ACM Automated Software Engineering) paper's tool and data for the Artifact Evaluation track, targeting the ACM Artifacts Available and Artifacts Reusable badges on the track's own deadline.
 ---
 
 # ASE Artifact Evaluation
 
 Convert the accepted paper's package into **badges**. ASE runs an **Artifact Evaluation** track
-offering the **Artifacts Available** and **Artifacts Reusable** badges (ACM scheme). Because ASE
-proceedings are indexed in **both IEEE Xplore and the ACM Digital Library**, an earned badge appears
-on the paper's front page in both. Evaluation happens on the track's **own deadline**, separate from
+offering the **Artifacts Available** and **Artifacts Reusable** badges (ACM scheme). How ASE
+2027, whose publication of record is the **IEEE Digital Library**, will display a badge is not
+published yet. Evaluation happens on the track's **own deadline**, separate from
 the research-track notification — stage the package before then.
 
 ## The two badges (verify the current call)
@@ -20,8 +20,10 @@ the research-track notification — stage the package before then.
   **carefully documented and well-structured** so a third party can **reuse** the tool, not merely
   reproduce your tables. This is the higher bar and where automated-SE tools usually need the most
   work.
-- Whether **Functional** and **Results Reproduced** badges are also offered at a given edition is
-  **待核实** — confirm on the current Artifact Evaluation call.
+- The [ASE 2026 call](https://conf.researchr.org/track/ase-2026/ase-2026-artifact-evaluation) also
+  lists **Functional** as an outcome, and says ACM's "Results Validated" badges (Reproduced /
+  Replicated) are **not awarded** by the track. No ASE 2027 Artifact Evaluation call was posted on
+  2026-12-27; recheck each cycle.
 
 ## From the submission artifact to the badge artifact
 
@@ -71,7 +73,7 @@ code:
 ## Output format
 
 ```text
-[Target badges] Available / Reusable (Functional/Reproduced 待核实 for this edition)
+[Target badges] Available / Reusable (2026 also listed Functional; Reproduced not awarded; recheck the current call)
 [Archive] DOI minted? open license?
 [Runs clean] fresh-env command -> expected output, no manual fixes?
 [Reusable] docs + run-on-new-input path present?

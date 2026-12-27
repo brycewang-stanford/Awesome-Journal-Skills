@@ -43,7 +43,7 @@
 | 不在范围 | 不发表观点/政策评论、独立的政治理论、历史类或新闻性叙述 | 这些是明确的非契合类别 |
 
 易变的具体信息（现任出版方、编辑与任期、确切上限、禁限期、政策措辞）会变化——未直接核实项在
-[`resources/official-source-map.md`](resources/official-source-map.md) 中标记 **待核实**。出版方站点
+[`resources/official-source-map.md`](resources/official-source-map.md) 中标记 **需复核**。出版方站点
 常对自动抓取返回 HTTP 403，**请以官方页面为准。**
 
 ### 三点值得内化的差异
@@ -146,7 +146,7 @@ wp-rebuttal
 ### 资源
 
 - [`resources/external_tools.md`](resources/external_tools.md) — 比较 + IR 数据源（V-Dem / Polity / COW / UCDP / ACLED / CSES / Manifesto Project）+ R / Stata / Python 与 QCA/CAQDAS 工具
-- [`resources/official-source-map.md`](resources/official-source-map.md) — 每条事实背后的 PIIRS / JHU / 剑桥官方 URL，未核实项标 待核实
+- [`resources/official-source-map.md`](resources/official-source-map.md) — 每条事实背后的 PIIRS / JHU / 剑桥官方 URL，未核实项标 需复核
 
 ---
 
@@ -154,7 +154,7 @@ wp-rebuttal
 
 - 不替你写出可直接投稿的稿件
 - 不模拟任何特定编辑或评审人的口味
-- 不臆断易变元数据（现任出版方、现任编辑、确切上限、禁限期、政策措辞）——请以官方页面为准；未核实项标 待核实
+- 不臆断易变元数据（现任出版方、现任编辑、确切上限、禁限期、政策措辞）——请以官方页面为准；未核实项标 需复核
 - 不替你判断你的问题是否能跨案例迁移——那是研究者的判断
 
 ---
@@ -163,7 +163,7 @@ wp-rebuttal
 
 - [awesome-journal-skills](https://github.com/brycewang-stanford/awesome-journal-skills) — 期刊专属技能包索引
 - [World Politics（PIIRS, 普林斯顿）](https://wpj.princeton.edu/) — 期刊主页、评审指南、Dataverse
-- [World Politics（剑桥 Core）](https://www.cambridge.org/core/journals/world-politics) — 存档与作者须知
+- [World Politics（剑桥 Core）](https://www.cambridge.org/core/journals/world-politics) — 2022 年（第 74 卷）及之前的存档；现行投稿指南见 [Hopkins Press 页面](https://www.press.jhu.edu/journals/world-politics)
 
 ---
 

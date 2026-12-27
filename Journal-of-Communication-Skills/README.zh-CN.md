@@ -41,7 +41,7 @@ JoC 的约束不同于领域刊或方法刊：
 | 特色格式 | **JoC Forum**——综评三本及以上著作的评论文章（3,000–6,000 词） | 须先联系 Forum 编辑；并非短论文通道 |
 
 易变的具体信息（编辑与任期、确切篇幅上限、费用/APC、政策措辞）会变化——未直接核实项在
-[`resources/official-source-map.md`](resources/official-source-map.md) 中标记 **待核实**。
+[`resources/official-source-map.md`](resources/official-source-map.md) 中标记 **需复核**。
 **请以官方页面为准。**
 
 ### 投稿格式
@@ -137,7 +137,7 @@ joc-rebuttal
 ### 资源
 
 - [`resources/external_tools.md`](resources/external_tools.md) — 传播学数据源（ANES / CES / Pew / HINTS / GDELT / Media Cloud）+ R / SPSS-PROCESS / Mplus / Python 与定性/CAQDAS 工具
-- [`resources/official-source-map.md`](resources/official-source-map.md) — 每条事实背后的 OUP / ICA 官方 URL，未核实项标 待核实
+- [`resources/official-source-map.md`](resources/official-source-map.md) — 每条事实背后的 OUP / ICA 官方 URL，未核实项标 需复核
 
 ---
 
@@ -145,7 +145,7 @@ joc-rebuttal
 
 - 不替你写出可直接投稿的稿件
 - 不模拟任何特定编辑或评审人的口味
-- 不臆断易变元数据（现任编辑与任期、确切上限、费用/APC、政策措辞）——请以官方页面为准；未核实项标 待核实
+- 不臆断易变元数据（现任编辑与任期、确切上限、费用/APC、政策措辞）——请以官方页面为准；未核实项标 需复核
 - 不替你判断你的问题是否对传播学具有普遍意义——那是研究者的判断
 
 ---

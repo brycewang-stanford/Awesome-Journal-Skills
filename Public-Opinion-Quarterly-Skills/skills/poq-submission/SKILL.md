@@ -37,7 +37,7 @@ relying on them.
 - **Conflicts of interest:** disclosed, or declared absent, when submitting.
 - **Prior POQ rejection:** a revised version of a declined paper is not considered.
 - **Fee:** the guidelines mention no submission fee (they do not say "free"); an open-access charge
-  applies only if you choose an open-access licence after acceptance (amount 待核实).
+  applies only if you choose an open-access licence after acceptance (amount 需复核).
 
 ## Preflight checklist
 

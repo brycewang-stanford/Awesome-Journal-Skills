@@ -12,9 +12,9 @@ description: Use when running the final pre-submission preflight for the Journal
 - Confirming the format and length rules are JOM-compliant
 - The paper has data overlap with the authors' other work and you must disclose it correctly
 
-## Process facts (source map re-verified 2026-11-24; re-confirm on the SAGE JOM author-instructions page)
+## Process facts (source map re-verified 2026-12-28; re-confirm on the SAGE JOM author-instructions page)
 
-- JOM is the **Southern Management Association's** journal, published by **SAGE**; new manuscripts are submitted through SAGE's online system (**ScholarOne Manuscript Central**, 待核实 exact portal label). Editor-in-Chief: **Christopher C. Rosen (University of Arkansas, Sam M. Walton College of Business)** since **2026-07-01**, succeeding Cynthia E. Devers (Virginia Tech). Re-verified 2026-11-24 (SAGE author instructions now direct queries to Rosen); confirm the current editor on the live SAGE/SMA pages before submission (以官网为准).
+- JOM is the **Southern Management Association's** journal, published by **SAGE**; new manuscripts are submitted through SAGE's online system (**ScholarOne**, [mc.manuscriptcentral.com/jom](http://mc.manuscriptcentral.com/jom), per the [author instructions](https://journals.sagepub.com/author-instructions/JOM), read 2026-12-28). Editor-in-Chief: **Christopher C. Rosen (University of Arkansas, Sam M. Walton College of Business)** since **2026-07-01**, succeeding Cynthia E. Devers (Virginia Tech). Re-verified 2026-11-24 (SAGE author instructions now direct queries to Rosen); confirm the current editor on the live SAGE/SMA pages before submission (以官网为准).
 - **Length:** a **50-page limit that includes everything** — text, notes, references, non-supplementary appendices, tables, and figures; 12-pt Times New Roman, double-spaced throughout, 1-inch margins (re-verified 2026-11-24；以官网为准). **Initial (first) submissions may not include any online supplement material** — overflow must be cut, not offloaded.
 - **Title and abstract caps entered in the portal:** **title ≤ 15 words**, **abstract ≤ 250 words**; the abstract goes only in the portal field — not in the main document — and no title page goes in the main document (re-verified 2026-11-24；以官网为准).
 - **Masked (double-blind) review:** the manuscript must be **anonymized** — no author names, no identifying self-citations in the open, no acknowledgments revealing identity.
@@ -22,7 +22,9 @@ description: Use when running the final pre-submission preflight for the Journal
 - **Style:** the **JOM Style Guide** — JOM's own author–date format ("Barney, J. 1991. Title. *Journal of Management*, 17: 99-120."), not APA 7th; notes in a FOOTNOTES section after the references; acknowledgements typed into the portal, not the manuscript (re-verified 2026-11-24；以官网为准).
 - **Quantitative reporting:** authors attest to JOM's Reporting Requirements — SEs and test statistics with **precise p values, no significance stars**; a full correlation matrix with means, SDs, reliabilities and Ns.
 - **AI policy:** if AI was used for writing, images/graphics, or data collection/analysis, name the tool and how it was used **in the Methods section of all versions** of the paper.
-- **Article types accepted:** empirical, theoretical, and **review/meta-analytic** articles (the latter feature in the biannual Review Issues).
+- **Online data collection:** if any study used online platforms, social media, or email or text-based surveys, add a section headed "Data Integrity Safeguards" to both the cover letter and the Methods section: recruitment medium, compensation, measures against bots and inattentive respondents, screening, exclusion criteria, and which steps were planned in advance ([author instructions](https://journals.sagepub.com/author-instructions/JOM), search rendering, read 2026-12-28).
+- **Fees:** the author instructions do not mention a submission fee (read 2026-12-28). Open access is optional (Sage Choice) and costs **USD 4,170 / GBP 3,058** on the 2026 price list; recheck each year.
+- **Article types accepted:** empirical, theoretical, and **review** articles. Review Issue papers start from a proposal in the June window; a standalone meta-analysis is submitted as a full original research paper at any time ([2026 call](https://omt.aom.org/discussion/journal-of-management-call-for-proposals), read 2026-12-28).
 
 ## Preflight checklist
 
@@ -38,10 +40,11 @@ description: Use when running the final pre-submission preflight for the Journal
 - [ ] Separate **title page** (with full authorship/affiliations) uploaded as a non-masked file
 
 ### Declarations & files
-- [ ] Masked main manuscript (PDF/Word per portal)
+- [ ] Masked main manuscript in Microsoft Word
 - [ ] Title page; data transparency table; cover letter
 - [ ] Conflict-of-interest / funding disclosure; ethics/IRB statement for human-subjects data
 - [ ] Confirmed not under review elsewhere; AI not listed as an author; any AI use described in the Methods section
+- [ ] Online data collection: "Data Integrity Safeguards" subsection in the cover letter and the Methods section
 - [ ] (Meta/review) PRISMA-style flow inside the 50 pages; coding protocol ready to share if requested in review
 
 ## The data transparency table, done right

@@ -81,7 +81,7 @@ JACS follows the **ACS numbered citation style** (superscript numbers; reference
 1. Report procedures so that yields, conditions, ee/dr, and spectra are reproducible from the text alone.
 2. Keep raw data (FIDs, chromatograms, diffraction frames) archived; editors/referees may request them.
 3. Disclose all reagents, sources, and any safety hazards (pyrophoric, peroxide-forming, toxic, high-pressure).
-4. Follow ACS ethical guidelines: no image manipulation beyond uniform adjustments, full author/conflict disclosure, and proper data availability statements.
+4. Follow ACS ethical guidelines: no image manipulation beyond uniform adjustments, full author/conflict disclosure, and a data availability statement where used (encouraged, not mandatory, for JACS).
 
 ## 9. Useful links (verify currency)
 

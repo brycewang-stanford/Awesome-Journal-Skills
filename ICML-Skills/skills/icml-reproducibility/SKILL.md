@@ -27,8 +27,8 @@ path and ethics constraints in the paper.
 
 ## Reproducibility scoring lens
 
-ICML reviewers fold reproducibility into the soundness judgment rather than scoring it on a separate
-axis, so the question is whether a skeptical reviewer could regenerate the headline number.
+The ICML 2027 review form has no separate reproducibility score; it is named in the
+overall-recommendation scale, so the question is whether a skeptical reviewer could regenerate the headline number.
 
 | Signal a reviewer checks | Strong evidence | Weak signal that invites doubt |
 | --- | --- | --- |
@@ -56,7 +56,9 @@ dataset; document the access path or move to a public dataset before the deadlin
 
 Because accepted ICML papers can publish the original supplementary material on OpenReview, the
 reproducibility package is also a public commitment. Confirm before the deadline that every file is
-releasable, every license is stated, and no private credential or identity path remains.
+releasable, every license permits release, and no private credential or identity path remains. ICML
+asks that author names and licenses be removed from review-stage code; state licenses in the public
+release.
 
 ## Output format
 

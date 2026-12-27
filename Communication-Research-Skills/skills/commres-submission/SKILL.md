@@ -55,8 +55,8 @@ volatile specifics on the SAGE author page before relying on them.
 - **ORCID iD** of the submitting author is required at submission; co-authors should link theirs before
   acceptance.
 - **Fee:** no submission fee for the standard (subscription) route (re-verified 2026-12-27); an optional
-  **open-access APC** applies only if you choose OA after acceptance — SAGE sets the amount on its live
-  OA page (confirm before quoting).
+  **open-access APC** applies only if you choose OA after acceptance: USD 4,170 / GBP 3,058 in the 2026
+  Sage Choice price list, excluding tax (read 2026-12-28; the list changes yearly).
 - **Editors:** final decisions rest with the **Co-Editors** — **Silvia Knobloch-Westerwick (TU Berlin)
   & Stephen A. Rains (University of Arizona)** (verified 2026-12-27); editor roles rotate, so confirm the
   current masthead on the live SAGE page before naming them.
@@ -89,6 +89,8 @@ volatile specifics on the SAGE author page before relying on them.
 
 ## Desk-reject and return-to-author patterns (avoidable before upload)
 
+The editor actions below are this pack's expectations; the guidelines do not state them case by case.
+
 | Trigger seen at intake | Editor action | Preflight fix |
 |------------------------|---------------|---------------|
 | Author name in main doc or file properties | returned for anonymity | strip metadata; identity to the title page |
@@ -108,10 +110,11 @@ timelines — drift; **confirm against the current SAGE author page**.
 ## Worked micro-example: a 5-minute anonymity sweep (illustrative)
 
 Before upload, a survey-experiment manuscript runs the sweep: (1) search the main doc for the author
-surname — two first-person self-cites get rewritten in the third person; (2) an OSF link in the
-supplement resolving to a named project is swapped for a view-only anonymized link; (3) clear the
+surname — two first-person self-cites get rewritten in the third person; (2) a Figshare link in the
+supplement resolving to a named item is swapped for a private link, which hides the author names (an
+existing OSF project can issue an anonymized view-only link only before 2027-02-19); (3) clear the
 author field in document properties; (4) confirm the scale items and CFA table sit in the supplement,
-not the main text, keeping the manuscript under 45 pages. All four would otherwise return the paper.
+not the main text, keeping the manuscript under 45 pages. Any of the four could get the paper returned.
 
 ## Automated preflight (run this first)
 

@@ -31,8 +31,8 @@ before submission.
 > REStat Data and Code Availability Policy: post data and code with documented
 > README files **before publication**, sufficient to permit replication. For
 > **proprietary/restricted** data, **indicate at submission** and document how other
-> researchers can obtain it; do **not pay the US$125 submission fee** until the
-> editorial office confirms compliance.
+> researchers can obtain it. With remaining questions on compliance, **write to the
+> editors** before you pay the nonrefundable US$125 fee.
 
 ## 2. Statistical & computational software
 
@@ -67,7 +67,7 @@ before submission.
 | Measurement / new index | Construct validity, attenuation correction, external benchmarking | `eivreg`, factor tooling, validation samples |
 | Structural-light applied | Estimand identification, untargeted-moment validation, honest counterfactual | `gmm`, custom solvers |
 
-## 4. Figures & tables (REStat house rules)
+## 4. Figures & tables (economics convention; REStat states no rule on stars or SEs)
 - Report **standard errors in parentheses**; significance stars are permitted but
   must **accompany, never replace**, the SE. Self-contained exhibit notes.
 - Make the headline result legible from **one main exhibit**; event-study / RD /
@@ -77,7 +77,7 @@ before submission.
 
 ## 5. Writing & references
 - Reference managers: Zotero, BibTeX/BibLaTeX. Standard economics house style;
-  abstract ≤100 words (JEL-suitable); JEL codes + keywords on the title page.
+  abstract ≤100 words (JEL-suitable); EconLit (JEL) classification number(s) with the abstract.
 - Typesetting: LaTeX (TeX Live / MacTeX / Overleaf) or Word; submit as **PDF**,
   12-point, double-spaced throughout.
 
@@ -85,18 +85,18 @@ before submission.
 | Item | Note |
 |------|------|
 | Submission portal | **Editorial Express** (`editorialexpress.com/.../e-submit...?dbase=restat`) |
-| Categories | Full-length **Articles** (≤45 pages at acceptance), **Notes**, **Short Papers** (≤6000 words, ≤5 exhibits since Dec 2019) |
-| Submission fee | **US$125** nonrefundable per new submission, by credit card; waived for individual-subscriber authors and majority low/lower-middle-income author teams; proprietary-data fee held until compliance confirmed |
+| Categories | Full-length **Articles** (≤45 pages at acceptance), **Short Papers** (≤6000 words, ≤5 exhibits since Dec 2019), and comments or corrections on published REStat papers |
+| Submission fee | **US$125** nonrefundable per new submission, by credit card; waived for individual-subscriber authors and majority low/lower-middle-income author teams |
 | Review / AI | Single-blind ("Single anonymized"); generative-AI use must be disclosed by all authors |
 | Data/code archive | **REStat Harvard Dataverse** (NOT openICPSR, NOT the JAE archive); README permitting replication, before publication |
-| Editors (2026-11-23) | Will Dobbie (Harvard), Tavneet Suri (MIT) — co-chairs; confirm full board on the live MIT Press page |
+| Editors (2026-12-28) | Will Dobbie (Harvard), Tavneet Suri (MIT) — co-chairs; confirm full board on the live MIT Press page |
 
 ## 7. Cautions
 1. **Live-check volatile specifics** (editors, fee, abstract/appendix limits, category
    rules) on the official MIT Press REStat pages; they change.
 2. **Use the right archive** — REStat deposits to **Harvard Dataverse**, not
    openICPSR or the JAE archive; mixing these up is a REStat-specific error.
-3. **Declare proprietary data at submission** and hold the fee until the editorial
-   office confirms policy compliance.
+3. **Declare proprietary data at submission** and settle any compliance question with the
+   editors first; the fee is nonrefundable.
 4. **Take measurement seriously** — REStat referees raise measurement-error and
    construct-validity objections that other venues sometimes wave through.

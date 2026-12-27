@@ -14,7 +14,7 @@ skill to pressure-test fit before you invest.
 - Choosing among possible projects or framings for a Conservation Biology submission
 - A reviewer/colleague said the work feels "local," "descriptive," or "not generalizable"
 - Deciding between a **Contributed Paper** and a **Research Letter**
-- Considering an **Essay**, a **Review**, or **Conservation Practice and Policy**
+- Considering an **Essay**, a **Review**, or **Practice and Policy**
 
 ## The Conservation Biology fit test
 

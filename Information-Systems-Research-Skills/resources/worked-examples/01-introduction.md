@@ -86,7 +86,7 @@ placed their listing where it did.
 > Our contribution to IS is to reframe **algorithmic explanation as an incentive technology, not only an
 > information good**: by making the ranking legible, the platform changes *what sellers optimize*, so
 > explanation design is governance design. *(contribution front-loaded, relative to a specific prior view —
-> as `isr-contribution-framing` requires, and echoing the ~500-word cover-letter statement.)* This
+> as `isr-contribution-framing` requires, and echoing the cover-letter statement of fewer than 500 words.)* This
 > connects an economic logic (disclosed signals as contractible targets) to a design-science logic
 > (explanation affordances as artifacts), and it implies that **any system exposing its own decision logic —
 > credit-scoring explanations, content-moderation appeals, search-ranking disclosures — should be evaluated

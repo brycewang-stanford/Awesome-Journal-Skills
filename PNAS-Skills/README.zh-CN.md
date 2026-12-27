@@ -13,7 +13,7 @@
 
 面向 **PNAS（美国国家科学院院刊，Proceedings of the National Academy of Sciences）** 投稿的 Agent Skill 工具栈——美国国家科学院（NAS）旗下覆盖面广的综合性刊物。
 
-本仓库刻意**不通用**。它不是泛化的"科研写作助手"，而是把 PNAS 的编辑底线——**高质量 + 广泛意义，且比 Science/Nature 更易接受**——以及由此衍生的具体规范沉淀成方法论：独特的**投稿通道**（Direct 直投 vs 由 NAS 院士 Contributed 转交）、强制的 **≤120 词 Significance Statement（意义陈述）**、**生物/物理/社会科学三大类的 Classification 分类体系**、**约 250 词的自洽摘要**、**正文内保留 Materials and Methods**、PNAS 的**按出现顺序编号引用**、统计与可复现报告、以及强制的数据/代码可得性。
+本仓库刻意**不通用**。它不是泛化的"科研写作助手"，而是把 PNAS 的编辑底线——**高质量 + 广泛意义，且比 Science/Nature 更易接受**——以及由此衍生的具体规范沉淀成方法论：独特的**投稿通道**（Direct 直投 vs 由 NAS 院士 Contributed 转交）、强制的 **≤120 词 Significance Statement（意义陈述）**、**生物/物理/社会科学三大类的 Classification 分类体系**、**≤250 词的自洽摘要**、**正文内保留 Materials and Methods**、PNAS 的**按出现顺序编号引用**、统计与可复现报告、以及强制的数据/代码可得性。
 
 ---
 
@@ -24,13 +24,13 @@ PNAS 的约束维度与领域刊、乃至 Science/Nature 都**显著不同**：
 | 维度        | PNAS 要求                                                   | 隐含含义                                       |
 |-----------|-----------------------------------------------------------|--------------------------------------------|
 | 编辑底线     | 高质量 + 广泛意义；**比 Science/Nature 更易接受**              | 看重扎实而重要的科学，而非只追最炫的结果            |
-| 投稿通道     | **Direct 直投**（编辑指派）vs **Contributed**（NAS 院士、约每年 2 篇、自行组织 ≥2 名审稿人） | 通道决定处理与审稿——要尽早确定           |
+| 投稿通道     | **Direct 直投**（编辑指派）vs **Contributed**（NAS 院士、每年 2 篇、投稿时列出 ≥2 名已同意审稿的专家） | 通道决定处理与审稿——要尽早确定           |
 | 意义陈述     | 必备，**≤120 词**，写给非本领域读者                            | 缺失/薄弱、或只是摘要翻版会在初筛吃亏              |
-| 摘要        | **约 250 词**，单段、自洽、需量化                              | **不要**套用 Science 的 ≤125 词摘要或一句话总结    |
+| 摘要        | **≤250 词**，单段、自洽、需量化                              | **不要**套用 Science 的 ≤125 词摘要或一句话总结    |
 | 分类        | 一个大类（**生物 / 物理 / 社会科学**）+ 小类 + 关键词            | 投稿时必填                                    |
 | 方法位置     | **Materials and Methods 保留在正文**                         | 与 Science Report / Cell 不同，别把方法抽走        |
-| 参考文献     | 编号制、按出现顺序、全作者列出                                  | 著者-年份体例必须转换                            |
-| 数据与代码   | 数据可得性声明 + 存档并给登录号/DOI；"按需提供"不被接受           | 没有登录号 = 没准备好投稿                         |
+| 参考文献     | 编号制、按出现顺序、超过五位作者用 et al.                                  | 著者-年份体例必须转换                            |
+| 数据与代码   | 数据可得性声明 + 存档并给登录号/DOI；"按需提供"不被接受           | 投稿时交数据共享方案；发表时数据须已公开存档                         |
 
 通用的"科研写作"Skill 包不会编码这些"按刊定制"的约束。
 
@@ -82,7 +82,7 @@ pnas-data           （数据/代码可得性 + 存档）
         ▼
 pnas-significance   （≤120 词意义陈述——高价值）
         ▼
-pnas-abstract       （约 250 词自洽摘要——润色）
+pnas-abstract       （≤250 词自洽摘要——润色）
         ▼
 pnas-citation       （PNAS 编号体例——润色）
         ▼
@@ -103,12 +103,12 @@ pnas-rebuttal       （送审之后）
 | `pnas-fit`          | 广泛意义判定；PNAS vs Science/Nature vs 领域刊选刊路由            |
 | `pnas-track`        | **Direct 直投 vs Contributed（NAS 院士）** 投稿通道——PNAS 独有    |
 | `pnas-significance` | 强制 **≤120 词 Significance Statement（写给广义读者）**           |
-| `pnas-abstract`     | **约 250 词** 自洽摘要；与意义陈述区分                            |
+| `pnas-abstract`     | **≤250 词** 自洽摘要；与意义陈述区分                            |
 | `pnas-writing`      | 结构、篇幅、**分类 + 关键词**、**方法留在正文**                    |
-| `pnas-figures`      | 栏宽尺寸（9/11.4/18 cm）、字号、展示原始数据、色盲友好             |
+| `pnas-figures`      | 栏宽尺寸（9/11/18 cm）、字号、展示原始数据、色盲友好             |
 | `pnas-statistics`   | 效应量 + 置信区间 + n + 检验；重复性；随机化；可复现                |
 | `pnas-data`         | 数据可得性声明、仓库存档、登录号/DOI、代码                         |
-| `pnas-citation`     | PNAS 编号体例、按出现顺序、全作者列出                             |
+| `pnas-citation`     | PNAS 编号体例、按出现顺序、超过五位作者用 et al.                             |
 | `pnas-submission`   | 完整投稿前自检清单 + 投稿信模板                                  |
 | `pnas-rebuttal`     | 决议分诊、实验优先级、逐条回复                                    |
 
@@ -127,9 +127,9 @@ pnas-rebuttal       （送审之后）
 | 门槛      | 高质量 + 广泛意义；**更易接受**            | 顶尖广泛意义              | 顶尖广泛意义           |
 | 投稿通道   | **Direct vs Contributed（NAS 院士）**     | 单一通道                 | 单一通道              |
 | 通俗件     | **Significance Statement ≤120 词**      | 一句话总结               | 总结段落              |
-| 摘要      | **约 250 词**，自洽                       | ≤ ~125 词              | 总结段落约定           |
+| 摘要      | **≤250 词**，自洽                       | ≤ ~125 词              | 总结段落约定           |
 | 方法      | **正文内**（Materials and Methods）       | 补充材料（Report）        | Methods 段落约定       |
-| 参考文献   | 编号、按出现顺序、全作者                    | 编号、按出现顺序           | 另一种编号体例          |
+| 参考文献   | 编号、按出现顺序、超过五位作者用 et al.                    | 编号、按出现顺序           | 另一种编号体例          |
 
 Science 见姊妹包 [Science-Skills](https://github.com/brycewang-stanford/awesome-journal-skills/tree/main/Science-Skills)。Nature 见 [nature-skills](https://github.com/Yuan1z0825/nature-skills)。
 

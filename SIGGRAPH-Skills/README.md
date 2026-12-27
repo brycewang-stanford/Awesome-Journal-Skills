@@ -2,7 +2,7 @@
 
 Twelve agent skills for papers targeting the **ACM SIGGRAPH Technical Papers program** — the
 computer-graphics flagship, and, with its sister conference **SIGGRAPH Asia**, the pair whose
-accepted research is published as special issues of **ACM Transactions on Graphics (TOG)**. The
+Journal Papers are published as special issues of **ACM Transactions on Graphics (TOG)**. The
 pack covers the full arc of a SIGGRAPH campaign: deciding whether a project is SIGGRAPH-shaped or
 belongs at Eurographics/EGSR, SGP, SCA, or a vision venue; building **shown** graphics evidence
 (teaser, results video, head-to-head comparisons, timings) that survives a domain-expert reviewer;
@@ -17,7 +17,7 @@ SIGGRAPH Asia 2027 announcement; the SIGGRAPH Asia 2026 call (read 2026-11-24, t
 rules); the ACM SIGGRAPH author instructions and ACM TOG guidelines (these refuse automated fetches,
 so those rows rest on an earlier search-engine reading); and the Graphics Replicability Stamp
 Initiative. The full trail, including
-the edition status and everything still marked 待核实, is in
+the edition status and the one item still marked 待核实, is in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
 **Edition status (2026-12-27):** the full **SIGGRAPH 2027** call is out (Anaheim, 8-12 Aug 2027).
@@ -84,7 +84,7 @@ venue (VIS), or a specialized graphics symposium:
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Numbered sources with URLs and access dates; verified SIGGRAPH 2027 facts; the last published SIGGRAPH Asia rules; the access-method note; the explicit 待核实 list. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Numbered sources with URLs and access dates; verified SIGGRAPH 2027 facts; the last published SIGGRAPH Asia rules; the access-method note; the open and volatile list. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces plus cross-check sources for when the gateway blocks a direct fetch, and author-side verification passes. |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Five archival-verified SIGGRAPH papers across five contribution shapes (1997-2022), with self-check questions and sibling-venue guardrails. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional real-time cloud-rendering paper's teaser, abstract, and introduction rebuilt to the SIGGRAPH arc, before → after. |
@@ -157,12 +157,13 @@ SIGGRAPH-Skills/
 - **SIGGRAPH Asia 2027**: Tokyo, Nov 30 - Dec 3, 2027; Technical Papers call not published.
 - SIGGRAPH 2026 (historical) was the **53rd** ACM SIGGRAPH conference: **Los Angeles Convention Center, July
   19-23, 2026**. Technical Papers submission form **15 Jan 2026**, paper **22 Jan 2026**, upload and
-  conflicts **23 Jan 2026** (all 22:00 UTC); rebuttal **5-12 Mar 2026**; **> 1,120** submissions; published as
+  conflicts **23 Jan 2026** (all 22:00 UTC); rebuttal **5-12 Mar 2026**; **1,177** submissions,
+  **327** accepted (132 Journal, 195 Conference); published as
   **TOG Vol. 45, Issue 4**.
 - SIGGRAPH Asia 2026 (historical): **Kuala Lumpur, Malaysia, Dec 1-4, 2026**; Technical Papers form **5 May
   2026**, full paper **12 May 2026**, upload 13 May 2026 (23:59 AoE); dual-track, 7 pages.
 - SIGGRAPH 2027 review: single-round,
-  **double-blind** with four full reviews, on a **6-point scale**, with a **≤ 1000-word text-only rebuttal**,
+  **double-blind** with at least four full reviews, on a **6-point scale**, with a **≤ 1000-word text-only rebuttal**,
   a **Technical Papers Committee meeting**, and **conditional acceptance + second-stage**
   verification. Format: **acmart ≥ 2.21**; no page limit, **≤ 9 pages** for Conference acceptance.
   Portal: **Linklings**.
@@ -175,10 +176,10 @@ distinguishable:
 1. **Verified facts** — carry an edition, dates/budgets and trace to a numbered source in the source map
    (e.g., for SIGGRAPH 2027: the 9-page Conference line, the 1000-word rebuttal, the acmart ≥ 2.21
    requirement).
-2. **Reported facts** — read only via secondary renderings and labeled as such (e.g., the > 1,120
-   submission count; the SIGGRAPH 2025 acceptance figures).
-3. **Unverifiable-at-check-time items** — explicitly marked 待核实 (e.g., the exact SIGGRAPH 2026
-   acceptance count; whether the subsidised APC covers TOG papers in 2027).
+2. **Reported facts** — read only via secondary renderings and labeled as such (e.g., the SIGGRAPH 2025
+   submission and acceptance figures).
+3. **Unverifiable-at-check-time items** — explicitly marked 待核实 (now only whether the subsidised APC
+   covers TOG papers in 2027).
 
 If any statement presents class 2 or 3 material in class 1 voice, treat it as a bug and fix it
 against the live official pages.
@@ -189,7 +190,7 @@ against the live official pages.
   re-decides its structure per edition — verify which cycle, and its exact **UTC** cutoffs, before
   anything else.
 - The conference is run by a rotating **Technical Papers Chair** and **Technical Papers Committee**,
-  not a standing editor-in-chief — even though the output is a TOG journal article. Do not conflate
+  not a standing editor-in-chief — even though Journal Papers are TOG articles. Do not conflate
   the conference path with ACM TOG's rolling direct-submission stream (which has its own EiC).
 - When adding exemplar papers, follow the verification recipe at the end of
   [`resources/exemplars/library.md`](resources/exemplars/library.md) — a familiar method name is not

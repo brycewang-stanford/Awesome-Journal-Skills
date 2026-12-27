@@ -33,7 +33,7 @@ Default assumption: unless the user says otherwise, treat the target as JIBS —
 | Results exist but the "so what for IB theory" is thin                      | `jibs-contribution-framing` |
 | Exhibits not self-explanatory or off the JIBS Style Guide                  | `jibs-tables-figures`       |
 | Prose buries the phenomenon or the contribution                            | `jibs-writing-style`        |
-| Ready to submit; need the Springer Nature / DART preflight                 | `jibs-submission`           |
+| Ready to submit; need the ScholarOne / DART preflight                      | `jibs-submission`           |
 | Want to understand JIBS double-blind review/decisions before/after submit  | `jibs-review-process`       |
 | Received an R&R; need to plan and draft the response                       | `jibs-rebuttal`             |
 
@@ -47,7 +47,7 @@ Default assumption: unless the user says otherwise, treat the target as JIBS —
 6. `jibs-contribution-framing` — turn results into an explicit IB theoretical contribution
 7. `jibs-tables-figures` — finalize main exhibits per the JIBS Style Guide
 8. `jibs-writing-style` — full-manuscript prose polish (phenomenon-forward, author-date)
-9. `jibs-submission` — Springer Nature preflight (anonymization, DART/DAS, format, files)
+9. `jibs-submission` — ScholarOne preflight (anonymization, DART/DAS, format, files)
 10. `jibs-review-process` — set expectations for the double-blind, multi-round process
 11. `jibs-rebuttal` — after an R&R, plan revisions then draft the response letter
 

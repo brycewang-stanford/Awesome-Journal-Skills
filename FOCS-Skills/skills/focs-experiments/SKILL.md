@@ -27,8 +27,8 @@ interrogation:
 | Illustrative plot of the algorithm's behavior | "Is this decoration or evidence?" | Label as illustration, disclose instance generation and seeds, make no comparative-performance claim |
 
 The forbidden mode is the missing row: runtime comparisons against prior
-implementations. That evidence form has real homes — SODA's experimental
-track culture, ALENEX, ESA — and importing it into a FOCS submission invites
+implementations. That evidence form has real homes — ALENEX, ESA's
+engineering track — and importing it into a FOCS submission invites
 the committee to judge the theorems as insufficient on their own.
 
 ## Rigor pattern for a proof-bearing computation
@@ -98,10 +98,10 @@ verification, and the finder is still reported honestly ("the candidate
 inequality was proposed by an LLM-assisted search and verified in Lemma
 5.2"). Two cautions specific to the current moment: check the live CFP for
 its AI-use disclosure policy before submission (the FOCS 2026 CFP, re-read
-2026-11-24, requires an "AI Disclosure" statement at the end of the paper
+2026-12-27, requires an "AI Disclosure" statement at the end of the paper
 when LLMs or generative AI generated or materially affected substantive
 content, and asks that a material role in the methodology be described in
-the body; future cycles 待核实), and never let
+the body; recheck each new CFP), and never let
 generated text stand in for a proof step — the verification obligations in
 the table above attach to the *claim*, not to the tool that produced it.
 

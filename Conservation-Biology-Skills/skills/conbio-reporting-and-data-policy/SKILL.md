@@ -1,6 +1,6 @@
 ---
 name: conbio-reporting-and-data-policy
-description: Use when preparing the data-availability statement and the data/code archive for a Conservation Biology manuscript. The journal (Wiley/SCB) requires a data-availability statement for research/synthesis articles, encourages data sharing, and requires sensitive species data to be protected. Prepares the package; it does not waive requirements.
+description: Use when preparing the data-availability statement and the data/code archive for a Conservation Biology manuscript. The journal (Wiley/SCB) requires a data-availability statement for research/synthesis articles, and encourages data sharing; masking sensitive species data is conservation practice. Prepares the package; it does not waive requirements.
 ---
 
 # Reporting & Data Policy (conbio-reporting-and-data-policy)

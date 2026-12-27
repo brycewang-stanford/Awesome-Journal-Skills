@@ -14,7 +14,7 @@ description: Use when polishing the prose of a The Journal of Finance (JF) manus
 
 ## JF house voice: accessible, precise, general-interest
 
-JF is the **AFA flagship**, read across asset pricing, corporate finance, banking, microstructure, and household finance by 8,000+ readers. Writing must be **accessible to a finance reader outside your subfield** while staying precise. The manuscript also faces a **60-page limit** (≥1.5 spacing, 12-pt font), so lead with economics and **offload technical depth to the Internet Appendix** (bundled at the end of the same PDF; see `jf-internet-appendix`) rather than padding the body.
+JF is the **AFA flagship**, read across asset pricing, corporate finance, banking, microstructure, and household finance by 8,000+ readers. Writing must be **accessible to a finance reader outside your subfield** while staying precise. The manuscript also faces a **60-page limit** (internal appendices, references, figures and tables included; ≥1.5 spacing, 12-pt font), so lead with economics and **offload technical depth to the Internet Appendix** (bundled at the end of the same PDF; see `jf-internet-appendix`) rather than padding the body.
 
 ## The JF introduction (first ~3 pages do the work)
 

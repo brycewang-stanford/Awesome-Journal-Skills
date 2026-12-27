@@ -13,8 +13,9 @@ cannot be reconstructed later.
 
 ## The mandatory Data Availability Statement
 
-- **Required**, placed **after the Conclusions** and **inside the 10-page limit** (it is not free
-  appendix space).
+- **Required**, placed **after the Conclusions**, in the **up to 2 extra pages shared with the
+  references** for ASE 2027 (outside the 10; ASE 2026 counted it inside them). It is not free
+  appendix space.
 - State what exists — the tool, the dataset, the subject systems, the scripts, the logs — and
   **where it will live** after acceptance (an archival DOI target).
 - Provide an **anonymized** link or upload now; "available upon request" reads as a scored weakness,

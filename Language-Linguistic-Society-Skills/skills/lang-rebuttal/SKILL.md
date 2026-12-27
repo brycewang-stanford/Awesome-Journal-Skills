@@ -6,7 +6,7 @@ description: Use when responding to a Language (LSA) decision — a revise-and-r
 # Rebuttal & Response (lang-rebuttal)
 
 Two *Language* situations call for a structured reply: an **R&R response letter** answering referees on
-a research article, and an author **Rejoinder** replying to invited Commentaries in the **Perspectives**
+a research article, and an author **Rejoinder** replying to the Commentaries in the **Perspectives**
 format. Both reward the same posture — engage every point fairly, concede what is right, and defend what
 you keep with **data and predictions**, not tone. This skill turns the letter into a plan; it does not
 invent results.

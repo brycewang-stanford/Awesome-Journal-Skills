@@ -11,7 +11,7 @@ camera-ready 以及带 ACM badge、DOI 存档的 artifact。
 官方依据首次核验于 2026-07-09，并于 **2026-11-24 重新核验**：ISSTA 2027 Research Papers
 征稿页、ISSTA 2027 important dates 与组委会页面、ISSTA 2026 artifact-evaluation 征集（目前
 最新一期）以及 SPLASH/ISSTA 2026 主页，均直接抓取自 `conf.researchr.org`。本包现描述
-**ISSTA 2027**（新加坡，2027 年 9 月 7-10 日）；完整的溯源链（含所有仍标记 待核实 的条目）见
+**ISSTA 2027**（新加坡，2027 年 9 月 7-10 日）；2027 各页于 2026-12-27 再次读取；完整的溯源链（含官方页面尚未说明的事项）见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## 本包适合谁
@@ -31,7 +31,8 @@ camera-ready 以及带 ACM badge、DOI 存档的 artifact。
 
 - **Testing and analysis 是全部 scope，而非一个 track。** ISSTA 面向 *发现、刻画或推理*
   软件行为与缺陷的技术。若一篇论文的核心是新的需求流程或关于开发团队的人因研究，那它其实是
-  披着 ISSTA 外衣的 ICSE/FSE 贡献——请尽早改投。
+  披着 ISSTA 外衣的 ICSE/FSE 贡献——请尽早改投。（2027 年征稿另设“testing 与 analysis
+  过程的实证与用户研究”方向。）
 - **单一主 deadline，但有真实的第二阶段。** ISSTA 2027 只开一个 research-paper deadline
   （强制摘要 2027 年 1 月 8 日，全文 2027 年 1 月 11 日，AoE）；首轮结果为 Accept、
   **Major Revision** 或 Reject，Major-Revision 论文有四周时间、在固定的后续 deadline
@@ -99,6 +100,6 @@ camera-ready 以及带 ACM badge、DOI 存档的 artifact。
 - 本包中的 ISSTA 2027 事实是当届锚点，而非永久规则——deadline 数量、页数、评审阶段、badge
   集合与评审标准都在各届之间变过。
 - 每年核验当前 artifact-evaluation 征稿；badge 名称与存档要求都是 cycle-specific（截至
-  2026-11-24，ISSTA 2027 的 AE 征集尚未发布）。
+  2026-12-27，ISSTA 2027 的 AE 征集尚未发布）。
 - 确认当前 venue：ISSTA 2027 在新加坡（2027 年 9 月 7-10 日）；ISSTA 2026 曾与 SPLASH 合办于
   Oakland, California（2026 年 10 月 4-9 日）。

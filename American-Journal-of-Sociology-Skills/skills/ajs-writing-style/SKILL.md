@@ -5,10 +5,10 @@ description: Use when shaping the prose, structure, and citations of an American
 
 # Writing & House Style (ajs-writing-style)
 
-AJS uses its **own author-date house style** — documented in the AJS Manuscript Preparation pages and
+AJS uses its **own author-date house style** — documented in the AJS Instructions for Authors and
 Formatting PDF — **not** the ASA Style Guide that ASA journals (e.g., ASR) require. This is a frequent,
 avoidable mistake. Beyond mechanics, AJS prose should be **theoretically ambitious and legible to a
-generalist sociologist**. Verify current style details on the live prep pages before submission.
+generalist sociologist**. Verify current style details in the live Instructions before submission.
 
 ## When to trigger
 
@@ -17,10 +17,10 @@ generalist sociologist**. Verify current style details on the live prep pages be
 - A reader said the writing was "for specialists only," "buried the contribution," or "mis-styled"
 - Converting a draft formatted in ASA or another style into AJS house style
 
-## AJS house-style mechanics (verify on the live prep pages / PDF)
+## AJS house-style mechanics (verify in the live Instructions / PDF)
 
-- **In-text citation:** **author-date**, name + year in parentheses; **"et al." for three or more
-  authors**. (This is AJS's own format — confirm forms against the live pages; it is *not* the ASA
+- **In-text citation:** **author-date**, name + year in parentheses; **three authors in
+  full at first mention, then "et al."; "et al." throughout for four or more**. (This is AJS's own format — confirm forms against the live pages; it is *not* the ASA
   Style Guide.)
 - **Notes:** an **acknowledgment note on the cover sheet marked with an asterisk**; **substantive
   notes start at "1"** in the text; **footnotes or endnotes are both acceptable**.
@@ -28,7 +28,8 @@ generalist sociologist**. Verify current style details on the live prep pages be
   title, periodical title, volume, and inclusive pages.
 - **Manuscript format:** **serif typeface (e.g., Times Roman) ≥11 pt (preferably 12), double-spaced,
   ≥1-inch margins**.
-- **Sections order (post-text):** notes, references, tables, figures, appendices — in that order.
+- **Sections order:** abstract, text, references, notes (if endnotes), tables, figures — in that order
+  (Instructions for Authors, checked 2026-12-28).
 
 ## Write for the discipline (AJS voice)
 
@@ -84,4 +85,4 @@ Illustrative: an ethnographic draft opens with four pages of site description be
 ## Supplementary resources
 
 - [`../../resources/external_tools.md`](../../resources/external_tools.md) — reference managers and AJS CSL style
-- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — AJS house-style and manuscript-preparation pages
+- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — AJS house style and Instructions for Authors

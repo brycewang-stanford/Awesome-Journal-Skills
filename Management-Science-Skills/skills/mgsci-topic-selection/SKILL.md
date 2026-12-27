@@ -33,7 +33,7 @@ A large share of submissions are desk-rejected as better suited elsewhere. Befor
 | Quantitative-marketing models of consumer/firm behavior          | **Marketing Science**                   |
 | Broad, decision-relevant insight that travels across departments | **Management Science**                  |
 
-Management Science wants the **managerial-science** angle: rigor in service of a decision insight that is not confined to one application area. Ambiguous-fit papers spanning departments are discussed across the editorial team — make the intended Department and the cross-department payoff explicit in the cover letter.
+Management Science wants the **managerial-science** angle: rigor in service of a decision insight that is not confined to one application area. If the preferred Department Editor thinks another would suit the paper better, it may be reassigned — make the intended Department and the cross-department payoff explicit in the cover letter.
 
 ## Anti-patterns
 
@@ -49,7 +49,7 @@ Management Science wants the **managerial-science** angle: rigor in service of a
 |---|---|---|
 | New column-generation scheme for crew scheduling, runtime gains only | Operations Research | Method-first; managerial lever is thin |
 | Field experiment on how delivery-time promises shift cart abandonment | Marketing Science | A marketing-mix decision owns it |
-| Analytical model of how a platform sets commission to balance two sides | Management Science (Business Strategy/OM) | Cross-department decision model with managerial payoff |
+| Analytical model of how a platform sets commission to balance two sides | Management Science (Market Design, Platform, and Demand Analytics) | Cross-department decision model with managerial payoff |
 | Inventory heuristic tested only in simulation, no decision insight | Re-scope or Operations Research | No empirical leverage and no managerial consequence |
 
 The Management Science call is rarely "is it good?" — it is "does a generalizable decision insight travel across at least one Department boundary?" If the answer is no, a sister INFORMS journal usually owns the contribution more directly, and targeting Management Science only for prestige invites a desk reject.

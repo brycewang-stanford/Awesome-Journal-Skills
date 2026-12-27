@@ -1,13 +1,13 @@
 ---
 name: focs-review-process
-description: Use when reasoning about how a FOCS (IEEE Symposium on Foundations of Computer Science) submission is evaluated — the TCMF-sponsored program committee, subreferee delegation, double-blind norms the venue adopted years before STOC, the summer decision arc, and what each outcome means for a theory paper.
+description: Use when reasoning about how a FOCS (IEEE Symposium on Foundations of Computer Science) submission is evaluated — the TCMF-sponsored program committee, subreferee delegation, double-blind norms the venue adopted before STOC, the summer decision arc, and what each outcome means for a theory paper.
 ---
 
 # FOCS Review Process
 
 FOCS reviewing is run by a program committee assembled per edition under IEEE
 Computer Society TCMF sponsorship — for FOCS 2026, chaired by Sanjeev Khanna
-with co-chair Sepehr Assadi (CFP checked 2026-07-08, re-read 2026-11-24). There is no standing editorial board and no
+with co-chair Sepehr Assadi (CFP checked 2026-07-08, re-read 2026-12-27). There is no standing editorial board and no
 multi-year continuity of policy: each cycle's CFP is the constitution, and
 each PC interprets it once. This skill models the pipeline so authors can
 predict it rather than be surprised by it.
@@ -22,15 +22,15 @@ predict it rather than be surprised by it.
 | Committee discussion | Full PC (online and/or meeting) | Papers argued comparatively across all of TCS; the champion model dominates — someone must *want* your paper in |
 | Decision | PC | Notification for 2026: July 3, 2026 (offline discussion May 21 – June 16, Zoom meetings June 17–19, per the PC chairs' report) |
 
-No author-response round appears in the FOCS 2026 CFP, and none is
-traditional at this venue (whether any PC-initiated clarification contact
-occurs in 2026: 待核实). The practical consequence is architectural: your
+No author-response round appears in the FOCS 2023–2026 CFPs; [FOCS 2022](https://focs2022.eecs.berkeley.edu/cfp.html)
+did have a rebuttal. Neither the 2026 CFP nor the PC chairs' timeline mentions a
+clarification round (read 2026-12-27). The practical consequence is architectural: your
 submission is your entire side of the conversation (`focs-author-response`).
 
 ## What the committee optimizes
 
-A flagship theory PC comparing ~85% of submissions for rejection converges on
-three questions:
+A flagship theory PC that rejects about three in four submissions (FOCS 2026
+accepted 25.85%) converges on three questions:
 
 1. **Is it correct?** Verified by depth readers on the proofs that matter;
    papers with one delicate lemma and a clean overview get that lemma read
@@ -45,14 +45,16 @@ three questions:
 
 ## Double-blind, the FOCS way
 
-FOCS moved to double-blind years before its ACM sibling — the 2023, 2024,
-2025, and 2026 CFPs all mandate it (first double-blind edition: 待核实), with
+FOCS moved to double-blind before its ACM sibling: [FOCS 2022](https://focs2022.eecs.berkeley.edu/cfp.html)
+began the current run (the 2020 and 2021 CFPs asked for author names), and the 2023–2026
+CFPs all mandate it. The [STOC 2024](https://acm-stoc.org/stoc2024/stoc2024-cfp.html), 2025 and 2026 CFPs
+also required it, but [STOC 2027](https://acm-stoc.org/stoc2027/stoc2027-cfp.html) dropped it. The CFPs carry
 consistent purpose language: enabling an unbiased initial judgment, while
 accepting that determined identification (e.g., via the arXiv full version)
 remains possible. Implications for authors:
 
-- Reviewers are instructed not to hold public preprints against anonymity;
-  keep posting to arXiv/ECCC.
+- The CFP lets authors post drafts, submit to arXiv, and give talks as they
+  normally would; keep posting to arXiv/ECCC.
 - The bar is on *your* prose and metadata, not on the world's knowledge
   (`focs-submission` has the sweep).
 - Subreferees also receive anonymized papers; a "who else could have proved
@@ -88,13 +90,13 @@ The venue's rhythm gives every rejected FOCS paper an immediate second life:
 the STOC deadline arrives in autumn, SODA and ITCS deadlines cluster nearby,
 and the arXiv version keeps the result claimable throughout. A FOCS rejection
 delays a strong theory result by months, not years — plan accordingly rather
-than appealing, since no formal appeals process exists at this venue (any
+than appealing, since the CFP describes no appeals process (any
 genuine procedural irregularity goes to the PC chair, once, politely).
 
 ## Reading the reviews you eventually receive
 
 Whether reviews accompany the decision, and in what depth, varies by cycle
-(2026 practice: 待核实). When they arrive, decode them by reviewer role
+(the 2026 CFP does not say, read 2026-12-27). When they arrive, decode them by reviewer role
 rather than by score:
 
 - A **breadth review** that misstates your result is data about your first
@@ -113,5 +115,6 @@ rather than by score:
   (686 received, 13 withdrawn), 25.85%; do not quote a rate for any other
   year without a per-year source.
 - Award decisions (Best Paper, Machtey Award for best student paper) are made
-  by the PC from the accepted pool; nothing in the submission process asks
-  you to apply — eligibility hygiene is covered in `focs-camera-ready`.
+  by the PC from the accepted pool; every submission is eligible for
+  Best Paper, but Machtey eligibility (all authors full-time students) "should be indicated at
+  the time of submission" ([2026 CFP](https://focs.computer.org/2026/call-for-papers-2/)) — eligibility hygiene is covered in `focs-camera-ready`.

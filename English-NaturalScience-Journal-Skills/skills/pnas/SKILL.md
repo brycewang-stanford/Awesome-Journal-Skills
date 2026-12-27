@@ -29,7 +29,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Method & evidence bar
 
 - Methods must be complete and reproducible; PNAS requires a detailed Materials and Methods section (or equivalent) sufficient for independent replication.
-- Data and code availability: PNAS requires explicit statements; deposition in recognized repositories is expected for genomic, structural, and large-scale quantitative data.
+- Data and code availability: PNAS requires materials, data, code, and scripts in a public repository upon publication; data sharing plans are due at submission and any restrictions must be noted then.
 - Statistical reporting must include effect sizes, confidence intervals, and sample sizes; bare p-values are insufficient.
 - For biological studies: reproducibility across replicates, appropriate controls, and clear statement of n throughout.
 - For human-participant studies: ethics, consent, and registration are required; reporting-guideline compliance (CONSORT, STROBE, PRISMA) is expected.
@@ -47,15 +47,16 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Official author guidelines: https://www.pnas.org/author-center/submitting-your-manuscript (depth-pack source map verified 2026-11-23, through search renderings because pnas.org refuses automated reads, plus the official manuscript template read in full).
-- Verified essentials, as of that date:
+- Official author guidelines: https://www.pnas.org/author-center/submitting-your-manuscript (depth-pack source map re-verified 2026-12-27 from archive copies, this page as captured 2026-06-17, because pnas.org refuses automated reads; the official manuscript template was read in full 2026-11-23).
+- Verified essentials, as of those dates:
   - Research Report: 6 pages preferred, 12 maximum; a 6-page article is about 4,000 words, 50 references, and 4 medium-size figures or tables.
   - Abstract at most 250 words; Significance Statement 50 to 120 words; three to five keywords; a major and minor Classification.
-  - Author Contributions and a Competing Interest Statement on the title page. At least two independent expert reviewers; whether review is single- or double-anonymized was not verified.
-  - Two tracks: Direct Submission (editor assigned by PNAS) and Contributed Submission (an NAS member communicates their own paper and arranges its review).
-  - Publication charges could not be re-read; check https://www.pnas.org/author-center/publication-charges.
-- From a 2026-12-27 search rendering of the author page: Brief Reports run to 3 pages (about 1,600 words, 15 references), use Direct Submission only, and are published open access; Letters are limited to 500 words. A second check could not reopen that page, so treat both as unconfirmed until you see the live page.
+  - Author Contributions and a Competing Interest Statement on the title page. At least two independent expert reviewers; Direct Submissions are single-anonymous, Contributed ones have open review with named reviewers (https://www.pnas.org/author-center/editorial-and-journal-policies).
+  - Two tracks: Direct Submission (editor assigned by PNAS) and Contributed Submission (an NAS member submits their own paper and names at least two experts who have agreed to review it; the PNAS Editorial Office runs the review; two per member per year).
+  - Publication charges for 2026: USD 3,025 for delayed open access; USD 6,075 for immediate open access (USD 5,575 with a site license); Brief Reports USD 2,600. Charges are set by volume, so re-check https://www.pnas.org/author-center/publication-charges.
+  - Brief Reports run to 3 pages (about 1,600 words, 15 references), use Direct Submission only, and are published open access; Letters are limited to 500 words.
 - For the full workflow install `pnas-skills` (the PNAS-Skills pack).
+- Look-alike site: the [Hijacked Journal Checker](https://docs.google.com/spreadsheets/d/1ak985WGOgGbJRJbZFanoktAN_UFeExpE/) lists `www.pnas.co.uk/index.php/pnas` as a hijacked version of PNAS (read 2026-12-28). Submit only through https://www.pnas.org/.
 - Re-check data/code/materials availability requirements, repository expectations (GenBank, PDB, GEO, etc.).
 - Re-check ethics/consent/registration requirements, competing-interests disclosure, funding statement, and AI-use disclosure policy.
 - Re-check SI formatting requirements and whether certain content categories must appear in main text vs. SI.

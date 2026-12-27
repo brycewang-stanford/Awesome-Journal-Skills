@@ -26,7 +26,7 @@ Pick the row whose **method × question** is closest to yours, then study how th
 *credible* result answer a *general-interest* economic question — the EER bar
 (see [`../../skills/eer-topic-selection/SKILL.md`](../../skills/eer-topic-selection/SKILL.md) and
 [`../../skills/eer-writing-style/SKILL.md`](../../skills/eer-writing-style/SKILL.md)). For each, ask the
-self-check before claiming your paper is "EER-shaped." Remember EER's house norm: report **standard errors /
+self-check before claiming your paper is "EER-shaped." Remember the discipline norm: report **standard errors /
 confidence intervals**, and let the magnitude carry the result
 ([`../../skills/eer-tables-figures/SKILL.md`](../../skills/eer-tables-figures/SKILL.md)).
 

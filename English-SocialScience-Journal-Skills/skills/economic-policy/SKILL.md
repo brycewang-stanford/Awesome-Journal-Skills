@@ -50,7 +50,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
   - Open (non-anonymized) peer review: evaluation by the Editorial Board, then two invited discussants who act as referees; the journal's own site also mentions external referees. Do not anonymize the file.
   - Data sets, programs, a full source list and replication information are required for accepted papers, and the journal replicates results before publication; authors who cannot share data must give the editors a reason and explain how to obtain access.
   - Funding is named in the manuscript; all authors disclose potential conflicts; AI use is disclosed in the cover letter and in the Methods or Acknowledgements; figures need alt text.
-  - First drafts are typically due 8-12 weeks after the invitation, and the paper is embargoed until its conference presentation: do not post a working draft.
+  - First drafts are typically due 8-12 weeks after the invitation, and the paper is embargoed until its conference presentation: do not circulate or post a working draft before then (https://economic-policy.org/author-faq/, read 2026-12-28).
   - No page or colour charges; open access is optional and paid unless an institutional agreement covers it.
 - Not stated publicly: length, abstract, keyword or JEL rules. Invited authors receive a template.
 - For the full workflow install `economic-policy-skills`.

@@ -14,7 +14,7 @@ description: Use when a Quarterly Journal of Economics (QJE) decision letter arr
 
 ## QJE reality: few rounds, high stakes
 
-At an unconditional acceptance rate of only **~1-4%**, an R&R from one of QJE's five Editors is a rare and valuable signal — treat it as a near-final opportunity and address everything substantive in this round rather than negotiating across many. The **handling Editor's letter is the contract**: at QJE a single Editor (not a co-editor + AE layer) owns the decision, so that letter tells you which referee points are binding and which are optional. Read it first and let it set priorities.
+At an unconditional acceptance rate of only **~1-4%**, an R&R from one of QJE's five Editors is a rare and valuable signal — treat it as a near-final opportunity and address everything substantive in this round rather than negotiating across many. The **handling Editor's letter is the contract**: it tells you which referee points are binding and which are optional. Read it first and let it set priorities.
 
 ## Triage protocol
 

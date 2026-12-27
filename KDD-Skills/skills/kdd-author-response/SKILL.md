@@ -1,6 +1,6 @@
 ---
 name: kdd-author-response
-description: Use when drafting KDD rebuttals on OpenReview, where authors answer each review under a no-hyperlink rule, cannot upload revisions, and write for the area chair who recommends Accept, Reject, or Resubmit. Covers evidence-anchoring without links, per-reviewer triage, and turning a likely Resubmit into next-cycle material at ACM SIGKDD.
+description: Use when drafting KDD rebuttals on OpenReview, where authors answer each review under a no-hyperlink rule, cannot share a new repository after the deadline, and write for the area chair who recommends Accept, Reject, or Resubmit. Covers evidence-anchoring without links, per-reviewer triage, and turning a likely Resubmit into next-cycle material at ACM SIGKDD.
 ---
 
 # KDD Author Response
@@ -15,7 +15,7 @@ length limits are not in the CFPs, so confirm them on OpenReview before drafting
 
 ## The no-links constraint
 
-KDD 2027 (as in 2026) forbids hyperlinks in rebuttals and discussion, and nothing can be
+KDD 2027 (as in 2026) forbids hyperlinks in rebuttals and discussion, so a repository cannot be
 shared with reviewers after the deadline. Practical consequences:
 
 - You cannot introduce a new repository, demo, or anonymous site now. The only
@@ -110,7 +110,8 @@ submitted evidence or a bounded commitment.
   capacity when reviews are announced, not when they arrive (`kdd-workflow`).
 - One author owns tone-consistency across all responses; reviewers compare notes in
   discussion, and contradictory answers to R1 and R3 are visible to the AC.
-- Character/word limits per response box vary by cycle (待核实) — measure before
+- The KDD 2027 Cycle 2 calls state no character or word limit (read 2026-12-28), and the
+  OpenReview form is not public before the window opens. Read the limit in the form before
   writing, since cutting a finished response degrades it more than planning short.
 - After submitting responses, monitor the forum if the cycle allows follow-up
   discussion; an unanswered reviewer follow-up in the closing days reads as

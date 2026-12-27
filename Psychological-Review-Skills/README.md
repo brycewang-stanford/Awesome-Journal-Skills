@@ -13,9 +13,9 @@ English | [简体中文](README.zh-CN.md)
 
 Agent skill stack for manuscripts targeted at **Psychological Review** — the American Psychological Association's (APA) flagship journal for **theoretical contributions** in scientific psychology. Psychological Review publishes new theoretical frameworks, formal/mathematical/computational **models**, and major theoretical syntheses across cognition, perception, learning, development, social psychology, and neuroscience. It does **not** publish primary empirical reports — data appear only to *motivate* or *constrain* theory.
 
-This repository is opinionated. It is **not** a generic psychology-writing toolbox and it is **not** an empirical-psychology stack. It is a **Psychological Review-specific, theory-building** stack covering theory-fit screening, theoretical-problem framing, formal/conceptual model construction, conversation positioning against rival models, deriving and confronting predictions, scope and boundary conditions (including identifiability), model diagrams and simulation-of-behavior exhibits, contribution differentiation, APA house style, and masked review via Editorial Manager.
+This repository is opinionated. It is **not** a generic psychology-writing toolbox and it is **not** an empirical-psychology stack. It is a **Psychological Review-specific, theory-building** stack covering theory-fit screening, theoretical-problem framing, formal/conceptual model construction, conversation positioning against rival models, deriving and confronting predictions, scope and boundary conditions (including identifiability), model diagrams and simulation-of-behavior exhibits, contribution differentiation, APA house style, and open-by-default (optionally masked) review via Editorial Manager.
 
-**Official basis checked 2026-06** (verify volatile specifics on the official APA page; 检索于 2026-06；以官网为准).
+**Official basis first checked 2026-06; submission rules re-verified 2026-11-24 and 2026-12-28** (verify volatile specifics on the official APA page; 以官网为准).
 
 ---
 
@@ -33,7 +33,7 @@ Psychological Review imposes constraints that differ materially from empirical p
 | Scope                     | Stated boundaries + (formal) **identifiability**               | "Explains everything" reads as unfalsifiable                 |
 | Figures                   | Model diagrams + simulation-of-model-behavior plots            | No experiment figures — every box a construct, every curve a simulation |
 | Contribution              | Differentiated "before → after" over a prior model            | A relabel or a better fit is a desk-reject signal            |
-| Computational models      | Share the author's **own model code**                          | Not a shared empirical-analysis kit; there is no dataset to deposit |
+| Computational models      | Share the author's **own model code**                          | Not a shared empirical-analysis kit; state whether the simulation/analysis code is in a trusted repository |
 | Review                    | Open (unmasked) by default, masked on request; multi-round (Editorial Manager) | Reviewers are usually the rival modelers themselves          |
 
 Generic "scientific writing" or empirical-psychology skill packs do not address these constraints.

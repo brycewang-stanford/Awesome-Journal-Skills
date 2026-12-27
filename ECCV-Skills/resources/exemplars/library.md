@@ -110,8 +110,9 @@ Each entry ends with a self-check question.
 ## Omitted for lack of clean ECCV verification (do not attribute without checking)
 
 - **Carion et al., "End-to-End Object Detection with Transformers" (DETR)** —
-  widely cited as ECCV 2020, but its Springer record was not cleanly confirmed in
-  this verification pass. 待核实 before attributing; do not cite venue from memory.
+  confirmed as **ECCV 2020** on 2026-12-27: [ECVA's papers portal](https://www.ecva.net/papers.php)
+  lists it with the Springer DOI 10.1007/978-3-030-58452-8_13. It has no row above only
+  because the paper itself was not read for this library.
 - **He, Zhang, Ren & Sun, "Deep Residual Learning" (ResNet)** — **CVPR 2016**,
   not ECCV. (The related "Identity Mappings" paper is reputedly ECCV 2016 —
   verify on SpringerLink before using it.)

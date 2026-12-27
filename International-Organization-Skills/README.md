@@ -45,7 +45,7 @@ IO's center of gravity differs from a discipline-wide flagship or a generalist f
 | Submission files      | **Abstract, word count, acknowledgments submitted separately**                 | They are not buried inside the manuscript                        |
 | **Transparency**      | **Data/code at conditional acceptance; IO staff verify results + proofs before final acceptance** | Engineer a re-runnable package + checkable proofs from day one |
 
-Volatile specifics (current editors and term, exact abstract cap, fee/APC, policy wording, article
+Volatile specifics (current editors and term, fee/APC, policy wording, article
 types) change — items not directly confirmed are flagged in
 [`resources/official-source-map.md`](resources/official-source-map.md). **Verify on the official page.**
 
@@ -58,7 +58,7 @@ instruments, and experimental protocols are due then**. At
 quantitative results and verify the proofs of formal models**, and editors **do not issue final
 acceptance until all results of all reported analyses are confirmed.** On final acceptance, materials go
 to the **IO Dataverse on Harvard Dataverse** (with a **DOI** cited in the article), a **Data
-Availability Statement** appears before the references, and qualitative work is **strongly encouraged**
+Availability Statement** appears before the references, and qualitative work is **encouraged**
 to deposit at the **Qualitative Data Repository (QDR)**.
 
 ### How IO differs from APSR / AJPS / JOP
@@ -172,7 +172,7 @@ unscripted analysis or a hand-waved proof cannot be repaired under deadline.
 
 - It does not write a submittable manuscript for you
 - It does not simulate any specific editor's or reviewer's taste
-- It does not assert volatile metadata (current editors and term, exact abstract cap, fee/APC, policy wording, article types) — verify on the official page; unverified items are flagged in the source map
+- It does not keep volatile metadata current for you (editors and term, fee/APC, policy wording, article types) — the source map dates each fact and flags unverified items; verify on the official page
 - It does not run or pass IO's verification for you — IO staff re-run your results and check your proofs; this pack only prepares a re-runnable package and a checkable proof appendix
 - It does not decide whether your question is genuinely an international-relations contribution — that is the researcher's call
 

@@ -19,9 +19,10 @@ genuine gap can sink an otherwise strong paper — this is the most common rejec
 here, in contrast to applied siblings (AER / QJE / JPE / REStud) where a credible empirical
 narrative can carry the day. Plan around the **45-page** main-text limit (incl. references
 and appendices): the body conveys the theorem, its interpretation, and the architecture of
-the proof, while the **complete, formal proofs live in the Supplemental Material** (the
-≤25-page Supplemental Appendix or the unrestricted online Supplemental Material), which does
-not count against the body's page budget. "Proof omitted to save space" is not acceptable —
+the proof, while the **complete, formal proofs of the main results go in the in-paper appendix**,
+which counts toward the 45 pages. The paper with its appendices must be **self-contained**; the
+≤25-page supplemental appendix is only for "non-essential additional results and robustness
+analyses" ([instructions](https://www.econometricsociety.org/publications/econometrica/information-authors/instructions-submitting-articles)). "Proof omitted to save space" is not acceptable —
 the proof must exist somewhere complete.
 
 ## Structure: definitions → assumptions → theorems → proofs
@@ -34,10 +35,11 @@ Organize the formal content in this order, with consistent theorem numbering:
    separately from those invoked only for specific results.
 3. **Theorems / Propositions / Lemmas** — the headline result first or clearly flagged;
    supporting lemmas factored out so the main proof reads cleanly.
-4. **Proofs** — in-text for short proofs; the **full proof in the Supplemental Material**
-   (Econometrica's term for the online appendix; ≤25-page Supplemental Appendix or
-   unrestricted online Supplemental Material) when length would break the exposition or
-   exceed the 45-page body cap. Either way the proof must be complete and self-contained.
+4. **Proofs** — in-text for short proofs; the **full proof in the in-paper appendix** when
+   length would break the exposition. Only proofs of secondary results that the main paper does
+   not depend on belong in the ≤25-page supplemental appendix. Either way the proof must be
+   complete and self-contained. If the main proofs do not fit in 45 pages, ask the Editor by
+   email before submitting.
 
 ## Stating the theorem
 
@@ -81,7 +83,7 @@ every step. Flag the genuinely novel step — referees want to see where the wor
 - [ ] Every object in the theorem is defined before use
 - [ ] Assumptions numbered; each is used at an identifiable step; none redundant
 - [ ] Theorem statement is self-contained and precisely mathematical
-- [ ] Proof complete — no "easy to see," no skipped step; full version in Supplemental Material if long
+- [ ] Proof complete — no "easy to see," no skipped step; full version in the in-paper appendix if long
 - [ ] The novel / hard step is flagged and given full detail
 - [ ] Regularity conditions invoked in the proof all appear as stated assumptions
 - [ ] Generality audited: assumptions minimal; result not secretly an example
@@ -105,6 +107,6 @@ every step. Flag the genuinely novel step — referees want to see where the wor
 【Hard step】...
 【Assumptions audit】all used? [yes/no — list unused]; minimal? [...]
 【Generality】largest class: ...; excluded edge cases: ...
-【Full proof location】in-text / Supplemental Material §...
+【Full proof location】in-text / appendix §... (Supplemental Material only for secondary results)
 【Next step】ecta-robustness
 ```

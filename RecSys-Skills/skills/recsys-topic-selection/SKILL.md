@@ -47,7 +47,7 @@ AoE). The other tracks below are as RecSys 2026 ran them; confirm that 2027 repe
   evidence.
 - Main short paper (4 pages): one focused contribution — a novel idea, a targeted finding, or a
   negative result. The 2026 Past-Present-Future type is not in the 2027 Main Track call.
-- Reproducibility: repeating, refuting, or re-scoping prior results; a dataset or framework.
+- Reproducibility: repeating, refuting, or re-scoping prior results.
 - Industry: a deployed system with production constraints and live evidence.
 - Resource / Dataset: a community dataset or software resource with build methodology.
 

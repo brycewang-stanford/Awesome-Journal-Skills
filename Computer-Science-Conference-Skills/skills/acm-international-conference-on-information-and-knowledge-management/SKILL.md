@@ -32,7 +32,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Contribution hook to foreground: the venue-specific contribution bar.
 - Scope vocabulary to use naturally in the abstract and introduction: information retrieval, knowledge management, databases, data mining, and knowledge graphs.
 - Distinctive fingerprint for reviewer calibration: information, retrieval, knowledge, management, databases, data, mining, graphs, venue-specific, contribution, cikmconference.
-- Official anchor: https://conferences.cs.umbc.edu/cikm/ (series page; `www.cikmconference.org` did not answer on 2026-12-27). Each edition has its own host site. Quote annual rules only after opening that source and the current-year CFP/author kit.
+- Official anchor: https://conferences.cs.umbc.edu/cikm/ (series page; http://www.cikmconference.org/ carries the same text, but its https address fails, checked 2026-12-28). Each edition has its own host site. Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
 
@@ -66,7 +66,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 ## Official-cycle checklist
 
 - Official full-paper call, CIKM 2026 (35th edition, Rome, November 7-11, 2026; latest published call): https://cikm2026.diag.uniroma1.it/full-research-papers/ (read for the CIKM depth pack, whose source map was verified 2026-11-24).
-- Edition status: CIKM 2026 has met. The series page (re-read 2026-12-27) names Sydney, Australia for CIKM 2027. An event-organizer holding page, https://cikm2027.org/ (read 2026-12-27), gives 1-5 November 2027 at the International Convention Centre Sydney; the series page does not link to it, so treat those dates as provisional. No 2027 call, deadlines or tracks were found.
+- Edition status: CIKM 2026 has met. The series page (re-read 2026-12-27) names Sydney, Australia for CIKM 2027. The dates are not settled: the event organizer's holding page, https://cikm2027.org/, gives 1-5 November 2027 at the International Convention Centre Sydney, while sponsor [ACM SIGWEB's calendar](https://www.sigweb.org/conference/36th-acm-international-conference-on-information-and-knowledge-management-cikm/) gives October 25-29, 2027 (both read 2026-12-28). No 2027 call, deadlines or tracks were found.
 - Verified essentials, CIKM 2026, as of 2026-11-24:
   - Full Research: at most 10 pages including appendices, plus up to 2 reference-only pages. Short 4, Applied 7, Resource 4, Demo 4 pages, appendices included, with references and the GenAI disclosure section not counted.
   - Full and Short tracks are double-blind; Applied, Resource and Demo are single-blind (authors named). The published schedule has no author-response step.

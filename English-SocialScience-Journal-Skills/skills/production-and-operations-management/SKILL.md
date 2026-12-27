@@ -35,7 +35,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Structure & house style
 
 - The introduction frames the operations problem, states the contribution and method early, and situates the paper in the OM literature.
-- Analytical papers lead with structure and intuition; proofs and extensions that do not fit the page limit go to a separate file designated as the E-Companion.
+- Analytical papers lead with structure and intuition; proofs and extensions that do not fit the page limit go to a separate file titled "E-Companion".
 - Empirical papers report and interpret operational magnitudes, not only significance.
 - POM is run by departments: the paper goes to a Department Editor, so frame it for the right one. Papers sent to the department for topics not covered elsewhere must explain in the cover letter why they fit the journal but no other department.
 
@@ -45,12 +45,13 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Official author guidelines: https://www.poms.org/journal/author_instructions (read 2026-12-27). Departments: https://www.poms.org/journal/review_board/.
 - Verified essentials, as of that date:
   - Double-blind review; submit through ScholarOne to an appropriate Department Editor.
-  - At most 32 pages for original and revised manuscripts, including abstract, tables, figures, appendices, and references (1.5 spacing, 11-point font, 1-inch margins); the E-Companion is a separate file with no page limit.
+  - At most 32 pages for original and revised manuscripts, including abstract, tables, figures, appendices, and references (1.5 spacing, 11-point font, 1-inch margins); the E-Companion is a separate file, uploaded under the "Supplementary File" designation, with no page limit.
   - Title of at most 25 words; abstract of at most 350 words with no formulas, references, or abbreviations; 1 to 6 keywords.
   - The cover letter must outline closely related prior work, including papers on the same data, and disclose any prior rejection by a POM department; a rejected paper may not be resubmitted to any department unless the decision letter allowed it. No submission fee is stated on the POMS pages.
   - From January 1, 2027, no author may be on more than 3 original submissions in a calendar year, and every author needs an institutional email address (exceptions through the Editor-in-Chief).
+  - Subscription publication is free; optional open access costs US$4,170 on Sage's [2026 price list](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx) (archive snapshot of 2026-01-06).
 - For the full workflow install `pom-skills`.
-- Not verified: the SAGE copy of the instructions (refuses automated reads), the open-access charge, and any data/code policy.
+- The SAGE [author-instructions page](https://journals.sagepub.com/author-instructions/pao) only links to the POMS instructions (archive snapshot of 2025-05-20). Not verified: any data/code policy.
 - Re-check the department list, the page limit, the ethics policy, and the shared AI policy linked from the author instructions.
 - If the live official instructions conflict with this skill, the official instructions win.
 

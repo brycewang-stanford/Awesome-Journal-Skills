@@ -75,7 +75,7 @@ Not every referee request improves the paper, and a JIMF editor respects a reaso
 
 ## Managing the revision timeline and scope creep
 
-Major revisions at field journals can accumulate requests across rounds. Protect the paper's coherence: implement the must-do changes fully, batch the should-do changes so they do not fragment the argument, and resist letting each round add a section that dilutes the contribution. If two rounds of referee requests are pulling the paper toward a different question, raise it with the editor rather than silently complying — a coherent paper that answers the editor's core concern beats an incoherent one that answers every sentence.
+JIMF gives at most six months for a major revision and three months for a minor one; after that the paper counts as a resubmission (journal home archived 2025-08-25; follow the date in your letter). Major revisions at field journals can accumulate requests across rounds. Protect the paper's coherence: implement the must-do changes fully, batch the should-do changes so they do not fragment the argument, and resist letting each round add a section that dilutes the contribution. If two rounds of referee requests are pulling the paper toward a different question, raise it with the editor rather than silently complying — a coherent paper that answers the editor's core concern beats an incoherent one that answers every sentence.
 
 ## Output format
 

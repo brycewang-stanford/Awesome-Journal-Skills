@@ -35,8 +35,8 @@ Run these in order; each is a distinct failure surface, not a restatement of the
 4. **Evidence pass.** Confirm hardware, task distribution, trial counts, reset procedure,
    success criteria, failure cases, and any sim-to-real gap are inspectable in the body,
    since IROS has no supplementary PDF to hide them in.
-5. **Timing pass.** Convert every deadline to your local zone from the CFP's stated zone
-   (do not assume AoE), and note that the video and camera-ready deadlines are offset from
+5. **Timing pass.** Convert every deadline to your local zone from the stated zone (do not
+   assume AoE; the 2026 pages give one only for the video, 23:59 PST), and note that the video and camera-ready deadlines are offset from
    the paper deadline.
 
 ## Do not infer

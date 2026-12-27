@@ -23,7 +23,7 @@ direct fetches of `2027.eacl.org`, `aclrollingreview.org`, and `dblp.org`, so
 those pages were read through search-engine renderings of exact official URLs
 and cross-checked against the ACL Anthology and the ACL Member Portal; on
 2026-12-27 the EACL 2027 and ARR pages were re-read by direct fetch. The full
-source trail, access methods, and every item still marked 待核实 are in
+source trail, access methods, and what the official pages leave unstated are in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## What makes an EACL submission different
@@ -54,7 +54,8 @@ source trail, access methods, and every item still marked 待核实 are in
   Limitations section is explicitly protected, not penalized.
 - **Two archival tiers.** Findings of ACL: EACL is a real, Anthology-published
   outcome decided on committed papers together with the main track. The EACL
-  2027 call does not say whether consideration is automatic (待核实).
+  2027 call does not mention Findings, but the chairs sorted every valid committed
+  paper into Main, Findings or Reject; no page read mentions an opt-in.
 - **Open access, but presenting costs money.** Accepted papers land in the ACL
   Anthology under CC BY 4.0 (post-2016 material) with no publication charge. A
   presented EACL 2027 paper needs a conference registration plus a paper
@@ -97,14 +98,14 @@ source trail, access methods, and every item still marked 待核实 are in
   backward planning, the rebuttal window, the commitment decision, paper
   registration, and camera-ready through Anthology publication.
 - `eacl-topic-selection` - route between EACL, ACL, EMNLP, NAACL, AACL, TACL,
-  Computational Linguistics, LREC-COLING, COLM, and ML venues; choose long
+  Computational Linguistics, LREC/COLING, COLM, and ML venues; choose long
   versus short; weigh the Findings scenario and the last-cycle constraint.
 
 ## Resources
 
 | Path | Contents |
 | --- | --- |
-| `resources/official-source-map.md` | Verified sources with URLs, access dates, the gateway access-method note, and 待核实 items |
+| `resources/official-source-map.md` | Verified sources with URLs, access dates, the gateway access-method note, and unstated items |
 | `resources/external_tools.md` | Official ARR/OpenReview/EACL/Anthology surfaces plus stage-by-stage author checks |
 | `resources/exemplars/library.md` | Five verified EACL main/Findings exemplars by contribution type, with sibling-venue guards |
 | `resources/worked-examples/01-introduction.md` | Fictional before/after abstract + introduction in EACL house style |
@@ -171,9 +172,9 @@ Its European identity shapes the community and location, and it is a natural
 home for multilingual and lower-resourced-language research, but topical scope
 is not restricted by region.
 
-**What if a fact is marked 待核实?** It could not be pinned through the network
-gateway at build time. Treat it as unknown until you open the official page
-yourself; the source map lists exactly which facts these are.
+**What if the source map says a fact is "not stated"?** The official page was read on
+the given date and is silent. Treat the fact as unknown and ask the program chairs;
+the source map lists exactly which facts these are.
 
 ## Maintenance notes
 

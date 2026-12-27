@@ -13,7 +13,7 @@ description: Use to make a manuscript conform to The RAND Journal of Economics (
 
 ## The RJE Style Guide (verified 2026-06-20)
 
-RJE maintains its own Style Guide (rje.org/styleguide.html), which directs authors to the **Chicago Manual of Style** (the page links to the **18th edition**). Its load-bearing rules:
+RJE maintains its own Style Guide (rje.org/styleguide.html), which directs authors to the **Chicago Manual of Style** (the page links to the **18th edition**). It says its guidelines are for accepted papers only, so following it at submission is optional polish. Its load-bearing rules:
 
 ### Citations and references
 - **In-text:** author-date, **name and year only, no page numbers** — e.g., "(Jones, 1991)" or "Jones (1991)".

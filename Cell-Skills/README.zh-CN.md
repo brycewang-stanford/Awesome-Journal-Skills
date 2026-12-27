@@ -13,7 +13,7 @@
 
 面向 **Cell（Cell Press）** 投稿的 Agent Skill 工具栈——分子与细胞生物学旗舰刊。
 
-本仓库刻意**不通用**。它不是泛化的"科研写作助手"，而是把 Cell 的编辑底线——**一个完整、有机制、由假设驱动的故事**，且需多条独立证据汇聚到同一机制——以及由此衍生的具体规范沉淀成一套方法论：单一叙事主线的 Article、标志性的 **Highlights / eTOC 短文 / 图文摘要（Graphical Abstract）** 三件套、≤150 词的非结构化 **Summary**、含**关键资源表（Key Resources Table）** 与 **Resource Availability** 的 **STAR Methods**、数据/代码存档（**Mendeley Data** 为 Elsevier 默认仓库）、Cell Press **著者-年份**引用体例、以及"以概念性进展开场"的投稿信。
+本仓库刻意**不通用**。它不是泛化的"科研写作助手"，而是把 Cell 的编辑底线——**一个完整、有机制、由假设驱动的故事**，且需多条独立证据汇聚到同一机制——以及由此衍生的具体规范沉淀成一套方法论：单一叙事主线的 Article、标志性的 **Highlights / eTOC 短文 / 图文摘要（Graphical Abstract）** 三件套、≤150 词的非结构化 **Summary**、含**关键资源表（Key Resources Table）** 的 **STAR Methods**、置于正文 Discussion 之后的 **Resource Availability** 一节、数据/代码存档（**Mendeley Data** 为 Elsevier 默认仓库）、Cell Press **上标编号**引用体例、以及"以概念性进展开场"的投稿信。
 
 ---
 
@@ -25,12 +25,12 @@ Cell 的约束维度与领域刊、乃至 Nature/Science 都**显著不同**：
 |-----------|---------------------------------------------------------|--------------------------------------------|
 | 编辑底线     | **完整、有机制的故事** + 多条证据汇聚                          | 单一观察/描述性稿件**多数不送审、直接拒稿**          |
 | 文章结构     | Summary · 引言 · Results · Discussion · **STAR Methods**  | 自由文本的 Methods 段不合体例                     |
-| 标志件      | **Highlights**、**eTOC 短文**、**图文摘要**                | 缺失或薄弱会在各编辑环节吃亏                       |
-| Highlights | 3–4 条，每条 **≤ 85 字符**                                 | 写成整句或超长即不合规                            |
-| Summary（摘要） | 单段、**≤ ~150 词**、点明机制、需量化                    | 长的/结构化摘要不合体例                          |
+| 标志件      | **Highlights**、**eTOC 短文**、**图文摘要**                | 终稿提交时三件均为必交                             |
+| Highlights | 3–4 条，每条 **≤ 85 字符**                                 | 超长即不合规；宜用短语而非整句                    |
+| Summary（摘要） | 单段、**≤ 150 词**、点明机制、需量化                    | 长的/结构化摘要不合体例                          |
 | 方法        | **STAR Methods** + 关键资源表 + Resource Availability     | 试剂须给出来源 + RRID/货号                       |
 | 数据与代码   | 须存档并给登录号/DOI；**Mendeley Data** 默认；三段式声明        | 主数据"按需提供"不被接受                          |
-| 参考文献     | **著者-年份**、**按字母排序**、全作者列出                     | 按出现顺序的编号制（Science）必须转换               |
+| 参考文献     | **上标编号**、**按首次引用顺序排列**、10 位作者以后才用 et al.      | 著者-年份（Cell 2022 年 10 月前的体例）必须转换     |
 | 过度声称     | 拒稿首要原因之一；审稿人要求故事"完整闭环"                      | 结论不得超出证据                                |
 
 通用的"科研写作"Skill 包不会编码这些"按刊定制"的约束。
@@ -85,7 +85,7 @@ cell-summary        （≤150 词 Summary——润色）
         ▼
 cell-highlights     （Highlights + eTOC 短文 + 图文摘要——润色）
         ▼
-cell-citation       （Cell Press 著者-年份体例——润色）
+cell-citation       （Cell Press 上标编号体例——润色）
         ▼
 cell-submission     （投稿信 + 投稿前自检）
         ▼
@@ -103,13 +103,13 @@ cell-rebuttal       （送审之后）
 | `cell-workflow`      | 路由器——决定下一步调用哪个子 skill                              |
 | `cell-fit`           | 初筛过滤：完整机制故事判定；Cell Press 选刊路由                    |
 | `cell-framing`       | 锁定单一叙事主线、陈述式标题                                     |
-| `cell-highlights`    | Highlights（≤85 字符）、eTOC 短文（~50 词）、图文摘要              |
+| `cell-highlights`    | Highlights（≤85 字符）、eTOC 短文（≤50 词）、图文摘要              |
 | `cell-summary`       | ≤150 词非结构化 Summary，点明机制、量化                          |
-| `cell-writing`       | Article 结构；篇幅预算（~45,000 字符）；STAR Methods 位置          |
+| `cell-writing`       | Article 结构；篇幅预算（7,000 词以内，图表 ≤7）；STAR Methods 位置          |
 | `cell-figures`       | 栏宽尺寸（85/114/174 mm）、≥6–7pt 字号、展示原始数据、图像规范      |
 | `cell-star-methods`  | 关键资源表 + Resource Availability（三小节）+ QSA                 |
 | `cell-data`          | 存档（GEO/PDB/PRIDE/Mendeley Data）、登录号、三段式声明            |
-| `cell-citation`      | Cell Press 著者-年份体例、按字母排序、全作者列出                    |
+| `cell-citation`      | Cell Press 上标编号体例、按引用顺序排列、附 DOI                     |
 | `cell-submission`    | 完整投稿前自检清单 + 投稿信模板                                  |
 | `cell-rebuttal`      | 决议分诊、实验优先级、逐条回复                                    |
 
@@ -129,10 +129,10 @@ cell-rebuttal       （送审之后）
 | 标志件     | Highlights + eTOC + 图文摘要    | 一句话总结（Science）/ 总结段（Nature） | 同为 Cell Press 三件套                |
 | 摘要      | **Summary**，≤150 词、非结构化   | Science ≤125 词 + 一句话总结        | 类似的 Cell Press Summary            |
 | 方法      | **STAR Methods** + 关键资源表    | Methods 段 / 补充材料               | 同样使用 STAR Methods                 |
-| 参考文献   | **著者-年份、按字母排序**         | Science：**按出现顺序编号**          | Cell Press 著者-年份                  |
+| 参考文献   | **上标编号、按引用顺序**          | 同为编号制，列表格式不同             | Cell Press 编号制                     |
 | 何时切换    | —                             | 想要最广读者时                       | Molecular Cell（分子机制）/ Cell Reports（不够广）/ CRM（转化） |
 
-> 注意：Cell 用**著者-年份**引用——与 *Science* 的按出现顺序编号**正好相反**。Science 见姊妹包 [Science-Skills](https://github.com/brycewang-stanford/awesome-journal-skills/tree/main/Science-Skills)；Nature 见 [nature-skills](https://github.com/Yuan1z0825/nature-skills)。
+> 注意：Cell 自 2022 年 10 月起用**上标编号**引用；更早的 *Cell* 论文仍是著者-年份。Science 见姊妹包 [Science-Skills](https://github.com/brycewang-stanford/awesome-journal-skills/tree/main/Science-Skills)；Nature 见 [nature-skills](https://github.com/Yuan1z0825/nature-skills)。
 
 ---
 

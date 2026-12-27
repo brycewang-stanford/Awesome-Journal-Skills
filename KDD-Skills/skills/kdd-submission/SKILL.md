@@ -73,7 +73,9 @@ inside the 8 pages (Cycle 2 takes no extended abstracts):
   it or cut it, never squeeze it.
 - Anonymity must survive the appendix and the referenced repository: author names,
   affiliations, acknowledgements, grant numbers, institutional dataset names, and
-  git history are all leak surfaces.
+  git history are all leak surfaces. The Research call does allow naming organizations that
+  provided datasets, hosted experiments, or deployed the solution; do not identify one as your
+  own affiliation.
 - Reference the code/data repository **inside the PDF**: KDD's rebuttal and discussion
   phases forbid hyperlinks, so a repository not cited at submission time is invisible
   to reviewers forever.
@@ -178,7 +180,7 @@ it lists as *not checked* still needs the manual items below.
 
 ```text
 [KDD readiness] Ready / Needs fixes / Not ready
-[Track x cycle] Research|ADS x Cycle 1|Cycle 2 (source: current CFP)
+[Track x cycle] Research|ADS|D&B|AI4Sciences x Cycle 1|Cycle 2 (source: current CFP)
 [Blocking checks] <profiles/pages/anonymity/track duplication/resubmission flag>
 [ADS deployment gate] quantified post-launch evidence: present / absent / N-A (Research)
 [Artifact visibility] repo cited in PDF: yes / no

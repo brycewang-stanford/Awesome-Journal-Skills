@@ -109,7 +109,7 @@ rfs-rebuttal
 | `rfs-internet-appendix`       | 哪些放入期刊托管的在线附录、哪些留在正文                             |
 | `rfs-writing-style`           | 贡献框定 + 行文润色（让新颖性尽早可见）                              |
 | `rfs-submission`              | SFS Editorial Express 投稿前检查 + 投稿信 + 稿件模板                  |
-| `rfs-referee-strategy`        | 推荐/排除审稿人 + 反对意见预演（pre-mortem）                         |
+| `rfs-referee-strategy`        | 首选编辑、需回避的审稿人 + 反对意见预演（pre-mortem）                |
 | `rfs-rebuttal`                | 多轮 R&R 回复信结构                                                  |
 
 ### 资源

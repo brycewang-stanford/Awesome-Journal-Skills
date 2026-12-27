@@ -48,7 +48,8 @@ authority) is in place. Respond promptly to reproducibility comments on the PR.
 ## Length & format discipline through revision
 
 - Keep the introduction **equation-free**; new long proofs go to the **e-companion**
-  (which must not be longer than the manuscript).
+  (which must not be longer than the manuscript), except in a Focused Technical paper, where
+  proofs stay in the paper.
 - Stay within the **page tier** for your manuscript type; move ablations/extra tables to
   the e-companion rather than bloating the main text.
 - Maintain **author-year** citations and consistent notation across new material.

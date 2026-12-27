@@ -64,7 +64,7 @@ any Mind-specific policy in [`official-source-map.md`](official-source-map.md).
 | Abstract | Required at submission; **50–200 words** for publication |
 | Content types | Articles · discussions of work in Mind (~4,000 words) · commissioned-only reviews (≤ 4,000) and critical notices (≤ 6,000) |
 | Submission limit | **One article per corresponding author per 12-month period** |
-| Submission fee | None stated (verify); optional open-access charge handled by OUP after acceptance |
+| Submission fee | None stated (verify); optional open-access charge GBP 3,187 excluding tax (May 2026), handled by OUP after acceptance |
 | References / style | Any consistent format at submission; **MIND house style** for the final accepted version |
 
 ## 7. Cautions
@@ -72,7 +72,7 @@ any Mind-specific policy in [`official-source-map.md`](official-source-map.md).
 1. **There is no data here.** Do not import a social-science template (datasets, robustness checks,
    preregistration). A Mind paper is judged on the **soundness and significance of its argument**.
 2. **Verify volatile specifics** (editors, exact caps, open-access charges, house-style details,
-   accepted content types) on the official OUP/Mind pages — they change; unverified items are 待核实.
+   accepted content types) on the official OUP/Mind pages — they change; unverified items are listed in the source map.
 3. **Prepare for anonymous review properly** — Mind is triple-anonymous; the editorial
    office checks anonymization and line numbering before an editor is assigned.
 4. **Use the MIND house style for the final version** — a generic Chicago/APA export is not the house

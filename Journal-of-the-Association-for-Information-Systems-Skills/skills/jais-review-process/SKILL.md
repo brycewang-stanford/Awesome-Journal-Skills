@@ -21,21 +21,21 @@ Like its Basket siblings, JAIS screens **fit** before it spends reviewer effort 
 
 JAIS runs a **double-blind** process: the Editor-in-Chief routes a submission, typically to a **Senior Editor** in the relevant category, who manages the review (commonly through an Associate Editor and reviewers). The distinctive feature is the journal's stated commitment to **"developmental reviewing"** with "an editorial board of eminent scholars engaging with authors on promising papers" — JAIS frames itself as trying to *build* good papers, not merely gate them. Practically: the SE's letter is the authoritative synthesis of where the paper stands and what it needs, and a developmental tone in the letter is a real signal that the editor sees promise.
 
-> The masthead changes: Monideepa Tarafdar is Editor-in-Chief (effective Sept 1, 2024); category Senior Editors (e.g., Literature Reviews — Gregory Vial; Research Perspectives — Dirk Hovorka; Foundational — Varun Grover; Policy and Impact — Roman Beck) are 待核实. Confirm at aisel.aisnet.org/jais.
+> The masthead changes: Monideepa Tarafdar is Editor-in-Chief (effective Sept 1, 2024); the category Senior Editors are Gerald C. Kane (Theory), Gregory Vial (Literature Review), Dirk Hovorka (Research Perspectives), Varun Grover (Foundational) and Roman Beck (Policy and Impact), read on the Editorial Board page 2026-12-27. Re-check at aisel.aisnet.org/jais.
 
 ## Category routing shapes the review
 
-Because JAIS has seven categories each with its own SE, **the category you chose at submission determines who reviews you and against what bar**. A Theory submission is read for generative theory; a Foundational submission for disciplined description of a novel phenomenon; a Literature Review for method and theoretical payoff. If a paper is mis-categorized, expect a fit challenge or a re-route before substantive review — which is why category selection (`jais-topic-selection`) is upstream of everything.
+Because JAIS has seven categories, five of them with a named SE, **the category you chose at submission determines who reviews you and against what bar**. A Theory submission is read for generative theory; a Foundational submission for disciplined description of a novel phenomenon; a Literature Review for method and theoretical payoff. If a paper is mis-categorized, expect a fit challenge or a re-route before substantive review — which is why category selection (`jais-topic-selection`) is upstream of everything.
 
-## What the seven Senior Editors signal about routing
+## What the category Senior Editors signal about routing
 
-Each category's Senior Editor brings that genre's standards, so the *identity* of your handling editor is a clue to what your reviews will emphasize. A Theory submission routed to the Theory SE will be pressed hardest on construct novelty and generativity; a Literature Review under Gregory Vial on method and theoretical payoff; a Research Perspective under Dirk Hovorka on the strength and defensibility of the argument; a Foundational submission under Varun Grover on disciplined description of a genuinely novel phenomenon; a Policy and Impact paper under Roman Beck on the credibility of the research-to-policy bridge (SE names 待核实 — confirm before relying on them). If your paper would be stronger under a different category's bar, that is a topic-selection signal, not a review-process one.
+Each category Senior Editor brings that genre's standards, so the *identity* of your handling editor is a clue to what your reviews will emphasize. A Theory submission under Gerald C. Kane will be pressed hardest on construct novelty and generativity; a Literature Review under Gregory Vial on method and theoretical payoff; a Research Perspective under Dirk Hovorka on the strength and defensibility of the argument; a Foundational submission under Varun Grover on disciplined description of a genuinely novel phenomenon; a Policy and Impact paper under Roman Beck on the credibility of the research-to-policy bridge (names checked 2026-12-27). If your paper would be stronger under a different category's bar, that is a topic-selection signal, not a review-process one.
 
 ## Read the decision letter for what it actually says
 
 | Decision | What it usually means | Your move |
 |----------|-----------------------|-----------|
-| **Desk reject** | fit, theory, or contribution failed the editor's screen | re-diagnose fit/contribution; do not just resubmit |
+| **Desk reject** | fit, theory, or contribution failed the editor's screen | re-diagnose fit/contribution for another outlet; JAIS does not take rejected papers back |
 | **Reject (after review)** | reviewers see a fundamental theory or design flaw | treat as terminal unless explicitly invited to resubmit |
 | **Major revision** | promise is real but substantial work remains | the most common path to a JAIS paper — engage fully |
 | **Minor revision** | the contribution is accepted; execution polish remains | address precisely; do not reopen settled debates |
@@ -44,7 +44,7 @@ A developmental SE letter on a major revision is closer to a roadmap than a verd
 
 ## Timeline and expectations, calibrated
 
-JAIS, like its Basket siblings, runs a multi-round developmental process: an initial decision, then typically one or more rounds of major then minor revision before acceptance. Plan for this. A first-round major revision is the *normal* path to publication, not a near-miss; the work happens across rounds as the SE and reviewers engage the paper. Treat exact turnaround times, acceptance rates, and impact-factor figures as **待核实** — they move and vary by category — and do not let an optimistic timeline tempt you into a thin, rushed revision that squanders a developmental opening.
+JAIS, like its Basket siblings, runs a multi-round developmental process: an initial decision, then typically one or more rounds of major then minor revision before acceptance. Plan for this. A first-round major revision is the *normal* path to publication, not a near-miss; the work happens across rounds as the SE and reviewers engage the paper. JAIS publishes no turnaround or acceptance figures (About and Policies pages, read 2026-12-27; they claim only "relatively short cycle times"), so do not quote any, and do not let an optimistic timeline tempt you into a thin, rushed revision that squanders a developmental opening.
 
 ## Weight the comments by authorship
 
@@ -58,7 +58,7 @@ The **Senior Editor owns the decision.** When reviewers conflict, resolve in the
 - [ ] Reviewer conflicts are identified and a resolution direction (per the SE) is noted
 - [ ] The developmental tone (or its absence) is read as a promise signal
 - [ ] Expectations for revision scope and timeline are realistic for the decision type
-- [ ] Volatile facts (SE names, timelines, acceptance rate, impact factor) are treated as 待核实
+- [ ] Volatile facts (SE names, impact factor) are re-checked; no timeline or acceptance rate is quoted without a source
 
 ## Engage the developmental culture deliberately
 
@@ -72,7 +72,7 @@ An SE writes: "All three reviewers find the phenomenon timely, but the theoretic
 
 - Reacting to a developmental major-revision letter as if it were a rejection.
 - Treating all reviewers as equal and ignoring the Senior Editor's synthesis.
-- Resubmitting a desk-rejected paper without re-diagnosing fit, theory, or contribution.
+- Resubmitting a rejected paper: only papers invited to revise (minor, major, or reject/resubmit) may return to JAIS.
 - Reopening points the SE already settled, or arguing with the editor's stated priorities.
 - Assuming JAIS works like ISR (INFORMS) or MISQ procedurally — the routing, categories, and developmental ethos differ.
 
@@ -85,6 +85,6 @@ An SE writes: "All three reviewers find the phenomenon timely, but the theoretic
 【SE priorities (ranked)】1… 2… 3…
 【Reviewer conflicts】where, and resolution direction per SE
 【Promise signal】developmental tone present / absent
-【Source status】verified URL / 待核实 (SE names)
+【Source status】verified URL / 待核实
 【Next skill】jais-rebuttal (on a revision invite)
 ```

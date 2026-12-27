@@ -59,7 +59,7 @@ ijoc-workflow → ijoc-topic-selection → ijoc-theory-development → ijoc-lite
 - [`resources/official-source-map.md`](resources/official-source-map.md) — official URLs and volatile checks
 - [`resources/external_tools.md`](resources/external_tools.md) — databases, methods, and software aids
 - [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) — fictional before/after introduction
-- [`resources/exemplars/library.md`](resources/exemplars/library.md) — real-paper slots with source discipline
+- [`resources/exemplars/library.md`](resources/exemplars/library.md) — five Crossref-checked IJOC papers with source discipline
 - [`resources/code/`](resources/code/) — empirical code kit where applicable
 
 ## Related Links

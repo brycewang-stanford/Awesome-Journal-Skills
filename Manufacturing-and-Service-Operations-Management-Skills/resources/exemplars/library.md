@@ -70,7 +70,7 @@ For each, ask the self-check question before claiming your paper is "M&SOM-shape
     decisions (assortment, inventory, fulfillment, omnichannel) — a model of how to frame an agenda in
     the vocabulary of operational levers rather than abstract theory.
   - **Self-check:** if you are writing a perspective/agenda piece, is it organized around operational
-    decisions, and is it routed to the right venue (OM Forum vs. a standard contribution)?
+    decisions, and is it routed to the right venue (OM Forum, which is by invitation, vs. a standard contribution)?
 
 ### Empirical-methods agenda for OM (what good empirical OM is)
 

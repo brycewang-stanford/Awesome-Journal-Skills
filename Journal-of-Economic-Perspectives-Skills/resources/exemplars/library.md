@@ -27,8 +27,8 @@ Pick the row whose **theme × type** is closest to yours, then study how that ar
 synthesis *accessible* to a broad audience — the JEP bar (see
 [`../../skills/jep-topic-selection/SKILL.md`](../../skills/jep-topic-selection/SKILL.md) and
 [`../../skills/jep-writing-style/SKILL.md`](../../skills/jep-writing-style/SKILL.md)). For each, ask the
-self-check before claiming your draft is "JEP-shaped." Remember JEP's house norm: communicate evidence
-through **intuition and plain magnitudes, never equations or significance asterisks** in the body
+self-check before claiming your draft is "JEP-shaped." Remember this pack's advice: communicate evidence
+through **intuition and plain magnitudes, not equations or significance asterisks** in the body
 ([`jep-evidence-without-equations`](../../skills/jep-evidence-without-equations/SKILL.md)).
 
 ---

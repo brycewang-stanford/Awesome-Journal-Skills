@@ -10,6 +10,11 @@ data-policy and 2025-fee-news pages were fetched directly; the members-only fee 
 invited resubmissions and all-low-income-country author teams (the "ES-journal transfer" exemption
 applies to papers moved *from* Econometrica to QE/TE, not to Econometrica submissions), and the
 title page carries full author affiliations, so the pack no longer marks anonymization UNVERIFIED.
+**Re-verified 2026-12-27** (fetched directly): instructions, submission guidelines, editorial procedures and policies,
+editorial board, referee guidelines, and the Editors' Report 2024–2025 PDF. New: review model, AI policy,
+experimental-paper policy, and acceptance counts (see below).
+**Re-verified 2026-12-28** (fetched directly): About, instructions, editorial procedures, and the data policy, package and
+FAQ pages. New: stated scope, purpose of the supplemental appendix, working-paper line, public-data rule (see below).
 
 > Volatile facts (editor/co-editors, submission fee, page caps, deposit location, acceptance
 > rate) change. Re-verify on the official site before relying on them. Items the sources
@@ -23,6 +28,10 @@ title page carries full author affiliations, so the pack no longer marks anonymi
   - https://www.econometricsociety.org/publications/econometrica/about
   - https://onlinelibrary.wiley.com/journal/14680262 (Wiley Online Library journal home)
   - https://en.wikipedia.org/wiki/Econometrica (corroborating; secondary)
+
+- **Stated scope (About page, read 2026-12-28):** "publishes original articles in all branches of economics —
+  theoretical and empirical, abstract and applied". No official page excludes applied work, so the pack's
+  "method or theorem" fit test is its own judgment and is labeled as such.
 
 ## Editor and co-editors
 
@@ -40,6 +49,7 @@ title page carries full author affiliations, so the pack no longer marks anonymi
     (2025–2029); Co-Editors Keisuke Hirano (2025–2029), Peter J. Klenow (2025–2029), Patrick Kline
     (2024–2028), Parag Pathak (2023–2027), Aureo de Paula (2025–2029), Marciano Siniscalchi
     (2025–2029), Francesco Trebbi (2023–2027), Leeat Yariv (2023–2027). No change.
+  - **Re-verified 2026-12-27 (same page, fetched directly):** Editor and all eight Co-Editors unchanged.
   - **STALE-FIX (2026-06-22):** a third-party submission-guide blog still lists Guido W. Imbens
     as Editor; that is the *former* Editor (immediately prior to Halac). The ES pages and the
     2026 Editors' Report above are authoritative — Halac is current. The co-editor roster
@@ -86,6 +96,13 @@ title page carries full author affiliations, so the pack no longer marks anonymi
   it carries review-relevant information (related work elsewhere, prior rejection, exemption
   requests, which must be stated at initial submission).
   - https://www.econometricsociety.org/publications/econometrica/information-authors/instructions-submitting-articles
+  - **Supplemental appendix (same page, read 2026-12-28):** for "non-essential additional results and robustness
+    analyses that are not critical to the main paper. The main paper, including any in-paper appendices but
+    excluding the supplemental appendix, must be self-contained." There is **no** unrestricted online supplement:
+    only the supporting documentation required by the replication and experimental-paper policies "does not count
+    toward page limits". Earlier pack text that sent full proofs to an unlimited supplement was wrong.
+  - **Working paper (same page, read 2026-12-28):** "A working paper version should be publicly available, such as
+    on a personal website or other public repository."
 - **Refereeing model / anonymization: single-anonymous — author identity is known to referees;
   the title page carries full author affiliations and there is no author-blinding mandate.
   Referee reports and identities are kept confidential.** (Re-verified 2026-06-21 via the Wiley
@@ -98,8 +115,28 @@ title page carries full author affiliations, so the pack no longer marks anonymi
   - **Re-checked 2026-11-23:** the ES editorial-procedures page now loads directly but states no
     refereeing/anonymity model; the instructions page requires "full author affiliations" on the
     title page (so no de-identification is asked); the Wiley page still returns 403. The
-    single-anonymous label therefore rests on the 2026-06-21 Wiley reading and is not encoded as
-    a machine-readable rule.
+    single-anonymous label then rested on the 2026-06-21 Wiley reading.
+  - **Confirmed 2026-12-27:** Wiley's Author Compliance Tool (https://authors.wiley.com/asset/ACT.xlsx, row
+    `ECTA`, read directly) lists the review model as **Single anonymized**. It is now in the rules block.
+
+## AI, experimental papers, disclosure, open access (read directly 2026-12-27)
+
+- Source for this section unless noted: https://www.econometricsociety.org/publications/econometrica/editorial-procedures-and-policies
+- **AI:** authors "may use AI tools, but remain responsible and accountable for all content of their work",
+  including checking AI output and protecting data privacy and intellectual property. AI may not be listed as an
+  author. The page asks for no AI-use statement. Submission implies consent to the journal running the AI tool
+  **Refine** on the paper at conditional acceptance, and to the Similarity Check screen.
+- **Experimental papers (from January 1, 2026):** lab, lab-in-the-field and online experiments and surveys must include
+  detailed instructions or survey transcripts at initial submission.
+- **Pre-registration (from January 1, 2026):** studies that generate their own data, RCTs included, must be
+  pre-registered (AEA RCT Registry, AsPredicted, OSF) and upload the registration as a separate file. Studies whose data collection
+  began before that date are outside the rule; other exemptions are asked of the Editor before submission.
+- **Disclosure:** each author completes a disclosure form through the submission system (funding, interested
+  parties paying US$10,000 or more in three years, positions, IRB approval).
+- **Responsibility statement (from January 2026):** required in accepted papers with several authors.
+- **Replication files:** due to the Data Editor within one month of conditional acceptance.
+- **Open access:** optional; APC **USD 5,550 / GBP 4,170 / EUR 4,830** on Wiley's list of 23 December 2026
+  (https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx).
 
 ## Data and Code Availability Policy, Data Editor, deposit
 
@@ -127,10 +164,15 @@ title page carries full author affiliations, so the pack no longer marks anonymi
   non-public data and code preserved for at least five years after publication.
   - https://www.econometricsociety.org/publications/es-data-editor-website/data-and-code-availability-policy
 
+- **Data that must be in the package (policy page, read 2026-12-28):** raw data, primary and secondary, must be included;
+  a permanent identifier suffices only when the exact extract is in a trusted FAIR repository. With an exemption: temporary
+  access for the ES checks whenever possible, otherwise a synthetic or simulated dataset. Master files are
+  "strongly encouraged, and may be required".
+
 ## Editorial procedures, timeline, acceptance rate, conditional acceptance
 
 - **Conditional acceptance is a standard step (final files + Data Editor review at that
-  stage); R&R is the common positive outcome; acceptance rate roughly 6–9%; first decision
+  stage); R&R is the common positive outcome; acceptance rate roughly 5–9% (this pack's estimate, see below); first decision
   takes several months. Verified timing (2026-06-21): papers accepted in 2023–2024 averaged
   ~9 months "in the hands of the journal" plus ~15 months in the authors' hands for revisions
   (2022–2023: ~10 and ~21 months), per the official Editors' Reports.**
@@ -140,8 +182,12 @@ title page carries full author affiliations, so the pack no longer marks anonymi
     (Editors' Report 2023–2024 — authoritative for submission/decision statistics and timing)
   - https://www.econometricsociety.org/society/organization-and-governance/reports/Econometrica-Editors-Report-20242025-2026-02-05.html
     (Editors' Report 2024–2025 — newest; consult for the current year's figures)
-  - **UNVERIFIED (precise figure) — refined 2026-07-08:** ES still publishes **no single official
-    acceptance-rate percentage**; the 6–9% range remains approximate. New underlying counts —
+  - **No official percentage — settled 2026-12-27:** the Editors' Report 2024–2025 (PDF read directly) gives
+    counts but **no acceptance rate**: in 2024/25, 1,127 new submissions, 200 revisions, 77 papers accepted, 70
+    conditionally accepted, 122 returned for revision, 410 summarily rejected and 647 rejected after review. This
+    pack's **5–9%** estimate is papers accepted divided by new submissions in the same year, from the report's Table II:
+    8.9% (2020/21), 7.1%, 5.7%, 5.4% and 6.8% (2024/25). It replaces the earlier 6–9% and is not an official rate.
+  - Earlier note (2026-07-08): ES publishes **no single official acceptance-rate percentage**. New underlying counts —
     search-rendering verified 2026-07-08 (direct fetch of econometricsociety.org and Wiley blocked;
     renderings of the official report PDFs/pages were used); re-confirm live before relying:
     the **Editors' Report 2024–2025** (Econometrica Vol. 94, No. 1, Jan 2026, pp. 281–286;
@@ -175,6 +221,8 @@ title page carries full author affiliations, so the pack no longer marks anonymi
   (instructions, editorial procedures, data policy, editorial board). Facts above were
   obtained from those pages via search-result snippets plus the live Editorial Express and
   Zenodo pages. Re-fetch directly from a browser to confirm any volatile figure.
+- **Update 2026-12-27:** econometricsociety.org pages and the Editors' Report PDF loaded directly; the notes above and
+  below describe earlier passes. onlinelibrary.wiley.com was not re-read; authors.wiley.com files loaded directly.
 - **Access-method note (2026-07-08):** the blockage still holds — direct fetches of
   econometricsociety.org (including the Editors' Report PDFs) and onlinelibrary.wiley.com
   returned HTTP 403 on this pass. Items dated 2026-07-08 above were verified through
@@ -190,7 +238,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "Econometrica",
-  "verified": "2026-11-23",
+  "verified": "2026-12-28",
   "rules": {
     "main_text_pages_max": {"value": 45, "source": "https://www.econometricsociety.org/publications/econometrica/information-authors/instructions-submitting-articles", "note": "including references and appendices; font >= 12pt, line spacing >= 1.5, margins >= 1.25in; exceptions only with the Editor's prior e-mail permission; supplemental appendix (max 25 pages) not counted"},
     "page_limit_includes_references": {"value": true, "source": "https://www.econometricsociety.org/publications/econometrica/information-authors/instructions-submitting-articles"},
@@ -199,13 +247,17 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     "jel_codes_required": {"value": false, "source": "https://www.econometricsociety.org/publications/econometrica/information-authors/instructions-submitting-articles", "note": "JEL codes are optional"},
     "required_statements": {"value": ["keywords"], "source": "https://www.econometricsociety.org/publications/econometrica/information-authors/instructions-submitting-articles", "note": "data/code exemption requests must be stated at initial submission (cover letter)"},
     "cover_letter": {"value": "optional", "source": "https://www.econometricsociety.org/publications/econometrica/information-authors/instructions-submitting-articles", "note": "include only if it carries review-relevant information: related work elsewhere, prior rejection, exemption requests"},
-    "review_mode": {"value": null, "note": "not stated on the ES pages as of 2026-11-23; the title page carries full author affiliations (no de-identification asked); single-anonymous per the 2026-06-21 Wiley reading"},
+    "review_mode": {"value": "single-blind", "source": "https://authors.wiley.com/asset/ACT.xlsx", "note": "'Single anonymized' in Wiley's Author Compliance Tool; the ES pages name no model, and the title page carries full author affiliations"},
+    "separate_upload_statements": {"value": ["disclosure_statement"], "source": "https://www.econometricsociety.org/publications/econometrica/editorial-procedures-and-policies", "note": "each author completes a disclosure form through the submission system"},
+    "conditional_statements": {"value": ["trial_registration"], "source": "https://www.econometricsociety.org/publications/econometrica/editorial-procedures-and-policies", "note": "studies that generate their own data, if collection began on or after 2026-01-01: pre-registration uploaded as a separate file; experiments and surveys also include instructions or transcripts at submission"},
+    "apc": {"value": "optional open access: USD 5,550 / GBP 4,170 / EUR 4,830", "source": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx"},
+    "preprint_policy": {"value": "accepts preprints; a working paper version should be publicly available", "source": "https://www.econometricsociety.org/publications/econometrica/information-authors/instructions-submitting-articles", "note": "preprint acceptance also in https://authors.wiley.com/asset/ACT.xlsx"},
     "submission_fee": {"value": "USD 125 regular member / USD 50 student member; submitter must be an ES member; non-refundable; invited resubmissions need only membership; exempt if all authors reside in World Bank low-income countries", "source": "https://www.econometricsociety.org/publications/econometrica/information-authors"},
     "portal": {"value": "Editorial Express (editorialexpress.com, dbase=econometrica)", "source": "https://www.econometricsociety.org/publications/econometrica/information-authors"},
     "file_format": {"value": "PDF via the electronic submission system; LaTeX template recommended but not required", "source": "https://www.econometricsociety.org/publications/econometrica/information-authors/instructions-submitting-articles"},
-    "supplement_policy": {"value": "supplemental appendix up to 25 pages, same formatting, posted as Supplemental Material and not typeset; main paper must be self-contained", "source": "https://www.econometricsociety.org/publications/econometrica/information-authors/instructions-submitting-articles"},
+    "supplement_policy": {"value": "supplemental appendix up to 25 pages, same formatting, non-essential additional results and robustness only, posted as Supplemental Material and not typeset; main paper must be self-contained", "source": "https://www.econometricsociety.org/publications/econometrica/information-authors/instructions-submitting-articles"},
     "data_code_policy": {"value": "ES Data and Code Availability Policy: raw data, code and README.pdf before acceptance; Data Editor reproducibility checks; Zenodo ES Journals' Community; exemptions only if stated at initial submission", "source": "https://www.econometricsociety.org/publications/es-data-editor-website/data-and-code-availability-policy"},
-    "llm_policy": {"value": null, "note": "not stated on the official pages as of 2026-11-23"}
+    "llm_policy": {"value": "authors may use AI tools and remain accountable for all content; AI may not be an author; no disclosure statement is asked for; the journal runs the AI tool Refine at conditional acceptance", "source": "https://www.econometricsociety.org/publications/econometrica/editorial-procedures-and-policies"}
   }
 }
 ```

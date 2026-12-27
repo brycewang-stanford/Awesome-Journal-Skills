@@ -16,7 +16,7 @@ research-papers call and FAQ, important dates, organizing committee, artifact tr
 HotCRP front page, and the POPL 2026 papers track. The PACMPL pages on the ACM Digital
 Library and the dblp records for the exemplars were last read on 2026-07-08 (the ACM DL
 refuses automated fetches). The full trail —
-including everything still marked 待核实 — is in
+including everything not published yet — is in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
 **Timing:** the POPL 2027 submission deadline, **July 9, 2026, 11:59 PM AoE, has
@@ -118,8 +118,8 @@ After the decision:
 
 ## Resources
 
-- [`resources/official-source-map.md`](resources/official-source-map.md) — seventeen
-  dated sources, the verified-fact list, the 待核实 register, the access-method note, and the
+- [`resources/official-source-map.md`](resources/official-source-map.md) — twenty-one
+  dated sources, the verified-fact list, the not-yet-published list, the access-method note, and the
   machine-readable rules block.
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) — six
   dblp/ACM-DL-verified landmarks from Cousot & Cousot 1977 to RustBelt in PACMPL

@@ -11,7 +11,7 @@ initial reviews reach authors by **September 1, 2026** and responses are due
 read through search rendering; that window has closed). SODA 2026's rebuttal phase opened September 8,
 2025, in a record-submission year — the window is a house institution now, not an
 experiment, but its exact dates, length caps, and mechanics are reset per cycle
-(caps for 2027: 待核实; the public pages do not state them).
+(no cap for 2027 was seen on the public pages, read 2026-12-28).
 
 ## What three days buys — and what it cannot
 
@@ -93,12 +93,12 @@ survived real September windows:
 
 Two structural rules: the person who verifies references must not be the person
 who wrote the draft, and the submission happens hours before the deadline, not
-minutes — the response form's mechanics (length caps, formatting) are 待核实
+minutes — the response form's mechanics (length caps, formatting) are unknown
 until the form opens, and surprises cost exactly the buffer you kept.
 
 ## After the response
 
-There is no discussion phase with referees. Decisions and final-version
+The SODA 2027 pages read describe no discussion phase with referees. Decisions and final-version
 instructions arrive from the PC in October (2027 cycle). If the outcome is
 rejection, fold the reviews into the resubmission plan — the natural next
 deadlines from an October SODA rejection are STOC in early November if the fixes are

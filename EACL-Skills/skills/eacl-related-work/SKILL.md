@@ -1,6 +1,6 @@
 ---
 name: eacl-related-work
-description: Use when positioning an EACL paper against fast-moving NLP literature, covering ACL-Anthology-first citation, correct Findings attribution, handling concurrent preprints fairly, freshness sweeps across recent *ACL rounds and European venues like LREC-COLING, and framing related work as a contrastive argument rather than a list.
+description: Use when positioning an EACL paper against fast-moving NLP literature, covering ACL-Anthology-first citation, correct Findings attribution, handling concurrent preprints fairly, freshness sweeps across recent *ACL rounds and European venues like LREC/COLING, and framing related work as a contrastive argument rather than a list.
 ---
 
 # EACL Related Work
@@ -42,14 +42,14 @@ ACL Anthology and recent *ACL proceedings before finalizing.
 Before submitting, sweep for missed neighbours:
   - recent ACL / EMNLP / NAACL / AACL / EACL proceedings in the Anthology
   - Findings volumes (often missed)
-  - LREC-COLING for resources / multilingual / lower-resource work
+  - LREC/COLING for resources / multilingual / lower-resource work
   - TACL and Computational Linguistics for journal-track results
   - arXiv for the last ~3 months of concurrent preprints
 ```
 
 ## Mind the European and multilingual neighbourhood
 
-- EACL's community overlaps heavily with **LREC-COLING** (resources, multilingual, lower-resource
+- EACL's community overlaps heavily with **LREC/COLING** (resources, multilingual, lower-resource
   languages) and **EAMT** (machine translation). A related-work section on a multilingual or
   resource paper that ignores these venues will read as under-read to EACL reviewers.
 - Cite work on the specific languages you study, including regional and non-English-language
@@ -66,7 +66,7 @@ Before submitting, sweep for missed neighbours:
 [Positioning] Contrastive / Listy
 [Nearest competitors] <named, with the contrast to each>
 [Attribution errors] <Findings-as-main, wrong venue, preprint-over-Anthology>
-[Freshness gaps] <recent *ACL / LREC-COLING / preprints missed>
+[Freshness gaps] <recent *ACL / LREC/COLING / preprints missed>
 [Multilingual neighbourhood] <European/resource venues to add>
 [Fix order] <what to revise>
 ```

@@ -19,7 +19,7 @@ A working list of repositories, software, and references useful when preparing a
 
 ## 2. STAR Methods, reporting & integrity standards
 
-- [Cell Press STAR Methods](https://www.cell.com/star-methods) — Structured, Transparent, Accessible Reporting; the Key Resources Table and Resource Availability structure.
+- [Cell Press STAR Methods](https://www.cell.com/star-methods) — Structured, Transparent, Accessible Reporting; the Key Resources Table and methods headings.
 - [CRediT](https://credit.niso.org/) — author contribution taxonomy.
 - [ORCID](https://orcid.org/) — author identifiers (required for corresponding/often all authors).
 - [RRID / SciCrunch](https://scicrunch.org/resources) — Research Resource Identifiers for antibodies, cell lines, organisms, and software (used throughout the Key Resources Table).
@@ -29,7 +29,7 @@ A working list of repositories, software, and references useful when preparing a
 ## 3. The Cell signature artifacts
 
 - **Highlights** — 3–4 bullets, each ≤ 85 characters; see the Cell Press author guidelines for exact formatting.
-- **eTOC / In Brief blurb** — ~50 words, third-person, for non-specialists.
+- **eTOC / In Brief blurb** — ≤ 50 words in two sentences, third-person, for non-specialists.
 - **Graphical Abstract** — single-panel visual summary; see the [Cell Press Graphical Abstract guidelines](https://www.cell.com/pb/assets/raw/shared/figureguidelines/GA_guide.pdf) for size and design rules.
 
 ## 4. Figures & visualization
@@ -47,9 +47,9 @@ A working list of repositories, software, and references useful when preparing a
 
 ## 6. References & writing
 
-- Reference managers: [Zotero](https://www.zotero.org/), [EndNote](https://endnote.com/) — use the **Cell Press** CSL/style (author–date, alphabetical); verify full author lists and journal-name form on a final pass.
+- Reference managers: [Zotero](https://www.zotero.org/), [EndNote](https://endnote.com/) — use the **Cell Press** CSL/style (superscript numbers, citation order since October 2022); verify author lists, journal abbreviations and DOIs on a final pass.
 - LaTeX/Word: Cell accepts Word or LaTeX; see the Cell Press LaTeX template via Overleaf and the Editorial Manager submission system.
-- Journal abbreviations / names: confirm against Cell Press style (often spelled out).
+- Journal names: the Cell final file requirements ask for the journal abbreviation.
 
 ## 7. Useful pages
 
@@ -64,7 +64,7 @@ A working list of repositories, software, and references useful when preparing a
 
 ## 8. Notes
 
-1. **Single-blind** review is typical at Cell — do not anonymize unless instructed.
+1. Review at Cell is **single-blind** (Cell Press standard) — do not anonymize.
 2. Cell operates under **embargo**; coordinate any press through Cell Press.
 3. **Family fit**: if the work is solid and complete but not broadly transformative, consider **Cell Reports** (more accepting); deep molecular mechanism → **Molecular Cell**; translational → **Cell Reports Medicine**. A referral/transfer may be offered.
 4. **One Lead Contact** is required in Resource Availability; keep raw source data and unprocessed images — editors/reviewers can request them at any stage.

@@ -47,7 +47,8 @@ Two calendar facts sharpen the call: EuroSys's April conference and dual gates
 (May and September submissions for 2027) interleave with the SOSP/OSDI and
 NSDI cycles, so a systems result can almost always find a flagship gate within
 a few months — pick by *fit and readiness*, never by whichever deadline is
-nearest. And a EuroSys rejection blocks the same round for a year, which makes
+nearest. And a EuroSys rejection rules out the next cycle, so the earliest
+return is the same round a year later, which makes
 premature submission genuinely expensive.
 
 ## Fit self-interrogation
@@ -62,7 +63,7 @@ premature submission genuinely expensive.
 4. Regime test: is the claim's deployment story credible to reviewers who
    run real infrastructure?
 5. Calendar test: which gate (spring/fall) matches the project's maturity,
-   accounting for the one-year ban if it fails?
+   accounting for the skipped next cycle if it fails?
 ```
 
 ## Contribution shapes EuroSys publishes

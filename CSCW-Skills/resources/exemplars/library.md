@@ -8,10 +8,10 @@
 > foundational; the fifth anchors the modern PACMHCI era.
 >
 > **Sibling-confusion guard:** CSCW shares authors, topics, and the ACM DL with CHI,
-> GROUP, DIS, and ICWSM. Since 2017, CSCW papers are **journal articles in PACMHCI**
+> GROUP, DIS, and ICWSM. Since December 2017, CSCW papers are **journal articles in PACMHCI**
 > (e.g., "Proc. ACM Hum.-Comput. Interact., Vol. 1, No. CSCW, Article 31"), so a
-> citation that says "In Proceedings of CSCW 2019" is already suspect. Before 2017,
-> they are conference proceedings papers. Verify era-appropriate citation form on
+> citation that says "In Proceedings of CSCW 2019" is already suspect. Through
+> CSCW 2017 (February 2017) they are conference proceedings papers. Verify era-appropriate citation form on
 > dblp before reusing any row.
 >
 > **Use principle (zero hallucination):** this file gives design positioning only.
@@ -113,8 +113,8 @@ for evidence design.
 
 ## Verification recipe before adding a row
 
-1. Find the paper on **dblp** under `conf/cscw` (pre-2017) or in **PACMHCI** with a
-   `No. CSCW` issue label (2017 onward); record the DOI.
+1. Find the paper on **dblp** under `conf/cscw` (through CSCW 2017) or in
+   **PACMHCI** in a CSCW issue (December 2017 onward); record the DOI.
 2. Confirm the venue string on the ACM DL landing page names Computer-Supported
    Cooperative Work — CHI Proceedings and PACMHCI's other tracks look nearly
    identical at a glance.

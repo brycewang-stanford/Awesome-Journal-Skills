@@ -1,7 +1,9 @@
 # Official Source Map - EDBT
 
 Access date: 2026-12-27 (**re-verified 2026-12-27** against the EDBT 2027 host site, the EDBT
-Association site and OpenProceedings; rows with an older date were not re-read)
+Association site and OpenProceedings; the open items were
+**re-verified 2026-12-28**; rows with
+an older date were not re-read)
 
 This map records the official and cross-check sources used for EDBT-specific facts in this pack.
 EDBT is the **International Conference on Extending Database Technology** — the European database-
@@ -12,7 +14,7 @@ each carrying an in-cycle **revise-and-resubmit** round. Reopen the current EDBT
 research call, the Important Dates page, the OpenProceedings volume page, and the EDBT Association
 pages before giving submission-ready advice.
 
-**State of play on 2026-12-27:** all three EDBT 2027 submission deadlines have passed; cycle 3 is
+**State of play on 2026-12-28:** all three EDBT 2027 submission deadlines have passed; cycle 3 is
 in its revision phase (revised papers due 4 January 2027). No EDBT 2028 site or call was found
 (`edbticdt2028.github.io` returned 404), so there is no live EDBT submission deadline to quote.
 Do not project the 2027 dates forward.
@@ -24,8 +26,8 @@ On 2026-12-27 `edbticdt2027.github.io`, `edbticdt2026.github.io`, `edbt.org` and
 2026-07-09 no longer applies). The 2027 host site is a shell that loads fragments: the address
 `?contents=EDBT_CFP.html` displays `contents/EDBT_CFP.html`, and it was the fragment that was read.
 The submission template was read from the ZIP linked in the 2027 call. The bare
-`openproceedings.org` home page returned only a "Preview" stub, so platform facts come from the
-volume page. Do not confuse EDBT (databases) with unrelated acronyms such as EDTM (IEEE Electron
+`openproceedings.org` home page returned only a "Preview" stub; the platform page behind it
+(source 15) was read directly on 2026-12-28. Do not confuse EDBT (databases) with unrelated acronyms such as EDTM (IEEE Electron
 Devices Technology and Manufacturing); no fact here derives from any non-database venue.
 
 ## Primary official sources
@@ -46,6 +48,8 @@ Devices Technology and Manufacturing); no fact here derives from any non-databas
 | 12 | https://conferences.inf.ed.ac.uk/edbticdt2022/contents/EDBT_CFP.html | EDBT 2022 research call (historical) | 2026-07-09 |
 | 13 | https://dblp.org/db/conf/edbt/index.html | EDBT proceedings series; exemplar verification | 2026-07-09 |
 | 14 | https://databasetheory.org/node/152 + https://easychair.org/cfp/ICDT2026 | ICDT 2026 co-located theory call — the boundary between EDBT (systems/applied) and ICDT (theory) | 2026-07-09 |
+| 15 | https://openproceedings.org/html/pages/index.html | OpenProceedings platform: papers free to the public, copyright stays with the authors, licence typically CC BY-NC-ND 4.0; started by ICDT and EDBT; listed in DBLP and Google Scholar, all EDBT proceedings listed in SCOPUS; hosted by the University of Konstanz. States no charge to authors and no absence of one | 2026-12-28 (direct) |
+| 16 | https://edbticdt2026.github.io/contents/registration.html | EDBT/ICDT 2026 registration (precedent): regular EUR 580 early / 680 late, student EUR 460 / 560, early rate to 20 February 2026; at least one author per paper registers early and attends; one registration per paper | 2026-12-28 (direct) |
 
 ## Verified EDBT 2027 research-track facts
 
@@ -113,18 +117,18 @@ Devices Technology and Manufacturing); no fact here derives from any non-databas
 
 ## Reported on 2026-07-09, not re-verified
 
-- OpenProceedings indexing in DBLP, Google Scholar and SCOPUS, and "no article-processing charge":
-  the platform home page was not readable in full on 2026-12-27 and no page read that day states a
-  charge or its absence.
 - EDBT/ICDT 2026 workshop proceedings in CEUR-WS Vol-4192.
 
-## Still open (待核实)
+## Not stated or not yet published (read 2026-12-28; recheck each cycle)
 
-- EDBT 2028 host, dates and rules: nothing published was found.
-- EDBT 2027 camera-ready instructions and registration rules or fees: the expected pages returned
-  404. Check the acceptance letter.
-- An explicit statement about article-processing charges.
-- Settled 2026-12-27 (were 待核实): review mode (single-blind); current page budgets; the
+- EDBT 2028 host, dates and rules: not published. `edbt.org` names EDBT 2027 as the next conference.
+- EDBT 2027 registration rules and fees: not published; the registration page returns 404. The 2026
+  rates and author rule are in source 16.
+- EDBT 2027 camera-ready instructions: the call and the dates page give only the camera-ready dates.
+  Check the acceptance letter.
+- Article-processing charge: neither the call nor the OpenProceedings page mentions one; no page
+  says outright that there is none.
+- Settled 2026-12-27: review mode (single-blind); current page budgets; the
   short-paper category (offered, 6 pages); the artifact requirement; the 2027 host city; the chairs;
   the generative-AI rule; per-cycle feedback and revision dates.
 
@@ -137,7 +141,7 @@ python3 tools/venue_rules.py --check fails if the two disagree.
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "EDBT 2027",
-  "verified": "2026-12-27",
+  "verified": "2026-12-28",
   "rules": {
     "main_text_pages_max": {"value": 12, "source": "https://edbticdt2027.github.io/?contents=EDBT_CFP.html", "note": "regular Research and Experiments & Analysis papers; short Research and Vision papers 6. Appendices count; references and the Artifacts section do not"},
     "page_limit_includes_references": {"value": false, "source": "https://edbticdt2027.github.io/?contents=EDBT_CFP.html", "note": "unlimited extra pages for references only"},
@@ -155,8 +159,8 @@ python3 tools/venue_rules.py --check fails if the two disagree.
     "abstract_words_max": {"value": null, "note": "not stated in the EDBT 2027 research call or template as of 2026-12-27"},
     "keywords_required": {"value": null, "note": "not stated in the call; the template carries a keywords field"},
     "preprint_policy": {"value": null, "note": "the EDBT 2027 research call has no preprint rule as of 2026-12-27"},
-    "submission_fee": {"value": null, "note": "no fee is mentioned in the EDBT 2027 research call; the registration page returned 404 on 2026-12-27"},
-    "apc": {"value": null, "note": "no page read on 2026-12-27 states a charge or its absence; the OpenProceedings home page was not readable in full"}
+    "submission_fee": {"value": null, "note": "no fee is mentioned in the EDBT 2027 research call; the registration page returned 404 on 2026-12-28"},
+    "apc": {"value": null, "note": "neither the EDBT 2027 call nor https://openproceedings.org/html/pages/index.html mentions a charge or states its absence (read 2026-12-28)"}
   }
 }
 ```

@@ -5,13 +5,13 @@
 </p>
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
-[![Journal](https://img.shields.io/badge/journal-China%20Rural%20Economy-c0392b)](https://www.cssn.cn/)
+[![Journal](https://img.shields.io/badge/journal-Chinese%20Rural%20Economy-c0392b)](https://zgncjj.ajcass.com/)
 [![Index](https://img.shields.io/badge/index-CSSCI-1f6feb)](https://www.cssn.cn/)
 [![Claude Code](https://img.shields.io/badge/agent-Claude%20Code-cc785c)](https://github.com/anthropics/claude-code)
 
 English | [简体中文](README.zh-CN.md)
 
-Agent skill stack for manuscripts targeted at **《中国农村经济》 (China Rural Economy)** — the top journal in China's agricultural and rural economics field, hosted by the Rural Development Institute of the Chinese Academy of Social Sciences. Its sister journal is 《中国农村观察》 (China Rural Survey).
+Agent skill stack for manuscripts targeted at **《中国农村经济》 (Chinese Rural Economy)** — the top journal in China's agricultural and rural economics field, hosted by the Rural Development Institute of the Chinese Academy of Social Sciences. Its sister journal is 《中国农村观察》 (China Rural Survey).
 
 This repository is opinionated. It is **not** a generic Chinese-economics writing toolbox. It is a **China-Rural-Economy-specific** stack covering 三农 (agriculture / rural / farmer) topic selection, bilingual literature review, micro-household quasi-experimental identification, household-level mechanism / heterogeneity analysis, CSSCI house style, rural-revitalization policy implications, and R&R rebuttals.
 
@@ -19,9 +19,9 @@ This repository is opinionated. It is **not** a generic Chinese-economics writin
 
 ## Why a Separate China-Rural-Economy Skill Stack?
 
-《中国农村经济》 imposes constraints that differ materially from general economics journals:
+《中国农村经济》 imposes constraints that differ materially from general economics journals (this table is the pack's reading, not stated rules, except where it cites the official guide):
 
-| Constraint                | China Rural Economy                                        | Implication                                                |
+| Constraint                | Chinese Rural Economy                                      | Implication                                                |
 |---------------------------|------------------------------------------------------------|------------------------------------------------------------|
 | Discipline                | Mainly agricultural & rural economics (三农); other strong economics / management papers accepted | Non-rural papers must argue national importance |
 | Topic                     | Theory + China rural-policy reality, in a 三农 scene        | Must say "why this is a rural problem, why now"            |
@@ -119,14 +119,14 @@ cre-rebuttal
 ### Resources
 
 - [`skills/cre-submission/templates/manuscript_template.md`](skills/cre-submission/templates/manuscript_template.md) — Standard manuscript skeleton (abstract, variable table, references)
-- [`skills/cre-submission/templates/checklist.md`](skills/cre-submission/templates/checklist.md) — 8-section pre-submission self-check
+- [`skills/cre-submission/templates/checklist.md`](skills/cre-submission/templates/checklist.md) — 9-section pre-submission self-check
 - [`resources/external_tools.md`](resources/external_tools.md) — 三农 data sources (CFPS / CHFS / CLDS / 农村固定观察点 / 农业农村部统计) + Stata / Python / R packages
 
 ---
 
 ## Differences vs. China-Rural-Survey (sister journal)
 
-| Dimension          | China Rural Economy             | China Rural Survey               |
+| Dimension          | Chinese Rural Economy           | China Rural Survey               |
 |--------------------|---------------------------------|----------------------------------|
 | Emphasis           | Mostly causal empirics; official guide also invites case studies and essays | More open to qualitative / cases |
 | Method bar         | High for quantitative papers (DID / IV / RDD / PSM-DID) | More tolerant                    |

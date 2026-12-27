@@ -35,7 +35,7 @@ Two consequences to internalize:
 - **ACM Primary Article Template**, `sigconf` proceedings format, submitted anonymized:
   `\documentclass[sigconf, review, anonymous]{acmart}`, **9pt** (the 2025 call used
   `[sigconf, anonymous]`). This is the ACM `acmart` path — not the
-  USENIX template that OSDI/NSDI/ATC use. Do not carry a USENIX-format habit across.
+  USENIX template that OSDI/NSDI use. Do not carry a USENIX-format habit across.
 - **Page budget (verify per cycle):** **full research papers 12 pages** for all text and figures,
   **plus unlimited references**; **short research papers 6 pages** plus unlimited references;
   **industry papers 12** and **vision papers 6**, each plus unlimited references. State the paper type

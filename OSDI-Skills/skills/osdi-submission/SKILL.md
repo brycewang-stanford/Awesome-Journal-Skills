@@ -14,7 +14,7 @@ current CFP before acting — the CFP itself says process details may still be a
 
 OSDI '27 splits the deadline in two, both at **5:59 pm EST (10:59 pm UTC)** — shown on
 HotCRP as 2:59:59 PM PST, USENIX's local-afternoon convention, not AoE midnight. Both
-are hard deadlines with no extensions:
+were hard deadlines with no extensions, and both have passed (checked 2026-12-28):
 
 - **Abstract registration (Tuesday, December 1, 2026):** title, a real abstract,
   authors, conflicts, the **track** (Research or Operational Systems), and the

@@ -53,7 +53,7 @@ cross-check against the OpenReview group before acting.
 - Do not project the 2026 timeline onto 2027 (no 2027 call was published as of
   2026-12-27, and the 2027 abstract stage moves several weeks ahead of the full paper);
   COLM has already moved its dates,
-  venue continent, and policy details between its first three editions.
+  host city, and policy details between its first three editions.
 - Do not assume an artifact track or a final acceptance rate — neither was
   verifiable for 2026 (the chairs quote only a preliminary 29%).
   The 2026 FAQ does grant one extra camera-ready page and rules out remote presentation (in-person only); re-check both for the next edition.

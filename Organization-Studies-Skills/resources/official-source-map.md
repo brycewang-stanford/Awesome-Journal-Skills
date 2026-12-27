@@ -1,6 +1,6 @@
 # Organization Studies Official Source Map
 
-Primary source map for facts used in the OS skill pack. **Access date: 2026-06.** Length, abstract, keyword, review-mode and reference-style rules and the Editors-in-Chief were **re-verified 2026-11-24**. SAGE's journals.sagepub.com HTML pages answer automated clients with HTTP 403 from this environment, so the SAGE author-instructions page was read via search-engine rendering restricted to journals.sagepub.com (2026-11-24) and corroborated against the Internet Archive snapshot of 2025-07-06; SAGE's PDF assets (the OS Style and Reference Guide) and the EGOS pages were read live. Items not confirmed from an official page are marked **待核实** in the skills.
+Primary source map for facts used in the OS skill pack. **Access date: 2026-06.** Length, abstract, keyword, review-mode and reference-style rules and the Editors-in-Chief were **re-verified 2026-11-24**, and again **re-verified 2026-12-28** (length, abstract, keywords and fees by search rendering of the author instructions; Style and Reference Guide and EGOS editors page live; all unchanged; review mode, double-anonymized, re-read only in the 2025-07-06 archive copy). SAGE's journals.sagepub.com HTML pages answer automated clients with HTTP 403 from this environment, so the SAGE author-instructions page was read via search-engine rendering restricted to journals.sagepub.com (2026-11-24) and corroborated against the Internet Archive snapshot of 2025-07-06; SAGE's PDF assets (the OS Style and Reference Guide) and the EGOS pages were read live. Items not confirmed from an official page are marked **待核实** in the skills.
 
 ## Official pages
 
@@ -55,17 +55,18 @@ This pass covered article types, their length caps and FT50 membership. The abst
   - Media reviews: proposals go to the Media Review Editors.
 - **FT50 (read 2026-12-27):** OS is **not** on the current list. The Financial Times removed it in the revision published 29 April 2026 (https://www.ft.com/ft50-journals, archive snapshot of the same day). **STALE-FIX (2026-12-27):** the submission and workflow skills called OS an FT50 journal.
 - **Length, abstract, keywords:** research articles at most **13,000 words including references and appendices**; unstructured abstract of at most **300 words**; a minimum of **5–7 keywords**, four of them chosen from the OS ScholarOne keyword list.
-- **Review:** double-anonymized; identifying information and the Statements and Declarations go on a separate Title Page that is not sent to reviewers.
+- **Review:** double-anonymized; "Two independent reviews are required for a manuscript to reach a Revise or Accept decision" (Agora papers and media reviews may be exempt), and Editors and Senior Editors decide (author instructions, archive copy of 2025-07-06 and search rendering read 2026-12-28); identifying information and the Statements and Declarations go on a separate Title Page that is not sent to reviewers.
 - **Referencing:** **APA 7th edition**, without exceptions, since 14 August 2025 (OS Style and Reference Guide, August 2025 revision). **STALE-FIX (2026-11-24):** earlier versions of this pack said "SAGE Harvard".
+- **Cover letter:** says why the manuscript suits the journal, without summarising the paper; names people who have already viewed it, thesis committee members and colleagues with a conflict of interest in reviewing it; and says whether any of the data are published or under review elsewhere and how this manuscript differs (author instructions, archive copy of 2025-07-06, read 2026-12-28).
 - **Portal:** ScholarOne at mc.manuscriptcentral.com/orgstudies (EGOS submission page).
-- **Fees / OA:** the archived SAGE page (2025-07-06) states that no fees are payable to submit or publish and that optional gold OA is available via Sage Choice for a fee; the APC figure is **待核实** and the no-fee statement was not re-read live on 2026-11-24.
+- **Fees / OA:** "There are no fees payable to submit or publish in this journal" (https://journals.sagepub.com/author-instructions/OSS, search rendering read 2026-12-28; the archive copy of 2025-07-06 says the same). Optional gold OA goes through Sage Choice for a fee: **USD 4,170 / GBP 3,058** (listed as 3057.861) on Sage's 2026 Sage Choice price list (https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx?sfvrsn=4e6e819b_8, Organization Studies row, ISSN 0170-8406, read 2026-12-28 in the Internet Archive capture of 2026-10-13; the live site blocks automated reads).
 
 ## Unverified / volatile items
 
-- Whether an "X and Organization Studies" essay with no empirical data is still welcome is not spelled out: SAGE bars conceptual *articles* without data but keeps the essay type, which it describes as written "prior to when a full empirical or conceptual research article can address a topic". That suggests a dataset is not expected, but SAGE does not say so. Settle it in the preliminary exchange with the Editors-in-Chief. **待核实**
+- Whether an "X and Organization Studies" essay with no empirical data is still welcome is not spelled out: SAGE bars conceptual *articles* without data but keeps the essay type, which it describes as written "prior to when a full empirical or conceptual research article can address a topic". That suggests a dataset is not expected, but the page does not say so (SAGE pages re-read by search rendering, 2026-12-28; the 2019 editors' introduction that the page links for its expectations, https://doi.org/10.1177/0170840619877117, was not readable). Settle it in the preliminary exchange with the Editors-in-Chief.
 - The June 2025 article-type rule was read from March 2026 archive copies and search rendering, not from the live SAGE page.
-- Exact **OA APC amount** — **待核实** (not on the pages readable from this environment on 2026-11-24).
-- "No fees to submit or publish" and the preprint policy come from the 2025-07-06 Internet Archive copy of the SAGE page; re-confirm on the live page.
+- **OA APC amount:** Sage's price list changes yearly; recheck the Organization Studies row each cycle.
+- The preprint policy comes from the 2025-07-06 Internet Archive copy of the SAGE page; re-confirm on the live page.
 - Exemplar articles must be verified in the official archive or DOI page before being cited as real examples.
 
 ## Machine-readable submission rules
@@ -76,7 +77,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "Organization Studies",
-  "verified": "2026-11-24",
+  "verified": "2026-12-28",
   "rules": {
     "total_words_max": {"value": 13000, "source": "https://journals.sagepub.com/author-instructions/OSS", "note": "research articles, including references and appendices; research articles must be empirical (no conceptual, theoretical or review articles without empirical data since June 2025). Other types: X and Organization Studies essays 7,500 and Agora 2,000, both including references. Read via search-engine rendering (live page returns 403 to automation)"},
     "abstract_words_max": {"value": 300, "source": "https://journals.sagepub.com/author-instructions/OSS"},
@@ -87,8 +88,8 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     "separate_upload_statements": {"value": ["ethics_approval", "informed_consent", "conflict_of_interest", "funding", "data_availability"], "source": "https://journals.sagepub.com/author-instructions/OSS", "note": "under 'Statements and Declarations' on the separate Title Page, not in the anonymised manuscript; write 'Not applicable' where relevant"},
     "reference_style": {"value": "APA 7th edition without exceptions (since 14 August 2025)", "source": "https://journals.sagepub.com/pb-assets/cmscontent/OSS/OS%20Style%20and%20Reference%20Guide_August%202025_rev-1760951092063.pdf"},
     "portal": {"value": "ScholarOne (SAGE track): mc.manuscriptcentral.com/orgstudies", "source": "https://www.egos.org/organization_studies/manuscript_submission_guidelines"},
-    "submission_fee": {"value": null, "note": "the live SAGE page could not be read on 2026-11-24; the 2025-07-06 archive said no fees to submit or publish"},
-    "apc": {"value": null, "note": "Sage Choice OA fee amount not stated on pages readable as of 2026-11-24"}
+    "submission_fee": {"value": "none (no fees payable to submit or publish)", "source": "https://journals.sagepub.com/author-instructions/OSS", "note": "search rendering read 2026-12-28; archive copy of 2025-07-06 says the same"},
+    "apc": {"value": "USD 4,170 / GBP 3,058 for optional open access (Sage Choice 2026 price list); none on the subscription route", "source": "https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx?sfvrsn=4e6e819b_8", "note": "read in the archive capture of 2026-10-13; the list changes yearly"}
   }
 }
 ```

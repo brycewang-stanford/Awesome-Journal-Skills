@@ -29,7 +29,7 @@ Run the question through three filters, in order:
 
 | If the question is best described as… | Better-fit venue | JMS-fit reframe |
 |---------------------------------------|------------------|-----------------|
-| A purely conceptual theory paper, no data | AMR (theory) | Add a phenomenon or empirical engagement, or pitch a Review/JMS Says |
+| A purely conceptual theory paper, no data | AMR (theory) | JMS takes conceptual Original Articles; tie the theory to a phenomenon and a JMS debate, or pitch a Review |
 | US-style hypothetico-deductive, micro-OB, large-N only | AMJ / JoM | Foreground the management-theory contribution and welcome a qualitative complement |
 | Process-philosophical, organization-theory-for-its-own-sake | Organization Studies | Anchor in a management/strategy outcome managers care about |
 | Strategy with an economics/finance identification core | SMJ | Lead with the organizational mechanism, not the estimator |

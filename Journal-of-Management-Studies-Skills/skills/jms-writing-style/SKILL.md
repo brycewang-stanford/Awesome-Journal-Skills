@@ -1,6 +1,6 @@
 ---
 name: jms-writing-style
-description: Use when prose and structure are the bottleneck for a Journal of Management Studies (JMS) manuscript — landing the abstract and intro, sustaining a theory-forward narrative, and meeting house conventions (Harvard refs, UK/US English, 200-word abstract). Polishes the writing; it does not invent the contribution (jms-contribution-framing) or run the analysis.
+description: Use when prose and structure are the bottleneck for a Journal of Management Studies (JMS) manuscript — landing the abstract and intro, sustaining a theory-forward narrative, and meeting house conventions (JMS author–date refs, UK/US English, 200-word abstract). Polishes the writing; it does not invent the contribution (jms-contribution-framing) or run the analysis.
 ---
 
 # Writing Style (jms-writing-style)
@@ -11,7 +11,7 @@ description: Use when prose and structure are the bottleneck for a Journal of Ma
 - The abstract describes activity ("we examine…") instead of stating the contribution
 - The prose is jargon-dense, hedged, or reads like a methods report rather than an argument
 - A reviewer says "I had to dig for the contribution" or "the writing obscures the idea"
-- House conventions (Harvard referencing, abstract length, UK/US English consistency) are unmet
+- House conventions (JMS author–date referencing, abstract length, UK/US English consistency) are unmet
 
 ## The JMS voice
 
@@ -28,7 +28,7 @@ JMS prose is **theory-forward and argumentative** — every section advances the
 
 ## House conventions to enforce
 
-- **Harvard author-date** referencing throughout: "(Author, Year)" in text, alphabetical reference list, page numbers for quotes "(Author, Year, p. XX)". Verify against current author guidance.
+- **JMS author–date** referencing throughout: "(Author, Year)" in text, alphabetical reference list, article titles in quotation marks, page numbers as "(Willmott, 1992, p.12)". Verify against current author guidance.
 - **UK or US English** — pick one and be consistent.
 - **Double-spaced** throughout including notes and references; **endnotes only**, kept minimal (no footnotes).
 - Declare any **use of AI** (including copy-editing) per current policy.
@@ -47,7 +47,7 @@ JMS prose is **theory-forward and argumentative** — every section advances the
 - [ ] Each section leads with its claim, not its activity
 - [ ] Qualitative quotes are woven into theory, not listed
 - [ ] Abstract ≤200 words; 4–6 alphabetical keywords
-- [ ] Harvard author-date referencing applied consistently; UK/US English consistent
+- [ ] JMS author–date referencing applied consistently; UK/US English consistent
 - [ ] Double-spaced, endnotes only; AI use declared
 - [ ] Total length within the inclusive 10,000–13,000-word budget
 - [ ] Constructs defined once and used consistently
@@ -67,7 +67,7 @@ JMS prose is **theory-forward and argumentative** — every section advances the
 【Abstract】contribution stated, ≤200 words, 4–6 keywords? [Y/N]
 【Intro】phenomenon+tension+contribution+design by page 2? [Y/N]
 【Sections lead with claims】[Y/N] — notes
-【House style】Harvard refs · UK/US consistent · double-spaced · endnotes · AI declared? [Y/N]
+【House style】JMS author–date refs · UK/US consistent · double-spaced · endnotes · AI declared? [Y/N]
 【Length】within 10,000–13,000 words inclusive? [Y/N]
 【Next step】jms-submission
 ```

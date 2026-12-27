@@ -1,92 +1,95 @@
 ---
 name: cell-citation
-description: Use to convert references to Cell Press author–date style — in-text "(Smith et al., 2021)", an alphabetical reference list by first author with full author lists, journal names spelled out. This is the OPPOSITE of Science's numbered-by-appearance style.
+description: Use to convert references to Cell Press numbered style — superscript numbers in text, a reference list in order of first citation, surname-first author lists ("et al." only after 10 names) with DOIs. Replaces the author–date style that Cell dropped in October 2022.
 ---
 
 # Reference Style (cell-citation)
 
 ## When to trigger
 
-- References are numbered by appearance (Science/Nature style) and must become author–date.
-- The reference list is ordered by citation order instead of alphabetically.
-- Author lists are truncated with "et al." in the bibliography.
-- You are porting a manuscript from a numbered-style journal to Cell.
+- In-text citations are author–date "(Smith et al., 2021)" or bracketed/italic numbers and must become superscript numbers.
+- The reference list is alphabetical instead of in order of first citation.
+- Author lists are cut to "et al." before the 10th name.
+- You are porting a manuscript from an author–date journal, or from a Cell template older than October 2022.
 
 ## Cell Press citation mechanics
 
-- **In-text: author–date.** Parenthetical "(Smith et al., 2021)" or narrative "Smith et al. (2021) showed…". Multiple: "(Smith et al., 2021; Lee and Cho, 2020)". Two authors: "(Lee and Cho, 2020)". Same author/year: "(Smith et al., 2021a, 2021b)".
-- **Reference list: alphabetical by first author's surname** — NOT numbered, NOT by order of appearance.
-- **Full author lists** in the bibliography (Cell Press does not truncate to "et al." for typical author counts; confirm the cutoff).
-- **Journal names** per Cell Press style (often spelled out / standard form); include year, volume, and pages/article number.
-- A **single reference list** covering main text and STAR Methods.
+- **In-text: superscript numbers** running consecutively, e.g. "Multiple reports support this observation¹,²" or "This observation is supported by Smith et al.¹" (Cell final file requirements, 2025-06 archive capture read 2026-12-28).
+- **Reference list: numbered in order of first citation** — NOT alphabetical.
+- **Author lists:** surname first; "et al." only after 10 author names (stated on Cell Press revision pages).
+- **Journal articles** carry the author list, year, article title, journal abbreviation, volume, page range, and DOI. Articles published online ahead of an issue need the online date and DOI.
+- Only **published or in-press** articles go in the list; unpublished data and personal communications are cited in the text only.
+- A **single reference list** covers the main text, STAR Methods, and supplemental figures with their legends. References cited in any other supplemental item or its legend go in a separate supplemental list, cited as [S1], [S2], … in order of citation there, even when they also appear in the main list.
 
-> This is the **opposite** of *Science*, which uses **numbered references in order of appearance**. If you are transferring from Science (or Nature's numbered convention), you must **re-cite in author–date and re-sort alphabetically** — a mechanical but non-trivial conversion.
+> Cell Press moved its life-science and medical journals, *Cell* included, from author–date to numbered citations for new and revised submissions from **October 2022**. Papers and templates from before that date still show the old style. *Science* is also numbered, but its in-text form and list format differ.
 
 ## Reference formats (shape)
 
 - **Journal article:**
-  `Author, A.B., Author, C.D., and Author, E.F. (2021). Title of the article. Journal Name Volume, pages.`
+  `1. Author, A.B., Author, C.D., and Author, E.F. (2021). Title of the article. Journal Abbrev. Volume, pages. DOI.`
 - **Book:**
-  `Author, A.B. (2020). Book Title, edition (Publisher).`
+  `2. Author, A.B. (2020). Book Title, edition (Publisher).`
 - **Chapter:**
-  `Author, A.B. (2020). Chapter title. In Book Title, C.D. Editor, ed. (Publisher), pp. xx–yy.`
+  `3. Author, A.B. (2020). Chapter title. In Book Title, C.D. Editor, ed. (Publisher), pp. xx–yy.`
 - **Dataset/code:** cite with repository, accession/DOI, and year (consistent with `cell-data`).
-- **Preprint:** include the server (e.g., bioRxiv) and DOI.
+- **Preprint:** include the server (e.g., bioRxiv) and DOI; cite the published version instead once there is one.
 
-> Surname precedes initials in the list; "and" before the final author; year in parentheses after the author list. Use a Cell Press CSL/style file to enforce this.
+> Surname precedes initials in the list; "and" before the final author; year in parentheses after the author list. Use a current Cell Press CSL/EndNote style file to enforce this.
 
-## Common conversion fixes (numbered → Cell author–date)
+## Common conversion fixes (→ Cell numbered style)
 
-| From (Science/numbered)            | To (Cell author–date)                          |
+| From                               | To (Cell)                                      |
 |------------------------------------|------------------------------------------------|
-| "*(12)*" in text                   | "(Smith et al., 2021)"                          |
-| List ordered by appearance         | list **alphabetical** by first author           |
+| "(Smith et al., 2021)" in text     | superscript number                             |
+| "*(12)*" in text (Science)         | superscript number                             |
+| List **alphabetical** by author    | list in **order of first citation**            |
 | "A. B. Author, …" (initials first) | "Author, A.B., …" (surname first)               |
-| Truncated "et al." in biblio       | full author list                                |
-| Merged notes-and-references list   | references only; move notes to text/footnotes   |
-| Numbers resolve to list positions  | every in-text (Author, year) resolves to an entry |
+| "et al." after a few names         | full list up to 10 names                       |
+| Merged notes-and-references list   | references only; move notes to the text        |
+| One number covering several papers | one article per reference                      |
 
-## Worked conversion (numbered → Cell author–date)
+## Worked conversion (author–date → Cell)
 
-A Science-style sentence and its list entry:
-
-> Loss of XYZ1 expands the stem pool *(7)*.
-> 7. A. B. Smith, C. D. Lee, E. F. Wong, *Cell* **180**, 233–247 (2020).
-
-Converted to Cell Press style, the in-text marker becomes the name-year token and the entry moves into the single alphabetical list with surname-first initials, full author list, spelled-out journal, and the year in parentheses after the authors:
+An author–date sentence and its list entry:
 
 > Loss of XYZ1 expands the stem pool (Smith et al., 2020).
 > Smith, A.B., Lee, C.D., and Wong, E.F. (2020). Title of the article. Cell *180*, 233–247.
 
-Note the mechanical traps this exposes: initials flip to follow the surname, "and" precedes the final author, the citation-order number is discarded entirely, and the entry re-sorts by "S" rather than by where it first appeared. Do all of these in one pass or the list and the in-text markers drift out of sync.
+Converted to Cell Press style, with this as the seventh source cited in the paper:
+
+> Loss of XYZ1 expands the stem pool.⁷
+> 7. Smith, A.B., Lee, C.D., and Wong, E.F. (2020). Title of the article. Cell *180*, 233–247. https://doi.org/…
+
+Note the mechanical traps this exposes: the entry moves from "S" to its citation position, a/b year suffixes disappear, and every later number shifts when a citation is inserted. Let the reference manager do the numbering and re-run it after the last text edit.
 
 ## STAR Methods and the single list
 
-Cell uses **one** reference list for the whole paper, including citations that appear only in STAR Methods (protocols, algorithms, prior reagents). Do not build a separate methods bibliography. A common failure when porting from a journal that footnotes methods is orphaned method citations that never made it into the alphabetical list — sweep the STAR Methods text for name-year tokens and confirm each resolves. Software and datasets cited in the Key Resources Table follow `cell-data` conventions (repository, accession/DOI, version) rather than the journal-article shape.
+Cell uses **one** reference list for the main text and STAR Methods, including citations that appear only in STAR Methods (protocols, algorithms, prior reagents). Do not build a separate methods bibliography. A common failure when porting from a journal that footnotes methods is orphaned method citations that never made it into the list — sweep the STAR Methods text and confirm each citation resolves. Software and datasets cited in the Key Resources Table follow `cell-data` conventions (repository, accession/DOI, version) rather than the journal-article shape.
 
 ## Tooling
 
-- Use Zotero/EndNote with the **Cell Press** CSL/style; do a final manual pass on author-list completeness and journal-name form (managers often truncate).
-- Verify every in-text "(Author, year)" has a matching alphabetical entry, and that a/b suffixes disambiguate same-author/year citations.
-- Watch narrative vs. parenthetical placement: "Smith et al. (2020) showed…" keeps only the year in parentheses, while a parenthetical cite wraps both name and year — reference managers frequently mangle the narrative form on conversion.
+- Use Zotero/EndNote with the current **Cell Press** CSL/style (numeric since 2022; an old local copy may still give author–date); do a final manual pass on author lists, journal abbreviations, and DOIs.
+- Verify every superscript number has a matching entry, and that numbers first appear in ascending order.
+- Watch narrative citations: "Smith et al.¹ showed…" keeps the name in the text and only the number as superscript.
 
 ## Output format
 
 ```
-【Style detected】 numbered-by-appearance / Nature / other → Cell author–date
-【In-text】 author–date "(Smith et al., 2021)"? yes/no
-【List order】 alphabetical by first author? yes/no
-【Author lists】 full (not et al.) in biblio? surname-first? yes/no
-【Same-author/year】 a/b suffixes applied? yes/no
+【Style detected】 author–date / Science / Nature / other → Cell numbered superscript
+【In-text】 superscript numbers, consecutive? yes/no
+【List order】 by first citation? yes/no
+【Author lists】 full up to 10 names? surname-first? yes/no
+【DOIs】 present for journal articles? yes/no
 【Unresolved citations】 [...]
 【Next】 cell-submission
 ```
 
 ## Anti-patterns
 
-- **Do not** leave numbered "(12)" citations anywhere in a Cell manuscript.
-- **Do not** order the reference list by appearance — Cell is **alphabetical**.
-- **Do not** truncate author lists with "et al." in the bibliography.
-- **Do not** copy Science's numbered convention by reflex — Cell is author–date.
+- **Do not** leave "(Author, year)" citations in a Cell manuscript.
+- **Do not** order the reference list alphabetically — Cell numbers by first citation.
+- **Do not** cut author lists to "et al." before 10 names.
+- **Do not** copy the style of a pre-2022 *Cell* paper — it used author–date.
 
-> Confirm the exact author–date format, author-list cutoff, and journal-name style against current Cell Press author guidelines.
+> Initial submission is format-free, so this pass matters most for revised and final files.
+> Sources: Cell final file requirements, https://web.archive.org/web/20250601115528/https://www.cell.com/pb-assets/journals/EM/MasterFFCs/CELLFFC-1748635145927.pdf, and Cell Press announcement, https://www.cell.com/news-do/Cell-Press-referencing-style (search rendering), both 2026-12-28.

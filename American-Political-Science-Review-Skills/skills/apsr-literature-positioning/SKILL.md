@@ -1,12 +1,13 @@
 ---
 name: apsr-literature-positioning
-description: Use when positioning an American Political Science Review (APSR) manuscript against the literature so it reads as a discipline-wide contribution. APSR readers span subfields, so the paper must engage the literatures they expect and avoid the desk-rejection trigger of "failure to engage the relevant literatures." Stakes the contribution; it does not write the lit review.
+description: Use when positioning an American Political Science Review (APSR) manuscript against the literature so it reads as a discipline-wide contribution. APSR readers span subfields, so the paper must engage the literatures they expect and avoid the classic failure to engage the relevant literatures. Stakes the contribution; it does not write the lit review.
 ---
 
 # Literature Positioning (apsr-literature-positioning)
 
-APSR's peer-review policy lists **"failure to engage the relevant literature(s)"** as an explicit
-**desk-rejection** ground. Positioning is therefore not throat-clearing — it is survival. The goal is
+APSR's former peer-review policy listed **"failure to engage the relevant literature(s)"** as a
+**desk-rejection** ground (not restated on the live pages, 需复核), and roughly two-thirds of
+submissions are not sent out. Positioning is therefore not throat-clearing — it is survival. The goal is
 to place the paper where a **general** political-science audience can see the gap and the move.
 
 ## When to trigger

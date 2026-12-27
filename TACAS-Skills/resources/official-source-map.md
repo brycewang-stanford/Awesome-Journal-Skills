@@ -2,7 +2,8 @@
 
 Access date: 2026-07-09. The ETAPS 2027 joint call, the TACAS 2027 and TACAS artifact pages, the
 ETAPS 2026 call, the TACAS 2026 page and the ETAPS series pages were **re-verified 2026-12-27** by
-direct `curl` fetch.
+direct `curl` fetch. The ETAPS 2026 past-conference and Best Paper Awards pages, the TACAS 2026 accepted-paper
+list and Springer's Crossref records for the TACAS 2026 volumes were also read on 2026-12-27.
 
 **Edition status, checked 2026-12-27.** The latest published call is **TACAS 2027** (33rd edition,
 ETAPS 2027, Copenhagen, April 10-15, 2027). Its paper deadline, October 15, 2026, **has passed**, as
@@ -23,9 +24,9 @@ advice.
 
 On 2026-12-27 `etaps.org`, `tacas.info` and `sv-comp.sosy-lab.org` answered direct fetches, so rows
 with that date are first-hand. `link.springer.com` returned HTTP 503 and `dblp.org` a bot check, so the
-TACAS 2026 volume facts (LNCS numbers, paper counts) were **not** re-read and keep their 2026-07-09
-date; that pass read search-engine renderings because the sites then returned 403. Facts that could not
-be pinned are labeled **待核实**.
+TACAS 2026 LNCS numbers were **not** re-read and keep their 2026-07-09 date; that pass read search-engine
+renderings because the sites then returned 403. The paper counts were checked on 2026-12-27 against the
+chapter records Springer deposits with Crossref (sources 16, 17).
 
 ## Primary official sources
 
@@ -46,6 +47,9 @@ be pinned are labeled **待核实**.
 | 13 | https://etaps.org/about/artifact-badges/ | ETAPS badge guidelines: at most one of Functional / Reusable; Available needs a DOI referenced in a data availability statement | 2026-12-27 |
 | 14 | https://etaps.org/2028/ | ETAPS 2028: Karlsruhe, April 2-7, 2028; no call yet | 2026-12-27 |
 | 15 | https://sv-comp.sosy-lab.org/2027/ | SV-COMP 2027 (16th), hosted at TACAS 2027 | 2026-12-27 |
+| 16 | https://api.crossref.org/works?filter=isbn:9783032227515&rows=100 | Springer's Crossref records for TACAS 2026 Part I (DOI 10.1007/978-3-032-22752-2): 34 chapters with page ranges | 2026-12-27 |
+| 17 | https://api.crossref.org/works?filter=isbn:9783032227492&rows=100 | Springer's Crossref records for TACAS 2026 Part II (DOI 10.1007/978-3-032-22749-2): 38 chapters with page ranges | 2026-12-27 |
+| 18 | https://etaps.org/awards/best-paper/ and https://etaps.org/2026/past-conference/ | ETAPS 2026 award winners, including distinguished papers and the TACAS artifact award | 2026-12-27 |
 
 ## Verified 2027 facts used in skills (2026 where stated)
 
@@ -94,8 +98,10 @@ be pinned are labeled **待核实**.
   authors, **no article processing charge for authors** (sources 8, 9). TACAS 2026 appeared as **LNCS
   16505 + 16506** (Proceedings Part I + Part II) (sources 4, 5, read 2026-07-09).
 - **TACAS 2026 was the 32nd edition**, at **ETAPS 2026 (29th)** in **Turin, Italy**, main conferences 13-16
-  April 2026. Outcome (reported): **52 full papers, 4 short papers, and 16 SV-COMP papers** selected from
-  **177 submissions** (source 4 rendering of 2026-07-09; 待核实 on the exact split).
+  April 2026. Outcome: **52 full papers, 4 short papers, and 16 SV-COMP papers**. Springer's Crossref chapter
+  records give the same split: 34 chapters in Part I and 38 in Part II, of which 56 are listed as accepted
+  papers (4 of them 8-9 pages long) and 16 are SV-COMP chapters (sources 1, 16, 17). The figure of **177
+  submissions** comes only from Springer's volume description, read as a search rendering (source 4).
 - **SV-COMP 2027 is the 16th** edition, hosted at TACAS 2027 (source 15).
 - **SV-COMP 2026** is the **15th International Competition on Software Verification**, hosted at
   TACAS 2026 and organized by **Dirk Beyer (LMU Munich)** and **Jan Strejček (Masaryk University)**;
@@ -127,7 +133,12 @@ The TACAS 2026 cycle had the same shape: paper 16 Oct 2025, mandatory artifact 3
   (source 1). An earlier version of this map attributed the 2027 chairs to 2026.
 - **Awards:** distinguished papers in each conference, from which the EAPLS, EASST, EATCS and Best Tool
   Paper awards are chosen; ETAPS Test-of-Time, Test-of-Time Tool and Doctoral Dissertation awards
-  (source 9). Winners of the 2026 slate were not checked (**待核实**).
+  (source 9).
+- **ETAPS 2026 winners from TACAS** (source 18): **Best Tool Paper** and **TACAS Distinguished Artifact**, Schreiber,
+  Niemetz and Preiner, "Massively Parallel Bit-Precise Verification with Bitwuzla and Mallob"; **EAPLS Best
+  Paper**, Frohn, J. Giesl, P. Giesl and Lommen, "On Deciding Constant Runtime of Linear Loops". The EATCS
+  awards went to a FoSSaCS and an ESOP paper, the EASST award to "Don't Go MAD with Anomalies!" (Romão et al.),
+  which is not on the TACAS 2026 accepted list. The awards page also lists the distinguished papers.
 
 ## No editor-in-chief; open access without author-facing APC
 
@@ -147,7 +158,7 @@ author-pays journal APC.
 - The per-category blind model wording (double-blind for research; single-blind for the rest).
 - SV-COMP participation rules, benchmark categories, and the competition-paper format.
 - The per-author submission cap and the data availability statement requirement.
-- Everything about TACAS 2028: no call published on 2026-12-27.
+- Everything about TACAS 2028: no call published on 2026-12-27; recheck each cycle.
 
 ## Machine-readable submission rules
 

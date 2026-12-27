@@ -36,7 +36,7 @@ Pick **one** primary spine; a second axis can order studies within a section, bu
 
 Stress-test by placing 5 hard cases (studies that resist categorization). If three have no home, the spine is wrong — redesign before drafting.
 
-> The spine is also what lets an ARPsych review be *selective without being incomplete*: once each cell is defined, confirmatory studies can be cited in clusters within their cell while the prose discusses only the cell-defining work. This is how you honor coverage and the assigned-length envelope at once (检索于 2026-06；以官网为准). Design the spine before deciding what to foreground.
+> The spine is also what lets an ARPsych review be *selective without being incomplete*: once each cell is defined, confirmatory studies can be cited in clusters within their cell while the prose discusses only the cell-defining work. This is how you honor coverage and the assigned-length envelope at once. Design the spine before deciding what to foreground.
 
 ## Checklist
 
@@ -44,7 +44,7 @@ Stress-test by placing 5 hard cases (studies that resist categorization). If thr
 - [ ] The review's one-sentence *argument about the field* is written
 - [ ] Every category traces to evidence-matrix rows (no empty rhetorical buckets)
 - [ ] The framework reconciles at least one apparent contradiction in the literature
-- [ ] Empty cells surfaced as *open questions* (the future agenda ARPsych expects)
+- [ ] Empty cells surfaced as *open questions* (the future agenda)
 - [ ] 5 hard-case studies each have a natural home
 - [ ] Section headings name *ideas/mechanisms*, not "fMRI vs. behavioral"
 - [ ] An adjacent psychologist could restate the spine and slot a new study into it

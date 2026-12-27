@@ -16,7 +16,7 @@ description: Use when a Journal of Political Economy (JPE) decision letter (R&R 
 
 ## Reading the decision letter
 
-- The **co-editor's letter** is the binding document (at JPE the handling co-editor — Chicago-centered board led by Esteban Rossi-Hansberg, or a companion lead editor: John List for JPE Microeconomics, Greg Kaplan for JPE Macroeconomics — writes it). Identify which referee points the co-editor flags as essential vs. optional and prioritize accordingly.
+- The **co-editor's letter** is the binding document (at JPE the handling co-editor writes it; the lead editors are Esteban Rossi-Hansberg at the flagship, John List at JPE Microeconomics, and Greg Kaplan at JPE Macroeconomics). Identify which referee points the co-editor flags as essential vs. optional and prioritize accordingly.
 - Separate requests into: (a) must-do for the co-editor, (b) reasonable and cheap, (c) costly or wrong-headed. Negotiate (c) with evidence, not assertion.
 - A JPE co-editor and referees care most about the *economic argument*: expect demands to strengthen the mechanism, address a GE/selection objection, or sharpen identification. Treat those as first-order.
 - Plan replication readiness now: a conditional accept triggers the **JPE Data Editor's** reproducibility check and deposit to the **JPE Dataverse** (see `jpe-replication-package`).

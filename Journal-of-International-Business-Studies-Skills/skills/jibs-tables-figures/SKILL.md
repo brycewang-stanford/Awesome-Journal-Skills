@@ -1,6 +1,6 @@
 ---
 name: jibs-tables-figures
-description: Use when finalizing the tables and figures for a Journal of International Business Studies (JIBS) manuscript — cross-country descriptives, correlation/result tables, measurement-invariance and CMV diagnostic exhibits, cross-level interaction plots, and country-coverage maps, all in JIBS Style Guide form and counted inside the word limit. Polishes exhibits; do not invoke until the model and contribution are settled.
+description: Use when finalizing the tables and figures for a Journal of International Business Studies (JIBS) manuscript — cross-country descriptives, correlation/result tables, measurement-invariance and CMV diagnostic exhibits, cross-level interaction plots, and country-coverage maps, all in JIBS Style Guide form. Polishes exhibits; do not invoke until the model and contribution are settled.
 ---
 
 # Exhibits in JIBS House Style (jibs-tables-figures)
@@ -10,9 +10,9 @@ description: Use when finalizing the tables and figures for a Journal of Interna
 - Results are stable and you are building the main tables and figures
 - A reviewer says an exhibit is not self-explanatory or off house style
 - You need to display cross-country structure, invariance, or cross-level interactions clearly
-- You must trim exhibits because JIBS counts tables/figures inside the word limit
+- You must trim exhibits (contribution-to-length ratio, or a Research Note, where everything counts)
 
-## Remember: exhibits count toward the JIBS word limit
+## Exhibits and the JIBS word limit
 
 JIBS articles are ~10,000 words (strong/broad) or ~7,000 (narrower); the word count covers abstract, text, endnotes, and references, while tables, figures, and online supplemental appendices can follow (Research Notes of 4,000-6,000 words count everything). Exhibits still compete for reviewer attention and the contribution-to-length ratio: keep only exhibits that carry the cross-border argument, and push full invariance and robustness output to an online appendix.
 
@@ -60,7 +60,7 @@ See a full fitted-result → exhibit chain in the [JF execution walkthrough](../
 【Invariance summary】configural/metric/scalar reported ...
 【Main table】nested columns; SE clustering; ID diagnostics ...
 【Interaction figure】simple slopes, moderator labeled ...
-【Word-budget impact】exhibits trimmed to fit inclusive limit ...
+【Word-budget impact】article: exhibits outside the count; Research Note: everything counted ...
 【Next step】jibs-writing-style
 ```
 
@@ -69,4 +69,4 @@ See a full fitted-result → exhibit chain in the [JF execution walkthrough](../
 - Exhibits that restate coefficients instead of clarifying the cross-country result.
 - Correlation tables without reliabilities or without marking variable level.
 - Interaction "tables" with no simple-slopes plot.
-- Forgetting that tables/figures/appendices count toward the JIBS word limit.
+- Forgetting that a Research Note counts tables, figures, and appendices, although a full article does not.

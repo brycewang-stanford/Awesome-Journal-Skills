@@ -14,7 +14,8 @@ description: Use when running the final pre-submission preflight for Human Relat
 
 ## Process facts (source map re-verified 2026-11-24; re-confirm on the official pages)
 
-- HR is published by **SAGE for the Tavistock Institute of Human Relations** (founded 1947, monthly). Submission is through **ScholarOne / ManuscriptCentral** (mc.manuscriptcentral.com/hr).
+- HR is published by **SAGE for the Tavistock Institute of Human Relations** (founded 1947, monthly). Submission is through **ScholarOne / ManuscriptCentral** (mc.manuscriptcentral.com/hr; linked from SAGE's author instructions, 2025-07-15 archive capture).
+- **Fees:** no submission fee is stated on the journal's pages (read 2026-12-28), and the journal makes no page charges. Open access is optional (Sage Choice) and costs **USD 4,170 / GBP 3,058** on the 2026 price list; recheck each year.
 - **Review model: double-anonymous.** The manuscript must contain no author names or identifying details and no links to external websites that could reveal authorship.
 - **Length: 13,000 words total**, including the abstract, text, endnotes, references and appendices but **excluding tables and figures**; over-length or mis-formatted manuscripts are sent back (re-verified 2026-11-24 against the Jan 2026 "How to prepare your submission" PDF；以官网为准).
 - **Abstract: 100–200 words**, jargon-free, stating the topic/question, approach, and theoretical contribution; **keywords**: your main 3 or 4 key phrases plus at least 3 or 4 additional key words.
@@ -29,9 +30,9 @@ description: Use when running the final pre-submission preflight for Human Relat
 
 ### Anonymization (double-anonymous)
 - [ ] No author names, affiliations, or acknowledgements anywhere in the manuscript (acknowledgements are added only after acceptance)
-- [ ] Self-citations phrased neutrally (no "in our earlier work")
+- [ ] Self-citations in the third person (no "in our earlier work", no "Author, 2006" or similar placeholders)
 - [ ] No live URLs, no identifying field-site/organization names, no grant numbers that reveal authorship
-- [ ] A separate (non-anonymized) title page uploaded as its own file, per portal fields
+- [ ] Author details entered in ScholarOne, never in the manuscript; a separate title page only if the portal asks for one (待核实: the January 2026 PDF does not mention one)
 
 ### Format & style
 - [ ] Total length **≤13,000 words** including abstract, endnotes, references and appendices (tables and figures excluded)
@@ -40,7 +41,7 @@ description: Use when running the final pre-submission preflight for Human Relat
 - [ ] Exhibits legible and anonymized; Word-made tables/figures placed after the references, one per page
 
 ### Declarations & files (ScholarOne)
-- [ ] Cover letter to the editors: the contribution, HR fit, and **AI-use declaration** (if any)
+- [ ] Cover letter to the editors: the contribution, HR fit, **which recent Human Relations works the paper connects to** (required by the January 2026 PDF), and **AI-use declaration** (if any)
 - [ ] Data transparency matrix attached if the dataset spans multiple papers
 - [ ] Article type selected correctly (do not submit a stand-alone review outside the special-issue call)
 - [ ] Ethics/COPE compliance confirmed; not under review elsewhere; AI not listed as an author
@@ -81,7 +82,7 @@ it lists as *not checked* still needs the manual items below.
 ```text
 【Journal】Human Relations
 【Skill】humrel-submission
-【Anonymization】no author/site/grant tells; separate title page? [Y/N]
+【Anonymization】no author/site/grant tells in the manuscript? [Y/N]
 【Length】≤13,000 words incl. refs + appendices? [Y/N]
 【Abstract】100–200 words + key-phrase keywords? [Y/N]
 【Style】SAGE Harvard references consistent? [Y/N]

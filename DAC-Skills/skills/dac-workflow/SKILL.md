@@ -1,6 +1,6 @@
 ---
 name: dac-workflow
-description: Use to plan a full ACM/IEEE Design Automation Conference (DAC) Research-Manuscript campaign backward from the mid-November manuscript deadline through the two-stage abstract-then-manuscript submission on Softconf, the winter review, the March notification, the end-of-March proceedings manuscript and IEEE copyright form for IEEE Xplore and the ACM Digital Library, the April registration and slide deadlines, and the July conference in San Jose — with the Engineering-Track side calendar.
+description: Use when planning a full ACM/IEEE Design Automation Conference (DAC) Research-Manuscript campaign backward from the mid-November manuscript deadline through the two-stage abstract-then-manuscript submission on Softconf, the winter review, the March notification, the end-of-March proceedings manuscript and IEEE copyright form for IEEE Xplore and the ACM Digital Library, the April registration and slide deadlines, and the July conference in San Jose — with the Engineering-Track side calendar.
 ---
 
 # DAC Workflow
@@ -9,7 +9,7 @@ Run the DAC year backward from the deadline. DAC's Research-Manuscript cycle is 
 deadline in mid-November** (DAC 2027: manuscript 18 November 2026) leading to a **July**
 conference (DAC 2027: San Jose Convention Center, California, 11-14 July 2027). Unlike the
 two-cycle software venues, DAC gives you one archival shot per year, so the calendar is
-unforgiving. Every date below is the **DAC 2027 timeline** read on 2026-11-24 from
+unforgiving. Every date below is the **DAC 2027 timeline** read on 2026-12-27 from
 `dac.com/2027/program/research-manuscript-submissions`; its submission stages have already closed,
 so for a new paper reopen the next call first (`resources/official-source-map.md`).
 
@@ -25,8 +25,8 @@ DAC splits the research submission into **two stages on the Softconf/START syste
 - **Stage 2 — Manuscript.** Upload the anonymized 6+1-page PDF by the manuscript deadline. There is
   **no grace period** to fix a malformed or non-anonymous PDF after the cutoff.
 
-Register with the real title and abstract, not a placeholder — the abstract drives which TPC
-members bid on and are assigned to your paper.
+Register with the real title and abstract, not a placeholder — the abstract is what the TPC sees when
+assigning reviewers to your paper.
 
 ## The DAC 2027 research calendar (official timeline — verify each cycle)
 
@@ -56,8 +56,8 @@ response. Do not plan a rebuttal window into your calendar.
   11 January 2027; accept/reject 8 March 2027; presenter registration 10 April 2027). No
   manuscript, no publication; see `dac-topic-selection`.
 - **Late Breaking Results (LBR):** DAC 2026 ran a short poster-style LBR track on
-  `softconf.com/dac26/lbr26`; the DAC 2027 call lists none as of 2026-11-24 (**待核实** whether
-  one is added). Rejected research manuscripts may instead be **invited to a Work-in-Progress
+  `softconf.com/dac26/lbr26`; the DAC 2027 call lists none as of 2026-12-27 (recheck
+  during the cycle). Rejected research manuscripts may instead be **invited to a Work-in-Progress
   poster** (not published).
 - **Special Sessions / Panels / Tutorials / Workshops:** proposal-based, their own timelines.
 

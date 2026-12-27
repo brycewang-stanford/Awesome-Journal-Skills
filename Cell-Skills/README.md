@@ -13,7 +13,7 @@ English | [简体中文](README.zh-CN.md)
 
 Agent skill stack for manuscripts targeted at **Cell** (Cell Press) — the flagship molecular and cell-biology research journal.
 
-This pack is opinionated. It is **not** a generic "scientific writing" toolbox. It is a **Cell-specific** stack that encodes the journal's editorial bar — **a complete, mechanistic, hypothesis-driven story** with multiple converging lines of evidence — and the concrete conventions that follow: the single-narrative Article, the signature **Highlights / eTOC blurb / Graphical Abstract** trio, the ≤150-word unstructured **Summary**, **STAR Methods** with the **Key Resources Table** and **Resource Availability**, data/code deposition (with **Mendeley Data** as Elsevier's default), Cell Press **author–date** references, and a conceptual-advance cover letter.
+This pack is opinionated. It is **not** a generic "scientific writing" toolbox. It is a **Cell-specific** stack that encodes the journal's editorial bar — **a complete, mechanistic, hypothesis-driven story** with multiple converging lines of evidence — and the concrete conventions that follow: the single-narrative Article, the signature **Highlights / eTOC blurb / Graphical Abstract** trio, the ≤150-word unstructured **Summary**, **STAR Methods** with the **Key Resources Table**, the main-text **Resource Availability** section, data/code deposition (with **Mendeley Data** as Elsevier's default), Cell Press **numbered superscript** references, and a conceptual-advance cover letter.
 
 ---
 
@@ -25,12 +25,12 @@ Cell imposes constraints that differ materially from field journals — and from
 |---------------------------|--------------------------------------------------------------|-------------------------------------------------------------|
 | Editorial bar             | A **complete, mechanistic story** with converging evidence   | Single-observation / descriptive papers are **pre-review rejected** |
 | Article structure         | Summary · Intro · Results · Discussion · **STAR Methods**     | A free-text Methods section is off-style                     |
-| Signature artifacts       | **Highlights**, **eTOC blurb**, **Graphical Abstract**       | Missing/weak artifacts hurt at every editorial stage         |
-| Highlights                | 3–4 bullets, each **≤ 85 characters**                        | Full sentences or overruns are non-compliant                 |
-| Summary (abstract)        | Single paragraph, **≤ ~150 words**, mechanism named, quantified | Long/structured abstracts are off-style                   |
+| Signature artifacts       | **Highlights**, **eTOC blurb**, **Graphical Abstract**       | All three are required at final submission                   |
+| Highlights                | 3–4 bullets, each **≤ 85 characters**                        | Overruns are non-compliant; short fragments fit best         |
+| Summary (abstract)        | Single paragraph, **≤ 150 words**, mechanism named, quantified | Long/structured abstracts are off-style                   |
 | Methods                   | **STAR Methods** + Key Resources Table + Resource Availability | Reagents need source + RRID/catalog #                     |
 | Data & code               | Deposited with accession/DOI; **Mendeley Data** default; 3-bullet statement | "On request" not acceptable for primary data       |
-| References                | **Author–date**, **alphabetical** list, full author lists     | Numbered-by-appearance (Science) must be converted          |
+| References                | **Superscript numbers**, list in **citation order**, "et al." after 10 names | Author–date (Cell's pre-October-2022 style) must be converted |
 | Over-claiming             | A top rejection reason; reviewers demand a complete story    | Conclusions must not outrun the evidence                    |
 
 Generic "scientific writing" packs do not encode these venue constraints.
@@ -85,7 +85,7 @@ cell-summary        (≤150-word Summary — polish)
         ▼
 cell-highlights     (Highlights + eTOC blurb + Graphical Abstract — polish)
         ▼
-cell-citation       (Cell Press author–date style — polish)
+cell-citation       (Cell Press numbered style — polish)
         ▼
 cell-submission     (cover letter + preflight)
         ▼
@@ -103,13 +103,13 @@ cell-rebuttal       (after review)
 | `cell-workflow`      | Router — decides which sub-skill to invoke next                          |
 | `cell-fit`           | Pre-review filter: complete mechanistic story; Cell Press venue routing  |
 | `cell-framing`       | Lock the single narrative arc and a declarative title                    |
-| `cell-highlights`    | Highlights (≤85 chars), eTOC blurb (~50 words), Graphical Abstract        |
+| `cell-highlights`    | Highlights (≤85 chars), eTOC blurb (≤50 words), Graphical Abstract        |
 | `cell-summary`       | ≤150-word unstructured Summary, mechanism named, quantified              |
-| `cell-writing`       | Article structure; length budget (~45,000 chars); STAR Methods location  |
+| `cell-writing`       | Article structure; length budget (under 7,000 words, ≤7 display items); STAR Methods location  |
 | `cell-figures`       | Column sizing (85/114/174 mm), ≥6–7 pt fonts, show-the-data, integrity    |
 | `cell-star-methods`  | Key Resources Table + Resource Availability (3 subsections) + QSA         |
 | `cell-data`          | Deposition (GEO/PDB/PRIDE/Mendeley Data), accessions, 3-bullet statement  |
-| `cell-citation`      | Cell Press author–date style, alphabetical list, full author lists        |
+| `cell-citation`      | Cell Press numbered superscript style, citation-order list, DOIs          |
 | `cell-submission`    | Full preflight checklist + cover-letter template                          |
 | `cell-rebuttal`      | Decision triage, experiment prioritization, point-by-point response       |
 
@@ -129,10 +129,10 @@ cell-rebuttal       (after review)
 | Signature artifact | Highlights + eTOC + Graphical Abstract | One-sentence summary (Science) / summary paragraph (Nature) | Same Cell Press artifacts |
 | Abstract           | **Summary**, ≤150 w, unstructured | Science ≤125 w + one-sentence summary | Similar Cell Press Summary       |
 | Methods            | **STAR Methods** + KRT            | Methods section / Supplementary    | Also STAR Methods                   |
-| References         | **Author–date, alphabetical**     | Science: **numbered by appearance** | Cell Press author–date              |
+| References         | **Superscript numbers, citation order** | Also numbered; list format differs | Cell Press numbered style     |
 | When to switch     | —                                 | If you want the widest audience    | Molecular Cell (molecular focus) / Cell Reports (less broad) / CRM (translational) |
 
-> Note: Cell uses **author–date** references — the **opposite** of *Science*'s numbered-by-appearance style. For Science, see the sibling [Science-Skills](https://github.com/brycewang-stanford/awesome-journal-skills/tree/main/Science-Skills) pack; for Nature, see [nature-skills](https://github.com/Yuan1z0825/nature-skills).
+> Note: Cell has used **numbered superscript** references since October 2022; older *Cell* papers show author–date. For Science, see the sibling [Science-Skills](https://github.com/brycewang-stanford/awesome-journal-skills/tree/main/Science-Skills) pack; for Nature, see [nature-skills](https://github.com/Yuan1z0825/nature-skills).
 
 ---
 

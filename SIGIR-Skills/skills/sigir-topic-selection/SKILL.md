@@ -7,7 +7,7 @@ description: Use when deciding whether a project belongs at SIGIR and in which o
 
 Two decisions, in order: (1) is this an information-retrieval contribution at all,
 and (2) which SIGIR track owns it. Both are cheaper to get right in October than to
-learn from reviews in March. SIGIR 2027's published lineup (sigir2027.org, checked
+learn from reviews in April. SIGIR 2027's published lineup (sigir2027.org, checked
 2026-12-27, all calls out) — Full, Short, Resource, Reproducibility and Replicability,
 Demonstrations, Perspectives, Industry (SIRIP) and Low Resource Environments — makes the second
 decision genuinely multi-way.

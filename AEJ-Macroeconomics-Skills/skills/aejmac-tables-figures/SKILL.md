@@ -14,7 +14,7 @@ description: "Use when building or revising exhibits for an American Economic Jo
 
 ## The AEJ: Macro exhibits bar
 
-AEJ: Macro follows **AEA house style** (applied by the AEA at copyediting; the submitted PDF need not pre-conform, but clean exhibits speed review). Macro adds its own conventions: the **impulse-response function** is the workhorse figure, and the **headline quantity** (multiplier, peak response, welfare cost, share of variance) must be readable off the exhibit. Every exhibit should be **self-contained**: title, axis labels with units and horizon, sample, and the inference object (bands / SE) in the note.
+AEJ: Macro follows **AEA house style** (required for accepted articles; optional at submission, but clean exhibits speed review). Macro adds its own conventions: the **impulse-response function** is the workhorse figure, and the **headline quantity** (multiplier, peak response, welfare cost, share of variance) must be readable off the exhibit. Every exhibit should be **self-contained**: title, axis labels with units and horizon, sample, and the inference object (bands / SE) in the note.
 
 ## Figure conventions (macro-specific)
 
@@ -36,7 +36,7 @@ AEJ: Macro follows **AEA house style** (applied by the AEA at copyediting; the s
 ## Main text vs. online appendix
 
 - Main text: the **decisive** IRFs, the headline table, the model-fit figure. AEJ: Macro's recommended maximum is 40 pages at 11-point (45 at 12-point) including exhibits, references, and appendices (检索于 2026-11-24；以官网为准), so exhibits compete for space.
-- Online appendix: full robustness IRFs, additional moments, alternative specifications, derivations.
+- Online appendix: full robustness IRFs, additional moments, alternative specifications, nonessential derivations (proofs of formal results must be in the paper).
 
 ## Execution bridge (StatsPAI / Stata MCP)
 
@@ -68,7 +68,7 @@ See a full fitted-result → exhibit chain in the [JF execution walkthrough](../
 - Tables of raw VAR coefficients with no impulse responses or implied quantity
 - Significance stars in tables (the AEA style guide prohibits them), or stars with standard errors omitted
 - A model "matches the data" claimed in prose with no overlay figure
-- Exhibits readable only with a magnifying glass after the AEA's two-column typesetting
+- Exhibits readable only with a magnifying glass after the AEA's typesetting
 
 ## Output format
 

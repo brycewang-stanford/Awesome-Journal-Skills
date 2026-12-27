@@ -14,10 +14,10 @@ description: Use when deciding whether a question belongs in Human Relations (HR
 
 ## What makes a question an HR question
 
-HR is the **interdisciplinary social-science journal of relationships at and around work**. Its self-description is the test: research that advances "our understanding of social relationships at and around work through theoretical development and empirical investigation." Three things travel together for a strong HR topic:
+HR is the **interdisciplinary social-science journal of relationships at and around work**. Its self-description is the test: research that advances "our understanding of social relationships in and around work through theoretical development and empirical investigation." Three things travel together for a strong HR topic:
 
 1. **The relational/social core.** The phenomenon is about people *in relation* — power, identity, meaning, conflict, control, solidarity, emotion, institutions — not a firm-level performance lever or an isolated individual trait. If the question could be answered without reference to social relations, it is probably not HR.
-2. **A theoretical stake, declared early.** HR runs an editorial scoping screen and demands "a unique and substantive theoretical contribution"; "suitable data are a necessary but not sufficient feature to get to full peer review." A topic that is only descriptive or only managerial-prescriptive will not clear the screen.
+2. **A theoretical stake, declared early.** HR runs an editorial scoping screen and demands "a strong theoretical and/or empirical contribution"; "suitable data are a necessary but not sufficient feature to get to full peer review." A topic that is only descriptive or only managerial-prescriptive will not clear the screen.
 3. **Interdisciplinary reach.** HR draws on sociology, psychology, organization studies, and critical theory. The best topics speak to a *conversation* readers from more than one tradition recognize.
 
 ## Sibling boundaries — where the topic should and should not go

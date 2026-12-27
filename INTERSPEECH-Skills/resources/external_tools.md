@@ -53,7 +53,8 @@ Run these against the live pages at each milestone:
 4. **Post-acceptance pass** — camera-ready instructions, the full-registration
    coverage rule, the reviewing co-author, presentation-mode instructions, and Archive metadata requirements.
 5. **Community-layer pass** — the challenges and special sessions of the current
-   edition (each has its own organizer, dates, and paper rules), plus the relevant
+   edition (each has its own organizers; in 2027 their papers follow the main submission
+   instructions and review, regular papers only), plus the relevant
    ISCA workshop calendar (Odyssey, SSW, and task-specific workshops).
 
 ## Conflict rule

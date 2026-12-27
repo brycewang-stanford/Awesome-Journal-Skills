@@ -7,7 +7,9 @@ description: Use when converting an accepted ICRA paper into its final form — 
 
 Acceptance email to Xplore entry is a five-week administrative gauntlet (ICRA 2027:
 notification Jan 31, author registration Mar 5, final paper Mar 6, 2027 per the RAS
-reviewer page; ICRA 2026 extended its final deadline to Mar 31). Errors here are permanent —
+reviewer page; ICRA 2026 extended its final deadline to Mar 31). On 2026-12-28 the ICRA 2027
+final-paper page still showed ICRA 2025 text (6 pages plus references): ignore it until it is
+updated. Errors here are permanent —
 the camera-ready is what IEEE Xplore archives forever — and some steps
 (copyright, registration) can block publication outright. Work the checklist,
 not vibes; and reverify every number on the current year's final-submission

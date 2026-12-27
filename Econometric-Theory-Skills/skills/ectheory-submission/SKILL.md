@@ -12,16 +12,17 @@ description: Use when running the final pre-submission preflight for Econometric
 - Confirming the single-PDF format, APA author-date style, and ET prep specs are met
 - Deciding Article vs Miscellanea and checking the length ceiling
 
-## ET process facts (verified; re-confirm on the official page — 待核实 where noted)
+## ET process facts (verified; re-confirm on the official page)
 
 - ET is published by **Cambridge University Press**, founded by **Peter C. B. Phillips** (Founding
   Editor 1985–2025); from **1 January 2026** edited by three joint Editors-in-Chief — **Patrik
   Guggenberger** (Penn State), **Liangjun Su** (Tsinghua), and **Yixiao Sun** (UC San Diego)
   (re-confirmed via the Cambridge Core editorial-board page 2026-06-22; re-verify before submission).
 - Submission is via **ScholarOne / Manuscript Central** at `https://mc.manuscriptcentral.com/econ-theory`,
-  effective **28 January 2026**, replacing the previous Editorial Express system.
+  effective **28 January 2026**, replacing the previous Editorial Express system. Manuscripts first submitted
+  through Editorial Express are still resubmitted at `https://editorialexpress.com/et`.
 - Manuscripts are submitted as a **single PDF** with all fonts, tables, and graphics embedded.
-- **No submission fee** appears on the Cambridge "Fees and pricing" page (re-read 2026-11-24), which
+- **No submission fee** appears on the Cambridge "Fees and pricing" page (re-read 2026-12-28), which
   lists only the optional Gold OA APC (**£2,610 / US$3,655**, taxes may apply); OA costs are often
   covered by Cambridge institutional agreements.
 - The manuscript carries a **competing-interest statement** and a **funding statement** before the
@@ -30,6 +31,7 @@ description: Use when running the final pre-submission preflight for Econometric
 - **Single-anonymous** review — do **not** strip your identity as for a double-blind journal.
 - **Cover letter required only** when you must convey review-relevant information (e.g., to share
   prior reviews from another journal); otherwise it is **optional**.
+- **JEL codes:** the Cambridge author pages do not mention them (read 2026-12-28). A **list of keywords** is required on the title page.
 - Work must not be published or under review elsewhere.
 
 ## Preflight checklist
@@ -37,9 +39,9 @@ description: Use when running the final pre-submission preflight for Econometric
 ### Format & style
 - [ ] One **single PDF** with manuscript, theorems/proofs, tables, figures, and appendices embedded; all fonts embedded
 - [ ] References in **APA author-date**; reference list alphabetical by surname
-- [ ] Abstract **<=200 words**; running head **<=40 characters**
+- [ ] Abstract **<=200 words** (a running head of **<=40 characters** is asked for only once accepted)
 - [ ] **11-point** min font, **>=1.5** line spacing, **>=1.25in** margins, pages numbered
-- [ ] Title page: title, authors, affiliations, emails, footnotes as superscripts; p.2: running head, corresponding author, abstract
+- [ ] Title page: title, authors, complete affiliations, contact details, abstract, keywords
 - [ ] Figures as TIFF/EPS/PDF, fonts embedded, legible at 50% reduction
 
 ### Length & article type
@@ -91,9 +93,9 @@ it lists as *not checked* still needs the manual items below.
 - Double-blind-style anonymization at a single-anonymous journal
 - Padding the Article past 50 pages instead of using the online Supplement
 - Numeric/Chicago references instead of APA author-date
-- An over-200-word abstract or over-40-character running head
+- An over-200-word abstract
 - A separate-figure-files upload when ET wants one embedded-font PDF
-- Assuming a submission fee/APC exists (none stated; 待核实) and stalling on it
+- Stalling on a submission fee: the Cambridge fees page lists none (read 2026-12-28), and the APC applies only to optional Gold OA
 
 ## Submission-blocker triage table
 
@@ -106,7 +108,7 @@ each spec maps to its failure mode on this single-PDF, single-anonymous, APA-sty
 | Anonymization | Over-stripped identity | Restore identity — review is single-anonymous, not double-blind |
 | Reference style | Numeric/Chicago bounced | Convert to APA author-date, alphabetized list |
 | Length | Article over the page ceiling | Move overflow proofs to the labeled Supplement file |
-| Abstract / running head | Over-length field | Trim abstract to ≤200 words, running head to ≤40 characters |
+| Abstract | Over-length | Trim to ≤200 words (running head ≤40 characters once accepted) |
 
 ## Worked vignette and the office-pushback fixes
 
@@ -123,7 +125,7 @@ ScholarOne URL and any fee policy against the live instructions.
 ```
 【Single PDF】all exhibits/proofs embedded, fonts embedded? [Y/N]
 【Reference style】APA author-date, alphabetized? [Y/N]
-【Specs】abstract<=200w / head<=40ch / 11pt / 1.5sp / 1.25in? [Y/N]
+【Specs】abstract<=200w / keywords / 11pt / 1.5sp / 1.25in? [Y/N]
 【Type & length】Article(<=50pp) or Miscellanea(~15pp); overflow → Supplement? [Y/N]
 【Single-anonymous】identity visible (not over-anonymized)? [Y/N]
 【Files staged】PDF / Supplement / cover letter (if needed)? [Y/N each]

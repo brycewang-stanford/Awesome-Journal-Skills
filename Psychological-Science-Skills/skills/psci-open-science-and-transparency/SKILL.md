@@ -6,7 +6,7 @@ description: Use when meeting Psychological Science's open-science requirements.
 # Open Science & Transparency (psci-open-science-and-transparency)
 
 This is the skill that most distinguishes a Psychological Science submission. Since **1 January 2024**
-the journal has **required** open data and materials and a graded **Research Transparency Statement** —
+the journal has **required** open data and materials and a **Research Transparency Statement** —
 the badge era is over, and "**limits on transparency will be a factor in editorial decisions.**"
 Prepare this early, not at acceptance.
 
@@ -32,7 +32,7 @@ Prepare this early, not at acceptance.
    submission guidelines and ask the STAR team if in doubt.)
 2b. **Online samples.** If you collected data online, the Method must state how automated or
    AI-generated responses were prevented/detected — or why no screening was needed.
-3. **Persistent identifiers (DOIs).** Provide DOIs for all shared data and materials (OSF, Dataverse,
+3. **Persistent identifiers (DOIs).** Provide DOIs for all shared data and materials (Dataverse,
    Zenodo, ICPSR, etc.) — not transient personal links.
 4. **Preregistration.** Its presence and **quality are factored into editorial decisions**; report
    preregistration honestly and link it (anonymized for initial submission).
@@ -64,11 +64,11 @@ scripts" — so mirror those labels.
 ```
 Research Transparency Statement
 Data:        All trial-level data for Studies 1–2 are available at
-             OSF (DOI 10.XXXX/osf.io/abcde), with a codebook.
+             Harvard Dataverse (DOI 10.XXXX/DVN/ABCDE), with a codebook.
 Materials:   Stimuli, instructions, and the induction script are deposited
-             (DOI 10.XXXX/osf.io/fghij).
+             (DOI 10.XXXX/DVN/FGHIJ).
 Analysis:    Analysis scripts (R) reproduce all reported values in a fresh
-             session; a run log is included (DOI 10.XXXX/osf.io/klmno).
+             session; a run log is included (DOI 10.XXXX/DVN/KLMNO).
 Preregistration: Study 1 (aspredicted.org/XXXX) and Study 2
              (osf.io/pqrst) were preregistered before data collection;
              one Study-1 anxiety analysis is reported as exploratory.
@@ -91,12 +91,14 @@ Ethics: approved by [IRB name withheld for review] (ID withheld).
 
 ## Reviewer / editor pushback and the venue fix
 
-- "No DOI, just a Dropbox link" → swap every transient link for a persistent identifier (OSF,
-  Dataverse, Zenodo) before the masked submission goes out.
+- "No DOI, just a Dropbox link" → swap every transient link for a persistent identifier (Dataverse,
+  Zenodo, ICPSR) before the masked submission goes out.
 - "Statement says open but the repo is empty" → deposit first, draft the statement from the live DOIs.
 - "Preregistration deviates from the analysis and you didn't flag it" → add a deviations subsection;
   label the post hoc analysis exploratory; keep confirmatory/exploratory consistent end to end.
-- "OSF page reveals author identity during masked review" → use the anonymized view link.
+- "Repository page reveals author identity during masked review" → share a Dataverse Anonymous Preview URL
+  or a Figshare private link, then open it logged out to check that neither the page nor the files name you.
+  An existing OSF project can still issue an anonymized view-only link, but only before 2027-02-19.
 
 ## Anti-patterns
 
@@ -120,5 +122,5 @@ Ethics: approved by [IRB name withheld for review] (ID withheld).
 
 ## Supplementary resources
 
-- [`../../resources/external_tools.md`](../../resources/external_tools.md) — OSF, Dataverse, Zenodo, preregistration templates, DOIs
+- [`../../resources/external_tools.md`](../../resources/external_tools.md) — Dataverse, Zenodo, ICPSR, preregistration (OSF Registries), DOIs
 - [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — post-2024 open-science requirements and the Transparency Statement

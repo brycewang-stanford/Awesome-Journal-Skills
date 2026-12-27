@@ -1,6 +1,6 @@
 ---
 name: jams-writing-style
-description: Use when shaping the prose, abstract, and introduction of a Journal of the Academy of Marketing Science (JAMS) manuscript so the dual theory-and-managerial contribution lands in the journal's voice. Polishes exposition; it does not state the contribution (jams-contribution-framing) or run the submission preflight (jams-submission).
+description: Use when shaping the prose, abstract, and introduction of a Journal of the Academy of Marketing Science (JAMS) manuscript so the theory and managerial contributions land in the journal's voice. Polishes exposition; it does not state the contribution (jams-contribution-framing) or run the submission preflight (jams-submission).
 ---
 
 # Writing Style (jams-writing-style)

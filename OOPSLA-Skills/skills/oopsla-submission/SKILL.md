@@ -9,7 +9,7 @@ OOPSLA accepts new papers into either of two yearly rounds feeding the PACMPL
 OOPSLA volume; for the 2027 volume the rounds close October 14, 2026 and
 April 7, 2027, both AoE and explicitly firm, via `oopsla27.hotcrp.com`.
 Before running this audit, confirm which round is actually open on the
-current SPLASH track page — as of 2026-11-24 Round 1 had closed (HotCRP
+current SPLASH track page — as of 2026-12-28 Round 1 had closed (HotCRP
 11:59:59 PM AoE, October 14, 2026) and **Round 2 (April 7, 2027)** is the
 next open door. A paper rejected in Round 1 may not be resubmitted to
 Round 2.
@@ -44,8 +44,10 @@ Round 2.
 
 ## Anonymity sweep beyond the obvious
 
-- Tool and prototype names that are already public: rename or cite in the
-  third person, and scrub GitHub organization strings from listings.
+- Tool and prototype names that are already public: keep the name (the 2027 FAQ
+  says not to change it) and refer to the system as a third party's; cite public
+  code with the URL replaced by "link removed for double-blind review", and scrub
+  GitHub organization strings from listings.
 - The Data-Availability Statement itself must stay anonymous — point to an
   anonymized archive, not a lab server whose hostname names your group.
 - PDF metadata (`pdfinfo` shows author fields LaTeX quietly embeds), embedded

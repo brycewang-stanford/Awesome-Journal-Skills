@@ -68,6 +68,7 @@ before relying on them (检索于 2026-12-27；以官网为准).
 
 ### Compliance & data
 - [ ] Ethics / IRB / consent and **geoprivacy** handled (see `aaag-transparency-and-data`)
+- [ ] Disclosure (competing-interest) statement included in the article, even if there is nothing to declare, in non-identifying wording
 - [ ] Data-availability statement drafted; provenance + CRS documented
 - [ ] Original work; preprint status checked against Taylor & Francis policy; any generative-AI use disclosed in the article (tool name + version, how and why used)
 

@@ -46,7 +46,7 @@ Before submitting a paper on capital-control effectiveness, the author audits it
 
 ## Reading the JIMF process to set expectations
 
-JIMF is a high-volume Elsevier field journal: desk-rejection on scope/incrementality is real, and turnaround and acceptance rates vary (待核实 — do not quote a specific figure). Two practical implications for strategy: (1) the editor's first decision is often a scope/fit triage, so the cover letter and intro must make the international contribution unmissable; (2) reports tend to be empirical and specific (the "drop the US," "rule out the GFCy," "fix the clustering" family) rather than abstract, so pre-empting the concrete checks is more valuable than polishing framing alone.
+JIMF is a high-volume Elsevier field journal: desk-rejection on scope/incrementality is real, and the journal's Insights page shows 12 days to first decision, 123 days to decision after review and 258 days to acceptance, with no acceptance rate (search-engine rendering, 2026-12-27; figures change, so re-check before quoting them). Two practical implications for strategy: (1) the editor's first decision is often a scope/fit triage, so the cover letter and intro must make the international contribution unmissable; (2) reports tend to be empirical and specific (the "drop the US," "rule out the GFCy," "fix the clustering" family) rather than abstract, so pre-empting the concrete checks is more valuable than polishing framing alone.
 
 ## Checklist
 

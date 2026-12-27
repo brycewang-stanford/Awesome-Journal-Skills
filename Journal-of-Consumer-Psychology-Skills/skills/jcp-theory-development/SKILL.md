@@ -15,7 +15,7 @@ description: Use when building the psychological theory and hypotheses for a Jou
 
 ## At JCP the mechanism IS the contribution
 
-JCP does not reward effects; it rewards **explanations of effects**. The theory section must specify a **psychological process** — a shift in inference, construal, attention, affect, motivation, goal activation, identity, or processing fluency — that *generates* the consumer outcome, and then derive hypotheses that test that process a priori. The standard frame is a causal chain: **antecedent → psychological process (mediator) → consumer outcome**, with **moderators** that the process predicts. A paper whose contribution is "X affects Y" will be desk-rejected or sent back; a paper whose contribution is "X affects Y *because* it changes mental state M, and only when condition C holds" is a JCP paper.
+For a full Research Article, treat **explanations of effects**, not effects, as what JCP rewards. The theory section must specify a **psychological process** — a shift in inference, construal, attention, affect, motivation, goal activation, identity, or processing fluency — that *generates* the consumer outcome, and then derive hypotheses that test that process a priori. The standard frame is a causal chain: **antecedent → psychological process (mediator) → consumer outcome**, with **moderators** that the process predicts. A full article whose contribution stops at "X affects Y" is exposed at the desk and in review (a Research Report may lead with a novel finding and a preliminary explanation); a paper whose contribution is "X affects Y *because* it changes mental state M, and only when condition C holds" is a JCP paper.
 
 ## Build the process, not the prediction
 
@@ -45,7 +45,7 @@ JCP does not reward effects; it rewards **explanations of effects**. The theory 
 
 ## Anti-patterns
 
-- **Effect in search of a process**: a robust result with no mechanism — the classic JCP reject
+- **Effect in search of a process**: a robust result with no mechanism offered, not even a preliminary one
 - **Mediator-as-restatement**: a "mediator" that is just the dependent variable measured earlier
 - **Moderator dump**: boundary conditions with no theoretical rationale tied to the process
 - **HARKing**: presenting post-hoc accounts as a priori hypotheses

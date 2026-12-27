@@ -1,6 +1,6 @@
 ---
 name: jqte-implications
-description: Use when writing the policy / practice implications of a 《数量经济技术经济研究》 (JQTE) manuscript — translating measurement, forecasting, or decomposition results into concrete guidance for planning, forecasting, industrial, or technology decisions. JQTE expects a substantive policy section (≥ 1000 characters, except pure-method papers) grounded in the paper's own quantitative findings.
+description: Use when writing the policy / practice implications of a 《数量经济技术经济研究》 (JQTE) manuscript — translating measurement, forecasting, or decomposition results into concrete guidance for planning, forecasting, industrial, or technology decisions. JQTE expects a substantive policy section (≥ 1200 characters in the style sheet, ≥ 1000 in the submission guide; pure-method papers exempt) grounded in the paper's own quantitative findings.
 ---
 
 # 实践含义（jqte-implications）
@@ -45,16 +45,16 @@ description: Use when writing the policy / practice implications of a 《数量�
 
 - "应高度重视、加强统筹、完善机制"式空话堆砌
 - 建议与本文结果无关，换篇论文也能用
-- 政策建议不足 1000 字（非纯方法类）
+- 政策建议不足 1200 字（非纯方法类）
 - 把量化结论稀释成定性口号
 
 ## 本刊政策含义合格标尺
 
-《数量经济技术经济研究》明确要求实质性政策建议（≥1000 字，纯方法类除外），但篇幅只是底线，编辑/外审真正看的是"每条建议是否被本文的量化结果钉住"。下表把合格标准拆成可核对项。
+《数量经济技术经济研究》明确要求实质性政策建议（《体例》≥1200 字，《投稿须知》≥1000 字，纯方法类除外），但篇幅只是底线，编辑/外审真正看的是"每条建议是否被本文的量化结果钉住"。下表把合格标准拆成可核对项。
 
 | 合格维度 | 达标线 | 退稿表现 |
 |----------|--------|----------|
-| 篇幅 | ≥1000 字（纯方法类豁免） | 三五句口号凑数 |
+| 篇幅 | ≥1200 字（纯方法类豁免） | 三五句口号凑数 |
 | 结果支撑 | 每条建议引本文具体量级 | 换篇论文也能用的通用话 |
 | 落点精准 | 规划/预测/产业/技术决策 | 泛泛"应予重视" |
 | 条件边界 | 注明建议成立的情景/假设 | 把有条件结论说成普适 |
@@ -81,7 +81,7 @@ description: Use when writing the policy / practice implications of a 《数量�
 ## 审稿人追问模式 + 本刊语境修法
 
 - **"政策建议像口号，与结果脱节"** → 逐条改写成"结果显示 X（量级）→ 在 Y 处应 Z"，删掉任何不引本文数字的句子。
-- **"纯方法论文也要写 1000 字政策吗？"** → 纯方法类可豁免，但应写清方法的应用价值与适用场景；不确定是否豁免时**以编辑部最新《投稿须知》为准**。
+- **"纯方法论文也要写 1200 字政策吗？"** → 纯方法类可豁免，但应写清方法的应用价值与适用场景；不确定是否豁免时**以编辑部最新《投稿须知》为准**。
 - **"建议太笼统，落不了地"** → 把"加强统筹"替换为具体的部门、地区、数量级与时序先后。
 
 ## 校准锚点

@@ -59,7 +59,7 @@ The submission fee makes JEEM unusual among the venues a paper might target, and
 
 ## The desk-reject gate, in practice
 
-JEEM's editors screen before review, and the fee is lost on a desk reject — so the preflight's highest-value job is to avoid one. Two failure modes dominate. First, **scope:** a paper whose environmental mechanism is decoration (a generic applied-micro result on a green dataset) is the classic JEEM desk reject — confirm the externality/resource/valuation content is load-bearing (`jeem-topic-selection`). Second, **style:** non-conformance to Elsevier/JEEM format, reference style, abstract length, or artwork specs can trigger a return without review. Run the manuscript against the current guide for authors immediately before upload; re-check every length, abstract, and format number, because Elsevier specs change.
+JEEM's editors screen before review, and the fee is lost on a desk reject — so the preflight's highest-value job is to avoid one. Two failure modes dominate. First, **scope:** a paper whose environmental mechanism is decoration (a generic applied-micro result on a green dataset) is the classic JEEM desk reject — confirm the externality/resource/valuation content is load-bearing (`jeem-topic-selection`). Second, **style:** non-conformance to Elsevier/JEEM format, inconsistent references, abstract length, or artwork specs can trigger a return without review. Run the manuscript against the current guide for authors immediately before upload; re-check every length, abstract, and format number, because Elsevier specs change.
 
 ## Cover letter that earns a review
 

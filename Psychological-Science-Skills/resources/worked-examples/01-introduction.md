@@ -114,5 +114,5 @@ Mapped to the pack's skill checklists:
   using [a preregistered, powered experiment]" — both brackets filled, as `psci-topic-selection` asks.
 
 > Next: if your study has a quasi-experimental/panel component, adapt the supporting
-> [`../code/`](../code/) kit. For the 150-word structured abstract that pairs with this Introduction, see
+> [`../code/`](../code/) kit. For the 150-word abstract that pairs with this Introduction, see
 > [`psci-writing-style`](../../skills/psci-writing-style/SKILL.md).

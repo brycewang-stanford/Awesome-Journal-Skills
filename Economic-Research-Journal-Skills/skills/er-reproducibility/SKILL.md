@@ -150,7 +150,7 @@ display "复现完成：见 $out/tables 与 $out/figures"
 
 ## 参考
 
-- 著录采用著者—出版年制；正文引用如（Gentzkow and Shapiro，2014），不使用 [1][2] 序号制。
+- 著录采用著者—出版年制；正文引用如（Gentzkow & Shapiro，2014），不使用 [1][2] 序号制。
 
 ## 附属资源
 

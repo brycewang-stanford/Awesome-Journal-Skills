@@ -10,7 +10,8 @@ January 31, 2027 (27 days); the 2026 gap was only twelve days. Either way,
 de-anonymization, rights forms, registration, and artifact deposit should be prepared
 *before* the decision arrives. The ACM pipeline steps are the publisher's standard flow and
 the WWW-specific instructions arrive by email after acceptance, so treat the
-sequence as fixed and the details as 待核实 until that email lands.
+sequence as fixed and take the details from that email: the 2027 site had published no
+camera-ready instructions on 2026-12-28.
 
 ## The proceedings budget is a different shape
 
@@ -82,7 +83,7 @@ registration deadline.
 Artifact badging submissions were due **with the camera-ready** in 2026 (that page
 listed February 18, 2026 for the main proceedings), and the paper itself had to carry
 the artifact DOI in a "Resource Availability" statement. For 2027 the badge is again
-optional; no separate 2027 badging page was found on 2026-12-27. If the paper has a dataset, model, or code artifact, run `webconf-artifact-evaluation`
+optional; no separate 2027 badging page was found on 2026-12-28. If the paper has a dataset, model, or code artifact, run `webconf-artifact-evaluation`
 in parallel with this checklist — the archival deposit (DOI-bearing repository, not
 a bare GitHub URL) takes longer than the badge form. The final paper should cite
 the deposited artifact's persistent identifier, which means the deposit must exist

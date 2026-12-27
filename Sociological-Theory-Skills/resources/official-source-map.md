@@ -3,18 +3,18 @@
 Citable sources for the ST-specific facts used across these skills. **Sociological Theory** is
 the **American Sociological Association's (ASA) dedicated theory journal**, published by SAGE. It
 publishes conceptual work in all areas of theory — new substantive theories, history of theory,
-metatheory, formal theory construction, and synthetic contributions — and does **not** publish
-empirical hypothesis-testing studies (those belong at its empirical siblings, the *American
+metatheory, formal theory construction, and synthetic contributions. Its editors desk-reject papers
+that are "primarily empirical in aims and goals" (Source 7; such papers belong at its empirical siblings, the *American
 Sociological Review* (ASR) and the *American Journal of Sociology* (AJS)). Items that could not
-be verified from official sources are listed under "Still unverified" and are flagged inline in the
-skills as 待核实.
+be verified from official sources are listed under "Still unverified".
 
 **Submission rules, metrics and masthead re-verified 2026-12-27.** Access method: journals.sagepub.com,
 sagepub.com and asanet.org all returned HTTP 403 (bot check) to direct requests, which were not retried.
 The text was read instead from Internet Archive snapshots: the SAGE guidelines PDF (printed by SAGE on
 25 June 2025, archived 2026-03-24), the SAGE journal home (2026-10-17), the ASA submission-information
 page (2026-12-05), ASA's ST page (2025-06-23), ASA's journal annual-reports page (2026-09-06), SAGE's
-publisher-wide AI policy (2026-12-24) and ASA's Online Posting Policy (2026-11-15). A
+publisher-wide AI policy (2026-12-24), conflict-of-interest policy (2026-11-12) and research-ethics policy
+(2026-09-17), and ASA's Online Posting Policy (2026-11-15). A
 search rendering of the live SAGE guidelines on 2026-12-27 gave the same fee, length cap and abstract
 limit. Rows below that keep a June 2026 date were not re-read.
 
@@ -32,7 +32,10 @@ limit. Rows below that keep a June 2026 date were not re-read.
 | 8 | https://www.asanet.org/?p=51057 | ASA announcement "Paul Joosse Named Co-Editor of Sociological Theory" (incoming team and term). | 2026-12-27 (search rendering; page itself HTTP 403) |
 | 9 | https://sociology.hku.hk/news/77 | University of Hong Kong announcement of the same appointment (12 June 2026). | 2026-12-27 (read directly) |
 | 10 | https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy | SAGE's publisher-wide AI policy for authors, reviewers, and editors. | 2026-12-27 (archive snapshot 2026-12-24) |
+| 12 | https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx | SAGE "Hybrid Open Access (Sage Choice) APCs 2026" price list: Sociological Theory (code J658), US$4,170 / £3,058. | 2026-12-27 ([archive snapshot 2026-01-06](https://web.archive.org/web/20260106081821/https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx)) |
 | 11 | https://www.asanet.org/publications/journals/online-posting-policy/ | ASA's Online Posting Policy: what authors may share at each stage. | 2026-12-27 (archive snapshot 2026-11-15) |
+| 13 | https://www.sagepub.com/journals/publication-ethics-policies/declaration-of-conflicting-interests | SAGE's publisher-wide conflict-of-interest policy, for submissions "to any Sage journal". | 2026-12-27 (archive snapshot 2026-11-12) |
+| 14 | https://www.sagepub.com/journals/publication-ethics-policies/research-ethics-policy--humanities-and-social-sciences | SAGE's publisher-wide research-ethics policy for the humanities and social sciences. | 2026-12-27 (archive snapshot 2026-09-17) |
 
 ## Landmark / representative ST theory papers (venues confirmed via web search on the access date)
 
@@ -47,7 +50,8 @@ limit. Rows below that keep a June 2026 date were not re-read.
 
 - ST is the **ASA's theory journal**, published by SAGE. The scope statement does not mention empirical
   papers, but the editors' 2025 report says they desk-reject papers that are "primarily empirical in aims
-  and goals" and steer reviewers to papers "whose primary contribution is theoretical, rather than
+  and goals" (the other reasons they give are poor fit and an extremely low chance of surviving the first round of
+  review) and steer reviewers to papers "whose primary contribution is theoretical, rather than
   empirical". (Sources 1, 3, 5, 7)
 - ST scope (Source 1): "work in all areas of theory, including new substantive theories, history
   of theory, metatheory, formal theory construction, and synthetic contributions"; orientation
@@ -58,7 +62,8 @@ limit. Rows below that keep a June 2026 date were not re-read.
   without author identification. (Sources 1, 2)
 - **Manuscript format** (Sources 1, 2): **Microsoft Word documents**; standard 12-point font, double-spaced,
   1.5-inch margins all around. References, footnotes, tables, and figures each in a separate section after
-  the text; tables on separate sheets with "Table 2 about here" notes. Non-conforming manuscripts are returned.
+  the text; tables on separate sheets with "Table 2 about here" notes; each figure with a caption and a "Fig. 1 about here" note
+  (no resolution or file type is stated for figures, read 2026-12-28). Non-conforming manuscripts are returned.
 - **Title page** (Sources 1, 2): title, authors, affiliations, running head, and an asterisked footnote with
   the contact address plus acknowledgements, credits, or grant numbers.
 - **Masking** (Sources 1, 2): remove "all identifying references, including references to their own past
@@ -75,12 +80,21 @@ limit. Rows below that keep a June 2026 date were not re-read.
 - **Review**: anonymous peer review with an anonymized manuscript; ASA treats simultaneous submission to
   another journal as unethical. The guidelines require author anonymity and do not use the phrase
   "double-anonymous", which this pack uses as the ordinary name for the arrangement. (Sources 1, 2)
+- **Reviewers per manuscript**: not stated in the guidelines, on ASA's pages, or in the editors' 2025 report
+  (all read 2026-12-27). (Sources 1, 2, 4, 7)
+- **ASA membership**: no membership requirement to submit is stated. The fee rule covers "all new manuscripts
+  ... unless authored by ASA student members", and the journal "welcomes contributions by scholars in other
+  fields" (read 2026-12-27). (Sources 1, 2, 4)
+- **Open access**: optional; the Sage Choice charge for ST is US$4,170 in SAGE's 2026 price list. (Source 12)
 - **ORCID** is collected from corresponding authors as part of submission. (Source 1)
 - **Generative AI**: the ST guidelines say nothing of their own, so SAGE's publisher-wide policy applies: AI systems
   cannot be authors; spelling, basic grammar, formatting, and reference-management help "do not normally require
   disclosure"; substantive uses (literature discovery or synthesis, translation, code, data analysis or coding,
   tables and figures) should be disclosed "in the manuscript title page and within the main manuscript", naming
   the tool, the purpose, and the human checking done. (Source 10)
+- **Conflicts of interest and ethics**: the ST guidelines ask for neither statement. SAGE's publisher-wide policies
+  ask authors to declare interests related to the submission, and to put an "Ethical Considerations" statement on the
+  title page for social-science research. (Sources 13, 14)
 - **Preprints**: ASA's Online Posting Policy (last updated September 21, 2022) lets authors share the
   submitted version "anywhere at any time" and post the accepted version on personal or departmental sites and in
   repositories "without restriction or embargo"; the published version may not be posted without permission. (Source 11)
@@ -99,11 +113,10 @@ limit. Rows below that keep a June 2026 date were not re-read.
 
 ## Still unverified (do not invent; confirm before relying)
 
-- **Number of reviewers per manuscript** — not stated in any page read.
 - **ASA's own AI policy** — described as pending in a 2025 annual report on Source 7. Until it appears, SAGE's
   publisher-wide policy (Source 10) is the only one found; ask the editorial office if in doubt.
-- **Open-access charge** — not stated in the ST guidelines.
-- **Cover letter and keywords** — the ST guidelines mention neither.
+
+**Cover letter and keywords**: the ST guidelines mention neither (read 2026-12-27).
 
 ## Machine-readable submission rules
 
@@ -125,11 +138,11 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     "cover_letter": {"value": null, "note": "the ST guidelines do not mention a cover letter as of 2026-12-27"},
     "keywords_required": {"value": null, "note": "the ST guidelines do not mention keywords as of 2026-12-27"},
     "required_statements": {"value": null, "note": "the ST guidelines require no in-manuscript statement; acknowledgements and grant numbers go in the title-page footnote"},
-    "conditional_statements": {"value": ["ai_use_disclosure"], "source": "https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy", "note": "SAGE publisher-wide policy: only for uses beyond spelling, basic grammar and formatting help"},
+    "conditional_statements": {"value": ["ai_use_disclosure", "conflict_of_interest", "ethics_approval"], "source": "https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy", "note": "SAGE publisher-wide policies, not in the ST guidelines. AI: only for uses beyond spelling, basic grammar and formatting help. Related interests: https://www.sagepub.com/journals/publication-ethics-policies/declaration-of-conflicting-interests. Ethical considerations, mainly where people were studied: https://www.sagepub.com/journals/publication-ethics-policies/research-ethics-policy--humanities-and-social-sciences. Use the title page to keep the manuscript anonymous"},
     "data_code_policy": {"value": "no deposit or availability statement asked for; the guidelines cite the ASA Code of Ethics norm that sociologists generally share data after a project or its major publications", "source": "https://journals.sagepub.com/author-instructions/stx"},
     "llm_policy": {"value": "SAGE publisher-wide policy (the journal guidelines add nothing): AI cannot be an author; substantive uses such as literature synthesis, translation, code, data analysis, coding or figures are disclosed on the title page and in the main manuscript; spelling, basic grammar and formatting help normally need no disclosure", "source": "https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy", "note": "ASA's own AI policy was described as pending in a 2025 annual report"},
     "preprint_policy": {"value": "ASA Online Posting Policy: the submitted version may be shared anywhere at any time; the accepted version may be posted on personal or departmental sites and in repositories without embargo; the published version may not be posted without permission", "source": "https://www.asanet.org/publications/journals/online-posting-policy/"},
-    "apc": {"value": null, "note": "no open-access charge stated in the ST guidelines read on 2026-12-27"}
+    "apc": {"value": "none for subscription publication; optional Sage Choice open access US$4,170 (2026 price list)", "source": "https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx", "note": "2026 list, snapshot 2026-01-06; the ST guidelines state no charge"}
   }
 }
 ```

@@ -15,7 +15,7 @@ reviewed by another.
 
 | Lane | Where that literature lives | The question the reviewer asks |
 |---|---|---|
-| Prior UAI work | PMLR volumes (v161 2021, v180 2022, v216 2023, v244 2024, v286 2025, v337 2026) and earlier AUAI-era proceedings | "Do they know this venue already treated this problem?" |
+| Prior UAI work | PMLR volumes (v115 2019, v124 2020, v161 2021, v180 2022, v216 2023, v244 2024, v286 2025, v337 2026) and earlier AUAI-era proceedings | "Do they know this venue already treated this problem?" |
 | Sibling ML conferences | AISTATS, NeurIPS, ICML, ICLR | "Is the nearest recent method compared or distinguished?" |
 | Statistics literature | JASA, Biometrika, Annals of Statistics, JMLR | "Is there a classical estimator or test that already does this?" |
 | Causality community | UAI itself, CLeaR, epidemiology and econometrics journals | "Which identification tradition does this extend — Pearl's graphical or the potential-outcomes one?" |
@@ -60,8 +60,8 @@ correctly attributed UAI entry (metadata verified on the PMLR v161 sources):
 }
 ```
 
-Older UAI papers (pre-PMLR era) live in AUAI Press proceedings; cite them as such rather
-than inventing PMLR volumes for them.
+UAI papers from before 2019 were published in AUAI Press proceedings; cite them as such rather
+than inventing PMLR volumes for them (PMLR reissued the 2008–2018 editions as R6–R16).
 
 ## Anonymity mechanics for prior versions
 

@@ -1,6 +1,6 @@
 ---
 name: molcell-star-methods
-description: Use to build Molecular Cell's mandatory STAR Methods — the Key Resources Table, the Resource Availability subsections, Experimental Model and Subject Details, Method Details, and Quantification and Statistical Analysis, in the required order and with the reagent transparency Molecular Cell reviewers demand.
+description: Use to build Molecular Cell's mandatory STAR Methods — the Key Resources Table, the Resource Availability subsections, Experimental Model and Study Participant Details, Method Details, Quantification and Statistical Analysis, and Additional Resources, in the required order and with the reagent transparency Molecular Cell reviewers demand.
 ---
 
 # STAR Methods (molcell-star-methods)
@@ -27,11 +27,12 @@ description: Use to build Molecular Cell's mandatory STAR Methods — the Key Re
 **STAR Methods**, after the figure legends and tables, in this order:
 
 1. **Key Resources Table (KRT)**
-2. **Experimental Model and Subject Details** (or **Experimental Model and Study Participant Details**)
+2. **Experimental Model and Study Participant Details**
 3. **Method Details**
 4. **Quantification and Statistical Analysis** (QSA)
+5. **Additional Resources** (websites, clinical trial registry numbers and links)
 
-> Some versions add **Additional Resources** at the end. Confirm the current Cell Press STAR Methods structure and headings.
+> Headings per the [STAR Methods guide for authors](https://www.cell.com/pb-assets/journals/research/cell/methods/Methods_Guide_general-1678470557763.pdf) dated April 10, 2026 (read 2026-12-28). Method Details is required for every manuscript; omit another heading only if it does not apply. Subheadings: at most two levels, at most 45 characters, unnumbered.
 
 ## 1. Key Resources Table (KRT)
 
@@ -72,7 +73,7 @@ Rules:
 
 All subsections must be present even when the answer is "none/not applicable."
 
-## 3. Experimental Model and Subject Details
+## 3. Experimental Model and Study Participant Details
 
 Organisms, strains, cell lines (sex, age, source, passage, authentication, mycoplasma), yeast/bacterial genotypes, recombinant expression hosts, patient/participant details (with ethics approvals and consent), housing and husbandry. State IRB/IACUC approvals and protocol numbers here.
 
@@ -89,7 +90,7 @@ A consolidated section: for each quantified result, the **statistical test**, de
 ```
 【KRT present】 yes/no — categories covered; antibodies w/ Cat#+RRID; purified proteins w/ constructs; deposited data w/ accession
 【Resource Availability】 Lead Contact ☐ / Materials Availability ☐ / Data & Code Availability ☐
-【Exp. Model & Subject Details】 organisms/lines/hosts/participants + ethics (IRB/IACUC)? yes/no
+【Exp. Model & Study Participant Details】 organisms/lines/hosts/participants + ethics (IRB/IACUC)? yes/no
 【Method Details】 reproducible, KRT-linked, purification/reconstitution described? yes/no
 【QSA】 per-result test + n-definition + dispersion + software + structure/genomics stats? yes/no
 【Gaps】 [...]

@@ -37,9 +37,10 @@ A strong JAP paper usually clears all four:
 
 - **Feature Article** — a full, programmatic contribution; length commensurate with the contribution.
 - **Research Report** — a focused, shorter empirical contribution (often a tight multi-study package);
-  confirm the current page/length cap on the official page (待核实).
+  ≤ 19 manuscript pages (see the table below).
 - **Theory-development / integrative review** — a conceptual advance or cumulative synthesis with no
-  new primary data; `joap-theory-and-hypotheses` carries it.
+  new primary data; an Integrative Conceptual Review starts with a 10-page prospectus;
+  `joap-theory-and-hypotheses` carries it.
 - **Qualitative research** — an I-O contribution built on qualitative evidence with explicit
   trustworthiness criteria.
 - **Meta-analysis** — a cumulative quantitative synthesis; transparency of coding and data is essential.

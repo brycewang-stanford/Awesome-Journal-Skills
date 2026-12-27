@@ -74,8 +74,10 @@ best paper whose code and/or dataset is public by that date. Sequence accordingl
 - Registration: by submitting, the authors agreed that **at least one author registers
   at full price** (not the student rate) and presents; a presenter with several papers
   still needs one full-price registration per paper. Only **one** presenter is allowed
-  per paper. Rates and remote-presentation options remain 待核实 — read the
-  instructions-for-presenters page rather than assuming flexibility.
+  per paper. The '27 rates are announced for February 2027
+  ('26: $1,000 early, $1,200 after). The
+  [presenter instructions](https://www.usenix.org/conference/nsdi27/instructions-presenters)
+  mention no remote option (read 2026-12-28), so plan to present in person.
 - **Embargo:** papers are online to registered attendees before the symposium and public
   from its first day; request an embargo from USENIX Production if needed.
 - Spring-cohort papers surface on the public accepted-papers list well before the

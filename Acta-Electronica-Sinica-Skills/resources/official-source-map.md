@@ -2,13 +2,13 @@
 
 核验日期：2026-12-27
 
-本文件记录本技能包中关键事实的**来源、读取方式与日期**，并汇总**待核实**清单。
+本文件记录本技能包中关键事实的**来源、读取方式与日期**，并汇总官网未写明与**待核实**的项目。
 
 ## 一、访问方法说明（access-method note）
 
 - 2026-12-27 官网 ejournal.org.cn 可**直接读取**（HTTP 200，新版网站）。2026-07-09 核验时该站返回 HTTP 403，
   当时依赖搜索渲染，由此带入的错误见"更正记录"。
-- 现任编委会页面 https://www.ejournal.org.cn/cn/info/14090 由脚本加载，名单**未能读到**；仅读到官网旧页面 2025-06-16 的存档。
+- 现任编委会页面 https://www.ejournal.org.cn/cn/info/14090 由脚本加载，名单**未能读到**（浏览器渲染后正文仍为空）；仅读到官网旧页面 2025-06-16 的存档。
 - 投审稿系统只打开了登录页，未登录。
 - 旧版本包列为"编辑部系统"的 dzxbzzs 域名没有出现在任何官网页面上，证书也不受信任，**不是**官方入口，已删除。
 
@@ -20,14 +20,15 @@
 | 2 | 《投稿指南》 https://www.ejournal.org.cn/cn/aboutus/21564 | 稿件组成、文件、双盲、参考文献、审稿流程、修回、版权、申诉与撤稿 | 直接读取 2026-12-27 |
 | 3 | 《出版伦理》 https://www.ejournal.org.cn/cn/info/12874 | 预印本、数据、利益冲突、会议论文扩展 | 直接读取 2026-12-27 |
 | 4 | 《同行评议》 https://www.ejournal.org.cn/cn/info/13750 ；《联系我们》 https://www.ejournal.org.cn/cn/info/12875 | 评审方式、联系方式 | 直接读取 2026-12-27 |
-| 5 | 下载中心 https://www.ejournal.org.cn/cn/newsInfo/6274/0 | 投稿模版（2026-09-11）、录用稿件修改模版（2026-06-24）、版权转让协议、图片授权许可 | 直接读取 2026-12-27（文件已打开） |
+| 5 | 下载中心 https://www.ejournal.org.cn/cn/newsInfo/6274/0 | 投稿模版（2026-09-11）、录用稿件修改模版（2026-06-24）、录用稿件图片排版要求（2026-03-31）、版权转让协议、图片授权许可 | 直接读取 2026-12-27（文件已打开） |
+| 5a | 《专栏组织》 https://www.ejournal.org.cn/cn/info/13749 （客座编委指南） | 专栏稿件的评审意见份数 | 直接读取 2026-12-27 |
 | 6 | 投审稿系统更换公告 https://www.ejournal.org.cn/cn/information/detail/493997 | 新系统启用时间与网址 | 直接读取 2026-12-27 |
 | 7 | 登录切换公告 https://www.ejournal.org.cn/cn/information/detail/510204 | 2025-12-15 起接入中国电子学会统一认证 | 直接读取 2026-12-27 |
 | 8 | 现行投审稿系统 https://www.scicloudcenter.com/dzxb/login/index | 登录页可打开 | 直接读取 2026-12-27（未登录） |
 | 9 | 旧版编委会页面存档 https://web.archive.org/web/20250616153648/https://www.ejournal.org.cn/CN/column/column2.shtml | 编委会主任委员 | 存档，快照 2025-06-16 |
 | 10 | 旧版投稿指南存档 https://web.archive.org/web/20250616164933/https://www.ejournal.org.cn/CN/column/column3.shtml | 旧口径（6 个月条款等） | 存档，快照 2025-06-16 |
 | 11 | CCF 计算领域高质量科技期刊分级目录（2025 版） https://www.ccf.org.cn/ccftjgjxskwml/2025-04-16/841096.shtml | T1 级、CN 11-2087/TN | 直接读取 2026-12-27 |
-| 12 | 英文姊妹刊 CJE https://cje.ejournal.org.cn/ ；中国电子学会 https://www.cie.org.cn/ | CJE 创刊年与收录 | 2026-07-09 搜索渲染（本次未重读） |
+| 12 | 英文姊妹刊 CJE 期刊信息 https://cje.ejournal.org.cn/news/JournalInformation.htm ；收录 https://cje.ejournal.org.cn/AbstractIndex | CJE 创刊年（1992）、主办单位、SCIE 收录 | 直接读取 2026-12-27 |
 
 ## 三、已核验事实
 
@@ -48,6 +49,8 @@
   约 500~800 字、英文 500~1000 词、关键词 6~8 个。
 - **文件**：Word 源文件（.doc/.docx）**和**由其转换的 PDF；全体作者签署的出版授权书（可电子署名）；投稿信**推荐**
   提供；潜在审稿人信息；会议论文扩展版须附会议论文 PDF，并应在投稿前咨询编辑部。模版建议使用、非强制，只有 Word 版。
+- **投稿模版的正文要求**：综述包括引言、问题与挑战、研究现状分析、未来研究方向、结论；定理证明、公式推导和原始数据放入文末
+  附录；实验写明环境设置并详述关键点，使读者能够重复成果；图为矢量图，图例、坐标说明和表头用中文。
 - **参考文献**：投稿时**任何格式**均可；原则上接受后按 **GB/T 7714-2015** 重新规范。
 - **费用**：审稿费 **199 元/篇**；文章处理费 **7 页以内 500 元/页，超过 7 页的部分 1000 元/页**。订阅模式，内容发布后
   读者可免费获取。
@@ -55,6 +58,12 @@
 - **审稿流程**：编辑部质量与查重检查（知网、万方、iThenticate）→ 主编 → 领域编委 → 编委组织外审 → 编委、领域编委
   建议 → 主编最终决定（只有主编可以决定录用）；录用后出版前再次查重，随后在线首发并附 DOI。
 - **修回**：通过决定邮件中的链接提交修订稿、逐一回复和给编委的附信。
+- **版权与再传播**：《版权转让协议》把著作财产权转让给主办单位，录用后生效；作者再传播最终稿件须引用本刊并尽可能给出
+  链接；作者单位可在内部网络免费使用，放到公开网站须书面许可并付费。协议另规定：随稿提交的"支持信息"授予主办单位永久、非专属的
+  使用权；稿件预印本方面的权利由主办单位独占。未写自存档版本或延迟期。作者另须保证稿件不涉及国家机密。
+- **录用稿件图片**：彩色印刷；插图转为 jpg、bmp 等格式，并附可编辑的制图源文件；半栏图宽不超过 81 mm，通栏图宽不超过
+  168 mm；图中文字 7 磅、黑色；线宽 0.2 mm，特殊要求可用 0.4 mm。
+- **英文姊妹刊 CJE**：1992 年创刊，中国电子学会主办，双月刊，SCIE 收录。
 - **申诉与撤稿**：通讯作者发邮件至 new@ejournal.org.cn，抄送全体合作者。
 - **预印本**：接受首次在非营利预印本平台（arXiv、bioRxiv、ChinaXiv）发布的稿件。
 - **数据**：作者应保存数据并在被要求时提供；适当情况下存入合适的存储库。未提出代码要求。
@@ -64,28 +73,32 @@
 
 - 投稿入口 ejournal.org.cn 旧系统 / dzxbzzs 域名 -> https://www.scicloudcenter.com/dzxb/login/index（2025-09-29 起）。
 - 评审费中文约 199、英文约 260 元 -> 199 元/篇，官网没有单列英文稿价格。
-- 版面费待核实 -> 文章处理费 500 / 1000 元/页。
+- 版面费（旧版未给出） -> 文章处理费 500 / 1000 元/页。
 - "6 个月未答复作者可自行处理" -> 只见于 2025-06-16 存档的旧版指南，现行指南没有这一条。
 - 关键词 3–8 个 -> 5-7 个；中文摘要 200–300 字 -> 500 字以上。
 - 投稿即须 GB/T 7714 -> 投稿不限格式，录用后 GB/T 7714-2015。
 - Word/LaTeX 模板必用 -> 只有 Word 模版，建议使用。
 - 软件、自动控制类应改投 -> 官方收录范围包含计算机软件、自动控制、人工智能。
 - 基金以占位符写入稿件 -> 不写入稿件，只在系统填写。
-- 主编郝跃 -> 存档页写作编委会主任委员；现任名单待核实。
+- 主编郝跃 -> 存档页写作编委会主任委员；现任名单见第五节。
 
-## 五、待核实清单（勿在稿件中引用未核实数字）
+## 五、官网未写明与仍未读到的项目
 
-1. **现任主编与编委会名单**：页面由脚本加载，未能读取。
-2. **影响因子**：官网页面未给出，逐年波动。
-3. **外审人数、外审周期、再审轮次上限**：官网已查，未写明。
-4. **生成式 AI 使用规定**：官网已查，未写明。
-5. **在线补充材料/多媒体附件的接收形式与大小限制**：官网已查，未写明。
-6. **制品(artifact)相关政策**：未见公开章程。
-7. 英文姊妹刊 CJE 的创刊年（1992）与 SCI 收录：沿用 2026-07-09 记录，本次未重读。
+以下项目在《期刊介绍》《投稿指南》《出版伦理》《同行评议》与下载中心的模版、协议中均未写明（2026-12-27 已读并复核）：
+
+1. **影响因子数值**。
+2. **普通稿件的外审人数、外审周期、再审轮次上限、返校天数**。专栏稿件例外：《专栏组织》规定每篇录用文章至少有两份评审意见。
+3. **生成式 AI 使用规定**（投稿前复查是否新增）。
+4. **在线补充材料/多媒体附件的接收形式与大小限制**。
+5. **制品(artifact)评审或徽章、代码要求、单位保密审查证明**。
+
+每次投稿前复查：官网"专栏征稿"栏目的当前征稿。
+
+仍 **待核实**：**现任主编与编委会名单**。编委会页面由脚本加载，浏览器渲染后仍为空，检索也未找到官方名单。
 
 ## 六、核实纪律
 
-- 无法在官方页面确认的数字，一律在技能正文标注 **待核实**，不杜撰。
+- 官方页面没有写明的数字如实注明，未能读到官方来源的标注 **待核实**，不杜撰。
 - 中文《电子学报》与英文姊妹刊 CJE 不可混淆。
 - 使用者应以 ejournal.org.cn 最新《投稿指南》为最终依据。
 
@@ -117,7 +130,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     "language": {"value": "Chinese, with bilingual title, authors, affiliations, abstract, keywords and captions; English only for some invited papers", "source": "https://www.ejournal.org.cn/cn/aboutus/21563"},
     "preprint_policy": {"value": "manuscripts first posted on non-profit preprint servers (arXiv, bioRxiv, ChinaXiv) are accepted; other prior online publication may count as prior publication", "source": "https://www.ejournal.org.cn/cn/info/12874"},
     "data_code_policy": {"value": "authors keep the data and provide it or an access path on request; deposit in a suitable repository encouraged where appropriate", "source": "https://www.ejournal.org.cn/cn/info/12874", "note": "no code requirement stated"},
-    "llm_policy": {"value": null, "note": "looked 2026-12-27: no generative-AI rule in the guide, ethics page or submission template"}
+    "llm_policy": {"value": null, "note": "looked 2026-12-27: no generative-AI rule in the guide, ethics page, submission template or copyright agreement"}
   }
 }
 ```

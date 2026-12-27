@@ -14,7 +14,7 @@ description: Use when scoping the question and choosing the article type for a J
 
 ## What JOM is looking for
 
-JOM is the **Southern Management Association's** general-management flagship (SAGE). Its center of gravity is a **theoretical contribution that travels across management** — organizational behavior, HR, strategic management, entrepreneurship, and research methods, plus related I/O psychology. A paper earns its place when a reader in a *different* management subfield still cares about the mechanism. The desk filter is the same one AMJ uses — empirical contribution, theoretical contribution, and a phenomenon that matters — but JOM has one extra door most siblings lack: it actively publishes **stand-alone reviews and meta-analyses** as flagship contributions (biannual Review Issues, January and July). Choosing the right *door* is half of topic selection here.
+JOM is the **Southern Management Association's** general-management flagship (SAGE). Its center of gravity is a **theoretical contribution that travels across management** — organizational behavior, HR, strategic management, entrepreneurship, and research methods, plus related I/O psychology. A paper earns its place when a reader in a *different* management subfield still cares about the mechanism. The desk filter is the same one AMJ uses — empirical contribution, theoretical contribution, and a phenomenon that matters — but JOM has one extra door most siblings lack: it actively publishes **stand-alone reviews** (Review Issues in January and July, by proposal in June) and **meta-analyses** (submitted as regular research papers at any time). Choosing the right *door* is half of topic selection here.
 
 ## Choosing the article type
 
@@ -22,7 +22,7 @@ JOM is the **Southern Management Association's** general-management flagship (SA
 |-------------|----------------|-------------------------|
 | A novel mechanism + original data | Empirical paper | A priori theory, clean construct logic, design that licenses the causal claim |
 | A mature literature with conflicting effect sizes | **Meta-analysis** | Artifact-corrected synthesis that *adjudicates theory*, not just averages r's; moderators tied to theory |
-| A fragmented or fast-growing literature needing structure | **Systematic / narrative review** (Review Issue) | An organizing framework + a genuinely forward research agenda, not an annotated bibliography |
+| A fragmented or fast-growing literature needing structure | **Systematic / narrative review** (Review Issue; proposal first) | An organizing framework + a genuinely forward research agenda, not an annotated bibliography |
 | A construct that is muddled or proliferating | Construct-clarification / conceptual paper | Definition, dimensionality, nomological net, and why the field needs it |
 
 If you have data but the literature is too thin for a meta-analysis and too unsettled for a review, that is a signal the empirical paper must itself do the integrating — build the theory in `jmgmt-theory-development`.
@@ -40,7 +40,7 @@ JOM's **50-page limit includes everything** — text, notes, references, tables,
 
 ## Worked example (illustrative)
 
-A team has three studies on team psychological safety: a field survey, a lab experiment, and an archival panel. Pitched as "everything we know about psychological safety," it is unfocused, over-long, and reads as parochial OB. Re-scoped at topic-selection: the *cross-cutting* question is whether safety's effect on performance is a within-team mechanism (OB) or a structural one that scales to the firm (strategy). Now the field survey and the experiment establish the micro mechanism, the archival panel tests whether it aggregates, and the contribution travels across subfields — a clean JOM fit that fits 50 pages with the third study's robustness in a supplement. The lesson: choose the question that makes a single-subfield study speak to general management.
+A team has three studies on team psychological safety: a field survey, a lab experiment, and an archival panel. Pitched as "everything we know about psychological safety," it is unfocused, over-long, and reads as parochial OB. Re-scoped at topic-selection: the *cross-cutting* question is whether safety's effect on performance is a within-team mechanism (OB) or a structural one that scales to the firm (strategy). Now the field survey and the experiment establish the micro mechanism, the archival panel tests whether it aggregates, and the contribution travels across subfields — a clean JOM fit that fits 50 pages with the third study's robustness checks cut to a sentence. The lesson: choose the question that makes a single-subfield study speak to general management.
 
 ## Quick self-test before committing
 
@@ -56,7 +56,7 @@ Topic-selection should sometimes route the paper *away* from JOM. A pure firm-pe
 - [ ] The article type (empirical / meta-analysis / review) is chosen deliberately, with reasons
 - [ ] JOM is the right home vs. AMJ/SMJ/JMS/Org Science (one-sentence reason)
 - [ ] If a meta-analysis or review: the literature is mature/large enough to synthesize *and* to advance theory
-- [ ] The scope fits the 50-page (inclusive) limit; out-of-scope material is parked for an appendix
+- [ ] The scope fits the 50-page (inclusive) limit; out-of-scope material is cut, not parked in a supplement
 - [ ] Process facts cited are in `resources/official-source-map.md` or marked 待核实
 
 ## Anti-patterns
@@ -76,7 +76,7 @@ Topic-selection should sometimes route the paper *away* from JOM. A pure firm-pe
 【One-sentence question】...
 【Why general-management】who outside the home subfield cares, and why
 【Sibling boundary】why JOM, not AMJ / SMJ / JMS / Org Science
-【Scope vs. 50pp】core in-scope; what moves to online appendix
+【Scope vs. 50pp】core in-scope; what is cut (no online supplement at first submission)
 【Source status】verified URL / 待核实
 【Next skill】jmgmt-theory-development
 ```

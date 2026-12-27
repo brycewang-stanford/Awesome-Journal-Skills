@@ -28,7 +28,9 @@ the abstract stage closes the round entirely — there is no PDF-only entry.
 - Declare COIs honestly and completely; PC assignment happens off this data.
 - Count your load: SIGMOD 2028 caps each author at ten research-track
   submissions across all four rounds combined and, new for 2028, three per
-  round; anything past either cap is desk rejected.
+  round; anything past either cap is desk rejected. An author with
+  three papers in one round may be invited to review for the PC; declining gets
+  the last of the three desk rejected (CFP read 2026-12-28).
 - Decide now whether a weak draft should wait a round; a rejection triggers
   a 1-year embargo, and a withdrawal more than one week after the deadline
   is treated as a rejection too.
@@ -84,7 +86,7 @@ D-1   Upload final PDF; confirm CMT shows the intended file version
 D-0   Re-download from CMT and open the PDF you actually submitted
 ```
 
-## Round calendar snapshot (SIGMOD 2028, verified 2026-11-24)
+## Round calendar snapshot (SIGMOD 2028, verified 2026-12-28)
 
 | Round | Abstract + COIs | Paper due | First verdict |
 |---|---|---|---|
@@ -94,7 +96,7 @@ D-0   Re-download from CMT and open the PDF you actually submitted
 | 4 | Oct 10, 2027 | Oct 17, 2027 | Jan 23, 2028 |
 
 All cutoffs 11:59 PM AoE. Source:
-`https://2028.sigmod.org/calls_papers_important_dates.shtml`; submit at
+`https://2028.sigmod.org/calls/dates/`; submit at
 `https://cmt3.research.microsoft.com/SIGMOD2028/`. Future cycles
 will shift these dates; treat the pattern (quarterly rounds, abstract a week
 early) as the durable part and the dates as perishable.
@@ -114,7 +116,7 @@ findable in an afternoon before it.
 
 SIGMOD ships with PODS, the theory symposium, under one registration and one
 week — but they are separate venues with separate CFPs, PCs, deadlines, and
-publication series. Concretely:
+tracks within PACMMOD. Concretely:
 
 - A theory-leaning paper does not "fall through" to PODS if SIGMOD rejects
   it; it must be submitted to PODS on PODS's own calendar.

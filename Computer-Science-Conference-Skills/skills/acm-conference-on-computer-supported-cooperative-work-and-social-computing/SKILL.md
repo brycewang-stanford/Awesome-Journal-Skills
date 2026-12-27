@@ -71,14 +71,15 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Official submission page: https://cscw.acm.org/2027/submit/ (CSCW 2027, Philadelphia, October 16-20, 2027; rules verified 2026-11-24 in the CSCW depth pack's source map).
+- Official submission page: https://cscw.acm.org/2027/submit/ (CSCW 2027, Philadelphia, October 16-20, 2027; rules verified 2026-12-27 in the CSCW depth pack's source map).
 - Verified as of that date:
   - Rolling submission to PACM HCI/CSCW with no deadline; a paper accepted before the program is set is invited to CSCW 2027, later ones to the following year.
   - Anonymous review; five tracks: Design/Theory, Mixed Methods, Qualitative, Quantitative, Systems.
-  - From the CSCW 2026 call and an archived copy of the rolling call (2026-07-30), not confirmed on the live track page: single-column `acmsmall`; no page limit, but papers under 5,000 or over 12,000 words get extra scrutiny; LLM text beyond editing must be marked; a rejected paper waits at least four months before resubmission.
+  - From the PACM HCI CSCW track page (https://dl.acm.org/journal/pacmhci/tracks/cscw, seen through search renderings): single-column `acmsmall`; no length cap shown, but papers under 5,000 or over 12,000 words get extra scrutiny; a rejected paper waits at least four months before resubmission.
+  - From the CSCW 2026 call and an archived copy of the rolling call (2026-07-30), not confirmed on the track page: LLM text beyond editing must be marked.
 - For the full workflow install `cscw-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Confirm the review workflow and portal: the rolling call (archived copy of 2026-07-30) named Manuscript Central, https://mc.manuscriptcentral.com/pacmhci; PCS served the last fixed cycle (May 2025). Check the PACM HCI CSCW track page.
+- Portal: Manuscript Central, https://mc.manuscriptcentral.com/pacmhci (track page, via search, 2026-12-27); PCS served the last fixed cycle (May 2025). Confirm the review workflow on the PACM HCI CSCW track page.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 

@@ -9,14 +9,13 @@ directory lets an agent **act** — model a *Science*-style abstract and opening
 
 | Resource | Use it to... |
 | --- | --- |
-| [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | See a before→after rewrite of a *Science* **abstract + opening** in AAAS house style — the one-sentence-summary convention, the ≤ ~125-word abstract, advance-first framing, and the tight Report format. Illustrative **fictional** paper; no policy invented. |
+| [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | See a before→after rewrite of a *Science* **abstract + opening** in AAAS house style — an optional one-sentence summary, the ≤125-word abstract, advance-first framing, and the short Research Article format. Illustrative **fictional** paper; no policy invented. |
 | [`exemplars/library.md`](exemplars/library.md) | Benchmark against **real, web-verified *Science* (AAAS) papers** organized by field × method (6 verified, access date 2026-06-08). Design/framing positioning only — no fabricated numbers. Includes a sibling-confusion guardrail (*Science* is **not** *Nature* / *PNAS* / *Cell* / *Science Advances* / *Science* sub-journals). |
-| [`external_tools.md`](external_tools.md) | The pack's **official-source index**: AAAS author/editorial-policy pages, data & code deposition repositories (GenBank, PDB, Dryad, Zenodo, …), reporting/integrity standards (CRediT, ORCID, ARRIVE, EQUATOR), figure and statistics tooling. The authoritative pack source for venue facts. |
+| [`external_tools.md`](external_tools.md) | Links and tooling: AAAS author/editorial-policy pages, data & code deposition repositories (GenBank, PDB, Dryad, Zenodo, …), reporting/integrity standards (CRediT, ORCID, ARRIVE, EQUATOR), figure and statistics tooling. Venue facts are in the source map. |
 
-> **Note on the source map.** This pack does not ship a separate `official-source-map.md`; its
-> authoritative venue-facts-and-links role is served by [`external_tools.md`](external_tools.md), which
-> points at the live AAAS author and editorial-policy pages. Always confirm volatile specifics (word
-> caps, fees, formats) against the current
+> **Note on the source map.** Venue facts (word caps, fees, formats, policies), with sources and dates,
+> are in [`official-source-map.md`](official-source-map.md). Always confirm volatile specifics against
+> the current
 > [Science Author Guidelines](https://www.science.org/content/page/science-information-authors).
 
 ## No econometric methods kit (multidisciplinary venue)

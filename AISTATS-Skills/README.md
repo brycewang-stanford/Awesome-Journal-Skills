@@ -12,8 +12,8 @@ OpenReview group, PMLR proceedings pages, and the AISTATS Code of Conduct. See
 
 **Edition:** AISTATS 2027 — the 30th conference, in person in Montréal, Canada, May 3–6, 2027.
 Its submission deadlines have passed (abstract September 29, full paper October 6, 2026);
-on 2026-11-23 the cycle is in the rebuttal phase (author–reviewer discussion November 24 –
-December 3, 2026; decisions January 20, 2027). New in 2027: a mandatory AI Use Statement
+as of 2026-12-28 the author–reviewer discussion (November 24 – December 3, 2026) has closed and
+decisions are due January 20, 2027. New in 2027: a mandatory AI Use Statement
 (desk rejection without it), an AI factual-correctness review of every submission,
 submission quotas (12 per author, 3 for authors without a prior ICLR/ICML/NeurIPS/AISTATS
 paper), authorship frozen at the abstract deadline, no separate supplement deadline,

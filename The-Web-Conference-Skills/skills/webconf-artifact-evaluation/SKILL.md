@@ -14,7 +14,7 @@ artifact submitted at camera-ready time. The 2026 instructions also required the
 artifact DOI and a "Resource Availability" statement, placed after `\maketitle` and
 before the introduction, in the camera-ready itself. The 2027 call keeps the badge
 optional and again requires a DOI-bearing archival repository; no separate 2027
-badging page was found on 2026-12-27. Design the artifact to clear that bar
+badging page was found on 2026-12-28. Design the artifact to clear that bar
 first, then exceed it for your actual readers.
 
 ## What the badge checks vs. what readers need

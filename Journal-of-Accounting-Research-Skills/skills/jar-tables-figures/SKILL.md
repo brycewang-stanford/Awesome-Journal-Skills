@@ -24,7 +24,7 @@ An empirical-archival JAR paper is read through its tables. Build, in order:
 
 ## House-style discipline
 
-JAR uses a custom author-date house style; match the **typographic conventions of recent JAR articles** rather than importing a reference manager's defaults. For exhibits specifically:
+JAR uses its own author-date house style (year in square brackets, e.g. Jones and Smith [1992]); match the **typographic conventions of recent JAR articles** rather than importing a reference manager's defaults. For exhibits specifically:
 
 - **Self-contained**: a title, the sample/period, the units, and the dependent variable are clear from the table and its note alone.
 - **Inference visible**: report what is beneath the coefficients (t-stats / SEs) and **state the clustering** in the note; mark significance consistently.
@@ -80,5 +80,5 @@ See a full fitted-result → exhibit chain in the [JF execution walkthrough](../
 
 ## Resources
 
-- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — official JAR/Chicago Booth/Wiley URLs (accessed 2026-06-01)
+- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — official JAR/Chicago Booth/Wiley URLs (access dates in the map)
 - [`../../resources/external_tools.md`](../../resources/external_tools.md) — exhibit-export tooling (estout / outreg2 / modelsummary) and data sources

@@ -20,7 +20,7 @@ We submit our manuscript, **"[Declarative title, including the design — e.g., 
 
 **[What is new.]** Unlike [closest prior evidence, situated against our systematic search], which [limitation], our study [the decisive new contribution]. We are not aware of other work that [distinction].
 
-This trial was **registered prospectively** with [registry], [number]. The manuscript reports original work that has not been published and is not under consideration elsewhere; all authors have approved the submission. We declare [no competing interests / the interests listed in the Declaration of interests]. The role of the funding source is described in the manuscript; [named authors] had full access to the data and final responsibility for the decision to submit.
+This trial was **registered prospectively** with [registry], [number]. The manuscript reports original work that has not been published and is not under consideration elsewhere; all authors have approved the submission. We declare [no competing interests / the interests listed in the Declaration of interests]. The role of the funding source is described in the manuscript; all authors had full access to all the data and accept responsibility to submit for publication.
 
 [Optional: We suggest the following reviewers for their expertise in [area]: [names]. We respectfully request that [name] not review this work because [brief reason].]
 

@@ -46,8 +46,8 @@ evidence, and why it matters *to comparative politics* — not just to one count
 ## Tightening for the word cap
 
 - Cut the over-signposted multi-section roadmap; let the argument do the work.
-- Move full robustness grids and secondary material to the supplementary/online appendix (does not count
-  toward the limit) — but keep the *story* in the main text.
+- Move full robustness grids and secondary material to an online-only appendix, uploaded as a separate
+  file (the guidelines name only references, tables, and figures as uncounted) — but keep the *story* in the main text.
 - Replace "it is important to note that" throat-clearing with the claim itself.
 
 ## Checklist

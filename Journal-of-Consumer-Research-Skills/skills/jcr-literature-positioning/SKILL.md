@@ -33,7 +33,7 @@ Because JCR's overriding criterion is **advancing understanding of consumer beha
 
 ## Self-citation under double-anonymized review
 
-JCR uses double-anonymized review and permits self-citation **only if the cited work is publicly available**; phrase your own prior work neutrally (third person) and remove identifying language so anonymization is not broken in the literature review.
+JCR uses double-anonymized review and permits self-citation by name **if the cited work is publicly available (preprints included) or was presented at a conference/workshop**; phrase your own prior work neutrally (third person) and remove identifying language so anonymization is not broken in the literature review.
 
 ## Checklist
 

@@ -36,11 +36,11 @@ JPSP's constraints differ sharply from a short-report journal:
 | Format                | **Long-format, multi-study** theory papers                                    | A single small study rarely fits; build a package                |
 | Review model          | **Masked** review (both directions)                                           | Anonymize the manuscript                                         |
 | Abstract              | **≤ 250 words**, then up to five keywords; ASC adds a ≤ 200-word limitations statement | Longer than many journals' 150-word caps                         |
-| Section length        | ASC intro+discussion **≤ 3,500 words**; IRGP **≤ 5,000 words & ≤ 5 studies** in main text; PPID "as succinctly as possible" | Section rules differ — check yours |
+| Section length        | ASC intro+discussion **≤ 3,500 words** (strongly recommended); IRGP **≤ 5,000 words & ≤ 5 studies** in main text; PPID "as succinctly as possible" | Section rules differ — check yours |
 | Style / reporting     | **APA 7th edition** + **JARS** (Journal Article Reporting Standards)           | Structured, standardized reporting                               |
 | Transparency          | **TOP Guidelines Level 2** (requirement); data/code/materials + preregistration disclosure | Disclose and deposit to a trusted repository           |
 | Registered Reports    | **Published**; open-science **badges not offered**                            | Use the format, not the badge                                    |
-| Fee                   | **No submission fee** stated                                                  | Verify any open-access APC                                       |
+| Fee                   | **No submission fee**                                                         | APC (USD 3,500, APA-wide) only for optional gold open access     |
 
 The **three sections**:
 
@@ -50,7 +50,7 @@ The **three sections**:
 
 Each section has its own editor and Editorial Manager portal. Volatile specifics (section editors and
 terms, exact per-section length/study rules, fee/APC, policy wording) change — items not directly
-confirmed are marked **待核实** in
+confirmed are marked **需复核** in
 [`resources/official-source-map.md`](resources/official-source-map.md). **Verify on the official APA
 page for your section.**
 
@@ -137,7 +137,7 @@ stream all follow from it.
 ### Resources
 
 - [`resources/external_tools.md`](resources/external_tools.md) — psychology design, analysis, meta-analysis, preregistration, repository, and APA-style tools
-- [`resources/official-source-map.md`](resources/official-source-map.md) — official APA / JARS / TOP and per-section URLs behind every fact, with 待核实 markers
+- [`resources/official-source-map.md`](resources/official-source-map.md) — official APA / JARS / TOP and per-section URLs behind every fact, with 需复核 markers
 
 ---
 
@@ -145,7 +145,7 @@ stream all follow from it.
 
 - It does not write a submittable manuscript for you
 - It does not simulate any specific editor's or reviewer's taste
-- It does not assert volatile metadata (section editors and terms, exact length/study rules, fee/APC, policy wording) — verify on the official APA page; unverified items are marked 待核实
+- It does not assert volatile metadata (section editors and terms, exact length/study rules, fee/APC, policy wording) — verify on the official APA page; unverified items are marked 需复核 in the source map
 - It does not decide which section your paper belongs to or whether the multi-study package is strong enough — that is the researcher's call
 
 ---

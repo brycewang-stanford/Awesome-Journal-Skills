@@ -63,7 +63,7 @@ Color key: R1 = blue, R2 = orange, R3 = green.
 
 R1.1 (required) "Compare against <baseline> on skewed workloads."
   Done. New Sec 6.4, Fig 9 (p. 11, blue). <Baseline> tuned per its
-  authors' guidance; config in Appendix B.
+  authors' guidance; config in the artifact README.
 R1.2 (suggested) "Discuss recovery cost."
   Added one paragraph, Sec 5.2 (p. 8, blue).
 R2.1 (required) "Clarify the consistency guarantee under partition."
@@ -78,8 +78,8 @@ R3.1 (declined) "Port the engine to <other system>."
 
 The revision window is one month (e.g., verdict Oct 23 → revised paper
 Nov 22, 2027 for Round 3 of SIGMOD 2028), with the final accept/reject about
-three weeks later. Reviewers evaluate only whether the stated requirements were
-met — a revision is not an invitation to add a new contribution, and scope
+three weeks later. The same reviewers read the revision and the CFP does not
+guarantee acceptance, so deliver exactly what was requested — a revision is not an invitation to add a new contribution, and scope
 creep reads as instability. Withdrawing instead of revising counts as a
 rejection for the 12-month embargo, so price that before walking away.
 

@@ -9,15 +9,15 @@ matches a systems claim, producing the video figure a demo-culture venue expects
 surviving the 5,000-character rebuttal, and landing the ACM TAPS camera-ready with its
 accessibility obligations.
 
-Official basis first checked on 2026-07-08 and **re-verified on 2026-11-24** by direct
+Official basis first checked on 2026-07-08 and **re-verified on 2026-11-24 and 2026-12-28** by direct
 fetch of the UIST 2026 home, Call for Participation, Author Guide, organizers, awards,
 archive and attending pages and the UIST 2027 home and organizers pages, plus the ACM
 Digital Library / Crossref proceedings records for UIST 2025 and 2026 and the dblp
 series index. **Edition status:** UIST 2026 (Detroit, November 2-5, 2026) has met; UIST
 2027 is announced for **Vienna, Austria, October 26-29, 2027** (Papers abstract March 31,
-full paper April 7, supplementary April 9), but its CFP and Author Guide are not yet
-published, so the rules below remain the UIST 2026 ones. The complete trail — including
-everything still marked 待核实 — is in
+full paper April 7, supplementary April 9, each 5:00 PM Vienna time), but its CFP and Author
+Guide are not yet published, so the rules below remain the UIST 2026 ones. The complete trail — including
+the UIST 2027 rules still to be published — is in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## What makes UIST different from its siblings
@@ -32,7 +32,8 @@ everything still marked 待核实 — is in
 - **Hard page limits, PCS mechanics.** 2026 reviewed two-column `acmart` submissions at
   10 pages (standard) or 5 pages (short), excluding references and appendices, with
   over-limit desk rejection — via PCS with an abstract deadline one week before the
-  paper deadline and a materials deadline (video, supplement, alt text) nine days after.
+  paper deadline and a materials deadline (video, supplement, alt text) nine days after. The announced 2027
+  dates leave only two days between paper and materials.
 - **A rebuttal that becomes a contract.** The 5,000-character response is an input to
   the PC decision, and acceptances are conditional on delivering exactly the changes the
   rebuttal describes.
@@ -48,7 +49,7 @@ everything still marked 待核实 — is in
 | Skill | What it does |
 | --- | --- |
 | [`uist-topic-selection`](skills/uist-topic-selection/SKILL.md) | Run the artifact-subtraction test, make the CHI-vs-UIST call on contribution shape, and re-route to CSCW, IMWUT, TEI, ISMAR, IUI, or TOCHI when the system is an instrument rather than the contribution. |
-| [`uist-workflow`](skills/uist-workflow/SKILL.md) | Plan backwards from late March: feature freeze, evaluation window, video-production weeks, rebuttal, conditional acceptance, July camera-ready, November conference — with named owners per risk. |
+| [`uist-workflow`](skills/uist-workflow/SKILL.md) | Plan backwards from the spring deadlines (2027: abstract March 31, paper April 7): feature freeze, evaluation window, video-production weeks, rebuttal, conditional acceptance, July camera-ready, November conference — with named owners per risk. |
 | [`uist-writing-style`](skills/uist-writing-style/SKILL.md) | Write the systems arc — walkthrough before mechanism, implementation prose with measurement conditions, capability claims instead of superlatives — inside the 10/5-page budget. |
 | [`uist-related-work`](skills/uist-related-work/SKILL.md) | Position by capability delta across the technique lineage, toolkit ancestry, and commercial practice; verify venue attribution on DL/dblp; handle third-person self-citation. |
 | [`uist-experiments`](skills/uist-experiments/SKILL.md) | Match evaluation to claim type (technique, hardware, toolkit, pipeline), characterize the operating envelope with distributions, and avoid the ritual usability study. |
@@ -64,7 +65,7 @@ everything still marked 待核实 — is in
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Ten official sources with URLs and access dates, verified 2026-cycle facts, the access-method note, and the explicit 待核实 list. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Seventeen official sources with URLs and access dates, verified 2026-cycle facts, the access-method note, and the items to recheck each cycle. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces plus five author-side verification passes (track/calendar, format, video, anonymity, camera-ready). |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Six DL/dblp-verified UIST papers spanning 2000-2023, four with the Lasting Impact Award, each with a self-check question and a venue-verification recipe. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional electrotactile-glove abstract and introduction rebuilt from motivation-essay shape into the capability → mechanism → evidence arc. |
@@ -158,9 +159,8 @@ Three classes of statement are kept distinguishable throughout the pack:
 2. **Reported facts** — found only in secondary sources and labeled as such (none
    currently: Sikuli's Best Student Paper award, once CV-sourced, was confirmed on the
    official UIST archive on 2026-11-24).
-3. **Unverifiable-at-check-time items** — marked 待核实 and phrased as questions (any
-   remote-presentation option, 2026 acceptance statistics, every UIST 2027 rule not yet
-   published).
+3. **Items not yet published** — listed in the source map to recheck each cycle and phrased as
+   questions (every UIST 2027 rule beyond the dates, venue and chairs).
 
 Any statement presenting class 2 or 3 material as class 1 is a bug; fix it against the
 live official pages.
@@ -172,9 +172,8 @@ live official pages.
   reopen `uist.acm.org/<year>/` before deadline-sensitive advice.
 - Chairs rotate annually (the 2026 committee is recorded in the source map); do not
   carry names or track configurations forward.
-- The 待核实 list in the source map — remote-presentation options, 2026 acceptance
-  statistics, and the UIST 2027 rules beyond its announced dates — must be resolved
-  against live pages before being stated.
+- The UIST 2027 rules beyond its announced dates must be read on the live 2027 pages
+  before being stated; none was published on 2026-12-28.
 - New exemplars require the DL/dblp verification recipe at the end of
   [`resources/exemplars/library.md`](resources/exemplars/library.md); note the main vs
   adjunct proceedings distinction, which sibling packs do not have to worry about.

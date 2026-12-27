@@ -11,7 +11,7 @@ description: Use when deciding whether a development-economics question fits The
 - The work could plausibly go to JDE, World Development, the Research Observer, or WBER and the outlet is undecided
 - The paper reads like a single-program project report rather than evidence on a mechanism
 - A reviewer or coauthor says "interesting, but is this a *World Bank* paper?"
-- You are weighing a full-length article vs. a WBER short-format policy note
+- You are weighing a full-length article vs. a WBER Short Paper
 
 ## The WBER two-part bar
 
@@ -72,9 +72,9 @@ A team has an RCT of an agricultural-extension app in one region showing a 6% yi
 
 ## The desk-reject screen
 
-Before investing further, run the question through the screen a WBER editor applies in the first pass:
+Before investing further, run the question through this screen, inferred from WBER's stated scope (WBER publishes no desk-reject criteria):
 
-- **Developing-country setting?** If the data and policy are rich-country, it is a desk reject regardless of quality.
+- **Developing-country setting?** If the data and policy are rich-country, it is outside WBER's scope regardless of quality.
 - **Original empirics (or genuine theory)?** A survey or synthesis is a reroute to the Research Observer, not a WBER paper.
 - **A policy stake a practitioner would recognize?** "Interesting to economists only" is not enough for WBER's dual audience.
 - **A credible path to identification?** A vivid policy story with no plausible design will not clear the rigor half.

@@ -92,15 +92,18 @@ ARR's continuity makes self-lineage a form field, not just a citation question:
   same codebase) is a disclosure judgment call: cite it neutrally if published, and
   avoid constructions that only make sense if the reader knows the two papers share
   authors.
-- Never split one contribution across two concurrent ARR submissions and cite them at
-  each other — reviewers drawn from the same pool see both, and the 2026 integrity
-  language about thin slicing is aimed at exactly this shape.
+- Never split one contribution across two concurrent ARR submissions; the ARR call
+  discourages thin slicing. If you do have related papers under review at the same time
+  with overlapping authors, the call requires each to cite the other ("Anonymous"),
+  discuss the differences in related work, and upload the anonymized version in the
+  "concurrent submissions" field.
 
 ## Freshness without churn-chasing
 
 Cover everything Anthology-published in your niche through the submission cycle; treat
 the newest arXiv layer with judgment — cite what genuinely shapes your claims, skip the
-weekly leaderboard shuffle. A response-phase reviewer pointing at a paper newer than
+weekly leaderboard shuffle. ARR treats papers that appeared less than 3 months before the
+deadline as contemporaneous: no detailed comparison is owed. A response-phase reviewer pointing at a paper newer than
 your submission is asking about robustness of your conclusions, not accusing you of
 omission; answer that question, not an imagined one.
 

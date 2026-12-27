@@ -53,7 +53,7 @@ Default assumption: unless the user says otherwise, treat the target as JEL and 
 ## Anti-patterns
 
 - Writing the full survey before sending a proposal — JEL prefers a ~10-page sketch first (检索于 2026-12-27；以官网为准)
-- Treating the survey as an annotated bibliography (no framework) — the named JEL failure mode
+- Treating the survey as an annotated bibliography (no framework) — a classic survey failure mode
 - Using the author's own line of work as the survey's center of gravity (self-promotion)
 - Importing primary-research instincts: there is no "identification" or "replication package" — you **appraise** others' designs, you do not run your own
 - Confusing JEL with JEP (shorter, non-technical, broad audience) or with Annual Review of Economics

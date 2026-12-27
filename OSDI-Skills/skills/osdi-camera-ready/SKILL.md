@@ -9,9 +9,9 @@ Deliver the final paper and the conference obligations. Dates and budgets below 
 the OSDI '27 cycle (notification **March 16, 2027**; final papers due **June 3, 2027**;
 conference **July 7–9, 2027, Baltimore** — re-verified 2026-11-24 from the CFP). The
 '27 CFP fixes the final budget at **14 pages plus references**; the detailed final-paper
-rules (appendices, the Artifact Appendix, forms) were not yet posted and are 待核实 — the
-OSDI '26 rules quoted below as history were 14 pages plus references **and appendices**,
-due June 9, 2026, with a two-page Artifact Appendix.
+rules (appendices, the Artifact Appendix, forms) were not posted on 2026-12-28. The
+OSDI '26 rules quoted below as history were 14 pages plus references,
+due June 9, 2026, with an Artifact Appendix of up to two pages for badged papers.
 
 ## The June 3 deliverable
 
@@ -21,8 +21,8 @@ transformations happen, in this order:
 1. **Shepherd-mandated changes** (conditional accepts): completed and approved, or
    the acceptance lapses — this dominates the calendar (`osdi-author-response`).
 2. **Expansion into the final budget**: up to **14 pages** including figures and
-   tables, plus unlimited pages for references (and, if the '27 final rules again
-   allow them as the '26 rules did, appendices — 待核实). Execute the expansion plan annotated in the
+   tables, plus unlimited pages for references (the '27 CFP states no
+   appendix allowance, read 2026-12-28). Execute the expansion plan annotated in the
    source at submission time (`osdi-supplementary`): restore cut failure cases,
    attach the full proof, publish the complete result grids.
 3. **De-anonymization**: real authors and institutions on the title page; the
@@ -32,7 +32,7 @@ transformations happen, in this order:
 
 Plus the earned extra under the '26 rules: papers that passed artifact evaluation could
 add a **two-page Artifact Appendix** in the standard format, condensed from the AE
-runbook (`osdi-artifact-evaluation`); confirm whether '27 keeps it (待核实).
+runbook (`osdi-artifact-evaluation`); no '27 rule was published on 2026-12-28, so check the '27 call.
 
 ## De-anonymization checklist
 
@@ -60,8 +60,9 @@ ACM conferences:
   a permanent public artifact and prepare it to that standard.
 - **Registration duty:** by submitting, the authors agreed that at least one author
   registers at **full price** (not the student rate) and presents; an author presenting
-  several papers still needs one full-price registration per paper. Rates are 待核实 —
-  confirm on the attend pages before booking. An embargo before the event can be requested
+  several papers still needs one full-price registration per paper. The '27 rates are
+  not posted (2026-12-28); OSDI '26 charged US$1000 early bird, US$1200 standard and US$625
+  student. An embargo before the event can be requested
   from USENIX Production.
 
 Consequence worth planning for: the paper is public **during** the conference, so
@@ -106,7 +107,7 @@ final-week checklist (against the current Requirements for Authors)
 [ ] figures regenerate from the ledger at the final commit (no stale panels)
 [ ] printable PDF validates: fonts embedded, no overfull cropping, metadata set
 [ ] uploaded to the submissions system before June 3; confirmation archived
-[ ] consent/copyright forms: check current cycle's requirements (待核实)
+[ ] consent/copyright forms: check current cycle's requirements (none posted on 2026-12-28)
 ```
 
 ## Discoverability after publication
@@ -126,5 +127,5 @@ lab's webpage.
 [Expansion] 14-page budget used how; appendix/artifact-appendix allowed this cycle? plan executed?
 [De-anonymization] checklist rows outstanding: <list>
 [Open-access readiness] artifact live + README public-grade before the event? yes/no
-[Presenter logistics] registration/attendance items confirmed vs 待核实
+[Presenter logistics] registration/attendance items confirmed vs still open
 ```

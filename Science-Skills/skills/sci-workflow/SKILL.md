@@ -28,7 +28,7 @@ Science rejects **most submissions without external review**. The editorial bar 
 |-------------------------------------------------------------|---------------------|
 | Not sure the result is broad/general-interest enough        | `sci-fit`           |
 | Result is significant but the "why it matters" is buried    | `sci-framing`       |
-| No one-sentence summary; abstract reads narrow/jargon-heavy  | `sci-abstract`      |
+| Abstract reads narrow/jargon-heavy or runs over 125 words    | `sci-abstract`      |
 | Unsure whether this fits the standard or extended Research Article format; over length | `sci-writing` |
 | Figures over panel/word budget; fonts/colors non-compliant  | `sci-figures`       |
 | Stats under-reported; n/error bars/tests unclear; not reproducible | `sci-statistics` |
@@ -46,11 +46,11 @@ Science rejects **most submissions without external review**. The editorial bar 
 4. `sci-figures` — finalize display items within budget
 5. `sci-statistics` — rigor & reproducibility reporting
 6. `sci-data` — data / code / materials availability
-7. `sci-abstract` — abstract + one-sentence summary (late polish)
+7. `sci-abstract` — abstract, with an optional one-sentence summary (late polish)
 8. `sci-citation` — reference style pass
 9. `sci-cover-letter` — significance-forward editor pitch
 10. `sci-submission` — preflight
-11. `sci-rebuttal` — after review
+11. `sci-rebuttal` — after review; *Science* does not allow the reviews, or the manuscript under revision, to be entered into an AI tool (see that skill)
 
 > `sci-abstract` and `sci-citation` are **late-stage polish**. Do not perfect the abstract before the significance and format are settled.
 
@@ -67,7 +67,7 @@ Science rejects **most submissions without external review**. The editorial bar 
 ## How Science differs from its siblings and from Nature
 
 - **Science (Research Articles)** vs **Science Advances** (open-access, broader acceptance, longer): if the work is solid but not top-1% general interest, Advances may be the realistic target — say so.
-- **Science vs Nature**: both gate on broad significance, but Science requires a **one-sentence summary** and uses a **single numbered reference list with full author names**; Nature uses a different reference and summary-paragraph convention. Do not copy a Nature-formatted manuscript over without a style pass (`sci-citation`, `sci-abstract`).
+- **Science vs Nature**: both gate on broad significance, but Science caps the abstract at **125 words** and uses a **single numbered reference list with full author names**; Nature uses a different reference and summary-paragraph convention. Do not copy a Nature-formatted manuscript over without a style pass (`sci-citation`, `sci-abstract`).
 
 ## Stage ledger (copy into the conversation and keep it updated)
 
@@ -85,7 +85,7 @@ Stage gates (mark ✓ / ✗ / n/a, with date):
   [ ] sci-figures      display items ≤ budget; fonts/colors compliant
   [ ] sci-statistics   n, tests, effect sizes, error bars reported
   [ ] sci-data         deposition + accession numbers + availability statement
-  [ ] sci-abstract     ≤125-word abstract + one-sentence summary
+  [ ] sci-abstract     ≤125-word abstract (one-sentence summary optional)
   [ ] sci-citation     numbered refs, order of appearance, full author lists
   [ ] sci-cover-letter significance-forward editor pitch drafted
   [ ] sci-submission   preflight checklist clean

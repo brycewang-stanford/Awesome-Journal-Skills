@@ -31,7 +31,7 @@ JAE imposes constraints that differ materially from behavioral, normative, or ge
 | Method                  | Large-sample archival econometrics + analytical modeling             | Lab experiments and design-science are off-fit               |
 | Identification          | Natural experiments, DiD, IV, RD; firm/year FE; two-way clustering   | Pooled OLS presented as causal is punished                   |
 | Contribution            | What economic understanding of accounting changes?                   | "First to study X" is not a contribution                     |
-| Format                  | Elsevier author-date (Harvard); numbered sections; mandatory Highlights | Vancouver references and missing JEL codes fail preflight |
+| Format                  | Elsevier author-date (Harvard); numbered sections; mandatory Highlights | Vancouver references and missing Highlights fail preflight |
 | Process                 | Editorial Manager; fee-bearing submission; double-anonymized; editor-final | Desk-reject / Article-Transfer redirect for off-fit papers |
 | Data policy             | **Voluntary** sharing (Elsevier policy), **no** mandated archive     | Unlike JAR/JFE, no replication package is required           |
 
@@ -117,7 +117,7 @@ jae-rebuttal
 
 ### Resources
 
-- [`resources/official-source-map.md`](resources/official-source-map.md) — every JAE fact used here, its official URL, live-check boundary, and refreshed date (2026-06-20)
+- [`resources/official-source-map.md`](resources/official-source-map.md) — every JAE fact used here, its official URL, live-check boundary, and refreshed date (2026-12-27)
 - [`resources/external_tools.md`](resources/external_tools.md) — positive-accounting data sources (Compustat / CRSP / I/B/E/S / Execucomp / DealScan / Audit Analytics via WRDS), econometric software (Stata `reghdfe`/`ivreg2`/`csdid`, SAS, R `fixest`), and Elsevier/LaTeX writing tools
 
 ---

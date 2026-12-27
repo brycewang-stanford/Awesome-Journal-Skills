@@ -9,7 +9,7 @@ description: Use when deciding which finman-* sub-skill to invoke next, or when 
 
 This is the router. It tells you **which finman-* skill to use at the current stage** of a manuscript aimed at *Financial Management* (FM) — the **flagship quarterly of the Financial Management Association International (FMA)**, published by **Wiley** (Online ISSN 1755-053X). FM is a **general-interest applied-finance journal**: corporate finance, investments, valuation, capital structure, payout, governance, banking, and financial markets are all in scope. Its editors describe the brand as "a finance journal that publishes academic articles that people actually read," and weigh submissions on **originality, rigor, timeliness, practical relevance, and quality** — with explicitly **less weight on trivial robustness tests** and real weight on the "so-what for managers and markets."
 
-Default assumption: unless told otherwise, treat the target as FM. Operational tells that you are at FM and not a sibling or a generic top journal: submission begins on the **FMA portal and then hands off to ScholarOne**; there is a **per-manuscript submission fee** ($250 FMA member / $350 professional nonmember / $290 PhD nonmember, nonmember fee includes a one-year FMA membership — re-verified 2026-11-24；以官网为准); the editors advertise a **median 6–8 week turnaround including desk rejects**; and reviewers reward a sharp managerial implication over a wall of specification tables. Editors as of 2026-11-24: **Michael Goldstein (Babson College) and Kathleen Kahle (Wake Forest University)**; Shawn Thomas is now listed as a past editor (2022–2025) (fma.org editorial board, re-verified 2026-11-24；以官网为准). Re-verify volatile specifics on the FMA and Wiley pages.
+Default assumption: unless told otherwise, treat the target as FM. Operational tells that you are at FM and not a sibling or a generic top journal: submission begins on the **FMA portal and then hands off to Wiley's Research Exchange**; there is a **per-manuscript submission fee** ($250 FMA member / $350 professional nonmember / $290 PhD nonmember, nonmember fee includes a one-year FMA membership — re-verified 2026-11-24；以官网为准); the editors advertise a **median 6–8 week turnaround including desk rejects**; and reviewers reward a sharp managerial implication over a wall of specification tables. Editors as of 2026-11-24: **Michael Goldstein (Babson College) and Kathleen Kahle (Wake Forest University)**; Shawn Thomas is now listed as a past editor (2022–2025) (fma.org editorial board, re-verified 2026-11-24；以官网为准). Re-verify volatile specifics on the FMA and Wiley pages.
 
 ## When to trigger
 
@@ -31,7 +31,7 @@ Default assumption: unless told otherwise, treat the target as FM. Operational t
 | Supporting analyses are sprawling and crowd the main paper | `finman-internet-appendix` |
 | Prose buries the idea; abstract/intro/implications do not land | `finman-writing-style` |
 | Anticipating likely referee objections before pressing submit | `finman-referee-strategy` |
-| Ready to submit via FMA→ScholarOne; need a preflight | `finman-submission` |
+| Ready to submit via FMA→Wiley; need a preflight | `finman-submission` |
 | Received an R&R; need a response-letter strategy | `finman-rebuttal` |
 
 ## Default order
@@ -45,7 +45,7 @@ Default assumption: unless told otherwise, treat the target as FM. Operational t
 7. `finman-internet-appendix` — house the supporting detail off the main stage
 8. `finman-writing-style` — make the idea and its managerial payoff land (abstract + intro last)
 9. `finman-referee-strategy` — pre-empt the objections FM referees actually raise
-10. `finman-submission` — FMA→ScholarOne preflight (fee + membership + format)
+10. `finman-submission` — FMA→Wiley preflight (fee + membership + format)
 11. `finman-rebuttal` — after the R&R
 
 > `finman-writing-style` is a late-stage polish; do not rewrite the intro before identification and the evidence hierarchy settle.

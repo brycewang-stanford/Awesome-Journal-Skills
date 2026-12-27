@@ -85,7 +85,7 @@ AHA page and notes the OUP wording.
 - **https://en.wikipedia.org/wiki/The_American_Historical_Review** — founded **1895**; Oxford University
   Press since 2023; quarterly; ISSN **0002-8762** (print) / **1937-5239** (online). Read 2026-06-02.
 
-## Live-check / 需复核 items
+## Live-check / 需复核 (待核实) items
 
 - **Open-access APC amount:** optional open access exists, but the figure sits behind OUP's journal
   selector and could not be read. 需复核.

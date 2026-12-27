@@ -96,7 +96,7 @@ magnitude in three sentences — the pattern a RED desk screen rewards.
 
 ## Anti-patterns
 
-- A 250+-word abstract or one that cannot be read without the paper
+- An abstract over 250 words or one that cannot be read without the paper
 - Mixed citation styles instead of clean author-year
 - Asserting a manuscript length cap that the current RED Guide does not publish
 

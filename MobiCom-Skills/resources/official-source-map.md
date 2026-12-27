@@ -4,9 +4,11 @@ Access date: 2026-07-09 (MobiCom 2026 snapshot). MobiCom 2027 home page, Call fo
 for Artifacts and Organizing Committee, the `mobicom27.hotcrp.com` deadline clock, the MobiCom
 2026 home page and CFP, the SIGMOBILE MobiCom landing page and the SIGMOBILE Test-of-Time page
 **re-verified 2026-11-24** against the live pages (direct fetch with `curl`; the 403 block
-recorded in July no longer applies to `sigmobile.org` or `hotcrp.com`).
+recorded in July no longer applies to `sigmobile.org` or `hotcrp.com`). The MobiCom 2027 home page and
+CFP, the HotCRP deadline page, and the MobiCom 2026 camera-ready and registration pages were read
+**2026-12-28** (direct fetch).
 
-**Edition status, checked 2026-11-24.** The live edition is **MobiCom 2027**, the **33rd**
+**Edition status, checked 2026-12-28.** The live edition is **MobiCom 2027**, the **33rd**
 Annual International Conference on Mobile Computing and Networking, **October 18-22, 2027,
 Athens, Greece**. Its Call for Papers is published, so this pack now describes MobiCom 2027.
 MobiCom 2026 (32nd, Austin, Texas, October 26-30, 2026) has met; its facts below are kept as
@@ -14,7 +16,7 @@ labelled history. MobiCom 2027 has **two submission rounds**: the **summer round
 August 26, 2026, papers September 2, 2026, both 23:59 AoE; early-reject notification October
 23, 2026; rebuttal period November 3-6, 2026; acceptance notification November 19, 2026) has
 already decided, and the **winter round** dates are listed as **"TBD"** on both the home page
-and the CFP on 2026-11-24 — so the next open gate has no published date yet and none is stated
+and the CFP on 2026-12-28 — so the next open gate has no published date yet and none is stated
 in this pack.
 
 This map records the official sources behind every MobiCom-specific fact in this pack.
@@ -31,7 +33,8 @@ search-engine renderings of the exact official URLs. On **2026-11-24** `sigmobil
 `hotcrp.com` answered direct `curl -sL` requests (HTTP 200), so every MobiCom 2027 fact below
 was read from the live page text. `acm.org` (ACM's own open-access and policy pages) returned a
 **Cloudflare block** on 2026-11-24, so ACM-wide pricing is cited only as the MobiCom 2027 CFP
-states it. dblp-based exemplar checks were not repeated.
+states it. On 2026-12-28 `www.acm.org` still refused (HTTP 403), and ACM's APC waiver policy was read in
+a Wayback Machine snapshot of 2026-11-11 (source 10). dblp-based exemplar checks were not repeated.
 
 ## Primary official sources
 
@@ -46,6 +49,7 @@ states it. dblp-based exemplar checks were not repeated.
 | 7 | https://www.sigmobile.org/grav/awards/test-of-time-paper | SIGMOBILE Test-of-Time Paper Award: papers with sustained and significant impact on the SIGMOBILE community over at least a decade; 2026 awardees "Impact of Interference on Multi-hop Wireless Network Performance" (MobiCom 2003) and "Precise Power Delay Profiling with Commodity WiFi" (MobiCom 2015); 2025 awardee "Opportunistic Media Access for Multirate Ad Hoc Networks" (MobiCom 2002). | 2026-11-24 |
 | 8 | https://dblp.org/db/conf/mobicom/ (read via search renderings) | Exemplar verification: MobiCom edition numbering, proceedings titles, author lists, and page ranges for the papers in `exemplars/library.md`, and the venue of the misattribution-trap papers. | 2026-07-09 |
 | 9 | https://dl.acm.org/conference/mobicom (proceedings landings, read via renderings) | ACM Digital Library MobiCom proceedings and DOIs used to confirm exemplar venue and pages (e.g., MobiCom '13 DOI 10.1145/2500423.2500436). | 2026-07-09 |
+| 10 | https://www.acm.org/publications/policies/policy-on-discretionary-open-access-apc-waivers (read as http://web.archive.org/web/20261111061204/https://www.acm.org/publications/policies/policy-on-discretionary-open-access-apc-waivers) | ACM APC waiver policy: automatic geographic waivers; financial-hardship waivers requested by the corresponding author in the eRights system after acceptance, decided by the sponsoring SIG or conference leadership; not for papers with a co-author from a for-profit company. | 2026-12-28 (Wayback snapshot of 2026-11-11; the live page returns HTTP 403) |
 
 ### MobiCom 2026 sources (history)
 
@@ -55,6 +59,8 @@ states it. dblp-based exemplar checks were not repeated.
 | H2 | https://www.sigmobile.org/mobicom/2026/cfp.html | 2026 rounds: summer abstracts August 27, 2025 and papers September 3, 2025; winter abstracts March 6, 2026 and papers March 13, 2026 (all 23:59 AoE); rebuttal of at most 500 words. The July 2026 pass read the winter dates off the HotCRP clock as "March 7 / March 14, 2026" (the same instants printed in US Eastern time); the AoE dates are March 6 / March 13. | 2026-11-24 |
 | H3 | https://mobicom26.hotcrp.com/deadlines | 2026 winter-round clock printed in US Eastern time. | 2026-07-09 |
 | H4 | https://www.sigmobile.org/mobicom/2025/artifact_cfp.html | 2025 artifact call with the same three ACM badges (model used before the 2027 call was published). | 2026-07-09 |
+| H5 | https://www.sigmobile.org/mobicom/2026/camready.html | 2026 camera-ready: summer round February 17, 2026, winter round August 31, 2026; at most **13** pages including figures and tables, then unlimited references and appendices; `\documentclass[sigconf, 10pt]{acmart}`; title and author order final about two weeks earlier; ORCID iDs; source and PDF through HotCRP. | 2026-12-28 |
+| H6 | https://www.sigmobile.org/mobicom/2026/registration.html | 2026 registration, early / regular: ACM member $1,200 / $1,350, non-member $1,400 / $1,550, student $700 / $900 (member) and $750 / $950; each main-track paper needs one non-student author registration, and one registration covers one main-track paper; author deadline September 14, 2026; only in-person fees are listed. | 2026-12-28 |
 
 ## Verified facts used in the skills (MobiCom 2027, re-verified 2026-11-24)
 
@@ -66,7 +72,7 @@ states it. dblp-based exemplar checks were not repeated.
   **September 2, 2026** (both **23:59 AoE**; HotCRP printed them as 7:59:59 AM EDT the next
   day), early-reject notification **October 23, 2026**, rebuttal period **November 3-6,
   2026**, acceptance notification **November 19, 2026** (sources 1, 2, 3). **Winter round:
-  TBD** on 2026-11-24.
+  TBD** on 2026-12-28.
 - **No paper categories:** MobiCom 2027 has no separate challenge, experience, or verification
   categories; all submissions are regular papers under one set of criteria (originality,
   technical soundness, significance, rigor of evaluation, impact) (source 2).
@@ -127,20 +133,24 @@ states it. dblp-based exemplar checks were not repeated.
 - 32nd edition, Austin, Texas, October 26-30, 2026 (H1).
 - Rounds: summer 2025 (abstracts August 27, papers September 3, 2025) and winter 2026
   (abstracts March 6, papers March 13, 2026), all 23:59 AoE (H2).
+- Camera-ready pages: 13 including figures and tables, one more than at submission, plus unlimited
+  references and appendices (H5).
+- Registration: one non-student author registration per main-track paper (H6).
 
 ## Reported facts (secondary renderings; labeled as reported wherever used)
 
 - Award selections used in the exemplars library — the MobiCom '13 Best Paper for WiSee — are
   reported by author institutions and ACM DL landings (source 9).
 
-## 待核实 (could not be verified live on 2026-11-24 — never state as fact)
+## Recheck this cycle (official pages read 2026-12-28; not yet published)
 
 - MobiCom 2027 **winter round** dates (abstract, paper, early reject, rebuttal, notification) —
-  "TBD" on the official pages.
-- MobiCom 2027 **camera-ready** deadline and page allowance (`camready.html` returned 404).
-- **Registration** fees, remote-presentation options, and visa/travel-grant terms for Athens.
-- ACM's own open-access and APC pages (blocked from this environment); the pricing above is as
-  the MobiCom 2027 CFP states it.
+  still "TBD" on the home page and the CFP.
+- MobiCom 2027 **camera-ready** deadline and page allowance — the page is not posted (404). H5 gives
+  the 2026 rule.
+- MobiCom 2027 **registration** fees and visa or travel-grant terms for Athens — not posted (404). The
+  CFP states that at least one author registers and attends to present; it offers no remote option. H6
+  gives the 2026 terms.
 
 ## Still cycle-volatile
 
@@ -159,14 +169,14 @@ python3 tools/venue_rules.py --check fails if the two disagree.
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "ACM MobiCom 2027",
-  "verified": "2026-11-24",
+  "verified": "2026-12-28",
   "rules": {
     "main_text_pages_max": {"value": 12, "source": "https://www.sigmobile.org/mobicom/2027/cfp.html", "note": "MobiCom 2027: 12 single-spaced numbered pages including figures, tables and all non-bibliographic material; references and appendices (new page, lettered sections) extra"},
     "page_limit_includes_references": {"value": false, "source": "https://www.sigmobile.org/mobicom/2027/cfp.html"},
     "review_mode": {"value": "double-blind", "source": "https://www.sigmobile.org/mobicom/2027/cfp.html"},
     "template": {"value": "ACM acmart \\documentclass[sigconf,10pt]{acmart}; two columns 3.33 x 9.25 in, 0.33 in gap, at most 55 lines per column, font at least 10 pt, US letter, numbered pages", "source": "https://www.sigmobile.org/mobicom/2027/cfp.html"},
     "file_format": {"value": "PDF only, under 15 MB, no author names and no embedded hyperlinks", "source": "https://www.sigmobile.org/mobicom/2027/cfp.html"},
-    "portal": {"value": "HotCRP (mobicom27.hotcrp.com); summer round closed, winter round dates TBD on 2026-11-24", "source": "https://mobicom27.hotcrp.com/deadlines"},
+    "portal": {"value": "HotCRP (mobicom27.hotcrp.com); summer round closed, winter round dates TBD on 2026-12-28", "source": "https://mobicom27.hotcrp.com/deadlines"},
     "supplement_policy": {"value": "appendices after references do not count but reviewers need not read them; anonymized links to code or supplementary material allowed, reviewers not obliged to follow them", "source": "https://www.sigmobile.org/mobicom/2027/cfp.html"},
     "preprint_policy": {"value": "arXiv/technical reports allowed and not prior publication; the submission must not refer to the non-anonymized version; social-media or press advertising strongly discouraged", "source": "https://www.sigmobile.org/mobicom/2027/cfp.html"},
     "llm_policy": {"value": "ACM Policy on Authorship, including its guidance on AI use", "source": "https://www.sigmobile.org/mobicom/2027/cfp.html"},

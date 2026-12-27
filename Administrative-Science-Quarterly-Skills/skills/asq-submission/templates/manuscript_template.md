@@ -16,7 +16,7 @@ Theory is foregrounded throughout; the paper should read as a compelling intelle
 
 ## Abstract
 
-- One paragraph within the journal's stated limit
+- One paragraph of 200 words or fewer
 - Shape: puzzle → setting → core insight (surprise) → contribution
 - Keywords
 
@@ -100,7 +100,7 @@ Theory is foregrounded throughout; the paper should read as a compelling intelle
 ---
 
 ## References
-- ASQ/SAGE author–date style; full reference list
+- APA style (ASQ's style since January 2025); full reference list
 - Recent + canonical organization-theory works both engaged
 
 ## Online supplement / appendix (as needed)

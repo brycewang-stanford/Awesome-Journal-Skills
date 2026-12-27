@@ -13,7 +13,7 @@ Official basis first checked on 2026-07-08 and **re-verified 2026-11-24** by dir
 the NDSS 2027 Call for Papers, Call for Artifacts, home page and organizing committee. Both
 NDSS 2027 cycles have closed (papers were due May 6 and August 19, 2026); NDSS 2028 has no
 published call yet. The re-read corrected most of the 2027 review-calendar dates. The full
-trail, including everything still marked 待核实, is in
+trail, including the items to recheck each cycle, is in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## What makes NDSS different from its siblings
@@ -37,7 +37,8 @@ and systems conferences:
   Revision** and **Major Revision** — the latter carrying an explicit list of reviewer-written
   revision tasks, re-reviewed against that list, at most once per paper.
 - **Ethics is structural.** An optional **Ethics Considerations section** (excluded from the
-  page count), an **Ethics Review Board** of TPC members that can reject on ethical grounds,
+  page count), an **Ethics Review Board** of TPC members that checks flagged papers (submissions may be
+  rejected on ethical grounds regardless of merit),
   the **Menlo Report** as the named baseline, and disclosure expectations for high-impact
   vulnerabilities — IRB sign-off alone is not treated as sufficient.
 - **Generative AI must be disclosed.** Use is permitted, but disclosure at submission scales
@@ -72,7 +73,7 @@ and systems conferences:
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Twelve official sources with URLs and access dates; the access-method note; verified 2027 cycle facts; reported facts; the explicit 待核实 list. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Fifteen official sources with URLs and access dates; the access-method note; verified 2027 cycle facts; reported facts; the recheck-each-cycle list. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces plus six author-side verification passes for cycle, format, anonymity, ethics, cap, and post-acceptance. |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Five metadata-verified NDSS papers (two Test of Time winners) across contribution types, with self-checks and a checked misattribution list. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional stale-delegation DNS abstract and introduction rebuilt around adversary model, measurement discipline, and disclosure, before → after. |
@@ -126,9 +127,9 @@ The skills keep three classes of statement distinguishable:
    map (the August 19, 2026 fall deadline, the 13-page limit, the Accept/Minor/Major decision
    set, the Seoul move, the 2027 chairs).
 2. **Reported facts** — found only in secondary sources and labeled as such.
-3. **Unverifiable-at-check-time items** — marked 待核实 and written as questions to resolve,
-   never as facts (everything about NDSS 2028, the 2027 co-located workshop list, the
-   attendance policy).
+3. **Not-yet-published items** — listed in the source map to recheck, never written as facts
+   (everything about NDSS 2028, the text of the conference participation policy). An item no
+   official source could confirm is marked 待核实.
 
 If any skill presents class 2 or 3 material as class 1, treat it as a bug and fix it against
 the live official pages.

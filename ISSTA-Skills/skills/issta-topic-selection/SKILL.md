@@ -14,7 +14,8 @@ something broader.
 
 - Prefer ISSTA when the contribution is a testing or analysis technique: test generation, fuzzing,
   symbolic or concolic execution, static/dynamic analysis, fault localization, program-repair
-  evaluation, sanitizers, or an empirical study *about* testing and analysis.
+  evaluation, sanitizers, or an empirical or user study *about* testing and analysis (one of the eight
+  research areas in the 2027 call).
 - Route to **ICSE or FSE** when the contribution is broader software engineering: requirements,
   design, process, developer studies, or a technique whose testing angle is secondary. These are
   the general SE flagships; ISSTA is the testing/analysis specialist.
@@ -34,7 +35,7 @@ something broader.
 | A technique that finds bugs / analyzes behaviour, evaluated on real subjects | Core fit — the house genre |
 | A shared benchmark or testing infrastructure others will reuse | Core fit (see Defects4J lineage) |
 | A rigorous empirical study of a testing/analysis technique class | Core fit — evaluation is a contribution |
-| A broad SE process, requirements, or human-factors result | Better at ICSE or FSE |
+| A broad SE process, requirements, or human-factors result not about testing/analysis | Better at ICSE or FSE |
 | A formal analysis/verification result with a thin empirical side | Better at PLDI/POPL or CAV |
 | A tool-automation contribution where testing is incidental | Better at ASE |
 

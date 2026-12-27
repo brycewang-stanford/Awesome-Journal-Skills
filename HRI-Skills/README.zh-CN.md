@@ -1,7 +1,7 @@
 # HRI Skills
 
-面向 **HRI —— ACM/IEEE International Conference on Human-Robot Interaction（人机交互国际会议）**
-论文的 12 个 agent skills。HRI 是人机交互领域旗舰级的**跨学科**会议，汇聚机器人学、HCI、心理学与
+面向 **HRI —— ACM/IEEE International Conference on Human-Robot Interaction（人与机器人交互国际会议）**
+论文的 12 个 agent skills。HRI 是人与机器人交互领域旗舰级的**跨学科**会议，汇聚机器人学、HCI、心理学与
 设计等视角，围绕同一个核心问题：人与机器人如何互动。本包覆盖一次 HRI 投稿的完整流程：判断项目属于
 HRI 还是应投 CHI、ICRA/IROS、RO-MAN、CoRL 或期刊；在 HRI 的**五个 full-paper track** 中选择正确的
 一个；设计能经受跨学科审稿群体审视的 human-subjects 研究（Wizard-of-Oz、被试间/被试内、统计功效、
@@ -12,7 +12,7 @@ video；应对**两阶段评审 + rebuttal**；直至完成 ACM+IEEE 双库发�
 authorship and anonymization 页面、reviewer guidelines、THRI Revision Option、Short Contributions、
 alt.HRI、Late-Breaking Reports、Videos & Demos、Student Design 与注册页面，HRI 2026 full-papers call，
 以及 SIGCHI 上 HRI 2027 与 2028 的活动页。ACM Digital Library、IEEE Xplore、dblp 与 IEEE-RAS 最近一次
-读取为 2026-07-09。完整记录（含所有 待核实 项）见
+读取为 2026-07-09。完整记录（含官方页面未说明的事项）见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 > 命名冲突提醒：**THRI**（ACM *Transactions on Human-Robot Interaction*）与 **JHRI**（*Journal of
@@ -27,8 +27,9 @@ alt.HRI、Late-Breaking Reports、Videos & Demos、Student Design 与注册页�
 - **证据是关于“人”的，而非只是系统。** HRI 的重心是 **human-subjects 研究**。主导问题不是“机器人能不能
   work”，而是“当一个人与它互动时会发生什么”——用真实被试、可辩护的设计、**带 effect size 的统计**、
   以及日益重要的质性严谨性来测量。这是与 ICRA/IROS/CoRL（系统与学习 benchmark 文化）的最大差别。
-- **机器人的 embodiment 是核心。** 与 CHI 的通用 HCI 不同，HRI 要求有一个机器人——物理或虚拟的具身
-  agent——以及与它的互动。没有机器人的纯屏幕界面研究是 CHI 论文；没有 human-in-the-loop 的自主性结果
+  2027 call 并不要求 Technical、Systems、Theory and Methods 三个 track 必须有 user study。
+- **机器人的 embodiment 是核心。** 与 CHI 的通用 HCI 不同，HRI 要求论文与机器人或人与机器人互动相关
+  （无关则 desk reject）；不过 User Studies 论文可以不使用实体机器人。没有机器人的纯屏幕界面研究是 CHI 论文；没有 human-in-the-loop 的自主性结果
   是 ICRA/IROS 论文。
 - **五个按贡献类型划分的 track，各对应一个 subcommittee。** Full paper 须在
   **User Studies · Technical · Design · Theory and Methods · Systems** 中恰选其一，由匹配该贡献类型的
@@ -65,7 +66,7 @@ alt.HRI、Late-Breaking Reports、Videos & Demos、Student Design 与注册页�
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 官方来源含 URL 与访问日期；已核验的 HRI 2027 事实；access-method 说明；明确的 待核实 清单。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 官方来源含 URL 与访问日期；已核验的 HRI 2027 事实；access-method 说明；复查清单。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 官方主页面、直连被拦时的交叉核对来源，以及作者侧核验步骤。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 已核验的 HRI 会议论文（按贡献形态），附 sibling-venue 辨析与自检问题。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 一个虚构社交机器人研究的摘要与引言，按 HRI 结构 before → after 重写。 |
@@ -108,9 +109,9 @@ claude plugin install hri-skills
 
 1. **已核验 HRI 2027 事实** —— 带日期/篇幅并可追溯至 source map 中编号来源（如五个 track、8 页篇幅、
    含 rebuttal 的评审、video 限制、PCS）。
-2. **转述事实** —— 仅经二手渲染读到并如实标注（如确切录用数、各 track best-paper 得主）。
-3. **核验时不可确证项** —— 明确标 待核实（如 HRI 2028 的所有截止日与规则、是否采用
-   shepherding、是否提供 artifact 徽章）。
+2. **转述事实** —— 仅经二手渲染读到并如实标注（如 HRI 2024 录用数）。
+3. **尚未公布或官方未说明项** —— 列在 source map 的复查清单中（如 HRI 2028 的所有截止日与规则、
+   是否采用 conditional acceptance、是否有单独的 IEEE 步骤）。
 
 若任何陈述以第 1 类口吻呈现第 2、3 类内容，视为 bug，须对照官方页面修正。
 

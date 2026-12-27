@@ -107,7 +107,7 @@ and design. Check licenses and current access terms before use, and verify any C
 | Article length | Articles **max 11,000 words**; references, tables, figures **excluded**; abstract **150 words, unstructured**; at least 2 keywords |
 | References | **APA-style author-date** |
 | Identifiers | **ORCID required for the submitting author** |
-| Submission fee | None to submit or publish (Sage author page); optional open access is charged separately under Sage's options |
+| Submission fee | None to submit or publish (Sage author page); optional open access (Sage Choice) is USD 4,170 / GBP 3,058 on the 2026 price list |
 | Data policy | Quantitative papers deposit replication materials to the **CPS Dataverse**; **data availability statement** required on the title page |
 
 ## 7. Cautions

@@ -15,7 +15,7 @@ description: Use when you need to understand the Journal of Banking & Finance (J
 
 - **Publisher / platform.** Elsevier; the editorial pipeline runs in **Editorial Manager**, reached from the journal homepage on ScienceDirect.
 - **Managing Editor.** **Christa Bouwman** (Texas A&M University) is listed by ScienceDirect as Managing Editor. Current Co-Editors are **Edith Hotchkiss** and **Xiaoyan Zhang**.
-- **The fee funds review quality.** The **USD 350 non-refundable** submission fee is explicitly used to fund academic activities and **reviewer rewards for timely, high-quality reports**. This is unusual among top finance journals and signals an emphasis on review turnaround.
+- **The fee funds review quality.** The **USD 350 non-refundable** submission fee is used to fund academic activities and **reviewer rewards for timely, high-quality reports** (Guide for Authors, search-engine rendering 2026-12-28).
 - **Desk screen first.** Editors can **desk-reject without sending the paper to referees** — even after the fee is paid. A clean, on-scope, well-anonymized submission is what clears this first screen. Free **SSRN** posting becomes available once the paper passes this initial desk review.
 - **Double-anonymized refereeing.** Identities of both authors and reviewers are concealed. Referees assess scope fit (banking / intermediation / capital markets / corporate finance / regulation), contribution, identification, data, and robustness.
 - **Decisions.** Expect the standard ladder: reject, major/minor revision (R&R), or accept. Treat any positive decision short of accept as an R&R and route to `jbf-rebuttal`.

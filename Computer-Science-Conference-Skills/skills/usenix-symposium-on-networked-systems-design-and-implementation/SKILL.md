@@ -74,7 +74,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Official call, newest edition: https://www.usenix.org/conference/nsdi27/call-for-papers (NSDI '27, Providence, May 11-13, 2027; call re-read 2026-12-27). Both NSDI '27 deadlines have passed; https://www.usenix.org/conference/nsdi28 was still an empty placeholder on 2026-12-27.
+- Official call, newest edition: https://www.usenix.org/conference/nsdi27/call-for-papers (NSDI '27, Providence, May 11-13, 2027; call re-read 2026-12-27). Both NSDI '27 deadlines have passed. NSDI '28 is listed for May 9-11, 2028, Santa Clara, CA (https://www.usenix.org/conferences, read 2026-12-28), but its page, https://www.usenix.org/conference/nsdi28, was still an empty placeholder that day, with no call or deadlines.
 - Verified for NSDI '27 only:
   - Two deadlines a year, spring and fall. A one-shot revision may return at a later deadline; a plain reject may not go to the next one.
   - At most 12 pages including footnotes, figures, and tables; references and appendices are extra, and reviewers need not read appendices.

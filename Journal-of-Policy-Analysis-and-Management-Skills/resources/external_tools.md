@@ -62,8 +62,8 @@ and verify any JPAM-specific policy in [`official-source-map.md`](official-sourc
 
 ## 4. Preregistration & transparency
 - Preregistration / pre-analysis plans: **OSF Registries**, AEA RCT Registry (for field experiments)
-- Replication repositories: **openICPSR**, **Harvard Dataverse**, **OSF** (persistent identifiers);
-  JPAM has a Harvard Dataverse space but accepts other public repositories
+- Replication repositories: **openICPSR**, **Harvard Dataverse**, **Zenodo** (persistent identifiers);
+  JPAM has a Harvard Dataverse space but accepts other public repositories. OSF: no new OSF projects since 2026-11-16, and all become read-only after 2027-02-19 (https://www.cos.io/osf-changes, read 2026-12-28)
 - Restricted-data workflow: document the data-request process; share code + synthetic/derived data
   (see [`../skills/jpam-transparency-and-data/SKILL.md`](../skills/jpam-transparency-and-data/SKILL.md))
 

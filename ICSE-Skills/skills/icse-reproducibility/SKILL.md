@@ -29,7 +29,7 @@ posted):
 - Authors who cannot share state the reason in **both the submission form and
   the paper** (2028 Q&A); the 2027 policy placed it in a **Data Availability
   section after the Conclusion** — keep that placement until the 2028 policy
-  page says otherwise (待核实).
+  page is posted (404 on 2026-12-27).
 - Authors who do not intend to make data public on acceptance must say so at
   submission; the default understanding is public release on acceptance.
 - Sharing is not formally mandatory for acceptance — but it is scored terrain.
@@ -114,9 +114,9 @@ Any "no" maps to a specific review sentence you can predict — and preempt.
 
 The policy's mechanics (HotCRP supplementary option, statement placement,
 badge linkage) are cycle-set; the sharing-by-default principle has held across
-recent editions but its enforcement wording moves. Whether reviewers are
-*required* to examine supplementary material beyond the one-reviewer artifact
-check was not verifiable for 2028 — 待核实 — so keep every decision-critical fact in the 10 pages and treat the
+recent editions but its enforcement wording moves. The 2028 call says only that
+attached or linked artifacts "will be checked by one reviewer" and puts no
+further duty on reviewers (read 2026-12-27), so keep every decision-critical fact in the 10 pages and treat the
 package as evidence, not overflow.
 
 ## Output format

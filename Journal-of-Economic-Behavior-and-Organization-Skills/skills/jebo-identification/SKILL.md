@@ -25,7 +25,7 @@ JEBO judges identification through a **behavioral-mechanism** lens: the design m
 - **Experimenter demand:** rule out demand effects — neutral framing, between-subject where within-subject would cue the hypothesis, obfuscated objectives, or an explicit demand-treatment (e.g., Mummolo–Peterson / de Quidt-style bounds).
 - **Randomization & balance:** show balance on observables; report the randomization procedure and unit.
 - **Multiple treatments:** if several treatment arms, plan the comparisons and correct for multiplicity (see jebo-robustness).
-- **Pre-registration:** pre-register the design and primary analysis (AEA RCT Registry / AsPredicted / OSF) and report deviations. (JEBO does not currently mandate it — 待核实 — but referees increasingly expect it.)
+- **Pre-registration:** pre-register the design and primary analysis (AEA RCT Registry / AsPredicted / OSF) and report deviations. (No JEBO requirement was found: the full February 2024 Guide and the current Guide text read on 2026-12-27 do not mention it. Referees increasingly expect it.)
 
 ### Branch B: Field experiment
 

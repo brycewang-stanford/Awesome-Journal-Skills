@@ -71,7 +71,8 @@ competes on *speed* (hot, crowded) or on *novelty* (enduring, less crowded), and
 - "Timely" is not the same as "reactive": riding a fresh case is one path; reframing a long-settled
   assumption is another, and often less crowded.
 - Confirm any length or format guidance that bears on scope on the live submissions page before committing
-  to a treatise-sized project — do not assume a number (待核实; see `../official-source-map.md`).
+  to a treatise-sized project. As of the 2026-11-26 archived page HLR strongly prefers Articles within
+  25,000 words including footnotes, and length above 30,000 weighs against selection.
 
 ## Output format
 

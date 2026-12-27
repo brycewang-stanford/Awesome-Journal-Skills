@@ -15,7 +15,7 @@ description: Use when choosing and designing the evidence for a Journal of Publi
 
 ## Methodological pluralism, disciplined by the policy question
 
-JPP&M accepts a wider methods palette than most marketing journals — randomized experiments, quasi-experimental evaluation, surveys, field and archival data, meta-analysis, qualitative work — but the choice must follow from the **policy inference** required. Two questions dominate: *Would the proposed instrument work?* (prospective — usually experiments with realistic stimuli) and *Did the enacted instrument work?* (retrospective — evaluation designs with explicit counterfactuals). A submission that answers the retrospective question with before/after trends, or the prospective one with fantasy stimuli, fails regardless of statistical polish. Missing counterfactual reasoning in an evaluation design is one of this journal's known desk-reject patterns.
+JPP&M accepts a wider methods palette than most marketing journals — randomized experiments, quasi-experimental evaluation, surveys, field and archival data, meta-analysis, qualitative work — but the choice must follow from the **policy inference** required. Two questions dominate: *Would the proposed instrument work?* (prospective — usually experiments with realistic stimuli) and *Did the enacted instrument work?* (retrospective — evaluation designs with explicit counterfactuals). A submission that answers the retrospective question with before/after trends, or the prospective one with fantasy stimuli, fails regardless of statistical polish. Missing counterfactual reasoning in an evaluation design is a likely desk-reject risk here.
 
 ## Prospective designs: policy-realistic experiments
 

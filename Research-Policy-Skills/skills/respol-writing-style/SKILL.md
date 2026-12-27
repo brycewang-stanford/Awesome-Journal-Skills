@@ -43,7 +43,7 @@ RP is not a place for either pure mathematical opacity or pure narrative hand-wa
 - Prefer active voice and concrete subjects; cut hedging stacks ("it may possibly suggest").
 - One idea per paragraph, with a topic sentence carrying the argument.
 - Quantify in the text where it helps a reader judge magnitude (effect size, share), not just significance.
-- Use British or American spelling consistently per the Elsevier guide (待核实) and follow the journal's reference style.
+- Use British or American spelling, not a mixture; the guide asked for keywords in American spelling (guide for authors, 2024-02 archive capture, read 2026-12-28), and follow the journal's reference style.
 
 ## Checklist
 

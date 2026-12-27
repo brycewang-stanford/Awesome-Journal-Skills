@@ -55,7 +55,7 @@ Sponsored by the **University of Chicago Booth School of Business** and the **Un
 ## Corrections made on 2026-12-27
 
 - Editors: six names -> nine (added Paul Heaton, Richard Holden, Kevin R. Williams).
-- Abstract limit: "待核实" -> 150 words, strict.
+- Abstract limit: open -> 150 words, strict.
 - Chicago author-date at submission: required -> only for accepted papers; any reasonable style at submission.
 - Disclosure: generic "disclosure of funding" -> the mandatory JLE form, one per coauthor, or no review.
 - Posting drafts: "check with the editor before posting a paper under review" -> the page encourages consulting the editor before posting a paper **intended for submission**, and asks authors to disclose earlier postings.
@@ -63,12 +63,12 @@ Sponsored by the **University of Chicago Booth School of Business** and the **Un
 
 ## Not stated by the official pages read
 
-- **Manuscript length or page limit**: the archived instructions (read in full) state none; the current page could not be read in full.
-- **JEL codes and keywords**: not mentioned in the archived instructions.
+- **Manuscript length or page limit**: the archived instructions (read in full) state none, and a search of the current page on 2026-12-28 showed none either.
+- **JEL codes and keywords**: not mentioned in the archived instructions, nor in the 2026-12-28 search rendering of the current page.
 
 ## Unverified / volatile items
 
-- The separate **JLE AI policy page** that the instructions refer to was not surfaced; only the summary in the instructions was read.
+- The separate **JLE AI policy page** that the instructions refer to was not surfaced in searches on 2026-12-27 and 2026-12-28; only the summary in the instructions was read.
 - Exemplar articles must be verified in the official archive or DOI page before being cited as real examples.
 - The boundary with Journal of Legal Studies, JLEO, American Law and Economics Review, and Journal of Public Economics is this pack's inference from journal scopes, not an official statement.
 

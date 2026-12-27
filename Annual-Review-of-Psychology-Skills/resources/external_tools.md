@@ -22,7 +22,7 @@ embedded meta-analysis reproducible** — not on a primary-study analysis pipeli
 |----------------|-----|
 | Reference manager (Zotero / EndNote) | build the evidence matrix; keep references complete and accurate |
 | Coding spreadsheet | one row per study: construct, population, design, effect, replication status, lab/camp |
-| PRISMA flow template | document search → screening → included counts (required for an embedded meta-analysis) |
+| PRISMA flow template | document search → screening → included counts (standard practice for an embedded meta-analysis; not an Annual Reviews rule) |
 
 ## Meta-analysis & reproducibility (only if the review embeds quantitative synthesis)
 
@@ -30,7 +30,7 @@ embedded meta-analysis reproducible** — not on a primary-study analysis pipeli
 |----------------|-----|
 | R `metafor` / `meta` | pooled effects, heterogeneity (I²), moderators, forest/funnel plots |
 | `robumeta` / `clubSandwich` | robust variance estimation for dependent effect sizes |
-| OSF | deposit effect-size data, coding sheet, and analysis code; cite the DOI |
+| Zenodo / Figshare / Dataverse | deposit effect-size data, coding sheet, and analysis code; cite the DOI. Not OSF for a new deposit: no new OSF projects since 2026-11-16, and all become read-only after 2027-02-19 (https://www.cos.io/osf-changes, read 2026-12-28) |
 | PROSPERO | prospective registration of a systematic review/meta-analysis protocol |
 
 ## Method notes

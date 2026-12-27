@@ -17,7 +17,7 @@ A working list of registries, standards, software, and references useful when pr
 ## 2. Reporting guidelines (EQUATOR Network)
 
 - [EQUATOR Network](https://www.equator-network.org/) — index of reporting guidelines by study type.
-- [CONSORT](https://www.consort-spirit.org/) — RCTs; 25-item checklist **+ participant flow diagram** (and extensions: cluster, non-inferiority, pragmatic, harms).
+- [CONSORT](https://www.consort-spirit.org/) — RCTs; 30-item checklist (CONSORT 2025) **+ participant flow diagram** (and extensions: cluster, non-inferiority, pragmatic, harms).
 - [STROBE](https://www.strobe-statement.org/) — observational studies (cohort, case-control, cross-sectional).
 - [PRISMA](https://www.prisma-statement.org/) — systematic reviews and meta-analyses (+ selection flow diagram).
 - [SPIRIT](https://www.consort-spirit.org/) — trial protocols.
@@ -67,8 +67,8 @@ A working list of registries, standards, software, and references useful when pr
 
 ## 8. Notes
 
-1. **Single-blind** review is typical at NEJM — do not anonymize unless instructed.
+1. **Do not anonymize** for NEJM: the title page lists every author. NEJM's author pages do not name a blinding model (read 2026-12-28).
 2. A **statistical reviewer** is commonly involved; expect rigorous methods scrutiny and be ready to re-run analyses with CIs.
 3. NEJM publishes the **protocol and statistical analysis plan** with trials — keep them submission-ready and dated.
-4. NEJM enforces an **embargo / Ingelfinger** policy on prior dissemination — coordinate any press and check the policy before posting or presenting.
+4. NEJM will not consider a manuscript already published elsewhere or whose primary results have been released, and it embargoes accepted papers. Posting on a **nonprofit preprint server** (tell NEJM about it) and presenting at scientific meetings are allowed ([editorial policies](https://www.nejm.org/about-nejm/editorial-policies), archive copy of 2026-07-31, read 2026-12-28).
 5. The **data-sharing statement** is required for clinical trials (ICMJE) — decide what/when/to-whom/how before submission.

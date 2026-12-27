@@ -22,7 +22,7 @@ Sort every piece of content by whether a reviewer needs it to *decide*:
   [`itcs-writing-style`](../itcs-writing-style/SKILL.md)).
 - **Appendix (same PDF):** the **complete proofs** of central claims, full definitions, and any
   technical development too long for the body. This is *not* optional reading — it is where the
-  "complete proofs of all central claims" requirement is satisfied.
+  call's "clear proofs of all central claims" requirement is satisfied.
 - **Full version (arXiv/ECCC/ePrint):** the permanent, exhaustive record — extended discussion,
   additional corollaries, alternate proofs, and the same central proofs mirrored. It may contain
   *more*, but nothing decision-critical may live *only* here.

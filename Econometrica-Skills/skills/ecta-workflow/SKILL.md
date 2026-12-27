@@ -21,7 +21,8 @@ and rigorous thinking*. The bar is mathematical rigor: a new method or theorem w
 This is the key re-slant from a sibling like AER / QJE / JPE / REStud: Econometrica's core
 product is the **theorem or the estimator**, not a clean causal estimate of a policy effect.
 A flawless applied difference-in-differences or RDD paper with an off-the-shelf method is
-*off-fit here* even if it would headline a general-interest top-5 journal. Lineage that fits:
+usually *off-fit here* in this pack's judgment, even if it would headline a general-interest
+top-5 journal (the journal's stated scope does include applied work). Lineage that fits:
 Heckman (1979, selection), Hansen (1982, GMM), Newey–West (1987, HAC), Rust (1987, NFXP),
 Kahneman–Tversky (1979, prospect theory) — all Econometrica.
 
@@ -83,12 +84,12 @@ late to reconstruct a replication folder from scratch:
 ```text
 econometrica-submission/
 ├── main.pdf                 # ≤45 pages incl. references and appendices
-├── supplement.pdf           # Supplemental Appendix, ≤25 pages
-├── cover-letter.pdf         # ES membership stated; fee tier noted
+├── supplement.pdf           # supplemental appendix, ≤25 pages, non-essential material
+├── cover-letter.pdf         # only if needed: related work, prior rejection, exemption request
 ├── replication/             # ES Data and Code Availability Policy
-│   ├── README.md            # exact commands regenerating every exhibit
+│   ├── README.pdf           # exact commands regenerating every exhibit
 │   ├── code/                # Monte Carlo + estimation scripts
-│   └── data/                # raw data, or access instructions if proprietary
+│   └── data/                # raw data; with an exemption, synthetic data + access instructions
 └── working-notes/           # not uploaded — internal gates
     ├── theorem-ledger.md    # per theorem: statement / proof / regularity conditions
     └── referee-redteam.md   # output of ecta-referee-strategy

@@ -46,6 +46,7 @@ full commit history. Build the archive from an export, never from a working tree
 ```bash
 git archive --format=tar.gz -o /tmp/supp.tar.gz HEAD          # no .git, no untracked junk
 tar tzf /tmp/supp.tar.gz | grep -iE '\.git|/home/|users/|TODO|AUTHORS' && echo LEAK
+mkdir -p extracted && tar xzf /tmp/supp.tar.gz -C extracted
 grep -rInE '(Copyright|Author|@[a-z]+\.(edu|org|fr|de))' \
   --include='*.v' --include='*.lean' --include='*.agda' extracted/ | head
 ```

@@ -19,8 +19,8 @@ should foreground change (age, trajectory, mechanism), not just a finding measur
 
 ## Know the format (verify volatile numbers on the official page)
 
-- **Length tiers** *(检索于 2026-06；以官网为准)*: roughly **~4,500 words** for a brief report,
-  **~10,500 words** for a larger research report, and **~15,000 words** for a multi-study or comprehensive
+- **Length tiers** *(re-verified 2026-11-24)*: maximum **4,500 words** for a brief report,
+  **10,500 words** for a larger research report, and **15,000 words** for a multi-study or comprehensive
   longitudinal report; total length counts the cover page, abstract, text, references, tables, and figures.
 - **Abstract**: **≤ 250 words** on its own page, reporting major sample demographics (age, gender,
   race/ethnicity, SES); then **up to six keywords** (APA guidelines, re-verified 2026-11-24).

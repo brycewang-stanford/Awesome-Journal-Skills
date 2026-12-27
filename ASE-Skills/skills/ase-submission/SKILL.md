@@ -6,9 +6,9 @@ description: Use when auditing an ASE (IEEE/ACM Automated Software Engineering) 
 # ASE Submission
 
 Run this audit before uploading to `ase2027.hotcrp.com`. ASE research papers are published in the
-proceedings of the **IEEE/ACM International Conference on Automated Software Engineering**, indexed
+proceedings of the **IEEE/ACM International Conference on Automated Software Engineering**, sponsored
 by IEEE and ACM SIGSOFT (the ASE 2027 publication of record is the IEEE Digital Library). Every
-number below was read directly from the ASE 2027 research-track call on 2026-11-24 (see
+number below was read directly from the ASE 2027 research-track call on 2026-12-27 (see
 `resources/official-source-map.md`); treat them as a one-cycle snapshot and reopen the live call
 first.
 
@@ -16,13 +16,14 @@ first.
 
 - **Portal:** HotCRP at `ase2027.hotcrp.com`. NIER, Tools-and-Datasets, and Journal-First each have
   their own site/track — do not upload a research paper to the wrong one.
-- **ASE 2027 research dates (AoE):** paper submission **10 March 2027**; early-rejection
+- **ASE 2027 research dates (AoE):** abstract submission **4 March 2027**; paper submission
+  **10 March 2027**; early-rejection
   notification **19 May 2027**; author response **19-24 May 2027**; initial notification **10 June
   2027**; major-revision submission **8 July 2027**; final notification **27 July 2027**;
-  camera-ready **11 August 2027** (El Paso, Texas, Oct 24-28 2027). The call describes an abstract
-  stage (title, abstract, areas, conflicts — dummy placeholders are rejected), but the dates page
-  lists no separate abstract date — **待核实**; confirm it, because a missed abstract registration
-  can forfeit the submission slot.
+  camera-ready **11 August 2027** (El Paso, Texas, Oct 24-28 2027). The abstract stage
+  takes title, abstract, areas and conflicts; dummy placeholders are rejected and block the
+  full-paper stage ([call](https://conf.researchr.org/track/ase-2027/ase-2027-research-track) and
+  [dates page](https://conf.researchr.org/dates/ase-2027), read 2026-12-27).
 
 ## Format and page budget
 
@@ -89,7 +90,7 @@ first person. Re-host the tool and dataset behind an anonymizing service *before
 ## Final-week order of operations
 
 1. Freeze the body early; references can churn, the argument cannot.
-2. Register title/abstract/authors/conflicts before the (earlier) abstract deadline.
+2. Register title/abstract/authors/conflicts before the abstract deadline (4 March 2027).
 3. Anonymize the tool and dataset, re-host behind an anonymizing service, and write the Data
    Availability Statement after Conclusions.
 4. Run the mechanical anonymity checks on the *final* PDF and the *final* archive, not drafts.

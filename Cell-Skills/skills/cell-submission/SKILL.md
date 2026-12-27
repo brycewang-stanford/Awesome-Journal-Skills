@@ -18,14 +18,14 @@ description: Use as the final preflight before submitting to Cell — a complete
 - [ ] Single narrative arc (hypothesis → mechanism → significance); no parallel mini-stories.
 - [ ] Title is declarative, names the actor + effect.
 
-### Cell signature artifacts
+### Cell signature artifacts (required at final submission; initial submission is format-free)
 - [ ] **Highlights**: 3–4 bullets, each ≤ 85 characters incl. spaces.
-- [ ] **eTOC / In Brief blurb**: ~50 words, third person, lay language.
-- [ ] **Graphical Abstract**: single panel, clear flow, minimal text, RGB, correct size.
+- [ ] **eTOC / In Brief blurb**: ≤ 50 words (two sentences), third person, lay language.
+- [ ] **Graphical Abstract**: single panel, clear flow, minimal text, exact square of 1200 × 1200 px at 300 dpi, Arial 12–16 pt; not made with general-purpose generative AI.
 
 ### Summary & writing
-- [ ] **Summary**: single paragraph ≤ ~150 words, mechanism named, ≥1 quantified result, no citations.
-- [ ] Main text ~45,000 characters (incl. legends); display items within ~7–8.
+- [ ] **Summary**: single paragraph ≤ 150 words, mechanism named, ≥1 quantified result, no citations.
+- [ ] Research article under 7,000 words (incl. main figure legends, excl. STAR Methods and references) with at most 7 figures/tables; short article up to 4,000 words and 4 items.
 - [ ] Results have claim-style subheadings; Discussion is interpretive, not a recap.
 
 ### Figures & display items
@@ -36,8 +36,8 @@ description: Use as the final preflight before submitting to Cell — a complete
 
 ### STAR Methods
 - [ ] **Key Resources Table** complete (antibodies w/ Cat#+RRID; deposited data w/ accession; software w/ version).
-- [ ] **Resource Availability** has all three subsections: Lead Contact / Materials Availability / Data and Code Availability.
-- [ ] Experimental Model and Subject Details incl. ethics (IRB/IACUC, consent, authentication).
+- [ ] **Resource Availability** (main-text section after the Discussion) has all three subsections: Lead Contact / Materials Availability / Data and Code Availability.
+- [ ] Experimental Model and Study Participant Details incl. ethics (IRB/IACUC, consent, authentication).
 - [ ] Method Details reproducible; **Quantification and Statistical Analysis** consolidated.
 
 ### Data & code
@@ -46,24 +46,26 @@ description: Use as the final preflight before submitting to Cell — a complete
 - [ ] Three-bullet Data and Code Availability statement complete (data / code / additional).
 
 ### References
-- [ ] Cell Press **author–date** in text; **alphabetical** reference list; full author lists.
-- [ ] Every in-text "(Author, year)" resolves; a/b suffixes for same author/year.
+- [ ] Cell Press **superscript numbers** in text; reference list in **order of first citation**; "et al." only after 10 names; DOIs.
+- [ ] Every number resolves to one entry; numbers first appear in ascending order.
 
 ### Required files & metadata
-- [ ] Main text (Summary, Intro, Results, Discussion, STAR Methods, legends, references).
-- [ ] Figures at required resolution + legends; Graphical Abstract file.
-- [ ] Highlights and eTOC blurb files/fields.
+- [ ] Main text (Summary, Intro, Results, Discussion, Resource Availability, legends, STAR Methods, references).
+- [ ] Figures at required resolution + legends; Graphical Abstract file (final submission).
+- [ ] Highlights and eTOC blurb together in one separate Word file (final submission).
 - [ ] Supplemental Information (figures/tables/videos + captions).
 - [ ] Cover letter (conceptual-advance + completeness forward).
 - [ ] Authors, affiliations, ORCIDs, corresponding author, **Lead Contact**.
 - [ ] CRediT author contributions; competing interests; funding.
-- [ ] Suggested / opposed reviewers (if used).
+- [ ] **Declaration of interests form** (PDF), required at initial submission; its wording matches the manuscript section.
+- [ ] If generative AI was used in writing: a statement naming the tool and the reason, in its own section after the Declaration of Interests (Cell final file requirements; sister journals ask for it from first submission).
+- [ ] Suggested / opposed reviewers (if used; at most 3 opposed).
 
 ## Final integrity sweep
 - [ ] No over-claiming beyond the evidence (re-read Summary + Discussion).
 - [ ] Every figure's n, replicate type, error bar, and test defined and consistent with QSA.
 - [ ] All accession numbers/DOIs live and correct.
-- [ ] Single-blind by default — do not anonymize unless double-blind requested. Confirm.
+- [ ] Single-blind — do not anonymize.
 
 ## What the desk editor is deciding
 
@@ -77,8 +79,8 @@ When a revised manuscript goes back, run the checklist again but add: every prom
 
 ## Metadata traps specific to Cell Press
 
-- The **Lead Contact** is a distinct required role from the corresponding author and must match the Resource Availability statement in STAR Methods exactly — a frequent mismatch.
-- Cell uses **single-blind** review by default; do not strip author identity from the manuscript unless double-blind was explicitly requested, and confirm the current option on the portal.
+- The **Lead Contact** is a distinct required role from the corresponding author and must match the Resource Availability statement exactly — a frequent mismatch.
+- Cell uses **single-blind** ("single-anonymous") review, the Cell Press standard; only One Earth and Immunity offer a double-anonymous option (Cell Press, 2026-12-28). Do not strip author identity from the manuscript.
 - CRediT contributions, competing-interests, and funding statements must be present as structured fields, not only prose.
 - Accession numbers and the Zenodo/Mendeley code DOI must appear identically in the KRT "Deposited Data" rows, the Data and Code Availability statement, and any Editorial Manager metadata field.
 

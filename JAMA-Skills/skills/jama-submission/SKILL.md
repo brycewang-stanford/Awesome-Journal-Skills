@@ -11,24 +11,25 @@ description: Use when running the final pre-submission preflight for a JAMA manu
 - Unsure which files and statements JAMA's system requires
 - Confirming the manuscript matches the article type's limits
 
-> Word counts, reference caps, and exhibit limits change. **Verify every number on JAMA's current Instructions for Authors page**; the items below are durable requirements, not fixed figures.
+> Word counts, reference caps, and exhibit limits change. **Confirm every number on JAMA's current Instructions for Authors page**; the figures below are for an Original Investigation, from the 2026-12-20 archive capture in `resources/official-source-map.md`.
 
 ## Format & limits
 
-- [ ] Manuscript matches the chosen article type and its word limit (verify current number)
-- [ ] Abstract follows the JAMA structured headings and word ceiling (verify)
-- [ ] Key Points box present where required (Question / Findings / Meaning)
-- [ ] References within the cap for the article type; AMA reference style
-- [ ] Figures + tables within the exhibit limit (verify)
-- [ ] Line numbers and page numbers on the manuscript
+- [ ] Manuscript matches the chosen article type and its word limit (Original Investigation: 3000 words of text)
+- [ ] Abstract follows the JAMA structured headings, ≤350 words
+- [ ] Key Points section before the abstract, 75-100 words (Question / Findings / Meaning)
+- [ ] References in AMA style; no more than 50-75 for the main research study types
+- [ ] Figures + tables within the exhibit limit (no more than 5 in total)
+- [ ] Page numbers on the manuscript (line numbers help reviewers; JAMA does not ask for them)
 - [ ] Title page with full author list, affiliations, corresponding author
 
 ## Required statements (in the manuscript)
 
-- [ ] Trial Registration line (trials) with registry + identifier; PROSPERO for reviews
-- [ ] IRB/ethics approval and Declaration of Helsinki; informed-consent statement
+- [ ] Trial Registration line (trials) with registry name, number, and URL
+- [ ] IRB/ethics approval or waiver and informed-consent statement, in Methods
 - [ ] ICMJE authorship + contributorship statement
-- [ ] Conflict-of-interest disclosures for all authors
+- [ ] Conflict-of-interest disclosures for all authors (or a statement of none), in the Acknowledgment section
+- [ ] AI use in preparing the manuscript, if any, in the Acknowledgment section (tool, version, manufacturer, dates, use); AI used in the study goes in Methods
 - [ ] Funding source and role of the funder/sponsor
 - [ ] Data Sharing Statement answers ready for the submission system (all reports of research)
 - [ ] Access-to-data / statistical-responsibility statement in the Acknowledgment section (all reports of original data)
@@ -36,11 +37,11 @@ description: Use when running the final pre-submission preflight for a JAMA manu
 ## Required uploaded files
 
 - [ ] Main manuscript (with structured abstract, Key Points, body, references)
-- [ ] Completed EQUATOR checklist (CONSORT / STROBE / PRISMA / STARD) with item locations
-- [ ] Required flow diagram (CONSORT/PRISMA/STARD) as a figure
+- [ ] Completed reporting checklist where JAMA asks for the file: CONSORT (randomized trials), TREND (nonrandomized trials), PRISMA or MOOSE (reviews / meta-analyses); follow STROBE / STARD for other designs
+- [ ] Flow diagram as a figure (CONSORT for trials, PRISMA for meta-analyses; STARD advised); a systematic review without meta-analysis puts its PRISMA-style diagram in the online supplement
 - [ ] Trial protocol + statistical analysis plan (trials)
 - [ ] Cover letter
-- [ ] ICMJE COI disclosure forms for each author
+- [ ] No COI forms at this stage: each author completes the electronic Authorship Form, with its disclosure section, from a link sent after submission; it must match the manuscript
 - [ ] Tables and figures per the journal's file specs (resolution, format)
 - [ ] Supplement / online-only materials if applicable
 
@@ -53,7 +54,7 @@ description: Use when running the final pre-submission preflight for a JAMA manu
 
 ## Portal operation
 
-- Submit through JAMA's editorial-manager-style portal (verify the current URL on the journal site).
+- Submit at http://manuscripts.jama.com (listed in the Instructions for Authors).
 - Confirm author order, corresponding author, and ORCID where requested.
 - Add suggested / non-preferred reviewers if the portal allows.
 - Select the correct article type and category.
@@ -83,9 +84,9 @@ it lists as *not checked* still needs the manual items below.
 ## Anti-patterns
 
 - Pasting a generic abstract instead of the JAMA structured one
-- Missing the EQUATOR checklist or flow-diagram upload
+- Missing the reporting checklist or flow-diagram upload
 - Trial Registration line omitted, or registration was retrospective
-- COI forms not collected for every author
+- COI disclosures not collected from every author before submission
 - Reference style left as another journal's format
 - Exhibit/word counts exceeding the article-type limit (because numbers were assumed, not verified)
 
@@ -106,7 +107,7 @@ Run this as a concrete capability pass. First lock the clinical question, patien
 【Structured abstract + Key Points】present
 【Required statements】complete / missing: ...
 【Checklist + flow diagram uploaded】yes / no
-【COI forms for all authors】yes / no
+【COI disclosures from all authors in the manuscript】yes / no
 【Cover letter attached】yes / no
 【Next step】awaiting decision → jama-peer-review-revision
 ```

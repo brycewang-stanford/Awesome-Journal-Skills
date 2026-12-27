@@ -61,7 +61,7 @@ judgment, not a published rubric):
 
 | Desk-risk pattern | Why it fails the RED lens |
 |---|---|
-| Static cross-sectional analysis, no dynamic model | scope is method-defined; no dynamics, no fit |
+| Static cross-sectional analysis, no dynamic model | RED publishes contributions to dynamic economics; no dynamics, weak fit |
 | Reduced-form policy evaluation with a token "model sketch" | the model must carry the argument, not decorate it |
 | Calibration exercise reproducing known results with newer data | no mechanism, method, or moment advance |
 | Pure econometric theory with no dynamic-economics object | belongs at an econometrics outlet |

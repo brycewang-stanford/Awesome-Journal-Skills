@@ -19,7 +19,7 @@ Twelve agent skills for manuscripts targeted at **IMF Economic Review (IMFER)**.
 | Scope | The main claim must speak to international macroeconomics, finance, development, policy, exchange rates, sovereign risk, and IMF-relevant evidence |
 | Sibling boundary | The paper must explain why it belongs here rather than Journal of International Economics, JIMF, JMCB, and Economic Policy |
 | Evidence standard | Designs, models, reviews, or qualitative evidence must match policy-facing international macro evidence with transparent country coverage and model assumptions |
-| Source discipline | Current process facts are cited or marked 待核实 |
+| Source discipline | Current process facts are cited in the source map, which also lists what the journal does not state |
 
 ## Quick Start
 
@@ -59,7 +59,7 @@ imfer-workflow → imfer-topic-selection → imfer-literature-positioning → im
 - [`resources/official-source-map.md`](resources/official-source-map.md) — official URLs and volatile checks
 - [`resources/external_tools.md`](resources/external_tools.md) — databases, methods, and software aids
 - [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) — fictional before/after introduction
-- [`resources/exemplars/library.md`](resources/exemplars/library.md) — real-paper slots with source discipline
+- [`resources/exemplars/library.md`](resources/exemplars/library.md) — five verified IMFER papers by theme
 - [`resources/code/`](resources/code/) — empirical code kit where applicable
 
 ## Related Links

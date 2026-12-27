@@ -19,14 +19,14 @@ kills the cycle quietly:
 2. **25th of the prior month** — mandatory abstract (title, authors, abstract,
    subject areas) registered in CMT. No abstract, no paper slot.
 3. **1st of the month, 5:00 PM Pacific Time** — full paper due. This is a
-   Pacific-clock deadline, not AoE; for most of the world it lands in the
-   middle of the night *before* the date your calendar shows. No extensions.
+   Pacific-clock deadline, not AoE; in Europe and Asia it lands in the early
+   hours or the day of the 2nd. No extensions.
 
 ## Category and budget check
 
 Pick the category deliberately — reviewers calibrate expectations to it:
 
-| Category (VLDB 2026 cycle) | Body budget | What reviewers expect |
+| Category (Vol 20) | Body budget | What reviewers expect |
 |---|---|---|
 | Regular Research | 12 pp + refs | New technique with systems evidence |
 | Experiment, Analysis & Benchmark | 12 pp + refs | Rigorous study; reproducibility evaluation is mandatory |
@@ -46,7 +46,8 @@ budget. The four categories and budgets above are confirmed for Vol 20 (re-verif
   "VLDB is a single-blind conference. Therefore, authors MUST include their
   names and affiliations on the first page of the manuscript."
 - Count coauthor load before promising a submission: Vol 20 caps each author at
-  **two papers per month** and **twelve per year**, tracked against one CMT
+  **two papers per month** and **twelve for the whole volume** (the "yearly cap"),
+  tracked against one CMT
   account per author; every submission also nominates a qualified author as a
   possible Light Load Reviewer.
 - Submit supplemental code/data in a public archival repository (not a personal
@@ -59,13 +60,14 @@ budget. The four categories and budgets above are confirmed for Vol 20 (re-verif
 ## Pre-deadline audit sequence
 
 ```text
-[ ] Live volume identified (Vol 20 on 2026-11-24) and its guidelines reopened
+[ ] Live volume identified (Vol 20 on 2026-12-28) and its guidelines reopened
 [ ] Abstract registered in CMT before the 25th, title/author list final
 [ ] Category chosen; page budget measured with appendix included
 [ ] Volume template applied unmodified; fonts legible at print size
 [ ] Author names and affiliations present (single-blind), conflicts declared
 [ ] Caps checked for every author, not just the lead
-[ ] Artifact URL decided: include now or forfeit the availability signal
+[ ] Use of AI or other automated tools documented (PVLDB publication policies, §3.2.3)
+[ ] Supplemental material: public archival URL ready, or the reason for its absence written
 [ ] Deadline converted to your local time from 5:00 PM PT on the 1st
 ```
 

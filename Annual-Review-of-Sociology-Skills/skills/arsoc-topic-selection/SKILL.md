@@ -22,7 +22,7 @@ A literature belongs in ARSoc when it passes all four. If it fails one, route ac
 
 1. **Maturity.** There is a *body* of research — multiple research lines, accumulated evidence, recognizable theoretical debates — not a handful of recent papers. A subfield still being born produces a *premature* review that dates within a volume cycle. (Fails → too young; wait.)
 2. **Broad importance.** The questions matter to sociologists generally, not only to a dozen specialists. ARSoc serves the **whole discipline**; a review only its own subfield could love is a specialist-journal review, not an ARSoc article. (Fails → too niche.)
-3. **Need for synthesis.** A newcomer cannot currently get oriented without a guide, *and* existing entry points (a recent ARSoc review, a handbook chapter) have not already done the job — a too-recent prior ARSoc review on the same area is a hard barrier. The value is the **map**, not the **list**. (Fails → already synthesized.)
+3. **Need for synthesis.** A newcomer cannot currently get oriented without a guide, *and* existing entry points (a recent ARSoc review, a handbook chapter) have not already done the job — a recent ARSoc review of the same area is a serious obstacle (common sense; Annual Reviews publishes no rule on it). The value is the **map**, not the **list**. (Fails → already synthesized.)
 4. **Tractable for the ARSoc envelope.** ARSoc reviews are substantial but bounded; Annual Reviews does not publish a fixed word limit: each article has "a length assigned by the editors (always indicated in the letter of invitation)", figures and tables included, so do not assume a number. One author/team must read and weigh the literature within that envelope. (Fails → carve a coherent axis, or it is a handbook chapter.)
 
 ## Decision table
@@ -58,7 +58,7 @@ An ARSoc review is organized by a **question about the subfield**, not by a topi
 ## Anti-patterns
 
 - "No one has reviewed X" used as the *sole* justification — absence is not importance
-- Reviewing your own research program under a neutral subfield title (self-promotion; ARSoc punishes this)
+- Reviewing your own research program under a neutral subfield title (self-promotion; fails the balance test)
 - Picking an area so new the review freezes a moving target before the volume prints
 - A scope so broad it becomes a handbook chapter; so narrow it is a specialist-journal review
 - Confusing "topic" (a label like "social networks") with "animating question" (what the review argues about the area)

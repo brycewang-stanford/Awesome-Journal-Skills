@@ -98,7 +98,7 @@ terms before use, and verify any AERJ-specific policy in
 | Length | Manuscript **maximum 50 pages**, double-spaced, 12-pt, 1" margins, inclusive of tables/figures/notes/references |
 | Abstract | **100–120 words** |
 | Style | **APA 7th edition** (author-date), reference list included |
-| Submission fee | SAGE guidelines state **no fee to publish or submit**; gold OA via **SAGE Choice** for a fee |
+| Submission fee | SAGE guidelines state **no fee to publish or submit**; optional gold OA via **SAGE Choice** (USD 3,640 in 2026) |
 | Reporting standards | **AERA Standards for Reporting on Empirical Social Science Research** (quant + qual) |
 
 ## 7. Cautions

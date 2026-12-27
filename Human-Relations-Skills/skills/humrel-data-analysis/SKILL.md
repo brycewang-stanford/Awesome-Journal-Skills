@@ -15,7 +15,7 @@ description: Use when executing and reporting the analysis for a Human Relations
 
 ## The HR bar: make the inference auditable, then theorize beyond it
 
-HR judges each tradition on its own terms, but every branch must satisfy the same demand: a reader should be able to *see how the evidence became theory*, and the analysis must yield the "unique and substantive theoretical contribution" the journal screens for. The relational, social nature of work should remain visible in the analysis — not abstracted away into variables or quotations stripped of context.
+HR judges each tradition on its own terms, but every branch must satisfy the same demand: a reader should be able to *see how the evidence became theory*, and the analysis must yield the "strong theoretical and/or empirical contribution" the journal asks for. The relational, social nature of work should remain visible in the analysis — not abstracted away into variables or quotations stripped of context.
 
 ## Branch A — Qualitative analysis (the data-to-theory ladder)
 
@@ -36,7 +36,7 @@ HR judges each tradition on its own terms, but every branch must satisfy the sam
 - **Main models** match the design (multilevel/mixed, panel FE, SEM, event-history) with standard errors clustered at the right level.
 - **Construct validity in the analysis:** report reliabilities, factor structure, and discriminant validity; address common-method concerns with design or statistical remedies where same-source.
 - **Robustness that targets the theory's threats:** alternative measures, samples, specifications, and endogeneity checks — not a table farm.
-- **Interpret magnitudes** in substantive, relational terms, not significance stars alone; HR house style for exhibits avoids decorating tables with asterisks as the "result."
+- **Interpret magnitudes** in substantive, relational terms, not significance stars alone; do not let asterisks in a table stand in for the result (pack advice; HR's guide sets no rule on asterisks).
 - **Probe the mechanism** (mediation/moderation or supplementary tests), don't stop at X→Y.
 
 ## Either branch — the "so what" of the evidence

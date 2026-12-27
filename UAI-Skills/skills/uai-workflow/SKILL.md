@@ -116,7 +116,7 @@ on correctness.
 
 - Never inherit dates from this file or from memory; the official important-dates page
   is the only calendar.
-- Registration fees and online-only terms are not posted for 2027 (待核实). In 2026 one
+- Registration fees and online-only terms are not posted for 2027 (checked 2026-12-28; recheck). In 2026 one
   registered author per paper was enough, online-only included, at EUR 200–650 — confirm the
   2027 page before booking travel or promising remote attendance.
 - One-deadline venues punish schedule slips brutally: a week late here is a year late.

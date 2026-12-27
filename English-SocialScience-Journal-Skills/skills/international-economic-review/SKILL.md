@@ -47,9 +47,10 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
   - At most 50 pages, single sided and double spaced; abstract of not more than 100 words.
   - The submission fee is US$150 (¥15,000 via the Japan office). The paper is not reviewed until it is paid. Submit a PDF through Editorial Express (editorialexpress.com/ier).
   - IER adopted the AER data availability policy: acknowledge it at first submission, request exceptions then, and archive data in a public repository before publication.
-  - The pages read do not state the review mode, keywords, JEL codes, or an AI policy.
+  - Review is single-anonymized (referees see the authors' names), per [Wiley's Author Compliance Tool](https://authors.wiley.com/asset/ACT.xlsx) (read 2026-12-28); the Penn pages do not name the model.
+  - The Penn pages do not state keywords, JEL codes, or an AI policy.
 - For the full workflow install `ier-skills`.
-- Re-check the submission fee, formatting, and proof/appendix conventions, and ask or check whether JEL codes and anonymization apply.
+- Re-check the submission fee, formatting, and proof/appendix conventions, and ask or check whether JEL codes apply.
 - Re-check the current data and code availability / replication policy for empirical and quantitative papers.
 - If the live official instructions conflict with this skill, the official instructions win.
 

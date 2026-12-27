@@ -2,7 +2,7 @@
 
 > **Verified via web search, access date 2026-06.** Every paper below was checked to confirm it actually
 > appeared in **_Journal of Applied Psychology_** (American Psychological Association; APA PsycNet /
-> `psycnet.apa.org`; DOI family `10.1037/0021-9010…`), with year and volume(issue):pages. Papers that
+> `psycnet.apa.org`; DOI family `10.1037/0021-9010…` for these years), with year and volume(issue):pages. Papers that
 > could not be cleanly verified as _Journal of Applied Psychology_ — including ones frequently
 > **confused** with it — were **omitted** and documented below. It is deliberately a short, clean list
 > (5 verified) rather than a long, uncertain one.
@@ -116,6 +116,7 @@ checking — several are classic sibling-journal confusions:
   correct venue.
 
 Before adding any new paper to this library, confirm it on **APA PsycNet** under the
-_Journal of Applied Psychology_ (DOI `10.1037/0021-9010…`, with volume/issue/pages) and update the
+_Journal of Applied Psychology_ (DOI `10.1037/0021-9010…` for older papers, `10.1037/a00…` or `10.1037/apl…` for later ones, with
+volume/issue/pages) and update the
 access-date header. When in doubt, omit. If web verification is unavailable, mark new rows
 **待核实 / TO VERIFY** and attach **no** journal attribution until checked.

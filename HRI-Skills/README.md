@@ -15,7 +15,7 @@ call, authorship and anonymization page, reviewer guidelines, THRI Revision Opti
 Contributions, alt.HRI, Late-Breaking Reports, Videos & Demos, Student Design and registration pages,
 the HRI 2026 full-papers call, and the SIGCHI event pages for HRI 2027 and 2028. The ACM Digital
 Library, IEEE Xplore, dblp and IEEE-RAS were last read on 2026-07-09. The full trail, including
-everything still marked 待核实, is in
+what the official pages do not state, is in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
 > Name-collision warning: **THRI** (ACM *Transactions on Human-Robot Interaction*) and **JHRI**
@@ -33,9 +33,11 @@ or from a psychology program:
   study**. The dominant question is not "does the robot work?" but "what happens when a person
   interacts with it?" — measured with real participants, a defensible design, statistics *with
   effect sizes*, and, increasingly, qualitative rigor. This is the single biggest difference from
-  ICRA/IROS/CoRL, whose culture is systems and learning benchmarks.
-- **Robot *embodiment* is the point.** Unlike general HCI at CHI, HRI requires a robot — a physical
-  or virtual embodied agent — and the interaction with it. A screen-only interface study without a
+  ICRA/IROS/CoRL, whose culture is systems and learning benchmarks. The 2027 call does not require a
+  user study in the Technical, Systems, or Theory and Methods tracks.
+- **Robot *embodiment* is the point.** Unlike general HCI at CHI, HRI needs relevance to robots or
+  human-robot interaction (no relevance is a desk reject), though a User Studies paper may use no
+  physical robot. A screen-only interface study without a
   robot is a CHI paper; an autonomy result with no human in the loop is an ICRA/IROS paper.
 - **Five contribution-typed tracks, one subcommittee each.** Full papers pick exactly one of
   **User Studies · Technical · Design · Theory and Methods · Systems**, and are reviewed by the
@@ -77,7 +79,7 @@ or from a psychology program:
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Official sources with URLs and access dates; verified HRI 2027 facts; the access-method note; the explicit 待核实 list. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Official sources with URLs and access dates; verified HRI 2027 facts; the access-method note; the recheck list. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces plus cross-check sources for when the gateway blocks a direct fetch, and author-side verification passes. |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Verified HRI conference papers across contribution shapes, with sibling-venue guards and self-check questions. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional social-robot study's abstract and introduction rebuilt to the HRI arc, before → after. |
@@ -159,10 +161,10 @@ distinguishable:
 
 1. **Verified HRI 2027 facts** — carry dates/budgets and trace to a numbered source in the source map
    (e.g., the five tracks, the 8-page budget, the review with rebuttal, the video limits, PCS).
-2. **Reported facts** — read only via secondary renderings and labeled as such (e.g., exact
-   acceptance counts, per-track best-paper winners).
-3. **Unverifiable-at-check-time items** — explicitly marked 待核实 (e.g., every HRI 2028 deadline
-   and rule, whether an edition uses shepherding, whether artifact badges are offered).
+2. **Reported facts** — read only via secondary renderings and labeled as such (e.g., the HRI
+   2024 acceptance count).
+3. **Unpublished or unstated items** — listed in the source map for rechecking (e.g., every HRI 2028
+   deadline and rule, whether an edition uses conditional acceptance, any separate IEEE step).
 
 If any statement presents class 2 or 3 material in class 1 voice, treat it as a bug and fix it
 against the live official pages.

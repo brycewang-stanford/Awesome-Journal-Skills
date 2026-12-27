@@ -41,7 +41,7 @@ description: "Use when judging whether a manuscript fits 《数量经济技术�
 
 - 干净因果 + 理论：`economic-research` / `china-economic-quarterly`
 - 产业/政策实证 + 厚稳健性：`china-industrial-economics`
-- 数理模型/算法本身是贡献：`journal-of-management-sciences-china`
+- 数理模型/算法本身是贡献：`journal-of-management-sciences-in-china`
 
 ## 自检清单
 

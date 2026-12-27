@@ -6,7 +6,7 @@
 
 | 路径 | 内容 |
 |---|---|
-| [`official-source-map.md`](official-source-map.md) | 官方与交叉来源、访问方式说明、已核验事实与全部 **待核实** 项 |
+| [`official-source-map.md`](official-source-map.md) | 官方与交叉来源、访问方式说明、已核验事实、官网未写明的项目与 **待核实** 项 |
 | [`external_tools.md`](external_tools.md) | 官网/投审稿系统/学会目录入口与作者侧自查工具 |
 | [`exemplars/library.md`](exemplars/library.md) | 如何自行挑选与核验本刊范文（不杜撰篇目属性） |
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | 虚构示例：中文摘要 + 引言"改前→改后" |

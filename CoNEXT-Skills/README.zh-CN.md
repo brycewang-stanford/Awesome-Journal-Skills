@@ -8,8 +8,8 @@ CoNEXT 还是应投 SIGCOMM、NSDI、IMC 或 SIGMETRICS；构建能经受网络�
 **one-shot “major” revision**；直到完成 PACMNET camera-ready 与获得可选的 ACM reproducibility 徽章。
 
 官方依据于 **2026-12-27** 直接抓取重读：CoNEXT 2027 的 call、投稿说明、委员会与 open-access 页面，以及
-CoNEXT 2026 与 2025 的 call。`dl.acm.org` 与 `acm.org` 仍拒绝自动抓取（403），因此 PACMNET editorial
-与会议沿革类事实保留 2026-07-09 的日期。**下一个开放截止日是 CoNEXT 2027 的 6 月周期**（注册
+CoNEXT 2026 与 2025 的 call。`dl.acm.org` 与 `acm.org` 仍拒绝自动抓取（403），因此 PACMNET 期刊主页、
+会议沿革与奖项类事实保留 2026-07-09 的日期（editorial 已于 2026-12-28 经 Crossref 读取）。**下一个开放截止日是 CoNEXT 2027 的 6 月周期**（注册
 2027-05-28，投稿 2027-06-04）。完整记录（含仍未核实的事项）见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
@@ -144,9 +144,9 @@ CoNEXT-Skills/
 
 1. **已核验 2027/2026 cycle 事实** —— 带日期/篇幅并追溯到 source map 中的编号来源（如 PACMNET 出版、
    两周期日期、one-shot revision、徽章 opt-in 规则）。
-2. **转述事实** —— 仅经二手渲染读到并如实标注（如 2025 年 6 月周期的投稿与录用数）。
-3. **核验期不可确定项** —— 明确标为 待核实 或“未发布”（如 2027 artifact evaluation 日期、2027 APC
-   费率、全年录用率）。
+2. **转述事实** —— 仅经二手渲染读到并如实标注（如 PACMNET 2025 年 18.35% 的录用率，仅在搜索结果中读到原文）。
+3. **官方未发布项** —— 写明“未发布”与核查日期（如 2027 artifact evaluation 日期、2027 APC
+   费率、2026 年录用率；2026-12-28 核查）。
 
 若任何陈述以第 1 类口吻呈现第 2/3 类内容，视为 bug，对照官方页面修正。
 

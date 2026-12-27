@@ -12,9 +12,9 @@ description: Use when responding to the Annual Review of Psychology (ARPsych) Ed
 - Reviewers flag coverage gaps, balance problems, length over-run, or accuracy issues
 - You must turn comments into a tracked, point-by-point revision
 
-## What ARPsych review focuses on (检索于 2026-06；以官网为准)
+## What ARPsych review focuses on (检索于 2026-12-27；以官网为准)
 
-The Committee assesses delivered reviews for **accuracy, rigor, and balance** (检索于 2026-06；以官网为准). So letters tend to cluster on a few predictable axes — diagnose which you are facing, because the fix differs:
+The Committee assesses delivered reviews for **accuracy, rigor, and balance** (检索于 2026-12-27；以官网为准). So letters tend to cluster on a few predictable axes — diagnose which you are facing, because the fix differs:
 
 | Comment type | What it really means | Fix route |
 |--------------|----------------------|-----------|
@@ -31,7 +31,7 @@ The Committee assesses delivered reviews for **accuracy, rigor, and balance** (�
 2. **Concede genuine coverage/accuracy gaps.** A missed literature or an overstated effect is a real problem in a review of record; fix it, do not argue it away.
 3. **Defend with evidence, not authority.** Where you disagree, make the case from the literature and the framework — never "as the invited expert, I judge…".
 4. **Protect the spine.** Add requested coverage *into existing framework cells*; do not bolt on a disconnected section that breaks the organizing idea.
-5. **Honor length.** If adding material, cut elsewhere to stay within the assigned length (检索于 2026-06；以官网为准).
+5. **Honor length.** If adding material, cut elsewhere to stay within the assigned length (检索于 2026-12-27；以官网为准).
 6. **Proof stage.** At copyediting/proofs, check that house-style edits did not distort meaning and that re-rendered figures are accurate; answer queries promptly to protect the volume schedule.
 
 ## Checklist

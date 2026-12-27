@@ -57,6 +57,8 @@ was read that day:
   - **Aims and scope:** AA advances research on humankind in archaeological, biological,
     sociocultural, and linguistic research, including applied/practicing and international work, and
     welcomes experimental and multimodal contributions.
+  - **Ethics of care:** AA says it strives to practice an ethics of care in its editorial process and
+    encourages authors and peer reviewers to do the same (read 2026-12-28).
   - **Portal:** all new manuscripts are submitted through **Research Exchange**
     (https://wiley.atyponrex.com/journal/AMAN) as of 2025-04-15; manuscripts started before that date,
     and book reviews, still use ScholarOne.

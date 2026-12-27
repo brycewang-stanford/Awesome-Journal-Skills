@@ -14,7 +14,7 @@ description: Use when revising prose for a European Economic Review (EER) manusc
 
 ## The EER writing bar
 
-EER is **general-interest**, so the writing must make a **non-specialist economist** see the question, the answer, and why it matters — fast — while satisfying specialists on rigor. Elsevier economics house elements: a **concise, factual abstract of no more than 250 words**, **research highlights** (encouraged; 3–5 bullets capturing the core findings), **JEL codes** and **keywords**, a **declaration of interest**, and SEs reported in the text rather than significance-star prose. The introduction must execute a clear arc and the **headline result with its uncertainty** should appear early.
+EER is **general-interest**, so the writing must make a **non-specialist economist** see the question, the answer, and why it matters — fast — while satisfying specialists on rigor. Elsevier economics house elements: a **concise, factual abstract of no more than 250 words**, **research highlights** (encouraged; 3–5 bullets capturing the core findings), **JEL codes** and **keywords**, and a **declaration of interest**. By discipline norm (not a rule in the guide), report SEs in the text rather than significance-star prose. The introduction must execute a clear arc and the **headline result with its uncertainty** should appear early.
 
 ## The EER introduction arc
 
@@ -29,11 +29,11 @@ EER is **general-interest**, so the writing must make a **non-specialist economi
 
 ## House elements
 
-- **Abstract**: concise, result-forward, generalist-legible; state the headline finding, not just the method (re-confirm any word limit on the guide for authors — 检索于 2026-06；以官网为准).
+- **Abstract**: concise, result-forward, generalist-legible; state the headline finding, not just the method (no more than 250 words; guide for authors, checked 2026-12-27).
 - **Research highlights** (encouraged at submission): 3–5 bullets of at most 85 characters each, each a concrete finding.
 - **JEL codes + keywords**: accurate and cross-field where the result travels.
 - **Declaration of interest** and funding statement present.
-- **Numbers in prose**: report point estimate + SE/CI, never an asterisk in a sentence.
+- **Numbers in prose** (pack advice, not a journal rule): report point estimate + SE/CI, never an asterisk in a sentence.
 
 ## Checklist
 

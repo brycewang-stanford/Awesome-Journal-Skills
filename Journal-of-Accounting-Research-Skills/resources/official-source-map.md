@@ -6,8 +6,11 @@ Submission fees, conference call, masthead, data-and-code policy and the new pre
 policy **re-verified 2026-11-24** against the live Chookaszian Center JAR pages (#1–#4, #11, #12,
 fetched directly). The Wiley author-guidelines page (`forauthors.html`, #7) still refuses
 automated access (HTTP 402 on 2026-06-01; **HTTP 403** to both curl and WebFetch on 2026-11-24;
-the newest Internet Archive capture is from 2023), so its facts are read **via search-engine
-rendering restricted to onlinelibrary.wiley.com** rather than a live scrape. Items not confirmed
+the newest Internet Archive capture is of May 30, 2023), so its facts are read **via search-engine
+rendering restricted to onlinelibrary.wiley.com** rather than a live scrape. The abstract, length,
+keyword, citation-style, preprint and open-access items were **re-verified 2026-12-28**: the 2023
+capture was read in full (#13; it predates the April 2024 update of the guidelines), the current
+page through search renderings, and two Wiley price and policy lists directly (#14, #15). Items not confirmed
 on any official JAR/Wiley/Chicago Booth page are marked **需复核** (to be verified).
 Time-sensitive items (editor roster, fees, conference theme, impact factor) carry an
 "as of" date — always re-confirm on the official page before relying on them.
@@ -28,6 +31,9 @@ Time-sensitive items (editor roster, fees, conference theme, impact factor) carr
 | 10 | https://paperpile.com/s/journal-of-accounting-research-citation-style/ | JAR reference style is a custom journal (author-date) style rather than APA/numeric; implemented via reference managers; authors match recent JAR articles. (Third-party reference-manager vendor, not the journal.) | 2026-06-01 |
 | 11 | https://www.chicagobooth.edu/research/chookaszian/journal-of-accounting-research/news-and-updates | 2026 announcements: Philip Berger stepped down as Senior Editor effective June 30, 2026; Hans Christensen appointed Senior Editor from July 1, 2026; Sugata Roychowdhury becomes external Senior Editor on January 1, 2027, replacing Luzi Hail (term ends December 31, 2026); **JAR Policy on Pre-registration** — authors of studies that generate their own data must pre-register before data collection; strongly encouraged for data collection starting after July 1, 2026, mandatory for data collection starting after January 1, 2027; author guidelines and data policy updated effective April 1, 2024 | 2026-11-24 |
 | 12 | https://www.chicagobooth.edu/-/media/research/arc/docs/journal/jardatapolicyasof4124.pdf | JAR Data and Code Sharing Policy (December 2014, updated November 2016, November 2022 and April 2024): for all empirical submissions a separate **data description sheet** at initial submission (who handled the data; how and when raw data were obtained; proprietary-provider contact and data-sharing restrictions); exceptions must be sought at initial submission; data-processing description in the paper or online appendix; code, a complete log file, and sample identifiers due upon acceptance and posted on the JAR website; data and programs maintained for at least six years; public posting of datasets encouraged but not required | 2026-11-24 |
+| 13 | https://web.archive.org/web/20230530090921/https://onlinelibrary.wiley.com/page/journal/1475679x/homepage/forauthors.html | Author guidelines as of May 30, 2023: abstract "of less than 150 words"; citation and reference examples; footnotes at the page bottom; self-contained tables and figures; active voice; conflict-of-interest disclosure in the cover letter, the online system and the first footnote; revisions due within 12 months; $500 fee for appeals; no word or page limit | 2026-12-28 (Internet Archive capture) |
+| 14 | https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx | Wiley OnlineOpen price list, updated 23 December 2026: JAR article charge USD 4,640 / GBP 2,410 / EUR 2,790 | 2026-12-28 (direct) |
+| 15 | https://authors.wiley.com/asset/ACT.xlsx and https://www.wiley.com/en-us/journal-finder/journal/joar | Wiley policy list and journal finder: JAR accepts preprints; accepted version may be self-archived after 24 months; hybrid open access; data policy "Encourages"; double-anonymized; 54 days from submission to first decision. The policy list repeats USD 4,640; the journal finder shows an open-access charge of USD 4,870 | 2026-12-28 (direct) |
 
 ## VERIFIED facts injected into the skills (with source #)
 
@@ -41,21 +47,29 @@ Time-sensitive items (editor roster, fees, conference theme, impact factor) carr
 - **Review model:** double-anonymized (double-blind) peer review for regular manuscripts (authors anonymize the manuscript and file properties and upload a separate title page); Registered Reports follow a two-stage process (Stage 1 protocol → in-principle acceptance; Stage 2 results). (#7, #5, #9)
 - **Data-and-code sharing policy (re-read 2026-11-24):** a separate data description sheet is required at initial submission for empirical papers, and any exception must be requested then; the paper or online appendix must describe every data step; code, a complete log file, and sample identifiers are due upon acceptance and posted with the online appendix; data and programs are retained for at least six years; datasets need not be public (encouraged). Downloaders certify academic-research-only use, may not use materials commercially without code-author permission, must acknowledge the JAR publication and code authors, and authors retain copyright. (#1, #6, #12)
 - **Pre-registration policy (new, announced 2026):** studies that generate their own data must be pre-registered before data collection — strongly encouraged for data collection starting after July 1, 2026, mandatory for data collection starting after January 1, 2027; JAR will not consider manuscripts reporting primary data collection without a valid pre-registration from that date. (#11)
-- **Ray Ball JAR Annual Conference:** flagship annual conference at Chicago Booth funded by the Chookaszian Center; selected papers are considered simultaneously for the conference and for publication and appear in the dedicated conference issue (historically June) subject to passing normal editorial review. The 62nd (2027) conference is themed "Current Topics in Accounting Research by Emerging Scholars," giving preference to untenured authors who received a PhD no earlier than 2017; submission deadline Dec 1, 2026; conference dates Apr 30-May 1, 2027. (#1, #3)
+- **Ray Ball JAR Annual Conference:** flagship annual conference at Chicago Booth funded by the Chookaszian Center; selected papers are considered simultaneously for the conference and for publication and appear in the dedicated conference issue (June, Issue 3, since volume 61 in 2023; May, Issue 2, before; #11, read 2026-12-28) subject to passing normal editorial review. The 62nd (2027) conference is themed "Current Topics in Accounting Research by Emerging Scholars," giving preference to papers for which all authors are untenured at submission and received a PhD no earlier than 2017 (#3, re-read 2026-12-28); submission deadline Dec 1, 2026; conference dates Apr 30-May 1, 2027. (#1, #3)
 - **Registered Reports program:** pioneered at JAR in 2017 with Robert Bloomfield; authors pre-register hypotheses and an analysis plan; after Stage 1 protocol review the journal grants in-principle acceptance guaranteeing publication regardless of whether results support predictions, provided the approved protocol is followed; aimed at higher-outcome-risk research involving new data collection. (#5, #9)
-- **Citation style:** a custom JAR house author-date style (consistent with Chicago author-date conventions used across Chicago Booth journals); not APA/numeric; authors are directed to match recent JAR articles. (#10, #1)
+- **Citation style:** JAR's own author-date style with the year in square brackets: "Jones and Smith [1992] find that…", "(e.g., Jones and Smith [1995], Black et al. [1970])". Text citations and the reference list must match one to one. The list goes after the appendices and before tables and figures, with author names in capitals: "JONES, A., and J. PEREZ. 'Title.' Journal 12 (1978): 123–456."; "JAGGER, M., and K. RICHARDS. Title. 4th ed. Chicago: University of Chicago Press, 2006." The guidelines name no external manual. (#13)
+- **Other format rules (2023 capture):** footnotes numbered consecutively at the bottom of the page; tables and figures self-contained, with sample, tests and variables described in the headings; active voice. (#13)
+- **Conflicts of interest (2023 capture):** list potential conflicts of every author in the cover letter, in the online system and in the first footnote; state explicitly when there are none. (#13)
+- **Revisions and appeals (2023 capture):** a revision returned more than 12 months after the decision letter counts as a new submission; an appeal carries a $500 fee, and desk rejections cannot be appealed. (#13)
+- **Preprints and open access:** Wiley lists JAR as accepting preprints; accepted versions may be self-archived after 24 months; the optional open-access charge is USD 4,640 / GBP 2,410 / EUR 2,790 in the dated price list (#14), but USD 4,870 on the journal finder the same day (#15); confirm the amount before paying. (#14, #15)
 - **Dominant methodology:** empirical-archival capital-markets research (large-sample financial-statement/market-data econometrics) is the historically defining methodology, alongside strong experimental and analytical/theory streams and a growing field-study/registered-report presence. (#1, #7, #8)
 
 ## Items flagged 需复核 (unverified) or approximate
 
-- **Abstract word limit:** 需复核 — not found on any official JAR/Wiley/Chicago Booth page. The likely location (Wiley `forauthors.html`) returned HTTP 402 on 2026-06-01 and HTTP 403 on 2026-11-24; search-engine rendering of that page on 2026-11-24 shows an abstract is required but surfaced no JAR-specific number.
-- **Overall manuscript length / word or page cap:** 需复核 — not found on an official JAR source (Wiley `forauthors.html` blocked to direct fetch; no JAR-specific number surfaced in search rendering on 2026-11-24). JAR is generally understood not to enforce a hard page cap on regular manuscripts, but this was not confirmed from an official statement.
-- **Keywords:** 需复核 — search-engine rendering of `forauthors.html` on 2026-11-24 mentions "up to seven keywords" in a manuscript checklist, but the snippet could not be read in context; not used in the rules block.
+- **Abstract word limit:** less than 150 words in the 2023 guidelines (#13). 需复核 — whether the number still stands after the April 2024 update: renderings of the current page on 2026-12-28 show that an abstract is required but no number, and the page itself refuses direct reads.
 - **"Double-anonymized for regular manuscripts":** authoritative-but-indirect — re-read 2026-11-24 from the official Wiley author-guidelines page via search-engine rendering (direct fetch returns HTTP 403). Treat as authoritative until the live Wiley page is confirmed.
-- **Citation-style manual name:** 需复核 — described as a custom author-date JAR house style via a reference-manager vendor (Paperpile), not the journal. The journal's own page directs authors to recent articles rather than naming a manual; "Chicago author-date" is inferred, not officially stated.
 - **Article-type taxonomy and the four-papers-per-two-years cap:** taken from the official Wiley `forauthors.html` page as indexed by search; not re-confirmed by direct fetch on 2026-11-24 — treat as authoritative-but-indirect.
 - **Pre-registration policy text:** the Chookaszian news page (#11) states the rule and dates; the full policy wording sits in the Wiley `forauthors.html#Pre-Registration` anchor, which could not be fetched on 2026-11-24.
 - **Impact factor (~4.9, 2023):** approximate; sources and years diverge — treat any single figure as approximate and confirm on the official/JCR source.
+
+Settled 2026-12-28:
+
+- **Overall manuscript length:** the author guidelines state no word or page limit (2023 capture read in full; renderings of the current page show none either).
+- **Keywords:** up to seven, placed after the abstract; the rendering of the current page gives the order title page, abstract, up to seven keywords, main body, references, tables.
+- **JEL codes:** neither the 2023 capture nor the renderings of the current page mention them.
+- **Citation style:** JAR's own bracketed-year style, see above; the earlier "Chicago author-date" was an inference and is withdrawn.
 
 ## Machine-readable submission rules
 
@@ -65,16 +79,19 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "Journal of Accounting Research",
-  "verified": "2026-11-24",
+  "verified": "2026-12-28",
   "rules": {
     "review_mode": {"value": "double-blind", "source": "https://onlinelibrary.wiley.com/page/journal/1475679x/homepage/forauthors.html", "note": "double-anonymized for regular manuscripts: anonymized manuscript and file properties, separate title-page file; read via search-engine rendering because the Wiley page returns HTTP 403 to direct fetch"},
     "submission_fee": {"value": "USD 750 (Tier One) / 500 (Tier Two) / 50 (Tier Three), by residence of all authors; due within one week of submission", "source": "https://www.chicagobooth.edu/research/chookaszian/journal-of-accounting-research/payment"},
     "portal": {"value": "Wiley Research Exchange (wiley.atyponrex.com/journal/JOAR)", "source": "https://www.chicagobooth.edu/research/chookaszian/journal-of-accounting-research/call-for-papers"},
     "data_code_policy": {"value": "separate data description sheet at initial submission (exceptions requested then); code, full log file and sample identifiers on acceptance, posted with the online appendix; data sharing encouraged, not required", "source": "https://www.chicagobooth.edu/-/media/research/arc/docs/journal/jardatapolicyasof4124.pdf"},
-    "preprint_policy": {"value": null, "note": "not stated on the official pages reachable as of 2026-11-24"},
-    "abstract_words_max": {"value": null, "note": "not stated on the official pages reachable as of 2026-11-24"},
-    "main_text_pages_max": {"value": null, "note": "not stated on the official pages reachable as of 2026-11-24"},
-    "jel_codes_required": {"value": null, "note": "not stated on the official pages reachable as of 2026-11-24"}
+    "preprint_policy": {"value": "preprints accepted", "source": "https://www.wiley.com/en-us/journal-finder/journal/joar"},
+    "apc": {"value": "optional OnlineOpen: USD 4,640 / GBP 2,410 / EUR 2,790 (list updated 2026-12-23); no charge for subscription publication", "source": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx", "note": "Wiley's journal finder showed USD 4,870 on 2026-12-28; confirm the amount before paying"},
+    "reference_style": {"value": "JAR house style: author with year in square brackets in the text, e.g. Jones and Smith [1992]; author names in capitals in the list; list after appendices, before tables and figures", "source": "https://web.archive.org/web/20230530090921/https://onlinelibrary.wiley.com/page/journal/1475679x/homepage/forauthors.html", "note": "2023 capture; the current page refuses direct reads"},
+    "keywords_max": {"value": 7, "source": "https://onlinelibrary.wiley.com/page/journal/1475679x/homepage/forauthors.html", "note": "up to seven keywords after the abstract; read via search-engine rendering 2026-12-28"},
+    "abstract_words_max": {"value": 150, "soft": true, "source": "https://web.archive.org/web/20230530090921/https://onlinelibrary.wiley.com/page/journal/1475679x/homepage/forauthors.html", "note": "'less than 150 words' in the May 2023 guidelines; not confirmed for the April 2024 text"},
+    "main_text_pages_max": {"value": null, "note": "author guidelines state no word or page limit, read 2026-12-28 (2023 capture and renderings of the current page)"},
+    "jel_codes_required": {"value": null, "note": "not mentioned in the author guidelines read 2026-12-28 (2023 capture and renderings of the current page)"}
   }
 }
 ```

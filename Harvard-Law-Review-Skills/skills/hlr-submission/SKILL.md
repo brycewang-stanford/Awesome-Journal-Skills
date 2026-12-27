@@ -9,7 +9,7 @@ The last check before uploading through **HLR's own electronic submission system
 (harvardlawreview.org). HLR's submissions page does **not** name Scholastica as a channel — Scholastica/ExpressO are the
 *general-market* platforms you use to multi-submit and expedite at **peer** journals
 (see `hlr-placement-strategy`); HLR itself takes the manuscript on its own portal. Unlike a
-peer-reviewed science journal, HLR receives a **near-final, fully footnoted** article — there is no
+peer-reviewed science journal, a law review by convention receives a **near-final, fully footnoted** article — there is no
 "revise the methods later." The most common avoidable failures are an over-length manuscript, an
 incomplete footnote apparatus, skipped anonymization, and mistimed submission.
 
@@ -19,7 +19,7 @@ incomplete footnote apparatus, skipped anonymization, and mistimed submission.
 - Unsure what HLR's submission system expects in the package
 - Confirming the manuscript is genuinely near-final, anonymized, and pull-ready
 
-## Process facts (live-check only the items marked 待核实)
+## Process facts (re-check volatile items on the live page)
 
 - **Owner / publisher:** the **Harvard Law Review Association** — an independent, student-run
   organization (editorially independent of Harvard Law School).
@@ -78,7 +78,7 @@ incomplete footnote apparatus, skipped anonymization, and mistimed submission.
 - [ ] Originality confirmed and re-checked near submission (see `hlr-preemption-check`)
 
 ### Package & metadata (HLR submission system)
-- [ ] Word manuscript (with footnotes) prepared; abstract written
+- [ ] Word manuscript (with footnotes) prepared; abstract written if the form asks for one (the submissions page states no abstract rule)
 - [ ] **Anonymized cover page** separate from the manuscript body
 - [ ] CV / author info ready as the portal requires
 - [ ] AI-drafted text disclosed in a **separate document** (tool + how used), or none used
@@ -122,7 +122,7 @@ it lists as *not checked* still needs the manual items below.
 - An over-length manuscript (over 30k weighs against; over 37.5k rarely accepted) — and forgetting
   footnotes count toward the limit
 - Skipping anonymization (cover page / self-citations) on an anonymously-reviewed submission
-- Uploading a draft you "plan to finish in editing" — HLR expects near-final
+- Uploading a draft you "plan to finish in editing" — by law-review convention the submission is near-final
 - An incomplete or inconsistent footnote apparatus (it will not survive the source-pull)
 - Submitting AI-drafted text without the separate disclosure document
 - Single-submitting and forgoing expedite leverage (see `hlr-placement-strategy`)
@@ -143,4 +143,4 @@ it lists as *not checked* still needs the manual items below.
 ## Supplementary resources
 
 - [`templates/checklist.md`](templates/checklist.md) — printable pre-submission checklist
-- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — official HLR submissions facts with 待核实 markers
+- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — official HLR submissions facts with read dates

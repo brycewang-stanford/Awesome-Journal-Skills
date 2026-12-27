@@ -15,7 +15,7 @@ description: Use when running the final pre-submission preflight for Entrepreneu
 
 ## Process facts (source map refreshed 2026-12-27; re-confirm on the SAGE author-instructions page)
 
-- ETP is published by **SAGE**; its Dataset Guidelines carry the address "c/o Whitman School of Management" (Syracuse University), which may change with the editor, and **USASBE** lists it among its publications. Baylor University ownership was not confirmed on a page read in December 2026 (待核实).
+- ETP is published by **SAGE**; its Dataset Guidelines carry the address "c/o Whitman School of Management" (Syracuse University), which may change with the editor, and **USASBE** lists it among its publications. SAGE's product page and author guidelines name no owner (read 2026-12-27), so do not name one in the cover letter.
   Submission is through **ScholarOne Manuscripts** at **mc.manuscriptcentral.com/ETP**.
   Manuscript file format: **Word preferred**; LaTeX accepted.
 - **Editor-in-Chief:** **Johan Wiklund (Syracuse University)** is still listed on the SAGE editorial-board page (search rendering, 2026-12-27). His "ETP at 50" editorial in the July 2026 issue announces his departure after nine years; no successor was found in public sources, so confirm the current Editor-in-Chief on the SAGE ETP editorial-board page before addressing a cover letter to a named editor.
@@ -82,7 +82,7 @@ it lists as *not checked* still needs the manual items below.
 - Submitting a file that still names the authors or de-anonymizes via self-citation (breaks double-anonymized review)
 - Exceeding the page limit and hoping the editor overlooks it
 - Mixing citation styles or letting in-text cites diverge from the reference list (not APA-clean)
-- A cover letter that pitches only theory and ignores ETP's practice mandate
+- A cover letter that pitches only theory and never says why the paper suits ETP
 - Treating ETP like JBV/AMJ's submission system — the portal, limits, and house style differ
 
 ## Output format
@@ -90,7 +90,7 @@ it lists as *not checked* still needs the manual items below.
 ```text
 【Anonymization】names/self-cites/metadata scrubbed for double-anonymized review? [Y/N]
 【Format】Word / double-spaced / 12pt Times / 1in margins? [Y/N]
-【Length】Original ≤40pp or Brief ≤20pp; article type chosen? [Y/N]
+【Length】Original ≤40pp all-inclusive or Brief ≤20pp plus tables and references; article type chosen? [Y/N]
 【Style】APA references + matched in-text cites? [Y/N]
 【Abstract】unstructured, within 100 words; 2–5 keywords? [Y/N]
 【Exhibits】mechanism figure (+ Gioia if inductive) included? [Y/N]

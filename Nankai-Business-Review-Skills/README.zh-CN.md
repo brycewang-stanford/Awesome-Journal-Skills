@@ -11,7 +11,7 @@
 
 [English](README.md) | 简体中文
 
-面向 **《南开管理评论》(Nankai Business Review, NBR)** 投稿的 agent skill 集合——教育部主管、南开大学（商学院）主办的工商管理学科高端学术平台（1998 年由《国际经贸研究》更名；ISSN 1008-3448；CN 12-1288/F）。
+面向 **《南开管理评论》(Nankai Business Review, NBR)** 投稿的 agent skill 集合——教育部主管、南开大学（商学院）主办的工商管理学科高端学术平台（1998 年创刊；ISSN 1008-3448；CN 12-1288/F）。
 
 本包**有观点**：既不是通用管理学写作工具箱，也不是计量识别工具箱。它围绕该刊的核心门槛——**理论贡献 + 中国情境 + 测量规范**——专门构建，落地于问卷-SEM、实验法、多案例 / 扎根理论三类方法。
 
@@ -49,7 +49,7 @@ NBR 的约束与经济学 / 宏观政策刊（经济研究 / 管理世界 / 中�
 | `nbr-qualitative-case` | 多案例比较 / 扎根编码 / 理论饱和与可信度 |
 | `nbr-china-context` | 中国情境如何改变构念关系 |
 | `nbr-discussion-contribution` | 讨论回扣并推进某理论 |
-| `nbr-submission` | 投稿前：体例、摘要字数、在线系统 |
+| `nbr-submission` | 投稿前：体例、篇幅与关键词、在线系统 |
 | `nbr-rebuttal` | R&R 回复信 |
 
 ---
@@ -74,4 +74,4 @@ mkdir -p ~/.codex/skills && cp -R skills/nbr-* ~/.codex/skills/
 
 ---
 
-> 编辑政策会变。请把这些 skill 当作有观点的启发式，而非官方政策——投稿前务必对照 [nbr.nankai.edu.cn](https://nbr.nankai.edu.cn/) 最新《来稿规范说明》核实。
+> 编辑政策会变。请把这些 skill 当作有观点的启发式，而非官方政策——投稿前务必对照 [nbr.nankai.edu.cn](https://nbr.nankai.edu.cn/) 最新《投稿指南》核实。

@@ -46,8 +46,9 @@ network gateway, so facts dated 2026-07-08 were verified through web-search exce
 the listed official pages rather than raw page loads. On 2026-11-23 the learningtheory.org
 pages listed below loaded directly (HTTP 200) and were read in full; on 2026-12-27 sources
 9, 10 and 13 were loaded and read directly, and source 12 was checked for status only. The PMLR
-pages were not re-checked on either date. Facts that could not be pinned to an official page are listed under
-待核实, not asserted.
+pages for v291 and v336 (sources 5, 14, 15) loaded directly on 2026-12-27; v247 was not re-checked.
+Facts that no official page states yet are listed under "Not published or not stated", not
+asserted.
 
 ## Primary official sources
 
@@ -57,7 +58,7 @@ pages were not re-checked on either date. Facts that could not be pinned to an o
 | 2 | https://learningtheory.org/colt2026/cfp.html | Scope (theoretical aspects of ML at the intersection of computer science, statistics, and applied mathematics; inclusive view including theory that sheds light on empirical phenomena); submission deadline February 4, 2026 AoE; CMT submission site; 12 PMLR-formatted body pages excluding references; no page limit on references and appendices; single-PDF submission; double-anonymous review with the template's `anon` option; area chair knows identities and may reveal them to a reviewer during the rebuttal period on request; rebuttal phase before decisions; parallel-submission ban (proceedings venues and journals, plus no journal submission while under COLT review); PMLR publication; 2026 LLM policy (authors may use LLMs for writing, mathematics and general research, are encouraged to mention unusual model contributions, and are responsible for correctness including references; reviewers must not share submissions with any LLM). The linked `colt2026-style.zip` supplies the `colt2026.cls` document class, used as `\documentclass[anon,12pt]{colt2026}`. | re-verified 2026-11-23; style archive opened 2026-12-27 |
 | 3 | https://cmt3.research.microsoft.com/COLT2026 | Official COLT 2026 submission portal (Microsoft CMT), as linked from the CFP. | 2026-07-08 |
 | 4 | https://www.learningtheory.org/ | The Association for Computational Learning as the body behind COLT. | 2026-07-08 |
-| 5 | https://proceedings.mlr.press/v291/ | COLT 2025 proceedings: Volume 291, Thirty-Eighth Conference on Learning Theory, Lyon, France, June 30 - July 4, 2025, edited by Nika Haghtalab and Ankur Moitra. | 2026-07-08 |
+| 5 | https://proceedings.mlr.press/v291/ | COLT 2025 proceedings: Volume 291, Thirty-Eighth Conference on Learning Theory, Lyon, France, June 30 - July 4, 2025, edited by Nika Haghtalab and Ankur Moitra. | 2026-12-27 |
 | 6 | https://proceedings.mlr.press/v247/ | COLT 2024 proceedings: Volume 247, Thirty-Seventh Conference on Learning Theory, Edmonton, Canada, edited by Shipra Agrawal and Aaron Roth. (The volume page carries a year typo in its held-on line; the edition is COLT 2024.) | 2026-07-08 |
 | 7 | https://learningtheory.org/colt2025/cfp.html | COLT 2025 anchors used as historical context: CMT submission (deadline February 6, 2025), and the Open Problems track format — at most 4 pages excluding references, COLT format, title beginning "Open Problem:", non-anonymous submission. | 2026-07-08 |
 | 8 | https://learningtheory.org/colt2026/code-of-conduct.html | Existence of a COLT 2026 code-of-conduct page governing participant conduct. | 2026-07-08 |
@@ -66,6 +67,8 @@ pages were not re-checked on either date. Facts that could not be pinned to an o
 | 11 | https://learningtheory.org/colt2026/openproblems.html | COLT 2026 Open Problems call: invited plus regular open problems; regular deadline May 25, 2026 (AoE); up to 4 pages excluding references; COLT 2026 style; title begins "Open Problem:"; not anonymous; submitted by email; accepted open problems appear in the proceedings. (No COLT 2027 Open Problems call yet — `colt2027/openproblems.html` returns 404 on 2026-12-27.) | 2026-11-23 |
 | 12 | https://learningtheory.org/colt2027/code-of-conduct.html | COLT 2027 code of conduct applying to all participants (attendees, organizers, speakers, sponsors, volunteers). | 2026-11-23 |
 | 13 | https://acm-stoc.org/stoc2027/stoc2027-cfp.html | STOC 2027 call, read only for its overlap with COLT 2027: author notification on or before February 1, 2027; submissions carry author names and are posted publicly by the organizers; the STOC side follows SIGACT policy, which does not allow simultaneous submission of essentially the same material to another conference with published proceedings, and names no COLT exception. | 2026-12-27 |
+| 14 | https://proceedings.mlr.press/v336/ | COLT 2026 proceedings: **Volume 336**, Thirty-Ninth Annual Conference on Learning Theory, San Diego, California, June 29 - July 3, 2026, edited by Steve Hanneke and Tor Lattimore; includes an Open Problems section. | 2026-12-27 |
+| 15 | https://proceedings.mlr.press/v336/hanneke26a.html | Preface to the COLT 2026 volume, by the program chairs: 191 papers accepted from a record 657 submissions, close to 20% more than in 2025; every accepted paper had a 10-minute talk and a poster; 5 open problems, 3 of them invited. | 2026-12-27 |
 
 ## Verified facts used across the skills
 
@@ -127,13 +130,15 @@ pages were not re-checked on either date. Facts that could not be pinned to an o
 - Best paper and best student paper awards (student award: primary contributor(s)
   full-time students at submission).
 - Program Chairs: Ruth Urner and Wouter Koolen.
-- Not yet published for 2027 (see 待核实): submission instructions and portal,
+- Not yet published for 2027 (see the list below): submission instructions and portal,
   style-file package, the final value of the submission cap, conference organization beyond the PCs, Open Problems call.
 
 ### COLT 2026 (previous edition; historical anchors)
 
 - COLT 2026 was the 39th Annual Conference on Learning Theory, held June 29 - July 3,
   2026 in San Diego, USA; Program Chairs Steve Hanneke and Tor Lattimore.
+- COLT 2026 accepted **191 of 657 submissions** (about 29%, computed here from the chairs'
+  preface, source 15); the proceedings are PMLR **v336** (source 14).
 - The single submission deadline was February 4, 2026, Anywhere on Earth; submissions
   went through Microsoft CMT (not OpenReview) in both the 2025 and 2026 cycles.
   Reviews were released April 3, initial author responses were due April 10, discussion
@@ -151,7 +156,7 @@ pages were not re-checked on either date. Facts that could not be pinned to an o
 ### Standing facts
 
 - Volume/editor anchors: v247 = COLT 2024 (Agrawal, Roth); v291 = COLT 2025
-  (Haghtalab, Moitra). Volume editors are that edition's program chairs.
+  (Haghtalab, Moitra); v336 = COLT 2026 (Hanneke, Lattimore). Volume editors are that edition's program chairs.
 - COLT is organized under the Association for Computational Learning, and the
   conference is single-track by long-standing practice.
 - COLT has a tradition of published open-problem pieces in its proceedings (verified
@@ -161,26 +166,35 @@ pages were not re-checked on either date. Facts that could not be pinned to an o
   code-submission requirement in the 2026 or 2027 calls — an absence claim, verified to
   the extent that no such mechanism appears in the checked material.
 
-## 待核实 - not verifiable on 2026-12-27
+## Not published or not stated, read 2026-12-27 (recheck each cycle)
 
-Treat every item below as unknown; none is asserted as fact in the skills, and each is
-flagged where relevant.
+The COLT 2027 call (source 9) and home page (source 10) were read in full on 2026-12-27. Do not
+assert any of these as fact.
 
-- COLT 2027 submission instructions and portal (CMT was used in 2025 and 2026; the 2027
-  call says "Submission instructions coming soon").
-- The COLT 2027 style files (the call says "[coming soon]"; the `[anon]` option is named).
-- The value of the COLT 2027 submission cap (chairs' estimate: between 3 and 5).
+Announced as still to come:
+
+- Submission instructions and portal: the call says "Submission instructions coming soon" (CMT was
+  used in 2025 and 2026).
+- Style files: the call says "[coming soon]"; the `[anon]` option is named.
+- The value of the submission cap: the chairs expect it "to fall between 3 and 5" and will update the
+  estimate.
+- Conference organization beyond the program chairs: the home page says "TBD".
+
+Not stated on either page:
+
 - Whether a paper written without any LLM still needs an "AI usage" section.
 - How STOC's no-simultaneous-submission rule and its public, named postings interact with
   COLT's STOC'27 exception and double-blind review; neither call addresses the other's
   rule. Ask both program committees before relying on the exception.
-- COLT 2027 camera-ready deadline, registration fees, and the remainder of the
-  organizing committee (home page: "Conference Organization: TBD").
-- Whether COLT 2027 runs an Open Problems call, and its deadline/format.
-- Remote-presentation options (2027 requires in-person attendance by at least one
-  author; whether any exception exists is not stated).
-- The COLT 2026 and COLT 2027 PMLR volume numbers.
-- Acceptance-rate statistics for any recent cycle.
+- Camera-ready deadline and page limit, and registration fees (`colt2027/registration.html` returns
+  404).
+- Whether COLT 2027 runs an Open Problems call (`colt2027/openproblems.html` returns 404).
+- Remote presentation: the call requires at least one author to attend in person and states no
+  exception.
+- The COLT 2027 PMLR volume number, which is assigned after acceptance.
+
+Resolved on 2026-12-27: the COLT 2026 volume number (v336, source 14) and COLT 2026 acceptance counts
+(source 15).
 
 ## Still cycle-volatile even when verified
 

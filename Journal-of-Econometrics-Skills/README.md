@@ -32,10 +32,10 @@ Each skill is tuned to JoE's actual norms, not a generic template. Managing Edit
 | **USD $75 nonrefundable fee**, proof-of-payment uploaded *before* submission | `joe-submission` preflight makes the fee a blocking step |
 | ScienceDirect source-file rules plus Editorial Express resubmission norms: editable source files for the Guide; PDF-only and ~40 pages inside the EE resubmission flow; **250-word** abstract | `joe-tables-figures`, `joe-writing-style`, `joe-submission` |
 | **Single-anonymized** review; editor screen → ≥2 referees | `joe-review-process`, `joe-rebuttal` |
-| Three tracks: **Regular / Annals / Themed** (Guest Associate Editors) | `joe-topic-selection`, `joe-review-process` |
-| **elsarticle** LaTeX class; Elsevier **`[dataset]`** citations | `joe-writing-style`, `joe-replication-and-data-policy` |
+| Open submission to **Regular** and **Themed** Issues (Guest Associate Editors); **Annals** Issues by invitation | `joe-topic-selection`, `joe-review-process` |
+| Any consistent reference style at submission, author-year in print; Elsevier **`[dataset]`** citations | `joe-writing-style`, `joe-replication-and-data-policy` |
 | No universal JoE-specific central archive found; Elsevier encourages repository deposit and dataset citation | `joe-replication-and-data-policy` |
-| Honorific **"Fellow of the Journal of Econometrics"** (4+ articles) | context in `joe-workflow` |
+| Honorific **"Fellow of the Journal of Econometrics"** (4+ articles) | background only; no skill depends on it |
 
 ## The twelve skills
 
@@ -67,8 +67,12 @@ Journal-of-Econometrics-Skills/
 │   └── marketplace.json
 ├── assets/cover.svg
 ├── resources/
-│   ├── official-source-map.md     # every fact → official URL (accessed 2026-06-01)
-│   └── external_tools.md          # simulation/estimation tooling for methodology
+│   ├── official-source-map.md     # every fact → official URL (last checked 2026-12-28)
+│   ├── external_tools.md          # simulation/estimation tooling for methodology
+│   ├── exemplars/library.md       # verified JoE papers by method × topic
+│   ├── worked-examples/01-introduction.md
+│   ├── code/                      # Stata + Python skeleton
+│   └── shared/                    # shared empirical-methods guidance
 ├── skills/
 │   ├── joe-workflow/SKILL.md
 │   ├── joe-topic-selection/SKILL.md
@@ -93,7 +97,8 @@ Journal-of-Econometrics-Skills/
 Journal policies change. The 2026-06-20 source refresh verified the fee, review model, abstract
 limit, data-citation guidance, and the current portal split directly from official pages; the
 2026-11-24 re-check confirmed the USD $75 fee, 250-word abstract, single-anonymized review and the
-portal split, and found a new masthead (Managing Editor Michael Jansson plus four Co-Editors). Re-confirm
+portal split, and found a new masthead (Managing Editor Michael Jansson plus four Co-Editors). The 2026-12-28
+re-check settled the keyword count (1 to 7) and the declarations asked for at submission. Re-confirm
 portal routing, open themed calls, and editor roster on the live official pages before relying on
 them.
 

@@ -1,6 +1,6 @@
 ---
 name: hri-workflow
-description: Use to plan an ACM/IEEE HRI campaign backward from the full-paper deadline through the abstract-then-paper two-step, the rebuttal, the program-committee meeting, camera-ready, and the March conference, coordinating the parallel Short Contributions, alt.HRI, Late-Breaking Reports, video, and Student Design deadlines.
+description: Use when planning an ACM/IEEE HRI campaign backward from the full-paper deadline through the abstract-then-paper two-step, the rebuttal, the program-committee meeting, camera-ready, and the March conference, coordinating the parallel Short Contributions, alt.HRI, Late-Breaking Reports, video, and Student Design deadlines.
 ---
 
 # HRI Workflow
@@ -72,7 +72,8 @@ next) and a demo/video.
 
 - **Accept** → `hri-camera-ready`; finalize video and ACM+IEEE metadata; register a presenter.
 - **Accept with shepherding / conditional** (if the edition uses it) → make the required changes and
-  clear them with the shepherd before camera-ready (**待核实** whether the cycle uses this).
+  clear them before camera-ready. [HRI 2025](https://humanrobotinteraction.org/2025/full-papers/) first accepted 16 of its 100
+  papers conditionally; the HRI 2027 pages do not mention it (read 2026-12-27).
 - **Reject** → re-route with `hri-topic-selection` (RO-MAN, THRI, next HRI, or CHI), reuse the study,
   and mine the reviews for the resubmission. HRI has no in-cycle major-revision round — a reject is
   a reject for that edition, unless the committee nominates it for the **THRI Revision Option** (opt in

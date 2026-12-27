@@ -88,7 +88,7 @@ route_to: <first gate above still "no">
 ## Difference vs. AMR / ASQ / SMJ stacks
 
 - **AMJ**: empirical contribution that *also* advances theory — data and theory weighted equally. AOM journal; ~40 double-spaced pages inclusive of all content; ScholarOne at mc.manuscriptcentral.com/AMJ.
-- **AMR** (theory-only): a *sister AOM journal* with no data — the contribution is a novel, internally consistent theory, typically ~25-30 double-spaced pages excluding references. Use an AMR stack.
+- **AMR** (theory-only): a *sister AOM journal* with no data — the contribution is a novel, internally consistent theory, no more than 30 double-spaced pages excluding references, tables and figures (AMR guidelines). Use an AMR stack.
 - **ASQ**: Cornell/SAGE journal (not AOM); empirical or theoretical, prizes deep contextual/qualitative work and bold framing.
 - **SMJ**: Strategic Management Society / Wiley journal (not AOM); strategy-focused, performance and competitive-advantage questions, often archival.
 

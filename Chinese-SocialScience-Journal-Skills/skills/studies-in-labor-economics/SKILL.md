@@ -51,7 +51,7 @@ description: Use when targeting 《劳动经济研究》(Studies in Labor Econom
   - 一般不超过 2 万字；中文摘要 300 字以内；关键词 3–6 个；JEL 分类号 3–4 个
   - 注释用脚注（每页重新编号），文献用作者-年份制，参考文献列文末
   - 三个月内未收到采用通知可自行处理
-  - 编辑部 2025-05-08 声明（https://sle.ajcass.com/home/Show?channelID=11986&itemID=159047 ）：不收审稿费、版面费或其他任何费用；唯一投稿系统为 https://sle.ajcass.com ，以本刊名义索费的均为诈骗
+  - 编辑部 2025-05-08 声明（https://sle.ajcass.com/home/Show?channelID=11986&itemID=159047 ）：不收审稿费、版面费或其他任何费用；唯一投稿系统为 https://sle.ajcass.com ，以本刊名义索费的均为诈骗；声明起因是有人冒用编辑部名义发送伪造的“论文录用通知”，录用等通知只经投稿系统和编辑部邮箱 ldjjyj@cass.org.cn、sle@sle.org.cn 发出（2026-12-28 查阅）
 - 核对调查数据使用协议、变量定义和权重
 - 确认伦理/隐私与数据可用性要求
 - 上述页面未提数据/程序要求，投稿前向编辑部确认

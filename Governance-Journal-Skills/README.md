@@ -142,7 +142,7 @@ the cross-case stake explicit before you draft.
 | `govern-research-design`        | Defend the design — comparative cases, causal inference, QCA, mixed methods          |
 | `govern-data-analysis`          | Analysis norms, uncertainty, robustness, cross-case and configurational triangulation |
 | `govern-tables-figures`         | Clear, self-contained exhibits for a comparative-governance audience                 |
-| `govern-writing-style`          | Reach a comparative policy/administration audience within the ~9,000-word cap        |
+| `govern-writing-style`          | Reach a comparative policy/administration audience within the 9,000-word cap         |
 | `govern-transparency-and-data`  | Data Availability Statement; DOI-citable deposit; anonymized pre-analysis plan       |
 | `govern-review-process`         | Double-blind review, desk screening, scope fit, decision categories                  |
 | `govern-submission`             | Wiley-system preflight (anonymization, separate title page, word count, abstract)    |

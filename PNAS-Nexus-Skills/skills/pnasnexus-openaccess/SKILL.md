@@ -1,6 +1,6 @@
 ---
 name: pnasnexus-openaccess
-description: Use to settle PNAS Nexus's open-access decisions — confirm the gold-OA model and the article processing charge (APC), check eligibility for waivers/discounts (low-/middle-income countries, Read & Publish, membership) and funder compliance, and choose the license (CC BY vs CC BY-NC). This is PNAS Nexus's signature pre-submission decision; it replaces flagship PNAS's Direct/Contributed track choice (PNAS Nexus has no such track).
+description: Use to settle PNAS Nexus's open-access decisions — confirm the gold-OA model and the article processing charge (APC), check eligibility for waivers/discounts (low-/middle-income countries, Read & Publish) and funder compliance, and choose the license (CC BY vs CC BY-NC). This is PNAS Nexus's signature pre-submission decision; it replaces flagship PNAS's Direct/Contributed track choice (PNAS Nexus has no such track).
 ---
 
 # Open Access, APC & License (pnasnexus-openaccess)
@@ -21,7 +21,7 @@ PNAS Nexus is **fully gold open access**: every published article is free to rea
 ## The gold-OA model and the APC
 
 - **Gold OA, mandatory.** Every article is OA on publication under a Creative Commons license; **authors retain copyright**. The journal states it "complies with all major funder mandates."
-- **An APC applies, but OUP publishes no fixed figure.** OUP prices the APC through a **region/category-personalized calculator** on the author-instructions page, so the amount billed depends on **article category, the corresponding author's region/country, and any membership/institutional discount**, and **LMIC waivers or Read & Publish can reduce or eliminate it**. Public trackers **disagree** on the headline number (DOAJ ≈US$4,202 vs ≈US$2,200 elsewhere), and neither is confirmable on the live calculator — so treat the APC as **indicative only (roughly US$2,200–4,200)** and **confirm the exact amount live in the OUP calculator at submission**.
+- **APC: USD 3,599** for Research Reports, Registered Reports, Perspectives and Reviews; **USD 2,101** for Brief Reports, before tax. This is OUP's own charge table on the [author-instructions page](https://academic.oup.com/pnasnexus/pages/general-instructions) (archive copy of 2026-07-02, read 2026-12-28). The **corresponding author's country** can lower it by 25–100%, and Read & Publish can cover it. Prices are "subject to change", so **confirm the amount in the OUP calculator at submission**. DOAJ's USD 4,202 does not match OUP's table.
 - **No separate submission/editorial fee** is documented — the APC is the only charge (confirm at submission).
 
 ## Ways the APC can be reduced or waived (check all that apply)
@@ -31,7 +31,7 @@ PNAS Nexus is **fully gold open access**: every published article is free to rea
 | **Low-income-country full waiver** | Corresponding authors based in countries in OUP's low-income tier — fees fully waived. |
 | **Middle-income-country discount** | Corresponding authors in OUP's middle-income tier — reduced APC (applied before other discounts). |
 | **Read & Publish / transformative agreements** | Authors at institutions with an OUP agreement — the institution covers the charge. Note: you **may not** switch the corresponding author just to access this funding. |
-| **Membership discount** | The OUP calculator lists a **20% society-membership discount** (seen 2026-11-23 against the calculator's default category); which memberships qualify for research articles is **待核实** — confirm in the calculator. |
+| **Membership discount** | None: OUP's charge table records no member discount for PNAS Nexus (read 2026-12-28). |
 | **Discretionary waiver** | Authors without sufficient funds may **request a waiver at submission** (historically via openaccess@oup.com) — confirm the current route. |
 
 > Eligibility usually hinges on the **corresponding author's** affiliation/region. Decide who the corresponding author is **before** you price the APC — and never reassign corresponding authorship purely to capture Read & Publish funding.
@@ -59,7 +59,7 @@ PNAS Nexus offers **two** Creative Commons licenses (as of the February-2024 cha
 - [ ] Confirmed PNAS Nexus is fully gold OA and an APC applies (no hybrid/subscription escape).
 - [ ] Corresponding author decided (drives waiver/discount eligibility) and **not** reassigned just for funding.
 - [ ] APC figure obtained **live from the OUP calculator** for this article category + region (not from memory or a third-party tracker).
-- [ ] Waiver/discount checked: LMIC waiver/discount? Read & Publish? membership? discretionary waiver?
+- [ ] Waiver/discount checked: LMIC waiver/discount? Read & Publish? discretionary waiver?
 - [ ] License chosen deliberately — **CC BY** if any funder mandate applies; CC BY-NC only with a clear reason and no conflicting mandate.
 - [ ] Funder open-access requirements (license + deposit) satisfied by the chosen route.
 - [ ] (Reminder) no Contributed/Direct track — standard editor-assigned review for everyone.
@@ -69,7 +69,7 @@ PNAS Nexus offers **two** Creative Commons licenses (as of the February-2024 cha
 ```
 【OA model】 gold OA confirmed (no hybrid/subscription option)
 【APC】 confirm-live via OUP calculator (category + region) — figure NOT asserted from memory
-【Waiver/discount path】 LMIC full-waiver / LMIC discount / Read&Publish / membership / discretionary / none
+【Waiver/discount path】 LMIC full-waiver / LMIC discount / Read&Publish / discretionary / none
 【Corresponding author】 ___ (drives eligibility; not reassigned for funding)
 【License】 CC BY 4.0 / CC BY-NC 4.0 + one-line reason
 【Funder mandate】 funder(s): ___ → license/deposit requirement satisfied? yes/no
@@ -79,7 +79,7 @@ PNAS Nexus offers **two** Creative Commons licenses (as of the February-2024 cha
 
 ## Anti-patterns
 
-- **Do not** treat any APC figure (trackers disagree, ≈US$2,200–4,200) as the final amount — OUP publishes no fixed figure; it is region/category-personalized and may be waived/discounted; confirm it live in the OUP calculator.
+- **Do not** quote tracker figures (≈US$2,200–4,200) for the APC — use OUP's table (USD 3,599; Brief Report USD 2,101), apply the country discount, and confirm it live in the OUP calculator.
 - **Do not** assume there is a subscription/non-OA way to avoid the APC — there isn't.
 - **Do not** pick CC BY-NC when a funder requires CC BY — it can break compliance.
 - **Do not** reassign the corresponding author solely to capture Read & Publish funding (not permitted).

@@ -12,18 +12,18 @@ description: Use to understand how editorial handling and refereeing work at the
 - Calibrating expectations on desk-reject odds and acceptance rates
 - Understanding why suggesting the right (Co-)Editor matters
 
-## How JIE handling works (verified 2026-06-20)
+## How JIE handling works (re-verified 2026-12-27)
 
 JIE is an Elsevier journal whose official board lists **Editors Martin Uribe (Columbia) and Costas Arkolakis (Yale)** plus Co-Editors across **international trade** and **international macroeconomics/finance**. A handling editor whose profile matches your paper is assigned; you are advised to **suggest a fitting Editor or Co-Editor at submission**. The Guide states a **single anonymized** review model: editors first assess suitability, and suitable manuscripts are typically sent to at least two reviewers. Per Arkolakis's professional page, **regular-submission acceptance has historically run ~10-15%, with desk rejects around 25%**. A clean, scope-matched submission with credible identification or a disciplined structural model clears the first screen; a paper that is not original in its motivation or modelling structure does not.
 
-Three submission types exist: **regular**, **Short Paper** (≤6,000 words and ≤5 exhibits), and **Prior Review Process (PRP)**.
+Three submission types exist: **regular**, **Short Paper** (≤6,000 words and ≤5 exhibits), and **Prior Review Process (PRP)**, which the Guide calls Previously-Reviewed Papers.
 
 ## The Prior Review Process (PRP) expedite option
 
-PRP is JIE's distinctive accelerator. If your paper was **rejected at AER, Econometrica, JPE, QJE, or Review of Economic Studies**, you may attach that journal's **editorial decision letter and the referee reports** and select **'PRP' from the Article Type menu**. JIE editors use the prior reports to speed up the decision. Key facts:
+PRP is JIE's distinctive accelerator. If your paper has **gone through the editorial process at AER, Econometrica, JPE, QJE, or Review of Economic Studies** and is no longer under consideration there or anywhere else, you may attach that journal's **editorial decision letter and the referee reports** and select **'PRP' from the Article Type menu**. JIE editors use the prior reports to speed up the decision. Key facts:
 
 - It carries **no extra fee** versus a regular submission (the standard fee still applies).
-- It is for papers that already cleared substantial refereeing at a top general-interest journal — it does not bypass JIE's own judgment, it informs it.
+- It is for papers that already cleared substantial refereeing at a top general-interest journal — it does not bypass JIE's own judgment, it informs it. JIE may still send the paper to additional reviewers, and publication is not guaranteed.
 - Be transparent: include the full letter and all reports, not a curated subset.
 
 ## What to expect at each stage
@@ -55,7 +55,7 @@ A trade paper is rejected at QJE after two referee rounds; the reports praise th
 
 ```
 【Submission type】regular / Short Paper / PRP
-【PRP eligible】prior reject at AER/Econometrica/JPE/QJE/REStud with letter+reports? [Y/N]
+【PRP eligible】completed review at AER/Econometrica/JPE/QJE/REStud with letter+all reports? [Y/N]
 【Editor fit】suggested Editor or Co-Editor matched to trade / macro-finance? [Y/N]
 【Stage】desk screen / referee round / decision
 【Odds context】~10-15% accept, ~25% desk-reject (historical)

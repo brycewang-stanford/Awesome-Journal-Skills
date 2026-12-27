@@ -114,7 +114,7 @@ Mapped to the skill checklists:
   its effect on the information environment, squarely in the Ball-Brown capital-markets lineage
   (`jar-topic-selection` fit test).
 - **Reproducible-by-design** — a staggered enforcement schedule and standard archival sources make a
-  posted data-and-code package feasible, which JAR requires (`jar-topic-selection`; `jar-methods`).
+  data description and posted code feasible, which JAR requires (`jar-topic-selection`; `jar-methods`).
 - **One-sentence hook is fillable:** "We show that [enforced segment-disclosure granularity narrows
   spreads by 14 bps] using [staggered industry-by-industry enforcement]" — setting and finding both filled.
 

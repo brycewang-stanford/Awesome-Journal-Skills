@@ -104,9 +104,9 @@ before drafting anything reviewer-facing:
     guessed email address
 ```
 
-Every item comes from the current host site or EasyChair instance — the 2026
-source map deliberately records the rebuttal question as unresolved (待核实), and
-this checklist is how it gets resolved for whatever cycle is live.
+Every item comes from the current host site or EasyChair instance — the
+CIKM 2026 review schedule lists no author-response step (source map, source 3), and
+this checklist is how to recheck it for whatever cycle is live.
 
 ## The one-page ceiling
 
@@ -123,5 +123,5 @@ choose the one whose resolution changes the decision and spend the page there.
 [Per-reviewer leads] <R1/R2/R3: the concern each block opens with>
 [Evidence anchors] <submitted section/table/artifact per concern>
 [Concessions] <scoped limits admitted, in one line each>
-[Deliverable deadline] <window close / Aug-20-style camera-ready gate / next venue gate>
+[Deliverable deadline] <window close / camera-ready gate (Aug 23 in 2026) / next venue gate>
 ```

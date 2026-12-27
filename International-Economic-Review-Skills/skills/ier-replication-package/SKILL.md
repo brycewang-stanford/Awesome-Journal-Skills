@@ -26,9 +26,9 @@ IER **adopted the American Economic Review (AER) data availability policy effect
 | Paper type | Required in the deposit |
 |------------|--------------------------|
 | Econometric / simulation | Final analysis datasets; all programs; documentation of how intermediate/constructed data were created from raw sources; a **README PDF** describing every file's purpose and giving step-by-step replication instructions |
-| Experimental | Original experimental instructions; subject eligibility/selection information; computer programs and scripts; the raw experimental data |
+| Experimental | Original experimental instructions (also due in full as an appendix at first submission); subject eligibility/selection information; computer programs and scripts; the raw experimental data |
 
-This is a **post-acceptance deposit**, not a submission-time upload — but assemble it early, because a clean package is also the most persuasive robustness evidence to a referee mid-review.
+Apart from the experimental instructions, this is a **post-acceptance deposit**, not a submission-time upload — but assemble it early, because a clean package is also the most persuasive robustness evidence to a referee mid-review.
 
 ### The proof appendix (the theory/structural obligation)
 
@@ -37,7 +37,7 @@ Because IER tilts theory/structural, the **proof appendix is part of the contrib
 - **Self-contained.** Every proof states the result, the assumptions invoked, and runs without the reader reconstructing steps. Do not prove a key result only in a footnote or by "similar to above."
 - **Each formal claim has a proof or a precise citation.** Lemmas used must be proved or referenced to a stated source.
 - **Numerical/computational appendix.** For structural work, document the solution algorithm, grids, tolerances, solver, and seeds so the counterfactual is reproducible — this complements the code deposit.
-- **Online vs. main appendix.** Move long proofs and secondary derivations to an online appendix to respect the ≤50-page main-text ceiling, but the main results must remain provable from the main paper plus appendix.
+- **Online vs. main appendix.** Move long proofs and secondary derivations to an online appendix to respect the ≤50-page manuscript ceiling, but the main results must remain provable from the main paper plus appendix.
 
 ### Why the deposit is also a mid-review asset
 
@@ -49,7 +49,7 @@ A structural paper's counterfactual is computed by a solver with hand-tuned star
 
 ### The proprietary-data trap (flag it at submission, not acceptance)
 
-The detail authors most often miss in IER's AER-style policy is the *timing* of the proprietary-data disclosure. If your data are confidential, restricted-access, or otherwise cannot be deposited for open replication, the Editor must be told **at the time of submission** — not when the conditional-acceptance letter arrives. Discovering at acceptance that you cannot meet the deposit requirement can stall or derail publication. So audit the data early: for every source, ask whether you can legally and practically deposit it; if not, plan the alternative the policy permits (e.g., depositing code plus access instructions, or a synthetic/derived dataset) and disclose the constraint up front.
+The detail authors most often miss in IER's AER-style policy is the *timing* of the proprietary-data disclosure. If your data are confidential, restricted-access, or otherwise cannot be deposited for open replication, the Editor must be told **at the time of submission** — not when the conditional-acceptance letter arrives. Discovering at acceptance that you cannot meet the deposit requirement can stall or derail publication. So audit the data early: for every source, ask whether you can legally and practically deposit it; if not, plan for the exemption the [policy](https://economics.sas.upenn.edu/ier/submissions/data-availability-policy) allows (the Editor must approve it, and other investigators must in principle be able to obtain the data): deposit the programs, whatever data are not proprietary, and a README PDF saying how others can get the rest. Disclose the constraint up front.
 
 ### README discipline that actually permits replication
 

@@ -26,8 +26,9 @@ Move secondary tables to an online appendix/supplement rather than crowding the 
 
 ## Table craft
 
-- **Self-contained:** title states what the table shows; notes define every variable, the estimator, the sample, the unit, what stars mean, and what is in parentheses (SE vs. t). A reader should not need the prose.
-- **Report standard errors** (in parentheses) and state the clustering level in the note; do not report bare stars.
+- **Self-contained:** title states what the table shows; notes define every variable, the estimator, the sample, the unit, and what is in parentheses. A reader should not need the prose.
+- **No significance stars.** SMJ does not accept papers that report or refer to significance cutoffs: report standard errors, exact p-values without asterisks, or both (Author Guidelines, 23 May 2025). State the clustering level in the note.
+- **Placement:** put tables and figures at the end, after the references, in order of mention, with an "INSERT TABLE 1 HERE" line in the text. Keep tables editable, not images.
 - **Interaction interpretation:** never interpret an interaction from the coefficient alone — accompany it with a marginal-effects plot or computed effects at meaningful values of the moderator.
 - **Consistency:** identical variable names, decimal places, and ordering across tables. Sample N should reconcile across tables (explain any drop).
 - **Three-line / clean style:** no vertical rules, minimal horizontal rules; align decimals.
@@ -55,19 +56,19 @@ See a full fitted-result → exhibit chain in the [JF execution walkthrough](../
 ## Checklist
 
 - [ ] Each main-text table is self-contained (title + complete notes)
-- [ ] Standard errors shown; clustering level stated in the note
+- [ ] Standard errors and/or exact p-values shown, no asterisks; clustering level stated in the note
 - [ ] Main results presented as nested/hierarchical columns that build
 - [ ] An identification/endogeneity exhibit is present and prominent
 - [ ] Interactions are visualized (marginal-effects plot), not read off coefficients
 - [ ] Variable names, decimals, ordering consistent across all exhibits; N reconciles
 - [ ] Secondary tables moved to the appendix/supplement (main paper within the ~40-page / ~20-page budget)
-- [ ] Coefficients interpretable as economic magnitudes, not bare stars
+- [ ] Coefficients interpretable as economic magnitudes
 - [ ] Figures are greyscale-legible with labeled axes
 
 ## Anti-patterns
 
 - A table that cannot be read without the surrounding text
-- Reporting only significance stars with no standard errors or clustering note
+- Significance stars or "significant at 5%" language (SMJ does not accept them); no standard errors or clustering note
 - Interpreting an interaction term's sign without a marginal-effects plot
 - Eight near-identical robustness tables in the main text
 - Inconsistent N or variable naming across tables

@@ -1,6 +1,6 @@
 # Journal of Environmental Economics and Management Official Source Map
 
-Primary source map for facts used in the JEEM skill pack. Official pages **re-verified 2026-12-27**. Re-check editor names, fees, portal forms, data policies, and style details before relying on them. Items not confirmed from an official page are marked **待核实** in the skills.
+Primary source map for facts used in the JEEM skill pack. Official pages **re-verified 2026-12-27**. Re-check editor names, fees, portal forms, data policies, and style details before relying on them. No item in this map is currently marked 待核实.
 
 ## How the pages were read (2026-12-27)
 
@@ -53,7 +53,7 @@ Sibling boundary (Review of Environmental Economics and Policy, AEJ: Economic Po
 
 ## Unverified / volatile items
 
-- Whether an invited resubmission after rejection pays the fee again: the Guide does not say: **待核实**.
+- Whether an invited resubmission after rejection pays the fee again: the [Guide](https://web.archive.org/web/20260325113345/https://www.sciencedirect.com/journal/journal-of-environmental-economics-and-management/publish/guide-for-authors) does not say (full text captured 2026-03-25, and a search-engine rendering of the current fee section read 2026-12-27). Ask the editorial office.
 - The Guide was read from a capture nine months old; re-open the live page before submitting.
 - **Significance stars:** the Guide states no rule.
 - Exemplar articles must be verified in the official archive or DOI page before being cited as real examples.

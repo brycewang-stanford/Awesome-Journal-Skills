@@ -55,6 +55,12 @@ moment of submission.
   word-count PDF includes main text, footnotes, endnotes, and in-paper appendices
   and excludes title, authors, abstract, acknowledgement footnote, references,
   exhibits, and the Supplemental Appendix.
+  **Re-read 2026-12-28 — self-contained paper:** "All essential information, such as
+  data sources, variable definitions, and methods (for empirical work) and proofs of
+  the formal results (for theoretical work), must be included in the paper";
+  in-paper appendices are typeset and count toward the word cap; the Supplemental
+  Appendix is for nonessential extensions, alternative specifications or robustness
+  checks, and additional discussion.
 - **<https://www.aeaweb.org/journals/aeri/editorial-policy>** — AER: Insights
   Editorial Policy. Verifies: AER: Insights peer review is **single-blind**:
   authors are revealed to referees while referee identities remain anonymous to
@@ -141,6 +147,7 @@ moment of submission.
 | ISSN 2640-205X / 2640-2068 | journal home / submissions / editors |
 | 7,000-word cap with no exhibits; minus 200 words per exhibit; maximum five exhibits; each exhibit one page | submissions / accepted-article guidelines |
 | Word-count scope and AEA word-count PDF workflow | submissions / accepted-article guidelines |
+| Paper must be self-contained: data sources, variable definitions, methods, and proofs of formal results in the paper (in-paper appendices count toward the cap); Supplemental Appendix only for nonessential material | submissions (read 2026-12-28) |
 | Abstract must be 100 words or fewer | submissions / style guide |
 | Over word or exhibit limit means returned without review | submissions / accepted-article guidelines |
 | Submission fees, refund for rejection without review, and US$15/typeset-page publication fee for applicable submissions | submissions |

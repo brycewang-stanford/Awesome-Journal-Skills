@@ -26,7 +26,7 @@ workflow routing.
 
 ## Source Discipline
 
-The pack was checked against official NeurIPS 2026 sources on 2026-06-01. NeurIPS policies are
-cycle-volatile. Before submission-ready advice, reopen the current CFP, Main Track Handbook,
+The pack was checked against official NeurIPS 2026 sources on 2026-06-01 and
+re-verified on 2026-11-24 and 2026-12-28. NeurIPS policies are cycle-volatile. Before submission-ready advice, reopen the current CFP, Main Track Handbook,
 paper template, OpenReview portal, and checklist guidance.
 

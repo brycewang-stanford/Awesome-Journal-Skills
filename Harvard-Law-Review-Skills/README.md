@@ -48,7 +48,7 @@ HLR's constraints differ from a peer-reviewed journal:
 | Empirical work        | **Replication package** on request during selection; published on acceptance   | Have it ready; file HLR's waiver **with the submission** if data cannot be shared |
 
 Volatile specifics (exact length guidance, fee, channel, expedite/seven-day policy, current masthead)
-change — items not directly confirmed are marked **待核实** in
+change — what HLR's own pages state, and what they leave unstated, is recorded with dates in
 [`resources/official-source-map.md`](resources/official-source-map.md). **Verify on the official page.**
 
 ### What HLR publishes
@@ -144,7 +144,7 @@ and expedites before you upload.
 ### Resources
 
 - [`resources/external_tools.md`](resources/external_tools.md) — legal research databases (Westlaw / Lexis / HeinOnline / SSRN), citation tooling (The Bluebook / Shepard's / KeyCite / Perma.cc), and the submission ecosystem (Scholastica / ExpressO)
-- [`resources/official-source-map.md`](resources/official-source-map.md) — official HLR URLs behind every fact, with 待核实 markers on unverified items
+- [`resources/official-source-map.md`](resources/official-source-map.md) — official HLR URLs behind every fact, with a note where HLR's pages are silent
 - [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) — a before→after HLR-style introduction (fictional)
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) — real, web-verified HLR pieces by field × type
 
@@ -170,8 +170,8 @@ keep famous sibling-journal articles from being credited to HLR.
 ## What This Repo Does Not Do
 
 - It does not write a submittable article for you
-- It does not simulate any specific student editor's taste, and never asserts the current masthead
-- It does not assert volatile metadata (length guidance, fee, channel, expedite/seven-day policy) — verify on the official page; unverified items are marked 待核实
+- It does not simulate any specific student editor's taste, and names the current masthead only with a check date
+- It does not guarantee volatile metadata (length guidance, fee, channel, expedite/seven-day policy) — the dated values here must be re-checked on the official page
 - It does not run your preemption search for you — it tells you how and where to run it
 
 ---

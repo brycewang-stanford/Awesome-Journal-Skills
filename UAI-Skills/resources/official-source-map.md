@@ -3,14 +3,15 @@
 Access date: 2026-07-08 (UAI 2026 pages, first pass; re-read 2026-11-23). The pack was moved
 to the **UAI 2027** cycle on 2026-12-27: call for papers, submission instructions, important
 dates, conflict-of-interest page, code of conduct and the UAI 2027 LaTeX template were
-**re-verified 2026-12-27** by direct page loads of `auai.org`.
+re-read 2026-12-27 by direct page loads of `auai.org`; home page, call, submission instructions
+and important dates **re-verified 2026-12-28** the same way.
 
-**Edition status, checked 2026-12-27.** The current call is **UAI 2027**, the 43rd edition:
+**Edition status, checked 2026-12-28.** The current call is **UAI 2027**, the 43rd edition:
 The Carlu, Toronto, Canada, August 16–20, 2027, submissions January 25 – February 26, 2027
 (23:59 AoE). Its pages carry the stamp "Last updated: December 14, 2026" (source 1), and the
 AUAI home page (source 7) lists it as the upcoming conference. UAI 2026 (42nd, Amsterdam,
 August 17–21, 2026) has met and is published as PMLR volume 337 (source 14). Not yet posted for
-2027, each returning HTTP 404 on 2026-12-27: organizing committee, reviewer/AC instructions,
+2027, each returning HTTP 404 on 2026-12-28: organizing committee, reviewer/AC instructions,
 camera-ready instructions, registration and venue pages. For those topics the UAI 2026 facts
 below are the most recent ones UAI has stated, and they are labelled 2026.
 
@@ -39,7 +40,7 @@ at the time blocked direct fetches).
 | 6 | https://www.auai.org/uai2027/code_of_conduct | Code of conduct: applies to attendees, organizers, reviewers, area chairs, speakers, sponsors and volunteers, on-site and on official channels including social media; names fabrication, falsification and plagiarism as misconduct; organizers may cancel registrations or exclude people from future UAI conferences. | 2026-12-27 |
 | 7 | https://www.auai.org/ | The Association for Uncertainty in Artificial Intelligence (AUAI) as the organizing body, and the conference series index; lists the 43rd conference, Toronto, 16–20 August 2027, as upcoming. | 2026-12-27 |
 | 8 | https://proceedings.mlr.press/v286/ | UAI 2025 = 41st edition, Rio Othon Palace, Rio de Janeiro, 21–25 Jul 2025; PMLR Volume 286, published 2025-07-11, edited by Silvia Chiappa and Sara Magliacane. | 2026-07-08 |
-| 9 | https://proceedings.mlr.press/v244/ (also v216, v180, v161, v124) | PMLR volume ↔ UAI edition mapping used throughout the pack: v124 = 2020 (virtual), v161 = 2021 (online), v180 = 2022 (Eindhoven), v216 = 2023 (Pittsburgh), v244 = 2024 (Barcelona), v286 = 2025 (Rio), v337 = 2026 (Amsterdam, source 14). Volume editors per edition confirm rotating chairs. | 2026-07-08 |
+| 9 | https://proceedings.mlr.press/v244/ (also v216, v180, v161, v124, v115) | PMLR volume ↔ UAI edition mapping used throughout the pack: v115 = 2019 (Tel Aviv; https://proceedings.mlr.press/v115/, read 2026-12-28; the 2008–2018 editions are PMLR reissues R6–R16, e.g. https://proceedings.mlr.press/r16/, published October 4, 2026), v124 = 2020 (virtual), v161 = 2021 (online), v180 = 2022 (Eindhoven), v216 = 2023 (Pittsburgh), v244 = 2024 (Barcelona), v286 = 2025 (Rio), v337 = 2026 (Amsterdam, source 14). Volume editors per edition confirm rotating chairs. | 2026-07-08 |
 | 10 | https://github.com/mlresearch/v244 and https://github.com/mlresearch/v161 | Machine-readable PMLR paper metadata (titles, authors, pages) used to verify every exemplar row in `exemplars/library.md`. | 2026-07-08 |
 | 11 | https://www.auai.org/uai2026/instructions_for_reviewers_and_area_chairs | **2026 only** (no 2027 page yet): bidding Mar 2–9; review writing Mar 21 – Apr 11; reviewer+AC discussion May 2–8; reviewers asked to state clearly what clarification they want; LLMs may not be used to write reviews or meta-reviews except as grammar assistants. | 2026-11-23 |
 | 12 | https://www.auai.org/uai2026/camera-ready_instructions | **2026 only** (no 2027 page yet): up to 9 pages of content plus unlimited references and appendices in the same file; `\documentclass[accepted]{uai2026}`; final PDF, LaTeX source ZIP and signed PMLR license agreement on OpenReview; optional supplementary ZIP and code/video links; title and author list frozen; no layout tricks. | 2026-11-23 |
@@ -62,7 +63,9 @@ at the time blocked direct fetches).
   appendices after the main part **in the same PDF**, appendices starting on a new page; single
   PDF ≤ **20 MB** (15 MB in 2026); optional supplementary ZIP (source code, data) ≤ 50 MB, which
   reviewers are not required to consider. An overlength main part or a format violation "will be
-  desk-rejected (rejected without review)".
+  desk-rejected (rejected without review)". Reviewers "primarily base their assessment" on the
+  main part without appendices, so it must hold enough detail, "including proofs or proof
+  sketches", to convince them (source 2, read 2026-12-28).
 - **AI-use statement (new in 2027, mandatory).** Every submission must describe, immediately
   before the References, how AI tools were used in the research and preparation, or state
   explicitly that none were used. It does not count toward the page limit, the template asks
@@ -115,18 +118,24 @@ at the time blocked direct fetches).
 - Reviewer side (2026): bidding Mar 2–9, reviews written Mar 21 – Apr 11, no LLM-written reviews or
   meta-reviews beyond grammar checking (source 11).
 
-## Not found / still cycle-volatile (待核实 every cycle)
+## Not posted for 2027 as of 2026-12-28 — recheck each cycle
+
+The UAI 2027 site was read on 2026-12-28. Its menu lists only the call, important dates,
+submission instructions, subject areas, conflicts of interest and code of conduct. Not there yet:
 
 - 2027 organizing committee beyond the two Program Chairs; reviewer/AC instructions, bidding and
   review-writing dates, and the 2027 reviewer LLM policy.
 - 2027 camera-ready page allowance and forms; registration fees, deadlines and whether online-only
   registration again satisfies the one-author rule.
-- Whether UAI 2027 charges a submission fee: neither the call nor the submission instructions
-  mention one. OpenReview's own fee page (https://openreview.net/legal/payments, read 2026-12-27)
+- A submission fee, an abstract deadline, a reproducibility checklist and an artifact track or badge:
+  neither the call nor the submission instructions mention any of them. OpenReview's own fee page (https://openreview.net/legal/payments, read 2026-12-27)
   describes a standard US$20 per-paper fee at *participating* venues and says each venue states its
   fee in its call.
-- Exact response mechanics (length caps, revision uploads) beyond the posted dates.
-- Best-paper and award mechanics, and the PMLR volume number that UAI 2027 will receive.
+- Response length caps: the submission instructions give the discussion dates and state no cap. The
+  submission may be updated only until the paper deadline.
+- Best-paper and award mechanics. The PMLR volume number of UAI 2027 is known only when PMLR
+  publishes the volume. The last two came out shortly before the conference (v286 on July 11, 2025;
+  v337 on August 6, 2026).
 
 Resolved on 2026-12-27 and removed from this list: the next edition (UAI 2027, sources 1–4) and the
 UAI 2026 PMLR volume number (v337, source 14).
@@ -140,7 +149,7 @@ python3 tools/venue_rules.py --check fails if the two disagree.
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "UAI 2027",
-  "verified": "2026-12-27",
+  "verified": "2026-12-28",
   "rules": {
     "main_text_pages_max": {"value": 8, "source": "https://www.auai.org/uai2027/submission_instructions", "note": "UAI 2027. Main part only; references, appendices, the AI-use statement and other back matter do not count. Overlength is desk-rejected. Camera-ready allowance not posted for 2027 (it was 9 in 2026)"},
     "page_limit_includes_references": {"value": false, "source": "https://www.auai.org/uai2027/submission_instructions", "note": "unlimited references and appendices after the main part, same PDF (UAI 2027)"},
@@ -155,8 +164,8 @@ python3 tools/venue_rules.py --check fails if the two disagree.
     "preprint_policy": {"value": "arXiv, technical-report repositories and venues without proceedings are not dual submissions", "source": "https://www.auai.org/uai2027/submission_instructions"},
     "llm_policy": {"value": "AI tools generally permitted for research and writing, never as authors; authors fully responsible; a mandatory AI-use statement is required in every submission", "source": "https://www.auai.org/uai2027/submission_instructions"},
     "data_code_policy": {"value": "code and data release strongly encouraged, not required", "source": "https://www.auai.org/uai2027/call_for_papers"},
-    "submission_fee": {"value": null, "note": "not stated on the UAI 2027 pages as of 2026-12-27 (registration fees apply to accepted papers)"},
-    "abstract_words_max": {"value": null, "note": "not stated on the UAI 2027 pages as of 2026-12-27"}
+    "submission_fee": {"value": null, "note": "not stated on the UAI 2027 pages as of 2026-12-28 (registration fees apply to accepted papers)"},
+    "abstract_words_max": {"value": null, "note": "not stated on the UAI 2027 pages as of 2026-12-28"}
   }
 }
 ```

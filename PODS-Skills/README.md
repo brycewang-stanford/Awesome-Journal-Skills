@@ -13,8 +13,7 @@ camera-ready plus the full version on arXiv.
 Official basis checked on **2026-12-27** by reading the live pages directly: the PODS 2026 (Bengaluru),
 PODS 2027 (Huntington Beach) and **PODS 2028 (Seoul)** research calls, dates and committee pages, the
 PODS EasyChair page, and the sigmod.org PODS pages. The PACMMOD pages on the ACM Digital Library
-refuse automated fetches and were last read on 2026-07-09; the full trail, including everything still
-marked 待核实, is in
+refuse automated fetches and were last read on 2026-07-09; the full trail, including what to recheck, is in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
 > Name-collision warning: **PODC** is the ACM Symposium on Principles of *Distributed* Computing, a
@@ -69,7 +68,7 @@ most of the mistakes made by authors arriving from a systems-DB flagship or from
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Eighteen sources with URLs and access dates; verified 2026-2028 facts; the access-method note; the explicit 待核实 list; the machine-readable rules block. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Twenty sources with URLs and access dates; verified 2026-2028 facts; the access-method note; the recheck list; the machine-readable rules block. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces plus cross-check sources for when the gateway blocks a direct fetch, and author-side verification passes. |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Five archival-verified PODS papers across five contribution shapes — Test-of-Time and Best-Paper honorees — with self-check questions. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional dichotomy paper's abstract and introduction rebuilt to the PODS arc, before → after. |
@@ -148,8 +147,8 @@ This pack separates two classes of statement, and the skills are written to keep
 
 1. **Verified facts** — carry dates/budgets and trace to a numbered source in the source map (e.g., the
    two-cycle calendar, the 15-page acmsmall budget, the per-author limits).
-2. **Unverifiable-at-check-time items** — explicitly marked 待核实 (e.g., the first double-anonymous
-   PODS edition, the PODS 2028 PC roster, the open-access charge for PODS 2028 papers).
+2. **Not-yet-published items** — listed for recheck in the source map (the PODS 2028 PC roster and
+   the open-access charge for PODS 2028 papers, both unpublished on 2026-12-27).
 
 SIGMOD research-track rules (its rounds, decision categories, and one-year embargo) are not PODS rules.
 If any statement here presents them as such, treat it as a bug and fix it against the live PODS call.

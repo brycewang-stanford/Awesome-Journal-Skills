@@ -9,7 +9,7 @@ Turn an accepted WSDM paper into its archival form in the ACM Digital Library.
 WSDM proceedings are ACM proceedings (WSDM '26 is DOI 10.1145/3773966; each
 edition gets its own volume), so the mechanics run through ACM's standard
 production chain. Dates: WSDM 2027 short papers are due January 3, 2027; the full-paper
-call still showed the camera-ready date as "TBD" on 2026-12-27, so the acceptance email
+call still showed the camera-ready date as "TBD" on 2026-12-28, so the acceptance email
 controls. The latest published instructions are WSDM 2026's: full papers 9 pages and
 short papers 4 pages, **plus unlimited pages for references and ethical considerations
 only**, uploaded through a link emailed by the proceedings vendor (scomminc.com),

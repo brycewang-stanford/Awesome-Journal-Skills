@@ -14,8 +14,8 @@ Official basis **re-verified 2026-12-27**: the **IEEE VIS 2027** (Chicago, 7-12 
 for Papers, Paper Submission Guidelines, Area Model, Reviewer Expertise Descriptors, Review
 Instructions, Short Papers and Open Practices pages and the organizing-committee page were read
 directly on ieeevis.org, plus the IEEE VGTC/TVCG template page. **Next deadline: the mandatory
-abstract, 21 March 2027, 23:59 AoE.** The full trail, including everything still marked
-待核实, is in
+abstract, 21 March 2027, 23:59 AoE.** The full trail, including what the official
+pages leave open, is in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
 > Scope-collision warning: IEEE VIS is **not** IEEE VR and **not** ISMAR — sibling VGTC conferences
@@ -74,9 +74,9 @@ of the mistakes made by authors arriving from CHI, from a vision/ML venue, or fr
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Seventeen numbered source rows with URLs and access dates; the edition-status paragraph; verified 2027 facts; what changed since 2026; the access-method note; the explicit 待核实 list; the machine-readable rules block. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Seventeen numbered source rows with URLs and access dates; the edition-status paragraph; verified 2027 facts; what changed since 2026; the access-method note; the list of items the official pages leave open; the machine-readable rules block. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces plus cross-check sources for when the gateway blocks a direct fetch, and author-side verification passes. |
-| [`resources/exemplars/library.md`](resources/exemplars/library.md) | Five archival-verified IEEE VIS / TVCG papers across five contribution types — Test-of-Time honorees — with self-check questions. |
+| [`resources/exemplars/library.md`](resources/exemplars/library.md) | Five archival-verified IEEE VIS / TVCG papers across five contribution types — four of them Test-of-Time honorees — with self-check questions. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional uncertainty-encoding study's abstract and introduction rebuilt to the VIS arc, before → after. |
 | [`resources/code/README.md`](resources/code/README.md) | Adapter to the shared replication-package tooling, plus the VIS-specific checks the generic kit cannot make. |
 
@@ -158,8 +158,9 @@ distinguishable:
    (e.g., the TVCG publication, the 9+2 budget, the two-phase review, the six-area model).
 2. **Reported or preliminary facts** — labeled as such (e.g., the VIS 2027 short-paper dates, which
    the official page calls preliminary).
-3. **Unverifiable-at-check-time items** — explicitly marked 待核实 (e.g., VIS 2027 registration fees,
-   presentation modality and poster dates).
+3. **Items the official pages leave open** — named as such, to be rechecked (e.g., VIS 2027 registration
+   fees and full-paper presentation modality, not published on 2026-12-27; poster dates, whose weekdays
+   match 2026).
 
 If any statement presents class 2 or 3 material in class 1 voice, treat it as a bug and fix it against
 the live official pages.

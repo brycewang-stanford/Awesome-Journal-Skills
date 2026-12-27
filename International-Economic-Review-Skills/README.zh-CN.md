@@ -6,7 +6,7 @@
 
 面向 **International Economic Review（IER）** 投稿的 12 个 agent skills。本包围绕 general-interest economics with a distinctive theory, econometrics, macro, micro, and international reach 设计，帮助稿件区别于 QJE, JPE, REStud, Econometrica, The Economic Journal, and European Economic Review，并强调 formal economics argument with enough intuition for a broad journal audience。
 
-**官方依据核验日期：2026-06**（投稿前需复核易变细节）：见 [`resources/official-source-map.md`](resources/official-source-map.md)。
+**官方依据核验日期：2026-06，2026-12-27 复核**（投稿前需复核易变细节）：见 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## 为什么需要单独的技能栈？
 
@@ -29,7 +29,7 @@
 ## 默认工作流
 
 ```text
-ier-workflow → ier-topic-selection → ier-literature-positioning → ier-identification → ier-theory-model → ier-robustness → ier-tables-figures → ier-writing-style → ier-replication-package → ier-referee-strategy → ier-submission → ier-rebuttal
+ier-workflow → ier-topic-selection → ier-literature-positioning → ier-theory-model → ier-identification → ier-robustness → ier-tables-figures → ier-writing-style → ier-replication-package → ier-referee-strategy → ier-submission → ier-rebuttal
 ```
 
 ## 技能列表

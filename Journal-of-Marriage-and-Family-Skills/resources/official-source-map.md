@@ -28,6 +28,18 @@ live-check the NCFR submission pages for the submission fee, portal link and edi
 - Wiley's JMF author-guidelines page carries an **AI-disclosure rule** (Methods section); the pack had none.
 - Wiley lists **ORCID as required** and **preprints as accepted** for JMF.
 
+**Added 2026-12-28** (style guide and FAQ archive copies re-read; first-submission page by search rendering)
+
+- **Theory:** an established theoretical perspective is "not required" to justify or frame the questions; the
+  manuscript should show how its empirical contributions advance theoretical knowledge by "clarifying, extending or
+  correcting current understandings". Motivating a study solely by an empirical gap is "rarely sufficient" (style guide).
+- **Rarely published:** review articles, and manuscripts whose primary contribution is the construction or validation
+  of measures, evaluation of programs or interventions, or improvements to therapeutic practice (first-submission page).
+- **Self-citation:** cite published work as anyone else would, never as "Author"; temporarily delete citations to your
+  own work under review or forthcoming (first-submission page).
+- **Sample:** the main text must account for the observations omitted under each exclusion criterion (style guide).
+- **Brief Reports** end with a conclusion instead of a discussion (style guide, FAQ).
+
 ## Journal Identity, Scope, and Ownership
 
 - **https://www.ncfr.org/jmf** — NCFR journal home. Verifies that JMF is a leading
@@ -138,8 +150,18 @@ live-check the NCFR submission pages for the submission fee, portal link and edi
 
 - **Submission fee.** The archived first-submission page (2024-05-28 copy) lists a nonrefundable fee on first
   submissions of **$25 for NCFR members and $35 for nonmembers**. Renderings of the current page did not show a
-  fee item, and the page itself could not be opened. Do not tell an author there is no fee. 待核实.
-- **APC:** USD 4,250 in the price list and compliance table, USD 4,460 in the journal finder. 待核实.
+  fee item, and the page itself could not be opened. Do not tell an author there is no fee. 待核实. Also tried on
+  2026-12-27: archive copies of the Submit page (2025-06-24), the author-responsibilities page (2025-09-01) and the
+  JMF home (2026-11-21) do not mention a fee; the archive has no copy of the first-submission page after
+  2024-05-28; Wiley's journal finder lists no submission fee. NCFR's current refund page
+  (https://www.ncfr.org/ncfr-claims-cancellations-refunds, search rendering) still says journal submission fees are
+  "non-refundable and non-transferable", without naming a journal or amount. NCFR's sister journal JFTR lists the same
+  $25 / $35 fee in its own guidelines (search rendering), so the refund page does not prove a current JMF fee.
+- **APC (settled 2026-12-27): USD 4,250 / GBP 2,830 / EUR 3,570, before tax.** Wiley's price list (updated 23 December
+  2026) and JMF's own open-access page
+  (https://onlinelibrary.wiley.com/page/journal/17413737/homepage/fundedaccess.html, search rendering) give these
+  amounts, and the compliance table (file dated 2026-12-15) gives the same USD figure. "Before tax" comes from the
+  open-access page; the price list does not mention tax. Only the journal finder shows USD 4,460.
 - **Data-sharing tier and accepted-version embargo:** Wiley's pages disagree (Encourages or Expects; 12 or 24
   months). A Data Availability Statement is needed under either tier.
 - **AI-use policy:** the disclosure rule comes from search renderings of Wiley's JMF page. No NCFR page with its own
@@ -171,7 +193,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     "preprint_policy": {"value": "accepted", "source": "https://www.wiley.com/en-us/journal-finder/journal/jomf"},
     "data_code_policy": {"value": "Data Availability Statement in all research articles (Wiley policy); analysis code encouraged, not required", "source": "https://authors.wiley.com/author-resources/Journal-Authors/open-access/data-sharing-citation/data-sharing-policy.html"},
     "submission_fee": {"value": null, "note": "could not be checked: the current NCFR page was not readable (HTTP 403); the last archived copy (2024-05-28) charged USD 25 for NCFR members and USD 35 for nonmembers on first submissions"},
-    "apc": {"value": "optional open access; USD 4,250 / GBP 2,830 / EUR 3,570 in Wiley's price list, USD 4,460 on its journal-finder page", "source": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx"},
+    "apc": {"value": "optional open access; USD 4,250 / GBP 2,830 / EUR 3,570, before tax", "source": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx", "note": "price list updated 23 December 2026; before tax per JMF's open-access page (search rendering); the journal finder shows USD 4,460"},
     "llm_policy": {"value": "use of AI content tools to develop any portion of the manuscript must be described transparently and in detail in the Methods section", "source": "https://onlinelibrary.wiley.com/page/journal/17413737/homepage/forauthors.html", "note": "read via search renderings of the Wiley page; no separate NCFR AI policy surfaced"}
   }
 }

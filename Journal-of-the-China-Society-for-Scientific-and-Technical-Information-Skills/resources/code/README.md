@@ -3,8 +3,8 @@
 Run from this pack's root, with Python 3.9+ and no third-party packages:
 
 ```bash
-python resources/code/precision_bounds.py resources/code/paired.json
-python resources/code/test_precision_bounds.py
+python3 resources/code/precision_bounds.py resources/code/paired.json
+python3 resources/code/test_precision_bounds.py
 ```
 
 [paired.json](paired.json) is fictional. No network call is made and no file is written by the tool. Pass only authorized, pseudonymous identifiers. The program prints document IDs for possible adjudication, so do not publish its output without checking those identifiers.

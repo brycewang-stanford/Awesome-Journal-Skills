@@ -25,7 +25,7 @@ description: Use when you need to understand or set expectations for the Journal
 
 ## The Review Issue track
 
-JOM runs **biannual Review Issues (January and July)** of systematic reviews and meta-analyses. These follow the same masked, developmental review, but referees judge the **organizing framework, search/coding rigor, and the forward research agenda** rather than new primary data. Invited reviews still go through peer review. If you are aiming for a Review Issue, calibrate to that bar, not the empirical-paper bar.
+JOM runs **biannual Review Issues (January and July)**. Entry is by **proposal, June 1–30 in 2026**: at most seven double-spaced pages of text plus five of references, tables and appendices. **Standalone meta-analyses are not considered here**; submit them as regular research papers at any time ([JOM call](https://omt.aom.org/discussion/journal-of-management-call-for-proposals), read 2026-12-28). Invited full papers follow the same masked, developmental review, but referees judge the **organizing framework, search/coding rigor, and the forward research agenda** rather than new primary data; an accepted proposal does not guarantee publication. If you are aiming for a Review Issue, calibrate to that bar, not the empirical-paper bar.
 
 ## JOM is developmental and multi-round
 
@@ -67,7 +67,7 @@ Under JOM's masked, developmental model the **action editor is decisive**. Revie
 - Treating an R&R as a rejection and walking away from a viable path
 - Counting reviewer votes instead of reading the action editor's letter
 - Ignoring the editor's stated priorities while over-investing in a minor reviewer point
-- Submitting a review/meta-analysis to the Review track without the framework-and-agenda the editors expect
+- Submitting a full review without a proposal, a standalone meta-analysis, or a review to the Review track without the framework-and-agenda the editors expect
 
 ## Output format
 

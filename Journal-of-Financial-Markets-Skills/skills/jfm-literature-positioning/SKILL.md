@@ -8,7 +8,7 @@ description: Use when positioning a Journal of Financial Markets (JFM) manuscrip
 ## When to trigger
 
 - The contribution sentence is generic ("we study liquidity and X") and a microstructure reader cannot tell what is new
-- You are not sure whether the closest prior work is in JFM, JF, JFE, RFS, JFQA, or the Journal of Financial and Quantitative Analysis microstructure issues
+- You are not sure whether the closest prior work is in JFM, JF, JFE, RFS, or JFQA
 - A referee wrote "this is incremental to [known microstructure paper]" or "the canonical citation is missing"
 - The theory lineage (Kyle 1985, Glosten-Milgrom 1985, Easley-O'Hara, Amihud-Mendelson) is not anchored
 - The paper risks being read as a worse version of a broad-finance result rather than a sharper microstructure one

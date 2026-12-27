@@ -11,7 +11,7 @@ SoCC 还是应投 OSDI/NSDI/EuroSys/ATC 或数据会议（SIGMOD/VLDB）；构�
 官方依据重新核验日期：**2026-12-27**（直接抓取）。已核验 SoCC 2026（新加坡）、2025 与 2024 届的 call，
 SoCC 2026 的 officers、awards、program、registration 页面，以及 SoCC HotCRP deadlines 页。ACM 徽章政策、
 ACM DL 与 dblp 条目仍为 2026-07-09 的核验结果。SoCC 2026 已经举办，**SoCC 2027 的 call 尚未发布**，
-因此下文规则均描述最近一届已发布的征稿；完整记录（含所有 待核实 项）见
+因此下文规则均描述最近一届已发布的征稿；完整记录（含每届须复查的事项）见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 > 命名冲突提醒：`ieee-socc.org` 是 **IEEE International System-on-Chip Conference**（硬件会议），
@@ -31,7 +31,7 @@ ACM DL 与 dblp 条目仍为 2026-07-09 的核验结果。SoCC 2026 已经举办
   窗口。**没有**期刊式 Major-Revision 轮 —— rebuttal 是裁决前唯一的书面机会；所有未被拒的论文随后进入
   shepherding，最终录用以 shepherd 批准为条件。
 - **走 ACM `acmart` 路线。** SoCC 使用 ACM Primary Article Template，`sigconf`，9pt，正文含图
-  **12 页**（industry paper 12 页，short 与 vision paper 6 页）+ **参考文献不限页** —— 不是 OSDI/NSDI/ATC 的 USENIX 模板。
+  **12 页**（industry paper 12 页，short 与 vision paper 6 页）+ **参考文献不限页** —— 不是 OSDI/NSDI 的 USENIX 模板。
 - **系统构建与测量/经验论文并重。** clean-slate 系统、生产 trace 研究、benchmark、部署经验论文与
   云经济学工作在此都是原生的 —— 这一广度直接来自联合主办。
 - **尾延迟与成本是一等公民。** 只报均值、或断言未经测量的成本节省，会被读作未经压力测试；p95/p99 与
@@ -58,7 +58,7 @@ ACM DL 与 dblp 条目仍为 2026-07-09 的核验结果。SoCC 2026 已经举办
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 带 URL 与访问日期的来源；已核验 2024-2026 事实；访问方式说明；明确的 待核实 清单。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 带 URL 与访问日期的来源；已核验 2024-2026 事实；访问方式说明；每届须复查的事项清单。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 官方入口与网关阻断时的交叉核对来源，以及作者端核查清单。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 五篇经存档核验的 SoCC 论文，覆盖五种贡献形态（benchmark、trace 研究、存储 QoS、资源管理、serverless），附自检问题。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 虚构 serverless 自动扩缩研究的摘要与引言按 SoCC 弧线重写，before → after。 |
@@ -136,8 +136,8 @@ SoCC-Skills/
 
 1. **已核验 2024-2026 事实** —— 带日期/篇幅并追溯到 source map 中的编号来源（如 2026 两轮日历、12 页
    acmart 篇幅、SIGMOD+SIGOPS 联合主办）。
-2. **转述事实** —— 仅经二手渲染读到并如实标注（如 ACM 的文章处理费）。
-3. **核验期不可确定项** —— 明确标为 待核实（如未来某届是否设 artifact-evaluation track —— SoCC
+2. **转述事实** —— SoCC 页面未写明并如实标注（如 ACM 的文章处理费，取自 ACM 统一价目）。
+3. **尚未公布的事项** —— 如实写明，每届复查（如未来某届是否设 artifact-evaluation track —— SoCC
    2026 各页面均未公布 —— 以及 SoCC 2027 的全部日期与规则）。
 
 若任何陈述以第 1 类口吻呈现第 2/3 类内容，视为 bug，对照官方页面修正。

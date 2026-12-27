@@ -12,10 +12,10 @@ Official basis: the **ICCV 2027 Call for Papers and Dates page, checked 2026-12-
 the ICCV 2025 Author Guidelines (re-read the same day), Reviewer Guidelines and **Changes**
 page, the ICCV 2025 OpenReview group, CVF open access, the CVF upcoming-conferences list,
 and the PAMI-TC awards page (2026-07-08). The full trail — sources, access dates, how each
-page was read, reported-only facts, and everything marked 待核实 — is in
+page was read, reported-only facts, and the items not stated or not yet published — is in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
-**Cycle status (2026-12-27):** the **ICCV 2027 call is live** (Hong Kong, October 3–7,
+**Cycle status (2026-12-28):** the **ICCV 2027 call is live** (Hong Kong, October 3–7,
 2027). The **ICCV 2027 Author Guidelines are not**: the page reads "This document is not yet
 available", so the page limit, author kit, anonymity wording and rebuttal format are known
 only for ICCV 2025 and are labelled that way.
@@ -62,7 +62,7 @@ Each is labelled with its edition and traced in the source map:
   June 9 decision comes the July 9 camera-ready, then almost three months this pack tells
   you to spend on artifact release and international travel logistics.
 - **Publication.** CVF open access (free) plus IEEE Xplore (version of record); no
-  author-side fee; chairs rotate per edition. ICCV's best-paper award is the
+  article-processing charge; chairs rotate per edition. ICCV's best-paper award is the
   **Marr Prize** — its lineage (Mask R-CNN 2017, Swin 2021, ControlNet 2023,
   BrickGPT 2025) doubles as a taste signal in the topic-selection skill.
 - **A 2025 novelty:** the **Findings** workshop took technically sound papers
@@ -90,7 +90,7 @@ Each is labelled with its edition and traced in the source map:
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Nineteen sources with access dates, verified vs reported vs 待核实 classification, and the access-method disclosure. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Nineteen sources with access dates, verified vs reported vs unpublished classification, and the access-method disclosure. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces and five author-side verification passes. |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Seven venue-verified ICCV papers as an era time-lapse (SIFT → Mask R-CNN → CycleGAN → Swin → ControlNet → SAM → BrickGPT), with the big-three misattribution guard list. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional 3D-reconstruction paper's first page, before → after, with a transfer checklist. |
@@ -147,8 +147,8 @@ Statements in this pack come in three grades, kept distinguishable everywhere:
    8-page inclusive cap, the 29-paper enforcement outcome, the 24% rate).
 2. **Reported facts** — consistent secondary sources, labeled as reported (the
    263 Highlights, the ~0.56% oral share).
-3. **待核实 items** — phrased as open questions (supplement size caps, 2027
-   registration rules, and everything the ICCV 2027 Author Guidelines will settle).
+3. **Items not stated or not published** — never stated as facts (supplement size caps,
+   2027 registration rules, and everything the ICCV 2027 Author Guidelines will settle).
 
 A skill stating grade-2/3 material as grade-1 is a bug; fix it against the live
 pages.

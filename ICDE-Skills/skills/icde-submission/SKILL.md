@@ -15,7 +15,7 @@ advice; ICDE re-declares its rules on a fresh site each year.
   track**, plus demos/tutorials — route with `icde-topic-selection` before formatting.
 - Pick the **round** consciously. Each ICDE edition takes research papers in **two rounds**
   (ICDE 2027: Round 1 June 11, 2026; Round 2 November 11, 2026; both 5:00 PM Pacific Time,
-  both closed as of 2026-11-24, ICDE 2028 not yet announced). A paper rejected in Round 1 is
+  both closed, ICDE 2028 not yet announced as of 2026-12-28). A paper rejected in Round 1 is
   **not** eligible for Round 2 — it waits a full year, i.e. Round 1 of the next edition. Choose
   the round you can actually be ready for, not the nearest one.
 - Set up **Microsoft CMT** early (ICDE 2027: `cmt3.research.microsoft.com/ICDE2027`): every
@@ -32,8 +32,10 @@ advice; ICDE re-declares its rules on a fresh site each year.
   in the acknowledgments section; AI cannot be an author.
 - ICDE is **single-blind**: author names stay on the paper. Do **not** anonymize author
   identity, self-citations, or the repository — that is a SIGMOD reflex, wrong here.
-- Attach **supplemental material** (code, data, artifacts). Availability is explicitly
-  considered in the evaluation, so an empty supplement is a scored weakness.
+- Provide **supplemental material** (code, data, artifacts) as a URL to an openly accessible
+  file-sharing service such as a public GitHub repo, not a personal page; if there is none,
+  explain why in the form. Availability is explicitly considered in the evaluation, so an empty
+  supplement is a scored weakness.
 - Check the **original-work** rule: no prior publication longer than four double-column pages
   covering the same work, and cite overlapping prior work even below that threshold.
 - If the topic is near the edge of data engineering, use the 1000-character scope explanation
@@ -42,7 +44,8 @@ advice; ICDE re-declares its rules on a fresh site each year.
 ## Blocking risks
 
 - Submitting to a round the paper cannot be ready for, then being locked out of the same
-  edition's second round after a Round 1 reject.
+  edition's second round after a Round 1 reject. (ICDE 2027 lets only Round 1 desk rejects for
+  COI, length, or formatting errors resubmit in Round 2.)
 - Overlength main text or an altered IEEE template.
 - Missing or wrong CMT conflict declarations for any co-author.
 - No supplemental material where the call expects availability evidence.
@@ -52,11 +55,11 @@ advice; ICDE re-declares its rules on a fresh site each year.
 
 | Trigger | Severity at ICDE | Repair window |
 |---|---|---|
-| Overlength main text | Desk reject | None after the deadline |
-| IEEE template tampering | Desk reject or chair flag | None |
-| Missing CMT conflict for a co-author | Integrity flag, possible desk reject | Only before the deadline |
+| Overlength main text | Desk reject | None after the deadline; a Round 1 desk reject may resubmit in Round 2 |
+| IEEE template tampering | Desk reject or chair flag | None after the deadline; same Round 2 exception |
+| Missing CMT conflict for a co-author | Subject to desk reject | Only before the deadline; same Round 2 exception |
 | Empty or unrunnable supplement | Scored weakness | Fixable before the deadline |
-| Round-1 reject re-sent to Round 2 | Administrative reject | None — wait for next edition |
+| Round-1 reject (reviewed or out of scope) re-sent to Round 2 | Administrative reject | None — wait for next edition |
 | Unfalsifiable performance claim | Review-stage damage | Fixable in the writing/experiments pass |
 
 ## Final-week sequence for a systems paper

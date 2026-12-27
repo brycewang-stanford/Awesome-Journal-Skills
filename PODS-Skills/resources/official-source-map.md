@@ -22,8 +22,7 @@ On 2026-12-27 `2026.sigmod.org`, `2027.sigmod.org`, `2028.sigmod.org`, `sigmod.o
 sign-in page answered direct fetches, so rows with that date are first-hand. `dl.acm.org` and
 `www.acm.org` returned HTTP 403, so the PACMMOD table of contents and the ACM policy pages were **not**
 read directly. Rows that still carry only 2026-07-09 come from the original pass, which read
-search-engine renderings because the SIGMOD hosts then returned 403. Facts that could not be pinned
-are labeled **待核实**. **Keep the two tracks apart:** `sigmod.org` pages list SIGMOD rounds and PODS cycles
+search-engine renderings because the SIGMOD hosts then returned 403. The items that were open here were settled on 2026-12-27. **Keep the two tracks apart:** `sigmod.org` pages list SIGMOD rounds and PODS cycles
 side by side, and SIGMOD's rounds, decision categories and one-year embargo are not PODS rules. Do not
 confuse this PODS with **PODC** (the ACM Symposium on Principles of *Distributed* Computing) — a
 different venue; no fact here derives from it.
@@ -50,6 +49,8 @@ different venue; no fact here derives from it.
 | 16 | https://2027.sigmod.org/calls_papers_sigmod_research.shtml | SIGMOD (not PODS) research call, read to separate the two: accept/reject/revision categories, one-year embargo on rejected papers, and ACM's 2027 open-access charge of $500 (ACM/SIG members) or $750 (non-members) for authors outside ACM Open | 2026-12-27 |
 | 17 | https://easychair.org/conferences/?conf=pods2028 | PODS 2028 EasyChair sign-in page, open for new submissions | 2026-12-27 |
 | 18 | https://2028.sigmod.org/calls/sigmod-research/ | SIGMOD (not PODS) 2028 research call, read because it restates two ACM-wide policies: authors outside ACM Open pay an article processing charge (no 2028 rate given), and AI used to conduct research must be described in the methods section | 2026-12-27 |
+| 19 | https://2022.sigmod.org/calls_papers_pods_research.shtml | PODS 2022 research call: "For the first time PODS will apply a double-blind reviewing process" | 2026-12-27 |
+| 20 | https://www.sigmod.org/acm-open-sigmod/ | SIGMOD's ACM Open page, covering SIGMOD and PODS: 2026 subsidised charge $250 (ACM/SIG members) / $350 (non-members), list price $700 / $1,000; Financial Hardship Waivers through the SIGMOD ACM Open Committee; no 2028 rate | 2026-12-27 |
 
 ## Verified 2026-2028 facts used in skills
 
@@ -91,7 +92,7 @@ different venue; no fact here derives from it.
   still post drafts on the web and give talks. A list of potential conflicts of interest is provided at
   submission (source 12). All three calls say
   "double-blind"; the 2026 one also says "lightweight double-anonymous" and the 2027 one
-  "double-anonymous". The first double-anonymous edition is **待核实**.
+  "double-anonymous". PODS 2022 was the first double-blind edition (source 19).
 - **Each cycle has a rebuttal phase of four calendar days, an initial notification, a revision
   submission two weeks later, and a final notification** (sources 1, 4, 12). The PODS calls state no
   length limit for the rebuttal, no minor/major split, and no shepherd.
@@ -135,8 +136,9 @@ PODS has **no standing editor-in-chief**; the rotating leadership is the per-edi
 and General Chair. PACMMOD is an open-access ACM journal. The PODS calls say nothing about an article
 processing charge. The co-located SIGMOD 2028 call says authors outside ACM Open institutions must pay
 one unless ACM grants a waiver, but gives no rate (source 18); the SIGMOD 2027 call quotes ACM's 2027
-rates, $500 members and $750 non-members (source 16). PODS authors outside ACM Open should ask the
-proceedings chair what applies and at what rate for 2028 (待核实).
+rates, $500 members and $750 non-members (source 16). SIGMOD's ACM Open page, which covers PODS, gives only the 2026 rates and
+describes financial hardship waivers (source 20). No page read on 2026-12-27 states a 2028 rate, so
+PODS authors outside ACM Open should ask the proceedings chair.
 
 ## Still cycle-volatile (verify every year)
 
@@ -144,7 +146,8 @@ proceedings chair what applies and at what rate for 2028 (待核实).
 - The exact page budget and which `acmart` variant the current call requires.
 - What a revision invitation asks for, and any cross-cycle resubmission rule.
 - What author-identifying material is barred.
-- The PODS 2028 PC roster (not announced on 2026-12-27) and the APC rate for 2028 papers (**待核实**).
+- The PODS 2028 PC roster ("will be announced soon" on 2026-12-27) and the APC rate for 2028 papers (not
+  published on 2026-12-27): recheck each cycle.
 
 ## Machine-readable submission rules
 
@@ -170,7 +173,7 @@ python3 tools/venue_rules.py --check fails if the two disagree.
     "required_statements": {"value": null, "note": "the PODS 2028 call requires no named statement inside the manuscript (read 2026-12-27)"},
     "abstract_words_max": {"value": null, "note": "not stated in the PODS 2028 call (read 2026-12-27)"},
     "reference_style": {"value": null, "note": "not stated in the PODS 2028 call beyond the acmart class (read 2026-12-27)"},
-    "apc": {"value": null, "note": "not stated in the PODS 2028 call (read 2026-12-27)"},
+    "apc": {"value": null, "note": "not stated in the PODS 2028 call, and no 2028 rate on https://www.sigmod.org/acm-open-sigmod/ (both read 2026-12-27)"},
     "data_code_policy": {"value": null, "note": "the PODS 2028 call states no artifact or data policy (read 2026-12-27)"}
   }
 }

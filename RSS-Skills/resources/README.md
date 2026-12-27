@@ -9,7 +9,7 @@ reproducibility adapter for the computational side of a robotics submission.
 
 | Resource | Use it to... |
 | --- | --- |
-| [`official-source-map.md`](official-source-map.md) | Trace every venue fact in the pack to a URL with an access date, see the 403-gateway access-method note, and read the explicit 待核实 list. |
+| [`official-source-map.md`](official-source-map.md) | Trace every venue fact in the pack to a URL with an access date, see the 403-gateway access-method note, and read the recheck list. |
 | [`exemplars/library.md`](exemplars/library.md) | Position against five proceedings-verified RSS papers (2005-2023), four of them Test of Time recipients, each with a self-check question. |
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | Watch a fictional bimanual-manipulation demo write-up become an RSS-shaped scientific claim, before → after. |
 | [`external_tools.md`](external_tools.md) | Open the live official surfaces and run the five author-side verification passes. |

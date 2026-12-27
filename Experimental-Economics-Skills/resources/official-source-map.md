@@ -13,6 +13,7 @@ All Cambridge pages below were opened directly on 2026-12-27 (plain HTTP request
 | https://www.cambridge.org/core/journals/experimental-economics | Journal home; aims; five editors; "Submit manuscript" link to Editorial Manager |
 | https://www.cambridge.org/core/journals/experimental-economics/information/about-this-journal | Scope, no-deception and incentive conditions, instructions at submission, approval by two editors, ownership |
 | https://www.cambridge.org/core/journals/experimental-economics/information/about-this-journal/editorial-board | Editors, Data Editor, advisory editors |
+| https://www.cambridge.org/core/journals/experimental-economics/information/author-instructions | Article types (opened directly 2026-12-28) |
 | https://www.cambridge.org/core/journals/experimental-economics/information/author-instructions/preparing-your-materials | Abstract, keywords, title page, declarations, file formats, references, preprints, AI policy |
 | https://www.cambridge.org/core/journals/experimental-economics/information/author-instructions/submitting-your-materials | Editorial Manager; ORCID requirement |
 | https://www.cambridge.org/core/journals/experimental-economics/information/author-instructions/fees-and-pricing | Article processing charge |
@@ -25,6 +26,7 @@ All Cambridge pages below were opened directly on 2026-12-27 (plain HTTP request
 ## Verified facts (2026-12-27)
 
 - **Scope:** laboratory and field experiments in any area of economics and related fields (accounting, finance, political science, psychology of decision making); theory and econometrics motivated by experimental data; methodology papers; replications of controversial findings.
+- **Article types** (author-instructions page, read 2026-12-28): Original Paper, Registered Report, Special Issue Submission, Experimental Tools.
 - **Entry conditions:** "we only consider studies that do not employ deception of participants and in which participants are incentivized."
 - **Instructions:** authors must submit the instructions participants received **at the time of submission**. Separate data appendices are expected and are attached to the article on publication.
 - **Editors:** David Huffman (Cornell), Friederike Mengel (Essex), Andreas Ortmann (UNSW), **Victoria Prowse (Purdue)**, Arno Riedl (Maastricht). **Data Editor:** Steven Tucker (Waikato). Marta Serra-Garcia, listed on 2026-06-22, no longer appears; Jordi Brandts, Timothy Cason, David Cooper, Lata Gangadharan and Charles Noussair are advisory editors, not editors.
@@ -39,7 +41,7 @@ All Cambridge pages below were opened directly on 2026-12-27 (plain HTTP request
 - **AI:** cannot be an author. Use that generates text or images (translation included) or analyses data must be declared, with tool, version, dates and a description; minimal non-generative use (spelling, brief phrases, formatting) is exempt.
 - **Preprints:** posting on a personal website, institutional repository or preprint archive is not prior publication.
 - **Open access:** fully open access; authors may choose any of the six Creative Commons licences (the earlier entry in this map said CC BY only).
-- **APC: the fees page gives two sets of figures.** Its rate table lists **USD 3,655 / GBP 2,610**, member rate **USD 2,925 / GBP 2,090** (additional taxes may apply); a sentence below the table says USD 3,450 for ESA non-members and USD 2,760 for ESA members. The page does not say which is current, so budget for the higher table figures and confirm with Cambridge. The APC is covered by institutional agreements, the Cambridge Open Equity Initiative or Research4Life where they apply, and waived in full for authors with no dedicated APC funding.
+- **APC: the fees page gives two sets of figures (read again 2026-12-28, unchanged).** Its rate table lists **USD 3,655 / GBP 2,610**, member rate **USD 2,925 / GBP 2,090** (additional taxes may apply); a sentence below the table says USD 3,450 for ESA non-members and USD 2,760 for ESA members. The page does not say which is current, so budget for the higher table figures and confirm with Cambridge. The APC is covered by institutional agreements, the Cambridge Open Equity Initiative or Research4Life where they apply, and waived in full for authors with no dedicated APC funding.
 
 ## Looked for and not stated
 
@@ -48,7 +50,7 @@ All Cambridge pages below were opened directly on 2026-12-27 (plain HTTP request
 ## Unverified / volatile items
 
 - Sibling boundary (JEBO, Games and Economic Behavior, Management Science, Journal of Risk and Uncertainty): inferred from journal scope and local repository taxonomy.
-- Exemplar articles must be verified in the official archive or DOI page before being cited as real examples.
+- Exemplar articles in `exemplars/library.md` were compared with the DOI records Cambridge deposits with Crossref (2026-12-28). Treat any new one the same way.
 
 ## Machine-readable submission rules
 

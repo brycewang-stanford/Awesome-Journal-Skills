@@ -70,11 +70,11 @@ verify volatile process specifics on the official AEA pages.
 - **Impulse-response figures** with stated confidence bands, labeled horizon axes, and a zero line; sign-restricted responses shown as a set / median-target.
 - **Model-fit overlays** (data vs. simulated moments; targeted + untargeted) for quantitative papers.
 - Tables report the **macro quantity** (multiplier, peak response, welfare cost) with its SE/band; the AEA style guide says not to use significance asterisks, so the SE/band carries the inference.
-- Vector output (`.eps`/`.pdf`); legible after two-column AEA typesetting; no chartjunk.
+- Vector output (`.eps`/`.pdf`); legible after AEA typesetting; no chartjunk.
 
 ## 5. Writing & references
-- Reference managers: Zotero, BibTeX/BibLaTeX. AEA applies its house style at copyediting; keep references complete and consistent.
-- Typesetting: LaTeX (TeX Live / MacTeX / Overleaf); AEA provides a LaTeX template for accepted papers.
+- Reference managers: Zotero, BibTeX/BibLaTeX. The AEJ: Macro style guide is required for accepted articles and optional at submission; keep references complete and consistent.
+- Typesetting: LaTeX (TeX Live / MacTeX / Overleaf); AEA Templates are optional; if used at submission, use them in "review mode".
 
 ## 6. Process & portal (verify on the official AEA pages)
 | Item | Note |

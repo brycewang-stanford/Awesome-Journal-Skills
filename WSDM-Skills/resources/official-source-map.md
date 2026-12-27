@@ -1,9 +1,10 @@
 # Official Source Map - WSDM
 
-Access date: 2026-07-08 (original build). WSDM 2027 site, WSDM 2026 and 2025 calls
-**re-verified 2026-12-27** by direct fetch (HTTP 200) of the pages listed below.
+Access date: 2026-07-08 (original build). WSDM 2027 site, WSDM 2026 and 2025 calls re-read
+2026-12-27; the open items were **re-verified 2026-12-28** by direct fetch (HTTP 200) of the
+WSDM 2027 pages listed below.
 
-**Edition status, checked 2026-12-27.** The newest published calls are those of **WSDM 2027**
+**Edition status, checked 2026-12-28.** The newest published calls are those of **WSDM 2027**
 (20th edition, Cordis, Hong Kong, February 15-19, 2027). All its paper deadlines have passed.
 The series page still carries only a "Call for Proposals: WSDM 2028 in the Americas", and
 https://www.wsdm-conference.org/2028/ returns HTTP 404: there is no WSDM 2028 venue, date or
@@ -18,7 +19,8 @@ the conference site before giving any deadline-sensitive advice.
 **Access-method note.** On 2026-07-08 the official domains were blocked by the verification
 gateway and read through search renderings. On 2026-12-27 every `wsdm-conference.org` page
 below was read directly. `acm.org` returned HTTP 403, so the ACM authorship / generative-AI
-policy text itself was **not** read; proceedings DOIs were confirmed through Crossref.
+policy (source I) was read on 2026-12-28 in an Internet Archive capture of 2026-11-11;
+proceedings DOIs were confirmed through Crossref.
 
 ## WSDM 2027 sources (current edition)
 
@@ -28,10 +30,12 @@ policy text itself was **not** read; proceedings DOIs were confirmed through Cro
 | B | https://www.wsdm-conference.org/2027/cfsp.html | Short-paper call: dates, 4-page rule, separate 10-paper cap, same blinding and ethics rules. | 2026-12-27, direct |
 | C | https://www.wsdm-conference.org/2027/registration.html | Author registration deadline, fees, paper-coverage rules, in-person policy, refund policy. | 2026-12-27, direct |
 | D | https://www.wsdm-conference.org/2027/cfdemo.html | Demonstrations: 4 pages including references, single-blind, October 15, 2026. | 2026-12-27, direct |
-| E | https://www.wsdm-conference.org/2027/cfdc.html | Doctoral Consortium: 3-page statement, single-blind, November 12, 2026; the page also quotes the ACM rule that generative-AI use is permitted but must be fully disclosed. | 2026-12-27, direct |
+| E | https://www.wsdm-conference.org/2027/cfdc.html | Doctoral Consortium: 3-page statement, single-blind, November 12, 2026; the page also quotes an older ACM wording that generative-AI use is permitted but must be fully disclosed; it stands as this page's own instruction, though the ACM policy has changed (source I). | 2026-12-27, direct |
 | F | https://www.wsdm-conference.org/2027/cfidt.html and https://www.wsdm-conference.org/2027/cfp.html | Industry Day talks (2 pages, October 30, 2026; two themes) and WSDM Day presentations (2-page abstract, November 30, 2026). | 2026-12-27, direct |
 | G | https://www.wsdm-conference.org/2027/organizers.html | General Chairs Xiao Huang, Hongxia Yang, Yang Song; Program Chairs Xia Hu, James Caverlee, Yi Chang; Associate Program Chairs Raymond Wong, Ninghao Liu, Jing Shao. | 2026-12-27, direct |
-| H | https://www.wsdm-conference.org/ | Series page: past editions, WSDM 2027, call for proposals to host WSDM 2028 in the Americas. | 2026-12-27, direct |
+| H | https://www.wsdm-conference.org/ | Series page: past editions, WSDM 2027, call for proposals to host WSDM 2028 in the Americas. | 2026-12-28, direct |
+| I | https://web.archive.org/web/20261111060031/https://www.acm.org/publications/policies/new-acm-policy-on-authorship | ACM Policy on Authorship, "Updated on May 14, 2026": when AI use must be described, author accountability, ORCID. | 2026-12-28, Internet Archive capture of 2026-11-11 (acm.org HTTP 403) |
+| J | https://www.wsdm-conference.org/2027/program-overview.html | Tentative WSDM 2027 programme. | 2026-12-28, direct |
 
 ## Prior-edition and series sources
 
@@ -67,7 +71,9 @@ policy text itself was **not** read; proceedings DOIs were confirmed through Cro
   was the 2026 system (sources A, 2).
 - **Blinding:** the call's words are "a combination of single-blind reviewing and double-blind
   reviewing": double-blind to PC and senior PC members; authorship metadata visible to Associate
-  Chairs. Revealing authorship means rejection without review (source A).
+  Chairs. Revealing authorship means rejection without review (source A). Naming companies or
+  organizations that provided datasets, hosted experiments, or deployed solutions is acceptable;
+  reviewers are told it does not imply affiliation (source A, re-read 2026-12-28).
 - **Review:** at least three PC members and a senior PC member per paper (sources A, B). Neither
   2027 call mentions a rebuttal or author-response phase.
 - **Preprints:** earlier versions or code on arXiv or GitHub are allowed, but the submission must
@@ -79,8 +85,12 @@ policy text itself was **not** read; proceedings DOIs were confirmed through Cro
 - **Ethics:** manuscripts "should include" a section on ethical implications and possible negative
   societal impact (source A).
 - **AI:** the call points to ACM's authorship policy, "recently updated to govern the use of
-  generative AI tools" (source A); the Doctoral Consortium page quotes it as permitting such tools
-  if use is fully disclosed, for example in the acknowledgements (source E).
+  generative AI tools" (source A). That policy, updated May 14, 2026 (source I), asks for a detailed
+  description in the methods section when AI was used to conduct the research (design, data,
+  experiments, code, analysis, figures) and no longer requires disclosure of AI used only to assist
+  with writing. Authors must be identifiable human beings, so AI tools cannot be authors; authors
+  answer for all content. The Doctoral Consortium page still asks for AI use to be "fully disclosed",
+  for example in the acknowledgements (source E); do so in a consortium submission.
 - **Registration:** at least one author per Main or Findings paper had to register by December 17,
   2026, before the early-bird date. A paper needs a 3-Day or 5-Day Member or Non-member
   registration held by one of its authors; student and complimentary registrations cover no
@@ -111,17 +121,23 @@ policy text itself was **not** read; proceedings DOIs were confirmed through Cro
   Yang & Leskovec WSDM 2013; Joachims et al. WSDM 2017; Tang & Wang WSDM 2018;
   Chen et al. WSDM 2019 - each pinned to an ACM DL DOI and dblp record.
 
-## Still open (待核实)
+## Former open items — state on 2026-12-28
 
-- WSDM 2027 full-paper camera-ready date and production instructions ("TBD" on the call); the 2026
-  chain (source 4) is the latest published one.
-- The full ACM authorship / generative-AI policy text (acm.org HTTP 403).
-- Acceptance statistics for WSDM 2026 and 2027, and the size of the Findings track.
-- "Traditionally single-track" is not repeated on the 2027 pages read; confirm the format on the
-  final program before relying on it.
-- Any formal artifact-evaluation or badging process: none is mentioned in the 2027 calls.
-- WSDM 2028: only a call for hosting proposals exists.
-- Settled 2026-12-27 (were 待核实): 2027 deadlines, page budget, platform and chairs; the 2026
+- **WSDM 2027 full-paper camera-ready** date and production instructions: still "TBD" on the call
+  (source A); the 2026 chain (source 4) is the latest published one. Recheck each cycle.
+- **ACM authorship / generative-AI policy**: read (source I); see "AI" above.
+- **Acceptance statistics**: the pages read state no rate for 2026 or 2027 and no size for the
+  Findings track. The official 2026 list (https://wsdm-conference.org/2026/index.php/accepted-papers/,
+  read 2026-12-28) names 103 full and 47 short papers, our count, without a submission total.
+  Recheck each cycle.
+- **Single track**: the tentative 2027 programme (source J) lists nine paper-presentation sessions
+  on February 16-18, none of them parallel to another; poster sessions overlap them, and
+  tutorials, workshops, demos and Industry Day run in parallel on February 15 and 19.
+- **Artifact evaluation or badging**: neither 2027 call mentions an artifact track, a badge or a
+  reproducibility checklist; the full-paper call only encourages sharing results, data and code.
+  Recheck each cycle.
+- **WSDM 2028**: only a call for hosting proposals exists. Recheck each cycle.
+- Settled 2026-12-27: 2027 deadlines, page budget, platform and chairs; the 2026
   notification date and final short-paper dates; the short-paper page cap; the author cap for long
   papers; registration, presence and APC rules; the 2026 camera-ready allowance and deadline.
 
@@ -134,7 +150,7 @@ python3 tools/venue_rules.py --check fails if the two disagree.
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "WSDM 2027",
-  "verified": "2026-12-27",
+  "verified": "2026-12-28",
   "rules": {
     "main_text_pages_max": {"value": 9, "source": "https://www.wsdm-conference.org/2027/cffp.html", "note": "WSDM 2027 full paper: diagrams, tables and appendices count; references and the ethical-considerations section do not. Short papers: 4 pages on the same count"},
     "page_limit_includes_references": {"value": false, "source": "https://www.wsdm-conference.org/2027/cffp.html", "note": "appendices ARE counted"},
@@ -144,8 +160,8 @@ python3 tools/venue_rules.py --check fails if the two disagree.
     "language": {"value": "English", "source": "https://www.wsdm-conference.org/2027/cffp.html"},
     "portal": {"value": "Microsoft CMT (WSDM2027)", "source": "https://www.wsdm-conference.org/2027/cffp.html"},
     "required_statements": {"value": ["ethics_approval"], "source": "https://www.wsdm-conference.org/2027/cffp.html", "note": "this is an 'Ethical Considerations' section, not an IRB statement: manuscripts 'should include' it, covering possible negative societal impact; placed before the references, uncounted"},
-    "conditional_statements": {"value": ["ai_use_disclosure"], "source": "https://www.wsdm-conference.org/2027/cfdc.html", "note": "generative-AI use must be fully disclosed under ACM's authorship policy, as quoted on the Doctoral Consortium page; the full-paper call links the same policy (policy page itself not readable on 2026-12-27)"},
-    "llm_policy": {"value": "ACM authorship policy applies: generative-AI tools permitted if use is fully disclosed", "source": "https://www.wsdm-conference.org/2027/cfdc.html"},
+    "conditional_statements": {"value": ["ai_use_disclosure"], "source": "https://web.archive.org/web/20261111060031/https://www.acm.org/publications/policies/new-acm-policy-on-authorship", "note": "only when AI was used to conduct the research: describe it in the methods section (ACM policy updated 2026-05-14, linked from the full-paper call; read in an archive capture)"},
+    "llm_policy": {"value": "ACM authorship policy applies: AI used to conduct research is described in the methods section; AI used only to assist writing needs no disclosure; AI cannot be an author", "source": "https://web.archive.org/web/20261111060031/https://www.acm.org/publications/policies/new-acm-policy-on-authorship"},
     "supplement_policy": {"value": "no supplementary upload described; external repositories may be cited if strictly anonymous, read at reviewers' discretion", "source": "https://www.wsdm-conference.org/2027/cffp.html"},
     "preprint_policy": {"value": "earlier arXiv/GitHub versions allowed; the submission must not be explicitly associated with them", "source": "https://www.wsdm-conference.org/2027/cffp.html"},
     "data_code_policy": {"value": "sharing results, data and code encouraged; anonymized repository optional", "source": "https://www.wsdm-conference.org/2027/cffp.html"},

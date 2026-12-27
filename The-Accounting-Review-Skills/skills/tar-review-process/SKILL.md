@@ -19,10 +19,10 @@ area-editors:
 
 - A single **Senior Editor** oversees the whole process — **Mohan Venkatachalam (Duke, Fuqua),
   sitting Senior Editor since June 2026** (succeeding Kathryn Kadous, Emory; verify the current masthead).
-- Named **Lead Editors** (e.g., Brian Mittendorf, Edward L. Maydew, Kristina M. Rennekamp, Paul
+- Named **Lead Editors** (Brian Mittendorf, Edward L. Maydew, Kristina M. Rennekamp, Paul
   Hribar) share Senior-Editor responsibilities: assigning editors, issuing decision letters, handling
   **desk rejections** and **appeals**.
-- A bench of roughly two dozen standing **Editors** handle manuscripts in their areas (roster 待核实).
+- A bench of roughly two dozen standing **Editors** handle manuscripts in their areas (see the masthead for the current roster).
 - **Ad hoc Editors** are appointed for specialized topics/methods a manuscript requires.
 
 A submission may be **desk-rejected** by a Lead Editor before review if fit or contribution is
@@ -45,8 +45,8 @@ Financial Reporting uses single-blind review; TAR is double-blind.)
 ## Integrity & post-publication rules to know
 
 - **Plagiarism screening** and **anonymity** apply throughout; do not contact reviewers or de-anonymize.
-- **Data authenticity** is enforced — be ready to provide the data description and processing code if
-  the editor or reviewers ask (see `tar-data-analysis`).
+- **Data authenticity** is enforced — the Data Description Disclosures list and all code are due at
+  conditional acceptance (from July 1, 2026; see `tar-data-analysis`).
 - **Expression of Concern:** AAA may issue one if an institutional research-integrity investigation
   **exceeds 180 days** — a formalized post-publication integrity step worth understanding before any
   question arises.
@@ -63,7 +63,7 @@ Financial Reporting uses single-blind review; TAR is double-blind.)
 - [ ] You read the **editor's** letter before the individual reviews
 - [ ] Decision-critical vs. discretionary comments are separated
 - [ ] Anonymity is preserved (no reviewer contact, no de-anonymization)
-- [ ] The data-authenticity/code package is ready if requested
+- [ ] The data-authenticity/code package is on track for conditional acceptance
 - [ ] You understand the integrity rules (screening, Expression of Concern at 180 days)
 
 ## Anti-patterns

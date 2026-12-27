@@ -1,6 +1,6 @@
 ---
 name: edbt-submission
-description: Use when auditing an EDBT research-track submission for Microsoft CMT readiness, covering the cycle choice, the paper shape (Regular / Experiments-&-Analysis / Vision), the host A4 LaTeX template and per-shape page budget, the 12-month resubmission ban, the required Artifacts section, and desk-reject triage before the cycle deadline.
+description: Use when auditing an EDBT research-track submission for Microsoft CMT readiness, covering the cycle choice, the paper shape (Regular / short / Experiments-&-Analysis / Vision), the host A4 LaTeX template and per-shape page budget, the 12-month resubmission ban, the required Artifacts section, and desk-reject triage before the cycle deadline.
 ---
 
 # EDBT Submission

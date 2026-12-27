@@ -77,7 +77,7 @@ S&P reviewers accept withheld material when the reasoning is specific:
 ## What this venue does not require
 
 Keep effort calibrated: S&P has no submission-time reproducibility checklist
-in the verified 2026/2027 materials (待核实 each cycle), artifact evaluation
+in the 2027 CFP (read 2026-12-27; recheck each cycle), artifact evaluation
 is post-acceptance and optional, and appendices are explicitly not
 guaranteed reader attention. The reproducibility work above is therefore
 aimed at three audiences in order: your own rebuttal, the shepherd, and the

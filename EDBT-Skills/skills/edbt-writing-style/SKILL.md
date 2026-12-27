@@ -1,6 +1,6 @@
 ---
 name: edbt-writing-style
-description: Use when revising an EDBT paper for a data-management contribution on the first page, a reproducibly described mechanism, an evaluation that survives a database-systems reviewer, honest scope, and disciplined use of the per-shape page budget (Regular / Experiments-&-Analysis / Vision) in the OpenProceedings template.
+description: Use when revising an EDBT paper for a data-management contribution on the first page, a reproducibly described mechanism, an evaluation that survives a database-systems reviewer, honest scope, and disciplined use of the per-shape page budget (Regular / short / Experiments-&-Analysis / Vision) in the OpenProceedings template.
 ---
 
 # EDBT Writing Style
@@ -82,7 +82,7 @@ it do, on what workloads, versus what baseline, and what does it cost?" from the
 
 ```text
 [Writing diagnosis] clear / under-motivated / over-claimed / evidence-mismatched / over-scoped
-[Shape] Regular / Experiments-&-Analysis / Vision — budget respected?
+[Shape] Regular / short / Experiments-&-Analysis / Vision — budget respected?
 [First-page fix] <new framing leading with the data-management contribution>
 [Claim audit] <claim -> workload/baseline/scale -> where answered -> proportional? yes/no>
 [Scope fix] <where-it-helps / neutral / cost / failure, placed by the result>

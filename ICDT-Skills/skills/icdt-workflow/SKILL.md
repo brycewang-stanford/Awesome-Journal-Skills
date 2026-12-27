@@ -22,7 +22,8 @@ Cycle 2:  abstracts 3 Sep 2026 -> papers 10 Sep 2026 -> rebuttal 3-7 Nov 2026 ->
 Event:    EDBT/ICDT 2027, Lille, France, 6-9 April 2027 (ICDT sessions 6-8 April per the CfP)
 ```
 
-As of 2026-12-27, **both ICDT 2027 cycles are closed and no ICDT 2028 call was found** (**待核实**).
+As of 2026-12-27, **both ICDT 2027 cycles are closed and no ICDT 2028 call is published**
+(the EDBT Association's list ends with Lille 2027).
 Reconfirm every date against the next published call before you commit — the dates shift per
 edition.
 

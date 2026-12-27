@@ -11,7 +11,7 @@ April 1, 2027) and April 7, 2027 (Round 2 → Issue OOPSLA2, no earlier than
 October 1, 2027), with all outcomes presented in person at SPLASH 2027
 (Prague, October 10–15, 2027). Planning an OOPSLA campaign is therefore a
 routing problem over rounds and revision outcomes, not a countdown to a
-single deadline. As of 2026-11-24 Round 1 has closed (author response
+single deadline. As of 2026-12-28 Round 1 has closed (author response
 December 1–5, 2026; notification December 18, 2026; revisions due January
 22, 2027) and the next open door is **Round 2, April 7, 2027** (author
 response June 15–19, notification July 2, revisions July 30, final
@@ -76,8 +76,8 @@ outcome letter, then re-plan against the actual expectation list.
 
 Camera-ready reconciliation (`oopsla-camera-ready`) → artifact kick-the-tires
 and badges (`oopsla-artifact-evaluation`) → Zenodo DOI into the final
-statement → issue publication → SPLASH registration, talk, and optional
-poster. The talk lands months after OOPSLA1 publication — plan it as a
+statement → issue publication → SPLASH registration, talk, and a
+poster if a call opens. The talk lands months after OOPSLA1 publication — plan it as a
 presentation of known work, and budget travel to the SPLASH city early.
 
 ## Output format

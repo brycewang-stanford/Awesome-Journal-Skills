@@ -14,7 +14,7 @@ empirical-methods hub and is linked below.
 | [reviewer-objection-checklist](shared/empirical-methods/reviewer-objection-checklist.md) | The objections referees actually raise, by identification strategy (DiD / IV / RDD / DML / matching / mechanism), each with its preemption. Stress-test the design before drafting. |
 | [reporting-standards](shared/empirical-methods/reporting-standards.md) | Modern inference + reporting table stakes: SE clustering, weak-IV diagnostics, multiple-testing, DiD/RDD reporting, reproducibility. |
 | [execution-with-mcp](shared/empirical-methods/execution-with-mcp.md) | **Guidance → a fitted, audited result.** Maps each design family / reviewer objection to the concrete StatsPAI / Stata MCP tools in this environment, so this pack's empirical skills *run* the modern DiD / weak-IV-robust CI / multiple-testing correction and report the number. |
-| [`official-source-map.md`](official-source-map.md) | Venue-specific facts (word/abstract caps, double-blind, Evidence for Practice, TOP transparency, portal, editors) with sourcing discipline and 待核实 markers. |
+| [`official-source-map.md`](official-source-map.md) | Venue-specific facts (word/abstract caps, double-blind, Evidence for Practice, TOP transparency, portal, editors) with access dates and a list of items not verified. |
 | [`external_tools.md`](external_tools.md) | PA data sources (FedScope / FEVS / Census of Governments / WGI / QoG) and R / Stata / Python + qualitative/CAQDAS tooling. |
 
 ## How to use

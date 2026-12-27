@@ -15,8 +15,9 @@ June 30). A short turnaround, so plan it as part of submission, not an afterthou
 
 - Convert the anonymous submission to the public version: restore the author block, affiliations,
   acknowledgements, funding, and any code/data links stripped for double-anonymous review.
-- Apply the current final-page rules and confirm whether references and any content still fit the budget
-  once the author block and acknowledgements are added back.
+- Apply the current final-page rules. For IROS 2026 the final upload kept the **8-page US-letter cap**
+  ([registration page](https://2026.ieee-iros.org/attend/registration/), read 2026-12-28), references and
+  appendices included, so the restored author block and acknowledgements must fit inside it.
 - Integrate the **meta-review's requested changes** without expanding the contribution beyond what was
   reviewed.
 - Run the paper through **IEEE PDF-eXpress** (or the cycle's equivalent) for Xplore compliance, and file
@@ -34,7 +35,7 @@ June 30). A short turnaround, so plan it as part of submission, not an afterthou
 
 - Restore the author list exactly as entered in PaperPlaza metadata; a mismatch between the metadata and
   the camera-ready authorship creates a real dispute vector on the Xplore record.
-- Rewrite third-person self-citations ("the XYZ rover [9]") back into natural first-person form where it
+- Restore hidden robot names and rewrite neutral self-citations ("a previously reported rover [9]") back into natural first-person form where it
   improves clarity.
 - Replace anonymized figure and video footage with the real, identified versions if you kept scenery
   blurred for review — and re-check that nothing embarrassing was left cropped.

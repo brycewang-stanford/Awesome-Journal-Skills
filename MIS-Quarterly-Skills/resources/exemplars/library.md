@@ -13,8 +13,8 @@
 >
 > **Use principle (zero hallucination):** this file gives **design and positioning guidance only**. It
 > does not reproduce or invent coefficients, scale loadings, or specific findings — read the original on
-> `misq.umn.edu` / `aisel.aisnet.org/misq` before citing any number. For MISQ-specific scope, limits, and
-> a "do-not-misattribute" list, see [`../official-source-map.md`](../official-source-map.md).
+> `misq.umn.edu` / `aisel.aisnet.org/misq` before citing any number. For MISQ-specific scope and limits,
+> see [`../official-source-map.md`](../official-source-map.md).
 
 ---
 

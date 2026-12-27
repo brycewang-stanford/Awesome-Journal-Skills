@@ -7,8 +7,8 @@ description: Use when planning an ACM CCS project timeline across the two HotCRP
 
 Use this as the project-management skill for a CCS submission. CCS is a conference, not a
 journal: it has no editor-in-chief. Since 2026 ACM publishes the proceedings open access, so
-authors outside ACM Open institutions may pay an APC (the 2027 amount is not published yet; 2026
-was USD 250 ACM/SIG members, 350 non-members). The rotating leadership is the per-edition General
+authors outside ACM Open institutions may pay an APC (the CCS call gives no amount;
+EuroSys 2027 quotes ACM's 2027 rate as USD 500 ACM/SIG members, 750 non-members; 2026 was 250 / 350). The rotating leadership is the per-edition General
 Chairs and Program Chairs (CCS 2027: General Chairs Meikang Qiu, Brendan Saltaformaggio and Saman
 Zonouz; Program Chairs Lorenzo Cavallaro and Zhiqiang Lin, confirmed 2026-12-27 on the
 organizing-committee page). Check every date below against the current call and work backward.

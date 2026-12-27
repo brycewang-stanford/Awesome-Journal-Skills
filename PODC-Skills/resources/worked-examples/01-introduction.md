@@ -120,8 +120,8 @@ Mapped to the skill checklists:
 - **Optional simulation stays optional** — no scaling plot masquerades as the result; if included at
   all, it would illustrate the constant, not establish agreement (`podc-experiments`,
   `podc-reproducibility`).
-- **10-page discipline anticipated** — the first-page arc makes the merits case reviewers must see
-  within the first 10 pages, and full proofs are routed to the appendix/full version
+- **Page discipline anticipated** — the first-page arc makes the importance case that PODC 2027 wants
+  within the first couple of pages, and long proofs are routed to the appendix/full version
   (`podc-supplementary`).
 
 > Next: see [`../exemplars/library.md`](../exemplars/library.md) for **real, web-verified PODC

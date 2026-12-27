@@ -1,6 +1,6 @@
 ---
 name: jegeo-rebuttal
-description: Use when a Journal of Economic Geography (JEG) decision letter arrives and you must plan a revision and response that satisfies a cross-disciplinary referee pair. Structures the rebuttal; it does not invent results or concede the core claim.
+description: Use when a Journal of Economic Geography (JEG) decision letter arrives and you must plan a revision and response that satisfies referees who may come from both disciplines. Structures the rebuttal; it does not invent results or concede the core claim.
 ---
 
 # Rebuttal Strategy (jegeo-rebuttal)

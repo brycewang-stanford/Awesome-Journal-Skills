@@ -91,8 +91,9 @@ Day 5: metadata form; abstract matches PDF; submit and archive everything
   embedding forced rather than patching the PDF.
 - Title case mismatch between the form and the PDF, or LaTeX math left in
   the plain-text abstract field.
-- Author list drift: an author added or reordered after review needs chair
-  approval, not a silent metadata edit.
+- Author list drift: the list and order close at the ARR submission deadline, and
+  ACL 2027 allows no additions or deletions at commitment. Never edit the metadata
+  silently; take any later correction to the publication chairs.
 - Limitations section deleted "for space" — it is still required and still
   free; removing it can bounce the paper at publication checks.
 - Non-resolving artifact URLs: the Anthology page will outlive your lab

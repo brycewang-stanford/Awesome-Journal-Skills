@@ -1,6 +1,6 @@
 ---
 name: jama-statistics
-description: Use when preparing or auditing the statistical analysis and reporting of a JAMA manuscript so it survives JAMA's dedicated statistical review. Enforces effect sizes with 95% CIs, multiplicity control, and pre-specification; it does NOT choose the study design or write prose.
+description: Use when preparing or auditing the statistical analysis and reporting of a JAMA manuscript so it holds up under close statistical review. Enforces effect sizes with 95% CIs, multiplicity control, and pre-specification; it does NOT choose the study design or write prose.
 ---
 
 # Statistics & Statistical Review (jama-statistics)
@@ -10,7 +10,7 @@ description: Use when preparing or auditing the statistical analysis and reporti
 - Results report p-values without effect sizes or confidence intervals
 - Many comparisons but no multiplicity plan
 - The analysis was not pre-specified, or outcomes drifted from the protocol
-- Preparing for JAMA's **dedicated statistical review** of accepted-pending manuscripts
+- Preparing for statistical queries from JAMA's editors and reviewers
 
 ## Core reporting rules at JAMA
 
@@ -42,9 +42,9 @@ description: Use when preparing or auditing the statistical analysis and reporti
 | 20% dropout, complete-case only                  | Multiple imputation + sensitivity analysis           |
 | Only relative risk reported                      | Add absolute risk difference / NNT                   |
 
-## Surviving JAMA's independent statistical review
+## Preparing for close statistical review
 
-The Journal of the American Medical Association applies a dedicated statistical review to manuscripts under serious consideration — distinguishing it among general medical journals. Independent statisticians re-interrogate the analysis, so pre-empt the standard queries: a pre-specified primary outcome matching the registry; intention-to-treat as primary; pre-specified multiplicity control; missing data handled by imputation with sensitivity analysis; and an absolute effect (risk difference / NNT) beside every relative measure.
+Expect the analysis to be re-examined in detail. JAMA's Instructions for Authors do not describe a separate statistical review (read 2026-12-28), so treat it as likely rather than guaranteed, and pre-empt the standard queries: a pre-specified primary outcome matching the registry; intention-to-treat as primary; pre-specified multiplicity control; missing data handled by imputation with sensitivity analysis; and an absolute effect (risk difference / NNT) beside every relative measure.
 
 ## Worked example: a primary-outcome readout (illustrative)
 

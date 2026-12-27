@@ -87,5 +87,5 @@ Run the audit again on the revised manuscript before any R&R resubmission — th
 introduction is where reviewers first test whether the revision was real.
 
 The word-band and template facts reflect the 2026-cycle CFP re-checked 2026-11-24;
-the July 2026 rolling CFP carried the same band and template, but confirm them on the
-live PACMHCI CSCW track page before citing them to a co-author.
+the PACMHCI CSCW track page (https://dl.acm.org/journal/pacmhci/tracks/cscw, read via
+search 2026-12-27) carries the same band and template.

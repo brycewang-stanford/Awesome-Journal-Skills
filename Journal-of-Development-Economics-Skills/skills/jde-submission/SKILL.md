@@ -12,11 +12,11 @@ description: Use when running the final pre-submission preflight for the Journal
 - Confirming the chosen route's limits (full-length / short-paper / pre-results) are met
 - Checking the replication package, declarations, and language consistency
 
-## Process facts (verified 2026-06-20; editors + fees re-verified 2026-06-22; re-confirm volatile items on the official page)
+## Process facts (re-verified 2026-11-24; editors and data policy 2026-12-28; re-confirm volatile items on the official page)
 
 - JDE is published by **Elsevier** and submitted through **Editorial Manager**. It is the **leading field
-  journal in development economics**, edited by Editor-in-Chief **K. Macours**
-  (Paris School of Economics) — re-verified 2026-11-24 (A. Foster is no longer listed as Editor-in-Chief); re-confirm on the ScienceDirect editorial-board page before naming them in a cover letter.
+  journal in development economics**, edited by Co-Editors-in-Chief **Lorenzo Casaburi**
+  (University of Zurich, from 1 November 2026) and **Karen Macours** (Paris School of Economics) — checked 2026-12-28 (A. Foster is no longer Editor-in-Chief); re-confirm on the ScienceDirect editorial-board page before naming them in a cover letter.
 - Review is **single-anonymized** (referees know the author; the author does not know referees).
   **Do not anonymize** the manuscript as if it were double-blind unless the current guidance changes.
 - A **USD 50 non-refundable submission fee** applies to original manuscripts (**USD 25** for full-time students;
@@ -26,11 +26,16 @@ description: Use when running the final pre-submission preflight for the Journal
 - **Submission cap:** no more than **three papers per author within any 12-month period**.
 - **Replication readiness:** data, programs, and computational details can be requested **at the review
   stage**, so the package must be ready at submission (see jde-replication-and-data-policy).
+- **Abstract and metadata (regular articles):** abstract ≤ **250 words**, **1–7** English keywords, up to **6** JEL codes.
+- **Highlights (required):** a separate editable file with "highlights" in its name, **3–5 bullets** of at most **85 characters** each including spaces.
+- **Data availability statement (required):** given during the online submission. Elsevier **Option C** applies: deposit, cite and link the data, or explain why they cannot be shared.
+- **Generative AI:** if it was used to prepare the manuscript, declare it at first submission in a section before the references; AI tools cannot be authors.
+- **Source files:** editable Word or LaTeX files are required; a PDF is not an acceptable source file.
 - **Language:** the manuscript must be in **either American or British English, not a combination**. References may be in **any consistent style** at submission (JDE applies its style at the proof stage), with author-date citations.
 
 ## Route-specific limits
 
-- **Full-length:** no fixed length limit; extensive online appendix expected.
+- **Full-length:** no length limit seen in the current pages. The January 2024 Guide said a submission "should not exceed 60 pages (including figures/tables/schemes/references)"; confirm on the live Guide before going over. An extensive online appendix is common (practice, not a JDE rule).
 - **Short-paper (limited-revision):** ≤ **6,000 words**, ≤ **5 exhibits**, online appendix ≤ **20 pages**, self-contained.
 - **Pre-results review (Stage 1):** proposal ≤ **60 pages**, abstract ≤ **150 words**, cover page with JEL codes, hypotheses, statistical analysis plan, **power analysis**, and ethics/funding/conflict disclosures.
 
@@ -40,18 +45,24 @@ description: Use when running the final pre-submission preflight for the Journal
 - [ ] Route chosen (full-length / short-paper / pre-results) and its caps met
 - [ ] References in a **consistent** author-date style (house style applied at proof stage)
 - [ ] Tables/figures numbered, called out in order, with self-contained notes
-- [ ] Online appendix attached (extensive for full-length; ≤ 20 pp for short-paper)
+- [ ] Online appendix attached (≤ 20 pp for short-paper)
+- [ ] Abstract ≤ 250 words (Stage 1 proposal ≤ 150), 1–7 keywords, up to 6 JEL codes
+- [ ] Highlights file: 3–5 bullets, ≤ 85 characters each
+- [ ] Editable Word/LaTeX source files ready
 
 ### Language & declarations
 - [ ] **One** consistent English variant (US or UK), not mixed
 - [ ] Conflict-of-interest, funding, and ethics/IRB disclosures prepared
+- [ ] Data availability statement ready for the submission form
+- [ ] Generative-AI declaration placed before the references, if AI was used
 - [ ] Confirmed the paper is not under review elsewhere
 - [ ] Within the **three-per-12-months** submission cap
 - [ ] **USD 50 submission fee** budgeted and payment screen re-checked
 
 ### Replication & files
 - [ ] Replication package submission-ready (master script + README + pinned versions + seeds)
-- [ ] Restricted-data access path documented if data cannot be shared
+- [ ] If data cannot be shared: editors notified **at submission** (cover letter) and the access path documented
+- [ ] Experimental papers: original instructions in full as an appendix, and any pilot described
 - [ ] Cover letter (concise: development question, design, headline result, route)
 - [ ] Mendeley Data / repository deposit staged for the accepted stage, or restriction explanation ready
 
@@ -60,7 +71,9 @@ description: Use when running the final pre-submission preflight for the Journal
 - [ ] Identification diagnostics complete (see jde-identification-strategy, jde-data-analysis)
 - [ ] No over-claiming beyond what the design supports
 
-## Desk-screen failure modes (what gets a JDE paper bounced before review)
+## Desk-screen risks to clear before submitting
+
+JDE states that it pre-screens for fit, contribution and methodological rigor. The rows below are this pack's working list, not JDE's published desk-reject criteria.
 
 | Failure at the desk                                       | Preflight catch                                                |
 |-----------------------------------------------------------|----------------------------------------------------------------|
@@ -76,7 +89,7 @@ description: Use when running the final pre-submission preflight for the Journal
 Hypothetical: a cluster-randomized health-information experiment, sharp single result, draft at 5,400 words with 4 exhibits.
 
 - **Route:** fits the **short-paper** track — under both the 6,000-word and 5-exhibit caps, self-contained, online appendix at ~14 pages (under the 20-page cap, *illustrative*).
-- **Preflight hits:** the manuscript was anonymized as if double-blind — un-anonymize, since review is single-anonymized; the cover letter omitted the USD 50 fee budget — add it before filing.
+- **Preflight hits:** the manuscript was anonymized as if double-blind — un-anonymize, since review is single-anonymized; nobody had budgeted the USD 50 submission fee — arrange it before filing.
 - **Go/no-go:** replication package regenerates all 4 exhibits from `run_all`; COI/IRB disclosures attached; within the 3-per-12-months cap → cleared to submit.
 
 ## Automated preflight (run this first)

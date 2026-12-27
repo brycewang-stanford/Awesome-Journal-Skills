@@ -108,7 +108,7 @@ into a reject.
 ## Cycle-volatility warnings
 
 - If a future COLT cycle adds any checklist, code policy, or supplementary channel,
-  the current CFP announces it; neither the 2026 cycle nor the COLT 2027 call has any (待核实 in later cycles).
+  the current CFP announces it; neither the 2026 cycle nor the COLT 2027 call has any (recheck each cycle).
 - The 12-page body and single-PDF rules that shape where proofs live are the 2026 and COLT 2027
   formulation; re-read the live CFP before restructuring a paper around them.
 - Formatting of assumptions and environments is a house-style choice, not a CFP rule;

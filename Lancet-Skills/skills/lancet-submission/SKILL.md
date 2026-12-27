@@ -46,10 +46,11 @@ description: Use as the final preflight before submitting to The Lancet — a co
 
 ### Ethics, declarations & data
 - [ ] Ethics approval + consent (all sites) + Declaration of Helsinki.
-- [ ] **Declaration of interests** for all authors (ICMJE).
-- [ ] **Role of the funding source** statement (funder role + data access + final responsibility to submit).
-- [ ] **Data sharing statement** (ICMJE-compliant for trials).
-- [ ] ICMJE author contributions (incl. who verified the data); SAGER sex/gender + equity reporting; PPI statement.
+- [ ] **Declaration of interests** for all authors in the manuscript (signed ICMJE forms are requested after peer review).
+- [ ] **Role of the funding source** subsection at the end of Methods; all authors confirm full data access and accept responsibility to submit.
+- [ ] **Data sharing statement** at the end of the manuscript (every research Article).
+- [ ] **AI declaration** at the end of the manuscript if AI tools were used (tool and version, purpose, oversight).
+- [ ] ICMJE author contributions (incl. the authors, more than one, who accessed and verified the data); SAGER sex/gender + equity reporting; PPI statement (good practice).
 
 ### References & required files
 - [ ] References within budget (30 for an Article), correct style; all in-text citations resolve.
@@ -70,7 +71,7 @@ description: Use as the final preflight before submitting to The Lancet — a co
 
 ## Desk-reject patterns to clear before you upload
 
-The Lancet declines most submissions without external review, so the preflight is really a pre-triage simulation. The editor reads the cover letter and abstract for one thing first: does this change clinical practice or public-health policy for a globally relevant problem. Then the submission system enforces the artifacts. Clear these before upload, because each is a fast bounce-back.
+The Lancet declines many submissions without external review, so the preflight is really a pre-triage simulation. The editor reads the cover letter and abstract for one thing first: does this change clinical practice or public-health policy for a globally relevant problem. Then the submission system enforces the artifacts. Clear these before upload, because each is a fast bounce-back.
 
 | Pre-triage failure | Where it surfaces | Pre-upload fix |
 |--------------------|-------------------|----------------|

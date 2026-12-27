@@ -107,4 +107,4 @@ proprietary and subscription-gated.
 1. **Verify volatile specifics** (fee, refund, editors, formatting, deposit rules, portal URL) on the official JFQA and Cambridge pages — they change.
 2. **Respect data licenses**; CRSP/Compustat/TAQ and similar are proprietary — use the pseudo-dataset fallback for the archive when redistribution is barred.
 3. **Match estimator to design** — plain TWFE on staggered timing and naive event-study clustering are known pitfalls.
-4. **Disclose any prior rejection** of a resubmitted paper in the cover letter — failure triggers a one-year submission ban.
+4. **Reference any previously rejected version** in the cover letter and say why this is a new paper — failure triggers a one-year submission ban.

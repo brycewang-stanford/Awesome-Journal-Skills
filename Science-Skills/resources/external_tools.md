@@ -11,7 +11,7 @@ A working list of repositories, software, and references useful when preparing a
 | Protein/macromolecular structures | [PDB](https://www.rcsb.org/); maps → [EMDB](https://www.ebi.ac.uk/emdb/) |
 | Proteomics | [PRIDE](https://www.ebi.ac.uk/pride/) / [ProteomeXchange](http://www.proteomexchange.org/) |
 | Small-molecule crystallography | [CCDC / CSD](https://www.ccdc.cam.ac.uk/) |
-| Generic datasets | [Dryad](https://datadryad.org/), [Zenodo](https://zenodo.org/), [Figshare](https://figshare.com/), [OSF](https://osf.io/) |
+| Generic datasets | [Dryad](https://datadryad.org/), [Zenodo](https://zenodo.org/), [Figshare](https://figshare.com/). OSF: no new OSF projects since 2026-11-16, and all become read-only after 2027-02-19 (https://www.cos.io/osf-changes, read 2026-12-28) |
 | Code (archive a release for a DOI) | GitHub/GitLab + [Zenodo integration](https://docs.github.com/en/repositories/archiving-a-github-repository/referencing-and-citing-content) |
 | Materials / plasmids | [Addgene](https://www.addgene.org/) |
 
@@ -20,7 +20,7 @@ A working list of repositories, software, and references useful when preparing a
 ## 2. Reporting & integrity standards
 
 - [CRediT](https://credit.niso.org/) — author contribution taxonomy.
-- [ORCID](https://orcid.org/) — author identifiers (required for corresponding/often all authors).
+- [ORCID](https://orcid.org/) — author identifiers (*Science* requires them from first and corresponding authors at revision and encourages them for all).
 - [RRID / SciCrunch](https://scicrunch.org/resources) — Research Resource Identifiers for reagents, antibodies, software.
 - [ARRIVE 2.0](https://arriveguidelines.org/) — animal research reporting.
 - [EQUATOR Network](https://www.equator-network.org/) — index of reporting guidelines by study type.
@@ -42,7 +42,7 @@ A working list of repositories, software, and references useful when preparing a
 ## 5. References & writing
 
 - Reference managers: [Zotero](https://www.zotero.org/), [EndNote](https://endnote.com/) — use the **Science** CSL/style; verify full author lists and journal abbreviations on a final pass.
-- LaTeX: Science accepts Word or LaTeX; for LaTeX see the Science/AAAS template ([scifile](https://www.overleaf.com/latex/templates/tagged/aaas)). Overleaf for collaboration.
+- LaTeX: Science prefers Word (.docx) and asks LaTeX users to convert, or, if that is not possible, to upload a PDF made with its LaTeX template; see the Science/AAAS template ([scifile](https://www.overleaf.com/latex/templates/tagged/aaas)). Overleaf for collaboration.
 - Journal abbreviations: [CASSI / ISO 4](https://cassi.cas.org/).
 
 ## 6. Useful pages
@@ -50,14 +50,14 @@ A working list of repositories, software, and references useful when preparing a
 | Page | URL |
 |------|-----|
 | Science Information for Authors | https://www.science.org/content/page/science-information-authors |
-| Science Editorial Policies | https://www.science.org/content/page/editorial-policies |
+| Science Editorial Policies | https://www.science.org/content/page/science-journals-editorial-policies |
 | Science Submission (cts) | https://cts.sciencemag.org/ |
 | Data & code deposition policy | https://www.science.org/content/page/science-journals-editorial-policies |
 | Science family scope (Advances, etc.) | https://www.science.org/ |
 
 ## 7. Notes
 
-1. **Single-blind** review is typical at Science — do not anonymize unless instructed.
-2. Press/embargo: Science operates under embargo; coordinate any press through the AAAS Office of Public Programs.
+1. Review is **single-blind** in effect: authors and affiliations go on the opening page, so do not anonymize.
+2. Press/embargo: Science operates under embargo; send press questions to the *Science* Journals Press Package Team.
 3. Family fit: if the work is solid but not top-1% general interest, consider **Science Advances** (open access) — a referral may be offered.
 4. Keep raw source data and unprocessed images; editors/reviewers can request them at any stage.

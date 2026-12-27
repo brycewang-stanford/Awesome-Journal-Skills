@@ -18,9 +18,9 @@ Sep 16   PaperPlaza deadline (ICRA 2027 dates)
    ▼     Editor (about 24 of them) assigns paper to an Associate Editor (AE,
    │     about 450) by keyword match from your chosen PaperPlaza topics
    ▼
-Oct-Nov  AE must obtain at least 2 reviews (due Nov 6); written on the standard
-   │     RAS form (contribution, technical soundness, clarity,
-   │     experimental validation, video comments)
+Oct-Nov  AE must obtain at least 2 reviews (due Nov 6); each gives a
+   │     letter grade (A to D, or U for unsuitable) and at least
+   │     1,200 non-white characters of comments
    ▼
 Dec-Jan  AE writes a summary report (due Dec 1; Editor report Dec 8) reconciling the reviews and
    │     recommends; Editors + program committee calibrate across areas
@@ -56,9 +56,9 @@ for it:
 - Reviews arrive *with* the decision, and for accepted papers they function as
   camera-ready guidance (`icra-author-response` covers using them well).
 
-## What the review form rewards
+## What reviewers tend to reward
 
-| Form dimension | What strong looks like at ICRA |
+| Dimension | What strong looks like at ICRA |
 |---|---|
 | Technical soundness | assumptions stated; math checkable; no hidden human-in-the-loop |
 | Experimental validation | evidence rung matches claims; trials, dispersion, failure analysis |
@@ -85,9 +85,9 @@ With no rebuttal, influence concentrates before upload:
 ## Calibrating expectations
 
 - ICRA is large (5,088 submissions for Vienna 2026, by its call page);
-  historical acceptance rates have floated in the 40-45% band, far gentler than
-  ML flagship venues but with high variance across areas. Treat any specific
-  rate as unverified until the year's numbers are published.
+  the ICRA and RAS pages read on 2026-12-28 state no acceptance rate for 2026 or
+  2027. The rates that circulate come from third parties and conflict, so do not
+  plan around one.
 - Acceptance is to the program as a whole; presentation format (interactive/
   poster session structure) is a program decision, not a quality tier ranking
   in the proceedings record.

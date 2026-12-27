@@ -46,8 +46,8 @@ A strong AgSy paper usually clears all four:
 - **Perspective** — a forward-looking argument about agricultural-systems science, **~2,000 words**,
   **rapid review** (see `agsy-review-process`).
 - **Comment** — a focused response to a published AgSy paper, **~1,000 words**.
-- **Review** — usually method-application focused rather than descriptive synthesis; consult editors
-  first where the Guide requires it.
+- **Review** — usually method-application focused rather than descriptive synthesis; consult the
+  editors before submitting.
 
 ## Anti-patterns
 
@@ -74,7 +74,7 @@ When a project lands near the boundary, route it deliberately:
 
 - **Plot-/agronomy-level result, one crop, no system** → a field-crops/agronomy journal, not AgSy.
 - **Economics-first decision with light biophysics** → an agricultural-economics outlet; AgSy expects
-  biophysical *and* socioeconomic integration.
+  substantive natural-science/technological content and/or interaction analysis.
 - **Policy synthesis with no model** → a food-security/policy journal; AgSy wants the systems analysis.
 
 ## Worked micro-example (illustrative)

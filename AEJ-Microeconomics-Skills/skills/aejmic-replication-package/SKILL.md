@@ -16,7 +16,7 @@ For AEJ: Micro the "replication package" has **two faces**: the **proof appendix
 
 ## The proof appendix (every AEJ: Micro paper)
 
-- **Self-contained proofs of all stated results.** Key proofs belong in the paper (main text or appendix); do not exile a load-bearing proof to supplementary material.
+- **Self-contained proofs of all stated results.** Proofs of the formal results must be in the paper (main text or in-paper appendix), not only in the Supplemental Appendix.
 - **Lemma scaffolding:** state and prove auxiliary lemmas before the main theorem; reference them precisely.
 - **Verify, do not assert:** no "it can be shown that" for a claim the result depends on; complete the argument or cite a precise source.
 - **Match the statement:** the proof establishes exactly what the proposition claims (no gap between the body statement and what is proved).

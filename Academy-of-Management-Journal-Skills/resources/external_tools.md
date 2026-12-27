@@ -66,20 +66,20 @@ This document lists external data sources, analysis software, and writing tools 
 
 | Tool | Note |
 |------|------|
-| Zotero | Free; supports APA/AOM-style output |
+| Zotero | Free; choose an Academy of Management style, not APA |
 | EndNote | Broad journal style support |
 | Mendeley | Elsevier |
 | Overleaf / LaTeX | Optional; verify the portal accepts the format |
 | Grammarly | Language polish |
 
-The AOM Style Guide is APA-based; configure your reference manager to an APA style and reconcile against the current AOM Style Guide.
+The AOM Style Guide sets its own author–date format, not APA ("Shrivastava, P. 1995. ... *Academy of Management Review*, 20: 936–960."); choose an Academy of Management style in your reference manager and check the output against the current AOM Style Guide.
 
 ## 4. Submission & Process
 
 - **Submission portal**: ScholarOne Manuscripts (verify the current AMJ link on the official AOM/AMJ site).
 - **ORCID**: keep an ORCID linked to your account.
-- **Plagiarism/originality**: journals commonly screen with iThenticate.
-- **Reporting standards**: follow current AOM/AMJ transparency and data-availability policies; pre-register experiments where feasible.
+- **Plagiarism/originality**: AOM screens all submissions with CrossRef iThenticate.
+- **Reporting standards**: follow current AOM/AMJ transparency policies (the AMJ submission page states no data-availability mandate, 2026-11-23); pre-register experiments where feasible.
 
 ## 5. Reproducibility & Transparency
 

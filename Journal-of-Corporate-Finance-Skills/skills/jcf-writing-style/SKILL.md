@@ -1,6 +1,6 @@
 ---
 name: jcf-writing-style
-description: Use when drafting or polishing prose for a Journal of Corporate Finance (JCF) manuscript — the ≤250-word abstract, 1–7 keywords, author-date (Harvard) in-text citations, and the "your paper, your way" first-submission reference flexibility. It enforces JCF house conventions; it does not generate results.
+description: Use when drafting or polishing prose for a Journal of Corporate Finance (JCF) manuscript — the ≤250-word abstract, 1–7 keywords, consistent in-text citations, and the "your paper, your way" first-submission reference flexibility. It enforces JCF house conventions; it does not generate results.
 ---
 
 # Writing Style (jcf-writing-style)
@@ -15,9 +15,9 @@ description: Use when drafting or polishing prose for a Journal of Corporate Fin
 
 - **Abstract ≤ 250 words.** Avoid references in the abstract; define non-standard abbreviations at first mention.
 - **1–7 keywords** required.
-- **In-text citations are author-date (Harvard-style)** — name and year in parentheses, e.g., (Campbell and Peden, 2005).
-- **"Your paper, your way" at first submission**: references may be in **any consistent style** as long as required elements (authors, titles, year, volume, pages/article number) are present; **DOIs encouraged**. Formal Elsevier reference styling is applied only at **revision/acceptance**.
-- A **generative-AI disclosure** is required at submission; AI use must be disclosed with human oversight.
+- **Author-date** citations, e.g., (Campbell and Peden, 2005), are the safe default: published JCF articles use them. The Guide text we could read does not name the journal's citation style (待核实).
+- **"Your paper, your way" at first submission**: references may be in **any consistent style** as long as required elements (authors, titles, year, volume, pages/article number) are present; **DOIs encouraged**. The journal applies its reference style at **proof stage**.
+- If generative AI was used to prepare the manuscript, **disclose it at first submission** in a new section before the references (basic grammar, spelling and reference tools exempt).
 
 ## Abstract recipe (≤250 words)
 
@@ -79,8 +79,8 @@ When in doubt, the abstract takes the most conservative defensible verb; the bod
 
 - [ ] Abstract ≤ 250 words, no references, abbreviations defined
 - [ ] 1–7 keywords chosen for discoverability
-- [ ] In-text citations author-date; reference list **internally consistent**; DOIs added
-- [ ] Generative-AI disclosure drafted
+- [ ] In-text citations and reference list **internally consistent** (author-date is the safe default); DOIs added
+- [ ] Generative-AI disclosure drafted, if such tools were used
 - [ ] Magnitudes (not just significance) appear in the abstract
 
 ## Anti-patterns
@@ -95,5 +95,5 @@ When in doubt, the abstract takes the most conservative defensible verb; the bod
 ```
 【Abstract】≤250w, no refs, abbrevs defined? [Y/N] — word count
 【Keywords】1–7 chosen? [Y/N]
-【Refs】author-date, consistent, DOIs? [Y/N]  【AI disclosure】[Y/N]
+【Refs】consistent, DOIs? [Y/N]  【AI disclosure】[Y/N]
 ```

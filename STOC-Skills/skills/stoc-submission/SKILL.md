@@ -18,7 +18,8 @@ trusting any number below.
 
 STOC does not cap submission length. Instead, the 2027 CFP (like 2026) guarantees committee
 attention only to the **abstract, the table of contents, and the first twelve
-pages**; everything after that is read at the committee's discretion. That is a
+pages** after the title page (a contents page placed right after the title page does not
+count toward the twelve); everything after that is read at the committee's discretion. That is a
 contract about where your persuasion must happen, and it has three consequences:
 
 - Every theorem you want credit for must be *stated* inside the first twelve pages,
@@ -105,7 +106,7 @@ Nature**. arXiv and ECCC preprints do not count as prior publication.
 
 ## Deadline-week sequence
 
-1. Freeze all theorem statements and check each appears within pages 1–12.
+1. Freeze all theorem statements and check each appears within the twelve pages after the title page.
 2. Rebuild the table of contents so section titles narrate the proof strategy.
 3. Confirm the author block, affiliations, the per-author submission count, and every
    coauthor's consent to public posting (STOC 2027).
@@ -132,7 +133,7 @@ and PDF are chair-visible:
   under-declaring is an integrity problem, over-declaring shrinks your
   qualified-reviewer pool.
 - Author list and order are entered on the form and, in 2027, visible to reviewers;
-  fix them now, since changing authorship post-acceptance needs chair approval.
+  settle them before submitting; the CFP describes no process for changing authors later.
 
 ## Habits from other venues that break here
 

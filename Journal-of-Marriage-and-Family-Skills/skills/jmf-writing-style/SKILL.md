@@ -1,6 +1,6 @@
 ---
 name: jmf-writing-style
-description: Use when drafting or polishing a Journal of Marriage and Family (JMF) manuscript so it reads for an interdisciplinary family-science audience, follows modified APA style, includes the structured abstract (~200-225 words; Objective / Background / Method / Results / Conclusion / Implications), uses bias-free language, and fits the page limit. Tightens prose and format; it does not invent content.
+description: Use when drafting or polishing a Journal of Marriage and Family (JMF) manuscript so it reads for an interdisciplinary family-science audience, follows modified APA style, includes the structured abstract (~200-225 words; Objective / Background / Method / Results / Conclusion, plus optional Implications), uses bias-free language, and fits the page limit. Tightens prose and format; it does not invent content.
 ---
 
 # Writing Style (jmf-writing-style)
@@ -26,11 +26,11 @@ reaching the family-science audience and respecting the format — not generatin
 3. **Argument-first prose.** Lead with the family claim; use evidence to support it. Avoid "the
    coefficient was significant" without the substantive family meaning.
 4. **Signpost.** Clear, modified-APA section structure (Introduction / Background / Method / Results /
-   Discussion) so a reader can navigate.
+   Discussion; a Brief Report ends with a Conclusion instead of a Discussion) so a reader can navigate.
 
 ## Structured abstract (JMF requirement)
 
-~**200–225 words**, labeled sections (confirm current wording in the Style Guide):
+~**200–225 words**, labeled sections, third person rather than first person (confirm current wording in the Style Guide):
 
 - **Objective** (1 sentence) — what the study set out to do.
 - **Background** (2–3 sentences) — context that situates the study's importance.
@@ -47,7 +47,7 @@ reaching the family-science audience and respecting the format — not generatin
 - **Bias-free language**: follow APA guidelines (gender, sexual orientation, race/ethnicity,
   family form) — describe families and identities respectfully and precisely.
 - **Anonymize**: JMF is **double-blind** — no names, affiliations, contact info, or acknowledgements;
-  neutralize self-references to work under review/forthcoming; strip identifying file metadata.
+  temporarily delete citations to your own work under review/forthcoming; strip identifying file metadata.
 
 ## Fit the page limit (~35 pp. article / ~25 pp. brief report; includes tables/figures)
 
@@ -81,14 +81,15 @@ For the dyadic marital-quality-and-health study, an over-length unstructured abs
 > **Objective.** This study examines whether within-person change in marital strain predicts later self-
 > rated health among mid-life couples. **Background.** Stress-process theory frames marital strain as a
 > chronic stressor and partner support as a coping resource, yet most evidence is cross-sectional.
-> **Method.** We analyze 1,400 different-sex couples across three waves of a national panel using actor–
-> partner multilevel models with couple-clustered standard errors. **Results.** A one-point rise in marital
+> **Method.** Data on 1,400 different-sex couples across three waves of a national panel were analyzed with actor–
+> partner multilevel models and couple-clustered standard errors. **Results.** A one-point rise in marital
 > strain is associated with an illustrative 0.15-SD decline in self-rated health; the association is weaker
 > where partner support is high. **Conclusion.** Marital strain operates as a within-couple health stressor,
 > consistent with a buffering account. **Implications.** Findings inform couple-focused health and family-
 > support interventions.
 
-That lands near 200 words, leads with the family question, and shows the finding rather than hiding it.
+This version is compressed to about 110 words; a real one should add sample, measure, and context detail up to
+the ~200–225 target. It leads with the family question and shows the finding rather than hiding it.
 
 ## Referee/editor-facing pitfalls and the wording fix
 

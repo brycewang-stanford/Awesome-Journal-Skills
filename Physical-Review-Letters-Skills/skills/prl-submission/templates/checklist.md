@@ -5,18 +5,18 @@
 
 ## 1. Scope and venue
 
-- [ ] The result clears the importance + broad-interest gate (see `prl-scope-fit`)
+- [ ] The result meets at least one of PRL's four acceptance criteria (see `prl-scope-fit`)
 - [ ] You have honestly considered Phys. Rev. A–E / PR Research as alternatives
 - [ ] The single central claim is stated in one sentence
 
 ## 2. Length (the deductible budget)
 
-- [ ] Manuscript passes the current APS automated length check
+- [ ] Length estimated with the current APS Length Guide formula
 - [ ] Body + captions + figure/table/equation word equivalents ≤ 3750 words (abstract, references, acknowledgments excluded)
 - [ ] No double-column figure unless the data require it
 - [ ] Only claim-defining equations are displayed inline
 - [ ] Reference list pruned to importance + trust essentials
-- [ ] Abstract within the current length limit
+- [ ] Abstract about 5% of the article and under 500 words (APS Style Basics)
 
 ## 3. Format
 
@@ -48,7 +48,7 @@
 - [ ] Main Letter source (LaTeX/REVTeX) + compiled PDF
 - [ ] All figure files at production resolution
 - [ ] Supplemental Material file (separate, labeled)
-- [ ] Cover letter (justifies importance + broad interest)
+- [ ] Cover letter (names the PRL criterion met and the audience)
 - [ ] Bibliography / .bib as required
 
 ## 7. Classification and metadata
@@ -57,7 +57,9 @@
 - [ ] Current APS subject classification applied
 - [ ] Title / abstract / author list consistent with the manuscript
 - [ ] Funding / acknowledgments per APS instructions
-- [ ] Data-availability and any required statements present
+- [ ] Data Availability Statement ready for the submission form
+- [ ] 100-word justification paragraph ready
+- [ ] "AI Use Disclosure" in the paper if AI was used substantively
 
 ## 8. Authors and integrity
 

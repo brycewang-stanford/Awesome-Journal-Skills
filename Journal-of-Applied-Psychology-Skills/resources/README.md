@@ -10,16 +10,16 @@ this directory lets an agent **model a JAP section**, **benchmark against verifi
 |---|---|
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | Before→after rewrite of a JAP introduction in phenomenon → theoretical contribution (mechanism + level + boundary) → rigorous design → applied relevance style. Fictional teaching paper. |
 | [`exemplars/library.md`](exemplars/library.md) | Real, web-verified *Journal of Applied Psychology* papers by topic × method, with a sibling-journal omission guard. Design positioning only — read the originals before citing numbers. |
-| [`official-source-map.md`](official-source-map.md) | Venue-specific facts (publisher, portal, masked review, article types, length, APA style, TOP open-science policy, sibling boundaries) with sourcing discipline and 待核实 markers. |
+| [`official-source-map.md`](official-source-map.md) | Venue-specific facts (publisher, portal, masked review, article types, length, APA style, TOP open-science policy, sibling boundaries) with access dates. |
+| [`code/`](code/) | Small runnable R kit: CFA and invariance, aggregation diagnostics, multilevel mediation, psychometric meta-analysis. |
 | [`external_tools.md`](external_tools.md) | External tools / packages relevant to this venue (SEM/HLM/meta-analysis software, CMV and invariance tools, preregistration, repositories, APA tooling). |
 
-## Background method references (shared hub — not a vendored code kit)
+## Background method references (shared hub)
 
 This is an **I-O / applied-psychology** venue whose methods center on **construct validity, multilevel
-(HLM) models, SEM, mediation/moderation, and meta-analysis** — not an econometrics pipeline. **No
-`resources/code/` kit is vendored here**; a Stata/Python causal-inference pipeline would be
-off-discipline for JAP. Use the domain-appropriate tools in [`external_tools.md`](external_tools.md)
-instead. For cross-cutting inference discipline, two shared references are useful **as background**:
+(HLM) models, SEM, mediation/moderation, and meta-analysis** — not an econometrics pipeline. The
+[`code/`](code/) kit is therefore R measurement and multilevel code; a Stata/Python causal-inference pipeline
+would be off-discipline for JAP. More domain tools are in [`external_tools.md`](external_tools.md). For cross-cutting inference discipline, two shared references are useful **as background**:
 
 - [reviewer-objection-checklist](shared/empirical-methods/reviewer-objection-checklist.md)
   — generic objections by identification strategy; read it for the *habit* of pre-empting objections,

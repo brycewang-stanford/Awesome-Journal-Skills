@@ -4,7 +4,7 @@
 > conference/journal record or an ACM Digital Library DOI landing page (read via search
 > renderings — see the access-method note in
 > [`../official-source-map.md`](../official-source-map.md)) to be either (a) an entry in an
-> ACM SIGPLAN OOPSLA proceedings volume (pre-2018 era) or (b) an article in a **PACMPL Issue
+> ACM SIGPLAN OOPSLA proceedings volume (pre-2017 era) or (b) an article in a **PACMPL Issue
 > OOPSLA** (journal era). Anything that could not be pinned to OOPSLA specifically was cut
 > and logged in the rejection list at the bottom. Six confirmed entries beat a long guessed
 > list.
@@ -24,7 +24,7 @@
 ## Reading the library
 
 OOPSLA's published scope runs "from design to implementation and from mathematical
-formalisms to empirical studies" (PACMPL scope statement, source 6 in the source map). The
+formalisms to empirical studies" (PACMPL scope statement, source 12 in the source map). The
 six entries below are chosen to span that spread — a benchmark suite, a measurement
 methodology, a soundness counterexample, a language-design experience paper, a formal
 semantics for a deployed feature, and a large-scale socio-technical study — because the most

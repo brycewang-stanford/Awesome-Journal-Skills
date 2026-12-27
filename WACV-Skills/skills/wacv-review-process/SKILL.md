@@ -61,7 +61,7 @@ R2 = Accept/Reject   → terminal for the cycle
 
 The highest-leverage moment at WACV is **not** the rebuttal — it is executing a clean
 Revise-and-Resubmit. A paper that reads its R1 reviews as a concrete revision spec, makes
-exactly those changes, and documents them, converts far more often than one that argues.
+exactly those changes, and documents them, is in a far stronger position than one that argues.
 
 ## Reading a recommendation honestly
 

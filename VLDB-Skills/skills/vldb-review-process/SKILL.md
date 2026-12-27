@@ -57,16 +57,17 @@ reviewing time only on papers it considers rescuable.
 - The verdict letter's required-changes list is the only text that matters for
   a revise; reviewer musings outside it are advisory.
 - For a reject, extract the *decision reason* (novelty vs. evidence vs. fit)
-  before touching the draft — rolling venues tempt authors into resubmitting
-  cosmetically-edited papers at machine-gun pace, and review boards notice.
+  before touching the draft — monthly deadlines tempt authors into a quick
+  cosmetic resubmission, but Vol 20 bars it for 12 months.
 - Timing tactics around "easier months" are folklore; the board is standing
   and the bar does not oscillate. Pick the month your evidence is ready.
 
 ## Contrast with batch venues
 
 At a batch-deadline conference a rejection costs a year and a rebuttal is a
-480-word ritual; at PVLDB a rejection costs a rework cycle, and the revision
-is a real second review with new evidence allowed. Optimize accordingly: at
+480-word ritual; at PVLDB a rejection also costs a year (the 12-month
+embargo), and the revision is a real second review with new evidence allowed.
+Optimize accordingly: at
 this venue, holding a submission until the weakest experiment is fixed is
 cheap, and burning the revision on a preventable flaw is expensive.
 

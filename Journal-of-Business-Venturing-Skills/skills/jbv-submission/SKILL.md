@@ -16,6 +16,7 @@ description: Use when preparing to submit a Journal of Business Venturing (JBV) 
 
 - **Portal**: Elsevier **Editorial Manager** (editorialmanager.com/jbv), reached from the ScienceDirect submit button via submit.elsevier.com/JBV. Do not use editorialmanager.com/jbvi, which is *Journal of Business Venturing Insights*. Submission is fully online, with stepwise file upload from the ScienceDirect submission link.
 - **First submission format**: provide editable source files; submit a separate title page and a fully anonymized manuscript for double-anonymized review. Strict reference formatting is not required at initial submission if every reference is complete and the style is consistent.
+- **Length**: Original Articles are typically no more than **40 pages**, double-spaced, 12-point Times New Roman, 1-inch margins ([Guide for Authors](https://www.sciencedirect.com/journal/journal-of-business-venturing/publish/guide-for-authors), read 2026-12-27 via a search-engine rendering). Whether references and exhibits count is 待核实, so check the live guide (the older 35-page rule, archived February 2024, counted tables and figures but not references).
 - **Current masthead**: ScienceDirect lists **Sophie Bacq** and **Simon Parker** as Co-Editors-in-Chief; manuscripts route through the current area-editor / handling-editor structure.
 
 ## Double-anonymized preparation (required)
@@ -28,7 +29,7 @@ Review is **double-anonymized**, so prepare an anonymized manuscript:
 
 ## Required declarations
 
-- **Declaration of competing interest** (state "Declarations of interest: none" if applicable).
+- **Declaration of competing interest** (always complete Elsevier's declarations tool; choose "I have nothing to declare" if applicable).
 - **CRediT author-contribution statement** for corresponding authors.
 - **Generative-AI disclosure** statement describing any AI use in preparation; no statement is needed for basic grammar, spelling, or reference tools.
 - **Data availability statement**: JBV uses Elsevier's Option C research-data policy, so deposit/cite/link research data where possible or explain why data cannot be shared (e.g., proprietary VC data, confidential founder information). The statement is published with the article.
@@ -44,7 +45,7 @@ Review is **double-anonymized**, so prepare an anonymized manuscript:
 ## Fees / open access
 
 - The subscription publication route lists **no publication fee charged to authors**.
-- Optional open access carries an **APC of USD 4,210 (excluding taxes; re-verified 2026-11-24)**; the open-access choice **does not affect peer review or acceptance**.
+- Optional open access carries an **APC of USD 4,210 (excluding taxes; re-verified 2026-12-27)**; the open-access choice **does not affect peer review or acceptance**.
 
 ## Co-submission (optional)
 
@@ -113,7 +114,7 @@ A founder-team study of accelerator effects is ready to upload. The preflight ca
 
 ## Calibration anchors (hedged)
 
-- The declarations editors most often bounce a paper for are the **competing-interest declaration**, **CRediT statement**, **generative-AI disclosure when applicable**, and **data availability statement**.
+- The declarations to check first are the **competing-interest declaration**, **CRediT statement**, **generative-AI disclosure when applicable**, and **data availability statement**.
 - Flexible first-submission references do **not** relax anonymization, title-page separation, declarations, or highlights; treat those as hard gates.
 - Fee figures, contacts, and portal URLs change; confirm against the journal's current author guidelines.
 

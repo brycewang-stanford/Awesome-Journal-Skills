@@ -76,7 +76,8 @@ Why it works:
 
 ## Companion: the JMF structured abstract (~200–225 words)
 
-JMF requires a labeled structured abstract. The same fictional study:
+JMF requires a labeled structured abstract. The same fictional study, compressed to about 165 words (a real
+abstract would use the full range; the Implications section is optional):
 
 > **Objective.** This study asks whether the *volatility* of household income, independent of its
 > level, diminishes marital satisfaction, and whether perceived economic pressure explains the link.

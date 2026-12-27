@@ -12,7 +12,7 @@
 ## 2. Open access, APC & license
 - [ ] Gold OA understood (no subscription/hybrid escape)
 - [ ] APC obtained LIVE from the OUP calculator (article category + corresponding-author region): ______
-- [ ] Waiver/discount checked: ☐ LMIC full waiver ☐ LMIC discount ☐ Read & Publish ☐ membership ☐ discretionary ☐ none
+- [ ] Waiver/discount checked: ☐ LMIC full waiver ☐ LMIC discount ☐ Read & Publish ☐ discretionary ☐ none
 - [ ] License chosen: ☐ CC BY 4.0  ☐ CC BY-NC 4.0   (CC BY if any funder mandate applies)
 - [ ] Funder open-access requirements (license + deposit) satisfied: funder(s) ______
 - [ ] Corresponding author set deliberately (drives APC/waiver eligibility; not reassigned just for funding)
@@ -68,12 +68,13 @@
 
 ## 9. Required files & metadata
 - [ ] Main text (title, Significance Statement, abstract, body, Materials and Methods, references)
-- [ ] Figures at required resolution + figure legends; tables
+- [ ] Figures as separate files (not .docx/.pptx/.jpeg; ≥350 dpi images, ≥600 dpi line art) + legends + alt text (required); tables
 - [ ] Supporting Information (extended methods, supporting figs/tables, supplementary text); Datasets if any
 - [ ] Cover letter (advance + broad significance; article type; transfer note if applicable)
-- [ ] Authors, affiliations, ORCIDs, corresponding author
+- [ ] Authors, affiliations, corresponding author with ORCID (required at submission)
 - [ ] Author contributions
 - [ ] Competing interests + funding statements
+- [ ] AI use in preparing the manuscript disclosed in Materials and Methods (tool and version); no AI-made images
 - [ ] Classification + keywords entered in submission system (pnasnexus.msubmit.net)
 
 ## 10. Final integrity sweep

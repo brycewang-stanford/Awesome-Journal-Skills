@@ -59,8 +59,8 @@ first ten minutes to succeed: a small demo that regenerates one headline figure 
 ## Anonymized review artifact vs. badge artifact
 
 - **At submission:** the artifact is anonymized for the paper's reviewers — no owner strings,
-  cluster paths, group names, or identity-revealing trace provenance (Operational Systems Track
-  excepted).
+  cluster paths, group names, or identity-revealing trace provenance (the Operational
+  Systems Track may name the deploying organization or system, not the authors).
 - **After acceptance:** replace anonymized placeholders with the public, licensed, DOI-issuing
   archive; this is the version the badges attach to and the POMACS camera-ready cites.
 

@@ -6,7 +6,7 @@
 
 面向 **European Economic Review（EER）** 投稿的 12 个 agent skills。EER 是 Elsevier 旗下覆盖经济学所有领域的综合性期刊，既接收实证论文，也接收理论与模型论文。本包把稿件从综合性定位、文献贡献、识别或理论模型，经稳健性、图表、写作风格、复现包、审稿人策略，推进到 Editorial Manager 投稿终检与 R&R 回复。
 
-**官方依据核验日期：2026-06**（费用、编辑、入口与政策细节均以官网为准）：见 [`resources/official-source-map.md`](resources/official-source-map.md)。
+**官方依据核验日期：2026-12-28**（费用、编辑、入口与政策细节均以官网为准）：见 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## 快速开始
 

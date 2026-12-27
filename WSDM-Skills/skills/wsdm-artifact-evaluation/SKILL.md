@@ -7,7 +7,7 @@ description: Use when packaging code, data, and models as evidence for a WSDM pa
 
 Package artifacts for a venue where they are persuasion, not process. The pack
 found no formal artifact-evaluation track or badge system for current WSDM
-editions (待核实 each cycle) - the CFP-level expectation is the community norm of
+editions (neither WSDM 2027 call mentions one, read 2026-12-28; recheck each cycle) - the CFP-level expectation is the community norm of
 "practical yet principled": reviewers reward submissions whose claims a skeptic
 could re-derive. That means the artifact's job is to be *inspectable during
 review* and *usable after publication*, with no committee to certify it.

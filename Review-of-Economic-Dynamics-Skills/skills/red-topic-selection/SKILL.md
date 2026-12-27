@@ -1,6 +1,6 @@
 ---
 name: red-topic-selection
-description: Use when testing whether a research question fits the Review of Economic Dynamics (RED) — a journal whose scope is defined by method and lens (dynamic, quantitative economics) rather than subfield. Helps decide if the paper studies a genuinely dynamic mechanism through a dynamic model, and whether it belongs at RED versus a generalist or a specialist outlet.
+description: Use when testing whether a research question fits the Review of Economic Dynamics (RED) — the official journal of the Society for Economic Dynamics, whose broad scope this pack reads as method and lens (dynamic, quantitative economics) rather than subfield. Helps decide if the paper studies a genuinely dynamic mechanism through a dynamic model, and whether it belongs at RED versus a generalist or a specialist outlet.
 ---
 
 # Topic Selection for RED (red-topic-selection)
@@ -13,8 +13,8 @@ description: Use when testing whether a research question fits the Review of Eco
 
 ## What RED actually wants
 
-RED publishes meritorious original contributions to **dynamic economics**, and its scope is set by
-**method/lens, not subfield**. In-scope work studies a mechanism through a **dynamic model** — and that
+RED publishes meritorious original contributions to **dynamic economics**, in any area of economics that
+meets its standards; this pack therefore reads the scope as **method/lens, not subfield**. In-scope work studies a mechanism through a **dynamic model** — and that
 model may be **theoretical, computational, or empirical**:
 
 - Dynamic general-equilibrium (DSGE) and heterogeneous-agent models

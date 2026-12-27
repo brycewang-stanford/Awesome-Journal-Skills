@@ -68,7 +68,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Official call: https://icde2027.github.io/cf-research-papers.html (depth-pack source map, verified 2026-11-24; re-read 2026-12-27); series home: https://ieee-icde.org/
 - Verified essentials for ICDE 2027 (Copenhagen, May 17-21, 2027), as of 2026-11-24; both research rounds (June 11 and November 11, 2026) have closed and no ICDE 2028 call is out:
   - Research and Experiment, Analysis and Benchmark papers: at most 12 pages excluding references and the AI-generated content declaration; no appendix.
-  - Single-blind review with a rebuttal. Each round ends in Accept or Reject with no revision, and a rejected paper cannot return until a year after its previous submission date.
+  - Single-blind review with a rebuttal. Each round ends in Accept or Reject with no revision, and a rejected paper cannot return until a year after its previous submission date; only Round 1 desk rejects for conflict-of-interest, length or formatting errors could be resubmitted in Round 2 (https://icde2027.github.io/submission-guidelines.html, read 2026-12-28).
   - Code, data and other artifacts are expected at an openly accessible URL, or an explanation; Experiment, Analysis and Benchmark papers must provide all artifacts, with no exceptions. ORCIDs for all authors; at most 5 research-track papers per author per round.
 - For the full workflow install `icde-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.

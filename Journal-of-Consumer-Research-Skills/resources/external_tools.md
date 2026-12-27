@@ -22,12 +22,14 @@ research-transparency policy before relying on any resource.
 
 ## 3. Transparency repositories
 JCR's research-ethics policy (revised September 24, 2026) prefers a third-party repository (e.g.,
-Dataverse; OSF, Qualitative Data Repository and ResearchBox are common choices) for anonymized data
+Dataverse; Qualitative Data Repository and ResearchBox are common choices) for anonymized data
 shared with the review team and, after acceptance, readers. Post stimuli, measures, protocols and
 code, cite their location in the Data and Materials Availability Statement, and keep links live
 **≥ 7 years** after publication. Consult JCR's "Research Method Transparency
 Guidelines and Reporting Requirements." Preregistration (not required, encouraged for
-hypothesis-testing experiments) / Registered Reports: OSF Registries, AsPredicted.
+hypothesis-testing experiments) / Registered Reports: OSF Registries, AsPredicted. Do not plan new
+data deposits on OSF: no new OSF projects since 2026-11-16; existing ones become read-only after
+2027-02-19 (https://www.cos.io/osf-changes, read 2026-12-28).
 
 ## 4. Reference & writing
 
@@ -40,5 +42,5 @@ double-anonymized review; prepare the Step-6 Data Collection Statement; no submi
 publication fee (only optional open-access and color-print charges).
 
 ## 6. Verify before you rely
-Editorial team, links, limits, fees, approved repositories, and transparency rules change.
+Editorial team, links, limits, fees, repository preferences, and transparency rules change.
 Confirm current requirements on consumerresearcher.com and the OUP JCR instructions.

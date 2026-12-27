@@ -6,7 +6,8 @@ description: Use when strengthening AISTATS reproducibility evidence, including 
 # AISTATS Reproducibility
 
 Use this before submission and again before camera-ready. Reopen the current CFP and
-OpenReview forms to confirm whether a reproducibility checklist is required.
+OpenReview forms to confirm the checklist rule (AISTATS 2027: after the references, outside the
+page limit; omitting it is no desk reject at first submission, but it is required at camera-ready).
 
 ## Evidence map
 

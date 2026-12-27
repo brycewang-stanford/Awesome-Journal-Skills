@@ -50,6 +50,9 @@ A strong JMF paper usually clears all four:
 - A general survey result where "family" is incidental, not the contribution
 - "First study of families in setting X" as the whole payoff (descriptive, thin)
 - A method demonstration with no family-science substance
+- A review article, or a paper whose primary contribution is building or validating a measure, evaluating a program or
+  intervention, or improving therapeutic practice: JMF says it **rarely publishes** these
+  ([first-submission guidelines](https://www.ncfr.org/jmf/submit-jmf/guidelines-first-submission-jmf), read 2026-12-28)
 - Choosing article length out of habit when a brief report would land harder
 
 
@@ -67,7 +70,7 @@ Treat this skill as an executable review pass, not a prose hint. First lock the 
 ```
 【Question】one sentence (family-centered)
 【Family-science significance】who in the field cares, and why
-【Contribution type】new pattern / process test / measurement / replication / important null
+【Contribution type】new pattern / process test / replication / important null
 【Format】Article / Brief Report
 【Fit verdict】strong / needs reframing / off-fit (why)
 【Next】jmf-literature-positioning

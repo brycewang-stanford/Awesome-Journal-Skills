@@ -14,9 +14,9 @@ description: Use when you need to understand how Accounting, Organizations and S
 
 ## How AOS handles a submission
 
-- **Triage by the joint EiCs.** Three Editors-in-Chief share the desk (home-page snapshot of 2026-10-17: Andrea Mennicken, Martin Messner, Hun-Tong Tan), with profiles spanning the journal's traditions — critical/interpretive, management accounting/qualitative, and experimental/JDM. Your paper will be read first by an editor fluent in its tradition; scope misfits are desk-rejected quickly, and the capital-markets-without-theory genre is the most frequent casualty.
+- **Triage by the joint EiCs.** Three Editors-in-Chief share the desk (home-page snapshot of 2026-10-17: Andrea Mennicken, Martin Messner, Hun-Tong Tan), with profiles spanning the journal's traditions — critical/interpretive, management accounting/qualitative, and experimental/JDM. Write as if the first reader is an editor fluent in your tradition, and expect scope misfits, above all capital-markets papers without social theory, to be desk-rejected (the pages checked do not describe how papers are assigned).
 - **Double-anonymized refereeing.** Reviewers are chosen for the paper's tradition *and* its theory: a field study using institutional theory may draw one accounting-field-study specialist and one reader closer to organization theory; an experiment draws JDM expertise. Expect referees who know the imported theory's primary sources.
-- **Decision types.** Desk reject (scope/quality triage); reject after review; revise-and-resubmit in major or minor form; conditional accept. As across elite journals, acceptance is normally reached through one or more substantive revision rounds.
+- **Decision types (the usual set; the source map holds no AOS-specific list).** Desk reject (scope/quality triage); reject after review; revise-and-resubmit in major or minor form; conditional accept. As across elite journals, acceptance is normally reached through one or more substantive revision rounds.
 - Timelines vary with reviewer availability; the portal shows status. Re-check any process fact on the official Elsevier pages — this pack records durable structure, not current queue speeds.
 
 ## What each referee archetype presses on
@@ -34,7 +34,7 @@ Write and revise anticipating **two archetypes at once** — the classic AOS ten
 
 - The **editor's own paragraphs outrank the reports**: where the editor restates your contribution, that restatement is the target the revision must hit; where the editor selects among conflicting reviewer demands, follow the selection rather than averaging.
 - Classify every reviewer point: (a) misunderstanding you caused — fix the writing; (b) substantive gap — new analysis or fieldwork returns; (c) paradigm disagreement — argue it respectfully once, with sources.
-- A "reject with encouragement to submit new work" is not an invitation to resubmit the same paper lightly edited; AOS editors remember manuscripts.
+- A "reject with encouragement to submit new work" is not an invitation to resubmit the same paper lightly edited; the same editors may well read it.
 
 ## If the decision is negative
 

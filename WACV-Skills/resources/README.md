@@ -11,7 +11,7 @@ economics code kit.
 | --- | --- |
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | See a before-to-after abstract/introduction rewrite for an applications-track WACV paper, framed for the two-round reviewer. Illustrative fictional paper; no policy invented. |
 | [`exemplars/library.md`](exemplars/library.md) | Benchmark against real, metadata-verified WACV papers and avoid sibling-venue (CVPR/ICCV/ECCV) misattribution. |
-| [`official-source-map.md`](official-source-map.md) | Confirm current-cycle WACV submission, two-round review, formatting, and publication sources — with the access-method disclosure and the explicit 待核实 list — before giving submission-ready advice. |
+| [`official-source-map.md`](official-source-map.md) | Confirm current-cycle WACV submission, two-round review, formatting, and publication sources — with the access-method disclosure and the items to recheck each cycle — before giving submission-ready advice. |
 | [`external_tools.md`](external_tools.md) | Open the official venue systems, both OpenReview round groups, CVF open access, and IEEE surfaces, and run the five author-side passes. |
 | [`code/README.md`](code/README.md) | Use the shared ML-conference reproducibility kit: experiment matrix, artifact checklist, and a dependency-free smoke checker for anonymous reproduction packages. This is not the econometrics code kit. |
 

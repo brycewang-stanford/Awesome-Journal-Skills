@@ -23,8 +23,15 @@ go public quickly, and there is no long camera-ready season to catch them.
 - **Figure floor**: nothing in a figure below LaTeX `scriptsize` (Vol 16 rule).
   Regenerate rather than rescale.
 - **Naming and forms**: Vol 16 wanted `p[ID]-[lastname].pdf` plus a signed
-  copyright form; the exact Vol 20 mechanics are 待核实 — follow the
-  acceptance email over anything here.
+  copyright form. The Vol 20 pages (read 2026-12-28) state no file name; the
+  proceedings chairs send instructions by the 5th of the month after acceptance,
+  and those win over anything here. Read the copyright form before signing: the
+  open-access statement says authors keep copyright and license publication
+  rights to the VLDB Endowment, while the publication policies say authors
+  assign copyright to it.
+- **AI use**: PVLDB's publication policies treat undisclosed use of tools that
+  generate or assist the work as content falsification. Check that the paper
+  documents any such use.
 
 ## Availability paragraph
 

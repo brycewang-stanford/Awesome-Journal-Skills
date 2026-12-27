@@ -115,9 +115,10 @@ exactly the sibling-venue confusions the header warns about:
   trap; listed only as a guardrail.
 - **Newcombe/Izadi et al., "KinectFusion: Real-Time Dense Surface Mapping and Tracking"** — the
   dense-reconstruction paper is **UIST 2011 / ISMAR 2011**, *not* SIGGRAPH. Omitted.
-- **Kazhdan, Bolitho & Hoppe, "Poisson Surface Reconstruction"** — widely cited geometry work
-  generally attributed to **SGP 2006**; **待核实** against dblp before any SIGGRAPH attribution —
-  omitted here to avoid venue misattribution.
+- **Kazhdan, Bolitho & Hoppe, "Poisson Surface Reconstruction"** — verified to be
+  **SGP 2006**, pp. 61-70 (DOI 10.2312/SGP/SGP06/061-070,
+  [Eurographics Digital Library](https://diglib.eg.org/items/245d6ba1-0209-4365-a4a4-16ce46421620), read
+  2026-12-27), *not* SIGGRAPH. Omitted.
 
 Before adding any paper, confirm it on **dblp** and **ACM DL** by matching the venue string to a
 SIGGRAPH edition (not SIGGRAPH Asia, Eurographics/EGSR, SGP, SCA, UIST/ISMAR, or a vision venue),

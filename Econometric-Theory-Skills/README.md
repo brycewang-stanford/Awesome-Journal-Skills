@@ -24,8 +24,8 @@ Miscellanea** structure, the **50-page** ceiling with overflow to the non-copyed
 **Supplementary Material**, **single-anonymous** review, and **APA author-date** references.
 
 > ET went through a major transition in **January 2026** — new editors and a new submission system.
-> Volatile specifics are flagged; verify them on the official journal page. Items that could not be
-> confirmed are marked **待核实** in [`resources/official-source-map.md`](resources/official-source-map.md).
+> Volatile specifics are flagged; verify them on the official journal page. Sources and read dates are in
+> [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ---
 
@@ -44,7 +44,7 @@ applied econometrics outlet:
 | Short-paper venue     | **Miscellanea** — one or two innovations, ~15 pages                   | A single sharp theorem has a dedicated home                       |
 | Review                | **Single-anonymous** (referees see the author)                       | Do **not** double-blind-anonymize the manuscript                  |
 | References            | **APA author-date**                                                  | Numeric/Chicago styles read as off-template                       |
-| Submission            | **ScholarOne** single embedded-font PDF (since 28 Jan 2026)          | Editorial Express is retired for ET                               |
+| Submission            | **ScholarOne** single embedded-font PDF (since 28 Jan 2026)          | Editorial Express takes only resubmissions of earlier manuscripts                               |
 
 Generic "scientific writing" or "econ writing" packs do not address these. See the constraint sources
 in [`resources/official-source-map.md`](resources/official-source-map.md).
@@ -133,7 +133,7 @@ ectheory-rebuttal
   asymptotic toolkit (LLN/CLT, FCLT, empirical processes, mixing/NED), Monte Carlo, and
   reproducibility notes
 - [`resources/official-source-map.md`](resources/official-source-map.md) — official ET URLs behind
-  every fact, with **待核实** flags on unverified items
+  every fact, with read dates
 
 ---
 
@@ -143,17 +143,19 @@ ectheory-rebuttal
 - **Editors (from 1 Jan 2026):** three joint Editors-in-Chief — Patrik Guggenberger (Penn State),
   Liangjun Su (Tsinghua), Yixiao Sun (UC San Diego).
 - **Submission:** ScholarOne / Manuscript Central (`mc.manuscriptcentral.com/econ-theory`), effective
-  28 Jan 2026, replacing Editorial Express; single embedded-font PDF.
+  28 Jan 2026, replacing Editorial Express (which still takes resubmissions of manuscripts first sent
+  there); single embedded-font PDF.
 - **Review:** single-anonymous (reviewers see the author).
 - **Length:** Regular Articles <=50 pages (incl. everything); Miscellanea typically <20pp, ~15pp.
-- **Abstract / specs:** <=200 words; 11pt min; >=1.5 spacing; >=1.25in margins; running head <=40 chars.
+- **Abstract / specs:** <=200 words; 11pt min; >=1.5 spacing; >=1.25in margins; running head <=40 chars
+  (accepted manuscripts).
 - **References:** APA author-date.
 - **Supplementary Material:** submitted with the article so it is reviewed, separate labeled file, not
   copyedited, no new material; the standard home for overflow proofs/derivations.
 - **Statements:** competing-interest and funding statements before the references; declare generative-AI
   use where it was used (Cambridge AI policy).
 - **Fee / data:** no submission fee on the Cambridge fees page; optional Gold OA APC **£2,610 / US$3,655**
-  (re-read 2026-11-24). No journal data archive, but simulation/empirical papers supply a replication URL
+  (re-read 2026-12-28). No journal data archive, but simulation/empirical papers supply a replication URL
   that may be made a condition of publication.
 - **Signature genres:** the invited **ET Interview** (since 1985); the biennial **Peter C. B. Phillips
   Award**.
@@ -167,7 +169,7 @@ ectheory-rebuttal
 | Lead with       | A general theorem / limit result         | A method or theorem                | A big empirical question           |
 | Core test       | Assumptions + correct asymptotics        | Estimator properties + economics   | Credible causal identification     |
 | Data/code       | Replication URL (no journal archive)     | Mandatory replication              | Mandatory replication / Dataverse  |
-| Review          | Single-anonymous                         | Varies                             | Often double-blind                 |
+| Review          | Single-anonymous                         | Single-anonymous                   | Differs by journal; check each     |
 | References      | APA author-date                          | Author-date                        | Author-date                        |
 
 ---
@@ -176,7 +178,7 @@ ectheory-rebuttal
 
 - It does not write or check your proofs for you — it structures the manuscript and process
 - It does not simulate any specific editor's or referee's taste
-- It does not assert volatile metadata it has not re-checked — unverified items are marked **待核实**
+- It does not assert volatile metadata it has not re-checked — the source map gives the read date of each fact
 - It does not judge whether your result is genuinely general — that is the researcher's call
 
 ---

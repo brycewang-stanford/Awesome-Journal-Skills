@@ -50,7 +50,7 @@ evidence stack.
   Linux Device Drivers."**
   - **Lesson:** a EuroSys paper can be a *tool with a thesis* — that driver-API churn is
     systematic enough to automate — validated against the actual Linux tree rather than a toy.
-    The award line also explains why EuroSys's artifact prize carries Gilles Muller's name.
+    Earlier editions named EuroSys's artifact prize after co-author Gilles Muller.
   - **Self-check:** is your evidence base the real code ecosystem you claim to serve?
 
 ### Cluster scheduling I — Delay Scheduling (EuroSys 2010; Test-of-Time 2020)

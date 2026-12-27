@@ -47,7 +47,8 @@ Contextual Bandits," COLT 2017, PMLR v65:4-7; several such problems have been re
 by later full papers). In the 2025 cycle the format was: at most 4 pages excluding
 references, title beginning "Open Problem:", non-anonymous, submitted via CMT on its
 own timeline; the 2026 call kept that format but took submissions by email (due May 25,
-2026). No COLT 2027 call existed on 2026-12-27. Whether and how the track runs in your cycle: 待核实 in the current CFP.
+2026). The COLT 2027 call and home page announced no Open Problems call on
+2026-12-27; recheck each cycle whether and how the track runs.
 
 Choose the open-problem route when you can state the question with full formality,
 prove the easy directions, explain why standard techniques fail, and ideally attach a
@@ -119,7 +120,7 @@ a global minimum under an over-parameterization condition.
 ## Cycle-volatility warnings
 
 - Scope emphasis and the topics list are re-issued every cycle; the intersection
-  framing above is the 2026 and COLT 2027 wording (待核实 later).
+  framing above is the 2026 and COLT 2027 wording (recheck each cycle).
 - Open-problem track existence, format, and deadline: current CFP only.
 
 ## Output format

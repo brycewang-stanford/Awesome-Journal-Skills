@@ -1,6 +1,6 @@
 ---
 name: pnas-abstract
-description: Use to write the PNAS abstract — a single self-contained paragraph of ~250 words, quantified and accessible to a broad scientific audience. Distinguishes the abstract (what/how/found, for scientists) from the Significance Statement (why-it-matters, for everyone). Late-stage polish.
+description: Use to write the PNAS abstract — a single self-contained paragraph of at most 250 words, quantified and accessible to a broad scientific audience. Distinguishes the abstract (what/how/found, for scientists) from the Significance Statement (why-it-matters, for everyone). Late-stage polish.
 ---
 
 # Abstract (pnas-abstract)
@@ -10,12 +10,12 @@ description: Use to write the PNAS abstract — a single self-contained paragrap
 - Significance, track, structure, figures, stats, and data are settled (do this late).
 - The abstract reads like a methods recap with no result.
 - The abstract is being confused with, or duplicated from, the Significance Statement.
-- The abstract is over ~250 words, structured with subheadings, or jargon-dense.
+- The abstract is over 250 words, structured with subheadings, or jargon-dense.
 
-## The PNAS abstract: ~250 words, single paragraph, self-contained
+## The PNAS abstract: ≤250 words, single paragraph, self-contained
 
 - **Length:** up to **250 words** (PNAS main-manuscript template: "it may not exceed 250 words"; re-checked 2026-11-23).
-- **One paragraph, no subheadings**, no figure/table callouts; avoid citations (the template allows at most three cited, non-numerical references).
+- **One paragraph, no subheadings**, no figure/table callouts; avoid citations (the template allows at most three cited, non-numerical references, written out in full in the abstract).
 - **Self-contained:** a reader who sees only the abstract should understand the question, what was done, what was found (quantified), and what it means.
 - **Accessible** to the broad PNAS readership across Biological/Physical/Social Sciences — define or avoid acronyms.
 
@@ -26,7 +26,7 @@ description: Use to write the PNAS abstract — a single self-contained paragrap
 | Abstract | Significance Statement (`pnas-significance`) |
 |----------|----------------------------------------------|
 | **What/how/found**, for scientists | **Why it matters**, for everyone |
-| ~250 words, quantified, technical-but-clear | ≤120 words, plain language |
+| ≤250 words, quantified, technical-but-clear | ≤120 words, plain language |
 | Stands in for the paper | Stands in for the "so what" |
 
 If the two read the same, the Significance Statement is wrong — fix it in `pnas-significance`.
@@ -41,8 +41,8 @@ If the two read the same, the Significance Statement is wrong — fix it in `pna
 
 ## Hard constraints
 
-- [ ] ≤ ~250 words (treat 250 as the ceiling; confirm current cap).
-- [ ] Single paragraph, no subheadings, no citations, no figure/table references.
+- [ ] ≤ 250 words (a hard ceiling).
+- [ ] Single paragraph, no subheadings, no figure/table references; preferably no citations.
 - [ ] Define any acronym on first use, or avoid it.
 - [ ] At least one **quantified** result — magnitude + unit + uncertainty (CI/P), not "significantly increased".
 - [ ] First sentence comprehensible to a scientist outside the field.

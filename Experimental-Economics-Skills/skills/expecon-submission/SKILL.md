@@ -58,7 +58,7 @@ description: Use when running the final pre-submission preflight for an Experime
 
 ## Right journal, right ESA outlet
 
-Before you submit, confirm the paper is a **full design paper**, not a short-format piece. The ESA runs **two** journals: *Experimental Economics* (the method flagship, full papers) and the **Journal of the Economic Science Association (JESA)** — its shorter-format outlet for replications, null results, software notes, comments, and minor extensions. A brief replication or a z-Tree/oTree tool note is usually a JESA submission, not an Experimental Economics one. Submitting a short note to the flagship invites a transfer suggestion and lost time.
+Before you submit, choose the article type: **Original Paper, Registered Report, Special Issue Submission or Experimental Tools** (author instructions, 检索于 2026-12-28). Then confirm an Original Paper is a **full design paper**, not a short-format piece. The ESA runs **two** journals: *Experimental Economics* (the method flagship, full papers) and the **Journal of the Economic Science Association (JESA)** — its shorter-format outlet for replications, null results, software notes, comments, and minor extensions. A brief replication usually fits JESA better. A z-Tree/oTree tool paper can go to either: this journal has the Experimental Tools type, and JESA also takes software tools.
 
 ## Cover letter essentials
 
@@ -97,7 +97,7 @@ it lists as *not checked* still needs the manual items below.
 - Stripping author names and acknowledgments as if review were double-blind — it is single-anonymized, and the title page must identify the authors
 - Stars-only significance with no effect sizes/CIs at the group unit
 - Treating the open-access APC as a submission-time fee — it applies only after acceptance, and waivers exist
-- Sending a short replication/software note to the flagship instead of JESA
+- Sending a short replication note to the flagship instead of JESA, or a tool paper under the wrong article type
 
 ## The privacy pass (protect subjects, not authorship)
 

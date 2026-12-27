@@ -24,10 +24,12 @@ deadline-ready advice.
 - Inspect anonymity in the PDF, appendices, supplementary ZIP, code, data, demos, links, repository
   metadata, comments, acknowledgments, and file names.
 - Confirm reciprocal-reviewing and quota compliance for the author team, both of which desk-reject
-  in ICLR 2027 and both of which are decided **at the abstract deadline**, not later:
+  in ICLR 2027. Reviewer eligibility is fixed **at the abstract deadline**; quota excess is flagged then
+  and enforced at the full-paper deadline:
   - every author on 3+ submissions must review at least 6 papers, and weak or missing reviews by the
     rebuttal stage can desk-reject their papers;
-  - every submission needs at least one author registered to review 3 papers, qualified by an
+  - every submission needs at least one author registered to review 3 papers (a team with no
+    qualified author is exempt, within the one-paper cap below), qualified by an
     accepted *primary-conference* paper at a listed venue as of the abstract deadline — workshop,
     position, tiny, demo and industry papers do not qualify, and neither does an acceptance that
     lands after that date;
@@ -48,7 +50,7 @@ deadline-ready advice.
 ## Desk-reject and integrity risks
 
 - Late or missing abstract/full paper.
-- New author added after the author-list deadline.
+- Author added or removed after the abstract deadline (order may change until the full-paper deadline).
 - Template manipulation, over-limit main text, or missing required fields.
 - Non-anonymous public links, repository ownership, analytics, demo login, or organization slug.
 - Dual submission to another archival venue that violates current ICLR policy.
@@ -57,8 +59,8 @@ deadline-ready advice.
 
 ## Desk-reject triage table
 
-ICLR enforcement is strict and the consequences are public: even a withdrawn submission leaves a
-visible OpenReview trace. Triage the highest-probability rejections first.
+ICLR enforcement is strict and the consequences are public: even a submission withdrawn
+after the paper deadline leaves a visible OpenReview trace. Triage the highest-probability rejections first.
 
 | Risk | Quick test | Fix before deadline |
 | --- | --- | --- |

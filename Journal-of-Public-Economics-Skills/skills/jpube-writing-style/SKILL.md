@@ -10,14 +10,14 @@ description: Use when polishing prose for a Journal of Public Economics (JPubE /
 - The abstract exceeds 250 words or buries the policy finding
 - The intro recites results before stating the public-economics question
 - Estimates are reported without translation into welfare / revenue terms
-- References are not in author-date format
+- References are incomplete or mix citation styles
 
 ## JPubE house style
 
 JPubE is an Elsevier field journal read by public-finance specialists internationally, and its conventions are concrete. Match them:
 
 - **Abstract: 250 words maximum.** Write a concise, factual abstract stating the purpose, the principal results (with the key number), and the major policy conclusion. No literature, no equations.
-- **References: author-date (name-and-year)** in-text, per Elsevier's economics formatting; reference list alphabetical by surname. Numbered/footnote citation styles read as off-template.
+- **References: author-date (name-and-year)** is the journal style, with the list alphabetical by surname. The Guide accepts any consistent style at submission and applies the journal style at proof stage, so this is a recommendation for the first upload.
 - **Source files.** Supply editable files: Word in **single-column** layout, or LaTeX (`.tex`) — double-column is permitted only for LaTeX submissions. Keep the manuscript in an editable format, not a flattened PDF only.
 - **AI disclosure.** If generative AI assisted manuscript preparation, it must be **declared at submission**; AI may support but not substitute for your critical thinking and analysis.
 
@@ -34,7 +34,7 @@ JPubE is an Elsevier field journal read by public-finance specialists internatio
 - [ ] Abstract ≤ 250 words; states purpose, key result (with a number), policy conclusion
 - [ ] Intro leads with the government-role question, then the answer
 - [ ] Every headline estimate translated into welfare / revenue / distributional terms
-- [ ] References in author-date format, list alphabetical by surname
+- [ ] References complete and in one consistent style (author-date, alphabetical by surname, matches the journal)
 - [ ] Editable source files ready (Word single-column or LaTeX `.tex`)
 - [ ] Generative-AI use declared if applicable
 - [ ] No over-claiming beyond the design and welfare assumptions
@@ -43,7 +43,7 @@ JPubE is an Elsevier field journal read by public-finance specialists internatio
 
 - A 300-word abstract crammed with caveats and no headline number
 - Reporting elasticities the reader must convert to welfare themselves
-- Numbered or footnote references instead of author-date
+- References in mixed or incomplete styles (any one consistent style is accepted at submission)
 - A PDF-only submission with no editable Word/LaTeX source
 - Undeclared AI assistance in manuscript preparation
 
@@ -63,7 +63,7 @@ Treat this skill as an executable review pass, not a prose hint. First lock the 
 【Abstract】≤250 words, states result + policy conclusion? [Y/N]
 【Intro】leads with policy question then answer? [Y/N]
 【Estimate translation】welfare / revenue / distributional? [Y/N]
-【References】author-date, alphabetical? [Y/N]
+【References】complete, one consistent style (author-date preferred)? [Y/N]
 【Source files】Word single-column / LaTeX .tex ready? [Y/N]
 【AI declaration】prepared if applicable? [Y/N]
 【Next step】jpube-replication-and-data-policy

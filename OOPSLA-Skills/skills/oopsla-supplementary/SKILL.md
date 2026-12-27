@@ -10,7 +10,8 @@ statements, and appendices — so "supplementary" at OOPSLA is less a separate
 upload category than a *layering decision*: what must live in the reviewed
 body, what sits in appendices the body can survive without, and what waits
 for the artifact stage after acceptance. The controlling rule set is the
-current call (待核实 per cycle for upload mechanics on HotCRP); the
+current call: the 2027 call allows anonymized supplementary material but does
+not describe the upload field, so read the HotCRP form itself. The
 controlling *strategy* is the two-round review model.
 
 ## The layering rule
@@ -35,7 +36,8 @@ The supplement is reviewed under the same double-anonymous rules as the PDF:
 - Anonymized-archive services or a scrubbed zip both work; a "private repo we
   can add reviewers to" does not — access events identify reviewers, which
   breaks the process from the other direction.
-- Rename internal project codenames that are Googleable to your group.
+- Scrub internal project codenames that are Googleable to your group, but keep the
+  system's own name: the 2027 FAQ says not to change it.
 
 ## Consistency: the silent killer across rounds
 

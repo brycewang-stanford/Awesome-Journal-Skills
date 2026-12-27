@@ -9,11 +9,11 @@ description: Use when deciding which jais-* sub-skill to invoke next, or when se
 
 This is the router. It does not replace any specialized skill; it tells you **which jais-* skill to use right now** for your manuscript aimed at the *Journal of the Association for Information Systems* (JAIS).
 
-Default assumption: unless the user says otherwise, treat the target as JAIS — the **flagship journal of the Association for Information Systems (AIS)**, a Senior Scholars' Basket member that publishes "the highest quality scholarship in the field of information systems." JAIS's identity is **theory-forward and methodologically plural**: it is "inclusive in topics, level and unit of analysis, theory, method and philosophical and research approach" and "encourages theory based multi- or inter-disciplinary research" (about page, 检索于 2026-06；以官网为准). The defining tell of JAIS versus its siblings is that **theory is a first-class contribution in its own right** — JAIS runs a standalone **Theory** category for "original theory" alongside empirical Research Articles, design research, and literature reviews.
+Default assumption: unless the user says otherwise, treat the target as JAIS — the **flagship journal of the Association for Information Systems (AIS)**, one of the eleven journals on the Senior Scholars' List of Premier Journals (the former Basket of 8), which publishes "the highest quality scholarship in the field of information systems." JAIS's identity is **theory-forward and methodologically plural**: it is "inclusive in topics, level and unit of analysis, theory, method and philosophical and research approach" and "encourages theory based multi- or inter-disciplinary research" (about page, 检索于 2026-06；以官网为准). The defining tell of JAIS versus its siblings is that **theory is a first-class contribution in its own right** — JAIS runs a standalone **Theory** category for "original theory" alongside empirical Research Articles, design research, and literature reviews.
 
-So the first routing question is not "is the method sound?" but **"which of the seven JAIS categories is this, and does the contribution match that category's bar?"** The seven categories (each with its own Senior Editor) are: **Research Articles**, **Theory**, **Literature Reviews**, **Research Perspectives**, **Foundational Research on Novel Digital Phenomena**, **Editorials**, and **Policy and Impact** (检索于 2026-06；以官网为准).
+So the first routing question is not "is the method sound?" but **"which of the seven JAIS categories is this, and does the contribution match that category's bar?"** The seven categories (five have a named Senior Editor; Research Articles and Editorials do not) are: **Research Articles**, **Theory**, **Literature Reviews**, **Research Perspectives**, **Foundational Research on Novel Digital Phenomena**, **Editorials**, and **Policy and Impact** (检索于 2026-06；以官网为准).
 
-> Editorial team and policies change: Monideepa Tarafdar is Editor-in-Chief (effective Sept 1, 2024). Treat the masthead, category SEs, and any impact-factor figure as 待核实 and re-verify at aisel.aisnet.org/jais.
+> Editorial team and policies change: Monideepa Tarafdar is Editor-in-Chief (effective Sept 1, 2024). The masthead and category SEs were re-read on 2026-12-27, when the About page gave 2025 impact factors of 7.5 (3-year) and 9.3 (5-year). Re-check them at aisel.aisnet.org/jais before quoting.
 
 ## When to trigger
 
@@ -70,9 +70,9 @@ JAIS is plural, and the binding constraint differs by archetype. Read the archet
 
 ## Difference vs. MISQ / ISR / JMIS / Management Science
 
-- **JAIS**: the AIS's own flagship; the most explicit "theory and method as contributions in their own right" stance — a standalone Theory category, developmental reviewing, methodological/philosophical pluralism. Double-blind; APA 7th; ManuscriptCentral; Green OA, no APC.
+- **JAIS**: the AIS's own flagship; the most explicit "theory and method as contributions in their own right" stance — a standalone Theory category, developmental reviewing, methodological/philosophical pluralism. Double-blind; APA 7th; ManuscriptCentral; Green OA, no APC stated.
 - **MISQ**: sister Basket journal with a stronger **design-science genre identity**, a strict page-limit-counts-everything rule, and a pluralistic transparency commitment uploaded at submission.
-- **ISR**: INFORMS quarterly, sociotechnical and **intradisciplinary**, behavioral and analytical co-equal; 32/38-page caps; a required ~500-word contribution statement.
+- **ISR**: INFORMS quarterly, sociotechnical and **intradisciplinary**, behavioral and analytical co-equal; 32/38-page caps; a required contribution statement of fewer than 500 words.
 - **JMIS**: Basket journal with a more applied-systems/economic-modeling tilt and its own conventions.
 - **Management Science**: broad INFORMS management/OR journal (charges a submission fee) — not IS-specific.
 

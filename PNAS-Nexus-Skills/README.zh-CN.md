@@ -40,7 +40,7 @@ Materials and Methods**；**强制性**的数据/代码存放政策（含原始�
 | 收录口径       | 宽、且明确鼓励跨学科；编委会横跨 NAS + NAE + NAM             | 为**另一个分部**的读者而写                                   |
 | Significance Statement | **50–120 词**（注意**下限**），面向广义读者          | 过短同样不合规，不只是过长才不合规                          |
 | 摘要           | **≤250 词**，单段，**无小标题**                               | 至少量化一个结果                                            |
-| 篇幅           | **以页数计**（Research Report 建议 6 页 / 上限 12 页 ≈ 4000 词、50 条文献、4 个图表），按类型不同 | 图注、表注、摘要、significance 都计入页数 |
+| 篇幅           | **以页数计**（Research Report 建议 6 页 ≈ 4000 词、50 条文献、4 个图表；上限 12 页），按类型不同 | 图注、表注、摘要、significance 都计入页数 |
 | 方法位置       | **Materials and Methods 保留在正文**                          | 不能只放在 Supporting Information                           |
 | 数据与代码     | **强制**在发表时存入公共仓库；留存原始图像；用 `[dataset]` 标注引用；不合规可被拒稿/撤稿 | 边做边搭建存放包                                            |
 | 参考文献       | **投稿时任何可读风格均可**                                    | 投稿阶段不必硬套某家格式——干净、完整、可对应即可            |
@@ -127,7 +127,7 @@ pnasnexus-rebuttal       （评审之后）
 
 ### 资源
 
-- [`resources/official-source-map.md`](resources/official-source-map.md) —— 权威事实底稿（主编、APC、许可证、篇幅、政策），带访问日期与"待核实"标记
+- [`resources/official-source-map.md`](resources/official-source-map.md) —— 权威事实底稿（主编、APC、许可证、篇幅、政策），带访问日期与易变项说明
 - [`resources/external_tools.md`](resources/external_tools.md) —— OA/APC 页面、存放仓库、报告规范、图/统计工具、PNAS Nexus 官方页面
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) —— **真实、经网络核实的 PNAS Nexus 论文**（`10.1093/pnasnexus/…` DOI），覆盖三个分部，含姊妹刊混淆护栏
 - [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) —— Significance Statement + 摘要的 before→after（虚构教学示例）
@@ -158,8 +158,8 @@ pnasnexus-rebuttal       （评审之后）
 出品。其中所有指标（词数/页数、数量上限、费用、许可证选项、政策规则）反映写作时（**访问日期 2026-06-23**）公开
 的作者指南，并在 [`resources/official-source-map.md`](resources/official-source-map.md) 中附来源记录——投稿前
 **务必对照当前的 [PNAS Nexus 作者指南](https://academic.oup.com/pnasnexus/pages/general-instructions)** 核实。
-**APC 金额按地区/类型个性化**，**必须在 OUP 计算器中实时确认**；OUP 不公布固定刊例（公开第三方数据库口径不一，
-约 **US$2,200–4,200**），实际计费金额按地区/类型而异，且可能被减免或豁免。主编会轮换，投稿时请再核实在任主编。
+OUP 收费表中的 **APC 为 USD 3,599（Brief Report 为 USD 2,101）**（2026-07-02 存档页，2026-12-28 读取）；
+金额因文章类型而异，并按通讯作者所在国家减免或豁免，**投稿时必须在 OUP 计算器中实时确认**。主编会轮换，投稿时请再核实在任主编。
 
 ---
 

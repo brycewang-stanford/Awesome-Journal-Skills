@@ -24,7 +24,7 @@ Keep each as a versioned file next to the results it explains:
 | Run | per-experiment: commit hash, config snapshot, fault schedule, raw-log location, analysis-script hash | figures that cannot be regenerated at revision time |
 
 The run ledger has a second life NSDI makes unusually likely: a **one-shot revision**
-letter can demand new measurements on the same setup, 3-4 months after submission,
+letter can demand new measurements on the same setup, about three months after submission,
 at a subsequent deadline. Teams with ledgers rerun in days; teams without them
 rebuild the testbed from memory.
 

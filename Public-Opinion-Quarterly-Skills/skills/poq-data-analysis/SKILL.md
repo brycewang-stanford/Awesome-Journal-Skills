@@ -1,6 +1,6 @@
 ---
 name: poq-data-analysis
-description: Use when executing and reporting the analysis for a Public Opinion Quarterly (POQ) manuscript so it survives expert, double-blind review — design-based inference that respects survey weights, strata, and clusters, honest uncertainty, robustness, and reproducibility. POQ verifies that code reproduces every table and figure. Guides analysis norms; it does not fabricate results.
+description: Use when executing and reporting the analysis for a Public Opinion Quarterly (POQ) manuscript so it survives expert, double-blind review — design-based inference that respects survey weights, strata, and clusters, honest uncertainty, robustness, and reproducibility. POQ requires replication files that reproduce every table and figure. Guides analysis norms; it does not fabricate results.
 ---
 
 # Data Analysis (poq-data-analysis)
@@ -44,7 +44,8 @@ Design decisions live in `poq-survey-design-and-measurement`.
 - One **master script** regenerates every table and figure from the (raw or constructed) data.
 - **Set and report seeds** for bootstrap, multiple imputation, simulation, and any stochastic step.
 - Pin software/package versions (`renv.lock`, `requirements.txt`, recorded `ssc`/`net` installs).
-- Keep table/figure numbers matched to script outputs — POQ re-runs the package against the exhibits.
+- Keep table/figure numbers matched to script outputs — the script must produce the exhibits exactly as
+  they appear in the accepted manuscript.
 
 ## POQ replication acceptance gate
 
@@ -78,7 +79,7 @@ Keep the decisive checks in the body and the exhaustive battery in the supplemen
 the executed chain in the [JF execution walkthrough](../../../Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md).
 ## Anti-patterns
 
-- Naive IID standard errors on a weighted, clustered survey (the most common POQ analysis flaw)
+- Naive IID standard errors on a weighted, clustered survey (a common flaw in survey analysis)
 - Stars-only tables with no effect sizes, intervals, or margins of error
 - Weighting the estimate but ignoring the weights/design in the variance
 - p-hacking / HARKing exploratory subgroup results into hypotheses

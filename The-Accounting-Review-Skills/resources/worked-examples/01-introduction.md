@@ -124,7 +124,7 @@ Mapped to the skill checklists:
 - **Claim calibrated to evidence** — "interpret cautiously as causal," with stated boundary conditions
   (U.S. public firms, rated bank debt, sample period), per `tar-contribution-framing`'s causal
   calibration; no policy overreach.
-- **Anonymized prose** — the self-citation is third-person, not "in our earlier work," per
+- **Anonymized prose** — the self-identifying "in our earlier work" is gone, per
   `tar-writing-style`'s anonymization rule.
 
 > **On the abstract (not shown above):** the companion abstract for this paper must be **≤ 150 words**

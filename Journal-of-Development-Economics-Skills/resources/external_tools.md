@@ -80,7 +80,7 @@ deposited to Mendeley Data. Check licenses and current access terms before use.
 - Set and report random seeds for bootstrap / randomization inference / simulation
 - A README documenting data provenance, construction steps, and how to reproduce each exhibit
 - **Deposit data, programs, and computational details to Mendeley Data** (JDE's hosting partner), posted alongside the published article; verify the current policy on the official page
-- For restricted/proprietary survey data (e.g., government microdata), provide the programs and a clear access path even if raw data cannot be redistributed
+- For restricted/proprietary survey data (e.g., government microdata), notify the editors at submission (exceptions are not considered later), and provide the programs and a clear access path
 
 ## 6. Writing & references
 - Reference managers: Zotero, BibTeX/BibLaTeX, EndNote — JDE accepts any consistent style at submission (applied at the proof stage), so set author-date and keep it consistent

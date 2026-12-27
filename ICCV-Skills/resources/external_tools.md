@@ -52,8 +52,8 @@ read is recorded in [`official-source-map.md`](official-source-map.md).
 ## Do not infer
 
 - Do not project the 2025 page cap, author kit, 25-submission cap, rebuttal format, author
-  LLM rule or Findings workshop onto 2027 — all 待核实 until the Author Guidelines are
-  posted. The 2025 same-day supplement deadline is already superseded.
+  LLM rule or Findings workshop onto 2027 — none is published until the Author Guidelines are
+  posted (checked 2026-12-28). The 2025 same-day supplement deadline is already superseded.
 - Do not treat community trackers' tier counts (orals, Highlights) as official
   statistics; label them reported.
 - If official pages conflict, the newest chairs' communication controls; record the

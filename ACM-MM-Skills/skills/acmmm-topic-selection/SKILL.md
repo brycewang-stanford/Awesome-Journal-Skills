@@ -38,8 +38,8 @@ at a seam between media*.
 ## Picking the thematic area
 
 The main track is split into thematic areas (Multimodal Fusion; Generative and Foundation
-Models; Search and Recommendation; Emotional and Social Signals; Art and Culture; Systems;
-Transport and Delivery; Responsible Multimedia; and more). The area is not cosmetic — it
+Models; Search and Recommendation; Emotional and Social Signals; Art and Culture;
+Data Systems Management and Indexing; Transport and Delivery; Responsible Multimedia; and more). The area is not cosmetic — it
 selects your reviewers. Name the **primary** area honestly; if the paper genuinely spans
 two, pick the one whose reviewers can best judge the *contribution*, not the application.
 

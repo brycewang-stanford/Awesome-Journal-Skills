@@ -26,7 +26,7 @@ or provide a data-availability statement explaining why sharing is not possible.
 - **readme.txt (required)** — must specify the **software/OS used**, **program execution order**,
   **expected computation time**, and **random seeds** where applicable. These requirements are notably
   specific, reflecting reproducibility norms for simulation-heavy work.
-- **Format & delivery**: package as **open-standard archives — .zip, .gz, or .gzip** — to the RED
+- **Format & delivery**: package as **open-standard archives — .zip, .gz, or .gzip** (no spaces in file names) — to the RED
   data/code editor **Christian Zimmermann**.
 - **Posting & indexing**: materials are posted on the **RED website** and indexed on **RePEc** (the RED
   **"Computer Codes"** series at IDEAS/RePEc).
@@ -87,7 +87,7 @@ red-archive-v1.zip
 For runtime, be honest at the step level: a global-solution model whose full rerun takes days should say
 so in readme.txt and provide cached intermediates plus the code that regenerates them.
 
-## Failure modes the code editor's check catches
+## Failure modes to catch before sending the archive
 
 - Code that solves a slightly different model than the paper's final equations (drift across revisions)
 - Hard-coded local paths or undeclared toolbox dependencies that break execution on another machine

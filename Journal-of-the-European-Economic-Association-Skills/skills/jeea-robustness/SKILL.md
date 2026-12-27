@@ -33,7 +33,7 @@ A general-interest referee does not want a wall of extra columns — they want t
 
 - **One threat, one exhibit, one sentence.** Each robustness check maps to a named objection and a one-line conclusion.
 - **Main result = the credible estimator.** Do not bury the heterogeneity-robust DID in an appendix while TWFE leads.
-- **Stability, not significance-chasing.** The point is the magnitude holds, not that it stays starred (and there are no stars at JEEA).
+- **Stability, not significance-chasing.** The point is the magnitude holds, not that it stays starred.
 - **Pre-empt, don't pad.** Cut robustness checks no referee would ask for; add the ones `jeea-referee-strategy` flags.
 
 ## Execution bridge (StatsPAI / Stata MCP)

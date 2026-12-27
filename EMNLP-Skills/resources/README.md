@@ -10,7 +10,7 @@ exemplars, and prepare reproducibility artifacts without dragging in the economi
 | --- | --- |
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | Watch a fictional multilingual-summarization first page rebuilt from architecture-first to phenomenon-first. Illustrative only; no policy invented. |
 | [`exemplars/library.md`](exemplars/library.md) | Benchmark against six real EMNLP papers verified on the ACL Anthology, with an anti-misattribution guard for sibling ACL-family venues. |
-| [`official-source-map.md`](official-source-map.md) | Confirm the current EMNLP/ARR sources — cycle dates, format, checklist, commitment — before giving submission-ready advice, including the access-method note and the 待核实 list. |
+| [`official-source-map.md`](official-source-map.md) | Confirm the current EMNLP/ARR sources — cycle dates, format, checklist, commitment — before giving submission-ready advice, including the access-method note and the recheck list. |
 | [`external_tools.md`](external_tools.md) | Open the live conference and ARR surfaces and run the five author-side verification passes. |
 | [`code/README.md`](code/README.md) | Use the shared ML conference reproducibility kit plus the NLP-specific checks (prompts, model snapshots, decoding parameters, annotation materials) it cannot automate. |
 

@@ -1,6 +1,6 @@
 ---
 name: jaar-review-process
-description: Use to understand how the Journal of the American Academy of Religion (JAAR) evaluates a manuscript — editor pre-screening for broad significance, double-blind review, a roughly 90% rejection rate, a months-long timeline, and a commissioned-only book-review section. Sets expectations and shapes the article to survive; it does not contact editors.
+description: Use when you need to understand how the Journal of the American Academy of Religion (JAAR) evaluates a manuscript — editor pre-screening for broad significance, double-blind review, a roughly 90% rejection rate, a months-long timeline, and a commissioned-only book-review section. Sets expectations and shapes the article to survive; it does not contact editors.
 ---
 
 # Review Process (jaar-review-process)
@@ -27,7 +27,7 @@ review. Knowing the gates lets you avoid the common early deaths and set realist
 4. **Timeline.** Plan for a months-long process — up to **six months** to a final decision (an average
    time to first decision around **106 days** was reported for 2022; OUP has posted no newer figure).
 5. **Decisions.** Reject, revise and resubmit, or accept; expect substantive revision for promising work
-   (handled in `jaar-revision-and-response`).
+   (handled in `jaar-revision-and-response`). These categories are common practice; the author pages do not list them.
 
 ## Book reviews (a separate, commissioned track)
 
@@ -63,13 +63,13 @@ review. Knowing the gates lets you avoid the common early deaths and set realist
 
 ## The two-gate map of a JAAR decision
 
-A manuscript at the AAR's flagship Oxford University Press journal passes through gates in order; most
-deaths happen at Gate 1, before a referee ever sees the file.
+A manuscript at the AAR's flagship Oxford University Press journal passes through gates in order;
+Gate 1 comes before a referee ever sees the file.
 
 | Gate | Who decides | Common failure |
 |------|-------------|----------------|
 | 1 — Editorial pre-screen | Editorial office | "Reframe for broad significance" or "another journal suits this" |
-| 2 — Double-anonymous review | 2+ referees across methods | Split reports; under-theorized; confessional tone |
+| 2 — Double-anonymous review | External referees (number not stated) | Split reports; under-theorized; confessional tone |
 | 3 — Editor adjudication | Editor | R&R conditions misread as optional |
 
 The takeaway: optimize for Gate 1 first. A brilliant essay that reads as subfield-only never reaches a

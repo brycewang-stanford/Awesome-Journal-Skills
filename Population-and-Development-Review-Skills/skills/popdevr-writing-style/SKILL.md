@@ -41,8 +41,8 @@ not about generating claims.
   **Harvard style** (author–date) once a paper is accepted: give all author names in the reference list and use "et al." in
   text for more than two authors.
 - **Abstract & keywords.** Include a concise abstract and keywords; an older Wiley instructions page asks for a
-  **150-word** abstract and a title within 70 characters, while the current author guidelines state neither;
-  aim for 150 words. 待核实.
+  **150-word** abstract and a title within 70 characters, while the current author guidelines state neither
+  (read 2026-12-28); aim for 150 words.
 - **Anonymize.** Review is **double-anonymized** — remove all identifying information about all
   co-authors; avoid self-identifying references ("as we showed in…") and strip identifying file metadata
   (see `popdevr-submission`).
@@ -50,7 +50,7 @@ not about generating claims.
 ## Fit the length norms
 
 - Research Articles are typically **~8,000–10,000 words**; Notes & Commentary are much shorter. Treat
-  these as norms (confirm any portal cap on the author page). 待核实.
+  these as norms: the author guidelines say "typically" and state no cap.
 - Move full life tables, sensitivity grids, and extended results to the **supporting information**.
 - Cut throat-clearing and literature dumps; engage the population-and-development conversation, not every
   paper (see `popdevr-literature-positioning`).

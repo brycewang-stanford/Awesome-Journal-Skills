@@ -52,6 +52,7 @@ Academy of Management author page before submitting.
 - [ ] Every box is a defined construct; every arrow maps to a proposition or stated mechanism
 - [ ] A propositions table accompanies papers with many propositions
 - [ ] Figure labels and numbering match the text exactly
+- [ ] Tables and figures placed at the end of the manuscript, with "Insert Figure 1 Here" notes between paragraphs (AOM author resources)
 
 ## 7. References
 
@@ -63,8 +64,8 @@ Academy of Management author page before submitting.
 ## 7b. Contribution bar
 
 - [ ] Clears Whetten's What/How/Why/Who-Where-When (AMR 1989, DOI 10.5465/amr.1989.4308371)
-- [ ] Constructs meet Suddaby's clarity criteria (AMR 2010, DOI 10.5465/amr.2010.0419)
-- [ ] Contribution differentiated from the nearest prior theory (top reject reason)
+- [ ] Constructs meet Suddaby's clarity criteria (AMR 2010, DOI 10.5465/amr.35.3.zok346)
+- [ ] Contribution differentiated from the nearest prior theory (a common objection)
 - [ ] Propositions are testable in principle (AMR scope: "testable knowledge-based claims")
 
 ## 8. Ethics & portal (ScholarOne)

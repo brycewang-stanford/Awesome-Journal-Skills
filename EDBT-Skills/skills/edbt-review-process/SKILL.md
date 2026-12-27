@@ -1,6 +1,6 @@
 ---
 name: edbt-review-process
-description: Use when reasoning about how an EDBT research submission is evaluated, covering Microsoft CMT reviewing, the author-feedback phase, the accept / revise / reject decision, the in-cycle revise-and-resubmit second read by the original reviewers, which edition each cycle feeds, and how EDBT's rolling model differs from SIGMOD/VLDB/ICDE and the co-located ICDT.
+description: Use when reasoning about how an EDBT research submission is evaluated, covering Microsoft CMT reviewing, the author-feedback phase, the accept / revise / reject decision, the in-cycle revise-and-resubmit and its second round of reviews, which edition each cycle feeds, and how EDBT's rolling model differs from SIGMOD/VLDB/ICDE and the co-located ICDT.
 ---
 
 # EDBT Review Process
@@ -8,7 +8,7 @@ description: Use when reasoning about how an EDBT research submission is evaluat
 Model the pipeline before interpreting any single review. EDBT's process is a **multiple-cycle
 rolling model** with a real **in-cycle revise-and-resubmit**: within one cycle, a paper is reviewed,
 gets an author-feedback exchange, receives **accept / revise / reject**, and — if *revise* — is
-revised and re-read by the same reviewers before a final accept/reject. The most consequential
+revised and given a second round of reviews before a final accept/reject. The most consequential
 mental shift for authors arriving from a one-shot conference is that a *revise* is a genuine second
 chance inside the same cycle, not a soft rejection.
 
@@ -23,8 +23,8 @@ chance inside the same cycle, not a soft rejection.
 - The cycle includes a brief **author-feedback phase** on the initial reviews, in which authors may
   only clarify misunderstandings, then a first notification
   of **accept / revise / reject**.
-- A **revise** becomes a revised submission plus a change letter, re-read — generally by the
-  original reviewers — for a second notification of accept / reject **within the cycle**.
+- A **revise** becomes a revised submission plus a change letter, given a second round of
+  reviews (the call does not say they come from the same reviewers) for a second notification of accept / reject **within the cycle**.
   Revisions get about one month. The 2027 reviewer guidelines allow rejection at this point only if
   a requested item was not satisfactorily done.
 - A small number of papers are accepted with **shepherding** after the revision.
@@ -46,7 +46,7 @@ repairable papers.
 
 ## How EDBT differs from its siblings
 
-- **vs. SIGMOD / ICDE:** those publish in the paywalled ACM DL / IEEE Xplore and run their own cycle
+- **vs. SIGMOD / ICDE:** those publish in the ACM DL (open access since 2026) / IEEE Xplore and run their own cycle
   structures; EDBT's identity is the **OpenProceedings open-access** record and the **three-cycle
   rolling** cadence. Never assume a shared calendar or template.
 - **vs. VLDB / PVLDB:** PVLDB is a journal-style monthly pipeline with its own revision mechanics;
@@ -68,7 +68,7 @@ higher on the measurement itself: methodology, coverage, and repeatability are t
 [Before submission]  subject-area tags + cycle choice -> reviewer pool + timing   (largest lever)
 [Author feedback]    factual corrections, targeted clarifications, misread fixes
 [Revise]             the strongest lever: a revised paper + point-by-point change letter,
-                     re-read by the same reviewers inside the cycle
+                     given a second round of reviews inside the cycle
 [After reject]       no appeal; reroute to a sibling venue or journal, and mind the 12-month ban
 ```
 

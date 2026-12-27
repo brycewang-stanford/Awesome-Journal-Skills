@@ -6,7 +6,7 @@
 中国科学技术协会主管、**中国通信学会(China Institute of Communications)** 与**人民邮电出版社有限
 公司**主办的通信学科中文旗舰**月刊**，聚焦通信理论与技术、无线/移动通信、网络与交换、信息安全与
 密码、信号处理等方向。给出提交建议前，请重新打开官网《投稿须知》与《稿件格式要求》核对当期口径。
-凡无法确认的事实标注 **待核实**，本包不杜撰任何影响因子、录用率或主编姓名。
+凡未读到官方来源的事实标注 **待核实**，读过官网而官网未规定的直接写明，本包不杜撰任何影响因子、录用率或主编姓名。
 
 ## 官网与投稿系统已迁移（重要）
 
@@ -15,12 +15,16 @@
 - 旧网址 `infocomm-journal.com/txxb` 与 `cbpt.infocomm-journal.com` **不要再用**：2026-12-27 打开时
   返回的是"内容审核中"的拦截页，不是本刊页面。官网个别旧页面仍链接到旧域名。
 - 编辑部 2026-02-28 防诈骗声明（来源 9）：官方网站只有 joconline.com.cn，官方邮箱为
-  `txxb@bjxintong.com.cn` 与 `zx@bjxintong.com.cn`。
+  `txxb@bjxintong.com.cn` 与 `zx@bjxintong.com.cn`。投稿须知另写邮箱后缀为 @ptpress.com.cn 或 @bjxintong.com.cn，首页
+  也列有 `xuebao@ptpress.com.cn`（2026-12-27 读）；以较新的防诈骗声明为准，存疑时打编辑部电话核对。
+- **仿冒站提醒**：[Hijacked Journal Checker 清单](https://docs.google.com/spreadsheets/d/1ak985WGOgGbJRJbZFanoktAN_UFeExpE/)（Retraction Watch，2026-12-28 查阅）把使用本刊
+  ISSN 1000-436X 的 `jocs.review` 列为仿冒站。投稿只从 https://www.joconline.com.cn/ 进入。
 
 ## 访问方式说明 (access-method note)
 
 2026-12-27 复核时，新官网各信息页均可**直接读取**，投稿系统只读到登录页。"下载中心"的文件列表由
-脚本载入，**未能读取**，因此正文模版的版本与内容未核。标注"未重读"的行沿用原访问日期。
+脚本从带查询参数的地址载入，本站 robots.txt 不允许自动访问这类地址，因此**没有读取**，正文模版的版本与
+内容未核。标注"未重读"的行沿用原访问日期。
 
 ## 主要来源
 
@@ -88,13 +92,24 @@
   （源 4）。
 - **当前专题**："面向6G的绿色通信与计算融合网络"，截稿 2026-12-31，2027 年 3 月出版（源 10）。
 
+## 官网未规定的事项
+
+以下各项于 2026-12-27 读过投稿须知、稿件格式要求、审稿流程、期刊介绍、道德声明与期刊协议（源 1—4、6），
+官网没有写明：
+
+- **影响因子**：期刊介绍没有给出数值（源 4）。二手站点所列数值不作依据，需要时查当年引证报告并注明年份。
+- **AI 工具使用与披露政策**、**ORCID**、**数据可用性声明**：均未提及。
+- **补充材料的接收方式、格式与大小**：均未提及。
+- **投稿系统状态名称、开票口径、收录进各数据库的时点**：均未写明。
+- **修回稿份数**：审稿流程只要求退修阶段上传修改说明，没有要求同时交干净稿与标注稿（源 3）。
+
 ## 待核实清单（正文一律标注）
 
-1. **影响因子**：二手记为约 1.84（综合约 2.02），来源为期刊点评类站点 → **待核实**。
-2. **正文模版的版本与细则**：下载中心未能读取 → **待核实**。读到的页面只提 Word 版稿件，未见 LaTeX
-   模板。
-3. **AI 工具使用与披露政策**、**ORCID**、**数据可用性声明**：读到的页面均未提及 → **待核实**。
-4. **补充材料的格式与大小**：读到的页面均未提及 → **待核实**。
+1. **正文模版的版本与细则** → **待核实**。2026-12-27 试过：下载中心地址受 robots.txt 限制，未读；
+   `https://www.joconline.com.cn/zh/info/15281/` 返回的页面没有正文；Wayback Machine 当日离线；搜索结果只
+   显示旧官网下载中心（`infocomm-journal.com/txxb/CN/column/column120.shtml`，旧域名勿用）列有一份 2020-05-28 的
+   《通信学报》论文模板，是否沿用不明。读到的页面只提 Word 版
+   稿件，未见 LaTeX 模板。
 
 > 使用纪律：任何写入技能正文的数字若来自本表"待核实"项，必须在正文保留 **待核实** 标注，或改写为
 > "以投稿系统内最新通知为准"。切勿把二手影响因子、录用率写成确定事实。
@@ -121,7 +136,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     "file_format": {"value": "upload both Word and PDF; do NOT delete authors, affiliations or funding from the manuscript (the system strips them for review), so an ANON finding on the author block does not apply here", "source": "https://www.joconline.com.cn/zh/info/15280/"},
     "reference_style": {"value": "numbered in citation order, all cited in the text; first 3 authors then et al; foreign author names in capitals, family name first; type codes [J]/[M]/[C]/[D]/[EB/OL]", "source": "https://www.joconline.com.cn/zh/info/15279/"},
     "data_code_policy": {"value": "raw data or source code must be provided when the editors ask for it; no mandatory data availability statement found", "source": "https://www.joconline.com.cn/zh/info/15282/"},
-    "template": {"value": null, "note": "the guide points to a 正文模版 in the download centre, whose file list loads by script and could not be read"},
+    "template": {"value": null, "note": "the guide points to a 正文模版 in the download centre, whose file list sits behind query URLs that robots.txt disallows, so it was not read; only Word is mentioned"},
     "llm_policy": {"value": null, "note": "not stated in the guide, format, ethics or agreement pages read on 2026-12-27"}
   }
 }

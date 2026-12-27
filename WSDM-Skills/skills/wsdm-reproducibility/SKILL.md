@@ -6,7 +6,7 @@ description: Use when hardening the reproducibility of a WSDM paper built on log
 # WSDM Reproducibility
 
 Make a web-search/data-mining paper re-derivable. WSDM has no reproducibility
-checklist to fill (none surfaced for current editions; 待核实 each cycle) - which
+checklist to fill (neither WSDM 2027 call mentions one, read 2026-12-28; recheck each cycle) - which
 raises the bar rather than lowering it, because reviewers apply the norm
 without giving you a form to hide behind. The venue-specific twist: WSDM
 evidence usually comes from *behavioral* data (queries, clicks, follows,
@@ -96,7 +96,7 @@ evidence tier, and put the tier in the paper:
 
 ## Privacy is a reproducibility constraint, not an excuse
 
-WSDM requires an ethical-considerations section; user-data handling belongs in
+WSDM's call asks for an ethical-considerations section; user-data handling belongs in
 it. De-identification, aggregation thresholds, and consent/ToS basis for the
 data should be stated - and any released sample must survive a re-identification
 sniff test (rare queries and long-tail items are quasi-identifiers). "We cannot

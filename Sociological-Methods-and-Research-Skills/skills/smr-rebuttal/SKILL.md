@@ -50,7 +50,7 @@ response most likely to draw a second-round rejection.
 
 ## Track the revision clock
 
-- Note the deadline and whether it is a major or minor revision; request an extension early if a new
+- Note the deadline and whether it is a Revise & Resubmit or a Conditional Accept; request an extension early if a new
   simulation or derivation needs real time.
 - Keep the revised manuscript fully **anonymized** for re-review and update the **availability
   statement** and **AI disclosure** if materials changed.

@@ -41,7 +41,7 @@ git diff submitted..camera-ready -- '*.tex' | grep -E '^\+' | \
 | Author block, ORCIDs, affiliations | PACMPL is a journal; metadata errors persist in the ACM DL record forever |
 | Acknowledgements and grants | Were deleted for full double-blind; restore from the pre-anonymization commit, not memory |
 | Third-person self-citations | Rewrite to first person where it reads naturally, and unmask anonymized citations |
-| Rights and open access | PACMPL is Gold OA. The POPL 2027 call: no APC for authors at ACM Open institutions, otherwise $500 (ACM/SIG members) or $750 (non-members) for 2027 conferences, waivers rare. Check your institution's ACM Open status early |
+| Rights and open access | PACMPL is Gold OA. The POPL 2027 call: no APC for authors at ACM Open institutions, otherwise $500 (ACM/SIG members) or $750 (non-members) for 2027 conferences, waivers rare. SIGPLAN says it helps authors in need who are outside ACM Open (https://blog.sigplan.org/2026/07/20/sigplan-budget/). Check your institution's ACM Open status early |
 | Artifact badge placement | Badges from artifact evaluation print on the published article; coordinate timing with `popl-artifact-evaluation` |
 | Citation form | Your own paper is now PACMPL vol(POPL), article N — teach your BibTeX file before others copy it wrong |
 
@@ -52,7 +52,9 @@ conference runs mid-January (January 10-16, 2027, Mexico City). That quarter mus
 absorb: the committee revision (three weeks in 2027), artifact evaluation, PACMPL production, visa and
 travel arrangements for a January international trip, and the talk. Book the visa
 appointment the week of notification; for many nationalities it is the longest pole. The 2027 call encourages but does not require
-a talk, and offers a remote option, so a refused visa does not endanger publication.
+a talk, and offers a remote option, so a refused visa does not endanger publication. POPL 2027 fees, tax
+included, start at $300 for an author's virtual presentation pass and $900 (student member) to
+$1,140 (non-member) for the 3-day main conference (Cvent price list, read 2026-12-28).
 
 ## Output format
 

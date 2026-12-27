@@ -37,7 +37,7 @@ The smoke checker validates package hygiene, not venue policy. On top of it, ver
 - Dangerous artifacts (working exploits, malware, live tooling) need gating and a
   responsible-disclosure posture consistent with the paper's ethics section.
 - Withheld artifacts require a CCS-accepted reason (license, disclosure embargo, subject
-  safety) plus a partial, synthetic, or redacted substitute.
+  safety, premature-release risk) plus a partial, synthetic, or redacted substitute.
 
 This is not the economics/Stata kit used by the journal packs in this repository; do not
 import DiD/IV/RDD tooling here.

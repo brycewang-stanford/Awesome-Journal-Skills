@@ -10,7 +10,7 @@ description: Use when a Journal of International Marketing (JIM) manuscript is u
 - The paper was just submitted and the team wants to know what happens next
 - Months have passed with no word and someone wants to nudge the editor
 - The group is estimating revision timelines for planning (tenure clocks, dissertations)
-- Pre-submission, to engineer around JIM's known desk-reject triggers
+- Pre-submission, to engineer around JIM's likely desk-reject triggers
 
 ## The pipeline
 
@@ -21,7 +21,9 @@ description: Use when a Journal of International Marketing (JIM) manuscript is u
 
 ## Desk-reject triggers specific to JIM
 
-- **Single-country data, no cross-national theory.** The setting is foreign; the theory is not international. The most common trigger by reputation.
+Pack judgment from the journal's scope; AMA publishes no such list.
+
+- **Single-country data, no cross-national theory.** The setting is foreign; the theory is not international. A frequent trigger by reputation.
 - **Culture as epilogue.** Country differences found, then explained post hoc with a cultural dimension never hypothesized.
 - **No equivalence evidence.** Cross-country scale comparisons with no invariance testing or translation protocol.
 - **Domestic replication abroad.** "X, established in the U.S., holds in country Y" with no boundary-condition theorizing.

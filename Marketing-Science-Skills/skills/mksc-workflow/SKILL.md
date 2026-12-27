@@ -9,7 +9,7 @@ description: Use when deciding which mksc-* sub-skill to invoke next, or when se
 
 This is the router. It does not replace any specialized skill; it tells you **which mksc-* skill to use right now** for your Marketing Science manuscript.
 
-Default assumption: unless told otherwise, the target is **Marketing Science**, the flagship quantitative-marketing journal of the INFORMS Society for Marketing Science (ISMS), published by INFORMS. Its editorial statement says it "focuses primarily on articles that answer important research questions in marketing using mathematical modeling." The dominant genres are **structural econometric models** and **analytical (game-theoretic) models**; econometrics, ML, surveys, and experiments are welcome only when they develop, test, or rigorously apply a formal model. The non-negotiable bar is therefore: an important marketing question answered through a model, not a reduced-form correlation. Senior Editors and Associate Editors (not standing departmental Area Editors) route the paper; the editor and reviewers will press equally on "does the model identify the effect?" and "what do we learn about marketing?"
+Default assumption: unless told otherwise, the target is **Marketing Science**, the flagship quantitative-marketing journal of the INFORMS Society for Marketing Science (ISMS), published by INFORMS. Its editorial statement says it "focuses primarily on articles that answer important research questions in marketing using mathematical modeling." The dominant genres are **structural econometric models** and **analytical (game-theoretic) models**; econometrics, ML, surveys, and experiments are welcome, and the guidelines also consider empirical papers that report significant findings without a specific modeling contribution. This pack still aims for the journal's center of gravity: an important marketing question answered through a model, not a reduced-form correlation. Senior Editors and Associate Editors (not Management Science-style Department Editors) route the paper; the editor and reviewers will press equally on "does the model identify the effect?" and "what do we learn about marketing?"
 
 > Editor-in-Chief: Puneet Manchanda (Michigan Ross), term Jan 1 2025–Dec 31 2027 (renewable through 2030), succeeding Olivier Toubia. Verify the masthead at the editorial-board page; fees and limits change.
 
@@ -47,7 +47,7 @@ Default assumption: unless told otherwise, the target is **Marketing Science**, 
 
 ## Anti-patterns
 
-- Jumping to `mksc-data-analysis` before a model exists — MKSC rejects model-free correlation.
+- Jumping to `mksc-data-analysis` before a model exists — model-free correlation is a hard sell at MKSC.
 - Polishing exhibits (`mksc-tables-figures`) before identification is settled.
 - Treating a consumer-psychology experiment with no formal model as MKSC-ready — that is a JCR paper.
 
@@ -78,7 +78,7 @@ Word count (if Frontiers): ___ / 6000 (counts refs, tables, appendices)
 Current bottleneck : ______        Next skill: mksc-______
 ```
 
-Refresh after each sub-skill. A ✗ on model genre or identification blocks `mksc-data-analysis` — MKSC rejects model-free correlation regardless of how clean the data work is.
+Refresh after each sub-skill. A ✗ on model genre or identification blocks `mksc-data-analysis` — unless the paper is deliberately an empirical-findings paper, model-free correlation is a hard sell at MKSC however clean the data work is.
 
 ## Router pass for Marketing Science
 

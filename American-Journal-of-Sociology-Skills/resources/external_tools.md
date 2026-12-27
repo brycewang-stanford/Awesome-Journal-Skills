@@ -77,7 +77,7 @@ any AJS-specific policy in [`official-source-map.md`](official-source-map.md).
 
 ## 5. Writing & references
 - Reference managers: Zotero, BibTeX/BibLaTeX, EndNote — format to **AJS's own author-date house
-  style** (documented in the AJS Manuscript Preparation pages and Formatting PDF), **not** the ASA
+  style** (documented in the AJS Instructions for Authors and Formatting PDF), **not** the ASA
   Style Guide; an AJS CSL style exists for Zotero/Mendeley (verify it matches the current house style)
 - Typesetting: **Editorial Manager accepts Word, PDF, and LaTeX**; serif typeface (e.g., Times Roman)
   ≥11 pt (preferably 12), double-spaced, ≥1-inch margins
@@ -90,7 +90,7 @@ any AJS-specific policy in [`official-source-map.md`](official-source-map.md).
 | Submission portal | **Editorial Manager** (`editorialmanager.com/ucp-ajs`) — confirm current URL |
 | Owner / publisher | **University of Chicago** (Dept. of Sociology) / **University of Chicago Press** (NOT SAGE/ASA) |
 | Review model | **Double-blind**; AJS will not knowingly use reviewers in the author's network |
-| Editorial structure | Student-run **Manuscript Assignment Board** (Assistant Editors under grad-student Associate Editors); editorial board = entire Chicago sociology faculty |
+| Editorial structure | Student-run **Manuscript Assignment Board** (Assistant Editors under grad-student Associate Editors) assigns reviewers; editor-in-chief + associate editors (two students, two or three faculty) = the deciding **executive board**; editorial board = entire Chicago sociology faculty |
 | Submission fee | **$30**; waived for **sole-author graduate students** (proof may be requested) — verify |
 | Abstract | **~150 words**; required (no abstract → not sent to reviewers) |
 | Length | **No fixed word limit**; be concise (referees may need more time over ~18,000 words) — verify |
@@ -101,10 +101,10 @@ any AJS-specific policy in [`official-source-map.md`](official-source-map.md).
    citation-style details, any data policy) on the official UChicago Press AJS pages immediately before
    submission; the source map records the official route for each item, but operational details change.
 2. **Use AJS's house style, not the ASA Style Guide** — this is a key contrast with ASA journals
-   (e.g., ASR). Confirm the current reference forms against the live prep pages / Formatting PDF.
+   (e.g., ASR). Confirm the current reference forms against the live Instructions / Formatting PDF.
 3. **Prepare for double-blind review** — no identifying information in the manuscript, a separate
    cover page, and carefully worded self-references.
-4. **Do not over-state transparency requirements** — AJS does not advertise a mandatory,
-   editor-verified replication package; document your work well, but verify the current policy.
+4. **Do not over-state transparency requirements** — AJS expects analytic code from numerical papers
+   (AJS Dataverse) but does not advertise a mandatory, editor-verified replication package.
 5. **Be theoretically ambitious** — AJS prizes a portable theoretical contribution; a bare result is
    rarely enough (see `ajs-theory-building`).

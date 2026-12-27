@@ -9,8 +9,8 @@ Verify current licenses and terms before use.
 ## 1. Symbolic / analytical and proof support
 - **Symbolic algebra:** Mathematica, SymPy (Python), Maxima — derive influence functions,
   asymptotic variances, expansions, and bias terms; check algebra in long derivations.
-- **LaTeX + `amsmath` / `amsthm`:** theorem-and-proof environments; the journal uses the Elsevier
-  **`elsarticle`** document class. `mathtools`, `bm` for clean estimator notation.
+- **LaTeX + `amsmath` / `amsthm`:** theorem-and-proof environments; Elsevier's general
+  **`elsarticle`** document class is a convenient base. `mathtools`, `bm` for clean estimator notation.
 - **Numerical verification of analytic results:** confirm a derived asymptotic variance against a
   high-replication Monte Carlo before claiming it; mismatch usually signals an algebra slip.
 
@@ -40,7 +40,7 @@ errors.
 - **Time series / panel:** `vars`, `urca`, `dynlm` (R); unit-root, cointegration, factor and
   long-memory toolkits relevant to JoE's time-series tradition.
 
-## 4. Reproducible computation (methodology норм)
+## 4. Reproducible computation (methodology norm)
 - Pin versions: `renv.lock` (R), `requirements.txt` / `conda` env (Python), recorded `ssc`/`net`
   versions (Stata), `Project.toml`/`Manifest.toml` (Julia).
 - One master script (`run_all`) that regenerates **every theorem-illustrating figure, every Monte
@@ -60,9 +60,9 @@ errors.
 
 ## 6. Writing & references
 - Reference managers: Zotero, BibTeX/BibLaTeX, EndNote, Mendeley — any CSL-compatible manager can
-  produce the **Elsevier** numbered or author-year style.
-- Typesetting: LaTeX (TeX Live / MacTeX, Overleaf) with **`elsarticle`**; initial submission is a
-  single **PDF** (structured formatting is enforced at revision/acceptance).
+  produce the journal's author-year style; any consistent style is accepted at submission (January 2024 Guide).
+- Typesetting: LaTeX (TeX Live / MacTeX, Overleaf) with **`elsarticle`**; new submissions need
+  editable source files (`.tex` or `.doc/.docx`), and the Editorial Express resubmission form takes a single **PDF**.
 
 ## 7. Process & portal
 | Item | Note (re-verify on official pages — see official-source-map.md) |
@@ -72,7 +72,7 @@ errors.
 | Format at submission | ScienceDirect route asks for editable source files; Editorial Express resubmission flow asks for **PDF only**, ~40 pages, ≥1.5 spacing, 11pt. |
 | Abstract | ≤ **250 words**; concise and factual. |
 | Review model | **Single anonymized**; ≥2 referees after editor screen. |
-| Tracks | **Regular / Annals / Themed** Issues. |
+| Tracks | **Regular** and **Themed** Issues (open); **Annals** Issues (invited). |
 | Publisher | **Elsevier**. |
 
 ## 8. Cautions

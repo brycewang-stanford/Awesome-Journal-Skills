@@ -18,13 +18,14 @@ policy in [`official-source-map.md`](official-source-map.md).
 ## 2. Open data, materials & persistent identifiers
 | Repository | Use |
 |------------|-----|
-| **OSF** (osf.io) | Data, materials, scripts, codebooks; component DOIs |
+| **OSF projects** (osf.io) | Existing projects only: no new OSF projects since 2026-11-16, and all become read-only after 2027-02-19 (https://www.cos.io/osf-changes, read 2026-12-28) |
 | **ICPSR** | Archived social/behavioral datasets with DOIs and restricted-access options |
 | **Databrary** | Purpose-built sharing of **identifiable developmental video/audio** under permission |
 | **Harvard Dataverse / Zenodo / figshare** | General-purpose data/material archiving with DOIs |
 | **GitHub + Zenodo release** | Versioned analysis code with a citable DOI |
 
-> Developmental Psychology asks for **persistent identifiers (DOIs)** and a **data-availability statement**.
+> Developmental Psychology asks authors to state whether data, code and materials are in a **trusted
+> repository** (or the legal/ethical reason not); a persistent identifier (DOI) is the practical way to do it.
 > Data from minors are shared via consent-consistent, permission-based archives — not posted openly.
 
 ## 3. Developmental data archives (secondary analysis)
@@ -67,7 +68,7 @@ policy in [`official-source-map.md`](official-source-map.md).
 | Length tiers | brief report (≤ 4,500) / larger (≤ 10,500) / multi-study or longitudinal (≤ 15,000), total length — re-verified 2026-11-24 |
 | Front matter | APA abstract (≤ 250 words, with sample demographics) + up to six keywords + **Public Significance Statement** (2–3 sentences, ~30–70 words) |
 | Style / reporting | **APA 7th edition** + **JARS** (JARS-Quant / JARS-Qual / MARS) |
-| Transparency | **TOP "requirement" level** — "Transparency and Openness" Method subsection, DOIs, preregistration status, sample-size justification |
+| Transparency | **TOP "requirement" level** — "Transparency and Openness" Method subsection, repository status, preregistration status, sample-size justification |
 
 ## 8. Cautions
 1. **Verify volatile specifics** (editor, exact length tiers, abstract ceiling, masked-review and TOP

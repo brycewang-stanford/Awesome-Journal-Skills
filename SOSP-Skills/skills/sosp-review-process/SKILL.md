@@ -17,7 +17,7 @@ the PC meeting, notification **July 3, 2026**.
 |---|---|---|
 | Conflict screening (from abstract registration) | PC chairs audit declared conflicts, add or **remove** entries | Declare defensibly; chairs treat strategic conflicts as misconduct-adjacent |
 | Early reviewing (typical practice, not stated in the CFP) | A subset of the PC reads every paper | Nothing — the paper speaks alone |
-| Later-round reviewing (typical practice, not stated in the CFP) | Papers still alive draw additional reviews | Nothing; the SOSP 2026 pages do not describe rounds or review counts (待核实 per cycle) |
+| Later-round reviewing (typical practice, not stated in the CFP) | Papers still alive draw additional reviews | Nothing; the SOSP 2026 pages do not describe rounds or review counts |
 | Author response | Authors correct factual errors, answer posed questions | The one sanctioned intervention (see `sosp-author-response`) |
 | PC meeting | Final consideration of the papers at a program committee meeting | Nothing — but the response was written for this room |
 | Decision + shepherd assignment | Chairs notify July 3; accepted papers get a shepherding PC member | Camera-ready planning begins (see `sosp-camera-ready`) |
@@ -70,8 +70,8 @@ Meeting risk:          <the objection an advocate could not answer alone>
 
 SOSP is a low-acceptance venue where most submissions are competent; rejections
 routinely carry reviews that would be accepts elsewhere. The
-SOSP 2026 site lists its accepted papers but states no submission count or acceptance rate
-(待核实; try the proceedings front matter).
+SOSP 2026 site lists 62 accepted papers but states no submission count or acceptance rate
+(read 2026-12-28).
 Practical consequences of the meeting-centric model:
 
 1. A rejected paper with one strong champion review is often a revise-and-retarget

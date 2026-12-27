@@ -15,7 +15,7 @@ description: Use when deciding whether a question belongs at the Journal of Fina
 
 ## The JFM fit test
 
-JFM publishes research on **how securities are traded and priced** — the design and analysis of trading mechanisms, optimal order placement, the role of information in markets, liquidity, and price discovery. The clean test is the **mechanism question**: *Does the paper's central economic force live inside the trading process?* If you can restate the contribution without referencing spreads, depth, order flow, market design, information asymmetry among traders, or price formation, it is probably not a JFM paper.
+JFM publishes research on **how securities are traded and priced** — the design and analysis of trading mechanisms, optimal order placement, the role of information in markets, liquidity, and price discovery. The clean test is the **mechanism question**: *Does the paper's central economic force live inside the trading process?* If you can restate the contribution without referencing spreads, depth, order flow, market design, information asymmetry among traders, or price formation, it is probably not a JFM paper. This test is the pack's heuristic: the official [aims and scope](https://web.archive.org/web/20261017113912/https://www.sciencedirect.com/journal/journal-of-financial-markets) (archived 2026-10-17) also cover financial intermediation tied to securities investments, such as the brokerage and mutual fund industries, and short- and long-horizon price behaviour, so a paper on those is not out of scope by itself.
 
 | The question is really about… | Microstructure cut that makes it JFM | If no such cut |
 |-------------------------------|--------------------------------------|----------------|

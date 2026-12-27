@@ -114,7 +114,7 @@ The COLT-shaped split:
 ## Cycle-volatility warnings
 
 - The unlimited-appendix, single-PDF rule is the 2026 and COLT 2027 formulation; earlier cycles
-  phrased limits differently and later ones may again (待核实 in each CFP).
+  phrased limits differently and later ones may again (recheck each cycle).
 - If a cycle ever adds a separate supplement channel or reviewable-code slot, its CFP
   will say so; do not assume either from this file.
 

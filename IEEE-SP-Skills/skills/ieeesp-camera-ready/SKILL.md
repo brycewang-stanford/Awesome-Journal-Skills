@@ -74,8 +74,12 @@ mandatory. Confirmed in the 2027 CFP (re-verified 2026-11-24): the final paper
 may be at most 18 pages, with extra pages only at the PC chairs' discretion;
 accepted papers are published immediately, open access, in the Computer
 Society Digital Library; one author is expected to register and present (a
-short talk plus a poster). Still 待核实 on the author kit: the IEEE
-copyright/eCF step and PDF-compliance checking.
+short talk plus a poster). The CFP does not describe the copyright or
+PDF-check step (read 2026-12-27), so the IEEE-wide rules apply: copyright is
+transferred with the [Electronic IEEE Copyright Form](https://conferences.ieeeauthorcenter.ieee.org/get-published/about-transferring-copyright-to-ieee/)
+(eCF), whose link arrives after acceptance, and the PDF is checked with
+[IEEE PDF eXpress](https://conferences.ieeeauthorcenter.ieee.org/write-your-paper/meet-ieee-xplore-requirements/)
+if the conference sends an invitation, otherwise with the IEEE PDF Checker.
 
 ## Sequence to the deadline
 
@@ -89,13 +93,13 @@ copyright/eCF step and PDF-compliance checking.
 
 ## Common failures at this stage
 
-- Treating the meta-review as advisory — an unresolved concern is a
-  shepherd-level blocker, not a style note.
+- Ignoring the meta-review — the CFP lets authors address some or all of the
+  concerns, but every unresolved one is published with the paper.
 - An ethics section written as legal boilerplate; reviewers approved a
   specific record and expect it stated.
 - Disclosure narrative updated in the ethics section but not in the
   introduction, leaving contradictory timelines.
-- Missing the artifact-evaluation registration window while polishing prose.
+- Missing the artifact-evaluation submission date while polishing prose.
 
 ## Output format
 
@@ -103,6 +107,6 @@ copyright/eCF step and PDF-compliance checking.
 [Concern ledger] <n> total: resolved <n> · negotiating <n> · open <n>
 [Ethics section] disclosure record ✓/✗ · IRB/waiver ✓/✗ · data handling ✓/✗
 [De-anon sweep] names/CVEs/URLs restored ✓/✗ · residue found: <items>
-[IEEE mechanics] deadline <date> · ≤18 pages · copyright/eCF 待核实 · talk + poster
+[IEEE mechanics] deadline <date> · ≤18 pages · eCF signed ✓/✗ · PDF check ✓/✗ · talk + poster
 [Artifact track] opted in? deadline <date>; badge targets <list>
 ```

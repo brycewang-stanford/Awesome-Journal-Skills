@@ -23,7 +23,8 @@ description: Use when running the final pre-submission preflight for a Human Res
 - **Length:** Original Articles approximately **10,000–12,000 words, not including references, tables, figures, and appendices** (re-verified 2026-11-24；以官网为准).
 - **Abstract:** **unstructured, ≤200 words** (re-verified 2026-11-24；以官网为准).
 - **Required statements:** a **Data Availability Statement** and an **IRB statement** (ethical treatment and informed consent, as appropriate); a **data transparency table** as an additional file if the dataset appears in previous or under-review studies. **ORCID** is required. **AI** cannot be an author; describe any AI use in the Methods or Acknowledgements (re-verified 2026-11-24；以官网为准).
-- **Still 待核实:** the article-type list beyond Original Articles, keyword count, and the hybrid OA APC amount — confirm on the live author-guidelines page before submitting.
+- **Article types and keywords:** Original Article is the only type in the author guidelines. Keywords are required, but no number is given (read 2026-12-28).
+- **Open access** is optional: **USD 4,360 / GBP 2,860 / EUR 3,650** on Wiley's APC list of 23 December 2026. The journal's own open-access page still shows an older USD 4,150, so recheck before paying.
 
 ## Preflight checklist
 

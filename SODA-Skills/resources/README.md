@@ -9,7 +9,7 @@ teaching example, and a pointer to packaging tooling for verification archives.
 
 | Resource | Use it to... |
 | --- | --- |
-| [`official-source-map.md`](official-source-map.md) | Trace every 2027-cycle fact to its SIAM/epubs/dblp source, see the access-method note (siam.org blocked direct fetches), and read the explicit 待核实 list. |
+| [`official-source-map.md`](official-source-map.md) | Trace every 2027-cycle fact to its SIAM/epubs/dblp source, see the access-method note (siam.org blocked direct fetches), and read the list of open and unpublished items. |
 | [`external_tools.md`](external_tools.md) | Open the live SIAM/HotCRP surfaces and run the five author-side verification passes before upload. |
 | [`exemplars/library.md`](exemplars/library.md) | Benchmark against four attribution-verified, best-paper-level SODA papers across four problem lanes, and follow the recipe for adding more without misattributing venues. |
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | Watch a fictional title-page abstract and overview opening rebuilt from page-capped habits into SODA's two-reader, full-version form. |

@@ -88,7 +88,7 @@ not.
 After acceptance and successful artifact evaluation, MICRO's recent cycles (2025
 and 2026 verified) let authors add a **two-page artifact appendix, free of
 charge**, describing requirements and reproduction steps. Draft it from the repo
-README — it is the only place appendix-style material ever reaches the PDF, and it
+README before the AE deadline, because the 2026 AE submission already includes it — it is the only place appendix-style material ever reaches the PDF, and it
 arrives at camera-ready, not submission.
 
 ## Compression techniques that reclaim body space honestly

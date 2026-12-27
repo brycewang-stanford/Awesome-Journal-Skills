@@ -43,14 +43,14 @@ things at once — be explicit about which you are doing.
 3. **Does it engage a live tradition?** ST theory intervenes in an ongoing conversation
    (field theory, pragmatism, mechanisms, cultural sociology, Bourdieu, Luhmann, relational
    sociology), not in a vacuum. (Develop this with `soctheory-literature-positioning`.)
-4. **Can data stay illustrative?** ST permits examples and cases to *illustrate* a concept, but
-   they must never be the *test*. If you need a sample to make the claim true, the project is empirical.
+4. **Can data stay illustrative?** Let examples and cases *illustrate* a concept, never be the
+   *test* (this pack's working rule; the editors desk-reject "primarily empirical" papers). If you need a sample to make the claim true, the project is empirical.
 
 ## Sibling-venue map (route off ST if the fit is wrong)
 
 | If the project is really… | Send it to | Why not ST |
 |---------------------------|------------|------------|
-| An empirical test / causal estimate | ASR or AJS | ST does not test hypotheses |
+| An empirical test / causal estimate | ASR or AJS | ST's editors desk-reject primarily empirical papers |
 | A methods/measurement advance | Sociological Methodology / SMR | ST is substantive/metatheory, not method |
 | A comprehensive field survey | Annual Review of Sociology | ST wants a theoretical move, not a map |
 | Historically grounded macro-process theory | Theory and Society (close sibling) | ST leans conceptual/analytic; T&S leans historical-comparative |

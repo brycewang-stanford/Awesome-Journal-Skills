@@ -22,7 +22,7 @@ you go. Confirm current wording on the policy page before submission.
 
 1. **Archive data with a DOI.** Deposit primary and secondary data in a public, DOI-minting repository
    (e.g., **Dryad**, **Zenodo**, **PANGAEA**) with metadata sufficient for a third party to interpret
-   the data correctly — before acceptance/publication.
+   the data correctly — before files go to the publisher.
 2. **Archive code with a DOI.** Code, software, and documentation supporting the results go to an
    appropriate public repository (e.g., **Zenodo** via a GitHub release) with a persistent identifier.
    GCB asks for this after acceptance, before files go to the publisher; modelling papers must also give

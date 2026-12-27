@@ -16,7 +16,7 @@ question can be superseded by the fall update of the same page.
   https://www.usenix.org/conference/nsdi27/call-for-artifacts
 - NSDI '27 Instructions for Presenters (final-paper dates and format):
   https://www.usenix.org/conference/nsdi27/instructions-presenters
-- NSDI '28 page (empty placeholder on 2026-11-24 — watch for the CFP):
+- NSDI '28 page (empty placeholder on 2026-12-28 — watch for the CFP; May 9-11, 2028, Santa Clara, CA):
   https://www.usenix.org/conference/nsdi28
 - Per-deadline HotCRP sites: `https://nsdi<yy>spring.usenix.hotcrp.com/` and
   `https://nsdi<yy>fall.usenix.hotcrp.com/` — the `/deadlines` page on each is the

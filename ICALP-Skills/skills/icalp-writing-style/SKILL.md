@@ -42,8 +42,8 @@ exposition, not omission, is how you fit.
   and locate every deferred step (`icalp-supplementary`).
 - Recover space by **compression, not omission**: fold repetitive case analysis, state a general lemma
   once, cite standard tools rather than re-deriving them. Do not shrink margins or fonts — the call
-  asks for readable fonts (e.g. 11-point), single column and ample spacing, and recommends the LIPIcs
-  class.
+  asks for readable fonts (e.g. 11-point), single column and ample spacing, and the Track B call
+  recommends the LIPIcs class.
 - Ten pages of setup with every proof banished past page ten is a **scored risk**:
   reviewers judge on the body and distrust a paper whose substance they cannot see.
 

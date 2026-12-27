@@ -13,8 +13,8 @@
 This demonstrates the introduction arc JPSP rewards: **psychological question → the theoretical tension
 the field cannot resolve → a precise theoretical account (the mechanism) → the multi-study package that
 tests it, study by study → the key effect with an effect size and interval → the theoretical
-contribution, stated early → brief roadmap of the package.** JPSP's **first gate is theoretical
-innovation** ([`jpsp-theory-and-hypotheses`](../../skills/jpsp-theory-and-hypotheses/SKILL.md)): a tidy
+contribution, stated early → brief roadmap of the package.** The **first gate is theoretical
+innovation** (the IRGP review model; ASC also accepts a major discovery) ([`jpsp-theory-and-hypotheses`](../../skills/jpsp-theory-and-hypotheses/SKILL.md)): a tidy
 set of studies with a thin idea will not clear it. The governing craft from
 [`jpsp-writing-style`](../../skills/jpsp-writing-style/SKILL.md) is a **rich, theory-driven narrative
 that still fits the section's capped introduction + discussion** (ASC ≤ 3,500 words; IRGP ≤ 5,000 words —

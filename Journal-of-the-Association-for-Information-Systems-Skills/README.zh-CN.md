@@ -6,7 +6,7 @@
 
 面向 **Journal of the Association for Information Systems（JAIS）** 投稿的 12 个 agent skills。本包围绕 information systems theory, digital innovation, sociotechnical systems, methods, and cumulative IS scholarship 设计，帮助稿件区别于 MIS Quarterly, Information Systems Research, JMIS, and Management Science，并强调 theory-forward IS research with method fit and clear community contribution。
 
-**官方依据核验日期：2026-06**（投稿前需复核易变细节）：见 [`resources/official-source-map.md`](resources/official-source-map.md)。
+**官方依据核验日期：2026-12-28**（投稿前需复核易变细节）：见 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## 为什么需要单独的技能栈？
 

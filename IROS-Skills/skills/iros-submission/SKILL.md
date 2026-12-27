@@ -1,6 +1,6 @@
 ---
 name: iros-submission
-description: Use when auditing an IROS paper for the PaperPlaza upload — author PINs and metadata, the content-page limit with references counted in, IEEE two-column format, the 2026 double-anonymous rule, the 60-second/10 MB video attachment and its own deadline, dual-submission traps shared with ICRA and RA-L, and return-without-review triggers.
+description: Use when auditing an IROS paper for the PaperPlaza upload — author PINs and metadata, the content-page limit with references counted in, IEEE two-column format, the 2026 double-anonymous rule, the 60-second/10 MB video attachment and its own deadline, dual-submission traps shared with ICRA and RA-L, and desk-rejection triggers.
 ---
 
 # IROS Submission
@@ -14,13 +14,13 @@ year-site's call-for-papers page before trusting any value below.
 
 | Check | 2026 rule | Consequence if violated |
 |---|---|---|
-| Page count | Up to 8 pages, US letter, with references and appendices counted *in*; no paid extra pages (replaced the old 6 + 2 model) | Return without review |
+| Page count | Up to 8 pages, US letter, with references and appendices counted *in*; no paid extra pages (replaced the old 6 + 2 model) | The CFP names no penalty; treat an over-length PDF as fatal |
 | Format | IEEE two-column conference template, PDF only, file up to 6 MB | Compliance failure at upload |
-| Anonymity | Double-anonymous (2026): no authors/affiliations in the PDF; full list in PaperPlaza metadata | Administrative rejection |
-| Video attachment | ≤ 60 seconds, ≤ 10 MB, mpg/mpeg/mp4 | Rejected by the upload form |
+| Anonymity | Double-anonymous (2026): no authors/affiliations in the PDF; full list in PaperPlaza metadata | Can be desk-rejected (RAS double-anonymous rules) |
+| Video attachment | ≤ 60 seconds, ≤ 10 MB, mpg/mpeg/mp4 | Outside the CFP spec; re-encode |
 | Video deadline | Its own date, a few days after the paper (2026: March 7 on the dates page, March 5 in the CFP text — plan to the earlier) | No video on record |
 | AI disclosure | AI-generated content disclosed in the acknowledgments (system + sections); AI cannot be an author | Policy breach |
-| Paper deadline | Per the CFP's stated zone — convert, do not assume AoE | Closed portal |
+| Paper deadline | March 2, 2026; the pages state no time zone for it (only the video text does: 23:59 PST) — do not assume AoE | Closed portal |
 
 The tighter video envelope is an IROS signature: where ICRA allows 180 seconds and 20 MB, IROS 2026
 allows only 60 seconds and 10 MB, so a video cut for ICRA must be re-edited, not just re-uploaded.
@@ -38,10 +38,12 @@ IROS carried a long single-blind tradition, but the 2026 cycle presents as doubl
 
 - Strip the author block, affiliations, and identifying acknowledgements/grant numbers from the PDF;
   keep the final author list in PaperPlaza metadata (treat it as binding, not a placeholder).
-- Rewrite platform tells: "our previously built XYZ rover [9]" becomes "the XYZ rover [9]" cited in the
-  third person.
+- Rewrite platform tells: "our previously built XYZ rover [9]" becomes "a previously reported rover [9]".
+  The [RAS rules](https://www.ieee-ras.org/publications/rules-for-the-double-anonymous-review-process/)
+  (read 2026-12-28) hide a robot's individual name unless it is widespread (Nao, Spot), and ask for
+  self-citations to be kept to a minimum; a unique robot may still appear in pictures and video.
 - De-identify figures **and the video**: institute banners, lab door signs, logo'd safety vests, and
-  building-specific scenery are all leaks.
+  building-specific scenery are all leaks; the RAS rules also ask you to blur people's faces.
 - Anonymize links: a code URL carrying a lab organization name is an identity leak; use an anonymized
   mirror or omit it at review time.
 - Because the policy departs from IROS habit, confirm it still holds for your target year before you
@@ -64,7 +66,9 @@ The same manuscript may not be under review at IROS and elsewhere at once. Note 
 - IROS 2026 has **no combined RA-L+IROS submission option**; do not try to submit "to both."
 - The legitimate journal-to-conference route is a **published** RA-L (or T-RO, T-ASE, RAM) paper
   transferred for presentation during an eligibility window — a different mechanism from submitting.
-- A preprint on arXiv is generally allowed; confirm the exact wording in the current CFP.
+- A preprint on arXiv is allowed: the
+  [RAS double-anonymous rules](https://www.ieee-ras.org/publications/rules-for-the-double-anonymous-review-process/)
+  that the IROS 2026 CFP points to say so (read 2026-12-28); the CFP itself does not mention preprints.
 
 ## Pre-upload sequence (final 48 hours)
 

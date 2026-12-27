@@ -51,7 +51,7 @@ Mechanical sweep before upload:
 # strings that must not appear anywhere in the supplement tree
 grep -ri -l -E "(surname|firstname|university-name|lab-name|grant-no|protocol-no)" supplement/
 # metadata in every PDF
-for f in supplement/**/*.pdf; do exiftool "$f" | grep -iE "author|creator|company"; done
+exiftool -r -ext pdf supplement/ | grep -iE "^=====|author|creator|company"
 # accidental git history or user paths in code archives
 find supplement/ -name ".git" -o -path "*Users*" -o -path "*home*" | head
 ```
@@ -80,7 +80,7 @@ often reintroduces metadata.
 [Round label] files named by round; prior rounds preserved? y/n
 ```
 
-Platform-specific size and format caps were not verifiable at 2026-11-24; check the
-live Manuscript Central instructions for the rolling pathway before packaging. The
+Platform-specific size and format caps were not verifiable at 2026-12-27 (the portal
+refuses automated reads and the track-page text gives no limit); check the live Manuscript Central instructions for the rolling pathway before packaging. The
 CSCW 2026 CFP applied anonymity to supplemental materials too, allowed appendices
 (reviewers not bound by them) and an optional video figure of up to three minutes.

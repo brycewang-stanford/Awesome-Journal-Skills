@@ -11,7 +11,7 @@ This demonstrates the **Molecular Cell single-mechanism arc** from `molcell-fram
 **molecular problem → gap / hypothesis → why now (the step is now visible) → the mechanism we proved →
 physiological consequence** — and the Cell Press front-matter conventions from `molcell-summary` (one
 unstructured Summary that *names the molecular mechanism* and *quantifies*) and `molcell-highlights`
-(Highlights ≤85 chars, an ~50-word third-person eTOC blurb, and a single-panel Graphical Abstract). The
+(Highlights ≤85 chars, an at-most-50-word third-person eTOC blurb, and a single-panel Graphical Abstract). The
 governing rule: the manuscript proves **one molecular mechanism**, and the reader knows it before Results.
 
 **Illustrative paper (fictional):** *"The replicative helicase XYZ couples single-subunit ATP hydrolysis to
@@ -59,7 +59,7 @@ a conserved β-hairpin grips the lagging strand and one subunit's hydrolysis pac
 > that makes the mechanism airtight.)* XYZ thus converts nucleotide hydrolysis into processive,
 > strand-selective translocation that safeguards genome duplication. *(physiological consequence.)*
 >
-> *(Word count ≈ 110 — under the ~150 ceiling; single unstructured paragraph; no citations, no
+> *(Word count ≈ 90 — under the 150-word limit; single unstructured paragraph; no citations, no
 > subheadings.)*
 
 > **Introduction (opening, ~3 short paragraphs — skeleton).**
@@ -88,17 +88,17 @@ a conserved β-hairpin grips the lagging strand and one subunit's hydrolysis pac
 causality → consequence):
 
 ```
-- Cryo-EM captures helicase XYZ gripping the lagging strand           (66 chars)
-- A conserved beta-hairpin couples ATP hydrolysis to unwinding        (61 chars)
-- A hairpin mutant uncouples ATPase from strand separation            (57 chars)
-- Single-subunit hydrolysis paces processive fork unwinding           (58 chars)
+- Cryo-EM captures helicase XYZ gripping the lagging strand           (57 chars)
+- A conserved beta-hairpin couples ATP hydrolysis to unwinding        (60 chars)
+- A hairpin mutant uncouples ATPase from strand separation            (56 chars)
+- Single-subunit hydrolysis paces processive fork unwinding           (57 chars)
 ```
 
-**eTOC / "In Brief" blurb** (~50 words, third-person, accessible — about the paper, never "we"):
+**eTOC / "In Brief" blurb** (at most 50 words, third-person, accessible — about the paper, never "we"):
 
 > Zhang et al. show how a replicative helicase turns chemical energy into motion. The enzyme grips one DNA
 > strand with a small conserved loop and burns ATP one subunit at a time to pry the strands apart, a
-> stepwise mechanism that keeps DNA replication moving through obstacles and protects genome stability.
+> stepwise mechanism that keeps replication moving through obstacles and protects genome stability.
 
 **Graphical Abstract** (single panel, left→right cause→effect, minimal text): one image, two states.
 *Left:* XYZ engaged, β-hairpin gripping the lagging strand, ATP → one-nucleotide step → fork advances.
@@ -121,8 +121,8 @@ Mapped to the skill checklists:
   consequence line; the assays are converging evidence, demoted from the headline (`molcell-framing`).
 - **Physiologically anchored** — the in-vitro mechanism is shown to matter in cells (fork stability under
   replication stress) (`molcell-fit` physiological relevance).
-- **Constraints respected** — Summary ≈110 words, single unstructured paragraph, no citations; Highlights
-  ≤85 chars; eTOC ~50 words third-person; Graphical Abstract single-panel (`molcell-summary`,
+- **Constraints respected** — Summary ≈90 words, single unstructured paragraph, no citations; Highlights
+  ≤85 chars; eTOC ≤50 words third-person; Graphical Abstract single-panel (`molcell-summary`,
   `molcell-highlights`).
 - **Blacklist cleared** — no "Here we studied," "provide insights," or "Further studies are needed"; the
   declarative title names the molecular actor + action (`molcell-framing` title discipline).

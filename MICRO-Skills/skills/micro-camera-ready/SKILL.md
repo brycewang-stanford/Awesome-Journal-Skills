@@ -1,6 +1,6 @@
 ---
 name: micro-camera-ready
-description: Use when a MICRO paper is accepted and the camera-ready is due — the nine-week July-to-September window in the 2026 cycle, de-anonymization and acknowledgments restoration, keeping the all-author reference rule, integrating rebuttal promises, the optional post-AE artifact appendix, and IEEE/ACM publication logistics.
+description: Use when a MICRO paper is accepted and the camera-ready is due — the nine-week July-to-September window in the 2026 cycle, de-anonymization and acknowledgments restoration, keeping full author lists in references, integrating rebuttal promises, the optional post-AE artifact appendix, and IEEE/ACM publication logistics.
 ---
 
 # MICRO Camera-Ready
@@ -19,7 +19,7 @@ turns the acceptance email into a correct published record.
 | 3–6 | Artifact evaluation submission and evaluator support (parallel track) |
 | 7 | De-anonymization pass + acknowledgments + final reference audit |
 | 8 | Publisher formatting, copyright/rights forms, metadata |
-| 9 | Buffer; upload early — September 11 is also the AE endgame in recent cycles |
+| 9 | Buffer; upload early — September 11 was also the 2026 author-registration deadline |
 
 ## De-anonymization is an additive diff, not a rewrite
 
@@ -40,25 +40,25 @@ Produce the camera-ready as a reviewed diff against the accepted PDF:
 ```bash
 # guardrails on the final build
 latexdiff accepted.tex camera.tex > diff.tex && pdflatex diff.tex   # human-review the delta
-grep -n "et al" references.bib && echo "STILL banned at camera-ready: expand authors"
+grep -n "et al" references.bib && echo "expand authors (banned at submission; keep full lists)"
 grep -inE "anonym|under review|blind" camera.tex                    # stale scaffolding
 pdftotext camera.pdf - | grep -iE "acknowledg" || echo "MISSING acknowledgments?"
 ```
 
-Note the second line: MICRO's all-authors-no-"et al." reference rule is a
-formatting requirement of the venue, not an anonymity artifact — it survives into
-the final version. New references added at camera-ready must follow it too.
+Note the second line: MICRO's all-authors-no-"et al." reference rule is stated for
+submissions, and the camera-ready page read on 2026-12-27 (still the 2025 text) does not repeat it. Keep the
+full author lists anyway, including in references added at camera-ready.
 
 ## Page arithmetic changes
 
 Camera-ready page allowances are set per edition. For 2026 the registration page
-(`micro59/attend/register.php`, re-verified 2026-11-24) says authors are allowed
+(`micro59/attend/register.php`, re-verified 2026-12-27) says authors are allowed
 **up to 13 body pages in the proceedings, excluding references and an artifact
 evaluation appendix**, and may buy **up to two additional non-reference pages at
-€150 per page** during registration; whether the 13 already counts those purchased
-pages is not stated (待核实). The 2026 AE page confirms the **two-page-max artifact
+€150 per page** during registration. The purchased pages come on top of the 13, so 15 is
+the ceiling (the same sentence for MICRO 2025 meant 12 + 2). The 2026 AE page confirms the **two-page-max artifact
 appendix at no charge** for papers passing AE. The `micro59/submit/cameraready.php`
-link still served the 2025 text on 2026-11-24 (12 pages + 2 purchasable, ACM TAPS,
+link still served the 2025 text on 2026-12-27 (12 pages + 2 purchasable, ACM TAPS,
 `acmart` `sigconf`) — use it only as the earlier pattern.
 Budget the appendix content early from the AE package README rather than writing
 it fresh in week 8.
@@ -74,8 +74,9 @@ it fresh in week 8.
   printed on the paper and attached as ACM DL metadata — the camera-ready and the
   AE outcome must land together.
 - Registration for publication: the 2026 site set an **Author Registration
-  Deadline of September 11, 2026 (AoE)**, the same day as camera-ready. Whether
-  presentation had to be in person in Athens is not stated (待核实) — verify on
+  Deadline of September 11, 2026 (AoE)**, the same day as camera-ready. The
+  2026 call says accepted papers "will be presented at the conference"; none of the
+  2026 pages says whether that must be in person (read 2026-12-27) — check
   the next edition's attend pages before booking nothing or everything.
 
 ## Presentation pipeline (the deadline after the deadline)
@@ -90,9 +91,9 @@ still warm:
 - **Q&A at MICRO is methodology Q&A.** Prepare backup slides for: baseline
   config table, sensitivity sweep edges, the worst-regressing workload, and the
   iso-storage comparison. These four cover most questions actually asked.
-- Whether lightning sessions, poster obligations, or speaker-registration
-  deadlines apply for the 2026 program: 待核实 on the program pages when they
-  post — assign an owner to watch for them.
+- The MICRO 2026 program ran four parallel talk tracks with poster sessions in the
+  breaks and listed no lightning session for papers (read 2026-12-27). Formats change per
+  edition — assign an owner to watch the next program and presenter pages.
 
 ## Post-camera-ready checklist
 
@@ -127,6 +128,6 @@ minutes:
 [Restored] authors / acks+grants / self-citations / permanent links: done each
 [References] et-al scan clean incl. new entries: yes / no
 [AE coupling] badge target · archival deposit done · appendix drafted: status
-[Publisher] rights form / metadata / page allowance: done each (待核实 items named)
+[Publisher] rights form / metadata / page allowance: done each (unstated items named)
 [Logistics] registration & presentation rules verified on live page: yes / pending
 ```

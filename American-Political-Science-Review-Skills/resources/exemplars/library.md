@@ -15,8 +15,8 @@
 >
 > **Use principle (zero hallucination):** this file gives **design positioning only**. It does not
 > reproduce or invent findings, coefficients, or quotations — read the original on Cambridge Core before
-> citing any result. For APSR-specific policy, tracks, and the do-not-misattribute list, see
-> [`../official-source-map.md`](../official-source-map.md).
+> citing any result. For APSR-specific policy and tracks, see
+> [`../official-source-map.md`](../official-source-map.md); the do-not-misattribute list is at the end of this file.
 
 ---
 

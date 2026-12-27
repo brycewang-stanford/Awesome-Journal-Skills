@@ -52,7 +52,7 @@ Create a short map before writing the literature review:
 | Portability | where the mechanism should travel, and where it should fail | Turns a regional study into a comparative contribution |
 
 Use the map to prune citations. Keep works that define the debate, create the rival, or anchor
-portability across regions; move background-only citations to footnotes or cut them.
+portability across regions; cut background-only citations (footnotes are not exempt from the word limit).
 
 ## Checklist
 

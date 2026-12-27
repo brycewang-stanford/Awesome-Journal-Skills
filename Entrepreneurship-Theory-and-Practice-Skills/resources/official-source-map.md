@@ -52,10 +52,10 @@ Primary source map for facts used in the ETP skill pack. **Re-verified 2026-12-2
 ## Unverified / volatile items
 
 - **Editor-in-Chief from the second half of 2026:** confirm on the SAGE editorial-board page before naming anyone in a cover letter.
-- **Ownership:** earlier versions of this pack said SAGE publishes ETP on behalf of Baylor University and called it the official journal of USASBE. Neither phrase was found on a page read this time (**待核实**).
-- **Sage Choice amount** and the text of SAGE's AI policy: not readable.
+- **Ownership:** SAGE's product page (archive captures of 2026-02-13 and 2026-12-07, https://web.archive.org/web/20261207174730/https://uk.sagepub.com/en-gb/eur/entrepreneurship-theory-and-practice/journal202602) and the author guidelines name no owner or sponsoring society, read 2026-12-27. The journal's partner site FamilyBusiness.org (EIX, April 2023, https://www.familybusiness.org/content/announcing-our-new-partnership-with-entrepreneurship-theory-and) says the journal was transferred to Baylor University and that the publishing rights went to SAGE in 2018. Do not state a current owner, or call ETP the official journal of USASBE.
+- **Sage Choice amount** and the text of SAGE's AI policy: not readable (sagepub.com HTTP 403). A search rendering of SAGE's Sage Choice page on 2026-12-27 gives a general range of USD 3,000 to 4,000, with exceptions by title; no ETP figure was found.
 - **Research Brief length:** ask the editorial office if a brief falls between the two figures.
-- Exemplar articles must be verified in the official archive or DOI page before being cited as real examples.
+- Exemplar articles: bibliographic details of the five in `resources/exemplars/library.md` were read in the DOI records on 2026-12-27. Check any added paper the same way.
 
 ## Machine-readable submission rules
 
@@ -79,7 +79,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     "separate_upload_statements": {"value": ["ethics_approval", "informed_consent", "conflict_of_interest", "funding", "data_availability"], "source": "https://web.archive.org/web/20250624202015/https://journals.sagepub.com/author-instructions/ETP", "note": "'Statements and Declarations' section on the title page, not in the anonymized manuscript; write 'Not applicable' where one does not apply"},
     "cover_letter": {"value": "required", "source": "https://web.archive.org/web/20250624202015/https://journals.sagepub.com/author-instructions/ETP", "note": "listed among the submission files; also disclose other work from the same dataset"},
     "submission_fee": {"value": "none", "source": "https://web.archive.org/web/20250624202015/https://journals.sagepub.com/author-instructions/ETP"},
-    "apc": {"value": null, "note": "optional open access through Sage Choice carries a fee; the guidelines do not state the amount"},
+    "apc": {"value": null, "note": "optional open access through Sage Choice carries a fee; the guidelines do not state the amount; SAGE's general range is USD 3,000 to 4,000 with exceptions by title (search rendering, 2026-12-27)"},
     "portal": {"value": "ScholarOne (https://mc.manuscriptcentral.com/ETP)", "source": "https://web.archive.org/web/20251210022957/https://in.sagepub.com/en-in/ind/entrepreneurship-theory-and-practice/journal202602", "note": "ORCID iD of the submitting author required"},
     "file_format": {"value": "Word preferred, LaTeX accepted; double-spaced, 12-point Times New Roman, 1-inch margins", "source": "https://web.archive.org/web/20250624202015/https://journals.sagepub.com/author-instructions/ETP"},
     "reference_style": {"value": "APA", "source": "https://web.archive.org/web/20250624202015/https://journals.sagepub.com/author-instructions/ETP"},

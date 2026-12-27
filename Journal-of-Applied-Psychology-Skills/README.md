@@ -23,7 +23,7 @@ contribution** *and* **measurement/design rigor** (construct validity, common-me
 multilevel/nested data), the house quantitative toolkit (lab and field experiments, multi-wave field
 studies, **SEM**, **HLM**, mediation/moderation, **meta-analysis**), **masked (anonymized) review**,
 **APA 7th-edition** style, and the journal's **TOP** open-science framework (data, materials, and code
-availability; preregistration weighed).
+disclosure; preregistration status reported).
 
 ---
 
@@ -38,16 +38,16 @@ Its constraints differ from a general empirical-psychology or management journal
 | Measurement           | **Construct validity, reliability, invariance, CMV control**                   | Report measurement before structure                              |
 | Levels                | Individual / team / organization; **multilevel and cross-level** models        | Model the nesting (ICC/r_wg); level of analysis is theory        |
 | Publisher / owner     | **American Psychological Association (APA)**                                    | Submitted via **Editorial Manager** (`/apl`); masked review      |
-| Style                 | **APA 7th edition**; structured abstract                                       | Effect sizes + CIs, fit indices, exact p-values                  |
-| Open science          | **TOP framework** (since 1 Nov 2021): data/materials/code + statement          | Plan deposits + DOIs before submission; disclose dataset reuse   |
-| Preregistration       | **Weighed** in evaluation                                                       | Preregister well; report it honestly                             |
+| Style                 | **APA 7th edition**; abstract ≤ 250 words, up to 5 keywords                    | Effect sizes + CIs, fit indices, exact p-values                  |
+| Open science          | **TOP framework** (since 1 Nov 2021): state whether data/materials/code are posted | Write "Transparency and openness"; disclose dataset reuse   |
+| Preregistration       | **Status reported** (TOP Level 2; masked copy at submission)                    | Preregister well; report it honestly                             |
 | Article types         | Feature Article · Research Report · theory-development · review · qualitative · meta-analysis | Pick the right one up front                          |
 
 Volatile specifics (editor, length caps, abstract limit, exact TOP level/wording, accepted types)
-change — items not directly confirmed are marked **待核实** in
+change — each is dated in
 [`resources/official-source-map.md`](resources/official-source-map.md). **Verify on the official page.**
 
-Official basis checked **2026-06** (检索于 2026-06；以官网为准).
+Official basis checked **2026-06**, submission rules re-verified **2026-11-24** (以官网为准).
 
 ---
 
@@ -124,16 +124,16 @@ new. For meta-analyses and theory-development articles the spine shifts (pull `d
 | `joap-study-design`                    | Construct validity, CMV remedies, multilevel/nested design, power              |
 | `joap-data-analysis`                   | SEM/CFA, HLM, mediation with bootstrap CIs, meta-analysis, full disclosure     |
 | `joap-tables-figures`                  | APA 7th Table 1, path/CFA diagrams, multilevel tables, forest/funnel plots      |
-| `joap-writing-style`                   | APA 7th style; contribution-forward arc; structured abstract                   |
-| `joap-open-science-and-transparency`   | TOP data/materials/code, data-availability statement, DOIs, prior-use          |
+| `joap-writing-style`                   | APA 7th style; contribution-forward arc; abstract ≤ 250 words                  |
+| `joap-open-science-and-transparency`   | TOP data/materials/code, "Transparency and openness", DOIs, prior-use          |
 | `joap-review-process`                  | Masked review; the dual gate; action-editor model; desk-reject patterns        |
 | `joap-submission`                      | Editorial Manager preflight (style, masking, transparency, exhibits)           |
 | `joap-rebuttal`                        | R&R response-letter strategy for multiple reviewers + the action editor         |
 
 ### Resources
 
-- [`resources/external_tools.md`](resources/external_tools.md) — SEM/HLM/meta-analysis software (`lavaan`, Mplus, `lme4`, `metafor`/`psychmeta`), CMV and invariance tools, preregistration (OSF), repositories (OSF/ICPSR/Dataverse/Zenodo), `papaja`
-- [`resources/official-source-map.md`](resources/official-source-map.md) — official APA URLs behind every fact, with 待核实 markers
+- [`resources/external_tools.md`](resources/external_tools.md) — SEM/HLM/meta-analysis software (`lavaan`, Mplus, `lme4`, `metafor`/`psychmeta`), CMV and invariance tools, preregistration (OSF), repositories (ICPSR/Dataverse/Zenodo), `papaja`
+- [`resources/official-source-map.md`](resources/official-source-map.md) — official APA URLs behind every fact, with access dates
 - [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) — a before→after JAP introduction (fictional teaching paper)
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) — real, web-verified JAP papers by method × topic, with a sibling-journal guard
 
@@ -154,7 +154,7 @@ new. For meta-analyses and theory-development articles the spine shifts (pull `d
 
 - It does not write a submittable manuscript for you
 - It does not simulate any specific editor's or reviewer's taste
-- It does not assert volatile metadata (current editor, length caps, exact TOP level) — verify on the official page; unverified items are marked 待核实
+- It does not assert volatile metadata (current editor, length caps, exact TOP level) — verify on the official page
 - It does not decide whether your theoretical contribution is novel enough — that is the researcher's call
 
 ---

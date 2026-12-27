@@ -1,14 +1,14 @@
 ---
 name: edbt-author-response
-description: Use when drafting EDBT author responses across the two turns of a cycle — the short author-feedback reply on the initial reviews, and the in-cycle revise-and-resubmit change letter that maps every reviewer request to a concrete revision re-read by the original reviewers under the OpenProceedings process.
+description: Use when drafting EDBT author responses across the two turns of a cycle — the short author-feedback reply on the initial reviews, and the in-cycle revise-and-resubmit change letter that maps every reviewer request to a concrete revision for the second round of reviews under the OpenProceedings process.
 ---
 
 # EDBT Author Response
 
 Use this after EDBT reviews are released. An EDBT cycle has **two distinct speaking turns**, and
 conflating them is a common mistake: a short **author-feedback** reply on the initial reviews, and —
-if you receive a **revise** — a full **change letter** accompanying a revised paper that the
-original reviewers re-read **within the same cycle**. The revision, not the letter, carries the
+if you receive a **revise** — a full **change letter** accompanying a revised paper that
+gets a second round of reviews **within the same cycle**. The revision, not the letter, carries the
 argument.
 
 ## Triage (both turns)
@@ -49,8 +49,8 @@ request, either make the change and show it, or decline it with a reason.
 
 The rule that turns a revise into an acceptance: **no silent omissions.** A request that is neither
 done nor explicitly declined is what the second read punishes. The 2027 reviewer guidelines let a revised paper be
-rejected only when a requested item was not satisfactorily implemented. Because the same reviewers re-read the
-paper, the letter should let them find each change in seconds — quote the request, name the action,
+rejected only when a requested item was not satisfactorily implemented. Because the revision gets a
+second round of reviews, the letter should let reviewers find each change in seconds — quote the request, name the action,
 point to the section, table, and artifact path.
 
 ## Reviewer pushback patterns (database-systems flavor)

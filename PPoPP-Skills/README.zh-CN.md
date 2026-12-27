@@ -4,7 +4,7 @@
 论文的 12 个 agent skills。PPoPP 是并行与并发编程的顶级论坛：面向并行的语言、编译器与运行时；
 lock-free/wait-free 数据结构与并发正确性证明；GPU/加速器与 NUMA 性能工程；并行算法；以及大规模
 可扩展性研究。本包覆盖一次 PPoPP 投稿的完整流程：判断项目属于 PPoPP 还是应投 PLDI、CGO、POPL、
-ASPLOS 或 SC；构建 PPoPP 要求的**双重证据 —— 并发正确性 *与* 实测并行性能**；准备双栏 double-blind
+ASPLOS 或 SC；构建 PPoPP 论文需要的**双重证据 —— 并发正确性 *与* 实测并行性能**；准备双栏 double-blind
 的 HotCRP 投稿；应对 **author-response rebuttal**；直到完成 camera-ready 并获得 ACM
 artifact 徽章。
 
@@ -12,7 +12,7 @@ artifact 徽章。
 research track 的 call、Important Dates 与 artifact evaluation 页面，2027 届委员会页，sigplan.org 与
 sigarch.org 公告，以及 PPoPP HotCRP 站点。ACM Artifact Review and Badging 政策与 ACM Digital Library
 拒绝自动读取，最近一次核对为 2026-07-09（经搜索渲染）。**PPoPP 2027 投稿已截止（camera-ready 截止
-2027-01-15），未发现 PPoPP 2028 征稿。** 完整记录（含所有 待核实 项）见 [`resources/official-source-map.md`](resources/official-source-map.md)。
+2027-01-15），未发现 PPoPP 2028 征稿。** 完整记录（含尚未公布的事项）见 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## PPoPP 与同类会议的区别
 
@@ -36,9 +36,10 @@ sigarch.org 公告，以及 PPoPP HotCRP 站点。ACM Artifact Review and Badgin
   Replicated"**。
 - **AI 使用须披露，作者名单锁定。** 生成式 AI 的使用须在 Acknowledgments 中完整披露；投稿截止后不得
   增删作者。
-- **被拒论文自动进入 poster。** 未获常规报告的论文自动进入 **poster track**，其**两页摘要收入会议
+- **被拒论文自动参与 poster 评选。** 未获常规报告的论文自动列入 **poster track** 考虑，入选者的**两页摘要收入会议
   录** —— 是真实的第二结果，而非安慰邮件。
-- **双重证据门槛：正确性与可扩展性。** 并行结果同时被两方面评判：并发下正确（race、linearizability、
+- **双重证据门槛：正确性与可扩展性（本包的归纳，不是 call 的明文规则）。** 2027 call 写明的评审依据是
+  "technical merit and accessibility"，并要求说明问题重要性、与已有工作比较、准确陈述贡献。实践中应同时证明：并发下正确（race、linearizability、
   内存模型）*且*确实可扩展（speedup 曲线、核数、NUMA 效应、GPU occupancy），并对真实 baseline。
 
 ## Skills
@@ -62,7 +63,7 @@ sigarch.org 公告，以及 PPoPP HotCRP 站点。ACM Artifact Review and Badgin
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 带 URL 与访问日期的来源；已核验 2026/2027 事实；访问方式说明；明确的 待核实 清单。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 带 URL 与访问日期的来源；已核验 2026/2027 事实；访问方式说明；尚未公布事项清单。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 官方入口与网关阻断时的交叉核对来源，以及作者端核查清单。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 经存档核验的 PPoPP 论文，覆盖并行编程多种贡献形态，附自检问题。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 虚构 lock-free 索引研究的摘要与引言按 PPoPP 弧线重写，before → after。 |
@@ -141,7 +142,7 @@ PPoPP-Skills/
 1. **已核验 2026/2027 事实** —— 带日期/篇幅并追溯到 source map 中的编号来源（如 10 页双栏篇幅、
    double-blind rebuttal、artifact 徽章政策）。
 2. **转述事实** —— 仅经二手渲染读到并如实标注（如超出已具名 chairs 的完整组委名单）。
-3. **核验期不可确定项** —— 明确标为 待核实（如 PPoPP 2028 的一切、camera-ready 页数、rebuttal 是否
+3. **尚未公布或官方未说明的事项** —— 注明核对日期（如 PPoPP 2028 的一切、camera-ready 页数、rebuttal 是否
    限长）。
 
 若任何陈述以第 1 类口吻呈现第 2/3 类内容，视为 bug，对照官方页面修正。

@@ -48,7 +48,8 @@ simulation probes its boundary.
 
 ## Proof economy for a methods-journal audience
 
-- Keep the **main argument** legible in the body; route long algebra to an appendix, but never hide a
+- Keep the **main argument** legible in the body; route long algebra to an appendix (SMR publishes
+  appendices as online supplements unless you make a case for a short printed one), but never hide a
   load-bearing step there with only "it can be shown."
 - Match the rigor to the claim: a closed-form bias correction needs a derivation; an evaluation paper
   needs a clear analytical reason the failure occurs, not a theorem for its own sake.

@@ -52,7 +52,7 @@ The hardest sentence in an IMFER paper is the policy implication: too timid and 
 - [ ] Headline results stated as magnitudes, not "significant effects"
 
 ### The one-paragraph contribution test
-After the intro is drafted, extract the single paragraph that states what the paper does and what it finds, and read it cold. A policy reader should learn the question, the answer in policy units, and the implication; an academic reader should learn the data, the identification, and the delta over prior work. If that paragraph cannot carry both readers on its own, the intro is not yet doing its job — and at IMFER, that paragraph is what the editor reads first when deciding whether to desk-reject.
+After the intro is drafted, extract the single paragraph that states what the paper does and what it finds, and read it cold. A policy reader should learn the question, the answer in policy units, and the implication; an academic reader should learn the data, the identification, and the delta over prior work. If that paragraph cannot carry both readers on its own, the intro is not yet doing its job.
 
 ## Anti-patterns
 

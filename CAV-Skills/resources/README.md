@@ -17,7 +17,7 @@ verification-tool artifact for the LNCS, two-stage-review, AEC-badged CAV proces
 ## Scope Note
 
 This is a **formal-methods / verification** conference pack whose papers publish as **Springer
-LNCS open-access chapters**, not an ACM-journal, IEEE, or ML-conference pack. Do not import the
+LNCS chapters**, not an ACM-journal, IEEE, or ML-conference pack. Do not import the
 PACMPL/OpenReview machinery, the IEEEtran double-column habit, or the empirical-social-science
 statistics kit. CAV evidence is verification evidence: soundness and completeness arguments,
 standard benchmarks (SV-COMP, SMT-COMP, HWMCC, VNN-COMP), fair solver comparisons with pinned

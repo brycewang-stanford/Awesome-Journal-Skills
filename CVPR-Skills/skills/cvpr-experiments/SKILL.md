@@ -111,8 +111,9 @@ detection, fix and disclose the exact mAP implementation.
 - Whether a compute-reporting form returns (2026 had the CRF; 2027 states none) and any
   new efficiency reporting requirements.
 - Benchmark leaderboard state the month before the deadline.
-- Any dataset-ethics or human-data review requirements added to the form (待核实 each
-  cycle).
+- Dataset-ethics and human-data requirements. For 2027 the paper must name the IRB or
+  equivalent body (or explain why no review took place) and report consent
+  (https://cvpr.thecvf.com/Conferences/2027/AuthorGuidelines, read 2026-12-27).
 
 ## Output format
 

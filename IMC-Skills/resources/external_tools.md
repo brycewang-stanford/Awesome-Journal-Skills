@@ -18,8 +18,8 @@ any IEEE "IMC" services track.
 - IMC 2027 committees: https://conferences.sigcomm.org/imc/2027/committees/
 - IMC 2027 Cycle 1 main-track HotCRP (live 2026-11-23): https://imc2027-cycle1.hotcrp.com/ —
   the Cycle 2 instance (`imc2027-cycle2.hotcrp.com`) and the Replicability EoI instance
-  (`imc2027-repro.hotcrp.com`) are linked from the submission instructions but returned "No such
-  conference" on 2026-11-23; expect them to open before their deadlines. (The previously listed
+  (`imc2027-repro.hotcrp.com`) are linked from the call but returned "No such conference" on
+  2026-12-27; the Cycle 1 instance lists the EoI deadline (13 January 2027 AoE). (The previously listed
   `imc2026.hotcrp.com` returned 404 on 2026-11-23 and is no longer cited — IMC 2026 also used
   per-cycle instances.)
 - Previous cycle: IMC 2026 home https://conferences.sigcomm.org/imc/2026/ (Karlsruhe, Oct 12-16,
@@ -47,8 +47,8 @@ any IEEE "IMC" services track.
 - The three mandatory appendix sections for IMC 2027 — **Ethics**, **Open Science**, and
   **Generative AI** (with a footnote for any small AI-generated text span).
 - The **Ethics** section/appendix (Belmont principles; IRB determination form attached and
-  anonymized for human-subjects/user-data work; responsible-disclosure plan for
-  vulnerability/exposure findings).
+  anonymized for human-subjects/user-data work; responsible disclosure, done before
+  submission, for vulnerability findings).
 - The **artifact-availability declaration** (full / partial / none) with an honest justification
   if none.
 - Cycle choice (deadline 1 vs deadline 2) and awareness of the One-Shot-Revision path across
@@ -62,7 +62,7 @@ any IEEE "IMC" services track.
   moves them each year. Confirm on the current Important Dates / call page.
 - Do not assume the page limit, `acmart` variant, One-Shot-Revision action-point count, Ethics
   wording, or artifact-declaration options carry over between editions.
-- Do not assume IMC awards formal ACM reproducibility badges, or that a "public review" is
-  published for accepted papers, without confirming on the current edition (**待核实**).
+- Do not promise formal ACM reproducibility badges or a published "public review": the IMC 2026 and
+  2027 pages (read 2026-12-27) mention neither. Recheck each edition.
 - If pages disagree, treat the newest call, submission-instructions page, HotCRP deadline page,
   or a direct chair announcement as controlling, and record the conflict.

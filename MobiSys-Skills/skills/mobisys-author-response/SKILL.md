@@ -1,6 +1,6 @@
 ---
 name: mobisys-author-response
-description: Use when drafting a MobiSys rebuttal after round-2 reviews — working within the scope limit (correct factual errors, answer specific reviewer questions), adding only directly-responsive new results, promising camera-ready work honestly, staying within 500 words, and giving the area chair a clean rationale for a mobile-systems accept decision.
+description: Use when drafting a MobiSys rebuttal after round-2 reviews — working within the scope limit (correct factual errors, answer specific reviewer questions), adding only directly-responsive new results, promising camera-ready work honestly, staying within 500 words, and giving the program committee a clean rationale for a mobile-systems accept decision.
 ---
 
 # MobiSys Author Response
@@ -31,7 +31,7 @@ rebuttal is **narrow by design**: it is not a revision and not a place to reargu
 - Correct factual misreadings first (a reviewer who thinks you tested one device when you
   tested four), then address requests for a missing baseline, an energy boundary, or a
   break-condition experiment.
-- One decision-critical point per reviewer beats an exhaustive reply; the AC reads for whether
+- One decision-critical point per reviewer beats an exhaustive reply; the committee reads for whether
   the central objection was actually resolved.
 
 ## Drafting pattern

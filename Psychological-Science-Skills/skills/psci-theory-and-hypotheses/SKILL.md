@@ -78,8 +78,8 @@ real-world attentional demands without further test.
 - Theory here is crisp, not encyclopedic: one mechanism sentence and a derived, directional prediction
   beat a multi-page treatise that the 2,000-word budget cannot hold.
 - The cardinal honesty rule is temporal: anything specified *before* data is confirmatory; anything
-  generated *after* seeing data is exploratory, full stop. The Research Transparency Statement and a
-  graded preregistration make the distinction visible to editors and reviewers.
+  generated *after* seeing data is exploratory, full stop. The Research Transparency Statement and the
+  preregistration make the distinction visible to editors and reviewers.
 - Stating what would *disconfirm* the theory is what converts a story into a test; reviewers steeped in
   the credibility revolution read an unfalsifiable framing as a red flag.
 - When the theory is best tested prospectively and confirmatorily, a Registered Report makes the claim

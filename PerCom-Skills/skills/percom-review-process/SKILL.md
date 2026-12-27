@@ -38,7 +38,7 @@ on what it submitted, with one bounded chance to answer questions.
 | Accept | Contribution and evaluation hold | Camera-ready + dataset release; do not reopen scope |
 | Reject after rebuttal | Doubts not resolved, or discussion turned | Use the reviews to rework; the study likely needs stronger cross-subject or deployment evidence |
 
-The strategic reading: because the rebuttal cannot add experiments, **write the initial submission
+The strategic reading: because the rebuttal is not expected to add experiments, **write the initial submission
 so its weakest point is a *misreading you can correct* or a *clarification you can give*, not a
 missing experiment.** The process rewards papers that arrive complete and only need
 disambiguating.
@@ -87,8 +87,8 @@ in the paper**.
 
 ## Misreadings to avoid
 
-- **Treating the rebuttal as a revision** — you cannot add experiments; you can only clarify and
-  correct.
+- **Treating the rebuttal as a revision** — additional experiments are not expected; use it to
+  clarify and correct.
 - **Assuming every paper gets a rebuttal** — the early-rejection gate ends many papers first.
 - **Treating the rebuttal as a debate** — the TPC discussion decides; your text is evidence for an
   advocate, not a closing argument.

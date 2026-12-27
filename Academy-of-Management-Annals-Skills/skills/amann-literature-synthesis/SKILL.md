@@ -7,14 +7,14 @@ description: Use when systematically gathering, coding, and synthesizing a manag
 
 ## When to trigger
 
-- The proposal was invited and it is time to read the field thoroughly and transparently
-- Reading feels unsystematic; you fear missing streams a referee could name
+- You are preparing a proposal, which must rest on search and analysis already completed, or the proposal was invited and coverage must reach saturation
+- Reading feels unsystematic; you fear missing streams an editor could name
 - You have many papers but no way to code, compare, or reconcile them
 - You must decide whether this review is narrative, systematic, or bibliometric in method
 
 ## At Annals you synthesize — you do not run primary research
 
-The folder name says "data analysis," but an Annals review reports **no data of its own**. Your "analysis" is the **systematic appraisal and integration of a literature**. The credibility of the whole review rests on the reader's belief that you read **everything that matters** and coded it consistently. Build coverage as a transparent process, not from memory.
+An Annals review reports **no data of its own**. Your "analysis" is the **systematic appraisal and integration of a literature**. The credibility of the whole review rests on the reader's belief that you read **everything that matters** and coded it consistently. Build coverage as a transparent process, not from memory.
 
 ## Choose the integration method first
 
@@ -28,12 +28,12 @@ Most Annals reviews are **integrative narrative** with a **systematic backbone**
 
 ## Building coverage to saturation
 
-1. **Seed set.** Start from the proposal's key references and the field's canonical pieces.
+1. **Seed set.** Start from the field's canonical pieces and the key references you will cite in the proposal.
 2. **Transparent search.** Search the major databases (Web of Science, Scopus, EBSCO/Business Source, Google Scholar) by topic keywords; record terms, databases, dates, and counts so the "Review scope and process" claims are auditable.
 3. **Forward + backward snowball.** Backward: each paper's reference list. Forward: who cites the seeds. Iterate until new searches stop turning up unseen important work (*saturation*).
-4. **Inclusion / exclusion logic, stated.** Define what is in and out (time window, journal tier, theoretical vs. empirical, allied fields) and apply it consistently — referees ask "why did you omit X?"
+4. **Inclusion / exclusion logic, stated.** Define what is in and out (time window, journal tier, theoretical vs. empirical, allied fields) and apply it consistently — editors ask "why did you omit X?"
 5. **Working papers + adjacent literatures.** A current review must reach recent work and the bordering fields (organizational psychology, sociology) the literature draws on, or it reads stale or siloed.
-6. **Saturation log.** Record when each search stopped yielding new must-cite work — this is your evidence of comprehensiveness for `amann-evidence-standards` and the referees.
+6. **Saturation log.** Record when each search stopped yielding new must-cite work — this is your evidence of comprehensiveness for `amann-evidence-standards` and the editors.
 
 ## From reading to synthesis (a coding matrix, not a summary)
 
@@ -61,11 +61,11 @@ This matrix feeds the organizing framework, the synthesis tables, and the even-h
 - [ ] Saturation log records where searches stopped yielding new must-cites
 - [ ] Coding matrix captures construct + theory base + method + finding + tensions
 - [ ] Incommensurable constructs flagged (not pooled into a false "the literature finds…")
-- [ ] No major author/stream whose omission a referee could name
+- [ ] No major author/stream whose omission an editor could name
 
 ## Anti-patterns
 
-- Reviewing from a personal reading list (predictable coverage gaps a referee will spot)
+- Reviewing from a personal reading list (predictable coverage gaps an editor will spot)
 - Summarizing paper-by-paper instead of synthesizing across the corpus
 - Pooling studies that theorize *different* constructs into one "the field shows…" claim
 - An undocumented search with no terms, databases, or counts — coverage claims become unfalsifiable
@@ -83,6 +83,6 @@ This matrix feeds the organizing framework, the synthesis tables, and the even-h
 【Frontier + adjacency】recent WPs + bordering fields included? Y/N
 【Saturation evidence】<where searches stopped yielding new must-cites>
 【Coding matrix】construct/theory/method/finding/tension rows ready? Y/N
-【Coverage risks】<any author/stream an omission referee could name>
+【Coverage risks】<any author/stream an editor could name as omitted>
 【Next skill】→ amann-organizing-framework (impose the integrative spine on the matrix)
 ```

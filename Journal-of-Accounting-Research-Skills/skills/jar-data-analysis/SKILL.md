@@ -37,7 +37,7 @@ Use measures with precedent in prior JAR/JAE work (discretionary accruals, earni
 
 ## Reproducibility is a deliverable, not a courtesy
 
-JAR's **data-and-code sharing policy requires and hosts** the materials. Keep top-to-bottom runnable scripts that regenerate every table and figure from raw extracts; document screens, vintages, and access dates; respect the terms of use (academic-research-only, acknowledgement of the JAR publication and code authors, authors retain copyright). On a **Registered Report**, the executed analysis must match the pre-approved Stage 1 protocol.
+JAR's **data-and-code sharing policy requires and hosts** the code, a full log file, and sample identifiers; posting datasets is encouraged, not required. Keep top-to-bottom runnable scripts that regenerate every table and figure from raw extracts; document screens, vintages, and access dates; respect the terms of use (academic-research-only, acknowledgement of the JAR publication and code authors, authors retain copyright). On a **Registered Report**, the executed analysis must match the pre-approved Stage 1 protocol.
 
 ## Execution bridge (StatsPAI / Stata MCP)
 
@@ -88,5 +88,5 @@ executed chain in the [JF execution walkthrough](../../../Journal-of-Finance-Ski
 
 ## Resources
 
-- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — official JAR/Chicago Booth/Wiley URLs (accessed 2026-06-01)
+- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — official JAR/Chicago Booth/Wiley URLs (access dates in the map)
 - [`../../resources/external_tools.md`](../../resources/external_tools.md) — econometric packages (reghdfe / fixest / csdid / rdrobust / boottest) and data sources

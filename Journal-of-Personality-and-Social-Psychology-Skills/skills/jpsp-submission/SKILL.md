@@ -19,7 +19,8 @@ common avoidable failures at JPSP are (1) submitting to the **wrong section** an
 
 - **Publisher:** American Psychological Association (APA).
 - **Section + portal (pick one):** ASC → `editorialmanager.com/asc` · IRGP → `editorialmanager.com/irg`
-  · PPID → `editorialmanager.com/pid`. Each section is edited independently.
+  · PPID → `editorialmanager.com/pid`. Each section is edited independently, but
+  rejection by one section editor is rejection by all.
 - **Review model:** **masked review** for all submissions — authors' names and affiliations go in the
   cover letter; the first page carries only the title and submission date.
 - **Abstract:** **≤ 250 words**, then **up to five keywords**. **ASC only:** a **statement of
@@ -28,7 +29,8 @@ common avoidable failures at JPSP are (1) submitting to the **wrong section** an
 - **Length / studies:** ASC intro + discussion — the section "strongly recommend[s]" **≤ 3,500 words**;
   IRGP intro + discussion **≤ 5,000 words** (count noted on the title page) and **≤ 5 studies** in the
   main text (extras → supplement); PPID and the journal overall: "no formal word limit", write "as
-  succinctly as possible". Tables/figures embedded; table content not counted toward the word limit.
+  succinctly as possible". IRGP and PPID require tables/figures embedded in
+  the text; IRGP does not count table content toward its limit.
 - **Line numbers:** cumulative line numbers on all submissions.
 - **Cover letter:** **required for PPID** (contact details, originality, any prior JPSP rejection,
   ethical data collection, overlapping publications, supplemental material); all sections: disclose
@@ -37,7 +39,7 @@ common avoidable failures at JPSP are (1) submitting to the **wrong section** an
 - **Transparency:** **TOP Level 2** — a **"Transparency and Openness"** subsection in the Method states
   data/code/materials repository + preregistration status (links also in the author note).
 - **Fee:** submitting for peer review is **free of charge**; an APC applies only to the gold
-  open-access option (amount not stated on the guidelines page).
+  open-access option (USD 3,500 on APA's open-access page, archived 2026-11-30).
 
 ## Preflight checklist
 
@@ -53,11 +55,11 @@ common avoidable failures at JPSP are (1) submitting to the **wrong section** an
 - [ ] Self-citations neutralized; no "as we showed in…"
 - [ ] Identifying **file metadata stripped** (document properties, comments)
 - [ ] Repository / OSF / preregistration links **masked** (no identifying URLs)
-- [ ] Separate (non-masked) title page prepared as a distinct file
+- [ ] Names and affiliations only in the cover letter; first page has title and submission date only (IRGP: plus the intro+discussion word count)
 
 ### Format, reporting & transparency
 - [ ] APA 7th formatting; author–date citations; bias-free language
-- [ ] Tables/figures **embedded** in the text; supplement has a table of contents
+- [ ] IRGP/PPID: tables/figures **embedded** in the text; IRGP: supplement has a table of contents
 - [ ] JARS table for the design completed
 - [ ] TOP Level 2 disclosures present (data/code/materials availability + preregistration status)
 
@@ -121,7 +123,7 @@ A clean submission clears all six in one pass; any single miss can cost a review
 【Abstract】word count (≤250) + ≤5 keywords + ASC limitations statement (≤200)
 【Masked】text + self-refs + metadata + repo links clean? [Y/N]
 【APA 7th + JARS + TOP L2】all present? [Y/N]
-【Files】per-section format + title page + supplement ToC? [Y/N]
+【Files】per-section format + cover letter with names/affiliations + supplement ToC (IRGP)? [Y/N]
 【Next】await decision → jpsp-rebuttal on R&R / accept-with-revision
 ```
 

@@ -63,7 +63,7 @@ respecting the format — not about generating claims.
 - [ ] Acronyms spelled out; country-specific institutional terms defined on first use
 - [ ] Abstract ~150 words, stating question + comparative approach + finding
 - [ ] Manuscript ≤ 9,000 words excluding citations/bibliography; supplement holds the overflow
-- [ ] Author-date citations consistent per the live guidelines; references excluded from the count
+- [ ] Citations in one consistent style (any style at initial submission); references excluded from the count
 - [ ] Double-blind clean (no names/affiliations/acknowledgments/self-references); title page separate
 
 ## Anti-patterns

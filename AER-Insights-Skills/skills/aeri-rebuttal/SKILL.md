@@ -43,6 +43,7 @@ replication package is prepared for the AEA Data Editor.
 - [ ] Every item in the decision letter mapped to a concrete edit
 - [ ] Response letter is **concise**, point-by-point, non-defensive
 - [ ] Any pushback is rare, justified, and offers an alternative
+- [ ] Response letter and revised files **anonymized** (the submissions page requires it for correspondence to reviewers)
 - [ ] Revised paper still **within word + exhibit caps**; new material to the appendix
 - [ ] The **single insight** is unchanged; no scope creep
 - [ ] Replication package finalized for the **AEA Data Editor** check

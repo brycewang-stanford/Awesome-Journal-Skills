@@ -30,7 +30,7 @@ JAR imposes constraints that differ materially from theory-only or management jo
 | Theory                  | Economics-based mechanism (information / agency / disclosure) | Psychology-style construct chains do not fit                |
 | Design                  | Archival natural experiments, RD, IV, event studies (also experiments/analytical/field) | The design must actually identify the effect |
 | Inference               | Clustering matched to the design (firm / firm×year)        | Robust SEs on panel data get flagged                         |
-| Reproducibility         | **Mandatory** data-and-code sharing (posted & hosted)      | "Code on request" is not acceptable; build the package early |
+| Reproducibility         | **Mandatory** code sharing (posted & hosted); datasets encouraged | "Code on request" is not acceptable; build the package early |
 | Submission gate         | **Tiered fee** ($750/$500/$50), paid within one week       | Budget the fee; lower tier needs all authors in Tier 2/3     |
 | Volume cap              | At most **four new papers / author / two years**           | Choose which projects to send                                |
 | Process                 | Senior-Editor panel; double-anonymized; multi-round R&R    | No single EIC; first-round accepts are unheard of            |
@@ -119,17 +119,17 @@ jar-rebuttal
 ### Resources
 
 - [`resources/external_tools.md`](resources/external_tools.md) — empirical-accounting data sources (Compustat / CRSP / I/B/E/S / Audit Analytics / EDGAR) and analysis software (Stata `reghdfe`/`csdid`/`rdrobust`, R `fixest`, SAS, WRDS)
-- [`resources/official-source-map.md`](resources/official-source-map.md) — official JAR / Chookaszian Center / Wiley URLs behind every verified fact (accessed 2026-06-01); unverified items flagged 待核实
+- [`resources/official-source-map.md`](resources/official-source-map.md) — official JAR / Chookaszian Center / Wiley URLs behind every verified fact (last re-verified 2026-12-28); unverified items flagged 需复核
 
 ---
 
 ## What Makes JAR Distinctive
 
 - **Empirical-archival capital-markets identity** (the Ball-Brown lineage) — identification and economic magnitude weigh as heavily as a sound regression.
-- **Mandatory data-and-code sharing** — JAR actually **requires and hosts** datasheets/code, unlike top peers that merely encourage it.
+- **Mandatory code sharing and data description** — JAR actually **requires and hosts** datasheets/code (datasets are encouraged, not required), unlike top peers that merely encourage it or keep the code private.
 - **Tiered, country-based submission fee** ($750/$500/$50), due within one week of submission.
 - **Senior-Editor panel** (no single editor-in-chief) running double-anonymized review.
-- **Ray Ball JAR Annual Conference** with a dedicated (historically June) conference issue.
+- **Ray Ball JAR Annual Conference** with a dedicated (June since volume 61 in 2023, May before) conference issue.
 - **Registered Reports** — pre-registered, two-stage, outcome-independent in-principle acceptance.
 
 ---
@@ -140,7 +140,7 @@ jar-rebuttal
 |--------------------|-----------------------------------|------------------------------|------------------------------------|------------------------------|
 | Sponsor/publisher  | Chicago Booth (Chookaszian) / Wiley | American Accounting Assn.   | Elsevier                           | Springer / Wiley             |
 | Signature identity | Empirical-archival capital markets | Broad, all accounting fields | Positive contracting/disclosure economics | Broad empirical accounting |
-| Data/code policy   | **Required & hosted**             | No equivalent mandate        | **Encouraged**                     | Varies                       |
+| Data/code policy   | **Required & hosted**             | Code due at conditional acceptance, kept private by AAA | **Encouraged**                     | Varies                       |
 | Distinctive tracks | Ray Ball Conference; Registered Reports | —                       | —                                  | —                            |
 
 If your paper is purely a methods contribution with no accounting question, or has no identification leverage, JAR is likely the wrong venue.

@@ -42,7 +42,7 @@ description: Use when an Accounting, Organizations and Society (AOS) revise-and-
 
 Interpretive revisions are slow by nature — recoding a corpus or returning to a field site takes months,
 not weeks. If the editor's deadline cannot accommodate the substantive work the letter demands, ask for
-an extension early with a concrete plan; AOS editors generally prefer a real revision late to a cosmetic
+an extension early with a concrete plan; a real revision late usually serves you better than a cosmetic
 one on time (confirm the journal's current extension practice with the handling editor).
 
 ## Checklist

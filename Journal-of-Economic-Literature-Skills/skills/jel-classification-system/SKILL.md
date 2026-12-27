@@ -17,8 +17,8 @@ description: Use when assigning JEL classification codes to a Journal of Economi
 The **JEL classification system** is the American Economic Association's subject taxonomy for economics, *maintained by the Journal of Economic Literature itself* and used across EconLit and most economics journals. A survey for JEL therefore has a dual relationship with the codes: it must be **indexed** by them like any paper, and — because JEL is the system's steward — a well-scoped survey often *corresponds to* one or a small set of categories that define its field.
 
 **Structure (检索于 2026-12-27；以官网为准):**
-- **Three levels.** A single **letter** (20 top categories), a **two-digit** subcategory (e.g. `J2`), and a **three-character** detailed code (e.g. `J24`).
-- Assign **detailed three-character codes** for a submission; the letter/two-digit levels locate the field.
+- **Three levels.** A single **letter** (20 top categories), a **two-character** subcategory (e.g. `J2`), and a **three-character** detailed code (e.g. `J24`).
+- Assign **detailed three-character codes** for a submission; the letter/two-character levels locate the field.
 
 **The 20 top-level categories:**
 
@@ -42,7 +42,7 @@ The **JEL classification system** is the American Economic Association's subject
 
 ## Checklist
 
-- [ ] Primary detailed (three-character) code identified top-down (letter → two-digit → detailed)
+- [ ] Primary detailed (three-character) code identified top-down (letter → two-character → detailed)
 - [ ] Method codes (e.g. `C`) and adjacent-field codes added where the survey substantively covers them
 - [ ] Code set mirrors the organizing framework's cells (not a random scatter)
 - [ ] Each code verified against the current EconLit JEL code list (label + three-character form)
@@ -61,10 +61,10 @@ The **JEL classification system** is the American Economic Association's subject
 ## Output format
 
 ```
-【Field home】<letter> → <two-digit> → <primary detailed code>
+【Field home】<letter> → <two-character> → <primary detailed code>
 【Code set】<primary code first, then method + adjacent-field codes>
 【Framework mirror】codes match the survey's cells? Y/N
 【Verification】each code checked on current EconLit list? Y/N
-【Format】count/placement confirmed in AEA JEL style guide? Y/N
+【Format】portal prompt checked; no codes on a title page? Y/N
 【Next step】→ jel-editor-strategy / jel-submission (codes at hand in case the portal asks; JEL manuscripts have no title page)
 ```

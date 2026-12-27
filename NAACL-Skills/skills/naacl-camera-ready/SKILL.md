@@ -52,7 +52,7 @@ the terms under which a corpus was shared. Sweep for:
 |---|---|---|
 | Title in submission form | Title in the PDF | Casing drift; math or diacritics mangled |
 | Author names | Each author's preferred spelling | Accents stripped (García → Garcia) — especially painful at this venue |
-| Author order | The accepted submission | Unagreed reordering at the deadline |
+| Author list and order | The committed submission (no additions or removals at commitment; order may change) | Unagreed reordering at the deadline |
 | Abstract | Final PDF abstract | Old-cycle abstract pasted in |
 | PDF text layer | Copy-paste of the title and quotes | Ligature/encoding damage from a bad toolchain |
 
@@ -63,7 +63,10 @@ takes one minute now and a correction request months later.
 
 A Findings acceptance publishes identically (Anthology, open access, citable)
 but presentation rights differ by edition — some years offer poster slots or
-workshop presentation matching. Do not guess: read the decision letter,
+workshop presentation matching. The NAACL 2027 call says all accepted papers
+must be presented (in person or virtually) to appear in the proceedings, with
+at least one presenting author registered by the early-registration deadline;
+it states no separate rule for Findings. Do not guess: read the decision letter,
 answer the presentation-preference form, and update the paper's own footer or
 citation guidance to say "Findings of NAACL" so downstream citations land in
 the right volume.

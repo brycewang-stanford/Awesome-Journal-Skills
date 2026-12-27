@@ -97,7 +97,8 @@ devices. The evaluation design and the Ethical Considerations appendix must agre
 
 ## Reverify each cycle
 
-- Any evaluation-reporting checklist the current CFP adds (待核实 for '27).
+- Any evaluation-reporting checklist the current CFP adds (the '27 call has none, read
+  2026-12-28).
 - Current ethics-guidelines wording on live experiments and human subjects.
 
 ## Output format

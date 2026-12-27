@@ -118,5 +118,5 @@ See a full fitted-result → exhibit chain in the [JF execution walkthrough](../
 ## Supplementary resources
 
 - [`../../resources/external_tools.md`](../../resources/external_tools.md) — plotting, multilevel, and survival-curve visualization tools
-- [`../../resources/code/`](../../resources/code/) — event-study / margins plotting templates
+- [`../../resources/code/`](../../resources/code/) — event-study plotting template (no margins template)
 - [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — word-count rule (tables/figures excluded) and OUP style

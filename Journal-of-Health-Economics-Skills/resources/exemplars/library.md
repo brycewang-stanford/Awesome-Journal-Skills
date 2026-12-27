@@ -1,13 +1,13 @@
 # Journal of Health Economics Exemplar Library
 
-Access date for this starter library: 2026-06. This file intentionally uses verified slots rather than fabricated citations. Fill each slot only after checking the official archive, DOI page, or publisher record.
+Checked 2026-12-27. Title, authors, journal, volume and pages come from the publisher-deposited Crossref record of each DOI. Only the bibliographic record was checked, so read the paper before describing its findings. Check any paper you add the same way.
 
 | Method / theme | Candidate exemplar | Status | Guardrail |
 |----------------|-------------------|--------|-----------|
-| provider incentives | Add a verified JHE article from the official archive | 待核实 | Do not import a sibling-journal paper without checking venue |
-| insurance design | Add a verified JHE article from the official archive | 待核实 | Do not import a sibling-journal paper without checking venue |
-| patient selection | Add a verified JHE article from the official archive | 待核实 | Do not import a sibling-journal paper without checking venue |
-| clinical-policy margin | Add a verified JHE article from the official archive | 待核实 | Do not import a sibling-journal paper without checking venue |
-| health-data privacy | Add a verified JHE article from the official archive | 待核实 | Do not import a sibling-journal paper without checking venue |
+| provider incentives | Dumont, Fortin, Jacquemet & Shearer (2008), "Physicians' multitasking and incentives: Empirical evidence from a natural experiment", *JHE* 27(6), 1436-1450. [doi:10.1016/j.jhealeco.2008.07.010](https://doi.org/10.1016/j.jhealeco.2008.07.010) | verified 2026-12-27 ([record](https://api.crossref.org/works/10.1016/j.jhealeco.2008.07.010)) | Do not import a sibling-journal paper without checking venue |
+| insurance design | Hayen, Klein & Salm (2021), "Does the framing of patient cost-sharing incentives matter? The effects of deductibles vs. no-claim refunds", *JHE* 80, 102520. [doi:10.1016/j.jhealeco.2021.102520](https://doi.org/10.1016/j.jhealeco.2021.102520) | verified 2026-12-27 ([record](https://api.crossref.org/works/10.1016/j.jhealeco.2021.102520)) | Do not import a sibling-journal paper without checking venue |
+| patient selection | Ellis (1998), "Creaming, skimping and dumping: provider competition on the intensive and extensive margins", *JHE* 17(5), 537-555. [doi:10.1016/s0167-6296(97)00042-8](https://doi.org/10.1016/s0167-6296(97)00042-8) | verified 2026-12-27 ([record](https://api.crossref.org/works/10.1016/s0167-6296(97)00042-8)) | Do not import a sibling-journal paper without checking venue |
+| clinical-policy margin | Ding & Liu (2021), "Alternative payment models and physician treatment decisions: Evidence from lower back pain", *JHE* 80, 102548. [doi:10.1016/j.jhealeco.2021.102548](https://doi.org/10.1016/j.jhealeco.2021.102548) | verified 2026-12-27 ([record](https://api.crossref.org/works/10.1016/j.jhealeco.2021.102548)) | Do not import a sibling-journal paper without checking venue |
+| health-data privacy | Posey & Thistle (2021), "Genetic testing and genetic discrimination: Public policy when insurance becomes 'too expensive'", *JHE* 77, 102441. [doi:10.1016/j.jhealeco.2021.102441](https://doi.org/10.1016/j.jhealeco.2021.102441) | verified 2026-12-27 ([record](https://api.crossref.org/works/10.1016/j.jhealeco.2021.102441)) | Do not import a sibling-journal paper without checking venue |
 
 Shared reviewer-objection reference: [`../../../shared-resources/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).

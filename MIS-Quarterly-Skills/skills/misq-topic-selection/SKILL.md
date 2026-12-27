@@ -21,7 +21,7 @@ MISQ publishes research on the development, use, impact, management, and economi
 | Tradition | The paper's job | Typical category |
 |-----------|-----------------|------------------|
 | **Behavioral** | Explain/predict how people and organizations adopt, use, and are affected by IT | Research Article / Research Notes |
-| **Design science** | Build and rigorously evaluate a novel, purposeful IT artifact that solves a real problem | Design Science |
+| **Design science** | Build and rigorously evaluate a novel, purposeful IT artifact that solves a real problem | Research Article / Research Notes |
 | **Economics of IS** | Identify the causal economic effects/mechanisms of IT (markets, platforms, productivity, pricing) | Research Article / Research Notes |
 | **Organizational** | Theorize IT in organizational and social context (governance, transformation, work) | Research Article / Theory Development |
 
@@ -60,7 +60,7 @@ If the mechanism survives deleting the technology, it is not yet a MISQ paper; r
 | Situation | Category | Why |
 |-----------|----------|-----|
 | A single clean field experiment on IT-enabled nudging | Research Note | Focused single contribution; 30-page Research Note |
-| A build-and-evaluate of a novel ML pipeline with design principles | Design Science | Prescriptive design knowledge is the contribution |
+| A build-and-evaluate of a novel ML pipeline with design principles | Research Article (55pp) | Prescriptive design knowledge is the contribution |
 | A new theory of algorithmic control at work, lightly empirical | Theory Development (55pp) | Theory is the primary output |
 | A synthesis of the IS-security literature that generates propositions | Theory-Generative Synthesis (65pp) | Synthesis that yields theory |
 
@@ -69,7 +69,7 @@ Because the page limit counts *everything*, choose the category before scoping t
 ## Anti-patterns
 
 - A management/marketing study with IT as window dressing → wrong venue.
-- A CS systems paper with no theory or no behavioral/economic/organizational evaluation → wrong venue (consider the Design Science track only if you build *and evaluate*).
+- A CS systems paper with no theory or no behavioral/economic/organizational evaluation → wrong venue (consider framing it as design science only if you build *and evaluate*).
 - Picking a category after writing, then having an over-length manuscript returned.
 
 ## Output format

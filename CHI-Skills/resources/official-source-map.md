@@ -1,16 +1,17 @@
 # Official Source Map - CHI
 
 Access date: 2026-07-08 (first build). Submission rules, review process, calendar,
-APC and policies **re-verified 2026-11-24** against the live CHI 2027 pages.
+APC and policies **re-verified 2026-11-24** against the live CHI 2027 pages; the open items
+were resolved against the CHI 2027, CHI 2028 and SIGCHI pages on **2026-12-28**.
 
-**Edition status, checked 2026-11-24.** The live edition is **CHI 2027**, the ACM CHI
+**Edition status, checked 2026-12-28.** The live edition is **CHI 2027**, the ACM CHI
 Conference on Human Factors in Computing Systems, **Pittsburgh, Pennsylvania, USA,
 May 10–14, 2027**. Its Papers cycle is in progress: full papers were due
-**September 10, 2026**, reviews were released **November 5, 2026**, resubmissions are
-due **December 3, 2026** and final notification is **December 17, 2026**, so this pack
-continues to describe CHI 2027. The next edition (the 2028 conference) is announced on
+**September 10, 2026**, reviews were released **November 5, 2026**, resubmissions were
+due **December 3, 2026** and final notification was due **December 17, 2026**; the next
+author deadline is e-rights completion on **January 7, 2027**, so this pack continues to describe CHI 2027. The next edition (the 2028 conference) is announced on
 `chi2028.acm.org` for **Cape Town, South Africa, May 8–12, 2028**; the site carries
-only a volunteer call (open to November 27, 2026) — no Papers call, dates, chairs or
+only a volunteer call (extended from November 27 to December 11, 2026) — no Papers call, dates, chairs or
 policies are posted yet, so nothing in this pack is projected onto the 2028 cycle.
 
 This map records the official sources behind every CHI-specific fact in this pack.
@@ -42,14 +43,17 @@ restate them. CHI 2026 rows (4–7, 12) are previous-cycle history and were not 
 | 7 | https://chi2026.acm.org/authors/papers/selecting-a-subcommittee/ | CHI 2026 subcommittee mechanics (designate up to two; chairs may transfer). Superseded for CHI 2027 by row 3; the CHI 2027 URL of this page returns 404. | 2026-07-08 |
 | 8 | https://chi2027.acm.org/contributions-to-chi/ | CHI's posted contribution types (unchanged from CHI 2026): development/refinement of interface artifacts or techniques; understanding users; systems, tools, architectures and infrastructure; methodology; theory; innovation, creativity and vision; argument; validation and replication. | 2026-11-24 |
 | 9 | https://sigchi.org/resources/guides-for-authors/accessibility/ and https://chi2027.acm.org/publication-ready-author-instructions/ | Accessibility: authors provide figure descriptions (alt text) for all figures including appendix, in the source (`\Description`) and on PCS; captions are not descriptions; table header rows marked; documents tagged; TAPS adds accessibility features after approval. Publication-ready: eRights first (author order, title, affiliations frozen after it), single main .tex, video figure max 5 minutes with titles and captions, README for ZIP supplements; supplements "used to determine ACM Artifact Review and Badging". | 2026-11-24 |
-| 10 | https://sigchi.org/resources/guides-for-authors/videos/ | Video guidance: video figures illustrate the work, typically up to 5 minutes, archived in the ACM DL; video previews are typically a 30-second pitch for accepted publications, published to YouTube; every video needs a timestamped closed-caption file (VTT, SRT or SBV). | 2026-11-24 |
+| 10 | https://sigchi.org/resources/guides-for-authors/videos/ | Video guidance: video figures illustrate the work, typically up to 5 minutes, archived in the ACM DL; video previews are typically a 30-second pitch for accepted publications, published to YouTube; every video needs a timestamped closed-caption file (VTT, SRT or SBV; the CHI 2027 guide, https://chi2027.acm.org/guide-to-a-successful-video-submission/, read 2026-12-28, names only .srt or .sbv). Accepted formats MP4, M4V, MOV and AVI (MP4 with H.264 recommended). Video presentations: 300 MB maximum, enforced by PCS; other size limits may be set by the venue and are shown on the PCS submission page or the conference site. | 2026-12-28 |
 | 11 | https://www.acm.org/publications/openaccess and https://www.acm.org/articles/bulletins/2026/january/acm-open-access | ACM's transition: from January 1, 2026 all ACM publications are open access in the DL; costs via ACM Open institutional agreements (2,600+ institutions, ~76% of conference papers) or APCs; discounted transitional APC $250 (ACM/SIG member) / $350 (non-member) posted for 2026 conferences. Not re-read on 2026-11-24 (Cloudflare 403); the CHI 2027 rate comes from row 1. | 2026-07-08 |
 | 12 | https://dl.acm.org/doi/proceedings/10.1145/3772318 | Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems in the ACM Digital Library — the archival record for the previous cycle, and the metadata source used for exemplar verification. | 2026-07-08 |
 | 13 | https://chi2027.acm.org/chi-anonymization-policy/ | Author and external-reviewer identities hidden from each other, but the primary AC knows them; remove identities from title/header, acknowledgements, metadata and study-site descriptions; cite own work in the third person; references marked "anonymous" are desk-reject grounds; CHI does not discourage non-archival publication (e.g., arXiv) before or during review. | 2026-11-24 |
 | 14 | https://chi2027.acm.org/chi-publication-formats/ | Initial submission in the single-column ACM format: LaTeX `\documentclass[manuscript,review,anonymous]{acmart}` (or the 1-column Word template); publication via TAPS as 1-column Word or 2-column `sigconf` LaTeX; ACM Reference Formatting for citations. | 2026-11-24 |
-| 15 | https://chi2028.acm.org/ | The 2028 conference announced for Cape Town, South Africa, May 8–12, 2028; only a volunteer call (open to November 27, 2026) posted. | 2026-11-24 |
+| 15 | https://chi2028.acm.org/ | The 2028 conference announced for Cape Town, South Africa, May 8–12, 2028; only a volunteer call (extended from November 27 to December 11, 2026) posted. | 2026-12-28 |
 | 16 | https://web.archive.org/web/20261111060031/https://www.acm.org/publications/policies/new-acm-policy-on-authorship | ACM Policy on Authorship (updated May 14, 2026), the AI policy the CHI 2027 call points to: AI used in conducting the research must be described in detail in the methods section; AI used only to assist with writing no longer needs disclosure; content-integrity problems from AI use can lead to rejection or retraction. Read via the Internet Archive (acm.org returns 403). | 2026-11-24 |
 | 17 | https://chi2027.acm.org/guide-to-a-successful-submission/ | Transparency guidance: reviewers welcome and expect research materials (code, analysis scripts, protocols, instruments, data) to be shared, ideally in an open repository with a persistent identifier; where sensitive or proprietary material cannot be shared, say so explicitly in the paper; roughly 75% of submissions are typically rejected. | 2026-11-24 |
+| 18 | https://chi2027.acm.org/authors/papers/program-committee/ | CHI 2027 Papers program committee: the Subcommunity Chairs and Associate Chairs are listed by name. | 2026-12-28 |
+| 19 | https://chi2027.acm.org/2026/10/23/chi-2027-papers-desk-rejects-and-adr/ | CHI 2027 first-stage outcomes by the Analytics Chairs: 7,743 complete submissions; 608 (7.9%) desk rejected; 20 withdrawn; 2,308 (29.8%) rejected at the ADR stage; 4,807 (62.1%) sent to full review. Most frequent desk-reject reasons: scope 141, anonymity 127, miscellaneous 119 (often several unverifiable references), author integrity 72, template 64, length 45, incomplete 34. | 2026-12-28 |
+| 20 | https://chi2027.acm.org/2026/05/28/finding-the-right-reviewers-building-a-new-paper-reviewer-matching-system-for-chi-papers/ | How the CHI 2027 descriptor facets were built and tested; describes the facets, does not reproduce the full descriptor list. | 2026-12-28 |
 
 ## Verified facts used across the skills
 
@@ -86,22 +90,25 @@ restate them. CHI 2026 rows (4–7, 12) are previous-cycle history and were not 
   is cited through the CHI 2027 review-process page, which restates the operative
   parts.
 
-## Not found / cycle-volatile (待核实 every cycle)
+## Not stated or not yet published (read 2026-12-28; recheck each cycle)
 
-- PCS file-size caps and accepted formats for supplements and videos in the 2027 form
-  (not stated on the CHI 2027 call, video guide or publication-ready pages, checked
-  2026-11-24).
-- The descriptor vocabulary itself (it lives in the PCS form, not on a public page)
-  and the full Subcommunity Chair / AC roster (the Program Committee page renders the
-  list client-side; it was not parsed on 2026-11-24).
-- Registration rates for CHI 2027 authors (the call states the registration rule but
-  not the fee).
-- TAPS template versions in force for CHI 2027 camera-ready.
-- Whether any artifact badging mechanism is actually run for Papers (the
-  publication-ready page mentions ACM Artifact Review and Badging; no committee or
-  process is described).
-- Everything about the 2028 cycle beyond location and dates: Papers call, dates, chairs,
-  length rules and review process were not posted at the 2026-11-24 check.
+- **File-size caps** for supplements and video figures: the CHI 2027 call and the
+  publication-ready page state none; the latter's Q&A asks authors to keep each ZIP under 10 MB
+  because larger ones delay processing. The SIGCHI video guide sets 300 MB for video
+  presentations and refers other limits to the PCS form (source 10). Read the cap in PCS.
+- **Descriptor list:** the public pages describe the facets (sources 3, 20) but do not
+  reproduce the full vocabulary; authors pick from it in the PCS form.
+- **Registration rates for CHI 2027:** not published. The site menu has no registration
+  page and `/registration/` and `/attending/registration/` return 404.
+- **Artifact badging for Papers:** the publication-ready page says optional materials are
+  "used to determine ACM Artifact Review and Badging"; no committee, process or date is
+  described.
+- **The 2028 cycle:** only location, dates and the volunteer call are posted (source 15).
+  Papers call, chairs, length rules and review process are not.
+
+(Resolved 2026-12-28: the Subcommunity Chair / AC roster is published (source 18); the
+publication-ready page requires LaTeX `acmart` v2.18 or newer, or the ACM Master Article
+Template with Manuscript Validation for Word.)
 
 (Resolved 2026-11-24 and removed from this list: the CHI 2027 subcommittee list —
 subcommittees were abolished for 2027; registration and remote-presentation rules;
@@ -117,7 +124,7 @@ python3 tools/venue_rules.py --check fails if the two disagree.
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "CHI 2027",
-  "verified": "2026-11-24",
+  "verified": "2026-12-28",
   "rules": {
     "main_text_words_max": {"value": 12000, "source": "https://chi2027.acm.org/authors/papers/", "note": "CHI 2027 Papers: above 12,000 words desk-rejected unless strongly justified; 5,000-8,000 encouraged, under 5,000 = short paper; the call's length figures exclude references, figure/table captions and appendices"},
     "abstract_words_max": {"value": 150, "source": "https://chi2027.acm.org/authors/papers/", "note": "CHI 2027: abstracts on all submissions must be 150 words or fewer"},
@@ -133,7 +140,7 @@ python3 tools/venue_rules.py --check fails if the two disagree.
     "data_code_policy": {"value": "sharing supplementary materials for reproducibility strongly encouraged where relevant; explain in the paper what cannot be shared", "source": "https://chi2027.acm.org/guide-to-a-successful-submission/"},
     "conditional_statements": {"value": ["ethics_approval"], "source": "https://chi2027.acm.org/authors/papers/", "note": "research involving human participants: a short note to reviewers giving the ethics-review context of the authors' research environment"},
     "apc": {"value": "ACM Open: no APC if the corresponding author's institution participates; otherwise 2027 APC USD 500 ACM/SIG member / 750 non-member", "source": "https://chi2027.acm.org/authors/papers/"},
-    "submission_fee": {"value": null, "note": "no submission fee stated on the CHI 2027 pages as of 2026-11-24; at least one author must register by 2027-03-04 (rate not stated in the call)"}
+    "submission_fee": {"value": null, "note": "no submission fee stated on the CHI 2027 pages as of 2026-12-28; at least one author must register by 2027-03-04 (rates not published yet)"}
   }
 }
 ```

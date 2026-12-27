@@ -31,7 +31,7 @@ if genuinely simpler, say so plainly), and resolving a posed open problem.
 
 | Lane | Where it lives | What the reviewer checks |
 |---|---|---|
-| COLT/ALT lineage | PMLR volumes (e.g., v247 = COLT 2024, v291 = COLT 2025), ALT proceedings | Whether you know the direct predecessors and cite the newest ones |
+| COLT/ALT lineage | PMLR volumes (e.g., v247 = COLT 2024, v291 = COLT 2025, v336 = COLT 2026), ALT proceedings | Whether you know the direct predecessors and cite the newest ones |
 | CS theory | STOC, FOCS, SODA, ITCS | Whether complexity/lower-bound machinery is attributed correctly |
 | ML theory tracks | NeurIPS, ICML, AISTATS theory papers | Whether a recent conference paper already claims your rate |
 | Statistics and probability | Annals of Statistics, JMLR, Bernoulli, probability literature | Whether your "new" phenomenon is classical under another name |
@@ -116,7 +116,7 @@ Thm 3.2]" is house style and lets referees check your usage in seconds.
 ## Cycle-volatility warnings
 
 - Overlap and dual-submission wording is re-issued each cycle; the rules summarized
-  here are the COLT 2027 text (待核实 in later cycles).
+  here are the COLT 2027 text (recheck each cycle).
 - Whether an Open Problems track runs in the current cycle must be checked in the
   live CFP.
 

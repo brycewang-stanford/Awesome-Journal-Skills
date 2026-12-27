@@ -48,7 +48,7 @@ World Politics' constraints differ from a discipline-wide flagship and from a pu
 | Out of scope          | No opinion/policy pieces, stand-alone political theory, historical or journalistic narratives | Don't send these — they are explicit non-fits            |
 
 Volatile specifics (publisher of record, editors and term, exact limits, embargo terms, policy wording)
-change — items not directly confirmed are marked **待核实** in
+change — items not directly confirmed are marked **需复核** in
 [`resources/official-source-map.md`](resources/official-source-map.md). The publisher site often returns
 HTTP 403 to automated fetches; **verify on the official journal page.**
 
@@ -159,7 +159,7 @@ are preparing a **review article**, it routes you to positioning and theory-buil
 ### Resources
 
 - [`resources/external_tools.md`](resources/external_tools.md) — comparative + IR data sources (V-Dem / Polity / COW / UCDP / ACLED / CSES / Manifesto Project) + R / Stata / Python and QCA/CAQDAS tooling
-- [`resources/official-source-map.md`](resources/official-source-map.md) — official PIIRS / JHU / Cambridge URLs behind every fact, with 待核实 markers on unverified items
+- [`resources/official-source-map.md`](resources/official-source-map.md) — official PIIRS / JHU / Cambridge URLs behind every fact, with 需复核 markers on unverified items
 
 ---
 
@@ -167,7 +167,7 @@ are preparing a **review article**, it routes you to positioning and theory-buil
 
 - It does not write a submittable manuscript for you
 - It does not simulate any specific editor's or reviewer's taste
-- It does not assert volatile metadata (publisher of record, current editors, exact limits, embargo terms, policy wording) — verify on the official page; unverified items are marked 待核实
+- It does not assert volatile metadata (publisher of record, current editors, exact limits, embargo terms, policy wording) — verify on the official page; unverified items are marked 需复核
 - It does not decide whether your question travels across cases — that is the researcher's call
 
 ---
@@ -176,7 +176,7 @@ are preparing a **review article**, it routes you to positioning and theory-buil
 
 - [awesome-journal-skills](https://github.com/brycewang-stanford/awesome-journal-skills) — Index of journal-specific skill packs
 - [World Politics (PIIRS, Princeton)](https://wpj.princeton.edu/) — journal home, reviewer guidelines, Dataverse
-- [World Politics (Cambridge Core)](https://www.cambridge.org/core/journals/world-politics) — archive and author instructions
+- [World Politics (Cambridge Core)](https://www.cambridge.org/core/journals/world-politics) — archive through Vol. 74 (2022); current guidelines are on the [Hopkins Press page](https://www.press.jhu.edu/journals/world-politics)
 
 ---
 

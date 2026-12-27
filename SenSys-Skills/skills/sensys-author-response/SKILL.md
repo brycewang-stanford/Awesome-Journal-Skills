@@ -6,7 +6,7 @@ description: Use when writing a SenSys Response to Reviewers for a resubmission 
 # SenSys Author Response
 
 The SenSys resubmission is a **contract**, not a rebuttal debate. Because the two-deadline model
-lets a rejected paper return at the next deadline **only with a substantive revision and a
+lets a first-deadline reject return at the second deadline **only with a substantive revision and a
 Response to Reviewers**, the response's job is to prove that each concern the reviewers raised
 has been *closed in the revised paper* — most often with a new measurement, not an argument. A
 response that argues instead of measures is the most common way a resubmission fails again.
@@ -20,8 +20,8 @@ response that argues instead of measures is the most common way a resubmission f
 - Then, for each concern: the concern, the reviewer(s) who raised it, and how it is addressed.
 - A missing statement or a substantially unchanged paper is desk-rejected. The paper is fully
   re-reviewed as a new submission.
-- For a paper rejected at *another* conference, a description of the earlier concerns is optional.
-  It is anonymized and uploaded through the form as a separate document.
+- For a paper rejected at *another* conference (the call's examples include an earlier SenSys), a
+  description of the earlier concerns is strongly encouraged but not required. It is anonymized and uploaded through the form as a separate document.
 
 ## The response is a change-map
 

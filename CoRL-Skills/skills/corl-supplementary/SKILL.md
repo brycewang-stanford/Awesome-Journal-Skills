@@ -1,22 +1,22 @@
 ---
 name: corl-supplementary
-description: Use when assembling CoRL supplementary material — the strongly encouraged overview video under the 250 MB cap and roughly three minutes, the optional appendix inside the same PDF that reviewers need not read, code and data attachments, and anonymization of everything, with the PMLR no-video rule shaping camera-ready plans.
+description: Use when assembling CoRL supplementary material — the strongly encouraged overview video under the 250 MB cap and roughly three minutes, the optional appendix (in the main PDF or the supplement) that reviewers need not read, code and data attachments, and anonymization of everything, with the PMLR no-video rule shaping camera-ready plans.
 ---
 
 # CoRL Supplementary Material
 
 CoRL supplementary material splits into three channels with different rules and
-different reader guarantees: the **appendix** (same PDF, optional reading), the
+different reader guarantees: the **appendix** (main PDF or supplement, optional reading), the
 **supplementary upload** (files and the venue's signature overview video), and —
 after acceptance — **external hosting**, because the PMLR proceedings pipeline
 does not take videos at all. Content placed in the wrong channel either never
 gets seen or violates a rule.
 
-## Channel rules (2026 cycle, corl.org, read 2026-07-08)
+## Channel rules (2026 cycle, corl.org, read 2026-12-28)
 
 | Channel | 2026 rule | Reader guarantee |
 |---|---|---|
-| Appendix | Optional; follows references in the same PDF; uncounted against the 8 pages | Reviewers are **not required** to read it |
+| Appendix | Optional; with the main paper (after the references) or with the supplement; uncounted against the 8 pages | Reviewers are **not required** to read it |
 | Supplementary file(s) | Encouraged for further details; video ≤ 250 MB (strict), ~3 min suggested | Also optional reading; must be anonymous |
 | External links during review | Only if fully anonymous — the URL included | Assume most reviewers won't click |
 | Camera-ready / PMLR | **No video as supplementary**; host video/code/data externally, link from the main text or a project page | Permanent record; plan durable hosting |
@@ -47,7 +47,7 @@ watch with a checklist mindset:
 # Fit the strict 250 MB cap without shredding quality (H.264 target ~8 Mbps)
 ffmpeg -i raw_cut.mp4 -c:v libx264 -preset slow -b:v 8M -maxrate 10M \
        -bufsize 16M -vf scale=1920:-2 -an overview_anon.mp4   # -an strips audio
-stat -c '%s bytes' overview_anon.mp4          # verify < 250*1024*1024
+wc -c < overview_anon.mp4                     # bytes; verify < 250*1024*1024
 # Frame-level anonymity spot check: export stills every 5 s and eyeball them
 ffmpeg -i overview_anon.mp4 -vf fps=1/5 frames/check_%03d.png
 ```
@@ -99,7 +99,7 @@ the 2026 cycle):
 [ ] Body stands alone with supplementary deleted (contract test passed)
 [ ] Video: uncut episodes, labeled speeds, failures included, regimes marked
 [ ] Video ≤ 250 MB, audio stripped, frame-level anonymity check done
-[ ] Appendix in the same PDF, after references, no load-bearing content
+[ ] Appendix after the references or in the supplement, no load-bearing content
 [ ] Code bundle anonymized, README maps files → tables
 [ ] External links (if any) anonymous including the URL itself
 [ ] Post-acceptance hosting plan drafted (PMLR takes no video)

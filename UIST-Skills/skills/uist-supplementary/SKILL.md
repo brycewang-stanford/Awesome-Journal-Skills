@@ -9,7 +9,7 @@ At most venues supplementary material is an appendix annex. At UIST the central
 supplementary object is the **video figure**, and it is closer to a second
 first-page than to an attachment: reviewers at a venue built on demo culture watch
 it early, form their belief about whether the system is real, and read the paper
-through that belief. The 2026 Author Guide calls it optional but highly encouraged;
+through that belief. The 2026 CFP calls it optional but highly encouraged;
 for any paper whose contribution moves, responds, or renders, treat "optional" as
 theoretical.
 
@@ -24,7 +24,7 @@ theoretical.
 | Container/codec | MP4, H.264 |
 | Anonymity | Same standard as the paper — frames, audio, and filenames |
 | Role | Helps reviewers evaluate the submission |
-| Due | With the materials deadline (April 9 in 2026), nine days after the paper PDF |
+| Due | With the materials deadline (April 9 in 2026), nine days after the paper PDF; the announced 2027 dates leave only two days (April 7 to April 9) |
 
 Subtitles are mandatory, not optional polish: they make the video robust to reviewers
 watching without audio and prefigure the accessibility work required at camera-ready (see `uist-camera-ready`).

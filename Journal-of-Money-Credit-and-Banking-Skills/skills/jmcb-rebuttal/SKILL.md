@@ -14,7 +14,7 @@ description: Use when a Journal of Money, Credit and Banking (JMCB) decision let
 
 ## Reading the JMCB decision letter
 
-At JMCB the **editor's letter is the governing document** — it tells you which referee points are binding, which are advisory, and what the bar for the next round is. Read it first and let it set priorities; do not weight all referee comments equally. Note the decision type: an R&R asks for a revision under the same desk; a reject-and-resubmit (sometimes after a no-fee resubmission window) is a fresh start that still benefits from addressing the prior reports. Confirm the resubmission fee status (resubmissions of invited revisions are typically fee-exempt — 待核实).
+At JMCB the **editor's letter is the governing document** — it tells you which referee points are binding, which are advisory, and what the bar for the next round is. Read it first and let it set priorities; do not weight all referee comments equally. Note the decision type: an R&R asks for a revision under the same desk; a reject-and-resubmit is a fresh start that still benefits from addressing the prior reports. There is no submission fee for a resubmitted revised paper (OSU submission instructions, read 2026-12-27).
 
 ## Building the response
 
@@ -54,7 +54,7 @@ Not every demand is worth meeting. For each costly ask (a new structural model, 
 - [ ] Conflicting referees reconciled explicitly, satisfying both where feasible
 - [ ] Identification/measurement asks answered with the diagnostic and honest magnitude movement
 - [ ] Length asks handled by moving material to the online appendix, not by cutting evidence
-- [ ] Resubmission fee/route status confirmed (待核实)
+- [ ] Submitted in Editorial Express as a "resubmission" (no fee; same format rules)
 
 ## Anti-patterns
 
@@ -67,7 +67,7 @@ Not every demand is worth meeting. For each costly ask (a new structural model, 
 
 ## Pace and the resubmission window
 
-A JMCB R&R does not reward speed for its own sake — it rewards a revision that visibly closes the binding points. But a long silence risks reviewer turnover and a colder reread. Aim to return within the editor's expected window with every binding point demonstrably addressed; if a demanded analysis (restricted-data access, a new structural model) will take longer, it is worth a brief note to the editor rather than missing the window with a half-revision. Confirm the resubmission fee status before resubmitting (invited revisions are typically fee-exempt — 待核实) and re-run the `jmcb-submission` preflight, since page count and exhibits often drift during a revision.
+A JMCB R&R does not reward speed for its own sake — it rewards a revision that visibly closes the binding points. But a long silence risks reviewer turnover and a colder reread. JMCB sets no firm deadline, but editors typically request a revision within one year (OSU instructions, read 2026-12-27). Aim to return within the editor's expected window with every binding point demonstrably addressed; if a demanded analysis (restricted-data access, a new structural model) will take longer, it is worth a brief note to the editor rather than missing the window with a half-revision. Resubmitted revisions carry no fee. Re-run the `jmcb-submission` preflight, since page count and exhibits often drift during a revision.
 
 ## Worked vignette (illustrative)
 

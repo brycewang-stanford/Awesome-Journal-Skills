@@ -12,7 +12,7 @@ November 2, 2026 deadline to notification on or before February 1, 2027 (checked
 requires two weeks later, and it may not add claims or repair a proof.
 Historically STOC decisions arrive without authors ever seeing the reviews before
 the outcome. Whether any given cycle adds a feedback experiment is a per-year
-choice: 待核实 against the live CFP and PC-chair announcements each fall. This
+choice: the STOC 2027 CFP announces none (read 2026-12-28); recheck the live CFP each fall. This
 skill therefore covers the three channels that actually exist.
 
 ## Channel 1: the response you write before submitting
@@ -118,7 +118,7 @@ Decode them before reacting:
 ## Cycle-volatility warnings
 
 - Any experiment adding an author-visible feedback step will be announced in the
-  CFP or on the HotCRP site for that year; do not assume continuity (待核实).
+  CFP or on the HotCRP site for that year; do not assume continuity.
 - The chair-mediated clarification practice is a community custom, not a
   documented right; some cycles use it, some never do.
 

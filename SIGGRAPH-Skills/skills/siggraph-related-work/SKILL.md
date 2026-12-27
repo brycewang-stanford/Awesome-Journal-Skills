@@ -48,8 +48,9 @@ head-to-head figure/table.
 
 Graphics ideas migrate across venues; attribute precisely:
 
-- **SIGGRAPH vs SIGGRAPH Asia vs TOG-direct.** All three publish in ACM TOG. Cite the specific
-  issue; do not say "SIGGRAPH" for a SIGGRAPH Asia or a rolling TOG paper.
+- **SIGGRAPH vs SIGGRAPH Asia vs TOG-direct.** Journal Papers from both conferences and direct
+  submissions appear in ACM TOG; Conference Papers appear in the conference proceedings. Cite the specific
+  issue or proceedings; do not say "SIGGRAPH" for a SIGGRAPH Asia or a rolling TOG paper.
 - **SIGGRAPH vs Eurographics (EG/CGF).** Many canonical techniques debuted at Eurographics or in
   Computer Graphics Forum, not SIGGRAPH — check dblp before attributing a method to SIGGRAPH.
 - **Specialized venues.** EGSR (rendering), SGP (geometry), SCA (animation/simulation), HPG

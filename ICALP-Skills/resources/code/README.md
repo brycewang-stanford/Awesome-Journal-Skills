@@ -32,7 +32,7 @@ pdftotext paper.pdf - | grep -nEi 'acknowledg|thanks|grant|@[a-z0-9.]+\.(edu|ac\
 pdftotext paper.pdf - | grep -nEi 'in our (previous|earlier) (work|paper)|we .* \[[0-9]+\]' | head
 # no page limit (since ICALP 2026), but check the merits land within the first ten pages after the title page
 pdftotext -f 2 -l 11 paper.pdf - | grep -nEi '^(theorem|main result)|we (prove|show|give)' | head
-pdftotext paper.pdf - | grep -nEi 'ChatGPT|LLM|large language model|AI tool|Copilot' | head   # AI-use disclosure present if used?
+pdftotext paper.pdf - | grep -nEi 'ChatGPT|LLM|large language model|AI tool|Copilot' | head   # AI methodology section present? (required even if none used)
 ```
 
 Treat these as mechanical smoke tests only. Venue policy still comes from the current ICALP call and
@@ -52,8 +52,8 @@ the ICALP skills for submission, supplementary split, and camera-ready.
   (`../../skills/icalp-supplementary/SKILL.md`).
 - **The right track.** An algorithms/complexity result goes to **Track A**; an automata/logic/
   semantics result goes to **Track B**, which carries a rebuttal (and, since ICALP 2027, a September
-  round as well as the February one); Track A contacted authors only on correctness issues in ICALP
-  2026 — misrouting wastes a cycle (`../../skills/icalp-topic-selection/SKILL.md`).
+  round as well as the February one); Track A has no rebuttal, only clarification
+  contact — misrouting wastes a cycle (`../../skills/icalp-topic-selection/SKILL.md`).
 
 This is not an ML-artifact or econometrics kit, and ICALP evidence is not a leaderboard score or a
 regression table: do not import Docker reproducibility harnesses or DiD notebooks here.

@@ -46,7 +46,7 @@ and the first regenerated figure must succeed.
 [Data]        the actual dataset or stimuli (or documented access), not just a pointer
 [Determinism] seeds, tolerances, and reference images for anything stochastic or GPU-dependent
 [License]     an OSI-approved license so others can reuse the visualization code
-[Archive]     deposit in a DOI-issuing repository (OSF, Zenodo, Software Heritage) for permanence
+[Archive]     deposit in a DOI-issuing repository (Zenodo, figshare, Software Heritage) for permanence
 ```
 
 ## Anonymized review artifact vs. stamp artifact

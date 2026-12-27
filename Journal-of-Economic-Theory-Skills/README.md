@@ -24,12 +24,12 @@ JET's constraints differ materially from an empirical flagship (QJE) or an econo
 | Constraint            | JET                                                                  | Implication                                                       |
 |-----------------------|----------------------------------------------------------------------|------------------------------------------------------------------|
 | Core deliverable      | A **theorem / new model / characterization**                         | A coefficient or calibration with no new theory is off-fit        |
-| Scope gate            | Theory-first; computation only **grounded in theory**                | Stand-alone empirical/computational papers are desk-rejected      |
-| House style           | **Theorem-proof**, Elsevier `elsarticle` LaTeX                       | Narrative-empirical formatting reads as off-template              |
-| Source files          | Editable **`.tex`** (PDF not accepted as source)                     | Submitting PDF source fails the format check                      |
+| Scope gate            | Theory-first; computation only **grounded in theory**                | Stand-alone empirical/computational papers are out of scope       |
+| House style           | **Theorem-proof** by custom; Elsevier `elsarticle` LaTeX is a safe default | Narrative-empirical formatting reads as off-template              |
+| Source files          | Editable **Word or LaTeX** (PDF not accepted as source)              | Submitting PDF source fails the format check                      |
 | "Identification"      | **Assumptions, results, proof exposition, generality**               | There is no causal design — credibility is proof + minimal assumptions |
-| References            | Elsevier style; **abstract references in full**; no personal comms   | Abbreviated abstract cites / personal communications are off-norm |
-| Review                | **Single-anonymized**, **≥2 referees**, editors decide               | Referees verify proofs; reputation is visible (single-blind)      |
+| References            | Elsevier style; **abstract references in full**; personal comms not recommended in the list | Abbreviated abstract cites / personal communications are off-norm |
+| Review                | **Single-anonymized**, **typically ≥2 referees**, editors decide               | Referees verify proofs; reputation is visible (single-blind)      |
 | Governance            | **Several Editors, no Lead Editor listed** (home page, 2026-10-17)    | Name the subfield, not an editor; check the live masthead         |
 | Data / replication    | Elsevier **Option C** for research data; pure theory still centers proofs | Deposit/link data when present, or explain why not; make computation reproducible |
 | AI use                | **Authors disclose** at submission; **referees/editors may not upload manuscripts to AI tools** | Disclosure is a submission step, not optional                     |
@@ -90,7 +90,7 @@ jet-replication-and-data-policy (Option C data statement; reproducible computati
         ▼
 jet-review-process             (what single-anonymized refereeing expects)
         ▼
-jet-submission                 (Editorial Manager preflight; .tex; AI disclosure)
+jet-submission                 (Editorial Manager preflight; editable .tex/Word; AI disclosure)
         ▼
 jet-rebuttal                   (single-anonymized R&R response letter)
 ```
@@ -112,8 +112,8 @@ jet-rebuttal                   (single-anonymized R&R response letter)
 | `jet-tables-figures`             | Schematic theory exhibits; notation discipline (light)                       |
 | `jet-writing-style`              | Elsevier `elsarticle` theorem-proof house style                              |
 | `jet-replication-and-data-policy`| Option C data statement; reproducible computation; AI disclosure              |
-| `jet-review-process`             | Single-anonymized, ≥2 referees, editor-decides pipeline                       |
-| `jet-submission`                 | Editorial Manager preflight (editable `.tex`, abstract refs, AI declaration)   |
+| `jet-review-process`             | Single-anonymized, typically ≥2 referees, editor-decides pipeline                       |
+| `jet-submission`                 | Editorial Manager preflight (editable Word/LaTeX source, abstract refs, AI declaration)   |
 | `jet-rebuttal`                   | R&R response strategy (correctness / generality / exposition)                 |
 
 ### Resources
@@ -131,7 +131,7 @@ jet-rebuttal                   (single-anonymized R&R response letter)
 | "Identification"   | Assumptions + proof + generality      | Causal design (RCT/DID/IV/RDD)    | Estimator properties          |
 | Data / replication | Option C data statement; no theorem-only archive | Required (QJE Dataverse) | Required (data editor)        |
 | House style        | elsarticle theorem-proof, `.tex`      | Author-date, single PDF           | Theorem-proof rigor           |
-| Review             | Single-anonymized, ≥2 referees        | Double-blind                      | Varies                        |
+| Review             | Single-anonymized, typically ≥2 referees | Not stated; names on first page | Single-anonymized             |
 
 ---
 

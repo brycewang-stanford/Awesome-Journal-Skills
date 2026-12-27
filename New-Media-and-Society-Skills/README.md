@@ -151,7 +151,7 @@ newms-rebuttal
 | Journal | Center of gravity | When to send your paper there instead |
 |---------|-------------------|----------------------------------------|
 | **New Media & Society** | **Broad interdisciplinary digital-media-and-society**, methodologically pluralist | the work is conceptually ambitious and reaches across fields |
-| Journal of Communication / Communication Research | Quantitative US communication science | a comm-theory effect estimated quantitatively |
+| Journal of Communication / Communication Research | Communication science: JoC is field-wide and all-paradigm, CR quantitative | an advance in communication theory; for CR, one tested quantitatively |
 | Information, Communication & Society | Information, ICT, and policy mechanics | narrowly about ICT/information-society mechanics |
 | Social Media + Society | Social-media-platform-specific empirical work | a platform study with little reach beyond it |
 

@@ -31,7 +31,7 @@ per-conference TACAS page. `link.springer.com` and dblp may refuse automated fet
 - dblp TACAS proceedings series: https://dblp.org/db/conf/tacas/index.html — for verifying a paper
   actually appeared at **TACAS** (not CAV, VMCAI, FMCAD, SPIN, or another verification venue).
 - The SV-COMP results archive on Zenodo and the competition site for the participating-tool list.
-- The ETAPS awards page for any best-paper / doctoral-dissertation distinctions.
+- The ETAPS awards page (https://etaps.org/awards/best-paper/) for any best-paper / doctoral-dissertation distinctions.
 
 ## Author-side checks
 

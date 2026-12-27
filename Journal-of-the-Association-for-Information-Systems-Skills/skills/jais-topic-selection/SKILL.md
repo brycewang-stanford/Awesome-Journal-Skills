@@ -20,11 +20,11 @@ JAIS rewards work where **information systems / digital technology is theoretica
 
 JAIS's distinctive feature is that **theory and review are first-class submission types**, not afterthoughts. Choose deliberately — the category sets the bar your reviewers apply.
 
-| Category (Senior Editor 待核实) | Choose it when… | The bar it sets |
+| Category (named Senior Editors checked 2026-12-27) | Choose it when… | The bar it sets |
 |--------------------------------|-----------------|-----------------|
-| **Research Articles** | empirical, modeling, or design work testing/building theory; *primary construct development is discouraged here* | a rigorous, theory-grounded empirical or design contribution |
-| **Theory** | the contribution *is* the theory — a new construct, a novel framework, or a novel integration of existing theories | original, generative theory about a novel IS/digital topic |
-| **Literature Reviews** (SE Gregory Vial) | a structured synthesis that opens new directions, **or** theory development through review | a method-driven review with a forward-looking theoretical payoff |
+| **Research Articles** | empirical, modeling, or design work testing/building theory; *papers that primarily develop and test constructs are not considered here* | a rigorous, theory-grounded empirical or design contribution |
+| **Theory** (SE Gerald C. Kane) | the contribution *is* the theory — a new construct, a novel framework, or a novel integration of existing theories | original, generative theory about a novel IS/digital topic |
+| **Literature Reviews** (SE Gregory Vial) | a theory-structured synthesis that opens new directions, **or** theory development through review (narrative, descriptive and scoping reviews and meta-analyses are not considered) | a method-driven review with a forward-looking theoretical payoff |
 | **Research Perspectives** (SE Dirk Hovorka, ~10,000 words) | you are questioning assumptions, critiquing the field, offering constructive guidance | a defensible, generative argument about the discipline |
 | **Foundational Research on Novel Digital Phenomena** (SE Varun Grover) | a genuinely new digital phenomenon nobody has studied yet | disciplined description that yields new or *pre-theoretical* insight |
 | **Editorials** (6,000–8,000 words) | typically invited commentary on gaps/practices | usually invited — confirm before targeting |
@@ -61,17 +61,17 @@ Suppose a team has rich field data on how a new decentralized-finance protocol c
 - [ ] The IT artifact / digital phenomenon is load-bearing, not a context decoration
 - [ ] The paper teaches something general to IS scholars outside its own sub-tradition (the multi/inter-disciplinary test)
 - [ ] One JAIS category is chosen on purpose, and the contribution matches that category's bar
-- [ ] If a Research Article: the contribution is not merely "we developed a new construct" (discouraged there — consider Theory)
+- [ ] If a Research Article: the contribution is not merely "we developed a new construct" (not considered there — consider Theory)
 - [ ] The unit/level of analysis (individual, group, firm, network, society) is named
 - [ ] Length budget fits the category (≤~15k typical; ≤65pp absolute)
 - [ ] The reason this is JAIS and not MISQ/ISR/JMIS can be stated in one sentence
 - [ ] Swapping the IT artifact for a non-technological equivalent would break the contribution (the load-bearing test)
-- [ ] Volatile category facts (SE names, word budgets) are treated as 待核实 against the live author page
+- [ ] Volatile category facts (SE names, word budgets) are re-checked against the live author page
 
 ## Anti-patterns
 
 - Sending an atheoretical phenomenon report to a category that expects theory.
-- Picking "Research Article" for a paper whose whole point is a new construct (JAIS discourages primary construct development there; the Theory category fits better).
+- Picking "Research Article" for a paper whose whole point is a new construct (JAIS does not consider papers that primarily develop and test constructs there; the Theory category fits better).
 - Choosing JAIS because it is "easier than MISQ" — fit, not perceived selectivity, drives the routing.
 - Defaulting to the catch-all Research Article when Theory, Foundational, or Perspectives is the true genre.
 - Naming no unit of analysis, so reviewers cannot tell what the claim is about.

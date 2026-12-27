@@ -1,6 +1,6 @@
 ---
 name: jep-editor-strategy
-description: Use when working with the Journal of Economic Perspectives (JEP) editorial team — the managing-editor-led model and the symposium structure — on scope, length, framing, and the invited/commissioned process. Handles editor interaction strategy; defer the final submission preflight to jep-submission and post-decision edits to jep-revision.
+description: Use when working with the Journal of Economic Perspectives (JEP) editorial team — the editor-led model and the symposium structure — on scope, length, framing, and the invited/commissioned process. Handles editor interaction strategy; defer the final submission preflight to jep-submission and post-decision edits to jep-revision.
 ---
 
 # Editor Strategy (jep-editor-strategy)

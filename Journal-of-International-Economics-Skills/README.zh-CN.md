@@ -26,8 +26,8 @@ JIE 的约束维度与综合性 top-5 期刊或方法类期刊**显著不同**�
 | 读者       | 国际经济学者——贸易**与**国际宏观/金融                                | 论文须清晰对话其中一个半边                    |
 | 原创性门槛   | 在**动机或建模结构**上具有原创性                                     | 把已知设计在新数据上重跑会不契合               |
 | 投稿系统    | **Editorial Manager**（Elsevier）                                | 非 Editorial Express / ScholarOne，上传流程不同 |
-| 投稿费      | **USD 190 / EUR 169.20 / JPY 20,660**（全部作者为博士生时为 USD 95）  | 需预算；相关欧洲作者另加增值税                 |
-| 加速通道    | **PRP**：携带 AER/Econometrica/JPE/QJE/REStud 的拒稿决定信与审稿报告  | Article Type 选 'PRP'；不额外收费           |
+| 投稿费      | **USD 190**（全部作者为博士生时为 USD 95）  | 需预算；相关欧洲作者另加增值税                 |
+| 加速通道    | **PRP**：携带 AER/Econometrica/JPE/QJE/REStud 的编辑决定信与全部审稿报告  | Article Type 选 'PRP'；不额外收费           |
 | 投稿类型    | 常规、**短文（Short Paper，≤6,000 词且 ≤5 个图表）**、或 PRP          | 按贡献选择类型                             |
 | 审稿模型    | **单匿名审稿**；适合送审的稿件通常至少交给两名审稿人                    | 投稿前先校准预期                            |
 | 摘要       | **≤150 词**，事实性、单段、避免引用                                  | 又长又堆引用的摘要不合体例                    |
@@ -36,7 +36,7 @@ JIE 的约束维度与综合性 top-5 期刊或方法类期刊**显著不同**�
 | 数据/代码   | **强制存放**程序与数据到 JIE 安全仓库                                | 边做边构建 Mendeley Data 复制包             |
 | 编辑匹配    | 建议匹配论文方向的 **Editor 或 Co-Editor**                           | 贸易 vs 宏观/金融的分流很重要                 |
 
-常规投稿录用率历史上约 **10-15%**，desk reject 约 **25%**（据 Editor Costas Arkolakis 个人主页）。本包已在 2026-06-20 刷新官方 Guide for Authors 与 editorial-board 页面；正式上传前仍应到官网复核费用、编辑名单与投稿入口。
+常规投稿录用率历史上约 **10-15%**，desk reject 约 **25%**（据 Editor Costas Arkolakis 个人主页）。本包最近于 2026-12-27 复核官方 Guide for Authors 与 editorial-board 页面；正式上传前仍应到官网复核费用、编辑名单与投稿入口。
 
 ---
 

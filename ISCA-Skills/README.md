@@ -15,17 +15,17 @@ HotCRP portals, the ISCA 2026 site (guidelines, artifact evaluation, camera-read
 IEEE-TCCA posting of the 2026 call, and the SIGARCH Influential ISCA Paper Award page.
 The ACM DL / dblp records for the 52nd edition (Tokyo 2025) were last checked on
 2026-07-08 through search renderings; the full trail —
-including everything still marked 待核实 — is in
+including the items to recheck each cycle — is in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
-## Where the cycle stands (as of 2026-12-27)
+## Where the cycle stands (as of 2026-12-28)
 
 **ISCA 2027**, the 54th edition (Atlanta, June 5-9, 2027, co-located with FCRC), closed
 its gates on November 9 (abstracts) and November 16, 2026 (papers). Papers that advance
 past round one enter the **rebuttal/revision period February 16 - March 8, 2027**;
 decisions are due March 26, 2027. The next open gate belongs to ISCA 2028, whose call
 is not published. Recent cycles put it in mid-November, but that is a planning
-assumption — 待核实.
+assumption, not a published date.
 
 ## What makes ISCA distinctive among its siblings
 
@@ -71,7 +71,7 @@ Verified 2027-cycle mechanics that drive the advice in these skills:
 | [`isca-reproducibility`](skills/isca-reproducibility/SKILL.md) | Pin the result chain (simulator commit → config → workload → region → stats), one manifest per figure, and keep the environment resurrectable for February. |
 | [`isca-supplementary`](skills/isca-supplementary/SKILL.md) | Triage material across the only four destinations ISCA offers: the 11 pages, the anonymized repo, the staging shelf for the window, and post-acceptance release. |
 | [`isca-artifact-evaluation`](skills/isca-artifact-evaluation/SKILL.md) | Scope Reproduce/Regenerate/Inspect tiers, package simulator-heavy workflows for cold-start evaluators, and earn ACM badges. |
-| [`isca-submission`](skills/isca-submission/SKILL.md) | Final audit: the two-step gate, 11-page check, template, the three blinding rules plus the references counter-rule, and HotCRP completion. |
+| [`isca-submission`](skills/isca-submission/SKILL.md) | Final audit: the two-step gate, 11-page check, template, the four blinding rules plus the references counter-rule, and HotCRP completion. |
 | [`isca-review-process`](skills/isca-review-process/SKILL.md) | Model the two-round pipeline, what the combined window means, champion dynamics at the PC meeting, and how to read each outcome. |
 | [`isca-author-response`](skills/isca-author-response/SKILL.md) | Triage objections by what three weeks can fix, run at most three new experiments, write for the committee room, and revise diff-minimally. |
 | [`isca-camera-ready`](skills/isca-camera-ready/SKILL.md) | Identify the edition's publisher workflow first, invert every blinding action, integrate badges and DOIs, and prepare the June talk. |
@@ -80,7 +80,7 @@ Verified 2027-cycle mechanics that drive the advice in these skills:
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Official sources with URLs and per-source access dates (re-verified 2026-12-27); the verified 2027 and 2026 facts; the explicit 待核实 list; the machine-readable rules block. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Official sources with URLs and per-source access dates (re-verified 2026-12-27); the verified 2027 and 2026 facts; the recheck-each-cycle list; the machine-readable rules block. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces and five author-side verification passes (calendar, format, blinding, portal, post-acceptance). |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Six Influential-ISCA-Paper-Award winners (2020-2025 awards) as contribution shapes, each with a self-check question and an attribution guard for the dual-publisher record. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional memory-scheduling abstract and introduction rebuilt to the venue's bar, before → after, move by move. |
@@ -175,9 +175,10 @@ Three classes of statement, kept distinguishable throughout the pack:
 1. **Verified cycle facts** — dated, and traceable to a numbered source in
    the source map (the 11-page rule, the November 9/16, 2026 deadlines).
 2. **Reported facts** — found only in secondary renderings and labeled as such.
-3. **Unverified items** — marked 待核实 and phrased as questions to resolve
+3. **Not-yet-published items** — listed in the source map to recheck
    (everything about ISCA 2028, the 2027 artifact calendar and camera-ready allowance,
-   attendance rules, acceptance rates).
+   2027 registration rules, acceptance rates). An item no official source could confirm
+   is marked 待核实.
 
 Treat any statement in the skills that presents class 2 or 3 as class 1 as a
 bug; fix it against the live official pages.

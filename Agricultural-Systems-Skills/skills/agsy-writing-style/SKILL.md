@@ -86,8 +86,8 @@ quantified trade-off (illustrative), and decision in one sentence.
 
 ## Calibration anchors (hedged where uncertain)
 
-- The ≤250-word structured abstract, Highlights, and graphical abstract are standing Elsevier front-matter
-  expectations; confirm exact requirements on the current author guidelines.
+- The ≤250-word structured abstract, Highlights, and graphical abstract are this journal's own front-matter
+  requirements; confirm exact requirements on the current author guidelines.
 - The ~8,000-word figure is a guideline, not a hard cap — judgment plus current guidance governs length.
 
 ## Output format

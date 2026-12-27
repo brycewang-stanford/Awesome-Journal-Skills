@@ -15,8 +15,9 @@ rule below is therefore an ASPLOS 2027 rule; do not present it as the 2028 rule.
 
 **Access-method note (2026-12-27):** `asplos-conference.org` and the HotCRP sites answered
 direct requests, and the pages dated 2026-12-27 were read in full that way. The ACM Digital
-Library and acm.org policy pages refused automated reads (403) and were not re-read; their
-rows keep the 2026-07-08 date, when they were read through search-engine renderings.
+Library and acm.org policy pages refuse automated reads (403) and were not opened. Rows 5 and 13
+were read on 2026-12-27 through search results that show the ACM DL page text; the other ACM rows
+keep the 2026-07-08 date, when they were read the same way.
 
 ## Primary official sources
 
@@ -26,7 +27,7 @@ rows keep the 2026-07-08 date, when they were read through search-engine renderi
 | 2 | https://asplos27-apr.hotcrp.com/deadlines and https://asplos27-sep.hotcrp.com/ | April-cycle and September-cycle HotCRP sites. Both are closed; the September site states that the deadline for registering submissions has passed. | 2026-12-27 |
 | 3 | https://www.asplos-conference.org/ and https://www.asplos-conference.org/asplos2027/ | ASPLOS 2027 identity: Heraklion, Crete, Greece, April 11-15, 2027; no 2028 edition listed. | 2026-12-27 |
 | 4 | https://www.asplos-conference.org/asplos2027/artifact-evaluation/ and https://www.asplos-conference.org/asplos2027/ae-for-authors/ | ASPLOS 2027 artifact evaluation: calendar for both cycles, HotCRP sites, AEC chairs, single-blind review, Artifact Appendix (`ae.tex`; unlimited at AE submission, at most 2 pages in the camera-ready), badges Available / Functional / Reproducible, archival-DOI rule for Available. | 2026-12-27 |
-| 5 | https://dl.acm.org/doi/proceedings/10.1145/3760250 and https://dl.acm.org/doi/proceedings/10.1145/3779212 | Proceedings of the 31st ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS 2026), Volumes 1 and 2, on the ACM Digital Library — confirms ASPLOS 2026 as the 31st edition and ACM as publisher. | 2026-07-08 |
+| 5 | https://dl.acm.org/doi/proceedings/10.1145/3760250 and https://dl.acm.org/doi/proceedings/10.1145/3779212 | Proceedings of the 31st ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS 2026), Volumes 1 and 2, on the ACM Digital Library — confirms ASPLOS 2026 as the 31st edition and ACM as publisher. The ACM DL conference index lists only these two volumes for 2026. Volume 1 (published December 11, 2025) reports 20 papers accepted from 208 spring submissions (9.6%) and 19 more recommended for major revision; the second-cycle volume reports 132 of 840 (16%). | 2026-12-27 (search rendering) |
 | 6 | https://www.asplos-conference.org/asplos2026/ and https://www.asplos-conference.org/asplos2026/cfp/ | ASPLOS 2026: Pittsburgh, PA, USA, March 22-26, 2026 — the most recent completed edition. Its CFP already had **two** deadlines, each with a separate abstract date: Spring (abstract March 5, paper March 12, 2025) and Summer (abstract August 13, paper August 20, 2025). | 2026-12-27 |
 | 7 | https://www.sigarch.org/benefit/awards/acm-sigarch-sigplan-sigops-asplos-influential-paper-award/ | The ACM SIGARCH/SIGPLAN/SIGOPS ASPLOS Influential Paper Award: presented annually since ASPLOS 2011 to papers that appeared ten or more ASPLOS conferences prior; the three sponsoring SIGs confirm the venue's tri-community identity. Winner facts used in `exemplars/library.md`. | 2026-12-27 |
 | 8 | https://www.asplos-conference.org/asplos2024/acm-sigarch-sigplan-sigops-asplos-influential-paper-award/ | The 2024 Influential Paper Award page: DianNao (ASPLOS 2014), Paragon (ASPLOS 2013), and ELI (ASPLOS 2012), with full author lists, used to verify exemplar rows. | 2026-07-08 |
@@ -34,13 +35,14 @@ rows keep the 2026-07-08 date, when they were read through search-engine renderi
 | 10 | https://www.sigarch.org/call-contributions/asplos-2026-2/ | SIGARCH's cross-posting of the ASPLOS 2026 call — secondary confirmation of the 2026 cycle mechanics and of SIGARCH sponsorship. | 2026-07-08 |
 | 11 | https://www.asplos-conference.org/asplos2025/cfp/ | ASPLOS 2025 CFP: the last three-deadline edition (March 1, June 24, October 18, 2024). | 2026-12-27 |
 | 12 | https://www.asplos-conference.org/asplos2027/committee/ | ASPLOS 2027 committees: General Chairs and Program Chairs. | 2026-12-27 |
+| 13 | https://dl.acm.org/doi/proceedings/10.1145/3845814 | Proceedings of the **32nd** ACM International Conference on Architectural Support for Programming Languages and Operating Systems, Volume 1 (ASPLOS '27, Heraklion, April 11-15, 2027), published November 20, 2026. The ACM DL acceptance table for ASPLOS '27 shows 65 papers accepted from 619 submissions (11%). | 2026-12-27 (search rendering) |
+| 14 | https://www.asplos-conference.org/asplos2026/registration/ | ASPLOS 2026 registration (history): physical event only, no online participation; one full non-student registration per accepted paper; early / regular rates $925 / $1,075 (ACM member) and $1,025 / $1,175 (non-member). | 2026-12-27 |
 
 ## Verified 2027-cycle facts used in the skills
 
-- ASPLOS 2027 takes place April 11-15, 2027 in Heraklion, Crete, Greece. The 2026
-  edition was the 31st (ACM DL, source 5), making 2027 the 32nd in sequence — but the
-  ordinal for 2027 was not itself read from an official page, so treat "32nd" as
-  arithmetic, 待核实 against the eventual proceedings title.
+- ASPLOS 2027 takes place April 11-15, 2027 in Heraklion, Crete, Greece. It is the
+  **32nd** edition, per the title of its proceedings Volume 1 (source 13); 2026 was the 31st
+  (source 5).
 - Chairs (sources 1 and 12): General Chairs Vassilis Papaefstathiou, Angelos Bilas,
   Andreas Moshovos, and Christos Kozyrakis; Program Chairs Abhishek Bhattacharjee, Ada
   Gavrilovska, and Steve Blackburn.
@@ -120,24 +122,36 @@ rows keep the 2026-07-08 date, when they were read through search-engine renderi
   by ACM in the Digital Library, in multiple volumes per edition under the multi-cycle
   model. There is no standing editor-in-chief — program leadership rotates per edition.
 
-## Reported but not officially confirmed (treat as 待核实)
+## Acceptance counts and awards
 
-- The rapid-review advancement rate ("a majority of submissions may not advance") is
-  CFP framing, not a published statistic; do not quote an acceptance-rate number.
-- ASPLOS 2026 proceedings volume count: two volumes were found on ACM DL (source 5);
-  whether a third exists for the fall cycle was not confirmed.
+- The rapid-review advancement rate ("a majority of submissions may not advance") is CFP
+  framing, not a published statistic; do not turn it into a number.
+- Published counts (ACM DL, search renderings): 65 of 619 submissions (11%) listed for ASPLOS
+  '27 once Volume 1 was out (source 13); 20 of 208 (9.6%) for the ASPLOS 2026 spring cycle
+  (source 5), before 19 major revisions; 132 of 840 (16%) for its second cycle (source 5). The
+  September 2026 cycle was notified on December 21, 2026, and no count for it was
+  found on 2026-12-27.
+- ASPLOS 2026 proceedings have two volumes, one per cycle; the ACM DL index lists no third
+  (source 5). The 2027 CFP likewise says the two deadlines are published in separate volumes.
+- **Best Paper Award:** the CFP says the committee will select "a handful of papers"; winners may
+  or may not be told before the opening session (source 1). The 2027 pages describe no
+  distinguished-artifact award, and say artifact evaluation is voluntary and does not influence
+  the paper decision (sources 1 and 4, read 2026-12-27).
 
-## Not found / still cycle-volatile (待核实 every cycle)
+## Still cycle-volatile (recheck each cycle)
 
-- ACM rights-form workflow and TAPS details for 2027.
-- The exact 2027 camera-ready date (the CFP gives only "6 weeks from notification").
-- Registration fees and any remote-presentation option.
-- Whether AE participation affects any award eligibility.
-- Best Paper and distinguished-artifact mechanics for 2027.
-- All ASPLOS 2028 dates, page limits, template versions, and portal URLs: no call was
+- **Exact 2027 camera-ready date:** the CFP gives only "6 weeks from notification" (read
+  2026-12-27); accepted authors get the date by e-mail.
+- **ACM rights form and TAPS details for 2027:** the CFP does not mention either (read
+  2026-12-27); they come with the acceptance instructions.
+- **Registration fees and remote presentation for 2027:** the CFP says registration information
+  will be posted "as soon as it becomes available", and the site menu had no registration page on
+  2026-12-27. The CFP mentions no remote option. ASPLOS 2026 was in person only (source 14).
+- **All ASPLOS 2028 dates, page limits, template versions, and portal URLs:** no call was
   published on 2026-12-27.
-- Removed on 2026-12-27 (now verified): 2027 chairs, September HotCRP site, camera-ready
-  page allowance, attendance rule, artifact calendar and AEC chairs, per-author cap.
+- Confirmed on 2026-12-27: 2027 chairs, September HotCRP site, camera-ready page allowance,
+  attendance rule, artifact calendar and AEC chairs, per-author cap, the 32nd ordinal, the 2026
+  volume count, Best Paper rule.
 
 ## Machine-readable submission rules
 
@@ -153,6 +167,7 @@ python3 tools/venue_rules.py --check fails if the two disagree.
     "main_text_pages_max": {"value": 11, "source": "https://www.asplos-conference.org/asplos2027/cfp/", "note": "ASPLOS 2027: all text, figures, tables, footnotes; appendices and a GenAI-disclosure Acknowledgments section are outside the limit"},
     "page_limit_includes_references": {"value": false, "source": "https://www.asplos-conference.org/asplos2027/cfp/"},
     "review_mode": {"value": "double-blind", "source": "https://www.asplos-conference.org/asplos2027/cfp/"},
+    "blind_acknowledgments": {"value": "ai-disclosure-only", "source": "https://www.asplos-conference.org/asplos2027/cfp/", "note": "ASPLOS 2027: the acknowledgment section is 'used only to acknowledge use of Generative AI'; acknowledgments must not identify the authors"},
     "template": {"value": "ACM acmart \\documentclass[sigplan,anonymous,review,nonacm]{acmart}; US Letter, two columns, body 10pt or larger, figure and table text at least 8pt, numbered pages", "source": "https://www.asplos-conference.org/asplos2027/cfp/"},
     "file_format": {"value": "PDF", "source": "https://www.asplos-conference.org/asplos2027/cfp/"},
     "portal": {"value": "HotCRP, one site per cycle; both ASPLOS 2027 cycles (April 15 and September 9, 2026) are closed and no 2028 call is published", "source": "https://www.asplos-conference.org/asplos2027/cfp/"},

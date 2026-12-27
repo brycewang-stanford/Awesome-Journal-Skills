@@ -21,7 +21,7 @@ We submit our manuscript, **"[Declarative title],"** for consideration as a **Re
 
 **[What's new vs. prior and concurrent work.]** Unlike [closest prior work], which [limitation], our study [decisive distinction]. We are aware of [concurrent work, if any] and our advance differs in that [distinction].
 
-The manuscript has not been published previously and is not under consideration elsewhere. All authors have approved the submission and declare [no competing interests / the interests listed in the disclosure].
+The manuscript has not been published previously and is not under consideration elsewhere. All authors have approved the submission and declare [no competing interests / the interests listed in the disclosure]. All data underlying the study are [in the paper and Supplementary Materials / deposited at (repository, DOI or accession)], with [no restrictions / the following restrictions, e.g., an MTA]. [We shared the paper before submission with: names.] [Human studies: informed consent was obtained after the nature and possible consequences of the studies were explained.] [Animal studies: care was in accordance with institutional guidelines.] [AI tools used: tool, version, purpose.]
 
 [Optional: We suggest the following reviewers for their expertise in [area]: [names]. We respectfully request that [name] not review this work because [brief reason].]
 

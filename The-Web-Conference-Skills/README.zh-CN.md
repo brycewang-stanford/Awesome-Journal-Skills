@@ -20,11 +20,11 @@ Web 研究的旗舰会议——研究对象是 Web 本身：网页图、平台�
    可获 "Artifacts Available" 徽章。2027 年，通讯作者单位未加入 ACM Open 的论文需付
    补贴后 APC：ACM/SIG 会员 500 美元、非会员 750 美元。
 
-官方依据核验日期：**2026-12-27**。已直接读取：WWW 2027 官网（都柏林，2027 年 5 月
+官方依据核验日期：**2026-12-28**。已直接读取：WWW 2027 官网（都柏林，2027 年 5 月
 10-14 日）的研究、Industry、Resource 征稿、Important Dates、审稿人指南与组委会页面，
 以及 WWW 2026 各征稿页（第 35 届，迪拜，会期中途改至 2026 年 6 月 29 日 - 7 月 3 日）
-和会史页面。ACM 自身的政策页面拒绝自动读取。完整的访问方式说明、来源清单与全部
-"待核实"条目见
+和会史页面。ACM 自身的政策页面拒绝自动读取，署名政策改读 Internet Archive 存档。完整的
+访问方式说明、来源清单与官网尚未公布的条目见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## 已核验的 2027 届锚点事实
@@ -43,8 +43,9 @@ Web 研究的旗舰会议——研究对象是 Web 本身：网页图、平台�
 | 出版 | ACM DL；录用论文统一 12 页/8 页正文；每篇论文须单独一份标准价注册；可选 Artifacts Available 徽章 | 每届 |
 | 治理 | 2022 年起由 ACM/SIGWEB 与指导委员会管理；1994-2022 由 IW3C2 运营；2018 年更名 The Web Conference | 历史事实 |
 
-注册费、录取率、rebuttal 的具体表单形式与 ACM 的 AI 披露措辞未能核实，已在 source
-map 中标注 **待核实**，绝不凭记忆断言。
+截至 2026-12-28，2027 官网未公布注册费、录取率与徽章页面，也未规定 rebuttal 字符上限。ACM
+署名政策（2026-05-14 更新）要求：用 AI 开展研究时须在方法部分详细说明；仅用 AI 辅助写作
+不再要求披露。
 
 ## Skills 一览
 
@@ -95,7 +96,7 @@ map 中标注 **待核实**，绝不凭记忆断言。
 ## Resources
 
 - [`resources/official-source-map.md`](resources/official-source-map.md) ——
-  全部来源 URL 与访问日期、已核验事实清单、访问方式说明与待核实登记表。
+  全部来源 URL 与访问日期、已核验事实清单、访问方式说明与每届须复查的条目。
 - [`resources/external_tools.md`](resources/external_tools.md) —— 官方网站、
   会议录、平台链接与每届必查项。
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) —— 五篇
@@ -144,7 +145,7 @@ frontmatter 中声明适用范围，并以结构化输出块结尾，便于彼�
   时无。
 - 每届、每 track 重查投稿平台：research tracks 2026 年从 OpenReview 切换到
   EasyChair，2027 年又回到 OpenReview。
-- source map 中标注"待核实"的条目（注册费、rebuttal 表单、录取率、ACM AI 披露
-  措辞）在向作者陈述前必须实时核验。
+- source map 中列为尚未公布的条目（注册费、camera-ready 说明、徽章页面、录取率）
+  在向作者陈述前必须实时核验。
 - 来源冲突时，以最新的当届官方页面或主席直接沟通为准，并在 source map 中记录
   冲突与访问日期。

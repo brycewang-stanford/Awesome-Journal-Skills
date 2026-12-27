@@ -24,7 +24,7 @@ description: Use when self-auditing a 《经济研究》 manuscript before submi
 |---|---|
 | "理论贡献到底是什么？这只是一篇政策评估" | 引言第 2–3 段明确写出"本文在 X 理论上的边际推进"，而非只写"评估了 Y 政策的效果"。见 [`er-introduction`](../er-introduction/SKILL.md)、[`er-theory-hypotheses`](../er-theory-hypotheses/SKILL.md) |
 | "没有和《经济研究》近 3 年同主题文章对话" | 文献综述显式引用本刊近 3 年 2–4 篇最相关文章，并写清"本文与它们的差异"。见 [`er-literature-review`](../er-literature-review/SKILL.md) |
-| "几条边际贡献相互重叠 / 言过其实" | 贡献写 2–3 条、彼此正交、每条都能在正文找到对应小节；删掉"首次""填补空白"等夸张措辞 |
+| "几条边际贡献相互重叠 / 言过其实" | 贡献写 3–5 条、彼此正交、每条都能在正文找到对应小节；删掉"首次""填补空白"等夸张措辞 |
 
 ### 2. 识别策略类
 
@@ -75,7 +75,7 @@ description: Use when self-auditing a 《经济研究》 manuscript before submi
 | "摘要没有量化结果" | 摘要写出核心效应的方向 + 量级。见 [`er-abstract`](../er-abstract/SKILL.md) |
 | "参考文献体例不符" | 本刊为**著者—出版年制**：正文用（作者，年份），文末按作者—年份排，**不用 [1][2] / [J][M]** |
 | "图表过载" | 主文只留核心图表，其余进附录。见 [`er-tables-figures`](../er-tables-figures/SKILL.md) |
-| "语法 / 文字问题" | 通读一遍消灭错别字与病句——本刊明确把语法 / 文字作为评审标准之一 |
+| "语法 / 文字问题" | 通读一遍消灭错别字与病句——官网「投稿注意事项」第 6 条要求"严格遵循语言规范与本刊的写作体例" |
 
 ### 8. 政策含义类
 
@@ -105,7 +105,7 @@ description: Use when self-auditing a 《经济研究》 manuscript before submi
 
 - [ ] 理论贡献能一句话讲清，且不等同于政策效果
 - [ ] 与本刊近 3 年同主题文章显式对话
-- [ ] 边际贡献 2–3 条、互不重叠、无夸张措辞
+- [ ] 边际贡献 3–5 条、互不重叠、无夸张措辞
 - [ ] 识别外生性有证据；交叠 DID 用稳健估计量
 - [ ] 平行趋势 / 弱工具等做了检验而非贴图
 - [ ] 机制有独立表、按江艇（2022）口径处理中介

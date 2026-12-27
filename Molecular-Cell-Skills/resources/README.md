@@ -10,7 +10,7 @@ and confirm every hard fact against an official source. Pair these with the rele
 
 | Resource | Use it to... |
 | --- | --- |
-| [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | See a before→after rewrite of a **Summary + opening** in Molecular Cell house style — the single-mechanism arc, a ~150-word Summary that names the molecular mechanism and quantifies, plus Highlights / eTOC blurb / Graphical Abstract. Illustrative **fictional** paper; no policy invented. |
+| [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | See a before→after rewrite of a **Summary + opening** in Molecular Cell house style — the single-mechanism arc, a Summary of at most 150 words that names the molecular mechanism and quantifies, plus Highlights / eTOC blurb / Graphical Abstract. Illustrative **fictional** paper; no policy invented. |
 | [`exemplars/library.md`](exemplars/library.md) | Position your work by **method × topic** against the mechanistic stories Molecular Cell publishes. Design positioning only — no fabricated numbers. Includes a sibling-confusion guard (*Molecular Cell* ≠ *Cell* / *Nature* / *Science* / *NSMB* / *EMBO J* / *Cell Reports*). |
 | [`external_tools.md`](external_tools.md) | The pack's **molecular-biology source map**: data/structure/code deposition (GEO, PDB/EMDB, PRIDE, Mendeley Data), STAR Methods / RRID / reporting standards, the sequence–structure–imaging–genomics stack, and key Cell Press author pages. |
 | [`official-source-map.md`](official-source-map.md) | The **authoritative fact index**: official URLs, the verified journal facts (ISSN, ownership, EiC, article types, limits, numbered references), and the access date — with live-check rules for volatile items. |
@@ -33,7 +33,7 @@ not look for it here.
 2. Lock the single-mechanism arc and a declarative title with
    [`../skills/molcell-framing`](../skills/molcell-framing/SKILL.md); model the Summary + opening on
    [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md).
-3. Draft the front matter with [`../skills/molcell-summary`](../skills/molcell-summary/SKILL.md) (~150-word
+3. Draft the front matter with [`../skills/molcell-summary`](../skills/molcell-summary/SKILL.md) (at most 150-word
    Summary) and [`../skills/molcell-highlights`](../skills/molcell-highlights/SKILL.md) (Highlights / eTOC /
    Graphical Abstract).
 4. Position against [`exemplars/library.md`](exemplars/library.md); confirm deposition and STAR Methods in

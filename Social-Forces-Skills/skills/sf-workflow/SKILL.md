@@ -1,13 +1,13 @@
 ---
 name: sf-workflow
-description: Use as the entry point for any Social Forces (SF) manuscript. Routes to the right SF sub-skill based on where you are in the lifecycle, keeping the paper aimed at a general social-science audience and inside the journal's reference-inclusive 10,000-word cap and 10-panel exhibit limit. It dispatches; it does not draft content.
+description: Use when starting or orienting any Social Forces (SF) manuscript and you need the entry point. Routes to the right SF sub-skill based on where you are in the lifecycle, keeping the paper aimed at a general social-science audience and inside the journal's reference-inclusive 10,000-word cap and 10-panel exhibit limit. It dispatches; it does not draft content.
 ---
 
 # Social Forces Workflow Router (sf-workflow)
 
 The orchestrator for a Social Forces submission. Figure out the stage, then send the user to the
 matching skill. SF is a **general social-science** journal (centered on sociology, published by
-**Oxford University Press** for **UNC Chapel Hill**) with a reputation for **methodological rigor**.
+**Oxford University Press** in partnership with **UNC Chapel Hill**) with a reputation for **methodological rigor**.
 Two structural facts shape every routing decision: the **10,000-word cap includes the reference
 list**, and exhibits are capped at **10 tables and figure panels**.
 

@@ -33,7 +33,7 @@ reaching the discipline and respecting the format — not generating claims.
 - **Manuscript**: **double-spaced, Times New Roman 12 pt, ≥1-inch margins**; include a **word count**.
 - **Masking**: no title page in the manuscript; a **separate title page** carries affiliations,
   acknowledgments, and contact. You **may cite your own work** but must not word it to identify
-  yourself ("in our prior study" → "in a prior study").
+  yourself ("I concluded (Smith 1992)" → "Smith (1992) concluded").
 - **Abstract**: **<= 200 words** (150-200 target), with no identifying information.
 
 ## Fit the word cap (incl. text + references + footnotes; tables/figures excluded)
@@ -54,7 +54,7 @@ disciplinary translation a specialty journal does not require.
 | Stakes buried | doesn't know why to read on | front-load significance in the intro |
 | Evidence-first paragraphs | can't find the claim | lead with the claim, support with evidence |
 | Over-long reference strings | length burned, argument thin | prune; references count toward 15,000 |
-| Self-citation in identifying voice | masking broken | "in a prior study," not "in our prior study" |
+| Self-citation in identifying voice | masking broken | "Smith (1992) concluded," not "I concluded (Smith 1992)" |
 
 ## Worked micro-example (illustrative)
 

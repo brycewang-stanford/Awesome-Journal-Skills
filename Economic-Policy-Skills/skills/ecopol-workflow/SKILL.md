@@ -11,7 +11,7 @@ This is the router. It tells you **which ecopol-* skill to use at the current st
 
 What makes EP unlike any sibling is its lifecycle. EP does **not** run standard anonymous refereeing. Papers are commissioned by the **Managing Editor**, evaluated by the **Editorial Board**, presented at the journal's **biannual conference (summer and winter)**, where **two invited discussants** debate each paper from an academic *and* a policy angle and act as the referees. OUP describes this as **non-anonymized (open) peer review**: authors and reviewers know each other's identities. The final paper is published **together with the discussants' comments**, within six months of presentation (检索于 2026-12-27；以官网为准). Since the 2025 relaunch as *Economic Policy: Papers on European and Global Issues*, the journal is **online-only and commissioned** — "all articles are invited by the Managing Editor"; **unsolicited submissions are not accepted** (检索于 2026-12-27；以官网为准). Treat `ecopol-submission` as the *pitch / commissioning + camera-ready* route, not an open portal.
 
-Default assumption: unless the user says otherwise, the target is EP and the bottleneck is "will the Panel want this, and will it survive two discussants in front of a policy audience?"
+Default assumption: unless the user says otherwise, the target is EP and the bottleneck is "will the Managing Editor commission this, and will it survive two discussants in front of a policy audience?"
 
 ## When to trigger
 
@@ -24,7 +24,7 @@ Default assumption: unless the user says otherwise, the target is EP and the bot
 
 | Current symptom | Next skill |
 |-----------------|------------|
-| Not clearly a timely, important policy question the Panel would commission | `ecopol-topic-selection` |
+| Not clearly a timely, important policy question the Managing Editor would commission | `ecopol-topic-selection` |
 | Contribution vs. the policy debate / adjacent journals is fuzzy | `ecopol-literature-positioning` |
 | Causal or structural credibility is the binding constraint | `ecopol-identification` |
 | The mechanism / model that organizes the policy logic is loose | `ecopol-theory-model` |

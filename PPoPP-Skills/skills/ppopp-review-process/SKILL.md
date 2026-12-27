@@ -24,9 +24,13 @@ guaranteed revise-and-resubmit round — the rebuttal is your one written turn, 
   intermediate **"Revision"** category — do not assume one.
 - PPoPP 2027's HotCRP site reports **69 of 420 submissions accepted** (about 16%).
 - **Automatic poster consideration:** submissions not accepted for a talk are automatically
-  considered for the poster track, with a **two-page summary in the proceedings**.
+  considered for the poster track, with a **two-page summary in the proceedings** if the poster is accepted.
 
 ## What PPoPP reviewers weigh
+
+The 2027 call states the criteria as "technical merit and accessibility": motivate the problem, compare
+with existing work, and state the contributions precisely. The axes below are this pack's working
+breakdown, not wording from the call.
 
 | Axis | What they check | Common failure |
 |---|---|---|

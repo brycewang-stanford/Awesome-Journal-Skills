@@ -4,7 +4,10 @@ Primary and authoritative sources behind every AEJ: Macro-specific fact injected
 into this skill pack. **Access date for the original entries: 2026-06.** AEJ: Macro is one
 of the four *American Economic Journals* published by the **American Economic
 Association (AEA)**; it is the AEA's quarterly broad-interest macroeconomics
-journal (founded 2009). Submission rules, review mode, fees, style guide, data/code
+journal (founded 2009: Vol. 1, No. 1 is dated January 2009 on
+https://www.aeaweb.org/journals/mac/issues, read 2026-12-28). The submissions, style-guide,
+accepted-article, editorial-policy, editors and data/code-policy pages were
+**re-verified 2026-12-28**: no change since November. Submission rules, review mode, fees, style guide, data/code
 and disclosure policies, and the masthead were **re-verified 2026-11-24** against the
 live AEA pages listed below (all read directly). Changes found on 2026-11-24:
 **submissions must now be author-anonymized** (AEA three-year RCT of author-anonymized
@@ -13,10 +16,9 @@ acknowledgement footnote is a separate PDF, so the pack's earlier "first page ca
 title, byline, and affiliations" rule now applies only to accepted articles; the style
 guide's **no-asterisk** rule contradicted the pack's earlier "AEJ: Macro accepts
 significance stars" line; JEL codes are not stated as a requirement on the current
-pages (see 需复核); the portal is **ScholarOne Manuscripts**. Editor, coeditors, fees
+pages; the portal is **ScholarOne Manuscripts**. Editor, coeditors, fees
 and length guidance were unchanged. Re-verify volatile items before relying on them —
-AEA pages change. Items that were not confirmed from a primary fetch are marked
-**需复核 (to be verified)**.
+AEA pages change.
 
 ## Official AEA pages (publisher / editorial authority)
 
@@ -110,7 +112,8 @@ AEA pages change. Items that were not confirmed from a primary fetch are marked
   **simulation**, model solution, and visualization programs must all be included;
   restricted-access data (confidential / copyrighted / agreement-restricted) qualify
   for exceptions, with 5+ year retention, reasonable replication assistance, public
-  code even when data are not public, and disclosure of sources; "upon request"
+  code even when data are not public, and disclosure of sources; constraints on
+  making data public "must be noted at the time of submission" (re-read 2026-12-28); "upon request"
   access approved by the authors themselves is generally not acceptable.
 - **https://aeadataeditor.github.io/** and **https://aeadataeditor.github.io/about/**
   — Office of the AEA Data Editor. Verifies: the AEA Data Editor (since 2018) is
@@ -160,15 +163,15 @@ AEA pages change. Items that were not confirmed from a primary fetch are marked
 | Restricted-access data exceptions (5-year retention; public code; disclosure) | data-code-policy |
 | Print ISSN 1945-7707 / Online ISSN 1945-7715 | journals/mac |
 
-## Unverified items (需复核)
+## Looked for and not stated
 
 - **JEL codes at submission.** The 2026-06 map listed JEL codes as required; on
-  2026-11-24 none of the AEJ: Macro submissions, style-guide, accepted-article, or
-  editorial-policy pages mentions JEL codes. The skills now call them customary
-  rather than required; the ScholarOne form itself was not inspected.
+  2026-11-24 and again on 2026-12-28 none of the AEJ: Macro submissions, style-guide,
+  accepted-article, or editorial-policy pages mentions JEL codes. The skills call them
+  customary rather than required. The ScholarOne form needs an account and was not inspected.
 - **How long the anonymized-submission rule lasts.** The RCT is announced as three
   years from fall 2026; whether the editorial-policy page's single-blind wording will
-  be updated was not stated as of 2026-11-24.
+  be updated is not stated; the page still said single-blind on 2026-12-28. Recheck each cycle.
 
 (Resolved 2026-11-24: the Board of Editors roster is listed on the editors page; the
 fee schedule was re-confirmed; the country-to-tier mapping is the AEA country
@@ -182,7 +185,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "American Economic Journal: Macroeconomics",
-  "verified": "2026-11-24",
+  "verified": "2026-12-28",
   "rules": {
     "abstract_words_max": {
       "value": 100,
@@ -247,7 +250,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     },
     "jel_codes_required": {
       "value": null,
-      "note": "not stated on the official AEJ: Macro pages as of 2026-11-24"
+      "note": "not stated on the official AEJ: Macro pages as of 2026-12-28"
     },
     "separate_upload_statements": {
       "value": [

@@ -86,8 +86,10 @@ artifact links have visibly failed to.
 ## Anonymous-to-public staging
 
 ```text
-Review stage:  anonymized hosting, no author-resolving URLs/metadata,
+Review stage:  Full/Short: anonymized hosting, no author-resolving URLs/metadata,
                referenced from the PDF where each claim needs it
+               Resource (single-blind): live at submission; the 2026 call wants a
+               dataset DOI in the paper and asks if reviewers can reach the resource
 Acceptance:    real repository public by camera-ready (16-day window in 2026 —
                prepare during the review wait)
 Public stage:  license chosen; versioned release tagged to the proceedings

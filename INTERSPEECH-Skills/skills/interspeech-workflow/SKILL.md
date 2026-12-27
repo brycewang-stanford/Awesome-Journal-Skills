@@ -22,7 +22,7 @@ one each cycle. The main call states no time zone (the Industry Track says 23:59
 | 13–20 Apr | Rebuttal period | response team on call |
 | 2 Jun | Notification | triage meeting same week |
 | 9 Jun | Camera-ready close | de-anonymized PDF + metadata + reviewing co-author named |
-| (待核实) | Registration tiers | full registration covering the paper secured |
+| Not posted (2026-12-28) | Registration tiers | full registration covering the paper secured |
 | 29 Aug – 2 Sep | Conference, São Paulo | talk/poster + audio fallback ready |
 
 The 2026 (Sydney) clock for comparison: portal 17 Jan, deadline 25 Feb, update 4 Mar,
@@ -54,7 +54,7 @@ Offsets that have survived contact with real teams; anchor them to live dates:
   mirroring the reviewer mix; significance tests run.
 - **T−1 week**: compression pass (`interspeech-writing-style`), anonymity sweep,
   demo page frozen.
-- **T**: submit half a day early; submission portals queue at AoE cutoffs.
+- **T**: submit half a day early; portals queue near the cutoff, and the main call names no time zone.
 - **T+1 week**: proofread the submitted PDF; use the update window for repairs
   only.
 
@@ -78,8 +78,8 @@ Offsets that have survived contact with real teams; anchor them to live dates:
   whether reviews point to "fix and ICASSP" or "grow and Interspeech 2028".
 - **Challenge alignment**: many Interspeech papers ride a challenge (CHiME,
   VoxSRC, ASVspoof…); challenge timelines are their own clocks, published by each
-  organizer, and system-description papers have separate rules — verify per
-  challenge.
+  organizer — verify per challenge. Papers for the three Interspeech 2027 Challenges follow
+  the main submission instructions and review, regular format only.
 - **Journal extension**: an accepted 4-pager with leftover material has a
   standard afterlife at TASLP / Computer Speech & Language / Speech Communication;
   start the extension outline while the reviews are fresh.
@@ -126,7 +126,7 @@ pattern above maps to exactly one vacant hat.
 [Risk now] <single most time-critical item>
 ```
 
-Verified anchors and the 待核实 list live in
-`resources/official-source-map.md` (re-verified 2026-12-27). ISCA rotates organizing
+Verified anchors and the recheck-each-cycle list live in
+`resources/official-source-map.md` (re-verified 2026-12-28). ISCA rotates organizing
 committees per edition — the Sydney team's choices (tracks, rebuttal shape,
 attachment rules) did not bind São Paulo, and São Paulo's will not bind San Antonio.

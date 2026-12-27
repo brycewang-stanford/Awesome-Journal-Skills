@@ -10,8 +10,8 @@ PMLR proceedings 页面及 AISTATS Code of Conduct。精确来源见
 `resources/official-source-map.md`。
 
 **当前届次：** AISTATS 2027——第 30 届，2027 年 5 月 3–6 日在加拿大蒙特利尔线下举行。
-投稿截止已过（摘要 2026-09-29，全文 2026-10-06）；2026-11-23 时处于 rebuttal 阶段
-（author–reviewer discussion 2026-11-24 至 12-03；2027-01-20 出结果）。2027 年新规：
+投稿截止已过（摘要 2026-09-29，全文 2026-10-06）；截至 2026-12-28，
+author–reviewer discussion（2026-11-24 至 12-03）已结束，2027-01-20 出结果。2027 年新规：
 强制 AI Use Statement（缺失即 desk reject）、每篇投稿都有 AI 事实核查审稿、投稿配额
 （每位作者至多 12 篇；未在 ICLR/ICML/NeurIPS/AISTATS 发表过的作者至多 3 篇）、摘要截止后
 作者名单冻结、不再设单独的补充材料截止、每篇须提名一位作者审稿、rebuttal 每条不超过
@@ -19,8 +19,8 @@ PMLR proceedings 页面及 AISTATS Code of Conduct。精确来源见
 
 ## Skills
 
-- `aistats-submission`：核查 OpenReview、页数、匿名、补充材料、checklist、一稿多投与
-  reviewer volunteer 要求。
+- `aistats-submission`：核查 OpenReview、页数、匿名、AI Use Statement、补充材料、checklist、
+  投稿配额、一稿多投与 reciprocal reviewer 提名。
 - `aistats-author-response`：撰写匿名、简洁、text-only 的 author-reviewer discussion
   回复，不放违规链接或无支撑的新主张。
 - `aistats-camera-ready`：准备 PMLR camera-ready、去匿名、元数据、注册、现场报告与

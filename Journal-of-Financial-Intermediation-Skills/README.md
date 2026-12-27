@@ -22,8 +22,8 @@ Manager** before a paper is considered, an **active desk-rejection** policy, **s
 (single-blind)** review with at least one expert referee when sent out and a tightly limited appeal path, optional
 free **SSRN preprint** posting, "your-paper-your-way" submission with an **author–date Elsevier** reference
 style applied at proof, a **250-word abstract cap**, **1-7 English keywords**, optional Highlights,
-Elsevier **Option C** research-data deposit / citation / link-or-explain rules, and a mandatory
-**generative-AI disclosure**.
+Elsevier **Option C** research-data deposit / citation / link-or-explain rules, and a
+**generative-AI disclosure** when such tools were used.
 
 ---
 
@@ -41,11 +41,11 @@ JFI imposes constraints that differ materially from a top-5 general-interest jou
 | Submission metadata  | Abstract **<=250 words**, **1-7 English keywords**, optional Highlights     | The desk screen starts with concise metadata, not a long abstract  |
 | Formatting           | "Your-paper-your-way"; **author–date** Elsevier style applied at proof      | Any consistent style at submission; clean author–year fields       |
 | Data                 | Elsevier **Option C** deposit/cite/link-or-explain policy + Data Statement; `[dataset]` tag | No JAE/AER-style archive, but the data-sharing plan must be explicit |
-| AI disclosure        | Mandatory declaration before the References                                  | Undisclosed generative-AI use is a compliance failure              |
+| AI disclosure        | Declaration before the References if AI tools were used (basic grammar/spelling tools exempt) | Undisclosed generative-AI use is a compliance failure              |
 
 Generic "finance writing" packs do not address these constraints. Volatile specifics (fees, editor roster,
 open-access charges, and special calls) can change — **verify them on the official journal page**. Current
-official basis was refreshed on 2026-06-20 in the source map.
+official basis was refreshed on 2026-06-22 and re-verified on 2026-11-24 in the source map.
 
 ---
 
@@ -128,7 +128,7 @@ jfi-rebuttal
 ### Resources
 
 - [`resources/external_tools.md`](resources/external_tools.md) — bank/supervisory data (Call Reports, FDIC, DealScan, HMDA) + Stata / R / Python packages for banking empirics and theory toolkits
-- [`resources/official-source-map.md`](resources/official-source-map.md) — official JFI URLs behind every current process fact, refreshed 2026-06-20
+- [`resources/official-source-map.md`](resources/official-source-map.md) — official JFI URLs behind every current process fact, re-verified 2026-11-24
 
 ---
 

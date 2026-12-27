@@ -2,7 +2,8 @@
 
 Access date: 2026-07-08. STOC 2027 call, conference page, policy rationale, video
 instructions, AI-feedback page and HotCRP portal, the STOC 2026 call, and the SIGACT
-prize pages **re-verified 2026-12-27** by direct fetch (`curl`, HTTP 200).
+prize pages **re-verified 2026-12-27** by direct fetch (`curl`, HTTP 200). The 2027 call and policy
+rationale, the STOC 2022-2026 calls and the 2026 accepted list were **re-verified 2026-12-28**.
 
 **Edition status, checked 2026-12-27.** STOC 2027 (59th) is the **latest published call**.
 Its paper deadline (November 2, 2026) and video deadline have passed and decisions are due
@@ -50,9 +51,12 @@ facts the pages state (see "Corrected" below).
 | 10 | https://sigact.org/prizes/g%C3%B6del/citation2026.html | 2026 Gödel Prize to Diakonikolas, Kamath, Kane, Li, Moitra, and Stewart for polynomial-time robust learning of high-dimensional distributions under adversarial corruption. | 2026-07-08; re-read 2026-12-27 |
 | 11 | https://focs.computer.org/2026/ and https://focs26.hotcrp.com/ | FOCS 2026 (67th IEEE Symposium on Foundations of Computer Science): New York, November 8-11, 2026; submission deadline April 1, 2026, 21:00 UTC — the other beat of the STOC/FOCS year. | 2026-07-08 |
 | 12 | https://thmatters.wordpress.com/2025/10/24/stoc-2026-experimental-program-announcement/ | Community announcement (Theory Matters, the SIGACT blog) of the STOC 2026 experimental LLM-feedback program, corroborating source 4; names the organizing PC members. | 2026-07-08 |
-
 | 13 | https://iui.acm.org/2027/camera-ready-instructions/ | Another ACM conference (IUI 2027), used only for the ACM-wide charge: USD 500 for ACM/SIG members and USD 750 for non-members, "temporarily subsidized rates (29% below ACM's list price) that apply to all ACM conferences in 2027". | 2026-12-27 (direct fetch) |
 | 14 | https://www.acm.org/special-interest-groups/volunteer-resources/conference-planning/proceedings | ACM's own proceedings page, same 2027 subsidized rates ($500 / $750); ACM's transition page gives $250 / $350 for 2026. | 2026-12-27 (search rendering; direct fetch returned HTTP 403) |
+| 15 | https://acm-stoc.org/stoc2022/cfp.html, https://acm-stoc.org/stoc2023/cfp.html and https://acm-stoc.org/stoc2024/stoc2024-cfp.html | Anonymity history. STOC 2022: no anonymity rule. STOC 2023: PDFs without author names, although PC members could look the names up. STOC 2024: the first of these calls to say "double-blind". | 2026-12-28 (direct fetch) |
+| 16 | https://acm-stoc.org/stoc2026/accepted-papers.html | STOC 2026 accepted list: 212 papers. | 2026-12-28 (direct fetch) |
+| 17 | https://www.cs.columbia.edu/2026/the-theory-group-wins-big-at-stoc-2026/ | Two STOC 2026 Best Papers, per Columbia's computer science department: "Boolean function monotonicity testing requires (almost) n^1/2 queries" (Mark Chen, Xi Chen, Hao Cui, William Pires, Jonah Stockwell) and "Separating QMA from QCMA with a classical oracle" (Bostanci, Haferkamp, Nirkhe, Zhandry). | 2026-12-28 |
+| 18 | https://www.cwi.nl/en/news/best-student-paper-award-for-breakthrough-in-quantum-complexity/ and https://barc.ku.dk/news/barc-phd-receives-best-student-paper-at-stoc26 | STOC 2026 Best Student Paper awards, per the winners' institutions: Junqiao (Randy) Lin (CWI) and Jack Stade (BARC), "NP-Membership for the Boundary-Boundary Art-Gallery Problem". | 2026-12-28 |
 
 ## Verified 2027-cycle facts used in the skills
 
@@ -118,16 +122,27 @@ travel. The public full version on arXiv/ECCC costs nothing.
 - Settled: camera-ready format (12 pages, `acmart` sigconf) and the expectation that one
   author registers and presents, both already stated in the 2026 CFP (source 2).
 
-## 待核实 (not settled as of 2026-12-27 — do not state as fact)
+## Not published or not stated (state confirmed 2026-12-28; recheck each cycle)
 
-- **STOC 2028**: no page, call or deadline.
-- STOC-specific confirmation of the APC amount for papers outside ACM Open. The ACM-wide 2027
-  rates ($500 / $750) come from sources 13 and 14, not from a STOC page.
-- The first STOC edition to use double-blind reviewing.
-- STOC 2026 Best Paper and Danny Lewin award recipients (the SIGACT pages list winners only
-  through 2025).
-- Current acceptance rates (do not quote a number without a per-cycle source).
-- Talk length for STOC 2027 and the camera-ready vendor workflow.
+- **STOC 2028**: no page, call or deadline; https://acm-stoc.org/stoc2028/ returns HTTP 404.
+- The APC amount as a STOC page would state it: the STOC 2027 CFP gives none. The ACM-wide 2027
+  rates ($500 / $750) come from sources 13 and 14.
+- Talk length and the camera-ready production route for STOC 2027: the CFP states neither.
+- Camera-ready date: the CFP says April 1, 2027 (source 1a), but the conference page still says "Final
+  STOC Papers Version Due: TBA" (source 1b, read 2026-12-28). Follow the CFP and recheck.
+- An official full list of STOC 2026 awards: the SIGACT prize pages still stop at 2025.
+
+## Settled on 2026-12-28
+
+- **Double-blind history:** STOC 2024 is the first call to say "double-blind"; STOC 2023 already asked
+  for PDFs without author names; STOC 2022 had no anonymity rule (source 15). A SoCG task-force report
+  of May 7, 2021 lists STOC as single-blind
+  (https://www.computational-geometry.org/documents/Double_blind_proposal.pdf, read 2026-12-28).
+  STOC 2027 dropped anonymity.
+- **STOC 2026 awards**, from the winners' institutions (sources 17, 18). These cover only their own
+  winners, so the list may be incomplete.
+- **STOC 2026 acceptance:** 212 papers accepted (source 16) from "about 800 submissions" (source 1d),
+  roughly a quarter. STOC publishes no exact rate.
 
 ## Machine-readable submission rules
 
@@ -138,7 +153,7 @@ python3 tools/venue_rules.py --check fails if the two disagree.
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "STOC 2027",
-  "verified": "2026-12-27",
+  "verified": "2026-12-28",
   "rules": {
     "main_text_pages_max": {"value": null, "note": "STOC 2027 rules (latest published call; no STOC 2028 call as of 2026-12-27): no page limit, full version encouraged; only the abstract, table of contents and first twelve pages after the title page are sure to be read. The 12-page cap applies to the camera-ready version, not the submission"},
     "abstract_words_max": {"value": null, "note": "no word limit stated in the STOC 2027 CFP; it asks for an abstract of a few paragraphs on the title page"},

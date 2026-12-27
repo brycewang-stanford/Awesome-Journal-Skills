@@ -12,6 +12,7 @@ Primary source map for facts used in the Economic Policy skill pack, **re-verifi
 | https://academic.oup.com/ECONOMICPOLICY/pages/About | Archive snapshot 2026-04-08 | scope, editorial model, verification |
 | https://academic.oup.com/economicpolicy | Archive snapshot 2026-12-15 | Managing Editor, board, latest issue (vol. 41, issue 125, Summer 2026) |
 | https://economic-policy.org/author-guidelines/ | direct | commissioning, referees, template, alt text, data, contact |
+| https://economic-policy.org/author-faq/ | direct, 2026-12-28 | first-draft timeline, embargo on working drafts |
 | https://economic-policy.org/changes/ | direct | relaunch: online-only, sole editor, two issues a year |
 | https://economic-policy.org/managing-editor/ and https://economic-policy.org/co-chairs/ | direct | editor and Co-Chairs |
 | http://www.economic-policy.org/wp-content/uploads/2013/03/Style_instructions_May05.pdf | direct (PDF, May 2005) | legacy style sheet the OUP guidelines still link |
@@ -27,34 +28,35 @@ The former OUP page `pages/General_Instructions` has no archive capture after De
 | Submission route | "All articles are invited by the Managing Editor"; "unsolicited submissions are not accepted". Invited authors get timelines, format and procedures from the editorial office |
 | Managing Editor | **Şebnem Kalemli-Özcan** (Brown University) |
 | Co-Chairs | **Clemens Fuest, Moritz Schularick, Charles Wyplosz** |
-| Review | OUP: **non-anonymized (open) peer review**; evaluation by the Editorial Board and appointed discussants, then two invited discussants act as referees at the summer or winter conference. The journal's own site adds "external referees" and "referee reports" |
+| Review | OUP: **non-anonymized (open) peer review**; evaluation by the Editorial Board and appointed discussants, then two invited discussants act as referees at the summer or winter conference, with comments "from both academic and policy perspectives". The journal's own site adds "external referees" and "referee reports" |
 | Publication | Final papers appear with the discussants' comments within **six months** of the conference |
 | Verification | "Before publication, all accepted papers undergo fact-checking and replication" |
 | Data policy | Authors of accepted papers are **required** to submit data sets, programs, a full list of sources and replication information; the **journal carries out the replication**; editors may refuse to publish where materials are withheld without justifiable reason. Those who cannot comply give a reason and access information |
 | AI | AI tools cannot be authors; AI use "should be disclosed both in cover letters to editors and in the Methods or Acknowledgements section" |
 | Conflicts | All authors disclose potential conflicts at the point of submission |
 | Funding | Funding sources are named **in the manuscript** |
-| Preprints | Allowed; the cover letter discloses related preprints and papers and explains how the submission differs |
+| First draft | Typically due 8–12 weeks after the invitation; the commissioning contract sets the date (author FAQ, read 2026-12-28) |
+| Preprints | **Embargo:** commissioned papers are embargoed until their conference presentation; authors "should not circulate, publish, or post working drafts publicly prior to this point" (author FAQ, read 2026-12-28). OUP's general guidelines otherwise allow preprints; the cover letter discloses related preprints and papers and explains how the submission differs; copies are provided |
 | Files | Editable Word or LaTeX, with author affiliations; alt text for every figure under its legend, preceded by "Alt text:"; abstracts in English |
 | Charges | No page charges, no colour charges; open access optional under CC BY, CC BY-NC or CC BY-NC-ND (fee, or a Read and Publish agreement) |
 | Contact | ep.pegi@economic-policy.org |
 
-**Legacy length guidance.** The 2005 style sheet says that, "unless otherwise specified", the published paper is about 35 journal pages at 460 words per page, asks for a 200-word summary at final-draft stage, UK spelling, few footnotes and a minimum of equations in the main text. It names editors who left long ago and predates the relaunch. It is background only, not a current limit.
+**Legacy length guidance.** The 2005 style sheet says that, "unless otherwise specified", the published paper is about 35 journal pages at 460 words per page, asks for a 200-word summary at final-draft stage, UK spelling, few footnotes and a minimum of equations in the main text, with models, derivations and data construction in appendices. It names editors who left long ago and predates the relaunch. It is background only, not a current limit.
 
 ## Corrections made on 2026-12-27
 
 - Data policy: the pack said EP runs no pre-acceptance verification and that the bar is only "where possible". The current guidelines require submission of data and programs for accepted papers and pre-publication replication by the journal.
 - The claim that a summary of the panel discussion is published with the paper was removed; the current pages mention only the discussants' comments.
 - The earlier note that authors "may signal interest via the editorial office" was removed: no official page describes such a route. The pack's networking advice is labelled as advice.
-- Alt text specification settled (it was marked 待核实).
+- Alt text specification settled (it had been open).
 
 ## Unverified / volatile items
 
 - **No word, abstract, keyword or JEL rule** appears on the public pages; invited authors receive a template.
-- **Open-access charge:** 待核实. OUP lists it on a separate page that could not be read, live or archived.
-- Data deposit location and README format: not specified on the public pages.
+- **Open-access charge:** 待核实. Tried again on 2026-12-27: OUP's charges page (https://academic.oup.com/pages/open-research/open-access/charges-licences-and-self-archiving) opens but shows amounts only in a journal-selection form, its older charges page is archived only as a bot check, and searches of oup.com show no figure for this journal. The journal's own guidelines say authors at institutions with a Read & Publish agreement pay no individual charge.
+- Data deposit location and README format: not specified on the public author guidelines (https://economic-policy.org/author-guidelines/, read 2026-12-27; OUP guidelines, archive 2026-04-08).
 - Sibling boundaries (AEJ: Economic Policy, Journal of Public Economics, IMF Economic Review, World Bank Economic Review) are inferred from scope, not stated by the journal.
-- Exemplar articles must be verified in the official archive or DOI page before being cited as real examples.
+- Exemplar articles: bibliographic details of the five in `resources/exemplars/library.md` were read in the DOI records on 2026-12-27. Check any added paper the same way.
 
 ## Machine-readable submission rules
 
@@ -75,13 +77,13 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     "llm_policy": {"value": "AI tools cannot be authors; AI use disclosed in the cover letter and in Methods or Acknowledgements", "source": "https://academic.oup.com/economicpolicy/pages/author-guidelines"},
     "file_format": {"value": "editable Word or LaTeX, with author affiliations; alt text directly under each figure legend, preceded by 'Alt text:'", "source": "https://academic.oup.com/economicpolicy/pages/author-guidelines"},
     "template": {"value": "journal template and style guidance supplied at commissioning", "source": "https://economic-policy.org/author-guidelines/"},
-    "preprint_policy": {"value": "preprints allowed; related preprints and papers disclosed in the cover letter; update the preprint with the DOI after publication", "source": "https://academic.oup.com/economicpolicy/pages/author-guidelines"},
+    "preprint_policy": {"value": "commissioned papers are embargoed until their conference presentation: no public working draft before then; otherwise preprints are allowed, related ones are disclosed in the cover letter, and the preprint is updated with the DOI after publication", "source": "https://economic-policy.org/author-faq/", "note": "embargo from the journal's author FAQ, read 2026-12-28; the general preprint terms are in https://academic.oup.com/economicpolicy/pages/author-guidelines"},
     "main_text_words_max": {"value": null, "note": "not stated on the current guidelines; a linked May 2005 style sheet expects about 35 published journal pages, but it predates the 2026 relaunch - follow the commissioning template"},
     "abstract_words_max": {"value": null, "note": "not stated; the guidelines only require an abstract in English"},
     "keywords_required": {"value": null, "note": "not stated on the official pages"},
     "jel_codes_required": {"value": null, "note": "not stated on the official pages"},
     "submission_fee": {"value": null, "note": "not stated on the official pages; papers are invited, and there are no page or colour charges"},
-    "apc": {"value": null, "note": "not checked: the guidelines refer to a separate OUP charges page that could not be read on 2026-12-27 (blocked live and in the archive)"}
+    "apc": {"value": null, "note": "amount not found on 2026-12-27: OUP's charges page shows it only in a journal-selection form; no individual charge for authors covered by a Read & Publish agreement"}
   }
 }
 ```

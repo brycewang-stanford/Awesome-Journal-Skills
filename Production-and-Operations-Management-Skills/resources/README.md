@@ -12,7 +12,9 @@ empirical-methods hub and is linked below.
 | [reviewer-objection-checklist](shared/empirical-methods/reviewer-objection-checklist.md) | The objections referees actually raise, by identification strategy (DiD / IV / RDD / DML / matching / mechanism), each with its preemption. Stress-test the design before drafting. |
 | [reporting-standards](shared/empirical-methods/reporting-standards.md) | Modern inference + reporting table stakes: SE clustering, weak-IV diagnostics, multiple-testing, DiD/RDD reporting, reproducibility. |
 | [`official-source-map.md`](official-source-map.md) | Venue-specific facts (fees, limits, blinding, data policy, house citation style) with sourcing discipline. |
-| [`external_tools.md`](external_tools.md) | External tools / packages relevant to this venue. |
+| [`external_tools.md`](external_tools.md) | Official pages to reopen and pre-submission checks for this venue. |
+| [`worked-examples/`](worked-examples/01-introduction.md) | A before→after rewrite of a paper introduction in this venue's house style (illustrative, fictional). |
+| [`exemplars/library.md`](exemplars/library.md) | Real, web-verified papers from this venue by method × topic, with sibling-journal guardrails. |
 
 ## How to use
 
@@ -22,5 +24,3 @@ empirical-methods hub and is linked below.
 
 > Method guidance here is venue-neutral; always defer to this pack's skills and
 > `official-source-map.md` for what *this* journal specifically requires.
-| [`worked-examples/`](worked-examples/01-introduction.md) | A before→after rewrite of a paper introduction in this venue's house style (illustrative, fictional). |
-| [`exemplars/library.md`](exemplars/library.md) | Real, web-verified papers from this venue by method × topic, with sibling-journal guardrails. |

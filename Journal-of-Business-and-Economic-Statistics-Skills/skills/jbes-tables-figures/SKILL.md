@@ -77,8 +77,8 @@ A hypothetical JBES paper reports a Monte Carlo size-power table for a new break
 | "The note does not let me interpret the table alone." | State DGP/data, n, replications, level, method, and units in every note |
 
 Calibration anchor (hedged): JBES exhibits serve two audiences — a statistician reading Monte Carlo
-properties and an applied economist reading the payoff — so every table must be legible to both. Exact
-format specifics are live T&F preflight items.
+properties and an applied economist reading the payoff — so every table must be legible to both. Place
+tables and figures in the body near their first mention, numbered with Arabic numerals.
 
 ## Exhibit pass for Journal of Business & Economic Statistics
 
@@ -86,7 +86,7 @@ Run this as a concrete capability pass. First lock the statistical estimand, ide
 
 - **Primary move:** For every table or figure, state the object, sample/case base, uncertainty display, and one sentence the exhibit proves for this venue.
 - **Decision ledger:** return `claim / evidence / blocker / next edit` rows so the next pass can patch the manuscript directly.
-- **Sibling comparison:** compare against Journal of Econometrics for theory-heavy methods, Econometric Theory for proof-first work, Quantitative Economics for economics-theory methods; if the neighboring outlet has the stronger audience claim, recommend re-routing before polishing.
+- **Sibling comparison:** compare against Journal of Econometrics for theory-heavy methods, Econometric Theory for proof-first work, Quantitative Economics for quantitative and computational economics; if the neighboring outlet has the stronger audience claim, recommend re-routing before polishing.
 - **Verification floor:** before submission-ready advice, re-open `resources/official-source-map.md` for volatile rules and name the one unresolved fact that could change the recommendation.
 
 ## Output format

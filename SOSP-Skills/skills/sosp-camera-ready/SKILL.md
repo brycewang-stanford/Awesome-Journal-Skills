@@ -85,8 +85,8 @@ pdfinfo final.pdf | grep -iE '^(author|title)'   # metadata should now be real
 - Artifact badges earned through evaluation are rendered on the DL page and may be
   stamped on the paper; coordinate badge placement with the camera-ready timeline
   rather than re-opening the PDF after upload. Exact form names and TAPS/workflow
-  details vary by year — 待核实 against the acceptance-email instructions rather than
-  assumed from this file.
+  details vary by year — follow the acceptance-email instructions rather than
+  this file.
 
 ## Sequencing against artifact evaluation and the conference
 

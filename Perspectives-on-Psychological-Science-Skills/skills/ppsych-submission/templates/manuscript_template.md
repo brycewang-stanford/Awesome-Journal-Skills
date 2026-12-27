@@ -50,17 +50,17 @@ Restate the contribution to the field in one or two paragraphs.
 
 ## Open-practices statement
 
-Data / materials / code availability (repository + DOI); preregistration link; badge eligibility.
+Data / materials / code availability (repository + DOI); preregistration link.
 
 ## Declarations
 
-Conflict of interest · Funding · Ethical-data-collection confirmation (cover letter) · AI-use disclosure.
+Conflict of interest · Funding · Ethical-data-collection confirmation (cover letter, when original data are included) · AI-use disclosure.
 
 ## References
 
 APA style. Complete and accurate; attribute ideas to originators.
 
-## Exhibits
+## Exhibits (embed each one in the main text above, as the APS guidelines ask)
 
 - **Figure 1.** Conceptual framework figure (the signature exhibit; restate-able from memory).
 - **Table 1.** Who-found-what summary (construct · design · sample · finding + effect size · credibility).

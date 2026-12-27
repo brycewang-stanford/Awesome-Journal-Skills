@@ -1,6 +1,6 @@
 ---
 name: pnas-figures
-description: Use to finalize PNAS display items — column-width sizing (~9 / 11.4 / 18 cm), minimum font sizes, show-the-data with n and defined error bars, scale bars, colorblind-safe palettes, legend structure, image integrity, and color-mode notes. Enforces figure rigor before submission.
+description: Use to finalize PNAS display items — width sizing (~9 / 11 / 18 cm), minimum font sizes, show-the-data with n and defined error bars, scale bars, colorblind-safe palettes, legend structure, image integrity, and color-mode notes. Enforces figure rigor before submission.
 ---
 
 # Display Items (pnas-figures)
@@ -11,21 +11,21 @@ description: Use to finalize PNAS display items — column-width sizing (~9 / 11
 - Fonts are unreadable at print size, or colors are not colorblind-safe.
 - Bar charts hide the underlying data (no points, no n).
 - Panels are screenshots of software output pasted into the figure.
-- You are unsure which column width to design to.
+- You are unsure which width to design to.
 
 ## Sizing for PNAS columns
 
-PNAS is a multi-column journal; design each figure to render at a standard print width **without rescaling text**:
+PNAS asks for images at final size; design each figure to render at a standard width **without rescaling text**:
 
-- **1 column** ≈ **9 cm** wide
-- **1.5 column** ≈ **11.4 cm** wide
-- **2 columns (full width)** ≈ **18 cm** wide
+- **Small** ≈ **9 × 6 cm**
+- **Medium** ≈ **11 × 11 cm**
+- **Large (full width)** ≈ **18 × 22 cm**
 
-> Confirm exact widths in current PNAS author/digital-art guidelines.
+> These are the sizes on the [submission page](https://www.pnas.org/author-center/submitting-your-manuscript) (snapshot of 2026-06-17, checked 2026-12-28).
 
-- Minimum font in the final figure: **~6–8 pt** (sans-serif, e.g., Helvetica/Arial), legible after reduction to print size.
+- Lettering, numbers and symbols: **no smaller than 6 pt and no larger than 12 pt** after reduction; a sans-serif face (e.g., Helvetica/Arial) reads best.
 - Line weights ≥ ~0.5 pt; avoid hairlines that vanish in print.
-- Submit at the required resolution (line art high-dpi; halftones/photos at the specified dpi) — confirm specs.
+- Submit at the required resolution: 300 dpi for images without lettering, 600–900 dpi with lettering, 1000–1200 dpi for line art. Formats: TIFF, EPS, PDF or PPT.
 
 ## Show the data, not just the summary
 
@@ -38,7 +38,7 @@ PNAS is a multi-column journal; design each figure to render at a standard print
 
 - Use a **colorblind-safe palette** (avoid red/green as the only contrast).
 - Don't encode meaning by color alone — add shape/pattern/labels.
-- **Color mode:** prepare figures in **RGB** for online; PNAS prints in color and may request or convert to **CMYK** for print — confirm the current color-figure policy and any charges. Check that figures remain interpretable in grayscale.
+- **Color mode:** prepare figures in **RGB**, the mode PNAS asks for. Check that figures remain interpretable in grayscale.
 - No rainbow/jet colormaps for continuous data — use perceptually uniform maps (viridis, etc.).
 
 ## Figure legend structure
@@ -60,10 +60,10 @@ Each legend: a short **title sentence** (the claim of the figure), then per-pane
 ## Output format
 
 ```
-【Item count】 figures + tables vs page/item allowance (confirm guidelines) → ok / over
-【Sizing】 designed at 9 / 11.4 / 18 cm? fonts ≥ ~6–8 pt? yes/no
+【Item count】 figures + tables vs page length (about 4 in a 6-page article; 12 pages maximum) → ok / over
+【Sizing】 designed at 9 / 11 / 18 cm? lettering 6–12 pt? yes/no
 【Data shown】 points + n + defined error bars? yes/no
-【Color】 colorblind-safe? RGB online / CMYK-print aware? grayscale-readable? yes/no
+【Color】 colorblind-safe? RGB? grayscale-readable? yes/no
 【Integrity】 scale bars / uncropped blots in SI / source data kept? yes/no
 【Fixes】 [...]
 【Next】 pnas-statistics
@@ -75,4 +75,3 @@ Each legend: a short **title sentence** (the claim of the figure), then per-pane
 - **Do not** use bars to hide n=3 with huge spread — show the points.
 - **Do not** leave error bars undefined or mix SD and SEM across panels.
 - **Do not** rely on red-vs-green as the sole encoding.
-- **Do not** assume color print is free — confirm the color policy.

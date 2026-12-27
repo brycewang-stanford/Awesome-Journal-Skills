@@ -28,7 +28,7 @@ page before relying on them.
   meta-synthesis, qualitative reviews) — **not** original primary studies; original theory →
   *Psychological Review*.
 - **Abstract:** **≤ 250 words**, on a separate page (stated on the 2025 guidelines; the March-2026 page
-  no longer restates a limit — 待核实, keep 250 as the safe default).
+  no longer restates a limit — 需复核, keep 250 as the safe default).
 - **Public Significance Statement:** **required** — 2–3 plain sentences on the abstract/keywords page,
   not lifted from the manuscript.
 - **Style:** APA Publication Manual, **7th edition**.

@@ -87,8 +87,10 @@ relying on them — APA journal policies change.
 - **Current Editor-in-Chief term length / associate-editor roster**: editor name (Koraly Pérez-Edgar,
   Penn State, since 2023-01-01) web-verified 2026-06-22; the full editorial term end-date and AE list are
   not asserted here. 需复核.
-- **Open-access APC amount**: submission is free (confirmed 2026-11-24 on the guidelines page); an APC
-  applies only to the gold open-access option, but no figure is stated there. 需复核.
+- *Resolved 2026-12-28:* the gold open-access APC is **USD 3,500** for all APA subscription-based journals,
+  per https://www.apa.org/pubs/journals/resources/open-access as archived 2026-11-30
+  (https://web.archive.org/web/20261130185335/https://www.apa.org/pubs/journals/resources/open-access);
+  submission is free.
 - **Per-dimension TOP levels**: the guidelines say "requirement" level "for all aspects" but do not list
   each TOP dimension's level separately (unlike JAP/Bulletin). 需复核 if a dimension-level answer matters.
 - *Resolved 2026-11-24 and removed from this list:* the length-tier word counts (4,500 / 10,500 / 15,000)
@@ -117,7 +119,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     "portal": {"value": "https://www.editorialmanager.com/dvl/default.aspx", "source": "https://www.apa.org/pubs/journals/dev/submit"},
     "data_code_policy": {"value": "TOP 'requirement' level for all aspects of research planning and reporting: state whether data, code and materials are in a trusted repository (or the legal/ethical reason not); preregistration status stated; sample-size justification", "source": "https://www.apa.org/pubs/journals/dev/submit"},
     "submission_fee": {"value": "none (submitting a manuscript for peer review is free of charge)", "source": "https://www.apa.org/pubs/journals/dev/submit"},
-    "apc": {"value": null, "note": "an APC applies only to the gold open-access option; the amount is not stated on the official pages as of 2026-11-24"},
+    "apc": {"value": "USD 3,500, only if optional gold open access is chosen", "source": "https://www.apa.org/pubs/journals/resources/open-access", "note": "APA-wide page (all APA subscription-based journals) as archived 2026-11-30"},
     "llm_policy": {"value": "generative-AI use in drafting must be disclosed in the method section and cited; AI cannot be an author", "source": "https://www.apa.org/pubs/journals/dev/submit"},
     "preprint_policy": {"value": "preprints are allowed; prior dissemination described in the author note", "source": "https://www.apa.org/pubs/journals/dev/submit"}
   }

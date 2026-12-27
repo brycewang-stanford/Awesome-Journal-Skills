@@ -7,8 +7,9 @@ and Editor-in-Chief **re-verified 2026-11-24**. Access method: pubsonline.inform
 challenge (HTTP 403) to automated clients, so on 2026-11-24 the submission-guidelines page was read in
 full from its latest Internet Archive snapshot (captured 2025-07-31) and every number used below was
 re-confirmed against a search-engine rendering restricted to pubsonline.informs.org the same day; the
-masthead was re-confirmed the same way. No fact changed except that the INFORMS Open Option fee could not
-be re-confirmed (see UNVERIFIED below). Re-check volatile items on the live pages before submission.
+masthead was re-confirmed the same way. No fact changed on that date. The INFORMS Open Option fee was
+**re-checked 2026-12-27** and is now **US$3,450** (see Access notes below); no other item was re-read on
+that date. Re-check volatile items on the live pages before submission.
 
 ## Official journal, scope & masthead
 
@@ -39,6 +40,10 @@ be re-confirmed (see UNVERIFIED below). Re-check volatile items on the live page
   the multimethod framework (methodological distance and nature of integration; assembly, blend, bridge,
   fusion) and recommendations for authors/evaluators of multimethod IS work.
 
+- **https://aisnet.org/research/seniorscholarsbasket/**
+  — AIS Senior Scholars' List of Premier Journals, read 2026-12-28. The former Basket of Eight was revised in
+  February 2023 and now names **11 journals**, ISR among them.
+
 ## Submission guidelines & review process
 
 - **https://pubsonline.informs.org/page/isre/submission-guidelines**
@@ -59,7 +64,9 @@ be re-confirmed (see UNVERIFIED below). Re-check volatile items on the live page
   - **Double-anonymous peer review:** remove author names, institutions, acknowledgments, and identifying
     self-references while keeping proper attribution.
   - **Contribution statement:** starting **June 1, 2023**, every cover letter requires a contribution
-    statement of **fewer than 500 words**; papers without it do not move forward.
+    statement of **fewer than 500 words** on what the paper adds to the literature and how it can influence
+    practice, policy, or society; the editors weigh it during screening, and papers without it do not move
+    forward.
   - **Provenance:** prior/related work and previous submissions must be disclosed; prior versions rejected
     by ISR cannot simply be resubmitted; the manuscript must not be published or under review elsewhere.
   - **Data provenance:** authors must certify rights to use data and publish results; required legal or
@@ -83,10 +90,12 @@ be re-confirmed (see UNVERIFIED below). Re-check volatile items on the live page
   - **After acceptance:** final files due within **14 days**; final package includes manuscript, PDF,
     supplementary material/e-companion, **75-word author bios**, **200-word practice/policy-oriented
     abstract**, copyright transfer, editorial checklist, and optional media form.
-  - **Open Access:** INFORMS Open Option fee is **US$3,000**, invoiced after acceptance only.
+  - **Open Access:** "$3,450 (US) fee to make an article Open Access" (search-engine rendering of this page,
+    2026-12-27; US$3,000 on the 2025-07-31 archived copy), invoiced after acceptance only.
 - **https://pubsonline.informs.org/authorportal/open-option**
   — INFORMS Open Option author portal. Verifies the Green Option for author accepted manuscripts and the
-  Gold/INFORMS Open Option: accepted manuscripts can be made open access for a one-time **US$3,000** fee;
+  Gold/INFORMS Open Option: accepted manuscripts can be made open access for a one-time fee that varies by journal
+  (2026-12-27; some portal text still shows the older US$3,000, so use the ISR guidelines figure);
   selecting IOO does not affect peer review or editorial decisions and invoicing occurs after acceptance.
 
 ## Pack-level guardrails
@@ -99,12 +108,12 @@ be re-confirmed (see UNVERIFIED below). Re-check volatile items on the live page
   provenance certification plus the practical reproducibility package expected for credible empirical,
   analytical, and design-science work.
 
-## UNVERIFIED / 待核实
+## Access notes and items to recheck
 
-- **INFORMS Open Option fee (US$3,000).** Still stated as US$3,000 on the 2025-07-31 archived ISR
-  guidelines, but on 2026-11-24 a search-engine rendering of the INFORMS author portal said IOO fees "vary
-  by journal", and sibling INFORMS guideline pages now show US$3,150-3,450. No ISR-specific figure could
-  be read today; confirm the amount on the live guidelines page or the acceptance invoice.
+- **INFORMS Open Option fee (US$3,450).** Two search-engine renderings of the ISR submission-guidelines page
+  on 2026-12-27 state US$3,450; the archived copy of 2025-07-31 stated US$3,000. The author portal says IOO
+  fees vary by journal and points to each journal's guidelines. The live page itself was not opened, so check
+  the amount there or on the acceptance invoice.
 - **Live page not fetched directly.** pubsonline.informs.org refused every automated request on
   2026-11-24 (Cloudflare 403; Internet Archive Save Page Now also failed). The newest archived copy of
   the guidelines dates from 2025-07-31 and lists Step 4 as "5 preferred reviewers and 2 preferred
@@ -120,7 +129,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "Information Systems Research",
-  "verified": "2026-11-24",
+  "verified": "2026-12-27",
   "rules": {
     "main_text_pages_max": {
       "value": 32,
@@ -177,8 +186,9 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
       "note": "no submission fee stated on the official guidelines as of 2026-11-24"
     },
     "apc": {
-      "value": null,
-      "note": "optional INFORMS Open Option fee after acceptance; US$3,000 on the archived page but not re-confirmed for ISR as of 2026-11-24"
+      "value": "optional INFORMS Open Option: USD 3,450, invoiced after acceptance",
+      "source": "https://pubsonline.informs.org/page/isre/submission-guidelines",
+      "note": "read via search-engine rendering 2026-12-27; USD 3,000 on the 2025-07-31 archived copy"
     }
   }
 }

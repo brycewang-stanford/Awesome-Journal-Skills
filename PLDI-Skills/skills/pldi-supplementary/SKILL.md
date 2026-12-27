@@ -40,6 +40,7 @@ because archives carry metadata the paper does not:
 rm -rf pkg/.git pkg/.github
 grep -rniE 'copyright|@[a-z0-9.-]+\.(edu|org|com)|university|author' pkg/ | head
 find pkg/ \( -name '*.DS_Store' -o -name '*.orig' -o -path '*__pycache__*' \) -delete
+tar czf pkg.tgz pkg/
 tar tzf pkg.tgz | grep -Ei '/home/|/Users/' && echo "LEAK: user paths in archive"
 ```
 
@@ -72,5 +73,5 @@ since the same package matures into the post-acceptance Zenodo artifact
 [Placement map] item -> body / appendix / code drop
 [Anonymity sweep] git dirs / metadata / paths / license headers / hosting
 [Consistency] body numbers recomputable from supplement? theorem numbering aligned?
-[Mechanics] appendix uploaded separately? proof scripts included? size caps (待核实) from the live form
+[Mechanics] appendix uploaded separately? proof scripts included? size cap on the live form (the 2027 call states none)
 ```

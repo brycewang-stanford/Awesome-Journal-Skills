@@ -9,7 +9,7 @@ description: Use when shaping a proposal for a Perspectives on Psychological Sci
 
 - The topic passed `ppsych-topic-selection` and you are deciding whether to send a proposal first
 - You are planning a **special issue, adversarial collaboration, or multilab effort** (cooperative — proposal required)
-- You are planning a **biography, book review, or humor/opinion essay** (miscellaneous — proposal required)
+- You are planning a **biography or autobiography, book review, or humorous piece** (miscellaneous — proposal required)
 - You want an editor's early read on a stand-alone integrative or theoretical idea before investing months
 
 ## How PoPS intake actually works (检索于 2026-06；以官网为准)
@@ -18,7 +18,7 @@ PoPS mixes **submitted and invited/cooperative** work, and the proposal rules di
 
 - **Stand-alone articles** (integrative reviews, theoretical statements, methodology/meta-science, brief reports, diversity documentation): a proposal is **optional**. You may submit the full manuscript cold, or send a short proposal to gauge editor interest first (检索于 2026-06；以官网为准).
 - **Cooperative contributions** (special issues, adversarial collaborations, multilab efforts): a proposal is **required** — these are coordinated, multi-author efforts the editors must approve before assembly (检索于 2026-06；以官网为准).
-- **Miscellaneous** (biographies, book reviews, humor/opinion essays): a proposal is **required** (检索于 2026-06；以官网为准).
+- **Miscellaneous** (biographies and autobiographies, book reviews, humorous pieces): a proposal is **required**. Opinion pieces on major issues in the field are in scope, but the guidelines do not list them here (检索于 2026-12-28；以官网为准).
 - **Crucial caveat:** a positive editor reaction to a proposal is **not an invitation or acceptance**. Every manuscript — solicited or not — goes through the **same review process** (检索于 2026-06；以官网为准). A proposal de-risks scope and fit; it does not pre-clear the paper.
 
 > The controllable move for a stand-alone piece is a short proposal that reads like the editor's own reasoning: here is a question the whole field needs reframed, here is the synthesis or argument I will impose, here is why it is provocative and timely, and here is why I can do it fairly. For cooperative work, the proposal must also show the **coordination plan** (contributors, balance of viewpoints, timeline).

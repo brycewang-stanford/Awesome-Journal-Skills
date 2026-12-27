@@ -1,6 +1,6 @@
 # External Tools - ASE (IEEE/ACM Automated Software Engineering)
 
-Access date: 2026-07-09 (ASE 2027 links re-checked 2026-11-24)
+Access date: 2026-07-09 (ASE 2027 links re-checked 2026-12-27)
 
 Use these surfaces after reopening the current ASE cycle pages. ASE mechanics — deadline count,
 required template (IEEE two-column vs. ACM `acmart`), page budget, revision-round rules, artifact
@@ -18,7 +18,7 @@ venue with the *Association for Science Education* or *Association for Surgical 
 - ASE 2027 research HotCRP: https://ase2027.hotcrp.com
 - ASE 2026 (history, Munich) research-track call: https://conf.researchr.org/track/ase-2026/ase-2026-research-track
 - ASE 2026 NIER, Tools, Journal-First and Artifact Evaluation calls below are the latest posted;
-  the 2027 calls for those tracks were not yet out on 2026-11-24.
+  the 2027 calls for those tracks were not yet out on 2026-12-27.
 - ASE 2026 NIER track: https://conf.researchr.org/track/ase-2026/ase-2026-nier (HotCRP: https://ase2026-nier.hotcrp.com/)
 - ASE 2026 Tools and Datasets track: https://conf.researchr.org/track/ase-2026/ase-2026-tools-and-data-sets
 - ASE 2026 Journal-First track: https://conf.researchr.org/track/ase-2026/ase-2026-journal-first
@@ -36,8 +36,8 @@ venue with the *Association for Science Education* or *Association for Surgical 
 
 ## Author-side checks
 
-- HotCRP profile, conflicts, coauthor emails, topic/area tags, and any abstract-registration step
-  that precedes the full-paper deadline.
+- HotCRP profile, conflicts, coauthor emails, topic/area tags, and the abstract submission
+  (ASE 2027: 4 March 2027) that precedes the full-paper deadline (10 March 2027).
 - Template compliance: for ASE 2027, `\documentclass[10pt,conference]{IEEEtran}` without compsoc
   (ASE 2026 used `\documentclass[sigconf,review,anonymous]{acmart}`) — confirm the current
   edition's template before formatting; HotCRP's format checker helps.

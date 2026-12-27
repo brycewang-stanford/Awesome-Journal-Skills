@@ -7,7 +7,7 @@ description: Use after a MIS Quarterly revision decision to plan the revision an
 
 ## When to trigger
 
-- You received a major/minor revision (or a reject-and-resubmit) from MISQ
+- You received a major/minor revision from MISQ, or a rejection whose letter allows a new submission (MISQ has no reject-and-resubmit decision)
 - You have read the decision with misq-review-process and revised the manuscript
 - You need a point-by-point response that the Senior Editor and reviewers can audit
 
@@ -40,8 +40,8 @@ Adding analyses and clarifications grows the manuscript, but the page limit stil
 
 - Quote each comment, then give your response and point to the changed page/section.
 - Be specific and gracious; disagree only with evidence and a clear rationale, and only when the SE has not already settled the point.
-- Summarize the major changes at the top so the SE can see the arc quickly.
-- Keep the manuscript anonymized if the revision is still under double-anonymous review.
+- Summarize the major changes at the top (maximum 2 pages; 2–3 pages for a new submission after rejection) so the SE can see the arc quickly.
+- Keep the manuscript anonymized, and leave author names out of the response document as well.
 
 ## Checklist
 
@@ -62,7 +62,7 @@ Adding analyses and clarifications grows the manuscript, but the page limit stil
 ## Output format
 
 ```
-【Decision being answered】major / minor / reject-and-resubmit
+【Decision being answered】major / minor / new submission after rejection
 【SE-first triage】ranked changes made
 【Rigor responses】behavioral / economics / design science / qualitative evidence added
 【Transparency update】procedures/code refreshed: yes

@@ -1,6 +1,6 @@
 ---
 name: jcr-rebuttal
-description: Use when responding to a Journal of Consumer Research (JCR) revise-and-resubmit — planning the revision, running new studies or analyses, satisfying the transparency requirements that become mandatory at invited revision, and drafting a point-by-point response letter for double-anonymized re-review. Drafts the response after the revision is real; it does not interpret the decision (jcr-review-process).
+description: Use when responding to a Journal of Consumer Research (JCR) revise-and-resubmit — planning the revision, running new studies or analyses, extending the transparency materials to every new study, and drafting a point-by-point response letter for double-anonymized re-review. Drafts the response after the revision is real; it does not interpret the decision (jcr-review-process).
 ---
 
 # Revision & Rebuttal (jcr-rebuttal)
@@ -21,7 +21,7 @@ A JCR response letter documents revisions that already exist. Sequence the work:
 3. **Add the evidence the genre demands.** Experiments: new studies for **process** (manipulated mediator, predicted moderators), replications across stimuli/populations, cleaner inference (`jcr-data-analysis`). CCT: deeper grounding, additional informants, a tighter audit trail.
 4. **Reconcile conflicts transparently.** Where reviewers disagree, choose a defensible path, explain the reasoning, and let the editor adjudicate — do not silently split the difference.
 
-## Satisfy the transparency requirements that activate at revision
+## Keep the transparency materials current at revision
 
 Under JCR's research-ethics policy (revised September 24, 2026) anonymized data, stimuli, measures, protocols and code are expected from the **original submission** onward, documented in the **Data and Materials Availability Statement**; at **invited revision**, extend the repository and the statement to every new study and keep any non-sharing explanation current. Update the **Data Collection Statement** to cover any new studies. Confirm your data-retention plan (**≥ 7 years**). Address any transparency reviewer concerns explicitly in the letter.
 
@@ -52,7 +52,7 @@ Cap the revision plan at the smallest set of changes that resolves the editor's 
 - [ ] Contribution sharpened if flagged as incremental
 - [ ] New process evidence / replications (experiments) or deeper grounding (CCT) added
 - [ ] Conflicting reviewer requests reconciled with transparent reasoning
-- [ ] Data/materials posted to an approved repository; replication code supplied; Data Collection Statement updated
+- [ ] Data/materials posted to a third-party repository (JCR's preferred route); replication code supplied; Data Collection Statement updated
 - [ ] New-study economy checked: each new study resolves a specific decisive doubt
 - [ ] Point-by-point letter quotes each comment and cites manuscript locations
 - [ ] Revised manuscript re-anonymized; within 60 pages; overflow in the web appendix
@@ -62,7 +62,7 @@ Cap the revision plan at the smallest set of changes that resolves the editor's 
 - Promising changes in the letter that the manuscript does not contain.
 - Cosmetic edits to decisive concerns.
 - Adding studies that bloat the manuscript past the page cap.
-- Ignoring transparency requirements that become mandatory at revision.
+- Leaving new studies out of the repository, the availability statement, or the Data Collection Statement.
 - Breaking anonymization when describing new data or sites.
 - Treating every reviewer request as a demand for a full new study, then losing the conceptual thread.
 

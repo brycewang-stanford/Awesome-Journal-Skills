@@ -5,7 +5,7 @@ description: Use when executing and reporting the analysis for a Demography (PAA
 
 # Data Analysis (demog-data-analysis)
 
-Demography reviewers are expert demographers and the journal expects **reproducible code** behind the
+Demography reviewers are expert demographers and the journal encourages **reproducible code** behind the
 results (see `demog-data-and-reproducibility`). Analyze as if a methodologist will re-derive your rates
 and re-run your decomposition — because they may. This skill covers execution and reporting norms;
 method choice lives in `demog-research-design`.
@@ -44,7 +44,7 @@ method choice lives in `demog-research-design`.
   (raw or constructed) data.
 - **Set and report seeds** for bootstrap, simulation, and microsimulation.
 - Pin software/package versions (`renv.lock`, `requirements.txt`, recorded `ssc`/`net` installs).
-- Keep table/figure numbers in the manuscript matched to script outputs (Demography expects runnable,
+- Keep table/figure numbers in the manuscript matched to script outputs (Demography encourages clear,
   commented code — see `demog-data-and-reproducibility`).
 
 ## Execution bridge (StatsPAI / Stata MCP)

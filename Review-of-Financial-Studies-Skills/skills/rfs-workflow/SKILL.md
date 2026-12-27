@@ -9,7 +9,7 @@ description: Use when deciding which rfs-* sub-skill to invoke next, or when seq
 
 This is the router. It does not replace any specialized skill — it tells you **which rfs-* skill to use right now**.
 
-Default assumption: unless the user says otherwise, treat the target as **The Review of Financial Studies (RFS)** — founded 1988 (first editor Michael Brennan), published by Oxford University Press for the Society for Financial Studies (SFS), one of the "top-3" finance journals alongside the *Journal of Finance* (AFA) and the *Journal of Financial Economics* (Elsevier). The current **Executive Editor is Tarun Ramadorai** (LSE, term 2024–2027); the editor team includes Viral Acharya (NYU), Xavier Giroud (Columbia), Andrey Malenko (Boston College), Anna Pavlova (LBS), Clemens Sialm (UT Austin), David Sraer (Berkeley), and Jessica Wachter (Penn). RFS shares JF/JFE's high causal-inference and asset-pricing bar but has two further levers: (1) it is the **first finance/economics journal to run Registered Reports** (pre-results review; see Karolyi's 2014 editorial "Kick-Starting the Review Process," RFS 27(2)), and (2) it takes **dual submissions through partner conferences whose call names RFS** (recent SFS Cavalcade calls name RAPS and RCFS instead, with possible referral to RFS). The governing tension at RFS is always **novelty AND rigor** — never one without the other.
+Default assumption: unless the user says otherwise, treat the target as **The Review of Financial Studies (RFS)** — founded 1988 (first editor Michael Brennan), published by Oxford University Press for the Society for Financial Studies (SFS), one of the "top-3" finance journals alongside the *Journal of Finance* (AFA) and the *Journal of Financial Economics* (Elsevier). The current **Executive Editor is Tarun Ramadorai** (LSE, term 2024–2027); the editor team includes Viral Acharya (NYU), Xavier Giroud (Columbia), Andrey Malenko (Boston College), Anna Pavlova (LBS), Clemens Sialm (UT Austin), David Sraer (Berkeley), and Jessica Wachter (Penn). RFS shares JF/JFE's high causal-inference and asset-pricing bar but has two further levers: (1) it is the **first finance/economics journal to run Registered Reports** (pre-results review; see Karolyi's 2014 editorial "Kick-Starting the Review Process," RFS 27(2)), through dedicated calls, none of them open on 2026-12-27, and (2) it takes **dual submissions through partner conferences whose call names RFS** (recent SFS Cavalcade calls name RAPS and RCFS instead, with possible referral to RFS). The governing tension at RFS is always **novelty AND rigor** — never one without the other.
 
 ## When to trigger
 
@@ -46,7 +46,7 @@ Default assumption: unless the user says otherwise, treat the target as **The Re
 7. `rfs-internet-appendix` — move proofs, extra tables, and details to the IA
 8. `rfs-writing-style` — sharpen contribution framing and prose (polish stage)
 9. `rfs-submission` — Editorial Express preflight + cover letter + fee/format checks
-10. `rfs-referee-strategy` — referee suggestions and objection pre-mortem
+10. `rfs-referee-strategy` — preferred editor, referees to avoid, and objection pre-mortem
 11. `rfs-rebuttal` — after the decision letter
 
 > `rfs-writing-style` is a **late-stage polish** trigger. Do not run it while the identification or novelty story is still unsettled.
@@ -67,7 +67,7 @@ exhibits publication-grade with SEs/clustering noted?  open -> rfs-tables-figure
 main text lean; overflow moved to the IA?              open -> rfs-internet-appendix
 contribution visible in abstract + first page?         open -> rfs-writing-style
 -- special routes: check before submitting ---------------------------------
-[ ] strong design, results not yet collected      -> Registered Report path:
+[ ] strong design, results not yet collected      -> Registered Report path (needs an open RFS call):
                                                      rfs-identification + rfs-empirical-design BEFORE data
 [ ] paper headed to a partner conference          -> does its call name RFS? see dual submission in rfs-submission
 [ ] public code release planned from day one     -> rfs-internet-appendix + rfs-submission early
@@ -94,7 +94,7 @@ decision letter back  -> rfs-rebuttal (manuscript first, letter second)
 
 RFS overlaps heavily with the JF and JFE skill stacks on the causal-inference bar, but three RFS-specific facts change the routing:
 
-- **Registered Reports route.** RFS has run Registered Reports (Stage 1 design review → in-principle acceptance → Stage 2 results) as dedicated calls; confirm an open RFS call on sfs.org first (the OUP Registered Reports page returned 404 on 2026-11-23). If the user has a strong design but no results yet, or fears a "results-driven" desk reject, this is a real path JF/JFE do not offer. Route design-stage work through `rfs-identification` + `rfs-empirical-design` *before* data collection.
+- **Registered Reports route.** RFS has run Registered Reports (Stage 1 design review → in-principle acceptance → Stage 2 results) as dedicated calls; no RFS call or submission type for them is published (sfs.org submit page, read 2026-12-27; the OUP page returned 404 on 2026-11-23). If the user has a strong design but no results yet, check sfs.org for a new RFS call, or watch for the next RCFS Winter Conference call (the 2027 one closed on 1 December 2026). Route design-stage work through `rfs-identification` + `rfs-empirical-design` *before* data collection.
 - **Conference dual submission.** Some partner conferences offer optional dual submission to RFS (for example the 2026 WEFIDEV RFS-CEPR conference). The SFS Cavalcade is not a direct route: its 2026 and 2027 pages name RAPS and RCFS, with possible referral to RFS. Flag the route in `rfs-submission`, and budget for the fee: an invited dual submission pays the normal RFS submission fee from 1 January 2027 (first round waived only through 31 December 2026).
 - **Code-release mandate.** RFS requires authors to **publicly release all code** underlying a published paper as a condition of publication, and its Code and Data Sharing Policy (conditional acceptances from 1 October 2025) adds Data-Editor verification of a full data-and-code package; this hits `rfs-internet-appendix` and `rfs-submission` earlier than at journals with softer policies.
 

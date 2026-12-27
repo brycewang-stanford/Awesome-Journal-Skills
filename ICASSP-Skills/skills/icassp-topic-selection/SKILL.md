@@ -30,9 +30,9 @@ much as on scope:
 |---|---|---|
 | Scope | **All** signal processing; speech is one track | **Speech and spoken language only** |
 | Culture | Signal-processing methods, math-forward | Speech-science + engineering, spoken-language focus |
-| Format | **4+1** (4 content pages + reference page) | **4+1** (4 content + reference page), different template |
-| Anonymity | **Single-blind** — author list included | **Double-anonymous** with a pre-deadline anonymity period |
-| Deadline | **September** (autumn) | **Late February** (winter) |
+| Format | **4+1** (4 content pages + reference page) | **4+2** (4 content pages + up to 2 for references, acknowledgments and the AI-use disclosure; 2027), different template |
+| Anonymity | **Single-blind** — author list included | **Double-blind**; no anonymity period for preprints (2027) |
+| Deadline | **September** (autumn) | **February** (2027: 9 February) |
 | Portal | **CMS** (`cmsworkshops.com`) | **Microsoft CMT** |
 | Proceedings | **IEEE Xplore** | **ISCA Archive**, open access |
 

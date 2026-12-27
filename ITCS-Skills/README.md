@@ -15,7 +15,7 @@ Official basis re-verified on **2026-12-27** by direct reading: the ITCS 2027 ca
 (https://itcs-conf.org/), its HotCRP deadlines page and local-information site, the ITCS 2026
 call, the LIPIcs volume page (Vol 362 = ITCS 2026), and the LIPIcs author instructions. dblp and
 the Wikipedia history entry were last read on 2026-07-09. ITCS 2027 is closed for submissions and
-no ITCS 2028 call was published at that date; the full trail, including everything still marked 待核实, is in [`resources/official-source-map.md`](resources/official-source-map.md).
+no ITCS 2028 call was published at that date; the full trail, including what to recheck each cycle, is in [`resources/official-source-map.md`](resources/official-source-map.md).
 
 > Acronym-collision warning: several unrelated venues abbreviate to "ITCS" (the IEEE Intelligent
 > Transportation Systems Conference is *ITSC*; assorted "Information Technology and Computer
@@ -28,8 +28,9 @@ no ITCS 2028 call was published at that date; the full trail, including everythi
 These venue mechanics, verified for the 2027 cycle, drive most of the advice in the skills — and
 most of the mistakes made by authors arriving from STOC/FOCS, from SODA, or from a journal:
 
-- **Conceptual novelty is the selection criterion, not a tiebreaker.** ITCS explicitly seeks
-  papers that introduce a new model, ask a new question, or forge an unexpected connection. A
+- **Innovation is the stated selection theme, not a tiebreaker.** The call seeks "innovative
+  conceptual, technical, or methodological agendas": a new model or line of inquiry, new techniques or
+  new uses of known ones, a bold vision, or an unexpected connection. A
   technically flawless but incremental result that would place at STOC/FOCS on depth can be
   passed over here for want of a *new idea* — and a bold, imperfect new direction can be
   accepted. Frame the innovation first.
@@ -56,8 +57,8 @@ most of the mistakes made by authors arriving from STOC/FOCS, from SODA, or from
   Authors may ask the PC chair to publish only a one-page abstract linking to the full paper.
 - **Generous page budget with full proofs, and a 10-page merits window.** Submissions are single
   column, font >= 11pt, with **no hard page ceiling**; the norm is a first-10-page presentation
-  of the paper's merits and significance, followed by **complete proofs** (in an appendix if
-  needed).
+  of the paper's merits and significance, with **clear proofs of all central claims** (in an
+  appendix if needed).
 - **The Graduating Bits culture.** A standing session of short talks by soon-to-graduate (on
   either side) researchers gives ITCS a smaller-community, direction-setting, people-first feel
   that shapes what the room rewards.
@@ -83,7 +84,7 @@ most of the mistakes made by authors arriving from STOC/FOCS, from SODA, or from
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Fifteen sources with URLs and access dates; verified 2027 facts; the access-method note; the explicit 待核实 list; the machine-readable rules block. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Seventeen sources with URLs and access dates; verified 2027 facts; the access-method note; the items to recheck each cycle; the machine-readable rules block. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces plus cross-check sources, and author-side verification passes. |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Verified ITCS papers across conceptual-contribution shapes, with self-check questions and a sibling-venue guardrail. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional new-model paper's abstract and introduction rebuilt to the ITCS "innovation-first" arc, before -> after. |
@@ -158,7 +159,8 @@ ITCS-Skills/
 - Format: single column, font >= 11pt, **no page limit stated**; first-10-page merits window;
   **clear proofs of all central claims** expected (appendix allowed).
 - Accepted papers: in-person talk by a registered author, plus a 20-25 minute recorded talk.
-- ITCS 2028 host/dates/deadline are **待核实** as of 2026-12-27 — reopen the current call.
+- Acceptance: ITCS 2026 took 118 of 325 submissions, ITCS 2025 took 96 of 303 (proceedings prefaces).
+- ITCS 2028 host/dates/deadline are not published as of 2026-12-27 — recheck each cycle.
 
 ## Fact discipline
 
@@ -170,8 +172,8 @@ distinguishable:
    absence of a rebuttal from the 2027 call).
 2. **Reported facts** — read only via a single secondary rendering and labeled as such (e.g., the
    ITCS 2026 local-organizer roster).
-3. **Unverifiable-at-check-time items** — explicitly marked 待核实 (e.g., ITCS 2028 host/dates,
-   the camera-ready page limit, the 2026 acceptance rate).
+3. **Unverifiable-at-check-time items** — explicitly marked 待核实. None is open as of 2026-12-27;
+   ITCS 2028 is unpublished and the ITCS pages state no camera-ready page limit.
 
 If any statement presents class 2 or 3 material in class 1 voice, treat it as a bug and fix it
 against the live official pages.

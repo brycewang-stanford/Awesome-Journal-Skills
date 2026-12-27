@@ -76,9 +76,9 @@ also model what "influence a decade later" looks like at this venue.
 ### Complexity dichotomy — probabilistic query evaluation
 
 - **Dalvi & Suciu, "The Dichotomy of Conjunctive Queries on Probabilistic Structures," PODS 2007,
-  pp. 293-302.** Verified: ACM DL / dblp. Proved that every self-join-free conjunctive query on a
-  tuple-independent probabilistic database is **either polynomial-time or #P-hard** to evaluate —
-  a sharp dichotomy.
+  pp. 293-302.** Verified: ACM DL / dblp; abstract re-read 2026-12-28 (arXiv cs/0612102). Proved that
+  every conjunctive query on a probabilistic database is **either polynomial-time or #P-complete** to
+  evaluate, with an algorithm deciding which — a sharp dichotomy.
   - **Why it is an exemplar:** it is the archetypal PODS result shape — a **complete classification**
     with no middle ground, drawing a hard line across a whole query class. The contribution is the
     dichotomy theorem, not a system.

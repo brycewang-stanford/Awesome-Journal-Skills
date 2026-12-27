@@ -4,7 +4,9 @@ Access date: 2026-07-08 (ARR calendar, CFP and the next edition re-verified live
 ARR CFP, ARR calendar, the sustainable-reviewing policy and qualifications pages, the ARR
 author guidelines and submission checklist, the Responsible NLP checklist, and the ACL 2027
 home page, main-conference call and committee page **re-verified 2026-12-27** against the
-live pages (direct fetches with curl; full page text read).
+live pages (direct fetches with curl; full page text read). ACL 2027 home page, call, programme and
+organisation pages, the ARR dates, author-guideline and review-form pages, and the ACL 2026
+registration and best-paper pages **re-verified 2026-12-28** the same way.
 
 This map records the official sources behind every ACL-specific fact in this pack.
 ACL runs on ACL Rolling Review (ARR), and both ARR mechanics and per-edition
@@ -40,7 +42,8 @@ published**. The route in is the **ARR January 2027 cycle, submission deadline J
 **Conflict to resolve on the safe side.** The ACL 2027 call labels January 6 "Reviewer
 registration deadline for ALL authors", while the ARR author guidelines say "There is no
 longer compulsory reviewer registration for all authors" and the ARR dates page ties the
-48-hour deadline to the *designated service contributor*. Until the organisers reconcile
+48-hour deadline to the *designated service contributor*. All three texts still read this way on
+2026-12-28. Until the organisers reconcile
 them, have every author check the OpenReview console and complete any registration form shown
 there by January 6, 2027.
 
@@ -67,7 +70,7 @@ Facts were therefore verified through two indirect but authoritative channels:
    the ACL 2026 CFP page, the ARR dates page, the Anthology copyright FAQ, and
    OpenReview group pages were used and cross-checked against each other.
 
-Anything that could not be pinned through those channels is marked 待核实 below.
+Anything that could not be pinned through those channels is listed as open below.
 When you have direct access, prefer opening the official URLs themselves.
 
 ## Primary official sources
@@ -213,22 +216,40 @@ later submission and a justification.
   Award, plus separate industry, demo, and student-research-workshop tracks with
   their own deadlines (industry: submissions Feb 14, notification Apr 12, 2026).
 
-## Marked 待核实 (could not be pinned)
+## Settled on 2026-12-28
 
-- ACL 2027 registration fees and the early-registration deadline; the industry, demo and
-  student-research-workshop calls (the pages exist on 2027.aclweb.org but were empty
-  placeholders on 2026-12-27); the ACL 2027 commitment form link ("not available yet" in the
-  call); and any ARR cycle after January 2027. Do not back-fill these from the 2026 edition.
-- Whether every author, or only the service contributor, must register by January 6, 2027
-  (see the conflict note under the ACL 2027 dates).
-- ACL 2026 registration fees, in-person presentation requirements per track, and
-  the Findings presentation options actually offered in San Diego.
-- The exact ARR review-form fields and score scales in force for current cycles.
-- The ARR October 2025 cycle's exact submission date (the calendar page has since rolled
-  forward and now shows March 2026 onward, so the January 5, 2026 date is also no
-  longer on it; both stand on the July 2026 reading).
-- ACL 2026 award outcomes (best/outstanding/thematic papers) — announced at the
-  conference days before this pack's access date.
+- **ARR October 2025 cycle:** submission October 6, 2025; reviewer registration October 8; reviews due
+  November 10; author response November 18-24; meta-reviews December 11; cycle end December 14.
+  **January 2026 cycle:** January 5, January 7, February 7, February 15-21, March 10 and March 15, 2026
+  in the same order; ACL 2026 commitment March 14, 2026. Source: the
+  [earlier version of ARR's dates page](https://github.com/acl-org/aclrollingreview/blob/d8ecb16ae8e35e4d4615041ff5cd3aa03e010b43/dates.md) in ARR's own repository.
+- **ARR review form** ([page](https://aclrollingreview.org/reviewform)): paper summary, summary of
+  strengths, summary of weaknesses, comments/suggestions/typos; confidence 1-5; soundness,
+  excitement and overall assessment, each 1-5 in half steps (overall: 5 award, 4 conference, 3 Findings, 2 resubmit
+  next cycle, 1.5 resubmit after next cycle, 1 do not resubmit); best-paper justification; limitations
+  and societal impact; ethics fields; reproducibility, datasets and software 1-5; knowledge of author
+  identity 1-5.
+- **ACL 2026 registration** ([page](https://2026.aclweb.org/registration/)): at least one author per
+  accepted paper registered as presenter by May 11, 2026; one registration covered up to two papers.
+  Presenter, full conference, early/late in USD: in person industry 1350/1500, academic 1050/1200,
+  student 750/900; virtual 600/750, 450/600, 300/450. A main-conference paper that was not
+  properly registered was left out of the programme and proceedings. A Findings paper could be presented in person, virtually or not at
+  all; one that was not presented needed no paper registration and still appeared in the proceedings.
+- **ACL 2026 awards** ([page](https://2026.aclweb.org/program/best_papers/)): Best Papers "The
+  Imperfective Paradox in LLMs" (Ma, Miyao), "Memory Efficiency and Resource-Rational Encoding in
+  Sentence Processing" (Xu, Dillon, Futrell) and "Characterizing the Expressivity of Local Attention in
+  Transformers" (Li, Cotterell); Best Theme Papers "CoSToM" and "Mapping the Circumplex of Affect";
+  plus resource, social-impact, outstanding, demo and SRW awards.
+
+## Recheck each cycle (state on 2026-12-28)
+
+- **ACL 2027:** no registration page, fees or early-registration deadline yet. The
+  [industry](https://2027.aclweb.org/calls/industry_track/),
+  [SRW](https://2027.aclweb.org/calls/student_research_workshop/) and
+  [demo](https://2027.aclweb.org/calls/system_demonstration/) call pages say "Coming soon!". The call says
+  the commitment link is "not available yet". Do not back-fill these from the 2026 edition.
+- **ARR:** the [dates page](https://aclrollingreview.org/dates) lists no cycle after January 2027.
+- **January 6, 2027 registration:** the official pages conflict; see the note under the ACL 2027 dates.
 
 ## Cycle-volatile by construction
 
@@ -245,11 +266,12 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "ACL 2027 (via ACL Rolling Review)",
-  "verified": "2026-12-27",
+  "verified": "2026-12-28",
   "rules": {
     "main_text_pages_max": {"value": 8, "source": "https://aclrollingreview.org/cfp", "note": "ACL 2027 long papers; short papers 4 content pages. Limitations, optional ethics section, references and appendices are outside the count; camera-ready gets one extra page (9 / 5)"},
     "page_limit_includes_references": {"value": false, "source": "https://aclrollingreview.org/cfp", "note": "unlimited references"},
     "review_mode": {"value": "double-blind", "source": "https://2027.aclweb.org/calls/main/", "note": "ACL 2027 via ARR; anonymized PDF, supplements and repository links; non-anonymous preprints allowed"},
+    "blind_acknowledgments": {"value": "ai-disclosure-only", "source": "https://aclrollingreview.org/authorchecklist", "note": "ARR author checklist: 'The acknowledgements section contains only disclosures of generative AI use'; people and grants wait for the camera-ready, and with no AI use to disclose the section is left out"},
     "required_statements": {"value": ["limitations"], "source": "https://aclrollingreview.org/cfp", "note": "Limitations section after the conclusion, before the references (desk reject if missing); an ethics section is encouraged, not required"},
     "separate_upload_statements": {"value": ["reproducibility_checklist"], "source": "https://aclrollingreview.org/authors", "note": "Responsible NLP checklist: a separate OpenReview form in the author console, due within 48 hours after the submission deadline"},
     "conditional_statements": {"value": ["ai_use_disclosure"], "source": "https://aclrollingreview.org/cfp", "note": "when generative AI was used for writing or coding: checklist section E, details in an Acknowledgements section that holds nothing else in the anonymous submission"},
@@ -260,7 +282,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     "llm_policy": {"value": "Generative AI cannot be an author; writing or coding use and its scope must be disclosed in the Responsible NLP checklist with details in the Acknowledgements; proofreading-only tools exempt; prompt injection may lead to desk rejection", "source": "https://aclrollingreview.org/cfp"},
     "supplement_policy": {"value": "Appendices after the references in the same PDF (not counted, reviewers need not read them); software and data as separate single .tgz/.zip archives", "source": "https://aclrollingreview.org/cfp"},
     "abstract_words_max": {"value": 200, "soft": true, "source": "https://acl-org.github.io/ACLPUB/formatting.html", "note": "formatting guidelines: 'should be no longer than 200 words'"},
-    "submission_fee": {"value": null, "note": "not stated on the official pages as of 2026-12-27; ACL 2027 registration fees not yet published"}
+    "submission_fee": {"value": null, "note": "not stated on the official pages as of 2026-12-28; ACL 2027 registration fees not yet published"}
   }
 }
 ```

@@ -58,7 +58,7 @@ must be checkable against a numbered plate.
 Suppose a passage claims a panel is autograph because the brushwork is "masterful and assured" — a
 reaction, not a description, that a referee here will call impressionistic. Rebuilt, the text
 **describes** the facture precisely (the wet-in-wet blending of the flesh, the single-stroke drapery
-contours) and ties each to **Figure 4** and a **detail crop (Figure 4a)**. Then it
+contours) and ties each to **Figure 4** and a **detail crop (Figure 5)**. Then it
 **interprets**: this handling matches the autograph group and differs from the workshop replicas. The
 passage names what the reproduction cannot convey — the panel's scale, the raking-light brush ridges —
 and brackets a later overpaint out of the claim. One comparison, a securely attributed head, earns its

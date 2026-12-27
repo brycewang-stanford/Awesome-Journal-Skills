@@ -21,7 +21,7 @@ official page before relying on them.
 - **Publisher:** American Chemical Society (ACS).
 - **Portal:** **ACS Publishing Center** (ACS ID required; peer-review environment ACS Paragon Plus).
 - **Article types & caps (re-verified 2026-11-24):** Research Article 7,000; Feature 5,000; Review
-  10,000; Perspective 4,000; Policy Analysis 7,000; Viewpoint 1,000 (+5 refs); Spotlight 800;
+  10,000; Perspective 4,000; Policy Analysis 7,000; Viewpoint 1,000 (+5 refs); Spotlight 800 (+5 refs);
   Letter to the Editor 500 (+250 words of refs); Correspondence/Rebuttal 1,000. **What counts:**
   abstract + main text + figure/table titles, captions and footnotes. **Not counted:** references,
   title/authors/affiliations, TOC graphic, the graphics and tables themselves, SI list,
@@ -34,9 +34,11 @@ official page before relying on them.
   describing contents and file type.
 - **Data availability:** a **data-availability statement** plus deposition of data/materials/protocols
   in public databases (see `est-reporting-and-reproducibility`).
-- **Style:** **ACS** (numbered citations); SI units; ACS chemical conventions.
+- **Style:** **ACS** (numbered citations); SI units; ACS chemical conventions. A first submission
+  (Fast Format) may use any reference style if the references are complete, titles included.
 - **Ethics:** COI disclosure; coauthor consent; **iThenticate** screening; safety hazards in Methods;
-  AI-use disclosed in Acknowledgments; ORCID for the corresponding author (待核实 on exact requirement).
+  AI-use disclosed in Acknowledgments; a validated ORCID iD linked in the ACS profile is
+  required to submit a revision (may be given at first submission; do not type it in the manuscript).
 
 ## Preflight checklist
 
@@ -51,8 +53,8 @@ official page before relying on them.
 - [ ] Figures/tables self-contained, accessible (see `est-figures-and-tables`)
 
 ### Style & metadata
-- [ ] ACS numbered citation style; SI units; consistent nomenclature
-- [ ] Corresponding-author ORCID ready (待核实)
+- [ ] References complete, with titles (any style at first submission; ACS numbered is the journal style); SI units; consistent nomenclature
+- [ ] ORCID iD linked in the ACS Publishing Center profile (required by the revision stage)
 - [ ] Suggested reviewers (≥4, non-conflicted) and cover letter ready (see `est-cover-letter`)
 
 ### Compliance
@@ -63,7 +65,7 @@ official page before relying on them.
 ## Avoidable rejection-at-upload table
 
 These are the failures that bounce a manuscript at or just after upload — before science is judged.
-Each line is a hard gate; confirm the volatile specifics on the live ACS page (待核实):
+Each line is a hard gate; the conditions follow the ES&T Author Guidelines read 2026-12-28:
 
 | Gate | Pass condition | Where it is fixed |
 |------|----------------|-------------------|
@@ -71,7 +73,7 @@ Each line is a hard gate; confirm the volatile specifics on the live ACS page (�
 | Word count | abstract + text + captions within cap (refs, tables, graphics excluded) | `est-writing-style` |
 | Supporting Information | separate file(s) + SI paragraph | `est-reporting-and-reproducibility` |
 | Data-availability statement | present with accession/DOI | `est-reporting-and-reproducibility` |
-| Citation style | ACS numbered throughout | `est-writing-style` |
+| References | complete, with titles; any style at first submission | `est-writing-style` |
 | Declarations | COI, coauthor consent, safety, AI-use | this skill |
 
 ## Worked micro-example (illustrative — final preflight on an emissions-inventory paper)
@@ -85,7 +87,7 @@ A Research Article on basin methane attribution, the night before upload (illust
 - **SI + data:** aircraft flux retrievals, the inversion configuration, and uncertainty budget in the
   SI; processed fluxes and inversion code on Zenodo with a DOI; data-availability statement written.
 - **Declarations:** COI none; all coauthors consented; no human/animal subjects; AI-use disclosed in
-  Acknowledgments; corresponding-author ORCID linked (待核实 on exact requirement).
+  Acknowledgments; ORCID iD linked in the ACS profile.
 - **The one easy miss:** long figure captions were nearly left out of the count — captions count
   toward the cap even though the figures do not. Trimming them is what keeps the paper under cap.
 
@@ -117,7 +119,7 @@ it lists as *not checked* still needs the manual items below.
 - Over the word cap because the abstract and figure/table captions were left out of the count
 - No data-availability statement or undeposited data
 - SI uploaded with no SI paragraph describing its contents
-- Non-ACS citation style; missing COI/coauthor-consent declarations
+- Incomplete references (no titles); missing COI/coauthor-consent declarations
 
 ## Output format
 
@@ -125,7 +127,7 @@ it lists as *not checked* still needs the manual items below.
 【Type】Research Article / Critical Review / Feature / Perspective / Policy Analysis (cap met? Y/N)
 【TOC graphic】required + present + spec-compliant? [Y/N]
 【SI + data-availability statement】present, with accession/DOI? [Y/N]
-【ACS style + ORCID】[Y/N]
+【References complete + ORCID】[Y/N]
 【Ethics/COI/safety】declared? [Y/N]
 【Cover letter + ≥4 reviewers】ready? [Y/N]
 【Next】await decision → est-revision-and-rebuttal

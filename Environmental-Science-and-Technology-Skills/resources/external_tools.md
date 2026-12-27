@@ -74,7 +74,7 @@ calibration curves with reported R², LOD/LOQ, and recovery ranges — reviewers
   (numbered citations; see the ACS Style Quick Guide)
 - Typesetting: the ACS Word/LaTeX templates (the `achemso` LaTeX class) or Word; assemble the main
   manuscript + a separate **Supporting Information** PDF
-- Provide the **TOC graphic** as a separate file; include a **data-availability statement**
+- Put the **TOC graphic** on the last page of the manuscript, labelled "For Table of Contents Only"; include a **data-availability statement**
 
 ## 7. Submission, ethics & data deposition
 
@@ -84,15 +84,15 @@ calibration curves with reported R², LOD/LOQ, and recovery ranges — reviewers
 | Publisher | **American Chemical Society (ACS)** |
 | Review model | Editor desk-screen, then typically **three** expert reviewers (reviewer anonymity) |
 | Plagiarism screening | **iThenticate / CrossCheck** on submission |
-| Data deposition | Public repositories: **Dryad, figshare, Zenodo, OSF**; sequence → **GenBank/ENA/DDBJ**; omics → **GEO/ArrayExpress**; proteomics → **PRIDE/ProteomeXchange**; mass spec → **MassIVE/MetaboLights/MassBank** |
+| Data deposition | Public repositories: **Dryad, figshare, Zenodo**; sequence → **GenBank/ENA/DDBJ**; omics → **GEO/ArrayExpress**; proteomics → **PRIDE/ProteomeXchange**; mass spec → **MassIVE/MetaboLights/MassBank** |
 | Data-availability statement | Required; cite accession codes / DOIs |
 | Safety | Report unexpected/significant hazards or risks in the Methods |
 
 ## 8. Cautions
 
 1. **Verify volatile specifics** (exact word limits and counting rules, submission-system name,
-   blinding model, editor, metrics, APC) on the official ACS/ES&T pages — they change; unverified
-   items are marked 待核实.
+   blinding model, editor, metrics, APC) on the official ACS/ES&T pages — they change; the
+   source map dates each one.
 2. **QA/QC is non-negotiable** — blanks, spikes, recoveries, LOD/LOQ, replicates, and CRMs make or
    break analytical credibility at ES&T.
 3. **Close the mass/energy balance** where the design implies one; unexplained losses invite rejection.

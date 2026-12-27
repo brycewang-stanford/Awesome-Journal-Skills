@@ -7,7 +7,7 @@ description: "Use when packaging the artifacts behind an RSS (Robotics: Science 
 
 Package the artifacts as if a skeptical peer lab will pick them up — because at RSS,
 that is the actual evaluation mechanism. No badge track or artifact committee appears
-in the RSS 2027 call (checked 2026-11-24; reverify each edition); the discipline is therefore
+in the RSS 2027 call (checked 2026-12-27; reverify each edition); the discipline is therefore
 self-imposed, and the reward is post-publication: RSS papers are free to every reader
 at roboticsproceedings.org, so strong artifacts get found and reused quickly.
 
@@ -55,7 +55,7 @@ needs one honest sentence in the paper.
 ## Mechanical anonymity sweep for robotics archives
 
 Robotics repositories leak identity in places generic checklists never look; run
-greps before packaging:
+this on a copy of the repository before packaging (it deletes `.git`):
 
 ```bash
 # lab and platform tells in code, configs, and robot descriptions

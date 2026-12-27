@@ -64,7 +64,9 @@ MobiCom review is double-blind. Cite your own prior work in the **third person**
 work [12] showed..."), never "our previous paper." Do not drop a needed citation to preserve
 anonymity — a conspicuous gap where the obvious reference should be is itself a
 de-anonymizing tell. For a concurrent submission of your own, refer to it neutrally without
-identifying the authorship (`mobicom-submission`).
+identifying the authorship (`mobicom-submission`). If the submission extends your own poster,
+demo, or workshop paper, the CFP instead asks for an anonymized citation and a statement of the
+differences in the PDF, and for the full citation plus the differences on the submission form.
 
 ## Audit checklist
 

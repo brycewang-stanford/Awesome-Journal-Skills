@@ -28,7 +28,7 @@ verification gateway on 2026-07-09 (the standard egress block in this build sand
 pages were therefore read through **WebSearch renderings of the exact USENIX URLs** and
 cross-checked against **dblp** (the `conf/fast` stream and per-year proceedings pages), the **ACM
 Digital Library** mirror of the USENIX FAST proceedings, and the USENIX HotCRP submission sites.
-Facts that could not be pinned to at least two independent surfaces are labeled **待核实**. Note a
+Facts that could not be pinned to at least two independent surfaces were labeled as open. Note a
 name collision to avoid: "FAST" is also an IEEE/other-community acronym in several fields; every
 fact here derives specifically from the **USENIX** File and Storage Technologies conference
 (`usenix.org/conference/fastNN`, dblp `conf/fast`).
@@ -51,7 +51,7 @@ fact here derives specifically from the **USENIX** File and Storage Technologies
 | 6 | https://www.usenix.org/conference/fast27/call-for-artifacts | FAST '27 Call for Artifacts: AEC process, USENIX badges, artifact appendix (up to two pages), post-acceptance timing, single-blind evaluation; Fall artifacts due 17 Dec 2026, decisions 21 Jan 2027 | 2026-07-09; re-read 2026-12-27 |
 | 7 | https://fast27spring.usenix.hotcrp.com/ and https://fast27fall.usenix.hotcrp.com/ | FAST '27 HotCRP sites; their front pages state 17 of 92 Spring and 40 of 260 Fall submissions accepted | 2026-07-09; re-read 2026-12-27 |
 | 8 | https://www.usenix.org/conferences/test-of-time-awards | USENIX Test of Time Awards: FAST honors a paper published 10+ years earlier (e.g. F2FS and SHARDS, both FAST '15) | 2026-07-09; re-read 2026-12-27 |
-| 9 | https://www.usenix.org/conferences/best-papers | USENIX Best Paper Awards, including FAST (e.g. Skylight, FAST '15; WiscKey, FAST '16) | 2026-07-09 |
+| 9 | https://www.usenix.org/conferences/best-papers | USENIX Best Paper Awards, including FAST (e.g. Skylight, FAST '15). The FAST '16 awards went to "Optimizing Every Operation in a Write-optimized File System" and "Environmental Conditions and Disk Reliability in Free-cooled Datacenters", not to WiscKey as this map said until 2026-12-28 | 2026-07-09; re-read 2026-12-28 |
 | 10 | https://dblp.org/db/conf/fast/index.html | dblp FAST proceedings stream, used for exemplar verification and to cross-check the per-year table of contents | 2026-07-09 |
 
 ## Verified facts used in skills (FAST '26, '27 and '28)
@@ -133,11 +133,13 @@ presents the accepted paper.
 
 - Number of submission deadlines (one vs. two), all dates, and AoE cutoffs.
 - Exact page limits and which USENIX template revision is required (12 long / 6 short for
-  FAST '27 and '28 submissions; the final-paper limit for FAST '28 is unpublished, **待核实**).
+  FAST '27 and '28 submissions; the FAST '28 call states no final-paper limit, read 2026-12-27).
 - One-shot-revision and shepherding mechanics, response-letter format, and cross-deadline
   resubmission rules.
-- Artifact-evaluation timing and badge set for FAST '28 (**待核实**: no FAST '28 Call for Artifacts).
-- FAST '28 program committee and AEC rosters (**待核实**: listed as TBA).
+- Artifact-evaluation timing and badge set for FAST '28: not published;
+  https://www.usenix.org/conference/fast28/call-for-artifacts returns 404 (2026-12-27). Recheck.
+- FAST '28 program committee and AEC rosters: not published. The call (source 3a) lists the program
+  committee as "TBA" and names no AEC (2026-12-27). Recheck.
 - The generative-AI wording, which is new in the preliminary FAST '28 call and states no disclosure
   duty.
 - Settled 2026-12-27: FAST '27 AE is single-blind; the FAST '27 chairs are in source 3; the FAST '27

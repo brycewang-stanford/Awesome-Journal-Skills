@@ -7,7 +7,7 @@
 > track. Each is an ICALP **Best Paper** or **Best Student Paper** awardee, so the list also models
 > what the two program committees reward. Papers that could not be cleanly confirmed as ICALP (as
 > opposed to STOC, FOCS, SODA, LICS, or a journal) were **omitted and documented below**. It is
-> deliberately a short, verified list (6 verified > 20 guessed).
+> deliberately a short, verified list (7 verified > 20 guessed).
 >
 > **Sibling-confusion guard:** ICALP is **not** STOC, **not** FOCS, **not** SODA, and **not** LICS.
 > Many canonical TCS results appeared at those venues instead; a famous author or a familiar theorem

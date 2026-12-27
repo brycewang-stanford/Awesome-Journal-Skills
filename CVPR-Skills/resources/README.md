@@ -8,7 +8,7 @@ page, and run pre-upload checks on a supplement package.
 
 | Resource | Use it to... |
 | --- | --- |
-| [`official-source-map.md`](official-source-map.md) | Trace every venue fact in this pack to an official URL with access dates, including the access-method disclosure and the explicit 待核实 list. Start here before any deadline-sensitive advice. |
+| [`official-source-map.md`](official-source-map.md) | Trace every venue fact in this pack to an official URL with access dates, including the access-method disclosure and the list of items the official pages do not state yet. Start here before any deadline-sensitive advice. |
 | [`external_tools.md`](external_tools.md) | Open the live official surfaces (site, guidelines, OpenReview, author kit, CVF open access) and run five author-side verification passes. |
 | [`exemplars/library.md`](exemplars/library.md) | Position against five metadata-verified CVPR papers spanning contribution types, plus a do-not-misattribute list of famous non-CVPR vision papers. |
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | Watch a fictional tracking paper's abstract/introduction rebuilt for CVPR's two-pass (flip, then read) reviewer. |

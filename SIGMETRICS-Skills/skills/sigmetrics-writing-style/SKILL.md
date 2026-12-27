@@ -30,7 +30,8 @@ reads like a systems demo (numbers, no model) or a theory paper with no systems 
   a correctness-only appendix is extra, but body text, figures, and tables are capped. A paper that only fits by shrinking the assumptions
   or the validation is over-scoped.
 - **Maintain double-anonymity** in self-citations, system names, trace provenance, and
-  acknowledgements (except in the Operational Systems Track).
+  acknowledgements (the Operational Systems Track may name the deploying organization or system, but
+  not the authors).
 
 ## Performance-evaluation paper skeleton
 

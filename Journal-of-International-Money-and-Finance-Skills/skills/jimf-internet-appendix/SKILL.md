@@ -9,7 +9,7 @@ description: Use when organizing the online/supplementary appendix and the data-
 
 - Robustness, derivations, and extra country results are crowding the main text and need a home
 - The appendix is sprawling with no map from each table back to a main claim
-- You must prepare the Elsevier data-and-code deposit (Mendeley Data / linked repository) and a Data Availability Statement
+- You are preparing the data-and-code deposit Elsevier encourages (Mendeley Data / linked repository) and a Data Availability Statement
 - Restricted data (central-bank, BIS, supervisory, EPFR, Bloomberg/Datastream-licensed) cannot be posted and you need a compliant access path
 - A referee asked for a check that belongs in supplementary material, not the published exhibits
 
@@ -32,7 +32,7 @@ Unlike some journals where the appendix is a courtesy, JIMF referees use it to v
 
 ## Replication & data policy (Elsevier; verify on the live Guide for Authors)
 
-JIMF follows **Elsevier's research-data policy**: authors are expected to share data and code, typically via **Mendeley Data** or a linked repository, and to include a **Data Availability Statement** describing how the data can be accessed (检索于 2026-06；以官网为准 — exact wording and whether deposit is mandatory at acceptance is 待核实). Build the package as if it will be checked.
+JIMF follows **Elsevier's research-data policy, Option B**: authors are **encouraged**, not required, to deposit data in a repository (for example **Mendeley Data**), to cite and link it, or to explain why it cannot be shared, and to state data availability at submission (Guide for Authors via search-engine rendering, 2026-12-27；以官网为准). Build the package as if it will be checked.
 
 1. **Code that runs top-to-bottom** from raw (or documented-access) inputs to every table and figure, with a master script and a README mapping each script to each exhibit number.
 2. **Data Availability Statement** that is honest about restricted sources: state which series are public (IMF IFS/BoP, BIS, World Bank, Lane–Milesi-Ferretti, Chinn–Ito, AREAER) and which are licensed/restricted (Bloomberg, Datastream, EPFR, supervisory/central-bank data), and give the access path for the latter (vendor, application route, or contact) rather than posting them.

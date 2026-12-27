@@ -52,7 +52,7 @@ For each review R1..Rn:
   extract: questions (Q), factual errors (E), evidence gaps (G), fit doubts (F)
   map each to bucket argument (table above)
   order: E first (cheap credibility), then Q, then G with feasibility, F last
-  budget: total response length per current call rules (待核实 per cycle);
+  budget: the 2027 call states no length limit (read 2026-12-28); check the HotCRP form;
           spend >50% on the two items most likely to move the outcome
 ```
 

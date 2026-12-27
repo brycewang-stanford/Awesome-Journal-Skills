@@ -15,7 +15,7 @@ counts, desk-reject rate) on the official page — they are not published as fix
 - Setting expectations before or after submission
 - Anticipating likely reviewer objections to pre-empt in the draft
 - Understanding why a desk rejection happened, or what an R&R signals
-- Deciding how to frame the cover letter for integrated AERJ fit
+- Deciding how to frame the introduction (and a cover letter, if you send one; the guidelines do not mention one) for integrated AERJ fit
 
 ## How AERJ review works (verify current details)
 

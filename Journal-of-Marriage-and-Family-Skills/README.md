@@ -58,6 +58,8 @@ editor roster, file requirements, and any journal-specific policy updates.
 - **Brief Report** — one crisp, complete contribution; **≤ ~25 pages**, references included. JMF explicitly welcomes brief
   reports for **replications, innovative designs, and important null findings**.
 
+JMF also publishes **Comments** on its own articles; this pack covers the two formats above.
+
 ---
 
 ## Quick Start

@@ -1,7 +1,7 @@
 # SIGGRAPH Skills
 
 面向 **ACM SIGGRAPH Technical Papers（技术论文）项目** 论文的 12 个 agent skills。SIGGRAPH 是计算机
-图形学旗舰会议，与姊妹会议 **SIGGRAPH Asia** 一起，其录用研究以特刊形式发表于 **ACM Transactions on
+图形学旗舰会议，与姊妹会议 **SIGGRAPH Asia** 一起，其 Journal Paper 以特刊形式发表于 **ACM Transactions on
 Graphics（TOG）** 期刊。本包覆盖一次 SIGGRAPH 投稿的完整流程：判断项目属于 SIGGRAPH 还是应投
 Eurographics/EGSR、SGP、SCA 或视觉会议；构建能经受领域专家审稿人审视的**可见**图形学证据（teaser、
 结果视频、与最强先前方法的正面对比、计时）；准备 **Linklings** 投稿及其“建表、论文、上传”三个截止日；
@@ -11,7 +11,7 @@ Eurographics/EGSR、SGP、SCA 或视觉会议；构建能经受领域专家审�
 官方依据首次核验于 2026-07-09，并于 **2026-12-27 重新核验**：**SIGGRAPH 2027** 技术论文完整 call、
 FAQ、匿名政策与 reviewer-instructions 页面（直接抓取）、SIGGRAPH Asia 2027 公告页、SIGGRAPH Asia
 2026 call（2026-11-24 读取，为最近一次公布的 Asia 规则）、ACM SIGGRAPH 作者须知与 ACM TOG 作者指南
-（两者拒绝自动抓取，沿用此前的搜索引擎渲染读数），以及 Graphics Replicability Stamp Initiative。完整记录（含届次状态与所有 待核实 项）见
+（两者拒绝自动抓取，沿用此前的搜索引擎渲染读数），以及 Graphics Replicability Stamp Initiative。完整记录（含届次状态与仍为 待核实 的一项）见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 **届次状态（2026-12-27）：** **SIGGRAPH 2027** 完整 call 已发布（阿纳海姆，2027 年 8 月 8-12 日）。
@@ -71,7 +71,7 @@ track，并以 9 页作为 Conference 录用的资格线。**SIGGRAPH Asia 2027*
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 带 URL 与访问日期的编号来源；已核验 SIGGRAPH 2027 事实；最近公布的 SIGGRAPH Asia 规则；访问方式说明；明确的 待核实 清单。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 带 URL 与访问日期的编号来源；已核验 SIGGRAPH 2027 事实；最近公布的 SIGGRAPH Asia 规则；访问方式说明；未决与易变事项清单。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 官方入口与网关阻断时的交叉核对来源，以及作者端核查清单。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 五篇经存档核验的 SIGGRAPH 论文，覆盖五种贡献形态（1997-2022），附自检问题与同类会议护栏。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 虚构实时云渲染论文的 teaser、摘要与引言按 SIGGRAPH 弧线重写，before → after。 |
@@ -139,10 +139,10 @@ SIGGRAPH-Skills/
 - **SIGGRAPH Asia 2027**：东京，2027 年 11 月 30 日至 12 月 3 日；技术论文 call 尚未发布。
 - SIGGRAPH 2026（历史）为**第 53 届** ACM SIGGRAPH：**洛杉矶会议中心，2026 年 7 月 19-23 日**。技术论文
   submission form **2026-01-15**，论文 **2026-01-22**，上传与利益冲突 **2026-01-23**（均 22:00 UTC）；rebuttal
-  **2026-03-05 至 03-12**；**>1,120** 篇投稿；发表为 **TOG 第 45 卷第 4 期**。
+  **2026-03-05 至 03-12**；**1,177** 篇投稿、录用 **327** 篇（Journal 132、Conference 195）；发表为 **TOG 第 45 卷第 4 期**。
 - SIGGRAPH Asia 2026（历史）：**马来西亚吉隆坡，2026 年 12 月 1-4 日**；技术论文 form **2026-05-05**，全文
   **2026-05-12**（上传 05-13，23:59 AoE）；dual-track，7 页。
-- SIGGRAPH 2027 评审：单轮，**双盲（double-blind）**、每篇四份完整审稿，用
+- SIGGRAPH 2027 评审：单轮，**双盲（double-blind）**、每篇至少四份完整审稿，用
   **6 级尺度**，含 **≤1000 词纯文本 rebuttal**、**Technical Papers Committee 会议**，以及**条件
   录用+第二阶段**核验。格式：**acmart ≥ 2.21**；无页数上限，Conference 录用须 **≤9 页**。
   投稿系统：**Linklings**。
@@ -153,8 +153,8 @@ SIGGRAPH-Skills/
 
 1. **已核验事实** —— 注明届次、带日期/篇幅并追溯到 source map 中的编号来源（如 SIGGRAPH 2027 的 9 页
    Conference 资格线、1000 词 rebuttal、acmart ≥ 2.21 要求）。
-2. **转述事实** —— 仅经二手渲染读到并如实标注（如 >1,120 投稿数；SIGGRAPH 2025 录用数据）。
-3. **核验期不可确定项** —— 明确标为 待核实（如 SIGGRAPH 2026 确切录用数；2027 年优惠 APC 是否适用于 TOG 论文）。
+2. **转述事实** —— 仅经二手渲染读到并如实标注（如 SIGGRAPH 2025 的投稿及录用数据）。
+3. **核验期不可确定项** —— 明确标为 待核实（目前仅剩 2027 年优惠 APC 是否适用于 TOG 论文）。
 
 若任何陈述以第 1 类口吻呈现第 2/3 类内容，视为 bug，对照官方页面修正。
 
@@ -163,7 +163,7 @@ SIGGRAPH-Skills/
 - 以上日期与篇幅都是**周期快照**。SIGGRAPH **每年两届**并每届重定结构——每次先核验是哪个周期及其
   确切 **UTC** 截止时间。
 - 会议由轮换的 **Technical Papers Chair** 与 **Technical Papers Committee** 主持，而非常任
-  editor-in-chief——即便**产出**是 TOG 期刊文章。不要将会议路径与 ACM TOG 的 rolling 直投流
+  editor-in-chief——即便 Journal Paper 是 TOG 期刊文章。不要将会议路径与 ACM TOG 的 rolling 直投流
   （另有其 EiC）混为一谈。
 - 新增 exemplar 论文时，遵循
   [`resources/exemplars/library.md`](resources/exemplars/library.md) 末尾的核验流程 —— 熟悉的

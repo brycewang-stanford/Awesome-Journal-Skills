@@ -59,8 +59,8 @@ objections and answering them in your own words first. Genuinely useful
 NAACL-flavored entries: variety coverage ("results are for Rioplatense
 Spanish; peninsular varieties untested"), annotator population limits,
 data-governance constraints on release, and evaluation-metric validity for
-morphologically rich languages. The section is uncounted; verbosity there
-is free, evasiveness is not.
+morphologically rich languages. The section is uncounted, but ARR may
+desk-reject a paper that uses it to introduce new methods, analysis, or results.
 
 ## Compression order for the content-page budget
 

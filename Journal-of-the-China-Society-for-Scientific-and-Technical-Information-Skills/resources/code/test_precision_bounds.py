@@ -1,4 +1,4 @@
-"""Run from the pack root: python resources/code/test_precision_bounds.py."""
+"""Run from the pack root: python3 resources/code/test_precision_bounds.py."""
 
 import itertools
 import json

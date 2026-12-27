@@ -68,8 +68,8 @@ licenses and current access terms before use, and verify any JMF-specific policy
 - Preregistration / pre-analysis plans: **OSF Registries**, AsPredicted (share an anonymized link for
   double-blind review); register confirmatory vs. exploratory analyses
 - Power for multilevel/dyadic/longitudinal designs: simulation-based power (`simr` in R), APIM power
-- Replication / data-sharing package destined for an approved repository (e.g., **OSF**, **ICPSR**,
-  Harvard Dataverse), with a data availability statement (see `jmf-transparency-and-data-policy`)
+- Replication / data-sharing package destined for a public repository (e.g., **ICPSR**,
+  Harvard Dataverse, Zenodo), with a data availability statement (see `jmf-transparency-and-data-policy`)
 - Many family datasets carry **restricted-use** agreements (PSID, Add Health, Fragile Families): plan
   for access instructions and synthetic/derived data rather than redistributing restricted files
 
@@ -85,7 +85,7 @@ licenses and current access terms before use, and verify any JMF-specific policy
 - Typesetting: Word (JMF requests a Microsoft Word document, 12-pt font) or LaTeX→Word; prepare an
   **anonymized** manuscript (no names, affiliations, contact info, acknowledgements) for double-blind
   review; write a **structured abstract** (~200–225 words; Objective / Background / Method / Results /
-  Conclusion / Implications)
+  Conclusion, plus optional Implications)
 - Use **bias-free language** per APA guidelines
 
 ## 6. Process & portal

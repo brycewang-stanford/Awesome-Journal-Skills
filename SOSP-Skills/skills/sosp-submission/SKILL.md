@@ -44,6 +44,11 @@ already late.
   are not critical to evaluating the paper (formal proofs, extra analyses,
   methodological detail). If a claim's evidence lives only in the supplement, the claim
   is unsupported for review purposes — move it into the 12 pages.
+- **AI use.** ACM's Policy on Authorship applies to every ACM paper: if AI was used to conduct the
+  research (design, data, code, analysis, artifacts), describe it in detail in the methods section. AI
+  help with writing needs no disclosure
+  (https://www.acm.org/publications/policies/new-acm-policy-on-authorship, archived copy read
+  2026-12-28). The SOSP 2026 CFP itself does not mention AI.
 
 ## Anonymization the SOSP way
 

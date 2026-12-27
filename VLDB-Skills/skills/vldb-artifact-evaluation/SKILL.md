@@ -18,7 +18,7 @@ an independent rerun.
 | Situation | Obligation |
 |---|---|
 | EA&B paper | Required: release all data and software, submit to evaluation |
-| Regular research paper | Optional but strongly encouraged; badge on offer |
+| Regular research paper | Supplemental material (or a stated reason for its absence) is mandatory at submission; the Reproducibility Evaluation is optional but strongly encouraged |
 | Industrial paper with proprietary core | Availability of what can be shared; document the rest |
 | Vision paper | Rarely applicable |
 
@@ -71,7 +71,7 @@ Winning packages read like engineering products: one command to a first
 result, claims mapped to figures, failures anticipated. If the evaluation
 report will say "worked on the first try," you are in contention; if it says
 "worked after correspondence with the authors," you got the badge and lost the
-award. Current-cycle evaluation logistics and criteria wording: 待核实 on
+award. Read the current-cycle logistics and criteria on
 `vldb.org/pvldb/reproducibility` before packaging.
 
 ## Output format

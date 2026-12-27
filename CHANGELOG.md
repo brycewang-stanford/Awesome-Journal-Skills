@@ -11,8 +11,8 @@ project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Added
 
-- **Machine-readable venue rules for all 290 single-venue packs** (4212 rules, up from
-  163 packs and 2086 rules). The remaining 127 packs were re-verified on 2026-12-27, each
+- **Machine-readable venue rules for all 293 single-venue packs** (4400 rules, up from
+  163 packs and 2086 rules). The other packs were verified on 2026-12-27, each
   batch by one agent and then by a second one told to refute it. Where a publisher refuses
   automated reads, the source map says which archive snapshot or search rendering was
   used; 18 packs are only partly verified for that reason. The nine multi-venue bundles
@@ -26,6 +26,22 @@ project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   linked and dated.
 - **All 201 root journal cards checked** against the same evidence (127 corrections).
   Cards with a field that no official source confirmed keep their old check date.
+- **Open facts settled in 223 packs.** Of 1,608 items marked 待核实 or unverified, 204 are
+  still open; most of the rest were confirmed or are now recorded as "not stated on the
+  official page". 248 facts turned out to be wrong and were corrected; second agents, told
+  to refute each result, fixed another 222.
+- **Every file of the 293 single-venue packs read against the pack's own dated source map.**
+  About 1,700 statements in READMEs, skills, templates and examples disagreed with their
+  map and were corrected. Independent checkers then read every diff, repaired the edits
+  that were wrong and removed leftovers.
+- **Warnings about look-alike sites** in 29 files. Eleven covered journals, among them
+  《计算机研究与发展》, 《通信学报》, *Academy of Management Annals* and *PNAS*, have imitation
+  sites on public lists of hijacked journals.
+- **`blind_acknowledgments`**, an optional rule for venues whose official page lets part of
+  the acknowledgments stay in the anonymous file: funding lines without the institution
+  (as at 《统计研究》), or an AI-use disclosure. 16 packs set it, and `preflight.py` no longer
+  fails such a line there. The 24 benchmark runs on real papers give the same output as
+  before.
 - **`audit_repo.py`:** a check for SKILL.md frontmatter that a real YAML parser would
   reject.
 - **`cycle_audit.py`:** an `awaiting` state (last edition met, map re-read within 60 days,
@@ -44,6 +60,16 @@ project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   controls only. Details in `showcase/presubmission-benchmark/RESULTS.md`.
 - **18 conference packs moved to their newly published calls**, among them ACL, IJCAI, CCS
   and ICML 2027, whose deadlines fall in January 2027. ICML now charges a submission fee.
+- **OSF advice in 81 packs.** The Open Science Framework has taken no new projects since
+  2026-11-16, and existing ones become read-only after 2027-02-19
+  (https://www.cos.io/osf-changes). Advice to deposit data there now names repositories
+  that accept new deposits. Preregistration in OSF Registries continues and is unchanged.
+- **Short profiles agree with the depth pack of the same venue** (193 pairs compared).
+- **ICALP 2027 needs an AI methodology section in every paper.** Track A and Track B round 2
+  both close on 2027-02-10.
+- **`fetch_venue_topics.py --harvest` keeps the committed vocabulary** when a venue's title
+  list was cut short by an unread page. A full harvest was run and not adopted: on the
+  same gold set, R@10 from a bare title was 65.2% with it and 65.4% without.
 - **FT50 labels follow the April 2026 revision:** Academy of Management Annals, American
   Sociological Review and Psychological Science added; Human Relations, Journal of
   Business Ethics and Organization Studies removed.
@@ -64,7 +90,7 @@ project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   (*Journal of Fluid Mechanics* / *Journal of Financial Markets*, and the GEB and JAMS
   pairs), *Chem* and *Joule* share a publisher in parentheses, and six sport-science
   journals named each other in their descriptions. With more candidates to rank, R@10
-  from a bare title is 65.4% (was 65.7%).
+  from a bare title is 65.3% (was 65.7%).
 - **Thirteen Chinese journals were indexed as international**, so `match_venues.py --region
   china` skipped them: ten in computer science (《计算机学报》, 《软件学报》 and others),
   《财贸经济》, 《中国管理科学》 and 《系统工程学报》. `audit_repo.py` now requires the label for
@@ -88,6 +114,13 @@ project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - **Fees that change on 2027-01-01:** QJE introduces a submission fee (US$200 standard), JPE
   raises its fee (seen in search renderings only), and RFS ends its first-round waiver for
   invited dual submissions.
+- **The Stata templates could not be run as described.** The instructions in 137 copies led to
+  `code/stata/00_master.do`, while the master script looks for the files directly in
+  `code/`. The setup steps now match the script; no Stata command changed.
+- **Sixteen Chinese packs pointed to skills they do not contain**: the comments in their code
+  templates named the `er-*` skills of the 《经济研究》 pack. They now name the pack's own.
+- *Journal of Business & Economic Statistics* introduces a submission fee on 2027-01-06. The
+  amount could not be read.
 - 136 skills whose frontmatter was not valid YAML (an unquoted `: ` or a wrapped line).
 - 134 plugin descriptions that contradicted the re-verified source maps, such as JDE "no
   submission fee" (it is USD 50) and RAND's fee (US$200, not US$100).

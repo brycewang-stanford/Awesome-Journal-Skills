@@ -98,8 +98,9 @@ REJECT, reviews are thin/confused   -> often a routing casualty; check whether
                      blaming the idea.
 ```
 
-The 2027 call does not name outcome categories beyond accept and reject (whether
-shepherding is used is 待核实), and nothing is published yet for ISCA 2028.
+The 2027 call and guidelines name no outcome categories beyond accept and reject and do not
+mention shepherding; the guidelines say "There will be no target acceptance rate" (read
+2026-12-28). Nothing is published yet for ISCA 2028.
 
 ## Confidentiality and conduct
 

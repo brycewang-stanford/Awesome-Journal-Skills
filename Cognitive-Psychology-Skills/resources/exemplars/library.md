@@ -5,7 +5,7 @@
 > `sciencedirect.com` with DOI/PII under the `0010-0285` prefix), with year and volume(issue):pages.
 > Papers that could not be cleanly verified as _Cognitive Psychology_ — including ones often **confused**
 > with it (siblings such as _Cognition_, _Psychological Review_, _Journal of Experimental Psychology_,
-> _Science_) — were **omitted** and documented below. It is deliberately a short, clean list (5 verified)
+> _Science_) — were **omitted** and documented below. It is deliberately a short, clean list (3 verified)
 > rather than a long, uncertain one.
 >
 > **Sibling-confusion guard.** _Cognitive Psychology_ is **not** any of: _Cognition_ (Elsevier, broader

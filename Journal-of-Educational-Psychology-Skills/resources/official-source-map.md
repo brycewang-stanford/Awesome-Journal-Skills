@@ -2,17 +2,18 @@
 
 Primary and authoritative sources behind the Journal of Educational Psychology (JEP)-specific facts
 injected into this skill pack. Editors, fee, open-access charge, AI policy, and submission rules
-**re-verified 2026-12-27**, with the limits described next. Re-verify volatile items on the official page
+**re-verified 2026-12-27** and the archived guidelines again on **2026-12-28**, with the limits described next. Re-verify volatile items on the official page
 before relying on them.
 
-How each source was read on 2026-12-27:
+How each source was read on 2026-12-27 and 2026-12-28:
 
 - **JEP's own pages on apa.org** (home, submission guidelines, editorial board) answer automated reads with a
-  bot-check page, and the 2026 Internet Archive captures of them hold only that same check page. The newest
-  readable copy of the **full submission guidelines** is the archived journal page of **2025-02-17**
-  (https://web.archive.org/web/20250217130431/https://www.apa.org/pubs/journals/edu?tab=4). Every
-  journal-specific limit below comes from it. It predates the change of editor, so **re-open the live page
-  before upload**.
+  bot-check page. The newest readable copy of the **full submission guidelines** is the archived journal page
+  of **2026-02-04** (https://web.archive.org/web/20260204222357/https://www.apa.org/pubs/journals/edu?tab=4).
+  Every journal-specific limit below comes from it. It already sends manuscripts to Young-Suk Kim's office and
+  keeps the limits of the 2025-02-17 capture
+  (https://web.archive.org/web/20250217130431/https://www.apa.org/pubs/journals/edu?tab=4). The home page was
+  read in its 2026-12-23 capture. **Re-open the live page before upload**.
 - **APA-wide policy pages** (publishing policies, open access): Internet Archive captures of 2026-10-12 and
   2026-11-30, read in full.
 - **Editors:** search-engine renderings of APA's own pages, 2026-12-27, plus the Internet Archive capture of
@@ -23,12 +24,13 @@ How each source was read on 2026-12-27:
 Kendeou the prior one; APA lists Kim as **incoming (2027)** editor handling all new submissions in 2026, and
 Kendeou as outgoing. (2) JARS was described as required; the guidelines "encourage" authors to consult it.
 (3) The pack omitted the cover letter, the five-keyword limit, CRediT roles, Registered Reports, and the impact
-statement. (4) The open-access charge was unrecorded; APA lists USD 3,500.
+statement. (4) The open-access charge was unrecorded; APA lists USD 3,500. **Corrected on 2026-12-28:** the map
+said no 2026 capture of the guidelines was readable; the 2026-02-04 one is.
 
 ## Official journal & submission pages (APA)
 
 - **https://www.apa.org/pubs/journals/edu**
-  — Journal of Educational Psychology home and submission guidelines (APA; archive capture 2025-02-17).
+  — Journal of Educational Psychology home and submission guidelines (APA; archive capture 2026-02-04).
   Verifies:
   - **Purpose:** original, primary psychological research pertaining to education across all ages and
     educational levels; occasional exceptionally important meta-analyses; typically no reliability/validity
@@ -46,7 +48,8 @@ statement. (4) The open-access charge was unrecorded; APA lists USD 3,500.
     level. A subsection titled "Transparency and Openness" at the end of the Method section says whether and
     where data and materials are available, or that they are not; quantitative and simulation papers also cover
     analysis code. Articles must state whether or not any work was preregistered; preregistering is encouraged.
-  - **JARS:** authors are "encouraged to consult" the quantitative, qualitative, and mixed-methods standards.
+  - **JARS:** authors are "encouraged to consult" the quantitative, qualitative, and mixed-methods standards, and
+    the 21-word disclosure statement is encouraged.
   - **Open Science Badges** (Open Data, Protected Access, Open Materials, Preregistered, Preregistered+Analysis
     Plan): optional, with a signed disclosure form at submission.
   - **CRediT** roles for all authors are requested at initial submission.
@@ -106,14 +109,13 @@ statement. (4) The open-access charge was unrecorded; APA lists USD 3,500.
 
 ## Live-check / 需复核 items
 
-- **Word and abstract limits under the new editor**: 12,000 and 250 words are from the 2025-02-17 archive; an
-  incoming editor can change them. 需复核.
-- **JARS-REC as a JEP instruction**: recorded in the 2026-06 read; not mentioned in the 2025-02-17 archive text.
+- **Word and abstract limits under the new editor**: resolved 2026-12-28; 12,000 and 250 words stand in the
+  2026-02-04 archive, under Kim's office. Later changes to the live page were not checkable.
+- **JARS-REC as a JEP instruction**: recorded in the 2026-06 read; not mentioned in the 2025-02-17 or 2026-02-04 archive text.
   需复核.
 - **AI wording specific to JEP**: the journal page defers to APA's policy; whether JEP also wants AI output
   uploaded, as some APA journals do, was not checkable. 需复核.
-- **Impact factor**: the 2025-02-17 archive shows 5.6 (5-year 6.7); the 2026-06 note of about 6.4 (5-year about
-  7.5) came from third-party metrics. Confirm the current value. 需复核.
+- **Impact factor**: resolved 2026-12-28; the journal home page archived 2026-12-23 shows **6.4** (5-year 8.1).
 
 ## Machine-readable submission rules
 
@@ -125,17 +127,17 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
   "venue": "Journal of Educational Psychology",
   "verified": "2026-12-27",
   "rules": {
-    "review_mode": {"value": "double-blind", "source": "https://www.apa.org/pubs/journals/edu", "note": "'masked review for all submissions', author and reviewer identities; no grant numbers, IRB institutions or identifying repository links. From the guidelines as archived 2025-02-17 (live page unreadable)"},
-    "main_text_words_max": {"value": 12000, "soft": true, "source": "https://www.apa.org/pubs/journals/edu", "note": "'should generally not exceed'; excludes references, tables, figures and appendixes. Archived 2025-02-17, before the 2027 change of editor: re-check the live page"},
-    "abstract_words_max": {"value": 250, "source": "https://www.apa.org/pubs/journals/edu", "note": "on a separate page; archived 2025-02-17"},
-    "keywords_max": {"value": 5, "source": "https://www.apa.org/pubs/journals/edu", "note": "'up to five keywords or brief phrases'; archived 2025-02-17"},
-    "cover_letter": {"value": "required", "source": "https://www.apa.org/pubs/journals/edu", "note": "must carry the title and all authors' names and affiliations, and identify any masked references; archived 2025-02-17"},
-    "required_statements": {"value": ["data_availability"], "source": "https://www.apa.org/pubs/journals/edu", "note": "in a 'Transparency and Openness' subsection at the end of Method: data and materials availability (or that they are not available) and preregistration status; archived 2025-02-17"},
+    "review_mode": {"value": "double-blind", "source": "https://www.apa.org/pubs/journals/edu", "note": "'masked review for all submissions', author and reviewer identities; no grant numbers, IRB institutions or identifying repository links. From the guidelines as archived 2026-02-04 (live page unreadable)"},
+    "main_text_words_max": {"value": 12000, "soft": true, "source": "https://www.apa.org/pubs/journals/edu", "note": "'should generally not exceed'; excludes references, tables, figures and appendixes. Archived 2026-02-04, under the incoming editor's office: re-check the live page"},
+    "abstract_words_max": {"value": 250, "source": "https://www.apa.org/pubs/journals/edu", "note": "on a separate page; archived 2026-02-04"},
+    "keywords_max": {"value": 5, "source": "https://www.apa.org/pubs/journals/edu", "note": "'up to five keywords or brief phrases'; archived 2026-02-04"},
+    "cover_letter": {"value": "required", "source": "https://www.apa.org/pubs/journals/edu", "note": "must carry the title and all authors' names and affiliations, and identify any masked references; archived 2026-02-04"},
+    "required_statements": {"value": ["data_availability"], "source": "https://www.apa.org/pubs/journals/edu", "note": "in a 'Transparency and Openness' subsection at the end of Method: data and materials availability (or that they are not available) and preregistration status; archived 2026-02-04"},
     "conditional_statements": {"value": ["code_availability", "ai_use_disclosure"], "source": "https://www.apa.org/pubs/journals/resources/publishing-policies", "note": "AI: disclose in the manuscript and cite if generative AI was used in drafting, and disclose AI editing (APA policy). Code: for quantitative or simulation analyses, same subsection as data (journal guidelines, https://www.apa.org/pubs/journals/edu)"},
-    "separate_upload_statements": {"value": ["author_contributions", "conflict_of_interest", "funding", "ethics_approval"], "source": "https://www.apa.org/pubs/journals/resources/publishing-policies", "note": "CRediT roles are requested at submission; conflicts of interest and funder information belong in the author note, so keep them out of the masked manuscript. Ethics: a written statement or form certifying compliance with APA ethical standards, timing not stated (CRediT and ethics rules: https://www.apa.org/pubs/journals/edu, archived 2025-02-17)"},
+    "separate_upload_statements": {"value": ["author_contributions", "conflict_of_interest", "funding", "ethics_approval"], "source": "https://www.apa.org/pubs/journals/resources/publishing-policies", "note": "CRediT roles are requested at submission; conflicts of interest and funder information belong in the author note, so keep them out of the masked manuscript. Ethics: a written statement or form certifying compliance with APA ethical standards, timing not stated (CRediT and ethics rules: https://www.apa.org/pubs/journals/edu, archived 2026-02-04)"},
     "reference_style": {"value": "APA 7th edition", "source": "https://www.apa.org/pubs/journals/edu"},
-    "file_format": {"value": "Word (.docx), or LaTeX (.tex) zip with a PDF; double-spaced", "source": "https://www.apa.org/pubs/journals/edu", "note": "archived 2025-02-17"},
-    "data_code_policy": {"value": "TOP 'disclosure' level for empirical papers: state whether data, materials and analysis code are in a trusted repository, or not available; data kept available for at least 5 years after publication", "source": "https://www.apa.org/pubs/journals/edu", "note": "archived 2025-02-17"},
+    "file_format": {"value": "Word (.docx), or LaTeX (.tex) zip with a PDF; double-spaced", "source": "https://www.apa.org/pubs/journals/edu", "note": "archived 2026-02-04"},
+    "data_code_policy": {"value": "TOP 'disclosure' level for empirical papers: state whether data, materials and analysis code are in a trusted repository, or not available; data kept available for at least 5 years after publication", "source": "https://www.apa.org/pubs/journals/edu", "note": "archived 2026-02-04"},
     "portal": {"value": "Editorial Manager (https://www.editorialmanager.com/edu/)", "source": "https://www.editorialmanager.com/edu/"},
     "submission_fee": {"value": "none", "source": "https://www.apa.org/pubs/journals/resources/open-access", "note": "APA-wide statement: 'Submitting a manuscript for peer review is free of charge'"},
     "apc": {"value": "USD 3,500, only if optional open access is chosen; free to authors at Read and Publish institutions", "source": "https://www.apa.org/pubs/journals/resources/open-access", "note": "APA-wide page as archived 2026-11-30"},

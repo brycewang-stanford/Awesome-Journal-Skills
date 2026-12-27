@@ -26,8 +26,8 @@ advice, because CCS rules and dates are set per cycle.
   of interest must be declared by then.
 - Every author must acknowledge the submission terms by the full-paper deadline (CCS 2027); chase
   co-authors early.
-- Confirm the paper is not an SoK or survey: CCS 2026 and CCS 2027 do not accept them (route those to
-  IEEE S&P).
+- Confirm the paper is not an SoK or survey: CCS 2026 and CCS 2027 do not accept them (route an SoK to
+  IEEE S&P, which may reject surveys without new insight).
 - Apply the unaltered ACM `sigconf` two-column template. CCS 2027 sets a 12-page main-text
   limit excluding the bibliography, well-marked appendices, and supplementary material.
   Whitespace and margin tampering is forbidden and is a desk-reject trigger.
@@ -53,6 +53,9 @@ advice, because CCS rules and dates are set per cycle.
 - Respect the per-cycle submission cap (2027: at most 7 papers per author per cycle) and the
   one-cycle rule — a first-cycle reject cannot return the same year.
 - Confirm the work is not concurrently under review at another archival venue.
+- Check the sender of any CCS message before acting on it: the CCS 2026 site warned on August 24,
+  2026 of fraudulent messages impersonating ACM CCS and said to trust only official ACM email
+  addresses (read 2026-12-28).
 
 ## Blocking risks
 
@@ -77,7 +80,8 @@ advice, because CCS rules and dates are set per cycle.
 | Overlength 12-page body or template tampering | Desk reject | None after the deadline |
 | Identity leak in PDF or artifact link | Desk reject | None |
 | Ethics section missing for human-subjects/vuln work | Desk reject or major flag | Only before the deadline |
-| No Open Science appendix, or empty/changed artifact URL | Desk reject | None after the artifact deadline |
+| No Open Science appendix | Desk reject | None after the full-paper deadline (the PDF is fixed during the artifact grace period) |
+| Empty or changed artifact URL | Desk reject | None after the artifact deadline |
 | Clearly immature paper (unclear contribution, no adequate evaluation) | R0 rejection | Only before the deadline |
 | Vague threat model | Review-stage damage | Fixable in the writing pass |
 

@@ -82,7 +82,7 @@ For these, the "replication" object is often a **numerical example or calibratio
 | Submission fee | **Check the form.** Non-refundable USD 100 stated in the guidelines archived 2025-12-19; absent from the version archived 2026-06-08 |
 | Open access | Optional Open Choice APC GBP 3,090 / USD 4,590 / EUR 3,590 (checked 2026-12-27; set at acceptance, revised yearly) |
 | Abstract | 150-250 words |
-| Title page | JEL codes + 4-6 keywords + ORCID + Statements/Declarations |
+| Title page | JEL codes + 4-6 keywords + ORCID (if available) + Statements/Declarations |
 | Data policy | Springer Nature **Data Availability Statement** (repository deposit strongly encouraged; no mandatory code archive stated) |
 | Publisher | Springer Nature |
 

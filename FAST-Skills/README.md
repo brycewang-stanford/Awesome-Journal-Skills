@@ -16,7 +16,7 @@ Official basis re-checked on **2026-12-27**: the FAST '27 Call for Papers, Call 
 final-paper instructions, the FAST '28 *preliminary* Call for Papers, the FAST '26 double-blind
 guidance, the USENIX authorship policy, and the USENIX Test-of-Time and Best-Paper pages, all read
 directly on `usenix.org`; the full trail, including
-everything still marked 待核实, is in
+what is not yet published, is in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
 > Acronym-collision warning: "FAST" is reused by other communities (e.g. an IEEE/AST software-test
@@ -63,7 +63,7 @@ architecture venue:
 
 | Skill | What it does |
 | --- | --- |
-| [`fast-topic-selection`](skills/fast-topic-selection/SKILL.md) | Route between FAST and its siblings (OSDI, ATC, NSDI, EuroSys, HotStorage, MSST, DATE/SYSTOR, ACM TOS) using storage-contribution shape, the storage-lesson test, and the two-deadline calendar. |
+| [`fast-topic-selection`](skills/fast-topic-selection/SKILL.md) | Route between FAST and its siblings (OSDI, ATC, NSDI, EuroSys, HotStorage, MSST, SYSTOR, ACM TOS) using storage-contribution shape, the storage-lesson test, and the two-deadline calendar. |
 | [`fast-workflow`](skills/fast-workflow/SKILL.md) | Run the two-deadline year backward from the chosen Spring/Fall cutoff, through double-blind submission, author response, shepherding or one-shot revision, artifact evaluation, and the open-access camera-ready. |
 | [`fast-writing-style`](skills/fast-writing-style/SKILL.md) | Build the storage-systems skeleton: the storage problem on the first page, a design/mechanism narrative, an evaluation that answers "what does this cost on real devices?", and USENIX page discipline. |
 | [`fast-related-work`](skills/fast-related-work/SKILL.md) | Cover the storage literature lanes (FAST/OSDI/ATC/EuroSys/HotStorage/MSST/TOS), write delta-first positioning, and keep self-citations double-blind. |
@@ -80,9 +80,9 @@ architecture venue:
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Sources with URLs and access dates; verified FAST '26-'28 facts; machine-readable rules; the explicit 待核实 list. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Sources with URLs and access dates; verified FAST '26-'28 facts; machine-readable rules; the recheck list. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces plus cross-check sources for when the gateway blocks a direct fetch, and author-side verification passes. |
-| [`resources/exemplars/library.md`](resources/exemplars/library.md) | Five archival-verified FAST papers across five storage-contribution shapes — Test-of-Time and Best-Paper honorees — with self-check questions. |
+| [`resources/exemplars/library.md`](resources/exemplars/library.md) | Five archival-verified FAST papers across five storage-contribution shapes — including Test-of-Time and Best-Paper honorees — with self-check questions. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional key-value-on-SSD study's abstract and introduction rebuilt to the FAST arc, before → after. |
 | [`resources/code/README.md`](resources/code/README.md) | Adapter to the shared replication-package tooling, plus the storage-specific checks the generic kit cannot make. |
 
@@ -166,8 +166,8 @@ distinguishable:
    map (e.g., the two deadlines, the 12/6-page limit, the one-shot-revision rule, the three USENIX
    badges).
 2. **Reported facts** — read only via secondary renderings and labeled as such.
-3. **Unverifiable-at-check-time items** — explicitly marked 待核实 (e.g., the FAST '28 PC and AEC
-   rosters, its Call for Artifacts, and its final-paper page limit).
+3. **Unpublished items** — listed in the source map for rechecking (not published as of 2026-12-27:
+   the FAST '28 PC and AEC rosters, its Call for Artifacts, and its final-paper page limit).
 
 If any statement presents class 2 or 3 material in class 1 voice, treat it as a bug and fix it
 against the live official pages.

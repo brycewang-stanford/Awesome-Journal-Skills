@@ -22,7 +22,9 @@ We submit our manuscript, **"[Declarative title],"** for consideration as an **[
 
 The trial was **prospectively registered** ([registry] number, [NCT...]); the **protocol and statistical analysis plan** are included. The reporting follows **[CONSORT / STROBE / PRISMA]**, and the completed checklist and **participant flow diagram** are provided.
 
-The manuscript is original, has not been published, and is not under consideration elsewhere. All authors meet **ICMJE authorship criteria** and have approved the submission; **ICMJE disclosure forms** are provided, and competing interests are [none / as disclosed]. The **role of the funding source** is described in the manuscript, and a **data-sharing statement** is included. [Optional: this work was presented in part at [meeting, date].]
+The manuscript is original, has not been published, and is not under consideration elsewhere. All authors meet **ICMJE authorship criteria** and have approved the submission; competing interests are [none / as disclosed], and every author will file the **ICMJE disclosure form** when NEJM requests it. The **role of the funding source** is described in the manuscript, and a **data-sharing statement** is included. [Optional: this work was presented in part at [meeting, date].]
+
+[If AI-assisted technologies were used: name them and say what they produced; the manuscript carries the same description. Otherwise delete.]
 
 Thank you for considering our work.
 

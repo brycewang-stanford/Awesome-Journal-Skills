@@ -7,7 +7,7 @@ description: Use as the entry point for any American Journal of Sociology (AJS) 
 
 The orchestrator for an AJS submission. Figure out the stage and the **piece type**, then send the
 user to the matching skill. AJS is the discipline's **oldest** journal — generalist sociology with a
-premium on **theoretical ambition** and a distinctive **student-run, double-blind** review run out of
+premium on **theoretical ambition** and a **double-blind** review with **student-run reviewer assignment**, run out of
 the University of Chicago Department of Sociology. The router's first job is to make sure the paper is
 **in dialogue with current sociology** (AJS "prejects" papers that are not).
 
@@ -27,7 +27,8 @@ the University of Chicago Department of Sociology. The router's first job is to 
 | Reviewing a book | **Book review** (usually invited) | `ajs-writing-style` (out of scope for the article pipeline) |
 
 > AJS has a long **Comment-and-Reply tradition**: a focused critique of a published finding can be a
-> contribution in its own right. Live-check current Comment length/eligibility in `ajs-submission`.
+> contribution in its own right. Printing a comment and reply is at AJS's discretion (Ethics Policy), and no
+> Comment length or eligibility rule was found on 2026-12-28; ask the editorial office first.
 
 ## Routing map (stage → skill)
 

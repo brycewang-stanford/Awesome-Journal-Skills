@@ -24,8 +24,15 @@ description: Use when anticipating how a Psychological Review manuscript will be
 - Reviewers are drawn from the **modeling/theory tradition** you enter — typically proponents or
   critics of the rival models you must beat. Positioning honestly (`psychrev-literature-positioning`)
   matters precisely because the rivals' authors may review you.
-- The editor (currently **Elena L. Grigorenko, PhD**, editor since 2022; web-verified 2026-06-22, re-verify before relying) makes the call,
-  weighing whether the theoretical contribution is genuine and general.
+- The editor makes the call. **Elena L. Grigorenko, PhD** (term 2022–2027) takes new manuscripts through
+  December 31, 2026; **from January 1, 2027 new manuscripts go to the incoming editor, Timothy Pleskac, PhD**
+  (Indiana University; [APA appointments page](https://www.apa.org/pubs/journals/resources/new-journal-editors),
+  checked 2026-12-28). The editor's decision rests on weighing whether the theoretical contribution is genuine and general.
+- **Reviewer identities stay hidden** unless a reviewer signs the review, and APA typically uses two to three
+  reviewers ([APA peer-review page](https://www.apa.org/pubs/journals/resources/peer-review), 2026-12-28;
+  an APA-wide statement, not in this journal's own guidelines).
+- The journal's [About page](https://www.apa.org/pubs/journals/rev/about) lists a 79.8% rejection rate and 48 days on
+  average to first decision (snapshot of 2026-10-12; year not stated).
 
 ## Article types (confirm current list on the author page)
 

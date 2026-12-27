@@ -18,8 +18,10 @@ deadline, cap, or policy.
 - S&P 2027 Call for Papers: https://sp2027.ieee-security.org/cfpapers.html
 - S&P 2027 home / identity: https://sp2027.ieee-security.org/
 - S&P 2027 Cycle 1 deadlines: https://cycle1.sp2027.ieee-security.org/deadlines
+- S&P 2027 Cycle 2 deadlines: https://cycle2.sp2027.ieee-security.org/deadlines
+- S&P 2027 Call for Artifacts: https://sp2027.ieee-security.org/cfartifacts.html
 - S&P 2026 CFP (decision set, ethics wording, compsoc): https://sp2026.ieee-security.org/cfpapers.html
-- S&P 2026 artifact evaluation: https://sp2026.ieee-security.org/cfartifacts.html
+- S&P 2026 artifact evaluation (previous edition): https://sp2026.ieee-security.org/cfartifacts.html
   and https://sp2026.ieee-security.org/artifact_instructions.html
 - IEEE TC on Security and Privacy index: https://www.ieee-security.org/TC/SP-Index.html
 - Awards / Test of Time lineage: https://www.ieee-security.org/TC/Awards.html

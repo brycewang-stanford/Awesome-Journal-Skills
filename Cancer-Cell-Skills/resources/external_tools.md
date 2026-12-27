@@ -70,13 +70,13 @@ Cell Press requires that newly generated large datasets be deposited in a recogn
 - Image integrity: keep unprocessed raw blots / micrographs; avoid splicing without clear delineation; apply linear adjustments uniformly across the whole image
 - Western blot: show full-length / uncropped blots in supplement; molecular-weight markers visible
 - Reference management: Zotero, EndNote, Mendeley, Paperpile
-- Manuscript prep: Word or LaTeX; figures as high-resolution TIFF/EPS/PDF per Cell Press specs
+- Manuscript prep: Word or LaTeX; figures as separate high-resolution TIFF or PDF files per Cell Press specs
 
 ## 6. Submission Logistics
 
 - Submission portal: Cell Press / Editorial Manager-style system linked from the Cancer Cell author page (verify current URL)
-- Presubmission inquiry: Cell Press allows an editorial presubmission inquiry to gauge fit before full submission
-- File formats: manuscript (DOC/DOCX or PDF), figures (TIFF/EPS/PDF), supplemental items, Key Resources Table
+- Presubmission inquiry: Cancer Cell accepts them by e-mail (title, abstract, why the paper is significant and broadly interesting); stated reply time 2–5 business days
+- File formats: manuscript (DOC/DOCX or PDF), figures (TIFF or PDF), supplemental items, Key Resources Table
 - ORCID: register and link author ORCIDs
 
 ## 7. Good-Practice Notes

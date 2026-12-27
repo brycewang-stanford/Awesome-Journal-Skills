@@ -3,9 +3,9 @@
 Access date: 2026-07-09
 
 Open these after reopening the current ICDM edition's pages. ICDM rules are re-set every year by
-a new committee, and 2026 introduced two new tracks (Applied, Blue Sky), so a link that worked
-last edition may point at a different regime this one. Note the gateway 403 on the host domain
-(see `official-source-map.md`): if a direct fetch fails, open the page in a browser.
+a new committee, and 2026 introduced a new Applied Track, so a link that worked
+last edition may point at a different regime this one. The host domain returned 403 on
+2026-07-09 but has answered direct fetches since 2026-11-24 (see `official-source-map.md`); if a fetch fails, open the page in a browser.
 
 ## Official workflow
 

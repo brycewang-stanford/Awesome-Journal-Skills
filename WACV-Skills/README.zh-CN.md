@@ -8,13 +8,13 @@ track**、决定进入 **两轮投稿中的哪一轮**、构建面向真实约�
 完成 **Revise and Resubmit** 修改稿及其 **一页 rebuttal**，并最终发表在 CVF open access 与
 IEEE Xplore。
 
-官方依据核验日期：**2026-12-27**（直接读取）。已核验 WACV 2027 Call for Papers、Author
+官方依据核验日期：**2026-12-27**，未决条目 **2026-12-28**（直接读取）。已核验 WACV 2027 Call for Papers、Author
 Guidelines、作者模板、Dates、Reviewer 与 Area Chair Guidelines、注册、场馆与报告页面，以及 WACV
 2026 作者指南。IEEE Computer Society 征稿、CVF open access 与 IEEE Xplore 记录、dblp 以及
-`@wacv_official` 分轮统计上次核验为 2026-07-09。完整链路（含所有仍标注
-待核实 的条目）见 [`resources/official-source-map.md`](resources/official-source-map.md)。
+`@wacv_official` 分轮统计上次核验为 2026-07-09。完整链路（含每届须复查的
+条目）见 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
-**周期状态（2026-12-27）：** WACV 2027（2027 年 1 月 4-8 日，佛罗里达州 Hilton Orlando Lake Buena
+**周期状态（2026-12-28）：** WACV 2027（2027 年 1 月 4-8 日，佛罗里达州 Hilton Orlando Lake Buena
 Vista）是最新已公布的征稿。两轮投稿均已出结果，camera-ready 已截止。WACV 2028 的日期与规则尚未公布，
 因此下文均为 2027 规则，而非下一届规则。
 
@@ -60,7 +60,7 @@ Vista）是最新已公布的征稿。两轮投稿均已出结果，camera-ready
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 17 个官方来源及访问日期、已核验的两轮与格式事实、访问方式说明，以及明确的 待核实 清单。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 17 个官方来源及访问日期、已核验的两轮与格式事实、访问方式说明，以及每届须复查的条目。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 官方入口（两个 OpenReview 轮次 group）与五个作者侧核验流程。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 跨 Applications 与 Algorithms track 的元数据核验 WACV 论文（GeoDiffuser、Re-Evaluating LiDAR Scene Flow），并附姐妹会误引防护。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 一个虚构 applications-track 首页面向两轮审稿人的 before → after 重写。 |
@@ -119,9 +119,9 @@ WACV 的承重差异在于 **两轮 Revise-and-Resubmit 审稿**：多数论文�
 
 1. **已核验事实** —— 可追溯到 source map 中的编号来源（两轮模型及其三种 Round 1 结果、2027 日期与 track、
    8 页含图表上限、双盲 OpenReview 规则、WACV 2025 Round 1 统计、CVF/IEEE 双重发表）。
-2. **据报事实** —— 一致的二手或单一第一方来源，并标注为此类（混合录用率区间、除已核验的 GeoDiffuser 外的最佳论文认定）。
-3. **核验时不可确证条目** —— 明确标注 待核实（camera-ready 是否多给一页、camera-ready 详细步骤，
-   以及 WACV 2028 的一切信息）。
+2. **据报事实** —— 一致的二手或单一第一方来源，并标注为此类（混合录用率区间、最佳论文认定，包括 GeoDiffuser 的 Best Student Paper）。
+3. **官网未说明或尚未公布的条目** —— 在 source map 中如实列出（官网未提 camera-ready 加页，也未给出
+   camera-ready 详细步骤；WACV 2028 尚无任何信息）。
 
 若某 skill 把第 2/3 类当作第 1 类陈述，应视为 bug，并对照官方页面修正。
 

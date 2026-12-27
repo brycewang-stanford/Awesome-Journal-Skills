@@ -22,8 +22,8 @@ result that needs a proof." Strong topics live in the journal's stochastic-analy
    provable pricing or hedging characterization.
 2. **New structural results** — existence/uniqueness, FTAP-type equivalences, duality,
    verification theorems for control/BSDE problems.
-3. **New methods** — a transform, free-boundary, mean-field, or stochastic-control technique
-   that solves a previously open financial-modelling problem.
+3. **New methods** — a transform, free-boundary, mean-field, stochastic-control, or novel statistical or
+   computational technique (with its analysis) that solves a previously open financial-modelling problem.
 4. **New mathematical objects with financial meaning** — risk measures, time-consistency
    notions, arbitrage concepts with rigorous representation theorems.
 
@@ -31,10 +31,11 @@ result that needs a proof." Strong topics live in the journal's stochastic-analy
 
 - **Routine computation on financial data** with no supporting rigorous analysis — explicitly
   not considered by the journal.
-- A purely empirical/econometric finance result (better fit for an empirical finance journal).
+- A paper whose main contribution is empirical results derived with standard approaches — also
+  explicitly not considered (better fit for an empirical finance journal).
 - An incremental special case of a known theorem with no new technique or insight.
-- A model proposed without proofs of its formal properties (the paper must be self-contained,
-  proofs included).
+- A model proposed without proofs of its formal properties (the journal asks for a
+  mathematically rigorous style; include the proofs).
 
 ## Active-frontier scan (hedged)
 

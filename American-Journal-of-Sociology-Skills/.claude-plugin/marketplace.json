@@ -15,7 +15,7 @@
       "name": "ajs-skills",
       "version": "1.2.0",
       "source": "./",
-      "description": "Twelve-skill bundle covering the American Journal of Sociology (AJS) manuscript lifecycle — UChicago Press house style, double-blind student-run review, the $30 submission fee, the Comment-and-Reply tradition, and AJS's strength in social theory and comparative-historical sociology.",
+      "description": "Twelve-skill bundle covering the American Journal of Sociology (AJS) manuscript lifecycle — UChicago Press house style, double-blind review with student-run reviewer assignment, the $30 submission fee, the Comment-and-Reply tradition, and AJS's strength in social theory and comparative-historical sociology.",
       "author": {
         "name": "Bryce Wang",
         "email": "brycew6m@stanford.edu"

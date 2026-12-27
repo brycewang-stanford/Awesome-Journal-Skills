@@ -16,7 +16,7 @@ description: Use when positioning a Journal of Monetary Economics (JME) manuscri
 
 JME draws on overlapping macro literatures: **monetary-policy transmission** (the interest-rate, credit, and risk-taking channels), **New Keynesian / DSGE** modeling, **financial intermediation and frictions** (Bernanke–Gertler–Gilchrist-style accelerators, Gertler–Kiyotaki banking), **business cycles and growth**, **fiscal–monetary interactions**, and **expectations / information** (rational, sticky, and behavioral). With **single anonymized review** (referees know who you are) and a **minimum of two reviewers**, you should assume your referees are specialists in exactly the strand you extend — so cite the immediate frontier precisely and do not paper over the closest competitor.
 
-Because JME enforces a **40-page** limit on accepted papers, the literature discussion must be lean: place the contribution in two or three sentences, not a multi-page tour. Journal titles in the reference list are **spelled out in full** (not abbreviated), references are **author-date**, and the reference list sits **after appendices but before tables and figures** — so positioning lives in the prose, not in a long bibliography.
+Because JME enforces a **40-page** limit on accepted papers, the literature discussion must be lean: place the contribution in two or three sentences, not a multi-page tour. References are **author-date** — so positioning lives in the prose, not in a long bibliography.
 
 ## Positioning moves
 
@@ -30,7 +30,7 @@ Because JME enforces a **40-page** limit on accepted papers, the literature disc
 - [ ] The 2-3 closest papers named, with the marginal contribution stated in one sentence each
 - [ ] Empirical and theoretical contributions separated
 - [ ] The "already known" objection pre-empted
-- [ ] References are author-date, journal titles spelled out in full
+- [ ] References are author-date and consistent
 - [ ] No standalone survey; positioning is lean enough for the 40-page cap
 
 

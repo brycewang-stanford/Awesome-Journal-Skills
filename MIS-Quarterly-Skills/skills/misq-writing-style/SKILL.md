@@ -1,6 +1,6 @@
 ---
 name: misq-writing-style
-description: Use when polishing the prose of a MIS Quarterly manuscript — front-loading the IS contribution, writing for an interdisciplinary IS audience that spans four traditions, applying APA 7th / MISQ Style Guide conventions (including MISQ's lead-with-the-information in-text citation style, heading format, and 5–10 keywords), and keeping the manuscript inside its page limit. Late-stage polish; do not invoke while the contribution is unsettled.
+description: Use when polishing the prose of a MIS Quarterly manuscript — front-loading the IS contribution, writing for an interdisciplinary IS audience that spans four traditions, applying APA 7th / MISQ submission guidelines conventions (including MISQ's lead-with-the-information in-text citation style, heading format, and 5–10 keywords), and keeping the manuscript inside its page limit. Late-stage polish; do not invoke while the contribution is unsettled.
 ---
 
 # Writing Style (misq-writing-style)
@@ -8,7 +8,7 @@ description: Use when polishing the prose of a MIS Quarterly manuscript — fron
 ## When to trigger
 
 - Prose is jargon-heavy, passive, or buries the IS contribution
-- Citations/headings do not match APA 7th or the MISQ Style Guide
+- Citations/headings do not match APA 7th or the MISQ submission guidelines
 - The manuscript exceeds the category page limit
 - You are finalizing the first page (title, abstract, keywords)
 
@@ -16,11 +16,11 @@ description: Use when polishing the prose of a MIS Quarterly manuscript — fron
 
 MISQ readers come from all four traditions — behavioral, design science, economics, and organizational. A behavioral reader may not share an econometrician's vocabulary, and vice versa. Define tradition-specific terms on first use, state the IT artifact and the contribution in plain language up front, and avoid in-group jargon that only one subfield will parse. Front-load the argument: by the end of the introduction the reader should know the IS phenomenon, the artifact's role, the approach, and the contribution.
 
-## Apply the MISQ Style Guide and APA 7th
+## Apply the MISQ submission guidelines and APA 7th
 
 - **Citations/references:** APA 7th edition. Note the MISQ convention that **in-text citations lead with the cited information, not the author name** — e.g., "... the best team in the nation (Smith & Jones, 1997)" rather than "Smith and Jones (1997) found...". Reconcile your reference manager's output to this.
 - **Headings:** major heads bold, all caps, centered; subheads in title case.
-- **First page:** title, abstract, and **5–10 specific keywords**. (The exact abstract word cap is 待核实; keep the abstract tight and concrete.)
+- **First page:** title, abstract, and **5–10 specific keywords**. (The guidelines and the Word template state no abstract word cap, read 2026-12-28; keep the abstract tight and concrete.)
 - **File:** prepared with the MISQ Word or LaTeX manuscript template per the submission guidelines (Times New Roman 12pt, double-spaced).
 
 ## Respect the page limit while editing

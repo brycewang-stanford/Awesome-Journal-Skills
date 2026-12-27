@@ -3,12 +3,14 @@
 Access date: 2026-06-01 (organizers/fee facts re-verified 2026-06-22). Call for papers, Main
 Track Handbook (page/file limits, double-blind rules, checklist, author LLM policy, rebuttal
 mechanics), Paper Checklist guide, Dates page, home page, committees and Future Meetings
-**re-verified 2026-11-24** against the live neurips.cc pages (direct fetch).
+**re-verified 2026-11-24** against the live neurips.cc pages (direct fetch). The Call for papers,
+Main Track Handbook, Future Meetings, Pricing and author-registration pages were read **2026-12-28**
+(direct fetch).
 
-**Edition status, checked 2026-11-24.** `neurips.cc/Conferences/2027` (and its
+**Edition status, checked 2026-12-28.** `neurips.cc/Conferences/2027` (and its
 `/CallForPapers` path) still returns 404, and the Future Meetings page lists the following
 year only as `2027 -- Europe` (then `2028 -- Western United States`), with no city, dates or
-call. **NeurIPS 2026 remains the latest published, not-yet-met edition**: the Fortieth
+call. **NeurIPS 2026 remains the latest published edition**, and it has met: the Fortieth
 conference, **Sydney (main site, ICC Sydney), December 6-12, 2026**, with satellite meetings in
 **Atlanta (Georgia World Congress Center) and Paris (Palais des Congrès), December 9-13, 2026**.
 Its author-facing cycle is closed — abstracts May 4, 2026, full papers May 6, 2026, reviews
@@ -32,7 +34,9 @@ handbook before giving submission-ready advice.
 | 6 | https://neurips.cc/Conferences/2026/Committees | NeurIPS 2026 organizing committee: General Chairs Hsuan-Tien Lin (National Taiwan University) and Razvan Pascanu (Google DeepMind, Mila); Senior Program Chair Finale Doshi-Velez (Harvard); Program Chairs Jenna Wiens (University of Michigan), David Rolnick (McGill, Mila), Nika Haghtalab (UC Berkeley) and Marc Deisenroth (Google DeepMind); Atlanta satellite chairs Mark Riedl and Irfan Essa; Paris satellite chairs led by Olivier Cappé. Roles are appointed per edition by the NeurIPS Foundation and rotate yearly. Re-read 2026-11-24. | 2026-06-22; re-read 2026-11-24 |
 | 7 | https://neurips.cc/Conferences/2026 | NeurIPS 2026 home page: Sydney (main) December 6-12, 2026; Atlanta and Paris satellites December 9-13, 2026; paper locations assigned after a presentation-site preference form. | 2026-11-24 |
 | 8 | https://neurips.cc/Conferences/2026/Dates | Reviews released July 22, 2026; author-reviewer-AC discussion July 27 - August 3, 2026; author notification September 24, 2026; presentation-site preference form September 30, 2026; camera-ready November 6, 2026 (AoE). | 2026-11-24 |
-| 9 | https://neurips.cc/Conferences/FutureMeetings | `2026 -- Sydney Austraila Dec 6th - 12th + 2 Satellite Meetings`; `2027 -- Europe`; `2028 -- Western United States` (no 2027 city, dates or call). | 2026-11-24 |
+| 9 | https://neurips.cc/Conferences/FutureMeetings | `2026 -- Sydney Austraila Dec 6th - 12th + 2 Satellite Meetings`; `2027 -- Europe`; `2028 -- Western United States` (no 2027 city, dates or call). | 2026-12-28 |
+| 10 | https://neurips.cc/Conferences/2026/Pricing | NeurIPS 2026 registration: categories full-time student, academic and industrial, plus a virtual-only pass; the page shows fee amounts only through an interactive calculator, so none is in its text; early pricing ended October 30, 2026 (AoE), refund cutoff November 4, 2026 (AoE); guest banquet ticket $100; Paris is sold on its own site. | 2026-12-28 |
+| 11 | https://neurips.cc/Conferences/2026/CallForEvaluationsDatasets | 2026 Evaluations & Datasets track: double-blind review is now the default; authors whose dataset cannot be fully anonymized select single-blind on the submission form; dataset authors include a Croissant metadata file (core and Responsible AI fields) with the OpenReview submission. | 2026-12-28 |
 
 ## Verified 2026 facts used in skills (re-verified 2026-11-24)
 
@@ -83,13 +87,14 @@ handbook before giving submission-ready advice.
 - Track boundaries among main track, Evaluations & Datasets, Position Papers, Reproducibility/MLRC,
   Journal-to-Conference, competitions, workshops, and other special tracks.
 
-## 待核实 / UNVERIFIED (as of 2026-11-24)
+## Recheck each cycle (current state read 2026-12-28)
 
 - **The next edition's call.** The 2027 edition is listed only as "Europe" on the Future Meetings
   page (source 9); no city, dates, deadlines, page limits or policies are published. Do not
   project the 2026 rules onto it until its CFP appears.
-- **Abstract word limit**: none stated in the CFP or Main Track Handbook.
-- **Registration fees** for the 2026 sites (a Pricing page exists per site; not re-read here).
+- **Abstract word limit**: the 2026 CFP and Main Track Handbook state none.
+- **Registration fees**: the 2026 Pricing page prints no amount per category; it computes them in an
+  interactive calculator that was not run (source 10). Read the amount there for the author's category.
 
 ## Machine-readable submission rules
 
@@ -100,7 +105,7 @@ python3 tools/venue_rules.py --check fails if the two disagree.
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "NeurIPS 2026",
-  "verified": "2026-11-24",
+  "verified": "2026-12-28",
   "rules": {
     "main_text_pages_max": {"value": 9, "source": "https://neurips.cc/Conferences/2026/MainTrackHandbook", "note": "NeurIPS 2026 main track (latest published edition): nine content pages including figures and tables; references, optional technical appendices and the paper checklist do not count; one extra content page at camera-ready"},
     "page_limit_includes_references": {"value": false, "source": "https://neurips.cc/Conferences/2026/MainTrackHandbook"},
@@ -114,7 +119,7 @@ python3 tools/venue_rules.py --check fails if the two disagree.
     "preprint_policy": {"value": "non-anonymous preprints allowed (use the style's preprint option, do not say 'under review at NeurIPS'); aggressive advertising may violate double-blind", "source": "https://neurips.cc/Conferences/2026/MainTrackHandbook"},
     "llm_policy": {"value": "describe LLM/agent use in the experimental setup when it is an important, original or non-standard part of the method; editing, grammar and basic code help need no documentation; authors responsible for all content; LLMs/agents cannot be authors", "source": "https://neurips.cc/Conferences/2026/MainTrackHandbook"},
     "data_code_policy": {"value": "code/data encouraged in the anonymized supplement during review; de-anonymized links expected for accepted papers", "source": "https://neurips.cc/Conferences/2026/MainTrackHandbook"},
-    "abstract_words_max": {"value": null, "note": "not stated on the official pages as of 2026-11-24"}
+    "abstract_words_max": {"value": null, "note": "not stated on the official pages as of 2026-12-28"}
   }
 }
 ```

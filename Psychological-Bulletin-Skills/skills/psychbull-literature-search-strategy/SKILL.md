@@ -99,4 +99,4 @@ way under this skill's rules:
 ## Supplementary resources
 
 - [`../../resources/external_tools.md`](../../resources/external_tools.md) — databases, screening managers (Covidence/Rayyan), PRISMA-S
-- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — PRISMA requirement for systematic reviews
+- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — JARS/MARS requirement, with PRISMA 2020 as an accepted replacement

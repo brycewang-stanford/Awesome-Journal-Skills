@@ -9,7 +9,7 @@ Run this audit before uploading to the ICSME EasyChair site. ICSME research pape
 conference papers that publish in **IEEE Xplore**, judged in a **single double-anonymous round**.
 Every number below was read from the ICSME 2027 research-papers call on 2026-11-23 by direct load
 of the `conf.researchr.org` page (see `resources/official-source-map.md`); treat them as a one-cycle
-snapshot and reopen the live call first. The 2027 EasyChair link was still "TBD" on that date.
+snapshot and reopen the live call first. The 2027 EasyChair link was still "TBD" on 2026-12-28.
 
 ## The abstract-then-paper two-step
 
@@ -37,7 +37,8 @@ match and can strand the submission if you miss the abstract cutoff.
 
 ## Double-anonymous sweep
 
-ICSME runs **double-anonymous** review: author identity must be hidden from reviewers. Because
+ICSME runs **double-anonymous** review: author identity must be hidden from reviewers. The
+submission title must differ from any arXiv preprint, and must not be used publicly during review. Because
 maintenance/evolution papers lean on named subject systems, mined repositories, and tools, the
 leak surface is wide:
 

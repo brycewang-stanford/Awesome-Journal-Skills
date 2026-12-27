@@ -84,7 +84,7 @@ A manuscript arrives with strong results but a 138-word abstract, firm-only clus
 ## Re-entry points after a decision
 
 - Desk reject → jfqa-topic-selection or jfqa-contribution-framing, depending on whether fit or framing failed.
-- Reject after review, planning a substantially modified return → rebuild through the full chain and add the prior-rejection disclosure at jfqa-submission.
+- Reject after review, planning a return as a substantially new paper → rebuild through the full chain and add the prior-rejection disclosure at jfqa-submission.
 - R&R → jfqa-rebuttal, looping back into jfqa-identification-strategy or jfqa-data-analysis for each evidentiary demand.
 
 ## What can run in parallel

@@ -101,7 +101,7 @@ institution, a self-citation phrased in the first person, a cluster path in a si
 Only **non-destructive** anonymization is required: a system name may stay if reviewers need it.
 arXiv posting is allowed, preferably far from the deadline and without wide announcement.
 **Exception:** the **Operational Systems Track** may reveal the deploying organization or the
-deployed system where needed — confirm which track's rules apply before scrubbing.
+deployed system where needed, but its submissions stay anonymous — confirm which track's rules apply before scrubbing.
 
 ## Desk-risk triage
 
@@ -112,7 +112,7 @@ deployed system where needed — confirm which track's rules apply before scrubb
 | No senior co-author nominated as reviewer (and not exempt) | Named rejection ground | Nominate one before the deadline |
 | AI/LLM use not disclosed in the Methods section | Policy violation | Add the disclosure |
 | Two-column or non-acmsmall template | Named desk-reject ground | Recompile in single-column acmsmall |
-| Identity leak in PDF, plots, or code (non-Operational track) | Anonymity violation | Re-anonymize and re-host; scrub PDF metadata |
+| Identity leak in PDF, plots, or code (Operational track: the deployer's or system's name is allowed) | Anonymity violation | Re-anonymize and re-host; scrub PDF metadata |
 | Abstract not registered by the earlier date | No submission slot exists | Nothing fixes this post-AoE — calendar it now |
 | Wrong track selected | Poor reviewer match | Fix at registration; a second track only if truly interdisciplinary |
 | Same paper under review elsewhere (incl. a paper still in the SIGMETRICS process) | Simultaneous-submission violation | Withdraw one |

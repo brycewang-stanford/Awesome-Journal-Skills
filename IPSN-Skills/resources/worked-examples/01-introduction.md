@@ -125,7 +125,7 @@ Mapped to the skill checklists:
   re-route (`ipsn-topic-selection`); and it is aimed at IPSN's successor, SenSys, at CPS-IoT Week.
 - **Artifact by default** — firmware, quantized model, labeled recordings, and the power-measurement
   harness are in an anonymized artifact, matching the double-blind expectation and targeting the
-  Best Research Artifact Award (`ipsn-reproducibility`, `ipsn-artifact-evaluation`).
+  ACM badges SenSys offers (`ipsn-reproducibility`, `ipsn-artifact-evaluation`).
 
 > Next: see [`../exemplars/library.md`](../exemplars/library.md) for **real, web-verified IPSN
 > papers** across the IP track, the SPOTS track, and real deployments, and

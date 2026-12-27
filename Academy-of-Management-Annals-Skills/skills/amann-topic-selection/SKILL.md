@@ -56,7 +56,7 @@ An Annals review is organized by a **problem with the field**, not a topic label
 ## Anti-patterns
 
 - "No comprehensive review of X exists" as the *sole* justification — absence is not importance or integrability
-- Reviewing your own research program under a neutral-sounding title (self-promotion; review referees punish this)
+- Reviewing your own research program under a neutral-sounding title (self-promotion; the editors punish this)
 - Picking a domain so new the review freezes a moving target
 - A scope so broad it becomes an inventory; a scope so narrow it is a field-journal review
 - Mistaking a *topic* (a label) for an *animating problem* (what is wrong with how the field is organized)

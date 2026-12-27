@@ -49,7 +49,7 @@ SF's constraints differ from a subfield journal, a methods journal, and from its
 | Transparency          | **Data availability statement required**; deposit where ethically feasible    | A required statement, not an editor-run replication check        |
 
 Volatile specifics (editor and term, exact caps, fee/APC, abstract length, data policy) change — items
-not directly confirmed are marked **待核实** in
+not directly confirmed are marked **需复核** in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 **Verify on the official journal page.**
 
@@ -147,7 +147,7 @@ papers loop theory ↔ design ↔ analysis several times and then spend real eff
 ### Resources
 
 - [`resources/external_tools.md`](resources/external_tools.md) — sociology data sources (GSS / PSID / IPUMS / LIS / Add Health / V-Dem) + R / Stata / Python and CAQDAS/QCA tooling
-- [`resources/official-source-map.md`](resources/official-source-map.md) — official Oxford Academic / UNC URLs behind every fact, with 待核实 markers on unverified items
+- [`resources/official-source-map.md`](resources/official-source-map.md) — official Oxford Academic / UNC URLs behind every fact, with 需复核 markers on unverified items
 
 ---
 
@@ -155,7 +155,7 @@ papers loop theory ↔ design ↔ analysis several times and then spend real eff
 
 - It does not write a submittable manuscript for you
 - It does not simulate any specific editor's or reviewer's taste
-- It does not assert volatile metadata (current editor and term, exact caps, fee/APC, abstract length, data policy) — verify on the official page; unverified items are marked 待核实
+- It does not assert volatile metadata (current editor and term, exact caps, fee/APC, abstract length, data policy) — verify on the official page; unverified items are marked 需复核
 - It does not decide whether your question is of broad social-science significance — that is the researcher's call
 
 ---

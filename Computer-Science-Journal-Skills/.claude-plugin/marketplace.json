@@ -15,7 +15,7 @@
       "name": "csj-skills",
       "version": "1.2.0",
       "source": "./",
-      "description": "面向《计算机科学》(Computer Science, JSJKX) 的 12 个投稿技能，覆盖计算机全学科中文综合期刊的选题、栏目/专题、写作体例、实验、单盲审稿与修回、录用定稿，事实经 jsjkx.com 与 CNKI/CCF 目录双源核实。",
+      "description": "面向《计算机科学》(Computer Science, JSJKX) 的 12 个投稿技能，覆盖计算机全学科中文综合期刊的选题、栏目/专题、写作体例、实验、单盲审稿与修回、录用定稿，事实于官网 jsjkx.com 直接核对，并参照 CCF 分级目录。",
       "author": {
         "name": "Bryce Wang",
         "email": "brycew6m@stanford.edu"

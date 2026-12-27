@@ -65,7 +65,7 @@ Use this to locate yourself in the AFA pipeline and to know what must be true be
 
 ## What this router will not do (calibration anchors)
 - It will **not** adjudicate identification or factor-model choices — those belong to the specialized skills; the router only sequences them.
-- It assumes the JF-specific mechanics stay constant across the project: the 60-page body limit, the bundled-in-PDF Internet Appendix, the AFA portal fee, and the Data Editor's code check. If any of these appear to have changed, confirm against the journal's current author guidelines before relying on the sequence.
+- It assumes the JF-specific mechanics stay constant across the project: the 60-page limit (internal appendices, references, figures and tables included), the bundled-in-PDF Internet Appendix, the AFA portal fee, and the Data Editor's code check. If any of these appear to have changed, confirm against the journal's current author guidelines before relying on the sequence.
 
 ## Anti-patterns
 

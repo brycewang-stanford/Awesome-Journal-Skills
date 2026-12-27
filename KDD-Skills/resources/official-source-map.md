@@ -2,9 +2,10 @@
 
 Access date: 2026-07-08 (KDD 2026 pages); 2026-11-23 (KDD 2027 Cycle 1 pages). All KDD 2027
 track CFPs, the FAQ, the artifact-badging call and the organizing committee were
-**re-verified 2026-12-27** by direct fetch, when the Cycle 2 calls were found posted.
+**re-verified 2026-12-27** by direct fetch, when the Cycle 2 calls were found posted. The home page,
+FAQ, badging call, track calls and OpenReview public records were read again **2026-12-28**.
 
-**Edition status, checked 2026-12-27.** The live edition is **KDD 2027**: August 1-5, 2027,
+**Edition status, checked 2026-12-28.** The live edition is **KDD 2027**: August 1-5, 2027,
 San Jose McEnery Convention Center, San Jose, USA. **The Second Cycle (Cycle 2) call is open
 and is the one an author asking today needs.** All four tracks (Research, Applied Data
 Science, Datasets and Benchmarks, AI for Sciences) print the same Cycle 2 dates, end-of-day
@@ -47,7 +48,8 @@ allows them) and were read directly; each track page carries both a "Second Cycl
 "First Cycle" tab, so check which one you are reading. The homepage's "OpenReview Data Leak"
 link (source 6) still returned HTTP 404. The OpenReview group pages load by script, so on
 2026-12-27 the Cycle 2 groups and submission forms were read from OpenReview's own public API
-(source 7d), without login.
+(source 7d), without login. On **2026-12-28** `www.acm.org` refused the request (HTTP 403), so the ACM
+APC waiver policy was read in a Wayback Machine snapshot of 2026-11-11 (source 14).
 
 ## Primary official sources
 
@@ -58,7 +60,7 @@ link (source 6) still returned HTTP 404. The OpenReview group pages load by scri
 | 3 | https://kdd2027.kdd.org/applied-data-science-ads-track-call-for-papers/ | ADS Track. **Cycle 2:** same dates; group `KDD.org/2027/Applied_Data_Science_Track_Cycle_2`; **single-blind** (names and affiliations must be listed, or desk rejection); `\documentclass[sigconf,review]{acmart}`; same page budget; mandatory quantification of post-launch performance or desk rejection, with limited exceptions for blocked or impractical deployments; at most 5 submissions per author per cycle; same Resubmit and withdrawal rules as Research. | 2026-12-27 (direct fetch) |
 | 4 | https://kdd2027.kdd.org/datasets-and-benchmarks-track-call-for-papers/ | Datasets and Benchmarks Track. **Cycle 2:** same dates; group `KDD.org/2027/Datasets_and_Benchmarks_Track_Cycle_2`; single-blind (`\documentclass[sigconf,review]{acmart}`); same page budget; at most 2 submissions per author per cycle; **code and data must be available for review at submission** and public on acceptance; rebuttal is **one response per paper** addressing all reviewers; papers rejected in this track's last cycle ineligible. The only generative-AI disclosure it states is the reviewers'. | 2026-12-27 (direct fetch) |
 | 5 | https://kdd2027.kdd.org/ai4sciences-track-call-for-papers/ | AI for Sciences Track. **Cycle 2:** same dates; group `KDD.org/2027/AI4Sciences_Track_Cycle_2`; single-blind (PDFs without author information desk-rejected); **8-page full papers only** ("Starting in this cycle"); at most 4 submissions per author per cycle; required "Limitations and Ethical Considerations" section inside the content pages; no Resubmit decisions, and a paper rejected from this track in the previous cycle is barred from it for 12 months. Cycle 1 (closed) also took 2-page extended abstracts and required a "Generative AI Usage" section; the Cycle 2 call states neither. | 2026-12-27 (direct fetch) |
-| 6 | https://kdd2027.kdd.org/openreview-data-leak/ | Linked from the KDD 2027 homepage as "OpenReview Data Leak"; the target returned **HTTP 404** again on 2026-12-27, so its content is unknown (see 待核实). | 2026-12-27 (404) |
+| 6 | https://kdd2027.kdd.org/openreview-data-leak/ | Linked from the KDD 2027 homepage as "OpenReview Data Leak"; the target returned **HTTP 404** again on 2026-12-28, so its content is unknown (see 待核实). | 2026-12-28 (404) |
 | 7 | https://kdd2027.kdd.org/acm-kdd-2027-organizing-committee/ | KDD 2027 organizing committee: General Chairs Qi He (Microsoft), Yu Liu (Google), George Karypis (University of Minnesota / NTT DATA AIVista); Research Track PCs James Caverlee (Texas A&M), Xiangliang Zhang (Notre Dame), Jingrui He (UIUC), Matteo Riondato (Amherst College); ADS Track PCs Faisal Farooq (Pinterest), Romer Rosales (YouTube), Dawn Woodard (LinkedIn), Jaewon Yang (Pinterest); Datasets and Benchmarks PCs Yan Liu (USC), Evgeniy Gabrilovich (Microsoft), Sayan Ranu (Indian Institute of Technology); AI for Science PCs Carl Yang (Emory), Yuan Fang (Singapore Management University), Leman Akoglu (CMU); **Blue Sky Ideas PCs** Evangelos Papalexakis (UC Riverside) and Nitesh Chawla (Notre Dame), email "to be announced". The Cycle 2 CFPs sign off with partly different per-cycle chairs (Research: Caverlee, He, Riondato; ADS: Woodard, Rosales, Yang; D&B: Ranu, Gabrilovich, K. Selcuk Candan; AI4Sciences: Fang, Jessie Li, Carl Yang), so use the CFP's list and email for a Cycle 2 question. | 2026-12-27 (direct fetch) |
 | 7a | https://kdd2027.kdd.org/frequently-asked-questions/ | Resubmission FAQ: only Resubmit papers from Cycle 1 may return in Cycle 2; a Cycle 1 **Reject**, or a withdrawal after reviews were released, faces a **one-year waiting period**; a different track is possible only where the reason was misfit with the original track; Resubmit standing holds only in the same track and the immediately following cycle; the "Summary of Changes" page goes first and changes may not be marked elsewhere in the PDF; the author list of a Resubmit paper may change; reviews from other conferences may not be attached; Cycle 1 acceptance rates (Research 19%, 43% for resubmissions; ADS 20%, 52% for resubmissions); no virtual presentation. The page still calls the cycles "August" and "February" and leaves the Cycle 2 notification date "to be confirmed"; the dated Cycle 2 calls are newer and control. | 2026-12-27 (direct fetch) |
 | 7b | https://kdd2027.kdd.org/call-for-artifact-badging/ | "Artifacts Available" badge for accepted papers of all main tracks: submit with the camera-ready version; Cycle 1 accepted papers by January 4, 2027 (AoE), no Cycle 2 day printed; artifact in an archival repository with a DOI; the DOI goes in a "Resource Availability" statement placed after `\maketitle` and before the Introduction. | 2026-12-27 (direct fetch) |
@@ -70,6 +72,7 @@ link (source 6) still returned HTTP 404. The OpenReview group pages load by scri
 | 11 | https://kdd2026.kdd.org/applied-data-science-ads-track-call-for-papers/ | History: KDD 2026 ADS Track post-launch-quantification desk-reject rule. | 2026-07-08 |
 | 12 | https://openreview.net/group?id=KDD.org/2026/Research_Track_Cycle_2 and https://openreview.net/group?id=KDD.org/2026/ADS_Track_Cycle_2 | History: KDD 2026 second-cycle OpenReview venue groups (the "2026 Cycle 2" that 2027 Cycle 1 Resubmit papers came from). | 2026-07-08 |
 | 13 | https://dl.acm.org/doi/proceedings/10.1145/3770854 | ACM Digital Library proceedings record "Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining" — KDD proceedings are published by ACM in the Digital Library. | 2026-07-08 |
+| 14 | https://www.acm.org/publications/policies/policy-on-discretionary-open-access-apc-waivers (read as http://web.archive.org/web/20261111061204/https://www.acm.org/publications/policies/policy-on-discretionary-open-access-apc-waivers) | ACM policy on discretionary open-access APC waivers: geographic waivers are automatic; financial-hardship waivers are requested by the corresponding author in the eRights system after acceptance and decided by the sponsoring SIG or conference leadership. | 2026-12-28 (Wayback snapshot of 2026-11-11; the live page returns HTTP 403) |
 
 ## Verified KDD 2027 facts used in skills (re-verified 2026-12-27)
 
@@ -106,7 +109,9 @@ link (source 6) still returned HTTP 404. The OpenReview group pages load by scri
 - Research Track format: single PDF, English, double-column ACM template, recommended
   `\documentclass[sigconf,anonymous,review]{acmart}`; **up to 8 content pages** as the main
   paper, then references and an optional appendix with **no page limit** (reviewers need not
-  read past page 8); format violations are desk-rejected (source 2). The single-blind tracks
+  read past page 8); format violations are desk-rejected (source 2). Despite double-blind review, the
+  call lets authors "explicitly refer in the paper to organizations that provided datasets, hosted
+  experiments, or deployed solutions and tools" (source 2, read 2026-12-28). The single-blind tracks
   use `\documentclass[sigconf,review]{acmart}` (sources 3-5).
 - Accepted papers in every track get **12 pages total, of which up to 9 are content pages**,
   with references plus appendix capped at **3 pages** (sources 2-5).
@@ -160,6 +165,15 @@ link (source 6) still returned HTTP 404. The OpenReview group pages load by scri
   subsidized APC of USD 500 for ACM/SIG members and USD 750 for non-members** (29% off list)
   is printed in the Cycle 1 calls for "all conferences scheduled for 2027"; the Cycle 2 calls
   do not repeat the amounts (sources 2-5, 13).
+- **APC waivers (ACM policy, source 14):** geographic waivers are automatic. A financial-hardship
+  waiver must show genuine inability to pay; being a student or unaffiliated is not enough. Papers with
+  a co-author from a for-profit company are not eligible, and authors at ACM Open Tier 1-5 institutions
+  are unlikely to get one.
+- **Supplementary upload:** the Cycle 2 abstract-stage forms take one PDF of at most 50 MB and show no
+  supplementary-material field (source 7d, read 2026-12-28). Appendices go in that PDF; the full-paper
+  stage was not yet shown.
+- **Rebuttal length:** the Cycle 2 calls state no character or word limit (read 2026-12-28). The
+  OpenReview rebuttal form is not public before March 2027.
 - KDD 2027 chairs are listed in source 7. Chairs rotate per edition.
 
 ## KDD 2026 (history, verified 2026-07-08)
@@ -171,10 +185,16 @@ link (source 6) still returned HTTP 404. The OpenReview group pages load by scri
   generative-AI disclosure in the submission form, and ACM announced a temporary 2026 APC
   subsidy of 65%. These are superseded by the 2027 facts above (sources 8-12).
 
-## 待核实 — could not be verified live on 2026-12-27
+## 待核实 — no official source could be read (2026-12-28)
 
-- **Blue Sky track**: named in the Cycle 2 calls and staffed on the committee page, but no
-  call, page limit or deadline is posted. Do not reuse KDD 2026's.
+- **The "OpenReview Data Leak" notice** (source 6): linked from the homepage, but the page returned
+  404 on 2026-11-23, 2026-12-27 and 2026-12-28. Do not tell authors what it says.
+
+## Recheck this cycle (official pages read 2026-12-28)
+
+- **Blue Sky track**: named in the Cycle 2 calls and staffed on the committee page; OpenReview now has
+  a group `KDD.org/2027/Blue_Sky_Ideas_Track` (https://api2.openreview.net/groups?parent=KDD.org/2027),
+  but no call, page limit, deadline or form is posted. Do not reuse KDD 2026's.
 - **OpenReview, still open:** the AI for Sciences Cycle 2 submission form was not posted; the
   full-paper stage (January 25) is not yet shown on any form; and why the ADS form closes eight
   hours after AoE is unexplained. Forms can change, so reread yours before submitting.
@@ -182,11 +202,9 @@ link (source 6) still returned HTTP 404. The OpenReview group pages load by scri
   2027 (AoE) for artifacts, "at the same time as" the camera-ready. Cycle 1 authors must take
   the camera-ready day from their acceptance email.
 - **Cycle 2 artifact-badge day**: the badging call prints none beyond "with the camera-ready".
-- **The "OpenReview Data Leak" notice** (source 6): linked from the homepage but 404. Do not
-  tell authors what it says.
-- **Registration fee amounts and deadline**, and the APC waiver criteria (the CFP says waivers
-  are rare but gives no criteria).
-- The official publication date ("confirmed at a later stage").
+- **Registration fee amounts and deadline**: not posted. The registration menu item has no page and the
+  FAQ prints the deadline as "[exact date to be confirmed], 2027" (source 7a).
+- The official publication date: the calls say it will be "confirmed at a later stage".
 - **Reproducibility checklist**: none is mentioned in the 2027 calls.
 - KDD-specific TAPS instructions: e-rights then TAPS source upload is the standard ACM
   proceedings pipeline, but no KDD 2027 camera-ready page was found.
@@ -207,7 +225,7 @@ python3 tools/venue_rules.py --check fails if the two disagree.
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "KDD 2027 (Research Track, Cycle 2)",
-  "verified": "2026-12-27",
+  "verified": "2026-12-28",
   "rules": {
     "main_text_pages_max": {"value": 8, "source": "https://kdd2027.kdd.org/research-track-call-for-papers/", "note": "KDD 2027 Cycle 2 Research Track, up to 8 content pages (a Resubmit paper adds a one-page summary of changes in front, not counted); references and optional appendix follow with no page limit. ADS, Datasets and Benchmarks and AI for Sciences full papers also use 8 content pages; camera-ready is up to 9 content within 12 total"},
     "page_limit_includes_references": {"value": false, "source": "https://kdd2027.kdd.org/research-track-call-for-papers/"},

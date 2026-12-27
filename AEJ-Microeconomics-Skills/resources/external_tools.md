@@ -62,7 +62,7 @@ current access terms before use; verify volatile process specifics on the offici
 | Submission portal | ScholarOne Manuscripts (mc.manuscriptcentral.com/aej-micro); anonymized PDF under 10 MB + separate title-page PDF |
 | Review | Submissions must be **author-anonymized** (AEA three-year RCT of author-anonymized review, launched fall 2026); the editorial-policy page still describes single-blind review |
 | Abstract | **≤100 words** required |
-| JEL codes | Customary per AEA practice (not stated as a rule on the current pages); route the paper to the right co-editor |
+| JEL codes | Customary per AEA practice (not stated as a rule on the current pages); they signal the field, but the pages do not say they route the paper |
 | Length | Strongly recommended ≤45 pages at ≥12-point, 1.5 spacing, 1-inch margins, incl. references and in-paper appendices |
 | Submission fee | Member $200/$100/$0 (high/middle/low income); nonmember $300/$200/$0; 50% refund if rejected without review (volatile — confirm) |
 | Publication fee | $15 per typeset page at proofs (papers first submitted on or after Feb 1, 2024) |

@@ -1,6 +1,6 @@
 # External Tools - CVPR
 
-Access date: 2026-07-08 (CVPR 2027 links added and checked 2026-11-24)
+Access date: 2026-07-08 (CVPR 2027 links added 2026-11-24, pages re-read 2026-12-27)
 
 Official surfaces for CVPR work, plus the author-side verification passes to run against
 them. CVPR policy is re-set by each edition's Program Chairs; the 2027 links below are
@@ -14,6 +14,7 @@ the live edition, the 2026 links the most recent completed cycle.
 - CVPR 2027 Dates and Deadlines: https://cvpr.thecvf.com/Conferences/2027/Dates
 - CVPR 2027 Reviewer Guidelines: https://cvpr.thecvf.com/Conferences/2027/ReviewerGuidelines
 - CVPR 2027 Organizers: https://cvpr.thecvf.com/Conferences/2027/Organizers
+- CVPR 2027 Registration: https://cvpr.thecvf.com/Conferences/2027/Pricing2
 - OpenReview group (2027): https://openreview.net/group?id=thecvf.com/CVPR/2027/Conference
 - CVPR 2026 Call for Papers: https://cvpr.thecvf.com/Conferences/2026/CallForPapers
 - CVPR 2026 Author Guidelines: https://cvpr.thecvf.com/Conferences/2026/AuthorGuidelines
@@ -29,7 +30,7 @@ the live edition, the 2026 links the most recent completed cycle.
 
 Note: at build time (2026-07-08) `cvpr.thecvf.com` and `openaccess.thecvf.com` were not
 directly fetchable (HTTP 403 at the gateway) and contents were confirmed via search
-renderings and cross-sources; the CVPR 2027 pages were fetched directly on 2026-11-24 —
+renderings and cross-sources; the CVPR 2027 pages were fetched directly on 2026-12-27 —
 see the access-method note in [`official-source-map.md`](official-source-map.md).
 
 ## Author-side verification passes

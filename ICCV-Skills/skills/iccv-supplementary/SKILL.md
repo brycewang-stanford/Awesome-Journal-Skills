@@ -111,15 +111,16 @@ and no page of the paper.
 3. Videos that only play in one player — test the archive on a machine that
    never touched your toolchain.
 4. A 300 MB gallery where 30 MB of curated depth would review better — size
-   limits for 2025 were not verifiable and 2027's are not published (待核实), so design
-   for a strict cap.
+   limits: the 2025 Author Guidelines mention one without its value and 2027's is not
+   published (read 2026-12-28), so design for a strict cap.
 5. Third-party assets carrying their authors' watermarks into your anonymous
    archive.
 
 ## Reverify each cycle
 
 - The March 18, 2027 AoE date on the live Dates page.
-- Size caps and permitted formats (待核实 for 2027, and even for 2025).
+- Size caps and permitted formats (not published for 2027; value not stated in the 2025 Author
+  Guidelines, read 2026-12-28).
 - Any change to the do-not-cite-your-repo wording.
 
 ## Output format

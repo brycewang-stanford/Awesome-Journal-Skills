@@ -72,7 +72,7 @@ is the **theoretical move**, not the method. A heuristic, not an editorial rule.
 
 ## Worked micro-example: from effect to mechanism (illustrative)
 
-A computational study finds local-news outlets covering a wildfire used **more thematic than episodic
+A computational study finds local-news outlets covering a wildfire used **more episodic than thematic
 framing** — descriptive as a bare finding. Lifted to a JoC argument: **outlet resource constraints**
 drive a shift toward episodic framing under breaking-news pressure (mechanism), observable as a
 within-outlet move in an event's first 48 hours (implication), holding for **under-staffed local

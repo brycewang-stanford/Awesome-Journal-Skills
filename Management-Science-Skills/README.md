@@ -129,7 +129,7 @@ mgsci-rebuttal
 - **Editor-in-Chief:** Christoph H. Loch, term **Jan 1, 2024 – Dec 31, 2026** (no successor announced as of the 2026-11-23 check — confirm the masthead after January 2027).
 - **Portal:** ScholarOne Manuscripts at **mc.manuscriptcentral.com/mnsc**; seven-step upload.
 - **Abstract:** ≤ **250 words**; **3–5 keywords**.
-- **Style:** **author-year** in-text citations (e.g., Norman 1977); 11-pt, 1-inch margins; PDF preferred.
+- **Style:** **author-year** in-text citations (e.g., Norman 1977); 11-pt, 1-inch margins; PDF upload.
 - **Length:** no formal initial limit; invited revisions ≤ **47 pages double-spaced** or **32 pages 1.5-spaced**, online appendix excluded.
 - **Fee:** **$79** per original submission (effective Aug 1, 2025); INFORMS-member, low-/lower-middle-income-economy, and honor-based waivers.
 - **Transparency:** **Code and Data Disclosure Policy** (effective June 1, 2019; revised April 20, 2026); authors provide an **AsCollected** project-page URL at submission, and accepted numerical/computational papers provide data, programs, and details sufficient to permit replication before production.

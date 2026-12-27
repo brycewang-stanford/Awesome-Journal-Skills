@@ -32,8 +32,8 @@ contribution to the field's traditions and must arrive properly blinded.
    acceptance-to-online-publication time of 69 days (snapshot of 2025-11-18). The editors' ASA annual report
    for 2025 gives different figures on its own definitions: 14.5% acceptance, 9.9 weeks from submission to
    decision, and 66% of new submissions sent out for review. Treat these as planning signals, not promises.
-5. **Decision pattern.** Outcomes are **reject**, **revise and resubmit**, or **accept** (accept usually
-   after revision). An R&R is an opportunity, not a promise.
+5. **Decision pattern.** Outcomes are **reject**, **revise and resubmit**, or **accept** (outright or
+   subject to minor changes, usually after revision). An R&R is an opportunity, not a promise.
 6. **Data sharing is not a review criterion.** SPQ encourages sharing but **willingness to share data has
    no impact on acceptance** (see `spq-data-and-transparency`) — don't expect credit or penalty for it.
 

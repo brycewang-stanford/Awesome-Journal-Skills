@@ -32,7 +32,7 @@ conference-committee page rather than carrying a name forward.
 - Venue fit: choose main track, a special track, or a different AI venue. The 2027 CFP lists
   no Survey Track.
 - Evidence lock: freeze contribution, experiments, proofs, datasets, reproducibility story,
-  supplement, and resubmission package.
+  supplement, and any resubmission package the form asks for.
 - Abstract deadline: register a real title, brief abstract, authors, contact details, and
   keywords. Placeholder abstracts are unsafe.
 - Author-information deadline: ensure every coauthor has confirmed authorship, ORCID status,
@@ -56,7 +56,7 @@ deadline. Track what each milestone blocks.
 | --- | --- | --- |
 | Abstract registration | Real title, abstract, authors, keywords | No paper slot exists; placeholder is unsafe |
 | Author-information close | Every coauthor confirmed, ORCID/profile set | Author set locks; cannot add authors later |
-| Full-paper upload | Anonymous PDF, supplement, resubmission file | All review-stage evidence is fixed here |
+| Full-paper upload | Anonymous PDF, supplement, resubmission file if the form asks | All review-stage evidence is fixed here |
 | PPI/payment checkpoint | Fee handled where applicable | Paper may be ineligible |
 | Phase 1 | Contribution legible to a broad PC | Summary reject before any response |
 | Camera-ready | Acceptance, registration, copyright | Publication and presentation blocked |

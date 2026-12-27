@@ -9,8 +9,8 @@ USENIX Security gives authors two distinct speaking moments, and they obey diffe
 rules: the mid-review response to reviewers, and the post-decision exchange with a
 shepherd. This skill covers both. Mechanics shift per cycle — the '25 model was
 documented in detail on the reviewing-model page; the '27 CFP confirms a one-week
-rebuttal period per cycle (Nov 5–12, 2026; Apr 8–15, 2027) but not its length or
-format — so confirm the current instructions in HotCRP before drafting.
+rebuttal period per cycle (Nov 5–12, 2026; Apr 8–15, 2027) but states no length or
+format (read 2026-12-28) — so confirm the current instructions in HotCRP before drafting.
 
 ## Where the response sits in the pipeline
 
@@ -36,7 +36,7 @@ review as a compliance demand, not an opinion to debate.
 |---|---|---|
 | Threat model unrealistic | Reviewer rejects the attacker capabilities | Defend with deployment evidence, or narrow the claim explicitly |
 | Ethics gap / disclosure question | Compliance flag, possibly chair-visible | Answer completely; state disclosure timeline and vendor contact status |
-| Evaluation missing an adaptive attacker | Defense papers' most common kill | Present the adaptive experiment if it exists; commit precisely if it fits shepherding scope |
+| Evaluation missing an adaptive attacker | Defense papers' most common kill | Present the adaptive experiment if it exists; if not, narrow the claim and state the limitation, since shepherding covers text changes, not new experiments |
 | Overlap with concurrent work | Cycle collision, common with two cycles/year | Date the overlap, differentiate mechanism and evidence |
 | "Measurement may be artifact of vantage point" | Methodology doubt | Show cross-vantage or cross-time consistency numbers |
 
@@ -64,7 +64,7 @@ does not offset an unanswered disclosure question.
 
 [R1.4] "no adaptive attacker"
   Facts: new experiment, gradient-aware evader, detection drops 94%→81% (table below).
-  Change offered: add as Sec 6.4 (~0.5 page); fits shepherding scope.
+  Change offered: write it up as Sec 6.4 (~0.5 page); experiment already done.
 ```
 
 ## After the decision: shepherd mode
@@ -76,7 +76,8 @@ change enthusiasm. Working rules:
 
 1. Convert the decision letter into a change matrix (request → edit → location) and
    send it to the shepherd before editing, so scope is agreed once.
-2. Deliver inside the two-week window; the shepherd's sign-off is the acceptance.
+2. Deliver inside the shepherding window (about 12 days in '27); the shepherd's sign-off
+   is the acceptance.
 3. Do not smuggle in new results the committee never reviewed; flag anything beyond
    the requested list explicitly and let the shepherd rule on it.
 4. Track every edit against the camera-ready deadline for your cycle — shepherding
@@ -84,8 +85,8 @@ change enthusiasm. Working rules:
 
 ## Reverify each cycle
 
-- The rebuttal's length and format (HotCRP field vs PDF) — '27 confirms the periods,
-  not the format (待核实).
+- The rebuttal's length and format (HotCRP field vs PDF) — the '27 call confirms the
+  periods and states no format (read 2026-12-28).
 - The shepherding window length and whether "Accepted on Shepherd Approval" remains
   the intermediate outcome.
 - Any word/character limit on responses.

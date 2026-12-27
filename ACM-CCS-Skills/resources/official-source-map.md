@@ -1,7 +1,8 @@
 # Official Source Map - ACM CCS
 
 Access date: 2026-07-08. CCS 2027 call for papers, home page, news log, organizing committee,
-HotCRP site and call-for-papers repository **re-verified 2026-12-27** (direct fetch). The
+HotCRP site and call-for-papers repository **re-verified 2026-12-27** (direct fetch); call, news log and
+HotCRP sites **re-verified 2026-12-28**. The
 CCS 2026 rows were last read on 2026-11-24 and are kept as labelled history.
 
 **Edition status, checked 2026-12-27.** The live edition is **CCS 2027**, the 34th ACM Conference
@@ -50,7 +51,11 @@ artifacts, the ACM `sigconf` template, and the SIGSAC pages before giving submis
 | Generative AI | All use disclosed; substantive use in a "Generative AI Usage" section | AI help **with writing needs no disclosure**; AI used in the research itself is described in the methods section |
 | Withdrawal | Prohibited before the final decision | Only in exceptional circumstances, with documented justification and Program Chair approval |
 | Final version length | Not stated | **At most 15 pages in total**, bibliography and appendices included |
-| APC | USD 250 ACM/SIG members, 350 non-members (2026 subsidized rate) | An APC may apply outside ACM Open institutions; **no 2027 amount published** |
+| APC | USD 250 ACM/SIG members, 350 non-members (2026 subsidized rate) | An APC may apply outside ACM Open institutions; the CCS call gives no amount. ACM's subsidized 2027 rate is **USD 500 / 750**, as quoted by another ACM conference (row 13) |
+
+**Impersonation warning.** The CCS 2026 home page (https://www.sigsac.org/ccs/CCS2026/, entry of August 24, 2026,
+read 2026-12-28) reports "fraudulent messages impersonating ACM CCS" and asks authors to check that
+CCS-related messages come from an official ACM email address.
 
 ## Access method note
 
@@ -80,8 +85,9 @@ separate files, so a plain fetch of the home page alone shows only "Coming Soon"
 | 8 | https://www.sigsac.org/ccs/CCS2026/ | CCS 2026 home: The World Forum, The Hague, Netherlands, November 15-19, 2026. | 2026-11-24 |
 | 9 | https://www.sigsac.org/ccs/CCS2026/call-for/call-for-artifacts.html | CCS 2026 artifact evaluation: optional, after acceptance, single blind; badges Artifacts Available, Artifacts Evaluated - Functional, Artifacts Evaluated - Reusable, Results Reproduced on the first page; Cycle 1 registration June 12 / submission June 19 / decisions July 29 / appendix August 5, 2026; Cycle 2 registration September 11 / submission September 18 / decisions October 28 / appendix November 7, 2026. | 2026-11-24 |
 | 10 | https://www.sigsac.org/ccs/CCS2026/organization/organizing-committee.html | CCS 2026 General Chairs Georgios Smaragdakis and Kaitai Liang; Program Chairs Véronique Cortier and Zhiqiang Lin. | 2026-11-24 |
-| 11 | https://www.sigsac.org/award/tta.html | SIGSAC CCS Test-of-Time Award lineage for exemplars. | 2026-07-08 |
+| 11 | https://www.sigsac.org/ccs/CCS_awards/ccs-tta.html | CCS Test-of-Time Award winners 2012-2025, for the exemplars (Control-Flow Integrity 2015, Shacham 2017, Android Permissions Demystified 2021, Path ORAM 2023). The older page `sigsac.org/award/tta.html` stops at 2015. | 2026-12-28 |
 | 12 | https://dl.acm.org/conference/ccs | ACM Digital Library CCS proceedings; publisher of accepted papers. | 2026-07-08 |
+| 13 | https://2027.eurosys.org/cfp.html | EuroSys 2027 call (another ACM conference), quoting an ACM Council decision: subsidized 2027 APC of USD 500 for ACM/SIG members and USD 750 for non-members, ending after 2027. `acm.org` answered 403, so ACM's own page was not read. | 2026-12-28 |
 
 CCS 2026 calendar (closed, AoE). Cycle A: abstract Jan 7, full paper Jan 14, early reject
 Feb 20, rebuttal Mar 17-20, notification Apr 9, minor-revision approval June 5, camera-ready
@@ -154,16 +160,21 @@ camera-ready Sept 13, 2026.
 - **Open access.** Accepted papers are open access in the ACM Digital Library. Authors from
   institutions outside ACM Open may need to pay an APC unless they qualify for a waiver.
 
-## Still cycle-volatile / 待核实
+## Not stated or not yet published (read 2026-12-28; recheck each cycle)
 
-- Whether the posted CCS 2027 call changes again (see "How final is the call?").
-- The submission links: no HotCRP URL in the call; the second-cycle site was not found on
-  2026-12-27.
-- The 2027 APC amount: not published yet. The 2026 rate (USD 250 / 350) must not be quoted as 2027.
-- Rebuttal length and format limits, and the closing hour of the rebuttal: not stated. That papers
-  rejected in R0 or R1 do not get a rebuttal is inferred from the calendar, not stated in the call.
-- The CCS 2027 call for artifacts, its dates and badge set: not published yet.
-- CCS 2027 registration pricing.
+- **Final call:** the news log still says "The finalized CFP will be updated shortly", so the posted
+  call may change again (see "How final is the call?").
+- **Submission links:** the call gives no HotCRP URL. `ccs2027a.hotcrp.com` says "Submissions are
+  currently closed"; `ccs2027b.hotcrp.com` answered 404.
+- **2027 APC amount:** the CCS call does not state one. The EuroSys 2027 call quotes ACM's subsidized
+  2027 rate as USD 500 (ACM/SIG members) and 750 (non-members) (row 13). Do not quote the 2026 rate
+  (USD 250 / 350) for 2027.
+- **Rebuttal length and format:** the call does not state them; it gives rebuttal deadlines of March 22
+  and June 28, 2027. That papers rejected in R0 or R1 do not get a rebuttal is inferred from the
+  calendar, not stated in the call.
+- **Call for artifacts:** the call says a separate one follows after paper acceptance; no dates or
+  badge set are published.
+- **Registration pricing:** not published.
 
 ## Machine-readable submission rules
 
@@ -174,7 +185,7 @@ python3 tools/venue_rules.py --check fails if the two disagree.
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "ACM CCS 2027",
-  "verified": "2026-12-27",
+  "verified": "2026-12-28",
   "rules": {
     "main_text_pages_max": {"value": 12, "source": "https://www.sigsac.org/ccs/CCS2027/cfp.html", "note": "CCS 2027 submission: 12 pages of sigconf body, excluding bibliography, well-marked appendices (Open Science, Ethical Considerations) and supplementary material; the final version of an accepted paper is capped at 15 pages in total, everything included"},
     "page_limit_includes_references": {"value": false, "source": "https://www.sigsac.org/ccs/CCS2027/cfp.html", "note": "submission only; the 15-page cap on the final version includes bibliography and appendices"},
@@ -183,10 +194,10 @@ python3 tools/venue_rules.py --check fails if the two disagree.
     "required_statements": {"value": [], "source": "https://www.sigsac.org/ccs/CCS2027/cfp.html", "note": "every paper needs an appendix titled 'Open Science' after the body and bibliography listing artifacts and access, or stating none is needed; it is not one of preflight's statement types, so check it by hand"},
     "conditional_statements": {"value": ["ethics_approval", "ai_use_disclosure"], "source": "https://www.sigsac.org/ccs/CCS2027/cfp.html", "note": "'Ethical Considerations' appendix for papers that raise ethical concerns; AI use that bears on the research conclusions is described in the methods section, while AI help with writing needs no disclosure"},
     "template": {"value": "unaltered ACM sigconf two-column format (CCS 2027 sample: sample-ccs27.tex, anonymous option on); CCS concepts, keywords, ACM reference format and rights information retained", "source": "https://github.com/ACM-CCS-2027/CfP"},
-    "portal": {"value": "HotCRP, one site per cycle; the first-cycle site ccs2027a.hotcrp.com exists but was closed on 2026-12-27, and the call gives no link yet", "source": "https://ccs2027a.hotcrp.com/"},
+    "portal": {"value": "HotCRP, one site per cycle; the first-cycle site ccs2027a.hotcrp.com exists but was closed on 2026-12-28, and the call gives no link yet", "source": "https://ccs2027a.hotcrp.com/"},
     "data_code_policy": {"value": "Open Science policy: anonymous artifact URL in the paper and on HotCRP by the full-paper deadline, content uploaded within 3 days and unchanged afterwards; withheld artifacts justified; optional post-acceptance artifact evaluation", "source": "https://www.sigsac.org/ccs/CCS2027/cfp.html"},
     "llm_policy": {"value": "AI help with writing needs no disclosure; AI use bearing on the research conclusions is described in the methods section; AI cannot be an author; fabricated references, data or results and prompt injection may be desk rejected", "source": "https://www.sigsac.org/ccs/CCS2027/cfp.html"},
-    "apc": {"value": "ACM open access: authors outside ACM Open institutions may need to pay an APC unless they qualify for a waiver; the 2027 amount is not published yet", "source": "https://www.sigsac.org/ccs/CCS2027/cfp.html"},
+    "apc": {"value": "ACM open access: authors outside ACM Open institutions may need to pay an APC unless they qualify for a waiver; the CCS call states no amount", "source": "https://www.sigsac.org/ccs/CCS2027/cfp.html", "note": "ACM's subsidized 2027 rate is quoted as USD 500 ACM/SIG members / 750 non-members by another ACM conference: https://2027.eurosys.org/cfp.html (read 2026-12-28)"},
     "supplement_policy": {"value": "appendices and supplementary material allowed outside the 12 pages; reviewers are not required to read them; HotCRP supplements cannot be updated after the full-paper deadline", "source": "https://www.sigsac.org/ccs/CCS2027/cfp.html"},
     "file_format": {"value": "PDF", "source": "https://www.sigsac.org/ccs/CCS2027/cfp.html"}
   }

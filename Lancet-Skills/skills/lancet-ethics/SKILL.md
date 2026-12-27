@@ -21,31 +21,32 @@ description: Use to satisfy The Lancet's clinical-ethics and research-integrity 
 
 ## Declaration of interests (The Lancet's term for COI)
 
-- [ ] A **Declaration of interests** for **all** authors (financial and non-financial), following the **ICMJE disclosure** form; "[Author] declares no competing interests" is explicit, not assumed.
+- [ ] A **Declaration of interests** for **all** authors (financial and non-financial), under that subheading at the end of the text, covering what the **ICMJE disclosure** form asks (the signed forms are requested after peer review); "[Author] declares no competing interests" is explicit, not assumed.
 - [ ] Covers grants, consultancies, honoraria, patents, advisory roles, and relevant personal relationships, within the relevant disclosure window.
 
 ## Authorship — ICMJE criteria
 
 - [ ] Each author meets all **four ICMJE criteria** (substantial contribution; drafting/revising; final approval; accountability).
-- [ ] **Author contributions** described (who did what — design, data, analysis, writing); note who **verified the underlying data**.
+- [ ] **Author contributions** described (who did what — design, data, analysis, writing); name the authors, more than one, who **directly accessed and verified the underlying data**.
 - [ ] Contributors who do not meet authorship criteria are acknowledged; any medical writers disclosed.
+- [ ] If AI tools were used, a separate **AI declaration** at the end of the manuscript (tool name and version, purpose, extent of oversight); AI used in the research itself goes in Methods. Basic grammar and spelling checks need no declaration.
 
 ## Role of the funding source (Lancet-specific, required)
 
-The Lancet requires an explicit **role of the funding source** statement that addresses:
+The Lancet requires a **Role of the funding source** subsection at the end of Methods. Cover:
 
 - [ ] What the funder **did and did not do** (e.g., role in design, data collection, analysis, interpretation, writing).
-- [ ] **Who had full access to the data** (often "all authors had access to the data," or named authors).
-- [ ] **Who had final responsibility for the decision to submit** for publication.
-- A typical sentence: *"The funder had no role in study design, data collection, analysis, interpretation, or writing of the report. [Named authors] had full access to all the data and had final responsibility for the decision to submit for publication."*
+- [ ] **Who had full access to the data** (the Information for Authors asks **all authors** to confirm full access).
+- [ ] **Responsibility to submit**: all authors accept it.
+- A typical sentence: *"The funder had no role in study design, data collection, analysis, interpretation, or writing of the report. All authors had full access to all the data in the study and accept responsibility to submit for publication."*
 
 ## Data sharing statement
 
-- [ ] A **data sharing statement** specifying what data will be shared (e.g., de-identified individual participant data), with what (data dictionary, protocol, SAP), to whom, when, by what mechanism, and under what conditions. Follows ICMJE data-sharing requirements (mandatory for clinical trials).
+- [ ] A **data sharing statement** specifying what data will be shared (e.g., de-identified individual participant data), with what (data dictionary, protocol, SAP), to whom, when, by what mechanism, and under what conditions. The Lancet requires it in every research Article, at the end of the manuscript; "undecided" is not accepted.
 
 ## Patient and public involvement (PPI)
 
-- [ ] State whether and how patients/the public were involved in design, conduct, or dissemination — or that they were not, with reasons.
+- [ ] Good practice (the June 2025 Information for Authors does not ask for this statement): state whether and how patients/the public were involved in design, conduct, or dissemination — or that they were not, with reasons.
 
 ## Sex, gender, and equity reporting
 
@@ -55,7 +56,7 @@ The Lancet requires an explicit **role of the funding source** statement that ad
 
 ## What Lancet editors check among the declarations
 
-The Lancet treats the declarations block as load-bearing. Editors verify the journal-specific **role of the funding source** statement, an ICMJE-compliant **data-sharing statement** (a blank one is non-compliant for a trial), ethics approval for every site, and SAGER sex/gender reporting.
+The Lancet treats the declarations block as load-bearing. Editors verify the journal-specific **role of the funding source** statement, the **data-sharing statement** (required in every research Article), ethics approval for every site, and SAGER sex/gender reporting.
 
 ## Worked micro-example (illustrative — not a real statement)
 
@@ -63,14 +64,14 @@ A hypothetical multi-country trial, public funder.
 
 ```
 Role of funding source (illustrative): "The funder had no role in design, analysis, or
-  writing. AB and CD had full data access and final responsibility for submitting."
+  writing. All authors had full data access and accept responsibility to submit."
 Data sharing: de-identified IPD + protocol + SAP on request after 9 months.
 ```
 
 ## Reviewer / editor-pushback patterns and the venue-specific fix
 
-- *"The role-of-the-funding-source statement is missing."* → Add the explicit statement covering funder role, data access, and final responsibility to submit.
-- *"The data-sharing statement is blank."* → State what will be shared, with whom, when, and how — or justify "none"; ICMJE makes this mandatory for trials. Confirm any current consent-documentation requirement in the journal's author guidelines.
+- *"The role-of-the-funding-source statement is missing."* → Add the explicit statement covering funder role, data access, and responsibility to submit.
+- *"The data-sharing statement is blank."* → State what will be shared, with whom, when, and how — or justify "none"; The Lancet requires it in every research Article. Confirm any current consent-documentation requirement in the journal's author guidelines.
 
 ## Output format
 
@@ -78,7 +79,7 @@ Data sharing: de-identified IPD + protocol + SAP on request after 9 months.
 【Ethics approval + consent】 committee(s) + Helsinki + consent (all sites)? → gaps
 【Declaration of interests】 all authors, ICMJE form, explicit "none" where applicable? yes/no
 【Authorship】 ICMJE 4 criteria + contributions + data verifier? yes/no
-【Role of funding source】 funder role + data access + final responsibility to submit? yes/no
+【Role of funding source】 funder role + data access + responsibility to submit (all authors)? yes/no
 【Data sharing statement】 present + ICMJE-compliant? yes/no
 【PPI】 stated? yes/no
 【SAGER + equity】 sex/gender reported; race/ethnicity where relevant; PROGRESS-Plus? yes/no

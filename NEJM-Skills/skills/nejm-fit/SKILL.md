@@ -7,7 +7,7 @@ description: Use this first, before any writing, to stress-test whether a clinic
 
 ## Why this is skill #1
 
-NEJM triages **the large majority of submissions to rejection without external review**. The gate is not "is the study sound" — it is **"would this change clinical practice, and is the evidence definitive enough to justify that change."** A well-conducted but narrow study is desk-rejected. Run this before investing in prose.
+NEJM **publishes fewer than 5% of submitted research reports**, and editors can decline a paper without peer review. The gate is not "is the study sound" — it is **"would this change clinical practice, and is the evidence definitive enough to justify that change."** A well-conducted but narrow study is desk-rejected. Run this before investing in prose.
 
 ## When to trigger
 

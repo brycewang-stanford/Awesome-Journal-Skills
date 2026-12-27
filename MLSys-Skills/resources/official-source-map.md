@@ -17,8 +17,7 @@ MLSys reissues its Call for Papers, dates, track structure, and artifact-evaluat
 each cycle, so reopen the live pages on mlsys.org and the current OpenReview group before
 turning any statement below into submission-ready advice. On 2026-07-08 direct fetching of
 mlsys.org was blocked from this build environment; page contents were verified through
-web-search snapshots of the official pages on 2026-07-08, which is why a small number of
-logistics items remain flagged 待核实 below.
+web-search snapshots of the official pages on 2026-07-08, which is why those rows carry a search-rendering date.
 
 ## MLSys 2027 sources (read 2026-12-27)
 
@@ -29,9 +28,11 @@ logistics items remain flagged 待核实 below.
 | C | https://mlsys.org/2027/dates | Newer review calendar: reviews February 12, responses February 16, notifications March 16, 2027; conference June 21-25, 2027 | Search rendering |
 | D | https://mlsys.org/Conferences/2027/Dates | Older calendar, matching source A: January 18, January 21, February 28, 2027 | Snapshot of 2026-09-06 |
 | E | https://mlsys.org/Conferences/2027 and https://mlsys.org/2027/organizers | Tenth conference, Bellevue; General Chair Joseph Gonzalez; Program Chairs Rashmi Vinayak and Song Han; Industry Track Chairs Bilge Acun, Huizi Mao, Yawen Wang; Artifact Evaluation Chair Cheng Tan | Snapshot of 2026-10-08 |
-| F | https://media.mlsys.org/Conferences/MLSYS2025/mlsys2025style.zip | Style file named by both the 2026 and 2027 calls | Named in source A; not opened |
+| F | https://media.mlsys.org/Conferences/MLSYS2025/mlsys2025style.zip | Style file named by both the 2026 and 2027 calls. Its sample paper says final versions follow the submission format: at most 10 pages excluding acknowledgements, references and appendices; the `accepted` package option adds the author block and the notice "Copyright 2025 by the author(s)"; the camera-ready is a single PDF including all appendices | Direct, 2026-12-27 |
 | G | https://openreview.net/group?id=MLSys.org/2027/Conference | 2027 submission site | Named in source A |
 | H | https://mlsys.org/2027/calls/artifacts | Returns 404: no 2027 artifact call yet | Direct |
+| I | https://mlsys.org/FAQ/Copyright | Authors keep copyright; they grant MLSys a "non-exclusive, perpetual, royalty-free, fully-paid, fully-assignable license to copy, distribute and publicly display" the work | Snapshot of 2026-01-14: https://web.archive.org/web/20260114042522/https://mlsys.org/FAQ/Copyright |
+| J | https://mlsys.org/sitemap.xml | Lists no camera-ready page for 2026 or 2027, no 2027 artifact call, and no 2028 page | Direct |
 
 ## MLSys 2026 and standing sources
 
@@ -111,23 +112,37 @@ logistics items remain flagged 待核实 below.
 - MLSys is a conference run by a rotating per-edition committee; there is no standing
   editor-in-chief. The 2027 General Chair is Joseph Gonzalez and the Program Chairs are
   Rashmi Vinayak and Song Han (source E). The 2026 General Chair was Luis Ceze; Program
-  Chairs were Zhihao Jia and Aakanksha Chowdhery. Affiliations listed on the committee page change as people
-  move — re-check the live organizing-committee page before citing one. 待核实:
-  individual affiliations beyond the names themselves.
+  Chairs were Zhihao Jia and Aakanksha Chowdhery. Affiliations as listed on the
+  official pages: 2027 (snapshot of 2026-10-08) Joseph Gonzalez, UC Berkeley; Rashmi Vinayak,
+  CMU and Google; Song Han, MIT and NVIDIA; 2026 (snapshot of 2026-07-15) Luis Ceze, University
+  of Washington and NVIDIA; Zhihao Jia, CMU and LithosAI; Aakanksha Chowdhery, Stanford. People
+  move: re-check the live organizer page before citing one.
 - No article-processing charge is stated in any call read. Publication on proceedings.mlsys.org is free
   and open; the venue is funded by registration and sponsorship. Accepted-paper authors
   receive a reserved-ticket registration window if the meeting sells out (source 9).
 
-## Flagged 待核实 (still open on 2026-12-27)
+## Open and recheck items (2026-12-27)
 
-- Camera-ready page limit, camera-ready deadline, and copyright/release-form mechanics
-  for accepted papers — no official camera-ready instruction page was found. The 2026 AE call
-  adds only that badges and the artifact appendix go into the camera-ready.
-- Whether in-person presentation by at least one author is formally mandatory, and
-  registration fee amounts.
-- The MLSys 2027 artifact call: dates, badge names, and submission site.
-- Which of the two published 2027 review calendars is final (sources A/D against C).
-- Everything about MLSys 2028.
+- **Registration fee amounts: 待核实.** The 2026 pricing page (snapshot of 2026-08-10) shows the
+  categories (full-time student, academic, industrial) but loads the amounts in the browser, and
+  no 2027 amount was found in any official text.
+- **Camera-ready.** Neither the 2026 and 2027 calls, the dates pages, nor the 2026 AE call states a
+  camera-ready deadline (read 2026-12-27); it comes with the decision email. The 2025 style kit,
+  which the 2027 call still names, sets the final format (source F). The 2026 AE call adds that
+  badges and the artifact appendix go into the camera-ready. Copyright is settled by source I.
+- **In-person presentation.** The 2027 call and the registration FAQ (source 9) do not say whether
+  one author must present in person (read 2026-12-27). The newer pages https://mlsys.org/2027/faq and
+  https://mlsys.org/2027/registration-terms load their text in the browser and were not read. Recheck
+  each cycle.
+- **Registration dates 2027** (source C, search rendering): opens December 20, 2026; early pricing
+  ends May 23; cancellation deadline June 13; closes June 26, 2027. An older 2027 pricing page
+  gives April 19 as the end of early pricing, and the older FAQ gives full refunds only before May 10,
+  2027 (search rendering), so recheck before relying on the June 13 date.
+- The MLSys 2027 artifact call is not published (sources H and J). Recheck each cycle.
+- The two published 2027 review calendars still differ (sources A/D against C); the dates page is
+  newer. Recheck before planning.
+- Discussion after the author response: the 2027 call does not describe it (read 2026-12-27).
+- MLSys 2028: nothing published (source J). Recheck each cycle.
 - Settled 2026-12-27: the AI-use policy (2027: mandatory disclosure; the 2026 call already
   prohibited LLM-only content), reciprocal reviewing, and the 2027 dates, tracks, and page limit.
 
@@ -161,7 +176,7 @@ python3 tools/venue_rules.py --check fails if the two disagree. Every value was 
     "preprint_policy": {"value": "arXiv and public discussion allowed, but the submission must use a different system name and title from the public version", "source": "https://mlsys.org/Conferences/2027/CallForResearchPapers"},
     "data_code_policy": {"value": "code and data sharing encouraged; artifact evaluation is voluntary, after acceptance, and does not affect the decision", "source": "https://mlsys.org/Conferences/2027/CallForResearchPapers"},
     "anonymized_supplement_required": {"value": null, "note": "the 2027 call requires anonymized submissions but states no separate rule for the appendix"},
-    "apc": {"value": null, "note": "no charge is stated in the 2027 call; whether fees apply was not found on a page read on 2026-12-27"},
+    "apc": {"value": null, "note": "the 2027 call states no charge and authors keep copyright under a license to MLSys (https://mlsys.org/FAQ/Copyright), read 2026-12-27"},
     "abstract_words_max": {"value": null, "note": "not stated in the 2027 call"}
   }
 }

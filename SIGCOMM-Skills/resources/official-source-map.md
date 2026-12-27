@@ -3,7 +3,8 @@
 Access date: 2026-07-09 (SIGCOMM 2026 snapshot); 2026-11-24 (first SIGCOMM 2027 pass, SIGCOMM
 2025 Call for Artifacts, sigcomm.org award pages). The SIGCOMM 2027 home page, Call for Papers,
 submission instructions, organizing committee, program overview, Call for Pods, camera-ready page,
-HotCRP site and LaTeX template were **re-verified 2026-12-27** by direct fetch with `curl`.
+HotCRP site and LaTeX template were **re-verified 2026-12-27** by direct fetch with `curl`; the home,
+call, camera-ready, registration and HotCRP deadlines pages were **re-verified 2026-12-28**.
 
 **Edition status, checked 2026-12-27.** The live edition is **SIGCOMM 2027**, the **41st**
 edition of the ACM SIGCOMM conference, **August 8-12, 2027, Queen Sirikit National Convention
@@ -39,7 +40,8 @@ and `dblp.org` returned **HTTP 403**, and the 2026 facts were read through searc
 renderings of the exact official URLs. On 2026-11-24 and **2026-12-27** the conference site and
 HotCRP answered direct `curl` requests (HTTP 200; the site's robots.txt asks for a 20-second
 crawl delay, which was kept), so every SIGCOMM 2027 fact below was read from the live page text.
-`dl.acm.org` returned HTTP 403 on 2026-12-27, so PACMNET's own author pages were **not** read.
+`dl.acm.org` returned HTTP 403, so PACMNET's author guidelines were read in an Internet Archive copy
+of 2025-02-21 and its open-access page through a search rendering, both on 2026-12-28 (rows 12, 13).
 
 ## Primary official sources
 
@@ -58,6 +60,9 @@ crawl delay, which was kept), so every SIGCOMM 2027 fact below was read from the
 | 9 | https://www.sigcomm.org/awards/best-paper-award | ACM SIGCOMM Best Paper Award page: per-edition best-paper recognition. | 2026-11-24 |
 | 10 | https://www.sigcomm.org/events/sigcomm-conference | SIGCOMM's standing identity as the ACM SIGCOMM flagship on Applications, Technologies, Architectures, and Protocols for Computer Communication, and its single annual conference. | 2026-11-24 |
 | 11 | https://dblp.org/db/conf/sigcomm/ (read via search renderings) | Exemplar verification: SIGCOMM edition, proceedings title, author list, and page range for the papers in `exemplars/library.md`. | 2026-07-09 |
+| 12 | https://dl.acm.org/journal/pacmnet/author-guidelines | PACMNET's own (non-SIGCOMM) author guidelines: 'the standard "acmsmall" journal ACM format' (single column), no more than 16 pages plus references and up to four appendix pages. They do not describe the SIGCOMM issue. | 2026-12-28 (copy of 2025-02-21 at https://web.archive.org/web/20250221205753/https://dl.acm.org/journal/pacmnet/author-guidelines) |
+| 13 | https://dl.acm.org/journal/pacmnet/open-access | 2027 subsidised APC for "Proceedings of the ACM" articles outside ACM Open: $500 with at least one ACM/SIG member author, $750 otherwise. | 2026-12-28 (search rendering; the same rates are printed in the 2027 calls of the PACM venues PLDI, POPL and SIGMETRICS) |
+| 14 | https://conferences.sigcomm.org/sigcomm/2027/registration/ | Still the SIGCOMM 2026 text and rates (early full conference plus workshops $1,100 member, $1,515 non-member). No 2027 rate. | 2026-12-28 |
 
 ### SIGCOMM 2026 sources (history, read 2026-07-09 via search renderings)
 
@@ -159,34 +164,28 @@ crawl delay, which was kept), so every SIGCOMM 2027 fact below was read from the
   **Ranjita Bhagwan** (Google), **Nate Foster** (EPFL and Jane Street), **Aurojit Panda** (New
   York University) and **Scott Shenker** (University of California, Berkeley) (source 4).
 - The SIGCOMM 2027 pages state **no submission fee and no article-processing charge (APC)**.
-  Accepted papers appear in PACMNET, an ACM **journal-style** series, so the subsidized 2027
-  rates quoted for ACM **conference** papers ($500 for ACM/SIG members, $750 for non-members, on
-  the SIGMOBILE MobiCom 2027 CFP, https://www.sigmobile.org/mobicom/2027/cfp.html, read
-  2026-11-24) must not be assumed to apply. A **search rendering** of ACM's own APC pages
-  (https://libraries.acm.org/acmopen/apc-list-pricing and
-  https://dl.acm.org/journal/pacmnet/open-access, 2026-12-27) gives a 2027 subsidized rate for
-  "Proceedings of the ACM" articles of $500 with an ACM/SIG member author and $750 without. Both
-  pages returned HTTP 403 to a direct fetch, so treat this as a budgeting lead, 待核实, and
-  confirm it on ACM's page.
+  Accepted papers appear in PACMNET, a gold open-access "Proceedings of the ACM" journal. For authors
+  outside ACM Open, ACM's 2027 subsidised rate for those journals is **$500** with an ACM/SIG member
+  author and **$750** without (source 13). The 2027 calls of three other PACM venues print the same
+  figures, e.g. https://pldi27.sigplan.org/track/pldi-2027-papers. `dl.acm.org` refuses direct reads
+  (HTTP 403), so confirm the rate on ACM's page before budgeting.
 
-## 待核实 (could not be verified live on 2026-12-27 — never state as fact)
+## Not published yet (state confirmed 2026-12-28; recheck, first in January 2027)
 
 - **The journal-only option:** which journal, on what terms and timetable, and whether authors
-  who decline it may resubmit elsewhere freely. The CFP expects "further details in January".
-- SIGCOMM 2027 **decision date**, **revision timetable** and **final-version deadline**: none is
-  published, and `/2027/cameraready/` still shows the 2026 text.
-- The **final (published) format** for PACMNET: the 2027 pages give only the submission format. A
-  search rendering of PACMNET's generic author guidelines describes the single-column `acmsmall`
-  journal format, which differs from the SIGCOMM submission format; the page itself was not read
-  (HTTP 403). For submission, the SIGCOMM 2027 instructions control.
-- The HotCRP `/deadlines` clock and whether HotCRP will add a registration step: no dates were
-  listed on 2026-12-27.
-- The SIGCOMM 2027 **Call for Artifacts** (badge set, dates); only the 2025 call is published.
-- The format and length of the 2027 **video** and of the small-scale discussion sessions ("more
-  information ... at a later date").
-- **Registration** rates and travel-grant terms for Bangkok.
-- Whether an open-access **APC** applies to PACMNET SIGCOMM papers, and at what rate: only the
-  search rendering noted above ($500 / $750), not a direct read.
+  who decline it may resubmit elsewhere freely. The CFP says the chairs are "engaged in discussions
+  with a top journal and expect to be able to give further details in January".
+- SIGCOMM 2027 **decision date**, **revision timetable** and **final-version deadline**: the CFP gives
+  none, and `/2027/cameraready/` still shows the 2026 text.
+- The **final (published) format** of the SIGCOMM issue: the 2027 pages give only the submission
+  format. PACMNET's regular articles use single-column `acmsmall` (source 12).
+- A HotCRP registration step: the `/deadlines` page lists no dates.
+- The SIGCOMM 2027 **Call for Artifacts** (badge set, dates): `/2027/cf-artifacts/` returns 404; only
+  the 2025 call is published.
+- The format and length of the 2027 **video** and of the small-scale discussion sessions ("at a
+  later date").
+- **Registration** rates and travel-grant terms for Bangkok: the 2027 registration page still shows
+  2026 (source 14).
 
 ## Still cycle-volatile
 
@@ -205,7 +204,7 @@ python3 tools/venue_rules.py --check fails if the two disagree.
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "ACM SIGCOMM 2027",
-  "verified": "2026-12-27",
+  "verified": "2026-12-28",
   "rules": {
     "main_text_pages_max": {"value": 12, "source": "https://conferences.sigcomm.org/sigcomm/2027/submission/", "note": "SIGCOMM 2027 paper body: everything before references and appendices, single-spaced, figures and tables included; over-length bodies are not reviewed"},
     "page_limit_includes_references": {"value": false, "source": "https://conferences.sigcomm.org/sigcomm/2027/submission/"},
@@ -220,7 +219,7 @@ python3 tools/venue_rules.py --check fails if the two disagree.
     "llm_policy": {"value": "ACM Policy on Authorship governs generative-AI use; compliance stated on the submission form", "source": "https://conferences.sigcomm.org/sigcomm/2027/cfp/"},
     "data_code_policy": {"value": "voluntary artifact evaluation for papers accepted to the PACMNET SIGCOMM issue, by a separate committee, no influence on acceptance; badges printed on the paper", "source": "https://conferences.sigcomm.org/sigcomm/2027/cfp/"},
     "submission_fee": {"value": null, "note": "no submission fee stated on the official SIGCOMM pages as of 2026-12-27; costs are carried by registration"},
-    "apc": {"value": null, "note": "not published on the SIGCOMM 2027 pages as of 2026-12-27; papers appear in PACMNET, whose charge could not be read directly; a search rendering of ACM's APC page suggests $500 member / $750 non-member for 2027, to be confirmed on ACM's page"}
+    "apc": {"value": "none for authors covered by ACM Open; otherwise the 2027 subsidised rate for Proceedings of the ACM articles: USD 500 with an ACM/SIG member author, USD 750 without", "source": "https://dl.acm.org/journal/pacmnet/open-access", "note": "read as a search rendering on 2026-12-28; the SIGCOMM 2027 pages themselves state no APC"}
   }
 }
 ```

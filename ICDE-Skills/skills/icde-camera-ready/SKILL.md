@@ -18,14 +18,17 @@ publication mechanics are exacting and edition-specific.
 - Apply the final **page limit and IEEE double-column template** without margin or font edits;
   confirm the limit for this edition rather than assuming last year's.
 - Because ICDE is **single-blind**, there is **no de-anonymization step** — author names were
-  already on the paper. Do confirm the author list, order, and affiliations are final and
-  correct for the permanent Xplore record.
+  already on the paper. ICDE 2027 allows no change to the title, abstract, author set, or CMT
+  metadata in the final version, so check that names and affiliations match what CMT holds. EAB
+  papers drop the "[Experiment, Analysis, and Benchmark]" title tag.
 - Integrate the reviewer- and area-chair-required changes precisely, without strengthening the
   contribution into something the reviewers never evaluated.
 - Release the **final artifact**: the public, licensed repository and data, with the version
   that produced the paper's numbers tagged.
-- Confirm **registration** and **in-person presentation** obligations; at least one author
-  normally must register and present.
+- Upload the final PDF and copyright form through **IEEE CPS**, not CMT (ICDE 2027).
+- Confirm **registration**: ICDE 2027 requires one full author registration per accepted paper,
+  and one registration covers only one paper. The guidelines say presentation is not required; a
+  slot is given only if an author is available to present.
 
 ## IEEE publication checklist
 
@@ -33,10 +36,10 @@ publication mechanics are exacting and edition-specific.
 |---|---|---|
 | PDF-eXpress validation | Run source through the validator; fix font/embedding errors | Xplore rejects the final PDF |
 | IEEE eCopyright | Complete the form; place the copyright line on page one | Paper is not published despite acceptance |
-| Author list and order | Confirm final names/affiliations for the permanent record | Uncorrectable error in the Xplore citation |
+| Author list and title | Keep both as accepted, unless the reviewers asked for a new title; check names/affiliations against CMT | Uncorrectable error in the Xplore citation |
 | Required-change integration | Apply each area-chair/reviewer edit precisely | Meta-review promise unmet; possible hold |
 | Artifact tag | Publish the licensed repo at the paper's version | Availability claim no longer reproducible |
-| Registration + presentation | Register at least one author; confirm in-person slot | Paper withdrawn from proceedings |
+| Registration + presentation | Buy one full registration for this paper; say whether an author will present | IEEE may exclude the paper from proceedings and Xplore |
 
 ## IEEE format reflow
 
@@ -46,7 +49,7 @@ publication mechanics are exacting and edition-specific.
   full-column-width or full-page spans; verify nothing is clipped at column boundaries.
 - Keep figure, table, algorithm, and theorem numbering identical to the reviewed version so the
   area chair's required-change list still maps onto the final text.
-- Adding author blocks and acknowledgements can push content over the limit; budget the space
+- Adding acknowledgements can push content over the limit; budget the space
   before the deadline rather than discovering overflow on submission night.
 
 ## Worked example: integrating a required change

@@ -32,7 +32,7 @@ Run these by hand; no script certifies them:
 3. **Instrument completeness** — interview guide, questionnaires, task scripts,
    and codebook present and matching what the methods section claims.
    (`chi-reproducibility`)
-4. **Video compliance** — captions (SRT/SBV/VTT) present and accurate; footage
+4. **Video compliance** — captions (.srt or .sbv) present and accurate; footage
    consented; audio track anonymized during review. (`chi-supplementary`)
 5. **Pinned AI conditions** — model name + version/date, prompts, parameters, and
    cached outputs for any LLM/AI-infused condition participants experienced.

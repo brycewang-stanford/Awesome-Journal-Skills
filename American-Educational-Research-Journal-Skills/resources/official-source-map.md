@@ -42,6 +42,10 @@ sections and gave a 20-50 page range; it is one integrated journal with a 50-pag
     is cited as "Author, year" and placed first in the parentheses; these entries go at the top of the
     reference list as "Author(s)" and year only. The page's own examples also accept a normal, unanonymized
     citation when nothing in the wording shows the work is yours. A revision's response letter must also be anonymized.
+  - **Sage Choice fee (verified 2026-12-28):** the page links to Sage Choice for the amount. Sage's 2026 price
+    list gives **USD 3,640 / GBP 2,669.21** for AERJ (journal code J589), "2026 OA APC". Source:
+    https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx
+    (sagepub.com returns HTTP 403 to automated reads; the file was read as archived 2026-02-11 and, in a reissued version, 2026-10-13: same amounts).
   - **Not mentioned in the page text:** ORCID, a cover letter, a data-availability statement, AI use, or
     preprints by name (it refers to Sage's prior-publication guidelines).
 - **https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy**
@@ -108,10 +112,12 @@ Current editor roster, SAGE Choice fee, submission portal behavior, and policy l
 Always confirm current requirements on the SAGE author-instructions page, AERA journal home, and AERJ
 Editors masthead before submitting.
 
-Open items after the 2026-12-27 read:
+Looked for and not stated (guidelines text re-read 2026-12-28, archive capture of 2026-12-23):
 
-- **ORCID (待核实):** not in the guidelines text; whether ScholarOne asks for one at upload was not checked.
-- **Sage Choice fee amount (待核实):** the guidelines state only that a fee applies.
+- **ORCID:** the AERJ guidelines do not mention it. Sage's general submission page says only that Sage is a
+  supporting member of ORCID (https://www.sagepub.com/journals/information-for-authors/submitting-your-manuscript,
+  archive capture 2026-12-04). The ScholarOne form needs an account and was not inspected.
+- **Sage Choice fee for 2027:** Sage publishes the list per calendar year; recheck each cycle.
 - **Decision times, acceptance rate, reviewer counts:** not stated on the pages read.
 
 ## Machine-readable submission rules
@@ -122,7 +128,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "American Educational Research Journal",
-  "verified": "2026-12-27",
+  "verified": "2026-12-28",
   "rules": {
     "review_mode": {"value": "double-blind", "source": "https://journals.sagepub.com/author-instructions/aer", "note": "'double-anonymize'; separate title page file; names, affiliations and funding sources must be removed from the manuscript; own work cited as 'Author, year'. Page read as archived 2026-12-23"},
     "main_text_pages_max": {"value": 50, "source": "https://journals.sagepub.com/author-instructions/aer", "note": "double-spaced, 12-pt, 1-inch margins; includes all tables, figures, notes, references and any appendices kept in the main document"},
@@ -136,7 +142,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     "supplement_policy": {"value": "material beyond the 50 pages goes in a separate file headed 'ONLINE SUPPLEMENTARY MATERIALS' with 'online' in the file name; published online only", "source": "https://journals.sagepub.com/author-instructions/aer"},
     "portal": {"value": "ScholarOne Manuscripts (https://mc.manuscriptcentral.com/aerj)", "source": "https://journals.sagepub.com/author-instructions/aer"},
     "submission_fee": {"value": "none", "source": "https://journals.sagepub.com/author-instructions/aer"},
-    "apc": {"value": "no fee to publish; optional Sage Choice gold open access carries a fee (amount not stated on the page)", "source": "https://journals.sagepub.com/author-instructions/aer"},
+    "apc": {"value": "no fee to publish; optional Sage Choice gold open access USD 3,640 / GBP 2,669.21 (2026 price list)", "source": "https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx", "note": "read as archived 2026-02-11 and 2026-10-13; list is reissued each year"},
     "conditional_statements": {"value": ["ai_use_disclosure"], "source": "https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy", "note": "only if AI made a material contribution: disclose on the title page and in the main manuscript (publisher-wide Sage policy; the AERJ page does not mention AI)"},
     "llm_policy": {"value": "AI cannot be an author; material AI use must be disclosed on the title page and in the manuscript (tool, task, checks); spelling, basic grammar, formatting and reference management exempt", "source": "https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy", "note": "publisher-wide policy, archive capture 2026-12-24"},
     "cover_letter": {"value": null, "note": "looked for: the AERJ guidelines page does not mention a cover letter"},

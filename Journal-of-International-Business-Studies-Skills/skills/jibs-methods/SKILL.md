@@ -34,7 +34,7 @@ JIBS is **paradigmatically and methodologically pluralistic** by policy — quan
 
 ## Consult the methods-editorial canon
 
-The AIB Research Methods SIG curates ~28 JIBS "From the Editors" methods editorials (2008–2022) on endogeneity, multilevel models, interaction effects, QCA, replication/reproducibility, CMV, and p-values. Reviewers treat these as de facto standards — align your design with the relevant editorial and cite it.
+The AIB Research Methods SIG curates 26 JIBS methods editorials and articles (count read 2026-12-28) on endogeneity, multilevel models, interaction effects, QCA, replication/reproducibility, CMV, and p-values. Reviewers treat these as de facto standards — align your design with the relevant editorial and cite it.
 
 ## Execution bridge (StatsPAI / Stata MCP)
 

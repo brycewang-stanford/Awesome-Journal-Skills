@@ -1,6 +1,6 @@
 ---
 name: agsy-workflow
-description: Use as the entry point for any Agricultural Systems (AgSy) manuscript. Routes to the right AgSy sub-skill based on where you are in the lifecycle and which article type (research paper, short communication, perspective, comment, review) fits. AgSy is a systems-science journal, so the router's first job is to confirm there is a real systems question — interactions, hierarchical levels, trade-offs — not a single-factor field trial. It dispatches; it does not draft content.
+description: Use when starting any Agricultural Systems (AgSy) manuscript, as the entry point. Routes to the right AgSy sub-skill based on where you are in the lifecycle and which article type (research paper, short communication, perspective, comment, review) fits. AgSy is a systems-science journal, so the router's first job is to confirm there is a real systems question — interactions, hierarchical levels, trade-offs — not a single-factor field trial. It dispatches; it does not draft content.
 ---
 
 # Agricultural Systems Workflow Router (agsy-workflow)
@@ -26,7 +26,7 @@ not a single-factor agronomic trial.
 | One focused systems result | **Short communication** (~4,000 words) | normal pipeline, tighter scope |
 | Forward-looking opinion on agricultural-systems science | **Perspective** (~2,000 words, rapid review) | `agsy-writing-style` + `agsy-impact-and-implications` |
 | Short response to a published AgSy paper | **Comment** (~1,000 words) | `agsy-literature-positioning` + `agsy-writing-style` |
-| Integrative synthesis of a systems literature | **Review** (consult editors first where required) | `agsy-literature-positioning` + `agsy-systems-framing-and-modeling` |
+| Integrative synthesis of a systems literature | **Review** (consult the editors first) | `agsy-literature-positioning` + `agsy-systems-framing-and-modeling` |
 
 > If the work is really a single-treatment field trial with no interactions, trade-offs, or model, it
 > is **off-fit** — reframe it as a systems question or send it to a field-crops/agronomy journal.

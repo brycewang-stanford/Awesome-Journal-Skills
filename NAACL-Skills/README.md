@@ -20,7 +20,7 @@ Two structural facts drive everything in this pack:
    NAACL 2026 (ACL 2026 met in San Diego). The next edition, **NAACL 2027**,
    is now announced: **San Francisco, June 1-5, 2027**, fed by the ARR
    October 2026 cycle (submission October 12, 2026) with commitment by
-   December 23, 2026 — a cycle it shares with COLING 2027, so commitment
+   December 23, 2026 (now passed) — a cycle it shares with COLING 2027, so commitment
    now means naming a primary venue. Planning for NAACL therefore means
    planning ARR timing around a conference that sometimes is not there,
    with explicit fallbacks.
@@ -31,9 +31,9 @@ placeholder site, the ARR CFP and dates pages, and the ACL Anthology's
 NAACL and Findings listings. At build time the verification gateway blocked
 direct fetches of the official domains, so facts were confirmed through
 web-search renderings of exact official URLs, cross-checked against ACL
-portal announcements. **Re-verified 2026-11-24** by direct fetch: the
+portal announcements. **Re-verified 2026-12-27** by direct fetch: the
 NAACL 2027 site, call for papers and FAQ, and the ARR CFP and dates pages.
-The full trail, access dates, and every item still marked 待核实 live in
+The full trail, access dates, and every item to recheck live in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## What is distinctly NAACL here
@@ -42,7 +42,7 @@ The full trail, access dates, and every item still marked 待核实 live in
   touches deadlines starts from "does a NAACL edition exist for this cycle
   at all?" — the question authors at annual venues never ask.
 - **Commitment is a strategic act.** Reviews are portable across the *ACL
-  family; deciding whether a package waits for NAACL, commits to a
+  family for 6 months after the meta-review; deciding whether a package waits for NAACL, commits to a
   sibling, or re-enters ARR is treated as a first-class decision with a
   decision tree, not an afterthought.
 - **The Americas identity is operational, not decorative.** Skills carry
@@ -58,7 +58,7 @@ The full trail, access dates, and every item still marked 待核实 live in
 
 | Skill | One-line job |
 | --- | --- |
-| [`naacl-topic-selection`](skills/naacl-topic-selection/SKILL.md) | Decide NAACL vs ACL/EMNLP/EACL/AACL/LREC-COLING/TACL/ML venues by timing, audience, and theme leverage — not imaginary prestige tiers. |
+| [`naacl-topic-selection`](skills/naacl-topic-selection/SKILL.md) | Decide NAACL vs ACL/EMNLP/EACL/AACL/COLING/LREC/TACL/ML venues by timing, audience, and theme leverage — not imaginary prestige tiers. |
 | [`naacl-workflow`](skills/naacl-workflow/SKILL.md) | Run the skipped-year calendar: provisional backward plans, milestone owners, and the commit-vs-wait-vs-reroute decision tree. |
 | [`naacl-submission`](skills/naacl-submission/SKILL.md) | Audit the ARR upload: cycle sanity, format/anonymity/checklist gates, and the form declarations that quietly gate everything. |
 | [`naacl-writing-style`](skills/naacl-writing-style/SKILL.md) | Scope every claim to tested languages and varieties; make glossed examples carry arguments; write Limitations that pre-empt reviews. |
@@ -67,7 +67,7 @@ The full trail, access dates, and every item still marked 待核实 live in
 | [`naacl-reproducibility`](skills/naacl-reproducibility/SKILL.md) | Treat the Responsible NLP checklist as a contract; pin models, prompts, and per-language preprocessing; state an honest release level. |
 | [`naacl-artifact-evaluation`](skills/naacl-artifact-evaluation/SKILL.md) | Package data/prompts/guidelines for checklist cross-examination, including community-owned and Indigenous-language data constraints. |
 | [`naacl-supplementary`](skills/naacl-supplementary/SKILL.md) | Allocate material across the four review tiers; budget the three-line cost of glossed examples; keep claims out of orphan tiers. |
-| [`naacl-review-process`](skills/naacl-review-process/SKILL.md) | Model the ARR-reviews-then-NAACL-decides machine, Main-vs-Findings mechanics, and the deep post-gap commitment pools. |
+| [`naacl-review-process`](skills/naacl-review-process/SKILL.md) | Model the ARR-reviews-then-NAACL-decides machine, Main-vs-Findings mechanics, and what a skipped year does to commitment. |
 | [`naacl-author-response`](skills/naacl-author-response/SKILL.md) | Spend the short window on what changes the frozen record NAACL's SACs will read at commitment. |
 | [`naacl-camera-ready`](skills/naacl-camera-ready/SKILL.md) | Merge promises + de-anonymization into the Anthology version; restore community credits; protect names with correct diacritics. |
 
@@ -75,7 +75,7 @@ The full trail, access dates, and every item still marked 待核实 live in
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Fourteen sources with URLs and access dates, the verified fact list, the access-method note, and the 待核实 register. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Fourteen sources with URLs and access dates, the verified fact list, the access-method note, and the recheck list. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces plus five ordered author-side verification passes. |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Five Anthology-verified NAACL papers (2013-2022) as writing models, with an anti-misattribution omissions list. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional code-switched-QA abstract/introduction rebuilt from unscoped to NAACL register. |
@@ -112,9 +112,9 @@ Typical invocations once installed:
 | **ARR cycle** | A recurring ACL Rolling Review round on OpenReview (identified by month/year) that produces reviews plus a meta-review; not an acceptance. |
 | **Commitment** | The author-initiated step of forwarding a completed ARR review package to a specific NAACL edition for a decision. |
 | **Findings of NAACL** | The archival, Anthology-indexed acceptance tier for sound papers outside the main program's capacity; presentation arrangements vary by edition. |
-| **Skipped year** | An ACL-in-the-Americas year in which no NAACL edition convenes (2023, 2026); packages wait, reroute, or revise. |
+| **Skipped year** | An ACL-in-the-Americas year in which no NAACL edition convenes (2023, 2026); packages reroute or revise, since reviews can be committed for only 6 months. |
 | **Limitations section** | The mandatory, uncounted section after the conclusion; its absence is a desk-reject ground under the ARR CFP. |
-| **Responsible NLP checklist** | The submission-time questionnaire whose misleading answers are themselves desk-reject grounds; treated in this pack as a contract. |
+| **Responsible NLP checklist** | The questionnaire (since October 2026 a separate form due within 48h of the deadline) whose misleading answers are themselves desk-reject grounds; treated in this pack as a contract. |
 | **AoE** | Anywhere on Earth (UTC-12), the clock every ARR deadline runs on. |
 | **待核实** | "To be verified" — this pack's marker for any statement that could not be pinned to an official rendering by the access date. |
 
@@ -139,13 +139,14 @@ to the published NAACL 2027 call on 2026-11-24:
   ("Language as a Medium for Agentic Communication") and presentation
   policy now come from the live call; NAACL 2024/2025 dates and mechanics
   remain **historical anchors** that show the machine's shape.
-- Anything still unpinned is marked **待核实** in the source map, and
+- Items NAACL has not published yet (registration fees, travel support,
+  venue building) are listed in the source map, and
   skills route the reader to live pages at every deadline-sensitive step.
 - ARR mechanics (page budgets, checklist enforcement, preprint policy,
   cycle cadence) change between cycles; the CFP and dates pages govern,
   and this pack defers to them by construction.
 - When the edition after NAACL 2027 publishes its call, update: the
-  source map's edition status and 待核实 section, the workflow skill's
+  source map's edition status and recheck section, the workflow skill's
   calendar block, the submission skill's check-zero example, and this
   README's second structural fact.
 

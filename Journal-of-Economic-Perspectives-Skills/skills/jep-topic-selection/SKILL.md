@@ -14,7 +14,7 @@ description: Use when deciding whether a topic is right for the Journal of Econo
 
 ## The JEP fit bar
 
-JEP publishes **accessible synthesis for a broad audience of economists**, readable by **90 percent or more of the AEA membership** (检索于 2026-12-27；以官网为准). It does **not publish literature reviews**: you need a point of view on the topic, not only a body of work to report. A JEP topic is judged on four axes — a topic must clear all four, not just one.
+JEP publishes **accessible synthesis for a broad audience of economists**, readable by **90 percent or more of the AEA membership** (检索于 2026-12-27；以官网为准). It does **not publish literature reviews**: you need a point of view on the topic, not only a body of work to report. This pack screens a topic on four axes (its own test, not JEP's wording) — a topic should clear all four, not just one.
 
 | Axis | Pass | Fail |
 |------|------|------|

@@ -19,7 +19,7 @@ description: Use when running the final pre-submission preflight for a Managemen
 - **Portal:** ScholarOne Manuscripts ("Manuscript Central") at **mc.manuscriptcentral.com/mnsc** via INFORMS PubsOnline; a **seven-step** upload workflow (type/title/abstract, file upload, keywords, authors/institutions, reviewers/editors, details/comments, review/submit).
 - **Abstract / keywords:** abstract **250 words or less**; **3–5 keywords**.
 - **Length:** **no formal limit at initial submission**, but the journal prefers **short, focused** papers; **invited revisions** must fit **47 pages double-spaced (25 lines/page)** or **32 pages 1.5-spaced (33 lines/page)**, 11-pt font, 1-inch margins, **online appendix excluded**.
-- **Style:** **author-year (name–date)** in-text citations, e.g., (Norman 1977); alphabetical reference list; double- or 1.5-spaced, 11-pt, 1-inch margins; **PDF preferred**.
+- **Style:** **author-year (name–date)** in-text citations, e.g., (Norman 1977); alphabetical reference list; double- or 1.5-spaced, 11-pt, 1-inch margins; uploaded as a **PDF**.
 - **Review:** **double-anonymous**; a Department Editor and possibly an Associate Editor first screen fit and merit, so select the correct **Department** at submission.
 - **Submission fee:** **USD $79** per original submission (effective Aug 1, 2025); **waived** for current **INFORMS members** at submission and for authors whose **primary affiliation is in a low-/lower-middle-income country**; an **honor-based, no-justification waiver** is available; ability to pay is not visible to the editorial decision hierarchy.
 - **Code and Data Disclosure:** policy effective **June 1, 2019** and revised **April 20, 2026**; authors provide an **AsCollected project-page URL** at submission. Accepted numerical/computational papers must provide data, programs, and other details sufficient to permit replication before production, or an approved alternative disclosure plan for proprietary/sensitive data.
@@ -28,7 +28,7 @@ description: Use when running the final pre-submission preflight for a Managemen
 
 ### Double-anonymization
 
-- [ ] Manuscript contains **no** author names, affiliations, acknowledgments, or funding
+- [ ] Manuscript contains **no** author names, affiliations, acknowledgments, or funding, and **no title page is uploaded**
 - [ ] Self-citations worded neutrally, not "our earlier work"
 - [ ] File metadata/properties scrubbed; file names carry no identifiers
 - [ ] Any **conference-proceedings** version disclosed in the cover letter and the proceedings paper **cited anonymously**
@@ -55,7 +55,7 @@ description: Use when running the final pre-submission preflight for a Managemen
 - [ ] Submission **fee ($79) paid or a waiver claimed** (INFORMS member / low-income economy / honor-based)
 - [ ] **Code and Data Disclosure** package prepared: master script regenerates main-text results where applicable, README, version-pinned environment, data sources, and alternative disclosure plan for proprietary/sensitive data if needed
 - [ ] **AsCollected project-page URL** supplied
-- [ ] Author-contribution disclosure included
+- [ ] Author-contribution table completed on the AsCollected project page
 
 ### References & consistency
 

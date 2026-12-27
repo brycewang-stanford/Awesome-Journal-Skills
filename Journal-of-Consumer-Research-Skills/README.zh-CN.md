@@ -15,7 +15,7 @@
 
 本仓库立场鲜明，**不是**泛泛的"营销写作"工具箱，而是 **JCR 专用**技能栈，围绕 JCR 的核心门槛构建：必须做出清晰的**概念性贡献**，即*推进、深化或推翻*关于消费的既有理论，并以恰当的经验证据支撑。涵盖消费者行为选题、跨学科理论建构、在心理学/人类学/社会学/经济学之间的文献定位、多研究实验设计与消费者文化理论（CCT）设计、过程证据与可信度、概念贡献陈述、芝加哥体例的图表与文风、ScholarOne 投稿、双向匿名评审，以及多轮 R&R 回应。
 
-> 仅沉淀稳定规范。主编、费用、具体上限与政策会变动——请始终在 consumerresearcher.com 与 OUP 的 JCR 投稿说明中核实。本技能包事实的访问日期为 **2026-06-01**，见 [`resources/official-source-map.md`](resources/official-source-map.md)；未经核实的条目标记为 **待核实**。
+> 仅沉淀稳定规范。主编、费用、具体上限与政策会变动——请始终在 consumerresearcher.com 与 OUP 的 JCR 投稿说明中核实。本技能包事实的首次访问日期为 **2026-06-01**（主要页面已于 2026-11-24 复核），见 [`resources/official-source-map.md`](resources/official-source-map.md)；未经核实的条目标记为 **待核实** 或 **需复核**。
 
 ---
 
@@ -32,7 +32,7 @@ JCR 的约束与其他营销/行为类期刊有实质差异：
 | 篇幅       | **60 页双倍行距**，图表**嵌入正文且计入篇幅**              | 是页数上限而非字数上限；40 MB 网络附录承载溢出内容  |
 | 透明度     | 第 6 步**数据收集声明** + 稿内**数据与材料可得性声明**    | 默认向评审团队提供匿名数据（2026-09-24 修订）；数据保留 7 年 |
 | 体例       | **芝加哥格式手册**（非 APA）；Word/RTF/PDF 上传            | 文献请配置为芝加哥而非 APA                          |
-| 评审       | **双向匿名**；ScholarOne；发展性、多轮                     | 首轮直接录用几乎闻所未闻                            |
+| 评审       | **双向匿名**；ScholarOne；发展性、多轮                     | 不要指望首轮直接录用                                |
 | 费用       | **无**投稿或发表费（OUP 订阅模式）                         | 仅可选的开放获取与彩印费用                          |
 
 泛用的"科学写作"或"营销方法"技能包无法覆盖这些约束。
@@ -117,8 +117,8 @@ jcr-rebuttal
 
 ### 资源
 
-- [`resources/external_tools.md`](resources/external_tools.md) —— 被试招募（Prolific/CloudResearch/Qualtrics）、分析（R/PROCESS/聚光分析）、CCT 工具（NVivo/ATLAS.ti），以及 JCR 指定仓库（OSF/Harvard Dataverse/QDR/ResearchBox）
-- [`resources/official-source-map.md`](resources/official-source-map.md) —— 每条核实事实背后的 JCR/OUP 官方网址（访问日期 2026-06-01）
+- [`resources/external_tools.md`](resources/external_tools.md) —— 被试招募（Prolific/CloudResearch/Qualtrics）、分析（R/PROCESS/聚光分析）、CCT 工具（NVivo/ATLAS.ti），以及第三方数据仓库（Harvard Dataverse/QDR/ResearchBox）
+- [`resources/official-source-map.md`](resources/official-source-map.md) —— 每条核实事实背后的 JCR/OUP 官方网址（首次访问 2026-06-01，主要页面 2026-11-24 复核）
 
 ---
 

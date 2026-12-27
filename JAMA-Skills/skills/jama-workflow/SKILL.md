@@ -9,7 +9,7 @@ description: Use when deciding which jama-* sub-skill to invoke next, or when se
 
 This is the router. It does not replace any specialized skill; it tells you **which jama-* skill to use for the stage you are at** when preparing an Original Investigation (or systematic review / meta-analysis) for JAMA.
 
-Default assumption: unless the user says the target is a different journal, treat the manuscript as aimed at JAMA — a big-four general medical journal (alongside NEJM, The Lancet, The BMJ) that demands **general medical importance**, a clean **EQUATOR-aligned reporting standard** (CONSORT / STROBE / PRISMA / STARD), prospective **trial registration**, and dedicated **statistical review**.
+Default assumption: unless the user says the target is a different journal, treat the manuscript as aimed at JAMA — a big-four general medical journal (alongside NEJM, The Lancet, The BMJ) that demands **general medical importance**, a clean **EQUATOR-aligned reporting standard** (CONSORT / STROBE / PRISMA / STARD), prospective **trial registration**, and statistics that hold up under close review.
 
 ## When to trigger
 

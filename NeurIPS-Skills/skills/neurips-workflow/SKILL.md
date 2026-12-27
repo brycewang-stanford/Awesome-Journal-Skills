@@ -1,6 +1,6 @@
 ---
 name: neurips-workflow
-description: Use when planning and sequencing a full NeurIPS manuscript workflow from topic and track selection through writing, the mandatory Paper Checklist, OpenReview submission, double-blind review, author response, decision, camera-ready, artifact release, and rerouting to the Datasets & Benchmarks track, a workshop, or MLRC/TMLR.
+description: Use when planning and sequencing a full NeurIPS manuscript workflow from topic and track selection through writing, the mandatory Paper Checklist, OpenReview submission, double-blind review, author response, decision, camera-ready, artifact release, and rerouting to the Evaluations & Datasets track, a workshop, or MLRC/TMLR.
 ---
 
 # NeurIPS Workflow
@@ -11,7 +11,7 @@ the work so a manuscript does not arrive at submission with hidden policy or evi
 NeurIPS is a conference, not a journal: it has no standing editor-in-chief and no article-processing
 charge. The rotating leadership is the per-edition General Chairs and Program Chairs (2026 General
 Chairs: Hsuan-Tien Lin and Razvan Pascanu, verified 2026-06-22), and the cost model is registration
-fees, not APCs — proceedings are open-access on OpenReview. Conference organizers rotate yearly, so
+fees, not APCs — proceedings are open access (OpenReview and proceedings.neurips.cc). Conference organizers rotate yearly, so
 re-check the current CFP and committees page rather than carrying a name forward.
 
 ## Stage map
@@ -44,16 +44,16 @@ for the live calendar.
 | Gate | What locks here | Skill to finish before it |
 | --- | --- | --- |
 | OpenReview profiles | every author needs an active, complete profile | `neurips-submission` |
-| Abstract deadline | title, abstract, and author list freeze (order may change after) | `neurips-topic-selection`, `neurips-related-work` |
+| Abstract deadline | title and abstract registered; author list freezes (order may change after) | `neurips-topic-selection`, `neurips-related-work` |
 | Full-paper deadline | PDF, checklist, and code/data ZIP submitted together | `neurips-experiments`, `neurips-supplementary` |
 | Reviews released | nothing changes; you read and triage | `neurips-review-process` |
 | Author-response window | rebuttal through OpenReview, no new paper version | `neurips-author-response` |
-| Decision | accept (spotlight/poster) or reject | `neurips-camera-ready` if accepted |
+| Decision | accept (poster or oral; confirm the year's presentation categories) or reject | `neurips-camera-ready` if accepted |
 | Camera-ready | de-anonymize, finalize checklist, public artifacts | `neurips-camera-ready`, `neurips-artifact-evaluation` |
 
 ## Track-fork early warning
 
-Decide the track before drafting, because the Datasets & Benchmarks track, Position Papers track, and
+Decide the track before drafting, because the Evaluations & Datasets track, Position Papers track, and
 MLRC/TMLR reproducibility route each have a distinct call, checklist emphasis, and review rubric. A
 dataset paper forced into the main track, or a reproduction study that belongs in MLRC, wastes a full
 cycle. If `neurips-topic-selection` flags a fork, resolve it before any other stage.

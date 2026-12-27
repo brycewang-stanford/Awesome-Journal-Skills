@@ -62,7 +62,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Official author guidelines: https://cvpr.thecvf.com/Conferences/2027/AuthorGuidelines and call https://cvpr.thecvf.com/Conferences/2027/CallForPapers (CVPR 2027, Seattle, June 20-24, 2027). Source: the `cvpr-skills` depth pack's official source map, verified 2026-11-24.
+- Official author guidelines: https://cvpr.thecvf.com/Conferences/2027/AuthorGuidelines and call https://cvpr.thecvf.com/Conferences/2027/CallForPapers (CVPR 2027, Seattle, June 20-24, 2027). Source: the `cvpr-skills` depth pack's official source map, verified 2026-12-27.
 - Verified essentials, as of that date:
   - The 2027 submission window has closed (registration November 10, papers November 16, supplement November 23, 2026). Reviews are released January 25, rebuttals run to February 1, and decisions are due February 25, 2027.
   - Length: 8 pages including figures and tables; extra pages only for cited references and the LLM Usage Statement.

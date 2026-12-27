@@ -20,7 +20,7 @@ POM is the flagship of the Production and Operations Management Society (POMS), 
 
 ## Pick the target Department before anything else
 
-POM's defining structural norm: you submit to **one named Department**, and the cover letter must target it. Choosing the department shapes the framing, the reviewers, and the relevant literature. Common departments include Behavioral Operations, Supply Chain Management, Healthcare Operations, Sustainable Operations, Operations Management Data Analytics, and Manufacturing Operations, plus interface departments (POM-Finance, POM-Marketing, POM-Information Systems). The exact roster rotates — verify the live list (待核实).
+POM's defining structural norm: you submit to **one named Department**. Choosing the department shapes the framing, the reviewers, and the relevant literature. The [POMS departments page](https://www.poms.org/journal/review_board/) listed 21 departments on 2026-12-27, including Behavioral Operations, Supply Chain Management, Healthcare Operations Management, Sustainable Operations, Operations Management Data Analytics, Manufacturing Operations, Service Operations Management, and Revenue Management and Market Analytics, plus interface departments (POM-Accounting, POM-Economics, POM-Finance, POM-Information Systems, POM-Marketing). The full list is in `resources/official-source-map.md`. Department Editors rotate, so recheck the page when you submit.
 
 ## Strong vs. weak POM signals
 

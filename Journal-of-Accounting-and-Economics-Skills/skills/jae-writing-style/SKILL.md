@@ -1,6 +1,6 @@
 ---
 name: jae-writing-style
-description: Use when polishing the prose of a Journal of Accounting and Economics (JAE) manuscript — economics-paper conventions (precise, hypothesis-driven, restrained), Elsevier author-date (Harvard) referencing, numbered sections, and the mandatory Highlights/keywords/JEL packaging — so the writing matches the positive-accounting tradition.
+description: Use when polishing the prose of a Journal of Accounting and Economics (JAE) manuscript — economics-paper conventions (precise, hypothesis-driven, restrained), Elsevier author-date (Harvard) referencing, numbered sections, and the Highlights/keywords/JEL packaging — so the writing matches the positive-accounting tradition.
 ---
 
 # Writing Style for JAE (jae-writing-style)
@@ -24,9 +24,10 @@ Use **numbered sections** (1. Introduction, 2. Background/Hypotheses, 3. Data an
 
 - **References**: Elsevier author-date (Harvard) — in-text by author name and year; reference list alphabetical then chronological, with a/b/c suffixes for same-author/same-year works. Use the `[dataset]` tag for cited data.
 - **LaTeX**: the Elsevier `elsarticle.cls` class with BibTeX is recommended; single-column native format.
-- **Highlights** (mandatory): 2-5 bullet points, **max 125 characters each**, summarizing the contribution.
-- **Keywords**: up to **6**, American spelling.
-- **JEL codes**: up to **6** — required, signaling the economics-discipline orientation.
+- **Highlights** (mandatory): 3-5 bullet points, **max 85 characters each including spaces**, summarizing the contribution.
+- **Abstract**: at most **250 words**.
+- **Keywords**: **1 to 7**, in English.
+- **JEL codes**: up to **6** (2024 archived Guide; current wording 待核实), signaling the economics-discipline orientation.
 
 ## Precision over hedging
 
@@ -38,7 +39,7 @@ Economics referees punish vague causal verbs. Say "is associated with" for corre
 - [ ] Active voice, present tense for findings; no normative/promotional language
 - [ ] Numbered sections and subsections; hypotheses map to tables
 - [ ] Elsevier author-date (Harvard) references; alphabetical-then-chronological
-- [ ] Highlights (2-5 bullets, ≤125 chars), ≤6 keywords, ≤6 JEL codes present
+- [ ] Highlights (3-5 bullets, ≤85 chars), 1-7 keywords, ≤6 JEL codes present
 - [ ] Causal verbs matched to identification; constructs defined consistently
 
 ## Anti-patterns
@@ -66,7 +67,7 @@ Use this as a second-pass capability check. First lock the economic mechanism, a
 【Voice/tense】active, present-for-findings; normative language removed
 【Sections】numbered; hypotheses ↔ tables aligned
 【References】Elsevier author-date (Harvard) verified
-【Packaging】Highlights ≤125 chars ×(2-5); keywords ≤6; JEL ≤6
+【Packaging】Highlights ≤85 chars ×(3-5); keywords 1-7; JEL ≤6
 【Causal verbs】matched to identification
 【Next step】jae-submission
 ```

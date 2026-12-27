@@ -31,7 +31,7 @@ page rather than carrying a name forward.
 | Conference | March 20-24, 2027, Salt Lake City, with CGO, PPoPP, and CC |
 
 Submission for 2027 is closed. For a new paper the target is HPCA 2028, whose call and
-dates were not found on that date (待核实); late July is only the recent pattern.
+dates were not published as of 2026-12-28; late July is only the recent pattern.
 
 ## The shape of the HPCA year
 

@@ -14,7 +14,7 @@ description: Use when understanding how Journal of Operations Management (JOM) e
 
 ## The Department-routed pipeline
 
-JOM is organized into **12 Departments**, each with its own Department Editors and mission. Your submission is routed to a Department (you named two, one preferred). The Department Editor oversees evaluation within that Department's conversation, typically assigning an Associate Editor who manages reviewers from the Editorial Review Board (ERB) and elsewhere. This is analogous to, but distinct from, INFORMS-style departmental area-editor routing.
+JOM is organized into **12 Departments**, each with its own Department Editors and mission. Your submission is routed to a Department (you named two, one preferred). The Managing Editor first assigns the paper to one of the Co-Editors-in-Chief for a preliminary screen. If it passes, the Department Editor assembles a review team, typically two or three reviewers and an Associate Editor. Reviewers get four weeks; the AE reviews the manuscript concurrently and has two more weeks to report. The Department Editor recommends a decision and the Editor-in-Chief makes it. This is analogous to, but distinct from, INFORMS-style departmental area-editor routing.
 
 ## Asymmetric double-anonymous review
 
@@ -42,12 +42,12 @@ The asymmetric anonymity rule has practical consequences worth tabulating. This 
 
 | Party | Sees author identity? | Primary role |
 |-------|-----------------------|--------------|
-| Editors-in-Chief | Yes | Final decision authority; assign Departments |
-| Department Editor | Yes | Frames evaluation within the Department's conversation |
-| Associate Editor | No (author-blind) | Manages reviewers, synthesizes the recommendation |
+| Editors-in-Chief | Yes | Preliminary screen; final decision |
+| Department Editor | Yes | Assembles the review team; recommends a decision |
+| Associate Editor | No (author-blind) | Reviews the manuscript alongside the reviewers; reports to the Department Editor |
 | Reviewers (ERB and others) | No (author-blind) | Assess contribution, method, and operations centrality |
 
-Keep the manuscript fully anonymized so AEs and reviewers cannot infer you; supply full identities only in the portal author fields.
+Keep the manuscript fully anonymized so AEs and reviewers cannot infer you; supply full identities only on the separate title page and in the portal author fields.
 
 ## What desk-rejects before review
 

@@ -11,7 +11,7 @@
 
 English | [简体中文](README.zh-CN.md)
 
-Agent skill stack for manuscripts targeted at **《世界经济》 (The Journal of World Economy)** — the flagship international / open-economy journal of the China Academy of Social Sciences, jointly run by the Chinese Society of World Economy and the CASS Institute of World Economics and Politics (IWEP) (monthly; ISSN 1002-9621; CN 11-1138/F).
+Agent skill stack for manuscripts targeted at **《世界经济》 (The Journal of World Economy)** — the flagship international / open-economy journal of the Chinese Academy of Social Sciences, jointly run by the Chinese Society of World Economy and the CASS Institute of World Economics and Politics (IWEP) (monthly; ISSN 1002-9621; CN 11-1138/F).
 
 This repository is opinionated. It is **not** a generic empirical-economics writing toolbox. It is a **Journal-of-World-Economy-specific** stack built around the journal's defining bar: **the international / open-economy dimension and explicit transmission channels — not domestic policy evaluation dressed up with one "global" sentence.**
 
@@ -21,7 +21,7 @@ Verified journal facts live in [`resources/journal-profile.md`](resources/journa
 
 ## Why a Separate Stack?
 
-《世界经济》 imposes constraints that differ from the domestic empirical journals (经济研究 / 中国工业经济 / 金融研究 / 经济学季刊):
+《世界经济》 imposes constraints that differ from the domestic empirical journals (经济研究 / 中国工业经济 / 金融研究 / 经济学季刊). Only the Notes and Abstract rows are official rules; the other rows are this pack's reading of the journal:
 
 | Constraint | Journal of World Economy | Implication |
 |------------|--------------------------|-------------|
@@ -69,6 +69,9 @@ Verified journal facts live in [`resources/journal-profile.md`](resources/journa
 ### Option B — Manual Copy
 
 ```bash
+git clone https://github.com/brycewang-stanford/awesome-journal-skills.git
+cd awesome-journal-skills/Journal-of-World-Economy-Skills
+
 mkdir -p ~/.claude/skills && cp -R skills/jwe-* ~/.claude/skills/
 # or
 mkdir -p ~/.codex/skills && cp -R skills/jwe-* ~/.codex/skills/

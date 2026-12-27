@@ -27,7 +27,7 @@ JEL referees do **not** check an identification strategy or replicate results �
 
 Referees of a survey are often **the surveyed authors themselves** — the people whose work is being weighed will read how you weighed it. This makes balance and accurate attribution not just ethical but strategic.
 
-> A useful frame: the editor recruits referees partly to *test coverage and fairness*, not to re-run statistics. A referee who can name an omitted literature, or who feels their school was caricatured, is the single most common cause of a major-revision verdict on a survey — both are preventable upstream by `jel-literature-synthesis` and `jel-comprehensiveness-and-balance`.
+> A useful frame: the editor recruits referees partly to *test coverage and fairness*, not to re-run statistics. A referee who can name an omitted literature, or who feels their school was caricatured, is a likely source of a major-revision verdict on a survey — both are preventable upstream by `jel-literature-synthesis` and `jel-comprehensiveness-and-balance`.
 
 ## Scope negotiation with the editor
 

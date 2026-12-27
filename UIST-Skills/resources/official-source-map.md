@@ -1,16 +1,18 @@
 # Official Source Map - UIST
 
 Access date: 2026-07-08 (first build). Submission rules, timetable, size caps, AI-use
-policy, open-access charges, chairs and awards **re-verified 2026-11-24** against the live
-`uist.acm.org/2026/` and `uist.acm.org/2027/` pages, read directly.
+policy, open-access charges, chairs and awards re-read 2026-11-24 against the live
+`uist.acm.org/2026/` and `uist.acm.org/2027/` pages; the CFP, Author Guide, attending, program,
+announcements and UIST 2027 pages **re-verified 2026-12-28**, read directly.
 
-**Edition status, checked 2026-11-24.** UIST 2026 — the 39th edition, Detroit, Michigan,
+**Edition status, checked 2026-12-28.** UIST 2026 — the 39th edition, Detroit, Michigan,
 USA, November 2-5, 2026 — has met; its main and adjunct proceedings are published
 (DOI 10.1145/3830398 and 10.1145/3830397) and its awards are posted. The next edition,
 **UIST 2027**, is announced on its own home page: **Vienna, Austria, October 26-29, 2027**
 at VIECON (Vienna Congress & Convention Center), with workshops and the Doctoral Symposium
 on October 26 and the main conference October 27-29. That page lists the Papers deadlines
-as **abstract March 31, full paper April 7, supplementary materials April 9** (2027), and
+as **abstract March 31, full paper April 7, supplementary materials April 9** (2027), all at
+**5:00 PM Vienna time** (not 11:59 pm AoE as in 2026), and
 the UIST 2027 organizers page names the General Chairs and Program Chairs (source 11).
 A Call for Associate Chairs went out on November 20, 2026. **The UIST 2027 Call for
 Participation and Author Guide are not yet published**: the `/2027/cfp/` and
@@ -46,11 +48,13 @@ confirmed through the Crossref metadata for their DOIs.
 | 8 | https://uist.acm.org/2026/archive/ (and edition pages such as https://uist.acm.org/uist2014/previous.php) | Lasting Impact Award list (2025: Carter et al., UltraHaptics, UIST 2013; 2024: Wobbrock, Wilson & Li, the $1 recognizer, UIST 2007) and the Best Paper archive, which lists Sikuli (Yeh, Chang & Miller) as a **2009 Best Student Paper**. Earlier lineage used for exemplars: 2011 Hinckley et al. (UIST 2000); 2012 Dietz & Leigh, DiamondTouch (UIST 2001); 2013 Rekimoto & Nagao (UIST 1995); 2014 Kristensson & Zhai, SHARK2 (UIST 2004). | 2026-11-24 |
 | 9 | https://dl.acm.org/conference/uist | ACM DL conference hub confirming UIST as a SIGCHI/SIGGRAPH-sponsored annual symposium with archival main and adjunct proceedings. | 2026-07-08 |
 | 10 | https://uist.acm.org/2026/cfp/ (Doctoral Symposium and Student Innovation Contest sections) | Doctoral Symposium held in person on Monday, November 2, 2026; abstracts max 4 pages + references, not anonymous. Student Innovation Contest 2026 partnered with EmotiBit; proposals due June 15, 2026. | 2026-11-24 |
-| 11 | https://uist.acm.org/2027/ and https://uist.acm.org/2027/organizers.html | UIST 2027: Vienna, Austria, VIECON, October 26-29, 2027 (workshops + Doctoral Symposium October 26; main conference October 27-29); Papers deadlines abstract March 31, full paper April 7, supplementary materials April 9; Call for Associate Chairs posted November 20, 2026. General Chairs David Lindlbauer (Carnegie Mellon University) and Jessica Cauchard (TU Wien); Program Chairs Sean Follmer, Amy Zhang, Emily Whiting, Nic Marquardt, Anne Roudaut, Radu-Daniel Vatavu, Anusha Withana, Liwei Chan; advisor to the Program Chairs Andy Wilson. | 2026-11-24 |
+| 11 | https://uist.acm.org/2027/ and https://uist.acm.org/2027/organizers.html | UIST 2027: Vienna, Austria, VIECON, October 26-29, 2027 (workshops + Doctoral Symposium October 26; main conference October 27-29); Papers deadlines abstract March 31, full paper April 7, supplementary materials April 9, each 5:00 PM Vienna time; Call for Associate Chairs posted November 20, 2026. General Chairs David Lindlbauer (Carnegie Mellon University) and Jessica Cauchard (TU Wien); Program Chairs Sean Follmer, Amy Zhang, Emily Whiting, Nic Marquardt, Anne Roudaut, Radu-Daniel Vatavu, Anusha Withana, Liwei Chan; advisor to the Program Chairs Andy Wilson. | 2026-11-24; home page 2026-12-28 |
 | 12 | https://uist.acm.org/2026/awards/ | UIST 2026 awards: six Best Papers and twelve Honorable Mentions (committee chaired by Anne Roudaut); the 2026 Lasting Impact Award went to Sikuli (UIST 2009), chaired by Patrick Baudisch. | 2026-11-24 |
 | 13 | https://uist.acm.org/2026/attending/ | UIST 2026 registration (CVENT): full-conference fees, e.g. ACM/SIGCHI member $900 early / $1050 regular / $1150 late; non-member $1050 / $1150 / $1250; students from $500; workshop-only $150. | 2026-11-24 |
 | 14 | https://doi.org/10.1145/3830398 and https://doi.org/10.1145/3830397 | UIST 2026 main proceedings ("Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology", Detroit) and adjunct proceedings, read via Crossref metadata (ACM DL returns 403 to automated fetches). | 2026-11-24 |
 | 15 | https://uist.acm.org/2026/video-guide/ | Video guidance: 1080p or 4K at 16:9; subtitles mandatory as a separate .srt/.sbv file, not burned in; anonymized title slide and file metadata for review. | 2026-11-24 |
+| 16 | https://uist.acm.org/2026/program/ | Talk slots: full papers 12 minutes (10 + 2 for questions), short papers 8 minutes (6 + 2), five parallel tracks. | 2026-12-28 |
+| 17 | https://uist.acm.org/2026/announcements/ | Program chairs' September 2026 post on the 2026 review process: submission, reviewing and score statistics. | 2026-12-28 |
 
 ## Verified 2026-cycle facts used in the skills
 
@@ -65,7 +69,9 @@ confirmed through the Crossref metadata for their DOIs.
   characters, self-contained), decisions June 27, final reviews July 3, upload to PCS
   and TAPS July 31, final acceptance decision August 7, video preview August 14.
   Acceptances are conditional: final acceptance depends on delivering the changes
-  promised in the rebuttal.
+  promised in the rebuttal. The rebuttal answers reviewers' specific questions and "may include
+  novel material as long as it can be fit into the rebuttal length"; external links are barred
+  unless an AC explicitly requests them (source 3, read 2026-12-28).
 - Format: two-column `acmart` with `[sigconf,review,anonymous]` for review (or the
   two-column Word template); 10-page standard and 5-page short limits excluding
   references and appendices; acknowledgements count toward the limit; exceeding the
@@ -95,7 +101,7 @@ confirmed through the Crossref metadata for their DOIs.
 - UIST has no standing editor-in-chief; general, program, and track chairs are
   appointed per edition and rotate (sources 4 and 11 list the 2026 and 2027 committees).
 
-## Resolved on 2026-11-24 (removed from 待核实)
+## Resolved on 2026-11-24
 
 - Sikuli (Yeh, Chang & Miller, UIST 2009) **Best Student Paper** — confirmed on the
   official UIST archive (source 8); it also received the **2026 Lasting Impact Award**
@@ -109,16 +115,23 @@ confirmed through the Crossref metadata for their DOIs.
 - ACM open-access terms and 2026 APC for UIST authors — source 2.
 - PCS file-size caps (20 MB PDF, 250 MB video, 300 MB total) — source 2.
 
-## Still unconfirmed (待核实)
+## Resolved on 2026-12-28
 
-- Whether in-person presentation was mandatory for UIST 2026 papers, and any
-  remote-presentation option — the CFP says only "Talk at the conference delivered by
-  one or more authors"; no explicit remote policy found.
-- Acceptance statistics for the 2026 Papers track (the Author Guide only says rates
-  have historically been 20-25%).
-- Every UIST 2027 rule beyond the deadlines, venue and chairs on the 2027 home and
-  organizers pages: page limits, template, review mode, AI policy and adjunct-track
-  dates await the UIST 2027 CFP and Author Guide.
+- **Presentation.** UIST 2026 was "a fully in-person conference" (Student Volunteers section of the
+  CFP, source 2). Papers are a "talk at the conference delivered by one or more authors of the
+  paper"; the CFP, Author Guide and attending page state no remote option. Talk slots: source 16.
+- **2026 Papers statistics** (source 17): 1,259 complete submissions, 33% more than in 2025; 1,175
+  went to full review after desk rejection, with four reviews each. The post reports 21.4%
+  accepted among the reviewed papers in its data, which leaves out desk rejects and a few papers
+  with chair conflicts; it gives no overall accepted count. Papers with a pre-rebuttal mean score
+  of 2.50 or below were almost never accepted (0% up to 2.00; 1.8% for 2.01-2.50), against 19.5%
+  for 2.51-3.00, 77.9% for 3.01-3.50 and 98.4% above 3.50. Scores changed for 36.9% of papers after
+  the rebuttal. The Author Guide says rates have historically been 20-25%.
+
+## Recheck each cycle
+
+- UIST 2027 page limits, template, review mode, AI policy and adjunct-track dates: not published
+  as of 2026-12-28. `/2027/cfp/` still serves the 2026 text and dates.
 
 ## Machine-readable submission rules
 
@@ -129,7 +142,7 @@ python3 tools/venue_rules.py --check fails if the two disagree.
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "UIST 2026",
-  "verified": "2026-11-24",
+  "verified": "2026-12-28",
   "rules": {
     "main_text_pages_max": {"value": 10, "source": "https://uist.acm.org/2026/cfp/", "note": "UIST 2026 Papers (latest published rules; UIST 2027 CFP not yet out): 10 pages standard, 5 pages short; references and appendices excluded, acknowledgements counted; over-limit is a desk reject; +10% at camera-ready"},
     "page_limit_includes_references": {"value": false, "source": "https://uist.acm.org/2026/cfp/"},
@@ -144,7 +157,7 @@ python3 tools/venue_rules.py --check fails if the two disagree.
     "llm_policy": {"value": "avoid generating content with AI agents/LLMs; using them to edit and check the authors' own text is allowed", "source": "https://uist.acm.org/2026/cfp/"},
     "data_code_policy": {"value": "open source and artifacts welcomed but optional and not used as evaluation criteria", "source": "https://uist.acm.org/2026/cfp/"},
     "apc": {"value": "ACM Open; authors outside ACM Open institutions pay an APC, subsidised for 2026 at USD 250 (ACM/SIG members) / 350 (non-members)", "source": "https://uist.acm.org/2026/cfp/"},
-    "abstract_words_max": {"value": null, "note": "not stated on the official pages as of 2026-11-24"}
+    "abstract_words_max": {"value": null, "note": "not stated on the official pages as of 2026-12-28"}
   }
 }
 ```

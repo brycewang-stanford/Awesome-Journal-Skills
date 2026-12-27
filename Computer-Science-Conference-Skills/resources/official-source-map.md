@@ -8,8 +8,8 @@ This map covers the 155 conference profiles in the bundle. It names the official
 
 | How read | Venues | Meaning |
 |---|---:|---|
-| direct | 146 | The official page in the table was opened on its own site. |
-| archive | 7 | The main rules were read in a Wayback Machine copy, because the live page refused or did not serve automated reads, or was not tried. |
+| direct | 148 | The official page in the table was opened on its own site. |
+| archive | 5 | The main rules were read in a Wayback Machine copy, because the live page refused or did not serve automated reads, or was not tried. |
 | search | 2 | The main rules were seen only as search-engine renderings of the official page. |
 | depth pack's map only | 0 | No venue rests only on the source map of a depth pack in this repository. |
 | not read | 0 | |
@@ -55,7 +55,7 @@ Venues are in roster order. `conference-roster.md` gives a starting page for eac
 | `acm-conference-on-recommender-systems` (RecSys) | https://recsys.acm.org/recsys27/call/ | direct | RecSys 2027 Main Track: abstract April 1, paper April 8, 2027. Rules for other tracks not checked. |
 | `the-web-conference` (WWW) | https://www2027.thewebconf.org/research-track-papers/ | direct | WWW 2027 long, short, industry and resource deadlines have passed; PhD symposium due January 6, showcase and forum January 7, 2027. |
 | `acm-international-conference-on-web-search-and-data-mining` (WSDM) | https://www.wsdm-conference.org/2027/cffp.html | direct | WSDM 2027 paper deadlines have passed; for 2028 only a call for hosts exists. |
-| `acm-international-conference-on-information-and-knowledge-management` (CIKM) | https://cikm2026.diag.uniroma1.it/full-research-papers/ | direct | CIKM 2026 has met. CIKM 2027 is planned for Sydney, dates provisional, no call yet. |
+| `acm-international-conference-on-information-and-knowledge-management` (CIKM) | https://cikm2026.diag.uniroma1.it/full-research-papers/ | direct | CIKM 2026 has met. CIKM 2027 is planned for Sydney, no call yet; dates conflict (read 2026-12-28): November 1-5 on https://cikm2027.org/, October 25-29 on the [SIGWEB calendar](https://www.sigweb.org/conference/36th-acm-international-conference-on-information-and-knowledge-management-cikm/). |
 | `international-semantic-web-conference` (ISWC) | https://iswc2026.semanticweb.org/#/calls/research | direct | Rules are from ISWC 2026. ISWC 2027: Montevideo, October 24-28, 2027, no call yet. iswc.net leads to a different event (UbiComp/ISWC). |
 | `international-conference-on-knowledge-capture` (K-CAP) | https://easychair.org/cfp/k-cap-2027 | direct | K-CAP 2027: Pittsburgh, September 13-15, 2027; submission deadlines not posted. Odd years only. |
 | `international-conference-on-automated-planning-and-scheduling` (ICAPS) | https://icaps27.icaps-conference.org/calls/cfp/ | direct | ICAPS 2027 deadline has passed. |
@@ -99,7 +99,7 @@ Venues are in roster order. `conference-roster.md` gives a starting page for eac
 | `joint-international-conference-on-computational-linguistics-language-resources-and-evaluation` (LREC-COLING) | https://www.elra.info/elra-events/lrec/ | direct | **No joint edition open**: held jointly in 2024 only; LREC and COLING now run separate calls. No LREC 2028 host, dates or call found. |
 | `starsem-conference-on-computational-semantics` (\*SEM) | https://starsem-2027.github.io/calls/ | direct | \*SEM 2027 (Kyoto): ARR commitment March 19, direct submission April 12, 2027. starsem.org no longer leads to the current edition. |
 | `interspeech` (INTERSPEECH) | https://interspeech2027.org/calls/call_for_papers/ | direct | Interspeech 2027 (São Paulo, August 29 - September 2, 2027): call and mandatory LaTeX kit are live; the submission link was not. |
-| `ieee-international-conference-on-acoustics-speech-and-signal-processing` (ICASSP) | https://2027.ieeeicassp.org/call-for-papers/ | archive | ICASSP 2027 deadline has passed. The live call refused automated reads (403); the paper kit and portal pages were read directly. |
+| `ieee-international-conference-on-acoustics-speech-and-signal-processing` (ICASSP) | https://2027.ieeeicassp.org/call-for-papers/ | direct | ICASSP 2027 deadline has passed; no ICASSP 2028 call is out. |
 | `ieee-automatic-speech-recognition-and-understanding-workshop` (ASRU) | https://2027.ieeeasli.org/call-for-papers/ | direct | **Merged**: from 2027, ASRU and SLT become IEEE ASLI. ASLI 2027 (Singapore) papers due April 21, 2027. |
 | `ieee-spoken-language-technology-workshop` (SLT) | https://2027.ieeeasli.org/call-for-papers/ | direct | **Merged**: SLT 2026 was the last standalone edition; from 2027, SLT and ASRU become IEEE ASLI. The ASLI call does not state anonymity or portal. |
 | `acm-sigir-conference-on-research-and-development-in-information-retrieval` (SIGIR) | https://sigir2027.org/pages/submit-full.html | direct | SIGIR 2027 full papers: abstract January 14, paper January 21, 2027. Review mode and portal differ by track. |
@@ -108,7 +108,7 @@ Venues are in roster order. `conference-roster.md` gives a starting page for eac
 | `acm-ieee-joint-conference-on-digital-libraries` (JCDL) | https://2026.jcdl.org/call-for-papers/ | direct | JCDL 2026 has met; no 2027 host, date or call found. |
 | `conference-and-labs-of-the-evaluation-forum` (CLEF) | https://clef2026.clef-initiative.eu/calls/papers/ | direct | CLEF 2027 (Bucharest): papers due May 18, 2027; its paper call is not posted, so format rules are from 2026. |
 | `text-retrieval-conference` (TREC) | https://trec.nist.gov/cfp.html | direct | Evaluation campaign: teams register and submit runs, not papers for review. TREC 2026 participation is closed; TREC 2027 starts in early 2027. |
-| `ieee-international-conference-on-robotics-and-automation` (ICRA) | https://2027.ieee-icra.org/contribute/call-for-icra-2027-papers-now-accepting-submissions/ | archive | ICRA 2027 submission is closed. The live site refused automated reads (403); no 2028 call found. |
+| `ieee-international-conference-on-robotics-and-automation` (ICRA) | https://2027.ieee-icra.org/contribute/call-for-icra-2027-papers-now-accepting-submissions/ | direct | ICRA 2027 submission is closed; live call read 2026-12-28. No 2028 call found. |
 | `ieee-rsj-international-conference-on-intelligent-robots-and-systems` (IROS) | https://2026.ieee-iros.org/contribute/call-for-papers/ | direct | Rules are from IROS 2026. IROS 2027: Florence, September 27 - October 1, 2027, no call yet. |
 | `robotics-science-and-systems` (RSS) | https://roboticsconference.org/information/cfp/ | direct | RSS 2027 Stage 1 closed December 4, 2026. |
 | `conference-on-robot-learning` (CoRL) | https://www.corl.org/contributions/instruction-for-authors | direct | CoRL 2026 has met; no 2027 site found. |
@@ -122,7 +122,7 @@ Venues are in roster order. `conference-roster.md` gives a starting page for eac
 | `international-symposium-on-distributed-autonomous-robotic-systems` (DARS) | https://kuralab.github.io/dars2026/cfp.html | direct | DARS 2026 has met; biennial, no later call found. The call states no anonymity rule. |
 | `acm-chi-conference-on-human-factors-in-computing-systems` (CHI) | https://chi2027.acm.org/authors/papers/ | direct | CHI 2027 deadline has passed. CHI 2028: Cape Town, May 8-12, 2028, no Papers call yet. |
 | `acm-symposium-on-user-interface-software-and-technology` (UIST) | https://uist.acm.org/2026/cfp/ | direct | UIST 2026 has met. The 2027 call pages exist but still hold 2026 text, so limits are 2026 rules. |
-| `acm-conference-on-computer-supported-cooperative-work-and-social-computing` (CSCW) | https://cscw.acm.org/2027/submit/ | direct | **Changed model**: from CSCW 2027, rolling submission to PACM HCI (CSCW), no paper deadline. Word range and LLM rule were read in an archived copy of the rolling call. |
+| `acm-conference-on-computer-supported-cooperative-work-and-social-computing` (CSCW) | https://cscw.acm.org/2027/submit/ | direct | **Changed model**: from CSCW 2027, rolling submission to PACM HCI (CSCW), no paper deadline. Word range, template and portal were seen on the PACM HCI CSCW track page through search renderings; the LLM rule only in an archived copy of the rolling call and the CSCW 2026 call. |
 | `acm-conference-on-designing-interactive-systems` (DIS) | https://dis.acm.org/2027/call-for-papers/ | direct | DIS 2027 abstract January 11, paper January 18, 2027. |
 | `acm-conference-on-intelligent-user-interfaces` (IUI) | https://iui.acm.org/2027/call-for-papers/ | direct | IUI 2027 deadlines have passed; meets February 8-11, 2027. The page gives only the 2026 APC rate. |
 | `acm-international-joint-conference-on-pervasive-and-ubiquitous-computing` (UbiComp) | https://dl.acm.org/journal/imwut/author-guidelines | archive | Full papers go to the journal PACM IMWUT, not to a conference deadline. UbiComp/ISWC 2027: Seoul, October 3-7, 2027. |

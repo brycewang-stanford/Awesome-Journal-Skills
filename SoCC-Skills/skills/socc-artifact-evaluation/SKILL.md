@@ -87,7 +87,7 @@ testbed.
 ## Output format
 
 ```text
-[Track status] SoCC AE track confirmed for this edition? yes/no/待核实
+[Track status] SoCC AE track confirmed for this edition? yes/no/not announced yet
 [Target badges] Available / Functional / Reusable / Reproduced
 [Artifact role] anonymized review artifact / public badge artifact
 [Contents] <system/workloads/trace/scripts/testbed-desc/provenance/license>

@@ -37,9 +37,9 @@ renamed itself to counter.
   Anthology; their evidentiary weight differs, their citability does not.
 - **Preprints** are citable but never load-bearing for a "prior work already
   established X" claim — flag them as preprints.
-- **Concurrent work** (surfaced within a few months of your upload): cite,
-  mark as concurrent, and do not contort your delta statement around it;
-  ARR guidance shields authors from being scooped by weeks.
+- **Concurrent work** (appearing less than 3 months before the submission
+  deadline, per the ARR CFP): cite, mark as concurrent, and do not contort
+  your delta statement around it; ARR does not oblige detailed comparison.
 - Verify every citation resolves to a real Anthology or DOI entry.
   Fabricated references — an LLM-era failure ARR now polices explicitly —
   are treated as integrity violations, not typos.

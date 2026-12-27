@@ -33,8 +33,8 @@ self-inflicted risk. Reopen the current ARR CFP before finalizing structure.
 - The Limitations section is **mandatory and read**; treat it as part of the argument, not a
   disclaimer. Name the languages you did not cover, the settings you did not test, and the
   claims you cannot support — reviewers reward this and it is explicitly protected.
-- Do not smuggle results into Limitations to dodge the page limit; that is transparent and
-  counterproductive.
+- Do not smuggle results into Limitations to dodge the page limit; ARR reserves the
+  right to desk reject a paper that does.
 
 ## Appendix organization
 

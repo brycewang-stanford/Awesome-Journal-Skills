@@ -61,10 +61,10 @@ description: Use when running the final pre-submission preflight for an Academy 
 
 ## Desk-reject triggers to preempt
 
-1. **It's an empirical study** (reports data, tests hypotheses) — the defining AMR desk reject.
+1. **It's an empirical study** (reports data, tests hypotheses) — outside AMR's mission.
 2. **Incremental theory** — a minor extension with no new construct or mechanism.
 3. **A literature review** with no original theoretical move (AMR is not a review journal).
-4. **Construct proliferation** — relabeling existing ideas (cf. Suddaby, AMR 2010, DOI 10.5465/amr.2010.0419).
+4. **Construct proliferation** — relabeling existing ideas (cf. Suddaby, AMR 2010, DOI 10.5465/amr.35.3.zok346).
 5. **Untestable-in-principle or tautological propositions** (AMR's scope demands "testable knowledge-based claims").
 6. **Poor fit/scope** or anonymization/formatting failures.
 
@@ -116,7 +116,7 @@ it lists as *not checked* still needs the manual items below.
 【Anonymization】body + properties + filenames clean: yes / fix
 【References】AOM style; recent conversation cited; all real: yes / fix
 【Ethics】original, not under review, authorship correct: yes / fix
-【Portal files】anonymized MS + title page + forms: complete / missing [...]
+【Portal files】anonymized MS (no title page) + cover letter + forms: complete / missing [...]
 【Next step】await decision → amr-review-process; R&R → amr-rebuttal
 ```
 

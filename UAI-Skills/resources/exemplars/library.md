@@ -10,8 +10,9 @@
 > **Sibling-volume trap:** UAI, AISTATS, ICML, and COLT all publish through PMLR, so a
 > PMLR URL alone proves nothing about the venue. Check the volume's own title line
 > ("Conference on Uncertainty in Artificial Intelligence") before attributing a paper
-> to UAI. Pre-PMLR UAI papers (roughly pre-2020 editions) live in AUAI Press
-> proceedings and must not be given invented PMLR volume numbers.
+> to UAI. UAI papers from editions before 2019 were published in AUAI Press
+> proceedings; PMLR has since reissued 2008–2018 as volumes R6–R16. Never invent a PMLR
+> volume number for them.
 >
 > **Zero-hallucination rule:** this library provides design positioning only. It states
 > no result numbers, no theorem constants, and no claims beyond what the metadata
@@ -120,8 +121,8 @@ attaches a checkable uncertainty property to its method — the pack's recurring
 2. Prefer quoting title/authors/pages from the `mlresearch/v<N>` GitHub metadata file,
    which is the typeset record.
 3. Record the edition ↔ volume pair against the anchor list in
-   [`../official-source-map.md`](../official-source-map.md) (v124=2020, v161=2021,
-   v180=2022, v216=2023, v244=2024, v286=2025, v337=2026).
-4. For pre-PMLR classics (the venue dates to the 1980s), cite AUAI Press / the original
-   proceedings and verify via DBLP — never guess a PMLR volume.
+   [`../official-source-map.md`](../official-source-map.md) (v115=2019, v124=2020,
+   v161=2021, v180=2022, v216=2023, v244=2024, v286=2025, v337=2026).
+4. For editions before 2019 (the venue dates to the 1980s), cite AUAI Press / the original
+   proceedings (2008–2018 are also PMLR reissues R6–R16) and verify via DBLP — never guess a PMLR volume.
 5. When verification fails, omit the row or mark it 待核实 with no author attribution.

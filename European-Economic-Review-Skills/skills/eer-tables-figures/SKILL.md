@@ -14,20 +14,20 @@ description: Use when building or revising exhibits for a European Economic Revi
 
 ## The EER exhibits bar
 
-EER follows **Elsevier economics house style**: a paper is read through its **main tables and a few clean figures**, each **self-contained** (legible without the text). The discipline norm is to **report standard errors** (and, increasingly, confidence intervals) and to **let the magnitude carry the result** rather than a wall of asterisks. Figures and tables can be embedded for review and are supplied as **editable source files** at final stage. Aim for **fewer, sharper exhibits**: the headline result should be findable in one table and one figure.
+An EER paper is read through its **main tables and a few clean figures**, each **self-contained** (legible without the text). The guide read for this pack sets no rule on standard errors or stars (it does ask for editable-text tables without vertical rules or shading); the discipline norm is to **report standard errors** (and, increasingly, confidence intervals) and to **let the magnitude carry the result** rather than a wall of asterisks. Figures and tables can be embedded for review and are supplied as **editable source files** at final stage. Aim for **fewer, sharper exhibits**: the headline result should be findable in one table and one figure.
 
 ## Table design rules
 
 - **One headline table** carries the main result; supporting tables are secondary.
 - **Report SEs** (in parentheses) under every coefficient; report N, R²/pseudo-R², and the FE/cluster structure in the notes.
 - **Magnitudes legible**: scale coefficients to interpretable units; add a sentence-ready effect size.
-- **Significance**: report SEs/CIs; if stars are used, do not let them *replace* the SE or the magnitude — EER norms emphasize the standard error, not the star.
+- **Significance**: report SEs/CIs; if stars are used, do not let them *replace* the SE or the magnitude — the discipline norm emphasizes the standard error, not the star.
 - **Notes are complete**: sample, period, clustering level, estimator, and what each column varies.
 - **No redundant digits**: 2–3 significant figures; align decimals.
 
 ## Figure design rules
 
-- **Event-study plots** with leads/lags and **confidence bands** are the EER-standard causal exhibit.
+- **Event-study plots** with leads/lags and **confidence bands** are the standard causal exhibit in the field.
 - **Model-fit overlays** (data vs. model moments) for quantitative/structural work.
 - **Counterfactual / policy curves** with uncertainty bands.
 - **Self-contained captions**: a reader should grasp the figure from the caption alone.
@@ -36,7 +36,7 @@ EER follows **Elsevier economics house style**: a paper is read through its **ma
 ## Execution bridge (StatsPAI / Stata MCP)
 
 Generate exhibits from the fitted result, not by retyping numbers. Full map:
-[`execution-with-mcp`](../../resources/shared/empirical-methods/execution-with-mcp.md). EER is a general economics field journal; the DiD/IV/RDD chain serves its applied lane.
+[`execution-with-mcp`](../../resources/shared/empirical-methods/execution-with-mcp.md). EER is a general-interest economics journal; the DiD/IV/RDD chain serves its applied lane.
 
 - **Tables:** `etable` (multi-model) or `did_summary_to_latex` straight from the `result_id`.
 - **Figures:** `plot_from_result` / `enhanced_event_study_plot` / `event_study_table` —

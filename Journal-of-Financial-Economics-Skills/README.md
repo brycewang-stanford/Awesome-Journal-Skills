@@ -32,7 +32,7 @@ JFE imposes constraints that differ materially from JF and RFS, even though all 
 | Inference (asset pricing) | Correct/clustered SEs, out-of-sample, multiple-testing discipline | A factor ignoring multiple testing is a red flag             |
 | Internet Appendix       | Journal-hosted; deep — proofs and robustness live there          | A thin appendix signals thin robustness                      |
 | Length / depth          | Typically longer and more robustness-heavy than JF               | Expect a full, demanding structure                           |
-| Review process          | Multiple demanding rounds; thorough referees                     | The response letter is judged almost as closely as the paper |
+| Review process          | Demanding revisions; thorough referees                           | The response letter is judged almost as closely as the paper |
 
 Generic "scientific writing" or "finance writing" skill packs do not address these constraints.
 
@@ -139,7 +139,7 @@ Confirm each journal's current scope on its official page before choosing a targ
 
 - It does not write a submittable manuscript for you
 - It does not simulate a specific editor's preferences
-- It does not store JFE's rejection rate, impact factor, or current fee — verify those on the official page
+- It does not store JFE's rejection rate or impact factor; the fee it quotes is dated in the source map — verify it on the official page
 - It does not judge whether your contribution is genuinely novel — that is your call
 
 ---

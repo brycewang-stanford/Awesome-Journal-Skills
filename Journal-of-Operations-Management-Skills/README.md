@@ -15,7 +15,7 @@ Agent skill stack for manuscripts targeted at the **Journal of Operations Manage
 
 This repository is opinionated. It is **not** a generic "operations" or "supply-chain writing" toolbox, and it is **not** for analytical OR/optimization work. It is a **JOM-specific** stack built around JOM's defining bar: an *empirical* study where **operations are at the heart of the research question, not just in the context** — "it is the observation that renders the research empirical." It covers operations-centered topic selection, a priori OM theory development, literature positioning against the OM/SCM conversation, empirical design (survey, archival/secondary, field, case, experimental, and intervention-based), data analysis and validity, dual academic-and-practical contribution framing, APA-style exhibits and prose, the Department-routed cover-letter and checklist submission via Wiley ReX, the asymmetric double-anonymous review process, and multi-round R&R rebuttals.
 
-> Durable norms only. Co-Editors-in-Chief, the Department roster, fees, the APC, the abstract limit, and exact length rules change — always verify on the official ASCM/JOM page, the Wiley JOM Author Guidelines, and the current author-resource pages. Items not confirmed on an authoritative page are flagged **待核实** in [`resources/official-source-map.md`](resources/official-source-map.md).
+> Durable norms only. Co-Editors-in-Chief, the Department roster, fees, the APC, the abstract limit, and exact length rules change — always verify on the official ASCM/JOM page, the Wiley JOM Author Guidelines, and the current author-resource pages. Items not confirmed on an authoritative page are flagged **需复核** in [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ---
 
@@ -120,9 +120,9 @@ jom-rebuttal
 ### Resources
 
 - [`skills/jom-submission/templates/cover_letter_template.md`](skills/jom-submission/templates/cover_letter_template.md) — JOM cover letter with the Department + reviewer-recommendation + disclosure protocol
-- [`skills/jom-submission/templates/checklist.md`](skills/jom-submission/templates/checklist.md) — 10-section pre-submission self-check (the required checklist)
+- [`skills/jom-submission/templates/checklist.md`](skills/jom-submission/templates/checklist.md) — 10-section pre-submission self-check (JOM's own submission checklist form is required separately)
 - [`resources/external_tools.md`](resources/external_tools.md) — empirical-OM data sources (Compustat / Panjiva / FactSet Revere / Qualtrics / Prolific / IMSS-GMRG-HPM) and analysis software (Mplus / R lavaan / Stata reghdfe & csdid / NVivo)
-- [`resources/official-source-map.md`](resources/official-source-map.md) — every venue fact with its official URL and accessed date; unverified items flagged **待核实**
+- [`resources/official-source-map.md`](resources/official-source-map.md) — every venue fact with its official URL and accessed date; unverified items flagged **需复核**
 
 ---
 

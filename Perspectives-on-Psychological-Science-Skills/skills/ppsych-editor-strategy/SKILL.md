@@ -18,7 +18,7 @@ PoPS is published by **SAGE** in partnership with **APS**, with an **Editor-in-C
 
 ## How review differs for a perspective
 
-PoPS referees do **not** check an identification strategy or replicate a result — there is no study of the author's own. They evaluate the piece **as a perspective**:
+PoPS referees do **not** check an identification strategy or replicate a result — there is no study of the author's own. The journal's instructions to reviewers name **novelty, originality, creativity, and readability** as the dominant criteria (检索于 2026-12-28；以官网为准). The questions below are this pack's working list, not an official form:
 
 | Referee question | What they are really checking |
 |------------------|-------------------------------|
@@ -33,7 +33,7 @@ Referees of a PoPS piece are often **the surveyed authors or the camps being wei
 
 ## Suggesting reviewers (a controllable lever)
 
-PoPS asks authors to **suggest objective reviewers** — name a minimum of five, excluding mentors, close colleagues, and collaborators (检索于 2026-06；以官网为准). Use this well:
+PoPS asks authors to **suggest objective reviewers** — name a minimum of five, excluding former mentors and teachers, current colleagues, and collaborators (检索于 2026-12-28；以官网为准). Use this well:
 
 - Choose scholars across the **areas you integrate**, so coverage is judged by people who would notice a siloed omission.
 - Include credible representatives of **rival camps** — a balanced reviewer slate signals confidence in your even-handedness.

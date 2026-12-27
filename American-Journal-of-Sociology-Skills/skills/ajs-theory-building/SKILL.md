@@ -5,8 +5,9 @@ description: Use when building the theoretical argument of an American Journal o
 
 # Theory & Argument Building (ajs-theory-building)
 
-AJS is, historically and today, the discipline's most **theory-forward** flagship — it was founded
-(1895) to "build up a fund of social theory," and it still rewards a portable idea over a bare result.
+AJS is, historically and today, the discipline's most **theory-forward** flagship — building
+a body of social theory was among founder Albion Small's aims (1895), and it still
+rewards a portable idea over a bare result.
 A finding is not an AJS contribution until it is attached to an **argument sociologists can carry to
 other problems.** This skill turns evidence into theory.
 

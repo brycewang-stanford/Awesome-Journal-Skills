@@ -1,15 +1,17 @@
 ---
 name: lang-review-process
-description: Use when anticipating how a Language (LSA) manuscript will be judged — the double-anonymous review, the general-audience and cross-framework bar, the desk-return filters (descriptive data dump, single-framework parochialism, undocumented data), and the decision categories. Sets expectations and stress-tests before submission; it does not write the paper.
+description: Use when anticipating how a Language (LSA) manuscript will be judged — the double-anonymous review, the general-audience and cross-framework bar, the likely desk-return risks (descriptive data dump, single-framework parochialism, undocumented data), and the decision categories. Sets expectations and stress-tests before submission; it does not write the paper.
 ---
 
 # Review Process (lang-review-process)
 
 Knowing how *Language* actually evaluates a manuscript lets you pre-empt the objections before you
 submit. *Language* runs **double-anonymous** review under co-editors and an editorial team, drawing
-referees from **across subfields**, and it screens hard at intake: a paper that is a **descriptive data
+referees from **across subfields**, and a weak fit can end at intake: a paper that is a **descriptive data
 dump**, that lives **inside one framework**, or that rests on **undocumented data** may be returned
-before external review. This skill maps the process and stress-tests the paper against it.
+before external review. (*Language* does state that a file that is not properly anonymized goes back to its author, that an
+overlong manuscript may be returned for revision before review, and that a double submission is returned
+without review; the other intake risks here are this pack's reading of the journal's scope.) This skill maps the process and stress-tests the paper against it.
 
 ## When to trigger
 
@@ -23,12 +25,12 @@ before external review. This skill maps the process and stress-tests the paper a
 - **Intake screen.** Editors check fit, section, anonymization, and whether the paper makes a
   theoretically grounded claim for a general audience. Data dumps and framework-internal exercises can
   be **returned without review**.
-- **Double-anonymous external review.** At least **2 external reviewers** by default. Referees from the relevant subfields — and often one from
-  outside it — assess the generalization, the analysis, the evidence, engagement across frameworks, and
-  the transparency of data and glossing.
-- **Decision.** Typical categories: **accept** (rare on first pass), **minor revisions**, **major
-  revisions / revise-and-resubmit**, **reject**. A substantive R&R is the normal good outcome.
-- **Perspectives track.** A Perspectives target article is reviewed, then paired with invited
+- **Double-anonymous external review.** At least **2 external reviewers** by default. Expect referees from
+  the relevant subfields, and possibly one from outside, to assess the generalization, the analysis, the
+  evidence, engagement across frameworks, and the transparency of data and glossing.
+- **Decision.** Usual journal categories (the review page does not list *Language*'s own): **accept** (rare
+  on first pass), **minor revisions**, **major revisions / revise-and-resubmit**, **reject**. A substantive R&R is the normal good outcome.
+- **Perspectives track.** A Perspectives target article is reviewed, then paired with selected
   **Commentaries** and an author **Rejoinder** — a different rhythm from the standard article.
 
 ## What reviewers are asked to weigh (anticipate each)
@@ -42,7 +44,7 @@ before external review. This skill maps the process and stress-tests the paper a
 | Can I check the data and glosses? | `lang-data-and-transparency` — share data/code, source glosses |
 | Is it readable outside the subfield? | `lang-writing-style` — theory-neutral statement, glossed jargon |
 
-## Desk-return filters (the intake traps)
+## Desk-return risks (this pack's list; only the anonymization rule is published)
 
 | Intake trap | Why it triggers a return | Fix before submitting |
 |-------------|--------------------------|-----------------------|
@@ -67,7 +69,7 @@ prediction and tests it, and documents the measurement pipeline, rather than def
 - Submitting without pre-empting the obvious cross-framework objection
 - Reading a major-revision letter as a rejection (or a rejection as negotiable)
 - Assuming a subfield-journal analysis will clear the general-audience bar unchanged
-- Ignoring the intake filters and getting returned before review
+- Ignoring the intake risks and getting returned before review
 - Treating a Perspectives Commentary like a standard referee report
 
 ## Output format

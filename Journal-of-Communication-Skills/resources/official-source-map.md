@@ -1,14 +1,16 @@
 # JoC Official Source Map
 
 Primary and authoritative sources behind the JoC-specific facts injected into this skill pack.
-Author guidelines, publisher AI policy, and editors **re-verified 2026-12-27**. Entries marked
+Author guidelines, publisher AI policy, and editors read 2026-12-27; the guidelines capture and the
+open items **re-verified 2026-12-28**. Entries marked
 2026-06-02 were not re-read.
 
 **How the sources were read on 2026-12-27.** Oxford Academic and icahdq.org return HTTP 403 (bot check)
 to a direct request. The Author Guidelines were read in full from an Internet Archive capture dated
 **2026-02-01**, the newest that holds the real page; later captures are bot-check pages. A search
 rendering of the same page on 2026-12-27 repeated the 35-page limit, 150-word abstract, 5-keyword
-minimum, APA 7th edition, and no-PDF rule. **A new editor team took over after that capture (see below),
+minimum, APA 7th edition, and no-PDF rule; another on 2026-12-28 still showed APA 7th edition,
+ScholarOne, double-anonymous review and the three badges. **A new editor team took over after that capture (see below),
 so re-read the live page before submitting.**
 
 ## Official journal, submission & author pages
@@ -82,7 +84,8 @@ so re-read the live page before submitting.**
 - **https://academic.oup.com/pages/open-research/open-access/charges-licences-and-self-archiving** — OUP
   charges, licences, and self-archiving.
 - **https://academic.oup.com/pages/open-research/open-access/charges-licences-and-self-archiving/apc-waiver-policy**
-  — Research4Life waivers and discretionary waivers.
+  — Research4Life (low- and middle-income-country) and discretionary waivers apply only to fully open
+  access journals, so not to JoC, which is hybrid (archive capture of 2026-11-15, read 2026-12-28).
 
 ## Corrections made on 2026-12-27
 
@@ -98,10 +101,19 @@ so re-read the live page before submitting.**
 ## 需复核 / UNVERIFIED
 
 - **Guidelines under the new editors:** the newest readable copy predates them. 需复核 on the live page.
-- **Submission fee:** the author guidelines mention none, and no page read states "no fee" outright.
-- **Open-access charge amount:** the OUP charges page was not readable on 2026-12-27.
+  Tried 2026-12-28: academic.oup.com refuses automated reads, no newer archive copy holds the page, and
+  a search rendering showed no changed rule.
+- **Open-access charge amount:** 需复核. Tried 2026-12-28: the OUP charges page (archive capture of
+  2026-05-18) gives per-journal prices only through a form and a price file, and the file came back empty.
+
+Settled 2026-12-28 from the guidelines capture of 2026-02-01, read in full:
+
+- **Submission fee:** the author guidelines mention none.
 - **Registered Reports:** the guidelines describe no Stage 1/Stage 2 track. Do not assume one exists.
-- **Number of reviewers and desk-rejection criteria:** not stated.
+- **Number of reviewers:** not stated. The action editor secures the reviewers.
+- **Desk screening:** the editors-in-chief send on properly formatted manuscripts "of sufficient quality and
+  in line with" the journal's mission; submissions that closely resemble the authors' published articles are
+  "immediately rejected". No other criteria are listed.
 
 ## Machine-readable submission rules
 
@@ -111,7 +123,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "Journal of Communication",
-  "verified": "2026-12-27",
+  "verified": "2026-12-28",
   "rules": {
     "main_text_pages_max": {"value": 35, "source": "https://academic.oup.com/joc/pages/General_Instructions", "note": "original research article; counts abstract, main text, references, tables, figures and endnotes; supplemental document excluded. Read from an archive capture of 2026-02-01 that predates the new editor team; the limit also appeared in a search rendering on 2026-12-27"},
     "page_limit_includes_references": {"value": true, "source": "https://academic.oup.com/joc/pages/General_Instructions"},
@@ -124,8 +136,8 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     "reference_style": {"value": "APA 7th edition", "source": "https://academic.oup.com/joc/pages/General_Instructions"},
     "file_format": {"value": "Microsoft Word only (no PDF); 12-pt Times New Roman, double-spaced, 1.0-inch margins; one main document, one title page, at most one supplemental document", "source": "https://academic.oup.com/joc/pages/General_Instructions"},
     "portal": {"value": "Manuscript Central / ScholarOne (https://mc.manuscriptcentral.com/jcom)", "source": "https://academic.oup.com/joc/pages/General_Instructions"},
-    "submission_fee": {"value": null, "note": "the author guidelines mention no submission fee, but no page read states 'no fee' outright"},
-    "apc": {"value": null, "note": "open access is optional and charged after acceptance; the OUP charges page was not readable on 2026-12-27"},
+    "submission_fee": {"value": null, "note": "the author guidelines mention no submission fee (capture of 2026-02-01, read 2026-12-28)"},
+    "apc": {"value": null, "note": "open access is optional and charged after acceptance; the amount was not readable on 2026-12-28 (OUP price file came back empty)"},
     "data_code_policy": {"value": "sharing strongly encouraged where ethically feasible; Data Availability Statement required for published articles; public datasets cited in the reference list", "source": "https://academic.oup.com/joc/pages/General_Instructions"},
     "supplement_policy": {"value": "optional; one anonymized Word document, not counted in the 35 pages", "source": "https://academic.oup.com/joc/pages/General_Instructions"},
     "preprint_policy": {"value": "allowed; update the preprint with the published DOI after acceptance", "source": "https://academic.oup.com/joc/pages/General_Instructions"},

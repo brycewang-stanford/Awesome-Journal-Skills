@@ -15,14 +15,14 @@ description: Use when running the final pre-submission preflight for the Journal
 
 - Published by **John Wiley & Sons**; submitted via **Editorial Express** at `editorialexpress.com/jae`; manuscripts handled in **PDF**.
 - **Free Format** first submission: strict formatting is **not** required initially, and references may be in **any consistent style**.
-- **No submission fee.** Hybrid open access is **optional** and triggers an Article Publication Charge **only if you choose OA on acceptance** (a Wiley APC; the exact ~USD 4,230 / GBP 2,800 / EUR 3,570 figure is **待核实** — the live funded-access page was bot-blocked). Non-OA publication is free.
-- **Cover letter optional.** Categories: Research Articles and the dedicated **Replication Articles** track.
+- **No submission fee.** Hybrid open access is **optional** and triggers an Article Publication Charge **only if you choose OA on acceptance** (USD 4,230 / GBP 2,800 / EUR 3,570 on Wiley's price list updated 2026-12-23; re-check at acceptance). Non-OA publication is free.
+- **Cover letter optional.** Categories: Research Articles and the dedicated **Replication Articles** track (**12 pages** maximum, double-spaced, tables and figures included, title page and references excluded).
 - **Cap:** no more than **three papers** from the same author under review at once.
 
 ## Preflight checklist
 
 - [ ] Single **PDF** uploaded to Editorial Express
-- [ ] Main article within **35 pages** (double-spaced, 12-point font); extended material in the **online appendix** (no cap); anything over **50 pages** is rejected automatically (Wiley guidelines, checked 2026-11-24)
+- [ ] Main article within **35 pages** (Replication Article: **12 pages**; double-spaced, 12-point font); extended material in the **online appendix** (no cap); anything over **50 pages** is rejected automatically (Wiley guidelines, checked 2026-11-24)
 - [ ] **Summary ≤ 100 words**, self-contained, **no citations**; **≤ six keywords**; title without abbreviations
 - [ ] References in **one consistent style** (Free Format)
 - [ ] **Conflict-of-interest statement** present; acknowledgments do **not** thank reviewers
@@ -96,7 +96,7 @@ it lists as *not checked* still needs the manual items below.
 【Track】Research / Replication Article chosen deliberately? [Y/N]
 【Limits】≤35pp; summary ≤100w no-cites; ≤6 keywords? [Y/N]
 【Refs】one consistent style (Free Format)? [Y/N]
-【Fee】no fee; OA optional (APC 待核实)? [Y/N]
+【Fee】no fee; OA optional (APC re-checked)? [Y/N]
 【Pipeline】≤3 papers under review? [Y/N]
 ```
 

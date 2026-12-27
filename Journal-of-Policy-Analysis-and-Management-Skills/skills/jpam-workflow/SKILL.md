@@ -63,7 +63,11 @@ Iterate: most papers loop theory-of-change ↔ design ↔ analysis several times
 | Cross-disciplinary reach | An economist, a political scientist, and a public-management reader each see why it matters. | `jpam-literature-positioning` |
 | Implication discipline | The policy takeaway is calibrated to what the design actually identifies — no overclaiming. | `jpam-writing-style` |
 
-If the paper fails the identification check, do not route to writing-style — JPAM reviewers reject
+These are the pack's checks for policy evaluations. The author guidelines require at least one of policy content,
+management content or institutional context, so a management or implementation study is not out of scope for
+lacking a causal design.
+
+If a causal paper fails the identification check, do not route to writing-style — JPAM reviewers reject
 well-written papers whose causal claim outruns the design. If it fails policy relevance, it may be a
 better fit for a field economics/political-science journal (see sibling guard in README).
 

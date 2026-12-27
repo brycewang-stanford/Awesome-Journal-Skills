@@ -13,7 +13,7 @@ description: Use when selecting or auditing the method for a Production and Oper
 
 ## POM mandates no single method — but the method must fit and be rigorous
 
-POM explicitly places **no restriction on research methods**, while being historically anchored in analytical modeling. Pick the method the *question* demands, and route to the matching Department.
+POM mandates no method (the Manufacturing Operations department states **no restrictions on research methods**), while being historically anchored in analytical modeling. Pick the method the *question* demands, and route to the matching Department.
 
 | Operations question / claim                                  | Method                                                              |
 |--------------------------------------------------------------|--------------------------------------------------------------------|

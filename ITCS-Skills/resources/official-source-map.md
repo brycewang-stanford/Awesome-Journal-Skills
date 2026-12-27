@@ -48,6 +48,8 @@ source below resolves to *Innovations in Theoretical Computer Science*.
 | 13 | https://drops.dagstuhl.de/entities/conference/ITCS | LIPIcs/DROPS ITCS series landing; open-access proceedings from 2017 onward | 2026-07-09 (search rendering) |
 | 14 | https://dblp.org/db/conf/innovations/index.html | dblp ITCS proceedings stream; edition numbering and per-year hosts | 2026-07-09 |
 | 15 | https://en.wikipedia.org/wiki/Innovations_in_Theoretical_Computer_Science | Founding history: initiated by Andrew Yao (2010) as "Innovations in Computer Science"; ACM DL 2012-2016; LIPIcs open access 2017+ | 2026-07-09 |
+| 16 | https://drops.dagstuhl.de/storage/00lipics/lipics-vol362-itcs2026/LIPIcs.ITCS.2026.0/LIPIcs.ITCS.2026.0.pdf | ITCS 2026 preface by the PC chair: 325 submissions, 118 accepted; no formal rebuttal phase, PC contact with authors through the chair | 2026-12-27 (direct) |
+| 17 | https://drops.dagstuhl.de/storage/00lipics/lipics-vol325-itcs2025/LIPIcs.ITCS.2025.0/LIPIcs.ITCS.2025.0.pdf | ITCS 2025 preface: 303 submissions, 96 accepted; no formal rebuttal process, PC contact with authors through the chair | 2026-12-27 (direct) |
 
 ## Verified ITCS 2027 facts used in skills
 
@@ -130,7 +132,7 @@ license.
 
 ## Corrected on 2026-12-27
 
-- "ITCS 2027 host, dates and deadline 待核实" -> published: Berkeley, 12-15 January 2027; closed
+- "ITCS 2027 host, dates and deadline unknown" -> published: Berkeley, 12-15 January 2027; closed
   4 September 2026 (source 1).
 - "Generative-AI disclosure policy unverified" -> AI Disclosure statement at the end of the paper
   (source 1).
@@ -140,14 +142,25 @@ license.
   page of flexibility (source 7).
 - Added: COI declaration, recorded talk, one-page-abstract option, best paper award (source 1).
 
-## Still cycle-volatile (list re-checked 2026-12-27; marked 待核实 where unconfirmed)
+## Recheck each cycle (current state confirmed 2026-12-27)
 
-- **ITCS 2028 host, dates, and deadline (待核实).** No call is published.
-- **Camera-ready page limit and deadline for ITCS (待核实).** Neither is on the ITCS 2027 page,
-  and no camera-ready page was found on the site; they come with the acceptance instructions.
-- **Acceptance rate for ITCS 2026 and ITCS 2027 (待核实).** LIPIcs Vol 362 lists 119 documents
-  including front matter; no submission count was found on an official page.
-- **Whether a future edition adds an author-response phase (待核实).** ITCS 2027 announces none.
+- **ITCS 2028 host, dates and deadline:** not published. The home page is still the ITCS 2027 call and
+  `itcs2028.hotcrp.com` does not exist.
+- **Camera-ready page limit and deadline:** not stated. The ITCS 2027 call, its HotCRP pages and the
+  local site give neither, and the ITCS site has no camera-ready page. Take both from the acceptance
+  message.
+- **ITCS 2027 submission and acceptance counts:** not published yet. The STOC 2027 policy note says
+  only that ITCS 2027 received 66% more submissions than ITCS 2026 (source 9).
+- **Author-response phase:** ITCS 2027 announces none; ITCS 2025 and ITCS 2026 had no formal one
+  (sources 16, 17).
+
+## Acceptance counts (settled 2026-12-27)
+
+- **ITCS 2026:** 325 submissions, 118 accepted, about 36% (source 16). **ITCS 2025:** 303 submissions,
+  96 accepted, about 32% (source 17).
+- Both prefaces also say that, with no formal rebuttal phase, the PC kept in contact with authors
+  through the chair during review, to clear up questions such as errors or missing attributions
+  (sources 16, 17).
 
 ## Machine-readable submission rules
 

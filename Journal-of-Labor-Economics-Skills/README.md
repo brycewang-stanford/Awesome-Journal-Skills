@@ -35,7 +35,7 @@ JOLE imposes constraints that differ materially from a top-5 flagship or a doubl
 | Review model            | **Single-blind** (referees anonymous, authors named)                                   | Do **not** anonymize — the opposite of double-blind journals               |
 | Title page              | All co-authors' names, institutions, emails                                            | Required up front; references are **not** blinded                          |
 | Abstract                | **100 words**                                                                          | Very short — every word counts                                             |
-| Length                  | Normally **≤ 20,000 words**, full-page table/figure = **500 words**                     | A hard word economy; exhibits cost against the limit                       |
+| Length                  | Normally **≤ 20,000 words**, full-page table/figure = **500 words**                     | A tight word economy; exhibits cost against the limit                       |
 | References              | **Chicago author-date**, in-text **chronological then alphabetical**, "et al." for 3+   | Purely alphabetical in-text ordering reads as off-template                 |
 | Submission system       | **Editorial Manager** (`editorialmanager.com/jole`)                                     | Not Editorial Express, not ScholarOne                                       |
 | Data policy             | Deposit data + programs + docs to the **JOLE Dataverse** (AER policy, adopted Feb 2009) | Empirical papers publish only if replicable                                |

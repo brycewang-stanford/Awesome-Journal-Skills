@@ -34,7 +34,8 @@ not the topic. Cross-reference
 
 ### 1. The predictor paper — Yeh & Patt, "Two-Level Adaptive Training Branch Prediction," MICRO 1991 (24th), pp. 51–61
 
-- Verified: dblp `conf/micro/YehP91`; ACM DL DOI `10.1145/123465.123475`.
+- Verified: dblp `conf/micro/YehP91`; ACM DL DOI `10.1145/123465.123475`; MICRO Test of
+  Time 2014 (one of the ten inaugural awardees, SIGMICRO ToT page).
 - **Shape:** observe that run-time history contains structure static schemes miss →
   a two-level table organization exploiting it → accuracy evaluated against the
   prior predictor taxonomy. The archetype of "small structure, large consequence"

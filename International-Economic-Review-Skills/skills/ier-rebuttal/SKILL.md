@@ -31,7 +31,7 @@ IER reviews are rigor-gated and theory-leaning, so the comments that *must* be r
 4. **When a check moves the result, report it and bound it.** IER referees trust authors who say "the welfare gain falls to 3.8% under the alternative elasticity, still positive and economically meaningful" over authors who hide the movement.
 5. **Disagree sparingly and with evidence.** If the referee is wrong, say so politely and prove it; pick the one or two hills worth defending, concede the rest gracefully.
 6. **Address the editor's synthesis separately.** The editor's letter often names the two or three decisive issues — make sure each is answered prominently, not lost in the per-referee detail.
-7. **Mind the page ceiling.** Revisions can push past 50 pages; move added proofs/checks to the online appendix and keep the main text within the limit (检索于 2026-06；以官网为准).
+7. **Mind the page ceiling.** Revisions can push past 50 pages; move added proofs/checks to the online appendix and keep the whole manuscript within the limit (检索于 2026-06；以官网为准).
 
 ### Handling split decisions and the theory/empirics referee divide
 

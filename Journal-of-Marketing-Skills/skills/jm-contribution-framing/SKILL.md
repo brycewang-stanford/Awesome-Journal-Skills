@@ -17,7 +17,7 @@ description: Use when stating the contribution of a Journal of Marketing (JM) ma
 JM publishes **the most impactful, thought-leading substantive research in the marketing discipline**, and its mission is explicitly a **bridge between the scholarly and the practical**. So a JM contribution statement must do two things at once:
 
 1. **Substantive advance**: a *new, consequential understanding* of a real marketing question — a mechanism, reversal, boundary condition, or magnitude that the field did not have. (Not "we confirmed X in setting Y.")
-2. **Managerial / policy / societal relevance**: a concrete way managers, policy makers, consumers, or society can act differently. At JM this is a **stated requirement, not a courtesy paragraph** — it distinguishes JM from purely theory-driven flagships.
+2. **Managerial / policy / societal relevance**: a concrete way managers, policy makers, consumers, or society can act differently. At JM this is a **stated founding objective (a bridge between the scholarly and the practical), not a courtesy paragraph** — it distinguishes JM from purely theory-driven flagships.
 
 Write both explicitly in the introduction and revisit them in the discussion. If you can only write one, the paper is not yet a JM paper.
 

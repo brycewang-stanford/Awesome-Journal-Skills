@@ -92,7 +92,8 @@ terms before use, and verify any POQ-specific policy in
 
 ## 8. Cautions
 1. **Verify volatile specifics** (editors, exact caps, section names, fee/APC, embargo, data-policy
-   wording) on the official OUP/AAPOR pages — they change; unverified items are marked 待核实.
+   wording) on the official OUP/AAPOR pages — they change; unverified items are marked 需复核 in the
+   source map.
 2. **Disclose to AAPOR standards** — report the response rate *and how it was calculated* (AAPOR
    Standard Definitions), sampling, and weighting; assemble Appendix A early, not at the end.
 3. **Frame error explicitly** — situate your design in Total Survey Error; do not treat one error

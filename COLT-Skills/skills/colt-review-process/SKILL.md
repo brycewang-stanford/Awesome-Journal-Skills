@@ -12,7 +12,7 @@ program chairs, so reconfirm in the cycle you are in.
 ## The COLT 2027 pipeline
 
 - Submission by January 29, 2027 (AoE) for COLT 2027, the 40th edition; the portal is
-  not yet announced (CMT in 2025-2026; 待核实 for 2027).
+  not yet announced on 2026-12-27 (CMT in 2025-2026).
 - Before review, a per-author submission cap may be applied retroactively, with surplus
   papers removed blindly at random; the chairs expect a cap between 3 and 5. Papers whose
   authors are all within the cap are all reviewed.
@@ -23,8 +23,8 @@ program chairs, so reconfirm in the cycle you are in.
   period is March 29 to April 2, 2027, and authors are notified on or before May 3,
   2027. (COLT 2026 for comparison: reviews April 3, responses due April 10, discussion
   April 10-20, notification May 4.)
-- Accepted papers appear in PMLR (v291 carried COLT 2025; the 2026 and 2027 volume
-  numbers are assigned at publication), with an opt-out to a 1-page extended abstract
+- Accepted papers appear in PMLR (v336 carried COLT 2026; the 2027 volume
+  number is assigned at publication), with an opt-out to a 1-page extended abstract
   pointing to an open-access archival version.
 - COLT is run by the Association for Computational Learning, with program chairs
   rotating yearly: COLT 2027 Program Chairs are Ruth Urner and Wouter Koolen; COLT 2026
@@ -63,11 +63,13 @@ consequences:
 - Significance disputes ("who cares about this model?") are where rebuttals genuinely
   move decisions: a crisp paragraph tying the model to a named prior line, an open
   problem, or an empirical phenomenon can flip a fence-sitter.
+- COLT 2026 accepted 191 of 657 submissions, about 29%
+  ([chairs' preface](https://proceedings.mlr.press/v336/hanneke26a.html), read 2026-12-27).
 - COLT is single-track and relatively small; acceptance implies your talk enters the
   entire community's field of view, and the bar reflects that.
-- Some editions have used an "accept with minor revisions verified by the AC" flavor
-  of shepherding for fixable issues; whether the current cycle does is announced with
-  decisions (待核实).
+- Do not count on shepherding ("accept with minor revisions verified by the AC") for
+  fixable issues: the COLT 2027 call does not mention it (read 2026-12-27), and its use
+  in past editions is unconfirmed.
 
 ## Reading a COLT review
 
@@ -137,5 +139,5 @@ is a framing problem the rebuttal must solve.
 [Score driver] correctness / significance / technique / tightness / exposition
 [Reviewer engagement] deep proof-level / shallow-summary (framing failed)
 [Rebuttal leverage] <the one thread that can move the decision>
-[Process facts to reconfirm] <current-cycle items still 待核实>
+[Process facts to reconfirm] <current-cycle items not yet announced>
 ```

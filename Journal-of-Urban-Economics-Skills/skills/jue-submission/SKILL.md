@@ -18,20 +18,20 @@ description: Use when running the final pre-submission preflight for a Journal o
 - JUE is the **Elsevier** field flagship in urban economics (ISSN 0094-1190; bimonthly; founded 1974 by Edwin Mills). Submission is through **Elsevier Editorial Manager**.
 - **Review model:** single-anonymized (single-blind) — reviewers are anonymous to authors; author names and affiliations **must** be on the title page, and manuscripts without them are returned. Editors first assess suitability; suitable papers go to (typically ≥2) reviewers.
 - **Submission fee:** a **nonrefundable US$100** fee is charged on new submissions (**US$50** for full-time students; VAT is added for European authors), paid during submission; the paper is considered only after payment. Waivers may be given to authors from certain low-income countries; student and waiver codes must be requested first. Invited resubmissions carry no fee.
-- **Abstract and keywords:** abstract at most **250 words**; **1–7** English keywords. The 2024 Guide also asked for up to 6 JEL codes (current wording 待核实).
+- **Abstract and keywords:** abstract at most **250 words**; **1–7** English keywords. The 2024 Guide also asked for up to 6 JEL codes (current wording 待核实: the live Guide refuses automated reads).
 - **Editors:** Kristian Behrens (UQÀM) and Stephan Heblich (Toronto), per the journal home page captured 2026-10-17. Nathaniel Baum-Snow is no longer listed as Editor.
 - **Mandatory replication policy:** data + code deposited to a major repository (Mendeley Data, or an alternative such as ICPSR) at **acceptance, before publication** — the Guide says after a conditional accept and before the final accept; proprietary/confidential data requires an **exemption requested in the cover letter at initial submission**, not later (see `jue-replication-package`).
 - **JUE Insight** short-paper track: ≤6,000 words (main text + footnotes/endnotes) and ≤5 one-page exhibits; each exhibit below five buys +200 words (a zero-exhibit paper ≤7,000 words). The title must begin with **"JUE Insight:"** (singular, with a colon), the article type is "SI: JUE Insights Short Papers", and the word count goes in the cover letter; same peer-review process.
 - **Declarations:** complete Elsevier's declarations tool for competing interests even if there is nothing to declare; the corresponding author must give CRediT roles; generative-AI use in preparing the manuscript must be declared in a new section before the references at first submission (basic grammar, spelling, and reference tools are exempt; AI cannot be an author).
 - **Prior-review option:** a paper turned down by one of the general-interest or AEJ journals on JUE's list may be submitted with *all* reports and decision letters from that journal, as one PDF uploaded as the cover letter. Leaving anything out means rejection.
-- **Open-access APC (optional):** USD 4,500 excluding taxes on the home page captured 2026-10-17; a search rendering shows USD 4,830, so confirm the live figure.
+- **Open-access APC (optional):** USD 4,500 excluding taxes ([Elsevier APC price list](https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx), prices as of 2 December 2026, read 2026-12-27).
 
 ## Preflight checklist
 
 ### Format & style
 - [ ] Manuscript follows Elsevier/JUE format; exhibits and notes self-contained; references complete
 - [ ] Abstract ≤250 words, references in it avoided or given in full; 1–7 keywords; JEL codes prepared
-- [ ] **Standard errors reported**; follow the journal's significance-reporting convention (待核实 exact style)
+- [ ] **Standard errors reported**; the archived 2024 Guide states no rule on significance stars (read 2026-12-27)
 - [ ] Maps/figures legible in grayscale; spatial units, scale, and CRS clear in exhibits
 - [ ] Author names and affiliations on the title page (single-anonymized review)
 - [ ] If JUE Insight — title begins with "JUE Insight:"; ≤6,000 words / ≤5 exhibits respected; word count in the cover letter
@@ -92,7 +92,7 @@ it lists as *not checked* still needs the manual items below.
 ## Last-mile traps specific to JUE
 
 - The **submission fee is nonrefundable even on desk-reject** — make sure the paper is genuinely JUE-fit before paying.
-- Spatial standard errors and a map of the identifying variation are the two things a JUE editor scans first; do not submit without them.
+- Check spatial standard errors and a map of the identifying variation last: neither is a stated JUE rule, but an urban economist will look for both.
 - The replication folder need not be deposited at submission, but any **confidential-data exemption** must be requested in the cover letter *now*; later requests are not considered.
 
 ## Output format

@@ -140,10 +140,10 @@ pipeline (`iccv-review-process`), so withdrawal timing can affect that option.
 ## Cycle-volatility ledger
 
 Published for ICCV 2027: dates, time zone, OpenReview group, dual-submission window,
-reviewer commitment, contemporaneous-work date. Still open on 2026-12-27, so reopen the
+reviewer commitment, contemporaneous-work date. Still unpublished on 2026-12-28, so reopen the
 pages for: the Author Guidelines and author kit (page limit, template, anonymity, author
 LLM rule); the per-author limit (by February 1, 2027); supplement size/format limits
-(unverified even for 2025 — 待核实); reviewer-duty penalties; and whether a Submission
+(the 2025 guidelines mention a size limit without its value); reviewer-duty penalties; and whether a Submission
 Checklist page appears as it did in 2025.
 
 ## Automated preflight (run this first)

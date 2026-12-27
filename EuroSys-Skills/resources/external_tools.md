@@ -14,7 +14,7 @@ superseded by the fall round's HotCRP instructions.
 - Artifact evaluation calls (sysartifacts): https://sysartifacts.github.io/eurosys2027/
   (index, badges, committee; per-edition pages)
 - EuroSys 2027 organizing committee: https://2027.eurosys.org/organization.html
-- Next edition: https://2028.eurosys.org/ did not serve a page on 2026-11-24 — watch for
+- Next edition: https://2028.eurosys.org/ did not serve a page on 2026-12-28 — watch for
   the EuroSys 2028 call
 - Proceedings: https://dl.acm.org/conference/eurosys (ACM DL) · https://dblp.org/db/conf/eurosys/ (index)
 - Previous edition for policy diffing: https://2026.eurosys.org/ (CFP, artifact-evaluation,

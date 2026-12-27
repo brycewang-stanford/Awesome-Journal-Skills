@@ -30,8 +30,8 @@ Each exhibit's note states: sample and period, variable definitions or a pointer
 
 ## Formatting and policy
 
-- "Your paper, your way" at first submission means exhibit styling need only be **consistent**; full Elsevier styling comes at revision.
-- Tables/figures count toward the paper's exhibits but JCF states **no fixed length ceiling** (待核实) — still, keep the set tight and non-redundant.
+- "Your paper, your way" at first submission means exhibit styling need only be **consistent**; the publisher's styling comes after acceptance.
+- Tables/figures count toward the paper's exhibits but JCF states **no fixed length ceiling** (none in the full September 2023 Guide) — still, keep the set tight and non-redundant.
 
 ## Exhibit architecture (calibration, hedged)
 

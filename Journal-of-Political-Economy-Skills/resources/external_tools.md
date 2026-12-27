@@ -81,13 +81,13 @@ page.
 - `coefplot` (Stata), `ggplot2` (R), `matplotlib`/`seaborn` (Python) — coefficient and event-study plots with confidence bands
 - Keep figures grayscale-legible; avoid 3-D and chartjunk per UChicago Press style
 
-## 6. Replication package (AEA Data Editor standard)
+## 6. Replication package (JPE Data Editor, DCAS standard)
 
-- README template: the AEA Data and Code Availability Policy README skeleton (overview, data availability statement, computational requirements, run instructions, code→exhibit map)
+- README template: the Social Science Data Editors README skeleton, which JPE's policy is compatible with (overview, data availability statement, computational requirements, run instructions, code→exhibit map)
 - A single **master script** (`.do`, `.R`, `.py`, or a `make`/snakemake pipeline) reproducing every exhibit from raw inputs
 - Pin software/package versions; record random seeds; use relative paths only
 - Environment capture: `renv` (R), `conda`/`pip freeze` or `uv` (Python), `version` logging (Stata)
-- Deposit-ready archives: the journal/AEA-designated repository (verify current policy)
+- Deposit-ready archives: the JPE Dataverse, after the JPE Data Editor's checks (verify current policy)
 
 ## 7. Reference management
 

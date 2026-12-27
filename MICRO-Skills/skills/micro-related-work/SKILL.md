@@ -92,8 +92,8 @@ papers — the standard misattribution traps in this space.
 
 Run the literature sweep twice: once at project start (it shapes the mechanism —
 finding the nearest neighbor early is cheaper than in review), and once in the
-final month before the April deadline, because the November ISCA and February
-HPCA programs land new neighbors mid-project. The second sweep is diff-only:
+final month before the April deadline, because the MICRO program in the autumn and
+the HPCA program in early spring land new neighbors mid-project. The second sweep is diff-only:
 new papers in the five lanes since the first pass, each triaged to *cite*,
 *differentiate*, or *reimplement-and-compare*.
 

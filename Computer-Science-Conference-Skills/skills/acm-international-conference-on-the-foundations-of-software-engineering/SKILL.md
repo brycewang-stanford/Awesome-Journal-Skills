@@ -63,7 +63,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Official research-papers call, FSE 2027 (35th edition, Shenzhen, July 12-16, 2027): https://conf.researchr.org/track/fse-2027/fse-2027-papers (read for the FSE depth pack, whose source map was verified 2026-11-24; series page https://conf.researchr.org/series/fse). Name history: before 2018 the series ran as FSE and ESEC/FSE in alternating years, the 2018-2023 editions listed on the series page are ESEC/FSE, and it has been FSE again since 2024.
+- Official research-papers call, FSE 2027 (35th edition, Shenzhen, July 12-16, 2027): https://conf.researchr.org/track/fse-2027/fse-2027-papers (read for the FSE depth pack, whose source map was verified 2026-12-28; series page https://conf.researchr.org/series/fse). Name history: before 2018 the series ran as FSE and ESEC/FSE in alternating years, the 2018-2023 editions listed on the series page are ESEC/FSE, and it has been FSE again since 2024.
 - Verified essentials, FSE 2027, as of that date:
   - The single research deadline has passed (October 2, 2026, extended to October 3 AoE); author response ran December 14-18, 2026; initial notification January 22, 2027, major revisions due March 5, final notification March 31. No public FSE 2028 page was found.
   - Research papers are published as journal articles in PACMSE. At most 18 pages plus 4 of references in the single-column `acmsmall` format (20 plus 4 for a major revision); a Data Availability section after the Conclusion is required and not counted.

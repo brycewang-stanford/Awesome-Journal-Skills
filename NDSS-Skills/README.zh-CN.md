@@ -10,7 +10,7 @@ artifact badges。
 
 官方依据首次核验于 2026-07-08，并于 **2026-11-24 直接抓取复核**：NDSS 2027 Call for Papers、
 Call for Artifacts、主页与组委会页面。NDSS 2027 两个周期均已截稿（2026-05-06 与 2026-08-19）；
-NDSS 2028 尚未发布 CFP。本次复核纠正了大部分 2027 评审日程日期。完整链路（含所有 待核实 项）见 [`resources/official-source-map.md`](resources/official-source-map.md)。
+NDSS 2028 尚未发布 CFP。本次复核纠正了大部分 2027 评审日程日期。完整链路（含每届需复查的项）见 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## NDSS 与同类会议的区别
 
@@ -27,7 +27,7 @@ NDSS 2028 尚未发布 CFP。本次复核纠正了大部分 2027 评审日程日
 - **偏重修订的决定集合。** 除 Accept 与 Reject 外，NDSS 还给出 **Minor Revision** 与
   **Major Revision**；后者附带评审撰写的 revision tasks 清单，按清单复审，每篇至多一次。
 - **Ethics 是结构性的。** 可选的 **Ethics Considerations section**（不计入页数）、由 TPC 成员
-  组成、可因伦理问题拒稿的 **Ethics Review Board**、作为基准的 **Menlo Report**，以及对高影响
+  组成、负责审查被标记论文的 **Ethics Review Board**（论文可因伦理问题被拒）、作为基准的 **Menlo Report**，以及对高影响
   漏洞的披露要求——单有 IRB 批准并不被视为充分。
 - **生成式 AI 须披露。** 允许使用，但投稿时的披露程度与生成内容的多少相称；仅改语法无需披露。
 - **13 页，豁免宽松。** NDSS 模板 13 页正文，ethics 部分、参考文献与附录不计入——但评审无需
@@ -58,7 +58,7 @@ NDSS 2028 尚未发布 CFP。本次复核纠正了大部分 2027 评审日程日
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 12 个官方来源（URL 与访问日期）、访问方式说明、已核验 2027 周期事实、reported facts 与 待核实 清单。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 15 个官方来源（URL 与访问日期）、访问方式说明、已核验 2027 周期事实、reported facts 与每届复查清单。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 官方入口，以及 cycle／format／anonymity／ethics／cap／post-acceptance 六项作者自查。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 5 篇经元数据核验的 NDSS 论文（含 2 篇 Test of Time），附自检问题与已核验误标清单。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 一篇虚构的 stale-delegation DNS 论文摘要与引言，围绕攻击者模型、测量纪律与披露改写，before → after。 |
@@ -90,8 +90,8 @@ claude plugin install ndss-skills
 1. **已核验周期事实**——带日期／上限并追溯到 source map 中编号来源（2026-08-19 fall 截止、
    13 页限制、Accept/Minor/Major 决定集合、移师首尔、2027 chairs）。
 2. **Reported facts**——仅见于二手来源并如实标注。
-3. **核验时不可确证项**——标 待核实、以待解问题呈现，绝不当作事实（NDSS 2028 的一切信息、
-   2027 co-located 工作坊清单、出席政策）。
+3. **尚未发布的项**——列入 source map 的复查清单，绝不当作事实（NDSS 2028 的一切信息、
+   conference participation policy 的正文）。官方来源无法确认的项标 待核实。
 
 若发现某 skill 将第 2、3 类当作第 1 类，请视为 bug 并对照官方页面修正。
 

@@ -1,6 +1,6 @@
 {
   "name": "aej-applied-economics-skills",
-  "description": "Agent skill stack for manuscripts targeted at the American Economic Journal: Applied Economics (AEJ: Applied) — the American Economic Association's quarterly journal for empirical applied microeconomics with credible causal identification, spanning labor, development, health, education, public, urban, environmental, and household finance. Covers AEJ: Applied's distinctive process: double-blind review through the AEA online submission system, a modest member submission fee with nonmember surcharge, JEL codes, and the signature AEA Data and Code Availability Policy administered by the AEA Data Editor (Lars Vilhuber) under which accepted papers deposit data and code to the AEA Data and Code Repository on openICPSR and are verified for reproducibility before publication. Twelve role skills span workflow routing, topic selection, literature positioning, identification, theory/model interpretation, robustness, tables and figures, writing style, the replication package, referee strategy, submission preflight, and the R&R rebuttal. Bilingual en / zh-CN docs; Stata / R / Python conventions for applied-micro causal work.",
+  "description": "Agent skill stack for manuscripts targeted at the American Economic Journal: Applied Economics (AEJ: Applied) — the American Economic Association's quarterly journal for empirical applied microeconomics with credible causal identification, spanning labor, development, health, education, demography, and empirical corporate finance, trade, and behavioral economics. Covers AEJ: Applied's distinctive process: author-anonymized submission through the AEA online submission system (a three-year AEA trial of double-blind review), a modest member submission fee with nonmember surcharge, JEL codes, and the signature AEA Data and Code Availability Policy administered by the AEA Data Editor (Lars Vilhuber) under which accepted papers deposit data and code to the AEA Data and Code Repository on openICPSR and are verified for reproducibility before publication. Twelve role skills span workflow routing, topic selection, literature positioning, identification, theory/model interpretation, robustness, tables and figures, writing style, the replication package, referee strategy, submission preflight, and the R&R rebuttal. Bilingual en / zh-CN docs; Stata / R / Python conventions for applied-micro causal work.",
   "version": "1.2.0",
   "author": {
     "name": "Bryce Wang",
@@ -20,7 +20,7 @@
     "aea-data-editor",
     "reproducibility",
     "openicpsr",
-    "double-blind-review",
+    "author-anonymized-submission",
     "academic-writing"
   ]
 }

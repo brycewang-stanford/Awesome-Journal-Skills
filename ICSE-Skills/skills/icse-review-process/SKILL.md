@@ -39,7 +39,7 @@ tells you whether the cure is new evidence, new framing, or new packaging;
 |---|---|---|
 | Submission closes | Jun 30, 2027 AoE | Automatic assignment (no bidding), checked by the chairs |
 | Early rejection | Before the response | Papers with all-negative initial reviews are rejected |
-| Author response | Sep 28 – Oct 1, 2027 | Posted as three days; authors see reviews and reply (format 待核实) |
+| Author response | Sep 28 – Oct 1, 2027 | Posted as three days; authors see reviews and reply (format not stated in the call) |
 | First decisions | Oct 22, 2027 | Accept / Major Revision / Reject |
 | Revision due | Nov 19, 2027 | Revised paper, latexdiff copy, and "Author Response" document |
 | Final MR decisions | Dec 20, 2027 | Accept or Reject, no second revision |
@@ -52,7 +52,7 @@ terminal for the cycle: there is no minor-revision escape hatch after it.
 
 ## What the recent numbers say
 
-ICSE 2026 (the last two-cycle year) reported, per its research-track pages:
+ICSE 2026 (the last two-cycle year) reported, per its HotCRP page:
 Cycle 1 — 660 submissions, 60 direct accepts, 101 accepted after Major
 Revision; Cycle 2 — 809 submissions, 72 direct accepts, 88 accepted after
 Major Revision; 321 of 1,469 total (~22%). The strategic reading: **direct
@@ -68,11 +68,12 @@ double-anonymously, organized by area chairs across eight research areas
 (authors choose one, optionally a second). In
 2028 the PC is augmented by **reciprocal reviewers** — each submission
 nominates one qualified potential reviewer, and approved nominees may be
-assigned papers. ICSE also runs a Shadow PC in some years (2027 posted one;
-2028 待核实)
+assigned papers. ICSE also runs a Shadow PC in some years (2027 posted one, for papers whose authors opt in;
+none is listed for 2028 as of 2026-12-27)
 where early-career researchers review in parallel for training — their reviews
 do not decide outcomes but signal how a non-expert reads your paper. Expect
-three reviews with SE-empiricist instincts: they will look for the threats-to-
+reviews with SE-empiricist instincts (the 2028 call does not state how many
+per paper): they will look for the threats-to-
 validity section, check whether claims outrun evidence, and often open the
 replication package.
 
@@ -107,8 +108,9 @@ your likely advocate if the response holds up.
 
 ## Misreadings to avoid
 
-- **Treating Major Revision as a soft accept.** ICSE 2026's numbers show most
-  MR papers do get in, but the December reject is real; budget the four weeks
+- **Treating Major Revision as a soft accept.** ICSE 2026 reports
+  189 accepts after MR but not how many MR papers were rejected, and the
+  December reject is real; budget the four weeks
   like a deadline, not a formality.
 - **Treating the response as a debate stage.** The PC discussion after the
   response is where decisions form; your text is evidence for an advocate, not

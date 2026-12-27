@@ -7,8 +7,9 @@ description: Use when reviews arrive for a MICRO submission and the rebuttal/rev
 
 MICRO 2026 scheduled a combined **rebuttal/revision window, June 3–17** — two full
 weeks, which is generous by conference standards and changes the strategy: there is
-time to *run new experiments*, not merely to argue. Whether the cycle permitted an
-updated PDF versus text-only responses is 待核实 on the live pages; the playbook
+time to *run new experiments*, not merely to argue. The MICRO 2026 call and
+guidelines do not state whether an updated PDF was allowed or only a text response
+(read 2026-12-27); follow the HotCRP instructions shown with your reviews. The playbook
 below works under either mechanic.
 
 ## Hour zero: classify before drafting
@@ -75,7 +76,8 @@ concession — something the reviewer can verify without trusting you.
 
 ## Prioritization under a length cap
 
-If the cycle imposes a word/character cap (待核实), spend it in this order:
+The MICRO 2026 call and guidelines state no word or character cap (read 2026-12-27). If
+HotCRP shows one, spend it in this order:
 
 1. The objection most likely to flip a negative review — usually the sharpest
    methodology doubt from the most engaged reviewer.

@@ -15,8 +15,7 @@ industrial track；因改版后的 mlsys.org 在浏览器端渲染，读取的�
 快照）、2027 organizers 与 dates 页面，以及 2026 届两份 CFP、AE call、组委会页面与
 注册 FAQ 的存档快照。MLSys 2027 已于 2026 年 10 月 30 日截稿，2028 的 call 尚未发布。
 每一条 cycle 相关事实的来源 URL 都记录在
-[`resources/official-source-map.md`](resources/official-source-map.md)，无法在线核验
-的条目在该文件中明确标注「待核实」，绝不臆测。
+[`resources/official-source-map.md`](resources/official-source-map.md)，官方文本未能确认的一项（注册费金额）在该文件中明确标注「待核实」，绝不臆测。
 
 ## MLSys 的独特之处
 
@@ -124,7 +123,7 @@ Industrial track 项目一步都不能省：只是把新颖性论证换成设计
 | --- | --- |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 一个虚构摘要/引言的改写示范：从产品发布口吻改成 MLSys 弧线——实测瓶颈 → 洞察 → 命名机制 → 带范围的收益 → 诚实的代价。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 五篇经核验的 MLSys 本会范文（FlexFlow/SOAP、MLPerf Training、FedProx、transformer 推理扩展、AWQ），并列出误归属陷阱（vLLM、PipeDream、FlashAttention 都不是 MLSys 论文）。 |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 每条 2026 与 2027 周期事实的来源 URL 与访问日期、机器可读规则块，以及明确的「待核实」清单。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 每条 2026 与 2027 周期事实的来源 URL 与访问日期、机器可读规则块，以及未决与每周期复查清单。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 直达链接：各份 CFP、AE call、dates 页、OpenReview group、proceedings 存档、注册 FAQ。 |
 | [`resources/code/README.md`](resources/code/README.md) | 把仓库级 ML 会议可复现工具包适配到系统层环境钉死与 badge 分层打包的说明。 |
 
@@ -162,8 +161,8 @@ Industrial track 项目一步都不能省：只是把新颖性论证换成设计
 
 - 任何涉及 deadline 的建议前，必须重开 mlsys.org、CFP、AE call 与 OpenReview
   group——MLSys 每个周期都在重构其征稿结构，industrial track 设立仅两届。
-- Camera-ready 页数限制、到场报告义务，以及 MLSys 2027 的 AE call 截至 2026-12-27
-  均无公开页面，已标注「待核实」——重查之前不要让 agent 把它们当作事实
+- Camera-ready 截止日期、到场报告义务，以及 MLSys 2027 的 AE call 截至 2026-12-27
+  均无公开页面，注册费金额仍为「待核实」——重查之前不要让 agent 把它们当作事实
   输出。
 - 本包中所有 2026 日期都是描述该会形态的历史锚点；所有 2027 规则只适用于 MLSys
   2027，绝不能当作下一周期的规则使用。

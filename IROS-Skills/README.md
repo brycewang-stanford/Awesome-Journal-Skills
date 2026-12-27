@@ -15,7 +15,7 @@ official pages were first read via search-engine renderings of the exact URLs an
 cross-checked against IEEE RAS pages, PaperPlaza, and independent conference mirrors. On
 **2026-11-24** the CFP, important dates, organizing committee, registration and presenter
 pages were **re-verified by direct fetch** (correcting the page limit and two deadlines),
-and the IROS 2027 year-site was read; the full trail — including everything still marked 待核实 — is in
+and the IROS 2027 year-site was read; the full trail — including the items to recheck each cycle — is in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## What makes IROS different from its siblings
@@ -28,8 +28,8 @@ most of the mistakes made by authors arriving from ML conferences or from ICRA:
   rotates its host region yearly. That is why it is "IEEE/RSJ," and why committees and
   rules reset every edition.
 - **The fall slot.** IROS is the **autumn** IEEE-RAS mega-venue, the seasonal counterpart
-  to ICRA's spring. Teaching the robotics calendar from IROS's seat: a spring paper
-  deadline, a summer of review silence, a mid-June notification, a July camera-ready, and
+  to ICRA's spring. Teaching the robotics calendar from IROS's seat: an early-spring paper
+  deadline, a spring of review silence, a mid-June notification, a July camera-ready, and
   a late-September/October conference.
 - **A tighter video envelope.** The optional video attachment is **60 seconds and 10 MB**
   in the 2026 cycle — half of ICRA's 180 s / 20 MB — with its **own deadline** a few days
@@ -57,14 +57,15 @@ most of the mistakes made by authors arriving from ML conferences or from ICRA:
   counts, reset procedures, failure taxonomies, and sim-to-real deltas; a polished demo
   without them reads as an advertisement.
 
-## Edition snapshot (2026-11-24)
+## Edition snapshot (2026-12-28)
 
 IROS 2026 (Pittsburgh, September 27 - October 1, 2026) has met: paper deadline March 2,
 video March 7 (March 5 in the CFP text), notification June 16, final paper and author
 registration July 16, 2026. **IROS 2027** is confirmed first-party for **September 27 -
 October 1, 2027 at the Fortezza da Basso, Florence, Italy** (theme "Human-Centric Robots for
 Sustainable Life"), but its call for papers, deadlines and page rules were **not yet
-published** on 2026-11-24. If you are reading this for a 2027 submission, plan on a
+published** on 2026-12-28. RAS names General Chair Eugenio Guglielmelli and Program Chair Sami
+Haddadin. If you are reading this for a 2027 submission, plan on a
 spring deadline with the 2026 rules as a labelled prior, and reopen 2027.ieee-iros.org.
 
 ## Skills
@@ -72,7 +73,7 @@ spring deadline with the 2026 rules as a labelled prior, and reopen 2027.ieee-ir
 | Skill | What it does |
 | --- | --- |
 | [`iros-topic-selection`](skills/iros-topic-selection/SKILL.md) | Identify the integrated-system contribution and its embodiment constraint; route against ICRA, RSS, CoRL, RA-L, T-RO, HRI, and CASE from IROS's fall seat. |
-| [`iros-workflow`](skills/iros-workflow/SKILL.md) | Plan backward from the spring deadline through the separate video cutoff, the summer review silence, the June notification, and the July camera-ready. |
+| [`iros-workflow`](skills/iros-workflow/SKILL.md) | Plan backward from the spring deadline through the separate video cutoff, the spring review silence, the June notification, and the July camera-ready. |
 | [`iros-submission`](skills/iros-submission/SKILL.md) | Final PaperPlaza audit: references-counted page budget, IEEE template, double-anonymous sweep, the 60 s / 10 MB video, and dual-submission traps. |
 | [`iros-writing-style`](skills/iros-writing-style/SKILL.md) | Task-first openings, system-diagram-as-hero-figure, demo-speak-to-numbers rewrites, and the no-supplement body discipline. |
 | [`iros-related-work`](skills/iros-related-work/SKILL.md) | Cover the robotics-systems lanes, handle concurrent arXiv work, and keep self-citations anonymous under double-anonymous review. |
@@ -88,7 +89,7 @@ spring deadline with the 2026 rules as a labelled prior, and reopen 2027.ieee-ir
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Eight primary sources with URLs and access dates, secondary-source labeling, verified 2026-cycle facts, and the explicit 待核实 list. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Thirteen primary sources with URLs and access dates, secondary-source labeling, verified 2026-cycle facts, and the recheck-each-cycle list. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces plus five author-side verification passes (geometry, anonymity, video, evidence, timing). |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Five DOI-verified IROS papers (2012-2020) across five system lanes, with self-check questions and a venue-misattribution guard. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional spring-loaded-door mobile-manipulation abstract rebuilt from demo-speak to the IROS arc, before → after. |
@@ -159,8 +160,9 @@ The pack keeps three classes of statement distinguishable:
    final paper, the June 16 notification, the IROS 2027 Florence venue).
 2. **Reported facts** — found only in secondary renderings or aggregators and labeled as
    such (none currently load-bearing after the 2026-11-24 direct re-read).
-3. **Unverifiable-at-check-time items** — marked 待核实 and phrased as questions (e.g.,
-   whether double-anonymity persists in 2027, camera-ready page rules, the IROS 2027 call).
+3. **Not-yet-published items** — listed in the source map to recheck (e.g., the IROS 2027 call
+   and whether double-anonymity persists in 2027). An item no official source could confirm is
+   marked 待核实.
 
 If a skill ever presents class 2 or 3 material as class 1, treat it as a bug and fix it
 against the live official pages.

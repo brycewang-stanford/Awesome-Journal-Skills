@@ -16,7 +16,7 @@ description: Use as a late-stage polish when prose, contribution framing, or the
 
 ## How RFS papers read
 
-The best RFS papers make the **new question and the answer legible in the first two pages**. An RFS Editor desk-screens before referees, so the contribution must land before page three or risk a desk reject. RFS welcomes theory + empirics, so the prose must integrate them, not present a model and then an unrelated regression — Brunnermeier and Pedersen (2009, RFS 22(6)) is a model of a tight theory→prediction→evidence arc. Two hard RFS house-style rules bind the writing: the **abstract must be ≤ 100 words** (RFS returns longer abstracts), and references follow **Chicago Manual of Style author-date** format. A long, literature-first abstract is both off-house-style and over the word limit.
+The best RFS papers make the **new question and the answer legible in the first two pages**. An RFS Editor desk-screens before referees, so the contribution must land before page three or risk a desk reject. RFS welcomes theory + empirics, so the prose must integrate them, not present a model and then an unrelated regression — Brunnermeier and Pedersen (2009, RFS 22(6)) is a model of a tight theory→prediction→evidence arc. Two RFS rules bind the writing: the **abstract must be ≤ 100 words** (RFS returns longer abstracts), and references follow **Chicago Manual of Style author-date** format (an OUP rule for accepted papers; the SFS submission guidelines set no reference style). A long, literature-first abstract is both off-house-style and over the word limit.
 
 ### The introduction formula (RFS-style)
 1. **Hook**: the first-order question and why it matters now (one paragraph).
@@ -24,7 +24,7 @@ The best RFS papers make the **new question and the answer legible in the first 
 3. **What we find**: the headline result *with magnitude*, then the key robustness in a clause.
 4. **Why it is new**: the explicit delta vs. the closest work (from `rfs-literature-positioning`).
 5. **Mechanism / interpretation**: what the result means for theory or practice.
-6. **Roadmap**: brief; one or two sentences.
+6. **No roadmap paragraph**: the SFS Guidelines for Submissions say not to end the introduction with a boilerplate table-of-contents paragraph.
 
 ### Abstract
 - Lead with the question and the finding, not the literature.
@@ -58,7 +58,7 @@ The best RFS papers make the **new question and the answer legible in the first 
 - A model in Section 2 and a regression in Section 4 with no logical bridge.
 - Reporting "highly significant" effects whose magnitude is economically trivial.
 - Over-claiming causality the design does not support.
-- A 1.5-page roadmap paragraph.
+- A "Section 2 reviews..., Section 3 describes..." paragraph at the end of the introduction (SFS guidelines: do not include one).
 
 ## Output format
 

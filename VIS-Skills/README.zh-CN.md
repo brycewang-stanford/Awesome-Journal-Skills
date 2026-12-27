@@ -10,7 +10,7 @@
 
 **2026-12-27 复核**：**IEEE VIS 2027**（芝加哥，2027 年 11 月 7–12 日）的论文征稿、投稿指南、领域模型
 （Area Model）、审稿专长描述词、评审说明、短论文与开放实践页面，以及组委会页面，均已在 ieeevis.org 上直接阅读，
-另核对了 IEEE VGTC/TVCG 模板页。**下一个截止日：摘要（必交），2027-03-21，23:59 AoE。** 完整追溯（含所有仍标注 **待核实** 的条目）见
+另核对了 IEEE VGTC/TVCG 模板页。**下一个截止日：摘要（必交），2027-03-21，23:59 AoE。** 完整追溯（含官方页面尚未定下的事项）见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 > 范围混淆提醒：IEEE VIS **不是** IEEE VR，也**不是** ISMAR——它们是同属 PCS/VGTC 的姊妹会议但各自征稿。
@@ -59,7 +59,7 @@
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 十七行编号来源（含 URL 与访问日期）、届次状态说明、已核实的 2027 事实、与 2026 届的变化、访问方法说明、明确的 待核实 清单以及机器可读规则块。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 十七行编号来源（含 URL 与访问日期）、届次状态说明、已核实的 2027 事实、与 2026 届的变化、访问方法说明、官方页面尚未定下的事项清单以及机器可读规则块。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 官方页面与交叉核对来源（供网关阻断时使用），以及作者侧核查步骤。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 五篇经存档核实、跨五种贡献类型的 IEEE VIS/TVCG 论文（含 Test-of-Time 获奖者）及自检问题。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 一个虚构的“不确定性编码”研究的摘要与引言，按 VIS 结构改写的前后对照。 |
@@ -101,7 +101,8 @@ claude plugin install vis-skills
 1. **已核实的 2027 事实**——附带日期/预算并可追溯到来源表中的编号来源（如 TVCG 发表、9+2 预算、两阶段评审、
    六领域模型）。
 2. **转述或初步事实**——如实标注（如 VIS 2027 短论文日期，官方页面称其为初步日期）。
-3. **核查时不可确证项**——明确标注 **待核实**（如 VIS 2027 的注册费、报告形式与海报日期）。
+3. **官方页面尚未定下的事项**——如实写明并定期复查（如 VIS 2027 的注册费与论文报告形式，2026-12-27 时尚未公布；
+   海报日期的星期与 2026 年相符，与 2027 年不符）。
 
 若任何陈述以第 1 类口吻呈现第 2/3 类内容，视为缺陷，应对照官方页面修正。
 

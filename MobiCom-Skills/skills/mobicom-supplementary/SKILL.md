@@ -69,8 +69,8 @@ Do not confuse post-review material with submission supplementary material:
 - The **rebuttal** is a bounded response (at most 500 words in MobiCom 2027, no new
   experiments, data, or figures) entered after stage-2 reviews; it is not extra paper pages
   (`mobicom-author-response`).
-- A **one-shot revision** returns with a change-highlighted PDF and a change summary as
-  auxiliary material — again outside the 12-page count and governed by the revision
+- A **one-shot revision** returns with an anonymized summary of the prior reviewers' requests
+  and how each was addressed (a change-highlighted PDF is helpful, not a CFP requirement) — again outside the 12-page count and governed by the revision
   instructions, not the original CFP page rules (`mobicom-review-process`).
 
 Neither is a place to smuggle content that should have been in the body; both are governed

@@ -49,7 +49,7 @@ date on that venue's own live page.
 ## Backward plan for ECCV 2028
 
 All 2028 process details (host city, exact dates, page rules, platform) are
-unannounced — 待核实 at eccv.ecva.net when posted. Plan against the stable
+unannounced (checked 2026-12-27); recheck eccv.ecva.net. Plan against the stable
 shape (registration late Feb, paper early Mar, conference early autumn):
 
 - **Mar–Sep 2027**: project selection; note that ICCV 2027's March deadline

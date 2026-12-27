@@ -56,7 +56,7 @@ reconcile the .bib against dblp or the CVF open-access index:
 ```bash
 # Bibliography hygiene pass
 grep -c '@' refs.bib                                    # how big is the problem
-grep -A2 'archivePrefix\|eprint' refs.bib | grep -B2 '20(1|2)[0-9]' | head
+grep -A2 'archivePrefix\|eprint' refs.bib | grep -E -B2 '20[12][0-9]' | head
 # → for each arXiv-only entry older than ~1 year, check dblp for the published venue
 grep -in 'cvpr\|iccv\|eccv' refs.bib | awk -F: '{print $1}' | head
 # → spot-check 5 random "CVPR" entries on openaccess.thecvf.com before trusting them
@@ -96,8 +96,8 @@ Related work re-opens in January. When a review says "not novel, see [X]":
 
 - If [X] genuinely differs, answer with the mechanism delta in two sentences —
   never with "we are the first," which invites counterexamples.
-- If [X] is concurrent (post-deadline or within the courtesy window), say so with
-  dates and offer a camera-ready citation.
+- If [X] is contemporaneous (for CVPR 2027, first public on or after September 15, 2026),
+  say so with dates and offer a camera-ready citation.
 - If [X] actually anticipates you, the honest play is scoping the claim down in the
   rebuttal rather than defending the indefensible; ACs read the exchange, and a
   calibrated concession on novelty can coexist with acceptance when the execution
@@ -108,8 +108,11 @@ Related work re-opens in January. When a review says "not novel, see [X]":
 
 ## Reverify each cycle
 
-- The current cycle's guidance to reviewers about very recent/concurrent work (the
-  courtesy window is convention, not published law — treat cut-off claims as 待核实).
+- The current cycle's contemporaneous-work date. For CVPR 2027 it is published policy: work
+  first public on or after September 15, 2026 is contemporaneous; cite and discuss it, and
+  compare where feasible, but it is not grounds for rejection on its own. Work that influenced yours counts as prior
+  work whatever its date
+  (https://cvpr.thecvf.com/Conferences/2027/AuthorGuidelines, read 2026-12-27).
 - Whether citation-format rules changed in the author kit.
 - Leaderboard state on your benchmarks in the month before the deadline — SOTA claims
   age in weeks at this venue.

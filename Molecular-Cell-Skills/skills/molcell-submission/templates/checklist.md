@@ -39,7 +39,7 @@
 - [ ] Deposited Data rows list this paper's accessions/DOIs
 - [ ] Resource Availability — main-text section after the Discussion, with subsections:
       ☐ Lead Contact  ☐ Materials Availability  ☐ Data and Code Availability
-- [ ] Experimental Model and Subject Details (incl. IRB ☐ / IACUC ☐ / consent ☐ / authentication ☐ / mycoplasma ☐)
+- [ ] Experimental Model and Study Participant Details (incl. IRB ☐ / IACUC ☐ / consent ☐ / authentication ☐ / mycoplasma ☐)
 - [ ] Method Details reproducible (purification/reconstitution/pipelines) and KRT-linked
 - [ ] Quantification and Statistical Analysis consolidated (test + n-definition + dispersion + software + structure/genomics stats)
 

@@ -110,7 +110,7 @@ withdrawn during the main-conference review, judged technically sound with
 evidence-backed claims, could be submitted (June 30 deadline in 2025) and
 presented at a workshop in Honolulu. It explicitly did not take work still under
 review elsewhere or papers that had never been peer reviewed. If it recurs in
-2027 (待核实), it changes rejection calculus: sound-but-unexciting papers gain an
+2027 (not announced as of 2026-12-28), it changes rejection calculus: sound-but-unexciting papers gain an
 ICCV-week audience without waiting for ECCV. Weigh it against holding the work
 for a full resubmission — Findings publication may interact with later venues'
 dual-submission definitions, so read both CFPs first.

@@ -27,7 +27,7 @@
 *Marketing Science* publishes "articles that answer important research questions in marketing using
 **mathematical modeling**" — chiefly **analytical (game-theoretic)** models of strategic interaction and
 **structural econometric** models of demand and supply, with reduced-form / experimental / ML evidence
-welcome when **disciplined by a model**. Pick the row whose **genre × marketing question** is closest to
+welcome, and strongest when **disciplined by a model**. Pick the row whose **genre × marketing question** is closest to
 yours, then study how that paper turns a marketing decision into a **counterfactual or comparative-static
 contribution** a model alone can deliver — the *Marketing Science* bar (see
 [`../../skills/mksc-topic-selection/SKILL.md`](../../skills/mksc-topic-selection/SKILL.md),
@@ -102,7 +102,7 @@ each, ask the self-check question before claiming your paper is "*Marketing Scie
 
 ### Large-scale field experiment disciplined by a competitive model (causal + structural)
 
-- **Dubé, Fang, Fong & Qu (Luo), "Competitive Price Targeting with Smartphone Coupons," _Marketing Science_ 2017, 36(6):944–975.**
+- **Dubé, Fang, Fong & Luo, "Competitive Price Targeting with Smartphone Coupons," _Marketing Science_ 2017, 36(6):944–975.**
   Verified: `pubsonline.informs.org/doi/...` (mksc.2017.1042); RePEc `inm/ormksc/v36y2017i6p944-975`.
   - **Why it is an exemplar:** a duopoly **field experiment** that varies both firms' targeted prices to
     trace best responses and assess equilibrium, so the causal estimates feed a competitive model rather
@@ -124,7 +124,7 @@ each, ask the self-check question before claiming your paper is "*Marketing Scie
 | Competitive pricing | Sudhir, "Competitive Pricing Behavior in the Auto Market" | 2001, 20(1):42–60 | Structural demand + supply |
 | Advertising / communication | Villas-Boas, "Communication Strategies and Product Line Design" | 2004, 23(3):304–316 | Analytical (game-theoretic) |
 | CRM / targeting & data value | Rossi, McCulloch & Allenby, "Value of Purchase History Data" | 1996, 15(4):321–340 | Hierarchical Bayes (econometric) |
-| Digital / mobile & price targeting | Dubé, Fang, Fong & Qu, "Competitive Price Targeting with Smartphone Coupons" | 2017, 36(6):944–975 | Field experiment + competitive model |
+| Digital / mobile & price targeting | Dubé, Fang, Fong & Luo, "Competitive Price Targeting with Smartphone Coupons" | 2017, 36(6):944–975 | Field experiment + competitive model |
 
 ---
 

@@ -50,7 +50,7 @@ self-check question before claiming your paper is "AMR-shaped." Model your intro
 ### Construct clarity (theory-of-theory / editorial)
 
 - **Suddaby, R., "Editor's Comments: Construct Clarity in Theories of Management and Organization," AMR 2010, 35(3):346–357.**
-  Verified: AOM article page `journals.aom.org/doi/10.5465/amr.2010.0481` (verified-DOI record 10.5465/amr.2010.0419 in the pack source map).
+  Verified: AOM article page `journals.aom.org/doi/10.5465/amr.35.3.zok346` (same DOI in the pack source map; 10.5465/amr.2010.0481 is a different, 2011 dialogue piece with the same title words, *AMR* 36(3):590–592).
   - **Why it is an exemplar:** the field standard on **defining constructs** — definition, scope
     conditions, semantic relationships, and coherence. The reference for not letting a new label
     masquerade as a new construct.

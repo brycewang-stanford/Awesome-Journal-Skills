@@ -61,7 +61,7 @@ shared-resources hub (reporting standards + reviewer-objection checklist) used a
 |------|------|
 | Venue | AEA, open access (free to read), four issues/year, founded 1987 |
 | What to send | A **2–5 page proposal** (preferred); ~10–15% of articles start unsolicited |
-| How to send | **Word or PDF email attachment to jep@aeapubs.org** (re-confirm); editor-driven review, no online submission system |
+| How to send | **Word or PDF email attachment to jep@aeapubs.org** (re-confirm); editor-driven review; the JEP pages name no online submission system |
 | Accessibility bar | Readable by **≥90% of AEA members**; intuition over notation |
 | Disclosure | AEA policy: interested-party ≥ US$10,000 / 3 yrs; funding sources stated |
 | Data & code | Trusted repository (such as the AEA's) prior to acceptance, for any empirical content |

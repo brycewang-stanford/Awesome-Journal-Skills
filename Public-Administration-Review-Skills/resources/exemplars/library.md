@@ -49,7 +49,7 @@ carries a credible practitioner implication. Run the self-check before claiming 
 
 ### Survey / perception comparison (red tape, public management)
 
-- **Bozeman & Feeney, "Stakeholder Red Tape: Comparing Perceptions of Public Managers and Their Private Consultants," PAR 2009, 69(4):710–726.**
+- **Feeney & Bozeman, "Stakeholder Red Tape: Comparing Perceptions of Public Managers and Their Private Consultants," PAR 2009, 69(4):710–726.**
   Verified: Wiley Online Library article page.
   - **Why it is an exemplar:** sharpens the **red tape** construct by comparing how different
     stakeholders perceive the same rules — a measurement-and-design advance with stakes for how the
@@ -70,7 +70,7 @@ carries a credible practitioner implication. Run the self-check before claiming 
 
 ### Field / behavioral experiment (nudges, public employees)
 
-- **Bellé & Cantarelli, "Nudging Public Employees Through Descriptive Social Norms in Healthcare Organizations," PAR 2021 (DOI 10.1111/puar.13353).**
+- **Bellé & Cantarelli, "Nudging Public Employees Through Descriptive Social Norms in Healthcare Organizations," PAR 2021, 81(4):589–598 (DOI 10.1111/puar.13353).**
   Verified: Wiley Online Library article page.
   - **Why it is an exemplar:** applies a **behavioral/experimental** design to a concrete managerial
     lever (descriptive social-norm messaging) inside public organizations — exactly the
@@ -89,8 +89,8 @@ carries a credible practitioner implication. Run the self-check before claiming 
 
 ### Conceptual / theory development (red tape, behavioral process)
 
-- **Davis, Stazyk, Kline & Green, "'Feeling out' the rules: A psychological process theory of red tape," PAR 2024 (DOI 10.1111/puar.13750).**
-  Verified: Wiley Online Library article page.
+- **Davis & Pandey, "'Feeling out' the rules: A psychological process theory of red tape," PAR 2024, 84(6):1038–1051 (DOI 10.1111/puar.13750).**
+  Verified: Crossref record, 2026-12-28.
   - **Why it is an exemplar:** advances **theory** (a psychological-process account of how rules become
     experienced as red tape) — the kind of contribution PAR's *Conceptualizing Public Administration*
     type rewards, reframing what empirical scholars must measure (see `pubar-theory-building`:
@@ -105,11 +105,11 @@ carries a credible practitioner implication. Run the self-check before claiming 
 | Subfield | Method | Verified PAR exemplar | Year / vol(issue):pages or DOI |
 | --- | --- | --- | --- |
 | Public service motivation | Foundational concept + measurement | Perry & Wise, "Motivational Bases of Public Service" | 1990, 50(3):367–373 |
-| Public management (red tape) | Survey / perception comparison | Bozeman & Feeney, "Stakeholder Red Tape" | 2009, 69(4):710–726 |
+| Public management (red tape) | Survey / perception comparison | Feeney & Bozeman, "Stakeholder Red Tape" | 2009, 69(4):710–726 |
 | Representative bureaucracy / coproduction | Survey experiment | Riccucci, Van Ryzin & Li, "Willingness to Coproduce" | 2016, 76(1):121–130 |
-| Bureaucratic behavior | Field / behavioral experiment | Bellé & Cantarelli, "Nudging Public Employees" | 2021, DOI 10.1111/puar.13353 |
+| Bureaucratic behavior | Field / behavioral experiment | Bellé & Cantarelli, "Nudging Public Employees" | 2021, 81(4):589–598 |
 | Red tape / performance | Meta-analysis / synthesis | George et al., "Red Tape, Performance, Employee Outcomes" | 2021, 81(4):638–651 |
-| Red tape / administrative theory | Conceptual / theory development | Davis et al., "'Feeling out' the rules" | 2024, DOI 10.1111/puar.13750 |
+| Red tape / administrative theory | Conceptual / theory development | Davis & Pandey, "'Feeling out' the rules" | 2024, 84(6):1038–1051 |
 
 ---
 
@@ -123,10 +123,10 @@ search placed them in a *sibling* journal, not PAR. They are listed only as guar
   cross-journal misattribution within public administration.
 - **Ansell & Gash, "Collaborative Governance in Theory and Practice" (2008)** — verified to be in
   **JPART** 18(4):543–571, **not PAR**.
-- **Herd & Moynihan, "Administrative Burden: Learning, Psychological, and Compliance Costs in
-  Citizen-State Interactions" (2015)** — verified to be in **JPART** 25(1):43–69, **not PAR**. (Their
-  2018 *Administrative Burden* is a Russell Sage **book**, not a PAR article.)
-- **Meier, Wrinkle & Polinard, "Bureaucracy and Organizational Performance: Causality Arguments About
+- **Moynihan, Herd & Harvey, "Administrative Burden: Learning, Psychological, and Compliance Costs in
+  Citizen-State Interactions" (2015)** — verified to be in **JPART** 25(1):43–69, **not PAR**. (Herd
+  and Moynihan's 2018 *Administrative Burden* is a Russell Sage **book**, not a PAR article.)
+- **Meier, Polinard & Wrinkle, "Bureaucracy and Organizational Performance: Causality Arguments About
   Public Schools" (2000)** — verified to be in the *American Journal of Political Science* 44(3):590–602,
   **not PAR**.
 

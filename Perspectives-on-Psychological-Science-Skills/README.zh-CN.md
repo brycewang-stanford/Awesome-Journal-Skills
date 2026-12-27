@@ -14,7 +14,7 @@
 方法学与元科学（meta-science）评论，以及大局观的"观点"文章**。该刊历来是重要元科学、可重复性与改革议题的
 主阵地，看重的是**重塑领域的综合或论证**，而非单项实证研究。本技能包帮助稿件区别于 *Psychological Science*、
 *Psychological Bulletin*、*Annual Review of Psychology* 与 *Current Directions*，并把"典范级的开放科学实践"
-作为一等公民式的要求。
+作为首要目标（期刊成文的规定只涉及原始数据）。
 
 **官方依据核验日期：2026-06**（投稿前需复核易变细节）：见 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
@@ -26,7 +26,7 @@
 | 投稿路径 | **独立稿件**（提案可选）vs. **合作/杂项稿件**（必须先提交提案）；提案获积极反馈不等于录用 |
 | 组织性论证 | 必须有真正的**主线**（分类法／统一理论／重新框定），否则会沦为带注释的文献清单 |
 | 平衡性 | 跨领域全面覆盖、对各阵营做"最强化"表述、**以证据为本的改革立场** |
-| 开放科学 | PoPS 是开放科学先锋；数据存储、可复现的元科学协议与披露是典范要求而非可选项 |
+| 开放科学 | 原始数据须存入数据仓库（期刊规定）；可复现的元科学协议与充分披露是本包的标准，因为 PoPS 发表过大量改革类文献 |
 | 同门边界 | 必须说明为什么不是 *Psychological Science*、*Psychological Bulletin*、*Annual Review of Psychology* 或 *Current Directions* |
 | 来源纪律 | 当前流程事实须有来源，或明确标记 待核实 |
 

@@ -8,14 +8,14 @@ winter). The pack covers the whole arc of a WACV campaign as it actually runs: c
 building constraint-aware evidence, clearing OpenReview's double-blind checks, executing a
 **Revise-and-Resubmit** revision with its **one-page rebuttal**, and landing the paper in CVF open access and IEEE Xplore.
 
-Official basis checked on **2026-12-27** by direct fetch: the WACV 2027 Call for Papers, Author
+Official basis checked on **2026-12-27**, open items on **2026-12-28**, by direct fetch: the WACV 2027 Call for Papers, Author
 Guidelines, author kit, Dates, Reviewer and Area Chair Guidelines, registration, venue and
 presentation pages, and the WACV 2026 author guide. The IEEE Computer Society call, CVF
 open-access and IEEE Xplore records, dblp, and the `@wacv_official` round statistics were last
-checked on 2026-07-09. The full trail — including everything still marked
-待核实 — is in [`resources/official-source-map.md`](resources/official-source-map.md).
+checked on 2026-07-09. The full trail — including the items to recheck each cycle —
+is in [`resources/official-source-map.md`](resources/official-source-map.md).
 
-**Cycle status (2026-12-27):** WACV 2027 (January 4-8, 2027, Hilton Orlando Lake Buena Vista,
+**Cycle status (2026-12-28):** WACV 2027 (January 4-8, 2027, Hilton Orlando Lake Buena Vista,
 Florida) is the latest published call. Both submission rounds are decided and camera-ready is
 closed. No WACV 2028 dates or rules are published yet, so treat everything below as the 2027
 rules, not the next ones.
@@ -70,7 +70,7 @@ share:
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Seventeen official sources with access dates, the verified two-round and formatting facts, the access-method disclosure, and the explicit 待核实 list. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Seventeen official sources with access dates, the verified two-round and formatting facts, the access-method disclosure, and the items to recheck each cycle. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces (both OpenReview round groups) plus five author-side verification passes. |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Metadata-verified WACV papers across the Applications and Algorithms tracks (GeoDiffuser, Re-Evaluating LiDAR Scene Flow), plus a sibling-venue misattribution guard. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional applications-track first page rebuilt for the two-round reviewer, before → after. |
@@ -124,9 +124,9 @@ Three classes of statement are kept distinguishable throughout the pack:
    OpenReview rule, the WACV 2025 Round 1 statistics, the CVF/IEEE dual publication).
 2. **Reported facts** — consistent secondary or single-first-party sources, labeled as such
    (blended acceptance-rate
-   bands, best-paper designations beyond the verified GeoDiffuser item).
-3. **Unverifiable-at-check-time items** — explicitly 待核实 (whether camera-ready grants an extra
-   page, detailed camera-ready steps, and everything about WACV 2028).
+   bands, best-paper designations, including GeoDiffuser's Best Student Paper).
+3. **Items the official pages do not state or have not published** — listed as such in the source
+   map (no extra camera-ready page is stated, no detailed camera-ready steps, nothing about WACV 2028).
 
 If a skill states class-2/3 material as class 1, treat it as a bug and fix it against the
 live official pages.

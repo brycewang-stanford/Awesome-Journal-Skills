@@ -1,6 +1,6 @@
 ---
 name: ijcai-author-response
-description: Use when drafting IJCAI or IJCAI-ECAI author responses under the official one-page template, concise-response guidance, no-new-results constraints, code-link restrictions, factual-error triage, pressing-question triage, and confidential unethical-review channel.
+description: Use when drafting IJCAI or IJCAI-ECAI author responses under concise-response guidance, the one-page template (2026; no 2027 format published yet), no-new-results constraints, code-link restrictions, factual-error triage, pressing-question triage, and confidential unethical-review channel.
 ---
 
 # IJCAI Author Response
@@ -40,7 +40,7 @@ response template before drafting; rebuttal rules are cycle-specific.
 ## Triage table: respond or stay silent
 
 The one-page budget (2026 rule; 2027 length not yet published) forces ruthless selection. The response is not a dialogue, and phase-1
-summary-reject papers usually get no response, so reserve the page for decision-changing items.
+summary-reject papers get no response, so reserve the page for decision-changing items.
 
 | Reviewer point | Respond? | How |
 | --- | --- | --- |

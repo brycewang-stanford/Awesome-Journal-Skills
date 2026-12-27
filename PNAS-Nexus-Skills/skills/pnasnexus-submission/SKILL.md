@@ -22,7 +22,7 @@ description: Use as the final preflight before submitting to PNAS Nexus — a co
 
 ### Open access, APC & license
 - [ ] Confirmed gold OA; **APC figure obtained live from the OUP calculator** (category + corresponding-author region) — not from memory (`pnasnexus-openaccess`).
-- [ ] Waiver/discount checked (LMIC waiver/discount, Read & Publish, membership, discretionary).
+- [ ] Waiver/discount checked (LMIC waiver/discount, Read & Publish, discretionary; no membership discount).
 - [ ] License chosen: ☐ CC BY 4.0 ☐ CC BY-NC 4.0 — **CC BY if a funder mandate applies**.
 - [ ] Funder open-access requirements (license + deposit) satisfied.
 - [ ] (Reminder) no Direct/Contributed track — standard editor-assigned review.
@@ -61,11 +61,12 @@ description: Use as the final preflight before submitting to PNAS Nexus — a co
 
 ### Required files & metadata
 - [ ] Main text (title, Significance Statement, abstract, body, Materials and Methods, references).
-- [ ] Figures at required resolution + figure legends; tables.
+- [ ] Figures as separate files (not .docx/.pptx/.jpeg; ≥350 dpi images, ≥600 dpi line art) + legends in the manuscript, each followed by **alt text** (required); tables.
 - [ ] Supporting Information (extended methods, supporting figs/tables, supplementary text); Datasets if any.
-- [ ] Cover letter (advance + broad significance; article type; transfer note if applicable).
-- [ ] Author list, affiliations, ORCIDs, corresponding author (drives APC/waiver eligibility — set deliberately).
+- [ ] Cover letter (advance + broad significance; article type; transfer note if applicable, with the revisions and rebuttals or the reason nothing changed).
+- [ ] Author list, affiliations, corresponding author with ORCID (required at submission; drives APC/waiver eligibility — set deliberately).
 - [ ] Author contributions, competing interests, funding statements.
+- [ ] AI use in preparing the manuscript disclosed in Materials and Methods (tool and version); no AI-made images.
 - [ ] Classification + keywords entered in the submission system.
 - [ ] Author names left on the manuscript — PNAS Nexus uses **single anonymous peer review** (do not anonymize).
 

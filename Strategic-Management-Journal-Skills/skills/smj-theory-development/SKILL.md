@@ -33,7 +33,7 @@ Borrowing a lens is fine; **extending or qualifying** it is what earns a contrib
 
 > Anchor RBV with **Wernerfelt (1984), SMJ** when you want an SMJ-internal reference. Barney's much-cited 1991 RBV statement appeared in *Journal of Management*, **not** SMJ — do not list it as an SMJ landmark.
 
-SMJ is a **theory-develop-and/or-test** journal: unlike AMR, it does not publish purely conceptual papers, so your theory must set up implications that are evaluable (testable, or otherwise assessable for qualitative/formal work).
+SMJ is a **theory-develop-and/or-test** journal: its guidelines say it seeks papers that "develop and/or test theory" and list "verbal theory" among the accepted approaches. Whatever the method, set up implications that are evaluable (testable, or otherwise assessable for qualitative/formal work).
 
 ## Building the argument (mechanism-first)
 

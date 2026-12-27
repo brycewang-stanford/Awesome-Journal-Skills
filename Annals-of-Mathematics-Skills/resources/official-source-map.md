@@ -1,7 +1,8 @@
 # Annals of Mathematics Official Source Map
 
 Primary source map for *Annals of Mathematics*-specific facts in this pack. Official pages
-**re-verified 2026-12-27**. All annals.math.princeton.edu pages and the first page of the EditFlow submission
+**re-verified 2026-12-27**; the guidelines, board, about and authors pages were read again on **2026-12-28** for the
+review model. All annals.math.princeton.edu pages and the first page of the EditFlow submission
 form were read **directly** (HTTP 200). The form was not opened past its author agreement. Project Euclid's
 author-guidelines page returned a bot-check page and was not used.
 Re-verify volatile items (current editorial board, AI policy, portal) on the official page before relying on them.
@@ -35,7 +36,7 @@ Re-verify volatile items (current editorial board, AI policy, portal) on the off
 - **ISSN:** 0003-486X (print) / 1939-8980 (online). (#4)
 
 ## Not stated on the official pages
-- **Review model:** the pages do not say whether refereeing is single-blind or anonymized. The earlier "single-blind" label had no official source and has been removed. **待核实**
+- **Review model:** the submission guidelines, board, about and authors pages do not say whether refereeing is single-blind or anonymized (read 2026-12-28). The earlier "single-blind" label had no official source and has been removed. Ask the editorial office if it matters for your paper.
 - **Cover letter, keywords, MSC codes, page or word limits, and review times:** not mentioned in the guidelines. MSC codes are good practice, not a stated rule.
 
 ## Live-check rules
@@ -61,7 +62,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     "apc": {"value": "none: 'There are no article publishing charges (APCs)'", "source": "https://annals.math.princeton.edu/submission-guidelines"},
     "reference_style": {"value": "complete references with article titles and page ranges, all cited in the text; BibTeX preferred; no named style", "source": "https://annals.math.princeton.edu/submission-guidelines"},
     "preprint_policy": {"value": "accepted version may be posted on personal pages, preprint servers and non-commercial institutional repositories; CC-BY only on that version", "source": "https://annals.math.princeton.edu/submission-guidelines"},
-    "review_mode": {"value": null, "note": "looked for on 2026-12-27: the guidelines, board, about and EditFlow entry pages do not state the blinding model"},
+    "review_mode": {"value": null, "note": "looked for on 2026-12-28: the guidelines, board, about, authors and EditFlow entry pages do not state the blinding model"},
     "main_text_pages_max": {"value": null, "note": "looked for on 2026-12-27: no length limit is stated"},
     "cover_letter": {"value": null, "note": "looked for on 2026-12-27: the guidelines do not mention one; the EditFlow form was not opened past its first page"},
     "keywords_required": {"value": null, "note": "looked for on 2026-12-27: neither keywords nor MSC codes are mentioned in the guidelines"},

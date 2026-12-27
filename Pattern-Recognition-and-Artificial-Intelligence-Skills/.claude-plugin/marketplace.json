@@ -15,7 +15,7 @@
       "name": "prai-skills",
       "version": "1.2.0",
       "source": "./",
-      "description": "面向《模式识别与人工智能》(Pattern Recognition and Artificial Intelligence, PR&AI) 的 12 个中文技能，聚焦 AI 细分方向的中文期刊投稿全流程，事实以官网 manu46.magtech.com.cn/Jweb_prai 与 CNKI/CCF 推荐中文科技期刊目录双源核验。",
+      "description": "面向《模式识别与人工智能》(Pattern Recognition and Artificial Intelligence, PR&AI) 的 12 个中文技能，聚焦 AI 细分方向的中文期刊投稿全流程，事实以官网 manu46.magtech.com.cn/prai 为准，CNKI 与 CCF 推荐中文科技期刊目录交叉核对。",
       "author": {
         "name": "Bryce Wang",
         "email": "brycew6m@stanford.edu"

@@ -3,8 +3,8 @@
 Access date: 2026-07-08; links moved to OSDI '27 and re-checked by direct fetch 2026-11-24.
 
 Use these surfaces after reopening the current OSDI cycle pages. OSDI policy is re-set
-per edition — two rules changed at OSDI '26 (author response removed, artifact badges
-narrowed) and three more at OSDI '27 (separate supplementary files, a senior-reviewer
+per edition — several rules changed at OSDI '26 (among them author response removed, artifact
+badges narrowed) and three more at OSDI '27 (separate supplementary files, a senior-reviewer
 nomination, a possible early review round) — so never let a cached fact outrank a live
 page. Note that `usenix.org` sometimes blocks automated fetches (HTTP 403 in July 2026; it
 answered directly on 2026-11-24); if that happens, read
@@ -50,7 +50,7 @@ Run each pass against the current cycle's pages, not this file:
 ## Do not infer
 
 - Do not project OSDI '26 artifact dates onto OSDI '27; the '27 Call for Artifacts was
-  not published on 2026-11-24.
+  not published on 2026-12-28.
 - Do not assume USENIX deadlines are Anywhere-on-Earth; OSDI '27 uses 5:59 pm EST
   (2:59 pm PST).
 - Do not assume the badge set or the no-response policy persists — both were changes

@@ -6,7 +6,7 @@ description: 在为投向《计算机学报》(Chinese Journal of Computers, CJC
 # 《计算机学报》实验设计与呈现
 
 《计算机学报》(Chinese Journal of Computers, CJC) 要求来稿"数据充分、真实"，外审专家会实质性追问
-实验是否足以支撑结论。作为 CCF A 类综合性中文长文期刊，CJC 给了充分篇幅展开实验，但也因此对
+实验是否足以支撑结论。作为 CCF T1 类综合性中文长文期刊，CJC 给了充分篇幅展开实验，但也因此对
 **证据与主张的匹配度**要求更高。本技能给出面向 CJC 的实验设计与呈现方法。核验日期 2026-12-27，
 与 `cjc-reproducibility` 配套使用。
 
@@ -64,7 +64,7 @@ description: 在为投向《计算机学报》(Chinese Journal of Computers, CJC
 
 - 主结果进正文用**代表性表图**，完整表进附录（见 `cjc-supplementary`）。
 - 三线表、清晰图；每个图表都有正文解读，不放"只出现不讨论"的图表。
-- 图表题名中英文规范，量与单位用法定计量单位（见 `cjc-writing-style`）。
+- 图表题名规范（官方模板用中文），量与单位用法定计量单位（见 `cjc-writing-style`）。
 
 ## 九、自查清单
 

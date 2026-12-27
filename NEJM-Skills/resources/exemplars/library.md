@@ -2,9 +2,9 @@
 
 > **Verified via web search, access date 2026-06-08.** Every paper below was checked against the
 > *New England Journal of Medicine* article pages (`nejm.org/doi/...`) to confirm it actually appeared in
-> **NEJM specifically** — not in a sibling journal — with a `10.1056/NEJM...` DOI. Papers that could not be
-> fully verified as NEJM were **omitted and documented** at the bottom; this is deliberately a short, clean,
-> verified list rather than a long, uncertain one (6 verified > 15 guessed).
+> **NEJM specifically** — not in a sibling journal — with a `10.1056/NEJM...` DOI. The
+> cohort entry was added on 2026-12-28 from its DOI and PubMed records. This is deliberately a short, clean,
+> verified list rather than a long, uncertain one (7 verified > 15 guessed).
 >
 > **Sibling-confusion guard.** NEJM is **not** *The Lancet*, *JAMA*, *The BMJ*, or *Annals of Internal
 > Medicine*. A landmark trial you remember may have appeared in one of those instead — every entry here was
@@ -14,8 +14,7 @@
 > **Use principle (zero hallucination):** this file gives **design positioning only**. The one-line findings
 > below are paraphrased from the verified article pages to orient you; do **not** treat them as exact
 > quotable numbers, and read the original on `nejm.org` before citing any figure. For NEJM-specific policy,
-> scope, and a do-not-misattribute list, see [`../official-source-map.md`](../external_tools.md) when it
-> is present in this pack.
+> see [`../official-source-map.md`](../official-source-map.md).
 
 ---
 
@@ -93,6 +92,17 @@ question before claiming your write-up is "NEJM-shaped."
   - **Self-check:** is your composite primary outcome pre-specified and its components reported, with key
     secondary outcomes inside a controlled testing hierarchy?
 
+### Observational (STROBE) — prospective cohort (nutrition / epidemiology)
+
+- **Adams KF, Schatzkin A, Harris TB, et al., "Overweight, Obesity, and Mortality in a Large Prospective
+  Cohort of Persons 50 to 71 Years Old," N Engl J Med 2006;355:763–778. DOI 10.1056/NEJMoa055643.**
+  Verified 2026-12-28: Crossref DOI record and PubMed record (PMID 16926275), both giving NEJM as the journal.
+  - **Design positioning:** prospective cohort (NIH-AARP) relating body-mass index at enrollment to death from
+    any cause, with adjusted relative risks and separate analyses aimed at bias from preexisting disease and
+    smoking.
+  - **Self-check:** are your confounding and reverse-causation checks specified and shown, and does the
+    conclusion say "associated with" rather than "causes"?
+
 ### Clinical review / synthesis article (nutrition–cardiovascular)
 
 - **Mozaffarian D, Katan MB, Ascherio A, Stampfer MJ, Willett WC, "Trans Fatty Acids and Cardiovascular
@@ -117,19 +127,5 @@ question before claiming your write-up is "NEJM-shaped."
 | Covid-19 / vaccine | RCT (efficacy, placebo-controlled) | BNT162b2 (Polack) 2020 | 10.1056/NEJMoa2034577 |
 | Covid-19 / critical care | RCT (open-label platform) | RECOVERY dexamethasone 2021 | 10.1056/NEJMoa2021436 |
 | Heart failure (reduced EF) | RCT (double-blind, placebo) | EMPEROR-Reduced 2020 | 10.1056/NEJMoa2022190 |
+| Obesity / mortality | Prospective cohort | NIH-AARP (Adams) 2006 | 10.1056/NEJMoa055643 |
 | Nutrition / cardiovascular | Review article | Trans fatty acids (Mozaffarian) 2006 | 10.1056/NEJMra054035 |
-
----
-
-## Omitted (could not verify as NEJM at access date)
-
-To keep this list zero-hallucination, the following candidate cell was **left empty rather than filled with an
-unverified attribution**:
-
-- **A prospective-cohort / observational (STROBE) exemplar.** A web search for a specific red-meat-and-mortality
-  NEJM cohort did not return an `nejm.org` `10.1056/` article page confirming NEJM as the venue (results pointed
-  to other journals and repositories). Because [`../../skills/nejm-reporting/SKILL.md`](../../skills/nejm-reporting/SKILL.md)
-  treats venue accuracy as load-bearing and several landmark observational studies appear in *The Lancet*, *JAMA*,
-  *Annals of Internal Medicine*, or *The BMJ* rather than NEJM, **no observational paper is attributed here.**
-  待核实 / TO VERIFY before adding: confirm a `10.1056/NEJMoa...` (or `NEJMsa`) DOI on `nejm.org` for a
-  prospective-cohort or case-control study, then add it under a new "Observational (STROBE)" design heading.

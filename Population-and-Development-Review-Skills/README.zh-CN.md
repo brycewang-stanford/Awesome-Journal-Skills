@@ -40,8 +40,8 @@ PDR 的约束不同于方法导向的人口学期刊或发展经济学期刊：
 | 篇幅       | 研究论文通常 **约 8,000–10,000 词**；Notes & Commentary 较短              | 视为惯例；以官网作者页确认是否有硬性上限           |
 | 透明度     | **数据可得性声明** + 持久标识符；ORCID；可复现代码                         | PDR 不自设仓库——须自行存入 FAIR 仓库              |
 
-易变信息（现任主编、摘要/篇幅上限、投稿链接、费用/Online Open 选项、政策措辞）会变动——未直接核实的条目在
-[`resources/official-source-map.md`](resources/official-source-map.md) 中标记为 **待核实**。**请以官方期刊页面为准。**
+易变信息（现任主编、摘要/篇幅上限、投稿链接、费用/Online Open 选项、政策措辞）会变动——每项的来源、读取日期与访问方式见
+[`resources/official-source-map.md`](resources/official-source-map.md)。**请以官方期刊页面为准。**
 
 ### 文章类型
 
@@ -135,7 +135,7 @@ popdevr-rebuttal
 ### 资源
 
 - [`resources/external_tools.md`](resources/external_tools.md) — 人口 + 发展数据源（HMD / HFD / WPP / IPUMS / DHS / WDI）+ R / Stata / Python 包（生命表、分解、生存分析、APC、预测）
-- [`resources/official-source-map.md`](resources/official-source-map.md) — 每条事实背后的 Wiley / 人口理事会官方链接，未核实项标记 待核实
+- [`resources/official-source-map.md`](resources/official-source-map.md) — 每条事实背后的 Wiley / 人口理事会官方链接，附读取日期与访问方式
 - [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) — 一篇虚构的 PDR 风格引言（修改前 → 修改后）
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) — 经网络核实的真实 PDR 论文，按主题 × 贡献组织，附姊妹刊防误用提示
 - [`resources/code/`](resources/code/) — 可复现的 Stata + Python 因果推断脚手架（外部移植、与期刊无关）
@@ -146,7 +146,7 @@ popdevr-rebuttal
 
 - 不替你写出可直接投稿的稿件
 - 不模拟任何特定主编或审稿人的口味
-- 不断言易变元数据（现任主编、确切上限、投稿链接、费用/Online Open 选项、政策措辞）——请以官网为准，未核实项标记 待核实
+- 不断言易变元数据（现任主编、确切上限、投稿链接、费用/Online Open 选项、政策措辞）——请以官网为准；来源图中列有每项的读取日期
 - 不替你判断问题是否具有广泛的人口—发展兴趣——这是研究者的判断
 - 不假定 Wiley APC 适用——标准模式下 PDR 无作者费用
 

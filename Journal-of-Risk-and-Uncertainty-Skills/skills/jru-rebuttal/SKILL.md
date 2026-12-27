@@ -14,7 +14,7 @@ description: Use when a Journal of Risk and Uncertainty (JRU) decision letter ha
 
 ## How JRU decisions work and how to read them
 
-JRU's referees are specialists, so a report usually contains a few **deep, technical** objections rather than many shallow ones — and the editor (W. Kip Viscusi) weights the substantive decision-theoretic or measurement concerns heavily. Triage before drafting:
+JRU's referees are specialists, so a report usually contains a few **deep, technical** objections rather than many shallow ones — and you should expect the substantive decision-theoretic or measurement concerns to weigh most. Triage before drafting:
 
 | Comment type | Response move |
 |--------------|---------------|

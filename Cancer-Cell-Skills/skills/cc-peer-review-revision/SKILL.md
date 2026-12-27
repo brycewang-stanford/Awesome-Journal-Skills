@@ -14,7 +14,7 @@ description: Use when responding to Cancer Cell (Cell Press) reviewer reports â€
 
 ## Cell Press review context
 
-Cancer Cell uses editorial assessment plus external peer review, and Cell Press can run **consultative (cross-referee) review** where reviewers see each other's comments. Practical implications:
+Cancer Cell uses editorial assessment plus external peer review, and Cell Press can run **consultative (cross-referee) review** where reviewers see each other's comments (Cell Press's reviewer guidance says referees get access to the other reviews once they submit their own; no Cancer Cell-specific statement was found, 2026-12-28). Practical implications:
 
 - Reviewers may converge on shared concerns â€” address the **cross-cutting** issue, not just each bullet.
 - The editor's letter signals which points are **essential** vs. optional; prioritize those.

@@ -9,7 +9,7 @@ MICRO owns the **autumn slot** of computer architecture's four-venue year: an ea
 April deadline feeding an end-of-October symposium. Because the four sibling venues
 interleave, a MICRO plan is really a lattice plan — every outcome has a next move
 within roughly four months. MICRO dates below verified 2026-07-08 and
-re-verified 2026-11-24; every one is a single-cycle snapshot.
+re-verified 2026-12-27; every one is a single-cycle snapshot.
 
 ## The 2026 cycle clock (59th edition, Athens)
 
@@ -23,11 +23,11 @@ re-verified 2026-11-24; every one is a single-cycle snapshot.
 ```
 
 When this pack was first built (2026-07-08) the 2026 cycle had **just issued
-decisions**. As of the 2026-11-24 re-check, MICRO 2026 has met (Athens, Oct 31 –
+decisions**. As of the 2026-12-27 re-check, MICRO 2026 has met (Athens, Oct 31 –
 Nov 4). The next MICRO submission opportunity is MICRO 2027 (the 60th), which is
 **not yet announced** — `microarch.org` lists no MICRO-60 page, location, dates or
-call — so its deadline is assumed to sit in the same early-April position (待核实
-when `microarch.org` posts it).
+call — so its deadline is only assumed to sit in the same early-April position
+(recheck `microarch.org` each month until it posts).
 
 ## The four-venue calendar from MICRO's seat
 
@@ -37,7 +37,7 @@ when `microarch.org` posts it).
 | HPCA 2027 | **July 24, 2026** | March 2027, Salt Lake City | Fastest next slot after a MICRO reject — 17 days after notification |
 | ASPLOS 2027 | Sept 9, 2026 (2nd of two; Apr 15 passed) | April 2027, Crete | Reviews said "the interesting part is the software interaction" |
 | ISCA 2027 | abstracts Nov 10 / papers **Nov 17, 2026** | June 2027, Atlanta | Four months of repair headroom; broadest architecture audience |
-| MICRO 2027 | ~April 2027, 待核实 (not announced as of 2026-11-24) | autumn 2027 | Full-year rework or a new project |
+| MICRO 2027 | ~April 2027, assumed (not announced as of 2026-12-27; recheck) | autumn 2027 | Full-year rework or a new project |
 
 The sibling rows are the 2026-07-08 snapshot: by 2026-11-24 the HPCA, ASPLOS and
 ISCA 2027 deadlines above have all passed, so re-open each venue's live page for its
@@ -92,7 +92,7 @@ Fri   risk register walk (table above) + one live-page re-verification
 - **Accepted:** run `micro-camera-ready` and `micro-artifact-evaluation` as
   parallel tracks converging on September 11 (also the 2026 author-registration
   deadline, AoE); book travel once the edition's attendance rule is confirmed —
-  the 2026 site stated none (待核实).
+  the 2026 site stated none (read 2026-12-27).
 - **Rejected, methodology wounds:** the HPCA July 24 window is realistically only
   for papers whose fixes are textual; simulation repairs point at ISCA Nov 17.
 - **Rejected, "not microarchitectural enough":** ASPLOS Sept 9 with a cross-layer
@@ -123,5 +123,5 @@ of senior readers — schedule both explicitly:
 [Lattice] plan A <venue+date> · plan B <venue+date> · trigger condition between them
 [Evaluation-stack status] simulator / baseline / traces / sweeps: ready-blocked each
 [Backward plan] next 3 milestones with dates and owners
-[待核实] <dates assumed but not yet posted on live pages>
+[Assumed] <dates assumed but not yet posted on live pages>
 ```

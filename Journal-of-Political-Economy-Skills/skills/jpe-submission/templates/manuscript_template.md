@@ -11,12 +11,12 @@ guidelines before submission.
 > [Concise, economics-forward title — name the mechanism or the question, not the dataset]
 
 ## Abstract
-> 100–150 words. State the economic question, the mechanism, what you do (model and/or
+> 100–150 words is a working target (JPE's instructions state no limit that we could confirm). State the economic question, the mechanism, what you do (model and/or
 > identification), the main finding with a magnitude, and the broader economic implication.
 > Lead with the economics, not the method.
 
-**JEL Classification:** [≥2 codes]
-**Keywords:** [3–5]
+**JEL Classification:** [optional — not stated in JPE's instructions; have codes ready for the portal]
+**Keywords:** [optional — same]
 
 ---
 
@@ -88,4 +88,4 @@ Author, A. B., and C. D. Author. Year. "Title." *Journal* Volume (Issue): pages.
 - A. Proofs and derivations
 - B. Full robustness battery
 - C. Additional descriptive statistics and data construction details
-- D. Data and code availability statement (AEA Data Editor standard)
+- D. Data and code availability statement (JPE Data Editor, DCAS)

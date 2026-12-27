@@ -1,17 +1,17 @@
 ---
 name: siggraph-review-process
-description: Use to model the SIGGRAPH / SIGGRAPH Asia Technical Papers review pipeline and calibrate expectations, covering the single 6-point score scale, the primary/secondary/tertiary reviewer structure, the 1000-word rebuttal, the Technical Papers Committee meeting, conditional acceptance with second-stage verification, and the committee's Journal-vs-Conference acceptance decision.
+description: Use when modeling the SIGGRAPH / SIGGRAPH Asia Technical Papers review pipeline and calibrating expectations, covering the single 6-point score scale, the primary/secondary/tertiary reviewer structure, the 1000-word rebuttal, the Technical Papers Committee meeting, conditional acceptance with second-stage verification, and the committee's Journal-vs-Conference acceptance decision.
 ---
 
 # SIGGRAPH Review Process
 
 Understanding the SIGGRAPH pipeline tells you where author leverage exists and where it does not.
 The process is a hybrid: a **conference clock** (one deadline, a short rebuttal, a committee
-meeting that decides in one round) wrapped around a **journal outcome** (an ACM Transactions on
-Graphics article, with a conditional-accept revision to reach the journal bar). Facts below trace
+meeting that decides in one round) wrapped around a **journal bar** (every paper is judged
+as an ACM Transactions on Graphics article, with a conditional-accept revision to reach that bar). Facts below trace
 to the SIGGRAPH 2027 call and reviewer-instructions/ethics page (`resources/official-source-map.md`,
 re-verified 2026-12-27); reconfirm per cycle. Review is **double-blind**, and every paper that
-survives the sort gets **four full reviews** (secondary + three tertiary) with the primary
+survives the sort gets **at least four full reviews** (secondary + three or more tertiary) with the primary
 moderating.
 
 ## The pipeline
@@ -90,7 +90,8 @@ owe as an author.
 
 - SIGGRAPH acceptance has historically run in the **~20-30%** range across the whole program with
   **no fixed quota** — the number emerges from the committee, not a target. (SIGGRAPH 2025: >970
-  submissions, 306 accepted; SIGGRAPH 2026: >1,120 submissions — exact 2026 accepts **待核实**.)
+  submissions, 306 accepted; SIGGRAPH 2026: 1,177 submissions, 327 accepted, 27%, per the
+  [TOG 45(4) editorial](https://dl.acm.org/doi/10.1145/3815597).)
 - A borderline paper is decided by the **video and the comparisons**, not by the rebuttal. Invest
   accordingly *before* submission.
 - If rejected, the standard path is to revise using the reviews and target the *next* cycle

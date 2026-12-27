@@ -21,8 +21,8 @@ policy wording, current editor, portal) on the official APA page first (检索�
 - **Owner / publisher:** American Psychological Association (APA).
 - **Portal:** **Editorial Manager**, `editorialmanager.com/edu` (Word `.docx`, or LaTeX `.tex` zip + PDF).
 - **Editors:** in transition. **Young-Suk Kim** (UC Irvine) is incoming editor for 2027 and has handled all new
-  submissions in 2026; **Panayiota Kendeou** is outgoing (2021–26). The format limits below were last readable in
-  a February 2025 archive of the guidelines, under Kendeou, so check them on the live page.
+  submissions in 2026; **Panayiota Kendeou** is outgoing (2021–26). The format limits below come from
+  the guidelines as archived 2026-02-04, under Kim's office; check them on the live page.
 - **Review:** **masked** — both author and reviewer identities are masked.
 - **Length:** manuscripts generally **≤ 12,000 words** (≈ 40 double-spaced pages, **12-pt Times New
   Roman**), **excluding** references, tables, figures, and appendices. Editors may send an over-length paper
@@ -44,7 +44,8 @@ policy wording, current editor, portal) on the official APA page first (检索�
   certification form); keep the name of the IRB's institution out of the masked file.
 - **At revision:** a 2–3 sentence **Educational impact and implications statement** in plain English goes after
   the abstract of the revised manuscript.
-- **Standards:** **JARS** (quantitative/qualitative/mixed) and **JARS-REC**; **preregistration encouraged
+- **Standards:** **JARS** (quantitative/qualitative/mixed) is encouraged, as is the 21-word disclosure
+  statement; **JARS-REC** is an APA standard the JEP guidelines do not name (需复核); **preregistration encouraged
   but not mandatory** (disclose status, provide links); **Open Science Badges** (Open Data, Open Data with
   Protected Access, Open Materials, Preregistered, Preregistered+Analysis Plan) available with a signed
   disclosure form.
@@ -77,7 +78,7 @@ policy wording, current editor, portal) on the official APA page first (检索�
 - [ ] **Preregistration** status stated either way, linked if any; deviations noted (preregistering is optional, stating it is not)
 - [ ] Generative-AI use, if any (editing included), disclosed in the manuscript and cited
 - [ ] Written statement of compliance with APA ethical standards ready
-- [ ] **JARS / JARS-REC** items complete for the design; participant/context reporting done
+- [ ] **JARS / JARS-REC** items walked for the design (encouraged); participant/context reporting done
 - [ ] Badge disclosure form signed (if applying for Open Science Badges)
 
 ### Design & stats
@@ -95,7 +96,7 @@ Abstract:  236 words; states design (48 classrooms), effect (g = 0.23,
            95% CI [0.06, 0.40]), and the implication → PASS
 APA:       7th edition, double-spaced; ES + CI throughout → PASS
 Masked:    no names/affiliations; grant# and district name removed; self-
-           cites third-person; OSF anonymized-view links; metadata stripped → PASS
+           cites third-person; anonymized data + prereg links; metadata stripped → PASS
 Transparency: data (de-identified) + materials + code each have a DOI;
            restricted raw data has an access path; subsection present → PASS
 Standards: JARS quantitative + JARS-REC items complete; prereg linked → PASS

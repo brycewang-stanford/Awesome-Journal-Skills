@@ -46,7 +46,7 @@ for Authors) before you submit.
 
 ## 5. Code & data deposit (JFE data-and-code-sharing policy)
 
-- [ ] Code + non-proprietary data prepared for **Mendeley Data** (mandatory at acceptance for papers originally submitted on/after 1 July 2021)
+- [ ] Code + non-proprietary data prepared for **Mendeley Data** (mandatory at acceptance)
 - [ ] Data sources documented, including any access restrictions
 - [ ] Headline tables reproducible in principle from the deposit
 - [ ] Proprietary-data limitations stated, and any **exemption requested in the cover letter** to the editor-in-chief
@@ -71,7 +71,7 @@ for Authors) before you submit.
 ## 8. Editorial system & fee
 
 - [ ] Submit via **Editorial Manager: editorialmanager.com/finec**
-- [ ] **US$850** initial-submission fee ready, or a submission-rights code applied (rights earned by on-time refereeing: ~$567 / $283 / $0 for 1 / 2 / 3 rights)
+- [ ] **US$850** initial-submission fee ready, or a submission-rights code applied (rights earned by on-time refereeing: $567 / $283 / $0 for 1 / 2 / 3 rights)
 - [ ] Aware that only ~US$400 is refunded on desk reject, and the full fee is refunded if a decision takes > 120 days
 - [ ] Cover letter states contribution and fit briefly; any data/code exemption requested here
 - [ ] Suggested / opposed referees entered as the system allows

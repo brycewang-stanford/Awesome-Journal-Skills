@@ -64,6 +64,9 @@ journal pages change.
   identifiers (including collaborators/RAs), personal/institutional data links and acknowledgments, and
   uses third-person self-reference instead of redaction; supplementary appendices may be uploaded for
   reviewers (table of contents if more than one); optional APSR Overleaf template (submit the PDF).
+- **https://www.cos.io/osf-changes** (read 2026-12-28) — not APSR policy: no new OSF projects since
+  2026-11-16, and all become read-only after 2027-02-19. For the anonymized OSF link above, use a
+  registration, which can still get one (https://help.osf.io/article/155-create-a-view-only-link-for-a-registration).
 - **https://www.cambridge.org/core/journals/american-political-science-review/information/author-instructions/fees-and-pricing**
   — Fees and pricing (re-read 2026-11-24). Verifies: hybrid journal; Gold OA **APC £2,610 / US $3,655**
   (additional taxes may apply); colour charges £200 / US $320; no submission fee listed.
@@ -102,13 +105,15 @@ journal pages change.
 ## Research transparency & data policy
 
 - **https://www.cambridge.org/core/journals/american-political-science-review/information/journal-policies/research-transparency**
-  — APSR Research Transparency policy (re-read 2026-11-24, unchanged). Verifies: authors of **conditionally accepted** manuscripts
+  — APSR Research Transparency policy (re-read 2026-11-24, unchanged; synthetic-data and repository wording
+  corrected 2026-12-28). Verifies: authors of **conditionally accepted** manuscripts
   must deposit a **reproducibility package in the APSR Dataverse** (a dedicated repository with
   permanent identifiers); the editorial office **reviews the package to verify that the manuscript's
   tables and figures can be reproduced** and that the research process is documented; when data
   cannot be shared (ethical/privacy/legal reasons) authors must **explain why**, give **README
-  instructions on how to obtain the data**, and where possible **provide synthetic data**; code must
-  still be shared when data cannot; Data Availability Statements describe where evidence can be found.
+  instructions on how to obtain the data**, and **provide synthetic data unless other researchers can
+  easily obtain the real data** by following them; code must still be shared when data cannot; the APSR
+  Dataverse is the required repository "whether qualitative or quantitative"; Data Availability Statements describe where evidence can be found.
 - **https://dataverse.harvard.edu/dataverse/the_review** — **American Political Science Review**
   collection on **Harvard Dataverse** (the APSR Dataverse). Verifies: replication materials are
   hosted on Harvard Dataverse.
@@ -176,7 +181,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     "file_format": {"value": "anonymous manuscript file; 12-point font, double-spaced main text, page numbers on all pages, footnotes not endnotes; optional APSR Overleaf template (submit the PDF)", "source": "https://www.cambridge.org/core/journals/american-political-science-review/information/author-instructions/submitting-your-materials"},
     "supplement_policy": {"value": "supplementary appendices may be uploaded for reviewers; distinguish print from online appendices; table of contents if more than one; anonymized preregistration/PAP in the online appendix or via an anonymized OSF link", "source": "https://www.cambridge.org/core/journals/american-political-science-review/information/author-instructions/submitting-your-materials"},
     "portal": {"value": "Editorial Manager (editorialmanager.com/apsr); corresponding-author ORCID required", "source": "https://www.cambridge.org/core/journals/american-political-science-review/information/author-instructions/submitting-your-materials"},
-    "data_code_policy": {"value": "reproducibility package deposited in the APSR Dataverse at conditional acceptance and verified by the journal; unshareable data need README access instructions and synthetic data where possible, code still shared", "source": "https://www.cambridge.org/core/journals/american-political-science-review/information/journal-policies/research-transparency"},
+    "data_code_policy": {"value": "reproducibility package deposited in the APSR Dataverse at conditional acceptance and verified by the journal; unshareable data need README access instructions, plus synthetic data unless others can easily obtain the real data; code still shared", "source": "https://www.cambridge.org/core/journals/american-political-science-review/information/journal-policies/research-transparency"},
     "llm_policy": {"value": "AI cannot be an author; declare AI used to generate text or images or to analyse data (tool, version, dates, access, full description); minimal non-generative uses exempt", "source": "https://www.cambridge.org/core/journals/american-political-science-review/information/author-instructions/preparing-your-materials"},
     "submission_fee": {"value": "none listed", "source": "https://www.cambridge.org/core/journals/american-political-science-review/information/author-instructions/fees-and-pricing"},
     "apc": {"value": "optional Gold OA: GBP 2,610 / USD 3,655 plus tax; colour charges GBP 200 / USD 320", "source": "https://www.cambridge.org/core/journals/american-political-science-review/information/author-instructions/fees-and-pricing"},

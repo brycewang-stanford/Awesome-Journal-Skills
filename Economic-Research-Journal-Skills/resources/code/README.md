@@ -9,18 +9,18 @@
 
 ## 怎么用
 
-1. 把项目按下列结构组织，`code/` 放本目录脚本：
+1. 把项目按下列结构组织，把 `stata/` 里的 `.do` 文件直接放进 `code/`：
 
 ```
 project/
   ├── data/raw/         原始数据（只读）
   ├── data/clean/       清洗后数据
-  ├── code/             ← 本目录脚本
+  ├── code/             ← stata/ 下的 .do 文件（不带子目录）
   ├── output/tables/
   └── output/figures/
 ```
 
-2. 打开 `stata/00_master.do`，改 `global root` 为你的项目根路径，首次运行取消依赖安装的注释。
+2. 打开 `code/00_master.do`，改 `global root` 为你的项目根路径，首次运行取消依赖安装的注释。
 3. `do code/00_master.do` 一键跑通：清洗 → 描述 → 识别 → 机制 → 稳健性 → 出表出图。
 
 ## Stata 脚本一览

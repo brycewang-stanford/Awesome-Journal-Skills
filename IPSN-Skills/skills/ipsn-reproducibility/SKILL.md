@@ -5,8 +5,9 @@ description: Use when strengthening IPSN-lineage reproducibility for a hardware/
 
 # IPSN Reproducibility
 
-Use this before submission and again before camera-ready. IPSN's artifact and Best Research Artifact
-culture makes reproducibility a scored dimension — but a sensor-systems artifact is harder than a
+Use this before submission and again before camera-ready. The community's artifact culture (IPSN
+gave a Best Research Artifact Award) means reviewers look for reproducibility, though the SenSys 2027
+call does not list it as a scored criterion — but a sensor-systems artifact is harder than a
 software one: it involves firmware, hardware, physical ground truth, and measurements that depend on
 the bench. The goal is that a competent reader could rebuild as much of your evidence as the physical
 setup allows, and knows exactly which parts need your hardware.
@@ -73,8 +74,8 @@ level honestly beats promising turnkey behavior that fails on an evaluator's ben
 - Before submission: every scored number traces to the artifact; the release statement matches
   reality; the package is anonymized.
 - Before camera-ready: swap anonymized links for permanent, DOI-issuing archives (Zenodo / IEEE
-  DataPort / figshare), restore real names, and align with the badges and Best Research Artifact
-  Award you are pursuing (`ipsn-artifact-evaluation`).
+  DataPort / figshare), restore real names, and align with the badges you are
+  pursuing (`ipsn-artifact-evaluation`).
 
 ## Vignette: a deployment plus estimator
 

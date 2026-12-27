@@ -26,7 +26,7 @@ travel, and methodological soundness on the paper's own terms.
 2. **Anonymous peer review.** Reviewers (typically comparativists matched to subfield and method)
    evaluate the contribution, design, and execution. CPS states that **three independent reviews** are
    required for a manuscript to reach a Revise or Accept decision. The guidelines also say the journal
-   cannot accept author recommendations of reviewers (December 2024 archived copy).
+   cannot accept author recommendations of reviewers (submission guidelines, search rendering 2026-12-28).
 
 ## What CPS reviewers reward and punish
 

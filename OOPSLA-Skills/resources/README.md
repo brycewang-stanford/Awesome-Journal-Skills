@@ -9,7 +9,7 @@ official source with an access date.
 
 | File | What it is for |
 | --- | --- |
-| [`official-source-map.md`](official-source-map.md) | The fact backbone: every OOPSLA 2026 / SPLASH 2026 / PACMPL claim in this pack, its URL, its access date, and the explicit 待核实 list. Read first when anything deadline- or policy-shaped is asked. |
+| [`official-source-map.md`](official-source-map.md) | The fact backbone: every OOPSLA 2027 / SPLASH 2027 / PACMPL claim (2026 kept as history) in this pack, its URL, its access date, and the recheck and 待核实 lists. Read first when anything deadline- or policy-shaped is asked. |
 | [`external_tools.md`](external_tools.md) | The live systems (SPLASH track page, HotCRP, artifact track, ACM DL) and what to inspect in each before advising an author. |
 | [`exemplars/library.md`](exemplars/library.md) | Six dblp/ACM-DL-verified OOPSLA papers spanning the venue's contribution shapes, plus the misattribution cut list. |
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | A fictional before/after introduction rewrite showing the tool-advertisement-to-design-insight transformation. |

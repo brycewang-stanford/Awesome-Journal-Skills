@@ -5,7 +5,7 @@
 > Conference on Artificial Intelligence and Statistics (AISTATS)** — matching the PMLR volume to the
 > AISTATS edition, plus author list, year, and page range. Papers that could not be cleanly confirmed as
 > **AISTATS** (as opposed to a sibling venue) were **omitted and documented below**. It is deliberately a
-> short, verified list (6 verified > 15 guessed).
+> short, verified list (5 verified > 15 guessed).
 >
 > **Sibling-confusion guard:** AISTATS is **not** NeurIPS, ICML, ICLR, UAI, or JMLR. Several famous ML
 > papers live in those venues or in PMLR volumes that belong to *other* conferences. A PMLR volume number

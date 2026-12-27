@@ -14,7 +14,7 @@ description: Use when designing the empirical (or analytical) approach for a Jou
 
 ## JAE's dominant methodology
 
-JAE's workhorse is **large-sample empirical archival research grounded in economics** — observational capital-markets and contracting data analyzed with econometric, identification-focused designs — alongside **analytical economic modeling**. The journal favors economic analyses of accounting problems (capital-markets information content, contracting, disclosure, agency/monitoring) in the Watts-Zimmerman positive-accounting tradition. It does **not** publish normative prescriptions, behavioral lab experiments, or design-science artifacts; design accordingly.
+JAE's workhorse is **large-sample empirical archival research grounded in economics** — observational capital-markets and contracting data analyzed with econometric, identification-focused designs — alongside **analytical economic modeling**. The journal favors economic analyses of accounting problems (capital-markets information content, contracting, disclosure, agency/monitoring) in the Watts-Zimmerman positive-accounting tradition. Normative prescriptions, behavioral lab experiments, and design-science artifacts are a poor fit in this pack's judgment (the journal states no method ban: its scope says a wide range of methodologies is encouraged); design accordingly.
 
 ## Design for identification
 
@@ -82,7 +82,7 @@ wants. A run end-to-end (synthetic data, real returns) is in the
 - **Instruments with no credible exclusion restriction.**
 - **Ignoring self-selection** into disclosure/treatment.
 - **Bad controls** that mechanically absorb the effect of interest.
-- **A normative or lab-experiment design** that JAE does not publish.
+- **A normative or lab-experiment design** with no economics-based accounting question.
 
 ## Output format
 

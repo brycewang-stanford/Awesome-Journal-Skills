@@ -42,8 +42,8 @@ URLs) — a stray one is the classic camera-ready miss.
 - Keep the **two-column** format (178 × 229 mm text block, 10pt) built with the ACM SIGPLAN
   template the call recommends (`\documentclass[sigplan,10pt]{acmart}`); switch off the
   submission-time tweaks (suppressed copyright block, anonymous mode) as the ACM author kit directs.
-- The camera-ready page allowance is not stated on the 2027 call — **confirm it in the acceptance
-  instructions** (待核实). Remember the submission limit counted appendices.
+- The camera-ready page allowance is not stated on the 2027 call (read 2026-12-28) — **confirm it in the
+  acceptance instructions**. Remember the submission limit counted appendices.
 - Embed all fonts, check figure resolution and color-blind legibility, and confirm the PDF passes
   the venue's automated production/format checker.
 
@@ -56,8 +56,8 @@ ATC papers publish under **ACM Open Access** (ACM went fully open access on 1 Ja
 - Check whether an **APC** applies: none if your institution is in **ACM Open**, otherwise an APC
   unless you qualify for a (rare) waiver. The ATC 2027 call quotes no rate; ACM's subsidized 2027
   rates as stated on other ACM-sponsored 2027 calls are **$500** (ACM/SIG members) and **$750**
-  (non-members). (Figures of about US$250 / US$350 for 2026 circulated in secondary renderings and
-  were never confirmed on an official page — do not quote them.)
+  (non-members), for example the [EuroSys 2027 call](https://2027.eurosys.org/cfp.html). (The
+  [2026 rates](https://2026.acmmm.org/site/open-access.html) were $250 / $350; do not quote them for 2027.)
 - Ensure the **artifact links are permanent** (DOI-issuing archive), since the published paper cites
   them and the AEC badges attach to this version (see `atc-artifact-evaluation`).
 

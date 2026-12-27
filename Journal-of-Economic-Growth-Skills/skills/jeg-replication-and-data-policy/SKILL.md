@@ -67,7 +67,7 @@ Deep-determinants packages carry failure modes beyond a standard code archive:
 
 - **Digitized historical sources**: archive the scan references, transcription rules, and the share of pages double-entered for error checking; record the holding archive and license for every map or census volume.
 - **GIS layers**: state the projection/CRS, raster resolution, and the construction chain (e.g., least-cost-path cost-surface parameters); ship shapefiles, or exact download instructions when redistribution is barred.
-- **Boundary harmonization**: include the crosswalk between historical polities and modern units with the rule applied to split or merged units — referees at this venue do re-run persistence results on alternative crosswalks.
+- **Boundary harmonization**: include the crosswalk between historical polities and modern units with the rule applied to split or merged units — referees may ask for persistence results on alternative crosswalks.
 - **Distance and terrain variables**: the build script matters more than the variable itself; one undocumented cost-surface assumption can move headline coefficients.
 
 ## Worked vignette — packaging a deep-roots paper

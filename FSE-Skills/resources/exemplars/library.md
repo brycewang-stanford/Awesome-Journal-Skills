@@ -51,8 +51,8 @@ also model what "influence a decade later" looks like at this venue.
 ### Technique + tool — automated test generation
 
 - **Sen, Marinov & Agha, "CUTE: A Concolic Unit Testing Engine for C," ESEC/FSE 2005.**
-  Verified: dblp `rec/conf/sigsoft/SenMA05.html`. ACM SIGSOFT Distinguished Paper; later an
-  ESEC/FSE Impact Paper honoree. Introduced **concolic testing** (concrete + symbolic execution)
+  Verified: dblp `rec/conf/sigsoft/SenMA05.html`. ACM SIGSOFT Distinguished Paper; later the
+  2019 ACM SIGSOFT Impact Paper Award. Introduced **concolic testing** (concrete + symbolic execution)
   for real C programs with pointers.
   - **Why it is an exemplar:** a named technique delivered as a **usable tool** and evaluated on
     real code — the classic FSE "idea you can run." The contribution is a mechanism others adopt,
@@ -85,7 +85,7 @@ also model what "influence a decade later" looks like at this venue.
 ### Learning-based technique — naturalness of code
 
 - **Allamanis, Barr, Bird & Sutton, "Suggesting Accurate Method and Class Names," ESEC/FSE 2015.**
-  Verified: ACM DL / dblp; ESEC/FSE Test of Time honoree.
+  Verified: ACM DL / dblp; honorable mention, FSE Test of Time Award 2025.
   - **Why it is an exemplar:** it frames **identifier naming** as a learnable regularity in large
     code corpora and evaluates the suggestions on real projects — an early, disciplined "ML for
     code" contribution with an SE question at its center rather than a model as the point.

@@ -104,7 +104,7 @@ ESA, or an applied venue where empirical craft is rewarded instead of tolerated.
 ## Cycle-volatility warnings
 
 - The theorems-first culture is structural, but scope sentences are rewritten
-  each cycle; check the live CFP's topics list before arguing fit (待核实).
+  each cycle; check the live CFP's topics list before arguing fit.
 - Subcommunities differ: algorithmic game theory and quantum papers at STOC
   carry numerics somewhat more often than complexity papers do. Calibrate
   against recent accepted-paper lists (`acm-stoc.org/stoc2026/accepted-papers.html`).

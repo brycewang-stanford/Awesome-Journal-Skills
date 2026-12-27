@@ -76,7 +76,7 @@ opened, reporting also improved). This is non-classical measurement error that c
 robustness answer is not another control set: it is an **alternative outcome** (survey-based mortality from an
 independent source) plus a **bounding exercise** under plausible mis-reporting rates. The effect survives the
 survey measure and the bounds exclude zero — a measurement-robustness defense siblings often skip but REStat
-expects. This is the dimension that most often separates a REStat accept from a revise.
+expects. Treat it as a priority before submission.
 
 ## Output format
 

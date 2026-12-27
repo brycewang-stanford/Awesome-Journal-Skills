@@ -20,7 +20,7 @@ corl.org author instructions on 2026-07-08; the deadline was October 12, 2026,
 | Main-text pages | 8 (Limitations included) | **9** — the added page exists to accommodate review feedback |
 | Template mode | anonymous review mode | `\usepackage[final]{corl_2026}` |
 | Identity | double-anonymous | authors, affiliations, acknowledgments restored |
-| Appendix | same PDF, optional | included at the **end of the camera-ready PDF**, not a separate file |
+| Appendix | main PDF or supplement, optional | included at the **end of the camera-ready PDF**, not a separate file |
 | Video | supplementary upload (≤ 250 MB) | **not accepted by PMLR** — host externally, link from the main text / project page |
 | Audience | reviewers + AC | permanent open-access record, reviews attached |
 
@@ -84,7 +84,7 @@ pdftotext final.pdf - | grep -oE 'https?://[^ ]+' | sort -u # every URL: live, p
   cited with either year; you cannot control it, but your project page can
   display the canonical BibTeX.
 - The CoRL 2026 volume number was not yet listed on proceedings.mlr.press on
-  2026-11-24 (待核实); recent anchors are v270 (2024) and v305 (2025).
+  2026-12-28; recent anchors are v270 (2024) and v305 (2025).
 - The 2026 camera-ready also required the **signed PMLR permission form** (renamed
   `<paperid_firstname_lastname>.pdf`), uploaded on OpenReview with the PDF, and the
   first-page footer "10th Conference on Robot Learning (CoRL 2026), Austin, Texas,
@@ -95,9 +95,11 @@ pdftotext final.pdf - | grep -oE 'https?://[^ ]+' | sort -u # every URL: live, p
 - CoRL 2026 ran in Austin, Texas — main conference November 9–11, workshops
   November 12, 2026 (JW Marriott, Hilton Austin, Bass Hall). All accepted papers
   were presented in poster sessions, with selected papers given oral spotlights.
-  Author-registration requirements sat on the external registration site
-  (registration sold out in 2026) and were not verified in this pack (待核实):
-  read the acceptance email and the year-site's attendance pages as controlling.
+  Author-registration requirements sat on the external registration site, which this
+  pack has not read (待核实; corl.org only points there, checked 2026-12-28). CoRL 2025
+  required at least one registered author per paper, or the paper was not published
+  ([2025 rule](https://2025.corl.org/attending/registration)). Read the acceptance email
+  and the year-site's attendance pages as controlling.
 - Plan the presentation assets against the public record: your poster and talk
   will be delivered to an audience that can read your reviews.
 
@@ -113,7 +115,7 @@ pdftotext final.pdf - | grep -oE 'https?://[^ ]+' | sort -u # every URL: live, p
 [ ] Coauthor sign-off on names/affiliations/order, in writing
 [ ] Uploaded before Oct 12 23:59 AoE (2026); confirmation archived
 [ ] Registration/attendance obligations confirmed from the acceptance
-    email [待核实 in this pack]
+    email
 ```
 
 Camera-ready mechanics are re-issued with each cycle's acceptance emails and at

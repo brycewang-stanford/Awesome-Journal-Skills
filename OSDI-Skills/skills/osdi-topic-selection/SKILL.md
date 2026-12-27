@@ -95,8 +95,8 @@ Anchor the decision to real dates, then re-verify them live:
   registration **December 1, 2026**, complete papers **December 8, 2026** (5:59 pm EST);
   notification March 16, 2027 (CFP re-verified 2026-11-24). Tracks, the 12-page budget,
   the eight-paper cap and conditional acceptance carry over from '26.
-- A project deciding venue in late November 2026 has one week to the OSDI '27
-  registration gate; anything not near-final is really choosing between OSDI '28 and
+- Both OSDI '27 gates have closed (HotCRP, checked 2026-12-28). A project deciding venue
+  now is choosing between OSDI '28 and
   whatever SOSP/NSDI gates fall in between — pull the live pages before promising the
   team a date. Note the collision the '27 CFP calls out: a paper under NSDI '27 Fall
   review cannot go to OSDI '27.

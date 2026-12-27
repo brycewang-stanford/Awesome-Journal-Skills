@@ -90,7 +90,8 @@ The verifiability criterion punishes claim/evidence gaps, so calibrate:
 
 ## The abstract, sentence by sentence
 
-An ICSE abstract that reviewers bid on accurately runs six moves: (1) the
+An ICSE abstract that gets matched to the right reviewers (2028 assigns them
+automatically, with no bidding) runs six moves: (1) the
 engineering problem with its cost; (2) the gap in how existing work handles
 it; (3) the approach in one mechanism-revealing sentence; (4) the study
 design in one sentence — subjects, baselines, method; (5) headline results

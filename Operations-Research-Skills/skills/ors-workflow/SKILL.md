@@ -18,8 +18,8 @@ mathematically rigorous OR/MS contributions — optimization, stochastic/probabi
 models, simulation, decision analysis — with **provable results** (theorems and
 proofs) alongside increasingly data-driven and applied work. Methodological novelty
 and rigor are valued over purely empirical work. The lifecycle below reflects OR's
-distinctive norms: an **equation-free introduction**, a **mandatory contribution
-statement** (since 1 June 2023, in the cover letter, fewer than 500 words),
+distinctive norms: an **equation-free introduction**, a **financial-interest
+declaration** in the cover letter,
 **area-editor routing** at submission, **soft double-anonymous** review, and the
 **ORJournal GitHub** code/data reproducibility workflow.
 
@@ -36,7 +36,7 @@ ors-methods              (proof technique / algorithm design / simulation protoc
         ▼
 ors-data-analysis        (computational study, reproducible experiments, instances)
         ▼
-ors-contribution-framing (the <500-word contribution statement + significance)
+ors-contribution-framing (cover-letter contribution case + significance)
         ▼
 ors-tables-figures       (theorem layout, computational tables, convergence plots)
         ▼
@@ -58,7 +58,7 @@ ors-rebuttal             (point-by-point response; reproducibility review)
 | Reviewers will ask "what is new vs. prior work" | `ors-literature-positioning` |
 | Need a proof strategy or algorithm guarantee | `ors-methods` |
 | Have a model and need a computational study | `ors-data-analysis` |
-| Writing the contribution statement / discussion | `ors-contribution-framing` |
+| Writing the cover-letter contribution case / discussion | `ors-contribution-framing` |
 | Building exhibits | `ors-tables-figures` |
 | Final language polish, intro has equations | `ors-writing-style` |
 | About to submit | `ors-submission` |
@@ -88,10 +88,11 @@ Whenever a stage is "done," ask whether its arc link can survive the next refere
 
 A second routing axis OR authors miss: every submission carries a **methodology**
 identity (optimization / stochastic / simulation / game-theory / ML-for-OR) *and* an
-**application** flavor (revenue management, healthcare, logistics). The editorial area
-is chosen on the **methodology**, not the application headline — a revenue-management
-paper whose engine is a queueing analysis routes to Stochastic Models, not a
-"pricing" bucket. Misreading this axis is the most common re-route cause; resolve it in
+**application** flavor (revenue management, healthcare, logistics). The journal has areas
+of both kinds (Optimization or Stochastic Models beside Transportation or Markets,
+Platforms, and Revenue Management), so choose by where the **main contribution** lies: a
+revenue-management paper whose contribution is a queueing result that outlives its setting
+fits Stochastic Models. The Area Editors' Statements settle close calls; resolve it in
 `ors-topic-selection` before formulating.
 
 ## Worked routing vignette (illustrative)

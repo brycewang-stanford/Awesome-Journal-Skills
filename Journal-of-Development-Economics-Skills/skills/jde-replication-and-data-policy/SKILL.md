@@ -18,10 +18,12 @@ JDE operates a **mandatory replication policy**. The journal will, in general, p
 
 Crucially, this is not only an acceptance-stage formality: **editors or referees may request the data, programs, and computational details at the review stage**. So the package must be submission-ready, not assembled after acceptance.
 
+For **experimental** papers, the policy also asks for the original instructions (in full, as an appendix) and a description of any pilot **at submission**. (Policy text dated August 2013, read 2026-12-28 in an archive copy; see the [source map](../../resources/official-source-map.md). Confirm the live version.)
+
 ## Build the package as you go
 
 - **One master script** (`run_all`) that regenerates every table and figure from raw or constructed data, in order.
-- **A README** documenting data provenance, every construction/cleaning step, software and package versions, run time, and which script produces which exhibit.
+- **A README** (JDE's policy asks for a **PDF**) listing every file and documenting data provenance, every construction/cleaning step, software and package versions, run time, and which script produces which exhibit.
 - **Pinned environment**: record Stata `ssc`/`net` versions, `renv.lock`, or `requirements.txt`; set and report all random **seeds** (bootstrap, randomization inference, simulation).
 - **Self-contained**: relative paths, no machine-specific dependencies, no orphaned hand edits to outputs.
 
@@ -30,7 +32,7 @@ Crucially, this is not only an acceptance-stage formality: **editors or referees
 JDE's standard is that data be available for replication, but development work often uses **restricted government surveys or partner-collected data** that cannot be redistributed. In that case:
 
 - Provide **all programs** and a precise, documented **access path** so another researcher could obtain the data and rerun the code.
-- Disclose the restriction clearly (cover letter and README) rather than silently omitting data.
+- **Notify the editors at the time of submission** (cover letter). Say whether independent researchers can obtain the data another way, and repeat the route in the README. The editors then decide whether the paper can be reviewed, and the policy says exceptions **will not be considered later**.
 - Where possible, deposit a de-identified extract or simulated data that exercises the code.
 
 ## Pre-results review note
@@ -57,7 +59,7 @@ Hypothetical: a cluster-randomized microfinance experiment whose endline consump
 
 - *"Please share the data and code so I can check the attrition handling."* → JDE referees can ask mid-review; the package must already be staged, not promised for acceptance.
 - *"Your Lee-bounds table will not reproduce — which script makes it?"* → the README must map each exhibit to its script; an unmapped table reads as a reproducibility risk.
-- *"You cite restricted data but share nothing."* → withholding restricted *data* is fine; withholding the *programs and access path* is not, and is a common avoidable rejection trigger here.
+- *"You cite restricted data but share nothing."* → withholding restricted *data* is possible only if the editors were notified at submission and agreed to review the paper; the *programs* are required in every case, with information on how others can obtain the data.
 
 ## Anti-patterns
 

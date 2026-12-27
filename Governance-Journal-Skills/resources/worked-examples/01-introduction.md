@@ -52,7 +52,7 @@ et al. exemplars in [`../exemplars/library.md`](../exemplars/library.md).)
 - **No portable contribution.** Nothing a scholar of another governance topic could *import* across
   cases (`govern-theory-building`'s portability test fails).
 - **Reads like a literature review, then an over-signposted seven-section roadmap** — and *Governance*
-  treats stand-alone reviews as out of scope and counts toward the ~9,000-word cap.
+  treats stand-alone reviews as out of scope and counts toward the 9,000-word cap.
 
 ---
 

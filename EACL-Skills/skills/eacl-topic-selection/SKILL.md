@@ -1,6 +1,6 @@
 ---
 name: eacl-topic-selection
-description: Use when deciding whether a project is EACL-shaped or better routed to ACL, EMNLP, NAACL, AACL, TACL, Computational Linguistics, LREC-COLING, COLM, or an ML venue, covering the long-versus-short choice, the accept-Findings calculus, and how EACL's early last-eligible ARR cycle and irregular cadence affect the routing decision.
+description: Use when deciding whether a project is EACL-shaped or better routed to ACL, EMNLP, NAACL, AACL, TACL, Computational Linguistics, LREC/COLING, COLM, or an ML venue, covering the long-versus-short choice, the accept-Findings calculus, and how EACL's early last-eligible ARR cycle and irregular cadence affect the routing decision.
 ---
 
 # EACL Topic Selection
@@ -30,7 +30,7 @@ Strong EACL fits share a profile:
 | North-American-hosted edition timing fits better | NAACL |
 | Asia-Pacific community/timing fits better | AACL |
 | Polished journal-length result, no page pressure | TACL or Computational Linguistics |
-| Language-resource / corpus / multilingual dataset paper | LREC-COLING |
+| Language-resource / corpus / multilingual dataset paper | LREC/COLING |
 | Language-model-centric contribution | COLM |
 | Core-ML method with NLP as one application | an ML venue (NeurIPS/ICML/ICLR) |
 
@@ -73,7 +73,7 @@ A short idea padded to long reads as thin; a long idea cut to short reads as inc
 [EACL fit] Strong / Marginal / Poor
 [Why] <scope + community + contribution-type reasons>
 [Timing check] <last eligible ARR cycle or existing ARR reviews? fallback venue if neither>
-[Better venue if any] <ACL/EMNLP/NAACL/AACL/TACL/CL/LREC-COLING/COLM/ML>
+[Better venue if any] <ACL/EMNLP/NAACL/AACL/TACL/CL/LREC/COLING/COLM/ML>
 [Long vs short] <recommendation>
 [Findings stance] <accept / push-for-main / re-route>
 ```

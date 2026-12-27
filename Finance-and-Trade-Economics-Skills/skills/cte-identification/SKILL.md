@@ -15,7 +15,7 @@ description: Use when the empirical identification strategy is the bottleneck fo
 
 ## 设计优先级
 
-《财贸经济》编委对财经实证的偏好排序（强 → 弱）：
+本包建议的计量设计优先顺序（强 → 弱；经验排序，官网未规定，编辑部同时鼓励质性研究）：
 
 1. **财经政策冲击 + DID（含 staggered / continuous treatment）**——如营改增、减税降费、财政试点、金融监管改革、自贸区 / 关税调整的分批推行
 2. **断点回归 / 断点**——清晰的政策门槛（如税收优惠资格线、财政转移支付分档线、监管资本门槛、贫困县 / 城市规模分档）

@@ -85,7 +85,7 @@ Practical consequences:
 Body:        <= 12 pages, single-spaced, 8.5" x 11", incl. figures & tables
 References:  unlimited pages, excluded from the 12
 Appendices:  NOT permitted in the submission PDF; supplementary files separate
-             (final papers: 14pp body + refs; appendix rules 待核实 for '27)
+             (final papers: 14pp body + refs; no '27 appendix allowance stated)
 Type:        10-point Times-like font on 12-point leading
 Layout:      two columns, text block 7" wide x 9" deep
 Pages:       numbered; figures legible in black and white

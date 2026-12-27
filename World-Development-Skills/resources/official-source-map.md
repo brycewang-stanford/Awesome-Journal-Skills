@@ -27,7 +27,7 @@ Not re-confirmed on 2026-12-27 and kept from the 2026-06-28 read: the highlights
 | Journal scope: development studies and development economics across poverty, institutions, sustainability, and policy implementation | Official journal home / author instructions |
 | Publisher / owner: Elsevier | Official journal home |
 | Submission route: ScienceDirect "Submit your article" entry point to Editorial Manager | Guide for authors / ScienceDirect submit link |
-| Peer review: double anonymized | Guide for authors |
+| Peer review: double anonymized; suitable papers are typically sent to a minimum of two reviewers | Guide for authors (search rendering 2026-12-28) |
 | Manuscript split: title page with author details plus anonymized manuscript as separate files | Guide for authors |
 | Regular paper length: 4,500 to approximately 10,000 words, excluding abstract, title page, references, endnotes, figures, and tables | Guide for authors |
 | Development Review length: 4,500 to approximately 15,000 words, and 10,000 to 15,000 words with up to 150 references in the Development Review-specific notes; proposals are 500-word abstracts due 15 February, May, August, and November | Guide for authors |

@@ -8,7 +8,7 @@ description: Use when running the final pre-upload audit of an NSDI submission â
 The audit below is ordered by irreversibility: calendar errors first, then format,
 then blindness, then policy. Numbers are the NSDI '27 cycle as re-verified on
 2026-11-24. Both '27 gates are now closed and the NSDI '28 CFP was not yet published on
-that date, so for the next gate the new CFP and its HotCRP `/deadlines` page outrank
+2026-12-28, so for the next gate the new CFP and its HotCRP `/deadlines` page outrank
 everything here.
 
 ## Gate 0: the right site, the right clock

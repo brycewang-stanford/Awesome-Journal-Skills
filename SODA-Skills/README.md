@@ -18,8 +18,8 @@ submissions pages, the `soda27.hotcrp.com` site, the SIAM ALENEX 2027 and SOSA
 institutional best-paper announcements. Direct fetches of `siam.org`,
 `hotcrp.com`, and `dblp.org` were blocked in the verification environment, so
 official pages were read via search-engine renderings of the exact URLs and
-cross-checked across independent surfaces; the full trail, including every item
-still marked 待核实, is in
+cross-checked across independent surfaces; the full trail, including the items
+still open, is in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## The mechanics that make SODA its own venue
@@ -35,8 +35,8 @@ mistakes made by authors arriving with other venues' habits:
   2026 (AoE), conference January 24-27, 2027, Philadelphia. SODA holds the
   summer seat in the theory calendar, between STOC's November deadline and
   FOCS's April one.
-- **Lightweight double-blind.** No names or affiliations on the PDF — but arXiv
-  posting and talks stay explicitly permitted, and important references
+- **Lightweight double-blind.** No names or affiliations on the PDF — but authors
+  may share ideas and draft versions as they normally would, and important references
   (including your own) must not be omitted or anonymized.
 - **AI use is disclosed in the Acknowledgements.** Anything beyond grammar and style
   editing must be declared there — tool, use, and content affected — so an anonymized
@@ -45,8 +45,8 @@ mistakes made by authors arriving with other venues' habits:
   responses are due September 4. Three days — preparation is an August
   activity, not a September one.
 - **SIAM's publication machinery.** Proceedings appear in the SIAM Publications
-  Library under `10.1137/1.978...` DOIs; final-version instructions arrive with
-  October's acceptance email.
+  Library under `10.1137/1.978...` DOIs; final-version instructions arrive
+  with acceptance, and SODA 2027's final files were due October 16, 2026.
 - **Satellites with their own mandates.** ALENEX (experimental algorithmics,
   papers due July 20, 2026, with formal artifact evaluation) and SOSA
   (simplicity in algorithms, due August 6, 2026) share the Philadelphia venue —
@@ -62,7 +62,7 @@ mistakes made by authors arriving with other venues' habits:
 | [`soda-related-work`](skills/soda-related-work/SKILL.md) | Sweep the five literature lanes, verify bound lineages via dblp and journal versions, and handle arXiv-first priority and self-citation under lightweight double-blind. |
 | [`soda-experiments`](skills/soda-experiments/SKILL.md) | Decide whether numerics belong at all, label their claim class honestly, and route implementation-led work to ALENEX or SEA. |
 | [`soda-reproducibility`](skills/soda-reproducibility/SKILL.md) | Build the claims ledger, run blind proof-checks, audit imported theorems and probability budgets, and certify machine-checked steps. |
-| [`soda-supplementary`](skills/soda-supplementary/SKILL.md) | Architect the single uncapped PDF — front/back matter contract, dependency-ordered appendices, restated theorems — since no supplement channel exists. |
+| [`soda-supplementary`](skills/soda-supplementary/SKILL.md) | Architect the single uncapped PDF — front/back matter contract, dependency-ordered appendices, restated theorems — since the SODA27 pages describe no supplement channel. |
 | [`soda-artifact-evaluation`](skills/soda-artifact-evaluation/SKILL.md) | Package computer-assisted proof evidence with certificates, keep archives anonymity-safe, and use ALENEX's AE pipeline when the artifact is the point. |
 | [`soda-submission`](skills/soda-submission/SKILL.md) | Final audit: format floor, lightweight double-blind sweep, completeness check, HotCRP record hygiene, and the summary-rejection triggers. |
 | [`soda-review-process`](skills/soda-review-process/SKILL.md) | Model the pipeline — bidding, subreviewers, rebuttal, PC deliberation, October decisions — and what actually moves a borderline paper. |
@@ -73,7 +73,7 @@ mistakes made by authors arriving with other venues' habits:
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Ten primary sources plus award sources, with URLs and access dates; verified 2027-cycle facts; the access-method note; the machine-readable submission rules; the explicit 待核实 list. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Fifteen primary sources plus award sources, with URLs and access dates; verified 2027-cycle facts; the access-method note; the machine-readable submission rules; the list of open and unpublished items. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces and the five author-side verification passes to run before upload. |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Four attribution-verified best-paper-level SODA exemplars (2021-2025) across four problem lanes, each with a self-check question, plus the venue-verification recipe. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional dynamic-data-structure abstract and overview opening rebuilt before → after for SODA's two readers. |
@@ -129,14 +129,14 @@ SODA-Skills/
 - Format: **no page limit** (full version encouraged); title page with 1-2
   paragraph abstract; 11-point+ single-column, 1-inch margins, letter paper;
   deviations risk summary rejection.
-- Review model: fairly **lightweight double-blind**; arXiv/talks free;
+- Review model: fairly **lightweight double-blind**; ideas and drafts may be shared as usual;
   important references never omitted or anonymized.
 - PC co-chairs: Pankaj K. Agarwal and Kamesh Munagala (Duke University).
 - Only the abstract, references and first ten pages are sure to be read; no simultaneous
   submission to another conference with published proceedings.
 - All speakers must register; no remote or pre-recorded talks.
 - Co-located: **ALENEX 2027** (Jan 24-25; papers July 20, 2026; artifacts
-  Sept 11; AE results by Oct 16) and **SOSA 2027** (Jan 25-26; papers
+  Sept 11; AE results by Oct 16) and **SOSA 2027** (from Jan 25; papers
   Aug 6, 2026). ANALCO, the former third satellite, last appears in dblp
   for 2019.
 - Recent proceedings DOI anchors on epubs.siam.org: `10.1137/1.9781611976465`
@@ -150,8 +150,8 @@ Three classes of statement, kept distinguishable throughout the skills:
    the source map (the July 9 deadline, the format floor, the rebuttal window).
 2. **Reported facts** — from credible secondary sources and labeled as such
    (e.g., the 2026 PC chair's record-submission announcement).
-3. **Unverifiable-at-check-time items** — marked 待核实 and phrased as questions
-   (camera-ready mechanics, proceedings access terms, the whole SODA 2028 cycle).
+3. **Open or unpublished items** — listed as such with the check date
+   (the first double-blind edition, conflict declaration, the whole SODA 2028 cycle).
 
 Any statement presenting class 2 or 3 as class 1 is a bug; fix it against the
 live SIAM pages.
@@ -164,8 +164,8 @@ live SIAM pages.
   deadline-sensitive advice.
 - The rebuttal is recent house practice (institutionalized by 2026), not ancient
   tradition: confirm its dates and mechanics each cycle rather than assuming.
-- Camera-ready page allowances and SIAM macros ship with acceptance emails and remain
-  待核实 here — never invent them.
+- Final-version rules are set each cycle. SODA 2027 had no page limit and used the single-column SIAM
+  macros (https://sites.google.com/view/soda2027cameraready/home); recheck them for SODA 2028.
 - When adding exemplars, follow the recipe at the end of
   [`resources/exemplars/library.md`](resources/exemplars/library.md): dblp plus
   the epubs DOI, because the SODA/STOC/FOCS boundary is where memory

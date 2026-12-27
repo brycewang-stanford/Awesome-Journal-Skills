@@ -5,8 +5,8 @@ description: Use when packaging the artifacts of a CoRL paper — code, training
 
 # CoRL Artifact Evaluation
 
-CoRL has no separate artifact-evaluation track or badge system in the 2026
-materials verified for this pack (a formal AE track remains 待核实 each cycle).
+The CoRL 2026 author instructions mention no separate artifact-evaluation track or
+badge system (read 2026-12-28; recheck each cycle).
 Artifacts are instead judged twice, informally: by reviewers deciding whether to
 trust your tables, and by the community deciding — for years afterward — whether
 your method becomes a baseline. Package for both audiences from the start.

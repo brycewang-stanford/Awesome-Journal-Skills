@@ -25,7 +25,7 @@ Science requires that **all data and methods needed to evaluate and reproduce th
 | Protein structures                 | PDB; maps → EMDB                            |
 | Proteomics                         | PRIDE / ProteomeXchange                     |
 | Crystallographic data              | CCDC / CSD                                  |
-| Generic datasets                   | Dryad / Zenodo / Figshare / OSF            |
+| Generic datasets                   | Dryad / Zenodo / Figshare                  |
 | Code                               | GitHub/GitLab **+ archived** to Zenodo (DOI) |
 
 - Obtain **accession numbers / DOIs before submission**; cite them in the data-availability statement and Methods.

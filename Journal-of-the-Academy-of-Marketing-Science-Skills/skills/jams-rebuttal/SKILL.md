@@ -14,7 +14,7 @@ description: Use when planning a revision and drafting the point-by-point respon
 
 ## Sequence: revise first, then respond
 
-JAMS R&Rs are **developmental and often multi-round**. Revise the manuscript first; the response letter documents changes that already exist. Lead the work with the **editor's decisive concerns**, which at JAMS almost always include the two gates: a genuine **theoretical contribution** and a clear **managerial contribution**. A revision that polishes peripheral points but leaves a gate unaddressed will not advance — and area editors track whether each round actually moves on the issues they flagged.
+JAMS R&Rs are **developmental and often multi-round**. Revise the manuscript first; the response letter documents changes that already exist. Lead the work with the **editor's decisive concerns**, which often concern the **theoretical contribution** or the **managerial contribution**. A revision that polishes peripheral points but leaves a decisive concern unaddressed will not advance — and area editors track whether each round actually moves on the issues they flagged.
 
 ## Build the response letter
 
@@ -34,7 +34,7 @@ JAMS R&Rs are **developmental and often multi-round**. Revise the manuscript fir
 
 ## Prepare transparency deliverables
 
-If the revision is heading toward conditional acceptance, prepare the **data and code availability statement** and any repository deposit (e.g., OSF / Mendeley Data) per Springer policy, so acceptance is not a scramble. Keep deposited materials and links anonymized while review continues.
+The **data availability statement** is due with the submission (AMS data policy), so update it whenever the revision adds data. Depositing data and code (e.g., Mendeley Data / Zenodo) is strongly encouraged, not required; prepare it early. OSF: no new OSF projects since 2026-11-16, and all become read-only after 2027-02-19 (https://www.cos.io/osf-changes, read 2026-12-28). Keep deposited materials and links anonymized while review continues.
 
 ## Triage the comments before you start revising
 
@@ -66,7 +66,7 @@ When two reviewers pull in opposite directions, do not silently side with one. S
 - [ ] Effect sizes and managerial magnitudes verified throughout after revision
 - [ ] Point-by-point letter with section/page pointers and quoted new text
 - [ ] Anonymization preserved in letter and files (incl. prereg/repository links)
-- [ ] Data/code availability statement prepared if nearing acceptance
+- [ ] Data/code availability statement updated for the revision
 
 ## Anti-patterns
 
@@ -87,6 +87,6 @@ When two reviewers pull in opposite directions, do not silently side with one. S
 【Effect-size + magnitude check】verified post-revision? yes/fix
 【Letter】point-by-point with pointers + quoted text drafted?
 【Anonymization】preserved (incl. links)?
-【Transparency】data/code statement + deposit if nearing acceptance: [...]
+【Transparency】data/code statement updated; voluntary deposit: [...]
 【Next step】resubmit via Editorial Manager → jams-review-process for the next round
 ```

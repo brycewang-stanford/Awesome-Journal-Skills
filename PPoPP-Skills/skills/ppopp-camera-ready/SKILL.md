@@ -49,9 +49,8 @@ identity now gets it back, and nowhere is left half-anonymized.
   images** the AE chairs specify and cite the archived artifact.
 - The **Artifacts Available** badge needs a permanent public archive with a persistent identifier;
   follow the AE chairs' or publisher's notice on how it is applied.
-- Replace every anonymized/placeholder link with the **permanent DOI** (Zenodo/figshare/Software
-  Heritage); a personal GitHub URL is not archival and may rot before the proceedings do.
-- Verify the paper's Data/Artifact Availability statement points at the final DOI, not a review-time
+- Replace every anonymized/placeholder link with the **permanent DOI** (Zenodo/figshare/Dryad); a personal GitHub URL is not archival and may rot before the proceedings do.
+- If the paper has a Data/Artifact Availability statement (the 2027 call asks for none), verify it points at the final DOI, not a review-time
   placeholder.
 
 ## Production checks for the two-column proceedings

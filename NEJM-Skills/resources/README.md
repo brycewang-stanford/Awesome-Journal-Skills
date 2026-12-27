@@ -10,7 +10,7 @@ against verified NEJM exemplars. Pair these with the relevant `skills/nejm-*/SKI
 | --- | --- |
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | See a before→after rewrite of a clinical-trial **structured abstract** (Background/Methods/Results/Conclusions) and a terse IMRAD **introduction** in NEJM house style — CONSORT-aligned, registration and funding stated, effect size + 95% CI led. Illustrative **fictional** trial; invents no clinical fact. |
 | [`exemplars/library.md`](exemplars/library.md) | Benchmark against **real, web-verified NEJM papers** organized by topic × design (RCT superiority / non-inferiority / vaccine / platform, plus a review article). Design positioning only — no fabricated numbers. Includes a sibling-confusion guard (NEJM ≠ Lancet / JAMA / BMJ / Annals). |
-| [`official-source-map.md`](external_tools.md) | **NEJM-specific policy & facts:** Author Center submission, structured-abstract and length/reference caps, ICMJE/CONSORT enforcement, data-sharing policy, editors/scope, and a do-not-misattribute list. The authoritative pack source. *(Planned index target — add this file to complete the map; not yet present in this pack.)* |
+| [`official-source-map.md`](official-source-map.md) | **NEJM-specific policy & facts:** Author Center submission, structured-abstract and length/reference caps, ICMJE/CONSORT enforcement, data-sharing policy, and editors. The authoritative pack source. |
 | [`external_tools.md`](external_tools.md) | External registries, reporting-standard checklists (EQUATOR/CONSORT/STROBE/PRISMA), statistics software, and references used when preparing an NEJM manuscript. |
 
 ## No econometric code kit here — this is a clinical venue
@@ -42,5 +42,5 @@ clinical-research standards, and an agent should reach for those rather than an 
    [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md).
 4. Polish the **structured abstract** with [`../skills/nejm-abstract/SKILL.md`](../skills/nejm-abstract/SKILL.md).
 5. Benchmark against verified NEJM papers in [`exemplars/library.md`](exemplars/library.md); confirm
-   submission and policy details in [`official-source-map.md`](external_tools.md) (when present) and the
+   submission and policy details in [`official-source-map.md`](official-source-map.md) and the
    [NEJM Author Center](https://www.nejm.org/author-center).

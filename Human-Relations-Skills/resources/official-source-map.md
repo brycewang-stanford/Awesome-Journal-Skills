@@ -1,6 +1,6 @@
 # Human Relations Official Source Map
 
-Primary source map for facts used in the Human Relations skill pack. **Access date: 2026-06.** Submission rules, length and abstract limits, review mode, AI and data-transparency policies, and the co-editors were **re-verified 2026-11-24** against the journal's own site (humanrelationsjournal.org: submission guidelines, the January 2026 "How to prepare your submission" PDF, the policies page, and the editorial-team page). SAGE's journals.sagepub.com pages answer automated clients with HTTP 403 from this environment, so the SAGE author-instructions page was read only as an Internet Archive copy (snapshot 2025-07-15) and used for corroboration, not as the basis of any rule. Items not confirmed from an official page are marked **待核实** in the skills.
+Primary source map for facts used in the Human Relations skill pack. **Access date: 2026-06.** Submission rules, length and abstract limits, review mode, AI and data-transparency policies, and the co-editors were **re-verified 2026-11-24** against the journal's own site (humanrelationsjournal.org: submission guidelines, the January 2026 "How to prepare your submission" PDF, the policies page, and the editorial-team page). SAGE's journals.sagepub.com pages answer automated clients with HTTP 403 from this environment, so the SAGE author-instructions page was read only as an Internet Archive copy (snapshot 2025-07-15) and used for corroboration, not as the basis of any rule. The portal, fee and open-access charge were **verified 2026-12-28**. Items not confirmed from an official page are marked **待核实** in the skills.
 
 ## Official pages
 
@@ -15,6 +15,16 @@ Primary source map for facts used in the Human Relations skill pack. **Access da
 | https://www.humanrelationsjournal.org/wp-content/uploads/2026/01/Human-Relations-How-to-prepare-your-submission-Jan-2026-1.pdf | live PDF (curl + pdftotext) | Double-blind review; anonymise manuscript and any response letter; no acknowledgements at submission; cover letter names the HR works the paper connects to; no conflict-of-interest declaration required in the cover letter; Times New Roman 12 pt, 2.54 cm margins, double-spaced; **≤13,000 words in total, including abstract, text, endnotes, references and appendices but excluding tables and figures** (over-length or mis-formatted papers are sent back); abstract **100–200 words**; keywords = main 3 or 4 key phrases plus at least 3 or 4 more; Word docx/doc, RTF or Excel files; endnotes not footnotes; **SAGE Harvard** references; online-only supplementary files uploaded as "Supplemental Files" |
 | https://www.humanrelationsjournal.org/journal/our-policies/ | live page (curl) | AI allowed only for copy-editing/proofing; AI use declared during submission and detailed in the cover letter, **not** in the manuscript; AI statement requested at acceptance; data transparency matrix when other papers use the same dataset |
 | https://www.humanrelationsjournal.org/about/editorial-team/ | live page (curl) | Co-Editors-in-Chief Smriti Anand and Penny Dick |
+
+## Sources added 2026-12-28
+
+| URL | Access method | What it verifies |
+|-----|---------------|------------------|
+| https://journals.sagepub.com/author-instructions/HUM | Internet Archive capture of 2025-07-15 (https://web.archive.org/web/20250715161353/https://journals.sagepub.com/author-instructions/HUM), read in full | "Submit manuscript / Visit Submission Site" links to https://mc.manuscriptcentral.com/hr (ScholarOne); no submission fee or charge is mentioned |
+| https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx | Internet Archive capture of 2026-10-13, opened and read (the live site blocks automated reads) | Sage Choice price list 2026: Human Relations, ISSN 0018-7267, APC USD 4,170 / GBP 3,058 (listed as 3057.861) |
+| https://www.humanrelationsjournal.org/journal/review-production-publication/ | Internet Archive capture of 2024-09-15 (https://web.archive.org/web/20240915064314/https://www.humanrelationsjournal.org/journal/review-production-publication/) and search-engine rendering 2026-12-28 | "The journal makes no page charges to authors" |
+
+The journal's submission guidelines, policies page and January 2026 PDF were read again live on 2026-12-28; none mentions a submission fee or an open-access charge.
 
 ## Facts used in the skills
 
@@ -34,6 +44,7 @@ Primary source map for facts used in the Human Relations skill pack. **Access da
 - Published **monthly by SAGE on behalf of the Tavistock Institute of Human Relations** (London); established 1947. (humanrelationsjournal.org / SAGE)
 - **Co-Editors-in-Chief: Smriti Anand (Illinois Institute of Technology) and Penny Dick (Sheffield University Management School).** First verified 2026-06-22 and re-verified 2026-11-24 via the journal editorial-team page (<https://www.humanrelationsjournal.org/about/editorial-team/>). Re-verify before submission as the role rotates.
 - **Review and anonymity:** double-blind. No author names anywhere in the manuscript, no acknowledgements (added after acceptance), self-citations in the third person, no "Author, 2006"-style placeholders, and no links to external websites in the manuscript or supplements.
+- **Contribution (quotes):** "Articles must advance knowledge and make a strong theoretical and/or empirical contribution to the literature on work relationships and organizational work processes"; "Conceptual papers are expected to make a substantive theoretical contribution to the domain of interest". Aim: "to advance our understanding of social relationships in and around work through theoretical development and empirical investigation". (<https://www.humanrelationsjournal.org/about/aims-scope/>, Internet Archive capture of 2026-05-02, read 2026-12-28.) Earlier skills quoted "a unique and substantive theoretical contribution"; no official page read has that wording.
 - **Length:** the manuscript must not exceed **13,000 words** in total, counting the abstract, text, endnotes, references and appendices but **excluding tables and figures**. Over-length or incorrectly formatted papers are returned for reformatting.
 - **Abstract and keywords:** abstract of **100–200 words**; keywords are the main 3 or 4 key phrases plus at least 3 or 4 additional key words.
 - **Format:** Times New Roman 12 pt, 2.54 cm (one-inch) margins, double-spaced except tables and figures; endnotes before the references (no footnotes); references in **SAGE Harvard**.
@@ -43,8 +54,9 @@ Primary source map for facts used in the Human Relations skill pack. **Access da
 
 ## Unverified / volatile items
 
-- Exact **submission fee / OA APC** — the journal's own pages do not state one, and the SAGE author-instructions page could not be read live on 2026-11-24 (HTTP 403); **待核实**.
-- **Portal address** (`mc.manuscriptcentral.com/hr`, used in the skills): the journal site's "Portal" link is a password-protected editor portal, and the SAGE page was unreachable on 2026-11-24 — **待核实**.
+- **Submission fee:** none is stated on the journal's pages (read 2026-12-28) or in the 2025-07-15 capture of SAGE's author instructions. The journal also makes no page charges.
+- **Open-access charge** (optional, Sage Choice): USD 4,170 / GBP 3,058 on the 2026 price list. The list changes yearly; recheck each cycle.
+- **Portal:** ScholarOne, https://mc.manuscriptcentral.com/hr. The "Portal" link on the journal's own site is a password-protected editor page, not the submission site.
 - Exemplar articles must be verified in the official archive or DOI page before being cited as real examples.
 
 ## Machine-readable submission rules
@@ -55,7 +67,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "Human Relations",
-  "verified": "2026-11-24",
+  "verified": "2026-12-28",
   "rules": {
     "total_words_max": {"value": 13000, "source": "https://www.humanrelationsjournal.org/wp-content/uploads/2026/01/Human-Relations-How-to-prepare-your-submission-Jan-2026-1.pdf", "note": "counts abstract, text, endnotes, references and appendices; excludes tables and figures; over-length papers are sent back"},
     "abstract_words_max": {"value": 200, "source": "https://www.humanrelationsjournal.org/wp-content/uploads/2026/01/Human-Relations-How-to-prepare-your-submission-Jan-2026-1.pdf", "note": "abstract of between 100 and 200 words"},
@@ -68,8 +80,9 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     "reference_style": {"value": "SAGE Harvard (author-date; alphabetical list)", "source": "https://www.humanrelationsjournal.org/wp-content/uploads/2026/01/Human-Relations-How-to-prepare-your-submission-Jan-2026-1.pdf"},
     "file_format": {"value": "Word docx/doc or RTF; Times New Roman 12 pt, 2.54 cm margins, double-spaced; endnotes, not footnotes", "source": "https://www.humanrelationsjournal.org/wp-content/uploads/2026/01/Human-Relations-How-to-prepare-your-submission-Jan-2026-1.pdf"},
     "supplement_policy": {"value": "online-only supplementary material uploaded to the journal as 'Supplemental Files'; reviewers need not read it, so the manuscript must stand alone", "source": "https://www.humanrelationsjournal.org/wp-content/uploads/2026/01/Human-Relations-How-to-prepare-your-submission-Jan-2026-1.pdf"},
-    "submission_fee": {"value": null, "note": "not stated on the journal's own pages as of 2026-11-24; SAGE page unreachable"},
-    "apc": {"value": null, "note": "not stated on the journal's own pages as of 2026-11-24; SAGE page unreachable"}
+    "portal": {"value": "ScholarOne (https://mc.manuscriptcentral.com/hr)", "source": "https://journals.sagepub.com/author-instructions/HUM", "note": "linked from SAGE's author instructions, archive capture of 2025-07-15"},
+    "submission_fee": {"value": null, "note": "no fee is stated on the journal's pages as of 2026-12-28 or in SAGE's author instructions (2025-07-15 capture); the journal says it makes no page charges"},
+    "apc": {"value": "USD 4,170 / GBP 3,058 for optional open access (Sage Choice 2026 price list); none on the subscription route", "source": "https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx", "note": "read in the archive capture of 2026-10-13; the list changes yearly"}
   }
 }
 ```

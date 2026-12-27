@@ -1,6 +1,6 @@
 # The Lancet Resources
 
-Action-oriented resources for the The Lancet skill pack. The `skills/` give the rules; this directory
+Action-oriented resources for The Lancet skill pack. The `skills/` give the rules; this directory
 lets an author **model** a Lancet-shaped submission and **benchmark** it against verified exemplars. Pair
 these with the relevant `skills/lancet-*/SKILL.md`.
 
@@ -10,7 +10,7 @@ these with the relevant `skills/lancet-*/SKILL.md`.
 | --- | --- |
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | See a before→after rewrite of a clinical-trial **abstract + Research in context panel + Introduction** in Lancet house style — the structured abstract (Background / Methods / **Findings** / **Interpretation** / Funding), the three-part panel, and CONSORT/ITT discipline. Illustrative **fictional** trial; no real facts, no invented policy. |
 | [`exemplars/library.md`](exemplars/library.md) | Benchmark against **real, web-verified *The Lancet* papers** organised by topic × design (RCT/CONSORT, meta-analysis/PRISMA, cohort/STROBE, global-burden systematic analysis). Design positioning only — no fabricated numbers; includes a sibling-journal "do-not-misattribute" guard. |
-| [`official-source-map.md`](official-source-map.md) | **The Lancet-specific policy & facts:** Information for Authors, ICMJE/CONSORT requirements, prospective registration, structured-abstract rules, scope, and a do-not-misattribute list. The authoritative pack source. |
+| [`official-source-map.md`](official-source-map.md) | **The Lancet-specific policy & facts:** Information for Authors, ICMJE/CONSORT requirements, prospective registration, structured-abstract rules, and scope. The authoritative pack source. |
 | [`external_tools.md`](external_tools.md) | Registries, EQUATOR reporting standards, and software referenced by the pack. |
 
 ## Discipline scope — econometric code kit is **not** vendored

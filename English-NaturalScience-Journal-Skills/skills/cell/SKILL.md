@@ -48,13 +48,13 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Official author guidelines: https://www.cell.com/cell/information-for-authors (these pages refuse automated reads; submission facts verified 2026-11-23 in the depth pack's source map, and article-type limits read 2026-12-27, all through search rendering). Final-file checklist, read directly 2026-12-27: https://www.cell.com/pb-assets/journals/EM/MasterFFCs/CELLFFC.pdf
+- Official author guidelines: https://www.cell.com/cell/information-for-authors (these pages refuse automated reads; submission facts verified in the depth pack's source map, most recently 2026-12-28, mainly through search rendering). Final-file checklist, read directly 2026-12-27: https://www.cell.com/pb-assets/journals/EM/MasterFFCs/CELLFFC.pdf
 - Verified essentials, as of those dates:
-  - First submission needs no specific format: title, authors, summary, and enough experimental detail; files 20 MB in total.
+  - First submission needs no specific format: title, authors, summary, and enough experimental detail; files 20 MB in total. A completed declaration of interests form (PDF) is required at this stage (https://www.cell.com/cell/information-for-authors/submit-manuscript, 2026-12-28).
   - Research, Resource, and Theory: under 7,000 words (main figure legends included; STAR Methods and references excluded) and up to 7 figures and tables. Short article: up to 4,000 words and 4 display items.
-  - Final submission: Summary of one paragraph up to 150 words; title up to 85 characters; a "Limitations of the Study" subsection in the Discussion; 3–4 Highlights (85 characters each); an eTOC blurb of at most 50 words; a declaration of interests; a declaration if generative AI was used in writing; and a graphical abstract; general-purpose generative AI may not be used to make the graphical abstract.
+  - Final submission: Summary of one paragraph up to 150 words; title up to 85 characters; a "Limitations of the Study" subsection in the Discussion; 3–4 Highlights (85 characters each); an eTOC blurb of at most 50 words; a declaration of interests section matching the form; a declaration if generative AI was used in writing; and a graphical abstract; general-purpose generative AI may not be used to make the graphical abstract.
   - Optional open access USD 11,400 excluding taxes (https://www.cell.com/open-access, search rendering 2026-12-27).
-  - Not verified: Cell's own review-anonymity model.
+  - Review is single-anonymous, the Cell Press standard; Cell is not among the journals with a double-anonymous option (https://www.cell.com/information-for-authors/after-you-submit, archive copy of 2025-08-05, read 2026-12-28).
 - For the full workflow install `cell-skills`.
 - Re-check STAR Methods requirements: Key Resources Table format, subheading structure, and method-detail expectations.
 - Re-check graphical abstract format and resolution specs.

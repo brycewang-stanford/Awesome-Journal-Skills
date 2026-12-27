@@ -33,7 +33,7 @@ nothing is missed and nothing new leaks in:
 - Complete the **IEEE Copyright Form** when it arrives (one per accepted paper); questions go to
   IEEE, and authors are bound by the IEEE Publications Policies.
 - Apply whatever copyright notice and final-version instructions the DAC 2027 proceedings
-  instructions specify for the IEEE template (exact wording **待核实** until they are published);
+  instructions specify for the IEEE template (the [research page](https://dac.com/2027/program/research-manuscript-submissions) does not state the wording, read 2026-12-27);
   a missing or wrong notice is a common production bounce.
 - Confirm the **conference/proceedings string** for the 64th DAC so the citation and DOI resolve
   correctly in IEEE Xplore and ACM DL.

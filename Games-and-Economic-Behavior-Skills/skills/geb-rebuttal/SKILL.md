@@ -78,7 +78,7 @@ Referee: "Proposition 2 appears to be a special case of [prior theorem]."
 ## Revision-package mechanics (Editorial Manager)
 
 - [ ] Point-by-point response letter + a marked-changes manuscript alongside
-      clean **editable Word or LaTeX source** (required at every round)
+      clean **editable Word or LaTeX source** (required at revision)
 - [ ] Keep theorem/section numbering stable where possible; if numbering moved,
       give an old-to-new map at the top of the letter
 - [ ] New simulations or sessions added in revision: update seeds, scripts, and

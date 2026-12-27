@@ -9,7 +9,7 @@ package-checking tooling.
 
 | Resource | Use it to... |
 | --- | --- |
-| [`official-source-map.md`](official-source-map.md) | Trace every 2026-cycle fact (the single January deadline, the 18-page box, the Major-Revision phase, the ACM badge set) to its official URL and access date, and see what remains 待核实. |
+| [`official-source-map.md`](official-source-map.md) | Trace every 2027-cycle fact (the single January deadline, the 18-page box, the Major-Revision phase, the ACM badge set) to its official URL and access date, and see what the 2027 pages do not state yet. |
 | [`external_tools.md`](external_tools.md) | Open the live conf.researchr.org / HotCRP / ACM DL / artifact-archive surfaces and run the author-side verification passes, starting with the submission-model check. |
 | [`exemplars/library.md`](exemplars/library.md) | Benchmark against archival-verified ISSTA papers — Impact-Paper-Award winners across several contribution shapes — and avoid mistaking a sibling-venue paper for an ISSTA one. |
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | Watch a fictional flaky-test-detection paper's opening get rebuilt against the ISSTA evaluation criteria, move by move. |
@@ -40,5 +40,5 @@ model above all — every edition, so no scaffolding here is permanent.
    artifact split and [`../skills/issta-submission`](../skills/issta-submission/SKILL.md) for the
    HotCRP audit.
 4. **Verify last:** reopen everything in
-   [`official-source-map.md`](official-source-map.md) — the 2026 snapshot ages by design, and the
+   [`official-source-map.md`](official-source-map.md) — the 2027 snapshot ages by design, and the
    submission model is the first thing to re-check.

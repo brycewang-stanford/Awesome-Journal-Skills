@@ -32,7 +32,7 @@ carefully:
 
 Since January 1, 2026 every ACM paper is Open Access: if no author's institution is in ACM
 Open, an APC applies unless waived (2026 transition rate $250 for ACM/SIG members, $350 for
-non-members). Check the ACM Open participant list before the rights form, and reconfirm the
+non-members; ACM's 2027 rate is $500 / $750 as quoted by [EuroSys 2027](https://2027.eurosys.org/cfp.html)). Check the ACM Open participant list before the rights form, and reconfirm the
 amount each cycle.
 
 ## Artifact and badge release
@@ -49,10 +49,11 @@ the community pointing at a dead anonymous link.
 
 ## Registration and attendance
 
-- At least one author must register by the deadline (August 31 in 2026) and present
+- Each main-conference paper needs its own full (non-student) author registration by the deadline
+  (August 31 in 2026; a student registration covers no paper), and an author must present
   **on-site**: ACM MM 2026 hosted no remote presentations, and papers not presented in
   person were treated as no-shows and removed from the proceedings.
-- Check visa/travel needs for **Rio de Janeiro** early — international travel is the common
+- Check visa/travel needs for the host city early (Rio de Janeiro in 2026, Hong Kong in 2027) — international travel is the common
   logistical failure.
 
 ## Presentation prep by tier

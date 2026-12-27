@@ -25,8 +25,8 @@ the specific doubts of the others.
   **cross-subject / deployment evaluation**, appropriate metrics (F1 vs. pooled accuracy), and
   clarity.
 - Use evidence **that already exists in the submitted paper or dataset** — a table, a figure, an
-  appendix result the reviewer overlooked. Do not promise a new experiment; the process does not
-  expect or reward one, and you cannot add it.
+  appendix result the reviewer overlooked. Do not promise a new experiment; the call says
+  additional experiments "are not expected" and the rebuttal is for clarification.
 - Correct factual misreadings first; a reviewer who misread which split produced a number is often
   persuadable with a pointer.
 - Keep every word anonymous — do not name your testbed, deployment site, institution, or a

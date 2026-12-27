@@ -28,7 +28,7 @@ CR 的约束与通用刊或质性传播刊不同：
 
 | 约束 | Communication Research | 含义 |
 |------|------------------------|------|
-| 范围 | **定量、社会科学取向**的传播科学 | 质性/阐释性研究不匹配——改投同类刊 |
+| 范围 | **定量、社会科学取向**的传播科学 | 质性/阐释性研究按本包判断不匹配（期刊无明文规定）——改投同类刊 |
 | 看重 | **可检验机制**（中介/调节），而非单纯主效应 | 无过程的主效应难以达标 |
 | 方法 | 实验、面板调查、带信度的内容分析 | 以有效测量匹配定量设计 |
 | 出版方 | **SAGE 出版社**（创刊于 1974；每年 8 期） | 经 **SAGE Track**（ScholarOne）投稿 |
@@ -38,9 +38,9 @@ CR 的约束与通用刊或质性传播刊不同：
 | 透明度 | **数据可得性声明**；开放材料/数据；预注册 | 写作时同步准备声明与材料 |
 | 测量 | 经验证的量表（alpha/omega、CFA）；编码者间信度；CMV 控制 | 评审会审查构念效度，而不止信度 |
 
-易变细节（主编与任期、确切篇幅、费用/APC、数据/ORCID 要求层级）会变动——未直接核实的项目在
-[`resources/official-source-map.md`](resources/official-source-map.md) 中标注 **待核实**。请以
-**SAGE 官方期刊页面为准**（检索于 2026-12-27；以官网为准）。
+易变细节（主编与任期、确切篇幅、费用/APC、数据/ORCID 要求层级）会变动——每项的来源与读取日期见
+[`resources/official-source-map.md`](resources/official-source-map.md)。请以
+**SAGE 官方期刊页面为准**（检索于 2026-12-28；以官网为准）。
 
 ---
 
@@ -124,7 +124,7 @@ commres-rebuttal
 ### 资源
 
 - [`resources/external_tools.md`](resources/external_tools.md) — 传播学数据源（ANES / CES / Pew / HINTS / GDELT）与 R / SPSS-PROCESS / Mplus / Python，侧重测量/信度/SEM
-- [`resources/official-source-map.md`](resources/official-source-map.md) — 支撑每条事实的 SAGE/CR 官方网址，未核实项标注 待核实
+- [`resources/official-source-map.md`](resources/official-source-map.md) — 支撑每条事实的 SAGE/CR 官方网址，附读取日期与访问方式
 - [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) — 虚构的 CR 风格引言 + 摘要范例
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) — 按方法 × 主题整理、经网络核实的真实 CR 论文
 - [`resources/code/`](resources/code/) — 内置可复现的 Stata + Python 分析脚手架
@@ -146,7 +146,7 @@ commres-rebuttal
 
 - 不替你写出可直接投稿的稿件
 - 不模拟任何具体编辑或评审的口味
-- 不断言易变元数据（现任主编与任期、确切篇幅、费用/APC、要求层级）——请以官网为准；未核实项标注 待核实
+- 不断言易变元数据（现任主编与任期、确切篇幅、费用/APC、要求层级）——请以官网为准；来源图中列有每项的读取日期
 - 不替你判断你的研究是否足够定量与检验理论——这是研究者自己的判断
 
 ---

@@ -43,7 +43,7 @@ A WBER introduction should, in order:
 - **Magnitudes over significance.** "Enrollment rose 4 percentage points" beats "the effect is significant at 1%."
 - **Define development jargon once.** Spell out program names, local institutions, and acronyms (PMT, CCT, LSMS) on first use — practitioners and economists from other fields read WBER.
 - **Active, claim-first sentences.** Topic-sentence each paragraph with its point.
-- **Reference style** is Chicago Manual of Style author-date, **18th edition**, per a search rendering of the current guidelines (检索于 2026-12-27; the live page could not be opened, so confirm before final formatting). Keep citations engaging the best version of prior work, not a strawman.
+- **Reference style** is Chicago Manual of Style author-date, **18th edition** (current guidelines, 检索于 2026-12-28). Keep citations engaging the best version of prior work, not a strawman.
 - **Honest hedging.** Scope every policy claim to the estimand and external-validity argument; do not let the conclusion outrun the design.
 
 ## Checklist

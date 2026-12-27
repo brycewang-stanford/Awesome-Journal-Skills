@@ -35,6 +35,8 @@ All cutoffs are 23:59 AoE.
   *any* CoNEXT deadline within **12 months** of the initial submission, so do not spend the December
   slot on a draft you plan to "fix for June".
 - Both cycles publish in **PACMNET**; the issue you land in depends on your cycle and revision path.
+  A June-cycle major revision is decided on 14 Dec 2027, after the conference (6-9 Dec 2027); the call
+  does not say at which edition it is presented, so ask the chairs before booking travel.
 
 ## Backward plan from a chosen cutoff (T = submission day)
 

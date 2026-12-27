@@ -14,8 +14,8 @@ description: Use when polishing prose for a Journal of Marketing Research (JMR) 
 
 ## JMR-specific style rules
 
-- **Abstract**: **200 words maximum, written in the third person.** It should state the marketing question, the approach (experiment/model), the key result, and the contribution — not a teaser. (Title **≤ 25 words**; up to **8 keywords**.)
-- **Citations**: **AMA author-year** style — "Thorelli (1960)" / "(Thorelli 1960)"; list all authors up to three, "et al." for four or more. There is **no reference cap**, so cite both relevant behavioral and modeling work. Not APA-numeric.
+- **Abstract**: **200 words maximum, written in the third person.** It should state the marketing question, the approach (experiment/model), the key result, and the contribution — not a teaser. (Title **≤ 25 words**; **3 to 8 keywords**.)
+- **Citations**: **AMA author-year** style — "Thorelli (1960)" / "(Thorelli 1960)"; list all authors up to three, "et al." for four or more. There is **no reference cap**, so cite both relevant behavioral and modeling work. Not APA, and not the numeric AMA medical style.
 - **Numbers in prose**: report **exact p-values to three digits**, with **no leading zero** (`p = .032`, `.97`), and **no more than three decimals**; report effect sizes alongside significance. Mirror the table conventions in the text.
 - **Formatting**: 12-point Times New Roman (or 12-point LaTeX font), double-spaced (tables/references may be single-spaced), 1-inch margins; no page/line numbers, no headers/footers. Keep the print article within **50 pages**.
 
@@ -33,7 +33,7 @@ If any AI-generated content is used, it must be **identified in the main documen
 ## Anti-patterns
 
 - A first-person or results-teaser abstract, or one over 200 words.
-- APA-numeric citations; "p < .05" or asterisks in prose; leading zeros before decimals.
+- APA or numeric citations; "p < .05" or asterisks in prose; leading zeros before decimals.
 - Managerial-pitch framing that hides the research contribution.
 - Polishing prose before the contribution and identification are settled.
 

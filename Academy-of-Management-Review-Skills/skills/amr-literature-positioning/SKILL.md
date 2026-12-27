@@ -29,7 +29,7 @@ the **set-up of the tension** your theory will resolve. Two questions govern eve
 
 As you characterize the conversation, define the constructs you build on or revise. Suddaby's
 AMR "Editor's Comments: Construct Clarity in Theories of Management and Organization" (2010,
-DOI 10.5465/amr.2010.0419) is the field standard: each construct needs a precise definition,
+DOI 10.5465/amr.35.3.zok346) is the field standard: each construct needs a precise definition,
 scope conditions, and clear semantic relationships to neighbors. Positioning that leaves core
 constructs fuzzy invites the "this is a relabel" objection.
 

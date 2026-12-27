@@ -17,7 +17,7 @@ AER: Insights 是美国经济学会（AEA）于 **2019 年** 创办的期刊，�
 **快速而果断的审稿模式**（没有传统的 revise-and-resubmit；首轮决定为"有条件接收"或"拒稿"）以及 AEA 投稿系统、费用、
 元数据/分类信息与 AEA 数据与代码可得性政策。
 
-**官方依据核对于 2026-06-20**：AEA / AER: Insights 投稿、编辑政策、编辑名单、格式指南、录用稿指南、JEL 指南，
+**官方依据核对于 2026-06-20（投稿、编辑政策、格式指南与编辑名单页已于 2026-11-23 复核）**：AEA / AER: Insights 投稿、编辑政策、编辑名单、格式指南、录用稿指南、JEL 指南，
 以及 AEA 数据与代码可得性政策。来源与上传前 live-check 项见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 

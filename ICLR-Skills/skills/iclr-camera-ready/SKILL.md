@@ -7,7 +7,9 @@ description: Use when preparing an accepted ICLR paper for camera-ready submissi
 
 Use this after an ICLR acceptance. Reopen the accepted-paper emails, current Author Guide,
 OpenReview camera-ready form, poster instructions, and registration instructions; accepted-paper
-logistics are volatile and can differ from submission rules.
+logistics are volatile and can differ from submission rules. For ICLR 2027 the Author Guidelines say
+that camera-ready instructions go out by email in mid-February 2027; no deadline is posted (read
+2026-12-27).
 
 ## Camera-ready checklist
 

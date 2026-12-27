@@ -55,7 +55,7 @@ unstated one.
 - Pseudocode for the core mechanism only; secondary routines are prose plus
   a pointer to the artifact.
 - Correctness arguments get a proof sketch in the body and full detail in
-  the extended report (`sigmod-supplementary`), but the invariant itself
+  the separate appendix PDF (`sigmod-supplementary`), but the invariant itself
   must be stated in the body, precisely.
 - Design-decision paragraphs ("we chose B over A because...") are not
   filler here; they are what industrial readers cite the paper for.
@@ -74,7 +74,7 @@ These rules bind for the entire multi-round review, including revised text.
 p1      Problem, failure of incumbents, mechanism, headline number
 p2-3    Background + running example; the example does the teaching
 p4-7    Design: architecture figure, core algorithm, invariants
-p8      Correctness/complexity sketch; report carries the full proof
+p8      Correctness/complexity sketch; appendix PDF carries the full proof
 p9-11   Evaluation: setup table first, then claims in figure order
 p12     Related work in contrast form + limitations + conclusion
 ```

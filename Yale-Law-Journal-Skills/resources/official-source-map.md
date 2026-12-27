@@ -3,7 +3,8 @@
 Primary and authoritative sources behind the YLJ-specific facts injected into this skill pack.
 Submissions page, Volume 136 guidelines and policies **re-verified 2026-12-27**. Every
 yalelawjournal.org page and PDF below was read **directly** (HTTP 200) on that date; the author portal
-itself was not opened. Rules are re-issued each volume.
+itself was not opened. Rules are re-issued each volume. The submissions page was read again on
+**2026-12-28**: status unchanged.
 
 **Edition status, read 2026-12-27.** YLJ is **no longer accepting submissions for Volume 136, including
 Forum**; submissions for **Volume 137 open in early 2027**. No Volume 137 guidelines were posted, so
@@ -83,12 +84,12 @@ everything below is the **Volume 136** rule set and must be re-checked when Volu
   (https://law.yale.edu/yls-today/news/not-footnote-yale-and-harvard-law-editors-game, read 2026-06-23). The
   Volume 136 masthead page returned no names to an automated read. Re-check before naming anyone.
 
-## Live-check / 需复核 items
+## Recheck each cycle / not stated
 
-- **Volume 137 rules and opening date** — only "early 2027" is announced. 需复核.
+- **Volume 137 rules and opening date** — only "early 2027" is announced (read 2026-12-28). Recheck each cycle.
 - **Fees.** The submissions page and Volume 136 guidelines mention **no submission fee and no APC**, but do
   not expressly say there is none. An earlier version of this map recorded "no fee" as a verified fact; it
-  was an inference. 需复核 in the portal.
+  was an inference. The portal was not opened; check there before submitting.
 - **Season dates.** The Forum portal for Volume 136 opened on **28 January 2026**. YLJ states no separate
   August window; the spring/fall pattern is a market description, not a YLJ rule.
 - **Preprints/SSRN.** No policy is stated in the pages read.

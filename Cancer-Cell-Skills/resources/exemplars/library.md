@@ -56,7 +56,7 @@ ask the self-check question before claiming your study is "Cancer Cell-shaped."
 
 ### Immuno-oncology — combination strategy synthesis (translational review/perspective)
 
-- **Grosser, Matsuyama & Maus (and colleagues), "Combination Immunotherapy with CAR T Cells and Checkpoint
+- **Grosser, Cherkassky, Chintala & Adusumilli, "Combination Immunotherapy with CAR T Cells and Checkpoint
   Blockade for the Treatment of Solid Tumors," *Cancer Cell* 2019, 36(5):471–482.
   DOI 10.1016/j.ccell.2019.09.006.**
   Verified: `cell.com/cancer-cell/fulltext/S153561081930426X`.
@@ -79,8 +79,8 @@ ask the self-check question before claiming your study is "Cancer Cell-shaped."
 
 ### Immuno-oncology — myeloid-driven therapy resistance, mechanism + reversal in vivo (mechanistic original research)
 
-- **"CSF1R⁺ Myeloid-Monocytic Cells Drive CAR-T Cell Resistance in Aggressive B Cell Lymphoma,"
-  *Cancer Cell* 2025, 43(7):1–19. DOI 10.1016/j.ccell.2025.05.013.**
+- **Stahl et al., "CSF1R⁺ Myeloid-Monocytic Cells Drive CAR-T Cell Resistance in Aggressive B Cell Lymphoma,"
+  *Cancer Cell* 2025, 43(8):1476–1494.e10. DOI 10.1016/j.ccell.2025.05.013.**
   Verified: `cell.com/cancer-cell/fulltext/S1535-6108(25)00222-3`.
   - **Why it is an exemplar:** defines a resistance mechanism (a CSF1R⁺ lymphoma-associated
     myeloid-monocytic population suppressing CAR-T cells via a PGE2–EP2/EP4 axis), shows it in human and
@@ -93,7 +93,7 @@ ask the self-check question before claiming your study is "Cancer Cell-shaped."
 ### Tumor microenvironment — single-cell + spatial map tied to a functional driver (multi-omic original research)
 
 - **Chen et al., "Integrated Single-Cell and Spatial Transcriptomics Uncover Distinct Cellular Subtypes
-  Involved in Neural Invasion in Pancreatic Cancer," *Cancer Cell* 2025, 43(7).
+  Involved in Neural Invasion in Pancreatic Cancer," *Cancer Cell* 2025, 43(9):1656–1676.e10.
   DOI 10.1016/j.ccell.2025.06.020.**
   Verified: `cell.com/cancer-cell/fulltext/S1535-6108(25)00270-3`.
   - **Why it is an exemplar:** uses sc/snRNA-seq + spatial transcriptomics on a patient cohort to map
@@ -114,8 +114,8 @@ ask the self-check question before claiming your study is "Cancer Cell-shaped."
 | Cancer genomics / classification | TCGA, "Integrated Genomic Characterization of PDAC" | 2017, 32(2) | Integrated multi-omics | 10.1016/j.ccell.2017.07.007 |
 | Immuno-oncology (strategy) | "CAR T Cells and Checkpoint Blockade for Solid Tumors" | 2019, 36(5) | Translational review | 10.1016/j.ccell.2019.09.006 |
 | Tumor microenvironment (framework) | de Visser & Joyce, "The Evolving Tumor Microenvironment" | 2023, 41(3) | TME review | 10.1016/j.ccell.2023.02.016 |
-| Therapy resistance / immuno-oncology | "CSF1R⁺ Myeloid-Monocytic Cells Drive CAR-T Resistance" | 2025, 43(7) | Mechanism + in vivo reversal | 10.1016/j.ccell.2025.05.013 |
-| TME / single-cell + spatial | Chen et al., "…Neural Invasion in Pancreatic Cancer" | 2025, 43(7) | sc/sn-RNA-seq + spatial | 10.1016/j.ccell.2025.06.020 |
+| Therapy resistance / immuno-oncology | "CSF1R⁺ Myeloid-Monocytic Cells Drive CAR-T Resistance" | 2025, 43(8) | Mechanism + in vivo reversal | 10.1016/j.ccell.2025.05.013 |
+| TME / single-cell + spatial | Chen et al., "…Neural Invasion in Pancreatic Cancer" | 2025, 43(9) | sc/sn-RNA-seq + spatial | 10.1016/j.ccell.2025.06.020 |
 
 ---
 

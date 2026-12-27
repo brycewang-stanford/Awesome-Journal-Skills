@@ -9,7 +9,7 @@ are submitted to a PVLDB volume on a **rolling monthly calendar** — a deadline
 reject** outcomes, a one-shot revision with a 2.5-month window, and publication in
 monthly issues months before the conference itself convenes.
 
-Official basis checked on **2026-07-08** and **re-verified 2026-11-24**: the PVLDB Volume 20 submission guidelines,
+Official basis checked on **2026-07-08** and **re-verified 2026-11-24 and 2026-12-28**: the PVLDB Volume 20 submission guidelines,
 the VLDB 2027 research-track call, the PVLDB Volume 19 guidelines and VLDB 2026
 research-track call, the VLDB 2026/2027 conference sites, the pVLDB reproducibility
 pages, and VLDB Endowment award records used for exemplar verification. Exact URLs,
@@ -17,7 +17,8 @@ dated facts, and the 待核实 ledger live in
 [`resources/official-source-map.md`](resources/official-source-map.md). Note the
 access-method note recorded there: the July build read search renderings because
 `vldb.org` refused automated fetches; the November re-check fetched the live `vldb.org`
-pages directly, including the VLDB 2028 site, whose calls are still under construction.
+pages directly, including the VLDB 2028 site, whose calls were under construction. On
+2026-12-28 the PVLDB pages were readable again directly, but the conference pages were not.
 
 ## The PVLDB model in one paragraph
 
@@ -30,7 +31,7 @@ in the volume's monthly issues, and papers accepted by the volume's cutoff (June
 2026 for Vol 19; July 1, 2027 for Vol 20, with June 1, 2027 the last revision deadline
 that still counts) present at the matching conference. On the build date the live volume
 is **Vol 20** (first deadline April 1, 2026; final deadline March 1, 2027), feeding
-**VLDB 2027 in Athens, August 23-27, 2027**; VLDB 2026 meets in **Boston, August 31 -
+**VLDB 2027 in Athens, August 23-27, 2027**; VLDB 2026 met in **Boston, August 31 -
 September 4, 2026** on Vol 19's papers.
 
 ## Where this pack spends its depth
@@ -151,10 +152,11 @@ VLDB-Skills/
 ## Fact discipline
 
 Every date, page count, cap, and policy in this pack is either tied to a named URL
-checked on 2026-07-08 or re-verified on 2026-11-24, or explicitly marked 待核实. The
-deliberately-unguessed items — Volume 21 / VLDB 2028 rules (pages under construction),
-Vol 20 camera-ready mechanics, the tutorial budget, registration pricing, any
-generative-AI policy — are listed in the source map's 待核实 section. The single-blind
+checked on 2026-07-08 or re-verified on 2026-11-24 or 2026-12-28, or explicitly marked
+待核实. Two items remain there: the VLDB 2027 tutorial budget and registration pricing.
+Volume 21 / VLDB 2028 rules are not published yet, and the Vol 20 camera-ready
+instructions come from the proceedings chairs after acceptance. PVLDB's publication
+policies require authors to document the use of AI tools. The single-blind
 wording, the 12-month post-rejection embargo, the Vol 20 conference cutoff, the
 4-page demo budget and the Editors-in-Chief are now confirmed on official pages.
 

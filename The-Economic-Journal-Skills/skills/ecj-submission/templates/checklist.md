@@ -11,7 +11,7 @@ captures the durable structure of a The Economic Journal submission via Editoria
 - [ ] Equations numbered; referenced in text as "equation (n)"
 - [ ] Tables are self-contained (sample, period, unit, DV definition, specification, clustering level in notes)
 - [ ] Figures legible in grayscale, axes labeled with units, confidence bands shown
-- [ ] Short paper? within ~6,000 words and ~5 exhibits (AER:Insights style); full-length? exposition complete
+- [ ] Short paper? under 6,000 words and 5 exhibits (AER:Insights style); full-length? exposition complete
 
 ## 2. References (house style)
 - [ ] **Author-date** citations throughout — NOT numbered/bracket citations
@@ -49,7 +49,7 @@ captures the durable structure of a The Economic Journal submission via Editoria
 ## 7. Portal metadata (Editorial Express)
 - [ ] Title and abstract entered; accepted-author abstract cap is 100 words
 - [ ] JEL classification codes entered
-- [ ] Keywords entered; accepted-author keywords are 20 characters or fewer each
+- [ ] Keywords ready (entered if the form asks); accepted-author keywords are 20 characters or fewer each
 - [ ] All co-authors and affiliations correct; corresponding author set
 - [ ] Suggested referees (and any opposed referees) prepared with brief justification
 

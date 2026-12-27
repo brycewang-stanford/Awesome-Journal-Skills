@@ -25,7 +25,7 @@ AMJ imposes constraints that differ materially from theory-only or economics/fin
 
 | Constraint              | Academy of Management Journal                              | Implication                                                  |
 |-------------------------|------------------------------------------------------------|--------------------------------------------------------------|
-| Discipline              | Empirical management (OB, strategy, HR, entrepreneurship, OMT) | Pure-economics or pure-methods papers are off-fit         |
+| Discipline              | Empirical management (OB, strategy, HR, entrepreneurship, OMT) | Pure economics is off-fit; methods papers need an empirical and theoretical contribution |
 | Core bar                | Empirical contribution **and** theoretical contribution    | Strong results with no theory advance read as a tech report  |
 | Theory                  | Explicit mechanism; hypotheses derived *a priori*          | Gap-spotting and HARKing are desk-reject / reject signals    |
 | Design                  | Archival, survey, experiment, multi-method, field — must *fit* | The method must be able to test the hypotheses            |
@@ -110,7 +110,7 @@ amj-rebuttal
 | `amj-data-analysis`         | Measurement validity, CMB, SEM/HLM/panel estimators, endogeneity, robustness |
 | `amj-contribution-framing`  | Explicit theoretical-contribution statement + discussion                |
 | `amj-tables-figures`        | Correlation/result tables, model figure, interaction plots in AOM style |
-| `amj-writing-style`         | Front-loaded argument, active voice, AOM/APA house style                |
+| `amj-writing-style`         | Front-loaded argument, active voice, AOM house style                |
 | `amj-submission`            | ScholarOne preflight + manuscript template (anonymization, format, files) |
 | `amj-review-process`        | How AMJ review/decisions work; reading a decision letter                |
 | `amj-rebuttal`              | Multi-round R&R revision and point-by-point response letter             |

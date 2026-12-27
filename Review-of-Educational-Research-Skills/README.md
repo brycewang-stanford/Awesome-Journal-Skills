@@ -20,7 +20,7 @@ A review for RER is not a primary-research paper, and its constraints are specif
 | Constraint | What RER expects (检索于 2026-12-27；以官网为准) |
 |---|---|
 | Artefact | Comprehensive, **critical, integrative review** — no original empirical research of the author's own |
-| Process rigor | Systematic reviews/meta-analyses need a documented search + **PRISMA flow**, reliable double-coding, risk-of-bias, and sensitivity analysis |
+| Process rigor | RER tells systematic reviews/meta-analyses to consult **PRISMA** and the APA reporting standards; meet them with a documented search + **PRISMA flow**, reliable double-coding, risk-of-bias, and sensitivity analysis |
 | Contribution | An **organizing framework that advances theory or policy** — not an annotated bibliography or a vote-count |
 | Length | **≤ 65 pages (or 15,000 words)** including tables, figures, appendices, notes, and references |
 | Style | **APA 7th edition**; **abstract ≤ 150 words** + 3 to 5 keywords; **Microsoft Word** (not PDF) |

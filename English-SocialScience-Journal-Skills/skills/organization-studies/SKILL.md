@@ -9,7 +9,7 @@ description: Use when targeting Organization Studies (OS) or deciding whether a 
 
 Organization Studies (OS) is the flagship journal of the European Group for Organizational Studies (EGOS), published by SAGE, and the leading home for European organization theory. Its intellectual center is theoretical sophistication and qualitative depth: process theorizing, institutional theory, organizational discourse and sensemaking, practice perspectives, and critical approaches to organizations. OS rewards conceptual ambition and craft over technique. Its scope statement welcomes qualitative, quantitative and mixed methods, but regressions without a real organization-theory contribution, or applied managerial prescriptions, are a poor fit. Since June 2025 it no longer takes conceptual or review papers without empirical data. The audience is organization theorists, many in the European tradition, so a paper must offer a genuine theoretical contribution to how we understand organizing.
 
-**FT50 status.** Organization Studies left the Financial Times FT50 list in the April 2026 revision (per the [USC](https://libguides.usc.edu/blogs/marshall/financial-times-50) and [McMaster](https://libguides.mcmaster.ca/ft-top50) library guides, read 2026-12-27). If your school counts FT50 papers, check which version of the list it uses.
+**FT50 status.** Organization Studies left the Financial Times FT50 list in the revision published 29 April 2026 (per the [Financial Times](https://www.ft.com/ft50-journals), read as an [archive snapshot of that day](https://web.archive.org/web/20260429150816/https://www.ft.com/ft50-journals)). If your school counts FT50 papers, check which version of the list it uses.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the EGOS / Organization Studies / SAGE site and the submission system.
 
@@ -50,9 +50,10 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
   - Research articles: at most 13,000 words including references and appendices; unstructured abstract of at most 300 words; at least 5-7 keywords, four from the journal's ScholarOne list.
   - Double-anonymized review; a separate title page carries the ethics, consent, conflict-of-interest, funding and data-availability statements.
   - APA 7th edition references, without exceptions, since 14 August 2025.
+  - No fee to submit or publish (author page, search rendering, 2026-12-28); optional open access costs US$4,170 on Sage's [2026 price list](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx) (archive capture of 2026-10-13).
 - For the full workflow install `organization-studies-skills`.
 - The author page still lists short formats arranged with the Editors-in-Chief first: "X and Organization Studies" essays (at most 7,500 words including references) and Agora opinion pieces (search rendering, 2026-12-27). The EGOS scope page (https://www.egos.org/organization_studies/aims_and_scope) still shows the older wording that accepts conceptual articles; follow the SAGE page.
-- Not verified: the open-access charge and the current AI-use policy. Special-issue calls can set their own rules.
+- Not verified: the current AI-use policy. Special-issue calls can set their own rules.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check

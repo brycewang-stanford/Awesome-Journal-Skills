@@ -92,4 +92,4 @@ consented, anonymized alternative), then reconciles R1/R2 by deepening the disco
 
 ## Supplementary resources
 
-- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — decision categories, ethics-of-care review culture
+- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — anonymous review, ethics-of-care review culture

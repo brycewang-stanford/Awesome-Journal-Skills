@@ -10,7 +10,7 @@ description: Use when drafting the response to an Entrepreneurship Theory and Pr
 - An ETP major or minor R&R arrived and you must draft the response
 - Reviewers disagree and you need a strategy that does not whipsaw the paper
 - A reviewer asks for analysis or theory you are unsure you should provide
-- The theory contribution or the practice mandate took fire and must be re-secured
+- The theory contribution or the practice section took fire and must be re-secured
 - You need a response-letter structure an editor and reviewers will find easy to verify
 
 ## The ETP rebuttal mindset
@@ -40,7 +40,7 @@ A defensive or selective response squanders the goodwill an R&R represents and i
 ETP R&Rs frequently push on (1) whether the mechanism is *truly entrepreneurial* and (2) whether the *practice contribution* is real.
 Treat both as first-order in the revision: if a reviewer said the theory "could be about any firm," your response must show the sharpened entrepreneurial mechanism (with the new text), not merely assert it.
 If the practice section was called generic, rewrite it to be mechanism-derived and actor-specific, and point to it in the letter.
-Winning the theory while leaving the practice mandate weak is a classic ETP miss.
+Do not win the theory and leave a challenged practice section weak.
 
 ## Sequence the revision before you write the letter
 
@@ -71,7 +71,7 @@ This sequence is what makes a developmental R&R land: the editor and reviewers c
 - **Selective response** — answering easy points, dodging the hard one the editor flagged
 - **Defensiveness** — arguing instead of revising, or dismissing a reviewer
 - **Whipsawing** — satisfying one reviewer in a way that breaks the paper for another, with no editor logic
-- **Theory-only revision** — re-securing the mechanism while leaving the practice mandate thin
+- **Theory-only revision** — re-securing the mechanism while leaving a challenged practice section thin
 - **Faking infeasible analysis** instead of scoping honestly to limitations
 
 ## Worked vignette (illustrative)

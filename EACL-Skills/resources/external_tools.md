@@ -47,7 +47,8 @@ schedule.
 
 - Do not carry EACL 2027's dates, last-eligible-cycle rule, fees, or commitment window
   to another edition — EACL cadence changes.
-- Do not assume Findings consideration is automatic; the EACL 2027 call does not say.
+- Do not assume how a later edition handles Findings; the EACL 2027 call does not mention it, although
+  every valid committed paper was sorted into Main, Findings or Reject.
 - Do not assume a fallback ARR cycle exists for a given EACL edition; confirm the
   eligible cycle(s) on that edition's CFP.
 - Do not assume page limits, checklist wording, Findings mechanics, or

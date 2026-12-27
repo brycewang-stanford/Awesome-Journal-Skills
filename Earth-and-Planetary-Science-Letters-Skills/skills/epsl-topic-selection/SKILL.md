@@ -1,6 +1,6 @@
 ---
 name: epsl-topic-selection
-description: Use when deciding whether a result fits Earth and Planetary Science Letters (EPSL) and how to frame it. EPSL takes concise, high-significance Letters on physical, chemical and mechanical processes of the Earth and planets, and desk-declines regional case studies without process-level insight, so this skill pressure-tests the frontier claim before you invest. It frames the contribution; it does not run analyses.
+description: Use when deciding whether a result fits Earth and Planetary Science Letters (EPSL) and how to frame it. EPSL takes concise, high-significance Letters on physical, chemical and mechanical processes of the Earth and planets, so a regional case study without process-level insight risks a desk decline; this skill pressure-tests the frontier claim before you invest. It frames the contribution; it does not run analyses.
 ---
 
 # Topic Selection & Fit (epsl-topic-selection)
@@ -47,7 +47,7 @@ the editor's desk.
 The same 600-grain U-Pb dataset from a foreland basin can land three ways (illustrative):
 
 - **Off-fit:** "Detrital zircon ages from the X Basin constrain its provenance." A locality's
-  sediment-routing story — the textbook EPSL desk decline.
+  sediment-routing story — a likely EPSL desk decline.
 - **Borderline:** "Age spectra shift at 30 Ma, coincident with the Y collision." A correlation, but a
   reviewer asks what process was tested.
 - **On-fit:** "Foreland age spectra lag exhumation by ~5 Myr (illustrative), quantifying the transit
@@ -59,7 +59,7 @@ for…". If you can only finish "anyone studying [my region]…", reframe or red
 
 ## Anti-patterns
 
-- A regional case study whose conclusions never leave the field area — the pattern EPSL editors decline without review
+- A regional case study whose conclusions never leave the field area — a likely desk decline
 - "First measurement of X in Y" with no hypothesis the measurement discriminates
 - Stretching a specialist method paper to look like a process paper
 - Planning two companion manuscripts; EPSL states they are against the spirit of concise Letters

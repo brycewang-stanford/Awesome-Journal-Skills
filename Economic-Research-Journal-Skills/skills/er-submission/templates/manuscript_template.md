@@ -4,7 +4,7 @@
 > [中文标题]
 > [英文标题]
 
-## 作者信息
+## 作者信息（置于**独立页**，不得出现在匿名正文稿中；否则编辑部可直接退稿 [官]）
 > 作者¹,², ...*
 > 1. 单位名称（部门，省份）
 > 2. 单位名称（部门，省份）
@@ -32,8 +32,8 @@ Summary: ...
 关键词：xxx；xxx；xxx
 
 ### English Keywords
-JEL Classification: ...
 Keywords: xxx; xxx; xxx
+JEL Classification: ...（可选，官网未要求）
 
 ## 正文结构
 
@@ -126,11 +126,11 @@ H2: ...
 #### 外文文献（姓在前 + 逗号，名；年份；篇名 "双引号"；期刊名 斜体；卷(期)，页码）
 
 ```
-Acemoglu, D., and J. Robinson, 2001, "The Colonial Origins of Comparative Development:
-  An Empirical Investigation", American Economic Review, 91(5), 1369–1401.
+Acemoglu, D., S. Johnson, and J. A. Robinson, 2001, "The Colonial Origins of Comparative Development:
+  An Empirical Investigation", American Economic Review, 91(5), 1369—1401.
 ```
 
-> 外文条目的**逐字官方范例**建议从投稿系统「下载中心」的 house 体例文件取用（见 source-map 待核实项）。
+> 外文条目的**逐字官方范例**见 [`official-source-map.md`](../../../resources/official-source-map.md) 第一节第 17 项（官网「稿件体例要求」范本）。正文引用两位外文作者用 `&`、三位及以上用 `et al.`，文末列全并用 `and`。
 
 ## 附录（扩展资料）
 

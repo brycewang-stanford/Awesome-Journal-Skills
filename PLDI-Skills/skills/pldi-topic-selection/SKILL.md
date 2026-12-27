@@ -78,5 +78,5 @@ reject and burns a year.
 [Evidence home] theorem / implementation+benchmarks / study
 [Family alternative] POPL / OOPSLA / ICFP, with the switch cost
 [Outside routing] ASPLOS / CAV / ICSE / systems venue if applicable
-[Calendar] next feasible deadline, from live pages (PLDI 2027 closed Nov 12, 2026; PLDI 2028: 待核实)
+[Calendar] next feasible deadline, from live pages (PLDI 2027 closed Nov 12, 2026; PLDI 2028: not published on 2026-12-28)
 ```

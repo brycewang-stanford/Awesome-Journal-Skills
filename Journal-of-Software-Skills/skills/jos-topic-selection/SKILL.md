@@ -118,6 +118,6 @@ description: 当你要判断一个研究项目是否契合《软件学报》(Jou
 先跑完这张路由，再进入 [`jos-writing-style`](../jos-writing-style/SKILL.md) 搭骨架，可以避免
 在错误的刊上耗掉一整轮审稿周期。
 
-> 提醒：本刊各栏目的具体篇幅口径、专刊当前开放主题、以及影响因子等数值均可能变化，属
-> **待核实**项，请以《软件学报》(Journal of Software) 官网当期目录、投稿指南与 ChinaSoft
+> 提醒：本刊各栏目的具体篇幅口径、专刊当前开放主题、以及影响因子等数值均可能变化，
+> 请以《软件学报》(Journal of Software) 官网当期目录、投稿指南与 ChinaSoft
 > 专刊征稿页为准。全流程见 [`jos-workflow`](../jos-workflow/SKILL.md)。

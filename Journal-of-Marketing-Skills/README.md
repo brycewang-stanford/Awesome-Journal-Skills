@@ -30,7 +30,7 @@ JM imposes constraints that differ materially from theory-driven, modeling-heavy
 | Audience                | Scholars, educators, managers, policy makers, consumers, society     | A general-audience, "bridge" framing — not a niche-specialist read |
 | Data stance             | "Big tent": experiments, field studies, surveys, interviews, observational, secondary; **empirics-first** welcomed | No single method is privileged; the phenomenon leads        |
 | Anti-incrementalism     | Replicating theory or applying existing findings to a new context is rejected | "New context" alone is not a contribution                   |
-| Methods role            | Methods serve the substantive question; "unnecessarily complex analyses" are pushed back on | Modeling-for-its-own-sake routes to Marketing Science / JMR  |
+| Methods role            | Methods serve the substantive question; complexity that does not serve it counts against you | Modeling-for-its-own-sake routes to Marketing Science / JMR  |
 | Statistics reporting    | Actual p-values, standard errors, **and effect sizes** required      | "p < .05" thresholds are non-compliant                          |
 | Length                  | Hard **50-page** limit inclusive of everything except web appendices | Tables, figures, references, print appendices all count         |
 | Transparency            | Replication packet to **JM Dataverse** at conditional acceptance     | Data + code (or qualitative materials) Editor-accessible, reviewer-blind |
@@ -120,7 +120,7 @@ jm-rebuttal
 ### Resources
 
 - [`resources/external_tools.md`](resources/external_tools.md) — marketing-research data (NielsenIQ / Circana / Prolific / Qualtrics / Sawtooth / field-experiment partners) and analysis software (R lavaan / PROCESS / Stata reghdfe / DiD / choice models)
-- [`resources/official-source-map.md`](resources/official-source-map.md) — official AMA/SAGE/JM URLs behind every verified fact (accessed 2026-06-20) and live-check items
+- [`resources/official-source-map.md`](resources/official-source-map.md) — official AMA/SAGE/JM URLs behind every verified fact (first accessed 2026-06-20, submission rules re-verified 2026-12-27) and live-check items
 
 ---
 
@@ -131,7 +131,7 @@ jm-rebuttal
 | Core contribution  | **Substantive** + managerial relevance | Methods-forward empirical rigor       | Analytical / quant modeling        | Interdisciplinary consumer theory  |
 | Method emphasis    | "Big tent", empirics-first            | Measurement, models, methods          | Formal/game-theoretic & structural | Consumer-behavior experiments/theory |
 | Audience           | Managers, policy, society + scholars  | Marketing researchers                 | Modelers, analysts                 | Consumer researchers (broad social science) |
-| Owner / publisher  | AMA / SAGE                            | AMA / SAGE                            | INFORMS                            | Oxford UP / ACR                    |
+| Owner / publisher  | AMA / SAGE                            | AMA / SAGE                            | INFORMS                            | Oxford UP / JCR nonprofit (policy board) |
 
 If your paper is centered on a modeling or methods advance rather than a substantive marketing insight, target **Marketing Science** or **JMR**; if it is interdisciplinary consumer theory, target **JCR**.
 

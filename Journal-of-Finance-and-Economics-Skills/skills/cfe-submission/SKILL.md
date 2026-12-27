@@ -61,7 +61,7 @@ description: Use when running the final pre-submission preflight for 《财经�
 
 ### 查重
 
-- [ ] 知网查重尽量低（官网未公布阈值；抄袭、一稿多投列入黑名单，协议规定一稿多投者三年内不接受全体作者投稿）
+- [ ] 知网查重尽量低（官网未公布阈值）；没有一稿多投、抄袭、剽窃（投稿指南：发现即列入黑名单；协议另规定一稿多投者三年内不接受全体作者投稿）
 - [ ] 自引比例过高 → 单独说明
 - [ ] 工作论文 / 会议论文版本是否已声明？
 
@@ -100,12 +100,12 @@ description: Use when running the final pre-submission preflight for 《财经�
 ## 附属资源
 
 - [`templates/manuscript_template.md`](templates/manuscript_template.md) — 标准稿件结构骨架（中英摘要、变量定义表、参考文献格式）
-- [`templates/checklist.md`](templates/checklist.md) — 投稿前 8 类自检清单（格式 / 作者信息 / 摘要 / 结构 / 内容 / 图表 / 文献 / 系统）
+- [`templates/checklist.md`](templates/checklist.md) — 投稿前 10 类自检清单（格式 / 作者信息 / 摘要 / 结构 / 内容 / 图表 / 文献 / 实证专项 / 系统 / 扩展资料）
 - [`../../resources/external_tools.md`](../../resources/external_tools.md) — 数据资源（国泰安 / Wind / CNRDS / 工企 / 海关 / CFPS 等）与统计软件包速查
 
 ## 《财经研究》二次操作审查
 
-先锁定核心问题、识别链条、机制证据和可执行的政策含义，再判断稿件是否回应中文财经学术审稿人会同时追问选题政策价值、识别可信度和本刊栏目适配。
+先锁定核心问题、识别链条、机制证据和意义层的政策含义，再判断稿件是否回应中文财经学术审稿人会同时追问选题政策价值、识别可信度和本刊栏目适配。
 
 - **Submission readiness pass**：Verify portal, article type, anonymity, declarations, files, data/code, and current source-map facts; return blockers before formatting advice.
 - **决策账本**：返回“主张 / 证据 / 阻断点 / 下一处改稿”四列，避免只给笼统建议。

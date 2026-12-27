@@ -6,7 +6,8 @@ review model, LLM-disclosure policy, Prior Review Process and Editor-in-Chief **
 2026-11-24**: the UChicago Press pages still refuse automated fetches (HTTP 403 to curl and
 WebFetch), so they were **read via search-engine rendering restricted to journals.uchicago.edu
 on 2026-11-24**, cross-checked against the full Internet Archive capture of the Instructions
-page dated 2025-06-27; the SOLE Executive Board page was read directly. Re-open the live UChicago Press
+page dated 2025-06-27; the SOLE Executive Board page was read directly. The instructions, data-policy, reference
+and LaTeX facts were checked again on **2026-12-27** (see "Settled on 2026-12-27"). Re-open the live UChicago Press
 author pages and Editorial Manager route immediately before upload, because editor rosters, portal
 banners, fee prompts, and policy wording can change between repo refreshes.
 
@@ -106,13 +107,29 @@ Use the map as a provenance ledger, not as a replacement for the live upload scr
 | LLM-use disclosure for manuscripts submitted after October 1, 2024 (acknowledgment footnote + online appendix; prompts for substantive uses) | UChicago Press instructions (2026-11-24 search-engine rendering; 2025-06-27 archive capture) |
 | Prior Review Process for papers reviewed only at Top-5 journals | UChicago Press prior-review page (2026-11-24 search-engine rendering) |
 
-## UNVERIFIED / 待核实 (as of 2026-11-24)
+## Settled on 2026-12-27
 
-- The data-policy, reference-instructions and LaTeX pages were not re-read on 2026-11-24 (HTTP 403 from
-  this environment, and search-engine rendering did not surface their text); their rows above rest on the
-  2026-06-20 excerpts.
-- Whether the direct-funding / conflict-of-interest statement is an in-manuscript footnote or a separate
-  upload at initial submission is not stated ("Authors must attach a statement").
+The live UChicago Press pages still refuse automated reads. On 2026-12-27 the full Internet Archive captures of
+the [Instructions](https://web.archive.org/web/20250627123644/https://www.journals.uchicago.edu/journals/jole/instruct)
+and the [Data Policy](https://web.archive.org/web/20250627123538/https://www.journals.uchicago.edu/journals/jole/data-policy)
+(both 2025-06-27) were read in full and compared with search-engine renderings of the current official pages.
+
+- **Data policy** (archive capture and current rendering agree): AER policy adopted February 2009; after acceptance,
+  data, programs and details go to JOLE's Dataverse Repository; a Readme PDF documents each file; with an approved
+  proprietary-data exemption the programs are still required and the Readme says how others can obtain the data.
+  **Experimental papers** must supply the original instructions in full as an appendix **at submission**, plus
+  subject-eligibility information.
+- **References** ([page](https://www.journals.uchicago.edu/journals/jole/instruct-references), current rendering):
+  chronological, then alphabetical within a year; "et al." for three or more authors.
+- **LaTeX** ([page](https://www.journals.uchicago.edu/journals/jole/prep-latex), current rendering): include the
+  .bib file and any non-standard .bst or .sty. The page is inconsistent on Biber: one section gives a Biber
+  directive for the first line of the main file, while the pre-submission checklist says authors are not using
+  Biber. BibTeX is the safe choice.
+- **Funding and conflict-of-interest statement:** the Instructions say authors "must attach a statement disclosing
+  any direct funding", which is published with an accepted article, and must declare conflicts. They do not say
+  whether it is a footnote or a separate upload (capture and rendering read 2026-12-27).
+- **Gold open access:** USD 2,500, optional, CC BY-NC; requested at submission or at the latest at acceptance
+  (Instructions, capture of 2025-06-27).
 
 ## Live-check items before submission
 
@@ -133,13 +150,13 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "Journal of Labor Economics",
-  "verified": "2026-11-24",
+  "verified": "2026-12-27",
   "rules": {
     "total_words_max": {"value": 20000, "soft": true, "source": "https://www.journals.uchicago.edu/journals/jole/instruct", "note": "'does not normally publish articles that exceed 20,000 words'; each full-page table or figure counts as 500 words; significantly longer submissions may be returned before review"},
     "abstract_words_max": {"value": 100, "source": "https://www.journals.uchicago.edu/journals/jole/instruct", "note": "on the title page"},
     "review_mode": {"value": "single-blind", "source": "https://www.journals.uchicago.edu/journals/jole/instruct", "note": "title page with all co-authors' names, institutions and emails; references not anonymized"},
     "cover_letter": {"value": "required", "source": "https://www.journals.uchicago.edu/journals/jole/instruct", "note": "submitted as a second file"},
-    "required_statements": {"value": [], "source": "https://www.journals.uchicago.edu/journals/jole/instruct", "note": "a direct-funding / conflict-of-interest statement must be attached, location not specified (see UNVERIFIED)"},
+    "required_statements": {"value": [], "source": "https://www.journals.uchicago.edu/journals/jole/instruct", "note": "a direct-funding / conflict-of-interest statement must be attached, the Instructions do not say where (read 2026-12-27)"},
     "conditional_statements": {"value": ["ai_use_disclosure"], "source": "https://www.journals.uchicago.edu/journals/jole/instruct", "note": "manuscripts submitted after 2024-10-01: LLM writing or substantial rewriting reported in the acknowledgment footnote with details in the online appendix; substantive uses cited in text with prompts"},
     "submission_fee": {"value": "USD 100 SOLE members / USD 175 non-members; non-refundable even on desk rejection; decision withheld until paid", "source": "https://www.journals.uchicago.edu/journals/jole/instruct"},
     "portal": {"value": "Editorial Manager (entered from the UChicago Press instructions page)", "source": "https://www.journals.uchicago.edu/journals/jole/instruct"},

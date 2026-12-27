@@ -66,7 +66,7 @@ boundary condition, or the proposition needs to be narrowed.
 
 ## Internal-coherence checks across the whole theory
 
-- **Consistency**: no two propositions contradict each other (unless the tension is the point and is theorized). Constructs mean the same thing throughout — no concept drift (a core Suddaby construct-clarity criterion, AMR 2010, DOI 10.5465/amr.2010.0419).
+- **Consistency**: no two propositions contradict each other (unless the tension is the point and is theorized). Constructs mean the same thing throughout — no concept drift (a core Suddaby construct-clarity criterion, AMR 2010, DOI 10.5465/amr.35.3.zok346).
 - **Non-circularity**: a construct is not defined by its effects, then used to explain those effects.
 - **Sufficiency**: the constructs and mechanisms are enough to generate the propositions — nothing is smuggled in mid-argument.
 - **Parsimony**: every construct earns its place; drop any that does no logical work.

@@ -42,14 +42,15 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Official author guidelines: https://www.sciencedirect.com/journal/journal-of-business-venturing/publish/guide-for-authors (verified 2026-11-24 through a search rendering, because the live page blocks automated reads).
+- Official author guidelines: https://www.sciencedirect.com/journal/journal-of-business-venturing/publish/guide-for-authors (verified 2026-12-27 in the JBV depth pack's source map, through search renderings, because the live page blocks automated reads).
 - Verified essentials, as of that date:
   - Review is double-anonymized, with a separate title page.
-  - Abstract of at most 250 words; 1-7 keywords; 3-5 highlights of at most 85 characters each are required. No main-text length limit was found.
-  - Declare generative-AI use in manuscript preparation. A competing-interest declaration, a CRediT statement, and depositing data or explaining why it cannot be shared were also required when last read on 2026-06-20.
+  - Abstract of at most 250 words; 1-7 keywords; 3-5 highlights of at most 85 characters each are required.
+  - Original articles are typically no more than 40 pages (double-spaced, 12-point Times New Roman, 1-inch margins); whether references and exhibits count is not stated in the text read.
+  - Declare generative-AI use in manuscript preparation. A competing-interest declaration (even with nothing to declare), a CRediT statement, and depositing data or explaining why it cannot be shared are also required.
   - The subscription route has no publication fee; optional open access costs US$4,210 before tax (journal home page, archived 2026-10-20). Submit through Editorial Manager (https://www.editorialmanager.com/jbv/); the similar `/jbvi/` address belongs to Journal of Business Venturing Insights.
 - For the full workflow install `jbv-skills`.
-- Re-check whether a length limit has been added, and the abstract, highlights, anonymization, and data-availability rules. References could be in any consistent style at submission when last read on 2026-06-20.
+- Re-check the page guideline and what it counts, and the abstract, highlights, anonymization, and data-availability rules. References could be in any consistent style at submission when last read on 2026-06-20.
 - Re-check current open-science, data-availability, and AI-use disclosure policies, and any article-type rules.
 - If the live official instructions conflict with this skill, the official instructions win.
 

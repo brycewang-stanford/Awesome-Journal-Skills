@@ -21,7 +21,7 @@ not by topic alone.
 | Signal in your project | Better home | Why |
 |---|---|---|
 | A tool or algorithm for constructing/analysing systems, with real experiments, ETAPS timing fits | **TACAS** | Tools-and-algorithms core; mandatory-artifact culture; LNCS open access |
-| Deep new verification *theory/algorithm*, breadth of formal methods, larger page room | **CAV** | Closest sibling; broader FM flagship, different calendar and process |
+| Deep new verification *theory/algorithm*, breadth of formal methods | **CAV** | Closest sibling; broader FM flagship, different calendar and process |
 | Principled study of verification/abstract-interpretation *foundations* | **VMCAI** | Verification, model checking, and abstract interpretation focus |
 | Hardware / SAT-centric formal methods, industrial hardware verification | **FMCAD** | Its named center |
 | Explicit-state / software model checking around the SPIN lineage | **SPIN** | Community and tooling match |

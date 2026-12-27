@@ -16,7 +16,8 @@ by SAGE. ST publishes work "in all areas of theory, including new substantive th
 history of theory, metatheory, formal theory construction, and synthetic contributions"
 (submission guidelines, 检索于 2026-12-27；以官网为准). The deliverable is a **conceptual
 advance** — a new concept, a sharpened mechanism, a typology, a reconstruction of a tradition,
-or a metatheoretical clarification. There is **no hypothesis-testing, no estimation, and no
+or a metatheoretical clarification. The editors desk-reject papers that are "primarily
+empirical in aims and goals" (2025 report), so this pack plans for **no hypothesis-testing, no estimation, and no
 results section**: data, when present at all, is **illustrative**, never a test. If the project
 hinges on identifying a causal effect in a dataset, it belongs at ST's empirical siblings
 (American Sociological Review, American Journal of Sociology), not at ST.

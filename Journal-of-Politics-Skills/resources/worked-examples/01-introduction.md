@@ -99,11 +99,11 @@ randomly assigned independent observers to polling stations in one election cycl
 > controls multiple stations — the displacement signature the reallocation mechanism predicts and pure
 > deterrence does not. *(headline result restated with the test that separates the two theories.)*
 >
-> The paper proceeds as follows. Section 2 develops the deterrence-versus-displacement argument and its
-> observable implications; Section 3 describes the randomization and the spillover design; Section 4
-> reports the station- and constituency-level effects and the heterogeneity by party presence. Derivations
-> and balance tables are in the Online Appendix. *(brief roadmap — apparatus pushed to the appendix to
-> protect the page budget.)*
+> We first develop the deterrence-versus-displacement argument and its observable implications, then
+> describe the randomization and the spillover design, and finally report the station- and
+> constituency-level effects and the heterogeneity by party presence. Derivations
+> and balance tables are in the Online Appendix. *(brief roadmap — no section numbers, because the JOP
+> Style Guide leaves headings unnumbered; apparatus pushed to the appendix to protect the page budget.)*
 
 ---
 

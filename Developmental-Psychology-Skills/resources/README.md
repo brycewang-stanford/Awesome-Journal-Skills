@@ -15,8 +15,8 @@ vendored here.
 |---|---|
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | A before→after rewrite of a Developmental Psychology Introduction in developmental-question → gap (change/age/mechanism) → contribution → design (power, invariance, preregistration) → public significance style. **Fictional** teaching paper; no invented policy. |
 | [`exemplars/library.md`](exemplars/library.md) | Real, web-verified *Developmental Psychology* papers by method × developmental domain, with a sibling-journal omission guard (≠ Child Development / Developmental Science / JPSP). Design positioning only — read the originals before citing numbers. |
-| [`official-source-map.md`](official-source-map.md) | Venue-specific facts (scope, length tiers, abstract + Public Significance Statement, masked review, JARS, TOP, editor/portal) with sourcing discipline and honest 待核实 markers. The authoritative pack source. |
-| [`external_tools.md`](external_tools.md) | Developmental tooling: preregistration, repositories (OSF / ICPSR / Databrary), developmental data archives, power simulation, growth/SEM/invariance/missing-data packages, `papaja`. |
+| [`official-source-map.md`](official-source-map.md) | Venue-specific facts (scope, length tiers, abstract + Public Significance Statement, masked review, JARS, TOP, editor/portal) with sourcing discipline and honest 需复核 markers. The authoritative pack source. |
+| [`external_tools.md`](external_tools.md) | Developmental tooling: preregistration, repositories (ICPSR / Databrary / Dataverse), developmental data archives, power simulation, growth/SEM/invariance/missing-data packages, `papaja`. |
 
 ## Why there is no `code/` kit here
 

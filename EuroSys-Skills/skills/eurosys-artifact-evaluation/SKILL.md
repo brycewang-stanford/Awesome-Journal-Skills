@@ -1,6 +1,6 @@
 ---
 name: eurosys-artifact-evaluation
-description: Use when preparing a EuroSys artifact for the sysartifacts-run evaluation — choosing among the Available, Functional, and Reproduced badges, timing the post-notification artifact submission, building for an evaluator on foreign hardware, and aiming at the Gilles Muller Best Artifact Award rather than a minimal pass.
+description: Use when preparing a EuroSys artifact for the sysartifacts-run evaluation — choosing among the Available, Functional, and Reproduced badges, timing the post-notification artifact submission, building for an evaluator on foreign hardware, and aiming at the Distinguished Artifact award rather than a minimal pass.
 ---
 
 # EuroSys Artifact Evaluation
@@ -20,7 +20,8 @@ EuroSys 2027 AE dates (all AoE):
 | Spring | August 31, 2026 | September 8, 2026 | September 21, 2026 | September 23, 2026 | September 25, 2026 |
 | Fall | February 8, 2027 | February 16, 2027 | March 1, 2027 | March 3, 2027 | March 5, 2027 |
 
-(The CFP marks the fall artifact dates "to be confirmed".) AE chairs: Redha Gouicem and
+(The artifact page states the fall dates; the CFP still marks them "to be confirmed", both read
+2026-12-28.) AE chairs: Redha Gouicem and
 Solal Pirelli.
 
 ## The three-badge menu

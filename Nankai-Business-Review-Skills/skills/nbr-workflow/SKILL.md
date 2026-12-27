@@ -43,7 +43,7 @@ description: Use when deciding which nbr-* sub-skill to invoke next, or when seq
 5. `nbr-survey-sem` / `nbr-experiment` / `nbr-qualitative-case` — 按方法三选一
 6. `nbr-china-context` — 让情境进入理论
 7. `nbr-discussion-contribution` — 讨论回扣并推进理论
-8. `nbr-submission` — 投稿前 preflight（体例、摘要字数、在线系统）
+8. `nbr-submission` — 投稿前 preflight（体例、篇幅与关键词、在线系统）
 9. `nbr-rebuttal` — 外审后
 
 ## 阶段闸门与产出物
@@ -83,7 +83,7 @@ description: Use when deciding which nbr-* sub-skill to invoke next, or when seq
 
 ## 与本仓库其它期刊包的差异（改投判断）
 
-- 数理模型 + 定理/算法/最优化 → **管理科学学报**（journal-of-management-sciences-china）
+- 数理模型 + 定理/算法/最优化 → **管理科学学报**（journal-of-management-sciences-in-china）
 - 宏观政策实证 + 政策评估/政策含义 → **管理世界** / 中国工业经济
 - 公司治理偏资本市场/财务实证 → **会计研究**（accounting-research）/ **金融研究**（journal-of-financial-research）
 - NBR 要的是**管理理论建构 + 测量规范 + 情境化**，方法服务理论

@@ -27,7 +27,7 @@ proven it themselves.
 - Referees verify proofs, not just plausibility. A single genuine gap can sink the paper —
   this is a different failure mode from applied siblings (AER / QJE / JPE / REStud) where a
   shaky empirical narrative is the usual killer.
-- The **acceptance rate is low (~6–9%)**; outright first-round acceptance is rare and
+- The **acceptance rate is low (~5–9%, this pack's estimate from the counts in the Editors' Report, which gives no rate)**; outright first-round acceptance is rare and
   **R&R is the common positive outcome**, typically followed by **conditional acceptance**
   (at which point final files go to the ES **Data Editor** for a reproducibility check).
 - Review times are long and there are typically **multiple rounds** of demanding revision.
@@ -55,20 +55,23 @@ Attack your own manuscript in the order a referee will:
    credibility problem the **ES Data Editor** will surface at conditional acceptance — and
    that includes **Monte Carlo / simulation** code, which is in-scope under the ES policy
    (see `ecta-replication-package`).
-7. **Is this Econometrica-fit at all?** The eligibility/co-editor screen returns "pure
-   applied work with no methodological or identification innovation." If the contribution is
-   an off-the-shelf causal estimate, expect a fast desk rejection (see `ecta-topic-selection`).
+7. **Is this Econometrica-fit at all?** The official scope includes applied and
+   empirical work, but if the contribution is only an off-the-shelf causal estimate, a summary
+   rejection is a real risk in this pack's judgment (see `ecta-topic-selection`).
 
 ## Presentation choices that help
 
 - Put the **hard step of the proof in full** where a referee can find it; do not hide it.
 - A short **"Discussion of Assumptions"** subsection naming what each buys and what relaxing it
   would cost defuses the "why this assumption?" line of attack.
-- The **Supplemental Material** with extra results, robustness, and the long proofs lets the
-  body stay within 45 pages and clean while pre-empting "what about X?"
+- The **Supplemental Material** (≤25 pages) with extra results, robustness, and proofs of secondary
+  results lets the paper stay within 45 pages and clean while pre-empting "what about X?" The paper
+  with its in-paper appendices must be self-contained without it.
 - Acknowledge limitations explicitly; a referee who finds an unstated limitation distrusts the rest.
 
 ## Suggested vs. excluded referees
+
+The official instructions do not ask for referee names; this applies if the portal or Editor does.
 
 - Suggest referees who know the method and have no conflict (no recent coauthorship, advisor /
   advisee, same department). Suggesting people who cannot fairly evaluate the work helps no one.
@@ -84,7 +87,7 @@ Attack your own manuscript in the order a referee will:
 - [ ] Obvious competing method addressed
 - [ ] Replication package reproduces from a clean checkout
 - [ ] Limitations stated honestly
-- [ ] Referee suggestions are qualified and conflict-free
+- [ ] Referee suggestions, if asked for, are qualified and conflict-free
 
 ## Anti-patterns
 

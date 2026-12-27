@@ -39,8 +39,10 @@ analysis-plan preregistration (replication: Level 1), reported in a Method subse
 3. **Analysis scripts** — code that reproduces every pooled estimate, moderator model, bias diagnostic,
    table, and figure.
 4. **Materials** — search strings/logs, screening records, and the PRISMA-flow inputs.
-5. Deposit to a **trusted repository** (OSF / institutional) with a **persistent identifier (DOI)**;
-   complete the journal's **data-availability statement**, explaining any restricted data.
+5. Deposit to a **trusted repository** (Zenodo / Figshare / Dataverse / institutional) with a **persistent identifier (DOI)**;
+   repository links in the masked manuscript must be anonymized (a DOI page names the depositor);
+   complete the journal's **data-availability statement**, explaining any restricted data. OSF Registries
+   still takes protocols, but no new OSF projects can be created since 2026-11-16; existing ones become read-only after 2027-02-19 (https://www.cos.io/osf-changes, read 2026-12-28).
 
 ## Anti-patterns
 

@@ -14,7 +14,7 @@ description: Use when positioning a game-theory manuscript against the existing 
 
 ## The GEB positioning bar
 
-GEB is a **specialist** journal, so its referees and Advisory Editors are game-theory experts who know the canonical results cold. Positioning here is sharper than at a general-economics journal: you are not explaining game theory to outsiders, you are convincing insiders that your theorem, mechanism, or experiment is **not implied by what they already know**. Because the chief editor routes your paper to an **anonymous Advisory Editor** (one of ~45) who selects referees, the people judging novelty are likely to include authors of the nearest prior work — position honestly and precisely.
+GEB is a **specialist** journal, so its referees and Advisory Editors are game-theory experts who know the canonical results cold. Positioning here is sharper than at a general-economics journal: you are not explaining game theory to outsiders, you are convincing insiders that your theorem, mechanism, or experiment is **not implied by what they already know**. Because the Editor in Charge consults **anonymous Advisory Editors** and referees (who fills these roles since November 2026 is 待核实; see geb-review-process), the people judging novelty are likely to include authors of the nearest prior work — position honestly and precisely.
 
 GEB also spans **economics, political science, biology, computer science, mathematics, and psychology**, so the "nearest neighbor" to your result may live in a CS/EC or biology literature, not only in economics. Search across those fields; a result already known in algorithmic game theory or evolutionary biology is not novel just because it is new to economics.
 

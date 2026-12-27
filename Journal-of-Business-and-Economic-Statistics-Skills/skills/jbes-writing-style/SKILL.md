@@ -30,7 +30,7 @@ JBES is read by both econometricians and applied economists/statisticians, so th
 - Open with the methodological contribution and its empirical relevance; do not bury the method behind generic motivation.
 - State theorems in words once before the formalism; define notation as you introduce it, not all at once.
 - Quantify the gains ("controls size where method X over-rejects by 12 points") rather than vague claims.
-- Check the abstract length and required style on the live JBES instructions page before filing.
+- Keep the abstract to 200 words, with no displayed equations and no references (ASA Style Guide, April 2025).
 
 ## Checklist
 
@@ -39,7 +39,7 @@ JBES is read by both econometricians and applied economists/statisticians, so th
 - [ ] Theorem statements are precise and self-contained; proofs in the appendix
 - [ ] Notation introduced incrementally, not dumped
 - [ ] Gains quantified against named incumbents
-- [ ] Abstract length / citation style checked on the live instructions page
+- [ ] Abstract at most 200 words; three to five key words; ASA author-date citations
 
 ## Anti-patterns
 
@@ -62,7 +62,7 @@ A hypothetical JBES paper proposes a regularized HAR forecaster for realized vol
 | "Application feels bolted on." | Weave the macro-finance use into the problem and evidence |
 
 Calibration anchor (hedged): JBES prose tolerates a precise theorem in the abstract *provided*
-empirical relevance sits beside it. Word limit and style are live T&F preflight items.
+empirical relevance sits beside it. The limit is 200 words, without displayed equations.
 
 ## Style execution pass for Journal of Business & Economic Statistics
 
@@ -70,7 +70,7 @@ Run this as a concrete capability pass. First lock the statistical estimand, ide
 
 - **Primary move:** Rewrite the opening and transitions so the venue-level claim, evidence object, and contribution are visible before technical detail; keep house-style limits tied to the source map.
 - **Decision ledger:** return `claim / evidence / blocker / next edit` rows so the next pass can patch the manuscript directly.
-- **Sibling comparison:** compare against Journal of Econometrics for theory-heavy methods, Econometric Theory for proof-first work, Quantitative Economics for economics-theory methods; if the neighboring outlet has the stronger audience claim, recommend re-routing before polishing.
+- **Sibling comparison:** compare against Journal of Econometrics for theory-heavy methods, Econometric Theory for proof-first work, Quantitative Economics for quantitative and computational economics; if the neighboring outlet has the stronger audience claim, recommend re-routing before polishing.
 - **Verification floor:** before submission-ready advice, re-open `resources/official-source-map.md` for volatile rules and name the one unresolved fact that could change the recommendation.
 
 ## Output format
@@ -80,6 +80,6 @@ Run this as a concrete capability pass. First lock the statistical estimand, ide
 【Intro arc】problem / gap / contribution / evidence / positioning present? [Y/N each]
 【Theorem clarity】precise + glossed + proofs in appendix? [Y/N]
 【Notation】introduced incrementally? [Y/N]
-【Style facts】abstract length + citation style verified live? [Y/N]
+【Style facts】abstract <=200 words + ASA author-date citations? [Y/N]
 【Next step】jbes-replication-and-data-policy
 ```

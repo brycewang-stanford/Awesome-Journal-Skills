@@ -8,24 +8,24 @@ description: Use when planning a EuroSys campaign end to end — choosing betwee
 Use this as the project plan around a EuroSys submission. The venue's calendar
 is its most distinctive constraint: one April conference fed by two
 submission gates roughly four months apart. Dates below are the EuroSys 2027
-cycle as re-verified on 2026-11-24 (`2027.eurosys.org/cfp.html`); re-pull the live
+cycle as re-verified on 2026-12-28 (`2027.eurosys.org/cfp.html`); re-pull the live
 CFP before committing the team to any of them.
 
 ## The 2027 board
 
-| Milestone | Date | Status on 2026-11-24 |
+| Milestone | Date | Status on 2026-12-28 |
 |---|---|---|
 | Spring abstracts / papers | May 7 / May 14, 2026 | Closed |
 | Spring reviews / responses / notification | July 29 / July 31 / August 21, 2026 | Done |
 | Spring artifacts / camera-ready | August 31 / September 25, 2026 | Done |
 | Fall abstracts / papers | September 17 / 24, 2026 | Closed |
-| Fall reviews / responses due | January 6 / January 8, 2027 | ~6 weeks away |
+| Fall reviews / responses due | January 6 / January 8, 2027 | Next step |
 | Fall notification | January 29, 2027 | — |
-| Fall artifacts / camera-ready | February 8 (to be confirmed) / March 5, 2027 | — |
-| Conference, Rabat, Morocco | April 2027 (official page: April 19—22 and "April 19 to 23"; end date 待核实) | — |
+| Fall artifacts / camera-ready | February 8 (set on the artifact page; the CFP still says "to be confirmed") / March 5, 2027 | — |
+| Conference, Rabat, Morocco | April 19–22, 2027 (workshops April 19) | — |
 
 So a team starting today has no open EuroSys 2027 gate: the next target is the
-**EuroSys 2028 spring round**, whose call was not published on 2026-11-24 (the 2028
+**EuroSys 2028 spring round**, whose call was not published on 2026-12-28 (the 2028
 site did not serve a page). A team with a fall submission under review is in the
 quiet zone — pre-draft the two-day response, and use the rest for artifact
 preparation and boundary experiments, both of which pay off regardless of the
@@ -85,7 +85,8 @@ notification is ~14 weeks). Teams that treat them as vacations pay later:
   review only under a substantially different title and system name — decide the
   public name before anything goes out.
 - **Next-gate insurance:** keep the evaluation harness runnable; if the
-  outcome is a revision, the conditions arrive with a four-month fuse.
+  outcome is a revision, the next gate can be close (spring offers of August 21,
+  2026 pointed at a September 24 fall paper deadline).
 
 ## Coordination notes for multi-author teams
 

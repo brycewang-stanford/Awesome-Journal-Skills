@@ -23,7 +23,7 @@ description: Use when running the final pre-submission preflight for an IMF Econ
 - **File route:** Word is preferred. LaTeX authors upload the compiled **PDF (figures included) plus a zipped folder of the LaTeX source**; a PDF without its source is returned before review. The journal has no LaTeX template.
 - **Exhibits (Word route):** do not embed tables and figures in the text; give each its own file and mark the place with a call-out such as {{Table 2 here}}.
 - **References:** the journal's own Chicago-based format, author-year, with "and others" instead of "et al." for works with four or more authors.
-- **Data & code:** a **data-availability statement is due with the submission** (one sentence is enough, with a link if data or code already exist). After acceptance and before publication, authors of empirical, simulation or experimental papers publish data, code and a **Readme PDF** in a trusted open repository (preferred: Harvard Dataverse, Open ICPSR, Open Science Framework, Zenodo). Tell the Editor about proprietary data at submission; the code is still required (see `imfer-replication-package`).
+- **Data & code:** a **data-availability statement is due with the submission** (one sentence is enough, with a link if data or code already exist). After acceptance and before publication, authors of empirical, simulation or experimental papers publish data, code and a **Readme PDF** in a trusted open repository (preferred: Harvard Dataverse, Open ICPSR, Zenodo; the policy also names Open Science Framework, but OSF takes no new projects since 2026-11-16). Tell the Editor about proprietary data at submission; the code is still required (see `imfer-replication-package`).
 - **Conflicts of interest:** authors are asked to state them **upon submission**; the guidelines give no format, so keep the statement out of the blinded main file.
 - **Fees:** no submission fee. The journal page gives the publishing model as **Subscription** and lists no open-access charge; the accepted version may go in a repository after the embargo.
 - **Limits:** the guidelines state **no page, word or abstract-length limit** and ask for no keywords; the only word count is the 80-word biography.
@@ -53,7 +53,7 @@ description: Use when running the final pre-submission preflight for an IMF Econ
 - [ ] Not under review elsewhere; AI not listed as an author
 
 ### File-by-file upload map
-Editorial Manager expects the manuscript split across files; have them ready and correctly typed before you start the session, because the system will not let you finish without them.
+Editorial Manager expects the manuscript split across files; have them ready and correctly typed before you start the session.
 
 - **Main manuscript (anonymized):** abstract (italic) + JEL + body + references, no author traces. Word file preferred; on the LaTeX route, the compiled PDF with figures in it
 - **Tables and figures (Word route):** one file each, also free of author traces
@@ -61,7 +61,7 @@ Editorial Manager expects the manuscript split across files; have them ready and
 - **Title / author file (separate):** title, all authors, affiliations, corresponding-author contacts, ≤80-word bios, acknowledgments, grant numbers
 - **Supplementary / online appendix (separate):** secondary proofs, reserve robustness, extended tables
 - **Data-availability statement:** required with the submission; the package itself follows after acceptance (per `imfer-replication-package`)
-- **Cover letter:** the contribution in two sentences and the policy relevance; suggested/excluded referees if invited
+- **Cover letter (optional; the guidelines do not mention one):** the contribution in two sentences and the policy relevance; suggested/excluded referees only if the system asks
 
 ## Automated preflight (run this first)
 
@@ -98,7 +98,7 @@ it lists as *not checked* still needs the manual items below.
 
 ## The double-blind sweep (do this last)
 
-Anonymization is the most common IMFER desk-return trigger, and it is easy to half-do. Before upload, sweep the main file and every exhibit file for: author names and initials; institutional affiliations; acknowledgments and thanks; grant and IRB numbers; "as we showed in [our prior paper]" self-references; working-paper series footnotes that name the authors; and file metadata/properties that embed the author. Self-citations should read in the third person. The title page, full contacts, and ≤80-word bios live in the *separate* file the system asks for — never in the manuscript.
+The guidelines say main files containing author details "will be returned for correction", and anonymization is easy to half-do. Before upload, sweep the main file and every exhibit file for: author names and initials; institutional affiliations; acknowledgments and thanks; grant and IRB numbers; "as we showed in [our prior paper]" self-references; working-paper series footnotes that name the authors; and file metadata/properties that embed the author. Self-citations should read in the third person. The title page, full contacts, and ≤80-word bios live in the *separate* file the system asks for — never in the manuscript.
 
 ## Worked vignette (illustrative)
 

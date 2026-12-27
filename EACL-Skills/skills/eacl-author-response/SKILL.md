@@ -6,7 +6,7 @@ description: Use when drafting an EACL author response during the ACL Rolling Re
 # EACL Author Response
 
 Use this to work the ARR rebuttal window for a paper aimed at EACL. In ARR the response is
-addressed to reviewers **and** to the **action editor** who will synthesize a meta-review;
+addressed to reviewers **and** to the **action editor** (ARR now says area chair, AC) who will synthesize a meta-review;
 that meta-review, not any single score, is what EACL's area chairs read at commitment. Reopen
 the current ARR author guidelines before drafting. In the August 2026 cycle that fed EACL 2027,
 the response came in **two separate stages**: an author response (September 14-19, 2026) in which
@@ -37,13 +37,18 @@ reviewers finalised their reviews — so the first response must stand on its ow
 
 ## Drafting rules
 
-- Lead each reply with the **concrete change** ("We added X; see revised Table 2"), then the
+- Fit ARR's format (author guidelines, read 2026-12-28): one general response plus one response per
+  review, at most 5K characters each, **text only, no images and no external links** — breaking the
+  text-only or no-links rule is a desk-reject ground.
+- Lead each reply with the **concrete change** ("We ran X; the result is Y"), then the
   reasoning — reviewers skim.
+- New results are allowed only as minor add-ons that **directly answer a reviewer's question**;
+  unsolicited or substantially new results are not.
 - Do **not** introduce unsupported new claims or results you cannot show; a promise you cannot
   substantiate reads worse than an honest limitation.
 - Keep the tone factual and non-defensive; the action editor is reading for whether you engaged,
   not whether you "won."
-- Respect anonymity: no links that deanonymize, no "as we said in our NAACL paper."
+- Respect anonymity: no "as we said in our NAACL paper."
 
 ## Runnable-experiment discipline
 

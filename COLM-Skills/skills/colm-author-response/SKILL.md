@@ -58,6 +58,9 @@ moves nothing.
 - **Concede in the open.** A visible "R2 is right; we overclaimed X and have
   rescoped to Y" is the single most credibility-generating sentence a rebuttal can
   contain.
+- **Do not plan on uploading a revised PDF.** The 2026 CFP says changes to the paper are not
+  allowed while it is being reviewed ([CFP](https://colm.cc/Conferences/2026/CallForPapers),
+  read 2026-12-28). Put new numbers in the response and commit the edits for the camera-ready.
 - **Stay anonymous.** The discussion is inside double-blind: no lab names, no
   "in our previous paper," no links that resolve to you.
 - **Keep LLM-policy discipline** — if a response experiment used LLM-based

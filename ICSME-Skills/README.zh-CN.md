@@ -11,7 +11,7 @@ author-response rebuttal；直到完成 IEEE Xplore camera-ready 与获得 ROSE-
 官方依据首次核验于 **2026-07-09**（ICSME 2026），并于 **2026-11-23 复核**，改以已上线的
 **ICSME 2027** 页面为准：research-papers call、Important Dates、组委会、open-science policy，以及
 Journal-First / Registered Reports / Artifact Evaluation / Benchmark & Dataset track 页面，均直接
-抓取 `conf.researchr.org` 读取。完整记录（含所有 待核实 项）见
+抓取 `conf.researchr.org` 读取。完整记录（含每届需复查的项）见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 > 命名提醒：本会议 2013 年前称 **ICSM**，2014 年起加入 "and Evolution" 改称 **ICSME**。在 ICSME
@@ -31,9 +31,10 @@ Journal-First / Registered Reports / Artifact Evaluation / Benchmark & Dataset t
   reject。与 ESEC/FSE 的期刊式 revise-and-resubmit 不同，没有返修轮：证据必须在投稿时就完整。
 - **Early-decision 分流 + author-response rebuttal。** 回复期开始时，最强与最弱的论文已直接收到
   Accept 或 Reject；其余收到 "Response Recommended"，在单次 rebuttal 中回答 PC 的具体问题。
-- **EasyChair，先摘要后全文。** 通过 EasyChair 投稿，全文截止前约一周需完成摘要注册 —— 不是
+- **EasyChair，先摘要后全文。** Research track 通过 EasyChair 投稿，全文截止前约一周需完成摘要注册 —— 不是
   HotCRP、CMT 或 OpenReview。
-- **丰富的备选 track。** 强势的 **Journal-First（J1C2）** track 让 TSE/EMSE 论文在会上报告；
+- **丰富的备选 track。** 强势的 **Journal-First（J1C2）** track 让合作期刊（EMSE、JSEP、JSS、AUSEJ、
+  SCICO、IST；不含 TSE）的论文在会上报告；
   **Registered Reports**（与 EMSE 合作）先评审 protocol；新增 **Benchmark & Dataset Track** 接收数据
   与基准论文。**RENE**（复制与负结果）track 办到 2026 届，ICSME 2027 的 track 列表中已没有它；复制
   研究现投 research track（该 track 明确评估 replicability）。
@@ -46,10 +47,10 @@ Journal-First / Registered Reports / Artifact Evaluation / Benchmark & Dataset t
 
 | Skill | 作用 |
 | --- | --- |
-| [`icsme-topic-selection`](skills/icsme-topic-selection/SKILL.md) | 在 ICSME 与同类会议（ICSE、FSE、SANER、MSR、ICPC、SCAM、TSE/EMSE）之间选路，用 lifecycle 与 re-label 测试，并选定 ICSME track（research / journal-first / registered report / RENE / NIER / tool-demo / industry）。 |
+| [`icsme-topic-selection`](skills/icsme-topic-selection/SKILL.md) | 在 ICSME 与同类会议（ICSE、FSE、SANER、MSR、ICPC、SCAM、TSE/EMSE）之间选路，用 lifecycle 与 re-label 测试，并选定 ICSME track（research / journal-first / registered report / benchmark-dataset / NIER / tool-demo / industry）。 |
 | [`icsme-workflow`](skills/icsme-workflow/SKILL.md) | 从摘要截止日倒排单轮年度计划，经 early-decision 分流、author-response rebuttal、IEEE Xplore camera-ready 与 ROSE-Festival artifact。 |
 | [`icsme-writing-style`](skills/icsme-writing-style/SKILL.md) | 构建维护实证骨架：首页给出维护贡献、RQ 契约、会论证的 threats、10 页 IEEEtran 纪律。 |
-| [`icsme-related-work`](skills/icsme-related-work/SKILL.md) | 覆盖维护/演化文献 lane，写 delta-first 定位，为 RENE 界定复制框架，并保持自引匿名。 |
+| [`icsme-related-work`](skills/icsme-related-work/SKILL.md) | 覆盖维护/演化文献 lane，写 delta-first 定位，为 research track 界定复制框架，并保持自引匿名。 |
 | [`icsme-experiments`](skills/icsme-experiments/SKILL.md) | 让证据匹配论断形态：真实演化 subject、mining provenance、公平 baseline、SE 统计、survivorship 与变更历史混杂、防污染 LLM ablation。 |
 | [`icsme-reproducibility`](skills/icsme-reproducibility/SKILL.md) | 构建 open-science 证据：诚实的 data-availability 声明、钉死的 mining/LLM provenance、投稿时即完整的匿名可运行 artifact。 |
 | [`icsme-supplementary`](skills/icsme-supplementary/SKILL.md) | 按决策重要性划分 10 页正文与 artifact —— 决定录用的证据不得置于正文之外。 |
@@ -63,7 +64,7 @@ Journal-First / Registered Reports / Artifact Evaluation / Benchmark & Dataset t
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 十一个带 URL 与访问日期的来源；已核验 2026 事实；访问方式说明；明确的 待核实 清单。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 十七个带 URL 与访问日期的来源；已核验 2027 事实；访问方式说明；每届复查清单。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 官方入口与网关阻断时的交叉核对来源，以及作者端核查清单。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 五篇经存档核验的 ICSM/ICSME 论文，覆盖五种贡献形态（含 Most Influential Paper），附自检问题。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 虚构的依赖更新机器人研究，摘要与引言按 ICSME 弧线重写，before → after。 |
@@ -126,7 +127,7 @@ ICSME-Skills/
 - ICSME 2027 为**第 43 届**：加拿大多伦多（York University），**2027 年 9 月 7-11 日**，SCAM、VISSOFT
   论文共用 artifact track。research 摘要 2027-02-19、全文 2027-02-26、early decisions 2027-04-26、
   author response 2027-04-27 至 04-30、通知 2027-05-25、camera-ready 2027-06-25（均 AoE）；经
-  **EasyChair** 投稿（2026-11-23 时链接仍为 TBD）。General Co-Chairs：Gias Uddin、Song Wang；Program
+  **EasyChair** 投稿（2026-12-28 时链接仍为 TBD）。General Co-Chairs：Gias Uddin、Song Wang；Program
   Co-Chairs：Shiva Nejati、Lei Ma。
 - 上一届：ICSME 2026（第 42 届），意大利贝内文托，2026 年 9 月 14-18 日。
 - 格式：**IEEEtran 双栏**，正文含图与附录 **10 页 + 2** 页参考文献。评审：**double-anonymous**、
@@ -143,9 +144,9 @@ ICSME-Skills/
 
 1. **已核验 2027 事实** —— 带日期/篇幅并追溯到 source map 中的编号来源（如 10+2 篇幅、单轮
    early-decision 模型、ROSE 的 IEEE 徽章）。
-2. **转述事实** —— 仅经二手渲染读到并如实标注（如 research track 之外各 track 的确切截止日）。
-3. **核验期不可确定项** —— 明确标为 待核实（如 ICSME 2027 EasyChair 链接、Journal-First 与
-   Registered Reports 的 2027 截止日、注册费）。
+2. **转述事实** —— 仅经二手渲染读到并如实标注（如从 EasyChair CFP 镜像读到的 2026 届 desk-reject 说明）。
+3. **尚未发布的项** —— 列入 source map 的复查清单（如 ICSME 2027 EasyChair 链接、Benchmark &
+   Dataset 截止日、注册费）。官方来源无法确认的项标为 待核实。
 
 若任何陈述以第 1 类口吻呈现第 2/3 类内容，视为 bug，对照官方页面修正。
 

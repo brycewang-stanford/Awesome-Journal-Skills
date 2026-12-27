@@ -59,10 +59,12 @@ ICSME runs one annual research round; the author-response rebuttal is the *only*
 and there is no Major Revision to fall back on. Planning consequences:
 
 - **A rejected paper waits a full year** at ICSME. Before idling, check whether a sibling
-  (SANER, ICSE, FSE) has a nearer deadline, or whether the work is better routed to TSE/EMSE and
-  returned later via the **Journal-First** track.
+  (SANER, ICSE, FSE) has a nearer deadline, or whether the work is better routed to a journal.
+  A paper in a partner journal (2027: EMSE, JSEP, JSS, AUSEJ, SCICO, IST; not TSE) can return
+  via the **Journal-First** track.
 - **A not-yet-finished study** may fit **Registered Reports** (protocol reviewed first) rather than
-  being rushed into the research track and rejected on thin evidence.
+  being rushed into the research track and rejected on thin evidence (2027: submission 28 Apr;
+  only confirmatory studies are considered for In-Principle Acceptance).
 - **A replication or negative result** had a dedicated home in **RENE** through 2026, but RENE is
   not in the ICSME 2027 track list. In 2027 submit it to the research track, which evaluates
   replicability explicitly, framed as a replication rather than a novelty claim — or pre-register it

@@ -26,7 +26,7 @@ A topic that is mature + important but **already well-synthesized** does not nee
 
 ## Scoping the topic to the volume
 
-ARPsych articles have a **length assigned in the invitation letter** (检索于 2026-06；以官网为准) — typically a focused subfield, not an entire domain. Calibrate scope so the review is:
+ARPsych articles have a **length assigned in the invitation letter** (检索于 2026-12-27；以官网为准) — typically a focused subfield, not an entire domain. Calibrate scope so the review is:
 
 - **Comprehensive within its frame** — a reader trusts it covers the relevant work (see `arpsych-comprehensiveness-and-balance`)
 - **Bounded** — "X across the lifespan" or "the mechanisms of X", not "everything about X"

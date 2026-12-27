@@ -50,7 +50,8 @@ Run the battery, don't just enumerate it. Full map:
   exact `suggest_function` for each.
 - **Exhibits:** `etable` / `did_summary_to_latex` from the handle — no retyped numbers.
 
-Keep the decisive checks in the body and the exhaustive battery in the appendix. See the
+Keep the decisive checks in the body and the longer battery in an appendix, which
+also counts toward the MISQ page limit. See the
 executed chain in the [JF execution walkthrough](../../../Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md).
 ## Checklist
 

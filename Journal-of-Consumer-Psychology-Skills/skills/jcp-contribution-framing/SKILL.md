@@ -15,7 +15,7 @@ description: Use when sharpening the one-sentence contribution of a Journal of C
 
 ## The JCP contribution is a process claim
 
-A JCP contribution sentence has a specific shape: **"We show that [antecedent] shapes [consumer outcome] because it [changes psychological state M], which means [implication / new boundary / overturned belief]."** The "because" clause is the contribution. If your sentence stops at the comma after the outcome, you have an effect, and an effect alone is a reject. The framing job is to make the *mechanism* the headline and the effect merely the vehicle that reveals it.
+A JCP contribution sentence has a specific shape: **"We show that [antecedent] shapes [consumer outcome] because it [changes psychological state M], which means [implication / new boundary / overturned belief]."** The "because" clause is the contribution. If your sentence stops at the comma after the outcome, you have an effect, and an effect alone rarely carries a full Research Article. (A **Research Report** may lead with a novel empirical finding: the guidelines ask for a preliminary explanation and say inconclusive process evidence is not in itself a reason to reject.) The framing job is to make the *mechanism* the headline and the effect merely the vehicle that reveals it.
 
 The second JCP requirement is **theoretical surprise or correction**: the process should change what a knowledgeable reader expected — a non-obvious mediator, a reversal under a predicted condition, a reconciliation of conflicting accounts. "Confirms intuition" is not a JCP contribution; "explains why the intuitive account is wrong" is.
 

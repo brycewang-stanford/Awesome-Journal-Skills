@@ -20,9 +20,10 @@ under-anonymized main document.
 
 - **Owner / publisher:** American Society of Criminology (ASC) / Wiley through 2026, Taylor & Francis from
   January 2027 (https://www.tandfonline.com/journals/ucrm20).
-- **Portal:** Wiley's guidelines still point to Research Exchange (https://authors.wiley.com/journal/CRIM). ASC's
-  editor call said new submissions would pass to the new editors in fall 2026, and no Taylor & Francis portal
-  link could be read on 2026-12-27. Follow the link on the ASC journal page or ask the editorial office. 待核实.
+- **Portal:** 待核实; ask the editorial office before uploading. Wiley's guidelines point to Research Exchange
+  (https://authors.wiley.com/journal/CRIM), while the ASC journal page (archive copy of 2026-11-21) links to
+  ScholarOne (https://mc.manuscriptcentral.com/criminology). ASC's editor call said new submissions would pass to the new
+  editors in fall 2026, and no Taylor & Francis portal link could be read on 2026-12-27.
 - **Review model / files:** **double anonymized**; prepare a separate **title page** and **anonymized
   main document**.
 - **Style:** **a form of APA**; fall back to **APA (6th ed.)** for anything unspecified; author-date,
@@ -41,7 +42,8 @@ under-anonymized main document.
 - **Fees / OA:** Wiley ACT lists **Hybrid Open Access** and an optional **APC of $3,750**; do not treat
   that APC as a submission fee, and do not budget it for a paper published by Taylor & Francis.
 - **Preprints:** Wiley ACT lists *Criminology* as **Does Not Accept Preprints** (still so in the December 2026
-  file). The Taylor & Francis rule is not known; ask before posting.
+  file). Taylor & Francis allows preprints by default, but its rule for this journal could
+  not be read; ask before posting.
 
 ## Preflight checklist
 

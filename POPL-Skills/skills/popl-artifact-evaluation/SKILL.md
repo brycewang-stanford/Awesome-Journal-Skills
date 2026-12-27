@@ -39,7 +39,7 @@ Print the axiom footprint of every top-level theorem and disclose it in the READ
 coqchk -silent -o MyDev.Main
 echo "Print Assumptions main_soundness." | coqtop -l theories/Main.v
 # Lean 4: elaborate and show axioms
-lake build && echo '#print axioms Main.soundness' >> Scratch.lean
+lake build && printf 'import Main\n#print axioms Main.soundness\n' > Scratch.lean && lake env lean Scratch.lean
 # Agda: flag unfinished holes and postulates
 grep -rn "postulate" src/ ; agda --safe src/Everything.agda
 ```

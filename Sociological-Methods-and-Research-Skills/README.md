@@ -33,7 +33,7 @@ pages, ScholarOne submission with a **required cover letter**, ASA + DataCite ci
 abstract with no parenthetical citations, double-anonymized review, the Open Science Policy (anonymized
 code and materials **at submission**, preregistration statement), and the generative-AI disclosure rule. See
 [`resources/official-source-map.md`](resources/official-source-map.md) for exact source mapping and
-unresolved **待核实** items.
+unresolved **需复核** items.
 
 ---
 
@@ -47,7 +47,7 @@ and from its methods siblings:
 | Scope             | **Develop / evaluate / critically assess** a method                              | A routine application with no method payoff is a poor fit; qualitative and survey methodology are in scope|
 | The "result"      | The **method**, not the substantive finding                                      | Strip the dataset and a methods takeaway must remain                 |
 | Evidence          | **Properties + Monte Carlo + real-data illustration**                            | Each property needs a finite-sample check; the simulation needs real competitors |
-| Software          | **Released, reproducible** package expected                                       | A method with no usable code is one no one adopts                    |
+| Software          | **Code and materials required** by the Open Science Policy; a documented, released package is this pack's advice | A method with no usable code is one no one adopts                    |
 | Publisher / owner | **SAGE**                                                                          | Submitted via **ScholarOne Manuscripts**                            |
 | Review model      | **Double-anonymized**                                                             | Anonymize the manuscript, exhibits, code, and metadata              |
 | Abstract          | **≤150 words, no parenthetical citations**                                        | Neither "(Smith 2015)" **nor "Smith (2015)"** is allowed; "In their 2015 article, Smith et al. found…" is|
@@ -58,13 +58,13 @@ and from its methods siblings:
 | Disclosure        | **Generative-AI use** declared in the back matter                                 | None needed if no AI tool was used                                  |
 
 Volatile specifics (current editor and term, OA charge, exact policy wording) change — items not
-directly confirmed are marked **待核实** in
+directly confirmed are marked **需复核** in
 [`resources/official-source-map.md`](resources/official-source-map.md). **Verify on the official SAGE
 page.**
 
 ### Distinct from its methods siblings
 
-- **Sociological Methodology** (the **ASA annual**, also SAGE) — different editorial model and cadence;
+- **Sociological Methodology** (the **ASA** methods journal, also SAGE) — different editorial model and cadence;
   do not conflate it with SMR.
 - **Psychological Methods** (APA) — psychology-facing measurement/statistics audience.
 - **Political Analysis** — political-science methods. SMR is a **SAGE social-science-methodology**
@@ -143,7 +143,7 @@ hard gate is **fit**: a method contribution, not an application.
 | `smr-derivation-and-properties`      | Assumptions, identification, bias/consistency/efficiency, analytical properties |
 | `smr-simulation-studies`             | Monte Carlo DGPs, competing methods, metrics, where the method wins/breaks      |
 | `smr-empirical-illustration`         | A real-data demonstration that the method changes a substantive conclusion      |
-| `smr-tables-figures`                 | Self-contained simulation grids and method-comparison exhibits in ASA style     |
+| `smr-tables-figures`                 | Self-contained simulation grids and method-comparison exhibits; SMR title and note placement |
 | `smr-writing-style`                  | Methods-paper arc; ASA style; ≤150-word abstract, no parenthetical citations     |
 | `smr-software-and-reproducibility`   | Released package + reproducible scripts + the data-and-code availability statement |
 | `smr-submission`                     | ScholarOne preflight (anonymization, ASA, abstract, availability, AI disclosure) |
@@ -153,7 +153,7 @@ hard gate is **fit**: a method contribution, not an application.
 
 - [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) — before→after rewrite of a methods-paper introduction in SMR house style (fictional, clearly labeled)
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) — real, **Crossref-verified** SMR papers by method family, with a sibling-journal guard
-- [`resources/official-source-map.md`](resources/official-source-map.md) — official SAGE URLs behind every fact, with 待核实 markers on unverified items
+- [`resources/official-source-map.md`](resources/official-source-map.md) — official SAGE URLs behind every fact, with 需复核 markers on unverified items
 - [`resources/external_tools.md`](resources/external_tools.md) — discipline data sources, software ecosystems (R/Stata/Python/Mplus), ASA/DataCite, and reproducibility deposit
 
 This is a **methods journal** pack: it does **not** vendor the venue-neutral applied causal-inference
@@ -166,10 +166,10 @@ only as **background** for stress-testing the empirical illustration.
 
 ## Differences vs. sibling methods journals
 
-| Dimension          | SMR (this pack)                                | Sociological Methodology (ASA annual) | Psychological Methods (APA) | Political Analysis |
+| Dimension          | SMR (this pack)                                | Sociological Methodology (ASA) | Psychological Methods (APA) | Political Analysis |
 |--------------------|-----------------------------------------------|---------------------------------------|-----------------------------|--------------------|
 | Owner / publisher  | **SAGE**                                       | ASA / SAGE                            | APA                         | Cambridge / SPM    |
-| Cadence            | Quarterly print edition, articles OnlineFirst  | **Annual volume**                     | Journal                     | Journal            |
+| Cadence            | Quarterly print edition, articles OnlineFirst  | Two issues a year                    | Journal                     | Journal            |
 | Core audience      | Sociology + social-science methodologists      | Sociology methodologists              | Psychology methodologists   | Political-science methodologists |
 | Typical paper      | Estimator/diagnostic + sim + illustration + code | Often longer/programmatic methods     | Measurement/statistics for psych | Poli-sci methods |
 | Citation style     | **ASA** (+ DataCite)                            | ASA                                   | APA                         | venue style        |
@@ -182,7 +182,7 @@ Confirm any cross-journal claim before relying on it; editorial models change.
 
 - It does not write a submittable manuscript for you
 - It does not simulate any specific editor's or reviewer's taste
-- It does not assert volatile metadata (current editor and term, OA charge, exact policy wording) — verify on the official SAGE page; unverified items are marked 待核实
+- It does not assert volatile metadata (current editor and term, OA charge, exact policy wording) — verify on the official SAGE page; unverified items are marked 需复核
 - It does not decide whether your method is a genuine contribution — that is the researcher's call (the `smr-topic-selection` gate helps you self-assess)
 
 ---

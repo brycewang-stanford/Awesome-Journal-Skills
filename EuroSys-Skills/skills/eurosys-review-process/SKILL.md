@@ -1,6 +1,6 @@
 ---
 name: eurosys-review-process
-description: Use when reasoning about how EuroSys decides papers — the two independent yearly rounds feeding one April conference, HotCRP double-blind reviewing, the accept/revise/reject outcome triple, the same-season resubmission ban after rejection, and community structures like the Shadow PC that shape who reviews.
+description: Use when reasoning about how EuroSys decides papers — the two independent yearly rounds feeding one April conference, HotCRP double-blind reviewing, the accept/revise/reject outcome triple, the ban on resubmitting to the next cycle after rejection, and community structures like the Shadow PC that shape who reviews.
 ---
 
 # EuroSys Review Process

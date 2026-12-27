@@ -1,6 +1,6 @@
 ---
 name: agsy-review-process
-description: Use to understand how Agricultural Systems (AgSy) evaluates a manuscript — single-anonymized peer review with a minimum of two reviewers and an editor decision, desk screening for fit and systems content, what reviewers weigh, and the rapid-review track for Perspectives. Sets expectations and shapes the paper to survive review; it does not contact editors.
+description: Use when you need to understand how Agricultural Systems (AgSy) evaluates a manuscript — single-anonymized peer review with a minimum of two reviewers and an editor decision, desk screening for fit and systems content, what reviewers weigh, and the rapid-review track for Perspectives. Sets expectations and shapes the paper to survive review; it does not contact editors.
 ---
 
 # Review Process (agsy-review-process)
@@ -30,8 +30,7 @@ real upload because review wording and submission links can change.
    independent assessment of scientific quality.
 4. **Decision.** Accept / minor or major revision / reject — taken by the **journal's editors**.
 5. **Perspective rapid review.** **Perspective** articles undergo a **rapid** review process for a short
-   submission-to-publication time; authors should consult editors before submitting a Perspective where
-   the Guide requires it.
+   submission-to-publication time; authors should consult the editors before submitting a Perspective.
 
 ## What systems reviewers weigh
 

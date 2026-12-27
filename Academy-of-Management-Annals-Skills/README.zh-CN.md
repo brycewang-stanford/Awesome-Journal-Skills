@@ -4,7 +4,7 @@
 
 [English](README.md) | 简体中文
 
-面向 **Academy of Management Annals（Annals）** 投稿的 12 个 agent skills。本包围绕 commissioned and high-level reviews that synthesize management and organization research 设计，帮助稿件区别于 Academy of Management Review, Journal of Management, Journal of Management Studies, and Annual Review outlets，并强调 field-defining synthesis that reorganizes theory rather than merely cataloging papers。
+面向 **Academy of Management Annals（Annals）** 投稿的 12 个 agent skills。本包围绕 proposal-gated, integrative reviews that synthesize management and organization research 设计，帮助稿件区别于 Academy of Management Review, Journal of Management, Journal of Management Studies, and Annual Review outlets，并强调 field-defining synthesis that reorganizes theory rather than merely cataloging papers。
 
 **官方依据核验日期：2026-06**（投稿前需复核易变细节）：见 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
@@ -14,7 +14,7 @@
 
 | Annals 约束 | 对稿件的要求 |
 |-------------------|--------------|
-| 范围 | 主张必须服务于 commissioned and high-level reviews that synthesize management and organization research |
+| 范围 | 主张必须服务于 proposal-gated, integrative reviews that synthesize management and organization research |
 | 同门边界 | 说明为什么不是 Academy of Management Review, Journal of Management, Journal of Management Studies, and Annual Review outlets |
 | 证据标准 | 设计、模型、综述或质性证据必须匹配 field-defining synthesis that reorganizes theory rather than merely cataloging papers |
 | 来源纪律 | 当前流程事实必须有来源，或明确标记 待核实 |

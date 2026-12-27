@@ -72,5 +72,5 @@ An author who has spent a career arguing that a policy *works* writes the JEP sy
 【Author stake】disclosed if relevant? [Y/N]
 【Uncertainty stated】open questions flagged? [Y/N]
 【Advocacy check】reads as synthesis, not op-ed? [Y/N]
-【Next step】jep-editor-strategy
+【Next step】jep-writing-style
 ```

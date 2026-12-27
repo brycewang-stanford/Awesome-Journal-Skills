@@ -1,6 +1,6 @@
 ---
 name: cell-data
-description: Use to build Cell's data and code deposition plan and the Data and Code Availability statement that lives inside STAR Methods Resource Availability — approved repositories, accessions/DOIs at submission, and Cell's three-bullet availability format with Mendeley Data as Elsevier's default.
+description: Use when building Cell's data and code deposition plan and the Data and Code Availability statement that lives in the main-text Resource Availability section — approved repositories, accessions/DOIs at submission, and Cell's three-bullet availability format with Mendeley Data as Elsevier's default.
 ---
 
 # Data & Code Availability (cell-data)
@@ -10,11 +10,11 @@ description: Use to build Cell's data and code deposition plan and the Data and 
 - There is no Data and Code Availability statement, or it says "available on request."
 - Sequences/structures/proteomics/datasets are not deposited or lack accessions.
 - Custom analysis code is not in a public, archived repository.
-- You need to draft the three-bullet statement for STAR Methods Resource Availability.
+- You need to draft the three-bullet statement for the Resource Availability section.
 
 ## Where the statement lives
 
-Cell's **Data and Code Availability** statement is a required subsection of **Resource Availability** inside **STAR Methods** (see `cell-star-methods`) — not a free-floating paragraph. Datasets deposited for *this paper* must also appear in the **Key Resources Table** under "Deposited Data."
+Cell's **Data and Code Availability** statement is a required subsection of **Resource Availability**, a main-text section placed after the Discussion (see `cell-star-methods`) — not a free-floating paragraph and, in the current file requirements, no longer part of STAR Methods. Datasets deposited for *this paper* must also appear in the **Key Resources Table** under "Deposited Data."
 
 ## Deposit in approved repositories (with accession/DOI)
 
@@ -59,7 +59,7 @@ Each of the three bullets must be addressed even if the answer is "this paper do
 ## Materials & ethics cross-links
 
 - Unique materials sharing belongs in **Materials Availability** (`cell-star-methods`); use Addgene/MTA and state how.
-- Ethics approvals (IRB/IACUC, consent, permits) belong in **Experimental Model and Subject Details**.
+- Ethics approvals (IRB/IACUC, consent, permits) belong in **Experimental Model and Study Participant Details**.
 - Identify key reagents with **RRIDs** in the Key Resources Table.
 
 ## Output format

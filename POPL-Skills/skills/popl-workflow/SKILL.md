@@ -10,7 +10,7 @@ early October, revise and package artifacts in the fall, present in January**. F
 POPL 2027 (verified 2026-12-27): deadline July 9, 2026 AoE; author response September
 7-10; notification October 5; revision due October 26; final acceptance November 9;
 camera-ready November 30, 2026; symposium January 10-16, 2027, Mexico City. POPL 2028's
-calendar is unpublished (待核实). There is no abstract deadline and
+calendar is unpublished (checked 2026-12-28). There is no abstract deadline and
 no second call. POPL is a conference — no editor-in-chief, and the call mentions no submission fee; the
 chairs rotate per edition (2027: General Chair Armando Solar-Lezama, Program Chair Sharon
 Shoham). Publication is open access: free at ACM Open institutions, otherwise a $500 or $750

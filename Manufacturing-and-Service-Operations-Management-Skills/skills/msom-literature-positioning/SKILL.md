@@ -18,7 +18,7 @@ M&SOM positions itself as the **premier journal for the operations management re
 
 ## Let the citations point to a Department
 
-The literature you engage should make your **target Department** obvious to an editor — Manufacturing & Supply Chain Operations; Services, Platforms & Revenue Management; Environment, Health & Society; Operational Innovation; Analytics in OM; or the Practice Platform. Scattering across departments signals an unfocused contribution. Cite the foundational results your model or estimation builds on (the policy structures, the contracting benchmarks, the identification strategies) so reviewers see you stand on the right shoulders.
+The literature you engage should make your **target Department** obvious to an editor — AI in Operations; Analytics in Operations; Environment, Health & Society; Manufacturing & Supply Chain Management; Operational Innovation; or Services, Platforms & Revenue Management. Scattering across departments signals an unfocused contribution. Cite the foundational results your model or estimation builds on (the policy structures, the contracting benchmarks, the identification strategies) so reviewers see you stand on the right shoulders.
 
 ## Distinguish from close antecedents on the operational lever
 

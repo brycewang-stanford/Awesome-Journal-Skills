@@ -50,11 +50,11 @@ Sibling boundary (American Journal of Health Economics, Journal of Public Econom
 
 ## Unverified / volatile items
 
-- **Highlights:** the 2023 Guide made them mandatory (3 to 5 bullets, 85 characters each). The current rule could not be read: **待核实**.
-- **JEL codes:** the 2023 Guide asked for up to 6. Current rule could not be read: **待核实**.
-- **Length advice:** the 2023 Guide advised 8,000 words of body text and 10 exhibits. Current pages say papers of any length; whether the Guide keeps the advice is **待核实**.
+- **Highlights:** the 2023 Guide made them mandatory (3 to 5 bullets, 85 characters each). The current rule could not be read: **待核实** (tried 2026-12-27: six searches restricted to sciencedirect.com and elsevier.com; live page HTTP 403; no archive copy newer than 2023-12).
+- **JEL codes:** the 2023 Guide asked for up to 6. Current rule could not be read: **待核实** (same attempts).
+- **Length advice:** the 2023 Guide advised 8,000 words of body text and 10 exhibits. Current pages say papers of any length; the current Guide text read repeats "papers of any length" and showed no word figure, but its article-length section was not reached: **待核实**.
 - **Submission fee:** none is mentioned in the pages read; the live Guide could not be opened to confirm.
-- **Significance stars:** no JHE rule found.
+- **Significance stars:** neither the full [2023 Guide](https://web.archive.org/web/20231230132253/https://www.sciencedirect.com/journal/journal-of-health-economics/publish/guide-for-authors) nor the current Guide's tables section (search rendering, 2026-12-27) states a rule.
 - Exemplar articles must be verified in the official archive or DOI page before being cited as real examples.
 
 ## Machine-readable submission rules

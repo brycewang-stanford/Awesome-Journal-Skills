@@ -61,10 +61,10 @@ Re-run the **data-and-code package** so it regenerates **all** revised tables an
 【Response letter】per-point, change-anchored draft status
 【Conflicts reconciled】editor's steer followed where ...
 【Data-and-code】package regenerates revised exhibits? updated?
-【Next step】resubmit via Research Exchange (jar-submission for preflight)
+【Next step】resubmit in the system the decision letter names (jar-submission for preflight)
 ```
 
 ## Resources
 
-- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — official JAR/Chicago Booth/Wiley URLs (accessed 2026-06-01)
+- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — official JAR/Chicago Booth/Wiley URLs (access dates in the map)
 - [`../../resources/external_tools.md`](../../resources/external_tools.md) — analysis and reproducibility tooling for revision work

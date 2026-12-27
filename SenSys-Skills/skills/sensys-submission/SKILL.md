@@ -74,11 +74,11 @@ topic tags steer the paper toward the sensing / embedded / IoT / on-device-AI re
 bidding, so pick for reviewer fit rather than breadth; and the full author list is registered for
 conflict computation even while the PDF stays blind — a late author addition after assignment is a
 chairs-level problem. Declare conflicts exactly as the site defines them. Then clear the policy
-gates: no concurrent submission elsewhere; a stated delta for any overlapping workshop or poster;
-an ethical statement for research with human participants, worded generically ("approved by an
+gates: no concurrent submission elsewhere; an ethical statement for research with human participants, worded generically ("approved by an
 institutional review board", no institution named); and AI used to conduct the research described in
 the methods section, as the ACM authorship policy requires. AI help with writing needs no
-disclosure. arXiv preprints are allowed.
+disclosure. arXiv preprints are allowed. Stating the delta over your own overlapping workshop paper or
+poster is good practice; the 2027 CFP has no such rule.
 
 ## Run-of-show
 

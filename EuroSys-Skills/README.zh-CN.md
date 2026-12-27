@@ -11,7 +11,7 @@
 Organizing Committee 页，sysartifacts 上的 EuroSys 2027 artifact 页面，EuroSys 2026 主页，
 以及 eurosys.org 的分会与 Test-of-Time 页面。最初 2026-07-08 的核验（另含 ACM DL 的 EuroSys
 proceedings 与 dblp）因 `*.eurosys.org` 当时返回 HTTP 403，是通过搜索引擎渲染读取的；完整
-证据链与全部 待核实 条目见 [`resources/official-source-map.md`](resources/official-source-map.md)。
+证据链与官方尚未公布或未写明的条目（2026-12-28 复查）见 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## EuroSys 与兄弟会议的关键差异
 
@@ -21,13 +21,13 @@ proceedings 与 dblp）因 `*.eurosys.org` 当时返回 HTTP 403，是通过搜�
 - **两个评审轮次、一个四月会议。** 每届通过两轮独立投稿收稿（2027 届：spring 全文
   2026-05-14；fall 全文 2026-09-24），两批论文进入同一本 proceedings，同在 2027 年
   4 月 Rabat 报告。2027 两轮均已截稿；EuroSys 2028 的征稿尚未发布。
-- **简短的作者回复。** 每轮在审稿意见发布几天后开放可选回复（2027 fall：2027-01-06 发布
+- **简短的作者回复。** 每轮在审稿意见发布后有两天的可选回复窗口（2027 fall：2027-01-06 发布
   审稿意见、01-08 截止回复），只能更正事实错误、回答审稿人提问，不得加新实验，建议不超过
   500 词。
 - **三分支结果。** 每篇投稿的结局是 accept（经 PC shepherd 批准修改稿前均为暂定录用）、
   reject，或带具体问题清单的 **revise-and-resubmit**——在下一轮提交修订版，不保证录用。
 - **拒稿的代价是一年。** 某一轮被拒的论文，要到**下一届的同一轮**才能重投；仓促投稿
-  的真实成本是一季加一年。
+  的真实成本约为一年。
 - **12 页技术内容，参考文献不限页。** CFP 推荐 SIGPLAN 模板（LaTeX 即
   `acmart[sigplan,twocolumn,review,anonymous]`），正文限于 178 x 229 mm 版心、字号 ≥10pt；
   可另交补充材料文件；每位作者每轮最多 3 篇投稿。
@@ -49,7 +49,7 @@ proceedings 与 dblp）因 `*.eurosys.org` 当时返回 HTTP 403，是通过搜�
 | [`eurosys-related-work`](skills/eurosys-related-work/SKILL.md) | 扫全系统会议圈（含 dblp 上 2006 年以来的 EuroSys 自身文献），陈述技术性 delta，处理 workshop / arXiv / 往轮投稿的谱系。 |
 | [`eurosys-experiments`](skills/eurosys-experiments/SKILL.md) | 设计四层证据栈——end-to-end、分解、成本、边界——配合调优过的 baseline 与经得起 PC 默认怀疑的负载真实性。 |
 | [`eurosys-reproducibility`](skills/eurosys-reproducibility/SKILL.md) | 为每个报告数字维护 provenance ledger，控制运行间方差，写出同时满足双盲评审与 AEC 的 availability 声明。 |
-| [`eurosys-supplementary`](skills/eurosys-supplementary/SKILL.md) | 决定哪些内容离开 12 页正文——免费参考文献页、匿名 artifact 仓库、（若本轮允许的）附录——且不外移决定性证据。 |
+| [`eurosys-supplementary`](skills/eurosys-supplementary/SKILL.md) | 决定哪些内容离开 12 页正文——免费参考文献页、匿名 artifact 仓库、审稿人可不读的独立补充材料文件——且不外移决定性证据。 |
 | [`eurosys-artifact-evaluation`](skills/eurosys-artifact-evaluation/SKILL.md) | 选定 badge 组合，为陌生硬件上的评测者构建 artifact，铸造归档 DOI，以 Distinguished Artifact 奖（往届 Gilles Muller 奖）而非最低及格线为目标。 |
 | [`eurosys-submission`](skills/eurosys-submission/SKILL.md) | 上传前的 HotCRP 终审：abstract 与全文两道闸门、页数预算、模板模式、身份泄露清扫、一稿多投与重投禁令检查。 |
 | [`eurosys-review-process`](skills/eurosys-review-process/SKILL.md) | 建模两轮决策机器、三分支结果、重投禁令，以及真正能撬动系统类 PC 讨论的因素。 |
@@ -60,7 +60,7 @@ proceedings 与 dblp）因 `*.eurosys.org` 当时返回 HTTP 403，是通过搜�
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 十二个官方来源（URL + 核验日期）、已核验的 2027 周期事实、访问方式说明、显式 待核实 清单。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 十三个官方来源（URL + 核验日期）、已核验的 2027 周期事实、访问方式说明、未公布/未写明条目清单。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 官方在线入口，以及上传前必跑的五个作者侧检查 pass。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 从 Dryad（EuroSys '07）到 CacheBlend（EuroSys '25）的获奖级范文，各配定位要点与自检问题，另附系统领域经典论文的"防误归属"清单。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 一篇虚构 LSM compaction 论文的摘要与引言 before → after 重写，示范 EuroSys 叙事弧。 |
@@ -107,9 +107,9 @@ EuroSys-Skills/
 
 ## 2027 周期锚点事实（历史快照，非永久规则）
 
-- EuroSys 2027：**摩洛哥 Rabat，2027 年 4 月**（官网同时写有 4 月 19—22 日与 4 月 19 至 23 日，
-  结束日期 待核实）；EuroSys 2026 为第 21 届，英国爱丁堡，2026-04-27 至 04-30。EuroSys 2028：
-  2026-11-24 尚无征稿。
+- EuroSys 2027：**摩洛哥 Rabat，2027 年 4 月 19–22 日**（[官网](https://2027.eurosys.org/)，2026-12-28
+  读取；workshops 在 4 月 19 日）；EuroSys 2026 为第 21 届，英国爱丁堡，2026-04-27 至 04-30。EuroSys 2028：
+  2026-12-28 尚无征稿。
 - Spring 轮（已结束）：abstract **2026-05-07**、全文 **2026-05-14**，回复截止 07-31，通知
   **2026-08-21**，camera-ready **2026-09-25**。
 - Fall 轮（评审中）：abstract **2026-09-17**、全文 **2026-09-24**（AoE），审稿意见
@@ -124,8 +124,8 @@ EuroSys-Skills/
 
 ## 推荐路线
 
-1. **动笔之前**：先跑 `eurosys-topic-selection` 做实质门槛与路由判断——EuroSys 拒稿
-   附带一年同轮禁投，选错闸门的成本是真实的；再用 `eurosys-workflow` 锁定 spring 或
+1. **动笔之前**：先跑 `eurosys-topic-selection` 做实质门槛与路由判断——EuroSys 拒稿后
+   不得投紧接着的下一轮，最早一年后重返同一轮，选错闸门的成本是真实的；再用 `eurosys-workflow` 锁定 spring 或
    fall 目标并倒排计划。
 2. **搭系统、跑实验期间**：`eurosys-experiments` 的四层证据栈与
    `eurosys-reproducibility` 的 provenance ledger 越早装上越便宜；评测矩阵入库管理。
@@ -143,8 +143,8 @@ EuroSys-Skills/
 
 1. **已核验的周期事实**——能追溯到 source map 的编号来源（截稿、页数、结果政策）。
 2. **转述事实**——仅见于二手渲染并明确标注（录用数量）。
-3. **待核实条目**——一律写成待解决的问题而非事实（2027 结束日期、fall 轮 artifact 日期、
-   camera-ready 页数、EuroSys 2028 的一切信息）。
+3. **官方未公布或未写明的条目**——不写成事实（2027 camera-ready 页数、录用统计、
+   EuroSys 2028 的一切信息；2026-12-28 核查）。
 
 若发现任何 skill 把第 2、3 类当第 1 类陈述，请视为 bug，并对照官方页面修正。
 

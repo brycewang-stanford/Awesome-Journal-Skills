@@ -16,18 +16,20 @@ think to make.
 
 NAACL is not annual. The chapter historically stands down in years when the
 main ACL meeting is hosted in the Americas — there was no NAACL 2023 and no
-NAACL 2026 (ACL 2026 ran in San Diego, July 2-7, 2026). As of 2026-11-24 the
+NAACL 2026 (ACL 2026 ran in San Diego, July 2-7, 2026). As of 2026-12-27 the
 current edition is NAACL 2027 (San Francisco, June 1-5, 2027), fed by the ARR
 October 2026 cycle — submission October 12, 2026, NAACL commitment December
 23, 2026 (https://2027.naacl.org/calls/main_conference_papers/ and
-https://aclrollingreview.org/dates). That cycle is shared with COLING 2027,
-so the commitment form asks for a primary venue. Before polishing anything:
+https://aclrollingreview.org/dates). That
+commitment deadline has passed. The cycle was shared with COLING 2027, so the
+commitment form asked for a primary venue. Before polishing anything:
 
 ```text
 1. Open aclrollingreview.org/dates → does any listed cycle name NAACL?
 2. If yes  → that cycle's submission date is your real deadline.
-3. If no   → your reviewed paper can still wait in ARR and commit later,
-             or commit to a sibling venue (EMNLP/EACL/AACL) instead.
+3. If no   → your reviewed paper can still commit later, but only within 6
+             months of its meta-review release, or commit to a sibling
+             venue (EMNLP/EACL/AACL) instead.
 4. Record the answer with a date — this table changes without notice.
 ```
 
@@ -42,10 +44,10 @@ not schedule.
 | Gate | Passing condition | Cost of failure |
 |---|---|---|
 | Length | Long ≤ 8 content pages, short ≤ 4; references and the Limitations section sit outside the count | Rejected without review |
-| Template | Current *ACL style files, unaltered geometry | Treated as a length violation |
+| Template | Current *ACL style files, unaltered geometry | Rejected without review |
 | Limitations | A real Limitations section after the conclusion | Explicit desk-reject ground |
-| Anonymity | No names, affiliations, thank-yous, or de-anonymizing links anywhere in PDF or supplements | Rejected without review |
-| Checklist | Responsible NLP checklist filed and consistent with the PDF | Desk reject for misleading answers |
+| Anonymity | No names, affiliations, thank-yous, or de-anonymizing links anywhere in PDF or supplements; an Acknowledgements section may hold only a generative-AI disclosure ([ARR author checklist](https://aclrollingreview.org/authorchecklist)) | Rejected without review |
+| Checklist | Responsible NLP checklist filed (since October 2026 a separate form, due within 48h of the deadline) and consistent with the PDF | Desk reject for incorrect, incomplete, or misleading answers |
 | Resubmission link | Prior ARR ID plus a change summary if this work was reviewed before | Desk reject if omitted |
 
 Two subtleties worth spelling out for NAACL-bound work specifically. First,
@@ -53,17 +55,18 @@ papers on Indigenous or low-resource languages of the Americas often carry
 community acknowledgements and data-partnership credits — those must come out
 of the reviewed version and return only at camera-ready. Second, a preprint
 is allowed at any time under current ARR policy, but the form asks you to
-declare it; an inaccurate declaration is itself a desk-reject ground, and
-truthfully declaring "no preprint" buys borderline-case priority you forfeit
-by posting one mid-cycle.
+declare it. The binding "no non-anonymous preprint" option buys
+borderline-case priority; posting one before the meta-reviews are released
+then means desk rejection.
 
 ## Form fields that quietly decide your fate
 
 - **Preferred venue.** When a cycle feeds more than one conference, the form
-  asks where you intend to commit. Naming NAACL here routes your paper toward
-  the chapter's area-chair pool; it is a signal, not a contract.
-- **Reviewing obligations.** ARR expects author-side reviewing or nomination;
-  ignoring the field can block the submission outright.
+  asks where you intend to commit. The answer is non-binding and is used only
+  to help calculate acceptance rates (NAACL 2027 FAQ).
+- **Reviewing obligations.** Since October 2026 only submissions that nominate
+  a qualified service contributor are guaranteed review; the rest enter a
+  lottery, and those not selected are desk rejected.
 - **Languages studied.** Fill it precisely — a NAACL commitment later puts
   your paper before a community that reads "Spanish, Quechua, English" as
   substantive information, not metadata.
@@ -82,8 +85,8 @@ by posting one mid-cycle.
 A team studying code-switched Spanish-English dialogue planned in July 2026
 to submit "for NAACL," when the calendar check showed no cycle yet naming
 NAACL 2027. Their real options then: enter the next open cycle and let the
-reviewed package wait for a NAACL commitment window (reviews stay valid
-across cycles), target EMNLP/AACL via the May cycle instead, or hold for the
+reviewed package wait for a NAACL commitment window (reviews can be committed
+for 6 months after the meta-review), target EMNLP/AACL via the May cycle instead, or hold for the
 cycle NAACL 2027 would announce — which turned out to be the October 12,
 2026 cycle, with commitment on December 23, 2026 shared with COLING 2027.
 The audit's job is to force that decision explicitly rather than let a vague

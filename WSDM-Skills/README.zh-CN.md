@@ -23,10 +23,10 @@ SIGMOD、SIGWEB 四个 SIG 联合主办。本包围绕四个使 WSDM 策略不�
    录取 100+）。WSDM 2027 新增仅以 poster 展示的 **Findings** 层级，收录未达主会门槛
    但扎实的论文。
 
-官方依据核验日期：**2026-12-27**。已直接读取 WSDM 2027 官网（第 20 届，中国香港，
+官方依据核验日期：**2026-12-28**。已直接读取 WSDM 2027 官网（第 20 届，中国香港，
 2027-02-15 至 02-19）的长文、短文、demo、博士生论坛与 Industry Day 征稿、注册和组委会
 页面，以及 WSDM 2026 各征稿与 camera-ready 页（第 19 届，博伊西）和 WSDM 2025 CFP。
-ACM 自身的政策页面拒绝自动读取。具体核验方法、全部来源 URL 与所有 待核实 条目见 [`resources/official-source-map.md`](resources/official-source-map.md)。
+ACM 自身的政策页面拒绝自动读取，署名政策改读 Internet Archive 存档。具体核验方法、全部来源 URL 与每届须复查的条目见 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## 已核验锚点
 
@@ -45,8 +45,9 @@ ACM 自身的政策页面拒绝自动读取。具体核验方法、全部来源 
 | 录取率 | 2025：600+ 中录 100+（约 16-17%） | 每届 |
 | 出版 | ACM DL（WSDM '26 DOI 10.1145/3773966）；四 SIG 联合主办 | 相对稳定 |
 
-WSDM 2027 长文 camera-ready 日期（征稿页写 “TBD”）、ACM 的 AI 政策原文与 WSDM 2028
-日期尚不可得，在来源地图中标注 待核实，绝不臆测。
+截至 2026-12-28，WSDM 2027 长文 camera-ready 日期在征稿页仍为 “TBD”，WSDM 2028 日期尚未公布，
+须每届复查。ACM 署名政策（2026-05-14 更新）要求：用 AI 开展研究时须在方法部分详细说明；
+仅用 AI 辅助写作不再要求披露。
 
 ## Skills
 
@@ -101,7 +102,7 @@ WSDM 2027 长文 camera-ready 日期（征稿页写 “TBD”）、ACM 的 AI �
 ## Resources
 
 - [`resources/official-source-map.md`](resources/official-source-map.md)：全部
-  来源及访问日期、核验方法披露、已核验事实清单与 待核实 登记。
+  来源及访问日期、核验方法披露、已核验事实清单与每届须复查的条目。
 - [`resources/external_tools.md`](resources/external_tools.md)：官方站点、
   投稿平台说明、ACM DL/dblp 链接与逐届复查清单。
 - [`resources/exemplars/library.md`](resources/exemplars/library.md)：5 篇经
@@ -141,8 +142,8 @@ claude plugin install wsdm-skills
 
 - 本包提供 WSDM 投稿的策略、证据与写作建议，不是 CFP 本身；与当届官方说明
   冲突时，一律以官方为准。
-- 所有带日期的事实均为 2026-12-27 核验的"届次锚点"，不是规则；无法核验的
-  条目在来源地图中标注 待核实，绝不硬编码。
+- 所有带日期的事实均为 2026-12-28 核验的"届次锚点"，不是规则；官网尚未
+  公布的条目在来源地图中列为每届复查，绝不硬编码。
 - worked example 是刻意虚构的教学材料，范文库记录的是定位模式；两者都不含
   可直接粘入论文的语句。
 

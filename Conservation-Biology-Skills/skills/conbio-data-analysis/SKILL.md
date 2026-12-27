@@ -5,8 +5,8 @@ description: Use when executing and reporting the analysis for a Conservation Bi
 
 # Data Analysis (conbio-data-analysis)
 
-*Conservation Biology* reviewers are methodologically sophisticated, and the journal expects a
-**data-availability statement** with data and code deposited at acceptance (see
+*Conservation Biology* reviewers are methodologically sophisticated, and the journal requires a
+**data-availability statement** and encourages depositing data and code (see
 `conbio-reporting-and-data-policy`). Analyze as if your code will be re-run — because it may be. This
 skill covers execution and reporting norms; design decisions live in `conbio-study-design`.
 

@@ -26,7 +26,7 @@ So the lifecycle is not "design → run → estimate → defend." It is: **find 
 | A unifying theoretical / conceptual / metatheoretical argument | **Theoretical statement** | `ppsych-organizing-framework` is the engine |
 | Systematic evidence about the field's *practices* (replication, bias, methods) | **Meta-science / methodology** | `ppsych-transparency-and-reproducibility` early |
 | Special issue, adversarial collaboration, multilab effort | **Cooperative contribution** | **proposal required** → `ppsych-proposal-and-commissioning` |
-| Biography, book review, humor/opinion essay | **Miscellaneous** | **proposal required** → `ppsych-proposal-and-commissioning` |
+| Biography or autobiography, book review, humorous piece | **Miscellaneous** | **proposal required** → `ppsych-proposal-and-commissioning` |
 | Single empirical study, or a routine meta-analysis | **Out of scope** | → *Psychological Science* / a specialized review journal |
 
 > A positive editor reaction to a proposal is **not** an invitation; all manuscripts go through the same review (检索于 2026-06；以官网为准).

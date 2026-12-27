@@ -2,7 +2,8 @@
 
 Access date: 2026-07-09. WACV 2027 call, author guidelines, author kit, dates, reviewer and area
 chair guidelines, registration, venue and presentation pages, and the WACV 2026 author guide,
-**re-verified 2026-12-27** by direct fetch.
+read 2026-12-27 by direct fetch; the author guidelines, dates page and WACV 2026 author guide
+**re-verified 2026-12-28** the same way.
 
 This map records the official sources behind every WACV-specific fact in this pack. WACV
 policy is re-set by each edition's organizing and program chairs, and the venue runs a
@@ -11,7 +12,7 @@ submission-ready advice, reopen the current-cycle Call for Papers, Author Guidel
 Dates page, Reviewer Guidelines, and the two OpenReview groups (Round 1 and Round 2)
 for the year you are targeting.
 
-**Cycle status on 2026-12-27.** WACV 2027 (January 4-8, 2027, Hilton Orlando Lake Buena Vista -
+**Cycle status on 2026-12-28.** WACV 2027 (January 4-8, 2027, Hilton Orlando Lake Buena Vista -
 Disney Springs Area, Florida) is the latest published call; both rounds are decided and the
 camera-ready deadline has passed. https://wacv.thecvf.com/Conferences/2028 returned HTTP 404, so
 **no WACV 2028 date or rule is published**. The rules below are WACV 2027 rules unless labelled.
@@ -111,22 +112,29 @@ re-read. The OpenReview submission forms have expired and are not visible.
 - Supplement deadline: two days after the paper, not the same day (sources 1, 2). The Reviewer
   Guidelines still show one combined Round 2 date.
 - WACV 2027 dates and venue, supplement caps, LLM rule, registration and presentation duties were
-  待核实 and are settled above.
+  open and are settled above.
 
 ## Reported but not officially re-verified (treat as second-class)
 
 - Overall WACV acceptance rate across both rounds: secondary trackers cite roughly a
   30-45% band across cycles; only the WACV 2025 Round 1 breakdown (source 12) is
   first-party. Treat any single blended rate as reported.
-- WACV 2024 / 2025 best-paper and best-student-paper award designations beyond the
-  GeoDiffuser best-student-paper item (source 14, corroborated by a Brown CS news post);
-  the Re-Evaluating LiDAR Scene Flow award status is **reported, not award-confirmed**.
+- WACV 2024 / 2025 best-paper and best-student-paper award designations. GeoDiffuser's WACV 2025
+  Best Student Paper Award rests on a March 2025 news post of the first author's department
+  (https://cs.brown.edu/news/2025/03/, read 2026-12-28), not on a WACV page;
+  the Re-Evaluating LiDAR Scene Flow award status is **reported, not award-confirmed**
+  (tried 2026-12-28: the wacv2024.thecvf.com awards page did not answer, an archived copy of
+  that site's home page names no awards, and a web search found nothing official).
 
-## Not found / cycle-volatile (待核实 every cycle)
+## Not stated or not published on 2026-12-28 — recheck each cycle
 
-- Camera-ready page allowance: the author kit gives eight pages excluding references, and no page
-  read on 2026-12-27 grants an extra page. Detailed camera-ready and PDF-eXpress steps were not found.
-- WACV 2028 dates, venue, tracks, limits and OpenReview groups.
+- Camera-ready page allowance: the WACV 2027 author guidelines and author kit give eight pages plus
+  pages of cited references and state no extra page for the final version.
+- Camera-ready and PDF-eXpress steps: the author guidelines state none beyond the deadline, and
+  https://wacv.thecvf.com/Conferences/2027/CameraReady returned HTTP 404. The WACV 2026 author guide
+  states none either. Accepted authors get them from the conference.
+- WACV 2028 dates, venue, tracks, limits and OpenReview groups: https://wacv.thecvf.com/Conferences/2028
+  still returned HTTP 404.
 
 ## Machine-readable submission rules
 
@@ -137,9 +145,9 @@ python3 tools/venue_rules.py --check fails if the two disagree.
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "WACV 2027",
-  "verified": "2026-12-27",
+  "verified": "2026-12-28",
   "rules": {
-    "main_text_pages_max": {"value": 8, "source": "https://wacv.thecvf.com/Conferences/2027/AuthorGuides", "note": "WACV 2027 rules (latest published call; both rounds closed, no WACV 2028 call as of 2026-12-27): includes figures and tables; extra pages for cited references only"},
+    "main_text_pages_max": {"value": 8, "source": "https://wacv.thecvf.com/Conferences/2027/AuthorGuides", "note": "WACV 2027 rules (latest published call; both rounds closed, no WACV 2028 call as of 2026-12-28): includes figures and tables; extra pages for cited references only"},
     "page_limit_includes_references": {"value": false, "source": "https://wacv.thecvf.com/Conferences/2027/AuthorGuides"},
     "abstract_words_max": {"value": null, "note": "no word limit is stated in the WACV 2027 guidelines or author kit; the OpenReview abstract field holds 5000 characters"},
     "review_mode": {"value": "double-blind", "source": "https://wacv.thecvf.com/Conferences/2027/AuthorGuides"},

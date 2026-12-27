@@ -17,7 +17,7 @@ Papers-track outcome reports, the CHI Steering Committee's assisted-desk-reject
 rubric, SIGCHI's accessibility and video guides for authors, and ACM's open-access
 policy pages. `chi.acm.org` and `acm.org` still refuse automated fetches (Cloudflare),
 so those pages rest on the July search-engine readings; the full trail, including
-everything still marked 待核实, is in
+the items the official pages do not state as of 2026-12-28, is in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## What makes CHI different from its siblings
@@ -71,7 +71,7 @@ conferences:
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Twelve official sources with URLs and access dates; verified cycle facts; the explicit 待核实 list; the access-method notes. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Twenty official sources with URLs and access dates; verified cycle facts; the list of items not stated or not yet published; the access-method notes. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces (CHI 2027, SIGCHI guides, PCS, TAPS, ACM DL) plus six author-side verification passes to run before each milestone. |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Five DL-metadata-verified CHI papers (2009–2023) across contribution-type × method lanes, with self-check questions and an anti-misattribution recipe. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional smart-speaker deployment abstract and introduction rebuilt against CHI's screening rubric, before → after. |
@@ -139,7 +139,7 @@ CHI-Skills/
 
 - CHI 2026: April 13–17, 2026, Barcelona, Spain. CHI 2027: May 10–14, 2027,
   Pittsburgh, Pennsylvania, USA. The 2028 conference: May 8–12, 2028, Cape Town, South Africa
-  (announced; no call yet at the 2026-11-24 check).
+  (announced; no call yet at the 2026-12-28 check).
 - CHI 2027 Papers: PCS opened August 13, 2026; **everything due September 10, 2026**;
   reviews released November 5; revised papers due December 3; final notification
   December 17; eRights January 7, 2027; TAPS source January 14; publication-ready
@@ -163,10 +163,10 @@ them distinguishable:
 1. **Verified cycle facts** — carry dates/thresholds and trace to a numbered source
    in the source map (e.g., the September 10 deadline, the A/ARR/RR/RRX/X scale).
 2. **Reported facts** — read only through secondary renderings or inferred from
-   posted dates, and labeled as such (e.g., the likely timing of round-1
-   notifications).
-3. **Unverifiable-at-check-time items** — explicitly marked 待核实 and phrased as
-   questions to resolve, never as facts (e.g., PCS upload caps, the 2028 call).
+   posted dates, and labeled as such (e.g., the `chi.acm.org` ADR-rubric page, which
+   blocks direct fetches).
+3. **Items the official pages do not state** — recorded with the page read and the date,
+   never as facts (e.g., PCS upload caps, the 2028 call).
 
 If any statement in the skills presents class 2 or 3 material as class 1, treat it
 as a bug and fix it against the live official pages.
@@ -175,9 +175,9 @@ as a bug and fix it against the live official pages.
 
 - Every date and threshold above is a **2026→2027-cycle snapshot**; reopen the
   current `chi<year>.acm.org` pages before giving deadline-sensitive advice.
-- Items that could not be verified live on 2026-11-24 are marked 待核实 in the
-  source map — notably PCS file-size caps, TAPS template versions, and anything
-  about the 2028 cycle. Do not state these as facts until confirmed.
+- Items the official pages did not state or had not published on 2026-12-28 are listed
+  in the source map — supplement file-size caps (read them in the PCS form), CHI 2027
+  registration rates, and the 2028 cycle beyond its place and dates.
 - CHI restructures its review process more often than most venues (the ADR rubric
   arrived for 2026; subcommittees gave way to descriptor-based matching and a single
   AC per paper for 2027); treat process continuity assumptions as errors here.

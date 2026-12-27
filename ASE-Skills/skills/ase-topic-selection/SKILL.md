@@ -25,7 +25,7 @@ a theory, or a measurement study, a sibling fits better — even when the topic 
 
 | Signal in your project | Better home | Why |
 |---|---|---|
-| Core is a technique/tool that **automates** an SE task, evaluated on real systems | **ASE** | Automated software engineering is its named center; dual IEEE/ACM, IEEE-Xplore+ACM-DL proceedings |
+| Core is a technique/tool that **automates** an SE task, evaluated on real systems | **ASE** | Automated software engineering is its named center; dual IEEE/ACM sponsorship, IEEE Digital Library as the 2027 publication of record |
 | Broad empirical or foundational SE contribution; the lesson is a finding, not a tool | **ESEC/FSE** | The general-SE flagship; PACMSE journal model, empirical breadth |
 | Equally broad SE technique, but ICSE's cycle/stage fits and you want its reach | **ICSE** | The other general-SE flagship; different calendar and (IEEE-side) format |
 | Depth in testing theory, program analysis foundations, or fault detection | **ISSTA** | Deeper testing/analysis expertise, round-based reviewing |

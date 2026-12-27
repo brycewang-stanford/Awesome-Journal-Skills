@@ -33,13 +33,15 @@
 ## 4. Exhibits
 
 - [ ] Each main-text table is self-contained (title + complete notes)
-- [ ] Standard errors shown; clustering level stated in notes
+- [ ] Standard errors and/or exact p-values shown, no asterisks or significance cutoffs; clustering level stated in notes
+- [ ] Tables and figures placed after the references, with "INSERT TABLE 1 HERE" lines in the text
 - [ ] Interactions visualized with a marginal-effects plot
 - [ ] Event-study figure present if using DID
 - [ ] N and variable naming consistent across tables; secondary tables in supplement
 
 ## 5. Writing & structure
 
+- [ ] Research summary and managerial summary, each ≤125 words with no citations; five keywords
 - [ ] Structure: intro → theory → methods → results → discussion → references
 - [ ] Contribution visible by end of the introduction's second page
 - [ ] Discussion interprets (implications + limits + agenda), not re-lists results
@@ -51,7 +53,7 @@
 - [ ] Author names, affiliations, acknowledgments removed from the manuscript file
 - [ ] Self-citations phrased neutrally (not "our earlier paper")
 - [ ] File metadata/properties scrubbed; file names contain no identity
-- [ ] Funding/acknowledgments only where the system requests them
+- [ ] Funding/acknowledgments only on the separate title page
 
 ## 7. Files & metadata (Research Exchange)
 
@@ -59,13 +61,13 @@
 - [ ] Separate title page file: authors, titles, emails, affiliations, running head (≤60 characters), acknowledgments
 - [ ] Cover letter (states the strategy contribution; confirms originality and exclusivity; **answers SMJ's three required questions** on same-database papers and citing all relevant prior work)
 - [ ] Online appendix / supplementary materials (if any)
-- [ ] Required statements present (data availability, conflict of interest, ethics) — confirm current requirements
-- [ ] Correct article type selected (regular vs. special issue)
-- [ ] Suggested / opposed reviewers entered if invited
+- [ ] Editor told at submission if data or code access is restricted; any generative-AI use acknowledged in the paper; any other statement the system asks for completed
+- [ ] Correct article type selected (Research Article, Commentary, Prospective, or Special Issue Article)
+- [ ] Requested Associate Editors or reviewers, if any, named in the cover letter (no conflicts)
 
 ## 8. References
 
-- [ ] Reference style matches current SMJ/Wiley guidelines (verified, not assumed)
+- [ ] References in APA 7th edition style
 - [ ] Every in-text citation appears in the list and vice versa
 - [ ] Recent relevant SMJ work is cited; nothing obvious is missing
 - [ ] Citation-manager default style replaced with the journal style

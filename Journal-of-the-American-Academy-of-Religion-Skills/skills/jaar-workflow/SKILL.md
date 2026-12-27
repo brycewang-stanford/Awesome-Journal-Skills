@@ -1,6 +1,6 @@
 ---
 name: jaar-workflow
-description: Use as the entry point for any Journal of the American Academy of Religion (JAAR) manuscript. Routes to the right JAAR sub-skill by lifecycle stage, and enforces the journal's gatekeeping demand up front — the article must speak to a question of broad and fundamental interest to the study of religion, not just a subfield. It dispatches; it does not draft content.
+description: Use when starting or orienting any Journal of the American Academy of Religion (JAAR) manuscript and you need the entry point. Routes to the right JAAR sub-skill by lifecycle stage, and enforces the journal's gatekeeping demand up front — the article must speak to a question of broad and fundamental interest to the study of religion, not just a subfield. It dispatches; it does not draft content.
 ---
 
 # JAAR Workflow Router (jaar-workflow)

@@ -1,6 +1,6 @@
 ---
 name: ecta-submission
-description: Use when running the final pre-submission preflight for an Econometrica manuscript via Editorial Express — manuscript assembly, Supplemental Material, the 45-page limit, anonymization, references, the ES-member submission fee, and Data and Code Availability Policy compliance.
+description: Use when running the final pre-submission preflight for an Econometrica manuscript via Editorial Express — manuscript assembly, Supplemental Material, the 45-page limit, title page and author identity, references, the ES-member submission fee, and Data and Code Availability Policy compliance.
 ---
 
 # Submission Preflight (ecta-submission)
@@ -13,9 +13,9 @@ description: Use when running the final pre-submission preflight for an Economet
 
 > Verify all volatile specifics — portal URL, submission fee, the current Data and Code
 > Availability Policy, the editorial board, and formatting rules — on the official journal
-> site before submitting. The figures below were re-checked on 2026-11-23 but change.
+> site before submitting. The figures below were re-checked on 2026-12-27 but change.
 
-## Econometrica specifics (verify; re-checked 2026-11-23)
+## Econometrica specifics (verify; re-checked 2026-12-27)
 
 - **Membership + fee:** at least one author must be a member of the **Econometric Society**.
   Submission fee (from Jan 1, 2025): **US$125 regular member, US$50 student member**,
@@ -25,17 +25,32 @@ description: Use when running the final pre-submission preflight for an Economet
   extra fee there. Accepted papers pay a **publication page fee** of 50% of production cost
   (currently US$12/page), waived for low- and lower-middle-income-country authors.
 - **Length:** main text **≤45 pages including references and appendices**; font ≥12pt, line
-  spacing ≥1.5, margins ≥1.25in. **Supplemental Appendix ≤25 pages**, same formatting;
-  additional online Supplemental Material (proofs, Monte Carlo detail) is uploaded with the
-  submission and does **not** count toward the limit.
+  spacing ≥1.5, margins ≥1.25in. **Supplemental appendix ≤25 pages**, same formatting,
+  for "non-essential additional results and robustness analyses"; the main paper with its in-paper
+  appendices must be **self-contained** without it. Only the supporting documentation required by the
+  replication and experimental-paper policies falls outside the page limits (more than two
+  supplemental files: one `.zip`).
+- **Working paper:** a working-paper version "should be publicly available", such as on a personal
+  website or public repository.
 - **Front matter:** abstract **≤150 words**, keywords required, **JEL codes optional**.
 - **Portal:** **Editorial Express** (editorialexpress.com, `dbase=econometrica`).
 - **Replication:** governed by the **Econometric Society** Data and Code Availability Policy;
   the **Data Editor** runs a reproducibility check at conditional acceptance; deposit at the
   ES Journals' Community on **Zenodo** (see `ecta-replication-package`).
 - **Anonymization: not required.** The official submission instructions (re-checked
-  2026-11-23) say the title page carries the abstract, keywords, and **full author
-  affiliations**; Econometrica is single-anonymous (referees know the author).
+  2026-12-27) say the title page carries the abstract, keywords, and **full author
+  affiliations**; Econometrica is single-anonymous (referees know the author; confirmed 2026-12-27 in
+  Wiley's [Author Compliance Tool](https://authors.wiley.com/asset/ACT.xlsx)).
+- **AI tools:** allowed, with full author responsibility for the content; AI cannot be an author. Submitting
+  implies consent to the journal's **Refine** AI check at conditional acceptance
+  ([policy page](https://www.econometricsociety.org/publications/econometrica/editorial-procedures-and-policies), read 2026-12-27).
+- **Experiments and own-data studies (from January 1, 2026):** include full instructions or survey
+  transcripts at initial submission, and upload the **pre-registration** (AEA RCT Registry, AsPredicted, OSF) as a
+  separate file. Studies whose data collection began before that date need no pre-registration; ask the Editor for any
+  other exemption before submitting.
+- **Disclosure:** every author completes a disclosure form in the submission system.
+- **After conditional acceptance:** replication files go to the Data Editor within one month; accepted papers with
+  several authors carry a **responsibility statement** (from January 2026).
 
 ## Pre-submission checklist
 
@@ -45,18 +60,18 @@ description: Use when running the final pre-submission preflight for an Economet
 - [ ] Main text fits **≤45 pages incl. references and appendices**; font ≥12pt / spacing ≥1.5 / margins ≥1.25in
 - [ ] Definitions and assumptions are numbered, displayed objects
 - [ ] Theorems numbered consistently; cross-references by number
-- [ ] Proof sketches in the body; **full proofs in the Supplemental Material** if long
-- [ ] Supplemental Appendix **≤25 pages**; further Supplemental Material carries full proofs, Monte Carlo detail, additional results
+- [ ] Proof sketches in the body; **full proofs of the main results in the in-paper appendix** if long
+- [ ] Main paper, with in-paper appendices, is self-contained without the supplemental appendix
+- [ ] Working-paper version publicly available
 - [ ] Every number in the text matches the tables
 - [ ] Abstract **≤150 words**; keywords present; JEL codes (optional) included if used
 
 ### Supplemental Material
 
-- [ ] Full, complete proofs of every result not proven in full in the body
-- [ ] Complete Monte Carlo design and any additional simulations
+- [ ] Only non-essential material: additional results, robustness, secondary proofs, extra simulations
 - [ ] Additional theorems / extensions referenced from the body
-- [ ] Supplemental Appendix within ≤25 pages; further material in unrestricted Supplemental Material
-- [ ] Self-contained and cross-referenced from the main text
+- [ ] Supplemental appendix within ≤25 pages, same formatting as the main text
+- [ ] Clearly labeled and cross-referenced from the main text
 
 ### Title page and author identity (single-anonymous — do not de-identify)
 
@@ -78,8 +93,9 @@ description: Use when running the final pre-submission preflight for an Economet
 - [ ] Monte Carlo / simulation tables reproduce bit-for-bit (seeds recorded) — simulations are in-scope
 - [ ] Data provenance / access documented; restricted-data procedures handled
 - [ ] README in **PDF** (Social Science Data Editors' template); Zenodo deposit planned (ES Journals' Community)
-- [ ] If pure theory (no empirical/experimental/simulation results): exemption noted **at initial submission**
+- [ ] Pure theory (no empirical/experimental/simulation results): policy does not apply; any other paper needing an exemption requests it **at initial submission**
 - [ ] Verified against the **current** ES Data Editor policy and deposit location
+- [ ] Experiments/surveys: instructions or transcripts attached; pre-registration uploaded where required
 
 ### Fee and member status
 
@@ -93,7 +109,7 @@ description: Use when running the final pre-submission preflight for an Economet
   current URL via the journal site).
 - Upload the main manuscript and the Supplemental Material as the portal specifies.
 - Enter abstract (≤150 words), keywords, and JEL codes (optional) accurately.
-- Provide qualified, conflict-free referee suggestions (see `ecta-referee-strategy`).
+- If the portal asks for referee suggestions, give qualified, conflict-free names (see `ecta-referee-strategy`).
 - Choose the correct classification / field for routing to an appropriate co-editor.
 - At **conditional acceptance**, final files (and the replication package) go to a separate
   Editorial Express account for the **Data Editor**'s reproducibility check.
@@ -122,12 +138,12 @@ it lists as *not checked* still needs the manual items below.
 
 ## Anti-patterns
 
-- Submitting with proofs only in the body and the Supplemental Material not assembled
+- Leaving a proof the main results need only in the supplemental appendix
 - A body over **45 pages** (incl. references and appendices) with no prior editor exception
 - Submitting without an Econometric Society member among the authors, or unpaid fee
 - Asymptotics in, Monte Carlo left for "the revision" — often a fast rejection
 - A replication package that does not actually reproduce (the Data Editor will run it)
-- An off-the-shelf applied paper with no methodological contribution (eligibility desk-reject)
+- An off-the-shelf applied paper with no methodological contribution (in scope on paper, but a poor fit in this pack's judgment)
 - Citing a survey where the proof depends on a specific theorem
 - Trusting a stale fee / board / policy figure instead of verifying on the journal site
 
@@ -138,13 +154,13 @@ it lists as *not checked* still needs the manual items below.
 【Supplemental Material assembled】yes/no — missing: [...]
 【Title page】abstract ≤150 words + keywords + full affiliations: pass / fix: [...]
 【References】in/out consistent: yes/no
-【ES Data & Code Policy】reproduces + Zenodo plan / theory-exempt: yes/no
+【ES Data & Code Policy】reproduces + Zenodo plan / outside the policy (pure theory): yes/no
 【Fee + ES membership】handled: yes/no (US$125/US$50 — verify)
 【Next step】await decision / R&R / conditional acceptance → ecta-rebuttal
 ```
 
 ## Related resources
 
-- [`templates/checklist.md`](templates/checklist.md) — full pre-submission self-check (manuscript, appendix, anonymization, proofs, simulations, references, replication, portal)
+- [`templates/checklist.md`](templates/checklist.md) — full pre-submission self-check (manuscript, appendix, title page, proofs, simulations, references, replication, portal)
 - [`templates/manuscript_template.md`](templates/manuscript_template.md) — standard theory/methods manuscript skeleton (assumptions, theorems, proof sketches, Supplemental Material)
 - [`../../resources/external_tools.md`](../../resources/external_tools.md) — typesetting, symbolic/computation, and reproducibility toolchain

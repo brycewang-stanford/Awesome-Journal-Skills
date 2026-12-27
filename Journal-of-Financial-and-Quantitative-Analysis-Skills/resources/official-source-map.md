@@ -16,7 +16,7 @@ Access date for all entries: **2026-06-01**. Submission requirements, fee, code-
   - Experiments: reference IRB review/approval/exemption (or explain why not); pre-registration (e.g., AsPredicted) and incentivized designs encouraged. Empirical papers: detailed summary statistics and an appendix table of variable definitions suggested.
   - **Funding information**: "Provide information citing funding or support given to this paper."
   - Authorship and AI: JFQA follows the **Cambridge University Press contributor policies on author inclusion and AI contributions**; reviewers must keep submissions confidential in any AI use.
-  - **One-year submission ban**: resubmitting a substantially-modified previously-rejected paper without disclosing the prior rejection in the cover letter leads to desk rejection and a one-year bar on further submissions from the corresponding author.
+  - **Previously rejected papers** (page re-read 2026-12-28): not accepted for resubmission, unless improved enough to be a substantially new paper; then the cover letter must (i) make explicit reference to the previously rejected paper and (ii) say clearly why the submission should be viewed as a new paper. Submitting a modified version without doing so leads to desk rejection and a **one-year bar** on further submissions from the corresponding author.
   - No fixed word/page limit, but excessively long submissions are likely to be desk rejected.
   - Final formatting governed by the **"Style Guide for Accepted and Conditionally Accepted Papers"** and the **"Style Sheet for Copyeditors and Proofreaders."**
 
@@ -28,6 +28,7 @@ Access date for all entries: **2026-06-01**. Submission requirements, fee, code-
   - JFQA may use **external verification services** to validate code for randomly selected publications.
   - Code is licensed for **academic research only** and users must acknowledge the code's origin.
 
+- **https://www.cambridge.org/core/journals/journal-of-financial-and-quantitative-analysis/information/author-instructions/preparing-your-materials** — Cambridge Core, read 2026-12-28. Verifies: corresponding authors must identify themselves with an **ORCID iD** when they submit.
 - **https://www.cambridge.org/core/journals/journal-of-financial-and-quantitative-analysis/information/author-instructions** — Cambridge Core author instructions. Verifies:
   - Published by Cambridge University Press; submission via Editorial Manager (`editorialmanager.com/jfqa/default.aspx`).
   - "This journal uses a **double-anonymous** model of peer review."
@@ -65,7 +66,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     "abstract_words_max": {"value": 100, "source": "https://jfqa.org/submissions/", "note": "one paragraph"},
     "main_text_pages_max": {"value": null, "note": "no fixed page or word limit on the official pages as of 2026-11-24; excessively long submissions are likely to be desk rejected"},
     "review_mode": {"value": "double-blind", "source": "https://jfqa.org/submissions/", "note": "double-anonymized; all identifying information, including acknowledgments, only in the separate title-page file"},
-    "cover_letter": {"value": "optional", "source": "https://jfqa.org/submissions/", "note": "not required; mandatory in effect when resubmitting a substantially new version of a previously rejected paper (disclose it, or desk rejection plus a one-year ban)"},
+    "cover_letter": {"value": "optional", "source": "https://jfqa.org/submissions/", "note": "not required; mandatory in effect when a previously rejected paper returns as a substantially new paper: it must reference the rejected paper and say why this is a new paper, or desk rejection plus a one-year ban"},
     "required_statements": {"value": [], "source": "https://jfqa.org/submissions/", "note": "no in-manuscript statement is mandated; funding information is requested at submission without a stated location"},
     "submission_fee": {"value": "USD 350, credit card only; USD 275 refunded if the paper is not sent to a reviewer", "source": "https://jfqa.org/submissions/"},
     "portal": {"value": "Editorial Manager (editorialmanager.com/jfqa), account separate from Cambridge Core", "source": "https://jfqa.org/submissions/"},

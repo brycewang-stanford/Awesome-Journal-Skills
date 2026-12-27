@@ -44,7 +44,7 @@ the paper speaks to a **live, general** debate rather than a parochial one.
 ## Anti-patterns
 
 - A "literature dump" with no organizing debate
-- Engaging only your own subfield, or only the literature on one country (a top BJPS rejection reason)
+- Engaging only your own subfield, or only the literature on one country (weak at a broad, international journal)
 - Strawmanning prior work, or hiding the closest competitor paper
 - Self-citation that breaks anonymity (BJPS is double-blind — see `bjps-submission`)
 - Claiming "first to study" when the contribution is incremental

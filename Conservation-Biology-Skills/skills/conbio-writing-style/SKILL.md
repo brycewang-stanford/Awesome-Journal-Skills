@@ -47,7 +47,7 @@ current per-type caps; they drift between Style Guide versions — see `resource
   balance tables, and extended robustness to **Supporting Information**.
 - Cut throat-clearing and literature dumps; engage the debate, not every paper (see
   `conbio-literature-positioning`).
-- Prefer one decisive figure to three redundant tables (and respect the ~one-exhibit-per-four-pages rule).
+- Prefer one decisive figure to three redundant tables (and keep to about one table or figure per 1,000 words).
 
 ## Worked micro-rewrites (Conservation Biology house style)
 
@@ -56,8 +56,9 @@ question or clause as a declarative noun phrase that names taxon, mechanism, and
 
 - Interrogative (rejected): *"Do restored hedgerows recover farmland birds?"*
 - Hanging colon (rejected): *"Farmland birds: hedgerow restoration and occupancy."*
-- Declarative (accepted): *"Restored hedgerows recover farmland-bird occupancy within five years across
-  a fragmented region."* — states the finding, the guild, and the transferable scale in one line.
+- Complete sentence (rejected): *"Restored hedgerows recover farmland-bird occupancy within five years."*
+- Noun phrase (accepted): *"Recovery of farmland-bird occupancy within five years of hedgerow restoration
+  across a fragmented region"* — gives the finding, the guild, and the transferable scale in one line.
 
 **Abstract compression.** When the ≤ 300-word abstract runs long, cut in this order: delete
 method-brand phrases first ("using a Bayesian implementation"), collapse background to one clause, and

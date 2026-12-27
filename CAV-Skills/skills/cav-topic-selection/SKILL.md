@@ -15,8 +15,8 @@ result with a verification label attached.
 ## Two decisions, not one
 
 At CAV you choose both a **venue** (CAV vs. its siblings) and a **category** (Regular vs. Tool vs.
-Application vs. Industrial). Get the venue right first, then the category — a strong tool filed as a
-Regular Paper, or a technique squeezed into a 10-page tool paper, wastes the fit.
+Application / Industrial Experience / Case Study). Get the venue right first, then the category — a strong tool filed as a
+Regular Paper, or a technique filed as a Tool Paper, wastes the fit.
 
 ## Sibling-venue routing table
 
@@ -67,7 +67,7 @@ Two quick tests sharpen a borderline verdict:
                experience report, or case study
 ```
 
-(CAV 2027 categories, verified 2026-11-24. CAV 2026 had four categories, with 10-page Short Tool
+(CAV 2027 categories, verified 2026-12-27. CAV 2026 had four categories, with 10-page Short Tool
 and Short Application papers and an anonymized application track — do not reuse those numbers.)
 
 If you have both a technique and a tool, the usual move is a Regular Paper that describes the

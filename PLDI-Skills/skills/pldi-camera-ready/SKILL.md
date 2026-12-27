@@ -32,8 +32,10 @@ revision is rejected, so treat the reviewers' required changes as the first deli
 PACMPL is Gold Open Access. Per the PLDI 2027 call (read 2026-12-27): authors at ACM Open
 institutions owe nothing; everyone else pays an APC, subsidized for conferences scheduled in
 2027 to **$500 for ACM/SIG members and $750 for non-members** (the 2026 rates were $250/$350).
-ACM's financial or discretionary waivers are described as rare; do not count on SIGPLAN
-paying unless you have it in writing. Verify which regime applies to your
+ACM's financial or discretionary waivers are described as rare. SIGPLAN has agreed to help pay for
+authors who need it and are not covered by ACM Open
+(https://blog.sigplan.org/2026/07/20/sigplan-budget/, read 2026-12-28); the call does not mention
+this, so ask the chairs and get the answer in writing. Verify which regime applies to your
 institution during the rights workflow rather than budgeting from hearsay, and
 never route the fee question to a student author alone.
 

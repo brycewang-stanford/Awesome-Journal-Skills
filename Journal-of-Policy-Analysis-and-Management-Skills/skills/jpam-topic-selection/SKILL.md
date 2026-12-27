@@ -5,8 +5,11 @@ description: Use when judging whether a research idea fits the Journal of Policy
 
 # Topic Selection & Fit (jpam-topic-selection)
 
-JPAM publishes work that **evaluates real policies and programs** and **informs a real decision**. The
-fit bar is two-sided: the question must be **causally answerable** with a credible design *and*
+The author guidelines ask a manuscript to address **at least one** of three categories: **policy content**
+(a specific policy, or clear relevance to a major policy issue), **management content** (how management and
+implementation affect success), or **institutional context**. A management or implementation study is in scope
+without being a causal evaluation. For the policy evaluations this pack mainly serves, use a stricter, two-sided
+working test: the question should be **causally answerable** with a credible design *and*
 **policy-relevant** in a way an APPAM audience (economists, political scientists, public-management
 scholars, and practitioners) recognizes. A clever identification with no policy stake is off-fit;
 so is an urgent policy question with no path to a credible estimate.
@@ -48,7 +51,7 @@ policy, public finance, program administration. Domestic **and** international p
 
 ## Checklist
 
-- [ ] A specific policy/program named, not a vague correlate
+- [ ] A specific policy/program named, not a vague correlate (or a management / institutional question, also in scope)
 - [ ] A concrete decision the evidence informs, with the policy counterfactual stated
 - [ ] A credible source of identifying variation exists (not just controls)
 - [ ] A cross-disciplinary stake an APPAM reader recognizes

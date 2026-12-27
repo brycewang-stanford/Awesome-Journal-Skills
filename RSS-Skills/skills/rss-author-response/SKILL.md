@@ -9,7 +9,7 @@ Draft the rebuttal RSS grants to papers invited past Stage 1. In RSS 2027 invite
 papers receive a Metareview on February 5, 2027 listing required clarifications,
 evaluations and methodological extensions; the rebuttal is due **February 12, 2027**
 (AoE), and the AC revises the Metareview into the **Extension Charter** sent on
-February 26 (verified 2026-11-24). RSS 2026 used a one-page rebuttal (April 3, 2026)
+February 26 (verified 2026-12-27). RSS 2026 used a one-page rebuttal (March 27, 2026)
 for papers above a first-round threshold. Either way this is a memo to the Area Chair,
 not a reply thread — and in 2027 it negotiates the work you will be held to.
 
@@ -23,8 +23,8 @@ not a reply thread — and in 2027 it negotiates the work you will be held to.
 
 ## Drafting protocol
 
-The 2027 rebuttal template had not been published on 2026-11-24 ("will be made
-available in due course" — 待核实); obey its length rule when it appears. The 2026
+The 2027 rebuttal template had not been published on 2026-12-27 ("will be made
+available in due course"); recheck the call and obey its length rule when it appears. The 2026
 format was one page.
 
 ### Negotiating the Extension Charter
@@ -101,8 +101,8 @@ work, and any sentence the AC could not lift directly into the meeting.
 ## If no rebuttal came
 
 The decision is effectively made; spend the energy forward. Map each objection to the
-next calendar slot: protocol gaps → fix before IROS (~March deadline has passed;
-next: CoRL ~June or ICRA ~September patterns, verify live); framing objections →
+next calendar slot: protocol gaps → fix before IROS (~March, weeks after the
+February 5 decision), else CoRL (~May/June) or ICRA (~September); these are patterns, verify live; framing objections →
 rerun `rss-topic-selection` honestly before re-targeting RSS 2028.
 
 ## Window logistics

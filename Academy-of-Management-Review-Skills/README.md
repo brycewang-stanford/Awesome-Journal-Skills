@@ -30,7 +30,7 @@ AMR imposes constraints that differ materially from empirical management journal
 | Rigor standard            | **Logical soundness** of the argument                          | Logic plays the role statistics play at empirical journals   |
 | Constructs                | Defined, domain-bounded, distinct from neighbors               | A relabeled construct is a desk-reject signal                |
 | Boundary conditions       | Stated as part of the theory                                   | Treated as contribution, not as a disclaimer                 |
-| Contribution              | Differentiated "before → after"; what scholars can now explain | "Not differentiated from prior work" is the top reject reason |
+| Contribution              | Differentiated "before → after"; what scholars can now explain | "Not differentiated from prior work" is a common reason for rejection |
 | Figures                   | Conceptual: process models, typologies, multi-level frameworks | No data plots — every box a construct, every arrow earned    |
 | Review                    | Double-anonymous, **developmental**, multi-round (ScholarOne)  | Multiple rounds are normal; the bar rises across rounds      |
 

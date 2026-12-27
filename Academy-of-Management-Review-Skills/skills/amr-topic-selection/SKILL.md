@@ -72,7 +72,7 @@ If any line is blank, the idea is not yet AMR-ready.
 - Relabeling an existing construct and calling it new
 - A puzzle so broad it would take a book; or so narrow it is a footnote to one paper
 
-> The most common AMR desk reject is "this is an empirical paper"; the next is "incremental
+> Two likely AMR desk rejects are "this is an empirical paper" and "incremental
 > theory." Screen for both here, before investing in `amr-theory-development`.
 
 ## Output format

@@ -26,8 +26,7 @@ Note that qualitative manuscripts are reviewed by reviewers fluent in inductive 
 
 ## Decision types (typical)
 
-- **Reject** — usually on fit, insufficient contribution, or a fatal design flaw. Read for whether the core idea is salvageable elsewhere.
-- **Reject with encouragement to resubmit as new** — the idea has promise but needs fundamental rework; not a continuation of the same file.
+- **Reject** — usually on fit, insufficient contribution, or a fatal design flaw. Read for whether the core idea is salvageable elsewhere; ASQ does not take a rejected paper back, even after major rework.
 - **Revise & Resubmit (R&R)** — the editor sees a viable path; this is a real opportunity. High-, medium-, or low-risk framing signals how far you are.
 - **Conditional acceptance / Accept** — remaining changes are limited.
 
@@ -70,7 +69,7 @@ Note that qualitative manuscripts are reviewed by reviewers fluent in inductive 
 ## Output format
 
 ```
-【Decision type】reject / resubmit-as-new / R&R (risk level) / conditional
+【Decision type】reject / R&R (risk level) / conditional
 【Editor's core ask】theoretical / design / craft
 【Deal-breakers】[...]
 【Reviewer disagreements】[...] + editor's steer

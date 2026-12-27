@@ -70,6 +70,10 @@ paper. The appendix is for *verification*, not *persuasion*.
   citing it*. A WWW 2027 notice (November 3, 2026) also asks authors to refrain from
   posting papers under review on public preprint servers during the review period, so
   post before submission or after the decision, and do not advertise it in between.
+- AI use: LLMs may rephrase your text but cannot be authors. Under ACM's authorship
+  policy (updated May 14, 2026), AI used to conduct the research — design, data, code,
+  experiments, analysis, figures — must be described in detail in the methods section;
+  AI used only to help with writing needs no disclosure.
 - Web papers leak identity through data: an internal dataset name, a crawler
   user-agent string in the appendix, or a screenshot showing a logged-in session can
   each de-anonymize. Sweep figures and dataset descriptions, not just the header.
@@ -165,6 +169,7 @@ it lists as *not checked* still needs the manual items below.
 [Track] <one of the current research tracks> (source: current CFP)
 [Page zones] main=<n>/8, total=<n>/12, claim-bearing content past p.8: yes/no
 [Author gates] list frozen OK / at risk; per-type author cap: OK / violated
+[AI use] research use described in the methods section, or none: yes / no
 [Anonymity] text / figures / data names / metadata: pass or fail each
 [Fix order] <ordered actions before the AoE deadline>
 ```

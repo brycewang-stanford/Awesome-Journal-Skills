@@ -1,11 +1,14 @@
 # Journal of Management Studies Official Source Map
 
-Primary source map for facts used in the JMS skill pack. **Access date: 2026-06.** Length, abstract, keyword, anonymity, AI-transparency and cover-letter rules and the General Editors were **re-verified 2026-11-24** against the journal's own site, journalofmanagementstudies.ac.uk (operated by SAMS), and the Wiley-hosted Manuscript Preparation Guidelines PDF. Wiley Online Library HTML pages (journal home, author guidelines) and socadms.org.uk answer automated clients with HTTP 403 from this environment, so they were not read live on 2026-11-24. Items not confirmed from an official page are marked **待核实** in the skills.
+Primary source map for facts used in the JMS skill pack. **Access date: 2026-06.** Length, abstract, keyword, anonymity, AI-transparency and cover-letter rules and the General Editors were **re-verified 2026-11-24** against the journal's own site, journalofmanagementstudies.ac.uk (operated by SAMS), and the Wiley-hosted Manuscript Preparation Guidelines PDF. The submission, preparation, review-process and editors pages were **re-verified 2026-12-28** (live, unchanged), and the Point–Counterpoint, JMS Says and open-access pages were read for the first time. Wiley Online Library HTML pages (journal home, author guidelines) and socadms.org.uk answer automated clients with HTTP 403 from this environment, so they were not read live on 2026-11-24. Items not confirmed from an official page are marked **待核实** in the skills.
 
 ## Official pages
 
 - **https://onlinelibrary.wiley.com/journal/14676486** — official page used to verify or re-check JMS scope, submission, policy, or author guidance. Access date: 2026-06 (HTTP 403 to automated access on 2026-11-24).
 - **https://onlinelibrary.wiley.com/page/journal/14676486/homepage/forauthors.html** — official page used to verify or re-check JMS scope, submission, policy, or author guidance. Access date: 2026-06 (HTTP 403 on 2026-11-24).
+- **https://onlinelibrary.wiley.com/page/journal/14676486/homepage/fundedaccess.html** — Wiley open-access charge for JMS. Read 2026-12-28 in a search rendering; also the archive copy of 2025-07-03.
+- **https://journalofmanagementstudies.ac.uk/publish/submit-to-jms/submit-point-counterpoint/** — how to propose a Point–Counterpoint. Read live 2026-12-27.
+- **https://journalofmanagementstudies.ac.uk/publish/submit-to-jms/submit-jms-says/** — JMS Says format and length. Read live 2026-12-27.
 
 ## Sources re-read 2026-11-24
 
@@ -39,11 +42,15 @@ Primary source map for facts used in the JMS skill pack. **Access date: 2026-06.
 - **Cover letter (required):** contribution to JMS debates with reference to specific JMS papers, AI-use compliance (state it even if no AI was used), prior use of the same data, and people already familiar with the paper.
 - **AI transparency:** any AI use (including copy-editing) declared and detailed in the manuscript, preferably in the data or methods section, and in the cover letter.
 - **Portal:** ScholarOne, mc.manuscriptcentral.com/jmstudies.
+- **Original Articles** may be "Empirical or Conceptual" (https://journalofmanagementstudies.ac.uk/publish/submit-to-jms/submit-journal-articles/, read 2026-12-27).
+- **Point–Counterpoint** (https://journalofmanagementstudies.ac.uk/publish/submit-to-jms/submit-point-counterpoint/, read 2026-12-27): email a brief outline to the JMS Editorial Office first, covering the topic, the contrasting views and the agreed authors of both entries; an approved proposal may be invited for peer review. The page states no length. **STALE-FIX (2026-12-27):** the submission skill gave ~9,000–12,000 words for a Point and ~7,000 for a CounterPoint; no page read for this map states those figures.
+- **JMS Says** (https://journalofmanagementstudies.ac.uk/publish/submit-to-jms/submit-jms-says/, read 2026-12-27): a 300-word proposal through ScholarOne, then by invitation a personal essay of up to 3,000 words; authors wait three years after an acceptance before submitting again.
+- **Open access:** optional; USD 4,360 / GBP 2,920 / EUR 3,650 plus tax (https://onlinelibrary.wiley.com/page/journal/14676486/homepage/fundedaccess.html, search rendering, read 2026-12-28; the archive copy of 2025-07-03 still showed USD 4,150 / GBP 2,780 / EUR 3,470). Some or all may be covered by an institution's Wiley agreement.
+- **Submission fee:** not mentioned on the journal's submission and preparation pages (read 2026-12-28).
 
 ## Unverified / volatile items
 
-- **OA charge** (Wiley hybrid APC) and any submission fee — not stated on the journal's own pages; the Wiley author-guidelines page was unreachable (HTTP 403) on 2026-11-24; **待核实**.
-- Point–CounterPoint and JMS Says length rules quoted in the skills were not re-read on 2026-11-24; **待核实**.
+- The open-access charge changes yearly and was seen in a search rendering only; recheck each cycle.
 - Exemplar articles must be verified in the official archive or DOI page before being cited as real examples.
 
 ## Machine-readable submission rules
@@ -54,7 +61,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "Journal of Management Studies",
-  "verified": "2026-11-24",
+  "verified": "2026-12-28",
   "rules": {
     "total_words_max": {"value": 13000, "soft": true, "source": "https://journalofmanagementstudies.ac.uk/publish/author-guidance/manuscript-preparation-guidelines/", "note": "10,000-13,000 words is typical, including tables, figures and references (supplements excluded); Original or Review Articles over 15,000 words may be returned for reduction"},
     "abstract_words_max": {"value": 200, "source": "https://journalofmanagementstudies.ac.uk/publish/author-guidance/manuscript-preparation-guidelines/"},
@@ -68,7 +75,8 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     "language": {"value": "UK or US English, consistent throughout", "source": "https://journalofmanagementstudies.ac.uk/publish/author-guidance/manuscript-preparation-guidelines/"},
     "reference_style": {"value": "JMS author-date style (alphabetical list; quoted article titles; page numbers as p.12)", "source": "https://journalofmanagementstudies.ac.uk/publish/author-guidance/manuscript-preparation-guidelines/"},
     "portal": {"value": "ScholarOne: mc.manuscriptcentral.com/jmstudies", "source": "https://journalofmanagementstudies.ac.uk/publish/submit-to-jms/submit-journal-articles/"},
-    "apc": {"value": null, "note": "Wiley hybrid OA charge not stated on the pages readable as of 2026-11-24"}
+    "submission_fee": {"value": null, "note": "the journal's submission and preparation pages do not mention a submission fee, read 2026-12-28"},
+    "apc": {"value": "optional hybrid open access: USD 4,360 / GBP 2,920 / EUR 3,650 plus tax; subscription route free", "source": "https://onlinelibrary.wiley.com/page/journal/14676486/homepage/fundedaccess.html", "note": "read via search rendering 2026-12-28 (page returns HTTP 403 to automated access)"}
   }
 }
 ```

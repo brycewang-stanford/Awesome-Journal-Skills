@@ -32,7 +32,7 @@ routing system.
 **What fails (against `epsl-writing-style` / `epsl-topic-selection`):**
 
 - **Opens on the place, not a process** — the title-and-first-sentence pattern editors read as a
-  regional case study, EPSL's canonical desk decline.
+  regional case study, a likely EPSL desk decline.
 - **Inventory instead of a question** — grain counts and methods appear before any hypothesis;
   "implications are discussed" withholds the result the abstract exists to deliver.
 - **No number, no uncertainty** — nothing here could be cited.

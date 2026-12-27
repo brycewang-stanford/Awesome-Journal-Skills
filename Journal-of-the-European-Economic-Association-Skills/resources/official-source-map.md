@@ -50,6 +50,12 @@ publisher pages can change.
   required for 5 or more coauthors; data-exemption requests must be stated at first submission. The
   page states **no page limit, word limit, abstract limit, JEL/keyword requirement, or initial-
   submission file format**; colour print figures cost GBP 350 each.
+  **Stars and final-file rules only** (read 2026-12-28; the live page returned HTTP 403, so the 2025-11-16
+  Wayback capture and the linked Instruction-to-Authors ZIP were used): neither states a rule against significance asterisks
+  (the `jeea.cls` documentation even shows a star legend as an example table note), so the pack's
+  no-stars guidance is advice, not a JEEA rule. For accepted papers, resolution-dependent artwork must be
+  **1200 dpi**, references should match a recent JEEA issue as closely as possible, and the replication
+  README is a **PDF** accompanied by a data checklist; data exemptions go in the cover letter.
 - **<https://academic.oup.com/jeea/pages/Editorial_Board>** — JEEA Editorial Board. Confirms Managing
   Editor **Romain Wacziarg**; Co-Editors **Matthias Doepke**, **Pierre Dubois**, **Jonas Hjort**,
   **Thierry Mayer**, **Jessica Pan**, **Christopher Roth**, **Alp Simsek**, and **Vasiliki Skreta**;
@@ -84,14 +90,14 @@ publisher pages can change.
 | Data replication policy: data must be documented, checked by the JEEA Data Editor, and available for replication | OUP Author Guidelines |
 | Accepted empirical, simulation, and experimental papers must provide data, programs, and computation details before publication | OUP Author Guidelines |
 | JEEA Data Editor verifies replication before formal acceptance; packages posted through the JEEA Zenodo community | OUP Author Guidelines; EEA Data Editor FAQ; Zenodo |
-| Replication package includes raw and analysis data, cleaning and analysis code, and README with data citations and instructions | OUP Author Guidelines |
+| Replication package includes raw and analysis data, cleaning and analysis code, and a PDF README with data citations and instructions; a data checklist is submitted with it | OUP Author Guidelines |
 | Replication package is submitted as a ZIP to the online data submission platform at Editorial Express | OUP Author Guidelines |
 | Exemption requests or usage restrictions must be stated at initial submission; proprietary data may be handled through data-editor access or synthetic data | OUP Author Guidelines; EEA Data Editor FAQ |
 | RCT registration is encouraged but not mandatory | OUP Author Guidelines |
 | Disclosure statement is uploaded at online-submission step 4 unless authors use the nothing-to-disclose path | OUP Author Guidelines |
 | Contribution statements are encouraged and required for papers with five or more coauthors | OUP Author Guidelines |
 | Open access choice is made after acceptance and carries an open-access charge if selected | OUP Author Guidelines |
-| Accepted final manuscript should be double spaced except tables and figures; figure alt text is required in the main manuscript | OUP Author Guidelines |
+| Accepted final manuscript should be double spaced except tables and figures; resolution-dependent artwork at 1200 dpi; alt text is requested at submission for images, graphs, and tables | OUP Author Guidelines |
 | Current managing editor, co-editors, Data Editor, and associate-editor section | OUP Editorial Board |
 
 ## Live-check items before upload

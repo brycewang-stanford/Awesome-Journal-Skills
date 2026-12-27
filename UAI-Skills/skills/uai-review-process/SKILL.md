@@ -116,9 +116,10 @@ outperform any generic advice about "what UAI wants".
 
 ## Confidentiality and conduct boundaries
 
-- Submissions are confidential inputs to the process; do not quote reviews publicly or
-  contact reviewers. Escalation path is the program chairs (uai2027chairs+program
-  at gmail.com for this cycle).
+- Submissions are confidential inputs to the process; do not quote reviews publicly
+  while review is open (for accepted papers UAI itself publishes reviews and responses on
+  OpenReview after decisions) or contact reviewers. Escalation path is the program chairs
+  (uai2027chairs+program at gmail.com for this cycle).
 - The AUAI code of conduct covers the review ecosystem, official communication
   channels, and social media, and names fabrication, falsification, and plagiarism as
   misconduct.

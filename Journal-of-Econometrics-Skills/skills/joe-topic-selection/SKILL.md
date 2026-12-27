@@ -22,10 +22,10 @@ So the test is two-sided. Ask:
 2. **Is the advance real?** A better estimator (efficiency, robustness, weaker assumptions), a new test with proven size/power properties, a new identification result, or new asymptotics — not a relabeling of a known method.
 3. **Is there an economic anchor?** JoE prizes methods *motivated by and useful for* economics, ideally with an empirical illustration, not abstract statistics.
 
-## Three submission tracks shape topic fit
+## Issue types shape topic fit
 
 - **Regular Issues** — standalone methodological papers (the default).
-- **Annals Issues** — focused volumes on a coherent theme.
+- **Annals Issues** — by invitation, to mark special events.
 - **Themed Issues** — topic-based collections, often conference-originated, where proposers may serve as **Guest Associate Editors**. If your work fits an active theme, that route can be a strong fit; check the live Themes page for current calls.
 
 ## Decision shortcuts
@@ -48,7 +48,7 @@ Use this as a second-pass capability check. First lock the estimand or theorem, 
 
 - **Primary move:** Score fit, novelty, evidence readiness, and audience ownership; reject prestige-only targeting when a sibling venue owns the contribution.
 - **Decision ledger:** return `claim / evidence / blocker / next edit` rows so the next pass can patch the manuscript directly.
-- **Neighbor test:** compare against Econometric Theory for proof-first work, JBES for applied statistical methods, Quantitative Economics for economics-theory methods; if the neighboring outlet has the stronger audience claim, recommend re-routing before polishing.
+- **Neighbor test:** compare against Econometric Theory for proof-first work, JBES for applied statistical methods, Quantitative Economics for quantitative and computational economics; if the neighboring outlet has the stronger audience claim, recommend re-routing before polishing.
 - **Verification floor:** before submission-ready advice, re-open `resources/official-source-map.md` for volatile rules and name the one unresolved fact that could change the recommendation.
 
 ## Output format
@@ -58,7 +58,7 @@ Use this as a second-pass capability check. First lock the estimand or theorem, 
 【Existing methods & their failure】...
 【Proposed advance】estimator / test / identification / asymptotics
 【Economic anchor / illustration】...
-【Track】Regular / Annals / Themed
+【Track】Regular / Themed / Annals if invited
 【Verdict】JoE fit / field journal / theory venue
 【Next step】joe-literature-positioning
 ```

@@ -1,11 +1,8 @@
 # EPSL Exemplars Library (sub-field × contribution type)
 
-> **Verification status, 2026-07-16.** Three entries below were confirmed against web sources during
-> pack construction (Watson & Harrison 1983, including its DOI; Zhong & Zuber 2001; Cheng et al.
-> 2013). The remaining entries are canonical, very highly cited EPSL papers known from the field's
-> standard literature; their bibliographic details are given as commonly cited, and you should
-> **confirm each on ScienceDirect or via its DOI before citing** — that check takes seconds and this
-> file deliberately avoids inventing page-level claims beyond what is standard.
+> **Verification status, 2026-12-28.** The title, authors, year, volume and pages of every entry below were
+> confirmed against Crossref records. Still **open each paper on ScienceDirect or via its DOI before
+> citing** — that check takes seconds and this file deliberately avoids page-level claims about content.
 >
 > **Sibling-confusion guard.** EPSL (Elsevier, ISSN 0012-821X) is not *Geophysical Research Letters*
 > (AGU), *Earth and Planetary Science* (other publishers), *Physics of the Earth and Planetary
@@ -38,7 +35,7 @@ its self-check question of your own draft.
     your own samples?
 
 - **Hofmann (1988), "Chemical differentiation of the Earth: the relationship between mantle,
-  continental crust, and oceanic crust," EPSL 90, 297–314.** (confirm on ScienceDirect)
+  continental crust, and oceanic crust," EPSL 90, 297–314.** (verified)
   - **Why:** turns trace-element systematics into a framework for how the silicate Earth
     differentiated — a synthesis whose organizing quantities (compatibility ordering, reservoir
     complementarity) the field still uses.
@@ -46,14 +43,14 @@ its self-check question of your own draft.
     labels?
 
 - **Blichert-Toft & Albarède (1997), "The Lu-Hf isotope geochemistry of chondrites and the evolution
-  of the mantle-crust system," EPSL 148, 243–258.** (confirm on ScienceDirect)
+  of the mantle-crust system," EPSL 148, 243–258.** (verified)
   - **Why:** nails a reference parameter (the chondritic Lu-Hf frame) that every εHf value depends
     on — infrastructure-grade geochemistry with journal-wide consequences.
   - **Self-check:** if your paper revises a reference value, do you show what downstream
     interpretations change?
 
 - **Bouvier, Vervoort & Patchett (2008), "The Lu–Hf and Sm–Nd isotopic composition of CHUR:
-  constraints from unequilibrated chondrites…," EPSL 273, 48–57.** (confirm on ScienceDirect)
+  constraints from unequilibrated chondrites…," EPSL 273, 48–57.** (verified)
   - **Why:** the modern re-anchoring of the same reference frame — a model of how re-measuring a
     "known" constant with better traceability is letters-worthy when the constant underpins a field.
   - **Self-check:** is your improved precision *decisive* for some interpretation, or just smaller
@@ -62,13 +59,13 @@ its self-check question of your own draft.
 ## Geochronology & surface processes
 
 - **Lal (1991), "Cosmic ray labeling of erosion surfaces: in situ nuclide production rates and
-  erosion models," EPSL 104, 424–439.** (confirm on ScienceDirect)
+  erosion models," EPSL 104, 424–439.** (verified)
   - **Why:** the theoretical foundation that made in-situ cosmogenic nuclides a dating and
     erosion-rate tool — method-establishing physics with an explicit user manual for a community.
   - **Self-check:** does your methods advance come with the framework others need to apply it?
 
 - **von Blanckenburg (2005), "The control mechanisms of erosion and weathering at basin scale from
-  cosmogenic nuclides in river sediment," EPSL 237, 462–479.** (confirm on ScienceDirect)
+  cosmogenic nuclides in river sediment," EPSL 237, 462–479.** (verified)
   - **Why:** a synthesis that converts a decade of scattered basin studies into process-level rules
     for what sets erosion rates — the shape of a strong (invited-review-style) EPSL synthesis.
   - **Self-check:** does your synthesis extract *controls*, or catalogue rates?
@@ -84,7 +81,7 @@ its self-check question of your own draft.
 ## Geophysics & geodynamics
 
 - **Hirth & Kohlstedt (1996), "Water in the oceanic upper mantle: implications for rheology, melt
-  extraction and the evolution of the lithosphere," EPSL 144, 93–108.** (confirm on ScienceDirect)
+  extraction and the evolution of the lithosphere," EPSL 144, 93–108.** (verified)
   - **Why:** couples experimental rheology to a planetary-scale consequence (how dehydration
     stiffens the oceanic plate) — the classic EPSL move of one mechanism reorganizing several
     observations.
@@ -92,7 +89,7 @@ its self-check question of your own draft.
     motivated it?
 
 - **Dziewonski, Lekic & Romanowicz (2010), "Mantle Anchor Structure: an argument for bottom-up
-  tectonics," EPSL 299, 69–79.** (confirm on ScienceDirect)
+  tectonics," EPSL 299, 69–79.** (verified)
   - **Why:** reads global tomography for its lowest-order, longest-lived structure and proposes a
     directional hypothesis for mantle dynamics — interpretation bold enough to be testable.
   - **Self-check:** does your structural result end in a hypothesis someone can falsify?
@@ -106,7 +103,7 @@ its self-check question of your own draft.
   - **Self-check:** does your model target a specific, named observable of the body?
 
 - **Marty (2012), "The origins and concentrations of water, carbon, nitrogen and noble gases on
-  Earth," EPSL 313–314, 56–66.** (confirm on ScienceDirect)
+  Earth," EPSL 313–314, 56–66.** (verified)
   - **Why:** budgets Earth's volatiles from isotopic systematics into a coherent delivery story —
     cosmochemistry, mantle geochemistry, and atmosphere science made mutually accountable.
   - **Self-check:** do your budget's inputs and uncertainties trace to stated reservoir values?

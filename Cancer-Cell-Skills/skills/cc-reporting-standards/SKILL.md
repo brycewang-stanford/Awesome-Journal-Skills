@@ -17,10 +17,11 @@ description: Use when assembling STAR Methods and the Key Resources Table for a 
 Cell Press uses **STAR Methods** (Structured, Transparent, Accessible Reporting). Organize methods under standardized headings:
 
 1. **Key Resources Table (KRT)** — at the top; tabulates every critical reagent/resource with source, identifier, and RRID.
-2. **Resource availability** — Lead contact; Materials availability (plasmids, cell lines, mouse strains); Data and code availability.
-3. **Experimental model and study participant details** — cell lines, animals, human subjects, organoids/PDX provenance.
-4. **Method details** — full protocols, reproducible by an expert.
-5. **Quantification and statistical analysis** — what test, what `n`, what software (links to `cc-statistics`).
+2. **Experimental model and study participant details** — cell lines, animals, human subjects, organoids/PDX provenance.
+3. **Method details** — full protocols, reproducible by an expert.
+4. **Quantification and statistical analysis** — what test, what `n`, what software (links to `cc-statistics`).
+
+**Resource availability** — Lead contact; Materials availability (plasmids, cell lines, mouse strains); Data and code availability — is a separate main-text section between the Discussion and the Acknowledgments, not a STAR Methods heading.
 
 ## Key Resources Table — what must carry an RRID / identifier
 
@@ -84,7 +85,7 @@ the RRID or the KO/KD validation treats the reagent as unverified.
 Walk the Methods in the order an in-house editor will:
 
 1. Is the **KRT at the top**, with a row for every antibody, line, organism, plasmid, oligo, dataset, and software?
-2. Does **Resource availability** name the lead contact and state materials + data + code availability explicitly?
+2. Does **Resource availability** (main text, after the Discussion) name the lead contact and state materials + data + code availability explicitly?
 3. Are **cell lines** authenticated (STR), mycoplasma-negative, and cross-checked against the ICLAC misidentified-lines register?
 4. Do **animal** subsections give species/strain/sex/age, sample-size rationale, randomization, and blinded outcome scoring?
 5. Are **all** newly generated large datasets deposited with accessions echoed in both the KRT and the availability statement?

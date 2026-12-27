@@ -22,7 +22,7 @@ description: Use for measurement rigor in 《南开管理评论》 (Nankai Busin
 | 类型 | 指标 | 经验门槛 |
 |------|------|----------|
 | 收敛效度 | 标准化载荷显著且较高；**AVE** | 载荷 > 0.50（宜 > 0.70）；AVE > 0.50 |
-| 区分效度 | Fornell-Larcker：√AVE > 构念间相关 | 或 **HTMT** < 0.85（严格 0.90） |
+| 区分效度 | Fornell-Larcker：√AVE > 构念间相关 | 或 **HTMT** < 0.85（宽松 0.90） |
 | 内容效度 | 量表来源、专家评议、预测试 | 翻译-回译，本土化适配 |
 | 结构效度 | 验证性因子分析（CFA）拟合 | 见 nbr-survey-sem 拟合标准 |
 

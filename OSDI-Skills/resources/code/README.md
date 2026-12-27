@@ -26,7 +26,7 @@ python3 ../../../shared-resources/ml-conference-methods/code/check_repro_package
   runnable demo. Earlier cycles also graded Functional/Reproduced — check the current
   Call for Artifacts before optimizing for the wrong badge.
 - **Timing.** OSDI artifacts are submitted **after (conditional) acceptance** (May 8,
-  2026, 8:59 pm PDT in the '26 cycle; '27 dates 待核实) — anonymity rules differ from
+  2026, 8:59 pm PDT in the '26 cycle; '27 dates not published on 2026-12-28) — anonymity rules differ from
   submission time.
 - **Systems-artifact realities** the script cannot see: kernel-version and hardware
   dependencies, testbed/cluster access instructions, trace and dataset licensing, and

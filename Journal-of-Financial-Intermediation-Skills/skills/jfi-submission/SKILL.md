@@ -1,6 +1,6 @@
 ---
 name: jfi-submission
-description: Use when running the final pre-submission preflight for the Journal of Financial Intermediation (JFI) via Editorial Manager — the US$500 non-refundable new-submission fee, the system-built review PDF, a <=250-word abstract, 1-7 English keywords, optional Highlights and SSRN preprint, Option C data links/statements, and the mandatory generative-AI disclosure. Final checks; it does not draft content.
+description: Use when running the final pre-submission preflight for the Journal of Financial Intermediation (JFI) via Editorial Manager — the US$500 non-refundable new-submission fee, the system-built review PDF, a <=250-word abstract, 1-7 English keywords, optional Highlights and SSRN preprint, Option C data links/statements, and the generative-AI disclosure when such tools were used. Final checks; it does not draft content.
 ---
 
 # Submission Preflight (jfi-submission)
@@ -14,16 +14,19 @@ description: Use when running the final pre-submission preflight for the Journal
 ## Process facts (verified 2026-06-22; re-confirm on the official Guide for Authors)
 
 - JFI is published by **Elsevier** (ISSN 1042-9573); submission is via **Editorial Manager**, which
-  converts uploaded files into a **single PDF** for peer review. Editable files (Word/LaTeX) are needed
-  only for typesetting **after** acceptance.
+  converts uploaded files into a **single PDF** for peer review. Upload **editable source files**
+  (Word/LaTeX) for the whole submission; a PDF is not an acceptable source file.
 - A **US$500 submission fee** applies to all new submissions, paid in Editorial Manager **before** the
   paper is considered; **desk-rejected papers are not refunded**. Transferred manuscripts do not pay
   another submission fee.
 - Requires a concise factual **abstract not exceeding 250 words** and **1-7 English keywords**.
 - **"Your-paper-your-way":** no strict reference style at submission as long as it is internally
   consistent; the author–date Elsevier style is applied at proof.
-- A **Declaration of Generative AI and AI-assisted technologies in the writing process** must appear
+- A **Declaration of generative AI and AI-assisted technologies in the manuscript preparation process** must appear
   **before the References** if such tools were used; AI cannot be an author.
+- **AI-made images** (rule changed in 2026, read 2026-12-28): explanatory visuals and plots generated reproducibly from the
+  data are allowed, but disclose them in **each caption** and in the AI declaration. AI must not create or alter images
+  of primary observed or experimental data.
 - Optional but encouraged: **Highlights** (3–5 bullets, max 85 characters each) and free **SSRN** preprint
   posting during submission (not prior publication).
 

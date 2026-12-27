@@ -49,7 +49,7 @@ doubt, not by promising future work.
 - **vs. ICSE:** ICSE is the general-SE flagship on a larger stage with its own (sometimes
   multi-cycle) structure. ICSME is the maintenance/evolution-focused venue; a paper accepted at
   either would differ in framing, not just calendar.
-- **vs. MSR/SCAM:** its co-located siblings review mining-for-its-own-sake and source-analysis
+- **vs. MSR/SCAM:** these sibling venues review mining-for-its-own-sake and source-analysis
   machinery; ICSME reviewers ask what the maintenance *payoff* is.
 
 ## Who reads you

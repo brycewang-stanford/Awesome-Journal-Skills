@@ -32,8 +32,8 @@ bar (see [`../../skills/hri-writing-style/SKILL.md`](../../skills/hri-writing-st
 self-check question before claiming your paper is "HRI-shaped," and note which of the five tracks
 (User Studies / Technical / Design / Theory and Methods / Systems) it would enter.
 
-Two rows are HRI **Best Paper** honorees, so they also model what "the community's highest bar"
-looks like at this venue.
+One row (Mumm & Mutlu) won an HRI best-paper award, so it also models what "the community's highest
+bar" looks like at this venue.
 
 ---
 
@@ -42,8 +42,9 @@ looks like at this venue.
 ### User study — trust / safety (User Studies track)
 
 - **Robinette, Li, Allen, Howard & Wagner, "Overtrust of Robots in Emergency Evacuation
-  Scenarios," HRI 2016 (11th ACM/IEEE HRI).** Verified: dblp `rec/conf/hri/RobinetteLAHW16`;
-  widely recognized as an HRI 2016 Best Paper. A controlled study in which participants chose
+  Scenarios," HRI 2016 (11th ACM/IEEE HRI).** Verified: dblp `rec/conf/hri/RobinetteLAHW16`
+  and the [HRI 2016 program](https://humanrobotinteraction.org/2016/program/index.html), whose award
+  list does not include it (read 2026-12-28). A controlled study in which participants chose
   whether to follow a robot's guidance during a simulated emergency, including after seeing the
   robot perform poorly.
   - **Why it is an exemplar:** it asks a crisp behavioral question — *do people over-trust a robot
@@ -55,8 +56,10 @@ looks like at this venue.
 ### User study — social interaction / proxemics (User Studies track)
 
 - **Mumm & Mutlu, "Human-Robot Proxemics: Physical and Psychological Distancing in Human-Robot
-  Interaction," HRI 2011 (6th ACM/IEEE HRI).** Verified: HRI 2011 Best Paper (official 2011
-  best-paper listing) / dblp. A controlled study of how a robot's gaze and likability shape the
+  Interaction," HRI 2011 (6th ACM/IEEE HRI).** Verified: HRI 2011 best-paper award, "Most
+  Interesting Experimental Finding" category
+  ([official 2011 listing](https://humanrobotinteraction.org/2011/2011/03/best-paper-awards/index.html))
+  / dblp. A controlled study of how a robot's gaze and likability shape the
   physical and psychological distance people keep from it.
   - **Why it is an exemplar:** it operationalizes a **theory-grounded construct** (proxemics) into
     measurable robot manipulations and human responses, connecting a social-science idea to an

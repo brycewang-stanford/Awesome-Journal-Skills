@@ -24,7 +24,7 @@ JAR referees are accounting economists who know the capital-markets, disclosure,
 
 ## Get the venue right
 
-- **JAR**: empirical-archival capital-markets identity (Ball-Brown lineage), strong analytical/experimental streams; **requires** posted data and code. Best for clean-identification, economically consequential accounting questions.
+- **JAR**: empirical-archival capital-markets identity (Ball-Brown lineage), strong analytical/experimental streams; **requires** a data description and posted code. Best for clean-identification, economically consequential accounting questions.
 - **JAE**: positive, contracting/disclosure economics; **encourages** code sharing.
 - **TAR (AAA)**: broad scope across all accounting subfields and methods.
 - **RAST / CAR**: respected empirical homes with their own scopes.
@@ -78,5 +78,5 @@ The after version names the stream, states what is economically *open*, and pins
 
 ## Resources
 
-- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — official JAR/Chicago Booth/Wiley URLs (accessed 2026-06-01)
+- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — official JAR/Chicago Booth/Wiley URLs (access dates in the map)
 - [`../../resources/external_tools.md`](../../resources/external_tools.md) — empirical-accounting data sources and tooling

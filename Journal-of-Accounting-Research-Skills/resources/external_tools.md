@@ -60,12 +60,12 @@ current JAR/Chookaszian Center and Wiley policies before using any resource.
 
 | Tool | Note |
 |------|------|
-| Zotero / EndNote / Mendeley | Configure to a **JAR / Chicago author-date** style, then reconcile against recent JAR articles |
+| Zotero / EndNote / Mendeley | Configure to the **JAR house style** (year in square brackets), then reconcile against recent JAR articles |
 | Overleaf / LaTeX | Common in archival accounting; verify Wiley Research Exchange accepts your format |
 | Grammarly | Language polish |
 
-JAR uses a custom author-date house style (consistent with Chicago author-date conventions);
-it is **not** APA/numeric. Match the citation and reference formatting of recent JAR articles.
+JAR uses its own author-date house style with the year in square brackets, e.g. Jones and
+Smith [1992]; it is **not** APA/numeric. Match the citation and reference formatting of recent JAR articles.
 
 ## 4. Submission, Fees & Process
 

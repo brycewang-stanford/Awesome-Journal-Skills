@@ -14,7 +14,7 @@ description: Use when positioning a Journal of Marketing (JM) manuscript in the 
 
 ## JM's positioning bar: a substantive conversation, not a gap
 
-JM's stated exclusion is sharp: papers that "merely replicate existing theory or findings or apply an existing set of findings to a new context" are rejected as not offering sufficiently new insight. That makes the classic "gap in the literature" move insufficient at JM. A gap is not a contribution; a **substantively important question whose answer changes what the field and practitioners believe** is. Position the paper as **joining and advancing a real marketing conversation** — about a market, customer, channel, brand, or policy problem — and show what new, consequential understanding you add.
+JM's stated exclusion is sharp: articles with a primary focus on "replicating existing theory or findings or applying an existing set of findings to a new context" are not considered, because they do not offer sufficiently new insight. That makes the classic "gap in the literature" move insufficient at JM. A gap is not a contribution; a **substantively important question whose answer changes what the field and practitioners believe** is. Position the paper as **joining and advancing a real marketing conversation** — about a market, customer, channel, brand, or policy problem — and show what new, consequential understanding you add.
 
 ## How to position
 

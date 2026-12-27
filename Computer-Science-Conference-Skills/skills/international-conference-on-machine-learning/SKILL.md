@@ -75,7 +75,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Verified for ICML 2027 only:
   - Main body at most 8 pages, with unlimited references and appendices in the same PDF; LaTeX only, `icml2027` style.
   - Double-blind on OpenReview, two-stage: first-stage rejections by February 23, 2027, final decisions May 3, 2027.
-  - An impact statement and an AI Disclosure Statement are both required and do not count toward the page limit.
+  - An impact statement (not needed for position papers) and an AI Disclosure Statement are both required and do not count toward the page limit.
   - A nonrefundable $20 submission fee per paper, due January 28, 2027 AoE; unpaid papers without a waiver are desk-rejected. The fee is waived on request if all authors are from institutions in low-income economies, and reduced to $10 if all are from low-income or lower-middle-income economies.
   - At most 20 submissions per author; each submission names an eligible reciprocal reviewer at abstract registration. If no author is eligible the paper is exempt, but each author may be on only one such paper. Authors on 3 or more submissions must serve on the program committee.
   - Author lists are frozen after the abstract deadline; the organizers ask co-authors to create OpenReview profiles by December 31, 2026.

@@ -73,12 +73,12 @@ current access terms before use. Verify volatile RoF specifics on the official p
 - Remember the **hard 60-page cap includes figures and tables** — budget exhibit space deliberately.
 
 ## 6. Reproducibility & the RoF Code Sharing and Data Availability Policy
-- Policy applies to papers **first submitted on/after 1 January 2022**: provide replication programs (with software details + comments), actual data if non-proprietary (or a **pseudo-dataset + log files** if proprietary), a **Data Availability Statement**, and **formatted dataset citations**.
-- It is a **condition of publication**: accepted papers appear online only **after code is received**, unless an exception is requested in the **cover letter at initial submission**.
-- Packages are hosted on the **OUP website as supplementary material** (no separate named archive). Verify current wording on `revfin.org/code-sharing-policy/`.
+- Policy applies to papers **first submitted on/after 1 January 2022**: accepted papers provide replication programs (with software details + comments), the data (encouraged if non-proprietary) or a **pseudo-dataset + log files**, a **Data Availability Statement**, and **formatted dataset citations**.
+- It is a **condition of publication**: accepted papers appear online only **after the package is submitted and approved**, unless an exception is requested in the **cover letter at initial submission**.
+- Packages are deposited in the **Review of Finance Dataverse** and get a permanent DOI (policy updated 30 October 2026). Verify current wording on `revfin.org/code-sharing-policy/`.
 
 ## 7. Writing & references
-- Reference managers: Zotero, BibTeX/BibLaTeX, EndNote — set to **Chicago** style.
+- Reference managers: Zotero, BibTeX/BibLaTeX, EndNote — any consistent format at initial submission (Chicago is a safe default); RoF house format after conditional acceptance.
 - Typesetting: LaTeX (TeX Live / MacTeX, Overleaf); export a clean **PDF** (first page numbered page 1) per RoF formatting.
 
 ## 8. Process & portal
@@ -88,7 +88,7 @@ current access terms before use. Verify volatile RoF specifics on the official p
 | Submission fee | **EUR 350 regular / EUR 300 EFA members**; verify current amount |
 | Fast-Track | **EUR 900** first submission, **14-day** decision; verify before paying |
 | Review model | **Double-blind**; two-round decision philosophy |
-| Replication deposit | Required as a condition of publication; OUP supplementary hosting |
+| Replication deposit | Required as a condition of publication; Review of Finance Dataverse |
 | Publisher | Oxford University Press for the **EFA** |
 
 ## 9. Cautions

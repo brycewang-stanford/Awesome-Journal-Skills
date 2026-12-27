@@ -111,8 +111,8 @@ Observed failure modes, in descending frequency:
   DOI (Zenodo or institutional) for the frozen state the paper describes.
 - Register resources where the community looks: `ir_datasets` integration, a
   Hugging Face dataset card, or TREC-adjacent registries as fits the artifact.
-- Badging: ACM defines artifact badges, but whether SIGIR applies them this cycle was
-  not verifiable (待核实) — treat badges as optional polish, run-file hygiene as core.
+- Badging: ACM defines artifact badges, but no SIGIR 2027 call or policies
+  page offers them (read 2026-12-28) — treat badges as optional polish, run-file hygiene as core.
 
 ## Output format
 

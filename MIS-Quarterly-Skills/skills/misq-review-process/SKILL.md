@@ -21,7 +21,7 @@ The routing is two-tier and distinctive:
 2. if it advances, the paper goes to **external reviewers**;
 3. the **Senior Editor owns the decision**, informed by the AE's and reviewers' input.
 
-This SE-owns-the-decision structure (with the EIC overseeing) differs from INFORMS-style departmental area-editor desks; whether MISQ runs a formal area-editor desk structure is 待核实. The current Editor-in-Chief is Susan A. (Sue) Brown (University of Arizona; term began Jan 1, 2024, exact end date 待核实) — verify the masthead before relying on it.
+This SE-owns-the-decision structure (with the EIC overseeing) differs from INFORMS-style departmental area-editor desks; the review-process page describes no area-editor desk (read 2026-12-28). The EIC screens each submission and assigns the Senior Editor. The current Editor-in-Chief is Susan A. (Sue) Brown (University of Arizona; term January 2024 – December 2028) — verify the masthead before relying on it.
 
 ## Read the decision letter for what it actually says
 
@@ -30,7 +30,7 @@ This SE-owns-the-decision structure (with the EIC overseeing) differs from INFOR
 | **Major revision** | The SE sees a path; substantial work expected | A genuine opportunity — take every point seriously |
 | **Minor revision** | Close; specific fixes remain | Address precisely; do not reopen settled issues |
 | **Reject (with reasons)** | Not viable here as framed | Mine the reasons; consider a different framing/venue |
-| **Reject and resubmit** (if offered) | Core idea has promise; current execution does not | Treat as a near-new paper |
+| **Reject, new submission allowed** (rare; MISQ has no reject-and-resubmit decision) | The SE's letter says a significantly revised version may come back | Submit as new: prior manuscript number, 2–3 page change summary, copy of the rejected paper, editor and reviewer nominations |
 
 Expect **one or more rounds of revision** — first-round acceptance is essentially unheard of. The SE's letter, not any single reviewer, is the authoritative guide to what must change.
 
@@ -49,7 +49,7 @@ When reviewers conflict, the SE letter signals priorities. Identify which concer
 
 - [ ] You can name the SE's top priorities from the letter
 - [ ] You distinguish SE-endorsed points from individual-reviewer points
-- [ ] You correctly classify the decision (major/minor/reject/reject-and-resubmit)
+- [ ] You correctly classify the decision (major/minor/reject)
 - [ ] You know which tradition-specific rigor standard you are being held to
 - [ ] Expectations set for multiple revision rounds
 
@@ -62,7 +62,7 @@ When reviewers conflict, the SE letter signals priorities. Identify which concer
 ## Output format
 
 ```
-【Decision class】major / minor / reject / reject-and-resubmit
+【Decision class】major / minor / reject (new submission allowed?)
 【SE priorities】ranked list from the letter
 【SE-endorsed vs reviewer-only points】...
 【Rigor standard in play】behavioral / economics / design science / qualitative

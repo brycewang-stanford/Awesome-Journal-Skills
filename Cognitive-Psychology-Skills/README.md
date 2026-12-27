@@ -38,11 +38,11 @@ Its constraints differ sharply from a short-report or a purely empirical social-
 | Analysis              | **Model fitting + comparison** (AIC/BIC/Bayes factors) + **recovery**           | A single fit with no rival/recovery is not persuasive            |
 | Hierarchy             | **(G)LMMs / hierarchical Bayesian** over crossed subject/item variance          | Aggregating to cell means inflates false positives               |
 | Exhibits              | Figures **overlay model fit on data**; a model-comparison table                 | Bars of means hide what the venue cares about                    |
-| Publisher / portal    | **Elsevier** / **Editorial Manager**                                            | Complete the Elsevier research-data + competing-interest declarations |
-| Open science          | Share **data + model/analysis code + materials**; fits regenerate from code     | Code transparency is the venue-specific must                      |
+| Publisher / portal    | **Elsevier** / **Editorial Manager**                                            | Competing-interest declaration required (uploaded file); data availability statement encouraged |
+| Open science          | Share **data + model/analysis code + materials**; fits regenerate from code     | Encouraged by the journal (Elsevier Option B); this pack treats code as a must |
 
 Volatile specifics (current editor, review model, length guidance, abstract limit, data/code policy
-wording, accepted article types) change — items not directly confirmed are marked **待核实** in
+wording, accepted article types) change — how each was read and what to recheck is listed in
 [`resources/official-source-map.md`](resources/official-source-map.md). **Verify on the official page.**
 
 ---
@@ -127,8 +127,8 @@ positioning, and co-design experiments with the model — iterate `cogpsych-theo
 
 ### Resources
 
-- [`resources/external_tools.md`](resources/external_tools.md) — modeling frameworks (Stan/JAGS/PyMC), model comparison (`loo`, Bayes factors), mixed models (`lme4`/`brms`), repositories (OSF/Mendeley Data/Zenodo), reproducibility tooling
-- [`resources/official-source-map.md`](resources/official-source-map.md) — official Elsevier / ScienceDirect URLs behind every fact, with 待核实 markers
+- [`resources/external_tools.md`](resources/external_tools.md) — modeling frameworks (Stan/JAGS/PyMC), model comparison (`loo`, Bayes factors), mixed models (`lme4`/`brms`), repositories (Mendeley Data/Dataverse/Zenodo), reproducibility tooling
+- [`resources/official-source-map.md`](resources/official-source-map.md) — official Elsevier / ScienceDirect URLs behind every fact, with access dates and live-check rules
 - [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) — a before→after Introduction in the journal's model-driven house style (fictional)
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) — real, web-verified _Cognitive Psychology_ papers by topic × method, with a sibling-journal omission guard
 
@@ -150,7 +150,7 @@ positioning, and co-design experiments with the model — iterate `cogpsych-theo
 
 - It does not write a submittable manuscript for you
 - It does not simulate any specific editor's or reviewer's taste
-- It does not assert volatile metadata (current editor, review model, length guidance, data/code policy wording) — verify on the official page; unverified items are marked 待核实
+- It does not keep volatile metadata current for you (editor, review model, length guidance, data/code policy wording) — the source map dates each fact; verify on the official page
 - It does not decide whether your model is a genuine theoretical advance — that is the researcher's call
 
 ---

@@ -17,7 +17,7 @@ with the new Call for Papers.
   https://learningtheory.org/colt2026/
 - Association for Computational Learning (parent body): https://www.learningtheory.org/
 - PMLR proceedings index (all COLT volumes): https://proceedings.mlr.press/
-  - COLT 2025 = v291; COLT 2024 = v247. The current edition's volume is announced at
+  - COLT 2026 = v336; COLT 2025 = v291; COLT 2024 = v247. The current edition's volume is announced at
     publication time.
 
 ## Author-side checks against the live cycle

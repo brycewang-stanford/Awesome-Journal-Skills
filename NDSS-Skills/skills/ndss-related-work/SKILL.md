@@ -17,7 +17,7 @@ distinguish by mechanism, not by adjective.
 | --- | --- | --- |
 | Flagships | NDSS, IEEE S&P, USENIX Security, CCS (last ~3-4 years) | The nearest neighbors and your delta against each |
 | Specialists | PETS, IMC, ACSAC, RAID, EuroS&P, WOOT | Depth in your sub-area; measurement lineage |
-| Co-located ecosystem | NDSS workshops (e.g., BAR, USEC, MADWeb — 2026 list verified) | Early-stage versions of your idea often surface here first |
+| Co-located ecosystem | NDSS workshops (e.g., BAR and MADWeb in 2026 and 2027; USEC in 2026, not on the [2027 list](https://www.ndss-symposium.org/ndss2027/co-located-events/)) | Early-stage versions of your idea often surface here first |
 | Non-academic record | CVEs, vendor advisories, IETF drafts/RFCs, incident writeups | Whether practitioners already know your "novel" issue |
 | Preprints | arXiv (cs.CR), IACR ePrint | Concurrent work; cite, date, and differentiate |
 

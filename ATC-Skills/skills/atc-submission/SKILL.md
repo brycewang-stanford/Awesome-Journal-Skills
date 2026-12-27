@@ -91,7 +91,7 @@ self-citation. Mirror any linked repository behind a blind service before upload
 |---|---|---|
 | First two pages do not stand alone | Round-one failure | Rewrite abstract + intro so scope, motivation, idea, delta, positioning, and evidence all appear by page 2 |
 | Body plus appendix over the 12/6-page budget | Desk-reject-grade | Cut, or move peripheral material to the artifact — the appendix no longer absorbs overflow |
-| An author on three or more submissions | Desk-reject for all that author's papers | Decide which two papers that author stays on before submission |
+| An author on three or more submissions | Chairs may desk-reject all that author's papers | Decide which two papers that author stays on before submission |
 | Format altered (margins, column width, shrunk font) | Desk-reject ground | Recompile with the recommended `acmart` setup; recover space editorially |
 | Identity leak in PDF, artifact, system name, or self-citation | Anonymity violation | Re-anonymize, re-host, scrub metadata, third-person self-cites |
 | Same work under review elsewhere | Not permitted | Withdraw one venue before submitting |
@@ -104,8 +104,9 @@ self-citation. Mirror any linked repository behind a blind service before upload
 3. Run the double-blind checks on the **final** PDF and the **final** artifact archive — not drafts.
 4. Fill every HotCRP field — track, topics, conflicts, resubmission summary — a day early; the
    author list is frozen once submitted.
-5. Target **19 January 2027, AoE**, not local midnight (the HotCRP `/deadlines` page was still
-   empty on 2026-11-24 — confirm the clock there).
+5. Register the paper on HotCRP by **12 January 2027, AoE**, and submit by **19 January 2027, AoE**, not
+   local midnight. The call names no registration deadline, but https://atc27.hotcrp.com/deadlines showed
+   one on 2026-12-28 (printed with the year 2026) — reopen that page early in January.
 6. Re-download the uploaded PDF and read it cold to confirm it is the file you meant.
 
 ## Reverify each cycle

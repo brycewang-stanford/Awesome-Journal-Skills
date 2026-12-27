@@ -12,29 +12,29 @@ description: Use when running the final pre-submission preflight for Research Po
 - Confirming length, abstract, anonymization, and declaration rules are RP-compliant
 - Making sure the paper will not trip the out-of-scope desk screen
 
-## Process facts (source map refreshed 2026-06，editor/fee 项再核实于 2026-06-22；以官网为准)
+## Process facts (source map refreshed 2026-12-28；以官网为准)
 
 - RP is **Elsevier's** flagship innovation-studies journal (Print ISSN 0048-7333); manuscripts go through the **Elsevier online submission system** (Editorial Manager), which assembles a single PDF for review; editable source files (Word/LaTeX) are required at acceptance for typesetting.
 - **Review model: double-blind** — upload author names and affiliations on a separate title page; the manuscript must be anonymized; author identities are concealed from referees and vice versa (re-verified 2026-11-24).
 - **Article types & length:** full articles ~**8,000–10,000 words** including footnotes, references, and text in tables; **Research Notes** ~**3,000–5,000 words** (not a faster, lighter article — a Note requires a cover letter explaining its rationale, contribution, and why the Note format) (re-verified 2026-11-24).
-- **Scope desk-screen:** a paper whose literature is "almost entirely economics or management journals" is likely desk-rejected as out of scope; the cover letter and references must show innovation-studies (SPRU-tradition) grounding (检索于 2026-06；以官网为准).
-- **Data & code:** include a data (and, where relevant, code) availability statement; verify the exact policy and any mandatory statement wording on the guide for authors (待核实).
-- **Editorial routing:** RP runs a **distributed editorial team (no single Editor-in-Chief)**; **Maria Savona** (SPRU / Luiss) is the **Coordinating Editor** (verified 2026-06-22; on 2026-11-24 the board page still lists her under Editors, title 待核实). Address the cover letter to the journal and name the *innovation-studies area* so it routes to the right handling editor, rather than to one person by name.
+- **Scope desk-screen:** a paper whose literature is "almost entirely economics or management journals" is likely desk-rejected as out of scope; the cover letter and references must show innovation-studies (SPRU-tradition) grounding (RP FAQ, search rendering 2026-12-28；以官网为准).
+- **Data & code:** state data availability during submission; a reason is required if the data cannot be accessed or posted, and the statement appears with the published article. The guide counts software and code as research data but prescribes no fixed wording (guide for authors, 2024-02 archive capture read 2026-12-28; submission-form rule re-verified 2026-11-24).
+- **Editorial routing:** RP runs a **distributed editorial team (no single Editor-in-Chief)**; **Maria Savona** (SPRU / Luiss) is the **Coordinating Editor** (re-verified 2026-12-28 on her University of Sussex profile). **You choose the handling editor at submission**: pick the RP Editor whose expertise is closest to the paper, but nobody who, in the last five years, was at the same institution as you or a co-author, worked with any of you, or had another professional or personal relationship with any of you; raise doubtful cases in the cover letter, because an undeclared conflict leads to rejection (RP FAQ, 2026-12-28). Name the *innovation-studies area* in the cover letter.
 - **Fees:** publishing via the **subscription route carries no APC and no submission fee**; the optional gold **open-access APC is USD 4,500 excluding taxes** on the journal home (re-verified 2026-11-24; Elsevier shows a personalized APC by country/affiliation, so confirm the exact figure live). There is no society-style per-submission fee.
-- **Front matter (re-verified 2026-11-24):** abstract ≤ **250 words**; **1 to 7 keywords**; **highlights required at submission** (3 to 5 bullets, ≤ 85 characters each, separate editable file); a generative-AI declaration section if AI was used. Whether JEL codes are still requested is 待核实.
+- **Front matter (re-verified 2026-11-24):** abstract ≤ **250 words**; **1 to 7 keywords**; **highlights required at submission** (3 to 5 bullets, ≤ 85 characters each, separate editable file); a generative-AI declaration section if AI was used. Whether JEL codes are still requested is 待核实 (the 2024 guide asked for up to 6; no current page read on 2026-12-28 mentions them).
 
 ## Preflight checklist
 
 ### Scope & article type
 - [ ] References and cover letter visibly anchor the paper in innovation studies (not econ/management-only)
 - [ ] Article type chosen deliberately: full article vs. Research Note (with the Note rationale cover letter if applicable)
-- [ ] The cover letter names the innovation-studies contribution and the suggested handling-editor area
+- [ ] The cover letter names the innovation-studies contribution and the reason for the chosen handling editor
 
 ### Format & anonymization
 - [ ] Length within the article-type limit (full up to 8–10k incl. notes/refs/tables; Note ~3–5k)
-- [ ] Manuscript fully **anonymized** for double-blind review (no author names, acknowledgements, self-citations that reveal identity, or identifying file metadata)
+- [ ] Manuscript fully **anonymized** for double-blind review (no author names, acknowledgements, or identifying file metadata); own published work stays cited, worded neutrally as "Author (date)"
 - [ ] Abstract ≤ 250 words; 1–7 keywords (JEL if the form requests them — 待核实); highlights file (3–5 bullets, ≤ 85 characters) uploaded
-- [ ] Tables and figures legible, numbered, with self-contained notes; reference style per the Elsevier guide
+- [ ] Tables and figures legible, numbered, with self-contained notes; references in one consistent style (2024 guide: any style is accepted at submission)
 - [ ] Editable source files (Word/LaTeX) ready for the acceptance stage
 
 ### Declarations

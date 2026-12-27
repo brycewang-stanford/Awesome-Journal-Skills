@@ -10,8 +10,8 @@ camera-ready distinctive: you **de-anonymize** a paper written triple-blind, you
 the Regular/Short designation changes the page limit, and publication runs through **IEEE**
 (PDF eXpress, copyright, IEEE Xplore) with a mandatory in-person presentation and a poster. In
 ICDM 2026 the camera-ready was due **September 9, 2026** (AoE; the Applied Track call said
-September 16), at **most 10 pages including references and appendices** for every accepted
-paper (re-verified 2026-11-24). Verify every deadline on the current call.
+September 16, the dates page and author instructions September 9), at **most 10 pages including references and appendices** for every accepted
+paper (re-verified 2026-12-27). Verify every deadline on the current call.
 
 ## De-anonymize deliberately
 
@@ -56,6 +56,8 @@ Camera-ready checklist (verify order/deadlines on the current call):
 
 ## Presentation and publication
 
+- Each paper needs its **own author registration** (2026: USD 1,000 IEEE member / 1,250 non-member,
+  non-refundable).
 - At least one author must register and **present in person** for the paper to be included in
   the proceedings and program; in 2026, authors unable to attend joined a designated online
   session with a recorded presentation as backup. Every accepted paper also presents a poster

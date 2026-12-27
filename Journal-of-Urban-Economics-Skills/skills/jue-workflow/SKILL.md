@@ -7,7 +7,7 @@ description: Use when deciding which jue-* sub-skill to invoke next, or when seq
 
 ## Overview
 
-This is the router. It tells you **which jue-* skill to use at the current stage** of a manuscript aimed at the *Journal of Urban Economics* (JUE) — the **Elsevier** field flagship for urban & regional economics, founded in 1974 by Edwin Mills and described as "the premier journal in the field." JUE rewards papers whose question is genuinely **spatial**: agglomeration economies, housing supply & real estate, local labor markets, commuting & transportation, land use & zoning, local public finance & Tiebout sorting, neighborhood effects, spatial sorting, urban growth, and place-based policy. The bar is a **credible spatial identification** married to a **clear urban mechanism** — not just a national-level result run on geographic data.
+This is the router. It tells you **which jue-* skill to use at the current stage** of a manuscript aimed at the *Journal of Urban Economics* (JUE) — the **Elsevier** field flagship for urban & regional economics, founded in 1974 by Edwin Mills and described on its home page as "a focal point for the publication of research papers in the rapidly expanding field of urban economics." JUE rewards papers whose question is genuinely **spatial**: agglomeration economies, housing supply & real estate, local labor markets, commuting & transportation, land use & zoning, local public finance & Tiebout sorting, neighborhood effects, spatial sorting, urban growth, and place-based policy. The bar is a **credible spatial identification** married to a **clear urban mechanism** — not just a national-level result run on geographic data.
 
 Operational tells that you are at JUE and not a sibling: single-anonymized (single-blind) review via **Editorial Manager**; a **US$100 nonrefundable submission fee** (US$50 for full-time students) paid during submission (检索于 2026-12-27；以官网为准); a **mandatory replication policy** (data + code deposited to a major repository at acceptance, before publication); a short-paper track, **JUE Insight** (≤6,000 words, ≤5 exhibits); Editors **Kristian Behrens (UQÀM)** and **Stephan Heblich (Toronto)** (检索于 2026-12-27；以官网为准). Re-verify volatile specifics on the official Elsevier/ScienceDirect pages.
 
@@ -17,7 +17,7 @@ Operational tells that you are at JUE and not a sibling: single-anonymized (sing
 - A draft needs its current spatial-economics bottleneck diagnosed
 - Work is ping-ponging between framing, identification, exhibits (maps!), and the response letter
 - A JUE decision letter arrived and the user must switch into revision mode
-- The team is deciding between JUE and a sibling (RSUE, JREconomics, JEG, JPubE)
+- The team is deciding between JUE and a sibling (RSUE, Journal of Regional Science, JEG, JPubE)
 
 ## Routing table
 

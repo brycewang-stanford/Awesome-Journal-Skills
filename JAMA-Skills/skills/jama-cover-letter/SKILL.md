@@ -20,7 +20,7 @@ The editors triage on **general medical importance** first. The letter is a shor
 2. **State the question and the headline result in 2–3 sentences**, with the primary outcome's effect size and 95% CI.
 3. **Make the importance case**: who the finding affects, how it changes practice or guidelines, and why a broad clinician audience — not just a subspecialty — should care.
 4. **Name the design and reporting standard** (e.g., "a multicenter randomized clinical trial reported per CONSORT").
-5. **Declarations**: the work is original and not under consideration elsewhere; the trial was prospectively registered (give the identifier); IRB approval and consent obtained; all authors meet ICMJE criteria; conflicts and funding disclosed; a data-sharing statement is included.
+5. **Declarations**: the work is original and not under consideration elsewhere; the trial was prospectively registered (give the identifier); IRB approval and consent obtained; all authors meet ICMJE criteria; conflicts and funding disclosed; the data-sharing questions are answered in the submission system. JAMA also asks the letter for the corresponding author's contact details and whether related papers from the same study have been published, posted, or submitted.
 6. **Article type and any requests**: state the intended JAMA article type; note suggested or non-preferred reviewers if the portal allows.
 
 ## Skeleton
@@ -37,13 +37,14 @@ practice / guidelines for a broad clinician audience.]
 The study is reported in accordance with [CONSORT/STROBE/PRISMA/STARD]; the
 [trial/protocol] was prospectively registered ([registry] [identifier]). The work is
 original, not under consideration elsewhere, and approved by [IRB]. All authors meet
-ICMJE authorship criteria; conflicts of interest and funding are disclosed, and a
-data-sharing statement is included.
+ICMJE authorship criteria; conflicts of interest and funding are disclosed, and the
+data-sharing questions are answered in the submission system. [Related papers from this
+study published, posted, or submitted elsewhere: list, or none.]
 
 [Optional: suggested reviewers / reviewers to exclude, per portal options.]
 
 Sincerely,
-[Corresponding author, on behalf of all authors]
+[Corresponding author, on behalf of all authors; address, telephone, email]
 ```
 
 ## Checklist
@@ -52,7 +53,8 @@ Sincerely,
 - [ ] Headline result with effect size + 95% CI stated
 - [ ] Explicit general-medical-importance argument (broad audience)
 - [ ] Design and reporting standard named
-- [ ] Originality + not-under-consideration declared
+- [ ] Originality + not-under-consideration declared; related papers from the same study listed
+- [ ] Corresponding author's contact details given
 - [ ] Trial/protocol registration identifier stated
 - [ ] IRB/consent, ICMJE authorship, COI, funding, data-sharing all affirmed
 - [ ] Intended article type stated

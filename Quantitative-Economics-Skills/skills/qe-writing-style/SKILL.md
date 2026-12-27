@@ -38,7 +38,7 @@ QE is read across all of economics through an **Econometric Society** lens, so a
 - Define notation once; do not make the reader hold five symbols to parse a sentence.
 - Quantify with uncertainty ("a 7.3% rise, s.e. 1.1") rather than "significantly affects" or asterisks.
 - Calibrated confidence reads as competence; hedge only where the evidence requires it.
-- Relocate heavy derivations and extra results to the Supplemental Appendix (≤25 pages); the main paper stays self-contained.
+- Relocate heavy derivations and extra results to the Supplemental Appendix (≤25 pages), but not the proofs of key results; the main paper stays self-contained.
 
 ## Checklist
 

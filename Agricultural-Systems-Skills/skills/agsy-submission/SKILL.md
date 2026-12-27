@@ -24,8 +24,8 @@ before relying on them.
 - **Review model:** **single anonymized** — no manuscript anonymization required.
 - **Article types:** Research paper (~8,000 words), Short communication (~4,000), Perspective (~2,000,
   rapid review), Comment (~1,000), Review — no hard word cap, but stay near the guideline.
-- **Consultation:** Review, Perspective, and book-review submissions should be discussed with editors
-  first where the Guide requires it.
+- **Consultation:** Review, Perspective, and book-review submissions should be sent only after
+  consultation with the editors.
 - **Abstract:** **≤ 250 words**, **structured under headings**; purpose, basic procedures, main findings,
   principal conclusions.
 - **Keywords:** 1 to 7, in English.
@@ -57,7 +57,7 @@ before relying on them.
 - [ ] Figures/tables self-contained and accessible (see `agsy-figures-and-tables`)
 
 ### Data, code & compliance
-- [ ] Data + code + model deposited; **data-availability statement** in the manuscript
+- [ ] Data + code + model deposited; **data statement** ready for the submission form
       (see `agsy-reproducibility-and-data-policy`)
 - [ ] Ethics / funding / conflict declarations complete
 - [ ] Original work; preprint status checked against Elsevier sharing policy

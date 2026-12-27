@@ -5,7 +5,8 @@ description: Use when designing or auditing a PPoPP paper's evaluation, covering
 
 # PPoPP Experiments
 
-Design the evaluation to clear PPoPP's **twin bar**: the contribution must be **correct under
+Design the evaluation to clear what this pack calls PPoPP's **twin bar** (advice; the 2027 call's stated
+criteria are "technical merit and accessibility"): the contribution must be **correct under
 concurrency** and **measurably scalable**. A speedup with no correctness argument, or a correctness
 proof with no scaling data, each fails half the venue. Reviewers are parallel-systems experts who
 will interrogate the baseline, the machine, and the variance before they believe a number.

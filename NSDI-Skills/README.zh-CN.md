@@ -13,7 +13,7 @@ Call for Artifacts、Instructions for Presenters 与 Spring Accepted Papers；NS
 HotCRP 截止时钟；NSDI '26 主页、CFP 与 multiple-deadlines process 页面；尚为空白的
 NSDI '28 占位页；以及 USENIX Test of Time awards 页面。最初 2026-07-08 的核验（含用于
 exemplar 核验的 dblp NSDI 条目）因 `usenix.org` 与 `dblp.org` 当时返回 HTTP 403，是通过
-搜索引擎对官方 URL 的渲染读取的。完整链路（含全部 待核实 事项）见
+搜索引擎对官方 URL 的渲染读取的。完整链路（含每届需复查的事项）见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## NSDI 区别于兄弟会议的机制
@@ -69,7 +69,7 @@ exemplar 核验的 dblp NSDI 条目）因 `usenix.org` 与 `dblp.org` 当时返�
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 12 个官方来源（URL + 核验日期）、已核验事实清单、访问方式说明与显式的 待核实 台账。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 16 个官方来源（URL + 核验日期）、已核验事实清单、访问方式说明与每届复查清单。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 官方在线入口，外加上传前的五道作者侧核验（时钟、页数、匿名、状态、revision）。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 5 篇 venue 已核验的 NSDI 论文（2007-2020，五类系统），各带自检问题，并附 Raft/B4/Chord/Spanner/Tor 张冠李戴防护表。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 一篇虚构 RPC-retry 系统论文的摘要与引言按 NSDI 运维证据弧重写，before → after。 |
@@ -141,7 +141,8 @@ NSDI-Skills/
 - Track：research、operational systems、frontiers。上限：每位作者跨截止日期
   8 篇。格式：12 页 + references + appendices，双盲。
 - **NSDI '26**（第 23 届）已于 2026 年 5 月 4-6 日在华盛顿州 Renton 举行。
-  **NSDI '28**：2026-11-24 仅有空白占位页，无日期。
+  **NSDI '28**（第 25 届）：2028 年 5 月 9-11 日，加州 Santa Clara 的 Hyatt Regency Santa Clara
+  （[USENIX 会议列表](https://www.usenix.org/conferences)，2026-12-28 读取）；CFP 与截稿日期尚未发布。
 
 ## 事实纪律
 
@@ -151,8 +152,8 @@ NSDI-Skills/
    （如 4 月 23 日 spring 截止、12 页规则、one-shot revision 的要求）。
 2. **转述事实**——仅见于二手渲染并如实标注（如 Apache 项目转述的 Spark Best
    Paper）。
-3. **待核实事项**——显式标记并以问题形式表述（如 NSDI '28 日期、注册费、
-   CFP 未提及之外是否存在 rebuttal 阶段）。
+3. **官方未写明或尚未发布的事项**——列入 source map 的复查清单（如 NSDI '28 截稿日期、'27
+   注册费、CFP 未提及的 rebuttal 阶段）。官方来源无法确认的事项标为 待核实。
 
 若 skills 中有第 2、3 类内容被当作第 1 类陈述，请视为 bug 并对照官方页面修正。
 

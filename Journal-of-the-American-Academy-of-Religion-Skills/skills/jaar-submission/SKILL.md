@@ -6,7 +6,7 @@ description: Use when running the final pre-submission preflight for the Journal
 # Submission Preflight (jaar-submission)
 
 The last check before submitting through **ScholarOne / Manuscript Central**
-(`mc.manuscriptcentral.com/jaarel`). The two most common avoidable failures at JAAR are a **subfield-only
+(`mc.manuscriptcentral.com/jaarel`). Two avoidable failures to rule out first are a **subfield-only
 framing** (returned before review) and an **under-anonymized** document (it is double-blind). Verify
 volatile specifics on the official page first.
 
@@ -121,8 +121,8 @@ it lists as *not checked* still needs the manual items below.
 
 ## Desk-return ledger: why JAAR submissions bounce before review
 
-The editorial office of the AAR/Oxford University Press flagship returns manuscripts at upload or
-pre-review for a recurring set of reasons. Clear all of these before you press submit.
+JAAR itself states three of them: framing that is not broad enough, a better fit elsewhere, and unsolicited
+book reviews. The others are style, length or anonymity breaches worth fixing first. Clear all of these before you press submit.
 
 | Bounce trigger | Pre-empt by |
 |----------------|-------------|

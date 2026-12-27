@@ -1,7 +1,7 @@
 *===============================================================================
 * 05_rdd.do —— 断点回归（Calonico-Cattaneo-Titiunik 现代做法）
 *
-* 投稿口径（er-identification）：
+* 投稿口径（cpa-identification）：
 *   (1) rdplot 分箱可视化，展示断点处跳跃
 *   (2) rdrobust 局部线性 + 三角核 + MSE 最优带宽
 *       ★ 报告 "Robust" 行（稳健偏差校正点估计与 CI），不要只报常规 CI

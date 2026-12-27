@@ -10,7 +10,7 @@ revision**；直到完成免费开放获取的 camera-ready 与获得 USENIX art
 
 官方依据最近复核日期：**2026-12-27**。已直接在 `usenix.org` 上读取 FAST '27 的 Call for Papers、Call for
 Artifacts 与终稿说明、FAST '28 **初步** Call for Papers、FAST '26 double-blind guidance、USENIX 作者身份政策，
-以及 Test-of-Time 与 Best-Paper 页面；完整记录（含所有 待核实 项）见
+以及 Test-of-Time 与 Best-Paper 页面；完整记录（含尚未公布的事项）见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 > 缩写冲突提醒：“FAST” 亦被其他社区复用（如某 IEEE/AST 软件测试研讨会及若干领域缩写）。本包仅指 **USENIX**
@@ -63,7 +63,7 @@ Artifacts 与终稿说明、FAST '28 **初步** Call for Papers、FAST '26 doubl
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 带 URL 与访问日期的来源；已核验 FAST '26-'28 事实；机器可读规则；明确的 待核实 清单。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 带 URL 与访问日期的来源；已核验 FAST '26-'28 事实；机器可读规则；复查清单。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 官方入口与网关阻断时的交叉核对来源，以及作者端核查清单。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 五篇经存档核验的 FAST 论文，覆盖五种存储贡献形态（含 Test-of-Time 与 Best Paper），附自检问题。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 虚构 SSD 键值研究的摘要与引言按 FAST 弧线重写，before → after。 |
@@ -140,7 +140,7 @@ FAST-Skills/
 1. **已核验 FAST '26-'28 事实** —— 带日期/篇幅并追溯到 source map 中的编号来源（如两截止日、12/6 页篇幅、
    one-shot-revision 规则、三 USENIX 徽章）。
 2. **转述事实** —— 仅经二手渲染读到并如实标注。
-3. **核验期不可确定项** —— 明确标为 待核实（如 FAST '28 的 PC 与 AEC 名单、Call for Artifacts、终稿页数上限）。
+3. **尚未公布项** —— 列在 source map 的复查清单中（截至 2026-12-27 未公布：FAST '28 的 PC 与 AEC 名单、Call for Artifacts、终稿页数上限）。
 
 若任何陈述以第 1 类口吻呈现第 2/3 类内容，视为 bug，对照官方页面修正。
 

@@ -73,7 +73,7 @@ question before claiming your manuscript is "*Science*-shaped."
   - **Self-check:** can your single decisive advance be told in a standard Research Article (≤3,000 words, 3–5 items) without
     losing the broad point?
 
-### Earth & environmental science — global remote sensing / data product (Research Article)
+### Earth & environmental science — global remote sensing / data product (Report)
 
 - **Hansen, Potapov, Moore, Hancher, … et al., "High-Resolution Global Maps of 21st-Century Forest Cover
   Change," *Science* 2013, 342(6160):850–853.**

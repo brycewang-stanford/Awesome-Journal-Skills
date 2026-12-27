@@ -51,8 +51,8 @@ A strong JoC paper usually clears all four:
 
 ## Fit-screen decision table (what survives the editorial gate)
 
-The ICA flagship declines many submissions before review for fit, not flaws. Score a candidate
-against the cross-subfield significance the editor screens for:
+JoC's editors-in-chief screen submissions for fit with the journal's mission before review. Score a
+candidate against the cross-subfield significance this pack expects them to look for:
 
 | Candidate framing | Editor's likely read | Move before submitting |
 |-------------------|----------------------|------------------------|

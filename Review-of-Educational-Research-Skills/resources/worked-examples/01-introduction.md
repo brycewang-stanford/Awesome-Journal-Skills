@@ -44,7 +44,7 @@ invented for teaching.
 **What is wrong (against `revedres-writing-style` / `revedres-organizing-framework` / `revedres-comprehensiveness-and-balance`):**
 
 - **No organizing framework.** Sections are "early / classroom / recent" — a chronological list, not an
-  analytic spine. This is the cardinal RER sin: an **annotated bibliography**.
+  analytic spine. This is the failure to avoid in an RER review: an **annotated bibliography**.
 - **Vote-counting.** "Some find it helps, others find no difference" tallies signs instead of *reconciling*
   studies by what they measure and how credibly.
 - **No bottom line.** A broad reader finishes the paragraph not knowing what the field has *settled* or why a

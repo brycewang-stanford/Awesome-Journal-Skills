@@ -46,8 +46,8 @@ research-track call and the ASE skills for experiments, reproducibility, and art
   re-samples (`../../skills/ase-experiments/SKILL.md`).
 - **Badge readiness targets Available and Reusable on a separate deadline.** A DOI-issuing archive
   (Zenodo / figshare / Software Heritage), an open license, and evaluator-proof reuse docs target
-  the ACM Artifacts Available / Reusable badges shown on the paper's front page in *both* IEEE
-  Xplore and the ACM DL (`../../skills/ase-artifact-evaluation/SKILL.md`).
+  the ACM Artifacts Available / Reusable badges
+  (`../../skills/ase-artifact-evaluation/SKILL.md`).
 
 This is not the econometrics/Stata kit used by the journal packs in this repository, and ASE
 evidence is not ML-leaderboard evidence: do not import DiD notebooks or benchmark-score framing

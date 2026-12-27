@@ -15,7 +15,7 @@ description: Use when you need to understand how the Journal of Monetary Economi
 ## How JME review works
 
 - **Single anonymized (single-blind) review**: reviewers know the author identities; **authors do not know the reviewers.** Plan your framing and self-citation accordingly — there is no point anonymizing the manuscript.
-- **At least two reviewers**: suitable submissions are typically sent to a **minimum of two reviewers** (Guide wording as read 2026-06-21; not re-confirmed 2026-11-24, and an EIC interview on ScienceDirect describes typically one referee per paper — plan for one or two reports).
+- **At least two reviewers**: suitable submissions are typically sent to a **minimum of two reviewers** (Guide wording, re-confirmed 2026-12-27). An EIC interview on ScienceDirect describes typically one referee per paper, so plan for one or two reports.
 - **Editors**: the journal is led by two **co-Editors-in-Chief**, **S. Borağan Aruoba (University of Maryland)** and **Eric Swanson (University of California, Irvine)** (Aruoba appointed as one of the two Editors-in-Chief effective January 1, 2022); neither outranks the other.
 - **Suggested / excluded referees**: in the cover letter, authors **may suggest up to five referees** and request that some not be used.
 - **Reconsideration**: a formal reconsideration of a rejection is **costly, rare, and unlikely to reverse** the decision — do not bank on it.
@@ -24,9 +24,9 @@ description: Use when you need to understand how the Journal of Monetary Economi
 
 JME's process is unusual and worth internalizing:
 
-1. A **first-round decision is reject or revise-and-resubmit** — there is no slow drip of multiple R&R rounds.
+1. A **first-round decision is normally a (desk) reject or revise-and-resubmit** — there is no slow drip of multiple R&R rounds.
 2. Editors invite a resubmission **only when they judge at least a 50% likelihood of ultimate publication.** An R&R is therefore a **strong (though not guaranteed) signal.**
-3. The resubmission is **"up or out"**: it must result in **acceptance or rejection** — there is **no second round of revise-and-resubmit.** Your one revision has to fully resolve the referees' concerns.
+3. The resubmission is **"up or out"**: it must be **rejected or accepted, possibly subject to a specified plan of further revisions** ([For Authors](https://sites.google.com/view/journal-of-monetary-economics/for-authors), read 2026-12-28) — there is **no second open-ended revise-and-resubmit.** Your one revision has to fully resolve the referees' concerns.
 
 This funnel changes strategy: you cannot count on iterating across many rounds, so the first revision must be comprehensive, and at submission your contribution must be sharp enough to clear the 50% bar.
 
@@ -34,7 +34,7 @@ This funnel changes strategy: you cannot count on iterating across many rounds, 
 
 - A **US$350 submission fee** (**US$200 for full-time PhD students**) is charged **up front**; a manuscript is **only considered after payment.**
 - **No fee** is charged for revised/resubmitted manuscripts.
-- If a paper is **desk-returned without full review** (within roughly three months), **one half of the fee is refunded.**
+- If a paper is **desk-returned without full review**, **one half of the fee is refunded**; the refund takes up to three months.
 
 ## Checklist
 

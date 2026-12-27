@@ -8,7 +8,7 @@ description: "Use when assembling RSS (Robotics: Science and Systems) supplement
 Assemble the supplement as the paper's evidence annex. In RSS 2027 there is **no
 supplement at Stage 1** — nothing beyond the 6-page Extended Abstract is reviewed —
 and at Stage 2 it is a **zip of at most 100MB due April 19, 2027**, three days after
-the final paper (AoE — verified 2026-11-24). Reviewers are not obliged to read it, so
+the final paper (AoE — verified 2026-12-27). Reviewers are not obliged to read it, so
 the supplement may deepen belief but must never be *required* for it.
 
 ## The division of labor
@@ -92,8 +92,8 @@ promotion and gets cut.
 
 ## Cycle-volatile parameters
 
-RSS 2027 states a zip archive of at most 100MB at Stage 2; video length limits and
-inner-file formats are not stated (待核实) — read them off the OpenReview submission
+RSS 2027 states a zip archive of at most 100MB at Stage 2; the call and FAQ (read 2026-12-27) state no video length, inner-file
+format, or supplement page limit; the FAQ mentions separate PDFs and videos. Read them off the OpenReview submission
 form itself rather than assuming any venue's conventions.
 
 ## Appendix craft
@@ -117,5 +117,5 @@ form itself rather than assuming any venue's conventions.
 [Video cut] conditions covered <y/n> | failures shown <y/n> | speeds labeled <y/n>
 [Anonymity sweep] frames / metadata / audio -> findings
 [Archive check] README / entry command / clean-machine test
-[Form limits] <caps from OpenReview form, or 待核实>
+[Form limits] <caps from OpenReview form, or "not stated">
 ```

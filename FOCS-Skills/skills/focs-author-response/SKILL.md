@@ -6,8 +6,8 @@ description: Use when managing author-side communication around a FOCS (IEEE Sym
 # FOCS Author Response
 
 The FOCS 2026 CFP schedules no rebuttal, no discussion phase, and no
-author-visible reviews before decisions (checked 2026-07-08; any informal
-PC-initiated clarification in a given cycle: 待核实). At a venue with no
+author-visible reviews before decisions (re-read 2026-12-27; it does not
+mention any PC-initiated clarification either). At a venue with no
 second turn, "author response" is a set of practices displaced in time:
 persuasion happens *before* the deadline, correction happens *after* the
 decision, and almost nothing happens in between. This skill covers all three
@@ -21,7 +21,7 @@ antagonist:
 
 | Anticipated objection | Where discharged | Device |
 |---|---|---|
-| "Isn't this implied by [强 result]?" | Intro, directly after the theorem | One paragraph: why the known result does not give yours (regime, model, quantifier order) |
+| "Isn't this implied by [stronger result]?" | Intro, directly after the theorem | One paragraph: why the known result does not give yours (regime, model, quantifier order) |
 | "The improvement is small" | Obstacle paragraph | Show the barrier the small step crosses (`focs-writing-style`) |
 | "Lemma 5.3 looks fragile" | Overview §3 + full proof | Flag it yourself: "the delicate step is…", then prove it twice as carefully |
 | "Why isn't this just [technique X]?" | Technical overview | A remark stating where X breaks on your instance |
@@ -58,7 +58,7 @@ mechanism; triage them into camera-ready fixes anyway (`focs-camera-ready`)
 — these are the field's most careful readers.
 
 **On rejection**, run the resubmission protocol rather than the appeal
-instinct (there is no appeals process):
+instinct (the CFP describes no appeals process):
 
 ```text
 RESUBMISSION MEMO  (internal; one page; write within a week of the decision)
@@ -66,7 +66,7 @@ RESUBMISSION MEMO  (internal; one page; write within a week of the decision)
    paraphrase launders criticism into something easier to dismiss)
 2. For each: ACCEPT (fix), REBUT (why wrong — with the proof/citation),
    or REFRAME (misreading caused by our text; fix the text, not the reader)
-3. Venue decision: STOC (autumn deadline, 2027 cycle: 待核实) / SODA / CCC /
+3. Venue decision: STOC (autumn deadline; STOC 2027 closed Nov 2, 2026) / SODA / CCC /
    ITCS / journal — re-run focs-topic-selection with the reviews as data
 4. Diff plan: what changes before the next submission, owner and date each
 ```

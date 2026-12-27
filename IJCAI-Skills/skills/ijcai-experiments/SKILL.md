@@ -5,9 +5,10 @@ description: Use when designing or auditing IJCAI or IJCAI-ECAI experiments, bas
 
 # IJCAI Experiments
 
-Use this before submission when the experimental story is not yet locked. IJCAI reviewers
-can score novelty, correctness, clarity, significance, impact, presentation, ethics, and
-reproducibility.
+Use this before submission when the experimental story is not yet locked. The IJCAI 2027
+call names novelty, correctness, clarity, significance, potential impact, and presentation as
+selection criteria. It also requires the reproducibility checklist at submission, and reviewers
+flag serious ethical concerns.
 
 ## Experiment audit
 
@@ -57,8 +58,8 @@ single aggregate "12% fewer expansions" number. Apply the decision rules:
   cross-section reviewer distrusts single-suite claims.
 - "Baseline is outdated." Cite and run a current top method; the broad PC notices stale
   comparisons.
-- "Gains are within noise." Provide repeats, paired tests, or confidence intervals before the
-  response, since no new results may be added later.
+- "Gains are within noise." Provide repeats, paired tests, or confidence intervals before
+  submission; the 2026 response rules barred new results, and no 2027 rules are published yet.
 
 ## Output format
 

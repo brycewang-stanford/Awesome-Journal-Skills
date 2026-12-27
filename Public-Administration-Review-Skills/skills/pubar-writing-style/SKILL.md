@@ -6,8 +6,8 @@ description: Use when drafting or polishing a Public Administration Review (PAR)
 # Writing Style (pubar-writing-style)
 
 A PAR paper must be readable by a public-management scholar outside its niche **and** speak to a
-reflective practitioner. The journal's defining feature is the **research-and-practice bridge**: every
-article carries **Evidence for Practice** points. This skill is about reaching both audiences and
+reflective practitioner. The journal's defining feature is the **research-and-practice bridge**: its
+research articles carry **Evidence for Practice** points. This skill is about reaching both audiences and
 respecting the format — not about generating claims.
 
 ## When to trigger
@@ -128,4 +128,4 @@ creep back in during late polishing.
 
 ## Supplementary resources
 
-- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — word/abstract caps, Evidence for Practice, APA style, double-blind anonymity
+- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — word/abstract caps, Evidence for Practice, Chicago author-date style, double-blind anonymity

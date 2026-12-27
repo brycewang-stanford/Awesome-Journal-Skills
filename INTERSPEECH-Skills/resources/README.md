@@ -9,7 +9,7 @@ and the reproducibility tooling adapter.
 
 | Resource | Purpose |
 | --- | --- |
-| [`official-source-map.md`](official-source-map.md) | Twenty-two official sources with URLs and access dates, the Interspeech 2027 (São Paulo) fact base, the 2026 history, everything marked 待核实, the access-method note, and the machine-readable rules block. |
+| [`official-source-map.md`](official-source-map.md) | Twenty-three official sources with URLs and access dates, the Interspeech 2027 (São Paulo) fact base, the 2026 history, the recheck-each-cycle list, the access-method note, and the machine-readable rules block. |
 | [`external_tools.md`](external_tools.md) | Live official surfaces (conference site, ISCA, Archive, portal) and five author-side verification passes. |
 | [`exemplars/library.md`](exemplars/library.md) | Five Interspeech papers verified against the ISCA Archive (title, pages, DOI), one per task lane, with self-check questions and a venue-misattribution guard. |
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | A fictional streaming-ASR abstract and introduction rewritten from NLP-flavored draft into the Interspeech one-pass shape. |

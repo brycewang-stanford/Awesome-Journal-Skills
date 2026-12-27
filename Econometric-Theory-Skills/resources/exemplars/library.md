@@ -5,7 +5,7 @@
 > registered **DOI (`10.1017/S0266466…`, the Econometric Theory stem)** to confirm it actually appeared
 > in *Econometric Theory* (Cambridge University Press), with year, volume(issue), and pages. Candidates
 > that could not be confirmed *as Econometric Theory* were **omitted** and documented below — this is a
-> short, clean list, not a long, uncertain one. **6 verified > 15 guessed.**
+> short, clean list, not a long, uncertain one. **5 verified > 15 guessed.**
 >
 > **Sibling-confusion guard.** *Econometric Theory* (Cambridge UP) is NOT: *Journal of Econometrics*
 > (Elsevier), *Econometrica* (Econometric Society / Wiley), *Journal of Business & Economic Statistics*

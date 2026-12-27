@@ -3,9 +3,10 @@
 Access date: 2026-07-08. Important dates, all five track calls, the Policies and
 Information page and the organization-chairs page **re-verified 2026-12-27** against the
 live `cikm2026.diag.uniroma1.it` pages (direct fetch); the CIKM 2027 announcements were read
-the same day.
+the same day. Fees, camera-ready information, acceptance statistics, the Test of Time list and
+the CIKM 2027 pages were read on **2026-12-28**.
 
-**Edition status, checked 2026-12-27.** **CIKM 2027 (the 36th) is announced for Sydney,
+**Edition status, checked 2026-12-28.** **CIKM 2027 (the 36th) is announced for Sydney,
 Australia, but has no call for papers.** No submission deadline, track list, page limit,
 platform or chair has been published, so this pack keeps the **CIKM 2026** rules, the last
 published ones, labelled as such; the rules block below names CIKM 2026. CIKM 2026, the
@@ -63,9 +64,12 @@ and dblp rows were not re-read.
 | 14 | https://cikm2025.org/ | CIKM 2025 host site (34th edition, COEX, Seoul, November 10-14, 2025) with its own per-track calls — the previous-cycle anchor showing the same full/short/applied/resource/demo track family. | 2026-07-08 |
 | 15 | https://cikm2026.diag.uniroma1.it/organization-chairs/ | CIKM 2026 General Chairs Antonella Poggi (Sapienza Università di Roma) and Nicola Ferro (Università di Padova). | 2026-12-27 |
 | 16 | https://conferences.cs.umbc.edu/cikm/ | CIKM series page: CIKM 2025 Seoul, CIKM 2026 Rome, "CIKM 2027 will be held in Sydney, Australia"; hosting inquiries for 2028+ to the Steering Committee Chair, Alistair Moffat. No 2027 dates and no link to a 2027 site. | 2026-12-27 |
-| 17 | https://cikm2027.org/ | CIKM 2027 holding page: 1-5 November 2027, International Convention Centre Sydney; "Full website coming soon"; interest form and enquiry address only; presented by ICMS Australasia. No call, deadlines, tracks or chairs. | 2026-12-27 |
+| 17 | https://cikm2027.org/ | CIKM 2027 holding page: 1-5 November 2027, International Convention Centre Sydney; "Full website coming soon"; interest form and enquiry address only; presented by ICMS Australasia. No call, deadlines, tracks or chairs. | 2026-12-28 |
 | 18 | https://www.icmsaust.com.au/calendar-of-events/2027/acm-international-conference-on-information-and-knowledge-management-2027 | Event organiser's calendar entry: CIKM 2027, 1-5 November 2027, same venue. | 2026-12-27 |
-| 19 | https://www.sigweb.org/conference/36th-acm-international-conference-on-information-and-knowledge-management-cikm/ | Sponsor ACM SIGWEB's calendar: 36th CIKM, October 25-29, 2027, Sydney, Australia; links the series page, not cikm2027.org. Conflicts with sources 17 and 18. | 2026-12-27 |
+| 19 | https://www.sigweb.org/conference/36th-acm-international-conference-on-information-and-knowledge-management-cikm/ | Sponsor ACM SIGWEB's calendar: 36th CIKM, October 25-29, 2027, Sydney, Australia; links the series page, not cikm2027.org. Conflicts with sources 17 and 18. | 2026-12-28 |
+| 20 | https://cikm2026.diag.uniroma1.it/fees/ | CIKM 2026 registration, EUR, 22% VAT included, early / regular / on-site. Three-day delegate pass: ACM member 990 / 1,120 / 1,040; non-member 1,120 / 1,250 / 1,170; student member 630 / 690 / 690; student non-member 690 / 750 / 750. Five-day passport: 1,090 / 1,210 / 1,130; 1,220 / 1,340 / 1,260; students 770 / 840 / 840 and 840 / 910 / 910. One-day tutorial or workshop pass: 220 / 240 / 240; 240 / 260 / 260; students 120 / 130 / 130 and 130 / 140 / 140. The on-site rate excludes the conference dinner. Cancellation (from https://cikm2026.diag.uniroma1.it/registration/): 50% refund before September 30, 2026, none after October 1. | 2026-12-28 |
+| 21 | http://www.cikmconference.org/cikmToTA.html | CIKM Test of Time Award list: the 2023 award went to "TAGME: on-the-fly annotation of short text fragments (by wikipedia entities)" (Ferragina & Scaiella, CIKM 2010). | 2026-12-28 |
+| 22 | https://cs.emory.edu/~jyang71/files/cikm2025report.pdf | CIKM 2025 chairs' report (SIGIR Forum), author's copy: 2,890 submissions, about 30% accepted overall. Full 1,627 submitted / 443 accepted (27%); Short 615 / 185 (31%); Applied 317 / 93 (29%); Resource 118 / 52 (44%); Demo 95 / 37 (39%). | 2026-12-28 |
 
 ## Verified 2026-cycle facts used in the skills
 
@@ -126,26 +130,28 @@ and dblp rows were not re-read.
   record and edition-checked (19th/2010 Toronto, 22nd/2013, 24th/2015, 25th/2016,
   27th/2018 Torino, 28th/2019 Beijing).
 
-## Reported but not directly confirmed (treat as 待核实)
+## Settled notes
 
 - One deadline aggregator (getpaperpilot.com) reported the full-paper deadline as
   **May 25, 2026** against the official page's May 23; the official page still reads
   May 23 on 2026-12-27.
-- Ferragina & Scaiella's TAGME receiving the **2023 CIKM Test of Time Award** is
-  reported on the author's institutional page and secondary sources; the award page
-  itself was not retrievable.
+- TAGME (Ferragina & Scaiella, CIKM 2010) received the **2023 CIKM Test of Time Award**
+  (source 21).
 
-## Not found / cycle-volatile (待核实 every cycle)
+## Not stated or not yet published (read 2026-12-28; recheck each cycle)
 
-- **Camera-ready page allowances** (whether acceptance buys pages), the exact TAPS
-  schedule, and copyright/e-rights timing for 2026.
-- **Registration fee amounts** and the APC amount after the 2026 subsidy.
-- **Acceptance statistics** for CIKM 2025/2026 and per-track acceptance rates.
+- **Camera-ready page allowance, TAPS schedule and e-rights timing for 2026:** the track
+  calls and the important-dates page give only the August 23 date; `/camera-ready/` returns
+  404. No extra page is stated, so do not assume one.
+- **APC after the 2026 subsidy:** the CIKM 2026 policies page prices 2026 conferences only.
+- **CIKM 2026 acceptance statistics:** none on the 2026 site or in its
+  [program book](https://cikm2026.diag.uniroma1.it/wp-content/uploads/2026/11/CIKM2026-Program-book.pdf). The
+  CIKM 2025 figures are in source 22.
 - **CIKM 2027 submission deadlines, track lineup, page limits, review mode, platform,
-  GenAI-disclosure rule and chairs:** not published as of 2026-12-27. Treat the
+  GenAI-disclosure rule and chairs:** not published as of 2026-12-28. Treat the
   May-deadline / autumn-conference rhythm as a planning prior only.
 - **CIKM 2027 conference dates:** 1-5 November 2027 (sources 17, 18) against October 25-29,
-  2027 (source 19); unresolved.
+  2027 (source 19); both still stand on 2026-12-28.
 
 Removed from this list on 2026-11-24 (now confirmed on the official pages): the Applied
 Research deadline pair (May 16 / May 23), the 2026 chair names, the in-person and
@@ -161,9 +167,9 @@ python3 tools/venue_rules.py --check fails if the two disagree.
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "CIKM 2026",
-  "verified": "2026-12-27",
+  "verified": "2026-12-28",
   "rules": {
-    "main_text_pages_max": {"value": 10, "source": "https://cikm2026.diag.uniroma1.it/full-research-papers/", "note": "CIKM 2026 Full Research track (last published rules; the CIKM 2027 limit is not published yet as of 2026-12-27), figures, tables and appendices included, plus up to 2 reference-only pages; Applied 7, Short/Resource/Demo 4 (GenAI disclosure and references unlimited)"},
+    "main_text_pages_max": {"value": 10, "source": "https://cikm2026.diag.uniroma1.it/full-research-papers/", "note": "CIKM 2026 Full Research track (last published rules; the CIKM 2027 limit is not published yet as of 2026-12-28), figures, tables and appendices included, plus up to 2 reference-only pages; Applied 7, Short/Resource/Demo 4 (GenAI disclosure and references unlimited)"},
     "page_limit_includes_references": {"value": false, "source": "https://cikm2026.diag.uniroma1.it/full-research-papers/"},
     "review_mode": {"value": "double-blind", "source": "https://cikm2026.diag.uniroma1.it/full-research-papers/", "note": "Full and Short Research tracks; Applied Research, Resource and Demo tracks are single-blind"},
     "required_statements": {"value": ["ai_use_disclosure"], "source": "https://cikm2026.diag.uniroma1.it/policies-and-information/", "note": "\"GenAI Usage Disclosure\" section after the main content and appendix, before the references, uncounted"},
@@ -173,7 +179,7 @@ python3 tools/venue_rules.py --check fails if the two disagree.
     "llm_policy": {"value": "ACM policy on AI use; mandatory GenAI Usage Disclosure covering research, code, data and writing; reviewers may not use AI to create reviews", "source": "https://cikm2026.diag.uniroma1.it/policies-and-information/"},
     "data_code_policy": {"value": "authors strongly encouraged to make data and code available to reviewers", "source": "https://cikm2026.diag.uniroma1.it/full-research-papers/"},
     "apc": {"value": "ACM Open Access from 2026: none for ACM Open institutions; otherwise APC unless waived (subsidy USD 250 ACM/SIG member, 350 non-member, only for conferences scheduled for 2026)", "source": "https://cikm2026.diag.uniroma1.it/policies-and-information/"},
-    "abstract_words_max": {"value": null, "note": "not stated on the official CIKM 2026 pages; CIKM 2027 rules not published yet as of 2026-12-27"}
+    "abstract_words_max": {"value": null, "note": "not stated on the official CIKM 2026 pages; CIKM 2027 rules not published yet as of 2026-12-28"}
   }
 }
 ```

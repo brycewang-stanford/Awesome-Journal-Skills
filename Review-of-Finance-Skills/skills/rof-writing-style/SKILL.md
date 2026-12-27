@@ -1,6 +1,6 @@
 ---
 name: rof-writing-style
-description: Use when revising a Review of Finance manuscript for a 150-word abstract, double-blind wording, Chicago-style references, first-order finance framing, two-round review discipline, and 60-page total manuscript constraint.
+description: Use when revising a Review of Finance manuscript for a 150-word abstract, double-blind wording, consistent references, first-order finance framing, two-round review discipline, and 60-page total manuscript constraint.
 ---
 
 # Review of Finance Writing Style
@@ -27,7 +27,8 @@ assumptions/results (theory) are settled.
   roadmap.
 - Preserve double-blind anonymity: no author-identifying references, acknowledgements, grants,
   repositories, or self-revealing wording (and scrub PDF metadata).
-- Use Chicago citation and reference style, consistently.
+- Keep citations and references in one consistent style. RoF accepts any format at initial submission
+  and applies its house format after conditional acceptance; Chicago is a safe default.
 - Explain why the result meets top-three-finance standards before drilling into mechanics; lead
   the intro with the finance question, not the estimator.
 - Quantify rather than using vague intensifiers; define notation once.
@@ -80,7 +81,7 @@ skeleton a full 150-word RoF abstract scales up from.
 
 - An abstract over 150 words, or one that states the topic but not the finding.
 - Leading the intro with method instead of the finance question.
-- Inconsistent or non-Chicago citations.
+- Inconsistent citations.
 
 ## Output format
 

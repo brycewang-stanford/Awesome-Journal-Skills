@@ -33,7 +33,7 @@ So "submitting to ARPsych" means **earning an invitation**, then delivering to s
 - E-mail the proposal in the format above; do not send a finished manuscript (it cannot be accepted cold, and a draft does not speed publication).
 
 ### B) Invitation in hand — locking the contract
-- Confirm **assigned length** and **due date** in writing; ARPsych asks authors to keep to the assigned length, which includes figures and tables (检索于 2026-06；以官网为准).
+- Confirm **assigned length** and **due date** in writing; ARPsych asks authors to keep to the assigned length, which includes figures and tables (检索于 2026-12-27；以官网为准).
 - Negotiate **scope** explicitly: what is in, what is out, where the boundary sits with neighboring commissioned reviews.
 - The invitation is **not transferable**: the invited author must lead and take primary responsibility, though co-authors are welcome.
 - Agree the **author order and contributions** up front; a multi-author review needs one voice (see `arpsych-writing-style`).

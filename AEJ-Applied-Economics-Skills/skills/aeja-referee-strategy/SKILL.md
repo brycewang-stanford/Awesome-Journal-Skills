@@ -53,7 +53,7 @@ AEJ: Applied reviews through the AEA ScholarOne system. Its editorial-policy pag
 ## Anti-patterns
 
 - Ignoring the obvious design weakness and hoping no referee notices
-- Writing self-citations or acknowledgments as if the venue required anonymous review
+- Leaving "my/our" self-citations or acknowledgments in a manuscript that must be author-anonymized
 - Dumping every robustness check into the main text so the paper becomes unreadable
 - No estimand statement, guaranteeing an external-validity round-trip
 - Treating the replication package as someone else's problem until acceptance

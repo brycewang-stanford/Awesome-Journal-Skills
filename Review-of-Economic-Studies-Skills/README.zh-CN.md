@@ -29,9 +29,9 @@ REStud 与 AER / QJE / JPE / Econometrica 同处五大刊，但其重心独具�
 | 标志性贡献     | 一个新模型、一种新识别策略，或一个引人注目的新事实    | “熟练套用已知工具”不够                                  |
 | 标准           | 原创性 + 技术卓越 + 优雅简洁                          | 经济学含义须能被快速读懂                               |
 | 识别           | 最前沿因果设计**或**严谨的结构识别                    | TWFE、弱工具、朴素 RDD 会被挑刺；假设须明确陈述         |
-| 理论           | 完整、正确的证明，置于**线上附录**                    | “没有清晰经济学回报的理论”会被拒                        |
-| 参考文献       | 著者—年份（Harvard）格式                              | 数字编号制不符合本刊风格                               |
-| 复现           | 录用的实证论文须提供数据/代码（OUP 政策）             | 尽早规划复现包；以官网最新规则为准                     |
+| 理论           | 关键证明（或其概要）留在正文，其余置于**线上附录**    | “没有清晰经济学回报的理论”会被拒                        |
+| 参考文献       | 著者—年份（Harvard）格式                              | 依已发表论文的惯例；官方指南未规定文献格式             |
+| 复现           | 录用的实证论文须提供数据/代码（REStud 政策）          | 尽早规划复现包；以官网最新规则为准                     |
 | 审稿           | 审稿人苛刻；强稿在多轮中被培育成型                    | 把 R&R 视为合作，而非终审判决                          |
 | 青年学者       | REStud Tour / 五月会议专门展示青年工作                | 一个锋利的贡献胜过一篇庞杂的论文                       |
 
@@ -106,11 +106,11 @@ restud-rebuttal
 | `restud-topic-selection`      | 五大刊门槛测试 + 一句话原创贡献模板                            |
 | `restud-literature-positioning`| 正面对比最接近的 3–5 篇文献；陈述边际贡献                     |
 | `restud-identification`       | 最前沿因果设计（DID / IV / RDD / SCM / RCT）                  |
-| `restud-theory-model`         | 模型构建；证明置于线上附录；强调经济学回报                     |
+| `restud-theory-model`         | 模型构建；关键证明留在正文、其余置于线上附录；强调经济学回报   |
 | `restud-robustness`           | 预判审稿人的检验；结论不依赖单一脆弱设定                       |
 | `restud-tables-figures`       | 三线表、矢量图，每个图表只承载一个结果                         |
 | `restud-writing-style`        | 清晰、经济的行文；结果先行的引言与摘要；著者—年份格式          |
-| `restud-replication-package`  | 数据/代码复现包、README、复现性审计（以 OUP 政策为准）         |
+| `restud-replication-package`  | 数据/代码复现包、README、复现性审计（以 REStud 政策为准）         |
 | `restud-referee-strategy`     | 勾勒审稿人画像；投稿前预先化解其异议                           |
 | `restud-submission`           | 投稿前检查 + 稿件模板（标题页、格式）                            |
 | `restud-rebuttal`             | R&R 回复信结构；分类处理与“先改稿后回信”原则                   |

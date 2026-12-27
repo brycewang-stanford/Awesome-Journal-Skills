@@ -44,8 +44,8 @@ misattribution discipline these rows enforce.
 - **Ferragina & Scaiella, "TAGME: on-the-fly annotation of short text fragments (by
   wikipedia entities)," CIKM 2010, pp. 1625-1628.** Verified:
   `dblp.org/rec/conf/cikm/FerraginaS10.html`; ACM DL DOI 10.1145/1871437.1871689.
-  Reported recipient of the 2023 CIKM Test of Time Award (secondary sources; 待核实
-  on the official award page).
+  Received the 2023 CIKM Test of Time Award
+  ([CIKM award list](http://www.cikmconference.org/cikmToTA.html), read 2026-12-28).
   - **Why it is an exemplar:** takes a knowledge-management primitive (linking text
     to an encyclopedia's entities) and makes it fast and robust enough for IR-scale
     inputs — snippets, tweets, queries. A four-page-scale idea whose value is the

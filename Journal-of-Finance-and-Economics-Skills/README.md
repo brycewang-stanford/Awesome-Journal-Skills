@@ -21,7 +21,7 @@ This repository is opinionated. It is **not** a generic Chinese-economics writin
 
 ## Why a Separate Journal-of-Finance-and-Economics Skill Stack?
 
-《财经研究》 imposes constraints that differ materially from AER / AEJ / top finance journals, and even from a pure-economics CSSCI journal:
+《财经研究》 differs materially from AER / AEJ / top finance journals, and even from a pure-economics CSSCI journal. Only the abstract row below is an official rule as written; the guide also requires a literature review and a statement of theoretical and practical significance, but every other specific here is this pack's reading of what the journal publishes:
 
 | Constraint                | Journal of Finance and Economics                          | Implication                                                |
 |---------------------------|------------------------------------------------------------|------------------------------------------------------------|
@@ -119,7 +119,7 @@ cfe-rebuttal
 ### Resources
 
 - [`skills/cfe-submission/templates/manuscript_template.md`](skills/cfe-submission/templates/manuscript_template.md) — Standard manuscript skeleton (abstract, variable table, references)
-- [`skills/cfe-submission/templates/checklist.md`](skills/cfe-submission/templates/checklist.md) — 8-section pre-submission self-check
+- [`skills/cfe-submission/templates/checklist.md`](skills/cfe-submission/templates/checklist.md) — 10-section pre-submission self-check
 - [`resources/external_tools.md`](resources/external_tools.md) — Chinese finance-and-economics data sources (CSMAR / Wind / CNRDS / 工企 / 海关 / CFPS) + Stata / Python / R packages
 
 ---

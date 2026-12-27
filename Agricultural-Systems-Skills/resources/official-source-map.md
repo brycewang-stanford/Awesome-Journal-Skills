@@ -73,7 +73,10 @@ second Editor-in-Chief is recorded as unresolved.
 
 - Article types: **original scientific papers, short communications, reviews, perspectives, and
   comments**.
-- Reviews and perspectives should be submitted only after consultation with the editors.
+- Reviews, perspectives, and book reviews should be submitted only after consultation with the editors.
+  Review papers should generally focus on the application of specific methods rather than descriptive
+  analyses of production systems or supply chains (Guide for Authors, search rendering, 2026-12-28:
+  https://www.sciencedirect.com/journal/agricultural-systems/publish/guide-for-authors).
 - No absolute word or page limit is stated. Recommended maximums: **8,000 words** for research papers,
   **4,000** for short communications, **2,000** for perspectives, and **1,000** for comments. Longer
   submissions may be returned for modification.

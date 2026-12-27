@@ -10,7 +10,7 @@ English | [简体中文](README.zh-CN.md)
 
 Twelve agent skills for manuscripts targeted at **European Economic Review (EER)**, Elsevier's general-interest economics journal for empirical and theoretical work across all fields. The pack routes a manuscript from broad-interest fit and literature positioning through identification or model craft, robustness, exhibits, writing style, replication readiness, referee strategy, submission preflight, and rebuttal.
 
-**Official basis checked 2026-06** (re-check volatile fee, editor, portal, and policy details before use). Sources and unresolved items are in [`resources/official-source-map.md`](resources/official-source-map.md).
+**Official basis checked 2026-12-28** (re-check volatile fee, editor, portal, and policy details before use). Sources and unresolved items are in [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## Quick Start
 

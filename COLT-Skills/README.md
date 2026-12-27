@@ -34,16 +34,16 @@ built around those differences rather than around a generic conference template:
 
 Official basis: the COLT 2027 Call for Papers and home page, re-verified 2026-12-27 by
 direct page load, plus the COLT 2026 pages (kept as historical anchors) and PMLR volume
-pages (v247 = COLT 2024, v291 = COLT 2025) first checked on 2026-07-08 through search
-excerpts. Everything that could not be pinned down — including the 2027 portal and
-style files, which the call lists as "coming soon" — is flagged 待核实 rather than asserted. See
+pages (v247 = COLT 2024, v291 = COLT 2025, v336 = COLT 2026). Everything not published
+yet — including the 2027 portal and style files, which the call lists as "coming soon" — is
+flagged as such rather than asserted. See
 `resources/official-source-map.md` for the full source map.
 
 ## Skills
 
 Submission pipeline:
 
-- `colt-submission` — audit CMT readiness, the 12-page PMLR-format body, single-PDF
+- `colt-submission` — audit portal readiness (CMT in 2025-2026), the 12-page PMLR-format body, single-PDF
   assembly, double-anonymous formatting, the AI usage section, the submission cap, the
   parallel-submission ban with its STOC 2027 exception, and the final-week sequence before the AoE deadline.
 - `colt-supplementary` — architect the unlimited in-PDF proof appendix: body/appendix
@@ -115,7 +115,7 @@ COLT-Skills/
 ├── assets/cover.svg          pack cover art
 ├── resources/
 │   ├── README.md             resource index and suggested workflow
-│   ├── official-source-map.md  verified sources, access dates, 待核实 register
+│   ├── official-source-map.md  verified sources, access dates, not-yet-published list
 │   ├── external_tools.md     live official links and do-not-infer rules
 │   ├── exemplars/library.md  PMLR-verified COLT papers by result type × technique
 │   ├── worked-examples/01-introduction.md  fictional before/after first pages
@@ -128,7 +128,7 @@ COLT-Skills/
 - Facts stated as facts in this pack were verified against official sources (COLT
   2027 call re-read 2026-12-27); anything not yet published — the 2027
   portal and style package, camera-ready date, Open Problems call, registration rules,
-  PMLR volume numbers — is explicitly marked 待核实 in the skills and in the source map.
+  the 2027 PMLR volume number — is explicitly labelled so in the skills and in the source map.
 - COLT re-issues every rule annually with the new Call for Papers. Treat the 2026
   facts as historical anchors, and expect mid-cycle edits (the 2027 call was revised on
   2026-12-22): reopen learningtheory.org and the current CFP before

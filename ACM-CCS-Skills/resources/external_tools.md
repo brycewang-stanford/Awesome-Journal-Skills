@@ -16,7 +16,8 @@ per review cycle, so a fact verified for one cycle may not hold for the next.
   https://ccs2027a.hotcrp.com/
 - CCS 2026 Call for Papers (history): https://www.sigsac.org/ccs/CCS2026/call-for/call-for-papers.html
 - CCS 2026 Call for Artifacts (history; the 2027 one is not out): https://www.sigsac.org/ccs/CCS2026/call-for/call-for-artifacts.html
-- SIGSAC CCS landing and Test-of-Time Award: https://www.sigsac.org/ccs.html and /award/tta.html
+- SIGSAC CCS landing and Test-of-Time Award: https://www.sigsac.org/ccs.html and
+  https://www.sigsac.org/ccs/CCS_awards/ccs-tta.html
 - ACM Digital Library CCS proceedings: https://dl.acm.org/conference/ccs
 
 Note: `www.sigsac.org` returned HTTP 403 to automated fetches on 2026-07-08 but fetched
@@ -48,7 +49,9 @@ renderings of the exact URLs, and cross-check against the HotCRP sites and the A
 
 - Do not carry CCS 2026 dates or rules into CCS 2027: the author-list freeze, AI-disclosure rule,
   withdrawal rule, and abstract-to-paper gap all changed.
-- Do not quote the 2026 APC (USD 250 / 350) for 2027; no 2027 amount is published yet.
+- Do not quote the 2026 APC (USD 250 / 350) for 2027. The CCS call gives no
+  2027 amount; EuroSys 2027, another ACM conference, quotes ACM's 2027 rate as USD 500 / 750
+  (https://2027.eurosys.org/cfp.html, read 2026-12-28).
 - Do not assume the same page limit, submission cap, decision categories, ethics-section
   placement, or artifact-badge set without reopening the current CFP and call for artifacts.
 - If official pages disagree, the newest CFP, HotCRP announcement, or direct chair

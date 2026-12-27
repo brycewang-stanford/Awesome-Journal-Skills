@@ -60,8 +60,8 @@ An `SoK:` paper argues a *thesis about the literature*: the organizing claim
 ("defenses in this area implicitly assume X, and the assumption fails")
 appears on page 1 like any other claim, the taxonomy is the evidence, and
 the systematization must earn its verbs — *compare*, *reconcile*,
-*invalidate* — not just *survey*. Per the CFP, value to the community is the
-review criterion; a section explicitly stating what practitioners and
+*invalidate* — not just *survey*. Per the CFP, SoK papers are
+accepted on their treatment of existing work and value to the community; a section explicitly stating what practitioners and
 researchers should do differently is the strongest close.
 
 ## Compression for 13 compsoc pages

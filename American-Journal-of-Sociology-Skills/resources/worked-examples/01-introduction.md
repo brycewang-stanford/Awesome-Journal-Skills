@@ -9,8 +9,8 @@
 # Worked Example: An *AJS*-Style Introduction (before → after)
 
 This demonstrates the **AJS introduction arc** the pack's own skills require. AJS is sociology's
-**oldest and most theory-forward** generalist flagship — founded (1895) to "build up a fund of social
-theory" — so the introduction must, by the time it ends, lead with a **theoretical puzzle**, name a
+**oldest and most theory-forward** generalist flagship — building a body of social theory was among its founder's
+aims (1895) — so the introduction must, by the time it ends, lead with a **theoretical puzzle**, name a
 **portable mechanism**, ground it in a **data/design**, deliver the **headline finding**, and state a
 **contribution to sociological theory** that another subfield can carry (`ajs-writing-style`:
 "front-load the contribution"; `ajs-topic-selection`: dialogue with current sociology + portable

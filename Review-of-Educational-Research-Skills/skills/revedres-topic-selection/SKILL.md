@@ -14,7 +14,7 @@ description: Use when deciding whether a question is synthesis-worthy and RER-sc
 
 ## The four RER fit tests
 
-RER publishes **comprehensive, critical, integrative reviews** — not original empirical research, and not narrow stock-takes. Before investing months in a search, run the topic through four gates.
+RER publishes **comprehensive, critical, integrative reviews** — not original empirical research, and not narrow stock-takes. Before investing months in a search, run the topic through four gates (this pack's heuristic, not RER's published criteria).
 
 1. **Importance to education.** Does the question matter to learning, instruction, policy, equity, or educational contexts broadly — not just to a sub-specialty? RER is read across education and welcomes work from any discipline (psychology, sociology, economics, etc.) *provided it bears on education*. A question of interest only to one method club fails.
 2. **Maturity (enough to synthesize).** Is there a real body of primary studies — enough that a synthesis can find structure, reconcile conflicts, or pool effects? Too young → there is nothing to integrate (a *conceptual* piece may still work, but say so). Too settled and recently reviewed → there is nothing to add.

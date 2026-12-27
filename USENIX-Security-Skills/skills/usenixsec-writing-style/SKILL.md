@@ -99,7 +99,7 @@ should never wonder, mid-section, whether the experiment was run responsibly.
 - Page budget and template version in the current CFP ('27: 13-page body, 20 pages total
   at camera-ready).
 - Any new style-adjacent mandates ('27 permits AI tools but treats fabricated references or
-  results as misconduct).
+  results as misconduct, and Cycle 2 requires an AI Usage Statement in the HotCRP form).
 
 ## Output format
 

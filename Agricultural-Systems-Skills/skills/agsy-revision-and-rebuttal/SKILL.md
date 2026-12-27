@@ -8,7 +8,7 @@ description: Use when writing the response to an Agricultural Systems (AgSy) rev
 A revise decision at AgSy is a real chance — but systems reviewers tend to press on the **model**
 (calibration, evaluation, sensitivity, uncertainty) and the **trade-off / decision framing**. The
 response letter must move *every* reviewer toward yes while keeping the **editor** confident the
-revision converges. Reviewers are not anonymous to you on their side (single anonymized), but keep the
+revision converges. Review is single anonymized: reviewers know who you are, you do not know who they are. Keep the
 tone professional and evidence-based.
 
 ## When to trigger

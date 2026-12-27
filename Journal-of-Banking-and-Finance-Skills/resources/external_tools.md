@@ -92,7 +92,7 @@ refreshed from ScienceDirect / Elsevier on 2026-06-20 — see
 | Submission fee | **USD 350**, non-refundable, paid in Editorial Manager; waiver/discount codes for eligible authors |
 | Review model | **Double anonymized** — anonymized manuscript + separate title page |
 | Data sharing | Elsevier Option C: data statement plus deposit/cite/link, or explain why data cannot be shared |
-| AI declaration | Generative-AI use must be declared at submission |
+| AI declaration | If generative AI was used to prepare the manuscript, declare it at first submission (basic grammar/spelling tools exempt) |
 | Publisher | Elsevier |
 
 ## 8. Cautions

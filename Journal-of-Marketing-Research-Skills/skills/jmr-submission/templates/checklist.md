@@ -12,7 +12,7 @@ masthead (Thomadsen EIC since 1 July 2026), and the transparency policy change.
 - [ ] Acknowledgments, funding, and author bios are on the **separate title page** only
 - [ ] File metadata/properties scrubbed of author identity
 - [ ] File names contain no author or institution identifiers
-- [ ] Data/code links (e.g., OSF) do not de-anonymize the authors during review
+- [ ] Data/code links (e.g., a Dataverse Anonymous Preview URL where the installation offers it, or an anonymized OSF link if the project already exists) do not de-anonymize the authors during review; open them logged out to check. No new OSF projects can be created since 2026-11-16; existing ones become read-only after 2027-02-19 (https://www.cos.io/osf-changes, read 2026-12-28)
 
 ## 2. Length & format
 
@@ -21,7 +21,7 @@ masthead (Thomadsen EIC since 1 July 2026), and the transparency policy change.
 - [ ] Double-spaced (tables and references may be single-spaced); 1-inch margins
 - [ ] **No** page numbers, line numbers, headers, or footers
 - [ ] Abstract **≤ 200 words, written in the third person**
-- [ ] Title **≤ 25 words**; up to **8** primary keywords
+- [ ] Title **≤ 25 words**; **3–8** keywords (Sage minimum 3, AMA maximum 8)
 
 ## 3. Citations & statistics (AMA style)
 
@@ -53,7 +53,7 @@ masthead (Thomadsen EIC since 1 July 2026), and the transparency policy change.
 ## 6. Files for ScholarOne
 
 - [ ] Anonymized main document (manuscript + main-text tables/figures as the portal specifies)
-- [ ] Separate title page with authors, affiliations, contact, funding, **and the Data Availability Statement**
+- [ ] Separate title page with authors, affiliations, contact, and all five declarations (ethical considerations, consent to participate, conflicting interest, funding, **Data Availability Statement**); keep the heading with "Not applicable" where one does not apply
 - [ ] **Web Appendix** as a single separate PDF
 - [ ] Cover letter (fit with JMR, dual contribution, not under review elsewhere)
 - [ ] High-resolution figure files if requested separately

@@ -7,7 +7,7 @@ description: "Use when explaining or strategizing around RSS (Robotics: Science 
 
 Model how an RSS decision actually gets made. The mechanics below are the verified
 RSS 2027 design (Call for Papers, Author FAQ and Reviewer Guidelines at
-roboticsconference.org, read directly on 2026-11-24); the two-stage shepherding
+roboticsconference.org, read directly on 2026-12-27); the two-stage shepherding
 structure is new in 2027 and is cycle policy, so confirm it survives before relying on
 it in a later edition.
 
@@ -33,7 +33,7 @@ Stage 1: Extended Abstract on OpenReview (double-blind), due 2026-12-04 AoE
    Program Committee checks the Charter was followed ──▶ notification 2027-04-30
 ```
 
-Three properties distinguish this from ML-conference discussion phases:
+Four properties distinguish this from ML-conference discussion phases:
 
 - **Stage 1 judges the hypothesis, not the results table.** Experiments may be
   preliminary; the problem, hypotheses and methodology must be complete. Weak
@@ -48,8 +48,8 @@ Three properties distinguish this from ML-conference discussion phases:
 
 ## What single-track selectivity does to reviewing
 
-Every accepted paper takes a slot in front of the whole conference, so the operative
-question in the AC meeting is closer to "must the field hear this?" than "is this
+Every accepted paper takes a slot in front of the whole conference, and
+Stage 1 scores *Value of Hypothesis*. We therefore read the operative Stage 1 question as closer to "must the field hear this?" than "is this
 sound?" Soundness is necessary, not sufficient. Practical consequences:
 
 | Review dynamic | Cause | Author counter-move |
@@ -90,15 +90,16 @@ The compressed April-to-July runway is a distinctive RSS pressure: camera-ready 
   rebut; a Stage 1 rejection on February 5 is final for the cycle.
 - Unlike rolling-review journals, the revise step is bounded: one Charter, one final
   submission, then accept or reject.
-- Scores and thresholds are internal; public acceptance statistics were not verified
-  (待核实) — do not quote community folklore rates as fact.
+- Scores and thresholds are internal; RSS publishes no acceptance rate on the pages read on
+  2026-12-27. The proceedings show 210 papers for 2026 and 163 for 2025, without submission
+  counts — do not quote community folklore rates as fact.
 
 ## Confidentiality and conduct
 
 - Reviewer identities stay confidential during review (they are published only with
   accepted papers' reviews); do not attempt identification or out-of-band contact.
 - Reviewers are asked to flag hallucinated references and rule violations (such as
-  anonymity breaches) to the AC; both lead to desk rejection.
+  anonymity breaches) to the AC; both can lead to desk rejection.
 
 ## Who sits in the reviewer pool
 

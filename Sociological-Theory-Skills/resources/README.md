@@ -5,9 +5,9 @@ advice; this directory lets an agent **act** — model an ST-style *theory* sect
 against verified exemplars. Pair these with the relevant `skills/soctheory-*/SKILL.md`.
 
 ST is the **American Sociological Association's (ASA) dedicated theory journal** (published by
-SAGE): it publishes purely conceptual work that builds concepts, mechanisms, and propositions —
+SAGE): it publishes conceptual work that builds concepts, mechanisms, and propositions —
 new substantive theories, history of theory, metatheory, formal theory construction, and
-synthetic contributions — and it does **not** publish empirical hypothesis-testing studies
+synthetic contributions — and its editors desk-reject papers that are primarily empirical
 (those belong at its empirical siblings, the *American Sociological Review* and the *American
 Journal of Sociology*). This shapes what is — and is not — vendored here.
 

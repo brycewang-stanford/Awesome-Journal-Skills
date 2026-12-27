@@ -28,11 +28,12 @@ its bigger siblings:
    >600 submissions). WSDM 2027 adds a poster-only **Findings** tier for sound papers
    that miss the main bar.
 
-Official basis checked on **2026-12-27**: the WSDM 2027 site (20th edition, Hong
+Official basis checked on **2026-12-28**: the WSDM 2027 site (20th edition, Hong
 Kong, February 15-19, 2027) - full, short, demo, doctoral and industry calls,
 registration and organizers - plus the WSDM 2026 calls and camera-ready page (19th,
 Boise) and the WSDM 2025 CFP, all read directly. ACM's own policy pages refused
-automated reads. The verification method, every source URL, and all 待核实 items are in
+automated reads, so the authorship policy was read in an Internet Archive capture. The
+verification method, every source URL, and the items to recheck each cycle are in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## Verified anchors
@@ -52,8 +53,10 @@ automated reads. The verification method, every source URL, and all 待核实 it
 | Selectivity | 2025: >100 of >600 (~16-17%) | Per edition |
 | Proceedings | ACM DL (WSDM '26 DOI 10.1145/3773966); sponsors SIGIR/SIGKDD/SIGMOD/SIGWEB | Stable-ish |
 
-The WSDM 2027 full-paper camera-ready date ("TBD" on the call), the ACM AI-policy text
-and any WSDM 2028 date were not available and are flagged 待核实 in the source map.
+On 2026-12-28 the WSDM 2027 full-paper camera-ready date was still "TBD" on the call and no
+WSDM 2028 date existed; recheck both. ACM's authorship policy (updated May 14, 2026) asks for a
+methods-section description when AI was used to conduct the research, and no longer requires
+disclosure of AI used only to assist with writing.
 
 ## Skills
 
@@ -111,7 +114,7 @@ Review phase and after:
 ## Resources
 
 - [`resources/official-source-map.md`](resources/official-source-map.md) - all
-  sources with access dates, the access-method disclosure, verified-facts list, and the 待核实 register.
+  sources with access dates, the access-method disclosure, verified-facts list, and the items to recheck each cycle.
 - [`resources/external_tools.md`](resources/external_tools.md) - official sites,
   submission-portal note, ACM DL/dblp links, and the per-cycle re-check list.
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) - five
@@ -154,8 +157,8 @@ results compose.
 - This pack advises on strategy, evidence, and writing for WSDM submissions. It
   is not the CFP; where anything here conflicts with the current edition's
   official instructions, the official instructions win.
-- Every dated fact is an edition anchor checked on 2026-12-27, not a rule. Items
-  that could not be verified are marked 待核实 in the source map rather than
+- Every dated fact is an edition anchor checked on 2026-12-28, not a rule. Items
+  not yet published are listed in the source map to recheck each cycle rather than
   asserted.
 - The worked example is fictional and the exemplar library records positioning
   patterns; neither contains prose to paste into a manuscript.

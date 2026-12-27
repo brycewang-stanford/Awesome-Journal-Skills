@@ -13,7 +13,7 @@ Machine 快照与搜索引擎渲染）。首次核查日期：**2026-07-08**，�
 页、`soda27.hotcrp.com`、ALENEX 2027 与 SOSA 2027 页面、SIAM epubs 论文集卷
 （2021–2026）、dblp 系列记录以及各机构的最佳论文公告。核查环境中 `siam.org`、
 `hotcrp.com`、`dblp.org` 均拒绝直接抓取（HTTP 403），故通过搜索引擎渲染读取原始
-URL 并跨源交叉验证；完整证据链与全部"待核实"条目见
+URL 并跨源交叉验证；完整证据链与仍未解决的条目见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## SODA 区别于兄弟会议的机制
@@ -25,8 +25,8 @@ URL 并跨源交叉验证；完整证据链与全部"待核实"条目见
 - **七月截稿、一月开会。** SODA 2027：2026 年 7 月 9 日（AoE）截稿，2027 年
   1 月 24–27 日在费城举行。SODA 占据理论年历的"夏季席位"，介于 STOC 的十一月
   截稿与 FOCS 的四月截稿之间。
-- **轻量级双盲。** PDF 上不得出现姓名、单位、邮箱——但明确允许挂 arXiv、作报
-  告；重要文献（包括自引）不得省略、不得匿名化。
+- **轻量级双盲。** PDF 上不得出现姓名、单位、邮箱——但作者可照常
+  传播想法与草稿；重要文献（包括自引）不得省略、不得匿名化。
 - **AI 使用须在 Acknowledgements 披露。** 除语法、文风润色外的任何使用都要写明工具、
   用法与受影响内容——因此匿名稿也可能需要保留这一节（但不得含姓名、基金或致谢）。
 - **存在简短 rebuttal。** 初审意见最迟 2026 年 9 月 1 日送达作者，回复截止
@@ -47,7 +47,7 @@ URL 并跨源交叉验证；完整证据链与全部"待核实"条目见
 | [`soda-related-work`](skills/soda-related-work/SKILL.md) | 扫五条文献带，经 dblp 与期刊版核对界的沿革，处理 arXiv 优先权文化与双盲下的自引。 |
 | [`soda-experiments`](skills/soda-experiments/SKILL.md) | 判断数值实验是否该出现、诚实标注其主张类别，并把以实现为主的工作路由到 ALENEX 或 SEA。 |
 | [`soda-reproducibility`](skills/soda-reproducibility/SKILL.md) | 建立主张台账、执行"盲校对"证明检查、审计外部定理与概率预算、为机器验证步骤配证书。 |
-| [`soda-supplementary`](skills/soda-supplementary/SKILL.md) | 架构那份唯一的不限页 PDF——前后件契约、按依赖排序的附录、定理重述——因为不存在补充材料通道。 |
+| [`soda-supplementary`](skills/soda-supplementary/SKILL.md) | 架构那份唯一的不限页 PDF——前后件契约、按依赖排序的附录、定理重述——因为 SODA27 页面未提及补充材料通道。 |
 | [`soda-artifact-evaluation`](skills/soda-artifact-evaluation/SKILL.md) | 打包计算机辅助证明证据与证书、保持存档匿名安全，制品为主时改走 ALENEX 的 AE 流水线。 |
 | [`soda-submission`](skills/soda-submission/SKILL.md) | 终审：格式底线、轻量双盲清扫、完整性检查、HotCRP 记录卫生与"径直拒稿"触发条件。 |
 | [`soda-review-process`](skills/soda-review-process/SKILL.md) | 建模评审流水线——竞标、子评审人、rebuttal、程序委员会合议、十月决定——以及什么真正能扳动边缘论文。 |
@@ -58,7 +58,7 @@ URL 并跨源交叉验证；完整证据链与全部"待核实"条目见
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 十个一手来源加奖项来源（URL 与访问日期）、已核实的 2027 周期事实、访问方式说明与完整"待核实"清单。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 十五个一手来源加奖项来源（URL 与访问日期）、已核实的 2027 周期事实、访问方式说明，以及未解决与未公布事项清单。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 官方在线入口与上传前的五道作者侧核验工序。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 四篇经归属核实、最佳论文级的 SODA 范文（2021–2025），覆盖四个问题带，各配自检问题与防误归属流程。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 一个虚构动态数据结构论文的摘要与综述开头：从"限页venue习惯"重建为 SODA 双读者形态的前后对照。 |
@@ -118,12 +118,12 @@ STOC 截稿约一个月——够做表达层手术、不够做新数学；错过
   版要求。
 - 格式：**不限页数**（鼓励完整版）；标题页 1–2 段摘要；11 磅以上、单栏、1 英寸
   页边距、letter 纸型；违规有径直拒稿风险。
-- 评审：**轻量级双盲**；arXiv 与报告自由；重要文献不得省略或匿名化。
+- 评审：**轻量级双盲**；想法与草稿可照常传播；重要文献不得省略或匿名化。
 - 程序委员会联合主席：Pankaj K. Agarwal 与 Kamesh Munagala（杜克大学）。
 - 只保证阅读摘要、参考文献与前十页；不得同时投往另一个有正式论文集的会议。
 - 所有报告人必须注册；不接受远程或预录报告。
 - 同址卫星会：**ALENEX 2027**（1 月 24–25 日；7 月 20 日截稿；制品 9 月 11 日；
-  AE 结果最迟 10 月 16 日）与 **SOSA 2027**（1 月 25–26 日；8 月 6 日截稿）。
+  AE 结果最迟 10 月 16 日）与 **SOSA 2027**（1 月 25 日起；8 月 6 日截稿）。
   历史上的第三卫星会 ANALCO 在 dblp 的最后记录为 2019 年。
 - 论文集 DOI 锚点（epubs.siam.org）：`10.1137/1.9781611976465`（2021）、
   `...977912`（2024）、`...978322`（2025）、`...978971`（2026）。
@@ -136,8 +136,8 @@ STOC 截稿约一个月——够做表达层手术、不够做新数学；错过
    格式底线、rebuttal 窗口）。
 2. **转述事实**——仅见于可信二手来源并如实标注（如 2026 届程序委员会主席公布
    的投稿量创纪录消息）。
-3. **核查时无法确认的条目**——一律标"待核实"并以问题形式表述（终版机制、论文集
-   访问模式、整个 SODA 2028 周期）。
+3. **未解决或尚未公布的条目**——注明核对日期（首个双盲届次、利益冲突申报方式、
+   整个 SODA 2028 周期）。
 
 若发现技能中把第 2、3 类当作第 1 类陈述，视为 bug，对照 SIAM 在线页面修正。
 
@@ -148,7 +148,8 @@ STOC 截稿约一个月——够做表达层手术、不够做新数学；错过
   `siam.org/conferences-events/siam-conferences/soda<yy>/` 的当届页面。
 - rebuttal 是近年才制度化的做法（至 2026 届成型），不是古老传统：每届都应重新
   确认其日期与机制，不要沿用假设。
-- 终版页数与 SIAM 宏包随录用邮件下发，本包一律标"待核实"——绝不虚构。
+- 终版要求每届重定。SODA 2027 终版不限页数，使用单栏 SIAM 宏包
+  （https://sites.google.com/view/soda2027cameraready/home）；SODA 2028 须重新核对。
 - 新增范文请遵循 [`resources/exemplars/library.md`](resources/exemplars/library.md)
   末尾的核验流程：dblp 加 epubs DOI 双重确认，因为 SODA/STOC/FOCS 的边界正是
   记忆最容易张冠李戴的地方。

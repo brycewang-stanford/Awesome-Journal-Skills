@@ -15,7 +15,7 @@ Special Interest Group on Data Communication）的旗舰会议**，是计算机�
 **有改动**（改为 PACMNET，取消 CCR 结果）。SIGCOMM 2025 Call for Artifacts（最新已发布的一版）与
 `sigcomm.org` 的 Test-of-Time、Best-Paper 奖项页最近一次读取为 2026-11-24。最初 2026-07-09 的核验（SIGCOMM 2026 各页、`sigcomm26.hotcrp.com` 截稿
 时钟、dblp / ACM DL 范例）因上述站点当时返回 **HTTP 403**，是通过搜索引擎对精确官方 URL 的
-渲染读取的。完整轨迹（含所有仍标注 待核实 的条目）见
+渲染读取的。完整轨迹（含尚未公布的条目）见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## SIGCOMM 与兄弟会场的不同
@@ -45,7 +45,7 @@ Special Interest Group on Data Communication）的旗舰会议**，是计算机�
   匿名；表单需填 ORCID、伦理说明与一名 reciprocal reviewer；每位作者最多 8 篇投稿；投稿推荐
   `\documentclass[sigplan,review]{acmart}`，并提供官方模板。
 - **终稿流程尚未公布。** 2027 camera-ready 页仍是 SIGCOMM 2026 会议论文集的规则（TAPS、
-  `sigconf`、2026-07-03）；PACMNET 终稿格式与 2027 截止日 待核实。
+  `sigconf`、2026-07-03）；PACMNET SIGCOMM 专刊的终稿格式与 2027 截止日尚未公布（2026-12-28 核对）。
 - **可复现文化，而不只是一个 badge。** SIGCOMM 是网络领域 artifact evaluation 的先行者；
   录用论文可通过独立委员会获得 **ACM badges**（最新已发布的 SIGCOMM 2025 征集只设
   Artifacts Available 与 Artifacts Evaluated - Functional 两枚），“runnable papers”的传统对公开代码、trace、拓扑设了很高的门槛。
@@ -73,7 +73,7 @@ Special Interest Group on Data Communication）的旗舰会议**，是计算机�
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 13 个现行官方来源加 5 行 SIGCOMM 2026 历史来源（URL 与访问日期）、已核验事实清单、访问方法说明与显式的 待核实 登记。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 16 个现行官方来源加 5 行 SIGCOMM 2026 历史来源（URL 与访问日期）、已核验事实清单、访问方法说明与尚未公布事项清单。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 官方现场入口，加上五道作者侧核验（时钟、格式、双盲、赛道、状态）。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 6 篇经会场核实的 SIGCOMM 论文（2001-2015），覆盖六个系统类别，每篇附自检，并有 OpenFlow-CCR / Hedera-NSDI / RED-期刊 / BBR-CACM 误挂防护。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 一个虚构的 flowlet-steering 系统的摘要与引言，按 SIGCOMM 已测量证据弧线重写，before → after。 |
@@ -153,7 +153,7 @@ SIGCOMM-Skills/
 1. **已核验的周期事实** —— 追溯到 source map 编号来源的日期、上限与规则（如 2027 年 2 月 2 日截稿、
    references 前 12 页规则、无作者回复期的评审模式）。
 2. **转述事实** —— 仅由二手渲染承载并如实标注（如经奖项页与作者机构确认的 Test-of-Time 选择）。
-3. **待核实 条目** —— 显式标注并以开放形式陈述（如 journal-only 选项对应的期刊、2027 决定与
+3. **尚未公布的条目** —— 注明核对日期并以开放形式陈述（如 journal-only 选项对应的期刊、2027 决定与
    终稿日期、2027 artifact-badge 集合）。
 
 任何在 skills 中把第 2、3 类当作第 1 类陈述的地方都是 bug，须对照官方现场页修正。

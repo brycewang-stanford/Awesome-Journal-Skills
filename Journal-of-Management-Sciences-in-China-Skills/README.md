@@ -6,14 +6,14 @@
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Journal](https://img.shields.io/badge/journal-Journal%20of%20Management%20Sciences%20in%20China-c0392b)](https://jmsc.tju.edu.cn/)
-[![Index](https://img.shields.io/badge/index-CSSCI%20%7C%20FMS--A-1f6feb)](https://jmsc.tju.edu.cn/)
+[![Index](https://img.shields.io/badge/index-CSSCI%20%7C%20FMS-1f6feb)](https://jmsc.tju.edu.cn/)
 [![Claude Code](https://img.shields.io/badge/agent-Claude%20Code-cc785c)](https://github.com/anthropics/claude-code)
 
 English | [简体中文](README.zh-CN.md)
 
 Agent skill stack for manuscripts targeted at **《管理科学学报》 (Journal of Management Sciences in China, JMSC)** — the flagship quantitative / mathematical management-science journal co-sponsored by the **NSFC Management Science Division (国家自然科学基金委员会管理科学部)** and **Tianjin University** (monthly; ISSN 1007-9807; CN 12-1275/G3).
 
-This repository is opinionated. It is **not** a generic management-writing toolbox. It is a **JMSC-specific** stack built around the journal's defining bar: **a rigorous model + proven propositions + an analyzed algorithm + numerical insight — NOT regression coefficients and policy talk.**
+This repository is opinionated. It is **not** a generic management-writing toolbox. It is a **JMSC-specific** stack for the journal's modelling route: **a rigorous model + proven propositions + an analyzed algorithm + numerical insight.** The journal's own scope is wider: its [about page](https://jmsc.tju.edu.cn/jmsc/site/menu/20070624153321001) also lists accounting and corporate finance, asset pricing, organizational behaviour, econometric analysis and case papers (read 2026-12-28), and recent issues carry many empirical papers. This stack does not cover those.
 
 Verified journal facts live in [`resources/journal-profile.md`](resources/journal-profile.md) with source links.
 
@@ -21,13 +21,13 @@ Verified journal facts live in [`resources/journal-profile.md`](resources/journa
 
 ## Why a Separate Stack?
 
-JMSC is a 数理 (mathematical / quantitative) journal. Its bar differs sharply from empirical-causal journals (管理世界 / 经济研究) and theory-building journals (南开管理评论):
+A 数理 (mathematical / quantitative) paper is built differently from an empirical-causal or theory-building one. Except for the last two rows, this table is the pack's advice for that route, not the journal's stated criteria:
 
 | Constraint | JMSC | Implication |
 |------------|------|-------------|
-| Deliverable | Model + proof + algorithm | "We find X affects Y" is off-fit |
+| Deliverable | Model + proof + algorithm | "We find X affects Y" is not a model |
 | Contribution | New model / property / algorithm | Methodological, not policy |
-| Rigor | Explicit assumptions, proven propositions | A model without proof is rejected |
+| Rigor | Explicit assumptions, proven propositions | A model without proof is unfinished |
 | Algorithm | Complexity / convergence analysis | "It runs fast" is not analysis |
 | Validation | Numerical / simulation study | Must validate theory + give managerial insight |
 | Managerial point | Decision rule from the model | NOT "加强完善推进" slogans |
@@ -41,7 +41,7 @@ JMSC is a 数理 (mathematical / quantitative) journal. Its bar differs sharply 
 | Skill | Role |
 |-------|------|
 | `jmsc-workflow` | Router — which skill next; key fork is 数理 vs 经验实证 |
-| `jmsc-fit-positioning` | On-target? Regression + policy / survey-SEM → re-route |
+| `jmsc-fit-positioning` | Modelling route or not? Regression + policy / survey-SEM → use another pack |
 | `jmsc-problem-formulation` | Formalize the decision problem |
 | `jmsc-model-building` | Variables / constraints / objective / assumptions explicit |
 | `jmsc-proofs` | Propositions / theorems with proofs; logical completeness |

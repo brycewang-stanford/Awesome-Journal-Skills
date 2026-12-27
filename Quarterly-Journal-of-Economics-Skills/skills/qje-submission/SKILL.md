@@ -23,9 +23,9 @@ description: Use when running the final pre-submission preflight for the Quarter
   - **Nonrefundable**, also for desk rejections.
   - **Not stated:** the exact day in January, whether resubmissions pay, and any other waiver. Re-read the page on the day you submit, or ask the admin contact above.
 - QJE is hybrid open access, so an optional OA charge applies only *after* acceptance if you choose it.
-- **Initial submission is a single PDF** containing the full manuscript, tables, figures, and appendices. **No Word files, no LaTeX source, no separate figure files** at this stage — source files are requested only after acceptance. Supplementary material may go in separate PDFs.
+- **Initial submission is a single PDF** containing the full manuscript, tables, figures, and appendices. **No Word files, no LaTeX source, no separate figure files** at this stage — source files are requested only after acceptance. Online-only supplementary material goes in separate PDFs with "supplementary data" in the file name; it must be submitted together with the manuscript and cannot be changed after acceptance.
 - **The manuscript is not anonymized.** The official instructions say the first page "must give the title of the article, contributor names," the corresponding author's full address and email, and the **total word count**; the title page carries the abstract (**no more than 250 words**, JEL codes at its end); funding and acknowledgments go in the first footnote (asterisk on the title). The instructions do not describe blind review.
-- The editorial team — **five Editors, four at Harvard and Nathan Nunn at the University of British Columbia** (Robert J. Barro, Lawrence F. Katz, Nathan Nunn, Andrei Shleifer, and Stefanie Stantcheva, masthead re-verified 2026-12-27; re-check before submitting) — makes **fast desk decisions (roughly two weeks)**, the quickest among the top-5 flagships, so a clean, complete submission is part of clearing the first screen. (Acceptance runs ~1-4%; desk-reject ~60%+.)
+- The editorial team — **five Editors, four at Harvard and Nathan Nunn at the University of British Columbia** (Robert J. Barro, Lawrence F. Katz, Nathan Nunn, Andrei Shleifer, and Stefanie Stantcheva, masthead re-verified 2026-12-27; re-check before submitting) — makes **fast desk decisions (roughly two weeks)**, the quickest among the top-5 flagships, so a clean, complete submission is part of clearing the first screen. (The two-week desk time, ~1-4% acceptance and ~60%+ desk-reject are third-party estimates, not official QJE figures.)
 
 ## Preflight checklist
 
@@ -99,7 +99,7 @@ it lists as *not checked* still needs the manual items below.
 ## Output format
 
 ```
-【Single PDF】one file, all exhibits + appendix embedded? [Y/N]
+【Single PDF】one file, all exhibits embedded; online-only supplementary material in separate PDFs? [Y/N]
 【Reference style】author-date (Chicago), consistent? [Y/N]
 【First page】names, contact, word count, abstract ≤250 + JEL codes? [Y/N]
 【Files staged】PDF / cover letter / referees? [Y/N each]

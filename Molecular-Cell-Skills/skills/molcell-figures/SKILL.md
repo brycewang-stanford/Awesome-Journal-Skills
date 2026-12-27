@@ -64,7 +64,7 @@ Referees interrogate the *proof* of mechanism, so they read figures for evidence
 ## Output format
 
 ```
-【Item count】 N (standard Article ≤ ~7 main) → ok / over → move to Supplemental
+【Item count】 N (standard Article ≤ 7 main) → ok / over → move to Supplemental
 【Sizing】 designed at 85 / 114 / 174 mm? fonts ≥6–7 pt? RGB? yes/no
 【Data shown】 points + n + replicate type + defined error bars + primary data? yes/no
 【Blot/structure/genomics integrity】 uncropped blots? resolution/fit stated? replicate metric? yes/no

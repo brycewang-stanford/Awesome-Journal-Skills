@@ -11,7 +11,7 @@
 
 English | [简体中文](README.zh-CN.md)
 
-Agent skill stack for manuscripts targeted at the **Journal of Development Economics (JDE)** — the **leading field journal in development economics**, published by **Elsevier** and edited by Editor-in-Chief **K. Macours** (ScienceDirect masthead, re-verified 2026-11-24). JDE publishes theoretical and empirical research on the economics of developing countries and the process of economic development.
+Agent skill stack for manuscripts targeted at the **Journal of Development Economics (JDE)** — the **leading field journal in development economics**, published by **Elsevier** and edited by Co-Editors-in-Chief **Lorenzo Casaburi** (from 1 November 2026) and **Karen Macours** (checked 2026-12-28). JDE publishes theoretical and empirical research on the economics of developing countries and the process of economic development.
 
 This repository is opinionated. It is **not** a generic economics-writing toolbox. It is a **JDE-specific** stack for development economics: a first-order question about low- and middle-income economies, credible identification in messy field settings (RCT / DID / IV / RDD), welfare-relevant magnitudes, an extensive online appendix, and a **mandatory, review-stage-ready replication package** deposited to Mendeley Data.
 
@@ -34,13 +34,13 @@ JDE imposes constraints that differ from a top-5 general-interest journal or a m
 | Submission cap        | **≤ 3 papers per author per 12 months**                                      | Plan your submissions                                            |
 | Distinctive routes    | Pre-results review (Registered Reports) + AER: Insights-style short-paper    | Choose the right track up front                                  |
 
-The official ScienceDirect pages were refreshed on **2026-06-20** in [`resources/official-source-map.md`](resources/official-source-map.md). Re-check live pages before submission-ready advice because fees, editors, special issues, and policy wording can change.
+The official facts were re-verified on **2026-11-24** (editors, data policy and pre-results caps on **2026-12-28**) in [`resources/official-source-map.md`](resources/official-source-map.md). Re-check live pages before submission-ready advice because fees, editors, special issues, and policy wording can change.
 
 ### Three submission routes
 
-- **Full-length (standard):** no fixed length limit; extensive online appendix expected.
+- **Full-length (standard):** no length limit seen in the current pages, but the January 2024 Guide capped submissions at 60 pages including exhibits and references (confirm on the live Guide); an extensive online appendix is common (practice, not a JDE rule).
 - **Short-paper (limited-revision):** modeled on **AER: Insights** — ≤ 6,000 words, ≤ 5 exhibits, ≤ 20-page online appendix; refereed decisions generally in **6-8 weeks**, with a conditional-accept / reject structure.
-- **Pre-results review (Registered Reports):** a **permanent** track (run with **BITSS**) — submit a Stage 1 proposal (hypotheses, procedures, statistical analysis plan, power analysis, pilot data) ≤ 60 pages with a ≤ 150-word abstract; get **in-principle acceptance before results are known**, then submit Stage 2.
+- **Pre-results review (Registered Reports):** a **permanent** track (run with **BITSS**) — submit a Stage 1 proposal (hypotheses, procedures, statistical analysis plan, power analysis, pilot data if applicable) ≤ 60 pages with a ≤ 150-word abstract; get **in-principle acceptance before results are known**, then submit Stage 2.
 
 ---
 
@@ -123,7 +123,7 @@ jde-rebuttal
 ### Resources
 
 - [`resources/external_tools.md`](resources/external_tools.md) — development data sources (LSMS / DHS / WDI / AEA RCT Registry) + Stata / R / Python packages for credible-design field work
-- [`resources/official-source-map.md`](resources/official-source-map.md) — official JDE URLs behind current process facts, refreshed 2026-06-20
+- [`resources/official-source-map.md`](resources/official-source-map.md) — official JDE URLs behind current process facts, last re-verified 2026-12-28
 
 ---
 

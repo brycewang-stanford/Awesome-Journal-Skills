@@ -14,7 +14,7 @@ Operational tells you are at JoE and not a sibling: current official pages split
 resubmission flow still reference **Editorial Express**), a **USD $75 nonrefundable fee** for new
 submissions and resubmissions over one year, a **250-word** abstract, **single-anonymized** review
 by a minimum of two referees after editor screening, Elsevier source-file rules plus Editorial
-Express resubmission PDF norms, and three tracks: **Regular, Annals, and Themed Issues**.
+Express resubmission PDF norms, and open **Regular** and **Themed Issue** tracks (**Annals** Issues are invited).
 Managing Editor **Michael Jansson (UC Berkeley)** with Co-Editors **Giuseppe Cavaliere, Yanqin Fan, Bo Honoré, and Viktor Todorov** (ScienceDirect masthead, Internet Archive capture of 2026-10-17; Aureo de Paula is now listed as a former editor). Re-verify
 volatile specifics (portal routing, editors, open themed calls) on the official pages.
 

@@ -34,7 +34,7 @@ Cell Press moved its journals — including Molecular Cell — to a **numbered**
 - **Chapter:**
   `Author, A.B. (2020). Chapter title. In Book Title, C.D. Editor, ed. (Publisher), pp. xx–yy.`
 - **Dataset/structure/code:** cite with repository, accession/DOI, and year (consistent with `molcell-data`).
-- **Preprint:** include the server (e.g., bioRxiv) and DOI.
+- **Preprint:** include the server (e.g., bioRxiv) and DOI; once the work is published, cite the published version instead.
 
 > Surname precedes initials; "and" before the final author; year in parentheses after the author list. The entry is preceded by its number in the list.
 

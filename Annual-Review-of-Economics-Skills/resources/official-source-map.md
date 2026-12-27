@@ -80,7 +80,7 @@ Typical size, observed rather than prescribed: the ten most recent articles list
 ## Unverified / volatile items
 
 - The full Editorial Committee roster (only the co-editors could be read).
-- Exemplar articles must be verified in the official archive or DOI page before being cited as real examples.
+- The five exemplars in `exemplars/library.md` were checked against their Crossref DOI records on 2026-12-27. Verify any further one the same way before citing it.
 - The boundary with Journal of Economic Literature, Journal of Economic Perspectives, and Handbook chapters is this pack's inference from journal scopes.
 
 ## Machine-readable submission rules

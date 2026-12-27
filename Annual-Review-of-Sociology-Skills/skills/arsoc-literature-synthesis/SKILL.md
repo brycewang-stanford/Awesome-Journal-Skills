@@ -19,7 +19,7 @@ An ARSoc review's credibility rests on the reader's belief that you read **every
 1. **Seed set.** Start from the field's canonical pieces and the references behind the commissioned topic.
 2. **Forward + backward snowball.** Backward: every study's reference list. Forward: who cites the seeds (Google Scholar / Web of Science / Scopus). Iterate until new searches stop turning up unseen important work (*saturation*).
 3. **Database + keyword sweep.** Search **Sociological Abstracts**, Web of Science, Scopus, JSTOR, and Google Scholar by topic keywords *and* by the names of the rival theoretical traditions, to catch work indexed under adjacent labels.
-4. **Mind-the-modes coverage.** Deliberately sweep for **qualitative and ethnographic** work, **computational / big-data** studies, **demographic** analyses, and the **theoretical** statements, not only the quantitative articles you know best — siloing by method is a recurring ARSoc referee complaint.
+4. **Mind-the-modes coverage.** Deliberately sweep for **qualitative and ethnographic** work, **computational / big-data** studies, **demographic** analyses, and the **theoretical** statements, not only the quantitative articles you know best — siloing by method undercuts the balance reviewers assess.
 5. **Recent + adjacent.** Include recent papers and forthcoming work (the frontier) and the bordering literatures the subfield draws on, or referees will flag staleness and siloing.
 6. **Saturation log.** Record when each search stops yielding new must-cite work — this is your documented evidence of comprehensiveness for `arsoc-comprehensiveness-and-balance` and `arsoc-transparency-and-reproducibility`.
 

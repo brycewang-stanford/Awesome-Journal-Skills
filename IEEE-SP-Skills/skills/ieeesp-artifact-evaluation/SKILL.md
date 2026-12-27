@@ -9,8 +9,8 @@ Use this once a paper is accepted and the team is deciding whether and how to
 enter artifact evaluation. At S&P, AE is a **post-acceptance opt-in** run by a
 separate committee against three badges (sp2027.ieee-security.org
 /cfartifacts.html, re-verified 2026-11-24). S&P 2027 schedule: Cycle 1
-registration Sep 13, submission Sep 18, decisions Oct 13, final artifact
-Oct 14, 2026; Cycle 2 registration Mar 7, submission Mar 12, decisions Apr 5,
+registration (optional) Sep 13, submission Sep 18, decisions Oct 13, final artifact
+Oct 14, 2026; Cycle 2 registration (optional) Mar 7, submission Mar 12, decisions Apr 5,
 final artifact Apr 6, 2027 — two days before the paper camera-ready.
 
 ## The three badges are three different projects
@@ -76,7 +76,7 @@ weakness.
 - Expect an interactive phase where evaluators file issues; respond with
   fixes to the artifact, not prose reassurance.
 - The badge outcome is independent of the paper's acceptance — a failed AE
-  does not un-accept the paper, but badges print on the published version.
+  does not un-accept the paper.
 - Keep the deposited DOI version identical to what evaluators approved.
 
 ## Failure modes specific to this venue

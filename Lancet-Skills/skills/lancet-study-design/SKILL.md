@@ -30,7 +30,7 @@ The Lancet follows ICMJE: **clinical trials must be registered prospectively —
 
 ## Protocol + statistical analysis plan (SAP)
 
-- [ ] A **protocol** exists and (typically) is submitted with the manuscript; published-protocol citation if available.
+- [ ] A **protocol** exists and is submitted with the manuscript (The Lancet asks trials for the full protocol, plus the SAP if there is one); published-protocol citation if available.
 - [ ] A **pre-specified SAP** defines the primary analysis, populations (ITT / per-protocol), handling of missing data, and pre-specified subgroups **before unblinding**.
 - [ ] Any deviation from protocol/SAP is reported transparently with dates and rationale.
 
@@ -50,7 +50,7 @@ The Lancet follows ICMJE: **clinical trials must be registered prospectively —
 - [ ] Design named (cohort, case-control, cross-sectional) and justified.
 - [ ] Exposure/outcome definitions, eligibility, and follow-up specified a priori.
 - [ ] Confounding strategy (matching, adjustment, propensity methods) pre-specified; causal language calibrated to the design.
-- [ ] Registration/protocol encouraged for major observational studies (e.g., a pre-registered analysis plan).
+- [ ] Registration is encouraged for observational studies, and the protocol is submitted with the paper.
 
 ## What Lancet editors check on design and registration
 

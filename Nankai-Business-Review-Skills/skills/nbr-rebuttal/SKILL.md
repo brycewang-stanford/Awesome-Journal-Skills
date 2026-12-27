@@ -84,6 +84,7 @@ description: Use to draft the revise-and-resubmit (R&R) response letter for 《�
 - [ ] 冲突意见已协调并向编辑说明
 - [ ] 新增分析（CMV/Bootstrap/HLM/操纵检验等）已并入正文与回复
 - [ ] 回复信与修订稿编号、页码一致
+- [ ] 修订稿、修改说明及其附件不含任何个人信息（姓名、基金、Word 用户名、文件名；官网《投稿指南》要求）
 
 ## 反模式
 

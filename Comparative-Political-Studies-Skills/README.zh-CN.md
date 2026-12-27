@@ -151,7 +151,7 @@ cps-rebuttal
 | 期刊 | 范围 | 为何不等同于 CPS |
 |------|------|------------------|
 | **APSR / AJPS** | 美国综合性政治学旗舰刊 | 面向整个学科；CPS 要的是*比较政治*的贡献 |
-| **World Politics / International Organization** | 国际关系及与之相邻的比较研究 | 以国际关系为先；CPS 首先是国内比较政治 |
+| **World Politics / International Organization** | WP：比较政治与国际关系；IO：国际关系 | 两刊都刊发国际关系研究；CPS 只做比较政治 |
 | **British Journal of Political Science** | 英国综合性广谱刊 | 综合性；CPS 是比较政治专门刊 |
 | **Comparative Politics（CUNY）** | 比较政治，偏定性 | 不同期刊/出版方；CPS（SAGE）方法多元 |
 

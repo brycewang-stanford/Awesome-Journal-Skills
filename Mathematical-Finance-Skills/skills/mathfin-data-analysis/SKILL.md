@@ -1,6 +1,6 @@
 ---
 name: mathfin-data-analysis
-description: Use when designing or auditing the numerical-experiments part of a Mathematical Finance (Wiley) manuscript — at this theory-first venue that means illustrative computation that SUPPORTS a proof (convergence, error bounds, qualitative behavior), never empirical data analysis. Keeps numerics rigorous, reproducible, and subordinate to the theorems.
+description: Use when designing or auditing the numerical-experiments part of a Mathematical Finance (Wiley) manuscript — at this theory-first venue that means illustrative computation that SUPPORTS a proof (convergence, error bounds, qualitative behavior), not routine empirical data analysis. Keeps numerics rigorous, reproducible, and subordinate to the theorems.
 ---
 
 # Numerical Experiments (mathfin-data-analysis)
@@ -8,9 +8,11 @@ description: Use when designing or auditing the numerical-experiments part of a 
 ## Note on framing
 
 This is a **theory-first** journal. *Mathematical Finance* explicitly states that **numerical
-experiments are welcome only when accompanied by a rigorous analysis** supporting the
-theoretical developments, and that **routine application of computational methods to financial
-data will not be considered**. So "data analysis" here is *not* empirical estimation — it is
+experiments are encouraged if accompanied by a rigorous analysis** supporting the
+theoretical developments, and that **routine applications of computational methods to financial
+data will not be considered**. Empirical results are appropriate to the extent that they illustrate
+a statistical technique, validate a model, or give insight into a financial problem; they cannot be
+the main contribution if derived with standard approaches. So "data analysis" here is mainly
 numerical work that illustrates or stress-tests a theorem. This skill is deliberately lighter
 than its empirical-journal counterpart.
 
@@ -60,8 +62,8 @@ model converges at a rate governed by the Hurst parameter H. The journal-appropr
 simulate both models with the same Brownian increments, plot the implied-volatility error
 against the number of factors on log axes, draw the theoretical slope as a reference line, and
 caption with the scheme, step size, path count, seed, and the theorem number. What would NOT
-fit: calibrating the approximation to index-option data and reporting fit quality — that turns
-an illustration into the empirical study the journal screens out.
+fit: making a standard calibration to index-option data, and its fit quality, the paper's main
+result — that turns an illustration into the empirical study the journal does not consider.
 
 ## Pre-submission numerics audit
 

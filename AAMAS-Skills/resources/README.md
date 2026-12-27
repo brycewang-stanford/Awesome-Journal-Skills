@@ -11,7 +11,7 @@ without importing any economics or generic-ML kit wholesale.
 | --- | --- |
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | See a before-to-after abstract/introduction rewrite for a multiagent paper, where agent interaction and an equilibrium or coordination claim lead the first page. Illustrative fictional paper; no policy invented. |
 | [`exemplars/library.md`](exemplars/library.md) | Benchmark against real, dblp-verified AAMAS papers across MARL, security games, negotiation, and multiagent learning, and avoid sibling-venue confusion. |
-| [`official-source-map.md`](official-source-map.md) | Confirm current-cycle AAMAS submission, review, track, formatting, and policy sources before giving submission-ready advice, with the 403 access-method note. |
+| [`official-source-map.md`](official-source-map.md) | Confirm current-cycle AAMAS submission, review, track, formatting, and policy sources before giving submission-ready advice, with the access-method note. |
 | [`external_tools.md`](external_tools.md) | Open the official IFAAMAS/AAMAS CFP, submission, OpenReview, JAAMAS, and proceedings links. |
 | [`code/README.md`](code/README.md) | Use the shared ML-conference reproducibility kit for experiment matrices, artifact checklists, and a dependency-free smoke check on an anonymous multiagent reproduction package. |
 

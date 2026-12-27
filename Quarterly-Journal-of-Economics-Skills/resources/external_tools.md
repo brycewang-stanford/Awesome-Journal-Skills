@@ -77,11 +77,11 @@ reproducible replication package. Check licenses and current access terms before
 - Pin software and package versions (`renv.lock`, `requirements.txt`, recorded `ssc`/`net` versions)
 - One master script (`run_all`) regenerating every table and figure from raw data
 - Set and report random seeds for bootstrap / randomization inference / simulation
-- Deposit per the current QJE/data-editor policy (verify on the official page); archive on a stable repository (e.g., ICPSR/openICPSR, Zenodo)
+- Deposit in the **QJE Dataverse** (Harvard Dataverse) after acceptance, per the QJE Data Policy; re-check the official page
 
 ## 6. Writing & references
 - Reference managers: Zotero, BibTeX/BibLaTeX, EndNote — set to **author-date** style
-- Typesetting: LaTeX (TeX Live / MacTeX, Overleaf); OUP submission accepts standard formats — confirm current guidance
+- Typesetting: LaTeX (TeX Live / MacTeX, Overleaf); initial submission is PDF only, source files are requested after acceptance
 - Language polish: keep prose legible to a general-interest reader (see qje-writing-style)
 
 ## 7. Process & portal
@@ -89,7 +89,7 @@ reproducible replication package. Check licenses and current access terms before
 |------|------|
 | Submission portal | Editorial Express (`editorialexpress.com/qje`) — PDF only |
 | Submission fee | From **January 2027**: $200 standard; $100 if all authors are at institutions in middle- or low-income countries; free if all are in low-income countries (World Bank). Nonrefundable. Before January 2027: none stated. Read 2026-12-27 on the [Instructions to Authors](https://academic.oup.com/qje/pages/Instructions_To_Authors); re-confirm before submitting |
-| Replication deposit | Required for accepted empirical papers; verify current data-editor policy |
+| Replication deposit | Required for accepted empirical, simulation and experimental papers: QJE Dataverse, with a README PDF |
 | Publisher | Oxford University Press |
 
 ## 8. Cautions

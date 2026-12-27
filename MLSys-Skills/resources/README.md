@@ -11,7 +11,7 @@ behind every cycle fact, and a measurement-oriented adapter for the shared artif
 | --- | --- |
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | Rewrite an abstract/introduction from product-announcement style into the MLSys arc: measured bottleneck → insight → named mechanism → ranged payoff → honest tradeoff. Fully fictional example; no policy invented. |
 | [`exemplars/library.md`](exemplars/library.md) | Position against verified MLSys papers (FlexFlow/SOAP, MLPerf Training, FedProx, transformer-inference scaling, AWQ) and dodge the SOSP/NeurIPS misattribution traps. |
-| [`official-source-map.md`](official-source-map.md) | Trace every 2026- and 2027-cycle fact (deadlines, 10-page limit, AI Usage Disclosure, authorship quota, Industrial Track, AE badges) to its official URL, and see exactly which logistics remain 待核实. |
+| [`official-source-map.md`](official-source-map.md) | Trace every 2026- and 2027-cycle fact (deadlines, 10-page limit, AI Usage Disclosure, authorship quota, Industrial Track, AE badges) to its official URL, and see which logistics are unpublished or need a recheck. |
 | [`external_tools.md`](external_tools.md) | Jump straight to the live CFPs, OpenReview group, AE call, dates page, and proceedings archive. |
 | [`code/README.md`](code/README.md) | Adapt the shared ML-conference reproducibility kit to MLSys's performance-measurement and badge-evaluation needs. |
 

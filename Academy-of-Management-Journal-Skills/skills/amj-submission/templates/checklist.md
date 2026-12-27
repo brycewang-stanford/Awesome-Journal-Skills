@@ -13,9 +13,9 @@
 ## 2. Format (per current AOM Style Guide)
 
 - [ ] No identified title page in the review files; title + abstract on page 2
-- [ ] Abstract within the current AMJ word limit
-- [ ] Keywords supplied as required
-- [ ] AOM/APA-style in-text citations and reference list, alphabetized
+- [ ] Abstract ≤ 200 words
+- [ ] Three keywords chosen from the ScholarOne drop-down list
+- [ ] AOM-style (not APA) in-text citations and reference list, alphabetized
 - [ ] AOM heading hierarchy; double-spaced; standard font and margins
 - [ ] Manuscript length within the current AMJ expectation (as of 2026-11-23: typically ≤ 40 double-spaced pages, inclusive of all content)
 
@@ -30,7 +30,7 @@
 ## 4. Declarations & ethics
 
 - [ ] IRB/human-subjects approval stated where applicable (off the anonymized text)
-- [ ] Data-availability / transparency statement per current policy
+- [ ] Data-availability / transparency statement if current policy asks for one (no mandate on the submission page, 2026-11-23)
 - [ ] No concurrent submission; prior working-paper/conference versions disclosed in cover letter
 - [ ] Conflicts of interest and funding disclosed in the cover letter / submission questions
 - [ ] All authors agree to authorship and contribution roles
@@ -64,6 +64,6 @@
 
 - [ ] Author account and ORCID current
 - [ ] Correct article type selected
-- [ ] Best-fitting division/keywords selected for routing
+- [ ] Three best-fitting keywords selected
 - [ ] Suggested (non-conflicted) reviewers entered if requested
 - [ ] Built PDF previewed and verified before final submission

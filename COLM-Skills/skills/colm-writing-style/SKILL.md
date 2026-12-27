@@ -98,8 +98,8 @@ arc as the paper's first page — phenomenon, why existing instruments miss it, 
 you measured, on which (pinned) models, with what uncertainty, and the one-sentence
 scoped conclusion. Save the memorable system name for the second sentence; the
 first sentence belongs to the question. And because the March abstract deadline
-feeds reviewer bidding days before the paper exists (`colm-submission`), write the
-abstract as if it is the only thing a bidding reviewer will see — in March, it is.
+feeds reviewer assignment days before the paper exists (`colm-submission`), write the
+abstract as if it is the only thing the matching step will see — in March, it is.
 
 ## Revision passes, in order
 

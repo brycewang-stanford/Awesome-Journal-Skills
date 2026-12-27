@@ -55,9 +55,9 @@ the production store does not expose — so the delta is unmistakable.
 ## Overlap judgment calls
 
 - Your own workshop or short-paper version: usually citable, but confirm it stays under the
-  original-work threshold and declare it.
-- When unsure whether a prior venue counts as prior publication, declare the overlap in the
-  submission form rather than gambling on a chair's reading.
+  original-work threshold (no more than 4 double-column pages) and cite it, as the call requires.
+- When unsure whether a prior venue counts as prior publication, cite it, state the
+  overlap in the paper, and ask the program chairs rather than gambling on their reading.
 
 ## Output format
 

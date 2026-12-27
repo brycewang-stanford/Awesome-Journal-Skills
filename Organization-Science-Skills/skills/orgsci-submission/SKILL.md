@@ -15,11 +15,12 @@ description: Use when preparing the final Organization Science submission packag
 
 - **Portal:** ScholarOne Manuscripts at **mc.manuscriptcentral.com/orsc**.
 - **ORCID:** required for the **submitting author**.
-- **Fees:** there is **no mandatory submission or publication fee**. Open access is **optional** via the INFORMS Open Option (IOO), a **post-acceptance APC of US$3,000** that has **no bearing on the peer-review decision** — never select it expecting to influence review.
+- **Fees:** the guidelines **mention no submission fee**, and publication by subscription carries no open-access fee. Open access is **optional** via the INFORMS Open Option (IOO), a **post-acceptance fee of US$3,450** (guidelines via search rendering, 2026-12-28; confirm at acceptance) that has **no bearing on the peer-review decision** — never select it expecting to influence review.
 
 ## Submission-critical documents
 
-1. **Cover-letter contribution case.** The cover letter is viewed by the **EIC and Senior Editor** but
+1. **Cover-letter contribution case.** The cover letter goes in the ScholarOne text box or as a separate file. It is not listed as
+   mandatory, but COI and same-database or overlapping work must be disclosed in it. It is viewed by the **EIC and Senior Editor** but
    not by reviewers. Use it to articulate the contribution to organization research in a concise block
    that complements the abstract. Draft it with `orgsci-contribution-framing`.
 2. **Fully anonymized main manuscript.** The submission guidelines require double-blind preparation:

@@ -7,8 +7,8 @@ description: Use when auditing an IEEE PerCom research-track submission for HotC
 
 Run this audit before uploading to the PerCom HotCRP site (`percom2027.hotcrp.com` for the current
 cycle, now closed). PerCom research papers publish in **IEEE Xplore** and are reviewed **double-blind**, so the
-submission must be both anonymous and complete on its own — the bounded rebuttal cannot add new
-experiments later. Every number below comes from the PerCom 2027 call, re-read on 2026-12-27 through
+submission must be both anonymous and complete on its own — the bounded rebuttal is for
+clarification, and additional experiments are not expected. Every number below comes from the PerCom 2027 call, re-read on 2026-12-27 through
 percom.org's own CFP PDF, an archived copy of the CFP page, and HotCRP (see
 `resources/official-source-map.md`); treat them as a one-cycle snapshot and reopen the live call
 first.
@@ -104,7 +104,9 @@ both:
 - The exact dates, the rebuttal window, and the early-rejection wording.
 - The page budget (PerCom 2027 posts 9+1) and any required IEEEtran options.
 - WiP/demo/industry/workshop deadlines (separate), dual-submission wording, the optional artifact
-  call, and any AI-disclosure rule (none found in the readable 2027 text) — all cycle-volatile.
+  call, and AI disclosure (the 2027 call states no rule, but
+  [IEEE policy](https://conferences.ieeeauthorcenter.ieee.org/author-ethics/guidelines-and-policies/submission-policies/)
+  requires AI-generated content to be disclosed in the acknowledgments) — all cycle-volatile.
 
 ## Automated preflight (run this first)
 

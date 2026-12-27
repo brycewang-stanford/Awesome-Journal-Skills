@@ -109,4 +109,4 @@ the full version is where your distribution freedom lives.
    ready to post (or already posted) on arXiv/ECCC.
 3. At acceptance: execute the camera-ready double deliverable
    (`focs-camera-ready`) and make the public record complete before the
-   conference — the New York talk should point at a live, final full version.
+   conference — the talk should point at a live, final full version.

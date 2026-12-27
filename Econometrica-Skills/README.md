@@ -25,12 +25,12 @@ Econometrica imposes constraints that differ materially from general-interest ap
 
 | Constraint | Econometrica | Implication |
 |------------|--------------|-------------|
-| Discipline | Econometric theory, micro / game / decision theory, rigorous structural / empirical | A pure off-the-shelf application is off-fit, however well executed |
+| Discipline | Econometric theory, micro / game / decision theory, rigorous structural / empirical | The official scope covers applied work too; this pack still judges a pure off-the-shelf application a poor fit |
 | Contribution | A new method or theorem | "Policy evaluation with a known estimator" reads as the wrong venue |
 | Proofs | **Complete and correct**; referees check them line by line | A single genuine gap can sink the paper |
 | Generality | Prized over narrow application | "Works only for this example" is a rejection signal |
-| Structure | Definitions → assumptions → theorems → proofs | Long full proofs live in the Online / Supplementary Appendix |
-| Finite-sample evidence | Required for methods papers | Asymptotics with no Monte Carlo invites rejection |
+| Structure | Definitions → assumptions → theorems → proofs | Proofs the main results need stay in the paper or its in-paper appendix (inside the 45 pages); the ≤25-page supplemental appendix is for non-essential extras |
+| Finite-sample evidence | Expected of methods papers (field norm, not a written rule) | Asymptotics with no Monte Carlo invites rejection |
 | Regularity conditions | Stated, primitive, minimal | Hidden / high-level conditions are flagged |
 | Replication | Strict Data and Code Availability Policy, verified | Monte Carlo tables must reproduce bit-for-bit |
 | Process | Editorial Express; long, multi-round review | Plan for major revision, not quick acceptance |
@@ -113,12 +113,12 @@ ecta-rebuttal
 | `ecta-writing-style` | Terse formal house style; numbered assumptions and theorems |
 | `ecta-replication-package` | Code (+ data) under the Data and Code Availability Policy |
 | `ecta-referee-strategy` | Red-team proofs, generality, and finite-sample evidence; co-editor read |
-| `ecta-submission` | Editorial Express preflight + Online Appendix assembly + checklist/template |
+| `ecta-submission` | Editorial Express preflight + supplemental appendix assembly + checklist/template |
 | `ecta-rebuttal` | Response-letter structure and revision discipline for a (major) R&R |
 
 ### Resources
 
-- [`skills/ecta-submission/templates/manuscript_template.md`](skills/ecta-submission/templates/manuscript_template.md) — Theory/methods manuscript skeleton (assumptions, theorems, proof sketches, Online Appendix)
+- [`skills/ecta-submission/templates/manuscript_template.md`](skills/ecta-submission/templates/manuscript_template.md) — Theory/methods manuscript skeleton (assumptions, theorems, proof sketches, supplemental appendix)
 - [`skills/ecta-submission/templates/checklist.md`](skills/ecta-submission/templates/checklist.md) — 11-section pre-submission self-check
 - [`resources/external_tools.md`](resources/external_tools.md) — Typesetting (LaTeX / `amsthm`), symbolic / computation (Mathematica / SymPy / Julia / MATLAB), and reproducibility toolchain
 
@@ -131,7 +131,7 @@ ecta-rebuttal
 | Core product | A method or theorem | An answer to an economic question |
 | Proofs | Complete, refereed line by line | Often light; method off the shelf |
 | Generality | Prized; "only this example" rejected | A clean identified effect can carry the paper |
-| Finite-sample evidence | Required for methods papers | Robustness of an estimate, not of an estimator |
+| Finite-sample evidence | Expected of methods papers (field norm, not a written rule) | Robustness of an estimate, not of an estimator |
 | House style | Terse, formal, theorem-numbered | More narrative / motivational |
 
 If the contribution is the *answer to an economic question* with an off-the-shelf method, a general-interest applied pack is the better fit.

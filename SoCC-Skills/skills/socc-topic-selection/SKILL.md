@@ -1,6 +1,6 @@
 ---
 name: socc-topic-selection
-description: Use when deciding whether a cloud-computing project belongs at ACM SoCC or should be routed to OSDI, NSDI, EuroSys, USENIX ATC, SOSP, or a data venue (SIGMOD/VLDB), leaning on SoCC's unique joint SIGMOD+SIGOPS identity, its welcome of measurement and experience papers alongside systems-building, and the model-swap and re-label tests.
+description: Use when deciding whether a cloud-computing project belongs at ACM SoCC or should be routed to OSDI, NSDI, EuroSys, ATC, SOSP, or a data venue (SIGMOD/VLDB), leaning on SoCC's unique joint SIGMOD+SIGOPS identity, its welcome of measurement and experience papers alongside systems-building, and the model-swap and re-label tests.
 ---
 
 # SoCC Topic Selection
@@ -31,7 +31,7 @@ economics of running all of it.
 | Core is a novel OS/kernel or a clean-slate distributed-systems mechanism, depth over cloud framing | **OSDI / SOSP** | OS and systems flagships; deeper systems-novelty bar |
 | Core is the network — datacenter fabric, congestion control, RDMA, SDN | **NSDI** | Networked-systems flagship |
 | General systems contribution, European rotation, OS/runtime flavor | **EuroSys** | Broad systems venue; ACM, different community and calendar |
-| Solid systems/experience result that fits a broad practitioner venue | **USENIX ATC** | General systems + experience; USENIX template and process |
+| Solid systems/experience result that fits a broad practitioner venue | **ATC (ACM SIGOPS)** | General systems + experience; run by ACM SIGOPS, no longer USENIX, since the last USENIX ATC in 2025 |
 | Core is a database engine, query processing, transactions, or data mgmt theory | **SIGMOD / VLDB** | Data-management flagships; SoCC shares SIGMOD sponsorship but is systems-facing |
 | Pure ML modeling result whose cloud consequence is incidental | **an ML venue** | The model, not the cloud system, is the contribution |
 

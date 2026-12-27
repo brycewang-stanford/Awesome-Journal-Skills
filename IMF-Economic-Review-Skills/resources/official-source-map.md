@@ -1,6 +1,6 @@
 # IMF Economic Review Official Source Map
 
-Primary source map for facts used in the IMFER skill pack. **Re-verified 2026-12-27.** Re-check editor names, limits, portal forms and policies before relying on them. Items not confirmed from an official page are marked **待核实** in the skills.
+Primary source map for facts used in the IMFER skill pack. **Re-verified 2026-12-27.** Re-check editor names, limits, portal forms and policies before relying on them. Facts the journal does not state are listed under "Looked for and not stated".
 
 Live pages on link.springer.com answered every request on 2026-12-27 with a Springer Nature "HTTP 503 Service Unavailable" page (tried twice, not worked around), so the sources below are **Internet Archive snapshots**, read on 2026-12-27, plus a **search-engine rendering** of the current pages the same day where stated.
 
@@ -31,6 +31,7 @@ The journal's pages moved from palgrave.com to Springer Nature Link; older palgr
 - **Asterisks:** never in a chapter title or subtitle, table title or subhead. The guidelines do **not** ban significance asterisks in table cells; the skills recommend standard errors or confidence intervals as craft advice. (#2)
 - **Data statement at submission:** "a data availability statement should be provided with the article submission; if a link to existing data or code is available, please include the link." One sentence is enough. (#2)
 - **Replication package:** after acceptance and before publication, data, code and programs go into a trusted open repository (the preferred list is Harvard Dataverse, Open ICPSR, Open Science Framework and Zenodo; IMFER has no dedicated space on any of them), with a Readme in PDF; the article cites and links the deposit. The page carries two versions of the policy; one asks authors to notify the Editor of proprietary data at submission, the other at acceptance, so notify at submission. Programs are required even when the data are proprietary. (#2)
+- **OSF note (2026-12-28):** the policy above still names Open Science Framework, but no new OSF projects can be created since 2026-11-16 and existing ones become read-only after 2027-02-19 (https://www.cos.io/osf-changes); use one of the other listed repositories for a new deposit.
 - **Conflicts of interest:** "Upon submission, authors are asked to state any conflicts of interest around their research." The page gives no format or place; keep the statement out of the blinded main file. (#2)
 - **Blinding versus house style:** the style section also says the opening footnote "must include the title and institution of each author". That cannot go in the blinded main file, so keep author details in the separate file at submission. (#2)
 - **Metrics (home page, 2026-03-13):** 2024 Journal Impact Factor 2.2, 5-year 3.7, median submission to first decision 21 days. Print ISSN 2041-4161, electronic ISSN 2041-417X. (#1)
@@ -43,7 +44,7 @@ The journal's pages moved from palgrave.com to Springer Nature Link; older palgr
 
 - The full guidelines text dates from December 2025. The 26th Jacques Polak conference and Bogotá conference calls printed in it have expired; look for current calls on the journal's updates page.
 - Sibling boundary (Journal of International Economics, JIMF, JMCB, Economic Policy): inferred from journal scope and local repository taxonomy.
-- Exemplar articles must be verified in the official archive or DOI page before being cited as real examples.
+- Exemplar articles: the five papers in `resources/exemplars/library.md` were looked up on 2026-12-28 in the DOI metadata Springer Nature deposits with Crossref (https://api.crossref.org/journals/2041-417X/works). Check any further paper the same way before citing it.
 
 ## Machine-readable submission rules
 
@@ -63,7 +64,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     "language": {"value": "American spelling, punctuation and syntax", "source": "https://link.springer.com/journal/41308/submission-guidelines"},
     "file_format": {"value": "Word preferred, with tables and figures as separate files; LaTeX as compiled PDF plus zipped source folder (PDF alone is returned)", "source": "https://link.springer.com/journal/41308/submission-guidelines"},
     "template": {"value": "none: the journal has no LaTeX template", "source": "https://link.springer.com/journal/41308/submission-guidelines"},
-    "data_code_policy": {"value": "data availability statement at submission; data, code and PDF readme in a trusted open repository after acceptance and before publication (preferred: Harvard Dataverse, Open ICPSR, OSF, Zenodo)", "source": "https://link.springer.com/journal/41308/submission-guidelines"},
+    "data_code_policy": {"value": "data availability statement at submission; data, code and PDF readme in a trusted open repository after acceptance and before publication (preferred: Harvard Dataverse, Open ICPSR, OSF, Zenodo)", "source": "https://link.springer.com/journal/41308/submission-guidelines", "note": "OSF has taken no new projects since 2026-11-16; use one of the others for a new deposit"},
     "portal": {"value": "Editorial Manager (https://www.editorialmanager.com/imfe/Default.aspx)", "source": "https://link.springer.com/journal/41308"},
     "apc": {"value": "none listed: publishing model is 'Subscription'; accepted version may be self-archived after an embargo", "source": "https://link.springer.com/journal/41308", "note": "home page snapshot of 2026-03-13"},
     "main_text_pages_max": {"value": null, "note": "no page limit stated in the guidelines (snapshot 2025-12-07)"},

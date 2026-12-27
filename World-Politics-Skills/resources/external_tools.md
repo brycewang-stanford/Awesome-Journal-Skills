@@ -98,12 +98,12 @@ tools to your design, check licenses and current access terms, and verify any Wo
 | Length | **≤ 12,500 words incl. notes and references**; tables/figures/appendixes excluded; abstract **≤ 150 words** |
 | Online supplement | **≤ 15 pages** |
 | Data policy | Quantitative data deposited in the **World Politics Dataverse** after acceptance, before publication; embargoes up to two years by editorial-committee approval |
-| AI use | AI writing help discouraged; other AI use must be **disclosed prominently in the manuscript** (tool + how used); submissions not desk rejected may be run through an AI detector (待核实) |
+| AI use | AI writing help discouraged; other AI use must be **disclosed prominently in the manuscript** (tool + how used); submissions not desk rejected may be run through an AI detector (需复核) |
 | Ethics | **APSA Principles and Guidance for Human Subjects Research (2020)** for research engaging human participants |
 
 ## 7. Cautions
 1. **Verify volatile specifics** (publisher, editors, exact limits, embargo terms, data-policy wording)
-   on the official PIIRS/JHU pages — they change; unverified items are marked 待核实.
+   on the official PIIRS/JHU pages — they change; unverified items are marked 需复核.
 2. **Travel across cases.** World Politics rewards arguments and mechanisms that generalize beyond a
    single case or country — comparative + IR, not a one-case description and not pure IR theory.
 3. **Stay in scope.** No opinion/policy pieces, stand-alone political theory, historical articles, or

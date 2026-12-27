@@ -3,7 +3,7 @@
 Copy-paste this and tick each box before uploading to the **Journal of Applied Psychology (JAP)** via
 **Editorial Manager** (`editorialmanager.com/apl`). Verify volatile items (length caps, abstract limit,
 TOP level, the APA submission/masking checklist contents, current editor, any OA APC) on the official
-APA page — they change (检索于 2026-06；以官网为准). See `../SKILL.md` (`joap-submission`) for the full
+APA page — they change (rules re-verified 2026-11-24；以官网为准). See `../SKILL.md` (`joap-submission`) for the full
 walkthrough and `../../joap-open-science-and-transparency/SKILL.md` for the data/materials/code deposit.
 
 ## Article type & length
@@ -22,9 +22,9 @@ walkthrough and `../../joap-open-science-and-transparency/SKILL.md` for the data
 - [ ] No author names or affiliations anywhere in the manuscript
 - [ ] Self-citations neutralized (no "as we showed in…")
 - [ ] No links to personal or university websites
-- [ ] Repository / preregistration links anonymized (e.g., OSF anonymized view)
+- [ ] Repository / preregistration links anonymized (e.g., anonymized view-only link for an OSF registration, Figshare private link for data)
 - [ ] Identifying file metadata stripped (document properties, tracked-change authors, comments)
-- [ ] Separate, non-anonymous title page prepared as a distinct file
+- [ ] Author names, affiliations and contact details in the cover letter only; no grant numbers or IRB institution names in the manuscript
 
 ## House style & exhibits
 - [ ] APA 7th edition throughout (headings, bias-free language, author-date citations, references)
@@ -43,15 +43,15 @@ walkthrough and `../../joap-open-science-and-transparency/SKILL.md` for the data
 - [ ] Confirmatory vs. exploratory analyses clearly separated
 
 ## Open science (TOP)
-- [ ] Data deposited + DOI + codebook (or a justified exemption with an access path)
+- [ ] Data deposited + DOI + codebook (advisable; JAP requires disclosure, not posting)
 - [ ] Materials (scales, manipulations, instructions) deposited + DOI
 - [ ] Analysis code deposited; reproduces every reported value in a fresh session
-- [ ] Data-availability / transparency statement drafted per current TOP wording
-- [ ] Prior-use disclosure if the dataset overlaps another manuscript
+- [ ] "Transparency and openness" Method subsection drafted: whether data, code and materials are posted and how to access them, preregistration status
+- [ ] Data transparency appendix on the last manuscript page (prior, concurrent and planned uses of the data)
 - [ ] Preregistration linked (anonymized); confirmatory/exploratory split consistent
 
 ## Final
 - [ ] APA-published submission/masking checklist completed at upload
 - [ ] All co-authors approve the submission
 - [ ] Cover letter / metadata fields completed in Editorial Manager
-- [ ] Volatile facts re-verified on the official APA JAP page (检索于 2026-06；以官网为准)
+- [ ] Volatile facts re-verified on the official APA JAP page (以官网为准)

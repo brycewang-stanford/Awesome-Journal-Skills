@@ -134,7 +134,7 @@ with Community-Acquired Pneumonia (the FICTIONAL OXYGEN-CAP Trial)."* Every figu
 Per [`nejm-reporting`](../../skills/nejm-reporting/SKILL.md) and
 [`nejm-ethics`](../../skills/nejm-ethics/SKILL.md), a real OXYGEN-CAP write-up would also carry:
 
-- A **CONSORT 25-item checklist** and a **participant flow diagram** (Enrollment → Allocation → Follow-up →
+- A **CONSORT 2025 checklist** (30 items) and a **participant flow diagram** (Enrollment → Allocation → Follow-up →
   Analysis) whose denominators reconcile with the 600-vs-600 ITT populations and Table 1.
 - **Prospective registration before first enrollment**, with the registered primary outcome matching the
   reported one; the **protocol and statistical analysis plan** submitted as a supplement.

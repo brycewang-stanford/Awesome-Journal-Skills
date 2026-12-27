@@ -13,14 +13,14 @@ This demonstrates the **REStat introduction arc** from
 **applied question → why prior estimates are unreliable → approach (data + design + measurement credibility)
 → headline estimate (with a standard error) → contribution as a named delta → brief roadmap.**
 
-Two REStat house traits drive the rewrite and distinguish it from a methods journal:
+Two points drive the rewrite and distinguish it from a methods journal:
 
 - REStat is **empirical-first applied economics with a measurement tradition**, sister in spirit to
   AEJ: Applied but weighting **measurement and applied econometrics** more heavily, and unlike
   *J. Econometrics* it wants the **application**, not a new estimator, to be the contribution
   ([`restat-topic-selection`](../../skills/restat-topic-selection/SKILL.md)).
-- REStat uses **standard economics house style** — report **standard errors** (stars permitted but never
-  instead of the SE) — and the **abstract is ≤100 words**
+- **Economics convention** (not a stated REStat rule) is to report **standard errors**, with stars never
+  instead of the SE; REStat does require an **abstract of ≤100 words**
   ([`restat-writing-style`](../../skills/restat-writing-style/SKILL.md)).
 
 **Illustrative paper (fictional):** *"Broadband Expansion and Small-Business Formation: Evidence from a
@@ -46,7 +46,7 @@ date. Every magnitude is invented.
 - **No applied question and no quantity on page one.** A reader cannot tell what is being measured or why
   it matters for an applied audience.
 - **No headline estimate with units, and no standard error.** "Significant at the 1% level (\*\*\*)" gives
-  stars with **no point estimate and no SE** — the opposite of REStat house style.
+  stars with **no point estimate and no SE** — the opposite of good practice in economics.
 - **Throat-clearing** ("has been studied extensively") with vague stakes.
 - **TWFE on a staggered rollout** with no acknowledgment of heterogeneity bias — a REStat referee's first
   objection.
@@ -115,7 +115,7 @@ Mapped to this pack's skill checklists:
   measured estimate," plus what the estimand does **not** claim, satisfies
   [`restat-literature-positioning`](../../skills/restat-literature-positioning/SKILL.md) (delta vs named
   work; reconciliation of a prior null; bounded scope).
-- **House style respected** — the result is communicated through a point estimate and a standard error, not
+- **Reporting convention respected** — the result is communicated through a point estimate and a standard error, not
   an asterisk standing alone ([`restat-writing-style`](../../skills/restat-writing-style/SKILL.md)).
 - **Sibling check passes:** this is not a new estimator with a toy application (*J. Econometrics*) and not a
   general-interest agenda-setting piece (AER); it is a credibly identified, carefully measured applied

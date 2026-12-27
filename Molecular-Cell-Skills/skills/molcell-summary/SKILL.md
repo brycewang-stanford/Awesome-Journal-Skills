@@ -53,11 +53,11 @@ Molecular Cell's initial triage is run by professional in-house scientific edito
 
 ## Worked micro-example (before → after)
 
-Before (method recap, no mechanism, no number, 39 words):
+Before (method recap, no mechanism, no number, 31 words):
 
 > Here we studied the helicase XYZ using cryo-EM and biochemistry. We solved several structures and performed unwinding assays. XYZ was important for replication. These findings advance our understanding of DNA replication.
 
-After (mechanism named, quantified, physiological stake, ~85 words):
+After (mechanism named, quantified, physiological stake, 81 words):
 
 > How replicative helicases couple ATP hydrolysis to strand separation at a stalled fork is unclear. Combining a 2.9 Å cryo-EM structure with single-molecule unwinding, we find that the helicase XYZ grips the lagging strand through a conserved β-hairpin and that hydrolysis at a single subunit ratchets one nucleotide per step. A hairpin point mutant uncouples ATPase from unwinding, slowing fork progression 12-fold and sensitizing cells to replication stress. XYZ thus converts nucleotide hydrolysis into processive, strand-selective translocation that safeguards genome duplication.
 
@@ -66,7 +66,7 @@ The "after" version names the actor (XYZ), the molecular mechanism (β-hairpin g
 ## Output format
 
 ```
-【Summary】 single paragraph (word count: N ≤ ~150)
+【Summary】 single paragraph (word count: N ≤ 150)
 【Five moves present?】 context / gap / approach+result / mechanism named / physiological consequence
 【Mechanism explicit?】 yes/no — the named molecular cause
 【Quantified headline result?】 yes/no + the number

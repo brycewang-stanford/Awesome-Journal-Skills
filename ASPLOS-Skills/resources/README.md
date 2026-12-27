@@ -9,7 +9,7 @@ package hardware-dependent artifacts.
 
 | Resource | Use it to... |
 | --- | --- |
-| [`official-source-map.md`](official-source-map.md) | Trace every venue fact in this pack to an official URL with its access date (re-verified 2026-12-27), see the explicit 待核实 list, and read the access-method note. |
+| [`official-source-map.md`](official-source-map.md) | Trace every venue fact in this pack to an official URL with its access date (re-verified 2026-12-27), see the list of items to recheck each cycle, and read the access-method note. |
 | [`external_tools.md`](external_tools.md) | Open the live CFP/HotCRP/AE surfaces and run five author-side verification passes before upload. |
 | [`exemplars/library.md`](exemplars/library.md) | Study five Influential-Paper-Award-verified ASPLOS papers as contribution *shapes* (accelerator, scheduler, boundary redraw, workload study, runtime), each with a self-check question. |
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | See a fictional abstract + introduction rebuilt to survive the first-two-pages rapid review, before → after. |

@@ -8,7 +8,7 @@ A working list of repositories, software, and references useful when preparing a
 
 | Need | Where |
 |------|-------|
-| The binding APC (region/category-personalized) | OUP charges calculator on the [author-instructions page](https://academic.oup.com/pnasnexus/pages/general-instructions) — **confirm live; OUP publishes no fixed figure.** Third-party trackers disagree (≈US$2,200–4,200; [DOAJ](https://doaj.org/toc/2752-6542) ≈US$4,202); the billed amount is personalized and may be waived/discounted |
+| The binding APC | OUP charges calculator on the [author-instructions page](https://academic.oup.com/pnasnexus/pages/general-instructions). OUP's charge table gave USD 3,599 (Brief Report USD 2,101) on 2026-07-02, before country discounts of 25–100%; **confirm live**. [DOAJ](https://doaj.org/toc/2752-6542) still shows US$4,202 |
 | OUP open-access charges, licenses & self-archiving | https://academic.oup.com/pages/open-research/open-access/charges-licences-and-self-archiving |
 | Read & Publish / transformative agreements (institution pays) | check your library or OUP's institutional-agreements list |
 | LMIC waiver/discount + discretionary waiver | OUP low- and middle-income-countries initiative; request at submission (historically openaccess@oup.com — confirm) |
@@ -24,7 +24,7 @@ A working list of repositories, software, and references useful when preparing a
 | Protein/macromolecular structures | [PDB](https://www.rcsb.org/); maps → [EMDB](https://www.ebi.ac.uk/emdb/) |
 | Proteomics | [PRIDE](https://www.ebi.ac.uk/pride/) / [ProteomeXchange](http://www.proteomexchange.org/) |
 | Small-molecule crystallography | [CCDC / CSD](https://www.ccdc.cam.ac.uk/) |
-| Generic datasets | [Dryad](https://datadryad.org/), [Zenodo](https://zenodo.org/), [Figshare](https://figshare.com/), [OSF](https://osf.io/) |
+| Generic datasets | [Dryad](https://datadryad.org/), [Zenodo](https://zenodo.org/), [Figshare](https://figshare.com/) |
 | Code (archive a release for a DOI) | GitHub/GitLab + [Zenodo integration](https://docs.github.com/en/repositories/archiving-a-github-repository/referencing-and-citing-content) |
 | Materials / plasmids | [Addgene](https://www.addgene.org/) |
 
@@ -55,7 +55,7 @@ A working list of repositories, software, and references useful when preparing a
 
 ## 6. References & writing
 
-- Reference managers: [Zotero](https://www.zotero.org/), [EndNote](https://endnote.com/). PNAS Nexus accepts **any readable style at submission** — focus on consistency, completeness, and DOIs; prepare a numbered/Vancouver style that converts cleanly for production (see `pnasnexus-citation`).
+- Reference managers: [Zotero](https://www.zotero.org/), [EndNote](https://endnote.com/). PNAS Nexus accepts **any readable style at submission** — focus on consistency, completeness, and DOIs; production follows the Council of Science Editors (CSE) parent style, so prepare one that converts cleanly (see `pnasnexus-citation`).
 - Templates: PNAS Nexus offers **Word** and **LaTeX (Overleaf)** templates — get them from the author-instructions page.
 - Journal abbreviations (if you adopt a numbered style): [CASSI / ISO 4](https://cassi.cas.org/).
 

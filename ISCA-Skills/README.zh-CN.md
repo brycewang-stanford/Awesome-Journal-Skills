@@ -11,15 +11,15 @@ rebuttal/revision 窗口，以及把录用转化为带 ACM badge 的 artifact �
 Papers、submission guidelines、industry track）及其 HotCRP 入口、ISCA 2026 站点
 （guidelines、artifact evaluation、camera-ready）、IEEE-TCCA 的 2026 征稿转发，以及
 SIGARCH 的 Influential ISCA Paper Award 页面。第 52 届（东京 2025）的 ACM DL / dblp
-记录最近一次核对为 2026-07-08（经搜索渲染）。完整证据链（含全部 待核实 条目）见
+记录最近一次核对为 2026-07-08（经搜索渲染）。完整证据链（含每届需复查的条目）见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
-## 当前周期状态（截至 2026-12-27）
+## 当前周期状态（截至 2026-12-28）
 
 **ISCA 2027**（第 54 届，Atlanta，2027 年 6 月 5-9 日，与 FCRC 同址）已于 2026-11-09
 （abstract）与 2026-11-16（正文）截稿。通过第一轮评审的论文将进入 **2027-02-16 至
 03-08 的 rebuttal/revision 窗口**，结果定于 2027-03-26 公布。下一个投稿关卡属于
-ISCA 2028，其征稿尚未发布；近几届都在 11 月中旬，但这只是规划假设——待核实。
+ISCA 2028，其征稿尚未发布；近几届都在 11 月中旬，但这只是规划假设，并非官方日期。
 
 ## ISCA 区别于兄弟会议的机制
 
@@ -56,7 +56,7 @@ ISCA 2028，其征稿尚未发布；近几届都在 11 月中旬，但这只是�
 | [`isca-reproducibility`](skills/isca-reproducibility/SKILL.md) | 锁定结果链（模拟器 commit → 配置 → workload → 区间 → 统计），每张图一份 manifest，保证环境到 2 月还能复活。 |
 | [`isca-supplementary`](skills/isca-supplementary/SKILL.md) | 在 ISCA 仅有的四个去处之间分流材料：11 页正文、匿名仓库、窗口备用架、录用后发布。 |
 | [`isca-artifact-evaluation`](skills/isca-artifact-evaluation/SKILL.md) | 划分 Reproduce/Regenerate/Inspect 三层范围，把仿真重型工作流打包到评审员可冷启动，并争取 ACM badge。 |
-| [`isca-submission`](skills/isca-submission/SKILL.md) | 截稿前终审：双关卡、11 页核查、模板、三条匿名规则加"参考文献不匿名"反规则、HotCRP 完整提交。 |
+| [`isca-submission`](skills/isca-submission/SKILL.md) | 截稿前终审：双关卡、11 页核查、模板、四条匿名规则加"参考文献不匿名"反规则、HotCRP 完整提交。 |
 | [`isca-review-process`](skills/isca-review-process/SKILL.md) | 建模两轮评审管线、合并窗口的含义、PC 会议上的 champion 机制，以及如何解读每种结果。 |
 | [`isca-author-response`](skills/isca-author-response/SKILL.md) | 按"三周能修好什么"分诊意见，最多补三个实验，为委员会而非审稿人写作，最小 diff 式修订。 |
 | [`isca-camera-ready`](skills/isca-camera-ready/SKILL.md) | 先确认本届出版方流程，逐项反转匿名操作，整合 badge 与 DOI，并准备六月的报告。 |
@@ -65,7 +65,7 @@ ISCA 2028，其征稿尚未发布；近几届都在 11 月中旬，但这只是�
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 官方来源（URL + 逐条访问日期，2026-12-27 复核）、已核验的 2027 与 2026 周期事实、明确的 待核实 清单、机器可读规则块。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 官方来源（URL + 逐条访问日期，2026-12-27 复核）、已核验的 2027 与 2026 周期事实、每届复查清单、机器可读规则块。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 官方在线入口，以及投稿前的五道作者侧核验（日历、格式、匿名、门户、录用后事项）。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 六篇 Influential ISCA Paper Award（2020-2025 年度）获奖论文作为"贡献形状"，各配自查问题与双出版方归属校验指南。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 一篇虚构的内存调度论文摘要+引言按 ISCA 标准逐步重写，before → after。 |
@@ -155,8 +155,9 @@ ISCA-Skills/
 1. **已核验的周期事实**——带日期，可追溯到 source map 编号来源（11 页
    规则、2026 年 11 月 9/16 截稿）。
 2. **仅二手报道的事实**——只见于搜索渲染并如实标注。
-3. **未核验条目**——标注 待核实，以待解决的问题形式表述（ISCA 2028 的一切、
-   2027 届 artifact 日历与 camera-ready 页数、参会义务、录用率）。
+3. **尚未发布的条目**——列入 source map 的复查清单（ISCA 2028 的一切、
+   2027 届 artifact 日历与 camera-ready 页数、2027 注册规则、录用率）。官方来源无法确认的
+   条目标注 待核实。
 
 若发现任何 skill 把第 2、3 类当成第 1 类陈述，视为 bug，请对照官方页面修正。
 

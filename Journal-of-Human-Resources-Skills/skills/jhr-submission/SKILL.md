@@ -11,13 +11,14 @@ description: Use when running the final pre-submission preflight for the Journal
 - Unsure which declarations and footnotes JHR expects at initial submission
 - Confirming the 40-page limit and single-anonymous formatting are met
 
-## Process facts (verified 2026-06-01; re-confirm on the live page)
+## Process facts (verified 2026-12-27; re-confirm on the live page)
 
 - JHR is published by **University of Wisconsin Press** for the Board of Regents, housed at the UW-Madison **Institute for Research on Poverty (IRP)**; founded **1965**; Editor **Michael Lovenheim (Cornell, ILR School)** since **2026-07-01**, succeeding Anna Aizer (Brown). Re-verified 2026-09-14.
 - Submit only via **http://jhr.msubmit.net**. Do **NOT** email the editor, coeditors, managing editor, or editorial office directly.
 - **Scope is the first gate.** JHR is empirical microeconomics (labor, development, health, education, discrimination, retirement) with a policy bent and **does NOT consider management/personnel ("HR") research.** The fee is **not refunded** for out-of-scope papers.
-- **Nonrefundable submission fee: $175** on the live Authors page ($150 in the Sept-2024 policy PDF — verify which is current). **No fee** for invited revisions; economic-hardship exemption may be requested. The fee does **not** guarantee outside review.
+- **Nonrefundable submission fee: $175** ([Authors page](https://jhr.uwpress.org/content/authors), 2026-12-27). It was $150 until August 2025; the Sept-2024 policy PDF still shows the old amount. **No fee** for invited revisions; economic-hardship exemption may be requested. The fee does **not** guarantee outside review.
 - **Length is page-based, not word-based:** max **40 pages** including references, tables, and figures at **12pt, 1.5-line spacing, 1-inch margins**; up to **50 pages** if double-spaced; footnotes may be smaller/single-spaced. Overflow goes to an **Online Appendix** (must not be excessive).
+- **AI disclosure:** authors must disclose any and all use of AI in the study and in preparing the manuscript, upon submission; AI cannot be an author ([Editorial Policies, July 2025](https://journals.uwpress.wisc.edu/JHR/admin/JHR-Editorial-Policies-July-2025.pdf)).
 - **Single-anonymous review:** referees are anonymous, **author names are not hidden** — so do not waste effort anonymizing the body.
 
 ## Preflight checklist
@@ -37,6 +38,7 @@ description: Use when running the final pre-submission preflight for the Journal
 - [ ] **Data Availability Statement** drafted for the title page (the Manuscript Preparation page calls the Data Replication Statement, with contact information, "required for all papers upon submission")
 - [ ] Title page carries an abstract of **100 words or fewer** and **JEL codes** (Manuscript Preparation page; written for accepted papers, so treat as best practice at first submission)
 - [ ] For RCTs: pre-analysis plan existence, registry, and deviations stated
+- [ ] AI use disclosed, for the study and for the manuscript (Editorial Policies, July 2025)
 - [ ] Author-order randomization "r" superscript used if applicable
 
 ### Files for msubmit.net
@@ -99,7 +101,7 @@ it lists as *not checked* still needs the manual items below.
 - Paying the nonrefundable fee on an out-of-scope HR-management paper
 - Emailing the editor instead of using msubmit.net
 - Blowing past 40 pages and dumping the excess into a bloated appendix
-- Omitting the disclosure statement or the data-archive footnote (can reverse acceptance)
+- Omitting the disclosure statement (failure to disclose can reverse acceptance) or the data-archive footnote
 - Over-anonymizing the body for a single-anonymous journal
 
 ## Output format
@@ -109,6 +111,7 @@ it lists as *not checked* still needs the manual items below.
 【Length】<=40pp (or <=50 double)? overflow in appendix? [Y/N]
 【Fee】$175 nonrefundable acknowledged / hardship? [Y/N]
 【Disclosure】per-author statement up front? [Y/N]
+【AI】all AI use disclosed? [Y/N]
 【Data】archive footnote + DAS (or waiver requested)? [Y/N]
 【Files】manuscript / appendix / cover letter staged? [Y/N]
 【Next step】await desk decision → jhr-rebuttal on R&R

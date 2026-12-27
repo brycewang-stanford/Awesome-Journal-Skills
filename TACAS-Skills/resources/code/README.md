@@ -20,7 +20,7 @@ kits so packs do not carry diverging copies.
 ## Typical use for a TACAS artifact
 
 ```bash
-# Smoke-check the artifact layout before the EasyChair / AE upload
+# Smoke-check the artifact layout before the OpenReview AE upload
 python3 ../../../shared-resources/ml-conference-methods/code/check_repro_package.py \
   /path/to/tacas-artifact-staging
 ```

@@ -26,14 +26,15 @@ specifics on the official Econometric Society pages.
 |--------|----------|-------------|
 | AEA RCT Registry | AEA | Pre-registration of field experiments (QE-accepted registry) |
 | AsPredicted | Wharton Credibility Lab | Pre-registration of lab/online studies (QE-accepted) |
-| OSF Registries | Center for Open Science | Pre-registration + materials hosting (QE-accepted) |
+| OSF Registries | Center for Open Science | Pre-registration, with files attached to the registration (QE-accepted) |
 | oTree / Qualtrics / Prolific / MTurk | Various | Running lab-in-the-field, online experiments and surveys |
 
 > QE (effective Jan 1, 2026): experimental submissions must include detailed
 > instructions / survey transcripts **at initial submission**, and studies that
 > generate their own data (RCTs, lab / lab-in-the-field, online experiments and
 > surveys) must be **pre-registered** in a recognized registry; exemptions need
-> prior editor approval.
+> prior editor approval. Studies whose data collection began before Jan 1, 2026 are
+> outside the pre-registration rule (no exemption request needed).
 
 ## 2. Statistical & computational software
 
@@ -90,8 +91,8 @@ specifics on the official Econometric Society pages.
 |------|------|
 | Submission portal | Econometric Society "Online Submission" (ES e-publications); PDF, two attachments allowed (extra files zipped) |
 | Membership | ES membership required — at least one author must be a member (join/renew via the ES register page) |
-| Submission fee | US$100 regular / US$50 student, paid by card at submission; waived for Econometrica transfers and invited resubmissions; low-income-country exemption; not refunded if rejected without review |
-| Econometrica transfer | Optional transfer of the coeditor decision letter, referee reports, and cover letters; QE process is independent; transfer waives the submission fee |
+| Submission fee | US$100 regular / US$50 student, paid by card at submission; waived for Econometrica transfers and invited resubmissions; low-income-country exemption; the student rate and the exemption apply only if **all** coauthors qualify; not refunded if rejected without review |
+| Econometrica transfer | Optional transfer of the coeditor decision letter, referee reports, and cover letters; QE process is independent; transfer waives the submission fee; not available if Econometrica desk-rejected the paper without referee reports |
 | Replication deposit | ES Data and Code Availability Policy (DCAS-compatible); ES Data Editor reproducibility check **before** acceptance; NOT the JAE Data Archive |
 | Open Access | CC BY-NC; post-proof publication fee is 100% of production cost per page (US$24 per page at the present rate) for papers submitted on or after 1 January 2026 (50% for earlier submissions and for student authors), with listed student / low- and lower-middle-income / no-funding discounts |
 

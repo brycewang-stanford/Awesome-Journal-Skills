@@ -7,7 +7,7 @@ description: Use when building tables and figures for an American Journal of Soc
 
 AJS has **specific house conventions** for exhibits, and it now **requires alt text for every figure
 at submission**. Get the mechanics right so the exhibits read cleanly under double-blind review and
-pass straight into production. Verify current formatting against the AJS Manuscript Preparation pages
+pass straight into production. Verify current formatting against the AJS Instructions for Authors
 and Formatting PDF before submission.
 
 ## When to trigger
@@ -17,14 +17,14 @@ and Formatting PDF before submission.
 - Writing alt text and captions
 - A reader said an exhibit was unreadable, mislabeled, or non-self-contained
 
-## AJS exhibit conventions (verify on the live prep pages / PDF)
+## AJS exhibit conventions (verify in the live Instructions / PDF)
 
 - **Numbering:** number tables/figures **consecutively** as they appear in the text. AJS **strongly
   prefers numbering discrete items separately** (table 1, table 2, table 3 …) rather than grouping
   several panels under one number.
 - **Appendix exhibits:** number as **table A1, A2 … / table B1, B2 …** (lettered by appendix).
-- **Placement:** **notes, references, tables, figures, and appendices appear in separate sections
-  following the text, in that order** — not embedded inline.
+- **Placement:** **after the text, in this order: references, notes (if endnotes), tables, figures** — not
+  embedded inline (Instructions for Authors, checked 2026-12-28).
 - **Alt text (required):** provide **alternative text for every figure, image, or inline graphic**,
   included **with the figure captions at the time of submission**.
 - **Self-contained:** each exhibit readable on its own — units, N, source, and what varies stated in
@@ -87,7 +87,7 @@ Treat this skill as an executable review pass, not a prose hint. First lock the 
 ```
 【Main exhibit】the one carrying the central claim (lead with it)
 【Numbering】discrete + consecutive? appendix as A1/B1? [Y/N]
-【Placement】in separate post-text sections (notes/refs/tables/figures/appendices)? [Y/N]
+【Placement】after the text (references / notes if endnotes / tables / figures)? [Y/N]
 【Alt text】present for every figure, with captions? [Y/N]
 【Self-contained】units / N / source / accessible? [Y/N]
 【Next】ajs-writing-style

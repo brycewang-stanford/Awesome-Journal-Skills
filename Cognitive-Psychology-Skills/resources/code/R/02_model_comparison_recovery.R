@@ -6,8 +6,8 @@ if (!exists("dat")) source(file.path("R", "00_setup.R"))
 set.seed(20260621)
 
 ## ---- a toy "cognitive model": condition-wise RT as a shifted-lognormal -------
-# M1 (full):    separate mu per condition, shared sigma + shift  (3 params)
-# M0 (reduced): single mu across conditions                      (2 params)
+# M1 (full):    separate mu per condition, shared sigma + shift  (4 params)
+# M0 (reduced): single mu across conditions                      (3 params)
 # Likelihood of observed RT given shift t0 (non-decision floor).
 negll <- function(par, rt, x, full = TRUE) {
   t0 <- plogis(par[1]) * 150            # non-decision shift in (0,150) ms

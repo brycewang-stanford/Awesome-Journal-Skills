@@ -1,6 +1,6 @@
 ---
 name: podc-related-work
-description: Use when writing the related-work and positioning of an ACM PODC paper — covering the distributed-computing literature lanes (PODC/DISC/SPAA and the JACM / Distributed Computing journals), writing a model-and-bound-precise delta over prior results, distinguishing your model from neighboring ones, and keeping self-citation safe under lightweight double-blind review.
+description: Use when writing the related-work and positioning of an ACM PODC paper — covering the distributed-computing literature lanes (PODC/DISC/SPAA and the JACM / Distributed Computing journals), writing a model-and-bound-precise delta over prior results, distinguishing your model from neighboring ones, and handling self-citation in a non-anonymous submission.
 ---
 
 # PODC Related Work
@@ -62,17 +62,16 @@ your setting with an adjacent one:
 - **Locate the lower bound:** if your algorithm is optimal, cite (or prove) the matching lower bound
   and say which prior lower bound your result meets or circumvents (by changing the model).
 
-## Self-citation under lightweight double-blind
+## Self-citation in a non-anonymous submission
 
-PODC 2026 is lightweight double-blind, so self-citations must not de-anonymize you:
+PODC 2027 submissions carry author names (call read 2026-12-27), so self-citations need no disguise:
 
-- Refer to your own prior work in the **third person**: "Prior work [12] shows..." never "In our
-  earlier paper [12] we show...".
-- Do not write "as we proved in [12]" or "extending our framework [7]".
-- Keep the citation itself in the bibliography (do not remove it — that distorts the record); just
-  neutralize the *phrasing* that reveals authorship.
-- Watch for indirect leaks: "building on the model of [our group's] system X" or an acknowledgement
-  of a grant tied to you.
+- Refer to your own work plainly: "In our earlier paper [12] we proved...".
+- State what the new paper adds to it. Reviewers can now see the overlap, and the submission will be
+  posted publicly.
+- Compare against your own prior bounds with the same model-and-bound table you use for others.
+- PODC 2026 was lightweight double-blind, and DISC sets its own rule: if you reuse the text elsewhere,
+  check that venue's anonymity rule first.
 
 ## Common failures
 
@@ -83,7 +82,7 @@ PODC 2026 is lightweight double-blind, so self-citations must not de-anonymize y
   not cite; that omission reads as either ignorance or evasion.
 - **Journal-vs-conference confusion** — citing a PODC edition for a result whose canonical statement
   is a JACM article (or vice versa); see the exemplars library's omissions list.
-- **Self-citation leak** — first-person references to your own prior work under double-blind.
+- **Unstated overlap** — citing your own prior paper without saying what is new.
 
 ## Output format
 
@@ -92,6 +91,6 @@ PODC 2026 is lightweight double-blind, so self-citations must not de-anonymize y
 [Delta table] for each closest prior result: model, bound, ours, honest trade-off
 [Model distinctions] synchrony/faults/adversary/cost-measure differences made explicit?
 [Optimality] matching lower bound located/cited/proved?
-[Double-blind] self-citations third-person; no grant/group leaks?
-[Fix queue] <missing closest results; over/under-claimed deltas; leaks to fix>
+[Self-citation] own prior results named, with the new delta stated?
+[Fix queue] <missing closest results; over/under-claimed deltas>
 ```

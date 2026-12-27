@@ -42,12 +42,13 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Official author guidelines: https://www.sciencedirect.com/journal/journal-of-public-economics/publish/guide-for-authors (facts below from the JPubE depth pack's source map, verified 2026-11-24, with fee and review mode looked up again on 2026-12-27; ScienceDirect refuses automated reads, so the guide was read only through search renderings).
+- Official author guidelines: https://www.sciencedirect.com/journal/journal-of-public-economics/publish/guide-for-authors (facts below from the JPubE depth pack's source map, verified 2026-11-24, with fee, review mode, and data policy looked up again on 2026-12-27; ScienceDirect refuses automated reads, so the guide was read only through search renderings).
 - Verified essentials, as of those dates:
   - Single-anonymized review; suitable papers typically go to at least two reviewers. Submission through Editorial Manager (editorialmanager.com/jpube).
-  - Abstract of at most 250 words; highlights (3-5 bullets of at most 85 characters each) in a separate file; a generative-AI declaration before the references if AI was used.
-  - A Short Paper track takes up to 6,000 words and five exhibits. No JEL-code rule was found.
-  - A non-refundable submission fee applies, with a student discount. The amount is not settled: the latest renderings of the guide show USD 250, earlier readings USD 165. Check the live fee screen.
+  - Abstract of at most 250 words; 1-7 keywords; highlights (3-5 bullets of at most 85 characters each) in a separate file; a generative-AI declaration before the references if AI was used.
+  - A Short Paper track takes up to 6,000 words and five exhibits. The guide archived on 2023-12-26 asked for up to 6 JEL codes; the current wording was not found.
+  - Non-refundable submission fee of USD 250 for new submissions (USD 165 is the older amount). Students get a discount, but its current amount is not confirmed. Check the live fee screen.
+  - Research data must be deposited in a repository, cited, and linked, or the paper states why they cannot be shared.
 - For the full workflow install `jpube-skills`.
 - Re-check the submission fee, formatting, any JEL-code requirement, reference style, the online-appendix policy, and the data & code / replication availability requirements.
 - Re-check the current code-and-replication-package expectation and any structured-submission or pre-registration routes on the editorial system.

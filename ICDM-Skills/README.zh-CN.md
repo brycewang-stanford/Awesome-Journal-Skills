@@ -14,16 +14,16 @@ anomaly detection 与 applied analytics。本包围绕四条使 ICDM 策略区�
 3. **regular 转 short 的录用机制。** 所有论文都按 full paper 格式投稿；录用后被**指定为 Regular
    或 Short**。2026 年两种指定都保持 10 页上限，因此 "short" 只是指定而非强制压缩——但往届曾
    缩短 short paper，每届都要核对。
-4. **2026 年新增的双轨划分。** 该届首次在 triple-blind Research Track 之外，运行
-   **Applied Track（single-blind）** 与 CCC 赞助的 **Blue Sky Track**——因此匿名规则现在取决
+4. **2026 年新增 Applied Track。** 该届在 triple-blind Research Track 之外，新增
+   **Applied Track（single-blind）**，并保留 **Blue Sky Track**（2026 年由 CCC 赞助）——因此匿名规则现在取决
    于所投 track。
 
 官方依据核验日期 **2026-07-09**：ICDM 2026 官网（第 26 届，2026-11-12 至 15，东北大学，
 中国沈阳）、Research 与 Applied Track 征稿、CCC Blue Sky Track 征稿、IEEE ICDM 获奖名录、
 IEEE Xplore proceedings 与 dblp。主办域名在 2026-07-09 对自动抓取返回 403，故事实当时通过搜索
-渲染核验（**2026-11-24** 已直接抓取**重新核验**征稿、重要日期、作者须知与委员会页面，删除了一个
+渲染核验（**2026-11-24** 与 **2026-12-27** 已直接抓取**重新核验**征稿、重要日期、作者须知与委员会页面，删除了一个
 并不存在的摘要截止日，并确认了 camera-ready 日期、chair 与复现清单），并与
-dblp、获奖页交叉核对。精确来源、访问方式说明与所有 **待核实** 项见
+dblp、获奖页交叉核对。精确来源、访问方式说明与仅剩的 **待核实** 项（ICDM 2027 日期）见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## 已核验的 2026 届锚点
@@ -40,11 +40,12 @@ dblp、获奖页交叉核对。精确来源、访问方式说明与所有 **待�
 | 投稿附加项 | 投稿时须填**复现清单**；审稿期间勿发布/宣传预印本（投稿前已发的可保留） | 每届变 |
 | Rebuttal | 2026 征稿中**未描述**任何 rebuttal | 每届变 |
 | 出版 | IEEE CS Press proceedings，收录于 IEEE Xplore 与 dblp；需现场报告（无法到场者参加指定线上 session 并提供录像备份），每篇论文都须做海报 | 每年变 |
+| 注册费（2026） | 每篇论文需一份作者注册：IEEE 会员 1,000 美元、非会员 1,250 美元（参考金额），不退款 | 每届变 |
 | 主席（2026） | General：Claudia Plant、Xiaochun Yang；PC：Danai Koutra、Xiaofeng Gao | 每届变 |
 
-ICDM 2026（2026-11-12 至 15，沈阳）已闭幕。截至 2026-11-24 未找到 ICDM 2027 官方网站或征稿
-（聚合站称在 Brisbane，未核实），因此仍以 2026 规则作为标注清楚的先验；费用与未来可能的
-rebuttal 仍在 source map 中标注 **待核实**。
+ICDM 2026（2026-11-12 至 15，沈阳）已闭幕。截至 2026-12-27 未找到 ICDM 2027 官方网站或征稿，
+因此仍以 2026 规则作为标注清楚的先验。昆士兰大学页面称 Brisbane 已获得 ICDM 2027 承办权；会期仍
+**待核实**。
 
 ## Skills
 
@@ -53,7 +54,7 @@ rebuttal 仍在 source map 中标注 **待核实**。
 - [`icdm-topic-selection`](skills/icdm-topic-selection/SKILL.md)：venue 契合判断，加上
   track 分叉（Research / Applied / Blue Sky），以及从 ICDM 六月截止视角出发对 KDD、SDM、
   CIKM、WSDM、WWW 与 ML 旗舰会的分流。
-- [`icdm-workflow`](skills/icdm-workflow/SKILL.md)：单截止流水线——摘要到全文的偏移、到八月
+- [`icdm-workflow`](skills/icdm-workflow/SKILL.md)：单截止流水线——从六月全文截止倒排的时间点、到八月
   通知的漫长夏季等待，以及录为 short paper 的分支。
 
 写作构建：
@@ -75,7 +76,7 @@ rebuttal 仍在 source map 中标注 **待核实**。
   Research Track 构建匿名、清除历史的仓库，以及 Applied Track single-blind 规则如何改变可披露
   内容。
 - [`icdm-supplementary`](skills/icdm-supplementary/SKILL.md)：在单一 10 页全包含上限内取舍
-  ——正文、cap 内附录、外部匿名仓库的分配，以及 short-paper 压缩计划。
+  ——正文、cap 内附录、外部匿名仓库的分配，以及作为保险的 short-paper 压缩计划（2026 年 Short 仍为 10 页，无需压缩）。
 - [`icdm-submission`](skills/icdm-submission/SKILL.md)：截止前审计——track 与匿名规则、10 页
   全包含核查、triple-blind 清扫，以及对 AoE 截止的最后一周排序。
 
@@ -87,12 +88,12 @@ rebuttal 仍在 source map 中标注 **待核实**。
 - [`icdm-author-response`](skills/icdm-author-response/SKILL.md)：如何为可能完全没有 rebuttal
   的会议做准备，以及若存在 response 窗口如何在不破坏匿名下简洁作答。
 - [`icdm-camera-ready`](skills/icdm-camera-ready/SKILL.md)：IEEE camera-ready、eCopyright、
-  去匿名、现场报告，以及若被录为 short paper 的压缩路径。
+  去匿名、现场报告，以及 Regular/Short 指定（2026 年不强制压缩）。
 
 ## Resources
 
 - [`resources/official-source-map.md`](resources/official-source-map.md)：每个官方 URL 及访问
-  日期、访问方式说明、已核验事实清单与待核实登记。
+  日期、访问方式说明、已核验事实清单与未决事项登记。
 - [`resources/external_tools.md`](resources/external_tools.md)：track 征稿、IEEE Xplore、获奖
   页、dblp 与每届作者检查项。
 - [`resources/exemplars/library.md`](resources/exemplars/library.md)：经获奖名录核验的 ICDM
@@ -133,17 +134,17 @@ description 中声明范围，并以结构化输出格式收尾，便于跨 skil
 
 - 本包就 ICDM 投稿的**策略、结构与证据**给出建议，不是 CFP 本身：任何与当届官方指示冲突之处，
   以官方为准。
-- 事实带日期。所有具体项均于 2026-07-09 依据 source map 核验，并于 2026-11-24 重新核验；不稳定项（截止、费用、chair、
+- 事实带日期。所有具体项均于 2026-07-09 依据 source map 核验，并于 2026-12-27 重新核验；不稳定项（截止、费用、chair、
   rebuttal 机制）以“每届变”或“待核实”表述，而非断言。
 - 请勿将此处文字粘入论文。worked example 系刻意虚构，exemplar library 记录的是定位模式，而非
   可复用文句。
 
 ## 维护说明
 
-- 上表每个带日期的事实都是 **2026 届锚点，而非规则**。ICDM 每届重设 track（Applied 与 Blue
-  Sky 是 2026 新增）、各 track 审稿模型、页数处理、short-paper 机制与任何 response 政策。
+- 上表每个带日期的事实都是 **2026 届锚点，而非规则**。ICDM 每届重设 track（Applied Track 是
+  2026 新增）、各 track 审稿模型、页数处理、short-paper 机制与任何 response 政策。
 - 涉及 deadline 的建议前，务必重开**对应 track** 的征稿——Research 与 Applied 现在匿名规则不同，
   “ICDM CFP” 在本会已属歧义。
-- 标注 **待核实** 的事实（未来的 rebuttal 窗口、Applied camera-ready 日期冲突、费用、ICDM 2027）在作为
+- 标注 **待核实** 的事实（ICDM 2027 会期）与每届重定的事实（未来的 rebuttal 窗口、费用）在作为
   事实告知作者前必须实时核验。
 - 若征稿页与 IEEE Xplore 或委员会页冲突，以更新的官方指示为准并记录冲突。

@@ -48,7 +48,7 @@ CIKM contributions typically fuse components (a ranker + a KG; a miner + an inde
 The decisive experiment is the one that holds the fusion fixed and removes only the
 claimed novelty — otherwise the panel cannot tell the contribution from the
 engineering. Budget for it first; it is the experiment reviewers ask for when it is
-missing, and with no confirmed rebuttal channel at CIKM (待核实), a missing ablation
+missing, and with no author-response step in the published CIKM 2026 review schedule, a missing ablation
 cannot be repaired mid-review.
 
 ## Reporting floor

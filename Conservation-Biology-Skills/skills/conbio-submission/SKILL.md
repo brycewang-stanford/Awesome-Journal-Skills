@@ -85,17 +85,18 @@ page before relying on them (per-type caps can change — see `resources/officia
 
 ## ScholarOne file manifest (stage the upload in this order)
 
-`conbio` on Manuscript Central expects the pieces as separate files, not one merged PDF. Assemble:
+The Instructions ask for the manuscript (Word, PDF, or LaTeX), a separate cover page, Supporting
+Information, and an optional graphical abstract. Assemble:
 
 1. **Anonymized main document** — blinded manuscript with the abstract, IMRAD body, references,
    and the Supporting Information paragraph; no names, affiliations, or acknowledgments.
 2. **Separate cover page** — the only file with author identities: affiliations, the corresponding
    author, impact statement, keywords, word count, Acknowledgments, and AI-use statement.
-3. **Figures, tables, and maps** — self-contained, colorblind-safe, legible in grayscale, with sensitive
+3. **Tables, figures, and maps** — placed in the main document after the references; self-contained, colorblind-safe, legible in grayscale, with sensitive
    localities masked (see `conbio-figures-and-tables`).
 4. **Supporting Information** — full model output, balance/sensitivity runs, protocols.
-5. **Statements** — data-availability statement, ethics/permits/animal-care/human-subjects declarations,
-   and any conflict-of-interest text.
+5. **Statements (not separate files)** — ethics/permits/animal-care/human-subjects declarations go in
+   Methods; conflicts of interest are declared in ScholarOne; have the data-availability statement ready.
 
 Confirm the exact file prompts, declaration wording, and any per-type caps on the live Wiley Instructions
 for Authors page during upload week; treat all of them as live-check items.
@@ -108,8 +109,9 @@ Run these in order before the blinded document is final:
   initials, and the PDF producer/author fields.
 - Neutralize **self-citation**: change "as we showed in (Author 2021)" to "as shown in (Author 2021)";
   keep the reference in the reference list so the argument is intact.
-- Blind **fieldwork tells**: an unusual site name, a named permit number, or a lab-specific dataset can
-  identify the group as surely as a byline — describe the site generically in the blinded copy.
+- Blind **fieldwork tells**: an unusual site name, the institution behind a permit, or a lab-specific dataset can
+  identify the group as surely as a byline — describe the site generically in the blinded copy, but keep
+  permit numbers in Methods, where the Instructions ask for them.
 - Move all **acknowledgments and funding** to the cover page; they routinely leak identity.
 
 ## Automated preflight (run this first)

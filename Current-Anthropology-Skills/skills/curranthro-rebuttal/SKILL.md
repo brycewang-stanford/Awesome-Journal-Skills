@@ -55,8 +55,9 @@ so the Reply's job is different: **advance the debate in public** while defendin
    peers in a worldwide conversation, including those who write from the communities you study.
 6. **Protect interlocutors in public.** The Reply is permanent and visible — never resolve a Comment by
    exposing protected people or heritage (see `curranthro-transparency-and-data`).
-7. **Mind the word budget and copyright.** Replies are length-limited and assigned to Wenner-Gren like
-   the article; confirm the current limit with the editors.
+7. **Mind the word budget and copyright.** The Instructions state no length limit for the Reply
+   (unconfirmed). They assign copyright to Wenner-Gren for major articles and commentaries but do not
+   name the Reply: expect the same terms, and ask the editors about both.
 
 ## Triage table
 
@@ -91,4 +92,4 @@ so the Reply's job is different: **advance the debate in public** while defendin
 
 ## Supplementary resources
 
-- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — CA✩ Treatment, decision categories, copyright assignment
+- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — CA✩ Treatment, copyright assignment

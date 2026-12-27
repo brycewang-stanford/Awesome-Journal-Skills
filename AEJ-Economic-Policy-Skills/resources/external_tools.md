@@ -66,7 +66,7 @@ pages — *(检索于 2026-06；以官网为准)*.
 | Welfare / cost-benefit reading | Sufficient statistics, MVPF, incidence, uncertainty propagation | TAXSIM, MVPF ledger, bootstrap |
 
 ## 4. Figures & tables (AEA house rules)
-- **No asterisks or boldface** for statistical significance — report standard errors (or CIs).
+- **No asterisks** for statistical significance (and no boldface as a substitute) — report standard errors (or CIs).
 - One **self-contained headline exhibit** carrying the policy magnitude (and its welfare reading where
   possible); event-study / RDD / dose-response figures with uncertainty bands; vector output; readable
   greyscale; exhibit notes kept clean and self-contained (see `aejpol-tables-figures`).

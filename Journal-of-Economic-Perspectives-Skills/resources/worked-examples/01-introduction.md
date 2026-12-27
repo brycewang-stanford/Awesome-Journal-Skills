@@ -15,15 +15,15 @@ This demonstrates the **JEP opening arc** from
 takeaways**, written in the accessible JEP voice
 ([`jep-writing-style`](../../skills/jep-writing-style/SKILL.md)).
 
-Two JEP house rules drive the rewrite and distinguish it from a research-journal introduction:
+Two points, JEP's stated aim and this pack's advice, drive the rewrite and distinguish it from a research-journal introduction:
 
 - JEP is the AEA's **open-access, non-technical synthesis** journal, sister to the **Journal of Economic
   Literature** (JEL — long, technical surveys of record) and to the **AER** (primary research). A JEP piece
   must be **readable by ~90% of AEA members**, explaining ideas through **economic intuition rather than
   notation** ([`jep-topic-selection`](../../skills/jep-topic-selection/SKILL.md),
   [`jep-accessibility-and-translation`](../../skills/jep-accessibility-and-translation/SKILL.md)).
-- JEP communicates evidence through **plain magnitudes, ranges, and honest caveats — never equations,
-  coefficient tables, or significance asterisks** in the body
+- This pack advises giving evidence as **plain magnitudes, ranges, and honest caveats — no equations,
+  coefficient tables, or significance asterisks** in the body; JEP itself asks only not to rely too heavily on notation
   ([`jep-evidence-without-equations`](../../skills/jep-evidence-without-equations/SKILL.md)).
 
 **Illustrative article (fictional):** *"Did Remote Work Reshape the City? What a Decade of Evidence Tells
@@ -50,8 +50,8 @@ they earn, written for a broad AEA audience. Every magnitude is invented.
 - **Leads with machinery** ("shift-share instrument," "two-way fixed effects," "β," "Borusyak–Hull") — this
   reads as an **AER** submission, not a JEP synthesis. The notation and estimator names are exactly what
   JEP asks authors to translate away.
-- **Reports a raw coefficient with asterisks** ("−0.142 (s.e. 0.038)… (***)") — JEP communicates evidence
-  through plain magnitudes and ranges, never coefficients and stars.
+- **Reports a raw coefficient with asterisks** ("−0.142 (s.e. 0.038)… (***)") — a general
+  reader needs plain magnitudes and ranges, not coefficients and stars.
 - **No synthesis and no takeaways** — it estimates one number; it does not distill what a *decade* of work
   has taught, which is the JEP job.
 - **Over-signposted roadmap** doing work the argument should do.
@@ -119,7 +119,7 @@ Mapped to this pack's skill checklists:
 - **Synthesis with a tension and takeaways, not one result** — it weighs "a dozen studies," states what
   both camps got right, and lands three repeatable takeaways — the JEP job, not the AER job
   ([`jep-topic-selection`](../../skills/jep-topic-selection/SKILL.md)).
-- **Balanced, not advocacy** — both predictions are steelmanned, the verdict ("narrowed but not vanished")
+- **A point of view, argued fairly** — both predictions are steelmanned, the verdict ("narrowed but not vanished")
   follows the weight of evidence, and the hardest open question (distributional) is flagged rather than
   buried ([`jep-balance-and-objectivity`](../../skills/jep-balance-and-objectivity/SKILL.md)).
 - **Sibling check passes:** this is **not** a single identified estimate (AER) and **not** an exhaustive

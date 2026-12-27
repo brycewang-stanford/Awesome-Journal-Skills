@@ -1,6 +1,6 @@
 ---
 name: fse-submission
-description: Use when auditing an ESEC/FSE research-track submission for HotCRP readiness, covering the mandatory paper-registration step, the ACM Primary Article Template page budget, double-anonymous "heavy" anonymity, the open-science Data Availability statement, PACMSE publication, and desk-reject triage before the AoE cutoff.
+description: Use when auditing an ESEC/FSE research-track submission for HotCRP readiness, covering any paper-registration step, the ACM Primary Article Template page budget, double-anonymous "heavy" anonymity, the open-science Data Availability statement, PACMSE publication, and desk-reject triage before the AoE cutoff.
 ---
 
 # FSE Submission
@@ -12,12 +12,13 @@ below was re-read from the FSE 2027 research-papers call on 2026-11-24 by direct
 `conf.researchr.org` URL (see `resources/official-source-map.md`); treat them as a one-cycle
 snapshot and reopen the live call first.
 
-## The two-step deadline
+## Registration and submission deadlines
 
-FSE separates **paper registration** from **paper submission**, and both are AoE:
+FSE 2026 separated **paper registration** from **paper submission**, both AoE; FSE 2027 lists only
+the paper deadline:
 
 - **Registration** locks in title, abstract, authors, and conflicts a week early (FSE 2026:
-  4 September 2025). Miss it and the system will not accept the PDF later.
+  4 September 2025). Where the step is mandatory, missing it means no submission.
 - **Submission** uploads the anonymized PDF (FSE 2026: 11 September 2025). FSE 2027's single
   research deadline was 2 October 2026, extended to 3 October 2026 AoE after a HotCRP outage; its
   dates page lists only the full-paper deadline, so check whether a separate registration step
@@ -60,7 +61,8 @@ grep -rni 'university\|@[a-z0-9.]*\.edu\|our (tool|group|lab)' artifact/ --inclu
 The SE-specific leaks: a tool named after your lab, a screenshot showing a username, a data-
 availability link pointing at a personal GitHub, commit metadata inside a zipped repository, and
 issue-tracker URLs in the evaluation. Re-host artifacts behind an anonymizing service *before*
-upload.
+upload. Preprints are allowed, but an arXiv version must not say it was submitted to FSE 2027, and
+the FSE 2027 How to Submit page recommends posting only after the notification.
 
 ## Open science at submission time
 
@@ -69,7 +71,7 @@ FSE expects sharing by default under an open-science policy. Concretely for the 
 - Provide an **anonymized** artifact link or upload anonymized material, and add a **Data
   Availability** statement describing what exists and where it will live after acceptance.
 - If you genuinely cannot share (industrial confidentiality, human-subjects limits), say so and
-  why — a missing availability story reads as a scored weakness, not a neutral choice.
+  why — the call requires the statement, and reviewers will notice a missing one.
 - Cache LLM outputs and pin mining provenance now; these cannot be reconstructed at review time.
 
 ## Desk-risk triage
@@ -79,14 +81,14 @@ FSE expects sharing by default under an open-science policy. Concretely for the 
 | Main text over the page budget | Desk-reject-grade | Cut or move to the artifact; reference pages do not absorb body text |
 | Template altered (margins, shrunk font) | Named desk-reject ground | Recompile clean, recover space editorially |
 | Identity leak in PDF, artifact, or tool name | Anonymity violation | Re-anonymize and re-host; scrub PDF metadata |
-| Abstract/paper not registered by the earlier date | No submission slot exists | Nothing fixes this post-AoE — calendar it now |
-| No availability statement, no artifact | Scored against the paper | Add the statement + an anonymized package |
+| Abstract/paper not registered by the earlier date (cycles that have one) | No submission slot exists | Nothing fixes this post-AoE — calendar it now |
+| No availability statement, no artifact | Breaks the open-science policy | Add the statement + an anonymized package |
 | Same study under review elsewhere | Dual-submission exposure | Withdraw one venue; verify the current concurrent-submission wording |
 
 ## Final-week order of operations
 
 1. Freeze the body early; references can churn, the argument cannot.
-2. Register title/abstract/authors/conflicts well before the registration cutoff.
+2. Register title/abstract/authors/conflicts well before the first cutoff.
 3. Build the anonymized artifact and place its link and Data Availability statement in the paper.
 4. Run the mechanical anonymity checks on the *final* PDF and the *final* archive, not drafts.
 5. Fill every HotCRP field — topics that match your evidence, conflicts for every coauthor's
@@ -127,7 +129,7 @@ it lists as *not checked* still needs the manual items below.
 
 ```text
 [FSE submission status] ready / blocked / needs work
-[Registration] title/abstract/authors/conflicts locked by the earlier deadline? yes/no
+[Registration] title/abstract/authors/conflicts locked by the earlier deadline, if any? yes/no
 [Format] pages used (body/refs), ACM template compliance
 [Anonymity] clean / leaks: <where>
 [Open science] artifact link present? Data Availability statement present?

@@ -79,8 +79,8 @@ it). Re-verify all figures on the live ES pages before submission.
 | Wiley product metadata lists Bernard Salanié as editor; Print ISSN 1759-7323; Online ISSN 1759-7331; Impact Factor 2.2 | Wiley product page |
 | Scope includes econometric analysis, empirical research, theory, computation, statistics, and machine learning | Wiley product page; ES QE pages |
 | At least one author must be an Econometric Society member to submit | ES instructions for submitting articles |
-| Submission fee is US$100 for regular members and US$50 for student members; low-income-country exemption; not refunded if rejected without review | ES instructions for submitting articles |
-| Econometrica transfer can include decision letter, referee reports, and cover letters and waives the QE submission fee | ES instructions for submitting articles |
+| Submission fee is US$100 for regular members and US$50 for student members; low-income-country exemption; the student rate and the exemption apply only if all coauthors qualify; not refunded if rejected without review | ES instructions for submitting articles (re-read 2026-12-28) |
+| Econometrica transfer can include decision letter, referee reports, and cover letters and waives the QE submission fee; not available if Econometrica desk-rejected the paper without referee reports | ES instructions for submitting articles (re-read 2026-12-28) |
 | Submit PDF through the ES online system; extra materials use the portal attachment / zip-file rules | ES instructions for submitting articles |
 | Format: at least 12-point font, 1.5 or double spacing, margins at least 1.25 inches, at most 32 lines per page, pages numbered | ES instructions for submitting articles |
 | Figures and tables should appear in-text on the relevant page; references go after appendices | ES instructions for submitting articles |
@@ -94,8 +94,9 @@ it). Re-verify all figures on the live ES pages before submission.
 | ES journals run the AI tool Refine on conditionally accepted papers (technical/expository checks; consent implied by submission) | ES instructions for submitting articles (re-read 2026-11-24) |
 | Disclosure statement web form completed by each coauthor during submission; every article states its sources of financial support; IRB disclosure for human-subjects data | ES editorial procedures and policies (re-read 2026-11-24) |
 | Editor Bernard Salanié (2025–2029); Co-Editors Chao Fu, Anna Mikusheva, Fabrizio Perri, Mikkel Plagborg-Møller | ES QE editorial board (read 2026-11-24) |
-| Experimental submissions from January 1, 2026 require instructions / transcripts at submission; own-data studies require recognized pre-registration or editor-approved exemption | ES instructions for submitting articles |
+| Experimental submissions from January 1, 2026 require instructions / transcripts at submission; own-data studies require recognized pre-registration or editor-approved exemption; pre-registration does not apply where data collection began before January 1, 2026 | ES instructions for submitting articles (re-read 2026-12-28) |
 | Review is handled by editors / coeditors; desk decisions can occur without external referees; full review target is about four to five months | ES editorial procedures and policies |
+| After conditional acceptance, replication materials go to the Data Editor within one month of the decision letter unless an extension is granted | ES editorial procedures and policies (read 2026-12-28) |
 | Revise offers normally remain valid for 12 months | ES instructions for submitting articles |
 | Disclosure rule includes a US$10,000 interested-party threshold and financial-support disclosure | ES editorial procedures and policies |
 | AI tools cannot be listed as authors; authors remain responsible for submitted content | ES editorial procedures and policies |

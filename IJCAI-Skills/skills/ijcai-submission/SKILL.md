@@ -70,7 +70,7 @@ scientific review. Sort each risk by whether it is auto-fatal at intake.
 | Overlength or template manipulation | Fatal | Page count and Author Kit style verified |
 | Anonymity leak in PDF/metadata/code | Fatal | Names, URLs, filenames scrubbed |
 | No reciprocal reviewer or exemption request (Main Track) | Fatal | Qualified author named by January 11, 2027 |
-| Missing resubmission file | Fatal in 2026; unconfirmed for 2027 | Check the ChairingTool form |
+| Missing resubmission file | Fatal in 2026; not requested on the 2027 pages (read 2026-12-27) | Check the ChairingTool form in case it asks |
 | Concurrent archival submission | Fatal | No venue overlap during review |
 | LLM-written manuscript text | High | Only policy-allowed polishing |
 | AI-assisted results without a Use of AI statement | High | Parts labelled; statement present and anonymous |

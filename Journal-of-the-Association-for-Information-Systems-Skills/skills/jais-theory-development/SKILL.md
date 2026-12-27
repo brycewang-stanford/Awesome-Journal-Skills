@@ -15,7 +15,7 @@ description: Use when building the theoretical engine of a Journal of the Associ
 
 ## Why theory carries more weight at JAIS
 
-JAIS is the AIS flagship and the Basket journal that treats **theory as a contribution in its own right** — it runs a standalone Theory category for "original theory" that proposes new concepts or integrates existing theories into novel frameworks. Even in empirical Research Articles, JAIS **discourages primary construct development** as the headline move — meaning a paper whose contribution *is* a new construct usually belongs in Theory, not as a bolt-on to a Research Article. This is the JAIS-specific discipline: name your theoretical genre, then build to that genre's bar.
+JAIS is the AIS flagship and the Basket journal that treats **theory as a contribution in its own right** — it runs a standalone Theory category for "original theory" that proposes new concepts or integrates existing theories into novel frameworks. Even in empirical Research Articles, JAIS **does not consider papers that primarily develop and test constructs** — meaning a paper whose contribution *is* a new construct usually belongs in Theory, not as a bolt-on to a Research Article. This is the JAIS-specific discipline: name your theoretical genre, then build to that genre's bar.
 
 ## Theory takes a different shape by genre — pick your row
 
@@ -67,7 +67,7 @@ IS effects are contingent on the artifact, the user, the task, and the context. 
 
 ## Worked vignette: building a construct for the Theory category (illustrative)
 
-A team wants to theorize how always-on AI copilots change knowledge work. A weak Theory submission relabels "technostress" as "AI-stress" and stops. A JAIS-grade move defines a genuinely new construct — say, *delegation ambivalence*, the simultaneous pull to offload cognition to the copilot and the felt loss of authorship over the output. It is discriminated from technostress (which is about overload, not authorship), dimensionalized (offloading intensity × authorship threat), and embedded in a net: antecedents in the copilot's proactivity and the task's identity-relevance, consequences in trust calibration and skill atrophy. Generative propositions follow that neither the technostress literature nor the automation literature predicts. *That* is a Theory-category contribution; the same idea bolted onto a survey would be discouraged as primary construct development in a Research Article.
+A team wants to theorize how always-on AI copilots change knowledge work. A weak Theory submission relabels "technostress" as "AI-stress" and stops. A JAIS-grade move defines a genuinely new construct — say, *delegation ambivalence*, the simultaneous pull to offload cognition to the copilot and the felt loss of authorship over the output. It is discriminated from technostress (which is about overload, not authorship), dimensionalized (offloading intensity × authorship threat), and embedded in a net: antecedents in the copilot's proactivity and the task's identity-relevance, consequences in trust calibration and skill atrophy. Generative propositions follow that neither the technostress literature nor the automation literature predicts. *That* is a Theory-category contribution; the same idea bolted onto a survey would not be considered as a Research Article if construct development were its main motivation.
 
 ## Anti-patterns
 

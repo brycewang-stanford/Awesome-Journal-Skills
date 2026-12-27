@@ -44,7 +44,9 @@ HRI reviews cluster on study and interaction issues; have crisp answers ready:
 - **"Just a liking score, not behavior."** Point to any behavioral/task outcome you measured; if the
   claim overreached the measure, narrow the claim rather than defend the overreach.
 - **"Statistics questionable."** Address multiple-comparison correction, the confirmatory/exploratory
-  split, and assumption checks; commit to a re-analysis in camera-ready if warranted.
+  split, and assumption checks; if a small re-check is warranted, run it and give the number now. The rebuttal
+  is for clearing up misunderstandings, not major revision, and reviewers are told to recommend rejection
+  when a critical weakness needs major work such as new analysis (HRI 2027 reviewer guidelines).
 - **"Novelty / positioning."** State the delta against the specific prior work cited, without
   breaking anonymity (third person).
 - **"Ethics unclear."** Confirm IRB/consent and (anonymized) deception/debriefing details.

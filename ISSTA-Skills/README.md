@@ -15,7 +15,7 @@ Official basis first checked on 2026-07-09 and **re-verified 2026-11-24**: the I
 Research Papers call, the ISSTA 2027 important-dates and organizing-committee pages, the
 ISSTA 2026 artifact-evaluation call (the latest posted), and the SPLASH/ISSTA 2026 home, all
 fetched directly from `conf.researchr.org`. The pack now describes **ISSTA 2027** (Singapore,
-September 7-10, 2027); the full trail, including every item still marked 待核实, is in
+September 7-10, 2027); the 2027 pages were read again on 2026-12-27. The full trail, including what the pages do not state yet, is in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## Who this pack is for
@@ -37,8 +37,9 @@ from the broader SE conferences:
 
 - **Testing and analysis is the whole scope, not a track.** ISSTA exists for techniques
   that *find, characterize, or reason about* software behaviour and defects. A paper whose
-  core is a new requirements process or a human-studies result on developer teams is an
-  ICSE/FSE contribution wearing an ISSTA costume; route it early.
+  core is a new requirements process or a general human-studies result on developer teams is an
+  ICSE/FSE contribution wearing an ISSTA costume; route it early. (The 2027 call does have an
+  area for empirical and user studies *of testing and analysis processes*.)
 - **A single main deadline with a real second phase.** ISSTA 2027 has one research-paper
   deadline (mandatory abstract January 8, 2027; full paper January 11, 2027, AoE); first
   outcomes are Accept, **Major Revision**, or Reject, and Major-Revision papers get four weeks to
@@ -114,6 +115,6 @@ award-certified exemplars, and a worked first-page rewrite.
   deadlines, the page limit, the review phases, the badge set, and the criteria have all changed
   across editions.
 - Verify the current artifact-evaluation call each year; badge names and the archival
-  requirement are cycle-specific (the ISSTA 2027 AE call was not yet posted on 2026-11-24).
+  requirement are cycle-specific (the ISSTA 2027 AE call was not yet posted on 2026-12-27).
 - Confirm the live venue: ISSTA 2027 is in Singapore (September 7-10, 2027); ISSTA 2026 was
   co-located with SPLASH in Oakland, California (October 4-9, 2026).

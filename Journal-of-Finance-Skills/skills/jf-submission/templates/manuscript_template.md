@@ -8,8 +8,8 @@
 >
 > Abstract (no more than 100 words — JF hard limit): one sentence on the question, one on the design/data, one or two on the headline result **with its economic magnitude**, one on the contribution.
 >
-> JEL classification: [e.g., G12, G14, G32]
-> Keywords: [3–5]
+> JEL classification: [e.g., G12, G14, G32] (good practice; JF does not state a requirement)
+> Keywords: [3–5] (same)
 
 ## 1. Introduction (the first ~3 pages do the work)
 
@@ -72,7 +72,7 @@
 
 - Journal style; foundational + recent JF/JFE/RFS work on the topic; in-text ↔ list consistent
 
-## Internet Appendix (separate file)
+## Internet Appendix (end of the same PDF, titled "Internet Appendix")
 
 - Section IA.A: full data construction and filters
 - Section IA.B: proofs / derivations
@@ -80,8 +80,8 @@
 - Section IA.D: additional figures and simulations
 - Every IA item is referenced from the main text.
 
-## Statements (separate, non-blinded as required)
+## Statements
 
-- Conflict-of-interest / disclosure statement
-- Data-availability / replication statement
+- Disclosure statement for each author by name: on the page after the title page, in the same PDF
+- Disclosure plan for the Data and Code Sharing Policy, given at initial submission
 - Funding and acknowledgments

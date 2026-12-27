@@ -10,7 +10,7 @@ and '27 keeps the '26 design: **Phase-1 (availability) is mandatory and paper
 acceptance — including Accepted-on-Shepherd-Approval papers — is conditional on
 it**, running between notification and the final-paper deadline; **Phase-2
 (functionality and reproducibility) is optional**, running after finals are due.
-The '27 Preliminary Call for Artifacts (usenix.org, read directly 2026-11-24) sets the
+The '27 Preliminary Call for Artifacts (usenix.org, read directly 2026-12-28) sets the
 dates: Cycle 1 availability artifacts due Dec 14, 2026, decision Jan 12, 2027,
 Phase-2 submission Jan 28, 2027; Cycle 2 availability artifacts due May 17, 2027,
 decision Jun 1, Phase-2 submission Jun 10, 2027. Phase-1 needs both the original

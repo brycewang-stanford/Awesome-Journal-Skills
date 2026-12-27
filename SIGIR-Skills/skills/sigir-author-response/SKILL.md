@@ -9,7 +9,7 @@ First establish what response channel exists this cycle. SIGIR does **not** have
 famous institutionalized rebuttal ritual the way ICLR or KDD do, and whether a given
 edition runs an author-response or discussion phase for full/short papers is not
 stated in the SIGIR 2027 full-paper or short-paper call or the policies page, all read
-2026-12-27 (待核实 — check the track page and the
+2026-12-28 (check the track page and the
 OpenReview timeline of your own submission); the SIGIR 2027 Resource call states there
 is no rebuttal phase. This skill therefore covers three situations: a real response window,
 no window at all, and the post-rejection letter.

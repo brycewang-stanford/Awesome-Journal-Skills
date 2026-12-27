@@ -18,7 +18,7 @@ Two venue mechanics raise the stakes beyond generic good practice:
   including the teams whose systems you outperformed — gets the free PDF immediately
   and can attempt your numbers. Errors get found publicly and fast.
 - **Artifact evaluation happens after acceptance** (May 8, 2026, 8:59 pm PDT in the
-  '26 cycle; the '27 date is 待核实), when the experiments are months old. If provenance was not recorded
+  '26 cycle; the '27 date is not published), when the experiments are months old. If provenance was not recorded
   while runs happened, the artifact reconstructs a memory, not an experiment.
 
 Reproducibility at OSDI is therefore a *recording* problem during the project, not a
@@ -104,7 +104,7 @@ provenance are judgment calls only the authors can make.
   paper was under consideration, and a conditional accept may demand new runs on the
   frozen setup (`osdi-author-response`).
 - **After notification (March 16, 2027)** — packaging sprint to the artifact deadline
-  (待核实 for '27; May 8 in the '26 cycle); in the '26 call the only badge evaluated was
+  (not published for '27; May 8 in the '26 cycle); in the '26 call the only badge evaluated was
   **Artifacts Available**, so permanent archiving is the floor — but a ledger-backed
   artifact is what makes an Artifact Appendix in the final paper worth writing, if the
   '27 final rules keep it (`osdi-camera-ready`).

@@ -13,9 +13,9 @@ for readers after publication. This skill is about making that proof-artifact ai
 Docker images.
 
 > If you arrived expecting the ACM "Available / Functional / Reusable / Reproduced" badges, note that
-> those belong to venues like the co-located **EDBT** (systems) or SIGMOD/PODS's ACM track. ICDT
-> publishes in **LIPIcs** and evaluates *proofs*. Whether a given EDBT/ICDT edition offers any
-> optional artifact/reproducibility recognition for ICDT papers is **待核实** — check the current
+> those belong to ACM venues; the co-located **EDBT** (systems) requires an Artifacts section but its 2027 call describes no badge. ICDT
+> publishes in **LIPIcs** and evaluates *proofs*. The ICDT 2027 call mentions no
+> artifact or reproducibility recognition for ICDT papers (read 2026-12-27) — recheck the current
 > call; the default is none.
 
 ## The ICDT "artifact" is the proof

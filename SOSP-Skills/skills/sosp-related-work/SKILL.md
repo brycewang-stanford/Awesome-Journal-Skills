@@ -15,14 +15,14 @@ below reflect the 2026-cycle CFP's double-blind policy (re-checked 2026-12-27).
 
 A SOSP reviewer expects the paper to place itself in the SOSP/OSDI line of work on
 its problem — often decades deep — plus the adjacent venues where the problem also
-lives (EuroSys, USENIX ATC, NSDI for networked systems, FAST for storage, ASPLOS at
+lives (EuroSys, ATC, NSDI for networked systems, FAST for storage, ASPLOS at
 the architecture boundary). Two search passes are mandatory before the freeze:
 
 1. **Ancestry pass**: walk the problem back through prior SOSP/OSDI editions via
    `dl.acm.org/conference/sosp`, dblp, and the SIGOPS Hall of Fame list
    (`sigops.org/awards/hof/`) — a HoF paper on your problem uncited is a credibility
    wound out of proportion to its citation value.
-2. **Recency pass**: both SOSP and OSDI have run annually since 2024, so the "last
+2. **Recency pass**: OSDI has run annually since 2021 and SOSP since 2024, so the "last
    edition" is now at most a year old, and the paper most likely to sink yours
    appeared months ago. Sweep the two most recent programs of each sibling venue.
 

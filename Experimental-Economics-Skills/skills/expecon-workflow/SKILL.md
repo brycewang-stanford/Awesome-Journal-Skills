@@ -52,7 +52,7 @@ Operational tells that you are at Experimental Economics and not a sibling: the 
 
 ## Anti-patterns
 
-- Treating Experimental Economics like **JEBO** (broad behavioral, topic-defined, deception sometimes tolerated) — here method and the no-deception gate rule
+- Treating Experimental Economics like **JEBO** (broad behavioral, topic-defined) — here method and the no-deception gate rule
 - Treating it like **GEB** (a theory home where experiments are illustrative) or **AEJ: Micro** (where experiments support a broader applied/theory claim)
 - Confusing it with **JESA**, the ESA's *other*, shorter-format journal — Experimental Economics is the ESA method flagship
 - Polishing prose or exhibits while the treatment contrast or power justification is still moving

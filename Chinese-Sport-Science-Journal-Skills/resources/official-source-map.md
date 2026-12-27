@@ -13,7 +13,8 @@ Last verified: 2026-12-27. Coverage of the 12 journals:
 - **Through an archive or search only: 0.**
 - **Taken from a depth pack's source map: 0.**
 - **Not read: 1** — 《成都体育学院学报》. Its URL is the right place to start, but
-  nothing about its rules has been confirmed.
+  nothing about its submission rules has been confirmed. Its basic facts (monthly,
+  founded 1960, host, ISSN and CN) were seen in search renderings of its own site.
 
 `cn-sport-journal-workflow` is a routing skill, not a journal, so it has no row.
 
@@ -28,10 +29,10 @@ do not treat third-party manuscript agencies as sources.
 | [`china-sport-science-and-technology`](../skills/china-sport-science-and-technology/SKILL.md) | 《中国体育科技》 | 国家体育总局体育科学研究所 | <https://zgty.cbpt.cnki.net/portal/journal/portal/client/news/ZGTY_0a96be87-490b-49ff-90aa-bee7b5d1b2cc> | 直接读取；须知日期 2025-07-21 | 版面费只见于官网仍挂的 2019-01-31 通知，现行标准须向编辑部确认 |
 | [`journal-of-beijing-sport-university`](../skills/journal-of-beijing-sport-university/SKILL.md) | 《北京体育大学学报》 | 北京体育大学 | <https://bjtd.cbpt.cnki.net/EditorGN/PromptPageInfo.aspx?c=1&t=v> | 直接读取；须知未标日期 | 另有“投稿指南”“作者、读者问答”两页要求验证码，未打开；格式不符即退稿的说法仅来自检索摘要 |
 | [`journal-of-shanghai-university-of-sport`](../skills/journal-of-shanghai-university-of-sport/SKILL.md) | 《上海体育大学学报》 | 上海体育大学 | <https://styb.cbpt.cnki.net/portal/journal/portal/client/news/styb_cf3e4a5c-2c9d-4fd9-8cbe-4ebfa7bfa9ae> | 直接读取；指南日期 2024-01-09 | 原名《上海体育学院学报》；审稿方式未写明 |
-| [`journal-of-chengdu-sport-university`](../skills/journal-of-chengdu-sport-university/SKILL.md) | 《成都体育学院学报》 | 成都体育学院 | <https://cdtyxb.cdsu.edu.cn/cdtyxyxb/submission-guidelines> | **未读到**：官网要求人机验证；2025-12-14 网页存档只有页面框架；检索无正文 | 篇幅、摘要、审稿方式、伦理与费用均待核实 |
+| [`journal-of-chengdu-sport-university`](../skills/journal-of-chengdu-sport-university/SKILL.md) | 《成都体育学院学报》 | 成都体育学院 | <https://cdtyxb.cdsu.edu.cn/cdtyxyxb/submission-guidelines> | **未读到**：官网要求人机验证（2026-12-27 两次）；2025-12-14 网页存档只有页面框架；检索无指南正文 | 月刊（官网检索呈现，2026 年第 8 期为总第 303 期）；篇幅、摘要、审稿方式、伦理与费用均待核实 |
 | [`journal-of-wuhan-sports-university`](../skills/journal-of-wuhan-sports-university/SKILL.md) | 《武汉体育学院学报》 | 武汉体育学院 | <http://xuebao.whsu.edu.cn/CN/column/column3.shtml> | 直接读取；指南未标日期 | 要求省部级及以上基金；摘要、关键词与文献体例出自较旧的知网页面；篇幅与费用未写明 |
 | [`journal-of-xian-physical-education-university`](../skills/journal-of-xian-physical-education-university/SKILL.md) | 《西安体育学院学报》 | 西安体育学院 | <https://xaty.cbpt.cnki.net/portal/journal/portal/client/news/XATY_0a96be87-490b-49ff-90aa-bee7b5d1b2cc> | 直接读取；指南页面日期 2011-10-18 | 2024-01-01 起的投稿录用后收版面费；篇幅与审稿方式未写明 |
-| [`journal-of-shenyang-sport-university`](../skills/journal-of-shenyang-sport-university/SKILL.md) | 《沈阳体育学院学报》 | 沈阳体育学院 | <https://stxb.magtech.com.cn/CN/column/column318.shtml> | 直接读取 | 版面费只见于 2015-04-16 编辑部公告，须向编辑部确认 |
+| [`journal-of-shenyang-sport-university`](../skills/journal-of-shenyang-sport-university/SKILL.md) | 《沈阳体育学院学报》 | 沈阳体育学院 | <https://stxb.magtech.com.cn/CN/column/column318.shtml> | 直接读取 | 版面费只见于 2015-04-16 编辑部公告，须向编辑部确认；该公告称 `www.sytyxyxb.cn` 为虚假网站 |
 | [`journal-of-tianjin-university-of-sport`](../skills/journal-of-tianjin-university-of-sport/SKILL.md) | 《天津体育学院学报》 | 天津体育学院 | <https://tjty.cbpt.cnki.net/portal/journal/portal/client/news/tjty_0a96be87-490b-49ff-90aa-bee7b5d1b2cc> | 直接读取；指南日期 2024-03-25 | 2026 年各期以体育人文社会学为主，实验类论文只是个别 |
 | [`journal-of-physical-education`](../skills/journal-of-physical-education/SKILL.md) | 《体育学刊》 | 华南理工大学、华南师范大学 | <https://tyxk.scnu.edu.cn/tougaoxuzhi/> | 直接读取；指南落款 2025-05-07 | 1994 年前名《体育学通讯》，近期无变化；录用后收费，单价未写明 |
 | [`journal-of-sports-research`](../skills/journal-of-sports-research/SKILL.md) | 《体育学研究》 | 南京体育学院 | <http://ntxb.nipes.cn/tyxyj/njtyxyxbsk/site/menus/20190929094704001> | 直接读取；须知未标日期 | 2018 年由《南京体育学院学报（社会科学版）》更名；格式附件未读，篇幅与摘要要求待核实 |

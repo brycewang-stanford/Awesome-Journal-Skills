@@ -19,7 +19,7 @@ organization page rather than carrying a name forward.
 Unlike SIGMOD's four quarterly PACMMOD rounds or PVLDB's twelve monthly deadlines, ICDE gives
 you **two shots per edition** and no more. ICDE 2027's Round 1 paper deadline was June 11,
 2026 and Round 2 closed November 11, 2026 (rebuttal January 8-15, notification February 10,
-2027), both at 5:00 PM Pacific Time; as of 2026-11-24 no ICDE 2028 call exists, so the next
+2027), both at 5:00 PM Pacific Time; as of 2026-12-28 no ICDE 2028 call exists, so the next
 ICDE deadline is not yet known. Because a Round 1
 reject cannot re-enter Round 2, the round choice is a real commitment, not a convenience.
 
@@ -28,8 +28,8 @@ reject cannot re-enter Round 2, the round choice is a real commitment, not a con
 - **Venue and round fit:** confirm the contribution is a data-management primitive and that the
   chosen round is reachable without rushing the evaluation.
 - **Evidence lock:** freeze the mechanism, workloads, baselines, scale grid, and the claims map.
-- **Paper deadline (CMT):** upload the IEEE-format PDF plus supplemental material; file all
-  co-author conflicts.
+- **Paper deadline (CMT):** upload the IEEE-format PDF, give the supplemental-material URL, and
+  file all co-author conflicts.
 - **Review release:** triage correctness, novelty, evaluation soundness, and reproducibility.
 - **Rebuttal window:** about one week (ICDE 2027: August 8-15, 2026 / January 8-15, 2027);
   block it in the team calendar at submission time.
@@ -38,7 +38,7 @@ reject cannot re-enter Round 2, the round choice is a real commitment, not a con
   rebuttal.
 - **Decision:** archive reviews, the revision, and the submitted versions.
 - **Camera-ready + Xplore:** IEEE eCF/PDF-eXpress checks, copyright form, final artifact
-  release, registration, and in-person presentation.
+  release, one full registration per paper, and presentation if an author attends.
 
 ## Backward plan from the round paper deadline
 
@@ -51,7 +51,7 @@ reject cannot re-enter Round 2, the round choice is a real commitment, not a con
 | 3 | Internal mock review by a builder who did not write the system |
 | 2 | Supplement assembled: run_all.sh, run_small.sh, README, generators |
 | 1 | CMT profiles + conflicts filed; page count and format sweep |
-| 0 | PDF and supplement in CMT before the round cutoff |
+| 0 | PDF and supplement URL in CMT before the round cutoff |
 
 These offsets are planning heuristics — anchor each to the current important-dates page, never
 to a past edition's calendar.

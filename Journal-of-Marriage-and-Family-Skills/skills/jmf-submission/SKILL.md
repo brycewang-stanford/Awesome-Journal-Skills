@@ -5,8 +5,8 @@ description: Use when running the final pre-submission preflight for the Journal
 
 # Submission Preflight (jmf-submission)
 
-The last check before pressing submit. JMF is **double-blind**, so the single most common avoidable
-failure is an under-anonymized manuscript. New JMF manuscripts have used **Wiley Research Exchange**
+The last check before pressing submit. JMF is **double-blind**, so check first for an
+under-anonymized manuscript. New JMF manuscripts have used **Wiley Research Exchange**
 since the June 25, 2025 NCFR transition; live-check the current portal link and file requirements
 before upload.
 
@@ -24,13 +24,13 @@ before upload.
 - **Review model:** **double-blind anonymous** — anonymize the manuscript; supply author details
   separately as the system requires.
 - **Formats:** **Article** (≤ ~35 pages) and **Brief Report** (≤ ~25 pages), including abstract, text,
-  tables, and figures. The reference list does **not** count toward the Article total (JMF Style Guide), but a
+  tables, and figures. JMF also publishes **Comments** on its articles (JMF FAQ). The reference list does **not** count toward the Article total (JMF Style Guide), but a
   Brief Report's **does** count inside the 25 pages and may run to at most 4 pages (JMF FAQ). Online supplemental appendix: **≤ 10 pages**.
 - **Notes and exhibits:** no footnotes or endnotes; embed tables and figures in the text for review; article
   figures in grayscale; at most two decimal places in tables.
 - **Keywords:** choose up to **6** from the list in the portal.
 - **Abstract:** **structured, ~200–225 words** — Objective / Background / Method / Results /
-  Conclusion / Implications — included in the main document.
+  Conclusion, plus optional Implications — no first person, included in the main document.
 - **Style:** **modified APA**; Microsoft Word, 12-point font; **bias-free language** per APA.
 - **Data:** **data availability statement** per Wiley's data-sharing policy; replication-level detail
   and shared/restricted data access path.
@@ -39,26 +39,29 @@ before upload.
 - **ORCID / preprints:** Wiley lists ORCID as **required** for JMF and preprints as **accepted**.
 - **Submission fee:** 待核实. NCFR's last archived first-submission page (May 2024) charged a nonrefundable
   **$25 (NCFR members) / $35 (nonmembers)** on first submissions. Whether it survived the June 2025 portal move
-  could not be confirmed, so check NCFR's page before upload.
-- **Open access (optional):** Wiley's two current pages disagree on the APC, USD 4,250 (price list) and
-  USD 4,460 (journal finder).
+  could not be confirmed (current page not readable, no later archive copy, 2026-12-27), so check NCFR's page
+  before upload.
+- **Open access (optional):** APC **USD 4,250 / GBP 2,830 / EUR 3,570** before tax
+  ([Wiley price list](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), updated 23 December 2026;
+  tax note from JMF's [open-access page](https://onlinelibrary.wiley.com/page/journal/17413737/homepage/fundedaccess.html)).
+  Wiley's journal finder shows USD 4,460.
 
 ## Preflight checklist
 
 ### Format & length
 - [ ] Format chosen and its page limit met (Article ≤ ~35 / Brief Report ≤ ~25, incl. tables/figures)
-- [ ] **Structured abstract** ~200–225 words with all labeled sections present
+- [ ] **Structured abstract** ~200–225 words with all required labeled sections present (Implications optional), no first person
 - [ ] Modified-APA formatting; Microsoft Word, 12-pt font (confirm current spec)
 
 ### Anonymity (double-blind)
 - [ ] No author names, affiliations, contact information, or acknowledgements in the manuscript
-- [ ] Self-citations to work under review/forthcoming neutralized
+- [ ] Self-citations to work under review/forthcoming temporarily deleted; published work cited as anyone else would cite it, never replaced with "Author"
 - [ ] Identifying **file metadata stripped** (document properties, comments)
 - [ ] No identifiable information about participating couples, children, or families
 
 ### Data, ethics & files
 - [ ] **Data availability statement** drafted (shared / restricted + access path)
-- [ ] Replication materials / code staged (OSF/ICPSR/Dataverse) where data terms allow
+- [ ] Replication materials / code staged (ICPSR/Dataverse/Zenodo) where data terms allow
 - [ ] AI use, if any, described in the Methods section
 - [ ] Ethics / IRB / human-subjects protections documented
 - [ ] Corresponding-author **ORCID** ready (required); submission fee and OA status checked in the live portal
@@ -67,10 +70,10 @@ before upload.
 
 | Pattern | Why it stalls at the editor's desk | The fix |
 |---------|------------------------------------|---------|
-| Author identifiable | Breaks the double-blind model NCFR/Wiley operate; editor cannot send it out | Strip names, affiliations, acknowledgements, funding, and document-property metadata; neutralize self-cites |
+| Author identifiable | Breaks the double-blind model NCFR/Wiley operate; editor cannot send it out | Strip names, affiliations, acknowledgements, funding, and document-property metadata; temporarily delete self-cites to work under review/forthcoming |
 | "Family" is incidental | Out of scope for the flagship family-science journal | Re-foreground the family/couple/parent-child contribution or re-route (see `jmf-topic-selection`) |
 | Wrong format-to-limit | A full study sent as a Brief Report (or padded into an Article) | Match the contribution to Article vs. Brief Report and meet the page limit incl. tables/figures |
-| Abstract unstructured | Reviewers are recruited on the structured abstract | Use Objective/Background/Method/Results/Conclusion/Implications, ~200–225 words |
+| Abstract unstructured | Reviewers are recruited on the structured abstract | Use Objective/Background/Method/Results/Conclusion (Implications optional), ~200–225 words |
 | No data availability statement | Wiley data-sharing policy expects one | Draft shared/restricted status + access path before upload |
 | Stale portal/fee assumption | JMF migrated submission systems mid-2025 | Confirm the live portal and any fee on NCFR's Submit page |
 
@@ -81,9 +84,9 @@ them is what converts a desk-screen into a sent-for-review decision.
 
 A longitudinal dyadic paper on marital quality and health is ready to upload. Preflight catches, in order:
 (1) the Acknowledgements still thank a named grant and lab — removed and held for the title page; (2)
-"as we showed in Smith (2023)" self-identifies the author — neutralized to "prior work has shown"; (3) a
+"as we showed in Smith (2023)" self-identifies the author — rewritten as "Smith (2023) showed"; (3) a
 couple's verbatim quote names a town small enough to identify the family — generalized; (4) the abstract
-is 240 words and unlabeled — cut to 215 and split into the six structured sections; (5) the manuscript is
+is 240 words and unlabeled — cut to 215 and split into the labeled sections; (5) the manuscript is
 38 pages, over the ~35 Article limit — two full robustness tables moved to supplementary materials,
 bringing it to 34. Word counts and page counts here are illustrative. Only after these does the data
 availability statement and the live portal link get confirmed.

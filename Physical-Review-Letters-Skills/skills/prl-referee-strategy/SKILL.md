@@ -14,7 +14,7 @@ description: Use when choosing suggested and opposed referees for a Physical Rev
 
 ## How PRL review works (durable shape)
 
-PRL is **selective**. APS editors triage on importance + breadth, then send promising Letters to referees (commonly two or more). A referee can recommend rejection on **importance/breadth grounds even when the work is correct** — so your strategy must defend both the science *and* the venue fit. There are defined resubmission and appeal routes if you disagree (handled in `prl-revision`).
+PRL is **selective**. APS editors judge Letters against PRL's acceptance criteria, then send promising Letters to referees (commonly two or more). A referee can recommend rejection on **importance/breadth grounds even when the work is correct** — so your strategy must defend both the science *and* the venue fit. There are defined resubmission and appeal routes if you disagree (handled in `prl-revision`).
 
 ## Choosing suggested referees
 

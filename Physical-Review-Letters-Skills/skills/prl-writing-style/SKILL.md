@@ -36,7 +36,7 @@ description: Use when polishing the prose of a Physical Review Letters manuscrip
 
 ## Readability for a broad audience
 
-PRL's broad-interest gate is also a *writing* requirement: a condensed-matter referee may read an AMO Letter. So:
+PRL's broad audience is also a *writing* constraint: a condensed-matter referee may read an AMO Letter. So:
 
 - Open with physics a non-specialist understands before introducing subfield notation.
 - Gloss specialized concepts in one clause rather than assuming them.

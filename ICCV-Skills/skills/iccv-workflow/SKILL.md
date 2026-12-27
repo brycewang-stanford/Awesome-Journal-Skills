@@ -124,10 +124,10 @@ an up-to-date profile for every co-author.
 - https://iccv.thecvf.com/Conferences/2027/Dates, for any change to the chain above
   (enrollment and paper dates are declared fixed) and for the exact clock time.
 - The ICCV 2027 Author Guidelines and per-author submission limit, both unpublished on
-  2026-12-27.
-- Whether Findings runs again in 2027 (待核实).
+  2026-12-28.
+- Whether Findings runs again in 2027 (not announced as of 2026-12-28).
 - Registration and presentation obligations for accepted papers (2025: at least one author
-  registers and presents; 2027 rule 待核实).
+  registers and presents; 2027 rule not published as of 2026-12-28).
 
 ## Output format
 

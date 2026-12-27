@@ -44,7 +44,7 @@ Order matters for how a WBER referee reads the section:
 3. **Then influence and inference** — leave-one-out, wild bootstrap, spatial-HAC, multiple testing.
 4. **Close with the specification curve** — a single figure that says "the headline is modal, not cherry-picked."
 
-State in the main text which one or two checks are *load-bearing*; relegate the mechanical remainder to the appendix (which still counts against the 40-page cap).
+State in the main text which one or two checks are *load-bearing*; relegate the mechanical remainder to the supplementary online appendix, a separate file outside the 40-page cap (an appendix inside the paper still counts).
 
 ## Execution bridge (StatsPAI / Stata MCP)
 

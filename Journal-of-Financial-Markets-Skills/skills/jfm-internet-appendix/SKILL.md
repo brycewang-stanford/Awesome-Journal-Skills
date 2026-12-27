@@ -30,7 +30,7 @@ The discipline is **the main paper must be self-contained**: every claim a refer
 
 ## Building the replication package (Elsevier / JFM context)
 
-JFM is an Elsevier journal; confirm the current data-and-code policy and whether a deposit is required at submission vs. acceptance (检索于 2026-06；以官网为准 — 待核实). Regardless of the minimum, prepare:
+JFM is an Elsevier journal; its [Guide for Authors](https://www.sciencedirect.com/journal/journal-of-financial-markets/publish/guide-for-authors) applies **Option B** (read 2026-12-27 via a search-engine rendering): depositing the data, citing and linking it, or explaining why it cannot be shared is encouraged, not required. Regardless of the minimum, prepare:
 
 1. **Data lineage**: raw feed (TAQ / LOBSTER / proprietary) → cleaning scripts → analysis files, with a README mapping each table/figure to the script that builds it.
 2. **Codebook**: every variable, its construction (effective spread formula, impact horizon, sign-classification rule), and every filter with its rationale.
@@ -54,7 +54,7 @@ Microstructure papers routinely use feeds that cannot be redistributed (exchange
 - [ ] README maps every table/figure to its build script
 - [ ] Proprietary/restricted data has a documented access path, not a false promise of sharing
 - [ ] Software versions / lockfile recorded so numerically sensitive estimates reproduce
-- [ ] Data-and-code policy specifics verified or marked 待核实
+- [ ] Data deposited, cited and linked, or the reason for not sharing stated (Option B: encouraged)
 
 ## A working appendix table of contents
 
@@ -87,6 +87,6 @@ Microstructure papers often rely on estimates that are sensitive to implementati
 【Codebook】measures + filters fully documented? [Y/N]
 【Data access path】proprietary feed access documented (not false sharing)? [Y/N]
 【Reproducibility】versions/lockfile recorded? [Y/N]
-【Policy status】data-and-code policy verified or 待核实
+【Policy status】Option B: deposit link or reason for not sharing ready? [Y/N]
 【Next skill】jfm-writing-style
 ```

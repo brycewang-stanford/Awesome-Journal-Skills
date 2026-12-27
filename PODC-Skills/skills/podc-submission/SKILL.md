@@ -1,24 +1,24 @@
 ---
 name: podc-submission
-description: Use when auditing an ACM PODC submission for HotCRP readiness, covering the two-step abstract-registration then full-paper deadline, the ACM Master template with the 10-page-merits budget and unbounded full version, lightweight double-blind anonymization, the regular-paper-vs-Brief-Announcement choice, and desk-risk triage before the AoE cutoff.
+description: Use when auditing an ACM PODC submission before upload, covering the abstract-then-full-paper deadlines, the 15-page limit excluding references with an optional appendix, the PODC 2027 rule that submissions are not anonymous and are posted publicly, the AI-use disclosure section, the five-submission limit, the regular-paper-vs-Brief-Announcement choice, and desk-risk triage before the AoE cutoff.
 ---
 
 # PODC Submission
 
-Run this audit before uploading to the PODC HotCRP site (`podc26.hotcrp.com` for the 2026 cycle).
-PODC — the ACM Symposium on Principles of Distributed Computing — judges a **model, a theorem, and a
+Run this audit before uploading to the PODC submission site (not yet announced for PODC 2027; PODC
+2026 used HotCRP). PODC — the ACM Symposium on Principles of Distributed Computing — judges a **model, a theorem, and a
 proof**, so the submission is read as a mathematical argument, not as a system or a study. Every
-number below was read from the PODC 2026 call for papers on 2026-07-09 via search renderings (see
+number below was read from the
+[PODC 2027 call for papers](https://www.podc.org/podc2027/call-for-papers/) on 2026-12-27 (see
 `resources/official-source-map.md`); treat them as a one-cycle snapshot and reopen the live call
 first.
 
 ## The two-step deadline
 
-PODC 2026 separates **abstract registration** from **full-paper submission**, and both are AoE:
+PODC 2027 separates the **abstract** from the **full paper**, and both are 23:59 AoE:
 
-- **Abstract registration** locks in title, abstract, authors, and conflicts a few days early
-  (PODC 2026: **11 February 2026**). Miss it and the system will not accept the PDF later.
-- **Full-paper submission** uploads the anonymized PDF (PODC 2026: **16 February 2026**, 23:59 AoE).
+- **Abstract submission:** **2 February 2027**. Treat it as a hard prerequisite for the paper.
+- **Full-paper submission:** **8 February 2027**.
 
 Register with the *real* title and abstract, not a placeholder — the abstract drives reviewer
 bidding among a specialized PC, and a registered abstract that diverges from the final paper quietly
@@ -30,52 +30,56 @@ PODC has two tracks, and choosing wrong wastes the slot:
 
 | Situation | Track | Limit |
 |---|---|---|
-| Complete result with full proofs, ready for archival publication | **Regular paper** | Submission unbounded; **first 10 pages after the title page** carry the merits; published ≤10 pages |
-| Work in progress, a result whose full version is (or will be) published elsewhere, or a small self-contained contribution | **Brief Announcement** | Submission **≤5 pages** incl. title/abstract/references; published ≤3 pages |
+| Complete result with full proofs, ready for archival publication | **Regular paper** | Submission **≤15 pages** incl. title/abstract, excluding references, plus an optional appendix; published ≤10 pages |
+| Work in progress, a result whose full version is (or will be) published elsewhere, or a small self-contained contribution | **Brief Announcement** | Submission **≤5 pages** incl. title/abstract/references; title begins "Brief Announcement: "; published ≤3 pages |
 
-A Brief Announcement is a real strategic option — it timestamps a result, reaches the community, and
-does **not** bar a later full paper elsewhere — not a demotion. But a regular result padded into a
+A Brief Announcement is a real strategic option — it timestamps a result and reaches the community —
+not a demotion. The call allows work presented elsewhere but states no rule on a later full paper, so
+check the prior-publication rule of the venue you plan for it. But a regular result padded into a
 BA, or an incomplete result stretched into a regular paper, both read as misjudged. See
 `podc-supplementary` for the content split.
 
 ## Format and page budget
 
-- **ACM Master template (`acmart`)**, two-column proceedings format, unmodified. This is the ACM
-  path — do not carry an LNCS/LIPIcs habit over from a DISC or OPODIS submission.
-- **The 10-page-merits rule:** a regular *submission* has **no page limit**, but only the abstract
-  and the **first 10 pages following the title page** are guaranteed to be read. Everything after is
-  read at the committee's discretion. So the first 10 pages must contain: the model, the result
-  statement, the positioning against prior work, and the key technical/conceptual ideas — enough to
-  decide acceptance. Authors are encouraged to submit the **full version** (all proofs) as the
-  submission; the extra pages hold the proofs a convinced reviewer will check.
+- **Two typesetting routes:** 11-point or larger, single-column, single-spaced, 1-inch margins; or
+  `acmart` 1.80+ with `\documentclass[acmsmall,nonacm]{acmart}`. Two-column ACM format is only for the
+  accepted version. Do not carry an LNCS/LIPIcs habit over from a DISC or OPODIS submission.
+- **The 15-page limit:** a regular paper is **at most 15 pages including title and abstract, excluding
+  references**. Additional material, including a full version, may go in an appendix, which is read at
+  the committee's discretion. (PODC 2026 had no limit and 10 read-guaranteed pages.)
+- **The first couple of pages** must make the importance clear in the context of prior work; the call
+  says papers may be rejected if reviewers cannot establish it from the beginning of the paper.
+- **Full proofs are required**, and experimental results where applicable: include every detail an
+  expert needs, in the body or the appendix.
 - **Published length:** accepted regular papers appear in **≤10 pages** two-column; Brief
-  Announcements in **≤3 pages**. Plan the compression now, not in May.
+  Announcements in **≤3 pages**. Plan the compression early.
 
-## Lightweight double-blind sweep
+## Names, limits, and public posting
 
-PODC 2026 runs **lightweight double-blind** review: the submission must not reveal author names,
-affiliations, or email addresses anywhere. This is a change from PODC's historically single-blind
-practice — do not carry a prior single-blind habit forward, but also do not over-anonymize past what
-the call asks.
+PODC 2027 submissions are **not anonymous**. This reverses PODC 2026's lightweight double-blind rule.
 
-```bash
-# Mechanical pass on the submission PDF
-pdfinfo paper.pdf | grep -Ei 'author|creator|producer'          # scrub identifying metadata
-pdftotext paper.pdf - | grep -nEi 'university|@[a-z0-9.]+\.edu|acknowledg|grant|thanks' | head
-pdftotext paper.pdf - | grep -nEi 'our (previous|prior|earlier) (work|paper)|we showed in \[' | head
-```
+- Put the names and affiliations of **all authors** on the paper. All authors must be human.
+- Each person may be an author on **at most five regular submissions**.
+- The organizers will make **all submissions publicly available** soon after the submission date.
+  Get every coauthor's and employer's agreement before the deadline. The call encourages posting on
+  arXiv too, as a dated version to cite for priority.
+- Reopen the call if you reuse this checklist for a later edition: anonymity changed in both 2026 and
+  2027.
 
-The theory-specific leaks: a self-citation phrased as "in our earlier paper [12] we proved..." (make
-it third-person "[12] proves..."), a named funding grant, an acknowledgements block, a
-non-anonymized arXiv link, or a repository/author page for an optional simulation. Neutralize
-self-references and remove the acknowledgements until camera-ready.
+## AI-use disclosure
+
+Substantive AI use must be disclosed **at submission and in a section at the end of the paper**: the
+tools, the parts affected, and how they were used. AI used in the research itself is described as part
+of the methodology. Minor copy-editing needs no disclosure. AI tools cannot be authors, and prompt
+injection is grounds for rejection. The call says these rules are subject to ACM approval, so recheck
+them before the deadline.
 
 ## The proof is the deliverable
 
 Because PODC has **no artifact track**, the reviewers' object of scrutiny is the **proof**. Before
 upload, confirm:
 
-- Every theorem invoked on the first 10 pages has its proof present in the submission/full version.
+- Every theorem invoked in the 15-page body has its proof present in the body or the appendix.
 - The **model box** (network, timing, fault model, adversary, cost measure) is fixed *before* the
   first theorem and no proof silently changes it.
 - Lemmas are stated where used and proved, not gestured at; a "proof sketch" in the body has its full
@@ -85,11 +89,14 @@ upload, confirm:
 
 | Finding at audit time | Severity | Real fix |
 |---|---|---|
-| Merits case not made within the first 10 pages | Effectively unreviewable | Restructure so model+result+delta+key ideas fit in 10 pages |
-| Template altered / not `acmart` two-column | Format-reject grade | Recompile clean in the ACM Master template |
-| Identity leak in PDF, self-citation, or linked repo | Anonymity violation | Third-person self-cites, strip metadata/acknowledgements, anonymize links |
+| Importance not clear in the first couple of pages | Named rejection reason | Restructure so problem, result, and delta come first |
+| Body over 15 pages excluding references | May be rejected without consideration | Move verification detail to the appendix |
+| Format matches neither typesetting route | May be rejected without consideration | Recompile at 11-point single-column or in `acmsmall,nonacm` |
+| Author names or affiliations missing | Violates the PODC 2027 call | Add the full author block |
+| Substantive AI use not disclosed | Policy violation | Add the closing disclosure section and the submission-time statement |
+| An author on more than five regular submissions | Over the limit | Withdraw before the deadline |
 | Abstract not registered by the earlier date | No submission slot exists | Nothing fixes this post-AoE — calendar it now |
-| Proof gap or missing lemma in a first-10-pages theorem | Soundness risk | Close the proof or weaken the claim before submitting |
+| Proof gap or missing lemma in a main theorem | Soundness risk | Close the proof or weaken the claim before submitting |
 | Regular result forced into a ≤5-page Brief Announcement (or vice versa) | Misrouted | Re-choose the track before formatting |
 | Same result under review at DISC/SPAA/a journal | Dual-submission exposure | Withdraw one venue; a *preprint* on arXiv is allowed, a concurrent *submission* is not |
 
@@ -97,22 +104,22 @@ upload, confirm:
 
 1. Freeze the model box and theorem statements early; the proof text can be polished, the claims
    cannot churn.
-2. Register title/abstract/authors/conflicts before the 11 Feb cutoff.
+2. Submit title/abstract/authors/conflicts before the 2 February cutoff.
 3. Decide regular vs. Brief Announcement and format to the right budget.
-4. Run the anonymization checks on the *final* PDF; make every self-citation third-person.
-5. Confirm the first 10 pages make the full merits case and that all invoked proofs are present in
-   the full version.
-6. Fill every HotCRP field — topics that match your model/subarea, conflicts for every coauthor's
+4. Check the author block, the AI disclosure, and coauthor consent to public posting.
+5. Confirm the first couple of pages establish importance, the body is within 15 pages, and all invoked
+   proofs are in the body or appendix.
+6. Fill every submission field — topics that match your model/subarea, conflicts for every coauthor's
    institution and recent collaborators — a day early.
 7. Re-download the uploaded PDF and read it cold to confirm it is the file you meant.
 
 ## Reverify each cycle
 
 - The exact dates and whether abstract registration precedes the full-paper deadline.
-- The double-blind wording and how strictly it is enforced (recently changed).
-- Whether the cycle runs an author-response/rebuttal phase (待核实 for 2026).
-- The Brief Announcement limits and the 10-page-merits wording.
-- Any generative-AI-use disclosure policy (待核实).
+- Anonymity: lightweight double-blind in 2026, not anonymous in 2027.
+- The rebuttal dates (TBD in the 2027 call) and the submission site (to be announced).
+- The Brief Announcement limits and the 15-page limit.
+- The AI-use disclosure rules, which await ACM approval.
 
 ## Automated preflight (run this first)
 
@@ -141,9 +148,10 @@ it lists as *not checked* still needs the manual items below.
 ```text
 [PODC submission status] ready / blocked / needs work
 [Track] regular paper / brief announcement
-[Registration] title/abstract/authors/conflicts locked by the earlier deadline? yes/no
-[Format] first-10-pages merits case complete? acmart two-column? published-length plan?
-[Anonymity] clean / leaks: <where>  (self-cites third-person? metadata scrubbed?)
-[Proofs] every first-10-pages theorem has a present proof? model box fixed? yes/no
+[Registration] title/abstract/authors/conflicts in by the earlier deadline? yes/no
+[Format] <=15 pages excluding references? importance clear in the first couple of pages? published-length plan?
+[Authors] all names and affiliations present? five-submission limit? consent to public posting?
+[AI disclosure] none needed / closing section plus submission statement present?
+[Proofs] every main theorem has a present proof? model box fixed? yes/no
 [Fix queue] <ordered, with owners and dates before the AoE cutoff>
 ```

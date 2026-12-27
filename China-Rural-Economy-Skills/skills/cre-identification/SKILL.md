@@ -15,7 +15,7 @@ description: Use when the empirical identification strategy is the bottleneck fo
 
 ## 设计优先级
 
-《中国农村经济》编委对农村微观研究的偏好排序（强 → 弱）：
+本包对农村微观研究的建议优先顺序（强 → 弱；经验判断，非编委公开表态）：
 
 1. **农村政策冲击 + DID（含 staggered / continuous treatment）**——如某项试点改革、确权、补贴政策的分批推行
 2. **断点回归**——清晰的政策门槛（如贫困县划定线、补贴资格线、年龄门槛）

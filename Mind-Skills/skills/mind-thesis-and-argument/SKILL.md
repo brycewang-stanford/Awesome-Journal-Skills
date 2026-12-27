@@ -32,7 +32,7 @@ This skill turns an idea into that argument.
 6. **Calibrate the conclusion.** Claim exactly what the argument earns — no more. State **scope and
    qualifications** explicitly; an overclaim invites a cheap refutation.
 
-## Forms of argument Mind accepts
+## Common forms of argument (Mind prescribes none)
 
 - **Deductive** — premises entail the conclusion; the work is defending the premises.
 - **Counterexample** — a single clear case refutes a universal claim; make the case undeniable.

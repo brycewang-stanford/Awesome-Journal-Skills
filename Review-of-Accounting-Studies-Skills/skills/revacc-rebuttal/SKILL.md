@@ -52,7 +52,7 @@ Re-align variable names, hypothesis labels, table numbers, and the contribution 
 - **Treating all referees equally** instead of following the editor's priorities.
 - **Promising robustness** instead of showing it.
 - **Cosmetic responses** to first-order identification or measurement concerns.
-- **Squandering a strong signal:** under-investing in an R&R that RAST rarely grants.
+- **Squandering a strong signal:** under-investing in an R&R that RAST reserves for papers with a clear path to publication.
 - **Leaking anonymity** through acknowledgements or self-cites added during revision.
 
 ## Output format

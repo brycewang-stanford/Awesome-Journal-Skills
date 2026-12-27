@@ -9,7 +9,7 @@
 This demonstrates the **Cell single-narrative arc** from `cell-framing`:
 **broad problem → gap / hypothesis → why now (tractable) → the mechanism we found → broad significance** —
 and the Cell front-matter conventions from `cell-summary` (one unstructured ≤150-word Summary that
-*names the mechanism* and *quantifies*) and `cell-highlights` (Highlights ≤85 chars, an ~50-word
+*names the mechanism* and *quantifies*) and `cell-highlights` (Highlights ≤85 chars, a ≤50-word
 third-person eTOC blurb, and a single-panel Graphical Abstract). The Cell rule that governs all of it:
 the manuscript tells **one mechanistic story**, and the reader knows the mechanism before Results.
 
@@ -62,7 +62,7 @@ cytosolic stress program.
 > cytosolic response, defining a mechanism linking organelle damage to cell-fate decisions in
 > oxidative disease. *(significance for a broad community.)*
 >
-> *(Word count ≈ 135 — under the ~150 ceiling; single unstructured paragraph; no citations, no
+> *(Word count: 113 — under the 150 ceiling; single unstructured paragraph; no citations, no
 > subheadings.)*
 
 > **Introduction (opening, ≈3–4 short paragraphs — skeleton).**
@@ -101,7 +101,7 @@ causality → significance):
 - A matrix protease couples mitochondrial oxidation to cell fate           (62 chars)
 ```
 
-**eTOC / "In Brief" blurb** (~50 words, third-person, lay — about the paper, never "we"):
+**eTOC / "In Brief" blurb** (≤50 words, third-person, lay — about the paper, never "we"):
 
 > Zhang et al. show that the mitochondrial protease LONP2 acts as a damage sensor: it clears oxidized
 > aconitase, and when it cannot, the unremoved protein switches on a cytosolic stress program through
@@ -132,7 +132,7 @@ Mapped to the skill checklists:
 - **Significance-forward, general-reader framing** — first sentence is legible outside the subfield and
   ends on what it means for oxidative disease (`cell-framing` intro shape; `cell-summary` move 1 + 5).
 - **Constraints respected** — Summary ≈135 words, single unstructured paragraph, no citations;
-  Highlights ≤85 chars; eTOC ~50 words third-person; Graphical Abstract single-panel (`cell-summary`,
+  Highlights ≤85 chars; eTOC ≤50 words third-person; Graphical Abstract single-panel (`cell-summary`,
   `cell-highlights`).
 - **Blacklist cleared** — no "Here we report," "provide insights," or "Further studies are needed"; the
   declarative title names actor + effect (`cell-framing` title discipline).

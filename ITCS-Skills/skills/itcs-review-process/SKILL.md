@@ -1,6 +1,6 @@
 ---
 name: itcs-review-process
-description: Use to model the ITCS reviewing pipeline — a program committee plus external reviewers, conceptual-novelty weighting, lightweight double-blind, no author-response/rebuttal phase, and a single accept/reject decision — and to understand where the (limited) author leverage actually is.
+description: Use when reasoning about the ITCS reviewing pipeline — a program committee plus external reviewers, conceptual-novelty weighting, lightweight double-blind, no author-response/rebuttal phase, and a single accept/reject decision — and working out where the (limited) author leverage actually is.
 ---
 
 # ITCS Review Process
@@ -19,8 +19,9 @@ calibrate expectations and pre-empt the objections you will never get to answer.
    chair may submit) handles the load;
    PC members review directly or solicit **external reviewers** (subreferees) for expertise. The
    PC — not the external reviewers — owns the decisions.
-3. **Reviewing on the novelty axis.** Reviewers are briefed to weight **conceptual contribution**
-   — a new model, question, or connection — over incremental technical depth. "Is this a new
+3. **Reviewing on the novelty axis.** The call asks for **innovative agendas** (conceptual,
+   technical, or methodological), so expect a new model, question, technique, or connection to weigh
+   more than incremental depth. "Is this a new
    question worth asking, and is the model alive?" carries more weight than "is this the year's
    hardest theorem?" (contrast STOC/FOCS; see
    [`itcs-topic-selection`](../itcs-topic-selection/SKILL.md)).
@@ -47,6 +48,8 @@ This is the single biggest difference from many CS venues, and it reshapes strat
 
 - **You cannot correct a misunderstanding after the fact.** If a reviewer misreads your model or
   doubts your novelty, the paper must have forestalled it *in the text*.
+  At ITCS 2025 and 2026 the PC did contact authors through the chair during review about possible
+  errors or missing attributions, but that contact is the PC's choice, not a phase you can plan on.
 - **The submission is the whole argument.** Everything a depth venue's authors would save for a
   rebuttal — the "is it trivial?" defense, the novelty delta, the scope caveats — must be present
   at upload.
@@ -87,7 +90,7 @@ This is the single biggest difference from many CS venues, and it reshapes strat
 
 ```text
 [ITCS review calibration]
-[Novelty] is the new idea legible and checkably new to a briefed PC? yes/no
+[Novelty] is the new idea legible and checkably new to the PC? yes/no
 [Alive] anchoring result present? yes/no
 [Proofs] all central claims fully proved IN the submitted PDF? yes/no
 [Objections pre-empted] trivial? / new? / why-care? all answered in-text (no rebuttal to rely on)? yes/no

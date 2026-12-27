@@ -23,7 +23,7 @@ paper that is excellent inside one discipline and illegible or naive to the othe
 - **Argue limitations and adverse impacts; do not recite them.** State the harms, failure modes, and
   who could be hurt if the work is deployed or misread — and what you did about each. A boilerplate
   "limitations" paragraph is a tell that the author has not stressed their own claims. This is also
-  where the **Adverse Impacts** endmatter statement earns its keep.
+  where the **Ethical Considerations** endmatter statement (it covers adverse impacts) earns its keep.
 - **Make the interdisciplinarity native.** If you borrow a construct from law or the social sciences,
   use it the way that field uses it, cite its real origin, and carry it through the analysis — not
   as a one-line garnish.
@@ -52,7 +52,7 @@ paper that is excellent inside one discipline and illegible or naive to the othe
 | "Our method is fair." | "our method equalizes <metric> across <groups> on <dataset>, within <bound>; residual gaps in §5" |
 | "We improve transparency." | "we surface <what> to <whom> for <decision>, and we test whether they can act on it" |
 | "The model is accurate on a large dataset." | "accuracy disaggregated by <subgroup> (Table 2); the largest error falls on <group>" |
-| "This raises ethical concerns." | "this risks <specific harm> to <specific population>; we mitigate by <action>, residual risk in the Adverse Impacts statement" |
+| "This raises ethical concerns." | "this risks <specific harm> to <specific population>; we mitigate by <action>, residual risk in the Ethical Considerations statement" |
 | "Prior work is limited." | "<work> measured X but not the deployment outcome Y that governs harm; we measure Y" |
 
 ## Limitations-and-harm discipline

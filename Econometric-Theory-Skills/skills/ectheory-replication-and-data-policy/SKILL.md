@@ -63,7 +63,7 @@ in the main paper under the **50-page** ceiling.
 ## Anti-patterns
 
 - Assuming an AEA/JAE-style journal archive applies to ET (it does not), or skipping the replication URL
-- Introducing a new theorem or claim only in the non-reviewed Supplement
+- Introducing a new, unreviewed theorem or claim in the Supplement
 - A Supplement that cannot be read without the main paper's lost context
 - Non-reproducible simulations (unreported seeds / replication counts)
 - Padding the main Article past 50 pages instead of using the Supplement
@@ -75,7 +75,7 @@ content lives* and what sits behind the replication URL.
 
 | Content | Main Article | Online Supplement | Forbidden |
 | --- | --- | --- | --- |
-| Main theorem + proof sketch | yes | — | — |
+| Main theorem + its proof | yes | — | — |
 | Long proof of an auxiliary lemma | sketch only | full proof | — |
 | Extra Monte Carlo DGPs / robustness tables | headline result | overflow tables | — |
 | A brand-new theorem not yet refereed | — | — | yes (no new results) |

@@ -68,8 +68,9 @@ the appendix — without strengthening any claim the reviewers did not see.
 - The official publication date is the first day of the conference (October 11, 2027), which
   affects patent-filing deadlines.
 - Open access: authors outside ACM Open institutions may need to pay an APC unless they qualify
-  for a waiver. No 2027 amount is published yet; the 2026 subsidized rate was USD 250 ACM/SIG
-  members, 350 non-members.
+  for a waiver. The CCS call gives no 2027 amount; another ACM call ([EuroSys 2027](https://2027.eurosys.org/cfp.html),
+  read 2026-12-28) quotes ACM's subsidized 2027 rate as USD 500 ACM/SIG members, 750 non-members
+  (2026: 250 / 350).
 - Registration pricing, the rights-form deadlines, and badge-placement mechanics change every
   cycle; confirm against the notification email and current instructions.
 

@@ -8,7 +8,7 @@ empirical-methods hub and is linked below.
 
 | Resource | What it gives an agent |
 |---|---|
-| [`code/`](code/) | Reproducible Stata + Python causal-inference skeleton (clean → descriptive → DiD/IV/RDD/DML → mechanism → robustness → tables). Adapted from the verified Economic-Research-Journal-Skills library (Stata 18 MP, 2026-06); copy-and-adapt, change no command blindly. |
+| [`code/`](code/) | Reproducible Stata + Python causal-inference skeleton (clean → descriptive → DiD/IV/RDD/DML → mechanism → robustness → tables). Adapted from the verified Economic-Research-Journal-Skills library (Stata 18 MP, 2026-06); copy-and-adapt, change no command blindly. Its `esttab` calls print significance stars (`02_descriptive.do`, `07_mechanism.do`, `09_tables.do`), which QE prohibits: remove `star` before exporting. |
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | See a before→after rewrite of a paper introduction in QE house style (question → quantitative approach → headline estimate with a standard error / coverage set → counterfactual; no significance asterisks). Illustrative fictional structural paper. |
 | [`exemplars/library.md`](exemplars/library.md) | Benchmark against **real, web-verified QE papers** (confirmed `10.3982/QE…` DOI stem) organized by method × topic. Design positioning only — no fabricated numbers; includes a sibling-confusion guard vs. *Econometrica* / *Theoretical Economics*. |
 | [reviewer-objection-checklist](shared/empirical-methods/reviewer-objection-checklist.md) | The objections referees actually raise, by identification strategy (DiD / IV / RDD / DML / matching / mechanism), each with its preemption. Stress-test the design before drafting. |

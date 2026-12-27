@@ -13,12 +13,12 @@ the live HotCRP `/deadlines` page says for your round wins over anything printed
 ## Step 1: right site, right round, right clock
 
 MobiCom runs a **per-edition HotCRP site** (`mobicom<yy>.hotcrp.com`) with **two rounds a
-year**, and the rounds feed different editions. Before anything, confirm three things on
-the `/deadlines` page:
+year**; the winter and summer deadlines of one calendar year feed different editions. Before
+anything, confirm these on the `/deadlines` page and the CFP:
 
 - **Which round** is open (winter or summer) and **which edition it feeds**. MobiCom 2027
   (Athens, October 18-22, 2027) took its summer round on August 26 (abstracts) and
-  September 2, 2026 (papers); its **winter round dates were still "TBD"** on 2026-11-24.
+  September 2, 2026 (papers); its **winter round dates were still "TBD"** on 2026-12-28.
 - The **abstract-registration** date, which precedes the paper upload by about a week. The
   registration needs a meaningful title and an abstract of **at least 100 words**; "TBD"
   placeholders are desk-rejected, and all authors must be declared at submission.
@@ -42,7 +42,7 @@ abstract you later withdraw costs nothing, an unregistered one cannot be revived
 | Font | ≥ 10 pt | Check the class option, not the eyeball |
 | References | outside the cap | Nothing else hiding among them |
 | Appendices | after references, outside the cap; start on a new page (`\clearpage` before `\appendix`) with lettered sections; reviewers need not read them | Otherwise the checker counts them against the 12 (`mobicom-supplementary`) |
-| File | PDF only, under 15 MB, no author names, **no embedded hyperlinks** | Strip `hyperref` links or use `hidelinks` plus a check |
+| File | PDF only, under 15 MB, no author names, **no embedded hyperlinks** | Turn links off (e.g. `\hypersetup{draft}`) and check the PDF; `hidelinks` only hides the boxes, the links stay embedded |
 | Template | `\documentclass[sigconf,10pt]{acmart}` | Run the online format checker the submission system uses |
 
 Page pressure at MobiCom is figure pressure — plots and system diagrams count against the
@@ -53,7 +53,9 @@ below legibility; reviewers and production both notice geometry games.
 
 Double-blind baseline for every submission — no author names, affiliations, funding
 numbers, or acknowledgments; self-citations in the third person; references never dropped
-for anonymity. Then the wireless-specific sweep that generic checks miss:
+for anonymity. One exception: a submission that extends your own poster, demo, or workshop
+paper cites it anonymously ("[7] Anonymized workshop paper") and explains the differences in the
+PDF; the submission form also takes the full citation and a short account of the differences. Then the wireless-specific sweep that generic checks miss:
 
 ```bash
 # Mechanical pass on the exact upload candidate

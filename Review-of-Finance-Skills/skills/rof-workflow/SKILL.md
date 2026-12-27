@@ -7,7 +7,7 @@ description: Use when deciding which rof-* sub-skill to invoke next, or when seq
 
 ## Overview
 
-This is the router. It does not replace any specialized skill; it tells you **which rof-* skill to use at the current stage** of a manuscript aimed at the *Review of Finance* (RoF) — the **official journal of the European Finance Association (EFA)**, published by **Oxford University Press**, covering **general-interest empirical and theoretical finance at the level of the top-three finance journals**. Operational tells: **Editorial Express** submission, a **real fee (EUR 350 / EUR 300 EFA members)** plus an optional **Fast-Track** (EUR 900, **14-day** decision), **double-blind** review, a **two-round decision philosophy**, a **hard 60-page cap** (incl. appendices, bibliography, figures, tables), a **150-word abstract**, **Chicago** citations, and a **Code Sharing and Data Availability Policy**. Re-verify volatile specifics on the official pages.
+This is the router. It does not replace any specialized skill; it tells you **which rof-* skill to use at the current stage** of a manuscript aimed at the *Review of Finance* (RoF) — the **official journal of the European Finance Association (EFA)**, published by **Oxford University Press**, covering **general-interest empirical and theoretical finance at the level of the top-three finance journals**. Operational tells: **Editorial Express** submission, a **real fee (EUR 350 / EUR 300 EFA members)** plus an optional **Fast-Track** (EUR 900, **14-day** decision), **double-blind** review, a **two-round decision philosophy**, a **hard 60-page cap** (incl. appendices, bibliography, figures, tables), a **150-word abstract**, and a **Code Sharing and Data Availability Policy**. Re-verify volatile specifics on the official pages.
 
 ## When to trigger
 
@@ -57,7 +57,7 @@ PAY THE FEE ONLY AFTER GATE G.
 - RoF is the EFA's house journal: presenting at the EFA annual meeting (or a comparable European finance conference) before paying the fee is the cheapest way to surface the bucket-1 objections referees will raise.
 - Choose Fast-Track (EUR 900, 14-day target) only for a finished paper under competitive pressure — e.g., several teams exploiting the same regulatory shock; a paper still failing Gate D or E burns the premium.
 - Front-load the heavy robustness battery before first submission: under the two-round philosophy there is no "save it for the revision" reserve, because round two is for closing, not opening, issues.
-- Build the replication package in parallel with Gate E rather than after acceptance — the Code Sharing and Data Availability Policy can delay publication until programs arrive, and proprietary-data exceptions must already be requested in the initial cover letter (Gate G).
+- Build the replication package in parallel with Gate E rather than after acceptance — the Code Sharing and Data Availability Policy holds publication until the package is approved, and any exception must already be requested in the initial cover letter (Gate G).
 - Re-verify fee, refund, and policy specifics against the journal's current author guidelines before paying anything.
 
 ## Anti-patterns

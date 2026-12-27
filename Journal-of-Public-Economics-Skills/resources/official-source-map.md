@@ -12,10 +12,10 @@ the Editorial Manager landing page and the Elsevier submission-fees policy page 
 directly. Confirmed on 2026-11-24: Editors **Nathaniel Hendren** (MIT) and **Wojciech Kopczuk**
 (Columbia); abstract of at most **250 words**; highlights of 3-5 bullets of at most 85
 characters; the **Short Paper** track (at most 6,000 words, up to five exhibits); the
-generative-AI declaration at first submission; the student-discount policy. **Not confirmed:**
-the submission-fee amount (sources conflict between US$165 and USD 250 — see UNVERIFIED) and
-the single-anonymized review wording (not surfaced by search rendering). No other change was
-found. Before an actual upload, live-check ScienceDirect and Editorial Manager for fee
+generative-AI declaration at first submission; the student-discount policy. Fee, review model, data policy
+and APC **re-verified 2026-12-27** (Guide via search-engine rendering, Elsevier's APC price list directly): the
+submission fee is now **USD 250**, review is single anonymized, research data follow Option C,
+and the APC is still USD 4,160. Before an actual upload, live-check ScienceDirect and Editorial Manager for fee
 amounts, upload fields, and any policy wording that may have changed after this refresh.
 
 ## Official Journal and Scope Pages
@@ -56,9 +56,9 @@ amounts, upload fields, and any policy wording that may have changed after this 
 - **Guide for Authors, "Aims and scope" / "SubmissionStart link"** — Verifies the
   official submission-start route at `submissionstart.elsevier.com` and the journal
   contact email.
-- **Guide for Authors, "Submission fees"** — Verifies **US$165** full submission fee
-  for unsolicited manuscripts (re-verified 2026-06-22), **US$82.50** reduced fee for
-  full-time students via a discount code used in Editorial Manager, no page charges,
+- **Guide for Authors, "Submission fees"** — Verifies a non-refundable fee of **USD 250**
+  for new submissions (read 2026-12-27 via search-engine rendering; earlier US$165), a student
+  discount via a code used in Editorial Manager (amount: see the open item below), no page charges,
   payment before consideration,
   non-refundable fee, desk rejection when aims/scope or style requirements are not met,
   and no additional fee when a manuscript is transferred via Elsevier's Article Transfer
@@ -111,7 +111,7 @@ amounts, upload fields, and any policy wording that may have changed after this 
   maximum of **250 words**, 1-7 English keywords, and required highlights of 3-5 bullet
   points with each bullet at most 85 characters including spaces, supplied at submission in a
   separate editable file with "highlights" in the file name (abstract and highlights
-  re-confirmed 2026-11-24 via search-engine rendering; the keyword count was not re-rendered).
+  re-confirmed 2026-11-24 via search-engine rendering; keyword count re-confirmed the same way 2026-12-28).
 
 ## Research Data, References, and Final Files
 
@@ -125,7 +125,8 @@ amounts, upload fields, and any policy wording that may have changed after this 
   (authors, dataset title, repository, version where available, year, persistent
   identifier) and the `[dataset]` marker in references.
 - **Guide for Authors, "References" / "Reference style"** — Verifies that submission
-  references may use any consistent style, but the journal reference style is author-date
+  references may use any consistent style (re-confirmed 2026-12-28 via search-engine rendering; the
+  journal style is applied at proof stage), but the journal reference style is author-date
   in text; the reference list is alphabetical and chronological where needed; DOI use is
   recommended; and preprints should be clearly marked.
 - **Guide for Authors, "Submission checklist" / "Proof correction"** — Verifies the
@@ -134,17 +135,28 @@ amounts, upload fields, and any policy wording that may have changed after this 
 
 ## UNVERIFIED / 待核实
 
-- **Submission-fee amount.** The map (2026-06-22) records **US$165** (US$82.50 for full-time
-  students). On 2026-11-24 the Guide could not be read directly (HTTP 403); two search-engine
-  renderings of the official Guide reported a non-refundable **USD 250** fee for new
-  submissions (plus VAT for European authors), while a third rendering and Elsevier's 2021
-  journal notice gave US$165 / US$82.50. Elsevier's submission-fees page (read directly)
-  confirms only that JPubE offers a student discount. The pack keeps US$165 until the live fee
-  screen is checked.
-- **Review model wording.** Single anonymized review (2026-06-20 read) was not surfaced by
-  search-engine rendering on 2026-11-24; kept unchanged.
-- **Keywords, Option C research-data wording, SSRN option, file formats** — read 2026-06-20;
-  not re-rendered on 2026-11-24.
+- **Student submission fee: 待核实.** Elsevier's submission-fees page says JPubE offers students a
+  discount. The only amount found, US$82.50, belongs to the old US$165 fee (2021 notice and the Guide archived
+  2023-12-26, https://web.archive.org/web/20231226124358/https://www.sciencedirect.com/journal/journal-of-public-economics/publish/guide-for-authors).
+  Tried on 2026-12-27: live Guide (HTTP 403), its January 2024 archive capture (did not load),
+  four searches of sciencedirect.com and elsevier.com.
+- **SSRN option** — read 2026-06-20; not surfaced in the 2026-12-27 or 2026-12-28 renderings. The Guide
+  archived 2023-12-26 (link above) says the preprint is released "once it enters peer-review".
+- **JEL codes: 待核实.** The Guide archived 2023-12-26 asked for up to 6 JEL codes; the current wording did
+  not surface in a search of sciencedirect.com and elsevier.com on 2026-12-28.
+
+## Settled on 2026-12-27
+
+- **Submission fee.** Two search-engine renderings of the current Guide on 2026-12-27, like two on 2026-11-24 (https://www.sciencedirect.com/journal/journal-of-public-economics/publish/guide-for-authors) give a
+  non-refundable fee of **USD 250** for new submissions, payable before consideration and not
+  returned if the editors reject without review. The US$165 / US$82.50 pair is older: it is in a 2021 notice
+  and still in the Guide archived 2023-12-26. The rendered copy is undated, so confirm the amount on the payment screen.
+- **Review model.** The same Guide: "This journal follows a single anonymized review process",
+  typically with at least two reviewers.
+- **Research data and files.** The same Guide applies Elsevier Option C and requires editable
+  source files.
+- **APC.** USD 4,160 excluding taxes in Elsevier's price list, prices as of 2 December 2026
+  (https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx, read directly).
 
 ## Operational Live-Check Items
 
@@ -161,12 +173,25 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "Journal of Public Economics",
-  "verified": "2026-11-24",
+  "verified": "2026-12-27",
   "rules": {
     "abstract_words_max": {
       "value": 250,
       "source": "https://www.sciencedirect.com/journal/journal-of-public-economics/publish/guide-for-authors",
       "note": "Guide read via search-engine rendering on 2026-11-24 (ScienceDirect returned HTTP 403)"
+    },
+    "keywords_required": {
+      "value": true,
+      "source": "https://www.sciencedirect.com/journal/journal-of-public-economics/publish/guide-for-authors"
+    },
+    "keywords_min": {
+      "value": 1,
+      "source": "https://www.sciencedirect.com/journal/journal-of-public-economics/publish/guide-for-authors"
+    },
+    "keywords_max": {
+      "value": 7,
+      "source": "https://www.sciencedirect.com/journal/journal-of-public-economics/publish/guide-for-authors",
+      "note": "English keywords; read via search-engine rendering on 2026-12-28 (ScienceDirect returned HTTP 403)"
     },
     "separate_upload_statements": {
       "value": ["highlights"],
@@ -187,20 +212,22 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
       "source": "https://www.editorialmanager.com/jpube/default.aspx"
     },
     "apc": {
-      "value": "USD 4,160 excluding taxes for open access (2026-10-17 Internet Archive capture); no publication fee on the subscription route",
-      "source": "https://www.sciencedirect.com/journal/journal-of-public-economics"
+      "value": "USD 4,160 excluding taxes for open access (Elsevier price list as of 2 December 2026); no publication fee on the subscription route",
+      "source": "https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx"
     },
     "submission_fee": {
-      "value": null,
-      "note": "unconfirmed as of 2026-11-24: sources conflict between US$165 (US$82.50 students) and USD 250; check the live fee screen"
+      "value": "USD 250 nonrefundable for new submissions; student discount offered, amount not confirmed; no second fee on Elsevier article transfer",
+      "source": "https://www.sciencedirect.com/journal/journal-of-public-economics/publish/guide-for-authors",
+      "note": "read 2026-12-27 in a search engine's copy of the Guide, undated but later than December 2023 (page itself HTTP 403)"
     },
     "review_mode": {
-      "value": null,
-      "note": "single anonymized per the 2026-06-20 read; not re-confirmed on 2026-11-24"
+      "value": "single-blind",
+      "source": "https://www.sciencedirect.com/journal/journal-of-public-economics/publish/guide-for-authors",
+      "note": "'single anonymized'; at least two reviewers if sent out; read 2026-12-27 in a search engine's copy of the Guide, undated but later than December 2023"
     },
     "jel_codes_required": {
       "value": null,
-      "note": "not stated on the official pages read as of 2026-11-24"
+      "note": "current Guide wording not read (HTTP 403; not in search renderings, 2026-12-28); the Guide archived 2023-12-26 asked for up to 6 codes"
     }
   }
 }

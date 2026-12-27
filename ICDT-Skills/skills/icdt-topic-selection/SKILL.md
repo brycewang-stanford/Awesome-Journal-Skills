@@ -26,7 +26,7 @@ data-management payoff. Use the finer signals below and the live deadlines to ch
 |---|---|---|
 | Foundational data-management theorem; you want European co-location and the next ICDT cycle is nearer | **ICDT** | Two-cycle LIPIcs venue with no revision round; co-located with EDBT |
 | Same kind of theorem, but one of PODS's two cycles lands better, you want its revision phase, or you want the SIGMOD stage | **PODS** | The other database-theory flagship; ACM PACMMOD, co-located with SIGMOD |
-| The contribution is a *system*, an algorithm with an experimental evaluation, or a benchmark | **EDBT** (co-located) or a systems venue | Experimental data management, not a theorem — the reproducibility track lives here |
+| The contribution is a *system*, an algorithm with an experimental evaluation, or a benchmark | **EDBT** (co-located) or a systems venue | Experimental data management, not a theorem — the artifact requirement lives here |
 | The core is generic finite model theory / logic with no data-management consequence | **LICS / ICALP / STACS** | EATCS/logic venues reward the theory itself; ICDT wants the querying/constraints payoff |
 | The result is too long, or wants a full journal treatment with all proofs | **ACM TODS / LMCS / TheoretiCS** | Journals with no page ceiling; some are the natural home for the extended version |
 | A neat connection between database theory and a neighboring field, short | **ICDT "Database Theory in Action"** | The 4-page non-anonymous track for bridging results and applications |
@@ -57,7 +57,8 @@ data-management payoff. Use the finer signals below and the live deadlines to ch
 ## Maturity, without the ladder cliché
 
 An idea sits at different doors depending on how finished the proof is. A conjecture with partial
-evidence is a workshop or "in action" contribution, not a regular ICDT paper; a theorem with a gap
+evidence is a workshop contribution, not a regular ICDT paper ("Database Theory in Action" is for
+applications and connections, not for unfinished theorems); a theorem with a gap
 you can close should wait for the **next cycle**, because no revision round exists; a fully worked, book-length
 treatment belongs in a **journal**. Submitting a one-sided bound when the field expects a matching
 one costs a cycle.

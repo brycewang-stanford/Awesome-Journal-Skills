@@ -8,7 +8,9 @@ description: Use when building the evidence for an ACM PODC paper — where "evi
 At PODC the "experiment" is a **proof**, and the strongest result is a **matching bound**. This
 skill is the theory analogue of an empirical-evaluation section: it is about making the *evidence for
 correctness and optimality* as strong as the venue expects. There is no benchmark leaderboard, no
-artifact track, and a simulation never establishes the result — it can only illustrate it.
+artifact track, and a simulation never establishes a theorem — it can only illustrate it. (The PODC
+2027 call also welcomes practice and experimentation, and asks for full experimental results where
+applicable; if your central claim is empirical, the experiments are its evidence and must be complete.)
 
 ## Match the evidence to the claim shape
 
@@ -70,7 +72,7 @@ If your paper includes a simulation (many PODC papers include none), it must be 
 - Never let a plot substitute for a missing proof or a missing lower bound. A reviewer who sees
   "scales well" in place of a bound reads it as a systems paper in the wrong venue
   (`podc-topic-selection`).
-- Keep any simulation code out of the anonymized submission's identifying links (see
+- PODC 2027 submissions are not anonymous, so simulation code may be linked openly (see
   `podc-reproducibility` and `podc-submission`).
 
 ## Pre-submission evidence checklist

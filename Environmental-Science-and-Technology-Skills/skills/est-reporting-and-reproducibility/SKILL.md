@@ -1,11 +1,11 @@
 ---
 name: est-reporting-and-reproducibility
-description: Use when assembling the Supporting Information (SI), data-availability statement, and public-data/code deposit for an Environmental Science & Technology (ES&T) manuscript. ES&T expects materials, data, and protocols to be deposited in public databases and a data-availability statement, with SI submitted alongside the manuscript. It guides reporting and deposit; it does not generate the underlying data.
+description: Use when assembling the Supporting Information (SI), data-availability statement, and public-data/code deposit for an Environmental Science & Technology (ES&T) manuscript. ES&T requires materials, data, and protocols to be deposited in public databases and a data-availability statement, with SI submitted alongside the manuscript. It guides reporting and deposit; it does not generate the underlying data.
 ---
 
 # Reporting & Reproducibility (est-reporting-and-reproducibility)
 
-ES&T strongly encourages public data and expects authors to make **materials, data, and protocols**
+ES&T requires authors to make **materials, data, and protocols**
 available through public databases, with a **data-availability statement** and a **Supporting
 Information** file submitted alongside the manuscript and reviewed with it. Build these as you go, not
 the night before submission.
@@ -27,10 +27,11 @@ the night before submission.
 3. **Public deposition by data type** (see `resources/external_tools.md`):
    - Sequences → **GenBank / ENA / DDBJ**; omics/microarray → **GEO / ArrayExpress**;
      proteomics → **PRIDE / ProteomeXchange**; mass spectra → **MassIVE / MetaboLights / MassBank**.
-   - General data/code → **Dryad, figshare, Zenodo, OSF**.
+   - General data/code → **Dryad, figshare, Zenodo**. The guidelines also name OSF, but
+     no new OSF projects since 2026-11-16, and all become read-only after 2027-02-19 (https://www.cos.io/osf-changes, read 2026-12-28).
 4. **Methods reproducibility.** Report instrument settings, reagents/standards, QA/QC, and analysis
    steps in enough detail to reproduce; deposit analysis code with seeds and pinned versions.
-5. **Restricted data.** If data cannot be fully shared (privacy/legal), explain why and give README
+5. **Restricted data.** If data cannot be fully shared (privacy/legal), say so at submission, explain why and give README
    instructions on how to obtain it; provide what can be shared.
 
 ## SI assembly checklist
@@ -40,13 +41,14 @@ the night before submission.
 - [ ] Supplementary figures/tables/spectra referenced in order (Figure S1, Table S1…)
 - [ ] Data-availability statement with accession/DOI
 - [ ] Code/scripts deposited; figures regenerate from deposited data
-- [ ] Page/word limits and file formats per ACS SI guidance (待核实 on specifics)
+- [ ] SI file types on the ACS acceptable-software list, each file described with its extension (the guidelines state no SI page or word limit, read 2026-12-28)
 
 ## Deposition routing: data type → repository
 
 ES&T expects deposition in the *community-standard* repository for each data type, not a generic
 catch-all. Reviewers in a sub-field know the canonical home and notice when data are not there
-(confirm any volatile mandate against the journal's current author guidelines — 待核实):
+(ES&T requires public deposition, and its guidelines name all the repositories below, read 2026-12-28;
+MS2 spectra of newly identified chemicals **must** go to an open spectral library such as MassBank, MoNA or GNPS):
 
 | Data type | Expected repository | Reviewer's note if missing |
 |-----------|--------------------|-----------------------------|
@@ -54,7 +56,7 @@ catch-all. Reviewers in a sub-field know the canonical home and notice when data
 | Omics / microarray | GEO / ArrayExpress | non-standard, hard to reuse |
 | Proteomics | PRIDE / ProteomeXchange | unverifiable identifications |
 | Mass spectra / metabolomics | MassIVE / MetaboLights / MassBank | spectra not reusable |
-| General data / code | Dryad, figshare, Zenodo, OSF | "available on request" red flag |
+| General data / code | Dryad, figshare, Zenodo | "available on request" red flag |
 
 ## Worked micro-example (illustrative — SI for a PFAS fate study)
 
@@ -93,7 +95,7 @@ diverged.
 ```
 【SI contents】described + ordered (S-numbered)? [Y/N]
 【Data-availability statement】present with accession/DOI? [Y/N]
-【Deposition】data type → repository (GenBank/GEO/PRIDE/MassIVE/Dryad/Zenodo/OSF)
+【Deposition】data type → repository (GenBank/GEO/PRIDE/MassIVE/Dryad/figshare/Zenodo)
 【Code】deposited, seeds + pinned versions, regenerates exhibits? [Y/N]
 【Restricted data】justified + README to obtain? [N/A or Y/N]
 【Next】est-writing-style

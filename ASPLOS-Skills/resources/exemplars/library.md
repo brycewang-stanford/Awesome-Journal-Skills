@@ -99,14 +99,19 @@ before writing — the paper may belong at a single-community venue instead.
 | 2023 | Clearing the Clouds (2012) | Measurement × microarchitecture | Workload characterization that redirects design |
 | 2019 | Hoard (2000) | Language runtime × multiprocessor | Allocator built against false sharing |
 
-## Award-listed but not row-verified here (confirm before citing)
+## Award-listed, kept out of the shape rows
 
-The 2025 award recognized **"PowerNap: Eliminating Server Idle Power" (ASPLOS 2009)**
-and **"Unikernels: Library Operating Systems for the Cloud" (ASPLOS 2013)**, and the
-2022 award recognized **"Learning from mistakes: a comprehensive study on real world
-concurrency bug characteristics" (ASPLOS 2008)** — titles and years were verified on
-SIGARCH postings, but full author lists were not re-read at check time, so they are
-kept out of the shape rows. Confirm authors on ACM DL before quoting (待核实).
+Titles, years and authors below were read on the
+[SIGARCH award page](https://www.sigarch.org/benefit/awards/acm-sigarch-sigplan-sigops-asplos-influential-paper-award/)
+on 2026-12-27:
+
+- 2025 award: **"PowerNap: Eliminating Server Idle Power" (ASPLOS 2009)** — David Meisner,
+  Brian T. Gold, Thomas F. Wenisch.
+- 2025 award: **"Unikernels: Library Operating Systems for the Cloud" (ASPLOS 2013)** — Anil
+  Madhavapeddy, Richard Mortier, Charalampos Rotsos, David J. Scott, Balraj Singh, Thomas
+  Gazagnaire, Steven Smith, Steven Hand, Jon Crowcroft.
+- 2022 award: **"Learning from mistakes: a comprehensive study on real world concurrency bug
+  characteristics" (ASPLOS 2008)** — Shan Lu, Soyeon Park, Eunsoo Seo, Yuanyuan Zhou.
 
 ## Adding a new exemplar
 

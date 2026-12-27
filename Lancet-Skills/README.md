@@ -23,11 +23,11 @@ The Lancet imposes constraints that differ materially from a basic-science journ
 
 | Constraint                | The Lancet                                                       | Implication                                                  |
 |---------------------------|------------------------------------------------------------------|--------------------------------------------------------------|
-| Editorial bar             | Clinically/public-health important, **globally relevant**, practice/policy-changing, equity-aware | Most papers are **rejected without review** if narrow or local |
+| Editorial bar             | Clinically/public-health important, **globally relevant**, practice/policy-changing, equity-aware | Many papers are **turned away after in-house assessment**; narrow or local ones are most exposed |
 | Trial registration        | **Prospective** registration (before enrollment) is mandatory; number in the abstract | A retrospectively registered trial may be ineligible          |
 | Reporting guideline        | CONSORT / STROBE / PRISMA via EQUATOR, with the **flow diagram**  | An RCT without a CONSORT flow diagram is not submission-ready  |
 | Research in context        | A **required three-part panel** with a documented systematic search | A search-free panel signals an unsystematic review            |
-| Abstract                  | Structured, ≤ ~300 words, **Background / Methods / Findings / Interpretation / Funding** | "Results / Conclusions" headings are off-style                |
+| Abstract                  | Structured, ≤300 words, **Background / Methods / Findings / Interpretation / Funding** | "Results / Conclusions" headings are off-style                |
 | Disclosures               | **Declaration of interests** + **role of the funding source** + data sharing statement | Missing funder-role / data-sharing statements block submission |
 | Equity reporting          | **SAGER** sex/gender + race/ethnicity + PROGRESS-Plus where relevant | Sex-blind reporting is a flagged omission                     |
 | Over-claiming             | Cautious language; no causal claim beyond the design             | Conclusions must not outrun the evidence                      |

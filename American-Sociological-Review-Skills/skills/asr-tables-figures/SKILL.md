@@ -32,7 +32,10 @@ for a clear exhibit, but it must earn its place and stand on its own.
 ## Format
 
 - Follow the **ASA Style Guide** for table/figure formatting and notes.
-- Double-spaced manuscript, Times New Roman 12 pt; place tables/figures per the guidelines.
+- Double-spaced manuscript, Times New Roman 12 pt; put a placeholder for each table and figure in the
+  main text ("insert Table 1 here").
+- Asterisks mark p < .05, .01, and .001, with one-tailed or two-tailed tests specified; results at
+  p > .05 are generally not marked as significant.
 - Keep identifying information out of exhibits (masked review).
 
 ## Exhibit conventions a masked ASR reviewer expects

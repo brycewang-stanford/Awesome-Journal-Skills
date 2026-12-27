@@ -50,7 +50,7 @@ Before locking the topic, check that the data and identification are actually at
 
 ## Quick desk-reject screen
 
-Before investing in the design, run the paper against the reasons JMCB editors decline without review: the object is finance/macro generally, with money/credit/banks only incidental; the contribution is purely methodological with no monetary/banking application; the result is a correlation with no transmission or credit mechanism; or the question is too narrow to interest a policy-minded monetary audience. If any of these fits, either re-angle toward the mechanism and policy payoff, or route to the better-matched sibling now rather than after a desk reject (which costs the submission fee minus US$50 — 检索于 2026-06；以官网为准).
+Before investing in the design, run the paper against the reasons JMCB editors decline without review: the object is finance/macro generally, with money/credit/banks only incidental; the contribution is purely methodological with no monetary/banking application; the result is a correlation with no transmission or credit mechanism; or the question is too narrow to interest a policy-minded monetary audience. If any of these fits, either re-angle toward the mechanism and policy payoff, or route to the better-matched sibling now rather than after a desk reject (the fee is refunded minus US$50 only when no referee was consulted — 检索于 2026-12-27；以官网为准).
 
 ## Checklist
 

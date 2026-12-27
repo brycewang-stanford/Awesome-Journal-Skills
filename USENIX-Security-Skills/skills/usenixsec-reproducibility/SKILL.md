@@ -88,7 +88,7 @@ timestamp what you cannot:
 
 - Exact Open Science appendix requirements and page allowance in the current CFP.
 - Whether availability verification remains acceptance-conditional (confirmed for '27 on
-  2026-11-24).
+  2026-12-28).
 - Current AEC guidance on acceptable archives and anonymized hosting.
 
 ## Output format

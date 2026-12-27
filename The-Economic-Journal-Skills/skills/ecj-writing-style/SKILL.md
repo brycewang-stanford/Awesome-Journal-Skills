@@ -37,7 +37,7 @@ Register rules:
 - **References: author-date** style, with an alphabetized then chronological reference list. Cite datasets and replication packages where relevant.
 - Submit as a **single PDF** including appendices (verified 2026-06-20). Equations numbered and referenced as "equation (3)."
 - Abstract: state the question, what you do, the headline magnitude, and the broad implication. The accepted-author guide caps the abstract at **100 words**, so keep it concise.
-- JEL classification codes and keywords are requested at submission via Editorial Express.
+- JEL classification codes are requested at submission via Editorial Express; the Instructions to Authors do not mention keywords, which the accepted-author guide asks for.
 - Accepted-author metadata asks for a short title of **40 characters or fewer** and keywords of **20 characters or fewer each**.
 - Acknowledge all sources of research funding in the manuscript (EJ requirement).
 

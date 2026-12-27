@@ -50,7 +50,7 @@ resource.
 
 | Tool | Note |
 |------|------|
-| LaTeX (+ INFORMS `opre`/INFORMS style files) | Required format; amsmath/amsthm for theorems and proofs |
+| LaTeX (+ INFORMS `opre`/INFORMS style files) | Style files provided, not required (a Word source is also accepted); amsmath/amsthm for theorems and proofs |
 | TikZ / PGFPlots | Vector figures, polytopes, network diagrams |
 | SageMath, SymPy, Mathematica, Maple | Symbolic checking of derivations and bounds |
 | Jupyter / Pluto.jl notebooks | Reproducible numerical experiments |

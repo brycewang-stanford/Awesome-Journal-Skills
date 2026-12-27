@@ -71,8 +71,8 @@ and data-use agreements before use, and verify any *Criminology*-specific policy
 ## 4. Transparency, preregistration & replication
 - Preregistration / pre-analysis plans: **OSF Registries**, AsPredicted. Wiley's current Author
   Compliance Tool row for *Criminology* says it **does not accept preprints**, so do not post a
-  manuscript preprint unless the journal confirms a new rule. The Taylor & Francis position from January 2027
-  was not readable on 2026-12-27.
+  manuscript preprint unless the journal confirms a new rule. Taylor & Francis allows preprints by
+  default, but its rule for this journal from January 2027 was not readable on 2026-12-27.
 - Replication and restricted-data archiving: **ICPSR / NACJD** (incl. controlled-access deposits)
 - **Open-science badges** (Open Data, Open Materials, Preregistered) were a Wiley program — see
   `crim-data-and-transparency`; do not assume they continue under Taylor & Francis

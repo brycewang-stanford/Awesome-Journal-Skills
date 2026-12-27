@@ -30,7 +30,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Theory-grounded contribution: clear conceptual framework or theory development supported by rigorous empirical testing.
 - Method-pluralistic — SEM/survey, experiments, econometrics, meta-analysis — held to current standards for measurement validity, identification, and robustness.
 - Survey-based work must address common-method bias, construct validity, and endogeneity credibly; modeling work needs identification and robustness.
-- Substantive, generalizable managerial implications must follow from the analysis.
+- The author instructions judge papers on their contribution to "the science and/or practice of marketing", so managerial implications are not a stated requirement on their own; specific, generalizable ones still strengthen the case.
 
 ## Structure & house style
 

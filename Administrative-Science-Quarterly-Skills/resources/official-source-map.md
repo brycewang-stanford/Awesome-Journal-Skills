@@ -11,6 +11,11 @@ search-engine rendering of the canonical URL; the Sage fee/APC block and the
 impact-factor header are not in that copy and were not re-read. No changes were found
 to the length, abstract, portal, review, transparency, or reference-style rules; the
 AI-use rule and the "explain your transparency plan at submission" rule were added.
+The guidelines and board were **re-verified 2026-12-28**: the guidelines were re-read from the Internet Archive capture of 2025-07-11
+(https://web.archive.org/web/20250711084530/https://journals.sagepub.com/author-instructions/asq) and
+the editorial board from the capture of 2026-06-12
+(https://web.archive.org/web/20260612184103/https://journals.sagepub.com/editorial-board/asq); the
+length, abstract, portal, keyword and reference rules were unchanged.
 Volatile specifics (length norms, abstract cap, named editors, acceptance rate,
 impact factor) change; re-verify on the official pages before relying on them.
 
@@ -30,11 +35,11 @@ Confirms, in the journal's own words:
 - **Abstract:** "an informative abstract of **200 words or fewer**."
 - **One key point:** "Each manuscript should contain one key point, which the author should be able to state in one sentence."
 - **Submission:** ScholarOne at **https://mc.manuscriptcentral.com/asq**; upload **Word or PDF** (Word required if accepted, for production).
-- **Blind review:** instructions to preserve the integrity of the **blind review** process; ScholarOne "no longer allows authors to list suggested reviewers" in the form.
+- **Blind review:** instructions to preserve the integrity of the **blind review** process; ScholarOne "no longer allows authors to list suggested reviewers" in the form, but authors may suggest reviewers in the cover letter (re-read 2026-12-28).
 - **Data & Methods Transparency** policy is mandatory; ASQ is a **COPE** member.
 - **No resubmission** of papers ASQ previously rejected.
 - **Keywords** chosen from the ASQ ScholarOne keyword list.
-- **Impact Factor 6.5; 5-Year Impact Factor 13.9** (as shown on the SAGE page header, 2026-05-30; not re-read 2026-11-23).
+- **Impact Factor 7.9; 5-Year Impact Factor 12.3** (Sage journal pages, search rendering 2026-12-28). The archived page of 2026-06-12 still showed 6.5 / 13.9.
 - **Transparency plan at submission (re-verified 2026-11-23):** "When submitting, authors will be required to explain how they will share information regarding their data and methods"; the plan must be implemented before acceptance.
 - **AI use (re-verified 2026-11-23):** authors who use AI-powered tools are "fully responsible for the accuracy and presentation" of the content, including citations; Sage's AI policy and ASQ's AI guidance for authors and reviewers apply.
 - **Cover letter (re-verified 2026-11-23):** pasted into the submission form; lists people who have seen the paper, conflicted colleagues, anything affecting blind review, and any overlap/data reuse — not a summary of the paper.
@@ -42,7 +47,7 @@ Confirms, in the journal's own words:
 
 ## Fees — verified
 
-- ASQ is a **hybrid** journal: **no submission fee and no mandatory publication fee**. Optional gold open access carries an article processing charge (**APC = US$3,000**), charged only *after* acceptance if the author opts in.
+- ASQ is a **hybrid** journal: **no submission fee and no mandatory publication fee**. Optional gold open access carries an article processing charge (**APC = US$3,000** when read on 2026-05-30, not re-confirmed on 2026-12-28; see UNVERIFIED), charged only *after* acceptance if the author opts in.
   - Source: SAGE OA / author-instructions for ASQ (https://journals.sagepub.com/author-instructions/asq).
   - NOTE: An earlier draft of this pack speculated ASQ "charges a submission fee." That was **incorrect** and has been removed. There is no submission fee.
 
@@ -59,14 +64,14 @@ Confirms, in the journal's own words:
 |-----|------------------|
 | https://omt.aom.org/discussion/asq-june-2026-table-of-contents | AOM OMT Division community post of the ASQ June 2026 (Vol. 71, No. 2) table-of-contents alert, signed by Beth Bechky as Editor (seen via search-engine rendering 2026-11-23). |
 | https://asqjournal.substack.com/p/announcing-our-new-editor-the-value | **Beth Bechky** (UC Davis Graduate School of Management) is the Editor, term beginning **July 1, 2025**, succeeding **Christine Beckman and András Tilcsik**; an ethnographer of work, occupations, and technology; ASQ associate editor since 2021; former Organization Science senior editor. Emphasizes **curation**; details an AI policy (language help only, not content). **Re-verified current 2026-06-22** (ASQ Substack announcement + UC Davis GSM faculty page + SAGE "From the Editor" 2025 editorial all confirm Bechky as the sitting Editor; Beckman's term ran Jan 2021–Jun 2025). Confirm the live SAGE masthead before naming a specific editor. |
-| https://journals.sagepub.com/editorial-board/asq | Editorial-board roster (Editor, Associate Editors, Book Review Editor, Managing Editor). |
+| https://journals.sagepub.com/editorial-board/asq | Editorial-board roster (archive capture of 2026-06-12, read 2026-12-28): Editor **Beth Bechky** (UC Davis), Deputy Editor **Adam M. Kleinbaum** (Dartmouth), Managing Editor Ashleigh Imus (Cornell), then Associate Editors and the board. |
 
 ## History / identity
 
 | URL | What it verifies |
 |-----|------------------|
 | https://en.wikipedia.org/wiki/Administrative_Science_Quarterly | Founded **1956**; published by SAGE for Cornell's Johnson Graduate School of Management; field of organizational studies. |
-| https://en.wikipedia.org/wiki/James_D._Thompson | **James D. Thompson** founded ASQ in 1956 at Cornell with dean **Edward H. Litchfield**, served as first editor (**1956–1973**), and authored *Organizations in Action* (1967). |
+| https://en.wikipedia.org/wiki/James_D._Thompson | **James D. Thompson** founded ASQ in 1956 at Cornell with dean **Edward H. Litchfield**, served as its first editor from **1956** (the page gives no end date; 1973 is the year he died), and authored *Organizations in Action* (1967). |
 
 ## Landmark / representative ASQ articles (verified as ASQ publications)
 
@@ -89,14 +94,14 @@ Confirms, in the journal's own words:
 
 ## Impact factor caveat
 
-- The live SAGE page header shows **IF 6.5 / 5-yr 13.9**; other third-party
+- The Sage page header shows **IF 7.9 / 5-yr 12.3** (search rendering 2026-12-28; 6.5 / 13.9 before the 2026 update); other third-party
   trackers report different values (e.g., ~10.4 for an earlier year). Cite the live
   SAGE page; treat trackers as approximate.
 
 ## UNVERIFIED / could not confirm from official pages
 
-- Full editorial-board roster beyond the Editor (names/affiliations); the Sage editorial-board page returned HTTP 403 on 2026-11-23.
-- Current **APC** (US$3,000) and the Sage-page **impact-factor** header — not re-read 2026-11-23 (Sage pages blocked; the Sage-hosted guidelines copy omits them).
+- Current **APC**: US$3,000 was read on 2026-05-30 and could not be re-confirmed on 2026-12-28. The guidelines capture gives no amount, and Sage's 2026 Sage Choice price list refused an automated download (HTTP 403). Sage's general page gives US$3,000-4,000 as the standard range. Check the price list before budgeting.
+- **No submission fee:** read on 2026-05-30, not re-confirmed on 2026-12-28 (live page HTTP 403; the archived guidelines say nothing about fees). Confirm in ScholarOne.
 - Official **acceptance rate** and **review timeline** (only third-party numbers found).
 
 ## Machine-readable submission rules
@@ -107,7 +112,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "Administrative Science Quarterly",
-  "verified": "2026-11-23",
+  "verified": "2026-12-28",
   "rules": {
     "main_text_pages_max": {"value": 45, "soft": true, "source": "https://journals.sagepub.com/author-instructions/asq", "note": "no firm page limit; suggested 35-45 pages of text (12-pt Times New Roman, double-spaced, 1-inch margins) plus references, tables, figures, appendices; editors unsubmit very long manuscripts. Re-read 2026-11-23 via the Sage-hosted copy"},
     "page_limit_includes_references": {"value": false, "source": "https://journals.sagepub.com/author-instructions/asq", "note": "references, tables, figures, and appendices are on top of the 35-45 text pages"},

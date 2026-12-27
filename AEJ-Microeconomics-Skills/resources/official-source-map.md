@@ -11,10 +11,11 @@ author-anonymized** (AEA three-year RCT of author-anonymized review, launched fa
 the pack's earlier "single-blind — no anonymization required" advice is wrong for the
 manuscript itself; the length guidance is now a strongly recommended **maximum of 45 pages**
 at a minimum of 12-point font, 1.5 spacing and 1-inch margins, all pages numbered (average
-article 36–37 typeset pages); JEL codes are still not stated as a requirement (see 需复核);
+article 36–37 typeset pages); JEL codes are still not stated as a requirement;
 the portal is **ScholarOne Manuscripts**. Editor, coeditors and fees were unchanged.
-Re-verify volatile items before relying on them — AEA pages change. Items not confirmed
-from a primary fetch are marked **需复核 (to be verified)**.
+Re-verify volatile items before relying on them — AEA pages change.
+The submissions, style-guide, accepted-article, editorial-policy, editors, issues and
+data/code-policy pages were **re-verified 2026-12-28**: no change since November.
 
 ## Official AEA / AEJ: Micro pages
 
@@ -118,7 +119,7 @@ from a primary fetch are marked **需复核 (to be verified)**.
 | Fact | Source URL (above) |
 |------|--------------------|
 | Published by AEA; quarterly; ISSN 1945-7669 / 1945-7685 | journals/mic |
-| Founded 2009 as one of four AEJ field journals | journals/mic (corroborated; see 需复核) |
+| Founded 2009 as one of four AEJ field journals | journals/mic/issues (Vol. 1, No. 1, February 2009; read 2026-12-28) |
 | Scope: theory + empirical/experimental work with a theoretical framework | journals/mic |
 | Editor Navin Kartik; coeditors Ali, Bonatti, Rozen, Xu (re-verified 2026-11-24) | journals/mic/editors |
 | Data Editor Lars Vilhuber | journals/mic/editors ; aeadataeditor.github.io |
@@ -133,19 +134,17 @@ from a primary fetch are marked **需复核 (to be verified)**.
 | AEA Data and Code Availability Policy applies to empirical/simulation/experimental work; openICPSR deposit; pre-acceptance check | journals/mic/submissions ; journals/data/data-code-policy ; journals/data/faq |
 | Exemplars confirmed via 10.1257/mic DOI stem | ideas.repec.org/s/aea/aejmic.html ; aeaweb.org/articles |
 
-## Unverified / to-confirm (需复核)
+## Looked for and not stated
 
-- **Exact founding year (2009)** — AEJ: Micro launched with the other AEJ field journals in
-  2009; the journal home and editors pages (re-read 2026-11-24) still do not state the
-  founding year as static text (the editors page lists the first editor from 2007), so the
-  2009 date is from general AEA history and is **需复核** against the official page.
-- **JEL-code requirement** — AEA practice and openICPSR metadata use JEL codes, but none of
-  the AEJ: Micro submissions, style-guide, accepted-article or editorial-policy pages
-  (re-read 2026-11-24) states a JEL requirement. The pack treats JEL codes as
-  **customary**; the ScholarOne form itself was not inspected — **需复核**.
+- **Founding year (settled 2026-12-28).** The official issue list
+  (https://www.aeaweb.org/journals/mic/issues) starts with Vol. 1, No. 1, February 2009. The
+  editors page lists the first editor, Andrew Postlewaite, from 2007, before the first issue.
+- **JEL codes.** None of the AEJ: Micro submissions, style-guide, accepted-article or
+  editorial-policy pages (re-read 2026-12-28) states a JEL requirement. The pack treats JEL
+  codes as **customary**. The ScholarOne form needs an account and was not inspected.
 - **How long the anonymized-submission rule lasts.** The RCT is announced as three years
   from fall 2026; whether the editorial-policy page's single-blind wording will be updated
-  was not stated as of 2026-11-24.
+  is not stated; the page still said single-blind on 2026-12-28. Recheck each cycle.
 
 (Resolved 2026-11-24: editor and fee schedule re-confirmed on the live pages; the full Board
 of Editors is listed on the editors page.)
@@ -158,7 +157,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "American Economic Journal: Microeconomics",
-  "verified": "2026-11-24",
+  "verified": "2026-12-28",
   "rules": {
     "abstract_words_max": {
       "value": 100,
@@ -223,7 +222,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     },
     "jel_codes_required": {
       "value": null,
-      "note": "not stated on the official AEJ: Micro pages as of 2026-11-24"
+      "note": "not stated on the official AEJ: Micro pages as of 2026-12-28"
     },
     "separate_upload_statements": {
       "value": [

@@ -1,6 +1,6 @@
 ---
 name: wsdm-submission
-description: Use when auditing a WSDM submission before the August deadlines - Microsoft CMT setup, the abstract-then-paper week, the appendix-inclusive page budget, the required ethical-considerations section, anonymization that survives Associate-Chair metadata visibility, and desk-reject exposure at a no-rebuttal venue.
+description: Use when auditing a WSDM submission before the August deadlines - Microsoft CMT setup, the abstract-then-paper week, the appendix-inclusive page budget, the ethical-considerations section the call asks for, anonymization that survives Associate-Chair metadata visibility, and desk-reject exposure at a no-rebuttal venue.
 ---
 
 # WSDM Submission
@@ -27,6 +27,10 @@ Use the gap deliberately:
   additions or removals afterwards. Confirm every
   coauthor's CMT account and conflict declarations that week, not on
   deadline night.
+- Describe AI use where ACM wants it: AI used to conduct the research (design, data,
+  code, experiments, analysis, figures) goes in detail in the methods section, inside
+  the 9 pages; AI used only to help with writing needs no disclosure (ACM authorship
+  policy updated May 14, 2026, linked from the call).
 - Count papers per person: at most **10 full papers** per author, and separately 10
   short papers, in 2027. Later ones are rejected without review.
 
@@ -79,7 +83,9 @@ conflicts. Practical readings:
 - Industry papers leak identity through infrastructure nouns: an internal system
   name, a proprietary metric, a "our platform serves X million queries" figure
   that uniquely identifies one company. Rewrite to role descriptions ("a large
-  commercial search engine") and round figures that fingerprint you.
+  commercial search engine") and round figures that fingerprint you. This is the
+  pack's stricter advice: the 2027 call lets a manuscript name companies that
+  provided datasets, hosted experiments, or deployed solutions.
 - Self-citations go in third person; a cited anonymous repository must have a
   history-free remote, no institutional paths, and no author handles in configs.
 - WSDM's anonymization seriousness is not folklore: the venue hosted the 2017
@@ -94,14 +100,15 @@ conflicts. Practical readings:
 | Missing ethical-considerations section | The call says manuscripts "should include" it, before the references | No |
 | Identity leak in PDF or linked repo | Explicitly revealing authorship = rejection without review | No |
 | Non-standard fonts not embedded | Named PDF requirement; unreadable files may be rejected | No |
-| Wrong or "TBD" registered abstract | Bad bidding + placeholder desk-reject rule | Only in the abstract-paper gap |
+| Wrong or "TBD" registered abstract | Bad bidding + placeholder desk-reject rule (stated in the 2026 calls) | Only in the abstract-paper gap |
 | Claim answerable only "in rebuttal" | There is no rebuttal to answer it in | Only by rewriting before the deadline |
 | Ethics section used as overflow appendix | Read by SPC as bad faith | Only before the deadline |
 
 ## Vignette: the platform paper that fingerprinted itself
 
 A search-quality team anonymizes diligently - author block gone, citations in
-third person, repository scrubbed - and still gets flagged. The leak chain:
+third person, repository scrubbed - and a reviewer still guesses the employer
+(illustrative; the call does not forbid naming a company). The leak chain:
 the paper reports "our engine's 2.3 billion daily queries in 41 languages,"
 names an internal experiment platform in a figure caption, and evaluates on a
 locale mix only one company serves. No single item names the employer; the
@@ -159,6 +166,7 @@ it lists as *not checked* still needs the manual items below.
 [WSDM submission audit] Ready / Needs fixes / Blocked
 [Budget] 9-page-inclusive check: pass / over by N (appendices counted?)
 [Ethics section] present and substantive: yes / no
+[AI use] research use described in the methods section, or none: yes / no
 [Anonymity] PDF / repo / metadata / infrastructure-noun leaks found: <list>
 [Self-containment] objections lacking in-PDF answers: <list>
 [Abstract-week actions] <items only fixable before the paper deadline>

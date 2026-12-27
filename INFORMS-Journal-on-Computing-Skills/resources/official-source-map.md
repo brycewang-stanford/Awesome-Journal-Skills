@@ -38,7 +38,7 @@ Primary source map for facts used in the IJOC skill pack. **Access date: 2026-12
 - **Generative AI:** the IJOC policy (August 2023) covers reviewers and editors: do not upload manuscripts or reports, and do not use generative AI to assess a paper. For authors, the INFORMS Publication Ethics page requires disclosure of generative-AI use in the acknowledgements, with the tool and its role, and bars AI tools as authors.
 - **Software and data:** for papers whose primary contribution is computational experiments, releasing the software with instructions to reproduce the results is a condition of final acceptance. Papers whose contribution is mainly theorems are probably outside the policy, and exceptions can be made. Proprietary data can be replaced by simulated data. Deposits live in the IJOC GitHub organization and are frozen once the paper is accepted. The template repository has `README.md`, `LICENSE` and `AUTHORS` plus `src/`, `data/`, `scripts/`, `results/` and `docs/`, and cites a separate code DOI ending in `.cd`.
 - **Proceedings policy:** a paper extending a refereed proceedings version must extend it substantially, cite it, and upload the original, a 1-page summary of the new contributions, and a copy with identical text highlighted.
-- **Open access:** the optional INFORMS Open Option costs **US$3,000** in the 2026-02-26 snapshot, assessed during production; an undated search rendering of the same page shows US$3,150, so confirm the amount. Subscription publication does not require it. The absence of a submission fee was recorded on 2026-06-22 and was not re-read.
+- **Open access:** the optional INFORMS Open Option costs **US$3,150**, assessed during production (search rendering of the live guidelines, 2026-12-27). The 2026-02-26 snapshot says US$3,000, so the fee went up after February 2026. Subscription publication does not require it. The absence of a submission fee was recorded on 2026-06-22 and was not re-read.
 - **Final files:** requested within 14 days of the acceptance letter.
 
 ## Scope and sibling boundary
@@ -48,12 +48,11 @@ Primary source map for facts used in the IJOC skill pack. **Access date: 2026-12
 | Journal scope: "expand the envelope of operations research and computing"; theory, methods, experiments, systems, applications, surveys, tutorials, software tools | Submission guidelines and editorial statement |
 | Sibling boundary: Operations Research, Management Science, Manufacturing & Service Operations Management, and ACM/IEEE computing venues | Inferred from journal scope and local repository taxonomy |
 
-## Unverified / volatile items (待核实)
+## Unverified / volatile items
 
-- Whether the live submission page has changed since the 2026-02-26 snapshot.
-- Current review mode: double-anonymous from 2026-01-01 (ethics and INFORMS peer-review pages) or single-blind (submission guidelines, snapshot 2026-02-26). If neither the live page nor ScholarOne settles it, ask the editorial office.
-- Open Option fee: US$3,000 or US$3,150.
-- Nine areas versus "ten offered": which list ScholarOne shows today.
+- **待核实:** current review mode: double-anonymous from 2026-01-01 (ethics and INFORMS peer-review pages) or single-blind (submission guidelines, snapshot 2026-02-26). On 2026-12-27 a search rendering of the live guidelines still carried the single-blind text, no later archive copy was found, and no 2026 editorial on the change turned up. If neither the live page nor ScholarOne settles it, ask the editorial office.
+- The submission page was last archived in full on 2026-02-26; recheck the live page before submitting.
+- Areas: the editorial statement lists nine and the guidelines say "ten offered"; both pages were read. Use the list ScholarOne shows.
 - A journal-specific preprint policy: none is stated on the IJOC submission page. The INFORMS peer-review page, read from a search rendering, does not restrict preprints.
 - The advice in this pack to avoid significance asterisks is a style choice; the guidelines read contain no such rule.
 - Exemplar articles must be verified in the official archive or DOI page before being cited as real examples.
@@ -87,7 +86,7 @@ python3 tools/venue_rules.py --check fails if the two disagree.
     "llm_policy": {"value": "AI tools cannot be authors; generative-AI use disclosed in the acknowledgements with tool and role; reviewers may not use it on manuscripts", "source": "https://pubsonline.informs.org/authorportal/publication-ethics"},
     "data_code_policy": {"value": "software release via the IJOC GitHub organization is a condition of final acceptance when computational experiments are the primary contribution; exceptions possible", "source": "https://pubsonline.informs.org/page/ijoc/softwarepolicy"},
     "supplement_policy": {"value": "online supplements uploaded as separate files; appendices of up to 10 pages outside the page limit", "source": "https://pubsonline.informs.org/page/ijoc/submission-guidelines"},
-    "apc": {"value": "none for subscription publication; optional INFORMS Open Option US$3,000 (snapshot 2026-02-26; US$3,150 in an undated search rendering)", "source": "https://pubsonline.informs.org/page/ijoc/submission-guidelines"},
+    "apc": {"value": "none for subscription publication; optional INFORMS Open Option US$3,150", "source": "https://pubsonline.informs.org/page/ijoc/submission-guidelines", "note": "search rendering of the live page, 2026-12-27; the 2026-02-26 snapshot says US$3,000"},
     "required_statements": {"value": null, "note": "the submission guidelines ask for no statement section in the manuscript; disclosures go in the ScholarOne form"},
     "preprint_policy": {"value": null, "note": "not stated on the IJOC submission page (snapshot 2026-02-26); the INFORMS peer-review page does not restrict preprints"},
     "submission_fee": {"value": null, "note": "the submission page (snapshot 2026-02-26) mentions no fee; an earlier pass on 2026-06-22 recorded none"},

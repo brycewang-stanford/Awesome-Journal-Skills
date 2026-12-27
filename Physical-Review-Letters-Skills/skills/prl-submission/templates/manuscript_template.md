@@ -20,7 +20,7 @@
 ## Abstract
 
 > Self-contained mini-Letter, intelligible to a physicist outside the subfield.
-> Lead with the FINDING. Keep within the current abstract length limit.
+> Lead with the FINDING. Keep to about 5% of the article and under 500 words (APS Style Basics).
 > Pattern: context (1 sentence) → what we did (1 clause) → what we found (key result + number)
 >          → why it matters broadly (1 sentence).
 
@@ -76,7 +76,7 @@
 
 ## Acknowledgments
 
-> Funding and thanks per APS instructions. (Handle anonymization per current policy.)
+> Funding and thanks per APS instructions. (Review is single-anonymized; no anonymization needed.)
 
 ## References
 
@@ -103,13 +103,13 @@
 [...]
 
 > SM figures/tables: Fig. S1, Table S1, ... Notation must match the Letter.
-> SM references per current APS practice.
+> List all references cited in the SM in the Letter's reference section.
 
 ---
 
 # Cover letter (separate)
 
-> See `prl-cover-letter`. Core job: justify importance + broad interest to the editor.
+> See `prl-cover-letter`. Core job: show the editor which PRL acceptance criterion is met, and for whom.
 > 1. Submitted as a Letter to PRL; subject area.
 > 2. Central claim (1–2 sentences).
 > 3. Why important (belief changed / new effect / unlocked regime).

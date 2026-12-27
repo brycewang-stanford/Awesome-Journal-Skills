@@ -29,7 +29,7 @@ evidence on real benchmarks against a strong baseline**, and shows **why the mec
 [`../../skills/dac-experiments/SKILL.md`](../../skills/dac-experiments/SKILL.md)). For each, ask the
 self-check question before claiming your paper is "DAC-shaped."
 
-These four span four decades and four EDA subfields; two (Chaff and DREAMPlace) also model what
+These four span 2001-2019 and four EDA subfields; two (Chaff and DREAMPlace) also model what
 **decade-scale impact** — the kind honored by the ACM/IEEE **A. Richard Newton Technical Impact
 Award** — looks like at this venue.
 
@@ -98,7 +98,7 @@ Award** — looks like at this venue.
 | Security attack analysis | Rajendran et al., "Security Analysis of Logic Obfuscation" | DAC 2012 (49th) | Hardware security |
 | ML for EDA | Lin et al., "DREAMPlace" (Best Paper) | DAC 2019 (56th) | Physical design / ML |
 
-> Four verified papers across four EDA subfields and four decades. Chaff and DREAMPlace also show
+> Four verified papers across four EDA subfields, 2001-2019. Chaff and DREAMPlace also show
 > DAC's throughline: **win in the field's own currency** — solver runtime, area/delay, attack
 > effectiveness, placement speed at equal quality — on recognized benchmarks.
 

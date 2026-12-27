@@ -146,7 +146,7 @@ newms-rebuttal
 | 期刊 | 重心 | 何时改投它 |
 |------|------|-----------|
 | **New Media & Society** | **广义的跨学科数字媒体与社会**，方法多元 | 概念雄心强、跨多学科 |
-| Journal of Communication / Communication Research | 定量的美国传播科学 | 用定量方法估计某传播学效应 |
+| Journal of Communication / Communication Research | 传播科学：JoC 面向全领域、各范式兼收，CR 偏定量 | 推进传播学理论；投 CR 则须用定量方法检验 |
 | Information, Communication & Society | 信息、ICT 与政策机制 | 仅关注 ICT/信息社会机制 |
 | Social Media + Society | 特定社交媒体平台的实证研究 | 一项难以超越单一平台的平台研究 |
 

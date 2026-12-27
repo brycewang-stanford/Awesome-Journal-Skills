@@ -27,7 +27,7 @@ The statement must say, plainly, **whether** replication materials are available
 Pick the case that matches reality and state it exactly:
 
 - **Openly available** — "The data and code that support the findings of this study are openly available
-  in [repository] at [DOI/URL]." Name a **DOI-citable** repository (Harvard Dataverse, OSF, or Zenodo
+  in [repository] at [DOI/URL]." Name a **DOI-citable** repository (Harvard Dataverse or Zenodo
   are good choices) rather than a personal website or a generic cloud link.
 - **Available on request / restricted** — say why (provider terms, privacy, ethics) and give the **exact
   access route** (application process, provider contact, data-use agreement).
@@ -82,7 +82,7 @@ real; a package that does not reproduce your tables is a reputational liability.
 
 ```
 【Statement case】openly available / restricted-with-access / not applicable
-【Repository】DOI-citable (Dataverse / OSF / Zenodo)? DOI in statement? [Y/N]
+【Repository】DOI-citable (Dataverse / Zenodo)? DOI in statement? [Y/N]
 【Reproduces tables/figures?】master script verified locally? [Y/N]
 【Documentation】README + provenance + seeds + pinned versions? [Y/N]
 【Restricted data?】reason + access path + synthetic data? [Y/N/NA]
@@ -93,5 +93,5 @@ real; a package that does not reproduce your tables is a reputational liability.
 
 ## Supplementary resources
 
-- [`../../resources/external_tools.md`](../../resources/external_tools.md) — repositories (Dataverse/OSF/Zenodo), reproducibility tooling, QDR
+- [`../../resources/external_tools.md`](../../resources/external_tools.md) — repositories (Dataverse/Zenodo), reproducibility tooling, QDR
 - [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — *Governance* Data Availability Statement policy and Wiley data-sharing guidance

@@ -37,7 +37,11 @@ the **2026** ones unless marked 2027; open the live page before you act on them.
 - **Confirm registration and in-person presentation:** at least one author takes a full registration
   and presents, or the paper is excluded from the proceedings and IEEE Xplore (PerCom 2026: one full,
   non-student registration covers two accepted papers);
-  remote/pre-recorded presentation is not permitted except in stated special circumstances.
+  remote/pre-recorded presentation is considered case by case, only when all authors have special
+  circumstances such as visa or health problems (2027 home page, archived 20 December 2026).
+- **Disclose AI-generated content** in the acknowledgments, naming the system, the sections, and the level
+  of use ([IEEE policy](https://conferences.ieeeauthorcenter.ieee.org/author-ethics/guidelines-and-policies/submission-policies/),
+  read 2026-12-27); grammar and editing help is exempt.
 
 ## De-anonymization sweep
 
@@ -83,7 +87,7 @@ honestly anything (raw video, re-identifiable traces) that stays restricted and 
 - Page allowances, metadata fields, PDF eXpress and eCopyright mechanics, and exact camera-ready
   dates change each cycle; confirm against the decision email and current instructions rather than a
   prior year. An optional artifact evaluation runs after acceptance (`percom-artifact-evaluation`); its
-  2027 dates were not readable on 2026-12-27.
+  2027 dates were "TBA" on the Dates page on 2026-12-27.
 
 ## Output format
 

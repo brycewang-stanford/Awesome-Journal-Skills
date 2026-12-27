@@ -55,7 +55,7 @@ old name of **EurAI**.
   identity-revealing repository or acknowledgement text.
 - **Submission limit** (ECAI 2027: 5 as co-author, 3 as lead author) and topic/keyword selection that routes your
   paper to the right area chair and reviewer pool.
-- **Ethics statement** decision (recommended for sensitive data/tasks) and generative-AI
+- **Ethics statement** decision (optional; the ECAI 2027 call says "where relevant") and generative-AI
   disclosure per the current policy.
 - **PAIS routing** for a deployed-application paper, which has its own call, single-blind review and
   emphasis on real-world impact.

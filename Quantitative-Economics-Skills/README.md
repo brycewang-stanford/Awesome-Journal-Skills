@@ -6,7 +6,8 @@ focuses on QE's Society-run submission process, membership and fee rules, 150-wo
 25-page Supplemental Appendix cap, open-access publication, disclosure rules, experimental
 pre-registration, and centralized Econometric Society data/code checks.
 
-Official basis checked on 2026-06-20: Econometric Society QE submission instructions,
+Official basis checked on 2026-06-20 (submission, editorial-procedure, and board pages
+re-verified 2026-11-24): Econometric Society QE submission instructions,
 editorial procedures and policies, publication-preparation instructions, data/code policy,
 and Wiley journal metadata. See `resources/official-source-map.md`.
 

@@ -6,8 +6,8 @@ description: Use when deciding whether a project clears the Sociological Methods
 # SMR Topic Selection
 
 Use this first. SMR's single hardest gate is the difference between **a paper about a method** and
-**a paper that uses a method**. Most desk rejections at this venue are scope failures: a competent
-applied analysis with no methodological payoff for other researchers.
+**a paper that uses a method**. The editors screen every submission for fit with the journal's mission; the
+scope failure to avoid is a competent applied analysis with no methodological payoff for other researchers.
 
 ## The three SMR contribution modes
 
@@ -46,12 +46,12 @@ contribution is the substantive result and the method is the vehicle, send it th
 | Strong substantive finding using a standard method | Poor fit | Belongs in ASR/AJS |
 | Substantive study that models a state-of-the-art method | Possible | SMR lists this category; make the methodological lesson explicit |
 | Qualitative or survey-methodology contribution | In scope | Named in SMR's own scope statement |
-| New method with no real-data illustration | Repair first | SMR expects substantive relevance |
+| New method with no real-data illustration | Repair first | Not a stated SMR rule, but the method's substantive relevance stays unproven |
 | Software/package note with no methodological novelty | Out of scope (or a software journal) | No method contribution |
 
 ## Sibling-journal routing (do not waste a submission)
 
-- *Sociological Methodology* (ASA annual): longer, often more exploratory or programmatic methods
+- *Sociological Methodology* (ASA): longer, often more exploratory or programmatic methods
   pieces — a different cadence and editorial model. Confirm fit before assuming overlap.
 - *Psychological Methods* (APA): psychology-facing measurement/statistics audience.
 - *Political Analysis*: political-science methods. SMR is a **SAGE social-science-methodology**

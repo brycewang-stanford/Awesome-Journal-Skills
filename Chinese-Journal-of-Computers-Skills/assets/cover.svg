@@ -9,6 +9,6 @@
   <circle cx="150" cy="300" r="24" fill="#b03a2e"/>
   <circle cx="1040" cy="450" r="24" fill="#2f7f8f"/>
   <text x="132" y="180" font-family="'Noto Sans SC', 'PingFang SC', Arial, sans-serif" font-size="84" font-weight="700" fill="#131c2b">计算机学报</text>
-  <text x="136" y="230" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#374151">Chinese Journal of Computers (CJC) · CCF A · 月刊</text>
-  <text x="136" y="520" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#131c2b">三审制 · 多轮修回 · GB/T 7714 · 中图分类号 TP · 综合长文</text>
+  <text x="136" y="230" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#374151">Chinese Journal of Computers (CJC) · CCF T1 · 月刊</text>
+  <text x="136" y="520" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#131c2b">三审制 · 多轮修回 · 本刊参考文献格式 · 中图分类号 TP · 综合长文</text>
 </svg>

@@ -34,7 +34,7 @@ QJE is **the fastest top-5 journal at desk** — its five Editors desk-decide in
 
 ## Cover-letter / referee suggestions
 
-- Suggest referees who are expert and fair; avoid close collaborators and advisors (conflicts), consistent with the AEA disclosure norms QJE follows.
+- Suggest referees who are expert and fair; avoid close collaborators and advisors (conflicts); the QJE Journal Policies page counts personal relationships among the conflicts authors must disclose.
 - Note genuine conflicts to exclude, briefly and professionally.
 - Keep any cover note short: the question, the design, the headline result, and fit for a general-interest journal — the editor reading it has ~2 weeks and many submissions.
 

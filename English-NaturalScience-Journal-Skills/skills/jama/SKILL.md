@@ -38,7 +38,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Structure & house style
 
-- JAMA requires a structured abstract with the headings Importance, Objective, Design/Setting/Participants, Intervention/Exposures, Main Outcomes and Measures, Results, and Conclusions and Relevance; this format is a hard requirement, not a style preference.
+- JAMA requires a structured abstract with the headings Importance, Objective, Design, Setting, Participants (three separate headings at submission), Intervention(s) or Exposure(s), Main Outcome(s) and Measure(s), Results, and Conclusions and Relevance (systematic reviews and meta-analyses have their own heading sets); this format is a hard requirement, not a style preference.
 - An "Importance" section opens the abstract and must state clinical relevance in one to two sentences for a practising clinician.
 - The Key Points section (Question, Findings, Meaning) is mandatory and must be concise and lay-readable; this appears prominently in the published article.
 - The manuscript introduction is brief and direct: state the clinical problem, the evidence gap, and the study objective within a few paragraphs.
@@ -60,7 +60,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Submit the CONSORT checklist and flow diagram for randomized trials; for other designs, check whether the EQUATOR checklist must be uploaded.
 - Re-check competing-interests disclosure (all authors), funding source disclosure, author-contribution statement per ICMJE, and AI-use disclosure.
 - Re-check data-sharing policy: a Data Sharing Statement is required for all research reports, not only trials; confirm what data will be made available, when, and how.
-- Re-check preprint policy and open-access/APC options if applicable.
+- Re-check preprint policy. JAMA has no open-access option and so no APC; research is free to read 6 months after publication (https://jamanetwork.com/pages/access-resource-center, archive snapshot of 2026-03-11, read 2026-12-28).
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check

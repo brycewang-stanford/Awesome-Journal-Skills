@@ -36,8 +36,9 @@ analysis where appropriate). This skill hardens the design before data collectio
 
 - Stage 1 reviews the **theory + design + analysis plan before data**; in-principle acceptance commits
   the journal regardless of outcome if you execute the plan. Ideal for confirmatory and replication
-  work, and it neutralizes publication bias. For prior-collected data, use **RR with Existing Data**
-  and declare provenance.
+  work, and it neutralizes publication bias. For data that already exist, **RR with Existing Data** is
+  open only if you have **not yet had access to them** (bias-control level 4 or 5, reported in the Research
+  Transparency Statement; levels 2–3 only exceptionally, after a pre-submission inquiry).
 
 ## Sample-size justification — worked example (illustrative)
 

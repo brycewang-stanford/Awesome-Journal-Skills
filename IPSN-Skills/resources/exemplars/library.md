@@ -103,7 +103,7 @@ exactly the sibling-venue confusions the header warns about:
 - **"The Cricket Location-Support System" (Priyantha, Chakraborty & Balakrishnan)** — **MobiCom
   2000**, not IPSN. Omitted despite being canonical localization.
 - **"Collection Tree Protocol" (Gnawali et al.)** — **SenSys 2009**, not IPSN. Omitted.
-- **Radio-interferometric localization / "RIPS" (Marótі et al.)** — **SenSys 2005**, not IPSN.
+- **Radio-interferometric localization / "RIPS" (Maróti et al.)** — **SenSys 2005**, not IPSN.
   Omitted; a direct SenSys-vs-IPSN trap.
 
 Before adding any paper, confirm it on **dblp** and **ACM DL / IEEE Xplore** by matching the venue

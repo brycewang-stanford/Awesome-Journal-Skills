@@ -19,9 +19,11 @@ conference **June 21–25, 2027, Ho Chi Minh City, Vietnam**.
   the ACM rights form, and add acknowledgements, funding, and public code/data links.
 - Apply the ACM double-column template and page budget. MobiSys 2027 caps submissions at a
   **12-page body including figures and tables**; references and appendices sit outside the cap
-  — the final-version page allowance is 待核实, confirm it against the camera-ready instructions.
+  — the 2027 pages do not state a final-version allowance (read 2026-12-28). The
+  [2026 camera-ready page](https://www.sigmobile.org/mobisys/2026/camera_ready/) kept the call's
+  12-page limit, so plan for 12 and confirm it against the 2027 instructions.
 - Deliver every result **promised in the rebuttal**; a promised camera-ready experiment that
-  never appears is a credibility failure the AC may notice.
+  never appears is a credibility failure the shepherd or PC chairs may notice.
 - Complete ACM rights, the CCS concepts/keywords metadata, title/abstract/author-order
   metadata, and the bibliography.
 - Coordinate the three artifact badges so passing badges are printed on the paper and recorded

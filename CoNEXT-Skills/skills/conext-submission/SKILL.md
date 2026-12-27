@@ -24,7 +24,7 @@ CoNEXT runs **two submission cycles a year**, and choosing the wrong one costs m
 - **A paper rejected at any stage may not return to any CoNEXT deadline within 12 months** of its
   initial submission, so a December reject cannot go to June.
 
-Both feed one conference and one journal volume, so the decision is about *readiness and calendar*,
+Both feed one conference and one journal (in different PACMNET issues), so the decision is about *readiness and calendar*,
 not prestige — submit to the nearer honest deadline your evidence is actually ready for. See
 [`conext-workflow`](../conext-workflow/SKILL.md) for the full backward plan from each cutoff.
 
@@ -36,9 +36,9 @@ CoNEXT separates **paper registration** from **paper submission**:
   28 May 2027). Miss it and the system will not accept the PDF later.
 - **Submission** uploads the anonymized PDF (June cycle: 4 June 2027).
 
-Register with the *real* title and abstract, not a placeholder — the abstract drives reviewer
-bidding, and a registered abstract that diverges from the final paper quietly worsens your TPC
-match.
+Register with the *real* title and abstract, not a placeholder — it is what the chairs
+have for matching papers to reviewers before the PDF arrives, and a registered abstract that
+diverges from the final paper can worsen that match (advice; the call does not describe assignment).
 
 ## Format and page budget
 
@@ -108,8 +108,8 @@ and the critical timing trap is here:
 
 | Finding at audit time | Severity | Real fix |
 |---|---|---|
-| Main text over the page budget | Desk-reject-grade | Cut or move to the appendix; references are unlimited but do not absorb body text |
-| Template altered (margins, shrunk font, wrong `acmart` option) | Named desk-reject ground | Recompile clean, recover space editorially |
+| Main text over the page budget | Breaks a stated limit (the call names no penalty; assume fatal) | Cut or move to the appendix; references are unlimited but do not absorb body text |
+| Template altered (margins, shrunk font, wrong `acmart` option) | Breaks the stated format rule (the call names no penalty; assume fatal) | Recompile clean, recover space editorially |
 | Identity leak in PDF, artifact, topology figure, or testbed name | Anonymity violation | Re-anonymize and re-host; scrub PDF metadata |
 | Abstract/paper not registered by the earlier date | No submission slot exists | Nothing fixes this post-deadline — calendar it now |
 | No ethics statement | Named rejection ground | Add the statement or a one-sentence disclaimer |

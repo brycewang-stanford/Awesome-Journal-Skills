@@ -83,7 +83,8 @@ what causes the reject — there is no third round to fix it.
   anonymized location.
 - Do not thank a named collaborator, funder, or hardware donor inside the response.
 - Do not name your system, product, or datacenter even when a new result would read better with it
-  (exception: in a deployed-systems paper the product or company may be named, authors may not).
+  (exception: in a deployed-systems paper the product or company may be named, authors may not; the
+  FAST '26 guidance still asks you to anonymize the system name if public material about it exists).
 
 ## Calibration
 

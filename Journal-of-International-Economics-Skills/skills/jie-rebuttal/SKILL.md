@@ -24,7 +24,7 @@ JIE assigns referees from the relevant half of the field (international trade or
 
 ## JIE-specific response tactics
 
-- **Gravity / PPML challenges**: if asked about zeros, heteroskedasticity, or multilateral resistance, show the PPML (`ppmlhdfe` / `fepois`) results with importer×exporter×time fixed effects, not log-OLS patches.
+- **Gravity / PPML challenges**: if asked about zeros, heteroskedasticity, or multilateral resistance, show the PPML (`ppmlhdfe` / `fepois`) results with importer×time and exporter×time fixed effects, not log-OLS patches.
 - **Trade-policy identification**: defend pre-trends, staggered-adoption estimators for RTA/tariff timing, or shift-share share-exogeneity (Adao–Kolesar–Morales / Borusyak–Hull–Jaravel inference).
 - **Open-economy-macro/structural challenges**: discipline the model against the targeted moments (spreads, cyclicality, pass-through), report sensitivity to calibration, and show counterfactuals are robust to alternative elasticities.
 - **Exclusion / exogeneity**: argue in three registers — theory, institutional detail, falsification.

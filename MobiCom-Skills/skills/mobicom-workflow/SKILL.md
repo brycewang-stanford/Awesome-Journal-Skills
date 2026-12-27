@@ -6,13 +6,14 @@ description: Use when planning a MobiCom campaign across the rolling two-deadlin
 # MobiCom Workflow
 
 MobiCom's calendar is the part authors from single-deadline venues mis-plan most. There are
-**two rounds a year**, each feeds a **different edition**, and inside each round the review
+**two rounds a year**, the winter and summer rounds of one calendar year feed **different
+editions**, and inside each round the review
 runs in **two stages with a rebuttal**. Plan the campaign around those facts, not around a
 single "the deadline."
 
 ## Which round, which edition
 
-Before scheduling anything, pin two facts on the live CFP / HotCRP `/deadlines` page:
+Before scheduling anything, pin these facts on the live CFP / HotCRP `/deadlines` page:
 
 - **Which edition does this round feed?** As of 2026-11-24 both MobiCom 2027 rounds feed
   **MobiCom 2027 (Athens, October 18-22, 2027)**: the summer round (abstracts August 26,
@@ -21,7 +22,7 @@ Before scheduling anything, pin two facts on the live CFP / HotCRP `/deadlines` 
   pages. Plan against an unknown winter date and re-read the CFP weekly.
 - **Is the paper eligible?** A plain MobiCom reject cannot return for **11 months** after the
   last MobiCom deadline it entered; a one-shot revision returns at the next deadline.
-- **What is the AoE cutoff in local time?** MobiCom prints an Eastern clock time for an
+- **What is the AoE cutoff in local time?** HotCRP prints an Eastern clock time for an
   AoE deadline; convert once, for every coauthor (`mobicom-submission`).
 
 Picking the round is a research-readiness decision: the earlier round gets your work in
@@ -55,8 +56,9 @@ Round opens -> submission
 Decision space: accept / one-shot revision / reject
 ```
 
-- An **early reject after stage 1** returns reviews you can use for the *next* round — treat
-  it as data, not just a loss (`mobicom-review-process`).
+- An **early reject after stage 1** returns reviews early — treat them as data, not just a
+  loss, but do not plan on the *next* MobiCom round: the CFP bars rejected papers for 11 months
+  and states no exemption for early rejects (`mobicom-review-process`).
 - The **rebuttal** is optional, at most 500 words, and may not add experiments, data, or
   figures; plan the coauthor time for it now, because it lands on a fixed clock you do not
   control (`mobicom-author-response`).
@@ -64,8 +66,8 @@ Decision space: accept / one-shot revision / reject
   new experiments, then the camera-ready with a **90-second teaser video**.
 - The **reviewing author** owes up to three reviews in the same round — put that load on the
   calendar too.
-- A **one-shot revision** is a months-long commitment to a required-changes list, often with
-  the same reviewers — budget the experiments it will demand before accepting the plan.
+- A **one-shot revision** is a months-long commitment to a required-changes list —
+  budget the experiments it will demand before accepting the plan.
 
 ## Which edition a slip costs
 

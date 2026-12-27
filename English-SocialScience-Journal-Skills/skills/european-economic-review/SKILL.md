@@ -48,7 +48,8 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
   - Abstract at most 250 words; 1 to 7 keywords; highlights encouraged, not required.
   - Non-refundable submission fee of EUR 125 (EUR 100 if the contact author is a PhD student; reduced or waived for Research4Life countries).
   - Any generative-AI use in preparing the manuscript must be declared at submission.
-- Not verified: any length limit, whether JEL codes are required, and the current data and code policy. Check these on the live guide.
+  - Mandatory replication policy: accepted papers with empirical work, simulations or experiments provide data, programs and a Readme PDF before publication; exceptions must be raised at submission (https://www.sciencedirect.com/journal/european-economic-review/about/policies/mandatory-replication-policy, read 2026-12-28 through archive copies of 2018 and 2024 and a search rendering).
+- Not verified on the current guide: any length limit (the archived 2024 copy sets none) and whether JEL codes are required (that copy asks for one to six). Check these on the live guide.
 - For the full workflow install `eer-skills`.
 - If the live official instructions conflict with this skill, the official instructions win.
 

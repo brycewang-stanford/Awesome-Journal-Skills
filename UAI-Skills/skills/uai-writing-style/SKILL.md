@@ -31,7 +31,7 @@ notational regime before polishing sentences:
 % Preamble discipline: define once, use everywhere
 \newcommand{\E}{\mathbb{E}}
 \newcommand{\indep}{\perp\!\!\!\perp}          % conditional independence
-\newcommand{\do}[1]{\mathrm{do}(#1)}           % interventions, always \do{x}
+\newcommand{\doop}[1]{\mathrm{do}(#1)}         % interventions, always \doop{x} (\do is taken by LaTeX)
 \newtheorem{assumption}{Assumption}            % A1, A2... citable by label
 % Every theorem names its assumptions explicitly:
 % \begin{theorem}[Identifiability]\label{thm:id}

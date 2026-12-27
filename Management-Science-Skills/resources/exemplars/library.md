@@ -28,7 +28,7 @@ Science bar (see [`../../skills/mgsci-topic-selection/SKILL.md`](../../skills/mg
 and [`../../skills/mgsci-contribution-framing/SKILL.md`](../../skills/mgsci-contribution-framing/SKILL.md)).
 For each, ask the self-check before claiming your paper is "Management Science-shaped." The list is built
 to span the journal's **bimethodological, multi-department** range: analytical OM, optimization,
-empirical IS, behavioral decision analysis, marketing science, and business strategy.
+empirical IS, behavioral decision analysis, marketing science, and strategy.
 
 ---
 
@@ -94,7 +94,7 @@ empirical IS, behavioral decision analysis, marketing science, and business stra
   - **Self-check:** is your behavioral claim a *named mechanism* with a decision implication, not a
     repackaged correlation?
 
-### Conceptual / strategy under complexity (Business Strategy)
+### Conceptual / strategy under complexity (Strategy)
 
 - **Schoemaker, P. J. H., "Strategy, Complexity, and Economic Rent," *Management Science* 1990,
   36(10):1178–1192.**
@@ -116,7 +116,7 @@ empirical IS, behavioral decision analysis, marketing science, and business stra
 | Optimization & Decision Analytics | Banker, Charnes & Cooper, "DEA Inefficiencies" | 1984, 30(9) | Methodology w/ managerial reading |
 | Information Systems | Brynjolfsson & Hitt, "Paradox Lost?" | 1996, 42(4) | Empirical firm-level |
 | Behavioral Econ & Decision Analysis | Kahneman & Lovallo, "Timid Choices and Bold Forecasts" | 1993, 39(1) | Behavioral / cognitive |
-| Business Strategy | Schoemaker, "Strategy, Complexity, and Economic Rent" | 1990, 36(10) | Conceptual / strategy |
+| Strategy | Schoemaker, "Strategy, Complexity, and Economic Rent" | 1990, 36(10) | Conceptual / strategy |
 
 ---
 

@@ -53,6 +53,7 @@ description: Use when targeting 《科学管理研究》(Scientific Management R
 
 - 正式给出投稿格式/流程建议前，先读取 `../../resources/source-basis.md` 和 `../../resources/official-source-map.md`，从官方来源锚点开始核验，并在回答中说明核验日期。
 - 官方采编平台：https://kxgy.cbpt.cnki.net/portal （2026-12-27 读取）；投稿指南页：https://kxgy.cbpt.cnki.net/portal/journal/portal/client/news/KXGY_0a96be87-490b-49ff-90aa-bee7b5d1b2cc （当日内容为“建设中”）。不要沿用二手代投网站格式。
+- **仿冒站提醒**：[中央网信办举报中心 2023-12-14 的通报](https://www.cac.gov.cn/2023-12/14/c_1704215717357078.htm)把 `www.kxglyj.cn` 列入仿冒学术期刊网站名单，注明所列网站均已关停（2026-12-28 查阅）。投稿只走上面的知网采编平台。
 - 截至该日已核实：主办单位、双月刊、刊号与投稿平台。篇幅、摘要、关键词、匿名要求和费用**均未核实**，投稿前向编辑部索取现行稿约，或对照近期刊出论文的体例。
 - 若本 skill 与最新官方要求冲突，以官方要求为准。
 

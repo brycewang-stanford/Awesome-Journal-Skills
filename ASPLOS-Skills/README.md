@@ -12,11 +12,11 @@ acceptance into a badged, artifact-backed ACM publication.
 
 Official basis re-verified on **2026-12-27** by reading the live pages directly: the
 ASPLOS 2027 Call for Papers, committees, both HotCRP sites, the artifact-evaluation
-pages, and the ASPLOS 2025 and 2026 calls. The ACM DL proceedings pages for the 30th
-and 31st editions were last checked on 2026-07-08 through search renderings (ACM DL
+pages, and the ASPLOS 2025 and 2026 calls. The ACM DL proceedings pages for the 31st
+and 32nd editions were checked the same day through search renderings (ACM DL
 refuses automated reads). **Both ASPLOS 2027 gates have closed and no ASPLOS 2028 call
 is published yet**, so the rules here are the 2027 rules. The
-full trail, including everything still marked 待核实, is in
+full trail, including the items not published yet, is in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## What makes ASPLOS different from its siblings
@@ -71,7 +71,7 @@ mistakes made by authors arriving from single-community venues:
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Official sources with URLs and per-source access dates (re-verified 2026-12-27); verified 2027-cycle facts; the explicit 待核实 list; the machine-readable rules block. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Official sources with URLs and per-source access dates (re-verified 2026-12-27); verified 2027-cycle facts; the list of items to recheck each cycle; the machine-readable rules block. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces plus five author-side verification passes (geometry, citations, anonymity, two-page, HotCRP status). |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Five Influential-Paper-Award-verified ASPLOS papers as contribution shapes, each with a self-check question and a venue-attribution guard. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional CXL-tiering abstract and introduction rebuilt to survive the two-page rapid review, before → after, mapped to skill rules. |
@@ -146,9 +146,9 @@ Three classes of statement are kept distinguishable throughout the pack:
 
 1. **Verified 2027-cycle facts** — carry dates/caps and trace to a numbered source
    in the source map (e.g., the 11-page rule, the 4-submission author cap).
-2. **Derived or secondary facts** — labeled as such (e.g., "32nd edition" is
-   arithmetic from the ACM DL's 31st-edition title, not a fetched ordinal).
-3. **Unverifiable-at-check-time items** — marked 待核实 and phrased as questions
+2. **Derived or secondary facts** — labeled as such (e.g., acceptance
+   counts read from ACM DL text shown in search results).
+3. **Items not published at check time** — listed in the source map to recheck each cycle
    (e.g., the exact camera-ready date, registration fees, the ASPLOS 2028 calendar).
 
 If any skill states class-2 or class-3 material as class 1, treat it as a bug and
@@ -159,8 +159,8 @@ fix it against the live official pages.
 - Every date and cap above is a **2027-cycle snapshot**. The deadline structure
   itself changed between 2025 and 2026 (three rounds → two); assume nothing for
   2028 without reopening `asplos-conference.org`.
-- Items not verifiable live on 2026-12-27 are listed in the source map's 待核实
-  sections — notably the ASPLOS 2028 calendar, the exact 2027 camera-ready date, and
+- Items not yet published on 2026-12-27 are listed in the source map's "Still
+  cycle-volatile" section — notably the ASPLOS 2028 calendar, the exact 2027 camera-ready date, and
   registration fees. Do not state these as facts until confirmed.
 - Program leadership rotates per edition; there is no standing editor-in-chief and
   no policy memory to appeal to across years.

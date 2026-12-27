@@ -7,7 +7,7 @@ description: Use when building an OOPSLA related-work section — positioning ag
 
 OOPSLA sits inside a family that shares authors and reviewers: POPL, PLDI,
 ICFP publish in the same PACMPL journal, ECOOP is the adjacent European OO
-venue, Onward! shares the SPLASH building, and ICSE/FSE/ISSTA overlap on
+venue, Onward! ran at SPLASH through 2026 (no 2027 track is listed), and ICSE/FSE/ISSTA overlap on
 empirical software questions — ISSTA was literally co-located with SPLASH
 2026. The related-work section is therefore written for people who may have
 *authored* the cited lines, and who will meet your paper again if a revision
@@ -74,14 +74,14 @@ committee likely knows both papers.
 - Onward! papers are citable idea-stage precedents: acknowledging one
   costs nothing and omitting one your reviewer wrote costs a lot.
 - Keep a claims-to-prior-work matrix in the repo; regenerate it at each
-  round, because seven months pass between rounds and the family publishes
+  round, because about six months pass between rounds and the family publishes
   continuously.
 
 ## Output format
 
 ```text
 [Attribution audit] entries checked on dblp/DL: n/n, errors: <list>
-[Citation form] PACMPL journal form used for post-2017 OOPSLA: yes/no
+[Citation form] PACMPL journal form used for OOPSLA 2017 onward: yes/no
 [Delta coverage] cited lines with explicit deltas: n/m + worst offenders
 [Family sweep] OOPSLA/POPL/PLDI/ICFP/ECOOP/SE volumes covered
 [Concurrent work] same-volume-round items flagged and handled

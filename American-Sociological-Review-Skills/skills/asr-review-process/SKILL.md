@@ -24,7 +24,8 @@ experts who may not share its method.
    be declined without full external review. Make broad significance obvious early.
 3. **External review.** Expert reviewers — often spanning methods — assess significance, theory,
    design rigor, and the evidence-to-claim link.
-4. **Decisions.** Reject, revise and resubmit, or (rarely on first round) accept. R&R is the normal
+4. **Decisions.** Reject, revise and resubmit, or (rarely on first round) accept: of the 294 new
+   submissions sent to review in 2025, 52 received an R&R, and the only one accepted outright was the ASA presidential address (editors' 2025 report). R&R is the normal
    path to publication for promising papers; expect substantial revision.
 5. **Ethics.** Submitting elsewhere while under ASR review is **unethical**; previously published
    findings must be disclosed.
@@ -47,8 +48,8 @@ experts who may not share its method.
 
 ## Stage-by-stage failure points
 
-ASR's masked process has predictable choke points, and as the ASA flagship its editors decline at the
-screening gate more readily than specialty journals do.
+ASR's masked process has predictable choke points. The editors say that they weigh quality of methods,
+general sociological appeal, and breadth when deciding whether to send a paper out.
 
 | Stage | What stops a paper here | Pre-empt by |
 |-------|--------------------------|--------------|

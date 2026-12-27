@@ -27,8 +27,8 @@ Braiding matters more than coverage: a paragraph per literature, each ending in 
 
 CSCW's publication record has a seam in it, and sloppy citations tear on the seam:
 
-- **Before 2017:** conference proceedings papers — "In Proceedings of CSCW '96."
-- **2017 onward:** journal articles — "Proc. ACM Hum.-Comput. Interact., Vol. 1,
+- **Through CSCW 2017 (February 2017):** conference proceedings papers — "In Proceedings of CSCW '96."
+- **December 2017 onward:** journal articles — "Proc. ACM Hum.-Comput. Interact., Vol. 1,
   No. CSCW, Article 31." There is no "Proceedings of CSCW 2019" for papers; a
   bibliography entry claiming one signals the authors have not read carefully.
 - Verify each CSCW citation on dblp (`conf/cscw` stream) or the ACM DL PACMHCI
@@ -70,7 +70,7 @@ work is on arXiv or a personal site, do not link it in a way that resolves ident
 [Recency]    Newest CSCW/PACMHCI citation: <year>; search-close date stated? y/n
 [Neighbors]  CHI/ICWSM/GROUP/DIS citations each given a boundary-marking job? y/n
 [Sources]    Primary-text citation for each imported theory? y/n
-[Era check]  All post-2017 CSCW refs cite PACMHCI vol/issue/article? y/n
+[Era check]  All CSCW refs from Dec 2017 on cite PACMHCI vol/issue/article? y/n
 [Anonymity]  Self-citations third-person, load-bearing count ≤ 2? y/n
 ```
 

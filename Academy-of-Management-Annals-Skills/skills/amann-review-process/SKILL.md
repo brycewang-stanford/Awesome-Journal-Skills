@@ -21,20 +21,20 @@ Annals does not accept full reviews cold. Intake is a **gated, two-step process*
 | **1. Proposal** | Submit a ≤5-page proposal (four headings) at a deadline | **Double-blind**, reviewed by the **Associate Editors** | Invitation to develop the full review, or decline |
 | **2. Invited full review** | Develop the ~50-page review with editorial guidance | **Forgoes double-blind**; read by the **Associate Editor and Editor** | Conditional acceptance / revisions / decline |
 
-The consequences are large: most of the *gatekeeping* happens at the lightweight proposal stage, and most of the *development* happens collaboratively with an editor who already endorsed the idea. This is closer to commissioning than to ordinary peer review — you are co-building an invited piece, not throwing a finished manuscript over the wall.
+The consequences are large: most of the *gatekeeping* happens at the lightweight proposal stage, and most of the *development* happens collaboratively with an editor who already endorsed the idea. Annals does not commission articles, though: every review starts from an author proposal, and an accepted proposal does not guarantee publication (Annals FAQ, 2026-12-28).
 
 ## The cadence
 
 - **Deadlines: April 1 and October 1.** Proposals are not reviewed until the deadline passes, so submitting early gains nothing on timing — but submitting late means waiting six months.
 - **Proposal decision: ~6 weeks after the deadline.**
 - **Two issues per year (January and July).** Plan the full-review development and revision around this rhythm.
-- **Full-review development is substantial.** Budget months for reading, drafting, and likely multi-round revision with the editor — not a quick turnaround.
+- **Full-review development is substantial.** The first full draft is typically due **3 months** after proposal acceptance (Annals FAQ, 2026-12-28). Budget months for reading, drafting, and likely multi-round revision with the editor — not a quick turnaround.
 
 ## Planning the timeline
 
 1. **Pick the deadline first.** Decide which April 1 / October 1 window the proposal targets, and back-plan the proposal-writing from there.
-2. **Do not over-invest before invitation.** The proposal is the gate; do enough reading to write a credible "Review scope and process" and "New insights," but do not draft the full review before you are invited.
-3. **On invitation, ramp the systematic search** (`amann-literature-synthesis`) — full coverage to saturation is now required.
+2. **Do not over-invest before invitation.** The proposal is the gate; complete the search and first analysis that "Review scope and process" and "New insights" must report (Annals wants "work already completed", 2026-12-28), but do not draft the full review before you are invited.
+3. **On invitation, complete the systematic search** (`amann-literature-synthesis`) — take the coverage behind the proposal to saturation.
 4. **Treat the editor as a partner** through the editor-only full-review stage (`amann-editor-strategy`); expect substantive revision rounds.
 5. **Re-confirm every volatile date and rule** on the official pages before relying on them.
 

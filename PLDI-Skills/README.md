@@ -15,8 +15,8 @@ Official basis re-verified on **2026-12-27** by direct fetch: the PLDI 2027 Call
 (48th edition) with its double-blind FAQ, the PLDI 2027 artifact, committee and HotCRP pages,
 the PLDI 2025/2026 papers tracks, and the SIGPLAN Empirical Evaluation Guidelines. The
 SIGPLAN "PLDI will join PACMPL" announcement and the PACMPL pages on the ACM Digital Library
-were last read on 2026-07-08 (the ACM DL refuses automated fetches); the full trail — including everything still marked
-待核实 — is in [`resources/official-source-map.md`](resources/official-source-map.md).
+were last read on 2026-07-08 (the ACM DL refuses automated fetches); the full trail — including everything PLDI has
+not published yet — is in [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## What makes PLDI structurally unusual
 
@@ -55,7 +55,8 @@ accepted papers may be named Distinguished Papers (PLDI 2025: 6 of 89); the
 2027-conference APC is $500 for ACM/SIG members and $750 for non-members, nothing for authors
 at ACM Open institutions, with waivers described as rare; leadership rotates per edition
 (2027: General Chair Satish Chandra, Program Chair Zhendong Su). No PLDI 2028 page was
-published at the check date — its deadline is 待核实, not "November 2027."
+published at the check date — its deadline is not published (rechecked 2026-12-28), so do not assume
+"November 2027."
 
 ## The twelve skills
 
@@ -111,8 +112,8 @@ After acceptance:
 ## Resources
 
 - [`resources/official-source-map.md`](resources/official-source-map.md) —
-  eighteen dated official sources, the verified-facts list, and the 待核实
-  register.
+  twenty-one dated official sources, the verified-facts list, and the list of
+  items not yet published.
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) — five
   venue-verified exemplars from DART (2005) to a badged PACMPL-era artifact
   paper (2023), plus the misattribution traps (LLVM, CompCert, RustBelt).

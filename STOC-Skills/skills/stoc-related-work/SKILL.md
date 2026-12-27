@@ -65,7 +65,7 @@ years. Norms as practiced:
   recomputed against it, sometimes fatally. Run a fresh arXiv/ECCC sweep the
   week before the deadline, and again before camera-ready.
 - If a collision surfaces mid-review, current practice varies on whether and
-  how to notify the chair; check the cycle's instructions (待核实) rather than
+  how to notify the chair; check the cycle's instructions rather than
   improvising contact with the PC.
 
 ## Self-positioning, named or blind

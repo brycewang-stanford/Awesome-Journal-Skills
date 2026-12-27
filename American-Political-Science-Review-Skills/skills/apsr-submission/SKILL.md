@@ -19,8 +19,9 @@ the official page before relying on them.
 
 - **Owner / publisher:** American Political Science Association (APSA) / Cambridge University Press.
 - **Portal:** **Editorial Manager** (`editorialmanager.com/apsr`).
-- **Review model:** **double-anonymous** — anonymize the manuscript; provide a separate title page.
-- **Tracks:** Regular Article — listed as "Research Articles" on the Cambridge page — (< 11,000 words), Research Note (< 7,000 words — see 待核实 on the exact
+- **Review model:** **double-anonymous** — anonymize the manuscript file; author details go in Editorial Manager
+  (the official pages ask for an anonymous file and mention no separate title page).
+- **Tracks:** Regular Article — listed as "Research Articles" on the Cambridge page — (most expected < 11,000 words; APSR states no strict limit), Research Note (< 7,000 words — see 需复核 on the exact
   cap), Replications and Reappraisals, Syntheses, Registered Reports.
 - **Abstract:** **≤ 150 words.**
 - **Word count:** put it on the **front page**; counts **include tables, figures, and printed
@@ -48,8 +49,8 @@ byline, sweep these known leak points:
   the third person: *"as we demonstrated (Author 2021)"* → *"as Author (2021) demonstrates."* Avoid
   a wall of "Anonymized (2021)" placeholders — a cluster of redactions identifies you almost as
   reliably as a name.
-- **Acknowledgments, grant numbers, IRB protocol numbers** — move to the separate title page; an
-  IRB number is traceable to an institution.
+- **Acknowledgments, grant numbers, IRB protocol numbers** — take out of the manuscript file (funders
+  are declared in the Author Questionnaire); an IRB number is traceable to an institution.
 - **File metadata** — author fields, tracked-changes and comment names, PDF creator strings. Strip
   in the source *and* re-check the compiled PDF.
 - **Links** — replication or preregistration URLs on a named account; use anonymized views until
@@ -66,17 +67,17 @@ few hundred words of headroom — revisions grow papers, and an R&R should not b
 ## Submission-day sequence
 
 1. Freeze the manuscript; run the anonymization sweep above on the frozen file.
-2. Compile two files: anonymized manuscript + separate title page.
+2. Compile the anonymized manuscript file, plus any supplementary appendices.
 3. Log in to Editorial Manager under the corresponding author's **ORCID-linked** account; choose
    the track deliberately (caps and reviewer expectations differ by track).
-4. Enter metadata — title, ≤150-word abstract, keywords — matching the manuscript exactly.
+4. Enter metadata — title, ≤150-word abstract, any keywords it asks for — matching the manuscript exactly.
 5. Proof what the system builds for reviewer view **before approving**: metadata stripped, no
-   title-page bleed-through, exhibits render.
+   author details, exhibits render.
 
 ## Preflight checklist
 
 ### Track & length
-- [ ] Track chosen and its word cap met (Article < 11,000 / Note < 7,000)
+- [ ] Track chosen and its expected length met (Article < 11,000 / Note < 7,000)
 - [ ] Word count on the front page (includes tables/figures/footnotes; excludes refs + appendix)
 - [ ] Abstract ≤ 150 words, states question + approach + finding
 
@@ -85,7 +86,7 @@ few hundred words of headroom — revisions grow papers, and an R&R should not b
 - [ ] No obvious self-references ("as we showed in…"); self-citations neutralized
 - [ ] Identifying **file metadata stripped** (document properties, comments)
 - [ ] Anonymized pre-analysis plan / OSF link if preregistration is referenced
-- [ ] Separate (non-anonymous) title page prepared as a distinct file
+- [ ] Author names, affiliations and funders ready to enter in Editorial Manager, not in the file
 
 ### Format & metadata
 - [ ] Chicago 17th author-date references, full first names; every cited work verifiable

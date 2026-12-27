@@ -1,6 +1,6 @@
 ---
 name: joe-writing-style
-description: Use to make a Journal of Econometrics (JoE) manuscript read in house style — a precise abstract under 250 words, a contribution-first introduction, legible theorem-and-proof exposition, and Elsevier elsarticle/[dataset] reference conventions. Late-stage polish; it does not invent results.
+description: Use to make a Journal of Econometrics (JoE) manuscript read in house style — a precise abstract under 250 words, a contribution-first introduction, legible theorem-and-proof exposition, and Elsevier author-year/[dataset] reference conventions. Late-stage polish; it does not invent results.
 ---
 
 # Writing Style (joe-writing-style)
@@ -10,15 +10,15 @@ description: Use to make a Journal of Econometrics (JoE) manuscript read in hous
 - The abstract exceeds 250 words or buries the methodological contribution
 - The introduction lists what you did but never states the advance plainly
 - Proofs are correct but unreadable — no roadmap, lemmas dumped without motivation
-- References or math formatting do not follow Elsevier/elsarticle conventions
+- References or math formatting are inconsistent across the manuscript
 
 ## JoE house style
 
 The *Journal of Econometrics* publishes mathematically rigorous methodology, and its prose has to make rigor **legible**. Editors screen before assigning a **minimum of two referees**, so the abstract and introduction must land the contribution fast. Key house facts to write to:
 
 - **Abstract ≤ 250 words**, concise and factual; avoid references unless essential, and if used cite author/year in the abstract.
-- **elsarticle** LaTeX document class; **Elsevier** reference style (numbered or author-year, any CSL-compatible manager). Dataset citations tagged **`[dataset]`** with author/title/repository/version/year/persistent ID.
-- Initial submission is a **single PDF** (~40 pages, ≥1.5 spacing, 11pt); write for that length norm rather than a hard word count.
+- **References:** any consistent style at submission; the journal's own style, applied at proof, is author-year (January 2024 Guide). `elsarticle` is a convenient LaTeX class, not a stated requirement. Dataset citations tagged **`[dataset]`** with author/title/repository/version/year/persistent ID.
+- Length: the only official figure is the Editorial Express resubmission form, **PDF**, main text ~40 pages, ≥1.5 spacing, 11pt. ScienceDirect sends new submissions to Editorial Manager and its Guide asks for editable source files; no page limit was found in the Guide text read. Write for the 40-page norm rather than a hard word count.
 
 ## Abstract (≤ 250 words)
 
@@ -47,7 +47,7 @@ The *Journal of Econometrics* publishes mathematically rigorous methodology, and
 - A 300-word abstract, or one that states the model but not the contribution
 - An introduction that is a related-work list with the advance hidden on page 6
 - Proofs with no roadmap; lemmas appearing before the reader knows why
-- Inconsistent or undefined notation; reference style that ignores Elsevier/elsarticle conventions
+- Inconsistent or undefined notation; mixed reference styles
 
 
 ## Style execution pass for Journal of Econometrics
@@ -56,7 +56,7 @@ Use this as a second-pass capability check. First lock the estimand or theorem, 
 
 - **Primary move:** Rewrite the opening and transitions so the venue-level claim, evidence object, and contribution are visible before technical detail.
 - **Decision ledger:** return `claim / evidence / blocker / next edit` rows so the next pass can patch the manuscript directly.
-- **Neighbor test:** compare against Econometric Theory for proof-first work, JBES for applied statistical methods, Quantitative Economics for economics-theory methods; if the neighboring outlet has the stronger audience claim, recommend re-routing before polishing.
+- **Neighbor test:** compare against Econometric Theory for proof-first work, JBES for applied statistical methods, Quantitative Economics for quantitative and computational economics; if the neighboring outlet has the stronger audience claim, recommend re-routing before polishing.
 - **Verification floor:** before submission-ready advice, re-open `resources/official-source-map.md` for volatile rules and name the one unresolved fact that could change the recommendation.
 
 ## Output format
@@ -66,6 +66,6 @@ Use this as a second-pass capability check. First lock the estimand or theorem, 
 【Intro】contribution stated as a property before notation? [Y/N]
 【Proof exposition】intuition + roadmap + labeled assumptions? [Y/N]
 【Notation】defined on first use, consistent throughout? [Y/N]
-【References】Elsevier style + [dataset] tags? [Y/N]
+【References】one consistent style + [dataset] tags? [Y/N]
 【Next step】joe-replication-and-data-policy
 ```

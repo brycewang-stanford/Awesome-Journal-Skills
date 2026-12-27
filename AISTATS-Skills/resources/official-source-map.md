@@ -3,17 +3,17 @@
 Access date: 2026-06-01 (organizers/fee facts re-verified 2026-06-22). AISTATS 2027 call,
 dates, FAQ, rebuttal guidelines, organizing committee and paper pack **re-verified
 2026-11-23** by direct page loads of `virtual.aistats.org` and `aistats.org`; the pack now
-describes AISTATS 2027.
+describes AISTATS 2027. Call, dates, FAQ, journal-to-conference call and paper pack
+**re-verified 2026-12-28**.
 
-**Edition status, checked 2026-11-23.** AISTATS 2027 is published and in review. It is the
+**Edition status, checked 2026-12-28.** AISTATS 2027 is published and in review. It is the
 30th International Conference on Artificial Intelligence and Statistics, held in person in
 Montréal, Canada, May 3–6, 2027 (workshop day May 3), per https://aistats.org/aistats2027/
 and https://virtual.aistats.org/Conferences/2027. Its call
 (https://virtual.aistats.org/Conferences/2027/CallForPapers) closed: abstracts were due
-September 29, 2026 and full papers (with all supplementary material) October 6, 2026. On the
-check date the cycle sits in the rebuttal phase — reviews, the AI review and the preliminary
-meta-review were released November 16, 2026, and the author–reviewer discussion runs
-November 24 – December 3, 2026 (moved from November 23 by a November 20 update). Decisions
+September 29, 2026 and full papers (with all supplementary material) October 6, 2026. Reviews,
+the AI review and the preliminary meta-review were released November 16, 2026, and the
+author–reviewer discussion, now closed, ran November 24 – December 3, 2026 (moved from November 23 by a November 20 update). Decisions
 are due January 20, 2027; the camera-ready deadline is "to be announced". AISTATS 2026
 (29th, Tangier, Morocco, May 2026) is now history; its rules are kept below only as labelled
 history. The rules block at the end of this map is AISTATS 2027's.
@@ -32,7 +32,7 @@ before giving submission-ready advice.
 | # | Source URL | What it verifies | Access date |
 |---|---|---|---|
 | 1 | https://virtual.aistats.org/Conferences/2027/CallForPapers | AISTATS 2027 call: 30th edition, in person in Montreal, May 3–6, 2027; at least one author should register and present (exceptions for travel emergencies/visa issues); deadlines (abstract September 29, 2026; full paper incl. all supplementary material October 6, 2026; reviews + AI review November 16, 2026; decisions January 20, 2027; camera-ready TBA; all 23:59 AoE); no separate supplement deadline; submissions limited to 8 pages excluding references, the AI Use Statement, the reproducibility checklist and appendices, 9 pages at camera-ready; over-length main text desk-rejected; double-blind; mandatory AI Use Statement (desk rejection without it); AI review of every submission; quotas (no author on more than 12 submissions; at most 3 for authors without an ICLR/ICML/NeurIPS/AISTATS paper); authorship frozen at the abstract deadline; reciprocal reviewer nomination per submission; author–year or numeric citations at submission, author–year at camera-ready; hidden-prompt ban; preprint and dual-submission rules; confidential reporting form; separate journal track. | re-verified 2026-11-23 |
-| 2 | https://virtual.aistats.org/Conferences/2027/SubmissionFAQ | Restates the 2027 rules in Q&A form: page limits (eight / nine pages of main text), AI Use Statement placement (immediately before the references) and that it must say so if no AI was used, plus disclosure in the OpenReview form; quotas; reviewer nomination; arXiv allowed in neutral format; dual-submission definitions; poster presentation for all accepted papers; in-person attendance. | re-verified 2026-11-23 |
+| 2 | https://virtual.aistats.org/Conferences/2027/SubmissionFAQ | Restates the 2027 rules in Q&A form: page limits (eight / nine pages of main text), AI Use Statement placement (immediately before the references) and that it must say so if no AI was used, plus disclosure in the OpenReview form (still printed in the FAQ on 2026-12-28, but superseded by the call's update of September 30, 2026: the statement "only needs to be included in the paper, not in the submission form"); quotas; reviewer nomination; arXiv allowed in neutral format; dual-submission definitions; poster presentation for all accepted papers; in-person attendance. | re-verified 2026-12-28 |
 | 3 | https://virtual.aistats.org/Conferences/2027/Dates | 2027 timetable: abstract Sep 29 '26, full paper Oct 06 '26 (AoE), review period Oct 15 – Nov 05 '26, reviews released Nov 16 '26, author–reviewer discussion Nov 24 – Dec 03 '26, decisions Jan 20 '27, journal-to-conference deadline Jan 18 '27; conference Mon May 3 – Thu May 6, 2027. | checked 2026-11-23 |
 | 4 | https://virtual.aistats.org/Conferences/2027/RebuttalGuidelines | 2027 rebuttal rules: each response limited to 5,000 characters, one response per review, plus one 2,500-character answer to the preliminary meta-review (new in 2027); external links not allowed; AI review has five sections and can be replied to; responses become visible to reviewers when the discussion opens (November 24, 2026). | checked 2026-11-23 |
 | 5 | https://virtual.aistats.org/Conferences/2027/Organization | AISTATS 2027 organizing committee: General Chairs Aaditya Ramdas (Stanford University) and Arno Solin (ELLIS Institute Finland / Aalto University); Program Chairs Quentin Berthet (Google DeepMind) and Aymeric Dieuleveut (École polytechnique); roles rotate yearly. | checked 2026-11-23 |
@@ -43,6 +43,8 @@ before giving submission-ready advice.
 | 10 | https://virtual.aistats.org/Conferences/2026/CallForPapers | AISTATS 2026 call (history): Tangier, OpenReview, separate supplement deadline, 8/9-page limits, reproducibility checklist, text-only no-link discussion, in-person attendance. | 2026-06-01 |
 | 11 | https://virtual.aistats.org/Conferences/2026/Organization | AISTATS 2026 organizing committee (history): General Chairs Emtiyaz Khan and Yingzhen Li; Program Chairs Arno Solin and Aaditya Ramdas. | 2026-06-22 |
 | 12 | https://virtual.aistats.org/Conferences/2027/CodeOfConduct | AISTATS 2027 Code of Conduct page (loads; linked from the 2027 navigation). The 2026 page, https://virtual.aistats.org/Conferences/2026/CodeOfConduct, set the earlier conduct expectations. | checked 2026-11-23 |
+| 13 | https://virtual.aistats.org/Conferences/2027/CallForJournalTrack | Journal-to-conference track: eligibility, request form and dates (see below). | checked 2026-12-28 |
+| 14 | https://virtual.aistats.org/Conferences/2027/FlagFAQ | Flagging and desk-rejection FAQ for reviewers and ACs. Generally desk-rejected: page limit exceeded, wrong or modified template, AI Use Statement missing, a major anonymity break (author name or identifying link), wrong or fabricated references. Left to the AC: a borderline AI Use Statement, a minor anonymity slip, low-quality LLM text. Not a desk reject: a misplaced AI Use Statement, a missing reproducibility checklist. The Program Chairs decide. | checked 2026-12-28 |
 
 ## Verified AISTATS 2027 facts used in skills (re-verified 2026-11-23)
 
@@ -120,14 +122,24 @@ before giving submission-ready advice.
   registration fees; at least one author should register and present in person. Accepted
   papers are published open-access in PMLR, which charges no author fee.
 
-## 待核实 / not stated on the official pages as of 2026-11-23
+## Journal-to-conference track (source 13, read 2026-12-28)
 
-- Camera-ready deadline, PMLR forms, and the AISTATS 2027 PMLR volume number ("to be
-  announced").
-- Registration fees and the registration-per-paper rule for 2027 (registration not yet
-  open; the home page says it will be announced).
-- Journal-to-conference track eligibility details beyond the January 18, 2027 deadline.
-- Abstract length limit and supplementary ZIP size cap — not stated in the 2027 call or FAQ.
+- Open to papers published or accepted after January 1, 2025 in one of five journals: Annals of
+  Statistics, Biometrika, JASA, JMLR or JRSS-B. A working journal link is required.
+- Not eligible: an extension of a conference paper by the same authors, a paper already presented
+  at an AISTATS journal track, or one presented or scheduled at a sister track (NeurIPS, ICLR, ICML).
+- Request by the Google form on the page by **January 18, 2027 AoE** (firm); decisions by January 24,
+  2027. There is no extra peer review, and accepted papers are presented as posters. If requests exceed
+  the venue capacity, the chairs prioritize early-career authors, promote diversity, and prefer
+  researchers without a paper accepted at AISTATS 2027.
+
+## Not stated or not yet published (read 2026-12-28; recheck each cycle)
+
+- **Camera-ready deadline:** still "To be announced" in the call and FAQ. PMLR forms and the volume
+  number are not published.
+- **Registration:** not open; no fees or registration-per-paper rule are posted.
+- **Abstract length and supplement size cap:** the call, FAQ, Dates page and paper pack state neither.
+  The sample paper says only that the abstract must be one paragraph.
 
 ## Still cycle-volatile
 
@@ -144,7 +156,7 @@ python3 tools/venue_rules.py --check fails if the two disagree.
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "AISTATS",
-  "verified": "2026-11-23",
+  "verified": "2026-12-28",
   "rules": {
     "main_text_pages_max": {"value": 8, "source": "https://virtual.aistats.org/Conferences/2027/CallForPapers", "note": "AISTATS 2027; 9 pages at camera-ready; over-length main text is desk-rejected"},
     "page_limit_includes_references": {"value": false, "source": "https://virtual.aistats.org/Conferences/2027/CallForPapers", "note": "references, AI Use Statement, reproducibility checklist and appendices are not counted"},
@@ -156,8 +168,8 @@ python3 tools/venue_rules.py --check fails if the two disagree.
     "supplement_policy": {"value": "due with the full paper (no separate deadline); appended to the main PDF or uploaded as one PDF or one ZIP; must be anonymized", "source": "https://virtual.aistats.org/Conferences/2027/CallForPapers"},
     "preprint_policy": {"value": "arXiv/tech reports allowed and not prior publication; use a neutral non-AISTATS format and do not identify the preprint as an AISTATS submission during review", "source": "https://virtual.aistats.org/Conferences/2027/CallForPapers"},
     "llm_policy": {"value": "generative AI allowed with full author responsibility and a mandatory AI Use Statement; LLMs cannot be authors; hidden prompts are misconduct; every submission also receives an AI factual-correctness review", "source": "https://virtual.aistats.org/Conferences/2027/CallForPapers"},
-    "submission_fee": {"value": null, "note": "not stated on the official pages as of 2026-11-23"},
-    "abstract_words_max": {"value": null, "note": "not stated on the official pages as of 2026-11-23"}
+    "submission_fee": {"value": null, "note": "not stated on the official pages as of 2026-12-28"},
+    "abstract_words_max": {"value": null, "note": "not stated on the official pages as of 2026-12-28"}
   }
 }
 ```

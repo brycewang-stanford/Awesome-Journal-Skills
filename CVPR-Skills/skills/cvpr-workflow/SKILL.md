@@ -12,22 +12,22 @@ November 6 / 13 / 20, 2025 to a June 3–7 Denver meeting). This skill turns tha
 project plan with owners, because CVPR deadline weeks are lost to coordination
 failures more often than to science failures.
 
-## Campaign calendar (CVPR 2027 dates, re-verified 2026-11-24)
+## Campaign calendar (CVPR 2027 dates, re-verified 2026-12-27)
 
 | When | Milestone | Owner discipline |
 |---|---|---|
 | T–10 weeks (early Sep) | Freeze scope: claims, benchmarks, baselines | PI + first author sign one paragraph |
 | T–8 weeks | Experiment matrix running; recipe ledger live | Every table row has a config |
 | T–6 weeks | First full draft; flip-test the figures | Co-authors annotate, don't rewrite |
-| T–4 weeks (early Oct) | OpenReview profiles audited for every author | One named owner; new coauthors close the list |
+| T–4 weeks (mid-Oct) | OpenReview profiles audited for every author | One named owner; new coauthors close the list |
 | T–1 week (Nov 10, 2026) | **Paper registered; profiles + enrollment complete; quotas checked** | Desk-reject exposure if missed; author list frozen |
 | Nov 16, 2026 | **Paper (with LLM Usage Statement) submitted** | Freeze 24h early; upload before the panic hour |
 | Nov 23, 2026 | **Supplement uploaded** | Videos/code packaged per `cvpr-supplementary` |
-| Dec 14, 2026 – Jan 8, 2027 | Coauthors deliver their assigned reviews | Late reviews endanger *your* paper |
+| Dec 14, 2026 – Jan 10, 2027 | Coauthors deliver their assigned reviews | Late reviews endanger *your* paper |
 | Jan 25 – Feb 1, 2027 | Reviews land; one-page rebuttal | Pre-book this week; nobody travels |
 | Jan 25 – Feb 5, 2027 | Reviewer responses and AC–reviewer discussion | Resist mailing the AC |
 | Feb 25, 2027 | Decisions (Main or Findings Track) | Both branches pre-planned |
-| Spring (待核实) | Camera-ready + dataset release due | See `cvpr-camera-ready` |
+| Spring (no date on the Dates page, read 2026-12-27) | Camera-ready + dataset release due | See `cvpr-camera-ready` |
 | Jun 20–24, 2027 | Conference (workshops 20–21, main 22–24) | Poster/talk/travel logistics |
 
 ## The two windows people fail to defend
@@ -109,7 +109,7 @@ contact with real teams:
 
 ## Cycle-status note
 
-As of 2026-11-24, the CVPR 2027 call (Seattle, June 20–24, 2027) is published and its
+As of 2026-12-27, the CVPR 2027 call (Seattle, June 20–24, 2027) is published and its
 submission window has closed; the dates above are CVPR 2027's. No later edition is
 announced — for the next cycle, reopen cvpr.thecvf.com the moment your team commits,
 because the deadline chain and requirements (the 2026 Compute Reporting Form, the 2027

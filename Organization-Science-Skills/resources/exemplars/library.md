@@ -20,7 +20,7 @@
 > **Use principle (zero hallucination):** this file gives **design positioning only**. It does not
 > reproduce or invent coefficients, effect sizes, or specific findings — read the original on INFORMS
 > PubsOnLine before citing any number. For *Organization Science*-specific scope, length norms, the
-> mandatory contribution statement, and house style, see [`../official-source-map.md`](../official-source-map.md).
+> cover-letter contribution case, and house style, see [`../official-source-map.md`](../official-source-map.md).
 
 ---
 

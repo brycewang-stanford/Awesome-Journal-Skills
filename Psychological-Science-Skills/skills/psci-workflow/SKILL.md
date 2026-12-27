@@ -23,7 +23,7 @@ handled from the start, then sends the user to the matching skill.
 | Completed empirical study | **Research Article** | main pipeline below; mind the 2,000-word format |
 | Prospective design, no results yet | **Registered Report (Stage 1)** | go to `psci-study-design` + `psci-review-process` early |
 | Stage-1 accepted, now have results | **Registered Report (Stage 2)** | `psci-data-analysis` → `psci-writing-style` |
-| Confirmatory test on existing data | **Registered Report with Existing Data** | `psci-study-design` (declare data provenance) |
+| Confirmatory test on existing data you have **not yet accessed** | **Registered Report with Existing Data** | `psci-study-design` (state the bias-control level) |
 | Short critique/reply to a published paper | **Commentary / Reply** (≤ 1,000 words) | `psci-literature-positioning` |
 
 > Short Reports and standalone Preregistered Direct Replications are **no longer accepted** — fit your
@@ -66,8 +66,8 @@ Route:   data-analysis (effect sizes + CIs + disclosure)
          → writing-style (fit Intro+Discussion ≤ 2,000)
          → open-science-and-transparency (DOIs + Transparency Statement)
          → submission (preflight) ; on R&R → rebuttal.
-Flag:    Transparency Statement must sit between Intro and Methods (submission guidelines, 2026-11-24)
-         current placement against the journal's submission guidelines.
+Flag:    Transparency Statement must sit between Intro and Methods (read 2026-11-24);
+         verify the current placement against the journal's submission guidelines.
 ```
 
 ## Stage-triage table (symptom → skill)
@@ -91,7 +91,7 @@ Flag:    Transparency Statement must sit between Intro and Methods (submission g
 ## Anti-patterns
 
 - Writing long, then trying to cut to 2,000 words — design for the format from the start
-- Treating open data/materials as optional (they are required; exemptions are case-by-case and graded)
+- Treating open data/materials as optional (they are required; exemptions are case-by-case and must be justified)
 - Forgetting the Research Transparency Statement (it sits between Intro and Methods)
 - Choosing a Registered Report after results exist
 

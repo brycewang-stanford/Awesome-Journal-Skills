@@ -1,6 +1,6 @@
 ---
 name: corl-author-response
-description: Use when drafting the CoRL rebuttal — a single-page PDF due days after reviews are released, aimed at reviewers, the Area Chair, and the discussion window that follows. Covers triage against the first-round gate, one-page layout economy, presenting new numbers compactly, and tone for an exchange that becomes public on acceptance.
+description: Use when drafting the CoRL rebuttal — a single-page PDF due days after reviews are released, aimed at reviewers, the Area Chair, and the reviewer–AC discussion that follows. Covers triage against the first-round gate, one-page layout economy, presenting new numbers compactly, and tone for an exchange that becomes public on acceptance.
 ---
 
 # CoRL Author Response
@@ -8,10 +8,11 @@ description: Use when drafting the CoRL rebuttal — a single-page PDF due days 
 CoRL's rebuttal is a **one-page PDF**, not a text box — a format that rewards
 preparation and layout discipline over volume. In the 2026 cycle it was due
 August 11, 11:59 PM AoE, with reviewer–AC discussion following August 12–19
-(corl.org rebuttal instructions, read 2026-07-08, re-verified 2026-11-24). Reviews
+(corl.org rebuttal instructions, read 2026-07-08, re-verified 2026-12-28). Reviews
 were released August 4, so the window was one week; in 2026 the rebuttal had to use
 the official one-page template — references included, font and spacing untouched,
-or it is desk-rejected — with no external links and no per-reviewer replies; the winning move is to have
+or it is desk-rejected — with no external links; authors cannot reply to individual reviewers on OpenReview or
+update the paper; the winning move is to have
 experiments and a compiled skeleton ready before reviews exist (see
 `corl-workflow`).
 
@@ -26,12 +27,14 @@ optimism, and target the specific objections that keep others below threshold.
 ## The one-page economy
 
 A page holds roughly 700–900 words in the template's footprint, less once you add
-a results table. Spend it by expected score movement:
+a results table. The stated purpose of the 2026 rebuttal is to correct factual inaccuracies
+and give clarifications or details the reviewers specifically requested, so tie every new
+number to a request. Spend the page by expected score movement:
 
 | Budget slice | Content | Why it earns its space |
 |---|---|---|
 | ~15% | Header: thanks (one line) + a 2–3 line summary of what the rebuttal adds | ACs skim this first; make the additions enumerable |
-| ~50% | The 2–3 concerns the AC flagged or multiple reviewers share | Core-concern focus is what the official instructions ask for |
+| ~50% | The 2–3 concerns the AC flagged or multiple reviewers share | Core-concern focus is what the 2026 reviewer instructions expect of the page |
 | ~25% | One compact table/figure of **new** numbers (seeds, episodes, baseline) | Evidence moves scores; prose reassurance does not |
 | ~10% | Per-reviewer one-liners for smaller points, keyed as R1/R2/R3 | Shows nothing was ducked |
 
@@ -44,7 +47,7 @@ work as a substitute for a number you could have produced.
 New robot-learning evidence compresses well if you design for it:
 
 ```latex
-% One-page rebuttal skeleton (compile with the venue-permitted format)
+% One-page rebuttal skeleton (paste into the official one-page template)
 \section*{Response to Reviews — Paper \#XXXX}
 We thank the reviewers. This response adds: (i) 5-seed results on all
 tasks (R1, R3), (ii) a real-robot spot-check of the sim claim (R2),
@@ -81,18 +84,17 @@ in one table is summarized with its single headline number.
 - **"Limitations section too thin"** — treat as a gift: list the 2–3 items you
   will add; this section is mandatory at CoRL and reviewers audit it.
 - **Factual misreading** — quote the paper's line number, correct once, stay
-  flat in tone; flag persistently wrong low-confidence reviews to the AC via a
-  confidential comment, not in the shared page.
+  flat in tone; the 2026 pages describe no confidential author channel to the AC, so
+  the page itself must let the AC check the correction.
 
 ## During the discussion window (Aug 12–19 pattern)
 
-- Reviewers are asked to remain responsive and to update scores when the rebuttal
-  warrants it — so check OpenReview daily; a reviewer follow-up unanswered for
-  three days reads as concession.
-- Keep any follow-up replies to a few sentences anchored to the rebuttal PDF
-  ("see Table 1 of our response, row 2").
+- The window is **reviewer–AC only**. The one page is your last word before the
+  decision, so do not save a point for a follow-up.
+- Reviewers must fill a post-rebuttal box: confirm they read the page, say whether it
+  changed their view, and update the score if so. Write points they can quote there.
 - The AC and SAC will carry your case into decision meetings you cannot attend;
-  a final short summary comment ("changes we commit to in revision: …") gives
+  one closing line on the page ("changes we commit to in revision: …") gives
   them a clean artifact to quote.
 
 ## Tone: you are writing for the public record
@@ -106,13 +108,13 @@ improvements ("we agree, and the revision will…") age well in public.
 
 ```text
 [ ] At least one gate-passing score exists (else: resubmission branch)
-[ ] Page compiles to exactly 1 page, venue-permitted format
+[ ] Page fits 1 page in the official template, references included
 [ ] AC-flagged / shared concerns get the majority of the space
 [ ] Every new number carries seeds x episodes provenance
 [ ] Every commitment names its revision location
 [ ] Anonymity preserved (no identity, no identifying links)
-[ ] Submitted well before Aug 11 23:59 AoE; calendar alert for the
-    Aug 12-19 discussion window
+[ ] Submitted well before Aug 11 23:59 AoE; nothing held back for the
+    Aug 12-19 discussion (reviewers and AC only)
 ```
 
 Rebuttal format, deadlines, and the gate rule are re-set annually — reconfirm at

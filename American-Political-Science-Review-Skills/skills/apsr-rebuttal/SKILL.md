@@ -1,13 +1,13 @@
 ---
 name: apsr-rebuttal
-description: Use when writing the response to an American Political Science Review (APSR) revise-and-resubmit. APSR reserves R&R for papers close to publishable, and decisions weigh strong support from all or nearly all reviewers, so the response must convert each reviewer without alienating the editor. Structures the response letter; it does not fabricate new results.
+description: Use when writing the response to an American Political Science Review (APSR) revise-and-resubmit. An APSR R&R signals a paper close to publishable, and the editor weighs every reviewer, so the response must convert each reviewer without alienating the editor. Structures the response letter; it does not fabricate new results.
 ---
 
 # R&R Rebuttal (apsr-rebuttal)
 
-An APSR **R&R is a strong signal** — it is "reserved for papers very close to publishable quality."
-But publication generally needs **strong support from all or nearly all reviewers**, and the call is
-the **editor's discretion**. So the response letter must move *every* reviewer toward yes while
+An APSR **R&R is a strong signal** — APSA's former policy text called it "reserved for papers very close
+to publishable quality" and said publication generally needs **strong support from all or nearly all
+reviewers**, with the call at the **editor's discretion** (not restated on the live pages, 需复核). So the response letter must move *every* reviewer toward yes while
 keeping the editor confident the revision is convergent.
 
 ## When to trigger
@@ -72,7 +72,7 @@ entries with the location of every change so the editor can verify quickly.
 
 ## Triage table for an APSR R&R
 
-At the APSA/Cambridge flagship, publication generally needs near-unanimous reviewer support and the
+At the APSA/Cambridge flagship, publication has generally needed near-unanimous reviewer support and the
 editor adjudicates, so triage each comment by who must be satisfied and what the comment threatens.
 
 | Comment signal | Who owns the call | Default move in the response |

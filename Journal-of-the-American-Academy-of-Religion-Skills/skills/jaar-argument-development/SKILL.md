@@ -39,7 +39,7 @@ it with evidence and method. This skill turns material into a thesis-driven argu
 ## Anti-patterns
 
 - A "topic" or "examination of" framing with no claim
-- Description that never rises to an argument (the #1 JAAR rejection trigger)
+- Description that never rises to an argument (JAAR's guidelines ask for "more analysis and less description")
 - Burying the thesis on page 12; state it early and return to it
 - An argument so tied to the case it teaches the field nothing (reframe via topic-selection)
 - Over-claiming beyond what the sources and method support

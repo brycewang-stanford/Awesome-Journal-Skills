@@ -75,12 +75,12 @@ quietly weakens.
 
 ## Double-blind prose
 
-FOCS has used double-blind review for several cycles (2023–2026 CFPs all
+FOCS has used double-blind review for several cycles (2022–2026 CFPs all
 require it), with the stated purpose of enabling an unbiased first judgment —
 not making authorship undiscoverable. The prose consequences:
 
-- Self-citations in the third person: "Chen et al. showed", never "we
-  previously showed" — even when the antecedent is your own arXiv posting.
+- Self-citations in the third person: "Chen, Liu, and Rao showed", never "we
+  previously showed" (the 2026 CFP asks authors to avoid "et al.") — even when the antecedent is your own arXiv posting.
 - No acknowledgements, grant numbers, or lab-specific phrasing ("our group's
   earlier framework") at submission time.
 - Citing your own public full version is normal in this community; what is

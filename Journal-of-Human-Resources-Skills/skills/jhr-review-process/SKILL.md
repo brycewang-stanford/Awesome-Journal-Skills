@@ -12,7 +12,7 @@ description: Use when you need to understand and plan around the Journal of Huma
 - Understanding why a paper might be desk-rejected without referees
 - Wanting to pre-empt the reconciliation / sensitivity demands referees apply
 
-## How JHR review works (verified 2026-06-01)
+## How JHR review works (re-verified 2026-12-27)
 
 - **Single-anonymous (single-blind):** "Referees are anonymous, but author names are not kept from reviewers." The process is run by the **Editor (Michael Lovenheim, Cornell, since 2026-07-01)**, coeditors, and associate editors, with volunteer expert reviewers.
 - **Fast desk-reject WITHOUT outside review.** Papers a handling editor/coeditor judges unlikely to survive review are **released quickly without being sent to referees**, at the editor's discretion. The **$175 fee does not guarantee outside review** and is **not refunded** for out-of-scope (management/personnel) papers — so the desk screen is the first real hurdle.
@@ -63,7 +63,7 @@ fail, route back to `jhr-contribution-framing` before paying the fee.
 ## Timeline posture
 
 JHR's Authors page now posts first-round turnaround statistics (read
-2026-11-24): average time to decision 30.55 days, median 9 days, acceptance rate
+2026-12-27): average time to decision 30.55 days, median 9 days, acceptance rate
 4%, and "we reject more than half of all manuscripts without sending them to
 outside reviewers". The low median reflects the desk screen; a refereed first
 round takes far longer, so do not promise coauthors a specific month, and

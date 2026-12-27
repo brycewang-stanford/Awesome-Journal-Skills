@@ -50,7 +50,7 @@ Say what the case is a case of, and to which population the claim generalizes (h
 ## Sibling guard (do not mis-target)
 
 - **APSR / AJPS** — general US political-science flagships; CPS wants the *comparative* contribution, not a discipline-wide pitch.
-- **World Politics / International Organization** — IR and IR-adjacent comparative; CPS is domestic-comparative-politics first.
+- **World Politics / International Organization** — WP takes comparative politics and IR, IO takes IR; CPS is comparative politics only.
 - **British Journal of Political Science** — broad UK generalist; CPS is the comparative specialist.
 
 ## Checklist

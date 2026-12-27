@@ -40,8 +40,8 @@ cross-check two independent surfaces before trusting a date.
 
 - Do not project 2027 dates onto any later cycle; SODA deadlines drift within
   early-to-mid July and every other date follows the PC's calendar.
-- Do not assume camera-ready page allowances, SIAM macro names, or proceedings access
-  terms — these arrive with the acceptance email and are marked 待核实 in this pack.
+- Do not carry SODA 2027's final-version rules (no page limit, `siamproceedingsmacros_022425.zip`)
+  over to a later cycle; the chairs reissue them with the acceptance email.
 - Do not treat co-location as policy coupling: ALENEX and SOSA have their own
   deadlines, formats, and review models; only geography is shared.
 - Where surfaces conflict, precedence is: live SIAM cycle page > HotCRP site

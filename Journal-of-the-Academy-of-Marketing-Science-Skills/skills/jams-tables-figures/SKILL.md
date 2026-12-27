@@ -53,7 +53,7 @@ Two exhibits decide whether a JAMS reviewer believes the contingency story and t
 
 ## Title, label, and number discipline
 
-Give every exhibit a **descriptive title** that states what it shows ("Table 3. Structural Model Estimates for the Brand-Equity → Firm-Value Path"), define every variable and abbreviation in the note, state the sample size, and number exhibits in the order they are first cited in the text. Keep one numbering sequence across the main paper, and a separate clearly-prefixed sequence for any online appendix, so a reviewer can always tell which file an exhibit lives in.
+Give every exhibit a **descriptive title** that states what it shows ("Table 3. Structural model estimates for the brand-equity → firm-value path"; the Instructions ask for sentence case), spell out construct names instead of using acronyms (also in the Instructions), define every variable in the note, state the sample size, and number exhibits in the order they are first cited in the text. Keep one numbering sequence across the main paper, and a separate clearly-prefixed sequence for any online appendix, so a reviewer can always tell which file an exhibit lives in.
 
 ## Main text vs. supplementary split
 

@@ -15,7 +15,7 @@ description: Use when assembling the data, code, and verification materials for 
 
 ## EP's data standard: accessible and replicable, verified by the journal
 
-EP's guidance is that **"all empirical, experimental and simulation results should, where possible, be accessible and replicable,"** and this is a **gate before publication, not an encouragement** (检索于 2026-12-27；以官网为准): all accepted papers undergo **fact-checking and replication before publication**; authors of accepted papers are **required** to submit data sets, programs, a full list of data sources and the information needed to replicate; the **journal itself carries out the replication** and publishes the material on its website; and the editors reserve the right to **refuse publication** where materials are withheld without justifiable reason. Build the package as if someone will re-run it, because someone will. The public guidelines do not specify a deposit repository, README format, or embargo rules (待核实 — ask the editorial office).
+EP's guidance is that **"all empirical, experimental and simulation results should, where possible, be accessible and replicable,"** and this is a **gate before publication, not an encouragement** (检索于 2026-12-27；以官网为准): all accepted papers undergo **fact-checking and replication before publication**; authors of accepted papers are **required** to submit data sets, programs, a full list of data sources and the information needed to replicate; the **journal itself carries out the replication** and publishes the material on its website; and the editors reserve the right to **refuse publication** where materials are withheld without justifiable reason. Build the package as if someone will re-run it, because someone will. The public guidelines do not specify a deposit repository, README format, or data-embargo rules ([author guidelines](https://economic-policy.org/author-guidelines/), read 2026-12-27): ask the editorial office.
 
 ## What goes in the package
 
@@ -56,7 +56,7 @@ EP papers often use confidential administrative or central-bank data. When you c
 - [ ] Each dataset formally cited (provider, version, access date)
 - [ ] Exhibit → script → output mapping included
 - [ ] Simulations/bootstraps seeded and the seed reported
-- [ ] Deposit location / README format confirmed against live guidelines (待核实)
+- [ ] Deposit location / README format agreed with the editorial office (the public guidelines state neither, read 2026-12-27)
 
 ## Anti-patterns
 
@@ -76,6 +76,6 @@ EP papers often use confidential administrative or central-bank data. When you c
 【Restricted data plan】synthetic data + access guide + verification path
 【Versions pinned】software + package versions listed? Y/N
 【Exhibit→code map】present? Y/N
-【Deposit spec】confirmed / 待核实
+【Deposit spec】confirmed with the editorial office? [Y/N]
 【Next skill】ecopol-referee-strategy
 ```

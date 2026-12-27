@@ -37,13 +37,14 @@ are RecSys 2026 history. Reopen the call before acting.
 
 The 2027 Main Track takes **long and short papers only**; the 2026 "Past, Present and Future" type
 is not in the 2027 Main Track call. In 2026 RecSys dropped the Late-Breaking Results (LBR) poster
-track and added Research & Practice (R&P) Notes; whether that recurs in 2027 is 待核实.
+track and added Research & Practice (R&P) Notes; no 2027 call for either is published yet
+(checked 2026-12-28).
 
 | Track | Budget (edition) | What belongs here |
 |---|---|---|
 | Main - long paper | 8 pages (2027) | A rounded recommendation contribution with offline (and ideally online) evidence |
 | Main - short paper | 4 pages (2027) | One focused, complete contribution: a novel idea, a targeted finding, or a negative result |
-| Reproducibility | 8 pages + up to 2 reference pages (2026; 2027 not published) | Repeating, refuting, or re-scoping prior results; datasets/frameworks for future reproduction |
+| Reproducibility | 8 pages + up to 2 reference pages (2026; 2027 not published) | Repeating, refuting, or re-scoping prior results |
 | Industry | 4–8 pages, not anonymous (2026; 2027 not published) | Deployed systems, production constraints, live A/B evidence |
 | Resource / Dataset | 4 pages, not anonymous (2026; 2027 not published) | A community dataset or software resource with build methodology |
 | R&P Notes (posters) | 2 pages + 1 (2026; 2027 not published) | Short findings/experiences; replaced LBR in 2026 |
@@ -93,12 +94,12 @@ as if each one will be.
 | Over budget (appendix counted in) | Desk reject | None after the deadline |
 | Template tampering | Desk reject or chair flag | None |
 | Identity leak in PDF, logs, or repository | Desk reject | None |
-| Wrong track's submission form | Desk reject or forced move | Usually none |
+| Wrong track's submission form | Not a listed ground; risks rejection or a forced move | Usually none |
 | Parallel/dual submission | Desk reject at any time | None |
 | Any author-list change (names, order, affiliations) after the abstract deadline | Not allowed; listed desk-reject ground | None after Apr 1, 2027 AoE |
 | Undeclared conflict with a PC or SPC member | Listed desk-reject ground | Before the paper upload |
 | Hallucinated references, invented results, misattributed quotes | Listed desk-reject ground | Before the deadline |
-| No reviewer designated | Requirement unmet (penalty not stated) | Designate or request an exemption by Apr 8, 2027 |
+| No reviewer designated | Not a listed example, but the chairs may desk-reject for violating any requirement in the call | Designate or request an exemption by Apr 8, 2027 |
 | Baselines untuned; random split on session data | Review-stage damage | Only before the deadline |
 
 ## Final-week sequence for an offline-evaluation paper

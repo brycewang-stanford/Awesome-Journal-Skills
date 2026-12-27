@@ -6,8 +6,8 @@ description: Use when running the final pre-submission preflight for the Europea
 # Submission Preflight (eursr-submission)
 
 The last check before submitting through **ScholarOne Manuscripts** (`mc.manuscriptcentral.com/esr`).
-ESR is **double-blind**, so the most common avoidable failure is an under-anonymized manuscript; the
-second is a missing or vague **Data Availability Statement**. Verify volatile specifics (caps, policy
+ESR is **double-blind**, so first rule out an under-anonymized manuscript, then
+a missing or vague **Data Availability Statement**. Verify volatile specifics (caps, policy
 dates, editors, any fees) on the official OUP/ESR page first.
 
 ## When to trigger
@@ -98,7 +98,7 @@ Package: master.R + harmonization + README + seed=2026, deposited on Zenodo (sta
 ```
 
 Caps verified on a recount including endnotes and references, a clean anonymity sweep, and the data
-statement plus package ready — the most common avoidable returns pre-empted before upload.
+statement plus package ready before upload.
 
 ## Editor pushback → ESR-specific fix
 
@@ -111,8 +111,8 @@ statement plus package ready — the most common avoidable returns pre-empted be
 
 ## Calibration anchors
 
-- **Anonymity is the highest-frequency failure.** At a double-blind journal, an under-anonymized file is
-  the most common avoidable cause of a return.
+- **Anonymity comes first.** At a double-blind journal an under-anonymized file is an avoidable return;
+  ESR publishes no figures on how often it happens.
 - **Endnotes and references count.** ESR's target includes them — budget for them early.
 - **The DAS and package are gating, not optional.** A required data statement and (for statistical work)
   a replication package are part of the submission posture; treat volatile dates/figures as provisional

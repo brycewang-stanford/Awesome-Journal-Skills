@@ -15,8 +15,8 @@ description: Use when building the theoretical argument for an Entrepreneurship 
 
 ## ETP's theory bar
 
-ETP wants a **genuine contribution to entrepreneurship theory** — a new construct, a new mechanism, a boundary condition that changes what we predict, or a reconciliation of competing accounts — paired with a **defensible implication for practice**.
-The dual mandate (theory *and* practice, USASBE heritage) is structural, not cosmetic: an elegant model with no practitioner payoff and a useful tip with no theory both fall short.
+ETP wants a **genuine contribution to entrepreneurship theory** — a new construct, a new mechanism, a boundary condition that changes what we predict, or a reconciliation of competing accounts. Pair it with a **defensible implication for practice**.
+The guidelines require only the theory half; this pack recommends both, because a useful tip with no theory falls short and an elegant model reads stronger with a practitioner payoff.
 The mechanism must be **about the entrepreneurial phenomenon itself** — opportunity, judgment under Knightian uncertainty, resource assembly under constraint, the liability of newness, founder identity — not a generic organizational process relabeled.
 
 ## Pick the theory engine (and use it deliberately)
@@ -41,7 +41,7 @@ If you integrate two engines (e.g., effectuation × identity), justify the integ
 
 ## Make the practice contribution a real contribution
 
-The "implications for practice" section should follow *from the mechanism*: if effectuation logic drives the result, the implication is about how founders/investors/educators should treat predictive planning — specific, not "managers should pay attention." A throwaway practice paragraph signals to ETP reviewers that the dual mandate was not taken seriously.
+The "implications for practice" section should follow *from the mechanism*: if effectuation logic drives the result, the implication is about how founders/investors/educators should treat predictive planning — specific, not "managers should pay attention." A throwaway practice paragraph weakens the paper; cut it or derive it from the mechanism.
 
 ## Checklist
 

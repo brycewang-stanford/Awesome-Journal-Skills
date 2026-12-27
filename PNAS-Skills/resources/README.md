@@ -13,15 +13,13 @@ The venue-specific value lives in the two house-style pieces and the verified ex
 
 | Resource | Use it to... |
 | --- | --- |
-| [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | See a before→after rewrite of the two PNAS front-matter artifacts — the mandatory **≤120-word Significance Statement** *and* the ~250-word **abstract** — kept genuinely distinct, in PNAS house style. Illustrative **fictional** paper; no invented policy. |
+| [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | See a before→after rewrite of the two PNAS front-matter artifacts — the mandatory **≤120-word Significance Statement** *and* the ≤250-word **abstract** — kept genuinely distinct, in PNAS house style. Illustrative **fictional** paper; no invented policy. |
 | [`exemplars/library.md`](exemplars/library.md) | Benchmark against **real, web-verified PNAS papers** (every one a `10.1073/pnas…` DOI) organized by field × method across all three divisions. Design/significance positioning only — no fabricated numbers. Includes a sibling-confusion guard (PNAS ≠ *Science* / *Nature* / *Cell* / *PLOS ONE* / *Nature Communications*). |
-| [`external_tools.md`](external_tools.md) | **The authoritative pack source map:** PNAS-specific deposition repositories, the Significance-Statement / Classification / in-text-Methods rules, submission tracks (Direct vs Contributed), reporting standards, and official PNAS author-center pages. |
+| [`external_tools.md`](external_tools.md) | PNAS-specific deposition repositories, the Significance-Statement / Classification / in-text-Methods rules, submission tracks (Direct vs Contributed), reporting standards, and official PNAS author-center pages. |
 
-> **On `official-source-map.md`:** the QJE pack keeps its venue policy in a file named
-> `official-source-map.md`; in this pack the equivalent authoritative source-of-record is
-> [`external_tools.md`](external_tools.md) (PNAS deposition policy, Significance Statement, Classification,
-> tracks, and official URLs). There is no separate `official-source-map.md` in PNAS-Skills — use
-> `external_tools.md`.
+> **On [`official-source-map.md`](official-source-map.md):** this is the dated source of record for venue
+> facts (limits, charges, review model, tracks, AI and data policy, official URLs). Where another file
+> disagrees with it, the map wins.
 
 ## No econometric / code kit (deliberate)
 
@@ -40,8 +38,8 @@ domain-specific tools) and the data/code-deposition repositories PNAS requires a
    [`../skills/pnas-significance`](../skills/pnas-significance/SKILL.md), then the abstract with
    [`../skills/pnas-abstract`](../skills/pnas-abstract/SKILL.md) — model both on
    [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md), keeping the two distinct.
-3. **Structure the main text** (Significance → Abstract → Intro → Results → Discussion → in-text Materials
+3. **Structure the main text** (Abstract → Significance → Intro → Results → Discussion → in-text Materials
    and Methods → refs) with [`../skills/pnas-writing`](../skills/pnas-writing/SKILL.md).
 4. **Benchmark** your field × method against verified PNAS papers in
    [`exemplars/library.md`](exemplars/library.md); confirm deposition and submission policy in
-   [`external_tools.md`](external_tools.md).
+   [`official-source-map.md`](official-source-map.md).

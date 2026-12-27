@@ -1,7 +1,7 @@
 # HLR Official Source Map
 
 Primary source map for Harvard Law Review (HLR)-specific facts encoded in this
-pack. Submission rules, organization page and board list **re-verified 2026-12-27**.
+pack. Submission rules, organization page and board list **re-verified 2026-12-27**; the archived submissions page was re-read for the fee question on **2026-12-28**.
 
 **How the pages were read on 2026-12-27.** harvardlawreview.org refuses automated reads (HTTP 403,
 Cloudflare block page), so the live site was not opened. The pages were read from Internet Archive
@@ -47,7 +47,7 @@ re-read keep their earlier dates.
 - **Source attribution:** HLR requires quotation marks for non-trivial reused exact language and citations for paraphrased ideas, including the author's prior work. (#2)
 - **Bluebook role:** Harvard Law Review editors compile The Bluebook with editors of Columbia Law Review, University of Pennsylvania Law Review, and The Yale Law Journal. (#3, #4)
 - **Leadership (student President, rotates annually; re-verified 2026-12-27):** HLR is led by an annually-elected **student President** (the law-review analogue of an editor-in-chief), not a faculty editor. The **Volume 140 (2026–2027)** President, **Alexander "Alex" Zhao ('27)**, was elected in February 2026 and now leads the **current masthead** as of the 2026–2027 academic year, succeeding G. Terrell Seabrooks ('26) who led Volume 139 (2025–2026). Confirmed via the HLS announcement (re-read 2026-12-27); the archived board page lists Zhao among the Volume 140 editors without officer titles. The masthead turns over every volume — **re-check the live masthead** before naming anyone in a cover letter. (#6, #7)
-- **Fees: none mentioned, not expressly excluded.** The submissions page says nothing about a submission fee or an APC. An earlier version of this map stated "no submission fee / no APC" as a verified fact; no HLR page read says so, so treat it as likely but unconfirmed (**待核实** in the portal). Scholastica/ExpressO fees belong to the *peer-journal* market. (#2)
+- **Fees: not stated.** The submissions page (archive capture of 2026-11-26, read 2026-12-28) mentions neither a submission fee nor an APC, and does not say there is none. An earlier version of this map stated "no submission fee / no APC" as a verified fact; no HLR page read says so. Scholastica/ExpressO fees belong to the *peer-journal* market. (#2)
 - **Not stated on the submissions page:** whether an abstract, cover letter or CV is needed (the form was not opened), or any preprint/SSRN policy. (#2)
 
 ## Bounded live-check rules
@@ -74,8 +74,8 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     "portal": {"value": "HLR's own electronic submission system (via the submissions page), or mail to the Articles Office", "source": "https://harvardlawreview.org/homepage/submissions/"},
     "file_format": {"value": "Microsoft Word encouraged", "source": "https://harvardlawreview.org/homepage/submissions/"},
     "llm_policy": {"value": "no disclosure for search-style background research or copy-editing; any AI-drafted text must be disclosed at submission in a separate document; authors solely responsible for accuracy", "source": "https://harvardlawreview.org/homepage/submissions/"},
-    "submission_fee": {"value": null, "note": "looked for on 2026-12-27: the submissions page mentions no fee but does not say there is none; the submission form was not opened"},
-    "apc": {"value": null, "note": "looked for on 2026-12-27: not mentioned on the submissions page"},
+    "submission_fee": {"value": null, "note": "looked for on 2026-12-28: the submissions page mentions no fee but does not say there is none; the submission form was not opened"},
+    "apc": {"value": null, "note": "looked for on 2026-12-28: not mentioned on the submissions page"},
     "abstract_words_max": {"value": null, "note": "looked for on 2026-12-27: the submissions page states no abstract requirement or limit; the submission form was not opened"},
     "preprint_policy": {"value": null, "note": "looked for on 2026-12-27: not stated on the submissions page"}
   }

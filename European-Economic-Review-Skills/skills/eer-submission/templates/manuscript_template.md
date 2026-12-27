@@ -1,4 +1,4 @@
-# EER Manuscript Skeleton (Elsevier economics house style)
+# EER Manuscript Skeleton
 
 A neutral starting skeleton for a *European Economic Review* (EER) submission.
 Adapt freely; re-confirm volatile specifics (abstract limit, reference style,
@@ -15,13 +15,13 @@ empirical, quantitative, and theory papers alike.
 - **Funding** statement
 - **Acknowledgments** (optional)
 
-## Research highlights
-- 3–5 short bullets, each a concrete finding (not a topic)
+## Research highlights (encouraged; separate file)
+- 3–5 bullets of at most 85 characters, each a concrete finding (not a topic)
 - Example shape: "A 10% input-cost shock raises retail prices 6.2% (s.e. 0.7)."
 
 ## Abstract
 - Concise and **result-forward**: state the headline finding, not just the method
-- (Re-confirm any word limit — 检索于 2026-06)
+- No more than 250 words (guide for authors, checked 2026-12-27)
 
 ## Keywords and JEL codes
 - Keywords: 1–7 (guide for authors), cross-field where the result travels
@@ -59,4 +59,4 @@ empirical, quantitative, and theory papers alike.
 - Proofs, additional robustness, extra exhibits; the main paper remains self-contained
 
 ## Declarations
-- Declaration of interest; funding; data and code availability statement (mandatory replication policy); CRediT author roles; AI-use disclosure (AI not an author)
+- Declaration of interest; funding; data and code availability statement (mandatory replication policy); author roles (CRediT) if the portal asks; AI-use disclosure (AI not an author)

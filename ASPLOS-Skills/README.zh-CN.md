@@ -10,9 +10,9 @@ architecture-PL-OS 交叉点上、用 simulator / FPGA / 真实硅片构建硬�
 
 官方依据复核日期：**2026-12-27**，直接读取线上页面：ASPLOS 2027 Call for Papers、
 委员会页、两个 HotCRP 站点、artifact evaluation 各页，以及 ASPLOS 2025、2026 的
-征稿。ACM DL 上第 30/31 届 proceedings 页最近一次核对为 2026-07-08（经搜索渲染，
-ACM DL 拒绝自动读取）。**ASPLOS 2027 的两个投稿关卡都已关闭，ASPLOS 2028 征稿尚未
-发布**，因此本包规则均为 2027 届规则。完整证据链与所有 待核实 条目见
+征稿。ACM DL 上第 31/32 届 proceedings 页于同日经搜索渲染核对（ACM DL 拒绝自动
+读取）。**ASPLOS 2027 的两个投稿关卡都已关闭，ASPLOS 2028 征稿尚未
+发布**，因此本包规则均为 2027 届规则。完整证据链与尚未公布的条目见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## ASPLOS 与相邻会议的关键差异
@@ -62,7 +62,7 @@ ACM DL 拒绝自动读取）。**ASPLOS 2027 的两个投稿关卡都已关闭�
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 官方来源（URL + 逐条访问日期，2026-12-27 复核）、已核验的 2027 周期事实、显式 待核实 清单、机器可读规则块。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 官方来源（URL + 逐条访问日期，2026-12-27 复核）、已核验的 2027 周期事实、每届需复核的事项清单、机器可读规则块。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 官方在线入口，外加上传前的五个作者侧核验流程（几何、引用、匿名、两页、HotCRP 状态）。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 五篇经 Influential Paper Award 验证的 ASPLOS 论文，按贡献"形状"组织，各配自检问题与场馆归属防误配指南。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 一篇虚构 CXL 分层内存论文的摘要+引言改写（before → after），目标是通过两页 rapid review。 |
@@ -134,9 +134,9 @@ ASPLOS-Skills/
 
 1. **已核验的 2027 周期事实**——带日期/上限，可追溯到 source map 的编号来源
    （如 11 页规则、每位作者 4 篇上限）。
-2. **推导或二手事实**——明确标注（如"第 32 届"系由 ACM DL 第 31 届标题推算，
-   非官方抓取的届数）。
-3. **核验时不可得的条目**——标 待核实 并写成待解决的问题（如 camera-ready
+2. **推导或二手事实**——明确标注（如录用数，读自搜索结果中显示的 ACM DL
+   文字）。
+3. **核验时尚未公布的条目**——列在 source map 中，每届复核（如 camera-ready
    确切日期、注册费、ASPLOS 2028 日历）。
 
 若发现任何 skill 把第 2、3 类内容写成第 1 类，请视为 bug 并对照官方页面修正。
@@ -146,7 +146,7 @@ ASPLOS-Skills/
 - 上文所有日期与上限均为 **2027 周期快照**。deadline 结构本身在 2025 与 2026
   之间已经变过一次（三轮 → 两轮）；不重开 `asplos-conference.org` 就不要对
   2028 做任何假设。
-- 2026-12-27 仍无法在线核验的条目集中列在 source map 的 待核实 小节——尤其是
+- 2026-12-27 尚未公布的条目集中列在 source map 的 "Still cycle-volatile" 小节——尤其是
   ASPLOS 2028 日历、2027 届 camera-ready 确切日期与注册费。确认前不得当作事实陈述。
 - 程序委员会领导层每届轮换；不存在常设主编，也没有跨年度可援引的政策记忆。
 - 新增范例论文时，遵循

@@ -10,8 +10,8 @@
 >
 > **Use principle (zero hallucination):** this file gives **design positioning only**. It does not
 > reproduce or invent regression coefficients or specific findings — read the original on Oxford
-> Academic / the authors' pages before citing any number. For RFS-specific policy, scope, and a
-> "do-not-misattribute" list, see [`../official-source-map.md`](../official-source-map.md).
+> Academic / the authors' pages before citing any number. For RFS-specific policy and scope, see
+> [`../official-source-map.md`](../official-source-map.md); the "do-not-attribute" list is at the bottom of this file.
 
 ---
 

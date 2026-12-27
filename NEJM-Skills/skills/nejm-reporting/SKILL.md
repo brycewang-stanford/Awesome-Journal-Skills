@@ -18,7 +18,7 @@ The [EQUATOR Network](https://www.equator-network.org/) indexes reporting guidel
 
 | Study type                              | Guideline | Required artifact(s)                                   |
 |-----------------------------------------|-----------|--------------------------------------------------------|
-| Randomized controlled trial             | **CONSORT** | 25-item checklist **+ participant flow diagram**      |
+| Randomized controlled trial             | **CONSORT** | 30-item checklist (CONSORT 2025) **+ participant flow diagram**      |
 | Observational (cohort/case-control/XS)  | **STROBE**  | 22-item checklist (often a flow/eligibility diagram)  |
 | Systematic review / meta-analysis       | **PRISMA**  | checklist **+ study-selection flow diagram**          |
 | Trial protocol                          | **SPIRIT**  | protocol-reporting checklist                          |
@@ -55,8 +55,8 @@ Treat the completed checklist as a living index, not a one-time export:
 
 ### Worked micro-example — one checklist row (before → after)
 
-- Before (too thin): `Item 8a — Sequence generation: "Methods"`
-- After: `Item 8a — Sequence generation: p. 6, lines 112–115 — "randomization was performed centrally in permuted blocks, stratified by site"`
+- Before (too thin): `Items 17a–17b — Sequence generation: "Methods"`
+- After: `Items 17a–17b — Sequence generation: p. 6, lines 112–115 — "randomization was performed centrally in permuted blocks, stratified by site"`
 
 ## Reconciliation arithmetic (do it on paper)
 

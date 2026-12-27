@@ -45,7 +45,7 @@ against the current **Manuscript Submission Guidelines** on ASQ's official page 
 
 ## 6. References
 
-- [ ] ASQ/SAGE reference style (author–date in text; full list)
+- [ ] APA style for in-text citations and the reference list (ASQ's style since January 2025)
 - [ ] Every in-text citation in the list and vice versa
 - [ ] Recent and canonical organization-theory works both engaged
 - [ ] No unresolved "in press"; DOIs/pages complete
@@ -62,9 +62,9 @@ against the current **Manuscript Submission Guidelines** on ASQ's official page 
 
 - [ ] Manuscript type selected (article vs. book review)
 - [ ] Title page uploaded as a separate file
-- [ ] Cover letter states puzzle, contribution, and ASQ fit
+- [ ] Cover letter does not summarize the paper; it lists people who have seen it, conflicts, anything affecting blind review, and any data overlap
 - [ ] Keywords/categories selected accurately
-- [ ] Suggested/opposed reviewers handled per system prompts
+- [ ] Suggested reviewers, if any, named in the cover letter (the ScholarOne form no longer takes them)
 - [ ] Declarations completed (originality, conflicts, data/ethics as applicable)
 - [ ] Confirmed not under review elsewhere
-- [ ] Online supplement/appendix uploaded if used
+- [ ] Online supplement, if used, placed online, anonymized, and linked from the manuscript

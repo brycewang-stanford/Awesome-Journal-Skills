@@ -1,6 +1,6 @@
 # External Tools - SIGMOD
 
-Access date: 2026-07-08 (re-checked 2026-11-24)
+Access date: 2026-07-08 (re-checked 2026-11-24; SIGMOD 2028 links 2026-12-28)
 
 Open these before acting on any deadline-sensitive advice. SIGMOD re-declares
 its round calendar, page budget, and platform details every cycle, and the
@@ -11,8 +11,8 @@ browser (or search-engine rendering as a fallback) may be required.
 
 ## Official workflow surfaces
 
-- Current-cycle research CFP: https://2028.sigmod.org/calls_papers_sigmod_research.shtml
-- Current-cycle important dates (full round calendar): https://2028.sigmod.org/calls_papers_important_dates.shtml
+- Current-cycle research CFP: https://2028.sigmod.org/calls/sigmod-research/
+- Current-cycle important dates (full round calendar): https://2028.sigmod.org/calls/dates/
 - PACMMOD author guidelines: https://dl.acm.org/journal/pacmmod/author-guidelines
 - PACMMOD journal home and issue archive: https://dl.acm.org/journal/pacmmod
 - Availability & Reproducibility Initiative: https://reproducibility.sigmod.org/
@@ -35,8 +35,8 @@ browser (or search-engine rendering as a fallback) may be required.
 5. For artifacts, check the ARI edition page for this year's registration
    site, dates, and badge criteria before promising evaluators anything.
 6. For industrial-track plans, confirm the track's CFP exists for the
-   current cycle — as of 2026-11-24 the SIGMOD 2028 industrial call was not yet
-   posted (the 2027 industrial deadline was November 24, 2026; 待核实 for 2028).
+   current cycle — as of 2026-12-28 the SIGMOD 2028 industrial call was not yet
+   posted (the 2027 industrial deadline was November 24, 2026).
 
 ## Do not infer
 

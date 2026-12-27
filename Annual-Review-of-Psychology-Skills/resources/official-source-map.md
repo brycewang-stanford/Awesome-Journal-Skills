@@ -56,7 +56,7 @@ an author", was missing. (6) The impact factor of about 29.4 is out of date; the
 | Editorial model | Editorial Committee **invites** authors; the invitation is not transferable; **unsolicited articles not considered** | Editorial policies; unsolicited-author page |
 | Proposals | Considered at the Committee's annual meeting. E-mail with the journal named in the subject line; proposed title, authors, CV links, an abstract of about 150 words, why the topic needs a review; no attachments. *Psychology* is not among the journals that refuse proposals | Unsolicited-author page |
 | Clock after a proposal | Up to nearly a year for feedback; due date generally 9 to 12 months after acceptance; publication about 10 months later (accepted 2027, usually the 2029 volume) | Unsolicited-author page |
-| Review | One or more Committee members and/or an external reviewer; rejection or deferral to the next volume is possible | Editorial policies |
+| Review | One or more Committee members and/or an external reviewer; rejection or deferral to the next volume is possible. The policies treat all communication as confidential but **do not state whether reviewers are named to authors** or any blinding (read 2026-12-27) | Editorial policies |
 | Length | Assigned in the **invitation letter**, figures and tables included; no journal-wide limit | Handbook |
 | Abstract | Maximum **150** words | Handbook; checklist |
 | Keywords | As many as **6** | Handbook; checklist |
@@ -87,9 +87,11 @@ an author", was missing. (6) The impact factor of about 29.4 is out of date; the
 - **Co-editor (待核实):** a 2026-06-22 check recorded **Daniel L. Schacter** as co-editor with Fiske for Volume 77
   (2026), and that volume's Introduction is signed by both (https://doi.org/10.1146/annurev-psych-100125-025051,
   authors confirmed in Crossref). The Our Team page lists only Fiske, as "Editor", and the committee page was not
-  readable, so his title is unconfirmed. Check
-  the volume masthead before naming a co-editor.
-- Full Committee composition, and whether reviewers' names are shown to authors: **待核实**.
+  readable, so his title is unconfirmed (searches of annualreviews.org on 2026-12-27 found
+  no page that gives it). Check the volume masthead before naming a co-editor.
+- **Full Committee composition: 待核实.** The committee page refuses automated reads, no usable archive copy was
+  found, and two searches on 2026-12-27 showed no member names. In general a committee has an Editor with one to
+  three Associate Editors, or two to three Co-Editors, plus five to eight Members (Editorial policies).
 - Assigned length, reference maximum, and due date exist only in your invitation and Production Editor's
   correspondence.
 - S2O status of the 2027 volume: ask the Production Editor.

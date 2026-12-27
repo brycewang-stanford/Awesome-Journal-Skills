@@ -1,6 +1,6 @@
 ---
 name: itcs-workflow
-description: Use to plan an ITCS campaign end to end on its single annual cycle — backward from the early-September deadline through the no-rebuttal review, the November notification, the LIPIcs camera-ready, and the January conference with its Graduating Bits session.
+description: Use when planning an ITCS campaign end to end on its single annual cycle — backward from the early-September deadline through the no-rebuttal review, the November notification, the LIPIcs camera-ready, and the January conference with its Graduating Bits session.
 ---
 
 # ITCS Workflow
@@ -83,7 +83,7 @@ talk.
 - The exact abstract and paper deadlines, and the timezone of the cutoff (2027: Pacific).
 - Whether the current call still runs **no rebuttal** (the theory-venue norm, but confirm).
 - The camera-ready deadline and the current LIPIcs class/version.
-- The host, city, and dates — **ITCS 2028 is 待核实** (no call published as of 2026-12-27); do not
+- The host, city, and dates — **ITCS 2028 is not published** as of 2026-12-27; do not
   carry Berkeley forward.
 
 ## Output format

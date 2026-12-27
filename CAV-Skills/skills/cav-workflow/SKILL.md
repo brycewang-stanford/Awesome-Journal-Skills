@@ -1,19 +1,19 @@
 ---
 name: cav-workflow
-description: Use when planning a CAV (Computer Aided Verification) project timeline from venue and category selection through submission, the two-stage review with early reject and rebuttal, artifact evaluation by the AEC, and the LNCS open-access camera-ready, with backward-planning offsets for a verification-tool paper and honest handling of the single-annual-deadline cycle.
+description: Use when planning a CAV (Computer Aided Verification) project timeline from venue and category selection through submission, the two-stage review with early reject and rebuttal, artifact evaluation by the AEC, and the LNCS camera-ready, with backward-planning offsets for a verification-tool paper and honest handling of the single-annual-deadline cycle.
 ---
 
 # CAV Workflow
 
 Use this as the project-management skill for a CAV submission. Replace every date with the current
-official timetable and work backward from the AoE paper deadline. CAV publishes open access in
+official timetable and work backward from the AoE paper deadline. CAV publishes in
 **Springer LNCS**, reviews in **two stages** (an early-reject filter, then a rebuttal), and runs
 artifact evaluation in two rounds — **mandatory and in parallel with review for Tool Papers**,
 optional after notification for everything else — plan for all three, not just accept/reject.
 
 CAV is a conference with **no standing editor-in-chief**; the rotating leadership is the per-edition
 Program Chairs and Steering Committee. For CAV 2027 the PC Chairs (also General Chairs) are
-**Marieke Huisman and Joost-Pieter Katoen** (verified 2026-11-24), and the venue is **Amsterdam
+**Marieke Huisman and Joost-Pieter Katoen** (verified 2026-12-27), and the venue is **Amsterdam
 (KIT), July 19-23, 2027**. Chairs rotate yearly; re-check the organizing-committee page rather
 than carrying a name forward.
 
@@ -24,8 +24,9 @@ than carrying a name forward.
 - **Evidence lock:** freeze the theorem/algorithm, the benchmark set (revision pinned), the baseline
   tools and versions, the resource limits, and the artifact contents.
 - **Submission:** upload the LNCS-formatted PDF in the right category, anonymized if Regular, with
-  the **artifact-intent declaration** set (CAV 2027: 20 Jan 2027 AoE; at most 5 submissions per
-  author).
+  the **artifact-intent declaration** set (CAV 2027: 20 Jan 2027 AoE at `cav2027.hotcrp.com`; at
+  most 5 submissions per author), plus the Data Availability statement, the AI declaration and a
+  reserve reviewer.
 - **Stage-1 filter:** each paper gets two reviews; weak papers are rejected early (CAV 2027 early
   rejection notification: 4 Mar 2027).
 - **Tool-paper artifact (mandatory):** register by 8 Mar 2027 and submit by 11 Mar 2027; smoke-test

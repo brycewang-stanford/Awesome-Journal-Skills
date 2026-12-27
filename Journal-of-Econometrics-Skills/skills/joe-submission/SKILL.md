@@ -19,8 +19,11 @@ description: Use when running the final pre-submission preflight for the Journal
 - **Fee:** a **USD $75 nonrefundable submission fee** applies to new submissions and resubmissions over one year old. VAT is added for European authors; no student discounts or refunds.
 - **Files/format:** the ScienceDirect Guide asks for editable source files (`.doc/.docx` or `.tex`) and says PDF is not an acceptable source file for that requirement. The Editorial Express resubmission flow instructs a **PDF-only** upload, with main text around **40 pages** at **≥1.5 spacing and 11pt font**.
 - **Abstract:** **≤ 250 words**, concise and factual; avoid references unless essential, and cite author/year if included.
+- **Keywords:** **1 to 7**, in English (current ScienceDirect Guide, search rendering 2026-12-28; an older Guide edition says at most 5).
+- **Competing interests:** complete Elsevier's **declarations tool** even with nothing to declare, and upload the resulting **Word file** with the submission.
+- **AI use:** if AI tools helped prepare the manuscript, declare it at first submission in a new section before the references; basic grammar, spelling and reference checks are exempt. AI is never an author.
 - **Review:** **single-anonymized** — referees know authors; authors do not know referees.
-- **Tracks:** choose **Regular**, **Annals**, or **Themed** Issue (see `joe-review-process`).
+- **Tracks:** choose **Regular** or an open **Themed** Issue; **Annals** Issues are by invitation (see `joe-review-process`).
 
 ## Preflight checklist
 
@@ -29,7 +32,7 @@ description: Use when running the final pre-submission preflight for the Journal
 - [ ] If using the Editorial Express resubmission flow: one **single PDF** with manuscript, theorems/proofs, tables, figures, and appendices embedded
 - [ ] Main text ~**40 pages**, **≥1.5 spacing, 11pt** when the Editorial Express resubmission form applies
 - [ ] **Abstract ≤ 250 words**; any cited references spelled out in full
-- [ ] **elsarticle** LaTeX class / Elsevier reference style; dataset citations tagged **`[dataset]`**
+- [ ] One consistent reference style (the journal's own is author-year); dataset citations tagged **`[dataset]`**
 - [ ] Tables/figures numbered, called out in order, with self-contained notes (DGP, $n$, reps)
 - [ ] PDF compiles cleanly; math and figures legible at print resolution
 
@@ -48,7 +51,8 @@ description: Use when running the final pre-submission preflight for the Journal
 - [ ] Suggested/excluded referees prepared (expert, fair, conflict-free)
 
 ### Declarations & content sanity
-- [ ] Conflict-of-interest / funding disclosures prepared; paper not under review elsewhere
+- [ ] Word file from Elsevier's declarations tool ready to upload; funding disclosure prepared; paper not under review elsewhere
+- [ ] AI-use statement placed before the references if AI tools were used
 - [ ] Abstract states the contribution as a property (see `joe-writing-style`)
 - [ ] Assumptions/asymptotics airtight (see `joe-identification-strategy`); Monte Carlo reports size + power (see `joe-data-analysis`)
 - [ ] No over-claiming beyond what the theorems support
@@ -79,18 +83,18 @@ it lists as *not checked* still needs the manual items below.
 
 - Forgetting the **$75 fee / proof-of-payment** step when the live portal requires it
 - Assuming the old Editorial Express-only route still governs new submissions without checking the current official link
-- A >250-word abstract or a non-PDF upload
+- A >250-word abstract, or the wrong file type for the route (editable source files for Editorial Manager, PDF for the Editorial Express form)
 - Picking a Themed Issue track the paper does not fit
 
 ## Output format
 
 ```
-【Single PDF】manuscript + proofs + exhibits embedded? [Y/N]
+【Manuscript file】editable source (new submission) or single PDF (Editorial Express resubmission), proofs + exhibits included? [Y/N]
 【Abstract】≤250 words, references in full? [Y/N]
 【Fee】$75 paid if required + proof-of-payment ready if requested? [Y/N]
 【Portal】live official route checked: Editorial Manager new submission or Editorial Express resubmission? [route]
 【Files staged】source files / PDF if requested / proof-of-payment if requested / cover letter / referees? [Y/N each]
-【Declarations】COI / funding / not-under-review? [Y/N]
+【Declarations】declarations-tool Word file / funding / AI use if any / not-under-review? [Y/N]
 【Next step】await editor screen → joe-rebuttal on revision
 ```
 

@@ -37,7 +37,7 @@ The rewrite pattern generalizes: replace "does X affect Y" with "which economic 
 
 ## The desk-screen stress test
 
-Submission is fee-bearing (USD 650 last confirmed; the 2027 JAE Conference call lists USD 750 — check the live Guide) and the editor's suitability screen can end the paper without review, so pressure-test the topic before spending the fee:
+Submission is fee-bearing (USD 750 as of 2026-12-27; check the live Guide) and the editor's suitability screen can end the paper without review, so pressure-test the topic before spending the fee:
 
 1. **One-sentence economics test** — state the question as "friction F gives actor A an incentive to make accounting choice C, with consequence Q." If the sentence needs no accounting term, it is a finance paper; if it needs no economics term, it is not a JAE paper.
 2. **Watts-Zimmerman generator** — run the idea through the classic determinants (bonus incentives, debt-covenant tightness, political costs) and their modern extensions (proprietary costs, career concerns, monitoring demand). If none generates the question, the economics is decorative.
@@ -49,7 +49,7 @@ Submission is fee-bearing (USD 650 last confirmed; the 2027 JAE Conference call 
 - **JAE**: economics-based mechanism + large-sample archival (or analytical) test; contracting/disclosure/capital-markets emphasis.
 - **JAR**: similar archival rigor but a **mandatory** replication package — only pursue if you can share code/data.
 - **TAR**: wider tent — experimental and analytical work also fit.
-- **RAST**: archival, frequently valuation- and capital-markets-focused.
+- **RAST**: analytical, empirical, and experimental work with strong economics foundations.
 - A pure asset-pricing question with little accounting content belongs at a finance journal (e.g., JFE), not JAE.
 
 ## A "ready" JAE question

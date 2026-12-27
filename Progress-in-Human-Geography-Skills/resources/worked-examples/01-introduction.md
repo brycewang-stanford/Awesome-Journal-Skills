@@ -43,7 +43,7 @@ contribution is a re-ordering of that literature — see the concept-genealogy e
 - **No forward agenda.** Nothing another geographer could carry forward — the "so what / what next" is
   absent (`phg-contribution-framing`).
 - **Reads like a prelude to an empirical study**, which PiHG does not publish, and buries any argument
-  behind a seven-section roadmap (`phg-writing-style`).
+  behind a section-by-section roadmap (`phg-writing-style`).
 
 ---
 
@@ -100,7 +100,7 @@ Mapped to the skill checklists:
   explains *why* they have not met (`phg-literature-positioning`).
 - **A portable, forward-looking agenda** — "follow the circuit, not the platform" is something any
   sub-field can carry to its own cases (`phg-contribution-framing`).
-- **Reads as a review, not a study, and respects the cap** — no data, no findings, no seven-section
+- **Reads as a review, not a study, and respects the cap** — no data, no findings, only a one-sentence
   roadmap, within PiHG's ~8,000-word inclusive limit and ~100-word abstract (`phg-writing-style`).
 
 > Next: build the conceptual exhibit (a typology or circuit diagram) with

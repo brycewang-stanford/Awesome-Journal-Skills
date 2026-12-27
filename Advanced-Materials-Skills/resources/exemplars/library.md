@@ -21,9 +21,10 @@ converts one result into an advance the whole materials community cares about �
 a transferable design rule, or a mechanism that reorganizes a field — and how it carries the
 structure→property→function chain demanded by
 [`../../skills/advmat-methods/SKILL.md`](../../skills/advmat-methods/SKILL.md). Note also the split
-between primary research papers and invited review-type formats (Reviews, Progress Reports, the
+between primary research papers and review-type formats (Reviews, Progress Reports, the
 25th-anniversary series): the review entries below were field-defining precisely because *Adv. Mater.*
-commissions them from groups that own the topic — you do not cold-submit one
+drew them from groups that own the topic. The guidelines do accept uninvited Reviews, but one judged too
+specialized is referred to a sister journal or returned without external review
 (see [`../../skills/advmat-scope-fit/SKILL.md`](../../skills/advmat-scope-fit/SKILL.md)).
 
 ---
@@ -46,8 +47,8 @@ commissions them from groups that own the topic — you do not cold-submit one
   - **Why it is an exemplar:** three years after the discovery paper, the same journal hosts the
     field-consolidating review — a model of how *Adv. Mater.* curates a field it launched, and of the
     invited review/Progress Report culture.
-  - **Self-check:** if your topic deserves a review, has the editor invited one — or are you actually
-    holding a primary advance that should be a research paper?
+  - **Self-check:** if your topic deserves a review, is it broad enough for the whole readership (uninvited Reviews are accepted) —
+    or are you actually holding a primary advance that should be a research paper?
 
 ### 1D nanostructures — the reference map for a growing field (invited review culture)
 

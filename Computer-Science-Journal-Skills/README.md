@@ -14,8 +14,8 @@
 应对多轮修回，直到录用定稿与见刊。
 
 官方依据核验日期：**2026-12-27**。官网 `www.jsjkx.com` 的《期刊介绍》《投稿指南及常见问题》、稿件处理流程、
-OA 政策、出版道德声明与模板文件均已直接阅读；CCF 推荐/分级目录为 2026-07-09 核对。完整记录（含仍
-**待核实** 的项目）见 [`resources/official-source-map.md`](resources/official-source-map.md)，本包不杜撰。
+OA 政策、出版道德声明与模板文件均已直接阅读；CCF 分级目录于同日直接阅读。完整记录（含官网未写明
+与仍 **待核实** 的项目）见 [`resources/official-source-map.md`](resources/official-source-map.md)，本包不杜撰。
 
 > 名称与类型辨析：本刊《计算机科学》英文作 **Computer Science**，是一本**期刊(journal)**，缩写常用 JSJKX
 > (取自官网域名)，**不是学术会议**，请勿与同名的各类 "Computer Science" 会议或英文刊混淆；也不同于
@@ -27,7 +27,7 @@ OA 政策、出版道德声明与模板文件均已直接阅读；CCF 推荐/分
   图形学/多媒体、人工智能、人机交互/普适计算、计算机网络、信息安全、交叉前沿等，面向全学科而非单一方向。
 - **专题(专栏)与综述活跃**：常以特约/组稿方式推出专题专栏，明确鼓励综述与长文；这给了作者"综述立题"与
   "搭专题快车"两条区别于兄弟刊的路径。
-- **单盲审稿制**：作者不知审稿人姓名、审稿人知作者姓名（与《计算机学报》双盲外审不同），署名与单位在外审
+- **单盲审稿制**：作者不知审稿人姓名、审稿人知作者姓名，署名与单位在外审
   阶段可见，需注意学术形象与利益冲突声明。
 - **中文科技规范**：报道性中英文摘要、中英文关键词、中图分类号(TP)、参考文献 **GB/T 7714—2025 顺序编码制**、
   量与单位用法定计量单位。
@@ -55,7 +55,7 @@ OA 政策、出版道德声明与模板文件均已直接阅读；CCF 推荐/分
 
 | 路径 | 内容 |
 |---|---|
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 官方与交叉来源、访问方式说明、已核验事实与全部 **待核实** 项 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 官方与交叉来源、访问方式说明、已核验事实、官网未写明与仍 **待核实** 的项目 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 官网/投稿系统/CCF 目录入口与作者侧自查工具 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 如何自行挑选与核验本刊范文（不杜撰篇目属性） |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 虚构示例：中文摘要+引言"改前→改后" |

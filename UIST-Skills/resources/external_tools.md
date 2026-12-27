@@ -28,7 +28,8 @@ Run each pass against the live pages above, not against this pack's snapshot.
    Doctoral Symposium, SIC, Workshops) you are actually inside, its current
    deadline, and its notification date. Every UIST 2026 deadline has passed (adjunct
    tracks closed July 10, 2026); UIST 2027 has announced only its Papers deadlines
-   (abstract March 31, full paper April 7, supplementary April 9) — read the 2027 CFP
+   (abstract March 31, full paper April 7, supplementary April 9, each 5:00 PM Vienna
+   time) — read the 2027 CFP
    for everything else once it is published.
 2. **Format pass** — recompile with the current `acmart` options named in the Author
    Guide, count body pages against the 10/5-page limits, and confirm references and
@@ -52,8 +53,8 @@ Run each pass against the live pages above, not against this pack's snapshot.
   have their own chairs, formats, and archival home (the adjunct proceedings).
 - Do not assume an artifact-evaluation committee, badge system, registration rule, or
   AI-use policy persists from 2026 (the 2026 CFP restricted generating content with
-  LLMs to editing/checking the authors' own text) without reading the current pages; where this pack
-  could not verify an item it is marked 待核实 in
+  LLMs to editing/checking the authors' own text) without reading the current pages; items not yet
+  published for 2027 are listed in
   [`official-source-map.md`](official-source-map.md).
 - If pages disagree, the newest dated announcement on the current edition's site
   (`uist.acm.org/2027/` from now on) or direct mail from its chairs controls; record

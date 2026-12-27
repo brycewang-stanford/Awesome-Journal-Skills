@@ -1,12 +1,12 @@
 ---
 name: cav-camera-ready
-description: Use when preparing an accepted CAV (Computer Aided Verification) paper for its Springer LNCS open-access camera-ready, covering de-anonymization for Regular Papers (the double-blind category), the LNCS llncs template and Springer metadata (ORCID, author order, running heads), the copyright/open-access forms, integrating reviewer-required changes without scope creep, permanentizing artifact links, and the AEC badge handoff.
+description: Use when preparing an accepted CAV (Computer Aided Verification) paper for its Springer LNCS camera-ready, covering de-anonymization for Regular Papers (the double-blind category), the LNCS llncs template and Springer metadata (ORCID, author order, running heads), the copyright or open-access forms, integrating reviewer-required changes without scope creep, permanentizing artifact links, and the AEC badge handoff.
 ---
 
 # CAV Camera Ready
 
-Use this after acceptance. CAV papers are published **open access as Springer LNCS chapters**, so the
-camera-ready is a Springer production step with its own metadata and rights forms. Reopen the current
+Use this after acceptance. CAV papers are published as **Springer LNCS chapters** (open access in
+2024 and 2025; the CAV 2027 arrangement is not announced), so the camera-ready is a Springer production step with its own metadata and rights forms. Reopen the current
 LNCS author instructions, the decision email, and the artifact-track page before advising.
 
 ## Camera-ready audit
@@ -19,16 +19,18 @@ LNCS author instructions, the decision email, and the artifact-track page before
   (CAV 2027: up to 20 pages for regular and tool papers, 12 for application papers, excluding
   bibliography and data availability statement — each includes 2 extra pages for reviewer
   feedback), due 18 May 2027, with correct running heads and the
-  Springer copyright line.
+  Springer copyright line. The CFP does not list the AI declaration among the camera-ready
+  exclusions (read 2026-12-27); ask the chairs before counting on it.
 - **Complete Springer LNCS metadata:** title/abstract, author order and ORCIDs, corresponding author,
   affiliations, and keywords — entered in the Springer system and matching the PDF exactly. Metadata
   errors are harder to fix after the volume is published than formatting ones.
 - **Integrate reviewer-required changes** faithfully — the scoping edits and added clarifications the
   reviews and rebuttal committed to — without strengthening claims beyond what was evaluated.
 - **Permanentize the artifact/open-science links:** replace any anonymized artifact link with a
-  public, licensed, DOI-issuing archive, and make the paper's availability statement point at it.
-- **Complete the open-access / copyright forms:** CAV proceedings are open access, so confirm the
-  correct license and the open-access consent/rights form for the volume.
+  public, licensed, DOI-issuing archive, and make the paper's availability statement point at it
+  (CAV 2027 requires the final version to refer to the archived artifact).
+- **Complete the open-access / copyright forms:** CAV 2024 and 2025 were open access and the 2027
+  arrangement is not announced, so confirm the license and the rights form for the volume.
 
 ## De-anonymization sweep (Regular Papers)
 
@@ -49,7 +51,7 @@ LNCS author instructions, the decision email, and the artifact-track page before
 [References] complete, consistent; DOIs where available; venue strings correct (do not misattribute
              a TACAS/FMCAD paper to CAV)
 [Figures]    vector where possible; cactus/scatter plots readable in print; captions self-contained
-[Rights]     Springer open-access consent-to-publish / copyright form completed for the volume
+[Rights]     Springer consent-to-publish / copyright (or open-access) form completed for the volume
 [Links]      every artifact and availability link resolves from a logged-out browser
 ```
 
@@ -76,7 +78,8 @@ granted), and add any badge acknowledgement only per the current LNCS/AEC instru
 - Page allowances, metadata fields, the open-access rights mechanics, and exact camera-ready dates
   change each cycle; confirm against the decision email and current Springer LNCS instructions rather
   than a prior year (CAV 2027 camera-ready: 18 May 2027; the CAV 2027 LNCS volume and open-access
-  arrangement were not yet posted on 2026-11-24 — **待核实**).
+  arrangement are not announced on its [proceedings page](https://conferences.i-cav.org/2027/proceedings/),
+  read 2026-12-27; recheck each cycle).
 
 ## Output format
 

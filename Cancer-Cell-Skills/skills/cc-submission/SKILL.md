@@ -15,16 +15,16 @@ description: Use when running the final pre-submission preflight for Cancer Cell
 
 ### Files & format
 
-- [ ] Manuscript file (DOC/DOCX or PDF per current spec), line/page numbers on
-- [ ] Figures at required resolution and format (TIFF/EPS/PDF); each cited in order
+- [ ] Manuscript file (DOC/DOCX or PDF per current spec), page numbers on (line numbers optional)
+- [ ] Figures at required resolution and format (final files: separate high-resolution TIFF or PDF); each cited in order
 - [ ] Supplemental items packaged; supplemental tables/data referenced in text
-- [ ] Graphical abstract file (if used) at required size/resolution
+- [ ] Graphical abstract file, 1200 × 1200 px at 300 dpi (asked for in the final files; not needed at initial submission)
 - [ ] Cover letter attached (from `cc-cover-letter`)
-- [ ] Highlights and eTOC blurb included (from `cc-structured-abstract`)
+- [ ] Highlights and eTOC blurb included (from `cc-structured-abstract`; final files, not needed at initial submission)
 
 ### STAR Methods & rigor
 
-- [ ] STAR Methods headings complete; **Key Resources Table** at the top
+- [ ] STAR Methods headings complete; **Key Resources Table** at the top (for the final files, uploaded as a separate Word document)
 - [ ] Every antibody / cell line / organism / plasmid / software has source + RRID
 - [ ] Cell lines authenticated; mycoplasma-negative stated
 - [ ] Animal section: sample size, randomization, blinding, exclusions
@@ -51,7 +51,7 @@ description: Use when running the final pre-submission preflight for Cancer Cell
 ### Front matter & consistency
 
 - [ ] Summary ≤150 words; Highlights 3–4 bullets ≤85 characters; eTOC blurb ≤50 words; title ≤145 characters
-- [ ] Main text ≤7,000 words (Article) / ≤4,000 (Report), excluding STAR Methods and References; ≤8 main figures/tables (final-file limits; initial submission is format-free)
+- [ ] Main text ≤7,000 words (Article) / ≤4,000 (Report), excluding STAR Methods and References; ≤8 main figures/tables (final-file limits; an initial submission needs no fixed format, but the author page archived 2025-01-18 asks authors to stay close to the length limits and adhere to the figure limit)
 - [ ] Declaration of Interests form uploaded (required at initial submission); AI-use declaration section if generative AI was used in writing
 - [ ] Gene/protein nomenclature consistent across text, figures, front matter
 - [ ] Every in-text figure/table/reference citation resolves; reference style correct

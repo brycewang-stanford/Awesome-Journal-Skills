@@ -56,7 +56,8 @@ in the final Anthology entry rather than assuming the PDF is enough.
 
 ## Registration and presentation
 
-- At least one author must **register and present**, in person or virtually. Uploading the
+- For a main-conference paper at least one author must **register and present**, in person or
+  virtually (unpresented Findings papers are exempt, below). Uploading the
   camera-ready does not substitute for registration.
 - **EACL 2027 paper registration (registration page, checked 2026-12-27):** main-conference papers by
   **January 11, 2027 (AoE)**, workshop papers by February 8, 2027 (AoE). A paper not registered by
@@ -66,13 +67,14 @@ in the final Anthology entry rather than assuming the PDF is enough.
   virtual for 1-2 papers, then US$100 / US$50 for each of the 3rd to 6th. One registration covers at
   most six papers. A current 2027 ACL membership is required.
 - **Findings papers:** if presented, they must be registered and pay the fee; if not presented, they
-  pay nothing and stay in the proceedings. The page gives no separate Findings deadline (待核实), so
-  work to January 11 or ask the program chairs. The same gap applies to accepted **Industry Track,
+  pay nothing and stay in the proceedings. The page gives no separate Findings deadline (read
+  2026-12-27), so work to January 11 or ask the program chairs. On-site Findings papers are posters. The same gap applies to accepted **Industry Track,
   Demo, TACL and Computational Linguistics** papers, which must also be registered and pay the fee.
 - **Visa still pending?** ACL recommends registering as a virtual presenter and switching later
   (US$25 change fee). Presentation formats are final after February 19, 2027.
-- Prepare the required presentation format (oral/poster) as assigned; confirm the slot and any
-  video/upload requirement on the edition's program pages.
+- Prepare the required presentation format (oral/poster) as assigned. For EACL 2027, upload the video
+  and the slides or poster to Underline by **February 9, 2027**; printed posters are A0 portrait
+  ([EACL 2027 FAQ](https://docs.google.com/document/d/17LE0yQfcvaRTAKy4KDryXaBrGGtHreIf/preview), read 2026-12-27).
 
 ## Public artifact release
 

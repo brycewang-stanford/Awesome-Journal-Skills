@@ -1,6 +1,6 @@
 ---
 name: icalp-artifact-evaluation
-description: Use to understand why ICALP (EATCS) has no artifact-evaluation track or badge scheme, and what plays the equivalent role for a pure-theory paper — the full version with complete proofs, reproducible computational certificates, and optional machine formalization — so authors coming from a systems/ML venue do not waste effort building an artifact ICALP does not evaluate.
+description: Use when working out why ICALP (EATCS) has no artifact-evaluation track or badge scheme, and what plays the equivalent role for a pure-theory paper — the full version with complete proofs, reproducible computational certificates, and optional machine formalization — so authors coming from a systems/ML venue do not waste effort building an artifact ICALP does not evaluate.
 ---
 
 # ICALP Artifact Evaluation (there isn't one — and what replaces it)
@@ -53,8 +53,8 @@ systems venue, or a database/ML venue may be the right home — see `icalp-topic
 
 - Do not build an artifact-evaluation package for ICALP; there is nothing to submit it to.
 - Do not import ACM/IEEE badge language or an ML reproducibility-checklist artifact into the paper.
-- Do not assume a future ICALP will add an artifact track without checking the live call (**待核实**
-  if ever announced).
+- Do not assume a future ICALP will add an artifact track without checking the live call. Neither
+  ICALP 2027 call mentions one (read 2026-12-27); recheck each cycle.
 
 ## Output format
 

@@ -33,7 +33,7 @@ A pure theorem paper with no research data has nothing to deposit; computation s
 
 ### Statement and deposit
 - Add a **data-availability statement**: the deposit link, or the reason the data cannot be shared.
-- Deposit on a stable repository (Mendeley Data, Zenodo, or OSF) and cite it.
+- Deposit on a stable repository (Mendeley Data, Zenodo, or Dataverse) and cite it.
 - Disclose any **generative-AI** use in the dedicated declaration section (separate from data policy, but part of the same transparency package).
 
 ## Why a full deposit pays at GEB
@@ -86,6 +86,6 @@ Use this as a second-pass capability check. First lock the primitives, equilibri
 【GEB requirement】Option C: deposited and linked, or reason stated
 【Prepared】data + code + README + (exp) instructions/IRB? [Y/N each]
 【Reproducible computation】seeds + pinned versions + run_all? [Y/N / NA]
-【Deposit plan】Mendeley Data / Zenodo / OSF + availability statement? [Y/N]
+【Deposit plan】Mendeley Data / Zenodo / Dataverse + availability statement? [Y/N]
 【Next step】geb-review-process or geb-submission
 ```

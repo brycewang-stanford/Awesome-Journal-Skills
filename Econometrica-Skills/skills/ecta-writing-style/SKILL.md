@@ -41,8 +41,9 @@ AER / QJE / JPE / REStud. Concretely:
 
 - **Theorem environments** (Definition / Assumption / Lemma / Proposition / Theorem /
   Corollary) numbered consistently; cross-reference by number.
-- **Proof sketches** in the body, full proofs in the **Supplemental Material** when long (the
-  body's 45 pages are scarce) — but the body must convey the architecture and the hard step.
+- **Proof sketches** in the body, full proofs of the main results in an **in-paper appendix** when
+  long (it counts toward the 45 pages; the paper must be self-contained without the supplemental
+  appendix) — but the body must convey the architecture and the hard step.
 - **Display long equations**; number only those referenced later.
 - **Interpretation paragraphs.** After a theorem, one short paragraph: what it means, what is
   surprising, what assumption is doing the work. This is where the economics lives.
@@ -56,7 +57,7 @@ A common, referee-friendly skeleton:
 4. Monte Carlo / numerical illustration
 5. (If applicable) empirical application
 6. Conclusion (brief)
-7. Appendix / Supplemental Material (full proofs, additional results, Monte Carlo detail)
+7. Appendix (full proofs; inside the 45 pages) / Supplemental Material (≤25 pages: non-essential additional results, robustness)
 
 ## Checklist
 
@@ -66,7 +67,7 @@ A common, referee-friendly skeleton:
 - [ ] Assumed vs. proven vs. cited is unambiguous throughout
 - [ ] Each main result followed by one short interpretation paragraph
 - [ ] Theorem numbering consistent; cross-references by number, not "above/below"
-- [ ] Full proofs in the Supplemental Material; body conveys architecture + hard step
+- [ ] Full proofs of main results in the paper or its appendix; body conveys architecture + hard step
 - [ ] Body fits the 45-page limit (incl. references and appendices); secondary material moved to Supplemental Material
 - [ ] Prose trimmed of restating-the-math-in-words filler
 

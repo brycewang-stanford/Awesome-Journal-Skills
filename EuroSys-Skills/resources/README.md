@@ -8,7 +8,7 @@ papers, a style demonstration, and tooling adapters.
 
 | Resource | Use it to... |
 | --- | --- |
-| [`official-source-map.md`](official-source-map.md) | Trace every cycle fact in the pack to an official URL with an access date, see the access-method workaround used during verification, and read the explicit 待核实 list. |
+| [`official-source-map.md`](official-source-map.md) | Trace every cycle fact in the pack to an official URL with an access date, see the access-method workaround used during verification, and read the list of items not stated or not yet published. |
 | [`external_tools.md`](external_tools.md) | Open the live official surfaces (CFP, HotCRP rounds, sysartifacts, eurosys.org, ACM DL, dblp) and run the five author-side passes before an upload. |
 | [`exemplars/library.md`](exemplars/library.md) | Study award-verified EuroSys papers from Dryad (2007) to CacheBlend (2025), with self-checks and a do-not-misattribute list for the systems canon. |
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | See a fictional systems abstract/introduction rebuilt into the EuroSys arc: pain → structural gap → insight → system → scoped numbers. |

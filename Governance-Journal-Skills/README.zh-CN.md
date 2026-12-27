@@ -132,7 +132,7 @@ govern-rebuttal
 | `govern-research-design` | 为设计辩护——比较案例、因果推断、QCA、混合方法 |
 | `govern-data-analysis` | 分析规范、不确定性、稳健性、跨案例与组态三角互证 |
 | `govern-tables-figures` | 面向比较治理读者的可读、自洽图表 |
-| `govern-writing-style` | 在约 9,000 词上限内触达比较政策/行政读者 |
+| `govern-writing-style` | 在 9,000 词上限内触达比较政策/行政读者 |
 | `govern-transparency-and-data` | 数据可获取性声明；可 DOI 引用的存放；匿名化预分析计划 |
 | `govern-review-process` | 双盲评审、桌面筛查、范围契合、决定类别 |
 | `govern-submission` | Wiley 系统投稿前检查（匿名化、独立标题页、字数、摘要） |

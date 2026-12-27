@@ -17,5 +17,5 @@ Before submission, verify:
 - 32-page main-manuscript compliance.
 - Double-blind main file and e-companion.
 - Same-data disclosure and no-resubmission-after-rejection status.
-- E-companion file designation and ordering in ScholarOne.
+- E-companion uploaded under the "Supplementary File" designation and titled "E-Companion" in the file name and document heading.
 

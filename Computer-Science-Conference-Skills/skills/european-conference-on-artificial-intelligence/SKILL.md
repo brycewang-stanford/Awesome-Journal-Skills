@@ -74,7 +74,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
   - Double-blind, two phases: Phase 1 rejections (June 11) get no author response; responses run June 26-30, final notification July 16.
   - At most 7 pages of main text plus 2 pages for references and an optional ethics statement; overlength papers may be rejected without review. Per person, at most 5 submissions as co-author and 3 as lead author.
   - One qualified reciprocal reviewer per paper where one exists; papers rejected at another double-blind archival conference in the previous 12 months must attach a cover letter, the previous reviews and an anonymized copy of the previous submission; in-person presentation. Proceedings are open access, publisher to be announced.
-- For the full workflow install `ecai-skills`; its source map is dated 2026-11-23, before this call appeared, and its April 14, 2027 paper deadline is superseded.
+- For the full workflow install `ecai-skills`; its source map covers this call (checked 2026-12-28).
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.

@@ -32,7 +32,7 @@ CR's constraints differ from a generalist or a qualitative communication journal
 
 | Constraint        | Communication Research                                                        | Implication                                                      |
 |-------------------|------------------------------------------------------------------------------|-----------------------------------------------------------------|
-| Scope             | **Quantitative, social-scientific** communication science                    | Qualitative/interpretive work is off-fit — re-route to a sibling |
+| Scope             | **Quantitative, social-scientific** communication science                    | Qualitative/interpretive work is off-fit in this pack's reading (no stated rule) — re-route to a sibling |
 | Premium on        | A **tested mechanism** (mediation/moderation), not a bare effect             | A main effect with no process rarely clears the bar             |
 | Methods           | Experiments, panel surveys, content analysis with reliability                | Match a quantitative design with valid measurement             |
 | Publisher         | **SAGE Publishing** (founded 1974; 8 issues/year)                            | Submitted via **SAGE Track** (ScholarOne)                      |
@@ -42,10 +42,10 @@ CR's constraints differ from a generalist or a qualitative communication journal
 | Transparency      | **Data-availability statement**; open materials/data; preregistration        | Build the statement and materials as you go                    |
 | Measurement       | Validated scales (alpha/omega, CFA); intercoder reliability; CMV control     | Reviewers probe construct validity, not just reliability       |
 
-Volatile specifics (editors and term, exact caps, fee/APC, data/ORCID requirement level) change — items
-not directly confirmed are marked **待核实** in
+Volatile specifics (editors and term, exact caps, fee/APC, data/ORCID requirement level) change;
+the source and read date of each are in
 [`resources/official-source-map.md`](resources/official-source-map.md). **Verify on the official SAGE
-journal page** (检索于 2026-12-27；以官网为准).
+journal page** (检索于 2026-12-28；以官网为准).
 
 ---
 
@@ -130,7 +130,7 @@ papers loop theory ↔ design ↔ measurement several times before writing-style
 ### Resources
 
 - [`resources/external_tools.md`](resources/external_tools.md) — communication data sources (ANES / CES / Pew / HINTS / GDELT) + R / SPSS-PROCESS / Mplus / Python, with a measurement/reliability/SEM focus
-- [`resources/official-source-map.md`](resources/official-source-map.md) — official SAGE/CR URLs behind every fact, with 待核实 markers on unverified items
+- [`resources/official-source-map.md`](resources/official-source-map.md) — official SAGE/CR URLs behind every fact, with the read date and access route of each
 - [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) — a fictional CR-style introduction + abstract
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) — real, web-verified CR papers by method × topic
 - [`resources/code/`](resources/code/) — vendored reproducible Stata + Python analysis skeleton
@@ -152,7 +152,7 @@ papers loop theory ↔ design ↔ measurement several times before writing-style
 
 - It does not write a submittable manuscript for you
 - It does not simulate any specific editor's or reviewer's taste
-- It does not assert volatile metadata (current editors and term, exact caps, fee/APC, requirement levels) — verify on the official page; unverified items are marked 待核实
+- It does not assert volatile metadata (current editors and term, exact caps, fee/APC, requirement levels) — verify on the official page; the source map gives each item's read date
 - It does not decide whether your study is quantitative and theory-testing enough for CR — that is the researcher's call
 
 ---

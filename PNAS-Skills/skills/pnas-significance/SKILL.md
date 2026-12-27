@@ -7,14 +7,14 @@ description: Use to write the mandatory PNAS Significance Statement — ≤120 w
 
 ## Why this is a flagship PNAS skill
 
-Every PNAS research article must include a **Significance Statement** — a short, mandatory, separately submitted paragraph that explains, in plain language, **why the work matters to science and society**. It appears prominently with the article and is read by editors at triage and by the broad readership. It is **not** a second abstract. Getting it right is one of the highest-leverage things you can do for a PNAS submission, so draft it as soon as the central claim is locked — do not leave it to the final upload.
+Every PNAS research article must include a **Significance Statement** — a short, mandatory paragraph in the manuscript file, after the abstract, that explains, in plain language, **why the work matters to science and society**. It appears prominently with the article and is read by editors at triage and by the broad readership. It is **not** a second abstract. Getting it right is one of the highest-leverage things you can do for a PNAS submission, so draft it as soon as the central claim is locked — do not leave it to the final upload.
 
 ## When to trigger
 
 - The submission has no Significance Statement.
 - The Significance Statement just restates or condenses the abstract.
 - It is dense with jargon and undefined acronyms.
-- It exceeds ~120 words.
+- It exceeds 120 words.
 
 ## The hard rule: ≤120 words, written for a non-specialist
 
@@ -31,7 +31,7 @@ The Significance Statement answers **"so what, and who cares?"** — the abstrac
 | Why it matters, for a broad reader | What/how/found, for scientists |
 | Plain language, minimal jargon | Technical but accessible |
 | The gap + the advance + the broader consequence | Context, methods, quantified results, conclusion |
-| ≤120 words | ~250 words |
+| 50–120 words | ≤250 words |
 
 ## Template (four short moves, no headings)
 
@@ -63,7 +63,7 @@ When a draft statement is too technical, run this pass:
 - **A restatement of the abstract** — reviewers and editors notice immediately; it must be genuinely broader and plainer.
 - **Method-led** — leads with what you did rather than why it matters.
 - **Over-claiming** — promising societal impact the data do not support (cross-check `pnas-fit`).
-- **Over length** — anything past ~120 words signals the author did not engage with the genre.
+- **Over length** — anything past 120 words signals the author did not engage with the genre.
 - **No "so what"** — describes the result but never says why a non-specialist should care.
 
 ## Output format
@@ -82,6 +82,6 @@ When a draft statement is too technical, run this pass:
 
 - **Do not** copy-paste or compress the abstract into the Significance Statement.
 - **Do not** write it for specialists — write it for a smart reader outside the field.
-- **Do not** exceed ~120 words "to be thorough"; the cap is the point.
+- **Do not** exceed 120 words "to be thorough"; the cap is the point.
 - **Do not** lead with methods; lead with the problem and the consequence.
 - **Do not** claim societal impact the evidence cannot back.

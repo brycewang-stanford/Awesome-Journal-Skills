@@ -1,12 +1,13 @@
 ---
 name: jmf-theory-and-conceptual-framework
-description: Use when building the theoretical and conceptual framework of a Journal of Marriage and Family (JMF) manuscript. JMF values explicit family-science frameworks (life course, family systems, stress process, exchange/bargaining, ecological) with clear concepts, mechanisms, and hypotheses. Structures the argument; it does not run analyses.
+description: Use when building the theoretical and conceptual framework of a Journal of Marriage and Family (JMF) manuscript. JMF asks that empirical work advance theoretical knowledge about families but does not require an established framework; this skill helps choose one (life course, family systems, stress process, exchange/bargaining, ecological) and state concepts, mechanisms, and hypotheses. Structures the argument; it does not run analyses.
 ---
 
 # Theory & Conceptual Framework (jmf-theory-and-conceptual-framework)
 
-At JMF a result is not a contribution until it sits inside a **family-science framework** that explains
-*why* families, couples, parents, or children behave as the data show. This skill turns findings into a
+JMF wants empirical contributions to **advance theoretical knowledge** about families. Its [style guide](https://www.ncfr.org/jmf/submit-jmf/jmf-style-guide)
+says that an established theoretical perspective is **not required** to justify or frame the questions (read 2026-12-28).
+A **family-science framework** is still the most direct way to explain *why* families behave as the data show. This skill turns findings into a
 framework: explicit concepts, mechanisms, scope conditions, and testable hypotheses.
 
 ## When to trigger
@@ -48,15 +49,15 @@ process that does the work, or reframe (back to `jmf-topic-selection`).
 
 ## What JMF referees expect from the framework
 
-| Expectation | Publishable | Desk-reject signal |
+| Expectation (this pack's reading) | Strong | Weak |
 |-------------|-------------|--------------------|
-| Family theory engaged | Named framework constrains every hypothesis | Only a literature list |
+| Theory advanced | Findings clarify, extend, or correct current understandings; any named framework constrains the hypotheses | Only a literature list or an empirical gap |
 | Mechanism is relational | A dyadic/parental/intergenerational process explains | Restatable with no families in it |
 | Scope conditions stated | Which cohorts and family forms the claim covers | Universal claim from one era |
 
 Referees for JMF, the flagship of family science published by Wiley for the National Council on Family
-Relations, read first for whether a *family process* is theorized. A correlation in family vocabulary is
-the most common reason a thin manuscript is returned without review.
+Relations, read first for whether a *family process* is theorized. The style guide adds that
+pointing to an empirical gap alone is rarely enough for a manuscript to be considered.
 
 ## Worked micro-example (illustrative)
 
@@ -70,16 +71,16 @@ A team studies whether **marital quality predicts self-rated health** in a longi
 
 ## Referee-pushback patterns and the family-theory fix
 
-- *"Atheoretical / just associations."* Name the framework, let it generate the hypotheses, and show the
-  test could falsify the mechanism, not merely a coefficient's sign.
+- *"Atheoretical / just associations."* State what the findings clarify, extend, or correct in current
+  understandings; if you name a framework, let it generate the hypotheses and show the test could falsify it.
 - *"Mechanism is individual, not relational."* Re-specify at the dyad/family level — whose resource, whose
   constraint, whose interdependence carries the effect.
 - *"Cross-sectional claim about a dynamic process."* If the framework is about change, hypotheses must be
   about within-unit change (hand to `jmf-research-design`).
 
 *Calibration (hedged):* a framework that would read identically in a general sociology outlet usually
-under-serves the venue (contrast Demography's population-process lens). Engaging family theory is a hard
-expectation; the *preferred* frameworks rotate, so confirm against the current scope statement.
+under-serves the venue (contrast Demography's population-process lens). Advancing theoretical
+knowledge is the written expectation; no particular framework is prescribed.
 
 ## Anti-patterns
 

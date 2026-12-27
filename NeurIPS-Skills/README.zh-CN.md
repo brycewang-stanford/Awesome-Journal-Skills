@@ -25,6 +25,6 @@
 
 ## 来源纪律
 
-本包已在 2026-06-01 核验 NeurIPS 2026 官方来源。NeurIPS 政策每年都会变化；任何投稿级建议
+本包已在 2026-06-01 核验 NeurIPS 2026 官方来源，并于 2026-11-24、2026-12-28 复核。NeurIPS 政策每年都会变化；任何投稿级建议
 都必须重新打开当年的 CFP、Main Track Handbook、模板、OpenReview 入口和 checklist 指南。
 

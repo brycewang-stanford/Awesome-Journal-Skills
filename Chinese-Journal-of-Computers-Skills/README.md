@@ -5,14 +5,14 @@
 
 面向**《计算机学报》(Chinese Journal of Computers, CJC)** 投稿的 12 个中文 agent 技能。
 《计算机学报》是由中国计算机学会(CCF)与中国科学院计算技术研究所主办、创刊于 1978 年的
-**CCF A 类计算机学科综合性中文旗舰月刊**，以高水平原创**长文**为主，采用**同行评议**与多轮修回。本包覆盖一次 CJC 投稿的完整弧线：判断选题是否契合本刊
+**CCF T1 类计算机学科综合性中文旗舰月刊**，以高水平原创**长文**为主，采用**同行评议**与多轮修回。本包覆盖一次 CJC 投稿的完整弧线：判断选题是否契合本刊
 综合定位、把中文长文写到符合体例、搭建经得起外审的实证证据、按官方口径完成投稿、应对多轮修回，
 直到录用定稿与见刊。
 
 官方依据核验日期：**2026-12-27**。已直接读取官网 `cjc.ict.ac.cn` 的征稿简则、收费标准、投稿声明、模板与
-CCF 期刊分级目录；完整记录（含全部 **待核实** 项）见
-[`resources/official-source-map.md`](resources/official-source-map.md)。凡官方来源未确认的影响因子、
-录用率等一律标 **待核实**，本包不杜撰。
+CCF 期刊分级目录；完整记录（含官网未写明的项目）见
+[`resources/official-source-map.md`](resources/official-source-map.md)。官网未写明的影响因子数值、
+录用率等如实说明，本包不杜撰。
 
 > 名称辨析：本刊《计算机学报》英文作 Chinese Journal of Computers (CJC)，与中科院计算所主办的
 > 英文刊《计算机科学技术学报》(Journal of Computer Science and Technology, JCST) 是**不同期刊**，
@@ -51,7 +51,7 @@ CCF 期刊分级目录；完整记录（含全部 **待核实** 项）见
 
 | 路径 | 内容 |
 |---|---|
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 官方与交叉来源、访问方式说明、已核验事实与全部 **待核实** 项 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 官方与交叉来源、访问方式说明、已核验事实与官网未写明的项目 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 官网/投稿系统/CCF 目录入口与作者侧自查工具 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 如何自行挑选与核验本刊范文（不杜撰篇目属性） |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 虚构示例：中文摘要+引言"改前→改后" |
@@ -71,15 +71,15 @@ claude plugin install cjc-skills
 告诉 agent 何时触发。典型调用：
 
 - "这篇工作适合投《计算机学报》还是软件学报？" → `cjc-topic-selection`
-- "按本刊投稿须知审一下我的稿件" → `cjc-submission`
+- "按本刊征稿简则审一下我的稿件" → `cjc-submission`
 - "收到退修意见，帮我写答复信" → `cjc-author-response`
 - "稿件录用了，接下来定稿要注意什么" → `cjc-camera-ready`
 
 ## 事实纪律
 
 本包区分三类陈述：**已核验事实**（可追溯到官网页面，如关键词条数、篇幅下限、费用）、**报告值**
-（仅二手来源，如影响因子数值——引用前须核实）、**待核实项**（是否双盲、外审人数、复制比阈值、
-录用率等——不以确定口径写入结论）。给投稿级建议前，务必回到官网当期《投稿须知》核对易变项。
+（仅二手来源，如影响因子数值——引用前须核实）、**官网未写明的项目**（是否双盲、外审人数、复制比阈值、
+录用率等——不以确定口径写入结论）。给投稿级建议前，务必回到官网当期《征稿简则》核对易变项。
 
 ## 许可
 

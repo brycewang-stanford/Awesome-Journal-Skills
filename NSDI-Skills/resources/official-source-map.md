@@ -3,16 +3,19 @@
 Access date: 2026-07-08. NSDI '27 home page, Call for Papers, Call for Artifacts, Instructions
 for Presenters, Spring Accepted Papers, the NSDI '27 fall HotCRP deadline page, the NSDI '26
 pages and the USENIX Test of Time Awards page **re-verified 2026-11-24** against the live
-pages (direct fetch with `curl`; the 403 block recorded in July no longer applies).
+pages (direct fetch with `curl`; the 403 block recorded in July no longer applies). The USENIX
+conference list, the NSDI '28 page, the '27 call and presenter page, the USENIX Authorship Policy and
+the NSDI '26 registration page were read **2026-12-28** (direct fetch).
 
-**Edition status, checked 2026-11-24.** The live edition is still **NSDI '27**, the 24th
+**Edition status, checked 2026-12-28.** The live edition is still **NSDI '27**, the 24th
 USENIX Symposium on Networked Systems Design and Implementation, **May 11-13, 2027, Omni
 Providence Hotel, Providence, RI, USA**. Both of its submission cycles are closed: the spring
 cycle (papers April 23, 2026) has notified and its accepted-papers list is public, and the fall
-cycle (papers September 17, 2026) notifies on **December 8, 2026**. The next submission gate
-belongs to **NSDI '28**, whose page at `usenix.org/conference/nsdi28` exists but is an empty
-placeholder on 2026-11-24 — no dates, location, or Call for Papers — so no NSDI '28 date is
-stated anywhere in this pack. Until that CFP appears, the NSDI '27 rules below are the latest
+cycle (papers September 17, 2026) had its notification date on **December 8, 2026**. The next
+submission gate belongs to **NSDI '28**, the 25th edition. The USENIX conference list gives its dates
+and place: **May 9-11, 2028, Hyatt Regency Santa Clara, Santa Clara, CA** (source 13). Its own page at
+`usenix.org/conference/nsdi28` is still an empty placeholder on 2026-12-28, so no NSDI '28 submission
+deadline is stated in this pack. Until that CFP appears, the NSDI '27 rules below are the latest
 published rules.
 
 This map records the official sources behind every NSDI-specific fact in this pack.
@@ -28,8 +31,8 @@ On 2026-07-08 direct fetches of `usenix.org` and `dblp.org` returned **HTTP 403*
 verification environment and the facts were read through search-engine renderings of the
 exact official URLs. On **2026-11-24** `usenix.org` and `usenix.hotcrp.com` answered direct
 `curl -sL` requests (HTTP 200), so every NSDI '27 fact below was re-read from the live page
-text. dblp-based exemplar checks were not repeated. Anything still unconfirmed is listed under
-待核实 below and is **not** stated as fact anywhere in the pack.
+text. dblp-based exemplar checks were not repeated. Anything still unpublished is listed under
+"Recheck each cycle" below and is **not** stated as fact anywhere in the pack.
 
 ## Primary official sources
 
@@ -46,7 +49,11 @@ text. dblp-based exemplar checks were not repeated. Anything still unconfirmed i
 | 9 | https://www.usenix.org/conference/nsdi27/instructions-presenters | Final papers: spring cycle by Tuesday, October 20, 2026; fall cycle by Thursday, March 4, 2027; no longer than 12 pages excluding references and appendices; page numbers suppressed, fonts embedded, OCR applied; HotCRP title/author/abstract must match the PDF; consent-to-publish form per author; one designated presenter per paper via the Presenter Information form; embargo requests to Production. | 2026-11-24 |
 | 10 | https://dblp.org/db/conf/nsdi/ (read via search renderings) | Exemplar verification: NSDI edition numbering, proceedings titles, author lists, and page ranges for the papers in `exemplars/library.md`. | 2026-07-08 |
 | 11 | https://www.usenix.org/conference/nsdi27/spring_accepted_papers | NSDI '27 Spring Accepted Papers list is public months before the May 2027 event, confirming that the two deadlines produce two decision cohorts for the same edition. | 2026-11-24 |
-| 12 | https://www.usenix.org/conference/nsdi28 | NSDI '28 placeholder page: title only, no dates, location, or Call for Papers on 2026-11-24. | 2026-11-24 |
+| 12 | https://www.usenix.org/conference/nsdi28 | NSDI '28 placeholder page: title only, no dates, location, or Call for Papers. | 2026-12-28 |
+| 13 | https://www.usenix.org/conferences | USENIX list of upcoming conferences: NSDI '28, 25th edition, May 9-11, 2028, Hyatt Regency Santa Clara, Santa Clara, CA, USA. | 2026-12-28 |
+| 14 | https://www.usenix.org/conferences/authorship-policy | USENIX Authorship Policy (approved June 29, 2026): an author must make a significant intellectual contribution, take part in the writing, and give final approval and accept accountability; ghost and gift authorship prohibited; a pseudonym needs the co-chairs' agreement before submission; AI cannot be an author. | 2026-12-28 |
+| 15 | https://www.usenix.org/conference/nsdi26/registration-information and https://www.usenix.org/conferences/grants | NSDI '26 registration (history): $1,000 early (through April 13, 2026), $1,200 after, student $625, with discounts for USENIX members; USENIX grant programs. | 2026-12-28 |
+| 16 | https://www.usenix.org/legacy/event/nsdi07/tech/ | NSDI '07 program: "X-Trace: A Pervasive Network Tracing Framework"; it prints no page numbers. | 2026-12-28 |
 
 ## Verified facts used in the skills (NSDI '27, re-verified 2026-11-24)
 
@@ -59,7 +66,7 @@ text. dblp-based exemplar checks were not repeated. Anything still unconfirmed i
   **September 17, 2026**, notification **December 8, 2026**, final paper files
   **March 4, 2027**. Submission cutoffs are **11:59 pm US EDT** (source 2); the fall
   HotCRP clock renders them as 8:59 PM PDT, the same instant (source 7). As of
-  2026-11-24 both submission gates are closed and fall notification is pending.
+  2026-12-28 both submission gates are closed and the fall notification date has passed.
 - NSDI '27 accepts papers in **three tracks**: traditional research, **operational
   systems**, and **frontiers** (bold, high-novelty ideas that are hard to evaluate in the
   traditional sense — not "early-stage" work). The track is stated on the title page and
@@ -106,7 +113,9 @@ text. dblp-based exemplar checks were not repeated. Anything still unconfirmed i
   written**; AI tools for grammar and clarity of human-written text are encouraged
   (source 2).
 - **Authorship:** from the fall '27 deadline, papers must follow the USENIX Authorship
-  Policy (source 2).
+  Policy (source 2). Each author must have made a significant intellectual contribution, taken part in
+  the writing, and approved and accepted accountability for the paper; AI cannot be an author
+  (source 14).
 - **Ethics:** authors attest at submission that the work complies with their
   institutions' ethical standards; papers with user data are encouraged to include a
   subsection on the ethical issues; the PC may hold its own ethics discussion (source 2).
@@ -153,17 +162,16 @@ text. dblp-based exemplar checks were not repeated. Anything still unconfirmed i
 - The NSDI '23 Community Award to the Magma access-network paper is reported by USENIX
   pages and author institutions.
 
-## 待核实 (could not be verified live on 2026-11-24 — never state as fact)
+## Recheck each cycle (current state read 2026-12-28)
 
-- **NSDI '28**: dates, location, deadline pair, time zone, and any rule changes (the
-  conference page is an empty placeholder on 2026-11-24).
-- Registration rates, grants/discounts, and the in-person presentation requirement beyond
-  the full-price registration and presenter-form rules.
-- The full text of the USENIX Authorship Policy's criteria (linked from the CFP, not
-  re-read for this pack).
-- The page range of the X-Trace paper (dblp not re-read).
+- **NSDI '28**: deadline pair, time zone and rule changes. Only the dates and place are published
+  (source 13); there is no Call for Papers.
+- **NSDI '27 registration rates**: "Registration information will be available" in February 2027, says
+  the conference site. Source 15 gives the '26 rates and the grants page. The presenter page mentions no
+  remote option (source 9).
+- **X-Trace page range**: the USENIX paper page and the NSDI '07 program (source 16) print none.
 - Whether NSDI '27 holds an **author-response/rebuttal stage**: the CFP, read in full on
-  2026-11-24, describes prescreening, review, one-shot revision and shepherding but no
+  2026-11-24 and again on 2026-12-28, describes prescreening, review, one-shot revision and shepherding but no
   rebuttal; the pack treats "no rebuttal" as the CFP's silence, not as an explicit rule.
 
 ## Still cycle-volatile
@@ -183,14 +191,14 @@ python3 tools/venue_rules.py --check fails if the two disagree.
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "USENIX NSDI '27",
-  "verified": "2026-11-24",
+  "verified": "2026-12-28",
   "rules": {
     "main_text_pages_max": {"value": 12, "source": "https://www.usenix.org/conference/nsdi27/call-for-papers", "note": "NSDI '27 (both cycles): 12 pages including footnotes, figures and tables, for submissions and final papers; references and appendices extra"},
     "page_limit_includes_references": {"value": false, "source": "https://www.usenix.org/conference/nsdi27/call-for-papers"},
     "review_mode": {"value": "double-blind", "source": "https://www.usenix.org/conference/nsdi27/call-for-papers", "note": "operational-systems track may keep company and system names and links but not author names"},
     "separate_upload_statements": {"value": ["ai_use_disclosure", "ethics_approval"], "source": "https://www.usenix.org/conference/nsdi27/call-for-papers", "note": "HotCRP attestation that all text is primarily human written, and an attestation of compliance with institutional ethical standards, both made in the submission process, not in the PDF"},
     "template": {"value": "USENIX two-column, 10-point Times-Roman or similar on 12-point leading, 7 x 9 inch text block, 8.5 x 11 inch paper, numbered pages; non-conforming papers rejected without review", "source": "https://www.usenix.org/conference/nsdi27/call-for-papers"},
-    "portal": {"value": "per-deadline HotCRP sites (nsdi27spring / nsdi27fall .usenix.hotcrp.com); both NSDI '27 gates closed; NSDI '28 CFP not yet published on 2026-11-24", "source": "https://nsdi27fall.usenix.hotcrp.com/deadlines"},
+    "portal": {"value": "per-deadline HotCRP sites (nsdi27spring / nsdi27fall .usenix.hotcrp.com); both NSDI '27 gates closed; NSDI '28 CFP not yet published on 2026-12-28", "source": "https://nsdi27fall.usenix.hotcrp.com/deadlines"},
     "supplement_policy": {"value": "appendices after the references allowed; paper must stand alone and reviewers are not required to read them; online content critical to the paper goes in the form's auxiliary material", "source": "https://www.usenix.org/conference/nsdi27/call-for-papers"},
     "preprint_policy": {"value": "technical reports such as arXiv allowed only with a different title and system name in the submission", "source": "https://www.usenix.org/conference/nsdi27/call-for-papers"},
     "llm_policy": {"value": "no papers produced entirely or substantively by generative AI (an AI-written section is a violation); attest in HotCRP that text is primarily human written; AI for grammar and clarity encouraged", "source": "https://www.usenix.org/conference/nsdi27/call-for-papers"},

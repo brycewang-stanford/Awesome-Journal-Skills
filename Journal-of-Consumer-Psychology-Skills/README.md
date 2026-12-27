@@ -19,7 +19,7 @@ Twelve agent skills for manuscripts targeted at **Journal of Consumer Psychology
 | Scope | The main claim must speak to consumer psychology, judgment and decision-making, persuasion, emotion, identity, and consumption behavior |
 | Sibling boundary | The paper must explain why it belongs here rather than Journal of Consumer Research, Journal of Marketing Research, Marketing Science, and Psychological Science |
 | Evidence standard | Designs, models, reviews, or qualitative evidence must match psychological mechanism evidence tied to consumer behavior and marketing theory |
-| Source discipline | Current process facts are cited or marked 待核实 |
+| Source discipline | Current process facts are cited, and gaps are listed in the source map |
 
 ## Quick Start
 

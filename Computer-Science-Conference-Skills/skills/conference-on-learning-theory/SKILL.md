@@ -67,9 +67,9 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Verified essentials, COLT 2027 (40th edition, Tokyo, June 28 - July 2, 2027), as of that date:
   - Deadline January 29, 2027 (AoE); expected rebuttal period March 29 to April 2; notification on or before May 3. Style files and submission instructions still read "coming soon".
   - Double-blind; one PDF with a main body of at most 12 PMLR-formatted pages, excluding references and special sections (Ethics, AI statements); no page limit on references and appendices, which must hold all proofs not in the body.
-  - Authors must declare any use of large language models in an "AI usage" section. If submissions exceed reviewing capacity, a per-author cap (estimated at 3 to 5 papers) is applied retroactively and surplus papers are removed at random.
+  - Authors are asked to declare any use of large language models in an "AI usage" section. If submissions exceed reviewing capacity, a per-author cap (estimated at 3 to 5 papers) is applied retroactively and surplus papers are removed at random.
   - No parallel submission to other proceedings conferences or journals, with one exception for papers under review at STOC'27 (a paper accepted there is removed from COLT review). Accepted papers appear in PMLR (or as a 1-page extended abstract on request), and at least one author must present in person.
-- For the full workflow install `colt-skills`; its source map is dated 2026-11-23, before the AI-usage and submission-cap rules above were posted.
+- For the full workflow install `colt-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.

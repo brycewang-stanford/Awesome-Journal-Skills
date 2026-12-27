@@ -10,7 +10,7 @@ English | [简体中文](README.zh-CN.md)
 
 Twelve agent skills for manuscripts targeted at **Research Policy (Research Policy)**. The pack is tuned to innovation, science policy, technology management, entrepreneurship, R&D, and knowledge production; it keeps the manuscript distinct from Strategic Management Journal, Management Science, Industrial and Corporate Change, and Journal of Business Venturing and emphasizes innovation-policy argument linking mechanisms, institutions, and technology evidence.
 
-**Official basis checked 2026-06** (re-check volatile details before submission): see [`resources/official-source-map.md`](resources/official-source-map.md).
+**Official basis checked 2026-12-28** (re-check volatile details before submission): see [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## Why a separate stack?
 

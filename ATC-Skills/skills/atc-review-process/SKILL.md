@@ -61,7 +61,8 @@ legible before the details.
 - **vs. ATC 2026:** the first SIGOPS edition (Hong Kong, November 2026, June deadline) judged a
   separate **two-page extended abstract** in round one and excluded appendices from the page limit.
   ATC 2027 drops the extended abstract, counts appendices, and caps each author at two submissions.
-- **vs. USENIX ATC (retired after ATC '25):** single-round review on a winter deadline with
+- **vs. USENIX ATC (retired after ATC '25):** multi-round review with early rejections and an
+  author-response period (ATC '25 call), 12 pages excluding appendices, a winter deadline, and
   USENIX-funded open access and no APC — do not carry that process forward.
 
 ## Who reads you

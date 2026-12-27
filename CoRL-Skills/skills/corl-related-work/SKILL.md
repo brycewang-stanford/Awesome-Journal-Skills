@@ -30,13 +30,12 @@ Between the late-May CoRL deadline and the early-September decisions (September 
 in 2026), the arXiv state of
 your subfield will change. Norms to apply:
 
-- Work that appeared publicly *after* your submission cannot be held against
-  your novelty; if a reviewer raises it, note the dates factually in the rebuttal
-  and offer a comparison in revision if it is genuinely relevant.
-- Work that was on arXiv well *before* the deadline is fair game even without a
-  venue stamp — this community treats known preprints as citable context. Sweep
-  arXiv thoroughly in deadline month; "it wasn't published yet" does not excuse
-  missing a preprint your reviewers all saw on social media.
+- CoRL 2026 rule: papers published within the **last 4 months** are contemporaneous and
+  need no comparison. If a reviewer raises one, or work that appeared after your
+  submission, note the dates factually in the rebuttal and offer a discussion in revision.
+- CoRL 2026 rule: authors are encouraged to cite all relevant papers but "may be excused
+  for not knowing about" work outside peer-reviewed venues, arXiv-only papers included.
+  Sweep arXiv in deadline month anyway (advice): reviewers often know the preprint.
 - For close concurrent work, add a labeled paragraph ("Concurrent work") that
   differentiates on approach and evidence rather than priority claims.
 
@@ -113,4 +112,5 @@ entries by October.
 
 Verify volume anchors and any new proceedings arrangements at
 https://proceedings.mlr.press/ and the live corl.org pages; this file's anchors
-were checked 2026-07-08.
+were checked 2026-07-08, and the contemporaneous-work rule on 2026-12-28
+(https://www.corl.org/contributions/instruction-for-authors).

@@ -30,7 +30,7 @@ All deadlines are **23:59:59 AoE**; the HotCRP pages display the same instant
 in US Eastern time (e.g., 7:59:59 AM EDT the next morning). Two planning
 facts bite hardest. First, **both S&P 2027 cycles have closed** (the Cycle 2
 paper deadline was November 17, 2026), and S&P 2028 had no published call on
-2026-11-24 — the next door is S&P 2028 Cycle 1, expected around mid-2027 by
+2026-12-27 — the next door is S&P 2028 Cycle 1, expected around mid-2027 by
 the 2027 pattern but not yet announced. Second, HotCRP's 24-hour rule: drafts
 must be in a day early, and server failures in the final 24 hours earn no
 extension.
@@ -55,7 +55,8 @@ T-4w   Full draft; internal adversarial read by a non-author
 T-1w   REGISTRATION: title, abstract, authors+ORCIDs, conflicts,
        Ethics Considerations field on HotCRP — then frozen
 T-0    Paper upload (13 pages + ≤5 refs/appendix, compsoc template)
-T+~7-9w Early-reject notice; if surviving: reviews + 750-word rebuttal
+T+~7-9w Early-reject notice
+T+~10-13w If surviving: reviews + 750-word rebuttal
         (+ ~1-week interactive period if assigned)
 T+~13-16w Decision: Accept (shepherded camera-ready) / Reject
 ```
@@ -68,7 +69,8 @@ not intentions.
 ## Branch plans for the outcomes
 
 - **Accept** — expect a draft meta-review plus a shepherd who checks concerns
-  off as the camera-ready resolves them; budget real revision time, not a
+  off as the camera-ready resolves them (unresolved ones stay in the
+  published meta-review); budget real revision time, not a
   formatting pass (`ieeesp-camera-ready`).
 - **Interactive rebuttal** (before the decision, if the PC assigns it) — the
   only chance to add requested results, with a revised PDF, inside about a

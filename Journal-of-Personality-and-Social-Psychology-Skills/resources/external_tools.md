@@ -32,7 +32,7 @@ verify any JPSP-specific policy in [`official-source-map.md`](official-source-ma
   `fSRM` (social relations model), round-robin/SRM designs
 - Effect sizes & uncertainty: `effectsize`, `MOTE`, bootstrapped CIs (`boot`)
 - **Internal meta-analysis across your own studies:** `metafor` (random-effects, forest plots),
-  `meta` — pool effects from the studies in the package (a JARS/IRGP expectation)
+  `meta` — pool effects from the studies in the package (an IRGP expectation)
 - Reproducibility: `renv` (pin versions), `papaja` (APA-formatted R Markdown manuscripts), `targets`
 
 ### Python
@@ -54,23 +54,25 @@ verify any JPSP-specific policy in [`official-source-map.md`](official-source-ma
   analysis; clearly mark **registered vs. exploratory** analyses in the manuscript.
 - **Registered Reports:** Stage-1 protocol (intro + methods + analysis plan) reviewed before data;
   JPSP publishes Registered Reports.
-- **Trusted repositories for data/code/materials:** OSF, ResearchBox, Harvard Dataverse, ICPSR
+- **Trusted repositories for data/code/materials:** ResearchBox, Harvard Dataverse, Zenodo, ICPSR
   (restricted/sensitive data) — JPSP is **TOP Level 2**: state availability and post to a trusted
   repository with persistent identifiers; data must stay available **5+ years** post-publication.
+  APA pages may still point to APA's OSF repository, but there are no new OSF projects since 2026-11-16, and all become read-only after 2027-02-19 (https://www.cos.io/osf-changes, read 2026-12-28).
 
 ## 4. Figures, tables & APA 7th exhibits
 
 - `ggplot2` + `papaja`/`apaTables` for APA-style tables; `sjPlot` (regression/SEM tables and plots);
   raincloud plots and within-subject CIs for repeated measures; forest plots (`metafor`) for the
   internal meta-analysis; path diagrams for SEM (`semPlot`, `lavaanPlot` or `tikz`)
-- Embed tables/figures **in the manuscript text** (JPSP house rule); colorblind-safe palettes;
+- Embed tables/figures **in the manuscript text** (IRGP and PPID instruction); colorblind-safe palettes;
   legible in grayscale; vector output for print
 
 ## 5. Writing & references
 - Reference managers: Zotero, BibTeX/BibLaTeX, EndNote — format to the **APA Publication Manual
   (7th edition)**; the `apa7` LaTeX class or `papaja` produce APA-compliant manuscripts
 - Prepare a **masked manuscript** (no author-identifying information in text, properties, or
-  acknowledgments) plus a separate title page — JPSP uses masked review for all submissions
+  acknowledgments); names and affiliations go in the cover letter, and the first page carries only the
+  title and submission date (IRGP also wants the intro + discussion word count there) — JPSP uses masked review for all submissions
 - Keep the **abstract ≤ 250 words** (up to five keywords); ASC requires a **≤ 200-word statement of
   limitations** after the abstract and a table of limitations
 
@@ -81,19 +83,20 @@ verify any JPSP-specific policy in [`official-source-map.md`](official-source-ma
 | Sections (each independently edited) | **ASC** · **IRGP** · **PPID** — choose one; each has its own editor and portal |
 | Submission portals (Editorial Manager) | ASC `editorialmanager.com/asc` · IRGP `editorialmanager.com/irg` · PPID `editorialmanager.com/pid` |
 | Review model | **Masked review** for all submissions (authors and reviewers mutually masked) |
-| Format | Long-format, **multi-study** packages; APA 7th; **JARS** required; tables/figures embedded |
-| Length | ASC intro + discussion **≤ 3,500 words**; IRGP intro + discussion **≤ 5,000 words**, **≤ 5 studies** in main text; PPID "as succinctly as possible" (no formal word limit); abstract **≤ 250 words**, up to five keywords |
+| Format | Long-format, **multi-study** packages; APA 7th; **JARS** required; tables/figures embedded (IRGP, PPID) |
+| Length | ASC intro + discussion **≤ 3,500 words** (strongly recommended); IRGP intro + discussion **≤ 5,000 words**, **≤ 5 studies** in main text; PPID "as succinctly as possible" (no formal word limit); abstract **≤ 250 words**, up to five keywords |
 | Transparency | **TOP Level 2 (Requirement)**; state data/code/materials repository + preregistration; Registered Reports accepted; **badges not offered** |
 | Submission fee | None — submitting for peer review is free of charge; APC only for gold open access |
 
 ## 7. Cautions
 1. **Pick the right section first.** ASC, IRGP, and PPID are independently edited with their own
    rules; submitting to the wrong section costs you a desk re-route or rejection. Verify the live
-   per-section guidelines — they differ and change (待核实 markers in the source map).
+   per-section guidelines — they differ and change (需复核 markers in the source map).
 2. **Build for length and multiple studies.** JPSP is **not** a short-report journal: reviewers
    expect a developed theory and a coherent multi-study package, not a single experiment.
 3. **Plan the internal meta-analysis up front.** Pooling effects across your own studies (forest
    plot, random-effects estimate) is an explicit IRGP expectation and strengthens any package.
-4. **Mask properly.** Strip identifying text and file metadata; provide a separate title page.
+4. **Mask properly.** Strip identifying text and file metadata; put names and affiliations in the cover
+   letter, not in the manuscript.
 5. **JARS + TOP Level 2 are mandatory, not optional polish.** Report to standard and disclose
    data/code/materials availability and preregistration status to a trusted repository.

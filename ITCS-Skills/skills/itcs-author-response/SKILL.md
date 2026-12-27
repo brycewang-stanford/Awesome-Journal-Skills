@@ -1,17 +1,24 @@
 ---
 name: itcs-author-response
-description: Use to operate under the reality that ITCS has no rebuttal or author-response phase — pre-empting reviewer objections inside the submission, then handling the post-decision situation (camera-ready window on accept, or rerouting and reusing the reviews on reject) since there is no revise-and-resubmit.
+description: Use when planning an ITCS submission under the reality that ITCS has no rebuttal or author-response phase — pre-empting reviewer objections inside the submission, then handling the post-decision situation (camera-ready window on accept, or rerouting and reusing the reviews on reject) since there is no revise-and-resubmit.
 ---
 
 # ITCS Author Response
 
 The defining fact of this skill: **ITCS announces no rebuttal and no author-response phase** (the
 ITCS 2027 call and its dates list none, checked 2026-12-27). Following theory-conference norms, the program committee forms its reviews and reaches accept/reject
-**without any input from you** in between (see
+**without a scheduled input from you** in between (see
 [`itcs-review-process`](../itcs-review-process/SKILL.md)). There is also **no Major Revision** and
 no revise-and-resubmit. So "author response" at ITCS is not a rebuttal-writing task — it is
 (1) doing the rebuttal's *work* inside the submission, before the deadline, and (2) handling the
 situation after the decision lands. Both are covered here.
+
+One exception to expect: at ITCS 2025 and ITCS 2026 the PC, through the chair, communicated with
+authors during review about points such as possible errors or missing attributions (prefaces of the
+[2025](https://drops.dagstuhl.de/storage/00lipics/lipics-vol325-itcs2025/LIPIcs.ITCS.2025.0/LIPIcs.ITCS.2025.0.pdf)
+and [2026](https://drops.dagstuhl.de/storage/00lipics/lipics-vol362-itcs2026/LIPIcs.ITCS.2026.0/LIPIcs.ITCS.2026.0.pdf)
+proceedings).
+Answer such a message quickly and only on the point raised.
 
 ## Part 1 — The rebuttal you write in advance (in the paper)
 

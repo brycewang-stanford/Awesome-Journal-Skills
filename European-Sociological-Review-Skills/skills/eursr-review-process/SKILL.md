@@ -81,7 +81,7 @@ Stress-testing against the panel before submission converts likely screening and
 - *"Why ESR and not a national journal?"* → Surface the comparative mechanism on the first page; ESR
   screens hardest on comparative/theoretical contribution.
 - *"Your macro inference is fragile."* → Use df-aware methods and temper the country-level claim.
-- *"You expected an accept."* → Plan for a substantial R&R; first-round acceptance is rare at ESR.
+- *"You expected an accept."* → Plan for a substantial R&R; first-round acceptance is rare at selective journals.
 
 ## Calibration anchors
 

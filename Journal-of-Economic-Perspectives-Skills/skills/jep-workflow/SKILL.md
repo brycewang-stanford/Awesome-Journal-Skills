@@ -42,10 +42,10 @@ Default assumption: unless the user says otherwise, treat the target as JEP. Ope
 4. `jep-accessibility-and-translation` — strip jargon/notation without dumbing down
 5. `jep-evidence-without-equations` — present evidence credibly with minimal math
 6. `jep-exhibits-for-general-readers` — build self-explanatory figures/tables
-7. `jep-writing-style` — the JEP voice; abstract and opening last
-8. `jep-balance-and-objectivity` — fair to competing views; honest about uncertainty
+7. `jep-balance-and-objectivity` — fair to competing views; honest about uncertainty
+8. `jep-writing-style` — the JEP voice; abstract and opening last
 9. `jep-editor-strategy` — scope/length/symposium negotiation with the team
-10. `jep-submission` — email-proposal preflight (accessibility bar, disclosure, JEL)
+10. `jep-submission` — email-proposal preflight (accessibility bar, disclosure, AI use)
 11. `jep-revision` — after the editor's letter
 
 > `jep-writing-style` is a late polish; do not perfect sentences before the narrative arc and the balance settle.

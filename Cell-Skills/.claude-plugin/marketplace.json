@@ -15,7 +15,7 @@
       "name": "cell-skills",
       "version": "1.2.0",
       "source": "./",
-      "description": "Twelve-skill bundle covering the Cell manuscript lifecycle: workflow router, scope/significance fit, single-narrative framing, the Highlights + eTOC + Graphical Abstract trio, the ≤150-word Summary, main-text writing, display items, STAR Methods + Key Resources Table, data/code availability, Cell Press author–date references, submission preflight + cover letter, and reviewer rebuttal.",
+      "description": "Twelve-skill bundle covering the Cell manuscript lifecycle: workflow router, scope/significance fit, single-narrative framing, the Highlights + eTOC + Graphical Abstract trio, the ≤150-word Summary, main-text writing, display items, STAR Methods + Key Resources Table, data/code availability, Cell Press numbered superscript references, submission preflight + cover letter, and reviewer rebuttal.",
       "author": {
         "name": "Bryce Wang",
         "email": "brycew6m@stanford.edu"

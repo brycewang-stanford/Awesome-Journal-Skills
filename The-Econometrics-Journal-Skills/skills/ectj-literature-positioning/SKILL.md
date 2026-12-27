@@ -7,7 +7,7 @@ description: Use when positioning a The Econometrics Journal (EctJ) paper agains
 
 Use this to make the novelty legible to econometricians and applied users. At EctJ,
 positioning is differentiation, not a survey: the journal rewards a leading-case,
-path-breaking contribution under a hard limit of about 20 pages including the printed
+path-breaking contribution under a norm of about 20 pages including the printed
 appendix, so a sprawling related-work section is both off-fit and a budget leak. Place the
 paper at a precise seam in the methodological frontier and show that seam matters in
 applications.

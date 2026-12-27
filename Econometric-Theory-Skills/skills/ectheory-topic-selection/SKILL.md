@@ -40,7 +40,8 @@ Signals of a good ET topic:
   Supplement).
 - **Miscellanea** — a dedicated venue for **one or two key innovations** stated and proved
   concisely; typically **fewer than 20 pages, often ~15**. A clean single theorem that sharpens or
-  corrects existing theory is a natural Miscellanea.
+  corrects existing theory is a natural Miscellanea. Direct submission is allowed but infrequent: ET
+  uses the section mainly for Regular Articles shortened during revision.
 - The **ET Interview** is an invited oral-history genre, **not** author-submitted — do not target it.
 
 ## Checklist
@@ -79,7 +80,7 @@ Treat this skill as an executable review pass, not a prose hint. First lock the 
 
 - **Do the pass:** Score the manuscript on venue fit, novelty, evidence readiness, and audience ownership; reject a prestige-only target when a sibling venue owns the contribution more directly.
 - **Return a ledger:** give `claim / evidence / risk / manuscript location` rows, so the next agent can edit rather than rediscover the issue.
-- **Sibling guard:** compare against Journal of Econometrics for applied-method reach, Quantitative Economics for theoretical economics, Econometrica for general theory-plus-economics contribution; if a sibling owns the contribution, recommend re-routing before polishing format.
+- **Sibling guard:** compare against Journal of Econometrics for applied-method reach, Theoretical Economics for economic theory, Econometrica for general theory-plus-economics contribution; if a sibling owns the contribution, recommend re-routing before polishing format.
 - **Stop condition:** do not give submission-ready advice until the pack's `resources/official-source-map.md` has been checked for volatile rules and the manuscript has one concrete fix for the largest venue-specific risk.
 
 ## Output format

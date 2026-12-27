@@ -46,7 +46,7 @@ AEJ: Micro wants the **economics to be the point**: the model should be the *sim
 - [ ] Main result stated as a numbered **Proposition/Theorem** in words a non-specialist can parse
 - [ ] Proof architecture chosen and stated; candidate optima verified global, both directions of a characterization proved
 - [ ] Generality-vs-tractability call made deliberately, with the cost of any simplification stated
-- [ ] Key proofs in main text; appendix carries the rest; main paper self-contained
+- [ ] Key proofs in main text; in-paper appendix carries the rest; paper self-contained without the Supplemental Appendix
 
 ## Anti-patterns
 

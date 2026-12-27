@@ -6,7 +6,7 @@
 *          order by this file, ensuring "a single clean-environment re-run
 *          reproduces everything".
 *
-* Usage: Place this directory under code/ in your project root, change the
+* Usage: Put the .do files of this directory directly in code/ in your project root, change the
 *        global root below to your project root path, then run
 *        `do code/00_master.do` in Stata.
 *===============================================================================

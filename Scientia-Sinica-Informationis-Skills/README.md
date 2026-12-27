@@ -3,7 +3,7 @@
 面向 **《中国科学：信息科学》(SCIENTIA SINICA Informationis, SSI)** 投稿的 12 个智能体技能。
 本刊由**中国科学院**与**国家自然科学基金委员会**共同主办、**《中国科学》杂志社** (Science China Press)
 出版，是**国家级、大信息学科综合中文旗舰**，覆盖**计算机科学与技术、控制科学与控制工程、
-信息与通信工程、微电子与固体电子学**等领域，与英文姊妹刊 **Science China Information Sciences (SCIS)**
+通信与信息系统、微电子与固体电子学、量子信息**等领域，与英文姊妹刊 **Science China Information Sciences (SCIS)**
 并行。本包覆盖从选题定位、中文科技写作、三级审稿、修回答复到录用定稿的全流程。
 
 > English note: this is a **Chinese-language** journal pack for *Scientia Sinica Informationis*
@@ -11,8 +11,8 @@
 > [`README.zh-CN.md`](README.zh-CN.md)。
 
 官方依据核对于 **2026-12-27**：《投稿须知》与官网首页 (scis.scichina.com) 经互联网档案馆快照阅读，
-《中国科学》杂志社政策页直接阅读，SciEngine 关于页（费用）与期刊介绍页（评审）经搜索渲染阅读。完整信源、快照日期与全部
-**待核实** 项见
+《中国科学》杂志社政策页直接阅读，SciEngine 关于页（费用）与期刊介绍页（评审）经搜索渲染阅读。完整信源、快照日期与官方
+未写明的事项见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## 本刊与兄弟刊/姊妹刊有何不同
@@ -36,8 +36,8 @@
 | --- | --- |
 | [`ssi-topic-selection`](skills/ssi-topic-selection/SKILL.md) | 判断该投 SSI（还是英文 SCIS 或计算机学报/自动化学报等兄弟刊），并定栏目（评述/论文/快报）。 |
 | [`ssi-workflow`](skills/ssi-workflow/SKILL.md) | 从选题到录用的全流程编排：投稿、三级审稿、修回轮次、校样定稿。 |
-| [`ssi-writing-style`](skills/ssi-writing-style/SKILL.md) | 中文科技写作规范：首页弧线、中英文双语摘要、关键词、量与单位、参考文献、中图分类号。 |
-| [`ssi-related-work`](skills/ssi-related-work/SKILL.md) | 相关工作与文献综述：讲清差异（delta）、覆盖国内外文献、避免自引泄露。 |
+| [`ssi-writing-style`](skills/ssi-writing-style/SKILL.md) | 中文科技写作规范：首页弧线、中英文双语摘要、关键词、量与单位、参考文献。 |
+| [`ssi-related-work`](skills/ssi-related-work/SKILL.md) | 相关工作与文献综述：讲清差异（delta）、覆盖国内外文献、避免过度自引。 |
 | [`ssi-experiments`](skills/ssi-experiments/SKILL.md) | 实验设计与呈现：证据与主张相称、公平对比、仿真/实测区分、统计与消融。 |
 | [`ssi-reproducibility`](skills/ssi-reproducibility/SKILL.md) | 可复现性：数据/代码可用性声明、实验可重复、来源固定。 |
 | [`ssi-supplementary`](skills/ssi-supplementary/SKILL.md) | 附录/补充材料/多媒体附件：正文与补充的划分原则。 |
@@ -51,7 +51,7 @@
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 信源、URL 与访问日期、已核实事实、访问方式说明、待核实清单。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 信源、URL 与访问日期、已核实事实、访问方式说明、官方未写明事项清单。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | SSI 官网、投稿系统、SciEngine、LaTeX 模板等入口与交叉核实 surface。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 按栏目 × 贡献形状的写作范式坐标，避免与 SCIS 及兄弟刊混淆。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 一篇虚构信息科学论文"中英文摘要 + 引言"的改写前后对照。 |
@@ -98,8 +98,8 @@ Scientia-Sinica-Informationis-Skills/
 ## 事实纪律
 
 本包区分三类陈述：**已核实事实**（可双源追溯到信源地图，如主办单位、栏目、月刊、
-90 天改投条款）、**报道级事实**（仅单一 surface 提及，如"三校"表述）、
-**不可确认项**（标 **待核实**，如影响因子、录用率、两刊转投细则）。凡以"已核实"口吻陈述报道级/不可确认内容，均按 bug 处理，
+90 天改投条款）、**报道级事实**（仅由搜索渲染读到，如单盲、收费金额）、
+**官方未写明的事项**（已读官方文件而无规定，如录用率、校对轮次、两刊转投）。凡以"已核实"口吻陈述报道级或官方未写明的内容，均按 bug 处理，
 以官网当期页面为准修正。绝不杜撰数字。
 
 ## 许可

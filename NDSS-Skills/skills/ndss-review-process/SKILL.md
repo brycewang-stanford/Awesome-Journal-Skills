@@ -65,7 +65,7 @@ the misreading happen.
 
 Any reviewer can flag a submission as ethically fraught; flagged papers get examined by an
 ERB drawn from the TPC. It evaluates harm handling against community norms (the Menlo
-Report is the CFP's named reference), and its judgment can override technical enthusiasm.
+Report is the CFP's named reference), and the CFP allows rejection on ethical grounds regardless of scientific merit.
 Papers are not penalized *for* doing dangerous-looking research — they are penalized for
 doing it without visible reasoning about harm, consent, and disclosure. The ERB reads the
 Ethics Considerations section as your testimony; write it before submission as if the

@@ -24,7 +24,7 @@ description: Use when building the conceptual exhibits of an Academy of Manageme
 | 2x2 (or NxM) typology | The phenomenon has theoretically distinct types | Two theory-derived dimensions; mutually exclusive, jointly exhaustive cells; ideally theorized transitions between cells (cf. Oliver's antecedent-conditions × responses logic, AMR 1991, DOI 10.5465/amr.1991.4279002) |
 | Multi-level framework | The action spans individual ↔ collective | Levels as horizontal bands; emergence (bottom-up) and top-down arrows labeled |
 | Variance/relational model | Core constructs and their specified links | Constructs as nodes; arrows labeled with proposition numbers and form (causal/moderating/mediating) |
-| Propositions table | There are many propositions | Pn | statement | underlying mechanism | boundary condition |
+| Propositions table | There are many propositions | One row each: Pn, statement, underlying mechanism, boundary condition |
 
 ## Design rules (what reviewers check)
 
@@ -46,7 +46,7 @@ description: Use when building the conceptual exhibits of an Academy of Manageme
 
 If any exhibit reports a number estimated from data, the manuscript is a misfiled empirical
 paper. A construct-definition table also supports construct clarity (Suddaby, AMR 2010, DOI
-10.5465/amr.2010.0419).
+10.5465/amr.35.3.zok346).
 
 ## Propositions table template
 

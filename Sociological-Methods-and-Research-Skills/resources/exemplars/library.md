@@ -6,7 +6,7 @@
 > *Sociological Methods & Research* journal record. Papers that could not be fully verified as SMR were
 > **omitted** — this is deliberately a clean list rather than a long, uncertain one.
 >
-> **Sibling-confusion guard.** SMR is **NOT** *Sociological Methodology* (the **ASA annual**, also
+> **Sibling-confusion guard.** SMR is **NOT** *Sociological Methodology* (the **ASA** journal, also
 > SAGE; different editorial model), *Psychological Methods* (APA), *Political Analysis* (poli-sci
 > methods), *Structural Equation Modeling*, or the *Journal of Educational and Behavioral Statistics*.
 > Every entry's `10.1177/...49124...` DOI and SAGE/SMR imprint were checked to avoid attributing a
@@ -99,7 +99,7 @@ For each, ask the self-check before claiming your paper is "SMR-shaped." Model y
 
 ### Social networks (develop, new measure)
 
-- **Phillips, Levy & Sampson, "The Social Integration of American Cities: Network Measures of Connectedness Based on Everyday Mobility Across Neighborhoods," Sociological Methods & Research 2021, 50(3):1110–1149.** DOI `10.1177/0049124119852386`.
+- **Phillips, Levy, Sampson, Small & Wang, "The Social Integration of American Cities: Network Measures of Connectedness Based on Everyday Mobility Across Neighborhoods," Sociological Methods & Research 2021, 50(3):1110–1149.** DOI `10.1177/0049124119852386`.
   - **Why it is an exemplar:** develops network measures of neighborhood connectedness and demonstrates
     them on real mobility data — a new measurement tool with a substantive demonstration.
   - **Self-check:** does your new measure travel beyond the one dataset that motivated it?
@@ -119,7 +119,7 @@ For each, ask the self-check before claiming your paper is "SMR-shaped." Model y
 | Decomposition | Breen, Karlson & Holm, "Reformulation of the KHB Method" | 2021, 50(2):901–912 | Develop (drop-in tool) |
 | Age–period–cohort | Luo & Hodges, "Age-Period-Cohort-Interaction Model" | 2022, 51(3):1164–1210 | Develop (new model) |
 | Computational text | Nelson, "Computational Grounded Theory" | 2020, 49(1):3–42 | Develop (framework + workflow) |
-| Social networks | Phillips, Levy & Sampson, "Social Integration of American Cities" | 2021, 50(3):1110–1149 | Develop (new measure) |
+| Social networks | Phillips, Levy, Sampson, Small & Wang, "Social Integration of American Cities" | 2021, 50(3):1110–1149 | Develop (new measure) |
 
 ---
 
@@ -127,7 +127,7 @@ For each, ask the self-check before claiming your paper is "SMR-shaped." Model y
 
 To keep the list zero-hallucination:
 
-- Any candidate whose only hits were on **Sociological Methodology** (the ASA annual), *Psychological
+- Any candidate whose only hits were on **Sociological Methodology** (the ASA journal), *Psychological
   Methods*, *Political Analysis*, *Structural Equation Modeling*, or the *Journal of Educational and
   Behavioral Statistics* pages was excluded by the sibling-confusion guard, regardless of topical fit.
 - Classic, heavily-cited items that surface under the SMR record (e.g., older SEM fit-index and

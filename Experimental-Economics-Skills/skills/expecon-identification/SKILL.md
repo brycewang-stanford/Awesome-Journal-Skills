@@ -18,7 +18,7 @@ In observational economics, identification is an argument about why selection do
 
 ### 1. The two gates (binary; check first)
 
-- **No deception (hard gate).** Experimental Economics only considers studies that **do not deceive participants** and in which participants are incentivized (检索于 2026-12-27；以官网为准). This is the single most common cause of an ExpEcon desk reject. Deception includes: false information about other participants or their choices, fabricated feedback, rigged "random" draws, misrepresenting payoffs or the true purpose in a payoff-relevant way, and confederates posing as subjects. **Acceptable** practices that are *not* deception: withholding (not misstating) information, abstract/neutral framing, the strategy method, and not naming the hypothesis. If a design needs deception to work, it cannot be saved by disclosure — redesign it.
+- **No deception (hard gate).** Experimental Economics only considers studies that **do not deceive participants** and in which participants are incentivized (检索于 2026-12-27；以官网为准). The journal's pages give no definition or list; by common practice in experimental economics, deception includes: false information about other participants or their choices, fabricated feedback, rigged "random" draws, misrepresenting payoffs or the true purpose in a payoff-relevant way, and confederates posing as subjects. **Acceptable** practices that are *not* deception: withholding (not misstating) information, abstract/neutral framing, the strategy method, and not naming the hypothesis. If a design needs deception to work, it cannot be saved by disclosure — redesign it.
 - **Salient real incentives.** Choices must be **incentivized with real consequences**. Verify the payment mechanism is **incentive compatible**: BDM/random-lottery for valuations and risk, strategy-method payoffs that match the decision being elicited, one-randomly-paid-round to avoid wealth/hedging effects, and truthful-reporting mechanisms where beliefs are elicited (e.g., a proper scoring rule, ideally binarized/BSR to be robust to risk preferences). State the ECU→money conversion and the realized average payment.
 
 ### 2. Randomization & control
@@ -53,7 +53,7 @@ Report the magnitude in interpretable units; route the full battery to the appen
 run end-to-end (synthetic data, real returns) is in the [JF execution walkthrough](../../../Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md).
 ## Checklist
 
-- [ ] **No deception** confirmed against the ESA definition; if borderline, the borderline practice is named and defended as non-deceptive
+- [ ] **No deception** confirmed against the list above; if borderline, the borderline practice is named and defended as non-deceptive
 - [ ] Payment mechanism is **incentive compatible** for every elicited object; ECU→money rate and realized payments reported
 - [ ] Random assignment documented; balance + comprehension reported; treatment not confounded with session/cohort
 - [ ] Comprehension-check handling pre-specified; order/learning addressed
@@ -75,7 +75,7 @@ A trust-game variant gives second movers feedback on first movers' transfers. To
 
 ## Referee pushback mapped to the fix
 
-- *"Is this deception?"* → Name the procedure, classify it against the ESA definition (withholding/abstract framing/strategy method = OK; false feedback/fake co-players/rigged draws = not OK), and quote the instructions.
+- *"Is this deception?"* → Name the procedure, classify it by common experimental practice (withholding/abstract framing/strategy method = OK; false feedback/fake co-players/rigged draws = not OK), and quote the instructions.
 - *"The belief elicitation isn't incentivized."* → Switch to a proper/binarized scoring rule and report it; flat-payment beliefs are not data.
 - *"Treatment is confounded with session."* → Show treatments were interleaved or randomized within session, or re-run; do not hand-wave.
 - *"The effect is just confusion."* → Report comprehension pass rates by treatment and re-run excluding failers; show the gap persists.

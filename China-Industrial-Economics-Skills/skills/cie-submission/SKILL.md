@@ -1,6 +1,6 @@
 ---
 name: cie-submission
-description: Use for the pre-submission preflight to 《中国工业经济》 (China Industrial Economics) — checking length (~2.5万字/18+ pages), 450–500-char abstract + 3–5 keywords, the five abstract components, three-level headings, footnote (页下注) + 实引 reference conventions, the data/code-on-acceptance requirement, double-blind anonymity, and the online system. Verify every rule against the journal's current 投稿（修改）指南.
+description: Use for the pre-submission preflight to 《中国工业经济》 (China Industrial Economics) — checking length (~2.5万字/18+ pages), 450–500-char abstract + 3–5 keywords, the five abstract components, three-level headings, footnote (页下注) + 实引 reference conventions, the data/code requirement (after initial screening and again on acceptance), double-blind anonymity, and the online system. Verify every rule against the journal's current 投稿（修改）指南.
 ---
 
 # 投稿前 preflight（cie-submission）
@@ -43,7 +43,7 @@ description: Use for the pre-submission preflight to 《中国工业经济》 (C
 
 ## 匿名评审 hygiene
 
-- [ ] 正文/注释/致谢去除可识别作者身份的信息
+- [ ] 正文/注释/致谢去除可识别作者身份的信息（指南要求列[作者简介]、致谢与全部作者联系方式，但未说明匿名稿如何处理——以投稿系统当次提示为准）
 - [ ] 自引改第三人称或匿名占位
 - [ ] 文件属性（作者名）已清除
 - [ ] 重复率自查 ≤ 5%（含自引已发表内容）
@@ -70,12 +70,12 @@ description: Use for the pre-submission preflight to 《中国工业经济》 (C
 | 项目 | 绿（可投） | 红（必退修） |
 |------|-----------|--------------|
 | 篇幅/摘要 | ~2.5 万字 18 页、摘要 450—500 字 | 公式 > 50% / 漏中图分类号 |
-| 注释/实引 | 当页页下注、文中注与文后注对应 | 尾注夹注 / 引非学术文献 |
+| 注释/实引 | 说明性注释用当页页下注、文中注与文后注对应 | 注释写成尾注 / 引非学术文献 |
 | 三线表 | ≤6 列、无竖线、有来源 | 截图 Stata 输出 |
 | 数据代码 | 原始数据+处理+程序齐备 | 完全未准备 |
 | 匿名 | 正文/属性已去身份 | 残留作者名/可识别自引 |
 
-> 上述字数、列数为经验锚点；正式体例以官网最新《投稿（修改）指南》为准，投前必查。
+> 上述篇幅、摘要字数、公式占比、注释与数据代码要求出自官方指南；"≤6 列"为经验锚点。正式体例以官网最新《投稿（修改）指南》为准，投前必查。
 
 ## 微型走查：智能制造试点 × TFP 稿件的 preflight
 
@@ -83,7 +83,7 @@ description: Use for the pre-submission preflight to 《中国工业经济》 (C
 
 ## 编辑部技术性退回 × 修法
 
-- "注释格式不符" → 全文改当页页下注、每页①②单独排序，删尾注/夹注。
+- "注释格式不符" → 说明性注释全文改当页页下注、每页①②单独排序，不用尾注；文献引用仍用"作者（年份）"文中注，不要删。
 - "文中引用与参考文献对不上（违反实引）" → 逐条比对文中注与文后注，删多删漏。
 - "请提交可复现材料 / 双盲稿仍可识别作者" → 打包原始数据+处理+程序；清文件属性、改自引、删机构基金可识别信息。
 

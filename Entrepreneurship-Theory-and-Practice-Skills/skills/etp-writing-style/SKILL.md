@@ -16,7 +16,7 @@ description: Use when the prose, abstract, or introduction of an Entrepreneurshi
 ## The ETP voice
 
 ETP prose is **theory-forward and accessible**.
-It is more conceptual than a finance journal and more practitioner-aware than a pure-theory management outlet — the USASBE heritage means a reader expects the writing to *connect to entrepreneurial reality*.
+It is more conceptual than a finance journal and more practitioner-aware than a pure-theory management outlet — so the writing should *connect to entrepreneurial reality*.
 The hallmark is a paper that a sophisticated scholar reads for the theory and a thoughtful practitioner reads for the implication, without either feeling shortchanged.
 Write in **APA** style, in clear declarative prose, and keep the entrepreneurial phenomenon concrete (real venturing situations, not abstractions about "organizations").
 

@@ -71,7 +71,7 @@ ask the self-check before claiming your paper is "_Developmental Psychology_-sha
 
 - **Eisenberg, Vidmar, Spinrad, Eggum, Edwards, Gaertner & Kupfer, "Mothers' Teaching Strategies and
   Children's Effortful Control: A Longitudinal Study," _Developmental Psychology_ 2010, 46(5):1294–1308.**
-  Verified: DOI 10.1037/a0020376.
+  Verified: DOI 10.1037/a0020236.
   - **Why it is an exemplar:** a multi-wave study connects parenting to the **development of effortful
     control**, modeling within-person change and the role of a parenting input — the prototypical
     trajectory-plus-mechanism contribution this venue rewards.
@@ -80,9 +80,9 @@ ask the self-check before claiming your paper is "_Developmental Psychology_-sha
 
 ### Multi-generation / life-course longitudinal (cumulative advantage across generations)
 
-- **Burger & Mortimer, "The Long Arm of Adolescent Educational Expectations: A Three-Generation
-  Longitudinal Study of the Persistence of Family Advantage," _Developmental Psychology_ 2021** (verified
-  via DOI 10.1037/dev0001238; confirm exact volume(issue):pages on APA PsycNET).
+- **Burger & Mortimer, "Socioeconomic Origin, Future Expectations, and Educational Achievement: A
+  Longitudinal Three-Generation Study of the Persistence of Family Advantage," _Developmental Psychology_
+  2021, 57(9):1540–1558.** Verified: DOI 10.1037/dev0001238.
   - **Why it is an exemplar:** a life-course, multi-generation longitudinal design tracks how family
     advantage persists across generations — a lifespan/intergenerational developmental claim that uses
     long-horizon data to test transmission, the broad end of this journal's remit.
@@ -99,7 +99,7 @@ ask the self-check before claiming your paper is "_Developmental Psychology_-sha
 | Self-regulation / preschool→adolescence | Shoda, Mischel & Peake, "Predicting Adolescent…" | 1990, 26(6):978–986 | Longitudinal prediction |
 | School readiness / attention | NICHD ECCRN, "Do Children's Attention Processes Mediate…" | 2003, 39(3):581–593 | Large-panel mediation |
 | Effortful control / parenting | Eisenberg et al., "Mothers' Teaching Strategies…" | 2010, 46(5):1294–1308 | Multi-wave longitudinal |
-| Life course / intergenerational | Burger & Mortimer, "The Long Arm of Adolescent…" | 2021 (DOI 10.1037/dev0001238) | Three-generation longitudinal |
+| Life course / intergenerational | Burger & Mortimer, "Socioeconomic Origin, Future Expectations…" | 2021, 57(9):1540–1558 | Three-generation longitudinal |
 
 ---
 

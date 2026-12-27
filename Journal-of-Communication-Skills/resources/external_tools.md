@@ -97,7 +97,7 @@ access terms before use, and verify any JoC-specific policy in
 
 ## 7. Cautions
 1. **Verify volatile specifics** (editors, exact caps, fee/APC, accepted formats, open-science wording)
-   on the official OUP/ICA pages — they change; unverified items are marked 待核实.
+   on the official OUP/ICA pages — they change; unverified items are marked 需复核.
 2. **Anonymize properly** — JoC is double-anonymous; remove identifiers from the main document *and*
    supplemental materials, and write self-citations in the third person.
 3. **Match method to tradition** — JoC judges quantitative, computational, qualitative, and critical

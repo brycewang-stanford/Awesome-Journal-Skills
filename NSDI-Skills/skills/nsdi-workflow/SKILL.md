@@ -30,11 +30,11 @@ this cycle's snapshot and re-pull the HotCRP `/deadlines` pages before acting.
 (Submission cutoffs are 11:59 pm US EDT; the artifact cutoffs are 11:59 PM US PDT for
 spring and US PST for fall.)
 
-Where "today" (2026-11-24) sits: both '27 submission gates are closed; fall authors
-await the December 8 notification, and accepted fall papers face a tight December 18
-artifact deadline. A fresh paper's next gate is the **NSDI '28 spring deadline**, whose
-CFP (dates, time zone, rule changes) was not yet published — the NSDI '28 page is an
-empty placeholder — so plan the backward schedule against an unknown date and re-pull
+Where "today" (2026-12-28) sits: both '27 submission gates are closed, and the fall
+notification (December 8) and artifact deadline (December 18) have passed; accepted fall
+papers owe final files by March 4, 2027. A fresh paper's next gate is an **NSDI '28
+deadline**. USENIX lists NSDI '28 for May 9-11, 2028 in Santa Clara, CA, but its CFP
+(deadlines, time zone, rule changes) is not yet published, so plan the backward schedule against an unknown date and re-pull
 it the day the CFP appears.
 
 ## One project, four legal paths through the cycle
@@ -79,7 +79,8 @@ December). Productive uses that pay off regardless of outcome:
   (`nsdi-artifact-evaluation`), and the Community Award requires public code/data by
   the final-papers deadline.
 - Keep the testbed alive and re-runnable; a one-shot revision letter often demands new
-  experiments on a 3-4 month fuse, and a decommissioned cluster turns a feasible
+  experiments on a short fuse (in the '27 cycle about eight weeks from the July 23 spring
+  notification to the September 17 deadline), and a decommissioned cluster turns a feasible
   revision into a forfeit.
 - Draft the extension or the next paper; do **not** submit the same work elsewhere —
   concurrent submission violates USENIX policy.

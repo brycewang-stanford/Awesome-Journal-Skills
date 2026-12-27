@@ -8,7 +8,7 @@ description: Use when running the final pre-submission preflight for the America
 The last check before pressing submit on **Editorial Manager** (`editorialmanager.com/ajps`). AJPS is
 **double-blind**, so the most common avoidable failure is an under-anonymized manuscript — and AJPS's
 anonymizing rules are strict (no acknowledgments, funding lines, or conference mentions, third-person
-self-citation). Official AJPS baseline checked 2026-06-20; live-check Editorial Manager prompts before upload.
+self-citation). Official AJPS baseline re-verified 2026-11-24; live-check Editorial Manager prompts before upload.
 
 ## When to trigger
 
@@ -16,7 +16,7 @@ self-citation). Official AJPS baseline checked 2026-06-20; live-check Editorial 
 - Unsure which files/metadata Editorial Manager expects
 - Confirming the chosen type's cap is met and the manuscript is fully anonymized
 
-## Process facts (official baseline checked 2026-06-20)
+## Process facts (official baseline re-verified 2026-11-24)
 
 - **Owner / publisher:** Midwest Political Science Association (MPSA) / **Wiley**.
 - **Portal:** **Editorial Manager** (`http://www.editorialmanager.com/ajps/`).

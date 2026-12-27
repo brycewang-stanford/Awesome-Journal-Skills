@@ -15,7 +15,7 @@
 
 ## Anonymized Manuscript
 
-### Abstract (within current AMJ word limit)
+### Abstract (no more than 200 words)
 
 A single paragraph: the question and its theoretical motivation; the design and data; the key findings; the theoretical contribution. State what you do and what you find before significance.
 
@@ -36,14 +36,14 @@ A single paragraph: the question and its theoretical motivation; the design and 
 
 #### Mechanism and focal hypothesis
 ... antecedent → mechanism → outcome (direction/form)
-> **H1:** ...
+> *Hypothesis 1.* ...
 
 #### Mediation (process)
-> **H2:** ... (theorized a priori)
+> *Hypothesis 2.* ... (theorized a priori)
 
 #### Moderation / boundary condition
 ... (substantive reason the slope changes)
-> **H3:** ...
+> *Hypothesis 3.* ...
 
 > Insert **Figure 1** (theoretical model) — boxes/arrows map one-to-one to H1–Hk.
 
@@ -90,7 +90,7 @@ A single paragraph: the question and its theoretical motivation; the design and 
 
 ### References
 
-Alphabetical, AOM/APA style. Every in-text citation appears here and vice versa. Include the canonical theory works for the focal domain.
+Alphabetical, AOM Style Guide format (not APA). Every in-text citation appears here and vice versa. Include the canonical theory works for the focal domain.
 
 ### Tables and Figures
 

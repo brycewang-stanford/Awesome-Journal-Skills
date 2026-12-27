@@ -19,7 +19,7 @@ The 2026-volume sources (OOPSLA 2026 track page, `oopsla26.hotcrp.com`, the
 TYPES/announce CFP, SPLASH 2026 pages, PACMPL Vol. 10 Issue OOPSLA1 front
 matter, SIGPLAN series pages and Empirical Evaluation Guidelines) were checked
 on 2026-07-08 through search-engine renderings, because the gateway then
-returned HTTP 403; the full audit trail, including every item still marked
+returned HTTP 403; the full audit trail, including the one item still marked
 待核实, is in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
@@ -71,8 +71,8 @@ its single-deadline SIGPLAN siblings:
 Reviewing is double-anonymous and multi-stage; the Review Committee chairs
 serve as PACMPL Associate Editors and rotate per volume (2027: Nadia
 Polikarpova and Ilya Sergey; 2026: Anders Møller and Işıl Dillig). As of
-2026-11-24, OOPSLA 2027 Round 1 has closed (author response December 1–5,
-2026) and **Round 2 (April 7, 2027) is the next open door**.
+2026-12-28, OOPSLA 2027 Round 1 has closed (notification December 18, 2026;
+revisions due January 22, 2027) and **Round 2 (April 7, 2027) is the next open door**.
 
 ## The twelve skills
 
@@ -120,7 +120,7 @@ Campaign order, each linking to its neighbors:
 ## Resources
 
 - [`resources/official-source-map.md`](resources/official-source-map.md) —
-  every fact, its URL, its access date, and the 待核实 register.
+  every fact, its URL, its access date, and the recheck and 待核实 lists.
 - [`resources/external_tools.md`](resources/external_tools.md) — the live
   systems (track page, HotCRP, artifact track, ACM DL) and what to check in
   each.
@@ -167,5 +167,5 @@ breadth version of what this pack covers in depth.
   the HotCRP instance, and the SPLASH dates page; the source map lists what
   was and was not directly verifiable at build time.
 - Round deadlines, page caps, response-window mechanics, artifact-track
-  scheduling, APC amounts, and chair names all rotate per volume. The 待核实
-  register in the source map is the first thing to retire as pages open.
+  scheduling, APC amounts, and chair names all rotate per volume. The recheck
+  list in the source map is the first thing to retire as pages open.

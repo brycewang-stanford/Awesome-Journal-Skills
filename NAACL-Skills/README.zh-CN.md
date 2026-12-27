@@ -19,7 +19,7 @@ NLP）等工作坊随会举办。
 2. **NAACL 不是每年都开。** 当 ACL 主会在美洲举办时，分会当年停办——
    没有 NAACL 2023，也没有 NAACL 2026（ACL 2026 在圣迭戈举行）。下一届
    **NAACL 2027** 已公布：**2027 年 6 月 1–5 日，旧金山**，对应 ARR 2026 年
-   10 月周期（投稿截止 2026-10-12），commit 截止 2026-12-23；该周期与
+   10 月周期（投稿截止 2026-10-12），commit 截止 2026-12-23（已过）；该周期与
    COLING 2027 共用，commit 时须指定首选会议。因此"投 NAACL"实质上是在为
    一个有时并不存在的会议规划 ARR 时间线，必须自带备选路线。
 
@@ -27,15 +27,15 @@ NLP）等工作坊随会举办。
 网站与征稿、更名投票公告、2027 届占位网站、ARR 的 CFP 与日期页，以及 ACL
 Anthology 的 NAACL 与 Findings 卷目。核验时网络网关拦截了对官方域名的直接
 抓取，因此所有事实均通过对精确官方 URL 的搜索引擎渲染结果确认，并与 ACL
-Member Portal 公告交叉核对。**2026-11-24 已直接抓取复核** NAACL 2027 网站、
-征稿与 FAQ 以及 ARR 的 CFP 与日期页——完整来源链、访问日期与所有 **待核实** 条目见
+Member Portal 公告交叉核对。**2026-12-27 已直接抓取复核** NAACL 2027 网站、
+征稿与 FAQ 以及 ARR 的 CFP 与日期页——完整来源链、访问日期与所有需复查的条目见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## 本包的 NAACL 特色
 
 - **先查日历，再查格式。** 所有涉及截止日期的技能，第一步都是"当前 ARR
   周期究竟通向哪一届 NAACL？"——年年开会的 venue 的作者从不需要问这个问题。
-- **commit 是一个策略动作。** ARR 评审在 *ACL 家族内可携带；评审包是等
+- **commit 是一个策略动作。** ARR 评审在 *ACL 家族内可携带（自 meta-review 发布起 6 个月内有效）；评审包是等
   NAACL、转投兄弟会议、还是带修改说明重进 ARR，被当作有决策树支撑的一级
   决策来处理。
 - **美洲身份是可操作的约束，不是口号。** 技能里落实为：社区所有的语言数据
@@ -49,7 +49,7 @@ Member Portal 公告交叉核对。**2026-11-24 已直接抓取复核** NAACL 20
 
 | 技能 | 职责一句话 |
 | --- | --- |
-| [`naacl-topic-selection`](skills/naacl-topic-selection/SKILL.md) | 按时机、受众与主题赛道在 NAACL 与 ACL/EMNLP/EACL/AACL/LREC-COLING/TACL/ML 会议之间选路，不按想象中的档次排名。 |
+| [`naacl-topic-selection`](skills/naacl-topic-selection/SKILL.md) | 按时机、受众与主题赛道在 NAACL 与 ACL/EMNLP/EACL/AACL/COLING/LREC/TACL/ML 会议之间选路，不按想象中的档次排名。 |
 | [`naacl-workflow`](skills/naacl-workflow/SKILL.md) | 管理"跳年"日历：临时倒排计划、里程碑负责人、commit/等待/改投的决策树。 |
 | [`naacl-submission`](skills/naacl-submission/SKILL.md) | ARR 上传前审计：周期核对、格式/匿名/checklist 三道闸，以及静默决定命运的表单声明。 |
 | [`naacl-writing-style`](skills/naacl-writing-style/SKILL.md) | 把每个结论限定到实测的语言与变体；让带注释的例句承担论证；写出能预判审稿意见的 Limitations。 |
@@ -58,7 +58,7 @@ Member Portal 公告交叉核对。**2026-11-24 已直接抓取复核** NAACL 20
 | [`naacl-reproducibility`](skills/naacl-reproducibility/SKILL.md) | 把 Responsible NLP checklist 当合同答；钉死模型、prompt 与逐语言预处理；如实申报发布级别。 |
 | [`naacl-artifact-evaluation`](skills/naacl-artifact-evaluation/SKILL.md) | 按 checklist 交叉盘问的标准打包数据/prompt/标注指南，妥善处理社区所有与原住民语言数据的约束。 |
 | [`naacl-supplementary`](skills/naacl-supplementary/SKILL.md) | 在四个审阅层级间分配材料；为例句注释的三行成本做预算；不让任何结论只活在无义务层级。 |
-| [`naacl-review-process`](skills/naacl-review-process/SKILL.md) | 建模"ARR 出评审、NAACL 出决定"的两段机器、主会与 Findings 的分流机制，以及停办年后异常深的 commit 池。 |
+| [`naacl-review-process`](skills/naacl-review-process/SKILL.md) | 建模"ARR 出评审、NAACL 出决定"的两段机器、主会与 Findings 的分流机制，以及停办年对 commit 的影响。 |
 | [`naacl-author-response`](skills/naacl-author-response/SKILL.md) | 把短暂的窗口花在能改变"冻结记录"的地方——那份记录将在 commit 阶段被 NAACL SAC 重读。 |
 | [`naacl-camera-ready`](skills/naacl-camera-ready/SKILL.md) | 把承诺清单与去匿名化合并进 Anthology 终版；恢复社区致谢；保住姓名中的重音符号。 |
 
@@ -66,7 +66,7 @@ Member Portal 公告交叉核对。**2026-11-24 已直接抓取复核** NAACL 20
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 14 条来源（URL + 访问日期）、已核验事实清单、访问方式说明与待核实清单。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 14 条来源（URL + 访问日期）、已核验事实清单、访问方式说明与复查清单。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 官方在线入口，及上传前按序执行的五轮作者侧核验。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 5 篇经 Anthology 核验的 NAACL 论文（2013-2022）作为写作范本，附防误归 venue 的排除清单。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 一篇虚构的语码转换 QA 论文开头，从"无范围界定"逐步重建为 NAACL 语域。 |
@@ -102,9 +102,9 @@ claude plugin install naacl-skills
 | **ARR 周期** | OpenReview 上按月份/年份标识的一轮 ACL Rolling Review，产出评审与 meta-review；本身不是录取。 |
 | **Commitment** | 作者主动把完整评审包转交给某届 NAACL 请求决定的动作。 |
 | **Findings of NAACL** | 面向"扎实但主会容量之外"论文的存档录取层级，收录于 ACL Anthology；报告形式随届次而变。 |
-| **停办年** | ACL 主会在美洲举办、NAACL 当年不开的年份（2023、2026）；评审包只能等待、改投或修改重投。 |
+| **停办年** | ACL 主会在美洲举办、NAACL 当年不开的年份（2023、2026）；评审 6 个月内有效，评审包只能改投或修改重投。 |
 | **Limitations 节** | 结论之后强制且不计页数的一节；缺失即构成 ARR CFP 明文的 desk-reject 理由。 |
-| **Responsible NLP checklist** | 投稿时随附的问卷；误导性回答本身即是 desk-reject 理由——本包把它当合同对待。 |
+| **Responsible NLP checklist** | 投稿问卷（2026 年 10 月起为单独表单，截止后 48 小时内提交）；误导性回答本身即是 desk-reject 理由——本包把它当合同对待。 |
 | **AoE** | Anywhere on Earth（UTC-12），所有 ARR 截止时间使用的时钟。 |
 | **待核实** | 本包的标记：截至访问日期未能在官方渲染结果中钉死的任何陈述。 |
 
@@ -113,7 +113,7 @@ claude plugin install naacl-skills
 [`ACL-Skills`](../ACL-Skills/)、[`EMNLP-Skills`](../EMNLP-Skills/) 与本包
 覆盖共用同一套评审机器、但身份与日历不同的三个 venue。分工原则：各包只在
 自己 venue 的决策需要的范围内叙述 ARR 通用机制；而本包独有的内容——停办年
-规划、间隔年之后异常深的 commitment 池、美洲语言的数据治理与写作规范——
+规划、间隔年之后的 commitment 竞争、美洲语言的数据治理与写作规范——
 不会出现在其他包里。若论文尚未定 venue，请从
 [`naacl-topic-selection`](skills/naacl-topic-selection/SKILL.md) 开始，它
 按实际情况在整个家族内选路，而不是替 NAACL 拉客。
@@ -124,7 +124,7 @@ claude plugin install naacl-skills
   段落作为讨论模板，字段名保留英文以对齐 OpenReview 界面。
 - 涉及日期的一切结论，先查
   [`resources/official-source-map.md`](resources/official-source-map.md)
-  的待核实清单，再打开官方页面确认；本包的 2024/2025 数据只是历史锚点。
+  的复查清单，再打开官方页面确认；本包的 2024/2025 数据只是历史锚点。
 - 面向美洲语言的项目，建议在立项阶段就阅读
   [`naacl-artifact-evaluation`](skills/naacl-artifact-evaluation/SKILL.md)
   中关于社区数据治理的部分——发布限制会反向约束实验与写作设计。
@@ -143,11 +143,11 @@ NAACL 2027 征稿：
 - NAACL 2027 的日期、地点、对应 ARR 周期、commit 截止、主题赛道（"Language
   as a Medium for Agentic Communication"）与报告形式现均取自官方征稿；
   NAACL 2024/2025 的日期与机制仍是**历史锚点**，只用于展示流程形状。
-- 仍未钉死的事实在来源图中标注**待核实**，各技能在每个涉及截止日期的步骤
+- NAACL 尚未公布的事项（注册费、差旅资助、会场）列在来源图中，各技能在每个涉及截止日期的步骤
   都把读者引回官方页面。
 - ARR 机制（页数、checklist 执法、preprint 政策、周期节奏）随周期变化，
   以 CFP 与日期页为准；本包在结构上服从它们。
-- NAACL 2027 之后的下一届发布征稿时需要更新：来源图的届次状态与待核实节、
+- NAACL 2027 之后的下一届发布征稿时需要更新：来源图的届次状态与复查节、
   workflow 技能的日历块、submission 技能的 check-zero 示例，以及本 README 的
   第二条结构性事实。
 

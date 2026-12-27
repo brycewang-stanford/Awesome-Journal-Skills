@@ -2,8 +2,8 @@
 
 Access date: 2026-07-08; KDD 2027 links and Cycle 2 dates re-verified 2026-12-27.
 
-Open these after confirming which submission cycle and which track (Research or Applied
-Data Science) the paper targets. KDD's dual-cycle calendar means "the current CFP" is
+Open these after confirming which submission cycle and which track (Research, Applied
+Data Science, Datasets and Benchmarks, or AI for Sciences) the paper targets. KDD's dual-cycle calendar means "the current CFP" is
 ambiguous unless the cycle is named first.
 
 ## Official workflow

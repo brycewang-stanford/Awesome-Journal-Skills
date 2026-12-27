@@ -30,7 +30,7 @@ claim under fair comparison.
 | "Convergence guarantees under assumptions the experiments violate" | Theory paper asserts a rate under smoothness or bounded variance, but the deep-learning runs break it | State assumptions honestly, add a figure showing the rate holds empirically in-regime, flag where it does not |
 | "Missing strong, tuned baselines" | The leaderboard win used an undertuned competitor | Re-tune the baseline with matched budget, report the search protocol |
 | "No variance, single seed" | One run cannot separate signal from noise | Report seeds with confidence intervals or justify determinism |
-| "Compute not disclosed" | ICML expects hardware and training-cost transparency | Add a compute table and confirm comparison fairness |
+| "Compute not disclosed" | Reviewers cannot judge comparison fairness without hardware and training cost | Add a compute table and confirm comparison fairness |
 
 ## Worked vignette: optimizer claim audit
 

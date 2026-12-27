@@ -14,7 +14,7 @@ description: "Use when assembling the data and code deposit for an American Econ
 
 ## The AEA reproducibility regime (检索于 2026-06；以官网为准)
 
-AER: Insights enforces the **AEA Data and Code Availability Policy**, administered by the **AEA Data Editor** (Lars Vilhuber). Before publication, authors deposit **data, code, and documentation sufficient to permit replication of every result in the paper and approved appendices** in the **AEA Data and Code Repository (openICPSR)**; the data editor's team **verifies reproducibility before the paper is published**. The short format does **not** shrink this requirement — the Supplemental Appendix results are in scope too. Build the package as you go, not after the conditional accept, because the verification step is a gate to publication.
+AER: Insights enforces the **AEA Data and Code Availability Policy**, administered by the **AEA Data Editor** (Lars Vilhuber). **Before acceptance**, authors provide **data, code, and documentation sufficient to permit replication of every result in the paper and approved appendices**, kept in an open trusted repository such as the **AEA Data and Code Repository (openICPSR)**; the data editor's team **verifies reproducibility before the paper is published**. The short format does **not** shrink this requirement — the Supplemental Appendix results are in scope too. Build the package as you go, not after the conditional accept, because the verification step is a gate to publication.
 
 ## What the package must contain
 

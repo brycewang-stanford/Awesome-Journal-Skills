@@ -2,7 +2,7 @@
 
 Primary and authoritative sources behind the Demography-specific facts injected into this skill pack.
 First compiled 2026-06-01. **All PAA journal pages and the Duke S2O FAQ below were re-verified
-2026-12-27 by direct read** (populationassociation.org and dukeupress.edu answer automated requests).
+2026-12-28 by direct read** (populationassociation.org and dukeupress.edu answer automated requests).
 Not re-read that day: read.dukeupress.edu (HTTP 403), the Duke funding page, the CPHA announcement and
 Wikipedia; those entries keep their 2026-06 date. The DUPRI announcement now returns 404 live and was read
 in an Internet Archive copy of 2026-04-11.
@@ -40,7 +40,8 @@ in an Internet Archive copy of 2026-04-11.
   tables/figures** (recommend **<= 15 references**); Commentaries **<= 4 tables/figures**
   (recommend **<= 15 references**). The 8 and 4 are combined totals of tables and figures. The page says both
   that appendix material goes in a separate PDF and that appendices should be inserted at the end of the
-  manuscript for review; the Editorial Policy page says separate PDF.
+  manuscript for review; the Editorial Policy page says separate PDF. Section headings are **not numbered**
+  (re-read 2026-12-28).
 - **https://www.populationassociation.org/demography/for-authors/submit**
   — Submit. Verifies: **from May 31, 2024 submissions are handled in ScholarOne Manuscripts** (the
   journal moved off Editorial Manager). The page links to https://mc04.manuscriptcentral.com/dup-dem.
@@ -125,9 +126,10 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "Demography",
-  "verified": "2026-12-27",
+  "verified": "2026-12-28",
   "rules": {
     "review_mode": {"value": "double-blind", "source": "https://www.populationassociation.org/demography/for-authors/review-process", "note": "avoid self-identifying references"},
+    "blind_acknowledgments": {"value": "ai-disclosure-only", "source": "https://www.populationassociation.org/demography/for-authors/ethics-disclosures", "note": "AI use must appear in 'both the submission cover letter and the Acknowledgments section of the manuscript'; the page says nothing of names or grants in the reviewed file"},
     "main_text_words_max": {"value": 8000, "source": "https://www.populationassociation.org/demography/for-authors/preparing-manuscripts", "note": "Research Article main text, excluding abstract, keywords, footnotes and acknowledgments; Research Notes 4,000; Commentaries 2,000"},
     "abstract_words_max": {"value": 200, "source": "https://www.populationassociation.org/demography/for-authors/preparing-manuscripts"},
     "keywords_max": {"value": 5, "source": "https://www.populationassociation.org/demography/for-authors/preparing-manuscripts"},

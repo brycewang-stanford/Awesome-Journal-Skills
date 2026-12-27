@@ -22,7 +22,7 @@ changed or the earlier reading was wrong is not known.
 The ICSE 2028 research-track HotCRP site is "available soon" (https://icse2028.hotcrp.com/
 returned "No such conference" on 2026-12-27), the ICSE 2028 Open Science policies page and
 the important-dates page are still not populated on 2026-12-27, and all ICSE 2028 tracks other than the
-research track are unannounced; these are listed under 待核实 below.
+research track are unannounced; these are listed under "Not stated" below.
 
 This map records the official sources behind every ICSE-specific fact in this
 pack. ICSE policy is re-set per edition by that year's organizers — including
@@ -33,7 +33,8 @@ edition's pages before giving deadline- or format-sensitive advice.
 **Access-method note (2026-07-08, superseded 2026-11-24 and 2026-12-27):** on 2026-07-08 direct fetches of
 `conf.researchr.org` returned HTTP 403 and the pages were read through search-engine
 renderings. On 2026-11-24 and again on 2026-12-27 the conf.researchr.org pages of rows 1-11
-loaded directly. The ICSE 2028 HotCRP address was re-tried on 2026-12-27; the ICSE 2026, series,
+loaded directly. The ICSE 2028 HotCRP address was re-tried on 2026-12-27, and the ICSE 2026 HotCRP page (row 14)
+and the ICSE 2027 Shadow PC page (row 19) loaded directly that day; the other ICSE 2026, series,
 award, ACM Digital Library and IEEE Xplore rows are carried over from 2026-07-08.
 
 ## Primary official sources
@@ -50,14 +51,15 @@ award, ACM Digital Library and IEEE Xplore rows are carried over from 2026-07-08
 | 8 | https://conf.researchr.org/track/icse-2027/icse-2027-icse-2027-open-science-policies | ICSE 2027 Open Science policies: artifacts encouraged at submission (privately or publicly) and on acceptance (publicly); "All submissions should include a section titled Data Availability after the Conclusion section"; same review process whether or not data are disclosed. The ICSE 2028 counterpart (`.../icse-2028-icse-2028-open-science-policies`) returned 404 on 2026-12-27. | 2026-12-27 |
 | 9 | https://conf.researchr.org/track/icse-2027/icse-2027-new-ideas-and-emerging-results--nier- | NIER 2027 (latest published NIER call): 4-page main text + 1 reference-only page, strict, no page purchase; mandatory "Future Plans" section; deadline October 23, 2026; submission via https://icse2027-nier.hotcrp.com/. | 2026-12-27 |
 | 10 | https://conf.researchr.org/track/icse-2027/icse-2027-journal-first-papers | Journal-first 2027 (latest published): papers accepted at IEEE TSE, ACM TOSEM, or EMSE between October 11, 2025 and October 10, 2026; in scope, not exclusively secondary studies, roughly 70% new content; submissions due October 30, 2026, notification December 11, 2026. | 2026-12-27 |
-| 11 | https://conf.researchr.org/track/icse-2027/icse-2027-artifact-evaluation | ICSE 2027 Artifact Evaluation (latest published): ACM Artifact Review and Badging v1.1; accepted Research/SEIP/SEET/NIER/SEIS/Demonstrations papers may apply for Artifacts Available and Artifacts Evaluated (Functional or Reusable); prior ICSE work may apply for Results Reproduced / Replicated with a peer-reviewed replication paper as evidence; registration January 22, 2027, submission January 29, 2027, review January 30 - February 19, 2027, notification February 26, 2027; https://icse2027-artifact.hotcrp.com/; two Best Artifact Awards. | 2026-12-27 |
+| 11 | https://conf.researchr.org/track/icse-2027/icse-2027-artifact-evaluation | ICSE 2027 Artifact Evaluation (latest published): ACM Artifact Review and Badging v1.1; accepted Research/SEIP/NIER/SEIS/Demonstrations papers may apply (the page has two eligibility lists: one adds SEET, the other adds Doctoral Symposium; re-read 2026-12-28) for Artifacts Available and Artifacts Evaluated (Functional or Reusable); prior ICSE work may apply for Results Reproduced / Replicated with a peer-reviewed replication paper as evidence; registration January 22, 2027, submission January 29, 2027, review January 30 - February 19, 2027, notification February 26, 2027; https://icse2027-artifact.hotcrp.com/; two Best Artifact Awards. | 2026-12-27 |
 | 12 | https://icse2028.hotcrp.com/ | Not yet created ("No such conference", 2026-12-27); the ICSE 2027 research-track site was https://icse2027.hotcrp.com/. | 2026-12-27 |
 | 13 | https://conf.researchr.org/home/icse-2026 | ICSE 2026 identity: 48th edition, Rio de Janeiro, Brazil, April 12–18, 2026, core days April 15–17. | 2026-07-08 |
-| 14 | https://conf.researchr.org/track/icse-2026/icse-2026-research-track (with https://icse2026.hotcrp.com/) | ICSE 2026 research-track outcome statistics: Cycle 1 — 660 submissions, 60 direct accepts, 101 accepted after Major Revision; Cycle 2 — 809 submissions, 72 direct accepts, 88 accepted after Major Revision; 321 accepted of 1,469 total. Confirms the two-cycle 2026 structure. | 2026-07-08 |
+| 14 | https://conf.researchr.org/track/icse-2026/icse-2026-research-track (with https://icse2026.hotcrp.com/) | ICSE 2026 research-track outcome statistics: Cycle 1 — 660 submissions, 60 direct accepts, 101 accepted after Major Revision; Cycle 2 — 809 submissions, 72 direct accepts, 88 accepted after Major Revision; 321 accepted of 1,469 total. Confirms the two-cycle 2026 structure. The HotCRP home page states these numbers and the per-cycle rates (24.4% and 19.8%). | 2026-12-27 |
 | 15 | https://conf.researchr.org/track/icse-2026/icse-2026-artifact-evaluation | ICSE 2026 Artifact Evaluation: artifact registration January 8, 2026 and submission January 15, 2026; open-source (MIT/Apache-2.0/GPL) and open-data (CC-BY/CC0) licenses encouraged. | 2026-07-08 |
 | 16 | https://www.icse-conferences.org/ | The ICSE conference-series home (edition index, Most Influential Paper lineage page at /mostinfluential.html). | 2026-07-08 |
 | 17 | https://www.sigsoft.org/awards/icseMIPAward.html | ICSE Most Influential Paper award definition: awarded at each ICSE to the paper from the ICSE ten years prior judged most influential. | 2026-07-08 |
 | 18 | https://dl.acm.org/ and https://ieeexplore.ieee.org/ and https://dblp.org/ | Archival records used to verify every exemplar paper in `exemplars/library.md` (e.g., DOI 10.1109/ICSE48619.2023.00128; dblp key `conf/icse/LiKZ15`). | 2026-07-08 |
+| 19 | https://conf.researchr.org/track/icse-2027/icse-2027-shadow-research-track-program-committee | ICSE 2027 Shadow PC: a training programme for early-career reviewers (and shadow area chairs) that reviews papers whose authors opt in; its reviews reach authors after the real process ends and do not affect decisions. | 2026-12-27 |
 
 ## Verified facts used in the skills
 
@@ -110,31 +112,27 @@ award, ACM Digital Library and IEEE Xplore rows are carried over from 2026-07-08
   ICSE 2024 MIP to "Coverage Is Not Strongly Correlated with Test Suite
   Effectiveness" (ICSE 2014).
 
-## Reported but not directly confirmed (treat as 待核实)
+## Not stated on the official pages (read 2026-12-27; recheck each cycle)
 
-- The ICSE 2026 acceptance statistics above were read via search renderings
-  of the track/HotCRP pages, not from a direct fetch; re-derive from the
-  published proceedings front matter before quoting in print.
-- The existence and role of the ICSE 2027 Shadow Research Track PC (listed in
-  the ICSE 2027 track menu; whether ICSE 2028 runs one is unannounced).
-
-## Not found / cycle-volatile (待核实 every cycle)
-
-- ICSE 2028 HotCRP URL (the call says "available soon"; `icse2028.hotcrp.com`
-  did not exist on 2026-12-27).
-- ICSE 2028 Open Science policies page (404 on 2026-12-27): whether the 2027
-  "Data Availability section after the Conclusion" wording carries over.
-- Reciprocal-reviewer eligibility and nomination details ("will be provided in
-  the submission instructions").
-- ICSE 2028 NIER, journal-first, artifact-evaluation and other track calls (their
-  chairs are listed, row 3, but the calls are not posted).
-- Author-response format for September–October 2027 (length caps, structured
-  form), and whether the window is three days or the four dates posted.
-- Registration fees and remote-presentation policy for ICSE 2028 (the call
-  assumes in-person presentation).
-- Whether reviewers are formally required to consult supplementary material
-  beyond the one-reviewer artifact check.
+- **ICSE 2028 HotCRP URL**: the call says "available soon"; `icse2028.hotcrp.com` answers "No such
+  conference".
+- **ICSE 2028 Open Science policies page**: 404. Whether the 2027 "Data Availability section after the
+  Conclusion" wording carries over is therefore not stated.
+- **Reciprocal-reviewer eligibility and nomination details**: the call says they "will be provided in
+  the submission instructions".
+- **ICSE 2028 NIER, journal-first, artifact-evaluation, Shadow PC and other tracks**: the 2028 site lists
+  only the Research Papers track (some chairs are named, row 3).
+- **Author-response format for September-October 2027** (length caps, structured form, revised PDFs): the
+  call gives only the window, labelled "3 days" but posted as four dates.
+- **Supplementary upload size cap**: not stated in the call.
+- **Reviewers' duty towards supplementary material**: the call says only that attached or linked
+  artifacts "will be checked by one reviewer".
+- **Registration fees**: not published. **Remote presentation**: the call assumes an in-person conference
+  and says virtual presentation may be possible only if the event turns virtual or hybrid.
 - All future-cycle dates, page budgets, cycle counts, and template choices.
+
+Resolved on 2026-12-27: the ICSE 2026 acceptance statistics (row 14, read directly) and the role of the
+ICSE 2027 Shadow PC (row 19).
 
 ## Machine-readable submission rules
 
@@ -150,6 +148,7 @@ python3 tools/venue_rules.py --check fails if the two disagree.
     "main_text_pages_max": {"value": 10, "source": "https://conf.researchr.org/track/icse-2028/icse-2028-papers", "note": "ICSE 2028 research track; main text inclusive of all figures, tables and appendices, plus 2 pages containing only references; one extra page at camera-ready and in a Major Revision"},
     "page_limit_includes_references": {"value": false, "source": "https://conf.researchr.org/track/icse-2028/icse-2028-papers"},
     "review_mode": {"value": "double-blind", "source": "https://conf.researchr.org/track/icse-2028/icse-2028-papers"},
+    "blind_acknowledgments": {"value": "ai-disclosure-only", "source": "https://conf.researchr.org/track/icse-2028/icse-2028-papers", "note": "ICSE 2028 quotes the ACM and IEEE rules: AI-generated text 'shall be disclosed in the acknowledgements section of any paper submitted'"},
     "template": {"value": "ACM Primary Article Template, LaTeX sigconf with review and anonymous options (ICSE 2027 used IEEEtran)", "source": "https://conf.researchr.org/track/icse-2028/icse-2028-papers"},
     "file_format": {"value": "PDF", "source": "https://conf.researchr.org/track/icse-2028/icse-2028-papers"},
     "portal": {"value": "HotCRP (ICSE 2028 research-track site announced as available soon)", "source": "https://conf.researchr.org/track/icse-2028/icse-2028-papers"},

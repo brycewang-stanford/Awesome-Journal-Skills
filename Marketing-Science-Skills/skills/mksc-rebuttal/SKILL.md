@@ -16,7 +16,7 @@ description: Use when drafting the revision and response letter after a Marketin
 
 ## Response-document structure
 
-1. **Opening letter to the Senior/Associate Editor.** Thank the team; summarize the most important changes in 2–4 sentences; explicitly address the AE's prioritized concerns. Note where reviewers conflicted and how you resolved it. (The cover letter/response is seen by the Editor/AE; keep the manuscript anonymized.)
+1. **Opening letter to the Senior/Associate Editor.** Thank the team; summarize the most important changes in 2–4 sentences; explicitly address the AE's prioritized concerns. Note where reviewers conflicted and how you resolved it. (Only the cover letter is stated to be hidden from reviewers; assume they read the response document, and keep both it and the manuscript anonymized.)
 2. **Per-reviewer sections.** Restate every comment (numbered/faithfully), then respond.
 3. **Point-by-point format**: **Comment** → **Response** (what you did and the modeling/econometric reasoning) → **Location** (section/table). Quote new manuscript text where helpful.
 

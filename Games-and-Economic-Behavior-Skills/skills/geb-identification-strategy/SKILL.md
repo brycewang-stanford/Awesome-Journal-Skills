@@ -14,7 +14,7 @@ description: Use when the analytical core of a Games and Economic Behavior (GEB)
 
 ## What "identification" means at a theory journal
 
-GEB is a **game-theory** journal, so for theoretical papers the "identification strategy" is the **logical architecture of the result**, not a causal-inference design. The bar is correctness, tightness, and generality, with proofs a referee can verify. Because the Editor in Charge routes the paper to an **anonymous Advisory Editor** and expert referees, the argument must withstand specialists who will reconstruct each step. Treat this skill in two branches.
+GEB is a **game-theory** journal, so for theoretical papers the "identification strategy" is the **logical architecture of the result**, not a causal-inference design. The bar is correctness, tightness, and generality, with proofs a referee can verify. Because the Editor in Charge consults **anonymous Advisory Editors** and expert referees, the argument must withstand specialists who will reconstruct each step. Treat this skill in two branches.
 
 ### Branch A — Theory (equilibrium, mechanism design, learning)
 

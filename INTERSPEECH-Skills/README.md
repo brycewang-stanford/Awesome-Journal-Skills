@@ -16,8 +16,8 @@ moved to Interspeech 2027 on 2026-11-24, and **re-verified on 2026-12-27** by di
 fetch of the Interspeech 2027 (São Paulo) calls, author instructions, policy and paper
 kit, which were published in between; the Interspeech 2026 call and policy, the ISCA
 Archive and ISCA's upcoming-conference and awards pages complete the basis. The
-complete trail, including every item still
-marked 待核实, is in
+complete trail, including the items to
+recheck each cycle, is in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## What makes Interspeech unlike its neighbors
@@ -35,10 +35,12 @@ arriving from NLP or big-ML venues:
 - **The paper-update window.** Uniquely among the majors, Interspeech lets authors
   revise the PDF for about a week after the deadline (9 Feb → 16 Feb in 2027; 25 Feb →
   4 Mar in 2026) — a sanctioned proofread pass, not an extension. The 2027 author list
-  is frozen at the deadline; the full 2027 update scope is not published (待核实).
+  is frozen at the deadline; the author pages do not state the rest of the 2027 update scope
+  (read 2026-12-28).
 - **New hard gates in 2027.** The LaTeX kit is mandatory (Word is withdrawn), a
   "Generative AI Use Disclosure" section is mandatory even when no AI was used, a .bib
-  file is uploaded with the PDF, and a co-author who meets ISCA's criteria must review.
+  file is uploaded with the PDF, and a co-author who meets ISCA's
+  [reviewer criteria](https://isca-speech.org/Reviewing) must review (criteria listed in the source map).
 - **Hard caps on volume and AI.** Interspeech 2027 allows at most two papers per
   author as first author (Main and Industry tracks together; exceeding it rejects them
   all), and desk-rejects papers entirely developed or written by AI
@@ -63,7 +65,7 @@ arriving from NLP or big-ML venues:
 
 | Skill | What it does |
 | --- | --- |
-| [`interspeech-topic-selection`](skills/interspeech-topic-selection/SKILL.md) | Apply the modality test (does the claim survive transcript-only?) and route between Interspeech, ICASSP, ASRU/SLT, Odyssey, SSW, ACL-family, and speech journals. |
+| [`interspeech-topic-selection`](skills/interspeech-topic-selection/SKILL.md) | Apply the modality test (does the claim survive transcript-only?) and route between Interspeech, ICASSP, IEEE ASLI (formerly ASRU/SLT), Odyssey, SSW, ACL-family, and speech journals. |
 | [`interspeech-workflow`](skills/interspeech-workflow/SKILL.md) | Run the annual clock — winter deadline, update window, spring rebuttal, June verdict, registration coupling, late-August conference — with owners per phase. |
 | [`interspeech-writing-style`](skills/interspeech-writing-style/SKILL.md) | Achieve the one-pass property in 4 pages: numeric abstracts, diff-based method description, protocol one-liners, and the honest compression order. |
 | [`interspeech-related-work`](skills/interspeech-related-work/SKILL.md) | Cover the five lanes (ISCA Archive lineage, IEEE siblings, challenge canon, ML/NLP crossover, corpus papers) and dodge the venue-misattribution traps. |
@@ -80,7 +82,7 @@ arriving from NLP or big-ML venues:
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Twenty-two sources with URLs and access dates; the verified Interspeech 2027 fact base; the 2026 history; the 待核实 list; the access-method note; the machine-readable rules block. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Twenty-three sources with URLs and access dates; the verified Interspeech 2027 fact base; the 2026 history; the recheck-each-cycle list; the access-method note; the machine-readable rules block. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces plus five author-side verification passes and a conflict rule. |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Five ISCA-Archive-verified exemplars (Conformer, SpecAugment, ECAPA-TDNN, Tacotron, SUPERB) with DOIs, self-checks, and a misattribution guard. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional streaming-ASR first page rewritten from NLP-flavored draft into the Interspeech one-pass shape. |
@@ -135,7 +137,7 @@ INTERSPEECH-Skills/
 - 2027 pipeline: portal opens **19 Jan 2027** · paper deadline **9 Feb** · paper-update
   close **16 Feb** · rebuttal **13–20 Apr** · notification **2 Jun** · camera-ready
   **9 Jun 2027**.
-- Time zone: the main call states none (待核实); the Industry Track (same dates) says 23:59
+- Time zone: the main call states none (read 2026-12-28); the Industry Track (same dates) says 23:59
   AoE. Show & Tell closes **9 Mar 2027** (AoE).
 - Format: regular papers 4 content pages (appendices included) + 2 pages for the AI-use
   disclosure, references and acknowledgments; Long Papers 8 + 2 (targeted acceptance below
@@ -143,7 +145,7 @@ INTERSPEECH-Skills/
 - Hard gates: 2027 LaTeX kit only; mandatory "Generative AI Use Disclosure" section; .bib
   upload; at most two first-author papers per author; author list frozen at the deadline;
   reviewing duty; AI-written papers and non-existing references desk-rejected.
-- Portal: Microsoft CMT, link "coming soon" on 2026-12-27. Supplementary ZIP at most 100 MB,
+- Portal: Microsoft CMT, link "coming soon" on 2026-12-28. Supplementary ZIP at most 100 MB,
   for review only.
 - Proceedings: ISCA Archive, open access, DOI prefix 10.21437; no publication charge mentioned on the 2027 pages.
 - History — Interspeech 2026: Sydney, 27 September – 1 October 2026, theme
@@ -160,9 +162,10 @@ Three statement classes are kept distinguishable throughout the pack:
    source map (the 9 Feb deadline, the 13–20 Apr rebuttal, the 4 + 2 format, the LaTeX-only rule).
 2. **Reported facts** — found only in secondary renderings and labeled as such
    (none currently load-bearing after the 2026-12-27 direct re-read).
-3. **待核实 items** — unresolved at check time and phrased as questions, never as
-   facts (the main-track time zone, the CMT link and form, the update-window scope,
-   rebuttal mechanics, registration tiers, review-form wording).
+3. **Not-stated or not-yet-published items** — read on the official pages and named as such, never
+   as facts (the main-track time zone, the CMT link and form, the update-window scope,
+   rebuttal mechanics, registration tiers, review-form wording). An item no official source could
+   confirm is marked 待核实.
 
 If a skill states class-2/3 material as class 1, treat it as a bug and repair it
 against the live official pages.

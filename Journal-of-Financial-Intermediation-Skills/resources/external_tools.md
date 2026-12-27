@@ -62,7 +62,7 @@ bank-level and supervisory datasets are restricted or fee-based.
 
 - Reference managers (Zotero, EndNote, BibTeX) — submit in any internally consistent style; Elsevier
   applies the journal's **author–date** style at proof, so keep author–year fields clean.
-- Elsevier `elsarticle` LaTeX class and Word template for typesetting-ready editable files after acceptance.
+- Elsevier `elsarticle` LaTeX class and Word template for the editable source files required at submission (a PDF is not accepted as a source file).
 - SSRN — optional free preprint posting offered during submission to Editorial Manager (does not count as
   prior publication).
 - Data deposit: a general-purpose repository (e.g., Mendeley Data, Zenodo, ICPSR, openICPSR) linkable via

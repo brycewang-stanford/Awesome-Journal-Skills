@@ -47,7 +47,7 @@ set scope via published **Area Editors' Statements**. Match your contribution:
 | Deployed methodological innovation | Real-World OR Innovations |
 
 > Area names and Area Editors rotate — confirm the current list and Area Editors'
-> Statements before selecting (待核实 specific names).
+> Statements before selecting. The names as of 2026-02-25 are in the source map.
 
 ## Sibling-venue triage
 
@@ -57,8 +57,8 @@ set scope via published **Area Editors' Statements**. Match your contribution:
 
 ## Desk-reject patterns at the area-editor gate
 
-Before a manuscript reaches reviewers, the Area Editor screens for fit. The recurring
-desk-stage rejections at *Operations Research* cluster as:
+Before a manuscript reaches reviewers, the Area Editor screens for fit. The journal publishes
+no desk-reject statistics; from its stated scope, the likely grounds are:
 
 | Desk-reject trigger | Why OR returns it | Pre-empt by... |
 |---------------------|-------------------|----------------|
@@ -66,14 +66,14 @@ desk-stage rejections at *Operations Research* cluster as:
 | Solver-on-a-dataset | belongs at an applied/computing venue | add provable structure or convergence/complexity analysis |
 | Managerial-OM survey | empirical-OM, not flagship methodology | redirect to *Management Science* / M&SOM / *J. Operations Management* |
 | Code/data structures only | engineering artifact | redirect to *INFORMS Journal on Computing* |
-| Wrong editorial area | scope mismatch with Area Editors' Statement | re-read the statement; route on methodology, not application |
+| Wrong editorial area | scope mismatch with Area Editors' Statement | re-read the statement; route on where the main contribution lies |
 | Heuristic with no guarantee | not a methodological result on its own | prove an approximation factor, regret, or convergence rate |
 
 Operations Research is the **INFORMS flagship** for rigorous OR methodology —
 optimization, stochastic models, queueing, simulation, game theory, revenue
 management — where the premium is on **both** a theorem-grade result and a credible
 computational/decision study. It is not a home for an empirical-OM survey; that
-distinction is the single biggest source of mis-targeted submissions.
+distinction is an easy one to miss when targeting a submission.
 
 ## Fit-test vignette (illustrative)
 
@@ -84,7 +84,7 @@ theorem, no guarantee. **Significance to OR?** the *finding* is operational but 
 the underlying stochastic-routing model, prove a structural property of the optimal
 consolidation policy, and validate it computationally. Same data, but now the
 contribution is a methodological result with a decision payoff. Only then does the
-methodology-area routing (Transportation vs. Stochastic Models) even matter.
+area routing (Transportation vs. Stochastic Models) even matter.
 
 ## Anti-patterns
 

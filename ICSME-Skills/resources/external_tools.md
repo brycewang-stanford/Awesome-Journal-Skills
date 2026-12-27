@@ -14,7 +14,7 @@ and **VISSOFT**, which share its artifact/ROSE track.
 - ICSME 2027 home (Toronto, York University, Sep 7-11, 2027): https://conf.researchr.org/home/icsme-2027
 - ICSME 2027 research papers call: https://conf.researchr.org/track/icsme-2027/icsme-2027-papers
 - ICSME 2027 Important Dates: https://conf.researchr.org/dates/icsme-2027
-- ICSME 2027 EasyChair submission: link "TBD" on the research call as of 2026-11-23
+- ICSME 2027 EasyChair submission: link "TBD" on the research call as of 2026-12-28
 - ICSME 2027 Open Science Policy: https://conf.researchr.org/attending/icsme-2027/open-science-policy
 - ICSME 2027 organizing committee: https://conf.researchr.org/committee/icsme-2027/icsme-2027-organizing-committee
 - ICSME 2027 Journal-First (J1C2): https://conf.researchr.org/track/icsme-2027/icsme-2027-journal-first
@@ -42,8 +42,9 @@ and **VISSOFT**, which share its artifact/ROSE track.
   two-column), and PDF export in the two-column format.
 - Double-anonymous sweep: anonymize the PDF, the data-availability links, tool names, repository
   owners, and — easy to miss — your **own subject system** if naming it reveals authorship.
-- Open-science compliance: an anonymized archival data/replication link (Zenodo, figshare, OSF), or
-  an in-paper justification for not sharing.
+- Open-science compliance: an anonymized archival data/replication link (Zenodo, figshare), or
+  an in-paper justification for not sharing. The policy also names OSF, but no new OSF projects
+  can be created since 2026-11-16 (dated note in `official-source-map.md`).
 - IEEE AI-generated-content disclosure if any AI tool produced content.
 - ROSE-Festival intent (IEEE **Open Research Object** / **Research Object Reviewed** badges) and its
   separate post-acceptance deadline shared with SCAM and VISSOFT.

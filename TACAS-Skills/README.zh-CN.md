@@ -10,7 +10,7 @@ TACAS 投稿的完整流程：在**四个论文类别**（research、case-study�
 
 官方依据核验日期：**2026-12-27**，直接读取官方页面：ETAPS 2027（Copenhagen）联合 CfP、TACAS 2027 与
 TACAS artifact 评审页面、ETAPS 2026（Turin）的 call 与 TACAS 页面、ETAPS 徽章与 proceedings 页面，以及
-SV-COMP 站点。Springer 卷页与 dblp 拒绝自动抓取，最近一次读取为 2026-07-09；完整记录（含所有 待核实 项）见 [`resources/official-source-map.md`](resources/official-source-map.md)。
+SV-COMP 站点。Springer 卷页与 dblp 拒绝自动抓取，最近一次读取为 2026-07-09；完整记录（含每届须复查的事项）见 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 > 同类会议提醒：TACAS **不是** CAV、VMCAI、FMCAD 或 SPIN。若干经典验证工具（NuSMV、CPAchecker、Storm）
 > 首发于 CAV 而非 TACAS。本包任何 exemplar 均经 dblp/LNCS 核验后才归属 TACAS。
@@ -59,7 +59,7 @@ SV-COMP 站点。Springer 卷页与 dblp 拒绝自动抓取，最近一次读取
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 十五个带 URL 与访问日期的来源；已核验 2027 事实；访问方式说明；明确的 待核实 清单；机器可读规则块。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 十八个带 URL 与访问日期的来源；已核验 2027 事实；访问方式说明；每届须复查的事项清单；机器可读规则块。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 官方 ETAPS/TACAS/EasyChair/LNCS/SV-COMP 入口与网关阻断时的交叉核对来源，以及作者端核查清单。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 经 dblp/LNCS 核验、跨类别的 TACAS 论文（BMC、CBMC、Z3、LTSmin），附同类会议护栏与自检问题。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 虚构 bounded-refinement-checker 工具论文的引言按 TACAS 弧线重写，before → after。 |
@@ -137,8 +137,8 @@ TACAS-Skills/
 
 1. **已核验 2027 事实** —— 带日期/篇幅并追溯到 source map 中的编号来源（如四个类别、分类别盲审
    模型、tool paper 强制 artifact、LNCS 金色开放获取）。
-2. **转述事实** —— 仅经二手渲染读到并如实标注（如 TACAS 2026 精确投稿数）。
-3. **核验期不可确定项** —— 明确标为 待核实（如 ETAPS 2026 获奖名单、TACAS 2028 的一切安排）。
+2. **转述事实** —— 仅经二手渲染读到并如实标注（如 TACAS 2026 投稿总数）。
+3. **尚未公布的事项** —— 如实写明，每届复查（如 TACAS 2028 的一切安排）。
 
 若任何陈述以第 1 类口吻呈现第 2/3 类内容，视为 bug，对照官方页面修正。
 

@@ -14,10 +14,10 @@ description: Use when choosing or sharpening the research question for a Marketi
 
 ## The two-part fit test
 
-Marketing Science publishes "articles that answer **important research questions in marketing using mathematical modeling**." A topic must pass both gates:
+Marketing Science publishes "articles that answer **important research questions in marketing using mathematical modeling**." Test a topic against both gates:
 
 1. **Substantive importance.** A real marketing decision or market phenomenon — how firms price, advertise, design assortments, or how consumers and markets respond — that managers or the field care about.
-2. **Modelability.** It can be framed as an analytical (game-theoretic) model of strategic interaction, OR a structural econometric model of demand/supply that is estimable and yields counterfactuals. If neither fits, MKSC is likely the wrong venue.
+2. **Modelability.** It can be framed as an analytical (game-theoretic) model of strategic interaction, OR a structural econometric model of demand/supply that is estimable and yields counterfactuals. If neither fits, MKSC is a harder target: the guidelines also consider empirical papers that report significant findings without a specific modeling contribution, but the finding then has to carry the paper.
 
 A strong MKSC topic usually implies a **counterfactual or policy question** — "what happens to prices, share, or welfare if the firm/platform changes X?" — that only a model can answer.
 
@@ -36,7 +36,7 @@ A strong MKSC topic usually implies a **counterfactual or policy question** — 
 ## Checklist
 
 - [ ] Question is an important marketing decision/market phenomenon, in one sentence
-- [ ] It admits a formal model (analytical or structural), not just a regression
+- [ ] It admits a formal model (analytical or structural), or the empirical finding is significant enough to stand without one
 - [ ] There is a clear counterfactual/policy payoff a model can deliver
 - [ ] Genre (analytical / structural / Frontiers) chosen deliberately
 - [ ] Venue confirmed vs. JCR / JMR / Management Science

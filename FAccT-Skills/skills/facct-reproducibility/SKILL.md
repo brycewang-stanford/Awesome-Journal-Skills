@@ -84,7 +84,7 @@ the qualitative reasoning is auditable, without re-harming participants.
   and model cards drafted; the artifact is **anonymized** (no author names, institution paths, or
   identity-revealing repository).
 - Before camera-ready: swap any anonymized link for a permanent one, finalize the datasheet/model
-  card, and align the Ethical Considerations and Adverse Impacts statements with what you release.
+  card, and align the Ethical Considerations statement with what you release.
 
 ## Output format
 

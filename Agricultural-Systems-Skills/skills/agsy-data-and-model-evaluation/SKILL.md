@@ -82,8 +82,8 @@ Numbers are **illustrative** — not real results.
 
 - Fit-statistic conventions (RMSE, RRMSE, NSE, bias, d) are community norms, not a fixed journal rule.
 - "Independent evaluation" means data withheld from calibration; the exact bar is judged by referees.
-- Whether a data/code/model deposit is required versus encouraged is an Elsevier research-data question
-  — confirm against the journal's current author guidelines.
+- Elsevier's Option C applies: deposit, cite, and link the research data (code and models included), or
+  state why sharing is not possible.
 
 ## Output format
 

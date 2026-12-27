@@ -1,6 +1,6 @@
 ---
 name: sosp-topic-selection
-description: Use when deciding whether a systems project is SOSP-shaped — a built and measured artifact embodying an extractable principle in operating and distributed systems — or better routed to OSDI, EuroSys, USENIX ATC, NSDI, FAST, ASPLOS, VLDB, MLSys, or HotOS, and when to make that call in the project's life.
+description: Use when deciding whether a systems project is SOSP-shaped — a built and measured artifact embodying an extractable principle in operating and distributed systems — or better routed to OSDI, EuroSys, ACM SIGOPS ATC, NSDI, FAST, ASPLOS, VLDB, MLSys, or HotOS, and when to make that call in the project's life.
 ---
 
 # SOSP Topic Selection
@@ -33,8 +33,8 @@ cloud infrastructure, and systems-for-ML have all produced recent SOSP programs.
 
 | Signal from the project | Better home | Why |
 |---|---|---|
-| SOSP-shaped, but the posted SOSP deadline is far and OSDI's is near | OSDI | The venues are peer siblings, both annual since 2024; timing may decide (see `sosp-workflow`) |
-| Solid engineering, deployment lessons, no extractable principle | USENIX ATC | ATC's practitioner center of gravity rewards experience and pragmatics |
+| SOSP-shaped, but the posted SOSP deadline is far and OSDI's is near | OSDI | The venues are peer siblings, both now annual (OSDI since 2021, SOSP since 2024); timing may decide (see `sosp-workflow`) |
+| Solid engineering, deployment lessons, no extractable principle | ATC (ACM SIGOPS since 2026; USENIX ended its ATC after 2025) | ATC's practitioner center of gravity rewards experience and pragmatics |
 | The contribution lives in protocols, routing, or the network path | NSDI | Networked-systems PC evaluates the right axis |
 | Storage stack, file systems, flash/NVM specifics | FAST | Deep storage expertise in the room |
 | The insight is at the hardware/software interface | ASPLOS | Architecture-adjacent reviewers |

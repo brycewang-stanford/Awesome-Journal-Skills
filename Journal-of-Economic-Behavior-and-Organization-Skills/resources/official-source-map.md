@@ -35,12 +35,13 @@ Internet Archive.
   also called them mandatory, #3). Separate editable file with "highlights" in its name, 3 to 5 bullets of at
   most 85 characters including spaces. (#1)
 - **JEL:** the February 2024 Guide asks for up to 6 standard JEL codes (#3); the current section was not
-  readable (待核实).
+  readable (待核实; tried 2026-12-27: six searches restricted to sciencedirect.com and elsevier.com, live page HTTP 403,
+  no newer archive copy).
 - **Experimental papers:** the February 2024 Guide says authors **must** upload detailed experimental
   instructions, in the original language and in English, with screenshots for computerized experiments or
   record sheets otherwise, in a **single file separate from the manuscript**, and that submissions without
-  them are **returned without an editorial evaluation** (#3). The current wording was not readable (待核实);
-  treat the rule as in force.
+  them are **returned without an editorial evaluation** (#3). The current wording was not readable (待核实; same
+  attempts as for JEL); treat the rule as in force.
 - **Research data:** Elsevier **Option C** applies: deposit research data in a relevant repository and cite
   and link it, or state why it cannot be shared; the statement is made during submission and appears with
   the article. (#1)
@@ -57,6 +58,8 @@ Internet Archive.
 
 - Sibling boundary (Experimental Economics, Games and Economic Behavior, Management Science, Journal of
   Public Economics) is this pack's inference from journal scopes, not a JEBO statement.
+- Pre-registration: the February 2024 full text (#3) does not mention it, and neither does the current Guide text
+  read on 2026-12-27.
 - Manuscript-length limit: none appears in the February 2024 full text or in the current Guide text read.
 - Fee waivers or student discounts: none was found in the text read; ask the editorial office.
 - Exemplar articles must be verified in the official archive or DOI page before being cited as real examples.

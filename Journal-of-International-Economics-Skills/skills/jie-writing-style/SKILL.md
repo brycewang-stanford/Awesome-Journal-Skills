@@ -23,7 +23,7 @@ JIE serves a readership split between **international trade** and **internationa
 
 ### Keywords and codes
 - Provide **1-7 keywords**, chosen for field discoverability (e.g., "gravity," "exchange-rate pass-through," "sovereign default").
-- Prepare JEL codes only if the live submission system asks for them; the Guide-confirmed metadata are the abstract and keywords.
+- Prepare up to 6 JEL codes: the January 2024 Guide asks for them; the current wording is 待核实. The metadata confirmed in the current Guide are the abstract and keywords.
 
 ### Structure and balance
 - For empirical trade papers, foreground the specification (PPML, fixed effects) and the economic magnitude, not just significance.

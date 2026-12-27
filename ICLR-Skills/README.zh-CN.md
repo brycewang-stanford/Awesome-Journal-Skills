@@ -4,11 +4,11 @@
 skills，覆盖 OpenReview 投稿检查、双盲公开评审、作者讨论、修订纪律、可复现性、代码/数据材料和
 camera-ready 准备。
 
-官方依据核验日期：2026-08-26，已锚定到 **ICLR 2027**（第 15 届，2027 年 4 月 26-30 日，加州；
+官方依据核验日期：2026-08-26（2026-12-27 部分复核），已锚定到 **ICLR 2027**（第 15 届，2027 年 4 月 26-30 日，旧金山 Moscone Center；
 摘要截稿 2026-09-18，全文 2026-09-25）。本届三项新规都会导致 desk reject：合著配额、
 reciprocal reviewing、强制 AI 使用声明。主要来源包括 ICLR 2027 CFP、Author Guidelines、
 Reviewer Guidelines、AI Policy for Authors、Dates、Code
-of Ethics、Code of Conduct、LLM 使用政策更新、poster instructions 和 OpenReview 会议组。详见
+of Ethics、Code of Conduct 和 OpenReview 会议组，另保留三篇 ICLR 2026 博客作为执行先例。详见
 `resources/official-source-map.md`。
 
 ## Skills

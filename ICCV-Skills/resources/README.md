@@ -9,7 +9,7 @@ reproducibility tooling adapter.
 
 | Resource | What it is for |
 | --- | --- |
-| [`official-source-map.md`](official-source-map.md) | The 19-source verification trail: the ICCV 2027 dates and call rules, the ICCV 2025 rules still standing in for the unpublished 2027 Author Guidelines, how each page was read, the reported-facts list, and everything 待核实. |
+| [`official-source-map.md`](official-source-map.md) | The 19-source verification trail: the ICCV 2027 dates and call rules, the ICCV 2025 rules still standing in for the unpublished 2027 Author Guidelines, how each page was read, the reported-facts list, and the items not stated or not yet published. |
 | [`external_tools.md`](external_tools.md) | Live official surfaces plus the five author-side verification passes (cycle, format, people, anonymity, attribution). |
 | [`exemplars/library.md`](exemplars/library.md) | Seven venue-verified ICCV papers arranged as an era-by-era time-lapse (SIFT 1999 → BrickGPT 2025), each with a self-check question, plus the big-three misattribution guard list. |
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | A fictional 3D-reconstruction paper's abstract and introduction rebuilt to ICCV first-page standards, before → after, with a transfer checklist. |
@@ -21,7 +21,7 @@ This is a computer-vision conference pack. It deliberately reuses the repo's sha
 ML-conference tooling rather than duplicating it, and it contains no journal-style
 or econometrics material. Dates and call rules are ICCV 2027; page limit, template,
 anonymity and rebuttal format are ICCV 2025 until the 2027 Author Guidelines appear —
-biennial venues go stale in two-year steps, so the source map's 待核实 section is as
+biennial venues go stale in two-year steps, so the source map's list of unpublished items is as
 load-bearing as its verified section.
 
 ## A sensible route through the pack

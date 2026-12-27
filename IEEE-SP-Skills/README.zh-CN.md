@@ -11,7 +11,7 @@ S&P 周期：判断"是否存在真实攻击者"、构建对抗级别的实验�
 官方依据首次核验于 2026-07-08，并于 **2026-11-24 直接抓取复核**：S&P 2027 Call for
 Papers、两个 cycle 的 deadline 页面、S&P 2027 主页/组委会页面与 Call for Artifacts，以及
 S&P 2026 CFP。S&P 2027 的两个 cycle 均已截稿（2026 年 6 月 11 日与 11 月 17 日，AoE）；
-S&P 2028 尚未发布 CFP。完整来源链、本次复核纠正的条目与所有"待核实"条目见
+S&P 2028 尚未发布 CFP（2026-12-27 再次确认）。完整来源链、历次纠正与每周期需复查的条目见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## S&P 与相邻会议的关键差异
@@ -34,7 +34,7 @@ Security、CCS、NDSS——更不用说从 ML 或系统会议——转投 S&P �
   与 **shepherd**；**Reject** 触发一年 embargo（自原始投稿日起算），知识贡献高度相似
   的论文即视为 resubmission。
 - **ethics 是结构性要求，不是点缀。** registration 时填写 Ethics
-  Considerations 字段，Research Ethics Committee 可基于伦理理由拒稿，
+  Considerations 字段，Research Ethics Committee 可基于伦理理由建议拒稿，
   **Menlo Report** 为指定基线，需披露 IRB，涉及 PII 需说明 harm mitigation。
 - **IEEE compsoc 模板下 13 + ≤5 页**、总计 18 页，且 **reviewers 无义务阅读
   appendix**——录用理由必须写在正文里。
@@ -62,7 +62,7 @@ Security、CCS、NDSS——更不用说从 ML 或系统会议——转投 S&P �
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 13 条官方来源（URL + 访问日期）、已核验的周期事实、明确的"待核实"清单。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 18 条官方来源（URL + 访问日期）、已核验的周期事实、每周期需复查的条目清单。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 官方在线入口，以及 registration 周、格式关、匿名、ethics 与录用后应执行的作者侧核验。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 5 篇经元数据核验的真实 S&P 论文，覆盖 attack 与 SoK 车道，附自检问题与防误归属指南。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 一个虚构的 serverless 侧信道摘要与引言，重写为可通过第一轮无 rebuttal 评审（before → after）。 |
@@ -82,7 +82,7 @@ claude plugin install ieee-sp-skills
 中的 `description` 描述了触发场景。典型调用示例：
 
 - "这是真正的 S&P 论文，还是该投 USENIX Security？" → `ieeesp-topic-selection`
-- "S&P 2027 我现实上能赶上哪个 cycle？" → `ieeesp-workflow`
+- "S&P 我现实上能赶上哪个 cycle？" → `ieeesp-workflow`
 - "按 S&P 投稿规则审计我的稿子" → `ieeesp-submission`
 - "评审到了、我只有五天——规划 rebuttal" → `ieeesp-author-response`
 - "我们被分到 interactive rebuttal，可以补什么？" → `ieeesp-review-process` + `ieeesp-author-response`
@@ -131,10 +131,9 @@ IEEE-SP-Skills/
 
 1. **已核验的周期事实**——带日期/上限，且能在 source map 中追溯到编号来源（如
    13 页正文上限、2026 年 11 月 17 日的 Cycle 2 截稿、Accept/Reject 决定集）。
-2. **转述事实**——只见于二手来源并明确标注（如 S&P 2025 的投稿/录用数量，来自
-   机构获奖公告）。
+2. **转述事实**——只见于二手来源并明确标注。
 3. **核验时无法确认的条目**——明确标注 **待核实**，以"待解决问题"而非事实的
-   口吻表述（如 S&P 2028 的 CFP 与 cycle 日期、Cycle 2 日期是否调整）。
+   口吻表述。截至 2026-12-27 没有此类未决条目。
 
 若发现任何 skill 把第 2、3 类内容写成了第 1 类的口吻，请视为 bug，对照官方页面
 修正。
@@ -145,8 +144,8 @@ IEEE-SP-Skills/
   打开当年 `sp<年份>.ieee-security.org` CFP 与各 cycle deadline 页面。
 - S&P 2027 的截止时间为 **23:59:59 AoE**；HotCRP 页面以美东时间显示同一时刻（次日
   7:59:59 AM EDT），不要把它当作另一个截止时间。
-- 2026-11-24 无法在线核验的条目已在 source map 中标注 **待核实**——尤其是 S&P 2028
-  的一切信息，以及 Cycle 2 时间表是否调整。确认之前不得当作事实陈述。
+- 截至 2026-12-27，S&P 2028 尚无任何公布信息；Cycle 2 时间表未变，但 CFP 说明仍可能
+  调整。两者每周期都要复查；S&P 2028 的 CFP 发布前不得给出其日期。
 - PC chairs 与 REC 每届轮换、政策逐年重设；不要把期刊包里"常任主编"式的连续性
   假设带到这里。
 - 新增范文请遵循 [`resources/exemplars/library.md`](resources/exemplars/library.md)

@@ -12,7 +12,7 @@ acknowledgments naming the wrong grant. The 2026 edition's camera-ready page
 pages excluding references** (two more than at submission), an optional free artifact
 appendix of at most 2 pages for papers that passed evaluation, the IEEE proceedings
 template and IEEE CPS Author Kit, due May 6, 2026 at 5 PM PT. The 2027 camera-ready page
-was not posted on that date, so its allowance and deadline are 待核实.
+was still not posted on 2026-12-28 (404), so its allowance and deadline are open: recheck.
 
 ## The publisher variable unique to ISCA
 
@@ -83,15 +83,17 @@ somewhere between painful and impossible.
 ISCA 2027 runs June 5-9, 2027 in Atlanta, co-located with FCRC. Between camera-ready and
 the conference, in rough order of deadline pressure:
 
-1. **Registration** — whether a specific author-registration category is
-   mandatory per paper was not verified (待核实, and commonly true at flagship
-   venues); resolve it the week of acceptance, with visa lead times in mind for
-   international authors.
+1. **Registration** — ISCA 2026 required one full (non-student) registration **per accepted
+   paper** by the early deadline, with at least one author presenting in person
+   ([2026 registration page](https://iscaconf.org/isca2026/attend/register.php), read
+   2026-12-28). The 2027 terms are not posted: recheck in the week of acceptance, with visa
+   lead times in mind for international authors.
 2. **Talk** — the community's norm is mechanism-forward: motivate with your
    measured data, spend the middle on how the design works (the walk-through
    from `isca-writing-style` translates directly to slides), end on the honest
    limits. Rehearse against the session's time slot, not a guess at it.
-3. **Poster/lightning collateral** if the edition uses them — 待核实.
+3. **Poster/lightning collateral** if the edition uses them; the ISCA 2026 and 2027 pages
+   read on 2026-12-28 mention neither.
 4. **Publicity** — once the proceedings version exists: update the arXiv record
    if one exists, the lab page, and the repo README to cite the canonical DOI,
    so the version of record accretes the citations.

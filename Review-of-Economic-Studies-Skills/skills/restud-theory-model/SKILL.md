@@ -19,7 +19,7 @@ REStud has unusually deep theory roots for a top-5 journal — it is where **opt
 - **Tractability with insight.** The model is as simple as it can be and still deliver the result. Generality for its own sake is not the contribution; the *economic* insight is.
 - **A clean main result.** One or two propositions that a reader can state in words. If the headline result needs three lemmas to even state, the framing is wrong.
 - **Assumptions that earn their place.** Every assumption is either standard, or defended as the minimal one that delivers the result, or shown to be relaxable.
-- **Complete, correct proofs** — in the **online appendix / supplementary file** (REStud's standard home for full proofs), not the main text.
+- **Complete, correct proofs** — the main paper carries the proofs of key results, or at least a sketch of the argument (restud.com, read 2026-12-28); the rest go in the **online appendix / supplementary file**.
 
 Unlike Econometrica, which can treat heavy formal machinery as the contribution itself, REStud wants the economics to be visible without wading through the apparatus.
 
@@ -37,9 +37,9 @@ Introduce only the objects the result needs. Defer extensions, generalizations, 
 
 For each proposition: state it formally, then immediately gloss it in words — what economic force drives it, what comparative static it implies, what it rules out. A proposition with no verbal gloss is incomplete by REStud standards.
 
-### Step 4 — Proofs to the online appendix
+### Step 4 — Split proofs between paper and online appendix
 
-Keep main-text proofs to a sketch (the key step / the binding constraint). Full, line-by-line proofs go to the **online appendix**, which REStud uses precisely for this. Number appendix results to match the main text (Proof of Proposition 2, etc.).
+Keep the proofs of key results in the main paper, or at least a sketch (the key step / the binding constraint). Other line-by-line proofs go to the **online appendix** (≤30 pages). Number appendix results to match the main text (Proof of Proposition 2, etc.).
 
 ### Step 5 — Map to empirics (if applicable)
 
@@ -51,7 +51,7 @@ If the model disciplines an empirical section, state which assumptions are testa
 - [ ] Setup is minimal — no object that the result does not use
 - [ ] Each proposition glossed verbally (economic force, comparative static)
 - [ ] Assumptions defended as standard / minimal / relaxable
-- [ ] Full proofs in the online appendix; main text has sketches only
+- [ ] Proofs of key results, or at least a sketch, in the main paper; remaining proofs in the online appendix
 - [ ] Notation defined once; a notation table if heavy
 - [ ] If empirical: model assumptions mapped to testable predictions
 
@@ -70,7 +70,7 @@ If the model disciplines an empirical section, state which assumptions are testa
 【MAIN RESULT (one sentence)】<economic statement>
 【PROPOSITIONS】[stated + verbal gloss] x1-2
 【KEY ASSUMPTIONS】[standard / minimal / relaxable — for each]
-【PROOFS LOCATION】online appendix (sketches in text)
+【PROOFS LOCATION】key results in the paper (proof or sketch); the rest in the online appendix
 【EMPIRICAL LINK】testable predictions: [...] (or "pure theory")
 【NEXT SKILL】restud-robustness (empirical) | restud-tables-figures | restud-writing-style
 ```

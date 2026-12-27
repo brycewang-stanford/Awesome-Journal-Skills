@@ -31,7 +31,7 @@ should be confirmed on the live page. Wikipedia is not used as a source for any 
 ### Article types and length
 - **Types:** Research Articles, Reviews, Perspectives, and Correspondence (called "Comments" in the 2024 snapshot). **Communications are no longer listed.** The four-page Communication whose opening paragraph served as the abstract belongs to older guides. (#1, #2)
 - **Research Article:** typically about 3000–8000 words in its entirety with 3–8 display items. No page limit; longer papers are acceptable if the scientific content justifies the length. (#1, #2)
-- **Review:** typically 10,000–20,000 words with 5–15 display items. **Perspective:** any length, but to the point. (#1, #2)
+- **Review:** typically 10,000–20,000 words with 5–15 display items; may be submitted without an invitation, but one judged too specialized is referred to a sister journal or returned without external review *(snapshot)*. **Perspective:** any length, but to the point. (#1, #2)
 - **Abstract:** no more than 200 words, present tense, impersonal, no references; required for all primary research and review articles. (#1, #2)
 - **Keywords:** 3 to 7. (#1, #2)
 

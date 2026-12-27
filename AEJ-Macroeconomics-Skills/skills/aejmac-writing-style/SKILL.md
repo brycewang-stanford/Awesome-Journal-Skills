@@ -14,7 +14,7 @@ description: "Use when revising prose, the abstract, or the introduction of an A
 
 ## The AEJ: Macro writing bar
 
-AEJ: Macro is **broad-interest**, so the writing must make the macro question and the headline quantity legible to a *general* macroeconomist early — before the DSGE notation or the SVAR machinery. Follow **AEA house style** (active voice, plain prose, quantities with units, standard errors / bands reported). The hard constraint to design around: the **abstract is ≤100 words** (检索于 2026-06；以官网为准) — far tighter than most economics journals — so every word in it must earn its place.
+AEJ: Macro is **broad-interest**, so the writing must make the macro question and the headline quantity legible to a *general* macroeconomist early — before the DSGE notation or the SVAR machinery. Write in active voice and plain prose, with quantities in units (general advice; the style guide does not address voice), and report uncertainty: standard errors in parentheses in tables (an AEA style-guide rule), bands for IRFs. The hard constraint to design around: the **abstract is ≤100 words** (检索于 2026-06；以官网为准) — far tighter than most economics journals — so every word in it must earn its place.
 
 ## The AEJ: Macro introduction arc
 
@@ -35,7 +35,7 @@ AEJ: Macro is **broad-interest**, so the writing must make the macro question an
 ## Prose discipline
 
 - **Quantities, not adjectives.** "Large" → "0.6% at peak." Report SEs/bands in the sentence where the number appears.
-- **Active voice, short sentences.** AEA house style favors plain prose.
+- **Active voice, short sentences.** Favor plain prose.
 - **Define before you deploy** notation; minimize symbols in the intro.
 - **One idea per paragraph**; topic sentence first.
 - **Policy relevance stated, not implied** — AEJ: Macro readers want the decision-relevant takeaway.
@@ -46,7 +46,7 @@ AEJ: Macro is **broad-interest**, so the writing must make the macro question an
 - [ ] First paragraph states the macro question and the number (units + band/SE)
 - [ ] Approach appears after the question, not before it
 - [ ] Mechanism and scope/limits stated; no over-claiming
-- [ ] Active voice, AEA plain style; quantities not adjectives
+- [ ] Active voice, plain style; quantities not adjectives
 - [ ] Roadmap is one or two sentences
 - [ ] A general macroeconomist could state your contribution after reading page 1
 

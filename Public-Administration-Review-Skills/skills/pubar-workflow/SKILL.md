@@ -65,7 +65,7 @@ Iterate: most PAR papers loop theory ↔ design ↔ analysis several times, and 
 | Transparency | Data/code/qualitative materials have a TOP-compliant plan. | `pubar-transparency-and-data` |
 
 If the paper fails the practitioner-relevance check, do not route to writing-style for polish — it
-needs a contribution repair, because PAR reviewers expect every article to earn its Evidence for
+needs a contribution repair, because PAR reviewers expect a research article to earn its Evidence for
 Practice points honestly rather than tack them on.
 
 ## Anti-patterns

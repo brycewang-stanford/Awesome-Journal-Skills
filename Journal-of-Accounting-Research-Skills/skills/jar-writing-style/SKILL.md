@@ -26,7 +26,7 @@ JAR readers are accounting economists who want the **research design up front**.
 
 ## House style and mechanics
 
-JAR uses a **custom author-date house style** (consistent with Chicago author-date conventions used across Chicago Booth journals) — **not APA numeric**. Configure your reference manager accordingly and then reconcile against **recent JAR articles**; the journal directs authors to match published style rather than a named manual. Keep variable names, hypothesis labels, and table references consistent throughout. Disclose any AI-tool use per policy; AI cannot be an author.
+JAR uses its **own author-date house style with the year in square brackets** — "Jones and Smith [1992] find that…" — **not APA or numeric**. In the reference list author names are in capitals: "JONES, A., and J. PEREZ. 'Title.' Journal 12 (1978): 123–456." The list goes after the appendices and before tables and figures. Configure your reference manager accordingly and then reconcile against **recent JAR articles**. Put footnotes at the bottom of the page, and prefer the active voice. Keep variable names, hypothesis labels, and table references consistent throughout. Disclose any AI-tool use per policy; AI cannot be an author.
 
 ## First-page rewrite pass
 
@@ -50,7 +50,7 @@ back to `jar-contribution-framing` or `jar-methods`.
 - [ ] Predictions read as economic arguments with stated signs
 - [ ] Results prose reports coefficients, inference, and economic magnitude (not every cell)
 - [ ] Discussion restates contribution and scope, not results
-- [ ] Author-date citations and references match recent JAR articles (not APA-numeric)
+- [ ] Author-date citations and references match recent JAR articles (not APA or numeric)
 - [ ] Variable names, hypothesis labels, and table references consistent
 
 ## Anti-patterns
@@ -75,5 +75,5 @@ back to `jar-contribution-framing` or `jar-methods`.
 
 ## Resources
 
-- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — official JAR/Chicago Booth/Wiley URLs (accessed 2026-06-01)
+- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — official JAR/Chicago Booth/Wiley URLs (access dates in the map)
 - [`../../resources/external_tools.md`](../../resources/external_tools.md) — reference managers and JAR author-date styling notes

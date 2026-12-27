@@ -27,7 +27,7 @@ only swaps in the PDF.
 | Camera-ready | March 5, 2027 |
 
 Both EuroSys 2027 rounds have closed (spring: papers May 14, 2026; fall: papers
-September 24, 2026). As of 2026-11-24 no EuroSys 2028 call is published, so a new
+September 24, 2026). As of 2026-12-28 no EuroSys 2028 call is published, so a new
 paper's next gate has no official date yet — re-open the EuroSys site rather than
 projecting the 2027 calendar forward.
 
@@ -93,8 +93,8 @@ EuroSys history before registering it (see `eurosys-review-process`).
 
 ## Habits imported from other venues that break here
 
-- **From USENIX venues:** expecting a single-column submission format or an
-  appendix allowance — EuroSys reviews in the two-column ACM layout, and extra
+- **From USENIX venues:** expecting the USENIX template or an
+  appendix allowance — EuroSys encourages the two-column ACM SIGPLAN template, and extra
   material goes in a separate supplementary file that reviewers may skip.
 - **From NeurIPS-style venues:** expecting a checklist to carry the
   reproducibility story — EuroSys has no checklist ritual; the evidence

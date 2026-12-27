@@ -46,9 +46,9 @@ RER pages — 检索于 2026-12-27；以官网为准.
 
 ## 7. Masking & declarations
 - [ ] Body **anonymized** for masked review; only **limited-circulation** self-citations (forthcoming/in press/unpublished) anonymized — ordinary published self-cites kept visible
-- [ ] Coding dataset, codebook, search strings, and analysis code shared (OSF/repository, DOI) where possible
+- [ ] Coding dataset, codebook, search strings, and analysis code shared (public repository, DOI) where possible
 - [ ] Confirmed not under review elsewhere; AI is **not** listed as an author; material AI use disclosed on the title page and in the manuscript (Sage policy)
-- [ ] PRISMA + APA **Reporting Standards** (MARS/JARS) checklists completed and ready to attach
+- [ ] PRISMA + APA **Reporting Standards** (MARS/JARS) checklists completed (RER does not list a checklist upload)
 
 ## 8. Volatile re-confirms (检索于 2026-12-27；以官网为准)
 - [ ] No fee to submit or publish, per the SAGE guidelines page; re-checked

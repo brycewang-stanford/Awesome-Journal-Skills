@@ -16,9 +16,9 @@ description: Use when running the final pre-submission preflight for a The Revie
 
 REStud is run by the Review of Economic Studies Ltd and published by Oxford University Press. The mechanics below are taken from the journal's current author guidelines (re-verified 2026-11-23); the **fee and any length limits can change — re-confirm on https://www.restud.com/submissions/ and the Editorial Express portal before submitting**.
 
-- **References:** **Harvard (author-date)** style throughout — *not* numbered references.
-- **Review / identity:** **not anonymized** — the official submission guidelines (re-checked 2026-11-23) ask for each author's name, department, and institution on the title page and do not mention blind review. Do not strip author identity unless the live page says otherwise.
-- **Online appendix:** REStud routes full proofs, extra robustness, and supplementary material to an Online Appendix, which **should not exceed 30 pages**. Keep the main text lean.
+- **References:** **Harvard (author-date)** style throughout — *not* numbered references. This follows the journal's published articles; the guidelines name no style.
+- **Review / identity:** **not anonymized** — the official submission guidelines (re-checked 2026-12-28) ask for each author's name, department, and institution on the title page and do not mention blind review. Do not strip author identity unless the live page says otherwise.
+- **Online appendix:** additional results and robustness go to an Online Appendix, which **should not exceed 30 pages**. The main paper must be self-contained: it carries the proofs of key results, or at least a sketch of the argument (restud.com, read 2026-12-28).
 - **Replication:** data and code are checked for reproducibility **before publication** by the journal's Data Editor (see `restud-replication-package`).
 
 ## Format checklist
@@ -27,7 +27,7 @@ REStud is run by the Review of Economic Studies Ltd and published by Oxford Univ
 - [ ] References in **Harvard author-date** style; every in-text cite appears in the list and vice versa
 - [ ] Tables use professional rules; figures are vector with self-contained notes
 - [ ] Equations numbered; symbols glossed on first use
-- [ ] Online appendix / supplementary file prepared separately (proofs, extra robustness)
+- [ ] Online appendix / supplementary file prepared separately (remaining proofs, extra robustness)
 - [ ] **JEL classification codes** included (required by REStud/OUP)
 - [ ] **Abstract ≤150 words** and **keywords** included (both required on restud.com)
 - [ ] Main manuscript within the **~45-page limit** (title page, tables, figures, references, appendices included; ~1.5 line spacing, 12pt, ≥1in margins) — confirm the current limit on restud.com
@@ -35,14 +35,15 @@ REStud is run by the Review of Economic Studies Ltd and published by Oxford Univ
 ## Title page & author information (no anonymization requested)
 
 - [ ] Title page: first name, initial(s), and surname of each author, followed by department and institution; corresponding author's contact details
-- [ ] Acknowledgements / funding on the title page (address changes may go next to Affiliations or Acknowledgements)
+- [ ] Acknowledgements at the end of the text, before the references and not in footnotes; funding bodies and conflicts of interest in separate **Funding** and **Conflict of interest** sections (restud.com format guidance, which the page calls "suggested only", read 2026-12-28; OUP requires funding sources to be named in the manuscript)
+- [ ] Generative-AI use, if any, disclosed in the cover letter and the Acknowledgements: [OUP's policy for its journals](https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors) applies; restud.com states no AI rule of its own (read 2026-12-28). Spelling or grammar correction and reference formatting are exempt
 - [ ] Self-citations phrased neutrally ("Smith (2020) shows") as a matter of style
 - [ ] Single PDF containing title page, abstract, text, figures, and tables
 
 ## Files to prepare
 
 - [ ] Main manuscript as a **single PDF** with the title page (author names and affiliations) included
-- [ ] Online Appendix (≤30 pages; proofs, supplementary robustness)
+- [ ] Online Appendix (≤30 pages; remaining proofs, supplementary robustness)
 - [ ] Cover letter (only if there is substantive information — **data/code-policy exemption requests must be made here at first submission**, comments on published papers, COI, related submissions)
 - [ ] Conflict-of-interest / disclosure statement per the current policy
 - [ ] Suggested / opposed referees (from `restud-referee-strategy`) if the portal asks
@@ -53,7 +54,7 @@ REStud is run by the Review of Economic Studies Ltd and published by Oxford Univ
 - REStud submits through **Editorial Express** at **http://editorialexpress.com/restud** — confirm the live link on the official page.
 - The corresponding author submits; keep ORCID and contact details current.
 - **Submission fee is charged in USD: USD 250** for a new submission, with a **reduced USD 150** rate when *every* author meets at least one of (i) current student, (ii) within six years of completing the PhD, or (iii) residence in a World Bank low- or middle-income economy (rate effective 1 June 2026; corrected 2026-06-23 — the prior USD 200 / 120 schedule held 1 July 2023–31 May 2026). Supporting evidence (CV / website link) is required to claim the reduced rate. Re-confirm the current figures on restud.com rather than quoting a stale number.
-- Editorial pre-screening is real here: editors desk-reject roughly **20–23%** of initial submissions before refereeing (lower than QJE/REStat), so the manuscript must clear the bar on the first page.
+- Editorial pre-screening is real here: one academic study (Card and DellaVigna, 2005–2013 submissions) found **20%** of initial submissions desk-rejected (lower than QJE/REStat; not a current journal figure), so the manuscript must clear the bar on the first page.
 
 ## Automated preflight (run this first)
 
@@ -80,10 +81,10 @@ it lists as *not checked* still needs the manual items below.
 ## Anti-patterns
 
 - Stripping author names and affiliations as if REStud were double-anonymous (the official title-page rules require them)
-- **Numbered-reference** style when REStud uses Harvard author-date
+- **Numbered-reference** style when REStud's published articles use author-date
 - Forgetting JEL codes (REStud/OUP require them)
 - A long cover letter that pitches the contribution (the abstract does that)
-- Stuffing proofs into the main text instead of the online appendix
+- Moving every proof to the online appendix: the main paper needs the proofs of key results, or at least a sketch
 - Quoting a stale fee (it is USD 250 / 150 from 1 June 2026, charged in dollars, not sterling) or treating the ~45-page cap as a guarantee — always send the user to verify on restud.com
 
 ## Output format

@@ -99,7 +99,9 @@ the Wiley site.
     "Significance" section of up to 75 words.
   - Data availability statement, CRediT roles, a cover letter, and 4-6 suggested
     reviewers, at least two of them recent AIChE Journal authors.
-  - The review mode (single- or double-anonymized) was not stated there.
+  - The snapshot does not name the review mode; Wiley's
+    [Author Compliance Tool](https://authors.wiley.com/asset/ACT.xlsx) lists
+    single-anonymized (read 2026-12-28).
 - Re-check article types, length limits, and the submission-system link.
 - Confirm data-availability, supporting-information, and any code/model-sharing
   expectations.

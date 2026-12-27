@@ -95,5 +95,5 @@ every response anchored to a theorem, lemma, section, or page.
 【Math routed to】ectheory-identification-strategy / ectheory-data-analysis (as needed)
 【Letter】point-by-point with exact locations? [Y/N]
 【Supplement used】overflow derivations moved, Article <=50pp? [Y/N]
-【Next step】resubmit the single PDF via ScholarOne (ectheory-submission for file checks)
+【Next step】resubmit the single PDF via ScholarOne, or via Editorial Express if it was first submitted there (ectheory-submission for file checks)
 ```

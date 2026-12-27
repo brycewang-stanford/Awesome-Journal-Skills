@@ -13,11 +13,11 @@ description: Use when running the final pre-submission preflight for The RAND Jo
 
 ## Process facts (verified 2026-06-01; re-confirm on rje.org)
 
-- RJE is owned/sponsored by the **RAND Corporation** and published with **Wiley** (formerly the **Bell Journal of Economics**). Submit through **Wiley's Research Exchange** at `https://wiley.atyponrex.com/journal/RAND` — **mandatory since April 23, 2025**, replacing the former Editorial Express / e-submit system. Source: rje.org/submissions.html.
-- **Hard page caps, enforced at submission**: main text **<=40 pages** (exclusive of appendices and references); appendices + references **<=10 pages**; **total <=50 pages**. Manuscripts must be **double-spaced**; footnotes kept to ~50 words / 3 typeset lines. Most general-econ journals use word counts — RJE does not.
+- RJE is owned/sponsored by the **RAND Corporation** and published with **Wiley** (formerly the **Bell Journal of Economics**). Submit through **Wiley's Research Exchange** at `https://wiley.atyponrex.com/journal/RAND` — **required for all new submissions**, replacing the former Editorial Express / e-submit system; a submission started before **April 23, 2025** stays in Editorial Express. Sources: rje.org/submissions.html, editorialexpress.com/rand, and the Wiley "For Authors" page (date read via search-engine rendering 2026-12-28).
+- **Hard page caps, enforced at submission**: main text **<=40 pages** (exclusive of appendices and references); appendices + references **<=10 pages**; **total <=50 pages**. Manuscripts must be **double-spaced**. Most general-econ journals use word counts — RJE does not.
 - **Abstract <=100 words.**
 - Files in **Word or LaTeX**.
-- **A per-article submission fee of US$200** applies (Wiley "For Authors" guidelines, re-verified 2026-11-24 via search-engine rendering: paid through the journal's PayPal link before submitting, with proof uploaded as "Supplementary Material Not for Review"); as of **January 1, 2026** this fee is **explicitly non-refundable** (rje.org). Re-confirm the exact amount and payment method in the live submission portal before paying — the figure can change.
+- **A per-article submission fee of US$200** applies (Wiley "For Authors" guidelines, re-verified 2026-12-28 via search-engine rendering: paid through the journal's PayPal link before submitting, with proof uploaded as "Supplementary Material Not for Review"); as of **January 1, 2026** this fee is **explicitly non-refundable** (rje.org). Re-confirm the exact amount and payment method in the live submission portal before paying — the figure can change.
 - **Supporting information is discouraged "as a general rule,"** is posted online without editing/typesetting, may be assessed critically by reviewers, and may be declined.
 
 ## Preflight checklist
@@ -26,23 +26,24 @@ description: Use when running the final pre-submission preflight for The RAND Jo
 - [ ] Main text **<=40 pp**, double-spaced (excl. appendices/references)
 - [ ] Appendices + references **<=10 pp**; **total <=50 pp**
 - [ ] Abstract **<=100 words**
-- [ ] Footnotes short (~50 words / 3 typeset lines each)
+- [ ] Footnotes short (~50 words / 3 typeset lines each; Style Guide, binding only after acceptance)
 - [ ] File is **Word or LaTeX**; sections numbered, subsections unnumbered; equations flush right with (1a)/(1b)
 
-### Style (RJE Style Guide)
+### Style (RJE Style Guide; written "for accepted papers only")
 - [ ] Author-date in-text cites, **no page numbers** (e.g., "Jones, 1991")
 - [ ] References alphabetical, unnumbered, **no issue numbers**
 - [ ] House usage applied (because/as not *since*; whereas/although not *while*; **"article"** not *"paper"*)
 
 ### Files for Research Exchange
 - [ ] Manuscript (Word/LaTeX) within caps
-- [ ] Cover letter (tight IO pitch: question, market, method, headline result)
-- [ ] Suggested referees prepared (IO experts, conflict-free)
+- [ ] Cover letter, if the portal asks (tight IO pitch: question, market, method, headline result)
+- [ ] Suggested referees prepared, if the portal asks (IO experts, conflict-free)
 - [ ] Supporting information kept minimal (discouraged) — justify anything included
 
 ### Declarations & fee
-- [ ] **Submission fee** ready (**US$200**, re-verified 2026-11-24 — re-confirm in the portal); understand it is **non-refundable** (as of 2026-01-01)
+- [ ] **Submission fee** ready (**US$200**, re-verified 2026-12-28 — re-confirm in the portal); understand it is **non-refundable** (as of 2026-01-01)
 - [ ] Conflict-of-interest / funding disclosures prepared
+- [ ] AI use, if any, disclosed: [Wiley's guidelines for its journals](https://www.wiley.com/publishing/article/ai-guidelines) require it on submission, in the Acknowledgments (text) or the methods (research use); simple grammar correction is typically exempt. rje.org states no AI rule of its own (read 2026-12-28)
 - [ ] Confirmed not under review elsewhere
 
 ## Page-budget allocation table (fit the IO content inside 50 pages)

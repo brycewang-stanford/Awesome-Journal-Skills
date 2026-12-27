@@ -59,7 +59,7 @@ exclusions; confirm the current scope wording against the journal's aims & scope
 | Borderline case | Likely call | Reason |
 |-----------------|-------------|--------|
 | Greenhouse mechanism + one supporting field season | In scope **only if** field results are the spine | controlled-environment cannot be main evidence |
-| Maize agronomy, 2 seasons, 1 site | Borderline — add sites or a modelling generalisation | one location weakens multi-environment relevance |
+| Maize agronomy, 2 seasons, 1 site | Meets the two-seasons-or-locations rule; add sites or a modelling generalisation if you can | one location weakens multi-environment relevance |
 | Potato tuber-quality trial | Likely out — horticultural framing | vegetable/horticultural species risk |
 | Forage grass in a cropping rotation | In scope as a feed crop; natural grassland is out | cultivated vs. non-cultivated grassland |
 | Crop model validated on others' field data | In scope if it generalises field results | modelling that extends field evidence is welcome |

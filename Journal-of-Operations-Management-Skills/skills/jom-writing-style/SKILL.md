@@ -22,7 +22,7 @@ JOM demands **both academic and practical relevance**. Explain operational const
 
 ## Format and length rules
 
-- **Length:** no strict page limit, but most manuscripts should not exceed **~40 pages**; very long manuscripts are returned for streamlining before review — cut, don't pad.
+- **Length:** no strict page limit, but most manuscripts should not exceed **~40 pages** including references and for-print appendices (online supplements excluded); very long manuscripts are returned for streamlining before review — cut, don't pad.
 - **Manuscript setup:** double-spaced, single-column, 11-point font, one-inch margins, numbered pages, **no running headers/footers**.
 - **Citation style:** **APA**; any consistent format accepted at first submission (journal style preferred); Wiley applies final reference styling at proof.
 

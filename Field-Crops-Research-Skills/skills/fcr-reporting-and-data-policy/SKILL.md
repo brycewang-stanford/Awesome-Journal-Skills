@@ -34,8 +34,8 @@ A field-crop paper is reproducible only if the methods report all of:
 1. **Declare availability.** FCR/Elsevier requires authors to **state the availability of any data at
    submission**; the statement is published with the article on ScienceDirect.
 2. **Share where possible.** Deposit data in a recognised repository (e.g., **Mendeley Data**, or a
-   domain repository) and cite it with a persistent identifier; FCR datasets are hosted openly under
-   Creative Commons terms on Mendeley Data.
+   domain repository) and cite it with a persistent identifier; some FCR-linked datasets are hosted
+   openly on Mendeley Data under Creative Commons terms.
 3. **If data cannot be shared.** State the **reason** (e.g., sensitive, confidential, or
    provider-restricted) in the data-availability statement during submission.
 4. **Co-submission.** Standalone datasets or methods can be forwarded to **Data in Brief** /
@@ -68,7 +68,7 @@ notebook.
 *Illustrative; figures are for demonstration only.* A multi-environment trial of two wheat cultivars
 across **3 seasons × 5 sites (15 site-years)** reports grain yields of 4.2–7.8 t ha⁻¹ and a per-plot
 dataset of N rate, anthesis date, and yield. Drafting the statement: the plot-level table (15
-site-years × 4 N rates × 3 reps ≈ 180 rows) is non-sensitive, so deposit it in **Mendeley Data** under
+site-years × 2 cultivars × 4 N rates × 3 reps = 360 rows) is non-sensitive, so deposit it in **Mendeley Data** under
 Creative Commons, cite it with the DOI, and state "data are openly available at [DOI]." One site's
 soil-survey layer is licensed from a provider that forbids redistribution — for that layer only, state
 the **restriction and its reason** rather than leaving a blanket "available on request." The published

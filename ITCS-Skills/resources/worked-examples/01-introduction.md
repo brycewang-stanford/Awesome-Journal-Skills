@@ -127,7 +127,7 @@ Mapped to the skill checklists:
   a polished increment (`itcs-writing-style`: scope and limitations are a feature, not an
   apology).
 - **Full proofs present** — both anchoring results carry complete proofs in appendices, meeting
-  the ITCS submission requirement that every central claim be checkable
+  the ITCS call's request for clear proofs of all central claims
   (`itcs-reproducibility`, `itcs-supplementary`).
 - **Positioned by delta, not volume** — ¶2 isolates exactly what prior resource-bounded-prover
   work did *not* ask, rather than listing citations (`itcs-related-work`: delta-first

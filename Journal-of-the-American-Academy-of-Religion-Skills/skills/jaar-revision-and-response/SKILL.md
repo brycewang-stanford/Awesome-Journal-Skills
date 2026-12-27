@@ -93,4 +93,4 @@ self-cites, in-text author-date) on resubmission.
 
 ## Supplementary resources
 
-- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — review model and decision categories
+- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — review model

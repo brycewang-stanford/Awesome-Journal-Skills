@@ -24,7 +24,7 @@ The AMR contribution bar is set by two AMR-published editorials worth keeping in
 every stage: Whetten's "What Constitutes a Theoretical Contribution?" (1989, DOI
 10.5465/amr.1989.4308371) — the What/How/Why/Who-Where-When rubric — and Suddaby's "Editor's
 Comments: Construct Clarity in Theories of Management and Organization" (2010, DOI
-10.5465/amr.2010.0419). Pure-theory exemplars built by argument alone: Oliver, "Strategic
+10.5465/amr.35.3.zok346). Pure-theory exemplars built by argument alone: Oliver, "Strategic
 Responses to Institutional Processes" (1991, DOI 10.5465/amr.1991.4279002); Dyer & Singh,
 "The Relational View" (1998, DOI 10.5465/amr.1998.1255632). References follow **APA-style**
 (AOM house style).
@@ -80,7 +80,7 @@ Responses to Institutional Processes" (1991, DOI 10.5465/amr.1991.4279002); Dyer
 - "My model figure is boxes and arrows with no mechanism" → `amr-tables-figures`
 - "It reads like a review essay" → `amr-writing-style`
 - "I'm about to hit submit" → `amr-submission`
-- "I got a Reject & Resubmit / Major Revision" → `amr-review-process` then `amr-rebuttal`
+- "I got a Major Revision (R&R)" → `amr-review-process` then `amr-rebuttal`
 
 ## Differences vs. AMJ / ASQ / SMJ skill stacks
 

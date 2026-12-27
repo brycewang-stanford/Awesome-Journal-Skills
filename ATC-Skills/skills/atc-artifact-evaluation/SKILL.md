@@ -14,9 +14,9 @@ deliverable as the badge artifact (de-anonymized, permanently archived). ATC's a
 strong and high-participation — for USENIX ATC '25, most evaluated artifacts earned Functional and a
 large majority earned Reproduced.
 
-**Current status (re-verified 2026-11-24):** the ATC 2027 call for papers encourages accepted papers
+**Current status (re-verified 2026-12-28):** the ATC 2027 call for papers encourages accepted papers
 to supply source code and raw data "as part of an artifact evaluation process", but the **ATC 2027
-call for artifacts is not yet published** — its badge set and dates are 待核实. The latest published
+call for artifacts is not yet published** — no badge set or dates are posted; recheck each cycle. The latest published
 process is **ATC 2026's**, run with the sysartifacts community
 (`https://sysartifacts.github.io/atc2026/`): single-blind, cooperative (authors may fix problems
 during evaluation), registration then submission on `atc26ae.hotcrp.com`, a short "kick the tires"

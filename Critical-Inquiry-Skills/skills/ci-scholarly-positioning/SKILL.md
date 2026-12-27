@@ -44,7 +44,7 @@ argumentative map that shows why the field needs this essay now.
 ## Anti-patterns
 
 - A "lit review" paragraph that lists names without staging a real disagreement
-- Strawmanning the view you overturn (CI reviewers are often its authors)
+- Strawmanning the view you overturn (a reviewer may be its author)
 - Borrowing breadth by citing fields the argument never touches
 - Treating theorists as ornaments rather than positions you argue with
 

@@ -53,7 +53,7 @@ audience**, then routes into the matching per-journal skill for fit and re-frami
 | Policy-facing applied economics | `aej-economic-policy` / `journal-of-public-economics`; `economic-policy` only if invited (commissioned papers only) |
 | Trade / open economy | `journal-of-international-economics` / `imf-economic-review` (international macro-finance with policy relevance) |
 | Development | `journal-of-development-economics` / `world-bank-economic-review` (rigorous and policy-relevant) / `world-development` |
-| Econometric methods / applied econometrics | `journal-of-econometrics` / `journal-of-applied-econometrics` / `journal-of-business-and-economic-statistics` (submission details unverified; see below) / `quantitative-economics` / `the-econometrics-journal` (new methods of applied value) |
+| Econometric methods / applied econometrics | `journal-of-econometrics` / `journal-of-applied-econometrics` / `journal-of-business-and-economic-statistics` (submission fee from 2027-01-06; see below) / `quantitative-economics` / `the-econometrics-journal` (new methods of applied value) |
 | Field econ (labor/health/urban/enviro/law) | `journal-of-labor-economics` / `journal-of-health-economics` / `journal-of-urban-economics` / `journal-of-environmental-economics-and-management` / `journal-of-law-and-economics` |
 | Economic geography / clusters / regional development | `journal-of-economic-geography` |
 | Contracts / institutions / positive political theory | `journal-of-law-economics-and-organization` |
@@ -95,7 +95,7 @@ venue gives the source, and `../../resources/official-source-map.md` has a statu
 | `games-and-economic-behavior` | All seven editors reported resigned in November 2026 and no successor was found; ask who handles papers before submitting. |
 | `production-and-operations-management` | From January 2027, at most 3 original submissions per author a year. |
 | `experimental-economics` | Moved from Springer to Cambridge University Press in January 2025, now fully open access; do not use the old Springer site. |
-| `journal-of-business-and-economic-statistics` | Author instructions could not be read: submission system, limits, review mode and fees are unconfirmed. Open the live page first. |
+| `journal-of-business-and-economic-statistics` | A submission fee starts on 2027-01-06; the amount is not confirmed. The page limit rests on a 2022 copy of the author instructions. Open the live page first. |
 | `review-of-accounting-studies` | Official pages name two submission systems (Editorial Manager and SNAPP); start from the journal's own submit button. |
 
 ## Sibling-Journal Disambiguation

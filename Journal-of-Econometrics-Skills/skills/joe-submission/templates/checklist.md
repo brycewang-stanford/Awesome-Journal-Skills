@@ -25,19 +25,19 @@ current new-submission link points to Editorial Manager; JoE Google Sites and th
 ## 4. Exhibits
 - [ ] Tables/figures numbered, called out in order, with self-contained notes (DGP, $n$, reps, tuning)
 - [ ] Size and power kept in separate panels
-- [ ] Figures are vector, grayscale-safe, and legible within the single PDF
+- [ ] Figures are vector, grayscale-safe, and legible at print size
 
 ## 5. Format & style
 - [ ] Editable source files (`.doc/.docx` or `.tex`) staged for the ScienceDirect/Editorial Manager route
 - [ ] If using Editorial Express resubmission: **single PDF**, ~**40 pages**, **≥1.5 spacing, 11pt**
 - [ ] **Abstract ≤ 250 words**; cited references spelled out in full
-- [ ] **elsarticle** LaTeX class; **Elsevier** reference style; dataset citations tagged **`[dataset]`** (author/title/repository/version/year/DOI)
+- [ ] One consistent reference style (the journal's own is author-year); dataset citations tagged **`[dataset]`** (author/title/repository/version/year/DOI)
 
 ## 6. Fee & portal
 - [ ] **USD $75 fee paid** if required (VAT for EU authors); **proof-of-payment file ready** if requested
 - [ ] Confirmed new submission vs. resubmission > 1 year (fee trigger)
 - [ ] Live route confirmed: **Editorial Manager** for new submission or **Editorial Express** for resubmission/track flow
-- [ ] **Track chosen**: Regular / Annals / Themed (Guest AE if Themed)
+- [ ] **Track chosen**: Regular / Themed (Guest AE if Themed) / Annals if invited
 
 ## 7. Review readiness & files
 - [ ] Review is **single-anonymized** — authors visible to referees; confirm no referee-only content exposed
@@ -45,6 +45,7 @@ current new-submission link points to Editorial Manager; JoE Google Sites and th
 - [ ] Reproducible artifact: estimator command/function + `run_all` pipeline staged
 
 ## 8. Declarations
-- [ ] Conflict-of-interest / funding disclosures prepared
+- [ ] Word file from Elsevier's declarations tool ready (required even with nothing to declare); funding disclosure prepared
+- [ ] AI-use statement before the references if AI tools were used
 - [ ] Confirmed the paper is not under review elsewhere
 - [ ] Data availability statement prepared for any real data in the illustration

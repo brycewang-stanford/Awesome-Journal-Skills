@@ -11,7 +11,7 @@ Sensing Systems** 论文的 12 个 agent skills。SenSys 是 SIGMOBILE 体系下
 官方依据复核日期：**2026-12-27**（直接抓取）。已核验 `sensys.acm.org` 上 SenSys 2027 的主页、
 Call for Papers、Call for Artifacts 与委员会页面、2026 届页面、各 HotCRP 站点、Test-of-Time 页面
 以及 CPS-IoT Week 2027 站点。用于 exemplar 核验的 dblp 与 ACM Digital Library 最近一次读取为
-2026-07-09。完整证据链（含所有 待核实 项）见
+2026-07-09。完整证据链（含尚未公布的事项）见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## SenSys 与兄弟会议的不同
@@ -59,7 +59,7 @@ ML / 理论会议转来的作者最常踩的坑：
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 官方来源（URL 与访问日期）、已核验事实清单、access-method 说明与显式的 待核实 登记。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 官方来源（URL 与访问日期）、已核验事实清单、access-method 说明与尚未公布事项清单。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 官方在线入口，加上五道作者侧核验（轮次/时钟、格式、匿名、重投、artifact/部署）。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 五篇 venue-verified 的 SenSys Test-of-Time 论文，覆盖五类贡献，每篇带 self-check，并附 directed-diffusion / Glossy / TinyDB 误引护栏。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 一个虚构的 batteryless 分类器论文的摘要与引言，重写为 SenSys 测得行为 叙事，before → after。 |
@@ -85,7 +85,7 @@ claude plugin install sensys-skills
 
 ## 2026-27 锚点事实（带日期快照，非永久规则）
 
-- **SenSys 2026**（首个合并版）于 **2026 年 5 月 11-14 日在法国 Saint-Malo** 举办，程序已完成，
+- **SenSys 2026**（合并后首个以新名称举办的版本）于 **2026 年 5 月 11-14 日在法国 Saint-Malo** 举办，程序已完成，
   proceedings 已入 ACM DL。
 - **SenSys 2027** 定于 **2027 年 5 月 17-20 日在美国科罗拉多州 Boulder**。两轮论文截止均已过：
   **2026 年 6 月 5 日**（`sensys27.hotcrp.com`）与 **2026 年 11 月 5 日**
@@ -103,7 +103,7 @@ claude plugin install sensys-skills
    模板、ethics 与 AI-use 规则）。
 2. **转述事实**——仅由单一二手来源承载并如实标注（如 2027 年 3 月 30 日的 camera-ready 日期，仅见于
    CPS-IoT Week 站点）。
-3. **待核实 项**——显式标注并以问句表述（SenSys 2028 的所有日期与规则、APC 金额、第二轮录用论文的
+3. **尚未公布或官方未说明的事项**——注明核对日期（SenSys 2028 的所有日期与规则、征稿页上的 APC 金额、第二轮录用论文的
    artifact 日期）。
 
 在 skills 任何位置把第 2、3 类当作第 1 类呈现即为 bug，须对照官方页面修正。

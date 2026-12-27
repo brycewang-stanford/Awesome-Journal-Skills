@@ -35,7 +35,7 @@ does not.
   - **Major revision → journal-only option.** For papers the PC supports but that need major
     changes: also shepherded, published in a journal, and not presented at the conference. The
     CFP says talks with "a top journal" are under way and expects details in January 2027; until
-    then the journal, terms and timetable are 待核实.
+    then the journal, terms and timetable are unknown (checked 2026-12-28).
   - **Reject.** Rejected papers are treated as permanently confidential.
 
 ## SIGCOMM 2026 (history): the layered pipeline

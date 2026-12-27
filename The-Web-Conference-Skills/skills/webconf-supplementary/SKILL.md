@@ -17,7 +17,7 @@ belief but never *create* it.
 | Container | Budget | Reviewer contract | Right contents |
 |---|---|---|---|
 | Main paper | 8 pages | Read and judged | Claims, method, headline evidence, limitations |
-| PDF tail | 12 − 8 − |refs| pages | Optional reading | Proofs, pseudo-code, protocol, extra tables |
+| PDF tail | 12 − 8 − \|refs\| pages | Optional reading | Proofs, pseudo-code, protocol, extra tables |
 | External artifact | unlimited | Reached only via link | Code, data manifests, full logs |
 
 The tail is the scarcest resource most teams misbudget. A survey-flavored web paper

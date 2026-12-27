@@ -17,8 +17,8 @@ guidelines on sigops.org, the sosp26 HotCRP deadlines page, the sysartifacts
 artifact-evaluation pages for SOSP 2025/2026, the SIGOPS annual-cadence announcement,
 the SIGOPS Hall of Fame, the ACM Digital Library SOSP proceedings, and dblp. Every
 cycle-specific fact traces to a URL in
-[`resources/official-source-map.md`](resources/official-source-map.md); anything that
-could not be pinned live is marked 待核实 there instead of guessed. The SOSP, HotCRP and
+[`resources/official-source-map.md`](resources/official-source-map.md); anything
+not published or not stated is listed there instead of guessed. The SOSP, HotCRP and
 sysartifacts pages were read directly on that date.
 
 ## What makes SOSP different
@@ -76,7 +76,7 @@ This pack is organized around the venue's own mechanics, not generic conference 
 
 | Resource | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Every official URL behind the pack's facts, re-read 2026-12-27, with the access method, machine-readable rules and the 待核实 list. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Every official URL behind the pack's facts, re-read 2026-12-27, with the access method, machine-readable rules and the list of items not published yet. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live venue systems (CFP, HotCRP, sysartifacts, ACM DL, Hall of Fame) plus author-side checklists and do-not-infer rules. |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Verified SOSP classics organized problem × principle, and the famous OSDI/ATC/EuroSys papers you must not attribute to SOSP. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional systems paper's abstract and introduction rebuilt into the SOSP first-page arc, move by move. |
@@ -104,7 +104,7 @@ an implied deadline. SOSP 2026 papers fell under ACM's open-access model: an APC
 ```text
 SOSP-Skills/
 ├── .claude-plugin/
-│   ├── plugin.json           # plugin manifest (sosp-skills, v0.1.0, MIT)
+│   ├── plugin.json           # plugin manifest (sosp-skills, v1.2.0, MIT)
 │   └── marketplace.json      # marketplace entry declaring the 12 skill paths
 ├── assets/cover.svg          # pack cover art
 ├── skills/                   # 12 skills, one directory per SKILL.md

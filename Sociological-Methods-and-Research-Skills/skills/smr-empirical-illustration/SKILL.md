@@ -5,7 +5,7 @@ description: Use when building the real-data empirical illustration for a Sociol
 
 # SMR Empirical Illustration
 
-Use this to make the real-data section earn its place. SMR expects a methods paper to show that the
+Use this to make the real-data section earn its place. A methods paper aimed at SMR should show that the
 method *matters substantively* — that using it instead of the incumbent leads to a different,
 better-justified conclusion about the social world. A throwaway "we also applied it to some data"
 section is a reviewer flag.

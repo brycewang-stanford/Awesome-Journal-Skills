@@ -9,9 +9,9 @@ surviving ACL Rolling Review, playing the commitment step well, and converting a
 — Main or Findings — into a correct ACL Anthology record.
 
 Official basis checked on **2026-12-27** by direct reading: the EMNLP 2027 site, the EMNLP 2026
-main-conference CFP, and the ACL Rolling Review CFP, dates, author, qualification and
+main-conference CFP, registration and program pages, and the ACL Rolling Review CFP, dates, author, qualification and
 review-form pages. The other EMNLP 2026 pages were last read on 2026-11-23. The full trail,
-including every item still marked 待核实, is in
+including the items to recheck each cycle, is in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## Where the cycle stands (as of 2026-12-27)
@@ -77,7 +77,7 @@ and most of the surprises for authors arriving from non-ARR venues:
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Official sources with URLs and access dates, the verified 2026-cycle facts, what EMNLP 2027 has announced, the access-method note, and the explicit 待核实 list. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Official sources with URLs and access dates, the verified 2026-cycle facts, what EMNLP 2027 has announced, the access-method note, and the recheck list. |
 | [`resources/external_tools.md`](resources/external_tools.md) | The live conference and ARR surfaces plus five author-side verification passes to run before upload. |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Six Anthology-verified EMNLP papers (GloVe to power-analysis methodology) across six topic × method lanes, with an anti-misattribution guard for sibling venues. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional multilingual-summarization abstract and introduction rebuilt from architecture-first to phenomenon-first, before → after. |
@@ -148,9 +148,12 @@ EMNLP-Skills/
   **commitment Aug 2** · notification Aug 20 · camera-ready Aug 30.
 - Format: ACL templates only · long ≤ 8 / short ≤ 4 content pages · unlimited
   references · mandatory uncounted Limitations section.
-- Tiers: Main conference + Findings of EMNLP (2025 anchor: 1,810 main, 1,406 Findings,
-  194 industry, 78 demo papers).
+- Tiers: Main conference + Findings of EMNLP (2025 anchor: 1,809 main, 1,405 Findings,
+  193 industry, 77 demo papers).
 - Industry Track: direct OpenReview submission, deadline June 16, 2026 AoE.
+- Findings had an optional poster session on October 27; the paper registration deadline for the
+  main conference was September 11, 2026, with a separate paper presentation fee.
+- Size: 2,704 main, 2,478 Findings, 266 industry, 86 demo papers (ACL Anthology).
 - Next edition: EMNLP 2027, November 2-7, 2027, Barceló Maya Riviera; ARR deadline April 5, 2027.
 - Proceedings: ACL Anthology, open access; no article-processing charge is stated.
 
@@ -161,9 +164,9 @@ The pack keeps three classes of statement distinguishable:
 1. **Verified 2026-cycle facts** — dates and caps traceable to a numbered source in the
    source map (e.g., the May 25 deadline, the August 2 commitment).
 2. **Reported facts** — read from renderings or organizers' own posts and labeled as
-   such (e.g., the May 2026 submission count).
-3. **Unverifiable-at-check-time items** — marked 待核实 and phrased as questions (e.g.,
-   Findings presentation options, every EMNLP 2027 date after April 5).
+   such (e.g., ARR's rounded "~17K" submissions for May 2026).
+3. **Unpublished items** — listed in the source map for rechecking and phrased as questions
+   (e.g., every EMNLP 2027 date after April 5).
 
 Any statement presenting class 2 or 3 material as class 1 is a bug; fix it against the
 live pages.

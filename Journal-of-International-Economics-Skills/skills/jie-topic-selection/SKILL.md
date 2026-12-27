@@ -17,7 +17,7 @@ JIE publishes work across the whole of international economics — **both intern
 
 ## The originality gate
 
-JIE accepts both empirical and theoretical work, but only if it is **original in its motivation or modelling structure**. This is the screen that desk-rejects roughly a quarter of submissions. Ask:
+JIE accepts both empirical and theoretical work, but only if it is **original in its motivation or modelling structure**. Desk rejects have run at about 25% (Editor Arkolakis's page), and this gate is one reason. Ask:
 
 - **Motivation originality**: does the paper ask a new international-economics question, use new data, or expose a fact the field did not have? (e.g., a new tariff/NTM dataset, firm-level export dynamics, a novel exchange-rate or capital-flow measure.)
 - **Modelling originality**: does the paper build or extend structure in a non-trivial way? (e.g., a new mechanism in an Eaton–Kortum / Melitz trade model, a new ingredient in a sovereign-default or small-open-economy DSGE.)
@@ -25,8 +25,8 @@ JIE accepts both empirical and theoretical work, but only if it is **original in
 
 ## Two-sided fit check
 
-- **Trade side**: gravity/structural-trade, commercial policy, GVCs, spatial/economic-geography. Editors include trade specialists (Arkolakis, Eaton, Rodriguez-Clare, Staiger).
-- **Macro/finance side**: exchange rates, open-economy macro, sovereign debt, international pricing, capital flows. Editors include macro/finance specialists (Uribe, Engel).
+- **Trade side**: gravity/structural-trade, commercial policy, GVCs, spatial/economic-geography. Editor on this side: Arkolakis; Co-Editors include Conconi, Morales, Ottaviano, Vogel (roster checked 2026-12-27).
+- **Macro/finance side**: exchange rates, open-economy macro, sovereign debt, international pricing, capital flows. Editor on this side: Uribe; Co-Editors include Bai, Bianchi, Chahrour, Monacelli, Ottonello, Schreger (roster checked 2026-12-27; see `resources/official-source-map.md` for the source of each name).
 - Knowing which half you are in tells you which (Co-)Editor to suggest at submission.
 
 ## Anti-patterns

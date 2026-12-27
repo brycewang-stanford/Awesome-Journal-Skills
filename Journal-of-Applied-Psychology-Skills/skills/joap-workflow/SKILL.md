@@ -23,7 +23,7 @@ skill.
 | Situation | Type | Route note |
 |-----------|------|-----------|
 | Full programmatic empirical contribution | **Feature Article** | main pipeline below; length commensurate with contribution |
-| Focused, shorter empirical contribution | **Research Report** | tighter page budget (待核实 exact cap); often a multi-study package |
+| Focused, shorter empirical contribution | **Research Report** | ≤ 19 manuscript pages excl. title page, abstract, references, tables, figures; often a multi-study package |
 | New conceptual/theory contribution, no new data | **Theory-development article** | `joap-theory-and-hypotheses` is the spine; design/analysis lighter |
 | Cumulative synthesis of an effect | **Integrative review / meta-analysis** | `joap-data-analysis` (meta-analytic methods) + transparency for coding |
 | Qualitative I-O contribution | **Qualitative research** | `joap-study-design` (trustworthiness) + `joap-writing-style` |

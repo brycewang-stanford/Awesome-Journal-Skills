@@ -29,7 +29,7 @@ with a **post-acceptance third-party verification** step that no in-house-only j
 4. **Decision** (typical): **reject**, **revise and resubmit (R&R)**, or **accept**. Most accepted
    papers pass through at least one R&R.
 5. **Then verification.** After acceptance, replication materials are deposited and **re-run by an
-   independent verifier** to confirm they reproduce the main-text numbers — publication waits on
+   independent verifier** to confirm they reproduce the reported results — publication waits on
    successful verification (see `ajps-replication-and-verification`).
 
 ## Type-specific routes
@@ -62,7 +62,7 @@ with a **post-acceptance third-party verification** step that no in-house-only j
 | Editorial screen | Editorial team | Fit, contribution, methods clear enough to send out |
 | External review | Expert reviewers | Identification supports the claim; contribution generalizes |
 | Decision | Editor (adjudicating reviewers) | Reject / R&R / (rare) accept |
-| Post-acceptance | Independent verifier | Deposited code reproduces the main-text numbers |
+| Post-acceptance | Independent verifier | Deposited code reproduces the results in the text and SI |
 
 ## Worked micro-example (illustrative)
 

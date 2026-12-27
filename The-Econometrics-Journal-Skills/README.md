@@ -7,8 +7,8 @@ Express submission, rapid editorial screening, and acceptance-stage replication 
 
 Official basis checked on 2026-06-01: OUP general instructions, RES journal page, RES
 submissions page, Editorial Express portal, RES review-process page, RES submission-fee policy,
-and RES replication policy. See `resources/official-source-map.md` for exact source mapping and
-unresolved `待核实` items.
+and RES replication policy. See `resources/official-source-map.md` for exact source mapping,
+later re-checks, and the points the official pages do not state.
 
 ## Skills
 
@@ -37,5 +37,6 @@ unresolved `待核实` items.
 ## Maintenance notes
 
 - Reopen official RES/OUP pages before submission-ready advice.
-- Do not assert the peer-review blinding model; it is marked `待核实` in this pack.
+- Do not assert a peer-review blinding model: the RES and OUP pages for the journal do not state one
+  (read 2026-12-28). They state no AI rule either, but OUP's publisher-wide AI disclosure policy applies.
 - Editor, fee, page-limit wording, template files, and replication-policy details can change.

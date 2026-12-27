@@ -63,7 +63,7 @@ contribution and a community-grade dataset look like at this venue.
 
 ### Longitudinal empirical study — email security in the wild
 
-- **Durumeric, Adrian, Mirian, Kasten, Bursztein, Lidzborski, Thomas, Eranti & Bailey, "Neither
+- **Durumeric, Adrian, Mirian, Kasten, Bursztein, Lidzborski, Thomas, Eranti, Bailey & Halderman, "Neither
   Snow Nor Rain Nor MITM: An Empirical Analysis of Email Delivery Security," IMC 2015.** Verified:
   dblp / ACM DL. Combined vantage points (including a large mail provider) to measure how well
   email is protected in transit.
@@ -77,7 +77,7 @@ contribution and a community-grade dataset look like at this venue.
 
 - **Scheitle, Hohlfeld, Gamba, Jelten, Zimmermann, Strowes & Vallina-Rodriguez, "A Long Way to the
   Top: Significance, Structure, and Stability of Internet Top Lists," IMC 2018, pp. 478-493.**
-  Verified: dblp `rec/conf/imc/ScheitleHGJZSV18`; IMC 2018 award winner. Interrogates the top-list
+  Verified: dblp `rec/conf/imc/ScheitleHGJZSV18`; IMC 2018 **Community Contribution Award**. Interrogates the top-list
   inputs (Alexa and peers) that countless measurement studies depend on.
   - **Why it is an exemplar:** it audits a **measurement instrument the field relies on** and shows
     how its instability biases downstream results — improving how *everyone else* measures, a
@@ -107,7 +107,7 @@ contribution and a community-grade dataset look like at this venue.
 | Internet-wide scan + ecosystem | Durumeric et al., "HTTPS Certificate Ecosystem" | IMC 2013 | Repeated scanning |
 | Active measurement | Luckie et al., "Resilience of Deployed TCP..." | IMC 2015 (Best Paper) | Active probing |
 | Longitudinal empirical study | Durumeric et al., "Neither Snow Nor Rain Nor MITM" | IMC 2015 | Vantage-point analysis |
-| Methodology / instrument validity | Scheitle et al., "A Long Way to the Top" | IMC 2018 (award) | Top-list audit |
+| Methodology / instrument validity | Scheitle et al., "A Long Way to the Top" | IMC 2018 (Community Contribution Award) | Top-list audit |
 | Dataset + framework | Jonker et al., "Millions of Targets Under Attack" | IMC 2017 | Cross-infrastructure fusion |
 
 > Five verified papers across five contribution shapes. The two 2015 rows also show IMC's twin

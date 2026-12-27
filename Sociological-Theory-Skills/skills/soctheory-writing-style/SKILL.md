@@ -84,7 +84,7 @@ ST's cap is **inclusive of footnotes, references, tables, figures, and appendice
 【Vocabulary】propositions/mechanisms only; no H1/"supported"/data-test language [Y/N]
 【Length】≤ 14,500 words incl. footnotes + references + tables + figures + appendices [Y/N]
 【ASA style + masked + separate title page】[Y/N]
-【Next】soctheory-contribution-framing
+【Next】soctheory-submission
 ```
 
 ## Supplementary resources

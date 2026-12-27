@@ -102,8 +102,11 @@ earlier read say so. Journal pages change: re-open them before submitting.
 
 ## UNVERIFIED / verify-before-quoting
 
-- Which file should carry funding and competing-interests wording under anonymous review (two official
-  pages pull in different directions, see above).
+- Which file should carry funding and competing-interests wording under anonymous review: the official
+  pages conflict (all re-read 2026-12-28). The journal's submission page asks for both "at the back of your
+  manuscript". Cambridge's general anonymising guide says to remove both for double-anonymous review; such
+  details "will generally be submitted in a title page, as a separate file", and the journal's own instructions
+  decide what goes there. The journal's submission and preparation pages do not mention a title page. Ask the editorial office.
 - Acceptance rate, desk-reject rate, time to decision: not published on the pages read.
 
 ## Machine-readable submission rules

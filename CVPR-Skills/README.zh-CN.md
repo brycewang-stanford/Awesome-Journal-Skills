@@ -6,11 +6,11 @@ agent skills。CVPR 是计算机视觉的旗舰会议，也是按投稿量计全
 benchmark 级证据、通过 OpenReview 的 11 月三连 deadline、写好一页纸 rebuttal、履行
 作者侧审稿义务，直至论文进入 CVF open access 与 IEEE Xplore。
 
-官方依据**于 2026-11-24 复核**：直接抓取 CVPR 2027 Call for Papers、Author
-Guidelines、Dates 页、Reviewer Guidelines 与 Organizers 页。2026-07-08 的初版经由
+官方依据**于 2026-12-27 复核**：直接抓取 CVPR 2027 Call for Papers、Author
+Guidelines、Dates 页、Reviewer Guidelines 与注册页。2026-07-08 的初版经由
 精确 URL 的搜索引擎渲染读取 CVPR 2026 各页、Compute Reporting Form 页面、
 `cvpr-org/author-kit` 仓库、CVF open access 索引与官方规模/闭幕公告（当时直接抓取被
-网关以 403 拦截）；完整来源链（含全部 待核实 项）见
+网关以 403 拦截）；完整来源链（含 2027 页面尚未说明的事项）见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 **周期状态**：本包现描述 **CVPR 2027（西雅图，2027 年 6 月 20–24 日）**。投稿窗口已于
@@ -35,7 +35,7 @@ CVPR 2026（丹佛，2026 年 6 月 3–7 日）保留为规模与程序的历�
   评审"的外链被禁止；论文在录用前处于媒体禁令之下。
 - **规模即现实**：2026 年 16,092 篇完成评审、录用 4,090 篇（25.42%）、约 25,149 名
   审稿人、909 名 AC、约 12,200 名注册参会者。发表为双通道：CVF open access（免费、
-  带水印的录用版）+ IEEE Xplore（record 版）。无 APC；无常设主编，各届主席轮换。
+  带水印的录用版）+ IEEE Xplore（record 版），2027 年另有独立的 Findings Track 论文集。无 APC；无常设主编，各届主席轮换。
 
 ## Skills 一览
 
@@ -58,7 +58,7 @@ CVPR 2026（丹佛，2026 年 6 月 3–7 日）保留为规模与程序的历�
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 14 条官方来源（含访问日期）、已核实的 2026 周期事实、访问方式披露与明确的 待核实 清单。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 10 条 CVPR 2027 周期与 14 条 CVPR 2026 官方来源（含访问日期）、已核实的 2027 与 2026 周期事实、访问方式披露与官方尚未说明事项清单。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 官方入口链接 + 上传前的五道作者侧核验工序。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 5 篇经元数据核实的 CVPR 论文（ResNet、YOLO、PointNet、ImageNet、Latent Diffusion），附"勿误归 CVPR"警示名单。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 一篇虚构 tracking 论文的首页 before → after 重写，演示 flip-then-read 写法。 |
@@ -102,7 +102,7 @@ CVPR-Skills/
     └── code/README.md        # 共享复现工具包适配器
 ```
 
-## CVPR 2027 周期事实（2026-11-24 复核）
+## CVPR 2027 周期事实（2026-12-27 复核）
 
 - CVPR 2027：2027 年 6 月 20–24 日，西雅图（6 月 20–21 日 workshops/tutorials，
   6 月 22–24 日主会）。
@@ -110,6 +110,8 @@ CVPR-Skills/
   补充材料 11-23 · 评审发回 2027-01-25 · rebuttal 01-25 至 02-01 · 放榜 02-25。
 - 格式：8 页含图表 + 参考文献与 LLM Usage Statement 可溢出；CVPR 2027 author kit
   内含单页 rebuttal 模板。
+- 注册：每篇论文须挂在一个 AUTHOR 注册下，一个注册最多覆盖三篇；线上注册不能覆盖论文
+  （https://cvpr.thecvf.com/Conferences/2027/Pricing2）。
 - 主席：General Chairs Deva Ramanan、Arun Ross；Program Chairs Alexander Berg、
   Liangliang Cao、Vicky Kalogeiton、Nicu Sebe、Humphrey Shi、Angela Yao。
 
@@ -135,8 +137,8 @@ CVPR-Skills/
    deadline、LLM Usage Statement；2026 年的 CRF 必填节）。
 2. **报道级事实**——仅见于二手来源并如实标注（如 2026 年 oral/highlight 数量、
    2026 年主席人名）。
-3. **核验时不可得项**——明确标注 待核实 并写成待解决的问题（如补充材料体积上限、
-   camera-ready 表单与截止、2027 年是否仍有算力表单、Findings Track 细则）。
+3. **官方页面未说明的事项**——直接写明并附读取日期（如 2026-12-27 时：补充材料体积上限、
+   camera-ready 表单与截止、Findings Track 细则）。
 
 若发现任何 skill 把第 2、3 类当作第 1 类陈述，请视为 bug 并对照官方现页修正。
 

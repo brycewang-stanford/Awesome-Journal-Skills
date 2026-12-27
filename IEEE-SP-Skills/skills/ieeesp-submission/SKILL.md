@@ -39,7 +39,7 @@ registration as its own deliverable:
 | Rule (2027 CFP, re-verified 2026-11-24) | Enforcement |
 |---|---|
 | ≤ 13 pages of body text | Over-length ⇒ rejected without review |
-| ≤ 5 further pages, references + appendices only | Same |
+| ≤ 5 further pages, references + appendices only (SoK references do not count) | Same |
 | Hard ceiling 18 pages total | Same |
 | Everything past page 13 clearly marked as appendix | Reviewer-visible violation |
 | IEEE "compsoc" template: IEEEtran.cls 1.8b, `conference,compsoc`, US letter | Wrong template or tampering ⇒ rejected without review |

@@ -9,12 +9,13 @@ Use this for IMC's artifact and dataset story. Unlike venues with a separate bad
 committee, IMC's mechanism is centered on an **availability declaration** at submission plus
 **shepherding after acceptance** to ensure the promised data, code, or platform actually becomes
 available. The venue-defining incentive is the **Community Contribution Award**, which exists to
-honor a released dataset, tool, or open platform. Whether IMC also awards formal ACM
-reproducibility badges in a given edition is **待核实** — confirm on the current call.
+honor a released dataset, tool, or open platform. The
+[IMC 2027 call](https://conferences.sigcomm.org/imc/2027/cfp/) and submission instructions (read
+2026-12-27) do not mention ACM reproducibility badges; recheck each edition.
 
 ## Two artifacts, two audiences
 
-- **Review artifact (at submission):** anonymized for the reviewers — no owner strings, testbed or
+- **Review artifact (at submission, optional under the 2027 call):** anonymized for the reviewers — no owner strings, testbed or
   AS identifiers, probe-account IDs, cluster paths, or lab-domain links. It backs the paper's
   claims during double-blind review.
 - **Public release (after acceptance):** de-anonymized, licensed, permanently archived. This is
@@ -61,7 +62,8 @@ the contradiction a shepherd (and a reader) will flag.
 
 The award recognizes an outstanding dataset, source-code distribution, open platform, or service
 to the community. To be eligible, the data/code/tool must be **publicly available and usable by
-the time of the camera-ready deadline** — not "coming soon." Aim for it by making the release:
+the time of the camera-ready deadline** — not "coming soon." Authors indicate eligibility on
+the submission form. Aim for it by making the release:
 
 - **Usable by a stranger:** documented schema, a README, and a runnable example.
 - **Durable:** a DOI and a maintenance/versioning note.
@@ -80,8 +82,8 @@ for privacy reasons and what safe derivative replaces them.
 
 - Availability is judged at **camera-ready** time for the award and during **shepherding** for the
   accepted paper — plan the release before, not after, acceptance.
-- Whether formal ACM badges are offered, and the exact shepherding process, vary by edition —
-  confirm on the current call (**待核实**).
+- The IMC 2027 call says accepted papers are shepherded so that promised artifacts are made
+  available. It offers no ACM badge (read 2026-12-27). Both can change by edition.
 
 ## Output format
 

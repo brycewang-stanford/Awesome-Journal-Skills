@@ -32,7 +32,9 @@ result.
 SIGCHI's video guide (sigchi.org/resources/guides-for-authors/videos/) sets the
 expectations this pack verifies: video figures illustrate key aspects of the work,
 run up to about five minutes, are archived in the DL, and **every video needs a
-closed-caption file** (SRT, SBV, or VTT). The CHI 2027 call sets no duration limit
+closed-caption file**. Use .srt or .sbv: the
+[CHI 2027 video guide](https://chi2027.acm.org/guide-to-a-successful-video-submission/) names
+only those two, while the SIGCHI guide also lists VTT (both read 2026-12-28). The CHI 2027 call sets no duration limit
 for submission video figures but recommends staying within 5 minutes; the
 publication-ready instructions cap the final video figure at 5 minutes. Craft rules that survive review:
 
@@ -63,8 +65,8 @@ unzip -l supplement.zip | grep -Ei 'consent|irb|\.env|id_rsa|\.key' && echo "PUR
 The PDF gets proofread; supplements leak. Recurring channels, all desk-reject grade
 (`chi-submission`): PDF/Office metadata inside appendix files, `.git` histories with
 author emails, notebook outputs showing home-directory paths with usernames, OSF or
-GitHub links registered to named accounts (use the platforms' anonymous-view
-mechanisms), app-store links for the studied prototype, and consent forms with
+GitHub links registered to named accounts (use an anonymized mirror or view-only link,
+`../../resources/external_tools.md`), app-store links for the studied prototype, and consent forms with
 letterhead. Sweep the exact files being uploaded, not the working copies.
 
 ## Structure the archive for a tired reviewer
@@ -84,9 +86,12 @@ camera-ready is stable — not in deadline-week September (`chi-camera-ready`).
 
 ## Cycle-volatile items
 
-File-size caps and accepted formats for PCS uploads were not stated on the CHI 2027
-call or publication-ready pages at the 2026-11-24 check (待核实). The CHI 2027 call
-does fix the packaging: non-video supplements go in a single .zip with a README
+The CHI 2027 call and publication-ready page state no file-size cap for supplements or
+video figures, but the publication-ready Q&A asks authors to keep each ZIP under 10 MB, since
+larger ones delay processing (read 2026-12-28); take any hard cap from the PCS form. The
+[SIGCHI video guide](https://sigchi.org/resources/guides-for-authors/videos/) accepts MP4,
+M4V, MOV and AVI (MP4 with H.264 recommended) and caps video presentations at 300 MB. The
+CHI 2027 call does fix the packaging: non-video supplements go in a single .zip with a README
 describing the materials, and non-anonymized supplements desk-reject the whole
 submission. Read the live "Guide to Submitting a Video" page for the cycle before
 finalizing the package.

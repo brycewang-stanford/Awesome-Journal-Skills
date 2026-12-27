@@ -1,6 +1,6 @@
 ---
 name: curranthro-submission
-description: Use when running the final pre-submission preflight for Current Anthropology (CA) via Editorial Manager — article-type selection, word/abstract caps, file formats (.doc/.rtf text + separate TIFF/EPS figures), CA Style Guide references, AI-tool citation, ethics statement, figure permissions, and the Wenner-Gren copyright assignment. Final checks; it does not draft content.
+description: Use when running the final pre-submission preflight for Current Anthropology (CA) via Editorial Manager — article-type selection, word/abstract caps, file formats (.doc/.rtf text + separate TIFF/EPS figures), CA Style Guide references, AI-tool citation, ethics account, figure permissions, and the Wenner-Gren copyright assignment. Final checks; it does not draft content.
 ---
 
 # Submission Preflight (curranthro-submission)
@@ -18,7 +18,7 @@ official Instructions for Authors before relying on them.
 - "Submitting tomorrow" — last pass before upload
 - Unsure which files/metadata Editorial Manager expects
 - Confirming the chosen article type's caps are met and files are in the right formats
-- Finalizing the ethics statement, figure permissions, and the Wenner-Gren copyright assignment
+- Finalizing the ethics account, figure permissions, and the Wenner-Gren copyright assignment
 
 ## Process facts (checked 2026-12-27; verify live portal prompts)
 
@@ -81,7 +81,7 @@ official Instructions for Authors before relying on them.
 - [ ] Every in-text citation in the list and vice versa; all references real and accurate
 
 ### Ethics, rights & copyright
-- [ ] **Ethics statement**: informed consent, IRB/ethics approval where applicable, anonymization
+- [ ] Ethics visible in the text: informed consent, IRB/ethics approval where applicable, anonymization (the Instructions ask for no separate ethics statement; follow any portal prompt)
 - [ ] Heritage/repatriation and vulnerable-community obligations addressed (see `curranthro-transparency-and-data`)
 - [ ] Image/media consent and permissions secured; sensitive material withheld appropriately
 - [ ] **Wenner-Gren copyright** assignment understood; you hold the rights you will assign
@@ -115,7 +115,7 @@ it lists as *not checked* still needs the manual items below.
 - Uploading a single PDF with figures embedded instead of `.doc`/`.rtf` text + separate TIFF/EPS
 - Abstract over 200 words; references embedded in endnotes or not alphabetized
 - Missing figure permissions; publishing images without consent
-- No ethics statement; assigning Wenner-Gren copyright over materials you don't control
+- No account of research ethics; assigning Wenner-Gren copyright over materials you don't control
 
 ## Output format
 
@@ -124,7 +124,7 @@ it lists as *not checked* still needs the manual items below.
 【Word count + abstract】within cap / ≤ 200? [Y/N]
 【Files】single .doc/.rtf text + separate TIFF/EPS figures? [Y/N]
 【References】CA Style Guide author-date + alphabetized? [Y/N]
-【Ethics statement】consent / IRB / heritage / anonymization present? [Y/N]
+【Ethics account】consent / IRB / heritage / anonymization present? [Y/N]
 【Copyright】Wenner-Gren assignment rights confirmed? [Y/N]
 【Next】await decision → curranthro-rebuttal on R&R or to write the CA✩ Reply
 ```

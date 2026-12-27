@@ -63,7 +63,7 @@ For each, ask the self-check question before claiming your paper is "Conservatio
   Verified: `conbio.onlinelibrary.wiley.com/doi/abs/10.1111/j.1523-1739.2001.99499.x`.
   - **Why it is an exemplar:** an early, influential call to base conservation on systematic evidence,
     importing the evidence-based-medicine model — a forward-looking argument grounded in evidence, the
-    shape of a strong Essay / Conservation Practice and Policy piece (`conbio-topic-selection` article-type
+    shape of a strong Essay / Practice and Policy piece (`conbio-topic-selection` article-type
     choice).
   - **Self-check:** does your argument propose a *change in how conservation is practiced* that travels
     well beyond any single case?
@@ -82,11 +82,10 @@ For each, ask the self-check question before claiming your paper is "Conservatio
 
 ### Spatial prioritization — refining where conservation acts
 
-- **"Refining Biodiversity Conservation Priorities." *Conservation Biology* (2005), 19(6).**
+- **Harris, G.M., Jenkins, C.N., & Pimm, S.L. (2005). "Refining Biodiversity Conservation Priorities."
+  *Conservation Biology* 19(6):1957–1968.**
   Verified (title, journal, year, DOI/article page): `conbio.onlinelibrary.wiley.com/doi/abs/10.1111/j.1523-1739.2005.00307.x`.
-  - **Note on attribution:** the title, journal, year, and DOI are web-verified; the **author list was not
-    pinned down by search at access time**, so no author names are asserted here — confirm authorship on
-    the Wiley article page before citing.
+  - **Note on attribution:** authors, volume, issue, and pages confirmed via Crossref on 2026-12-28.
   - **Why it is an exemplar:** argues that coarse hotspot boundaries are too blunt for on-the-ground
     decisions and pushes priority-setting down to actionable, realistically sized localities — a
     transferable decision rule, not a one-region map.
@@ -102,7 +101,7 @@ For each, ask the self-check question before claiming your paper is "Conservatio
 | Extinction risk & coexistence theory | McCarthy, Lindenmayer & Drechsler, "Extinction Debts… Abundant Species" | 1997, 11(1) | Model critique / theory |
 | Science-to-practice / evidence | Pullin & Knight, "Effectiveness in Conservation Practice" | 2001, 15(1) | Evidence-based argument (Essay-style) |
 | Wildlife trade & livelihoods | Nielsen, Jacobsen & Thorsen, "Bushmeat… Kilombero Valley" | 2014, 28(2) | Choice experiment (social science) |
-| Spatial conservation prioritization | "Refining Biodiversity Conservation Priorities" | 2005, 19(6) | Priority-setting analysis |
+| Spatial conservation prioritization | Harris, Jenkins & Pimm, "Refining Biodiversity Conservation Priorities" | 2005, 19(6) | Priority-setting analysis |
 
 ---
 

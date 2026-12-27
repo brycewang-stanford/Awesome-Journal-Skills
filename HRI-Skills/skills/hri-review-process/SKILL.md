@@ -1,6 +1,6 @@
 ---
 name: hri-review-process
-description: Use to understand and navigate the ACM/IEEE HRI full-paper review pipeline — the initial desk check and track assignment, the 1AC plus three external reviewers, the author rebuttal, the 2AC who joins after it, the online reviewer discussion, the program-committee meeting, the per-track subcommittees, and the THRI Revision Option — and to see where author leverage exists.
+description: Use when working out or navigating the ACM/IEEE HRI full-paper review pipeline — the initial desk check and track assignment, the 1AC plus three external reviewers, the author rebuttal, the 2AC who joins after it, the online reviewer discussion, the program-committee meeting, the per-track subcommittees, and the THRI Revision Option — and to see where author leverage exists.
 ---
 
 # HRI Review Process
@@ -17,7 +17,8 @@ the rebuttal. Mechanics below are the HRI 2027 cycle, read 2026-12-27 (see
 
 1. **Initial check (desk stage).** Program-Committee Chairs, Track Chairs, and Area Chairs screen
    submissions for **desk rejections** (over length, anonymity violations, out of scope) and
-   **track changes** (moving a paper to a better-fitting subcommittee). Clearing this stage is
+   **track changes** (HRI 2027: the committee may suggest a better-fitting track; the final choice is
+   yours, confirmed by the paper deadline). Clearing this stage is
    entirely in your control — see `hri-submission`.
 2. **Assignment.** The Track Chair assigns each paper to one program committee member, the **1AC**, who
    recruits **three external reviewers**.
@@ -31,7 +32,8 @@ the rebuttal. Mechanics below are the HRI 2027 cycle, read 2026-12-27 (see
    rebuttal, and writes an overall review.
 7. **Program-committee meeting.** The PC meets, in person or virtually, and makes final decisions.
 8. **Decision** (HRI 2027: November 30, 2026). The 2027 pages mention no shepherding or conditional
-   acceptance (**待核实** per cycle). There is **no in-cycle major-revision round** — a reject is a
+   acceptance, but [HRI 2025](https://humanrobotinteraction.org/2025/full-papers/) first accepted 16 papers
+   conditionally; recheck each cycle. There is **no in-cycle major-revision round** — a reject is a
    reject for that edition. The one exception is the **THRI Revision Option**: the committee may
    nominate a few promising rejects (typically 5-10 a year) to revise for the journal THRI. You must
    opt in on the submission form, and accept a nomination within 30 days.
@@ -42,7 +44,7 @@ HRI reviewer guidance steers toward **impact over polish**: reviewers are asked 
 **slightly flawed but impactful** work over **perfectly executed but low-impact** work, and to judge
 the paper **as the contribution type of its track** (a Design paper by design criteria, a User
 Studies paper by study rigor, and so on). The reviewer form asks reviewers to identify the paper's
-**key findings** and **claimed contribution** and to assess how well the evidence supports them.
+**key findings** and **claimed contribution** and to say how well the two align.
 Write so those are effortless to state — an ambiguous contribution is a reviewing risk.
 
 ## Where author leverage actually is
@@ -59,8 +61,8 @@ Write so those are effortless to state — an ambiguous contribution is a review
 ## Calibrating your expectations
 
 - HRI is **highly selective** — the HRI 2027 reviewer guidelines put acceptance at "typically around
-  25%" (HRI 2025 reported ~100/400 ≈ 25%; HRI 2024 ~24.7%; treat exact figures as reported, **待核实** to
-  the official program). A strong paper still faces a hard bar.
+  25%" ([HRI 2025](https://humanrobotinteraction.org/2025/full-papers/) accepted 100 of 400, 25%; HRI 2024's
+  ~24.7% is reported only). A strong paper still faces a hard bar.
 - **Three externals + a 1AC and a later 2AC** means disagreement is normal; a split (e.g., two positive, one
   negative) is common and is exactly where the rebuttal and discussion decide the paper.
 - **Best-paper awards are given per track**, so excellence is judged within your contribution type,
@@ -71,7 +73,7 @@ Write so those are effortless to state — an ambiguous contribution is a review
 - Reviewers are told to recommend rejection when fixing a paper needs new data, new analysis, or major
   restructuring. Weigh each concern against that line.
 - Separate **fatal** concerns (a design confound, an unsupported central claim, an ethics gap) from
-  **fixable** ones (a missing citation, a clarification, an added analysis you can describe).
+  **fixable** ones (a missing citation, a clarification, an analysis you have already run).
 - Identify each reviewer's **decisive objection** — the one thing that, if resolved, flips them — and
   aim the rebuttal there.
 - Note where reviewers **disagree**; the rebuttal can help the discussion resolve the split in your

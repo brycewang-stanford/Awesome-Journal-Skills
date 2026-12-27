@@ -9,11 +9,11 @@ Submission rules, review mode, fees, style guide, data/code and disclosure polic
 launched fall 2026), so the pack's earlier "single-blind — the submitted manuscript carries the title,
 byline, and affiliations; do not anonymize" rule is wrong for new submissions (title, byline and
 affiliations at the top of the first page now apply to accepted articles only); **JEL codes and keywords
-are not stated** on any current AEJ: Policy page (see 待核实); the portal is **ScholarOne Manuscripts**;
+are not stated** on any current AEJ: Policy page; the portal is **ScholarOne Manuscripts**;
 the average article is 33–34 typeset pages. Editor, co-editors, fees and the 40/45-page recommendation
 were unchanged. Re-confirm volatile items on the official page immediately before relying on them, since
-AEA pages change. Items that could not be confirmed from a primary fetch are marked **待核实 (to be
-verified)**.
+AEA pages change. The same pages were **re-verified 2026-12-27** with no further change; no item in this map is
+currently open.
 
 ## Official AEA / AEJ: Economic Policy pages
 
@@ -60,7 +60,7 @@ verified)**.
   submissions page says it has launched).
 - **https://www.aeaweb.org/journals/pol/style-guide** — AEJ: Economic Policy style guide (re-read
   2026-11-24). Verifies: abstract "must not exceed 100 words"; footnotes, not endnotes; Chicago author-date
-  citations; tables at most 9 columns wide; "Do not use asterisks to denote significance of estimation
+  citations; tables at most 9 columns wide (it says nothing about boldface for significance; re-read 2026-12-28); "Do not use asterisks to denote significance of estimation
   results. Report the standard errors in parentheses"; appendices A, B, C.
 - **https://www.aeaweb.org/journals/pol/accepted-article-guidelines** — Accepted article guidelines
   (re-read 2026-11-24). Verifies title and byline at the top of the first page **for accepted
@@ -73,9 +73,11 @@ verified)**.
   **https://www.aeaweb.org/journals/data/data-code-policy** (February 2026 version, re-read 2026-11-24).
   Verifies that the **AEA Data Editor** assesses compliance, including by conducting **reproducibility
   checks** and verifying the accuracy of the information provided, **before final acceptance**; that the
-  **AEA Data and Code Repository** (hosted at **openICPSR**) is the deposit venue and the Data Editor has
-  automatic access to draft deposits; and that for data that cannot be made public, authors must preserve
-  materials, make code public, and document sources, with the policy stating it is "generally not
+  **AEA Data and Code Repository** (hosted at **openICPSR**) is strongly encouraged as the deposit venue (other
+  trusted repositories may be acceptable) and the Data Editor has automatic access to draft deposits there;
+  that a PDF README is required while a master script and the template README are strongly encouraged (re-read
+  2026-12-28); and that for data that cannot be made public, authors must preserve
+  data and code for at least five years after publication, make code public, and document sources, with the policy stating it is "generally not
   acceptable that data be provided 'upon request' if the request must be approved by the authors
   themselves."
 - **https://www.aeaweb.org/journals/policies/disclosure-policy** — AEA Disclosure Policy (applies to all AEA
@@ -140,24 +142,29 @@ verified)**.
 | AEA Disclosure Policy (per-author Disclosure Statement PDF; incomplete without it) | policies/disclosure-policy; journals/pol/submissions |
 | AEA house style: standard errors, no significance asterisks; ≤9 columns; online appendix | journals/pol/style-guide |
 
-## Unverified / volatile items (待核实)
+## Settled on 2026-12-27, and volatile items
 
-- **JEL codes and keywords.** The 2026-06-20 map listed "JEL codes and keywords" as required by the
-  submission guidelines; on 2026-11-24 none of the AEJ: Policy submissions, style-guide,
-  accepted-article, or editorial-policy pages mentions JEL codes or keywords. The skills now call them
-  customary; the ScholarOne form itself was not inspected.
-- **How long the anonymized-submission rule lasts.** The RCT is announced as three years from fall 2026;
-  whether the editorial-policy page's single-blind wording will be updated was not stated as of
-  2026-11-24.
-- **Submission platform specifics** — submission is through ScholarOne Manuscripts; exact upload prompts
-  (title-page file designation, AI-use field) are portal-rendered and should be confirmed in the system at
-  submission time.
+The submissions, style-guide, accepted-article, editorial-policy, editors, data/code-policy, disclosure-policy
+and RCT-announcement pages were read directly on **2026-12-27**.
+
+- **JEL codes and keywords.** The [submissions](https://www.aeaweb.org/journals/pol/submissions),
+  [style-guide](https://www.aeaweb.org/journals/pol/style-guide),
+  [accepted-article](https://www.aeaweb.org/journals/pol/accepted-article-guidelines) and
+  [editorial-policy](https://www.aeaweb.org/journals/pol/editorial-policy) pages do not mention JEL codes or
+  keywords (read 2026-12-27). The skills call them customary.
+- **How long the anonymized-submission rule lasts.** The submissions page says the AEA "has launched a three-year
+  randomized controlled trial"; the [announcement](https://www.aeaweb.org/news/rct-announcement) expected a fall
+  2026 start. No end date and no rule for the period after the trial is stated. The editorial-policy page still
+  says "single-blind peer review" (read 2026-12-27). Recheck each cycle.
+- **Submission platform.** The submissions page names ScholarOne Manuscripts, asks for the title page as a
+  separate PDF labeled "title page", and says AI use must be described during submission (read 2026-12-27). The
+  form itself needs a login and was not opened; follow its prompts.
 - **Founding year** — AEJ: Economic Policy launched with the other AEJs in vol. 1, 2009; the inaugural
   issue was **February 2009** (two issues in 2009, moving to quarterly in 2010), verified 2026-06 via the
   AEA journal issues page, JSTOR, and IDEAS/RePEc.
 
-(Resolved 2026-11-24: the editor/co-editor roster, fee schedule, and AEA Data Editor were re-confirmed on
-the live AEA pages.)
+(The editor/co-editor roster, fee schedule, and AEA Data Editor were re-confirmed on the live AEA pages on
+2026-12-27.)
 
 ## Machine-readable submission rules
 
@@ -167,7 +174,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "American Economic Journal: Economic Policy",
-  "verified": "2026-11-24",
+  "verified": "2026-12-27",
   "rules": {
     "abstract_words_max": {
       "value": 100,
@@ -232,11 +239,11 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     },
     "jel_codes_required": {
       "value": null,
-      "note": "not stated on the official AEJ: Policy pages as of 2026-11-24"
+      "note": "not stated on the submissions, style-guide, accepted-article or editorial-policy pages, read 2026-12-27"
     },
     "keywords_required": {
       "value": null,
-      "note": "not stated on the official AEJ: Policy pages as of 2026-11-24"
+      "note": "not stated on the submissions, style-guide, accepted-article or editorial-policy pages, read 2026-12-27"
     },
     "separate_upload_statements": {
       "value": [

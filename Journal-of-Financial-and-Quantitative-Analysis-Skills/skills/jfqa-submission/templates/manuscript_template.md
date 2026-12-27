@@ -9,13 +9,13 @@ acknowledgments go only in the separate title-page file.
 
 ---
 
-## Title Page (anonymized)
+## First Page of the Anonymized Manuscript
 
 - Title (no author names/affiliations in the submission PDF).
 - **Abstract**: one paragraph, **≤ 100 words**. State the question, data/design, the headline
   result **with a number** (bps, monthly alpha, elasticity, effect per one-SD), and the
   implication. No citations, no equations.
-- Keywords; JEL codes.
+- Keywords; JEL codes (optional: the official pages do not ask for them).
 
 ## 1. Introduction
 - The finance question and why it matters, in the first paragraph.
@@ -56,5 +56,5 @@ acknowledgments go only in the separate title-page file.
 - Abstract word count ≤ 100, one paragraph.
 - PDF is text-searchable; exhibits embedded and legible.
 - Author identity removed from text and PDF metadata.
-- If previously rejected by JFQA, disclose it in the cover letter.
+- If previously rejected by JFQA, the cover letter names the rejected paper and says why this is a new paper.
 - Code-sharing exception (if any) requested at this initial submission.

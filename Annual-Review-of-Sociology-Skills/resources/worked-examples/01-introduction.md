@@ -20,7 +20,7 @@ paper. The (invented) topic is "the sociology of credentialing and labor-market 
 - **No spine.** Studies are not grouped by any idea, mechanism, or level of analysis. → `arsoc-organizing-framework`
 - **Wrong audience signal.** Nothing tells a sociologist *outside* labor/stratification why to read
   on. → `arsoc-writing-style`
-- **Dead close.** "More research is needed" wastes ARSoc's most valued section. → `arsoc-writing-style`
+- **Dead close.** "More research is needed" wastes the review's most useful section. → `arsoc-writing-style`
 - **No why-now and no bottom line.** A review must state, early, what it concludes. → `arsoc-writing-style`
 
 ## After (ARSoc voice: framed, spined, accessible, agenda-pointed)

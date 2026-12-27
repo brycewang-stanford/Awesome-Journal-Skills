@@ -4,7 +4,7 @@
 > data-and-code policy, AI policy, fees, file formats) on the official SAGE author page before relying
 > on this list. Access basis: 检索于 2026-12-27；以官网为准.
 
-## 1. Methods-paper completeness (the SMR scope gate)
+## 1. Methods-paper completeness (this pack's scope gate, not SMR's wording)
 
 - [ ] The manuscript is a methodological contribution — it develops, evaluates, or critically assesses
       a method — not an application of an existing method to new data

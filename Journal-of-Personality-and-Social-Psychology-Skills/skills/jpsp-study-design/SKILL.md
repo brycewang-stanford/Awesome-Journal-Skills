@@ -26,7 +26,7 @@ withstand the question "could one study break the whole story?"
    (external validity) so the package is robust to any single design's weaknesses.
 3. **Mind the section's study budget.** **IRGP caps the main text at 5 studies**; additional studies
    go to supplemental materials with results summarized briefly. Prioritize the studies that carry
-   the argument. (Section-specific; verify — 待核实.)
+   the argument. (IRGP rule, confirmed 2026-11-24; ASC and PPID state no study cap.)
 4. **Power each study explicitly.** Plan against the **smallest effect size of interest**, not a
    pilot estimate. Use simulation for multilevel/dyadic/within-subject designs; justify N per study.
 5. **Preregister.** Register hypotheses, design, sampling/stopping rule, and analysis for confirmatory

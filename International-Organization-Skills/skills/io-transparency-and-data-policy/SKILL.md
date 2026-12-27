@@ -38,13 +38,15 @@ so conditional acceptance does not stall.
    published article. Not a personal website or generic cloud link.
 5. **Data Availability Statement.** A DAS is **required for quantitative articles** (encouraged for
    qualitative), appearing **before the reference list**.
-6. **Qualitative materials.** Authors are **strongly encouraged** to deposit qualitative data at the
-   **Qualitative Data Repository (QDR)** at Syracuse, with access controls where needed.
+6. **Qualitative materials.** IO **strongly encourages transparency** about the qualitative research
+   process and encourages authors to **consider depositing** the data at the **Qualitative Data Repository
+   (QDR)** at Syracuse, with access controls where needed.
 
 ## When data cannot be shared (exemption path)
 
 - IO's policy page (2026-12-27) **states no exemption procedure** — raise the restriction with the
-  editorial office (`io@iojournal.org`) early. The items below are good practice, not quoted IO rules.
+  editorial office (`io@iojournal.org`) early. The items below are good practice, not quoted IO rules,
+  except the last.
 - **Explain why** the relevant data are not available (ethical/privacy concerns or legal restrictions by
   the provider).
 - Provide **README instructions on exactly how others can obtain the data** (access process,

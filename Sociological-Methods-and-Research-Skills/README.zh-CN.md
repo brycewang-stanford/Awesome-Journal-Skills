@@ -24,7 +24,7 @@
 
 官方依据于 **2026-12-27** 重新核对（检索于 2026-12-27；以官网为准）：SAGE SMR 主页与作者须知、ScholarOne 投稿系统
 （**必须附投稿信**）、ASA + DataCite 引用规范、≤150 词且无括号引用的摘要、双盲评审、开放科学政策（**投稿时**
-即须提供匿名代码与材料，并附预注册声明），以及生成式 AI 披露规则。精确来源映射与未决 **待核实** 条目见
+即须提供匿名代码与材料，并附预注册声明），以及生成式 AI 披露规则。精确来源映射与未决 **需复核** 条目见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ---
@@ -38,7 +38,7 @@ SMR 是 **方法** 期刊——其约束既不同于实质性社会学期刊（A
 | 范围        | **发展 / 评估 / 批判性审视** 一种方法                       | 无方法收益的常规应用类论文不契合；定性与调查方法学在范围内|
 | “结果”      | 是 **方法** 本身，而非实质性发现                            | 抽掉数据集后，仍须留下方法层面的可借鉴点                    |
 | 证据        | **性质 + 蒙特卡洛 + 真实数据实证说明**                      | 每条性质需有有限样本检验；模拟需纳入真实竞争方法            |
-| 软件        | 期望 **可复现、已发布** 的软件包                            | 没有可用代码的方法无人采用                                  |
+| 软件        | 开放科学政策 **要求提供代码与材料**；发布有文档的软件包是本包的建议 | 没有可用代码的方法无人采用                                  |
 | 出版方      | **SAGE**                                                  | 通过 **ScholarOne Manuscripts** 投稿                       |
 | 评审模式    | **双盲**                                                  | 正文、图表、代码与元数据均须匿名化                          |
 | 摘要        | **≤150 词，且无括号引用**                                  | “(Smith 2015)” 与 **“Smith (2015)” 均不允许**；可写 “In their 2015 article, Smith et al. found…”|
@@ -49,12 +49,12 @@ SMR 是 **方法** 期刊——其约束既不同于实质性社会学期刊（A
 | 披露        | 在文末 **声明生成式 AI 使用**                               | 若未使用 AI 工具则无需声明                                  |
 
 易变细节（现任主编与任期、开放获取费用、政策措辞）会变化——未直接确认的条目在
-[`resources/official-source-map.md`](resources/official-source-map.md) 中标注为 **待核实**。**请以
+[`resources/official-source-map.md`](resources/official-source-map.md) 中标注为 **需复核**。**请以
 SAGE 官方页面为准。**
 
 ### 与方法学姊妹刊的区别
 
-- **Sociological Methodology**（**ASA 年刊**，同由 SAGE 出版）——编辑模式与节奏不同，切勿与 SMR 混淆。
+- **Sociological Methodology**（**ASA** 的方法学期刊，同由 SAGE 出版）——编辑模式与节奏不同，切勿与 SMR 混淆。
 - **Psychological Methods**（APA）——面向心理学的测量/统计读者群。
 - **Political Analysis**——政治学方法。SMR 是面向社会学家及广义社会科学家的 **SAGE 社会科学方法学** 期刊。
 
@@ -131,7 +131,7 @@ smr-rebuttal
 | `smr-derivation-and-properties`      | 假设、识别、偏误/一致性/有效性、解析性质                                    |
 | `smr-simulation-studies`             | 蒙特卡洛数据生成过程、竞争方法、指标、方法的优势与失效区间                  |
 | `smr-empirical-illustration`         | 表明方法能改变实质性结论的真实数据演示                                      |
-| `smr-tables-figures`                 | ASA 体例下自足的模拟网格与方法对比图表                                      |
+| `smr-tables-figures`                 | 自足的模拟网格与方法对比图表；按 SMR 要求放置标题与注释                                      |
 | `smr-writing-style`                  | 方法论文的叙事弧；ASA 体例；≤150 词且无括号引用的摘要                       |
 | `smr-software-and-reproducibility`   | 已发布软件包 + 可复现脚本 + 数据与代码可得性声明                            |
 | `smr-submission`                     | ScholarOne 投稿前检查（匿名化、ASA、摘要、可得性、AI 披露）                 |
@@ -141,7 +141,7 @@ smr-rebuttal
 
 - [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) — SMR 体例方法论文引言的“修改前→修改后”示例（虚构，已明确标注）
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) — 按方法族整理的、经 **Crossref 核验** 的真实 SMR 论文，附姊妹刊辨识防护
-- [`resources/official-source-map.md`](resources/official-source-map.md) — 支撑每条事实的 SAGE 官方链接，未核实项标注 待核实
+- [`resources/official-source-map.md`](resources/official-source-map.md) — 支撑每条事实的 SAGE 官方链接，未核实项标注 需复核
 - [`resources/external_tools.md`](resources/external_tools.md) — 学科数据来源、软件生态（R/Stata/Python/Mplus）、ASA/DataCite 与可复现存档
 
 本技能包面向 **方法期刊**：它 **不** 内置通用应用因果推断代码套件。SMR 论文应附自己的软件
@@ -154,10 +154,10 @@ smr-rebuttal
 
 ## 与方法学姊妹刊的差异
 
-| 维度        | SMR（本包）                                | Sociological Methodology（ASA 年刊） | Psychological Methods（APA） | Political Analysis |
+| 维度        | SMR（本包）                                | Sociological Methodology（ASA） | Psychological Methods（APA） | Political Analysis |
 |-------------|-------------------------------------------|--------------------------------------|------------------------------|--------------------|
 | 所有方/出版 | **SAGE**                                   | ASA / SAGE                           | APA                          | Cambridge / SPM    |
-| 出版节奏    | 季刊（印刷版），文章先行在线（OnlineFirst） | **年度卷**                           | 期刊                         | 期刊               |
+| 出版节奏    | 季刊（印刷版），文章先行在线（OnlineFirst） | 每年两期                           | 期刊                         | 期刊               |
 | 核心读者    | 社会学 + 社会科学方法学者                   | 社会学方法学者                        | 心理学方法学者               | 政治学方法学者      |
 | 典型论文    | 估计量/诊断 + 模拟 + 实证说明 + 代码        | 常更长/更具纲领性的方法              | 面向心理学的测量/统计        | 政治学方法          |
 | 引用体例    | **ASA**（+ DataCite）                       | ASA                                  | APA                          | 各刊体例           |
@@ -170,7 +170,7 @@ smr-rebuttal
 
 - 不替你写出可直接投稿的稿件
 - 不模拟任何特定主编或审稿人的口味
-- 不断言易变元数据（现任主编与任期、开放获取费用、政策措辞）——请以 SAGE 官方页面为准；未核实项标注 待核实
+- 不断言易变元数据（现任主编与任期、开放获取费用、政策措辞）——请以 SAGE 官方页面为准；未核实项标注 需复核
 - 不替你判定你的方法是否构成真正的贡献——这是研究者自己的判断（`smr-topic-selection` 关卡帮助你自评）
 
 ---

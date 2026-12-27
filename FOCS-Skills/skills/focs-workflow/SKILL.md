@@ -1,6 +1,6 @@
 ---
 name: focs-workflow
-description: Use when planning a FOCS (IEEE Symposium on Foundations of Computer Science) cycle end to end — working backward from the April 1 deadline, managing the live post-submission summer of the 2026 cycle, coordinating with the STOC beat, preparing the November conference, and scheduling a FOCS 2027 attempt.
+description: Use when planning a FOCS (IEEE Symposium on Foundations of Computer Science) cycle end to end — working backward from the April 1 deadline, managing the post-submission summer with the completed 2026 cycle as a record, coordinating with the STOC beat, preparing the November conference, and scheduling a FOCS 2027 attempt.
 ---
 
 # FOCS Workflow
@@ -24,7 +24,7 @@ next attempt. This skill covers both.
 | Camera-ready | October 1, 2026 (confirmed 2026-11-24) | Reserve a two-week block after notification |
 | Conference (Nov 8–11, New York) | Fixed | Budget travel early; November NYC hotel prices climb fast |
 
-Two live rules for the waiting months: first, if you discover a genuine error
+Two rules for the waiting months: first, if you discover a genuine error
 in a submitted proof, the honest channel is a note to the program chair, not a
 silent arXiv update that de-synchronizes the record; second, do not submit the
 same result elsewhere — SIGACT's simultaneous-submission policy governs this
@@ -33,8 +33,8 @@ IEEE venue and stays in force until decisions arrive.
 ## Backward plan for a FOCS 2027 attempt
 
 FOCS 2027 is announced for San Diego, November 8–11, 2027 (PC chair Yuval
-Rabani; FOCS 2026 business meeting, checked 2026-11-24), but it has no
-published CFP or deadline yet (待核实).
+Rabani; FOCS 2026 business meeting, checked 2026-12-27), but it has no
+published CFP or deadline yet; recheck `focs.computer.org/2027/`.
 The historical rhythm — CFP in late winter, deadline at the start of April,
 conference in late autumn — is a pattern to plan by, not a fact to rely on.
 A realistic backward schedule against a presumed early-April deadline:
@@ -67,8 +67,10 @@ phase. Practical coordination rules:
   moves by arXiv, and a posted preprint starts collecting concurrent-work
   complications immediately (see `focs-related-work`).
 - Track the sibling clocks explicitly: STOC 2026 was due November 4, 2025 and
-  met June 22–26, 2026; a FOCS 2026 rejection therefore has a natural next
-  stop at the following STOC deadline (exact 2027 date 待核实).
+  met June 22–26, 2026; a FOCS 2026 rejection had its natural next
+  stop at [STOC 2027](https://acm-stoc.org/stoc2027/stoc2027-cfp.html), due November 2, 2026 (now
+  closed; notification February 1, 2027). STOC 2027 submissions are not anonymous and are
+  posted publicly, so check the sibling's anonymity rule before re-aiming a paper.
 
 ## Owner matrix for a multi-author paper
 
@@ -92,15 +94,15 @@ Sunday workshop program. For 2026, proposals of two pages for 2.5-hour or
 5-hour in-person workshops were due to the workshop chairs (Dakshita Khurana
 and Sam Hopkins) by July 31, 2026 AoE, with decisions on August 14. A
 workshop proposal is decided independently of your paper, gives your subarea
-a stage in New York even if the paper loses, and is one of the few FOCS
-levers still live during the review wait. If your group has three or more
+a stage at the conference even if the paper loses, and is one of the few
+FOCS levers left during the review wait. If your group has three or more
 people working the same emerging direction, the proposal costs an afternoon
 and is usually worth it.
 
 ## Rhythm failure modes, named
 
 - **The April surprise.** Teams calibrated to AoE deadlines discover on the
-  day that 5 PM EDT is nine hours earlier than 23:59 AoE. Convert the clock
+  day that 5 PM EDT is about fifteen hours earlier than 23:59 AoE. Convert the clock
   once, in writing, at T-2 weeks.
 - **The silent summer.** No news between April and notification is the
   system working; interpreting silence as rejection and posting the paper to

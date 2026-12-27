@@ -6,13 +6,13 @@ description: Use when reasoning about how a MICRO submission is judged — the d
 # MICRO Review Process
 
 Model of the pipeline a MICRO submission enters, anchored to the 2026 (59th) cycle
-as verified 2026-07-08 and re-verified 2026-11-24. The 2026 Program Co-Chairs were
+as verified 2026-07-08 and re-verified 2026-12-27. The 2026 Program Co-Chairs were
 Tushar Krishna (Georgia Tech) and Yakun Sophia Shao (UC Berkeley), with Gilles Pokam
 (AMD) chairing the Industry Track and Dimitris Gizopoulos as General Chair
 (`micro59/committees/org.php`); Program Chairs do not submit papers, while PC and
 organizing-committee members may. Internal mechanics vary by year and are only
-partly public — items marked 待核实 must be reconfirmed on the current edition's
-pages before being repeated as fact.
+partly public — where a point is marked "not stated", reconfirm it on the current
+edition's pages before repeating it as fact.
 
 ## 2026 cycle timeline (verified)
 
@@ -48,8 +48,8 @@ three weeks after the window close is discussion and the decision meeting.
 
 ## What reviewers weigh in a microarchitecture paper
 
-Composite of the community's public reviewing norms (not a quoted rubric — 待核实
-against any published review form for the current cycle):
+Composite of the community's public reviewing norms (not a quoted rubric — the MICRO
+2026 pages, read 2026-12-27, publish no review form):
 
 1. **Mechanism novelty and clarity** — is there a new hardware idea, stated at
    implementable precision?
@@ -68,13 +68,15 @@ the paper and interrogates the discrepancies.
 ## Reading the outcome space
 
 MICRO 2026's public timeline names one rebuttal/revision window and one
-notification date; whether the cycle offered conditional accepts or shepherding is
-待核实. Plan against the simple model:
+notification date; the call and guidelines state no conditional-accept or shepherding
+step (read 2026-12-27). The MICRO 2025 chairs reported acceptances in two phases (117
+papers, then 7 more). Plan against the simple model:
 
 ```text
 accept    -> camera-ready sprint (Sept 11) + artifact evaluation decision
 reject    -> triage: fixable-methodology vs wrong-venue vs insufficient-headroom
-             next slots: ASPLOS Sept 9 '26 · ISCA Nov 17 '26 · HPCA July '27 · MICRO Apr '27
+             next slots: ASPLOS '27 and ISCA '27 closed (Sept 9, Nov 17 '26);
+             MICRO ~Apr '27 and HPCA ~July '27 (both assumed from last cycle)
 resubmit rule: fix what reviews falsified, re-verify every date on live pages
 ```
 
@@ -97,7 +99,8 @@ items dominate, and detailed questions. Useful triage signals:
   reviewer's exact expertise — a topic-checkbox lesson for the resubmission.
 
 Score scales, reviewer counts, and whether an online discussion precedes the PC
-meeting are internal mechanics that vary by year: 待核实, do not assume.
+meeting are internal mechanics that vary by year; the MICRO 2026 pages do not state
+them (read 2026-12-27), so do not assume.
 
 ## Leverage points for authors
 
@@ -114,8 +117,10 @@ meeting are internal mechanics that vary by year: 待核实, do not assume.
 ## Calibrating expectations
 
 Flagship-architecture acceptance rates historically sit in the high-teens to
-low-twenties percent (exact per-year figures 待核实 from PC-chair reports or the
-proceedings front matter — do not quote a number without a source). The planning
+low-twenties percent. MICRO 2025 accepted 124 of 597 submissions, stated as 20.7%, per
+the program chairs' message in the proceedings front matter (one was later withdrawn); no official MICRO 2026 figure
+was found on 2026-12-27. The 2026 guidelines say there is "no target acceptance rate".
+Do not quote a number without a source. The planning
 consequence is not pessimism but *lattice thinking*: a strong paper's expected
 path to publication is one to two cycles across the four venues, which is why
 `micro-workflow` treats every submission as having a plan B with a date on it,
@@ -130,5 +135,5 @@ process returns.
 [Reviewer-lens self-score] mechanism / methodology / evidence-match / cost / significance: 1-5 each
 [Conduct check] rebuttal tone professional: yes / revise
 [Outcome plan] accept path + reject path both written: yes / no
-[待核实 before quoting] <items to reconfirm on microarch.org>
+[Reconfirm before quoting] <items to reconfirm on microarch.org>
 ```

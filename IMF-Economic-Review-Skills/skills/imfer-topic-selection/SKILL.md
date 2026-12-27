@@ -40,7 +40,7 @@ IMFER is the named successor to *IMF Staff Papers*, and that lineage shapes tast
 5. **Sibling guard.** Write one sentence on why this is IMFER and not JIE/JIMF/JMCB — and keep it honest.
 
 ### The ARC / special-issue lens
-A large share of IMFER content flows through the **Jacques Polak Annual Research Conference** and its themed special issues (检索于 2026-06；以官网为准). If your paper is invited or you are targeting a call, topic selection is partly *alignment*: the question should sit squarely inside the issue theme (e.g., a year on "the global financial cycle," "debt in turbulent times," or "trade and financial fragmentation") while still standing as an independent contribution. Read the conference theme as a prior on what the editors find timely, but never bend a thin question to fit a theme — the policy "so what" still has to be real.
+The journal's guidelines page (archive snapshot of 2025-12-07) printed the 2025 call for the IMF's **Jacques Polak Annual Research Conference** and said selected papers from a joint 2025 Bogotá conference would be considered for a special issue; both calls have expired, so look for current ones on the journal's updates page (以官网为准). The page does not say what share of papers comes this way. If your paper is invited or you are targeting a call, topic selection is partly *alignment*: the question should sit squarely inside the issue theme (e.g., a year on "the global financial cycle," "debt in turbulent times," or "trade and financial fragmentation") while still standing as an independent contribution. Read the conference theme as a prior on what the editors find timely, but never bend a thin question to fit a theme — the policy "so what" still has to be real.
 
 ## Checklist
 
@@ -51,7 +51,7 @@ A large share of IMFER content flows through the **Jacques Polak Annual Research
 - [ ] The question would inform an IMF surveillance/program discussion (the *Staff Papers* inheritance test)
 - [ ] A one-sentence sibling guard distinguishes IMFER from JIE / JIMF / JMCB / *Economic Policy*
 - [ ] If ARC/special-issue invited, the question aligns to the issue theme without being bent to fit it
-- [ ] No volatile process fact asserted without `resources/official-source-map.md` or 待核实
+- [ ] No volatile process fact asserted without support in `resources/official-source-map.md`
 
 ## Anti-patterns
 

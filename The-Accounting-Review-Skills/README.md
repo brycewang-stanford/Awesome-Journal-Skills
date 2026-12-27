@@ -29,8 +29,8 @@ TAR imposes constraints that differ materially from management or generic social
 | Core bar                | **Significance of the contribution** to the accounting literature | A clean method with no contribution is not enough     |
 | Dominant method (de facto) | Large-sample **archival/empirical**, plus experimental & analytical streams | Identification, not just correlation, is expected |
 | Identification          | Shock / DiD / IV / RDD / setting that breaks endogeneity   | "We control for everything" does not identify an effect      |
-| Data authenticity       | Description **+ processing code** (public/abstracted/private rules); Data Description Disclosures list + full code due at conditional acceptance (from July 1, 2026) | Unreproducible samples and missing code are rejected  |
-| Format                  | Chicago Manual of Style (16th ed.); 55-page initial limit incl. exhibits | APA references and overlong drafts are flagged    |
+| Data authenticity       | Data Description Disclosures list (rules differ by data type) **+ all computer code**, due at conditional acceptance (from July 1, 2026) | Keep a reproducible sample and documented code from day one  |
+| Format                  | Chicago Manual of Style (16th ed.); 55-page limit (initial and revised) incl. exhibits | APA references and overlong drafts are flagged    |
 | Abstract                | **≤ 150 words**, plus an **AI disclosure statement** after it | Vague/overlong abstracts and missing disclosure cost you  |
 | Review                  | **Double-blind**; editor + a minimum of two reviewers      | Any self-identification defeats the process                  |
 | Process                 | Editorial Manager; tiered Senior/Lead/Editor/Ad hoc routing; multi-round R&R | First-round accepts are essentially unheard of |
@@ -119,7 +119,7 @@ tar-rebuttal
 ### Resources
 
 - [`resources/external_tools.md`](resources/external_tools.md) — accounting data sources (Compustat / CRSP / I·B·E·S / Audit Analytics / EDGAR / PCAOB) and software (Stata `reghdfe`/`csdid`, R `fixest`, SAS+WRDS, Mathematica for analytical work)
-- [`resources/official-source-map.md`](resources/official-source-map.md) — official AAA/TAR URLs behind every verified fact in this pack (accessed 2026-06-01; unverified items marked 待核实)
+- [`resources/official-source-map.md`](resources/official-source-map.md) — official AAA/TAR URLs behind every verified fact in this pack (re-verified 2026-11-24)
 
 ---
 

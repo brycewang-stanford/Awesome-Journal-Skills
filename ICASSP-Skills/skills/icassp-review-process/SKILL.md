@@ -50,10 +50,11 @@ cycle and are governed by the Signal Processing Society, not by a standing progr
   who do not value its contribution (see `icassp-topic-selection`).
 - **Reviews**: read them for what the committee will weigh, not for tone; a terse review from an
   expert can carry more decision weight than a long one from a mismatched reviewer.
-- **Rebuttal** (if it runs): short and text-only; move the one decision-critical objection, do not
+- **Rebuttal** (if it runs): keep it short (no revised-PDF upload is described); move the one decision-critical objection, do not
   relitigate everything (see `icassp-author-response`).
-- **Decision**: track chairs recommend and the technical program chairs give final approval. No
-  official acceptance rate was found on the 2026 or 2027 sites, so do not quote one as fact.
+- **Decision**: track chairs recommend and the technical program chairs give final approval. For
+  ICASSP 2026 the organizers reported nearly 11,200 regular submissions and close to 4,800 accepted
+  papers "overall" (roughly 43%, our arithmetic, not an official rate; [SPS interview](https://signalprocessingsociety.org/our-story/news-updates/2026/06/meet-icassp-2026-organizers-ana-isabel-perez-neira-and-xavier-mestre), read 2026-12-27). ICASSP 2027 has no figures yet.
 
 ## Decoding a decision letter
 

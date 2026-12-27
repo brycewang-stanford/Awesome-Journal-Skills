@@ -116,6 +116,9 @@ breaks the stated rule.
 - The causes found in round 1 were fixed, so its papers no longer count as unseen. Round 2
   was measured on the committed `tools/preflight.py` (sha256 `dc1c5ea1…`), with no
   change to the tool and no paper replaced after the results were read.
+- On 2026-12-28 the tool gained an optional rule field, `blind_acknowledgments` (sha256
+  `7107547059ec…`). The 24 round 2 runs were repeated on that version with the same rules
+  file: every output is identical.
 - Round 2 took the first eligible paper per subject stratum submitted from 2026-12-01,
   with the target venue assigned before the run: arXiv 2612.00902, 02095, 00886, 01559,
   01659, 00715, 02069, 00597, 00583, 00589, 00791 and 00683.

@@ -26,7 +26,7 @@ official OUP/RES pages.
 |--------|----------|-------------|
 | AEA RCT Registry | AEA | Pre-registration of field experiments |
 | AsPredicted | Wharton Credibility Lab | Pre-registration of lab/online studies |
-| OSF Registries | Center for Open Science | Pre-registration + materials hosting |
+| OSF Registries | Center for Open Science | Pre-registration, with files attached to the registration |
 | oTree / Qualtrics / Prolific | Various | Running lab-in-the-field, online experiments and surveys |
 
 > Pre-register own-data studies and include instructions/materials; document deviations.
@@ -66,7 +66,7 @@ official OUP/RES pages.
 - Report **economic magnitudes** (mean-relative effect, elasticity, welfare), not stars alone.
 - Make every exhibit **self-contained and legible to a generalist** — EJ's broad-interest, exposition-first identity.
 - Event-study plots, model-fit overlays, and counterfactual curves with confidence bands; avoid chartjunk.
-- For a **short paper** (AER:Insights style), keep within ~5 exhibits and push the rest to the online appendix.
+- For a **short paper** (AER:Insights style), keep within 5 exhibits and push the rest to the online appendix.
 
 ## 5. Writing & references
 - Reference managers: Zotero, BibTeX/BibLaTeX. EJ uses an **author-date** style; arrange references
@@ -82,8 +82,8 @@ official OUP/RES pages.
 |------|------|
 | Submission portal | **Editorial Express** (editorialexpress.com) — NOT ScholarOne; single PDF incl. appendices |
 | Review model | **Single-blind** — referees anonymous to authors; authors not anonymized |
-| Format options | Full-length article, or **short paper (AER:Insights style, <6,000 words, ~5 exhibits)** |
-| Metadata | JEL classification codes + keywords entered in Editorial Express |
+| Format options | Full-length article, or **short paper (AER:Insights style, <6,000 words, 5 exhibits)** |
+| Metadata | JEL classification codes entered in Editorial Express; keywords asked for in the accepted-author guide |
 | Replication | RES/EJ data-and-code policy (DCAS-endorsed); EJ Data Editor pre-acceptance check; **Zenodo** deposit |
 | Restricted data | Request exemption **at first submission** |
 | Submission fee | RES charges new EJ submissions; current fee depends on membership category and is plus VAT; resubmissions are fee-exempt |

@@ -44,7 +44,7 @@ of Jerusalem) and published by **Springer Nature** (est. 1996, quarterly; ISSN
   **editable source file is required at every submission and revision.**
 - **References** are author-year in-text with an **APA 7th edition** reference list.
 - **Title page** must carry the abstract (**150-250 words**), **4-6 keywords**, **JEL
-  classification codes**, ORCID, corresponding-author email, and a
+  classification codes**, ORCID if available, corresponding-author email, and a
   **Statements/Declarations** section.
 - **No stated manuscript word/length limit.**
 - **Data Availability Statement** required (Springer Nature research data policy).

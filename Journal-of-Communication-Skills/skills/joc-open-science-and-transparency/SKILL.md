@@ -80,7 +80,7 @@ open-materials credit and an honest, hedged DAS.
 
 ## Anti-patterns
 
-- Submitting without a Data Availability Statement (it is required)
+- Leaving out the Data Availability Statement (required for publication)
 - Claiming a badge whose materials are not actually deposited or do not reproduce the results
 - A personal URL instead of a trusted repository with a persistent identifier
 - Claiming data are restricted without giving an access path or synthetic substitute
@@ -100,5 +100,5 @@ open-materials credit and an honest, hedged DAS.
 
 ## Supplementary resources
 
-- [`../../resources/external_tools.md`](../../resources/external_tools.md) — reproducibility tooling and qualitative-transparency options (OSF, QDR)
+- [`../../resources/external_tools.md`](../../resources/external_tools.md) — reproducibility tooling and qualitative-transparency options (OSF Registries, QDR)
 - [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — Data Availability Statement requirement + Open Science Badges

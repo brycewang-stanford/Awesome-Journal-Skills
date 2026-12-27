@@ -53,7 +53,7 @@ page before relying on them.
   list of works cited and translations.
 - **Fee / open access:** Cambridge states there are **no fees or charges** for publishing in PMLA; the only
   cost is MLA membership. Its open-access page for PMLA describes green OA and preprints and sets out no
-  gold OA option.
+  gold OA option, and PMLA is not on Cambridge's 2027 APC price list (read 2026-12-27).
 - **Decision rate / timeline:** the MLA says **about twenty percent** of articles are recommended to the
   editorial board (not an acceptance rate); no time-to-decision is stated.
 - **Style:** **MLA style** per the most recent **MLA Handbook** (in-text + Works Cited).

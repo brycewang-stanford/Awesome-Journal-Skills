@@ -6,7 +6,7 @@ description: "Use when auditing an RSS (Robotics: Science and Systems) submissio
 # RSS Submission
 
 Final-gate audit for an RSS submission. Every rule below was verified for the RSS 2027
-cycle (CFP, Author FAQ and Reviewer Guidelines, read directly on 2026-11-24); reopen
+cycle (CFP, Author FAQ and Reviewer Guidelines, read directly on 2026-12-27); reopen
 the live CFP before enforcing any of it on a later cycle.
 
 ## The two-stage cascade (RSS 2027)
@@ -24,7 +24,7 @@ cutoffs are 11:59pm AoE:
 | Supplementary | April 19, 2027 | Zip, 100MB max (`rss-supplementary`) |
 | Notification / camera-ready | April 30 / May 14, 2027 | Acceptance; final version |
 
-Treat December 4 as the real gate: there is no separate abstract registration, no
+December 4 was the real gate and it has passed; only papers submitted then can continue. There is no separate abstract registration, no
 supplement at Stage 1, and the author list given at Stage 1 is generally final
 (changes need Program Chair approval justified by the Charter).
 
@@ -42,13 +42,14 @@ supplement at Stage 1, and the author list given at Stage 1 is generally final
 - **Self-containment rule:** the main PDF must carry everything needed to evaluate the
   core methodology and insights. At Stage 2, reviewers are not obliged to read the
   supplement.
-- **No external links:** project pages, hosted videos, and repos — even anonymous ones
-  — are discouraged in the blinded submission and welcome only in the camera-ready.
+- **No external links:** project pages, hosted videos, and repos are barred from
+  the blinded submission (anonymous links are strongly discouraged too) and welcome only in the
+  camera-ready.
 - **Template and PDF:** use the RSS LaTeX or Word template unmodified (font, margins,
   spacing changes risk desk rejection), no page numbers or "Draft" markings, PDF only,
   Type-1 / embedded fonts.
-- **Citations:** every reference must be real — RSS 2027 runs automated checks and
-  desk-rejects papers with hallucinated citations. LLM use is otherwise permitted, and
+- **Citations:** every reference must be real — hallucinated citations, falsified data and prompt
+  injection are banned and may bring desk rejection or withdrawal. LLM use is otherwise permitted, and
   disclosing it is encouraged but not mandatory.
 
 ## Double-blind sweep
@@ -95,7 +96,7 @@ self-inflicted desk risks; check each against the PDF:
 |---|---|---|
 | Missed December 4 Stage 1 gate | Fatal for the cycle | None |
 | Stage 1 over 5 content pages or over 1 reference page | Desk risk | Until December 4 |
-| Hallucinated or unverifiable reference | Desk reject | Until the gate |
+| Hallucinated or unverifiable reference | Desk-reject risk | Until the gate |
 | Paper still under review elsewhere on December 4 | Policy violation | Withdraw first |
 | External link in submitted PDF | Anonymity/desk risk | Until the gate |
 | Final paper ignores an Extension Charter item | Stage 2 rejection risk | Until April 16 |

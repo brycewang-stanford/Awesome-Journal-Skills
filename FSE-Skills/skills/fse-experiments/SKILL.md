@@ -19,7 +19,7 @@ on subjects and baselines a skeptic would accept.
 - **Use real subject systems,** sampled by a stated criterion, and list them in the artifact. Toy
   benchmarks invite the "does this hold on real code?" reject.
 - **Choose fair baselines,** including the strongest prior technique and a simple-but-reasonable
-  alternative, tuned with a documented, equal budget. An untuned baseline is a scored weakness.
+  alternative, tuned with a documented, equal budget. Reviewers discount wins over an untuned baseline.
 - **Report SE-standard statistics:** effect sizes (not just p-values), confidence intervals,
   appropriate tests, and corrections for multiple comparisons. Say what variance and how many runs.
 - **Hold qualitative work to method:** coding schemes, inter-rater agreement, saturation, and an

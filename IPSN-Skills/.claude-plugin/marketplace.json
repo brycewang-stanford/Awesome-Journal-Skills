@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "ipsn-skills",
   "version": "1.2.0",
-  "description": "Depth pack for ACM/IEEE IPSN: IP-vs-SPOTS framing (historical tracks), double-blind HotCRP submission on the ACM template, sensing-theory and real-deployment evidence, the Best Research Artifact Award, and the IPSN-into-SenSys merger at CPS-IoT Week.",
+  "description": "Depth pack for ACM/IEEE IPSN: IP-vs-SPOTS framing (historical tracks), double-blind HotCRP submission on the ACM template, sensing-theory and real-deployment evidence, the ACM artifact badges SenSys offers, and the IPSN-into-SenSys merger at CPS-IoT Week.",
   "owner": {
     "name": "Bryce Wang",
     "email": "brycew6m@stanford.edu"

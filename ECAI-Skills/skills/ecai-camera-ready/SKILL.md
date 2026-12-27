@@ -14,7 +14,7 @@ out who publishes the edition**, because that sets the template, the metadata, a
   LaTeX template.
 - **ECAI 2023-2025 (standalone)** → published in **IOS Press FAIA** (Frontiers in Artificial Intelligence and
   Applications), an **open-access book series**. Template **`ecai.cls`**; a **consent-to-publish /
-  copyright form** to IOS Press; the paper becomes a numbered chapter in a FAIA volume
+  copyright form** to IOS Press (terms unconfirmed, see below); the paper becomes a numbered chapter in a FAIA volume
   (ECAI 2024 = Vol. 392).
 - **IJCAI-ECAI 2026** → published in **IJCAI's own open-access, online-only proceedings**.
   Template **`ijcai.sty`**; IJCAI's license/consent process; the paper indexes under the IJCAI
@@ -50,7 +50,8 @@ and production will reject it).
 
 - Fold rebuttal-promised clarifications in *minimally* (an assumption list, one surfaced number) —
   camera-ready edits are minor, not a new version.
-- Move any overflow to the **supplement**, not the reference pages.
+- Move any overflow to supplementary material **archived in a persistent repository**, not the
+  reference pages.
 
 ## Template and production checks
 
@@ -59,8 +60,9 @@ and production will reject it).
 - Embed and subset all fonts (Type 1 / TrueType), no Type 3 fonts; figures at print resolution.
 - Provide the paper title, authors, and abstract exactly as they must appear in the IOS Press
   volume front matter and the DOI record.
-- Submit the **consent-to-publish / copyright transfer** form IOS Press requires; the volume is
-  open access, but the form is still mandatory.
+- Expect a **consent-to-publish / copyright** form from IOS Press even though the volume is open
+  access. Its exact name and terms are **unconfirmed** here (no official ECAI page stating them could
+  be read on 2026-12-28); use the form in the acceptance e-mail.
 
 **IJCAI / `ijcai.sty` (IJCAI-ECAI 2026):**
 - Use the current `ijcai.sty`; keep the ethics statement placement (body or reference pages) as

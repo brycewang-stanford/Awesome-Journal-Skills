@@ -15,7 +15,7 @@ Agent skill stack for manuscripts targeted at **Production and Operations Manage
 
 This repository is opinionated. It is **not** a generic "operations writing" toolbox. It is a **POM-specific** stack built around the journal's defining bar: a rigorous study — by whatever method — that is of **significant interest to practicing operations managers** *and* makes a **substantial contribution to knowledge and practice**. It covers topic selection, OM model/theory development, literature positioning, method-fit and analysis across POM's research traditions (analytical/mathematical modeling, empirical OM, behavioral/experimental OM, operations data science), contribution framing, exhibits, prose, ScholarOne submission to a **Department Editor**, the review process, and R&R rebuttals.
 
-> Durable norms only. Editors, fees, the department roster, and exact limits change — always verify on the official POMS author-instructions page and the SAGE journal page. Items we could not confirm are marked **待核实** in `resources/official-source-map.md`.
+> Durable norms only. Editors, fees, the department roster, and exact limits change — always verify on the official POMS author-instructions page and the SAGE journal page. Facts likely to move are listed under "Still volatile" in `resources/official-source-map.md`.
 
 ---
 
@@ -27,7 +27,7 @@ POM imposes constraints that differ materially from theory-only management journ
 |-------------------------|----------------------------------------------------------------------|-----------------------------------------------------------------------|
 | Discipline              | Operations management & supply chain (the full breadth of OM)        | Pure non-OM economics, OB, or marketing papers are off-fit            |
 | Core bar                | Significant interest to practicing OM **and** substantial contribution | Elegant model with no managerial insight reads as a math exercise     |
-| Routing                 | Submit to **one named Department** (Behavioral Ops, SCM, Healthcare Ops, Sustainable Ops, OM Data Analytics, interface depts…) | Wrong department = misrouting; the cover letter must target one       |
+| Routing                 | Submit to **one named Department** (Behavioral Ops, SCM, Healthcare Ops, Sustainable Ops, OM Data Analytics, interface depts…) | Wrong department = misrouting; choose it before framing the paper     |
 | Method                  | No method mandated; anchored in analytical modeling, with empirical, behavioral, and data-science tracks | The method must *fit* the question and be executed rigorously          |
 | Practice-relevance gate | "So what for the operations manager?" is weighted alongside rigor    | Insight-free technique is a reject signal                              |
 | Format                  | **32-page** hard cap (incl. references, appendices, tables, figures); 1.5 spacing, 11-pt | Proofs/extra material move to the **unlimited online e-companion**     |
@@ -118,8 +118,8 @@ pom-rebuttal
 
 ### Resources
 
-- [`resources/official-source-map.md`](resources/official-source-map.md) — every venue fact with its official URL and accessed date; unverified items marked **待核实**
-- [`resources/external_tools.md`](resources/external_tools.md) — solvers (Gurobi / CPLEX / Mosek), modeling languages (AMPL / Pyomo / JuMP), simulation (Arena / AnyLogic / SimPy), econometrics (Stata / R `fixest`), experiments (oTree / Prolific), and data science (scikit-learn / forecasting)
+- [`resources/official-source-map.md`](resources/official-source-map.md) — every venue fact with its official URL and accessed date; volatile items listed separately
+- [`resources/external_tools.md`](resources/external_tools.md) — official POMS / SAGE pages to reopen and the checks to run on them before submission
 
 ---
 
@@ -127,7 +127,7 @@ pom-rebuttal
 
 | Dimension          | POM                                            | M&SOM                              | Management Science (Ops)         | JOM / IJOPM                     |
 |--------------------|------------------------------------------------|------------------------------------|----------------------------------|---------------------------------|
-| Society / publisher| POMS / SAGE                                     | INFORMS                            | INFORMS                          | various / Elsevier              |
+| Society / publisher| POMS / SAGE                                     | INFORMS                            | INFORMS                          | Wiley (JOM) / Emerald (IJOPM)   |
 | Breadth            | Full breadth of OM, **department-routed**       | OM, more model-leaning             | Broad management, OM department  | Often more empirical / process  |
 | Signature emphasis | Rigor **and** practicing-manager relevance      | Modeling + empirical OM            | Methodological depth             | Empirical OM, OM practice       |
 | Format quirk       | 32-page cap + unlimited e-companion; no resubmit| INFORMS limits                     | INFORMS limits                   | publisher-specific              |

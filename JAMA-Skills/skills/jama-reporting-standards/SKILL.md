@@ -17,8 +17,9 @@ description: Use when selecting and completing the EQUATOR-network reporting che
 | Design                                   | EQUATOR guideline | Mandatory diagram                          |
 |------------------------------------------|-------------------|--------------------------------------------|
 | Randomized clinical trial                | CONSORT           | CONSORT participant-flow diagram           |
+| Nonrandomized clinical trial             | TREND             | Trial flow diagram                         |
 | Observational (cohort, case-control, cross-sectional) | STROBE | Participant-flow diagram strongly expected |
-| Systematic review ± meta-analysis        | PRISMA            | PRISMA study-selection flow diagram        |
+| Systematic review ± meta-analysis        | PRISMA (MOOSE for meta-analyses of observational studies) | PRISMA study-selection flow diagram |
 | Diagnostic-accuracy study                | STARD             | STARD participant-flow diagram             |
 | Study protocol                           | SPIRIT            | Schedule of enrollment/assessments         |
 | Prediction model                         | TRIPOD            | —                                          |

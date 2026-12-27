@@ -12,7 +12,7 @@
 > [`README.zh-CN.md`](README.zh-CN.md)。
 
 官方依据复核于 **2026-12-27**：《软件学报》官网首页、投稿指南、收费标准、投稿声明、排版样例 2026 年版
-等页面与文件，以及 CCF 分级目录均直接读取（内页有时返回验证页，见来源对照表的访问说明）。完整来源与全部**待核实**项见 [`resources/official-source-map.md`](resources/official-source-map.md)。
+等页面与文件，以及 CCF 分级目录均直接读取（内页有时返回验证页，见来源对照表的访问说明）。完整来源、官网未规定的事项与**待核实**项见 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## 《软件学报》与兄弟刊的区别
 
@@ -54,7 +54,7 @@
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 官方与交叉来源、已核实事实、access-method note、待核实清单。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 官方与交叉来源、已核实事实、access-method note、官网未规定事项与待核实清单。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 官网、作者园地、CNKI/万方、CCF 目录、ChinaSoft 专刊入口与交叉核实渠道。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 经检索核实的《软件学报》真实论文对标表（按贡献形态），含兄弟刊辨析。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 虚构软件工程稿件的中文摘要+引言"改前→改后"示例。 |
@@ -86,8 +86,8 @@ claude plugin install jos-skills
    的编号来源（如主办单位、月刊、CCF A 类、在线投稿、6 个月内通知、单盲评审、
    版面费 220 元/面、专刊传统）。
 2. **二手报道**——仅经二手渲染读到并标注（如收录数据库年份、篇幅经验值）。
-3. **待核实**——核对时无法确认者显式标注（如影响因子数值、录用率、摘要字数硬约束、
-   AI 使用披露政策）。
+3. **官网未写明**——2026-12-27 读过官网而未见规定者（如影响因子数值、录用率、摘要字数、
+   AI 使用披露政策）；**待核实**只用于没有读到官方来源者（如各审稿环节的时长）。
 
 任何以"已核实"口吻呈现二手或待核实材料的地方，都应视为缺陷并对照官网订正。**不杜撰任何
 影响因子、录用率、版面费、审稿周期或主编姓名。**
@@ -95,7 +95,7 @@ claude plugin install jos-skills
 ## 维护说明
 
 - 文中日期、篇幅、专刊主题均为**快照**；本刊栏目与专刊逐期调整，投稿前先核对官网当期信息。
-- 影响因子、版面费、录用率、编委会名单等属易变或待核实项，以《软件学报》(Journal of
+- 影响因子、版面费、录用率、编委会名单等会变动或官网未写明，以《软件学报》(Journal of
   Software) 官网、CNKI/万方与编辑部通知为准。
 - 新增对标论文时，遵循 [`resources/exemplars/library.md`](resources/exemplars/library.md)
   末尾的核实流程——熟悉的题名不等于本刊发表。

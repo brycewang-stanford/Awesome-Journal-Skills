@@ -3,13 +3,15 @@
 Access date: 2026-07-09 (MobiSys 2026 snapshot). MobiSys 2027 home page, Call for Papers and
 Organizing Committee, the `mobisys27.hotcrp.com` deadline clock, the MobiSys 2026 Call for
 Papers and the SIGMOBILE Test-of-Time page **re-verified 2026-11-24** against the live pages
-(direct fetch with `curl`; the 403 block recorded in July no longer applies).
+(direct fetch with `curl`; the 403 block recorded in July no longer applies). The MobiSys 2027 home,
+CFP, artifact-evaluation and registration pages and the MobiSys 2026 camera-ready and registration
+pages were read **2026-12-28** (direct fetch).
 
-**Edition status, checked 2026-11-24.** The live edition is **MobiSys 2027**, the **25th** ACM
+**Edition status, checked 2026-12-28.** The live edition is **MobiSys 2027**, the **25th** ACM
 International Conference on Mobile Systems, Applications, and Services, **June 21–25, 2027, Ho
 Chi Minh City, Vietnam**. Its Call for Papers is published (updated September 28, 2026; Program
 Committee posted November 17, 2026), so this pack now describes MobiSys 2027. Its single gate is
-**open**: abstract registration **November 27, 2026** and paper submission **December 4, 2026**,
+**closed**: abstract registration was due **November 27, 2026** and papers **December 4, 2026**,
 both **23:59 AoE**; early rejection January 26, 2027; rebuttal February 8–12, 2027; final
 decisions March 6, 2027; camera-ready April 14, 2027. MobiSys 2026 (24th, Cambridge, UK, June
 21–25, 2026) has met; its facts are kept below as labelled history.
@@ -49,6 +51,9 @@ text. dblp exemplar checks were not repeated.
 | 9 | https://dl.acm.org/conference/mobisys | ACM Digital Library MobiSys proceedings series. | 2026-07-09 |
 | 10 | https://dblp.org/db/conf/mobisys/index.html | dblp MobiSys stream used to verify exemplar author lists, years, and page ranges. | 2026-07-09 |
 | 11 | https://www.sigmobile.org/grav/awards/test-of-time-paper | SIGMOBILE Test-of-Time Paper Award: papers with sustained and significant impact over at least a decade (cross-venue). | 2026-11-24 |
+| 12 | https://www.sigmobile.org/mobisys/2027/artifact_evaluation/ and https://www.sigmobile.org/mobisys/2027/registration/ | Both pages exist and say only "Information for ACM MobiSys 2027 will be announced." | 2026-12-28 |
+| 13 | https://www.sigmobile.org/mobisys/2026/camera_ready/ | MobiSys 2026 camera-ready (history): follow the page limits of the call (12 pages of main content); `\documentclass[sigconf, 9pt]{acmart}`; author list and order may not change; SIGMOBILE financial-hardship APC waiver through eRights. | 2026-12-28 |
+| 14 | https://www.sigmobile.org/mobisys/2026/registration/ | MobiSys 2026 registration (history): Full Pass early £850 ACM member / £950 non-member, students £400 / £450; each full paper needs its own non-student Full Pass. | 2026-12-28 |
 
 ## Verified MobiSys 2027 facts used in skills (re-verified 2026-11-24)
 
@@ -91,7 +96,7 @@ text. dblp exemplar checks were not repeated.
 - **Open access and APC:** ACM Open institutions pay no APC; otherwise **$500** (ACM/SIG members)
   or **$750** (non-members) in 2027, the final year of ACM's subsidy (source 1).
 - **Artifact evaluation:** optional, after acceptance decisions; badges awarded on evaluation
-  (source 1). The 2027 AE call is not yet published; the MobiSys 2026 call offered three
+  (source 1). The 2027 AE page says "will be announced" (source 12, read 2026-12-28); the MobiSys 2026 call offered three
   independent ACM badges (source 7).
 - **Chairs:** General Chairs VP Nguyen and Anh Nguyen; PC Chairs Jun Han and Falko Dressler
   (source 4).
@@ -102,6 +107,8 @@ text. dblp exemplar checks were not repeated.
   Mascolo (sources 6, 8).
 - Registration November 28, 2025 and submission December 5, 2025 (23:59 AoE); **single-blind**
   review (source 5).
+- Camera-ready kept the call's 12-page main-content limit (source 13); each full paper needed its own
+  non-student Full Pass (source 14).
 
 ## Organizers and fee model
 
@@ -117,12 +124,14 @@ text. dblp exemplar checks were not repeated.
 - SIGMOBILE Test-of-Time and MobiSys Best-Paper selections referenced in the exemplars library
   are carried via SIGMOBILE award pages and author-institution announcements.
 
-## 待核实 (could not be verified on 2026-11-24)
+## Recheck this cycle (official pages read 2026-12-28; not yet published)
 
-- The MobiSys 2027 artifact-evaluation call (badges, dates).
-- Pitch-video and papers-preview requirements ("will be announced").
-- Registration fees for Ho Chi Minh City.
-- Camera-ready page allowance.
+- The MobiSys 2027 artifact-evaluation call (badges, dates): the page says "will be announced"
+  (source 12). The CFP states only that evaluation is optional, after decisions, with badges.
+- Pitch-video and papers-preview requirements: the CFP says they "will be announced".
+- Registration fees for Ho Chi Minh City: the page says "will be announced" (source 12). Source 14 gives
+  the 2026 terms.
+- Camera-ready page allowance: the 2027 CFP does not state one. Source 13 gives the 2026 rule.
 
 ## Machine-readable submission rules
 
@@ -133,7 +142,7 @@ python3 tools/venue_rules.py --check fails if the two disagree.
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "ACM MobiSys 2027",
-  "verified": "2026-11-24",
+  "verified": "2026-12-28",
   "rules": {
     "main_text_pages_max": {"value": 12, "source": "https://www.sigmobile.org/mobisys/2027/call_for_papers/", "note": "MobiSys 2027: 12 single-spaced numbered pages of main content including figures and tables; appendix and references unlimited and not counted"},
     "page_limit_includes_references": {"value": false, "source": "https://www.sigmobile.org/mobisys/2027/call_for_papers/"},
@@ -142,7 +151,7 @@ python3 tools/venue_rules.py --check fails if the two disagree.
     "separate_upload_statements": {"value": ["ethics_approval"], "source": "https://www.sigmobile.org/mobisys/2027/call_for_papers/", "note": "human-subject work certifies ethics-review (IRB) vetting during the submission process"},
     "template": {"value": "ACM acmart \\documentclass[sigconf,10pt]{acmart}; two columns 9.25 x 3.33 in, 0.33 in gap, at most 55 lines per column, font at least 10 pt, US letter, numbered pages", "source": "https://www.sigmobile.org/mobisys/2027/call_for_papers/"},
     "file_format": {"value": "PDF only (Adobe Acrobat compatible)", "source": "https://www.sigmobile.org/mobisys/2027/call_for_papers/"},
-    "portal": {"value": "HotCRP (mobisys27.hotcrp.com); abstract November 27, 2026 and paper December 4, 2026, 23:59 AoE", "source": "https://mobisys27.hotcrp.com/deadlines"},
+    "portal": {"value": "HotCRP (mobisys27.hotcrp.com); MobiSys 2027 gate closed (abstract November 27, 2026 and paper December 4, 2026, 23:59 AoE)", "source": "https://mobisys27.hotcrp.com/deadlines"},
     "supplement_policy": {"value": "appendix after the main content allowed without page limit; reviewers not required to read it", "source": "https://www.sigmobile.org/mobisys/2027/call_for_papers/"},
     "preprint_policy": {"value": "arXiv/technical reports are not prior publication; different system names and no publicizing during review encouraged", "source": "https://www.sigmobile.org/mobisys/2027/call_for_papers/"},
     "llm_policy": {"value": "LLM-generated text must be clearly identified in the paper (editing/proofreading exempt); hidden text aimed at LLM reviewers forbidden; ACM Policy on Authorship", "source": "https://www.sigmobile.org/mobisys/2027/call_for_papers/"},

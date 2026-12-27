@@ -6,7 +6,7 @@ description: Use when preparing the replication / transparency materials for a B
 # Transparency & Replication Data (bjps-transparency-and-data)
 
 BJPS is a signatory of the **Data Access and Research Transparency (DA-RT)** statement: authors "are
-not allowed to withhold information used to perform an analysis featured in a BJPolS piece." At
+not allowed to withhold information that has been used to perform an analysis featured in a BJPolS piece." At
 acceptance, replication data and code are deposited in the **BJPolS Dataverse on Harvard Dataverse**,
 which issues a citable DOI for the data. Build the package as you go so acceptance does not stall.
 

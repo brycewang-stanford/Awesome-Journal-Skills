@@ -54,7 +54,7 @@ defend a decision on.
 | Soundness | Broken proof, untuned baseline, leakage | Strong reject anchor; hard to rebut without new evidence |
 | Originality | Overlap with prior or concurrent work | Reject anchor unless delta is reframed |
 | Significance | Narrow gain, no mechanism | Borderline; rebuttal can reframe scope |
-| Clarity | Buried contribution, dense columns | Often fixable; weakest reject basis alone |
+| Presentation (clarity) | Buried contribution, dense columns | Often fixable; weakest reject basis alone |
 
 ## Worked vignette: reading a split panel
 

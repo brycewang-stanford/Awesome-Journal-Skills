@@ -4,7 +4,8 @@ Access date: 2026-07-09 (ATC 2026 snapshot). ATC 2027 home page, Call for Papers
 the `atc27.hotcrp.com` and `atc26.hotcrp.com` sites, the ATC 2026 home page and call, the
 sysartifacts ATC 2026 page, the USENIX ATC '25 artifact call, the USENIX sunset announcement and
 the SIGOPS conference list **re-verified 2026-11-24** against the live pages (direct fetch with
-`curl`; the 403 block recorded in July no longer applies to `sigops.org` or `usenix.org`).
+`curl`; the 403 block recorded in July no longer applies to `sigops.org` or `usenix.org`). ATC 2027 home, call and organizers
+pages and `atc27.hotcrp.com` **re-verified 2026-12-28**.
 
 **Edition status, checked 2026-11-24.** **USENIX ATC is retired**: USENIX announced "the
 bittersweet conclusion of our longest-running event, the USENIX Annual Technical Conference in
@@ -41,7 +42,7 @@ Conference*.
 | 1 | https://atc.sigops.org/2027/call-for-papers/ | ATC 2027 CFP: dates (submission 19 Jan 2027 AoE, no extensions; 72-hour author response 3-5 Apr 2027; notification 27 Apr 2027; camera-ready 28 May 2027; conference 28 Jun – 1 Jul 2027, Rennes); new for 2027 — per-author cap of 2 papers, and not every accepted paper gets an oral slot; topics; systems-only scope (quantum work without systems contributions out of scope); judging criteria incl. accessibility to the broader systems community; originality, workshop extensions, arXiv/tech reports/talks/social media explicitly permitted; resubmissions of rejected papers supply previous-submission information and a change summary (about one page, anonymized, shown to reviewers after their reviews); author list frozen at submission; double-blind with paper ID on page 1 and an anonymized system name if the name is already known; concurrent related submissions cited anonymously and emailed to the PC chairs; long papers at most 12 pages and short at most 6, excluding references but **including appendices**; optional appendix allowed within the limit; Operational Systems Track (may identify the organization); optional author response limited to factual corrections and answering questions, no new experiments/data/promises, 72 hours; two review rounds, the first based on the first two pages; A4/US letter, 178 x 229 mm block, two columns 8 mm apart, 10-point Times on 12-point leading, numbered pages, hyperlinked references; desk rejection for violations; `\documentclass[sigplan,10pt]{acmart}` recommended; generative-AI rule (no papers produced entirely or substantively by AI; AI for editing and framing allowed); conflict rules; PC chairs do not submit; conditional acceptance with shepherd approval; artifact evaluation encouraged; papers online before the conference; papers of merit forwarded to ACM TOCS and CACM Research Highlights; all accepted papers presented orally and/or as a poster, one author must attend; ACM Open Access with APCs for authors outside ACM Open. | 2026-11-24 |
 | 2 | https://atc.sigops.org/2027/ (also https://sigops.org/s/conferences/atc/2027/index.html) | ATC 2027 home: 28 June – 1 July 2027, Rennes, France, Le Couvent des Jacobins; sponsor ACM SIGOPS; submission deadline 19 January 2027. | 2026-11-24 |
 | 3 | https://atc.sigops.org/2027/organizers/ | ATC 2027 General Chair David Bromberg (University of Rennes); Program Committee Chairs Vijay Chidambaram (The University of Texas at Austin) and Peter Pietzuch (Imperial College London); Artifact Evaluation Chairs Miguel Matos (University of Lisbon) and Valerio Schiavoni (University of Neuchâtel); Publication Chairs Jia-Ju Bai and Julia Lawall. | 2026-11-24 |
-| 4 | https://atc27.hotcrp.com/ | "ACM SIGOPS Annual Technical Conference, 2027 (ATC '27) submissions site"; its `/deadlines` page lists no deadline yet on 2026-11-24. | 2026-11-24 |
+| 4 | https://atc27.hotcrp.com/ | "ACM SIGOPS Annual Technical Conference, 2027 (ATC '27) submissions site"; its [`/deadlines` page](https://atc27.hotcrp.com/deadlines) lists a submission deadline of January 20, 5:59:59 AM CST (= 19 January AoE) and a registration deadline of January 13, 5:59:59 AM CST (= 12 January AoE), both printed with the year 2026 and marked past. The home page says "Submissions are currently closed". | 2026-12-28 |
 | 5 | https://sigops.org/s/conferences/atc/2026/cfp.html | ATC 2026 call (history): submission deadline June 10, 2026 (no extensions; no abstract registration); two-page extended abstract reviewed in round 1 and not published; long ≤ 12 / short ≤ 6 pages excluding references and appendices; generative-AI attestation in HotCRP; conditional acceptance. | 2026-11-24 |
 | 6 | https://sigops.org/s/conferences/atc/2026/index.html | ATC 2026 home: November 15-18, 2026, Hyatt Hotel, Shatin, Hong Kong. | 2026-11-24 |
 | 7 | https://atc26.hotcrp.com/deadlines | ATC 2026 HotCRP clock: submission deadline Thursday Jun 11, 2026, 4:59:59 AM PDT (= June 10, 2026, AoE). | 2026-11-24 |
@@ -51,7 +52,8 @@ Conference*.
 | 11 | https://www.usenix.org/conference/atc25/call-for-papers | USENIX ATC '25 research-track call (last USENIX edition): broad systems scope, 12/6-page limits, double-blind, Deployed Systems Track. | 2026-07-09 |
 | 12 | https://www.usenix.org/sites/default/files/atc25_message.pdf | ATC '25 Program Co-Chairs' message: submission volume and artifact-evaluation statistics. | 2026-07-09 |
 | 13 | https://www.sigops.org/conferences/ | ACM SIGOPS sponsored-conference list (APSYS, ASPLOS, EuroSys, PODC, SOCC, SOSP, SYSTOR, VEE, HotStorage); **ATC is not listed** there on 2026-11-24, although the ATC 2026 and 2027 sites name ACM SIGOPS as sponsor. | 2026-11-24 |
-| 14 | https://2027.eurosys.org/cfp.html | Cross-check for ACM-wide 2027 open-access pricing (subsidized 2027 APC $500 ACM/SIG members, $750 non-members), which the ATC 2027 CFP does not quote. | 2026-11-24 |
+| 14 | https://2027.eurosys.org/cfp.html | Cross-check for ACM-wide 2027 open-access pricing (subsidized 2027 APC $500 ACM/SIG members, $750 non-members), which the ATC 2027 CFP does not quote. | 2026-12-28 |
+| 15 | https://2026.acmmm.org/site/open-access.html | ACM's 2026 transition rate: $250 APC for ACM/SIG members, $350 for non-members. | 2026-12-28 |
 
 ## Verified ATC 2027 facts used in skills (re-verified 2026-11-24)
 
@@ -128,15 +130,17 @@ analogue is the per-edition General Chair and PC Chairs under ACM SIGOPS. Histor
 charged **no APC**; under ACM Open Access the SIGOPS editions charge an APC to authors outside ACM
 Open institutions.
 
-## 待核实 (could not be verified on 2026-11-24)
+## Not stated, not yet published or in conflict (read 2026-12-28; recheck each cycle)
 
-- The ATC 2027 **artifact-evaluation call** (badges, dates) — not yet published; the ATC 2026
-  sysartifacts page is the latest.
-- ATC 2027 **camera-ready page allowance** and any final-version appendix rules.
-- The ATC 2027 HotCRP `/deadlines` clock (empty on 2026-11-24).
-- The exact 2027 APC applied to ATC papers (the ATC CFP quotes no figure).
-- The 2026 subsidy figures previously carried by this pack (about US$250 / US$350), which came
-  from secondary renderings and were not re-confirmed on an official page.
+- **HotCRP registration deadline:** the site lists a submission deadline of January 20, 5:59:59 AM CST (= 19 January AoE) and a registration deadline of January 13, 5:59:59 AM CST (= 12 January AoE). The printed year is 2026,
+  which looks like a setting error for 2027. The call mentions no registration deadline. Register the
+  paper by **12 January 2027 AoE** to be safe, and reopen
+  https://atc27.hotcrp.com/deadlines early in January.
+- **Artifact-evaluation call** (badges, dates): not published. `atc.sigops.org/2027/call-for-artifacts/`
+  and `sysartifacts.github.io/atc2027/` answered 404; the ATC 2026 sysartifacts page is the latest.
+- **Camera-ready page allowance** and final-version appendix rules: the call does not state them.
+- **APC:** the ATC call quotes no figure. ACM's subsidized 2027 rate is $500 / $750 as quoted by the
+  EuroSys 2027 call (source 14). The 2026 rate was $250 / $350 (source 15).
 
 ## Machine-readable submission rules
 
@@ -147,20 +151,20 @@ python3 tools/venue_rules.py --check fails if the two disagree.
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "ACM SIGOPS ATC 2027",
-  "verified": "2026-11-24",
+  "verified": "2026-12-28",
   "rules": {
     "main_text_pages_max": {"value": 12, "source": "https://atc.sigops.org/2027/call-for-papers/", "note": "ATC 2027 long papers: 12 pages excluding references but including appendices; short papers at most 6"},
     "page_limit_includes_references": {"value": false, "source": "https://atc.sigops.org/2027/call-for-papers/"},
     "review_mode": {"value": "double-blind", "source": "https://atc.sigops.org/2027/call-for-papers/", "note": "Operational Systems Track may identify the organization"},
     "template": {"value": "ACM acmart \\documentclass[sigplan,10pt]{acmart}; A4 or US letter, 178 x 229 mm block, two columns 8 mm apart, 10-point Times on 12-point leading, numbered pages, hyperlinked references", "source": "https://atc.sigops.org/2027/call-for-papers/"},
     "file_format": {"value": "PDF", "source": "https://atc.sigops.org/2027/call-for-papers/"},
-    "portal": {"value": "HotCRP (atc27.hotcrp.com); submission deadline 19 January 2027 AoE, no extensions", "source": "https://atc.sigops.org/2027/call-for-papers/"},
+    "portal": {"value": "HotCRP (atc27.hotcrp.com); submission deadline 19 January 2027 AoE, no extensions", "source": "https://atc.sigops.org/2027/call-for-papers/", "note": "https://atc27.hotcrp.com/deadlines also shows a registration deadline of 12 January AoE (printed with the year 2026, read 2026-12-28); the call mentions none, so register by then"},
     "supplement_policy": {"value": "optional appendix allowed but counts toward the 12/6-page limit; PC members need not review supplementary material", "source": "https://atc.sigops.org/2027/call-for-papers/"},
     "preprint_policy": {"value": "arXiv, technical reports, talks and social media explicitly permitted; use an anonymized system name if the real one is known", "source": "https://atc.sigops.org/2027/call-for-papers/"},
     "llm_policy": {"value": "AI may aid editing and framing; papers produced entirely or substantively by generative AI must not be submitted", "source": "https://atc.sigops.org/2027/call-for-papers/"},
-    "apc": {"value": "ACM Open Access: no APC for ACM Open institutions; otherwise an APC unless a (rare) waiver applies; the ATC CFP quotes no rate", "source": "https://atc.sigops.org/2027/call-for-papers/"},
+    "apc": {"value": "ACM Open Access: no APC for ACM Open institutions; otherwise an APC unless a (rare) waiver applies; the ATC CFP quotes no rate", "source": "https://atc.sigops.org/2027/call-for-papers/", "note": "ACM's subsidized 2027 rate is quoted as USD 500 / 750 by another ACM conference: https://2027.eurosys.org/cfp.html (read 2026-12-28)"},
     "data_code_policy": {"value": "artifacts valued in review; accepted papers encouraged to supply code and data via artifact evaluation", "source": "https://atc.sigops.org/2027/call-for-papers/"},
-    "abstract_words_max": {"value": null, "note": "not stated on the official pages as of 2026-11-24"}
+    "abstract_words_max": {"value": null, "note": "not stated on the official pages as of 2026-12-28"}
   }
 }
 ```

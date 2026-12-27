@@ -38,10 +38,11 @@ description: "Use when anticipating the objections referees and coeditors will r
 - **R&R is likely when** the question is broad and the result credible but the robustness/identification defense is incomplete — referees will ask for the checks. Pre-running the obvious ones shortens the cycle.
 - **Hold-in-reserve strategy**: run the decisive robustness checks before submission; keep a second tier ready to deploy in the response letter rather than front-loading every table.
 
-## Suggesting referees & framing the cover
+## Coeditor requests & framing
 
-- Suggest referees who span the **theory and empirical** sides if the paper is a hybrid, so neither side is judged only by the other camp.
-- The cover letter / framing should state the **broad-interest claim and the headline quantity** plainly — give the editor the breadth argument they need to send it out.
+- Authors may **request one or more specific coeditors** at submission; the editor usually follows requests that fit field, workload, and conflict rules (editorial policy, 检索于 2026-12-28；以官网为准). For a hybrid paper, pick a coeditor who can judge both the theory and the empirical side.
+- The guidelines do not mention referee suggestions; if the form asks, name people who span the **theory and empirical** sides.
+- State the **broad-interest claim and the headline quantity** plainly in the abstract and introduction, not in a cover letter: the guidelines say a cover letter is not required and should only carry substantive information (coeditor conflicts, data-access limitations).
 
 ## Checklist
 
@@ -49,7 +50,7 @@ description: "Use when anticipating the objections referees and coeditors will r
 - [ ] Desk-reject risk assessed (breadth, contribution sentence, headline visibility)
 - [ ] Decisive robustness/identification checks run before submission
 - [ ] Second-tier checks identified to hold in reserve for the response
-- [ ] Referee suggestions span the relevant theory/empirical communities
+- [ ] Coeditor request considered; referee suggestions, only if the form asks, span the relevant theory/empirical communities
 - [ ] Manuscript anonymized per the current submission guidelines (title page separate); nothing in the argument leans on who the authors are
 
 ## Anti-patterns
@@ -58,7 +59,7 @@ description: "Use when anticipating the objections referees and coeditors will r
 - Relying on author reputation or leaving identifying details in the manuscript (submissions must now be anonymized; some referees will not know who wrote it)
 - A paper a desk editor cannot pitch as broad-interest in one sentence
 - Front-loading every conceivable robustness table, leaving nothing for the response
-- Suggesting only referees from one camp for a hybrid paper
+- Suggesting only referees from one camp for a hybrid paper, if the form asks for names
 
 ## Output format
 
@@ -67,6 +68,6 @@ description: "Use when anticipating the objections referees and coeditors will r
 【Pre-emption status】answered-in-paper / needs-work for each
 【Desk-reject risk】low / medium / high + why
 【Run-now vs. reserve checks】...
-【Referee suggestions span】theory + empirical? [Y/N]
+【Coeditor request】name(s) + field fit, or none
 【Next step】aejmac-submission
 ```

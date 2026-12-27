@@ -105,7 +105,7 @@ it lists as *not checked* still needs the manual items below.
 - Leaving author identifiers in the text, acknowledgments, or file metadata (temporary rejection)
 - Abstract over 150 words, identifying, or missing keywords
 - No word count on the title page
-- Sending a long paper to the Note type
+- Submitting a paper over 5,000 words as a Note
 - Treating the data policy as a mandate, or budgeting/skipping the $25 fee incorrectly (verify waiver)
 
 ## Output format

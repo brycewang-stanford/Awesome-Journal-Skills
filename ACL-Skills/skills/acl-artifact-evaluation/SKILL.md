@@ -91,7 +91,7 @@ Run these before zipping, on a copy:
 grep -ri "yourname\|yourlab\|university" . --include="*.py" --include="*.md"
 # git history and remotes leak owners
 rm -rf .git; # or re-init a fresh repo for the archive copy
-# notebook metadata carries usernames and kernel paths
+# clears notebook outputs only; check cell and kernel metadata for usernames by hand
 jupyter nbconvert --clear-output --inplace *.ipynb
 # absolute paths in configs and logs
 grep -r "/home/\|/Users/" . | head

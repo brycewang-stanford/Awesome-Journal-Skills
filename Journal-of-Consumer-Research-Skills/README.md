@@ -15,7 +15,7 @@ Agent skill stack for manuscripts targeted at the **Journal of Consumer Research
 
 This repository is opinionated. It is **not** a generic "marketing writing" toolbox. It is a **JCR-specific** stack built around JCR's defining bar: a clear **conceptual contribution** that *advances, deepens, or repudiates* existing theory about consumption, supported by appropriate empirical evidence. It covers consumer-behavior topic selection, interdisciplinary theory development, literature positioning across psychology/anthropology/sociology/economics, multi-study experimental and Consumer Culture Theory (CCT) designs, process evidence and trustworthiness, the conceptual-contribution statement, Chicago house-style exhibits and prose, ScholarOne submission, double-anonymized review, and multi-round R&R rebuttals.
 
-> Durable norms only. Editors, fees, exact limits, and policies change — always verify on consumerresearcher.com and the OUP JCR instructions. Facts in this pack were accessed **2026-06-01**; see [`resources/official-source-map.md`](resources/official-source-map.md). Unverified items are marked **待核实**.
+> Durable norms only. Editors, fees, exact limits, and policies change — always verify on consumerresearcher.com and the OUP JCR instructions. Facts in this pack were first accessed **2026-06-01** (key pages re-verified 2026-11-24); see [`resources/official-source-map.md`](resources/official-source-map.md). Unverified items are marked **待核实** or **需复核**.
 
 ---
 
@@ -32,7 +32,7 @@ JCR imposes constraints that differ materially from other marketing/behavioral j
 | Length                  | **60 double-spaced pages**, tables/figures **embedded and counted** | A page cap, not a word cap; a 40 MB web appendix holds overflow |
 | Transparency            | Step-6 **Data Collection Statement** + in-manuscript **Data and Materials Availability Statement** | Anonymized data to reviewers by default (policy rev. 2026-09-24); 7-year retention |
 | Style                   | **Chicago Manual of Style** (not APA); Word/RTF/PDF upload        | Configure references to Chicago, not APA                         |
-| Review                  | **Double-anonymized**; ScholarOne; developmental, multi-round     | First-round accepts are essentially unheard of                   |
+| Review                  | **Double-anonymized**; ScholarOne; developmental, multi-round     | Do not plan on a first-round accept                              |
 | Fees                    | **No** submission or publication fee (subscription under OUP)     | Only optional open-access and color-print charges                |
 
 Generic "scientific writing" or "marketing methods" packs do not address these constraints.
@@ -117,8 +117,8 @@ jcr-rebuttal
 
 ### Resources
 
-- [`resources/external_tools.md`](resources/external_tools.md) — participant sourcing (Prolific/CloudResearch/Qualtrics), analysis (R/PROCESS/spotlight), CCT tools (NVivo/ATLAS.ti), and JCR-approved repositories (OSF/Harvard Dataverse/QDR/ResearchBox)
-- [`resources/official-source-map.md`](resources/official-source-map.md) — official JCR/OUP URLs behind every verified fact (accessed 2026-06-01)
+- [`resources/external_tools.md`](resources/external_tools.md) — participant sourcing (Prolific/CloudResearch/Qualtrics), analysis (R/PROCESS/spotlight), CCT tools (NVivo/ATLAS.ti), and third-party repositories (Harvard Dataverse/QDR/ResearchBox)
+- [`resources/official-source-map.md`](resources/official-source-map.md) — official JCR/OUP URLs behind every verified fact (first accessed 2026-06-01, key pages re-verified 2026-11-24)
 
 ---
 

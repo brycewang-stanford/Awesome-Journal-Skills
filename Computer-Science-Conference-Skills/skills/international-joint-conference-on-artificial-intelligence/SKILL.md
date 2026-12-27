@@ -75,7 +75,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Official call: https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/ (facts below from the `ijcai-skills` source map, verified 2026-11-23; dates and submission site re-read 2026-12-27). Series page: https://www.ijcai.org/
+- Official call: https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/ (facts below from the `ijcai-skills` source map, re-verified 2026-12-27). Series page: https://www.ijcai.org/
 - **IJCAI 2027:** 36th edition, Kyoto, August 7-13, 2027, with a satellite event in Hengqin, August 15-17. Abstract January 4, 2027; full paper with appendix January 11, 2027 (AoE).
 - **Length:** 7 body pages including figures and tables, plus up to 2 pages of references; overlength papers are rejected without review.
 - **Review:** double-blind, two phases; weak Phase 1 papers are summarily rejected without an author response. Each main-track submission designates one qualified author as reciprocal reviewer, unless an exemption applies; at most 8 submissions per author; ORCID required.

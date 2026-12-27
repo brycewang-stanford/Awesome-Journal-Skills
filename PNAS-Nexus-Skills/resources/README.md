@@ -19,7 +19,7 @@ and the worked front-matter example.
 
 | Resource | Use it to... |
 | --- | --- |
-| [`official-source-map.md`](official-source-map.md) | **The authoritative pack source-of-record.** Every PNAS-Nexus-specific name, number, fee, or policy in the skills traces back here, with access dates, confidence labels, and 待核实 flags for volatile items (APC figure, sitting editors, final reference style). Read this first. |
+| [`official-source-map.md`](official-source-map.md) | **The authoritative pack source-of-record.** Every PNAS-Nexus-specific name, number, fee, or policy in the skills traces back here, with access dates, confidence labels, and notes on volatile items (APC figure, sitting editors). Read this first. |
 | [`external_tools.md`](external_tools.md) | Find the OA/APC pages and CC-license chooser, the mandatory data/code deposition repositories, reporting standards, figure/stats tooling, the Word/LaTeX templates, and the official PNAS Nexus author pages. |
 | [`exemplars/library.md`](exemplars/library.md) | Benchmark against **real, web-verified PNAS Nexus articles** (every one a `10.1093/pnasnexus/…` DOI) across the three divisions — design/positioning only, no fabricated findings — plus a sibling-confusion guard (PNAS Nexus ≠ flagship PNAS ≠ *Science*/*Nature*). |
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | See a before→after rewrite of the two PNAS Nexus front-matter artifacts — the **50–120-word Significance Statement** *and* the ≤250-word **abstract** — kept genuinely distinct, in house style. Illustrative **fictional** paper; no invented policy. |
@@ -45,5 +45,5 @@ and the worked front-matter example.
 
 Unlike some economics packs that fold policy into `external_tools.md`, this pack keeps a dedicated
 [`official-source-map.md`](official-source-map.md) as the single fact-of-record — because PNAS Nexus's
-volatile facts (the APC figure, the sitting editor-in-chief, the final reference style) **must** be
-re-verified live before submission, and the source map is where those 待核实 flags live.
+volatile facts (the APC figure, the sitting editor-in-chief) **must** be
+re-verified live before submission, and the source map is where those items are listed.

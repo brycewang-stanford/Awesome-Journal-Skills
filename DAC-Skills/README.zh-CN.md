@@ -8,10 +8,10 @@ Conference"）** 投稿的十二个智能体技能。DAC 由 ACM 与 IEEE 主办
 模板）完成两阶段、双盲的 Softconf 投稿；应对**单轮、由技术程序委员会（TPC）主导、接收／拒稿**的评审；
 并交付收录于 IEEE Xplore 与 ACM 数字图书馆（ACM Digital Library）的最终版。
 
-**官方依据复核于 2026-11-24**：`dac.com/2027` 上的 DAC 2027（第 64 届）主页、征稿启事、Research
+**官方依据复核于 2026-12-27**：`dac.com/2027` 上的 DAC 2027（第 64 届）主页、征稿启事、Research
 Manuscript Submissions 页（格式、规则、AI 政策、时间表、FAQ）、Engineering Track 页与委员会页，以及
 `softconf.com/dac27/research` 投稿系统，均为直接抓取。2026-07-09 的初版通过搜索引擎快照阅读 DAC 2026
-页面，并与 ACM DL 的 DAC 会议录及 dblp 交叉核对；完整的溯源记录（含所有仍标注 **待核实** 的条目）见
+页面，并与 ACM DL 的 DAC 会议录及 dblp 交叉核对；完整的溯源记录（含官方页面未说明的条目）见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 > 同名警示：**ASP-DAC**（亚洲及南太平洋设计自动化会议）与 **DATE**（欧洲设计、自动化与测试会议）是
@@ -23,7 +23,7 @@ Manuscript Submissions 页（格式、规则、AI 政策、时间表、FAQ）、
 以下经 DAC 2027 周期核实的机制，驱动了各技能中的大部分建议，也是来自体系结构会议、机器学习会议或软件工程会议的
 作者最常犯错之处：
 
-- **两个同行评审论文赛道，评审模式不同。** DAC 同时设有双盲、进入存档的 **Research Manuscript** 赛道，
+- **两个投稿赛道，评审模式不同。** DAC 同时设有双盲、进入存档的 **Research Manuscript** 赛道，
   以及面向工业界的 **Engineering Track**（后端／前端设计、IP、系统与软件），后者由独立的 Engineering Track
   委员会负责，不需要论文、也不出版。
   选对赛道是 DAC 特有、杠杆最高的决定——这在 ISCA/MICRO/HPCA 并不存在。
@@ -63,7 +63,7 @@ Manuscript Submissions 页（格式、规则、AI 政策、时间表、FAQ）、
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 十三个来源（含 URL 与访问日期）；经核实的 DAC 2027 事实（DAC 2026 作为历史）；访问方法说明；待核实清单；机器可读规则块。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 十三个来源（含 URL 与访问日期）；经核实的 DAC 2027 事实（DAC 2026 作为历史）；访问方法说明；官方页面未说明事项清单；机器可读规则块。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 官方 DAC/IEEE-CEDA/ACM-DL/Softconf 界面、EDA 基准套件与开源流程，以及作者侧核验步骤。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 四篇经存档核实的 DAC 论文（Chaff、ABC 重写、逻辑混淆安全性、DREAMPlace），横跨四个 EDA 子领域，附自查问题。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 一个虚构的"拥塞感知布线"研究，其摘要与引言按 DAC 的 QoR 弧线重写，前后对照。 |
@@ -140,7 +140,7 @@ DAC-Skills/
 1. **已核实的 DAC 2027 事实** —— 带有日期／篇幅，并可溯源到源图中的编号来源（如 6+1 篇幅、IEEE 模板、
    双盲评审、11 月论文截稿）。
 2. **转述事实** —— 仅经二手渲染读到并如实标注（如经搜索引擎快照读到的 DAC 2026 历史信息）。
-3. **核对时无法确证的条目** —— 显式标注 **待核实**（如 DAC 2027 完整 TPC 名单、最终版 IEEE 版权声明
+3. **官方页面未说明的条目** —— 在源图中写明并注明读取日期（如 DAC 2027 完整 TPC 名单、最终版 IEEE 版权声明
    措辞、2027 年是否另发 LBR 征稿）。
 
 若任何陈述以第 1 类口吻呈现第 2、3 类内容，应视为缺陷，并对照官方最新页面修正。

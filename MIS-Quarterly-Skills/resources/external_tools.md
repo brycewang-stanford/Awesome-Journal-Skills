@@ -5,7 +5,7 @@ preparing an information systems manuscript for **MIS Quarterly (MISQ)**. Becaus
 spans **four research traditions — behavioral, design science, economics, and
 organizational** — the toolkit is genre-aware: a design-science build-and-evaluate paper,
 a behavioral survey/experiment, and an economics-of-IS econometric study draw on very
-different stacks. Always verify licensing terms and the current MISQ Style Guide and
+different stacks. Always verify licensing terms and the current MISQ submission guidelines and
 research-transparency policy before relying on any resource.
 
 ## 1. Data Sources
@@ -58,16 +58,16 @@ research-transparency policy before relying on any resource.
 
 | Tool | Note |
 |------|------|
-| Zotero | Free; configure to **APA 7th edition** per the MISQ Style Guide |
+| Zotero | Free; configure to **APA 7th edition** per the MISQ submission guidelines |
 | EndNote / Mendeley | Broad style support; reconcile to APA 7th |
-| Overleaf / LaTeX | Optional; the portal accepts Word (.doc/.docx) — verify before using LaTeX |
+| Overleaf / LaTeX | Optional; MISQ provides both Word and LaTeX manuscript templates |
 | Grammarly | Language polish |
 
-The MISQ Style Guide is APA-7th-based; note the MISQ convention that **in-text citations lead with the cited information, not the author name** — check your reference manager's output against the current MISQ Style Guide.
+The MISQ submission guidelines use APA 7th; note the MISQ convention that **in-text citations lead with the cited information, not the author name** — check your reference manager's output against the current MISQ submission guidelines.
 
 ## 4. Submission & Process
 
-- **Submission portal:** ScholarOne Manuscripts (the only accepted method); upload a Word file. Verify the current MISQ submission link.
+- **Submission portal:** ScholarOne Manuscripts (the only accepted method); use the MISQ Word or LaTeX template. Verify the current MISQ submission link.
 - **Transparency commitment:** prepare genre-appropriate transparency materials (design/data/analysis plus procedures and/or code sufficient for replication) and upload the commitment at Step 2 (Miscellaneous).
 - **Replication & open science:** consider replication badges and the collaboration with AIS Transactions on Replication Research.
 - **Reciprocity:** by submitting you agree to review up to three papers/year if invited.
@@ -83,5 +83,4 @@ The MISQ Style Guide is APA-7th-based; note the MISQ convention that **in-text c
 
 Editorial team, submission links, category page limits, the abstract format, and the
 research-transparency policy change over time. Always confirm the current requirements on
-the official MISQ submission and instructions pages and the current MISQ Style Guide
-before submitting.
+the current official MISQ submission guidelines and policy pages before submitting.

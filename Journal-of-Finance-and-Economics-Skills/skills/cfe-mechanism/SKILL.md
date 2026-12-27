@@ -104,7 +104,7 @@ description: Use when designing or writing mechanism analyses for a Journal-of-F
 
 ## 《财经研究》操作性加固
 
-把本 skill 当作一次可验收的投稿前审查，而不是泛泛润色。先锁定核心问题、识别链条、机制证据和可执行的政策含义，再判断当前稿件是否真的满足《财经研究》的读者预期：中文财经学术审稿人会同时追问选题政策价值、识别可信度和本刊栏目适配。
+把本 skill 当作一次可验收的投稿前审查，而不是泛泛润色。先锁定核心问题、识别链条、机制证据和意义层的政策含义，再判断当前稿件是否真的满足《财经研究》的读者预期：中文财经学术审稿人会同时追问选题政策价值、识别可信度和本刊栏目适配。
 
 - **Mechanism pass**：Force every mechanism claim to name the mediator, timing, rival channel, and one diagnostic or falsification check.
 - **证据账本**：输出“主张-证据-风险”三列；每条建议必须指向正文段落、表图、附录或待补材料。

@@ -22,14 +22,14 @@ its data-sharing rule for the journal was not readable on 2026-12-27, so check i
 
 ## What to prepare
 
-1. **Data-availability statement.** State where data and code live (e.g., **ICPSR / NACJD**, OSF, Dryad) or why they cannot be shared. Use Wiley DAS templates and the live portal
+1. **Data-availability statement.** State where data and code live (e.g., **ICPSR / NACJD**, Dryad, Zenodo) or why they cannot be shared. Use Wiley DAS templates and the live portal
    wording; do not imply mandatory deposit where restricted data make that impossible.
 2. **Reproducibility package.** Data (or synthetic/derived substitutes), a **master script** that
    regenerates every table and figure, a **README** documenting provenance and construction, **seeds**
    for stochastic steps, and **pinned** software/package versions.
 3. **Preregistration (prospective work).** Lodge a pre-analysis plan (OSF Registries, AsPredicted) and
    mark **registered vs. exploratory** analyses. Wiley's compliance table says *Criminology* does **not**
-   accept preprints (no Taylor & Francis statement was readable), so separate preregistration from manuscript preprint posting.
+   accept preprints; Taylor & Francis allows them by default, but its rule for this journal could not be read (ask before posting). So separate preregistration from manuscript preprint posting.
 4. **Open-science badges (Wiley era; may not continue).** Wiley offers **Open Data**, **Open Materials**, and **Preregistered** badges
    via the Center for Open Science on participating journals; follow the live submission prompts.
 

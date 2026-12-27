@@ -8,9 +8,9 @@
 
 This demonstrates the **Science arc** drawn from this pack's own skills: lead with the broad **advance**,
 not the background (`sci-framing`); pass the **general-interest / significance** bar (`sci-fit`); hold the
-short **Research Article** format with a **claim-first** opening (`sci-writing`); and deliver the two artifacts
-*Science* requires — the **one-sentence summary** (≤ ~125 characters) and the **≤ ~125-word abstract**
-(`sci-abstract`).
+short **Research Article** format with a **claim-first** opening (`sci-writing`); and deliver the
+**≤ ~125-word abstract** *Science* requires, with an optional **one-sentence summary** (≤ ~125 characters)
+as a drafting aid (`sci-abstract`).
 
 **Illustrative paper (fictional):** *"A single ion channel sets the cold-tolerance limit of pond
 insects."* Fictional setting: a freshwater midge whose larvae survive sub-zero winters; a fictional
@@ -57,19 +57,19 @@ Methods in Supplementary Materials).
 ## After (Science arc — advance first, quantified, general significance)
 
 > **One-sentence summary:** A single ion channel sets the temperature at which freshwater insects freeze,
-> revealing one molecular switch behind cold limits. *(declarative; states the finding and its general
-> point; not the title; ~118 characters — within the ≤ ~125 cap.)*
+> revealing one molecular switch for cold limits. *(declarative; states the finding and its general
+> point; not the title; 125 characters — at the ≤ ~125 target.)*
 >
 > **Abstract.** Why some animals survive freezing winters while close relatives cannot is a basic open
 > question in physiology. We show that a single temperature-gated channel, *ColdGate*, sets the lethal
 > cold limit of midge larvae. Deleting *ColdGate* lowered the temperature larvae survived by 6.2°C
-> (95% CI 5.1–7.3; *n* = 40 larvae per genotype; *P* = 0.0007), and re-expressing it restored the limit.
+> (95% confidence interval, 5.1° to 7.3°C; *n* = 40 larvae per genotype; *P* = 0.0007), and re-expressing it restored the limit.
 > The channel opens sharply near each population's local winter minimum, so the same switch is tuned to
 > different climates. Because one tunable channel can move a survival threshold by several degrees, it
 > identifies a candidate target for predicting how cold-adapted species will track a warming world.
 > *(five moves — stake / question / approach + quantified result / mechanism / implication; one
-> quantified headline effect with CI, n, and exact P; ~112 words, within the ≤ ~125-word cap; no
-> subheadings, no citations.)*
+> quantified headline effect with CI, n, and exact P; ~110 words, within the 125-word cap; no
+> subheadings, no citations, no abbreviations.)*
 >
 > **Opening (Research Article; claim-first, ≈3 short paragraphs).**
 >

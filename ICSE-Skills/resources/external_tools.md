@@ -14,7 +14,7 @@ and this pack disagree, the live pages win.
 - ICSE 2028 Research Track call: https://conf.researchr.org/track/icse-2028/icse-2028-papers
 - ICSE 2028 organizing committee: https://conf.researchr.org/committee/icse-2028/icse-2028-organizing-committee
 - ICSE 2028 important dates (not yet populated on 2026-12-27): https://conf.researchr.org/dates/icse-2028
-- ICSE 2028 research-track HotCRP: "available soon" (待核实; the 2027 site was https://icse2027.hotcrp.com/)
+- ICSE 2028 research-track HotCRP: "available soon" (not yet created on 2026-12-27; the 2027 site was https://icse2027.hotcrp.com/)
 - ICSE 2027 site (previous edition): https://conf.researchr.org/home/icse-2027
 - ICSE 2027 Research Track call (history): https://conf.researchr.org/track/icse-2027/icse-2027-research-track
 - ICSE 2027 Open Science policies (latest published): https://conf.researchr.org/track/icse-2027/icse-2027-icse-2027-open-science-policies

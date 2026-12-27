@@ -30,7 +30,7 @@ description: Use when drafting or revising the 中文摘要 or 英文 abstract f
 
 ## 英文摘要
 
-英文摘要不是中文逐句翻译，结构调整为：
+官网要求把中文摘要译成英文：内容须与中文摘要一致，但不必逐字直译，建议结构为：
 
 1. **Background & question**（1–2 句，落到中国现实）
 2. **Data & method**（1 句）
@@ -38,7 +38,7 @@ description: Use when drafting or revising the 中文摘要 or 英文 abstract f
 4. **Mechanism / heterogeneity**（1–2 句）
 5. **Contribution**（1 句，置于摘要末尾，**避免** "this paper has important policy implications"）
 
-> 官网要求摘要译成英文，未规定英文长度；与中文摘要逐句对齐。
+> 官网要求摘要译成英文，未规定英文长度；要点与中文摘要一一对应。
 
 ## 自检清单
 
@@ -99,7 +99,7 @@ description: Use when drafting or revising the 中文摘要 or 英文 abstract f
 
 ## 《财经研究》操作性加固
 
-把本 skill 当作一次可验收的投稿前审查，而不是泛泛润色。先锁定核心问题、识别链条、机制证据和可执行的政策含义，再判断当前稿件是否真的满足《财经研究》的读者预期：中文财经学术审稿人会同时追问选题政策价值、识别可信度和本刊栏目适配。
+把本 skill 当作一次可验收的投稿前审查，而不是泛泛润色。先锁定核心问题、识别链条、机制证据和意义层的政策含义，再判断当前稿件是否真的满足《财经研究》的读者预期：中文财经学术审稿人会同时追问选题政策价值、识别可信度和本刊栏目适配。
 
 - **Abstract pass**：Compress to question, design/object, result, mechanism, and contribution; remove generic importance sentences that do not change target-venue fit.
 - **证据账本**：输出“主张-证据-风险”三列；每条建议必须指向正文段落、表图、附录或待补材料。

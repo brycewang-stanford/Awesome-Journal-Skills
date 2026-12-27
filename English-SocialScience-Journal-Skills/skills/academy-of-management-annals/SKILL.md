@@ -50,8 +50,9 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
   - Proposal: at most 5 pages, single-spaced, 12-point, 1-inch margins, excluding references, tables, and figures; four required headings (Focus of the review, Related reviews, Review scope and process, New insights).
   - Proposals are double-blind reviewed by the Associate Editors; the invited full paper is then read by the Associate Editor and Editor, not double-blind.
   - No submission fee; AI use is disclosed in the cover letter and the acknowledgements. Full manuscripts follow the AOM Style Guide (abstract of at most 200 words).
+- Look-alike site: the [Hijacked Journal Checker](https://docs.google.com/spreadsheets/d/1ak985WGOgGbJRJbZFanoktAN_UFeExpE/) lists `aomannals.com` as a hijacked version of this journal (read 2026-12-28). AOM accepts submissions only at https://mc.manuscriptcentral.com/aomannals.
 - For the full workflow install `academy-of-management-annals-skills`.
-- Not stated on the pages read: the length expected of an invited full review and the time allowed to write it. Confirm both with the editors.
+- Invited full review: the first draft is typically due 3 months after proposal acceptance, and there is no fixed page limit, though about 50 pages of text is typical ([timing](https://support.aom.org/hc/en-us/articles/360053627414-What-happens-if-my-proposal-is-accepted-What-is-the-process-for-submitting-a-full-manuscript), [length](https://support.aom.org/hc/en-us/articles/360053627474-What-are-the-formatting-guidelines-for-full-manuscripts-Is-there-a-page-limit-for-full-manuscripts); Annals FAQ, search renderings read 2026-12-28).
 - Re-check the proposal dates, the AOM Style Guide (AOM's own author-date style, not APA), and the AI-use policy.
 - If the live official instructions conflict with this skill, the official instructions win.
 

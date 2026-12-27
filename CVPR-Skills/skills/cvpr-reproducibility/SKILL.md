@@ -8,7 +8,7 @@ description: Use when hardening a CVPR paper's reproducibility story, covering t
 At CVPR, reproducibility failures rarely look like fraud; they look like a table nobody
 can match because one augmentation flag, one crop size, or one pretraining corpus went
 unstated. This skill hardens the paper against that fate, anchored in the CVPR
-machinery (2026 cycle checked 2026-07-08; CVPR 2027 re-checked 2026-11-24): the anonymous
+machinery (2026 cycle checked 2026-07-08; CVPR 2027 re-checked 2026-12-27): the anonymous
 supplement with code encouraged, the LLM Usage Statement (which must name AI help with
 code and experiments too), the 2026 Compute Reporting Form as a compute-disclosure
 template, and reviewers trained on a decade of un-reproducible state-of-the-art claims.
@@ -40,10 +40,10 @@ of reconstructing details in deadline week:
 ```yaml
 # recipe-ledger.yaml — one block per reported table row
 table3_row2:
-  backbone: vit-b16, pretrain: <corpus + checkpoint hash>
+  backbone: {name: vit-b16, pretrain: <corpus + checkpoint hash>}
   data: <dataset version + split file sha256>
   aug: [rrc-224, hflip, randaug-m9]
-  optim: adamw, lr: 1.0e-4, sched: cosine, epochs: 90, batch: 1024
+  optim: {name: adamw, lr: 1.0e-4, sched: cosine, epochs: 90, batch: 1024}
   seed: 3407          # and whether cudnn deterministic was set
   hardware: 8xA100-80G   # must agree with the paper's compute disclosure (CRF Sec. 1 in 2026)
   command: scripts/train.sh configs/table3_row2.yaml
@@ -115,7 +115,7 @@ validation-set protocol that predicts the server number.
   its mandatory sections, and award tie-ins.
 - Any reproducibility checklist added to the OpenReview form.
 - Supplement caps that constrain how much recipe/code detail ships at review time
-  (2026 and 2027 caps 待核实).
+  (the 2027 Author Guidelines state no cap).
 
 ## Output format
 

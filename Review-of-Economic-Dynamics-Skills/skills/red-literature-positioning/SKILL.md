@@ -24,7 +24,7 @@ RED's readers are the **SED community** working on dynamic models. Position the 
   quantitative finding, or a new empirical regularity that disciplines the model.
 - Use **author-year (Harvard-style)** citations throughout, consistent with RED's reference system.
 
-Because RED's scope is method-defined, the literature you cite should be **dynamic-model** literature.
+Because RED publishes contributions to dynamic economics, the literature you cite should be **dynamic-model** literature.
 A paper that mostly cites reduced-form empirical work without a dynamic-modeling anchor reads as a
 poor fit; tie empirical references back to what they discipline in the model.
 

@@ -45,7 +45,7 @@ PDR's constraints differ from a methods-forward demography or a development-econ
 | Transparency          | **Data availability statement** + persistent IDs; ORCID; reproducible code                 | PDR hosts no repository — you deposit in a FAIR one                  |
 
 Volatile specifics (current editors, exact abstract/length caps, portal link, fee/Online Open options,
-policy wording) change — items not directly confirmed are marked **待核实** in
+policy wording) change; the source, read date and access route of each are in
 [`resources/official-source-map.md`](resources/official-source-map.md). **Verify on the official journal
 page.**
 
@@ -142,7 +142,7 @@ contribution is the framework, not a new estimate.
 ### Resources
 
 - [`resources/external_tools.md`](resources/external_tools.md) — population + development data sources (HMD / HFD / WPP / IPUMS / DHS / WDI) + R / Stata / Python packages (life tables, decomposition, survival, APC, projections)
-- [`resources/official-source-map.md`](resources/official-source-map.md) — official Wiley / Population Council URLs behind every fact, with 待核实 markers on unverified items
+- [`resources/official-source-map.md`](resources/official-source-map.md) — official Wiley / Population Council URLs behind every fact, with read dates and access routes
 - [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) — a fictional PDR-style introduction (before → after)
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) — real, web-verified PDR papers by topic × contribution, with a sibling-journal guard
 - [`resources/code/`](resources/code/) — reproducible Stata + Python causal-inference skeleton (vendored, venue-neutral)
@@ -153,7 +153,7 @@ contribution is the framework, not a new estimate.
 
 - It does not write a submittable manuscript for you
 - It does not simulate any specific editor's or reviewer's taste
-- It does not assert volatile metadata (current editors, exact caps, portal link, fee/Online Open options, policy wording) — verify on the official page; unverified items are marked 待核实
+- It does not assert volatile metadata (current editors, exact caps, portal link, fee/Online Open options, policy wording) — verify on the official page; the source map gives each item's read date
 - It does not decide whether your question is of broad population-and-development interest — that is the researcher's call
 - It does not assume a Wiley APC applies — under the standard model PDR has no author fees
 

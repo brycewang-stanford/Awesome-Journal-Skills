@@ -13,8 +13,8 @@
 >
 > **Use principle (zero hallucination):** this file gives **positioning and structure only**. It does not
 > reproduce or invent holdings, arguments, or quotations — read the original before citing anything. For
-> HLR-specific process, the Bluebook role, and the do-not-misattribute list, see
-> [`../official-source-map.md`](../official-source-map.md).
+> HLR-specific process, and the Bluebook role, see
+> [`../official-source-map.md`](../official-source-map.md); the do-not-misattribute list is at the end of this file.
 
 ---
 
@@ -80,24 +80,27 @@ the row closest to your **field × type**, then study how it (1) states a contes
 
 ## Omitted for lack of HLR verification (do NOT attribute to HLR without re-checking)
 
-To keep the list zero-hallucination, the following plausible candidates were **excluded** because they
-were placed in a *sibling* journal, not HLR. They are listed only as guardrails:
+To keep the list zero-hallucination, the following candidates are kept out of the main list. Some were
+placed in a *sibling* journal, not HLR; three (Hart, Holmes, Fuller) are HLR pieces whose citations were
+confirmed later. They are listed only as guardrails:
 
 - **Warren & Brandeis, "The Right to Privacy" — the 1890 piece *is* HLR (listed above).** Do not confuse it
   with Brandeis's later judicial writing or with William Prosser's **"Privacy," 48 Cal. L. Rev. 383 (1960)**,
   which appeared in the **California Law Review**, not HLR.
 - **Hart, "The Power of Congress to Limit the Jurisdiction of Federal Courts: An Exercise in Dialectic" (1953)**
-  — verify carefully; commonly cited HLR jurisdiction scholarship exists, but confirm volume/page before
-  attributing any specific Hart piece to HLR rather than to a Hart-Wechsler casebook or another venue. 待核实.
-- **"The Path of the Law" (Holmes, 1897)** — appeared in the **Harvard Law Review** *as a published address*
-  in some reprints, but is frequently cited from collected works; confirm the HLR citation (10 Harv. L. Rev.
-  457) before relying on it, and do not conflate the address with later anthology reprints. 待核实.
+  — appeared in the **Harvard Law Review**: 66 Harv. L. Rev. 1362 (June 1953), per the
+  [JSTOR DOI record](https://doi.org/10.2307/1336866) (checked 2026-12-28).
+  Do not attribute other Hart pieces to HLR without the same check.
+- **"The Path of the Law" (Holmes, 1897)** — appeared in the **Harvard Law Review**: 10 Harv. L. Rev. 457
+  (25 March 1897), per the [JSTOR DOI record](https://doi.org/10.2307/1322028) (checked
+  2026-12-28). It is a published address; do not conflate it with later anthology reprints.
 - **Bork, "Neutral Principles and Some First Amendment Problems" (1971)** — verified to be in the **Indiana
   Law Journal** 47(1):1, **not HLR** — a common confusion with Wechsler's HLR "Neutral Principles" piece
   listed above. Do not conflate the two.
-- **"The Forms and Limits of Adjudication" (Fuller)** — appeared in **Harvard Law Review** (92 Harv. L.
-  Rev. 353, 1978) as a posthumously published piece; verify the exact citation before relying on it. 待核实.
+- **"The Forms and Limits of Adjudication" (Fuller)** — appeared in **Harvard Law Review**, 92 Harv. L.
+  Rev. 353 (December 1978), as a posthumously published piece, per the
+  [JSTOR DOI record](https://doi.org/10.2307/1340368) (checked 2026-12-28).
 
 Before adding any new piece to this library, confirm it on `harvardlawreview.org` or JSTOR with
 volume/issue/page, cross-check a second source, and update the access-date header. When in doubt, omit.
-Never assert a current HLR editor's name — the masthead turns over annually (see `../official-source-map.md`).
+Never name a current HLR editor without a check date — the masthead turns over annually (see `../official-source-map.md`).

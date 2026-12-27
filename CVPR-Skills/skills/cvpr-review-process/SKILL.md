@@ -7,7 +7,7 @@ description: Use when reasoning about how CVPR review actually works at 16,000-s
 
 Use this to model what happens to a CVPR paper between upload and decision, and where
 author leverage exists. Mechanisms and dates are the CVPR 2027 cycle as re-verified
-2026-11-24 (2026 values marked as history); scale numbers come from official CVPR 2026
+2026-12-27 (2026 values marked as history); scale numbers come from official CVPR 2026
 program announcements.
 
 ## The machine, by the numbers
@@ -31,7 +31,7 @@ area chairs. Two consequences follow for authors:
 | Profile/enrollment + paper registration | Nov 10, 2026 (Nov 6, 2025) | Fix profiles, finalize author list |
 | Paper deadline | Nov 16, 2026 (Nov 13, 2025) | Submit; after this, nothing |
 | Supplement deadline | Nov 23, 2026 (Nov 20, 2025) | Upload depth material |
-| Reviewing | Dec 14, 2026 – Jan 8, 2027 (to Jan 12, 2026) | Serve your own reviewer duties well |
+| Reviewing | Dec 14, 2026 – Jan 10, 2027 (to Jan 12, 2026) | Serve your own reviewer duties well |
 | Reviews released | Jan 25, 2027 (Jan 22, 2026) | Read cold, then triage |
 | Rebuttal | Jan 25 – Feb 1, 2027 (→ Jan 29, 2026) | One page (see `cvpr-author-response`) |
 | Reviewer–AC discussion | Jan 25 – Feb 5, 2027; AC triplets Feb 11–19 | Nothing — your rebuttal speaks |
@@ -71,7 +71,8 @@ teeth that surprised people in recent cycles:
 
 ## What a CVPR review contains
 
-The review form's exact fields shift by cycle (待核实 each year), but the durable
+The review form's exact fields shift by cycle (the 2027 Reviewer Guidelines ask for a
+list of strengths and weaknesses and do not reproduce the form; recheck each cycle), but the durable
 skeleton a CVPR review argues through is: summary of the paper in the reviewer's own
 words (misreadings here predict everything downstream), claimed strengths, weaknesses
 with the score-driving one usually listed first, and a recommendation with confidence.

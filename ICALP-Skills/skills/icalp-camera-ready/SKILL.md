@@ -10,15 +10,17 @@ Informatics, Schloss Dagstuhl) production, so it has requirements a generic "fin
 misses: the **`lipics-v2021` document class is mandatory**, the paper must be **de-anonymized**, and
 LIPIcs metadata (author ORCIDs, ACM CCS classification, keywords, funding) must be complete for the
 open-access record. Confirm the exact deadline and the current LIPIcs author instructions before
-starting (camera-ready date **待核实** per cycle).
+starting: the ICALP 2027 calls give no camera-ready date (read 2026-12-27; ICALP 2026's was 11 May
+2026), so recheck each cycle.
 
 ## Convert to LIPIcs
 
 - Compile in the **`lipics-v2021`** class from the official LIPIcs bundle. If you drafted in a
   different class, port early — the LIPIcs style constrains title/author blocks, theorem environments,
   and the bibliography, and last-minute conversion breaks cross-references.
-- Respect the LIPIcs page policy for the proceedings version (the style targets a compact page count;
-  the **full version stays on arXiv/ECCC** and is cited, not inlined).
+- The ICALP 2027 calls state **no page limit for the proceedings version** (read 2026-12-27), only that
+  accepted papers must comply with the LIPIcs style. Follow the page allowance in the acceptance
+  instructions; if one applies, the **full version stays on arXiv/ECCC** and is cited, not inlined.
 - Do not modify the class's margins, fonts, or spacing — Dagstuhl production will bounce a tampered
   style.
 

@@ -43,7 +43,7 @@ JOM houses some of the field's leading **research-methods** scholars and runs me
 
 ## Robustness the JOM audience expects
 
-Because JOM reviewers are methods-literate, anticipate the standard robustness asks rather than waiting for them: report the focal result under alternative specifications (with/without controls, alternative operationalizations), show it is not driven by influential cases, and — for archival work — report the endogeneity-corrected estimate alongside the naive one so the reader sees how much the correction moves the coefficient. Park the full robustness battery in the online supplement and summarize it in a sentence in the main text; the 50-page limit makes the supplement essential, not optional.
+Because JOM reviewers are methods-literate, anticipate the standard robustness asks rather than waiting for them: report the focal result under alternative specifications (with/without controls, alternative operationalizations), show it is not driven by influential cases, and — for archival work — report the endogeneity-corrected estimate alongside the naive one so the reader sees how much the correction moves the coefficient. Keep the decisive checks inside the 50 pages and summarize the rest in a sentence: a first submission may not include an online supplement, so hold the full battery ready for a revision.
 
 ## Worked vignette (illustrative)
 
@@ -63,7 +63,7 @@ Run the battery, don't just enumerate it. Full map:
   exact `suggest_function` for each.
 - **Exhibits:** `etable` / `did_summary_to_latex` from the handle — no retyped numbers.
 
-Keep the decisive checks in the body and the exhaustive battery in the appendix. See the
+Keep the decisive checks in the body and the exhaustive battery ready for a revision (printed appendices count toward the 50 pages; no online supplement at first submission). See the
 executed chain in the [JF execution walkthrough](../../../Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md).
 ## Checklist
 

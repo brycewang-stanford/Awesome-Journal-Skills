@@ -10,8 +10,7 @@ SIGMOD/VLDB/ICDE），以及 PODS 与其姊妹理论会议 ICDT 之间的取舍�
 
 官方信息核对于 **2026-12-27**，直接读取官方页面：PODS 2026（班加罗尔）、PODS 2027（亨廷顿海滩）与
 **PODS 2028（首尔）** 的征稿、重要日期与委员会页面，PODS 的 EasyChair 页面，以及 sigmod.org 的 PODS
-页面。ACM 数字图书馆的 PACMMOD 页面拒绝自动抓取，最近一次读取为 2026-07-09；完整的溯源链（含所有仍标注
-待核实 的条目）见 [`resources/official-source-map.md`](resources/official-source-map.md)。
+页面。ACM 数字图书馆的 PACMMOD 页面拒绝自动抓取，最近一次读取为 2026-07-09；完整的溯源链（含需复查的条目）见 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 > 命名混淆提醒：**PODC** 是 ACM *分布式*计算原理研讨会（Principles of *Distributed* Computing），
 > 与本会不同；**ICDT** 是 EDBT/ICDT 联盟中 PODS 的姊妹数据库理论会议。本技能包中的事实均不来自对
@@ -60,7 +59,7 @@ SIGMOD/VLDB/ICDE），以及 PODS 与其姊妹理论会议 ICDT 之间的取舍�
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 十八个来源含 URL 与访问日期；已核实的 2026–2028 事实；访问方式说明；显式的 待核实 清单；机器可读规则块。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 二十个来源含 URL 与访问日期；已核实的 2026–2028 事实；访问方式说明；复查清单；机器可读规则块。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 官方在线入口与网关被封时的交叉核对来源，及作者侧核验流程。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 五篇经检索核实、覆盖五种贡献形态的 PODS 论文（Test-of-Time 与最佳论文得主），附自查问题。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 一篇虚构“二分定理”论文的摘要与引言，按 PODS 结构改写的 before → after。 |
@@ -104,8 +103,8 @@ claude plugin install pods-skills
 
 1. **已核实的事实**——带日期/页数并溯源到源图中的编号来源（如两周期日程、15 页 acmsmall 预算、作者
    篇数上限）。
-2. **核验时不可确认者**——显式标注 待核实（如首个采用双盲的 PODS 届次、PODS 2028 程序委员会名单、
-   PODS 2028 论文的开放获取费用）。
+2. **官方尚未公布者**——在源图中列为复查项（PODS 2028 程序委员会名单、PODS 2028 论文的开放获取
+   费用，截至 2026-12-27 均未公布）。
 
 SIGMOD 研究轨的规则（轮次、决定类别、一年禁投期）不是 PODS 的规则。若本包任何陈述将其写成 PODS
 规则，应视为缺陷，并对照最新 PODS 征稿修正。

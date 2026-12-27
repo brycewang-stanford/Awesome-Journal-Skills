@@ -11,7 +11,7 @@ This demonstrates the **JPE introduction arc** from `jpe-literature-positioning`
 **JPE voice** from `jpe-writing-style`: **spare, economics-first, unhedged where the evidence warrants,
 the mechanism stated in words before any method**. It also applies the `jpe-topic-selection` fit test —
 a mechanism-driven question with an explicit theoretical prediction and a portable lesson, not an
-atheoretical correlation — and JPE's hard house convention: **Chicago author-date citations**, never
+atheoretical correlation — and JPE's house convention: **Chicago author-date citations**, never
 numbered.
 
 **Illustrative paper (fictional):** *"Licenses as Entry Costs: How Occupational Permits Raise Prices by
@@ -43,8 +43,8 @@ requirements for a service trade at different times.
   increase") — the exact softening `jpe-writing-style` says to cut.
 - **Throat-clearing** ("It is important to note that...", "In this paper, we will...") that the style
   skill names explicitly.
-- **Wrong citation house style:** a numbered `[1]` reference. JPE is **Chicago author-date** — a hard
-  University of Chicago Press convention and a frequent mis-template flag.
+- **Wrong citation house style:** a numbered `[1]` reference. JPE's published articles use
+  **Chicago author-date**.
 - **No portable lesson and no contribution**; an over-signposted seven-section roadmap doing the
   argument's job.
 

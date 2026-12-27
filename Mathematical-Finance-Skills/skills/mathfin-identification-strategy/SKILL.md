@@ -8,7 +8,7 @@ description: Use when the mathematical core of a Mathematical Finance (Wiley) ma
 ## Note on framing
 
 *Mathematical Finance* is a **theory-first** journal: papers are evaluated on **methodological
-novelty and rigor**, not empirical causal identification. The "identification" that matters
+novelty and contribution to financial modelling**, in a mathematically rigorous style, not empirical causal identification. The "identification" that matters
 here is **mathematical identification** — pinning down the right assumptions, the precise
 theorem, and a complete proof. This skill therefore covers assumptions, results, proof
 exposition, and generality. (Empirical causal design is out of scope for this venue.)
@@ -20,14 +20,14 @@ exposition, and generality. (Empirical causal design is out of scope for this ve
 - A proof has a gap, an unstated measurability/integrability condition, or a circular step
 - You are unsure your generality is the right level for the contribution
 
-## The rigor bar (the journal requires self-contained full proofs)
+## The rigor bar (this pack's bar; the journal asks for a "mathematically rigorous style")
 
 1. **State assumptions precisely.** Probability space, filtration and its conditions (usual
    conditions?), integrability ($L^p$, square-integrability), regularity, market structure
    (complete/incomplete), admissibility of strategies. Number them (A1, A2, ...) and reuse them.
 2. **State the theorem cleanly.** Hypotheses → conclusion, with the object's existence,
    uniqueness, and characterization separated. Avoid burying conditions in prose.
-3. **Make the proof self-contained.** Full proofs of all formal results are required; cite
+3. **Make the proof self-contained.** Prove all formal results in full; cite
    external theorems with exact hypotheses and check they apply (e.g., that a martingale is
    genuinely a martingale, not just a local one).
 4. **Get the generality right.** Too narrow → looks like a special case (see

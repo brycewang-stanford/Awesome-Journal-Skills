@@ -30,7 +30,7 @@
 | 全国/试点碳市场公开行情 | 碳价预测研究 |
 | Python `statsmodels` / `arch` | ARIMA、GARCH 族经典基准 |
 | `sklearn` / `pytorch` / `xgboost` | 机器学习学习器；调参协议须随稿报告 |
-| `PyEMD` / `vmdpy` | EMD/VMD 分解——"分解-预测-集成"是本刊预测栏目高频形态，改进环节要可命名 |
+| `PyEMD` / `vmdpy` | EMD/VMD 分解——"分解-预测-集成"是预测类稿件的常见形态，改进环节要可命名 |
 
 预测检验：Diebold-Mariano 检验、Model Confidence Set（R `MCS` 包 / Python `arch`）。
 

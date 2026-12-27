@@ -58,8 +58,8 @@ and current access terms before use, and check any FCR-specific policy in
   LSD and units** on every exhibit
 
 ## 5. Writing & references
-- Reference managers: Zotero, Mendeley, BibTeX/BibLaTeX, EndNote — use the **Elsevier / FCR reference
-  style** (Elsevier numbered or name–year as specified); keep one consistent style
+- Reference managers: Zotero, Mendeley, BibTeX/BibLaTeX, EndNote — any **consistent** reference
+  style is accepted at submission; the journal's author–year style is applied after acceptance
 - Typesetting: LaTeX (Elsevier `elsarticle` class) or Word; prepare **highlights** (3–5 bullets,
   ≤ 85 characters each) and an **abstract ≤ 400 words**
 - Reporting: SI units; full agronomic detail (cultivar, soil, weather, management, plot size,

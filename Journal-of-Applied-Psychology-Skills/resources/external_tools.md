@@ -14,19 +14,19 @@ Tools below support those norms. Verify any journal-specific policy in
 | **OSF Registries** (osf.io) | Preregister hypotheses, design, measures, and analysis plan; mint a DOI |
 | **AsPredicted** | Lightweight preregistration (9 questions) for experiments |
 | Secondary-data / archival preregistration templates | For confirmatory analyses on existing organizational data |
-| **Registered Reports** templates | If/where JAP offers the route — confirm on the official page (待核实) |
+| **Registered Reports** templates | No official page read says JAP offers the route (待核实) |
 
 ## 2. Open data, materials & persistent identifiers
 | Repository | Use |
 |------------|-----|
-| **OSF** (osf.io) | Data, materials, scales, manipulations, code, codebooks; component DOIs |
+| **OSF projects** (osf.io) | Existing projects only: no new OSF projects since 2026-11-16, and all become read-only after 2027-02-19 (https://www.cos.io/osf-changes, read 2026-12-28) |
 | **ICPSR** | Archived social-science / organizational datasets with DOIs and access controls |
 | **Harvard Dataverse** | Archived datasets with DOIs |
 | **figshare / Zenodo** | General-purpose data/material archiving with DOIs |
 | **GitHub + Zenodo release** | Versioned analysis code with a citable DOI |
 
-> JAP expects **persistent identifiers (DOIs)** for shared data/materials/code, a **data-availability
-> statement**, and a **prior-use disclosure** when datasets are reused across papers. Prepare early.
+> JAP requires a **"Transparency and openness"** subsection saying whether data/materials/code are posted and
+> a **data transparency appendix** on other uses of the data. **DOIs** are advisable. Prepare early.
 
 ## 3. Measurement, construct validity & CMV
 - **CFA / measurement invariance**: `lavaan` (R), **Mplus**, `semTools` (R, invariance helpers)
@@ -59,7 +59,7 @@ Tools below support those norms. Verify any journal-specific policy in
 - **APA Publication Manual, 7th edition** — required style
 - `papaja`, Zotero/BibTeX with an APA 7th CSL style, EndNote
 - Report effect sizes and CIs, exact p-values, and SEM fit indices; format Table 1 with reliabilities
-- **Mask the manuscript** for anonymized review (no author-identifying information; separate title page)
+- **Mask the manuscript** for anonymized review (no author-identifying information; names go in the cover letter)
 
 ## 7. Process & portal
 | Item | Note |
@@ -78,5 +78,5 @@ Tools below support those norms. Verify any journal-specific policy in
 2. **Theory is the first gate** — a rigorous but atheoretical paper is the venue's most common reject.
 3. **Design against CMV and model the nesting** before data; a post hoc Harman's test is not enough.
 4. **Report measurement before structure** — CFA fit and reliabilities precede the structural model.
-5. **Open science is held to TOP** — deposit data/materials/code with DOIs and write the
-   data-availability statement before submission; disclose any dataset reuse.
+5. **Open science is held to TOP** — write the "Transparency and openness"
+   subsection before submission, deposit with DOIs where possible, and disclose any dataset reuse.

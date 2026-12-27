@@ -22,7 +22,8 @@ cycle fits this paper now?"** Two EDBT-specific pulls tilt the answer:
   ready paper rarely waits long; if SIGMOD/ICDE/PVLDB's next window is months out, the near EDBT
   cycle can be the rational choice for a finished contribution.
 - **Open access matters to some authors and funders.** OpenProceedings' CC-BY-NC-ND, author-retained
-  copyright model is a genuine reason to prefer EDBT over the paywalled ACM/IEEE DLs.
+  copyright model is a genuine reason to prefer EDBT over IEEE Xplore venues. ACM venues are open
+  access since 2026 but may charge an APC.
 
 ## Sibling-venue routing table
 
@@ -89,7 +90,7 @@ sending a theory paper to EDBT (or an unbuilt systems idea to ICDT):
 [Claim type] system / scalable algorithm / experiments-&-analysis / applied experience / vision / theory
 [Theory check] is the heart a theorem? -> route to ICDT
 [EDBT vs US flagship] all fit? -> choose by open-access preference, cycle proximity, community pull
-[Shape] Regular / Experiments-&-Analysis / Vision, matched to the contribution
+[Shape] Regular / short / Experiments-&-Analysis / Vision, matched to the contribution
 [Verdict] EDBT (which shape, which cycle) / sibling venue / journal, with a one-line reason
 ```
 

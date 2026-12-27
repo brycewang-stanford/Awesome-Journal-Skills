@@ -59,7 +59,7 @@ A hypothetical JPART field experiment tests whether a goal-clarity intervention 
 performance among **real caseworkers**. The pre-registered ITT is **+0.18 SD (95% CI 0.06 to 0.30)**,
 randomization-inference *p* = 0.006. An exploratory split by tenure shows **+0.41 SD** for new hires,
 but it was *not* pre-registered and the interaction *p* = 0.03 before correction; after a Bonferroni
-adjustment across five exploratory subgroups it crosses 0.20. The disciplined write-up reports the
+adjustment across five exploratory subgroups it becomes 0.15. The disciplined write-up reports the
 confirmatory +0.18 SD effect with its interval and substantive meaning, flags the +0.41 figure as
 **exploratory and not multiplicity-robust**, and frames it as a hypothesis for future work. (All
 numbers illustrative.)

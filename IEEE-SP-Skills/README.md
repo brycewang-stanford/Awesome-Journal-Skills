@@ -14,8 +14,8 @@ Official basis first checked on 2026-07-08 and **re-verified 2026-11-24** by
 direct fetch of the S&P 2027 Call for Papers, both per-cycle deadline pages,
 the S&P 2027 home/organizer page and Call for Artifacts, and the S&P 2026 CFP.
 Both S&P 2027 cycles have now closed (papers were due June 11 and November 17,
-2026, AoE); S&P 2028 has no published call yet. The full trail, including what
-the 2026-11-24 re-read corrected and everything still marked 待核实, is in
+2026, AoE); S&P 2028 has no published call yet (checked again 2026-12-27). The full
+trail, including past corrections and the items to recheck each cycle, is in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## What makes IEEE S&P different from its siblings
@@ -43,7 +43,7 @@ USENIX Security, CCS, or NDSS, let alone from ML or systems venues:
   starts a one-year embargo from the original submission date, and a paper
   with a very similar intellectual contribution counts as a resubmission.
 - **Ethics is structural, not decorative.** An Ethics Considerations field at
-  registration, a Research Ethics Committee that can reject on ethical
+  registration, a Research Ethics Committee that can recommend rejection on ethical
   grounds, the **Menlo Report** as the named baseline, IRB disclosure, and
   harm mitigation for any PII.
 - **13 + ≤5 pages in the IEEE compsoc template**, 18 total, with reviewers
@@ -74,7 +74,7 @@ USENIX Security, CCS, or NDSS, let alone from ML or systems venues:
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Thirteen official sources with URLs and access dates; verified cycle facts; the explicit 待核实 list. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Eighteen official sources with URLs and access dates; verified cycle facts; the list of items to recheck each cycle. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces plus author-side verification passes for registration week, the format gate, anonymity, ethics, and post-acceptance. |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Five metadata-verified S&P papers across attack and SoK lanes, with self-check questions and an anti-misattribution guide. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional serverless side-channel abstract and introduction rebuilt to survive the first-round, no-rebuttal read, before → after. |
@@ -96,7 +96,7 @@ instruction file whose frontmatter `description` tells an agent when to
 trigger it. Typical invocations:
 
 - "Is this a real S&P paper or should it go to USENIX Security?" → `ieeesp-topic-selection`
-- "Which S&P 2027 cycle can I realistically hit?" → `ieeesp-workflow`
+- "Which S&P cycle can I realistically hit?" → `ieeesp-workflow`
 - "Audit my draft against the S&P submission rules" → `ieeesp-submission`
 - "Reviews are in and I have five days — plan the rebuttal" → `ieeesp-author-response`
 - "We were assigned an interactive rebuttal — what can we add?" → `ieeesp-review-process` + `ieeesp-author-response`
@@ -151,12 +151,9 @@ keep them distinguishable:
 1. **Verified cycle facts** — carry dates/caps and trace to a numbered source
    in the source map (e.g., the 13-page body limit, the November 17, 2026
    Cycle 2 paper deadline, the Accept/Reject decision set).
-2. **Reported facts** — found only in secondary sources and labeled as such
-   (e.g., S&P 2025 submission/acceptance counts from institutional award
-   announcements).
+2. **Reported facts** — found only in secondary sources and labeled as such.
 3. **Unverifiable-at-check-time items** — explicitly marked 待核实 and phrased
-   as questions to resolve, never as facts (e.g., the S&P 2028 call and cycle
-   dates, possible Cycle 2 date shifts).
+   as questions to resolve, never as facts. None is open as of 2026-12-27.
 
 If you find any statement in the skills that presents class 2 or 3 material as
 class 1, treat it as a bug and fix it against the live official pages.
@@ -169,9 +166,9 @@ class 1, treat it as a bug and fix it against the live official pages.
 - S&P 2027 deadlines are **23:59:59 AoE**; the HotCRP pages show the same
   instant in US Eastern time (7:59:59 AM EDT the next morning) — do not read
   that display as a different deadline.
-- Items that could not be verified live on 2026-11-24 are marked 待核实 in the
-  source map — notably everything about S&P 2028 and whether the Cycle 2
-  timetable shifts. Do not state these as facts until confirmed.
+- As of 2026-12-27 nothing about S&P 2028 is published, and the Cycle 2 timetable
+  is unchanged but may still shift. Recheck both; do not state dates for S&P 2028
+  until its call appears.
 - PC chairs and the REC rotate per edition and policy is re-set annually;
   treat editor-style continuity assumptions (carried over from journal packs)
   as errors here.

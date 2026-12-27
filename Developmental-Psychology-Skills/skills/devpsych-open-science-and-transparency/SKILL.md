@@ -21,13 +21,14 @@ justified, documented constraint, not silent opacity. Build this early, not at a
 ## What TOP-style transparency asks (verify current wording on the official page)
 
 1. **Data and materials availability.** Make data, analysis scripts, and materials available where
-   ethically possible, with a **data-availability statement**; constraints (consent scope, minors'
+   ethically possible, and state this in a Method subsection titled **"Transparency and Openness"** (the
+   data-availability statement goes there); constraints (consent scope, minors'
    confidentiality, IRB limits) must be **stated and justified**, with an access path where feasible.
-2. **Persistent identifiers (DOIs).** Use repositories that mint DOIs (OSF, ICPSR, Databrary, Dataverse,
+2. **Trusted repository.** The journal asks whether materials are in a trusted repository; prefer repositories that mint DOIs (ICPSR, Databrary, Dataverse,
    Zenodo) — not transient personal links. **Databrary** is purpose-built for sharing developmental video
    and identifiable data under permission.
-3. **Preregistration.** Preregister confirmatory developmental hypotheses and the analysis plan; report
-   the status honestly and keep confirmatory/exploratory consistent end to end (JARS).
+3. **Preregistration.** The article must state whether any work was preregistered. Preregistering
+   confirmatory hypotheses and the analysis plan is good practice; report the status honestly and keep confirmatory/exploratory consistent end to end (JARS).
 4. **Sample-size justification.** Provide an explicit basis for N (power for the change parameter,
    precision, or a decision rule) — required reporting, not a nicety (see `devpsych-study-design`).
 5. **JARS disclosure.** All exclusions, conditions, measures, and how sample size was determined.
@@ -57,11 +58,11 @@ For the three-wave effortful-control package; confirm current required wording o
 
 ```
 Data availability: De-identified trial-level data and analysis scripts for
-  all three waves are openly available at OSF (DOI 10.XXXX/osf.io/abcde),
+  all three waves are openly available at Harvard Dataverse (DOI 10.XXXX/DVN/abcde),
   with a codebook. Identifiable observational video is shared under
   permission via Databrary (DOI 10.XXXX/...), consistent with consent and IRB.
 Materials: Task scripts and the effortful-control coding manual are deposited
-  (DOI 10.XXXX/osf.io/fghij).
+  (DOI 10.XXXX/DVN/fghij).
 Preregistration: Hypotheses, the invariance-test plan, and the growth model
   were preregistered before wave-3 analysis (osf.io/pqrst).
 Constraints: Raw video cannot be openly posted (identifiability, minors);
@@ -94,7 +95,7 @@ Constraints: Raw video cannot be openly posted (identifiability, minors);
   no justification
 - Personal/transient links instead of DOIs / restricted archives
 - Omitting the sample-size justification
-- Identifying author info in OSF/Databrary links during masked review
+- Identifying author info in repository links (Databrary always shows the owners) during masked review
 
 ## Output format
 
@@ -111,5 +112,5 @@ Constraints: Raw video cannot be openly posted (identifiability, minors);
 
 ## Supplementary resources
 
-- [`../../resources/external_tools.md`](../../resources/external_tools.md) — OSF, ICPSR, Databrary, Dataverse, Zenodo, preregistration templates
+- [`../../resources/external_tools.md`](../../resources/external_tools.md) — ICPSR, Databrary, Dataverse, Zenodo, preregistration (OSF Registries) and templates
 - [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — TOP guidelines, data policy, and JARS

@@ -13,7 +13,7 @@ description: Use when designing or writing heterogeneity analysis for a Journal-
 
 ## 切分维度优先级
 
-按《财经研究》读者期待度排序（综合财经语境）：
+本包建议的优先顺序（经验排序，综合财经语境）：
 
 1. **制度环境 / 市场化程度** —— 王小鲁《中国分省份市场化指数》、各地法治 / 营商环境指数
 2. **企业产权 / 公司治理** —— 国企 / 民企 / 外资、股权集中度、董事会独立性
@@ -91,7 +91,7 @@ description: Use when designing or writing heterogeneity analysis for a Journal-
 
 ## 《财经研究》操作性加固
 
-把本 skill 当作一次可验收的投稿前审查，而不是泛泛润色。先锁定核心问题、识别链条、机制证据和可执行的政策含义，再判断当前稿件是否真的满足《财经研究》的读者预期：中文财经学术审稿人会同时追问选题政策价值、识别可信度和本刊栏目适配。
+把本 skill 当作一次可验收的投稿前审查，而不是泛泛润色。先锁定核心问题、识别链条、机制证据和意义层的政策含义，再判断当前稿件是否真的满足《财经研究》的读者预期：中文财经学术审稿人会同时追问选题政策价值、识别可信度和本刊栏目适配。
 
 - **Heterogeneity pass**：Pre-specify the subgroup logic, baseline distribution, multiple-testing discipline, and mechanism link; drop fishing expeditions from the main claim.
 - **证据账本**：输出“主张-证据-风险”三列；每条建议必须指向正文段落、表图、附录或待补材料。

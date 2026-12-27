@@ -44,8 +44,8 @@ debate and shows precisely what it changes.
 ## Desk-reject and early-rejection patterns at ESR
 
 ESR editors screen for comparative/theoretical fit before sending a paper out; as ECSR's flagship they
-decline work that reads as a national note no matter how clean. These positioning failures most often
-draw an early decline.
+decline work that reads as a national note no matter how clean. ESR publishes no desk-reject
+criteria, so read these positioning failures as risks, not rules.
 
 | Pattern | Why it stalls at ESR | The positioning fix |
 |---------|----------------------|----------------------|
@@ -90,7 +90,7 @@ The same data go from a national gap description to a contribution the comparati
 ## Anti-patterns
 
 - A "literature dump" with no organizing debate
-- Engaging only one national literature (a common ESR rejection reason)
+- Engaging only one national literature (reads as a local paper)
 - Strawmanning prior work or hiding the closest comparative estimate
 - Self-citation worded so it breaks anonymity (ESR allows self-citation, not self-identification — see `eursr-submission`)
 - "First to study" claims for an incremental, single-country contribution

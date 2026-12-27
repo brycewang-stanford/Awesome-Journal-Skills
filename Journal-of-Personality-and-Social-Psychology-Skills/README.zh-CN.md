@@ -34,11 +34,11 @@ JPSP 的约束与短报告刊截然不同：
 | 格式 | **长文、多研究** 的理论论文 | 单个小研究通常不合适；要构建组合 |
 | 评审模式 | **masked** 评审（双向） | 稿件须匿名化 |
 | 摘要 | **≤ 250 词**，其后最多 5 个关键词；ASC 另需摘要后 ≤ 200 词局限性陈述 | 比很多刊的 150 词上限更长 |
-| 分 section 篇幅 | ASC 引言+讨论 **≤ 3,500 词**；IRGP **≤ 5,000 词且正文 ≤ 5 个研究**；PPID "尽量精炼" | 各 section 规则不同——核对你的 |
+| 分 section 篇幅 | ASC 引言+讨论 **≤ 3,500 词**（强烈建议）；IRGP **≤ 5,000 词且正文 ≤ 5 个研究**；PPID "尽量精炼" | 各 section 规则不同——核对你的 |
 | 体例 / 报告 | **APA 第 7 版** + **JARS**（期刊文章报告标准） | 结构化、标准化报告 |
 | 透明度 | **TOP 指南 Level 2**（要求）；数据/代码/材料 + 预注册披露 | 披露并存入可信仓库 |
 | Registered Reports | **接受发表**；**不提供** 开放科学徽章 | 用格式，而非徽章 |
-| 费用 | 未列 **投稿费** | 核对任何开放获取 APC |
+| 费用 | **投稿免费** | 仅选择金色开放获取时才付 APC（APA 统一为 3,500 美元） |
 
 **三个 section**：
 
@@ -48,7 +48,7 @@ JPSP 的约束与短报告刊截然不同：
 
 每个 section 有自己的编辑与 Editorial Manager 入口。易变信息（section 编辑与任期、确切的分 section
 篇幅/研究数规则、费用/APC、政策措辞）会变化——未直接核实项在
-[`resources/official-source-map.md`](resources/official-source-map.md) 中标 **待核实**。
+[`resources/official-source-map.md`](resources/official-source-map.md) 中标 **需复核**。
 **请以你所投 section 的 APA 官方页面为准。**
 
 ---
@@ -133,7 +133,7 @@ jpsp-rebuttal
 ### 资源
 
 - [`resources/external_tools.md`](resources/external_tools.md) — 心理学研究设计、分析、meta-analysis、预注册、仓库与 APA 体例工具
-- [`resources/official-source-map.md`](resources/official-source-map.md) — 每条事实背后的 APA / JARS / TOP 与分 section 官方 URL，未核实项标 待核实
+- [`resources/official-source-map.md`](resources/official-source-map.md) — 每条事实背后的 APA / JARS / TOP 与分 section 官方 URL，未核实项标 需复核
 
 ---
 
@@ -141,7 +141,7 @@ jpsp-rebuttal
 
 - 不替你写出可直接投稿的稿件
 - 不模拟任何特定编辑或评审人的口味
-- 不臆断易变元数据（section 编辑与任期、确切篇幅/研究数规则、费用/APC、政策措辞）——请以 APA 官方页面为准；未核实项标 待核实
+- 不臆断易变元数据（section 编辑与任期、确切篇幅/研究数规则、费用/APC、政策措辞）——请以 APA 官方页面为准；未核实项在来源地图中标 需复核
 - 不替你判断论文属于哪个 section、或多研究组合是否足够强——那是研究者的判断
 
 ---

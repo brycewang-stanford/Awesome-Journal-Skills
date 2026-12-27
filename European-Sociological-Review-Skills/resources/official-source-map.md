@@ -93,6 +93,9 @@ them (以官网为准) — journal pages change.
   opened and ESR's page does not cite it. Ask the Editorial Office if AI helped write the paper. 需复核.
 - **Open-access price:** a charge applies only if an open-access licence is chosen after acceptance; the
   amount is on an OUP page that was not readable. 需复核.
+- **OSF as a repository:** the instructions name it, but no new OSF projects can be created since 2026-11-16 and all
+  become read-only after 2027-02-19 (https://www.cos.io/osf-changes, read 2026-12-28). Use Dataverse, a CESSDA
+  archive or another third-party repository for a new package.
 - **Acceptance rate, time to first decision, number of reviewers:** not published on the pages read. 需复核.
 
 ## Machine-readable submission rules

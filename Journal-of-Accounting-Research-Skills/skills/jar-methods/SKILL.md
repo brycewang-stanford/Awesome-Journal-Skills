@@ -32,7 +32,7 @@ JAR's defining methodology is **large-sample empirical-archival capital-markets*
 
 ## Sample and reproducibility from the start
 
-Specify the sample frame, screens, and data vintages (Compustat/CRSP/I/B/E/S/Audit Analytics/EDGAR). Because JAR **requires** posted data and code, design the pipeline to be top-to-bottom reproducible from raw extracts, recording exclusion rules and access dates.
+Specify the sample frame, screens, and data vintages (Compustat/CRSP/I/B/E/S/Audit Analytics/EDGAR). Because JAR **requires** a data description and posted code, design the pipeline to be top-to-bottom reproducible from raw extracts, recording exclusion rules and access dates.
 
 ## Execution bridge (StatsPAI / Stata MCP)
 
@@ -81,5 +81,5 @@ wants. A run end-to-end (synthetic data, real returns) is in the
 
 ## Resources
 
-- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — official JAR/Chicago Booth/Wiley URLs (accessed 2026-06-01)
+- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — official JAR/Chicago Booth/Wiley URLs (access dates in the map)
 - [`../../resources/external_tools.md`](../../resources/external_tools.md) — archival data sources and identification tooling (reghdfe / csdid / rdrobust / ivreghdfe)

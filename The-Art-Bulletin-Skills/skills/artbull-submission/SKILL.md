@@ -36,8 +36,12 @@ official page first.
 - **Title:** no longer than **85 characters including the subtitle** — stated for accepted manuscripts, so
   draft within it now.
 - **Reviews:** all reviews are **commissioned**; unsolicited ones are not accepted.
-- **AI use:** no generative-AI rule appears on the CAA submission or preparation pages; Taylor & Francis's
-  instructions page could not be read. Ask the editors before relying on AI tools.
+- **AI use:** the CAA pages set no rule, so Taylor & Francis's [publisher-wide policy](https://taylorandfrancis.com/our-policies/ai-policy/)
+  applies (read 2026-12-27): AI is never an author, and any use is disclosed in a statement naming the tool, version,
+  use and reason. Some T&F journals allow only language help, and this journal's current instructions page could not
+  be read (待核实): ask the editors before relying on AI tools.
+- **Preprints:** T&F does not treat a preprint as duplicate publication, but CAA wants work not "previously published in
+  print or online"; ask the editors before posting.
 - **Permissions:** the **author** secures and pays for reproduction rights and photography (fair use
   per the CAA code).
 - **Fee:** no submission fee stated; optional open-access **APC** under T&F Open Select after

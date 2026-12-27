@@ -1,7 +1,7 @@
 # External Tools & Resources for ST Theory-Construction
 
-**Sociological Theory** (ST) publishes **conceptual, theory-construction work only**. There is
-**no estimation, no hypothesis test, and no results section**; data, if used, is illustrative.
+**Sociological Theory** (ST) publishes papers **whose primary contribution is theoretical**. This pack
+plans for **no estimation, no hypothesis test, and no results section**; data, if used, is illustrative.
 So this resource list is deliberately different from an empirical journal's: it centers on tools
 for *finding the theoretical conversation*, *managing a foundational literature*, *drawing
 conceptual figures*, and *checking the logic of an argument* — not on statistical software or
@@ -49,7 +49,7 @@ ST follows the **ASA Style Guide** (author-date in-text; full reference list; 7t
 current ASA Style Guide. **References and footnotes count toward ST's inclusive length cap**, so
 prune from the first draft.
 
-## 4. Conceptual figures (the only "figures" ST uses)
+## 4. Conceptual figures (the kind this pack plans for)
 
 ST figures carry *theoretical* work: mechanism diagrams, 2x2 / nxm typologies, process models,
 concept maps, recursive/feedback loops. They are NOT data plots.
@@ -99,7 +99,7 @@ reviewers do.
 
 ## 8. Cautions
 
-1. **No empirical test, ever.** If you find yourself wanting a "sample," "measure," or
+1. **Plan for no empirical test** (this pack's rule; ST's editors desk-reject "primarily empirical" papers). If you find yourself wanting a "sample," "measure," or
    "estimate," the project belongs at ASR/AJS, not ST. ST builds the theory those journals later
    examine; data here is illustrative only.
 2. **Engage the home conversation.** Verify you have read the recent ST/ASR/AJS pieces on your

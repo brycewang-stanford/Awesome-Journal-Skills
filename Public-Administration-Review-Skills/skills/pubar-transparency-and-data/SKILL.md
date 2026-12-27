@@ -48,7 +48,7 @@ Build the package around the evidence product, not around a generic folder dump.
 
 | Evidence type | Minimum package | PAR-specific risk |
 |---|---|---|
-| Administrative microdata | Data dictionary, construction log, access conditions, replication code, and an approved restricted-data statement if raw data cannot ship | A practitioner-facing claim with no auditable data provenance |
+| Administrative microdata | Data dictionary, construction log, access conditions, replication code, and a restricted-data statement if raw data cannot ship | A practitioner-facing claim with no auditable data provenance |
 | Survey / experiment | Instrument, sampling frame, recruitment/consent language, randomization code, preregistration or exploratory label, and cleaning scripts | Treatments or outcomes cannot be interpreted by public managers |
 | Qualitative interviews / fieldwork | Interview protocol, coding scheme, memo trail, anonymized excerpts or controlled-access deposit, and IRB/consent constraints | Over-disclosure that harms participants, or under-documentation that blocks audit |
 | Case comparison / process tracing | Case-selection memo, source inventory, evidence tests, chronology, and rival-explanation log | "Illustrative" cases presented as field-wide lessons |
@@ -64,8 +64,8 @@ Build the package around the evidence product, not around a generic folder dump.
    code path reproduces the tables/figures but not the confidential estimates.
 4. **Can only metadata be shared?** Provide a data-access route, DUA/IRB constraints, variable list,
    and a read-only replication log that maps each exhibit to the restricted source.
-5. **Is nothing shareable?** Treat this as an editor-facing exception request; explain why the claim is
-   still auditable and which independent checks remain possible.
+5. **Is nothing shareable?** PAR encourages sharing rather than requiring it, so no exemption is needed; say
+   so openly, explain why the claim is still auditable and which independent checks remain possible.
 
 For every restricted path, separate **legal/ethical inability** from **convenience**. Convenience is
 not a transparency rationale.
@@ -106,7 +106,7 @@ honestly in the Data Availability Statement.
 【Reproduces tables/figures?】master script verified locally? [Y/N]
 【Documentation】README + provenance + seeds + pinned versions + reporting standard? [Y/N]
 【Data-availability statement】drafted? [Y/N]
-【Restricted data?】public / de-identified / synthetic / metadata-only / exception request
+【Restricted data?】public / de-identified / synthetic / metadata-only / nothing shareable (explained)
 【Smoke test】fresh-run status + remaining manual step
 【Pre-registration】badge pursued? [Y/N/NA]
 【Next】pubar-review-process

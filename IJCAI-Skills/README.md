@@ -26,8 +26,9 @@ principles, conference committee, and IJCAI conflict-of-interest policy. See
   there is no separate official artifact badge.
 - `ijcai-reproducibility` - strengthen convincing or credible evidence for theory,
   algorithms, datasets, and computational experiments.
-- `ijcai-supplementary` - organize Technical Appendix, ZIP files, and Resubmission File
-  under deadline, format, size, and anonymity constraints.
+- `ijcai-supplementary` - organize Technical Appendix, ZIP files, and (required in 2026, not
+  requested on the 2027 pages) a Resubmission File under deadline, format, size, and anonymity
+  constraints.
 - `ijcai-review-process` - reason about Phase 1 summary reject, full review, PC/SPC/AC
   roles, ethics, confidentiality, and conflicts.
 - `ijcai-writing-style` - revise for broad AI significance, 7-page-body compression,

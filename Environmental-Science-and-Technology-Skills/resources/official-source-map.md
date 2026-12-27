@@ -120,15 +120,44 @@ before relying on them — ACS journal pages change.
 - Do not encode impact factor, CiteScore, acceptance rate, or time-to-first-decision as policy.
 - Check ACS Open Science / APC terms only if the author chooses an open-access route. ES&T is a **hybrid**
   ACS journal (verified 2026-06-22): the **subscription route carries no author fee**, and gold OA is
-  **optional** with the APC set by ACS's live, agreement-/license-/country-dependent pricing rather than
-  a single static number — quote the live figure, not a fixed amount.
+  **optional** at the ACS standard hybrid price recorded below; agreements and discounts change it, so
+  recheck before quoting.
 
-## UNVERIFIED / 待核实 (as of 2026-11-24)
+## Settled on 2026-12-28
 
-- The pubs.acs.org author page and About page (HTTP 403 to `curl` and the fetch tool) were not re-read
-  directly; their content is covered by the researcher-resources guidelines above.
-- Current gold-OA APC amount: ACS quotes it per agreement/licence/country at submission; no single
-  figure was confirmed.
+The ES&T Author Guidelines (https://researcher-resources.acs.org/publish/author_guidelines?coden=esthag)
+were **re-verified 2026-12-28** (read directly): article types, word caps, abstract, keywords, cover letter
+and data deposition are unchanged.
+
+- **ORCID:** required from authors submitting a **revision**, before the submission can be completed, if no iD is
+  linked to their ACS Publishing Center profile; it may be given earlier. All authors are strongly encouraged to
+  register. iDs are linked in the system and "should not be typed into the manuscript". (guidelines, Appendix 1)
+- **TOC graphic specifications:** actual size, no larger than **3.25 in x 1.75 in (8.25 cm x 4.45 cm)**; sans serif
+  type, preferably 8 pt and no smaller than 6 pt; TIF at 300 dpi (color) or 1200 dpi (black and white), or EPS in RGB;
+  original unpublished artwork by a coauthor; no photograph, drawing or caricature of a person; avoid a graphic already
+  used in the manuscript; labelled "For Table of Contents Only" on the last page. Source:
+  https://pubsapp.acs.org/paragonplus/submission/toc_abstract_graphics_guidelines.pdf (updated 2024-02-28; read as
+  archived 2026-09-10).
+- **Other graphics:** single column up to 240 pt (3.33 in), double column 300-504 pt (4.167-7 in), depth up to 660 pt
+  (9.167 in) with caption; 1200 dpi line art, 600 dpi grayscale, 300 dpi color; 1-4 panels per figure. Lettering: the
+  submission checklist asks for text no smaller than 8 pt in tables, schemes and figures; Appendix 2 sets a floor of
+  4.5 pt in the final published format. (guidelines, submission checklist and Appendix 2)
+- **Supporting Information:** the guidelines state no page or word limit. File types must be on the ACS list of
+  acceptable software; each file needs a brief, nonsentence description with its file type extension.
+- **Data repositories:** deposition in a public database is required for all published articles. The guidelines name
+  GenBank, ENA and DDBJ among others for sequences; ArrayExpress, GEO, PRIDE and ProteomeXchange among others for omics
+  data; MassIVE, MetaboLights and others for raw HRMS data; and Dryad, figshare, OSF, Zenodo or institutional
+  repositories for general data. MS2 spectra of newly identified chemicals or metabolites must be added to an open
+  library such as MassBank, MoNA or GNPS.
+- **OSF, named above, takes no new deposits in projects:** no new OSF projects since 2026-11-16, and all become read-only after 2027-02-19 (https://www.cos.io/osf-changes, read 2026-12-28).
+- **Gold open-access APC:** ACS lists standard hybrid-journal pricing of **USD 4,500 (CC BY)** and **USD 4,000
+  (CC BY-NC-ND)**, or USD 2,500 / 2,000 with a 12-month embargo; no charge if open access is not chosen. Source:
+  https://acsopenscience.org/oa-pricing-tables/ (read as archived 2026-10-11). Institutional agreements and member
+  discounts change the amount.
+- **Editor-in-Chief:** pubs.acs.org still lists **Julie B. Zimmerman** (search-engine rendering, 2026-12-28; the site
+  refuses automated reads, so the About and author pages there were not re-read). Her editorial of 8 December 2026 is
+  titled "Not the End, but the Beginning" (60(48), 34245-34247; text not readable). No announcement of a successor was
+  found on 2026-12-28; recheck the masthead in January 2027.
 
 ## Machine-readable submission rules
 
@@ -138,7 +167,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "Environmental Science & Technology",
-  "verified": "2026-11-24",
+  "verified": "2026-12-28",
   "rules": {
     "main_text_words_max": {"value": 7000, "source": "https://researcher-resources.acs.org/publish/author_guidelines?coden=esthag", "note": "Research Article (Policy Analysis 7,000; Feature 5,000; Perspective 4,000; Review 10,000); counts abstract + main text + figure/table titles, captions and footnotes; excludes references, title block, graphics, tables, TOC graphic, SI list, acknowledgments; over-length papers are un-submitted or rejected"},
     "abstract_words_max": {"value": 200, "source": "https://researcher-resources.acs.org/publish/author_guidelines?coden=esthag", "note": "150-200 words, one paragraph, no references (Research Article, Review, Policy Analysis, Perspective)"},
@@ -157,7 +186,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     "preprint_policy": {"value": "preprints with a DOI allowed; cite the preprint and give DOI/link in the cover letter", "source": "https://researcher-resources.acs.org/publish/author_guidelines?coden=esthag"},
     "llm_policy": {"value": "AI tools cannot be authors; disclose AI text/image generation in Acknowledgments, substantial use in Methods", "source": "https://researcher-resources.acs.org/publish/author_guidelines?coden=esthag"},
     "supplement_policy": {"value": "Supporting Information submitted at the same time as separate file(s), available to reviewers and free to readers; descriptive SI list before Acknowledgments", "source": "https://researcher-resources.acs.org/publish/author_guidelines?coden=esthag"},
-    "apc": {"value": null, "note": "hybrid journal; subscription route has no author fee; gold-OA APC is priced live per agreement/licence/country and no single figure is stated as of 2026-11-24"}
+    "apc": {"value": "subscription route: no author fee; optional open access USD 4,500 (CC BY) or USD 4,000 (CC BY-NC-ND), USD 2,500 / 2,000 with a 12-month embargo", "source": "https://acsopenscience.org/oa-pricing-tables/", "note": "ACS standard hybrid-journal pricing, read as archived 2026-10-11; institutional agreements and member discounts apply"}
   }
 }
 ```

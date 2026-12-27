@@ -30,12 +30,12 @@ JAIS draws reviewers from across the IS field's traditions — behavioral, econo
 
 ## Position relative to the siblings, explicitly
 
-JAIS shares the Senior Scholars' Basket with MISQ, ISR, JMIS, EJIS, ISJ, JSIS, and JIT. Reviewers will ask "why JAIS?" Be ready: a paper whose contribution is **the theory or the conceptual framework itself** is a natural JAIS fit (it has a standalone Theory category); a paper that is primarily a hard identification result may read as ISR; a strongly design-science artifact may read as MISQ; an applied systems/economic-modeling paper may read as JMIS. State the fit in the cover letter and let the front end reinforce it. The positioning should make the JAIS reader feel the paper is in dialogue with the journal's own theory-and-method project, not merely seeking a high-ranked outlet — that perception of belonging is what carries a paper past the editor's fit screen.
+JAIS shares the Senior Scholars' List of Premier Journals (the former "Basket of 8", eleven journals since 2023) with MISQ, ISR, JMIS, EJIS, ISJ, JSIS, JIT, DSS, Information & Management, and Information and Organization. Reviewers will ask "why JAIS?" Be ready: a paper whose contribution is **the theory or the conceptual framework itself** is a natural JAIS fit (it has a standalone Theory category); a paper that is primarily a hard identification result may read as ISR; a strongly design-science artifact may read as MISQ; an applied systems/economic-modeling paper may read as JMIS. State the fit in the cover letter and let the front end reinforce it. The positioning should make the JAIS reader feel the paper is in dialogue with the journal's own theory-and-method project, not merely seeking a high-ranked outlet — that perception of belonging is what carries a paper past the editor's fit screen.
 
-## Two failure modes JAIS reviewers name by name
+## Two failure modes to avoid
 
 - **Single-silo positioning.** The front end cites only the author's home sub-tradition (say, only behavioral IS) while the reviewer pool spans economics, design science, and interpretive work. Cure: anchor the conversation in terms recognizable across traditions, then specialize.
-- **Import-without-return.** The paper borrows a reference-discipline theory (economics, psychology, sociology, CS) and applies it to an IS setting without changing what that theory predicts. JAIS calls this a borrowed-theory application; cure it by making the IS context revise the source theory.
+- **Import-without-return.** The paper borrows a reference-discipline theory (economics, psychology, sociology, CS) and applies it to an IS setting without changing what that theory predicts. This is a borrowed-theory application; cure it by making the IS context revise the source theory.
 
 ## Cite JAIS's own discourse where it exists
 
@@ -43,7 +43,7 @@ A small but effective signal of fit is engaging JAIS's own published conversatio
 
 ## For Literature Review submissions, positioning *is* the method
 
-JAIS's Literature Review category (SE Gregory Vial, 待核实) recognizes two genres: a structured synthesis that informs new directions, and theory development/elaboration *through* review. Either way, the boundary of the literature you include is a defended choice — state inclusion/exclusion criteria, the search and coding procedure, and the theoretical payoff the synthesis produces. A review without a method and a forward-looking contribution is a desk-reject here.
+JAIS's Literature Review category (SE Gregory Vial, checked 2026-12-27) recognizes two genres: a theory-structured synthesis that sets up new research directions, and theory development/elaboration *through* review. Either way, the boundary of the literature you include is a defended choice — state inclusion/exclusion criteria, the search and coding procedure, and the theoretical payoff the synthesis produces. The section does not consider reviews that only synthesize, summarize or map a body of knowledge, or theory-testing reviews such as meta-analyses.
 
 ## Checklist
 

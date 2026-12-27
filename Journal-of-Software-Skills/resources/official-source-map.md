@@ -39,6 +39,10 @@
 | 18 | https://www.jos.org.cn/uploadfile/news_images/jos/2026-12-21/软件学报排版样例2026年版.doc | 排版样例2026年版：版式、稿件要素、参考文献著录样式 | 直接读取，2026-12-27 |
 | 19 | https://www.jos.org.cn/uploadfile/news_images/jos/2025-09-12/jos保密审查单.doc | 保密审查单（2025-09-12 版） | 直接读取，2026-12-27 |
 | 20 | https://www.jos.org.cn/jos/news/view/20261021153846001 | 当前专刊征文："面向物理世界的机器学习" | 直接读取，2026-12-27 |
+| 21 | https://www.jos.org.cn/jos/news/view/20251216115947001 、 https://www.jos.org.cn/jos/news/view/20261021154942001 | 2027 年、2028 年专刊出版计划：题目、特约编辑、截稿时间、状态 | 直接读取，2026-12-27 |
+| 22 | https://www.jos.org.cn/uploadfile/news_images/jos/2021-12-31/专刊申请表.doc | 专刊申请表与《专刊出版办法》（2021-12-30） | 直接读取，2026-12-27 |
+| 23 | https://www.jos.org.cn/jos/article/abstract/6935 等论文摘要页 | 范例库五篇论文的卷期页与 DOI（见 `exemplars/library.md`） | 直接读取，2026-12-27 |
+| 24 | https://www.jos.org.cn/jos/news/view/20240105131537001 、 https://www.jos.org.cn/jos/news/view/20241212162130001 、 https://www.jos.org.cn/jos/news/view/20251224130454001 | 2024—2026 年三个专刊/专题的优先出版说明：投稿数、入选数、审稿人数、阶段与总时长 | 直接读取，2026-12-27 |
 
 ## 已核实事实（用于各技能）
 
@@ -86,7 +90,14 @@
 - **专刊 (special issue) 传统**：本刊长期设置专刊/专题，部分与 **CCF ChinaSoft 中国软件大会**
   等会议联动，由特约（客座）编辑组稿（来源 10、14、20）。投稿时类型选"**专刊投稿**"并在备注栏注明
   专刊题目，不收审理费，版面费按常规标准（来源 10、20）。首页当前征文为"面向物理世界的机器学习"（截稿
-  2027-05-10，2028 年第 4 期出版，来源 1、20）。
+  2027-05-10，2028 年第 4 期出版，来源 1、20）。2027 年计划中的七个专刊均已截稿（来源 21）。
+  《专刊出版办法》规定：录用稿件中，同一作者不超过 2 篇，同一单位不超过 2 篇；与专委年度会议合作的专刊，
+  通过第一轮评审的作者必须到会报告（来源 22）。
+- **专刊评审实例**：2024 年第 7 期、2025 年第 7 期、2026 年第 8 期三个专刊/专题均写明，每篇投稿至少请 **3 位**专家，经初审、
+  复审、中国软件大会宣读和终审 4 个阶段，**历时 6 个月**；入选分别为 10/31、9/42、7/51 篇（来源 24）。这是个别专刊的
+  数据，不代表常规投稿。
+- **退稿后重投**：可以修改后重新投稿，备注栏注明"修改后重新投稿"与原稿件编号；按新稿件处理，可能送原审稿人，
+  也可能另选审稿人（来源 2）。
 
 ## 学科侧重（与兄弟刊的区分依据）
 
@@ -96,15 +107,24 @@
 的电子与信息，也不同于《计算机研究与发展》《计算机科学》的偏重面。给出方向匹配建议时以本刊
 近期目录与专刊主题为准。
 
-## 仍为逐年易变 / 待核实项（每年重新核对）
+## 官网未规定的事项与仍待核实项（每年重新核对）
 
-- **影响因子 / 复合影响因子 / 综合影响因子 具体数值**：**待核实**（以 CNKI/万方年度报告为准）。
-- **录用率 / 平均审稿周期 具体数字**：官方只给出"一般 6 个月内通知"，其余**待核实**。
-- **摘要字数上限、关键词组数**：投稿指南与排版样例2026年版均未作规定；"约 200 字""5–8 组"仅见于二手模板帖，**待核实**。
-- **是否强制代码 / 数据可用性（artifact）政策**：2026-12-27 读到的官方页面均未提及；专刊要求
-  **待核实**（见 `jos-artifact-evaluation`）。
-- **AI 生成内容使用与披露政策**：2026-12-27 读到的投稿指南、出版道德页与投稿声明均未提及，
-  **待核实**。
+以下各项已于 2026-12-27 读过官网，结论是官网没有写明：
+
+- **影响因子具体数值**：首页、投稿指南与服务介绍均未给出（来源 1、2、8）；需要时查 CNKI/万方年度报告并注明年份。
+- **录用率 / 平均审稿周期**：投稿指南只说"一般稿件在6个月内给出审稿结果"，没有录用率（来源 2）；个别专刊的投稿数与
+  入选数见来源 24。
+- **摘要字数上限、关键词组数**：投稿指南与排版样例2026年版均未作规定（来源 2、18）；"约 200 字""5–8 组"仅见于
+  二手模板帖，不作依据。
+- **代码 / 数据可用性（artifact）政策**：投稿指南、出版道德页、投稿声明与当前专刊征文均未提出要求
+  （来源 2、5、6、20）。
+- **AI 生成内容使用与披露政策**：投稿指南、出版道德页、投稿声明与当前专刊征文均未提及（来源 2、5、6、20）。
+- **补充材料的格式与大小、修回轮数上限、复审是否由原审专家执行、校样时限**：投稿指南均未写明（来源 2）。
+
+仍待核实：
+
+- **初审、外审各环节的时长**：**待核实**。投稿指南说网站提供"软件学报稿件处理流程"PDF，内有大致时间进度，但
+  2026-12-27 在投稿指南页与首页都没有找到该文件的链接，用搜索引擎限定 jos.org.cn 检索也未见；首页"作者园地"的下载项也不含该文件。
 
 ## Machine-readable submission rules
 
@@ -126,8 +146,8 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     "file_format": {"value": "Word; a LaTeX-written manuscript may be uploaded as PS/PDF, but Word is required after acceptance", "source": "https://www.jos.org.cn/jos/site/menu/20210909102616001"},
     "reference_style": {"value": "house style shown in the 2026 layout sample: no [J]/[C] type codes; Chinese references given in English and repeated under 附中文参考文献", "source": "https://www.jos.org.cn/uploadfile/news_images/jos/2026-12-21/软件学报排版样例2026年版.doc", "note": "the guide also returns manuscripts that cite only English and no Chinese literature"},
     "language": {"value": "Chinese only; no English submissions since 2009; no translations", "source": "https://www.jos.org.cn/jos/site/menu/20210909102616001"},
-    "data_code_policy": {"value": null, "note": "not stated in the guide, ethics page or submission declaration read on 2026-12-27"},
-    "llm_policy": {"value": null, "note": "not stated in the guide, ethics page or submission declaration read on 2026-12-27"}
+    "data_code_policy": {"value": null, "note": "not stated in the guide, ethics page, submission declaration or current special-issue call read on 2026-12-27"},
+    "llm_policy": {"value": null, "note": "not stated in the guide, ethics page, submission declaration or current special-issue call read on 2026-12-27"}
   }
 }
 ```

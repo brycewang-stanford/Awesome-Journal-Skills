@@ -59,7 +59,7 @@ watch the video attachment first and skim figures second. The fictional paper:
 > tactile hardware — within 12 ms of onset, and triggers a regrasp policy that
 > recovers the object before task abort. On a 7-DOF arm across 5 tool geometries
 > and 3 surface conditions, the reflex recovers 87% of 150 induced slip events
-> (exact binomial 95% CI: 80-92%), versus 41% for a vision-triggered baseline and
+> (exact binomial 95% CI: 81-92%), versus 41% for a vision-triggered baseline and
 > 23% for the nominal planner, with all trials, criteria, and failures reported.
 > The reflex runs inside a 500 Hz impedance loop on the robot's stock sensors. All
 > events, including the 19 failures, appear in the attached video and released
@@ -92,7 +92,7 @@ watch the video attachment first and skim figures second. The fictional paper:
 >
 > *(¶4 — evidence, scoped and auditable.)* We induce 150 slip events (10 per
 > tool × surface cell) under a pre-registered protocol: success = tool secured
-> within 2 s without workspace exit. The reflex recovers 87% (CI 80-92%);
+> within 2 s without workspace exit. The reflex recovers 87% (CI 81-92%);
 > baselines: vision-triggered 41%, nominal planner 23%, identical trials. All 19
 > failures are categorized (Table III: 11 late detections on low-friction glass,
 > 5 primitive-in-collision, 3 hardware timeouts, disclosed) and shown at 1× speed

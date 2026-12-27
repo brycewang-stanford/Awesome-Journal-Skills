@@ -7,8 +7,8 @@ description: Use when interpreting the UIST review pipeline — anonymous PC-plu
 
 Understanding how UIST decides is mostly understanding who decides: a program
 committee of people who build interactive systems, supported by external reviewers
-drawn from the same community, converging in discussion and a PC meeting. The venue
-is single-track and relatively intimate — the person reviewing your haptics paper
+drawn from the same community, converging in discussion and a PC meeting. The community
+is tightly knit — the person reviewing your haptics paper
 probably built a haptics device. The pipeline facts below are the 2026 cycle's
 (re-verified 2026-11-24 against the UIST 2026 CFP and Author Guide); UIST 2027 has not
 yet published its own, so re-read them each year.
@@ -81,8 +81,8 @@ attend. What is knowable about that phase shapes what you should have done earli
 - Expertise is uneven by design — a paper spanning fabrication and ML gets one
   deep expert per half; the review that "missed the point" often belongs to the
   other half's expert, and answering it teaches the whole committee.
-- Single-track scale means PC members see a broad slice of the year's
-  submissions; "we saw three of these this cycle" is a real dynamic, and a crisp
+- PC members each see a slice of the year's submissions (1,259 in 2026);
+  "we saw three of these this cycle" is a real dynamic, and a crisp
   capability delta is the defense.
 - Scores move at the meeting. Borderline papers with concrete, deliverable
   rebuttal promises are cheap accepts; borderline papers with defensive rebuttals

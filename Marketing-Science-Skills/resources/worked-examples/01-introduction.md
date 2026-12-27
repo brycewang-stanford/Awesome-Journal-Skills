@@ -19,7 +19,7 @@ counterfactual a model can deliver**, not the estimator; intuition is **front-lo
 modeling, methodology, data, or practice (`mksc-contribution-framing`).
 
 > **A note on genre.** *Marketing Science* spans **structural econometric** and **analytical
-> (game-theoretic)** modeling, with reduced-form / experimental / ML evidence welcome when **disciplined by
+> (game-theoretic)** modeling, with reduced-form / experimental / ML evidence strongest when **disciplined by
 > a model**. This example is a **structural demand-and-supply** paper with a field-experiment instrument; an
 > analytical paper would swap the estimation for an equilibrium derivation and comparative statics, keeping
 > the **same introduction discipline** (`mksc-methods`, `mksc-theory-development`). The econometric

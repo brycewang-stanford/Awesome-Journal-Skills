@@ -44,7 +44,7 @@ These recur often enough that you should assume at least two will appear; pre-em
 
 ## Editor desk awareness
 
-JMCB runs multiple editors with different specializations (monetary-macro vs. banking). The desk a paper draws shapes which referees and which objections dominate. You cannot choose the desk, but you can make the cover letter and intro speak to whichever lens is most likely — a banking paper should pre-empt the banking-econometrics objections most forcefully, a monetary-macro paper the shock-identification ones. Confirm current desks (待核实) before tailoring the cover letter.
+JMCB runs multiple editors with different specializations (monetary-macro vs. banking). The desk a paper draws shapes which referees and which objections dominate. You cannot choose the desk, but you can make the cover letter and intro speak to whichever lens is most likely — a banking paper should pre-empt the banking-econometrics objections most forcefully, a monetary-macro paper the shock-identification ones. The editors are Pok-Sang Lam, Kenneth D. West, Luc Laeven and Jing Cynthia Wu (re-checked 2026-12-27); JMCB does not publish which field each one handles.
 
 ## Checklist
 

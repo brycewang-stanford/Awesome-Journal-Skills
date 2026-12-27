@@ -49,13 +49,13 @@ and any in-paper appendix. Consequences:
                 fresh machine
 ```
 
-## Appendix architecture (when the template allows in-paper appendices)
+## Appendix architecture (if you keep one inside the page budget)
 
 - Order appendix sections to mirror the RQ order; reviewers navigate by RQ, not page number.
 - Keep each appendix section referenced from the body at least once — orphaned material is invisible
   under discretionary review.
-- Confirm on the current call whether appendices count against the page budget or attach
-  separately; this varies and changes the split.
+- FSE 2027 limits "all text and figures" to 18 pages and gives appendices no separate allowance;
+  recheck the current call, since a change alters the split.
 
 ## Vignette: splitting a mixed-methods paper
 

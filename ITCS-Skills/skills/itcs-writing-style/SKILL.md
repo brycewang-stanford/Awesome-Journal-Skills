@@ -5,8 +5,8 @@ description: Use when drafting or revising an ITCS paper's abstract, introductio
 
 # ITCS Writing Style
 
-At ITCS the reader must feel the **innovation before the theorem**. Reviewers are briefed to
-reward a new model, question, or connection over a deeper result on an old one, so a paper that
+At ITCS the reader must feel the **innovation before the theorem**. The call asks for
+innovative agendas rather than deeper results on old questions, so a paper that
 opens like a STOC depth paper — leading with a bound and a technique — reads as if it mistook the
 venue. The whole job of the first pages is to make a skeptical expert think *"I hadn't thought to
 ask that, and I want to"* before they reach a single lemma. Because ITCS has **no rebuttal**
@@ -50,8 +50,8 @@ See the before/after in
 
 ITCS submissions have **no hard page limit**, but the community norm (stated in the call) is that
 the **first ~10 pages** give a clear, self-contained presentation of the paper's **merits,
-significance, innovations, and place in the literature**, with complete proofs following (in an
-appendix if needed). Treat those ten pages as the document a busy PC member actually reads to
+significance, innovations, and place in the literature**, with clear proofs of all central claims
+(in an appendix if needed). Treat those ten pages as the document a busy PC member actually reads to
 decide:
 
 - The model, the motivation, the main results, and the *why-new* must all fit and cohere there.

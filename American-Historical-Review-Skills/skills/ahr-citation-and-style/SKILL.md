@@ -9,7 +9,8 @@ The AHR uses **Chicago Manual of Style notes**: every citation lives in a **foot
 there is **no separate bibliography / works-cited list**, and there are **no in-text parenthetical
 citations**. The note apparatus is substantial but capped: **footnotes no more than 5,000 words**, with a
 guideline of **2:1 text-to-notes** at initial submission. The AHR's 2027 style guide follows the
-***Chicago Manual of Style*, 18th edition**. This skill gets the notes right.
+***Chicago Manual of Style*, 18th edition**. It rules out in-text parenthetical source notes but does not
+mention a bibliography; the no-bibliography form is what published articles show. This skill gets the notes right.
 
 ## When to trigger
 
@@ -81,7 +82,7 @@ about the return's incompleteness rides in the same footnote rather than interru
 
 | Comment you will see | The venue-specific fix |
 |----------------------|------------------------|
-| "Add a works-cited list / bibliography" (rare, but from non-history readers) | Reaffirm AHR house form: all references live in notes; there is no bibliography |
+| "Add a works-cited list / bibliography" (rare, but from non-history readers) | Point to published AHR articles: all references live in notes, with no bibliography |
 | "Archival citations are unretrievable" | Supply collection, series, box/folder, repository, and city for each |
 | "Shortened forms are inconsistent" | Standardize author + short title + page; align *ibid.* usage to the current CMOS rule |
 | "Notes are doing the article's arguing" | Move load-bearing argument into the text; keep the note for evidence and qualification |

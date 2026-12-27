@@ -89,8 +89,8 @@ harder to retract than a sentence.
 
 ## Size and dependency realism
 
-No supplement size cap was verifiable for 2028 (待核实 on the live HotCRP
-form), so engineer for reviewer patience instead: keep the download small
+The ICSE 2028 call states no supplement size cap (read 2026-12-27; check the
+HotCRP form when it opens), so engineer for reviewer patience instead: keep the download small
 (fetch-scripts for large corpora, with checksums), keep the smoke test under
 minutes on a laptop, and never require credentials, cluster schedulers, or
 paid API keys for at least a reduced-scale verification path. Provide cached

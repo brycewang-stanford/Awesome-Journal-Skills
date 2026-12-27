@@ -29,7 +29,7 @@ comparison is fair, the paper is mis-partitioned — move that content into the 
 ## The page-limit discipline
 
 CAV's LNCS limits (CAV 2027: Regular and Tool 18 pages; Application/Industrial/Case Study 10 pages)
-**exclude references and appendices**, but the appendix is optional-to-read. Consequences:
+**exclude references, appendices, the data-availability statement and the AI declaration**, but the appendix is optional-to-read. Consequences:
 
 - Keep the **main theorem's proof idea** and the **headline benchmark result with its resource
   limits** in the body — they are decision-critical.

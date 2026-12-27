@@ -43,8 +43,8 @@ AEJ: Micro 的约束与实证旗舰期刊、专业理论期刊都有实质差异
 | 摘要             | **不超过 100 词**                                      | 摘要过长会通不过格式检查                                    |
 | 数据 / 复现      | **AEA 数据与代码可得性政策**（AEA 数据编辑；openICPSR）| 实证/模拟/实验工作在 **录用前** 验证；理论需提交数值算例代码 |
 
-易变细节——**当前投稿费**、**JEL 要求的确切措辞**、**创刊年份表述**——已尽可能核对于 2026-11-24，否则标注
-**待核实**。参见 [`resources/official-source-map.md`](resources/official-source-map.md)。
+**投稿费**与**创刊年份**（首期为 2009 年 2 月）已于 2026-12-28 在 AEA 官网确认；AEJ: Micro 页面没有写明
+**JEL 代码**要求。易变细节投稿前请再核对。参见 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 > **投稿费与版面费勿混淆：** AEJ: Micro 收取 **投稿费**（AEA 会员按国家收入 $200 / $100 / $0，非会员更高
 > ——易变），并 *另外* 在校样阶段按 **每排版页 $15** 收取版面费。
@@ -130,7 +130,7 @@ aejmic-rebuttal                （R&R 回复信，需匿名）
 ### 资源
 
 - [`resources/README.md`](resources/README.md) —— 能力层索引；理论与实证子集的分工
-- [`resources/official-source-map.md`](resources/official-source-map.md) —— 每条事实背后的官方 AEA / AEJ: Micro 链接，含 `待核实` 标注
+- [`resources/official-source-map.md`](resources/official-source-map.md) —— 每条事实背后的官方 AEA / AEJ: Micro 链接，并列出页面未说明的事项
 - [`resources/external_tools.md`](resources/external_tools.md) —— LaTeX/证明工具链，以及结构/实证/实验工具
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) —— 按领域分类、经网络核验的真实 AEJ: Micro 论文（`10.1257/mic` DOI 前缀）
 - [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) —— AEJ: Micro 风格理论论文引言“前后对比”
@@ -155,7 +155,7 @@ aejmic-rebuttal                （R&R 回复信，需匿名）
 
 - 不替你写出可投稿的证明或稿件
 - 不检验你的定理是否正确——那是作者与审稿人的职责
-- 不断言易变元数据（当前费用、JEL 确切措辞、创刊年份）——这些标注为 `待核实` 或注明 2026-11-24；请到官方页面核实
+- 不把易变元数据（当前费用、编辑名单）当作永久事实——来源地图中均注明日期；请到官方页面核实
 - 不评判你的贡献是否真正原创或具有广泛吸引力——那是研究者自己的判断
 
 ---

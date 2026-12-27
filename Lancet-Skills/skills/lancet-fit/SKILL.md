@@ -7,7 +7,7 @@ description: Use when scoping a project and before any writing, to stress-test w
 
 ## Why this is skill #1
 
-The Lancet triages **most submissions to rejection without external review**. The gate is not "is the trial sound" — it is **"is this clinically or public-health important, globally relevant, and likely to change practice or policy."** A rigorous single-centre confirmatory study is rejected if it does not move practice for a broadly relevant problem. Run this before investing in prose.
+The Lancet **turns many papers away on in-house assessment alone** (overall acceptance about 5%). The gate is not "is the trial sound" — it is **"is this clinically or public-health important, globally relevant, and likely to change practice or policy."** A rigorous single-centre confirmatory study is rejected if it does not move practice for a broadly relevant problem. Run this before investing in prose.
 
 ## When to trigger
 

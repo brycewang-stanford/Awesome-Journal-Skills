@@ -46,8 +46,8 @@ HLR 的约束与同行评议期刊不同：
 | AI 使用        | 用 AI 起草的正文须在投稿时以 **单独文件** 披露         | 检索式背景研究与文字校改无需披露                        |
 | 实证研究       | 审稿期间可被索取 **复现包**，录用后公开                | 提前备好；数据不能公开者须 **随首次投稿** 提交豁免表    |
 
-易变细节（确切篇幅指引、费用、投稿渠道、加急/七天政策、当届编辑名单）会变化——未直接确认的项在
-[`resources/official-source-map.md`](resources/official-source-map.md) 中标记为 **待核实**。**请以官网为准。**
+易变细节（确切篇幅指引、费用、投稿渠道、加急/七天政策、当届编辑名单）会变化——官网写明了什么、哪些没有说明，都带日期记录在
+[`resources/official-source-map.md`](resources/official-source-map.md)。**请以官网为准。**
 
 ### HLR 刊发哪些体裁
 
@@ -140,7 +140,7 @@ hlr-revision-and-editing
 ### 资源
 
 - [`resources/external_tools.md`](resources/external_tools.md) — 法律检索数据库（Westlaw / Lexis / HeinOnline / SSRN）、引注工具（《蓝皮书》/ Shepard's / KeyCite / Perma.cc）与投稿生态（Scholastica / ExpressO）
-- [`resources/official-source-map.md`](resources/official-source-map.md) — 本包每条事实背后的 HLR 官方链接，未核实项标注 待核实
+- [`resources/official-source-map.md`](resources/official-source-map.md) — 本包每条事实背后的 HLR 官方链接；官网未说明之处会注明
 - [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) — 一篇 HLR 风格引言的 before→after（虚构示例）
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) — 按 领域 × 体裁 整理、经网络核实的真实 HLR 文章
 
@@ -166,8 +166,8 @@ hlr-revision-and-editing
 ## 本仓库不做什么
 
 - 不替你写出可直接投稿的论文
-- 不模拟任何具体学生编辑的口味，也绝不断言当届编辑名单
-- 不断言易变元数据（篇幅指引、费用、渠道、加急/七天政策）——请以官网为准；未核实项标注 待核实
+- 不模拟任何具体学生编辑的口味，提到当届编辑时必注明核对日期
+- 不担保易变元数据（篇幅指引、费用、渠道、加急/七天政策）——文中数值均注明日期，请以官网为准
 - 不替你跑抢先发表检索——它只告诉你如何、在哪里去跑
 
 ---

@@ -20,17 +20,17 @@ pages on the organizers' `conf.researchr.org/home/hpca-2027` site, the HPCA 2026
 (`ieeetcca.org`). The series page `hpca-conf.org` and the HPCA 2025 call
 were also read; `2027.hpca-conf.org/call-for-papers/`, which the 2027 call points to,
 returned 404. The dblp series index was last checked on 2026-07-09. The full trail — including
-everything still marked 待核实 — is in
+the items not stated or not yet published on 2026-12-28 — is in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
-## Where the cycle stands (as of 2026-12-27)
+## Where the cycle stands (as of 2026-12-28)
 
 **HPCA 2027 is past notification.** The 33rd edition meets in Salt Lake City, Utah,
 **March 20-24, 2027**, co-located with CGO, PPoPP, and CC. Registration closed **July 24,
 2026** and papers **July 31, 2026**; the rebuttal/revision window ran September 28 -
 October 11; notification was November 6, 2026. What remains is artifact notification on
 January 11 and the **camera-ready on January 22, 2027 (AoE)**. No HPCA 2028 call was found,
-so a new paper has no confirmed gate yet (待核实); late July is only the recent pattern.
+so a new paper has no published gate yet (checked 2026-12-28); late July is only the recent pattern.
 
 ## What makes HPCA distinctive among its siblings
 
@@ -91,7 +91,7 @@ Verified 2026-2027-cycle mechanics that drive the advice in these skills:
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Official sources with URLs and per-source access dates (re-verified 2026-12-27); the verified cycle facts; the explicit 待核实 list; the access-method note; the machine-readable rules block. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Official sources with URLs and per-source access dates (re-verified 2026-12-27); the verified cycle facts; the list of items not stated or not yet published; the access-method note; the machine-readable rules block. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces and five author-side verification passes (calendar, format, blinding, portal, post-acceptance). |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Six HPCA Test of Time Award winners as contribution shapes, each with a self-check question and an attribution guard checked against dblp. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional prefetcher abstract and introduction rebuilt to the venue's bar, before → after, move by move. |
@@ -179,8 +179,8 @@ Three classes of statement, kept distinguishable throughout the pack:
 1. **Verified cycle facts** — dated and traceable to a numbered source in the
    source map (the 11-page rule, the July 24/31, 2026 gates).
 2. **Reported facts** — found only in secondary renderings and labeled as such.
-3. **Unverified items** — marked 待核实 and phrased as questions to resolve
-   (everything about HPCA 2028, registration fees, acceptance rates).
+3. **Items not stated or not published** — never stated as facts (everything about
+   HPCA 2028, 2027 registration fees, 2026 and 2027 acceptance rates).
 
 Treat any statement in the skills that presents class 2 or 3 as class 1 as a bug;
 fix it against the live official pages.

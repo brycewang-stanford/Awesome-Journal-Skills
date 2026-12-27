@@ -23,7 +23,7 @@ The **Journal of Corporate Finance** is an **Elsevier** journal publishing **ori
 4. **Evidence** → `jcf-data-analysis` (WRDS-era panels, robustness)
 5. **Exhibits** → `jcf-tables-figures` (self-contained tables, event-study plots)
 6. **Pitch** → `jcf-contribution-framing` (what is new and why it matters)
-7. **Prose** → `jcf-writing-style` (≤250-word abstract, author-date)
+7. **Prose** → `jcf-writing-style` (≤250-word abstract, consistent references)
 8. **Data** → `jcf-replication-and-data-policy` (Elsevier Option C)
 9. **Process** → `jcf-review-process` (single-anonymized, two+ reviewers)
 10. **Submit** → `jcf-submission` (Editorial Manager, US$340 fee preflight)
@@ -33,7 +33,7 @@ The **Journal of Corporate Finance** is an **Elsevier** journal publishing **ori
 
 - **US$340 non-refundable submission fee**, paid up front; not refunded on desk reject.
 - **Active desk-rejection** policy — clear the editor screen first.
-- **No fixed length ceiling** (待核实); shorter formats welcome.
+- **No fixed length ceiling** stated (none in the full September 2023 Guide); shorter formats welcome.
 
 ## Anti-patterns
 

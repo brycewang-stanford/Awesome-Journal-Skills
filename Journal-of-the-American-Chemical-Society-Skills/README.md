@@ -29,7 +29,7 @@ JACS imposes constraints that differ materially from physics letters, math journ
 | Bar | Significant chemical advance of **broad interest** | "More work" ≠ significance; breadth must be argued |
 | Evidence | Claims **fully supported** by characterization + controls | Asserted novelty/mechanism gets desk-rejected or torn apart |
 | New compounds | Full characterization + demonstrated **purity** | Missing EA/HPLC or clean ¹³C is a rigor red flag |
-| Crystal structures | Deposited with the **CCDC**; checkCIF-clean | Undeposited structures block acceptance |
+| Crystal structures | Deposited with the **CCDC**; checkCIF-clean | Deposit before submission, not after acceptance |
 | Mechanism | Supported by controls / kinetics / labeling | A drawn cycle with no probes is "speculative" |
 | Supporting Information | Complete procedures, full data, spectra copies, CIFs | "Data on request" is unacceptable |
 | Formats | **Article** and **Communication** | Choosing the wrong format invites a misfit critique |

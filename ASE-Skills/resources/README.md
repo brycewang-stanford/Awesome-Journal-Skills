@@ -3,7 +3,7 @@
 Action-oriented resources for the ASE skill pack. The `skills/` give advice; this directory lets
 an agent model an ASE-shaped paper, benchmark against verified exemplars, and prepare an
 open-science replication package for the double-anonymous, revision-capable ASE research track
-whose proceedings appear in both IEEE Xplore and the ACM Digital Library.
+whose publisher of record alternates (the IEEE Digital Library for ASE 2027).
 
 ## What's here
 
@@ -22,8 +22,8 @@ This is an **automated-software-engineering** conference pack: the center of gra
 AI4SE / SE4AI. Do not import the OpenReview/PMLR machinery of an ML-conference pack or the
 econometrics kit of a journal pack. ASE evidence is automated-SE evidence: real subject systems,
 credible tool baselines, sound program-analysis or empirical method, and an inspectable artifact
-carried through a double-anonymous, early-rejection-gated, Revision-capable review that publishes
-in both IEEE Xplore and the ACM Digital Library.
+carried through a double-anonymous, early-rejection-gated, Revision-capable review whose
+2027 publication of record is the IEEE Digital Library.
 
 ## Suggested workflow
 

@@ -99,4 +99,4 @@ JOM uses **APA** citation/reference style; configure your reference manager to A
 
 ## 6. Verify Before You Rely
 
-Editorial team, Department roster, submission links, formatting limits, fees, APC amount, and data/transparency policies change over time. Always confirm current requirements on the official ASCM/JOM page, the Wiley JOM Author Guidelines, and the JOM author-resource hub before submitting. Items not confirmed on an authoritative page are flagged **待核实** in `official-source-map.md`.
+Editorial team, Department roster, submission links, formatting limits, fees, APC amount, and data/transparency policies change over time. Always confirm current requirements on the official ASCM/JOM page, the Wiley JOM Author Guidelines, and the JOM author-resource hub before submitting. Items not confirmed on an authoritative page are flagged **需复核** in `official-source-map.md`.

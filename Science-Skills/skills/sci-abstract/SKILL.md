@@ -1,6 +1,6 @@
 ---
 name: sci-abstract
-description: Use when writing the two front-matter artifacts Science (AAAS) demands — the one-sentence summary for the table of contents and the ≤125-word single-paragraph abstract — both readable by any scientist and both leading with the quantified advance rather than the method. Late-stage polish skill for the flagship AAAS weekly.
+description: Use when writing the ≤125-word single-paragraph abstract that Science (AAAS) requires and an optional one-sentence summary used as a drafting aid — both readable by any scientist and both leading with the quantified advance rather than the method. Late-stage polish skill for the flagship AAAS weekly.
 ---
 
 # Abstract & One-Sentence Summary (sci-abstract)
@@ -9,14 +9,14 @@ description: Use when writing the two front-matter artifacts Science (AAAS) dema
 
 - Significance, framing, and format are settled (do this late).
 - The abstract reads like a method recap with no result.
-- There is no one-sentence summary, or it restates the title.
+- You cannot state the advance in one sentence, or the sentence restates the title.
 - The abstract exceeds ~125 words or is dense with jargon/acronyms.
 
-## Two distinct artifacts Science requires
+## Two distinct artifacts: one required, one optional
 
-### 1. One-sentence summary (≤ ~125 characters)
+### 1. One-sentence summary (optional, ≤ ~125 characters)
 
-A single declarative sentence for the table of contents and editors. It is **not** the title and **not** the first line of the abstract.
+*Science*'s initial and revised manuscript instructions do not ask for one (archive captures read 2026-12-28); other Science-family journals do. Use it to fix the advance before writing the abstract and cover letter. A single declarative sentence. It is **not** the title and **not** the first line of the abstract.
 
 - States the finding and its general point.
 - No undefined acronyms; readable by any scientist.
@@ -38,7 +38,7 @@ Recommended five-move structure (no labels in the text):
 
 - [ ] ≤ ~125 words (check the current author guidelines for the exact cap; treat 125 as the ceiling).
 - [ ] No subheadings, no citations, no figure/table references in the abstract.
-- [ ] Define any acronym on first use, or avoid it.
+- [ ] No abbreviations: *Science* asks authors not to use them in the abstract, so spell terms out.
 - [ ] At least one **quantified** result — not "significantly increased" but "increased 2.4-fold (P < 0.001)".
 - [ ] First sentence is comprehensible to a scientist outside the field.
 
@@ -55,14 +55,14 @@ Every claim of effect must carry a number somewhere in the paper, and the headli
 
 ## What the editorial board reads first
 
-Because Science triages most submissions in-house before any referee sees them, your one-sentence summary and abstract are frequently the *only* prose a professional editor reads before deciding to read further. Calibrate to that reality:
+Because Science triages most submissions in-house before any referee sees them, your title and abstract are frequently the *only* prose a professional editor reads before deciding to read further. Calibrate to that reality:
 
 | Editor's silent question | Where they look | What kills it |
 |--------------------------|-----------------|---------------|
-| "Would our general readership care?" | one-sentence summary | a subfield claim only specialists parse |
+| "Would our general readership care?" | title and abstract sentence 1 | a subfield claim only specialists parse |
 | "Is there a result, or just an approach?" | abstract sentences 3–4 | method recap with no quantified finding |
 | "Is this overstated?" | abstract last sentence | an implication asserted, not demonstrated |
-| "Can I send this summary to a referee verbatim?" | the whole summary | undefined acronyms, hedging stacks |
+| "Can I send this abstract to a referee verbatim?" | the whole abstract | undefined acronyms, hedging stacks |
 
 The abstract is one unstructured paragraph — unlike a structured clinical abstract (Background/Methods/Results/Conclusions). Do not import a NEJM/JAMA structured-abstract template; Science runs continuous prose with no labels.
 
@@ -70,8 +70,8 @@ The abstract is one unstructured paragraph — unlike a structured clinical abst
 
 A team finds that a single gut bacterium's enzyme degrades a common drug, explaining why some patients respond and others do not. Walk the moves (numbers illustrative only):
 
-- **One-sentence summary** (≈110 chars): "A single gut-microbial enzyme inactivates a widely used drug, explaining variable patient response."
-- **Abstract** (≈120 words, prose): *Stake* — drug response varies unpredictably between patients. *Gap* — the gut microbiome was suspected but no mechanism was known. *Approach* — we screened 412 isolates and reconstituted the activity in vitro. *Result* — one enzyme reduced active-drug levels by 73% (95% CI 65–80%; P < 0.001), and its abundance predicted response in a 96-patient cohort (AUC 0.84). *Implication* — microbial enzymology may be a general, modifiable axis of drug variability.
+- **One-sentence summary** (99 chars): "A single gut-microbial enzyme inactivates a widely used drug, explaining variable patient response."
+- **Abstract** (≈120 words, prose): *Stake* — drug response varies unpredictably between patients. *Gap* — the gut microbiome was suspected but no mechanism was known. *Approach* — we screened 412 isolates and reconstituted the activity in vitro. *Result* — one enzyme reduced active-drug levels by 73% (95% confidence interval, 65 to 80%; P < 0.001), and its abundance predicted response in a 96-patient cohort (area under the curve, 0.84). *Implication* — microbial enzymology may be a general, modifiable axis of drug variability.
 
 Notice: the headline number (73%, CI, P) sits in the abstract, not buried in a figure; the last sentence reaches a broad audience (pharmacology, microbiology, clinical medicine) without claiming proof of causation in humans.
 
@@ -86,15 +86,15 @@ Notice: the headline number (73%, CI, P) sits in the abstract, not buried in a f
 
 ## Calibration anchors (confirm against current author guidelines)
 
-- One-sentence summary: target ≤ ~125 characters; it is a distinct required field, not the first abstract line.
-- Abstract: target ≤ ~125 words, single paragraph, no subheadings, no citations, no figure references.
+- One-sentence summary: target ≤ ~125 characters; optional for *Science*, and not the first abstract line.
+- Abstract: target ≤ ~125 words, single paragraph, no subheadings, no citations, no abbreviations, no figure references.
 - Exactly one paragraph — the convention is firm even as the word ceiling may shift; verify the current cap.
 - At least one quantified headline effect with uncertainty; zero-number abstracts are unfinished.
 
 ## Output format
 
 ```
-【One-sentence summary】 "..." (char count: N ≤ 125)
+【One-sentence summary】 optional: "..." (char count: N ≤ 125)
 【Abstract】 single paragraph (word count: N ≤ 125)
 【Five moves present?】 context / gap / approach / quantified result / implication
 【Quantified headline result?】 yes/no + the number

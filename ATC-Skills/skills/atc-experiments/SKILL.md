@@ -7,7 +7,7 @@ description: Use when designing or auditing the evaluation of an ATC (ACM SIGOPS
 
 Match the evidence to the claim. ATC is the systems community's **implementation-and-measurement**
 venue: reviewers read for measured behavior on a real system, not asymptotics or accuracy on a
-dataset. In round two, 3-4 reviewers close to your subarea will open the artifact and probe whether
+dataset. In round two, reviewers close to your subarea may open the artifact and will probe whether
 the numbers are end-to-end, fair, and honest about cost. Design the evaluation so their first three
 objections are already answered.
 

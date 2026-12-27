@@ -24,6 +24,7 @@ AEJ: Micro referees are subject-matter experts who **verify proofs** and judge *
 - A short **cover note** to the editor summarizing the main changes and how the central concern was met.
 - **Point-by-point** replies: quote the comment, state the change, point to the page/line and the new/updated proposition or proof.
 - **Concede gracefully** where the referee is right; **defend with argument** (not assertion) where you disagree, and offer a compromise (a remark, a restricted claim) when full concession is wrong.
+- **Anonymize the letter**: the submission guidelines require response letters, like the manuscript, to carry no author-identifying information.
 - Keep a **changelog** of every result that moved (new propositions, relabeled lemmas, added extensions).
 
 ### Triage the reports before drafting
@@ -46,6 +47,7 @@ Not all comments carry equal weight. Sort them:
 - [ ] Claims re-bounded where a referee found them too broad
 - [ ] Concede where right; defend with argument where not; offer compromises
 - [ ] Changelog of moved/added results kept for the editor and referees
+- [ ] Response letter, manuscript and Supplemental Appendix anonymized
 - [ ] Replication package / proof appendix updated to match the revision
 
 ## Anti-patterns

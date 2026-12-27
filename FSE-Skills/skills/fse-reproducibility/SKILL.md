@@ -5,9 +5,9 @@ description: Use when strengthening ESEC/FSE reproducibility and open-science ev
 
 # FSE Reproducibility
 
-Use this before submission and again before camera-ready. FSE's open-science posture makes
-reproducibility a scored dimension, not a courtesy: the double-anonymous review already expects an
-inspectable artifact, and the PACMSE camera-ready expects a permanent one. The goal is that a
+Use this before submission and again before camera-ready. FSE's open-science policy makes
+reproducibility more than a courtesy: the submission is asked for a replication package or a reason
+for its absence, and the PACMSE camera-ready expects a permanent one. The goal is that a
 competent reader could rebuild your evidence and reach your conclusions.
 
 ## Evidence map
@@ -32,7 +32,7 @@ competent reader could rebuild your evidence and reach your conclusions.
 | "We interviewed P developers" | Nothing (privacy cited vaguely) | Anonymized codebook, protocol, and aggregate data; stated ethics limits |
 | "The model produced Y" | Live API described | Cached prompts and raw responses, model IDs and dates |
 
-"Available on request" is treated as *not available* at FSE; convert every such line into a
+Treat "available on request" as *not available*; convert every such line into a
 concrete, anonymized artifact or an explicit, justified exception.
 
 ## Provenance pinning
@@ -67,7 +67,7 @@ sentence about the parts (raw identities, private repositories) that cannot be s
 
 ## Consistency and camera-ready pass
 
-- Before submission: every scored number traces to the artifact; the Data Availability statement
+- Before submission: every reported number traces to the artifact; the Data Availability statement
   matches reality; the artifact is anonymized (no owner strings, cluster paths, or lab names).
 - Before camera-ready: swap anonymized links for permanent, DOI-issuing archives, and align the
   statement with the ACM artifact badges you are pursuing (`fse-artifact-evaluation`).

@@ -6,7 +6,7 @@
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Journal](https://img.shields.io/badge/journal-MISQ-7a1f2b)](https://misq.umn.edu/)
-[![Index](https://img.shields.io/badge/index-AIS%20Senior%20Scholars'%20Basket-1f6feb)](https://misq.umn.edu/)
+[![Index](https://img.shields.io/badge/index-AIS%20Senior%20Scholars'%20List-1f6feb)](https://aisnet.org/research/seniorscholarsbasket/)
 [![Claude Code](https://img.shields.io/badge/agent-Claude%20Code-cc785c)](https://github.com/anthropics/claude-code)
 
 English | [简体中文](README.zh-CN.md)
@@ -15,7 +15,7 @@ Agent skill stack for manuscripts targeted at **MIS Quarterly (Management Inform
 
 This repository is opinionated. It is **not** a generic "tech writing" or "social-science methods" toolbox. It is a **MISQ-specific** stack built around MISQ's defining trait: it is **pluralistic across four IS research traditions — behavioral, design science, economics, and organizational** — and rewards a rigorous theory contribution within any of them, including cross-tradition blends. Crucially, MISQ is the canonical home of **IS design science research** (the Hevner et al. 2004 lineage), a contribution mode absent from most behavioral-only top journals. The stack covers tradition-aware topic selection, theory/design-theory development, literature positioning, genre-matched design and analysis, contribution framing, page-limit-aware exhibits and prose, ScholarOne submission with a pluralistic transparency commitment, the Senior-Editor/Associate-Editor double-anonymous review process, and multi-round revision.
 
-> Durable norms only. Editors, fees, exact page limits, the abstract format, and policies change — always verify on the official MISQ submission/instructions pages and the current MISQ Style Guide.
+> Durable norms only. Editors, fees, exact page limits, the abstract format, and policies change — always verify in the current official MISQ submission guidelines and policy pages.
 
 ---
 
@@ -27,13 +27,13 @@ MISQ imposes constraints that differ materially from management, economics, or C
 |-------------------------|---------------------------------------------------------------------|------------------------------------------------------------------|
 | Discipline              | Information systems — the IT artifact must be central               | Management/economics/CS papers with incidental IT are off-fit    |
 | Paradigm                | **Pluralistic**: behavioral, design science, economics, organizational | Pick the tradition; it sets the category, method, and contribution |
-| Distinctive genre       | First-class **Design Science** track (Hevner et al. 2004)          | Build *and evaluate* an IT artifact; design principles are the contribution |
+| Distinctive genre       | First-class **Design Science** tradition (Hevner et al. 2004)          | Build *and evaluate* an IT artifact; design principles are the contribution |
 | Length                  | **Page** limits that count **everything** (text, tables, figures, refs, appendices) | Over-length manuscripts are returned; supplements discouraged    |
 | Categories              | Research Article (55 pp), Research Note (30 pp), Methods Article (55 pp), Theory Development (55 pp), Theory-Generative Research Synthesis (65 pp), Issues & Opinions (30 pp), Research Commentary (30 pp, invited) | Self-select the genre up front |
 | Transparency            | Pluralistic, genre-appropriate commitment uploaded at submission    | Procedures/code sufficient for replication; not one mandated standard |
 | Review                  | **Double-anonymous**; SE + AE then external reviewers; **SE owns the decision** | No identifying info in the manuscript; multi-round revision normal |
 | Service                 | By submitting, authors agree to review up to **three papers/year**  | A reciprocal obligation                                          |
-| Style                   | MISQ Style Guide; APA 7th; in-text citation **leads with the information, not the author** | Configure your reference manager accordingly |
+| Style                   | MISQ submission guidelines; APA 7th; in-text citation **leads with the information, not the author** | Configure your reference manager accordingly |
 
 Generic "scientific writing" or "social-science methods" packs do not address these constraints.
 
@@ -117,7 +117,7 @@ misq-rebuttal
 
 ### Resources
 
-- [`resources/official-source-map.md`](resources/official-source-map.md) — every MISQ fact with its official URL, accessed 2026-06-01, with unverified items marked 待核实
+- [`resources/official-source-map.md`](resources/official-source-map.md) — every MISQ fact with its official URL, last re-verified 2026-12-28, with what the pages do not state
 - [`resources/external_tools.md`](resources/external_tools.md) — IS research tools by tradition (platform/digital-trace data, PLS/CB-SEM, causal econometrics, design-science build/evaluate stacks)
 
 ---

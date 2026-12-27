@@ -28,7 +28,7 @@ Outcomes to plan for:
 
 ## Reading the letter for the binding constraint
 
-- **"Effect in search of a process / mechanism unclear"** — the central JCP demand. Expect to add a **manipulated-mediator or moderation-of-process** study. This is the make-or-break.
+- **"Effect in search of a process / mechanism unclear"** — the central JCP demand. Expect to add a **manipulated-mediator or moderation-of-process** study. This is the make-or-break for a Research Article; for a Research Report the guidelines say inconclusive process evidence is not in itself a reason to reject, unless an alternative explanation is obvious and more compelling.
 - **"Alternative explanation not ruled out"** — design a study (or moderation) that your process predicts and the rival does not.
 - **"Underpowered / not pre-registered / robustness"** — replicate at higher power, pre-register the confirmatory follow-up.
 - **"Stimulus-bound / generalizability"** — add operationalizations, populations, or a consequential DV.

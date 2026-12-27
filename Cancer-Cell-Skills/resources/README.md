@@ -11,7 +11,7 @@ exemplars. Pair these with the relevant `skills/cc-*/SKILL.md`.
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | See a before→after rewrite of a Cancer Cell **Summary + opening** in Cell Press house style — the mechanistic arc (context → orthogonal validation → mechanism → translational significance) with calibrated verbs. Illustrative **fictional** paper; no real facts. |
 | [`exemplars/library.md`](exemplars/library.md) | Benchmark against **real, web-verified Cancer Cell papers** organized by topic × method. Each confirmed on `cell.com/cancer-cell` (DOI `10.1016/j.ccell...` or legacy `S1535-6108`/`j.ccr`). Design positioning only — no fabricated numbers. Includes a sibling-confusion guardrail. |
 | [`external_tools.md`](external_tools.md) | External tools and services referenced by the pack (deposition, reporting, image-integrity, nomenclature). |
-| `official-source-map.md` | **Cancer Cell-specific policy & facts** (submission portal, STAR Methods / Key Resources Table, data/code deposition, scope, do-not-misattribute list) — the authoritative pack policy source. *Not yet vendored into this pack; until it is, treat the per-skill `cc-*/SKILL.md` policy sections as authoritative and verify against the Cell Press author guide.* |
+| [`official-source-map.md`](official-source-map.md) | **Cancer Cell-specific policy & facts** (submission portal, STAR Methods / Key Resources Table, data/code deposition, scope, do-not-misattribute list) — the authoritative pack policy source. Re-verify volatile items against the Cell Press author pages. |
 
 ## Discipline note — no econometric code kit vendored
 

@@ -20,10 +20,13 @@ no opinion, policy, theory-only, historical, or journalistic pieces) before and 
 
 1. **Triple-blind.** Reviewing is "based on the anonymity of the author and the confidentiality of
    readers' and editors' reports." **Author anonymity is preserved through the editorial
-   decision-making process.** Reviewers and handling editors are anonymous to authors. **All**
+   decision-making process.** Author names are hidden from reviewers, and from
+   editors until after the final decision; reviewer names are not revealed to authors. **All**
    manuscripts — including commissioned review articles — go through triple-blind review.
 2. **Reviewers.** Referees are drawn from the social-science community; published articles "have usually
    been reviewed by **at least two non-Princeton reviewers** and often … one of the editors."
+   Two negative reviews mean automatic rejection; when reviews split, the board deliberates further
+   (editorial policies, Hopkins Press page).
 3. **Timeline.** Authors "can expect to receive decisions on their submissions **within four months**"
    in the contributor guidelines; the journal's own authors page
    now says **four to six months**. Plan for the longer figure.
@@ -43,7 +46,7 @@ no opinion, policy, theory-only, historical, or journalistic pieces) before and 
   or data) should be disclosed **in a prominent location in the submitted manuscript**, naming the tool
   and how it was used.
 - The current authors page reportedly says that submissions not immediately desk rejected are run, in
-  whole or in part, through an AI detector (search rendering only; 待核实). Word the disclosure so it does not identify the authors.
+  whole or in part, through an AI detector (search rendering only; 需复核). Word the disclosure so it does not identify the authors.
 
 ## Ethics / human subjects
 

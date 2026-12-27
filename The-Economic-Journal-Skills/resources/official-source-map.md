@@ -20,7 +20,9 @@ fees, charges, and special-issue calls can change.
   of modern economics; publishes high-quality economic research in **all fields
   of economics** for a **broad international readership**; current homepage
   submit link points to **Editorial Express**; online ISSN **1468-0297** and
-  print ISSN **0013-0133**.
+  print ISSN **0013-0133**. Re-read 2026-12-28: submissions "should be technically
+  well-crafted, make a substantial contribution to the subject" and "be of broad
+  interest to economists at large".
 - <https://academic.oup.com/ej/pages/general_instructions> — Instructions to
   Authors. Verifies: submission through **Editorial Express**; all submissions
   are first reviewed by one of the journal editors; manuscripts not instantly
@@ -124,6 +126,11 @@ fees, charges, and special-issue calls can change.
   fixed seeds; after successful checks authors publish the package in the EJ
   Zenodo community.
 
+- <https://datacodestandard.org/journals/> — Data and Code Availability Standard
+  (DCAS), list of endorsing journals. Read 2026-12-28: lists the *Economic Journal*
+  (and the *Econometrics Journal*). The EJ pages above do not mention DCAS
+  themselves; they strongly recommend a README template.
+
 ## Facts used in the skills
 
 | Fact | Official source |
@@ -139,6 +146,7 @@ fees, charges, and special-issue calls can change.
 | Resubmissions have no fee; non-refund for desk rejects | RES submission-fee policy |
 | Accepted-author abstract <=100 words; short title <=40 characters; keywords <=20 characters each | Guide for Accepted Authors |
 | Author-date / Harvard-style references; alphabetical then chronological reference list; data and replication packages cited | Guide for Accepted Authors |
+| DCAS-endorsed | datacodestandard.org list of endorsing journals |
 | Pre-acceptance reproducibility checks; final publication only after results checked | Instructions to Authors; EJ Data Editor site |
 | Data exemption requested at first submission through Editorial Express and cover letter | Instructions to Authors; EJ Data Editor before-submit page |
 | Replication package contents: README, raw data, variable docs, non-proprietary data copy, code, seeds, data citations | Instructions to Authors; EJ Data Editor package page |

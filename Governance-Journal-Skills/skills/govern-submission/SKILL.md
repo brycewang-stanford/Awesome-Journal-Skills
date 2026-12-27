@@ -61,7 +61,7 @@ volatile specifics on the official page before relying on them.
 
 ### Transparency & format
 - [ ] **Data Availability Statement** included and matched to real materials
-- [ ] DOI-citable repository (Dataverse/OSF/Zenodo) identified where data/code are shared
+- [ ] DOI-citable repository (Dataverse/Zenodo) identified where data/code are shared
 - [ ] **AI Use Declaration Statement** complete, if generative AI was used
 - [ ] Citations in one consistent style
 - [ ] **ORCID iD** ready

@@ -64,7 +64,7 @@ flavor wrong hurts in both directions:
 | Rule | What it means in practice |
 |---|---|
 | No author names, affiliations, or emails on or in the submission | Delete the author block; scrub `\thanks`, grant lines, and PDF metadata |
-| Dissemination stays free | Posting to arXiv, giving talks, and circulating drafts are all explicitly permitted |
+| Dissemination stays free | Authors may share ideas and draft versions "as they normally would"; the SODA 2023 call named arXiv and talks explicitly |
 | Important references must not be omitted or anonymized | Cite your own prior work normally, in third person — hiding it is the violation |
 | Anonymity is best-effort, not forensic | Reviewers who recognize the arXiv version are not a policy problem; a signed PDF is |
 

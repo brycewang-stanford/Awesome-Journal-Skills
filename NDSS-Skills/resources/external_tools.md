@@ -13,7 +13,7 @@ every symposium, and the 2027 edition already broke the venue's oldest constant 
 - NDSS 2027 Call for Artifacts: https://www.ndss-symposium.org/ndss2027/submissions/call-for-artifacts/
 - Cycle HotCRP sites: https://ndss27-summer.hotcrp.com/ · https://ndss27-fall.hotcrp.com/
 - NDSS 2027 organizing committee: https://www.ndss-symposium.org/ndss2027/leadership/organizing-committee/
-- Artifact-evaluation platform (2026 anchor): https://secartifacts.github.io/ndss2026/call
+- Artifact-evaluation platform: https://secartifacts.github.io/ndss2027/call
 - Test of Time award: https://www.ndss-symposium.org/ndss-test-of-time-award/
 - dblp stream for attribution checks: https://dblp.org/db/conf/ndss/index.html
 - Internet Society NDSS program page: https://www.internetsociety.org/action-plan/ndss-symposium/

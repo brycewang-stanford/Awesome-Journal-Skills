@@ -74,6 +74,7 @@ and 2) were not read: open them yourself before filling the form.
 | 17 | https://libraries.acm.org/acmopen/apc-list-pricing | ACM APC list pricing: journal articles processed after 1 January 2027 return to list price (USD 1,300 member / 1,800 non-member); 2027 subsidy only for conference proceedings and Proceedings of the ACM | 2026-12-27 (search rendering; direct fetch HTTP 403) |
 | 18 | https://s2026.siggraph.org/program/technical-papers/ | SIGGRAPH 2026 call (historical): dual-track model, 7-page cap, acmart 2.16, APC USD 250 / 350 | 2026-11-24 |
 | 19 | https://s2026.siggraph.org/anonymity-policy/ | SIGGRAPH 2026 anonymity policy (historical) | 2026-11-24 |
+| 20 | https://dl.acm.org/doi/10.1145/3815597 | TOG 45(4) editorial by Technical Papers Chair Mirela Ben-Chen: SIGGRAPH 2026 received 1,177 complete submissions (216 journal-only, 961 dual-track) and accepted 327 papers (132 Journal, 195 Conference), 27% overall | 2026-12-27 (abstract read directly in the Crossref record, https://api.crossref.org/works/10.1145/3815597; dl.acm.org refuses automated fetches) |
 
 ## Verified facts used in skills (SIGGRAPH 2027 call, read 2026-12-27)
 
@@ -110,7 +111,7 @@ and 2) were not read: open them yourself before filling the form.
   higher** ("earlier versions ... will not produce a valid submission"), TAPS-accepted packages only;
   LuaLaTeX with TeX Live 2025 or newer recommended; pages numbered and carrying the paper ID; Adobe PDF
   only, fonts embedded. Non-conforming papers "will be desk rejected" (sources 1, 2).
-- **Double-blind, four full reviews** (secondary plus three or more tertiary; the primary moderates and
+- **Double-blind, at least four full reviews** (secondary plus three or more tertiary; the primary moderates and
   writes no full review). Acknowledgements out, PDF metadata clean, no recognisable narrator; own
   published work in the third person; overlapping work under review elsewhere cited anonymously and
   supplied; a public prepublication of the same work is **not** cited but listed in the form's hidden
@@ -164,7 +165,8 @@ and 2) were not read: open them yourself before filling the form.
   for 2027 conferences (source 1). ACM's list-pricing page limits the 2027 subsidy to conference
   proceedings and Proceedings of the ACM, and returns journal articles processed after 1 January 2027 to
   list price, USD 1,300 / 1,800 (source 17). A Journal (TOG) paper may therefore cost the higher amount;
-  which rate applies is **待核实** - ask before budgeting.
+  which rate applies is **待核实**: the call does not separate Journal from Conference papers, and TOG's
+  own open-access page refuses automated reading (tried 2026-12-27). Ask before budgeting.
 - **Portal:** Linklings, `ssl.linklings.net/conferences/siggraph/`; questions to
   `papersadmin@siggraph.org`, not to the chair (sources 1, 2).
 - **Double submission inside SIGGRAPH:** the same work cannot go to Technical Papers and Talks at once;
@@ -197,8 +199,9 @@ double-blind, four reviews; Chair Ravi Ramamoorthi, Assistant Chair Huamin Wang;
 
 ## Reported facts (secondary renderings; labeled as such)
 
-- **SIGGRAPH 2026 received more than 1,120 Technical Papers submissions** (ACM SIGGRAPH press release /
-  blog rendering); the exact accept count is **待核实**.
+- **SIGGRAPH 2026** received **1,177** complete submissions and accepted **132 Journal + 195
+  Conference = 327** papers, 27% overall (source 20). The earlier ACM SIGGRAPH blog figure was "more
+  than 1,120".
 - **SIGGRAPH 2025** received **more than 970** submissions and accepted **132 Journal + 174 Conference =
   306** papers (~31.5%) (source 10 rendering). A prior-cycle reference point, not a quota.
 
@@ -220,13 +223,14 @@ Editor-in-Chief for the rolling direct-submission stream; do not conflate the tw
 
 - **SIGGRAPH Asia 2027** Technical Papers call: dates, page rule and track model not published (checked
   2026-12-27).
-- Whether the subsidised APC covers SIGGRAPH 2027 Journal (TOG) papers (**待核实**).
+- Whether the subsidised APC covers SIGGRAPH 2027 Journal (TOG) papers (**待核实**; see the APC entry for
+  what was tried).
 - Prior-work cut-off: the call says 14 December 2026, reviewer instructions 31 October 2026.
 - The call's deadline widget labels 21 January 2027 "Submissions Form & Conflicts" while the call text
   and FAQ put conflicts at 29 January 2027; enter them by 21 January to be safe.
 - Linklings sample-form fields, and the current siggraph.org author instructions (not readable by
   automated fetch).
-- Exact SIGGRAPH 2026 acceptance count (**待核实**).
+- Settled 2026-12-27: the SIGGRAPH 2026 submission and acceptance counts (source 20).
 
 ## Machine-readable submission rules
 
@@ -241,7 +245,7 @@ python3 tools/venue_rules.py --check fails if the two disagree.
   "rules": {
     "main_text_pages_max": {"value": 9, "source": "https://s2027.siggraph.org/program/technical-papers/", "note": "applies only to eligibility for acceptance as a Conference Paper (figures and tables count, references do not); SIGGRAPH 2027 sets no page limit on submissions, and longer papers are considered for the Journal. SIGGRAPH Asia 2026 (last published Asia call): 7 pages dual-track; SIGGRAPH Asia 2027 not published yet"},
     "page_limit_includes_references": {"value": false, "source": "https://s2027.siggraph.org/program/technical-papers/"},
-    "review_mode": {"value": "double-blind", "source": "https://s2027.siggraph.org/program/technical-papers/", "note": "SIGGRAPH 2027; four full reviews per paper"},
+    "review_mode": {"value": "double-blind", "source": "https://s2027.siggraph.org/program/technical-papers/", "note": "SIGGRAPH 2027; at least four full reviews per paper"},
     "anonymized_supplement_required": {"value": true, "source": "https://s2027.siggraph.org/program/technical-papers/"},
     "conditional_statements": {"value": ["ai_use_disclosure"], "source": "https://s2027.siggraph.org/program/technical-papers/", "note": "disclose generative-AI use that generates new content (beyond grammar correction), per the ACM Policy on Authorship"},
     "cover_letter": {"value": "optional", "source": "https://s2027.siggraph.org/program/technical-papers/", "note": "anonymous cover letter in the supplemental, labelled 'For review only', for overlapping work under review elsewhere; expected when resubmitting with reviewer continuity"},
@@ -252,7 +256,7 @@ python3 tools/venue_rules.py --check fails if the two disagree.
     "preprint_policy": {"value": "arXiv/tech-report preprints allowed but must not mention SIGGRAPH review, the submission ID, or use ACM TOG/conference format; not cited in the paper but listed in the hidden Prepublication field; no publicity from 14 January 2027 until the decision", "source": "https://s2027.siggraph.org/anonymity-policy/"},
     "llm_policy": {"value": "ACM Policy on Authorship: disclose generative-AI use beyond grammar correction; citations of non-existent material and hidden prompts or text aimed at reviewers lead to rejection", "source": "https://s2027.siggraph.org/program/technical-papers/"},
     "data_code_policy": {"value": "code and data encouraged as anonymized supplemental, absence not penalised; external repo link only if fully anonymized with a verifiable pre-deadline timestamp; community GRSI replicability stamp is separate and voluntary", "source": "https://s2027.siggraph.org/technical-papers-submissions-faq/"},
-    "apc": {"value": "none for a corresponding author at an ACM Open institution; otherwise USD 500 (ACM/SIG member) / 750 (non-member), the subsidised rate stated for 2027 conferences", "source": "https://s2027.siggraph.org/program/technical-papers/", "note": "ACM's list-pricing page returns journal articles to list price (USD 1,300 / 1,800) in 2027; whether Journal (TOG) papers get the subsidised rate is unconfirmed"},
+    "apc": {"value": "none for a corresponding author at an ACM Open institution; otherwise USD 500 (ACM/SIG member) / 750 (non-member), the subsidised rate stated for 2027 conferences", "source": "https://s2027.siggraph.org/program/technical-papers/", "note": "ACM's list-pricing page returns journal articles to list price (USD 1,300 / 1,800) in 2027; whether Journal (TOG) papers get the subsidised rate is not settled by either page (read 2026-12-27)"},
     "abstract_words_max": {"value": null, "note": "not stated on the SIGGRAPH 2027 pages read 2026-12-27 (a separate 50-word website summary is requested only after acceptance)"}
   }
 }

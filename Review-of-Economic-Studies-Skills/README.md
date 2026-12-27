@@ -29,9 +29,9 @@ REStud sits alongside AER / QJE / JPE / Econometrica but its center of gravity i
 | Hallmark contribution | A new model, a new identification strategy, or a striking new fact| "Competent application of a known toolkit" is not enough           |
 | Bar                   | Originality + technical excellence + elegance                     | The economic payoff must be legible quickly                        |
 | Identification        | State-of-the-art causal design **or** rigorous structural ID      | TWFE, weak IV, naive RDD are flagged; assumptions stated explicitly |
-| Theory                | Complete, correct proofs in an **online appendix**                | Theory without a clear economic payoff is rejected                 |
-| References            | Author-date (Harvard) style                                       | Numbered-reference style is off-house                              |
-| Replication           | Data/code required for accepted empirical papers (OUP policy)     | Plan the deposit early; verify current rules                       |
+| Theory                | Key proofs (or a sketch) in the paper, the rest in an **online appendix** | Theory without a clear economic payoff is rejected                 |
+| References            | Author-date (Harvard) style                                       | Published-article practice; the guidelines name no style           |
+| Replication           | Data/code required for accepted empirical papers (REStud policy)  | Plan the deposit early; verify current rules                       |
 | Refereeing            | Demanding referees; strong papers developed across rounds         | Treat the R&R as collaboration, not a verdict                      |
 | Young scholars        | REStud Tour / May Meetings showcase junior work                   | One sharp contribution beats a sprawling paper                     |
 
@@ -106,11 +106,11 @@ restud-rebuttal
 | `restud-topic-selection`      | Top-5 bar test + one-sentence original-contribution template       |
 | `restud-literature-positioning`| Confront the closest 3–5 papers; state the marginal contribution  |
 | `restud-identification`       | State-of-the-art causal design (DID / IV / RDD / SCM / RCT)        |
-| `restud-theory-model`         | Model development; proofs to the online appendix; economic payoff  |
+| `restud-theory-model`         | Model development; key proofs in the paper, the rest online; economic payoff |
 | `restud-robustness`           | Referee-anticipating checks; no result hinging on one specification |
 | `restud-tables-figures`       | Booktabs tables, vector figures, one result per exhibit            |
 | `restud-writing-style`        | Clear, economical prose; result-forward intro & abstract; author-date |
-| `restud-replication-package`  | Data/code deposit, README, reproducibility audit (verify OUP policy) |
+| `restud-replication-package`  | Data/code deposit, README, reproducibility audit (verify REStud policy) |
 | `restud-referee-strategy`     | Map the referee pool; pre-empt the objections before submission    |
 | `restud-submission`           | Pre-submission preflight + manuscript template (title page, format) |
 | `restud-rebuttal`             | R&R response-letter structure; triage and revise-first discipline  |

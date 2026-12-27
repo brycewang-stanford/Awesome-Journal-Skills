@@ -115,13 +115,13 @@ in `jop-review-process`.
 | Trigger | Why it bounces | The fix before you upload |
 |---------|----------------|---------------------------|
 | Measured at a word count, not pages | JOP counts double-spaced 12-pt pages incl. notes/refs/exhibits | Re-measure the formatted PDF; cut to the appendix |
-| Shrunk spacing/exhibits to "save pages" | Violates the format spec | Format to spec, then cut content, not spacing |
+| Shrunk spacing/exhibits to "save pages" | Violates the format spec | Double-space text, notes, and references (tables and figures may be single-spaced), then cut content |
 | Author name in a footnote or PDF metadata | Breaks double-blind | Strip metadata; scrub acknowledgments and self-refs |
 | Long paper into the Short Article category | Mismatched scope and length | Confirm category against the measured page count |
 
 ## Worked micro-example (illustrative)
 
-A hypothetical comparative-politics paper measures 11,800 words and clears the AJPS word ceiling, so the
+A hypothetical comparative-politics paper measures 9,800 words and clears the 10,000-word AJPS ceiling, so the
 author assumes it is short enough. Formatted to JOP's spec — double-spaced, 12-pt, with the reference list
 and four exhibits counted — it lands at 39 pages (illustrative), four over the Research Article cap. The
 fix is not deleting analysis: two regression-grid tables and a balance table move to the appendix, the

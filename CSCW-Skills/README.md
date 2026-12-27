@@ -9,13 +9,14 @@ evidence, submitting into a journal-model pipeline, surviving Revise-and-Resubmi
 rounds with the same reviewers, and landing a PACMHCI article plus a conference
 talk.
 
-Official basis re-checked on **2026-11-24**: the CSCW 2027 site, Submit and
+Official basis re-checked on **2026-12-27**: the CSCW 2027 site, Submit and
 organizing-committee pages, the rolling CFP and track guidelines for CSCW 2027 and
 beyond, the CSCW 2026 Call for Papers, review-process FAQ and decision blog posts,
 the ACM Digital Library PACMHCI CSCW track, and dblp. `cscw.acm.org` was read
 directly; `dl.acm.org`, Manuscript Central and the ACM CSCW Medium blog refused
-automated access, so the detailed July 2026 rolling CFP was read from an Internet
-Archive capture; the full trail, including every item marked 待核实, is in
+automated access, so the PACMHCI CSCW track page was read through search results and the
+detailed July 2026 rolling CFP from an Internet Archive capture; the full trail,
+including every item marked 待核实, is in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## What makes CSCW different from its siblings
@@ -28,7 +29,7 @@ to being one structurally. These verified mechanics drive the advice in the skil
   issues (e.g., Vol. 8: CSCW1 April 2024 with 209 papers, CSCW2 November 2024 with
   171), not in a standalone proceedings volume.
 - **Revise-and-Resubmit is the main sequence.** In the last fixed cycle, 66.2% of
-  papers surviving external review received R&R, and revised papers return to the
+  externally reviewed papers received R&R, and revised papers return to the
   **same reviewers**. The response letter, not a rebuttal box, is the venue's
   persuasion instrument.
 - **The deadline is gone.** The May 14, 2025 deadline (PCS) was the last fixed
@@ -36,7 +37,7 @@ to being one structurally. These verified mechanics drive the advice in the skil
   submissions to PACM HCI/CSCW** (ToCHI acceptances in CSCW scope also earn a
   slot) — via Manuscript Central (mc.manuscriptcentral.com/pacmhci) under an
   editorial board with EiCs Amy Bruckman and Eric Gilbert and decisions in roughly
-  3-4 months, per the July 2026 rolling CFP.
+  3-4 months (the pace is from the July 2026 rolling CFP).
 - **Length is a claim, not a limit.** No page cap; instead a scrutiny band
   (roughly 5,000-12,000 words) and an explicit desk-reject ground for length
   incommensurate with contribution.
@@ -68,7 +69,7 @@ to being one structurally. These verified mechanics drive the advice in the skil
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Ten official sources with URLs and access dates, verified facts, and the explicit 待核实 list. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Eighteen numbered sources with URLs and access dates, verified facts, and the explicit 待核实 list. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces plus five author-side verification passes to run before upload. |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Five verified CSCW papers — four Lasting Impact Award winners plus a PACMHCI-era anchor — spanning the venue's methods registers. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional moderation-team study's abstract and introduction rebuilt from individual-user to group-level framing. |
@@ -131,7 +132,7 @@ CSCW-Skills/
 5. **After acceptance** — `cscw-camera-ready` for the two tracks, and
    `cscw-artifact-evaluation` for the public release.
 
-## Anchor facts (snapshot of 2026-11-24, not permanent rules)
+## Anchor facts (snapshot of 2026-12-27, not permanent rules)
 
 - **CSCW 2027:** Philadelphia, PA, USA, **October 16-20, 2027** (Loews Philadelphia
   Hotel); General Chairs Louise Barkhuus and Andrew Miller, Technical Program Chairs
@@ -143,11 +144,11 @@ CSCW-Skills/
 - **Final fixed cycle (feeds CSCW 2026):** submissions May 14, 2025, 12:00 EDT on
   PCS → Revise-for-External-Review resubmissions September 16, 2025 → external-review
   decisions November 11, 2025 (33.8% final, 66.2% R&R) → R&R due January 13, 2026 →
-  final decisions late March 2026 (152 accepted, 44 rejected).
+  final decisions March 18 and April 10, 2026 (152 accepted, 44 rejected).
 - **Rolling model (CSCW 2027+):** no deadlines; five tracks (Design/Theory, Mixed
-  Methods, Qualitative, Quantitative, Systems); per the July 2026 rolling CFP,
+  Methods, Qualitative, Quantitative, Systems);
   Manuscript Central (mc.manuscriptcentral.com/pacmhci), EiCs Amy Bruckman and Eric
-  Gilbert, ~3-4 months to decision; publication in PACMHCI; presentation optional.
+  Gilbert; ~3-4 months to decision per the July 2026 rolling CFP; publication in PACMHCI; presentation optional.
 - **Format:** single-column ACM Small (acmsmall) template; no length cap;
   5,000-12,000 word scrutiny band; anonymous review with author names,
   affiliations, and identifying grant details removed; LLM-generated text must be
@@ -161,8 +162,8 @@ Three classes of statement are kept distinguishable throughout the pack:
    map (e.g., the May 2025 cycle statistics, the rolling platform).
 2. **Reported facts** — found in secondary renderings and labeled as such.
 3. **Unverifiable-at-check-time items** — marked 待核实 and phrased as questions
-   to resolve (e.g., the date the conference program is set, live confirmation of
-   the Manuscript Central portal and EiCs, TAPS specifics, registration rules).
+   to resolve (e.g., whether the CSCW 2026 LLM marking rule still applies to
+   rolling papers, Manuscript Central file limits, TAPS specifics).
 
 If any skill statement presents class 2 or 3 material as class 1, treat it as a
 bug and fix it against the live official pages.

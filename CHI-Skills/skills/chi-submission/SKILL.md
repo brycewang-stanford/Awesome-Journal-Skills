@@ -22,8 +22,8 @@ Papers pages on 2026-11-24; reopen the live pages before acting on any number.
   encouraged (the average CHI paper is about 7,000–8,000 words excluding references,
   captions and appendices), submissions above **12,000 words** are desk-rejected unless
   strongly justified, and papers under 5,000 words are short papers reviewed with
-  expectations commensurate with their size. CHI's standing phrase is that a paper
-  should be the length appropriate to its contribution.
+  expectations commensurate with their size. The call asks for length proportional to
+  contribution and desk-rejects papers whose length is incommensurate with it.
 - **Abstract: 150 words or fewer** on every submission.
 - **No more subcommittees.** For CHI 2027 authors no longer submit to a topical
   subcommittee; the form instead asks for **descriptors** of the expertise needed to
@@ -101,7 +101,8 @@ screening is a real stage, not a formality (`chi-review-process`).
 4. Assemble supplements from a clean export, then run the mechanical sweep above on the
    exact files going into PCS.
 5. Fill every PCS field (title, abstract, authors with ORCID/DBLP, descriptors, RRP
-   slots, concurrent submissions) a day before; PCS has no post-deadline mercy.
+   slots, concurrent submissions) a day before; the 24-hour grace period is
+   unsupported contingency, and submissions still marked incomplete are deleted.
 6. Re-download the submitted package and open it cold, the way the AC will.
 
 ## Length is an argument, not a quota

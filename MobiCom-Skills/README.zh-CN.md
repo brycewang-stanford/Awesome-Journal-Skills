@@ -14,7 +14,7 @@ Call for Papers、Call for Artifacts 与委员会页，`mobicom27.hotcrp.com` �
 2026 主页与 CFP（历史），SIGMOBILE MobiCom 落地页，以及 SIGMOBILE Test-of-Time 奖页面。最初
 2026-07-09 的核验（含用于 exemplar 核验的 dblp / ACM Digital Library）因 `sigmobile.org`、
 `hotcrp.com`、`dblp.org` 当时返回 **HTTP 403**，是通过搜索引擎对官方 URL 的渲染读取的。完整
-链路（含全部 待核实 项）见
+链路（含本届需复查的项）见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## MobiCom 与近邻会议的区别
@@ -66,7 +66,7 @@ Call for Papers、Call for Artifacts 与委员会页，`mobicom27.hotcrp.com` �
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 官方来源 URL 与访问日期、已核验事实清单、access-method 说明（sigmobile.org / hotcrp.com / dblp.org 直接抓取均 403）、以及明确的 待核实 清单。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 官方来源 URL 与访问日期、已核验事实清单、access-method 说明（2026 年 7 月 sigmobile.org / hotcrp.com / dblp.org 直接抓取均 403；前两者自 2026-11-24 起可直接读取）、以及复查清单。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 官方页面入口，加上五道作者侧核验（clock、budget、blindness、status、revision/rebuttal）。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 五篇经会议核验的 MobiCom 论文（2000-2013）覆盖五个子领域，各附 self-check，并含 RADAR/XORs/WiSee-demo 误标防护。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 一篇虚构 backscatter 链路论文的摘要与引言，改写成 MobiCom 可测证据弧，before → after。 |
@@ -130,8 +130,8 @@ MobiCom-Skills/
 1. **已核验的周期事实**——日期、上限与规则，均可溯源到 source map 中的编号来源（例如 12 页
    双栏规则、两轮 + 500 词 rebuttal 流程、2026-09-02 夏季轮 deadline）。
 2. **据报事实**——仅由二手渲染承载并如实标注（例如经作者机构转述的 Best-Paper 结果）。
-3. **待核实 项**——明确标出并以问句表述（例如 2027 冬季轮日期、2027 camera-ready
-   截止、注册费）。
+3. **尚未发布的项**——列入 source map 的复查清单（例如 2027 冬季轮日期、2027 camera-ready
+   截止、注册费）。官方来源无法确认的项标为 待核实。
 
 任何把第 2 类或第 3 类当作第 1 类陈述的地方都是 bug；请对照实时页面修正。
 
@@ -140,7 +140,7 @@ MobiCom-Skills/
 - **MobiCom 2027** 为第 **33** 届：**2027 年 10 月 18-22 日，希腊雅典**。General Co-Chairs
   Dimitrios Koutsonikolas、Symeon Papavassiliou；TPC Co-Chairs Joerg Widmer、Nirupam Roy。
 - **夏季轮**（已出结果）：摘要 **2026-08-26**、正文 **2026-09-02**（23:59 AoE），早拒
-  2026-10-23，rebuttal 2026-11-03 至 11-06，录用通知 2026-11-19。**冬季轮：TBD**（2026-11-24）。
+  2026-10-23，rebuttal 2026-11-03 至 11-06，录用通知 2026-11-19。**冬季轮：TBD**（2026-12-28）。
 - Artifact：夏季轮截止 2027-01-17（通知 2027-02-17）；冬季轮截止 2027-07-24（通知 2027-08-24）。
 - 格式：**12 页双栏、含图表**，references 与可选 appendix 不计入；HotCRP 上 **double-blind**；
   rebuttal 不超过 500 词。

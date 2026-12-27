@@ -48,7 +48,7 @@ and Computer Science" workshops on WikiCFP.
   neutralize "our previous work [12]" self-references in the prose — but **do not** anonymize the
   reference list itself, and you *may* keep a public arXiv/ECCC/ePrint full version.
 - **Format:** single column, font size **>= 11pt**; no page limit stated, but a clear
-  **first-10-pages** presentation of merits/significance/novelty; **complete proofs of all
+  **first-10-pages** presentation of merits/significance/novelty; **clear proofs of all
   central claims** included (appendix permitted).
 - **Prior-publication check:** the result is not published, presented, or under submission at
   another *archival* conference; a simultaneous *journal* submission is allowed.
@@ -60,8 +60,8 @@ and Computer Science" workshops on WikiCFP.
 
 ## Do not infer
 
-- Do not infer ITCS 2028's host, dates, or deadline from ITCS 2027 — as of 2026-12-27 these are
-  **待核实**; reopen the current call.
+- Do not infer ITCS 2028's host, dates, or deadline from ITCS 2027 — as of 2026-12-27 none
+  is published; reopen the current call.
 - Do not assume the camera-ready page limit, the exact anonymization wording, the dual-submission
   policy, or the generative-AI-disclosure rule carry over between editions.
 - Do not import artifact/reproducibility/badging machinery: ITCS is pure theory with no code

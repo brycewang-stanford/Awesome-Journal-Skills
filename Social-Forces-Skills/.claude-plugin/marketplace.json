@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "sf-skills",
   "version": "1.2.0",
-  "description": "An opinionated agent skill stack for manuscripts targeted at Social Forces, a global leader among social research journals published by Oxford University Press for the University of North Carolina at Chapel Hill.",
+  "description": "An opinionated agent skill stack for manuscripts targeted at Social Forces, a global leader among social research journals published by Oxford University Press in partnership with the UNC Chapel Hill Department of Sociology.",
   "owner": {
     "name": "Bryce Wang",
     "email": "brycew6m@stanford.edu"

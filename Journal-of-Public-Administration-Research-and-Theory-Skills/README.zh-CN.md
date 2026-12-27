@@ -41,7 +41,7 @@ JPART 的约束不同于宽口径 PA 刊或政策分析刊：
 | 透明度 | 作为发表条件 **公开数据与代码**；须有数据可得性声明 | 边做边建；公开是强制的 |
 
 易变的具体信息（编辑与任期、确切上限、费用/APC、政策措辞）会变化——未直接核实项在
-[`resources/official-source-map.md`](resources/official-source-map.md) 中标记 **待核实**。
+[`resources/official-source-map.md`](resources/official-source-map.md) 中列为 **未说明 / 未核实**。
 **请以官方页面为准**（检索于 2026-12-27；以官网为准）。
 
 ### 与兄弟期刊的区分
@@ -124,7 +124,7 @@ jpart-rebuttal
 | `jpart-research-design` | 为设计辩护——实验、因果观察、多层次、混合方法 |
 | `jpart-data-analysis` | 分析规范；共同方法偏差与自选择；稳健性；可复现 |
 | `jpart-tables-figures` | 自洽、可读、能展示机制与效应量的图表 |
-| `jpart-writing-style` | OUP 作者—年份；理论先行的摘要；约 12,000 词上限（含参考文献） |
+| `jpart-writing-style` | OUP 作者—年份；理论先行的摘要；12,000 词上限（含参考文献） |
 | `jpart-transparency-and-data` | 数据与代码公开；数据可得性声明；豁免情形 |
 | `jpart-review-process` | 双向匿名、发展性评审；桌面筛查；决定类别 |
 | `jpart-submission` | Editorial Express 投稿前检查（匿名化、字数、关键词、DOI、DAS） |
@@ -133,7 +133,7 @@ jpart-rebuttal
 ### 资源
 
 - [`resources/external_tools.md`](resources/external_tools.md) — PA 数据源（FEVS / FedScope / ICMA / Form 990 / QoG）+ 调查/实验平台 + R / Stata / Python 包
-- [`resources/official-source-map.md`](resources/official-source-map.md) — 每条事实背后的 OUP / JPART 官方 URL，未核实项标 待核实
+- [`resources/official-source-map.md`](resources/official-source-map.md) — 每条事实背后的 OUP / JPART 官方 URL，并列出未核实事项
 - [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) — JPART 风格引言的 before→after（虚构）
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) — 经网络核实的真实 JPART 论文，按 PA 理论 × 方法编排
 - [`resources/code/`](resources/code/) — 可复现的 Stata + Python 因果推断骨架
@@ -144,7 +144,7 @@ jpart-rebuttal
 
 - 不替你写出可直接投稿的稿件
 - 不模拟任何特定编辑或评审人的口味
-- 不臆断易变元数据（现任编辑与任期、确切上限、费用/APC、政策措辞）——请以官方页面为准；未核实项标 待核实
+- 不臆断易变元数据（现任编辑与任期、确切上限、费用/APC、政策措辞）——请以官方页面为准；未核实项在来源图中单独列出
 - 不替你判断你的问题是否构成公共管理理论贡献——那是研究者的判断
 
 ---

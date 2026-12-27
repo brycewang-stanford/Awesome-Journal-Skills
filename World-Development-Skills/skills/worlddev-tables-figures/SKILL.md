@@ -19,7 +19,7 @@ WD's readership is multidisciplinary and policy-facing, so exhibits must clear a
 
 ### Tables
 
-- **Report uncertainty, not stars.** Standard errors or confidence intervals in parentheses; no `***`. WD's audience reads magnitudes, and asterisks invite dichotomous "significant/not" thinking that the journal's evidence culture resists.
+- **Report uncertainty, not stars.** Standard errors or confidence intervals in parentheses; no `***`. WD's audience reads magnitudes, and asterisks invite dichotomous "significant/not" thinking (this pack's advice; no WD rule on asterisks was found).
 - **Translate to real units.** Convert log points to percent; index effects to a meaningful benchmark (a standard deviation, a mean, a poverty-line equivalent). State the comparison ("relative to the control mean of X").
 - **One question per table.** The title states the question; the note states the sample, the units, the inference, and what is being held fixed.
 - **Show the magnitude that matters for policy**, not only the cleanest specification.

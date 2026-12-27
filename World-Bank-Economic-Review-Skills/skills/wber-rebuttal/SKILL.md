@@ -17,7 +17,7 @@ description: Use when a The World Bank Economic Review (WBER) decision letter ha
 
 WBER revisions almost always hit the journal's two-part bar: the **identification referee** wants the design hardened; the **policy referee** wants relevance, external validity, and cost. The editor's letter is the binding document — **the editor's synthesis outranks any single referee**, and the editor will signal which concerns are essential. Read the editor's framing first, then map each referee point to a referee archetype so your tone and evidence fit the reader. Single-anonymized review means the referees know who you are; engage them as informed colleagues, not adversaries.
 
-**Deadline and track** (September 2025 archive of the guidelines, the newest readable copy；以官网为准): authors invited to resubmit are expected to return the revision **within six months** (extensions considered on request). If you chose the **revisionless** track at submission there is no R&R at all — the decision is accept or reject.
+**Deadline** (current guidelines, read 2026-12-28): authors invited to resubmit are expected to return the revision **within six months** (extensions considered on request).
 
 ## Triage every point
 
@@ -60,7 +60,8 @@ Never write the response letter promising work you have not yet done; WBER edito
 - [ ] Policy asks answered with external validity / scale-up / cost
 - [ ] Referee disagreements resolved by appeal to the editor's synthesis + evidence
 - [ ] Data/code package and DOI-linked DAS updated to the revised results
-- [ ] Added material respects the 40-page cap; secondary content in the appendix
+- [ ] Generative-AI disclosure updated in the cover letter and Acknowledgements, if AI was used (OUP policy)
+- [ ] Added material respects the 40-page cap; secondary content in the supplementary online appendix
 
 ## Anti-patterns
 
@@ -78,7 +79,7 @@ WBER's single-anonymized review means the referees know who you are, but you do 
 
 ## Worked vignette (illustrative)
 
-A reject-with-encouragement letter says the editor likes the question but Referee 1 calls the TWFE design biased and Referee 2 says the result "won't generalize beyond three districts." Triage: both are deal-breakers. The team re-estimates with a heterogeneity-robust estimator (ATT now 4.1pp, s.e. 1.0, with flat pre-trend leads) and adds an external-validity section comparing the three districts to the national distribution plus a fiscal-cost-at-scale figure. The response letter leads with the editor's two priorities, quotes each referee, shows the new numbers and their locations, and notes the openICPSR-style package and DOI-linked DAS now match the revised tables. The paper stays at 39 pages by moving older specifications to the appendix.
+A reject-with-encouragement letter says the editor likes the question but Referee 1 calls the TWFE design biased and Referee 2 says the result "won't generalize beyond three districts." Triage: both are deal-breakers. The team re-estimates with a heterogeneity-robust estimator (ATT now 4.1pp, s.e. 1.0, with flat pre-trend leads) and adds an external-validity section comparing the three districts to the national distribution plus a fiscal-cost-at-scale figure. The response letter leads with the editor's two priorities, quotes each referee, shows the new numbers and their locations, and notes the openICPSR-style package and DOI-linked DAS now match the revised tables. The paper stays at 39 pages by moving older specifications to the supplementary online appendix.
 
 ## Output format
 

@@ -11,7 +11,7 @@ style on the journal's official author guidelines page.
 
 > [Title]
 > [Authors: first name, initial(s), surname, each followed by department and institution]
-> [Corresponding author contact; acknowledgements / funding]
+> [Corresponding author contact; acknowledgements, Funding and Conflict of interest sections go before the references]
 
 ## Abstract
 
@@ -38,7 +38,7 @@ style on the journal's official author guidelines page.
 > Proposition 1 (formal statement). Verbal gloss: the economic force, the comparative
 > static, what it rules out.
 > Proposition 2 ...
-> *Proof sketches in text; full proofs in the Online Appendix.*
+> *Proofs of key results, or at least sketches, in the text; remaining proofs in the Online Appendix.*
 
 ### 2.3 Discussion / extensions
 > Which assumptions are relaxable; what the special case already delivers.
@@ -86,7 +86,7 @@ style on the journal's official author guidelines page.
 
 ## Online Appendix
 
-- **A. Proofs** — full proofs of all propositions, numbered to match the main text.
+- **A. Proofs** — proofs not given in full in the paper, numbered to match the main text.
 - **B. Additional robustness** — specifications and falsification tests held out of the main text.
 - **C. Data appendix** — construction details, sources, summary statistics.
 - **D. (Structural)** — estimation details, solver settings, convergence, counterfactuals.

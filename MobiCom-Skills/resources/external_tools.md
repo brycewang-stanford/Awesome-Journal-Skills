@@ -4,8 +4,8 @@ Access date: 2026-07-09; links moved to MobiCom 2027 and re-checked by direct fe
 
 Open these surfaces at the start of every MobiCom engagement. The venue reissues its rules
 per edition and runs two deadlines per year, so a link that answered a winter-round
-question can be superseded by the summer-round update of the same page — and the two rounds
-feed different editions.
+question can be superseded by the summer-round update of the same page — and the
+winter and summer rounds of one calendar year feed different editions.
 
 ## Live official surfaces
 
@@ -56,7 +56,8 @@ grep -rnEi '/Users/|/home/|github\.com/[a-z0-9-]+|testbed-[a-z]+' *.tex figures/
 5. **Revision/rebuttal pass.** For a **rebuttal**, confirm the 500-word limit, that every
    response maps to a specific reviewer point, and that it adds no new experiments, data, or
    figures. For a **one-shot revision**, confirm the
-   change-highlighted PDF and change summary are attached and that every item on the
+   notification's instructions are followed, the anonymized change summary is attached (a
+   change-highlighted PDF helps if they allow one), and every item on the
    reviewers' required-changes list maps to a visible edit.
 
 ## Do not infer

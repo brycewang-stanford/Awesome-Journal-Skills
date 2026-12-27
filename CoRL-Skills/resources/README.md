@@ -9,7 +9,7 @@ reproducibility tooling adapter.
 
 | Resource | Use it to... |
 | --- | --- |
-| [`official-source-map.md`](official-source-map.md) | Trace every venue fact in this pack to a URL and a 2026-07-08 access date, see the access-method caveat (corl.org blocked direct fetches; read via search renderings), and get the explicit 待核实 list. |
+| [`official-source-map.md`](official-source-map.md) | Trace every venue fact in this pack to a URL and an access date, see the access-method note (corl.org pages read directly since 2026-11-24), and get the open and recheck list. |
 | [`external_tools.md`](external_tools.md) | Open the live official surfaces and run the five author-side verification passes before any deadline-sensitive step. |
 | [`exemplars/library.md`](exemplars/library.md) | Benchmark against six PMLR-verified CoRL papers (2021–2025, two award anchors) and avoid the RSS/CoRL misattribution traps. |
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | See a fictional robot-learning abstract/introduction rebuilt from demo-speak to evidence-scale prose, change by change. |

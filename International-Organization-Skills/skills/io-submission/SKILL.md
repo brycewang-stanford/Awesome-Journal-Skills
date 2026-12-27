@@ -5,8 +5,8 @@ description: Use when running the final pre-submission preflight for Internation
 
 # Submission Preflight (io-submission)
 
-The last check before pressing submit on **Editorial Manager**. IO is **double-blind**, so the single
-most common avoidable failure is a manuscript that reveals the author through first-person
+The last check before pressing submit on **Editorial Manager**. IO is **double-blind**, so a costly,
+avoidable failure is a manuscript that reveals the author through first-person
 self-references. Verify volatile specifics on the official page before relying on them.
 
 ## When to trigger
@@ -91,7 +91,7 @@ them disproportionately. Rank your final pass by severity:
 | Fatal | word count omits tables/figures/notes; paper is actually over cap | desk return for length |
 | Medium | no Data Availability Statement before the references | transparency-policy gap |
 
-The two fatal rows are the most common avoidable IO rejections; both are caught by a clean-room read of
+The two fatal rows are the costliest avoidable errors; both are caught by a clean-room read of
 the anonymized PDF and a recomputed word count.
 
 ## Worked preflight vignette (illustrative)

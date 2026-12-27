@@ -65,7 +65,7 @@ revacc-workflow → revacc-topic-selection → revacc-theory-development → rev
 ## Related Links
 
 - https://link.springer.com/journal/11142
-- https://www.springer.com/journal/11142/submission-guidelines
+- https://link.springer.com/journal/11142/submission-guidelines
 
 ## License
 

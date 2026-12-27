@@ -99,7 +99,7 @@ CHECK before upload:
 
 ## Anti-patterns
 
-- **Do not** skip `anmath-scope-fit` — Annals desk-screens on importance first
+- **Do not** skip `anmath-scope-fit` — assume the editors weigh importance first
 - **Do not** let `anmath-figures` polish exposition while a proof gap remains open
 - **Do not** let `anmath-revision` draft a reply before you have actually fixed the text
 - **Do not** treat `anmath-supplementary` as a dumping ground — essentials stay in main text

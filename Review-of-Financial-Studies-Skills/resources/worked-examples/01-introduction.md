@@ -13,7 +13,7 @@
 This demonstrates the **RFS introduction formula** from `rfs-writing-style`:
 **hook (question + why now) → what we do (design + source of variation) → what we find (headline
 magnitude + a robustness clause) → why it is new (explicit delta vs. the closest work) → mechanism /
-interpretation → brief roadmap** — under the binding RFS constraints that an **Editor desk-screens
+interpretation**, with no roadmap paragraph — under the binding RFS constraints that an **Editor desk-screens
 before referees, so the contribution must land before page three**, the **abstract is ≤ 100 words**, and
 references follow **Chicago Manual of Style author-date** format.
 
@@ -46,7 +46,8 @@ tightening the funding of the dealers who hold them.
 - **"controlling for a rich set of … characteristics"** signals the "we control, so it is causal"
   anti-pattern from `rfs-identification`; the **source of exogenous variation is never named**.
 - **No explicit delta** vs. the closest paper (`rfs-literature-positioning`).
-- **Over-signposted 7-section roadmap** doing the work the argument should do.
+- **Seven-section roadmap** at the end of the introduction: the SFS Guidelines for Submissions say not to
+  include a boilerplate table-of-contents paragraph there.
 
 ---
 
@@ -85,9 +86,7 @@ tightening the funding of the dealers who hold them.
 > testable prediction of the funding-liquidity channel — that the burden falls on the hardest-to-fund
 > collateral — and confirms it directly. *(mechanism / theory–empirics integration.)*
 >
-> The paper proceeds as follows. Section 2 describes the haircut change and data; Section 3 presents the
-> design and main results; Section 4 examines the issuer-level allocation mechanism and robustness.
-> *(brief roadmap — two sentences, no over-signposting.)*
+> *(No roadmap paragraph: the SFS guidelines exclude a boilerplate table of contents here.)*
 
 ---
 

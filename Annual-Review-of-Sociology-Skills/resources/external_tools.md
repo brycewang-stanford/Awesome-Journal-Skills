@@ -29,11 +29,11 @@ Reviews author pages (检索于 2026-12-27；以官网为准).
 
 | Repository | Use |
 |------------|-----|
-| **OSF** / **Dataverse** / **Zenodo** | deposit meta-analysis or bibliometric data + code; cite the DOI |
+| **Dataverse** / **Zenodo** | deposit meta-analysis or bibliometric data + code; cite the DOI. OSF: no new OSF projects since 2026-11-16, and all become read-only after 2027-02-19 (https://www.cos.io/osf-changes, read 2026-12-28) |
 
 ## Method notes
 
 - ARSoc reviews report **no primary estimates** — keep no replication package of your own data; the analogous artefacts are the **coverage account** and any **meta-analysis** you compute.
 - Document the search like a dataset: databases, dates, terms *and* theoretical-tradition names, inclusion/exclusion, saturation, counts.
-- Sweep deliberately across **modes** — quantitative, qualitative/ethnographic, computational, demographic, theoretical — siloing by method is a recurring ARSoc referee complaint.
+- Sweep deliberately across **modes** — quantitative, qualitative/ethnographic, computational, demographic, theoretical — siloing by method undercuts the balance reviewers assess.
 - Verify the venue of every candidate exemplar before citing it as an ARSoc article (sibling-journal guard: ASR / AJS / *Sociological Theory* / the sister Annual Reviews are not ARSoc).

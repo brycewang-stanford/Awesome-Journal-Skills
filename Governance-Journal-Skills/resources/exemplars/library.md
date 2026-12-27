@@ -136,7 +136,7 @@ search placed them in a *sibling* journal, not *Governance*. They are listed onl
   be in *Public Administration Review* (**PAR**) `10.1111/puar.13158`, **not Governance**. Note: a
   *different* reputation literature (Maor 2010) *is* in *Governance* and is listed above — do not
   conflate the venues.
-- **McPhilemy, "Central banks under stress: Reputation, accountability and regulatory coherence"
+- **McPhilemy & Moschella, "Central banks under stress: Reputation, accountability and regulatory coherence"
   (2019)** — verified to be in *Public Administration* `10.1111/padm.12606`, **not Governance**. Note: a
   *different* central-bank paper (Bodea & Garriga 2023) *is* in *Governance* and is listed above.
 - **Pollitt & Bouckaert, *Public Management Reform: A Comparative Analysis* (2011/2017)** — an **Oxford

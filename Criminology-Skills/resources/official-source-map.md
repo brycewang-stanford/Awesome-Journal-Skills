@@ -13,7 +13,7 @@ rows **re-verified 2026-12-27**.
 **How each source was read on 2026-12-27**
 
 - asc41.org, onlinelibrary.wiley.com and tandfonline.com return HTTP 403 (Cloudflare) to automated reads.
-- ASC journal page: Internet Archive copy of 2026-05-11. ASC newsletter (*The Criminologist*): search rendering.
+- ASC journal page: Internet Archive copies of 2026-05-11 and 2026-11-21. ASC newsletter (*The Criminologist*): search rendering.
 - Wiley author guidelines: search-engine renderings of the current page, plus a full Internet Archive copy of
   **2022-02-26** (the 2024 capture redirects to it).
 - Research Note PDF: full archive copy of 2024-01-27. AI declaration PDF: full archive copy of 2024-01-28.
@@ -39,7 +39,8 @@ rows **re-verified 2026-12-27**.
   May/June 2026: *Criminology* and *Criminology & Public Policy* move to Taylor & Francis in January 2027; Bucerius and
   Siennick named Co-Lead Editors.
 - **https://www.tandfonline.com/journals/ucrm20** (search rendering) — the journal's Taylor & Francis page: published on
-  behalf of ASC; hybrid open access; four issues a year.
+  behalf of ASC; hybrid open access (Open Select; no APC if open access is not chosen; the amount is left to T&F's APC
+  finder); four issues a year.
 - **https://criminology.fsu.edu/news/fsu-criminology-researcher-named-editor-leading-journal** (direct, 2026-05-11 post)
   and
   **https://www.ualberta.ca/en/sociology/about-sociology/news/2026/sandra-bucerius-appointed-editor-of-criminology-journal.html**
@@ -61,7 +62,10 @@ rows **re-verified 2026-12-27**.
   lists **Chris Sullivan** as **Interim Editor** and **Meghan Zelasko** as **Managing Editor**, and states
   that the ASC board changed leadership effective **September 12, 2025** while a search began for the
   **2027-2031** editorial team (archive copy of 2026-05-11). That search has ended; see the transition section above
-  for the incoming editors. The page's submission link still pointed to an old ScholarOne address in that copy.
+  for the incoming editors. The newer copy of 2026-11-21
+  (https://web.archive.org/web/20261121093513/https://asc41.org/criminology-an-interdisciplinary-journal/) is unchanged on
+  these points: Interim Editor Chris Sullivan, a home-page link to Wiley, and a submission link to
+  https://mc.manuscriptcentral.com/criminology (ScholarOne).
 - **https://onlinelibrary.wiley.com/journal/17459125**
   — Wiley Online Library publisher home. Verifies publisher home, journal title, ISSN route, current
   issue access, author-guidelines link, open-access link, and Research Notes link.
@@ -134,15 +138,23 @@ rows **re-verified 2026-12-27**.
 
 - State the publisher change whenever you quote a limit, fee, portal or policy from this pack.
 - Do not treat the optional OnlineOpen APC as a submission fee, and do not carry Wiley's APC into 2027.
-- Do not direct authors to post a manuscript preprint: Wiley's row says "Does Not Accept Preprints", and the Taylor &
-  Francis position for this journal is unknown.
-- For portal routing, follow the link on the ASC journal page at upload time, or ask the editorial office.
+- Do not direct authors to post a manuscript preprint: Wiley's row says "Does Not Accept Preprints". Taylor & Francis
+  allows preprints by default, but its position for this journal is unknown.
+- For portal routing, ask the editorial office: the official pages point to different systems (see below).
 
 ## UNVERIFIED / verify-before-quoting
 
-- **Taylor & Francis author instructions:** portal, limits, APC, preprint, data and AI rules. Page unreadable. 待核实.
-- **Where new papers go right now:** Wiley's guidelines still name Research Exchange while ASC planned a fall 2026
-  handover to the new editors. 待核实.
+- **Taylor & Francis author instructions:** portal, limits, APC amount, and the journal's own preprint, data and AI rules.
+  待核实: on 2026-12-27 the page refused automated reads, the Internet Archive returned no copy, four searches limited to
+  tandfonline.com showed only the journal's home and about pages, and T&F's APC cost finder showed no prices.
+  What is confirmed is the publisher-wide default (read directly 2026-12-27), which a journal may tighten:
+  - AI (https://taylorandfrancis.com/our-policies/ai-policy/): use allowed with human oversight, never as author;
+    a statement naming the tool, version, use and reason is required.
+  - Preprints (https://authorservices.taylorandfrancis.com/publishing-your-research/making-your-submission/posting-to-preprint-server/):
+    posting on a non-commercial server is not duplicate publication.
+- **Where new papers go right now:** 待核实. Official pages disagree: Wiley's guidelines name Research Exchange, ASC's own
+  page (copy of 2026-11-21) links to ScholarOne, and ASC's January 2026 editor call planned a fall 2026 handover to the
+  new editors. No page read says new submissions are closed.
 - **Submission fee:** none mentioned in the guidelines text that could be read; the live page was not readable.
 
 ## Machine-readable submission rules
@@ -163,8 +175,8 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     "conditional_statements": {"value": ["ai_use_disclosure"], "source": "https://onlinelibrary.wiley.com/pb-assets/assets/17459125/Criminology-AI-Declaration-Policy-1691420780790.pdf", "note": "only if generative AI was used in writing: a titled section before the References; Wiley-era policy"},
     "llm_policy": {"value": "AI only to improve readability and language; declare tool, version and prompts in a section before the References; basic grammar/spelling tools exempt (Wiley-era policy)", "source": "https://onlinelibrary.wiley.com/pb-assets/assets/17459125/Criminology-AI-Declaration-Policy-1691420780790.pdf"},
     "reference_style": {"value": "a form of APA (6th edition for anything unspecified), author-date; at most 12 footnotes of no more than 6 lines, no endnotes", "source": "https://onlinelibrary.wiley.com/page/journal/17459125/homepage/forauthors.html", "note": "Wiley-era rule"},
-    "preprint_policy": {"value": "Wiley's compliance table says 'Does Not Accept Preprints'; Taylor & Francis position from January 2027 not known", "source": "https://authors.wiley.com/asset/ACT.xlsx"},
-    "portal": {"value": null, "note": "publisher changes to Taylor & Francis in January 2027: Wiley's guidelines still name Research Exchange, and the new portal could not be checked (page unreadable) - follow the link on the ASC journal page"},
+    "preprint_policy": {"value": "Wiley's compliance table says 'Does Not Accept Preprints'; Taylor & Francis allows preprints by default, but its rule for this journal from January 2027 could not be read", "source": "https://authors.wiley.com/asset/ACT.xlsx"},
+    "portal": {"value": null, "note": "publisher changes to Taylor & Francis in January 2027: Wiley's guidelines name Research Exchange, ASC's page (archive copy of 2026-11-21) links to ScholarOne, and the Taylor & Francis portal could not be checked (page unreadable) - ask the editorial office"},
     "apc": {"value": null, "note": "could not be checked: Taylor & Francis charge unreadable; Wiley's optional APC was USD 3,750 through 2026"},
     "submission_fee": {"value": null, "note": "no fee mentioned in the archived (2022) or currently rendered Wiley guidelines; the live Wiley and Taylor & Francis pages were not readable"},
     "data_code_policy": {"value": null, "note": "Wiley's compliance table lists 'No Policy' for this journal; the Taylor & Francis policy could not be checked (page unreadable)"}

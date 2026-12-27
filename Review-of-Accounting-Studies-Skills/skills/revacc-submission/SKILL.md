@@ -17,7 +17,7 @@ description: Use when a Review of Accounting Studies (RAST) manuscript is close 
 
 | Item | What to do | Status |
 |------|------------|--------|
-| Portal | Submit through **Editorial Manager** (editorialmanager.com/rast) | journal notice "as of December 19, 2025" and the London Business School (LBS) RAST page, re-verified 2026-12-27. The Springer guidelines (Feb 2026 snapshot) also say the journal "recently switched" system and link to SNAPP, so start from the "Submit your manuscript" button and follow where it leads |
+| Portal | Submit through **Editorial Manager** (editorialmanager.com/rast) | journal notice "as of December 19, 2025" and the London Business School (LBS) RAST page, re-verified 2026-12-27. The "Submit your manuscript" button on the journal home links there too (March 2026 snapshot). The Springer guidelines (Feb 2026 snapshot) still say the journal "recently switched" system and link to SNAPP; the LBS page names SNAPP only for the 2026 conference call |
 | Submission fee | **USD $500**, payable **within 7 days** or the manuscript is removed (desk rejection refunds the fee minus a **US$75** admin charge) | journal fee notice + LBS RAST page, re-verified 2026-12-27; pay only after submitting, quoting the submission ID; no fee for resubmissions while the paper is under review |
 | Managing Editor | **Lakshmanan (Shiva) Shivakumar** (London Business School) | LBS RAST page, re-verified 2026-12-27; re-verify masthead |
 | Review model | **Double-blind** — anonymize the manuscript fully | journal notice (Dec 2025) and Springer guidelines (Feb 2026 snapshot), re-verified 2026-12-27 |
@@ -97,7 +97,7 @@ it lists as *not checked* still needs the manual items below.
 ## Output format
 
 ```text
-【Portal】Editorial Manager, or SNAPP if the submit button leads there
+【Portal】Editorial Manager (editorialmanager.com/rast)
 【Anonymization】names/affil/ack/metadata/self-cites scrubbed? yes/no
 【Files】title page / anon manuscript / abstract / keywords / proofs or provenance
 【Fee】USD $500 within 7 days budgeted?

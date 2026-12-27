@@ -15,7 +15,7 @@ description: Use when the empirical identification strategy is the bottleneck fo
 
 ## 设计优先级
 
-《财经研究》编委对识别策略的偏好排序（强 → 弱），综合财经实证语境：
+本包建议的识别策略优先顺序（强 → 弱；经验排序，官网未规定），综合财经实证语境：
 
 1. **政策 / 制度冲击 + DID（含 staggered / continuous treatment）**——最受欢迎，契合中国政策密集出台的现实
 2. **断点回归（清晰的政策门槛，如规模、年龄、考核线）**
@@ -105,7 +105,7 @@ description: Use when the empirical identification strategy is the bottleneck fo
 
 ## 《财经研究》二次操作审查
 
-先锁定核心问题、识别链条、机制证据和可执行的政策含义，再判断稿件是否回应中文财经学术审稿人会同时追问选题政策价值、识别可信度和本刊栏目适配。
+先锁定核心问题、识别链条、机制证据和意义层的政策含义，再判断稿件是否回应中文财经学术审稿人会同时追问选题政策价值、识别可信度和本刊栏目适配。
 
 - **Operating pass**：Return a claim-evidence-risk ledger; every recommendation must point to a manuscript location or missing artifact.
 - **决策账本**：返回“主张 / 证据 / 阻断点 / 下一处改稿”四列，避免只给笼统建议。

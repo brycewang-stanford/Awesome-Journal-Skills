@@ -38,7 +38,7 @@ Francis / AAG pages first (检索于 2026-12-27；以官网为准).
 - [ ] Remote-sensing figures: band/stretch + accuracy/error panel + extent/resolution
 - [ ] Review version: tables, figures and captions embedded in the text
 - [ ] Accepted version: TIFF or EPS, 600 dpi, CMYK color, at most 18 cm wide, text above 6 pt (Graphics Guidelines)
-- [ ] Captions/tables/figures counted toward the inclusive word cap
+- [ ] Table and figure-caption words counted toward the inclusive word cap
 
 ## 7. Data, ethics & transparency
 - [ ] Data-availability statement drafted (shared / restricted-why / access path / synthetic)

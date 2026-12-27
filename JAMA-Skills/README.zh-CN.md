@@ -25,10 +25,10 @@ JAMA 的约束维度与专科刊 / 基础研究刊**显著不同**：
 |-----------|-------------------------------------------------|-------------------------------------------|
 | 定位        | 面向广大临床医生的**普适医学重要性**                      | 偏专科 / 纯机制的稿件不适合                       |
 | 核心设计     | RCT、观察性研究、诊断准确性研究、系统综述/Meta              | 样本不足的预试验 / 无对照病例系列命中率低             |
-| 报告规范     | 必须使用对应的 EQUATOR 指南 + 流程图                    | 缺 CONSORT/PRISMA 流程图是危险信号               |
+| 报告规范     | 必须遵循对应的 EQUATOR 指南；试验与综述附流程图              | 缺 CONSORT/PRISMA 流程图是危险信号               |
 | 试验注册     | 入组前**前瞻性注册**（ICMJE 政策）                      | 回顾性注册通常无法在投稿时补救                      |
-| 统计        | 效应量 + 95% CI；ITT；多重比较；**专门统计审稿**           | 只报 p 值、无估计/CI 过不了统计审稿                 |
-| 摘要        | JAMA 结构化标题（约 350 词）+ Key Points 框             | 一整段式摘要不符合格式                            |
+| 统计        | 效应量 + 95% CI；ITT；多重比较                         | 只报 p 值、无估计/CI 不符合作者须知                 |
+| 摘要        | JAMA 结构化标题（不超过 350 词）+ Key Points 框             | 一整段式摘要不符合格式                            |
 | 伦理/披露    | IRB、知情同意、ICMJE 署名与利益冲突、数据共享                | 缺声明会拖延甚至葬送投稿                          |
 | 结论        | 必须以预设的主要结局为界                                 | "spin"（夸大）与对关联做因果表述会被惩罚              |
 | 文风        | AMA Manual of Style；以人为先的措辞                    | 记号/单位不合规暴露稿件准备不足                     |
@@ -104,14 +104,14 @@ jama-peer-review-revision
 | `jama-scope-fit`             | 普适医学重要性判定 + 文章类型匹配                                |
 | `jama-study-design`          | 设计选择 + 内部效度保障（ITT、偏倚、功效）                        |
 | `jama-reporting-standards`   | EQUATOR 清单 + 流程图（CONSORT / STROBE / PRISMA / STARD）   |
-| `jama-statistics`            | 效应量 + 95% CI、多重比较、ITT、专门统计审稿                     |
+| `jama-statistics`            | 效应量 + 95% CI、多重比较、ITT、应对统计质询                     |
 | `jama-figures-tables`        | 流程图、基线表、森林图/KM 曲线、图表规范                          |
 | `jama-structured-abstract`   | JAMA 结构化摘要 + Key Points 框（Question/Findings/Meaning） |
 | `jama-ethics-registration`   | 注册、IRB/知情同意、ICMJE 署名/利益冲突、数据共享                  |
 | `jama-writing-style`         | AMA 文风、去 spin、关联性措辞、局限性                            |
 | `jama-cover-letter`          | 面向编辑的普适医学重要性陈述 + 各项声明                          |
 | `jama-submission`            | 投稿前检查 + 清单与稿件模板                                    |
-| `jama-peer-review-revision`  | 对审稿人与统计审稿意见的逐条回复                                 |
+| `jama-peer-review-revision`  | 对审稿人意见与统计质询的逐条回复                                 |
 
 ### 附属资源
 
@@ -128,8 +128,8 @@ jama-peer-review-revision
 | 读者        | 全科临床医生                  | 专科医生 / 实验科学家           |
 | 重要性门槛    | 普适医学重要性                 | 领域特异 / 机制创新            |
 | 结局        | 患者相关终点                  | 替代/机制终点常可接受           |
-| 报告规范     | 强制 EQUATOR + 流程图        | 因刊而异                   |
-| 统计审稿     | 设有专门统计审稿               | 通常仅常规同行评审             |
+| 报告规范     | 要求遵循 EQUATOR 指南        | 因刊而异                   |
+| 统计审稿     | 预期统计质询严格（官方未写明单独环节） | 通常仅常规同行评审             |
 
 ---
 

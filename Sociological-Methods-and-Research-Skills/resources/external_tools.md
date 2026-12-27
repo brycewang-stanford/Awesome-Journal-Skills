@@ -22,7 +22,7 @@ plus a reproducible pipeline (see
 - A trusted public repository for code/data/materials (e.g., a tagged release with a DOI). SMR's
   availability statement expects a permanent, citable location, not a personal homepage. SMR's own
   recommended list includes Dryad, figshare, Harvard Dataverse, ICPSR/openICPSR, OSF, the Qualitative
-  Data Repository, UK Data Service, and Zenodo.
+  Data Repository, UK Data Service, and Zenodo. For a new deposit, avoid OSF: no new OSF projects since 2026-11-16, and all become read-only after 2027-02-19 (https://www.cos.io/osf-changes, read 2026-12-28).
 - For double-anonymized review, an **anonymized/blinded** repository for the review copy (a repository
   with anonymous link sharing is preferred; Anonymous GitHub, or .pdf/.txt/.docx supplementary files, are
   accepted; a link to your own GitHub, CRAN page, or website is **not**); reveal the
@@ -51,7 +51,7 @@ plus a reproducible pipeline (see
 
 - Do not assume APA/Chicago/numeric referencing — SMR requires **ASA** style (and **DataCite** for
   datasets); confirm on the live author page.
-- Do not treat the venue-neutral shared causal-inference code kit as SMR's deliverable; SMR expects
-  the paper's own released method software.
-- Do not attribute **Sociological Methodology** (ASA annual) tools/policies to **Sociological Methods
+- Do not treat the venue-neutral shared causal-inference code kit as SMR's deliverable; SMR requires
+  the paper's own code and materials.
+- Do not attribute **Sociological Methodology** (ASA) tools/policies to **Sociological Methods
   & Research**.

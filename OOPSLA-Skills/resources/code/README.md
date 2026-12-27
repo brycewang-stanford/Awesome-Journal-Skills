@@ -1,7 +1,7 @@
 # OOPSLA Artifact & Measurement Kit Pointer
 
-OOPSLA papers are expected to survive two scrutiny events that plain manuscripts never face:
-the SIGPLAN empirical-guidelines reading of the evaluation, and — after acceptance — the
+Prepare an OOPSLA paper for two scrutiny events that plain manuscripts never face:
+a SIGPLAN empirical-guidelines reading of the evaluation, and — after acceptance — the
 SPLASH artifact evaluators' kick-the-tires phase on a machine you do not control. This
 directory does not duplicate tooling for that; it routes to the repository-wide ML/CS
 conference kit and explains what to reuse for a PL artifact.

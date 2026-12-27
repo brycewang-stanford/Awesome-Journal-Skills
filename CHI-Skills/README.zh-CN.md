@@ -12,7 +12,7 @@ review-process、审稿人匹配、匿名政策、出版格式与 publication-re
 直接抓取读取）、CHI 2026 官网及其 Papers track 结果报告、CHI Steering Committee 的
 assisted desk reject rubric、SIGCHI 的 accessibility 与 video 作者指南，以及 ACM 开放
 获取政策页面。`chi.acm.org` 与 `acm.org` 仍拒绝自动抓取（Cloudflare），这些页面沿用
-7 月的搜索引擎渲染读取；完整来源链（含所有 待核实 条目）见
+7 月的搜索引擎渲染读取；2026-12-28 又逐条处理了未决条目；完整来源链（含官方尚未公布的条目）见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## CHI 与相邻会议的关键差异
@@ -61,7 +61,7 @@ assisted desk reject rubric、SIGCHI 的 accessibility 与 video 作者指南，
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 12 条官方来源（URL + 访问日期）、已核验周期事实、明确的 待核实 清单，以及会议域名被拦截时的访问方式说明。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 20 条官方来源（URL + 访问日期）、已核验周期事实、官方未写明或未公布的条目清单，以及会议域名被拦截时的访问方式说明。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 在线官方入口（CHI 2027、SIGCHI 指南、PCS、TAPS、ACM DL）与每个里程碑前要跑的六个作者侧核验流程。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 5 篇经 ACM DL 元数据核验的 CHI 论文（2009–2023），按贡献类型 × 方法分道，附自检问题与防误归属流程。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 一篇虚构智能音箱部署论文的摘要与引言，对照 CHI 筛查 rubric 逐步重写（before → after）。 |
@@ -123,7 +123,7 @@ CHI-Skills/
 
 - CHI 2026：2026 年 4 月 13–17 日，西班牙巴塞罗那。CHI 2027：2027 年 5 月 10–14 日，
   美国宾夕法尼亚州匹兹堡。2028 年会议：5 月 8–12 日，南非开普敦（已公布；
-  2026-11-24 核验时尚无 call）。
+  2026-12-28 核验时尚无 call）。
 - CHI 2027 Papers：PCS 于 2026-08-13 开放；**2026-09-10 全部材料截止**；评审意见
   2026-11-05 发布；修改稿 2026-12-03；最终通知 2026-12-17；eRights 2027-01-07；
   TAPS 源文件 2027-01-14；publication-ready 2027-02-18；注册与报告视频 2027-03-04。
@@ -143,9 +143,9 @@ CHI-Skills/
 
 1. **已核验周期事实** —— 带日期/阈值，可追溯到 source map 中的编号来源（如 9 月 10
    日截止、A/ARR/RR/RRX/X 量表）。
-2. **转述事实** —— 仅经二手渲染读取或由已发布日期推断，并如实标注（如第一轮结果的
-   大致通知时间）。
-3. **核验时不可确认项** —— 明确标注 待核实，写成待解决的问题而非事实（如 PCS 上传
+2. **转述事实** —— 仅经二手渲染读取或由已发布日期推断，并如实标注（如无法直接抓取的
+   `chi.acm.org` ADR rubric 页面）。
+3. **官方未写明或未公布项** —— 写明所读页面与日期，不当作事实陈述（如 PCS 上传
    上限、2028 年 call）。
 
 若发现任何 skill 把第 2、3 类内容写成了第 1 类，请视为 bug，对照在线官方页面修正。
@@ -154,8 +154,8 @@ CHI-Skills/
 
 - 上述所有日期与阈值都是 **2026→2027 周期快照**；给出任何 deadline 敏感建议前，先
   重新打开当年的 `chi<year>.acm.org` 页面。
-- 2026-11-24 无法在线核验的条目已在 source map 中标注 待核实 —— 尤其是 PCS 文件
-  大小限制、TAPS 模板版本，以及 2028 周期的一切信息。确认前不得当作事实陈述。
+- 截至 2026-12-28 官方页面未写明或未公布的条目列在 source map 中 —— 补充材料的文件
+  大小上限（以 PCS 表单为准）、CHI 2027 注册费，以及 2028 周期除地点与会期外的信息。
 - CHI 改评审流程的频率高于多数会议（ADR rubric 是 2026 周期引入的；2027 周期以
   descriptor 匹配与单一 AC 取代 subcommittee 与 1AC/2AC）；任何"流程延续性"假设在这里都应当作错误处理。
 - 新增范例论文时，遵循 [`resources/exemplars/library.md`](resources/exemplars/library.md)

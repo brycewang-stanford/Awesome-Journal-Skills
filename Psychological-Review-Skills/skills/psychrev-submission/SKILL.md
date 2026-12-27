@@ -1,12 +1,12 @@
 ---
 name: psychrev-submission
-description: Use when running the final pre-submission preflight for a Psychological Review manuscript — Editorial Manager portal, APA format and length, abstract, masking, references, ethics, and (for computational models) sharing the author's own model code. Theory journal; there is no empirical data-availability/replication-package step.
+description: Use when running the final pre-submission preflight for a Psychological Review manuscript — Editorial Manager portal, APA format and length, abstract, masking, references, ethics, and (for computational models) sharing the author's own model code. Theory journal; a "Transparency and openness" statement applies only when empirical, quantitative, or simulation work is reported.
 ---
 
 # Pre-Submission Preflight (psychrev-submission)
 
-> Psychological Review is a theory journal. There is no experimental dataset or empirical
-> replication package to deposit. The preflight centers on the *theory paper's* format,
+> Psychological Review is a theory journal. A purely theoretical paper has no experimental
+> dataset or replication package to deposit. The preflight centers on the *theory paper's* format,
 > the review-mode choice (open by default, masked on request), APA style, and — for computational models — sharing the author's **own model
 > code** (not a shared empirical-analysis kit). 检索于 2026-06；以官网为准.
 
@@ -31,12 +31,13 @@ description: Use when running the final pre-submission preflight for a Psycholog
 - [ ] No fixed upper length, but texts **> 15,000 words** carry a justification for the length
 - [ ] Equations numbered; figures meet APA resolution/format specs; figures are diagrams/simulations, not experiments
 - [ ] Manuscript file in **Word / Open Office** format (LaTeX: .tex + .bib/.bbl in a ZIP plus a PDF)
-- [ ] If any empirical work or quantitative analysis is reported: a **"Transparency and openness"** subsection in the Method meeting the TOP **disclosure** level (data/code/materials availability; whether any work was preregistered)
+- [ ] If any empirical work, quantitative analysis, or **simulation** is reported: a **"Transparency and openness"** subsection in the Method meeting the TOP **disclosure** level (data/code/materials availability; whether any work was preregistered)
 
 ### Masking (only if you choose masked review — open review is the default)
 - [ ] No author-identifying content in the manuscript body
   - Self-citations phrased neutrally ("prior work (Author, 2020)"), not "in our earlier paper"
   - Acknowledgments/funding identifiers kept out of the body (added after acceptance)
+  - No grant numbers, IRB institution names, or identifying repository/preregistration links; use anonymized view-only links
 - [ ] Document file properties scrubbed of author name/affiliation; file names carry no author/institution
 
 ### References & citations
@@ -47,20 +48,21 @@ description: Use when running the final pre-submission preflight for a Psycholog
 
 ### Model code (computational/formal models)
 - [ ] The author's **own model code** (simulation/fitting scripts) prepared for sharing per APA/journal policy
+- [ ] The paper states whether the code is posted to a trusted repository and how to access it (required for quantitative or simulation methods; use an anonymized link under masked review)
 - [ ] Code reproduces the simulation figures and reported fits; parameters and seeds documented
 - [ ] A README states language/version, how to run, and what each script produces
-- [ ] (This is the model's code, NOT a shared empirical-analysis pipeline — there is no dataset to deposit)
+- [ ] (This is the model's code, NOT a shared empirical-analysis pipeline)
 
 ### Ethics & originality (APA Ethics Code)
 - [ ] Manuscript is original, unpublished, and not under review elsewhere
 - [ ] Authorship reflects genuine intellectual contribution; order agreed by all authors
-- [ ] Any prior conference/preprint version disclosed as required; generative-AI use in drafting **disclosed in the method section and cited** (AI cannot be an author — APA policy)
+- [ ] Any prior conference/preprint version disclosed as required; generative-AI use in drafting **disclosed in the method section and cited** (AI cannot be an author — APA policy; the guidelines name no other place if the paper has no Method section, so ask the editorial office)
 - [ ] Similarity/overlap acceptable and self-overlap disclosed
 
 ### Portal files (Editorial Manager)
 - [ ] Main manuscript (body + figures + references), masked only if you chose masked review
-- [ ] Separate title page with author info and corresponding author
-- [ ] Model code / supplemental files if applicable; cover letter if requested
+- [ ] Title page with author info and corresponding author (masked review: put names and affiliations only in the cover letter)
+- [ ] Model code / supplemental files if applicable; cover letter (needed for author details if masked)
 - [ ] Any author-agreement or conflict-of-interest forms the system requires
 
 ## Desk-reject triggers to preempt
@@ -76,7 +78,8 @@ description: Use when running the final pre-submission preflight for a Psycholog
 - Psychological Review submits via **Editorial Manager** (editorialmanager.com/rev — confirm the exact URL; see source map).
 - Choose open (default) or masked review; if masked, enter author metadata only in the system and cover letter, never in the manuscript.
 - Choose the correct article type (Theoretical article vs. Theoretical Note).
-- **Fees**: submitting for peer review is free of charge; an APC applies only if you choose gold open access (APA submission guidelines, re-verified 2026-11-24).
+- **Fees**: submitting for peer review is free of charge; an APC of USD 3,500 applies only if you choose gold open access (CC BY-NC-ND; APA open-access page, 2026-12-28).
+- **Editor change**: new manuscripts submitted from January 1, 2027 go to the incoming editor, Timothy Pleskac; address the cover letter accordingly.
 
 ## Automated preflight (run this first)
 

@@ -57,7 +57,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Re-check article types (Article, Report, and NeuroResource for primary work; Perspective, Primer, NeuroView, and others), length and figure limits, and supplemental policy.
 - Confirm STAR Methods and key resources table requirements.
 - Re-check animal ethics (IACUC/equivalent) and human-subjects (IRB/equivalent) approval and consent documentation.
-- Verify electrophysiology and imaging raw-data deposition requirements (e.g., DANDI Archive, OSF, institutional repositories).
+- Verify electrophysiology and imaging raw-data deposition requirements (e.g., DANDI Archive, Zenodo, institutional repositories).
 - Re-check competing-interests, funding, author-contribution, and AI-use disclosure requirements.
 - Confirm preprint policy and open-access/license options.
 - If the live official instructions conflict with this skill, the official instructions win.

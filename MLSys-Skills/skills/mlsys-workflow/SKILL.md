@@ -27,8 +27,8 @@ authors get a two-week reserved-ticket window if the meeting sells out.
 | Reviews released | January 12, 2026 | February 12, 2027 (dates page); January 18 (archived call) | All authors on deck immediately |
 | Author response due | January 16, 2026 | February 16 (dates page); January 21 (archived call) | Three or four days — pre-planned, not improvised |
 | Notification | January 25-26, 2026 | March 16 (dates page); February 28 (archived call) | Branch: camera-ready+AE, or postmortem+reroute |
-| Artifact evaluation submission | March 8, 2026 | 待核实 (no 2027 AE call yet) | Badge-ready package + Artifact Appendix |
-| AE results | April 16, 2026 | 待核实 | One author on call for evaluator questions until then |
+| Artifact evaluation submission | March 8, 2026 | Not published (checked 2026-12-27); recheck | Badge-ready package + Artifact Appendix |
+| AE results | April 16, 2026 | Not published; recheck | One author on call for evaluator questions until then |
 | Conference | May 18-22, 2026 (Bellevue) | June 21-25, 2027 (Bellevue) | Registration, talk, travel |
 
 The two 2027 review calendars are both official pages; the dates page is the newer one. Until

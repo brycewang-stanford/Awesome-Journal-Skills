@@ -37,12 +37,12 @@ and on the official guide for authors (检索于 2026-06；以官网为准).
 ## 5. Open data, model code, materials & persistent identifiers
 | Repository | Use |
 |------------|-----|
-| **OSF** (osf.io) | Data, materials, analysis + model code, codebooks; component DOIs; preregistration |
-| **Mendeley Data** | Elsevier-affiliated data repository with DOIs |
+| **Mendeley Data** | Elsevier-affiliated data repository with DOIs: data, materials, codebooks |
 | **Zenodo** (+ GitHub release) | Versioned model/analysis code with a citable DOI |
 | **Harvard Dataverse / ICPSR** | Archived datasets with DOIs |
+| **OSF Registries** (osf.io) | Preregistration, not new data deposits: no new OSF projects since 2026-11-16; existing ones become read-only after 2027-02-19 (https://www.cos.io/osf-changes, read 2026-12-28) |
 
-> Cognitive Psychology authors are strongly encouraged to share **data, model/analysis code, and
+> Cognitive Psychology authors are encouraged (Elsevier Option B) to share **data, model/analysis code, and
 > materials**. Because the contribution is a *fitted model*, the reported fits must **regenerate in a
 > fresh session** from deposited, seeded code — plan deposits and DOIs early.
 
@@ -60,8 +60,8 @@ and on the official guide for authors (检索于 2026-06；以官网为准).
 | Publisher | **Elsevier** |
 | Identity | Leading cognitive-science journal; **longer, integrative, model-driven** articles |
 | Scope | Attention, perception, memory, learning, language, categorization, reasoning, problem-solving, judgment/decision-making; modeling/neuroscientific approaches and substantive reviews |
-| Open science | Data + model/analysis code + materials sharing strongly encouraged; Elsevier research-data + competing-interest declarations |
-| Review model / length / abstract | Volatile — confirm on the official guide for authors. 待核实 |
+| Open science | Data + model/analysis code + materials sharing encouraged (Elsevier Option B); data availability statement encouraged; competing-interest declaration required (uploaded file) |
+| Review model / length / abstract | Single-anonymized, typically at least two reviewers; no numeric length cap; abstract ≤ 250 words (guide for authors, read via search rendering 2026-11-24) |
 
 ## 8. Cautions
 1. **Verify volatile specifics** (editor, review model, length guidance, abstract limit, declarations)
@@ -71,5 +71,5 @@ and on the official guide for authors (检索于 2026-06；以官网为准).
 3. **Recovery is not optional** — parameter and model recovery make a fit interpretable.
 4. **Respect the data hierarchy** — use mixed/hierarchical models; don't aggregate away subject/item
    variance.
-5. **Reproducible model code is the venue-specific must** — fits must regenerate from deposited, seeded
+5. **Treat reproducible model code as a must** (this pack's bar; the journal encourages it) — fits must regenerate from deposited, seeded
    code in a fresh session.

@@ -6,13 +6,13 @@ skills。UIST 是 SIGCHI 社区的界面**系统**主场：新交互技术、使
 就是贡献本体、为系统类主张设计匹配的评估、制作 demo 文化下近乎必需的 video figure、写好
 5,000 字符 rebuttal，并完成带无障碍要求的 ACM TAPS camera-ready。
 
-官方依据首次核验于 2026-07-08，**2026-11-24 复核**：直接抓取 UIST 2026 主页、Call for
+官方依据首次核验于 2026-07-08，**2026-11-24 与 2026-12-28 复核**：直接抓取 UIST 2026 主页、Call for
 Participation、Author Guide、organizers、awards、archive 与 attending 页面，以及 UIST 2027
 主页与 organizers 页面，并核对 UIST 2025/2026 的 ACM DL / Crossref proceedings 记录和
 dblp 会议索引。**届次状态：** UIST 2026（底特律，2026 年 11 月 2-5 日）已举行；UIST 2027
 已公布于**奥地利维也纳，2027 年 10 月 26-29 日**（Papers：abstract 3 月 31 日、正文
-4 月 7 日、补充材料 4 月 9 日），但其 CFP 与 Author Guide 尚未发布，因此下文规则仍以
-UIST 2026 为准。完整链路（含所有仍标注 待核实 的条目）见
+4 月 7 日、补充材料 4 月 9 日，均为维也纳时间下午 5 点），但其 CFP 与 Author Guide 尚未发布，因此下文规则仍以
+UIST 2026 为准。完整链路（含 UIST 2027 尚未公布的规则）见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## UIST 与姊妹会议的差异
@@ -24,7 +24,7 @@ UIST 2026 为准。完整链路（含所有仍标注 待核实 的条目）见
   MP4/H.264）名义可选、实际近乎决定性——评审先看视频判断系统是否真实，再权衡文字。
 - **硬页数上限 + PCS 流程。** 2026 年评审版采用双栏 `acmart`：标准论文 10 页、短论文
   5 页（参考文献与附录不计），超限直接 desk reject；投稿走 PCS，abstract 截止早于正文
-  一周，视频/补充材料/alt text 截止晚于正文九天。
+  一周，视频/补充材料/alt text 截止晚于正文九天；2027 年已公布的日期只留两天。
 - **Rebuttal 会变成合同。** 5,000 字符的回应是 PC 决策的正式输入，且录用是有条件的——
   条件正是 rebuttal 里你自己承诺的修改。
 - **一个社区、两个存档容器。** Papers 进主 proceedings；Demos 与 Posters（独立主席、
@@ -39,7 +39,7 @@ UIST 2026 为准。完整链路（含所有仍标注 待核实 的条目）见
 | 技能 | 解决什么问题 |
 | --- | --- |
 | [`uist-topic-selection`](skills/uist-topic-selection/SKILL.md) | 跑"删去 artifact 还剩什么"测试，按贡献形态做 CHI-vs-UIST 判断，必要时改道 CSCW、IMWUT、TEI、ISMAR、IUI 或 TOCHI。 |
-| [`uist-workflow`](skills/uist-workflow/SKILL.md) | 从三月底截止日倒排：feature freeze、评估窗口、视频制作周、rebuttal、条件录用、七月 camera-ready、十一月会议，风险逐项指定负责人。 |
+| [`uist-workflow`](skills/uist-workflow/SKILL.md) | 从春季截止日（2027：摘要 3 月 31 日、全文 4 月 7 日）倒排：feature freeze、评估窗口、视频制作周、rebuttal、条件录用、七月 camera-ready、十一月会议，风险逐项指定负责人。 |
 | [`uist-writing-style`](skills/uist-writing-style/SKILL.md) | 写系统论文的叙事弧——先 walkthrough 后机制、实现细节带测量条件、用能力陈述替代最高级形容词——并塞进 10/5 页预算。 |
 | [`uist-related-work`](skills/uist-related-work/SKILL.md) | 沿技术谱系、toolkit 祖先、商业实践三条线以能力差定位；在 DL/dblp 上核验 venue 归属；处理第三人称自引。 |
 | [`uist-experiments`](skills/uist-experiments/SKILL.md) | 让评估匹配主张类型（技术、硬件、toolkit、pipeline），用分布刻画工作包络，避开"仪式性可用性研究"。 |
@@ -55,7 +55,7 @@ UIST 2026 为准。完整链路（含所有仍标注 待核实 的条目）见
 
 | 文件 | 提供什么 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 十个官方来源（URL + 核验日期）、已核验的 2026 周期事实、访问方式说明与显式 待核实 清单。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 十七个官方来源（URL + 核验日期）、已核验的 2026 周期事实、访问方式说明与每届复查清单。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 在线官方入口，以及作者侧五道核验流程（track/日历、格式、视频、匿名、camera-ready）。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 六篇经 DL/dblp 核验的 UIST 论文（2000-2023，其中四篇获 Lasting Impact Award），各配自检问题与 venue 核验配方。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 虚构的电触觉手套论文：摘要与引言从"动机散文"重写为能力 → 机制 → 证据的 UIST 弧线。 |
@@ -141,8 +141,8 @@ UIST-Skills/
 1. **已核验的 2026 周期事实**——带日期/上限，可追溯到 source map 的编号来源。
 2. **转述事实**——仅见于二手来源并如实标注（目前没有：Sikuli 的最佳学生论文奖原出自作者
    简历，已于 2026-11-24 在 UIST 官方 archive 上确认）。
-3. **核验时无法确认的条目**——显式标注 待核实，只写成待解决的问题（远程报告选项、2026
-   录用率、尚未发布的 UIST 2027 规则等）。
+3. **官网尚未公布的条目**——在 source map 中列为每届复查，只写成待解决的问题（UIST 2027
+   除日期、地点与主席外的规则）。
 
 任何把第 2、3 级材料写成第 1 级口吻的句子都算缺陷，应对照在线官方页面订正。
 
@@ -151,7 +151,8 @@ UIST-Skills/
 - 上述全部日期与上限都是 **2026 届快照**；UIST 每届重发 CFP 与 Author Guide，且近年
   改过篇幅规则——给出任何截止敏感建议前先重开 `uist.acm.org/<year>/`。
 - 各类主席逐届轮换（2026 委员会记录在 source map），不要把人名或 track 配置带入下一届。
-- source map 中的 待核实 清单必须先对照在线页面解决，才能作为事实输出。
+- UIST 2027 除已公布日期外的规则须先读到 2027 年官方页面，才能作为事实输出；截至
+  2026-12-28 尚未公布。
 - 新增 exemplar 须执行 [`resources/exemplars/library.md`](resources/exemplars/library.md)
   末尾的 DL/dblp 核验配方，并注意主会与 adjunct proceedings 的区分。
 

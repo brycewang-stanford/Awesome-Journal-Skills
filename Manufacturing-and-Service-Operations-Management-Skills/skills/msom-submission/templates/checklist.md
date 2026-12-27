@@ -2,7 +2,7 @@
 
 Check the official M&SOM submission-guidelines page, editorial-board page, and
 ScholarOne screens before submitting. This checklist baseline was refreshed on
-2026-06-20.
+2026-12-28.
 
 ## 1. Operations centrality
 
@@ -18,7 +18,7 @@ ScholarOne screens before submitting. This checklist baseline was refreshed on
 
 ## 3. Format (official style files)
 
-- [ ] Typeset on the official **M&SOM LaTeX/Word template** (one column, 11-pt, 1-inch margins)
+- [ ] Typeset on the official **M&SOM LaTeX/Word template** (one column, 11-pt, 1-inch margins, double-spaced, no footnotes)
 - [ ] Main PDF **≤ 32 pages** including references, tables, figures, appendices
 - [ ] Online supplement **≤ 16 pages**
 - [ ] **Structured abstract ≤ 300 words**, all three required sections, jargon-free
@@ -29,12 +29,13 @@ ScholarOne screens before submitting. This checklist baseline was refreshed on
 - [ ] Primary **Department** selected
 - [ ] **Two preferred Department Editors** named
 - [ ] Manufacturing-and-Supply-Chain first/second-choice rule respected
-- [ ] Correct article type (standard research / OM Forum / Practice Platform)
+- [ ] Correct article type (regular research / Data Set / Survey; OM Forum and Practice Platform are by invitation)
+- [ ] Up to 5 keywords, 6 preferred reviewers, 3 preferred Associate Editors, submitting author's ORCID iD
 
 ## 5. Files & declarations
 
 - [ ] Single anonymized **PDF** + online supplement uploaded
-- [ ] Cover letter: operations problem, contribution, fit, not under review elsewhere
+- [ ] Cover letter (optional): operations problem, contribution, fit, not under review elsewhere
 - [ ] Prior conference/working-paper versions disclosed
 - [ ] ScholarOne payment screen reviewed; optional Open Option fee handled only if choosing OA
 

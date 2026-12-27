@@ -54,7 +54,7 @@ Nature Human Behaviour, published by Springer Nature, covers the full breadth of
 - Re-check the Registered Reports submission pathway and its two-stage editorial process if submitting a registered report.
 - Complete the Nature Portfolio Reporting Summary (one form with behavioural/social-science and life-science parts) — verify the current version.
 - Confirm preregistration details: registry name, preregistration date, and public link must appear in the manuscript.
-- Verify data and code availability: public repository deposition (OSF, Zenodo, ICPSR, etc.) with accession or DOI. Any restriction must be disclosed to the editor at submission and explained in the data availability statement, with precise access conditions; a bare "available upon request" does not meet this.
+- Verify data and code availability: public repository deposition (Zenodo, Figshare, ICPSR, etc.) with accession or DOI. Any restriction must be disclosed to the editor at submission and explained in the data availability statement, with precise access conditions; a bare "available upon request" does not meet this.
 - Check competing-interests, funding, AI-use disclosure, and ethics approval for human subjects research (IRB/ethics board, informed consent).
 - If the live official instructions conflict with this skill, the official instructions win.
 

@@ -20,7 +20,7 @@ CFP text **changed after our 2026-11-24 reading** (PACMNET in, the CCR outcome o
 award pages were last read on 2026-11-24. The original 2026-07-09 pass (SIGCOMM
 2026 pages, the `sigcomm26.hotcrp.com` clock, dblp / ACM DL exemplar checks) was read through
 search-engine renderings because those hosts then returned **HTTP 403**. The full trail —
-including everything still marked 待核实 — is in
+including everything not published yet — is in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## What makes SIGCOMM unlike its siblings
@@ -57,8 +57,8 @@ advice in the skills and most of the missteps by authors arriving from a two-dea
   description and a named reciprocal reviewer; at most eight submissions per author; the
   submission class is `\documentclass[sigplan,review]{acmart}`, with an official template.
 - **Final-version pipeline not yet published.** The 2027 camera-ready page still shows the
-  SIGCOMM 2026 proceedings rules (TAPS, `sigconf`, July 3, 2026); PACMNET's final format and the
-  2027 deadline are 待核实.
+  SIGCOMM 2026 proceedings rules (TAPS, `sigconf`, July 3, 2026); the final format of the
+  PACMNET SIGCOMM issue and the 2027 deadline are not published (checked 2026-12-28).
 - **A reproducibility culture, not just a badge.** SIGCOMM helped pioneer artifact evaluation
   in networking; accepted papers may earn **ACM badges** (the latest published call, SIGCOMM
   2025, offered Artifacts Available and Artifacts Evaluated - Functional) through a separate
@@ -89,7 +89,7 @@ advice in the skills and most of the missteps by authors arriving from a two-dea
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Thirteen current official sources plus five SIGCOMM 2026 history rows, with URLs and access dates, the verified-fact list, the access-method note, and the explicit 待核实 register. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Sixteen current official sources plus five SIGCOMM 2026 history rows, with URLs and access dates, the verified-fact list, the access-method note, and the list of items not published yet. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces plus five author-side verification passes (clock, format, blindness, track, status). |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Six venue-verified SIGCOMM papers (2001-2015) across six system classes, each with a self-check, plus the OpenFlow-CCR / Hedera-NSDI / RED-journal / BBR-CACM misattribution guard. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional flowlet-steering system's abstract and introduction rebuilt into the SIGCOMM measured-evidence arc, before → after. |
@@ -179,7 +179,7 @@ Three classes of statement are kept distinguishable throughout the pack:
    no-response review model).
 2. **Reported facts** — carried only by secondary renderings and labeled as such (e.g.,
    Test-of-Time selections named via award pages and author institutions).
-3. **待核实 items** — explicitly marked and phrased as open (e.g., the journal behind the
+3. **Items not published yet** — listed with the check date and phrased as open (e.g., the journal behind the
    journal-only option, the 2027 decision and final-version dates, the 2027 artifact-badge set).
 
 A statement of class 2 or 3 presented as class 1 anywhere in the skills is a bug; fix it

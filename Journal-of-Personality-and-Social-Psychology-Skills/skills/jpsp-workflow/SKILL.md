@@ -63,7 +63,7 @@ grows from Study 1 to a coherent set with an internal meta-analysis.
 
 ## Calibration anchors for a JPSP submission
 
-The fixed expectations to hold while routing — binding figures (caps, portals) must be confirmed against the journal's submission guidelines (待核实):
+The fixed expectations to hold while routing — binding figures (caps, portals) must be confirmed against the journal's submission guidelines:
 
 | Anchor | JPSP expectation | Why it shapes routing |
 |--------|------------------|------------------------|

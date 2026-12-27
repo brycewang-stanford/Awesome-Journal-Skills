@@ -7,7 +7,7 @@ description: Use when interpreting SenSys's two-deadline, self-contained review 
 
 SenSys does not run a single annual verdict. It runs **two submission deadlines per cycle, each
 a self-contained review round**, and the connective tissue between them is a **resubmission
-rule**: a paper rejected at one deadline may re-enter at the next **only with a substantive
+rule**: a paper rejected at the first deadline may re-enter at the second **only with a substantive
 revision and a "Response to Reviewers"** that maps each concern to a specific change. Reading
 your notification correctly means knowing which move the process is offering you.
 
@@ -16,7 +16,7 @@ your notification correctly means knowing which move the process is offering you
 | Outcome | What it means | Your move |
 |---|---|---|
 | **Accept** | The paper is in the edition the deadline feeds | `sensys-artifact-evaluation` + `sensys-camera-ready` |
-| **Reject** | Not accepted at this deadline | Decide whether to **resubmit with revision** at the next deadline, or route elsewhere |
+| **Reject** | Not accepted at this deadline | After the first deadline: decide whether to **resubmit with revision** at the second, or route elsewhere. After the second: wait for a later edition's call, or route elsewhere |
 | **Resubmit with revision** (first → second deadline of the same cycle) | The path the two-deadline model offers, not an automatic invitation; the call aims it at borderline or mixed reviews | Treat the reviews as the required-changes list; see `sensys-author-response` |
 
 SenSys 2027 has **no major-revision channel**: its call says resubmissions are "treated as new
@@ -63,8 +63,8 @@ in two weeks. `sensys-workflow` holds the backward schedule.
 
 Reviews are confidential; do not circulate them or identify reviewers, and do not attempt to
 de-anonymize. Concerns about a review's fairness or a conflict go to the chairs through the
-process, not into the response text. The exact conduct and appeal wording for the cycle is
-待核实 — read the current pages.
+process, not into the response text. The SenSys 2027 CFP describes no appeal
+procedure (read 2026-12-28).
 
 ## Reviewer continuity across deadlines
 

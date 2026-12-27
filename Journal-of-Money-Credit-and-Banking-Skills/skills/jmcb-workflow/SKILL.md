@@ -7,9 +7,9 @@ description: Use when deciding which jmcb-* sub-skill to invoke next, or when se
 
 ## Overview
 
-This is the router. It names **which jmcb-* skill to use at the current stage** of a manuscript aimed at the *Journal of Money, Credit and Banking* (JMCB) — the monetary-economics, banking, and macro-finance outlet **owned by the Ohio State University Department of Economics and published by Wiley-Blackwell** (founded 1969). JMCB rewards **policy-relevant** work that bridges theory and evidence on monetary transmission, bank balance sheets, credit frictions, and central-bank policy — whether the engine is a monetary/banking model (DSGE, search-and-matching banks) or empirics (SVAR, local projections, high-frequency monetary surprises, micro-banking panels).
+This is the router. It names **which jmcb-* skill to use at the current stage** of a manuscript aimed at the *Journal of Money, Credit and Banking* (JMCB) — the monetary-economics, banking, and macro-finance outlet **published by Wiley-Blackwell on behalf of The Ohio State University** (founded 1969). JMCB rewards **policy-relevant** work that bridges theory and evidence on monetary transmission, bank balance sheets, credit frictions, and central-bank policy — whether the engine is a monetary/banking model (DSGE, search-and-matching banks) or empirics (SVAR, local projections, high-frequency monetary surprises, micro-banking panels).
 
-Operational tells you are at JMCB and not a sibling: submission runs through **Editorial Express** (not Wiley's ScholarOne or Editorial Manager); there is a **submission fee** (US$150 subscriber / US$200 non-subscriber, refunded minus US$50 if desk-rejected; waived for resubmissions — re-verified 2026-11-24；以官网为准); the journal **strongly recommends ≤40 pages** including references, tables, and figures but **excluding the online appendix**; and it carries the historical **JMCB Data Archive** legacy (the Dewald–Thursby–Anderson 1986 replication study and the 2006 "Got Replicability?" follow-up were both about this journal). Editors as of 2026-11-24: Pok-Sang Lam (Ohio State), Kenneth D. West (Wisconsin), Luc Laeven (ECB), and Jing Cynthia Wu (Illinois Urbana-Champaign) (OSU JMCB Boards page；以官网为准).
+Operational tells you are at JMCB and not a sibling: submission runs through **Editorial Express** (not Wiley's ScholarOne or Editorial Manager); there is a **submission fee** (US$150 subscriber / US$200 non-subscriber, refunded minus US$50 if declined without referees; waived for resubmissions — re-verified 2026-11-24；以官网为准); the journal **strongly recommends ≤40 pages** including references, tables, and figures but **excluding the online appendix**; and it carries the historical **JMCB Data Archive** legacy (the Dewald–Thursby–Anderson 1986 replication study and the 2006 "Got Replicability?" follow-up were both about this journal). Editors as of 2026-11-24: Pok-Sang Lam (Ohio State), Kenneth D. West (Wisconsin), Luc Laeven (ECB), and Jing Cynthia Wu (Illinois Urbana-Champaign) (OSU JMCB Boards page；以官网为准).
 
 ## When to trigger
 
@@ -45,7 +45,7 @@ Operational tells you are at JMCB and not a sibling: submission runs through **E
 6. `jmcb-tables-figures` — IRFs, coefficient plots, balance-sheet tables that read cleanly
 7. `jmcb-internet-appendix` — offload supporting material; keep the 40-page core self-contained
 8. `jmcb-writing-style` — make the policy idea land (abstract + intro last)
-9. `jmcb-submission` — Editorial Express preflight, fee, page limit, data exemption
+9. `jmcb-submission` — Editorial Express preflight, fee, page recommendation, data exemption
 10. `jmcb-referee-strategy` — anticipate objections before submitting
 11. `jmcb-rebuttal` — after the R&R
 

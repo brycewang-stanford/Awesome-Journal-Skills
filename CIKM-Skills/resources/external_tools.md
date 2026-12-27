@@ -4,8 +4,8 @@ Access date: 2026-07-08; CIKM 2026 pages and CIKM 2027 announcements re-verified
 
 Open these after reopening the current edition's site. CIKM hands its web presence to a
 new local host every year, so the operative URLs move annually even when the series page
-stays put. Direct fetches of several official domains were gateway-blocked at check time
-(see the access-method note in `official-source-map.md`); verify in a normal browser.
+stays put. Direct fetches of several official domains were gateway-blocked on 2026-07-08; the CIKM 2026
+site has answered directly since 2026-11-24 (see the access-method note in `official-source-map.md`).
 
 ## Official workflow surfaces
 

@@ -29,11 +29,11 @@ JMR imposes constraints that differ materially from theory-only management journ
 | Methodological span     | Behavioral experiments **and** econometric/structural modeling in one venue | The stack must serve both genres, not one                      |
 | Core bar                | **Dual bar**: methodological rigor **and** substantive/theoretical contribution | Clever method with no insight, or insight with weak ID, fails |
 | Statistics reporting    | **Exact p-values (3 digits), standard errors, effect sizes** mandated     | Asterisks / "p<.05" / no SEs are non-conforming                  |
-| Length                  | **50-page** all-inclusive print limit (Web Appendix excluded)             | Push supplementary analyses into the unlimited Web Appendix       |
+| Length                  | **50-page** all-inclusive print limit (Web Appendix excluded)             | Push directly relevant extras into the Web Appendix (no page cap stated) |
 | Web Appendix            | First-class artifact: separate PDF, **'W'-prefixed** tables/figures        | Replication-enabling material lives there, labeled "Table W1"      |
 | Transparency            | AMA Research Transparency Policy; **Data Availability Statement** on title page | Be ready to share code, instruments, materials on request     |
-| Review                  | **Double-anonymized**; two independent reviews to reach Revise/Accept      | Anonymize fully; first-round accepts are essentially unheard of   |
-| Citation style          | **AMA author-year** ("Thorelli 1960"), no reference cap                    | Not APA-numeric; configure your reference manager to AMA          |
+| Review                  | **Double-anonymized**; two independent reviews to reach Revise/Accept      | Anonymize fully; do not plan on a first-round accept              |
+| Citation style          | **AMA author-year** ("Thorelli 1960"), no reference cap                    | Not APA, not numeric; configure your reference manager to AMA     |
 
 Generic "scientific writing" or "social-science methods" packs do not address these constraints.
 
@@ -139,7 +139,7 @@ If your paper is purely manager-facing with light method, consider *Journal of M
 ## Related
 
 - [awesome-journal-skills](https://github.com/brycewang-stanford/awesome-journal-skills) — index of journal-specific skill packs
-- [Academy-of-Management-Journal-Skills](https://github.com/brycewang-stanford) — Academy of Management Journal (AMJ)
+- [Academy-of-Management-Journal-Skills](https://github.com/brycewang-stanford/awesome-journal-skills/tree/main/Academy-of-Management-Journal-Skills) — Academy of Management Journal (AMJ)
 
 ---
 

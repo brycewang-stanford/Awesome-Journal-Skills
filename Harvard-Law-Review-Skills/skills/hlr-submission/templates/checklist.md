@@ -5,7 +5,7 @@ seven-day policy — on the official submissions page before relying on any item
 are marked **以官网为准** (page last read 2026-12-27 via its 2026-11-26 archive copy). This list captures the durable structure of a near-final
 law-review submission to HLR's **own electronic submission system** (peer journals use Scholastica/ExpressO).
 
-## 1. Manuscript readiness (HLR expects near-final)
+## 1. Manuscript readiness (near-final, by law-review convention)
 - [ ] Argument is complete — this is not a draft you plan to finish during editing
 - [ ] Introduction front-loads the problem, claim, contribution, and payoff (see `hlr-writing-style`)
 - [ ] Body follows doctrine → theory → prescription, each Part with one job (see `hlr-argument-structure`)
@@ -37,7 +37,7 @@ law-review submission to HLR's **own electronic submission system** (peer journa
 ## 5. Submission package (HLR's own submission system)
 - [ ] Manuscript file (Word) with footnotes prepared
 - [ ] Anonymized cover page kept separate from the manuscript body
-- [ ] Abstract written
+- [ ] Abstract written, if the form asks for one
 - [ ] CV / author information ready as the portal requires
 - [ ] AI-drafted text (if any) disclosed in a **separate document**: tool + how it was used; search-style
       research and copy-editing need no disclosure

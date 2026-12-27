@@ -9,7 +9,7 @@ description: Use when deciding which mw-* sub-skill to invoke next, or when sequ
 
 这是路由器，它不替代任何专用 Skill。它告诉你**当前阶段应该用哪一个 mw-* skill**。
 
-默认假设：除非用户明确说明目标期刊不是《管理世界》，否则按 CSSCI / 北大核心 一区《管理世界》的编委口味处理。
+默认假设：除非用户明确说明目标期刊不是《管理世界》，否则按 CSSCI 来源期刊《管理世界》处理。
 
 ## 触发时机
 

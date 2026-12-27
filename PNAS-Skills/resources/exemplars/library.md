@@ -15,7 +15,7 @@
 > **Use principle (zero hallucination):** this file gives **design and significance positioning only**.
 > It does **not** reproduce or invent specific findings, coefficients, or numbers — read the original on
 > pnas.org before citing anything. For PNAS-specific deposition/policy facts, see
-> [`../external_tools.md`](../external_tools.md).
+> [`../official-source-map.md`](../official-source-map.md).
 
 ---
 

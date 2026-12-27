@@ -9,7 +9,7 @@ USENIX Security runs two independent submission cycles per year, so "when do we
 submit?" is a real strategic choice, not a fixed date. This skill turns a target
 cycle into a dated backward plan and assigns owners to the venue-specific risks.
 Dates below are the USENIX Security '27 values re-read from the live '27 CFP on
-2026-11-24 ('26 kept for comparison). On that date '27 Cycle 1 is in review and
+2026-12-28 ('26 kept for comparison). On that date '27 Cycle 1 is past notification and
 **'27 Cycle 2 is the open door** (registration Jan 19, paper Jan 26, 2027, AoE) —
 reconfirm against the live CFP.
 
@@ -34,16 +34,16 @@ Reference calendar (verify per cycle):
 | Submission | Aug 26 '25 | Feb 5 '26 | Aug 25 '26 | Jan 26 '27 |
 | Artifacts final (grace) | — | — | Aug 28 '26 | Jan 29 '27 |
 | Early reject | Oct 7 '25 | Mar 17 '26 | Oct 6 '26 | Mar 9 '27 |
-| Rebuttal | — | — | Nov 5–12 '26 | Apr 8–15 '27 |
+| Rebuttal | Nov 6–13 '25 | Apr 16–23 '26 | Nov 5–12 '26 | Apr 8–15 '27 |
 | Notification | Dec 4 '25 | May 14 '26 | Dec 3 '26 | May 6 '27 |
-| Shepherded approval | — | — | Dec 15 '26 | May 18 '27 |
+| Shepherded approval | Dec 18 '25 | May 28 '26 | Dec 15 '26 | May 18 '27 |
 | Finals | Jan 15 '26 | Jun 11 '26 | Jan 14 '27 | Jun 3 '27 |
-| Symposium | Aug 12–14 '26 (Baltimore) | Aug 11–13 '27 (Denver) | | |
+| Symposium | Aug 12–14 '26 (Baltimore) | Aug 12–14 '26 (Baltimore) | Aug 11–13 '27 (Denver) | Aug 11–13 '27 (Denver) |
 
 ## Step 2: backward-plan from the registration date
 
-Registration, not submission, is the first hard wall (it fixes title, authors with
-ORCIDs and topics a week early). Plan backward from it:
+Registration, not submission, is the first hard wall (title, authors with
+ORCIDs and topics allow no major change after it). Plan backward from it:
 
 ```text
 T-12 wk  Topic/venue fit locked (usenixsec-topic-selection); threat model drafted
@@ -95,7 +95,7 @@ rule per paper; the dual-submission bar is real and enforced.
 
 ## Reverify each cycle
 
-- All dates in the table above (re-verified for '27 on 2026-11-24; the CFP still
+- All dates in the table above (re-verified for '27 on 2026-12-28; the CFP still
   governs).
 - Symposium location and dates for your target year.
 - Resubmission restrictions gating cycle-to-cycle and year-to-year moves.

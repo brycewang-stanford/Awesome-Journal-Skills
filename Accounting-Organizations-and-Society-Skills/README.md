@@ -29,7 +29,7 @@ AOS's constraints differ in kind, not degree, from both the US archival accounti
 | Method stance         | Plural: field studies, experiments, surveys, historical, archival+theory | Advice must branch by tradition, and the bars differ per tradition |
 | Theory                | Theory-first: the conceptual claim is the product                        | Institutional / Foucault / Bourdieu / ANT / practice / JDM traditions must do real work |
 | Canon                 | 50 years of its own archive defines the conversations                    | Positioning happens against AOS threads, not JAR/TAR debates    |
-| Editors               | Three EiCs spanning the traditions (Mennicken / Messner / Tan)           | Triage is tradition-aware; write for the editor who will champion you |
+| Editors               | Three EiCs spanning the traditions (Mennicken / Messner / Tan)           | Write for an editor fluent in your tradition (paper assignment is not described) |
 | Review                | Double-anonymized, interdisciplinary referees                            | A sociology reader and a JDM reader may referee the same paper  |
 | Length                | No fixed word cap published; long interpretive papers normal             | Freedom is a discipline test — every page must be load-bearing  |
 | Fees                  | No submission fee stated in the Guide; optional hybrid OA, list APC USD 3,460 (Oct 2026 snapshot) | Budget only if electing gold OA; confirm the APC at submission |

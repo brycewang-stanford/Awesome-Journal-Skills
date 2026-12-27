@@ -7,15 +7,16 @@ description: "Use when planning an RSS (Robotics: Science and Systems) campaign 
 
 Project-manage an RSS submission against its real calendar. Anchor every date to the
 current edition's pages; the dates below are the RSS 2027 calendar (source map rows 1-4,
-read directly on 2026-11-24), with RSS 2026 kept only as labelled history.
+read directly on 2026-12-27), with RSS 2026 kept only as labelled history.
 
-## Where the cycle stands right now (as of 2026-11-24)
+## Where the cycle stands right now (as of 2026-12-27)
 
 - **RSS 2027** (23rd edition, Athens, Greece: Megaron Athens International Conference
-  Centre) runs **July 6–11, 2027**. Its call is out and the first gate is close: the
-  **Stage 1 Extended Abstract is due December 4, 2026** (11:59pm AoE).
+  Centre) runs **July 6–11, 2027**. Its first gate has passed: the **Stage 1
+  Extended Abstract was due December 4, 2026** (11:59pm AoE). The next date is the Stage 1 decision,
+  February 5, 2027.
 - RSS 2026 (Sydney, July 13-17, 2026) has met; its single-deadline cycle (abstract
-  Jan 23 → paper Jan 30 → supplement Feb 6 → invited rebuttal Apr 3 → decisions
+  Jan 23 → paper Jan 30 → supplement Feb 6 → invited rebuttal Mar 27 → decisions
   Apr 27, 2026) is history, not a template for 2027.
 
 ## The RSS 2027 two-stage calendar
@@ -118,7 +119,7 @@ after the paper deadline cannot support frozen claims.
 
 ```text
 [Cycle position] drafting stage 1 / stage 1 submitted / rebuttal window / executing charter / final submitted / accepted / conference week
-[Next hard date] <date + source URL, or 待核实>
+[Next hard date] <date + source URL, or "not published">
 [Critical path] <three tasks gating the next stage>
 [Fallback venue] IROS / CoRL / ICRA + trigger condition
 [Calendar risks] <robot downtime / visa / footage / rebuttal availability>

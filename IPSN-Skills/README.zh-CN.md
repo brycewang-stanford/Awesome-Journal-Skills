@@ -12,7 +12,7 @@ Processing（IP）** 型贡献还是 **Sensor Platforms, Tools and Design Method
 官方依据复核日期：**2026-12-27**（直接抓取）。已核验 IPSN 2012 至 2024 各届 call for papers、
 `ipsn.acm.org/2024` 页面、合并公告、吸收 IPSN 的 SenSys 2025/2026/2027 call，以及 CPS-IoT Week
 2026/2027 站点。ACM Digital Library、IEEE Xplore 与 dblp 最近一次读取为 2026-07-09。完整记录
-（含所有 待核实 项）见
+（含每周期需复查的条目）见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 > **必读状态提醒。** IPSN 以独立会议形式运行至 **IPSN 2024**（第 23 届，香港，CPS-IoT Week 2024）。
@@ -64,14 +64,14 @@ MobiSys、MobiCom 或纯信号处理会议转投作者最常犯的错误：
 | [`ipsn-submission`](skills/ipsn-submission/SKILL.md) | HotCRP 终审：定位与 topics、ACM 模板与 12 页预算、硬件论文的双盲清扫、desk-reject 分诊 —— 导向当前继任 call。 |
 | [`ipsn-review-process`](skills/ipsn-review-process/SKILL.md) | 建模流程 —— 双盲、SenSys 双截止日期且无 rebuttal 阶段、IPSN 的 artifact 奖 —— 及其与 OpenReview 会议的差异。 |
 | [`ipsn-author-response`](skills/ipsn-author-response/SKILL.md) | 撰写双盲的 Response to Reviewers（若当届 call 设 rebuttal 亦适用），在 ground truth、baseline、部署真实性与能耗核算上回应传感系统审稿人而不泄露身份。 |
-| [`ipsn-artifact-evaluation`](skills/ipsn-artifact-evaluation/SKILL.md) | 为硬件+软件 artifact 争取 ACM 徽章与 IPSN Best Research Artifact Award：固件、数据集、DOI 存档、防评审失败的文档。 |
+| [`ipsn-artifact-evaluation`](skills/ipsn-artifact-evaluation/SKILL.md) | 为硬件+软件 artifact 争取 SenSys 提供的 ACM 徽章：固件、数据集、DOI 存档、防评审失败的文档。 |
 | [`ipsn-camera-ready`](skills/ipsn-camera-ready/SKILL.md) | 去匿名、按对应出版方的规则处理（SenSys 常规论文为 ACM，IPSN 2024 为 IEEE）、永久化数据集链接、通过生产检查。 |
 
 ## Resources
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 带 URL 与访问日期的来源；已核验 IPSN 谱系与合并事实；访问方式说明；明确的 待核实 清单。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 带 URL 与访问日期的来源；已核验 IPSN 谱系与合并事实；访问方式说明；2026-12-27 已处理的条目与需复查的条目。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 官方入口（IPSN 存档、CPS-IoT Week、继任 SenSys、ACM DL、IEEE Xplore）与网关阻断时的交叉核对来源。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 三篇经存档核验的 IPSN 论文，覆盖 IP、SPOTS 与部署形态，附自检问题与同类混淆防护。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 虚构「微控制器上 TinyML」研究的摘要与引言按 IPSN 弧线重写，before → after。 |
@@ -141,9 +141,9 @@ IPSN-Skills/
   举办。
 - **SenSys 2027：** 美国科罗拉多州 Boulder，2027 年 5 月 17-20 日。论文截止为 2026 年 6 月 5 日与
   11 月 5 日（AoE），均已过。full 12 页 / short 6 页，参考文献与附录不计入；双盲；无 rebuttal 阶段。
-  SenSys 2028 的 call 尚未发布（**下一个截止日 待核实**）。
+  截至 2026-12-27，SenSys 2028 的 call 尚未发布（每周期复查）。
 - **出版：** 历史上为 ACM DL + IEEE Xplore（IPSN 2024 由 IEEE 出版）。合并会议中，常规论文由 **ACM**
-  开放获取出版（非 ACM Open 机构作者需付 APC），demo/poster 由 **IEEE** 出版（按届核验）。
+  开放获取出版（非 ACM Open 机构作者需付 APC：2027 年会议为 ACM/SIG 会员 500 美元、非会员 750 美元），demo/poster 由 **IEEE** 出版（按届核验）。
 
 ## 事实纪律
 
@@ -152,8 +152,8 @@ IPSN-Skills/
 1. **已核验谱系/继任事实** —— 带日期/预算并追溯 source map 编号来源（如 IPSN 2024 的 12 页双盲 ACM
    格式、IP/SPOTS 双轨的历史、SenSys 合并与 SenSys 2027 的规则）。
 2. **转述事实** —— 仅经二手渲染读到并如实标注（如部分奖项历史）。
-3. **核验期不可确定项** —— 明确标为 待核实（如 SenSys 2028 截止日、是否存在 IPSN「Test of Time」
-   奖、artifact 奖是否延续）。
+3. **核验期不可确定项** —— 明确标为 待核实。截至 2026-12-27 无未决条目；SenSys 2028 的日期只是
+   尚未公布。
 
 若任何陈述以第 1 类口吻呈现第 2/3 类内容，视为 bug，对照官方页面修正。
 

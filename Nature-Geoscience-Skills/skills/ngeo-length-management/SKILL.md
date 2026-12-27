@@ -25,7 +25,7 @@ An Article is **short and tightly bounded** (verify current values on the author
 - **Extended Data**: at most 10 online-only figures/tables, outside the 4–6 count.
 - **Brief Communication** (the short format): 1,000–1,500 words, ≤2 display items, about 20 references, 3-sentence abstract of up to 70 words.
 
-Unlike a deductible page budget, Nature counts these categories **separately**: text, display items, and references each have their own ceiling. The relief valves are the online **Methods** (excluded from the word count), **Extended Data**, and the **Supplementary Information** — the main text stays lean by pushing the reproducible and extended material outward.
+Unlike a deductible page budget, Nature counts these categories **separately**: text and display items each have their own ceiling, and references a recommended maximum. The relief valves are the online **Methods** (excluded from the word count), **Extended Data**, and the **Supplementary Information** — the main text stays lean by pushing the reproducible and extended material outward.
 
 ## Triage order (cut from cheapest loss to most painful)
 
@@ -44,7 +44,7 @@ Unlike a deductible page budget, Nature counts these categories **separately**: 
 | Full uncertainty budget in main text  | main-text word count          | move to online Methods                    |
 | Seventh figure / dense map grid       | display-item ceiling          | merge or move to SI                       |
 | Regional-setting tour in the opening  | main-text word count          | compress to one sentence                  |
-| Over-long reference list              | reference cap (~50)           | prune to importance + trust essentials    |
+| Over-long reference list              | recommended maximum (~50)     | prune to importance + trust essentials    |
 | Sensitivity sweeps in the body        | main-text word count + figures| move to SI                                |
 | Figure legend padding                 | (legends excluded, but tighten)| tighten for clarity                       |
 
@@ -53,7 +53,7 @@ Unlike a deductible page budget, Nature counts these categories **separately**: 
 - [ ] Main text is within the ~3,000-word limit (excluding abstract/Methods/refs/legends)
 - [ ] Abstract ≤ ~200 words, unreferenced; title ≤ ~90 characters
 - [ ] Display items within the 4–6 ceiling
-- [ ] References near / under the ~50 cap, pruned to essentials
+- [ ] References near / under the recommended ~50, pruned to essentials
 - [ ] Reproducible protocol and full uncertainty budget are in online Methods, not the main text
 - [ ] Supporting display items are in Extended Data (≤10) or SI
 - [ ] Prose padding, hedging, and regional tours removed (cross-check `ngeo-writing-style`)
@@ -61,7 +61,7 @@ Unlike a deductible page budget, Nature counts these categories **separately**: 
 
 ## Anti-patterns
 
-- Counting only words and being surprised the display-item or reference ceiling is blown
+- Counting only words and being surprised that the display-item ceiling or the recommended reference count is blown
 - Trimming load-bearing content (the decisive evidence, the headline uncertainty) to fit
 - Padding online Methods or SI until the main text no longer stands alone
 - Leaving instrument/model detail in the main text that belongs in (excluded) Methods

@@ -59,7 +59,7 @@ double-spaced pages, excluding references, tables, and figures ("Submitting to A
 For each proposition, write the argument FIRST, then state the proposition. Aim at the AMR
 contribution bar — What/How/Why/Who-Where-When (Whetten, AMR 1989, DOI
 10.5465/amr.1989.4308371); define constructs per Suddaby's clarity criteria (AMR 2010, DOI
-10.5465/amr.2010.0419). Exemplars built by argument alone: Oliver 1991 (DOI
+10.5465/amr.35.3.zok346). Exemplars built by argument alone: Oliver 1991 (DOI
 10.5465/amr.1991.4279002); Dyer & Singh 1998 (DOI 10.5465/amr.1998.1255632).
 
 > [Argument: premise → premise → mechanism (the "why") → conclusion.]
@@ -79,7 +79,8 @@ contribution bar — What/How/Why/Who-Where-When (Whetten, AMR 1989, DOI
 
 ## 4. Conceptual model (figure)
 
-> [Insert the process model / typology / multi-level / relational figure. Every box is a
+> [Place "Insert Figure 1 Here" at this point; the figure itself goes at the end of the manuscript (AOM rule).
+> Build the process model / typology / multi-level / relational figure. Every box is a
 > defined construct; every arrow is labeled with its proposition number and form. For many
 > propositions, include a propositions table: # | statement | mechanism | boundary.]
 

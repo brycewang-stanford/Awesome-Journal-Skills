@@ -7,10 +7,10 @@ USENIX 的旗舰夏季会议。本包覆盖一个 USENIX Security 周期的完�
 HotCRP 评审与 shepherding 流程中存活，以及交付开放获取的 camera-ready 与两阶段
 artifact evaluation。
 
-官方依据首次核验于 2026-07-08，并于 **2026-11-24 直接抓取复核**：USENIX Security '27
-Call for Papers、'27 Preliminary Call for Artifacts、'27 会议页面与 '26 Call for Papers。
+官方依据首次核验于 2026-07-08，并于 **2026-12-28 直接抓取复核**：USENIX Security '27
+Call for Papers（2026 年 12 月为 Cycle 2 修订）、'27 Preliminary Call for Artifacts、'27 会议页面与 '26 Call for Papers。
 本包现描述 **USENIX Security '27**（Denver，2027 年 8 月 11–13 日）；当前可投的是 Cycle 2
-（registration 2027-01-19，论文 2027-01-26，AoE）。完整记录（含所有仍标注 待核实 的条目）见
+（registration 2027-01-19，论文 2027-01-26，AoE）。完整记录（含官网尚未公布的条目）见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## USENIX Security 与兄弟会议的不同
@@ -19,7 +19,7 @@ Call for Papers、'27 Preliminary Call for Artifacts、'27 会议页面与 '26 C
 最常犯错的地方：
 
 - **每年两个投稿周期，各自是一条完整 HotCRP 流水线。** 每个周期都以一次强制的论文
-  **registration** 开始，在论文截止前一周（固定标题、含 ORCID 的作者列表与 topics）；未注册
+  **registration** 开始，在论文截止前一周（标题、含 ORCID 的作者列表、摘要与 topics，之后不得做重大改动）；未注册
   的论文无法上传。每位作者每周期最多 **7 篇**；'27 Cycle 1 被拒的论文不得投 '27 Cycle 2。
   "何时投稿"是一个策略选择，而非固定日期。
 - **Major Revision 已取消。** 自 '26 起取消 Invited-Major-Revision，'27 维持。现在的结果是
@@ -32,6 +32,7 @@ Call for Papers、'27 Preliminary Call for Artifacts、'27 会议页面与 '26 C
   评审会评估每篇论文的伦理并可据此拒稿，漏洞披露预期与 live-system 研究的 IRB/人类被试文档
   仍可单独让一篇技术过硬的论文被拒。
 - **允许使用 AI，造假即学术不端。** '27 CFP 允许 AI 辅助，但虚构参考文献或结果可被 desk reject。
+  自 Cycle 2 起，每篇投稿都须在 HotCRP 表单中填写 **AI Usage Statement**。
 - **两阶段 artifact evaluation，三枚可独立授予的徽章** —— Artifacts Available（强制）、
   Artifacts Functional、Results Reproduced（两者可选，在 finals 之后）。
 - **开放获取、作者不付费。** USENIX 在 usenix.org 上免费发布论文与报告录像；作者义务是
@@ -49,7 +50,7 @@ Call for Papers、'27 Preliminary Call for Artifacts、'27 会议页面与 '26 C
 | [`usenixsec-related-work`](skills/usenixsec-related-work/SKILL.md) | 覆盖四大与专门会议的文献车道，处理多周期日历下的 concurrent work，并以双盲方式引用自己的工作。 |
 | [`usenixsec-experiments`](skills/usenixsec-experiments/SKILL.md) | 把实验与主张类型对齐 —— 防御要自适应攻击者、检测要 base rate、测量要 vantage validity、live system 要 ethics。 |
 | [`usenixsec-reproducibility`](skills/usenixsec-reproducibility/SKILL.md) | 撰写 Open Science 附录，决定哪些能公开哪些不能，并为受时间与环境耦合的安全实验做环境指纹。 |
-| [`usenixsec-supplementary`](skills/usenixsec-supplementary/SKILL.md) | 按阅读保证在 13 页正文、两个强制附录、可选附录与外部 artifact 间分配材料。 |
+| [`usenixsec-supplementary`](skills/usenixsec-supplementary/SKILL.md) | 按阅读保证在 13 页正文、强制的 Open Science 附录、强烈建议的 Ethics 附录、可选附录与外部 artifact 间分配材料。 |
 | [`usenixsec-artifact-evaluation`](skills/usenixsec-artifact-evaluation/SKILL.md) | 通过强制的 Phase-1 可用性检查，并安全打包有危险性的安全 artifact 以争取可选的 Phase-2 徽章。 |
 | [`usenixsec-submission`](skills/usenixsec-submission/SKILL.md) | 最终 HotCRP 审核：registration、13 页版式、两个命名附录、机械匿名检查、early-reject 风险。 |
 | [`usenixsec-review-process`](skills/usenixsec-review-process/SKILL.md) | 建模双周期流程、已取消的 Major Revision、shepherd-approval，以及周期间的 resubmission 限制。 |
@@ -60,7 +61,7 @@ Call for Papers、'27 Preliminary Call for Artifacts、'27 会议页面与 '26 C
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 十个官方来源（URL 与访问日期）、访问方式说明、已核验的 '27 事实与 '26 历史、明确的 待核实 清单。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 十四个官方来源（URL 与访问日期）、访问方式说明、已核验的 '27 事实与 '26 历史、每届须复查的条目。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 官方界面（HotCRP、CFP、Call for Artifacts、ethics、proceedings）与上传前的作者端核验步骤。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 五篇已核验的 USENIX Security '24 Distinguished Paper Award 论文，覆盖五个 主题 × 证据形态 车道，附自检问题与防误标指南。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 一个虚构的证书 pinning 测量论文摘要与引言，按 USENIX Security 标准 before → after 重建。 |
@@ -134,7 +135,7 @@ USENIX-Security-Skills/
   "Open Science" 附录 · 强烈建议 "Ethical Considerations" 附录 · 投稿时附录不限 · camera-ready
   总计 **20 页**。
 - **政策**：每作者每周期最多 7 篇 · 接收 SoK（标题前缀 "SoK: "），'27 不接收 Replication 投稿 ·
-  允许 AI 工具，造假即学术不端。
+  允许 AI 工具，造假即学术不端，自 Cycle 2 起须填 AI Usage Statement。
 - **历史**：USENIX Security '26（第 35 届）于 2026 年 8 月 12–14 日在 Baltimore Marriott
   Waterfront 举行，chairs 为 Elissa Redmiles 与 Ben Stock；当年 Ethics 附录为强制。
 - **Proceedings**：USENIX 开放获取，作者不付费。
@@ -146,8 +147,8 @@ USENIX-Security-Skills/
 1. **已核验的 '27 周期事实** —— 带日期/上限，可追溯到 source map 中编号来源
    （如 13 页正文、Cycle 2 的 2027 年 1 月 26 日截止）。
 2. **转述事实** —— 仅见于第二方来源并如实标注。
-3. **核验时无法确证的条目** —— 明确标注 待核实，以待解决的问题形式呈现，绝不当作事实
-   （如 '27 rebuttal 格式、'27 报告形式、'27 Cycle 2 HotCRP 网址）。
+3. **官网尚未公布的条目** —— 在 source map 中列为每届复查，以待解决的问题形式呈现，绝不当作
+   事实（如 '27 报告形式与注册费）。
 
 若发现 skills 中把第 2 或第 3 类材料当作第 1 类呈现，视为 bug，对照官方页面修正。
 
@@ -155,8 +156,8 @@ USENIX-Security-Skills/
 
 - 上述每个日期与上限都是 **周期快照**；涉及 deadline 的建议前，请重开当年的
   `usenix.org/conference/usenixsecurity<NN>` 页面与当周期 HotCRP 站点。
-- 2026-11-24 无法在线核验的条目在 source map 中标为 待核实 —— 尤其是 '27 rebuttal 格式、
-  '27 报告形式与 '27 Cycle 2 HotCRP 网址。确证前不要当作事实陈述。
+- 截至 2026-12-28，'27 报告形式未定、注册费未公布；征稿未规定 rebuttal 的篇幅与格式，
+  窗口开启后以 HotCRP 上的说明为准。
 - USENIX Security 的 chairs 每届轮换、政策逐年重置；把期刊包里带来的"主编连续性"假设
   用在这里都是错误。
 - **Major Revision 已在 '26 取消、'27 维持** —— 若某个 skill 或记忆有相反说法，即为过时。

@@ -37,7 +37,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - The introduction states the corporate-finance question, the mechanism, the identification, and the headline magnitude early.
 - Distinguish the contribution from the nearest corporate-finance papers explicitly; "no one has tested X in this sample" is not a contribution.
-- The abstract is short and stands alone; an online appendix can carry robustness and secondary results. No JEL-code requirement was found on the official pages, so check the submission form.
+- The abstract is short and stands alone; an online appendix can carry robustness and secondary results. The September 2023 guide asked for up to 6 JEL codes (https://web.archive.org/web/20230926125740/https://www.elsevier.com/journals/journal-of-corporate-finance/0929-1199/guide-for-authors, read 2026-12-28); the current rule was not confirmed, so check the submission form.
 - Exhibits report economic magnitudes (not only t-stats); the central result should be readable from one table.
 
 ## Official-submission checklist

@@ -12,7 +12,7 @@ description: Use when running the final pre-submission preflight for a Journal o
 - Verifying double-anonymization and that the fee will be paid in time
 - Assembling the data-and-code package JAR posts on acceptance
 
-> Always re-verify current fees, article-type rules, the portal URL, and policy wording on the official Chookaszian Center JAR pages and the Wiley author guidelines before submitting — specifics change. As of 2026-06-01 the verified key specs are below.
+> Always re-verify current fees, article-type rules, the portal URL, and policy wording on the official Chookaszian Center JAR pages and the Wiley author guidelines before submitting — specifics change. The verified key specs are below; the source map gives each item's read date.
 
 ## Verified JAR specs (confirm current values)
 
@@ -21,17 +21,20 @@ description: Use when running the final pre-submission preflight for a Journal o
 - **Article types:** (i) **Regular Manuscripts**, (ii) **Surveys/Methodological Contributions** (standing call; separate proposal-review fee), (iii) **Registered Reports** (two-stage) — pick the right track.
 - **Submission cap:** at most **four NEW papers per author over a rolling two-year period** (R&R resubmissions excluded).
 - **Review:** **double-anonymized** for regular manuscripts (authors anonymize the manuscript).
-- **Style:** custom JAR **author-date** house style; match recent JAR articles (not APA-numeric).
+- **Style:** JAR's own **author-date** house style with the year in square brackets, e.g. Jones and Smith [1992]; author names in capitals in the reference list; the list goes after the appendices and before tables and figures (not APA or numeric).
+- **Conflicts of interest:** disclose every author's potential conflicts in the cover letter, the online system and the first footnote, and say so explicitly when there are none (guidelines of May 2023). For the anonymized review file, follow the system's instructions on where that footnote goes.
+- **Open access (optional):** USD 4,640 / GBP 2,410 / EUR 2,790 (Wiley price list updated 23 December 2026; Wiley's journal finder shows USD 4,870, so confirm the amount). Preprints are accepted.
 - **Data and code:** under the JAR Data and Code Sharing Policy (updated April 2024; re-read 2026-11-24) a separate **data description sheet** (who handled the data, how/when raw data were obtained, proprietary-provider contact) is due **at initial submission**, and any exception must be requested then; the code, a full log file, and sample identifiers are due on acceptance and are posted with the online appendix. Prepare the package now.
 - **Pre-registration (new, 2026):** for studies that generate their own data, pre-registration before data collection is strongly encouraged for data collection starting after **July 1, 2026** and **mandatory** for data collection starting after **January 1, 2027** — JAR will not consider primary-data manuscripts without a valid pre-registration from then on.
 - **AI:** AI/AIGC tools **cannot be authors**.
-- **Length / abstract limit:** **待核实** — no official JAR word/page or abstract limit was confirmable on 2026-06-01 (the Wiley `forauthors.html` page returned HTTP 402 to direct fetch). Confirm on the live page before submitting.
+- **Abstract:** less than 150 words in the author guidelines of May 2023; whether the April 2024 text keeps the number is 需复核, because the live page refuses automated reads. Up to seven keywords follow the abstract.
+- **Length:** the author guidelines state no word or page limit (read 2026-12-28).
 
 ## Pre-submission checklist
 
 ### Anonymization (double-anonymized)
 - [ ] Manuscript file contains **no** author names, affiliations, or acknowledgments
-- [ ] Self-citations worded neutrally ("prior work (Author, 2021)"), not "our earlier study"
+- [ ] Self-citations worded neutrally ("Jones [2021] finds"), not "our earlier study"
 - [ ] Acknowledgments/funding/author bios on a **separate title page**, not in the manuscript
 - [ ] File metadata scrubbed; file names contain no identifiers
 
@@ -55,7 +58,7 @@ description: Use when running the final pre-submission preflight for a Journal o
 
 ### References & consistency
 - [ ] Every in-text citation appears in the reference list and vice versa
-- [ ] Author-date formatting matches recent JAR articles
+- [ ] Citations follow JAR style (Jones and Smith [1992]) and match the reference list one to one
 - [ ] Hypothesis labels, variable names, and table numbers consistent throughout
 
 ## Research Exchange operation notes
@@ -107,5 +110,5 @@ it lists as *not checked* still needs the manual items below.
 
 ## Resources
 
-- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — official JAR/Chicago Booth/Wiley URLs behind every verified fact (accessed 2026-06-01)
+- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — official JAR/Chicago Booth/Wiley URLs behind every verified fact (access dates in the map)
 - [`../../resources/external_tools.md`](../../resources/external_tools.md) — submission, fee, and reproducibility tooling notes

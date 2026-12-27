@@ -6,7 +6,7 @@ languages, compilers, and runtimes for parallelism; lock-free/wait-free data str
 concurrency-correctness proofs; GPU/accelerator and NUMA performance engineering; parallel
 algorithms; and large-scale scalability studies. The pack covers a full PPoPP campaign: deciding
 whether a project is PPoPP-shaped or belongs at PLDI, CGO, POPL, ASPLOS, or SC; building the twin
-evidence PPoPP demands — **concurrency correctness *and* measured parallel performance**; packaging
+evidence a PPoPP paper needs — **concurrency correctness *and* measured parallel performance**; packaging
 the two-column double-blind HotCRP submission; working the **author-response rebuttal**; and
 delivering the camera-ready plus an ACM-badged artifact.
 
@@ -16,7 +16,7 @@ artifact-evaluation pages, the 2027 committee page, the sigplan.org and sigarch.
 and the PPoPP HotCRP sites. The ACM Artifact Review and Badging policy and the ACM Digital Library
 refused automated reads and were last checked on 2026-07-09 through search renderings. **PPoPP 2027
 submission is closed (the camera-ready is due 15 January 2027), and no PPoPP 2028 call was found.**
-The full trail, including everything still marked 待核实, is in
+The full trail, including what PPoPP has not published yet, is in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## What makes PPoPP different from its siblings
@@ -45,9 +45,11 @@ and most of the mistakes made by authors arriving from PLDI, POPL, CGO, or an HP
 - **AI use is disclosed and the author list is frozen.** Generative-AI use must be fully disclosed in
   the Acknowledgments, and no author can be added or removed after the submission deadline.
 - **Rejected papers are auto-considered for posters.** Papers not accepted for a regular talk are
-  automatically considered for the **poster track**, with **two-page summaries in the proceedings** —
+  automatically considered for the **poster track**, with **two-page summaries of accepted posters in the proceedings** —
   a genuine second outcome, not a consolation email.
-- **A twin evidence bar: correctness and scalability.** A parallel result is judged on *both* that
+- **A twin evidence bar: correctness and scalability (this pack's reading, not a rule in the call).**
+  The 2027 call evaluates "technical merit and accessibility" and asks authors to motivate the problem,
+  compare with existing work, and state contributions precisely. In practice, show *both* that
   it is correct under concurrency (races, linearizability, the memory model) *and* that it actually
   scales (speedup curves, core counts, NUMA effects, GPU occupancy) against a real baseline.
 
@@ -72,7 +74,7 @@ and most of the mistakes made by authors arriving from PLDI, POPL, CGO, or an HP
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Sources with URLs and access dates; verified 2026/2027 facts; the access-method note; the explicit 待核实 list. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Sources with URLs and access dates; verified 2026/2027 facts; the access-method note; the list of items not published yet. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces plus cross-check sources for when the gateway blocks a direct fetch, and author-side verification passes. |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Archival-verified PPoPP papers across parallel-programming contribution shapes, with self-check questions. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional lock-free-index study's abstract and introduction rebuilt to the PPoPP arc, before → after. |
@@ -160,8 +162,8 @@ distinguishable:
    map (e.g., the 10-page two-column budget, the double-blind rebuttal, the artifact-badge policy).
 2. **Reported facts** — read only via secondary renderings and labeled as such (e.g., exact
    organizing-committee rosters beyond the named chairs).
-3. **Unverifiable-at-check-time items** — explicitly marked 待核实 (e.g., everything about PPoPP
-   2028, the camera-ready page allowance, any response length limit).
+3. **Items not published or not stated** — listed as such with the check date (e.g., everything about
+   PPoPP 2028, the camera-ready page allowance, any response length limit).
 
 If any statement presents class 2 or 3 material in class 1 voice, treat it as a bug and fix it
 against the live official pages.

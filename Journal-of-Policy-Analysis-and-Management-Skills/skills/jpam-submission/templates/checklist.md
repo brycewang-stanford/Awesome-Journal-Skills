@@ -12,7 +12,8 @@ and the live portal prompts (检索于 2026-12-27；以官网为准).
       limit found on an official page)
 
 ## 1. Fit & contribution
-- [ ] A specific policy or program is evaluated (not a descriptive "determinants of" study)
+- [ ] At least one of policy content, management content or institutional context is addressed (author guidelines)
+- [ ] If it is an evaluation: a specific policy or program (not a descriptive "determinants of" study)
 - [ ] The decision the evidence informs is stated, with the policy counterfactual
 - [ ] Cross-disciplinary relevance (econ / political science / public management) is explicit
 - [ ] Home-journal check done vs. AEJ: Economic Policy / J. Public Economics / PAR / JPART

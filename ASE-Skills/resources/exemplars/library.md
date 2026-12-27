@@ -33,7 +33,7 @@ subjects** against a credible baseline — the ASE bar (see
 [`../../skills/ase-experiments/SKILL.md`](../../skills/ase-experiments/SKILL.md)). For each, ask the
 self-check question before claiming your paper is "ASE-shaped."
 
-Several rows are ASE **Most Influential Paper** honorees, so they also model what "automation that
+All five rows are ASE **Most Influential Paper** honorees, so they also model what "automation that
 still matters a decade-plus later" looks like at this venue.
 
 ---
@@ -53,7 +53,7 @@ still matters a decade-plus later" looks like at this venue.
 
 ### Technique + tool — specification-based test generation
 
-- **Khurshid & Marinov, "TestEra: A Novel Framework for Automated Testing of Java Programs,"
+- **Marinov & Khurshid, "TestEra: A Novel Framework for Automated Testing of Java Programs,"
   ASE 2001, pp. 22-31.** Verified: dblp `conf/kbse` (ASE 2001) / ACM DL. ASE Most Influential Paper
   (awarded 2015).
   - **Why it is an exemplar:** a named framework that **automatically generates test inputs** from
@@ -65,8 +65,8 @@ still matters a decade-plus later" looks like at this venue.
 ### Empirical evaluation of a technique — fault localization
 
 - **Jones & Harrold, "Empirical Evaluation of the Tarantula Automatic Fault-Localization
-  Technique," ASE 2005, pp. 273-282.** Verified: dblp `conf/kbse` (ASE 2005) / ACM DL. A founding
-  study of coverage-based (spectrum) fault localization.
+  Technique," ASE 2005, pp. 273-282.** Verified: dblp `conf/kbse` (ASE 2005) / ACM DL. ASE Most
+  Influential Paper (awarded 2019). A founding study of coverage-based (spectrum) fault localization.
   - **Why it is an exemplar:** it pairs an *automatic* localization technique with a **disciplined
     empirical evaluation** — comparing against alternatives on real faulty programs with a defined
     effectiveness measure. Automation plus honest measurement, the ASE twin virtues.
@@ -105,14 +105,14 @@ still matters a decade-plus later" looks like at this venue.
 | Contribution shape | Verified ASE exemplar | Edition | Automated-SE method |
 | --- | --- | --- | --- |
 | Technique + tool (monitoring) | Havelund & Roşu, "Monitoring Programs Using Rewriting" | ASE 2001 | Runtime verification by rewriting |
-| Technique + tool (testing) | Khurshid & Marinov, "TestEra" | ASE 2001 | Specification-based test generation |
+| Technique + tool (testing) | Marinov & Khurshid, "TestEra" | ASE 2001 | Specification-based test generation |
 | Empirical evaluation | Jones & Harrold, "...Tarantula..." | ASE 2005 | Spectrum-based fault localization |
 | Technique (comprehension) | Sridhara et al., "...Summary Comments for Java Methods" | ASE 2010 | NL summarization from code |
 | Learning-based technique | White, Tufano, Vendome & Poshyvanyk, "Deep Learning Code Fragments..." | ASE 2016 | DL code representations |
 
 > Five verified papers across five contribution shapes, all quintessentially *automated* SE:
-> monitoring, test generation, fault localization, comprehension, and learned code models. Four are
-> ASE Most Influential Paper honorees.
+> monitoring, test generation, fault localization, comprehension, and learned code models. All five
+> are ASE Most Influential Paper honorees.
 
 ---
 

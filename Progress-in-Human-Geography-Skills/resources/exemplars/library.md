@@ -39,10 +39,11 @@ particular finding — is the PiHG standard (see
 - **Edward Soja — *Postmodern Geographies*; *Thirdspace*** (1989; 1996). *Move:* argues for the
   "reassertion of space" in social theory — a discipline-level agenda claim. *Study for:* staking a
   paradigm shift.
-- **Gillian Rose — *Feminism and Geography*; "situating knowledges" / reflexivity** (1993; mid-1990s).
+- **Gillian Rose — *Feminism and Geography*; "Situating knowledges" / reflexivity** (1993; 1997).
   *Move:* names the field's masculinism and reworks positionality/reflexivity as method. *Study for:* a
-  critique that changes practice, not just vocabulary. *(A related Rose essay plausibly appeared in PiHG —
-  verify on SAGE before citing as PiHG. 待核实.)*
+  critique that changes practice, not just vocabulary. *(The reflexivity essay is a PiHG paper: Rose, G. (1997)
+  "Situating knowledges: positionality, reflexivities and other tactics", PiHG 21(3): 305–320,
+  [doi:10.1191/030913297673302122](https://doi.org/10.1191/030913297673302122), checked 2026-12-27.)*
 - **Nigel Thrift — *Non-Representational Theory*; *Spatial Formations*** (2008; 1996). *Move:* consolidates
   a scattered set of ideas into a named theoretical program. *Study for:* how to *name* and bound a new
   approach.
@@ -70,7 +71,7 @@ particular finding — is the PiHG standard (see
 | Harvey | Time–space compression; spatial social theory | 1973 / 1989 | books |
 | Gregory | Post-colonial / post-structural synthesis | 1994 / 2004 | books |
 | Soja | "Reassertion of space" | 1989 / 1996 | books |
-| Rose | Feminist critique; reflexivity/positionality | 1993 / mid-1990s | book / essay (PiHG? 待核实) |
+| Rose | Feminist critique; reflexivity/positionality | 1993 / 1997 | book / essay (PiHG 21(3), 1997) |
 | Thrift | Naming non-representational theory | 1996 / 2008 | books |
 | Gibson-Graham | Diverse economies re-description | 1996 | book |
 | Whatmore | More-than-human agenda | 2002 | book |

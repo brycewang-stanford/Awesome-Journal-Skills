@@ -46,9 +46,8 @@ answers a rigor objection with a relevance argument reads as evasion.
 | "Hard to follow the running example" | Presentation | Quote the one-sentence fix you will make and where |
 
 Response mechanics for the current cycle (length cap, structured forms, whether
-revised PDFs are allowed) were not published at check time beyond the
-posted window — 待核实 on the
-HotCRP site when the window opens. Draft to fit the tightest historical norm:
+revised PDFs are allowed) are not stated in the ICSE 2028 call beyond the
+posted window (read 2026-12-27); take them from the HotCRP site when the window opens. Draft to fit the tightest historical norm:
 short, numbered, no new-contribution smuggling.
 
 ## Turn 2: the Major Revision

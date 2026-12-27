@@ -26,8 +26,8 @@ institution, testbed, or vantage-point identity may leak.
 ## Turn 1 — the initial rebuttal
 
 The IMC 2027 call lists this turn as new for 2027 — a **short rebuttal phase** (cycle 1:
-26 Jan - 2 Feb 2027) for papers that survive the early-reject cut, meant to clarify specific
-reviewer concerns rather than add new work. Short and decision-focused. One decision-critical
+26 Jan - 2 Feb 2027; no window is listed for cycle 2 as of 2026-12-27) for papers that reach Round 2
+of review, meant to clarify specific reviewer concerns rather than add new work. Short and decision-focused. One decision-critical
 point per reviewer beats an exhaustive reply.
 Concede what is true, correct what is misread, and point to exactly where the answer lives in the
 submitted paper or appendix. For measurement papers the highest-value clarifications are usually:
@@ -38,7 +38,7 @@ reviewers cannot verify.
 ## Turn 2 — the One-Shot-Revision (the distinctive IMC move)
 
 A One-Shot-Revision is a **bounded contract**: the reviewers (with at least one champion) named a
-small number of action points — up to a few concrete additions/changes — and the resubmission is
+small number of action points — up to 3 additions/changes — and the resubmission is
 judged narrowly on whether each was done. Structure a change summary as an explicit ledger:
 
 ```text

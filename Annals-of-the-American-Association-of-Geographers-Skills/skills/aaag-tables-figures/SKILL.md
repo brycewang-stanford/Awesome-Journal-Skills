@@ -7,7 +7,7 @@ description: Use when building maps, figures, and tables for an Annals of the Am
 
 The Annals is a geography journal: **maps are arguments**, and the journal holds them to cartographic
 standards. There is a **Cartography Editor** and **Graphics Guidelines** (检索于 2026-12-27；以官网为准),
-and every exhibit counts toward the **11,000-word cap** (figure captions are included). Make each
+and the words in tables and figure captions count toward the **11,000-word cap**. Make each
 exhibit carry its weight and read correctly in print and grayscale.
 
 ## When to trigger
@@ -75,9 +75,9 @@ effects, and uncertainty diagnostics in one panel stack unless the caption expla
   high (8.4 cm single column); all text above 6 pt; lines at least 0.3 pt; captions as a list in the text file,
   not in the artwork; composite figures as one lettered file. Never save linework as JPEG.
 - For peer review, tables, figures and captions are embedded in the main text file.
-- Count captions, tables, and figures toward the **11,000-word cap** — budget exhibits deliberately.
+- Count the words in tables and figure captions toward the **11,000-word cap** — budget exhibits deliberately.
 
-## Common map failure → fix (what the Cartography Editor flags)
+## Common map failure → fix (general cartographic practice, not an official list)
 
 | Failure | Why it misleads | Fix |
 |---------|-----------------|-----|

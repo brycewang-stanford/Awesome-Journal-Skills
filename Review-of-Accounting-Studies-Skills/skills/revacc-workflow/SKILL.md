@@ -32,7 +32,7 @@ Default assumption: unless the user says otherwise, treat the target as RAST. Op
 | Prose buries the result; intro/abstract do not land | `revacc-writing-style` |
 | Ready to submit via Editorial Manager; need a preflight and the fee/anonymization check | `revacc-submission` |
 | Want to understand RAST's early accept-reject policy, conference path, or timeline | `revacc-review-process` |
-| Received an R&R (rarer at RAST); need a response-letter strategy | `revacc-rebuttal` |
+| Received an R&R (reserved for papers with a clear path); need a response-letter strategy | `revacc-rebuttal` |
 
 ## Default order
 
@@ -64,7 +64,7 @@ RAST's three lanes have different first bottlenecks. Read the archetype, then en
 ## Difference vs. the AAA/Chicago/Elsevier family
 
 - **RAST** is the **Springer** top accounting outlet that explicitly welcomes **both archival and analytical** work, with a policy of early accept-reject decisions and the RAST Conference path.
-- **TAR** (The Accounting Review, AAA) is method-agnostic and contribution-first but archival-dominated; **JAR** (Chicago Booth/Wiley) prizes identification and posts a data-and-code package; **JAE** (Elsevier) leans economics-of-accounting with an archival house style and the JAE data archive; **CAR** (CPA Canada/Wiley) is broad and methodologically catholic. If your study is purely a methods demonstration with no accounting payoff, RAST is the wrong venue.
+- **TAR** (The Accounting Review, AAA) is method-agnostic and contribution-first but archival-dominated; **JAR** (Chicago Booth/Wiley) prizes identification and posts a data-and-code package; **JAE** (Elsevier) leans economics-of-accounting with an archival house style; **CAR** (CAAA/Wiley) is broad and methodologically catholic. If your study is purely a methods demonstration with no accounting payoff, RAST is the wrong venue.
 
 ## Worked routing example (illustrative)
 

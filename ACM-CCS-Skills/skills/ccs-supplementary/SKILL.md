@@ -39,7 +39,7 @@ committee is not obligated to read them.
 - Cross-reference every appendix table and proof from the body at least once; orphaned
   material is invisible under reviewer discretion.
 - Keep the ethics section self-contained: disclosure timeline, harm-minimization steps, IRB or
-  ERB status, and the reasoning, so the ethics reviewer can grade it without hunting.
+  ERB status, and the reasoning, so a reviewer can judge it without hunting.
 
 ## What gets opened first
 

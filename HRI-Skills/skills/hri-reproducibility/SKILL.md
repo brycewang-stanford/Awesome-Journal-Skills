@@ -69,7 +69,7 @@ long-standing, uniformly enforced ACM badge track for every edition, and the HRI
 HRI 2027 does run a Short Contributions track for datasets, code, and replication studies. So treat
 openness as a **credibility and community-norm** move, not a checkbox:
 
-- Share what ethics allows via a DOI-issuing archive (e.g., OSF, Zenodo, figshare); avoid a personal
+- Share what ethics allows via a DOI-issuing archive (e.g., Zenodo, figshare); avoid a personal
   homepage link that both rots and de-anonymizes.
 - Where confidentiality or human-subjects constraints prevent full sharing, **say what and why** —
   an honest limitation reads far better than silence or "available on request."

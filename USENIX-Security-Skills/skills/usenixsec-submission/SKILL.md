@@ -7,15 +7,16 @@ description: Use when finalizing a USENIX Security Symposium submission — the 
 
 Final gate before a paper enters a USENIX Security cycle. The numbers below are the
 USENIX Security '27 values, re-read directly from the live '27 Call for Papers on
-2026-11-24 ('26 values kept for comparison). Reopen the live CFP before trusting any
+2026-12-28, after its December revision for Cycle 2 ('26 values kept for comparison). Reopen the live CFP before trusting any
 date or cap.
 
 ## Two dates per cycle, and the first one bites
 
 Every USENIX Security cycle opens with a **mandatory paper registration** one week
-ahead of the submission deadline. In '27 registration fixes the title, the full author
-list **with ORCIDs**, and the topics, plus a tentative non-blank abstract; a paper that
-was never registered cannot be uploaded later, no matter how finished the PDF is. By
+ahead of the submission deadline. For '27 Cycle 2 registration takes a tentative title,
+the full author list **with ORCIDs**, a non-blank abstract, and the topics, and no major
+change to title, authors or topics is allowed afterwards (Cycle 1 fixed them outright); a
+paper that was never registered cannot be uploaded later, no matter how finished the PDF is. By
 the submission deadline every author must also have an ORCID in their HotCRP profile
 and confirm the submission terms, or the paper is not reviewed.
 
@@ -30,8 +31,8 @@ Each author may submit **at most seven papers per cycle** in '27; the check runs
 after submission and keeps the seven lowest submission numbers.
 
 Each cycle runs its own HotCRP instance (the '27 Cycle 1 site is
-`sec27cycle1.usenix.hotcrp.com`; the Cycle 2 link was not yet live on the call page on
-2026-11-24). Registering on
+`sec27cycle1.usenix.hotcrp.com`, the Cycle 2 site `sec27cycle2.usenix.hotcrp.com`, still
+closed for submissions on 2026-12-28). Registering on
 the wrong cycle's site is a real failure mode when both are open in overlapping
 windows — confirm the URL against the CFP, not against a browser bookmark.
 
@@ -40,7 +41,7 @@ windows — confirm the URL against the CFP, not against a browser bookmark.
 The '27 CFP fixes a structure that trips authors arriving from ACM venues:
 
 1. Main body: at most **13 pages**, excluding references and appendices, in the
-   unaltered USENIX Security LaTeX template (US letter, two columns, 10-point Times on
+   unaltered USENIX Security LaTeX template, the only one allowed (US letter, two columns, 10-point Times on
    12-point leading, 7" x 9" text block).
 2. A mandatory appendix titled **"Open Science"**, and — strongly encouraged but no
    longer mandatory in '27 — a well-labelled **"Ethics" / "Ethical Considerations"**
@@ -74,8 +75,19 @@ grep -rEl 'institution|\\author' *.tex   # stray identity in source before rebui
 Artifacts referenced in the Open Science appendix must be reachable anonymously at
 submission time — an anonymized mirror (the '27 CFP recommends
 anonymous.4open.science with conference ID "SEC27") rather than the lab's named
-organization. URLs are final at the paper deadline; the content may be uploaded during
-the 3-day grace period and is frozen afterwards.
+organization. Enter the URLs in the dedicated HotCRP field and, ideally, in the appendix
+too. The appendix is final at the paper deadline; during the 3-day grace period you may
+upload artifacts and update their URLs on HotCRP, but not the paper, and everything is
+frozen afterwards. Keep the links alive until the shepherd approval deadline.
+
+## AI Usage Statement (mandatory since '27 Cycle 2)
+
+Every submission must describe in the HotCRP form how AI tools were used, if at all. Report
+editing, translation and formatting help. If AI contributed to the substance, or is part of
+the system or the object of study, say what it did, which systems were used, and how you
+verified the output; model versions, settings and prompts fall under the Open Science
+policy. The chairs run an open-source checker for hallucinated references and encourage
+authors to run it first.
 
 ## Early reject makes sloppy uploads expensive
 
@@ -88,7 +100,7 @@ than a lost cycle.
 
 ## Pre-upload audit order
 
-1. Registration record complete and frozen: title, abstract (the real one — it
+1. Registration record complete, with no major change since the deadline: title, abstract (the real one — it
    drives reviewer bidding), all authors with ORCIDs, topics, conflicts.
 2. Rebuild the PDF from clean sources; confirm the 13-page body, the Open Science
    appendix (and the Ethics appendix), and the PDF legible in grayscale.
@@ -96,15 +108,17 @@ than a lost cycle.
 4. Open every artifact URL from a logged-out browser session.
 5. Confirm no concurrent submission of the same work elsewhere, in writing from
    every coauthor.
-6. Upload early enough to re-download the PDF from HotCRP and read it cold.
+6. Fill in the AI Usage Statement in the HotCRP form, even if no AI was used.
+7. Upload early enough to re-download the PDF from HotCRP and read it cold.
 
 ## Reverify each cycle
 
-- Registration/upload dates (confirmed AoE for '27 on 2026-11-24).
+- Registration/upload dates (confirmed AoE for '27 on 2026-12-28).
 - The 13-page cap, the 20-page camera-ready ceiling and which appendices are mandatory
   (the Ethics appendix became optional in '27).
-- The per-cycle HotCRP hostnames (the '27 Cycle 2 site was not yet linked).
-- The AI-use policy ('27: permitted, authors responsible, fabrication is misconduct) and
+- The per-cycle HotCRP hostnames.
+- The AI-use policy ('27: permitted, authors responsible, fabrication is misconduct, AI
+  Usage Statement mandatory) and
   the seven-papers-per-cycle cap.
 
 ## Automated preflight (run this first)
@@ -137,5 +151,6 @@ it lists as *not checked* still needs the manual items below.
 [Format] body pages, appendix order, template integrity
 [Anonymity] clean / blockers: <grep hits, artifact URLs>
 [Ethics + Open Science] both appendices substantive: yes / no
+[AI Usage Statement] filled in on HotCRP: yes / no
 [Verdict] upload / hold — with the fix list
 ```

@@ -63,7 +63,7 @@ delta over the nearest Cancer Cell or Cell Press papers.
 - [ ] Closest prior work is identified; the advance over it is specific
 - [ ] The study is hypothesis-driven, not purely descriptive
 - [ ] Therapeutic / biomarker claims are backed by in vivo and/or human data
-- [ ] If a clinical-trial-style study, mechanism still carries the novelty
+- [ ] If a clinical trial, it yields new biological insight, not only an endpoint result
 
 ## Anti-patterns
 

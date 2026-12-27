@@ -1,11 +1,11 @@
 # External Tools - DAC (Design Automation Conference)
 
-Access date: 2026-07-09; official workflow moved to DAC 2027 and re-checked 2026-11-24.
+Access date: 2026-07-09; official workflow moved to DAC 2027 and re-checked 2026-12-27.
 
 Use these surfaces after reopening the current DAC cycle pages. DAC mechanics — abstract/manuscript
 deadlines, page budget, track structure, whether any response period exists — are decided per
 edition (DAC 2026 used the ACM template, DAC 2027 the IEEE template). The `dac.com/2027` pages
-and `softconf.com/dac27` fetched directly on 2026-11-24; if a gateway blocks them, read via search
+and `softconf.com/dac27` fetched directly on 2026-12-27; if a gateway blocks them, read via search
 renderings and cross-check ACM DL and dblp. Do not confuse this venue with
 **ASP-DAC** (Asia and South Pacific DAC) or **DATE** (Design, Automation and Test in Europe), which
 are distinct EDA conferences with their own calls; and note "DAC" in a circuits paper often means

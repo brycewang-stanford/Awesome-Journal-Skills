@@ -64,7 +64,8 @@ the evidence ladder.
 - **Fonseca, Porter, Katz, Shenker, Stoica, "X-Trace: A Pervasive Network Tracing
   Framework," NSDI 2007 (4th edition, Cambridge, MA).** Confirmed via the ACM DL
   record of the NSDI '07 proceedings; USENIX Test of Time Award at NSDI '17 (confirmed
-  on the official USENIX Test of Time Awards page, 2026-11-24). Page range 待核实.
+  on the official USENIX Test of Time Awards page, 2026-11-24). The USENIX paper page and
+  the [NSDI '07 program](https://www.usenix.org/legacy/event/nsdi07/tech/) print no page range (read 2026-12-28).
 - **Why it is an exemplar:** instrumentation *is* the system — a tracing metadata
   design that crosses layers and administrative domains, validated by deploying it in
   concrete scenarios rather than by microbenchmarks.
@@ -101,7 +102,7 @@ the evidence ladder.
 | --- | --- | --- | --- |
 | Cluster scheduling / resource sharing | Mesos | 2011 / 295-308 | Shared real cluster, competing frameworks |
 | Distributed data processing | Spark RDDs | 2012 / 15-28 | Head-to-head vs incumbent systems |
-| Tracing / diagnosis infrastructure | X-Trace | 2007 / 待核实 | Multi-scenario deployment |
+| Tracing / diagnosis infrastructure | X-Trace | 2007 / not printed by USENIX | Multi-scenario deployment |
 | Web measurement + defense | Third-party tracking | 2012 / 155-168 | Large-scale client measurement + built defense |
 | Production virtualization | Firecracker | 2020 / 419-434 | Operational deployment at provider scale |
 

@@ -21,6 +21,7 @@ the 2026-10-17 home capture.
 | 4 | https://www.editorialmanager.com/corfin/ | Editorial Manager submission entry linked by the Guide for Authors (reachable directly 2026-11-24) | 2026-06-21; 2026-11-24 |
 | 5 | https://web.archive.org/web/20261017134157/https://www.sciencedirect.com/journal/journal-of-corporate-finance | Internet Archive capture (2026-10-17) of the official home (#1): APC **USD 4,070** excluding taxes; Co-Editors-in-Chief H. Almeida and K. Hankins; desk-rejection and two-round policy text unchanged; 5 days submission to first decision | 2026-11-24 |
 | 6 | https://www.sciencedirect.com/journal/journal-of-corporate-finance/about/news/call-for-expressions-of-interest-editor-in-chief | News item, 12 April 2026 (read via Internet Archive capture of 2026-04-13): search for a Co-Editor-in-Chief to collaborate with Co-EiC Heitor Almeida; role begins January 2027 for an initial three-year term; applications due 31 May 2026; JCF receives over 1400 submissions per year | 2026-11-24 |
+| 7 | https://web.archive.org/web/20230926125740/https://www.elsevier.com/journals/journal-of-corporate-finance/0929-1199/guide-for-authors | Complete Guide for Authors as published in September 2023 (older edition; used only where labelled): no page or word limit; US$340 for "each new submission", none stated for a revision; an appeal requires a new submission fee; data statement and repository linking, no mandatory replication archive; up to 6 JEL codes | 2026-12-28 |
 
 ## Verified facts encoded in the pack
 
@@ -42,18 +43,35 @@ the 2026-10-17 home capture.
 
 ## Bounded live-check rules
 
-- Do not encode a separate revision or resubmission fee: the official guide states the US$340 new-submission fee and article-transfer exception but does not state a separate revision fee.
-- Do not encode a hard manuscript word/page ceiling: the official pages describe original manuscripts and shorter-format papers but do not publish a numeric maximum in the sections read on 2026-06-21.
+- Do not encode a separate revision or resubmission fee: the official guide states the US$340 new-submission fee and article-transfer exception but does not state a separate revision fee. The complete September 2023 Guide (#7) states none either; it charges a new fee for a formal appeal.
+- Do not encode a hard manuscript word/page ceiling: the official pages describe original manuscripts and shorter-format papers but do not publish a numeric maximum in the sections read on 2026-06-21, and the complete September 2023 Guide (#7) has none.
 - Treat APC, editor roster, and journal metrics as volatile; re-open the ScienceDirect pages before quoting them in submission-ready advice.
 
 ## UNVERIFIED / verify-before-quoting
 
-- **Co-Editor roster** (Bennedsen, Iyer, Kedia, Lyandres, Wang, Zaldokas per the 2026-06-21 board page; the
-  README also names Xuan Tian): the editorial-board page could not be read on 2026-11-24 (HTTP 403; no
+- **Co-Editor roster** (Bennedsen, Iyer, Kedia, Lyandres, Wang, Zaldokas per the 2026-06-21 board page; this
+  is the list the README now uses): the editorial-board page could not be read on 2026-11-24 (HTTP 403; no
   Internet Archive capture), so the Co-Editor list is not re-verified.
 - **Who joins Almeida as Co-Editor-in-Chief from January 2027** (call of 12 April 2026): not announced on
   the pages reachable on 2026-11-24.
-- Generative-AI and competing-interest wording of the Guide: not re-surfaced on 2026-11-24; kept from the
+  A search on 2026-12-28 found no announcement; the journal home still showed Almeida and Hankins.
+- **Numeric length limit, JEL codes and replication archive in the current Guide (待核实):** the current page
+  could not be read in full (HTTP 403; its 2026-12-17 archive capture is also a refusal page). Search-engine
+  renderings on 2026-12-28 showed the US$340 fee, the shorter-format wording and the data statement, and no length
+  limit or archive mandate. The September 2023 Guide has neither.
+- **Co-Editors, search rendering of the board page on 2026-12-28:** Bennedsen, Iyer, Kedia, Lyandres and Zaldokas
+  appear. Wang did not surface. Xuan Tian surfaced only in the 2020 announcement of the 2021 team.
+- **AI, SSRN and references, search renderings of the Guide on 2026-12-28:** AI use in manuscript preparation is
+  disclosed at first submission in a new section before the references (basic grammar, spelling and reference tools
+  exempt), so no statement is needed when no AI was used; SSRN posting is optional during submission, public at
+  once, and does not affect the decision; references may use any consistent style, the journal style being applied
+  at proof stage (the September 2023 Guide says the same).
+- **Files, search renderings of the Guide on 2026-12-28:** editable source files (.doc/.docx or .tex) are asked for at
+  submission and revision; a PDF is not an acceptable source file; figures are supplied as separate files. The
+  September 2023 Guide still allowed a single PDF for refereeing.
+- **Name of the proof-stage citation style (待核实):** neither the renderings nor the September 2023 capture show it.
+  Published JCF articles use author-date, which the skills offer as a safe default, not as a rule.
+- Competing-interest wording of the Guide: not re-surfaced on 2026-11-24 or 2026-12-28; kept from the
   2026-06-21 read.
 
 ## Machine-readable submission rules
@@ -76,8 +94,8 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     "apc": {"value": "optional open access: USD 4,070 excluding taxes", "source": "https://web.archive.org/web/20261017134157/https://www.sciencedirect.com/journal/journal-of-corporate-finance", "note": "Internet Archive capture of the official journal home, 2026-10-17"},
     "portal": {"value": "Elsevier Editorial Manager (https://www.editorialmanager.com/corfin/)", "source": "https://www.editorialmanager.com/corfin/"},
     "data_code_policy": {"value": "Elsevier Option C: deposit research data in a repository and cite/link it, or explain why it cannot be shared", "source": "https://www.sciencedirect.com/journal/journal-of-corporate-finance/publish/guide-for-authors"},
-    "main_text_words_max": {"value": null, "note": "no numeric length limit stated on the official pages as of 2026-11-24"},
-    "jel_codes_required": {"value": null, "note": "not stated on the official pages as of 2026-11-24"}
+    "main_text_words_max": {"value": null, "note": "no numeric length limit in the complete September 2023 Guide or in the renderings of the current Guide read 2026-12-28"},
+    "jel_codes_required": {"value": null, "note": "the September 2023 Guide asked for up to 6 JEL codes; the current Guide could not be read in full on 2026-12-28"}
   }
 }
 ```

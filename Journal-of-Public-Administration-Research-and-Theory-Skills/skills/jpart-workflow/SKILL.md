@@ -1,6 +1,6 @@
 ---
 name: jpart-workflow
-description: Use as the entry point for any Journal of Public Administration Research and Theory (JPART) manuscript. Routes to the right JPART sub-skill based on the lifecycle stage and forces the journal's defining test — a public-management theory contribution, not a bare empirical finding. It dispatches; it does not draft content.
+description: Use when starting or orienting any Journal of Public Administration Research and Theory (JPART) manuscript and you need the entry point. Routes to the right JPART sub-skill based on the lifecycle stage and forces the journal's defining test — a public-management theory contribution, not a bare empirical finding. It dispatches; it does not draft content.
 ---
 
 # JPART Workflow Router (jpart-workflow)

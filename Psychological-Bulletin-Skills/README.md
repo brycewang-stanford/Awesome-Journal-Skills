@@ -38,16 +38,16 @@ Psychological Bulletin's constraints differ sharply from a primary-study journal
 | What it publishes     | **Research syntheses** — systematic reviews, **meta-analyses**, meta-reviews, meta-synthesis, qualitative reviews | Build a synthesis, **not** an original study      |
 | What it does NOT do   | **No original primary empirical studies**; original **theory** → *Psychological Review* | Off-fit if your contribution is new data or pure theory  |
 | Core method           | **Meta-analysis** + systematic review of an existing literature                | The "data" are prior studies; the unit is the **effect size**    |
-| Review model          | **Masked** review (author identity withheld from reviewers)                    | Anonymize the manuscript; neutralize self-citations              |
-| Abstract              | **≤ 250 words**                                                                | On a separate page                                               |
+| Review model          | **Double-masked** review (author and reviewer identities both withheld)        | Anonymize the manuscript; neutralize self-citations              |
+| Abstract              | **≤ 250 words** (2025 guidelines; the March-2026 page states no limit — 需复核) | On a separate page                                               |
 | Style                 | **APA Publication Manual, 7th edition**                                         | Author-date; APA headings and tables                             |
 | Reporting standards   | **MARS** (meta-analysis) · **PRISMA** (systematic review) · **JARS** (quant/mixed) | Use the matching standard for your synthesis type           |
 | Transparency          | Transparent reporting for empirical work incl. meta-analyses (**TOP**, since Feb 1 2022); supply **database, codebook, scripts** | Build the package as you code |
 | Preregistration       | State whether design/hypotheses were preregistered and where; **PROSPERO**/OSF | Register the protocol **before** screening                       |
-| Fee                   | **No submission fee** stated                                                   | Verify any post-acceptance open-access APC                       |
+| Fee                   | **No submission fee**                                                          | APC (USD 3,500, APA-wide) only for optional gold open access     |
 
 Volatile specifics (current editor and term, exact TOP level, abstract/length wording, accepted review
-types, fee/APC) change — items not directly confirmed are marked **待核实** in
+types, fee/APC) change — items not directly confirmed are marked **需复核** in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 **Verify on the official APA journal page.**
 
@@ -145,7 +145,7 @@ first real decision is whether the question is **review-worthy and meta-analyzab
 ### Resources
 
 - [`resources/external_tools.md`](resources/external_tools.md) — search/screening (PsycINFO, Covidence, Rayyan), meta-analysis software (`metafor`, `robumeta`, Stata `meta`, CMA), bias diagnostics, and MARS/PRISMA/JARS standards
-- [`resources/official-source-map.md`](resources/official-source-map.md) — official APA / MARS / PRISMA / PROSPERO / TOP URLs behind every fact, with 待核实 markers on unverified items
+- [`resources/official-source-map.md`](resources/official-source-map.md) — official APA / MARS / PRISMA / PROSPERO / TOP URLs behind every fact, with 需复核 markers on unverified items
 
 ---
 
@@ -153,7 +153,7 @@ first real decision is whether the question is **review-worthy and meta-analyzab
 
 - It does not write a submittable review or run your meta-analysis for you
 - It does not simulate any specific editor's or reviewer's taste
-- It does not assert volatile metadata (current editor and term, exact TOP level, abstract/length rules, fee/APC, policy wording) — verify on the official APA page; unverified items are marked 待核实
+- It does not assert volatile metadata (current editor and term, exact TOP level, abstract/length rules, fee/APC, policy wording) — verify on the official APA page; unverified items are marked 需复核 in the source map
 - It does not decide whether your question is review-worthy or whether the literature is poolable — that is the researcher's call
 - It does not turn an original empirical study into a Bulletin paper — that is a category error; synthesize existing work instead
 

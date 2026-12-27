@@ -44,7 +44,7 @@ before trusting any number below.
   pages for references, plus unlimited space after the conclusion for the
   **required Limitations section** and an optional ethics statement.
 - A missing Limitations section or overlength content is an explicit desk-reject
-  condition under the ARR CFP — this is the most common self-inflicted rejection.
+  condition under the ARR CFP, so check both first.
 - Use the official ACL LaTeX/Word style files unmodified; margin, font, or
   spacing tampering is treated as a length violation.
 - Keep the abstract to 200 words (ACLPUB formatting guidelines) and the paper on A4.

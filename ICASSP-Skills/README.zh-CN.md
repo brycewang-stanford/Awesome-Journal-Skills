@@ -10,7 +10,7 @@ rebuttal、IEEE Xplore camera-ready、与任务匹配的评测，以及会议现
 官方依据核验日期：**2026-12-27**（直接读取）。已核验 ICASSP 2027（Toronto）的 call、paper kit、投稿
 平台、Author Guidelines、会议与编辑政策、日期与注册页面，OJSP-ICASSP 2027 页面，以及用于对照的
 ICASSP 2026（Barcelona）paper kit。exemplar 于 2026-07-09 在 dblp / IEEE Xplore 上核验。完整链路
-（含全部仍标记为 待核实 的条目）见 [`resources/official-source-map.md`](resources/official-source-map.md)。
+（含官方页面未说明的事项）见 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## ICASSP 与邻近会议的不同之处
 
@@ -44,8 +44,8 @@ ICASSP 2026（Barcelona）paper kit。exemplar 于 2026-07-09 在 dblp / IEEE Xp
 | 维度 | ICASSP（IEEE SPS） | Interspeech（ISCA） |
 | --- | --- | --- |
 | 范围 | 全部信号处理；语音是其中一个方向 | 仅语音与口语语言 |
-| 匿名 | Single-blind（含作者列表） | Double-anonymous，含匿名期 |
-| 截止 | 9 月 | 2 月下旬 |
+| 匿名 | Single-blind（含作者列表） | Double-blind，无匿名期（2027） |
+| 截止 | 9 月 | 2 月（2027：2 月 9 日） |
 | 平台 | CMS（`cmsworkshops.com`） | Microsoft CMT |
 | 出版 | IEEE Xplore | ISCA Archive（开放获取） |
 
@@ -73,7 +73,7 @@ Interspeech。
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 24 个来源（含 URL 与访问日期）；ICASSP 2027 规则与日期；2026 对照；待核实清单；机器可读投稿规则。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 25 个来源（含 URL 与访问日期）；ICASSP 2027 规则与日期；2026 对照；官方页面未说明事项清单；机器可读投稿规则。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | CMS 平台、IEEE Xplore、SPS 站点，以及五道作者侧核验流程与冲突规则。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 六篇经 dblp/IEEE-Xplore 核验的 ICASSP exemplar（Deep-RNN ASR、LAS、LibriSpeech、Deep Clustering、CNN 音频、x-vectors），含 self-check 与张冠李戴防护。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 一个虚构的阵列处理（DOA）首页，从泛 ML 草稿改写成 ICASSP 的“机制 + metric”形态。 |
@@ -134,9 +134,9 @@ ICASSP-Skills/
 
 1. **已核验的 2027 届事实** —— 可追溯到 source map 中带编号的来源（4+1 版式、single-blind、必需声明、
    CMS 平台、9 篇上限、日期、AI 规则）。
-2. **据报道事实** —— 仅见于二手渲染并如此标注（2026 rebuttal 截止日期）。
-3. **待核实条目** —— 核验时未定，以问句表述、绝不作为事实（2027 rebuttal 日期与篇幅、录用率、2028 届的
-   一切信息）。
+2. **据报道事实** —— 仅见于二手渲染并如此标注。
+3. **官方页面未说明的事项** —— 注明查阅日期，绝不自行补全（截至 2026-12-27：2027 rebuttal 日期与篇幅、2028 届的
+   一切征稿信息）。
 
 若某 skill 把第 2/3 类当作第 1 类陈述，视为 bug，对照当前官方页面修正。
 

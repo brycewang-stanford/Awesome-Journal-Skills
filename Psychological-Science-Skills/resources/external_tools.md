@@ -13,12 +13,12 @@ journal-specific policy in [`official-source-map.md`](official-source-map.md).
 | **OSF Registries** (osf.io) | Preregister hypotheses, design, and analysis plan; mint a DOI |
 | **AsPredicted** | Lightweight preregistration (9 questions) |
 | **OSF Registered Reports / Stage 1 templates** | For the Registered Reports track (Stage 1 → in-principle acceptance → Stage 2) |
-| Secondary-data preregistration templates | For Registered Reports with Existing Data |
+| Secondary-data preregistration templates | For Registered Reports with Existing Data (authors must not yet have had access to the data) |
 
 ## 2. Open data, materials & persistent identifiers
 | Repository | Use |
 |------------|-----|
-| **OSF** (osf.io) | Data, materials, analysis scripts, codebooks; component DOIs |
+| **OSF projects** (osf.io) | Existing projects only: no new OSF projects since 2026-11-16, and all become read-only after 2027-02-19 (https://www.cos.io/osf-changes, read 2026-12-28) |
 | **Harvard Dataverse / ICPSR** | Archived datasets with DOIs |
 | **figshare / Zenodo** | General-purpose data/material archiving with DOIs |
 | **GitHub + Zenodo release** | Versioned analysis code with a citable DOI |
@@ -54,10 +54,11 @@ journal-specific policy in [`official-source-map.md`](official-source-map.md).
 ## 6. Writing, style & format
 - **APA Publication Manual, 7th edition** — required style
 - `papaja`, Zotero/BibTeX with an APA CSL style, EndNote
-- **Embed tables and figures in the main text** near where they are discussed
+- **Embed tables and figures in the main text** near where they are discussed (end placement is allowed
+  only for the initial submission)
 - Anonymize the initial submission (no author-identifying information)
 - Watch the **word format**: Introduction + Discussion + Footnotes + Acknowledgments + Appendices
-  **≤ 2,000 words combined**; Method + Results excluded (typically ≤ 2,500); **150-word** structured
+  **≤ 2,000 words combined**; Method + Results excluded (typically ≤ 2,500); **150-word**
   abstract stating sample sizes, populations, and design limitations
 
 ## 7. Process & portal
@@ -75,7 +76,7 @@ journal-specific policy in [`official-source-map.md`](official-source-map.md).
 1. **Verify volatile specifics** (editor, exact word format, open-science wording, accepted types) on
    the official APS page — they change; the format and open-science rules were revised for 2024.
 2. **Open data/materials are required, not optional** — plan deposits and DOIs before submission.
-3. **The Research Transparency Statement is graded** — "limits on transparency will be a factor in
+3. **The Research Transparency Statement is weighed by editors** — "limits on transparency will be a factor in
    editorial decisions"; justify any constraint.
 4. **Report effect sizes and CIs**, justify sample size (power analysis if appropriate), and disclose
    all exclusions, conditions, and measures.

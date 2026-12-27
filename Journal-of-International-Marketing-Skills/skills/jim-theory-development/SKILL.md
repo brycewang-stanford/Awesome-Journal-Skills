@@ -14,7 +14,7 @@ description: Use when building or repairing the conceptual framework of a Journa
 
 ## The bar: country differences must be predicted, not discovered
 
-JIM reviewers read the front end asking one question: *did the authors theorize the cross-national variation before seeing it?* Culture invoked post hoc — "the effect was weaker in Japan, perhaps because of collectivism" — is the single most cited theory failure in JIM rejections. The fix is architectural, not cosmetic: pick the country-level construct first, derive directional predictions from it, and let the data confirm or refute.
+JIM reviewers read the front end asking one question: *did the authors theorize the cross-national variation before seeing it?* Culture invoked post hoc — "the effect was weaker in Japan, perhaps because of collectivism" — is a classic theory failure at JIM. The fix is architectural, not cosmetic: pick the country-level construct first, derive directional predictions from it, and let the data confirm or refute.
 
 ## Choose the country-level lens deliberately
 

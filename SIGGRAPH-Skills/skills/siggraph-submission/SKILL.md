@@ -5,10 +5,10 @@ description: Use when auditing an ACM SIGGRAPH / SIGGRAPH Asia Technical Papers 
 
 # SIGGRAPH Submission
 
-Run this audit before you finalize on the SIGGRAPH **Linklings** site. A SIGGRAPH Technical
-Paper is a **journal article in ACM Transactions on Graphics (TOG)** that also earns a
-conference presentation slot, so the package is judged to a journal bar while moving on a
-conference clock. Every number below was read from the **SIGGRAPH 2027** technical-papers call,
+Run this audit before you finalize on the SIGGRAPH **Linklings** site. Every SIGGRAPH
+Technical Papers submission is first considered as a **journal article in ACM Transactions on
+Graphics (TOG)** with a conference presentation slot, so the package is judged to a journal bar
+while moving on a conference clock. Every number below was read from the **SIGGRAPH 2027** technical-papers call,
 anonymity policy and submissions FAQ (re-verified directly on 2026-12-27; see
 `resources/official-source-map.md`); treat them as a one-cycle snapshot and reopen the live call
 first. SIGGRAPH runs **two cycles a year** — SIGGRAPH (deadline ~January) and SIGGRAPH Asia

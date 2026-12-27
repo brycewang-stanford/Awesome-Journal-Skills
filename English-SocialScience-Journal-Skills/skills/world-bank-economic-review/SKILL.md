@@ -42,12 +42,13 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Official author guidelines: https://academic.oup.com/wber/pages/Author_Guidelines (verified 2026-12-27 in the `World-Bank-Economic-Review-Skills` source map; the live page refuses automated reads, so it was read from an archive snapshot of 2025-09-16 and search renderings of the current page).
+- Official author guidelines: https://academic.oup.com/wber/pages/Author_Guidelines (verified 2026-12-28 in the `World-Bank-Economic-Review-Skills` source map, which compares an archive snapshot of 2025-09-16 with the current page; the live page refuses most automated reads).
 - Verified essentials, as of that date:
   - Single-anonymized review with at least two referees: put author names and affiliations on the title page. Submit a PDF through ScholarOne.
-  - Standard article: at most 40 pages in total, double-spaced, including tables, figures, references, footnotes, and appendices. Short Paper (search rendering only): main text under 7,000 words, abstract at most 150 words, up to 5 exhibits.
+  - Standard article: at most 40 pages in total, double-spaced, including tables, figures, references, footnotes, and appendices. Short Paper: main text under 7,000 words, abstract at most 150 words, up to 5 exhibits.
   - Provide JEL codes and name funding sources (or state none) at submission. If data or code cannot be released, say so in the cover letter at submission; published articles carry a "Data availability" section.
-- Not found in the guidelines read: an abstract limit for standard articles, a submission fee, an AI-use rule, or a pre-registration rule. Check these on the live page.
+  - AI use: the WBER guidelines state no rule of their own, but [OUP's policy for its journals](https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors) (read 2026-12-28) asks authors to disclose generative-AI use at initial submission in both the cover letter and the Acknowledgements; spelling or grammar correction and reference formatting are exempt.
+- Not found in the guidelines read: an abstract limit for standard articles, a submission fee, or a pre-registration rule. Check these on the live page.
 - For the full workflow install `wber-skills`.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -81,6 +82,6 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <does the identification and policy relevance clear this venue's bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <submission system / 40-page limit / JEL / funding / data-code release>
+[Official items to re-check] <submission system / 40-page limit / JEL / funding / AI disclosure / data-code release>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

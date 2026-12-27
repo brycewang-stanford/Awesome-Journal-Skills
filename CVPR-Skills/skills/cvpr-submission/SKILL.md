@@ -6,7 +6,7 @@ description: Use when auditing a CVPR submission before the OpenReview deadline,
 # CVPR Submission
 
 Run this audit in the two weeks before the CVPR paper deadline. All specifics below are
-the CVPR 2027 cycle as re-read on 2026-11-24 (paper deadline November 16, 2026; CVPR 2026
+the CVPR 2027 cycle as re-read on 2026-12-27 (paper deadline November 16, 2026; CVPR 2026
 values are marked as history); the next Program Chairs will rewrite details, so reopen
 the current Author Guidelines and Dates pages at cvpr.thecvf.com before acting on any
 number here.
@@ -118,8 +118,8 @@ coauthors will absorb December–January reviewing load and calendar it.
 | Prompt injection or fabricated citation | Desk reject + possible sanctions | Remove before upload |
 | Style file modified / margins compressed | Rejected without review | Fix and rebuild |
 | Identity leak (metadata, acknowledgements, linked repo) | Desk reject | Sweep before upload |
-| External link expanding content | Policy violation | Delete; move content into supplement |
-| Same work under review elsewhere in the window | Administrative rejection | Withdraw one venue first |
+| External link expanding content | Desk reject | Delete; move content into supplement |
+| Same work under review elsewhere in the window | Desk reject | Withdraw one venue first |
 | Assigned coauthor review never delivered (January) | All their papers at risk | Deliver the reviews |
 
 ## OpenReview form fields worth drafting early
@@ -137,7 +137,7 @@ post-deadline author changes are a chairs-level exception, not an edit).
    leaked in.
 3. Run the mechanical sweep above; treat every hit as a blocker.
 4. Complete the OpenReview form fields a full day early and confirm the LLM Usage
-   Statement is in the PDF; the abstract field must match the PDF verbatim because
+   Statement is in the PDF; keep the abstract field identical to the PDF, because
    reviewers bid on it.
 5. Upload, re-download, and read your own submission cold — including checking that
    figures render at print zoom, since reviewers judge qualitative results visually.
@@ -149,7 +149,7 @@ post-deadline author changes are a chairs-level exception, not an edit).
 - LLM Usage Statement wording and placement; whether any compute form returns.
 - Submission and reciprocal-reviewer quotas and the eligible-venue list.
 - Dual-submission window definition and the >4-page publication definition.
-- Supplementary size/format caps (none stated for 2027 — 待核实).
+- Supplementary size/format caps (none stated in the 2027 Author Guidelines, read 2026-12-27).
 
 ## Automated preflight (run this first)
 

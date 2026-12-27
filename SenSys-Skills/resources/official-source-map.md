@@ -2,7 +2,8 @@
 
 Access date: 2026-07-09. SenSys 2027 home page, Call for Papers, Call for Artifacts, committee
 page, both 2027 HotCRP sites, the SenSys 2026 pages, the Test-of-Time page and the CPS-IoT Week
-pages **re-verified 2026-12-27** by direct fetch.
+pages **re-verified 2026-12-27** by direct fetch; the 2027 home page, both calls, the artifact HotCRP
+site, the CPS-IoT Week site and the 2028 address were **re-verified 2026-12-28**.
 
 **Edition status, checked 2026-12-27.** SenSys 2027 is the latest published call, and **both of
 its submission deadlines have passed**: June 5, 2026 and November 5, 2026 (AoE). Second-deadline
@@ -41,6 +42,8 @@ below.
 | 8 | https://dblp.org/db/conf/sensys/index.html | dblp SenSys index, used to confirm edition numbers, authorship, and year for every exemplar. | 2026-07-09 (not readable 2026-12-27) |
 | 9 | https://dl.acm.org/doi/proceedings/10.1145/3774906 | ACM DL proceedings of the 2026 merged edition ("Embedded Artificial Intelligence and Sensing Systems"). | 2026-07-09 (HTTP 403 on 2026-12-27) |
 | 10 | https://cps-iot-week.org/ and https://cps-iot-week-2027.sigbed.org/ | CPS-IoT Week 2027 host site: Boulder, a "Change of Venue" notice, and camera-ready March 30, 2027. | 2026-12-27 (direct fetch) |
+| 11 | https://iui.acm.org/2027/camera-ready-instructions/ | Another ACM conference (IUI 2027), used only for the ACM-wide charge: USD 500 (ACM/SIG member) / 750 (non-member), subsidised rates for "all ACM conferences in 2027". | 2026-12-27 |
+| 12 | https://sensys26nov.hotcrp.com/ | SenSys 2026, November round: 51 of 271 submissions accepted. | 2026-12-28 (direct fetch) |
 
 ## Verified facts used in the skills
 
@@ -99,7 +102,9 @@ below.
   withdrawn from the program and proceedings.
 - **Open access (source 3).** Since January 1, 2026 all ACM proceedings are open access: authors at
   ACM Open institutions pay nothing, others pay an APC unless they get a waiver. The page gives no
-  amount. Regular papers are published by ACM; demo and poster abstracts by IEEE.
+  amount; ACM's subsidised 2027 rate for conference papers is **$500** (ACM/SIG member) or **$750**
+  (non-member) (source 11). SIGMOBILE (SIGBED pending) "plans to support a small number of accepted
+  publications that require support for Open Access fees", details to follow. Regular papers are published by ACM; demo and poster abstracts by IEEE.
 - **Artifact evaluation (2027; source 3b).** Submission December 1, 2026 at sensys27ae.hotcrp.com,
   notification January 15, 2027. It is for conditionally accepted papers, with an artifact
   description of at most three pages and a minimum working example. The page calls the evaluation
@@ -125,14 +130,16 @@ below.
 - Hemminki, Nurmi & Tarkoma, "Accelerometer-Based Transportation Mode Detection on
   Smartphones," SenSys 2013 (11th) — SenSys Test-of-Time award (source 6, 8).
 
-## 待核实 register (do not present as settled; re-checked 2026-12-27)
+## Not published or not stated (state confirmed 2026-12-28; recheck each cycle)
 
-- SenSys 2028: dates, place, deadlines, format and review model. Nothing is published.
-- The SenSys 2027 camera-ready date. The CPS-IoT Week site says March 30, 2027 (source 10); the
-  SenSys page still says TBD.
-- Artifact-evaluation dates for papers accepted at the second 2027 deadline. The call gives only
-  December 1, 2026, which falls before the January 28, 2027 results.
-- The APC amount for SenSys 2027 authors outside ACM Open, and the SIGMOBILE/SIGBED support.
+- SenSys 2028: dates, place, deadlines, format and review model. https://sensys.acm.org/2028/ still
+  returns HTTP 404.
+- The camera-ready date on SenSys's own page: still "TBD". The CPS-IoT Week site, the host event,
+  says March 30, 2027 (source 10).
+- A separate artifact date for papers accepted at the second 2027 deadline: the Call for Artifacts
+  gives only the December 1, 2026 submission date, before the January 28, 2027 results, and the
+  artifact HotCRP site is closed. Second-deadline authors should ask the artifact chairs.
+- How to apply for the SIGMOBILE open-access support: the call promises details later.
 - Removed 2026-12-27 (now verified): the second-round deadline, abstract-registration and
   notification dates; the major-revision question (there is none); the 2027 chairs; the template
   and font size; the ethics and AI-use wording; short and full papers share the same deadlines.
@@ -153,7 +160,7 @@ python3 tools/venue_rules.py --check fails if the two disagree.
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "SenSys 2027",
-  "verified": "2026-12-27",
+  "verified": "2026-12-28",
   "rules": {
     "main_text_pages_max": {"value": 12, "source": "https://sensys.acm.org/2027/cfp.html", "note": "SenSys 2027 full papers (latest published call; both deadlines have passed and no 2028 call is out). Short papers in the visions/experiences/tools/datasets/benchmarks category: 6 pages"},
     "page_limit_includes_references": {"value": false, "source": "https://sensys.acm.org/2027/cfp.html", "note": "references and optional appendices are unlimited and outside the cap; a Response to Reviewers appendix has its own limit of 4 pages"},
@@ -167,7 +174,7 @@ python3 tools/venue_rules.py --check fails if the two disagree.
     "llm_policy": {"value": "ACM Policy on Authorship: describe AI used in the research in the methods section; AI writing assistance needs no disclosure", "source": "https://sensys.acm.org/2027/cfp.html"},
     "supplement_policy": {"value": "optional appendices of any length in the PDF, outside the page cap; reviewers are not required to read them", "source": "https://sensys.acm.org/2027/cfp.html"},
     "data_code_policy": {"value": "artifact evaluation for conditionally accepted papers; authors may seek any of three independent ACM badges", "source": "https://sensys.acm.org/2027/cfe.html"},
-    "apc": {"value": "ACM open access: no charge for authors at ACM Open institutions, otherwise an APC unless waived; amount not stated on the call", "source": "https://sensys.acm.org/2027/cfp.html"}
+    "apc": {"value": "ACM open access: no charge for authors at ACM Open institutions, otherwise an APC unless waived; amount not stated on the call (ACM's subsidised 2027 conference rate: USD 500 member, USD 750 non-member)", "source": "https://sensys.acm.org/2027/cfp.html"}
   }
 }
 ```

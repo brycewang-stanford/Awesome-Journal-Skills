@@ -1,6 +1,6 @@
 ---
 name: ecopol-topic-selection
-description: Use when judging whether a topic is a timely, important policy question the Economic Policy (EP) Panel would commission and want to debate. Tests Panel-worthiness and policy timeliness; it does not invent evidence or citations.
+description: Use when judging whether a topic is a timely, important policy question the Economic Policy (EP) Managing Editor would commission and a conference panel would want to debate. Tests Panel-worthiness and policy timeliness; it does not invent evidence or citations.
 ---
 
 # Topic Selection (ecopol-topic-selection)
@@ -13,9 +13,9 @@ description: Use when judging whether a topic is a timely, important policy ques
 - The question risks reading as last decade's debate rather than a live European/global policy issue
 - You need to know which of the two likely discussants (academic vs. policy) would find it worth their time
 
-## The EP topic bar: would the Panel commission this?
+## The EP topic bar: would the Managing Editor commission this?
 
-Since the 2025 relaunch, EP is **commissioned and online-only** — the Managing Editor invites papers on the journal's thematic priorities; unsolicited papers are not accepted (检索于 2026-12-27；以官网为准; no official page describes a pitching procedure, so what follows is networking advice, not a journal process). In practice the realistic route is to **become the obvious person to commission**: circulate a working draft, pitch the Managing Editor, or get visible inside the CEPR/CESifo/Sciences Po networks. So topic selection is really *Panel selection*: would the Panel put this in front of two discussants and a room of economists and policymakers?
+Since the 2025 relaunch, EP is **commissioned and online-only** — the Managing Editor invites papers on the journal's thematic priorities; unsolicited papers are not accepted (检索于 2026-12-27；以官网为准; no official page describes a pitching procedure, so what follows is networking advice, not a journal process). In practice the realistic route is to **become the obvious person to commission**: make related work visible, pitch the Managing Editor, or get visible inside the CEPR/CESifo/Sciences Po networks. Once a paper is commissioned it is embargoed until the conference, so no working draft may be posted before then ([author FAQ](https://economic-policy.org/author-faq/), read 2026-12-28). So topic selection is really *Panel selection*: would the Managing Editor put this in front of two discussants and a room of economists and policymakers?
 
 A topic clears the EP bar when it satisfies all four:
 
@@ -26,7 +26,7 @@ A topic clears the EP bar when it satisfies all four:
 
 ## Branch by what kind of policy question it is
 
-| If the question is… | The Panel will want… | The desk-reject risk |
+| If the question is… | The editor and panel will want… | The desk-reject risk |
 |---------------------|----------------------|----------------------|
 | Evaluation of an enacted policy | a credible counterfactual + a magnitude that matters | "interesting estimate, no policy lever" |
 | A proposed/forthcoming reform | a forward-looking, model-disciplined projection with stated assumptions | "speculation without discipline" |

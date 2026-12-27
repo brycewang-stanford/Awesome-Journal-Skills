@@ -106,7 +106,7 @@ Evidence-for-Practice point rests on the confirmatory estimate only. (All number
 - PAR practices methodological breadth — a rigorous mixed-methods or case analysis is not second-class
   to a regression. Match the inference standard to the design.
 - TOP transparency expectations evolve; confirm the current data-policy wording on the journal's page
-  (检索于 2026-06；以官网为准).
+  (检索于 2026-12-27；以官网为准).
 
 ## Supplementary resources
 

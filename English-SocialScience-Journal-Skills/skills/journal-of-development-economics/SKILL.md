@@ -47,7 +47,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Verified essentials, as of that date:
   - Single-anonymized review; non-refundable US$50 fee (US$25 for full-time students; waived for corresponding authors in low- and middle-income economies).
   - Abstract at most 250 words; 1-7 keywords; up to 6 JEL codes; required highlights (3-5 bullets of at most 85 characters). Generative-AI use is declared before the references.
-  - Short Paper track: at most 6,000 words, 5 exhibits, and a 20-page online appendix. No word limit is stated for regular articles.
+  - Short Paper track: at most 6,000 words, 5 exhibits, and a 20-page online appendix. For regular articles the January 2024 guide capped submissions at 60 pages, exhibits and references included; the current guide was not seen to state a limit, so confirm on the live page.
   - An author may normally submit at most three papers in any 12 months, co-authored papers included; rejected papers are not reconsidered unless the decision letter allows it.
 - For the full workflow install `jde-skills`.
 - Re-check formatting, abstract/JEL codes, reference style, the online-appendix policy, the data & code / replication availability requirements, and the stage rules of the registered-report route.

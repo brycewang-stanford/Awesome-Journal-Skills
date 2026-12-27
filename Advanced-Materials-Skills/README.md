@@ -23,14 +23,14 @@ Advanced Materials imposes bars that differ materially from its excellent siblin
 
 | Constraint            | Advanced Materials                                              | Implication                                                          |
 |-----------------------|----------------------------------------------------------------|----------------------------------------------------------------------|
-| The gate              | Genuine advance **AND** broad impact (both required)           | Incremental optimization is rejected on impact grounds even if flawless |
+| The gate              | Genuine advance **AND** broad impact (this pack's two-part test)| Incremental optimization is rejected on impact grounds even if flawless |
 | Audience              | All of materials science, not just your subfield               | The opening/abstract must read out-of-subfield                        |
 | Characterization      | Multi-technique triangulation of structure→property claims     | A single XRD or one TEM image is not enough                           |
 | Benchmarking          | Fair comparison to the best reported systems, in the paper     | A record number with no benchmark reads as unsupported                |
 | Format                | Research Article, typically ~3000–8000 words with 3–8 display items | No page limit is stated, but the science must justify the length |
 | Abstract              | Up to **200 words** plus **3–7 keywords** for every research and review type | The abstract must stand alone and sell the advance     |
 | Figures               | Cover-quality, plus a required Table-of-Contents graphic       | Fig. 1 must convey the advance at a glance; the TOC graphic sells it  |
-| Cover letter          | Must justify the advance + broad impact to the editor          | Omitting the broad-impact leg is the most common miss                 |
+| Cover letter          | Must justify the advance + broad impact to the editor          | Omitting the broad-impact leg is a common miss                        |
 | Process               | Wiley editors + referees; selective, desk-triaged on impact    | May decline a correct paper on novelty/impact; transfer routes exist |
 
 Generic "scientific writing" packs do not address the advance-vs-optimization gate, multi-technique triangulation, benchmarking discipline, or the journal's article types.

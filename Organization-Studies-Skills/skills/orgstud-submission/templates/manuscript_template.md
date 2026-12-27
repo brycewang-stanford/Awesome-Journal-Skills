@@ -8,7 +8,7 @@ A concise title naming the mechanism or contribution.
 
 ## Abstract
 
-State the question, research design, key finding, and implication. Re-check any journal-specific word limit.
+State the question, research design, key finding, and implication. Unstructured, at most 300 words, followed by 5–7 keywords (four from the OS ScholarOne list).
 
 ## 1. Introduction
 

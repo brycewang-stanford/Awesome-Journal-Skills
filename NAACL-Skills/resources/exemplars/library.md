@@ -101,9 +101,11 @@ run the paired skill against your own draft.
   verified as **ACL 2022**, not NAACL; a reminder that topical fit proves
   nothing about venue.
 - **"Teaching Language Models to Self-Improve through Interactive
-  Demonstrations"** (Yu group) — reported as a **NAACL 2024 best paper** by
-  the conference's own channels, but the exact Anthology ID was not pinned
-  by the access date: 待核实 before citing volume/pages.
+  Demonstrations"** (Xiao Yu, Baolin Peng, Michel Galley, Jianfeng Gao, Zhou Yu) — a NAACL 2024
+  long paper, Anthology ID
+  [2024.naacl-long.287](https://aclanthology.org/2024.naacl-long.287/) (read
+  2026-12-27). It was reported as a best paper; no official award page was
+  found, so do not cite the award.
 
 To add a row: confirm the Anthology ID renders under a NAACL volume, record
 authors/pages/host city, cite the `aclanthology.org` URL, and update the

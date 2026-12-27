@@ -3,7 +3,7 @@
 A last-pass checklist for a *European Sociological Review* (ESR) manuscript before submitting via
 **ScholarOne Manuscripts** (`mc.manuscriptcentral.com/esr`). Verify volatile specifics (exact word/
 abstract caps, policy effective dates, editors, any OA charges) on the official OUP/ESR pages — items
-not directly confirmed are marked 待核实.
+not directly confirmed are marked 需复核.
 
 ## 1. Type & scope
 - [ ] Decided: research **Article** / **Comment-Reply** / **Data Brief**
@@ -41,5 +41,5 @@ not directly confirmed are marked 待核实.
 
 ## 7. Ethics & posting
 - [ ] Not under review at any other journal; any prior publication in another language disclosed
-- [ ] No OA charge surprises if open access is selected (待核实 on current APC)
+- [ ] No OA charge surprises if open access is selected (需复核 on current APC)
 - [ ] Corresponding-author contact entered in ScholarOne (the instructions do not mention ORCID)

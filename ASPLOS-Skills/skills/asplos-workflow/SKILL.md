@@ -83,7 +83,9 @@ T-0  Sep 9, 11:59 PM AoE HotCRP status shows *complete*, not draft.
   ran jointly with EuroSys; 2026 (31st) was standalone in Pittsburgh; 2027 is in
   Crete. Travel, visa, and registration planning must restart per edition. For 2027
   one author of each accepted paper is expected to attend and present in person,
-  barring serious limitations such as visas or care duties; registration fees 待核实.
+  barring serious limitations such as visas or care duties. No 2027 registration page
+  was posted on 2026-12-27; ASPLOS 2026 was in person only and required one full
+  (non-student) registration per accepted paper.
 - Program leadership rotates every edition; there is no standing editorial memory to
   appeal to. A policy answer from a previous year's chairs is expired.
 
@@ -107,7 +109,7 @@ squarely across the holiday break, which the six-week plan must acknowledge —
 followed by artifact evaluation, then travel logistics for an April conference
 in Greece (visa timelines for some team members exceed the gap; start at
 notification). One author must plan to present in person (CFP); presentation format
-and registration fees were still 待核实 on 2026-12-27: read the acceptance email
+and registration fees were not posted on 2026-12-27: read the acceptance email
 before assigning the talk.
 
 ## Pipelining across gates

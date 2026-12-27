@@ -14,7 +14,7 @@ Research Report is tighter). This skill fits and polishes; it does not generate 
 ## When to trigger
 
 - Drafting the Introduction/Discussion or doing final polish
-- Writing the structured abstract
+- Writing the abstract
 - Aligning the manuscript to APA 7th edition before submission
 - A reviewer said the writing buries the contribution, over-claims, or wanders
 
@@ -32,11 +32,11 @@ Research Report is tighter). This skill fits and polishes; it does not generate 
 5. **Discussion: meaning, then boundaries.** Lead with the theoretical and practical implications and
    the boundary conditions; keep limitations honest and specific; end with concrete future directions.
 
-## Abstract (APA 7th, structured)
+## Abstract (APA 7th, ≤ 250 words)
 
 Write a content-bearing abstract: the question, the theoretical contribution, the design and samples
 (including levels and N), the key result (effect + direction + CI where it fits), and the implication.
-Confirm the **current abstract word limit** on the official APA page (commonly ~250 words; 待核实).
+The limit is **250 words** on a separate page, followed by up to five keywords (re-verified 2026-11-24).
 
 ## Worked micro-example — abstract clauses (illustrative)
 
@@ -52,7 +52,7 @@ For the servant-leadership package, every clause earns its place.
   (indirect = .13, 95% CI [.05, .23]); the experiment confirmed the safety path.
 [Implication] Leadership develops performance by building safety, not by
   monitoring — with implications for leader development and team design.
-[≈ confirm length against the official limit before submission.]
+[Check the length against the 250-word limit before submission.]
 ```
 
 ## APA 7th essentials (know them cold)
@@ -96,7 +96,7 @@ For the servant-leadership package, every clause earns its place.
 【Method replicable + CMV remedies stated?】[Y/N]
 【Results estimation-first (ES + CI) + confirmatory/exploratory split?】[Y/N]
 【Discussion: meaning + boundaries, not restatement?】[Y/N]
-【Abstract】structured + within current limit (待核实)?
+【Abstract】all five elements + ≤ 250 words?
 【APA 7th consistent?】[Y/N]
 【Next】joap-open-science-and-transparency
 ```

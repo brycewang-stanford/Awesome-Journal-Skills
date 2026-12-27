@@ -8,8 +8,8 @@ description: Use when packaging an IEEE PerCom sensing artifact and dataset for 
 Use this for reproducibility packaging. **PerCom runs an optional artifact evaluation after
 acceptance.** The PerCom 2027 call says authors of accepted papers may submit an artifact, and that an
 artifact counts among the best-paper criteria. The detailed rules below are from the **PerCom 2026 Call
-for Artifacts** (archived copy, 6 March 2026); the 2027 artifact dates and rules could not be read as of
-2026-12-27, so confirm them on the live page.
+for Artifacts** (archived copy, 6 March 2026); the 2027 dates were still "TBA" on
+the Dates page on 2026-12-27, so recheck the live page.
 
 | PerCom 2026 artifact rule | Detail |
 |---|---|

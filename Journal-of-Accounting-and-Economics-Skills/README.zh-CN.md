@@ -31,7 +31,7 @@
 | 方法           | 大样本档案计量 + 解析式建模                                 | 实验室实验与设计科学不契合                                  |
 | 识别           | 自然实验、DiD、IV、RD；公司/年份固定效应；双向聚类          | 把混合 OLS 当因果会被惩罚                                   |
 | 贡献           | 改变了对会计经济学的哪一点理解？                            | "首次研究 X"不算贡献                                        |
-| 体例           | Elsevier 著者-年份(Harvard)；编号章节；强制 Highlights      | 数字编号(Vancouver)引用、缺 JEL 码无法通过投稿前检查        |
+| 体例           | Elsevier 著者-年份(Harvard)；编号章节；强制 Highlights      | 数字编号(Vancouver)引用、缺 Highlights 无法通过投稿前检查        |
 | 流程           | Editorial Manager；收费投稿；双盲；编辑终审                  | 不契合的文章会被桌拒 / 经文章转移服务改投                   |
 | 数据政策       | **自愿**共享(Elsevier 政策)，**不**强制存档                | 不同于 JAR/JFE，无需复现包                                  |
 
@@ -117,7 +117,7 @@ jae-rebuttal（R&R 答复）
 
 ### 资源
 
-- [`resources/official-source-map.md`](resources/official-source-map.md) —— 本包用到的每条 JAE 事实、对应官方 URL、live-check 边界及刷新日期(2026-06-20)
+- [`resources/official-source-map.md`](resources/official-source-map.md) —— 本包用到的每条 JAE 事实、对应官方 URL、live-check 边界及刷新日期(2026-12-27)
 - [`resources/external_tools.md`](resources/external_tools.md) —— 实证会计数据源（通过 WRDS 的 Compustat / CRSP / I/B/E/S / Execucomp / DealScan / Audit Analytics）、计量软件（Stata `reghdfe`/`ivreg2`/`csdid`、SAS、R `fixest`）与 Elsevier/LaTeX 写作工具
 
 ---

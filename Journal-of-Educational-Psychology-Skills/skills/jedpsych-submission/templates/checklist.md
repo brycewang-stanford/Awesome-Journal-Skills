@@ -17,7 +17,7 @@ word/abstract limits, current editor, badge wording, portal) on the official APA
 - [ ] First page **omits** author names and affiliations; includes the **title** and **submission date**
 - [ ] No identifying **grant numbers**, **IRB/institution/site/district** names
 - [ ] Self-citations phrased in the **third person** (not "our prior work")
-- [ ] Repository / preregistration links **anonymized** (e.g., OSF anonymized view); file metadata stripped
+- [ ] Repository / preregistration links **anonymized** (e.g., Dataverse Anonymous Preview URL, figshare private link, anonymized OSF registration link); file metadata stripped
 
 ## 3. Format & front matter
 - [ ] Body **≤ 12,000 words** (≈ 40 double-spaced pages), **excluding** references, tables, figures, appendices
@@ -41,7 +41,7 @@ word/abstract limits, current editor, badge wording, portal) on the official APA
 - [ ] **Transparency and Openness subsection** states **data**, **materials**, and **analysis code** availability with **persistent identifiers** (or justified restriction + access path)
 - [ ] Analysis code **reproduces** results in a fresh session; codebook included
 - [ ] **Preregistration** status stated (including "not preregistered") and linked if applicable; deviations noted
-- [ ] **JARS / JARS-REC** items complete for the design (participant, context, race/ethnicity/culture reporting)
+- [ ] **JARS / JARS-REC** items walked for the design (encouraged; participant, context, race/ethnicity/culture reporting)
 - [ ] **Open Science Badge** disclosure form signed (if applying)
 
 ## 7. Exhibits & files

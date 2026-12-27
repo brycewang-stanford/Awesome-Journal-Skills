@@ -87,5 +87,5 @@ R&Rs balloon when authors treat every comment as equal and add analysis without 
 【New analysis】results stated with numbers, headline survives? [Y/N]
 【Push-backs】concede-then-rebut with evidence? [Y/N]
 【Conflicts】escalated to editor where referees disagree? [Y/N]
-【Next step】resubmit via Editorial Manager (re-run jfm-submission preflight)
+【Next step】resubmit via Elsevier's submission system (re-run jfm-submission preflight)
 ```

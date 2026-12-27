@@ -27,13 +27,13 @@ RJE imposes constraints that differ materially from a general-interest top-5 (QJ
 | Length                | **Hard page caps**: main text <=40 pp, total <=50 pp, double-spaced     | You manage **pages**, not words; the cap is enforced at submission|
 | Abstract              | **<=100 words**                                                        | No 250-word abstract                                             |
 | Submission fee        | **US$200 per article**, **non-refundable** as of January 1, 2026        | Budget for it; do not expect a refund (re-confirm in the portal)  |
-| Portal                | **Wiley Research Exchange** (`wiley.atyponrex.com/journal/RAND`)        | Mandatory since April 23, 2025 (replaced Editorial Express)      |
-| Review                | Editor screen (possible desk reject) → **two anonymous referees**       | The IO hook must be legible on page one                         |
+| Portal                | **Wiley Research Exchange** (`wiley.atyponrex.com/journal/RAND`)        | Submissions started before April 23, 2025 stay in Editorial Express |
+| Review                | Editor screen (possible desk reject) → **two anonymous referees**; single anonymized | The IO hook must be legible on page one                         |
 | House style           | Author-date, **no page numbers**, **no issue numbers**, subsections unnumbered | Numbered/footnote cites read as off-template                |
 | Usage rules           | because/as not *since*; whereas/although not *while*; **"article"** not *"paper"* | Copy editors enforce these                                  |
 | Supporting info       | **Discouraged** "as a general rule"; not hosted by the journal; may be declined | Keep core results in the article + appendix                 |
 
-Generic "scientific writing" or "econ writing" packs do not address these constraints. Volatile specifics (editors, exact fee, page caps, portal URL, data policy) change — **verify them on rje.org and the Wiley For Authors page**. Items this pack could not confirm officially are marked **待核实**.
+Generic "scientific writing" or "econ writing" packs do not address these constraints. Volatile specifics (editors, exact fee, page caps, portal URL, data policy) change — **verify them on rje.org and the Wiley For Authors page**. Where the official pages do not state a rule, the pack says so.
 
 ---
 
@@ -110,12 +110,12 @@ rje-rebuttal
 | `rje-writing-style`              | Author-date cites + RJE house usage rules                                     |
 | `rje-replication-and-data-policy`| Reproducible package + RJE's discouraging supporting-information rules        |
 | `rje-review-process`             | Editor screen → two anonymous referees → handling Editor                     |
-| `rje-submission`                 | Page caps, 100-word abstract, $100 fee, Wiley Research Exchange preflight     |
+| `rje-submission`                 | Page caps, 100-word abstract, US$200 fee, Wiley Research Exchange preflight     |
 | `rje-rebuttal`                   | Respond to two referees + the Editor within the hard page caps               |
 
 ### Resources
 
-- [`resources/official-source-map.md`](resources/official-source-map.md) — official RJE / Wiley URLs behind every fact, with accessed dates and 待核实 flags
+- [`resources/official-source-map.md`](resources/official-source-map.md) — official RJE / Wiley URLs behind every fact, with accessed dates
 - [`resources/external_tools.md`](resources/external_tools.md) — IO data sources (Nielsen/Kilts, FSRDC, FCC/FERC/DOT/CMS) and Stata / R / Python packages (`pyblp`, `BLPestimatoR`, `csdid`, `fixest`)
 
 ---
@@ -125,7 +125,7 @@ rje-rebuttal
 | Dimension          | RJE                                       | QJE (general-interest)              | Econometrica                  |
 |--------------------|-------------------------------------------|-------------------------------------|-------------------------------|
 | Scope              | Narrow — industrial organization          | All of economics, general-interest  | Methods / theory              |
-| Length control     | **Hard page caps** (40/50 pp)             | No firm cap; extensive appendix     | No firm cap                   |
+| Length control     | **Hard page caps** (40/50 pp)             | No firm cap; extensive appendix     | 45 pages, incl. references and appendices |
 | Lead with          | A market/firm mechanism + welfare lesson  | A big empirical-micro question      | A method / theorem            |
 | Method             | Structural **or** reduced-form IO         | Natural experiment, figure-forward  | Estimator properties          |
 | House style        | Author-date, no page/issue numbers        | Author-date (Chicago)               | Theorem-proof rigor           |
@@ -136,7 +136,7 @@ rje-rebuttal
 
 - It does not write a submittable manuscript for you
 - It does not simulate any specific editor's or referee's taste
-- It does not assert volatile metadata (current editors, exact fee, page caps, data policy) — verify on rje.org; unconfirmed items are flagged 待核实
+- It does not assert volatile metadata (current editors, exact fee, page caps, data policy) — verify on rje.org
 - It does not judge whether your IO question is genuinely first-order — that is the researcher's call
 
 ---

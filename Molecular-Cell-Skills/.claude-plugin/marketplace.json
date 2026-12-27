@@ -15,7 +15,7 @@
       "name": "molcell-skills",
       "version": "1.2.0",
       "source": "./",
-      "description": "Twelve-skill bundle covering the Molecular Cell manuscript lifecycle: workflow router, mechanism/scope fit, single-mechanism framing, main-text writing within the ~7,000-word budget, display items, STAR Methods + Key Resources Table, data/code availability, the Highlights + eTOC + Graphical Abstract trio, the Summary, Cell Press numbered references, submission preflight + cover letter, and reviewer rebuttal.",
+      "description": "Twelve-skill bundle covering the Molecular Cell manuscript lifecycle: workflow router, mechanism/scope fit, single-mechanism framing, main-text writing within the 7,000-word limit, display items, STAR Methods + Key Resources Table, data/code availability, the Highlights + eTOC + Graphical Abstract trio, the Summary, Cell Press numbered references, submission preflight + cover letter, and reviewer rebuttal.",
       "author": {
         "name": "Bryce Wang",
         "email": "brycew6m@stanford.edu"

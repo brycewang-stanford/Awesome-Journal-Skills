@@ -49,7 +49,7 @@ Run this before drafting the review:
 
 When citing "where methods like this are published," be precise:
 
-- *Sociological Methodology* (ASA annual) ≠ **Sociological Methods & Research** (SAGE). Do not
+- *Sociological Methodology* (ASA) ≠ **Sociological Methods & Research** (SAGE). Do not
   conflate them in the cover letter or positioning.
 - *Psychological Methods* (APA), *Political Analysis*, *Structural Equation Modeling*, and the
   *Journal of Educational and Behavioral Statistics* are neighbors, not SMR. Attribute exemplar

@@ -15,9 +15,11 @@ description: Use when preparing Wiley data availability statements and reproduci
 
 Wiley policy expects all research- and synthesis-based articles to include a
 Data Availability Statement. For this journal, that often means using Wiley's
-theory/no-new-data template. There is no journal-specific mandatory replication
-archive comparable to empirical economics/finance data archives, but code for
-numerical illustrations should be reproducible when included.
+theory/no-new-data template. Where published results do derive from data, the author
+guidelines (archived October 2024) say the journal "expects" the data to be archived in a
+public repository; if you cannot or do not intend to share, the statement must say so.
+They describe no mandatory replication package, but code for numerical illustrations
+should be reproducible when included.
 
 ## Statement templates
 
@@ -84,8 +86,8 @@ comment.
 
 ## Boundaries of this venue's policy
 
-- This is a proofs journal: there is no counterpart to the mandatory data-and-code archives of
-  empirical finance journals, and nothing here should be padded into one.
+- The guidelines describe no counterpart to the mandatory data-and-code archives of empirical finance
+  journals (only the public-repository expectation for data above); do not pad the package into one.
 - The mathematical core replicates itself — a complete, self-contained proof is the
   "replication package" for the theorems; other skills in this pack own that obligation.
 - Wiley-level details (data-availability wording, licensing of supplementary code, any badge

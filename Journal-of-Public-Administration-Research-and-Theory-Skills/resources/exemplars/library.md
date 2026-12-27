@@ -121,8 +121,8 @@ search placed them in a *sibling* journal, not JPART. They are listed only as gu
 - **Bradbury & Kellough, "Representative Bureaucracy: Assessing the Evidence on Active Representation" (2011)**
   — verified to be in the *American Review of Public Administration* 41(2):157–167, **not JPART**.
 - **Tummers, Bekkers, Vink & Musheno, "Coping During Public Service Delivery" (2015)** — frequently cited in
-  street-level-bureaucracy searches; confirm the venue (it appeared in *JPART* per some indexes, but verify
-  the volume/issue/pages on Oxford Academic before citing). 待核实 — omitted pending exact-page verification.
+  street-level-bureaucracy searches. Unlike the other entries here it **is** a *JPART* article, 25(4):1099–1126
+  (DOI 10.1093/jopart/muu056, Crossref record read 2026-12-28); it is not written up as an exemplar above.
 - **Bozeman & Feeney, *Rules and Red Tape* (2011)** — a Routledge *book*, not a JPART article. Listed because
   it surfaces in "red tape + JPART" searches.
 

@@ -10,7 +10,7 @@ English | [简体中文](README.zh-CN.md)
 
 Twelve agent skills for manuscripts targeted at **International Economic Review (IER)**. The pack is tuned to general-interest economics with a distinctive theory, econometrics, macro, micro, and international reach; it keeps the manuscript distinct from QJE, JPE, REStud, Econometrica, The Economic Journal, and European Economic Review and emphasizes formal economics argument with enough intuition for a broad journal audience.
 
-**Official basis checked 2026-06** (re-check volatile details before submission): see [`resources/official-source-map.md`](resources/official-source-map.md).
+**Official basis checked 2026-06; re-verified 2026-12-27** (re-check volatile details before submission): see [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## Why a separate stack?
 
@@ -33,7 +33,7 @@ Manual use: start with [`skills/ier-workflow/SKILL.md`](skills/ier-workflow/SKIL
 ## Default Workflow
 
 ```text
-ier-workflow → ier-topic-selection → ier-literature-positioning → ier-identification → ier-theory-model → ier-robustness → ier-tables-figures → ier-writing-style → ier-replication-package → ier-referee-strategy → ier-submission → ier-rebuttal
+ier-workflow → ier-topic-selection → ier-literature-positioning → ier-theory-model → ier-identification → ier-robustness → ier-tables-figures → ier-writing-style → ier-replication-package → ier-referee-strategy → ier-submission → ier-rebuttal
 ```
 
 ## Skills

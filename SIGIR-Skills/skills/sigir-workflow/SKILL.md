@@ -18,7 +18,8 @@ SIGIR is a conference run by ACM SIGIR (the special interest group): there is no
 standing editor-in-chief — program leadership rotates per edition — and no
 submission fee is mentioned in the SIGIR 2027 calls. Costs arrive as registration and travel, plus an ACM article processing charge
 after acceptance: none if the author's institution is in ACM Open, otherwise payable unless waived
-(SIGIR 2027 policies page; it states no amount, 待核实).
+(SIGIR 2027 policies page; it states no amount, and ACM's 2027 conference rate is $500 for ACM/SIG
+members, $750 for others).
 
 ## The annual shape
 

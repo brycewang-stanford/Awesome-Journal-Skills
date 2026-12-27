@@ -74,14 +74,15 @@ updates it with the final DOI).
 - Zenodo deposits are versioned: mint the DOI early, then publish updated
   versions as evaluation feedback lands; the DOI in the published article
   should resolve to the final version.
-- Anonymity is over at this stage, but the *paper's* review-time supplement
-  and the artifact must not contradict each other (`oopsla-supplementary`).
+- Artifact review is single-blind, so the artifact need not be anonymized (a Minor
+  Revision paper itself stays anonymous until accepted), but the *paper's*
+  review-time supplement and the artifact must not contradict each other (`oopsla-supplementary`).
 
 ## Output format
 
 ```text
 [Phase readiness] kick-the-tires dry-run: pass / failures listed
-[Badge targets] Functional / +Reusable / +Available, with gaps per badge
+[Badge targets] Functional or Reusable / +Results Reproduced / +Available, with gaps per badge
 [Claim map] <n claims mapped / m unmapped — list unmapped>
 [Deposit] Zenodo DOI status + version plan
 [Statement sync] Data-Availability Statement consistent: yes/no

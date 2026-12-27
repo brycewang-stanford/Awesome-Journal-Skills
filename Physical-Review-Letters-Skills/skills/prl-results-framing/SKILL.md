@@ -46,7 +46,7 @@ Do not spend the first half-column on a literature tour. The result should appea
 
 ## Abstract craft
 
-The abstract is a self-contained mini-Letter: context → what you did → what you found (with the key result) → why it matters. Lead with the finding, keep it short, avoid undefined acronyms, and make it readable by a physicist outside the subfield. APS imposes an abstract length limit — verify the current value.
+The abstract is a self-contained mini-Letter: context → what you did → what you found (with the key result) → why it matters. Lead with the finding, keep it short, avoid undefined acronyms, and make it readable by a physicist outside the subfield. APS Style Basics asks for one paragraph of about 5% of the article's length and under 500 words.
 
 ## Checklist
 
@@ -78,4 +78,4 @@ The abstract is a self-contained mini-Letter: context → what you did → what 
 【Next】prl-methods (trust) or prl-figures (lead figure)
 ```
 
-> Abstract and title norms are durable; verify the current abstract length limit on the official APS / PRL author page.
+> Abstract and title norms are durable; verify the current abstract length guidance on the official APS / PRL author page.

@@ -16,7 +16,7 @@ description: Use when the empirical identification strategy is the bottleneck fo
 
 ## 设计优先级
 
-《经济研究》编委的偏好排序（强 → 弱）：
+本包建议的优先顺序（强 → 弱；经验判断，非编委公开表态）：
 
 1. **政策冲击 + DID（含 staggered / continuous treatment）**
 2. **断点回归（清晰的政策门槛）**
@@ -85,7 +85,7 @@ rddensity  X, c(0)                                             // CJM 操纵检�
 - 主估计报告 **稳健偏差校正 CI**（Calonico-Cattaneo-Titiunik 2014 的核心贡献），不要只报常规 CI。
 - 操纵检验用 `rddensity`（Cattaneo-Jansson-Ma，已取代 McCrary 2008）。
 - 稳健性：协变量连续性、≥3 个带宽、donut RD、安慰剂断点。
-- **范文对标**（确属《经济研究》）：刘生龙、周绍杰、胡鞍钢《义务教育法与中国城镇教育回报：基于断点回归设计》（2016 年第 2 期）。
+- **范文对标**（确属《经济研究》）：刘生龙、周绍杰、胡鞍钢《义务教育法与中国城镇教育回报率：基于断点回归设计》（2016 年第 2 期）。
 
 ## 分支 D：DML 双重机器学习
 

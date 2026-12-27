@@ -58,7 +58,8 @@ appendix.pdf
 
 ## Anonymity in supplementary material (research track)
 
-- The appendix is part of the double-blind submission: no author names, affiliations,
+- Treat the appendix as part of the double-blind submission (the call has no separate appendix
+  rule): no author names, affiliations,
   cluster hostnames, internal project codenames, or company-identifying trace fields.
 - Scrub trace data specifically — production traces leak identity through service
   names, datacenter labels, and timestamp patterns. Rename fields and state that you did.

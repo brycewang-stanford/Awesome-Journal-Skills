@@ -64,8 +64,8 @@ Verify any JAAR-specific policy in [`official-source-map.md`](official-source-ma
 
 ## 8. Cautions
 1. **Verify volatile specifics** (editors, length, style sheet, OA APC) on the official
-   OUP/AAR pages — they change; unverified items are marked 待核实.
+   OUP/AAR pages — they change; unverified items are marked 需复核.
 2. **Reframe for broad significance** before submitting — subfield-only framing is returned pre-review.
-3. **Use in-text author-date citations**, not footnote citations — the most common JAAR style error.
+3. **Use in-text author-date citations**, not footnote citations — a frequent slip for authors trained on footnotes.
 4. **Anonymize** the main document and strip metadata; keep the title page separate.
 5. **Stay non-confessional** — analyze the study of religion; do not advocate for a tradition.

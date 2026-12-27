@@ -18,8 +18,8 @@ Ask: **is the measurement the contribution, or the support?**
 - If the paper's lasting value is a **finding about the Internet**, a **dataset/platform**, or a
   **measurement methodology**, it is IMC-shaped.
 - If the lasting value is a **new system, protocol, or algorithm** and the measurement merely
-  evaluates it, it belongs at a systems venue. IMC will read a systems paper wearing a measurement
-  title as out of scope.
+  evaluates it, it usually belongs at a systems venue. The IMC 2027 call does list "systems and algorithms
+  that build on measurement-based findings" as in scope, so the measurement must drive the system.
 
 The quick check: if you swapped the specific system for another and re-ran the study, would the
 *measurement lesson about the network* survive? If yes, it is a measurement paper.
@@ -55,9 +55,9 @@ IMC's mandatory Ethics section and IRB/disclosure expectations are stricter than
 venues. Before choosing IMC, confirm you can clear the gate:
 
 - If the measurement touches human subjects or user data, can you obtain **IRB** approval/exemption
-  in time?
+  before the research takes place?
 - If it is active measurement, can you design it to be **safe** and provide opt-out?
-- If it exposes vulnerabilities, will you commit to **responsible disclosure**?
+- If it exposes vulnerabilities, can you complete **responsible disclosure** before submission?
 
 A project that cannot clear the ethics gate is not IMC-ready regardless of fit (`imc-experiments`,
 `imc-submission`).

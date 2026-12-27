@@ -9,11 +9,11 @@
 ACM artifact 徽章，进入 IEEE/ACM 双主办的论文集。
 
 官方依据：本包现面向 **ASE 2027**（第 42 届，美国得克萨斯州埃尔帕索，2027 年 10 月 24-28 日），其
-research track call、Important Dates 与组委会页面于 **2026-11-24 直接抓取 `conf.researchr.org` 重新
+research track call、Important Dates 与组委会页面于 **2026-12-27 直接抓取 `conf.researchr.org` 重新
 核验**。ASE 2026（慕尼黑）与 ASE 2025（首尔）页面、ASE HotCRP 站点、ACM Artifact Review and Badging
 政策及 ASE Most Influential Paper 奖项页面核验于 2026-07-09（当时 `conf.researchr.org` 返回 403，经
 搜索引擎渲染阅读），并与 dblp（ASE 论文集在历史系列键 `conf/kbse` 下）、ACM Digital Library 与 IEEE
-Xplore 交叉核对；完整记录（含所有 待核实 项）见
+Xplore 交叉核对；完整记录（含 2027 届尚未公布的事项）见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 > 缩写冲突提醒："ASE" 也指 *Association for Science Education* 与 *Association for Surgical
@@ -58,13 +58,13 @@ Xplore 交叉核对；完整记录（含所有 待核实 项）见
 | [`ase-review-process`](skills/ase-review-process/SKILL.md) | 建模流程 —— double-anonymous 评审、early-rejection 门槛、Accept/Major revision/Reject、准则约束的修订 —— 及作者杠杆点。 |
 | [`ase-author-response`](skills/ase-author-response/SKILL.md) | 撰写两轮：先要越过 early-rejection 门槛的 rebuttal，与把每条准则映射到修改的 revision summary-of-changes。 |
 | [`ase-artifact-evaluation`](skills/ase-artifact-evaluation/SKILL.md) | 在 artifact track 自身截止日，把录用论文的工具转化为 ACM Artifacts Available / Reusable 徽章。 |
-| [`ase-camera-ready`](skills/ase-camera-ready/SKILL.md) | 系统去匿名、用加页承载评审反馈、永久化 Data Availability 链接、通过 IEEE-Xplore/ACM-DL 双重生产检查。 |
+| [`ase-camera-ready`](skills/ase-camera-ready/SKILL.md) | 系统去匿名、用加页承载评审反馈、永久化 Data Availability 链接、通过出版方生产检查（2027 届为 IEEE）。 |
 
 ## Resources
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 十四个带 URL 与访问日期的来源；已核验 ASE 2027 事实；访问方式说明；明确的 待核实 清单。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 十六个带 URL 与访问日期的来源；已核验 ASE 2027 事实；访问方式说明；每届需复核的事项清单。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 官方入口与网关阻断时的交叉核对来源，以及作者端核查清单。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 五篇经存档核验的 ASE 论文，覆盖五种贡献形态（含 Most Influential Paper 得主），附自检问题。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 虚构 flaky-test 修复工具的摘要与引言按 ASE 弧线重写，before → after。 |
@@ -124,8 +124,8 @@ ASE-Skills/
 
 ## ASE 2027 周期锚点事实（周期快照，非永久规则）
 
-- ASE 2027 为**第 42 届**：美国得克萨斯州埃尔帕索，**2027 年 10 月 24-28 日**。论文投稿
-  **2027-03-10**；early rejection 通知 **2027-05-19**；作者回复 **2027-05-19 至 05-24**；初步通知
+- ASE 2027 为**第 42 届**：美国得克萨斯州埃尔帕索，**2027 年 10 月 24-28 日**。摘要提交
+  **2027-03-04**；论文投稿 **2027-03-10**；early rejection 通知 **2027-05-19**；作者回复 **2027-05-19 至 05-24**；初步通知
   **2027-06-10**；major revision 提交 **2027-07-08**；最终通知 **2027-07-27**；camera-ready
   **2027-08-11**（均为 AoE）；入口 `ase2027.hotcrp.com`。Program Co-Chairs：Jie M. Zhang 与 Aldeida
   Aleti；General Chair：Marcelo F. Frias。
@@ -142,9 +142,9 @@ ASE-Skills/
 
 1. **已核验 2026/2027 事实** —— 带日期/篇幅并追溯到 source map 中的编号来源（如 10+2 篇幅、2027 年的
    IEEEtran 要求、early-rejection 门槛、Available/Reusable 徽章）。
-2. **转述事实** —— 仅经二手渲染读到并如实标注（如社区 tracker 报告的 ASE 2025 录用率）。
-3. **核验期不可确定项** —— 明确标为 待核实（如 ASE 2027 abstract 截止日、2027 年 NIER/Tools/
-   Journal-First/artifact call、2027 论文是否同时收录于 ACM DL、是否提供 Functional/Reproduced 徽章）。
+2. **转述事实** —— 仅经二手渲染读到并如实标注（如 ASE 2025 录用数，读自论文集前言的副本）。
+3. **核验时尚未公布的事项** —— 列在 source map 中，每届复核（如 2027 年 NIER/Tools/
+   Journal-First/artifact call、注册费、2027 论文是否同时收录于 ACM DL）。
 
 若任何陈述以第 1 类口吻呈现第 2/3 类内容，视为 bug，对照官方页面修正。
 
@@ -153,7 +153,7 @@ ASE-Skills/
 - 以上日期与篇幅都是**周期快照**。ASE 每届重定结构 —— 包括所需模板（IEEE vs. ACM）、截止日数量与
   artifact 徽章 —— 每年先核验。
 - ASE 无常任 editor-in-chief；chairs 每届在 IEEE 与 ACM SIGSOFT 下轮换。正是双主办（而非单一学会）使
-  论文集同时进入 IEEE Xplore 与 ACM DL。
+  出版方逐届轮换；2027 论文是否同时收录于 ACM DL 尚未确认。
 - 新增 exemplar 论文时，遵循
   [`resources/exemplars/library.md`](resources/exemplars/library.md) 末尾的核验流程 —— 熟悉的工具名
   并不能证明该论文发表于 ASE（dblp 将 ASE 收在 `conf/kbse` 下）。

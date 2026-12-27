@@ -14,7 +14,7 @@ description: Use when imposing an analytical structure or taxonomy on a sociolog
 
 ## Why the spine is the whole game at ARSoc
 
-The single most-cited reason ARSoc reviews disappoint is that they are **annotated bibliographies**: study-after-study summaries with no organizing idea. A great ARSoc review **imposes a structure the subfield did not have** — a taxonomy, a unifying mechanism, a sequence of questions, or a simple analytic model — that makes scattered work legible to a sociologist from another area. The framework is the contribution; the citations are the evidence. Choose the spine deliberately:
+The commonest way a review disappoints is to be an **annotated bibliography**: study-after-study summaries with no organizing idea. A great ARSoc review **imposes a structure the subfield did not have** — a taxonomy, a unifying mechanism, a sequence of questions, or a simple analytic model — that makes scattered work legible to a sociologist from another area. The framework is the contribution; the citations are the evidence. Choose the spine deliberately:
 
 | Spine type | Organizes the subfield by | Best when |
 |-----------|---------------------------|-----------|

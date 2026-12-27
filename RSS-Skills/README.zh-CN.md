@@ -8,17 +8,17 @@ Foundation 主办的 single-track、高选择性机器人旗舰会议。本包�
 发表进 roboticsproceedings.org 的免费开放获取论文集。
 
 官方依据首次核验于 **2026-07-08**（RSS 2026；因 `roboticsconference.org` 返回 HTTP 403，
-当时通过搜索引擎渲染读取），并于 **2026-11-24 重新核验并迁移到 RSS 2027**：直接抓取了
+当时通过搜索引擎渲染读取），并于 **2026-11-24 迁移到 RSS 2027、2026-12-27 重新核验**：直接抓取了
 RSS 2027 主页、Call for Papers、Author FAQ、Reviewer Guidelines 与委员会页面，以及存档的
 RSS 2026 CFP；roboticsproceedings.org 卷页、dblp RSS 索引与 RSS Foundation 奖项页面构成其余
-依据。完整证据链（含所有 待核实 条目）见
+依据。完整证据链（含 RSS 尚未公布的事项）见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
-## 当前周期状态（截至 2026-11-24）
+## 当前周期状态（截至 2026-12-27）
 
 RSS 2027（第 23 届）将于 **2027 年 7 月 6–11 日在希腊雅典**（Megaron Athens International
-Conference Centre）举行，CFP 已发布。**第一个截止日期很近：Stage 1 Extended Abstract 于
-2026 年 12 月 4 日截止**（AoE 晚 11:59）。之后：Stage 1 决定（拒稿或邀请 rebuttal）2027 年
+Conference Centre）举行，CFP 已发布。**第一个截止日期已过：Stage 1 Extended Abstract 已于
+2026 年 12 月 4 日截止**（AoE 晚 11:59）。接下来：Stage 1 决定（拒稿或邀请 rebuttal）2027 年
 2 月 5 日；rebuttal 2 月 12 日；Stage 2 决定（拒稿或 Extension Charter）2 月 26 日；最终论文
 4 月 16 日；补充材料 4 月 19 日；录用通知 4 月 30 日；camera-ready 5 月 14 日。RSS 2026（悉尼，
 2026 年 7 月 13-17 日）已闭幕，作为标注清楚的历史保留。
@@ -27,8 +27,9 @@ Conference Centre）举行，CFP 已发布。**第一个截止日期很近：Sta
 
 以下经核验的机制驱动了各 skill 中的建议：
 
-- **一个会场，一个听众席。** 每篇录用论文都面向全体与会者报告。AC 会议上的真正
-  问题不只是"这篇对不对"，而是"全领域是否必须听到它"——这就是本包反复强调单一
+- **一个会场，一个听众席。** 每篇录用论文都面向全体与会者报告。我们把门槛
+  理解为不只是"这篇对不对"，而是"全领域是否必须听到它"（2027 评审表为 *Value of Hypothesis*
+  打分）——这就是本包反复强调单一
   可证伪 claim 的原因。
 - **科学门槛，而非 demo 门槛。** 会议名称本身就是一份宣言。"我们把系统搭出来了、
   它能用"必须再提炼出可检验的洞见——隔离出的机制、测出的瓶颈、证明的性质——
@@ -44,8 +45,8 @@ Conference Centre）举行，CFP 已发布。**第一个截止日期很近：Sta
 - **上限即上限，简洁有奖。** 页数上限是周期政策：2026 年正文至多 8 页（参考文献除外；
   此前 2021、2022、2025 年均无硬性上限），2027 年 Stage 1 为 5 + 1 页、Stage 2 为 8 页 +
   参考文献。
-- **允许用 LLM，捏造引用即出局。** RSS 2027 允许作者与审稿人使用 LLM，鼓励（但不强制）
-  披露，并在自动检查后对含"幻觉"参考文献的论文直接 desk-reject。
+- **允许用 LLM，捏造引用可致出局。** RSS 2027 允许作者与审稿人使用 LLM，鼓励（但不强制）
+  披露，并禁止捏造内容：含"幻觉"参考文献的论文可能被 desk-reject 或撤稿。
 - **论文集免费，作者零费用。** 自 2005 年起每篇 RSS 论文都在
   roboticsproceedings.org 开放获取，DOI 形如 `10.15607/RSS.*`。没有 APC，成本模型
   是注册费。
@@ -65,9 +66,9 @@ Conference Centre）举行，CFP 已发布。**第一个截止日期很近：Sta
 | [`rss-related-work`](skills/rss-related-work/SKILL.md) | 覆盖五条文献带，用对比取代罗列，处理 arXiv 并发，拆除"平台链"匿名陷阱。 |
 | [`rss-experiments`](skills/rss-experiments/SKILL.md) | 从 claim 的逻辑形式推导实验条件：试验协议、机制消融、sim/real 台账纪律、失败归因。 |
 | [`rss-reproducibility`](skills/rss-reproducibility/SKILL.md) | 为每个 claim 声明可复现层级，撰写平台台账，交付日志支撑的试验数据，并规划开放发布。 |
-| [`rss-supplementary`](skills/rss-supplementary/SKILL.md) | 用好晚一周的补充材料截稿：把视频剪成证据、素材匿名化、归档卫生、自包含试金石。 |
+| [`rss-supplementary`](skills/rss-supplementary/SKILL.md) | 用好 Stage 2 补充材料（zip，100MB，最终论文后三天截止）：把视频剪成证据、素材匿名化、归档卫生、自包含试金石。 |
 | [`rss-artifact-evaluation`](skills/rss-artifact-evaluation/SKILL.md) | 按六层 artifact 栈打包：匿名评审态与公开发布态，外加诚实的闭源声明。 |
-| [`rss-review-process`](skills/rss-review-process/SKILL.md) | 建模两阶段流水线、阈值闸门、AC 会议决策，以及 single-track 选择性对审稿预期的影响。 |
+| [`rss-review-process`](skills/rss-review-process/SKILL.md) | 建模两阶段 shepherding 流水线、Stage 1 层层筛选、Extension Charter、署名评审，以及 single-track 选择性对审稿预期的影响。 |
 | [`rss-author-response`](skills/rss-author-response/SKILL.md) | 把针对 Metareview 的受邀 rebuttal 写成给 Area Chair、塑造 Extension Charter 的备忘录——有预算、有坐标、有校准的让步；没收到邀请则向前分诊。 |
 | [`rss-camera-ready`](skills/rss-camera-ready/SKILL.md) | 去匿名、恢复平台署名、加入新获许可的链接、核对 roboticsproceedings.org 元数据、准备 single-track 报告。 |
 
@@ -75,7 +76,7 @@ Conference Centre）举行，CFP 已发布。**第一个截止日期很近：Sta
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 十三条一手来源（URL + 核验日期）、访问方式说明、已核验的 RSS 2027 事实、RSS 2026 历史、显式 待核实 清单与机器可读规则块。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 十六条一手来源（URL + 核验日期）、访问方式说明、已核验的 RSS 2027 事实、RSS 2026 历史、复查清单与机器可读规则块。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 官方在线入口，外加五道作者侧核验工序（届次、格式、匿名、评审机制、决定后）。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 五篇经论文集核验的 RSS 论文（2005-2023），其中四篇为 Test of Time 得主，各配自检问题与误归属护栏。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 一篇虚构双臂布料论文从 demo 报告改写为可证伪 claim 的 before → after，并映射到各 skill。 |
@@ -95,7 +96,7 @@ claude plugin install rss-skills
 `description` 告诉 agent 何时触发。典型用法：
 
 - "这个项目到底是 RSS 论文还是 ICRA 论文？" → `rss-topic-selection`
-- "对照 12 月 4 日截稿审计我们的 Extended Abstract" → `rss-submission`
+- "对照 4 月 16 日截稿审计我们的最终论文" → `rss-submission`
 - "我们被邀请回应 Metareview——2 月 12 日截止" → `rss-author-response`
 - "剪补充材料视频" → `rss-supplementary`
 - "录用了——最终版要改什么？" → `rss-camera-ready`
@@ -135,15 +136,15 @@ RSS-Skills/
   shepherding，含 Metareview、rebuttal 与 Extension Charter；录用论文的评审署名公开。2027
   Program Chair：Amanda Prorok（剑桥大学）；General Chair：Matei Ciocarlie（哥伦比亚大学，
   2026 年任 Program Chair）。
-- AI：允许使用 LLM，鼓励披露，捏造引用即 desk-reject。
+- AI：允许使用 LLM，鼓励披露，捏造引用可能被 desk-reject。
 - 历史：RSS 2026（悉尼，2026 年 7 月 13-17 日）采用一月单一截稿（摘要 1 月 23 日、正文
   1 月 30 日）、正文 8 页（参考文献除外），以及 4 月 27 日决定前的阈值闸门式一页 rebuttal
-  （4 月 3 日）。
+  （3 月 27 日）。
 - 发表：**roboticsproceedings.org** 免费开放获取，DOI 形如
   `10.15607/RSS.<year>.<vol>.<paper>`；全流程无作者费用。
 - 用于示例库的奖项脉络：Test of Time（Square Root SAM；SARSOP；RRT*/PRM* 最优性
   论文；深度学习抓取检测）与 Early Career Award / Spotlight 系列。
-- RSS 2028：截至 2026-11-24 无任何公告。
+- RSS 2028：截至 2026-12-27 无任何公告。
 
 ## 事实纪律
 
@@ -152,7 +153,7 @@ RSS-Skills/
 1. **已核验的 RSS 2027 事实**——带日期，可追溯到 source map 的编号行（两阶段日历、
    5 + 1 与 8 页上限、Extension Charter、署名评审、LLM 政策）。
 2. **模式**——用于规划时明确标注为模式（如为 2028 假设的"七月开会"节奏）。
-3. **未核验条目**——标注 待核实 并以问题形式表述（rebuttal 格式、到场要求、注册费、
+3. **官方未公布条目**——写明未公布及核查日期（rebuttal 格式、到场要求、注册费、
    录用率）。
 
 任何 skill 若把第 2、3 类内容当作第 1 类呈现，应视为 bug，并对照官方页面修复。

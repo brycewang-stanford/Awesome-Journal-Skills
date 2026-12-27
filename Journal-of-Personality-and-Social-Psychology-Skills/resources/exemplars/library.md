@@ -27,8 +27,8 @@
 ## How to use this library
 
 Pick the row whose **method × question** is closest to yours, then study how that paper turns a finding
-into a **theoretically innovative, multi-study** contribution — JPSP's first gate is **theoretical
-innovation**, and the house format is a lengthy theory-driven introduction followed by **several related
+into a **theoretically innovative, multi-study** contribution — the first gate is **theoretical
+innovation** (the IRGP review model; ASC also accepts a major discovery), and the house format is a lengthy theory-driven introduction followed by **several related
 studies** that test a theory or adjudicate competing hypotheses (see
 [`../../skills/jpsp-theory-and-hypotheses/SKILL.md`](../../skills/jpsp-theory-and-hypotheses/SKILL.md),
 [`../../skills/jpsp-study-design/SKILL.md`](../../skills/jpsp-study-design/SKILL.md), and

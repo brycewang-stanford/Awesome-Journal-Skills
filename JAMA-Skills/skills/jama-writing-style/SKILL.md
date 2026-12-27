@@ -15,7 +15,7 @@ description: Use when tightening prose and removing spin from a JAMA manuscript 
 ## House-style essentials (AMA Manual of Style)
 
 - JAMA follows the **AMA Manual of Style**. Conform numbers, units, abbreviations, statistical notation, and reference format to it — verify current rules in the manual / author instructions.
-- **SI units** with conventional units as needed; define every abbreviation at first use; avoid undefined acronyms.
+- **Conventional units** for laboratory values, with the SI conversion factor in parentheses at first mention only; define every abbreviation at first use; avoid undefined acronyms.
 - **Person-first, non-stigmatizing language** (e.g., "patients with diabetes," not "diabetics"); report and justify race/ethnicity and sex/gender per current JAMA guidance.
 - Exact p-values (P = .04, not P < .05); leading zeros omitted for p-values per AMA convention; estimates always paired with 95% CIs.
 - Active voice and short sentences where possible; the IMRaD structure (Introduction, Methods, Results, Discussion).
@@ -67,7 +67,7 @@ Calibration anchors (hedge where uncertain): person-first language, exact-P / no
 - [ ] Conclusion is bounded by the primary outcome; no spin
 - [ ] Observational findings use associational language
 - [ ] Harms reported quantitatively before any "safe/tolerated" claim
-- [ ] Abbreviations defined at first use; SI units; AMA statistical notation
+- [ ] Abbreviations defined at first use; conventional units with SI conversion factors; AMA statistical notation
 - [ ] Person-first, non-stigmatizing language; race/sex reported per guidance
 - [ ] A specific, candid Limitations paragraph is present
 - [ ] Reference format follows AMA style (verify current rules)

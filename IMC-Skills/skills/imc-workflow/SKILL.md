@@ -15,8 +15,8 @@ release that cannot be rushed — is the difference between a smooth cycle and a
 IMC 2027 offers two cycles (AoE, re-verified 2026-11-23): cycle 1 register 10 Nov 2026, submit
 17 Nov 2026, early reject 5 Jan 2027, **rebuttal 26 Jan - 2 Feb 2027** (new for IMC 2027),
 notification 25 Feb 2027, camera-ready 14 Apr 2027; cycle 2 register 31 Mar 2027, submit 7 Apr
-2027, early reject 19 May 2027, notification 22 Jul 2027, camera-ready 2 Sep 2027. Choose by
-data-collection readiness, not optimism:
+2027, early reject 19 May 2027, notification 22 Jul 2027, camera-ready 2 Sep 2027. Cycle 1
+is already closed to new papers. Choose by data-collection readiness, not optimism:
 
 - If measurement and ethics approvals will be solid by the earlier cutoff, target cycle 1 — and a
   One-Shot-Revision still lands you in cycle 2.
@@ -54,8 +54,9 @@ final weeks.
 
 If you receive a One-Shot-Revision (`imc-review-process`, `imc-author-response`):
 
-- You have until the **next deadline** to execute a **bounded** action list (up to a few concrete
-  additions/changes) for the **same reviewers**.
+- You have until the **next cycle's One-Shot-Revision date** (cycle 1 papers: 28 Apr 2027; cycle 2
+  papers go to IMC 2028 cycle 1) to execute a **bounded** action list (up to 3 additions/changes)
+  for the **same reviewers**. Until then the paper counts as under review at IMC.
 - Plan the additional measurements immediately — a new vantage point or a longitudinal extension
   takes real calendar time.
 - Do exactly the named action points; resist scope creep that could cost the champion's support.
@@ -63,7 +64,8 @@ If you receive a One-Shot-Revision (`imc-review-process`, `imc-author-response`)
 ## After acceptance
 
 ```text
-[Shepherding]   deliver the artifact you declared; the shepherd checks availability
+[Shepherding]   resolve the issues the PC raised and deliver the artifact you declared; shepherd
+                approval is due before camera-ready (IMC 2027: 17 Mar / 12 Aug 2027)
 [Camera-ready]  de-anonymize; finalize Ethics + availability statements; permanentize dataset/code
                 links to a DOI archive (IMC 2027: cycle 1 camera-ready 14 Apr 2027; cycle 2 2 Sep 2027)
 [Award]         for the Community Contribution Award, the dataset/tool must be public + usable by
@@ -76,7 +78,8 @@ If you receive a One-Shot-Revision (`imc-review-process`, `imc-author-response`)
 If the contribution is replicating a prior measurement study, the path differs: submit an
 **Expression of Interest** by its (earlier) deadline (IMC 2027 EoI 13 Jan 2027, EoI notification 10 Feb 2027; invited full papers follow the cycle-2 deadlines), a small committee
 screens it, and strong abstracts are invited to a full submission judged like the main track. Plan
-the EoI well before you complete the replication.
+the EoI well before you complete the replication. The call links the EoI to `imc2027-repro.hotcrp.com`,
+which was not open on 2026-12-27; the cycle 1 HotCRP instance also lists the EoI deadline. Check both.
 
 ## Calibration
 

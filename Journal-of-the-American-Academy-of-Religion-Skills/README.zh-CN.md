@@ -16,8 +16,8 @@ JAAR 是 **宗教研究领域的旗舰期刊**，是 **美国宗教学会（AAR�
 由 **牛津大学出版社** 出版。JAAR 发表覆盖 **世界各宗教传统全谱系** 的顶尖学术，以及 **研究宗教的方法论**
 本身的研究。
 
-本仓库是**有主见的**。它**不是**通用人文学科工具箱，**也不是**把社会科学包改名——JAAR **没有数据集、
-统计或复现政策**。它是 **JAAR 专属** 的宗教学术技能栈：一个对**整个宗教研究领域具有广泛而根本意义**的
+本仓库是**有主见的**。它**不是**通用人文学科工具箱，**也不是**把社会科学包改名——JAAR 以诠释性论文为主，
+**没有复现要求**（仅在伦理允许时鼓励共享数据）。它是 **JAAR 专属** 的宗教学术技能栈：一个对**整个宗教研究领域具有广泛而根本意义**的
 论证、对**原始文本与传统**的审慎处理、**方法自觉且反身性（非护教/非信仰宣示）**的学术，以及 JAAR 独特的
 **正文内 author-date（作者—年份）** 引用体例。
 
@@ -41,7 +41,7 @@ JAAR 的约束既不同于宗教学的专门刊，也不同于任何社会科学
 | 书评 | **仅约稿**（不接受自荐；不刊研究生书评） | 不是投稿入口 |
 
 作者指南类事实已于 2026-12-27 重新核实。易变信息（编辑、OA APC）会变化——未直接核实项在
-[`resources/official-source-map.md`](resources/official-source-map.md) 中标 **待核实**。
+[`resources/official-source-map.md`](resources/official-source-map.md) 中标 **需复核**。
 **请以官方期刊页面为准。**
 
 ---
@@ -126,7 +126,7 @@ jaar-revision-and-response
 ### 资源
 
 - [`resources/external_tools.md`](resources/external_tools.md) — 原始文献数据库（ATLA / TLG / CBETA / Sefaria…）、语言/转写、理论与方法参考、文献管理工具
-- [`resources/official-source-map.md`](resources/official-source-map.md) — 每条事实背后的 AAR / OUP 官方 URL，未核实项标 待核实
+- [`resources/official-source-map.md`](resources/official-source-map.md) — 每条事实背后的 AAR / OUP 官方 URL，未核实项标 需复核
 
 ---
 
@@ -134,7 +134,7 @@ jaar-revision-and-response
 
 - 不替你写出可直接投稿的文章
 - 不模拟任何特定编辑或审稿人的口味
-- 不臆断易变元数据（现任编辑与任期、OA APC）——请以官方页面为准；未核实项标 待核实
+- 不臆断易变元数据（现任编辑与任期、OA APC）——请以官方页面为准；未核实项标 需复核
 - 不替你判断你的研究是否对宗教研究具有广泛而根本的意义——那是学者的判断
 
 ---

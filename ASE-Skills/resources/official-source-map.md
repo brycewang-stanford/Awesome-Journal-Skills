@@ -1,13 +1,15 @@
 # Official Source Map - ASE (IEEE/ACM Automated Software Engineering)
 
 Access date: 2026-07-09. ASE 2027 home, research-track call, Important Dates and organizing
-committee **re-verified 2026-11-24** against the live `conf.researchr.org` pages (direct fetch with
-`curl`; the 403 seen on 2026-07-09 no longer occurs), and the pack moved from ASE 2026 to ASE 2027.
+committee **re-verified 2026-12-27** (first on 2026-11-24) against the live `conf.researchr.org`
+pages (direct fetch with `curl`; the 403 seen on 2026-07-09 no longer occurs), and the pack moved
+from ASE 2026 to ASE 2027.
 
-**Edition status, checked 2026-11-24.** The live edition is **ASE 2027**, the 42nd IEEE/ACM
+**Edition status, checked 2026-12-27.** The live edition is **ASE 2027**, the 42nd IEEE/ACM
 International Conference on Automated Software Engineering, **El Paso, Texas, United States,
 October 24-28, 2027** (El Paso Convention Center). Its Research Papers call and Important Dates are
-published, so this pack now describes ASE 2027: paper submission **10 March 2027**, early-rejection
+published, so this pack now describes ASE 2027: abstract submission **4 March 2027** (added to the
+dates page since 2026-11-24), paper submission **10 March 2027**, early-rejection
 notification **19 May 2027**, author response **19-24 May 2027**, initial notification **10 June
 2027**, major-revision submission **8 July 2027**, major-revision final notification **27 July
 2027**, camera-ready **11 August 2027** (all AoE), via **https://ase2027.hotcrp.com**. Only the
@@ -29,7 +31,8 @@ URLs**, cross-checked against the ASE HotCRP sites, **dblp** (ASE proceedings un
 series key `conf/kbse`, from the conference's original name *Knowledge-Based Software Engineering*),
 the **ACM Digital Library**, **IEEE Xplore**, and `se-deadlines.github.io`. On **2026-11-24** the
 ASE 2027 pages (sources 1-4) and the ASE 2026 research-track page (source 6) were fetched
-**directly** with `curl` and read in full. Beware acronym collisions: "ASE" is also the
+**directly** with `curl` and read in full; sources 1-4, 9 and 12 were read again the same way on
+**2026-12-27**. Beware acronym collisions: "ASE" is also the
 *Association for Science Education* and the *Association for Surgical Education*; none of their
 pages informs this pack, and the Springer journal *Automated Software Engineering* (AUSE) is a
 related but distinct venue.
@@ -38,31 +41,34 @@ related but distinct venue.
 
 | # | Source URL | What it verifies | Access date |
 |---|---|---|---|
-| 1 | https://conf.researchr.org/track/ase-2027/ase-2027-research-track | ASE 2027 Research Papers call: eight research areas, one primary and optional secondary area per paper; five review criteria (Significance, Novelty, Soundness, Verifiability, Presentation); outcomes **Accept, Major revision, or Reject**; **early rejection** of papers with all negative scores before the rebuttal; major revisions of up to four weeks against concrete criteria, with a point-by-point summary of changes checked by the discussion lead; **double-anonymous** review (no names/affiliations, third-person self-citation, no author-revealing URLs, anonymized organization names, acknowledgements discouraged at submission, arXiv allowed without naming ASE 2027), non-compliant papers desk-rejected; anonymity kept in the major-revision response letter; no concurrent submission; supplementary material may be published anonymously before submission and cited by DOI; HotCRP https://ase2027.hotcrp.com, English only, title/abstract/areas/conflicts at the abstract stage (dummy placeholders rejected); **IEEE Conference Proceedings format** (24pt title, 10pt text, `\documentclass[10pt,conference]{IEEEtran}` without compsoc/compsocconf); **at most 10 pages** of main text including figures, tables and appendices, **plus up to 2 pages** containing references and the Data Availability statement, over-length or misformatted papers desk-rejected; HotCRP format checker encouraged; camera-ready **11 pages** + 2; author list frozen after acceptance; one author must register and present; IEEE policy on research involving humans (IRB/ethics statement and consent report in the article); Open Science policy: replication package encouraged, and a supporting statement on its availability (or lack thereof) in a section named **Data Availability** after the Conclusion, not counted toward the page limit; separate ASE 2027 artifact evaluation committee; **IEEE generative-AI policy**: AI-generated content (text, figures, images, code) disclosed in the acknowledgments with the system and sections identified, editing/grammar use exempt (disclosure recommended), reviewers may not process manuscripts through public AI platforms; official publication date = availability in the IEEE Digital Library; PC Co-Chairs Jie M. Zhang (Mistral and King's College London) and Aldeida Aleti (Monash University). | 2026-11-24 |
-| 2 | https://conf.researchr.org/dates/ase-2027 | ASE 2027 Important Dates (AoE): paper submission Wed 10 Mar 2027; early rejection notification Wed 19 May 2027; author response Wed 19 - Mon 24 May 2027; initial notification Thu 10 Jun 2027; major revision submission Thu 8 Jul 2027; major revision final notification Tue 27 Jul 2027; camera ready Wed 11 Aug 2027. No separate abstract-registration date is listed. | 2026-11-24 |
-| 3 | https://conf.researchr.org/home/ase-2027 | ASE 2027 = 42nd edition, El Paso Convention Center, El Paso, Texas, USA, October 24-28, 2027; "More information coming soon"; only the Research Papers track listed. | 2026-11-24 |
-| 4 | https://conf.researchr.org/committee/ase-2027/ase-2027-organizing-committee | ASE 2027 General Chair Marcelo F. Frias (University of Texas at El Paso); Program Co-Chairs Jie M. Zhang and Aldeida Aleti; Tools and Datasets Co-Chairs Jacques Klein (University of Luxembourg) and Mehrdad Sabetzadeh (University of Ottawa). | 2026-11-24 |
+| 1 | https://conf.researchr.org/track/ase-2027/ase-2027-research-track | ASE 2027 Research Papers call: eight research areas, one primary and optional secondary area per paper; five review criteria (Significance, Novelty, Soundness, Verifiability, Presentation); outcomes **Accept, Major revision, or Reject**; **early rejection** of papers with all negative scores before the rebuttal; major revisions of up to four weeks against concrete criteria, with a point-by-point summary of changes checked by the discussion lead; **double-anonymous** review (no names/affiliations, third-person self-citation, no author-revealing URLs, anonymized organization names, acknowledgements discouraged at submission, arXiv allowed without naming ASE 2027), non-compliant papers desk-rejected; anonymity kept in the major-revision response letter; no concurrent submission; supplementary material may be published anonymously before submission and cited by DOI; HotCRP https://ase2027.hotcrp.com, English only, title/abstract/areas/conflicts at the abstract stage (dummy placeholders rejected); **IEEE Conference Proceedings format** (24pt title, 10pt text, `\documentclass[10pt,conference]{IEEEtran}` without compsoc/compsocconf); **at most 10 pages** of main text including figures, tables and appendices, **plus up to 2 pages** containing references and the Data Availability statement, over-length or misformatted papers desk-rejected; HotCRP format checker encouraged; camera-ready **11 pages** + 2; author list frozen after acceptance; one author must register and present; IEEE policy on research involving humans (IRB/ethics statement and consent report in the article); Open Science policy: replication package encouraged, and a supporting statement on its availability (or lack thereof) in a section named **Data Availability** after the Conclusion, not counted toward the page limit; separate ASE 2027 artifact evaluation committee; **IEEE generative-AI policy**: AI-generated content (text, figures, images, code) disclosed in the acknowledgments with the system and sections identified, editing/grammar use exempt (disclosure recommended), reviewers may not process manuscripts through public AI platforms; official publication date = availability in the IEEE Digital Library; PC Co-Chairs Jie M. Zhang (Mistral and King's College London) and Aldeida Aleti (Monash University). | 2026-12-27 |
+| 2 | https://conf.researchr.org/dates/ase-2027 | ASE 2027 Important Dates (AoE): **abstract submission Thu 4 Mar 2027**; paper submission Wed 10 Mar 2027; early rejection notification Wed 19 May 2027; author response Wed 19 - Mon 24 May 2027; initial notification Thu 10 Jun 2027; major revision submission Thu 8 Jul 2027; major revision final notification Tue 27 Jul 2027; camera ready Wed 11 Aug 2027. | 2026-12-27 |
+| 3 | https://conf.researchr.org/home/ase-2027 | ASE 2027 = 42nd edition, El Paso Convention Center, El Paso, Texas, USA, October 24-28, 2027; "More information coming soon"; only the Research Papers track listed. | 2026-12-27 |
+| 4 | https://conf.researchr.org/committee/ase-2027/ase-2027-organizing-committee | ASE 2027 General Chair Marcelo F. Frias (University of Texas at El Paso); Program Co-Chairs Jie M. Zhang and Aldeida Aleti; Tools and Datasets Co-Chairs Jacques Klein (University of Luxembourg) and Mehrdad Sabetzadeh (University of Ottawa). | 2026-12-27 |
 | 5 | https://ase2027.hotcrp.com | ASE 2027 research-track HotCRP submission site (address as given in source 1). | 2026-11-24 |
 | 6 | https://conf.researchr.org/track/ase-2026/ase-2026-research-track | ASE 2026 (history): ACM Proceedings Template, `\documentclass[sigconf,review,anonymous]{acmart}`; 10 pages + up to 2 pages of ONLY references; mandatory data-availability statement; outcomes Accept, Revision, Reject; ACM authorship/generative-AI policy; ACM open-access APC subsidy for 2026 ($250 members / $350 non-members); camera-ready 3 August 2026; HotCRP `ase26.hotcrp.com`. | 2026-11-24 |
 | 7 | https://conf.researchr.org/home/ase-2026 | ASE 2026 (41st edition) home: Munich, Germany, October 12-16, 2026 (history). | 2026-07-09 |
 | 8 | https://conf.researchr.org/dates/ase-2026 | ASE 2026 Important Dates (history): research submission 26 March 2026; author response 25-27 May 2026. | 2026-07-09 |
-| 9 | https://conf.researchr.org/track/ase-2026/ase-2026-nier | ASE 2026 NIER (New Ideas and Emerging Results) track: 4-page limit; groundbreaking / reflection / late-breaking-advances categories; separate HotCRP (`ase2026-nier.hotcrp.com`). No 2027 NIER call yet. | 2026-07-09 |
+| 9 | https://conf.researchr.org/track/ase-2026/ase-2026-nier | ASE 2026 NIER (New Ideas and Emerging Results) track: 4-page limit; groundbreaking / reflection / late-breaking-advances categories; separate HotCRP (`ase2026-nier.hotcrp.com`). No 2027 NIER call yet. | 2026-12-27 |
 | 10 | https://conf.researchr.org/track/ase-2026/ase-2026-tools-and-data-sets | ASE 2026 Tools and Datasets (tool demonstrations) track: submissions not to exceed 4 pages including text, references, and figures. No 2027 call yet (2027 co-chairs named in source 4). | 2026-07-09 |
 | 11 | https://conf.researchr.org/track/ase-2026/ase-2026-journal-first | ASE 2026 Journal-First track: eligible journals IEEE TSE, ACM TOSEM, EMSE (Springer); paper accepted after 1 Jan 2025. No 2027 call yet. | 2026-07-09 |
-| 12 | https://conf.researchr.org/track/ase-2026/ase-2026-artifact-evaluation | ASE 2026 Artifact Evaluation track: Artifacts Available and Artifacts Reusable badges. No 2027 call yet. | 2026-07-09 |
+| 12 | https://conf.researchr.org/track/ase-2026/ase-2026-artifact-evaluation | ASE 2026 Artifact Evaluation track: authors apply for the Artifacts Available and Artifacts Reusable badges; the outcome section lists **Functional, Reusable and Available**; ACM's "Results Validated" badges are **not awarded**; three single-anonymous reviews; Distinguished Artifact award. No 2027 call yet. | 2026-12-27 |
 | 13 | https://conf.researchr.org/home/ase-2025 + https://dblp.org/db/conf/kbse/ | ASE 2025 (40th edition): Seoul, Republic of Korea, November 16-20, 2025; ASE proceedings series (dblp `conf/kbse`) | 2026-07-09 |
-| 14 | http://ase-conferences.org/most-influential-papers + https://conf.researchr.org/track/ase-2025/ase-2025-mip-award | ASE Most Influential Paper (MIP) award (15±1 year window transitioning to 10±1) and the ASE steering-committee awards lineage | 2026-07-09 |
+| 14 | http://ase-conferences.org/most-influential-papers + https://conf.researchr.org/track/ase-2025/ase-2025-mip-award | ASE Most Influential Paper (MIP) award: the page says the selection window was originally 15±1 years and "then transitioned" to 10±1; honoree list 2010-2026; and the ASE steering-committee awards lineage | first URL 2026-12-28; second URL 2026-07-09 |
+| 15 | https://conf.researchr.org/attending/ase-2027/registration | ASE 2027 registration page: no content posted, so no fees. | 2026-12-27 |
+| 16 | ASE 2025 proceedings, "Message from the Chairs" (front matter; IEEE Xplore was not opened, the text was read in a copy of the front-matter PDF at https://tsingpig.github.io/files/ASE%202025%20papers/ASE%202025/pdfs/ASE2025-5DQL9ko9OwpjaORDC0qal7/573300z057/573300z057.pdf) | ASE 2025 research track: 1,190 submissions, 9 withdrawn and 45 desk-rejected, 1,136 reviewed; 113 accepted at the end of the discussion period and 134 after the major-revision round, **247 accepted in total**. | 2026-12-27 |
 
 ## Verified ASE 2027 facts used in skills
 
 - **ASE 2027 is the 42nd IEEE/ACM International Conference on Automated Software Engineering**,
   **El Paso, Texas, USA, October 24-28, 2027** (source 3).
-- **Research-track calendar (single deadline):** paper submission **10 March 2027**; early
+- **Research-track calendar (one cycle):** abstract submission **4 March 2027**; paper submission
+  **10 March 2027**; early
   rejection notification **19 May 2027**; author response **19-24 May 2027**; initial notification
   **10 June 2027**; major-revision submission **8 July 2027**; final notification **27 July 2027**;
-  camera-ready **11 August 2027**; all AoE, via `ase2027.hotcrp.com` (sources 1, 2, 5). The call
-  describes an abstract stage (title, abstract, areas, conflicts) but the dates page lists no
-  separate abstract date — **待核实**.
+  camera-ready **11 August 2027**; all AoE, via `ase2027.hotcrp.com` (sources 1, 2, 5). The
+  abstract stage takes title, abstract, areas and conflicts; submissions with dummy placeholders are
+  rejected and cannot go on to the full-paper stage (source 1).
 - **Format is IEEE for 2027** — the IEEE Conference Proceedings Formatting Guidelines: 24pt title,
   10pt text, LaTeX `\documentclass[10pt,conference]{IEEEtran}` **without** `compsoc` or
   `compsocconf` (source 1). ASE 2026 used ACM `acmart` sigconf (source 6): the template follows the
@@ -93,12 +99,15 @@ related but distinct venue.
 - **Tracks (2026 pattern, 2027 calls pending):** Research Papers; **NIER** (4 pages; source 9);
   **Tools and Datasets** (≤4 pages; source 10); **Journal-First** (TSE / TOSEM / EMSE; source 11);
   Industry Showcase; Doctoral Symposium; workshops. **Artifact Evaluation** offered **Available** and
-  **Reusable** badges in 2026 (source 12); ASE 2027 announces a separate artifact evaluation committee.
+  **Reusable** badges in 2026, with **Functional** also listed as an outcome (source 12); ASE 2027 announces a separate artifact evaluation committee.
 - **ASE 2026** (history) was the 41st edition, Munich, Germany, October 12-16, 2026; **ASE 2025**
   was the 40th, Seoul, November 16-20, 2025 (sources 7, 13).
-- **The ASE Most Influential Paper award** revisits an influential paper from ~15 years prior
-  (window transitioning to ~10 years); ACM SIGSOFT Distinguished Paper awards are also given at
+- **The ASE Most Influential Paper award** revisits an influential paper from 10±1 years
+  prior (originally 15±1; read 2026-12-28); ACM SIGSOFT Distinguished Paper awards are also given at
   ASE (source 14).
+- **ASE 2025 acceptance (research track):** 247 of the 1,136 papers that went to review, about
+  21.7% (20.8% of all 1,190 submissions); counts from the chairs' message, percentages computed here
+  (source 16).
 
 ## The Accept/Major-revision/Reject model (honest reading of the "two-round" question)
 
@@ -117,22 +126,20 @@ Program Co-Chairs (for 2027: General Chair Marcelo F. Frias; PC Co-Chairs Jie M.
 Aleti; source 4). ASE is **jointly sponsored by IEEE and ACM SIGSOFT**; which publisher's template
 and digital library is "of record" alternates by edition (ACM for 2026, IEEE for 2027).
 
-## Still cycle-volatile / 待核实
+## Still cycle-volatile (recheck each cycle)
 
-- ASE 2027 abstract-registration date (the call describes an abstract stage; the dates page lists
-  only the paper deadline) — **待核实**.
 - ASE 2027 NIER, Tools and Datasets, Journal-First, Industry Showcase, Doctoral Symposium and
-  Artifact Evaluation calls (page limits, deadlines, badges) — not yet posted on 2026-11-24;
-  **待核实**.
-- Whether ASE 2027 papers will also be indexed in the ACM Digital Library (the 2027 call names
-  only the IEEE Digital Library as the publication of record) — **待核实**.
-- Registration fees and any APC for ASE 2027 — not stated on the call; **待核实**.
-- ASE 2025 exact acceptance rate (a secondary tracker reported ~245/1136 ≈ 22%; **待核实** against
-  an official announcement).
+  Artifact Evaluation calls (page limits, deadlines, badges): not posted. The ASE 2027 home page
+  lists only the Research Papers track (read 2026-12-27).
+- ACM Digital Library indexing of ASE 2027 papers: the call names only the IEEE Digital Library and
+  does not mention the ACM Digital Library (read 2026-12-27).
+- Registration fees and any APC for ASE 2027: the call does not state either, and the registration
+  page is empty (read 2026-12-27).
 
-Removed from this list on 2026-11-24 (now confirmed on source 1/4): the generative-AI disclosure
-policy wording, the Program Co-Chair / General Chair roster, and the ASE 2027 host city, dates and
-deadlines.
+Resolved on 2026-12-27: the abstract deadline (4 March 2027, source 2), the 2026 badge set
+(source 12) and the ASE 2025 acceptance counts (source 16). Resolved on 2026-11-24 (source 1/4): the
+generative-AI disclosure policy wording, the Program Co-Chair / General Chair roster, and the ASE
+2027 host city, dates and deadlines.
 
 ## Machine-readable submission rules
 
@@ -143,7 +150,7 @@ python3 tools/venue_rules.py --check fails if the two disagree.
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "ASE 2027",
-  "verified": "2026-11-24",
+  "verified": "2026-12-27",
   "rules": {
     "main_text_pages_max": {"value": 10, "source": "https://conf.researchr.org/track/ase-2027/ase-2027-research-track", "note": "ASE 2027 research track: 10 pages of main text including figures, tables and appendices, plus up to 2 pages containing references and the Data Availability statement; camera-ready 11 + 2"},
     "page_limit_includes_references": {"value": false, "source": "https://conf.researchr.org/track/ase-2027/ase-2027-research-track"},
@@ -159,8 +166,8 @@ python3 tools/venue_rules.py --check fails if the two disagree.
     "llm_policy": {"value": "IEEE policy: disclose AI-generated content in the acknowledgments, naming the system and sections; editing/grammar use exempt (disclosure recommended)", "source": "https://conf.researchr.org/track/ase-2027/ase-2027-research-track"},
     "data_code_policy": {"value": "open science: replication package encouraged (anonymous link or archive); Data Availability section required; separate post-acceptance artifact evaluation", "source": "https://conf.researchr.org/track/ase-2027/ase-2027-research-track"},
     "supplement_policy": {"value": "supplementary material may be published anonymously before submission and cited by DOI; must conform to the double-anonymous policy", "source": "https://conf.researchr.org/track/ase-2027/ase-2027-research-track"},
-    "abstract_words_max": {"value": null, "note": "not stated on the official pages as of 2026-11-24"},
-    "apc": {"value": null, "note": "not stated on the ASE 2027 call as of 2026-11-24 (ASE 2026 listed ACM APCs; 2027 publishes via IEEE)"}
+    "abstract_words_max": {"value": null, "note": "not stated on the official pages as of 2026-12-27"},
+    "apc": {"value": null, "note": "not stated on the ASE 2027 call as of 2026-12-27 (ASE 2026 listed ACM APCs; 2027 publishes via IEEE)"}
   }
 }
 ```

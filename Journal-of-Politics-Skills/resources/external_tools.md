@@ -76,7 +76,7 @@ JOP counts **pages**, not words: Research Articles **≤ 35 pages**, Short Artic
 
 ## 4. Preregistration, design & transparency
 - Preregistration / pre-analysis plans: **OSF Registries**, EGAP, AsPredicted; share the **anonymized**
-  plan in the Online Appendix or via an anonymized link for double-blind review
+  plan in the Online Appendix, and give the registration link only in the letter to the editor
 - Power/design: `DeclareDesign` (declare → diagnose → redesign), simulation-based power
 - Replication package destined for the **JOP Dataverse on Harvard Dataverse** — built so the JOP
   **replication analyst** can re-run it (see `jop-replication-and-data-policy`)

@@ -1,8 +1,8 @@
 # Population and Development Review — Official Source Map
 
 Primary and authoritative sources behind the PDR-specific facts injected into this skill pack. First compiled
-2026-06; submission rules, portal, editors, fees and APC **re-verified 2026-12-27**. Journal pages change, so
-re-open the Wiley author page before upload.
+2026-06; submission rules, portal, editors, fees and APC read 2026-12-27; abstract and title limits, decision
+wording and APC **re-verified 2026-12-28**. Journal pages change, so re-open the Wiley author page before upload.
 
 **How each source was read on 2026-12-27**
 
@@ -91,8 +91,13 @@ re-open the Wiley author page before upload.
 
 ## UNVERIFIED / verify-before-quoting
 
-- **Abstract and title limits:** 150 words and 70 characters come only from the older instructions page. 待核实.
-- **Keywords:** no requirement found in the guidelines text that could be read.
+- **Abstract and title limits:** settled 2026-12-28. The current Author Guidelines (archive copy of 2024-12-03 in
+  full, search rendering of 2026-12-28) require an abstract and state no word limit and no title limit. Wiley's
+  older instructions page says "An Abstract of 150 words is required" and caps titles at 70 characters including
+  spaces (search rendering of 2026-12-28).
+- **Keywords:** the same two readings of the guidelines state no keyword requirement.
+- **Decision categories:** the guidelines describe the Editorial Committee discussion, at least two referees and
+  about three months to a decision; they list no decision categories (read 2026-12-28).
 - **Reference style after acceptance:** Harvard, on the older instructions page only.
 - **Current live wording of the Author Guidelines:** the page could not be opened directly (HTTP 403).
 
@@ -104,11 +109,11 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "Population and Development Review",
-  "verified": "2026-12-27",
+  "verified": "2026-12-28",
   "rules": {
     "review_mode": {"value": "double-blind", "source": "https://www.wiley.com/en-us/journal-finder/journal/padr", "note": "'double anonymized'; papers indicating authorship are not sent out for review"},
     "main_text_words_max": {"value": 10000, "soft": true, "source": "https://onlinelibrary.wiley.com/page/journal/17284457/homepage/forauthors.html", "note": "'typically 8,000-10,000 words' - a norm, not a cap; the page does not say what is counted"},
-    "abstract_words_max": {"value": 150, "soft": true, "source": "https://onlinelibrary.wiley.com/page/journal/17284457/homepage/guide.htm", "note": "from an older Wiley instructions page read via search rendering; the author guidelines state no limit"},
+    "abstract_words_max": {"value": 150, "soft": true, "source": "https://onlinelibrary.wiley.com/page/journal/17284457/homepage/guide.htm", "note": "from an older Wiley instructions page read via search rendering; the author guidelines state no limit (2026-12-28)"},
     "title_chars_max": {"value": 70, "soft": true, "source": "https://onlinelibrary.wiley.com/page/journal/17284457/homepage/guide.htm", "note": "including spaces; from an older Wiley instructions page read via search rendering; the author guidelines state no limit"},
     "separate_upload_statements": {"value": ["data_availability", "funding", "conflict_of_interest", "ethics_approval", "informed_consent"], "source": "https://onlinelibrary.wiley.com/page/journal/17284457/homepage/forauthors.html", "note": "on the separate title page, not in the anonymized manuscript; the guidelines word the last one 'patient consent statement' and also list permissions for reproduced material"},
     "conditional_statements": {"value": ["ai_use_disclosure"], "source": "https://onlinelibrary.wiley.com/page/journal/17284457/homepage/forauthors.html", "note": "if AI was used: Acknowledgments (drafting, editing, translation), Methods (research use) or figure captions (visuals); read via search rendering"},

@@ -19,7 +19,7 @@ optional. Use the current NCFR pages for live editor roster, portal, and timelin
 ## How JMF review works
 
 1. **Double-blind anonymous.** The manuscript must omit author names, affiliations, contact
-   information, and acknowledgements, and neutralize self-citations to work under review/forthcoming
+   information, and acknowledgements, and temporarily delete self-citations to work under review/forthcoming
    (see `jmf-submission`).
 2. **Editorial handling.** An editor (or designate) screens the manuscript and, if it proceeds,
    identifies reviewers — typically **three** specialists in the topic or method, who are given about

@@ -38,7 +38,7 @@ The **abstract** (150 words maximum) is the most-read paragraph: organizing ques
 
 ## The future-directions close (do not skip it)
 
-ARPsych reviews are expected to **end by pointing forward**: the open questions, the methodological needs, the contradictions awaiting resolution — ideally the *empty cells* of your framework (检索于 2026-06；以官网为准). This section is a large part of why the field reads the review; it is not a perfunctory wrap-up.
+End the review **by pointing forward**: the open questions, the methodological needs, the contradictions awaiting resolution — ideally the *empty cells* of your framework. Annual Reviews offers an optional **Future Issues** list for this, up to 8 items in complete sentences (检索于 2026-12-27；以官网为准). This section is a large part of why the field reads the review; it is not a perfunctory wrap-up.
 
 ## One voice for multi-author reviews
 

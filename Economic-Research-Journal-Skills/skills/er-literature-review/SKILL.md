@@ -25,9 +25,9 @@ description: Use when drafting or revising the literature-review section for an 
 
 ## 中英文献配比
 
-经验法则：
+经验法则（官方均未规定）：
 
-- 总引文 50–100 条
+- 总引文：实证类约 30 条、理论类约 50 条（与投稿清单一致）
 - 中文文献占比 **30%–50%**（不能 <20%）
 - **理论文献占比 ≥ 20%**（不是实证应用，是理论推导或综述）
 - 五年内文献占比 **≥ 40%**
@@ -83,7 +83,7 @@ description: Use when drafting or revising the literature-review section for an 
 - 综述完全围绕实证，无理论文献
 - 中文文献只引一两条凑数
 - 综述里出现 [27, 28, 29, 30, 31] 这种 5 个并列引用 —— 拆开按贡献分述
-- 自引超过 5 条
+- 自引超过 3 条
 
 ## 配套与范例
 

@@ -63,7 +63,7 @@ Nature Portfolio requires explicit statements — plan them here, not at submiss
 - [ ] Model results are explicitly anchored to observations
 - [ ] The headline number carries a stated, propagated uncertainty
 - [ ] Data availability names a repository + accession/DOI (community repo preferred)
-- [ ] Code availability is stated for custom analysis code
+- [ ] Code availability is stated if custom code is central to the findings
 - [ ] Methods are consistent with any Reporting Summary
 
 ## Anti-patterns

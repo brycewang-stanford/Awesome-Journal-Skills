@@ -12,7 +12,8 @@ author-anonymized** (AEA three-year RCT of author-anonymized review, launched fa
 2026); coeditors **Leah Boustan and Nicholas Ryan** completed their terms and
 **Richard Hornbeck and Namrata Kala** joined; the style guide's **no-asterisk** rule
 was found to contradict the pack's earlier "stars permitted" line; JEL codes are not
-stated as a requirement on the current pages (see UNVERIFIED). For editor
+stated as a requirement on the current pages. The same pages were **re-read 2026-12-27** with no
+further change (see "Settled on 2026-12-27"). For editor
 rosters, fees, and portal fields, use the facts below as the package baseline and
 check the live AEA pages during submission week.
 
@@ -109,7 +110,7 @@ check the live AEA pages during submission week.
 | Fact | Source |
 |------|--------|
 | Scope: empirical applied microeconomics; quarterly; print/online ISSN | journals/app |
-| Editor Raymond Fisman; coeditors Cabral/Hornbeck/Hull/Jaravel/Kala; Data Editor Lars Vilhuber (re-verified 2026-11-23) | journals/app/editors |
+| Editor Raymond Fisman; coeditors Cabral/Hornbeck/Hull/Jaravel/Kala; Data Editor Lars Vilhuber (re-verified 2026-12-27) | journals/app/editors |
 | Author-anonymized submission required (AEA RCT, fall 2026); editorial-policy page still describes single-blind review; editor/coeditor chain; return without review; second-coeditor consultation before first R&R | journals/app/submissions; news/rct-announcement; journals/app/editorial-policy |
 | Submission via ScholarOne; no concurrent review; Similarity Check; AI-use disclosure; RCT registration for field experiments | journals/app/submissions |
 | Submission fee: AEA members high-income USD 200, middle-income USD 100, low-income USD 0; nonmembers high-income USD 300, middle-income USD 200, low-income USD 0; 50 percent refund for papers rejected without review | journals/app/submissions |
@@ -122,15 +123,22 @@ check the live AEA pages during submission week.
 | Disclosure statements: funding, interested-party support of at least USD 10,000 over three years, relevant positions, IRB status, and statements supplied as PDFs | journals/policies/disclosure-policy |
 | DOI stem: `10.1257/app.` identifies AEJ: Applied articles among AEA journals | AEA article pages, including Voice at Work |
 
-## UNVERIFIED / 待核实
+## Settled on 2026-12-27
 
-- **JEL codes at submission.** The 2026-06-20 map listed JEL codes as expected at
-  submission; on 2026-11-23 none of the AEJ: Applied submissions, style-guide,
-  accepted-article, or editorial-policy pages mentions JEL codes. The skills now call
-  them customary rather than required; the ScholarOne form itself was not inspected.
-- **How long the anonymized-submission rule lasts.** The RCT is announced as three
-  years from fall 2026; whether the editorial-policy page's single-blind wording will
-  be updated was not stated as of 2026-11-23.
+The submissions, style-guide, accepted-article, editorial-policy, editors, data/code-policy, disclosure-policy
+and RCT-announcement pages were read directly on **2026-12-27**. Fees, length advice, masthead, Data Editor and
+house style are unchanged.
+
+- **JEL codes and keywords.** The [submissions](https://www.aeaweb.org/journals/app/submissions),
+  [style-guide](https://www.aeaweb.org/journals/app/style-guide),
+  [accepted-article](https://www.aeaweb.org/journals/app/accepted-article-guidelines) and
+  [editorial-policy](https://www.aeaweb.org/journals/app/editorial-policy) pages do not mention JEL codes or
+  keywords (read 2026-12-27). The skills call them customary. The ScholarOne form needs a login and was not
+  opened, so follow its fields.
+- **How long the anonymized-submission rule lasts.** The submissions page says the AEA "has launched a three-year
+  randomized controlled trial"; the [announcement](https://www.aeaweb.org/news/rct-announcement) expected a fall
+  2026 start. No end date and no rule for the period after the trial is stated. The editorial-policy page still
+  says "single-blind peer review" (read 2026-12-27). Recheck each cycle.
 
 ## Submission-week live checks
 
@@ -151,7 +159,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "American Economic Journal: Applied Economics",
-  "verified": "2026-11-23",
+  "verified": "2026-12-27",
   "rules": {
     "abstract_words_max": {
       "value": 100,
@@ -206,7 +214,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     },
     "jel_codes_required": {
       "value": null,
-      "note": "not stated on the official AEJ: Applied pages as of 2026-11-23"
+      "note": "not stated on the submissions, style-guide, accepted-article or editorial-policy pages, read 2026-12-27"
     },
     "separate_upload_statements": {
       "value": [

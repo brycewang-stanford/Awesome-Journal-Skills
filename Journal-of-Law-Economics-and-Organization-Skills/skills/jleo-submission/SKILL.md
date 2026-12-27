@@ -24,7 +24,7 @@ description: Use when running the final pre-submission preflight for a Journal o
 - **Alt text** for every figure, under its caption in the main file, preceded by "Alt text:".
 - **Data:** release is a condition of publication; tell the editor at submission if data are proprietary or confidential (see `jleo-replication-package`). Experimental papers include the original instructions as an appendix at submission.
 - **Disclosure:** funding sources are named (or stated as none) during submission; if the paper focuses on a court case, any author involvement in it is declared in a title-page footnote.
-- **Colour figures in print** cost USD 600 each (May 2023 archive); online colour is not mentioned. **Open-access charge:** 待核实 — on a separate OUP page that could not be read.
+- **Colour figures in print** cost USD 600 each (May 2023 archive); online colour is not mentioned. **Open access** is optional and carries a charge after acceptance unless your institution has a Read and Publish agreement; the amount is 待核实 (OUP's "Charges, licences, and self-archiving" page gives it through a lookup form and a spreadsheet that could not be opened on 2026-12-28; use the form there).
 
 ## Preflight checklist
 
@@ -81,7 +81,7 @@ it lists as *not checked* still needs the manual items below.
 
 ```text
 【Portal】Editorial Express upload ready (correct files/types)? [Y/N]
-【Format & front matter】title/abstract/keywords/JEL + house style? [Y/N]
+【Format & front matter】title/abstract (≤150 words)/JEL + footnotes and reference list? [Y/N]
 【Blinding】MS anonymized for double-anonymized review? [Y/N]
 【Exhibits】SEs/CIs reported, notes self-contained, appendix separate? [Y/N]
 【Data policy】replication package buildable + DAS drafted? [Y/N]

@@ -43,7 +43,7 @@ Guide and the FAccT skills for experiments, reproducibility, and artifact/docume
   (`../../skills/facct-experiments/SKILL.md`).
 - **The consent/ethics basis is documented and consistent with the release.** Human-subjects and
   community-facing work records consent, IRB or its considered absence, and re-harm avoidance,
-  feeding the Ethical Considerations and Adverse Impacts endmatter
+  feeding the Ethical Considerations (with adverse impacts) endmatter
   (`../../skills/facct-supplementary/SKILL.md`).
 - **This is not a badge task.** FAccT has no SIGSOFT-style Available/Functional/Reusable badging;
   the deliverable is documented, released, licensed material and a persistent archive at

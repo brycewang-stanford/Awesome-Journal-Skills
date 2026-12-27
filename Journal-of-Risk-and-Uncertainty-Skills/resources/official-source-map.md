@@ -38,7 +38,7 @@ Live pages on link.springer.com answered every request on 2026-12-27 with a Spri
 
 - The full guidelines text dates from October 2025; only the length limit, fee and contact address were seen in the current rendering. Re-open the live page before submitting.
 - Sibling boundary (Experimental Economics, Journal of Economic Behavior and Organization, Games and Economic Behavior, Management Science): inferred from journal scope and local repository taxonomy.
-- Exemplar articles must be verified in the official archive or DOI page before being cited as real examples.
+- Exemplar articles in `exemplars/library.md` were compared with the DOI records Springer deposits with Crossref (2026-12-28). Treat any new one the same way.
 
 ## Machine-readable submission rules
 

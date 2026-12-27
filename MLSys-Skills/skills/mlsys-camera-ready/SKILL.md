@@ -19,14 +19,15 @@ notifications are published as March 16 (dates page) or February 28 (archived ca
 | Milestone | 2026 anchor | Owner risk |
 |---|---|---|
 | Notification | January 25-26, 2026 | — |
-| Camera-ready deadline | 待核实 — appears in the decision email, not verified on a public page | Missing it silently drops the paper's polish window |
+| Camera-ready deadline | Not on any public 2026 or 2027 page (read 2026-12-27); take it from the decision email | Missing it silently drops the paper's polish window |
 | Artifact submission to AE site | March 8, 2026 | Same people who owe the camera-ready |
 | AE work and results | March 8 - April 8; results April 16, 2026 | Evaluators are anonymous, authors are not |
 | Conference | May 18-22, 2026, Bellevue | Speaker travel, visas |
 
-The camera-ready page allowance for accepted papers could not be verified from public
-pages (待核实): take limits, forms, and the exact due date from the decision email and the
-current author instructions, and treat any remembered number from prior cycles as stale.
+The official style kit (`mlsys2025style.zip`, still named by the 2027 call; read 2026-12-27) says
+final versions follow the submission format: at most **10 pages** excluding acknowledgements,
+references, and appendices, uploaded as a **single PDF including all appendices**. Take the due
+date and any change to these limits from the decision email.
 
 ## De-anonymization sweep (research track)
 
@@ -64,17 +65,20 @@ pdfinfo camera_ready.pdf | grep -iE 'author|title'
 
 ## Camera-ready package checklist
 
-- Final PDF built from the official style kit in its accepted-paper mode.
-- Source files if the instructions require them (待核实 per cycle).
+- Final PDF built from the official style kit in its accepted-paper mode
+  (`\usepackage[accepted]{mlsys2025}`).
+- Source files if the decision email asks for them; the call and style kit do not mention them.
 - Abstract and title in the conference system matching the PDF exactly — these feed the
   proceedings page and the schedule.
 - If the artifact earned at least one badge, the 2026 AE call required adding **the badges and
   the Artifact Appendix to the camera-ready paper**, with unnecessary or confidential
   information removed.
 - The AI Usage Disclosure section (mandatory at submission in 2027), updated for changes made
-  since; whether it stays in the published version is 待核实.
-- Whatever copyright or release form the decision email specifies (待核实; MLSys's own
-  proceedings model means this may be lighter than ACM/IEEE norms — read, don't assume).
+  since; the 2027 call does not say whether it stays in the published version, so ask the chairs.
+- Copyright: authors keep it and grant MLSys a non-exclusive, perpetual, royalty-free license to
+  copy, distribute, and publicly display the paper
+  ([MLSys copyright FAQ](https://mlsys.org/FAQ/Copyright), archive snapshot of 2026-01-14, read
+  2026-12-27). Complete whatever form the decision email links.
 
 ## Proceedings metadata and long-term findability
 
@@ -109,9 +113,9 @@ what you submit, so errors fossilize:
 - Verified: if the conference sells out, authors of accepted papers get a two-week window of
   access to reserved registration tickets (mlsys.org registration FAQ) — the window expires,
   so register inside it.
-- Whether at least one author must present in person, and any remote-presentation
-  fallback, could not be verified for 2026 or 2027 (待核实) — confirm from the decision email
-  before anyone declines travel.
+- The 2027 call and the registration FAQ do not state whether at least one author must present in
+  person or whether remote presentation is possible (read 2026-12-27) — confirm from the decision
+  email before anyone declines travel.
 - Prepare the talk/poster against the conference's published session format; MLSys mixes
   academic and industry audiences, so lead the talk with the measured bottleneck, not
   related work.

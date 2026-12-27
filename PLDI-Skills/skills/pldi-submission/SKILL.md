@@ -87,10 +87,10 @@ Associate Editor before the deadline.
    have on arXiv or under review elsewhere.
 6. Submit a day early. HotCRP deadlines are hard cutoffs.
 
-## What this cycle did not settle (待核实)
+## What this cycle did not settle (recheck each cycle)
 
 The call states no abstract length limit, and no PLDI 2028 date, limit, or policy was
-published on 2026-12-27 — read the live CFP rather than carrying the 2027 rules forward.
+published on 2026-12-28 — read the live CFP rather than carrying the 2027 rules forward.
 
 ## Automated preflight (run this first)
 

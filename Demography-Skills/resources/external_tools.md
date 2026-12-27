@@ -73,7 +73,7 @@ current access terms before use, and verify any Demography-specific policy in
 ## 4. Reproducibility & data deposit
 - Demography requires a **data availability statement** and encourages **reproducible code**; the
   journal **hosts no repository** — deposit in a FAIR repository (see `demog-data-and-reproducibility`)
-- Repositories: **ICPSR / openICPSR**, **Harvard Dataverse**, **Zenodo**, **OSF**; find one via
+- Repositories: **ICPSR / openICPSR**, **Harvard Dataverse**, **Zenodo**, **Dryad**; find one via
   **FAIRsharing.org** and **re3data.org**
 - Pin versions: `renv` (R), `requirements.txt` / `pip freeze` (Python), recorded `ssc`/`net` (Stata);
   set and report seeds for simulation/microsimulation; one master script regenerates every exhibit
@@ -106,7 +106,7 @@ current access terms before use, and verify any Demography-specific policy in
 ## 8. Cautions
 1. **Verify volatile specifics** (editor, exact caps, fee amounts/waivers, which volume is open this
    year, portal link, data-policy wording) on the official PAA/Duke pages — they change; unverified
-   items are marked 待核实.
+   items are marked 需复核 in the source map.
 2. **The $1,000 fee is not an open-access charge** — open access follows from the S2O threshold; do not
    describe it as an APC.
 3. **Match the method to the demographic question** — life tables, decomposition, event history, APC,

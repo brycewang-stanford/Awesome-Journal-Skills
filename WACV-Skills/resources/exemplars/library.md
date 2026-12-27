@@ -72,7 +72,8 @@ each, ask the self-check question before claiming your paper is "WACV-shaped."
 | Algorithms | Sajnani et al., "GeoDiffuser" | 2025 | Training-free diffusion editing via geometric attention |
 | Applications | Chodosh, Ramanan & Lucey, "Re-Evaluating LiDAR Scene Flow" | 2024 | Re-evaluation of a driving-perception benchmark |
 
-> Two first-party-verified papers spanning the two review lenses WACV actually uses. The
+> Two verified papers spanning two of the three 2027 tracks; the "lean" is this library's
+> reading, not a recorded track (a paper like the second could now fit Evaluations & Datasets). The
 > pair illustrates the routing question in `wacv-topic-selection`: the same skills that
 > reward a tight mechanism (GeoDiffuser) reward a corrected evaluation of a deployed task
 > (LiDAR scene flow) — you must know which lens you are asking for.

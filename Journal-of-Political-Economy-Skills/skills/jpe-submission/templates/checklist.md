@@ -5,7 +5,7 @@ journal's official page before relying on any limit below. This list captures th
 structure of a Journal of Political Economy submission via Editorial Manager.
 
 ## 1. Format
-- [ ] Manuscript is a single PDF, double-spaced
+- [ ] Manuscript file is a PDF (preferred) or Word/LaTeX; double-spacing is a safe default, not a stated JPE rule
 - [ ] Section order is logical: introduction → model/theory → data & setting → empirical strategy → results → mechanisms/robustness → (counterfactuals) → conclusion
 - [ ] Equations numbered; referenced in text as "equation (n)"
 - [ ] Tables are self-contained (sample, period, unit, DV definition, specification, clustering level in notes)
@@ -32,6 +32,7 @@ structure of a Journal of Political Economy submission via Editorial Manager.
 
 ## 5. Fee & policy
 - [ ] Submission fee confirmed on the official page ($250 nonsubscriber / $125 individual subscriber through December 31, 2026; $500 / $375 from January 1, 2027; waiver for 3+ JPE referee reports in the prior 12 months)
+- [ ] Companion target: JPE Micro / JPE Macro charge their own fee ($100 when last read; confirm before paying)
 - [ ] Payment method ready (decisions are not released until the fee is paid or waived; non-refundable)
 - [ ] Data and code availability policy reviewed (JPE data policy, DCAS; JPE Data Editor)
 - [ ] Replication package staged for the accepted-paper stage
@@ -45,10 +46,9 @@ structure of a Journal of Political Economy submission via Editorial Manager.
 
 ## 7. Portal metadata (Editorial Manager)
 - [ ] Title and abstract entered
-- [ ] JEL classification codes entered
-- [ ] Keywords entered
+- [ ] JEL codes and keywords ready if the portal asks (the instructions do not state them)
 - [ ] All co-authors and affiliations correct; corresponding author set
-- [ ] Suggested referees (and any opposed referees) prepared with brief justification
+- [ ] If the portal asks: suggested (and any opposed) referees with brief justification
 
 ## 8. Final pass
 - [ ] Cover letter drafted (one page: question, contribution, fit with JPE)

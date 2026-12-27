@@ -14,7 +14,7 @@ Official basis re-verified on **2026-12-27**: the ICDT 2027 call and dates on th
 the LIPIcs author instructions, all read directly. `databasetheory.org` did not serve its pages on
 that date, so its ICDT 2026 and 2027 calls were read from Wayback Machine snapshots of 2026-08-17.
 Both ICDT 2027 cycles are closed and no ICDT 2028 call was found; the full trail, including the
-sources last read on 2026-07-09 and everything still marked 待核实, is in [`resources/official-source-map.md`](resources/official-source-map.md).
+sources last read on 2026-07-09 and what the official pages do not state, is in [`resources/official-source-map.md`](resources/official-source-map.md).
 
 > Name-collision warning: the SID *International Conference on Display Technology* (`sidicdt.org`)
 > and IARIA's *International Conference on Digital Telecommunications* also abbreviate to "ICDT" and
@@ -70,7 +70,7 @@ and most of the mistakes made by authors arriving from PODS, from a systems venu
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Fifteen sources with URLs and access dates; verified 2026/2027 facts; the access-method note; the explicit 待核实 list; the machine-readable rules block. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Sixteen sources with URLs and access dates; verified 2026/2027 facts; the access-method note; the list of items the official pages do not state; the machine-readable rules block. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces plus cross-check sources, and author-side verification passes. |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Four archival-verified ICDT Test-of-Time papers across four contribution shapes, with self-check questions and sibling-venue guards. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional consistent-query-answering result's abstract and introduction rebuilt to the ICDT arc, before → after. |
@@ -138,7 +138,8 @@ ICDT-Skills/
 - ICDT 2027 is the **30th** edition, within **EDBT/ICDT 2027**, **Lille, France, 6-9 April 2027**
   (ICDT itself 6-8 April); PC chair **Stijn Vansummeren** (Hasselt University). **Two cycles:** papers **10 Mar 2026** (Cycle 1,
   notification 1 Jun 2026) and **10 Sep 2026** (Cycle 2, rebuttal 3-7 Nov, notification 1 Dec 2026),
-  AoE. **Both are closed**; the ICDT 2028 call is **待核实** as of 2026-12-27.
+  AoE. **Both are closed**; no ICDT 2028 call is published as of 2026-12-27 (recheck each
+  cycle).
 - Publication: **LIPIcs**, open access, **CC-BY 4.0**, DOI on DROPS, no author APC. Review:
   **anonymous** (regular track), **two cycles**, **no revision round**. Format: **`lipics-v2021`,
   15 pages excl. references**, marked appendix, no online appendices. Portal: **Microsoft CMT** for
@@ -154,7 +155,7 @@ distinguishable:
    review since 2024).
 2. **Reported facts** — read only via secondary renderings and labeled as such (e.g., the
    Test-of-Time Award history).
-3. **Unverifiable-at-check-time items** — explicitly marked 待核实 (e.g., the ICDT 2028
+3. **Items the official pages do not state** — said so with the date read (e.g., the ICDT 2028
    cycle, the camera-ready page limit and deadline, the length and form of a rebuttal).
 
 If any statement presents class 2 or 3 material in class 1 voice, treat it as a bug and fix it against

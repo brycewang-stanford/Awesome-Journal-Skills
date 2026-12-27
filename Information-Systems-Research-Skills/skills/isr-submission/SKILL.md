@@ -1,6 +1,6 @@
 ---
 name: isr-submission
-description: Use when running the final pre-submission preflight for an Information Systems Research (ISR) manuscript — INFORMS ScholarOne portal, double-anonymization, the 32/38-page cap and formatting, the mandatory ~500-word contribution statement, and the required editor/reviewer nominations in the cover letter. Checks readiness to submit; it does not handle the post-decision response (isr-rebuttal).
+description: Use when running the final pre-submission preflight for an Information Systems Research (ISR) manuscript — INFORMS ScholarOne portal, double-anonymization, the 32/38-page cap and formatting, the mandatory cover-letter contribution statement (fewer than 500 words), and the editor/reviewer nominations entered in ScholarOne. Checks readiness to submit; it does not handle the post-decision response (isr-rebuttal).
 ---
 
 # Pre-Submission Preflight (isr-submission)
@@ -8,7 +8,7 @@ description: Use when running the final pre-submission preflight for an Informat
 ## When to trigger
 
 - "We're submitting this week" — the last check before hitting submit
-- Unsure what the ISR cover letter must contain (contribution statement, nominations)
+- Unsure what the ISR cover letter must contain, or which nominations ScholarOne asks for
 - Need to confirm double-anonymization and INFORMS formatting are complete
 
 > Current ISR submission specs below were refreshed from official INFORMS pages on 2026-06-20. Re-verify on the official INFORMS ISR submission guidelines before submitting.
@@ -16,17 +16,17 @@ description: Use when running the final pre-submission preflight for an Informat
 ## Verified ISR/INFORMS specs (confirm current values)
 
 - **Length:** manuscripts **not more than 32 pages of text** and **no more than 38 pages including all material** (references, appendixes, tables, figures). Overflow goes to the **electronic companion** (published if accepted).
-- **Abstract:** **300 words maximum.**
+- **Abstract:** **300 words maximum**, with the **keywords** (chosen from the ScholarOne Step 2 list) beneath it.
 - **Formatting:** **double-spaced**; standard font **at least 11 points**; **one-inch margins** on all four sides. INFORMS **author-date** reference style.
 - **Submission portal:** INFORMS ScholarOne / Manuscript Central.
-- **Review:** **double-anonymized**; a Senior Editor manages review (Associate Editor solicits 2-3 reviewers); final decision by the Senior Editor after an EIC **fit** assessment.
-- **Fees:** the source-backed ISR fee is the optional post-acceptance INFORMS **Open Option** open access fee of **US$3,000**.
+- **Review:** **double-anonymized**; a Senior Editor manages review (Associate Editor solicits 2-3 reviewers); final decision by the Senior Editor.
+- **Fees:** the source-backed ISR fee is the optional post-acceptance INFORMS **Open Option** open access fee of **US$3,450** (submission guidelines via search-engine rendering, 2026-12-27; it was US$3,000 in 2025).
 
-## ISR-specific cover-letter requirements (do not skip)
+## ISR-specific cover-letter and ScholarOne requirements (do not skip)
 
-- [ ] **~500-word contribution statement** (required since **June 1, 2023**): the novel, rigorous, original contribution to IS; what the paper adds beyond existing literature; why it matters. Generic/missing statements are returned for revision and gate the EIC fit assessment.
-- [ ] **Editor/reviewer nominations**: nominate **2 Senior Editors**, **2 Associate Editors**, and **5 preferred reviewers including at least 2 ERB members**. Choose non-conflicted experts in the focal IS conversation.
-- [ ] Statement that the paper is not under review elsewhere; prior conference/working-paper versions disclosed.
+- [ ] **Contribution statement of fewer than 500 words** in the cover letter (required since **June 1, 2023**): (a) how the paper adds to the existing literature or can transform scholarship; (b) how it can influence practice, policy, or society. The editors weigh it during screening, and papers without one do not move forward.
+- [ ] **Editor/reviewer nominations**, entered in ScholarOne (Steps 1 and 4): nominate **2 Senior Editors**, **2 Associate Editors**, and **5 preferred reviewers including at least 2 ERB members**. Choose non-conflicted experts in the focal IS conversation.
+- [ ] Statement that the paper is not under review elsewhere; prior conference/working-paper versions disclosed; any earlier rejection by another journal disclosed with its main reasons and what you changed. A version already rejected by ISR cannot be resubmitted.
 
 ## Anonymization (double-anonymized)
 
@@ -75,14 +75,14 @@ it lists as *not checked* still needs the manual items below.
 ## Anti-patterns
 
 - Submitting with a boilerplate or missing **contribution statement**.
-- Omitting the **editor/reviewer nominations** the cover letter requires.
+- Omitting the **editor/reviewer nominations** ScholarOne requires.
 - Self-identifying language or acknowledgments left in the anonymized file.
 - Main text over 32 pages because proofs/items were not moved to the companion.
 
 ## Output format
 
 ```
-【Contribution statement】~500 words, ISR-specific? [...]
+【Contribution statement】under 500 words, ISR-specific? [...]
 【Nominations】SEs/AEs/ERB listed? [...]
 【Anonymization】pass/fix
 【Format vs INFORMS guide】pages/abstract/spacing/style: pass/fix

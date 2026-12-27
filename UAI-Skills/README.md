@@ -8,12 +8,12 @@ is genuinely the contribution, building inference-grade evidence, packaging the
 single-PDF submission, surviving OpenReview review and author response, and delivering
 the PMLR camera-ready plus poster and spotlight.
 
-Official basis checked on **2026-12-27** for the **UAI 2027** cycle: the Call for Papers,
+Official basis checked on **2026-12-28** for the **UAI 2027** cycle: the Call for Papers,
 submission instructions, important dates, conflict-of-interest page, code of conduct and
 LaTeX template on `auai.org`, all read directly, plus the PMLR volumes for UAI 2020–2026.
 Reviewer/AC instructions, camera-ready instructions and registration are not posted for
 2027 yet; the pack uses the UAI 2026 pages there and labels them. The
-full trail, including everything still marked 待核实, is in
+full trail, including the list of items not yet posted for 2027, is in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## What makes UAI different from its siblings
@@ -23,7 +23,8 @@ skills — and most of the mistakes made by authors arriving from other conferen
 
 - **One PDF carries everything reviewed.** The 8-page main part is followed by
   unlimited references and appendices *in the same file* (≤ 20 MB). There is no
-  separate supplement deadline; proofs are always on the reviewed record.
+  separate supplement deadline; proofs travel with the paper, but reviewers
+  primarily assess the main part, so sketch them there.
 - **The ZIP is optional reading.** A supplementary archive (≤ 50 MB, code/data) may
   accompany the PDF, but reviewers are explicitly not required to consult it — so
   nothing decision-critical may live only there.
@@ -62,7 +63,7 @@ skills — and most of the mistakes made by authors arriving from other conferen
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Sixteen source rows with URLs and access dates; verified 2027 facts; the explicit 待核实 list. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Sixteen source rows with URLs and access dates; verified 2027 facts; the list of items not yet posted for 2027. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces plus five author-side verification passes to run before upload. |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Five metadata-verified UAI papers (PMLR v161/v216/v244) across five topic × method lanes, with self-check questions and an anti-misattribution guide. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional causal-discovery abstract and introduction rebuilt to the four review criteria, before → after. |
@@ -149,7 +150,7 @@ them distinguishable:
    the source map (e.g., the 8-page main part, the February 26, 2027 deadline).
 2. **Reported facts** — found only in secondary sources and labeled as such (none
    currently).
-3. **Unverifiable-at-check-time items** — explicitly marked 待核实 and phrased as
+3. **Items not yet posted** — listed in the source map to recheck each cycle and phrased as
    questions to resolve, never as facts (e.g., the 2027 camera-ready page allowance).
 
 If you find any statement in the skills that presents class 2 or 3 material as
@@ -159,7 +160,7 @@ class 1, treat it as a bug and fix it against the live official pages.
 
 - Every date and cap above is a **2027-cycle snapshot**; reopen the current
   `auai.org/uai<year>/` pages before giving deadline-sensitive advice.
-- Items still unverified are marked 待核实 in the source map — notably the 2027 organizing
+- Items not posted for 2027 as of 2026-12-28 are listed in the source map — notably the organizing
   committee beyond Program Chairs Tom Claassen and Jiji Zhang, the reviewer instructions,
   the camera-ready page allowance, and registration fees. Do not state open items as facts.
 - UAI chairs rotate per edition and policy is re-set annually; treat editor-style

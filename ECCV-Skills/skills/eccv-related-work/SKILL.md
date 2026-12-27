@@ -6,9 +6,9 @@ description: Use when positioning an ECCV submission in the literature — cover
 # ECCV Related Work
 
 Use this when auditing novelty positioning for ECCV. The venue's cadence
-sets the task: since the previous ECCV, **two CVPRs and one ICCV** have
+sets the task: since the previous ECCV's paper deadline, **two CVPRs and one ICCV** have
 published — for a 2026 submission, that means CVPR 2024, ICCV 2025, and
-CVPR 2025 (plus early-2026 arXiv) all landed after ECCV 2024. A related-work
+CVPR 2025 (plus early-2026 arXiv) all landed after the ECCV 2024 submission deadline. A related-work
 section that stops at the last even year reads as two years stale.
 
 ## Coverage sweep, ordered by reviewer expectation

@@ -6,7 +6,8 @@
 > venue now continued as the **ACM SIGOPS Annual Technical Conference** — matching title, author
 > list, year, and venue string. Papers that could not be cleanly confirmed as ATC (as opposed to
 > OSDI, SOSP, NSDI, EuroSys, or FAST) were **omitted and documented below**. It is deliberately a
-> short, verified list (5 verified > 15 guessed).
+> short, verified list (4 verified > 15 guessed). All four rows were re-read on the usenix.org
+> presentation or session pages on 2026-12-28.
 >
 > **Sibling-confusion guard:** ATC is **not** OSDI, **not** SOSP, **not** NSDI, **not** EuroSys,
 > and **not** FAST. Many landmark systems papers were introduced at those venues instead; a famous
@@ -29,7 +30,7 @@ show up — the ATC bar (see
 [`../../skills/atc-writing-style/SKILL.md`](../../skills/atc-writing-style/SKILL.md),
 [`../../skills/atc-topic-selection/SKILL.md`](../../skills/atc-topic-selection/SKILL.md), and
 [`../../skills/atc-experiments/SKILL.md`](../../skills/atc-experiments/SKILL.md)). For each, ask the
-self-check question before claiming your paper is "ATC-shaped." Several rows are USENIX ATC **Best
+self-check question before claiming your paper is "ATC-shaped." Two rows are USENIX ATC **Best
 Paper** honorees, so they also model the ceiling at this venue.
 
 ---
@@ -63,9 +64,9 @@ Paper** honorees, so they also model the ceiling at this venue.
 
 ### Technique + implementation — storage / file systems
 
-- **Hu, Kim, Zhang, Kaminsky, Fried, Katz-Bassett, et al. — "TxFS: Leveraging File-System Crash
-  Consistency to Provide ACID Transactions," USENIX ATC 2018 (Best Paper).** Verified: USENIX ATC
-  '18 best-paper announcement (UT Austin news); ACM DL; dblp. Builds transactional semantics on top
+- **Hu, Zhu, Neal, Kwon, Cheng, Chidambaram & Witchel, "TxFS: Leveraging File-System Crash
+  Consistency to Provide ACID Transactions," USENIX ATC 2018 (Best Paper).** Verified: usenix.org
+  [`atc18` presentation page](https://www.usenix.org/conference/atc18/presentation/hu). Builds transactional semantics on top
   of a journaling file system's existing crash-consistency machinery.
   - **Why it is an exemplar:** it finds leverage in a mechanism the system **already has** (the
     journal) rather than bolting on a new subsystem, and validates the guarantee with a working
@@ -85,18 +86,6 @@ Paper** honorees, so they also model the ceiling at this venue.
   - **Self-check:** is your engineering contribution a *reusable mechanism* others could retarget or
     extend, not a single hand-built instance?
 
-### Automated method + tool — distributed-systems verification
-
-- **Yao, Tao, Gu, Nieh, Jana & Ryan — "DistAI: Data-Driven Automated Invariant Learning for
-  Distributed Protocols," USENIX ATC 2021 (Best Paper).** Verified: Columbia SSL best-paper
-  announcement; ACM DL; dblp. Learns candidate invariants from simulation data to help
-  automatically verify distributed protocols.
-  - **Why it is an exemplar:** it attacks a hard, practitioner-relevant problem (getting invariants
-    for distributed-protocol verification) with an **automated tool** evaluated on real protocols —
-    showing ATC's appetite for tooling that makes a painful task tractable.
-  - **Self-check:** does your tool automate something practitioners currently do by hand, and is it
-    evaluated on real targets with an honest account of where it fails?
-
 ---
 
 ## Contribution-shape ↔ exemplar (verified rows)
@@ -107,10 +96,9 @@ Paper** honorees, so they also model the ceiling at this venue.
 | Systems architecture | Niu et al., "NetKernel" | USENIX ATC 2020 | Networking |
 | Technique + implementation | "TxFS" (Best Paper) | USENIX ATC 2018 | Storage / FS |
 | Technique + tool | Spink, Wagstaff & Franke, "Retargetable DBT Hypervisor" (Best Paper) | USENIX ATC 2019 | Virtualization / DBT |
-| Automated method + tool | Yao et al., "DistAI" (Best Paper) | USENIX ATC 2021 | Distributed / verification |
 
-> Five verified papers across five contribution shapes and five systems areas — a snapshot of ATC's
-> breadth, from a whole guest OS to an invariant-learning tool. Three are Best Paper honorees.
+> Four verified papers across four contribution shapes — a snapshot of ATC's breadth, from a whole
+> guest OS to a retargetable DBT hypervisor. Two are Best Paper honorees.
 
 ---
 
@@ -122,6 +110,9 @@ exactly the sibling-venue confusions the header warns about:
 - **"Scaling Memcache at Facebook" (Nishtala et al.)** — verified to be **NSDI 2013**, *not* ATC,
   despite being a canonical practical-systems paper. A direct sibling-venue trap; listed only as a
   guardrail.
+- **"DistAI: Data-Driven Automated Invariant Learning for Distributed Protocols" (Yao et al.)** —
+  [**OSDI 2021**](https://www.usenix.org/conference/osdi21/presentation/yao) (Best Paper there), not
+  ATC; OSDI '21 and USENIX ATC '21 were co-located. Listed here as ATC until 2026-12-28.
 - **"The Google File System" (Ghemawat, Gobioff & Leung)** — **SOSP 2003**, not ATC. Omitted.
 - **"MapReduce: Simplified Data Processing on Large Clusters" (Dean & Ghemawat)** — **OSDI 2004**,
   not ATC. Omitted.

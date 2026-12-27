@@ -23,7 +23,7 @@ JFM prose is **precise about market mechanics and disciplined about claims**. Th
 
 ## Writing the intro and abstract
 
-**Abstract:** in ~4-6 sentences — (1) the market question, (2) the data/setting in microstructure terms, (3) the identifying variation, (4) the *result with a magnitude in market units*, (5) the mechanism it implies, (6) one sentence of contribution. Confirm the exact abstract word limit on the guide for authors (检索于 2026-06；以官网为准 — 待核实).
+**Abstract:** in ~4-6 sentences — (1) the market question, (2) the data/setting in microstructure terms, (3) the identifying variation, (4) the *result with a magnitude in market units*, (5) the mechanism it implies, (6) one sentence of contribution. The limit is **250 words** ([Guide for Authors](https://www.sciencedirect.com/journal/journal-of-financial-markets/publish/guide-for-authors), read 2026-12-27 via a search-engine rendering).
 
 **Intro (the funnel):** (1) the market phenomenon and why how-it-trades matters; (2) what we do and find, in one tight paragraph with the headline magnitude; (3) the identifying variation / measurement advance; (4) placement vs. the microstructure lineage (one paragraph, not a survey); (5) why JFM and not a broad-finance frame — the specialist depth. Keep the contribution sentence verbatim-consistent with the abstract and the title.
 
@@ -87,6 +87,6 @@ Write in the order that protects the contribution. First lock the **results sect
 【Institutions】venue/rules/order-types/tick exact? [Y/N]
 【Claim discipline】sized in bps/depth/impact, design-bounded? [Y/N]
 【Why JFM line】present in intro? [Y/N]
-【Source status】abstract limit / style verified or 待核实
+【Abstract】≤ 250 words? [Y/N]
 【Next skill】jfm-submission
 ```

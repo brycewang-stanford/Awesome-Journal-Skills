@@ -14,7 +14,7 @@ description: Use when building the theoretical engine for a Human Relations (HR)
 
 ## The HR standard: a substantive theoretical contribution drawing on social theory
 
-HR's gatekeeping criterion is **"a unique and substantive theoretical contribution"** to understanding work and organizations as social phenomena. Unlike a hypothesis-confirmation register, HR rewards theory that *engages social theory* — power, identity, institutions, practice, sensemaking, emotion, discourse, the labour process — and uses it to illuminate the relational dynamics of work. The deliverable is a change in how readers across organization studies, sociology, and psychology *understand* something, not a coefficient or a managerial recommendation.
+HR asks for **"a strong theoretical and/or empirical contribution"** "to the literature on work relationships and organizational work processes", and of conceptual papers "a substantive theoretical contribution". Unlike a hypothesis-confirmation register, HR rewards theory that *engages social theory* — power, identity, institutions, practice, sensemaking, emotion, discourse, the labour process — and uses it to illuminate the relational dynamics of work. The deliverable is a change in how readers across organization studies, sociology, and psychology *understand* something, not a coefficient or a managerial recommendation.
 
 ## Mechanism first, grounded in a social process
 

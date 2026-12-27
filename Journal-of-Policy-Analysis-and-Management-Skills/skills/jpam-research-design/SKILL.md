@@ -5,8 +5,7 @@ description: Use when defending the causal identification of a Journal of Policy
 
 # Research Design & Identification (jpam-research-design)
 
-Credible identification is JPAM's **core bar**. The journal evaluates the effects of real policies and
-programs, so the design must connect the theory of change (`jpam-theory-building`) to evidence a
+For a paper that claims a policy or program effect, treat credible identification as the **core bar**. The design must connect the theory of change (`jpam-theory-building`) to evidence a
 policymaker can trust. State the **estimand**, the **assumptions** that license a causal reading, and
 **how each is defended** — then rule out the single strongest rival explanation. Selection-on-
 observables alone rarely clears the bar.

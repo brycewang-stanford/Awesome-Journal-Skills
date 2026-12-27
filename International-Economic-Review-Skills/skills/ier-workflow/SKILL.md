@@ -9,7 +9,7 @@ description: Use when deciding which ier-* sub-skill to invoke next, or when seq
 
 This is the router. It tells you **which ier-* skill to use at the current stage** of a manuscript aimed at the *International Economic Review* (IER) — the broad, rigor-leaning general-interest journal founded in **1960** "to provide a forum for modern quantitative economics," owned by the **Economics Department of the University of Pennsylvania** together with the **Institute of Social and Economic Research (ISER), Osaka University**, and published with Wiley. "International" names the Penn–Osaka partnership (and the Klein Lectures it hosts), not a field restriction: IER covers **economic theory, econometrics, quantitative/structural macro, and applied micro**, with a pronounced **theory/structural tilt** and a premium on methodological rigor, generality, and a clean model-to-evidence link.
 
-Default assumption: unless the user says otherwise, treat the target as IER. Operational tells that you are at IER and not a sibling: submission runs through **Editorial Express** (editorialexpress.com/ier), not ScholarOne/Manuscript Central (检索于 2026-06；以官网为准); there is a **flat US$150 / ¥15,000 submission fee** and the paper is not reviewed until it is paid; the manuscript ceiling is **≤50 pages, double-spaced**; the journal adopted the **AER data availability policy effective Jan 1, 2022**. Editor names and exact figures are volatile — re-verify on the official Penn/Wiley pages (待核实).
+Default assumption: unless the user says otherwise, treat the target as IER. Operational tells that you are at IER and not a sibling: submission runs through **Editorial Express** (editorialexpress.com/ier), not ScholarOne/Manuscript Central (检索于 2026-06；以官网为准); there is a **flat US$150 / ¥15,000 submission fee** and the paper is not reviewed until it is paid; the manuscript ceiling is **≤50 pages, double-spaced**; the journal adopted the **AER data availability policy effective Jan 1, 2022**. These facts were re-verified on the Penn pages on 2026-12-27. Editor names and exact figures are volatile, so re-check them before submission.
 
 ## When to trigger
 
@@ -77,7 +77,7 @@ A user says: "My quantitative trade model fits the moments, but a referee says t
 - Treating IER as interchangeable with Econometrica/QE (Econometric Society, method-first, no flat fee) or with a fee-free top-5
 - Polishing prose before the model, identification, and evidence hierarchy are stable
 - Skipping `ier-replication-package` until acceptance — the AER policy and proof appendix are part of the contribution, not an afterthought
-- Submitting past the 50-page ceiling or before the $150 fee clears (the paper is not even reviewed)
+- Submitting past the 50-page ceiling, or leaving the $150 fee unpaid after submitting (the paper is not reviewed until it is received)
 
 ## Minimal decision snippet
 

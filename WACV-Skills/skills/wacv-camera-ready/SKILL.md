@@ -16,7 +16,7 @@ confirm the deadline, page allowance, and forms on the current Author Guidelines
 | Step | What changes | Watch for |
 |---|---|---|
 | De-anonymize | Add author names, affiliations, acknowledgements, funding | Do not also re-break a claim reviewers accepted |
-| Incorporate final edits | Fold in required revision changes, fix typos | The 2027 kit gives eight pages excluding references, and no page read grants an extra one (待核实 in the acceptance packet) |
+| Incorporate final edits | Fold in required revision changes, fix typos | The 2027 kit gives eight pages excluding references, and the author guidelines state no extra one (read 2026-12-28); follow the acceptance packet |
 | Add real links | Project page, code repo, dataset now permitted | These were banned at review — add them only now |
 | IEEE + CVF forms | IEEE copyright, PDF validation, metadata | A signed IEEE copyright release is required; no authors may be added or removed |
 | Registration | One in-person-rate author registration per paper ($550 per extra paper in 2027), even if you attend virtually | Unrecorded by November 17, 2026, the paper was left out of the proceedings |

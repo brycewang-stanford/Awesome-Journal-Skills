@@ -75,9 +75,9 @@ a qualitative paper; doctrinal precision for a legal paper — and then connect 
 ```text
 [Scope]   scan the last two FAccT programs (facctconference.org, ACM DL, dblp db/conf/fat) for
           your topic -> several recent papers = a reviewer pool exists; none = opening or mismatch
-[Focus areas] can you name a primary + secondary FAccT focus area (algorithm development; data &
-          algorithm evaluation; applications; human factors; privacy & security; law; policy;
-          critical/humanistic/social-scientific) that genuinely fit? -> if not, reconsider the venue
+[Focus areas] can you name a primary + secondary FAccT focus area (2027 list: evaluations and
+          evaluation practices; experiences and interactions; law and policy; normative foundations
+          and implications; power and practice; system development and deployment) that genuinely fit? -> if not, reconsider the venue
 [Audience] would a lawyer AND a computer scientist both find a contribution? -> that dual pull is
           the FAccT signature; a single-discipline pull points to a sibling venue
 ```

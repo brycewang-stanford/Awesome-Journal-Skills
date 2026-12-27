@@ -61,7 +61,7 @@ the self-check question before claiming your paper is "EDBT-shaped."
 
 ### System + language — data integration
 
-- **Koutrika et al., "HIL: A High-Level Scripting Language for Entity Integration," EDBT 2013**
+- **Hernández et al., "HIL: A High-Level Scripting Language for Entity Integration," EDBT 2013**
   (EDBT 2023 Test-of-Time Award). Verified: dblp / OpenProceedings; EDBT Test-of-Time announcement.
   A high-level language for expressing entity-integration logic.
   - **Why it is an exemplar:** it turns a messy, recurring data-integration task into a **declarative
@@ -100,7 +100,7 @@ the self-check question before claiming your paper is "EDBT-shaped."
 | --- | --- | --- | --- |
 | System + architecture | "Shore-MT: a scalable storage manager..." | EDBT 2009 | Multicore storage engine |
 | Distributed algorithm + evaluation | Zhang, Li & Jestes, "Parallel kNN joins in MapReduce" | EDBT 2012 | Parallel operator at scale |
-| System + language | Koutrika et al., "HIL" | EDBT 2013 | Integration language + runtime |
+| System + language | Hernández et al., "HIL" | EDBT 2013 | Integration language + runtime |
 | Applied systems experience | Grover & Carey, "Data Ingestion in AsterixDB" | EDBT 2015 | Ingestion in a real DBMS |
 | Technique | Aggarwal & Yu, "A Condensation Approach..." | EDBT 2004 | Privacy-preserving data mining |
 

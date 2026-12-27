@@ -47,7 +47,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
   - Review is double-blind, with an anonymized main file and a separate title page; the Editor-in-Chief screens before review.
   - Original Articles run about 10,000-12,000 words, excluding references, tables, figures, and appendices; the abstract is listed as unstructured, at most 200 words. The main-file checklist on the same page accepts a structured or an unstructured abstract, so confirm on the live page.
   - A Data Availability Statement and an IRB statement are required, plus a data transparency table if the dataset was used in a published study or is under review elsewhere. References follow APA.
-  - Submit through Wiley Research Exchange (authors.wiley.com/journal/HRM). The open-access charge was not verified.
+  - Submit through Wiley Research Exchange (authors.wiley.com/journal/HRM). Optional open access costs USD 4,360 on [Wiley's price list](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx) of 2026-12-23 (read 2026-12-28).
 - For the full workflow install `human-resource-management-skills`.
 - Re-check word/length limits, abstract format, anonymization for double-blind review, reference style (APA), and any implications-for-practice requirements.
 - Re-check current open-science, data-availability, and AI-use disclosure policies.

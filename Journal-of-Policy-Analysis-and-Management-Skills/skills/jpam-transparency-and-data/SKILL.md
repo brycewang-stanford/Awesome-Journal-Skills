@@ -23,7 +23,7 @@ common in policy work. Verify the current wording in the author guidelines befor
 ## What to prepare
 
 1. **Public deposit.** Place the replication materials in a recognized repository (e.g., the project's
-   ICPSR/openICPSR archive, Harvard Dataverse, OSF, or a journal-designated repository) with a
+   ICPSR/openICPSR archive, Harvard Dataverse, Zenodo, or a journal-designated repository) with a
    persistent identifier — not a personal website or transient cloud link. JPAM has its own Harvard
    Dataverse space (`dataverse.harvard.edu/dataverse/jpam`), but authors may use another public repository.
 2. **Reproduce every reported number.** A master script regenerates every table and figure from the

@@ -40,6 +40,7 @@ pages. See [`../../../resources/official-source-map.md`](../../../resources/offi
 - [ ] Fit with the journal's aims and the paper's novelty
 - [ ] **AI-use disclosure for every stage**: ideation, data identification, collection, management,
       analysis, writing
+- [ ] Material AI use also disclosed on the title page and in the manuscript (Sage AI policy)
 - [ ] All-in word count
 
 ## Account & portal

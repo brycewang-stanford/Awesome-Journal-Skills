@@ -16,7 +16,7 @@ description: Use when an IMF Economic Review (IMFER) R&R or decision letter arri
 
 ## How to read an IMFER decision letter
 
-IMFER R&Rs usually carry the **dual signature** of the pool: an academic referee pressing on identification and frontier novelty, and a reader pressing on **policy relevance and program realism**. Start from the **editor's letter** — it ranks the points and signals which are deal-breakers. The classic IMFER revision arc is: shore up the cross-country design, add the composition/common-shock checks the referees expect, and **sharpen (or appropriately bound) the policy implication** without overreaching. Treat the academic and policy concerns as two tracks that must both be closed.
+Plan for an IMFER R&R to carry a **dual signature** (this pack's working assumption, not a journal statement): an academic referee pressing on identification and frontier novelty, and a reader pressing on **policy relevance and program realism**. Start from the **editor's letter** — it ranks the points and signals which are deal-breakers. The classic IMFER revision arc is: shore up the cross-country design, add the composition/common-shock checks the referees expect, and **sharpen (or appropriately bound) the policy implication** without overreaching. Treat the academic and policy concerns as two tracks that must both be closed.
 
 | Referee ask | Response move |
 |-------------|---------------|

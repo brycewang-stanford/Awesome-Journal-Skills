@@ -34,7 +34,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Analytical rigor: method validation, detection limits, quality assurance, and appropriate blanks/controls are expected as a baseline, not a differentiator.
 - Statistical analysis and uncertainty quantification must be appropriate to the data; significant figures and error propagation should be defensible.
 - For treatment/engineering papers, performance must be benchmarked against relevant comparators under comparable conditions.
-- Data/code availability: ACS expects transparency; datasets should be deposited or made available; SI should contain sufficient methods for reproducibility.
+- Data/code availability: every published article must deposit its materials, data, and protocols in a public database; SI should contain sufficient methods for reproducibility.
 
 ## Structure & house style
 
@@ -56,7 +56,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
   - For the full workflow install `est-skills`.
 - Choose between a Research Article here and a Letter in ES&T Letters; in ES&T itself, "Letter to the Editor" is 500-word correspondence, not a research format.
 - Confirm Supporting Information organization and what must be included (full methods, QA/QC, raw data).
-- Check ACS data-sharing policy and deposit datasets where required.
+- Deposit data in a public database, which ES&T requires for all published articles (author guidelines above, re-read 2026-12-28); use a general repository if no specialist one fits.
 - Complete ACS authorship, funding, and competing-interest disclosure forms.
 - Note ACS AI-use policy for text and figures.
 - If the live official instructions conflict with this skill, the official instructions win.
@@ -67,7 +67,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - [ ] The contribution is framed as mechanistic understanding or engineering advance, not as "the first study to measure X in location Y."
 - [ ] Experimental conditions are justified as environmentally relevant, or scope conditions are explicitly delimited.
 - [ ] Analytical QA/QC, blanks, recoveries, and detection limits are reported or referenced to SI.
-- [ ] All data used for central conclusions are available (SI, repository, or data-availability statement).
+- [ ] All data used for central conclusions are deposited in a public repository, and the manuscript's data statement names it.
 - [ ] Article type and journal (ES&T Research Article vs. ES&T Letters) are confirmed and length is within current limits.
 
 ## Common desk-reject triggers

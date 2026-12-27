@@ -16,7 +16,7 @@ description: Use when sharpening the one-sentence theoretical contribution of an
 
 The single most important sentence in an OS paper is: *"We contribute to [conversation] by [the theoretical move], which shows that [the new understanding]."* The move must be something a reader **elsewhere can pick up and apply** — a new mechanism, a reconceptualized construct, a process model, a resolved tension, a boundary that wasn't seen. A finding is not a contribution; a finding *plus what it changes in how we theorize organizing* is.
 
-OS distinguishes sharply between **empirical contribution** ("we found this happens") and **theoretical contribution** ("this changes how the field should think"). OS desk-rejects papers whose contribution is only the former. Frame the move at the level of the theory, then use the evidence as warrant.
+OS distinguishes sharply between **empirical contribution** ("we found this happens") and **theoretical contribution** ("this changes how the field should think"). A paper whose contribution is only the former is a likely desk reject (this pack's judgement). Frame the move at the level of the theory, then use the evidence as warrant.
 
 ## Calibrating the *size* of the claim
 

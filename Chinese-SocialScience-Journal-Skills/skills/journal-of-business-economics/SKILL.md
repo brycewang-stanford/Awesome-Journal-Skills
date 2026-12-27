@@ -59,6 +59,7 @@ description: Use when targeting 《商业经济与管理》(Journal of Business 
 
 - 正式给出投稿格式/流程建议前，先读取 `../../resources/source-basis.md` 和 `../../resources/official-source-map.md`，从官方来源锚点开始核验，并在回答中说明核验日期。
 - 官方投稿指南：https://syjg.cbpt.cnki.net/portal/journal/portal/client/news/syjg_5d647b81-e375-4790-bc74-53b3b8425011 （页面日期 2025-03-11，2026-12-27 直接读取）；警惕假冒收费网站，不要沿用二手代投网站格式。
+- **仿冒站提醒**：[中央网信办举报中心 2023-12-14 的通报](https://www.cac.gov.cn/2023-12/14/c_1704215717357078.htm)把 `www.syjjygl.cn` 列入仿冒学术期刊网站名单，注明所列网站均已关停（2026-12-28 查阅）。投稿只走 https://syjg.cbpt.cnki.net/ 。
 - 截至该日已核实：
   - 双向匿名审稿；不以任何形式收取版面费及审稿费。
   - 1–2 万字、中英文摘要（≤300 字）与关键词（3–6 个）、顺序编码参考文献、2 个月时限。

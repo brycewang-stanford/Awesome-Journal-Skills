@@ -20,7 +20,7 @@ write in the current kit from day one.
 | Related work | 1.0 page | Numbered [n] citations pack tightly; group by idea, not by paper |
 | Method | 3.5–4.5 pages | Full-width architecture figures are cheap here — use one, not three |
 | Experiments | 4.5–5.5 pages | Tables span the full text width; design them wide and few |
-| Limitations + conclusion | 0.5–1.0 page | An honest limitations paragraph is expected |
+| Limitations + conclusion | 0.5–1.0 page | A limitations paragraph is encouraged by ECCV, not required |
 | Figures/tables total | counted inside the 14 | The submission limit *includes* them — every figure displaces prose |
 
 The inclusion of figures in the limit is the discipline lever: each figure

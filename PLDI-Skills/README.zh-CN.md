@@ -13,7 +13,7 @@ PLDI** 期刊文章形式出版，并在录用后的 artifact evaluation 中通�
 Call for Papers 及其 double-blind FAQ、PLDI 2027 的 artifact / 组委会 / HotCRP 页面、
 PLDI 2025/2026 papers track，以及 SIGPLAN Empirical Evaluation Guidelines。SIGPLAN 博客的
 "PLDI will join PACMPL" 公告与 ACM Digital Library 的 PACMPL 页面最近一次读取为
-2026-07-08（ACM DL 拒绝自动抓取）；完整的来源链与所有仍标注"待核实"的条目见
+2026-07-08（ACM DL 拒绝自动抓取）；完整的来源链与尚未公布的条目见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## PLDI 在结构上的特殊之处
@@ -49,7 +49,7 @@ venue 转来的作者最常犯的错误：
 Distinguished Paper（PLDI 2025 为 89 篇中的 6 篇）；2027 年会议的 APC 为 ACM/SIG 会员
 500 美元、非会员 750 美元，ACM Open 机构作者免付，减免据称很少；领导层逐届轮换（2027：
 General Chair Satish Chandra，Program Chair Zhendong Su）。核验日尚无 PLDI 2028 页面 ——
-其截稿日期属于"待核实"，不能默认为"2027 年 11 月"。
+其截稿日期尚未公布（2026-12-28 重查），不能默认为"2027 年 11 月"。
 
 ## 12 个 Skills
 
@@ -101,7 +101,7 @@ General Chair Satish Chandra，Program Chair Zhendong Su）。核验日尚无 PL
 ## Resources
 
 - [`resources/official-source-map.md`](resources/official-source-map.md)：
-  18 条带日期的官方来源、已核验事实清单与"待核实"登记表。
+  21 条带日期的官方来源、已核验事实清单与尚未公布事项清单。
 - [`resources/exemplars/library.md`](resources/exemplars/library.md)：从
   DART（2005）到带徽章的 PACMPL 时代论文（2023）共 5 篇经 venue 核验的
   范文，附常见误归属陷阱。

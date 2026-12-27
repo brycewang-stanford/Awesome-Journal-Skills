@@ -8,7 +8,9 @@ March 2026"), the editorial-board page (https://www.apa.org/pubs/journals/bul/ed
 the journal home page. APA's Incapsula bot wall returns an empty challenge page to direct
 `curl`/WebFetch, so these were **read via the r.jina.ai reader rendering** of the live URLs, and the
 pre-2026 guidelines were compared through the Internet Archive snapshot of the `?tab=4` page dated
-2025-11-28. Changes found on 2026-11-24 are listed under "Re-verification 2026-11-24" below.
+2025-11-28 (https://web.archive.org/web/20251128134926/https://www.apa.org/pubs/journals/bul?tab=4). On
+2026-12-28 the home page (Internet Archive, 2026-12-19) and the editorial board (2026-11-09) were read again
+and agree with the editor entries below; `/bul/submit` has no readable archive copy. Changes found on 2026-11-24 are listed under "Re-verification 2026-11-24" below.
 Re-verify volatile items (editor and
 editorial term, exact abstract/length rules, accepted review types, TOP level, fee/APC, policy
 wording) on the official page before relying on them — journal policies change.
@@ -47,7 +49,7 @@ wording) on the official page before relying on them — journal policies change
   - **Transparency / data:** reviews with quantitative analyses (e.g., meta-analyses) must **state
     whether data and study materials are available and where**; authors who submit quantitative
     analyses must **supply their databases, codebook, and relevant scripts**.
-  - No submission fee is stated in the guidelines.
+  - No submission fee is stated in that version (the current page says submission is free, below).
   - *(Note 2026-11-24: the bullets above describe the guidelines as read on 2026-06-02 and in the
     2025-11-28 archived `?tab=4` version; the current page is the `/bul/submit` entry below, which
     drops the abstract-limit section and the "must conform to PRISMA" sentence.)*
@@ -129,8 +131,9 @@ wording) on the official page before relying on them — journal policies change
   and scope of the review. Confirm any current page/word guidance on the live page. 需复核.
 - **Reference-count expectation:** Psychological Bulletin reviews are reference-heavy by nature; no
   fixed cap is asserted here. 需复核.
-- **Open-access APC amount:** submission is free (confirmed 2026-11-24); the APC for gold open access is
-  not stated on the guidelines page. 需复核.
+- *Resolved 2026-12-28:* the gold open-access APC is **USD 3,500** for all APA subscription-based journals,
+  per https://www.apa.org/pubs/journals/resources/open-access as archived 2026-11-30
+  (https://web.archive.org/web/20261130185335/https://www.apa.org/pubs/journals/resources/open-access).
 - **Precise current list of accepted review types and their definitions** (meta-review vs.
   meta-synthesis vs. qualitative review): confirm on the live guidelines page, since wording is
   periodically revised. 需复核.
@@ -154,7 +157,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     "file_format": {"value": "Word (.docx) preferred; LaTeX as a ZIP with an accompanying PDF", "source": "https://www.apa.org/pubs/journals/bul/submit"},
     "data_code_policy": {"value": "TOP Level 2 (effective February 1, 2022) for citation, data, code, materials, reporting standards and study/analysis-plan preregistration (replication Level 1); authors of quantitative analyses supply databases, codebook and scripts for review", "source": "https://www.apa.org/pubs/journals/bul/submit"},
     "submission_fee": {"value": "none (submitting a manuscript for peer review is free of charge)", "source": "https://www.apa.org/pubs/journals/bul/submit"},
-    "apc": {"value": null, "note": "an APC applies only to the gold open-access option; the amount is not stated on the official pages as of 2026-11-24"},
+    "apc": {"value": "USD 3,500, only if optional gold open access is chosen", "source": "https://www.apa.org/pubs/journals/resources/open-access", "note": "APA-wide page (all APA subscription-based journals) as archived 2026-11-30"},
     "llm_policy": {"value": "state in the Transparency and openness subsection whether generative AI was used; disclose use in the method section and cite it; AI cannot be an author", "source": "https://www.apa.org/pubs/journals/bul/submit"},
     "preprint_policy": {"value": "preprints are allowed; no concurrent submission", "source": "https://www.apa.org/pubs/journals/bul/submit"}
   }

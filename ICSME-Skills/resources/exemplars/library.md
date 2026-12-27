@@ -40,7 +40,7 @@ the self-check question before claiming your paper is "ICSME-shaped."
 
 ### Technique + tool — refactoring reconstruction from evolution
 
-- **Kim, Prete, Rachatasumrit & Sudan, "Template-Based Reconstruction of Complex Refactorings,"
+- **Prete, Rachatasumrit, Sudan & Kim, "Template-Based Reconstruction of Complex Refactorings,"
   ICSM 2010.** Verified: dblp / IEEE Xplore; **ICSME 2020 10-Year Retrospective Most Influential
   Paper**. Reconstructs complex, composite refactorings from two program versions using change
   templates.
@@ -101,7 +101,7 @@ the self-check question before claiming your paper is "ICSME-shaped."
 
 | Contribution shape | Verified ICSM/ICSME exemplar | Edition | Method |
 | --- | --- | --- | --- |
-| Technique + tool | Kim et al., "Template-Based Reconstruction of Complex Refactorings" | ICSM 2010 | Change-template analysis |
+| Technique + tool | Prete et al., "Template-Based Reconstruction of Complex Refactorings" | ICSM 2010 | Change-template analysis |
 | Empirical evolution study | McDonnell, Ray & Kim, "API Stability and Adoption ... Android" | ICSM 2013 | Repository mining |
 | Empirical / human factors | Nasehi et al., "What Makes a Good Code Example?" | ICSM 2012 | Qualitative study |
 | Empirical methodology | Bettenburg et al., "Duplicate Bug Reports ... Really?" | ICSM 2008 | Controlled empirical study |

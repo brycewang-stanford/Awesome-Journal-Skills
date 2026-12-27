@@ -12,20 +12,20 @@ description: Use when running the final pre-submission preflight for a Journal o
 - Verifying the manuscript matches current JM/AMA formatting requirements
 - Confirming double-anonymization and the Data Availability Statement are in place
 
-> Always live-check current limits, required files, and portal prompts on the official JM/SAGE/AMA submission pages before submitting. As of 2026-06-20 the verified key specs are below.
+> Always live-check current limits, required files, and portal prompts on the official JM/SAGE/AMA submission pages before submitting. The key specs below were re-verified on 2026-12-27.
 
 ## Verified JM/AMA specs (confirm current values)
 
 - **Submission portal**: ScholarOne / Manuscript Central (Sage Track) at **mc.manuscriptcentral.com/ama_jm**; **online submission only** (no mail/email).
 - **Length**: **50-page maximum**, properly formatted and **inclusive of** title, abstract, keywords, text, footnotes, references, tables, figures, and print appendices; **web appendices do not count**.
-- **Abstract**: **200 words** maximum, unstructured.
+- **Title**: no more than **25 words**. **Abstract**: **200 words** maximum, unstructured.
 - **Keywords**: **minimum 3** (AMA also allows up to 8 primary keywords).
 - **Formatting**: **12-point Times New Roman** (or 12-pt LaTeX font); double-spaced (tables/references may be single-spaced); **1-inch margins**; **no page numbers, line numbers, headers, or footers**. AMA Word/LaTeX templates are provided.
 - **Citations**: AMA author-date; full author names for up to three authors, "et al." for four or more.
 - **Statistics**: empirical papers must report **actual p-values, standard errors, and effect sizes**.
 - **Review**: **double-anonymized** — remove all author/institution identifiers; the handling Editor is the final decision authority.
 - **Integrity**: **iThenticate** plagiarism screening; conflict-of-interest disclosure.
-- **Transparency**: **Data Availability Statement** required; replication packet deposited to **JM Dataverse** at conditional acceptance; **preregistration encouraged** (anonymized links + attestation). Applies to conditionally accepted revisions of manuscripts submitted on/after 2023-01-01. Some conditionally accepted JM manuscripts may go through a Data Editor verification step.
+- **Transparency**: **Data Availability Statement** required; replication packet deposited to **JM Dataverse** at conditional acceptance; **preregistration encouraged** (anonymized links + attestation). If data are proprietary, sensitive, embargoed or costly to compile, propose an **alternative disclosure plan at initial submission**. Applies to conditionally accepted revisions of manuscripts submitted on/after 2023-01-01. Some conditionally accepted JM manuscripts may go through a Data Editor verification step.
 - **Fees**: SAGE states there are **no fees payable to submit or publish** in the subscription route; optional Sage Choice/Open Access may carry a fee, and OA fees do not cover separate page or color charges.
 - **Preprints / ORCID**: preprints are accepted; enter the preprint DOI at submission and avoid posting updated versions during review. Authors and coauthors are encouraged to link ORCID IDs before acceptance.
 
@@ -42,7 +42,7 @@ description: Use when running the final pre-submission preflight for a Journal o
 ### Format (verify against current AMA/JM guidelines)
 
 - [ ] **12-pt Times New Roman**, double-spaced; **1-inch margins**; **no page/line numbers, headers, or footers**
-- [ ] Abstract ≤ **200 words**; **≥3 keywords**
+- [ ] Title ≤ **25 words**; abstract ≤ **200 words**; **3–8 keywords**
 - [ ] AMA author-date citations (full names ≤3; et al. ≥4); reference list complete
 - [ ] Main document **≤ 50 pages** inclusive (text + refs + tables + figures + footnotes + print appendices); web appendices separate
 - [ ] Tables/figures report exact p-values, SEs, and effect sizes
@@ -50,9 +50,9 @@ description: Use when running the final pre-submission preflight for a Journal o
 ### Files for ScholarOne (Sage Track)
 
 - [ ] Anonymized main document (manuscript + tables + figures, or as the portal specifies)
-- [ ] Separate title page with all identifying information + **Data Availability Statement**
+- [ ] Separate title page with all identifying information + all five declarations (ethical considerations, consent to participate, conflicting interest, funding, **Data Availability Statement**); keep the heading with "Not applicable" where one does not apply
 - [ ] Cover letter to the editor (fit, substantive + managerial contribution, not under review elsewhere)
-- [ ] Web appendix file(s) for supplementary results (excluded from page count)
+- [ ] Web Appendix for supplementary results: at most one, a single anonymized PDF, exhibits labeled "Table W1" (excluded from page count)
 - [ ] Replication materials prepared for **JM Dataverse** deposit at conditional acceptance
 
 ### Declarations & ethics
@@ -74,7 +74,7 @@ description: Use when running the final pre-submission preflight for a Journal o
 ## ScholarOne (Sage Track) operation notes
 
 - Submit through ScholarOne at **mc.manuscriptcentral.com/ama_jm**; keep your account and ORCID current.
-- Select the article type and keywords so the manuscript routes to the appropriate Coeditor (Fischer / Haws / Scott / Slotegraaf) and reviewers.
+- Select the article type and keywords so the manuscript can reach a suitable Coeditor (Fischer / Haws / Scott / Slotegraaf) and reviewers (an inference; AMA publishes no routing chart).
 - Upload the anonymized file and the title page in the slots the system designates; preview the built PDF before final submission.
 
 ## Automated preflight (run this first)
@@ -122,4 +122,4 @@ it lists as *not checked* still needs the manual items below.
 ## Resources
 
 - [`../../resources/external_tools.md`](../../resources/external_tools.md) — marketing-research data and analysis software (NielsenIQ / Circana / Prolific / Qualtrics / Stata reghdfe / R lavaan / PROCESS)
-- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — official AMA/SAGE/JM URLs behind every verified fact (accessed 2026-06-20) and live-check items
+- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — official AMA/SAGE/JM URLs behind every verified fact (first accessed 2026-06-20, submission rules re-verified 2026-12-27) and live-check items

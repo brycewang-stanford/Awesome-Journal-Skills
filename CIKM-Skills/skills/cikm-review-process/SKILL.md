@@ -106,15 +106,17 @@ the input `cikm-workflow`'s fallback ring consumes.
 ## Scale realities
 
 CIKM is one of the largest venues in its family — its proceedings run to many
-hundreds of papers across tracks (exact counts per edition: check the ACM DL
-record; 2026 statistics 待核实) — which shapes review dynamics in ways small
+hundreds of papers across tracks (CIKM 2025: 2,890 submissions, 810 papers accepted in
+the five tracks, per the
+[chairs' report](https://cs.emory.edu/~jyang71/files/cikm2025report.pdf)) — which shapes review dynamics in ways small
 selective venues do not: reviewer load is high, so the first page carries even more of the
 verdict (`cikm-writing-style`); topical match between paper and reviewer is
 looser than at a single-community venue, which is why the abstract's
 lane-vocabulary steers bidding; and per-track sub-committees (applied, resource,
 demo) apply genuinely different rubrics rather than one program committee's
-taste. Acceptance statistics for the current cycle were not verifiable
-(待核实) — do not quote a rate to calibrate hopes; calibrate on whether each
+taste. The CIKM 2025 chairs report 27% for full, 31% for short, 29%
+for applied, 44% for resource and 39% for demo papers; the CIKM 2026 site and program
+book give no rates (read 2026-12-28). Do not calibrate hopes on a rate; calibrate on whether each
 lane's blocking question has an answer inside the PDF.
 
 ## Output format

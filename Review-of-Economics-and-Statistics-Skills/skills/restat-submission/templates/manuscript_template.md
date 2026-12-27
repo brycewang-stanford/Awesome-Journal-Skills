@@ -12,7 +12,7 @@ before upload.
 
 **Title**
 
-**Authors & affiliations**  ·  **JEL codes**  ·  **Keywords**
+**Authors & affiliations**  ·  **EconLit (JEL) classification number(s)**
 
 **Abstract** (≤100 words — state the question, the design, and the finding with a number)
 

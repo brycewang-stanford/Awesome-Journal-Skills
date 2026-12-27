@@ -17,8 +17,8 @@ call first; Research and Applied now differ on anonymity.
   **Blue Sky Track** (CCC-sponsored) is a separate visionary lane. Pick the track before
   formatting, because it decides whether the paper must hide author identity at all.
 - One paper, one track: do not submit the same work to Research and Applied at once.
-- If the contribution is a deployed system with measured real-world impact, the Applied
-  Track may fit better and its single-blind regime removes the anonymization burden — but
+- If the contribution is a deployed system, a novel application, a new dataset or benchmark, or
+  a comprehensive experimental analysis (the 2026 Applied scope), the Applied Track may fit better and its single-blind regime removes the anonymization burden — but
   confirm the current call's Applied scope before switching.
 
 ## The triple-blind sweep (Research Track)
@@ -72,8 +72,8 @@ separate appendix budget. Over-length papers are **rejected without review**.
 |---|---|---|---|
 | Over 10 pages (incl. refs + appendix) | Both | Rejected without review | No |
 | Identity leak in body, figure, metadata, or repo | Research | Triple-blind violation | No |
-| Modified IEEE template | Both | Desk-level / chair flag | No |
-| Same paper in Research and Applied | Both | Rejection of both | No |
+| Modified IEEE template | Both | Breaks the required format; no penalty is stated in the 2026 calls | No |
+| Same paper in Research and Applied | Both | Not allowed; no penalty is stated in the 2026 calls | No |
 | Repository link absent from PDF | Both | Not fatal, but unrepairable without rebuttal | No |
 | Wrong track for the contribution type | Both | Hostile review, mis-fit | Only before deadline |
 
@@ -86,8 +86,8 @@ separate appendix budget. Over-length papers are **rejected without review**.
    system names, metadata, repo account.
 4. Export a fresh anonymized repository with no git history and no institutional paths;
    cite it in the body.
-5. Register the abstract early in the week; upload the paper with hours, not minutes, of
-   AoE margin.
+5. Complete the reproducibility checklist early in the week; upload the paper with hours, not
+   minutes, of AoE margin.
 
 ## Vignette: a paper that lost a page to its own bibliography
 

@@ -43,8 +43,8 @@ internally.
   what strategy scholars should now believe differently (`smj-contribution-framing`).
 - **No strategy stakes.** Nothing ties the claim to competitive advantage or performance heterogeneity, so
   a reviewer can dismiss it as generic management — a core SMJ rejection trigger.
-- **Relies on significance, not an economically meaningful magnitude** — SMJ disapproves of treating a
-  significant coefficient as a contribution.
+- **Relies on significance, not an economically meaningful magnitude** — SMJ asks
+  authors to interpret effect sizes and does not accept papers that refer to significance cutoffs.
 - **Throat-clearing + over-signposted roadmap** doing the work the argument should do
   (`smj-writing-style`).
 
@@ -110,8 +110,8 @@ Mapped to the skill checklists:
   competitive advantage, and right-sized — it *bounds* rather than "overturns" RBV
   (`smj-contribution-framing` framing rules 1, 4, 5).
 - **Rests on an economically meaningful magnitude** (1.8 pp vs. ≈0), not a bare significance claim
-  (`smj-contribution-framing`; consistent with SMJ's stated disapproval of treating significance as a
-  contribution — verify the policy in `official-source-map.md`).
+  (`smj-contribution-framing`; consistent with SMJ's rule that authors interpret effect sizes, not
+  significance cutoffs — see `official-source-map.md`).
 - **Method demoted to a tool**, introduced only where the design is, never as the lead — avoids the shared
   "selling the estimator" anti-pattern (`smj-contribution-framing` + `smj-writing-style`).
 - **Contribution visible by page two**, argument-first sentences, proportionate hedging, and a managerial

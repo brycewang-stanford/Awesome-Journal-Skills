@@ -10,15 +10,15 @@ appendix-free pages, spending the two-week rebuttal/revision window on runs rath
 than rhetoric, and converting acceptance into a badged, artifact-backed entry in
 the ACM DL and IEEE Xplore.
 
-Official basis checked on **2026-07-08** and **re-verified 2026-11-24**: the MICRO
+Official basis checked on **2026-07-08** and **re-verified 2026-11-24 and 2026-12-27**: the MICRO
 2026 (59th edition) hub, Call for Papers, and submission guidelines at
 `microarch.org/micro59/`, the `micro2026.hotcrp.com` site, the inaugural Industry
 Track CFP, the MICRO 2026 artifact-evaluation, organizing-committee and registration
 pages, the SIGMICRO Test of Time and Hall of Fame pages, and ACM DL / IEEE Xplore /
 dblp proceedings records. On 2026-07-08 `microarch.org` returned 403 and pages were
-read through search-engine renderings; on 2026-11-24 they were read directly. MICRO
+read through search-engine renderings; since 2026-11-24 they are read directly. MICRO
 2026 has now met, and MICRO 2027 is not yet announced (no MICRO-60 page, dates or
-call on `microarch.org`). The full trail and every item still marked 待核实 live in
+call on `microarch.org`). The full trail and every point the official pages leave unstated live in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## Where the 2026 cycle stood (as of the first check date)
@@ -32,7 +32,7 @@ passed as of 2026-11-24). The live work this pack landed in the middle of:
 - **Rejected papers** have a quarterly fallback lattice: HPCA 2027 closes
   **July 24, 2026** (17 days after notification), ASPLOS 2027's second deadline is
   September 9, ISCA 2027 papers are due November 17, and MICRO 2027 returns to the
-  early-April slot (date 待核实).
+  early-April slot if it keeps its rhythm (not announced as of 2026-12-27).
 - **New projects** should be building their evaluation stack now — in this field
   the simulator, baselines, and sweep queue are the schedule; prose is cheap.
 
@@ -47,10 +47,10 @@ Verified for the 2026 cycle and taught throughout the skills:
   supplementary PDF tier; material either earns body space, moves to an anonymized
   artifact repository, or gets cut.
 - **Format enforcement is dual:** visual plus automated inspection, with rejection
-  possible even after the HotCRP checker passes. Minimum 9pt everywhere, page
+  possible even after the HotCRP checker passes. Minimum 9pt text (8pt references), page
   numbers required, template geometry untouchable.
 - **Every reference names every author** — "et al." in an entry is a format
-  violation, and the rule survives into the camera-ready.
+  violation at submission; keep full lists in the camera-ready too.
 - **A two-week combined rebuttal/revision window** (June 3–17 in 2026), long
   enough to run reviewer-requested experiments, with double-blind obligations and
   a professional-conduct rule that explicitly covers rebuttal language.
@@ -81,7 +81,7 @@ Verified for the 2026 cycle and taught throughout the skills:
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Ten sources with URLs and 2026-07-08 access dates, verified-fact list, fact-class rules, and the explicit 待核实 register. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Numbered sources with URLs and access dates, verified-fact list, fact-class rules, and the list of points the official pages do not state. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces, bibliographic authorities, sibling calendars, and five author-side verification passes. |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Five DOI-verified MICRO papers (1991–2014), three of them Test-of-Time validated, as contribution shapes — plus the checked misattribution traps. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional dead-block-reclamation abstract and introduction rebuilt through the four-beat argument, before → after. |
@@ -134,7 +134,7 @@ MICRO-Skills/
   `micro2026.hotcrp.com`; rebuttal/revision June 3–17; notification July 7;
   camera-ready September 11.
 - Format: ≤ 11 pages excluding references; **no appendix**; unlimited references
-  with all authors named; ≥ 9pt text; page numbers mandatory; MICRO template with
+  with all authors named; ≥ 9pt text (8pt references); page numbers mandatory; MICRO template with
   no space-squeezing; dual visual/automated inspection.
 - Review: double-blind end to end; artifact links anonymized or removed; no
   acknowledgments at submission; conduct rules cover rebuttals.
@@ -159,9 +159,9 @@ The pack keeps three classes of statement distinguishable:
 2. **Derived or secondary facts** — labeled in place (the 1968 lineage is
    arithmetic from the 59th ordinal; reviewer-rubric text is a community-norm
    composite, not a quoted form).
-3. **待核实 items** — phrased as questions to resolve, never as facts (rebuttal
-   mechanics, attendance rules, the exact camera-ready page arithmetic, any
-   AI-authorship policy, MICRO 2027 dates).
+3. **Points the official pages do not state** — phrased as "not stated", never as facts
+   (rebuttal mechanics, an in-person rule, an AI-use policy for authors, the
+   Industry Track review form, MICRO 2027 dates).
 
 A skill stating class-2 or class-3 material as class 1 is a bug; fix it against
 the live pages and update the source map.
@@ -172,9 +172,9 @@ the live pages and update the source map.
   tracks, and AE arrangements each edition — reopen `microarch.org/micro<NN>/`
   before advising on the next cycle, and note that 2026 introduced a track that
   did not exist in 2025.
-- The 待核实 register in the source map is the debt list: rebuttal mechanics
-  detail, camera-ready page arithmetic, attendance rules, Industry Track review
-  form, any AI-authorship policy, and MICRO 2027 dates.
+- The "not stated" and "recheck each cycle" lists in the source map are what to look up
+  first: rebuttal mechanics, attendance rules, Industry Track review form, any AI-use
+  policy, and MICRO 2027 dates.
 - Program leadership rotates per edition; nothing in this pack should be read as
   a standing editorial policy.
 - New exemplars enter only through the verification recipe at the bottom of

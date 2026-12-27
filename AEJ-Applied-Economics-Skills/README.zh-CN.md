@@ -6,11 +6,11 @@
 
 面向 **American Economic Journal: Applied Economics（AEJ: Applied）** 投稿的 12 个 agent skills。AEJ:
 Applied 是美国经济学会（AEA）旗下的季刊，聚焦**具有可信因果识别的实证应用微观经济学**（劳动、发展、健康、
-教育、公共、城市、环境、家庭金融）。本技能包以识别为驱动、实证优先：从期刊定位与干净的研究设计出发，经稳健性、
+教育、人口，以及实证公司金融、贸易与行为经济学）。本技能包以识别为驱动、实证优先：从期刊定位与干净的研究设计出发，经稳健性、
 图表、AEA 风格写作，进入其标志性的 **AEA 数据与代码可得性政策**——即由 AEA 数据编辑在**发表前**核验可复现性的
-openICPSR 复现包——再到单盲投稿与 R&R 回复。
+openICPSR 复现包——再到作者匿名投稿与 R&R 回复。
 
-**官方依据核验日期：2026-06-20**：AEA / AEJ: Applied 期刊页、编辑名单、编辑政策、审稿人指南、投稿页、体例页、披露政策与
+**官方依据核验日期：2026-06-20，2026-12-27 复核**：AEA / AEJ: Applied 期刊页、编辑名单、编辑政策、审稿人指南、投稿页、体例页、披露政策与
 AEA 数据与代码可得性政策。来源与投稿周 live-check 边界见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 

@@ -16,7 +16,7 @@ accept/reject. Every author must also sign up to review (FAccT 2027), so put tha
 FAccT is a conference with **no standing editor-in-chief**; leadership is the per-edition General
 Chairs and Program Chairs (FAccT 2027 Program Chairs per the CFP: Remi Denton, David Leslie, Aurelia
 Tamò-Larrieux, Isabel Valera — a blog byline lists a different four, 待核实; 2027 General Chairs not
-yet announced; checked 2026-11-24). Chairs rotate yearly; re-check the committees page rather than
+yet announced; checked 2026-12-28). Chairs rotate yearly; re-check the committees page rather than
 carrying a name forward. Since 1 January 2026 all ACM proceedings are **Open Access**, so budget for
 the ACM Open / APC question early rather than at camera-ready.
 
@@ -39,7 +39,7 @@ the ACM Open / APC question early rather than at camera-ready.
 - **Camera-ready:** FAccT 2027 date **TBD** on the CFP (FAccT 2026 used two: 24 April for round-1
   accepts and 11 May 2026 for Revise accepts).
 - **Present:** every accepted paper — archival or non-archival — is presented at the conference,
-  in person by default with a virtual option (FAccT 2027: Porto, Portugal, **June 21-24, 2027**).
+  in person by default with a virtual option (FAccT 2027: Hilton Porto Gaia, Vila Nova de Gaia, Portugal, **June 21-24, 2027**).
 
 ## Backward plan from the paper deadline
 
@@ -59,8 +59,8 @@ never to a previous cycle.
 
 ## The single-deadline calendar reality
 
-FAccT runs **one annual research deadline**. As of 2026-11-24 the FAccT 2027 paper deadline
-(3 November 2026) has passed and the cycle is in review; the next open target is **FAccT 2028**,
+FAccT runs **one annual research deadline**. As of 2026-12-28 the FAccT 2027 paper deadline
+(3 November 2026) has passed and the cycle is in its revision period; the next open target is **FAccT 2028**,
 whose call is not yet published — expect a similar autumn deadline, but do not plan on a date until
 it is posted. Two planning consequences:
 
@@ -76,8 +76,8 @@ it is posted. Two planning consequences:
 
 - **Missing the abstract-registration gate** — the single most common fatal error; without a
   registered abstract and focus areas there is no paper slot at all.
-- **Leaving endmatter statements to the final night** — a rushed Ethical Considerations or Adverse
-  Impacts statement reads as an afterthought to reviewers who take reflexivity seriously.
+- **Leaving endmatter statements to the final night** — a rushed Ethical Considerations statement
+  (it covers adverse impacts) reads as an afterthought to reviewers who take reflexivity seriously.
 - **Skipping the cross-discipline mock review** — forfeits the one chance to hear "a lawyer/social
   scientist will not accept this framing" from a friend instead of a reviewer.
 - **Treating a Revise as a guaranteed accept** — the re-review is real; budget the short revision

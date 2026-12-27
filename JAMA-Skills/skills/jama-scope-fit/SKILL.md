@@ -30,8 +30,9 @@ If you cannot answer (1) and (2) affirmatively, JAMA is probably the wrong home 
 | Randomized clinical trial                        | Original Investigation (with CONSORT)|
 | Prospective/retrospective cohort, case-control   | Original Investigation (with STROBE) |
 | Diagnostic-accuracy study                        | Original Investigation (with STARD)  |
-| Systematic review ± meta-analysis                | Review / Original Investigation (PRISMA) |
-| Health-policy analysis with clinical bearing     | Special Communication / Viewpoint    |
+| Systematic review with meta-analysis             | Original Investigation (PRISMA / MOOSE) |
+| Systematic review without meta-analysis          | Review (PRISMA; presubmission inquiry) |
+| Health-policy analysis with clinical bearing     | Special Communication (presubmission inquiry) / Viewpoint |
 | Short, focused dataset                            | Research Letter                      |
 | Synthesis without systematic methods              | Off-fit as Original Investigation    |
 
@@ -39,7 +40,7 @@ Match the article type to JAMA's current categories and word/format limits — v
 
 ## What the JAMA desk editor screens before review
 
-JAMA — the Journal of the American Medical Association, the AMA / JAMA Network flagship for a broad clinician readership — desk-rejects most submissions before external review. Triage turns on whether the finding plausibly changes clinical practice or policy, not whether it is correct. Common pre-review desk rejects: a single-center pilot pitched as practice-changing; a surrogate endpoint with no patient-relevant outcome; a retrospectively registered trial (registration must precede enrollment); a mechanism/biomarker paper that changes no decision; an underpowered "negative" trial framed as proof of no effect (absence of evidence is not evidence of absence).
+JAMA — the Journal of the American Medical Association, the AMA / JAMA Network flagship for a broad clinician readership — has an editor read every submission first, and papers of insufficient priority "are rejected promptly" without external review. Triage turns on whether the finding plausibly changes clinical practice or policy, not whether it is correct. Common pre-review desk rejects: a single-center pilot pitched as practice-changing; a surrogate endpoint with no patient-relevant outcome; a retrospectively registered trial (registration must precede enrollment); a mechanism/biomarker paper that changes no decision; an underpowered "negative" trial framed as proof of no effect (absence of evidence is not evidence of absence).
 
 ## Worked example: routing a vignette (illustrative)
 

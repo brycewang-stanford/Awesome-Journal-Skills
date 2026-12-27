@@ -15,7 +15,7 @@ Agent skill stack for manuscripts targeted at the **Journal of Applied Econometr
 
 This repository is opinionated. It is **not** a generic econometrics-writing toolbox. It is a **JAE-specific** stack built around the journal's defining trait: **reproducibility**. Every result you report should be regeneratable from the plain-text data and code you deposit in the famous **JAE Data Archive**.
 
-Official basis checked on 2026-06-01. See [`resources/official-source-map.md`](resources/official-source-map.md) for source URLs, access dates, and `待核实` items.
+Official basis re-verified 2026-11-24 (APC and replication-paper length: 2026-12-28). See [`resources/official-source-map.md`](resources/official-source-map.md) for source URLs, access dates, and how each page was read.
 
 ---
 
@@ -34,9 +34,9 @@ JAE imposes constraints that differ materially from a general-interest flagship 
 | References              | **Any consistent style** ("Free Format")                                 | No house citation style is enforced                               |
 | Review                  | **Single-blind**; Editor-in-Chief has final accept/reject                | Authors are not anonymized; reviewers are                         |
 | Submission cap          | **≤ 3 papers per author** under review at once                           | Stagger your pipeline                                             |
-| Special category        | Dedicated **Replication Article** track                                  | Replications (successful or not) are publishable here             |
+| Special category        | Dedicated **Replication Article** track                                  | Replications (successful or not) are publishable here; **12 pages** maximum |
 
-Generic "scientific writing" or "econ writing" packs do not address these constraints. Volatile specifics (editors, APC figures, exact wording) change — **verify them on the official journal page** (several Wiley pages are bot-blocked; this pack flags such facts as `待核实`).
+Generic "scientific writing" or "econ writing" packs do not address these constraints. Volatile specifics (editors, APC figures, exact wording) change — **verify them on the official journal page** (several Wiley pages are bot-blocked; the source map says which facts were read indirectly).
 
 ---
 
@@ -90,7 +90,7 @@ mkdir -p ~/.codex/skills && cp -R skills/jape-* ~/.codex/skills/
 - **100-word, citation-free summary**; up to six keywords.
 - **Citation-style agnostic** "Free Format" submission via **Editorial Express**.
 - **Single-blind** review with **Editor-in-Chief** final authority; **≤ 3 papers** per author under review at once.
-- A dedicated **Replication Article** category.
+- A dedicated **Replication Article** category (12 double-spaced pages maximum).
 
 Sources and accessed dates for every fact: [`resources/official-source-map.md`](resources/official-source-map.md).
 
@@ -99,7 +99,7 @@ Sources and accessed dates for every fact: [`resources/official-source-map.md`](
 ## Maintenance Notes
 
 - Reopen the live Wiley author instructions before giving submission-ready advice.
-- Keep source-map `待核实` items (the exact OA APC figure, the full co-editor roster) out of hard claims.
+- Re-check the OA APC figure and the co-editor roster on the live pages before quoting them.
 - Fees, editors, data policy, review model, and formatting rules can change — re-verify.
 
 ---

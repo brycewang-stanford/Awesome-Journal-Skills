@@ -18,7 +18,7 @@ description: Use when an IMF Economic Review (IMFER) manuscript's data and code 
 IMFER work leans on **international-macro data that is often partly restricted** — IMF surveillance data, central-bank confidential series, commercial flow data (EPFR), or program-specific files. The package must make everything **reproducible in principle even when some inputs cannot be shipped**: provide the build scripts, the exact source and vintage of each series, and clear instructions for obtaining the restricted inputs, so a replicator with access can rebuild the analysis dataset and regenerate every exhibit. The journal's data policy (检索于 2026-12-27；以官网为准) sets this order:
 
 - **At submission:** a data-availability statement, which may be one sentence ("Yes, I have data or code and will provide them prior to acceptance"; "I have data or code, but cannot provide them because they are proprietary"; or "No, there is no data or code associated with my research"), with a link if one exists. Notify the Editor if data are proprietary.
-- **After acceptance, before publication:** data, code and programs go into a trusted open repository; the preferred list is **Harvard Dataverse**, **Open ICPSR**, **Open Science Framework** and **Zenodo** (IMFER has no dedicated space on them). The article must cite and link the deposit, with data references in Chicago format.
+- **After acceptance, before publication:** data, code and programs go into a trusted open repository; the preferred list is **Harvard Dataverse**, **Open ICPSR**, **Open Science Framework** and **Zenodo** (IMFER has no dedicated space on them). For a new deposit choose one of the other three: OSF has taken no new projects since 2026-11-16, and existing ones become read-only after 2027-02-19 (https://www.cos.io/osf-changes, read 2026-12-28). The article must cite and link the deposit, with data references in Chicago format.
 - **Minimum content:** the dataset(s) and programs behind the final models, a description of how intermediate files produced the final data, and a **Readme in PDF** listing every file and explaining the replication.
 - **Proprietary data:** state in the Readme how others can obtain the data; the programs that create the final results are still required.
 
@@ -57,7 +57,7 @@ International-macro inputs are rarely all-public or all-secret; classify each on
 - [ ] Exhibit-to-script mapping table provided (every table/figure traceable to its code)
 - [ ] Seeds set and reported for simulation/bootstrap/estimation
 - [ ] Clean-environment rebuild verified; exhibits match the scripts
-- [ ] Readme is a PDF; deposit planned in Harvard Dataverse, Open ICPSR, OSF, Zenodo or another trusted open repository
+- [ ] Readme is a PDF; deposit planned in Harvard Dataverse, Open ICPSR, Zenodo or another trusted open repository
 
 ## Anti-patterns
 

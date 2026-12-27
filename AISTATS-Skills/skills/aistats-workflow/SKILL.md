@@ -45,7 +45,7 @@ page rather than carrying a name forward.
 | 3 | Full draft sitting in AISTATS two-column format |
 | 2 | Internal mock review by a statistics-minded reader |
 | 1 | Checklist pass, anonymity sweep, supplement assembly |
-| 0 | Abstract then full paper on OpenReview; supplement by its own cutoff |
+| 0 | Abstract then full paper with its supplement on OpenReview (one deadline in 2027) |
 
 These offsets are planning heuristics only — anchor every one of them to the current
 official timetable, never to a previous cycle's calendar.
@@ -58,8 +58,8 @@ official timetable, never to a previous cycle's calendar.
   is far tighter than a one-column working draft.
 - Skipping the mock review forfeits the only chance to hear "your experiments violate
   Assumption 2" from a friend instead of a reviewer.
-- Building the supplement after the paper deadline under time pressure is how anonymity
-  leaks ship.
+- Leaving the supplement to the last hours is how anonymity leaks ship; in 2027 it was due with
+  the full paper.
 
 ## Coordination notes
 

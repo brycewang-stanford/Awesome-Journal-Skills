@@ -24,7 +24,8 @@ as associate editor; (4) Registered Reports are a permanent submission type.
     acceptance"; excessive violations are returned. The live rendering did not surface this passage, and the
     Style Guide words it harder: "for initial submissions" research articles "may not exceed 35 pages" [S][A].
     Treat 35 as a real limit.
-  - **Format [S][A]:** double-spaced, 12-point, one-inch margins. Tables and figures in the text.
+  - **Format [S][A]:** double-spaced, 12-point, one-inch margins; footnotes and references
+    double-spaced too, while tables and figures "may be single-spaced" [A]. Tables and figures in the text.
   - **Online Appendix [S][A]:** separate file, no more than **25 pages**, not counted in the 35.
   - **Abstract:** single paragraph, **150 words** or less, no citations [S][A]. The title and abstract page of an
     accepted paper lists **4-5 keywords** [S][A] (the conditional-accepts page below repeats this).
@@ -110,7 +111,7 @@ as associate editor; (4) Registered Reports are a permanent submission type.
 - **Short Article limit:** official pages disagree (14 on the Instructions and Short Article pages, 10 on the
   Style Guide, reviewer, and conditional-accept pages). The pack uses 14 because the two submission-facing pages
   say so and the January 2026 report still said 10, which suggests a later change; JOP does not state when or
-  whether the limit changed. A paper of 10 pages or fewer satisfies every page; ask the editorial office
+  whether the limit changed; search renderings on 2026-12-28 still show both figures and no announcement. A paper of 10 pages or fewer satisfies every page; ask the editorial office
   before submitting anything between 10 and 14.
 - **Items marked [A] only**, especially the "general guidance" wording on page limits.
 - **Submission fee:** none is mentioned, but no page states outright that submission is free.

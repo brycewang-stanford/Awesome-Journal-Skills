@@ -7,8 +7,8 @@ description: Use when starting or navigating any Cognitive Psychology (Elsevier)
 
 The orchestrator for a Cognitive Psychology (Elsevier) submission. The journal's two defining features
 are that it rewards **longer, integrative, model-driven papers** — typically a **multi-experiment
-program tied to a formal/computational model** — and that it expects **data, model code, and analysis
-scripts** to be shareable. The router makes sure the contribution is theory-and-model-shaped from the
+program tied to a formal/computational model** — and that it encourages sharing **data, model code, and
+analysis scripts**. The router makes sure the contribution is theory-and-model-shaped from the
 start, then sends the user to the matching skill.
 
 ## When to trigger

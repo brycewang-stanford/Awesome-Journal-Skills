@@ -28,8 +28,8 @@ AAMAS 2028, which had no call as of 2026-12-27.
 - Paper deadline: upload the double-blind PDF and OpenReview fields.
 - Supplement deadline: upload the anonymized zip within the size cap (same deadline as the paper in
   2027).
-- Rebuttal window: respond to preliminary reviews with anonymous, evidence-anchored text; no new
-  results.
+- Rebuttal window: respond to preliminary reviews with anonymous, evidence-anchored text; avoid new
+  results (house advice; the 2027 pages state no such rule).
 - Decision: Proceedings, Findings, or reject (2027). Archive reviews, rebuttal, and the submitted
   version; in 2026 accepted papers' reviews became public.
 - Acceptance: prepare the IFAAMAS camera-ready, register, plan the in-person presentation, and

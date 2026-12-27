@@ -9,7 +9,7 @@ register, and assemble a reproducibility package.
 
 | Resource | Use it to... |
 | --- | --- |
-| [`official-source-map.md`](official-source-map.md) | Check every NAACL fact this pack relies on — the 2024 renaming, the skipped-year calendar, ARR mechanics, the NAACL 2025 timeline anchor — each with URL, access date, and an explicit 待核实 list for what could not be pinned. |
+| [`official-source-map.md`](official-source-map.md) | Check every NAACL fact this pack relies on — the 2024 renaming, the skipped-year calendar, ARR mechanics, the NAACL 2025 timeline anchor — each with URL, access date, and a dated list of what NAACL has not published yet. |
 | [`external_tools.md`](external_tools.md) | Open the live official surfaces (chapter site, edition sites, ARR, OpenReview, Anthology) and run the five author-side verification passes in order. |
 | [`exemplars/library.md`](exemplars/library.md) | Position against five Anthology-verified NAACL papers (2013-2022) across five topic × method lanes, with an omissions list guarding against the family's chronic venue misattributions. |
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | Watch a fictional code-switched-QA opening get rebuilt from unscoped to NAACL-register, move by move. |

@@ -1,6 +1,6 @@
 ---
 name: colt-submission
-description: Use when auditing a COLT (Conference on Learning Theory) submission for CMT readiness, the 12-page PMLR-format main body, single-PDF assembly with unlimited appendix, double-anonymous formatting, the AI usage section, the retroactive submission cap, the parallel-submission ban with its STOC 2027 exception, and the ordered final-week checks before the AoE deadline.
+description: Use when auditing a COLT (Conference on Learning Theory) submission for portal readiness (CMT in 2025-2026; 2027 not announced), the 12-page PMLR-format main body, single-PDF assembly with unlimited appendix, double-anonymous formatting, the AI usage section, the retroactive submission cap, the parallel-submission ban with its STOC 2027 exception, and the ordered final-week checks before the AoE deadline.
 ---
 
 # COLT Submission
@@ -53,7 +53,7 @@ Write it once the proofs are final, keep it anonymous, and cover what the call a
 
 AI statements do not count toward the 12 pages, and the call says acceptance decisions will
 not be based on the extent of LLM usage. It does not say whether a paper written without any
-LLM needs the section (待核实); a one-line "no LLM was used" statement costs nothing.
+LLM needs the section (read 2026-12-27); a one-line "no LLM was used" statement costs nothing.
 
 ## Counting papers against the cap
 
@@ -84,7 +84,7 @@ Treat the appendix as reviewable text, not as an attachment:
 
 The exact style file name changes with the year (the official COLT 2026 archive ships a
 `colt2026.cls` document class, not a package; on 2026-12-27 the COLT 2027 call lists its style files as "[coming soon]", so
-the 2027 class name is 待核实). Shape, not filename, is the stable part:
+the 2027 class name is not known yet). Shape, not filename, is the stable part:
 
 ```latex
 \documentclass[anon,12pt]{colt2026}   % 'anon' hides authors for review; the 2026 sample uses 'final' to show them
@@ -138,8 +138,8 @@ relying on the exception. STOC notifies on or before February 1, 2027.
 
 | Trigger | Severity | Window to repair |
 |---|---|---|
-| Body beyond 12 PMLR pages | Desk reject | Only before the deadline |
-| Author names or acknowledgements left in | Desk reject or chair flag | Only before the deadline |
+| Body beyond 12 PMLR pages | Treat as a desk-reject risk (the call states no penalty) | Only before the deadline |
+| Author names or acknowledgements left in | Treat as a desk-reject risk (the call states no penalty) | Only before the deadline |
 | More papers than the eventual cap, for any coauthor | Random removal without review | Only before the deadline |
 | Parallel-submission violation | Rejection at any stage, discoverable late | Withdraw the other venue now |
 | Main theorem provable only via a gap-ridden appendix | Review-stage rejection | Fix during the proof-verification pass |
@@ -177,7 +177,7 @@ relying on the exception. STOC notifies on or before February 1, 2027.
   by each year's program chairs. The COLT 2027 facts above are read from the live call, not permanent rules.
 - Whether COLT runs an Open Problems track in a given year, and its separate
   deadline and non-anonymous format, must be re-checked in the current CFP
-  (2026: due May 25, 4 pages, non-anonymous; 待核实 for COLT 2027).
+  (2026: due May 25, 4 pages, non-anonymous; none announced for COLT 2027 on 2026-12-27).
 
 ## Automated preflight (run this first)
 

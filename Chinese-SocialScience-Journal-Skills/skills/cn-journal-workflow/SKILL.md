@@ -32,7 +32,7 @@ description: Use when deciding which Chinese social-science/economics/management
 |---|---|---|
 | 中国经济理论贡献、完整实证生命周期 | `economic-research` 或完整 `er-workflow` | 见下面“综合经济”行 |
 | 国际范式、识别/结构模型最强 | `china-economic-quarterly` | `world-economic-papers`《世界经济文汇》（实为综合经济刊，重理论建模与计量） |
-| 综合经济：理论或规范实证 | `nankai-economic-studies`《南开经济研究》 / `economic-science`《经济科学》 / `economic-review-cn`《经济评论》 | `journal-of-finance-and-economics`《财经研究》（财政、金融、产业、企业实证）；`modern-economic-science`《当代经济科学》†（金融市场、公司金融、制度经济）；`china-economic-studies`《中国经济问题》†（增长、改革、两岸经济）；`economist-cn`《经济学家》（理论深度、中国式现代化） |
+| 综合经济：理论或规范实证 | `nankai-economic-studies`《南开经济研究》 / `economic-science`《经济科学》 / `economic-review-cn`《经济评论》 | `journal-of-finance-and-economics`《财经研究》（财政、金融、产业、企业实证）；`modern-economic-science`《当代经济科学》（金融市场、公司金融、制度经济）；`china-economic-studies`《中国经济问题》†（增长、改革、两岸经济）；`economist-cn`《经济学家》（理论深度、中国式现代化） |
 | 前沿综述、争鸣、重大问题理论评论 | `economic-perspectives`《经济学动态》 | — |
 | 政治经济学理论建构、制度分析 | `review-of-political-economy`《政治经济学评论》† | `journal-of-management`《管理学刊》（政治经济学视角的管理与发展问题） |
 | 体制改革、国企改革、营商环境、区域试点 | `reform`《改革》 / `reform-of-economic-system`《经济体制改革》 | `comparative-economic-and-social-systems`《经济社会体制比较》（体制与福利制度的比较分析）；`modern-economic-research`《现代经济探讨》（改革、产业、区域现实问题） |
@@ -89,7 +89,7 @@ description: Use when deciding which Chinese social-science/economics/management
 | 状态 | 期刊 skill |
 |---|---|
 | 投稿入口未确认 | `macroeconomics`（未找到公开投稿须知，先电话问编辑部）；`scientific-decision-making`（官网 404，主办与刊期也未确认） |
-| 现行投稿须知未读到 | `tax-research`、`scientific-management-research`（指南页建设中）；`journal-of-macro-quality-research`；`modern-financial-research`；`modern-economic-science`；`economic-aspects`（仅有 2021 年存档） |
+| 现行投稿须知未读到 | `tax-research`、`scientific-management-research`（指南页建设中）；`journal-of-macro-quality-research`；`modern-financial-research`；`economic-aspects`（仅有 2021 年存档） |
 | 近年更名 | `modern-financial-research`（2024 年前为《金融论坛》）；`frontiers-of-engineering-management-science-and-technology`（2022 年前为《预测》）；`governance-studies`（2018 年前为《中共浙江省委党校学报》） |
 | 较早更名，查旧文献时注意 | `accounting-and-economics-research`（原《上海立信会计学院学报》）；`studies-of-financial-economics`（2013 年前为《广东金融学院学报》） |
 | 投稿系统或方式已更换 | `tax-research`（2026-12-01 迁至知网，旧账号失效）；`journal-of-international-trade`（2026-08-18）；`world-economic-studies`（2026-09-01，网址不变）；`finance-and-economics`（2026-03-31，定位同年调整）；`securities-market-herald`（2026 年起不收邮件投稿）；`journal-of-public-management`（邮箱改为在线系统）；`accounting-and-economics-research` |

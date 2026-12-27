@@ -29,7 +29,7 @@
 ## 默认工作流
 
 ```text
-jru-workflow → jru-topic-selection → jru-literature-positioning → jru-identification → jru-theory-model → jru-robustness → jru-tables-figures → jru-writing-style → jru-replication-package → jru-referee-strategy → jru-submission → jru-rebuttal
+jru-workflow → jru-topic-selection → jru-literature-positioning → jru-theory-model → jru-identification → jru-robustness → jru-tables-figures → jru-writing-style → jru-replication-package → jru-referee-strategy → jru-submission → jru-rebuttal
 ```
 
 ## 技能列表

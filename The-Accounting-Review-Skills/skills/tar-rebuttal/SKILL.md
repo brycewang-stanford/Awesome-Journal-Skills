@@ -40,13 +40,13 @@ description: Use when drafting the revision and response letter after a The Acco
 - **"The contribution is incremental."** Sharpen what the accounting field learns and reconcile with
   the conflicting prior results; revise the contribution sentences, not just citations (see
   `tar-contribution-framing`, `tar-literature-positioning`).
-- **"Show the data are authentic / share the code."** Provide the data description and **processing
-  computer code** for public databases, the abstraction methodology plus code for abstracted data,
-  or sufficient detail / corroborating parties for private data — this is a TAR requirement, not a
-  courtesy.
+- **"Show the data are authentic / share the code."** Provide the data description and **all
+  computer code**, or, where code cannot legally be shared, the step-by-step description and the
+  reason — TAR requires this at conditional acceptance (from July 1, 2026) in any case.
 - **"Add a test / robustness."** An additional specification, partition, or (for behavioral work) a
   follow-up experiment that nails the mechanism is often decisive — but watch the 55-page budget;
-  heavy new material usually lives in an online appendix so the main body stays within limit.
+  revisions are held to it too, and TAR offers an online appendix only when the editor decides to, so
+  cut or summarize older material to make room.
 
 ## Tone and tactics
 
@@ -90,6 +90,6 @@ description: Use when drafting the revision and response letter after a The Acco
 【Data authenticity】code/description provided per data type? yes/no
 【Declined requests + justification】...
 【Reviewer conflicts resolved】...
-【Budget】revised main body ≤ 55 pages? overflow → online appendix
+【Budget】revised manuscript ≤ 55 pages incl. exhibits? online appendix only if the editor asks
 【Next step】resubmit via Editorial Manager; on next decision → tar-review-process
 ```

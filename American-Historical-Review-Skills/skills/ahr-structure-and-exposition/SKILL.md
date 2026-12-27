@@ -14,7 +14,7 @@ historical argument legible.
 
 - Outlining the article or reorganizing a draft that "wanders"
 - The narrative and the argument feel like two separate papers
-- Over the word target and unsure what to cut
+- Over the word limit and unsure what to cut
 - A reader said the structure is "hard to follow" or "front-loaded with background"
 
 ## Architecture of an AHR article
@@ -64,4 +64,4 @@ historical argument legible.
 ## Supplementary resources
 
 - [`../../resources/external_tools.md`](../../resources/external_tools.md) — drafting and outlining tools
-- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — AHR word target and text-to-notes guideline
+- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — AHR word limit and text-to-notes guideline

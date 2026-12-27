@@ -21,7 +21,7 @@ This repository is opinionated. It is **not** a generic social-science writing t
 **not** an APSR pack with the names swapped. It is an **AJPS-specific** stack built around the
 journal's signature feature: **mandatory third-party verification of replication materials before
 publication** — an independent verifier re-runs your deposited code and confirms it reproduces the
-**numerical results in the main text** before the article is published, with materials deposited to the
+**analytic results in the article and its supporting materials** before publication, with materials deposited to the
 **AJPS Dataverse** on the **Harvard Dataverse Network**.
 
 ---
@@ -40,10 +40,10 @@ AJPS's constraints differ from a discipline-wide review or a methods journal:
 | Abstract              | **<= 150 words**                                                              | Background, hypotheses, approach, findings, conclusions          |
 | Style                 | **APSA Style Manual** (rev. 2018/2023) **or** **Chicago 18th ed.**             | Pick one; full first + last names in references                  |
 | Supporting Information| **<= 25 pages** for original submissions, uploaded as "Appendix"               | Push robustness grids out of the main text                       |
-| **Verification**      | **Third-party, PRE-publication** re-run of your code vs. main-text numbers      | Engineer reproducibility from day one — it gates publication     |
+| **Verification**      | **Third-party, PRE-publication** re-run of your code vs. all reported results (text + SI) | Engineer reproducibility from day one — it gates publication     |
 
-**Official basis checked 2026-06-20:** AJPS manuscript, preparation, submission, accepted-article,
-verification, AI-policy, editorial-board, MPSA, and Dataverse pages. Live-check portal prompts, Wiley
+**Official basis re-verified 2026-11-24:** AJPS manuscript, preparation, submission, accepted-article,
+verification, AI-policy, and editorial-board pages (MPSA and Dataverse pages: 2026-06-20). Live-check portal prompts, Wiley
 license/open-access choices, and any later policy updates via
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
@@ -51,7 +51,7 @@ license/open-access choices, and any later policy updates via
 
 Many journals ask for a replication package; AJPS **independently re-runs it before publishing**. After
 acceptance, you deposit data and code to the **AJPS Dataverse**, and a verifier confirms the code
-reproduces the **numerical results in the main text**. The published article then carries a statement
+reproduces the **analytic results in the text and supporting materials**. The published article then carries a statement
 such as *"The Cornell Center for Social Sciences verified that the data and replication code submitted
 to the AJPS Dataverse replicates the numerical results reported in the main text of this article."*
 Qualitative and multi-method work follows the AJPS qualitative checklist and access-control/exemption

@@ -19,7 +19,8 @@ Now the paper carries identity — completely and correctly:
 - Restore acknowledgements: funders, grant numbers, and the operators/providers who granted
   vantage-point or data access.
 - Convert third-person references to your own prior work back to first person where appropriate.
-- Replace every anonymized dataset/tool link with the **permanent public** URL.
+- Replace every anonymized dataset/tool link with the **permanent public** URL, and put the artifact
+  links in the Open Science appendix section.
 - Restore vantage-point and testbed attributions that were anonymized for review.
 
 ## Permanentize the dataset and code
@@ -47,9 +48,9 @@ record:
 
 ## Satisfy the shepherd
 
-If your paper was assigned an availability shepherd, deliver before the deadline: the public
-artifact matching your declaration, the documented schema, and a working link. If your declaration
-was **partial** or **none**, ensure the stated justification is intact and, where possible, a
+The shepherd must approve the final version (IMC 2027: by 17 Mar for cycle 1, 12 Aug for cycle 2).
+Deliver before that date: the changes the PC asked for, the public artifact
+matching your declaration, the documented schema, and a working link. If your declaration was **partial** or **none**, ensure the stated justification is intact and, where possible, a
 privacy-safe derivative is released.
 
 ## Community Contribution Award readiness (if applicable)
@@ -61,12 +62,18 @@ eligibility.
 ## ACM production checks
 
 ```text
-[Template]   final acmart camera-ready format, correct rights/permissions block, DOI, page numbers
+[Template]   final acmart format (2026: \documentclass[sigconf,9pt]{acmart}, pages NOT numbered),
+             correct rights/permissions block, DOI
+[Upload]     PDF plus all source files on HotCRP, processed by ACM TAPS; shepherd approval posted there
 [Metadata]   title/authors/affiliations/ORCIDs/keywords/CCS concepts correct
 [References]  final bibliography clean; DOIs where available; the BBL matches
 [Figures]    vantage-point maps/plots legible in print and grayscale; captions self-contained
 [Reproduce]  the PDF's numbers match the released data + scripts (the shepherd may spot-check)
 ```
+
+The template and upload lines follow the
+[IMC 2026 camera-ready instructions](https://conferences.sigcomm.org/imc/2026/camera-ready-instructions/)
+(read 2026-12-27); no 2027 version is posted yet.
 
 ## Common camera-ready failures
 

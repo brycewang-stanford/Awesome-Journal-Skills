@@ -6,9 +6,10 @@ description: Use when building tables and figures for a Journal of Personality a
 # Tables & Figures — APA 7th (jpsp-tables-figures)
 
 JPSP exhibits do heavy lifting because the paper spans **many studies**: readers navigate the package
-through your tables and figures. JPSP asks authors to **embed tables and figures in the manuscript
-text**, and information in tables **does not count toward the word limit** — so well-built exhibits
-both communicate and free up words for the (capped) introduction and discussion.
+through your tables and figures. IRGP and PPID ask authors to **embed tables and figures in the
+manuscript text** (the guidelines give ASC no such instruction), and IRGP says information in tables
+**does not count toward the word limit** — so well-built exhibits both communicate and free up words
+for the (capped) introduction and discussion.
 
 ## When to trigger
 
@@ -27,8 +28,8 @@ both communicate and free up words for the (capped) introduction and discussion.
    measures use within-subject CIs; show distributions (e.g., raincloud) where they matter.
 4. **APA 7th formatting.** APA table structure (no vertical rules), figure captions and notes, proper
    statistical notation; SEM path diagrams labeled with standardized coefficients where used.
-5. **Embedded, not appended.** Place each exhibit near its first mention in the text per JPSP rule;
-   keep supplemental-only exhibits in the online supplement with a table of contents.
+5. **Embedded, not appended.** Place each exhibit near its first mention in the text (an IRGP and PPID
+   rule); keep supplemental-only exhibits in the online supplement, with a table of contents (IRGP rule).
 6. **Accessible.** Colorblind-safe palettes; legible in grayscale; vector output for print.
 
 ## Exhibit checklist
@@ -38,7 +39,7 @@ both communicate and free up words for the (capped) introduction and discussion.
 - [ ] Forest plot for the internal meta-analysis
 - [ ] Effect sizes with uncertainty shown, not stars alone
 - [ ] APA 7th table/figure formatting and notation
-- [ ] Tables/figures embedded in text; supplements have a table of contents
+- [ ] Tables/figures embedded in text (IRGP, PPID); supplements have a table of contents (IRGP)
 - [ ] Colorblind-safe and grayscale-legible
 
 ## Execution bridge (StatsPAI / Stata MCP)

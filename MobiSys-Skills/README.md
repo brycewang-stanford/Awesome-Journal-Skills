@@ -19,12 +19,12 @@ deadline clock, the MobiSys 2026 Call for Papers (history), and the SIGMOBILE Te
 award page. The original 2026-07-09 pass (MobiSys 2026 Artifact Evaluation and committee
 pages, the ACM Digital Library proceedings, dblp's `conf/mobisys` stream for exemplar
 verification) was read through search-engine renderings because `sigmobile.org` and
-`hotcrp.com` then returned **HTTP 403**. The full trail — including everything still marked
-待核实 — is in [`resources/official-source-map.md`](resources/official-source-map.md).
+`hotcrp.com` then returned **HTTP 403**. The full trail — including the items to recheck
+this cycle — is in [`resources/official-source-map.md`](resources/official-source-map.md).
 
-**Cycle status (2026-11-24):** the live edition is **MobiSys 2027** (the 25th edition,
-**June 21–25, 2027, Ho Chi Minh City, Vietnam**). Its gate is **open**: abstract registration
-**November 27, 2026** and paper submission **December 4, 2026** (both 23:59 AoE); early
+**Cycle status (2026-12-28):** the live edition is **MobiSys 2027** (the 25th edition,
+**June 21–25, 2027, Ho Chi Minh City, Vietnam**). Its gate is **closed**: abstract registration
+was due **November 27, 2026** and papers **December 4, 2026** (both 23:59 AoE); early
 rejection January 26, 2027; rebuttal February 8–12, 2027; final decisions March 6, 2027;
 camera-ready April 14, 2027. MobiSys 2026 (24th, Cambridge, UK, June 21–25, 2026) has met and
 is kept only as history.
@@ -94,7 +94,7 @@ conference:
 | [`mobisys-topic-selection`](skills/mobisys-topic-selection/SKILL.md) | Test whether the contribution is a mobile/embedded *system* MobiSys rewards, and route wireless-mechanism, sensor-network, distributed-systems, ubicomp, or early-idea misfits to MobiCom, SenSys, NSDI/OSDI, IMWUT, or HotMobile. |
 | [`mobisys-workflow`](skills/mobisys-workflow/SKILL.md) | Plan backward from the single December deadline through the two-round review, rebuttal, notification, artifact evaluation, camera-ready, and June presentation — with device-experiment lead time built in. |
 | [`mobisys-writing-style`](skills/mobisys-writing-style/SKILL.md) | Build the mobile-pain → system-design → on-device-evidence arc inside 12 double-column pages, with latency/energy distributions instead of superlatives. |
-| [`mobisys-related-work`](skills/mobisys-related-work/SKILL.md) | Cover the mobile-systems literature lanes — offload, on-device ML, mobile OS, sensing, energy — prove venues via dblp/ACM DL against the MobiCom/SenSys/OSDI traps, and self-cite blind-safely. |
+| [`mobisys-related-work`](skills/mobisys-related-work/SKILL.md) | Cover the mobile-systems literature lanes — offload, on-device ML, mobile OS, sensing, energy — prove venues via dblp/ACM DL against the MobiCom/SenSys/OSDI traps, and self-cite transparently under single-blind review. |
 | [`mobisys-experiments`](skills/mobisys-experiments/SKILL.md) | Design the real-device evaluation: energy instrumentation, latency and frame-rate tails, memory and thermal budgets, tuned system baselines, and deployment/user studies where a service is the claim. |
 | [`mobisys-reproducibility`](skills/mobisys-reproducibility/SKILL.md) | Keep device, OS, SoC, model-version, and power-instrument provenance so results survive a different phone, and decide early what data and firmware can legally ship. |
 | [`mobisys-supplementary`](skills/mobisys-supplementary/SKILL.md) | Place content across the 12-page body, references, optional appendices, demo video/media, and HotCRP fields — keeping the paper self-contained under reviewer discretion. |
@@ -108,7 +108,7 @@ conference:
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | The official MobiSys 2027 (and 2026 history) sources with URLs and access dates, the verified-fact list, the access-method note (sigmobile.org / hotcrp.com both 403'd direct fetches), and the explicit 待核实 register. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | The official MobiSys 2027 (and 2026 history) sources with URLs and access dates, the verified-fact list, the access-method note (sigmobile.org / hotcrp.com both 403'd direct fetches in July 2026, both readable since 2026-11-24), and the recheck list. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces (site, HotCRP, ACM DL, dblp, SIGMOBILE) plus the author-side verification passes to run each cycle. |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Five metadata-verified MobiSys papers (2009–2017) across mobile-systems classes — offload/energy, on-phone sensing, perception offload, on-device DNN serving, mobile-GPU inference — each with a self-check, plus a do-not-misattribute guard. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional on-device inference paper's first page rebuilt to lead with the mobile-system contribution and on-device evidence, before → after. |
@@ -181,7 +181,7 @@ MobiSys-Skills/
   and appendices outside the cap; **single-blind** on `mobisys27.hotcrp.com`.
 - Artifact evaluation: optional, after acceptance; the latest published call (MobiSys 2026)
   offers the three independent **ACM badges** (Available, Functional, Results Reproduced),
-  single-blind, script-first; the 2027 call is 待核实. Proceedings appear open access in the
+  single-blind, script-first; the 2027 page says "will be announced" (read 2026-12-28). Proceedings appear open access in the
   **ACM Digital Library**.
 - History: **MobiSys 2026** (24th) met in Cambridge, UK, June 21–25, 2026 (General Chairs Fahim
   Kawsar and Cecilia Mascolo; paper deadline December 5, 2025).
@@ -195,8 +195,9 @@ Three classes of statement are kept distinguishable throughout the pack:
    budget, single-blind review, the 500-word rebuttal).
 2. **Reported facts** — consistent secondary sources, labeled as such (e.g., Test-of-Time and
    Best-Paper selections via SIGMOBILE award pages and author institutions).
-3. **待核实 items** — explicitly marked and phrased as questions (e.g., the 2027 artifact
-   call, pitch-video requirements, registration fees).
+3. **Not-yet-published items** — listed in the source map to recheck (e.g., the 2027 artifact
+   call, pitch-video requirements, registration fees). An item no official source could confirm
+   is marked 待核实.
 
 A statement of class 2 or 3 presented as class 1 anywhere in the skills is a bug; fix it
 against the live pages.

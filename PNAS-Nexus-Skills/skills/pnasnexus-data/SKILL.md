@@ -33,7 +33,7 @@ So: **public-repository deposition upon publication is required**, raw images mu
 | Protein/macromolecular structures  | PDB; maps → EMDB                            |
 | Proteomics                         | PRIDE / ProteomeXchange                     |
 | Crystallographic data              | CCDC / CSD                                  |
-| Generic datasets                   | Dryad / Zenodo / Figshare / OSF            |
+| Generic datasets                   | Dryad / Zenodo / Figshare                  |
 | Code / scripts                     | GitHub/GitLab **+ archived** to Zenodo (DOI) |
 
 - Obtain **accession numbers / DOIs before/at publication**; cite them in the Data Availability Statement and Materials and Methods.

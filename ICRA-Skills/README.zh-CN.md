@@ -10,8 +10,7 @@ IEEE Xplore 的 camera-ready 落地。
 官方依据复核日期：**2026-12-27**。核验对象包括 ICRA 2027（首尔）的 call、注册与公告
 页面，ICRA 2026（维也纳）的 call 与 final submission 页面，以及 IEEE RAS 的政策、审稿
 与 RA-L 页面。`ieee-icra.org` 与 `ieee-ras.org` 有时拒绝脚本抓取，因此先通过 Wayback
-Machine 快照读取（快照日期见 source map），再与官方在线页面核对；PaperPlaza 为直接读取。完整证据链（含所有仍标注
-**待核实** 的条目）见
+Machine 快照读取（快照日期见 source map），再与官方在线页面核对；PaperPlaza 为直接读取。完整证据链（含每届需复查的条目）见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## ICRA 与相邻 venue 的关键差异
@@ -25,7 +24,7 @@ Machine 快照读取（快照日期见 source map），再与官方在线页面�
 - **没有 rebuttal。** 经典 ICRA 流程中，评审意见与 1 月的录用决定一起送达。反驳
   必须提前写进论文里，video attachment 事实上承担了"异步 rebuttal"的角色。
 - **视频是一等公民。** 最长 180 秒、最大 20 MB，只在固定窗口上传（其中第二个窗口
-  在论文截稿**之后**关闭）；审稿人往往先看视频再读正文，评审表单里有专门栏目。
+  在论文截稿**之后**关闭）；审稿人往往先看视频再读正文。
 - **页面预算紧、没有附录。** ICRA 2026 与 2027 在投稿和终稿阶段都是**含参考文献在内
   总共 8 页**。没有补充 PDF，一切承重内容必须在正文里。
 - **2026 年起 double-anonymous。** ICRA 2025 还是 single-blind；2026 与 2027 均为
@@ -59,7 +58,7 @@ Machine 快照读取（快照日期见 source map），再与官方在线页面�
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 一手来源（URL、访问日期与快照日期）、已核验的 ICRA 2027 事实、显式的待核实清单。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 一手来源（URL、访问日期与快照日期）、已核验的 ICRA 2027 事实、每届复查清单。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 官方在线入口，以及上传前的五道作者侧核查（页面几何、匿名、视频、证据、时区）。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 五篇经 DOI 核验的 ICRA 论文（2000-2018，五条主题带），附自检问题与"venue 张冠李戴"防误清单。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 虚构的打滑再抓取论文摘要 + 引言，从 demo 话术重建为 ICRA 论证弧线（before → after）。 |
@@ -127,7 +126,9 @@ ICRA-Skills/
 - 录用通知 2027-01-31；作者注册截止 2027-03-05；终稿 2027-03-06（RAS 审稿页面）；
   完成 eCF 版权转让后发表于 IEEE Xplore。
 - ICRA 2026（2026 年 6 月 1-5 日，维也纳）已结束，其终稿截止延至 2026-03-31。
-- 截至 2026-12-27，未找到 ICRA 2028 官方页面。
+- ICRA 2028：2028 年 5 月 15-19 日，巴西里约热内卢
+  （[RAS 会议地点表](https://www.ieee-ras.org/conferences-workshops/fully-sponsored/icra/icra-venues-and-archive/)，
+  2026-12-28 读取）。ICRA 2028 官网与 call 尚未发布。
 - RA-L 通道：全年投稿，6 页含参考文献（超页每页 175 美元、至多 2 页），首轮决定
   约 3 个月，录用后 270 天内转入 RAS 会议做报告（ICRA 2027 窗口：
   2026-03-01 至 12-31）。
@@ -138,9 +139,9 @@ ICRA-Skills/
 
 1. **已核验的 ICRA 2027 事实**——带日期/上限，可追溯到 source map 的编号来源
    （如总共 8 页、视频规格）。
-2. **二手转述事实**——仅见于聚合站或渲染快照，均已标注（如历史录用率）。
-3. **核验时不可得的条目**——标注 **待核实**，以问题而非结论的形式出现（如 ICRA
-   2028 的所有日期与规则、ICRA 2027 终稿日期是否延后）。
+2. **二手转述事实**——仅见于聚合站或渲染快照，均已标注（本包目前不引用录用率）。
+3. **尚未发布的条目**——列入 source map 的每届复查清单（如 ICRA 2028 的截稿日期与
+   规则、ICRA 2027 终稿日期是否延后）。官方来源无法确认的条目标注 **待核实**。
 
 若发现任何 skill 把第 2、3 类内容写成了第 1 类，请视为 bug，对照官方页面修正。
 

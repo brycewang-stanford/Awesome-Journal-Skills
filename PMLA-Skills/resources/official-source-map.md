@@ -102,14 +102,19 @@ the official page before relying on them — journal pages change.
 ## Not verified / live-check items
 
 - **Abstract or keywords for regular articles:** neither author page asks for them (100-word abstracts belong to
-  special-feature proposals). The ScholarOne form itself could not be read (it refuses automated reads), so it may
-  ask for more. 待核实.
-- **Introductory statement for translation/document proposals:** 2,500 words (MLA) or 1,000 words (Cambridge). 待核实.
+  special-feature proposals), re-read 2026-12-27. The ScholarOne form refuses automated reads, so check there whether
+  it asks for more.
+- **Introductory statement for translation/document proposals:** the two official pages disagree, both re-read
+  2026-12-27: "approximately 2,500 words" (MLA) and "approximately 1,000 words" (Cambridge). Ask
+  pmlasubmissions@mla.org which applies before writing it.
 - **2027 special-feature deadline:** only "15 October", without a year, is posted.
 - **Acceptance rate, desk-rejection rate, time to decision:** not stated (the twenty-percent figure is the share
   recommended to the board, not accepted).
 - **Gold open access:** the fees page says publishing carries no charges, and PMLA's open-access page sets out no
-  gold option or price. 待核实 with Cambridge if a funder requires gold open access.
+  gold option or price. Cambridge's 2027 APC price list, linked from
+  https://www.cambridge.org/core/open-research/gold-open-access-journals and searched in full on 2026-12-27, covers its
+  gold, hybrid and Research Open journals (about 420 titles) and does not include PMLA. So Cambridge publishes no gold
+  price for PMLA; ask Cambridge if a funder requires gold open access.
 
 ## Machine-readable submission rules
 
@@ -134,7 +139,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     "language": {"value": "any language; non-English manuscripts need a detailed English summary (generally 1,000-1,500 words); all non-English quotations translated", "source": "https://www.mla.org/Publications/Journals/PMLA/Submitting-Manuscripts-to-PMLA"},
     "portal": {"value": "ScholarOne (https://mc.manuscriptcentral.com/pmla); special-feature proposals by email", "source": "https://www.mla.org/Publications/Journals/PMLA/Submitting-Manuscripts-to-PMLA"},
     "submission_fee": {"value": "none: no fees or charges are associated with publishing in PMLA; MLA membership is required of every author", "source": "https://www.cambridge.org/core/journals/pmla/information/author-instructions/fees-and-pricing"},
-    "apc": {"value": "none: no fees or charges are associated with publishing in PMLA; green open access is available", "source": "https://www.cambridge.org/core/journals/pmla/information/author-instructions/fees-and-pricing", "note": "no gold open-access option or price is set out on PMLA's open-access page; ask Cambridge if a funder requires gold"}
+    "apc": {"value": "none: no fees or charges are associated with publishing in PMLA; green open access is available", "source": "https://www.cambridge.org/core/journals/pmla/information/author-instructions/fees-and-pricing", "note": "no gold open-access option or price is set out on PMLA's open-access page, and PMLA is not on Cambridge's 2027 APC price list (read 2026-12-27); ask Cambridge if a funder requires gold"}
   }
 }
 ```

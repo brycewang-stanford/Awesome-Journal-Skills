@@ -1,8 +1,8 @@
 # PODC Proof-and-Simulation Code Adapter
 
 This directory routes PODC authors to the repository-level shared tooling. It stays deliberately
-thin: PODC-specific *policy* (the proofs-centric review, lightweight double-blind, the 10-page
-merits budget, the no-artifact-track reality) lives in the skills and in
+thin: PODC-specific *policy* (the proofs-centric review, the non-anonymous 15-page submission, the
+no-artifact-track reality) lives in the skills and in
 [`../official-source-map.md`](../official-source-map.md); reusable *tooling* lives in the shared
 kits so packs do not carry diverging copies.
 
@@ -25,7 +25,7 @@ artifact-evaluation track** to submit it to; it lives in the arXiv full version 
   arXiv full version.
 - [`../../../shared-resources/submission-readiness/readiness-checklist.md`](../shared/submission-readiness/readiness-checklist.md)
   — generic pre-submission scaffolding; the PODC-specific readiness gate is the proof appendix and
-  the double-blind sweep, in [`../../skills/podc-submission/SKILL.md`](../../skills/podc-submission/SKILL.md).
+  the author-block and AI-disclosure check, in [`../../skills/podc-submission/SKILL.md`](../../skills/podc-submission/SKILL.md).
 
 ## Typical use for an optional PODC simulation bundle
 
@@ -48,8 +48,8 @@ python3 ../../../shared-resources/ml-conference-methods/code/check_repro_package
 - **A simulation is labeled optional and honest.** If included, it states the parameter ranges, the
   random seeds, and that it *illustrates* rather than *establishes* the result; it never stands in
   for a missing proof (`../../skills/podc-experiments/SKILL.md`).
-- **The double-blind sweep covers the bundle too.** A linked simulation repo, author page, or arXiv
-  version must not de-anonymize the submission during review
+- **The bundle can be named.** PODC 2027 submissions are not anonymous, so a simulation repo or arXiv
+  version may be linked; reopen the call if a later edition restores anonymity
   (`../../skills/podc-submission/SKILL.md`).
 
 This is not the ACM artifact-badge kit used by the software-engineering packs, and it is not the

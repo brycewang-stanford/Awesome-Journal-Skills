@@ -10,7 +10,7 @@ twelve months away, which is why experienced groups treat the ISCA calendar as a
 engineering schedule with the deadline as tape-out. This skill lays out that
 schedule using the published ISCA 2027 dates (read 2026-12-27). The 2027 gate has
 closed: papers under review now face the February window, and a new paper targets ISCA
-2028, for which no call or date was published (待核实).
+2028, for which no call or date is published (checked 2026-12-28).
 
 ## The verified skeleton, 2027 with 2026 alongside
 

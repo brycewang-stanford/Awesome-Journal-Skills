@@ -76,7 +76,7 @@ end-to-end once, hunting only for assembly damage:
 - [ ] ChemDraw schemes rasterized sharply; wedge/hash bonds still distinguishable
 - [ ] Bold compound numbers stayed bold in captions and tables
 - [ ] Cross-references resolve — no "Scheme ??", no SI pointer to a section that moved
-- [ ] TOC graphic sits in its slot, uncropped, text legible at printed size
+- [ ] TOC graphic sits on the last page of the manuscript file, uncropped, text legible at printed size
 - [ ] SI page numbering continuous; SI table of contents matches actual sections
 - [ ] CCDC numbers in text match the deposited CIF filenames one-to-one
 

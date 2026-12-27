@@ -2,8 +2,8 @@
 
 This directory routes UAI authors to the repository-level ML conference methods kit.
 It is deliberately thin: UAI-specific *policy* lives in the skills and in
-`../official-source-map.md`; reusable *tooling* lives in the shared kit so that twelve
-conference packs do not carry twelve diverging copies.
+`../official-source-map.md`; reusable *tooling* lives in the shared kit so that the
+conference packs do not carry diverging copies.
 
 ## Shared kit
 

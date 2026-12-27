@@ -1,6 +1,6 @@
 ---
 name: jibs-submission
-description: Use when running the final pre-submission preflight for a Journal of International Business Studies (JIBS) manuscript — the Springer Nature portal, double-blind anonymization, JIBS Style Guide formatting and the inclusive word limit, the DART Data Accessibility Statement and Code of Ethics, and required files. Checks readiness to submit; it does not handle the post-decision response (jibs-rebuttal).
+description: Use when running the final pre-submission preflight for a Journal of International Business Studies (JIBS) manuscript — the ScholarOne portal, double-blind anonymization, JIBS Style Guide formatting and the inclusive word limit, the DART Data Accessibility Statement and Code of Ethics, and required files. Checks readiness to submit; it does not handle the post-decision response (jibs-rebuttal).
 ---
 
 # Pre-Submission Preflight (jibs-submission)
@@ -17,12 +17,12 @@ description: Use when running the final pre-submission preflight for a Journal o
 ## Verified JIBS specs (confirm current values)
 
 - **Length:** Articles ~**10,000 words** for strong/broad contributions or ~**7,000 words** for narrower contributions; word count includes abstract, text, endnotes, and references, while tables, figures, and online supplemental appendices can follow. Research Notes should be **4,000-6,000 words including everything**. Manuscripts considerably longer than these guidelines are returned immediately without review.
-- **Abstract:** up to **200 words** (raised from the historical 100-word limit), on an anonymized Abstract Page with no reference citations.
+- **Abstract:** up to **200 words** (raised from an earlier 100-word limit), on an anonymized Abstract Page with no reference citations.
 - **Keywords:** **three to six**; the first three must come from the JIBS Keywords list, up to three more may be custom.
 - **Formatting:** **JIBS Style Guide** — **11-point Times New Roman, double-spaced**, one-inch margins, pages numbered from the Abstract Page; **APA reference style** (author-date in-text citations, alphabetized and separated by semicolons; "et al." for three or more authors).
 - **Submission portal:** JIBS ScholarOne site at **mc.manuscriptcentral.com/jibs**, reached from the Springer/AIB JIBS pages.
 - **Review:** **double-blind** (authors and reviewers mutually anonymous), preceded by an editorial desk-screen for fit and contribution.
-- **Integrity:** manuscripts are screened with **iThenticate/CrossCheck**; format-compliance checks run on the platform.
+- **Integrity:** manuscripts may be checked with **iThenticate/CrossCheck**; submissions must follow the JIBS Style Guide.
 - **Data transparency (DART):** the **JIBS Data Access and Research Transparency (DART)** policy applies; on acceptance, authors provide a **Data Accessibility Statement (DAS)**; data made available should be deposited in a reputable repository with a **DOI**.
 - **Ethics:** read the **JIBS Code of Ethics** before submitting; if you have published from the same dataset or have closely related projects, upload an **originality matrix** with the cover letter.
 - **AI use:** follow the **AIB Guidelines for the Use of Generative AI** — the submission system requires an **AI use disclosure with every submission** (a brief statement for proofreading; a substantive description of tool, timing and validation for analysis, coding, screening or translation); AI may not be used for idea generation, and hallucinated references or undisclosed AI use are grounds for rejection.
@@ -67,8 +67,8 @@ description: Use when running the final pre-submission preflight for a Journal o
 
 ## Portal operation notes
 
-- Submit via the Springer Nature system reached from the JIBS submission-guidelines page; keep your account and ORCID current.
-- Select the IB subfield/area (e.g., economics-finance-accounting, strategy, organization & management, marketing & operations, entrepreneurship, political economy, culture-conflict-cognition, HR/IR) so routing reaches an appropriate area editor.
+- Submit via ScholarOne (**mc.manuscriptcentral.com/jibs**), reached from the JIBS submission-guidelines page; keep your account and ORCID current.
+- Select the IB subfield/area (see the area-editor specialties on the editorial-board page) so routing reaches an appropriate area editor.
 - Preview the built PDF before final submission.
 
 ## Output format
@@ -76,7 +76,7 @@ description: Use when running the final pre-submission preflight for a Journal o
 ```
 【Anonymization】pass / fix: ...
 【Format vs. JIBS Style Guide】11-pt TNR, double-spaced, author-date; abstract ≤200 ...
-【Word budget (inclusive)】within ~10k/7k/<4k? ...
+【Word budget (inclusive)】within ~10k / ~7k, or 4k-6k all-in for a Research Note? ...
 【Cross-country evidence】coverage / invariance / CMV / endogeneity present ...
 【DART / DAS & Ethics】statement drafted; Code of Ethics read ...
 【Files】manuscript / title page / cover letter / appendix: ready? ...
@@ -117,4 +117,4 @@ it lists as *not checked* still needs the manual items below.
 ## Resources
 
 - [`../../resources/external_tools.md`](../../resources/external_tools.md) — cross-country data sources and analysis/measurement-equivalence software
-- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — official JIBS/AIB/Springer URLs behind every encoded current fact (refreshed 2026-06-20)
+- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — official JIBS/AIB/Springer URLs behind every encoded current fact (re-verified 2026-11-24)

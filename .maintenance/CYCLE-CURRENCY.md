@@ -19,10 +19,10 @@ The `edition` column is the newest year the source map states for its own venue,
 | ASE-Skills | ASE | 2027 | 10 | 2027 | no | — |
 | ATC-Skills | ATC | 2027 | 6 | 2027 | no | — |
 | CAV-Skills | CAV | 2027 | 7 | 2027 | no | — |
-| CHI-Skills | CHI | 2027 | 5 | 2027 | no | — |
 | CIKM-Skills | CIKM | 2027 | 11 | 2026 | no | — |
 | COLM-Skills | COLM | 2027 | — | 2026 | no | — |
 | COLT-Skills | COLT | 2027 | 6 | — | no | — |
+| CSCW-Skills | CSCW | 2027 | 10 | 2027 | no | — |
 | CVPR-Skills | CVPR | 2027 | 6 | 2027 | no | — |
 | CoNEXT-Skills | CoNEXT | 2027 | 12 | 2027 | no | — |
 | CoRL-Skills | CoRL | 2027 | — | 2026 | no | — |
@@ -38,7 +38,6 @@ The `edition` column is the newest year the source map states for its own venue,
 | ICML-Skills | ICML | 2027 | 8 | 2027 | no | — |
 | ICSME-Skills | ICSME | 2027 | 9 | — | no | — |
 | IJCAI-Skills | IJCAI | 2027 | 8 | 2027 | no | — |
-| IMC-Skills | IMC | 2027 | 10 | — | no | — |
 | IROS-Skills | IROS | 2027 | 9 | 2026 | no | — |
 | ISSTA-Skills | ISSTA | 2027 | 9 | 2027 | no | — |
 | KDD-Skills | KDD | 2027 | 8 | 2027 | no | — |
@@ -48,7 +47,6 @@ The `edition` column is the newest year the source map states for its own venue,
 | NAACL-Skills | NAACL | 2027 | 6 | 2027 | no | — |
 | OOPSLA-Skills | OOPSLA | 2027 | 10 | 2027 | no | — |
 | OSDI-Skills | OSDI | 2027 | 7 | 2027 | no | — |
-| PODC-Skills | PODC | 2027 | 6 | 2026 | no | — |
 | RSS-Skills | RSS | 2027 | 7 | 2027 | no | — |
 | RecSys-Skills | RecSys | 2027 | 8 | 2027 | no | — |
 | SIGCOMM-Skills | SIGCOMM | 2027 | 8 | 2027 | no | — |
@@ -61,7 +59,7 @@ The `edition` column is the newest year the source map states for its own venue,
 | AAAI-Skills | AAAI | 2028 | — | 2027 | no | — |
 | AAMAS-Skills | AAMAS | 2028 | — | 2027 | no | — |
 | ASPLOS-Skills | ASPLOS | 2028 | — | 2027 | no | — |
-| CSCW-Skills | CSCW | 2028 | — | 2027 | no | — |
+| CHI-Skills | CHI | 2028 | 5 | 2027 | no | — |
 | DAC-Skills | DAC | 2028 | — | 2027 | no | — |
 | EACL-Skills | EACL | 2028 | — | 2027 | no | — |
 | ECCV-Skills | ECCV | 2028 | — | 2026 | no | — |
@@ -73,17 +71,18 @@ The `edition` column is the newest year the source map states for its own venue,
 | ICASSP-Skills | ICASSP | 2028 | 5 | 2027 | no | — |
 | ICDE-Skills | ICDE | 2028 | — | 2027 | no | — |
 | ICDT-Skills | ICDT | 2028 | — | 2027 | no | — |
-| ICRA-Skills | ICRA | 2028 | 9 | 2027 | no | — |
 | ICSE-Skills | ICSE | 2028 | 5 | 2028 | no | — |
 | IEEE-SP-Skills | S&P | 2028 | — | 2027 | no | — |
+| IMC-Skills | IMC | 2028 | — | — | no | — |
 | INFOCOM-Skills | INFOCOM | 2028 | — | 2027 | no | — |
 | INTERSPEECH-Skills | INTERSPEECH | 2028 | 9 | 2027 | no | — |
 | ISCA-Skills | ISCA | 2028 | — | 2027 | no | — |
 | ITCS-Skills | ITCS | 2028 | — | 2027 | no | — |
 | MLSys-Skills | MLSys | 2028 | — | 2027 | no | — |
 | NDSS-Skills | NDSS | 2028 | — | 2027 | no | — |
-| NSDI-Skills | NSDI | 2028 | — | 2027 | no | — |
+| NSDI-Skills | NSDI | 2028 | 5 | 2027 | no | — |
 | PLDI-Skills | PLDI | 2028 | — | 2027 | no | — |
+| PODC-Skills | PODC | 2028 | — | 2027 | no | — |
 | PODS-Skills | PODS | 2028 | 6 | 2028 | no | — |
 | POPL-Skills | POPL | 2028 | — | 2027 | no | — |
 | PPoPP-Skills | PPoPP | 2028 | — | 2027 | no | — |
@@ -100,3 +99,4 @@ The `edition` column is the newest year the source map states for its own venue,
 | VLDB-Skills | VLDB | 2028 | 9 | 2027 | no | — |
 | WACV-Skills | WACV | 2028 | — | 2027 | no | — |
 | WSDM-Skills | WSDM | 2028 | 8 | 2027 | no | — |
+| ICRA-Skills | ICRA | 2030 | 5 | 2027 | no | — |

@@ -45,10 +45,11 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Official author guidelines: https://res.org.uk/journals/the-econometrics-journal/submissions/ (Royal Economic Society; this page and the RES review, replication, disclosure, and fee pages were read 2026-12-27).
 - Verified essentials, as of that date:
   - Normally at most 20 pages including the printed appendix; summary (abstract) at most 150 words; PDF typeset in the EctJ LaTeX template, submitted through Editorial Express. Non-conforming submissions are routinely rejected.
-  - Acknowledge funding on the manuscript. Send a cover letter only to disclose interests or editor conflicts, request an exemption, or ask for prior referee reports to be used.
+  - Acknowledge funding on the manuscript. The journal wants a cover letter only to disclose interests or editor conflicts, request an exemption, or ask for prior referee reports to be used (AI use, below, is OUP's addition).
   - A replication package is encouraged at first submission and required for acceptance; request data exemptions at first submission.
   - Fee: GBP 75 plus 20% VAT per new submission, with no RES-member discount; resubmissions are free.
-- Not stated on the RES pages read: whether review is single- or double-blind, any JEL or keyword requirement, and any AI-use rule. Check these in the portal.
+  - AI use: the journal states no rule of its own, but [OUP's policy for its journals](https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors) (read 2026-12-28) asks authors to disclose generative-AI use at initial submission in both the cover letter and the Acknowledgements; spelling or grammar correction and reference formatting are exempt.
+- Not stated on the RES pages or in the OUP instructions (read 2026-12-28): whether review is single- or double-blind, and any JEL or keyword requirement. Check these in the portal.
 - For the full workflow install `ectj-skills`.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -81,6 +82,6 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <does the method contribution and its theory clear this venue's bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <submission system / 20-page limit / LaTeX template / fee / data-code / supplement>
+[Official items to re-check] <submission system / 20-page limit / LaTeX template / fee / AI disclosure / data-code / supplement>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

@@ -48,9 +48,10 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
   - 50-page limit including references, notes, tables, figures, and print appendices; title up to 15 words and abstract up to 250 words, both entered in portal fields. No online supplement is allowed at first submission.
   - Quantitative papers report standard errors and precise p values, not significance stars; any data overlap goes in an anonymized data transparency table; AI use is disclosed in the Methods section.
   - Studies using online data collection or digital recruitment describe their protections against bots and inattentive respondents under the heading "Data Integrity Safeguards", in both the cover letter and the Methods section (search rendering of the instructions page, 2026-12-27).
-  - Submission fee: none is mentioned on the pages read, but this was not confirmed.
+  - Review Issue papers start from a proposal (2026 window: June 1-30); standalone meta-analyses go in as full research papers at any time ([editors' call](https://omt.aom.org/discussion/journal-of-management-call-for-proposals), read 2026-12-28).
+  - Submission fee: the author instructions mention none (read 2026-12-28), but this was not confirmed.
 - For the full workflow install `journal-of-management-skills`.
-- Re-check the page, title, and abstract limits, anonymization, the JOM Style Guide reference format, and any article-type rules (e.g., review vs. empirical).
+- Re-check the page, title, and abstract limits, anonymization, the JOM Style Guide reference format, and the next Review Issue proposal window.
 - Re-check current open-science, data-availability, transparency, and AI-use disclosure policies.
 - If the live official instructions conflict with this skill, the official instructions win.
 

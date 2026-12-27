@@ -17,6 +17,7 @@ before committing to any of the offsets below.
 ## The arc (ATC 2027)
 
 ```text
+[12 Jan 2027, AoE]      register the paper on HotCRP (HotCRP lists it; the call does not)
 [19 Jan 2027, AoE]      submission on atc27.hotcrp.com (no extensions; author list frozen)
 [Round one]             first two pages read; out-of-scope / unmotivated / unclear / incremental /
                         poorly positioned / weakly evaluated papers cut
@@ -40,7 +41,7 @@ before committing to any of the offsets below.
   read *only* pages 1-2 and tell you the problem, idea, delta over prior work, positioning, and
   evidence. If they cannot, fix the opening.
 - **T-2 weeks:** fit the 12/6-page budget **including any appendix**; build the anonymized,
-  runnable artifact and the claim-to-experiment map.
+  runnable artifact and the claim-to-experiment map. Register the paper on HotCRP before 12 January.
 - **T-1 week:** double-blind sweep on the final PDF and artifact; fill HotCRP fields, conflicts, and
   any resubmission change summary.
 - **T-0:** upload; re-download and read cold.
@@ -68,9 +69,10 @@ before committing to any of the offsets below.
 ## Calendar reconnaissance
 
 ```text
-[Deadline]     19 January 2027, AoE — confirm the HotCRP /deadlines clock once it is populated
+[Register]     by 12 January 2027, AoE, to be safe — HotCRP /deadlines lists it (year printed as 2026); the call does not
+[Deadline]     19 January 2027, AoE — recheck the HotCRP /deadlines clock early in January
 [Conference]   Rennes, Le Couvent des Jacobins, 28 June - 1 July 2027
-[Artifact]     find the AEC dates on the 2027 call for artifacts (待核实 — not yet published)
+[Artifact]     find the AEC dates on the 2027 call for artifacts (not published on 2026-12-28)
 [Backup]       if rejected (27 April), line up OSDI/NSDI/EuroSys/FAST dates via atc-topic-selection
 [History]      ATC 2026: 10 June 2026 deadline, Hong Kong 15-18 November 2026
 ```
@@ -80,7 +82,7 @@ before committing to any of the offsets below.
 - The deadline, response window, notification, and camera-ready dates (ATC has moved its calendar
   every year since the SIGOPS handover).
 - Whether round one still reads two pages, whether appendices still count, and the author cap.
-- Artifact-evaluation timing and the badge set (**待核实** for 2027).
+- Artifact-evaluation timing and the badge set (not published for 2027 on 2026-12-28).
 - ACM Open Access / APC terms and waivers.
 
 ## Output format

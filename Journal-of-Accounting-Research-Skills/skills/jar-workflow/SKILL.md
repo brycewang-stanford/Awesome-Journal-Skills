@@ -11,7 +11,7 @@ This is the router. It does not replace any specialized skill; it tells you **wh
 
 Default assumption: unless the user says otherwise, treat the target as the **Journal of Accounting Research (JAR)** — one of the "top three" accounting journals, founded in 1963, sponsored by the **Chookaszian Accounting Research Center at the University of Chicago Booth School of Business** and published with Wiley-Blackwell (five issues a year). JAR publishes original research in all areas of accounting drawing on finance, economics, statistics, psychology, and sociology, using analytical, empirical-archival, experimental, and field-study methods. Its defining identity is rigorous **empirical-archival capital-markets** research in the **Ball-Brown** lineage. The non-negotiable bar: a clean **identification** strategy answering a question that matters for how accounting information is produced, disclosed, audited, or used in markets — credible causal inference and an economic story weigh as heavily as a sound regression.
 
-> Governance is by a panel of **Senior Editors** (Christensen, Costello, Hail, Nikolaev, Sapra, van Lent, Wittenberg Moerman as of 2026-11-24; Roychowdhury replaces Hail from January 1, 2027), not a single editor-in-chief; Editorial Manager Lisa M. Heiberger. Fees, the conference theme, and the masthead change — verify on the Chookaszian Center JAR pages. Three things make JAR distinctive: a **tiered submission fee** ($750/$500/$50), a **mandatory data-and-code sharing policy**, and the **Ray Ball JAR Annual Conference** with its June conference issue. Impact factor (~4.9, 2023) is **approximate**.
+> Governance is by a panel of **Senior Editors** (Christensen, Costello, Hail, Nikolaev, Sapra, van Lent, Wittenberg Moerman as of 2026-11-24; Roychowdhury replaces Hail from January 1, 2027), not a single editor-in-chief; Editorial Manager Lisa M. Heiberger. Fees, the conference theme, and the masthead change — verify on the Chookaszian Center JAR pages. Three things make JAR distinctive: a **tiered submission fee** ($750/$500/$50), a **data-and-code sharing policy** that makes a data description and posted code mandatory, and the **Ray Ball JAR Annual Conference** with its June conference issue. Impact factor (~4.9, 2023) is **approximate**.
 
 ## When to trigger
 
@@ -65,8 +65,8 @@ Default assumption: unless the user says otherwise, treat the target as the **Jo
 
 ## Difference vs. TAR / JAE / RAST / CAR stacks
 
-- **JAR**: Chicago Booth (Chookaszian Center) / Wiley; empirical-archival capital-markets identity; **requires** data-and-code sharing; tiered fee; Ray Ball Conference; Registered Reports. Identification + economic story weighted heavily.
-- **The Accounting Review (TAR)**: American Accounting Association journal; broad scope; no equivalent mandatory replication-hosting infrastructure.
+- **JAR**: Chicago Booth (Chookaszian Center) / Wiley; empirical-archival capital-markets identity; **requires** a data description and posted code (datasets encouraged); tiered fee; Ray Ball Conference; Registered Reports. Identification + economic story weighted heavily.
+- **The Accounting Review (TAR)**: American Accounting Association journal; broad scope; code is due at conditional acceptance but goes to a private AAA repository, not a public one.
 - **Journal of Accounting & Economics (JAE)**: Elsevier; positive/economics-based, contracting and disclosure; **encourages** rather than requires code sharing.
 - **Review of Accounting Studies (RAST)** / **Contemporary Accounting Research (CAR)**: strong empirical outlets with their own scopes and norms.
 
@@ -92,18 +92,18 @@ Stage gates (✓ / ✗ / n/a):
   [ ] jar-tables-figures         exhibits self-explanatory, house style
   [ ] jar-writing-style          design-forward, economically literate prose
   [ ] jar-submission             Research Exchange preflight; anonymized; fee tier chosen
-  [ ] data-and-code package      runnable; matches tables; deposit-ready (POLICY: mandatory)
+  [ ] data-and-code package      runnable; matches tables; deposit-ready (POLICY: data description at submission, code on acceptance)
   [ ] jar-review-process         track chosen: regular | Registered Report | Ray Ball Conference
   [ ] jar-rebuttal               (R&R only) revise first, then point-by-point
 Fee tier           : $750 | $500 | $50   (verify current schedule on Chookaszian JAR pages)
 Current bottleneck : ______            Next skill: jar-______
 ```
 
-Refresh the ledger after each sub-skill. A ✗ on identification or the data-and-code package blocks `jar-submission` regardless of how polished the prose is.
+Refresh the ledger after each sub-skill. In this pack, a ✗ on identification or the data-and-code package blocks `jar-submission` regardless of how polished the prose is.
 
 ## Anti-patterns
 
 - **Do not** skip `jar-theory-development` and present a regression with no economic channel.
 - **Do not** let `jar-tables-figures` beautify exhibits before identification is settled.
-- **Do not** start `jar-submission` without the runnable data-and-code package the policy requires.
+- **Do not** start `jar-submission` without the data description sheet the policy requires, or before the code package runs (due on acceptance, but late to build then).
 - **Do not** let `jar-rebuttal` draft a response before the manuscript is actually revised.

@@ -8,7 +8,7 @@ description: Use when deciding what belongs in an ACM FAccT paper body versus it
 Use this when assembling FAccT supplementary material. Two rules govern the split. First, the
 familiar one: **the paper must be judgeable from the reviewed pages alone** — appendices and
 released artifacts support the paper, they do not hold the argument. Second, the FAccT-specific one:
-the **endmatter statements** (Generative AI Usage, Ethical Considerations, Adverse Impacts,
+the **endmatter statements** (Generative AI Usage, Ethical Considerations and adverse impacts,
 Positionality) are a distinct zone with their own page allowance and their own anonymity rules — get
 that zone right or risk a policy problem independent of the paper's quality.
 
@@ -18,7 +18,7 @@ that zone right or risk a policy problem independent of the paper's quality.
 |---|---|---|
 | Body (intro → limitations) | Yes (up to 14; 15 if Revised/accepted) | Anonymous |
 | Endmatter statements | No — one extra content page allowed | Mixed (see below) |
-| Appendix / supplementary / released artifact | Per current CFP — confirm | Anonymous; strip metadata |
+| Appendix (end of the same PDF) / linked artifact | No — any length, but reviewers need not read it | Anonymous; strip metadata |
 
 ## What goes where
 
@@ -27,7 +27,7 @@ that zone right or risk a policy problem independent of the paper's quality.
 | The FAccT contribution and who is affected | Yes | — | — |
 | Core method / study design / argument | Yes | — | Full parameter grids, extra config |
 | Headline disaggregated results + limitations | Yes | — | Full result tables, secondary breakdowns |
-| Ethical Considerations, Adverse Impacts | — | Yes | — |
+| Ethical Considerations (with adverse impacts) | — | Yes | — |
 | Generative AI Usage Statement | — | Yes (required) | — |
 | Positionality, Acknowledgements, Author Contributions | — | Yes — **only upon acceptance** | — |
 | Interview protocol, full codebook, datasheet | Summary + key themes in body | — | Yes |
@@ -69,9 +69,9 @@ sentence into the conclusion.
 
 A paper auditing a system plus interviewing affected users: the body keeps the contribution, the
 study design, the headline **disaggregated** results with uncertainty, the key qualitative themes,
-and a limitations subsection; the endmatter carries the required Generative AI Usage Statement, an
-Ethical Considerations statement about the consent and re-harm risks, and an Adverse Impacts
-statement about how the audit could be misused — with Positionality held for the accepted version.
+and a limitations subsection; the endmatter carries the required Generative AI Usage Statement, and an
+Ethical Considerations statement about the consent and re-harm risks and how the audit could be
+misused — with Positionality held for the accepted version.
 The appendix/artifact holds the analysis code, the datasheet, the full codebook, and the interview
 protocol. Nothing decision-critical lives only in the appendix.
 

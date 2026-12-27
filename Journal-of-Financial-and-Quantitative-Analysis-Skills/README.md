@@ -15,7 +15,7 @@ Agent skill stack for manuscripts targeted at the **Journal of Financial and Qua
 
 This repository is opinionated. It is **not** a generic finance-writing toolbox. It is a **JFQA-specific** stack built around the journal's actual scope and process: corporate finance, investments and asset pricing, capital and security markets, financial institutions, and finance-relevant quantitative methods — with credible research design, finance-standard exhibits, JFQA house formatting, and the mandatory **JFQA Code Sharing Policy** archive.
 
-> Verify volatile specifics (editors, fee, refund, formatting, code policy, portal URL) on the official pages — they change. Facts not confirmable from an official source are flagged **待核实** in [`resources/official-source-map.md`](resources/official-source-map.md).
+> Verify volatile specifics (editors, fee, refund, formatting, code policy, portal URL) on the official pages — they change. Facts not confirmable from an official source are flagged **需复核** in [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ---
 
@@ -32,7 +32,7 @@ JFQA imposes constraints that differ materially from a top economics flagship or
 | Abstract                | One paragraph, **≤ 100 words**                                                 | Tighter than most finance/econ flagships — trim ruthlessly         |
 | Formatting              | 8.5×11, 1-inch margins, 12-pt Times New Roman, double-spaced, searchable PDF   | Prescriptive; wrong layout is a strike                             |
 | Selectivity             | Prints **< 9%** of 1,000+ annual submissions                                   | A clean, well-identified submission clears the first screen        |
-| Resubmission rule       | Undisclosed prior rejection → desk reject **+ one-year ban**                   | Disclose any prior JFQA rejection in the cover letter              |
+| Resubmission rule       | Undisclosed prior rejection → desk reject **+ one-year ban**                   | Cover letter references the rejected paper and says why this is a new paper |
 | Code/data policy        | **JFQA Code Sharing Policy**; **JFQA Dataverse** at Harvard Dataverse          | Mandatory at acceptance for post-2024 submissions; random verification |
 | Leadership              | **Seven Managing Editors**, no single Editor-in-Chief                          | A Managing Editor is assigned per paper                            |
 
@@ -121,7 +121,7 @@ jfqa-rebuttal
 - [`skills/jfqa-submission/templates/manuscript_template.md`](skills/jfqa-submission/templates/manuscript_template.md) — JFQA manuscript skeleton (≤100-word abstract, intro arc, design, exhibits)
 - [`skills/jfqa-submission/templates/checklist.md`](skills/jfqa-submission/templates/checklist.md) — 8-section pre-submission self-check
 - [`resources/external_tools.md`](resources/external_tools.md) — finance data sources (CRSP / Compustat / TAQ / IBES / WRDS) + Stata / R / Python packages
-- [`resources/official-source-map.md`](resources/official-source-map.md) — official JFQA URLs behind every fact, with **待核实** flags
+- [`resources/official-source-map.md`](resources/official-source-map.md) — official JFQA URLs behind every fact, with **需复核** flags
 
 ---
 

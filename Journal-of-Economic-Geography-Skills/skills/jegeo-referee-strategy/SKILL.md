@@ -1,6 +1,6 @@
 ---
 name: jegeo-referee-strategy
-description: Use when anticipating referee objections for a Journal of Economic Geography (JEG) manuscript, where the panel typically pairs an economist with a geographer. Maps likely cross-disciplinary objections to fixes; it does not invent results.
+description: Use when anticipating referee objections for a Journal of Economic Geography (JEG) manuscript, where reports may come from both economists and geographers. Maps likely cross-disciplinary objections to fixes; it does not invent results.
 ---
 
 # Referee Strategy (jegeo-referee-strategy)

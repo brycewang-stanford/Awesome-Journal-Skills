@@ -9,14 +9,14 @@ description: Use when deciding which jmsc-* sub-skill to invoke next, or when se
 
 这是路由器，不替代任何专用 skill。它告诉你**当前阶段该用哪个 jmsc-* skill**。
 
-默认假设：目标是数理/定量管理科学顶刊《管理科学学报》（国家自然科学基金委员会管理科学部 + 天津大学主办，月刊）。衡量标准是**方法贡献与数理严谨性**——模型、证明、算法、数值实验，而非政策含义或经验叙事。基础事实见 `resources/journal-profile.md`。
+默认假设：目标是数理/定量管理科学顶刊《管理科学学报》（国家自然科学基金委员会管理科学部 + 天津大学主办，月刊）。本包覆盖其中的数理路线——模型、证明、算法、数值实验。本刊官方范围更宽，也刊实证和案例论文（见 `resources/official-source-map.md` 第 10 条）。基础事实见 `resources/journal-profile.md`。
 
 ## 关键分叉：数理 vs 经验实证
 
 落笔前先判断稿件的**交付物形态**：
 
-- **数理型**（本刊主线）：决策问题 → 模型 → 命题/定理（有证明）→ 算法（复杂度/收敛）→ 数值实验 → 管理洞见。
-- **经验实证型**：因变量 + 回归识别 + 政策含义，或问卷-SEM——**多半不对口**，先过 `jmsc-fit-positioning`，再决定改投。
+- **数理型**（本包主线）：决策问题 → 模型 → 命题/定理（有证明）→ 算法（复杂度/收敛）→ 数值实验 → 管理洞见。
+- **经验实证型**：因变量 + 回归识别 + 政策含义，或问卷-SEM——**本包不覆盖**，先过 `jmsc-fit-positioning`，再决定按实证稿投本刊还是改投。
 
 ## 触发时机
 
@@ -43,7 +43,7 @@ description: Use when deciding which jmsc-* sub-skill to invoke next, or when se
 
 ## 默认顺序（数理主线）
 
-1. `jmsc-fit-positioning` — 先判数理 vs 经验，别把回归稿硬投数理刊
+1. `jmsc-fit-positioning` — 先判数理 vs 经验，别把回归稿硬套数理路线
 2. `jmsc-problem-formulation` — 把决策问题形式化
 3. `jmsc-model-building` — 变量/约束/目标/假设全部显式
 4. `jmsc-proofs` — 命题/定理 + 证明，逻辑完整
@@ -61,7 +61,7 @@ description: Use when deciding which jmsc-* sub-skill to invoke next, or when se
 
 - "有模型没证明" → `jmsc-proofs`（命题立不住就别投）
 - "算法只说跑得快" → `jmsc-algorithm`（要复杂度/收敛）
-- "结论是回归系数 + 政策建议" → `jmsc-fit-positioning`（多半改投）
+- "结论是回归系数 + 政策建议" → `jmsc-fit-positioning`（不在数理路线上）
 - "管理启示是'加强完善推进'" → `jmsc-managerial-insights`
 
 ## 与本仓库其它期刊包的差异
@@ -69,15 +69,15 @@ description: Use when deciding which jmsc-* sub-skill to invoke next, or when se
 - 偏经验实证 / 案例 / 政策评估：转 **管理世界**（management-world）
 - 偏组织行为理论建构 / 问卷-SEM：转 **南开管理评论**（nankai-business-review）
 - 偏资产定价实证 / 金融市场经验：转 **金融研究**（journal-of-financial-research）
-- 《管理科学学报》要的是**模型 + 证明 + 算法 + 数值洞见**，经验数据只是验证手段之一
+- 本包针对的是**模型 + 证明 + 算法 + 数值洞见**的稿件，经验数据只是验证手段之一
 
 ## 本刊全流程审稿期待与卡点模式
 
-《管理科学学报》稿件按"问题刻画→模型构建→理论性质→算法→数值实验→管理启示"骨架推进，每节都有退稿卡点。下表把卡点定位到 skill：
+《管理科学学报》稿件按"问题刻画→模型构建→理论性质→算法→数值实验→管理启示"骨架推进，每节都有常见卡点（本包判断，官网没有公布退稿原因）。下表把卡点定位到 skill：
 
 | 全流程卡点 | 症状 | 应调用 |
 |------------|------|--------|
-| 赛道错配 | 回归+政策/问卷-SEM 硬投数理刊 | `jmsc-fit-positioning` |
+| 赛道错配 | 回归+政策/问卷-SEM 硬套数理路线 | `jmsc-fit-positioning` |
 | 问题不良定义 | 说不清谁选什么变量、优化什么 | `jmsc-problem-formulation` |
 | 模型设定不全 | 四要素缺项、假设脱离情境 | `jmsc-model-building` |
 | 有结论无证明 | 命题含糊或证明跳步 | `jmsc-proofs` |
@@ -85,7 +85,7 @@ description: Use when deciding which jmsc-* sub-skill to invoke next, or when se
 | 数值单薄 | 一组参数一张图、参数无依据 | `jmsc-numerical-experiments` |
 | 启示空泛/体例失范 | 政策口号、公式不连续 | `jmsc-managerial-insights` |
 
-> 锚点：本刊已刊论文章节顺序与上述骨架一致；路由目标是让每节都在对应 skill 把关下达标。体例以编辑部最新稿约为准。
+> 锚点：上述骨架是数理稿的常见章节顺序；路由目标是让每节都在对应 skill 把关下达标。体例以编辑部最新稿约为准。
 
 ## 微型走查：一份稿件的路由轨迹
 

@@ -48,7 +48,7 @@ OpenReview group before giving deadline-ready advice — ACM MM rewrites these e
 
 | Trigger | Severity at ACM MM | Repair window |
 |---|---|---|
-| Overlength body (past 8 pages) | Desk reject | None after the deadline |
+| Overlength body (past 8 pages), under length by more than a few lines, or wrong template | Desk reject | None after the deadline |
 | Non-references content on the overflow pages | Desk reject or chair flag | Before the deadline only |
 | Author identity in a double-blind PDF/media | Desk reject | None |
 | Wrong thematic area | Off-topic reviews, not a desk reject | Fixable before the paper deadline |
@@ -79,7 +79,8 @@ ACM MM runs on OpenReview, but the failure modes are administrative, not intelle
 
 ## Track and blinding double-check
 
-The most ACM MM-specific desk-reject cause is submitting to the wrong track's blinding regime.
+An ACM MM-specific trap is using the wrong track's blinding regime; on a double-blind track,
+visible author identity is rejected without review.
 
 | If you are submitting to... | Blinding | So the PDF must... |
 |---|---|---|

@@ -17,7 +17,7 @@ description: Use when choosing or sharpening a research question for the Journal
 JM exists to publish **the most impactful, thought-leading substantive research in the marketing discipline** — knowledge about **real-world marketing questions** useful to scholars, educators, managers, policy makers, consumers, and other societal stakeholders. A JM-fit question must clear three bars at once:
 
 1. **Substantive importance** — it is about a real, consequential marketing phenomenon (a market, a customer, a brand, a channel, a policy, a societal outcome), not a methodological curiosity.
-2. **New insight** — it offers a *compelling new understanding*, not a replication of existing theory or an application of known findings to a fresh context. JM explicitly rejects "merely applies an existing set of findings to a new context."
+2. **New insight** — it offers a *compelling new understanding*, not a replication of existing theory or an application of known findings to a fresh context. JM will not consider articles whose primary focus is "replicating existing theory or findings or applying an existing set of findings to a new context."
 3. **Dual relevance** — it bridges the scholarly and the practical: a manager, policy maker, or society can act differently because of the answer. This is required, not optional.
 
 JM is a **"big tent"** on data and champions an **empirics-first** stance: a question can start from a striking real-world phenomenon and let the empirics lead, rather than forcing a theory-first template. This is a legitimate, even encouraged, route into JM.

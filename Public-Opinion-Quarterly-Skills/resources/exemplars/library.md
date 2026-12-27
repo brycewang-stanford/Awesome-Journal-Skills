@@ -8,8 +8,8 @@
 >
 > **Use principle (zero hallucination):** this file gives **design positioning only**. It does not
 > reproduce or invent response rates, coefficients, or specific findings — read the original on Oxford
-> Academic before citing any number. For POQ-specific policy, scope, and a "do-not-misattribute" list,
-> see [`../official-source-map.md`](../official-source-map.md).
+> Academic before citing any number. For POQ-specific policy and scope, see
+> [`../official-source-map.md`](../official-source-map.md); the do-not-misattribute list is at the end of this file.
 >
 > **Sibling-confusion guard.** POQ is **not** the *American Journal of Political Science*,
 > *Political Analysis*, *Journalism & Mass Communication Quarterly*, the
@@ -77,7 +77,7 @@ For each, ask the self-check before claiming your paper is "POQ-shaped." Every p
 
 ### Communication / misinformation and belief (opinion-formation — observational + experimental)
 
-- **"All the President's Lies: Repeated False Claims and Public Opinion," POQ 2023, 87(3):764 (issue article).**
+- **Pillai, Kim & Fazio (2023), "All the President's Lies: Repeated False Claims and Public Opinion," POQ 87(3):764–802.**
   Verified: `academic.oup.com/poq/article/87/3/764/7275174`.
   - **Why it is an exemplar:** links repeated elite falsehoods to public belief, with the effect
     conditional on partisanship — a contemporary contribution to **opinion formation / communication**
@@ -105,7 +105,7 @@ For each, ask the self-check before claiming your paper is "POQ-shaped." Every p
 | Response options / scales | Presser & Schuman, "Middle Position in Attitude Surveys" | 1980, 44(1):70 | Measurement — split-ballot options |
 | Mode & social desirability | Kreuter, Presser & Tourangeau, "Social Desirability … CATI, IVR, Web" | 2008, 72(5):847 | Mode — randomized mode experiment |
 | Nonresponse | Groves & Peytcheva, "Nonresponse Rates on Nonresponse Bias" | 2008, 72(2):167 | Nonresponse — meta-analysis |
-| Misinformation / communication | "All the President's Lies" | 2023, 87(3):764 | Opinion formation — obs. + experiment |
+| Misinformation / communication | Pillai, Kim & Fazio, "All the President's Lies" | 2023, 87(3):764–802 | Opinion formation — obs. + experiment |
 | Current opinion / trend | Norrander & Wilcox, "Trends in Abortion Attitudes" | 2023, 87(2):427 | Trend — descriptive synthesis |
 
 ---

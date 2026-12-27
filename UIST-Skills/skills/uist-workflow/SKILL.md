@@ -5,8 +5,9 @@ description: Use when planning a UIST cycle end to end — the spring abstract, 
 
 # UIST Workflow
 
-A UIST year is engineered backwards from two fixed points: the paper deadline in late
-March and the conference in the fall. Between them sits a pipeline with almost no
+A UIST year is engineered backwards from two fixed points: the paper deadline in
+spring (March 31 in 2026, April 7 in 2027) and the conference in the fall.
+Between them sits a pipeline with almost no
 slack for hardware failures, video production, or study scheduling. This skill turns
 the cycle into a managed project. All dates below are the UIST 2026 numbers
 (re-verified 2026-11-24 against the live CFP); reopen `uist.acm.org/<year>/cfp/` before
@@ -32,7 +33,8 @@ committing a calendar.
 As of 2026-11-24 the whole 2026 cycle is closed (the conference met November 2-5).
 New submissions target **UIST 2027 — Vienna, Austria, October 26-29, 2027** — whose
 home page announces Papers deadlines of abstract **March 31**, full paper **April 7**
-and supplementary materials **April 9** (2027). The UIST 2027 CFP and Author Guide are
+and supplementary materials **April 9** (2027), each at **5:00 PM Vienna time**, hours
+before the 11:59 pm AoE clock used in 2026. The UIST 2027 CFP and Author Guide are
 not yet published, so page limits, adjunct-track dates and the review calendar are
 still unknown.
 
@@ -81,15 +83,17 @@ UIST is one conference with two archival containers, and a healthy group uses bo
 
 ## Planning UIST 2027 from a late-2026 vantage
 
-For teams reading this after UIST 2026, the next Papers deadline is about four and a
-half months out: the UIST 2027 home page (checked 2026-11-24) lists abstract March 31,
-full paper April 7 and supplementary materials April 9, with the conference in Vienna,
+For teams reading this after UIST 2026, the next Papers deadline is just over
+three months out as of 2026-12-28: the UIST 2027 home page (checked 2026-11-24 and 2026-12-28) lists abstract
+March 31, full paper April 7 and supplementary materials April 9, each at 5:00 PM Vienna time, with the conference in Vienna,
 October 26-29, 2027. The full CFP is not yet out. Planning rules that survive cycle
 drift:
 
 - Anchor the feature-freeze ten weeks before **April 7, 2027** (late January) and the
-  abstract a week earlier; the 2027 deadlines sit a week later than 2026's, but do not
-  assume the rest of the 2026 calendar shifts with them.
+  abstract a week earlier; the 2027 abstract and paper deadlines sit a week later than
+  2026's, but do not assume the rest of the 2026 calendar shifts with them.
+- Finish the **video and other materials with the paper**: supplementary materials are
+  still due April 9, so 2027 leaves two days after the paper deadline, not nine.
 - Anything involving **human subjects** needs ethics approval filed by roughly
   December; anything involving **custom hardware** needs its final revision ordered
   by January (fab and shipping queues do not respect AoE).

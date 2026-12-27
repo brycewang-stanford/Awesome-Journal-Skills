@@ -25,8 +25,8 @@ first.
 | Camera-ready | September 30, 2026 | February 7, 2027 |
 | Symposium (Seoul) | March 22-26, 2027 | March 22-26, 2027 |
 
-As of 2026-11-24 both NDSS 2027 cycles are closed and the fall cycle is at final
-notification; **NDSS 2028 has no published call**, so the next NDSS deadline (by the 2027
+As of 2026-12-28 both NDSS 2027 cycles are closed and the fall author notification
+(December 2, 2026) has passed; **NDSS 2028 has no published call**, so the next NDSS deadline (by the 2027
 pattern, a summer cycle around May 2027) is not yet a date. Registration for Seoul opened in
 October 2026 (Internet Society announcement) — for many teams the 2027 edition also means
 visas and long-haul travel budgets that San Diego never required. Start that paperwork at

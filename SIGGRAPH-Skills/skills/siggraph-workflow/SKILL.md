@@ -1,6 +1,6 @@
 ---
 name: siggraph-workflow
-description: Use to plan a SIGGRAPH or SIGGRAPH Asia Technical Papers campaign backward from the deadline, covering the two annual cycles, the form-then-paper-then-upload submission, the co-author review commitment, the rebuttal window, the Technical Papers Committee decision, conditional-accept second-stage revision, TOG camera-ready, and the in-person presentation.
+description: Use when planning a SIGGRAPH or SIGGRAPH Asia Technical Papers campaign backward from the deadline, covering the two annual cycles, the form-then-paper-then-upload submission, the co-author review commitment, the rebuttal window, the Technical Papers Committee decision, conditional-accept second-stage revision, TOG camera-ready, and the in-person presentation.
 ---
 
 # SIGGRAPH Workflow
@@ -17,7 +17,7 @@ snapshots plus the full SIGGRAPH 2027 calendar (call re-verified 2026-12-27), fr
 |---|---|---|---|
 | SIGGRAPH (North America) | ~January | Summer | **SIGGRAPH 2027, Anaheim, 8-12 Aug 2027** — form 21 Jan, paper 28 Jan, upload + conflicts + review commitment 29 Jan 2027 (22:00 UTC). Previous: SIGGRAPH 2026, Los Angeles, 19-23 Jul 2026 (met) |
 | SIGGRAPH Asia | ~May | December | SIGGRAPH Asia 2026, Kuala Lumpur, 1-4 Dec 2026: form 5 May, paper 12 May, upload 13 May 2026 (23:59 AoE). Next: SIGGRAPH Asia 2027, Tokyo, 30 Nov-3 Dec 2027 (no call as of 2026-12-27) |
-| TOG direct | rolling | (no conference talk) | ScholarOne, outside the conference cycle — less common |
+| TOG direct | rolling | (none; the 2027 call does not say whether a direct TOG paper can be presented) | ScholarOne, outside the conference cycle — less common |
 
 A rejected paper is typically revised against the reviews and resubmitted to the *next* cycle, so
 the two deadlines form a natural half-year rhythm. Pick the cycle whose deadline your results can

@@ -30,14 +30,14 @@
 - [ ] Subgroups pre-specified; interaction tests (not within-subgroup P); cautious interpretation
 
 ## 5. Structured abstract
-- [ ] ≤ ~300 words: ______ words
+- [ ] ≤ 300 words: ______ words
 - [ ] Exact headings: Background / Methods / **Findings** / **Interpretation** / Funding
 - [ ] Registration number in Methods
 - [ ] Primary outcome with effect size + 95% CI
 - [ ] Funder named (or "None")
 
 ## 6. Research in context panel
-- [ ] Evidence before this study (systematic search: databases + terms + dates + language)
+- [ ] Evidence before this study (systematic search: databases + terms + exact start/end dates; not limited to English)
 - [ ] Added value of this study (specific, non-promotional)
 - [ ] Implications of all the available evidence (practice + policy + research)
 
@@ -50,11 +50,12 @@
 
 ## 8. Ethics, declarations & data
 - [ ] Ethics committee approval(s) for all sites + informed consent + Declaration of Helsinki
-- [ ] **Declaration of interests** for all authors (ICMJE form); explicit "none" where applicable
-- [ ] ICMJE author contributions; who **verified the data** named
-- [ ] **Role of the funding source** statement (funder role + data access + final responsibility to submit)
-- [ ] **Data sharing statement** (ICMJE-compliant for trials)
-- [ ] PPI statement; SAGER sex/gender reporting; race/ethnicity + PROGRESS-Plus where relevant
+- [ ] **Declaration of interests** for all authors in the manuscript; explicit "none" where applicable (signed ICMJE forms are requested after peer review)
+- [ ] ICMJE author contributions; the authors (more than one) who **accessed and verified the data** named
+- [ ] **Role of the funding source** subsection at the end of Methods; all authors confirm full data access and accept responsibility to submit
+- [ ] **Data sharing statement** at the end of the manuscript (every research Article; "undecided" is not accepted)
+- [ ] **AI declaration** at the end of the manuscript if AI tools were used (tool and version, purpose, oversight)
+- [ ] PPI statement (good practice); SAGER sex/gender reporting; race/ethnicity + PROGRESS-Plus where relevant
 
 ## 9. References & required files
 - [ ] References within budget (30 for an Article): ______

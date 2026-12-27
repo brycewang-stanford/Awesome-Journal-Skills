@@ -38,7 +38,7 @@ right home versus a more specialized or more selective venue?"**
 | Signal in your project | Better home | Why |
 |---|---|---|
 | Solid, useful, measured systems work of broad interest; usefulness over novelty | **ATC** | The broad practical-systems venue; welcomes strong engineering + honest measurement |
-| A large, novel systems contribution aimed at the flagship bar | **OSDI / SOSP** | More selective, novelty-forward; different calendars (OSDI '27 closes December 8, 2026) |
+| A large, novel systems contribution aimed at the flagship bar | **OSDI / SOSP** | More selective, novelty-forward; different calendars (OSDI '27 closed December 8, 2026) |
 | The contribution is a **networked-systems** design (dataplane, protocols, RDMA, congestion) | **NSDI** | Networked-systems center; its own multi-deadline model |
 | Broad systems, but EuroSys's cycle lands sooner or fits the community | **EuroSys** | The other broad SIGOPS-family systems conference; choose by calendar/pull |
 | The core is **file and storage** systems depth | **FAST** | Storage's specialized home |

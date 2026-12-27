@@ -45,7 +45,7 @@ place the paper where a POQ reader sees the gap and the move.
 ## Anti-patterns
 
 - A "literature dump" with no organizing debate
-- Engaging only the substantive side while ignoring the survey-methods lineage (a top POQ rejection reason)
+- Engaging only the substantive side while ignoring the survey-methods lineage (an easy target for survey-methodologist referees)
 - Strawmanning prior work, or hiding the closest competitor paper
 - Self-citation that breaks anonymity (POQ is double-blind — see `poq-submission`)
 - Claiming "first to study" when the contribution is incremental

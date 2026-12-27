@@ -12,10 +12,10 @@ decision model, and delivering the camera-ready plus ACM-badged artifact.
 Official basis first checked on 2026-07-08 and **re-verified 2026-12-27**
 against the live pages: the ICSE 2028 Research Track call, Q&A and organizing
 committee, the ICSE 2027 research-track, NIER, Journal-first, artifact-
-evaluation and open-science pages, the ICSE 2026 conference records, and the
-SIGSOFT/ICSE award pages (direct fetch; the 2026-07-08 pass had to use
-search-engine renderings). The full trail, including everything still marked
-待核实, is in
+evaluation and open-science pages, and the ICSE 2026 HotCRP page (direct fetch;
+the 2026-07-08 pass had to use search-engine renderings). The other ICSE 2026
+records and the SIGSOFT/ICSE award pages are carried over from 2026-07-08. The full trail, including what the official pages
+do not state yet, is in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## What makes ICSE different from its siblings
@@ -77,7 +77,7 @@ conferences or from SE journals:
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Eighteen official sources with URLs and access dates; verified 2028-cycle facts; the explicit 待核实 list. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Nineteen official sources with URLs and access dates; verified 2028-cycle facts; the list of items not yet stated. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces plus five author-side verification passes — the first of which is the cycle-count check. |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Five archival-verified ICSE papers across five contribution shapes, three of them Most Influential Paper winners, with self-check questions. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional flaky-test paper's abstract and introduction rebuilt to the review criteria (four in 2027, five in 2028), before → after. |
@@ -147,7 +147,8 @@ ICSE-Skills/
   29 – May 7, 2028** (main conference May 3–5). General Chair Rick Kazman;
   Program Co-Chairs Yuanfang Cai and Lars Grunske.
 - Research track: single cycle; abstract (mandatory) June 23, 2027; paper
-  June 30, 2027; both 23:59:59 AoE; HotCRP site "available soon" (待核实).
+  June 30, 2027; both 23:59:59 AoE; HotCRP site "available soon" (not yet
+  created on 2026-12-27).
 - Pipeline: author response September 28 – October 1, 2027 (posted as
   "3 days") · notification October 22, 2027 · Major Revision due November 19, 2027 · camera-ready (direct accepts)
   November 25, 2027 · final MR decision December 20, 2027 · MR camera-ready
@@ -172,9 +173,8 @@ keep them distinguishable:
    numbered source in the source map (e.g., the 10+2 page model, the
    June 30, 2027 deadline, the five criteria definitions).
 2. **Reported facts** — read only via secondary renderings and labeled as
-   such (e.g., the ICSE 2026 acceptance statistics, pending confirmation
-   against the proceedings front matter).
-3. **Unverifiable-at-check-time items** — explicitly marked 待核实 and
+   such.
+3. **Items the official pages do not state yet** — said so with the date read and
    phrased as questions to resolve (e.g., 2028 artifact deadlines,
    response-format caps, registration rules, reciprocal-reviewer eligibility).
 
@@ -187,11 +187,11 @@ voice, treat it as a bug and fix it against the live official pages.
   its structure per edition — including the number of submission cycles
   (changed between 2026 and 2027) and the template (ACM → IEEE → ACM across
   2026–2028) — so verify both before anything else each year.
-- Items unverifiable on 2026-12-27 are marked 待核实 in the source map —
+- Items the official pages did not state on 2026-12-27 are listed in the source map —
   notably the 2028 HotCRP URL, the 2028 Open Science policy page,
   reciprocal-reviewer eligibility, the 2028 NIER/journal-first/artifact
-  calls, author-response format, and registration rules. Do not state these
-  as facts until confirmed.
+  calls, author-response format, and registration fees. Do not state these
+  as facts until published.
 - ICSE has no standing editorial board; chairs rotate per edition. Treat
   journal-style continuity assumptions as errors here.
 - When adding exemplar papers, follow the verification recipe at the end of

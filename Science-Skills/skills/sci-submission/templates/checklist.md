@@ -14,15 +14,15 @@
 - [ ] Materials and Methods in Supplementary Materials
 - [ ] Results ordered by argument; claim-first paragraphs
 
-## 3. Abstract & one-sentence summary
-- [ ] One-sentence summary ≤ ~125 characters: ______ chars
+## 3. Abstract
+- [ ] Optional one-sentence summary ≤ ~125 characters (not requested by *Science*): ______ chars
 - [ ] Abstract ≤ ~125 words: ______ words
-- [ ] No subheadings / no citations in abstract
+- [ ] No subheadings / citations / abbreviations in abstract
 - [ ] ≥ 1 quantified headline result in abstract
 
 ## 4. Figures & display items
 - [ ] Item count within budget: ______
-- [ ] Sized to 5.5 / 12 / 18 cm; min font ≥ 6 pt
+- [ ] Sized to 5.7 / 12.1 / 18.4 cm; min font ≥ 6 pt
 - [ ] Data shown (points + n); error bars defined (SD/SEM/CI)
 - [ ] Scale bars on images; uncropped key blots + source data retained
 - [ ] Colorblind-safe palette; meaning not by color alone
@@ -49,20 +49,21 @@
 - [ ] All in-text reference numbers resolve; no gaps/duplicates
 
 ## 8. Required files & metadata
-- [ ] Main text (title, one-sentence summary, abstract, references)
+- [ ] Main text (title, authors and affiliations, abstract, references, embedded figures), preferably .docx
+- [ ] Combined PDF (main manuscript, figures, tables, supplementary materials)
 - [ ] Figures at required resolution + figure legends
 - [ ] Supplementary Materials (Materials and Methods, supp figs/tables, captions)
 - [ ] Cover letter (significance-forward)
 - [ ] Authors, affiliations, ORCIDs, corresponding author
 - [ ] CRediT author contributions
 - [ ] Competing interests + funding statements
-- [ ] Suggested / opposed reviewers (if used)
+- [ ] Suggested / opposed reviewers (up to 5 of each, with name and email)
 
 ## 9. Final integrity sweep
 - [ ] No over-claiming beyond the evidence
 - [ ] Every figure n / error bar / test defined in legend
 - [ ] All accession numbers / DOIs live and correct
-- [ ] Blinding convention matches the journal (Science typically single-blind)
+- [ ] Authors and affiliations on the opening page (no anonymization); AI use declared where required, with model and version
 
 **Verdict:** ☐ GO  ☐ NO-GO
 **Top 3 fixes before upload:** 1) ______ 2) ______ 3) ______

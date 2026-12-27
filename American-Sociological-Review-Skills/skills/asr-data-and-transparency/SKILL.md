@@ -9,7 +9,8 @@ ASR's transparency expectations follow the **ASA data-sharing policy**, which is
 of **availability** — not (as at some journals) a mandatory, editor-run reproducibility check before
 publication. The right posture is: document thoroughly, share what you ethically can, and be explicit
 about confidentiality. **Confirm the current supplementary-materials policy on the live page** —
-this skill does not assert a verification step the policy does not state.
+this skill does not assert a verification step the policy does not state. The current editors do **urge
+accepted authors** to make data, code, and related materials public ([editors' 2025 report](https://www.asanet.org/publications/journals/annual-reports/), read 2026-12-28).
 
 ## When to trigger
 

@@ -11,8 +11,8 @@ from mathematical formalisms to empirical studies, and its exemplars span
 benchmark suites, measurement methodology, corpus mining, and language
 experience reports (`resources/exemplars/library.md`) — so the first design
 act is choosing the right instrument, and the second is executing it to the
-SIGPLAN Empirical Evaluation Guidelines standard that reviewers apply
-checklist-in-hand (`oopsla-reproducibility` operationalizes the pillars).
+SIGPLAN Empirical Evaluation Guidelines standard — a community checklist that the
+OOPSLA 2027 call does not cite (`oopsla-reproducibility` operationalizes the pillars).
 
 ## Claim-type → evidence-type routing
 

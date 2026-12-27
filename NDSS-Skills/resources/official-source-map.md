@@ -2,13 +2,14 @@
 
 Access date: 2026-07-08. NDSS 2027 call for papers, call for artifacts, home page and
 organizing committee **re-verified 2026-11-24** against the live ndss-symposium.org pages
-(direct fetch).
+(direct fetch). The call for papers, call for artifacts, co-located events, registration and terms
+pages and the secartifacts NDSS 2027 pages were read **2026-12-28** (direct fetch).
 
-**Edition status, checked 2026-11-24.** The latest edition with a published call is
+**Edition status, checked 2026-12-28.** The latest edition with a published call is
 **NDSS 2027**, the Network and Distributed System Security Symposium at the Grand
 InterContinental Seoul Parnas Hotel, Seoul, Republic of Korea, **22-26 March 2027**. Both of
 its submission cycles are closed (summer papers were due 6 May 2026, fall papers 19 August
-2026); the fall cycle is in its final stage, with author notification on 2 December 2026,
+2026); the fall cycle is in its final stage: author notification was on 2 December 2026, with
 Major Revision resubmissions on 5 January 2027 and camera-ready on 7 February 2027. **NDSS
 2028** has no published call: `ndss-symposium.org/ndss2028/` returns 404 (the
 `/ndss2028/submissions/call-for-papers/` path redirects to the NDSS 2017 call), and a web
@@ -37,7 +38,7 @@ Time, dblp) were not re-read.
 |---|---|---|---|
 | 1 | https://www.ndss-symposium.org/ndss2027/ | NDSS 2027 identity: the symposium and its co-located workshops take place at the Grand InterContinental Seoul Parnas Hotel, Seoul, Republic of Korea, 22-26 March 2027. | 2026-11-24 |
 | 2 | https://www.ndss-symposium.org/ndss2027/submissions/call-for-papers/ | Two review cycles (summer and fall), all deadlines 11:59 PM AoE (UTC-12); summer: paper 6 May 2026, early reject / Round 2 notification and Round 1 reviews 18 June, rebuttal 15-17 July, interactive discussion 15-22 July, notification 29 July, Minor Revision approval 19 August, Major Revision resubmission 31 August, Major Revision notification 16 September, camera-ready 30 September 2026; fall: paper 19 August 2026, Round 1 reviews 18 September - 13 October, Round 2 review deadline 18 November, rebuttal 19-21 November, interactive discussion 19-26 November, final notification 2 December 2026, Major Revision resubmission / Minor Revision decision 5 January 2027, Major Revision notification 25 January 2027, camera-ready 7 February 2027; decisions Accept / Minor Revision (shepherd-approved) / Major Revision (revision tasks, at most one per paper) / Reject (no resubmission to NDSS 2027); two-round review with early notification and rebuttal plus interactive discussion; at most six submissions per author per cycle (twelve in total); no authors added after the deadline; withdrawal only before reviews are sent; no wide advertisement during review, arXiv not forbidden; major overlap between a summer reject and a fall submission disallowed; 13-page limit excluding the optional "Ethics Considerations" section, references and appendices; English; US letter, two columns, columns at most 9.25 in. x 3.5 in., Times 10-point or larger on 11-point or larger spacing; NDSS templates; PDF; double-blind with third-person self-citation; Ethics Review Board of TPC members; Menlo Report; IRB disclosure; responsible-disclosure plan for high-impact vulnerabilities; topic-concerns sub-committee may desk reject; SoK papers in scope with no prefix required; generative-AI policy (permitted; disclosure required at submission commensurate with use; grammar-only editing exempt); fall HotCRP `ndss27-fall.hotcrp.com`; proceedings freely accessible from the Internet Society. | 2026-11-24 |
-| 3 | https://www.ndss-symposium.org/ndss2027/submissions/call-for-artifacts/ | NDSS 2027 artifact evaluation: optional, shortly after (conditional) acceptance; passing papers add a 2-page artifact appendix and first-page badges; Distinguished Artifact Awards; summer registration 5 August / submission 10 August / decisions 9 October 2026 (major revisions: 18 / 20 September 2026); fall registration 9 December / submission 13 December 2026 / decisions 1 February 2027; HotCRP `ndss27ae-summer` and `ndss27ae-fall`. | 2026-11-24 |
+| 3 | https://www.ndss-symposium.org/ndss2027/submissions/call-for-artifacts/ | NDSS 2027 artifact evaluation: optional, shortly after (conditional) acceptance; passing papers add a 2-page artifact appendix and first-page badges; Distinguished Artifact Awards; summer registration 5 August / submission 10 August / decisions 9 October 2026 (major revisions: 18 / 20 September 2026); fall registration **15 December** / submission **20 December 2026** (both extended, from 9 and 13 December) / decisions 1 February 2027; HotCRP `ndss27ae-summer` and `ndss27ae-fall`. | 2026-12-28 |
 | 4 | https://ndss27-summer.hotcrp.com/ and https://ndss27-fall.hotcrp.com/ | The NDSS 2027 summer and fall HotCRP submission sites. | 2026-11-24 |
 | 5 | https://www.internetsociety.org/blog/2026/06/ndss-symposium-2027-heads-to-seoul-expanding-global-collaboration-in-cybersecurity-research/ | Internet Society announcement (June 2026) that NDSS 2027 moves to Seoul, 22-26 March 2027 — the first break from the fixed San Diego/February pattern — with registration opening October 2026 and Asia-Pacific participation up more than 60% over three years. | 2026-07-08 |
 | 6 | https://www.ndss-symposium.org/ndss2026/ | Historical anchor: NDSS 2026 was held 23-27 February 2026 in San Diego, CA, continuing the long-standing San Diego February identity through 2026. | 2026-07-08 |
@@ -47,6 +48,9 @@ Time, dblp) were not re-read.
 | 10 | https://www.ndss-symposium.org/ndss-test-of-time-award/ | The NDSS Test of Time Award: recognizes NDSS papers at least ten years old with lasting research or industrial impact. | 2026-07-08 |
 | 11 | https://dblp.org/db/conf/ndss/index.html | The dblp proceedings stream `conf/ndss`, used to cross-check exemplar papers and edition numbering (e.g., NDSS 2018 = 25th edition, San Diego, February 18-21, 2018). | 2026-07-08 |
 | 12 | https://www.ndss-symposium.org/ndss2027/leadership/organizing-committee/ | NDSS 2027 General Chairs Mauro Conti (University of Padua and Örebro University) and Roberto Perdisci (University of Georgia); Program Chairs Ivan Martinovic (University of Oxford) and Martina Lindorfer (TU Wien); Artifact Evaluation Chairs Daniele Antonioli, Doowon Kim, Moritz Schloegel; Publications Chairs Mridula Singh, Hyungsub Kim, Alessandro Brighente. | 2026-11-24 |
+| 13 | https://www.ndss-symposium.org/ndss2027/co-located-events/ | NDSS 2027 co-located workshops in Seoul, 22 and 26 March 2027. | 2026-12-28 |
+| 14 | https://secartifacts.github.io/ndss2027/call and https://secartifacts.github.io/ndss2027/badges | NDSS 2027 artifact evaluation details: badges Available, Functional and Reproduced; kick-the-tires 4-10 January 2027; the 2-page artifact appendix does not count toward the 18-page camera-ready limit (20 pages in all). | 2026-12-28 |
+| 15 | https://www.ndss-symposium.org/ndss2027/attend/registration-information/ | NDSS 2027 registration: early bird until 15 January 2027. Non-student early / regular: symposium and workshops $2,100 / $2,400, symposium only $1,400 / $1,680, one day $550 / $650. Student: $1,340 / $1,600, $840 / $1,030, $390 / $470. Transfers until 10 March 2027. | 2026-12-28 |
 
 ## Verified cycle facts used in the skills (re-verified 2026-11-24)
 
@@ -100,7 +104,18 @@ Every one is a cycle snapshot, not a rule.
   camera-ready versions on personal and institutional pages (sources 2, 8).
 - **Artifact evaluation is opt-in after (conditional) acceptance**, produces first-page badges
   and a 2-page artifact appendix; 2027 summer AE submission 10 August 2026, fall AE submission
-  13 December 2026, fall decisions 1 February 2027 (sources 3, 9).
+  **20 December 2026** (extended from 13 December), fall decisions 1 February 2027 (sources 3, 14).
+- **The 2027 badges are Available, Functional and Reproduced**, the same set as 2026 (source 14).
+- **Camera-ready length:** 18 pages, plus the artifact appendix of at most 2 pages (source 14).
+- **2027 workshops** (source 13). Monday 22 March: Security and Privacy of Next-Generation Networks;
+  Attack Provenance, Reasoning, and Investigation for Security in the Monitored Environment; Security,
+  Privacy, and Trust in Open-Source Ecosystems and Standards; Security Testing and Assurance for LLMs
+  and Agents; Security of Space and Satellite Systems. Friday 26 March: Binary Analysis Research; LLM
+  Assisted Security and Trust Exploration; Quantum Security and Privacy; Measurements, Attacks, and
+  Defenses for the Web.
+- **Registration for Seoul** is open; early-bird rates end **15 January 2027** (source 15).
+- **Presentation:** the call says authors "must ensure that their papers will be presented at the
+  conference according to the conference participation policy" (source 2).
 - **Leadership**: General Chairs Mauro Conti and Roberto Perdisci; Program Chairs Ivan
   Martinovic and Martina Lindorfer (source 12).
 - **NDSS paper DOIs use the Internet Society prefix 10.14722** (cross-checked via the
@@ -125,16 +140,18 @@ Every one is a cycle snapshot, not a rule.
 - NDSS 2026 Friday workshops reportedly included LAST-X and FUZZING alongside BAR, USEC, and
   MADWeb (institutional news coverage; the official co-located-events page is source 7).
 
-## 待核实 (could not be verified live on 2026-11-24)
+## Recheck each cycle (current state read 2026-12-28)
 
-- **NDSS 2028**: call, cycles, dates and location (no `ndss2028` pages exist).
-- The **2027 co-located workshop list** for Seoul.
-- Whether the 2027 badge set is identical to 2026's (the 2027 call names badges but not
-  their labels).
-- Attendance/presentation obligations for accepted papers (the call refers to a
-  "conference participation policy" not read here) and registration terms for Seoul.
-- The fall-cycle early-reject notification date (the 2027 call lists Round 1 reviews
-  18 September - 13 October but no separate early-reject date).
+- **NDSS 2028**: call, cycles, dates and location are not published (`/ndss2028/` returns 404).
+- **Conference participation policy**: the 2027 call names it but does not link it, and neither the
+  registration page nor the terms page states an author presentation rule. Ask the chairs if you cannot
+  attend in person.
+- **Refunds**: the two official pages disagree. The registration page gives 50% for requests from
+  1 February and nothing from 1 March 2027; the terms page
+  (<https://www.ndss-symposium.org/ndss2027/attend/terms-and-conditions-of-attendance-and-participation/>,
+  read 2026-12-28) gives 50% on or before 31 January and nothing from 1 February. Plan on the stricter one.
+- **Fall early-reject date**: the 2027 call lists Round 1 reviews 18 September - 13 October and states no
+  separate early-reject date.
 
 ## Still cycle-volatile
 
@@ -152,9 +169,9 @@ python3 tools/venue_rules.py --check fails if the two disagree.
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "NDSS 2027",
-  "verified": "2026-11-24",
+  "verified": "2026-12-28",
   "rules": {
-    "main_text_pages_max": {"value": 13, "source": "https://www.ndss-symposium.org/ndss2027/submissions/call-for-papers/", "note": "NDSS 2027 (latest published call; NDSS 2028 not out as of 2026-11-24): excluding the optional Ethics Considerations section, references and appendices"},
+    "main_text_pages_max": {"value": 13, "source": "https://www.ndss-symposium.org/ndss2027/submissions/call-for-papers/", "note": "NDSS 2027 (latest published call; NDSS 2028 not out as of 2026-12-28): excluding the optional Ethics Considerations section, references and appendices"},
     "page_limit_includes_references": {"value": false, "source": "https://www.ndss-symposium.org/ndss2027/submissions/call-for-papers/"},
     "review_mode": {"value": "double-blind", "source": "https://www.ndss-symposium.org/ndss2027/submissions/call-for-papers/", "note": "third-person self-citation; violations rejected without review"},
     "required_statements": {"value": [], "source": "https://www.ndss-symposium.org/ndss2027/submissions/call-for-papers/", "note": "no statement is mandatory for every paper"},

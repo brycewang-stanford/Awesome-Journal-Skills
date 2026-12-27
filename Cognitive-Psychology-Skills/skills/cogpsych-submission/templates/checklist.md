@@ -35,19 +35,20 @@ abstract limit, review model, current editor, declarations) on the official guid
 - [ ] A **model-comparison table** (criteria + free-parameter counts) is included
 - [ ] Exhibits are self-contained (Ns, trials, units, intervals defined) and accessible (colorblind-safe / grayscale-legible)
 
-## 6. Open science, code & declarations (Elsevier policy)
+## 6. Open science & code (encouraged by the journal; this pack's bar is higher)
 - [ ] **Data** deposited with a **DOI** + codebook (or a justified, documented restriction)
 - [ ] **Model-fitting code** + analysis scripts deposited; seeds set, versions pinned; fits **regenerate in a fresh session** (run log included)
 - [ ] **Materials** (stimuli, item pools, task/counterbalancing) deposited with a DOI
 - [ ] **Preregistration** linked where applicable; confirmatory vs. exploratory consistent
 
 ## 7. Front matter & format
-- [ ] Abstract present (confirm current length/structure on the official page); keywords included
+- [ ] Abstract ≤ 250 words; 1–7 English keywords
+- [ ] Highlights in a separate editable file with "highlights" in its name (3–5 bullets, ≤ 85 characters each)
 - [ ] APA-style statistical reporting and references; Elsevier formatting per the guide for authors
 - [ ] A continuous, integrative narrative (experiments cohere; the model is integrated, not appended)
 
 ## 8. Declarations & final
-- [ ] **Declaration of competing interest** completed; funding and author-contribution statements included
+- [ ] **Declaration of competing interest** completed in Elsevier's declarations tool and the Word file uploaded; funding and author-contribution statements included
 - [ ] Required ethics/consent statements per Elsevier policy
-- [ ] Confirmed not under review elsewhere; AI not listed as an author
+- [ ] Confirmed not under review elsewhere; generative-AI use declared if any; AI not listed as an author
 - [ ] Co-author sign-off; corresponding author designated; suggested reviewers as the system requests

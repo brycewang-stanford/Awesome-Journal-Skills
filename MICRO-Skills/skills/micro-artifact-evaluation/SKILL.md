@@ -1,6 +1,6 @@
 ---
 name: micro-artifact-evaluation
-description: Use when preparing a MICRO artifact for post-acceptance evaluation — packaging simulators, configs, traces, and scripts so evaluators can regenerate the paper's figures, targeting the ACM Available/Functional/Reproducible badges, handling licensed workloads and long simulations, and earning the optional artifact appendix.
+description: Use when preparing a MICRO artifact for post-acceptance evaluation — packaging simulators, configs, traces, and scripts so evaluators can regenerate the paper's figures, targeting the ACM Available/Functional/Results Reproduced badges, handling licensed workloads and long simulations, and earning the optional artifact appendix.
 ---
 
 # MICRO Artifact Evaluation
@@ -23,6 +23,9 @@ proprietary. Re-check the calendar for the next edition.
 | Artifact Available | Deposited on a **public archival repository** — Zenodo, FigShare, Dryad named in 2025 | A GitHub repo alone fails; it is not archival. Deposit a tagged snapshot, keep GitHub as the living mirror |
 | Artifact Functional | Documented, complete, exercisable | Simulator builds on a clean machine — your decade of dotfiles is not in the package |
 | Results Reproduced | Evaluators regenerate the paper's main claims | Simulation *time* is the enemy: full SPEC runs take days-weeks; provide a subset path |
+
+The 2026 AE submission itself is the paper (not necessarily final) plus a two-page
+appendix, so draft the appendix before the AE deadline, not at camera-ready.
 
 Papers passing AE also earn (2025 and 2026 pages) the right to a **two-page-max
 artifact appendix in the camera-ready, free of charge** — reproduction instructions
@@ -62,7 +65,7 @@ an evaluator who awards the badge.
 - **SPEC CPU binaries/inputs cannot be redistributed.** Ship the trace-generation
   recipe (tool version, SimPoint parameters, flags) plus, where licensing allows,
   the derived traces; otherwise document how an evaluator with a SPEC license
-  regenerates them, and rest the Reproducible claim on shippable workloads.
+  regenerates them, and rest the Results Reproduced claim on shippable workloads.
 - **Proprietary RTL or PDK data** (synthesis libraries are NDA'd): report the flow
   and constraints, mark the RTL numbers as not independently reproducible, and
   scope the badge request to the simulation results. Honest scoping beats a
@@ -78,7 +81,7 @@ an evaluator who awards the badge.
 | Numbers regenerate but differ slightly | Simulator nondeterminism or a config drifted after paper freeze | Determinism check + tagged commit at submission (`micro-reproducibility`) |
 | Evaluator cannot find which command makes which figure | README written for the authors, not strangers | Figure-to-command map, tested by a labmate who did not build the artifact |
 | Full run exceeds the AE window | No tiering | `smoke`/`key`/`full` entry points with honest runtime labels |
-| Licensed inputs block everything | SPEC traces shipped nowhere, no fallback | Shippable-workload subset carrying the Reproducible claim |
+| Licensed inputs block everything | SPEC traces shipped nowhere, no fallback | Shippable-workload subset carrying the Results Reproduced claim |
 
 A dry run fixes four of the five: hand the package to someone outside the project
 with only the README, and watch — silently — where they stall.
@@ -116,7 +119,7 @@ exist — AE prep is then a de-anonymization pass plus the archival deposit.
 ## Output format
 
 ```text
-[Badge plan] Available: deposit target · Functional: yes/no · Reproducible: scoped to <claims>
+[Badge plan] Available: deposit target · Functional: yes/no · Results Reproduced: scoped to <claims>
 [Entry points] smoke/key/full runtimes measured on clean machine: <times>
 [Figure map] figures with regenerate-commands: N/M
 [Unshippables] licensed inputs + documented workaround each

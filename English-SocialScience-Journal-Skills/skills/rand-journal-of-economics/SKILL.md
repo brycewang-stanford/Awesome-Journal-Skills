@@ -45,11 +45,13 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Official author guidelines: https://www.rje.org/submissions.html (read 2026-12-27).
 - Verified essentials, as of that date:
   - Main text of at most 40 double-spaced pages, excluding appendices and references; appendices for publication plus references of at most 10 pages; 50 pages in total. Abstract of at most 100 words.
-  - An Editor screens the paper; if not returned, it goes to two anonymous referees. The page does not say whether authors are anonymous too.
+  - An Editor screens the paper; if not returned, it goes to two anonymous referees. Review is single-anonymized (https://www.wiley.com/en-gb/journal-finder/journal/rand, read 2026-12-28): referees see the authors' names.
   - Submission fee US$200, paid before submitting (amount seen only in a search rendering of the Wiley author page); non-refundable since January 1, 2026.
   - Declare at submission any financial support or relationships that may pose a conflict of interest.
+  - Data sharing is encouraged (Wiley Journal Finder page above); no data or code deposit requirement is stated.
+  - AI use is disclosed at submission under Wiley's guidelines (https://www.wiley.com/publishing/article/ai-guidelines, read 2026-12-28); simple grammar correction and formatting are typically exempt. rje.org states no AI rule of its own.
 - For the full workflow install `rje-skills`.
-- Not stated on the pages read: JEL codes, keywords, an AI-use policy, and any data or code deposit requirement. Confirm on the submission system (Wiley Research Exchange).
+- Not stated on the pages read: JEL codes and keywords. Confirm on the submission system (Wiley Research Exchange).
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check

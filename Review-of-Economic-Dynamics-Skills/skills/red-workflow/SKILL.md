@@ -14,7 +14,7 @@ description: Use when mapping the end-to-end lifecycle of a Review of Economic D
 ## The lifecycle (RED-specific)
 
 1. **Scope check** — Is the question dynamic and quantitative, studied through a dynamic model
-   (theoretical, computational, or empirical)? RED's scope is defined by method/lens, not subfield. → `red-topic-selection`
+   (theoretical, computational, or empirical)? This pack reads RED's scope as method/lens, not subfield. → `red-topic-selection`
 2. **Position** — Place the paper in the dynamic-economics / SED literature. → `red-literature-positioning`
 3. **Frame the contribution** — What is the marginal quantitative/dynamic advance? → `red-contribution-framing`
 4. **Identification / model logic** — Assumptions and regularity conditions (theory), or causal
@@ -29,7 +29,7 @@ description: Use when mapping the end-to-end lifecycle of a Review of Economic D
 
 ## Anti-patterns
 
-- Treating RED like a generalist top-5 venue and ignoring its method-defined scope
+- Treating RED like a generalist top-5 venue and ignoring its focus on dynamic economics
 - Forgetting the per-submission fee gates the review (no fee paid → no review)
 - Leaving the replication archive or Option C data statement to the accepted stage when the policy expects code-first discipline
 
@@ -64,7 +64,7 @@ RED PIPELINE — [paper short title]
 ```
 
 Gates G3–G6 are where RED differs most from a generalist target: they exist because SED-community
-referees re-derive calibrations and sometimes re-execute code.
+referees may re-derive calibrations or re-execute code.
 
 ## Sequencing rules specific to RED
 

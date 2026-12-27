@@ -13,7 +13,7 @@ description: Use after a Journal of Monetary Economics (JME) revise-and-resubmit
 
 ## What an R&R means at JME
 
-An R&R at JME is a **strong signal** — editors invite a resubmission **only when they judge at least a 50% likelihood of ultimate publication.** But it is **not** a green light to iterate forever. The defining rule is **"up or out": the resubmission must result in acceptance or rejection — there is no second round of revise-and-resubmit.** Your one revision has to **fully resolve** the editors' and (typically two) referees' concerns. Treat every substantive comment as decision-relevant; an unaddressed major point can flip the outcome to reject because there is no further round to fix it.
+An R&R at JME is a **strong signal** — editors invite a resubmission **only when they judge at least a 50% likelihood of ultimate publication.** But it is **not** a green light to iterate forever. The defining rule is **"up or out": the resubmission must be rejected or accepted, at most subject to a specified plan of further revisions — there is no second open-ended revise-and-resubmit.** Your one revision has to **fully resolve** the editors' and (typically two) referees' concerns. Treat every substantive comment as decision-relevant; an unaddressed major point can flip the outcome to reject because there is no further round to fix it.
 
 Because review is **single anonymized** (referees know who you are), keep the tone collegial and precise, and address each referee directly.
 
@@ -32,7 +32,7 @@ Because review is **single anonymized** (referees know who you are), keep the to
 - [ ] New robustness placed in the online supplement; body still ≤40 pages / ≤10 exhibits
 - [ ] Tone collegial and direct (single-blind: referees know you)
 - [ ] No fee due on resubmission (JME charges none for revisions)
-- [ ] You understand this is the **only** revision — accept or reject follows
+- [ ] You understand this is the **only** open revision — reject or accept (possibly with set revisions) follows
 
 ## Anti-patterns
 

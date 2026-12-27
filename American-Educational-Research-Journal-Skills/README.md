@@ -44,7 +44,7 @@ AERJ's constraints differ from a narrow specialty journal or a methods journal:
 | Methods               | Quantitative, qualitative, and mixed methods — judged on their own terms      | Do not force one template onto every paper                       |
 | Publisher / owner     | **SAGE** / **AERA**                                                           | Submitted via **ScholarOne Manuscript Central**                  |
 | Review model          | **Masked (anonymous)**                                                        | Remove names and funding sources; names only on the title page file |
-| Fee                   | **No fee to publish or submit** stated; SAGE Choice gold OA available for a fee | Do not budget a submission fee; verify OA terms                 |
+| Fee                   | **No fee to publish or submit** stated; SAGE Choice gold OA optional (USD 3,640 in 2026) | Do not budget a submission fee; verify OA terms                 |
 | Length                | Manuscripts **maximum 50 pages** (double-spaced, 12-pt, 1" margins, inclusive) | Plan length including tables, figures, notes, references         |
 | Abstract              | **100–120 words**                                                             | Tight abstract; 3 to 5 keywords is typical                       |
 | Style                 | **APA 7th edition** (author-date)                                             | Reference list too; not Chicago, AERA-house, or SAGE Harvard     |

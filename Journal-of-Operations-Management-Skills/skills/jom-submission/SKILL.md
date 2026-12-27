@@ -14,7 +14,7 @@ description: Use when preparing a Journal of Operations Management (JOM) submiss
 
 ## Where and how
 
-Submit through the **Wiley Research Exchange (ReX)** portal at `wiley.atyponrex.com/journal/JOOM`. **Submission fee: 待核实** — the JOM author pages mention none, but no official page says there is none, so check the portal before you submit. Open access is optional: an APC applies only if you choose a Creative Commons licence (CC BY, CC BY-NC or CC BY-NC-ND) instead of the standard copyright agreement (amount 待核实, confirm on the Wiley JOM page).
+Submit through the **Wiley Research Exchange (ReX)** portal at `wiley.atyponrex.com/journal/JOOM`. **Submission fee: 需复核** — the JOM author pages mention none, but no official page says there is none, so check the portal before you submit. Open access is optional: an APC applies only if you choose a Creative Commons licence (CC BY, CC BY-NC or CC BY-NC-ND) instead of the standard copyright agreement (amount 需复核, confirm on the Wiley JOM page).
 
 ## The cover-letter protocol (prescriptive — do not skip)
 
@@ -27,15 +27,15 @@ JOM's cover letter has unusual, mandatory requirements:
 
 ## The required checklist
 
-A completed **submission checklist** must accompany the manuscript — "Submissions will not be considered in the absence of this checklist." Complete every item before uploading (see `templates/checklist.md`).
+A completed **submission checklist** must accompany the manuscript — "Submissions will not be considered in the absence of this checklist." It is JOM's own form, on the jom-hub author-guidelines page; `templates/checklist.md` is this pack's self-check and does not replace it.
 
 ## Double-anonymous (asymmetric) anonymization
 
-Review is double-anonymous with an asymmetric rule: author identities are shared with the **Editors-in-Chief and Department Editors** but **not** with reviewers or Associate Editors. Practically: strip author names, affiliations, acknowledgements, and self-identifying citations/file metadata from the manuscript, while supplying full identities in the portal's author fields.
+Review is double-anonymous with an asymmetric rule: author identities are shared with the **Editors-in-Chief and Department Editors** but **not** with reviewers or Associate Editors. Practically: strip author names, affiliations, acknowledgements, and self-identifying citations/file metadata from the manuscript, while supplying full identities in a separate title-page file (names, affiliations, contact information, acknowledgments) and the portal's author fields.
 
 ## Format compliance
 
-Double-spaced, single-column, 11-point, one-inch margins, numbered pages, no running headers/footers; **~40-page** guidance (over-long manuscripts are returned for streamlining); **APA** style; Wiley **Data Availability Statement** required for research/synthesis articles; ORCID linked.
+Double-spaced, single-column, 11-point, one-inch margins, numbered pages, no running headers/footers; **~40-page** guidance including references and for-print appendices, online supplements excluded (over-long manuscripts are returned for streamlining); **APA** style; Wiley **Data Availability Statement** required for research/synthesis articles. The author team must keep the data and code needed to replicate the results for at least 10 years, in vendor-neutral formats such as csv and txt.
 
 ## Checklist
 
@@ -44,10 +44,11 @@ Double-spaced, single-column, 11-point, one-inch margins, numbered pages, no run
 - [ ] ≥3 Associate Editors and ≥3 ERB reviewers recommended, conflict-free
 - [ ] AI / dissertation / prior-data / prior reject-and-resubmit disclosures made
 - [ ] Manuscript fully anonymized (names, affiliations, metadata, self-cites)
+- [ ] Separate title-page file with author contact information
 - [ ] Completed JOM submission checklist attached
 - [ ] ~40 pp, double-spaced 11-pt, one-inch margins, APA, no headers/footers
 - [ ] Similarity: single-source <1%, overall <15% (or justified in cover letter)
-- [ ] Data Availability Statement included; ORCID linked
+- [ ] Data Availability Statement included
 
 ## Submission-package readiness table
 
@@ -71,7 +72,7 @@ A JOM submission is returned without review if mandatory elements are missing. T
 
 ## Worked vignette: assembling a clean cover letter
 
-A team submitting an archival operations study marks Inter-organizational Operations preferred and Operational Systems alternate, names three conflict-free AEs and three ERB reviewers, and discloses a prior conference version plus prior, non-overlapping use of the dataset (illustrative). They report an iThenticate score of 12% with no single source above 1%, so no justification paragraph is needed. They confirm double-spaced 12-point with no headers, attach the completed checklist, and include the Wiley Data Availability Statement. That package clears the portal's mechanical gate and routes cleanly to the Department Editor.
+A team submitting an archival operations study marks Inter-organizational Operations preferred and Operational Systems alternate, names three conflict-free AEs and three ERB reviewers, and discloses a prior conference version plus prior, non-overlapping use of the dataset (illustrative). They report an iThenticate score of 12% with no single source above 1%, so no justification paragraph is needed. They confirm double-spaced 11-point with no headers, attach the completed checklist, and include the Wiley Data Availability Statement. That package clears the portal's mechanical gate and routes cleanly to the Department Editor.
 
 ## Referee and editor friction points to pre-empt
 

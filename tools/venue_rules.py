@@ -71,6 +71,11 @@ NUMERIC_KEYS = {
 }
 ENUM_KEYS = {
     "review_mode": {"double-blind", "single-blind", "open", "triple-blind"},
+    # What may stay in a blind manuscript although most venues want it removed; leave the key
+    # out unless an official page says so. preflight still reports everything else.
+    #   funding-without-institution: funding lines, with the authors' institution hidden
+    #   ai-disclosure-only: an acknowledgments section that holds nothing but AI-use disclosure
+    "blind_acknowledgments": {"funding-without-institution", "ai-disclosure-only"},
     "cover_letter": {"required", "optional", "discouraged"},
     "abstract_format": {"structured", "unstructured", "either"},
     "significance_stars": {"prohibited", "discouraged", "allowed"},
@@ -179,6 +184,8 @@ def validate(pack: str, block: dict, prose: str, today: dt.date) -> list[str]:
         elif key in ENUM_KEYS:
             if value not in ENUM_KEYS[key]:
                 errs.append(f"{where}: {value!r} not in {sorted(ENUM_KEYS[key])}")
+            elif key == "blind_acknowledgments" and (rules.get("review_mode") or {}).get("value") not in {"double-blind", "triple-blind"}:
+                errs.append(f"{where}: only for a venue whose review_mode is double-blind or triple-blind")
         elif key in BOOL_KEYS:
             if not isinstance(value, bool):
                 errs.append(f"{where}: value must be true/false")

@@ -11,7 +11,7 @@ without importing empirical-venue machinery.
 | --- | --- |
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | Study a before-to-after rewrite of a learning-theory abstract/introduction into the COLT first-pages arc. Fictional paper; no policy invented. |
 | [`exemplars/library.md`](exemplars/library.md) | Position against real COLT papers verified on PMLR, organized by result type and technique, with volume-trap guardrails. |
-| [`official-source-map.md`](official-source-map.md) | Check which COLT facts in this pack are verified (with sources and each source's access date) and which remain 待核实. |
+| [`official-source-map.md`](official-source-map.md) | Check which COLT facts in this pack are verified (with sources and each source's access date) and which are not published yet. |
 | [`external_tools.md`](external_tools.md) | Jump to the live CFP, portal status, PMLR volumes, and the do-not-infer list. |
 | [`code/README.md`](code/README.md) | Adapt the shared ML-conference kit to COLT's illustration-only code norms. |
 

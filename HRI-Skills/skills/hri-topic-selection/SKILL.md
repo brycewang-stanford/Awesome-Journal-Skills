@@ -23,7 +23,10 @@ Apply both. HRI wants **a person and a robot interacting**.
 2. **Human-in-the-loop test.** Is a *person* interacting with the robot, and is the paper's claim
    about that interaction? If the contribution is autonomy, control, perception, or learning
    evaluated **without a human** (benchmarks, trajectories, success rates), it belongs at
-   **ICRA/IROS/CoRL**, even if the long-term motivation is human-facing.
+   **ICRA/IROS/CoRL**, even if the long-term motivation is human-facing. The claim must concern the
+   interaction, but not every track needs a user study: the HRI 2027 call does not require one in
+   Technical, Systems, or theory papers (a Technical paper without a physical robot owes a "pathway to
+   deployment").
 
 Pass both and you are plausibly at HRI. Fail the first → CHI (or a design/AI venue). Fail the
 second → a robotics/learning venue. Pass both but the human is incidental → reconsider whether the
@@ -35,12 +38,12 @@ human study is real or decorative.
 | --- | --- | --- |
 | Interaction with an embodied robot, evaluated with people | **HRI** | — |
 | A general HCI/UI interaction with no robot embodiment | **CHI** | No robot; HRI requires embodiment |
-| Robot autonomy/control/perception/learning, no human study | **ICRA / IROS / CoRL** | No human-in-the-loop; HRI wants the interaction |
+| Robot autonomy/control/perception/learning, no claim about the interaction | **ICRA / IROS / CoRL** | No human-in-the-loop; HRI wants the interaction |
 | Robot-and-human *communication* with an engineering-comms framing | **RO-MAN** | RO-MAN overlaps; HRI is more selective and study-centric — a judgment call, decide by community fit |
 | Human-*agent* interaction where the agent is not a robot | **HAI** | Embodiment/robot focus is weaker |
 | A mature, extended study or synthesis better as an archival article | **THRI** (journal) | HRI is an 8-page conference paper, not a journal article |
 | A dataset, code release, or replication study as the contribution | **HRI Short Contributions** (4 pages) | Reviewed like full papers, but for sharing and replication |
-| Early-stage result or new idea, not yet a full study | **HRI Late-Breaking Reports** | Full papers need a complete, defensible study |
+| Early-stage result or new idea, not yet a full study | **HRI Late-Breaking Reports** | Full papers are expected to be mature and complete |
 | Bold, provocative, or unconventional work / methods | **HRI alt.HRI** | The main track expects standard rigor; alt.HRI invites the unorthodox |
 
 The **RO-MAN vs HRI** and **CHI vs HRI** calls are the frequent ones. Decide RO-MAN/HRI by
@@ -73,7 +76,7 @@ want judged, and make that contribution unmistakable on the first page.
 ## The re-label test (does it survive as an HRI paper?)
 
 Ask: *if I removed the robot, would the contribution survive?* If yes, it is probably a CHI/ML/
-psychology paper wearing a robot costume. And: *if I removed the human study, would the contribution
+psychology paper wearing a robot costume. And: *if I removed the human interaction, would the contribution
 survive?* If yes, it is probably an ICRA/IROS systems paper. An HRI paper is one where **both the
 robot and the human interaction are load-bearing**.
 
@@ -92,7 +95,7 @@ through.
 ```text
 [Venue decision] HRI / CHI / ICRA-IROS-CoRL / RO-MAN / HAI / THRI / other
 [Both gating tests] robot embodiment: yes/no · human-in-the-loop: yes/no
-[Re-label test] survives without robot? without human study? (both should be "no")
+[Re-label test] survives without robot? without human interaction? (both should be "no")
 [Track] User Studies / Technical / Design / Theory and Methods / Systems — why
 [If not HRI] recommended venue + reason
 [Calendar fit] complete by the full-paper deadline? else Short Contributions/LBR/alt.HRI/next cycle

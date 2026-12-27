@@ -33,8 +33,8 @@ tool paper's artifact bar, and vice versa. If unsure, run `tacas-topic-selection
 - **Springer LNCS `llncs.cls`**, unmodified. This is the LNCS path, not ACM `acmart` or IEEE
   `IEEEtran` — do not carry a template habit from a sibling venue.
 - **Page limit for your category** (18 or 6), counting all text and figures but **not** references
-  or an end appendix. Material that does not fit may go in the appendix and/or a supplementary
-  website, with access enabled and license clear.
+  or an end appendix. Material that does not fit may go in the appendix; the 2026 TACAS page also
+  allowed a supplementary website, with access enabled and license clear, which the 2027 call does not mention.
 - **Data availability statement**: mandatory in every ETAPS proceedings paper, just before the references,
   outside the page limit. Write it for the submission; keep it anonymous in a research paper.
 - Margins, font, and spacing are fixed by `llncs.cls`; recover space by editing, never by shrinking
@@ -76,7 +76,7 @@ needs a DOI archive by that date. Submission is on OpenReview, not EasyChair. Pl
 | Finding at audit time | Severity | Real fix |
 |---|---|---|
 | Wrong category for the contribution | Held to the wrong bar | Re-scope to research / case-study / tool / tool-demo before submitting |
-| Over the category page limit | Desk-reject-grade | Cut or move to appendix/website; references and appendix do not absorb body text |
+| Over the category page limit | Desk-reject-grade | Cut or move to the appendix; references and appendix do not absorb body text |
 | `llncs.cls` altered (margins, font) | Format violation | Recompile clean, recover space editorially |
 | Research paper not anonymized | Possible desk rejection | Strip names, third-person self-cites, scrub PDF metadata |
 | Conflicts of interest not declared, or falsely declared | Possible desk rejection | Declare them in the submission system against the TACAS page's list |

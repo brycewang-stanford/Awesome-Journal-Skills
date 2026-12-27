@@ -14,8 +14,8 @@ biological diversity** — with the contribution **front-loaded** and the so-wha
 transferable**, not local-only (`conbio-writing-style`, `conbio-conservation-relevance-and-implications`,
 `conbio-topic-selection`).
 
-**Illustrative paper (fictional):** *"Restored hedgerows recover farmland-bird occupancy within five
-years across a fragmented agricultural region."* Fictional setting: a fictional agricultural region where
+**Illustrative paper (fictional):** *"Recovery of farmland-bird occupancy within five years of
+hedgerow restoration across a fragmented agricultural region."* Fictional setting: a fictional agricultural region where
 land managers can replant field-edge hedgerows; we (fictionally) tracked occupancy of a guild of
 farmland birds before and after restoration. **Every figure is invented for teaching.**
 

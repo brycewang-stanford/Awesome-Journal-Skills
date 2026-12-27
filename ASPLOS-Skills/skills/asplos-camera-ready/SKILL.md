@@ -8,7 +8,7 @@ description: Use when converting an ASPLOS acceptance or Major Revision decision
 The camera-ready deadline at ASPLOS 2027 sits roughly **six weeks after
 notification** — verified indirectly, via the CFP's statement that Major Revisions
 are resubmitted "at the camera ready deadline (6 weeks from notification)"
-(re-read 2026-12-27; the exact camera-ready date is 待核实 and arrives with the
+(re-read 2026-12-27; the CFP states no exact date, which arrives with the
 acceptance email). **Page allowance (CFP): two extra pages, so 13, at no charge, for
 accepted papers and for major revisions; accepted papers may buy one or two more.**
 The window is shared by two very different tasks, so the first step is knowing which
@@ -58,7 +58,8 @@ pdfinfo final.pdf | grep -iE 'author|creator'   # metadata now SHOULD name you
   corrupt citation records for years.
 - ASPLOS proceedings publish in the ACM DL in multiple volumes per edition under
   the multi-cycle model; your cycle determines your volume. Production workflow
-  details (TAPS or classic) for 2027: 待核实 with the acceptance instructions.
+  details (TAPS or classic) are not stated in the 2027 CFP (read 2026-12-27); take them
+  from the acceptance instructions.
 - **Every author needs an ORCID iD** to complete ACM publishing.
 - **Open-access charge:** ACM papers are 100% open access. If no participating ACM Open
   institution covers the paper, the 2027 subsidized APC is **$500 (ACM/SIG member)** or
@@ -91,8 +92,8 @@ Camera-ready is when artifact evaluation converges with the paper
 
 The CFP expects one author of each accepted paper to attend Heraklion (April 11-15,
 2027) and present in person, unless all authors face serious limits such as visas,
-care-giving, or disability. Registration fees and any remote option were 待核实 on
-2026-12-27 — read the acceptance email's requirements before booking or skipping travel.
+care-giving, or disability. Registration fees were not posted on 2026-12-27, and the
+CFP mentions no remote option (ASPLOS 2026 had none) — read the acceptance email's requirements before booking or skipping travel.
 
 ## Final-build quality gate
 
@@ -130,5 +131,5 @@ Run on the exact PDF going to production, not the working draft:
 [De-anonymization] diff complete · residue sweep clean: Y/N
 [ACM forms] rights done · title/author exact-match verified: Y/N
 [Artifact] deposit public + DOI minted · appendix synced · badges per instructions
-[Pages] body ≤ 13 (+1-2 purchased) · artifact appendix ≤ 2 · [待核实] camera-ready date / registration fee
+[Pages] body ≤ 13 (+1-2 purchased) · artifact appendix ≤ 2 · camera-ready date / registration fee: from the acceptance email
 ```

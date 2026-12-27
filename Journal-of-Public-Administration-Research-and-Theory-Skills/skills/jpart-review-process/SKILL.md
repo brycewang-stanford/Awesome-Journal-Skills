@@ -1,6 +1,6 @@
 ---
 name: jpart-review-process
-description: Use to understand how the Journal of Public Administration Research and Theory (JPART) evaluates a manuscript — double-blind review, desk screening on theory and fit, the reject / R&R / accept decision categories, and the PMRA/OUP editorial context. Sets expectations and shapes the paper to survive review; it does not contact editors.
+description: Use when you need to understand how the Journal of Public Administration Research and Theory (JPART) evaluates a manuscript — double-blind review, likely desk-screening grounds on theory and fit, typical reject / R&R / accept outcomes, and the PMRA/OUP editorial context. Sets expectations and shapes the paper to survive review; it does not contact editors.
 ---
 
 # Review Process (jpart-review-process)
@@ -22,15 +22,15 @@ advice on how to proceed.
 1. **Double-blind.** Reviewers do not know the authors and authors do not know reviewers. Anonymize the
    manuscript accordingly (see `jpart-submission`): cite your own work in the third person, keep
    acknowledgments/funding on the separate title page only.
-2. **Desk screening first.** The editors screen for fit before external review. The decisive grounds are
-   typically:
+2. **Desk screening first.** The editors screen for fit before external review. The official pages do
+   not list the grounds; in practice the decisive ones are typically:
    - **Theory** — no public-management theory contribution; a finding with no mechanism or "implications
      for theory." JPART's abstract template makes the theory slot explicit; an empty slot is a red flag.
    - **Fit** — really a PAR (broad/practitioner) or JPAM (policy-analysis) paper, or comparative
      institutions better suited to Governance.
    - **Rigor / completeness** — design cannot support the claim; missing a key element of a research article.
 3. **External review.** Papers passing the desk go to expert public-management reviewers.
-4. **Decision categories:** **reject**, **revise and resubmit (R&R)**, or **accept** (acceptance after
+4. **Typical decision categories** (the official pages do not list them): **reject**, **revise and resubmit (R&R)**, or **accept** (acceptance after
    one or more R&R rounds is the norm). Decisions rest on the editors' read of the reviews.
 5. **Detailed, developmental reviews.** JPART describes its reviews as providing the basis for the
    decision and advice on how to proceed — read them as a roadmap, not a verdict (see `jpart-rebuttal`).

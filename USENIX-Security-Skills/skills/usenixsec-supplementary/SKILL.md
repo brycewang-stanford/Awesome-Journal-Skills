@@ -9,7 +9,7 @@ USENIX Security does not collect a separate supplement upload; everything textua
 travels in one PDF with a fixed geography, and everything executable lives at the
 locations named in the Open Science appendix. Placement is therefore a reviewing
 decision: material outside the 13-page body has no guarantee of being read. The
-layout below is the '27 rule set (re-read from the live CFP on 2026-11-24); confirm
+layout below is the '27 rule set (re-read from the live CFP on 2026-12-28); confirm
 against the current CFP before restructuring a draft.
 
 ## The four tiers and their reading guarantees
@@ -68,7 +68,7 @@ and desk-level format checks are mechanical.
 
 ```latex
 % Skeleton ('27 rules) — verify against the current template
-\end{document-body}            % ≤ 13 pages ends here
+%                               main body (≤ 13 pages) ends here
 \section*{Ethical Considerations}   % strongly encouraged in '27
 ...
 \section*{Open Science}             % mandatory
@@ -95,8 +95,8 @@ locations, not in the PDF. Two placement rules connect the tiers:
 
 - Page caps and which appendices are mandatory in the current CFP ('27: 13-page body,
   Open Science mandatory, Ethics encouraged, 20 pages total at camera-ready).
-- Appendix ordering relative to references (this changed style between recent
-  cycles at peer venues; don't assume).
+- Appendix ordering relative to references ('26 required both named appendices right after
+  the body and before the references; the '27 call states no order, read 2026-12-28).
 - Whether any separate supplemental upload channel has been introduced.
 
 ## Output format

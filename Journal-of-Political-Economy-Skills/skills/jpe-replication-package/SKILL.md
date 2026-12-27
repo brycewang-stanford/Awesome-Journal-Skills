@@ -38,7 +38,7 @@ description: Use when assembling the data and code replication package for a Jou
 
 - Request the exemption **at first submission**, not at acceptance — JPE requires this timing.
 - You may not need to deposit the data, but you must deposit the **code** and a precise access path so a third party with the same license can reproduce results.
-- Provide a Data Availability Statement and, where feasible, a small simulated dataset matching the schema so the pipeline is executable.
+- Provide a Data Availability Statement and do **at least one** of: give JPE temporary access to the exempted data for its checks, or include a synthetic/simulated dataset that lets users run the code and generate every output (recommended even when access is given).
 - Commit to **preserving the data and code for at least five years** after publication, since they cannot go to the JPE Dataverse.
 - Confidential-data results may require a verification arrangement with the JPE Data Editor; document it.
 

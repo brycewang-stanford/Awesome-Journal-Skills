@@ -44,13 +44,13 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
 - Official author guidelines: https://economics.osu.edu/about-us/journal-money-credit-banking/submission-instructions (facts below from the JMCB depth pack's source map, verified 2026-11-24 on the live Ohio State pages; the Wiley pages could not be read directly).
 - Verified essentials, as of that date:
-  - PDF manuscript and cover letter through Editorial Express (http://editorialexpress.com/jmcb), with a title page giving each author's name, title, and affiliation.
+  - PDF manuscript and cover letter through Editorial Express (http://editorialexpress.com/jmcb), with a title page giving each author's name, title, and affiliation. Review is single-anonymized ([Wiley journal page](https://www.wiley.com/en-us/journal-finder/journal/jmcb), read 2026-12-28).
   - "Strongly recommend" no more than 40 pages at 1.5 line spacing, including references, figures, and tables but not the online appendix; excessively long submissions may be summarily rejected.
   - Fee of USD 150 (subscribers) or USD 200 (non-subscribers), refunded minus USD 50 if declined without referees; no fee for a resubmitted revision.
   - If the data cannot be shared publicly, request a data exemption at submission; authors of accepted papers send final files, data, and code to the editorial office.
   - Not stated on those pages: review mode, abstract limit, JEL codes.
 - For the full workflow install `jmcb-skills`.
-- Re-check abstract/JEL requirements, anonymization expectations (the title page names the authors), reference style, and the online-appendix policy.
+- Re-check abstract/JEL requirements, reference style, and the online-appendix policy.
 - Re-check the current replication/data-deposit expectation.
 - If the live official instructions conflict with this skill, the official instructions win.
 

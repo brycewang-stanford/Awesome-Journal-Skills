@@ -39,7 +39,7 @@ Standard full structure: **Introduction → Theory & Hypotheses → Methods → 
 
 ## House style (verify against the current AOM Style Guide)
 
-- Follow AOM/APA-style conventions for citations, headings, and references as specified in the current AMJ Style Guide for Authors.
+- Follow the conventions for citations, headings, and references in the current AOM Style Guide for Authors (its own author–date format, not APA).
 - US spelling and AOM heading hierarchy; consistent tense (past tense for what you did/found, present for established theory).
 - The full manuscript should typically fit **~40 double-spaced pages inclusive of all content** (text, references, tables, figures, appendices), **Times New Roman 12-pt, 1-inch margins** — so trimming targets prose and exhibits alike, and a bloated reference list eats into your page budget.
 
@@ -71,7 +71,7 @@ Standard full structure: **Introduction → Theory & Hypotheses → Methods → 
 【Topic sentences】claim-first throughout? exceptions: [...]
 【Terminology】construct names consistent? drift: [...]
 【Structure/signposting】arc intact? gaps: [...]
-【House style】AOM/APA citations & headings: pass/fix
+【House style】AOM citations & headings: pass/fix
 【Length】manuscript vs. ~40-page guideline (all content incl.): ok/trim
 【Next step】amj-submission
 ```

@@ -80,7 +80,7 @@ Then ask the row's self-check question about your own draft.
 
 - **Anna R. Karlin, Nathan Klein, and Shayan Oveis Gharan, "A (Slightly) Improved
   Approximation Algorithm for Metric TSP," STOC 2021 (STOC Best Paper); full
-  version arXiv:2007.01409; journal version Operations Research 72(6), 2023.**
+  version arXiv:2007.01409; journal version Operations Research 72(6), 2024.**
   Verified via the authors' publication records and the arXiv/ACM trail.
   - **Why it is an exemplar:** the improvement is numerically tiny (below 3/2 by
     an explicit ε) and the paper says so in its own title — honesty as framing.

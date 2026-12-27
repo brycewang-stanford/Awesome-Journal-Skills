@@ -6,8 +6,8 @@ description: Use when planning or managing a full OSDI cycle — the December ab
 # OSDI Workflow
 
 Project-manage the OSDI year. All dates below are the verified OSDI '27 pipeline
-(re-verified 2026-11-24 against the live CFP and HotCRP clock) and are one cycle's
-snapshot. As of that date the registration gate is a week away.
+(re-verified 2026-12-28 against the live CFP and HotCRP clock) and are one cycle's
+snapshot. Both December gates have closed; the next date is the March 16 notification.
 
 ## The OSDI '27 pipeline, with what each date actually demands
 
@@ -16,7 +16,7 @@ snapshot. As of that date the registration gate is a week away.
 | Dec 1, 2026, 5:59 pm EST (2:59 pm PST) | Abstract registration (both tracks) | Title, real abstract, authors, conflicts, track, senior reviewer (or exemption) on HotCRP |
 | Dec 8, 2026, 5:59 pm EST (2:59 pm PST) | Complete paper | Final anonymized 12-page PDF (+ optional supplementary files) uploaded |
 | Mar 16, 2027 | Notification | Decision: accept / conditional accept / reject |
-| Artifact deadline — 待核实 | Artifact submission | Archive + AE README ready (accepted papers); '27 call not yet published |
+| Artifact deadline: not published | Artifact submission | Archive + AE README ready (accepted papers); '27 call not out on 2026-12-28, recheck |
 | Jun 3, 2027 | Final papers | Shepherd-approved 14-page PDF (+ references) in the system |
 | Jul 7–9, 2027 | Conference (Baltimore) | Presenter registered at full price and prepared |
 
@@ -61,7 +61,7 @@ Use the review window for work that pays regardless of outcome:
 
 - Prepare the artifact **now** — the latest Call for Artifacts (OSDI '26) explicitly
   encouraged preparing while the paper is under consideration, and its deadline landed
-  about six weeks after notification (`osdi-artifact-evaluation`; '27 dates 待核实).
+  about six weeks after notification (`osdi-artifact-evaluation`; '27 dates not published on 2026-12-28).
 - Keep the testbed image and traces frozen; a conditional accept can mandate new
   experiments on short notice (`osdi-author-response`).
 - Draft the retarget: if rejected, which venue, and what must change beyond formatting.
@@ -84,7 +84,7 @@ Use the review window for work that pays regardless of outcome:
 
 Because OSDI (annual since 2021) and SOSP (annual since 2024) both offer a deadline
 every year, a systems paper is never more than a few months from its next flagship
-shot. Sketch of the circuit as of late 2026 — every row 待核实 against the live
+shot. Sketch of the circuit as of late 2026 — check every row against the live
 CFP before committing, since each venue re-sets dates annually:
 
 | Venue | Historical deadline zone | Check |
@@ -93,7 +93,7 @@ CFP before committing, since each venue re-sets dates annually:
 | SOSP | spring (varies by edition) | sosp.org / SIGOPS pages |
 | NSDI | two deadlines per year (spring + fall) | usenix.org/conference/nsdi<yy> |
 | EuroSys | spring and/or fall (varies) | euro-sys.org |
-| FAST | autumn | usenix.org/conference/fast<yy> |
+| FAST | two deadlines per year (March 16 and September 7, 2027, AoE, for FAST '28; FAST '27's have passed) | usenix.org/conference/fast<yy> |
 | ATC successor (ACM SIGOPS) | new cadence — verify | SIGOPS announcements |
 
 Retargeting rule: one venue hop per revision. Note the collision OSDI '27 called out: a

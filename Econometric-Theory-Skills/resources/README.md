@@ -17,8 +17,8 @@ applied causal estimate.
 | Resource | Use it to... |
 |---|---|
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | Model a theorem-first ET introduction: inference problem, theorem in words, assumptions, limiting law, generality delta, and Monte Carlo as support. Fictional example only. |
-| [`exemplars/library.md`](exemplars/library.md) | Use the verified-cell template and sibling-journal guard before adding real Cambridge Core exemplars. It deliberately keeps unverified rows as `待核实`. |
-| [`official-source-map.md`](official-source-map.md) | Track the official Cambridge pages behind scope, article types, peer-review model, and supplementary-material rules. Volatile items stay marked `待核实` until rechecked. |
+| [`exemplars/library.md`](exemplars/library.md) | Study five web-verified *Econometric Theory* papers by kind of contribution, with a sibling-journal guard. Unverified candidates are omitted; rows added without a check must be marked `待核实`. |
+| [`official-source-map.md`](official-source-map.md) | Track the official Cambridge pages behind scope, article types, peer-review model, and supplementary-material rules. Each item carries its read date; recheck volatile items before submission. |
 | [`external_tools.md`](external_tools.md) | Tooling references for theorem/proof writing, Monte Carlo simulation, reproducibility, and source verification. |
 
 ## Why no generic econometrics code kit

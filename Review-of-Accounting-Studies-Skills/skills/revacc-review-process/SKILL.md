@@ -21,7 +21,7 @@ RAST advertises **prompt turnaround** and — importantly — a stated policy of
 - **Decisions can be terse.** A first-round reject may come with limited feedback; do not read brevity as carelessness — read it as the process working as designed.
 - **An R&R is a strong signal.** An R&R is reserved for papers with a clear path to publication, so it is a meaningful vote of confidence; treat the editor's letter as the binding map (see `revacc-rebuttal`).
 
-Process facts to keep straight: **double-blind** review, **Editorial Manager** portal (the Springer guidelines also mention a switch to a new system, SNAPP), and the **USD $500 fee within 7 days** (desk rejection refunds the fee minus a US$75 admin charge; no further fee on a revise-and-resubmit) — all re-verified 2026-12-27.
+Process facts to keep straight: **double-blind** review, **Editorial Manager** portal (the London Business School page names SNAPP only for the 2026 conference call), and the **USD $500 fee within 7 days** (desk rejection refunds the fee minus a US$75 admin charge; no further fee on a revise-and-resubmit) — all re-verified 2026-12-27.
 
 ## The RAST Conference path
 
@@ -36,7 +36,7 @@ RAST runs an annual **conference**. For the 2025 conference, accepted papers wer
 |--------------|----------|
 | A long, multi-round runway to develop a rough-but-promising paper | TAR or CAR may offer more iterative review than RAST's early-decision policy |
 | A posted data-and-code package and Registered Reports as the headline | JAR |
-| The economics-of-accounting house style and the JAE data archive | JAE |
+| The economics-of-accounting house style | JAE |
 | Equal standing for an analytical/disclosure model with fast turnaround | **RAST** is the natural home |
 
 ## Calibrate and plan

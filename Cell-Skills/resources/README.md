@@ -11,12 +11,11 @@ artifacts, and benchmark against verified *Cell* exemplars. Pair these with the 
 | --- | --- |
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | See a before→after rewrite of a paper **Summary + opening** in Cell house style — the single mechanistic arc, a ≤150-word Summary that names the mechanism and quantifies, plus Highlights / eTOC blurb / Graphical Abstract. Illustrative **fictional** paper; no policy invented. |
 | [`exemplars/library.md`](exemplars/library.md) | Benchmark against **real, web-verified *Cell* papers** organized by method × topic. Design positioning only — no fabricated numbers. Includes a sibling-confusion guard (*Cell* ≠ *Nature*/*Science*/*Molecular Cell*/*Cell Reports*/*Cell Metabolism*). |
-| [`external_tools.md`](external_tools.md) | The pack's authoritative **Cell-specific source map**: data/code deposition repositories (GEO, PDB, PRIDE, Mendeley Data), STAR Methods / RRID / reporting standards, the signature-artifact conventions, and key Cell Press author pages. |
+| [`external_tools.md`](external_tools.md) | Look up tools and standards: data/code deposition repositories (GEO, PDB, PRIDE, Mendeley Data), STAR Methods / RRID / reporting standards, the signature-artifact conventions, and key Cell Press author pages. |
 
-> **Note on the source map.** This pack's authoritative Cell-specific policy + source index lives in
-> [`external_tools.md`](external_tools.md) (deposition, STAR Methods, author guidelines). There is no
-> separate `official-source-map.md` file in this pack; `external_tools.md` is the file the QJE pack's
-> `official-source-map.md` corresponds to here. Always confirm limits and policy against the current
+> **Note on the source map.** This pack's authoritative Cell-specific policy index, with the date each
+> page was read, is [`official-source-map.md`](official-source-map.md). [`external_tools.md`](external_tools.md)
+> covers deposition repositories, STAR Methods, and tools. Always confirm limits and policy against the current
 > [Cell author guidelines](https://www.cell.com/cell/authors) and
 > [STAR Methods guidelines](https://www.cell.com/star-methods).
 

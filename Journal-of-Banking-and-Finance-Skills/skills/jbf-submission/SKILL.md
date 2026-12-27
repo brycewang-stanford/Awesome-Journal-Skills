@@ -19,7 +19,7 @@ description: Use when running the final pre-submission preflight for the Journal
 - Provide editable Word/LaTeX source files; Editorial Manager converts uploaded article files into a single peer-review PDF.
 - First submission has no strict reference-format requirement if references are complete and consistent; JBF's proof-stage style is numbered Elsevier references.
 - Provide **1-7 English keywords**. Keep JEL codes if useful for finance discoverability, but do not treat them as a current JBF hard rule.
-- **Abstract:** concise/factual and **≤150 words** (re-checked 2026-11-24 via search-engine rendering of the Guide; the 2026-06 version of this pack said 250 — re-open the live Guide to confirm).
+- **Abstract:** concise/factual and **≤150 words** (search-engine renderings of the Guide, 2026-11-24 and 2026-12-28).
 - **Highlights:** encouraged, submitted as a separate editable file, **3-5 bullets**, each no more than **85 characters**.
 - **Data:** Elsevier Option C applies. Deposit/cite/link research data or state why data cannot be shared; a data statement is required at submission.
 - **Generative-AI use must be declared**. Free **SSRN** posting is offered (public once past initial desk review).

@@ -9,7 +9,7 @@ description: Use when deciding which jms-* sub-skill to invoke next, or when seq
 
 This is the router. It tells you **which jms-* skill to use at the current stage** of a manuscript aimed at the *Journal of Management Studies* (JMS) — the **Society for the Advancement of Management Studies (SAMS)** journal published by **Wiley**, an internationally oriented, European-rooted outlet for management and organization studies: strategy, organization theory, entrepreneurship, innovation, OB, and the broader study of management. JMS's defining trait is **methodological pluralism**: it publishes strong quantitative *and* strong qualitative / interpretive / process / theory-building work, plus **Point–CounterPoint** debates and **JMS Says** essays. What earns space is a genuine **theoretical contribution** engaged with an organizational phenomenon — the "so what for management theory and practice."
 
-Default assumption: unless the user says otherwise, treat the target as JMS. Tells that you are at JMS and not a sibling: **double-blind review** with full anonymisation; **Harvard author-date** referencing; a typical length of **10,000–13,000 words inclusive of tables/figures/references**; submission via **ScholarOne (mc.manuscriptcentral.com/jmstudies)**; editorial office at **Durham University**; and a house culture that treats a rigorous qualitative case or process study as first-class rather than second-best. Mark volatile specifics `(检索于 2026-06；以官网为准)`.
+Default assumption: unless the user says otherwise, treat the target as JMS. Tells that you are at JMS and not a sibling: **double-blind review** with full anonymisation; **JMS author–date** referencing; a typical length of **10,000–13,000 words inclusive of tables/figures/references**; submission via **ScholarOne (mc.manuscriptcentral.com/jmstudies)**; editorial office at **Durham University**; and a house culture that treats a rigorous qualitative case or process study as first-class rather than second-best. Mark volatile specifics `(检索于 2026-06；以官网为准)`.
 
 ## When to trigger
 
@@ -30,7 +30,7 @@ Default assumption: unless the user says otherwise, treat the target as JMS. Tel
 | The "so what for theory & practice" is not sharp | `jms-contribution-framing` |
 | Tables/figures (or a data structure / process figure) are dense | `jms-tables-figures` |
 | Prose buries the idea; abstract/intro do not land | `jms-writing-style` |
-| Anonymisation, Harvard refs, word count, portal preflight | `jms-submission` |
+| Anonymisation, JMS reference style, word count, portal preflight | `jms-submission` |
 | Want to understand the developmental review timeline / desk-reject odds | `jms-review-process` |
 | Received an R&R; need a response-letter strategy | `jms-rebuttal` |
 
@@ -44,7 +44,7 @@ Default assumption: unless the user says otherwise, treat the target as JMS. Tel
 6. `jms-contribution-framing` — sharpen the "so what for theory & practice"
 7. `jms-tables-figures` — exhibits, data tables, process / data-structure figures
 8. `jms-writing-style` — make the idea land (abstract + intro last)
-9. `jms-submission` — ScholarOne preflight (anonymisation, Harvard, word count)
+9. `jms-submission` — ScholarOne preflight (anonymisation, reference style, word count)
 10. `jms-review-process` — calibrate the developmental, multi-round culture
 11. `jms-rebuttal` — after the R&R
 

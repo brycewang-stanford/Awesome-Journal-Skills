@@ -47,7 +47,7 @@ The RAS ecosystem offers two distinct roads to an ICRA podium, and choosing betw
 them is a real strategic decision, not a formality:
 
 - **Direct ICRA submission.** One deadline per year (mid-September for a
-  late-May/June conference), conference peer review, proceedings in IEEE Xplore,
+  May/June conference), conference peer review, proceedings in IEEE Xplore,
   8 pages including references (ICRA 2026 and 2027).
 - **RA-L (IEEE Robotics and Automation Letters).** Year-round submission, first
   decision targeted within about three months, revise-and-resubmit possible,

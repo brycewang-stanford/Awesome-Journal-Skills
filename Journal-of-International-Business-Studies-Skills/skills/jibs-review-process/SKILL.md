@@ -14,9 +14,9 @@ description: Use when setting expectations for, or interpreting, the Journal of 
 
 ## How the JIBS process works
 
-1. **Editorial desk-screen.** Submissions are first screened by the editorial team for fit and contribution before going to reviewers; weak-fit or phenomenon-free papers can be desk-rejected quickly. (The EIC vision piece reports an approximate ~5-day desk-reject and ~62-day first-decision target — treat as indicative, not guaranteed.)
-2. **Area-editor routing.** JIBS uses a departmental/area-editor structure organized by IB subfield (economics-finance-accounting, strategy, organization & management, marketing & operations, entrepreneurship, political economy/public policy, culture-conflict-cognition, HR/IR). Your keyword/area choice routes the paper; the area editor manages the review and writes the integrative decision.
-3. **Double-blind review.** Authors and reviewers are mutually anonymous; usually multiple reviewers from the relevant IB conversation. The editorial board also includes a Research Methods Advisory Committee and a Societal Impact Advisory Committee as full editors, reflecting JIBS's emphasis on method rigor and impact.
+1. **Editorial desk-screen.** Submissions are first screened by the editorial team for fit and contribution before going to reviewers; weak-fit or phenomenon-free papers can be desk-rejected quickly. (Turnaround times are unconfirmed: no official figure could be read, so check the FAQ file linked from the submission guidelines.)
+2. **Area-editor routing.** JIBS uses area editors, each listed on the editorial board with a named specialty (for example corporate governance, global strategy, international marketing, finance, accounting, entrepreneurship, culture, HRM). Your keyword/area choice routes the paper; the area editor manages the review and writes the integrative decision.
+3. **Double-blind review.** Authors and reviewers are mutually anonymous; usually multiple reviewers from the relevant IB conversation. The editorial board also lists a Research Methods Advisory Committee, which works with the area editors, and a Societal Impact Advisory Committee, which advises the editors, reflecting JIBS's emphasis on method rigor and impact.
 
 ## What reviewers hold you to
 
@@ -26,7 +26,7 @@ JIBS reviews are demanding on a recognizable set of IB-specific points:
 - **Cross-national measurement equivalence and construct validity** — first-order, not an afterthought.
 - **Common-method variance** — survey/same-respondent papers showing CMV symptoms are routinely asked to run validity checks and resubmit (a dedicated CMV editorial exists).
 - **Endogeneity / dynamic endogeneity** — especially for internationalization-as-process designs.
-- **The methods-editorial canon.** The ~28 AIB Research Methods SIG "From the Editors" editorials (2008–2022) on endogeneity, multilevel models, interactions, QCA, replication, CMV, and p-values function as de facto standards; reviewers cite them by name.
+- **The methods-editorial canon.** The 26 JIBS methods editorials and articles listed by the AIB Research Methods SIG on endogeneity, multilevel models, interactions, QCA, replication, CMV, and p-values function as de facto standards; reviewers cite them by name.
 
 ## Reviewer archetypes on a JIBS panel
 

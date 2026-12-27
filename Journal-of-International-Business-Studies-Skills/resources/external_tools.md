@@ -80,10 +80,10 @@ The JIBS Style Guide specifies 11-point Times New Roman, double-spaced, with APA
 
 - **Submission portal:** JIBS uses the online submission tool at **mc.manuscriptcentral.com/jibs**, reached from
   the Springer/AIB JIBS pages; verify the live link before upload.
-- **DART / Data Accessibility Statement:** prepare a Data Accessibility Statement describing data availability; where data can be shared, deposit in a reputable repository with a **DOI** (e.g., OSF, ICPSR, Harvard Dataverse, Zenodo) and record the DOI.
+- **DART / Data Accessibility Statement:** prepare a Data Accessibility Statement describing data availability; where data can be shared, deposit in a reputable repository with a **DOI** (e.g., ICPSR, Harvard Dataverse, Zenodo) and record the DOI. OSF: no new OSF projects since 2026-11-16, and all become read-only after 2027-02-19 (https://www.cos.io/osf-changes, read 2026-12-28).
 - **Code of Ethics:** read the JIBS Code of Ethics before submitting.
 - **ORCID:** keep an ORCID linked to your account.
-- **Originality:** manuscripts are screened with iThenticate/CrossCheck.
+- **Originality:** manuscripts may be checked with iThenticate/CrossCheck.
 
 ## 5. Reproducibility & transparency
 

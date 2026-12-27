@@ -124,8 +124,8 @@ Mapped to the skill checklists:
 - **Right venue** — the claim is a **recommendation** result grounded in feedback loops and
   exposure, a strong RecSys fit rather than a generic-ML or SIGIR re-route
   (`recsys-topic-selection`).
-- **Page discipline** — the propensity model, split, and tuning grid sit in the appendix while the
-  8-page body carries the argument (`recsys-writing-style`; `recsys-supplementary`).
+- **Page discipline** — the propensity model, split, and tuning grid sit in an appendix that counts
+  inside the same 8 pages, while the body carries the argument (`recsys-writing-style`; `recsys-supplementary`).
 
 > Next: see [`../exemplars/library.md`](../exemplars/library.md) for **real, web-verified RecSys
 > papers** (ACM DL) whose first pages execute this arc, and

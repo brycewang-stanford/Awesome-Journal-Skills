@@ -46,7 +46,7 @@ State the type explicitly; the editor uses it to judge whether the step over the
 
 ## Worked vignette — positioning against the canon
 
-*Illustrative.* A paper finds a supply-chain-concentration return premium. The weak version: "Many papers study the cross-section; we add a predictor." The JF version names the bar (Fama & French 1992, JF; the factor-zoo literature, Harvey, Liu & Zhu, JF), names the closest paper ([X, recent JF] prices *customer* risk), and states the delta: we isolate *supplier* concentration, show it survives their controls (a **new fact**) and concentrates where arbitrage is costly (a **mechanism**). FF 1992 cites to JF, the three-factor model to JFE — mis-routing canon reads as carelessness to JF editors.
+*Illustrative.* A paper finds a supply-chain-concentration return premium. The weak version: "Many papers study the cross-section; we add a predictor." The JF version names the bar (Fama & French 1992, JF; the factor-zoo literature, Harvey, Liu & Zhu 2016, RFS), names the closest paper ([X, recent JF] prices *customer* risk), and states the delta: we isolate *supplier* concentration, show it survives their controls (a **new fact**) and concentrates where arbitrage is costly (a **mechanism**). FF 1992 cites to JF, the three-factor model to JFE — mis-routing canon reads as carelessness to JF editors.
 
 ### Referee-pushback patterns and the JF-specific fix
 | Pushback you will hear                              | JF-specific fix                                                 |

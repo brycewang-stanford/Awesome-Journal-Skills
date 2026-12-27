@@ -27,10 +27,10 @@ JPubE 的约束维度与"免费的综合性顶刊"或方法类期刊**显著不�
 | 看重 | 一个政策相关参数 + 福利解释 | 没有福利落点的裸系数显得单薄 |
 | 识别门槛 | bunching / RKD / RDD / 改革 DID / 政策 IV，且设计可见 | OLS + 控制变量易被拒 |
 | 评审模式 | **单向匿名**（审稿人匿名；**作者身份公开**），≥ 2 名审稿人 | 不要为"盲审"而抹去作者名 |
-| 投稿费 | **165 美元**（学生 82.5 美元；经 Elsevier 转稿则免） | 需预算——不同于免费的综合刊 |
+| 投稿费 | **250 美元**（学生有折扣；经 Elsevier 转稿则免） | 需预算——不同于免费的综合刊 |
 | 摘要 | 最多 **250 词** | 300 词摘要不合规 |
 | 短文通道 | **≤ 6,000 词**，最多 **5 个图表** | 聚焦结果可走加速通道 |
-| 参考文献 | 作者—年份（name-and-year） | 编号/脚注式引用显得不合规 |
+| 参考文献 | 投稿时任何前后一致的格式均可；期刊体例为作者—年份（name-and-year） | 直接用作者—年份可省去返工；校样阶段由 Elsevier 统一套用 |
 | 源文件 | 可编辑的 Word（单栏）或 LaTeX `.tex`（双栏仅限 LaTeX） | 仅交 PDF 不合规 |
 | 研究数据 | Elsevier **Option C**：存档、引用并链接数据，或说明为何不能共享 | 受限公共数据需要精确的数据获取声明 |
 | 预印本 | 投稿时可选在 **SSRN** 公开，对结果无影响 | 是免费传播选项，而非策略杠杆 |
@@ -114,7 +114,7 @@ jpube-rebuttal
 | `jpube-writing-style` | 250 词摘要、author-date、福利语言转译 |
 | `jpube-replication-and-data-policy` | Elsevier 研究数据框架 + 可复现复制包 |
 | `jpube-review-process` | 单向匿名评审、Editorial Manager、SSRN、申诉 |
-| `jpube-submission` | Editorial Manager 投稿前 preflight + 165 美元费用 |
+| `jpube-submission` | Editorial Manager 投稿前 preflight + 250 美元费用 |
 | `jpube-rebuttal` | 修改回复信与"仅一次申诉"策略 |
 
 ### 附属资源

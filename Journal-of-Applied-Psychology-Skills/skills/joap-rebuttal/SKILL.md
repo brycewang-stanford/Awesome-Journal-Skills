@@ -34,8 +34,8 @@ masked manuscript anonymized.
    invariance, and alternative-model tables usually go to **online supplemental materials**, summarized
    in one sentence in the main text.
 6. **Keep masking and transparency in sync.** Maintain anonymization in the revised manuscript and
-   repository links, and reflect new analyses in the shared data/code and the data-availability
-   statement (see `joap-open-science-and-transparency`).
+   repository links, and reflect new analyses in the shared data/code and the
+   "Transparency and openness" subsection (see `joap-open-science-and-transparency`).
 
 ## Response-letter format
 
@@ -92,7 +92,7 @@ Change: Method (design separation), Results (marker test), Transparency statemen
   most common reason a JAP R&R fails.
 - "Added analysis quietly weakens the effect" → disclose it, interpret it, adjust the claim;
   concealment is the cardinal sin.
-- "Data/code don't reflect the revision" → update the deposit and the data-availability statement.
+- "Data/code don't reflect the revision" → update the deposit and the "Transparency and openness" subsection.
 
 ## Anti-patterns
 
@@ -117,4 +117,4 @@ Change: Method (design separation), Results (marker test), Transparency statemen
 
 ## Supplementary resources
 
-- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — masked review model, action-editor process, TOP weighting
+- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — masked review model, TOP levels

@@ -15,7 +15,7 @@ Agent skill stack for manuscripts targeted at **The Journal of Finance (JF)** â€
 
 This repository is opinionated. It is **not** a generic finance-writing toolbox. It is a **JF-specific** stack covering general-interest topic selection, literature positioning, causal identification (corporate/empirical) and asset-pricing test design, robustness with multiple-testing discipline, the journal-hosted Internet Appendix, accessible exposition, submission via the AFA's Editorial Express portal, the demanding multi-round referee process, and R&R rebuttals.
 
-> Accuracy note: this pack describes **durable norms**, not volatile specifics. Always verify the current submission fee, AFA-membership rule, editor masthead, and formatting limits on the official JF / AFA author pages.
+> Accuracy note: this pack describes **durable norms**, not volatile specifics. Always verify the current submission fee and tiers, editor masthead, and formatting limits on the official JF / AFA author pages.
 
 ---
 
@@ -26,13 +26,13 @@ JF imposes constraints that differ materially from JFE, RFS, and field journals:
 | Constraint              | The Journal of Finance                                              | Implication                                                  |
 |-------------------------|--------------------------------------------------------------------|--------------------------------------------------------------|
 | Audience                | Broad AFA readership across all areas of finance                   | Subfield-only papers are screened out; general interest is the gate |
-| Scope                   | Asset pricing, corporate, microstructure, banking, household, international | Method-only or pure-theory papers often fit JFE/RFS better |
+| Scope                   | Asset pricing, corporate, microstructure, banking, household, international | JF publishes across all major fields; the question must matter beyond one |
 | Contribution            | Important, broadly interesting question + economic significance    | Statistical significance alone does not clear the bar         |
 | Identification (corp.)  | Natural experiments, IV with defended exclusion, modern DID, RDD   | OLS + controls with unaddressed endogeneity is a red flag     |
 | Test design (asset pr.) | Factor models, Famaâ€“MacBeth/panel, correct SEs, multiple-testing   | Naive t > 2 from a signal search is treated as data mining    |
 | Length & style          | Somewhat shorter, accessible; depth moves to the Internet Appendix | Long, technical papers that bury the result draw complaints   |
 | Internet Appendix       | Journal-hosted; proofs and extra tables live online                | The main text stays focused; appendix items must be cited     |
-| Process                 | AFA Editorial Express portal; tiered fee + AFA-membership norms    | Verify current fee/membership; expect multi-round review      |
+| Process                 | AFA Editorial Express portal; fee tiered by economy and AFA membership | Verify the current fee tier; expect multi-round review      |
 
 Generic "scientific writing" or "economics writing" packs do not address these constraints.
 
@@ -109,7 +109,7 @@ jf-rebuttal
 | `jf-tables-figures`          | Clean, self-contained, publication-grade exhibits                    |
 | `jf-internet-appendix`       | What lives online vs. in the main text; appendix structure           |
 | `jf-writing-style`           | Accessible, general-interest exposition; lead with magnitude          |
-| `jf-submission`              | Pre-submission preflight (portal, fee/membership, formatting, statements) |
+| `jf-submission`              | Pre-submission preflight (portal, fee tier, formatting, statements) |
 | `jf-referee-strategy`        | Anticipate referee objections; suggested/opposed reviewers           |
 | `jf-rebuttal`                | R&R response-letter structure and revision plan                      |
 

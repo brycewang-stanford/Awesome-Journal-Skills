@@ -94,5 +94,5 @@ expanding both sections.
 
 ## Supplementary resources
 
-- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — CPS review model and decision categories
+- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — CPS review model and data policy
 - [`../../resources/exemplars/library.md`](../../resources/exemplars/library.md) — benchmark the revised framing against verified CPS papers

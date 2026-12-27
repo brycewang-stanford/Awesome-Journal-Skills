@@ -1,6 +1,6 @@
 ---
 name: pnas-data
-description: Use to build PNAS's Data Availability Statement and deposition plan — mandatory deposition of data in an approved repository at submission, accession numbers/DOIs, public + archived code, and materials sharing. "Available on request" is not sufficient for primary data.
+description: Use to build PNAS's Data Availability Statement and deposition plan — mandatory deposition of data in a public repository by publication, accession numbers/DOIs, public + archived code, and materials sharing. "Available on request" is not sufficient for primary data.
 ---
 
 # Data & Code Availability (pnas-data)
@@ -14,7 +14,7 @@ description: Use to build PNAS's Data Availability Statement and deposition plan
 
 ## PNAS's standard (the bar)
 
-PNAS requires a **Data Availability Statement** in every research article, and that the **data and materials needed to support the conclusions be deposited and available at the time of submission/publication**. For data types with an established public repository, **deposition is required**, and the **accession numbers/DOIs go in the Data Availability Statement**. **"Available upon request" is not sufficient for the primary data** underlying the figures and conclusions.
+PNAS requires all materials, data, code and scripts used in the analysis to be in a **public repository upon publication**. **Data sharing plans** are given at initial submission, restrictions must be noted then, and a statement detailing the plans is published with the article ([policies](https://www.pnas.org/author-center/editorial-and-journal-policies), checked 2026-12-27). Editors and reviewers may ask for the data during review. For data types with an established public repository, **deposition is required**, and the **accession numbers/DOIs go in the Data Availability Statement**. **"Available upon request" is not sufficient for the primary data** underlying the figures and conclusions.
 
 ## Deposit in approved repositories (with accessions)
 
@@ -25,10 +25,10 @@ PNAS requires a **Data Availability Statement** in every research article, and t
 | Protein/macromolecular structures  | PDB; maps → EMDB                            |
 | Proteomics                         | PRIDE / ProteomeXchange                     |
 | Crystallographic data              | CCDC / CSD                                  |
-| Generic datasets                   | Dryad / Zenodo / Figshare / OSF            |
+| Generic datasets                   | Dryad / Zenodo / Figshare                  |
 | Code                               | GitHub/GitLab **+ archived** to Zenodo (DOI) |
 
-- Obtain **accession numbers / DOIs before/at submission**; cite them in the Data Availability Statement and Materials and Methods.
+- Aim to have **accession numbers / DOIs by submission** (the rule is by publication); cite datasets in the **reference list** (a condition for publication), and give the numbers in the Data Availability Statement and Materials and Methods.
 - Code that produces the results must be **public and archived** (a versioned release with a citable DOI; a bare GitHub link is not durable).
 
 ## Data Availability Statement (template)
@@ -71,4 +71,4 @@ Avoid bare "data available on request" for primary data; restricted human/clinic
 - **Do not** write "data available on request" for the primary data behind the figures.
 - **Do not** link only to a personal/lab website (not durable) — use an archival repository with a DOI.
 - **Do not** forget to make code public and versioned; reviewers may try to run it.
-- **Do not** submit without accession numbers in hand for deposited data.
+- **Do not** leave accession numbers to the last minute; the deposit must be public by publication.

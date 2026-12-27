@@ -41,7 +41,7 @@ Choose the design that can actually observe the mechanism, then design against t
 
 ## Qualitative rigor at ETP
 
-For inductive work, ETP expects a visible **trustworthiness** apparatus: a clear data structure (1st-order codes → 2nd-order themes → aggregate dimensions), an audit trail, representative quotations tied to informants, and a process model as the output.
+For inductive work, build a visible **trustworthiness** apparatus (advice; the guidelines set no such rule): a clear data structure (1st-order codes → 2nd-order themes → aggregate dimensions), an audit trail, representative quotations tied to informants, and a process model as the output.
 Sampling logic (theoretical, not convenience) and saturation should be argued.
 A rich story without this scaffolding reads as journalism to a methods-attentive ETP reviewer.
 

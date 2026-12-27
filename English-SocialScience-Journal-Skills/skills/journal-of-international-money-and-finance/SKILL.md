@@ -36,22 +36,24 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - The introduction states the international-finance question, the mechanism, the identification or model, and the headline magnitude early.
 - Distinguish the contribution from the nearest international-finance papers explicitly; "no one has run this for country set Y" is not a contribution.
-- JIMF caps the abstract at 250 words and requires highlights; the official pages read do not state a JEL-code requirement. An online appendix carries robustness and secondary results.
+- JIMF caps the abstract at 250 words and requires highlights; no JEL-code rule was seen in the current guide, but the archived 2020 guide asked for up to 6. An online appendix carries robustness and secondary results.
 - Exhibits report economic magnitudes (not only t-stats); the central result should be readable from one table or figure.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Official author guidelines: https://www.sciencedirect.com/journal/journal-of-international-money-and-finance/publish/guide-for-authors (verified 2026-11-24 in the depth pack; the live page refuses automated reads, so it was read by search rendering).
-- Verified essentials, as of 2026-11-24 unless noted:
-  - Single-anonymized review, typically with at least two reviewers.
-  - Abstract of at most 250 words; 1-7 keywords (search rendering of 2026-12-27); 3-5 highlights of at most 85 characters each, required. Main-text length limits were not verified.
+- Official author guidelines: https://www.sciencedirect.com/journal/journal-of-international-money-and-finance/publish/guide-for-authors (verified 2026-12-27 in the depth pack; the live page refuses automated reads, so it was read by search rendering).
+- Verified essentials, as of 2026-12-27 unless noted:
+  - Single-anonymized review, typically with at least two reviewers (read 2026-11-24).
+  - Abstract of at most 250 words; 1-7 keywords; 3-5 highlights of at most 85 characters each, required. Main-text length limits were not verified.
   - Declare AI use, if any, in a section before the references.
-  - Optional open access USD 3,360 before tax. No submission fee was found for regular papers, but this is not confirmed; at least one special issue has charged one.
+  - Submission fee USD 250 per submission, nonrefundable even after a desk rejection; the paper is considered only once it is paid.
+  - Optional open access USD 3,210 before tax ([Elsevier price list](https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx), prices as of 2 December 2026); some journal pages still show an older USD 3,360.
+  - Depositing data and stating its availability are encouraged, not required.
   - Revision deadlines from the journal home (archive snapshot of 2025-08-25): six months for a major revision, three for a minor one; later revisions count as resubmissions.
 - For the full workflow install `jimf-skills`.
-- Re-check any submission fee and the disclosure policy (data sources, conflicts, prior circulation) on the live guide.
-- Re-check the current data/code and online-appendix requirements.
+- Re-check the submission fee and the disclosure policy (data sources, conflicts, prior circulation) on the live guide.
+- Re-check the current code and online-appendix requirements.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check

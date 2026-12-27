@@ -19,8 +19,12 @@ LaTeX template download is the May 2026 version; and the RES journal page now sh
 impact measures (JCR 2026)**. Submission limits (150-word summary, 20 pages including the
 printed appendix) and the flat £75 + 20% VAT fee are **unchanged**. Re-verify volatile items
 (Editor-in-Chief, fee amount, page limit, policy wording) before relying on them —
-journal pages change. Items not confirmed on an official page are handled in the
-live-check rules below.
+journal pages change. **Re-verified 2026-12-28:** the RES journal, submissions, review-process, disclosure, submission-fee and
+replication pages (read directly; fee and replication rules unchanged). The OUP instructions were read in full from an Internet Archive snapshot of
+2025-10-09 (<https://web.archive.org/web/20251009174038/https://academic.oup.com/ectj/pages/General_Instructions>).
+The current OUP page was opened with a page reader the same day and matches the snapshot on preprints and colour figures; it
+still names no blinding model, AI rule, JEL or keyword rule.
+Items the official pages do not state are listed in the live-check rules below.
 
 ## Official journal & society pages
 
@@ -31,7 +35,9 @@ live-check rules below.
   (path-breaking)** articles rather than exhaustive treatment; **conformance-rejection
   rule** (submissions not conforming to guidelines are rejected routinely); editorial
   office contact **ectj@res.org.uk**. (HTTP 403 to automated access on 2026-11-24; the same
-  facts were re-read on the RES journal page below.)
+  facts were re-read on the RES journal page below, and the page itself in the 2025-10-09 archive snapshot
+  on 2026-12-28. The snapshot adds: preprints do not prevent submission; no page charges; a £350 charge per
+  colour figure in the print version only; alt text is asked for on figures.)
 - **https://res.org.uk/journals/the-econometrics-journal/** — RES journal page
   (**re-read 2026-11-24**). Verifies: **Editor-in-Chief Dennis Kristensen** (appointed **13
   April 2026**); published by Oxford University Press; established 1998 by the RES; **rapid
@@ -84,7 +90,8 @@ live-check rules below.
   conforming to guidelines reviewed by the **Editor-in-Chief (and possibly an Editor)**;
   within **one week** either desk-rejected or assigned to an editor; **decision within
   three months**; **resubmission normally within one month (sometimes three)**;
-  replication package required **conditional on acceptance**.
+  replication package required **conditional on acceptance**. Read again 2026-12-28: a late
+  revision can get up to three further months; after that it counts as a new submission.
 - **https://res.org.uk/submission-fee-policy/** — RES submission-fee policy (**re-read
   2026-11-24**, unchanged; also: resubmissions carry no fee). Verifies:
   **flat £75 submission fee for all authors per new submission, plus VAT at 20%**; **NO
@@ -157,11 +164,19 @@ live-check rules below.
   5.533, Journal Citation Indicator 2.26)**: shown on the RES journal page on 2026-11-24 but
   not central to submission norms and not independently re-verified against Clarivate.
   Context only.
-- **Peer-review blinding model** was re-checked on 2026-11-24 on every RES page listed
-  above and is still not stated (待核实; the block records it as null).
-- **AI / LLM-use policy**: no EctJ- or RES-specific AI policy was found on the RES pages
-  read on 2026-11-24; the OUP general-instructions page was not reachable (HTTP 403).
-  待核实 — do not assert one.
+- **Peer-review blinding model: not stated.** The RES review-process, submissions and journal pages (read
+  2026-12-28) and the OUP instructions (read 2026-12-28; they link to the RES review page) do not
+  name one. The block records it as null.
+- **AI / LLM-use policy: no rule of the journal's own; the OUP-wide policy applies.** The RES submissions,
+  review-process and disclosure pages and the OUP instructions (read 2026-12-28) contain no AI rule.
+  OUP's policy for authors of its journals
+  (<https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors>,
+  read 2026-12-28) asks for generative-AI use to be disclosed at initial submission in both the cover letter
+  and the Acknowledgements (tool and version, how it was used, the author's checking), and in the methodology
+  where AI was part of the method. Spelling or grammar correction and reference formatting are exempt. A
+  journal's own guidance takes precedence; EctJ limits cover letters to listed purposes that do not include AI.
+- **Open-access charge: £3,519**, excluding taxes, optional and chosen after acceptance. Read 2026-12-28 from the
+  lookup data on OUP's charges page (<https://academic.oup.com/pages/open-research/open-access/charges-licences-and-self-archiving>), archive copy of 2026-05-18 (<https://web.archive.org/web/20260518115828/https://academic.oup.com/pages/open-research/open-access/charges-licences-and-self-archiving>). Recheck the live form.
 
 ## Explicitly NOT applicable (checked, to avoid misattribution)
 
@@ -180,23 +195,25 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "The Econometrics Journal",
-  "verified": "2026-11-24",
+  "verified": "2026-12-28",
   "rules": {
     "main_text_pages_max": {"value": 20, "soft": true, "source": "https://res.org.uk/journals/the-econometrics-journal/submissions/", "note": "'not normally exceed 20 pages (including the printed appendix)'; the online appendix is separate and proofs of main results may not go there"},
     "abstract_words_max": {"value": 150, "source": "https://res.org.uk/journals/the-econometrics-journal/submissions/", "note": "called a 'summary' of no more than 150 words"},
-    "review_mode": {"value": null, "note": "not stated on the official pages as of 2026-11-24"},
+    "review_mode": {"value": null, "note": "not stated on the RES pages or in the OUP instructions, read 2026-12-28"},
     "cover_letter": {"value": "discouraged", "source": "https://res.org.uk/journals/the-econometrics-journal/submissions/", "note": "include one only to disclose interests, report conflicts with an editor, request replication or other guideline exemptions, or ask that prior referee reports be used"},
     "required_statements": {"value": ["funding"], "source": "https://res.org.uk/disclosure-policy/", "note": "sources of research funding are acknowledged on the manuscript"},
-    "conditional_statements": {"value": ["conflict_of_interest"], "source": "https://res.org.uk/disclosure-policy/", "note": "financial or other interests that might raise a question of bias are disclosed in the cover letter at submission (held in confidence; published on acceptance)"},
+    "conditional_statements": {"value": ["conflict_of_interest", "ai_use_disclosure"], "source": "https://res.org.uk/disclosure-policy/", "note": "AI statement only if generative AI was used, per the OUP-wide policy (see llm_policy); financial or other interests that might raise a question of bias are disclosed in the cover letter at submission (held in confidence; published on acceptance)"},
     "submission_fee": {"value": "GBP 75 flat per new submission + 20% VAT; no RES-member discount; non-refundable; no fee for resubmissions", "source": "https://res.org.uk/submission-fee-policy/"},
     "portal": {"value": "Editorial Express (editorialexpress.com/ectj)", "source": "https://res.org.uk/journals/the-econometrics-journal/submissions/"},
     "template": {"value": "EctJ LaTeX template (journal style) for the paper and a separate template for the online appendix; Word submissions only by exemption", "source": "https://res.org.uk/journals/the-econometrics-journal/submissions/"},
     "file_format": {"value": "PDF typeset in the journal style", "source": "https://res.org.uk/journals/the-econometrics-journal/submissions/"},
     "supplement_policy": {"value": "online appendix as supporting information, typeset with the EctJ template; must be inessential; no proofs of main results; simulations summarised in about one page of the main text with details online", "source": "https://res.org.uk/journals/the-econometrics-journal/submissions/"},
     "data_code_policy": {"value": "complete replication package (README with software versions, documented data with ASCII copies of proprietary formats, all code with seeds) required conditional on acceptance and checked by the Data Editor; encouraged with the initial submission; exemption requests stated at first submission", "source": "https://res.org.uk/replication-policy/"},
-    "jel_codes_required": {"value": null, "note": "not stated on the official pages as of 2026-11-24"},
-    "keywords_required": {"value": null, "note": "not stated on the official pages as of 2026-11-24"},
-    "llm_policy": {"value": null, "note": "not stated on the official pages as of 2026-11-24"}
+    "jel_codes_required": {"value": null, "note": "not stated on the RES submissions page or in the OUP instructions, read 2026-12-28"},
+    "keywords_required": {"value": null, "note": "not stated on the RES submissions page or in the OUP instructions, read 2026-12-28"},
+    "preprint_policy": {"value": "preprints allowed; posting does not prevent submission; update the preprint with the DOI after acceptance", "source": "https://academic.oup.com/ectj/pages/general_instructions", "note": "read 2026-12-28"},
+    "apc": {"value": "GBP 3,519 excluding taxes, only if open access is chosen after acceptance", "source": "https://academic.oup.com/pages/open-research/open-access/charges-licences-and-self-archiving", "note": "from the charge lookup data in the 2026-05-18 archive copy, read 2026-12-28; recheck the live form"},
+    "llm_policy": {"value": "OUP policy: disclose generative-AI use at initial submission in the cover letter and the Acknowledgements; spelling/grammar correction and reference formatting exempt", "source": "https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors", "note": "publisher-wide; the RES and OUP pages for the journal state no AI rule of their own"}
   }
 }
 ```

@@ -118,7 +118,7 @@ venue-neutral design and inference stakes; defer to this pack's skills for what 
 | Disclosure (control concerns) | Arya & Ramanan, "Voluntary Disclosure in Light of Control Concerns" | 2021, 38(4):2824–2850 | Analytical |
 | Disclosure (investor-side) | Gao & Zhang, "A Theory of Investors' Disclosure" | 2026, 43(1):266–289 | Analytical |
 
-This spans **four traditions** (archival, experimental, analytical) across **five accounting topic
+This spans **three traditions** (archival, experimental, analytical) across **five accounting topic
 areas** (disclosure, earnings management, tax, auditing, capital-markets) — a deliberate cross-section of
 CAR's big-tent, method-agnostic mandate rather than an exhaustive census.
 

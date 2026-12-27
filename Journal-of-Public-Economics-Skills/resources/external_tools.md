@@ -38,7 +38,7 @@ research-data wording) on the official Guide for Authors before upload.
 
 ### Stata (common in public economics)
 - DID / event study: `csdid` (Callaway–Sant'Anna), `eventstudyinteract` (Sun–Abraham), `did_multiplegt_dyn` (de Chaisemartin–D'Haultfœuille), `bacondecomp` (Goodman-Bacon)
-- Bunching estimators: `bunching` (Cattaneo et al.), polynomial-counterfactual bunching code (Chetty/Saez/Kleven lineage) for kinks and notches
+- Bunching estimators: `bunching` (Bertanha, McCallum, Payne & Seegert), polynomial-counterfactual bunching code (Chetty/Saez/Kleven lineage) for kinks and notches
 - IV: `ivreg2`, `ivreghdfe`, weak-IV-robust inference (`weakiv`, `condivreg`)
 - RDD / RKD: `rdrobust`, `rddensity` (manipulation test), `rdbwselect`, kink (RKD) variants
 - Fixed effects at scale: `reghdfe`
@@ -83,7 +83,7 @@ research-data wording) on the official Guide for Authors before upload.
 - Reference managers: Zotero, BibTeX/BibLaTeX, EndNote — set to **author-date (name-and-year)**
 - Typesetting: LaTeX (.tex accepted; double-column allowed) or Word (single-column); supply editable source files
 - Submission portal: **Editorial Manager** (Elsevier); optional **SSRN** preprint at submission
-- Fee: **US$165** unsolicited / **US$82.50** students / **waived** for article-transfer submissions
+- Fee: **USD 250** for new submissions / student discount by code / **waived** for article-transfer submissions
 
 ## 7. Cautions
 1. **Live-check operational specifics** (fee, editor roster, upload fields, data-policy wording) on the official Guide for Authors before upload.

@@ -49,7 +49,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
   - Submission fee US$500, due within 7 days of submitting or the paper is removed; refunded less US$75 if rejected without full review (fee and refund also on the London Business School editorial page, read 2026-12-27).
   - Data availability statement required; LLM use documented in the Methods section, except AI-assisted copy editing.
 - For the full workflow install `review-of-accounting-studies-skills`.
-- Re-check the submission system: the sources disagree on Editorial Manager versus Springer's SNAPP, so start from the journal's own submit button.
+- Submit through Editorial Manager (https://www.editorialmanager.com/rast/): the journal home's submit button (archive snapshot of 2026-03-18) and the [London Business School editorial page](https://www.london.edu/faculty-and-research/accounting/review-of-accounting-studies) (read 2026-12-28) both point there. The February 2026 guidelines page still links to Springer's SNAPP, so start from the submit button.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check

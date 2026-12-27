@@ -27,7 +27,7 @@ these problems can actually be solved.
    **experimental or quasi-experimental** legs, or a **field experiment**.
 3. **Design against CMV.** Build in procedural remedies (temporal/source/measurement separation,
    protected anonymity) *and* plan statistical checks; declare the strategy up front. Post hoc
-   Harman's single-factor test alone is treated as insufficient at JAP.
+   Harman's single-factor test alone is generally treated as insufficient.
 4. **Model the nesting.** If employees are nested in teams/units/firms, justify N at each level, report
    ICC(1)/ICC(2) and r_wg for aggregated constructs, and use multilevel models — do not ignore
    dependence or aggregate away the structure without justification.

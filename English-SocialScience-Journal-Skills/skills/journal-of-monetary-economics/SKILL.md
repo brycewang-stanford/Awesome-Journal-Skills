@@ -42,15 +42,16 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Official author guidelines: https://sites.google.com/view/journal-of-monetary-economics/for-authors (editors' own page) and the Elsevier guide, https://www.sciencedirect.com/journal/journal-of-monetary-economics/publish/guide-for-authors (facts below from the JME depth pack's source map, verified 2026-11-24; the editors' page read live, the Elsevier guide only through search renderings).
+- Official author guidelines: https://sites.google.com/view/journal-of-monetary-economics/for-authors (editors' own page) and the Elsevier guide, https://www.sciencedirect.com/journal/journal-of-monetary-economics/publish/guide-for-authors (facts below from the JME depth pack's source map, verified 2026-12-27; the editors' page read live, the Elsevier guide only through search renderings).
 - Verified essentials, as of that date:
   - Single-anonymized review, so do not anonymize the manuscript; submission through Elsevier's Editorial Manager.
   - USD 350 fee for new manuscripts (USD 200 for PhD students); half is refunded if the paper is returned after a brief editor review; no fee for revisions.
   - No page limit at submission, but accepted papers may not exceed 40 pages of text, references, and footnotes and should have no more than 10 tables and figures combined.
-  - Abstract: the Elsevier guide allows 250 words and 1-7 keywords; an older JME style checklist (archive copy of 2022-02-17) asks for no more than 100 words, up to five keywords, and at least one JEL code. Meeting the stricter set satisfies both.
+  - Abstract: the Elsevier guide allows 250 words and 1-7 keywords; an older JME style checklist (archive copy of 2022-02-17) asks for no more than 100 words, up to five keywords, and at least one JEL code. Meeting the stricter set satisfies both. The guide's current JEL wording was not found.
+  - The Elsevier guide also requires highlights at submission (separate file, 3-5 bullets of at most 85 characters) and the competing-interests declaration. Research data must be deposited and linked, or the paper states why they cannot be shared. A generative-AI declaration goes before the references if AI was used.
 - For the full workflow install `jme-skills`.
-- Re-check formatting, abstract/JEL codes, reference style, the supplementary-material policy, the AI and data statements, and the data & code / replication availability requirements.
-- Re-check the current code-and-replication-package expectation and any conference-linked or invited-issue submission routes on the editorial system.
+- Re-check formatting, abstract/JEL codes, reference style, the supplementary-material policy, and the AI and data statements.
+- Neither page describes a replication check before publication, but editors may require data and programs. Re-check that and any conference-linked or invited-issue submission routes on the editorial system.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check

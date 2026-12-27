@@ -19,8 +19,8 @@ sustainable-reviewing policy and Responsible NLP checklist at
 aclrollingreview.org. Earlier passes (2026-07-08) covered the ACL 2026 calls
 (64th Annual Meeting, San Diego, July 2-7, 2026), reviewer/author guidelines,
 OpenReview ARR cycle groups, the \*ACL camera-ready FAQ, and ACL Anthology
-policy pages. The exact source list, access methods, and the items still marked
-待核实 are in `resources/official-source-map.md`.
+policy pages. The exact source list, access methods, and the points to
+recheck each cycle are in `resources/official-source-map.md`.
 
 ## What makes ACL submissions different
 
@@ -91,7 +91,7 @@ policy pages. The exact source list, access methods, and the items still marked
 
 | Path | Contents |
 | --- | --- |
-| `resources/official-source-map.md` | Verified sources with URLs, access dates, the gateway access-method note, and 待核实 items |
+| `resources/official-source-map.md` | Verified sources with URLs, access dates, the gateway access-method note, and points to recheck each cycle |
 | `resources/external_tools.md` | Official ARR/OpenReview/Anthology surfaces plus stage-by-stage author checks |
 | `resources/exemplars/library.md` | Six verified ACL main-proceedings exemplars by contribution type, with sibling-venue guards |
 | `resources/worked-examples/01-introduction.md` | Fictional before/after abstract + introduction in ACL house style |
@@ -147,9 +147,9 @@ the \*ACL family, so much of the pipeline reasoning transfers, but calibration,
 dates, and edition policies here are ACL's. Use a sibling pack for sibling
 venues when one exists.
 
-**What if a fact is marked 待核实?** It could not be pinned through the
-network gateway at build time. Treat it as unknown until you open the official
-page yourself; the source map lists exactly which facts these are.
+**What if a fact is marked 待核实?** No official page confirmed it. Treat it as
+unknown until you open the official page yourself. On 2026-12-28 no ACL fact
+carried this mark; the source map lists what the organisers had not yet published.
 
 ## Maintenance notes
 
@@ -159,7 +159,7 @@ page yourself; the source map lists exactly which facts these are.
 - ACL 2026 facts in this pack (dates, theme, commitment window) are historical
   anchors from a conference that concluded on 2026-07-07, not standing rules.
   ACL 2027's dates are now complete; its registration fees, commitment link and
-  industry, demo and SRW calls were not yet posted on 2026-12-27.
+  industry, demo and SRW calls were not yet posted on 2026-12-28.
 - Checklist wording, preprint incentives, page policies, review forms, and
   Findings presentation options are all cycle-volatile; the official pages
   win any conflict with this pack.

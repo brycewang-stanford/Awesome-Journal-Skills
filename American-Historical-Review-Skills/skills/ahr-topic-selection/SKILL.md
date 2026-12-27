@@ -29,7 +29,7 @@ A strong AHR article usually clears all four:
    (see `ahr-historiography-positioning`).
 3. **A genuine primary-source basis.** The claim rests on archival or primary evidence you can
    actually marshal and criticize (see `ahr-sources-and-archives`).
-4. **An answerable scope.** The question is sharp enough to argue convincingly in roughly **8,000
+4. **An answerable scope.** The question is sharp enough to argue convincingly in no more than **8,000
    words** of text (notes excluded).
 
 ## Reach beyond your field (the AHR is global and all-period)
@@ -45,7 +45,7 @@ A strong AHR article usually clears all four:
 
 - "No one has written about X" as the whole contribution (antiquarian, not historiographical)
 - A rich archive with no argument or stakes — a source dump, not an article
-- A sprawling question that cannot be argued within ~8,000 words of text
+- A sprawling question that cannot be argued within 8,000 words of text
 - Sending a narrowly specialist piece to a generalist flagship without a general claim
 
 ## Output format

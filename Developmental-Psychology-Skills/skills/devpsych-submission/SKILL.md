@@ -34,7 +34,10 @@ volatile specifics (length numbers, abstract ceiling, policy wording, editor) on
 - **Transparency:** **TOP "requirement" level for all aspects** — a Method subsection titled
   **"Transparency and Openness"** stating whether data, code and materials are in a trusted repository
   (or the legal/ethical reason not) and whether any work was preregistered; sample-size justification.
-- **Fee:** submitting for peer review is free; an APC applies only to gold open access.
+- **AI use:** generative-AI use in drafting is disclosed in the Method section and cited; AI cannot be an
+  author.
+- **Fee:** submitting for peer review is free; an APC (USD 3,500 on APA's open-access page,
+  archived 2026-11-30) applies only to optional gold open access.
 
 ## Preflight checklist
 
@@ -53,7 +56,10 @@ volatile specifics (length numbers, abstract ceiling, policy wording, editor) on
 
 ### Masked review (all submissions)
 - [ ] No author names/affiliations in the manuscript (they go in the submission letter)
-- [ ] Repository / preregistration links **anonymized** (e.g., OSF anonymized view; Databrary view link)
+- [ ] Repository / preregistration links **anonymized** (e.g., Dataverse Anonymous Preview URL, private
+      Figshare link, or anonymized view-only link to an OSF registration or, until 2027-02-19, an existing OSF project);
+      Databrary shows the owners' names and [cannot offer blind review](https://databrary.github.io/guide/more-information/faq.html),
+      so describe that deposit without linking it
 - [ ] Identifying file metadata stripped
 
 ### Transparency (TOP)
@@ -68,14 +74,14 @@ volatile specifics (length numbers, abstract ceiling, policy wording, editor) on
 Running the three-wave effortful-control package through the gate the night before upload:
 
 ```
-Tier:       larger research report; total 9,800 / ~10,500 words → PASS
+Tier:       larger research report; total 9,800 / 10,500 words → PASS
 Abstract:   within ceiling; foregrounds within-person growth → PASS
 Public Sig: 3 plain sentences, 58 words → PASS
 Credibility: scalar invariance reported; FIML + attrition analysis;
             power simulation for the interaction → PASS
 Stats:      slope and interaction carry effect sizes + 95% CIs → PASS
-Mask:       no names; OSF anonymized-view + Databrary view links;
-            PDF metadata stripped → PASS
+Mask:       no names; Dataverse Anonymous Preview URL; Databrary deposit
+            described, not linked; PDF metadata stripped → PASS
 Transparency: data-availability statement present; data/scripts DOI'd;
             video via Databrary; prereg linked → PASS
 Verdict:    ready to upload to Editorial Manager (editorialmanager.com/dvl).
@@ -89,7 +95,7 @@ Verdict:    ready to upload to Editorial Manager (editorialmanager.com/dvl).
 | No Public Significance Statement | front-matter check | add 2–3 plain sentences (~30–70 words) |
 | Trajectory with no invariance test | credibility check | report configural→metric→scalar before change |
 | Listwise deletion, real attrition | credibility check | refit with FIML/MI; add attrition analysis |
-| OSF/Databrary link reveals author | masking check | switch to anonymized/view links before upload |
+| Repository link reveals author | masking check | switch to an anonymized link before upload; take out Databrary links |
 | "Data on request," no statement | transparency check | add a data-availability statement + DOIs |
 
 > Volatile specifics (length numbers, abstract ceiling, accepted article types, current editor) change.

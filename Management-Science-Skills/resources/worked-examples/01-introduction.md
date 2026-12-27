@@ -19,7 +19,7 @@ a managerial insight that a reader in another Department still finds informative
 
 We illustrate with the **analytical lane** on purpose, because that is where the symbol-dump anti-pattern
 is most common, and we flag where the contribution is framed to **travel across Departments** (here:
-Operations Management → Revenue Management → Finance).
+Operations Management → Market Design, Platform, and Demand Analytics → Finance).
 
 **Illustrative paper (fictional):** *"When to Promise: Lead-Time Quotation under Demand the Firm Cannot
 See."* Fictional model: a firm quotes a delivery lead time to each arriving customer; customers are
@@ -85,7 +85,7 @@ it from the order stream.
 > lateness is largest exactly when demand is most volatile — precisely when reliable promises matter most.
 > *(the "so what for a decision" stated explicitly — `mgsci-contribution-framing`, axis 2.)* This travels
 > across Departments. For **Operations Management** it reframes due-date quoting as filtering under
-> uncertainty. For **Revenue Management & Market Analytics** it says the same belief that should move the
+> uncertainty. For **Market Design, Platform, and Demand Analytics** it says the same belief that should move the
 > lead-time promise should move the *price*, since both ration the same hidden capacity. And for
 > **Finance**, the broken-promise rate is a tractable, order-flow-based proxy for a firm's operational
 > risk that an outside analyst could in principle estimate. *(cross-department travel named concretely —

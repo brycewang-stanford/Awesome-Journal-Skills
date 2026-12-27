@@ -19,7 +19,7 @@ JDE review is **single-anonymized** (referees know your identity), so responses 
 ## Track-specific timing
 
 - **Full-length R&R:** standard multi-round revision; referees usually see the resubmission. Expect to satisfy the editor across rounds, so address every point even if briefly.
-- **Short-paper (limited-revision) track:** you get a **single revision round of 4 weeks**, and **resubmissions are not returned to referees** — the editor decides. This is decisive: the revision must fully resolve the editor's conditions in one pass, because there is no second bite and no referee re-review. Do not defer fixes "for a later round" that will not exist.
+- **Short-paper (limited-revision) track:** you get a **single revision round of 4 weeks**, and **resubmissions are not returned to referees** — the editor decides. (Wording of the January 2024 Guide for Authors; the October 2026 journal page does not repeat it, so follow the deadline in your decision letter.) This is decisive: the revision must fully resolve the editor's conditions in one pass, because there is no second bite and no referee re-review. Do not defer fixes "for a later round" that will not exist.
 
 ## Response-letter structure
 

@@ -27,8 +27,9 @@ this lets you pre-empt the common rejection reasons.
 3. **Expert external review** assesses the theoretical contribution, the design and analysis (especially
    whether nesting/power are handled), the strength of the claim relative to the evidence, measurement
    quality, and transparency/JARS reporting.
-4. **Transparency and standards are weighed.** The Transparency and Openness subsection, JARS compliance,
-   and preregistration (encouraged) factor into the evaluation.
+4. **Transparency and standards are weighed.** The Transparency and Openness subsection, JARS reporting
+   (encouraged), and preregistration (encouraged) shape how reviewers read the paper; the guidelines do not
+   say how they are weighted.
 5. **Decisions.** Reject, revise and resubmit (often major), or accept; expect substantive revision and
    frequent requests for added rigor (multilevel modeling, mechanism tests), disclosure, or analyses.
 

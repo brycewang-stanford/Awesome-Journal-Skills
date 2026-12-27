@@ -1,13 +1,13 @@
 ---
 name: rfs-referee-strategy
-description: Use when choosing suggested/opposed referees or running an objection pre-mortem before submitting a The Review of Financial Studies (RFS) manuscript. Anticipates reviewer concerns; does NOT write the rebuttal (that is rfs-rebuttal).
+description: Use when choosing a preferred editor and referees to avoid, or running an objection pre-mortem before submitting a The Review of Financial Studies (RFS) manuscript. Anticipates reviewer concerns; does NOT write the rebuttal (that is rfs-rebuttal).
 ---
 
 # Referee Strategy & Objection Pre-Mortem (rfs-referee-strategy)
 
 ## When to trigger
 
-- The portal asks for suggested and opposed reviewers
+- You are choosing a preferred editor and any referees to avoid (the RFS submit page invites both, without guaranteeing either; it does not ask for suggested referees)
 - You want to anticipate the objections RFS referees will raise before they do
 - A coauthor asks "who will referee this and what will they hate?"
 - Preparing the cover letter's referee section
@@ -15,6 +15,7 @@ description: Use when choosing suggested/opposed referees or running an objectio
 ## Two jobs: referee selection and objection pre-mortem
 
 ### A. Suggesting and opposing referees
+- The RFS submit page (sfs.org, read 2026-12-28) asks new submissions to **suggest an editor** and lets authors ask to **avoid particular referees**. It does not mention suggesting referees, so use the "suggest" advice below only where the form or an editor asks for names.
 - **Suggest** referees who are active in your exact sub-field, have published the closest methods, and can evaluate both the novelty and the rigor. RFS referees are usually the authors you cite most.
 - Aim for a balanced slate: not only your closest collaborators' circle, and not only theorists for an empirical paper (or vice versa).
 - **Oppose** referees only with a brief, professional reason (active competing project, prior dispute, direct conflict). Do not over-exclude — editors notice and discount long oppose lists.
@@ -39,21 +40,22 @@ Anticipate the specific objections an RFS referee will raise and address them *b
 For each likely objection: write the one-paragraph answer now, and make sure the paper (or IA) already contains the evidence that answer points to.
 
 ### Reading the desk-reject vs. send-out signal
-An RFS Editor desk-screens before referees ever see the paper. Concrete triggers that draw a desk reject:
-- **Perceived novelty shortfall** — the single most common RFS desk reject. A clean re-run of a known design on new data reads as a field-journal paper. Make the contribution unmissable in the abstract and first two pages.
+An RFS Editor desk-screens before referees ever see the paper. Its stated ground is that the paper is "very unlikely to meet the journal's publication criteria"; likely triggers:
+- **Perceived novelty shortfall**. RFS publishes no breakdown of desk-reject reasons, but plan for this one first. A clean re-run of a known design on new data reads as a field-journal paper. Make the contribution unmissable in the abstract and first two pages.
 - **A visible identification threat** the editor can see immediately. Surface your source of variation early so the editor does not assume it is absent.
 - **Scope mismatch** — out of the journal's financial-economics remit, or better suited to a sibling SFS journal (Review of Asset Pricing Studies, Review of Corporate Finance Studies).
 - **Concurrent submission elsewhere** — RFS prohibits it (the *permitted* exception is dual submission through a conference whose call names RFS, which is not a violation).
 - **No plan to release code** — RFS requires public code release as a condition of publication; signal compliance early.
 - If two strong sub-fields could referee the paper (e.g., asset pricing and intermediation), suggest at least one from each so the editor can triangulate.
-- If results are not yet in hand but the design is strong, the **Registered Reports** (Stage 1) route can pre-empt a "results-driven" desk reject entirely.
+- If results are not yet in hand but the design is strong, the **Registered Reports** (Stage 1) route would pre-empt a "results-driven" desk reject, but only under an open RFS call; none was posted on 2026-12-27.
 
 ### Cover-letter referee note
-- Keep it to a few sentences: name suggested referees and a one-clause reason each; name opposed referees with a brief professional reason; confirm no concurrent submission elsewhere (mention the conference if the paper is an invited dual submission — that route is permitted).
+- Keep it to a few sentences: name any referees to avoid with a brief professional reason (and suggested referees only if asked); confirm no concurrent submission elsewhere (mention the conference if the paper is an invited dual submission — that route is permitted).
 
 ## Checklist
 
-- [ ] Suggested referees are sub-field experts who can judge novelty AND rigor
+- [ ] Preferred editor chosen for fit with the paper
+- [ ] If names are requested: suggested referees are sub-field experts who can judge novelty AND rigor
 - [ ] No conflicted names suggested (coauthors, advisors, same institution)
 - [ ] No current RFS editor suggested as a referee
 - [ ] Opposed list is short and professionally justified
@@ -72,7 +74,8 @@ An RFS Editor desk-screens before referees ever see the paper. Concrete triggers
 ## Output format
 
 ```
-【Suggested referees】[names + why each: sub-field + method fit]
+【Preferred editor】[name + fit]
+【Suggested referees (only if asked)】[names + why each: sub-field + method fit]
 【Opposed】[short, justified]
 【Top objections】[objection → planned response → where evidence lives]
 【Novelty defense】one-paragraph pre-empt for the "incremental" risk

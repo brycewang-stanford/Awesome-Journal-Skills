@@ -23,7 +23,7 @@ A Chinese-language manuscript toolkit for information science. It asks what chan
 
 ## Try two cases
 
-- **“Did query rewriting actually return more relevant material?”** The [paired-ranking example](resources/worked-examples/retrieval.md) shows how a shared unjudged result cancels in a precision difference. From the pack root, run `python resources/code/precision_bounds.py resources/code/paired.json`. The synthetic macro difference is between −0.25 and 0. The [local tool](resources/code/README.md) does not measure recall or user time.
+- **“Did query rewriting actually return more relevant material?”** The [paired-ranking example](resources/worked-examples/retrieval.md) shows how a shared unjudged result cancels in a precision difference. From the pack root, run `python3 resources/code/precision_bounds.py resources/code/paired.json`. The synthetic macro difference is between −0.25 and 0. The [local tool](resources/code/README.md) does not measure recall or user time.
 - **“Can I send the Word file with embedded pictures?”** The [file walkthrough](resources/worked-examples/submission.md) distinguishes the editable artwork archive from the manuscript and separates the author biography footnote from the bibliography.
 
 The [published examples](resources/exemplars/library.md) are reading prompts, not mandatory citations. Recheck the current author portal before submission, especially if rights texts or file instructions differ. The pack does not submit manuscripts, grant permission to share restricted corpora, or determine legal rights.

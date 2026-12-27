@@ -36,8 +36,9 @@ members are not required to read them.
 
 ## Anonymity extends to the supplement
 
-The supplement is reviewed under the same double-blind rules as the paper. It is the
-more dangerous document because it is assembled last and checked least:
+The SOSP 2026 CFP states no separate anonymity rule for the supplement; anonymize it to
+the same double-blind standard as the paper. It is the more dangerous document because
+it is assembled last and checked least:
 
 - Appendix LaTeX often still carries `\author` blocks, acknowledgment stubs, or grant
   numbers from an earlier tech-report build.

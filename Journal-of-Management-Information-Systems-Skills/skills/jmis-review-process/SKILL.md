@@ -48,7 +48,7 @@ The substantive pressure differs by archetype, and anticipating it shortens the 
 
 ## Calibrate timing and expectations
 
-JMIS is a quarterly with a single EIC and a board of AEs; turnaround depends on referee availability, so plan for a multi-month first round and budget real time for a major revision. Exact current turnaround statistics are **待核实** — check the journal page or recent author reports rather than assuming. Treat a major-revision invitation as a genuine path to acceptance if you can answer the substantive concerns, and do not confuse it with a reject.
+JMIS is a quarterly with a single EIC and a board of AEs; turnaround depends on referee availability, so plan for a multi-month first round and budget real time for a major revision. The journal publishes no submission-to-decision time or acceptance rate: neither the contributor page nor the T&F About page states one (read 2026-12-27; the latter shows only 72 days from acceptance to online publication). Treat a major-revision invitation as a genuine path to acceptance if you can answer the substantive concerns, and do not confuse it with a reject.
 
 ## Checklist
 
@@ -56,7 +56,7 @@ JMIS is a quarterly with a single EIC and a board of AEs; turnaround depends on 
 - [ ] The binding concern is classified (fit / identification / measurement / robustness / process)
 - [ ] You have separated fatal framing problems from fixable evidence gaps
 - [ ] Expectations on timing are realistic for an EIC-led quarterly
-- [ ] Any quoted turnaround/acceptance statistic is marked 待核实 unless sourced
+- [ ] Any quoted turnaround/acceptance statistic has a source (JMIS publishes none)
 - [ ] The revise-vs-reroute decision rule has been applied to the binding concern
 - [ ] The AE letter, not the raw referee reports, is read as the decision signal
 
@@ -85,6 +85,6 @@ Tell coauthors what an EIC-led quarterly looks like so silence is not misread: a
 【Decision type】desk-return / reject / reject-resubmit / major / minor / accept
 【Binding concern】fit / identification / measurement / robustness / process
 【Fatal vs. fixable】[...]
-【Timing expectation】realistic horizon (statistics 待核实)
+【Timing expectation】realistic horizon (no official statistics)
 【Next step】jmis-rebuttal (if revision) or revisit earlier skill (if framing/fit)
 ```

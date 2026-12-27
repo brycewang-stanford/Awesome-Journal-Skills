@@ -16,13 +16,13 @@ description: Use when running the final pre-submission preflight for a Journal o
 > ACCURACY NOTE (re-verified 2026-11-23 on jfinec.com): the **US$850** fee, the submission-file rules below, and the masthead are current — **Editor-in-Chief Toni M. Whited (U. Michigan); Co-Editors Dimitris Papanikolaou, Philipp Schnabl, Nikolai Roussanov**. Re-verify before submission.
 
 - **Portal:** submit through **Editorial Manager** at **editorialmanager.com/finec** (the JFE database code is `finec`, not the journal's old abbreviation).
-- **Submission fee:** **US$850** for an initial submission (re-verified 2026-11-23, unchanged), paid at submission and largely non-refundable. **No fee** for a revise-and-resubmit. Referees who report on time earn **submission rights** that cut the fee (roughly US$567 with one right, US$283 with two, **$0 with three**). Only **US$400** is refunded on a desk reject (capped at four desk-reject refunds per author per calendar year), and the **whole fee is refunded if a decision takes more than 120 days**.
+- **Submission fee:** **US$850** for an initial submission (re-verified 2026-11-23, unchanged), paid at submission and largely non-refundable. **No fee** for a revise-and-resubmit. Referees who report on time earn **submission rights** that cut the fee (US$567 with one right, US$283 with two, **$0 with three**, per the Elsevier Guide for Authors read 2026-12-27). Only **US$400** is refunded on a desk reject (capped at four desk-reject refunds per author per calendar year), and the **whole fee is refunded if a decision takes more than 120 days**.
 - **Required files (jfinec.com/submissions):** a **manuscript PDF without identifying information** (no author information or acknowledgments; title + abstract), a separate **title page PDF** (title; name, affiliation and email of each author; acknowledgments footnote), and **conflict-of-interest disclosure statements for all authors gathered in one PDF** uploaded separately — required even when there is nothing to disclose (say so explicitly), and again at resubmission. **Do not upload anything as "Supplementary Material"** — papers that do are returned.
 - **Abstract:** **100 words maximum.** Include JEL codes and keywords (good practice; jfinec.com does not itself state a JEL/keyword rule).
 - **Format:** **double-spaced, 12-point-or-larger font, at least one-inch margins.**
 - **References:** JFE uses an **author-date (name-year)** in-text style with a reference list — not a numbered style.
 - **Internet/online appendix:** JFE expects any online appendix **attached to the end of the main manuscript file** at submission (a JFE quirk — it is not always a wholly separate upload). Still number it as its own IA series.
-- **Code & data:** for papers originally submitted on/after **1 July 2021**, **code and non-proprietary data are mandatory** at acceptance, deposited to **Mendeley Data** (or a domain repository) and linked from ScienceDirect. Any exemption (e.g., for proprietary CRSP/Compustat data) must be **requested in the cover letter of the initial submission** to the editor-in-chief.
+- **Code & data:** for accepted papers with empirical, simulation or experimental work, **code and non-proprietary data are mandatory**, with a pseudo data set where the data cannot be shared ([policy](https://www.jfinec.com/data-and-code-sharing-policy), read 2026-12-27; it covers papers first submitted on or after 1 July 2021, per the [accepted-paper instructions](https://www.jfinec.com/accepted-paper-instructions), read 2026-12-28), deposited to **Mendeley Data** (or a domain repository) and linked from ScienceDirect. Any exemption (e.g., for proprietary CRSP/Compustat data) must be **requested in the cover letter of the initial submission** to the editor-in-chief.
 
 ## Pre-submission checklist
 
@@ -46,7 +46,7 @@ description: Use when running the final pre-submission preflight for a Journal o
 - [ ] Internet Appendix numbered in its own IA series and **appended to the end of the main file** per JFE practice
 
 ### Code & data deposit (JFE policy)
-- [ ] Code + non-proprietary data prepared for **Mendeley Data** deposit (mandatory for post-2021 submissions)
+- [ ] Code + non-proprietary data prepared for **Mendeley Data** deposit (mandatory at acceptance)
 - [ ] Proprietary-data exemption, if needed, **stated in the cover letter**
 - [ ] A reader could in principle reproduce the headline tables from the deposit
 

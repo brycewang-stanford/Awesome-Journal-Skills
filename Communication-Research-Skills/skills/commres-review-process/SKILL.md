@@ -50,13 +50,13 @@ methodological rigor.
 
 | Gate | Who decides | What kills a paper here | Pre-empt by |
 |------|-------------|-------------------------|-------------|
-| Editorial fit/rigor screen | handling editor / EIC | qualitative for the venue, descriptive, atheoretical, weak measurement | front-loading a tested mechanism + valid measures |
+| Editorial fit/rigor screen | Co-Editor | qualitative for the venue, descriptive, atheoretical, weak measurement | front-loading a tested mechanism + valid measures |
 | External expert review | independent referees (≥2 to advance) | weak theory advance, shaky measurement, no mechanism, CMV/confound | answering each referee's strongest objection in the design |
 
 The fit screen is fast; external review is slow and substantive. The two-review
 minimum was re-verified 2026-12-27. SAGE's product page says a paper sent to review is "typically
 completed in eight to ten weeks" (older text, archived 2025-12-19; treat as indicative). The guidelines
-page states neither a timeline nor the decision wording (待核实).
+page states neither a timeline nor a list of decision categories (read 2026-12-28).
 
 ## Worked micro-example: reading a "major revisions" signal (illustrative)
 

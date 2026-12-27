@@ -1,6 +1,7 @@
 # Official Source Map - HPCA
 
-Access date: 2026-07-09; **re-verified 2026-12-27** (rows dated below).
+Access date: 2026-07-09; **re-verified 2026-12-27** (rows dated below); the open items were
+checked again on **2026-12-28**.
 
 This map records the official sources behind every HPCA-specific fact in this pack.
 HPCA is run by the IEEE Computer Society Technical Committee on Computer Architecture
@@ -8,10 +9,11 @@ HPCA is run by the IEEE Computer Society Technical Committee on Computer Archite
 review mechanics, and artifact policy. Reopen the current edition's site under
 `20XX.hpca-conf.org` before giving submission-ready advice.
 
-**Edition status, checked 2026-12-27:** the newest published call is **HPCA 2027** (the
+**Edition status, checked 2026-12-28:** the newest published call is **HPCA 2027** (the
 33rd). Its submission gates (July 24 and July 31, 2026), rebuttal window, and notification
-(November 6, 2026) have passed; the camera-ready is due January 22, 2027. No HPCA 2028
-call was found, and the series landing page lists none. Every rule
+(November 6, 2026) have passed; the camera-ready is due January 22, 2027. HPCA 2028
+has no call: the series landing page lists no 2028 edition and `conf.researchr.org/home/hpca-2028`
+returns 404. Every rule
 below is an HPCA 2027 rule unless labeled otherwise.
 
 **Access-method note (2026-12-27):** `hpca-conf.org` closed the connection on a first pass
@@ -39,6 +41,7 @@ committee pages. `2026.hpca-conf.org` and HotCRP also answered directly.
 | 8 | https://ieeetcca.org/ and https://ieeetcca.org/awards/hpca-test-of-time-award/ | IEEE-CS TCCA as sponsoring body, and the HPCA Test of Time Award with the winner facts used in `exemplars/library.md`. The 2026 award went to "Evaluating MapReduce for Multi-core and Multiprocessor Systems" (HPCA 2007). | 2026-12-27 |
 | 9 | https://dblp.org/db/conf/hpca/index.html | dblp's HPCA series index: the publisher-neutral spine for the edition ordinals and for verifying exemplar year/venue/author attributions. | 2026-07-09 |
 | 10 | https://hpca-conf.org/2025/call-for-papers/ | HPCA 2025 format and blinding wording, kept as historical context (11 pages excluding references, 10pt font, 12pt leading). | 2026-12-27 |
+| 11 | https://www.sigarch.org/hpca-2025-trip-report/ | ACM SIGARCH trip report on HPCA 2025 (31st, Las Vegas, March 1-5, 2025): 534 submissions, 113 main-track papers, about 20% accepted, plus 5 industry and 3 Best of CAL papers. | 2026-12-28 |
 
 ## Verified facts used in the skills: HPCA 2027
 
@@ -94,15 +97,15 @@ committee pages. `2026.hpca-conf.org` and HotCRP also answered directly.
   demonstrated long-term impact (~18-22 years out); recent winners anchor the
   exemplars library.
 
-## Not found at check time (待核实 every cycle)
+## Not stated or not yet published (read 2026-12-28; recheck each cycle)
 
-- The **HPCA 2028 call**: dates, venue, page limit, and chairs.
-- The length limit on the rebuttal and any per-author submission cap: not stated in the
-  2027 call — assert nothing either way.
-- IEEE rights-form details for 2027 (sent to authors by Conference Publishing).
-- Registration fees and in-person presentation obligations.
-- Acceptance rates for any edition — do not quote a number without the PC chairs'
-  message or proceedings front matter in hand.
+- The **HPCA 2028 call**: dates, venue, page limit, and chairs are not published.
+- The 2027 call states no rebuttal length limit and no per-author submission cap.
+- IEEE rights-form details: the camera-ready page says only that Conference Publishing
+  will email authors detailed submission instructions.
+- Registration fees: not published; the 2027 site has no registration page. The call and
+  the camera-ready page state no in-person presentation rule.
+- Acceptance rate: no official figure for 2026 or 2027. For HPCA 2025 see source 11.
 - Removed on 2026-12-27 (now verified): the 2027 conference and registration dates, chairs,
   rebuttal window, page limit, Industry and artifact calendars, and camera-ready allowance.
   The earlier entries giving July 24 as the paper deadline and naming other program chairs
@@ -117,14 +120,15 @@ python3 tools/venue_rules.py --check fails if the two disagree.
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "HPCA 2027",
-  "verified": "2026-12-27",
+  "verified": "2026-12-28",
   "rules": {
     "main_text_pages_max": {"value": 11, "source": "https://conf.researchr.org/track/hpca-2027/hpca-2027-main-conference", "note": "HPCA 2027 main track; only references and the \"AI use\" appendix are stated as outside the limit"},
     "page_limit_includes_references": {"value": false, "source": "https://conf.researchr.org/track/hpca-2027/hpca-2027-main-conference"},
     "review_mode": {"value": "double-blind", "source": "https://conf.researchr.org/track/hpca-2027/hpca-2027-main-conference"},
+    "blind_acknowledgments": {"value": "ai-disclosure-only", "source": "https://conf.researchr.org/track/hpca-2027/hpca-2027-main-conference", "note": "HPCA 2027 quotes the IEEE rule: AI-generated content 'shall be disclosed in the acknowledgments section of any article submitted'"},
     "template": {"value": "the HPCA 2027 LaTeX template (suggested); US Letter, two columns, minimum 10pt font on 12pt leading, captions 9pt or larger, page numbers, title-page banner with submission number", "source": "https://conf.researchr.org/track/hpca-2027/hpca-2027-main-conference"},
     "file_format": {"value": "printable PDF", "source": "https://conf.researchr.org/track/hpca-2027/hpca-2027-main-conference"},
-    "portal": {"value": "HotCRP (hpca2027.hotcrp.com); HPCA 2027 closed to submissions on 31 July 2026 and no 2028 call was found", "source": "https://conf.researchr.org/track/hpca-2027/hpca-2027-main-conference"},
+    "portal": {"value": "HotCRP (hpca2027.hotcrp.com); HPCA 2027 closed to submissions on 31 July 2026 and no 2028 call is published as of 2026-12-28", "source": "https://conf.researchr.org/track/hpca-2027/hpca-2027-main-conference"},
     "reference_style": {"value": "each reference lists all authors; non-compliant papers are rejected", "source": "https://conf.researchr.org/track/hpca-2027/hpca-2027-main-conference"},
     "supplement_policy": {"value": "no separate allowance for ordinary appendices; an \"AI use\" appendix after the references does not count toward the limit", "source": "https://conf.researchr.org/track/hpca-2027/hpca-2027-main-conference"},
     "preprint_policy": {"value": "arXiv and CAL versions allowed and may be left uncited; declare them on the form and modify the title of an arXiv version", "source": "https://conf.researchr.org/track/hpca-2027/hpca-2027-main-conference"},

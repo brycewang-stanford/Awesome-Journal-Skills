@@ -1,5 +1,5 @@
 > **Illustrative teaching example.** The paper, setting, and every number below are **fictional** and
-> exist only to demonstrate European Economic Review (EER) house style. No real-paper facts and no real
+> exist only to demonstrate this pack's European Economic Review (EER) introduction arc. No real-paper facts and no real
 > policy are stated. Corresponding skills:
 > [`eer-writing-style`](../../skills/eer-writing-style/SKILL.md),
 > [`eer-topic-selection`](../../skills/eer-topic-selection/SKILL.md),
@@ -13,16 +13,16 @@ This demonstrates the **EER introduction arc** from
 **question → why it is hard/open → approach → headline result (with a standard error) → mechanism →
 contribution & lesson → scope → brief roadmap.**
 
-Two EER house features drive the rewrite and distinguish it from a field-journal intro:
+Two features drive the rewrite and distinguish it from a field-journal intro:
 
 - EER is **Elsevier's general-interest** European economics journal (all fields, theory and empirical),
   so the question and the answer must be legible to an economist **outside** the subfield, fast
   ([`eer-topic-selection`](../../skills/eer-topic-selection/SKILL.md)). "European" is institutional
   history, not a scope restriction.
-- EER house style **reports standard errors** and lets the **magnitude carry the result** — findings are
+- The discipline norm (this pack's advice, not a written EER rule) **reports standard errors** and lets the **magnitude carry the result** — findings are
   written as **point estimates with standard errors / confidence intervals**, not significance asterisks
-  ([`eer-tables-figures`](../../skills/eer-tables-figures/SKILL.md)). Elsevier also requires **research
-  highlights** and a **declaration of interest**.
+  ([`eer-tables-figures`](../../skills/eer-tables-figures/SKILL.md)). Elsevier also requires a
+  **declaration of interest** and encourages **research highlights**.
 
 **Illustrative paper (fictional):** *"Commuting Costs and Local Wage Adjustment: Evidence from a Staggered
 Regional Rail Expansion."* Fictional setting: a staggered rollout of regional rail lines is used to study
@@ -46,7 +46,7 @@ how falling commuting costs pass through to local wages. Every magnitude is inve
 - **No general-interest question and no quantity on page one.** A non-specialist EER reader cannot tell
   what is being measured or why it matters beyond commuting specialists.
 - **No headline estimate with units, and no uncertainty.** "Significant at the 1% level (\*\*\*)" is the
-  **asterisk reporting EER house style discourages** — there is no point estimate, no standard error.
+  **asterisk reporting this pack advises against** — there is no point estimate, no standard error.
 - **Naive TWFE on staggered timing**, with no acknowledgment of heterogeneity bias — exactly what a
   single-anonymized field referee will flag ([`eer-identification`](../../skills/eer-identification/SKILL.md)).
 - **Throat-clearing** ("has been studied extensively") with vague stakes.

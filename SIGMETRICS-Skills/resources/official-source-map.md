@@ -1,7 +1,7 @@
 # Official Source Map - ACM SIGMETRICS
 
 Access date: 2026-07-09; the SIGMETRICS 2027 and 2026 official pages were **re-verified 2026-12-27**
-by direct fetch. Rows dated 2026-07-09 only were not re-read.
+by direct fetch; the 2026 HotCRP front pages and the 2028 address were **re-verified 2026-12-28**. Rows dated 2026-07-09 only were not re-read.
 
 **Edition status, checked 2026-12-27.** The newest published call is **SIGMETRICS 2027** (Atlanta,
 Georgia, USA, **June 7-10, 2027**, part of the ACM Federated Computing Research Conference, FCRC). Its
@@ -117,13 +117,17 @@ editor-in-chief tied to the conference. POMACS is open access and may charge an 
 
 ## Still cycle-volatile (verify every year)
 
-- Every SIGMETRICS 2028 date and rule: **not published** as of 2026-12-27.
+- Every SIGMETRICS 2028 date and rule: **not published** as of 2026-12-28.
 - All deadline dates, the page budget, the appendix rule, and the track list.
 - The Resubmit window and how the 12-month bar is counted.
 - The reciprocal-reviewing requirement, AI-disclosure wording, and yearly APC rates.
 - An **artifact-evaluation track**: none is described on the 2027 site as of 2026-12-27.
-- Current acceptance rates (**待核实**; historical anchor: SIGMETRICS 2018 accepted 54 of 270, read
-  2026-07-09 from a third-party tracker).
+- Acceptance rates. **SIGMETRICS 2026 accepted 82 of 479 submissions (about 17%)**, summed from the
+  HotCRP front pages read 2026-12-28: summer 24 of 112 (https://sigmetrics26summer.hotcrp.com/), fall
+  25 of 155 (https://sigmetrics26fall.hotcrp.com/), winter 33 of 212
+  (https://sigmetrics26winter.hotcrp.com/). The 2027 sites show no figures yet. The
+  totals count submissions, so a paper sent to two deadlines may appear twice. Older anchor: SIGMETRICS 2018 accepted 54 of 270, read
+  2026-07-09 from a third-party tracker.
 
 Settled 2026-12-27: the summer 2027 paper deadline, the full 2027 calendar, the track count, and the
 award names.
@@ -137,7 +141,7 @@ python3 tools/venue_rules.py --check fails if the two disagree.
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "ACM SIGMETRICS 2027 (POMACS)",
-  "verified": "2026-12-27",
+  "verified": "2026-12-28",
   "rules": {
     "main_text_pages_max": {"value": 20, "source": "https://www.sigmetrics.org/sigmetrics2027/pages/cfp.html", "note": "SIGMETRICS 2027: technical content including all tables and figures; references unlimited; a correctness-only appendix of unconstrained length is extra"},
     "page_limit_includes_references": {"value": false, "source": "https://www.sigmetrics.org/sigmetrics2027/pages/cfp.html"},

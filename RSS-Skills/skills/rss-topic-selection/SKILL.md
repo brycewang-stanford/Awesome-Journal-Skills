@@ -34,7 +34,7 @@ distinctive question, and this skill applies it.
 | A broad integrated platform, many components, no isolable insight | ICRA / IROS | Higher-volume multi-track programs absorb breadth |
 | Learning-centric, benchmark-driven, embodiment secondary | CoRL | Robot-learning community is the right jury |
 | Human-subject study as the main evidence | HRI | Study-design reviewing lives there |
-| Pure algorithmic-foundations result, no experiment planned | WAFR or a theory venue | RSS still expects an empirical anchor |
+| Pure algorithmic-foundations result, no experiment planned | WAFR or a theory venue | RSS 2027 does take theoretical papers (Author FAQ 8), but a proof-only result meets a closer jury there |
 | Needs 15+ pages of proofs or longitudinal experiments | T-RO / IJRR | Journal length; RSS 2027 caps Stage 1 at 5 + 1 pages and the final paper at 8 excl. references |
 
 ## Three-part fit probe

@@ -108,7 +108,7 @@ rather than hide.
 ## Cycle-volatility warnings
 
 - The no-experiments-expected norm is structural to COLT, but scope language and any
-  code policy are re-stated each cycle in the CFP (待核实 annually).
+  code policy are re-stated each cycle in the CFP (recheck each cycle).
 - Reviewer appetite for numerics varies by subfield: optimization and RL-theory
   reviewers often welcome a good rate plot; pure statistical-learning reviewers
   frequently prefer the pages spent on proofs. Calibrate to your subject area.

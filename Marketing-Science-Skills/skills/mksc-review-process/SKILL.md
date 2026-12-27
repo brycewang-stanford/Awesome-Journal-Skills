@@ -13,13 +13,13 @@ description: Use when understanding how Marketing Science evaluates a manuscript
 
 ## How the process works
 
-- **Editorial structure.** The Editor-in-Chief (Puneet Manchanda, Michigan Ross; term Jan 1 2025–Dec 31 2027, renewable through 2030 — verified 2026-06-22) oversees a set of **Senior Editors** who handle assigned papers, working with **Associate Editors** — a Senior-Editor/Associate-Editor routing model, *not* Management Science's standing departmental Area Editors. Verify the current board on the editorial-board page before relying on specific names.
+- **Editorial structure.** The Editor-in-Chief (Puneet Manchanda, Michigan Ross; term Jan 1 2025–Dec 31 2027, renewable through 2030 — verified 2026-06-22) oversees a set of **Senior Editors** who handle assigned papers, working with **Associate Editors** — a Senior-Editor/Associate-Editor routing model, *not* Management Science's Department Editors. Verify the current board on the editorial-board page before relying on specific names.
 - **Double-anonymous review.** Submissions are reviewed double-anonymous per the INFORMS-wide mandate; reviewers do not see author identities, and the manuscript must stay blinded. The cover letter is seen by the Editor/AE but not reviewers. (The guidelines state no exception, and the Practice Paper page does not mention blinding; do not assume that track is single-blind. Practice Paper reviewers also see the Impact Statement and judge practical impact, ideally with one industry-experienced reviewer.)
-- **First pass.** The handling team screens for readability and whether the paper makes a **significant, original contribution on an important topic** using a credible model. Papers that are model-free, off-topic, or unreadable can be returned early.
+- **First pass.** The initial evaluation asks for a **significant original contribution on an important topic in marketing** and for readability. The Senior Editor can desk-reject for poor fit with the journal's mission or because the paper is unlikely to become acceptable within a number of rounds.
 
 ## What reviewers weigh
 
-- **Importance and fit** — is the marketing question important, and is it answered through a model (the MKSC core)?
+- **Importance and fit** — is the marketing question important, and is it answered through a model (the MKSC core), or is the empirical finding significant enough to stand without one?
 - **Model and identification** — are the assumptions defensible, the parameters credibly identified, the estimator appropriate?
 - **Fit and counterfactuals** — does the model fit, and is the counterfactual/policy result valid and well-quantified?
 - **Originality / self-overlap** — is the contribution genuinely new relative to prior work, including the authors' own?
@@ -27,14 +27,16 @@ description: Use when understanding how Marketing Science evaluates a manuscript
 
 ## Reading the decision letter
 
-- **Reject** — usually a fit, importance, or identification problem the team sees as unfixable; weigh whether a different venue (JCR/JMR/Management Science) fits better.
-- **Revise & resubmit** — the developmental signal; the AE's letter prioritizes the issues. The process is typically **multi-round**; the AE letter is the contract for what must change.
+- The official decisions are accept, conditional accept, minor revision, major revision (nine months for either revision), reject & resubmit (twelve months), and reject. The **Senior Editor decides**; the AE and reviewers advise.
+- **Reject** — MKSC does not take resubmissions of rejected manuscripts. Usually a fit, importance, or identification problem the team sees as unfixable; weigh whether a different venue (JCR/JMR/Management Science) fits better.
+- **Major revision** — significant merit but a highly uncertain outcome; the Senior Editor's and AE's letters prioritize the issues and are the contract for what must change. The process is typically **multi-round**.
+- **Reject & resubmit** — unacceptable as it stands, but a paper revised along the suggested lines would be considered; disclose the earlier submission when you resubmit.
 - **Conditional/minor** — usually identification, robustness, exposition, or replication-package items.
 
 ## Checklist
 
 - [ ] You know your handling SE/AE structure and that review is double-anonymous
-- [ ] You understand the first-pass bar (importance + model + readability + originality)
+- [ ] You understand the first-pass bar (importance + originality + readability + fit with the journal's mission)
 - [ ] You can map each reviewer point to model / identification / fit / counterfactual / transparency
 - [ ] You have identified the AE's prioritized concerns (the real contract)
 - [ ] You have decided whether to revise or redirect venues
@@ -58,7 +60,7 @@ Use this as a second-pass capability check. First lock the demand/supply mechani
 ## Output format
 
 ```
-【Decision】reject / R&R / conditional
+【Decision】reject / reject & resubmit / major / minor / conditional
 【Handling】SE/AE; double-anonymous (Practice Paper: blinding not stated on its page, so confirm)
 【AE priorities】1... 2... 3... (the contract)
 【Reviewer themes】model / identification / fit / counterfactual / transparency

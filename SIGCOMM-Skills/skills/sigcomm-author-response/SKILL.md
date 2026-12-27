@@ -18,7 +18,7 @@ drafting anything.
 |---|---|---|
 | Nothing yet — paper still being written | Pre-submission (2027) | Pre-empt the objections in the paper: there is no later chance to answer them |
 | Minor revision plus a shepherd | Conditional accept into PACMNET (2027) | Map the consensus review to edits and agree them with the shepherd |
-| Major revision, journal-only option | Journal-only offer (2027) | Decide: revise under the shepherd for the journal, or withdraw and submit elsewhere (terms 待核实) |
+| Major revision, journal-only option | Journal-only offer (2027) | Decide: revise under the shepherd for the journal, or withdraw and submit elsewhere (terms not published as of 2026-12-28) |
 | Rejected | Reject (2027) | No reply reopens it; use the consensus review to redirect the work |
 | Reviews plus an invitation to respond, no verdict | Rebuttal (2026 model) | Answer the decision-critical objection concisely |
 | A merits summary and a list of required changes | One-shot revision (2026 model) | Treat the list as a binding contract; resubmit with a packet |
@@ -52,7 +52,7 @@ decision and its reason with the coauthors before replying.
 minor and major revisions alike. Map each point in the consensus review to a concrete edit, agree
 the map with the shepherd early through HotCRP, and expect the shepherd to judge whether each
 appendix is necessary. Presenting is optional: authors who accept the invitation owe a **video**
-and an in-person presenter at a small-scale discussion session (details 待核实). The revision
+and an in-person presenter at a small-scale discussion session (details not published yet). The revision
 timetable is not published.
 
 ## Writing the rebuttal (SIGCOMM 2026 model — not offered in 2027)

@@ -1,6 +1,6 @@
 ---
 name: nbr-submission
-description: Use for the pre-submission preflight to 《南开管理评论》 (Nankai Business Review) — checking keyword limits (3–6), manuscript length (1.5–2万字), bilingual title/abstract, numbered reference style (≤60 refs, not Harvard), the required cover letter and CV attachments, the online submission system at nbr.nankai.edu.cn, anonymity, and document hygiene. Use right before submitting; verify every rule against the journal's current 来稿规范说明.
+description: Use for the pre-submission preflight to 《南开管理评论》 (Nankai Business Review) — checking keyword limits (3–6), manuscript length (1.5–2万字), bilingual title/abstract, numbered reference style (≤60 refs, not Harvard), the required cover letter and CV attachments, the online submission system at nbr.nankai.edu.cn, anonymity, and document hygiene. Use right before submitting; verify every rule against the journal's current 投稿指南.
 ---
 
 # 投稿前 preflight（nbr-submission）
@@ -23,7 +23,7 @@ description: Use for the pre-submission preflight to 《南开管理评论》 (N
 - 一稿一投，勿重复投稿
 - （以上据官网「投稿指南」页，2026-11-24 复核）
 
-> 字数、篇幅、体例均**以官网公告栏最新《来稿规范说明》为准**。规则会变，投前务必复核，不要凭记忆。现行刊期为**月刊**（官网「过刊浏览」2025 年列 12 期，2026-12-27 核；2023 年及以前为双月刊）。
+> 字数、篇幅、体例均**以官网最新《投稿指南》为准**。规则会变，投前务必复核，不要凭记忆。现行刊期为**月刊**（官网「过刊浏览」2025 年列 12 期，2026-12-27 核；2023 年及以前为双月刊）。
 
 ## 摘要四要素与示例
 
@@ -77,7 +77,7 @@ description: Use for the pre-submission preflight to 《南开管理评论》 (N
 
 ## 反模式
 
-- 凭记忆套体例，不查官网最新《来稿规范说明》
+- 凭记忆套体例，不查官网最新《投稿指南》
 - 关键词超 6 个 / 篇幅超 2 万字 / 参考文献超 60 篇 / 中文标题超 20 字
 - 英文摘要机翻、质量差
 - 忘清匿名信息就投盲审

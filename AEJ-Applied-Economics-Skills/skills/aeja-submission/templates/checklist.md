@@ -3,7 +3,7 @@
 A last-pass checklist for an *American Economic Journal: Applied Economics*
 (AEJ: Applied) manuscript before submitting via the AEA online submission system.
 Baseline process facts were refreshed from official AEA pages on 2026-06-20 and
-re-verified 2026-11-23; check the live pages during submission week.
+re-verified 2026-12-27; check the live pages during submission week.
 
 ## 1. Venue fit & scope
 - [ ] Empirical applied-micro question with a credible causal design (not an AER agenda swing, not a policy-ROI framing for AEJ: Economic Policy, not field-internal)
@@ -22,7 +22,7 @@ re-verified 2026-11-23; check the live pages during submission week.
 - [ ] Robustness shows the point estimate is stable; design-specific sensitivity (honest-DID / RD bandwidth / weak-IV set) included
 
 ## 4. Front matter
-- [ ] JEL codes assigned (customary); keywords listed
+- [ ] JEL codes assigned (customary)
 - [ ] Abstract is 100 words or fewer and states question + design + headline estimate + lesson
 
 ## 5. Exhibits (AEA house presentation)
@@ -39,7 +39,7 @@ re-verified 2026-11-23; check the live pages during submission week.
 - [ ] Paper is buildable into an openICPSR package: one master script regenerates all exhibits from raw data
 - [ ] Data Availability Statement drafted for every dataset, with access terms
 - [ ] Software/package versions pinned; seeds set/reported; no absolute paths
-- [ ] Restricted-data / exemption requests flagged early
+- [ ] Restricted-data / exemption constraints noted at submission (AEA data and code policy)
 
 ## 8. Fees, declarations & policy
 - [ ] Submission fee tier ready: member high/middle/low income or nonmember high/middle/low income

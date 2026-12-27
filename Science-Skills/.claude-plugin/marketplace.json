@@ -15,7 +15,7 @@
       "name": "science-skills",
       "version": "1.2.0",
       "source": "./",
-      "description": "Twelve-skill bundle covering the Science manuscript lifecycle: workflow router, scope/significance fit, advance framing, abstract + one-sentence summary, main-text writing, display items, statistics & reproducibility, data/materials/code availability, reference style, cover letter, submission preflight, and reviewer rebuttal.",
+      "description": "Twelve-skill bundle covering the Science manuscript lifecycle: workflow router, scope/significance fit, advance framing, abstract (with an optional one-sentence summary), main-text writing, display items, statistics & reproducibility, data/materials/code availability, reference style, cover letter, submission preflight, and reviewer rebuttal.",
       "author": {
         "name": "Bryce Wang",
         "email": "brycew6m@stanford.edu"

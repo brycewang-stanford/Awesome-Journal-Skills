@@ -11,7 +11,7 @@ theorem-proof 论文；以 **匿名** 方式、按 **`lipics-v2021`** 15 页格�
 日期页、EDBT/ICDT 2026（Tampere）站点、DROPS 上的 ICDT 2026 会议卷以及 LIPIcs 作者说明。当日
 `databasetheory.org` 无法提供页面，因此其 ICDT 2026 与 2027 call 改读 2026-08-17 的 Wayback Machine
 快照。ICDT 2027 两轮均已截稿，尚未找到 ICDT 2028 call；完整记录（含最近阅读日期仍为 2026-07-09 的来源
-及所有 待核实 项）见 [`resources/official-source-map.md`](resources/official-source-map.md)。
+及官方页面未说明的事项）见 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 > 命名冲突提醒：SID 的 *International Conference on Display Technology*（`sidicdt.org`）与 IARIA 的
 > *International Conference on Digital Telecommunications* 也缩写为 “ICDT”，**均不是**本会议。本包中的
@@ -61,7 +61,7 @@ theorem-proof 论文；以 **匿名** 方式、按 **`lipics-v2021`** 15 页格�
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 十五个带 URL 与访问日期的来源；已核验 2026/2027 事实；访问方式说明；明确的 待核实 清单；机器可读规则块。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 十六个带 URL 与访问日期的来源；已核验 2026/2027 事实；访问方式说明；官方页面未说明事项清单；机器可读规则块。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 官方入口与交叉核对来源，以及作者端核查清单。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 四篇经存档核验的 ICDT Test-of-Time 论文，覆盖四种贡献形态，附自检问题与同类会议防混淆提示。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 虚构一致性查询回答结果的摘要与引言按 ICDT 弧线重写，before → after。 |
@@ -125,7 +125,7 @@ ICDT-Skills/
   （ICDT 本身为 4 月 6-8 日）；PC 主席
   **Stijn Vansummeren**（Hasselt 大学）。**两个轮次：** 论文 **2026-03-10**（第一轮，通知 2026-06-01）
   与 **2026-09-10**（第二轮，rebuttal 11-03 至 11-07，通知 2026-12-01），AoE。**两轮均已
-  截稿**；截至 2026-12-27，ICDT 2028 call 为 **待核实**。
+  截稿**；截至 2026-12-27，ICDT 2028 call 尚未公布（每届复核）。
 - 出版：**LIPIcs**，open access，**CC-BY 4.0**，DROPS 上带 DOI，作者无 APC。评审：**匿名**（常规
   track），**两轮**、**无 revision 环节**。格式：**`lipics-v2021`，正文 15 页（不含参考文献）**，标注
   附录，不允许在线附录。系统：ICDT 2027 用 **Microsoft CMT**（ICDT 2026 用 EasyChair）。
@@ -137,7 +137,7 @@ ICDT-Skills/
 1. **已核验 2026/2027 事实** —— 带日期/篇幅并追溯到 source map 中的编号来源（如 LIPIcs 出版、
    `lipics-v2021` 15 页格式、两轮日历、2024 起匿名评审）。
 2. **转述事实** —— 仅经二手渲染读到并如实标注（如 Test-of-Time 奖的历史）。
-3. **核验期不可确定项** —— 明确标为 待核实（如 ICDT 2028 周期、camera-ready 页数上限与截止日、
+3. **官方页面未说明的事项** —— 注明查阅日期（如 ICDT 2028 周期、camera-ready 页数上限与截止日、
    rebuttal 的篇幅与形式）。
 
 若任何陈述以第 1 类口吻呈现第 2/3 类内容，视为 bug，对照官方页面修正。

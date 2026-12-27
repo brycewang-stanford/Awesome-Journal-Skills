@@ -12,7 +12,7 @@ other tracks) with its own reviewer pool, anonymity regime, and calendar. Advice
 as one process misroutes authors. This skill models the machinery and the reviewer
 psychology; exact per-cycle mechanics (rebuttal windows, score scales, meta-review
 forms) are not stated in the SIGIR 2027 calls or policies page and must be read off your own
-submission's OpenReview timeline (待核实).
+submission's OpenReview timeline.
 
 ## The machinery
 
@@ -83,7 +83,7 @@ Decision-packet triage
 
 ## Reading scores like a chair
 
-Without the cycle's exact scale (待核实), read *shapes* rather than numbers:
+The calls do not publish the cycle's score scale, so read *shapes* rather than numbers:
 
 - **Converging middling scores** with the same named gap = a real, fixable defect;
   the packet is a work order.

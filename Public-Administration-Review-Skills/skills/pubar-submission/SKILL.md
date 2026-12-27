@@ -5,8 +5,8 @@ description: Use when running the final pre-submission preflight for Public Admi
 
 # Submission Preflight (pubar-submission)
 
-The last check before pressing submit. PAR is **double-blind**, so the single most common avoidable
-failure is an under-anonymized manuscript, followed by missing **Evidence for Practice** points. Verify
+The last check before pressing submit. PAR is **double-blind**, so first rule out an
+under-anonymized manuscript, then missing **Evidence for Practice** points. Verify
 volatile specifics on the official page before relying on them.
 
 ## When to trigger

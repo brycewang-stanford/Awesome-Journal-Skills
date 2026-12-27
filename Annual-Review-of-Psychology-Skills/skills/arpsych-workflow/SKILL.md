@@ -52,7 +52,7 @@ Default assumption: unless the user says otherwise, treat the target as ARPsych 
 
 ## Anti-patterns
 
-- Treating ARPsych as a journal you submit to cold — it is **invitation-driven; unsolicited manuscripts are not accepted** (检索于 2026-06；以官网为准)
+- Treating ARPsych as a journal you submit to cold — it is **invitation-driven; unsolicited manuscripts are not accepted** (检索于 2026-12-27；以官网为准)
 - Treating the review as an annotated bibliography (no framework) — the cardinal review-article failure
 - Centering the review on the author's own lab and citing oneself disproportionately (self-promotion)
 - Importing primary-research instincts: there is no "preregistration" or "power analysis" of your own — you **appraise** others' designs

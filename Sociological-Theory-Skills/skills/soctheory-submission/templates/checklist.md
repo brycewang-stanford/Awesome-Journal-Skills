@@ -1,7 +1,8 @@
 # Sociological Theory Pre-Submission Checklist
 
-ST is a **theory-focused** journal: no hypothesis test, no estimation, no results section, no
-data-availability statement. Any data is illustrative only. This checklist reflects that. Verify
+ST is a **theory-focused** journal: its editors desk-reject "primarily empirical" papers, and its guidelines
+ask for no data-availability statement. This checklist therefore assumes no hypothesis test, no estimation,
+no results section, and data only as illustration. Verify
 all volatile specifics (length cap, abstract limit, processing fee, ASA Style edition, editorial
 team, portal URL) on the official ST / SAGE author page before submitting (检索于 2026-12-27；以官网为准).
 
@@ -20,7 +21,7 @@ team, portal URL) on the official ST / SAGE author page before submitting (检�
 - [ ] Separate title page (kept out of the anonymized body)
 - [ ] Abstract fewer than 150 words, on a separate page headed by the title
 - [ ] Page/line numbering as required by the portal
-- [ ] Figures meet SAGE resolution and format requirements
+- [ ] Each figure captioned, with a "Fig. 1 about here" note in the text (the ST guidelines state no resolution)
 
 ## 3. Masking (double-anonymous review)
 
@@ -34,7 +35,7 @@ team, portal URL) on the official ST / SAGE author page before submitting (检�
 
 - [ ] Abstract states the problem, the theoretical move, and the contribution
 - [ ] No data/results/hypothesis-test language in the abstract (there is none)
-- [ ] Keywords selected per the journal's conventions
+- [ ] Keywords ready only in case the portal asks (the ST guidelines mention none, read 2026-12-27)
 
 ## 5. Theory quality
 
@@ -68,6 +69,7 @@ team, portal URL) on the official ST / SAGE author page before submitting (检�
 - [ ] Prior conference/working-paper version disclosed if required
 - [ ] Similarity check run; self-overlap disclosed
 - [ ] Substantive generative-AI use disclosed on the title page and in the manuscript (SAGE publisher-wide policy)
+- [ ] Related interests declared on the title page (SAGE publisher-wide policy)
 - [ ] Corresponding author's ORCID iD ready (collected during submission)
 - [ ] Manuscript processing fee paid ($25 on new manuscripts, waived for ASA student members) via SAGE Track
 - [ ] Registered at mc.manuscriptcentral.com/soct; correct article type selected

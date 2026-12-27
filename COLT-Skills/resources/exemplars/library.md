@@ -26,7 +26,7 @@ and [`../../skills/colt-related-work/SKILL.md`](../../skills/colt-related-work/S
 
 **COLT edition ↔ PMLR volume (verified rows below):** v19 = COLT 2011 (24th);
 v23 = COLT 2012 (25th); v40 = COLT 2015 (28th); v65 = COLT 2017 (30th);
-v247 = COLT 2024 (37th).
+v247 = COLT 2024 (37th). Later volumes: v291 = COLT 2025 (38th); v336 = COLT 2026 (39th).
 
 ---
 

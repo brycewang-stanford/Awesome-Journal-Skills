@@ -9,7 +9,7 @@ first-page rewrite, and pointers to reusable artifact-checking tooling.
 
 | Resource | Use it to... |
 | --- | --- |
-| [`official-source-map.md`](official-source-map.md) | Trace every cycle fact in the pack (the September 10 deadline, word-count regime, A/ARR/RR/RRX/X scale, ADR rubric, TAPS chain, CHI 2026 funnel numbers) to its official URL and 2026-07-08 access date, including the explicit 待核实 list and the access-method note. |
+| [`official-source-map.md`](official-source-map.md) | Trace every cycle fact in the pack (the September 10 deadline, word-count regime, A/ARR/RR/RRX/X scale, ADR rubric, TAPS chain, CHI 2026 funnel numbers) to its official URL and access date, including the list of items the official pages do not state yet and the access-method note. |
 | [`external_tools.md`](external_tools.md) | Open the live CHI/SIGCHI/PCS/TAPS surfaces and run the six author-side verification passes before each milestone. |
 | [`exemplars/library.md`](exemplars/library.md) | Position against DL-metadata-verified CHI papers across five contribution-type × method lanes (elicitation methodology, accessibility fieldwork, validated guidelines, controlled human-AI experiments, technology probes), with the sibling-venue and Extended-Abstracts traps flagged. |
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | Watch a fictional smart-speaker deployment paper's abstract and introduction get rebuilt against CHI's screening rubric (ADR-Context/Contribution/Data/Method), move by move. |
@@ -52,5 +52,5 @@ pipeline that includes mandatory accessibility work).
    throughout.
 6. **Verify last:** reopen everything via
    [`official-source-map.md`](official-source-map.md) and
-   [`external_tools.md`](external_tools.md); the 2026-07-08 snapshot in this pack
+   [`external_tools.md`](external_tools.md); the dated snapshot in this pack
    ages by design.

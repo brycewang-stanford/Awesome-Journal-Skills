@@ -1,6 +1,6 @@
 ---
 name: naacl-topic-selection
-description: Use when deciding whether a project should target NAACL rather than ACL, EMNLP, EACL, AACL, LREC-COLING, TACL, or an ML venue — weighing the chapter's Nations-of-the-Americas identity, theme tracks, timing across skipped years, and whether the paper's audience actually convenes at this conference.
+description: Use when deciding whether a project should target NAACL rather than ACL, EMNLP, EACL, AACL, COLING, LREC, TACL, or an ML venue — weighing the chapter's Nations-of-the-Americas identity, theme tracks, timing across skipped years, and whether the paper's audience actually convenes at this conference.
 ---
 
 # NAACL Topic Selection
@@ -37,8 +37,8 @@ None of this narrows scope — general NLP work is the bulk of every program
 | Situation | Better target | Reasoning |
 |---|---|---|
 | Reviews will be ready when a NAACL commitment window is open | NAACL | Timing is the first-order variable in this family |
-| No NAACL edition in the next ~12 months (skipped year) | ACL / EMNLP / EACL / AACL | Reviews age; commit them somewhere real |
-| Corpus/resource paper where the artifact *is* the contribution | LREC-COLING | Resource-first reviewing culture |
+| No NAACL edition in the next ~12 months (skipped year) | ACL / EMNLP / EACL / AACL | Reviews can be committed for only 6 months; use them somewhere real |
+| Corpus/resource paper where the artifact *is* the contribution | LREC | Resource-first reviewing culture (LREC-COLING was a one-off joint edition in 2024) |
 | Result needs >8 content pages of argument | TACL | Journal format, *ACL audience, presentation slot at a conference |
 | Contribution is a modeling/optimization advance, language incidental | ML venue (NeurIPS/ICML/ICLR) | The delta is judged against ML lineage, not NLP lineage |
 | Americas-language work, early stage or niche | AmericasNLP or another co-located workshop | Right audience, faster feedback, non-archival options |
@@ -77,7 +77,7 @@ costs baseline freshness.
 first treebank for a Guaraní variety, with community annotators. Audience:
 exactly the researchers, community members, and workshop ecosystem that
 convene at NAACL and AmericasNLP. Routing: hold for the NAACL window even
-at some cost in timing; also weigh LREC-COLING (resource-first reviewing)
+at some cost in timing; also weigh LREC (resource-first reviewing)
 and decide by whether the paper's core is the *resource* or the *analysis
 the resource enables*. This is the identity-outranks-timing case, and it
 is rarer than teams think.

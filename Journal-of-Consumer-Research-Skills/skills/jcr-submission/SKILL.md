@@ -1,6 +1,6 @@
 ---
 name: jcr-submission
-description: Use when running the final pre-submission preflight for a Journal of Consumer Research (JCR) manuscript — ScholarOne portal, anonymization for double-anonymized review, the 60-page cap, the 200-word abstract, the 300-word Consumer Relevance and Contribution Statement, the Step-6 Data Collection Statement, Chicago/Word formatting, and the transparency apparatus. Checks readiness to submit; it does not handle the post-decision response (jcr-rebuttal).
+description: Use when running the final pre-submission preflight for a Journal of Consumer Research (JCR) manuscript — ScholarOne portal, anonymization for double-anonymized review, the 60-page cap, the 200-word abstract, the 300-word Consumer Relevance and Contribution Statement, the Step-6 Data Collection Statement, Chicago formatting, and the transparency apparatus. Checks readiness to submit; it does not handle the post-decision response (jcr-rebuttal).
 ---
 
 # Pre-Submission Preflight (jcr-submission)
@@ -16,16 +16,16 @@ description: Use when running the final pre-submission preflight for a Journal o
 
 ## Verified JCR specs (confirm current values)
 
-- **Length:** manuscript may not exceed **60 double-spaced pages**, inclusive of **title, abstract, main text (with tables and figures embedded), appendices, and references**. (A page cap, not a word cap; exhibits count.)
+- **Length:** manuscript may not exceed **60 double-spaced pages**, inclusive of **title, Consumer Relevance and Contribution Statement, abstract and keywords, main text (with tables and figures embedded), Data and Materials Availability Statement, appendices, and references**. (A page cap, not a word cap; exhibits count.)
 - **Web appendix:** supplementary materials up to **40 MB**, distinct from a manuscript appendix and **excluded** from the 60-page cap — use it for overflow stimuli, instruments, and extra studies.
 - **Abstract:** ≤ **200 words**, followed in the manuscript by **three to six keywords** in a separate paragraph.
 - **Consumer Relevance and Contribution Statement:** ≤ **300 words**, required for new submissions (distinct from the abstract).
 - **Format:** upload in **Word, Rich Text, or PDF** (LaTeX users upload a PDF); file ≤ 40 MB; US letter, 1-inch margins, 12-pt Times New Roman, double-spaced and left-justified, no page numbers, headers, footers, or line numbers; no separate title page (title goes in the manuscript file). JCR style guide, and for matters not covered, the **Chicago Manual of Style** (title capitalization, author-date references).
 - **Submission portal:** ScholarOne Manuscripts (ManuscriptCentral) at **mc.manuscriptcentral.com/jconres**.
-- **Review:** **double-anonymized**; remove all identifying information; self-citation allowed only if the cited work is publicly available.
+- **Review:** **double-anonymized**; remove all identifying information; cite your own work by name if it is published in some form (preprints and working papers included) or was presented at a conference or workshop, without wording that shows it is yours.
 - **Fees:** **no submission or publication fee**; only optional open-access licensing and color-print charges (OUP lists **$600 per figure** for print colour; black-and-white print is free).
 - **Data and Materials Availability Statement (revised policy, September 24, 2026):** **every** submission, including the original one, carries a single-paragraph statement before the references saying where the (anonymized) data, stimuli, measures, protocols and code are, or why they cannot be shared; JCR by default expects anonymized data to be available to the review team and, after acceptance, to readers (preferably via a third-party repository such as Dataverse).
-- **AI use:** disclose Gen-AI use per the OUP policy and the JCR AI Use and Disclosure Policy — at Step 6 **and** in the relevant manuscript section (e.g., methods, acknowledgments); grammar/spelling/formatting help and literature identification need no disclosure.
+- **AI use:** disclose Gen-AI use per the OUP policy and the JCR AI Use and Disclosure Policy — at Step 6 **and** in the relevant manuscript section (e.g., methods; acknowledgments stay in the author note); grammar/spelling/formatting help and literature identification need no disclosure.
 - **Formats (since Jan 1, 2025):** standard empirical paper, plus **Registered Reports** and **Brief Commentaries** — select the correct type.
 
 ## Pre-submission checklist
@@ -34,14 +34,14 @@ description: Use when running the final pre-submission preflight for a Journal o
 
 - [ ] Manuscript contains **no** author names, affiliations, author notes, or acknowledgments
 - [ ] Identifying **URLs** removed; field sites/institutions described generically ("a large public university")
-- [ ] Self-citations worded neutrally and only to publicly available work
+- [ ] Self-citations worded neutrally and only to work that is publicly available or was presented at a conference/workshop
 - [ ] File metadata/properties and file names scrubbed of author/institution identity
 
 ### Required statements & format
 
 - [ ] **Abstract ≤ 200 words**, matching the ScholarOne entry, followed by **3–6 keywords**
 - [ ] **Consumer Relevance and Contribution Statement ≤ 300 words**, distinct from the abstract
-- [ ] Manuscript **≤ 60 double-spaced pages** including title, abstract, text, embedded tables/figures, appendices, and references
+- [ ] Manuscript **≤ 60 double-spaced pages** including title, contribution statement, abstract and keywords, text, embedded tables/figures, availability statement, appendices, and references
 - [ ] Overflow stimuli/instruments/extra studies moved to the **web appendix (≤ 40 MB)**
 - [ ] **Chicago**-style title capitalization and author-date references; Word, RTF, or PDF file ≤ 40 MB
 
@@ -109,12 +109,12 @@ it lists as *not checked* still needs the manual items below.
 【Statements】abstract ≤200; Consumer Relevance ≤300: ready?
 【Length】≤60 pp incl. embedded exhibits; overflow → web appendix (≤40 MB)
 【Transparency】Data Collection Statement + repository + code: complete?
-【Format】Word; Chicago title-case + author-date
+【Format】Word/RTF/PDF; Chicago title-case + author-date
 【Article type】standard / Registered Report / Brief Commentary
 【Next step】await decision → jcr-review-process; on R&R → jcr-rebuttal
 ```
 
 ## Resources
 
-- [`../../resources/external_tools.md`](../../resources/external_tools.md) — participant sourcing (Prolific/CloudResearch/Qualtrics), analysis (R/PROCESS/spotlight), CCT tools (NVivo/ATLAS.ti), and JCR-approved repositories
-- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — official JCR/OUP URLs behind every verified fact in this pack (accessed 2026-06-01)
+- [`../../resources/external_tools.md`](../../resources/external_tools.md) — participant sourcing (Prolific/CloudResearch/Qualtrics), analysis (R/PROCESS/spotlight), CCT tools (NVivo/ATLAS.ti), and third-party repositories
+- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — official JCR/OUP URLs behind every verified fact in this pack (first accessed 2026-06-01, key pages re-verified 2026-11-24)

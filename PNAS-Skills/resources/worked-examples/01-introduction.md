@@ -9,7 +9,7 @@
 
 PNAS is unusual among general-science venues: every research article carries **two distinct front-matter
 artifacts** — a mandatory **≤120-word Significance Statement** written for an educated non-specialist
-(answers *"so what, and who cares?"*), and a **~250-word single-paragraph Abstract** written for
+(answers *"so what, and who cares?"*), and a **≤250-word single-paragraph Abstract** written for
 scientists (answers *"what did you do and find?"*). They must not read the same. This example shows a
 typical first-draft pair rewritten to clear the PNAS bar, drawn entirely from this pack's own skill
 files.
@@ -23,7 +23,7 @@ The genre rules being demonstrated:
 - **Significance Statement** (`pnas-significance`): ≤120 words; gap → plain-language advance → why it
   matters → optional concrete application; no jargon, no acronyms, no citations; genuinely broader and
   plainer than the abstract.
-- **Abstract** (`pnas-abstract`): ~250 words; one paragraph, no subheadings/citations/figure callouts;
+- **Abstract** (`pnas-abstract`): ≤250 words; one paragraph, no subheadings/citations/figure callouts;
   five moves (context → gap → approach → quantified result → implication); ≥1 quantified result with
   uncertainty; distinct in register from the Significance Statement.
 - **Fit** (`pnas-fit`): a cross-division reader from another PNAS division must say "I understand why
@@ -33,7 +33,7 @@ The genre rules being demonstrated:
 
 ## Before (the two artifacts are nearly identical, and both are too technical)
 
-**Significance Statement (draft — 121 words, reads like a compressed abstract):**
+**Significance Statement (draft — 100 words, reads like a compressed abstract):**
 
 > Here we report that the soil bacterium exhibits a previously uncharacterized metabolic flux
 > redistribution under desiccation stress. Using 13C metabolic flux analysis (13C-MFA) and RNA-seq, we
@@ -57,7 +57,7 @@ The genre rules being demonstrated:
 - **Jargon and undefined acronyms** in the statement (`13C-MFA`, `PPP`, `NADPH/NADP+`, *zwf*) — a bright
   undergraduate in another field cannot follow it (`pnas-significance` undergraduate-rewrite drill).
 - **Method-led** ("Using 13C metabolic flux analysis…") instead of problem-led.
-- **Over length** — 121 words, past the ≤120 ceiling; and **over-claiming** — "benefit society in
+- **Over-claiming** — "benefit society in
   numerous important ways" is asserted, not demonstrated (a `pnas-fit` fatal trigger).
 - **The abstract is too short and under-quantified** — it states directions ("decreased", "increased")
   but no magnitude with uncertainty; the skill requires ≥1 quantified result (magnitude + unit + CI/P).
@@ -67,7 +67,7 @@ The genre rules being demonstrated:
 
 ## After — Significance Statement (plain, ≤120 words, distinct from the abstract)
 
-> *(118 words. No acronyms, no gene names as such, no citations — the four moves: gap → plain advance →
+> *(115 words. No acronyms, no gene names as such, no citations — the four moves: gap → plain advance →
 > why it matters → concrete application.)*
 >
 > Microbes in soils worldwide routinely dry out completely and then revive when rain returns, but how a
@@ -80,9 +80,9 @@ The genre rules being demonstrated:
 
 ---
 
-## After — Abstract (~250 words, five moves, quantified, scientist register)
+## After — Abstract (≤250 words, five moves, quantified, scientist register)
 
-> *(243 words. Single paragraph; context → gap → approach → quantified results → implication; acronyms
+> *(230 words. Single paragraph; context → gap → approach → quantified results → implication; acronyms
 > defined on first use; quantified headline with uncertainty.)*
 >
 > Soil microbial communities are repeatedly subjected to complete desiccation and rehydration, cycles
@@ -117,7 +117,7 @@ Mapped to the skill checklists:
   field would not know is gone: *zwf* becomes "the single gene that controls this route", the pentose
   phosphate pathway becomes "a route that builds up a protective chemical", and NADPH is described by
   what it *does* (`pnas-significance` undergraduate-rewrite drill).
-- **Within the cap** — 118 words ≤ 120; the abstract is 243 ≤ ~250, a single unstructured paragraph with
+- **Within the cap** — 115 words ≤ 120; the abstract is 230 ≤ 250, a single unstructured paragraph with
   no citations or figure callouts (`pnas-writing` order; `pnas-abstract` hard constraints).
 - **Quantified headline with uncertainty** — "4.2-fold (95% CI 3.6–4.8)" and "71% to 4% (P < 0.001)",
   not "significantly increased" (`pnas-abstract`: magnitude + unit + uncertainty).

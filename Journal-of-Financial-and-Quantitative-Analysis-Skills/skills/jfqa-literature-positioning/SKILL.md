@@ -24,7 +24,7 @@ Use this skill to locate a **JFQA** manuscript against the finance literature so
 
 - A chronological survey that buries the contribution.
 - Citing only your own or only old papers; missing the obvious recent competitor.
-- Over-claiming novelty a referee can puncture with one citation — which, on a resubmission of a previously rejected paper, must also be disclosed (see jfqa-submission).
+- Over-claiming novelty a referee can puncture with one citation. (If the paper was previously rejected by JFQA, the cover letter must also say so; see jfqa-submission.)
 - Positioning as "interesting" rather than as a quantitative advance.
 
 ## Finance-frontier compression

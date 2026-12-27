@@ -1,6 +1,6 @@
 ---
 name: joe-review-process
-description: Use to understand and navigate the Journal of Econometrics (JoE) editorial process — single-anonymized review, editor screening before a minimum of two referees, the three submission tracks (Regular/Annals/Themed), Guest Associate Editors, and what referees of a methods paper look for.
+description: Use to understand and navigate the Journal of Econometrics (JoE) editorial process — single-anonymized review, editor screening before a minimum of two referees, the tracks (Regular and Themed open, Annals invited), Guest Associate Editors, and what referees of a methods paper look for.
 ---
 
 # Review Process (joe-review-process)
@@ -8,7 +8,7 @@ description: Use to understand and navigate the Journal of Econometrics (JoE) ed
 ## When to trigger
 
 - You want to know how JoE evaluates a methodological submission, end to end
-- You are choosing among the Regular / Annals / Themed Issue tracks
+- You are choosing between the Regular and Themed Issue tracks, or were invited to an Annals Issue
 - You are anticipating referee objections before submitting or after a revision request
 - You are unsure who decides (editors, Co-Editors, Guest Associate Editors)
 
@@ -18,13 +18,13 @@ description: Use to understand and navigate the Journal of Econometrics (JoE) ed
 - **Editor screening first:** editors screen submissions; suitable papers are sent to a **minimum of two independent expert referees**, and the editors make the **final decision**. Unsuitable or out-of-scope papers are desk-screened out.
 - **Editors:** Managing Editor Michael Jansson (UC Berkeley) with Co-Editors Giuseppe Cavaliere (Bologna), Yanqin Fan (Washington), Bo Honoré (Princeton), and Viktor Todorov (Northwestern) — ScienceDirect masthead as captured 2026-10-17; Aureo de Paula is now listed as a former editor. Check the live board page for the complete current roster before naming a handling editor.
 
-## The three submission tracks
+## Issue types: two open, one invited
 
 - **Regular Issues** — standard standalone methodological papers; the default route.
-- **Annals Issues** — focused volumes assembled around a coherent theme.
+- **Annals Issues** — invited contributions to volumes that mark special events; not an open track.
 - **Themed Issues** — topic-based collections, often originating from conferences. Proposal **organizers may serve as Guest Associate Editors** who make recommendations to the Co-Editors; Themed Issues still go through the **regular editorial process**. If your work matches an active theme, this can be a strong, well-matched route (check the journal's Themes page for current calls).
 
-Pick the track deliberately: a standalone advance → Regular; a contribution that fits an active call → Themed/Annals, where a Guest Associate Editor close to the topic may handle it.
+Pick the track deliberately: a standalone advance → Regular; a contribution that fits an active call → Themed, where a Guest Associate Editor close to the topic may handle it.
 
 ## What methods referees look for
 
@@ -66,7 +66,7 @@ If the packet cannot be filled without hedging, the paper is not ready for JoE s
 
 ```
 【Review model】single-anonymized; editor screen → ≥2 referees
-【Track】Regular / Annals / Themed (+ Guest AE if themed)
+【Track】Regular / Themed (+ Guest AE) / Annals if invited
 【Handling editor】Co-Editor / Guest AE; final call by editors
 【Referee hot spots】assumptions / asymptotics / size-power / positioning / reproducibility
 【Editor-screen packet】advance / competitor / formal core / finite-sample credibility

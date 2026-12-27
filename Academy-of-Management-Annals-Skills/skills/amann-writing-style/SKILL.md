@@ -31,11 +31,11 @@ State the framework and the position early. A review that withholds its organizi
 
 ## The abstract
 
-A review abstract describes **what the review does for the field**: the literature, why a review now, the integrative framework, the critical position, and the agenda. Avoid "we hypothesize / we find a coefficient…"; that is a primary-paper abstract. (Confirm any length/format limits at submission via `amann-submission`; 待核实.)
+A review abstract describes **what the review does for the field**: the literature, why a review now, the integrative framework, the critical position, and the agenda. Avoid "we hypothesize / we find a coefficient…"; that is a primary-paper abstract. (At most 200 words, per the AOM Editorial Style Guide; see `amann-submission`.)
 
 ## Length and the reader's stamina
 
-Annals reviews are long (~50 pages of text; 检索于 2026-06；以官网为准), and length is a privilege, not a license. Every section must earn its pages by advancing the argument about the field; confirmatory coverage (the lower tiers of `amann-evidence-standards`) belongs in compact citation clusters, not paragraph-length summaries. Use strong section architecture that mirrors the framework, periodic "where we are / where we go next" cues, and subsection summaries so a reader who puts the review down can re-enter without rereading.
+Annals reviews are long (~50 pages of text, no fixed limit; Annals FAQ, 2026-12-28), and length is a privilege, not a license. Every section must earn its pages by advancing the argument about the field; confirmatory coverage (the lower tiers of `amann-evidence-standards`) belongs in compact citation clusters, not paragraph-length summaries. Use strong section architecture that mirrors the framework, periodic "where we are / where we go next" cues, and subsection summaries so a reader who puts the review down can re-enter without rereading.
 
 ## Checklist
 

@@ -96,7 +96,7 @@ Functional, and Results Reproduced**. Its calendar was tight: decisions March 27
 artifact registration March 29, submission April 6, AE decisions May 1, 2026, with an
 optional free appendix of at most 2 pages in the camera-ready. The 2027 call confirms
 that ISCA-54 will run artifact evaluation, but no 2027 AE page was posted on
-2026-12-27, so the 2027 badge set, calendar, and platform offerings are 待核实.
+2026-12-28 (404), so the 2027 badge set, calendar, and platform offerings are open: recheck.
 Decisions are due March 26, 2027; if 2026 is any guide, have the artifact ready by then.
 
 ## Working with evaluators

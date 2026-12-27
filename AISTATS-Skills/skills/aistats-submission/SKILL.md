@@ -1,6 +1,6 @@
 ---
 name: aistats-submission
-description: Use when auditing an AISTATS submission for OpenReview readiness, abstract/full-paper deadlines, the 8-page submission body, double-blind anonymity, supplementary material, reproducibility checklist, dual-submission policy, reviewer volunteer requirements, desk-reject triggers, and final-week submission sequencing.
+description: Use when auditing an AISTATS submission for OpenReview readiness, abstract/full-paper deadlines, the 8-page submission body, double-blind anonymity, supplementary material, reproducibility checklist, dual-submission policy, reciprocal-reviewer nomination, desk-reject triggers, and final-week submission sequencing.
 ---
 
 # AISTATS Submission
@@ -39,7 +39,8 @@ deadline-ready advice.
 - Late abstract or full-paper upload.
 - Overlength main text or modified style.
 - Non-anonymized supplement, metadata, repository, or appendix.
-- Missing reproducibility checklist or required OpenReview fields.
+- Missing AI Use Statement or required OpenReview fields (a missing reproducibility checklist is
+  not a desk reject at first submission in 2027, but is requested during the response).
 - Dual submission to another archival venue.
 - Unclear statistical evidence, weak baselines, or missing uncertainty analysis.
 
@@ -51,8 +52,8 @@ deadline-ready advice.
 | Missing AI Use Statement (AISTATS 2027) | Desk reject | None after the deadline |
 | Author over the submission quota | Random desk reject of excess papers | Before the full-paper deadline |
 | No reciprocal-reviewer nomination | Desk reject possible | Before the full-paper deadline |
-| Style-file tampering | Desk reject or chair flag | None |
-| Identity leak in PDF or supplement | Desk reject | None |
+| Wrong or modified template (font, margin or spacing changes) | Generally a desk reject (2027 [flagging FAQ](https://virtual.aistats.org/Conferences/2027/FlagFAQ)) | None after the deadline |
+| Identity leak in PDF or supplement | An author name or identifying link generally means desk rejection; a minor incidental slip is left to the AC (2027 flagging FAQ) | None after the deadline |
 | Checklist contradicting the paper | Review-stage damage | Only before the deadline |
 | Theorem assumptions absent from the body | Review-stage damage | Fixable in the writing pass |
 

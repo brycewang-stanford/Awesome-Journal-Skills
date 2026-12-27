@@ -8,8 +8,8 @@
 > journal name. Papers that could not be fully verified **as JCF** were **omitted** — this is deliberately
 > a short, clean list, not a long, uncertain one.
 >
-> **Publisher / identity.** JCF is published by **Elsevier** and handled through Editorial Manager; it uses
-> **author-date (Harvard)** referencing and a **≤250-word abstract**. For JCF-specific scope, fees,
+> **Publisher / identity.** JCF is published by **Elsevier** and handled through Editorial Manager; it
+> accepts any consistent reference style at submission and caps the abstract at **250 words**. For JCF-specific scope, fees,
 > blinding, and house style, see [`../official-source-map.md`](../official-source-map.md).
 >
 > **Sibling-journal guard (read this before citing anything).** JCF is a strong field journal, but it sits

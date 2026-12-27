@@ -1,5 +1,5 @@
 > **Illustrative teaching example.** The paper, setting, model, and every number below are **fictional**
-> and exist only to demonstrate Journal of the European Economic Association (JEEA) house style. No
+> and exist only to demonstrate Journal of the European Economic Association (JEEA) positioning. No
 > real-paper facts and no real policy are stated. Corresponding skills:
 > [`jeea-writing-style`](../../skills/jeea-writing-style/SKILL.md),
 > [`jeea-topic-selection`](../../skills/jeea-topic-selection/SKILL.md),
@@ -14,12 +14,12 @@ This demonstrates the **JEEA introduction arc** from
 (with a standard error / confidence set) → mechanism & interpretation → contribution & lesson → brief
 roadmap.**
 
-Two JEEA house rules drive the rewrite and distinguish it from a field-journal introduction:
+Two principles drive the rewrite and distinguish it from a field-journal introduction:
 
 - JEEA is the **EEA's general-interest journal** (published by Oxford University Press). A JEEA paper must make **both** the
   substantive economic question **and** the approach legible early to an economist outside the subfield
   ([`jeea-topic-selection`](../../skills/jeea-topic-selection/SKILL.md)). The lesson must **travel**.
-- JEEA follows the modern-economics presentation discipline: **report point estimates with standard errors
+- This pack follows the modern-economics presentation discipline (advice, not a stated JEEA rule): **report point estimates with standard errors
   and confidence sets, not significance asterisks** — findings are written into the sentences
   ([`jeea-writing-style`](../../skills/jeea-writing-style/SKILL.md),
   [`jeea-identification`](../../skills/jeea-identification/SKILL.md)).
@@ -49,7 +49,7 @@ invented.
 - **No economic question and no quantity on page one.** A general-interest co-editor cannot tell what is
   being measured, for whom, or why it matters broadly.
 - **No headline estimate with units, and no uncertainty.** "Significant at the 1% level (\*\*\*)" is
-  **exactly the asterisk reporting JEEA's house style avoids** — there is no point estimate, no standard
+  **exactly the asterisk reporting this pack advises against** — there is no point estimate, no standard
   error, no confidence set.
 - **TWFE on staggered roll-out with no heterogeneity-bias discussion** — a `jeea-identification` Branch B
   red flag that a referee will raise immediately.

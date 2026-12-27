@@ -54,7 +54,7 @@ through search renderings of the official pages; **re-open the live official pag
 
 ### Three differentiators worth internalizing
 
-- **Pages, not words.** APSR and AJPS cap *words*; JOP caps *pages* (35 / 14, double-spaced 12-pt). The
+- **Pages, not words.** APSR and AJPS count *words*; JOP counts *pages* (35 / 14, double-spaced 12-pt). The
   same paper can clear a word cap and still blow the page budget — plan exhibits and references for the
   page, and move the overflow into the **≤ 25-page Online Appendix**.
 - **Shorter and faster by reputation.** JOP is known for tighter articles and an efficient review

@@ -56,7 +56,7 @@ sufficient to permit replication before production. Build for this from day one:
 2. A README with exact software versions, seeds, run order, and expected runtime; pin solver/package versions.
 3. For analytical papers: numerical code and notebooks that reproduce every figure and computed example; symbolic-derivation files where used.
 4. A data-availability statement, sources, and access/confidentiality terms; a de-identified dataset and codebook where sharing is permitted.
-5. Author-contribution disclosure and an AsCollected project page URL provided at submission.
+5. AsCollected project page completed (including its author-contribution table) and its URL provided at submission.
 6. For proprietary or sensitive data, a disclosure plan that preserves replicability while respecting access limits.
 
 ## 4. Reference & writing tools

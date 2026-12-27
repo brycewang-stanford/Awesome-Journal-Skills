@@ -45,6 +45,7 @@ description: Use when responding to external-review / R&R comments for 《中国
 - [ ] 新增识别/稳健性检验已进正文或附录
 - [ ] 准备好更新后的**数据与程序代码**
 - [ ] 修订稿做好匿名（见 `cie-submission`）
+- [ ] 《作者承诺书》（指南附录一）签字后随修改稿一同提交
 
 ## 自检清单
 

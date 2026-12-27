@@ -32,7 +32,7 @@ ARSoc is the **survey of record** for a subfield: its account of a debate become
 - **Steelman every camp.** State each theoretical school's strongest case in terms its proponents would accept *before* noting its weaknesses. Refute positions at their best, never at their worst.
 - **Respect methodological pluralism.** Sociology runs on quantitative, qualitative, computational, and theoretical traditions; weigh ethnographic and interpretive evidence on its own terms rather than measuring it against a regression yardstick (or vice versa). Dismissing a whole mode is a classic ARSoc balance failure.
 - **Weigh, don't tally.** Conflicting results are reconciled by *credibility* (design, data, transparency) and by *what each studies*, not by vote-counting "7 studies find positive, 4 negative."
-- **Attribute ideas correctly.** Credit originators, not just popularizers; this is a recurring referee complaint, sharpened in a discipline attentive to whose contributions get erased.
+- **Attribute ideas correctly.** Credit originators, not just popularizers; this matters all the more in a discipline attentive to whose contributions get erased.
 - **Handle live debates without resolving by fiat.** Lay out the disagreement, what evidence would settle it, and where the author's own read sits — labelled as the author's read, not as consensus.
 
 ## The self-citation trap
@@ -62,7 +62,7 @@ If you have published in the subfield, the review must **not** read as a retrosp
 - Vote-counting conflicting results instead of weighing credibility and what-is-studied
 - Privileging quantitative findings and treating qualitative/interpretive work as decorative (or the reverse)
 - Strawmanning the school the author disagrees with
-- A review that doubles as the author's CV (the most-punished ARSoc balance failure)
+- A review that doubles as the author's CV (a plain balance failure)
 - Declaring a live debate "resolved" by assertion rather than by laying out the evidentiary state
 - Crediting the popularizer of an idea over its originator
 

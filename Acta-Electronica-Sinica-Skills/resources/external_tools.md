@@ -1,7 +1,7 @@
 # 外部工具清单 · 《电子学报》(Acta Electronica Sinica, AES) 写作与投稿辅助
 
 以下工具可辅助面向《电子学报》(Acta Electronica Sinica, AES) 的选题、写作、检索、投稿与可复现工作。
-均为第三方工具，非本刊指定；使用时以本刊官网 (ejournal.org.cn) 最新《投稿须知》与官方模板为准。
+均为第三方工具，非本刊指定；使用时以本刊官网 (ejournal.org.cn) 最新《投稿指南》与官方模板为准。
 
 ## 一、文献检索
 

@@ -43,7 +43,7 @@ We submit our manuscript, **"[Title]"**, for consideration at the *Journal of Op
 
 **Data availability.** [State the Data Availability Statement; note any public archiving of data/code with a persistent identifier (DOI/accession), or the reason data cannot be shared.]
 
-The manuscript has been anonymized for double-anonymous review (author identities provided in the portal fields only).
+The manuscript has been anonymized for double-anonymous review (author identities appear only on the separate title page and in the portal fields).
 
 Sincerely,
-[Corresponding author, on behalf of all authors — names in portal only]
+[Corresponding author, on behalf of all authors — AEs and ERB reviewers do not see the cover letter]

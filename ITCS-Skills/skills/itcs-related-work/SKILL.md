@@ -5,8 +5,8 @@ description: Use when positioning an ITCS paper against the theory literature â€
 
 # ITCS Related Work
 
-At ITCS, related work carries a heavier burden than at a depth venue: since **conceptual novelty
-is the selection criterion**, your positioning must prove the contribution is *genuinely new*,
+At ITCS, related work carries a heavier burden than at a depth venue: since **innovation is
+what the call asks for**, your positioning must prove the contribution is *genuinely new*,
 not merely stronger. A reviewer's most damaging finding is not "someone proved a better bound" â€”
 it is "**someone already asked this question**" or "this is a known model under a new name." The
 related-work discussion is where you win or lose the novelty claim, so it is a *load-bearing*

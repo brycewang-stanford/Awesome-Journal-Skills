@@ -112,8 +112,10 @@ question a reviewer might ask. That is the target state.
 
 ## Cycle-volatile mechanics to reconfirm
 
-- Appendix length: KDD 2027 Cycle 2 sets no page limit in any track. Whether the OpenReview
-  form takes separate supplementary uploads is not stated in the CFPs (待核实 per cycle).
+- Appendix length: KDD 2027 Cycle 2 sets no page limit in any track. The Cycle 2
+  abstract-stage OpenReview forms take one PDF of at most 50 MB and show no supplementary-upload
+  field ([Research form](https://api2.openreview.net/invitations?id=KDD.org/2027/Research_Track_Cycle_2/-/Submission),
+  read 2026-12-28); reread the form at the full-paper stage.
 - Reviewers are not required to read past page 8 (KDD 2027 CFPs); write the body accordingly.
 - The exact camera-ready arithmetic: the 9-content/3-refs+appendix/12-total split is
   the 2026 rule, unchanged for KDD 2027 in all four tracks; later cycles may rebalance it.

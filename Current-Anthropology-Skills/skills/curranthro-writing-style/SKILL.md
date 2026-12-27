@@ -24,9 +24,10 @@ your claim in one sentence. Keep jargon light and main ideas
 1. **Front-load the intervention.** By the end of the introduction the reader knows the question, the
    argument, the evidence, and why it matters to anthropology broadly — don't make a generalist dig.
 2. **Minimize subfield jargon** or define it on first use; an archaeologist should follow a linguistic
-   paper. Spell out acronyms; gloss technical terms. (CA explicitly discourages jargon.)
-3. **Comprehensible to nonspecialists.** CA asks that main ideas be legible to readers outside the
-   subfield — a desk-screen and CA✩ requirement, since commentators come from across the discipline.
+   paper. Spell out acronyms; gloss technical terms.
+3. **Comprehensible to nonspecialists.** Keep main ideas legible to readers outside the
+   subfield: Major Articles are expected to be read across the four fields, and commentators may come
+   from any of them.
 4. **Argument-first, but keep the craft.** Lead with claims; let well-chosen scenes and evidence carry
    them. Avoid both dry report prose and description with no argument.
 5. **Write with care.** Use inclusive language; represent interlocutors and communities with dignity
@@ -62,7 +63,7 @@ your claim in one sentence. Keep jargon light and main ideas
 - Burying the contribution under pages of description before the argument appears
 - Heavy jargon or ideas a nonspecialist cannot follow
 - An abstract over 200 words or one that hides the finding
-- References embedded in endnotes, or a reference list not alphabetized, in final files
+- References embedded in endnotes, or a reference list not alphabetized
 - Padding a Report toward Major-Article length (or vice versa, cramming a field-shaping argument into a Report)
 
 ## Output format

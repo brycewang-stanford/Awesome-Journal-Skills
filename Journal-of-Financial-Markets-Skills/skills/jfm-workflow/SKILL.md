@@ -11,7 +11,7 @@ This is the router for a manuscript aimed at the **Journal of Financial Markets 
 
 The single most useful thing this router does is keep you from mis-targeting. The fatal JFM error is submitting a paper whose mechanism is corporate finance, broad asset pricing, or banking with a thin "and we look at liquidity" wrapper. JFM referees are microstructure insiders; the mechanism, not the dataset, must be about market trading.
 
-Verify volatile process facts before relying on them: publisher **Elsevier**; submission via **Editorial Manager** (检索于 2026-06；以官网为准); review model double-blind 待核实; ISSN 1386-4181 (print) / 1878-576X (online). Managing Editor **Paolo Pasquariello** (Michigan) and OA APC **USD 3,230** re-verified 2026-11-24 (archived official home page); abstract/length limits and the submission-fee amount: 待核实.
+Verify volatile process facts before relying on them: publisher **Elsevier**; submission via **Elsevier's submission system**, https://submit.elsevier.com/JFM (journal home archived 2026-10-17；以官网为准); review model **double-anonymized** (Guide for Authors, search rendering read 2026-12-27); ISSN 1386-4181 (print) / 1878-576X (online). Managing Editor **Paolo Pasquariello** (Michigan) and OA APC **USD 3,230** (Elsevier price list, 2 December 2026); submission fee **US$275** for new submissions; abstract at most **250 words**; JEL and reference-style wording: 待核实.
 
 ## When to trigger
 
@@ -33,7 +33,7 @@ Verify volatile process facts before relying on them: publisher **Elsevier**; su
 | Spread/depth/impact exhibits are dense or do not answer the question | `jfm-tables-figures` |
 | Supporting material is too thin or sprawling for the Internet Appendix | `jfm-internet-appendix` |
 | Intro/abstract bury the mechanism; prose misses the JFM voice | `jfm-writing-style` |
-| Close to submission; need an Editorial Manager preflight | `jfm-submission` |
+| Close to submission; need a submission preflight | `jfm-submission` |
 | Want to anticipate the microstructure referee's objections | `jfm-referee-strategy` |
 | A decision letter / report needs a response plan | `jfm-rebuttal` |
 

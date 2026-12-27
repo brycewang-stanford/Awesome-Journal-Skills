@@ -20,7 +20,7 @@ This is an **AI-conference** pack. Unlike the economics journal packs, it delibe
 vendor the shared Stata/Python causal-inference econometrics kit: that econometrics pipeline is out of
 scope for AAAI submissions. The local `code/` directory instead points to the shared ML-conference
 reproducibility kit. Reproducibility for AAAI is handled through the venue's own reproducibility
-checklist and supplementary ZIP categories — see
+checklist and supplementary-material categories — see
 [`official-source-map.md`](official-source-map.md) and the
 [`aaai-reproducibility`](../skills/aaai-reproducibility/SKILL.md) and
 [`aaai-experiments`](../skills/aaai-experiments/SKILL.md) skills.

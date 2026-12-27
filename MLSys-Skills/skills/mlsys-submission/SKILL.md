@@ -96,7 +96,7 @@ grep -rinE 'copyright|institute|univers' *.tex | grep -v style | head
 | Body over 10 pages or modified style kit | Desk reject | None after the deadline |
 | AI Usage Disclosure missing, inaccurate, or fabricated references found | Possible desk reject | None after the deadline |
 | Any author over the authorship quota | Desk reject of the later-registered paper | Withdraw extras before the deadline |
-| Identity leak in a research-track PDF | Desk reject or chair flag | None |
+| Identity leak in a research-track PDF | Rejected without review | None |
 | Paper in the wrong track | Reviewed by the wrong rubric; no switching | Before deadline only |
 | Concurrent submission discovered | Reject plus venue-relations damage | None |
 | References missing full author lists | Chair-level format flag | Before deadline only |

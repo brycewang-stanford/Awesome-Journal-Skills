@@ -1,7 +1,8 @@
 # Official Source Map - RecSys
 
 Access date: 2026-07-09 (RecSys 2027 home page and Main Track call, and the RecSys 2026 home and call
-pages, **re-verified 2026-12-27** by direct page loads of `recsys.acm.org`, HTTP 200)
+pages, **re-verified 2026-12-27** by direct page loads of `recsys.acm.org`, HTTP 200;
+the 2027 call page **re-verified 2026-12-28**)
 
 **Edition status, checked 2026-12-27.** **The RecSys 2027 Main Track call is live** (source 9):
 submission opens March 1, **abstracts due April 1, papers due April 8, 2027**, 23:59 AoE. RecSys 2027
@@ -160,15 +161,18 @@ mailing lists were not re-checked.
   Registration fees fund the conference, and at least one author must present in person.
   Accepted papers appear in the **ACM Digital Library**.
 
-## Still cycle-volatile (待核实 each edition)
+## Not published or not stated (state confirmed 2026-12-28; recheck each edition)
 
 - RecSys 2027 calls for the Reproducibility, Resource, Industry, R&P Notes, Demo, Doctoral Symposium,
-  workshop and tutorial tracks: not published as of 2026-12-27, so neither their existence, their
-  dates nor their page budgets are confirmed.
-- The 2027 EasyChair submission link (the call names EasyChair but the site opens March 1, 2027).
-- The camera-ready page allowance for 2027 Main Track papers (not stated in the call).
-- What happens to a submission that designates no reviewer (a requirement in the call, but no penalty
-  is stated), and how many reviews a called-up nominee does.
+  workshop and tutorial tracks: not published. The 2027 call page carries the Main Track only. The home page
+  says the program will feature tutorials, workshops, an industry track and a doctoral symposium
+  (source 8), without dates or rules for submissions.
+- The 2027 EasyChair submission link: the call names EasyChair without a link; the site opens
+  March 1, 2027.
+- The 2027 Main Track call does **not state** a camera-ready page allowance or how many reviews
+  a called-up nominee does. It names no specific penalty for a submission that designates no reviewer
+  (exemptions go to the Program Chairs), but its Desk Rejection Policy lets the chairs reject without
+  review any submission that violates "the requirements above".
 - Whether the 2027 rules above carry to 2028.
 
 ## Machine-readable submission rules
@@ -180,7 +184,7 @@ python3 tools/venue_rules.py --check fails if the two disagree.
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "RecSys 2027 Main Track",
-  "verified": "2026-12-27",
+  "verified": "2026-12-28",
   "rules": {
     "main_text_pages_max": {"value": 8, "source": "https://recsys.acm.org/recsys27/call/", "note": "RecSys 2027 Main Track long papers, including figures, tables, acknowledgments and appendices; short papers 4 pages. Other tracks have no 2027 call as of 2026-12-27"},
     "page_limit_includes_references": {"value": false, "source": "https://recsys.acm.org/recsys27/call/", "note": "references do not count (RecSys 2027 Main Track)"},

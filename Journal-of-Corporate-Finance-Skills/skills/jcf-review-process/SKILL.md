@@ -16,7 +16,7 @@ description: Use when planning around the Journal of Corporate Finance (JCF) rev
 - **Single anonymized (single-blind) peer review.** Reviewers see the authors' identities; authors do **not** see reviewers. There is **no double-blind anonymization** to perform — do **not** strip your name and affiliation.
 - Suitable submissions are sent to a **minimum of two independent reviewers**.
 - An **active desk-rejection policy** rejects a non-trivial fraction of papers **without full review** to reduce reviewer burden — the editor screen is real and fast.
-- A **competing-interest declaration** is required via Elsevier's declarations tool, and a **generative-AI disclosure** is required at submission.
+- A **competing-interest declaration** is required via Elsevier's declarations tool, and a **generative-AI disclosure** at submission if such tools were used.
 
 ## Implications for strategy
 
@@ -27,7 +27,7 @@ description: Use when planning around the Journal of Corporate Finance (JCF) rev
 ## Pre-submission checklist
 
 - [ ] Manuscript is **not** anonymized (single-blind — author identity expected)
-- [ ] Competing-interest declaration and generative-AI disclosure prepared
+- [ ] Competing-interest declaration prepared; generative-AI disclosure if such tools were used
 - [ ] Contribution and identification legible up front (desk-screen ready)
 - [ ] US$340 fee ready (paid at submission; see jcf-submission)
 

@@ -8,7 +8,9 @@ description: Use when deciding whether a project belongs at MobiSys — testing 
 MobiSys is the ACM SIGMOBILE venue for **mobile systems, applications, and services** — the
 system that runs *on* the device, not the radio underneath it. The fastest way to waste a
 year-long cycle is to submit a paper whose real contribution belongs one venue over. This
-skill is a **fit and routing** tool, not a substitute for the current CFP scope list.
+skill is a **fit and routing** tool, not a substitute for the current CFP scope list: the 2027
+CFP also lists wireless communication and sensing systems and mobile security and privacy, so
+read the test and table below as tie-breakers, not exclusions.
 
 ## The fit test
 

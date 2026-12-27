@@ -17,7 +17,7 @@ Call for Papers, Call for Artifacts and committee pages on `sigmobile.org`, the
 SIGMOBILE MobiCom landing page, and the SIGMOBILE Test-of-Time award page. The original
 2026-07-09 pass (including dblp / the ACM Digital Library for exemplar verification) was read
 through search-engine renderings because `sigmobile.org`, `hotcrp.com`, and `dblp.org` then
-returned **HTTP 403**. The full trail — including everything still marked 待核实 — is in
+returned **HTTP 403**. The full trail — including the items to recheck this cycle — is in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## What makes MobiCom unlike its siblings
@@ -86,7 +86,7 @@ single-deadline venue or from a USENIX systems conference:
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | The official sources with URLs and access dates, the verified-fact list, the access-method note (sigmobile.org / hotcrp.com / dblp.org all 403'd direct fetches), and the explicit 待核实 register. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | The official sources with URLs and access dates, the verified-fact list, the access-method note (sigmobile.org / hotcrp.com / dblp.org all 403'd direct fetches in July 2026; the first two were read directly from 2026-11-24), and the recheck list. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces plus five author-side verification passes (clock, budget, blindness, status, revision/rebuttal). |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Five venue-verified MobiCom papers (2000-2013) across five sub-areas, each with a self-check, plus the RADAR/XORs/WiSee-demo misattribution guard. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional backscatter-link paper's abstract and introduction rebuilt into the MobiCom measured-evidence arc, before → after. |
@@ -155,7 +155,7 @@ MobiCom-Skills/
   Nirupam Roy.
 - **Summer round** (decided): abstracts **August 26, 2026**, papers **September 2, 2026**
   (23:59 AoE), early reject October 23, rebuttal November 3-6, acceptance November 19, 2026.
-  **Winter round: TBD** on 2026-11-24 — the next open gate has no published date.
+  **Winter round: TBD** on 2026-12-28 — the next open gate has no published date.
 - Artifacts: summer round due January 17, 2027 (notification February 17, 2027); winter round
   due July 24, 2027 (notification August 24, 2027).
 - Format: **12 double-column pages including figures and tables**, references and optional
@@ -172,8 +172,9 @@ Three classes of statement are kept distinguishable throughout the pack:
    process, the September 2, 2026 summer-round deadline).
 2. **Reported facts** — carried only by secondary renderings and labeled as such (e.g.,
    Best-Paper selections via author institutions).
-3. **待核实 items** — explicitly marked and phrased as questions (e.g., the 2027 winter-round
-   dates, the 2027 camera-ready deadline, registration fees).
+3. **Not-yet-published items** — listed in the source map to recheck (e.g., the 2027 winter-round
+   dates, the 2027 camera-ready deadline, registration fees). An item no official source could
+   confirm is marked 待核实.
 
 A statement of class 2 or 3 presented as class 1 anywhere in the skills is a bug; fix it
 against the live pages.

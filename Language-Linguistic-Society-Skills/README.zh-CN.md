@@ -139,7 +139,7 @@ lang-rebuttal
 
 ### 资源
 
-- [`resources/external_tools.md`](resources/external_tools.md) — 语言学工具栈（Praat、ELAN/FLEx、Montreal Forced Aligner、R/`lme4`/`brms`、CHILDES/BNC/Buckeye 等语料库、IPA/莱比锡注释工具、语料档案库、OSF）
+- [`resources/external_tools.md`](resources/external_tools.md) — 语言学工具栈（Praat、ELAN/FLEx、Montreal Forced Aligner、R/`lme4`/`brms`、CHILDES/BNC/Buckeye 等语料库、IPA/莱比锡注释工具、语料档案库）
 - [`resources/official-source-map.md`](resources/official-source-map.md) — 每条事实背后的 LSA / CUP / 体例表官方 URL 与 live-check 提示
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) — 各分支的知名《Language》论文，附姊妹刊防误引提示
 - [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) — 一篇带批注的《Language》式引言（before → after）

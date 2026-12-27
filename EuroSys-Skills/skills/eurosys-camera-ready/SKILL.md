@@ -1,6 +1,6 @@
 ---
 name: eurosys-camera-ready
-description: Use when converting an accepted EuroSys paper into its ACM proceedings version — flipping acmart out of review/anonymous mode, restoring authors and acknowledgments, completing ACM rights and metadata steps, attaching sysartifacts badges, and meeting the single camera-ready date that serves both the spring and fall cohorts.
+description: Use when converting an accepted EuroSys paper into its ACM proceedings version — flipping acmart out of review/anonymous mode, restoring authors and acknowledgments, completing ACM rights and metadata steps, attaching sysartifacts badges, and meeting the camera-ready date set for your cohort (spring and fall differ).
 ---
 
 # EuroSys Camera Ready
@@ -30,8 +30,8 @@ for non-members). Every author needs an ORCID iD.
 Because the template flip changes line breaks and float placement, never assume
 the accepted PDF's pagination survives: rebuild, then re-inspect every figure,
 table, and listing against the final page allowance in the author kit (the
-camera-ready page budget can differ from the 12-page review budget — 待核实 per
-edition).
+EuroSys 2027 CFP and home page state no camera-ready page budget, read 2026-12-28; it can
+differ from the 12-page review budget).
 
 ## ACM pipeline specifics
 
@@ -96,10 +96,11 @@ The published record has more surfaces than the PDF; they must agree:
 
 ## Presentation logistics
 
-EuroSys 2027 takes place in Rabat, Morocco, in April 2027 (the official page gives both
-April 19—22 and April 19 to 23; workshops Monday April 19). The CFP requires **at least one
-full registration** (ACM member or non-member) per accepted paper; registration rates are
-待核实 on the attendee pages.
+EuroSys 2027 takes place in Rabat, Morocco, April 19–22, 2027 (workshops Monday April 19). The
+CFP requires **at least one full registration** (ACM member or non-member) per accepted paper.
+Early rates to February 28, 2027 are $820 for ACM members and $950 for non-members; regular
+rates are $1,050 and $1,200 ([registration](https://2027.eurosys.org/registration.html), read
+2026-12-28). The CFP names the ACM member and non-member rates, not student rates.
 Both spring-cohort and fall-cohort papers present at the same April conference.
 
 ## Output format
@@ -111,5 +112,5 @@ Both spring-cohort and fall-cohort papers present at the same April conference.
 [Review-change ledger] <required change -> where applied>
 [Artifact coupling] DOI minted? badge status? availability text final?
 [Deadlines] <cohort camera-ready date; shepherd sign-off; APC/ACM Open status>
-[待核实] <camera-ready page allowance, registration rate>
+[Check in acceptance mail] <camera-ready page allowance>  [Registration] <rate tier, registered author>
 ```

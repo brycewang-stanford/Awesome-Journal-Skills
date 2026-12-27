@@ -33,7 +33,7 @@ that survives both.
 5. **Differentiate quantitatively.** "Our 2σ precision of ±0.15‰ (illustrative) resolves the ~0.3‰
    difference the debate turns on" is a positioning sentence, not a methods sentence.
 
-## Which literatures the paired reviewers expect you to engage
+## Which literatures reviewers from each side expect you to engage
 
 | If your contribution is... | You must also engage... | Reviewer who flags the omission |
 |----------------------------|--------------------------|----------------------------------|
@@ -64,7 +64,7 @@ calibration choice on which the debate has actually turned.
 - *"The gap is regional, not conceptual."* → Restate what unresolved process question the region
   merely *samples*; cite the global debate the result feeds.
 - *"Ignores the adjacent constraint."* → Add the geophysics/geochemistry/experimental leg you skipped;
-  EPSL's paired-reviewer model makes this omission expensive.
+  a referee from that side makes this omission expensive.
 - *"Positioning rests on superseded values."* → Update to current decay constants / reference models
   and state the choice explicitly.
 

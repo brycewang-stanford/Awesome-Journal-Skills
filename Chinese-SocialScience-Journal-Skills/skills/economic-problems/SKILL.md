@@ -56,6 +56,7 @@ description: Use when targeting 《经济问题》(Economic Problems — 山西�
 
 - 正式给出投稿格式/流程建议前，先读取 `../../resources/source-basis.md` 和 `../../resources/official-source-map.md`，从官方来源锚点开始核验，并在回答中说明核验日期。
 - 官方投稿注意事项：https://www.sass.sx.cn/cbkw/jjwt/art/2020/art_da3fc67a9f1242f59ca36ac49611cfec.html （山西省社会科学院官网，页面日期 2020-05-19，所列荣誉已更新至 2023 年；2026-12-27 读取）。
+- **仿冒站提醒**：[中央网信办举报中心 2023-12-14 的通报](https://www.cac.gov.cn/2023-12/14/c_1704215717357078.htm)把 `www.jjwtzz.cn` 列入仿冒学术期刊网站名单，注明所列网站均已关停（2026-12-28 查阅）。本刊只收邮箱 jjwts@163.com 的来稿。
 - 截至该日已核实：
   - 约 1.5 万字；摘要约 300 字；关键词 3–5 个；重复率 10% 以下；含图表、模型的稿件同时发送 Word 和 PDF。
   - 作者姓名、单位、职称、联系方式等写在单独附页；页面未说明是否双向匿名。

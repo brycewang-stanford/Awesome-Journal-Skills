@@ -4,8 +4,8 @@ Twelve agent skills for International Conference on Learning Representations (IC
 papers. The pack focuses on OpenReview submission readiness, double-blind public review, author
 discussion, revision discipline, reproducibility, artifacts, and camera-ready preparation.
 
-Official basis checked on 2026-08-26 and anchored to **ICLR 2027** (15th, April 26-30, 2027,
-California — abstracts due 2026-09-18, papers 2026-09-25): ICLR 2027 CFP, Author Guidelines, Reviewer
+Official basis checked on 2026-08-26, partly re-read on 2026-12-27, and anchored to **ICLR 2027** (15th, April 26-30, 2027,
+Moscone Center, San Francisco — abstracts due 2026-09-18, papers 2026-09-25): ICLR 2027 CFP, Author Guidelines, Reviewer
 Guidelines, AI Policy for Authors, Dates, Code of Ethics, Code of Conduct, and the OpenReview
 conference group, plus three ICLR 2026 blog posts kept as enforcement precedent. Three ICLR 2027
 policies are new and desk-reject: co-authorship quotas, reciprocal reviewing, and the mandatory AI

@@ -30,8 +30,8 @@ Reproduced is the highest bar and requires the committee to regenerate your head
   measurement pipeline, or the protocol implementation.
 - Make the security claim turnkey: one documented command per headline result, with expected
   output, runtime, and the hardware assumed.
-- Anonymize nothing at this stage — artifact evaluation is post-acceptance and single-blind or
-  open — but do pin versions, dependencies, and a container so it runs on a clean machine.
+- Anonymize nothing at this stage — artifact evaluation is post-acceptance and was single-blind
+  in CCS 2026 — but do pin versions, dependencies, and a container so it runs on a clean machine.
 - For dangerous artifacts (working exploits, malware, live attack tooling), gate access,
   document safe-handling, and follow the responsible-disclosure posture from the paper.
 - Justify anything withheld: licensing, disclosure embargo, subject safety, or premature-release

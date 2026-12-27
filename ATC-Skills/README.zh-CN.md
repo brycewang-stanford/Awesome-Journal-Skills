@@ -11,7 +11,7 @@ shepherding**；直到完成 camera-ready 与获得 artifact 徽章。
 官方依据于 **2026-11-24 重新核验**（直接抓取）：ATC 2027 SIGOPS 主页、call for papers 与组织者页，
 `atc27.hotcrp.com`，ATC 2026 主页、call 与 HotCRP 截止时钟，sysartifacts ATC 2026 页面，USENIX
 ATC '25 artifact call，USENIX 停办公告，以及 ACM SIGOPS 会议列表。最初 2026-07-09 的核验因
-`sigops.org`、`usenix.org` 当时返回 403，是通过搜索引擎渲染读取的。完整记录（含所有 待核实 项）见
+`sigops.org`、`usenix.org` 当时返回 403，是通过搜索引擎渲染读取的。完整记录（含官方未写明或尚未公布的事项）见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 > **USENIX ATC 已停办。** USENIX 在 **USENIX ATC '25（2025 年 7 月）** 之后结束了 USENIX Annual
@@ -68,9 +68,9 @@ OSDI/SOSP、NSDI、旧版 USENIX ATC 乃至 ATC 2026 转投作者最常犯的错
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 十四个带 URL 与访问日期的来源；已核验 ATC 2027 事实；ATC 2026 与 USENIX ATC 历史；访问方式说明；明确的 待核实 清单。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 十五个带 URL 与访问日期的来源；已核验 ATC 2027 事实；ATC 2026 与 USENIX ATC 历史；访问方式说明；未写明或尚未公布事项的清单。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 官方入口（SIGOPS CFP、ATC HotCRP、USENIX 遗留页、ACM DL）与网关阻断时的交叉核对来源。 |
-| [`resources/exemplars/library.md`](resources/exemplars/library.md) | 经核验的 USENIX ATC 论文，覆盖多种贡献形态（含 Test-of-Time 与 Best Paper），附自检问题与同类会议护栏。 |
+| [`resources/exemplars/library.md`](resources/exemplars/library.md) | 经核验的 USENIX ATC 论文，覆盖多种贡献形态（其中两篇为 Best Paper），附自检问题与同类会议护栏。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 虚构存储缓存论文的前两页（摘要+引言）按 ATC 弧线重写，before → after。 |
 | [`resources/code/README.md`](resources/code/README.md) | 指向共享 replication-package 工具，并给出通用套件无法完成的 ATC 专用检查。 |
 
@@ -132,7 +132,7 @@ ATC-Skills/
 - ATC 2027 为**第二届 ACM SIGOPS Annual Technical Conference**：**法国雷恩 Le Couvent des Jacobins，
   2027 年 6 月 28 日至 7 月 1 日**。General Chair David Bromberg；PC Chairs Vijay Chidambaram、
   Peter Pietzuch；AE Chairs Miguel Matos、Valerio Schiavoni。
-- **日期：**投稿 **2027-01-19**（AoE，不延期）；作者回复 **2027-04-03 至 04-05**（72 小时）；通知
+- **日期：**投稿 **2027-01-19**（AoE，不延期；HotCRP 另列 01-12 注册截止，call 未提及）；作者回复 **2027-04-03 至 04-05**（72 小时）；通知
   **2027-04-27**；camera-ready **2027-05-28**。HotCRP：`atc27.hotcrp.com`。
 - **评审：**两轮，第一轮以前两页为准；每篇均可提交作者回复。长文 **≤12 页**、短文 **≤6 页**（不含参考
   文献，含附录）；**两栏**，178×229 mm，10pt，`\documentclass[sigplan,10pt]{acmart}`。**Double-blind。**
@@ -148,8 +148,8 @@ ATC-Skills/
 1. **已核验 2027 事实** —— 带日期/篇幅并追溯到 source map 中的编号来源（如前两页第一轮、含附录的
    12/6 页篇幅、每人两篇上限）。
 2. **转述事实** —— 仅经二手渲染读到并如实标注（如往届投稿数量）。
-3. **核验期不可确定项** —— 明确标为 待核实（如 ATC 2027 artifact call 与徽章集合、camera-ready 页数、
-   ATC 论文适用的具体 APC）。
+3. **截至 2026-12-28 官方未写明或尚未公布的事项** —— 在 source map 中如实列出（如 ATC 2027 artifact call
+   与徽章集合、camera-ready 页数、call 中的 APC 金额）。
 
 若任何陈述以第 1 类口吻呈现第 2/3 类内容，视为 bug，对照官方页面修正。
 

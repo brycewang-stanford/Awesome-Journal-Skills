@@ -18,7 +18,7 @@ Findings 卷，以及 ACL Member Portal 公告。核验网关屏蔽了对 `2027.
 `aclrollingreview.org` 与 `dblp.org` 的直接抓取，故这些页面通过搜索引擎对精确
 官方 URL 的渲染读取，并与 ACL Anthology、ACL Member Portal 交叉核对；2026-12-27
 已直接抓取并复核 EACL 2027 与 ARR 页面。完整来源、
-访问方式与全部 待核实 项见
+访问方式与官方页面未说明的事项见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## EACL 投稿的独特之处
@@ -40,8 +40,8 @@ Findings 卷，以及 ACL Member Portal 公告。核验网关屏蔽了对 `2027.
 - **Responsible NLP checklist 是评审的一部分。** 在 ARR 投稿时填写，误导性回答
   构成 desk reject 理由；而诚实的 Limitations 受到明确保护，不会因此被扣分。
 - **两个存档层级。** Findings of ACL: EACL 是真实、进 Anthology 的录用结果，
-  与主会一起在 commitment 之后决定。EACL 2027 的 call 没有说明是否自动纳入考虑
-  （待核实）。
+  与主会一起在 commitment 之后决定。EACL 2027 的 call 没有提到 Findings，但主席把
+  所有有效的 committed 论文分入 Main、Findings 或 Reject；已读页面均未提到需要主动申请。
 - **开放获取，但报告论文要付费。** 录用论文进入 ACL Anthology，2016 年后材料采用
   CC BY 4.0，不收出版费。EACL 2027 要报告的论文需要会议注册，外加论文报告费
   （1–2 篇：现场 200 美元，线上 100 美元）；不报告的 Findings 论文免收。
@@ -72,14 +72,14 @@ Findings 卷，以及 ACL Member Portal 公告。核验网关屏蔽了对 `2027.
 - `eacl-workflow`：运行 ARR-并-commit 日历——确认最晚可用 cycle、倒排计划、rebuttal
   窗口、commitment 决策、论文注册，以及 camera-ready 到 Anthology 发布。
 - `eacl-topic-selection`：在 EACL、ACL、EMNLP、NAACL、AACL、TACL、Computational
-  Linguistics、LREC-COLING、COLM 与 ML venue 之间选路；选长文还是短文；权衡
+  Linguistics、LREC/COLING、COLM 与 ML venue 之间选路；选长文还是短文；权衡
   Findings 情景与最晚 cycle 约束。
 
 ## Resources
 
 | 路径 | 内容 |
 | --- | --- |
-| `resources/official-source-map.md` | 已核验来源，含 URL、访问日期、网关访问方式说明与 待核实 项 |
+| `resources/official-source-map.md` | 已核验来源，含 URL、访问日期、网关访问方式说明与官方未说明的事项 |
 | `resources/external_tools.md` | 官方 ARR/OpenReview/EACL/Anthology 入口，以及分阶段作者自查 |
 | `resources/exemplars/library.md` | 五篇已核验的 EACL 主会/Findings 范例，按贡献类型分类，附兄弟 venue 防混淆 |
 | `resources/worked-examples/01-introduction.md` | EACL 风格的虚构前后对照 abstract + introduction |
@@ -137,8 +137,8 @@ Findings 卷，以及 ACL Member Portal 公告。核验网关屏蔽了对 `2027.
 **EACL 只收欧洲语言的工作吗？** 不是。EACL 欢迎整个 CL/NLP。其欧洲身份塑造的是社区
 与举办地，也使它成为多语言与低资源语言研究的天然归属地，但主题范围并不按地域限制。
 
-**标注为 待核实 的事实怎么办？** 表示在构建时无法通过网络网关确认。在你亲自打开官方
-页面之前，请当作未知处理；source map 明确列出了这些事实。
+**source map 写"not stated"的事实怎么办？** 表示已在所注日期读过官方页面，而页面没有说明。
+请当作未知处理并询问程序主席；source map 明确列出了这些事实。
 
 ## 维护说明
 

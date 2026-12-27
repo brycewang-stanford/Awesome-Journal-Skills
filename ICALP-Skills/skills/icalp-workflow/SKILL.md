@@ -9,22 +9,22 @@ Run the ICALP year backward from the **February deadline**. Track A still has on
 deadline per year, so a missed February means a full year lost. **Track B, from ICALP 2027, has two
 rounds**: a September round (ICALP 2027: 15 September 2026, notification 8 December 2026) and the
 usual February round; a paper may enter only one, and a round-1 reject cannot re-enter round 2. The
-calendar below combines the ICALP 2027 Track B call (read 2026-11-24) with the ICALP 2026 anchor for
-the February round, whose 2027 dates were still TBA; reopen the live site
-(`https://icalp.uj.edu.pl/`) and the correct track's HotCRP deadline before trusting any date.
+calendar below comes from the ICALP 2027 Track A and Track B round-2 calls (read 2026-12-27), with
+ICALP 2026 dates where 2027 has none; reopen the live site
+(`https://2027.icalp.org/`) and the correct track's HotCRP deadline before trusting any date.
 
-## The calendar (ICALP 2027, with the ICALP 2026 February-round anchor)
+## The calendar (ICALP 2027, with ICALP 2026 for comparison)
 
 ```text
 [mid September]   Track B round 1 only (2027 edition: 15 Sep 2026, AoE) — rebuttal 5-9 Nov 2026,
                   notification 8 Dec 2026; final, no carry-over
-[early February]  Abstract registration (2026: 3 Feb, AoE; 2027 round 2: TBA)
-[~3 days later]   Full submission     (2026: 6 Feb, AoE; 2027: TBA, "early-mid February 2027")
+[early February]  Abstract registration (2026: 3 Feb, AoE; 2027: none listed on either call)
+[February]        Full submission     (2027: 10 Feb, AoE, Track A and Track B round 2; 2026: 6 Feb)
                   — anonymized full version, no page limit, merits within the first ten pages
-[late March]      Track B rebuttal    (2026: 21-24 Mar; 2027 round 2: TBA) — Track A: in 2026,
-                  contacted only on correctness issues
-[late April]      Notification        (2026: 20 Apr; 2027: TBA)
-[May]             Camera-ready in LIPIcs (2026: 11 May; 2027: TBA)
+[early April]     Track B rebuttal    (2027 round 2: 1-5 Apr; 2026: 21-24 Mar) — Track A: none,
+                  clarification contact only
+[late April]      Notification        (2027: 20 Apr, both tracks; 2026: 20 Apr)
+[May]             Camera-ready in LIPIcs (2026: 11 May; 2027: not posted as of 2026-12-27)
 [July]            Conference          (2027: 5-9 Jul, Kraków, in person; 2026: 7-10 Jul, Royal Holloway)
 ```
 
@@ -38,9 +38,10 @@ the February round, whose 2027 dates were still TBA; reopen the live site
   in parallel; there is no page limit, so the submission *is* the full version
   (`icalp-supplementary`).
 - **T-2 weeks:** anonymize for lightweight double-blind, rewrite self-citations in third person,
-  write the AI-use disclosure if AI tools were used in the research (ICALP 2027), and prepare (but do
-  not necessarily post) the arXiv/ECCC full version.
-- **T-1 week:** register the abstract; run `icalp-submission` on the near-final PDF.
+  write the AI methodology section (required in every ICALP 2027 paper, even if no AI was used), check
+  each author's fractional submission count (at most 2.5 per track), and prepare the arXiv/ECCC full
+  version.
+- **T-1 week:** register the paper in HotCRP; run `icalp-submission` on the near-final PDF.
 - **Deadline day:** submit to the correct track's HotCRP server well before the AoE cutoff; flag
   student-only authorship if eligible.
 
@@ -48,11 +49,10 @@ the February round, whose 2027 dates were still TBA; reopen the live site
 
 The tracks diverge after submission:
 
-- **Track A:** in ICALP 2026, no general rebuttal — authors were contacted **only** if reviewers
-  found a **correctness issue** to resolve. The ICALP 2027 Track A call is not yet posted; plan as if
-  there is no author interaction until it says otherwise.
-- **Track B:** a **rebuttal window** in each round (ICALP 2027 round 1: 5-9 November 2026; ICALP
-  2026: 21-24 March) where authors view initial reviews and respond. Reserve those days; see
+- **Track A:** no rebuttal in ICALP 2027 — the committee may contact authors to clarify a question or
+  resolve a misunderstanding. Plan as if there is no author interaction.
+- **Track B:** a **rebuttal window** in each round (ICALP 2027 round 2: 1-5 April 2027; round 1 was
+  5-9 November 2026) where authors view initial reviews and respond. Reserve those days; see
   `icalp-author-response`.
 
 Do not assume both tracks behave alike, and do not count on a rebuttal for a Track A paper.
@@ -81,9 +81,10 @@ Do not assume both tracks behave alike, and do not count on a rebuttal for a Tra
 [ ] Track chosen and correct HotCRP server identified
 [ ] Theorems fully proved (not just believed)
 [ ] Track B: round chosen (September or February) — one round only
-[ ] Abstract registered before any earlier registration cutoff
+[ ] Paper registered in HotCRP before any earlier registration cutoff
 [ ] Merits within the first ten pages + complete proofs (no page limit)
-[ ] AI-use disclosure written if AI tools were used
+[ ] AI methodology section written (including "no AI tools used")
+[ ] Each author's sum of 1/k at most 2.5 in this track; reviewing contribution agreed
 [ ] Lightweight double-blind sweep passed
 [ ] Track B: rebuttal window reserved (Track A: none expected)
 [ ] On accept: LIPIcs camera-ready + presenter arranged
@@ -95,6 +96,6 @@ Do not assume both tracks behave alike, and do not count on a rebuttal for a Tra
 [Cycle target] ICALP <year>, Track A / Track B
 [Countdown] weeks to the deadline (Track B: which round); abstract-registration date
 [Current stage] proving / drafting / anonymizing / submitted / rebuttal (B) / notified / camera-ready
-[Track-specific] Track B rebuttal window reserved? / Track A correctness-contact readiness
+[Track-specific] Track B rebuttal window reserved? / Track A clarification-contact readiness
 [Next actions] <ordered, with dates tied to the chosen deadline>
 ```

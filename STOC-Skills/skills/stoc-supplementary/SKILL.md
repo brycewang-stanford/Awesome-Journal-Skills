@@ -115,7 +115,7 @@ such as STOC 2026, a link to your named preprint would also identify you.)
 
 - The guaranteed-read wording (abstract + ToC + 12 pages) is 2026 and 2027 CFP text;
   earlier cycles used a 10-page window, so re-read the live CFP each fall
-  before budgeting pages (待核实 per cycle).
+  before budgeting pages.
 - Font/margin specifics (11-point, 1-inch, letter) are also restated annually.
 
 ## Output format

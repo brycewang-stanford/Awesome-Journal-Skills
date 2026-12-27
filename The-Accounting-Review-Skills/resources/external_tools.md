@@ -5,8 +5,8 @@ preparing an archival/empirical or analytical accounting manuscript for **The Ac
 (TAR)**, published by the American Accounting Association (AAA). TAR is open to all rigorous methods
 across financial accounting, capital markets, auditing, management accounting, taxation, and
 accounting information systems, but the de facto core is large-sample archival work with substantial
-experimental and analytical streams. Because TAR's data-authenticity policy requires you to provide
-a precise data description and **access to the computer code** that processes the data, keep
+experimental and analytical streams. Because TAR requires a
+precise data description and **all computer code** at conditional acceptance (from July 1, 2026), keep
 reproducible scripts from the first regression. Always verify licensing terms and current
 AAA/TAR policies before using any resource.
 
@@ -83,7 +83,7 @@ Chicago author-date style and reconcile against the current AAA Manuscript Prepa
 
 - **Submission portal**: Editorial Manager at `editorialmanager.com/accr` (verify the current link).
 - **ORCID**: required for all authors — keep an ORCID linked.
-- **AI disclosure**: prepare the AI disclosure statement (tools, extent, reasons) for placement
+- **AI disclosure**: prepare the AI disclosure statement (whether AI tools were used and, if so, tools, extent, reasons) for placement
   immediately after the abstract and before the body; update it on resubmission.
 - **Conflict of Interest**: complete the COI form at submission.
 - **Plagiarism/originality**: manuscripts are screened with plagiarism-detection software.
@@ -97,12 +97,14 @@ TAR manuscripts conditionally accepted on or after July 1, 2026, the AAA Guide f
 2026-11-24) requires a separate Data Description Disclosures list and submission of all computer code at
 conditional acceptance, with final datasets archived for at least 7 years:
 
-1. **Publicly available databases** (Compustat, CRSP, I/B/E/S, Audit Analytics): provide a precise
-   description of the data **and** access to the computer code used to process it.
-2. **Data abstracted from public sources** (hand-collected from filings, PCAOB reports): provide the
-   abstraction methodology **and** code access.
-3. **Privately collected data** (proprietary field data, experiments): provide sufficient detail for
-   reader confidence; corroborating third parties are acceptable.
+1. **Subscription databases** (Compustat, CRSP, I/B/E/S, Audit Analytics): name the precise databases
+   and download dates **and** submit the code used to process the data.
+2. **Data collected from public sources** (hand-collected from filings, PCAOB reports): describe the
+   collection decisions and dates **and** submit the code.
+3. **Proprietary, experimental, survey or interview data**: describe the collection process and the
+   steps taken to verify authenticity; for proprietary data also describe the data-sharing agreement and
+   be able to provide third-party verification of the source if AAA asks for it in a misconduct
+   investigation. Instruments and protocols go in at **initial submission**.
 4. Keep clean, commented scripts (do-files, R/SAS scripts) that regenerate every table and figure
    from raw extracts; document sample-construction steps, merges, and exclusion screens.
 5. For experiments, retain IRB approval, instruments, and randomization/analysis code.

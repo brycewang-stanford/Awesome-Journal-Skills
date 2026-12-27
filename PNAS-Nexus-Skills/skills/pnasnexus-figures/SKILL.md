@@ -27,7 +27,7 @@ Design each figure to render at the journal's print column widths **without resc
 
 - Minimum font in the final figure: legible after reduction to print size (sans-serif, e.g., Helvetica/Arial; aim for ~6–8 pt at final size — confirm).
 - Line weights heavy enough to survive printing (avoid hairlines).
-- Submit at the required resolution (line art high-dpi; halftones/photos at the specified dpi) — confirm specs.
+- Submit raster images at 350 dpi or more and line art at 600 dpi or more (1200 dpi if finely drawn); vector files (.eps, .ai, .pdf) suit charts. Figures as .doc/.docx, .ppt/.pptx or .jpeg/.jpg are not accepted (author guidelines, archive copy of 2026-07-02).
 
 ## Show the data, not just the summary
 
@@ -45,7 +45,7 @@ Design each figure to render at the journal's print column widths **without resc
 
 ## Figure legend structure
 
-Each legend: a short **title sentence** (the claim of the figure), then per-panel descriptions (A, B, C…), then statistics (test, n, error-bar definition, exact P or values). The legend should let the figure stand alone. Remember legends count toward the page budget — keep them tight.
+Each legend: a short **title sentence** (the claim of the figure), then per-panel descriptions (A, B, C…), then statistics (test, n, error-bar definition, exact P or values). The legend should let the figure stand alone. Remember legends count toward the page budget — keep them tight. Directly under each legend add the required **alt text** ("Alt text: …").
 
 ## Integrity rules (non-negotiable — and tied to the data policy)
 

@@ -89,8 +89,8 @@ answers, and verified references.
 
 ## Scale effects you should price in
 
-The May 2026 cycle carried 17,087 submissions across a pool of roughly 10,600 reviewers
-and 1,400 area chairs. ARR's answer, from October 2026, is to cap reviewed submissions at
+The May 2026 cycle carried about 17,000 submissions
+([ARR post](https://aclrollingreview.org/sustainable-reviewing-2026), read 2026-12-27). ARR's answer, from October 2026, is to cap reviewed submissions at
 reviewer capacity through service contributors and a lottery. Scale has predictable consequences for any single paper:
 
 - Reviewer expertise is matched statistically, not curated; expect one close expert,

@@ -14,7 +14,7 @@ dblp key is `db/conf/fat`.
 
 ## Official workflow
 
-- FAccT conference hub (FAccT 2027: Porto, Portugal): https://facctconference.org/
+- FAccT conference hub (FAccT 2027: Vila Nova de Gaia, Porto, Portugal): https://facctconference.org/
 - FAccT 2027 Call for Papers (dates, page limit, focus areas, Program Chairs): https://facctconference.org/2027/cfp.html
 - FAccT 2027 Author Guide (template, endmatter, anonymity, AI policy, APCs): https://facctconference.org/2027/authorguide.html
 - FAccT 2027 Reviewer Guide (criteria, reviewer timeline): https://facctconference.org/2027/rguide.html
@@ -67,6 +67,7 @@ dblp key is `db/conf/fat`.
   release, and the FAccT 2027 Author Guide describes no badge scheme.
 - Do not assume FAccT covers APCs. ACM went 100% Open Access on 1 Jan 2026: authors at ACM Open
   institutions pay nothing; others pay an APC (2026 subsidy $250 ACM/SIG members / $350
-  non-members; 2027 subsidy not yet announced) unless granted one of ACM's rare waivers.
+  non-members; ACM's 2027 rates are quoted as $500 / $750 in the EuroSys and FSE 2027 calls, not
+  yet on the FAccT pages) unless granted one of ACM's rare waivers.
 - If pages disagree, treat the newest CFP, Author Guide, or OpenReview deadline as controlling, and
   record the conflict (e.g., the two different 2027 Program Chair lists on the CFP and a blog byline).

@@ -14,7 +14,7 @@ description: Use when scoping or framing a topic for a Journal of Financial Econ
 
 ## What JFE rewards
 
-JFE (Elsevier; North-Holland; ISSN 0304-405X; founded 1974 by Michael C. Jensen) is one of the top-3 finance journals and publishes rigorous, methodologically demanding **empirical** corporate finance and asset pricing, plus the financial-economics theory that supports them. Its stated scope centers on **capital markets, financial institutions, corporate finance, corporate governance, and the economics of organizations**. The durable preference: a clean economic question, answered with a credible design and exhaustive evidence.
+JFE (Elsevier; North-Holland; ISSN 0304-405X; founded 1974 by Michael C. Jensen) is one of the top-3 finance journals and publishes rigorous, methodologically demanding **empirical** corporate finance and asset pricing, plus the financial-economics theory that supports them. Its [stated scope](https://www.jfinec.com/about) (read 2026-12-28) is empirical, theoretical, and experimental work in **capital markets, financial intermediation, entrepreneurial finance, corporate finance, corporate governance, the economics of organizations, macro finance, behavioral finance, and household finance**. The durable preference: a clean economic question, answered with a credible design and exhaustive evidence.
 
 The two JFE best-paper prizes signal the two halves of the journal's taste: the **Jensen Prize** (best corporate-finance / organizations paper) and the **Fama-DFA Prize** (best asset-pricing / capital-markets paper). Aim a JFE submission at the kind of paper that could plausibly compete for one of them. (Editor-in-Chief Toni M. Whited, Michigan, since 2021; verify current scope on jfinec.com.)
 
@@ -49,7 +49,7 @@ State the contribution as 2–4 explicit sentences for the introduction:
 - [ ] Plausible identification or inference path exists (not "OLS + controls")
 - [ ] The result would survive an exhaustive robustness battery
 - [ ] The paper could credibly compete in its Jensen-Prize (corp fin) or Fama-DFA (asset pricing) lane
-- [ ] Honest read on whether JFE, JF, or RFS is the best home — and worth the non-refundable US$850 submission fee
+- [ ] Honest read on whether JFE, JF, or RFS is the best home — and worth the US$850 submission fee (only US$400 comes back on a desk reject)
 
 ## Anti-patterns
 

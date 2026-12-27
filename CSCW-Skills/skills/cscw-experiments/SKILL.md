@@ -79,4 +79,4 @@ often infeasible — a design that anticipates the obvious objection is the chea
 insurance the journal model offers.
 
 Method norms are stable venue culture; submission-mechanics facts elsewhere in this
-pack carry the 2026-07-08 access date and should be re-verified independently.
+pack carry the 2026-12-27 access date and should be re-verified independently.

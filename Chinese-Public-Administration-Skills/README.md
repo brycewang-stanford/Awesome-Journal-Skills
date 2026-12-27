@@ -19,7 +19,7 @@ This repository is opinionated. It is **not** a generic Chinese social-science w
 
 ## Why a Separate Chinese-Public-Administration Skill Stack?
 
-《中国行政管理》 imposes constraints that differ materially from economics journals (such as 《经济研究》) and from international PA journals (JPART / PAR / Governance):
+《中国行政管理》 imposes constraints that differ materially from economics journals (such as 《经济研究》) and from international PA journals (JPART / PAR / Governance). The table is this pack's reading of the journal's taste, not official text; the official rules are in [`resources/official-source-map.md`](resources/official-source-map.md):
 
 | Constraint                | Chinese Public Administration                                       | Implication                                                  |
 |---------------------------|--------------------------------------------------------------------|--------------------------------------------------------------|
@@ -116,7 +116,7 @@ cpa-rebuttal
 ### Resources
 
 - [`skills/cpa-submission/templates/manuscript_template.md`](skills/cpa-submission/templates/manuscript_template.md) — Standard PA manuscript skeleton (abstract, theory frame, design, coding / variable table, references)
-- [`skills/cpa-submission/templates/checklist.md`](skills/cpa-submission/templates/checklist.md) — 8-section pre-submission self-check
+- [`skills/cpa-submission/templates/checklist.md`](skills/cpa-submission/templates/checklist.md) — 9-section pre-submission self-check
 - [`resources/external_tools.md`](resources/external_tools.md) — Chinese public-administration data sources (CGSS / CFPS / government open data / policy-document corpora) + Stata / Python / R / NVivo packages
 
 ---

@@ -40,7 +40,7 @@ A cover letter that argues with imagined referees, rather than framing the value
 1. **Write the three reports a hostile referee would write.** Force yourself to articulate the strongest version of each fatal objection; weak self-critique misses the real holes.
 2. **Fix what is cheap and decisive in the paper now** — a flat pre-trend plot, an Oster bound, a magnitude statement — rather than promising it in a cover letter.
 3. **Pre-empt in the text, not the cover letter.** Address the substitution and credibility concerns where the referee reads, so they never become a report.
-4. **Use the cover letter to frame, not to plead.** State the contribution, the general-interest hook, and (if relevant) why FM over a sibling — briefly. (Whether review is single- or double-blind, and how to anonymize, is 待核实 — confirm in the Wiley/FMA guidelines before naming yourself in the cover materials.)
+4. **Use the cover letter to frame, not to plead.** State the contribution, the general-interest hook, and (if relevant) why FM over a sibling — briefly. (Review is double-anonymized per [Wiley's Author Compliance Tool](https://authors.wiley.com/asset/ACT.xlsx), read 2026-12-28; keep your name out of the manuscript.)
 5. **Suggest appropriate reviewers honestly.** If the system invites suggestions, name scholars who span FM's general-interest breadth, not just your subfield allies.
 
 ## Checklist
@@ -51,7 +51,7 @@ A cover letter that argues with imagined referees, rather than framing the value
 - [ ] The credibility objection is met with the design plus the one decisive check
 - [ ] An explicit practical implication with economic magnitude is present
 - [ ] Cheap, decisive fixes are in the paper, not deferred to the cover letter
-- [ ] Blinding/anonymization requirements verified or marked 待核实
+- [ ] Manuscript de-identified for double-anonymized review
 
 ## Anti-patterns
 
@@ -59,7 +59,7 @@ A cover letter that argues with imagined referees, rather than framing the value
 - A defensive cover letter that argues with objections instead of pre-empting them in the text
 - Assuming the referee shares your subfield context — they read as a general finance reviewer
 - Suggesting only friendly, narrow reviewers from your immediate niche
-- Naming yourself in cover materials before confirming the blinding model
+- Naming yourself in the manuscript or in other files reviewers see
 
 ## What FM's fast process implies for strategy
 
@@ -88,6 +88,6 @@ A near-final paper on bank loan pricing is strong on data but the author worries
 【Substitution risk】"why FM not the sibling" answered in intro? [Y/N]
 【Credibility risk】design + one decisive check in place? [Y/N]
 【So-what】explicit practical implication + magnitude? [Y/N]
-【Blinding】single/double-blind + anonymization verified or 待核实
+【Blinding】manuscript de-identified (double-anonymized review)? [Y/N]
 【Next skill】finman-submission
 ```

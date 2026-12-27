@@ -1,13 +1,13 @@
 ---
 name: psci-writing-style
-description: Use when drafting or polishing a Psychological Science manuscript to fit its distinctive word format (Introduction + Discussion + footnotes + acknowledgments + appendices <= 2,000 words combined; Method + Results excluded; 150-word structured abstract) in APA 7th-edition style. Tightens prose and format; it does not invent content.
+description: Use when drafting or polishing a Psychological Science manuscript to fit its distinctive word format (Introduction + Discussion + footnotes + acknowledgments + appendices <= 2,000 words combined; Method + Results excluded; 150-word abstract) in APA 7th-edition style. Tightens prose and format; it does not invent content.
 ---
 
 # Writing Style (psci-writing-style)
 
 Psychological Science has one of the most demanding formats in the field. Writing well here means
-making a high-impact argument in **very few words**, in **APA 7th-edition** style, with a **structured
-150-word abstract**. This skill is about fitting and polishing — not generating claims.
+making a high-impact argument in **very few words**, in **APA 7th-edition** style, with a **150-word
+abstract**. This skill is about fitting and polishing — not generating claims.
 
 ## When to trigger
 
@@ -32,12 +32,12 @@ making a high-impact argument in **very few words**, in **APA 7th-edition** styl
    limitations honest but concise. Intro + Discussion *share* the 2,000 words — budget them together.
 3. **Put detail where it doesn't cost the budget.** Method and Results are outside the 2,000-word cap
    and can carry necessary procedural detail; move extended material to **supplemental online material**.
-4. **Structured abstract.** In 150 words: the question, what you did, sample sizes + populations, the
+4. **Abstract.** In 150 words: the question, what you did, sample sizes + populations, the
    key finding (effect + direction), and a design limitation. This is content-bearing, not decorative.
 5. **APA 7th edition.** Headings, statistics reporting (with effect sizes + CIs), bias-free language,
    and author-date citations; manage references with a tool and prune to the essentials.
 
-## Worked micro-example — a 150-word structured abstract (illustrative)
+## Worked micro-example — a 150-word abstract (illustrative)
 
 For the two-study attention package, every clause earns its place; sample sizes, populations, and a
 limitation are non-negotiable. Confirm the current abstract length against the journal's submission

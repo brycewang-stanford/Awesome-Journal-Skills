@@ -16,7 +16,7 @@ description: Use when deciding whether a question is entrepreneurship-central en
 
 ETP is the **theory-and-practice flagship** of entrepreneurship (published by SAGE; among USASBE's listed publications).
 A topic clears the ETP bar when it is **about the distinctively entrepreneurial** — the creation of new economic activity under uncertainty — *and* it promises to **move a theory conversation** while saying something a practitioner (founder, investor, family-firm owner, policymaker, educator) could act on.
-ETP's historical roots in small business and its USASBE affiliation mean it takes practice seriously; its current identity is high-theory.
+The author guidelines ask for work that develops, tests, or extends entrepreneurship theory; the practice half is this pack's advice, not a stated requirement.
 A good ETP topic lives at that intersection.
 
 Entrepreneurship-central phenomena ETP publishes: new-venture creation and the **opportunity** process (recognition/discovery vs. creation), **effectuation** and entrepreneurial decision logic, **bricolage** and resourcefulness under constraint, **entrepreneurial identity** and cognition, **family business** (a core ETP franchise), **social and sustainable entrepreneurship**, entrepreneurial **finance** (VC, angels, crowdfunding), **ecosystems**, and entrepreneurship **education**.
@@ -63,7 +63,7 @@ A topic sourced this way usually clears the substitution and conversation tests 
 
 - **Setting-not-theory**: a startup sample standing in for an entrepreneurial mechanism
 - **Conversation-less**: positioning against "the entrepreneurship literature" with no specific debate
-- **Practice as decoration**: a paper with no actionable implication, hoping the USASBE heritage forgives it
+- **Practice as decoration**: a paper whose practice paragraph is generic and does not follow from the mechanism
 - **Outlet drift**: a strategy or finance paper sent to ETP because a coauthor likes the impact factor
 - **Trend-chasing**: a topic chosen because "AI startups / crowdfunding" is hot, with no entrepreneurial mechanism
 

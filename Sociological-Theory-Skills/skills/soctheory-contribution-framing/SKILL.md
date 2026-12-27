@@ -33,7 +33,7 @@ theory can see X" is not yet a contribution.
 
 ## Differentiation: contribution vs. prior theory
 
-The most common ST rejection reason is "contribution not differentiated from existing theory."
+A likely objection at any theory journal is "contribution not differentiated from existing theory."
 Defend against it explicitly:
 
 - **Name the closest prior theory** and state, concretely, how yours differs — not "we go
@@ -101,5 +101,5 @@ Close with implications framed as reasoned theoretical consequences, never as pr
 【Closest prior theory】name + the specific difference
 【Over-claim risk】none / trim to: ...
 【Implications】theory / research / other traditions
-【Next step】soctheory-submission (or soctheory-writing-style for final polish)
+【Next step】soctheory-writing-style (final polish) → soctheory-submission
 ```

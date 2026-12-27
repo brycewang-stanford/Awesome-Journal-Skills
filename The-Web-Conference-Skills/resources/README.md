@@ -9,7 +9,7 @@ for a Web Conference (WWW) submission without inventing venue policy.
 
 | Resource | Use it to... |
 | --- | --- |
-| [`official-source-map.md`](official-source-map.md) | Check which WWW 2027 (and 2026) facts were verified, from which official URL, on 2026-12-27 — including the access-method note and the 待核实 register. Read this before repeating any deadline, page count, or fee. |
+| [`official-source-map.md`](official-source-map.md) | Check which WWW 2027 (and 2026) facts were verified, from which official URL, on 2026-12-28 — including the access-method note and the items to recheck each cycle. Read this before repeating any deadline, page count, or fee. |
 | [`external_tools.md`](external_tools.md) | Jump to the official conference site, calls, ACM DL proceedings, dblp index, and per-cycle author checks. |
 | [`exemplars/library.md`](exemplars/library.md) | Position against five verified WWW papers (proceedings-confirmed), with a sibling-venue misattribution guard for the WSDM/SIGIR/KDD circuit. |
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | Watch a fictional abstract+introduction get rewritten into the web-native, mixed-audience first-page arc the venue rewards. |

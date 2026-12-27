@@ -63,8 +63,8 @@ the checklist matches the paper. If they cannot, the broad-AI reviewer will not 
 
 ## Worked vignette
 
-A team plans to "finish experiments in rebuttal." The workflow flags this as fatal: AAAI bars new
-results at feedback and may cut the paper in Phase 1 before feedback exists. The critical path moves
+A team plans to "finish experiments in rebuttal." The workflow flags this as fatal: the AAAI-26
+rebuttal FAQ said new results should not be included, and AAAI may cut the paper in Phase 1 before feedback exists. The critical path moves
 to locking evidence and the checklist a week before the paper deadline, leaving the feedback window
 only for clarifying already-submitted material.
 

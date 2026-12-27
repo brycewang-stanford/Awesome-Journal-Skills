@@ -1,15 +1,16 @@
 ---
 name: soda-supplementary
-description: Use when organizing the back matter of a SODA (ACM-SIAM Symposium on Discrete Algorithms) submission — there is no supplementary channel, so appendix architecture inside the single no-page-limit PDF does the supplement's job; covers front/back matter split, appendix ordering, and external-archive references.
+description: Use when organizing the back matter of a SODA (ACM-SIAM Symposium on Discrete Algorithms) submission — the SODA 2027 pages describe no supplementary channel, so appendix architecture inside the single no-page-limit PDF does the supplement's job; covers front/back matter split, appendix ordering, and external-archive references.
 ---
 
 # SODA Supplementary Material
 
-SODA has **no supplementary upload**: no ZIP slot, no separate appendix deadline,
-no reviewer-optional attachments. One PDF on HotCRP, with no page limit, carries
-everything (2027 cycle, checked 2026-07-08 via the SIAM SODA27 submission page).
+The SODA27 submission-page text read for this pack describes **no supplementary
+upload**: no ZIP slot, no separate appendix deadline, no reviewer-optional
+attachments (excerpts only, so confirm on the HotCRP form). Plan for one PDF on
+HotCRP, with no page limit, that carries everything.
 So "supplementary material" at SODA is an *internal layout question*: how to
-architect a 40-80 page document so that a triaging PC member, a assigned referee,
+architect a 40-80 page document so that a triaging PC member, an assigned referee,
 and a rebuttal-window author can each navigate it.
 
 ## The two-tier document
@@ -93,7 +94,7 @@ authors invest in compression:
 
 | Imported habit | Why it misfires at SODA |
 |---|---|
-| "Proof deferred to the supplementary material" | There is no supplement; the phrase signals template reuse from another venue |
+| "Proof deferred to the supplementary material" | The SODA27 pages describe no supplement; the phrase signals template reuse from another venue |
 | Squeezing to 12 pages and dropping proofs | Uncapped submission: dropped proofs read as gaps, not thrift |
 | Separate anonymous ZIP with the appendix | No such upload exists; appendix rides in the PDF |
 | Supplement written after the deadline | Nothing can be added after July; the PDF is the whole record |

@@ -60,8 +60,7 @@ establishes nothing:
 [ ] Labeled as illustrative (a constant, a convergence rate, average-case behavior), not as verification
 [ ] Parameters, ranges, number of trials, and random seeds reported
 [ ] Environment pinned (language/version) in the full version or a linked bundle
-[ ] Any repo/author-page link kept OUT of the anonymized submission (lightweight double-blind)
-[ ] Added openly only in the camera-ready / arXiv full version
+[ ] Repo/author-page link resolves for a public reader (PODC 2027 submissions are named and posted publicly)
 ```
 
 ## Mapping artifact instincts to PODC actions
@@ -80,7 +79,7 @@ establishes nothing:
   track — there is none.
 - Do not present a simulation as if it earned a "Reproduced" badge; PODC has no such badge and the
   proof is the evidence.
-- Do not de-anonymize the submission by linking a simulation repository during review.
+- Do not rely on a linked repository to carry a proof step; the argument belongs in the paper.
 - Do not confuse PODC with software-engineering or systems venues (or with DISC's practice); the
   proofs-only evaluation model is the point.
 
@@ -90,6 +89,6 @@ establishes nothing:
 [Reality check] confirmed: PODC has no artifact/badge track; the proof is what is evaluated
 [Proof completeness] every lemma proved; no hidden steps; self-contained full version?
 [Model rigor] model box complete; no assumption creep; regimes stated?
-[Simulation] absent / illustrative-and-transparent (seeds/ranges), no de-anonymizing links?
+[Simulation] absent / illustrative-and-transparent (seeds/ranges), links resolve?
 [Fix queue] <proof gaps to close; assumptions to declare; simulation framing to correct>
 ```

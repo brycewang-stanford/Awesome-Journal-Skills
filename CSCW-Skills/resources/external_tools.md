@@ -1,10 +1,10 @@
 # External Tools - CSCW
 
-Access date: 2026-11-24
+Access date: 2026-12-27
 
 CSCW is in the middle of a platform migration — fixed cycles ran on PCS, the rolling
-model runs through the PACMHCI CSCW track (Manuscript Central per the July 2026 rolling
-CFP; the live CSCW 2027 Submit page now just links to the PACMHCI track page) — so the
+model runs through the PACMHCI CSCW track on Manuscript Central (the CSCW 2027 Submit
+page links to the PACMHCI track page, which names the portal) — so the
 first tool check is always "which regime is this paper in?" Reopen the live pages
 before every deadline-adjacent action.
 
@@ -16,7 +16,7 @@ before every deadline-adjacent action.
 - CSCW 2026 Call for Papers (May 2025 cycle, historical): https://cscw.acm.org/2026/papers.html
 - Rolling CFP for CSCW 2027 and beyond: https://cscw.acm.org/rolling.html (now a short notice; the detailed July 2026 text survives in the Internet Archive)
 - Rolling track guidelines (Design/Theory, Mixed Methods, Qualitative, Quantitative, Systems): https://cscw.acm.org/2026/tracks.html
-- Rolling submission portal (Manuscript Central, per the July 2026 rolling CFP; 待核实 live): https://mc.manuscriptcentral.com/pacmhci
+- Rolling submission portal (Manuscript Central, named on the PACMHCI CSCW track page): https://mc.manuscriptcentral.com/pacmhci
 - PCS 2.0 (fixed-cycle submissions and any residual revisions): https://new.precisionconference.com/
 - PACMHCI CSCW track in the ACM Digital Library: https://dl.acm.org/journal/pacmhci/tracks/cscw
 - CSCW 2026 review-process FAQ: https://cscw.acm.org/2026/blog/reviewprocess.html
@@ -31,7 +31,8 @@ before every deadline-adjacent action.
    different account setups, metadata fields, and revision mechanics; a paper
    prepared for one does not transfer automatically to the other.
 2. **Length-band pass.** Compute the manuscript's word count excluding references
-   and appendices. Inside 5,000-12,000 words, length draws no special attention;
+   and appendices (this pack's convention; the CFP does not say what
+   counts). Inside 5,000-12,000 words, length draws no special attention;
    outside it, write one sentence you could defend to an editor about why the
    contribution warrants the length — or cut.
 3. **Anonymity pass.** Search the PDF and metadata for author names, institutions,
@@ -39,7 +40,7 @@ before every deadline-adjacent action.
    of identifiable online communities, also check that quoted posts cannot be
    reverse-searched to the community and thence to the author team's prior papers.
 4. **Journal-citation pass.** Verify that references to prior CSCW work published
-   since 2017 cite PACMHCI (volume, issue, article number), not a nonexistent
+   in PACMHCI (December 2017 onward) cite PACMHCI (volume, issue, article number), not a nonexistent
    "CSCW proceedings"; verify each on dblp or the ACM DL.
 5. **Ethics pass.** Confirm the paper states IRB/ethics status, consent posture for
    human participants or trace data, and the handling of sensitive community data

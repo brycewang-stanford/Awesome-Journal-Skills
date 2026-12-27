@@ -8,7 +8,8 @@ official page before relying on them — journal pages change.
 **How the pages were read.** CAA pages (collegeart.org) were read directly; the server labels its responses
 with HTTP status 406 but delivers the full pages. Taylor & Francis (tandfonline.com) refuses automated reads
 (403), so its "About this journal" page was read as an Internet Archive snapshot of **29 March 2026**. Its
-"Instructions for authors" page could not be read at all. JSTOR and Wikipedia were not re-read.
+"Instructions for authors" page could only be read as a snapshot of **18 October 2022**, not in its current form.
+Taylor & Francis's publisher-wide AI and preprint policies were read directly. JSTOR and Wikipedia were not re-read.
 
 **Changes found against the previous (2026-06) map**
 
@@ -80,8 +81,21 @@ with HTTP status 406 but delivers the full pages. Taylor & Francis (tandfonline.
   (https://web.archive.org/web/20260329072333/https://www.tandfonline.com/journals/rcab20/about-this-journal).
   Verifies: **hybrid** journal in the **Open Select** program; an **Article Publishing Charge (APC)** may apply if
   you choose open access and "If you choose not to publish open access in this journal, there is no APC"; the
-  amount is left to an APC finder. Average of 129 days from acceptance to online publication.
-- **https://www.tandfonline.com/journals/rcab20** — journal home; not re-read (403).
+  amount is left to an APC finder; for submission information it sends authors to CAA's submissions page. Average of 129 days from acceptance to online publication.
+- **https://taylorandfrancis.com/our-policies/ai-policy/** — publisher-wide AI policy, read directly 2026-12-27. Verifies: generative AI may be used
+  responsibly (ideas, language, literature classification, coding); it may not be an author or create or manipulate
+  images that are research outputs; articles need a specific statement naming the tool and version, how it was used and why. "Some journals may
+  not allow use of Generative AI tools beyond language improvement", so the journal's own instructions decide.
+- **https://authorservices.taylorandfrancis.com/publishing-your-research/making-your-submission/posting-to-preprint-server/**
+  — publisher-wide preprint page, read directly 2026-12-27. Verifies: a preprint on a non-commercial server is not
+  duplicate publication and does not jeopardize consideration; cite it in the submitted manuscript.
+- **https://web.archive.org/web/20221018172005/https://www.tandfonline.com/action/authorSubmission?journalCode=rcab20&show=instructions&**
+  — the journal's T&F instructions as of October 2022, read in full. They refer authors to CAA and mention neither AI nor
+  preprints. Their contact address is out of date; use CAA's.
+- **https://www.tandfonline.com/journals/rcab20** — journal home, read as the Internet Archive snapshot of 17 October
+  2026 (https://web.archive.org/web/20261017151526/https://www.tandfonline.com/journals/rcab20). Verifies: published on
+  behalf of CAA; Open Select; four issues a year (March, June, September, December). It states no AI rule, preprint rule
+  or APC amount.
 
 ## History & indexing (not re-read)
 
@@ -91,11 +105,19 @@ with HTTP status 406 but delivers the full pages. Taylor & Francis (tandfonline.
 ## Bounded live-check rules
 
 - If CAA's pages differ on the Chicago edition, follow **/publications/preparation** and the August 2026 guide.
-- **Place of publication in full notes:** required by the preparation page, not by the style guide. 待核实 with the
-  editorial office; it matters only after acceptance.
-- **Generative AI and preprints:** the CAA submission and preparation pages do not mention either. Taylor &
-  Francis's instructions page could not be read and may. 待核实.
-- **APC amount:** not verified. 待核实 in Taylor & Francis's APC finder, only if open access is chosen.
+- **Place of publication in full notes:** the two CAA documents disagree (both read 2026-12-27): the preparation page
+  requires it, the August 2026 style guide drops it. It matters only after acceptance; include it unless the editors
+  say otherwise.
+- **Generative AI:** the CAA pages do not mention it (read 2026-12-27), so Taylor & Francis's publisher-wide policy above is
+  the rule that could be confirmed: disclose any use in a statement.
+- **Preprints:** Taylor & Francis allows them. CAA's pages do not name preprints but ask for work not "previously
+  published in print or online"; ask the editors before posting one.
+- **Journal-specific AI or preprint limits:** the current T&F instructions page for this journal refuses automated
+  reads (403) and the newest archive copy is from 2022. 待核实.
+- **APC amount:** Taylor & Francis's APC cost finder
+  (https://authorservices.taylorandfrancis.com/publishing-open-access/open-access-cost-finder/) loads its prices by
+  script and showed none when read on 2026-12-27; no other official page gave the figure. 待核实, only if open
+  access is chosen.
 - **Submission fee:** none is mentioned on the CAA pages; do not assert one.
 - The co-editor role rotates; re-confirm names before using them. `the.art.bulletin@collegeart.org` is the stable
   contact.
@@ -121,8 +143,9 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     "language": {"value": "English", "source": "https://www.collegeart.org/publications/art-bulletin/submissions"},
     "apc": {"value": "none unless open access is chosen (hybrid, Open Select); amount not verified", "source": "https://www.tandfonline.com/journals/rcab20/about-this-journal"},
     "submission_fee": {"value": null, "note": "no submission fee is mentioned on the CAA submission pages as of 2026-12-27; the author pays image and permission costs"},
-    "llm_policy": {"value": null, "note": "not stated on the CAA submission or preparation pages as of 2026-12-27; Taylor & Francis's instructions page was unreadable (403)"},
-    "preprint_policy": {"value": null, "note": "preprints are not named on the CAA pages, which require work not previously published in print or online; Taylor & Francis's instructions page was unreadable (403)"}
+    "llm_policy": {"value": "Taylor & Francis publisher-wide policy: responsible use allowed, AI never an author, and a statement naming tool, version, use and reason", "source": "https://taylorandfrancis.com/our-policies/ai-policy/", "note": "the CAA pages do not mention AI; a stricter journal rule is possible, since the current T&F instructions page was unreadable (403)"},
+    "conditional_statements": {"value": ["ai_use_disclosure"], "source": "https://taylorandfrancis.com/our-policies/ai-policy/", "note": "if generative AI was used; publisher-wide policy"},
+    "preprint_policy": {"value": "Taylor & Francis publisher-wide policy: a preprint on a non-commercial server is not duplicate publication", "source": "https://authorservices.taylorandfrancis.com/publishing-your-research/making-your-submission/posting-to-preprint-server/", "note": "CAA asks for work not previously published in print or online and does not name preprints - ask the editors first"}
   }
 }
 ```

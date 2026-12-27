@@ -17,7 +17,7 @@ description: Use when executing or defending the analysis for an Entrepreneurshi
 
 ETP wants analysis that the **theory can stand on** and that survives the new-venture inference traps.
 Because the journal is method-plural, "analysis" differs by branch — but every branch must (a) match the estimator to the outcome and the entrepreneurial data structure, (b) confront endogeneity/selection head-on, and (c) report uncertainty honestly.
-ETP house style follows **APA**: report effect sizes and confidence intervals, not a forest of significance asterisks standing in for substance.
+ETP follows **APA** reference style, and its guidelines set no rule on statistical reporting; as good practice, report effect sizes and confidence intervals, not a forest of significance asterisks standing in for substance.
 
 ## Branch paths
 
@@ -42,7 +42,7 @@ ETP house style follows **APA**: report effect sizes and confidence intervals, n
 
 ## Make the magnitude mean something for practice
 
-ETP's dual mandate reaches the results: translate coefficients into the venture-relevant scale (a hazard ratio as "ventures with X fail 30% faster," a marginal effect as "one more co-founder shifts funding probability by Y points").
+Carry the practice aim into the results: translate coefficients into the venture-relevant scale (a hazard ratio as "ventures with X fail 30% faster," a marginal effect as "one more co-founder shifts funding probability by Y points").
 A practitioner implication needs a magnitude, not a p-value.
 
 ## Execution bridge (StatsPAI / Stata MCP)

@@ -46,7 +46,7 @@ Three structural facts shape everything in this pack, verified for the 2027 cycl
 | --- | --- | --- | --- |
 | Main Technical Track | Original agents/multiagent research | 8 pp + refs; Proceedings or Findings | CFP + submission instructions |
 | AAAI Fast Track | Redirecting AAAI main-track papers with no human rating below 5 | One PDF: original, reviews, revised paper in AAMAS format with changes highlighted, ≤2 pp response, relevance statement | AAAI Track CFP |
-| JAAMAS Track | Presenting recent JAAMAS journal papers | 2026: 2-page extended abstract + 1 page of refs; no 2027 call posted as of 2026-12-27 | JAAMAS Track CFP |
+| JAAMAS Track | Presenting recent JAAMAS journal papers | 2026: 2-page extended abstract + 1 page of refs; no 2027 call posted as of 2026-12-28 | JAAMAS Track CFP |
 | Blue Sky Ideas | Visionary, agenda-setting positions | ≤4 pp plus reference pages | Blue Sky CFP |
 | Demo Track | Live/interactive agent systems | ≤4 pp in a fixed layout + video ≤5 min; not double-blind | Demo CFP |
 | Competitions Track | Benchmarks and agent contests | Competition proposal | Competitions CFP |
@@ -82,7 +82,8 @@ Three structural facts shape everything in this pack, verified for the 2027 cycl
 ## Resources
 
 - [`resources/official-source-map.md`](resources/official-source-map.md) - the verified fact
-  anchor, with URLs, access dates, the access-method note, and the 待核实 list.
+  anchor, with URLs, access dates, the access-method note, and the list of points
+  the 2027 pages do not state.
 - [`resources/external_tools.md`](resources/external_tools.md) - official IFAAMAS/AAMAS CFP,
   submission, OpenReview, JAAMAS, and proceedings links.
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) - five dblp-verified AAMAS

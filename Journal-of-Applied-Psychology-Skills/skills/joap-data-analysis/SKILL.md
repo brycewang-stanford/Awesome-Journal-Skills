@@ -1,6 +1,6 @@
 ---
 name: joap-data-analysis
-description: Use when analyzing and reporting results for a Journal of Applied Psychology (JAP) manuscript using SEM, multilevel (HLM) models, mediation/moderation, or meta-analysis. JAP requires effect sizes with confidence intervals, model-based indirect effects with bootstrap CIs, fit indices, full disclosure, and a clean confirmatory/exploratory split. Guides analysis norms; it does not fabricate results.
+description: Use when analyzing and reporting results for a Journal of Applied Psychology (JAP) manuscript using SEM, multilevel (HLM) models, mediation/moderation, or meta-analysis. JAP's methods checklist asks for effect sizes (intervals preferred), SEM fit indices, full indirect-effect results, and disclosed exclusions; this skill adds bootstrap CIs and a clean confirmatory/exploratory split. Guides analysis norms; it does not fabricate results.
 ---
 
 # Data Analysis (joap-data-analysis)

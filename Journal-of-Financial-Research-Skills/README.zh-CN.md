@@ -11,7 +11,7 @@
 
 [English](README.md) | 简体中文
 
-面向 **《金融研究》(Journal of Financial Research, JFR)** 投稿的 agent skill 集合——中国金融学会主办，中国人民银行金融研究所《金融研究》编辑部编辑出版，国内**金融学第一刊**（月刊；ISSN 1002-7246；CN 11-1268/F）。
+面向 **《金融研究》(Journal of Financial Research, JFR)** 投稿的 agent skill 集合——中国金融学会主办，中国人民银行金融研究所编辑，《金融研究》杂志社有限公司出版，国内**金融学第一刊**（月刊；ISSN 1002-7246；CN 11-1268/F）。
 
 本包**有观点**：不是通用金融写作工具箱，而是围绕该刊的核心门槛——**严谨识别 + 对中国金融体系的现实意义**——以及它的两大支流（**宏观金融**与**微观公司金融**）专门构建。
 
@@ -21,7 +21,7 @@
 
 ## 为什么要单独一套？
 
-《金融研究》处在干净因果经济学刊与管理学刊之间，约束与两者都不同：
+《金融研究》处在干净因果经济学刊与管理学刊之间，约束与两者都不同。表中只有"摘要""注释"两行是官网规定，其余为本包的经验判断：
 
 | 约束 | 金融研究 | 含义 |
 |------|----------|------|
@@ -31,7 +31,7 @@
 | 制度细节 | 中国金融体系，须讲准 | 监管口径/市场分层写错即出局 |
 | 政策含义 | 货币当局/监管/机构 | 比《经济研究》更具操作性 |
 | 摘要 | 二百字左右，3–5 关键词，3 个 JEL | 结论与渠道前置 |
-| 注释 | 编号注（①②③），连续编号 | 纯文中夹注不合体例 |
+| 注释 | 脚注用①②③编号，每页单独编号 | 纯文中夹注不合体例 |
 
 ---
 
@@ -67,6 +67,9 @@
 ### 方式 B — 手动复制
 
 ```bash
+git clone https://github.com/brycewang-stanford/awesome-journal-skills.git
+cd awesome-journal-skills/Journal-of-Financial-Research-Skills
+
 mkdir -p ~/.claude/skills && cp -R skills/jfr-* ~/.claude/skills/
 # 或 Codex
 mkdir -p ~/.codex/skills && cp -R skills/jfr-* ~/.codex/skills/
@@ -74,4 +77,4 @@ mkdir -p ~/.codex/skills && cp -R skills/jfr-* ~/.codex/skills/
 
 ---
 
-> 编辑政策会变。请把这些 skill 当作有观点的启发式，而非官方政策——投稿前务必对照 [www.jryj.org.cn](http://www.jryj.org.cn/) 最新《来稿须知》核实。
+> 编辑政策会变。请把这些 skill 当作有观点的启发式，而非官方政策——投稿前务必对照 [www.jryj.org.cn](http://www.jryj.org.cn/) 最新《投稿指南》核实。

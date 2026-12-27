@@ -13,15 +13,15 @@ Official basis checked on **2026-12-27** by direct fetch: the ECCV 2026 Dates,
 Call for Papers, Submission Policies, author kit, What's New, FAQ, Suggested
 Practices, Reviewer Guide, and Registration pages, and the camera-ready
 instructions. SpringerLink's ECCV proceedings series, ECVA's papers portal,
-and the OpenReview group were last checked on 2026-07-08. The full trail — sources, access dates, reported-only facts, and every
-待核实 item — is in
+and the OpenReview group were last checked on 2026-07-08. The full trail — sources, access dates, reported-only facts, and what
+the official pages leave unstated — is in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
 **Cycle status (2026-12-27):** ECCV 2026 (19th edition; Malmö, Sweden,
 September 8–12 at Malmö Arena and Malmömässan) has been held and its Springer
 volumes are out. The pack uses the 2026 rules as the latest published anchors
 for post-mortems, retargeting, and full-cycle planning for **ECCV 2028**, whose
-every detail is still unannounced (待核实).
+every detail is still unannounced; recheck eccv.ecva.net.
 
 ## The facts this pack is built around
 
@@ -32,8 +32,8 @@ Verified 2026-cycle anchors (each traced in the source map):
   where a June rejection flows naturally into CVPR's November deadline.
 - **A three-step front door on a CET clock.** Registration February 26 →
   paper March 5 at 11pm **CET** (not AoE; aggregators disagreed by a day over
-  the conversion) → supplementary March 12. The trailing supplement week that
-  CVF siblings have abandoned survives here.
+  the conversion) → supplementary March 12. The supplement trails the paper by
+  a week, as at CVPR 2027; ICCV 2025 used one shared deadline.
 - **Springer LNCS format.** 14 pages single-column **including figures and
   tables**, extra pages for cited references only, no appendix in the main
   PDF, template changed since 2024. A different page economy from any two-column CVF venue.
@@ -52,7 +52,8 @@ Verified 2026-cycle anchors (each traced in the source map):
   copies via Springer and/or ECVA no earlier than ~4 weeks before the
   conference; the free mirror lives at ecva.net, not openaccess.thecvf.com.
 - **Scale anchor (reported).** ECCV 2024 (Milan, 18th edition): LNCS volumes
-  15059–15147, 2,387 papers from 8,585 submissions.
+  15059–15147, 2,387 papers from 8,585 submissions. ECCV 2026: 2,834 papers
+  listed as accepted, 10,473 submissions per KTH (about 27.1%).
 - **Ecosystem.** About 93 workshops listed for 2026 (Sept 8–9); ECVA's Koenderink
   Prize honors a ten-year-old ECCV paper each edition — used here as a
   durability taste signal, not a rule.
@@ -78,7 +79,7 @@ Verified 2026-cycle anchors (each traced in the source map):
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Fifteen sources with access dates, verified vs reported vs 待核实 grading, and the access-method disclosure. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Seventeen sources with access dates, verified vs reported vs unstated grading, and the access-method disclosure. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces plus five author-side verification passes (clock, kit, policy, duty, record). |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Five Springer-verified ECCV exemplars (COCO, SSD, Perceptual Losses, NeRF, RAFT) with self-checks and a big-three misattribution guard list. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional sparse-view reconstruction paper's first page, before → after, with a transfer checklist. |
@@ -135,9 +136,9 @@ Statements in this pack come in three grades, kept distinguishable everywhere:
    rebuttal with references inside it, the reviewer-duty enforcement, the
    Springer/ECVA publication route).
 2. **Reported facts** — consistent secondary renderings, labeled as such (the
-   2024 acceptance arithmetic, the 93-workshop count).
-3. **待核实 items** — phrased as open questions (supplement size caps, 2026
-   submission and acceptance counts, and the *entire* 2028 process).
+   2024 and 2026 acceptance arithmetic, the 93-workshop count).
+3. **Unstated items** — phrased as open questions (supplement size caps, which the
+   2026 pages do not give, and the *entire* 2028 process).
 
 A skill asserting grade-2/3 material as grade-1 is a bug; fix it against the
 live pages.

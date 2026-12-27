@@ -16,8 +16,8 @@
 >
 > **Use principle (zero hallucination):** this file gives **design and craft positioning only**. It does
 > not reproduce or invent findings, coefficients, quotations, or community details — read the original on
-> AnthroSource before citing any result. For AA-specific policy, sections, and the do-not-misattribute
-> list, see [`../official-source-map.md`](../official-source-map.md).
+> AnthroSource before citing any result. For AA-specific policy and sections,
+> see [`../official-source-map.md`](../official-source-map.md); the do-not-misattribute list is at the end of this file.
 
 ---
 

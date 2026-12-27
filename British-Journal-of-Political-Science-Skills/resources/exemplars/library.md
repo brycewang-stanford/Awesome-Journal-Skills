@@ -119,7 +119,7 @@ search placed them in a *sibling* journal, not BJPS. They are listed only as gua
   49(3):379–414, **not BJPS**.
 - **Stoll, "Social Cleavages and the Number of Parties" (2008)** — verified to be in *Comparative
   Political Studies* 41(11):1439–1465, **not BJPS**.
-- **Golder, "Ideological Congruence and Electoral Institutions" (2010)** — verified to be in the
+- **Golder & Stramski, "Ideological Congruence and Electoral Institutions" (2010)** — verified to be in the
   *American Journal of Political Science* 54(1):90–106, **not BJPS**.
 - **Achen & Bartels, *Democracy for Realists* (2016)** — a Princeton University Press *book*, not a BJPS
   article. Listed because it surfaces in "political behaviour + BJPS" searches.

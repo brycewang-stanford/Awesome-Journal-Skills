@@ -46,10 +46,9 @@ Ask **two** questions:
 
 ## The "Evidence for Practice" box (a PAR signature requirement)
 
-PAR asks empirical articles to carry an **Evidence for Practice** box — a short bulleted list (typically
-3–5 points) of what the findings mean for those who run public organizations. Editors and reviewers
-treat it as a checked contribution element, not decoration, so build it *from the mechanism*, not as an
-afterthought:
+PAR asks research articles to carry **Evidence for Practice** — 3–5 sentence-length points, with no in-text
+citations, on what the findings mean for those who run public organizations (encouraged at submission,
+required at revision). Build it *from the mechanism*, not as an afterthought:
 
 - **One actionable bullet per implication; lead with the action**, not the finding ("Protect frontline
   discretion when…", not "We found discretion matters").

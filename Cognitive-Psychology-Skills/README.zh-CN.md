@@ -35,11 +35,11 @@
 | 分析 | **模型拟合 + 比较**（AIC/BIC/贝叶斯因子）+ **可恢复性** | 无对手、无恢复的单次拟合没有说服力 |
 | 层级结构 | 跨被试/项目方差用 **（广义）线性混合模型 / 分层贝叶斯** | 聚合到格均值会抬高假阳性 |
 | 图表 | 图须**将模型拟合叠加在数据上**；并附模型比较表 | 柱状均值图掩盖该刊真正关心的东西 |
-| 出版方 / 投稿 | **Elsevier** / **Editorial Manager** | 须完成 Elsevier 研究数据声明与利益冲突声明 |
-| 开放科学 | 共享 **数据 + 模型/分析代码 + 材料**；拟合可从代码重生成 | 代码透明是该刊的专属硬要求 |
+| 出版方 / 投稿 | **Elsevier** / **Editorial Manager** | 利益冲突声明为必交上传文件；数据可得性声明为鼓励提交 |
+| 开放科学 | 共享 **数据 + 模型/分析代码 + 材料**；拟合可从代码重生成 | 期刊为鼓励性政策（Elsevier Option B）；本包把代码公开当作硬标准 |
 
-易变的具体信息（现任编辑、评审模式、篇幅指引、摘要限制、数据/代码政策措辞、文章类型）会变化——未直接
-核实项在 [`resources/official-source-map.md`](resources/official-source-map.md) 中标 **待核实**。
+易变的具体信息（现任编辑、评审模式、篇幅指引、摘要限制、数据/代码政策措辞、文章类型）会变化——各项的
+读取方式与复查要点见 [`resources/official-source-map.md`](resources/official-source-map.md)。
 **请以官方页面为准。**
 
 ---
@@ -123,8 +123,8 @@ cogpsych-rebuttal
 
 ### 资源
 
-- [`resources/external_tools.md`](resources/external_tools.md) — 建模框架（Stan/JAGS/PyMC）、模型比较（`loo`、贝叶斯因子）、混合模型（`lme4`/`brms`）、数据仓库（OSF/Mendeley Data/Zenodo）、可复现工具
-- [`resources/official-source-map.md`](resources/official-source-map.md) — 每条事实背后的 Elsevier / ScienceDirect 官方 URL，未核实项标 待核实
+- [`resources/external_tools.md`](resources/external_tools.md) — 建模框架（Stan/JAGS/PyMC）、模型比较（`loo`、贝叶斯因子）、混合模型（`lme4`/`brms`）、数据仓库（Mendeley Data/Dataverse/Zenodo）、可复现工具
+- [`resources/official-source-map.md`](resources/official-source-map.md) — 每条事实背后的 Elsevier / ScienceDirect 官方 URL，附访问日期与复查规则
 - [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) — 按该刊模型驱动体例写的引言 before→after 范例（虚构）
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) — 经网络核实的真实 _Cognitive Psychology_ 论文（按主题 × 方法），含同源期刊误标防护
 
@@ -146,7 +146,7 @@ cogpsych-rebuttal
 
 - 不替你写出可直接投稿的稿件
 - 不模拟任何特定编辑或评审人的口味
-- 不臆断易变元数据（现任编辑、评审模式、篇幅指引、数据/代码政策措辞）——请以官方页面为准；未核实项标 待核实
+- 不替你持续更新易变元数据（现任编辑、评审模式、篇幅指引、数据/代码政策措辞）——来源表为每条事实标注日期，请以官方页面为准
 - 不替你判断你的模型是否构成真正的理论推进——那是研究者的判断
 
 ---

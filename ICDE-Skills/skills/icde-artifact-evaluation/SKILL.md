@@ -10,7 +10,7 @@ material and **considers its availability in the evaluation**, so a strong artif
 raises the paper's floor even where no separate badge process runs; Experiment, Analysis, and
 Benchmark papers MUST provide all artifacts (ICDE 2027), via an openly accessible URL, not a
 personal page. Whether the edition also runs a post-acceptance reproducibility/badge track is
-not stated in the ICDE 2027 call (待核实) — check before promising evaluators anything.
+not stated in the ICDE 2027 call or guidelines (read 2026-12-28) — do not promise evaluators one.
 
 ## Artifact plan
 
@@ -61,8 +61,8 @@ sweep.
 - Assume, absent a formal badge track, that only the **README and one entry script** get opened;
   design for that. If a badge/reproducibility process does run this edition, read its criteria
   before packaging.
-- Upload size limits and accepted formats vary by edition; verify against the current CMT
-  submission form.
+- ICDE 2027 takes supplemental material as a URL to an openly accessible file-sharing service
+  (e.g., a public GitHub repo, not a personal page), not as an upload; recheck each edition.
 
 ## Output format
 

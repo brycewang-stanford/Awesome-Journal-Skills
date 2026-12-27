@@ -14,7 +14,7 @@ into the reconstituted **SenSys (Embedded AI and Sensing Systems)** from 2025-20
 Official basis re-checked on **2026-12-27** by direct fetch: the IPSN calls for papers from 2012 to
 2024, the `ipsn.acm.org/2024` pages, the merger announcement, the SenSys 2025/2026/2027 calls that
 absorbed IPSN, and the CPS-IoT Week 2026/2027 sites. The ACM Digital Library, IEEE Xplore and dblp
-were last read on 2026-07-09. The full trail, including everything still marked 待核实, is in [`resources/official-source-map.md`](resources/official-source-map.md).
+were last read on 2026-07-09. The full trail, including what to recheck each cycle, is in [`resources/official-source-map.md`](resources/official-source-map.md).
 
 > **Status warning you must read first.** IPSN ran as a standalone conference through **IPSN 2024**
 > (its 23rd edition, Hong Kong, CPS-IoT Week 2024). Starting in 2025, **SenSys, IPSN, and IoTDI
@@ -73,14 +73,14 @@ MobiCom, or a pure signal-processing venue:
 | [`ipsn-submission`](skills/ipsn-submission/SKILL.md) | Final HotCRP audit: framing and topics, the ACM template and 12-page budget, the double-blind sweep for hardware papers, and desk-reject triage — routed to the current successor call. |
 | [`ipsn-review-process`](skills/ipsn-review-process/SKILL.md) | Model the pipeline — double-blind, the SenSys two-deadline model with no rebuttal stage, IPSN's artifact award — and how it differs from OpenReview venues. |
 | [`ipsn-author-response`](skills/ipsn-author-response/SKILL.md) | Write the double-blind Response to Reviewers (or a rebuttal, if the live call has one) that answers the sensor-systems reviewer on ground truth, baselines, deployment realism, and energy accounting without leaking identity. |
-| [`ipsn-artifact-evaluation`](skills/ipsn-artifact-evaluation/SKILL.md) | Target the ACM badges and the IPSN Best Research Artifact Award for a hardware-plus-software artifact: firmware, datasets, DOI archives, and evaluator-proof docs. |
+| [`ipsn-artifact-evaluation`](skills/ipsn-artifact-evaluation/SKILL.md) | Target the ACM badges SenSys offers for a hardware-plus-software artifact: firmware, datasets, DOI archives, and evaluator-proof docs. |
 | [`ipsn-camera-ready`](skills/ipsn-camera-ready/SKILL.md) | De-anonymize, apply the right publisher's rules (ACM for SenSys regular papers; IEEE for IPSN 2024), permanentize dataset links, and pass production checks. |
 
 ## Resources
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Sources with URLs and access dates; verified IPSN-lineage and merger facts; the access-method note; the explicit 待核实 list. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Sources with URLs and access dates; verified IPSN-lineage and merger facts; the access-method note; the items settled on 2026-12-27 and those to recheck. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces (IPSN archive, CPS-IoT Week, the successor SenSys, ACM DL, IEEE Xplore) plus cross-check sources for when the gateway blocks a direct fetch. |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Three archival-verified IPSN papers across IP, SPOTS, and deployment shapes, with self-check questions and a sibling-confusion guard. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional TinyML-on-a-microcontroller study's abstract and introduction rebuilt to the IPSN arc, before → after. |
@@ -155,10 +155,10 @@ IPSN-Skills/
   **CPS-IoT Week 2026** (Saint Malo, France, May 11-14, 2026).
 - **SenSys 2027:** Boulder, Colorado, May 17-20, 2027. Paper deadlines June 5 and November 5, 2026 AoE,
   both passed. 12 pages full / 6 short, references and appendices outside the cap, double-blind, no
-  rebuttal stage. The SenSys 2028 call is not published (**next deadline 待核实**).
+  rebuttal stage. The SenSys 2028 call is not published as of 2026-12-27 (recheck each cycle).
 - **Publication:** historically ACM DL + IEEE Xplore (IPSN 2024 was published by IEEE). In the merged
-  venue, regular papers publish with **ACM** as open access (an APC applies outside ACM Open
-  institutions) and demos/posters with **IEEE** (verify per edition).
+  venue, regular papers publish with **ACM** as open access (outside ACM Open
+  institutions an APC applies: USD 500 for ACM/SIG members, 750 for others at 2027 conferences) and demos/posters with **IEEE** (verify per edition).
 
 ## Fact discipline
 
@@ -169,8 +169,8 @@ This pack separates three classes of statement, and the skills keep them disting
    the SenSys merger and the SenSys 2027 rules).
 2. **Reported facts** — read only via secondary renderings and labeled as such (e.g., some award
    histories).
-3. **Unverifiable-at-check-time items** — explicitly marked 待核实 (e.g., the SenSys 2028 deadlines,
-   any IPSN "Test of Time" award, whether the artifact award persists).
+3. **Unverifiable-at-check-time items** — explicitly marked 待核实. None is open as of 2026-12-27;
+   SenSys 2028 dates are simply not published yet.
 
 If any statement presents class 2 or 3 material in class 1 voice, treat it as a bug and fix it
 against the live official pages.

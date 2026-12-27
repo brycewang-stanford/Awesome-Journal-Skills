@@ -111,7 +111,7 @@ orgsci-rebuttal
 | `orgsci-contribution-framing`  | Cover-letter contribution case + matching discussion                               |
 | `orgsci-tables-figures`        | Data structure / process model / nested tables / sensitivity figures, INFORMS style  |
 | `orgsci-writing-style`         | Front-loaded argument for a micro-to-macro audience; INFORMS author-date style       |
-| `orgsci-submission`            | ScholarOne preflight (contribution statement, anonymization, ~50-page norm, appendix) |
+| `orgsci-submission`            | ScholarOne preflight (contribution case, anonymization, ~50-page norm, appendix) |
 | `orgsci-review-process`        | The decentralized senior-editor model and how to read a decision letter             |
 | `orgsci-rebuttal`              | R&R revision + response letter under the journal's codified author-response norms    |
 

@@ -35,7 +35,7 @@ description: Use when running the final pre-submission preflight for a Nature Ge
 ### Compliance statements
 
 - [ ] **Data availability** statement: repository + accession/DOI (community repo where available, e.g. PANGAEA)
-- [ ] **Code availability** statement for custom analysis code
+- [ ] **Code availability** statement if custom code is central to the findings
 - [ ] **Nature Portfolio Reporting Summary** completed (required for papers in the life, behavioural/social, and ecological/environmental sciences, otherwise if the editor asks), and consistent with Methods
 - [ ] Any required ethics / sample-provenance / permit statements (fieldwork, cores, meteorites)
 - [ ] Competing-interests statement entered in the submission system (with double-anonymized review: a minimal statement there, full disclosure in the cover letter)
@@ -81,7 +81,7 @@ description: Use when running the final pre-submission preflight for a Nature Ge
 
 Run this sequence the evening before, not at the upload screen:
 
-1. **Limit audit.** Word count (main text only), abstract words, title characters, display-item count, reference count — all under their ceilings.
+1. **Limit audit.** Word count (main text only), abstract words, title characters, display-item count — all under their ceilings; reference count near the recommended 50.
 2. **Compliance sweep.** Data DOI live; code repository accessible; ethics/permit statements present.
 3. **Pointer audit.** Every "Methods"/"Supplementary" mention maps to real content; no Supplementary or Extended Data item uncited.
 4. **Metadata dry-fill.** Draft the submission-system fields (referees, contributions, disclosures) in a text file so the live session is transcription, not composition.
@@ -92,10 +92,10 @@ Run this sequence the evening before, not at the upload screen:
 | Trigger                                       | Why it stalls or bounces               |
 |-----------------------------------------------|----------------------------------------|
 | Broad-interest case absent in the cover letter | Editorial reject before review         |
-| Over the word / display-item / reference limit | Returned for reformatting              |
+| Over the word / display-item limit            | Returned for shortening                |
 | Requested Reporting Summary missing or inconsistent | Can delay the process             |
 | "Data available on request" only               | Non-compliant data statement           |
-| Custom code with no availability statement     | Held before acceptance                 |
+| Central custom code with no availability statement | Held before acceptance            |
 | Main text depends on the SI                    | Referee friction / editorial return    |
 
 ## Automated preflight (run this first)

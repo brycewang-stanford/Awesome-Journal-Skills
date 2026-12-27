@@ -1,6 +1,6 @@
 ---
 name: conbio-review-process
-description: Use to understand how Conservation Biology evaluates a manuscript — double-blind peer review (adopted 2014), editorial screening for scope/novelty/conservation relevance, the editorial-board structure, decision categories, and the Registered Reports route. Sets expectations and shapes the paper to survive review; it does not contact editors.
+description: Use when you need to understand how Conservation Biology evaluates a manuscript — double-blind peer review (adopted 2014), editorial screening for scope/novelty/conservation relevance, the editorial-board structure, decision categories, and the Registered Reports route. Sets expectations and shapes the paper to survive review; it does not contact editors.
 ---
 
 # Review Process (conbio-review-process)
@@ -59,11 +59,11 @@ rule, and clears the relevance and novelty screens.
 
 ## What Conservation Biology reviewers are asked to weigh
 
-Reviewers judge, in roughly this priority: whether the result has **direct implications for conserving
+Prepare for reviewers to weigh (this pack's reading, not a published ranking): whether the result has **direct implications for conserving
 biological diversity**; whether the design matches the ecological question (detection, scale,
 counterfactuals, pseudoreplication); whether uncertainty is honestly propagated into any recommendation;
 and whether the transferable lesson is stated without over-claiming. A methodologically clean paper that
-cannot answer "what conservation decision does this change?" is the modal reject. Anticipate this by
+cannot answer "what conservation decision does this change?" is at high risk of rejection. Anticipate this by
 writing the implications paragraph *for the reviewer*, not just the specialist.
 
 ## Anti-patterns

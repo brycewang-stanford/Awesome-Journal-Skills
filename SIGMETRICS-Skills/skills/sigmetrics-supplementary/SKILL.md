@@ -43,8 +43,8 @@ SIGMETRICS's acmsmall budget (2027: 20 pages of technical content including tabl
 
 ```text
 [No identity]   no authors, affiliations, acknowledgements, grants, cluster paths, group/system
-                names, or trace provenance revealing the institution -- except in the Operational
-                Systems Track, which may name the system/org
+                names, or trace provenance revealing the institution. A system name may stay if reviewers
+                need it; the Operational Systems Track may also name the deploying org, not the authors
 [Anonymized links] any code/data link points at an anonymizing host, not a personal repo
 [Clean archive]  no .git history, .DS_Store, credentials, caches, or large irrelevant files
 [Opens clean]    verify the archive unzips and a README orients a reader in one minute on a fresh

@@ -8,9 +8,11 @@ description: Use when deciding whether a distributed-computing result belongs at
 Decide the venue before drafting. PODC — the ACM Symposium on Principles of Distributed Computing —
 is the SIGACT-SIGOPS home for the **theory** of distributed computing. Reviewers read for a
 **provable guarantee in a precisely stated distributed model**: an algorithm with a complexity
-bound, an impossibility, or a matching lower bound. A technically strong paper whose real
-contribution is a *sequential* algorithm, a *measured system*, or a *database* result is respected
-and then rejected as out of scope.
+bound, an impossibility, or a matching lower bound. That is this pack's reading of the program, not
+the scope rule: the PODC 2027 call says "Papers from all viewpoints, including theory, practice, and
+experimentation, are welcome" and that the primary criterion is what a submission teaches the
+community about distributed computing. A paper whose real contribution is a *sequential* algorithm, a
+*measured system* with no such lesson, or a *database* result is usually better placed elsewhere.
 
 ## The naming trap, first
 
@@ -31,12 +33,12 @@ which calendar fit this result now?"** Use the finer signals below and the live 
 |---|---|---|
 | Provable guarantee in a distributed model (consensus, shared memory, LOCAL/CONGEST, self-stabilization, population protocols), ready now, PODC's Feb deadline is nearer | **PODC** | The ACM distributed-theory flagship; proofs-centric |
 | Same distributed-theory flavor but DISC's fall cycle lands better, or the result is very European-community-facing | **DISC** | The EATCS distributed-theory flagship; LIPIcs proceedings; **shares** the Dijkstra Prize and Dissertation Award with PODC |
-| Core is **parallel** algorithms/architectures, work-span/PRAM, shared-memory throughput, scheduling | **SPAA** | Parallelism is its named center; co-located with PODC 2026 but a distinct scope |
+| Core is **parallel** algorithms/architectures, work-span/PRAM, shared-memory throughput, scheduling | **SPAA** | Parallelism is its named center; the PODC 2027 call also lists parallel algorithms and architectures, so both can fit |
 | Networks, mobile agents, self-stabilization with a specific community fit | **OPODIS / SIROCCO / SSS** | Focused distributed-theory venues; often a better match for niche models |
 | The algorithm is **sequential** — the distribution is incidental | **STOC / FOCS / SODA** | Sequential theory flagships; no distributed model to reward |
-| A **built system** with measurements and no analyzed guarantee | **ICDCS / DSN / OSDI / NSDI / SOSP** | Systems venues reward implementation and evaluation, not a proof |
-| Blockchain/DeFi with a financial-mechanism or cryptographic-protocol core | **AFT / FC / CCS** | Financial-technology and security venues; PODC takes distributed-*ledger theory* but not applied crypto engineering |
-| A result too long/deep for 10 pages, or a definitive journal statement | **JACM / Distributed Computing** | The journals PODC papers are invited to; some results are journal-first |
+| A **built system** with measurements and no analyzed guarantee | **ICDCS / DSN / OSDI / NSDI / SOSP** | Systems venues reward implementation and evaluation; PODC welcomes practice and experiments, but only for what they teach about principles |
+| Blockchain/DeFi with a financial-mechanism or cryptographic-protocol core | **AFT / FC / CCS** | Financial-technology and security venues; the PODC 2027 call does list blockchain economics, decentralized finance, and cryptographic protocols, so PODC fits when the lesson is about distributed computing |
+| A result too long/deep for a 15-page body and 10 proceedings pages, or a definitive journal statement | **JACM / Distributed Computing** | The journals PODC papers are invited to; some results are journal-first |
 
 ## Contribution shapes PODC rewards
 
@@ -70,8 +72,8 @@ Two quick tests sharpen a borderline verdict:
 Fit is necessary but not sufficient. The same idea sits at different doors depending on how finished
 the *proof* is. An algorithm with a plausible-but-unproved bound is a Brief Announcement or a
 work-in-progress talk, not a regular paper; a construction with an upper bound but no lower bound is
-publishable but stronger *with* the matching bound; a result too long for 10 pages of merits belongs
-in a journal. Submitting a regular paper with a proof gap earns a fast rejection, because the proof
+publishable but stronger *with* the matching bound; a result whose case
+cannot be made in the 15-page body belongs in a journal. Submitting a regular paper with a proof gap earns a fast rejection, because the proof
 *is* the paper.
 
 ## Cheap reconnaissance before committing

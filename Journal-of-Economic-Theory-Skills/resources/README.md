@@ -14,7 +14,7 @@ in theory (see [`../skills/jet-topic-selection/SKILL.md`](../skills/jet-topic-se
 | --- | --- |
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | See a before→after rewrite of a theory-paper introduction in JET house style — the theorem-first arc (question theoretically posed → result as a theorem → delta from prior theory → scope guardrail → subfield signal). Illustrative fictional paper; no invented policy. |
 | [`exemplars/library.md`](exemplars/library.md) | Benchmark against **real, web-verified JET papers** (Elsevier; DOI/PII family `10.1016/0022-0531...` / `10.1016/j.jet...`) organized by theory area × theme. Design positioning only — no fabricated theorems or parameters. Includes a sibling-journal "do-not-confuse" omissions list. |
-| [`official-source-map.md`](official-source-map.md) | **JET-specific policy & facts:** single-anonymized (single-blind) review with a minimum of two reviewers, scope across mechanism design / information / decision theory / game theory / matching / market design / political economy / finance-macro theory, the elsarticle `.tex` requirement, ISSN, and a do-not-misattribute list. The authoritative pack source. |
+| [`official-source-map.md`](official-source-map.md) | **JET-specific policy & facts:** single-anonymized (single-blind) review with typically at least two reviewers, scope across mechanism design / information / decision theory / game theory / matching / market design / political economy / finance-macro theory, the editable Word/LaTeX source rule, ISSN, and a do-not-misattribute list. The authoritative pack source. |
 | [`external_tools.md`](external_tools.md) | External tools and services referenced by the pack. |
 
 ## Why no econometrics code kit here

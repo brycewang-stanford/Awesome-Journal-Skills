@@ -1,14 +1,15 @@
 ---
 name: imc-supplementary
-description: Use when deciding what belongs in an ACM IMC paper body versus its appendix and released artifact, covering the acmart page limits, the rule that decision-critical evidence and the Ethics discussion stay in the reviewed pages, double-blind supplementary material, and how to split a measurement paper between body, appendix, and dataset.
+description: Use when deciding what belongs in an ACM IMC paper body versus its appendix and released artifact, covering the acmart page limits, the rule that decision-critical evidence stays in the body, the three mandatory appendix sections (Ethics, Open Science, Generative AI), double-blind supplementary material, and how to split a measurement paper between body, appendix, and dataset.
 ---
 
 # IMC Supplementary
 
 Use this when assembling IMC supplementary material. IMC's `acmart` format gives an **unlimited
 appendix**, which tempts authors to offload the argument — but the governing rule is strict: **the
-page-limited body must be self-contained and decision-complete.** Reviewers read the appendix and
-the artifact at their discretion; anything the decision depends on lives in the body.
+page-limited body must be self-contained and decision-complete.** Apart from the three mandatory
+sections (Ethics, Open Science, Generative AI), reviewers are not required to read
+the appendix; anything the decision depends on lives in the body.
 
 ## What goes where
 
@@ -18,7 +19,8 @@ the artifact at their discretion; anything the decision depends on lives in the 
 | Vantage-point summary + coverage/representativeness argument | Yes | Full per-vantage-point table |
 | Methodology sufficient to judge soundness | Yes | Full configs, seed/target lists |
 | Key results, confidence intervals, and their limitations | Yes | Secondary plots, full result tables |
-| **The Ethics discussion** | **Yes (section; details may extend to appendix)** | IRB form, extended safety analysis |
+| **The Ethics discussion** | Summary where it matters | **Yes: mandatory appendix section titled "Ethics"** |
+| Open Science and Generative AI statements | — | Yes: mandatory appendix sections (IMC 2027) |
 | Raw/large datasets, logs, scripts | — | Yes (released artifact) |
 | Reproduction instructions | A pointer | The README and run scripts |
 
@@ -40,9 +42,9 @@ IMC's appendix is unlimited but **may not be used to abuse the page limit**. Con
 ## The Ethics section is not optional supplementary
 
 Unlike ordinary appendix material, the **Ethics** treatment is required and must be a clearly
-marked section (details may spill to an appendix). Do not relegate the entire ethics argument to an
-optional appendix the reviewer might skip — a paper without a visible Ethics section may be
-rejected (`imc-submission`).
+marked appendix section titled "Ethics", which reviewers are expected to read. Point to it from the
+body, and discuss ethics there too where it bears on the method — a paper without an Ethics section
+may be rejected (`imc-submission`).
 
 ## Double-blind supplementary rules
 
@@ -67,8 +69,8 @@ rejected (`imc-submission`).
 
 A paper measuring a protocol from many vantage points over months: the body keeps the question, a
 summarized vantage-point table with the coverage-bias argument, the core method, the headline
-findings with confidence intervals, the limitations, and the Ethics section; the appendix holds the
-full per-vantage-point breakdown, the complete target lists with capture dates, and secondary
+findings with confidence intervals, and the limitations; the appendix holds the Ethics, Open Science
+and Generative AI sections, the full per-vantage-point breakdown, the complete target lists with capture dates, and secondary
 analyses; the released artifact holds the time-stamped dataset, the schema, and the analysis
 scripts. Nothing decision-critical lives only outside the body.
 
@@ -77,7 +79,7 @@ scripts. Nothing decision-critical lives only outside the body.
 ```text
 [Supplement status] ready / needs fixes / not ready
 [Partition check] anything decision-critical outside the body? <none / move: what>
-[Ethics visibility] Ethics section present in the body? yes/no
+[Mandatory appendix sections] Ethics / Open Science / Generative AI present? yes/no
 [Page limit] body self-contained within limit? appendix not abused? yes/no
 [Anonymity] appendix/artifact clean of identity + infrastructure? passed/issues
 [Body dependency] <what a reviewer can decide without opening the appendix/artifact>

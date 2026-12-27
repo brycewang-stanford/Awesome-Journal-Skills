@@ -17,7 +17,7 @@ uses author-date references, a <=100-word abstract, a <=40-character short title
 > finding with a magnitude, and the **broad economic implication**. Lead with the economics, not
 > the method. Keep it within 100 words for accepted-author production.
 
-**JEL Classification:** [≥2 codes — required at submission]
+**JEL Classification:** [codes — entered in Editorial Express at submission]
 **Keywords:** [concise terms, each <=20 characters for accepted-author production]
 
 ---

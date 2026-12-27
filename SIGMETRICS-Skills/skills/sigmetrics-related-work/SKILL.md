@@ -23,8 +23,8 @@ counts as under submission) before advising authors.
   naming what you do differently — a tighter bound, a weaker assumption, a broader policy class, a
   larger/newer measurement — not a summary.
 - **Preserve double-anonymity.** Cite your own prior work in the third person and never link
-  reviewers to an identity-revealing preprint, system page, or repository (Operational Systems Track
-  excepted).
+  reviewers to an identity-revealing preprint, system page, or repository (the Operational
+  Systems Track may name the deploying organization or system, but its papers are anonymous too).
 - **Declare overlap** with any prior conference/workshop version or concurrent submission; do not
   re-submit archival work as new.
 

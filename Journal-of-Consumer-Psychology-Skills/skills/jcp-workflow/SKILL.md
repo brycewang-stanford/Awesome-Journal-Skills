@@ -7,7 +7,7 @@ description: Use when deciding which jcp-* sub-skill to invoke next, or when seq
 
 ## Overview
 
-This is the router. It tells you **which jcp-* skill to use at the current stage** of a manuscript aimed at the *Journal of Consumer Psychology* (JCP) — the official journal of the **Society for Consumer Psychology (SCP)**, Division 23 of the American Psychological Association, published by **Wiley** (it moved from Elsevier; 核验于 2026-12-27，见 resources/official-source-map.md). JCP is the field's flagship for **theory-driven, mostly experimental** research on consumer judgment, decision-making, affect, motivation, identity, and persuasion. The contribution that gets a paper in is a **novel psychological PROCESS** — not a new effect, not a new context. A multi-study package that documents an effect, mediates it, and shows theory-predicted moderation is the modal accepted paper.
+This is the router. It tells you **which jcp-* skill to use at the current stage** of a manuscript aimed at the *Journal of Consumer Psychology* (JCP) — the official journal of the **Society for Consumer Psychology (SCP)**, Division 23 of the American Psychological Association, published by **Wiley** (it moved from Elsevier; 核验于 2026-12-27，见 resources/official-source-map.md). JCP is the field's flagship for **theory-driven, mostly experimental** research on consumer judgment, decision-making, affect, motivation, identity, and persuasion. The contribution this pack aims for is a **novel psychological PROCESS** — not just a new effect or context (a Research Report may lead with a novel finding plus a preliminary process account). A multi-study package that documents an effect, mediates it, and shows theory-predicted moderation is the modal accepted paper.
 
 Operational tells that you are at JCP and not a sibling: the bar is a **psychological mechanism** (mediation/moderation-of-process), not theory-of-the-firm or strategy (that is JM), not interpretive/CCT meaning-making (that is JCR), and not a single flashy effect with no audience-specific implication (that is closer to Psychological Science). JCP runs **double-blind** review, formats in **APA Style** (the author guidelines still name the 6th edition), and takes four manuscript types: **Research Article** (≤50 double-spaced pages incl. everything), **Research Report** (<4,000 words excl. abstract/refs/tables/figures), **Conceptual Review** (≤50 pages), and **Research Dialogue** (by invitation). **Timing:** papers submitted January 1–31, 2027 are accepted by the system but enter review only from February 1, 2027 (SCP notice, December 23, 2026).
 
@@ -73,5 +73,5 @@ A user says: "My three studies show that scarcity cues increase impulse purchase
 【Current bottleneck】fit / mechanism / positioning / design / process-evidence / exhibits / style / submission / revision
 【Next skill】<one jcp-* skill>
 【Reason】why this step is the binding constraint
-【Source check】official facts verified or marked 待核实
+【Source check】official facts verified, or stated as not confirmed
 ```

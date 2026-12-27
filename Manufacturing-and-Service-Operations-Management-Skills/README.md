@@ -122,18 +122,18 @@ msom-rebuttal
 - [`skills/msom-submission/templates/manuscript_template.md`](skills/msom-submission/templates/manuscript_template.md) — M&SOM manuscript skeleton
 - [`skills/msom-submission/templates/checklist.md`](skills/msom-submission/templates/checklist.md) — pre-submission self-check
 - [`resources/external_tools.md`](resources/external_tools.md) — OM modeling/solver tools (Gurobi / CPLEX / MOSEK / AMPL / Pyomo / JuMP), simulation (AnyLogic / SimPy), and empirical OM (Stata / R / Python causal-inference)
-- [`resources/official-source-map.md`](resources/official-source-map.md) — official INFORMS/M&SOM URLs behind every fact (accessed 2026-06-20)
+- [`resources/official-source-map.md`](resources/official-source-map.md) — official INFORMS/M&SOM URLs behind every fact (last re-verified 2026-12-28)
 
 ---
 
 ## Distinctive M&SOM Norms
 
 - **Operations-centrality gate** — an operations decision/problem must be the primary contribution; otherwise-strong analytics/marketing/finance papers are desk-screened.
-- **Author-routed six departments** — Manufacturing & Supply Chain Operations; Services, Platforms & Revenue Management; Environment, Health & Society; Operational Innovation; Analytics in OM; and a **Practice Platform**. You name two preferred Department Editors (with a Manufacturing-and-Supply-Chain first/second rule).
-- **Practice & perspective tracks** — a dedicated Practice Platform plus **OM Forum** banner pieces institutionalize field-driven and thought-leadership OM.
+- **Author-routed six departments** — AI in Operations; Analytics in Operations; Environment, Health & Society; Manufacturing & Supply Chain Management; Operational Innovation; Services, Platforms & Revenue Management. You name two preferred Department Editors (with a Manufacturing-and-Supply-Chain first/second rule).
+- **Practice & perspective tracks** — a Practice Platform and **OM Forum** banner pieces institutionalize field-driven and thought-leadership OM; both are **by invitation**, so an unsolicited field study goes to one of the six departments.
 - **Hard 32-page typeset cap** counting *everything*, plus a separate **16-page** online supplement — stricter and more mechanical than narrative word-limit journals.
-- **Mandatory structured abstract** (Problem definition / Methodology-results / Managerial implications), ≤ 300 words, jargon-free.
-- **Society-and-conference coupling** — sponsored by the MSOM Society and tied to the MSOM Conference, with the **OM Grand Challenges (2026)** conference-to-journal special-issue fast-track.
+- **Mandatory structured abstract** (Problem definition; Methodology/results; Managerial implications), ≤ 300 words, jargon-free.
+- **Society-and-conference coupling** — sponsored by the MSOM Society and tied to the MSOM Conference, with the **OM Grand Challenges** conference-to-journal special-issue track (the 2026 cycle's conference has passed; check for a new call).
 
 ---
 
@@ -143,8 +143,8 @@ msom-rebuttal
 |--------------------|----------------------------------------|-----------------------------|--------------------------------|------------------------------|
 | Core contribution  | Operations decision is **central**     | Broad OR/management         | Method/model can be the point  | OM, broad                    |
 | Methods            | Analytical **and** empirical OM        | Many, incl. OM department   | OR methodology                 | Analytical & empirical OM    |
-| Publisher/society  | INFORMS / MSOM Society                  | INFORMS                     | INFORMS                        | POMS / Wiley                 |
-| Regular submission fee | Not listed on M&SOM author guidelines; check ScholarOne payment screen | $79 fee (from Aug 2025) | INFORMS | Varies by journal |
+| Publisher/society  | INFORMS / MSOM Society                  | INFORMS                     | INFORMS                        | POMS / SAGE                  |
+| Regular submission fee | Not listed on M&SOM author guidelines; check ScholarOne payment screen | $79 fee (from Aug 2025) | None listed | None stated in the author instructions |
 
 If an operations decision is not the centerpiece, M&SOM is the wrong venue.
 

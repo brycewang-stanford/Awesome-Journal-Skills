@@ -14,10 +14,10 @@ description: Use when interpreting the Strategic Management Journal (SMJ) review
 
 ## How SMJ review works (durable norms)
 
-- Submissions go through Wiley Research Exchange (**wiley.atyponrex.com/journal/SMJ**; legacy tracking at **ScholarOne Manuscript Central, mc.manuscriptcentral.com/smj**). SMJ does not pre-screen submissions outside the system. One of SMJ's four **Co-Editors** (current slate, pinned 2026-06-23: Rajshree Agarwal (Maryland), Mary Benner (Minnesota), Vibha Gaba (INSEAD), and Brian Silverman (Toronto); roster rotates, so verify the live SMS masthead) screens the paper and assigns an **action editor (Associate Editor)** who handles it. SMJ has Co-Editors rather than a single Editor-in-Chief.
+- Submissions go through Wiley Research Exchange (**wiley.atyponrex.com/journal/SMJ**; legacy tracking at **ScholarOne Manuscript Central, mc.manuscriptcentral.com/smj**). SMJ does not pre-screen submissions outside the system. One of SMJ's four **Co-Editors** (SMS names Mary Benner (Minnesota), Sendil Ethiraj (Toronto), and Vibha Gaba (INSEAD) on its page archived 2026-10-11 and does not name the fourth; roster rotates, so verify the live SMS masthead) screens the paper and assigns an **action editor (Associate Editor)** who handles it. SMJ has Co-Editors rather than a single Editor-in-Chief.
 - Many submissions are **desk-rejected** for fit or readiness before review. Those that pass go to (typically) two or more reviewers from the Editorial Review Board and the field.
 - The action editor writes a decision letter that **synthesizes** the reviews and signals priorities; expect **multiple rounds** — a first decision is rarely an outright accept, and **Major Revision** is a normal, encouraging outcome.
-- SMJ is **highly selective**: third-party metric aggregators report an acceptance rate around **7%** and a median time to first decision on the order of **~54 days** (indicative — UNVERIFIED against the official site). Track your paper's status in the submission system rather than guessing.
+- SMJ is **highly selective**: the Wiley journal page showed a **7%** acceptance rate and **72 days** from submission to first decision when archived on 2025-07-24. Both change yearly, so check the live page. Track your paper's status in the submission system rather than guessing.
 - Reviewers and the action editor push hardest on two axes: a clear **contribution to strategy theory** and credible **identification/endogeneity**. A paper can be empirically clean yet rejected for a thin strategy contribution, and vice versa.
 
 ## Reading a decision letter
@@ -26,7 +26,7 @@ description: Use when interpreting the Strategic Management Journal (SMJ) review
 |-------------------------|------------------------------------------------------------------|
 | Desk reject (no review) | Fit/scope or readiness — often a non-strategy question (better at SEJ/GSJ/AMJ/ASQ), missing dual abstracts, or no credible identification |
 | Reject (after review)   | Scope/contribution or identification judged not fixable here     |
-| Reject & resubmit       | Door not fully closed, but treat as a near-new submission        |
+| Reject & resubmit       | Not described in the Author Guidelines, which bar revisions or close variants of a rejected paper; rely only on what the letter explicitly allows |
 | Major Revision          | Genuine interest; substantial work expected over 1+ rounds       |
 | Minor Revision          | Largely there; address specific points carefully                 |
 

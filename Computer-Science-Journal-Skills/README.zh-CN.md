@@ -54,6 +54,6 @@ CN 50-1075/TP、国际刊号 ISSN 1002-137X。它是 **中国计算机学会(CCF
 
 ## 六、来源与免责声明
 
-投稿规则与期刊信息于 2026-12-27 直接阅读官网 `www.jsjkx.com` 核验，CCF 目录为 2026-07-09 核对；访问方式与仍
+投稿规则与期刊信息于 2026-12-27 直接阅读官网 `www.jsjkx.com` 核验，CCF 分级目录于同日直接阅读；访问方式、官网未写明与仍
 **待核实** 的项目记录在 [`resources/official-source-map.md`](resources/official-source-map.md)，请以投稿系统内最新
 《投稿须知》为准。本包为第三方写作辅助，非《计算机科学》(Computer Science) 官方出品。许可证 MIT，作者 Bryce Wang。

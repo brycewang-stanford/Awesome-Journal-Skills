@@ -15,10 +15,11 @@ description: Router for a Mathematical Finance (Wiley) manuscript — decides wh
 
 *Mathematical Finance* (Wiley-Blackwell, affiliated with the **Bachelier Finance Society**) is a
 **theory-first** venue. Submissions must be in a **mathematically rigorous style** and are
-evaluated on **methodological novelty and contribution to financial modelling** — not on
-empirical or data-driven finance. Papers must be **self-contained, including full proofs**;
-detailed analysis belongs in an **Appendix**; numerical experiments are welcome **only** when
-they support rigorous theoretical developments. Review is **single-blind**, screened first by
+evaluated on **methodological novelty and contribution to financial modelling**. Papers
+whose main contribution rests on empirical results derived with standard approaches are not
+considered. Prove every formal result in full (this pack's bar, not a stated rule); detailed
+analysis belongs in an **Appendix**; numerical experiments are encouraged **if accompanied by a
+rigorous analysis** in support of theoretical developments. Review is **single-blind**, screened first by
 the Editor. This router keeps every step aligned to that bar.
 
 ## The pipeline (and which skill owns each step)
@@ -56,7 +57,7 @@ gate 2->3  proved              pass: no [gap] markers; every cited theorem's hyp
 gate 3->4  framed              pass: each main theorem has a financial-payoff sentence
 gate 4->5  numerics (optional) pass: every exhibit names the result it illustrates
 gate 5->6  written             pass: theorem statements readable without their proofs
-gate 6->7  packaged            pass: clean-checkout compile + data statement + classifications
+gate 6->7  packaged            pass: clean-checkout compile + data statement + keywords
 ```
 
 A gate that will not close is the bottleneck; route to the owning skill instead of polishing

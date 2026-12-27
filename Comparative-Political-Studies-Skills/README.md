@@ -157,7 +157,7 @@ it routes back to `cps-topic-selection` / `cps-research-design` before anything 
 | Journal | Scope | Why not the same as CPS |
 |---------|-------|-------------------------|
 | **APSR / AJPS** | General US political-science flagships | Pitch to the whole discipline; CPS wants the *comparative-politics* contribution |
-| **World Politics / International Organization** | IR and IR-adjacent comparative | IR-first; CPS is domestic comparative politics first |
+| **World Politics / International Organization** | WP: comparative politics and IR; IO: IR | Both take IR; CPS is comparative politics only |
 | **British Journal of Political Science** | Broad UK generalist | Generalist; CPS is the comparative specialist |
 | **Comparative Politics (CUNY)** | Comparative politics, more qualitative-leaning | Different journal/publisher; CPS (SAGE) is methodologically pluralist |
 

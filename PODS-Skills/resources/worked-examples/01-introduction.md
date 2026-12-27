@@ -1,6 +1,9 @@
 > **Illustrative teaching example.** The paper, model, theorem, and every claim below are
 > **fictional** and exist only to demonstrate PODS house style. No real-paper results, bounds, or
-> policies are stated, and no theorem is invented as fact. Corresponding skills:
+> policies are stated, and no theorem is invented as fact. The example does borrow the real
+> *q-hierarchical* / OMv setting of Berkholz, Keppeler & Schweikardt, "Answering Conjunctive Queries
+> under Updates" (arXiv 1702.06370), which already proves a dichotomy of this kind: cite that paper for
+> the actual result, and never present this text as new. Corresponding skills:
 > [`pods-writing-style`](../../skills/pods-writing-style/SKILL.md),
 > [`pods-topic-selection`](../../skills/pods-topic-selection/SKILL.md), and
 > [`pods-experiments`](../../skills/pods-experiments/SKILL.md).

@@ -37,18 +37,19 @@ volatile specifics on the official page before relying on them.
   "Data availability"; **preregistration is not required** — if you have one, document it in the cover
   letter and keep author information out of the public record; use the cover letter also to explain any
   overlap with your other papers on the same primary data; **Open Science Badges** are supported for open data, open
-  materials, and preregistration (submit the badge application form with the manuscript). No formal **Registered Reports** (Stage 1/Stage 2) track is confirmed
-  for JoC — do not assume one exists (需复核 on live calls-for-papers).
+  materials, and preregistration (submit the badge application form with the manuscript). The guidelines describe no **Registered Reports** (Stage 1/Stage 2) track
+  (read 2026-12-28) — do not assume one exists.
 - **AI use:** the JoC guidelines have no AI section; OUP's journals-wide ethics page requires AI use
   (content, images, code, data processing, translation) to be disclosed **both in the cover letter and in
   the Methods or Acknowledgements**. AI tools cannot be authors. Acknowledgments are
   stripped for anonymous review, so Methods is the practical place (this pack's advice).
 - **Review process:** **double-anonymous**; an editor-in-chief or associate editor acts as action editor.
-  The number of reviewers is not stated (需复核); formal desk-screening criteria are not enumerated.
-- **Fee & open access:** the author guidelines mention no submission fee (read 2026-12-27); **hybrid open-access** option —
+  The number of reviewers is not stated; the editors-in-chief screen for format, quality and fit with the
+  journal's mission, and reject at once papers that closely resemble your published articles.
+- **Fee & open access:** the author guidelines mention no submission fee (read 2026-12-28); **hybrid open-access** option —
   authors may pay an OA fee (APC) to make the accepted manuscript freely available. **Read-and-Publish
-  agreements may cover the APC**, and OUP offers **Research4Life waivers (Tier 3)** plus discretionary
-  waivers. The exact APC amount/currency is maintained separately by OUP and changes — confirm the
+  agreements may cover the APC**; OUP's Research4Life and discretionary waivers apply only to fully open
+  access journals, not to hybrid JoC. The exact APC amount/currency is maintained separately by OUP and changes — confirm the
   current figure on the live OUP charges page.
 - **Decision timeline:** "in most instances" within **90 days** for initial submissions; may vary.
 - **Editors:** handover in progress — new editors-in-chief since September 2026, full responsibility from
@@ -81,8 +82,8 @@ volatile specifics on the official page before relying on them.
 
 ## Desk-reject and return-to-author patterns (avoidable before upload)
 
-At the ICA flagship the handling editor screens for fit and form before review. The failures that
-most often trigger a return or an early decline are mechanical — fix them in the preflight:
+JoC's editors-in-chief screen for format, quality, and fit before review. The table is this pack's
+view of avoidable failures, not a published list of editor actions — fix them in the preflight:
 
 | Trigger seen at intake | Editor action | Preflight fix |
 |------------------------|---------------|---------------|
@@ -105,9 +106,12 @@ guidelines**.
 
 Before upload, a content-analysis manuscript runs the sweep: (1) search the main doc for the author
 surname — two first-person self-cites get rewritten in the third person; (2) an OSF link in the
-supplement resolving to a named project page is swapped for a view-only anonymized link; (3) clear
+supplement resolving to a named project page is swapped for an anonymized one (private Figshare link,
+Dataverse Anonymous Preview URL, or, for an existing OSF project, a view-only link created before 2027-02-19); (3) clear
 the author field in document properties; (4) confirm the codebook and intercoder-reliability report
-sit in the supplement, not the main text. All four would otherwise return the paper.
+sit in the supplement, not the main text. Any of the four could get the paper returned.
+
+OSF: no new OSF projects since 2026-11-16, and all become read-only after 2027-02-19 (https://www.cos.io/osf-changes, read 2026-12-28).
 
 ## Automated preflight (run this first)
 

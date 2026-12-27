@@ -1,6 +1,6 @@
 ---
 name: eurosys-supplementary
-description: Use when deciding what lives outside a EuroSys paper's 12 technical pages — free reference pages, whether the current round permits appendices or supplementary uploads, anonymized artifact repositories linked from the submission, and extended technical reports — without moving decision-critical evidence out of the reviewed pages.
+description: Use when deciding what lives outside a EuroSys paper's 12 technical pages — free reference pages, the separate supplementary file that reviewers may skip, anonymized artifact repositories linked from the submission, and extended technical reports — without moving decision-critical evidence out of the reviewed pages.
 ---
 
 # EuroSys Supplementary

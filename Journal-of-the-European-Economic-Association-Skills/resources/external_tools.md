@@ -28,11 +28,12 @@ volatile process specifics on the official EEA / OUP pages (source map refreshed
 |--------|----------|-------------|
 | AEA RCT Registry | AEA | Pre-registration of field experiments |
 | AsPredicted | Wharton Credibility Lab | Pre-registration of lab/online studies |
-| OSF Registries | Center for Open Science | Pre-registration + materials hosting |
+| OSF Registries | Center for Open Science | Pre-registration. For materials use another repository such as Zenodo: no new OSF projects since 2026-11-16, and all become read-only after 2027-02-19 (https://www.cos.io/osf-changes, read 2026-12-28) |
 | oTree / Qualtrics / Prolific | Various | Running lab-in-the-field, online experiments and surveys |
 
-> Include detailed experimental instructions / survey transcripts at submission,
-> and pre-register own-data studies in a recognized registry; report deviations.
+> JEEA encourages, but does not require, registration of RCTs (acknowledge it in the
+> acknowledgement footnote). Having instructions / survey transcripts ready is good
+> practice, not a stated JEEA rule; IRB approval documents may be requested.
 
 ## 2. Statistical & computational software
 
@@ -66,21 +67,22 @@ volatile process specifics on the official EEA / OUP pages (source map refreshed
 | Applied micro / development | Causal design diagnostics (pre-trends / density / first-stage / balance), modern DID estimators, clustered/robust inference | `csdid`, `rdrobust`, `ivreghdfe`, `boottest` |
 | Theory | Minimal assumptions named, generality vs. tractability, comparative statics with interpretation, proof hygiene | LaTeX, analytic tools |
 | Structural / quantitative | Parameter identification, fit to targeted/untargeted moments, solver/tolerance reporting, counterfactual validity | Dynare, `estimagic`, `QuantEcon`, SMM/MSM code |
-| Experimental | Pre-registration, instructions/transcripts at submission, balance, attrition, MHT correction | AEA RCT Registry, `ritest`, OSF |
+| Experimental | Pre-registration (encouraged), instructions/transcripts, balance, attrition, MHT correction | AEA RCT Registry, `ritest`, OSF Registries |
 
-## 4. Figures & tables (JEEA house rules)
-- **No asterisks or boldface** to denote statistical significance — report
-  standard errors and confidence sets instead.
+## 4. Figures & tables
+- **Prefer no asterisks or boldface** to denote statistical significance — report
+  standard errors and confidence sets instead (pack advice; JEEA states no such rule).
 - Self-contained notes (sample, units, estimator, inference, N); three-line tables.
 - Event-study plots, model-fit overlays (data vs. simulated moments), and policy
   counterfactual curves with uncertainty bands; vector output for final files.
-- OUP house style is applied at copyediting; the submitted file need not pre-conform.
+- JEEA states no file format for a first submission; accepted papers follow its
+  final-manuscript rules (double-spaced; resolution-dependent artwork at 1200 dpi).
 
 ## 5. Writing & references
-- Reference managers: Zotero, BibTeX/BibLaTeX. JEEA applies OUP house style at
-  copyediting; keep references complete and consistent.
+- Reference managers: Zotero, BibTeX/BibLaTeX. For accepted papers,
+  match the reference format of a recent JEEA issue as closely as possible.
 - Typesetting: LaTeX (TeX Live / MacTeX / Overleaf); follow the current JEEA
-  author guidelines on the OUP page for any template requirements.
+  author guidelines on the OUP page (accepted LaTeX papers use `jeea.cls`).
 
 ## 6. Process & portal (source map refreshed 2026-06-20)
 | Item | Note |

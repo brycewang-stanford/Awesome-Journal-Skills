@@ -1,6 +1,6 @@
 ---
 name: siggraph-topic-selection
-description: Use before committing a project to SIGGRAPH / SIGGRAPH Asia / TOG, to decide whether the contribution is graphics-shaped and which venue and track fit, routing among SIGGRAPH, SIGGRAPH Asia, direct-to-TOG, and siblings (CVPR/ICCV, CHI/UIST, Eurographics/EGSR/SGP/SCA/HPG/I3D), and whether to keep the paper short enough (9 pages, SIGGRAPH 2027) for a Conference acceptance.
+description: Use when considering a project for SIGGRAPH / SIGGRAPH Asia / TOG, before committing, to decide whether the contribution is graphics-shaped and which venue and track fit, routing among SIGGRAPH, SIGGRAPH Asia, direct-to-TOG, and siblings (CVPR/ICCV, CHI/UIST, Eurographics/EGSR/SGP/SCA/HPG/I3D), and whether to keep the paper short enough (9 pages, SIGGRAPH 2027) for a Conference acceptance.
 ---
 
 # SIGGRAPH Topic Selection
@@ -45,7 +45,7 @@ contribution and the graphics is a testbed, aim a vision venue.
 ## Choose the cycle
 
 - **SIGGRAPH (North America), ~January deadline, summer conference** vs **SIGGRAPH Asia, ~May
-  deadline, December conference.** Same TOG journal outcome — pick by which
+  deadline, December conference.** Journal Papers from both appear in TOG — pick by which
   deadline your results can *finish* to the journal bar, and by conference travel.
 - A near-miss at one cycle is naturally revised for the next; do not rush an unfinished paper into
   the nearer deadline.

@@ -109,7 +109,7 @@ the **length cap** with everything secondary in the Supplemental Appendix.
     [`../../skills/aeri-theory-model/SKILL.md`](../../skills/aeri-theory-model/SKILL.md) (Case 1: the paper
     IS the theory).
   - **Self-check:** is your model the **smallest** one that produces a single surprising theorem, with
-    proofs in the appendix?
+    proofs in an in-paper appendix?
 
 - **Pollrich & Strausz, "The Irrelevance of Fee Structures for Certification," AER: Insights 2024, 6(1):55–72.**
   Verified on `aeaweb.org/issues/754`.

@@ -13,7 +13,7 @@ is linked below.
 | [`exemplars/library.md`](exemplars/library.md) | Benchmark against **real, web-verified ESR papers** organized by method × topic — with a sibling-confusion guardrail (AJS / ASR / European Societies / European Journal of Sociology). Design positioning only — no fabricated numbers. |
 | [reviewer-objection-checklist](shared/empirical-methods/reviewer-objection-checklist.md) | The objections referees actually raise, by identification strategy (DiD / IV / RDD / DML / matching / mechanism), each with its preemption. Stress-test the design before drafting. |
 | [reporting-standards](shared/empirical-methods/reporting-standards.md) | Modern inference + reporting table stakes: SE clustering, weak-IV diagnostics, multiple-testing, DiD/RDD reporting, reproducibility. |
-| [`official-source-map.md`](official-source-map.md) | Venue-specific facts (caps, blinding, data/replication policy, house citation style) with sourcing discipline and 待核实 markers. |
+| [`official-source-map.md`](official-source-map.md) | Venue-specific facts (caps, blinding, data/replication policy, house citation style) with sourcing discipline and 需复核 markers. |
 | [`external_tools.md`](external_tools.md) | European data sources (ESS / EU-SILC / SOEP / EVS), harmonization schemes (ISCED/CASMIN, ISEI/EGP), and multilevel / SEM / panel software. |
 
 ## How to use

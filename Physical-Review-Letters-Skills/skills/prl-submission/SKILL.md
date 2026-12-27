@@ -9,7 +9,7 @@ description: Use when running the final pre-submission preflight for a Physical 
 
 - "Submitting tonight" — the last check before the upload button
 - You are unsure which files the APS submission system expects
-- You need to confirm the manuscript passes the automated length check
+- You need to confirm the manuscript fits the APS length limit
 - You want a single gate before handing off to peer review
 
 ## Pre-submission checklist
@@ -19,7 +19,7 @@ description: Use when running the final pre-submission preflight for a Physical 
 - [ ] Letter core ≤ **3750 words** by the APS Length Guide (body text + captions + figure/table/display-math word equivalents; abstract, references and acknowledgments excluded); End Matter ≤ 2 pages
 - [ ] Prepared in REVTeX (the APS LaTeX class) or an accepted format
 - [ ] Submitted in the **Letter** article type, not a regular article
-- [ ] Abstract within the current length limit and self-contained
+- [ ] Abstract self-contained, about 5% of the article and under 500 words (APS Style Basics)
 - [ ] Figures embedded for review; production-quality source files ready
 - [ ] SI units, consistent significant figures, defined notation throughout
 
@@ -65,7 +65,7 @@ description: Use when running the final pre-submission preflight for a Physical 
 ## Submission-system notes
 
 - Submit through the APS editorial system; verify the current portal URL and account requirements on the PRL author page.
-- The automated length check runs at submission — fix overages *before* uploading (use `prl-length-management`).
+- If the paper is found overlength at submission, you are asked to shorten it — fix overages *before* uploading (use `prl-length-management`).
 - Keep the SM as a distinct upload, not appended to the Letter PDF.
 - Review is single-anonymized (all APS journals) with subject-area / divisional editor tracks; the classification you pick steers which desk triages the Letter.
 - Fees are no blocker under the subscription route: the page charge is optional, CC-BY open access carries an APC (USD 4,140 in 2026 — confirm live), and SCOAP3 covers eligible high-energy-physics Letters.
@@ -84,7 +84,7 @@ Run this sequence the evening before, not at the upload screen:
 
 | Trigger                                    | Why editors bounce it                |
 |--------------------------------------------|--------------------------------------|
-| Fails the automated length check           | Hard gate; no editorial discretion   |
+| Over the length limit                      | You are asked to shorten it; editors grant waivers rarely and without appeal |
 | Wrong article type (regular article)       | Routed off the Letter track entirely |
 | Abstract in portal differs from manuscript | Ambiguous record of submission       |
 | SM appended inside the Letter PDF          | Breaks separate-SM production        |
@@ -113,7 +113,7 @@ it lists as *not checked* still needs the manual items below.
 
 ## Anti-patterns
 
-- Discovering an over-length only when the automated check rejects it
+- Discovering an over-length only when the editors ask you to shorten it
 - Uploading the SM glued onto the end of the Letter PDF
 - Wrong article type (regular article instead of Letter)
 - Broken "see SM" cross-references after last-minute trimming

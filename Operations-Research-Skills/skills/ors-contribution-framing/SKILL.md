@@ -1,22 +1,24 @@
 ---
 name: ors-contribution-framing
-description: Use when articulating the contribution of an Operations Research (OR) manuscript — especially the mandatory cover-letter contribution statement (since 1 June 2023, fewer than 500 words) and the discussion's significance claims. Frames why the work matters to OR; it does not position against specific prior papers (ors-literature-positioning) or run experiments (ors-data-analysis).
+description: Use when articulating the contribution of an Operations Research (OR) manuscript — especially a short cover-letter contribution case (recommended, not required by the journal) and the discussion's significance claims. Frames why the work matters to OR; it does not position against specific prior papers (ors-literature-positioning) or run experiments (ors-data-analysis).
 ---
 
 # Contribution Framing (ors-contribution-framing)
 
 ## When to trigger
 
-- You must write the **mandatory contribution statement** for the cover letter.
+- You are writing the **contribution case** for the cover letter.
 - The introduction and discussion need to state significance to the OR community.
 - A reviewer says "the contribution is incremental" or "significance to OR is unclear."
 
-## The mandatory contribution statement (OR-specific)
+## The cover-letter contribution case (recommended, not a stated rule)
 
-Since **1 June 2023**, *Operations Research* requires the cover letter to include a
-statement, in **fewer than 500 words**, articulating the manuscript's **novel,
-innovative, and rigorous original contribution to operations research**. Treat this as
-a first-class deliverable, not boilerplate. A strong statement:
+The *Operations Research* submission guidelines (2026-03-09 archive snapshot, read 2026-12-28) do
+**not** require a contribution statement. The "fewer than 500 words since 1 June 2023" rule is that of
+sister journal *Information Systems Research*. A concise statement still helps: the Area Editor reads
+the cover letter, and the Energy and Environment area asks authors to describe their main contributions
+there. We suggest under 500 words on the **novel, innovative, and rigorous original contribution to
+operations research**. A strong statement:
 
 - Names the **methodological contribution** in one or two sentences a non-specialist OR
   reader can grasp (new model class, first provable guarantee, tighter bound/rate,
@@ -25,7 +27,7 @@ a first-class deliverable, not boilerplate. A strong statement:
 - Establishes **rigor**: which results are theorems/propositions and what they
   guarantee; that computation/simulation is reproducible.
 - States **significance**: which OR problems, methods, or applications this changes.
-- Stays under the **500-word** cap and avoids drowning in notation.
+- Stays short (we suggest under 500 words) and avoids drowning in notation.
 
 ## Frame the three pillars: novel · innovative · rigorous
 
@@ -46,8 +48,8 @@ a first-class deliverable, not boilerplate. A strong statement:
 
 ## What OR area editors weigh in the contribution statement
 
-The handling Area Editor reads the <500-word statement as a gate before assigning the
-manuscript. They are scanning for the three pillars *and* for the decision payoff that
+The handling Area Editor sees the cover letter before assigning the
+manuscript. Assume they are scanning for the three pillars *and* for the decision payoff that
 separates *Operations Research* from a pure-math venue. A practical weighting:
 
 | Signal the AE looks for | Strong statement shows | Weak statement shows |
@@ -89,14 +91,14 @@ the statement out of "elegant but irrelevant" territory.
 
 - A contribution statement that just summarizes the paper instead of naming the delta.
 - Listing "we study X" without "what is provably new."
-- Overflowing the 500-word cap or filling it with equations.
+- Letting it run past a page or filling it with equations.
 - An introduction that leans on notation the equation-free rule forbids.
 - Significance claims in the cover letter that the results do not support.
 
 ## Output format
 
 ```
-【Contribution statement】<500 words; novel/innovative/rigorous covered? word count: ...
+【Contribution statement】optional, short; novel/innovative/rigorous covered? word count: ...
 【Delta】what is provably new vs. prior art
 【Equation-free intro lines】problem / results / significance (no notation)
 【Discussion】implications + limits (where assumptions bind) + open problems

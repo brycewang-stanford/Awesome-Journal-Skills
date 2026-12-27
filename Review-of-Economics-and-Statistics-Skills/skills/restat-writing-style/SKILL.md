@@ -29,7 +29,7 @@ REStat is **empirical-first applied economics**, so the intro must put the **app
 
 - **≤100 words**; live-check the current submission guidelines before upload.
 - State the question, the design, and the **finding with a number**, not just "we study X."
-- JEL-suitable: written so it can be classified; keywords/JEL codes accompany the title page.
+- JEL-suitable: written so it can be classified; EconLit (JEL) classification number(s) accompany the abstract.
 - No undefined jargon; an applied economist outside your subfield should follow it.
 
 ## Checklist

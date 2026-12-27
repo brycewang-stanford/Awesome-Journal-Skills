@@ -31,7 +31,7 @@ Free sources only, by venue type
 
 **Few Chinese-language journals get a subject vocabulary this way.** That is a
 measurement, not an assumption: 76 of the 127 state an ISSN in their own pack, and on
-2026-12-27 Crossref's journal endpoint knew at least 11 of them. Two of the 11 led to another
+2026-12-27 Crossref's journal endpoint knew 11 of them. Two of the 11 led to another
 publisher's articles (see ``_FOREIGN_ISSN_PUBLISHERS``). The rest do not deposit
 article-level DOIs, and DBLP does not index them. Closing the gap means reading the journals' own sites (magtech, SUFE,
 CNKI-hosted, and several bespoke platforms), which is a different tool from this one.
@@ -218,6 +218,15 @@ class Declined(RuntimeError):
     """The source refused to answer. That is not the same as answering 'nothing'."""
 
 
+class Refused(Declined):
+    """The source answered that there is no such thing (404, 410). Asking again is no use."""
+
+
+# Source keys whose title list ended because a page could not be read, not because it was
+# complete. Such a list must not replace a vocabulary built from a complete one.
+_CUT_SHORT: set[str] = set()
+
+
 def _mailto() -> str:
     return os.environ.get("CROSSREF_MAILTO") or os.environ.get("OPENALEX_MAILTO") or ""
 
@@ -321,7 +330,7 @@ def fetch(url: str, *, tries: int = 5, pause: float = 0.34) -> dict:
             path.unlink()
         else:
             if isinstance(payload, dict) and payload.get("__declined__"):
-                raise Declined(f"{url}: {payload['__declined__']} (cached refusal)")
+                raise Refused(f"{url}: {payload['__declined__']} (cached refusal)")
             return payload
     if _CACHE_ONLY:
         raise Declined(f"{url}: not cached")
@@ -342,7 +351,7 @@ def fetch(url: str, *, tries: int = 5, pause: float = 0.34) -> dict:
             if error.code in (404, 410):                 # the source answered "no such thing"
                 path.write_text(json.dumps({"__declined__": f"HTTP {error.code}"}),
                                 encoding="utf-8")
-                raise Declined(f"{url}: HTTP {error.code}") from error
+                raise Refused(f"{url}: HTTP {error.code}") from error
             time.sleep(1.5 * (attempt + 1))
         except Exception as error:                       # noqa: BLE001 - reported below
             last = error
@@ -934,7 +943,10 @@ def _crossref_titles_for(issn: str, want: int) -> list[str]:
             url += f"&mailto={urllib.parse.quote(_mailto())}"
         try:
             payload = fetch(url)
+        except Refused:
+            break
         except Declined:
+            _CUT_SHORT.add(issn)
             break
         message = payload.get("message", {})
         items = message.get("items") or []
@@ -971,7 +983,10 @@ def dblp_titles(stream: str, want: int) -> list[str]:
                f"&h={DBLP_PAGE}&f={offset}&format=json")
         try:
             payload = fetch(url, pause=1.0)
+        except Refused:
+            break
         except Declined:
+            _CUT_SHORT.add(stream)
             break
         hits = payload.get("result", {}).get("hits", {})
         rows = hits.get("hit") or []
@@ -1006,7 +1021,10 @@ def openalex_titles(source_id: str, want: int) -> list[str]:
             url += f"&mailto={urllib.parse.quote(_mailto())}"
         try:
             payload = fetch(url)
+        except Refused:
+            break
         except Declined:
+            _CUT_SHORT.add(source_id)
             break
         rows = payload.get("results") or []
         if not rows:
@@ -1375,6 +1393,14 @@ def main(argv: list[str]) -> int:
         # made this concrete: it was resolved to *Formal Aspects in Security and Trust*
         # until the acronym rule learned to check, and silently keeping that would have
         # undone the fix. Delete the file to rebuild from nothing.
+        cut_short = [v for v in order if topics.get(v) and previous.get(v)
+                     and previous_source.get(v) == built_from[v]
+                     and not _CUT_SHORT.isdisjoint({built_from[v], *resolved[v]["issns"]})]
+        for venue_id in cut_short:
+            del topics[venue_id]                     # the complete one is kept below
+        if cut_short:
+            print(f"  {len(cut_short)} title lists were cut short; their committed "
+                  f"vocabularies stay: {', '.join(cut_short[:10])}")
         retained = 0
         stale = 0
         for venue_id in order:

@@ -20,16 +20,16 @@ so official pages were first read through search-engine renderings of the exact 
 cross-checked against OpenReview, the ACM DL, dblp, and SIGMM news. On **2026-11-24** the
 call, author instructions, important dates, track calls, open-access notice and committee
 were **re-verified by direct fetch**, and the ACM MM 2027 year-site was read; the
-full trail — including everything still marked 待核实 — is in
+full trail — including what the official pages do not state — is in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
-**Cycle status (2026-11-24):** ACM MM 2026 (Rio de Janeiro, November 10–14, 2026) — the
+**Cycle status (2026-12-28):** ACM MM 2026 (Rio de Janeiro, November 10–14, 2026) — the
 latest published edition and this pack's rule anchor — has just met: abstract March 25,
 paper April 1, supplement April 8, rebuttal June 4, notification July 9 (July 7 on the CFP
 page), camera-ready August 6, 2026. **ACM MM 2027** is confirmed for **8–12 November 2027 at
 AsiaWorld-Expo, Hong Kong SAR, China** (2027.acmmm.org), with a call for Area Chairs and
 Reviewers out; its Call for Papers, deadlines and page rules were **not yet published** on
-2026-11-24, so plan with the 2026 rules as a labelled prior and reopen the 2027 site.
+2026-12-28, so plan with the 2026 rules as a labelled prior and reopen the 2027 site.
 
 ## What makes ACM MM unlike its siblings
 
@@ -53,7 +53,7 @@ Verified 2026-cycle mechanics that drive the advice in these skills:
   design because the artifact *is* the paper and cannot be anonymized.
 - **A dedicated track economy.** Beyond the main track: Brave New Ideas (vision papers),
   the Multimedia Grand Challenge, an Open Source Software Competition, a Reproducibility
-  track with ACM artifact badging, Interactive Art, Doctoral Symposium, and workshops —
+  track (its 2026 call page was a placeholder naming no badges), Interactive Art, Doctoral Symposium, and workshops —
   each with its own call and rules.
 - **OpenReview, private during review, public afterwards.** ACM MM 2026 runs on OpenReview
   with an optional anonymous rebuttal (no external links); submissions stay private during
@@ -63,7 +63,8 @@ Verified 2026-cycle mechanics that drive the advice in these skills:
 - **Publication is ACM Open Access — and may carry an APC.** From January 1, 2026 every ACM
   paper, ACM MM included, is Open Access in the **ACM Digital Library**: authors at ACM Open
   institutions pay nothing extra, others pay an APC (2026 transition rate $250 for ACM/SIG
-  members, $350 for non-members) unless waived. ACM MM 2026 was on-site only — papers not
+  members, $350 for non-members; the 2027 rate is quoted as $500 / $750 by the ACM conference
+  [EuroSys 2027](https://2027.eurosys.org/cfp.html)) unless waived. ACM MM 2026 was on-site only — papers not
   presented in person are removed from the proceedings. No standing editor-in-chief — the
   rotating analogue is the per-edition Program and General Chairs.
 
@@ -81,14 +82,14 @@ Verified 2026-cycle mechanics that drive the advice in these skills:
 | [`acmmm-artifact-evaluation`](skills/acmmm-artifact-evaluation/SKILL.md) | Build the anonymous review artifact and the public release, and decide between the Open Source Software Competition, the Dataset track, and main-track supplementary evidence. |
 | [`acmmm-submission`](skills/acmmm-submission/SKILL.md) | Final OpenReview audit: thematic area, sigconf page budget, anonymity vs. the named single-blind tracks, media/link sweep, dual-submission, desk-reject triage, and last-week sequencing. |
 | [`acmmm-review-process`](skills/acmmm-review-process/SKILL.md) | Model the ACM MM pipeline — thematic-area routing, reviewers and ACs, the anonymous rebuttal, meta-review, and the oral/poster and award decision tiers. |
-| [`acmmm-author-response`](skills/acmmm-author-response/SKILL.md) | Turn multiple reviews into one anonymous rebuttal that stays inside policy: fix factual errors first, add small confirmatory results, concede calibratedly, no new links. |
+| [`acmmm-author-response`](skills/acmmm-author-response/SKILL.md) | Turn multiple reviews into one anonymous rebuttal that stays inside policy: fix factual errors first, answer from submitted evidence, concede calibratedly, no new links. |
 | [`acmmm-camera-ready`](skills/acmmm-camera-ready/SKILL.md) | Deliver the ACM version of record: de-anonymization, ACM rights/CCS metadata, sigconf compliance, artifact release, registration, and Rio presentation prep. |
 
 ## Resources
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | The official ACM MM 2026 sources with access dates, the verified 2026-cycle facts, the access-method disclosure, and the explicit 待核实 list. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | The official ACM MM 2026 sources with access dates, the verified 2026-cycle facts, the access-method disclosure, and the list of points the official pages do not state. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces (site, OpenReview groups, ACM DL, dblp, SIGMM) plus the author-side verification passes to run each cycle. |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Five metadata-verified ACM MM papers across contribution types (Caffe, VLFeat, affective-image classification, adversarial and autoencoder cross-modal retrieval), plus a do-not-misattribute guard. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional cross-modal paper's first page rebuilt to lead with the multimedia contribution, before → after. |
@@ -145,7 +146,7 @@ ACM-MM-Skills/
   additional references-only pages; overlength papers desk-rejected; submission via
   OpenReview.
 - Tracks: Main (16 thematic areas), Dataset, Brave New Ideas, Multimedia Grand Challenge,
-  Open Source Software Competition, Reproducibility (ACM badging), Interactive Art,
+  Open Source Software Competition, Reproducibility (badges unconfirmed), Interactive Art,
   Doctoral Symposium, workshops, tutorials, panels, demos.
 - Review: double-blind main track; Reproducibility, Open Source Software, and Dataset
   tracks single-blind; optional anonymous rebuttal.
@@ -163,9 +164,9 @@ Three classes of statement are kept distinguishable throughout the pack:
 2. **Reported facts** — consistent secondary sources, labeled as such (none currently
    load-bearing: the August 6 camera-ready date and MM 2027's Hong Kong host were both
    confirmed on official pages on 2026-11-24).
-3. **Unverifiable-at-check-time items** — explicitly 待核实 and phrased as questions (e.g.,
-   the exact notification date given the July 7 vs. July 9 conflict, supplement format
-   rules, the post-2026 APC amount, per-track award structure, and the 2027 call).
+3. **Points the official pages do not state** — listed as such in the source map (e.g.,
+   supplement file formats, the per-track award structure, and the 2027 call). The 2026
+   notification date stays a recorded conflict (July 7 vs. July 9).
 
 If a skill states class-2/3 material as class 1, treat it as a bug and fix it against the
 live official pages.

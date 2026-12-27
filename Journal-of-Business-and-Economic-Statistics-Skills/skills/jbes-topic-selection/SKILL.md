@@ -43,7 +43,7 @@ A project with only one leg is off-fit: **pure theory without empirical motivati
 - An applied paper that re-uses standard methods with no methodological novelty
 - "We use deep learning" with no econometric problem genuinely solved by the adaptation
 - Targeting JBES for a pure asymptotic-theory result with no empirical motivation
-- Assuming JBES = a generic econometrics outlet; the empirics requirement is real
+- Assuming JBES = a generic econometrics outlet; the empirical-relevance requirement is real
 
 ## Worked vignette: three projects through the fit test
 

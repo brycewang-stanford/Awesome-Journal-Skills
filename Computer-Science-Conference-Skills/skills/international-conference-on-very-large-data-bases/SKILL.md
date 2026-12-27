@@ -71,11 +71,11 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Official guidelines: https://www.vldb.org/2027/submission-guidelines.html (facts below from the `vldb-skills` source map, verified 2026-11-24). Series page: https://www.vldb.org/
+- Official guidelines: https://www.vldb.org/2027/submission-guidelines.html (facts below from the `vldb-skills` source map, re-verified 2026-12-28). Series page: https://www.vldb.org/
 - **PVLDB Volume 20 / VLDB 2027** (Athens, August 23-27, 2027): papers go to PVLDB, not to the conference. Deadlines fall on the 1st of each month at 5:00 PM Pacific, with a mandatory abstract by the 25th of the month before; the last Volume 20 deadline is March 1, 2027. Volume 21 rules were not yet published.
 - **Review is single-blind:** names and affiliations must appear on the first page.
 - **Length, excluding references:** Regular Research and Experiment, Analysis & Benchmark 12 pages, Scalable Data Science 8, Vision 6; appendices and acknowledgements count. PVLDB template is mandatory.
-- **Outcomes:** accept, one-shot revision (up to 2.5 months), or reject with a 12-month resubmission embargo. Supplemental material is mandatory unless its absence is reasonably explained, with no exception for Experiment, Analysis & Benchmark papers; at most two submissions per author per month and twelve per volume.
+- **Outcomes:** accept, one-shot revision (up to 2.5 months), or reject with a 12-month resubmission embargo. Supplemental material is mandatory unless its absence is reasonably explained; Experiment, Analysis & Benchmark papers must link the full reproducibility package at first submission; at most two submissions per author per month and twelve per volume.
 - For the full workflow install `vldb-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
 - Confirm the portal: Microsoft CMT, one site per PVLDB volume.

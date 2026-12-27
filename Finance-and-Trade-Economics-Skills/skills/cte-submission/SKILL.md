@@ -18,7 +18,7 @@ description: Use when running the final pre-submission preflight for 《财贸�
 ### 格式
 
 - [ ] 稿件为 DOC 或 DOCX 格式
-- [ ] 章节编号使用 一、二、三（一级）→（一）、（二）（二级）→ 1、2、3（三级）
+- [ ] 章节编号依次用 一、→（一）→ 1．→（1）（官方体例以文章标题为一级，故"一、"为二级标题，居中）
 - [ ] 图表编号连续且与正文引用对应
 - [ ] 公式独立成行，居中，右侧带编号 (1) (2) ...
 - [ ] 参考文献按官网"下载中心"的格式规范排列（先中文后英文，编号"1．"）
@@ -106,7 +106,7 @@ description: Use when running the final pre-submission preflight for 《财贸�
 ## 附属资源
 
 - [`templates/manuscript_template.md`](templates/manuscript_template.md) — 标准稿件结构骨架（中英摘要、变量定义表、参考文献格式）
-- [`templates/checklist.md`](templates/checklist.md) — 投稿前 8 类自检清单（格式 / 作者信息 / 摘要 / 结构 / 内容 / 图表 / 文献 / 系统）
+- [`templates/checklist.md`](templates/checklist.md) — 投稿前 9 类自检清单（格式 / 作者信息 / 摘要 / 结构 / 内容 / 图表 / 文献 / 实证专项 / 系统）
 - [`../../resources/external_tools.md`](../../resources/external_tools.md) — 财经数据资源（CNKI / CSMAR / WIND / CEIC / 工业企业 / 海关 / 统计年鉴等）与统计软件包速查
 
 ## Automated preflight (run this first)

@@ -20,8 +20,8 @@
 > **Use principle (zero hallucination):** this file gives **design positioning only**. It does not
 > reproduce or invent IRFs, elasticities, or specific findings — read the original on ScienceDirect /
 > RePEc before citing any number. For JME-specific scope, the up-front submission fee, the "up or out"
-> first-revision rule, the 40-page cap, and house style (≤100-word abstract that may not begin with "This
-> paper" or "We"; author-date references with journal titles spelled in full), see
+> first-revision rule, the 40-page cap, and house style (abstract of at most 250 words, drafted here to 100 and
+> not opening with "This paper" or "We"; author-date references), see
 > [`../official-source-map.md`](../official-source-map.md).
 
 ---

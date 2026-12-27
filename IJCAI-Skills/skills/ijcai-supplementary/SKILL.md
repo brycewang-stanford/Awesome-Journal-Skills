@@ -41,8 +41,9 @@ artifact before assembling.
 A planning paper has a soundness theorem, a 40-domain coverage table, and a planner
 implementation. Decision: the theorem statement and a condensed coverage summary stay in the
 body; the proof and the full 40-domain table go to the Technical Appendix; the planner plus a
-deterministic instance generator and seeds go in the ZIP; nothing from a prior IJCAI rejection
-goes anywhere except the Resubmission File. This keeps the paper self-contained while giving a
+deterministic instance generator and seeds go in the ZIP; nothing from a prior rejection
+goes in the package, unless the form asks for a separate Resubmission File. This keeps the paper
+self-contained while giving a
 skeptical search/planning reviewer a re-runnable artifact.
 
 ## Reviewer pushback and the venue-specific fix

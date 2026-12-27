@@ -23,7 +23,8 @@ the current organization page rather than carrying a name forward.
 - **Evidence lock:** freeze the technique's scope, the subjects and benchmark versions, the
   baselines, and the artifact plan.
 - **Mandatory abstract (Jan 8, 2027):** HotCRP record with title, abstract, authors, conflicts,
-  research area; author list and title frozen from here.
+  research area. Settle the author list and title now: the camera-ready cannot change them from the
+  submitted version.
 - **Submission deadline (Jan 11, 2027):** 18-page anonymous `acmsmall` PDF with the Data
   Availability section uploaded, subjects pinned.
 - **Author response (Mar 22-25, 2027):** rebuttal anchored in submitted evidence.
@@ -34,7 +35,7 @@ the current organization page rather than carrying a name forward.
 - **Final decision (Jun 17, 2027):** terminal outcome for revised papers.
 - **Camera ready (Jul 22, 2027):** PACMSE package, rights and any APC step.
 - **Artifact evaluation:** package for the ACM badges and a DOI-issuing deposit (separate
-  track/dates; the 2027 AE call was not yet posted on 2026-11-24).
+  track/dates; the 2027 AE call was not yet posted on 2026-12-27).
 - **Symposium (Singapore, Sep 7-10, 2027):** registration and presentation.
 
 ## Backward plan from the paper deadline

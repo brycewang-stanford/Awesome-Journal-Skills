@@ -15,11 +15,11 @@ Call for Papers 与 Organizing Committee 页，`mobisys27.hotcrp.com` 截止时�
 Call for Papers（历史），以及 SIGMOBILE Test-of-Time 奖页面。最初 2026-07-09 的核验（MobiSys
 2026 Artifact Evaluation 与委员会页、ACM Digital Library 论文集、用于 exemplar 核验的 dblp
 `conf/mobisys` 流）因 `sigmobile.org` 与 `hotcrp.com` 当时返回 **HTTP 403**，是通过搜索引擎渲染
-读取的。完整链路（含仍标 待核实 的项）见
+读取的。完整链路（含本届需复查的项）见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
-**周期状态（2026-11-24）：** 当前一届是 **MobiSys 2027**（第 25 届，**2027 年 6 月 21–25 日，
-越南胡志明市**），投稿窗口 **开放中**：摘要注册 **2026-11-27**、论文提交 **2026-12-04**（均为
+**周期状态（2026-12-28）：** 当前一届是 **MobiSys 2027**（第 25 届，**2027 年 6 月 21–25 日，
+越南胡志明市**），投稿窗口 **已关闭**：摘要注册 **2026-11-27**、论文提交 **2026-12-04**（均为
 23:59 AoE）；早拒 2027-01-26；rebuttal 2027-02-08 至 02-12；最终决定 2027-03-06；camera-ready
 2027-04-14。MobiSys 2026（第 24 届，英国 Cambridge，2026 年 6 月 21–25 日）已举行，仅作历史保留。
 
@@ -70,7 +70,7 @@ Call for Papers（历史），以及 SIGMOBILE Test-of-Time 奖页面。最初 2
 | [`mobisys-topic-selection`](skills/mobisys-topic-selection/SKILL.md) | 判定贡献是否为 MobiSys 所奖励的移动/嵌入式*系统*，并把无线机制、传感网、分布式系统、ubicomp 或早期想法的错配分流到 MobiCom、SenSys、NSDI/OSDI、IMWUT 或 HotMobile。 |
 | [`mobisys-workflow`](skills/mobisys-workflow/SKILL.md) | 从 12 月单一截稿倒排，经两轮评审、rebuttal、通知、artifact evaluation、camera-ready 到 6 月现场，并预留设备实验的前置时间。 |
 | [`mobisys-writing-style`](skills/mobisys-writing-style/SKILL.md) | 在 12 页双栏内搭建 移动痛点 → 系统设计 → on-device 证据 的主线，用 latency/energy 分布替代最高级形容词。 |
-| [`mobisys-related-work`](skills/mobisys-related-work/SKILL.md) | 覆盖移动系统的文献车道 —— offload、on-device ML、移动 OS、感知、能耗 —— 用 dblp/ACM DL 核验会议来源以避开 MobiCom/SenSys/OSDI 陷阱，并做 blind-safe 自引。 |
+| [`mobisys-related-work`](skills/mobisys-related-work/SKILL.md) | 覆盖移动系统的文献车道 —— offload、on-device ML、移动 OS、感知、能耗 —— 用 dblp/ACM DL 核验会议来源以避开 MobiCom/SenSys/OSDI 陷阱，并在单盲评审下透明地自引。 |
 | [`mobisys-experiments`](skills/mobisys-experiments/SKILL.md) | 设计真实设备评估：energy 仪器、latency 与帧率尾部、memory 与 thermal 预算、调优过的系统 baseline，以及当贡献是服务时的部署/用户研究。 |
 | [`mobisys-reproducibility`](skills/mobisys-reproducibility/SKILL.md) | 记录设备、OS、SoC、模型版本与功耗仪器的溯源，使结果能在另一部手机上重现，并尽早判定哪些数据与固件可合法发布。 |
 | [`mobisys-supplementary`](skills/mobisys-supplementary/SKILL.md) | 在 12 页正文、references、可选 appendices、演示 video/媒体与 HotCRP 字段之间分配内容，在评审自由裁量下保持论文自足。 |
@@ -84,7 +84,7 @@ Call for Papers（历史），以及 SIGMOBILE Test-of-Time 奖页面。最初 2
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 带 URL 与访问日期的官方来源、已核验事实清单、访问方式说明（sigmobile.org / hotcrp.com 直接抓取均 403）与显式 待核实 登记。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 带 URL 与访问日期的官方来源、已核验事实清单、访问方式说明（2026 年 7 月 sigmobile.org / hotcrp.com 直接抓取均 403，自 2026-11-24 起可直接读取）与复查清单。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 在线官方入口（站点、HotCRP、ACM DL、dblp、SIGMOBILE）及每周期应跑的作者侧核验流程。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 五篇元数据核验过的 MobiSys 论文（2009–2017），覆盖 offload/能耗、手机端感知、感知 offload、on-device DNN 服务、移动 GPU 推理，各附 self-check，另有 do-not-misattribute 防线。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 一篇虚构 on-device 推理论文的首页改写，示范如何以移动系统贡献与 on-device 证据开篇，before → after。 |
@@ -117,7 +117,7 @@ claude plugin install mobisys-skills
 - 格式：**12 页单倍行距双栏、含图表**；references 与 appendices 不计入上限；
   `mobisys27.hotcrp.com` 上 **单盲**。
 - Artifact evaluation：录用后可选；最新已发布的征集（MobiSys 2026）提供三枚独立 **ACM 徽章**
-  （Available、Functional、Results Reproduced），单盲、脚本优先；2027 征集 待核实。论文集以开放获取
+  （Available、Functional、Results Reproduced），单盲、脚本优先；2027 页面仅写 "will be announced"（2026-12-28 读取）。论文集以开放获取
   形式见 **ACM Digital Library**。
 - 历史：**MobiSys 2026**（第 24 届）于 2026 年 6 月 21–25 日在英国 Cambridge 举行（General Chairs
   Fahim Kawsar、Cecilia Mascolo；论文截稿 2025-12-05）。
@@ -130,7 +130,8 @@ claude plugin install mobisys-skills
    截稿、12 页双栏预算、单盲评审、500 词 rebuttal）。
 2. **报告性事实** —— 仅由一致的二手渲染承载并如实标注（如经 SIGMOBILE 奖页面与作者机构确认的
    Test-of-Time 与 Best-Paper 选择）。
-3. **待核实项** —— 显式标注并以问题形式表述（如 2027 artifact 征集、pitch video 要求、注册费）。
+3. **尚未发布的项** —— 列入 source map 的复查清单（如 2027 artifact 征集、pitch video 要求、注册费）。
+   官方来源无法确认的项标为 待核实。
 
 在任何 skill 中把第 2 或第 3 类当作第 1 类陈述都属 bug；请对照在线页面修正。
 

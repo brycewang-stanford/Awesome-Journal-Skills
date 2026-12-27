@@ -31,7 +31,7 @@ skills live in `../skills/`.
    standards tell you when an apparent consensus is real
    (`../skills/revedres-tables-figures/SKILL.md`).
 3. **Before submission** — walk `official-source-map.md` for APA 7, the 150-word
-   abstract, masking, the Word file set, and PRISMA/MARS attachments.
+   abstract, masking, the Word file set, and PRISMA/MARS reporting checks.
 
 > The empirical-methods hub is venue-neutral and is used here only to **appraise** the
 > studies a review covers — this pack ships **no runnable code**, because an RER review

@@ -32,9 +32,9 @@ Register rules:
 
 ## House-style format
 
-- **References: Chicago author-date** (e.g., "(Becker 1968)", "Black and Scholes (1973)"), with an alphabetized reference list — *not* numbered citations. This is a hard University of Chicago Press house convention and a frequent reason a JPE referee flags a mis-templated submission.
+- **References: Chicago author-date** (e.g., "(Becker 1968)", "Black and Scholes (1973)"), with an alphabetized reference list — *not* numbered citations. This is the style of JPE's published articles; the Instructions for Authors text read for this pack states no reference format.
 - Theory and empirics are integrated within the paper; proofs and heavy robustness go to appendices / online appendix.
-- American spelling; consistent decimal and unit conventions; double-spaced manuscript; equations numbered and referenced as "equation (3)."
+- American spelling; consistent decimal and unit conventions; double-spaced manuscript as a safe default (JPE's instructions state no spacing rule); equations numbered and referenced as "equation (3)."
 - Follow the *Chicago Manual of Style* conventions the University of Chicago Press uses. Verify the current author guidelines (including any abstract/length limits) on the journal's official page before submission, as formatting details are updated periodically.
 
 ## Checklist

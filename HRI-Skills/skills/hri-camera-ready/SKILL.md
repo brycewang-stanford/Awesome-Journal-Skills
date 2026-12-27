@@ -38,7 +38,8 @@ figures, excl. references):
 - Make each promised change — the reframed claim, the added analysis or effect size, the foregrounded
   Wizard-of-Oz disclosure, the added citation, the clarified figure.
 - If the edition assigned a **shepherd / conditional acceptance**, make the required changes and get
-  the shepherd's sign-off before submitting (**待核实** whether the cycle uses this).
+  the sign-off before submitting. [HRI 2025](https://humanrobotinteraction.org/2025/full-papers/) used conditional
+  accepts; the HRI 2027 pages do not mention them (read 2026-12-27).
 - Do not quietly add new claims the reviewers never saw; camera-ready is for fulfilling promises and
   polishing, not re-scoping.
 
@@ -48,8 +49,8 @@ HRI's dual publication means both publishers' metadata must be right:
 
 - **Rights / eRights form** — complete the ACM rights process; the resulting **rights block, DOI, and
   conference citation** must appear on the first page exactly as issued. Because papers also go to
-  IEEE Xplore, follow any IEEE copyright/PDF-eXpress step the author kit specifies (**待核实** per
-  cycle whether a separate IEEE step applies).
+  IEEE Xplore, follow any IEEE copyright/PDF-eXpress step the author kit specifies (no HRI 2027 page
+  read on 2026-12-27 mentions a separate IEEE step).
 - **Open-access charge** — ACM is fully open access. Outside ACM Open institutions the 2027 charge is
   $500 for ACM/SIG members and $750 for non-members; SIGCHI has a hardship waiver.
 - **CCS concepts** — add the ACM Computing Classification System concepts for your paper.

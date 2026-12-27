@@ -67,14 +67,14 @@ PNAS is selective but **more accepting than Science or Nature**: it values solid
 ## How PNAS differs from Science and Nature
 
 - **More accepting**: PNAS publishes solid, important, broadly significant work across Biological/Physical/Social Sciences — a sound realistic target when a paper is strong but not the single splashiest result Science/Nature chase. `pnas-fit` makes the step-down call.
-- **Submission tracks**: PNAS uniquely offers **Direct Submission** (standard, editor-assigned, peer reviewed) and **Contributed Submission** (an NAS member communicates their own paper and arranges reviewers, limited to a few per member per year). The older Prearranged Editor option and the discontinued "Communicated" track are covered in `pnas-track`. No Science/Nature equivalent.
+- **Submission tracks**: PNAS uniquely offers **Direct Submission** (standard, editor-assigned, peer reviewed) and **Contributed Submission** (an NAS member submits their own paper and names reviewers who have agreed, limited to two per member per year). The older Prearranged Editor option and the discontinued "Communicated" track are covered in `pnas-track`. No Science/Nature equivalent.
 - **Significance Statement**: PNAS requires a separate **≤120-word Significance Statement** written for a broad scientific reader — not Science's one-sentence summary, not Nature's summary paragraph. See `pnas-significance`.
-- **Abstract**: PNAS abstracts run to **~250 words** — do **not** copy Science's ≤125-word abstract or one-sentence summary.
+- **Abstract**: PNAS abstracts run to at most **250 words** — do **not** copy Science's ≤125-word abstract or one-sentence summary.
 - **Methods**: PNAS keeps a **Materials and Methods** section in the main text (unlike Science Reports / Cell, which push methods elsewhere).
 
 ## Manuscript-stage routing snapshot
 
-Copy this manifest into your working notes and update the status as each pnas-* skill clears. It mirrors the default order above and the PNAS-specific facts this router tracks — the three submission tracks, the ≤120-word Significance Statement, the ~250-word abstract, and the general-scientific-readership bar. Nothing here is a live editorial rule; confirm current caps in the author guidelines.
+Copy this manifest into your working notes and update the status as each pnas-* skill clears. It mirrors the default order above and the PNAS-specific facts this router tracks — the two submission tracks, the ≤120-word Significance Statement, the ≤250-word abstract, and the general-scientific-readership bar. Nothing here is a live editorial rule; confirm current caps in the author guidelines.
 
 ```yaml
 pnas_manuscript_snapshot:
@@ -83,7 +83,7 @@ pnas_manuscript_snapshot:
   significance_bar: high-quality + broadly significant (not only the flashiest)
 
   submission_track:
-    choice: undecided                   # Direct | Contributed | Prearranged Editor
+    choice: undecided                   # Direct | Contributed
     direct:      { editor_assigned: true,  suggested_reviewers_ready: false }
     contributed: { nas_member: false, within_annual_quota: null, reviewers_secured: 0 }
     decide_by: early                    # track shapes handling + reviewer choice
@@ -103,7 +103,7 @@ pnas_manuscript_snapshot:
       status: not_started
     - skill: pnas-significance  # step 7: Significance Statement (<=120 words, editor-facing)
       status: not_started
-    - skill: pnas-abstract      # step 8: self-contained abstract (~250 words)
+    - skill: pnas-abstract      # step 8: self-contained abstract (<=250 words)
       status: not_started
     - skill: pnas-citation      # step 9: PNAS numbered reference style
       status: not_started
@@ -114,7 +114,7 @@ pnas_manuscript_snapshot:
 
   key_artifacts:
     significance_statement: { required: true,  max_words: 120, distinct_from_abstract: null }
-    abstract:               { required: true,  approx_words: 250, single_paragraph: true }
+    abstract:               { required: true,  max_words: 250, single_paragraph: true }
     materials_and_methods:  { location: main-text }
 
   verdict: NO-GO                        # flips to GO only when pnas-submission clears

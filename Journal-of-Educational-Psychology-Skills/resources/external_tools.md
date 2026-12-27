@@ -3,9 +3,9 @@
 Software, repositories, and packages useful when preparing a *Journal of Educational Psychology* (JEP, APA)
 submission. JEP is an **empirical educational-psychology** journal whose evidence comes from classroom/
 school experiments, randomized field trials, quasi-experiments, longitudinal studies, and **multilevel/SEM/
-growth** models of students nested in classes and schools. It enforces **APA 7th** style, **masked
-review**, **JARS** reporting, and a **Transparency and Openness** subsection (data + materials + analysis
-code with persistent identifiers). Tools below support those norms. Verify any journal-specific policy in
+growth** models of students nested in classes and schools. It requires **APA 7th** style, **masked
+review**, and a **Transparency and Openness** subsection (data + materials + analysis code with persistent
+identifiers), and encourages **JARS** reporting. Tools below support those norms. Verify any journal-specific policy in
 [`official-source-map.md`](official-source-map.md).
 
 ## 1. Power & sample-size justification (for NESTED designs)
@@ -44,11 +44,11 @@ code with persistent identifiers). Tools below support those norms. Verify any j
 ## 4. Open data, materials & persistent identifiers
 | Repository | Use |
 |------------|-----|
-| **OSF** (osf.io) | Data, materials, analysis code, codebooks; component DOIs; anonymized view for masked review |
 | **ICPSR** (incl. its education data archives) | Archived, often access-controlled education datasets with DOIs |
-| **Harvard Dataverse** | Datasets with DOIs |
-| **Zenodo / figshare** | General-purpose data/material archiving with DOIs |
+| **Harvard Dataverse** | Datasets with DOIs; Dataverse's [Anonymous Preview URL](https://guides.dataverse.org/en/latest/user/dataset-management.html) withholds author names for masked review where the installation enables it |
+| **Zenodo / figshare** | General-purpose data/material archiving with DOIs; a figshare [private link](https://info.figshare.com/user-guide/how-to-use-private-links/) shows metadata without author names (anonymize the files yourself) |
 | **GitHub + Zenodo release** | Versioned analysis code with a citable DOI |
+| **OSF projects** (existing only) | No new OSF projects since 2026-11-16; existing ones become read-only after 2027-02-19 (https://www.cos.io/osf-changes, read 2026-12-28). Create any anonymized view-only link before that date; existing links keep working |
 
 > JEP requires a **Transparency and Openness** subsection saying whether data/materials/code are in a trusted
 > repository (which assigns a **persistent identifier or DOI**) or not available; for protected student data (FERPA/IRB/district), share de-identified/synthetic
@@ -56,7 +56,7 @@ code with persistent identifiers). Tools below support those norms. Verify any j
 
 ## 5. Reporting standards (JEP encourages authors to consult JARS)
 - **APA JARS** — quantitative, qualitative, and mixed-methods reporting standards
-- **JARS-REC** — reporting on race, ethnicity, and culture
+- **JARS-REC** — reporting on race, ethnicity, and culture (not named in JEP's guidelines; 需复核)
 - Meta-analysis reporting standards (for the occasional synthesis)
 - Computational reproducibility check before deposit (fresh-session run of the master script)
 

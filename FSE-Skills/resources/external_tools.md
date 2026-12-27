@@ -31,8 +31,8 @@ Encryption, a cryptography conference).
 
 ## Author-side checks
 
-- HotCRP profile, conflicts, coauthor emails, topic tags, and the mandatory paper-registration
-  step that precedes the full-paper deadline.
+- HotCRP profile, conflicts, coauthor emails, topic tags, and any paper-registration step
+  before the full-paper deadline (FSE 2026 had one; the FSE 2027 dates page lists none).
 - ACM Primary Article Template compliance (`acmsmall,screen,review,anonymous`), the current page
   budget (FSE 2027: 18+4; major revision 20+4), and PDF export in the single-column review format.
 - The APC route: ACM Open institution or an APC/waiver (FSE 2027 call: USD500 members / USD750

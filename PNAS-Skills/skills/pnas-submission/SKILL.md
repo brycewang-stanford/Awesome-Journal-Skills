@@ -16,27 +16,28 @@ description: Use as the final preflight before submitting to PNAS — a complete
 ### Significance & venue
 - [ ] Clears the broad-significance / high-quality bar (`pnas-fit` rung ≥ 2–3, cross-division reader passes).
 - [ ] PNAS is the right venue (not better at a field journal or Science/Nature).
+- [ ] You entered the submission system from `www.pnas.org`; the Hijacked Journal Checker lists `www.pnas.co.uk/index.php/pnas` as a hijacked version of PNAS (read 2026-12-28).
 - [ ] Title is declarative, specific, parseable by a non-specialist.
 
 ### Submission track
 - [ ] Track chosen: ☐ Direct ☐ Contributed (NAS member) (`pnas-track`).
-- [ ] If Contributed: member within annual quota; ≥2 independent reviewers secured; reviews + author responses ready to submit.
-- [ ] If Direct: suggested editors/reviewers prepared for the cover letter.
+- [ ] If Contributed: member within annual quota (two per year); ≥2 independent experts have agreed to review and are named in the submission.
+- [ ] If Direct: at least three suggested Editorial Board members, NAS members and qualified reviewers each (required at initial submission).
 
 ### Significance Statement & abstract
-- [ ] Significance Statement ≤ 120 words, for a non-specialist, distinct from the abstract.
-- [ ] Abstract ≤ ~250 words, single paragraph, no subheadings/citations, ≥1 quantified result.
+- [ ] Significance Statement 50–120 words, no references, for a non-specialist, distinct from the abstract.
+- [ ] Abstract ≤ 250 words, single paragraph, no subheadings, ideally no citations (the template allows up to three, written out in full), ≥1 quantified result.
 
 ### Structure, classification & length
-- [ ] PNAS order: Title / authors / Significance / Abstract / Intro / Results / Discussion / **Materials and Methods (in-text)** / refs.
-- [ ] Classification chosen: major division (Biological / Physical / Social Sciences) + minor subject area.
-- [ ] Keywords provided (≤ ~5).
-- [ ] Package within length/page budget; extended material in SI Appendix.
+- [ ] PNAS order: Title page / Abstract / Significance / Intro / Results / Discussion / **Materials and Methods (in-text)** / refs.
+- [ ] Classification chosen: major division (Biological / Physical / Social Sciences) + minor subject area (a dual classification spans two major divisions; within one it is exceptional and needs Editorial Board approval).
+- [ ] Keywords provided (three to five).
+- [ ] Package within 12 pages (6 preferred); Brief Reports 3 pages; extended material in SI Appendix.
 
 ### Figures & display items
-- [ ] Within page/item allowance; sized to 9 / 11.4 / 18 cm; fonts ≥ ~6–8 pt.
+- [ ] Counted in the page length; sized to about 9 / 11 / 18 cm wide; lettering 6–12 pt.
 - [ ] Data shown (points + n); error bars defined; scale bars present.
-- [ ] Colorblind-safe; RGB/CMYK handled; uncropped key blots + source data retained.
+- [ ] Colorblind-safe; RGB color mode; uncropped key blots + source data retained.
 
 ### Statistics & reproducibility
 - [ ] Each claim: effect size + CI + n + test + assumptions.
@@ -46,19 +47,20 @@ description: Use as the final preflight before submitting to PNAS — a complete
 
 ### Data, materials, ethics
 - [ ] Data deposited with accession numbers/DOIs (no "on request" for primary data).
-- [ ] Data Availability Statement drafted and compliant.
+- [ ] Data Availability Statement drafted and compliant; restrictions noted at submission.
+- [ ] AI use disclosed in Materials and Methods with tool and version; no AI-generated images.
 - [ ] Materials/reagent sharing plan; ethics approvals (IRB/IACUC/permits) as needed.
 
 ### References
 - [ ] PNAS numbered style, ordered by appearance, single numbered list.
-- [ ] Full author lists; journal abbreviations; all in-text numbers resolve.
+- [ ] More than five authors → first author + *et al.*; journal abbreviations; all in-text numbers resolve.
 
 ### Required files & metadata
 - [ ] Main text (title, Significance Statement, abstract, body, Materials and Methods, refs).
 - [ ] Figures at required resolution + figure legends; tables.
 - [ ] SI Appendix (extended methods, supporting figs/tables, supplementary text); Datasets if any.
 - [ ] Cover letter (significance + track + suggested editor/reviewers if Direct).
-- [ ] Author list, affiliations, ORCIDs, corresponding author.
+- [ ] Author list, affiliations, corresponding author with ORCID (required at submission; link it to the PNAS profile, not in the manuscript file).
 - [ ] Author contributions, competing interests, funding statements.
 - [ ] Classification + keywords entered in the submission system.
 
@@ -76,11 +78,11 @@ description: Use as the final preflight before submitting to PNAS — a complete
 
 ## Track-specific preflight, side by side
 
-The three PNAS tracks fail preflight for different reasons — check the one you chose:
+The two PNAS tracks fail preflight for different reasons — check the one you chose:
 
 - **Direct Submission:** the editor is assigned by PNAS, so the cover letter must argue broad significance and name suggested editors/reviewers. Blocker: no suggested editor in a field where the paper is cross-divisional.
-- **Contributed:** an NAS member communicates their own paper, secures ≥2 independent reviewers, and submits their reviews plus author responses. Blockers: member over the annual quota; reviewers not demonstrably independent; review file missing.
-- **Prearranged Editor:** an NAS member is lined up to handle a Direct submission before upload. Blocker: the editor arrangement is claimed but not confirmed in the cover letter.
+- **Contributed:** an NAS member submits their own paper and names ≥2 independent experts who have agreed to review it; PNAS runs the review and publishes the reviewers' names. Blockers: member over the annual quota; reviewers not demonstrably independent; reviewers have not agreed yet.
+- **Prearranged Editor:** not listed on the current PNAS submission page or policies (checked 2026-12-27). Blocker: a cover letter that still relies on it.
 
 ## Cover-letter significance paragraph: before / after
 
@@ -126,7 +128,7 @@ it lists as *not checked* still needs the manual items below.
 
 ## Anti-patterns
 
-- **Do not** upload before accession numbers/DOIs exist.
+- **Do not** upload without data sharing plans; get accession numbers/DOIs early, since the deposit must be public by publication.
 - **Do not** submit without the Significance Statement and Classification.
 - **Do not** let the Significance Statement duplicate the abstract.
 - **Do not** rely on memory; run the checklist top to bottom.

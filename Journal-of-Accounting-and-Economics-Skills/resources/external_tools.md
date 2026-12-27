@@ -62,7 +62,7 @@ policies before using any resource.
 | LaTeX + elsarticle.cls + BibTeX | Elsevier's recommended LaTeX class for JAE; author-date (Harvard) style |
 | Zotero / EndNote / Mendeley | Configure to Elsevier author-date (Harvard); reconcile against the current Guide for Authors |
 | Overleaf | Convenient for elsarticle + BibTeX collaboration |
-| Grammarly | Language polish (American spelling per JAE keywords) |
+| Grammarly | Language polish (English keywords per the JAE Guide) |
 
 JAE uses Elsevier author-date (Harvard) referencing (alphabetical then chronological, a/b/c suffixes for
 same-author/same-year). Configure your reference manager accordingly and reconcile against the current
@@ -70,8 +70,8 @@ Guide for Authors.
 
 ## 4. Submission & Process
 
-- **Submission portal**: Elsevier **Editorial Manager (EM)** at www.editorialmanager.com/jacec/; the source map's last confirmed fee is **USD 650** for new manuscripts with no fee for resubmissions (the 2027 JAE Conference call lists USD 750), paid via Elsevier's Submission Start portal (submissionstart.elsevier.com) — verify the current amount on the live Guide for Authors.
-- **Required at submission**: anonymized manuscript (double-anonymized review) plus a separate title page with author details; **Highlights** (2-5 bullets, ≤125 chars each); up to **6 keywords**; up to **6 JEL codes**.
+- **Submission portal**: Elsevier **Editorial Manager (EM)** at www.editorialmanager.com/jacec/; the fee is **USD 750** for new manuscripts with no fee for resubmissions (read 2026-12-27), paid via Elsevier's Submission Start portal (submissionstart.elsevier.com) — verify the current amount on the live Guide for Authors.
+- **Required at submission**: anonymized manuscript (double-anonymized review) plus a separate title page with author details; **Highlights** (3-5 bullets, ≤85 chars each); **1-7 keywords**; abstract ≤250 words; up to **6 JEL codes** (2024 archived Guide; current wording 待核实); a generative-AI declaration if AI was used.
 - **ORCID**: keep an ORCID linked to your EM account.
 - **Originality**: Elsevier screens with Crossref Similarity Check (iThenticate); no simultaneous submission.
 

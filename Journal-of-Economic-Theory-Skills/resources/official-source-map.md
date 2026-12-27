@@ -34,20 +34,23 @@ Archive.
   (https://web.archive.org/web/20260501031540/https://www.sciencedirect.com/journal/journal-of-economic-theory), so the Lead Editor listing ended between those dates. An
   undated search rendering read on 2026-12-27 lists Battigalli, Zenou, Alireza Tahbaz-Salehi and Luciano
   Pomatto instead. Battigalli and Zenou appear in both; treat every other name as **UNVERIFIED** and check
-  the live masthead. Marco Ottaviani and Juuso Välimäki, listed by this pack before, appear in neither.
+  the live masthead. A second search on 2026-12-28 gave the same undated list, and the archive captures of the
+  home (2026-12-16) and board page (2026-09-08) are refusal pages, so this stays open. Marco Ottaviani and Juuso Välimäki, listed by this pack before, appear in neither.
 - **Review:** single anonymized; editors assess suitability, then typically at least **two reviewers**;
   editors decide. (Guide)
 - **Abstract:** at most **250 words**; avoid references, and any reference cited in the abstract must be
   given in full. (Guide)
 - **Keywords:** **1 to 7**, in English. (Guide; the February 2024 Guide allowed at most 6)
-- **JEL:** the February 2024 Guide asks for up to 6 standard JEL codes; the current section was not readable.
+- **JEL:** the February 2024 Guide asks for up to 6 standard JEL codes; the current section was not readable
+  on 2026-12-27 or 2026-12-28.
 - **Highlights:** encouraged; separate editable file, 3 to 5 bullets, at most 85 characters each. (Guide)
 - **Author contributions:** corresponding authors are **required to acknowledge co-author contributions using
   CRediT roles**. (Guide; also in the February 2024 text)
 - **Research data:** Elsevier **Option C**: deposit research data in a relevant repository and cite and link
   it, or state why it cannot be shared. (Guide)
 - **References:** any consistent style at submission; the journal's **author-year** style is applied at
-  proof stage. (Guide)
+  proof stage. (Guide) Unpublished results and personal communications are "not recommended in the reference
+  list, but may be mentioned in the text". (February 2024 Guide)
 - **Files:** editable Word or LaTeX source; a PDF is not an acceptable source file. (Guide)
 - **Generative AI:** a statement in a new section before the reference list when the paper is first
   submitted; basic grammar, spelling and reference tools are exempt. (Guide)

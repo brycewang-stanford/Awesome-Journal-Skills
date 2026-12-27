@@ -38,7 +38,7 @@ track runs — are decided per edition. `humanrobotinteraction.org` answers a di
   an HRI *conference* placement (not THRI/JHRI/IJSR/CHI) before citing it as an exemplar.
 - The PCS submission site's per-track deadline fields — the machine-readable cutoff the CFP
   paraphrases.
-- Conference social announcements (X/Mastodon @hri) for the short-track deadlines the main pages
+- Conference social announcements (X @HRI_Conference, Bluesky, LinkedIn) for the short-track deadlines the main pages
   sometimes surface late.
 
 ## Author-side checks
@@ -60,7 +60,7 @@ track runs — are decided per edition. `humanrobotinteraction.org` answers a di
 
 ## Do not infer
 
-- Do not infer HRI 2028 dates or rules from HRI 2027; its call is not published (**待核实**).
+- Do not infer HRI 2028 dates or rules from HRI 2027; its call is not published (checked 2026-12-27).
 - Do not assume the abstract/paper two-step, the track list and names, the rebuttal length/format,
   or a formal artifact-badge track carry over between editions.
 - Do not treat reported acceptance counts or per-track best-paper winners as primary — verify

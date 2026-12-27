@@ -1,12 +1,12 @@
 ---
 name: jpam-data-analysis
-description: Use when running and reporting the estimation for a Journal of Policy Analysis and Management (JPAM) manuscript — program-evaluation estimates plus the cost-benefit and distributional analysis JPAM expects, with robustness, heterogeneity, and honest uncertainty. Guides analysis norms; it does not replace the identification design.
+description: Use when running and reporting the estimation for a Journal of Policy Analysis and Management (JPAM) manuscript — program-evaluation estimates plus cost-benefit and distributional analysis where it matters to the decision, with robustness, heterogeneity, and honest uncertainty. Guides analysis norms; it does not replace the identification design.
 ---
 
 # Data Analysis: Estimation, Cost-Benefit & Distribution (jpam-data-analysis)
 
-JPAM analysis has two layers most field-journal papers skip: beyond the **causal estimate**, reviewers
-expect attention to **cost-benefit** and **distributional** consequences — *who gains, who pays, and is
+A strong JPAM analysis has two layers most field-journal papers skip: beyond the **causal estimate**, it
+addresses **cost-benefit** and **distributional** consequences (the author guidelines do not require either) — *who gains, who pays, and is
 it worth it?* The estimate answers "does the policy work"; the cost-benefit and distributional work
 answers "should we do it, and for whom." Both must be reported honestly, with uncertainty carried
 through.

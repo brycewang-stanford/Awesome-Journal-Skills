@@ -64,7 +64,7 @@ anchors in this section were not re-read on 2026-12-27.
 |---|---|---|---|
 | `acta-materialia` | https://www.sciencedirect.com/journal/acta-materialia/publish/guide-for-authors | search | Rules not in the rendering come from a copy of 2023-12-20. Highlights rule not verified. |
 | `additive-manufacturing` | https://www.sciencedirect.com/journal/additive-manufacturing/publish/guide-for-authors | search | Second source: copy of 2024-01-09. **No traditional review papers considered since 2026-01-01.** |
-| `aiche-journal` | https://aiche.onlinelibrary.wiley.com/hub/journal/15475905/homepage/forauthors.html | archive | Old copy, of 2023-05-21; overview page from a copy of 2025-08-05. A search rendering agrees on the abstract and review-length limits only. Review mode not stated. |
+| `aiche-journal` | https://aiche.onlinelibrary.wiley.com/hub/journal/15475905/homepage/forauthors.html | archive | Old copy, of 2023-05-21; overview page from a copy of 2025-08-05. A search rendering agrees on the abstract and review-length limits only. Review mode not stated there; single-anonymized per https://authors.wiley.com/asset/ACT.xlsx, read 2026-12-28. |
 | `applied-energy` | https://www.sciencedirect.com/journal/applied-energy/publish/guide-for-authors | search | Second source: copy of 2024-02-20. No overall word limit found. |
 | `automatica` | https://www.sciencedirect.com/journal/automatica/publish/guide-for-authors | search | Second source: copy of 2024-03-23. That copy names PaperCept for submission; the current system is not confirmed. |
 | `biomaterials` | https://www.sciencedirect.com/journal/biomaterials/publish/guide-for-authors | search | Second source: copy of 2024-03-28. No word limit found. |

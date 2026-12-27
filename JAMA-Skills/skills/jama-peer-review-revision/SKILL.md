@@ -9,13 +9,13 @@ description: Use when responding to JAMA editor and reviewer comments after a re
 
 - A decision letter arrives: major/minor revision (or a reject-with-encouragement)
 - Reviewer or editor comments need a structured, point-by-point reply
-- The statistical reviewer has raised analysis questions
+- A reviewer or editor has raised statistical questions
 - You must revise the manuscript before writing the response — not after
 
 ## How JAMA review works (durable shape)
 
 - Editorial screening first; manuscripts that pass go to **external peer review**.
-- JAMA applies **dedicated statistical review** to manuscripts under serious consideration — expect detailed methods/analysis queries.
+- Expect detailed methods/analysis queries. The Instructions for Authors do not describe a separate statistical review at JAMA (read 2026-12-28).
 - Decisions typically come with one or more revision rounds; address every point.
 
 ## Response-letter structure

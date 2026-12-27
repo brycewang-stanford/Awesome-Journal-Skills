@@ -13,7 +13,7 @@ paper actually moves, not a survey — and do it **double-blind**, without outin
 
 - Drafting or tightening the framing/literature section
 - A reviewer said the contribution is "unclear," "incremental," or "ignores X"
-- The literature review is eating too many of your 35 (or 10) pages
+- The literature review is eating too many of your 35 (or 14) pages
 - Neutralizing self-citations for double-blind review
 
 ## How to position for JOP

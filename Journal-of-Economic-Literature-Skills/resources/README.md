@@ -16,7 +16,7 @@ covers** (you are the field's referee-of-record), and the survey-craft skills li
 | [`exemplars/library.md`](exemplars/library.md) | Benchmark against **real, web-verified JEL survey articles** (confirmed `10.1257/jel…` DOI stem) organized by topic. Design positioning only — no fabricated findings; includes a sibling-confusion guard vs. *JEP* and *AER*. |
 | [reviewer-objection-checklist](shared/empirical-methods/reviewer-objection-checklist.md) | The objections referees raise of an empirical design, by identification strategy (DiD / IV / RDD / DML / matching / mechanism). **Use here to appraise the credibility of the primary studies your survey weighs** — the survey does not run these designs, but it must judge them fairly. |
 | [reporting-standards](shared/empirical-methods/reporting-standards.md) | Modern inference + reporting stakes (SE clustering, weak-IV diagnostics, multiple testing, DiD/RDD reporting, reproducibility). **Use as the yardstick when grading how good each surveyed study actually is.** |
-| [`official-source-map.md`](official-source-map.md) | Venue-specific facts (proposal route, disclosure, JEL codes, AEA data/code policy, volatile fee/editor) with sourcing discipline. |
+| [`official-source-map.md`](official-source-map.md) | Venue-specific facts (proposal route, disclosure, style-guide limits, AEA data/code policy, volatile fee/editor) with sourcing discipline. |
 | [`external_tools.md`](external_tools.md) | Literature-discovery databases, reference/synthesis tooling, the JEL classification system, and meta-analysis packages relevant to a survey. |
 
 ## How to use
@@ -28,7 +28,7 @@ covers** (you are the field's referee-of-record), and the survey-craft skills li
 2. **When building exhibits** — only pool *commensurable* estimates; the reporting
    standards tell you when an apparent consensus is real (`../skills/jel-tables-figures/SKILL.md`).
 3. **Before submission** — walk `official-source-map.md` for the proposal route,
-   disclosure requirement, and JEL-code rules.
+   disclosure requirement, abstract and table limits, and what JEL does not state (JEL codes, keywords).
 
 > The empirical-methods hub is venue-neutral and is used here only to **appraise** the
 > studies a survey covers — this pack ships **no runnable code**, because a JEL survey

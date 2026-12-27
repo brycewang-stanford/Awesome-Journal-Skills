@@ -15,8 +15,8 @@ Agent skill stack for manuscripts targeted at **Public Administration Review (PA
 journal of the American Society for Public Administration (ASPA)**, published by **Wiley**, and the
 field's premier venue for **bureaucracy & governance, public-sector performance & management, public
 personnel/HR, public finance & budgeting, collaborative governance, public service motivation, and
-policy implementation**. PAR's defining feature is that it **bridges research and practice**: every
-article is expected to speak to practitioners as well as scholars, via **Evidence for Practice**.
+policy implementation**. PAR's defining feature is that it **bridges research and practice**: its
+research articles are expected to speak to practitioners as well as scholars, via **Evidence for Practice**.
 
 This repository is opinionated. It is **not** a generic social-science writing toolbox and it is
 **not** a public-policy pack repurposed for administration. It is a **PAR-specific** stack: a question
@@ -140,7 +140,7 @@ the end.
 ### Resources
 
 - [`resources/external_tools.md`](resources/external_tools.md) — PA data sources (FedScope / FEVS / Census of Governments / WGI / QoG) + R / Stata / Python and qualitative/CAQDAS tooling
-- [`resources/official-source-map.md`](resources/official-source-map.md) — official Wiley / ASPA URLs behind every fact, with 待核实 markers on unverified items
+- [`resources/official-source-map.md`](resources/official-source-map.md) — official Wiley / ASPA URLs behind every fact, with a list of items not verified
 - [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) — a before→after PAR-style introduction (fictional)
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) — real, web-verified PAR papers by subfield × method
 - [`resources/code/`](resources/code/) — vendored Stata + Python causal-inference skeleton

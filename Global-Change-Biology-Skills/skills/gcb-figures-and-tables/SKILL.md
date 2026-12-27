@@ -1,6 +1,6 @@
 ---
 name: gcb-figures-and-tables
-description: Use when building figures, tables, and the mandatory graphical abstract for a Global Change Biology (GCB) manuscript. GCB rewards mechanism-first, self-contained, accessible exhibits and requires a graphical abstract depicting the driver-to-response link. Guides exhibit design; it does not invent data.
+description: Use when building figures, tables, and the graphical abstract (required with revised and accepted files) for a Global Change Biology (GCB) manuscript. Favors mechanism-first, self-contained, accessible exhibits and a graphical abstract depicting the driver-to-response link. Guides exhibit design; it does not invent data.
 ---
 
 # Figures & Tables (gcb-figures-and-tables)
@@ -25,7 +25,8 @@ on the live guidelines page before submission.
 2. **Visible uncertainty.** Confidence/credible ribbons, error bars, ensemble spread — uncertainty is
    part of the result, not optional decoration.
 3. **A strong graphical abstract.** One concise figure linking an environmental **driver** to a
-   biological **response**; it is the reader's first impression.
+   biological **response**; it is the reader's first impression
+   (GCB requires the figure; the driver-to-response design is this pack's advice).
 4. **Self-contained exhibits.** Each figure/table readable from its caption alone (units, n, sample,
    statistic, scale).
 5. **Accessibility.** Colour-blind-safe palettes (`viridis`, Okabe-Ito), legible in grayscale; vector

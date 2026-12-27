@@ -10,7 +10,7 @@ live timetable: for COLT 2027, the 40th edition, the CFP (checked 2026-12-27) se
 submission deadline — January 29, 2027, Anywhere on Earth — for a conference running
 June 28 to July 2, 2027 in Tokyo, with an expected rebuttal period March 29 to April 2
 and author notification on or before May 3, 2027. The 2027 portal (CMT in 2025-2026)
-and camera-ready date are not yet published (待核实); take them from the CFP and
+and camera-ready date are not yet published (call read 2026-12-27); take them from the CFP and
 acceptance email of your cycle.
 
 ## Stage map
@@ -115,7 +115,7 @@ REBUTTAL WINDOW:       2027-03-29 .. 2027-04-02 (expected) -> block capacity now
 
 - Every date above except the verified COLT 2027 deadline, rebuttal period,
   notification and conference dates is a planning heuristic; camera-ready and
-  registration timing are 待核实 until announced.
+  registration timing were not announced on 2026-12-27.
 - Whether an Open Problems track (with its own deadline) runs in your cycle: check
   the CFP; the 2025 and 2026 editions ran one with a later, non-anonymous, 4-page
   format (2026: due May 25), and no COLT 2027 call existed on 2026-12-27.
@@ -127,7 +127,7 @@ REBUTTAL WINDOW:       2027-03-29 .. 2027-04-02 (expected) -> block capacity now
 ```text
 [Stage] proving / freeze / verification / writing / submitted / rebuttal / decision
 [Critical path] <the unverified claim or unwritten proof gating everything>
-[Calendar] <next official date + source, or 待核实>
+[Calendar] <next official date + source, or "not announced" + date checked>
 [Owner map] <theorem/task -> person>
 [Slack] <days between planned upload and AoE cutoff>
 ```

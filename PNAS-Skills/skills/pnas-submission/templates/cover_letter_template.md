@@ -23,7 +23,7 @@ We submit our manuscript, **"[Declarative title],"** for consideration in *PNAS*
 **[Track-specific paragraph — keep the one that applies:]**
 
 - *Direct Submission:* We respectfully suggest **[editorial board member / editor name]** as a handling editor, given expertise in [area]. Suggested reviewers: [names + expertise]. We request that [name] not review this work because [brief reason].
-- *Contributed Submission:* This paper is **contributed by [NAS member name]**, an author and member of the National Academy of Sciences. In accordance with PNAS policy, the member has arranged independent review by [≥2] qualified reviewers with no conflicts of interest; the reviews and our responses are included with this submission.
+- *Contributed Submission:* This paper is **contributed by [NAS member name]**, an author and member of the National Academy of Sciences. In accordance with PNAS policy, [≥2] experts from other institutions, who have not collaborated with the authors in the past 48 months, have agreed to review the work: [names, affiliations, brief qualifications].
 
 The manuscript has not been published previously and is not under consideration elsewhere. All authors have approved the submission and declare [no competing interests / the interests listed in the disclosure].
 

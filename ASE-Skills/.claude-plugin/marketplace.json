@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "ase-skills",
   "version": "1.2.0",
-  "description": "Depth pack for the IEEE/ACM Automated Software Engineering conference: automated-SE venue routing, the Accept/Major revision/Reject research-track model with early rejection and a criteria-bound revision round, double-anonymous HotCRP submission on the IEEE IEEEtran template (ASE 2027), ACM artifact badging, dual IEEE-Xplore/ACM-DL proceedings, and the NIER, Tools-and-Datasets, and Journal-First tracks.",
+  "description": "Depth pack for the IEEE/ACM Automated Software Engineering conference: automated-SE venue routing, the Accept/Major revision/Reject research-track model with early rejection and a criteria-bound revision round, double-anonymous HotCRP submission on the IEEE IEEEtran template (ASE 2027), ACM artifact badging, dual IEEE/ACM-sponsored proceedings (IEEE Digital Library for 2027), and the NIER, Tools-and-Datasets, and Journal-First tracks.",
   "owner": {
     "name": "Bryce Wang",
     "email": "brycew6m@stanford.edu"

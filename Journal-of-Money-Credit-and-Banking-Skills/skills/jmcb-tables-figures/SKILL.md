@@ -11,7 +11,7 @@ description: Use when exhibits — IRF plots, coefficient/event-study figures, b
 - A regression table reports six columns and the reader cannot tell which is the headline
 - A bank balance-sheet or summary table is a data dump with no economic grouping
 - Significance is shown with asterisks alone, with no economic magnitude in view
-- The paper is at the 40-page limit and exhibits are competing for space with text
+- The paper is at the recommended 40 pages and exhibits are competing for space with text
 
 ## The JMCB exhibit bar
 
@@ -28,7 +28,7 @@ JMCB is a quantitative monetary/banking journal, so its signature exhibits are *
 - **Headline column first or visually flagged**; do not make the reader guess which specification is the result.
 - Report the **economic magnitude** (a one-SD or one-policy-unit effect) next to the coefficient — a deposit beta or a pass-through in interpretable units, not a bare coefficient.
 - State **fixed effects, clustering, and N** in every table; for micro-banking, make the firm×time absorption visible so demand-netting is obvious.
-- Significance via asterisks is acceptable in JMCB house style, but **never let asterisks substitute for magnitude** — the economic size must be readable.
+- Significance via asterisks is optional in JMCB house style (* for 5 percent, ** for 1 percent), but **never let asterisks substitute for magnitude** — the economic size must be readable.
 
 ### Balance-sheet / summary tables
 - Group rows by economic meaning (funding, lending, capital, liquidity), not source order.
@@ -85,7 +85,7 @@ A dynamic response (an IRF or event study) almost always belongs in a **figure**
 
 ## Worked vignette (illustrative)
 
-A draft shows a local-projection figure of lending after a monetary shock with bare y-axis "coefficient" and no shock size. The JMCB fix: relabel to "% response of bank lending to a 100bp contractionary surprise," extend the horizon to 12 quarters to show the −1.8% peak at quarter 4 and the return to zero by quarter 10, add 90% bootstrap bands, and state the magnitude in the caption. A second figure splits by capital quartile so the heterogeneity the paper argues is visible at a glance. Two clean figures replace four cluttered tables, freeing pages under the 40-page cap.
+A draft shows a local-projection figure of lending after a monetary shock with bare y-axis "coefficient" and no shock size. The JMCB fix: relabel to "% response of bank lending to a 100bp contractionary surprise," extend the horizon to 12 quarters to show the −1.8% peak at quarter 4 and the return to zero by quarter 10, add 90% bootstrap bands, and state the magnitude in the caption. A second figure splits by capital quartile so the heterogeneity the paper argues is visible at a glance. Two clean figures replace four cluttered tables, freeing pages under the 40-page recommendation.
 
 ## Output format
 

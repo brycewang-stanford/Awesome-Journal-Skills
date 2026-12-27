@@ -37,7 +37,7 @@ JPAM's constraints differ from a field economics journal or a public-management 
 
 | Constraint            | JPAM                                                                          | Implication                                                       |
 |-----------------------|-------------------------------------------------------------------------------|------------------------------------------------------------------|
-| Scope                 | **Cross-disciplinary policy analysis** (econ + political science + public mgmt) | The paper must inform a real policy decision across fields       |
+| Scope                 | **Cross-disciplinary policy analysis** (econ + political science + public mgmt) | Address **at least one** of policy content, management content, institutional context (author guidelines) |
 | Premium on            | **Credible causal identification** of a policy/program effect                  | Selection-on-observables rarely clears the bar                   |
 | Distinctive layer     | **Cost-benefit + distributional** analysis — who gains, who pays               | An estimate alone is not enough; "should we do it?" matters       |
 | House voice           | A **clear policy implication, without overclaiming**                           | Calibrate the claim to the estimand; name the limits             |
@@ -53,11 +53,11 @@ be checked at upload.
 ### Article types
 
 - **Feature Research Articles** — full, credibly identified policy evaluations (the core format).
-- **Methods for Policy Analysis** — methodological advances for policy analysts (peer-reviewed).
+- **Methods for Policy Analysis** — methodological advances for policy analysts.
 - **Policy Retrospectives** — review and synthesis of an area of policy, research or methodology.
 - **Point/Counterpoint** — **invited, not peer-reviewed** scholarly debate on a timely policy question.
 - **Policy Insights** — **open to submissions, not peer-reviewed**, short (≤ 3,000 words) rapid takes.
-- **Book Reviews** — invited/edited.
+- **Book Reviews** — managed by a section editor; intake and review not stated on the pages read.
 
 ---
 

@@ -14,7 +14,7 @@ description: Use when turning a screened, coded corpus into an analytic spine th
 
 ## The RER contribution is the framework, not the tally
 
-The cardinal RER failure mode is the **annotated bibliography**: a competent, even exhaustive, study-by-study summary with no argument about the field. RER wants a **comprehensive, critical, integrative** review — *integrative* means the studies are reorganized under a frame that the reader could not have built from the abstracts alone, and that **advances theory or policy**. A meta-analysis is not exempt: a pooled number with no conceptual account of *why* effects vary is a calculation, not a synthesis.
+The failure mode to avoid above all is the **annotated bibliography**: a competent, even exhaustive, study-by-study summary with no argument about the field. RER wants a **comprehensive, critical, integrative** review — *integrative* means the studies are reorganized under a frame that the reader could not have built from the abstracts alone, and that **advances theory or policy**. A meta-analysis is not exempt: a pooled number with no conceptual account of *why* effects vary is a calculation, not a synthesis.
 
 A good framework is the lens through which scattered findings become a coherent claim. Candidate spines:
 
@@ -58,7 +58,7 @@ A frame discovered this way is defensible because a reviewer can trace it back t
 
 ## Anti-patterns
 
-- An annotated bibliography dressed up with section headings (the named RER sin)
+- An annotated bibliography dressed up with section headings (not the integrative review RER asks for)
 - A "framework" that is really chronology ("early work / recent work") or by-database order
 - A meta-analysis that reports a pooled effect and moderators with no conceptual story of *why*
 - A taxonomy with a giant "miscellaneous" cell that hides the studies that do not fit

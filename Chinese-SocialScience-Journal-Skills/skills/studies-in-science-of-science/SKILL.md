@@ -59,7 +59,7 @@ description: Use when targeting 《科学学研究》(Studies in Science of Scie
 
 - 正式给出投稿格式/流程建议前，先读取 `../../resources/source-basis.md` 和 `../../resources/official-source-map.md`，从官方来源锚点开始核验，并在回答中说明核验日期。
 - 官方投稿须知：<https://kxxyj.magtechjournal.com/kxxyj/CN/column/column22.shtml>（2026-12-27 读取，页面发布日期 2024-12-24；官网域名 www.kxxyj.com 跳转至此）。不要沿用二手代投网站格式。
-- **谨防疑似冒用**：Crossref 上有 13 篇英文文章以本刊 ISSN（1003-2053）和英文刊名登记，出版者为 “Future Research Domain”，链接指向 casscience.cn（2026-12-27 查询）。该网址不是上述官网，不要在那里投稿或缴费；对来源有疑问时向编辑部核实。
+- **谨防疑似冒用**：Crossref 上有 13 篇英文文章以本刊 ISSN（1003-2053）和英文刊名登记，出版者为 “Future Research Domain”，链接指向 casscience.cn（2026-12-27 查询）。[Hijacked Journal Checker 清单](https://docs.google.com/spreadsheets/d/1ak985WGOgGbJRJbZFanoktAN_UFeExpE/)另把 `sciencejournal.re/index.php/studies-in-science-of-science` 列为本刊的仿冒站（2026-12-28 查阅）。这两个网址都不是上述官网，不要在那里投稿或缴费；对来源有疑问时向编辑部核实。
 - 截至该日已核实：
   - 匿名 WORD 稿，一般不超过 12000 字；中文摘要约 500 字，关键词 3–5 个
   - 图表名须中英文对照、采用三线表并注明数据来源；地图须用标准底图并标明审图号

@@ -43,7 +43,7 @@ Pick the strongest move your evidence supports — and only that move. ETP punis
 
 | Sibling | Their center of gravity | Your ETP defense |
 |---------|------------------------|------------------|
-| **JBV** | Broad, multidisciplinary, narrative-tolerant venturing | "We build tight theory with a practice implication, ETP's dual mandate" |
+| **JBV** | Broad, multidisciplinary, narrative-tolerant venturing | "We build tight theory with a practice implication" |
 | **SEJ** | Strategy of entrepreneurial firms; advantage, scaling | "Our contribution is entrepreneurship theory, not competitive strategy" |
 | **AMJ** | General management theory | "Entrepreneurship is the theory here, not just the setting" |
 | **Research Policy** | Innovation systems, R&D, policy | "Our unit is founders/ventures, not the innovation system" |

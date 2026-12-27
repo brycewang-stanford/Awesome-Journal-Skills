@@ -35,7 +35,7 @@ The body then delivers exactly that arc: setup (tight), identification, result, 
 
 1. **Cut secondary results** to the Supplemental Appendix ([`aeri-robustness`](../aeri-robustness/SKILL.md)).
 2. **Compress the literature** to one or two paragraphs ([`aeri-literature-positioning`](../aeri-literature-positioning/SKILL.md)).
-3. **Move proofs/derivations and estimation detail** to the appendix ([`aeri-theory-model`](../aeri-theory-model/SKILL.md)).
+3. **Shorten proofs/derivations and estimation detail**; only the nonessential part may leave for the Supplemental Appendix — proofs of the formal results, data sources, variable definitions, and methods must stay in the paper, and an in-paper appendix still counts toward the cap ([`aeri-theory-model`](../aeri-theory-model/SKILL.md)).
 4. **Delete throat-clearing** ("It is well known that…", over-signposted roadmaps).
 5. **Merge exhibits** to reclaim 200 words each ([`aeri-tables-figures`](../aeri-tables-figures/SKILL.md)).
 6. **Tighten prose** last — shorter sentences, fewer hedges, active voice.

@@ -42,7 +42,7 @@ Primary source map for facts used in the JLEO skill pack, **re-verified 2026-12-
 ## Corrections made on 2026-12-27
 
 - **Where the rules are:** General_Instructions -> Submission_Online.
-- **Settled from 待核实:** review mode (double-anonymized), submission fee (USD 100), abstract limit (150 words), JEL codes, style sheet, data policy.
+- **Settled that day:** review mode (double-anonymized), submission fee (USD 100), abstract limit (150 words), JEL codes, style sheet, data policy.
 - **Data policy:** the pack described OUP/COPE expectations only; JLEO in fact makes release of data and programs a condition of publication.
 - **Significance stars:** the pack called them "acceptable house practice at JLEO"; the style sheet has no rule on them, so the claim was removed.
 
@@ -51,7 +51,7 @@ Primary source map for facts used in the JLEO skill pack, **re-verified 2026-12-
 - **The two data passages disagree on timing** (within 3 years of publication vs. before publication). Plan for the stricter one and ask the editorial office.
 - **Manuscript length and keywords:** no rule stated on the pages read.
 - **Author AI-use disclosure:** no rule found on the pages read.
-- **Open-access charge:** 待核实. Listed on a separate OUP page that could not be read.
+- **Open-access charge:** 待核实. The submission page confirms that an open-access charge applies if an open-access licence is chosen after acceptance, and that a Read and Publish agreement may cover it, but gives no amount. Tried on 2026-12-27 and 2026-12-28: OUP's charges page is blocked live; its archive capture of 2026-05-18 (https://web.archive.org/web/20260518115828/https://academic.oup.com/pages/open-research/open-access/charges-licences-and-self-archiving) is readable but gives prices only through a lookup form and a spreadsheet (charges.xlsx), which is not archived and did not open live. Searches of academic.oup.com did not show the amount. Look it up in that form; stated charges exclude sales taxes.
 - Sibling boundaries (Journal of Law and Economics, Journal of Legal Studies, Organization Science, American Law and Economics Review) are inferred from scope.
 - Exemplar articles must be verified in the official archive or DOI page before being cited as real examples.
 
@@ -80,7 +80,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     "main_text_words_max": {"value": null, "note": "no manuscript length limit stated on the pages read"},
     "keywords_required": {"value": null, "note": "not stated on the pages read"},
     "llm_policy": {"value": null, "note": "no author AI-use rule found on the pages read"},
-    "apc": {"value": null, "note": "not checked: the guidelines refer to a separate OUP charges page that could not be read on 2026-12-27 (blocked live and in the archive)"}
+    "apc": {"value": null, "note": "optional open access carries a charge, but the amount is not confirmed: OUP gives it only through a lookup form and a spreadsheet that could not be opened on 2026-12-28"}
   }
 }
 ```

@@ -1,6 +1,6 @@
 ---
 name: siggraph-camera-ready
-description: Use when preparing the final version of a conditionally accepted SIGGRAPH / SIGGRAPH Asia Technical Paper for publication in ACM Transactions on Graphics, covering the second-stage committee verification, TOG journal metadata and DOI, ACM rights and CCS concepts, final results video and representative image, and permanent code/data links.
+description: Use when preparing the final version of a conditionally accepted SIGGRAPH / SIGGRAPH Asia Technical Paper for publication in ACM Transactions on Graphics or the SIGGRAPH Conference Proceedings, covering the second-stage committee verification, TOG journal metadata and DOI, ACM rights and CCS concepts, final results video and representative image, and permanent code/data links.
 ---
 
 # SIGGRAPH Camera-Ready
@@ -59,7 +59,8 @@ the same rights and metadata, with the proceedings reference instead of volume a
   SIGGRAPH 2027 call states a subsidised **USD 500 (ACM/SIG member) / 750 (non-member)** for 2027
   conferences (2026: 250 / 350). ACM's price list limits the 2027 subsidy to conference proceedings and
   PACM and returns journal articles to list price (USD 1,300 / 1,800), so a Journal (TOG) paper may cost
-  the higher amount: ask which rate applies (待核实) before budgeting.
+  the higher amount: neither page settles which rate applies (待核实, tried 2026-12-27), so ask before
+  budgeting.
 
 ## The final media are part of the publication
 

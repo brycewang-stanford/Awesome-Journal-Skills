@@ -11,7 +11,7 @@ Zenodo artifact, and the June talk have all shipped. Plan all three from the
 start. Anchor dates below are the 2027 cycle, read 2026-12-27 (deadline Nov 12, 2026; response
 Feb 16-18, 2027; notification Mar 4; revision due Mar 23; final acceptance Apr 1;
 camera-ready Apr 15; conference in Atlanta Jun 5-11, 2027) — reread the current dates page
-before scheduling anything. PLDI 2028's calendar is unpublished (待核实).
+before scheduling anything. PLDI 2028's calendar is unpublished (checked 2026-12-28).
 
 PLDI has no standing editor-in-chief, and the 2027 call mentions no submission fee; leadership
 rotates per edition (2027: General Chair Satish Chandra, Program Chair Zhendong Su), the conference is funded through registration, and the PACMPL
@@ -58,8 +58,10 @@ artifact owner should not be the graduating student whose defense is in April.
 
 ## Rejection routing
 
-A PLDI reject in March leaves useful runway: OOPSLA and ICFP deadlines, or the
-next PLDI in November. Route by what the reviews attacked — soundness objections
+A PLDI reject in March leaves useful runway: OOPSLA Round 2 (April 7, 2027), the next
+POPL in the summer, or the next PLDI in November. ICFP 2027 is not on that list: its
+deadline, February 25, 2027, falls before the PLDI notification
+(https://icfp27.sigplan.org/dates, read 2026-12-28). Route by what the reviews attacked — soundness objections
 must be fixed before any resubmission inside the same reviewer community
 (`pldi-review-process`, `pldi-topic-selection`).
 

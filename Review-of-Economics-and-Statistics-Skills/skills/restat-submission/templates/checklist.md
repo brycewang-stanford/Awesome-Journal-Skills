@@ -7,21 +7,21 @@ REStat pages before upload.
 
 ## 1. Venue fit & category
 - [ ] The paper is applied economics / applied econometrics with credible identification or careful measurement
-- [ ] Category chosen: full-length **Article** / **Note** / **Short Paper**
+- [ ] Category chosen: full-length **Article** / **Short Paper**
 - [ ] If **Short Paper**: ≤6000 words and ≤5 exhibits (+200 words per unused exhibit); AEA word-count PDF ready
 - [ ] Not better suited to AER (general-interest) or *J. Econometrics* (methods-development)
 
 ## 2. Format (hard rules)
 - [ ] Single **PDF**; **12-point** font; **double-spaced throughout** (abstract, acknowledgments, footnotes, references)
-- [ ] Pages numbered; figures/tables placed legibly with self-contained notes
+- [ ] Pages numbered; each table/figure on its own page with a caption understandable without the text; no vertical rules
 - [ ] Main paper ≤45 pages encouraged now, required at acceptance; online appendix unrestricted for regular papers (**≤20 pages for Short Papers**); the main manuscript is **self-contained**
 
 ## 3. Front matter
 - [ ] **Abstract ≤100 words**, in JEL-suitable form
-- [ ] Title page: JEL codes + keywords + author affiliations
+- [ ] EconLit (JEL) classification number(s) with the abstract; author affiliations listed
 - [ ] Cover letter states the contribution and REStat fit
 
-## 4. House statistical presentation
+## 4. Statistical presentation (economics convention, not a stated REStat rule)
 - [ ] Standard errors in parentheses below coefficients; clustering level stated
 - [ ] Significance stars (if used) accompany, never replace, standard errors
 - [ ] Modern inference reported (clustering / weak-IV-robust / few-cluster / multiple-testing as relevant)
@@ -39,10 +39,10 @@ REStat pages before upload.
 ## 7. Proprietary / restricted data (act at submission)
 - [ ] Proprietary or restricted data **indicated at submission**
 - [ ] Access instructions documented for researchers who cannot get the raw data
-- [ ] **Submission fee NOT paid** until the editorial office confirms policy compliance
+- [ ] Open compliance questions settled with the editors before paying the nonrefundable fee
 
 ## 8. Declarations & fee
 - [ ] Original, unpublished work; not under review elsewhere
 - [ ] Funding / conflict-of-interest disclosures prepared; AI not listed as an author
 - [ ] Generative-AI disclosure (whether used; tool/model/version; all purposes)
-- [ ] Submission fee (**US$125**, nonrefundable) ready by credit card (subject to §7 hold), unless waived (individual subscriber author; majority of authors in low/lower-middle-income economies)
+- [ ] Submission fee (**US$125**, nonrefundable) ready by credit card (see §7), unless waived (individual subscriber author; majority of authors in low/lower-middle-income economies)

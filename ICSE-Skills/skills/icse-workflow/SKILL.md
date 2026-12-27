@@ -22,7 +22,7 @@ a full year, and the calendar below is the whole game.
 | Nov 19, 2027 | Major Revision due | Four-week revision sprint |
 | Nov 25, 2027 | Camera-ready of directly accepted papers | +1 page allowance, ACM production |
 | Dec 20, 2027 | Final MR decisions | Terminal for the cycle |
-| Early 2028 (待核实) | Artifact evaluation window | Badge submission (`icse-artifact-evaluation`) |
+| Early 2028 (not yet posted) | Artifact evaluation window | Badge submission (`icse-artifact-evaluation`) |
 | Jan 28, 2028 | Camera-ready of accepted MR papers | +1 page allowance, ACM production |
 | Apr 29 – May 7, 2028 | ICSE in Waikoloa, Hawaii (main conference May 3–5) | Talk, artifact, networking plan |
 
@@ -75,8 +75,10 @@ One person can hold two hats; no hat may be unheld.
   which experiments could be extended, which machines are free in November.
   Groups that first think about feasibility on notification day lose a week
   of the four.
-- **Reject:** reroute within weeks, not months. FSE and ASE deadlines
-  typically land in spring/summer, ISSTA in autumn/winter; TSE/TOSEM/EMSE take
+- **Reject:** reroute within weeks, not months. The latest
+  posted deadlines are October 2026 (FSE 2027, closed), January 2027 (ISSTA
+  2027), and March 2027 (ASE 2027), so expect the next FSE, ISSTA, and ASE
+  windows at similar times of year; TSE/TOSEM/EMSE take
   extended versions year-round, and a journal acceptance can return to the
   ICSE stage via journal-first (2027 window, the latest published: papers
   accepted Oct 11, 2025 – Oct 10, 2026 at TSE/TOSEM/EMSE; the 2028 window is
@@ -93,7 +95,7 @@ paper, and a standing "deadline minus 14" rehearsal where the current draft
 is mock-reviewed against the five criteria by someone outside the author
 list. The mock review is the cheapest Major-Revision insurance available:
 it finds the missing-baseline and boilerplate-threats objections while
-there is still a month to fix them rather than four weeks in November.
+there are still two weeks to fix them rather than a sprint in November.
 
 ## Cycle-volatility warnings
 
@@ -102,7 +104,7 @@ there is still a month to fix them rather than four weeks in November.
   downstream date and the rerouting math. The template also flipped (ACM in
   2026, IEEE in 2027, ACM in 2028).
 - Response-format caps, artifact deadlines, the HotCRP URL, and registration
-  rules were unposted for 2028 at check time (2026-12-27) — 待核实 before
+  fees were not posted for 2028 on 2026-12-27 — recheck before
   promising them to coauthors.
 - Early rejection (new in 2028) means some papers never reach the response
   window; do not plan the September week as guaranteed.

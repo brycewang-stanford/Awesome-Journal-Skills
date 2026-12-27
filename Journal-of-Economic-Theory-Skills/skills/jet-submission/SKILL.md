@@ -17,12 +17,12 @@ description: Use when running the final pre-submission preflight for the Journal
   electronic **1095-7235**. Submission is via **Elsevier Editorial Manager** through the journal's
   portal (attach-files page).
 - **Source must be editable**: `.doc/.docx` for Word or `.tex` for LaTeX. **PDF is not accepted as a
-  source file.** For LaTeX submissions, use Elsevier `elsarticle` and upload every file needed for the
+  source file.** For LaTeX submissions, Elsevier `elsarticle` is a safe default (not a rule we found in the Guide); upload every file needed for the
   system-built peer-review PDF.
 - **Reference formatting is flexible at first submission** if references are complete and consistent.
   JET's proof-stage style is **name-year / author-year**; abstract references must be written in full.
 - **References cited in the abstract must be given in full.** Keep **unpublished results / personal
-  communications out of the reference list.**
+  communications out of the reference list** ("not recommended" there in the February 2024 Guide).
 - **Generative-AI use** in preparing the manuscript is declared in a **new section before the reference list**
   at first submission; basic grammar/spelling/reference tools are exempt, and nothing is needed if no such
   tool was used.
@@ -47,7 +47,7 @@ description: Use when running the final pre-submission preflight for the Journal
 ## Preflight checklist
 
 ### Format & source
-- [ ] Compiled from **editable `.tex`** in `elsarticle`; no PDF-as-source
+- [ ] Built from **editable `.tex` or Word** source; no PDF-as-source
 - [ ] **Full references inside the abstract**; reference list excludes personal communications
 - [ ] Abstract is **250 words or fewer**; **1-7 English keywords** supplied
 - [ ] Highlights file prepared if used: **3-5 bullets**, each **85 characters or fewer**
@@ -62,7 +62,7 @@ description: Use when running the final pre-submission preflight for the Journal
 - [ ] Confirmed not under review elsewhere; overlapping papers disclosed to the editors with copies
 
 ### Files for Editorial Manager
-- [ ] Main `.tex` + `.bib` + figure sources; cover letter (scope-fit pitch to the matching editor)
+- [ ] Main `.tex` + `.bib` (or the Word file) + figure sources; cover letter (scope-fit pitch to the matching editor)
 - [ ] Suggested / excluded referees (expert, conflict-free)
 
 ## elsarticle theorem preamble that compiles cleanly
@@ -101,7 +101,7 @@ clashes between `elsarticle` options and `amsthm` are easier to fix on an empty 
 
 ## Common Editorial Manager bounces for theory papers
 
-- Source rejected because only a compiled PDF was uploaded — Editorial Manager needs the `.tex`.
+- Source rejected because only a compiled PDF was uploaded — Editorial Manager needs the editable `.tex` or Word file.
 - The system-built PDF breaks theorem environments because a custom `.sty` file was not uploaded
   alongside the source.
 - Bibliography file missing, so abstract references and the reference list fail to render.
@@ -141,7 +141,7 @@ it lists as *not checked* still needs the manual items below.
 ## Output format
 
 ```
-【Source】editable .tex (elsarticle), no PDF source? [Y/N]
+【Source】editable .tex or Word, no PDF source? [Y/N]
 【Abstract/keywords】≤250 words; 1-7 keywords; abstract refs in full? [Y/N]
 【AI disclosure】declared? [Y/N]
 【Data】Option C statement ready: repository/link or explain? [Y/N]

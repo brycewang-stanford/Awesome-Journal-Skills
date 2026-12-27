@@ -2,7 +2,7 @@
 
 > Verify all volatile specifics (portal URL, submission fee, editorial board, the current
 > Data and Code Availability Policy, formatting and blinding rules) on the official journal
-> site before relying on them. Figures below were current as of 2026-05-30.
+> site before relying on them. Figures below were re-checked on 2026-12-28.
 > https://www.econometricsociety.org/publications/econometrica
 >
 > Econometrica-specific essentials: at least one author must be an **Econometric Society**
@@ -17,7 +17,7 @@
 - [ ] Result holds on the most general natural class, not just a parametric example
 - [ ] Clear economic / behavioral / inferential payoff stated
 - [ ] Honest placement: this is Econometrica-deep (method/theorem), not general-interest-applied (AER/QJE/JPE/REStud)
-- [ ] Not an off-the-shelf applied paper (eligibility/co-editor screen returns those)
+- [ ] Not only an off-the-shelf application (the official scope includes applied work; this fit test is the pack's judgment)
 
 ## 2. Manuscript structure
 
@@ -32,7 +32,7 @@
 ## 3. Proofs
 
 - [ ] Every proof complete — no "easy to see," no skipped step
-- [ ] Proof sketches in the body; full proofs in the Supplemental Material if long
+- [ ] Proof sketches in the body; full proofs of the main results in the in-paper appendix if long
 - [ ] Every regularity condition used in a proof appears as a numbered assumption
 - [ ] No CLT / fixed-point / limit theorem invoked whose hypotheses are unverified
 - [ ] Existence and uniqueness (or set characterization) both addressed
@@ -71,17 +71,18 @@
 
 ## 8. Title page and author identity (single-anonymous — no de-identification)
 
-- [ ] Title page carries abstract, keywords, and full author affiliations (official instructions, re-checked 2026-11-23)
+- [ ] Title page carries abstract, keywords, and full author affiliations (official instructions, re-checked 2026-12-27)
 - [ ] Self-citation in the third person (style, not a blinding rule)
 - [ ] Current policy re-confirmed on the Instructions / Editorial Procedures pages
+- [ ] Each author ready to complete the disclosure form in the submission system
+- [ ] Experiments/surveys: instructions or transcripts attached; pre-registration uploaded as a separate file where required
 
 ## 9. Supplemental Material
 
-- [ ] Full proofs of all results not fully proven in the body
-- [ ] Complete Monte Carlo design and additional simulations
-- [ ] Supplemental Appendix **≤25 pages**; further material in unrestricted Supplemental Material
+- [ ] Only non-essential additional results and robustness (secondary proofs, extra simulations)
+- [ ] Supplemental appendix **≤25 pages**, same formatting as the main text
 - [ ] Additional theorems / extensions referenced from the body
-- [ ] Self-contained and cross-referenced from the main text
+- [ ] Main paper with in-paper appendices is self-contained without it
 
 ## 10. Data and Code Availability Policy (Econometric Society)
 
@@ -92,7 +93,7 @@
 - [ ] README in **PDF** (Social Science Data Editors' template)
 - [ ] Data provenance / access documented; restricted data handled per agreement
 - [ ] Deposit at ES Journals' Community on **Zenodo** (DOI reserved); Data Editor check at conditional acceptance
-- [ ] If pure theory (no empirical/experimental/simulation results): exemption requested **at initial submission**
+- [ ] Pure theory (no empirical/experimental/simulation results): policy does not apply; any other exemption requested **at initial submission**
 - [ ] Verified against the current ES Data Editor policy and deposit location
 
 ## 11. Submission portal (Editorial Express)
@@ -102,5 +103,5 @@
 - [ ] Main manuscript + Supplemental Material uploaded as specified
 - [ ] Abstract (≤150 words), keywords, JEL codes (optional) entered accurately
 - [ ] Correct field / classification chosen for co-editor routing
-- [ ] Qualified, conflict-free referee suggestions provided
+- [ ] Qualified, conflict-free referee suggestions ready if the portal asks for them
 - [ ] Submission fee handled — **US$125 regular / US$50 student** member (non-refundable; invited resubmissions need only membership; exempt if all authors reside in World Bank low-income countries)

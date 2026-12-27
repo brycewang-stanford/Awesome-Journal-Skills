@@ -73,7 +73,7 @@ access terms before use, and verify any PDR-specific policy in
 ## 4. Reproducibility & data deposit
 - PDR follows **Wiley's** data-sharing framework: a **data availability statement** with persistent IDs;
   the journal **hosts no repository** — deposit in a FAIR repository (see `popdevr-transparency-and-data`)
-- Repositories: **ICPSR / openICPSR**, **Harvard Dataverse**, **Zenodo**, **OSF**; find one via
+- Repositories: **ICPSR / openICPSR**, **Harvard Dataverse**, **Zenodo**, **Dryad**; find one via
   **FAIRsharing.org** and **re3data.org**
 - **Licensed data (DHS, census microdata)**: share the **extract specification and code**, not the raw
   microdata; cite the provider's persistent access path
@@ -107,7 +107,7 @@ access terms before use, and verify any PDR-specific policy in
 ## 8. Cautions
 1. **Verify volatile specifics** (current editors, exact caps, fee/Online Open options, portal link,
    data-policy wording, Free Format scope) on the official Wiley / Population Council pages — they
-   change; unverified items are marked 待核实.
+   change; the source map gives each item's read date.
 2. **Connect population to development** — a clean estimate alone is off-fit; state the social,
    economic, or environmental meaning of the population quantity.
 3. **Match the method to the question** — life tables, decomposition, event history, APC, projections,

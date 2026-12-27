@@ -1,14 +1,16 @@
 ---
 name: sci-rebuttal
-description: Use after Science reviews arrive to triage the decision, prioritize experiments, and draft a point-by-point response that is respectful, evidence-led, and honest about limits. Do not run before the main text is actually revised.
+description: Use after Science reviews arrive to triage the decision, prioritize experiments, and structure a point-by-point response that is respectful, evidence-led, and honest about limits, within the journal's ban on entering reviews into AI tools. Do not run before the main text is actually revised.
 ---
 
 # Reviewer Rebuttal (sci-rebuttal)
 
+> **AI rule at this stage.** The *Science* journals' [AI usage guidelines](https://www.science.org/cms/asset/34d20d04-f8a3-4983-b6de-6551185ea579/science_journals_guidelines_for_ai_use.pdf) (archive capture of 2026-05-11, read 2026-12-28) do not allow entering any part of the reviews into an AI tool to generate or augment a response, or entering the manuscript into one when revising it. Do not paste either here. Use this skill as a method that the authors apply themselves; an AI tool may only refine the language of the response, if it does not save inputs or train on them, and that use must be declared in the response.
+
 ## When to trigger
 
 - A decision letter arrives (reject / reject-but-resubmit / major or minor revision).
-- You have reviewer comments and need a strategy before writing.
+- You have reviewer comments and need a strategy before writing (describe them in general terms; see the AI rule above).
 - A revision is drafted and you need the point-by-point response letter.
 
 ## Step 0: read the editor's letter first
@@ -93,7 +95,7 @@ breadth after any narrowing.
 【Experiment priority】 ranked by impact × feasibility
 【Claim integrity】 any narrowing needed? (re-check sci-fit)
 【Science revision packet】 main-text claim ladder / figures / supplementary materials / scope statement
-【Response letter】 drafted point-by-point with quoted changes
+【Response letter】 point-by-point outline; the authors write the replies and quote the changes
 ```
 
 ## Anti-patterns

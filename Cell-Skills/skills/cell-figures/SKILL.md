@@ -77,7 +77,7 @@ The Graphical Abstract (see `cell-highlights`) is a single-panel *story* image, 
 ## Output format
 
 ```
-【Item count】 N (typical Cell Article ≤ ~7–8 main) → ok / over → move to Supplemental
+【Item count】 N (Cell research article ≤ 7 main) → ok / over → move to Supplemental
 【Sizing】 designed at 85 / 114 / 174 mm? fonts ≥6–7 pt? RGB? yes/no
 【Data shown】 points + n + replicate type + defined error bars? yes/no
 【Colorblind-safe】 yes/no (palette used)

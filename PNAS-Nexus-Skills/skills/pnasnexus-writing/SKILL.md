@@ -54,7 +54,7 @@ PNAS Nexus asks authors to file the paper under one of **three major research-ar
 - **Physical Sciences and Engineering**
 - **Social and Political Sciences**
 
-Pick the category (and subcategory) that matches the **handling and review community** you want, consistent with the venue/division call in `pnasnexus-fit`. Exact subcategory lists are **待核实** — choose from the live list in the submission system.
+Pick the category (and subcategory) that matches the **handling and review community** you want, consistent with the venue/division call in `pnasnexus-fit`. The author guidelines do not list the form's subcategories (read 2026-12-27); choose from the live list in the submission system.
 
 ## Length discipline
 

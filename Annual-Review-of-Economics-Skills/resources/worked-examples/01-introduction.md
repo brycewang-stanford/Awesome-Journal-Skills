@@ -8,13 +8,14 @@ This is a fictional example. It does not describe a real paper.
 
 ## Diagnosis
 
+- It introduces a primary study with new estimates; AREcon publishes commissioned reviews, not original empirical papers.
 - The first sentence does not name the AREcon audience or the journal's commissioned review articles synthesizing major areas of economics for specialists and adjacent economists scope.
 - The contribution could fit several siblings: Journal of Economic Literature, Journal of Economic Perspectives, Handbook chapters, and Academy of Management Annals.
 - The mechanism words that matter here are absent: field synthesis, research frontier, conceptual map, evidence stocktake.
 
 ## After
 
-> This paper asks how **field synthesis** changes the decision margin that AREcon readers care about. The design ties the estimate to **research frontier**, separates the main mechanism from **conceptual map**, and reports uncertainty in a way that makes the policy or theory implication portable beyond the study setting.
+> This review asks what economists now know about one question on which three literatures have worked separately. The **field synthesis** groups their studies by mechanism in a single **conceptual map**, the **evidence stocktake** separates findings that hold across designs from those that rest on one setting, and the closing section marks the **research frontier**: the questions that current data and methods cannot yet answer.
 
 ## Skill links
 

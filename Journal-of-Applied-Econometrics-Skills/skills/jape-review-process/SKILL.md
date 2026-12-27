@@ -14,7 +14,7 @@ description: Use when navigating the Journal of Applied Econometrics (JAE) edito
 ## How JAE review works
 
 - **Single-blind peer review.** Official text: manuscripts are "single-blind peer reviewed by **anonymous reviewers in addition to the Editor**." Reviewers are anonymous; **authors are not** — do not anonymize the manuscript the way a double-blind journal would.
-- **Editor-in-Chief decides.** Final acceptance or rejection rests with the **Editor-in-Chief** (Barbara Rossi). Co-editors handle many papers, but the final call is the EiC's. (The full current co-editor roster is **待核实** against a live board page.)
+- **Editor-in-Chief decides.** Final acceptance or rejection rests with the **Editor-in-Chief** (Barbara Rossi). Co-editors handle many papers, but the final call is the EiC's. (The source map lists the co-editors as read on 2026-11-24; re-open the board page before naming one.)
 - **Rejected papers are not resubmittable unless the Editor invites it.** Treat a rejection as final absent an explicit invitation.
 - **Cap:** no more than **three papers** from the same author may be under review at once — stagger submissions.
 
@@ -57,4 +57,4 @@ Do not budget around rumored acceptance rates or review speeds — JAE does not 
 
 ## Supplementary resources
 
-- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — single-blind, EiC authority, three-paper cap (and 待核实 board notes)
+- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — single-blind, EiC authority, three-paper cap (and board notes)

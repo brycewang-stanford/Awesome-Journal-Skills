@@ -7,8 +7,8 @@ description: Use when reasoning about how CoRL reviews a paper — the OpenRevie
 
 Model the pipeline correctly and author effort lands where it can still change the
 outcome. Everything here reflects the CoRL 2026 process as documented on corl.org
-(Instruction for Reviewers / Reviews / Rebuttal pages) and OpenReview, read
-2026-07-08; CoRL adjusts its process year to year, so treat this as one cycle's
+(Instruction for Authors / Reviewers / Rebuttal pages) and OpenReview, read
+2026-12-28; CoRL adjusts its process year to year, so treat this as one cycle's
 mechanics.
 
 ## The pipeline, stage by stage
@@ -17,7 +17,7 @@ mechanics.
 |---|---|---|
 | Submission + abstract registration | Authors | Full — see `corl-submission` |
 | Assignment (keywords, bidding, conflicts) | ACs, OpenReview matching | Indirect, via keyword choice |
-| Reviewing (June–early Aug 2026) | 3-ish reviewers per paper + AC | None; do rebuttal prep instead |
+| Reviewing (June 15 – July 13, 2026) | At least two reviewers per paper (the stated aim) + AC | None; do rebuttal prep instead |
 | Reviews released + first-round gate | Program committee | None at the gate itself |
 | One-page rebuttal (due Aug 11, 2026 AoE) | Authors | **Highest-leverage moment** |
 | Reviewer–AC discussion (Aug 12–19, 2026) | Reviewers, ACs | Indirect, through the rebuttal |
@@ -41,8 +41,7 @@ Three structural facts to internalize:
 ## Scoring culture
 
 The 2026 reviewer instructions direct reviewers to score against a rubric rather
-than against their batch, with **weak accept reported as the acceptance-threshold
-score** in the review form's terms. Practical consequences for authors:
+than against their batch, with **weak accept (5) as the acceptance-threshold score**. Practical consequences for authors:
 
 - A profile of one enthusiastic accept plus several borderlines is viable — the
   gate needs *one* weak-accept-or-above, and discussion can move borderlines.
@@ -91,22 +90,22 @@ If at least one exists:
 - Conflicts (institutional, advisor–advisee, recent collaboration, personal) are
   reassignment triggers — authors should declare them exhaustively on the form, as
   a missed conflict discovered late destabilizes an otherwise sound decision.
-- Do not contact reviewers or guess identities; the discussion window is mediated
-  entirely through OpenReview.
+- Do not contact reviewers or guess identities; the discussion window is between
+  reviewers and the AC, with no author channel.
 
 ## Calibrating expectations
 
 - CoRL is small and selective by design (a few hundred papers per year in recent
   volumes, versus thousands at ML mega-conferences); per-paper acceptance rates
-  for 2026 are 待核实 until the cycle closes — do not quote a number to a team.
-- Between rebuttal close (Aug 11) and decisions (September 2026, exact date
-  待核实) there is genuine multi-layer deliberation; silence in that window
+  for 2026 are not stated on corl.org (read 2026-12-28) — do not quote a number to a team.
+- Between rebuttal close (Aug 11) and decisions (September 4, 2026)
+  there is genuine multi-layer deliberation; silence in that window
   carries no signal either way.
-- Reviewer quality varies with pool load in a fast-growing field; the appeal path
-  for a factually broken review is a calm note to the AC via OpenReview during the
-  discussion window, not after decisions.
+- Reviewer quality varies with pool load in a fast-growing field; the 2026
+  pages describe no separate appeal channel, so correct a factually broken review in
+  the one-page rebuttal, in terms the AC can check.
 
 Re-verify the live process pages before advising on any cycle:
 https://www.corl.org/contributions/instruction-for-reviewers and
-https://www.corl.org/contributions/instruction-for-reviewers (2026 URLs; year-sites
+https://www.corl.org/contributions/instruction-for-rebuttal (2026 URLs; year-sites
 rotate).

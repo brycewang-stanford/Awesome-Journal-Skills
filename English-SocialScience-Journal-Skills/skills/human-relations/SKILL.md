@@ -50,7 +50,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
   - At most 13,000 words including abstract, endnotes, references and appendices (tables and figures excluded); abstract of 100-200 words; endnotes, not footnotes; SAGE Harvard references. Over-length papers are sent back.
   - A cover letter names the Human Relations work the paper connects to. AI is allowed only for copy-editing or proofing and is declared in the submission form and cover letter, not in the submitted manuscript. If other papers use the same dataset, supply a data transparency matrix.
   - Review articles are taken only through the annual critical-reviews special-issue call. An author may submit at most two single-authored papers in 12 months, at least six months apart.
-- Not verified: submission fee and open-access charge.
+  - Submit through ScholarOne (https://mc.manuscriptcentral.com/hr). The journal's pages state no submission fee (read 2026-12-28). Optional open access costs USD 4,170 on the [Sage Choice 2026 price list](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx) (archive of 2026-10-13); the list changes yearly.
 - For the full workflow install `human-relations-skills`.
 - If the live official instructions conflict with this skill, the official instructions win.
 

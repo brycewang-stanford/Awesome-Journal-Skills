@@ -39,7 +39,7 @@ The abstract is **≤ 200 words** (检索于 2026-06；以官网为准) and desc
 
 ## House style notes
 
-PoPS is a **SAGE/APS** journal; manuscripts follow **APA style** for references, statistics, and exhibits (检索于 2026-06；以官网为准 — confirm the current APA edition and any house deviations on the SAGE author pages). There is **no strict page limit** for stand-alone articles, but **concise pieces get more readership and impact** — length is a privilege, and every section must earn its pages by advancing the argument about the field. Brief reports have their own limit (1,000–1,500 words) (检索于 2026-06；以官网为准).
+PoPS is a **SAGE/APS** journal; manuscripts follow **APA style** for references, statistics, and exhibits (**7th edition**, only four heading levels; 检索于 2026-12-28；以官网为准). There is **no strict page limit** for stand-alone articles, but **concise pieces get more readership and impact** — length is a privilege, and every section must earn its pages by advancing the argument about the field. Brief reports have their own limit (1,000–1,500 words) (检索于 2026-06；以官网为准).
 
 ## Checklist
 

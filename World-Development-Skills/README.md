@@ -65,7 +65,7 @@ worlddev-workflow → worlddev-topic-selection → worlddev-literature-positioni
 ## Related Links
 
 - https://www.sciencedirect.com/journal/world-development
-- https://www.elsevier.com/journals/world-development/0305-750X/guide-for-authors
+- https://www.sciencedirect.com/journal/world-development/publish/guide-for-authors
 
 ## License
 

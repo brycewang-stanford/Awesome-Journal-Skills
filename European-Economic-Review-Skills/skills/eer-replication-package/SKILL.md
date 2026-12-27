@@ -14,7 +14,7 @@ description: Use when assembling the data and code deposit for a European Econom
 
 ## The EER replication bar
 
-EER operates a **mandatory replication policy**: authors of accepted papers with empirical, simulation, or experimental content must provide, **prior to publication**, the **data, programs, and computational details sufficient to permit replication** of the reported results (检索于 2026-06；以官网为准). Elsevier's data-and-code availability framework applies; deposits typically go to a repository (e.g., **Mendeley Data** / Zenodo) and are linked from the article. Re-confirm on the official EER policy page whether there is **pre-acceptance verification by a data editor**, the exact deposit location, and the handling of restricted data — do **not** assert a verification step or repository that the current policy does not state. Build the package **as you go** so the deposit is not a scramble at acceptance.
+EER operates a **mandatory replication policy**: authors of accepted papers with empirical, simulation, or experimental content must provide, **prior to publication**, the **data, programs, and computational details sufficient to permit replication** of the reported results (检索于 2026-06；以官网为准). The policy says the materials are **posted with the final paper on the EER ScienceDirect website**, and asks for a **Readme PDF** that lists every file and explains how to replicate. If data are proprietary or files cannot be provided, **tell the editors at submission** (the 2024 guide: upload the policy questionnaire under "cover letter"); they decide whether the paper can be reviewed, exceptions are not considered later, and the programs are still required. Neither text mentions **verification by a data editor** — do **not** assert a verification step or repository that the current policy does not state. Build the package **as you go** so the deposit is not a scramble at acceptance.
 
 ## What to assemble
 
@@ -30,7 +30,7 @@ EER operates a **mandatory replication policy**: authors of accepted papers with
 - **Pinned environment**: package versions recorded (`requirements.txt`/`conda` for Python, `renv.lock` for R, recorded Stata `ssc`/`net` versions; `Project.toml`/`Manifest.toml` for Julia).
 - **Seeds set and reported** for simulation / bootstrap / randomization inference.
 
-### Documentation (README)
+### Documentation (README, as a PDF)
 - Software + versions; hardware/runtime notes; expected outputs mapped to **specific tables/figures**.
 - Any **partial-reproduction scope** (e.g., confidential data) stated honestly.
 - License for the code; data-use terms respected.
@@ -44,8 +44,8 @@ EER operates a **mandatory replication policy**: authors of accepted papers with
 - [ ] Seeds set and reported for all stochastic steps
 - [ ] README maps each script/output to specific exhibits; runtime noted
 - [ ] Data-availability statement matches the article and the deposit
-- [ ] Deposit location confirmed against the current EER/Elsevier policy (检索于 2026-06)
-- [ ] Restricted/proprietary data handled per policy; partial-repro scope documented
+- [ ] Current policy page re-read for how files are handed over (archive copies: posted with the paper on ScienceDirect)
+- [ ] Restricted/proprietary data flagged to the editors at submission; partial-repro scope documented
 
 ## Anti-patterns
 
@@ -58,7 +58,7 @@ EER operates a **mandatory replication policy**: authors of accepted papers with
 
 ## Worked vignette (illustrative)
 
-An applied-micro paper ships a single `.zip`: `00_run_all.do`, numbered `01_clean` → `05_tables`, a `data/raw` folder with a public extract plus a documented access path for the confidential employer–employee link, an `renv`-style version log of Stata packages, seeds fixed in the bootstrap, and a README mapping every do-file to the table/figure it produces and noting the confidential-data partial-reproduction scope. At acceptance the deposit goes to the repository the policy specifies and the article links it.
+An applied-micro paper ships a single `.zip`: `00_run_all.do`, numbered `01_clean` → `05_tables`, a `data/raw` folder with a public extract plus a documented access path for the confidential employer–employee link, an `renv`-style version log of Stata packages, seeds fixed in the bootstrap, and a README mapping every do-file to the table/figure it produces and noting the confidential-data partial-reproduction scope. The authors told the editors about the confidential link at submission; at acceptance the package goes to EER and is posted with the article.
 
 ## Output format
 
@@ -68,6 +68,6 @@ An applied-micro paper ships a single `.zip`: `00_run_all.do`, numbered `01_clea
 【Data】raw included OR restricted-access path documented? [Y/N]
 【Environment】versions pinned + seeds set/reported? [Y/N]
 【README】outputs mapped to exhibits + partial-repro scope? [Y/N]
-【Deposit】location confirmed vs current policy (检索于 2026-06)? [Y/N]
+【Handover】current policy re-read; restricted data flagged at submission? [Y/N]
 【Next step】eer-referee-strategy or eer-submission
 ```

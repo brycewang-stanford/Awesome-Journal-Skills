@@ -37,8 +37,8 @@ a fictional community, read against scholarship on the category of "domestic" or
 
 **What's wrong (against the pack's skills):**
 
-- **No point — it is a "this article examines" topic, not a claim** (`jaar-argument-development`: the #1
-  JAAR rejection trigger is description that never becomes an argument).
+- **No point — it is a "this article examines" topic, not a claim** (`jaar-argument-development`: JAAR
+  asks for a paper with "a point" and for less description).
 - **Subfield-bound** — "deserves to be better known," "fills a gap in the literature on this tradition"
   signals interest only to specialists in this community (`jaar-topic-selection`: a piece that matters to
   one subfield is **returned for reframing before review**).

@@ -27,7 +27,7 @@ before giving submission-ready advice.
 On 2026-07-09 direct fetches returned **HTTP 403**, so official pages were read through
 **search-engine renderings of the exact URLs** and cross-checked against the ACM Digital Library, IEEE
 Xplore, dblp and IEEE-RAS. That method produced a "mandatory" video figure and the wrong template
-options; both are corrected below. Facts that could not be pinned down are labeled **待核实**.
+options; both are corrected below. Facts that the official pages do not state are listed near the end.
 
 > Name-collision warnings. **THRI** (ACM *Transactions on Human-Robot Interaction*) and the
 > older **JHRI** (*Journal of Human-Robot Interaction*) are journals, **not** this conference —
@@ -52,6 +52,8 @@ options; both are corrected below. Facts that could not be pinned down are label
 | 9 | https://sigchi.org/events/hri-2027/ and https://sigchi.org/events/hri-2028/ | HRI 2027 and HRI 2028 dates and places | 2026-07-09 (2027 page); both read 2026-12-27 (direct fetch) |
 | 10 | https://humanrobotinteraction.org/2026/full-papers/ | HRI 2026 full-papers call (previous cycle) | 2026-07-09; re-read 2026-12-27 (direct fetch) |
 | 11 | https://humanrobotinteraction.org/2026/overview-of-review-process/ , https://humanrobotinteraction.org/2026/full-paper-reviewer-guidelines/ , https://humanrobotinteraction.org/2026/ | HRI 2026 review overview, reviewer guidelines and home page | 2026-07-09 |
+| 11a | https://humanrobotinteraction.org/2025/full-papers/ | HRI 2025 full-papers page with final review statistics: 458 abstracts, 400 complete submissions, 100 accepted, 16 of them first accepted conditionally | 2026-12-27 (direct fetch) |
+| 11b | https://humanrobotinteraction.org/2026/award-nominees/ | HRI 2026 best-paper nominees, listed by track | 2026-12-27 (direct fetch) |
 | 12 | https://dl.acm.org/doi/proceedings/10.1145/3757279 | HRI '26 proceedings in the ACM Digital Library (21st ACM/IEEE HRI) | 2026-07-09 |
 | 13 | https://www.ieee-ras.org/conferences-workshops/financially-co-sponsored/hri | IEEE-RAS financially co-sponsored listing: confirms ACM/IEEE dual sponsorship; accepted papers in ACM DL and IEEE Xplore | 2026-07-09 |
 | 14 | https://dblp.org/rec/conf/hri/RobinetteLAHW16.html | dblp record for a verified HRI conference full paper (Robinette et al., HRI 2016) used in the exemplars library | 2026-07-09 |
@@ -131,9 +133,12 @@ options; both are corrected below. Facts that could not be pinned down are label
 
 - 21st edition, theme "HRI Empowering Society," Edinburgh, March 16-19, 2026. Abstract 22 September
   2025, paper 30 September 2025 AoE; rebuttal about 12 November 2025 (sources 10, 11).
-- Reported selectivity: HRI 2025 accepted 100 of 400 full papers (25%) and HRI 2024 accepted 87 (about
-  24.7%), from secondary renderings — treat exact counts as reported.
-- Best-paper awards are given per track (source 11 and conference announcements).
+- HRI 2025 selectivity (source 11a): 458 abstracts, 400 complete submissions, **100 accepted (25%)**;
+  211 papers were discussed at the committee meeting and 317 had full rebuttals. **16 of the 100 were
+  first accepted conditionally.**
+- HRI 2024 accepted 87 (about 24.7%): from a secondary rendering, so treat it as reported. The HRI 2026
+  pages read give no count.
+- Best-paper awards are given per track (source 11b).
 
 ## No editor-in-chief; no journal continuity
 
@@ -145,13 +150,16 @@ Interaction) or the legacy **JHRI**, which are journals.
 
 ## Still cycle-volatile (verify every year; list re-checked 2026-12-27)
 
-- Every HRI 2028 date and rule except the place and conference dates — **待核实**, no call published.
-- Whether an edition uses shepherding or conditional acceptance — **待核实**; the HRI 2027 pages read do
-  not mention it.
-- Whether accepted papers can earn ACM artifact badges — **待核实**; the HRI 2027 pages read offer none.
+- Every HRI 2028 date and rule except the place and conference dates: no call is published
+  (https://humanrobotinteraction.org/2028/ returns 404). Recheck.
+- Whether an edition uses conditional acceptance: HRI 2025 did (source 11a); the HRI 2027 pages read do
+  not mention it or shepherding, and the HRI 2026 overview has the committee accept or reject.
+- Whether accepted papers can earn ACM artifact badges: the HRI 2027 pages read offer none.
   Data, code and replication work has the Short Contributions track instead.
-- Camera-ready mechanics (rights form, any separate IEEE step) — **待核实**; not on the pages read.
-- Exact acceptance counts per edition — **待核实** against the official program.
+- Camera-ready mechanics: the HRI 2027 full-papers page states only the date and the page limit. The
+  Late-Breaking Reports page says detailed camera-ready and ACM rights instructions are sent to
+  authors of accepted work. No HRI 2027 page read mentions a separate IEEE step.
+- Acceptance counts for HRI 2026 and HRI 2027: not stated on the pages read.
 - Removed 2026-12-27 (now verified): template class options, rebuttal length and format, video limits,
   the AI policy, the ethics reporting fields, and the camera-ready date.
 

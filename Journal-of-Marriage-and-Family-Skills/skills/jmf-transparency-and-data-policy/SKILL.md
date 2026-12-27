@@ -26,8 +26,8 @@ transparency around *access*, not redistribution. Live-check the current JMF/Wil
    synthesis articles confirming whether data are shared and how they can be accessed. Wiley's own pages
    disagree on JMF's tier (**Encourages** in the compliance table, **Expects** in the journal finder); both
    tiers need the statement. NCFR's style guide encourages, but does not require, sharing analysis code.
-3. **Analysis code.** Deposit code that regenerates the reported tables and figures in an approved
-   repository (e.g., **OSF**, **ICPSR**, Harvard Dataverse) where data terms allow. Master script +
+3. **Analysis code (encouraged, not required).** Deposit code that regenerates the reported tables and figures in a
+   public repository (e.g., **ICPSR**, Harvard Dataverse, Zenodo) or the online supplement where data terms allow. Master script +
    README + pinned versions + seeds.
 4. **Qualitative materials.** Share what the data terms and human-subjects protections allow (e.g.,
    coding schemes, excerpts, evidence tables), with access controls where needed; do not expose
@@ -105,7 +105,7 @@ illustrative placeholders to confirm against the provider.
 ```
 【Replication detail】sample/measures/coding documented? [Y/N]
 【Data availability statement】shared / restricted + access path drafted? [Y/N]
-【Code deposit】master script reproduces tables/figures (OSF/ICPSR/Dataverse)? [Y/N]
+【Code deposit】master script reproduces tables/figures (ICPSR/Dataverse/Zenodo)? [Y/N]
 【Restricted data】restriction note + access instructions + synthetic data?
 【Qualitative transparency】materials documented within human-subjects limits? [Y/N/NA]
 【Next】jmf-review-process

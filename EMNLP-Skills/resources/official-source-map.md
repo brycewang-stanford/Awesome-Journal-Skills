@@ -41,7 +41,7 @@ acceptance decisions. Reopen both the current `20XX.emnlp.org` calls and the liv
 and the ACL Anthology answered direct fetches; rows and facts carrying those dates were read that
 way. In July 2026 the network used for verification blocked those hosts, so anything still dated
 2026-07-08 only was read through search-engine renderings of the exact URLs. Every fact that
-could not be confirmed on an official surface is listed as 待核实 rather than asserted.
+could not be confirmed on an official surface is listed as open rather than asserted.
 
 ## Primary official sources
 
@@ -56,16 +56,21 @@ could not be confirmed on an official surface is listed as 待核实 rather than
 | 5 | https://aclrollingreview.org/authors and https://aclrollingreview.org/reviewing | Author-side mechanics: OpenReview submission; every submission gets an area chair plus a reviewer team and a meta-review; after a full review round authors either commit to a venue or revise and resubmit; resubmissions return to the same reviewers and AC where possible, with new reviewers forming an independent view before seeing prior reviews; reviewer scores since February 2025 include soundness, excitement, and an overall recommendation. Re-read 2026-12-27 on the author page: submission sites open about two weeks before a deadline; the Responsible NLP checklist is now a separate form due within 48 hours of the submission deadline; all authors need valid OpenReview profiles with ORCID within a week of it; there is "no longer compulsory reviewer registration for all authors"; the author response is limited to one general response plus one response per review, at most 5,000 characters each, text only — external links lead to desk rejection — and new results are allowed only as minor add-ons answering a reviewer's question; problems with a review go through the review-issue report form. **Caveat:** a banner on this page says its current version applies "until August'26 review cycle" and will be updated to match the sustainable-reviewing policy, so recheck the response rules before April 2027. | 2026-07-08; author page re-read 2026-12-27 |
 | 5a | https://aclrollingreview.org/reviewform | Current ARR review form: soundness, excitement and overall assessment, each on a 1-5 scale; overall 4 = "Conference", 3 = "Findings", 2 = "Resubmit next cycle", 1 = "Do not resubmit"; "the main criteria for Findings are soundness and reproducibility". | 2026-12-27 |
 | 5b | https://aclrollingreview.org/authorchecklist | ARR submission checklist: a wrongly filled Responsible NLP checklist has been a desk-rejection ground since December 2024; at submission the Acknowledgements section may contain only the generative-AI disclosure; references must be checked and support the claims they are cited for. | 2026-12-27 |
-| 6 | https://aclrollingreview.org/responsibleNLPresearch/ | The Responsible NLP Research checklist filed with every ARR submission as part of the submission form (re-read 2026-11-23: sections A limitations and risks, B scientific artifacts, C computational experiments, D human annotators/participants, E AI assistants; a justified "No" is not grounds for rejection, systematically missing justifications are); since December 2024 ARR desk-rejects submissions whose checklist is incorrect, incomplete, or misleading; EMNLP 2025 published the completed checklist as a paper appendix. | 2026-07-08 |
-| 7 | https://openreview.net/group?id=aclweb.org/ACL/ARR/2026/May | The live ARR May 2026 OpenReview group — the actual submission and review workflow location for EMNLP 2026 main-conference papers; the cycle recorded 17,087 submissions with expanded reciprocal-reviewing assignments. | 2026-07-08 |
+| 6 | https://aclrollingreview.org/responsibleNLPresearch/ | The Responsible NLP Research checklist filed with every ARR submission, now on a separate OpenReview form due within 48 hours of the submission deadline (source 5) (re-read 2026-11-23: sections A limitations and risks, B scientific artifacts, C computational experiments, D human annotators/participants, E AI assistants; a justified "No" is not grounds for rejection, systematically missing justifications are); since December 2024 ARR desk-rejects submissions whose checklist is incorrect, incomplete, or misleading; EMNLP 2025 published the completed checklist as a paper appendix. | 2026-07-08 |
+| 7 | https://openreview.net/group?id=aclweb.org/ACL/ARR/2026/May | The live ARR May 2026 OpenReview group — the actual submission and review workflow location for EMNLP 2026 main-conference papers. | 2026-07-08 |
 | 8 | https://2026.emnlp.org/calls/industry_track/ and https://openreview.net/group?id=EMNLP/2026/Industry_Track | EMNLP 2026 Industry Track: direct OpenReview submission (not through ARR), deadline June 16, 2026 AoE, scoped to NLP systems deployed under real-world constraints such as latency, cost, drift, maintenance, and evaluation without clean test sets. Re-read 2026-11-23: full papers capped at 6 pages (Limitations required and uncounted), one extra page (up to 7) at camera-ready. | 2026-07-08; re-read 2026-11-23 |
 | 8a | https://2026.emnlp.org/calls/demos/ | EMNLP 2026 System Demonstrations: OpenReview submission (`EMNLP/2026/System_Demonstration`), deadline July 10, 2026 AoE, no rebuttal; **single-blind**, with author names and affiliations in the paper; main paper up to 6 pages (desk rejection if longer), unlimited ethics statement and references, appendices up to 2 pages, one extra page on acceptance. | 2026-11-23 |
 | 9 | https://aclanthology.org/faq/copyright/ | ACL Anthology licensing: CC BY 4.0 for materials from 2016 onward (CC BY-NC-SA 3.0 before); the page names no author fee. | 2026-11-23 |
-| 9a | https://aclanthology.org/events/emnlp-2025/ and https://aclanthology.org/volumes/2025.findings-emnlp/ | ACL Anthology as the open-access proceedings home; EMNLP 2025 (Suzhou, November 4-9, 2025) as the size anchor: 1,810 main-conference papers, 1,406 Findings of EMNLP papers, 194 industry-track papers, 78 system demonstrations, 8 tutorial abstracts. | 2026-07-08 |
+| 9a | https://aclanthology.org/events/emnlp-2025/ and https://aclanthology.org/volumes/2025.findings-emnlp/ | ACL Anthology as the open-access proceedings home; EMNLP 2025 (Suzhou, November 4-9, 2025) as the size anchor: 1,809 main-conference papers, 1,405 Findings of EMNLP papers, 193 industry-track papers, 77 system demonstrations, 7 tutorial abstracts (front matter not counted). | 2026-07-08; counts re-read 2026-12-27 |
 | 10 | https://2020.emnlp.org/blog/2020-04-19-findings-of-emnlp/ | The founding definition of Findings of EMNLP: papers below the main-conference bar but judged solid, substantive, and novel enough to publish; indexed in the ACL Anthology as a companion volume; historically without a guaranteed presentation slot. | 2026-07-08 |
 | 11 | https://2026.emnlp.org/organization/ | EMNLP 2026 organizing committee, read directly 2026-11-23: General Chair André Martins (Instituto Superior Técnico, University of Lisbon); Program Chairs Hung-Yi Lee (National Taiwan University), Sunipa Dev (Google), Jessy Li (University of Texas at Austin), and Desmond Elliott (University of Copenhagen). The July rendering listed only three program chairs. Chairs rotate per edition — reconfirm before citing names. | 2026-07-08; re-read 2026-11-23 |
 | 11a | https://2027.emnlp.org/organization/ | "The EMNLP 2027 organizing committee will be announced soon." | 2026-12-27 |
 | 12 | https://www.aclweb.org/portal/content/joint-call-workshops-proposals-2027 | ACL-family Joint Call for Workshop Proposals 2027 (posted July 20, 2026): EMNLP 2027 to be a hybrid conference, physically in Mexico or Central America, tentatively early November 2027 (dates since fixed by source 1a); ACL 2027 Kyoto August 17-22, NAACL 2027 San Francisco June 1-5, EACL 2027 Athens March 9-14, 2027. | 2026-11-23; EMNLP lines re-read 2026-12-27 |
+| 13 | https://2026.emnlp.org/registration/ | EMNLP 2026 registration: main-conference paper registration due September 11, 2026 AoE, workshop papers and early attendee registration September 24; author/presenter fees; separate paper presentation fee; 2026 ACL membership required. | 2026-12-27 |
+| 14 | https://2026.emnlp.org/program/ | EMNLP 2026 program: day split and the Findings poster session. | 2026-12-27 |
+| 15 | https://2026.emnlp.org/visa/ and https://2026.emnlp.org/program/awards_papers/ | Visa-letter procedure; award list (the award page cites no rules; ACL's general policy for its conferences is https://www.aclweb.org/adminwiki/index.php/ACL_Conference_Awards_Policy). | 2026-12-27 |
+| 16 | https://aclrollingreview.org/exemptions2025 | ARR reviewer exemption policy that applied to the May 2026 cycle; its banner says the sustainable reviewing policy replaces it from October 2026. | 2026-12-27 |
+| 17 | https://aclanthology.org/events/emnlp-2026/ and its volume pages (for example https://aclanthology.org/volumes/2026.emnlp-main/ and https://aclanthology.org/volumes/2026.findings-emnlp/) | EMNLP 2026 size, as printed on each volume page: 2,704 main-conference papers, 2,478 Findings, 266 industry, 86 demos (front matter not counted). | 2026-12-27 |
 
 ## EMNLP 2027: what is known (checked 2026-12-27)
 
@@ -96,8 +101,19 @@ could not be confirmed on an official surface is listed as 待核实 rather than
 - **All authors had to sign up to review** (or serve as AC/SAC); highly irresponsible
   reviewers may become ineligible to submit or commit in the next ARR cycle. Accepted
   papers had to be presented to appear in the proceedings, with at least one presenting
-  author registered by the early-registration deadline; hybrid presentation was offered
-  (EMNLP 2026 call, re-read 2026-11-23).
+  author registered; hybrid presentation was offered (EMNLP 2026 call, re-read 2026-11-23).
+  The call named the early-registration deadline; the later registration page set
+  **September 11, 2026** for main-conference papers and September 24 for early attendee
+  registration (source 13). Findings papers were the exception: an unpresented one stayed in
+  the proceedings without a paper fee.
+- **Registration cost, EMNLP 2026** (source 13): full in-person author registration $550
+  (student), $850 (academic), $1,150 (industry). The paper presentation fee is $200 in person or
+  $100 virtual for the first one or two papers; six papers at most per registration. The author
+  rate is exactly that fee above the early attendee rate ($350 / $650 / $950), so it appears to
+  include the fee already; the page does not say so outright.
+- **Program** (source 14): October 24 registration and welcome reception; October 25-27 main
+  conference; October 28 workshops and tutorials; October 29 workshops. A Findings poster session
+  ran on October 27, 12:30-14:00.
 - The May 2026 ARR cycle feeds two conferences (EMNLP 2026 and AACL-IJCNLP 2026);
   authors declared their intended venue at submission time.
 - Format under ARR: ACL style templates only; long papers ≤ 8 content pages, short
@@ -122,7 +138,7 @@ could not be confirmed on an official surface is listed as 待核实 rather than
   without a guaranteed presentation slot.
 - EMNLP 2026 runs an Industry Track with direct OpenReview submission, deadline
   June 16, 2026 AoE, focused on production constraints; recent EMNLP editions also
-  ran a System Demonstrations track (78 demo papers in 2025).
+  ran a System Demonstrations track (77 demo papers in 2025).
 - The 2026 CFP explicitly warns against thinly sliced contributions, hallucinated
   citations, and entirely AI-generated papers, while permitting AI writing
   assistance.
@@ -132,30 +148,31 @@ could not be confirmed on an official surface is listed as 待核实 rather than
   General Chair and Program Chairs, and ARR has its own rotating editors-in-chief
   independent of any single conference.
 
-## Reported but not directly confirmed (treat as 待核实)
+## Settled on 2026-12-27
 
-- The exact split of workshop, tutorial, and main-session days inside the
-  October 24-29 window.
+- **Findings presentation:** the 2026 call does not mention it, but the program had a Findings
+  poster session and presenting was optional (sources 13, 14).
+- **Reviewing exemptions in 2026** (source 16): serving as an AC/SAC, or as a program, local or
+  general chair of the same or a related venue, or as editor-in-chief of a major journal; medical
+  emergency, parental or family medical leave, or another emergency; lack of expertise case by case.
+  Vacation, sabbatical, a job change, exams, administrative posts and reviewing for conferences
+  whose service dates do not overlap did not count. The policy ends with the October 2026 rules (source 3a).
+- **May 2026 cycle size:** ARR's own post says "~17K May 2026 submissions" (source 3a). An exact
+  count quoted earlier in this pack is not on a readable official page and has been dropped.
+- **Ethics review:** papers flagged by reviewers or ACs go to the ARR Ethics Advisory Committee
+  (source 3). EMNLP 2026 named two Ethics Chairs, Anil Ramakrishna and Giuseppe Attanasio
+  (source 11); its call describes no separate conference-side process.
+- **Visa letters 2026:** requested through the conference's form or registration (source 15).
+- **Article-processing charge and submission fee:** none is stated on the EMNLP or ARR pages.
+  OpenReview's fee page (https://openreview.net/legal/payments) describes a standard US$20
+  per-paper fee at *participating* venues, each of which states its fee in its call.
 
-## Not found / still cycle-volatile (待核实 every cycle)
+## Still cycle-volatile (recheck each cycle)
 
-- Whether Findings of EMNLP 2026 papers receive any presentation option (poster,
-  virtual session, or workshop presentation) — the 2026 call does not mention Findings
-  (re-checked 2026-11-23).
-- Exemptions from the all-authors reviewing obligation for EMNLP 2026: the call points to an ARR
-  "Author Reviewer Exemption Policy" page, which was not read for this map.
-- The 17,087 May 2026 cycle submission count: the OpenReview group page did not render
-  its content on 2026-11-23. ARR's own post gives "~17K May 2026 submissions" (source 3a).
 - EMNLP 2027: call text, chairs, tracks, the city and country of the venue, every date after the
-  April 5 submission deadline, whether papers from earlier ARR cycles can be committed, and whether
-  another conference shares the cycle.
-- Whether ARR will charge a submission fee in 2027. No ARR or EMNLP page read on 2026-12-27
-  mentions one; OpenReview's fee page (https://openreview.net/legal/payments) describes a standard
-  US$20 per-paper fee at *participating* venues, each of which states its fee in its call.
-- Ethics-review mechanics for 2026 (ARR flags submissions to an ethics committee;
-  the conference-side process and outcomes were not directly verifiable).
-- Award mechanics, ACL membership or registration fees, any article-processing charge
-  (none is stated on the official pages), and visa-letter procedures.
+  April 5 submission deadline, whether papers from earlier ARR cycles can be committed, whether
+  another conference shares the cycle, registration fees, and visa procedure. None was published on
+  2026-12-27.
 - All future-cycle dates, page caps, checklist wording, and OpenReview group IDs (OpenReview's
   public API returned no `aclweb.org/ACL/ARR/2027/April` group on 2026-12-27).
 
@@ -176,6 +193,7 @@ python3 tools/venue_rules.py --check fails if the two disagree.
     "main_text_pages_max": {"value": 8, "source": "https://aclrollingreview.org/cfp", "note": "EMNLP 2026 edition (ARR May 2026 cycle); long papers 8 content pages, short papers 4; accepted papers get one extra page (9 / 5); exceeding the limit is desk rejection. ARR CFP re-read 2026-12-27. EMNLP 2027 (ARR deadline April 5, 2027) has no published call yet."},
     "page_limit_includes_references": {"value": false, "source": "https://aclrollingreview.org/cfp", "note": "references, the Limitations section, an end-placed ethics section and double-column appendices are uncounted"},
     "review_mode": {"value": "double-blind", "source": "https://2026.emnlp.org/calls/main_conference_papers/", "note": "EMNLP 2026; no anonymity period, non-anonymous preprints allowed"},
+    "blind_acknowledgments": {"value": "ai-disclosure-only", "source": "https://aclrollingreview.org/authorchecklist", "note": "ARR author checklist: 'The acknowledgements section contains only disclosures of generative AI use'; people and grants wait for the camera-ready, and with no AI use to disclose the section is left out"},
     "required_statements": {"value": ["limitations"], "source": "https://aclrollingreview.org/cfp", "note": "a section titled 'Limitations' at the end of the paper before the references, uncounted (desk rejection if missing); ethics statement optional"},
     "separate_upload_statements": {"value": ["reproducibility_checklist"], "source": "https://aclrollingreview.org/authors", "note": "the Responsible NLP checklist is a separate OpenReview form due within 48 hours of the submission deadline, not a part of the PDF; incorrect or misleading answers can mean desk rejection"},
     "conditional_statements": {"value": ["ai_use_disclosure"], "source": "https://aclrollingreview.org/cfp", "note": "AI writing/coding assistance beyond grammar and spell checkers must be disclosed in the Responsible NLP checklist, with details in the Acknowledgements"},

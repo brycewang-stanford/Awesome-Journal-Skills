@@ -17,7 +17,7 @@ phase, that instruction supersedes everything here; check it first.
 ## Preemptive rebuttal: the objection inventory
 
 Since answers must ship inside the PDF, build the rebuttal *before* submission.
-Two weeks out, run an adversarial read with coauthors playing three WSDM
+Eight weeks out, run an adversarial read with coauthors playing three WSDM
 reviewer archetypes - the IR-methods specialist, the applied/industry reader,
 and the graph/social-data reader - and log every objection in an inventory:
 

@@ -37,7 +37,7 @@ When two reviewers want opposite things, **do not silently side with one**. Stat
 
 ## Length discipline across rounds
 
-Revisions add text; the **50-page inclusive limit still binds**. As you add theory, analyses, and exhibits, move secondary material to the online supplement and trim the literature review. Note in the cover letter where added detail lives (main text vs. supplement) so reviewers can find it without inflating the main file.
+Revisions add text; the **50-page inclusive limit still binds**. As you add theory, analyses, and exhibits, move secondary material to the online supplement (allowed from the first revision, uploaded as a separate file) and trim the literature review. Note in the cover letter where added detail lives (main text vs. supplement) so reviewers can find it without inflating the main file.
 
 ## Sample response entry (illustrative)
 

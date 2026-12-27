@@ -19,22 +19,23 @@ powered**, and **transparent**. Knowing this lets you pre-empt the common reject
 
 1. **Anonymized review.** Initial submissions are anonymized; keep author identity out of the
    manuscript and out of repository links (see `psci-submission`).
-2. **Editorial triage.** Editors assess impact, breadth, robustness, and fit; the very tight format
+2. **Editorial triage.** At least two editorial-team members usually read the paper first. Editors assess impact, breadth, robustness, and fit; the very tight format
    means weak-fit or thin papers may be declined without full review.
 3. **External review** assesses theoretical contribution, design and power, analysis and disclosure,
    and the strength of the claim relative to the evidence.
-4. **Transparency is graded.** The **Research Transparency Statement** is shared with reviewers, and
+4. **Transparency counts.** The **Research Transparency Statement** is shared with editors and reviewers, and
    "**limits on transparency will be a factor in editorial decisions**"; **preregistration quality**
    is also weighed.
 5. **Decisions.** Reject, revise and resubmit, or accept; expect substantive revision and frequent
-   requests for added robustness, disclosure, or analyses.
+   requests for added robustness, disclosure, or analyses. Acceptance is first **conditional**: STAR editors
+   then check transparency and computational reproducibility before final acceptance.
 
 ## Registered Reports route (strongest for confirmatory claims)
 
 - **Stage 1**: theory + design + analysis plan reviewed **before** data; in-principle acceptance
   commits the journal regardless of outcome if you follow the plan. **Stage 2** reports the results.
   This route protects against publication bias and is well suited to confirmatory and replication work
-  (and **RR with Existing Data** for prior-collected data).
+  (and **RR with Existing Data** for existing data the authors have not yet had access to).
 
 ## Shape the paper to pass
 
@@ -53,7 +54,7 @@ current categories and limits against the journal's submission guidelines, but r
 | Surprising effect, single small study, no preregistration | declined or RR suggestion | add internal replication; preregister; report power |
 | Narrow-paradigm result, no broad-relevance argument | desk reject (fit) | state who outside the subarea inherits the claim |
 | "Data available on request," no DOIs | returned for compliance | deposit with persistent IDs before submitting |
-| Over the word format, exhibits dumped at the end | returned to author | design to the format; embed exhibits |
+| Over the word format | returned to author | design to the format from the start |
 | p-values and stars, no effect sizes/CIs | thin-evidence flag | estimation-first reporting |
 
 ## Worked micro-example (illustrative triage)
@@ -62,7 +63,7 @@ current categories and limits against the journal's submission guidelines, but r
 Manuscript: two preregistered attention studies (N = 240; N = 300),
             open data + materials with DOIs, effect sizes + CIs.
 Editor read: impact (load-bearing premise), breadth (clinical inheritance),
-            robustness (internal replication), transparency (graded — strong).
+            robustness (internal replication), transparency (strong).
 Likely route: external review, probable R&R for added robustness/disclosure.
 Counter-case: same finding, one N = 45 study, no prereg, request-only data
             → likely declined without full review.
@@ -72,7 +73,7 @@ Counter-case: same finding, one N = 45 study, no prereg, request-only data
 
 - A powered internal replication is the single strongest signal you can send; it converts "interesting
   but fragile" into "credible."
-- Transparency is graded, not pass/fail — a candid exemption with an access path reads better than
+- Transparency is weighed case by case, not pass/fail — a candid exemption with an access path reads better than
   silent opacity. Preregistration *quality* (specific, dated, followed) matters more than its presence.
 - Registered Reports are the venue's structural answer to publication bias; choosing the route after
   data exist defeats its purpose and reviewers will say so.

@@ -19,7 +19,8 @@ proceedings are published open-access by IFAAMAS.
 - Check proceedings metadata: title, abstract, author order and ORCID, subject areas,
   bibliography, and any required copyright or release form.
 - Integrate every rebuttal-stage promise without expanding the accepted contribution: a
-  wording fix, a moved assumption, or an added caption line - not a new experiment.
+  wording fix, a moved assumption, or an added caption line - not a new experiment
+  the area chair did not ask for.
 - Prepare the public artifact: repository, multiagent environments, opponent/population sets,
   seeds, checkpoints, and an archival citation, now that anonymity no longer applies.
 - Archive the revised supplement openly (IFAAMAS does not publish it) and cite it in the

@@ -13,7 +13,7 @@ OpenReview 投稿及其必需的 endmatter 声明；应对 **Accept / Revise（m
 6 月 21-24 日**）：直接读取了 FAccT 2027 的 Call for Papers、Author Guide 与 Reviewer Guide，
 facctconference.org 首页，FAccT Blog 关于 2027 时间线与流程变化的文章，以及 OpenReview FAccT 2027
 group。FAccT 2026 页面（CFP、committees、CRAFT 与 Doctoral Colloquium call）作为历史一并复读；ACM DL
-仍返回 403，故 FAccT '26 proceedings 的 DOI 经 Crossref 确认。完整记录（含所有 待核实 项）见
+仍返回 403，故 FAccT '26 proceedings 的 DOI 经 Crossref 确认。完整记录（含唯一仍 待核实 的条目：2027 Program Chairs 名单）见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 > 沿革提醒：本会议 2018-2020 年名为 **FAT\***（FAT\* 2018 收录于 **PMLR vol 81**；FAT\* 2019 为
@@ -72,7 +72,7 @@ group。FAccT 2026 页面（CFP、committees、CRAFT 与 Doctoral Colloquium cal
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 十个带 URL 与访问日期的来源；已核验 2026 事实；访问方式说明；明确的 待核实 清单。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 二十二个带 URL 与访问日期的来源；已核验 2027 事实；访问方式说明；未决/需复查清单。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 官方入口与网关阻断时的交叉核对来源，以及作者端核查清单。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 五篇经存档核验的 FAccT/FAT\* 论文，覆盖五种贡献形态与学科，附自检问题与同类混淆防护。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 虚构福利审计研究的摘要与引言按 FAccT 弧线重写，before → after。 |
@@ -132,8 +132,8 @@ FAccT-Skills/
 
 ## FAccT 2027 锚点事实（周期快照，非永久规则）
 
-- FAccT 2027 为**第 10 届**：**葡萄牙波尔图**，**2027 年 6 月 21-24 日**。摘要注册
-  **2026-10-27**；论文 **2026-11-03**（截至 2026-11-24 均已过）；首轮决定（Accept / Revise major
+- FAccT 2027 为**第 10 届**：**葡萄牙波尔图（Hilton Porto Gaia，Vila Nova de Gaia）**，**2027 年 6 月 21-24 日**。摘要注册
+  **2026-10-27**；论文 **2026-11-03**（均已过）；首轮决定（Accept / Revise major
   或 minor / Reject）**2026-12-22**；修改稿 + rebuttal **2027-01-28**；最终通知 **2027-03-23**；
   camera-ready **待定（TBD）**。CFP 所列 Program Chairs：Remi Denton、David Leslie、Aurelia
   Tamò-Larrieux、Isabel Valera（一篇博客署名为另外四人 —— 待核实）；General Chairs 尚未公布。
@@ -155,8 +155,8 @@ FAccT-Skills/
    anonymity、Revise 轮、必需的 Generative AI Usage Statement）。
 2. **转述事实** —— 仅经二手渠道读到并如实标注（如 FAccT '26 proceedings DOI：ACM DL 拒绝自动访问，
    经 Crossref 确认）。
-3. **核验期不可确定项** —— 明确标为 待核实（如相互矛盾的 2027 Program Chairs 名单、2027
-   camera-ready 日期、General Chairs、2027 CRAFT/Doctoral Colloquium call、2027 APC 补贴）。
+3. **未决项** —— 两个官方页面相互矛盾（2027 Program Chairs 名单，待核实），或截至 2026-12-28 尚未
+   公布（2027 camera-ready 日期、General Chairs、2027 CRAFT/Doctoral Colloquium call、2027 APC 补贴）。
 
 若任何陈述以第 1 类口吻呈现第 2/3 类内容，视为 bug，对照官方页面修正。
 

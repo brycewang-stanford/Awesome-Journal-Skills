@@ -111,4 +111,4 @@ illustrative.)
 ## Supplementary resources
 
 - [`../../resources/external_tools.md`](../../resources/external_tools.md) — added-analysis and robustness tooling for the revision
-- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — *Governance* decision categories and resubmission policy
+- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — criteria to meet before a revision (title, abstract, word count), Data Availability Statement

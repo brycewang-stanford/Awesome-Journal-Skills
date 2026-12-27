@@ -88,9 +88,13 @@ Primary source map for Games and Economic Behavior (GEB)-specific facts encoded 
 
 ## Unverified / check before relying on it
 
-- Current editor-in-chief, Editors and Advisory Editors after November 15, 2026.
+- Current editor-in-chief, Editors and Advisory Editors after November 15, 2026 (待核实). Tried again
+  2026-12-28: a search rendering of the ScienceDirect editorial-board page still lists Hervé Moulin; its only
+  "new editor-in-chief" announcement is the one from 2020; the Game Theory Society home and news pages (read
+  directly) name no successor; three searches found none.
 - Whether new submissions are being assigned to academic editors or to Elsevier staff.
-- Any manuscript-length limit: none appears in the Guide text read, but the current page could not be read in full.
+- Any manuscript-length limit: the March 2024 Guide, read in full, states none (#2, 2026-12-28). None appears in
+  the renderings of the current Guide, which could not be read in full.
 
 ## Machine-readable submission rules
 

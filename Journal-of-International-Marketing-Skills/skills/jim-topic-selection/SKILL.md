@@ -60,7 +60,7 @@ Write the one-sentence boundary claim now; the cover letter and introduction wil
 
 ## Anti-patterns
 
-- "Prior work studied X in the West; we study X in country Y" — new-context replication, JIM's most common desk reject
+- "Prior work studied X in the West; we study X in country Y" — new-context replication, a likely desk reject at JIM
 - Choosing countries by data convenience and inventing the cultural story afterwards
 - Framing an international *business* question (FDI, governance, HQ-subsidiary politics) with a thin marketing veneer
 - A 40-country secondary dataset with no theory about why country membership matters

@@ -6,7 +6,7 @@
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Journal](https://img.shields.io/badge/journal-Criminology-1f3a5f)](https://onlinelibrary.wiley.com/journal/17459125)
-[![Field](https://img.shields.io/badge/field-Criminology-1f6feb)](https://asc41.org/publications/criminology-an-interdisciplinary-journal/)
+[![Field](https://img.shields.io/badge/field-Criminology-1f6feb)](https://asc41.org/criminology-an-interdisciplinary-journal/)
 [![Claude Code](https://img.shields.io/badge/agent-Claude%20Code-cc785c)](https://github.com/anthropics/claude-code)
 
 English | [简体中文](README.zh-CN.md)
@@ -57,7 +57,7 @@ credible **data-and-transparency** path.
 - **Research Notes** — focused, self-contained contributions; *Criminology* hosts a distinct Research Note
   track: strictly **5,000 words** including abstract, notes and references, and at most **two** figures or tables
   combined.
-- **Replication / reappraisal** studies — re-examining or reproducing an influential published finding.
+- **Replication / reappraisal** studies — re-examining or reproducing an influential published finding (not a separate article category; submit as an Article or Research Note).
 
 ---
 
@@ -161,7 +161,7 @@ on `crim-research-design` + `crim-data-and-transparency`.
 - [awesome-journal-skills](https://github.com/brycewang-stanford/awesome-journal-skills) — Index of journal-specific skill packs
 - [Criminology (Taylor & Francis Online)](https://www.tandfonline.com/journals/ucrm20) — publisher home from January 2027
 - [Criminology (Wiley Online Library)](https://onlinelibrary.wiley.com/journal/17459125) — publisher home through 2026
-- [Criminology at ASC](https://asc41.org/publications/criminology-an-interdisciplinary-journal/) — owner, scope, editors
+- [Criminology at ASC](https://asc41.org/criminology-an-interdisciplinary-journal/) — owner, scope, editors
 
 ---
 

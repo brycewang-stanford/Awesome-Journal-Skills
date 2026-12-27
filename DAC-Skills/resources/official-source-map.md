@@ -1,12 +1,12 @@
 # Official Source Map - DAC (Design Automation Conference)
 
 Access date: 2026-07-09 (dead links re-checked 2026-11-23). Moved to the DAC 2027 call and
-**re-verified 2026-11-24** against the live `dac.com/2027` pages: the home page, the Call for
+**re-verified 2026-12-27** (first read 2026-11-24) against the live `dac.com/2027` pages: the home page, the Call for
 Contributions, the Research Manuscript Submissions page (format, rules, AI policy, timeline,
 FAQ, TPC chairs), the Engineering Track Presentations page, the Committees page and the
 `softconf.com/dac27/research` portal, all fetched directly (HTTP 200).
 
-**Edition status, checked 2026-11-24.** The live edition is **DAC 2027**, the **64th**
+**Edition status, checked 2026-12-27.** The live edition is **DAC 2027**, the **64th**
 Design Automation Conference ("The Chips to Systems Conference"), **July 11-14, 2027 at the
 San Jose Convention Center, San Jose, California** (source 1). Its Call for Contributions is
 published and says "Submissions are now open" for the Research Track, Engineering Track,
@@ -35,7 +35,7 @@ against the ACM Digital Library DAC proceedings, dblp, and IEEE CEDA event listi
 2026-11-24 the `dac.com/2027` pages, the live `dac.com/2026` guidelines page, the
 `softconf.com/dac27/research` portal and the Wayback Machine copy of the DAC 2026 FAQ were all
 fetched **directly with `curl -sL`** (HTTP 200) and read as text. Facts that could not be pinned
-to an official page are labeled **待核实**. Two name-collision guards: (1) **ASP-DAC** (Asia and
+to an official page are listed as open near the end of this map. Two name-collision guards: (1) **ASP-DAC** (Asia and
 South Pacific Design Automation Conference) and **DATE** (Design, Automation and Test in Europe)
 are *sibling but distinct* EDA conferences with their own calls and deadlines — no fact here
 derives from them; (2) "DAC" also abbreviates *digital-to-analog converter* in circuit papers —
@@ -45,12 +45,12 @@ an in-scope research topic, not this conference.
 
 | # | Source URL | What it verifies | Access date |
 |---|---|---|---|
-| 1 | https://dac.com/2027 | DAC 2027 (64th, per the site logo) home: July 11-14, 2027, San Jose Convention Center, San Jose, California; "Submissions are now open for the Research Track, Engineering Track, Workshops/Tutorials, DAC Pavilion, and Exhibitor Forum"; sponsored by ACM and IEEE, supported by ACM SIGDA and IEEE CEDA | 2026-11-24 |
-| 2 | https://dac.com/2027/authors/call-for-contributions | DAC 2027 Call for Contributions: Research Manuscript Submissions, Research Special Sessions, Research Panels, Tutorials, Workshops, Engineering Track Presentations, Engineering Track Special Sessions, DAC Pavilion, Exhibitor Forum; topics of interest AI, Design, EDA, Security, Systems (no Late Breaking Results or artifact track listed) | 2026-11-24 |
-| 3 | https://dac.com/2027/program/research-manuscript-submissions | DAC 2027 Research Manuscripts: two-stage submission (abstract of approximately 100 words + all co-authors by Nov 11, 2026; manuscript by Nov 18, 2026, 5:00 pm US Pacific); up to 6 pages plus 1 references-only page, double-column, 9 or 10-pt, PDF only, **IEEE Templates**; double-blind (no names/affiliations, third-person self-citation, no "omitted for blind review", author-free PDF metadata); at most 20 manuscripts per author; TPC COI declaration; disclosure of related unpublished work; arXiv allowed; AI-content disclosure section; LLM review-support pilot; IEEE Copyright Form; publication in IEEE Xplore and ACM Digital Library contingent on registration and poster-session presentation; acceptance 20-25%; timeline; WIP poster invitations; TPC Chair and Co-Chairs | 2026-11-24 |
-| 4 | https://dac.com/2027/program/engineering-track-presentations | DAC 2027 Engineering Tracks (Back-End Design, Front-End Design, IP, Systems and Software): submission deadline Jan 11, 2027; accept/reject Mar 8, 2027; presenter registration by Apr 10, 2027 | 2026-11-24 |
-| 5 | https://dac.com/2027/about/committees | DAC 2027 committees: General Chair David Pan; TPC Chair Ambar Sarkar; TPC Co-Chairs Jiang Hu and Rajiv Joshi; a separate Engineering Program Chair (Henning Spruth) and Engineering Track Committee; ACM SIGDA and IEEE CEDA representatives | 2026-11-24 |
-| 6 | https://softconf.com/dac27/research | DAC 2027 research submission portal (Softconf/START `dac27`); the portal banner reads "June 11-14, 2027", which contradicts dac.com — dac.com's July 11-14, 2027 is treated as controlling | 2026-11-24 |
+| 1 | https://dac.com/2027 | DAC 2027 (64th, per the site logo) home: July 11-14, 2027, San Jose Convention Center, San Jose, California; "Submissions are now open for the Research Track, Engineering Track, Workshops/Tutorials, DAC Pavilion, and Exhibitor Forum"; sponsored by ACM and IEEE, supported by ACM SIGDA and IEEE CEDA | 2026-12-27 |
+| 2 | https://dac.com/2027/authors/call-for-contributions | DAC 2027 Call for Contributions: Research Manuscript Submissions, Research Special Sessions, Research Panels, Tutorials, Workshops, Engineering Track Presentations, Engineering Track Special Sessions, DAC Pavilion, Exhibitor Forum; topics of interest AI, Design, EDA, Security, Systems (no Late Breaking Results or artifact track listed) | 2026-12-27 |
+| 3 | https://dac.com/2027/program/research-manuscript-submissions | DAC 2027 Research Manuscripts: two-stage submission (abstract of approximately 100 words + all co-authors by Nov 11, 2026; manuscript by Nov 18, 2026, 5:00 pm US Pacific); up to 6 pages plus 1 references-only page, double-column, 9 or 10-pt, PDF only, **IEEE Templates**; double-blind (no names/affiliations, third-person self-citation, no "omitted for blind review", author-free PDF metadata); at most 20 manuscripts per author; TPC COI declaration; disclosure of related unpublished work; arXiv allowed; AI-content disclosure section; LLM review-support pilot; IEEE Copyright Form; publication in IEEE Xplore and ACM Digital Library contingent on registration and poster-session presentation; acceptance 20-25%; timeline; WIP poster invitations; TPC Chair and Co-Chairs | 2026-12-27 |
+| 4 | https://dac.com/2027/program/engineering-track-presentations | DAC 2027 Engineering Tracks (Back-End Design, Front-End Design, IP, Systems and Software): submission deadline Jan 11, 2027; accept/reject Mar 8, 2027; presenter registration by Apr 10, 2027 | 2026-12-27 |
+| 5 | https://dac.com/2027/about/committees | DAC 2027 committees: General Chair David Pan; TPC Chair Ambar Sarkar; TPC Co-Chairs Jiang Hu and Rajiv Joshi; a separate Engineering Program Chair (Henning Spruth) and Engineering Track Committee; ACM SIGDA and IEEE CEDA representatives | 2026-12-27 |
+| 6 | https://softconf.com/dac27/research | DAC 2027 research submission portal (Softconf/START `dac27`); the portal banner reads "June 11-14, 2027", which contradicts dac.com — dac.com's July 11-14, 2027 is treated as controlling | 2026-12-27 |
 | 7 | https://www.ieee.org/conferences/publishing/templates | IEEE conference templates that the DAC 2027 research page links as the required template | 2026-11-24 (link target taken from source 3) |
 | 8 | https://dac.com/2026/speaker-resource-center/research-manuscripts-guidelines | DAC 2026 (history): 6+1 pages, double-column, 9-10 pt, **ACM Templates**; "ACM is the 2026 copyright holder for 63DAC"; ACM Copyright Form; ACM Open Access/APC notice | 2026-07-09; re-read 2026-11-24 |
 | 9 | https://web.archive.org/web/20251109213124/https://dac.com/2026/authors/research-frequently-asked-questions (Wayback Machine snapshot of 2025-11-09; the live page returns 404) | DAC 2026 FAQ (history): two-stage submission, double-blind rules, COI; its "follow the IEEE style template" sentence contradicted source 8 — see the template note below | 2026-07-09; archive re-read 2026-11-24 |
@@ -109,8 +109,8 @@ an in-scope research topic, not this conference.
   from a fixed list (form fields, not manuscript keywords).
 - **AI/LLM policy** (source 3): DAC follows ACM/IEEE policy. Content generated by LLMs (text,
   figures, images, code) must be disclosed in a separate section headed **"Content Generated by
-  AI"**, naming the LLMs and the sections affected; editing, grammar, translation and knowledge
-  retrieval need no disclosure (recommended). LLMs cannot be authors. DAC 2027 also runs a
+  AI"**, naming the LLMs and the sections affected, with a brief explanation of the level of AI use
+  (re-read 2026-12-28); editing, grammar, translation and knowledge retrieval need no disclosure (recommended). LLMs cannot be authors. DAC 2027 also runs a
   **controlled LLM pilot**: organizers generate one report per paper after human reviews are
   locked, used only as a reference in PC discussion; it does not score or decide.
 - **Selection criteria** (source 3): technical quality; originality with comparisons to other
@@ -136,7 +136,7 @@ an in-scope research topic, not this conference.
   Software; no manuscript, no publication; deadline **January 11, 2027**), which have their own
   **Engineering Program Chair and Engineering Track Committee**; plus Research Special Sessions,
   Research Panels, Tutorials, Workshops, Engineering Special Sessions, DAC Pavilion and Exhibitor
-  Forum. The DAC 2027 call lists **no Late Breaking Results track** as of 2026-11-24
+  Forum. The DAC 2027 call lists **no Late Breaking Results track** as of 2026-12-27
   (`dac.com/2027/late-breaking-results` returns 404); DAC 2026 ran one (source 11).
 - **Awards:** the ACM/IEEE **A. Richard Newton Technical Impact Award in EDA** honors a
   peer-reviewed ACM/IEEE paper ≥10 years old for lasting impact (not a best-paper prize); the DAC
@@ -182,18 +182,22 @@ under ACM SIGDA and IEEE CEDA. DAC charges no submission fee or APC on its resea
 funded by registration and its large industry exhibition, and each accepted paper requires one
 full Speaker Registration (source 3).
 
-## Still cycle-volatile / 待核实
+## Still cycle-volatile (list re-checked 2026-12-27)
 
-- The full DAC 2027 TPC subcommittee roster (the Committees page shows chairs only in the fetched
-  text) — **待核实**.
-- The exact IEEE template variant and any copyright-notice wording for the DAC 2027 final version
-  (the research page links the generic IEEE templates page and says the IEEE Copyright Form is
-  emailed in March) — **待核实** until the proceedings instructions are published.
-- Whether DAC 2027 will add a Late Breaking Results call later in the cycle (none listed on
-  2026-11-24) — **待核实**.
+- **TPC roster: not published.** The Committees page (https://dac.com/2027/about/committees, read 2026-12-27) names the
+  chairs and shows a "Technical Program Committee" button that is switched off and has no link.
+  Recheck before relying on a member's name.
+- **Final-version template and copyright notice: not stated.** The research page (https://dac.com/2027/program/research-manuscript-submissions,
+  read 2026-12-27) links the generic IEEE templates page, names no template
+  variant and prints no notice wording. It says the IEEE Copyright Form is emailed to the contact
+  author in March. The proceedings manuscript is due March 31, 2027; follow the instructions sent then.
+- **Late Breaking Results: none announced.** The Call for Contributions (https://dac.com/2027/authors/call-for-contributions,
+  read 2026-12-27) lists nine contribution types and no Late Breaking Results;
+  `dac.com/2027/late-breaking-results` returns 404. Recheck during the cycle.
 - The softconf portal banner's "June 11-14, 2027" versus dac.com's "July 11-14, 2027" — recorded
   as a portal typo; dac.com controls.
-- Next edition (DAC 2028): not checked.
+- Next edition (DAC 2028): not announced. https://dac.com/about/future-dac-conferences lists only DAC
+  2027, and `dac.com/2028` returns 404 (both read 2026-12-27).
 
 ## Machine-readable submission rules
 
@@ -204,7 +208,7 @@ python3 tools/venue_rules.py --check fails if the two disagree.
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "DAC 2027",
-  "verified": "2026-11-24",
+  "verified": "2026-12-27",
   "rules": {
     "main_text_pages_max": {"value": 6, "source": "https://dac.com/2027/program/research-manuscript-submissions", "note": "DAC 2027 Research Manuscript: 6 pages excluding references, plus 1 additional references-only page; any other content on the reference page means desk rejection"},
     "page_limit_includes_references": {"value": false, "source": "https://dac.com/2027/program/research-manuscript-submissions"},
@@ -214,14 +218,14 @@ python3 tools/venue_rules.py --check fails if the two disagree.
     "file_format": {"value": "single readable PDF (manuscript + reference page)", "source": "https://dac.com/2027/program/research-manuscript-submissions"},
     "portal": {"value": "Softconf/START (softconf.com/dac27/research); two stages: abstract Nov 11, 2026, manuscript Nov 18, 2026, 5:00 pm US Pacific", "source": "https://dac.com/2027/program/research-manuscript-submissions"},
     "required_statements": {"value": [], "source": "https://dac.com/2027/program/research-manuscript-submissions", "note": "no statement is required in every manuscript; acknowledgements belong only in the final version"},
-    "conditional_statements": {"value": ["ai_use_disclosure"], "source": "https://dac.com/2027/program/research-manuscript-submissions", "note": "a separate section headed 'Content Generated by AI' if LLM-generated text/figures/images/code is used; editing/grammar/translation use exempt (disclosure recommended)"},
+    "conditional_statements": {"value": ["ai_use_disclosure"], "source": "https://dac.com/2027/program/research-manuscript-submissions", "note": "a separate section headed 'Content Generated by AI' if LLM-generated text/figures/images/code is used, naming the LLMs and sections and briefly explaining the level of AI use; editing/grammar/translation use exempt (disclosure recommended)"},
     "separate_upload_statements": {"value": ["conflict_of_interest"], "source": "https://dac.com/2027/program/research-manuscript-submissions", "note": "TPC conflicts of all co-authors entered in the submission form; related unpublished work disclosed as uploaded PDFs"},
     "llm_policy": {"value": "LLM-generated content disclosed in a 'Content Generated by AI' section; LLMs cannot be authors; organizers pilot one post-review LLM report per paper for PC discussion only", "source": "https://dac.com/2027/program/research-manuscript-submissions"},
     "preprint_policy": {"value": "arXiv papers may be submitted if the DAC submission stays double-blind compliant; concurrent submissions prohibited", "source": "https://dac.com/2027/program/research-manuscript-submissions"},
     "supplement_policy": {"value": "no supplementary material: 6 pages + 1 references-only page in a single PDF", "source": "https://dac.com/2027/program/research-manuscript-submissions"},
     "submission_fee": {"value": "none stated; one full Speaker Registration per accepted paper (no student rate)", "source": "https://dac.com/2027/program/research-manuscript-submissions"},
-    "data_code_policy": {"value": null, "note": "not stated on the official pages as of 2026-11-24; no artifact-evaluation track"},
-    "keywords_required": {"value": null, "note": "not stated for the manuscript as of 2026-11-24; Softconf asks for up to three keywords from a fixed list as a form field"}
+    "data_code_policy": {"value": null, "note": "not stated on the official pages as of 2026-12-27; no artifact-evaluation track"},
+    "keywords_required": {"value": null, "note": "not stated for the manuscript as of 2026-12-27; Softconf asks for up to three keywords from a fixed list as a form field"}
   }
 }
 ```

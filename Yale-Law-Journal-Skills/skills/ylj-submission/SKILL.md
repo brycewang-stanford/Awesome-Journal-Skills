@@ -40,7 +40,8 @@ closed; Volume 137 opens in early 2027** and may change them, so re-check the su
   submission, or a waiver explaining why not; non-reproducible results can be refused.
 - **AI policy:** AI use is not a per se negative, but unverified citations and unattributed AI text are
   forbidden; for accepted Volume 136 pieces, violations can cost the publication offer.
-- **Eligibility:** no Articles or Essays by current Yale Law J.D. or M.S.L. students.
+- **Eligibility:** no Articles or Essays by anyone who was a Yale Law J.D. or M.S.L. student at any time during
+  the volume's submission window.
 - **Style:** **Bluebook** (The Bluebook: A Uniform System of Citation, 22d ed. 2025) plus the Journal's own citation
   requirements; quotations need quotation marks + pinpoint cites.
 - **Fee:** YLJ's submissions page and guidelines **mention no submission fee or APC**, but do not expressly

@@ -6,14 +6,14 @@ English | [简体中文](README.zh-CN.md)
 
 Twelve agent skills for manuscripts targeted at the **American Economic Journal: Applied Economics
 (AEJ: Applied)** — the American Economic Association's quarterly journal for **empirical applied
-microeconomics with credible causal identification** (labor, development, health, education, public, urban,
-environmental, household finance). The pack is identification-driven and empirical-first: it routes a
+microeconomics with credible causal identification** (labor, development, health, education,
+demography, and empirical corporate finance, trade, and behavioral economics). The pack is identification-driven and empirical-first: it routes a
 manuscript from venue fit and a clean research design, through robustness, exhibits, and AEA house-style
 writing, into the signature **AEA Data and Code Availability Policy** — the openICPSR replication package
 that the AEA Data Editor checks for reproducibility **before** publication — and on through author-anonymized
 submission and the R&R rebuttal.
 
-**Official basis checked 2026-06-20; re-verified 2026-11-23**: AEA / AEJ: Applied journal, editors, editorial policy, reviewer,
+**Official basis checked 2026-06-20; re-verified 2026-12-27**: AEA / AEJ: Applied journal, editors, editorial policy, reviewer,
 submission, style, disclosure, and data/code pages. Sources and live-check boundaries are in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 

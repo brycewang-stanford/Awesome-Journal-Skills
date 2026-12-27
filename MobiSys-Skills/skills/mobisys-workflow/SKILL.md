@@ -65,8 +65,8 @@ must be finished, not started, before December.
 | 4 | Full draft sitting in the 12-page ACM double-column template |
 | 3 | Internal mock review by a systems reader; break-condition experiment added |
 | 2 | Author block, conflicts, LLM-text disclosure and ethics certification checked; artifact package smoke-tested |
-| 1 | Numbers regenerated from logs so PDF and artifact cannot diverge |
-| 0 | Registration then paper on HotCRP before the AoE cutoff |
+| 1 | Abstract registered on HotCRP (its deadline is one week before the paper's); numbers regenerated from logs so PDF and artifact cannot diverge |
+| 0 | Paper uploaded on HotCRP before the AoE cutoff |
 
 These offsets are planning heuristics only — anchor each to the current official timetable,
 never to a previous cycle's calendar.

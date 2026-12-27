@@ -19,7 +19,7 @@ online Supplemental Appendix. It also encodes the journal's **fast, decisive rev
 revise-and-resubmit; first decisions are conditional accept or reject), the AEA submission portal, fees,
 metadata/classifications, and the AEA Data and Code Availability Policy.
 
-**Official basis checked 2026-06-20:** AEA / AER: Insights submission, editorial-policy, editors,
+**Official basis checked 2026-06-20 (submissions, editorial-policy, style-guide, and editors pages re-checked 2026-11-23):** AEA / AER: Insights submission, editorial-policy, editors,
 style-guide, accepted-article, JEL, and AEA Data and Code Availability pages. Sources and live-check
 items are in [`resources/official-source-map.md`](resources/official-source-map.md).
 

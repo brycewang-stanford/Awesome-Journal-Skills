@@ -95,7 +95,7 @@ free of technical jargon**, with three required sections. For the fictional pape
 - **Problem definition.** A same-day delivery operator must repeatedly decide whether to dispatch a
   partly loaded van now or hold it to consolidate the next order, trading delay cost against routing
   savings.
-- **Methodology-results.** We model the decision as a stochastic control problem with random order
+- **Methodology/results.** We model the decision as a stochastic control problem with random order
   arrivals and a convex holding-cost penalty, characterize the optimal policy analytically, and show in a
   calibrated numerical study that the resulting threshold captures most of the savings of a fully
   dynamic policy without breaching delivery promises.

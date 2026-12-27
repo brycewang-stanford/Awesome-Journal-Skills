@@ -72,7 +72,7 @@ What changed: "novel/unprecedented/facile/remarkable/significant" all deleted; t
 - [ ] Opening readable by an out-of-subfield materials scientist
 - [ ] Interpretation accompanies every key metric; conditions and uncertainty stated
 - [ ] SI units, consistent significant figures, number–unit spacing
-- [ ] One English variant used consistently
+- [ ] American English used throughout (required)
 - [ ] References follow current Wiley Advanced Materials style
 
 ## Anti-patterns

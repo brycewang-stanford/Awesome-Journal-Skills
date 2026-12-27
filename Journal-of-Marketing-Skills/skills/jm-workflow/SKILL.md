@@ -96,7 +96,7 @@ SUBMISSION PREFLIGHT SUMMARY (full detail lives in jm-submission)
 [ ] Anonymized manuscript — no author/institution identifiers
 [ ] Separate title page + Data Availability Statement
 [ ] Main document <= 50 pages inclusive; web appendices excluded
-[ ] Web Appendix file(s) prepared for supplementary results
+[ ] Web Appendix (one anonymized PDF) prepared for supplementary results
 [ ] Exact statistics reported (actual p-values, SEs, effect sizes)
 [ ] JM Dataverse replication packet planned for conditional acceptance
 [ ] Cover letter states fit + substantive + managerial contribution
@@ -116,7 +116,7 @@ Rules of use: never mark stages 7–8 in progress while stages 1–6 have an ope
 - **JM**: substantive insight into real-world marketing questions *with managerial/policy/societal relevance*; "big tent" empirics-first; AMA/SAGE; 50-page inclusive limit; ScholarOne at mc.manuscriptcentral.com/ama_jm.
 - **JMR** (AMA/SAGE sister journal): methods-forward empirical rigor — measurement, models, methods; route quant-methods-driven work here.
 - **Marketing Science** (INFORMS): analytical, game-theoretic, and structural modeling — route modeling-for-its-own-sake here.
-- **JCR** (Oxford UP / ACR): interdisciplinary consumer-behavior theory.
+- **JCR** (Oxford UP; owned by a nonprofit run by a multi-society policy board): interdisciplinary consumer-behavior theory.
 
 If your paper centers on a modeling/methods advance rather than a substantive marketing insight, JM is the wrong venue.
 

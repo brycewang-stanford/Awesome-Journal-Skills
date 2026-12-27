@@ -6,7 +6,7 @@ description: Use when deciding whether an educational-psychology project fits th
 # Topic Selection & Fit (jedpsych-topic-selection)
 
 The Journal of Educational Psychology publishes **original, primary psychological research pertaining to
-education across all ages and educational levels** (检索于 2026-06；以官网为准). The bar is a finding
+education across all ages and educational levels** (检索于 2026-12-28；以官网为准). The bar is a finding
 that is **theoretically grounded**, **methodologically rigorous**, and **educationally consequential** —
 it should change how psychologists understand learning, motivation, achievement, or instruction *and*
 matter for learners in schools, classrooms, or online settings. Use this skill to pressure-test fit

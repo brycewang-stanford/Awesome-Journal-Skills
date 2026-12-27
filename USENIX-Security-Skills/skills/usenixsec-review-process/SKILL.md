@@ -7,7 +7,7 @@ description: Use when reasoning about how a USENIX Security Symposium cycle actu
 
 USENIX Security reviews in two annual cycles, each a self-contained pipeline from
 registration to notification. The mechanics below are USENIX Security '27's, read
-directly from the live '27 Call for Papers on 2026-11-24 (program co-chairs Adam
+directly from the live '27 Call for Papers on 2026-12-28 (program co-chairs Adam
 Doupé, Arizona State, and Andrei Sabelfeld, Chalmers), with the '25 reviewing-model
 page as documented history — treat everything here as one venue-generation's
 snapshot.
@@ -16,9 +16,9 @@ snapshot.
 
 | Stage | Cycle 1 ('27) | Cycle 2 ('27) | What is happening |
 |---|---|---|---|
-| Registration | Aug 18, 2026 | Jan 19, 2027 | Title, authors+ORCIDs, topics fixed; bidding data set |
+| Registration | Aug 18, 2026 | Jan 19, 2027 | Title, authors+ORCIDs, abstract, topics; no major change afterwards; bidding data set |
 | Submission | Aug 25, 2026 | Jan 26, 2027 | Format/policy screening begins |
-| Artifacts final | Aug 28, 2026 | Jan 29, 2027 | 3-day grace ends; artifacts frozen |
+| Artifacts final | Aug 28, 2026 | Jan 29, 2027 | 3-day grace ends; artifacts and their HotCRP URLs frozen |
 | Early reject | Oct 6, 2026 | Mar 9, 2027 | Bottom of the pool exits after first-round reads |
 | Rebuttal | Nov 5–12, 2026 | Apr 8–15, 2027 | Surviving papers answer reviews |
 | Notification | Dec 3, 2026 | May 6, 2027 | Accept / shepherd-approval / reject |
@@ -90,7 +90,7 @@ skeptical expert is chair-level misconduct at USENIX as elsewhere.
 ## Reverify each cycle
 
 - The current reviewing-model description, response phase, and round structure.
-- Decision categories and shepherding window (confirmed for '27 on 2026-11-24).
+- Decision categories and shepherding window (confirmed for '27 on 2026-12-28).
 - Resubmission restrictions between cycles and across years.
 - Early-reject and notification dates for the live cycle.
 

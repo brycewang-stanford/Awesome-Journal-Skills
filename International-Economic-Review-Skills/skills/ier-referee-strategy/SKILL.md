@@ -34,7 +34,7 @@ An IER referee is usually a rigor-minded economist who reads for **whether the c
 
 ### Calibrating expectations for an IER review
 
-IER's review is rigor-gated, so the realistic outcomes skew toward "revise to make it correct and general" rather than "reject because not important enough." The desk filter is the first hurdle — the editor decides whether the paper is general-interest enough for IER or belongs at a field journal / an Econometric Society outlet, which is why the cover letter's general-interest framing matters so much. Past the desk, expect referees to drill on the single load-bearing assumption and the identification; a paper that pre-empts those two cleanly converts to an R&R far more often than one that is broad but loose. Process timing and exact desk-reject rates are 待核实 — do not promise the user a timeline.
+IER's review is rigor-gated, so the realistic outcomes skew toward "revise to make it correct and general" rather than "reject because not important enough." The desk filter is the first hurdle — the editor decides whether the paper is general-interest enough for IER or belongs at a field journal / an Econometric Society outlet, which is why the cover letter's general-interest framing matters so much. Past the desk, expect referees to drill on the single load-bearing assumption and the identification; a paper that pre-empts those two cleanly converts to an R&R far more often than one that is broad but loose. The Penn IER pages publish no review times or desk-reject rates (read 2026-12-27) — do not promise the user a timeline.
 
 ### Worked example (illustrative)
 

@@ -19,7 +19,7 @@ Two AEJ: Policy house rules drive the rewrite and distinguish it from a general 
 - AEJ: Policy publishes the **economic analysis OF policy**: a paper must lead with a **policy question of
   broad interest** and end the first paragraph with a **welfare / cost-benefit / distributional** reading,
   not merely a clean estimate ([`aejpol-topic-selection`](../../skills/aejpol-topic-selection/SKILL.md)).
-- AEA house style **forbids significance asterisks and boldface for significance** — findings are
+- AEA house style **forbids significance asterisks** — findings are
   communicated through **point estimates with standard errors / confidence intervals** in
   policy-interpretable units ([`aejpol-writing-style`](../../skills/aejpol-writing-style/SKILL.md),
   [`aejpol-tables-figures`](../../skills/aejpol-tables-figures/SKILL.md)).

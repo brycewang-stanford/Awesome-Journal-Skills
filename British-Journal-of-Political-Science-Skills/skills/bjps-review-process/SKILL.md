@@ -21,9 +21,10 @@ across the discipline screens for fit before sending a paper out.
 1. **Double-blind.** Reviewers do not know the authors and authors do not know reviewers. Anonymize the
    manuscript accordingly: remove author names, affiliations, acknowledgments, funding notes, and links
    to personal/university websites (see `bjps-submission`).
-2. **Desk screen first.** The editorial team assesses fit — **wide political-science interest**, scope,
-   adequate English, and basic competence — before external review. A competent but parochial
-   (single-subfield or single-country-framed) paper is a common desk-screen casualty.
+2. **Desk screen first.** An editor assesses the paper before external review. BJPS publishes no
+   screening checklist; expect the usual grounds — **wide political-science interest**, scope,
+   adequate English, and basic competence. A competent but parochial
+   (single-subfield or single-country-framed) paper is at risk here.
 3. **External review.** Papers passing the desk are sent to **at least two** expert referees, who weigh
    the contribution's significance, the soundness of theory and design, and the credibility of the
    evidence on the method's own terms.
@@ -76,7 +77,7 @@ but expect the wide-interest question to be asked by all of them.
 ## Calibration anchors (hedged)
 
 - BJPS's premium is **wide interest across countries and subfields** — a competent but parochial paper
-  is a common desk-screen casualty even when its within-niche execution is sound.
+  is at risk at the desk screen even when its within-niche execution is sound.
 - The journal practises **methodological pluralism**: a rigorous qualitative, formal, or interpretive
   paper is not second-class to a regression. Match the inference standard to the design.
 - BJPS publishes neither decision-category labels nor a time-to-decision; "usually at least two
@@ -85,4 +86,4 @@ but expect the wide-interest question to be asked by all of them.
 
 ## Supplementary resources
 
-- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — peer-review policy, double-blind model, referee count, decision categories
+- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — peer-review policy, double-blind model, referee count, appeals

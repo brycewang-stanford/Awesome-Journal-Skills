@@ -1,7 +1,7 @@
 # CAV Replication-Package Code Adapter
 
 This directory routes CAV authors to the repository-level shared tooling. It stays deliberately
-thin: CAV-specific *policy* (the LNCS open-access process, two-stage review, partial
+thin: CAV-specific *policy* (the LNCS process, two-stage review, partial
 double-anonymity, AEC badges, benchmark reproducibility) lives in the skills and in
 [`../official-source-map.md`](../official-source-map.md); reusable *tooling* lives in the shared
 kits so packs do not carry diverging copies.
@@ -50,7 +50,8 @@ artifact evaluation.
   everything else it is post-notification and optional — do not conflate them (`../../skills/cav-artifact-evaluation/SKILL.md`).
 - **Badges are the AEC's, on its own timeline.** Available (public DOI archive), Functional, and
   Reusable are earned by AEC members running your package across a smoke-test and a full-review
-  phase, after notification and independent of camera-ready
+  phase — for Tool Papers during paper review (at least Functional is required for acceptance), for
+  other categories after notification and without effect on acceptance
   (`../../skills/cav-artifact-evaluation/SKILL.md`).
 
 This is not the econometrics/Stata kit or the ML-leaderboard kit used by other packs in this

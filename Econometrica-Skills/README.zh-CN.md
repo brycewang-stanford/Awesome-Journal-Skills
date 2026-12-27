@@ -25,12 +25,12 @@
 
 | 约束维度 | Econometrica | 含义 |
 |---------|--------------|------|
-| 学科 | 计量理论、微观 / 博弈 / 决策论、严谨结构 / 实证 | 纯粹"拿来即用"的应用即便做得再好也不对口 |
+| 学科 | 计量理论、微观 / 博弈 / 决策论、严谨结构 / 实证 | 官方范围也包括应用研究；但本技能包判断，纯粹"拿来即用"的应用很难对口 |
 | 贡献 | 一个新方法或新定理 | "用现成估计量做政策评估"属于投错地方 |
 | 证明 | **完整且正确**；审稿人逐行检查 | 一个真正的漏洞就足以毙稿 |
 | 一般性 | 重于狭窄应用 | "只对这个例子成立"是退稿信号 |
-| 结构 | 定义 → 假设 → 定理 → 证明 | 完整长证明放入在线 / 补充附录 |
-| 有限样本证据 | 方法类论文必备 | 只有渐近理论而无蒙特卡洛常被退稿 |
+| 结构 | 定义 → 假设 → 定理 → 证明 | 主要结果所需的证明留在正文或文内附录（计入 45 页）；补充附录（≤25 页）只放非必要的补充内容 |
+| 有限样本证据 | 方法类论文通常应有（学科惯例，非成文规定） | 只有渐近理论而无蒙特卡洛常被退稿 |
 | 正则条件 | 明确列出、原始、最小 | 隐藏的 / 高层次条件会被挑出 |
 | 复现 | 严格的数据与代码可得性政策，会被核查 | 蒙特卡洛表格须逐位（bit-for-bit）可复现 |
 | 流程 | Editorial Express；周期长、多轮审 | 应按大修而非快速接收来规划 |
@@ -113,12 +113,12 @@ ecta-rebuttal
 | `ecta-writing-style` | 简洁形式化文风；编号化的假设与定理 |
 | `ecta-replication-package` | 数据与代码可得性政策下的代码（及数据）复现包 |
 | `ecta-referee-strategy` | 对证明、一般性、有限样本证据的自我攻防；主编视角 |
-| `ecta-submission` | Editorial Express 投稿前检查 + 在线附录组装 + 清单 / 模板 |
+| `ecta-submission` | Editorial Express 投稿前检查 + 补充附录组装 + 清单 / 模板 |
 | `ecta-rebuttal` | （大修）R&R 的回复信结构与修订纪律 |
 
 ### 资源
 
-- [`skills/ecta-submission/templates/manuscript_template.md`](skills/ecta-submission/templates/manuscript_template.md) — 理论 / 方法类稿件骨架（假设、定理、证明梗概、在线附录）
+- [`skills/ecta-submission/templates/manuscript_template.md`](skills/ecta-submission/templates/manuscript_template.md) — 理论 / 方法类稿件骨架（假设、定理、证明梗概、补充附录）
 - [`skills/ecta-submission/templates/checklist.md`](skills/ecta-submission/templates/checklist.md) — 11 节投稿前自检清单
 - [`resources/external_tools.md`](resources/external_tools.md) — 排版（LaTeX / `amsthm`）、符号 / 计算（Mathematica / SymPy / Julia / MATLAB）与可复现工具链
 
@@ -131,7 +131,7 @@ ecta-rebuttal
 | 核心产出 | 一个方法或定理 | 对某个经济问题的回答 |
 | 证明 | 完整、被逐行审阅 | 通常较轻；方法现成可用 |
 | 一般性 | 重视；"只对这个例子"会被退 | 一个干净识别的效应即可支撑全文 |
-| 有限样本证据 | 方法类论文必备 | 检验的是估计值的稳健性，而非估计量本身 |
+| 有限样本证据 | 方法类论文通常应有（学科惯例，非成文规定） | 检验的是估计值的稳健性，而非估计量本身 |
 | 行文风格 | 简洁、形式化、定理编号 | 更偏叙事 / 动机铺陈 |
 
 如果贡献是用现成方法**回答一个经济问题**，那么通用综合性应用技能栈更合适。

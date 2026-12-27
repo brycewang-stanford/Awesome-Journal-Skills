@@ -7,7 +7,7 @@ description: 当你要为投向《软件学报》(Journal of Software, JOS) 的�
 
 本技能帮你决定《软件学报》(Journal of Software, JOS) 稿件里"什么放正文、什么放附录/补充
 材料"。核心原则：**决定录用的内容必须在正文**，附录只承载支撑性细节。本刊补充材料的具体
-接收方式以编辑部与模板为准（**待核实**，见
+接收方式官网没有规定（2026-12-27 已读投稿指南与排版样例），以编辑部答复为准（见
 [`resources/official-source-map.md`](../../resources/official-source-map.md)）。
 
 ## 一、切分原则（按"决定性"划分）
@@ -121,5 +121,5 @@ description: 当你要为投向《软件学报》(Journal of Software, JOS) 的�
 【下一步】用 jos-camera-ready 在定稿时确认附录最终形态与链接
 ```
 
-> 提醒：本刊补充材料/多媒体附件的具体接收格式属 **待核实**，请以《软件学报》
+> 提醒：本刊补充材料/多媒体附件的具体接收格式官网没有规定，请以《软件学报》
 > (Journal of Software) 官网投稿指南与当前排版样例为准。

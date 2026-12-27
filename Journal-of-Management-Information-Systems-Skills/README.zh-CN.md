@@ -6,7 +6,7 @@
 
 面向 **Journal of Management Information Systems（JMIS）** 投稿的 12 个 agent skills。本包围绕 information systems, digital transformation, platforms, analytics, IT governance, and organizational impacts of technology 设计，帮助稿件区别于 MIS Quarterly, Information Systems Research, Journal of the AIS, and Management Science，并强调 IS scholarship that connects technology mechanisms to organizational and managerial outcomes。
 
-**官方依据核验日期：2026-06**（投稿前需复核易变细节）：见 [`resources/official-source-map.md`](resources/official-source-map.md)。
+**官方依据核验日期：2026-12-27**（投稿前需复核易变细节）：见 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## 为什么需要单独的技能栈？
 

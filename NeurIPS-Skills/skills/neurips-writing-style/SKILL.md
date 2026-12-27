@@ -1,6 +1,6 @@
 ---
 name: neurips-writing-style
-description: Use when rewriting a machine-learning paper for NeurIPS-style contribution framing, calibrated claims, contribution-type alignment, limitations, broader-impact prose, and language that pre-fills the mandatory NeurIPS Paper Checklist, for either the main track or the Datasets & Benchmarks track.
+description: Use when rewriting a machine-learning paper for NeurIPS-style contribution framing, calibrated claims, contribution-type alignment, limitations, broader-impact prose, and language that pre-fills the mandatory NeurIPS Paper Checklist, for either the main track or the Evaluations & Datasets track.
 ---
 
 # NeurIPS Writing Style
@@ -39,10 +39,11 @@ evidence" comments before review.
 | Theory assumptions | each theorem states its assumptions and forward-references the proof |
 | Reproducibility | one sentence pointing at code, configs, seeds, and compute |
 | Broader impact | concrete, non-boilerplate discussion of misuse or societal effect, not "no impact" |
-| Datasets & Benchmarks | provenance, license, consent, and intended-use sentences for any released data |
+| Evaluations & Datasets | provenance, license, consent, and intended-use sentences for any released data |
 
-The broader-impact statement is a NeurIPS norm, not a generic ethics paragraph: hedge to the current
-year's checklist for exact wording and required placement.
+NeurIPS does not require a separate broader-impacts section (2026 handbook), but the checklist asks
+about societal impact: write a specific discussion, not a generic ethics paragraph, and check the
+current year's checklist for exact wording.
 
 ## Reviewer-pushback rewrites
 

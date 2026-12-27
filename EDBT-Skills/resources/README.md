@@ -18,7 +18,7 @@ process.
 ## Scope Note
 
 This is a **database-systems** conference pack whose papers are published **open access on
-OpenProceedings.org** under CC-BY-NC-ND, not in the ACM/IEEE paywalled DLs and not as an ML or
+OpenProceedings.org** under CC-BY-NC-ND, not in the ACM or IEEE libraries and not as an ML or
 economics pack. Do not import the OpenReview/PMLR machinery or the Stata/DiD/IV/RDD econometrics
 kit. EDBT evidence is database-systems evidence: real workloads and datasets, credible baselines,
 honest measurement across realistic scales, and an inspectable artifact carried through a

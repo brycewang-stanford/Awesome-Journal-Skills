@@ -13,8 +13,8 @@
 旗舰学术**月刊**（ISSN 0372-2112，CN 11-2087/TN）。本刊被 EI、Scopus、Inspec、CSCD、
 CSTPCD 等收录，收录范围包括通信、信号与信息处理、电磁场与微波、集成电路、半导体、计算机与网络、
 网络空间安全、自动控制、人工智能等方向，实行双盲评审，由编委、领域编委、主编逐级决定。中国电子学会同时主办英文姊妹刊
-**Chinese Journal of Electronics (CJE)**（创刊 1992 年、被 SCI 收录），二者定位不同，同一稿件不可
-同时投递。以上事实于 2026-12-27 直接读取官网 (ejournal.org.cn) 核验（英文刊信息除外）；凡未公开确认者在各技能中标注 **待核实**（见
+**Chinese Journal of Electronics (CJE)**（创刊 1992 年、被 SCIE 收录），二者定位不同，同一稿件不可
+同时投递。以上事实于 2026-12-27 直接读取官网 (ejournal.org.cn) 核验；官网未写明的项目如实说明，仍未读到的标注 **待核实**（见
 [resources/official-source-map.md](./resources/official-source-map.md)）。
 
 ## 与兄弟刊的区别
@@ -51,7 +51,7 @@ CSTPCD 等收录，收录范围包括通信、信号与信息处理、电磁场�
 
 ## 资源目录
 
-- [resources/official-source-map.md](./resources/official-source-map.md)：事实来源与核实方法、待核实清单。
+- [resources/official-source-map.md](./resources/official-source-map.md)：事实来源与核实方法、官网未写明与待核实的项目。
 - [resources/exemplars/library.md](./resources/exemplars/library.md)：范例与栏目示意。
 - [resources/external_tools.md](./resources/external_tools.md)：写作与投稿辅助工具。
 - [resources/worked-examples/01-introduction.md](./resources/worked-examples/01-introduction.md)：引言写作示例。
@@ -60,4 +60,4 @@ CSTPCD 等收录，收录范围包括通信、信号与信息处理、电磁场�
 ## 声明
 
 本包为独立第三方写作辅助资料，非《电子学报》(Acta Electronica Sinica, AES) 或中国电子学会官方
-出品。所有流程与格式以本刊官网 (ejournal.org.cn) 最新《投稿须知》为准。许可证：MIT。
+出品。所有流程与格式以本刊官网 (ejournal.org.cn) 最新《投稿指南》为准。许可证：MIT。

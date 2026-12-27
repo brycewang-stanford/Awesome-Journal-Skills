@@ -71,8 +71,8 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Official call: https://www.microarch.org/micro59/submit/papers.php and https://www.microarch.org/micro59/submit/guidelines.php (MICRO 2026; taken from the MICRO depth pack's official source map, verified 2026-11-24; both pages were re-read 2026-12-27 and match).
-- Verified essentials, MICRO 2026 (59th edition, Athens, October 31 - November 4, 2026), as of those dates:
+- Official call: https://www.microarch.org/micro59/submit/papers.php and https://www.microarch.org/micro59/submit/guidelines.php (MICRO 2026; taken from the MICRO depth pack's official source map, verified 2026-12-27).
+- Verified essentials, MICRO 2026 (59th edition, Athens, October 31 - November 4, 2026), as of that date:
   - That cycle is over (papers were due April 7, 2026) and MICRO 2027 had not been announced; treat the rules below as the last published ones, not as 2027 rules.
   - At most 11 pages excluding references, no appendix, at least 9-point body text, page numbers required; every reference must list all authors ("et al." is grounds for rejection).
   - Double-blind with a rebuttal/revision window; the author list froze at the abstract deadline. The Industry Track was single-blind.

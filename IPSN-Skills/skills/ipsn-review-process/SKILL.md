@@ -76,8 +76,10 @@ usually with new experiments. Papers with consistently low scores rarely become 
 
 IPSN gave a **Best Paper Award** and a **Best Research Artifact Award**. The artifact award is a
 distinct incentive: a firmware+dataset package that an evaluator can actually run and reuse is judged
-on more than the paper's claims. The SenSys 2027 calls do not mention a research-artifact award, so
-whether it persists is 待核实; the live target is the three ACM badges (`ipsn-artifact-evaluation`).
+on more than the paper's claims. SenSys has not continued it: the
+[2025](https://sensys.acm.org/2025/awards.html) and [2026](https://sensys.acm.org/2026/awards.html)
+awards pages list no artifact award and the 2027 calls mention none (read 2026-12-27). The live
+target is the three ACM badges (`ipsn-artifact-evaluation`).
 
 ## Misreadings to avoid
 

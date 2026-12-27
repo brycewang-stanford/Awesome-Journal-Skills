@@ -1,6 +1,6 @@
 ---
 name: cell-star-methods
-description: Use to build Cell's mandatory STAR Methods — the Key Resources Table, the three Resource Availability subsections, Experimental Model and Subject Details, Method Details, and Quantification and Statistical Analysis, in the exact required order.
+description: Use when building Cell's mandatory STAR Methods — the Key Resources Table, Experimental Model and Study Participant Details, Method Details, and Quantification and Statistical Analysis — plus the separate Resource Availability section with its three required statements.
 ---
 
 # STAR Methods (cell-star-methods)
@@ -14,16 +14,16 @@ description: Use to build Cell's mandatory STAR Methods — the Key Resources Ta
 
 **STAR Methods = Structured, Transparent, Accessible Reporting.** It is a Cell Press signature and is **mandatory**. This is the single most important Cell-specific deliverable.
 
-## Mandatory STAR Methods structure (exact order)
+## Structure
 
-1. **Key Resources Table (KRT)**
-2. **Resource Availability** — three required subsections:
-   a. **Lead Contact**
-   b. **Materials Availability**
-   c. **Data and Code Availability**
-3. **Experimental Model and Subject Details** (or **Experimental Model and Study Participant Details**)
-4. **Method Details**
-5. **Quantification and Statistical Analysis** (QSA)
+**In the main text, right after the Discussion:** **Resource Availability** — three required subsections: **Lead Contact**, **Materials Availability**, **Data and Code Availability**. Cell's final file requirements list it as its own section, ahead of Acknowledgments; older papers and templates carry it inside STAR Methods.
+
+**In STAR Methods, after the figure legends:**
+
+1. **Key Resources Table (KRT)** — also uploaded as a separate Word file at final submission
+2. **Experimental Model and Study Participant Details** (older papers: **Experimental Model and Subject Details**)
+3. **Method Details**
+4. **Quantification and Statistical Analysis** (QSA)
 
 > Some versions add **Additional Resources** at the end. Always confirm the current Cell Press STAR Methods structure and headings.
 
@@ -57,23 +57,23 @@ Rules:
 - [ ] Software lists version and an identifier (RRID:SCR___ or DOI).
 - [ ] Custom code points to its repository + archived DOI.
 
-## 2. Resource Availability (three required subsections)
+## Resource Availability (main text, three required subsections)
 
-- **Lead Contact** — one named corresponding author who fields resource/reagent requests, with email. (Cell typically requires exactly one Lead Contact.)
+- **Lead Contact** — one named corresponding author who fields resource/reagent requests, with email, matching the Lead Contact named on the title page.
 - **Materials Availability** — how unique reagents (plasmids, cell lines, antibodies, mouse lines) are shared, via Addgene/repository or under an MTA; or state "This study did not generate new unique reagents."
 - **Data and Code Availability** — the three-bullet statement (data / code / additional information), each with a sentence (built in `cell-data`).
 
 All three subsections must be present even when the answer is "none/not applicable."
 
-## 3. Experimental Model and Subject Details
+## 2. Experimental Model and Study Participant Details
 
 Organisms, strains, cell lines (sex, age, source, passage), patient/participant details (with ethics approvals and consent), housing, husbandry, and authentication/mycoplasma testing. State IRB/IACUC approvals and protocol numbers here.
 
-## 4. Method Details
+## 3. Method Details
 
 Step-by-step procedures in enough detail to reproduce, organized by technique with subheadings, referencing reagents by their KRT entries. Include constructs, conditions, instrument settings, and analysis pipelines.
 
-## 5. Quantification and Statistical Analysis (QSA)
+## 4. Quantification and Statistical Analysis (QSA)
 
 A consolidated section: for each quantified result, the **statistical test**, definition of **n** and what it represents, **dispersion** (SD/SEM/CI), significance thresholds, software used, and how outliers/exclusions were handled. Statistics stated in figure legends must be consistent with QSA.
 
@@ -81,8 +81,8 @@ A consolidated section: for each quantified result, the **statistical test**, de
 
 ```
 【KRT present】 yes/no — categories covered; antibodies w/ Cat#+RRID; deposited data w/ accession
-【Resource Availability】 Lead Contact ☐ / Materials Availability ☐ / Data & Code Availability ☐
-【Exp. Model & Subject Details】 organisms/lines/participants + ethics (IRB/IACUC)? yes/no
+【Resource Availability (after Discussion)】 Lead Contact ☐ / Materials Availability ☐ / Data & Code Availability ☐
+【Exp. Model & Study Participant Details】 organisms/lines/participants + ethics (IRB/IACUC)? yes/no
 【Method Details】 reproducible, KRT-linked? yes/no
 【QSA】 per-result test + n-definition + dispersion + software? yes/no
 【Gaps】 [...]

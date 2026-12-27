@@ -15,7 +15,7 @@ Agent skill stack for manuscripts targeted at **Cancer Cell (Cell Press)** — a
 
 This repository is opinionated. It is **not** a generic "biomedical writing" toolbox. It is a **Cancer Cell-specific** stack built around the journal's defining demand: a **clear molecular mechanism** validated across **orthogonal systems** (cultured cells, in vivo models, and ideally human / patient data), reported with **STAR Methods** rigor, and framed for **translational relevance** without overclaiming.
 
-> Durable norms only. This pack deliberately avoids volatile specifics (named editors, exact word/figure caps, fees, impact factor). Always verify current requirements on the official Cell Press / Cancer Cell author pages and the live STAR Methods guidelines before submitting.
+> Mostly durable norms. Dated specifics (editor, word/figure caps, fees) are recorded with sources in [`resources/official-source-map.md`](resources/official-source-map.md) and used in `cc-submission`; they can change. Always verify current requirements on the official Cell Press / Cancer Cell author pages and the live STAR Methods guidelines before submitting.
 
 ---
 
@@ -25,7 +25,7 @@ Cancer Cell imposes constraints that differ materially from broad-scope journals
 
 | Constraint                  | Cancer Cell                                                       | Implication                                                      |
 |-----------------------------|-------------------------------------------------------------------|------------------------------------------------------------------|
-| Discipline                  | Molecular / translational oncology (not clinical-trial reporting) | Pure descriptive omics or a single cell-line story is off-fit    |
+| Discipline                  | Molecular / translational oncology; clinical trials only with biological insight | Pure descriptive omics or a single cell-line story is off-fit    |
 | Core demand                 | Mechanism **plus** translational relevance                        | "Interesting correlation" without mechanism reads as incremental |
 | Validation                  | Orthogonal systems: cells + in vivo + human tumor data            | Conclusions from one system are routinely rejected               |
 | Rigor                       | STAR Methods + Key Resources Table mandatory                      | Unauthenticated cell lines / undefined `n` are desk-level flags  |

@@ -14,7 +14,7 @@ description: Use when understanding how the Journal of Marketing Research (JMR) 
 
 ## How JMR routing works
 
-JMR uses an **EIC + Coeditor** model. A single **Editor-in-Chief** oversees a panel of **Coeditors** (currently four; the incoming 2026–2029 team has five) who handle manuscripts by **methodological/substantive domain**, alongside **Associate Editors** and an **Editorial Review Board**. This is analogous to INFORMS-style departmental routing, but organized around methodological/substantive domains rather than fixed departments. Practical implication: your domain keywords and article type at submission influence which Coeditor/AE your paper reaches, so choose them to land with an expert in your area. JMR does **not** publish a by-domain routing chart, so treat this routing guidance as a masthead-based inference rather than an official AMA rule.
+JMR uses an **EIC + Coeditor** model. A single **Editor-in-Chief** oversees a panel of **Coeditors** (five in the 2026–2029 team) who handle manuscripts by **methodological/substantive domain**, alongside **Associate Editors** and an **Editorial Review Board**. This is analogous to INFORMS-style departmental routing, but organized around methodological/substantive domains rather than fixed departments. Practical implication: your domain keywords and article type at submission influence which Coeditor/AE your paper reaches, so choose them to land with an expert in your area. JMR does **not** publish a by-domain routing chart, so treat this routing guidance as a masthead-based inference rather than an official AMA rule.
 
 > Masthead note: Raphael Thomadsen (Washington University in St. Louis) is Editor in Chief (1 July 2026 – 30 June 2029) with five Coeditors — Simon Blanchard, Bryan Bollinger, Elea McDonnell Feit, Katrijn Gielens, Manoj Thomas; his team has handled new manuscripts since 1 April 2026, while Rebecca Hamilton's team finishes revisions of papers it already had (masthead re-verified 2026-11-23). New submissions go to the Thomadsen team.
 
@@ -32,7 +32,7 @@ JMR uses an **EIC + Coeditor** model. A single **Editor-in-Chief** oversees a pa
 
 ## Set expectations
 
-- First-round **accepts are essentially unheard of**; a Revise (R&R) is a strong outcome.
+- Do not plan on a first-round **accept**; a Revise (R&R) is a strong outcome.
 - Expect multiple rounds; reviewers are domain experts who will probe identification, process evidence, and exact-statistics reporting.
 - A desk reject is usually about fit or conformance, not a verdict on quality — re-target or fix conformance.
 

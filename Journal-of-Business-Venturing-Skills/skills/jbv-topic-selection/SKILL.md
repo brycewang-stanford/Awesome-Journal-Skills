@@ -16,7 +16,7 @@ description: Use when shaping or stress-testing a research question for the Jour
 
 JBV publishes research on the **entrepreneurial phenomenon in its myriad of forms** — the antecedents, mechanisms, and consequences of entrepreneurship. Before anything else, pass this gate:
 
-- **Centrality**: Is the creation of new ventures or new economic activity (or entrepreneurial cognition, behavior, financing, teams, social/sustainable/international entrepreneurship, or ecosystems) the heart of the contribution? If entrepreneurship is merely the empirical setting for a general theory of organizations, JBV is the wrong venue — that distinction is the single most common desk-reject reason at this FT50 flagship.
+- **Centrality**: Is the creation of new ventures or new economic activity (or entrepreneurial cognition, behavior, financing, teams, social/sustainable/international entrepreneurship, or ecosystems) the heart of the contribution? If entrepreneurship is merely the empirical setting for a general theory of organizations, JBV is the wrong venue — that mismatch is a clear desk-reject risk.
 - **Phenomenon, not method**: The question must matter for understanding entrepreneurship, not exist to showcase a dataset or technique.
 - **Disciplinary lens**: JBV is grounded in economics, psychology, and sociology and welcomes anthropology, geography, history, and multiple functional areas (finance, management, marketing, strategy). Name the primary lens — it shapes the mechanism and likely area-editor domain.
 

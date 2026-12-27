@@ -96,7 +96,7 @@ team understand what is actually wrong?"
 - The window is two days; pre-draft the likely answers while reviews are still
   outstanding so the response is editing, not writing.
 - Keep a copy of exactly what was submitted; a later revision offer will be
-  interpreted against the rebuttal's promises.
+  read against what the rebuttal said.
 
 ## What sinks responses here
 
@@ -104,7 +104,7 @@ team understand what is actually wrong?"
 - Burying the score-moving answer under ten minor-point replies.
 - Disputing a reviewer's competence — the PC discussion is a room of their peers.
 - Treating a revision offer as a soft accept; unmet conditions produce a reject
-  and the same-season resubmission ban that follows it.
+  and ineligibility for the following EuroSys cycle.
 
 ## Output format
 

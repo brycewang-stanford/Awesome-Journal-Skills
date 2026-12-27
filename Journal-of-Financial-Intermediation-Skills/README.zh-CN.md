@@ -20,7 +20,7 @@
 政策；采用 **单向匿名（single-blind / 单盲）** 评审，送审后通常至少一位专家审稿人，并只有很有限的一次 appeal 路径；投稿时可选
 免费在 **SSRN** 发布预印本；采用 "your-paper-your-way" 宽松格式，**作者–年份（author–date）的 Elsevier 参考文献
 格式** 在校样阶段统一套用；摘要不得超过 **250 词**，要求 **1-7 个英文关键词**，可提交 Highlights；遵循
-Elsevier **Option C** 研究数据 deposit / citation / link-or-explain 规范；并要求 **强制披露生成式 AI 的使用**。
+Elsevier **Option C** 研究数据 deposit / citation / link-or-explain 规范；并要求 **使用生成式 AI 时必须披露**。
 
 ---
 
@@ -38,10 +38,10 @@ JFI 的约束与综合性顶刊或方法类期刊有实质差异：
 | 投稿元数据     | 摘要 **≤250 词**，**1-7 个英文关键词**，可选 Highlights                    | 初筛从简洁元数据开始，而不是从长摘要开始                    |
 | 格式           | "your-paper-your-way"；**作者–年份** Elsevier 格式于校样阶段套用          | 投稿时任意一致格式即可；保持作者–年份字段干净              |
 | 数据           | Elsevier **Option C**：deposit/cite/link 或解释不能共享；`[dataset]` 标签 | 无 JAE/AER 式专属存档，但数据共享计划必须明确               |
-| AI 披露        | References 之前须设强制声明                                               | 未披露生成式 AI 使用即为合规问题                            |
+| AI 披露        | 使用 AI 工具时，须在 References 之前声明（基础语法/拼写工具除外）         | 未披露生成式 AI 使用即为合规问题                            |
 
 泛用的"金融写作"技能包无法覆盖上述约束。费用、编辑名单、开放获取费用和 special call 都可能变化——
-**请以官方页面为准**。当前官方依据已在 2026-06-20 刷新到来源地图。
+**请以官方页面为准**。当前官方依据已在 2026-06-22 刷新到来源地图，并于 2026-11-24 复核。
 
 ---
 
@@ -124,7 +124,7 @@ jfi-rebuttal（回应审稿）
 ### 资源
 
 - [`resources/external_tools.md`](resources/external_tools.md) —— 银行 / 监管数据（Call Reports、FDIC、DealScan、HMDA）以及银行实证与理论工具的 Stata / R / Python 包
-- [`resources/official-source-map.md`](resources/official-source-map.md) —— 每条当前流程事实背后的 JFI 官方链接，2026-06-20 已刷新
+- [`resources/official-source-map.md`](resources/official-source-map.md) —— 每条当前流程事实背后的 JFI 官方链接，2026-11-24 已复核
 
 ---
 

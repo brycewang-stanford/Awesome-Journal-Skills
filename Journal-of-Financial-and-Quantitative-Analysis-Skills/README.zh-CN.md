@@ -15,7 +15,7 @@
 
 本仓库是有明确取向的，**不是**通用金融写作工具箱，而是一个**专为 JFQA 定制**的技能栈，围绕该刊真实的研究范围与流程：公司金融、投资与资产定价、资本与证券市场、金融机构，以及与金融相关的定量方法——强调可信的研究设计、符合金融惯例的图表、JFQA 的版式规范，以及强制性的 **JFQA 代码共享政策（JFQA Code Sharing Policy）** 存档要求。
 
-> 易变的具体信息（编辑、费用、退款、版式、代码政策、投稿网址）请以官网为准——它们会变化。凡无法从官方来源确认的事实，均在 [`resources/official-source-map.md`](resources/official-source-map.md) 中标注 **待核实**。
+> 易变的具体信息（编辑、费用、退款、版式、代码政策、投稿网址）请以官网为准——它们会变化。凡无法从官方来源确认的事实，均在 [`resources/official-source-map.md`](resources/official-source-map.md) 中标注 **需复核**。
 
 ---
 
@@ -32,7 +32,7 @@ JFQA 的约束与顶级经济学旗刊或方法类期刊存在实质差异：
 | 摘要           | 单段，**不超过 100 词**                                               | 比多数金融/经济旗刊更严——务必精简                         |
 | 版式           | 8.5×11、1 英寸页边距、12 号 Times New Roman、双倍行距、可检索 PDF      | 规定严格；版式错误即扣分                                   |
 | 录用率         | 每年 1000+ 投稿中**印刷率不足 9%**                                    | 干净、识别可信的稿件才能过初筛                             |
-| 重投规则       | 未披露的此前拒稿 → 桌拒**并禁投一年**                                 | 须在投稿信中披露此前 JFQA 拒稿                             |
+| 重投规则       | 未披露的此前拒稿 → 桌拒**并禁投一年**                                 | 投稿信须指明此前被拒的论文，并说明本稿为何应视为新论文 |
 | 代码/数据政策  | **JFQA 代码共享政策**；哈佛 Dataverse 下的 **JFQA Dataverse**         | 2024 年起新投稿一经录用即强制；并有随机核验                |
 | 领导结构       | **七位 Managing Editors**，无单一主编                                 | 每篇稿件指派一位 Managing Editor 处理                      |
 
@@ -121,7 +121,7 @@ jfqa-rebuttal                   返修回应
 - [`skills/jfqa-submission/templates/manuscript_template.md`](skills/jfqa-submission/templates/manuscript_template.md) — JFQA 稿件骨架（≤100 词摘要、引言结构、设计、图表）
 - [`skills/jfqa-submission/templates/checklist.md`](skills/jfqa-submission/templates/checklist.md) — 8 节投稿前自查清单
 - [`resources/external_tools.md`](resources/external_tools.md) — 金融数据源（CRSP / Compustat / TAQ / IBES / WRDS）与 Stata / R / Python 工具包
-- [`resources/official-source-map.md`](resources/official-source-map.md) — 每条事实背后的 JFQA 官方网址，并标注 **待核实**
+- [`resources/official-source-map.md`](resources/official-source-map.md) — 每条事实背后的 JFQA 官方网址，并标注 **需复核**
 
 ---
 

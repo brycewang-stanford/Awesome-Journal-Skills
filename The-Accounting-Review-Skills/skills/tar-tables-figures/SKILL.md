@@ -10,15 +10,17 @@ description: Use when building or cleaning the exhibits for a The Accounting Rev
 - Tables are cluttered, inconsistent, or not self-explanatory without the text
 - You need the standard archival table set (descriptives, correlations, main regression)
 - You are presenting a DiD/event study or RDD and need the right figure
-- The exhibit count is pushing the 55-page initial limit
+- The exhibit count is pushing the 55-page limit
 - A reviewer says "I cannot read the table" or "what is the economic magnitude?"
 
 ## TAR exhibit conventions
 
 TAR follows **The Chicago Manual of Style (16th ed.)** for citations and references and the AAA
 Manuscript Preparation Guide for layout (12-pt Times New Roman, double-spaced, 1-inch margins,
-serially numbered pages). Remember the **55-page initial limit includes tables, figures, and
-appendices** — so every exhibit must earn its space; move secondary results to an online appendix.
+serially numbered pages). Remember the **55-page limit includes tables, figures, and
+appendices** — so every exhibit must earn its space. TAR does not treat an online appendix as overflow
+space: summarize secondary results in a footnote, and propose an online appendix only for material
+reviewers need (the editor decides whether it is published).
 Each table must be **self-contained**: a reader should understand it without the text.
 
 ## The standard archival table set
@@ -72,7 +74,7 @@ See a full fitted-result → exhibit chain in the [JF execution walkthrough](../
 - [ ] Economic magnitude shown, not only significance stars
 - [ ] DiD/RDD/experiment/model figures match the design
 - [ ] Variable names consistent across tables, text, and the definitions appendix
-- [ ] Exhibit set fits the 55-page budget; secondary results moved online
+- [ ] Exhibit set fits the 55-page budget; secondary results summarized in footnotes
 
 ## Anti-patterns
 
@@ -89,6 +91,6 @@ See a full fitted-result → exhibit chain in the [JF execution walkthrough](../
 【Regression tables】FE, clustering, N, fit reported? magnitude shown? yes/no
 【Key figure】event-study / RDD / cell-means / comparative-static — matches design? yes/no
 【Variable definitions】appendix present and consistent? yes/no
-【Page budget】within 55 pages incl. exhibits? overflow → online appendix
+【Page budget】within 55 pages incl. exhibits? overflow → cut or summarize in footnotes
 【Next step】tar-writing-style
 ```

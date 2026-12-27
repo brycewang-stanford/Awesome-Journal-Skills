@@ -22,7 +22,7 @@ Routing to ICALP is genuinely two questions:
    Semantics and Theory of Programming)**?
 
 Both matter: the tracks have separate program committees and separate HotCRP servers, Track B
-carries a rebuttal (Track A, in ICALP 2026, contacted authors only on correctness issues), and since
+carries a rebuttal (Track A has only clarification contact), and since
 ICALP 2027 Track B offers two submission rounds (September and February) while Track A has one.
 
 ## Track A vs Track B
@@ -51,10 +51,10 @@ track's recent programs contain your subarea.
 | Logic in computer science specifically (not general Track B breadth) | **LICS** | Dedicated logic venue; overlaps Track B, different community |
 | Computational complexity specifically | **CCC** | Dedicated complexity venue |
 | Computational geometry | **SoCG** | Dedicated geometry venue |
-| Result too long, or wants a definitive journal version of record | **journal (JACM, TALG, TCS, LMCS, ...)** | No conference page ceiling; some ICALP papers later have journal versions |
+| Result too long, or wants a definitive journal version of record | **journal (JACM, TALG, TCS, LMCS, ...)** | Full journal refereeing and revision; some ICALP papers later have journal versions |
 
-ICALP's distinctive pull is **European TCS community + LIPIcs open access + a two-track single
-February cycle**. It is not STOC/FOCS/SODA; do not carry their templates, blinding regimes, or
+ICALP's distinctive pull is **European TCS community + LIPIcs open access + two tracks with a
+February deadline** (Track B also has a September round). It is not STOC/FOCS/SODA; do not carry their templates, blinding regimes, or
 calendars across.
 
 ## Contribution shapes ICALP rewards

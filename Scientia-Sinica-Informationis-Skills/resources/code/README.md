@@ -30,7 +30,7 @@ python3 ../../../shared-resources/ml-conference-methods/code/check_repro_package
 
 - **中英文双语摘要与关键词齐备**：SSI 要求中、英文双语摘要，脚本无法判断英文摘要质量，
   须人工确保英文摘要可独立阅读（`../../skills/ssi-writing-style/SKILL.md`）。
-- **数据/代码可用性以当期须知为准**：信息科学论文是否强制公开代码/数据**待核实**；
+- **数据/代码可用性以当期须知为准**：《投稿须知》与杂志社政策都没有强制公开代码的规定（2026-12-27 阅读），数据按杂志社政策写可用性声明；
   可用性声明须与补充材料实际内容一致，"可向作者索取"是弱承诺
   （`../../skills/ssi-reproducibility/SKILL.md`、`../../skills/ssi-artifact-evaluation/SKILL.md`）。
 - **实验/理论依据可追溯**：记录数据集版本、随机种子、硬件平台、工具链版本；

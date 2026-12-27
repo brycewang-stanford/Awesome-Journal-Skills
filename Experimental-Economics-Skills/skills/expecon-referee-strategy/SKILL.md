@@ -18,8 +18,8 @@ Experimental Economics uses **single-anonymized review** — referees know who y
 
 ## The standard pushbacks, ranked by lethality
 
-1. **"This is deception / the incentives aren't real."** Lethal and binary. If any procedure could be read as deceptive, name it explicitly and explain why it is *not* deception under the ESA definition (withholding ≠ misstating). Confirm every elicitation is incentive-compatible and report realized payments. Do not leave the referee to wonder.
-2. **"It's underpowered / the unit of inference is wrong."** The most common substantive rejection. Pre-empt with a power/MDE statement at the **session/matching-group** level and group-level inference. A precise null beats a noisy positive.
+1. **"This is deception / the incentives aren't real."** Lethal and binary. If any procedure could be read as deceptive, name it explicitly and explain why it is *not* deception (withholding ≠ misstating; the journal's pages state the no-deception condition but give no definition). Confirm every elicitation is incentive-compatible and report realized payments. Do not leave the referee to wonder.
+2. **"It's underpowered / the unit of inference is wrong."** A common substantive objection. Pre-empt with a power/MDE statement at the **session/matching-group** level and group-level inference. A precise null beats a noisy positive.
 3. **"A confound, not the mechanism."** Referees hunt for the alternative explanation: comprehension differences, session effects, order/learning, demand effects, experimenter effects. For each plausible alternative, show the design rules it out *or* report the test that does.
 4. **"The treatment contrast is impure."** If a treatment changes more than one thing, a referee will say the effect is unattributable. Show the minimal-pair logic, or add the control treatment that isolates the dimension.
 5. **"The behavioral models aren't actually distinguished."** If rival accounts predict the same data, the experiment is undiscriminating. Show where predictions diverge and that your design sits on that divergence.
@@ -85,7 +85,7 @@ Under single-anonymized review the referees can see your names and your earlier 
 
 ## What the desk editor screens before referees ever see it
 
-Two editors stand between you and acceptance, and a desk screen comes first. The fastest desk rejects at this journal are: a **deception** procedure; **non-incentivized** choices; **missing instructions**; and an obvious **method mismatch** (a topic paper that should be at JEBO, or a short note that should be at JESA). None of these are about quality — they are about fit and gates. Clear all four in the first read of your own draft, because no amount of clever analysis survives a procedure the editor reads as deceptive on page 6.
+Two editors stand between you and acceptance, and a desk screen comes first. The stated entry conditions and scope make these the clearest desk-reject risks: a **deception** procedure; **non-incentivized** choices; **missing instructions**; and an obvious **method mismatch** (a topic paper that should be at JEBO, or a short note that should be at JESA). None of these are about quality — they are about fit and gates. Clear all four in the first read of your own draft, because no amount of clever analysis survives a procedure the editor reads as deceptive on page 6.
 
 ## Output format
 

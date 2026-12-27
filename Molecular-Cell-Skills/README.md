@@ -13,7 +13,7 @@ English | [简体中文](README.zh-CN.md)
 
 Agent skill stack for manuscripts targeted at **Molecular Cell** (Mol. Cell, Cell Press) — the flagship journal for mechanistic molecular biology.
 
-This pack is opinionated. It is **not** a generic "scientific writing" toolbox. It is a **Molecular Cell-specific** stack that encodes the journal's editorial bar — **a deep molecular mechanism, proven by multiple orthogonal approaches, with physiological relevance** — and the concrete conventions that follow: the single-mechanism Article within a ~7,000-word / ~7-display-item budget (or the ~4,000-word Short Article), **STAR Methods** with the **Key Resources Table** and **Resource Availability**, data/structure/code deposition (GEO/PDB/EMDB/PRIDE), the signature Cell Press **Highlights / eTOC blurb / Graphical Abstract** trio, the Summary, and — distinctively — the current Cell Press **numbered superscript reference style**.
+This pack is opinionated. It is **not** a generic "scientific writing" toolbox. It is a **Molecular Cell-specific** stack that encodes the journal's editorial bar — **a deep molecular mechanism, proven by multiple orthogonal approaches, with physiological relevance** — and the concrete conventions that follow: the single-mechanism Article within a budget of at most 7,000 words / 7 display items (or the Short Article, at most 4,000 words), **STAR Methods** with the **Key Resources Table** and **Resource Availability**, data/structure/code deposition (GEO/PDB/EMDB/PRIDE), the signature Cell Press **Highlights / eTOC blurb / Graphical Abstract** trio, the Summary, and — distinctively — the current Cell Press **numbered superscript reference style**.
 
 ---
 
@@ -75,7 +75,7 @@ molcell-framing        (lock the single-mechanism arc: question → mechanism �
         ▼
 molcell-writing        (Article structure; 7,000-word limit; STAR Methods, not free-text)
         ▼
-molcell-figures        (display items within ~7; show the data; blot/structure/genomics integrity)
+molcell-figures        (at most 7 display items; show the data; blot/structure/genomics integrity)
         ▼
 molcell-star-methods   (Key Resources Table + Resource Availability + QSA)
         ▼
@@ -130,7 +130,7 @@ molcell-rebuttal       (after review)
 |--------------------|---------------------------------------|-----------------------------------|-------------------------------------|
 | Bar                | **Deep molecular mechanism** + orthogonal validation | Complete, broad, mechanistic story | Top-1% broad significance          |
 | Depth vs. breadth  | Depth first; defined domain           | Breadth + depth                   | Breadth first                       |
-| Abstract           | **Summary**, ≤150 w, unstructured     | Summary, ≤150 w                   | Science ≤125 w + one-sentence summary |
+| Abstract           | **Summary**, ≤150 w, unstructured     | Summary, ≤150 w                   | Science ≤125 w |
 | Methods            | **STAR Methods** + KRT                | STAR Methods + KRT                | Methods section / Supplementary     |
 | References         | **Cell Press numbered** (superscript) | Cell Press numbered               | Science: numbered by appearance     |
 | When to switch     | —                                     | Broad cross-field complete story  | If you want the widest audience     |

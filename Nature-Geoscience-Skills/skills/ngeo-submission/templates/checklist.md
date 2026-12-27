@@ -50,7 +50,7 @@
 ## 6. Compliance
 
 - [ ] Data availability statement: repository + accession/DOI (community repo where available, e.g. PANGAEA)
-- [ ] Code availability statement for custom analysis code
+- [ ] Code availability statement if custom code is central to the findings
 - [ ] Nature Portfolio Reporting Summary (required for papers in the life, behavioural/social, and ecological/environmental sciences, otherwise if the editor asks) completed and consistent with Methods
 - [ ] Ethics / sample-provenance / permit statements (fieldwork, cores, meteorites) if applicable
 - [ ] Competing-interests statement entered in the submission system

@@ -35,6 +35,7 @@ co-Editors-in-Chief since July 2026, succeeding Steve Jones. Re-verified 2026-12
 - [ ] **SAGE Harvard referencing** — author-date in text, alphabetical reference list; consistent.
 - [ ] **Title page declarations** — acknowledgments, author contributions, conflicting interest, funding,
       ethics approval and consent, data availability; keep every heading and write "Not applicable" where so.
+      Disclose material AI use here and in the manuscript too, besides the cover letter (Sage AI policy).
 - [ ] **Research-ethics statement** — IRB/ethics approval, consent, anonymization, and (if used) scraping
       method/ToS handled per `newms-transparency-and-data`.
 - [ ] **Data-availability statement** — what is/ isn't shared and why, consistent with consent/ToS.
@@ -54,7 +55,7 @@ co-Editors-in-Chief since July 2026, succeeding Steve Jones. Re-verified 2026-12
 
 ## Volatile specifics to verify
 
-Confirm Sage Track upload fields, optional open-access fee details, and the current masthead on the
+Confirm Sage Track upload fields, the optional open-access fee (USD 4,170 / GBP 3,058 in 2026, excluding tax), and the current masthead on the
 live SAGE pages. See [`../../resources/official-source-map.md`](../../resources/official-source-map.md)
 for the 2026-12-27 official-source baseline.
 

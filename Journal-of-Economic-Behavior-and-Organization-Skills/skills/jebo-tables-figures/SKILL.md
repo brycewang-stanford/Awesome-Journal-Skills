@@ -34,7 +34,7 @@ The reader should see the **behavioral comparison** — treatment vs. control, b
 
 ## House-style and Elsevier mechanics
 
-- **Confidence intervals over bare asterisks.** Show SEs/CIs; let the reader judge. (Elsevier permits significance stars, but a behavioral comparison is far more persuasive shown as overlapping/non-overlapping intervals; reserve any asterisks for support tables, never as the sole evidence.)
+- **Confidence intervals over bare asterisks.** Show SEs/CIs; let the reader judge. (The JEBO Guide, read in its [February 2024 capture](https://web.archive.org/web/20240218040119/https://www.sciencedirect.com/journal/journal-of-economic-behavior-and-organization/publish/guide-for-authors), states no rule on significance stars, but a behavioral comparison is far more persuasive shown as overlapping/non-overlapping intervals; reserve any asterisks for support tables, never as the sole evidence.)
 - Self-contained captions: a referee should understand the exhibit without the body text — define treatment, unit, sample, error-bar meaning, and n.
 - Figures legible in **grayscale** (Elsevier print) — use patterns/markers, not color alone.
 - Report **n per cell** and the unit of observation (subject vs. subject-period vs. session); cluster the inference accordingly.

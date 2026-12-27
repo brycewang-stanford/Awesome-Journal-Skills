@@ -14,12 +14,13 @@
 - 第 5 条：初投上传稿不含署名、简介及作者英文译名；资助、引文、注释和正文也不得暴露身份。署名最多 4 人，超出时指南建议用课题组形式，不能擅删作者。
 - 中英文标题、内容提要、关键词（3–5 个），中图分类号、文献标识码、文章编号、正文和参考文献均列入要素。不要捏造编辑部分配的编号。**正文**不超过 1.8 万字（18000 字）。中文内容提要 300–500 字为宜，英文与中文对应。下限由作者手工核对，上限以软提示处理。
 - 第 6–9 条：投稿时须对《论文著作权转让书》作出选择；选“不同意签署”，“则视为放弃向本刊投稿”（第 6 条，2026-12-27 复核）。是否同意由作者自行审阅决定；退修应连同修改说明提交；不收审稿费、版面费；未获结果而拟撤稿或转投需先与编辑部联系。
+- 防诈骗提醒（[官网首页](https://tjyj.cbpt.cnki.net/portal/journal/portal/client/index)，编辑部 2026-10-30，2026-12-28 查阅）：有人冒充编辑部发邮件，以“已发表论文质量复查”“编委申请”等名义索要费用或个人敏感信息；本刊没有开展此类复查，从投稿到录用不收任何费用。
 
 ## F · 基本版式（2022，官网当前提供）
 
 [《统计研究》基本版式 DOCX](https://publishmedia.cbpt.cnki.net/portal/minio/webs/tjyj/media/web/2024/04/18/《统计研究》基本版式（2022）.docx)：
 
-1. 初稿匿名；拟录用后按通知恢复署名，录用后补全资助信息。初稿标中图分类号，文献标识码为 A；英文摘要不用 JEL；关键词间用分号。
+1. 初稿匿名；拟录用后按通知恢复署名。基金项目在题名右上角用“*”以脚注标注，初投稿可以保留，但“投稿时基金项目中须隐去相关学校信息”；录用后再写全称和编号（2026-12-27 复核）。初稿标中图分类号，文献标识码为 A；英文摘要不用 JEL；关键词间用分号。
 2. **全文**不超过 18000 字，包含中英文摘要、参考文献等。与 G 的计数范围不同：分别记录正文和全文；后者超限时不得仅凭正文预检通过就报合规。按更严口径备稿是本包建议。
 3. 表中小数位最多 4 位，整数部分最多 5 位；图线用黑色线型区分，坐标和图例细节见第 3、4 节。
 4. 第 5 节规定参考文献最多 30 条，实引且双向对应。正文用著者–年份；文后条目有序号，中文在先按首位作者姓氏拼音排，英文在后按姓氏字母排。
@@ -50,6 +51,11 @@ The checker cannot adjudicate source conflicts, assess anonymity exhaustively, m
     "review_mode": {
       "value": "double-blind",
       "source": "https://tjyj.cbpt.cnki.net/portal/journal/portal/client/news/TJYJ_db922688-adf9-430b-94cd-def1f4845b4d"
+    },
+    "blind_acknowledgments": {
+      "value": "funding-without-institution",
+      "source": "https://publishmedia.cbpt.cnki.net/portal/minio/webs/tjyj/media/web/2024/04/18/《统计研究》基本版式（2022）.docx",
+      "note": "Layout section 1: the funding footnote (*) may be in the submitted file, but '投稿时基金项目中须隐去相关学校信息'. The submission guide likewise bars the authors' names and employers from the funding text."
     },
     "main_text_chars_max": {
       "value": 18000,

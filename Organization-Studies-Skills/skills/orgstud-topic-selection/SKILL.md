@@ -66,7 +66,7 @@ OS does publish quantitative work, but the bar is the same: the numbers must ill
 ## Anti-patterns
 
 - Sending OS a conceptual, theory-only or review paper as a research article (not accepted since June 2025)
-- A phenomenon-driven paper ("a study of X") with no theoretical puzzle — the most common OS desk-reject
+- A phenomenon-driven paper ("a study of X") with no theoretical puzzle — a likely OS desk-reject
 - Pitching managerial implications as the contribution; OS is not a practitioner outlet
 - Borrowing a fashionable construct (resilience, ecosystem) as a label over an under-theorized observation
 - Choosing OS to dodge the identification bar of an econ/AMJ venue — OS replaces it with a *harder* theory bar

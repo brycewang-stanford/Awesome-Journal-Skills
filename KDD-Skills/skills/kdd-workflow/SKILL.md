@@ -125,6 +125,6 @@ Planning heuristics — replace with your team's observed values after one cycle
 [Cycle target] <cycle + abstract/paper dates from current CFP, AoE>
 [Critical path] <three tasks that decide readiness>
 [Resubmit contract] <items + owners, or N-A>
-[Money checks] ACM Open status / APC exposure / registration (待核实 items flagged)
+[Money checks] ACM Open status / APC exposure / registration (unpublished items flagged)
 [Owner map] profiles: <who> / artifact: <who> / rebuttal: <who>
 ```

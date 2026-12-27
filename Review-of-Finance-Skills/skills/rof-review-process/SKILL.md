@@ -25,8 +25,9 @@ Use this to plan around RoF's editorial model.
 - Published papers identify the accepting editor and the submission and acceptance dates; the
   policy frames authors (not referees) as the owners of the paper.
 - Fast-Track submissions pay a premium (EUR 900 first submission) for a 14-day decision target.
-- Undisclosed resubmission of a rejected RoF paper, or simultaneous submission elsewhere,
-  triggers desk rejection and a two-year submission ban. Authors are also responsible for
+- Papers rejected by RoF cannot be resubmitted; resubmitting one without acknowledging it means
+  desk rejection without refund and a two-year ban. Simultaneous submission elsewhere also
+  draws a two-year ban. Authors are also responsible for
   searching and citing relevant work — lack of awareness is not a defense, and knowingly
   failing to cite relevant work draws a two-year ban for all authors in clear-cut cases.
 - AI tools may support the work but must be disclosed (cover letter + manuscript); hidden text
@@ -40,7 +41,7 @@ Use this to plan around RoF's editorial model.
 | Field-journal scope: single-market detail, no general finance lesson | referees are instructed to apply top-three standards; the Screen Report saves everyone a round |
 | Cap or format breach: over 60 pages, abstract over 150 words | mechanical compliance is a stated condition of submission |
 | Identifiable manuscript: acknowledgements, repo links, live metadata | double-blind violation |
-| Undisclosed prior RoF rejection or parallel submission | the sanctioned offense — desk rejection plus the two-year ban |
+| Resubmission of a paper RoF rejected, or parallel submission | not accepted; unacknowledged resubmission or parallel submission draws the two-year ban |
 | Kitchen-sink regressions with no identification spine | the editorial culture prizes clean identification and economic magnitudes |
 
 ## Timing expectations (hedged)
@@ -48,7 +49,8 @@ Use this to plan around RoF's editorial model.
 - Regular track: no published decision guarantee; the refund trigger for decisions past
   120 days signals the journal's own benchmark for a slow round — plan in months, and
   confirm the current schedule against the journal's current author guidelines.
-- Fast-Track: a 14-day decision target after valid payment, built for finished papers
+- Fast-Track: a 14-day decision target from editor assignment or confirmed payment, whichever is
+  later (option closed 7 December 2026 to 11 January 2027), built for finished papers
   facing competition; confirm the current decision set and refund mechanics before paying.
 - Screen Reports can close the file within weeks; the refund now depends on whether the desk
   rejection comes with comments (none) or without (all but EUR 100) — evidence the desk filter
@@ -59,9 +61,9 @@ Use this to plan around RoF's editorial model.
 
 - Count bucket-1 items per referee, then read the editor's letter for which of them are
   binding — when referees conflict, the editor's framing wins.
-- A reject-and-resubmit at a two-round journal functions like a hard R&R: the clock and
-  the fee restart, and the resubmission must disclose the history (nondisclosure is the
-  banned offense, not the resubmission itself).
+- A plain rejection is final for that paper: RoF does not accept resubmission. Only a
+  substantially different related paper can come back, and the cover letter must acknowledge
+  the earlier one.
 - Treat round one as the only round in which new evidence reliably counts; build the
   response (see `rof-rebuttal`) so nothing decisive is deferred.
 - Because published RoF papers name the accepting editor and the submission/acceptance

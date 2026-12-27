@@ -24,14 +24,14 @@ JCF 的约束与综合性 top-5 期刊或方法类期刊有实质差异：
 | 约束           | JCF                                                          | 含义                                            |
 |----------------|-------------------------------------------------------------|-------------------------------------------------|
 | 范围           | 实证**与**理论**公司金融**                                  | 纯资产定价或纯会计计量论文不对口                |
-| 篇幅           | 全文 **或** “shorter format” 短文；**无固定字数上限**（待核实） | 单一干净结论可走短文形式                        |
+| 篇幅           | 全文 **或** “shorter format” 短文；**未规定篇幅上限** | 单一干净结论可走短文形式                        |
 | 投稿系统       | 经 ScienceDirect 进入 **Editorial Manager**                | 非 Editorial Express、非 ScholarOne             |
 | 费用           | **US$340 不可退**，投稿时预付；desk reject 也不退           | 须列入预算；通过初筛很关键                      |
 | 审稿模式       | **单向匿名（single-blind）**；至少两位审稿人                | **不要**对稿件做匿名化处理                      |
 | 初筛政策       | **活跃 desk rejection**，不进入全程评审即拒                 | 贡献与识别须在首页即清晰可读                    |
 | 摘要           | **≤ 250 词**，不含参考文献；1–7 个关键词                    | 过长或堆砌引用的摘要显得不合规范                |
-| 参考文献       | **作者-年份**；首投“your paper, your way”                   | 任意一致风格 + 完整要素 + DOI；修回时再正式排版 |
-| 数据政策       | **Elsevier Option C**（数据可得性声明）                     | 无 JFE-Data-Archive 式强制存档（待核实）        |
+| 参考文献       | “your paper, your way”：投稿时任意一致风格                  | 要素完整 + DOI；期刊格式在校样阶段套用 |
+| 数据政策       | **Elsevier Option C**（数据可得性声明）                     | Guide 未规定 JFE-Data-Archive 式强制存档        |
 | 福利           | 投稿即可免费一体化发布 **SSRN** 预印本                      | 可选，带 DOI 的即时公开预印本                   |
 
 通用“科研写作”或“经济学写作”技能包无法覆盖上述约束。可变细节（现任编辑、确切费用、摘要上限、数据政策）会变动——**请以官方 Guide for Authors 为准重新核实**。
@@ -72,7 +72,7 @@ mkdir -p ~/.codex/skills && cp -R skills/jcf-* ~/.codex/skills/
 | `jcf-data-analysis` | WRDS 时代面板、固定效应、聚类、稳健性 |
 | `jcf-tables-figures` | 自洽的表格与事件研究/CAR 图 |
 | `jcf-contribution-framing` | 一句话讲清“新在哪、为何重要”，通过初筛 |
-| `jcf-writing-style` | ≤250 词摘要、关键词、作者-年份引用 |
+| `jcf-writing-style` | ≤250 词摘要、关键词、风格一致的引用 |
 | `jcf-replication-and-data-policy` | Elsevier Option C 数据可得性声明与存档 |
 | `jcf-review-process` | 单向匿名模式、两名以上审稿人、声明事项 |
 | `jcf-submission` | Editorial Manager 投稿前检查、US$340 费用、声明 |
@@ -80,24 +80,24 @@ mkdir -p ~/.codex/skills && cp -R skills/jcf-* ~/.codex/skills/
 
 ---
 
-## JCF 关键事实（核验于 2026-06-01；请以官方指南为准重新确认）
+## JCF 关键事实（核验于 2026-06-21，费用、审稿与各项上限于 2026-11-24 复核；请以官方指南为准重新确认）
 
 - **出版商**：Elsevier。**投稿**：经 ScienceDirect “Submit your article” 链接进入 Editorial Manager。
 - **费用**：US$340.00 不可退投稿费，投稿时缴纳；desk reject 也不退。
 - **审稿**：单向匿名（single-blind）；至少两名审稿人；活跃 desk-rejection 政策。
 - **摘要**：≤ 250 词；1–7 个关键词；摘要内不引用文献。
-- **参考文献**：作者-年份（Harvard）；首投“your paper, your way”（风格一致即可），修回时按 Elsevier 正式排版。
+- **参考文献**：投稿时“your paper, your way”（风格一致即可），期刊格式在校样阶段套用。已发表的 JCF 论文用作者-年份，可作稳妥默认。
 - **数据**：Elsevier “Research Data” Option C——声明可得性；存放/引用代码与数据，或说明不能共享的原因。
-- **联合主编（Co-Editors-in-Chief）**：Kristine Hankins（肯塔基大学）、Heitor Almeida（伊利诺伊大学厄巴纳-香槟分校）；联合编辑（Co-Editors）包括 Morten Bennedsen、Simi Kedia、Evgeny Lyandres、Xuan Tian、Tracy Wang（在职名单请按 source map 重新核实）。
+- **联合主编（Co-Editors-in-Chief）**：Kristine Hankins（肯塔基大学）、Heitor Almeida（伊利诺伊大学厄巴纳-香槟分校）；联合编辑（Co-Editors）包括 Morten Bennedsen、R. Iyer、Simi Kedia、Evgeny Lyandres、Tracy Wang、Alminas Žaldokas（2026-06-21 读取编委会页面；在职名单请按 source map 重新核实）。
 - **福利**：投稿即可免费一体化发布 SSRN 预印本。
 
-无法完全核实的事项（如硬性篇幅上限、单独的修回费用、当前 APC）在 [`resources/official-source-map.md`](resources/official-source-map.md) 中标记为 **待核实**，不作为确定结论使用。
+Guide 未规定篇幅上限，也未规定单独的修回费用；通读的全文为 2023 年 9 月版，因为现行页面拒绝自动读取。仍需在现行 Guide 中核对的事项在 [`resources/official-source-map.md`](resources/official-source-map.md) 中标记为 **待核实**，不作为确定结论使用。
 
 ---
 
 ## 资源
 
-- [`resources/official-source-map.md`](resources/official-source-map.md) — 每条使用事实、官方 URL 及访问日期（2026-06-01）；未核实项标 待核实。
+- [`resources/official-source-map.md`](resources/official-source-map.md) — 每条使用事实、官方 URL 及访问日期（2026-06-21，部分行更晚）；未核实项标 待核实。
 - [`resources/external_tools.md`](resources/external_tools.md) — 数据源（Compustat/CRSP/SDC/DealScan）、Stata/R/Python 包，以及实证公司金融的设计工具箱。
 
 ---

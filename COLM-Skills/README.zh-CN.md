@@ -10,10 +10,10 @@ rebuttal、把 7 月的录用变成 8 月的 camera-ready 和 10 月的现场报
 **`colm.cc`**（`colmweb.org` 现仅显示迁址提示）。已核验 COLM 2026 的 Call for Papers、
 Dates、submission instructions、author guide、FAQ、Organizers 页面、COLM blog 与
 `proceedings.colm.cc`，以及 COLM 2026 OpenReview group、2024/2025 两届 accepted
-papers 列表和 Outstanding Paper Awards 的独立机构报道。完整来源链与所有仍标注
-**待核实** 的条目见 [`resources/official-source-map.md`](resources/official-source-map.md)。
+papers 列表和 Outstanding Paper Awards 的独立机构报道。完整来源链与唯一仍
+**待核实** 的条目（2026 年注册费金额）见 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
-## 当前周期状态（截至 2026-12-27）
+## 当前周期状态（截至 2026-12-28）
 
 **COLM 2026 已举办**（10 月 6-9 日，旧金山 Hilton Union Square；主会 10 月 6-8 日，
 workshop 日 10 月 9 日），预论文集已发布于 `proceedings.colm.cc`。它的征稿仍是最近
@@ -28,7 +28,7 @@ workshop 日 10 月 9 日），预论文集已发布于 `proceedings.colm.cc`。
 
 据此：
 
-- **规划新工作？** 你面向的是下一届 COLM——日期未公布（待核实；2026 年的截止在 3 月
+- **规划新工作？** 你面向的是下一届 COLM——日期未公布（2026-12-28 `colm.cc` 上仍无；2026 年的截止在 3 月
   下旬，只是工作假设，不是已公布日期，且 2027 年摘要截止会更早），规划类 skills 以已核验的 2026 日历为模板教学
   周期形状。
 - **2026 年被拒？** 走 [`colm-review-process`](skills/colm-review-process/SKILL.md)
@@ -54,7 +54,7 @@ workshop 日 10 月 9 日），预论文集已发布于 `proceedings.colm.cc`。
   与任何暴露身份的链接；全体作者必须确认 Code of Ethics；LLM 使用政策（沿用 ICLR
   2026 版并放宽轻量辅助）；互惠审稿要求——4 篇及以上投稿的作者自动进入审稿人池。
 - **年轻会议的波动性。** 三届办会（2024 费城、2025 蒙特利尔、2026 旧金山），规范与
-  政策逐年变动——因此每个 skill 都区分"已核验的 2026 事实"与"待核实条目"。
+  政策逐年变动——因此每个 skill 都区分"已核验的 2026 事实"与"官方未写明的条目"。
 
 ## Skills 一览
 
@@ -77,10 +77,10 @@ workshop 日 10 月 9 日），预论文集已发布于 `proceedings.colm.cc`。
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 24 条带日期的来源、届次状态、访问方式说明、已核验 2026 事实、仅有二手报道的条目与明确的待核实清单。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 26 条带日期的来源、届次状态、访问方式说明、已核验 2026 事实、仅有二手报道的条目与未决/需复查清单。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | COLM 2024-2025 全部 8 篇 Outstanding Paper 的定位笔记、自检问题与"防止张冠李戴"守则。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 一个虚构的"刷榜式"首页如何重建为 COLM 形状：现象先行、污染上首页、模型锁定、结论限定。 |
-| [`resources/external_tools.md`](resources/external_tools.md) | 官方在线入口与上传前的五道作者侧核验。 |
+| [`resources/external_tools.md`](resources/external_tools.md) | 官方在线入口与上传前的六道作者侧核验。 |
 | [`resources/code/README.md`](resources/code/README.md) | 指向共享 ML 会议可复现工具包，并列出通用工具查不出的五项 LM 特有检查。 |
 
 ## 安装与使用
@@ -145,8 +145,8 @@ claude plugin install colm-skills
    6/8-7/8-8/7 日期链、LLM 政策）。
 2. **仅有报道的事实**——只见于二手渲染并如实标注（COLM 2024 首届截止日期；2026
    camera-ready 日期——现行 Dates 页已不再显示）。
-3. **待核实条目**——注册费金额、rebuttal 期间能否改 PDF、最终录用率、是否有 artifact
-   track、2027 全部日期与投稿费金额——一律写成"待解决的问题"，绝不写成事实。
+3. **没有官方答案的条目**——2026 页面未写明：rebuttal 长度上限、最终录用率、artifact
+   track；尚未公布：2027 全部日期与投稿费金额；无法读取：2026 年注册费金额（待核实）。绝不写成事实。
 
 若发现任何 skill 把第 2、3 类当第 1 类陈述，视为 bug，对照官方页面修正。
 
@@ -154,7 +154,8 @@ claude plugin install colm-skills
 
 - COLM 年轻到**以上一切都逐年可变**——三届之内两次跨国换城市、政策每届微调。给出
   任何与截止相关的建议前，先重开 `colm.cc` 与当届 OpenReview group。
-- 构建时 dblp 无法直接访问；补充文献指引时请核对 `dblp.org/db/conf/colm/`。
+- dblp 没有 COLM 会议条目（2026-08-26 访问 `dblp.org/db/conf/colm/` 为 404）；补充文献指引时
+  请核对 COLM 官方录用列表与 `proceedings.colm.cc`。
 - 新增范文请遵循 [`resources/exemplars/library.md`](resources/exemplars/library.md)
   末尾的核验流程——arXiv 页面上的 "Published at COLM" 横幅只是声明，不是证明。
 

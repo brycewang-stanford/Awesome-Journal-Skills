@@ -15,9 +15,9 @@ Graphics, JCAD&CG)** 投稿的 12 个中文 agent 技能。《计算机辅助设
 多轮修回，直到录用定稿与见刊。
 
 官方依据核验日期：**2026-12-27**。官网 `www.jcad.cn` 的投稿指南、收费标准、处理流程、伦理政策与编委会
-等页面及模板均已直接阅读；CNKI 与 CCF 目录为 2026-07-09 核对。完整记录（含全部 **待核实** 项）见
+等页面及模板均已直接阅读；CCF 分级目录于同日直接阅读，CNKI 为 2026-07-09 核对。完整记录（含官网未写明的项目）见
 [`resources/official-source-map.md`](resources/official-source-map.md)。官网未写明的外审匿名方式、
-审稿周期、影响因子等一律标 **待核实**，本包不杜撰。
+审稿周期、影响因子等如实说明，本包不杜撰。
 
 > 名称辨析：本刊《计算机辅助设计与图形学学报》英文作 Journal of Computer-Aided Design &
 > Computer Graphics (JCAD&CG)，是**图形学/CAD 方向的专门刊**，与综合性的《计算机学报》

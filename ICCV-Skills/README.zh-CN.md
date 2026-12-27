@@ -9,10 +9,10 @@ skills。ICCV 是计算机视觉领域的国际旗舰会议，**每两年一届�
 官方依据：**ICCV 2027 Call for Papers 与 Dates 页面，核验于 2026-12-27**；同日重读 ICCV 2025
 Author Guidelines；另有 2025 年 Reviewer Guidelines 与 **Changes** 页面、ICCV 2025
 OpenReview group、CVF open access、CVF upcoming-conferences 列表与 PAMI-TC 奖项页面
-（2026-07-08）。完整来源链、访问日期、各页面读取方式、"仅为报道"级事实与全部 **待核实** 条目见
+（2026-07-08）。完整来源链、访问日期、各页面读取方式、"仅为报道"级事实与官方未写明或未公布的条目见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
-**周期状态（2026-12-27）：** **ICCV 2027 征稿已发布**（香港，2027 年 10 月 3–7 日）。但
+**周期状态（2026-12-28）：** **ICCV 2027 征稿已发布**（香港，2027 年 10 月 3–7 日）。但
 **ICCV 2027 Author Guidelines 尚未发布**，页面显示 "This document is not yet available"；
 因此页数上限、作者模板、匿名措辞与 rebuttal 形式目前只有 ICCV 2025 的版本，本包均标明届次。
 
@@ -49,7 +49,7 @@ OpenReview group、CVF open access、CVF upcoming-conferences 列表与 PAMI-TC 
 - **五月的 rebuttal。** 2027 届窗口为 5 月 5–12 日（AoE），形式尚未公布；2025 届为一页 PDF
   （官方模板、禁链接、禁附件）。6 月 9 日出结果、7 月 9 日交 camera-ready，之后近三个月本包建议
   花在 artifact 发布与跨国参会筹备上。
-- **出版。** CVF open access（免费）+ IEEE Xplore（record 版本）；无作者端费用；
+- **出版。** CVF open access（免费）+ IEEE Xplore（record 版本）；无文章处理费（APC）；
   主席团逐届轮换。ICCV 最佳论文奖为 **Marr Prize**，其获奖谱系（Mask R-CNN 2017、
   Swin 2021、ControlNet 2023、BrickGPT 2025）在选题 skill 中被用作品味信号。
 - **2025 年新事物：Findings workshop**——接收从 ICCV 2025 主会被拒或撤回、但技术上
@@ -91,7 +91,7 @@ OpenReview group、CVF open access、CVF upcoming-conferences 列表与 PAMI-TC 
 ## Resources
 
 - [`resources/official-source-map.md`](resources/official-source-map.md)：19 个来源
-  的核验链，含访问方式披露与待核实清单。
+  的核验链，含访问方式披露与未写明/未公布条目清单。
 - [`resources/external_tools.md`](resources/external_tools.md)：官方入口与作者端
   五道核验工序。
 - [`resources/exemplars/library.md`](resources/exemplars/library.md)：7 篇经场馆
@@ -142,7 +142,7 @@ ICCV-Skills/
 本包的陈述分三级并全程可区分：（1）**已核验且标明届次的事实**，可追溯到来源表编号
 （ICCV 2027：各截止日期、一稿多投窗口、审稿承诺；ICCV 2025：8 页含图表上限、29 篇
 desk-reject 的执行结果、24% 接收率）；（2）**报道级事实**，二手来源一致但未经官方页面复核（263 篇
-Highlight、约 0.56% 的 oral 比例）；（3）**待核实条目**，以开放问题表述（补充材料体积上限、2027 届注册规则，以及
+Highlight、约 0.56% 的 oral 比例）；（3）**官方未写明或未公布的条目**，不写成事实（补充材料体积上限、2027 届注册规则，以及
 ICCV 2027 Author Guidelines 将要确定的一切）。若发现某个 skill 把 2/3 级材料当 1 级
 陈述，视为 bug，请对照官方页面修正。
 

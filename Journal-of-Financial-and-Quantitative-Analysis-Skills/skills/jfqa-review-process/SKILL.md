@@ -33,13 +33,13 @@ Use this skill to understand what happens to a **JFQA** manuscript after submiss
 | Letter outcome | Realistic meaning | Next move |
 |---|---|---|
 | Desk reject ($275 refunded) | failed the Managing Editor's fit/quality screen | diagnose which screen (scope, abstract, length, identification) before retargeting |
-| Reject after review | the paper may return **only** if substantially modified — and the prior rejection must be disclosed in the cover letter | weigh a deep rebuild vs. another outlet; never quietly resubmit |
+| Reject after review | the paper may return **only** as a substantially new paper — and the cover letter must reference the rejected paper and say why this is a new one | weigh a deep rebuild vs. another outlet; never quietly resubmit |
 | R&R, major | a genuine path, with heavy identification/robustness asks | jfqa-rebuttal, full triage |
 | Conditional accept | execute the remaining items precisely | finish edits, then build the Dataverse archive (jfqa-replication-and-data-policy) |
 
 ## What the assigned Managing Editor screens first
 
-- Field match: the seven-editor structure means your paper lands with an editor whose own research spans your subfield (microstructure, corporate, asset pricing, banking, institutions) — sloppiness in that subfield's standard methods is visible immediately.
+- Field match: with seven Managing Editors, expect one who knows your subfield (microstructure, corporate, asset pricing, banking, institutions), though assignment is not guaranteed — sloppiness in that subfield's standard methods is visible immediately.
 - Hard-constraint compliance: the one-paragraph ≤ 100-word abstract, the prescribed formatting, a text-searchable PDF, and intact anonymization.
 - Substance signals: a named source of identifying variation, economic magnitudes alongside t-statistics, and length proportionate to the contribution.
 - The screening rubric itself is not published — confirm against the journal's current author guidelines rather than assuming any one factor dominates.

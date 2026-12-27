@@ -8,12 +8,12 @@ review machine, building benchmark-grade evidence, clearing the November triple
 deadline on OpenReview (with the mandatory LLM Usage Statement), writing the one-page rebuttal, honoring author-side reviewer
 duties, and landing the paper in CVF open access and IEEE Xplore.
 
-Official basis **re-verified on 2026-11-24** against the live CVPR 2027 Call for
-Papers, Author Guidelines, Dates page, Reviewer Guidelines and Organizers page (direct
+Official basis **re-verified on 2026-12-27** against the live CVPR 2027 Call for
+Papers, Author Guidelines, Dates page, Reviewer Guidelines and Registration page (direct
 fetch). The original 2026-07-08 build read the CVPR 2026 pages, the Compute Reporting
 Form pages, the `cvpr-org/author-kit` repository, CVF open-access indexes, and official
 program/attendance announcements through search-engine renderings (direct fetches were
-then blocked with HTTP 403); the full trail — including everything still marked 待核实 —
+then blocked with HTTP 403); the full trail — including what the 2027 pages do not state yet —
 is in [`resources/official-source-map.md`](resources/official-source-map.md).
 
 **Cycle status:** the pack describes **CVPR 2027 (Seattle, June 20–24, 2027)**. Its
@@ -72,7 +72,7 @@ Verified CVPR 2027 mechanics that drive the advice in these skills:
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Eight CVPR 2027 and fourteen CVPR 2026 official sources with access dates, verified 2027 and 2026 facts, the access-method disclosure, the explicit 待核实 list, and the machine-readable rules block. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Ten CVPR 2027-cycle and fourteen CVPR 2026 official sources with access dates, verified 2027 and 2026 facts, the access-method disclosure, the list of items not stated yet, and the machine-readable rules block. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces plus five author-side verification passes. |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Five metadata-verified CVPR papers across contribution types (ResNet, YOLO, PointNet, ImageNet, Latent Diffusion), plus a do-not-misattribute guard list. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional tracking paper's first page rebuilt for the flip-then-read reviewer, before → after. |
@@ -117,7 +117,7 @@ CVPR-Skills/
     └── code/README.md        # adapter to the shared repro kit
 ```
 
-## CVPR 2027 cycle facts (re-verified 2026-11-24)
+## CVPR 2027 cycle facts (re-verified 2026-12-27)
 
 - CVPR 2027: June 20–24, 2027, Seattle (workshops/tutorials June 20–21; main conference
   June 22–24).
@@ -126,6 +126,9 @@ CVPR-Skills/
   decisions Feb 25, 2027.
 - Format: 8 pages including figures/tables + references and LLM Usage Statement
   overflow; CVPR 2027 author kit with the one-page rebuttal template.
+- Registration: every paper needs an AUTHOR registration; one covers up to three papers;
+  virtual registrations do not cover a paper
+  (https://cvpr.thecvf.com/Conferences/2027/Pricing2).
 - Chairs: General Chairs Deva Ramanan and Arun Ross; Program Chairs Alexander Berg,
   Liangliang Cao, Vicky Kalogeiton, Nicu Sebe, Humphrey Shi, Angela Yao.
 
@@ -151,10 +154,10 @@ Three classes of statement are kept distinguishable throughout the pack:
    8-page inclusive cap, the Nov 16, 2026 deadline, the LLM Usage Statement; for 2026,
    the CRF's mandatory sections).
 2. **Reported facts** — consistent secondary sources, labeled as such (e.g., 2026 oral
-   and highlight counts, 2026 chair names from a university news item).
-3. **Unverifiable-at-check-time items** — explicitly 待核实 and phrased as questions
-   (e.g., supplementary size caps, camera-ready forms and deadline, whether any compute
-   form survives into 2027, Findings Track details).
+   and highlight counts, a 2026 chair name from a university news item).
+3. **Items the official pages do not state** — said plainly, with the date the page was
+   read (e.g., on 2026-12-27: a supplementary size cap, the camera-ready forms and
+   deadline, detailed Findings Track guidelines).
 
 If a skill states class-2/3 material as class 1, treat it as a bug and fix it against
 the live official pages.

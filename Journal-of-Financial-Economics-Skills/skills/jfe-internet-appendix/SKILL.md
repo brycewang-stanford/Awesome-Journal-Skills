@@ -16,7 +16,7 @@ description: Use when organizing the journal-hosted Internet Appendix for a Jour
 
 JFE hosts an Internet Appendix where exhaustive robustness, proofs, additional tests, and detailed methodology live. Given JFE's robustness-heavy culture, a deep, well-organized appendix is expected — it is where the "every alternative ruled out" work is documented without making the main paper unreadable.
 
-**JFE specifics (verify on jfinec.com):** the journal's submission instructions ask that any online/internet appendix be **attached to the end of the main manuscript file** at submission, rather than uploaded as a wholly separate document. Number it as its own IA series regardless. Keep the Internet Appendix conceptually distinct from the **replication package** (code + non-proprietary data deposited to Mendeley Data at acceptance, mandatory for papers submitted on/after 1 July 2021) — the appendix holds *results and proofs*, the deposit holds *code and data*.
+**JFE specifics (verify on jfinec.com):** the journal's submission instructions ask that any online/internet appendix be **attached to the end of the main manuscript file** at submission, rather than uploaded as a wholly separate document. Number it as its own IA series regardless. Keep the Internet Appendix conceptually distinct from the **replication package** (code + non-proprietary data deposited to Mendeley Data, mandatory at acceptance) — the appendix holds *results and proofs*, the deposit holds *code and data*.
 
 ## What belongs in the Internet Appendix
 
@@ -49,7 +49,7 @@ JFE hosts an Internet Appendix where exhaustive robustness, proofs, additional t
 - [ ] Appendix appended to the end of the main manuscript file (JFE practice)
 - [ ] Appendix exhibits are self-contained (titles + notes)
 - [ ] Reporting conventions match the main text
-- [ ] Mendeley Data code/data deposit prepared separately (mandatory for post-2021 submissions)
+- [ ] Mendeley Data code/data deposit prepared separately (mandatory at acceptance)
 
 ## Anti-patterns
 

@@ -10,7 +10,7 @@ description: Use when planning and drafting the response to an Information Syste
 - You received an ISR major-revision (R&R) and must plan the revision and response letter
 - Reviewers and the SE pull in different directions and you need a priority order
 - A reviewer challenged your contribution, identification, proof, or evaluation
-- You need to revise the ~500-word contribution statement for the resubmission
+- You need to revise the contribution statement (fewer than 500 words) for the resubmission
 
 ## Revise first, then write the response
 
@@ -19,7 +19,7 @@ Do the manuscript work before drafting the letter. ISR review is developmental a
 ## Prioritize by who decides
 
 1. **Senior Editor's binding concerns first.** The SE makes the final decision; their letter defines what *must* change. Address these completely and visibly, even when individual reviewers disagree among themselves — and when they do, let the SE's framing arbitrate.
-2. **Contribution/fit challenges next.** If the SE or a reviewer questioned the **contribution to IS** or the intradisciplinary framing, treat it as primary: strengthen the mechanism/insight, sharpen the silo-bridging claim, and **update the ~500-word contribution statement** to match the revised paper.
+2. **Contribution/fit challenges next.** If the SE or a reviewer questioned the **contribution to IS** or the intradisciplinary framing, treat it as primary: strengthen the mechanism/insight, sharpen the silo-bridging claim, and **update the contribution statement (fewer than 500 words)** to match the revised paper.
 3. **Genre-specific execution asks.** Map each reviewer point to its genre and respond in kind:
    - **Analytical:** relax/justify a contested assumption, add an extension, complete a proof — place full derivations in the **electronic companion**.
    - **Behavioral:** add an identification check, a measurement/CMB remedy, a replication or robustness sample.
@@ -56,7 +56,7 @@ The revised paper should make the SE's next decision easy:
 
 - [ ] Manuscript revised before the letter is written
 - [ ] SE's binding concerns addressed completely and first
-- [ ] Contribution/fit challenges resolved; ~500-word statement updated
+- [ ] Contribution/fit challenges resolved; contribution statement updated (fewer than 500 words)
 - [ ] Genre-specific asks answered (assumptions/proofs, identification/validity, evaluation)
 - [ ] Multimethod-integration concerns addressed if raised
 - [ ] New proofs/items/robustness routed to the electronic companion; page cap respected

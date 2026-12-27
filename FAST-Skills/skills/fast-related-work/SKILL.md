@@ -24,8 +24,9 @@ prior-publication rules before advising.
   amplification; it worked in simulation but not on real flash). Position, don't catalog.
 - **Preserve double-blind.** Cite your own prior work in the third person and never link reviewers to
   an identity-revealing preprint, repository, homepage, or trace host.
-- **Declare overlap** with any prior workshop (e.g. HotStorage) version or concurrent submission; do
-  not re-submit archival work as new.
+- **Declare overlap** with any prior workshop (e.g. HotStorage) version: cite it anonymously and
+  upload an anonymized copy as supplemental material (FAST '28 call). Do not re-submit archival work
+  as new.
 
 ## Storage literature lanes
 
@@ -55,8 +56,9 @@ evaluation where the workshop note had none.
 ```text
 [Concurrent arXiv work]   cite neutrally, state the technical/storage-metric difference, avoid
                           unverifiable priority claims; keep the citation double-blind
-[Your HotStorage version] workshop notes are usually non-archival and citable, but confirm against
-                          the current CFP wording and phrase so anonymity survives
+[Your HotStorage version] may be extended without prejudice, but needs a substantial new contribution
+                          (FAST '26 double-blind guidance); cite it anonymously and upload an
+                          anonymized copy
 [Prior short/poster]      declare the overlap and state what the full paper adds beyond it
 [Archival status unclear] declare the overlap in the submission form rather than guessing
 ```

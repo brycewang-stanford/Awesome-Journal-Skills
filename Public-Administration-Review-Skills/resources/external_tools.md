@@ -25,7 +25,7 @@ licenses and current access terms before use, and verify any PAR-specific policy
 | Worldwide Governance Indicators (WGI) | World Bank | Cross-national governance quality |
 | Quality of Government (QoG) | U. Gothenburg | Compiled cross-country governance data |
 | V-Dem | U. Gothenburg | Democracy/state-capacity indicators |
-| COPLAC / state performance dashboards | Various states | Agency performance measurement |
+| State performance dashboards | Various states | Agency performance measurement |
 | Local Government surveys (ICMA) | ICMA | Management practices, service delivery |
 
 ### Surveys, experiments & qualitative
@@ -91,12 +91,12 @@ licenses and current access terms before use, and verify any PAR-specific policy
 
 ## 7. Cautions
 1. **Verify volatile specifics** (editors, exact caps, fee/APC, portal, data-policy wording) on the
-   official Wiley/ASPA pages — they change; unverified items are marked 待核实.
+   official Wiley/ASPA pages — they change; the source map lists what could not be verified.
 2. **Anonymize properly** — PAR is double-blind; strip author metadata and refer to prior work in the
    third person.
 3. **Match method to subfield** — PAR judges quantitative, experimental, qualitative, and mixed work on
    its own terms; do not force a single template onto every paper.
 4. **Build transparency materials as you go** — PAR is a TOP signatory; prepare the data-availability
    statement and repository deposit early.
-5. **Bridge research and practice** — every PAR article needs honest Evidence for Practice, not
+5. **Bridge research and practice** — a PAR research article needs honest Evidence for Practice, not
    decorative takeaways.

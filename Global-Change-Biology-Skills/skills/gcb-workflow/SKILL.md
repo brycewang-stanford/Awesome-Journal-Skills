@@ -1,6 +1,6 @@
 ---
 name: gcb-workflow
-description: Use as the entry point for any Global Change Biology (GCB) manuscript. Routes to the right GCB sub-skill based on where you are in the lifecycle and which article type (Research Article, Technical Advance, Review / Mini Review, Opinion / Perspective) fits. It dispatches; it does not draft content.
+description: Use when starting or resuming any Global Change Biology (GCB) manuscript, as the entry point. Routes to the right GCB sub-skill based on where you are in the lifecycle and which article type (Research Article, Technical Advance, Review / Mini Review, Opinion / Perspective) fits. It dispatches; it does not draft content.
 ---
 
 # GCB Workflow Router (gcb-workflow)

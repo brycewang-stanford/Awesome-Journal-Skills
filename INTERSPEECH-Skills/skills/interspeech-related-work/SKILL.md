@@ -95,7 +95,10 @@ reference is a desk-rejection trigger, so resolve every entry.
 @inproceedings{gulati20_interspeech,
   title     = {Conformer: Convolution-augmented Transformer
                for Speech Recognition},
-  author    = {Gulati, Anmol and others},
+  author    = {Gulati, Anmol and Qin, James and Chiu, Chung-Cheng and
+               Parmar, Niki and Zhang, Yu and Yu, Jiahui and Han, Wei and
+               Wang, Shibo and Zhang, Zhengdong and Wu, Yonghui and
+               Pang, Ruoming},
   booktitle = {Proc. Interspeech 2020},
   pages     = {5036--5040},
   doi       = {10.21437/Interspeech.2020-3015}

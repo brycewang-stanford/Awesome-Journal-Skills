@@ -1,11 +1,10 @@
 # External Tools - CoRL
 
-Access date: 2026-07-08
+Access date: 2026-07-08; corl.org pages re-read 2026-12-28
 
-Open these surfaces before giving any cycle-specific advice. Note the access
-caveat: in this pack's verification environment, direct fetches of corl.org
-returned 403 and pages had to be read via search-engine renderings — if the same
-happens to you, cross-check any single rendering against OpenReview and PMLR
+Open these surfaces before giving any cycle-specific advice. corl.org returned 403 to
+direct fetches in July 2026 but has answered them since 2026-11-24 — if you are
+blocked and must use a search-engine rendering, cross-check any single rendering against OpenReview and PMLR
 before trusting a date or cap.
 
 ## Official surfaces
@@ -17,7 +16,6 @@ before trusting a date or cap.
 - Instruction for Rebuttal (one-page PDF, deadlines):
   https://www.corl.org/contributions/instruction-for-rebuttal
 - Reviewer-side instructions (scoring rubric, first-round gate, discussion):
-  https://www.corl.org/contributions/instruction-for-reviewers and
   https://www.corl.org/contributions/instruction-for-reviewers
 - OpenReview group:
   https://openreview.net/group?id=robot-learning.org/CoRL/2026/Conference

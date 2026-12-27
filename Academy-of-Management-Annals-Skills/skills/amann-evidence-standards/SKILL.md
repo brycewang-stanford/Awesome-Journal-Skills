@@ -44,10 +44,10 @@ Occasionally a credibility judgment cannot be settled by reading alone: the revi
 
 ## Fairness across schools and the self-citation trap
 
-Annals is the **review-of-the-field**: its account of a debate becomes the field's shared reference, and **the surveyed authors often referee the review**. Balance is therefore both ethical and strategic.
+Annals is the **review-of-the-field**: its account of a debate becomes the field's shared reference, and **the surveyed authors will read it**. Balance is therefore both ethical and strategic.
 
 - **Steelman every camp.** State each school's strongest case in terms its proponents would accept *before* critiquing it. Refute positions at their best.
-- **Attribute ideas to originators**, not popularizers — a recurring referee complaint.
+- **Attribute ideas to originators**, not popularizers — a recurring complaint about reviews.
 - **Audit self-citation.** Your own work is cited at the tier its *importance to the field* warrants — no more. Rivals get their strongest statement. A reader who does not know who wrote the review cannot tell from the emphasis.
 - **Label your read as your read.** Where you take a provocative position (the "attitude"), mark it as the author's judgment, not as settled consensus.
 
@@ -61,14 +61,14 @@ Annals is the **review-of-the-field**: its account of a debate becomes the field
 - [ ] Idea attribution traces to originators
 - [ ] Self-citation audited: own work at field-warranted tier; emphasis identity-blind
 - [ ] Provocative positions labelled as the author's read; what-would-settle-it named for live debates
-- [ ] No important author/school an informed referee could say was slighted or omitted
+- [ ] No important author/school an informed reader could say was slighted or omitted
 
 ## Anti-patterns
 
 - Comprehensiveness theatre: equal-length summaries of every paper (no editorial judgment)
 - Vote-counting conflicting results instead of weighing credibility, construct, and context
 - Treating all findings as equally credible regardless of design quality
-- Strawmanning the camp the author disagrees with (the referee may be that camp)
+- Strawmanning the camp the author disagrees with (an editor or reader may be in that camp)
 - A review that doubles as the author's CV (the most-punished balance failure)
 - Declaring a live controversy "resolved" by assertion rather than by laying out the evidentiary state
 

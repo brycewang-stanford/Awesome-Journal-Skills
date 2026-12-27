@@ -23,11 +23,12 @@ anonymous-repo-link workflow many venues tolerate. Practical consequences:
   exact dependency pins instead, and say which checkpoints will be released.
 - Demo videos are first-class CVPR evidence (see `cvpr-supplementary`) but strip
   container metadata — video files carry author tags more often than PDFs do.
-- The supplementary **size cap was not verifiable** for 2026 and is not stated for 2027
-  (待核实); design the package assuming a strict cap, then confirm on the current page.
+- The 2027 Author Guidelines (read 2026-12-27) state **no supplementary size cap**; design
+  the package assuming a strict cap, then confirm on the OpenReview form.
 
 ```bash
 # Build a clean review artifact from a working repo
+mkdir -p /tmp/artifact
 git archive --format=tar HEAD | tar -x -C /tmp/artifact       # no .git, no untracked junk
 cd /tmp/artifact
 grep -rniE "$(whoami)|<lab-name>|<cluster-host>|wandb\.(ai|entity)" . | head   # identity scan

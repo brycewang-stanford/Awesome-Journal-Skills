@@ -79,7 +79,7 @@ current access terms before use, and verify any GCB-specific policy in
 - Archive **data** in a DOI-minting public repository: **Dryad**, **Zenodo**, **PANGAEA** (Earth/
   environmental), Figshare; deposit **code** in **Zenodo** (GitHub release → Zenodo DOI)
 - A **data availability statement** is mandatory; **"available on request" does not meet it** — deposit
-  before acceptance (see `gcb-reporting-and-data-policy`)
+  before the files go to the publisher (see `gcb-reporting-and-data-policy`)
 - Reference managers: Zotero, BibTeX/BibLaTeX, EndNote; GCB accepts any consistent style at first
   submission and typesets published references in APA (author-date)
 
@@ -91,7 +91,7 @@ current access terms before use, and verify any GCB-specific policy in
 | Review model | **Single anonymized**; at least two independent reviewers |
 | Article types | Research Articles · Technical Advances · Reviews · Mini Reviews · Opinions · Reports · Perspectives · Letters (GCB Reviews commissioned) |
 | Length | Research Articles **up to 8,000 words** of main body; Technical Advances 4,000; abstract **300 words**; 6–10 keywords or phrases |
-| Graphical abstract | **Required with revised/accepted manuscripts**, not at first submission — driver-to-response mechanism |
+| Graphical abstract | **Required with revised/accepted manuscripts**, not at first submission; driver-to-response design is pack advice |
 | Data / code policy | Archive data + code in a public repo with a **DOI** as a condition of publication |
 
 ## 7. Cautions

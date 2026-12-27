@@ -9,7 +9,7 @@ amount of tooling a proofs-first venue justifies.
 
 | Resource | Use it to... |
 | --- | --- |
-| [`official-source-map.md`](official-source-map.md) | Trace every FOCS fact in the pack to a dated official source; see the access-method note and the explicit 待核实 list before repeating any date or rule. |
+| [`official-source-map.md`](official-source-map.md) | Trace every FOCS fact in the pack to a dated official source; see the access-method note and the list of unstated items before repeating any date or rule. |
 | [`exemplars/library.md`](exemplars/library.md) | Position your draft against Test of Time and Machtey Award papers whose FOCS attribution is venue-verified, and dodge the FOCS/STOC misattribution traps. |
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | Watch a fictional theory paper's opening get resequenced for the ten-page attention window. Teaching artifact only. |
 | [`external_tools.md`](external_tools.md) | Open the live official surfaces and run the six author-side checks keyed to the skills. |

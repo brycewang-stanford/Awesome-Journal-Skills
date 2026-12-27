@@ -54,7 +54,7 @@ Several rows are USENIX **Test of Time** or FAST **Best Paper** honorees, so the
 
 - **Lu, Pillai, Arpaci-Dusseau & Arpaci-Dusseau, "WiscKey: Separating Keys from Values in
   SSD-conscious Storage," FAST 2016.** Verified: dblp `rec/conf/fast/LuPAA16`; USENIX FAST '16.
-  **FAST Best Paper.** An LSM-tree key-value store that separates keys from values to cut read/write
+  An LSM-tree key-value store that separates keys from values to cut read/write
   amplification on SSDs.
   - **Why it is an exemplar:** it names a measurable storage pathology (**amplification** in
     LSM-trees on flash) and removes it with a data-layout change, quantifying the win on real SSDs.
@@ -111,7 +111,7 @@ Several rows are USENIX **Test of Time** or FAST **Best Paper** honorees, so the
 | Reliability field study | Schroeder et al., "Flash Reliability in Production" | FAST 2016 | Large-scale field data |
 
 > Five verified papers across five storage shapes. The two FAST '15 Test-of-Time rows (F2FS,
-> SHARDS) and the two Best-Paper rows (Skylight FAST '15, WiscKey FAST '16) also model what
+> SHARDS) and the Best-Paper row (Skylight, FAST '15) also model what
 > "influence a decade later" looks like at this venue.
 
 ---

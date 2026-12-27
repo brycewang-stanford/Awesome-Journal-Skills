@@ -32,7 +32,7 @@ State the bottom line early. A review that withholds its conclusions to the end 
 
 ## The forward-looking close
 
-ARSoc prizes the **future-agenda** ending more than most outlets: the empty/thin cells of the framework become a concrete research agenda — what we do not yet know, what evidence or data would resolve it, which methods or theoretical moves are ripe. An ARSoc review that ends with "more research is needed" has wasted its most valuable section; name the specific open questions instead.
+A **future-agenda** ending suits an ARSoc review (Annual Reviews offers an optional Future Issues list of up to 8 items): the empty/thin cells of the framework become a concrete research agenda — what we do not yet know, what evidence or data would resolve it, which methods or theoretical moves are ripe. An ARSoc review that ends with "more research is needed" has wasted its most valuable section; name the specific open questions instead.
 
 ## The abstract
 

@@ -8,11 +8,11 @@ PL 会议或期刊；在 CAV 2027 的**三个投稿类别**（常规论文 Regul
 审计的验证实验（固定基准集版本、公平基线、可核验的证明见证）；通过带**早期拒稿过滤**与 rebuttal 的
 **两阶段评审**；争取 **AEC 制品徽章**（自 CAV 2027 起工具论文必须参加）；并完成 **Springer LNCS** 定稿。
 
-官方依据于 **2026-11-24 重新核实**：直接抓取 `conferences.i-cav.org/2027/` 上 CAV 2027 的征稿启事、
-Artifact Evaluation、组委会、注册与会议录页面。本技能包现描述 **CAV 2027**（第 39 届，荷兰阿姆斯特丹，
+官方依据于 **2026-12-27 重新核实**：直接抓取 `conferences.i-cav.org/2027/` 上 CAV 2027 的征稿启事、
+投稿说明、Artifact Evaluation、组委会、程序委员会、注册与会议录页面。本技能包现描述 **CAV 2027**（第 39 届，荷兰阿姆斯特丹，
 2027 年 7 月 19-23 日）。较早的事实（CAV 2026 征稿启事、SIGPLAN 对第 38 届 CAV 的公告、FLoC 2026、
 CAV 2024 与 CAV 2025 的 Springer LNCS 会议录、dblp）于 2026-07-09 在 `i-cav.org` 返回 403 时通过搜索
-引擎渲染核对；完整取证记录（含仍标注 待核实 的条目）见
+引擎渲染核对；完整取证记录（含尚未公布的条目）见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## CAV 与同类会议的不同之处
@@ -38,7 +38,7 @@ CAV 2024 与 CAV 2025 的 Springer LNCS 会议录、dblp）于 2026-07-09 在 `i
 
 | 技能 | 作用 |
 | --- | --- |
-| [`cav-topic-selection`](skills/cav-topic-selection/SKILL.md) | 在 CAV 与同类会议（TACAS、FMCAD、VMCAI、IJCAR、POPL/PLDI、期刊）之间选路，并选定类别（常规/工具/应用/工业）。 |
+| [`cav-topic-selection`](skills/cav-topic-selection/SKILL.md) | 在 CAV 与同类会议（TACAS、FMCAD、VMCAI、IJCAR、POPL/PLDI、期刊）之间选路，并选定类别（常规 / 工具 / 应用·工业经验·案例研究）。 |
 | [`cav-workflow`](skills/cav-workflow/SKILL.md) | 从截止日期倒排年度周期，贯穿两阶段评审、rebuttal、AEC 制品评估与 LNCS 定稿。 |
 | [`cav-writing-style`](skills/cav-writing-style/SKILL.md) | 以验证贡献及其保证开篇；定理与证明的纪律；可证伪的基准论断；明确的适用范围。 |
 | [`cav-related-work`](skills/cav-related-work/SKILL.md) | 覆盖各验证子领域，写以差异为先的定位，将工具/基准谱系归到正确会议，必要时保持自引匿名。 |
@@ -49,13 +49,13 @@ CAV 2024 与 CAV 2025 的 Springer LNCS 会议录、dblp）于 2026-07-09 在 `i
 | [`cav-review-process`](skills/cav-review-process/SKILL.md) | 建模评审流水线——两阶段评审、早期拒稿、rebuttal、工具论文的 AEC 门槛——以及作者杠杆所在。 |
 | [`cav-author-response`](skills/cav-author-response/SKILL.md) | 撰写第二阶段 rebuttal：以可核验证据回应可靠性、基准公平性与新颖性质疑，同时保持匿名。 |
 | [`cav-artifact-evaluation`](skills/cav-artifact-evaluation/SKILL.md) | 为 AEC 打包：Available / Functional / Reusable，冒烟测试 + 完整评审两阶段，DOI 归档、基准、种子与见证。 |
-| [`cav-camera-ready`](skills/cav-camera-ready/SKILL.md) | 去匿名，完成 Springer LNCS 元数据与开放获取版权，将制品链接永久化，并交接 AEC 徽章。 |
+| [`cav-camera-ready`](skills/cav-camera-ready/SKILL.md) | 去匿名，完成 Springer LNCS 元数据与版权表格，将制品链接永久化，并交接 AEC 徽章。 |
 
 ## 资源
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 十九个来源（含 URL 与访问日期）；已核实的 CAV 2027 事实与 CAV 2026 历史；访问方式说明；明确的 待核实 清单；机器可读规则块。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 二十三个来源（含 URL 与访问日期）；已核实的 CAV 2027 事实与 CAV 2026 历史；访问方式说明；每届需复核的事项清单；机器可读规则块。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 官方页面、SV-COMP/SMT-COMP/SMT-LIB 基准参考，以及网关拦截直接抓取时的交叉核对来源。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 五篇经存档核实的 CAV 论文，覆盖多种贡献形态（技术、算法、SMT 求解器工具论文、新领域、框架），并附同类会议防混淆护栏。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 一篇虚构的组合 SMT 论文摘要与引言，按 CAV 结构重写的 before → after。 |
@@ -89,6 +89,8 @@ claude plugin install cav-skills
   **4 月 26 日**；定稿 **5 月 18 日**。
 - 类别与页数（LNCS，不含参考文献与附录）：常规 **18 页**（匿名）；工具 **18 页**（单盲，制品必交）；
   应用/工业经验/案例研究 **10 页**（单盲）。定稿分别为 20 / 20 / 12 页。每位作者最多 5 篇。
+- 每篇论文都须在参考文献之前附 **Data Availability 声明**与 **AI 声明**（不计页数），并由一位资深作者
+  登记为 **reserve reviewer**。投稿入口：`cav2027.hotcrp.com`。
 - 出版：**Springer LNCS**。评审：**两阶段**并含 rebuttal。制品：**AEC**（单盲），徽章
   **Available / Functional / Reusable**；工具论文必须参加（至少 Functional），其余受邀且非决定性。
 - 历史：CAV 2026（第 38 届）于 2026 年 7 月 26-29 日在里斯本作为 FLoC 2026 的一部分举行，设四个类别
@@ -101,8 +103,8 @@ claude plugin install cav-skills
 1. **已核实的 2027 事实**——带有日期/页数，且可追溯到来源图中的编号来源（如三个类别、两阶段评审、
    工具论文必交制品、三种 AEC 徽章）。
 2. **转述事实**——仅通过二级渲染阅读并如实标注（如 2026-07-09 读取的 CAV 2026 历史条目）。
-3. **核对时不可确认的条目**——明确标注 待核实（如 CAV 2027 的 HotCRP 链接、CAV 2027 LNCS 卷号与开放
-   获取安排、完整 PC 名单、注册费）。
+3. **核对时尚未公布的条目**——列在来源图中，每届复核（如 CAV 2027 LNCS 卷号与开放获取安排、注册费、
+   制品评估的 HotCRP 链接）。
 
 若任何陈述以第 1 类口吻呈现第 2 或第 3 类材料，应视为缺陷并对照实时官方页面修正。
 
@@ -110,8 +112,8 @@ claude plugin install cav-skills
 
 - 以上每个日期与页数都是**周期快照**。CAV 每届都会重新决定其结构——包括类别集合、匿名矩阵、制品规则、两阶段评审
   时点（2026 与 2027 之间均有变化）——故每年先核实再行事。
-- CAV 无常任主编，也无面向作者的按篇 APC；主席逐届轮换，LNCS 会议录为开放获取。每周期确认开放获取的
-  经费安排。
+- CAV 无常任主编；主席逐届轮换。CAV 2027 CFP 未提及按篇 APC，但这不等于已确认没有。CAV 2024-2025 的
+  LNCS 会议录为开放获取；CAV 2027 的安排待其会议录页面公布后确认。
 - 添加范例论文时，遵循
   [`resources/exemplars/library.md`](resources/exemplars/library.md) 末尾的核实流程——熟悉的工具名
   并不能证明其发表于 CAV（Z3 属 TACAS，IC3 属 VMCAI，CBMC 属 TACAS）。

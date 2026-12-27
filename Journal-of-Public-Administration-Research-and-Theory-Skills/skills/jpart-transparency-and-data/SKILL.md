@@ -21,7 +21,7 @@ so acceptance does not stall on materials.
 
 1. **Public release of data and code.** As a condition of publication, release the data and the software
    code that produced the results — in a trusted, citable public repository with a persistent identifier
-   (e.g., a Dataverse or OSF deposit), not a personal website or transient cloud link.
+   (e.g., a Dataverse or Zenodo deposit), not a personal website or transient cloud link.
 2. **Data Availability Statement.** A mandatory statement in the manuscript describing what is available,
    where, and under what access terms. It goes in the endmatter under the heading "Data availability".
    **"Available upon request" is not allowed.**

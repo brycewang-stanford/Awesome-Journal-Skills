@@ -52,7 +52,7 @@ decision tree, not on grief:
   framing to NSDI, storage framing to FAST, deployment/practitioner framing to ATC.
 - Reviews are **strong with one blocker**: an OSDI resubmission in the next window
   with a surgical fix and a cover-your-delta introduction paragraph is the highest
-  expected-value move. Exact sibling deadlines shift every cycle (待核实 against
+  expected-value move. Exact sibling deadlines shift every cycle (check
   each venue's current CFP before promising a date to co-authors).
 
 ## Back-scheduling the next submission

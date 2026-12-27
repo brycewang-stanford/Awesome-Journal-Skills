@@ -16,8 +16,8 @@ description: Use when running the final pre-submission preflight for Quantitativ
 
 - QE is the **Econometric Society's** empirically/computationally oriented general-interest journal; content is hosted on **Wiley Online Library** (Online ISSN 1759-7331). Submission is through the ES **Online Submission** portal (ES e-publications), as **PDF**; the form currently allows two attachments (combine extras into one `.zip`).
 - **Membership gate:** at least one author must be a current **Econometric Society member** to submit (join/renew via the ES register page).
-- **Submission fee:** US$100 regular member / US$50 student member, paid by credit card at submission. **Waived** for Econometrica transfers and invited resubmissions (membership still required). Residents of World Bank low-income countries are exempt. **Papers rejected without review are not refunded.**
-- **Econometrica-transfer option:** a paper previously rejected by *Econometrica* may be submitted to QE with the option to transfer the coeditor's decision letter, referee reports, and cover letters. QE's process is fully independent; the transfer **waives the submission fee** (other publication fees still apply); a transferred paper needs a cover letter explaining how it differs and how referee comments were addressed.
+- **Submission fee:** US$100 regular member / US$50 student member, paid by credit card at submission. **Waived** for Econometrica transfers and invited resubmissions (membership still required). Residents of World Bank low-income countries are exempt. The student rate and the exemption apply only if **all coauthors** qualify. **Papers rejected without review are not refunded.**
+- **Econometrica-transfer option:** a paper previously rejected by *Econometrica* may be submitted to QE with the option to transfer the coeditor's decision letter, referee reports, and cover letters. The option is **not available if Econometrica desk-rejected the paper without referee reports**. QE's process is fully independent; the transfer **waives the submission fee** (other publication fees still apply); a transferred paper needs a cover letter explaining how it differs and how referee comments were addressed.
 - **Public posting:** authors must post the manuscript on a publicly available website (institutional repository or personal site) before and during review (editor exceptions possible) — review is effectively non-anonymous on the author side.
 
 ## Preflight checklist
@@ -34,10 +34,10 @@ description: Use when running the final pre-submission preflight for Quantitativ
 - [ ] LaTeX template recommended (not required); QE house style is applied by the copyeditor at acceptance — the submitted PDF need not pre-conform
 
 ### Files & fees for the ES portal
-- [ ] Main manuscript PDF (exhibits embedded in-text); extra files combined into one `.zip`
+- [ ] Main manuscript PDF (exhibits embedded in-text), preferably **without a cover letter** unless it is a transfer or carries review-relevant information; extra files combined into one `.zip`
 - [ ] Membership confirmed for ≥1 author; submission fee ready (or transfer route chosen)
 - [ ] Manuscript posted to a public website (link ready)
-- [ ] Experimental papers: instructions/survey transcripts included; own-data studies pre-registered (effective Jan 1, 2026), with the pre-registration uploaded as a separate file
+- [ ] Experimental papers: instructions/survey transcripts included; own-data studies pre-registered (effective Jan 1, 2026; not required if data collection began before that date), with the pre-registration uploaded as a separate file
 
 ### Declarations
 - [ ] Disclosure statement (ES policy; US$10,000 interested-party threshold; funding sources)

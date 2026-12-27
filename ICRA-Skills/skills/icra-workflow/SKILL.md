@@ -6,7 +6,7 @@ description: Use when planning an ICRA submission calendar end to end — the Se
 # ICRA Workflow
 
 ICRA runs on one unforgiving annual clock: papers due mid-September, decisions at
-the end of January, camera-ready in early March, conference late May or early June.
+the end of January, camera-ready in early March, conference in May or early June.
 There is no abstract-registration step, no rebuttal window to buy time, and the
 video attachment has its own separate deadlines that surprise first-time authors.
 This skill turns that clock into a working plan with named owners and fallbacks.
@@ -24,9 +24,9 @@ This skill turns that clock into a working plan with named owners and fallbacks.
 | Final paper | opens Feb 6; due Mar 6, 2027 per the RAS reviewer page | writing lead |
 | Conference | May 24 – 28, 2027 | presenting author |
 
-**ICRA 2027 submission is closed** (checked 2026-12-27). No official ICRA 2028 page or
-deadline was found; the last cycles used mid-September, but treat that as a pattern,
-not a date. The ICRA 2026 final-paper deadline was extended to March 31, 2026, so
+**ICRA 2027 submission is closed** (checked 2026-12-28). RAS lists ICRA 2028 for Rio de
+Janeiro, May 15-19, 2028, but no site, call or deadline is published; the last cycles used
+mid-September, but treat that as a pattern, not a date. The ICRA 2026 final-paper deadline was extended to March 31, 2026, so
 re-check the final date after notification.
 
 ## Backward planning from the September deadline

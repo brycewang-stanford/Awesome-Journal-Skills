@@ -33,8 +33,8 @@ principles, and conflict policy before making process claims.
 
 | Stage | Who decides | Author leverage | Forbidden |
 | --- | --- | --- | --- |
-| Phase 1 summary reject | Two PC reviewers, AC | None: there is usually no response here | Treating phase 1 as if a rebuttal will save it |
-| Full review | PC, SPC, AC discussion | Concise response on pressing questions and factual errors | New experiments, code links, or scope changes |
+| Phase 1 summary reject | Two PC reviewers, AC | None: a summary-rejected paper gets no response | Treating phase 1 as if a rebuttal will save it |
+| Full review | PC, SPC, AC discussion | Concise response on pressing questions and factual errors | New experiments, code links, or scope changes (2026 FAQ; no 2027 response rules yet) |
 | Decision | SPC recommends, AC cross-checks, chairs finalize | Clarity already in the paper, ethics flags resolved | Contacting or guessing reviewer identity |
 | Ethics escalation | Ethics Chair | Confidential channel for unethical-review concerns | Using ethics box to argue scores |
 

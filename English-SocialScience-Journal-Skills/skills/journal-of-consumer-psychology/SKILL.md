@@ -47,7 +47,8 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
   - Review is double-blind. Remove author identifiers and the place where the data were collected.
   - Research Articles and Conceptual Reviews: at most 50 double-spaced pages including references, tables, and figures. Research Reports: under 4,000 words excluding abstract, title page, references, tables, and figures. Abstract: at most 175 words.
   - Empirical papers need a Methodological Details Appendix. Revisions must link to the data online. Rejected manuscripts are not considered again, even if revised.
-  - Papers submitted 2027-01-01 to 2027-01-31 are not assigned or reviewed until 2027-02-01 (https://myscp.org/news/30903/). The current AI-use policy could not be checked.
+  - Papers submitted 2027-01-01 to 2027-01-31 are not assigned or reviewed until 2027-02-01 (https://myscp.org/news/30903/).
+  - AI use is disclosed at submission under Wiley's general rule, in the Acknowledgments, Methods, or figure captions by type of use; AI tools cannot be authors (https://www.wiley.com/en-us/publish/article/ai-guidelines/, read 2026-12-28). No JCP-specific rule was found, but the live JCP page could not be opened.
 - For the full workflow install `jcp-skills`.
 - Re-check the available article types and their formats, abstract conventions, length, anonymization, reference style, and the supplementary-materials requirement.
 - Re-check current open-data/materials, ethics/IRB, and AI-use disclosure policies; pre-registration was optional in the 2024 guidelines.
@@ -63,7 +64,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Common desk-reject triggers
 
-- An effect with no psychological-process account or mechanism evidence.
+- An effect with no psychological-process account or mechanism evidence. (A Research Report needs only a preliminary explanation; inconclusive process evidence alone is normally not a reason to reject it.)
 - Single-study or underpowered designs offered as theory tests.
 - Mediation asserted without adequate evidence; alternative explanations left open.
 - An applied or modeling paper with no psychological-theory contribution.

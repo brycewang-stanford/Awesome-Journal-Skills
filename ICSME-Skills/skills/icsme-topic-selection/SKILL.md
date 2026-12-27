@@ -32,7 +32,7 @@ software as a substrate for a general technique usually belongs elsewhere.
 | Static/dynamic source-code analysis or transformation is the core machinery | **SCAM** | Co-located with ICSME; deeper source-analysis expertise |
 | Reverse engineering / comprehension with a strong tooling or human angle, early-stage | **SANER / ICPC** | Evolution-adjacent siblings with their own communities |
 | Testing depth or fault detection is the contribution | **ISSTA / ASE** | Testing/analysis and automation venues |
-| Study too long or too deep for the 10-page IEEE budget | **TSE / EMSE** | Journals with no conference ceiling — and the door back via ICSME's Journal-First track |
+| Study too long or too deep for the 10-page IEEE budget | **TSE / EMSE** | Journals with no conference ceiling. EMSE papers can come back via ICSME's Journal-First track; TSE is not a 2027 partner journal |
 
 ## Contribution shapes ICSME rewards
 
@@ -69,6 +69,8 @@ ICSME is unusual in how many doors it opens — pick the one that fits the work'
 [Research track]      a complete maintenance/evolution technique or study, ready now
 [Journal-First (J1C2)] a partner-journal paper accepted 1 Jan 2025 - 30 May 2027, not yet conf-presented
 [Registered Reports]  a strong protocol whose result is not yet in -> lock the method, review-first
+                      (2027: due 28 Apr, 6 pp + 1 reference page, single-blind; only confirmatory
+                      studies are considered for In-Principle Acceptance)
 [Benchmark & Dataset] a dataset or benchmark as the contribution (new in 2027; OpenReview, 4 or 6-8 pp)
 [RENE, through 2026]  a replication/reproduction or negative result; not in the 2027 track list ->
                       research track framed as replication, or Registered Reports

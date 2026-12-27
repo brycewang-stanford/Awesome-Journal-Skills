@@ -18,7 +18,7 @@ REStat operates a **Data and Code Availability Policy** for empirical papers. Th
 
 - **Deposit to the REStat Harvard Dataverse** (`dataverse.harvard.edu/dataverse/restat`) — REStat uses a **proper Dataverse archive**, NOT openICPSR (which the AEA journals use) and NOT the JAE Data Archive. Getting the repository right is a load-bearing REStat detail.
 - **Post data and code, with documented README files, before publication.** The goal is to **provide enough information to permit replication** of the results in the paper.
-- **Proprietary / restricted data:** indicate this **at submission**. When data cannot be posted, you must **document the data and provide instructions for how other researchers can obtain it**. Practical note: if your paper uses proprietary data, the journal asks you **not to pay the submission fee until the editorial office confirms your data comply with the policy**.
+- **Proprietary / restricted data:** indicate this **at submission**. When data cannot be posted, you must **document the data and provide instructions for how other researchers can obtain it**. With remaining questions on compliance, the guidelines ask you to **write to the editors** about your case. Do so before you pay: the fee is nonrefundable.
 - Policy generally applies to papers from **volume 92 onward** per the REStat Harvard Dataverse API description.
 
 ## Package architecture (build it as you go)
@@ -53,7 +53,7 @@ restat-replication/
 - [ ] README has data-availability statement, computational requirements, run instructions, exhibit↔script map
 - [ ] Software/package versions pinned; seeds set and reported
 - [ ] Proprietary/restricted data flagged **at submission**; access instructions documented
-- [ ] (Proprietary data) submission fee **not paid** until editorial office confirms policy compliance
+- [ ] (Proprietary data) open compliance questions settled with the editors before submission
 - [ ] Every number in the paper traces to deposited code (consistency with `restat-tables-figures`)
 
 ## Anti-patterns
@@ -63,7 +63,7 @@ restat-replication/
 - A README that lists files but gives no run instructions or exhibit↔script mapping
 - Unpinned package versions / unset seeds — results that will not reproduce
 - Discovering only at acceptance that proprietary data cannot be posted (declare at submission)
-- Paying the submission fee on a proprietary-data paper before compliance is confirmed
+- Paying the nonrefundable submission fee on a proprietary-data paper with an unresolved compliance question
 
 ## Output format
 
@@ -72,7 +72,7 @@ restat-replication/
 【Master script】00_run_all regenerates all exhibits from data? [Y/N]
 【README】availability stmt + compute reqs + instructions + exhibit↔script map? [Y/N]
 【Versions/seeds】software+packages pinned; seeds set/reported? [Y/N]
-【Proprietary data】flagged at submission; access instructions; fee held? [Y/N / n/a]
+【Proprietary data】flagged at submission; access instructions; questions settled with the editors? [Y/N / n/a]
 【Traceability】every paper number ← deposited code? [Y/N]
 【Next step】restat-referee-strategy
 ```

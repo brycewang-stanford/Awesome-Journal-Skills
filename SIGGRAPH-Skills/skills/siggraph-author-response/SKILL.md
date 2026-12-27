@@ -94,7 +94,7 @@ See `siggraph-camera-ready` for the mechanics of the conditionally-accepted fina
 - Promising experiments you cannot run, or implying media you cannot attach.
 - Arguing with a judgment ("this *is* novel") rather than supplying the missing fact.
 - Ignoring the pivotal reviewer to score easy points off a lenient one.
-- Exceeding 1000 words or embedding a link/figure — mechanically stripped or penalized.
+- Exceeding 1000 words or embedding a link/figure — the call allows neither.
 
 ## Output format
 

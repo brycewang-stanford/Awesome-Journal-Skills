@@ -18,7 +18,7 @@ FM is unusually explicit that it wants **"a finance journal that publishes acade
 
 ## The exposition build (in order)
 
-1. **Abstract: finding-first.** Lead with the result and its implication in the first two sentences; method and data come after. A reader should know the "so-what" without reading the paper. (Exact abstract word limit 待核实 — check the Wiley author guidelines.)
+1. **Abstract: finding-first.** Lead with the result and its implication in the first two sentences; method and data come after. A reader should know the "so-what" without reading the paper. (The Wiley author guidelines state no abstract word limit, archive of June 2024 read 2026-12-27.)
 2. **First page: the hook and the payoff.** State the live financial question, the answer, and who should change a decision because of it — within the first page, before the literature.
 3. **Contribution paragraph.** One paragraph naming the specific delta (from `finman-literature-positioning`) and the general-interest implication; resist the temptation to bury it on page 4.
 4. **Mechanism and magnitude in plain finance language.** Explain the channel and the economic magnitude in terms a CFO, investor, or regulator would use, not only in regression-speak.
@@ -85,6 +85,6 @@ A draft's abstract opens "Using a panel of 4,312 firm-years and a two-way fixed-
 【Contribution paragraph】delta + general-interest payoff, one paragraph? [Y/N]
 【Magnitude in plain terms】economic significance legible to a practitioner? [Y/N]
 【So-what】explicit managerial/market implication present? [Y/N]
-【Limits checked】abstract word limit verified or 待核实
+【Abstract】finding-first and short? [Y/N]
 【Next skill】finman-referee-strategy
 ```

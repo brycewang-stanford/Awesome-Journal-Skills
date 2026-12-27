@@ -13,9 +13,9 @@ practical reference; always verify current APS/PRL requirements on the official 
 | **Overleaf** | Online LaTeX collaboration; has an APS/REVTeX template |
 | **TeXstudio / VS Code + LaTeX Workshop** | Local LaTeX editors |
 | **BibTeX / BibLaTeX** | Reference management within LaTeX; use the APS bibliography style |
-| **APS length checker** | The automated length check run at submission (the deductible budget) — verify current behavior |
+| **APS Length Guide** | Word-equivalent formulas for estimating the length yourself (the deductible budget): `journals.aps.org/authors/length-guide` |
 
-> The length limit counts body text + figures + equations + references together. Use the
+> The length limit counts body text, captions, figures, tables and displayed equations; references are excluded. Use the
 > current APS length guide / formula, not a raw word count, to estimate fit.
 
 ## 2. Figure preparation

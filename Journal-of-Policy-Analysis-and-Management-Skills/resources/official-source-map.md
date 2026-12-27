@@ -53,6 +53,12 @@ From the APPAM authors page and **https://www.appam.org/jpam-membership-requirem
 - **Portal: Wiley Authors.** The older address submission.wiley.com/journal/pam redirects to
   https://authors.wiley.com/journal/PAM. Wiley's journal home still showed an old notice sending authors to
   ScholarOne; the author guidelines and the portal redirect supersede it.
+- **Scope test** (full text in the 2024-02-15 capture linked below; repeated by a search rendering of the current
+  page on 2026-12-28): a manuscript "must address **at least one** of the following categories": policy content,
+  management content, or institutional context. It must include "data and methods that allow the authors to
+  effectively test or appropriately discuss" its questions. Work using the tools of a single discipline is welcome
+  if it has substantive relevance and is written for a general audience. No causal design, cost-benefit analysis or
+  distributional analysis is stated as a requirement; where the skills ask for them, that is the pack's advice.
 - **Double-blind** peer review: anonymize the manuscript and supply a **separate title page file**.
 - Free Format: an editable file with all required sections (abstract, introduction, methods, results,
   conclusions); appendices as separate files; an **ORCID iD** is on the "you will need" list.
@@ -91,7 +97,8 @@ references and citations, and re-open the author page before final formatting.
   2026): text not readable. The submission policy it announces is most likely the fee above; this is an
   inference.
 - **Preprint policy, keywords, JEL codes**: not seen in the renderings.
-- **Review status of Policy Retrospectives and Book Reviews**: not stated in the text seen.
+- **Review status of Methods for Policy Analysis, Policy Retrospectives and Book Reviews**: not stated section by
+  section in the text seen (2024 capture re-read 2026-12-28).
 
 ## Pack-level guardrails
 

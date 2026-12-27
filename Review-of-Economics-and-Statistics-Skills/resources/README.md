@@ -14,7 +14,7 @@ guidance lives once in the shared empirical-methods hub and is linked below.
 | [reviewer-objection-checklist](shared/empirical-methods/reviewer-objection-checklist.md) | The objections referees actually raise, by identification strategy (DiD / IV / RDD / DML / matching / mechanism), each with its preemption. Stress-test the design before drafting. |
 | [reporting-standards](shared/empirical-methods/reporting-standards.md) | Modern inference + reporting table stakes: SE clustering, weak-IV diagnostics, multiple-testing, DiD/RDD reporting, reproducibility. |
 | [execution-with-mcp](shared/empirical-methods/execution-with-mcp.md) | **Guidance → a fitted, audited result.** Maps each design family / reviewer objection to the concrete StatsPAI / Stata MCP tools in this environment, so this pack's empirical skills *run* the modern DiD / weak-IV-robust CI / multiple-testing correction and report the number. |
-| [`official-source-map.md`](official-source-map.md) | Venue-specific facts (fee, limits, categories, data policy, archive, house style) with sourcing discipline and a 2026-06-20 refresh date. |
+| [`official-source-map.md`](official-source-map.md) | Venue-specific facts (fee, limits, categories, data policy, archive, house style) with sourcing discipline and a 2026-12-28 verification date. |
 | [`external_tools.md`](external_tools.md) | External tools / packages relevant to REStat (incl. measurement-error and shift-share tooling). |
 
 ## How to use

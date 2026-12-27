@@ -9,8 +9,9 @@ Use this for the MobiSys artifact submission. MobiSys has a strong, **script-fir
 culture: the single-blind AEC runs the authors' workflow scripts on the reviewers' own
 systems, so an artifact that only works on your bench is not an artifact. The MobiSys 2027
 CFP (re-verified 2026-11-24) confirms artifact evaluation is optional and runs after acceptance
-decisions; the 2027 Artifact Evaluation call (badges, dates) was not yet published, so the
-mechanics below follow the latest published call, MobiSys 2026 (2027 details 待核实).
+decisions; the [2027 Artifact Evaluation page](https://www.sigmobile.org/mobisys/2027/artifact_evaluation/)
+said only "will be announced" on 2026-12-28, so the
+mechanics below follow the latest published call, MobiSys 2026.
 
 ## The three ACM badges
 

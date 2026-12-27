@@ -1,6 +1,6 @@
 ---
 name: ahr-workflow
-description: Use as the entry point for any American Historical Review (AHR) manuscript. Routes to the right AHR sub-skill based on where you are in the lifecycle of a history article — from significance and historiography through archives, interpretation, Chicago-style prose, review, and revision. It dispatches; it does not draft content.
+description: Use when starting or resuming any American Historical Review (AHR) manuscript, as the entry point. Routes to the right AHR sub-skill based on where you are in the lifecycle of a history article — from significance and historiography through archives, interpretation, Chicago-style prose, review, and revision. It dispatches; it does not draft content.
 ---
 
 # AHR Workflow Router (ahr-workflow)
@@ -21,7 +21,7 @@ archival basis before polishing prose.
 ## What the AHR is (and is not)
 
 - It is a **generalist history journal**: all periods, all places, all subfields, English-language.
-- It is **not** a social-science venue: there is **no data-availability/replication policy**, no
+- It is **not** a social-science venue: its author pages mention **no data-availability/replication policy**, and there is no
   statistical-significance bar, no results tables. The currency is **argument, evidence, and
   interpretation** anchored in primary sources and a historiographical conversation.
 

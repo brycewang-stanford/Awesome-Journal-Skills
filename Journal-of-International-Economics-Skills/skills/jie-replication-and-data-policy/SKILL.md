@@ -11,9 +11,11 @@ description: Use when preparing the replication package for a Journal of Interna
 - You want to build the replication package as you go, not scramble at the end
 - You have proprietary or restricted trade/macro data and need a compliant plan
 
-## JIE's data/replication policy (verified 2026-06-20)
+## JIE's data/replication policy (re-verified 2026-12-27)
 
 JIE requires that **all results be capable of replication**, and that **all materials needed to replicate published papers — including computer programs and data sets — be made available** at the journal's **secure repository**. In practice, replication files for published JIE papers are deposited and made available via **Mendeley Data** for the journal. Treat the deposit as a condition tied to publication: assemble it before acceptance, not after.
+
+Elsevier **Option C** also applies at submission: deposit research data in a repository and give the link, or state why it cannot be shared ([Guide for Authors](https://www.sciencedirect.com/journal/journal-of-international-economics/publish/guide-for-authors), search-engine rendering read 2026-12-27).
 
 ## What to deposit
 
@@ -25,7 +27,7 @@ JIE requires that **all results be capable of replication**, and that **all mate
 ## International-economics specifics
 
 - **Public-but-licensed sources** (UN Comtrade, BACI/CEPII, WITS, IMF/BIS): ship your extraction and cleaning code plus exact query parameters and access dates; do not redistribute data you are not licensed to repost.
-- **Proprietary firm-level customs or bank data**: provide the **programs** and a clear data-availability statement explaining the access route, even when the microdata cannot be shared. Replicability of the pipeline is still required.
+- **Proprietary firm-level customs or bank data**: provide the **programs** and a clear data-availability statement explaining the access route, even when the microdata cannot be shared. Replicability of the pipeline is still required. The January 2024 Guide asked authors to request an exemption from the replication policy in the cover letter; whether the current Guide keeps that step is 待核实.
 - **Structural papers**: deposit the model solver, calibration files, and counterfactual code (Dynare `.mod` files, Julia/MATLAB sources), not just regression scripts — the counterfactual must be reproducible.
 - **Reproducibility hygiene**: pin versions (`renv.lock`, `requirements.txt`, recorded `ssc`/`net` versions), set and report seeds for any simulation/estimation.
 

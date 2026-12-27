@@ -15,9 +15,9 @@ of ACL: EACL**, or **reject**. Reopen the current ARR and EACL pages before rely
 
 | Stage | Who acts | Output |
 |---|---|---|
-| ARR review | Reviewers (usually 3) | Scores + written reviews |
+| ARR review | Reviewers (at least 3) | Scores + written reviews |
 | Rebuttal | Authors | Responses (see `eacl-author-response`) |
-| Meta-review | Action editor | Synthesized assessment |
+| Meta-review | Action editor (ARR now says area chair, AC) | Synthesized assessment |
 | Commitment | Authors | Package committed to EACL |
 | Venue decision | EACL SACs / PCs | Main / Findings / reject |
 
@@ -28,8 +28,9 @@ the rebuttal should aim to shape it.
 
 - **Findings of ACL: EACL** is archival, Anthology-published, and decided on committed papers by the
   same PC decision as the main track (EACL 2027: 397 Main, 721 Findings, 634 rejected of 1761
-  committed). The EACL 2027 call does not say whether consideration is automatic (待核实), so read
-  the commitment form. A Findings offer is an acceptance, not a
+  committed). The EACL 2027 call does not mention Findings, and no page read mentions an opt-in; every
+  valid committed paper was sorted into one of the three outcomes
+  ([acceptance rates](https://2027.eacl.org/news/acceptance-rates/), read 2026-12-27). A Findings offer is an acceptance, not a
   rejection — weigh it as such (see `eacl-topic-selection` for the accept-Findings calculus).
 
 ## The last-cycle consequence for routing

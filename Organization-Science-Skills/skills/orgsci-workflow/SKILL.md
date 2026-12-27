@@ -91,7 +91,7 @@ Package ............. exhibits, INFORMS author-date prose, ScholarOne files,
 - **Organization Science**: interdisciplinary, theory-driven organizations research, micro to macro; eclectic methods with a qualitative/inductive signature; overall contribution over novelty; decentralized senior-editor model; INFORMS / ScholarOne at mc.manuscriptcentral.com/orsc.
 - **ASQ**: Cornell/SAGE; deep contextual/qualitative work and bold framing, but not the INFORMS venue.
 - **AMJ**: AOM empirical journal; equal empirical + theoretical bar, page limit, AOM house style.
-- **Management Science**: INFORMS sibling; departmental area-editor routing and a code-and-data disclosure mandate Organization Science does not impose.
+- **Management Science**: INFORMS sibling; departmental area-editor routing and its own code-and-data disclosure policy. Organization Science has one too: the Data and Methods Transparency Policy for submissions since 2025-08-01 (see `orgsci-submission`).
 
 ## Anti-patterns
 

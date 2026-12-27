@@ -47,31 +47,32 @@ description: Use as the final preflight before submitting to NEJM — a complete
 
 ### Ethics & integrity
 - [ ] IRB/ethics approval + informed consent stated; Declaration of Helsinki / GCP.
-- [ ] **ICMJE disclosure forms** for all authors; competing-interests statement.
+- [ ] Competing-interests statement covering every author; the **ICMJE disclosure forms** follow at revision, through the CONVEY link NEJM sends each author.
 - [ ] ICMJE **authorship criteria** met; contributors acknowledged; medical writers disclosed.
 - [ ] **Role-of-the-funding-source** statement; data access/vouching for sponsored trials.
 - [ ] **Data-sharing statement** (ICMJE; clinical trials) — what / when / to whom / how.
+- [ ] **AI use** disclosed at submission; if used, described in both the cover letter and the manuscript.
 
 ### References
 - [ ] Vancouver / ICMJE numbered style, ordered by appearance.
-- [ ] First six authors then et al.; NLM journal abbreviations; within reference cap.
+- [ ] All authors if six or fewer; first three then et al. if seven or more; NLM journal abbreviations; within reference cap.
 - [ ] All in-text superscript numbers resolve; no gaps/duplicates.
 
 ### Required files & metadata
 - [ ] Main text (title page, structured abstract, IMRAD, references).
 - [ ] Figures + legends; tables (incl. Table 1) and the CONSORT flow diagram.
 - [ ] Supplementary appendix: **protocol + SAP**, supp tables/figures.
-- [ ] Cover letter — optional at NEJM (clinical importance + what's practice-changing).
+- [ ] Cover letter — optional at NEJM, unless AI tools were used (clinical importance + what's practice-changing).
 - [ ] Authors, affiliations, ORCIDs, corresponding author; CRediT/contributions.
 - [ ] Completed reporting checklist (CONSORT/STROBE/PRISMA).
-- [ ] Disclosure forms; data-sharing statement (clinical trials); funding statement.
+- [ ] Data-sharing statement (clinical trials); funding statement. (Disclosure forms: at revision.)
 
 ## Final integrity sweep
 
 - [ ] No over-claiming beyond the evidence (re-read abstract Conclusions and Discussion).
 - [ ] Causal language only where the design supports it (cautious for observational).
 - [ ] Registration number, denominators, and primary-outcome numbers consistent across abstract, text, tables, and flow diagram.
-- [ ] Single-blind convention assumed unless instructed otherwise (confirm).
+- [ ] Manuscript **not** anonymized: title page carries every author's name, highest degree and institution.
 
 ## Templates
 

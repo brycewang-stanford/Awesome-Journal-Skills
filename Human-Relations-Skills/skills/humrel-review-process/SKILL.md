@@ -14,7 +14,7 @@ description: Use when calibrating expectations for the Human Relations (HR) revi
 
 ## How HR review actually works
 
-HR runs a **two-gate** process. First, an **editorial scoping screen**: the handling editor assesses fit and whether the manuscript shows a plausible "unique and substantive theoretical contribution." HR is explicit that "suitable data are a necessary but not sufficient feature to get to full peer review" — so a competent empirical paper with no theoretical advance, or one that reads as a sibling-journal paper, can be returned *before* reviewers see it. Second, if it passes, it goes to **double-anonymous peer review** (typically multiple reviewers) and a developmental cycle. Reviews engage the argument seriously and tend to push on theory, contribution, and craft as much as on method.
+HR runs a **two-gate** process. First, an **editorial scoping screen**: the handling editor assesses fit and whether the manuscript shows a plausible "strong theoretical and/or empirical contribution." HR is explicit that "suitable data are a necessary but not sufficient feature to get to full peer review" — so a competent empirical paper with no theoretical advance, or one that reads as a sibling-journal paper, can be returned *before* reviewers see it. Second, if it passes, it goes to **double-anonymous peer review** (typically multiple reviewers) and a developmental cycle. Reviews engage the argument seriously and tend to push on theory, contribution, and craft as much as on method.
 
 ## What HR decisions usually mean
 

@@ -14,7 +14,7 @@ publication date is **July 18th, 2027** for papers accepted after a minor revisi
 camera-ready page, however, **still carries the SIGCOMM 2026 text**: a July 3, 2026, 23:59 UTC
 deadline, TAPS, and a `\documentclass[sigconf,9pt]{acmart}` proceedings format. That page predates
 the move to PACMNET, so the 2027 deadline, page budget, class options and production route are all
-待核实; wait for the updated page or the publication chairs. Authors who accept the invitation to
+unpublished as of 2026-12-28; wait for the updated page or the publication chairs. Authors who accept the invitation to
 present must also supply a **video** and an in-person presenter for a small-scale discussion
 session.
 

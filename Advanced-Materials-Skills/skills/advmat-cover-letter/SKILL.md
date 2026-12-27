@@ -60,7 +60,7 @@ named neighbor community carries the breadth — all in two sentences.
 
 - A letter that summarizes the abstract instead of arguing impact
 - Hype adjectives ("groundbreaking," "first-ever") with no contrast or number
-- Omitting the broad-impact leg — the most common reason a strong result reads as specialist
+- Omitting the broad-impact leg — a common reason a strong result reads as specialist
 - Failing to distinguish the work from the authors' own recent related papers
 - Not disclosing a preprint or a related manuscript under review elsewhere
 - Overclaiming applications the data do not support

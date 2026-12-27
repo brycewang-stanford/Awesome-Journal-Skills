@@ -7,7 +7,7 @@ description: 当你要判断《软件学报》(Journal of Software, JOS) 对代�
 
 本技能澄清《软件学报》(Journal of Software, JOS) 对 artifact（代码/数据可用性）的**现状**，
 并给出恰当准备。与 ACM/IEEE 国际会议不同，本刊目前**没有公开的强制 artifact 评审轨道与
-徽章体系**（现状 **待核实**，见
+徽章体系**（2026-12-27 已读投稿指南、出版道德页、投稿声明与当前专刊征文，均未提及，见
 [`resources/official-source-map.md`](../../resources/official-source-map.md)）；因此这里的目标
 是"把可复现材料做成加分项"，而非套用国际会议的 badging 流程。
 
@@ -43,7 +43,7 @@ description: 当你要判断《软件学报》(Journal of Software, JOS) 对代�
 
 | 维度 | 国际会议（ACM/IEEE） | 《软件学报》现状 |
 | --- | --- | --- |
-| 评审轨道 | 独立 AE track | 无公开强制轨道（待核实） |
+| 评审轨道 | 独立 AE track | 无公开强制轨道（2026-12-27） |
 | 徽章 | Available/Functional/Reusable/Reproduced | 无公开徽章体系 |
 | 时机 | 录用后单独截稿 | 无固定 AE 截稿 |
 | 定位 | 影响正式认定 | 增强说服力的加分项 |
@@ -65,7 +65,7 @@ description: 当你要判断《软件学报》(Journal of Software, JOS) 对代�
 
 ```text
 【artifact 策略】恰当提供（加分）/ 专刊要求驱动 / 暂不公开（给替代）
-【本刊现状】无公开强制轨道（待核实，以官网为准）
+【本刊现状】无公开强制轨道（2026-12-27 已读官网）
 【可用性声明】链接是否稳定：________
 【专刊要求】是否有额外材料/演示要求：________
 【归档与许可】方案：________
@@ -98,7 +98,7 @@ description: 当你要判断《软件学报》(Journal of Software, JOS) 对代�
 
 ## 十、常见误区
 
-- 照搬 ACM/IEEE 徽章术语，声称本刊有 AE track——现状并非如此，属 **待核实** 需核对。
+- 照搬 ACM/IEEE 徽章术语，声称本刊有 AE track——现状并非如此。
 - 只写"可根据要求提供"，停留在第 0 档，错失加分。
 - 忽略专刊的额外材料要求，投稿后才发现。
 - 上传含版权/隐私数据的材料，带来合规风险。
@@ -108,7 +108,7 @@ description: 当你要判断《软件学报》(Journal of Software, JOS) 对代�
 
 ```text
 【材料档位】第0档声明 / 第1档可见 / 第2档可复现 / 第3档可复用
-【本刊/专刊要求】已核对官网与征稿页：________（现状待核实）
+【本刊/专刊要求】已核对官网与征稿页：________（2026-12-27 均无要求）
 【归档许可】平台与许可：________
 【与出版衔接】见刊时链接是否稳定：________
 【下一步】用 jos-reproducibility 补齐到第2档 / 用 jos-supplementary 组织提交
@@ -118,6 +118,6 @@ description: 当你要判断《软件学报》(Journal of Software, JOS) 对代�
 好处、合法可分享"：既不因为无强制要求而完全不给，也不照搬国际会议的重型 badging 流程徒增
 负担。把可复现材料做扎实，本身就是对软件学科研究诚信的体现。
 
-> 提醒：本刊是否新增 artifact 政策、专刊具体要求，均属 **待核实**，请以《软件学报》(Journal
+> 提醒：本刊是否新增 artifact 政策、专刊具体要求，每次投稿前重新核对，请以《软件学报》(Journal
 > of Software) 官网投稿指南与 CCF ChinaSoft 专刊征稿页为准。工具适配见
 > [`resources/code/README.md`](../../resources/code/README.md)。

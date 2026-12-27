@@ -15,7 +15,7 @@
       "name": "jf-skills",
       "version": "1.2.0",
       "source": "./",
-      "description": "Twelve-skill bundle covering the The Journal of Finance (JF) manuscript lifecycle, with JF-specific mechanics (AFA portal, tiered submission fee, 60-page limit, bundled Internet Appendix, Data and Code Sharing Policy).",
+      "description": "Twelve-skill bundle covering The Journal of Finance (JF) manuscript lifecycle, with JF-specific mechanics (AFA portal, tiered submission fee, 60-page limit, bundled Internet Appendix, Data and Code Sharing Policy).",
       "author": {
         "name": "Bryce Wang",
         "email": "brycew6m@stanford.edu"

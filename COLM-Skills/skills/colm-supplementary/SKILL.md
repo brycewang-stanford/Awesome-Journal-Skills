@@ -103,7 +103,7 @@ and a renumbered revision breaks every pointer in the discussion thread.
 ## Timing note for the 2026-style calendar
 
 In 2026 the supplement traveled with the paper at the March 31 deadline — no
-separate later upload was posted (待核实 whether future cycles add one). Plan
+separate later upload was posted (pages read 2026-12-28; recheck each cycle). Plan
 accordingly: the anonymization sweep and package build belong in deadline week's
 T-3 slot (`colm-submission`), not in an imagined grace period. And because the
 May 22 - June 8 rebuttal leans on appendix anchors, whatever you deposit in March

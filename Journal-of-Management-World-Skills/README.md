@@ -19,12 +19,12 @@ This repository is opinionated. It is **not** a generic Chinese-economics writin
 
 ## Why a Separate Management-World Skill Stack?
 
-《管理世界》 imposes constraints that differ materially from AER / AEJ / top finance journals:
+《管理世界》 differs materially from AER / AEJ / top finance journals. The China focus, the literature review, the length and the abstract follow the journal's own guidelines; the other rows are this pack's reading, not published requirements:
 
 | Constraint                   | Management World                                       | Implication                                                  |
 |------------------------------|--------------------------------------------------------|--------------------------------------------------------------|
 | Topic must connect to China  | Required — Chinese institutional setting expected      | Pure methodological contributions rarely accepted             |
-| Contribution sentence        | 4–5 explicit "边际贡献" bullets                         | Cannot rely on AER-style "problem → answer" narrative         |
+| Contribution sentence        | 3–5 explicit "边际贡献" bullets                         | Cannot rely on AER-style "problem → answer" narrative         |
 | Literature review            | Stand-alone section, **Chinese + English** references | Missing canonical Chinese refs is a desk-reject signal        |
 | Identification               | Prefers quasi-experimental (DID / IV / RDD / DML)      | Pure OLS + endogeneity discussion typically insufficient      |
 | Institutional background     | Usually a dedicated section on policy timeline         | International-audience framing alone reads as "incomplete"   |
@@ -104,6 +104,7 @@ mw-rebuttal
 | `mw-mechanism-heterogeneity`     | Mechanism tests + heterogeneity cuts                           |
 | `mw-tables-figures`              | Three-line tables, booktabs, footnote norms, figure aesthetics |
 | `mw-policy-implication`          | Layered policy implications (short / mid / long term)          |
+| `mw-replication`                 | Data-and-code package (recommended; the journal only requires data on request) |
 | `mw-submission`                  | Pre-submission checklist (format, word count, double-blind)    |
 | `mw-rebuttal`                    | R&R response-letter structure                                  |
 

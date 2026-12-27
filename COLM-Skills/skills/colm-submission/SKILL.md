@@ -34,7 +34,7 @@ submissions per author, and prepare a second venue for any paper that relies on 
 ## The 2026 mechanics
 
 - **Two deadlines five days apart in 2026:** abstract March 26, 2026; full paper March 31,
-  2026. The abstract is not decorative — it routes reviewer bidding — so submit the
+  2026. The abstract is not decorative — it drives AC and reviewer assignment — so submit the
   real abstract, not a stub you plan to overwrite.
 - **Platform:** OpenReview, group `colmweb.org/COLM/2026/Conference`, opened
   February 2026. Every author needs an OpenReview profile with current affiliation
@@ -90,7 +90,7 @@ blocking.
 | Missing or false LLM-usage disclosure | Policy violation with integrity flavor | Disclose accurately; the policy exempts minor assistance, so honesty is cheap |
 | Code of Ethics not acknowledged by a co-author | Form incompleteness | Chase co-author acknowledgments days early — you cannot click for them |
 | Reciprocal reviewer double-booked across your group's papers | Requirement violation | Reassign nominees across the submission set |
-| Placeholder abstract at the March 26 deadline | Misrouted bidding, weak reviewer match | Submit the genuine abstract. COLM removes placeholder abstracts, and after the abstract deadline only minor edits are safe: major changes are desk-rejection grounds |
+| Placeholder abstract at the March 26 deadline | Misrouted assignment, weak reviewer match | Submit the genuine abstract. COLM removes placeholder abstracts, and after the abstract deadline only minor edits are safe: major changes are desk-rejection grounds |
 | Same work under review elsewhere | Dual-submission exposure | Withdraw one venue before the full-paper deadline (March 31 in 2026) |
 | Fabricated references | The 2026 chairs desk-rejected around 20 papers for completely fabricated references | Resolve every reference to a real paper before upload |
 
@@ -112,8 +112,8 @@ blocking.
 The five days between abstract (March 26) and paper (March 31) in 2026 were not
 slack — they are the last point where cheap decisions are still available:
 
-- **Title and abstract drive reviewer bidding.** Include the load-bearing nouns a
-  matching system and a bidding human need: the phenomenon, the method family, the
+- **Title and abstract drive AC and reviewer assignment.** Include the load-bearing
+  nouns a matching system needs: the phenomenon, the method family, the
   model classes studied. A cute title with no searchable terms buys you the wrong
   reviewers for four months.
 - **Subject-area selections route the paper.** Choose the lane where your weakest

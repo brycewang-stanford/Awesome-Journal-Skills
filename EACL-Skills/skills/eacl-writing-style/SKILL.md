@@ -45,7 +45,7 @@ the worked example in `../../resources/worked-examples/01-introduction.md`.
 
 ```text
 Anonymity check before submission:
-  - no author names, affiliations, or acknowledgements
+  - no author names or affiliations; Acknowledgements only for the generative-AI disclosure
   - no "as we showed in our EMNLP 2025 paper" -> use third-person citation
   - no links that identify authors (personal repos, named grant pages)
   - self-citations phrased neutrally

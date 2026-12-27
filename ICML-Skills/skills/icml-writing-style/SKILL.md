@@ -37,8 +37,8 @@ This prevents a cleanly written paper from still reading as underspecified.
 | Soundness | State assumptions, training/evaluation protocol, and uncertainty around the result | theorem or experiment appears only in appendix |
 | Originality | Name the closest prior work and the exact technical difference | novelty rests on adjectives like "new" or "first" |
 | Significance | Explain who gains what capability and under which regime | contribution sounds like a narrow leaderboard bump |
-| Clarity | Put definitions, notation, and evidence order before dense results | reviewer must reconstruct the claim from tables |
-| Reproducibility | Point to code/data/artifact or explain the missing piece | artifact promise is vague or post-deadline dependent |
+| Clarity (scored as "presentation" in 2027) | Put definitions, notation, and evidence order before dense results | reviewer must reconstruct the claim from tables |
+| Reproducibility (no separate score) | Point to code/data/artifact or explain the missing piece | artifact promise is vague or post-deadline dependent |
 
 If a contribution does not map cleanly to at least one dimension, cut it from the main claim or move
 it to a lower-priority paragraph.
@@ -61,7 +61,7 @@ Treat the 8-page body as an evidence budget, not just a length limit.
 | Method section | Defines the object being evaluated and the assumption regime | detail is implementation-only and not needed for soundness |
 | Theory / analysis | States theorem intuition and assumptions before formal detail | proof mechanics can live in appendix without changing trust |
 | Experiments | Shows baseline choice, ablation, uncertainty, and failure case | table only supports a secondary claim |
-| Impact statement | Names realistic benefits, limits, and risks | it becomes promotional or generic |
+| Impact statement (not counted in the 8 pages) | Names realistic benefits, limits, and risks | it becomes promotional or generic |
 
 Every strong claim in the introduction should point to a page-zone anchor. If the only support is in
 the appendix, soften the claim or bring the support into the body.

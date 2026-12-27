@@ -18,7 +18,8 @@ walkthrough and `../../bjps-transparency-and-data/SKILL.md` for the replication 
 - [ ] No links to personal or university websites
 - [ ] No obvious self-references ("as we showed in…"); self-citations neutralized
 - [ ] Identifying file metadata stripped (document properties, tracked-change authors, comments)
-- [ ] Separate, non-anonymous **title page** prepared as a distinct file
+- [ ] Separate, non-anonymous **title page** prepared as a distinct file (Cambridge's general advice; the
+      journal's own pages do not mention one)
 - [ ] Anonymized pre-analysis plan / OSF link if preregistration is referenced
 
 ## House style & format

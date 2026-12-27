@@ -1,7 +1,7 @@
 # 范例库 · 《电子学报》(Acta Electronica Sinica, AES)
 
 本文件给出面向《电子学报》(Acta Electronica Sinica, AES) 的写作范例**示意**（虚构占位，仅示格式，
-非真实论文）。所有格式以本刊官网 (ejournal.org.cn) 最新《投稿须知》与官方模板为准。
+非真实论文）。所有格式以本刊官网 (ejournal.org.cn) 最新《投稿指南》与官方模板为准。
 
 ## 一、题名示意（中英文）
 

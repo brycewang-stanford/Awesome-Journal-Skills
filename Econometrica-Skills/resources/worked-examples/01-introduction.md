@@ -80,7 +80,7 @@ weakly-identified region.
 > term of `Sₙ` is asymptotically pivotal — free of the nuisance identification-strength parameter — and then
 > establishing the limit *uniformly* by a drifting-sequence argument over `θ₀` and `G(θ₀)` jointly, using a
 > stochastic-equicontinuity bound (Assumptions 1–4) to control the remainder. The novel step is the uniform
-> remainder bound under a non-differentiable boundary case; the full proof is in the Supplemental Material.
+> remainder bound under a non-differentiable boundary case; the full proof is in Appendix A.
 > *(Proof architecture and the flagged hard step, in one paragraph.)*
 >
 > The closest prior result delivers a pivotal statistic but only under **pointwise** asymptotics
@@ -93,7 +93,7 @@ weakly-identified region.
 >
 > The remainder of the paper is organized as follows. Section 2 states the model and Assumptions 1–4;
 > Section 3 develops the estimator and Theorem 1; Section 4 reports Monte Carlo coverage across
-> identification strengths; Section 5 concludes. Full proofs are in the Supplemental Material.
+> identification strengths; Section 5 concludes. Full proofs are in Appendix A; further simulations are in the Supplemental Material.
 > *(Brief roadmap — no over-signposting; secondary material to the Supplement to respect the page cap.)*
 
 ---
@@ -109,7 +109,7 @@ Mapped to the skill checklists:
   method").
 - **The methodological object *is* the contribution** — uniform inference for `θ₀`, not an estimate of any
   particular `θ₀` in an application, which is what keeps it on the Econometrica side of the
-  `ecta-topic-selection` eligibility screen (off-the-shelf method + the estimand is the point ⇒ redirect to
+  `ecta-topic-selection` fit test (off-the-shelf method + the estimand is the point ⇒ redirect to
   AER / QJE / JPE / REStud).
 - **The obstruction is stated precisely** ("not even pointwise `χ²` as `G(θ₀) → 0`") before the construction,
   and **pointwise vs. uniform is made explicit** — the exact `ecta-identification` requirement for
@@ -117,7 +117,7 @@ Mapped to the skill checklists:
 - **Assumptions are numbered, displayed objects** (Assumptions 1–4; the kink relaxation 2′), referenced by
   number — `ecta-writing-style` and `ecta-theory-model`, so a referee can locate each.
 - **Proof architecture and the hard step are flagged** (orthogonalization → drifting-sequence uniformity →
-  the non-differentiable remainder bound), with full proofs in the Supplemental Material — consistent with
+  the non-differentiable remainder bound), with full proofs in the in-paper appendix — consistent with
   `ecta-theory-model` and the 45-page body discipline; no "proof omitted to save space."
 - **Positioning is a formal delta, with honest cost** — *uniform vs. pointwise* against neighbor A, *weaker
   smoothness* against neighbor B, plus the acknowledged wider-set cost under strong identification — exactly

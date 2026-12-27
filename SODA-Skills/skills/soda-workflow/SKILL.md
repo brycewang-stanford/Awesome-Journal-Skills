@@ -110,8 +110,8 @@ Each paper needs its own contribution sentence that mentions no sibling.
 
 One calendar per paper, one owner per deadline. Shared-author papers at SODA and
 a satellite also share the January trip — one registration decision, one talk
-rehearsal block, and no scheduling collision (satellites run January 24-26,
-inside the SODA window).
+rehearsal block, and no scheduling collision (ALENEX runs January 24-25 and
+SOSA starts January 25, inside the SODA window).
 
 ## Output format
 

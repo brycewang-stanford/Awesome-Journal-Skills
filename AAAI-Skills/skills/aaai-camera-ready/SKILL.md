@@ -40,7 +40,7 @@ from single-column or NeurIPS-style submissions:
 - Disable `\pdfoutput` overrides and embed all fonts; non-embedded fonts are a common rejection.
 - Move references and acknowledgments into the pages that do not count against the technical limit,
   per the current rule, rather than padding the main body.
-- Restore author block, funding, and ethics statements that were stripped for double-blind review.
+- Restore the author block, acknowledgments, and funding that were withheld for double-blind review.
 
 ## Deanonymization sweep
 
@@ -50,8 +50,8 @@ citations to your own prior work, and `\\if-blind` toggles still set to blind.
 
 ## Worked vignette
 
-A knowledge-representation paper lands at 7.5 technical pages after restoring the author block and an
-ethics statement. Decision: it cannot shrink the template, so the author buys one extra technical
+A knowledge-representation paper lands at 7.5 technical pages after restoring the author block and
+adding reviewer-requested clarifications. Decision: it cannot shrink the template, so the author buys one extra technical
 page (within the current cap), keeps references on the non-counting pages, and re-runs the
 deanonymization sweep before uploading source to AAAI Press.
 

@@ -28,8 +28,8 @@ population data.
 | A new dataset, indicator, or interpretation of population statistics | **Data & Perspectives** | `popdevr-data-analysis` + `popdevr-transparency-and-data` |
 | Evaluative review of a population/development book | **Book Review** (usually invited) | `popdevr-writing-style` |
 
-> Length is a norm, not a hard portal cap. Confirm current limits and types on the Wiley author page
-> (see 待核实). PDR uses **Free Format** submission for the first round.
+> Length is a norm, not a hard portal cap. Confirm current limits and types on the Wiley author page.
+> PDR uses **Free Format** submission for the first round.
 
 ## Routing map (stage -> skill)
 

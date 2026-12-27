@@ -29,8 +29,9 @@ acceptance does not stall.
 3. **Quantitative materials.** Data, code, and documentation sufficient to regenerate every reported
    result. Master script + README + pinned versions + seeds.
 4. **Qualitative materials.** Share the materials and data used, alongside literature citations, in a
-   form that supports the claims (e.g., evidence tables, annotated sources), with access controls
-   where needed (QDR is an option for controlled access).
+   form that supports the claims (e.g., evidence tables, annotated sources). The policy requires the
+   APSR Dataverse for qualitative as well as quantitative materials; if sensitive sources need
+   controlled access elsewhere (e.g., QDR), agree it with the editorial office first.
 
 ## When data cannot be shared (exemption path)
 
@@ -38,7 +39,9 @@ acceptance does not stall.
   by the data provider).
 - Provide **README instructions on exactly how others can obtain the data** (access process,
   application, provider contact).
-- Where possible, **provide synthetic data** resembling the unavailable data so the code can be run.
+- **Provide synthetic data** resembling the unavailable data so the code can be run, unless others can
+  easily obtain the real data by following the README. Code must be shared either way.
+- Note the problem **in the Author Questionnaire at submission**, not at conditional acceptance.
 
 ## Package skeleton (what the verifiers should find)
 
@@ -70,13 +73,17 @@ lets the editorial office verify quickly instead of bouncing the package back.
 
 ## Preregistration discipline (APSR-specific)
 
-Preregistration and pre-analysis plans are **encouraged, not required** — but if you reference one:
+Preregistration and pre-analysis plans are **encouraged, not required** (though generally expected for
+experiments) — but if you reference one:
 
-- Share it **anonymized** (as an appendix or via an anonymized OSF view) so double-anonymous review
-  survives; a PAP with your name on it defeats the anonymization you did everywhere else.
+- Share it **anonymized** (as an appendix or via an anonymized view-only link to the OSF registration)
+  so double-anonymous review survives; a PAP with your name on it defeats the anonymization you did
+  everywhere else. Start in OSF Registries, not in a project: no new OSF projects since 2026-11-16, and
+  all become read-only after 2027-02-19 (https://www.cos.io/osf-changes, read 2026-12-28).
 - **Mark registered vs. unregistered analyses clearly** in the text — this is the stated
   expectation, and it converts "exploratory" from a weakness into a labeled category.
-- Keep a **deviations note**: every departure from the plan, with the reason, in the appendix.
+- Include a **reconciliation report** in an appendix: every analysis modified or dropped, the reason,
+  and where possible what the original analysis would have concluded.
 
 ## Build-as-you-go checklist
 
@@ -85,7 +92,7 @@ Preregistration and pre-analysis plans are **encouraged, not required** — but 
 - [ ] **Seeds** set and reported for every stochastic step
 - [ ] Software/package **versions pinned** (`renv.lock` / `requirements.txt` / recorded installs)
 - [ ] Exhibit numbers in the manuscript **match** the package output exactly
-- [ ] Restricted data: exemption note + access instructions + synthetic data where feasible
+- [ ] Restricted data: exemption note + access instructions + synthetic data (unless easily obtained)
 - [ ] Preregistration / pre-analysis plan linked (anonymized) where applicable
 
 ## Anti-patterns

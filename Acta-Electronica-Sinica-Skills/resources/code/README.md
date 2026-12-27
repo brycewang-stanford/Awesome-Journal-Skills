@@ -1,6 +1,6 @@
 # 研究制品打包骨架 · 《电子学报》(Acta Electronica Sinica, AES)
 
-《电子学报》(Acta Electronica Sinica, AES) 目前无强制的 artifact evaluation 徽章（**待核实**），
+《电子学报》(Acta Electronica Sinica, AES) 《投稿指南》没有提到 artifact evaluation 或徽章（2026-12-27 已读），
 但主动、规范地开放代码与数据是提升外审信任度与论文长期影响力的加分项。本文件给出一个通用的
 制品打包骨架，配合技能 `aes-artifact-evaluation` 与 `aes-reproducibility` 使用。
 

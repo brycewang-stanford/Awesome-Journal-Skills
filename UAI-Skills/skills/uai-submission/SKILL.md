@@ -137,7 +137,7 @@ rarely make it back into the form, and reviewers bid on the form.
 - Page, PDF-size, and ZIP-size caps (8 pages / 20 MB / 50 MB are the 2027 numbers).
 - Wording and placement of the AI-use statement, which did not exist in 2026.
 - Whether an abstract deadline, a checklist, or a submission fee is added (none is posted for
-  2027 — 待核实 each new cycle).
+  2027 as of 2026-12-28 — recheck each new cycle).
 - Reciprocal-reviewing thresholds, the per-author paper cap, and dual-submission scope.
 
 ## Automated preflight (run this first)

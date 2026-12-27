@@ -80,7 +80,7 @@ after_decision: "R&R received -> jae-review-process for expectations, then jae-r
 - **JAE**: economics-based positive accounting; Watts-Zimmerman tradition; voluntary Elsevier data-sharing default; fee-bearing submission; double-anonymized; editor-final model.
 - **JAR** (Chicago/Wiley): also top-3 archival, but **mandates** a replication/code package.
 - **TAR** (AAA flagship): broader methodological tent (experimental, analytical, archival).
-- **RAST** (Review of Accounting Studies): archival capital-markets, often valuation-focused.
+- **RAST** (Review of Accounting Studies): analytical, empirical, and experimental work with strong economics foundations.
 - **JFE** (finance): mandates a Mendeley Data code/data deposit — a sharper open-science bar than JAE.
 
 If your paper is normative, behavioral-experimental, or practitioner-facing, JAE is the wrong venue.

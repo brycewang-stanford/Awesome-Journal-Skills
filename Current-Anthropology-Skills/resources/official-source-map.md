@@ -62,11 +62,13 @@ caps, portal prompts, rights wording, and the masthead.
     end; acknowledgments as a separate paragraph at the end of the manuscript text. The page offers no
     free-format submission.
   - **Files**: one **.doc or .rtf** file with text and tables, not a PDF; figures as separate **TIFF or EPS**
-    files, GIF and JPEG refused, at least **300 dpi**; the **cover letter** as a separate file in the same
+    files, GIF and JPEG refused; the **cover letter** as a separate file in the same
     format; no tracked changes. Title-page information and the abstract are entered in Editorial Manager.
     Authors may suggest and oppose reviewers. Each video needs a still published as a figure. Online
-    enhancements (video, audio, maps, supporting texts, additional data) need the editor's approval. The
-    original-language version of an accepted article can appear as an online supplement.
+    enhancements (video, audio, maps, supporting texts, additional data) need the editor's approval, and
+    photographs or graphics submitted as enhancements need at least **300 dpi** (the page sets no resolution
+    for ordinary figures; https://www.journals.uchicago.edu/journals/ca/instruct, Internet Archive
+    snapshot of 2026-03-24, re-read 2026-12-28). The original-language version of an accepted article can appear as an online supplement.
   - **AI tools**: permitted (language models, editing, translation, transcription, literature review, coding)
     but any use must be cited; not permitted for images; an AI tool cannot be an author.
   - **Copyright**: assigned to the Wenner-Gren Foundation.

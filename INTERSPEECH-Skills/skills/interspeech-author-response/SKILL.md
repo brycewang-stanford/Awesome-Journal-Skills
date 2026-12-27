@@ -73,7 +73,7 @@ Four to six lines each. The meta-reviewer will compress you anyway — pre-compr
 3. **Day 4**: cross-reviewer consistency pass; contradictory replies to two
    reviewers are visible to the area chair in the review system (CMT, 2025–2027).
 4. **Day 5**: cut a third; verify the character/word cap; submit early. A review portal under
-   deadline load is not where you want to be at 23:58 AoE.
+   deadline load is not where you want to be in the last minutes.
 
 ## What to skip
 
@@ -126,5 +126,6 @@ for the triage lanes.
 ```
 
 The window dates above were read directly on the official 2027 call on 2026-12-27 and the
-2026 call on 2026-11-24 (`resources/official-source-map.md`); the 2027 length cap and form are
-still 待核实, and the official author pages control.
+2026 call on 2026-11-24 (`resources/official-source-map.md`); the 2027 author
+pages state no length cap, format or rule on new results (read 2026-12-28), so the rebuttal form
+and the notification e-mail control.

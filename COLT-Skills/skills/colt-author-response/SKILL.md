@@ -116,8 +116,8 @@ it), then return to the mathematics: responsibility for the proof is yours eithe
 ## Cycle-volatility warnings
 
 - Rebuttal length limits, whether PDF responses are allowed, and per-reviewer versus
-  global response structure change by cycle — read the current instructions (待核实
-  each year).
+  global response structure change by cycle — read the current instructions. The
+  COLT 2027 call states none of them (read 2026-12-27).
 - The identity-reveal mechanism described above is the 2026 and COLT 2027 wording; verify it in the
   cycle you are in before relying on its exact scope.
 

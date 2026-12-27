@@ -47,7 +47,7 @@ evaluation.
 - **Badge readiness is a post-acceptance task with PPoPP's own badge set.** Target **Functional or
   Reusable** plus **Results Reproduced** (PPoPP does **not** award "Results Replicated"), and secure
   the **Available** badge by depositing to a DOI-issuing archive
-  (Zenodo/figshare/Software Heritage) — on the AE track's own, post-acceptance deadline
+  (Zenodo/figshare/Dryad) — on the AE track's own, post-acceptance deadline
   (`../../skills/ppopp-artifact-evaluation/SKILL.md`).
 - **Double-blind at review time.** The review-time package hides named machines/clusters, SLURM
   accounts, grant numbers, and personal-repo owners; de-anonymization happens only at camera-ready

@@ -106,8 +106,8 @@ stepping stone.
 
 ## Reverify each cycle
 
-- Current CFP topic list — areas are re-cut per edition (待核实 for 2027 until its CFP
-  posts).
+- Current CFP topic list — areas are re-cut per edition (the 2027 list is at
+  https://cvpr.thecvf.com/Conferences/2027/CallForPapers).
 - Sibling-venue deadline calendar for the routing decision.
 - Workshop CFPs, which appear months after the main-conference CFP.
 - Acceptance-rate and program-shape statistics for the newest completed edition; the

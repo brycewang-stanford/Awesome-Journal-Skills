@@ -14,7 +14,7 @@ description: Use when checking whether a research question fits the Journal of H
 
 ## The single most important gate: scope
 
-JHR's **name is misleading.** It is a **leading empirical-microeconomics journal**, founded 1965 at the UW-Madison Institute for Research on Poverty, and it **does NOT consider management or personnel ("HR management") research.** The nonrefundable **$175 fee is not refunded** for out-of-scope papers — so this check has real money attached. If your paper is about firm HR practices, recruitment systems, or organizational behavior, JHR is the wrong venue.
+JHR's **name is misleading.** It is a **leading empirical-microeconomics journal**, founded in 1965 and housed at the UW-Madison Institute for Research on Poverty, and it **does NOT consider management or personnel ("HR management") research.** The nonrefundable **$175 fee is not refunded** for out-of-scope papers — so this check has real money attached. If your paper is about firm HR practices, recruitment systems, or organizational behavior, JHR is the wrong venue.
 
 ## What JHR actually wants
 

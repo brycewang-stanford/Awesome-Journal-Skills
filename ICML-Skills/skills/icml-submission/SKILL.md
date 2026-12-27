@@ -38,7 +38,7 @@ submission-ready advice.
 - Check that the PDF uses the current ICML LaTeX style (`icml2027.zip`). ICML 2027 provides no
   support for non-LaTeX typesetting.
 - Enforce the current main-body limit. The 2027 submission body limit is 8 pages, followed by
-  references, the impact statement, and appendices in the same PDF.
+  the impact and AI Disclosure statements, references, and appendices in the same PDF.
 - Check the 50MB PDF file-size limit and all required OpenReview fields.
 - Confirm double-blind compliance in the paper, appendices, supplementary manuscripts, code/data
   ZIPs, anonymous repositories, filenames, metadata, acknowledgments, grant numbers, and links.
@@ -76,7 +76,7 @@ Run these in order, because each later check assumes the earlier one passed.
 | 2 | LaTeX style | Current ICML template, unmodified margins |
 | 3 | Page limit | Body within the 2027 8-page limit, references and appendices after |
 | 4 | Anonymity | No author, repo, path, grant, or link leak in PDF or supplement |
-| 5 | OpenReview fields | Code URL, contribution type, reciprocal reviewer, impact and AI Disclosure statements complete |
+| 5 | OpenReview fields | Contribution type, reciprocal reviewer, impact and AI Disclosure statements complete |
 | 6 | Dual submission | No archival overlap at the full-paper deadline |
 | 7 | Submission fee | Paid, or waiver granted, by January 28, 2027 AoE; receipt saved |
 

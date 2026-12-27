@@ -15,7 +15,7 @@ description: Use to write the PNAS Nexus abstract — a single self-contained pa
 ## The PNAS Nexus abstract: ≤250 words, single paragraph, no headings
 
 - **Length:** up to **250 words** (PNAS Nexus states a 250-word maximum — confirm in current guidelines).
-- **A single paragraph with no headings**, no reference citations, no figure/table callouts. (PNAS Nexus's wording: "They should appear as a single paragraph with no headings.")
+- **A single paragraph with no headings.** Leave out figure/table callouts, and citations too where you can (the guidelines allow "only essential references"). (PNAS Nexus's wording: "They should appear as a single paragraph with no headings.")
 - **Self-contained:** a reader who sees only the abstract should understand the question, what was done, what was found (quantified), and what it means.
 - **Accessible** to the broad PNAS Nexus readership spanning biological/health/medical, physical sciences & engineering, and social & political sciences — define or avoid acronyms.
 
@@ -42,7 +42,7 @@ If the two read the same, the Significance Statement is wrong — fix it in `pna
 ## Hard constraints
 
 - [ ] ≤ 250 words (confirm the current cap).
-- [ ] Single paragraph, **no subheadings**, no citations, no figure/table references.
+- [ ] Single paragraph, **no subheadings**; no citations unless essential; no figure/table references.
 - [ ] Define any acronym on first use, or avoid it.
 - [ ] At least one **quantified** result — magnitude + unit + uncertainty (CI/P), not "significantly increased".
 - [ ] First sentence comprehensible to a scientist outside the field.

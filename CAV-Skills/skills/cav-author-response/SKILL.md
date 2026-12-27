@@ -54,7 +54,7 @@ something they can verify** — a section pointer, a proof step, or a benchmark 
 | "The baseline is outdated or untuned" | Evaluation-fairness doubt | Name the version and configuration; show equal resource limits from the artifact |
 | "Only easy/self-selected benchmarks" | External-validity limit | Point to the standard set/revision used; state the class not covered as a limit |
 | "Delta over prior work X is thin" | Novelty doubt | Name the precise technical difference (what X cannot do that you do) |
-| "The tool did not build / is missing" | Reproducibility gap | Clarify the build path; note the artifact plan (AEC is post-acceptance) |
+| "The tool did not build / is missing" | Reproducibility gap | Clarify the build path; Tool Papers: fix it in the AEC smoke-test response (CAV 2027: 22-25 March, before the 5-8 April author response), since AE gates acceptance; others: note the artifact plan (AE is post-notification) |
 | "Claim generality is over-stated" | Scope objection | Narrow the claim in the response and promise the camera-ready scoping edit |
 
 ## Anonymity in the response (Regular Papers)

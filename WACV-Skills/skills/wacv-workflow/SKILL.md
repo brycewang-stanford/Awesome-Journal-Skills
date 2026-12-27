@@ -73,7 +73,7 @@ T-1 wk: anonymity + profile + page-cap audit (wacv-submission)
 - Both round deadlines, the review/decision dates, and the registration deadline.
 - Whether the two-round model and the three R1 outcomes still hold.
 - The camera-ready deadline and the winter conference dates/location (nothing published for
-  WACV 2028 as of 2026-12-27).
+  WACV 2028 as of 2026-12-28).
 
 ## Output format
 

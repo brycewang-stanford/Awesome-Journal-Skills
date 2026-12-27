@@ -9,7 +9,7 @@ dragging in kits built for empirical fields.
 
 | Resource | Use it to... |
 | --- | --- |
-| [`official-source-map.md`](official-source-map.md) | Confirm POPL 2027/2026 mechanics — deadline, format cap, full double-blind, conditional acceptance, artifact badges — with URLs, access dates, and the 待核实 register. |
+| [`official-source-map.md`](official-source-map.md) | Confirm POPL 2027/2026 mechanics — deadline, format cap, full double-blind, conditional acceptance, artifact badges — with URLs, access dates, and the list of items not published yet. |
 | [`exemplars/library.md`](exemplars/library.md) | Position a draft against dblp/ACM-DL-verified POPL landmarks from 1977 to the PACMPL era, and dodge the LICS/JCSS/FPCA misattribution traps. |
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | Study a before/after rewrite of a fictional type-systems paper's first page into the POPL informal-to-formal ramp. |
 | [`external_tools.md`](external_tools.md) | Jump to HotCRP, the PACMPL journal pages, dblp, Zenodo, and proof-assistant toolchain references, with author-side checks. |

@@ -17,7 +17,7 @@ description: "Use when building or trimming the exhibits of an American Economic
 - **Maximum five exhibits** (figures or tables combined). Manuscripts over the limit are **returned unreviewed**.
 - **Each exhibit is limited to one page.**
 - **Each exhibit subtracts 200 words** from the main-text allowance (7,000 with zero exhibits → 6,000 with five). So every exhibit must out-earn 200 words of prose.
-- **AEA house style:** report standard errors / confidence sets; **no asterisks or boldface to denote significance** (an AEA-wide convention). Notes state the estimator, sample, clustering, and units.
+- **AEA house style:** report standard errors / confidence sets; **no asterisks to denote significance** (AEA style guide); boldface is not a substitute (pack advice). Notes state the estimator, sample, clustering, and units.
 
 ## Budgeting the five slots
 

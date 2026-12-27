@@ -55,7 +55,7 @@ Run these against the live pages, in this order, before upload:
 - Do not assume UAI keeps AISTATS-style rules or vice versa merely because both publish
   in PMLR; their supplement handling and calendars already differed in 2026.
 - Do not assume the absence of an abstract deadline, checklist, or submission fee persists;
-  none is posted for 2027 (待核实 each new cycle).
+  none is posted for 2027 as of 2026-12-28 (recheck each new cycle).
 - When official pages conflict, prefer the newest dated announcement, then the
   OpenReview group's own instructions, then direct chair communication — and record the
   conflict in your notes.

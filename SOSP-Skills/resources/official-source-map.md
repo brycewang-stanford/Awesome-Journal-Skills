@@ -1,7 +1,8 @@
 # Official Source Map - SOSP
 
 Access date: 2026-07-08; SOSP 2026 pages, HotCRP, sysartifacts, SIGOPS and sosp.org
-**re-verified 2026-12-27** by direct fetch.
+**re-verified 2026-12-27** by direct fetch; the SOSP 2026 pages and the SOSP 2027 address were
+**re-verified 2026-12-28**.
 
 **Edition status, checked 2026-12-27.** SOSP 2026 (32nd, Prague, September 29 - October 2,
 2026) has met and is still the **latest published call**. A SIGOPS announcement
@@ -20,8 +21,9 @@ submission-ready advice.
 
 **Updated 2026-12-27:** rows marked "re-read 2026-12-27" were fetched directly (HTTP 200) and
 read in full. `www.acm.org` and `authors.acm.org` refused automated reads (403), so ACM's
-own badge, authorship and open-access policy pages were not read; what is said about them
-here comes from the SOSP and sysartifacts pages. The paragraph below records the original
+own badge and open-access policy pages were not read; what is said about them
+here comes from the SOSP and sysartifacts pages. ACM's Policy on Authorship was read on 2026-12-28 in
+an Internet Archive copy of 2026-11-11 (source 14). The paragraph below records the original
 2026-07-08 method.
 
 Direct fetches to `sigops.org` and several conference subdomains returned HTTP 403
@@ -49,6 +51,8 @@ least one independent index (ACM DL or dblp) before relying on a date or limit.
 | 11 | https://www.sosp.org/ | Historical index of all SOSP editions back to 1967 (Gatlinburg, Tennessee). | 2026-07-08; re-read 2026-12-27 |
 | 12 | https://sigops.org/s/conferences/sosp/2026/organizers.html | SOSP 2026 General Co-Chairs Pramod Bhatotia (TU Munich) and Christof Fetzer (TU Dresden); Program Co-Chairs Angela Demke Brown (Toronto) and Shan Lu (Chicago / Microsoft Research). | 2026-12-27 (direct fetch) |
 | 13 | https://www.sigops.org/newsletter-issue/3952/ | SIGOPS announcement (July 4, 2026 posting) listing Vancouver, Canada for SOSP 2027. | 2026-12-27 (direct fetch) |
+| 14 | https://www.acm.org/publications/policies/new-acm-policy-on-authorship | ACM Policy on Authorship, updated May 14, 2026, for all ACM publications: AI used to conduct research (design, data, coding, analysis, testing, artifacts, charts) "must be described in detail in the methods section of the Work"; AI help with writing needs no disclosure; AI cannot be an author; valid ORCID before eRights. | 2026-12-28 (Internet Archive copy of 2026-11-11) |
+| 15 | https://sigops.org/s/conferences/sosp/2026/accepted.html and https://sigops.org/s/conferences/sosp/2026/index.html | SOSP 2026 accepted list: 62 papers. Best Papers: "It's the Kernel's Fault! Custom Page Fault Handling With bpf_fault" and "Ahead-of-time Analysis of Shell Program Effects". No submission count. | 2026-12-28 (direct fetch) |
 
 ## Verified 2026-cycle facts used in the skills
 
@@ -73,11 +77,18 @@ least one independent index (ACM DL or dblp) before relying on a date or limit.
   Functional + Reproduced; Available + Functional; Functional + Reproduced), with
   Distinguished Artifact recognition on top. This map listed a "Reusable" badge until
   2026-12-27; the SOSP 2026 badge page offers none.
+- **Generative AI:** the SOSP pages state no rule of their own, but ACM's Policy on Authorship binds
+  every ACM paper: describe AI used in the research in the methods section; writing help needs no
+  disclosure (source 14).
+- SOSP 2026 accepted **62 papers** (source 15).
 - The CFP and authors page state no generative-AI or LLM rule and require no
   data-availability, ethics or conflict statement inside the PDF. (The CFP's HTML source
   contains a commented-out "Data Availability" section; it is not displayed and is not a
   rule.)
-- SOSP has been annual since 2024; before that it alternated years with OSDI.
+- SOSP has been annual since 2024. OSDI has been annual since 2021; before that the two
+  alternated years. USENIX ended its Annual Technical Conference after ATC '25
+  (https://www.usenix.org/blog/usenix-atc-announcement); ATC 2026 is an ACM SIGOPS conference
+  (https://sigops.org/s/conferences/atc/2026/cfp.html). Both pages read 2026-12-28.
 
 ## Organizers and fee model
 
@@ -94,21 +105,17 @@ least one independent index (ACM DL or dblp) before relying on a date or limit.
   member) or EUR 1150 (non-member), and each accepted paper needs at least one full
   (non-student) registration (https://sigops.org/s/conferences/sosp/2026/).
 
-## 待核实 (list re-checked 2026-12-27)
+## Not published or not stated (state confirmed 2026-12-28; recheck each cycle)
 
-- SOSP 2026 submission counts and acceptance rate — not stated on the conference site.
-- SOSP 2027 dates and rules — only the site (Vancouver) is announced; the annual cadence
-  implies a spring 2027 deadline, but nothing is posted.
-- The APC that will apply to SOSP 2027 papers (the $250/$350 price was stated for 2026
-  conferences only). The IUI 2027 camera-ready page
-  (https://iui.acm.org/2027/camera-ready-instructions/, read directly 2026-12-27) states USD 500
-  (ACM/SIG member) / USD 750 (non-member) as the subsidized rate for all ACM conferences in 2027,
-  matching a search rendering of ACM's price list
-  (https://libraries.acm.org/acmopen/apc-list-pricing; the page itself returns 403). Confirm it on
-  the SOSP 2027 call.
-- Exact per-cycle review-round structure (number of rounds, reviews per round).
-- Whether ACM's general authorship and generative-AI policy adds duties at SOSP: the ACM
-  policy pages refused automated reads and the SOSP pages do not mention it.
+- SOSP 2027 dates and rules: only the site (Vancouver) is announced; `sosp/2027/cfp.html` still
+  returns HTTP 404. The annual cadence implies a spring 2027 deadline, but nothing is posted.
+- SOSP 2026 submission count and acceptance rate: neither the conference site, its accepted-papers
+  page nor https://sosp26.hotcrp.com/ states them.
+- Number of review rounds and reviews per paper: not described on the SOSP 2026 pages.
+- The APC as SOSP 2027 will state it. ACM's subsidized 2027 rate for conference papers is USD 500
+  (ACM/SIG member) / USD 750 (non-member), stated for all 2027 ACM conferences on the IUI 2027
+  camera-ready page (https://iui.acm.org/2027/camera-ready-instructions/, read 2026-12-27).
+- Settled 2026-12-28: ACM's authorship policy does add an AI duty at SOSP (source 14).
 - Removed 2026-12-27 (now verified): author-response window, 2026 artifact dates, chair
   roster, and the rules on citing your own workshop or concurrent work (source 1).
 
@@ -128,7 +135,7 @@ python3 tools/venue_rules.py --check fails if the two disagree.
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "SOSP 2026",
-  "verified": "2026-12-27",
+  "verified": "2026-12-28",
   "rules": {
     "main_text_pages_max": {"value": 12, "source": "https://sigops.org/s/conferences/sosp/2026/cfp.html", "note": "SOSP 2026 rules (latest published call; no SOSP 2027 CFP as of 2026-12-27): 12 pages of technical content including all text, figures and tables; references excluded; camera-ready is 13, or 14 with shepherd approval"},
     "page_limit_includes_references": {"value": false, "source": "https://sigops.org/s/conferences/sosp/2026/cfp.html"},
@@ -141,7 +148,8 @@ python3 tools/venue_rules.py --check fails if the two disagree.
     "data_code_policy": {"value": "optional post-acceptance artifact evaluation; authors encouraged to supply source code and raw data", "source": "https://sigops.org/s/conferences/sosp/2026/cfp.html"},
     "preprint_policy": {"value": "arXiv, technical reports, talks and social media explicitly permitted, with an anonymized system name in the submission", "source": "https://sigops.org/s/conferences/sosp/2026/cfp.html"},
     "apc": {"value": "SOSP 2026: none if covered by an ACM Open institution; otherwise USD 250 (ACM/SIG member) or USD 350 (non-member), waivers rare", "source": "https://sigops.org/s/conferences/sosp/2026/cfp.html", "note": "subsidized price stated for 2026 conferences only"},
-    "llm_policy": {"value": null, "note": "the SOSP 2026 CFP and author instructions state no generative-AI rule as of 2026-12-27; ACM's general authorship policy page could not be read (403), so check it"},
+    "llm_policy": {"value": "ACM Policy on Authorship: AI used to conduct the research is described in detail in the methods section; AI help with writing needs no disclosure; AI cannot be an author", "source": "https://www.acm.org/publications/policies/new-acm-policy-on-authorship", "note": "read 2026-12-28 in an Internet Archive copy of 2026-11-11; the SOSP 2026 CFP states no AI rule of its own"},
+    "conditional_statements": {"value": ["ai_use_disclosure"], "source": "https://www.acm.org/publications/policies/new-acm-policy-on-authorship", "note": "only when AI was used to conduct the research; placed in the methods section"},
     "required_statements": {"value": null, "note": "the SOSP 2026 CFP requires no in-manuscript statement as of 2026-12-27"},
     "abstract_words_max": {"value": null, "note": "not stated on the official pages as of 2026-12-27"}
   }

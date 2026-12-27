@@ -22,8 +22,8 @@ Psychology 专属** 的：发展性变化研究设计（横断、纵向/队列�
 中介/调节**），**APA 第 7 版 + JARS** 报告规范，必备的 **公众意义陈述（Public Significance Statement）**，以及该刊的
 **透明与开放促进（TOP）** 开放科学要求。
 
-**官方依据核对于 2026-06。** 易变细节（主编、篇幅档位、摘要字数上限、匿名评审与 TOP 措辞）在
-[`resources/official-source-map.md`](resources/official-source-map.md) 中标注 **待核实**。**请以官网为准。**
+**官方依据复核于 2026-11-24**（主编、篇幅档位、摘要字数上限、匿名评审、TOP 等级）。仍未确认的条目（主编任期、TOP 各维度等级）在
+[`resources/official-source-map.md`](resources/official-source-map.md) 中标注 **需复核**。**请以官网为准。**
 
 ---
 
@@ -39,14 +39,14 @@ Psychology 专属** 的：发展性变化研究设计（横断、纵向/队列�
 | 分析方法          | **增长曲线 / 多层模型 / 结构方程**，中介/调节，FIML/多重插补处理流失             | 对变化建模，而非只取快照                                   |
 | 报告规范          | **APA 第 7 版 + JARS**（JARS-Quant / JARS-Qual / MARS）                          | 效应量 + 置信区间；充分披露                                |
 | 前置信息          | **公众意义陈述**（2–3 句，约 30–70 词）                                          | 面向公众、易懂、不夸大                                     |
-| 篇幅              | 分档：约 4,500（简报）/ 10,500（常规）/ 15,000（多研究/纵向）                     | 选对档位（检索于 2026-06；以官网为准）                     |
+| 篇幅              | 各档上限：4,500（简报）/ 10,500（常规）/ 15,000（多研究/纵向），按总长度计 | 选对档位（复核于 2026-11-24） |
 | 伦理              | 知情同意 **+ 儿童赞同（assent）**；弱势群体保护                                  | 年龄适配的测量与数据处理                                   |
 | 出版方 / 投稿系统 | **APA** / **Editorial Manager**（`editorialmanager.com/dvl`）；**所有投稿均匿名评审** | 正文与共享链接都要匿名                                     |
-| 透明度            | **TOP**——数据可得性声明、DOI、预注册、样本量论证                                | 尽早规划存储；未成年人数据经授权档案库共享                 |
+| 透明度            | **TOP“requirement”等级**——方法部分设 “Transparency and Openness” 小节：数据/代码/材料可得性、预注册情况；样本量论证                                | 尽早规划存储；未成年人数据经授权档案库共享                 |
 
 Developmental Psychology 是 **APA 旗下面向毕生发展的综合性期刊**——区别于 **Child Development**（SRCD）、
 **Developmental Science** 与 **JPSP**。未经核实的条目在
-[`resources/official-source-map.md`](resources/official-source-map.md) 中标注 **待核实**。
+[`resources/official-source-map.md`](resources/official-source-map.md) 中标注 **需复核**。
 
 ---
 
@@ -129,8 +129,8 @@ devpsych-rebuttal
 
 ### 资源
 
-- [`resources/external_tools.md`](resources/external_tools.md) — 预注册（OSF）、存储库（OSF/ICPSR/Databrary/Dataverse/Zenodo）、发展数据档案、效力模拟、增长/SEM/等值性/缺失数据软件包、`papaja`
-- [`resources/official-source-map.md`](resources/official-source-map.md) — 每条事实背后的 APA 官方链接，附 待核实 标注
+- [`resources/external_tools.md`](resources/external_tools.md) — 预注册（OSF）、存储库（ICPSR/Databrary/Dataverse/Zenodo）、发展数据档案、效力模拟、增长/SEM/等值性/缺失数据软件包、`papaja`
+- [`resources/official-source-map.md`](resources/official-source-map.md) — 每条事实背后的 APA 官方链接，附 需复核 标注
 - [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) — Developmental Psychology 引言 before→after 示例（虚构）
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) — 按方法 × 发展领域整理的、经核实的 Developmental Psychology 论文
 
@@ -151,7 +151,7 @@ devpsych-rebuttal
 
 - 不替你写出可直接投稿的稿件
 - 不模拟任何特定主编或审稿人的口味
-- 不断言易变元数据（现任主编、确切篇幅档位、TOP 措辞）——请以官网为准；未核实项标注 待核实
+- 不断言易变元数据（现任主编、确切篇幅档位、TOP 措辞）——请以官网为准；未核实项标注 需复核
 - 不替你判断你的发现是否为可信的发展性推进——这是研究者的判断
 
 ---

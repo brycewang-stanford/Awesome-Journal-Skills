@@ -68,7 +68,7 @@ Each item must be addressed even if the answer is "this paper does not report…
 ## Materials & ethics cross-links
 
 - Unique materials sharing belongs in **Materials Availability** (`molcell-star-methods`); use Addgene/MTA and state how.
-- Ethics approvals (IRB/IACUC, consent, permits) belong in **Experimental Model and Subject Details**.
+- Ethics approvals (IRB/IACUC, consent, permits) belong in **Experimental Model and Study Participant Details**.
 - Identify key reagents with **RRIDs** in the Key Resources Table.
 
 ## Output format

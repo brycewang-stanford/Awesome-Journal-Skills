@@ -41,7 +41,9 @@ piece of evidence a reviewer watches *before* reading, not as a highlight reel.
 
 ## Anonymizing footage (2026 double-anonymous cycle)
 
-- Crop or blur institute banners, door signs, logo'd safety vests, and building-specific scenery.
+- Crop or blur institute banners, door signs, logo'd safety vests, building-specific scenery, and people's
+  faces. A unique robot may be shown, but do not give its individual name unless it is a widespread one
+  (RAS double-anonymous rules, read 2026-12-28).
 - Strip identifying audio (a named voice, a lab intercom) — mute or replace with captions.
 - Check file metadata and the filename for author or organization strings before upload.
 - Remove any on-screen URL that carries a lab organization name.

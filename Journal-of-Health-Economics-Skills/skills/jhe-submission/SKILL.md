@@ -19,8 +19,8 @@ description: Use when running the final pre-submission preflight for a Journal o
 - **Length:** JHE publishes **papers of any length and encourages short papers** — there is no separate short-paper channel (aims and scope, 2026-10 capture). The 2023 Guide advised about 8,000 words of body text and 10 exhibits; that advice was not found in the current text. Match length to content; do not pad.
 - **Abstract:** at most **250 words**, able to stand alone. **Keywords:** provide **1–7 keywords** in English.
 - **Data & code (strengthened 6 May 2026):** Elsevier Research Data **Option C** now applies. **Every submission must include a Data Availability Statement.** On acceptance, authors of empirical papers must provide a **replication package: code always, data unless restrictions prevent sharing** (and then the statement must say why) (see `jhe-replication-package`).
-- **Declarations:** Declaration of Competing Interest (always complete Elsevier's declarations tool and upload the Word file it produces), funding sources, CRediT author contributions (required from the corresponding author), and a Declaration of Generative AI in the writing process per Elsevier policy; **AI cannot be an author**; the AI statement is needed only if AI tools were used beyond basic grammar/spelling checks. One paper under review at a time.
-- **Screening:** about 1,200 submissions a year, about 6% published and about 75% desk-rejected. A rejected paper cannot be resubmitted unless the decision letter sets conditions. On appeals the official texts conflict: the aims and scope say there is no process to appeal a rejection, while the Guide allows one formal appeal under Elsevier's Appeal Policy (待核实), so do not plan on one. It generally does not publish (systematic) reviews, opinion pieces, or cost-of-illness studies.
+- **Declarations:** Declaration of Competing Interest (always complete Elsevier's declarations tool and upload the Word file it produces), funding sources, CRediT author contributions (required from the corresponding author), and a Declaration of Generative AI in the writing process per Elsevier policy; **AI cannot be an author**; the AI statement is needed only if AI tools were used beyond basic grammar/spelling checks. The manuscript must not be under review at another journal.
+- **Screening:** about 1,200 submissions a year, about 6% published and about 75% desk-rejected. A rejected paper cannot be resubmitted unless the decision letter sets conditions. On appeals the official texts conflict: the aims and scope say there is no process to appeal a rejection, while the Guide allows one formal appeal under Elsevier's Appeal Policy (both read 2026-12-27), so do not plan on one. It generally does not publish (systematic) reviews, opinion pieces, or cost-of-illness studies.
 - **Open-access APC (optional):** USD 4,240 excluding taxes (2026-10 capture). No submission fee is mentioned on the pages read.
 - **待核实:** whether Highlights are mandatory and how many JEL codes are wanted. The 2023 Guide made Highlights mandatory (3–5 bullets, 85 characters each) and asked for up to 6 JEL codes; the current wording was not readable. Prepare both and re-check the live guide.
 
@@ -50,10 +50,10 @@ description: Use when running the final pre-submission preflight for a Journal o
 
 If your last submission was to AEJ: Applied, AER, or another AEA outlet, several habits will mislead you here:
 
-- **Anonymization:** AEA review is double-blind and demands a fully blinded file; **JHE is single-anonymized** — keep the title page with author details and do not scrub acknowledgments or self-citations.
+- **Anonymization:** AEA journals require author-anonymized files (three-year double-blind trial since fall 2026); **JHE is single-anonymized** — keep the title page with author details and do not scrub acknowledgments or self-citations.
 - **Data/code:** the AEA mandates an openICPSR package the Data Editor verifies before publication; **JHE requires a Data Availability Statement at submission and a replication package on acceptance**, but no pre-publication build-and-verify step is described — so you must check the package yourself and document any (often restricted) access path.
 - **Length:** AEA outlets have working length norms; **JHE explicitly takes any length and encourages short papers**, so a tight result need not be inflated.
-- **Stars:** the AEA style guide says not to use asterisks for significance; no JHE rule on stars was found (待核实). SEs and clustering remain the load-bearing reporting object either way.
+- **Stars:** the AEA style guide says not to use asterisks for significance; JHE states no rule on stars (2023 Guide in full, current tables section; read 2026-12-27). SEs and clustering remain the load-bearing reporting object either way.
 
 ## Automated preflight (run this first)
 
@@ -85,7 +85,7 @@ it lists as *not checked* still needs the manual items below.
 - Omitting standard errors / clustering from exhibits, or notes that are not self-contained
 - Assuming the JEL or Highlights requirement or the APC from memory instead of re-checking the live guide
 - Forgetting the Declaration of Generative AI or the competing-interest statement
-- Submitting while the same manuscript is under review at another journal (one-at-a-time rule)
+- Submitting while the same manuscript is under review at another journal
 
 ## Output format
 

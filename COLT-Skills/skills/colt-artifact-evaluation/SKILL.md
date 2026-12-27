@@ -109,7 +109,7 @@ When code or mechanization exists, release it once anonymity ends:
 ## Cycle-volatility warnings
 
 - If a future COLT cycle introduces any code or artifact mechanism, the CFP will say
-  so explicitly; absence in 2026 and 2027 does not bind later years (待核实 each cycle).
+  so explicitly; absence in 2026 and 2027 does not bind later years (recheck each cycle).
 - Anonymous-linking rules during review follow the current anonymity policy, which is
   re-issued yearly.
 

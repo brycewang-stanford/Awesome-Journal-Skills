@@ -38,10 +38,10 @@ BJPS's constraints differ from a US flagship, a comparative specialist, or a met
 
 | Constraint            | BJPS                                                                          | Implication                                                       |
 |-----------------------|-------------------------------------------------------------------------------|------------------------------------------------------------------|
-| Scope                 | **Whole discipline**, **internationally** oriented                            | The paper must travel beyond one subfield *and* one country      |
+| Scope                 | **Whole discipline** except the history of political thought, **internationally** oriented | The paper must travel beyond one subfield *and* one country      |
 | Premium on            | **Wide interest** + a clear, portable contribution                            | A narrow, single-case-framed result is off-fit                   |
 | Methods               | Quantitative, qualitative, formal, experimental, interpretive — judged on own terms | Do not force one template onto every paper                 |
-| Publisher / owner     | **Cambridge University Press** (assoc. British Academy)                        | Submitted via the journal's online portal, not a US system       |
+| Publisher / owner     | **Cambridge University Press** (assoc. British Academy)                        | Submitted via **Editorial Manager** (`editorialmanager.com/bjpols`) |
 | Review model          | **Double-blind**, usually ≥ 2 referees                                         | Anonymize the manuscript; remove funding notes + self-references |
 | Fee                   | No submission fee listed; **wholly Gold OA** — Articles/Letters APC £2,610 / US $3,655; Comments none | Check agreement/waiver coverage for the APC |
 | Length                | Research Articles **4,000–10,000 words**; Letters **≤ 4,000**; abstract **≤ 150** + 5–7 keywords | Choose the right format up front                            |
@@ -58,7 +58,7 @@ journal page.**
 
 - **Research Articles** — the discipline's main research format, generally **4,000–10,000 words**.
 - **Letters** — focused, complete short contributions, **up to 4,000 words**.
-- **Comments** — critiques, corrections, or reappraisals of a specific published BJPS article (no APC).
+- **Comments** — critiques, corrections, or reappraisals of a specific published BJPS article or Letter (no APC).
 
 ---
 

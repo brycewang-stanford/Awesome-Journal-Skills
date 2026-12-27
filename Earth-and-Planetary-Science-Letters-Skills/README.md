@@ -35,7 +35,7 @@ EPSL's constraints differ from both a specialist geoscience journal and a genera
 | Constraint | EPSL | Implication |
 |------------|------|-------------|
 | Format | **Letters** — concise: main text ≤ 6,500 words, ≤ 10 figures + tables, ≤ 70 references | one decisive result; companion papers discouraged |
-| Premium on | frontier, **process-level** insight | regional case studies without portable insight are desk-declined |
+| Premium on | frontier, **process-level** insight | regional case studies without portable insight risk a desk decline |
 | Scope | physical/chemical/mechanical processes of **Earth and planets** (incl. extrasolar) | planetary work is in-scope, descriptive locality work is not |
 | Readership | geochemists + geophysicists + geodynamicists + planetary scientists | referees typically span two sub-fields |
 | Rigor | full uncertainty budgets, standards/blanks/decay constants, MSWD, resolution tests | an undefined ± draws a query |
@@ -134,7 +134,7 @@ uncertainty budget closes.
 | `epsl-reporting-and-reproducibility` | Supplement + FAIR deposit (EarthChem/PANGAEA/IRIS/MagIC/PDS/Zenodo) |
 | `epsl-writing-style` | Letters compression; process-forward titles; cross-field legibility |
 | `epsl-cover-letter` | The subject-editor pitch — advance, number, portability, clean reviewers |
-| `epsl-review-process` | Desk screen + paired sub-field referees; harden before submitting |
+| `epsl-review-process` | Desk screen + referees from the sub-fields joined; harden before submitting |
 | `epsl-submission` | Editorial Manager preflight (length, statements, declarations, files) |
 | `epsl-revision-and-rebuttal` | Point-by-point strategy; route additions to the supplement, hold the cap |
 

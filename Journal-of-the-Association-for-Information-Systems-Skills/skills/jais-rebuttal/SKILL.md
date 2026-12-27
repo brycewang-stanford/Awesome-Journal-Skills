@@ -40,7 +40,7 @@ Note the first row: at JAIS, a "thin contribution" challenge is answered with *t
 
 ## Update the required data materials
 
-If the revision changes the empirical core, refresh the materials JAIS requires: the **correlation/covariance matrix plus descriptives** for SEM work, and the anonymized dataset that must be **available on request** to SEs/reviewers. Note in the letter what you updated.
+If the revision changes the empirical core, refresh the materials JAIS requires: the **correlation/covariance matrix plus descriptives** for SEM work, and the anonymized dataset that must be **available on request** to SEs/reviewers. Note in the letter what you updated. Every revised submission also needs a fresh **Generative AI transparency document** appended to the cover letter on a separate page.
 
 ## Keep length, anonymity, and category in check
 

@@ -117,8 +117,8 @@ one metric.
 [Evidence deadline] <date evidence must freeze for a mid-November submission>
 ```
 
-Facts here are the 2027-cycle snapshot verified 2026-12-27
+Facts here are the 2027-cycle snapshot verified 2026-12-28
 (`../../resources/official-source-map.md`); the ISCA 2028 call was not yet posted at
-check time, so treat the next November seat as expected, not promised — 待核实. Scope,
+check time, so treat the next November seat as expected, not promised. Scope,
 track structure, and topics lists are re-decided per edition: reread the live CFP's
 topics enumeration before declaring anything out of scope.

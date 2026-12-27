@@ -14,16 +14,16 @@ camera-ready 手续上都不同。本包覆盖完整链路：判断真正的贡�
 站点上的 HPCA 2027 征稿、日期、Industry track、artifact evaluation、camera-ready 与委员会页，
 HPCA 2026 各页（`2026.hpca-conf.org`），以及 IEEE-CS TCCA 站点与 HPCA Test of Time Award
 （`ieeetcca.org`）。系列主页 `hpca-conf.org` 与 HPCA 2025 征稿也已重读；2027 届
-征稿所指的 `2027.hpca-conf.org/call-for-papers/` 返回 404；dblp 系列索引最近一次核对为 2026-07-09。完整证据链（含所有仍标注 待核实 的条目）见
+征稿所指的 `2027.hpca-conf.org/call-for-papers/` 返回 404；dblp 系列索引最近一次核对为 2026-07-09。完整证据链（含截至 2026-12-28 官方未写明或未公布的条目）见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
-## 当前周期状态（截至 2026-12-27）
+## 当前周期状态（截至 2026-12-28）
 
 **HPCA 2027 已过录用通知。** 第 33 届将于 **2027 年 3 月 20-24 日**在美国犹他州盐湖城举行，与
 CGO、PPoPP、CC 同址。摘要与冲突（conflict）注册已于 **2026 年 7 月 24 日**截止，全文于
 **2026 年 7 月 31 日**截止；rebuttal/revision 窗口为 9 月 28 日至 10 月 11 日；通知日期为 2026 年
 11 月 6 日。剩余节点是 1 月 11 日的 artifact 结果与 **2027 年 1 月 22 日（AoE）的 camera-ready**。
-未发现 HPCA 2028 征稿，新论文暂无已确认的关卡（待核实）；七月下旬只是近年惯例。
+未发现 HPCA 2028 征稿，新论文暂无已公布的截止日期（2026-12-28 核查）；七月下旬只是近年惯例。
 
 ## HPCA 相对姊妹会的独特之处
 
@@ -74,7 +74,7 @@ CGO、PPoPP、CC 同址。摘要与冲突（conflict）注册已于 **2026 年 7
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 官方来源，带 URL 与逐条访问日期（2026-12-27 复核）；已核验的周期事实；明确的 待核实 清单；访问方式说明；机器可读规则块。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 官方来源，带 URL 与逐条访问日期（2026-12-27 复核）；已核验的周期事实；未写明/未公布条目清单；访问方式说明；机器可读规则块。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 现行官方入口与五道作者自查（日历、格式、匿名、门户、录用后）。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 六篇 HPCA Test of Time Award 获奖论文作为贡献形态，每篇附一个自查问题与经 dblp 核对的署名护栏。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 一个虚构 prefetcher 的摘要与引言，按会议标准逐步重建，before → after。 |
@@ -150,7 +150,7 @@ HPCA-Skills/
 
 1. **已核验周期事实**——带日期、可溯至 source map 的编号来源（11 页规则、2026 年 7 月 24/31 日两道门）。
 2. **报道事实**——仅见于二手渲染并如此标注。
-3. **未核实条目**——标 待核实 并写成待解决的问题（HPCA 2028 的一切、注册费、录用率）。
+3. **官方未写明或未公布的条目**——不写成事实（HPCA 2028 的一切、2027 注册费、2026 与 2027 录用率）。
 
 若 skills 中把第 2、3 类当作第 1 类呈现，即为 bug；请对照现行官方页面修正。
 

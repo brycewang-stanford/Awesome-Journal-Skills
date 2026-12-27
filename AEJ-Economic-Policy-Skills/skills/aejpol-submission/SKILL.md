@@ -12,7 +12,7 @@ description: "Use when running the final pre-submission preflight for AEJ: Econo
 - Confirming the anonymized manuscript, separate title page, JEL codes, and disclosure statements are in order
 - Verifying the Data and Code Availability Statement and disclosures are in order
 
-## Process facts (official AEA pages re-verified 2026-11-24; editor C. Kirabo Jackson and fees unchanged)
+## Process facts (official AEA pages re-verified 2026-12-27; editor C. Kirabo Jackson and fees unchanged)
 
 - AEJ: Policy is one of the **American Economic Association's** four *American Economic Journals*; it is **quarterly** and submitted through **ScholarOne Manuscripts** as a PDF (under 10 MB when reasonably possible). Re-confirm volatile specifics on the official AEA / AEJ: Policy pages.
 - **Author-anonymized submission (changed fall 2026):** the AEA has launched a three-year randomized controlled trial of author-anonymized ("double-blind") reviewing across the AER, AER: Insights and the four AEJs, and the submission guidelines now require **anonymized manuscripts** for every submission: title and abstract at the top of the first page; author names, affiliations, contact information and the acknowledgement footnote in a separate PDF labelled "title page"; self-citations by name, never "my/our previous work"; no identifying locations, IRB approvals, or personal-website links; no RCT-registration entry in the reference list; supplementary appendix and response letters anonymized. The editorial-policy page still describes single-blind review (the control arm), so plan for either.
@@ -34,7 +34,7 @@ description: "Use when running the final pre-submission preflight for AEJ: Econo
 - [ ] **JEL codes** assigned and keywords listed (customary); abstract is 100 words or fewer
 
 ### Format & style
-- [ ] AEA-style manuscript; standard errors in parentheses, **no significance asterisks/boldface**
+- [ ] AEA-style manuscript; standard errors in parentheses, **no significance asterisks** (nor boldface as a substitute)
 - [ ] Figures/tables self-contained (sample, units, estimator, clustering, N); readable in greyscale
 - [ ] Online appendix carries proofs/extra results; the main text is self-contained
 - [ ] Length within the AEJ: Policy recommendation or consciously justified
@@ -47,7 +47,7 @@ description: "Use when running the final pre-submission preflight for AEJ: Econo
 - [ ] **Submission fee** ready for the submitting author's membership and country-income tier
 - [ ] Publication-page-fee exposure understood if accepted
 - [ ] Confirmed: not under review elsewhere; AI not listed as an author; any AI use described in the submission form
-- [ ] Experimental papers: pre-registration / pre-analysis plan and protocol referenced
+- [ ] Field experiments: registered in the AEA RCT Registry, RCT ID entered in the submission form, citation in the title-page acknowledgement footnote (not in the reference list)
 
 ## Automated preflight (run this first)
 

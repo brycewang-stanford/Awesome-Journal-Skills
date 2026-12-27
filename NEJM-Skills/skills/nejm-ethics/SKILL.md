@@ -8,7 +8,7 @@ description: Use to confirm clinical ethics and research-integrity requirements 
 ## When to trigger
 
 - The Methods do not state IRB/ethics approval or how informed consent was obtained.
-- ICMJE disclosure forms are not collected for every author.
+- Conflicts of interest are not collected for every author.
 - There is no data-sharing statement (required by ICMJE for clinical trials).
 - Authorship, contributions, or the role of the funder are unstated or unclear.
 
@@ -22,6 +22,7 @@ description: Use to confirm clinical ethics and research-integrity requirements 
 ## ICMJE conflict-of-interest disclosures
 
 - Every author completes the **ICMJE disclosure form**; financial and non-financial conflicts are reported.
+- **Timing:** NEJM collects the forms **during revision**. The editorial office sends each author a direct link to file through CONVEY, and all forms must be in before acceptance ([revised manuscripts page](https://www.nejm.org/author-center/revised-manuscripts), archive copy of 2025-06-16, read 2026-12-28). At first submission, collect every author's conflicts so the statement is accurate.
 - The manuscript carries a **disclosure / competing-interests statement**; "ICMJE disclosure forms are available with the full text" is the typical NEJM phrasing.
 - Disclose relationships even if the author judges them irrelevant — the editor decides relevance.
 
@@ -31,11 +32,12 @@ ICMJE authorship requires **all four**: (1) substantial contribution to design o
 
 - Contributors who do not meet all four go in **Acknowledgments** (with permission).
 - Disclose **medical writers** and their funding source.
+- Disclose at submission whether **AI-assisted technologies** were used; if so, describe the tools and what they produced in both the cover letter and the submitted work. AI cannot be an author.
 - State the **corresponding author's** attestation of data integrity and analysis.
 
 ## Role of the funding source
 
-- A **role-of-the-funding-source statement** is required: did the funder design the study, collect/analyze/interpret data, write the manuscript, or decide to submit?
+- State the **role of the funding source** (an ICMJE recommendation; NEJM lists study sponsorship with every research article): did the funder design the study, collect/analyze/interpret data, write the manuscript, or decide to submit?
 - For industry-sponsored trials, state who had access to the data and who vouches for completeness and fidelity to the protocol.
 
 ## Data-sharing statement (ICMJE)
@@ -53,7 +55,7 @@ ICMJE requires a **data-sharing statement for clinical trials**. Specify:
 - **De-identify** all data and images; remove PHI; obtain consent for any potentially identifying material (e.g., clinical photographs).
 - **Trial protocol publication** — NEJM publishes the protocol and SAP with trials; ensure they are submission-ready (see `nejm-study-design`).
 - Report **plagiarism/originality** status: the work is original and not under consideration elsewhere.
-- Note any **preprint** posting and prior presentation.
+- Tell NEJM about any **preprint** posting (nonprofit servers are accepted) and prior presentation.
 
 ## Statement placement map (draft each as a named block)
 
@@ -75,7 +77,7 @@ The before answers none of the four ICMJE questions — what, when, to whom, by 
 ```
 【IRB/ethics approval + consent】 stated? Helsinki/GCP cited? yes/no
 【Placement】 conduct/oversight/end-matter blocks all present after formatting? yes/no
-【ICMJE disclosures】 all authors' forms collected + statement drafted? yes/no
+【ICMJE disclosures】 all authors' conflicts collected + statement drafted? CONVEY forms (at revision)? yes/no
 【Authorship】 all 4 ICMJE criteria met by each author? contributors acknowledged? yes/no
 【Role of funding source】 statement present + data-access/vouching for trials? yes/no
 【Data-sharing statement】 what/when/to-whom/how specified (ICMJE)? yes/no

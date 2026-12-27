@@ -7,7 +7,7 @@ description: Use when you need to understand how Public Administration Review (P
 
 Knowing how PAR screens and decides lets you pre-empt the failure modes before submitting. PAR is the
 **ASPA flagship**, edited by a team (Editors-in-Chief plus associate/handling editors), and runs
-**double-blind** peer review with a strong expectation that every article bridges research and practice.
+**double-blind** peer review with a strong expectation that research articles bridge research and practice.
 
 ## When to trigger
 

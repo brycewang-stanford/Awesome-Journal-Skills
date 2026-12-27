@@ -10,7 +10,7 @@ artifact culture: a runnable tool and a shared benchmark are treated as normal, 
 carry weight. Reopen the current artifact call before packaging — the badge set and the archival
 requirement are cycle-specific. The latest posted call (ISSTA 2026, re-read 2026-11-24) is voluntary,
 for accepted research papers, does not alter acceptance, and awards **up to two** badges among
-Functional, Reusable and Available; the ISSTA 2027 AE call was not yet posted.
+Functional, Reusable and Available; the ISSTA 2027 AE call was not yet posted on 2026-12-27.
 
 ## The ACM badge targets
 

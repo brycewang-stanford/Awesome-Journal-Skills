@@ -25,7 +25,7 @@ M&SOM publishes **both** analytical/stochastic modeling (optimization, queueing,
 
 ## Match to a Department (this is fit)
 
-Map the question to one of the six departments — Manufacturing & Supply Chain Operations; Services, Platforms & Revenue Management; Environment, Health & Society; Operational Innovation; Analytics in OM; or the Practice Platform. A field-driven or practice-based study may target the Practice Platform; a thought-leadership perspective is an **OM Forum** piece (an identifying banner), not a standard research article. Your topic should clearly belong to one department, because the manuscript's fate hinges on that match.
+Map the question to one of the six departments — AI in Operations; Analytics in Operations; Environment, Health & Society; Manufacturing & Supply Chain Management; Operational Innovation; or Services, Platforms & Revenue Management. A field-driven or practice-based study goes to the department its problem belongs to: the Practice Platform publishes invited practitioner papers and takes no submissions. A thought-leadership perspective is an **OM Forum** piece (an identifying banner), which is also by invitation. Your topic should clearly belong to one department, because the manuscript's fate hinges on that match.
 
 ## Checklist
 

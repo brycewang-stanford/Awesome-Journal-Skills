@@ -1,6 +1,6 @@
 ---
 name: acr-institutional-standards
-description: Use when writing or verifying the institutional / accounting-standard / regulatory background for a 《会计研究》 (Accounting Research) manuscript — getting standard clauses, regulatory rules, and effective dates exactly right, since precise institutional detail is a defining bar of this journal. Use before measurement and identification.
+description: Use when writing or verifying the institutional / accounting-standard / regulatory background for a 《会计研究》 (Accounting Research) manuscript — getting standard clauses, regulatory rules, and effective dates exactly right, since this pack treats precise institutional detail as a first-order bar. Use before measurement and identification.
 ---
 
 # 制度与准则背景（acr-institutional-standards）
@@ -58,7 +58,7 @@ description: Use when writing or verifying the institutional / accounting-standa
 
 ## 本刊制度背景的审稿期待（决策表）
 
-《会计研究》由中国会计学会主办，是 CSSCI 唯一权威顶级会计学期刊，审稿人对准则条款与监管规则极其敏感，写错一处整篇可信度受损。下表对齐审稿期待与退稿模式（条款一律核官方原文）：
+《会计研究》由中国会计学会主办，是 CSSCI 来源期刊中惟一的会计类学术期刊，审稿人对准则条款与监管规则极其敏感，写错一处整篇可信度受损。下表对齐审稿期待与退稿模式（条款一律核官方原文）：
 
 | 审稿期待 | 达标线 | 常见退稿模式 |
 |----------|--------|--------------|

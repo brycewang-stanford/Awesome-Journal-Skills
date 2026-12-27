@@ -8,14 +8,14 @@
 rebuttal/revision 窗口用来跑实验而不是措辞，以及把录用转化为带 ACM badge、
 同时进入 ACM DL 与 IEEE Xplore 的正式出版记录。
 
-官方依据核验日期：**2026-07-08**，并于 **2026-11-24 重新核验（re-verified
-2026-11-24）**。已核验 MICRO 2026（第 59 届）主页、Call for Papers 与 submission
+官方依据核验日期：**2026-07-08**，并于 **2026-11-24 与 2026-12-27 重新核验（re-verified
+2026-12-27）**。已核验 MICRO 2026（第 59 届）主页、Call for Papers 与 submission
 guidelines（`microarch.org/micro59/`）、`micro2026.hotcrp.com` 投稿站点、首届
 Industry Track CFP、MICRO 2026 artifact evaluation / 组委会 / 注册页面、SIGMICRO
 Test of Time 与 Hall of Fame 页面，以及 ACM DL / IEEE Xplore / dblp 的会议记录。
 2026-07-08 时 `microarch.org` 直接抓取返回 403，官方页面经搜索引擎渲染读取；
-2026-11-24 已可直接读取。MICRO 2026 已经举行，MICRO 2027 尚未公布（`microarch.org`
-上没有 MICRO-60 页面、日期或 CFP）。完整证据链与所有仍标注 待核实 的条目见
+2026-11-24 起已可直接读取。MICRO 2026 已经举行，MICRO 2027 尚未公布（`microarch.org`
+上没有 MICRO-60 页面、日期或 CFP）。完整证据链与官方页面未说明的事项见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## 2026 周期当时的位置（以首次核验日期为准）
@@ -28,7 +28,7 @@ MICRO 2026 的录用通知于 **2026 年 7 月 7 日**发出——正好在本�
   雅典现场（10 月 31 日 – 11 月 4 日）。
 - **被拒论文**：按季度排布的四会替补格——HPCA 2027 截稿 **2026 年 7 月 24 日**
   （通知后仅 17 天）、ASPLOS 2027 第二轮 9 月 9 日、ISCA 2027 正文 11 月 17 日、
-  MICRO 2027 回到四月初档期（具体日期 待核实）。
+  若节奏不变，MICRO 2027 回到四月初档期（截至 2026-12-27 尚未公布）。
 - **新项目**：现在就该搭评测栈——在这个领域，模拟器、baseline 与 sweep 队列才是
   日程表，写作是便宜的部分。
 
@@ -39,9 +39,9 @@ MICRO 2026 的录用通知于 **2026 年 7 月 7 日**发出——正好在本�
 - **11 页正文 + 不限页参考文献 + 完全禁止附录。** 没有补充材料 PDF 这一层：内容
   要么进正文、要么进匿名 artifact 仓库、要么删掉。
 - **格式执法是双重的**：人工目检加自动检查，即使通过 HotCRP 格式检查仍可能因
-  格式违规被拒。全文最小 9pt、必须带页码、模板几何不可改动。
-- **每条参考文献必须列出全部作者**——条目里出现 "et al." 即格式违规，且该规则
-  延续到 camera-ready。
+  格式违规被拒。正文最小 9pt（参考文献 8pt）、必须带页码、模板几何不可改动。
+- **每条参考文献必须列出全部作者**——条目里出现 "et al." 即投稿格式违规；
+  camera-ready 也建议保留完整作者名单。
 - **两周合并的 rebuttal/revision 窗口**（2026 年为 6 月 3–17 日），长到足以补跑
   审稿人要求的实验；双盲义务贯穿全程，且行为规范条款明确覆盖 rebuttal 用语。
 - **录用后 artifact evaluation + ACM badges**（2025 模式：Available 徽章要求
@@ -69,7 +69,7 @@ MICRO 2026 的录用通知于 **2026 年 7 月 7 日**发出——正好在本�
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 十条官方来源（URL + 2026-07-08 核验日期）、已核验事实清单、事实分级规则与显式的 待核实 登记。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 官方来源（URL + 核验日期）、已核验事实清单、事实分级规则，以及官方页面未说明事项的清单。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 官方在线入口、书目权威库、兄弟会议日历，以及五道作者侧核验工序。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 五篇 DOI 级核验的 MICRO 论文（1991–2014，其中三篇有 Test of Time 背书）作为贡献形状样板，附已查明的归属陷阱。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 一篇虚构的 dead-block 回收论文摘要与引言，按四拍论证重建，before → after。 |
@@ -120,7 +120,7 @@ MICRO-Skills/
   `micro2026.hotcrp.com`；rebuttal/revision 6 月 3–17 日；通知 7 月 7 日；
   camera-ready 9 月 11 日。
 - 版面：正文 ≤ 11 页（参考文献除外）；**禁止附录**；参考文献不限页且须列全作者；
-  全文 ≥ 9pt；必须有页码；使用 MICRO 模板且不得压缩间距；目检 + 自动双重检查。
+  正文 ≥ 9pt（参考文献 8pt）；必须有页码；使用 MICRO 模板且不得压缩间距；目检 + 自动双重检查。
 - 评审：全程双盲；artifact 链接匿名化或删除；投稿阶段不得有致谢；行为规范覆盖
   rebuttal。
 - Industry Track（首届）：与主赛道同一截止；**单盲**（披露全部单位）；第一作者及
@@ -141,8 +141,8 @@ MICRO-Skills/
    （11 页规则、EDT 截止、六月窗口）。
 2. **推导/二手事实**——就地标注（1968 谱系是由第 59 届序号做的算术推断；审稿
    侧重描述是社区规范的综合，不是引用的评审表）。
-3. **待核实条目**——只以待解问题的形式出现，绝不当作事实（rebuttal 机制、参会
-   要求、camera-ready 页数的确切算法、AI 署名政策、MICRO 2027 日期）。
+3. **官方页面未说明的事项**——只写作"未说明"，绝不当作事实（rebuttal 机制、是否必须
+   现场报告、作者 AI 使用政策、Industry Track 评审表、MICRO 2027 日期）。
 
 若发现任何 skill 把第 2、3 类内容写成第 1 类，按 bug 处理：对照在线官方页面修
 正并更新 source map。
@@ -152,8 +152,8 @@ MICRO-Skills/
 - 本包所有数字都是 **2026 周期快照**。MICRO 每届重新决定版面、日期、track 与
   AE 安排——给下一周期建议前必须重开 `microarch.org/micro<NN>/`；注意 2026 年
   新设了 2025 年不存在的 Industry Track。
-- source map 中的 待核实 登记就是债务清单：rebuttal 机制细节、camera-ready 页数
-  算法、参会规则、Industry Track 评审表、AI 署名政策与 MICRO 2027 日期。
+- 换届时先查 source map 中"未说明"与"每届复查"两张清单：rebuttal 机制、参会规则、
+  Industry Track 评审表、AI 使用政策与 MICRO 2027 日期。
 - 会议领导层逐届轮换，本包任何内容都不应被当作常设编辑政策来引用。
 - 新样板论文只能通过
   [`resources/exemplars/library.md`](resources/exemplars/library.md) 末尾的核验

@@ -8,11 +8,11 @@ Bayesian methods 与 decision making under uncertainty 方向的年度顶级会�
 证据、组装单一 PDF 投稿、应对 OpenReview 评审与 author response，直至 PMLR
 camera-ready 与 poster/spotlight 报告。
 
-官方依据核验日期：**2026-12-27**，对应 **UAI 2027** 周期。已直接读取 `auai.org` 上的 Call
+官方依据核验日期：**2026-12-28**，对应 **UAI 2027** 周期。已直接读取 `auai.org` 上的 Call
 for Papers、submission instructions、important dates、conflicts of interest、code of
 conduct 与 LaTeX 模板，以及 UAI 2020–2026 各届 PMLR proceedings。2027 年的 reviewer/AC
 instructions、camera-ready instructions 与注册页面尚未发布，相关内容沿用 UAI 2026 页面并
-明确标注；完整来源链与所有"待核实"条目见
+明确标注；完整来源链与 2027 年尚未公布的条目见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## UAI 与相邻会议的关键差异
@@ -22,7 +22,7 @@ instructions、camera-ready instructions 与注册页面尚未发布，相关内
 
 - **一个 PDF 承载全部评审内容。** 正文（main part）不超过 8 页，references 与
   appendices 不限页数、但必须放在**同一个 PDF** 内（≤ 20 MB）。没有单独的补充材料
-  截止日；证明永远在评审记录之内。
+  截止日；证明随论文一起提交，但 reviewers 主要依据正文评判，正文里要有证明或证明思路。
 - **ZIP 是"可选阅读"。** 可附带一个补充压缩包（≤ 50 MB，代码/数据），但规则明确
   写着 reviewers 没有义务查看——任何影响录用判断的证据都不能只放在 ZIP 里。
 - **四条公开评审标准。** technical correctness、novelty、claims 是否有说服力的
@@ -58,7 +58,7 @@ instructions、camera-ready instructions 与注册页面尚未发布，相关内
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 16 条来源记录（URL + 访问日期）、已核验的 2027 周期事实、明确的"待核实"清单。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 16 条来源记录（URL + 访问日期）、已核验的 2027 周期事实、2027 年尚未公布条目的清单。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 官方在线入口，以及上传前应执行的五轮作者侧核验。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 5 篇经元数据核验的真实 UAI 论文（PMLR v161/v216/v244），覆盖五个 topic × method 车道，附自检问题与防误归属指南。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 一个虚构因果发现论文的摘要与引言，按四条评审标准逐步重写（before → after）。 |
@@ -138,7 +138,7 @@ UAI-Skills/
 1. **已核验的周期事实**——带日期/上限，且能在 source map 中追溯到编号来源
    （如正文 8 页上限、2027 年 2 月 26 日截稿）。
 2. **转述事实**——只见于二手来源并明确标注（目前没有）。
-3. **核验时无法确认的条目**——明确标注 **待核实**，以"待解决问题"而非事实的口吻
+3. **官网尚未公布的条目**——在 source map 中列为每届复查，以"待解决问题"而非事实的口吻
    表述（如 2027 年 camera-ready 页数额度）。
 
 若发现任何 skill 把第 2、3 类内容写成了第 1 类的口吻，请视为 bug，对照官方页面
@@ -148,9 +148,9 @@ UAI-Skills/
 
 - 上述日期与上限均为 **2027 周期快照**；给出任何与截止日期相关的建议前，必须
   重新打开当年 `auai.org/uai<年份>/` 官方页面。
-- 仍未核实的条目在 source map 中标注 **待核实**——主要是 2027 届组委会（目前只公布了 Program
-  Chairs Tom Claassen 与 Jiji Zhang）、审稿人须知、camera-ready 页数额度与注册费。确认之前
-  不得把待核实条目当作事实陈述。
+- 截至 2026-12-28 官网尚未公布的条目列在 source map 中——主要是 2027 届组委会（目前只公布了 Program
+  Chairs Tom Claassen 与 Jiji Zhang）、审稿人须知、camera-ready 页数额度与注册费。公布之前
+  不得把这些条目当作事实陈述。
 - UAI 的主席每届轮换、政策逐年重设；不要把期刊包里"常任主编"式的连续性假设带到
   这里。
 - 新增范文请遵循 [`resources/exemplars/library.md`](resources/exemplars/library.md)

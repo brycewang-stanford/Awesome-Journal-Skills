@@ -8,17 +8,17 @@ description: Use when planning a CoRL submission cycle end to end — the late-M
 CoRL runs one cycle per year on a spring-submit / autumn-decide / November-meet
 rhythm. This skill turns the CoRL 2026 calendar (re-verified 2026-11-24 against the
 corl.org Instruction for Authors key-dates table) into a working plan for each phase.
-As of 2026-11-24 the 2026 cycle is complete and CoRL 2027 has not been announced.
+As of 2026-12-28 the 2026 cycle is complete and CoRL 2027 has not been announced.
 
 ## The 2026 cycle as a reference timeline
 
-| Milestone | CoRL 2026 date (AoE) | Status on 2026-11-24 |
+| Milestone | CoRL 2026 date (AoE) | Status on 2026-12-28 |
 |---|---|---|
 | OpenReview submission opens | May 8, 2026 | passed |
 | Abstract registration (authors frozen) | May 25, 2026 | passed |
 | Paper deadline | May 28, 2026 (a Thursday) | passed |
 | Supplementary deadline | June 4, 2026 | passed |
-| Initial reviews due (reviewers) | July 28, 2026 | passed |
+| Initial reviews due (reviewers) | July 28, 2026 in the key-dates table; July 13, 2026 ("firm") in the reviewer instructions | passed |
 | Reviews released / early rejections | August 4, 2026 | passed |
 | One-page PDF rebuttal due | August 11, 2026, 11:59 PM AoE | passed |
 | Reviewer–AC discussion window | August 12–19, 2026 | passed |
@@ -55,9 +55,9 @@ timeline at the corl.org year-site; nothing here transfers automatically.
 
 ### Rebuttal through decision (mid-August – early September; notification September 4 in 2026)
 
-- Submit the one-page PDF by August 11, 11:59 PM AoE; then remain reachable — the
-  reviewer–AC discussion (Aug 12–19) can surface follow-ups, and reviewers are
-  asked to update scores when a rebuttal warrants it.
+- Submit the one-page PDF by August 11, 11:59 PM AoE; it is the
+  authors' only input — the discussion (Aug 12–19) is between reviewers and the AC, and
+  reviewers are asked to update scores when a rebuttal warrants it.
 - Decisions are finalized in SAC–AC meetings and a final SACs–PCs meeting; there is
   no author-visible activity in that stage, so use September for the camera-ready
   or resubmission branch prep.
@@ -97,7 +97,7 @@ fallback:
 ## Planning a CoRL 2027 submission from scratch
 
 Working backward from a late-May deadline (the 2026 pattern; CoRL 2027 dates, venue
-and call not announced as of 2026-11-24):
+and call not announced as of 2026-12-28):
 
 1. **T minus 9–12 months** — lock the task suite and data-collection plan; hardware
    time and teleop data are the long poles in robot-learning projects.
@@ -123,4 +123,4 @@ and call not announced as of 2026-11-24):
   real-robot table in the final month.
 
 Reconfirm every date at https://www.corl.org/ (2026 cycle) or the 2027 year-site
-before acting; this file records the 2026-11-24 state of knowledge.
+before acting; this file records the 2026-12-28 state of knowledge.

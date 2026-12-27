@@ -16,7 +16,7 @@ description: Use when designing the main-text exhibits of a Journal of Monetary 
 
 JME enforces a hard rule: **accepted papers must not exceed 40 pages of text, references, and footnotes, and must include no more than 10 tables and figures combined.** Online supplementary appendices are **exempt** from this limit. This is a defining JME discipline — you cannot keep adding robustness exhibits to the body. Plan the **≤10** main exhibits as the load-bearing story (the headline IRF, the key FEVD or moment-fit table, one or two robustness panels) and route everything else to the **online supplement on ScienceDirect**.
 
-Formatting conventions: tables and figures are **numbered consecutively with Arabic numerals**, with self-contained notes. The reference list sits **after appendices but before tables and figures**. Submissions carry **line numbers** and use **footnotes (superscript Arabic numerals), not endnotes**.
+Formatting conventions: tables and figures are **numbered consecutively with Arabic numerals**, with self-contained notes. Place figures and tables **in the text near their first mention**, not at the back; JME **does not publish appendices** ([For Authors](https://sites.google.com/view/journal-of-monetary-economics/for-authors), read 2026-12-27). The older JME style checklist also asks for **line numbers** and **footnotes (superscript Arabic numerals), not endnotes**.
 
 ## Exhibit design (monetary-macro)
 
@@ -43,14 +43,14 @@ See a full fitted-result → exhibit chain in the [JF execution walkthrough](../
 - [ ] Every IRF has bands and a labeled shock unit
 - [ ] Tables/figures numbered with Arabic numerals; notes self-contained
 - [ ] Robustness and derivations moved to the **online supplement** (exempt from the cap)
-- [ ] Reference list placed after appendices, before tables/figures; line numbers on
+- [ ] Figures and tables placed near first mention, not at the back; line numbers on
 
 ## Anti-patterns
 
 - A body with 14 figures, betting reviewers will not count toward the 10-exhibit cap
 - IRFs without confidence bands or with inconsistent shock units across figures
 - A dense moment table that hides which moments were targeted
-- Endnotes instead of footnotes; abbreviated journal titles leaking into figure notes
+- Endnotes instead of footnotes
 
 
 ## Exhibit pass for Journal of Monetary Economics

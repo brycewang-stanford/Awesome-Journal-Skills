@@ -35,8 +35,8 @@ A strong Developmental Psychology paper usually clears all four:
 - **Brief report** — a focused, single-question contribution; the shortest tier.
 - **Larger research report** — a standard full empirical paper.
 - **Multi-study / comprehensive longitudinal report** — the longest tier; for multiple studies or
-  trajectory work. *(检索于 2026-06；以官网为准: tiers run roughly from ~4,500 words for a brief report up
-  to ~10,500 for a larger report and ~15,000 for a multi-study/longitudinal report, length counting cover
+  trajectory work. *(Re-verified 2026-11-24: maximum 4,500 words for a brief report,
+  10,500 for a larger report and 15,000 for a multi-study/longitudinal report, length counting cover
   page, abstract, text, references, tables, and figures.)*
 
 ## Fit scoring — worked example (illustrative)

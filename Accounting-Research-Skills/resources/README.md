@@ -12,7 +12,7 @@
 | [`exemplars/library.md`](exemplars/library.md) | 经联网核实的《会计研究》范文库，按方法 × 主题组织，并附同类期刊防误植清单。仅用于研究设计定位；引用数字前请读原文。 |
 | [审稿人异议清单](shared/empirical-methods/reviewer-objection-checklist.md) | 顶刊审稿人按识别策略（DID/IV/RDD/DML/匹配/机制）真实提出的攻击点及预防答法。起表前自检设计。 |
 | [报告规范](shared/empirical-methods/reporting-standards.md) | 现代推断与报告的底线：聚类标准误、弱工具诊断、多重检验校正、DID/RDD 报告、可复现。 |
-| [`official-source-map.md`](official-source-map.md) | 该刊的官方事实（费用、字数、盲审、数据政策、参考文献体例），区分 [官]/[经验值]。 |
+| [`official-source-map.md`](official-source-map.md) | 该刊的官方事实（费用、字数、盲审、数据政策、参考文献体例），逐条附来源与核实状态。 |
 
 ## 用法
 

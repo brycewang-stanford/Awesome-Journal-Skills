@@ -121,18 +121,18 @@ msom-rebuttal
 - [`skills/msom-submission/templates/manuscript_template.md`](skills/msom-submission/templates/manuscript_template.md) —— M&SOM 稿件骨架
 - [`skills/msom-submission/templates/checklist.md`](skills/msom-submission/templates/checklist.md) —— 投稿前自查清单
 - [`resources/external_tools.md`](resources/external_tools.md) —— 运营建模/求解器工具（Gurobi / CPLEX / MOSEK / AMPL / Pyomo / JuMP）、仿真（AnyLogic / SimPy），以及实证运营管理（Stata / R / Python 因果推断）
-- [`resources/official-source-map.md`](resources/official-source-map.md) —— 每条事实背后的官方 INFORMS/M&SOM 链接（访问于 2026-06-20）
+- [`resources/official-source-map.md`](resources/official-source-map.md) —— 每条事实背后的官方 INFORMS/M&SOM 链接（最近复核 2026-12-28）
 
 ---
 
 ## M&SOM 的独特规范
 
 - **运营核心性门槛** —— 运营决策/问题必须是首要贡献；否则即便分析/营销/金融功底再强也会被桌拒。
-- **作者自选六大 Department** —— Manufacturing & Supply Chain Operations；Services, Platforms & Revenue Management；Environment, Health & Society；Operational Innovation；Analytics in OM；以及 **Practice Platform**。须提名两位优先 Department Editor（其中 Manufacturing-and-Supply-Chain 有第一/第二选择规则）。
-- **实践与观点通道** —— 专设 Practice Platform，外加 **OM Forum** 署名栏目，把田野驱动与思想引领类运营研究制度化。
+- **作者自选六大 Department** —— AI in Operations；Analytics in Operations；Environment, Health & Society；Manufacturing & Supply Chain Management；Operational Innovation；Services, Platforms & Revenue Management。须提名两位优先 Department Editor（其中 Manufacturing-and-Supply-Chain 有第一/第二选择规则）。
+- **实践与观点通道** —— Practice Platform 与 **OM Forum** 栏目把田野驱动与思想引领类运营研究制度化；两者均为**约稿**，自投的田野研究应投六个 Department 之一。
 - **32 页排版硬上限**（含一切），另加独立的 **16 页** 在线补充 —— 比叙述式词数限制的期刊更严、更机械。
-- **强制结构化摘要**（Problem definition / Methodology-results / Managerial implications），≤ 300 词、无术语堆砌。
-- **学会与会议耦合** —— 由 MSOM Society 主办、与 MSOM Conference 紧密绑定，并有 **OM Grand Challenges（2026）** 从会议直通期刊专刊的快速通道。
+- **强制结构化摘要**（Problem definition; Methodology/results; Managerial implications），≤ 300 词、无术语堆砌。
+- **学会与会议耦合** —— 由 MSOM Society 主办、与 MSOM Conference 紧密绑定，并有 **OM Grand Challenges** 从会议到期刊专刊的通道（2026 年一轮的会议已结束，请查看是否有新征稿）。
 
 ---
 
@@ -142,8 +142,8 @@ msom-rebuttal
 |--------------------|----------------------------------------|-----------------------------|--------------------------------|------------------------------|
 | 核心贡献           | 运营决策必须是**核心**                 | 广义运筹/管理               | 方法/模型本身可作为贡献        | 运营管理，范围广             |
 | 方法               | 解析**与**实证运营管理                 | 多元，含运营 Department     | 运筹方法学                     | 解析与实证运营管理           |
-| 出版方/学会        | INFORMS / MSOM Society                  | INFORMS                     | INFORMS                        | POMS / Wiley                 |
-| 常规投稿费         | M&SOM 作者指南未列出；以 ScholarOne 付款页为准 | $79（2025 年 8 月起）       | INFORMS                        | 按期刊变化                   |
+| 出版方/学会        | INFORMS / MSOM Society                  | INFORMS                     | INFORMS                        | POMS / SAGE                  |
+| 常规投稿费         | M&SOM 作者指南未列出；以 ScholarOne 付款页为准 | $79（2025 年 8 月起）       | 未列出                         | 作者须知未载明               |
 
 如果运营决策不是论文的中心，M&SOM 就不是合适的投稿期刊。
 

@@ -29,7 +29,7 @@
 | 交付物 | 模型 + 算法/方法 + 有标定的计算或真数据检验 | 纯回归与纯定理都不对口 |
 | 主线 | 优化 / 预测 / 金融工程三线并行 | 建议必须分线给；检验门槛各不同 |
 | 篇幅 | 论文不超过 12 页（官方口径，未说明计入范围） | 图表密度是设计约束，不是事后压缩 |
-| 体例 | 规定章节顺序、中图分类号、公式编译器；官网未规定摘要字数 | 形式审查先于内容审查 |
+| 体例 | 规定章节顺序、中图分类号、公式编译器；官网未规定摘要字数 | 不按官方《规范指导意见》修改可能延迟发表 |
 | 文献 | 顺序编码制，不引未公开发表的资料，作者超三人列前三位 | 引用顺序必须跟随论证顺序 |
 | 通道 | 仅官网 www.zgglkx.com；编辑部反复警示代投 | 不接受邮箱或第三方投稿 |
 | 费用/周期 | 官网不列金额；"未获通知可自行处理"的期限两页不一致（6 个月 / 4 个月） | 投前复核公告，勿信第三方数字 |
@@ -120,7 +120,7 @@ cjms-rebuttal（外审回复）
 ### 资源层
 
 - [`resources/external_tools.md`](resources/external_tools.md) —— 分主线工具箱（求解器与标准测试集、分解-预测-集成软件栈、金融数据库、顺序编码文献工具）
-- [`resources/official-source-map.md`](resources/official-source-map.md) —— 全部已核实事实的官方来源（核验 2026-12-27），费用金额、匿名模式等的「待核实」诚实台账
+- [`resources/official-source-map.md`](resources/official-source-map.md) —— 全部已核实事实的官方来源（核验 2026-12-27），并列出官方未写明的事项（费用金额、匿名模式等）与仍待核实项
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) —— 经官网 URL 核实的代表作清单（主题×形态），含姊妹刊辨析
 - [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) —— 改写前 → 改写后的本刊式引言示范（虚构班轮联盟舱位互换论文）
 - [`resources/code/`](resources/code/) —— 随包提供的 Stata + Python 因果推断骨架（服务实证支线）

@@ -1,15 +1,15 @@
 ---
 name: ajs-data-and-transparency
-description: Use when handling data documentation, sharing, and confidentiality for an American Journal of Sociology (AJS) manuscript. AJS does NOT advertise a mandatory editor-verified replication package like APSR/AJPS; document thoroughly, share what you ethically can, and verify the current policy. Prepares documentation; it does not over-state requirements.
+description: Use when handling data documentation, sharing, and confidentiality for an American Journal of Sociology (AJS) manuscript. AJS expects analytic code from numerical papers (AJS Dataverse) but does NOT advertise a mandatory editor-verified replication package like APSR/AJPS; document thoroughly, share what you ethically can, and verify the current policy. Prepares documentation; it does not over-state requirements.
 ---
 
 # Data & Transparency (ajs-data-and-transparency)
 
 AJS's public author guidance is **less prescriptive** on mandatory replication than APSR or AJPS:
 there is **no advertised editor-verified reproducibility deposit** comparable to a Dataverse
-verification step. Do **not** assert a requirement that AJS does not state. The right posture is:
-document thoroughly, share what you ethically can, protect informants, and **confirm the current
-supplementary-materials / data-availability policy on the live AJS pages** before submission.
+verification step. It does **expect analytic code** from papers with numerical data analysis (see below).
+Do **not** assert a requirement that AJS does not state. The right posture is: document thoroughly, share
+what you ethically can, protect informants, and re-check the live AJS pages before submission.
 
 ## When to trigger
 
@@ -18,11 +18,17 @@ supplementary-materials / data-availability policy on the live AJS pages** befor
 - Documenting comparative-historical or ethnographic evidence so claims are checkable
 - A reader asked how others could verify or build on the analysis
 
-## What AJS does / does not require (verify current wording)
+## What AJS does / does not require (checked 2026-12-28)
 
-- **No advertised mandatory, editor-verified replication package.** Treat reproducibility as **good
-  practice you choose**, not a stated gate; live-check current data-availability or supplementary
-  policy before submission.
+- **Analytic code is expected** from papers with numerical data analysis, "upon acceptance or at the request
+  of reviewers", with a statement on whether the data can be shared in whole or in part. In-depth interview
+  and observational data are exempt ([Instructions for Authors](https://www.journals.uchicago.edu/journals/ajs/instruct)).
+- **Where and when:** AJS expects code in its associated Dataverse even if the data cannot be shared, though this
+  is "not now a requirement". If you will not share code, say so and explain why **at first submission**; if you
+  can share data, say that at first submission too
+  ([Further Guides](https://www.journals.uchicago.edu/journals/ajs/further-guides-for-submission)).
+- **No advertised mandatory, editor-verified replication package.** Do not describe the code expectation as
+  a verification gate.
 - **Originality / overlap:** if the paper overlaps your prior published or under-review work, prepare
   a brief **originality statement** saying what is new here.
 - **Ethics:** **concurrent submission to more than one journal violates the Press's ethical
@@ -56,7 +62,7 @@ AJS is method-pluralist, so "transparency" means a checkable evidentiary trail p
 
 ## Calibration (where AJS sits, hedged)
 
-AJS's craftsmanship culture means referees value a documentation trail that lets a skeptical reader follow the inference — even though AJS does not advertise an editor-verified replication gate the way some political-science journals do. Unlike a parsimony-first sibling that may lean on one mandatory deposit, at AJS the depth and checkability of the tradition-appropriate trail carry the day; treat thorough documentation as a craft choice, and confirm the live data-availability policy before submission.
+AJS's craftsmanship culture means referees value a documentation trail that lets a skeptical reader follow the inference — even though AJS does not advertise an editor-verified replication gate the way some political-science journals do. Unlike a parsimony-first sibling that may lean on one mandatory deposit, at AJS the depth and checkability of the tradition-appropriate trail carry the day; share analytic code as AJS expects, and treat documentation beyond that as a craft choice.
 
 Illustrative: a welfare-state study draws on three archives plus a restricted panel that cannot be redistributed. Applying the table, the author posts the script and codebook, adds a source appendix with exact archive locators (an illustrative ~140 primary sources), and supplies a synthetic panel plus data-access steps — documentation chosen to make the inference checkable, not overstated as an AJS-verified deposit.
 

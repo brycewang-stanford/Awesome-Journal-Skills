@@ -8,7 +8,7 @@ description: Use when running the final pre-submission preflight for an Academy 
 ## When to trigger
 
 - "We're submitting this week" — the last check before hitting submit
-- Unsure what ScholarOne requires (anonymized manuscript, title page, cover materials)
+- Unsure what ScholarOne requires (anonymized manuscript, author fields, cover letter)
 - Need to confirm double-blind anonymization is complete
 - Verifying the manuscript matches current AMJ/AOM formatting requirements
 
@@ -22,8 +22,8 @@ description: Use when running the final pre-submission preflight for an Academy 
 - **Keywords:** **three** keywords, selected from the ScholarOne drop-down list at submission (not a manuscript section).
 - **Submission portal:** ScholarOne Manuscripts at **mc.manuscriptcentral.com/AMJ**.
 - **Review:** blind review; the editor screens first (desk reject or desk edit), then assigns an action editor and **three reviewers**; AMJ strives to give developmental feedback within **60 days**. Authors who submit are expected to reciprocate by reviewing for AMJ when asked.
-- **Style:** APA conventions per the AMJ Style Guide for Authors (citations, reference list, headings, tables).
-- **Integrity:** no simultaneous submission; prior drafts posted online must be **taken down before submission and stay down during review** (AOM open-access page). iThenticate screening was stated on earlier versions of the AOM pages but is not on the current AMJ page — treat as likely, not confirmed.
+- **Style:** the AOM Style Guide for Authors sets its own author–date format for citations, references, headings and tables; it is not APA ("Shrivastava, P. 1995. ... *Academy of Management Review*, 20: 936–960.").
+- **Integrity:** no simultaneous submission; prior drafts posted online must be **taken down before submission and stay down during review** (AOM open-access page). AOM checks **every** manuscript submission for plagiarism with CrossRef iThenticate (AOM author resources, 2026-12-28).
 - **Fees:** AOM charges **no submission fee** and **no author-paid APC**. AMJ is subscription-published, and AOM **does not support Gold (author-funded) open access**; the only open-access route is **Green OA (self-archiving)**, where authors may post the accepted (pre-copyedited) manuscript and the Version of Record may be made open only after a **12-month embargo**, at no fee (verified on the AOM open-access page 2026-06-23). Re-verify on the AOM/AMJ open-access page before submission, as policy may change.
 - **AI disclosure:** any use of AI tools must be disclosed in the **cover letter** and the **acknowledgements**, with confirmation that you have read the AOM AI policy; AI cannot be listed as an author.
 
@@ -41,7 +41,7 @@ description: Use when running the final pre-submission preflight for an Academy 
 
 - [ ] No author-identifying title page in the review files (title page is added only for the accepted version)
 - [ ] Title + abstract ≤ 200 words on page 2; **three** keywords selected in ScholarOne
-- [ ] AOM/APA-style citations and reference list, alphabetized and complete
+- [ ] AOM-style citations and reference list, alphabetized and complete
 - [ ] Headings follow the AOM hierarchy; **double-spaced, Times New Roman 12-pt, 1-inch margins, no page numbers or running heads**
 - [ ] Tables and figures placed/numbered as the portal requires; each self-contained
 - [ ] Whole manuscript **≤ ~40 double-spaced pages**, inclusive of all content (text, references, tables, figures, appendices)
@@ -57,7 +57,7 @@ description: Use when running the final pre-submission preflight for an Academy 
 ### Declarations & ethics
 
 - [ ] Human-subjects/IRB approval stated where applicable (separate from anonymized text)
-- [ ] Data-availability/transparency statement as required by current policy
+- [ ] Data-availability/transparency statement if current policy asks for one (the AMJ submission page states no mandate, 2026-11-23)
 - [ ] No concurrent submission; prior conference/working-paper versions disclosed in the cover letter
 - [ ] **AI use disclosed** in the cover letter and acknowledgements per the AOM AI policy (AI is never an author)
 - [ ] Conflicts of interest and funding disclosed in the cover letter / submission questions
@@ -72,9 +72,9 @@ description: Use when running the final pre-submission preflight for an Academy 
 ## ScholarOne operation notes
 
 - AMJ submits through ScholarOne Manuscripts at **mc.manuscriptcentral.com/AMJ**; create/keep your author account and ORCID current.
-- Select the correct article type and the most fitting division/keywords so the manuscript routes to an appropriate action editor.
+- Select the correct manuscript type and the three best-fitting keywords from the drop-down list; the editor assigns the action editor.
 - You may be asked to suggest qualified, non-conflicted reviewers — propose people in the focal conversation without recent co-authorship.
-- Upload anonymized files and the title page in the slots the system designates; preview the built PDF before final submission.
+- Upload only anonymized files (no title page) and enter author details in the author fields; preview the built PDF before final submission.
 
 ## Automated preflight (run this first)
 
@@ -112,16 +112,16 @@ it lists as *not checked* still needs the manual items below.
 ```
 【Anonymization】pass / fix: [...]
 【Format vs. AOM guide】pass / fix: [...]
-【Files ready】manuscript / title page / cover letter / supplements: yes/no
+【Files ready】anonymized manuscript (no title page) / cover letter / supplements: yes/no
 【Declarations】IRB / data availability / disclosures: complete? [...]
 【References】citations↔list reconciled; canonical theory cited: yes/no
-【Article type & division】selected ...
+【Manuscript type & three keywords】selected ...
 【Next step】await decision → amj-review-process; on R&R → amj-rebuttal
 ```
 
 ## Resources
 
-- [`templates/manuscript_template.md`](templates/manuscript_template.md) — full AMJ manuscript skeleton (title page, abstract ≤200 words, three keywords, theory & hypotheses, methods, results, discussion, references) with verified AOM format specs
+- [`templates/manuscript_template.md`](templates/manuscript_template.md) — full AMJ manuscript skeleton (title page for the accepted version only, abstract ≤200 words, theory & hypotheses, methods, results, discussion, references) with verified AOM format specs
 - The full pre-submission self-check (anonymization / format / files / declarations / references / portal) is inline above in this skill
 - [`../../resources/external_tools.md`](../../resources/external_tools.md) — management-research data sources and analysis software (Mplus / R lavaan / HLM / Stata / SPSS PROCESS)
 - [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — official AOM/AMJ URLs behind every verified fact in this pack (re-verified 2026-11-23)

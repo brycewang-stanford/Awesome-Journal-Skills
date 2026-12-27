@@ -5,8 +5,8 @@ description: Use when strengthening ACM IMC reproducibility and availability evi
 
 # IMC Reproducibility
 
-Use this before submission and again before camera-ready. IMC treats availability and
-reproducibility as scored dimensions, not courtesies: the submission carries an
+Use this before submission and again before camera-ready. The IMC 2027 call says assessment
+pays particular attention to willingness to share data and make work reproducible: the submission carries an
 **artifact-availability declaration**, accepted papers are shepherded to deliver it, and IMC runs a
 dedicated **Replicability Track**. The goal is that a competent reader could rebuild your analysis
 from the released data — and re-run your *method* to gather comparable new data — and reach your

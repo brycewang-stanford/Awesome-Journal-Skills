@@ -9,7 +9,7 @@ description: Use when running and reporting the empirical core of a Journal of t
 
 - Data are collected (or the artifact built) and it is time to estimate, evaluate, and report
 - A reviewer probes measurement validity, identification, artifact utility, or replicability
-- You must prepare the **correlation/covariance matrix plus descriptives** JAIS requires for quantitative studies
+- You must prepare the **correlation/covariance matrix plus descriptives** JAIS requires for variance-based quantitative studies
 - Effects are reported as stars with no magnitude or theoretical meaning
 
 ## Analyze in the currency of your tradition
@@ -49,7 +49,7 @@ JAIS is theory-forward, so analysis that floats free of the theoretical argument
 
 ## Prepare the JAIS data materials
 
-JAIS policy requires authors to make datasets **"available on request for checking by senior editors or reviewers after care has been taken to anonymize the data,"** and for quantitative studies to provide **"the co-variance or correlation matrix plus descriptives."** If you reuse a dataset, you must justify it for an alternative theoretical purpose or a new methodological approach. Assemble these now and keep them anonymized for double-blind review.
+JAIS policy requires authors to make datasets **"available on request for checking by senior editors or reviewers after care has been taken to anonymize the data,"** and for quantitative papers using variance-based methods to provide **"the co-variance or correlation matrix plus descriptives."** If you reuse a dataset, you must justify it for an alternative theoretical purpose or a new methodological approach. Assemble these now and keep them anonymized for double-blind review.
 
 ## Execution bridge (StatsPAI / Stata MCP)
 

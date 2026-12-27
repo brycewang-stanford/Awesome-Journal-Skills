@@ -76,7 +76,7 @@ State honestly which results are turnkey and which need the full (slow) corpus r
 - The ROSE-Festival artifact deadline is *after* acceptance and shared with SCAM and VISSOFT;
   Journal-First papers are typically excluded — confirm eligibility on the current call.
 - Badge names, the exact set offered, and whether evaluation is single- or double-anonymous vary by
-  cycle — confirm on the current artifact/ROSE call.
+  cycle (2027: single-anonymous, via EasyChair) — confirm on the current artifact/ROSE call.
 
 ## Output format
 

@@ -82,12 +82,11 @@ For each, ask the self-check question before claiming your piece is "Art Bulleti
 
 ### Feminist historiography revisited through the archive (gender & method)
 
-- **Hannah Wirta Kinney / et al. — "Why Do We Think There Have Been No Great Women Artists? Revisiting
-  Linda Nochlin and the Archive," *The Art Bulletin* 2022, 104(4).**
+- **Paris A. Spies-Gans, "Why Do We Think There Have Been No Great Women Artists? Revisiting
+  Linda Nochlin and the Archive," *The Art Bulletin* 2022, 104(4):70–94.**
   Verified as Art Bulletin: DOI `10.1080/00043079.2022.2070397`
-  (tandfonline.com/doi/abs/10.1080/00043079.2022.2070397). *(Authorship line shown partially in search
-  results; confirm the full byline on the article page before citing — the venue, year, and volume are
-  verified.)*
+  (tandfonline.com/doi/abs/10.1080/00043079.2022.2070397). *(Byline, issue, and pages checked against the
+  Crossref record, 2026-12-28.)*
   - **Why it is an exemplar:** returns to a foundational feminist question and re-grounds it in archival
     evidence — historiography plus sources, the interlock
     [`artbull-argument-development`](../../skills/artbull-argument-development/SKILL.md) and
@@ -97,10 +96,11 @@ For each, ask the self-check question before claiming your piece is "Art Bulleti
 
 ### Global / cross-regional reframing of the discipline (premodern global art history)
 
-- **"Premodern Globalism in Art History: A Conversation," *The Art Bulletin* 2022, 104(4).**
+- **Beate Fricke & Finbarr Barry Flood, "Premodern Globalism in Art History: A Conversation," *The Art
+  Bulletin* 2022, 104(4):6–19.**
   Verified as Art Bulletin: DOI `10.1080/00043079.2022.2070394`
-  (tandfonline.com/doi/full/10.1080/00043079.2022.2070394). *(A multi-author conversation feature;
-  confirm the participant list on the article page — venue, year, and volume are verified.)*
+  (tandfonline.com/doi/full/10.1080/00043079.2022.2070394). *(A conversation feature;
+  byline, issue, and pages checked against the Crossref record, 2026-12-28.)*
   - **Why it is an exemplar:** stages the field's reckoning with non-Western and cross-regional framing
     at the discipline's flagship — the
     [`artbull-topic-selection`](../../skills/artbull-topic-selection/SKILL.md) imperative to "make the
@@ -118,8 +118,8 @@ For each, ask the self-check question before claiming your piece is "Art Bulleti
 | Early Netherlandish painting | Carleton, "Perspective of the Arnolfini Portrait" | 1982, 64(1) | Technical / geometric analysis |
 | Early modern, material turn | Hamann, "The Mirrors of *Las Meninas*" | 2010, 92(1–2) | Material / reflexive re-reading |
 | Islamic art (field critique) | Blair & Bloom, "The Mirage of Islamic Art" | 2003, 85(1) | Historiographic critique |
-| Gender & feminist method | "…No Great Women Artists? Revisiting Nochlin and the Archive" | 2022, 104(4) | Feminist historiography + archive |
-| Premodern global art history | "Premodern Globalism in Art History: A Conversation" | 2022, 104(4) | Cross-regional methodological feature |
+| Gender & feminist method | Spies-Gans, "…No Great Women Artists? Revisiting Nochlin and the Archive" | 2022, 104(4) | Feminist historiography + archive |
+| Premodern global art history | Fricke & Flood, "Premodern Globalism in Art History: A Conversation" | 2022, 104(4) | Cross-regional methodological feature |
 
 ---
 

@@ -47,14 +47,14 @@ A strong JOP paper usually clears all four:
 
 - **Research Article** — full study, broad claim, **≤ 35 pages** (incl. notes, refs, exhibits).
 - **Short Article** — one crisp contribution (a decisive test, a measurement advance, a focused
-  reappraisal), **≤ 14 pages**. Faster to read and review; do not inflate it into a Research Article.
+  reappraisal), **≤ 14 pages**. Do not inflate it into a Research Article.
 
 ## Anti-patterns
 
 - "Never studied in country X" as the whole contribution (incremental, specialist-only)
 - A clever method demo with no substantive political-science payoff
 - A sprawling question that cannot land within 35 pages even with a full appendix
-- Choosing Research-Article length out of habit when a Short Article would hit harder and review faster
+- Choosing Research-Article length out of habit when a Short Article would hit harder
 
 ## Fit verdicts and the desk-screen signal
 
@@ -66,7 +66,7 @@ how an editor across subfields would react, then decide whether to reframe befor
 | New mechanism that travels across cases | General-interest, novel | Strong fit |
 | First estimate of a known effect in a new country | Incremental, specialist | Reframe around what is general |
 | Method demonstration, no political payoff | Methods-outlet material | Off-fit for a general venue |
-| Decisive test that settles a live debate | Sharp, reviewable fast | Strong Short Article fit |
+| Decisive test that settles a live debate | Sharp, focused | Strong Short Article fit |
 
 ## Worked micro-example (illustrative)
 

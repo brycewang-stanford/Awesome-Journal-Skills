@@ -1,7 +1,7 @@
 # Critical Inquiry Official Source Map
 
 Primary sources behind the *Critical Inquiry* (CI) facts injected into this skill pack.
-Overview, submissions, and editorial-staff pages **re-verified 2026-12-27**. Live-check volatile journal
+Overview, submissions, and editorial-staff pages **re-verified 2026-12-28**. Live-check volatile journal
 details before submission because editorial rosters, open-access terms, and publisher instructions can
 change.
 
@@ -117,7 +117,8 @@ or appears only on the journal's own site. The other publisher pages were not re
   journal publishes them in a current public source.
 - **Blind review:** the submissions page says manuscripts are peer-reviewed and reviewed by the
   editors-in-chief with the editorial team; it does not say whether review is single- or double-blind
-  and gives no anonymization instructions. Ask the editorial office if it matters. 待核实.
+  and gives no anonymization instructions (read directly 2026-12-28; the overview page and the publisher's
+  instructions, archived 2025-07-17, do not say either). Ask the editorial office if it matters.
 
 ## Machine-readable submission rules
 
@@ -127,7 +128,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "Critical Inquiry",
-  "verified": "2026-12-27",
+  "verified": "2026-12-28",
   "rules": {
     "total_words_max": {"value": 9500, "source": "https://criticalinquiry.uchicago.edu/info/submissions/", "note": "article; includes discursive notes and all bibliographical information. Critical Responses 3,000 words, Reviews 500 words"},
     "review_mode": {"value": null, "note": "peer-reviewed by the editors-in-chief in consultation with the editorial team; the official pages do not state whether review is blind"},

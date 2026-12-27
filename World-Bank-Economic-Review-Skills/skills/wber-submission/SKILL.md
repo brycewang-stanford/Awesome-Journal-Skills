@@ -20,10 +20,11 @@ description: Use when running the final pre-submission preflight for The World B
 - **Review model:** **single-anonymized** — only referees are anonymous. **Author names and affiliations go on the title page.** Do not blind the manuscript as if it were double-blind.
 - **Data availability statement:** required for published articles, in the **endmatter under the heading "Data availability"**, with a link or unique identifier for the data where possible. Public release of data and code (where ethically possible) is a **condition of publication**; if you cannot release, **say so in the cover letter at submission**.
 - **Tracks:** full-length articles **and Short Papers** — main text **under 7,000 words** (excluding abstract, references, tables, figures), abstract **≤150 words**, **up to 5 exhibits**, self-contained; select "Short Paper" as the article type. The editors aim for a first-round Short Paper decision within 6 weeks.
-- **Review route:** the guidelines also offer a **revisionless** review (accept or reject, no R&R), described as appropriate only for senior, experienced researchers. Read in the September 2025 archive of the guidelines; confirm the option in the portal.
+- **Review route:** the current guidelines (read 2026-12-28) describe no accept-or-reject route without revisions. The September 2025 version had one ("revisionless", for senior researchers); do not plan on it unless the portal still offers it.
 - **JEL codes:** authors should provide them on submission. **Funding:** name sources (or state none) during submission, and in a "Funding" section placed before the Acknowledgements, beginning "This work was supported by". **Alt text:** required for every figure, in the main file under its caption, preceded by "Alt text:".
 - **Editorial independence:** consistency with World Bank policy plays no role in selection — do not pitch the paper as endorsing a Bank position.
-- **Not stated in the guidelines read:** an abstract limit for standard articles, a keyword rule, a submission fee, or an AI-use disclosure rule. **References:** Chicago author-date, 18th edition (search rendering only). **Open-access charge:** 待核实 — listed on a separate OUP page that could not be read.
+- **Not stated in the guidelines read:** an abstract limit for standard articles, a keyword rule, or a submission fee. **References:** Chicago author-date, 18th edition. **Open-access charge:** USD 4,185 excluding taxes (OUP charge lookup, May 2026 archive copy, read 2026-12-28), only if you choose open access after acceptance; recheck the live form.
+- **AI use:** the WBER guidelines do not mention it, but [OUP's policy for its journals](https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors) applies: disclose generative-AI use at initial submission in the cover letter **and** the Acknowledgements (tool and version, how used, your checking), and update it at each revision. AI that was integral to the research method may also have to be described in the methodology section. Spelling or grammar correction and reference formatting are exempt.
 
 ## Preflight checklist
 
@@ -37,13 +38,13 @@ description: Use when running the final pre-submission preflight for The World B
 - [ ] **Author names + affiliations on the title page** (single-anonymized — not blinded)
 - [ ] **"Data availability" statement in the endmatter**, with a link or identifier
 - [ ] Abstract present (≤150 words for a Short Paper; no stated limit otherwise); JEL codes ready
-- [ ] Track chosen: full-length vs. Short Paper; traditional vs. revisionless review
+- [ ] Track chosen: full-length vs. Short Paper
 
 ### Files & policy
 - [ ] Data + code package prepared (or restricted-data access path + synthetic extract documented)
 - [ ] Field instruments included for own-data studies
 - [ ] Cover letter names the development question, the magnitude, and "why WBER"
-- [ ] Confirmed not under review elsewhere; conflicts/funding disclosed; AI not listed as an author
+- [ ] Confirmed not under review elsewhere; conflicts/funding disclosed; generative-AI use disclosed in the cover letter and Acknowledgements; AI not listed as an author
 
 ## Last decisions before you press submit
 

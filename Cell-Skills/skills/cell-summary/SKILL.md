@@ -1,6 +1,6 @@
 ---
 name: cell-summary
-description: Use to write Cell's Summary — a single unstructured paragraph of ≤ ~150 words that conveys the complete story, the mechanism, and the broad significance, quantified and readable by a general life-scientist. Late-stage polish.
+description: Use to write Cell's Summary — a single unstructured paragraph of ≤ 150 words that conveys the complete story, the mechanism, and the broad significance, quantified and readable by a general life-scientist. Late-stage polish.
 ---
 
 # Summary / Abstract (cell-summary)
@@ -9,12 +9,12 @@ description: Use to write Cell's Summary — a single unstructured paragraph of 
 
 - Significance, framing, and structure are settled (do this late).
 - The abstract reads like a method recap with no mechanism or result.
-- It exceeds ~150 words, uses subheadings, or is dense with acronyms.
+- It exceeds 150 words, uses subheadings, or is dense with acronyms.
 - It states *that* something happens but never *how* (no mechanism).
 
 ## What Cell calls it
 
-Cell's abstract is the **Summary**: a **single, unstructured paragraph** (no subheadings, no citations) of roughly **≤150 words**, written for a broad life-sciences readership — not your subfield. It must convey the **complete story**: the question, the mechanism, and why it matters, with quantification.
+Cell's abstract is the **Summary**: a **single, unstructured paragraph** (no subheadings, no citations) of **≤150 words**, written for a broad life-sciences readership — not your subfield. It must convey the **complete story**: the question, the mechanism, and why it matters, with quantification.
 
 ## Five-move structure (no labels in the text)
 
@@ -28,7 +28,9 @@ Because Cell demands completeness, the Summary should make clear that the mechan
 
 ## Hard constraints
 
-- [ ] ≤ ~150 words (treat 150 as the ceiling; confirm the current cap).
+Cell sets the 150 words and the single paragraph; the other lines are this pack's advice (sister journals such as *Cell Reports* do rule out citations).
+
+- [ ] ≤ 150 words.
 - [ ] Single paragraph; **no subheadings, no citations**, no figure/table references.
 - [ ] Define any acronym on first use, or avoid it.
 - [ ] Names the **mechanism** explicitly (the *how*), not only the observation.
@@ -81,7 +83,7 @@ The "after" version names the actor (XYZ1), the mechanism (phosphorylation gatin
 - **Do not** use subheadings or a structured-abstract format — Cell's Summary is one paragraph.
 - **Do not** describe only the phenomenon; name the mechanism.
 - **Do not** open with the organism or assay; open with the biological stake.
-- **Do not** pad past ~150 words; the cap is a feature.
+- **Do not** pad past 150 words; the cap is a feature.
 - **Do not** confuse the Summary with the eTOC blurb (that one is third-person and lay; see `cell-highlights`).
 
-> The ~150-word cap is a working default — confirm against current Cell Press author guidelines.
+> The 150-word cap is stated in Cell's revision guidance and final file requirements (read 2026-12-28); initial submission is format-free.

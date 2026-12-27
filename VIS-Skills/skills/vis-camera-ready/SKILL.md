@@ -34,7 +34,9 @@ before advising.
 - **Decide on review publishing:** a checkbox at final submission; reviews appear on OSF only if every
   reviewer agrees too.
 - **Permanentize open materials:** replace every anonymized code/data/video link with a public,
-  licensed, archival location (OSF, Zenodo, a tagged release), and make the paper point at it.
+  licensed, archival location (Zenodo, figshare, a tagged release), and make the paper point at it. The
+  VIS page names OSF as its example, but no new OSF projects can be created since 2026-11-16 and all
+  become read-only after 2027-02-19 (https://www.cos.io/osf-changes, read 2026-12-28).
 - **Work through the Open Practices checklist:** Plan S compliance if your funder requires it, plus
   the recommended open-access preprint and long-term archive for supplemental material. The VIS 2027
   page does not ask about preregistration; cite yours in the paper.
@@ -50,7 +52,7 @@ before advising.
 | Acknowledgements, funding | Restored | Grant numbers required by funders |
 | Self-citations (third person) | Natural first-person where it aids clarity | Over-correcting and double-citing |
 | Supplemental video | Re-render with real title/affiliation slate | The anonymized voice-over or blurred logo surviving |
-| Code/data link | Public archival DOI (OSF/Zenodo) | The old anonymized URL surviving in a footnote |
+| Code/data link | Public archival DOI (Zenodo/figshare) | The old anonymized URL surviving in a footnote |
 
 ## TVCG production checks
 
@@ -62,7 +64,7 @@ before advising.
 [Figures]    vector where possible; readable in print and grayscale; CVD-safe palettes; captions self-contained
 [Rights]     IEEE copyright/eCF form completed; correct rights statement on the first page
 [Links]      every open-materials and video link resolves from a logged-out browser
-[Video]      supplemental video re-rendered, de-anonymized, correct codec/length
+[Video]      supplemental video re-rendered, de-anonymized, plays in a standard player
 ```
 
 ## Worked example: integrating a second-round required change
@@ -70,7 +72,7 @@ before advising.
 The reviewers required adding the perceptual pilot and rewriting the encoding rationale.
 Camera-ready move: place the pilot's result with its effect size and CI in the evaluation section,
 revise §4 so each visual channel is tied to a task, restore the real system name in the figures and
-the video, and point the open-materials statement at the now-public OSF archive — without expanding
+the video, and point the open-materials statement at the now-public Zenodo archive — without expanding
 the claim the reviewers accepted.
 
 ## Replicability-Stamp and Open Practices handoff

@@ -67,8 +67,8 @@ AJPS-specific policy in [`official-source-map.md`](official-source-map.md).
 - **set seed** for every stochastic step (Monte Carlo, bootstrap, jitter); explicit **software-version**
   statements (e.g., "R version 4.3.2", "Stata/MP 18.0")
 - Deposit destined for the **AJPS Dataverse on Harvard Dataverse**; the Cornell Center for Social
-  Sciences verification route re-runs the code against the **numerical results in the main
-  text** (see `ajps-replication-and-verification`)
+  Sciences verification route re-runs the code against the **analytic results in the text and
+  supporting materials** (see `ajps-replication-and-verification`)
 - Preregistration / pre-analysis plans: **OSF Registries**, EGAP, AsPredicted — share anonymized; mark
   registered vs. exploratory analyses
 
@@ -96,7 +96,7 @@ AJPS-specific policy in [`official-source-map.md`](official-source-map.md).
 | Submission types | Article (<= 10,000 words) · Research Note (<= 4,000, methodology/meta-analysis) · Correspondence (<= 4,000) |
 | Abstract | **<= 150 words** |
 | Supporting Information | **<= 25 pages** for original submissions, uploaded as "Appendix" |
-| Verification | Third-party, **pre-publication**, re-runs code vs. main-text numbers; deposit to **AJPS Dataverse** |
+| Verification | Third-party, **pre-publication**, re-runs code vs. reported results (text + SI); deposit to **AJPS Dataverse** |
 
 ## 7. Cautions
 1. **Live-check volatile specifics** (portal prompts, Wiley license/APC choices, later policy updates)

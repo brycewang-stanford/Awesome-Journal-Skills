@@ -10,7 +10,7 @@ ECAI 是 **EurAI（欧洲人工智能协会）** 及其成员国家学会的综�
 
 官方依据：**ECAI 2027 主赛道征稿、PAIS 征稿、重要日期页与作者 FAQ，核对于 2026-12-27**；另以 IJCAI-ECAI 2026 与
 ECAI 2025 征稿（2026-11-23）、更早届次及 FAIA 论文集卷、dblp（2026-07-09）为背景。完整证据链（含各页面读取方式与所有
-仍标注 待核实 的项）见 [`resources/official-source-map.md`](resources/official-source-map.md)。
+ECAI 2027 尚未公布的项）见 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 > **当前届次：ECAI 2027**——第 30 届 ECAI，**独立举办**，**希腊雅典，2027 年 10 月 2–7 日**，含第 15 届 PAIS。
 >
@@ -70,7 +70,7 @@ ECAI 2025 征稿（2026-11-23）、更早届次及 FAIA 论文集卷、dblp（20
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 十八个带 URL 与访问日期的来源；ECAI 2027 日期与规则；更早届次作为历史；显式 待核实 清单。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 十九个带 URL 与访问日期的来源；ECAI 2027 日期与规则；更早届次作为历史；尚未公布条目清单。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | ECAI 2027 与更早届次的官方入口，及交叉核对来源与作者侧核查项。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 五篇经网络核验的 ECAI/PAIS 杰出论文，覆盖五种贡献形态，附自检问题与同类会议混淆防护。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 一个虚构“规划+学习”论文的摘要与引言按 ECAI 论证弧改写，before → after。 |
@@ -113,9 +113,9 @@ claude plugin install ecai-skills
 
 1. **经核验且标明届次的事实** —— 带日期/预算并追溯到来源图中的编号来源（如 ECAI 2027 日期与 7+2 预算、
    ECAI 2024 的 FAIA 第 392 卷）。
-2. **转述事实** —— 仅经二手渲染读取并如实标注（如具体组织者名单、作为背景给出的录用数据）。
-3. **核验时不可确证项** —— 显式标注 待核实（如 ECAI 2027 的模板文件、出版方、投稿系统地址与
-   作者答复长度）。
+2. **转述事实** —— 仅经二手渲染读取并如实标注（如作为背景给出的录用数据）。
+3. **尚未公布项** —— 注明核查日期（如 ECAI 2027 的模板文件、出版方、投稿系统地址与
+   作者答复长度；2026-12-28 核查）。
 
 若任何陈述以第 1 类口吻呈现第 2/3 类内容，视为缺陷，须对照官方页面修正。
 

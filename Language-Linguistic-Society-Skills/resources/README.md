@@ -9,7 +9,7 @@ specifically requires.
 
 | Resource | What it gives an agent |
 |---|---|
-| [`external_tools.md`](external_tools.md) | The linguistics stack by subfield: Praat, ELAN/FLEx, Montreal Forced Aligner, R (`lme4`/`brms`), corpora (CHILDES, BNC, COCA, Buckeye, treebanks), IPA and Leipzig-glossing tools, archives and OSF. |
+| [`external_tools.md`](external_tools.md) | The linguistics stack by subfield: Praat, ELAN/FLEx, Montreal Forced Aligner, R (`lme4`/`brms`), corpora (CHILDES, BNC, COCA, Buckeye, treebanks), IPA and Leipzig-glossing tools, and archives. |
 | [`official-source-map.md`](official-source-map.md) | Official LSA / Cambridge University Press / Style Sheet URLs behind every fact, with live-check notes for volatile items (word limits, abstract, open-access terms, masthead, data policy). |
 | [`exemplars/library.md`](exemplars/library.md) | Well-known works associated with *Language* by subfield, with a sibling-journal omission guard. Design positioning only — read the originals before citing specifics. |
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | A before→after rewrite of a *Language*-style article introduction (generalization + analysis + prediction + evidence + cross-subfield stakes). Illustrative fictional paper. |

@@ -3,7 +3,8 @@
 Access date: 2026-08-26 (re-anchored from the AAAI-26 cycle to AAAI-27; author and review pages
 read again 2026-11-24). Conference page and timetable, Main Technical Track call, submission
 instructions, review process, author AI policies, publication/attendance and registration pages
-**re-verified 2026-12-27**.
+**re-verified 2026-12-27**. Main Technical Track call and review process **re-verified 2026-12-28**
+from the Internet Archive captures named in rows 2 and 4 (`aaai.org` answered 403 that day).
 
 Access-method note for 2026-12-27: the conference page (source 1) loaded directly (HTTP 200). The
 site's robots.txt asks for a 12-hour crawl delay, so no further aaai.org page was requested;
@@ -143,17 +144,20 @@ chairs (workflowchairs@aaai.zendesk.com, the contact named in source 2).
   at least one author of an accepted paper must register at the in-person rate and present.
   Proceedings appear open-access in the AAAI Digital Library / OJS.
 
-## 待核实 / UNVERIFIED (as of 2026-12-27)
+## Open and settled items (as of 2026-12-28)
 
-- **AAAI-27 rebuttal FAQ** (character limit, URL and new-results rules): the AAAI-27 path
-  returned 404 on 2026-11-24, has no archive capture, and a search of aaai.org on 2026-12-27 finds none; the 2500-character
-  rule is AAAI-26's (source 7).
-- **Full text and exact posting date of the current author-policy page** (source 6): read only through
-  search renderings.
-- **Whether the older LLM-text ban was formally withdrawn**: no announcement found.
-- **AAAI-28 submission fee**: AAAI's letter (source 15) describes a plan, not an adopted rule; reopen the
-  AAAI-28 call when it is published.
-- **Abstract length and PDF file-size limits**: none stated on the submission-instructions page.
+- **待核实 - full text and exact posting date of the current author-policy page** (source 6): read only
+  through search renderings. Tried 2026-12-28: `aaai.org` answered 403, and the Internet Archive has
+  no capture of this URL.
+- **AAAI-27 rebuttal limits:** the review-process page (source 4) and the Main Technical Track call
+  (source 2), read 2026-12-28, give the feedback window but no character limit, URL rule or new-results
+  rule. No AAAI-27 rebuttal FAQ was found; the 2500-character rule is AAAI-26's (source 7). The window
+  has closed. Recheck each cycle.
+- **Older LLM-text ban:** no page read announces its withdrawal. Follow source 6, as explained above.
+- **AAAI-28 submission fee:** AAAI's letter (source 15) describes a plan, not an adopted rule, and no
+  AAAI-28 call was found on 2026-12-28. Recheck each cycle.
+- **Abstract length and PDF file-size limits:** the submission-instructions page does not state either
+  (source 3, read 2026-12-27).
 
 ## Still cycle-volatile
 
@@ -170,7 +174,7 @@ python3 tools/venue_rules.py --check fails if the two disagree.
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "AAAI-27",
-  "verified": "2026-12-27",
+  "verified": "2026-12-28",
   "rules": {
     "main_text_pages_max": {"value": 7, "source": "https://aaai.org/conference/aaai/aaai-27/submission-instructions/", "note": "AAAI-27 Main Technical Track: 7 pages of non-reference content (ethical statements count inside them) within a 9-page PDF whose pages 8-9 are reserved exclusively for references"},
     "page_limit_includes_references": {"value": false, "source": "https://aaai.org/conference/aaai/aaai-27/submission-instructions/", "note": "references go on pages 8-9 only; the total PDF may not exceed 9 pages"},

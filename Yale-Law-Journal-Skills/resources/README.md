@@ -1,6 +1,6 @@
 # The Yale Law Journal — Resources
 
-Capability layer for the **The Yale Law Journal (YLJ)** skill pack. Legal scholarship is carried in its
+Capability layer for **The Yale Law Journal (YLJ)** skill pack. Legal scholarship is carried in its
 sources and footnotes rather than in a runnable data pipeline, so this pack ships **no code kit**; the
 resources below are reference material for legal research, citation form, and venue facts.
 
@@ -9,7 +9,7 @@ resources below are reference material for legal research, citation form, and ve
 | Resource | What it gives an agent |
 |---|---|
 | [`external_tools.md`](external_tools.md) | Legal-research databases (Westlaw, Lexis, HeinOnline, SSRN, Google Scholar, court/government primary sources) and citation/Bluebook tooling, mapped to the preemption-check and cite-check skills. |
-| [`official-source-map.md`](official-source-map.md) | Venue-specific facts (student-edited model, own submission portal, anonymized review, Bluebook style, track/length caps, disclosure file, data and AI policies, expedite policy, Forum) with sourcing discipline and 待核实 markers. |
+| [`official-source-map.md`](official-source-map.md) | Venue-specific facts (student-edited model, own submission portal, anonymized review, Bluebook style, track/length caps, disclosure file, data and AI policies, expedite policy, Forum) with sourcing discipline and a note where YLJ's pages are silent. |
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | A before→after rewrite of a YLJ-style article introduction (claim → stakes → roadmap, generalist-legible, footnotes as support). Illustrative **fictional** piece, clearly labeled. |
 | [`exemplars/library.md`](exemplars/library.md) | Benchmark against **real, web-verified YLJ pieces** grouped by contribution type. Positioning only — no fabricated holdings; includes a sibling-law-review do-not-misattribute list. |
 

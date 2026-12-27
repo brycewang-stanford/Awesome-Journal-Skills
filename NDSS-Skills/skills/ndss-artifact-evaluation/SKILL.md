@@ -71,8 +71,8 @@ yields Functional + Reproduced-on-recorded-data rather than a failed full Reprod
 
 ## The 2-page artifact appendix
 
-Written after evaluation for the camera-ready. It states the badges earned, the artifact's
-scope, access instructions (the DOI), hardware/software requirements, and the mapping from
+Written before evaluation: it is submitted with the artifact as the evaluators' roadmap, then
+updated (e.g. with the DOI) and appended to the camera-ready. It states the artifact's scope, access instructions (the DOI), hardware/software requirements, and the mapping from
 paper claims to artifact components. Keep it factual and navigational — it is a map for
 future readers of the open-access paper, not a second results section.
 
@@ -80,8 +80,10 @@ future readers of the open-access paper, not a second results section.
 
 The opt-in comes shortly after (conditional) acceptance and runs on its own schedule. NDSS
 2027: summer registration August 5 and submission August 10, 2026 (major revisions:
-September 18 / 20), decisions October 9, 2026; fall registration December 9 and submission
-December 13, 2026, decisions February 1, 2027 — via `ndss27ae-summer` / `ndss27ae-fall` on
+September 18 / 20), decisions October 9, 2026; fall registration December 15 and submission
+December 20, 2026 (both extended by the
+[call](https://www.ndss-symposium.org/ndss2027/submissions/call-for-artifacts/), read 2026-12-28),
+kick-the-tires January 4-10, 2027, decisions February 1, 2027 — via `ndss27ae-summer` / `ndss27ae-fall` on
 HotCRP. In the fall cycle papers under revision register right after the first
 notification, so AE runs in parallel with the revision. It overlaps the camera-ready window
 (September 30, 2026 / February 7, 2027), so a team that starts packaging at acceptance, not

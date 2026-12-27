@@ -55,7 +55,7 @@ masthead, data policy) on the live CUP/LSA author pages immediately before submi
       not required."
 - [ ] Competing interests declared for every author on the **title page** ("The author(s) declare none" if none),
       not in the anonymized PDF; AI use declared if any
-- [ ] Analysis data + code shared where ethical (e.g., OSF); versions pinned, seeds set
+- [ ] Analysis data + code shared where ethical (e.g., Zenodo); versions pinned, seeds set
 - [ ] Consultant/community consent and anonymization respected; restricted access declared honestly
 
 ## 8. Ethics & logistics

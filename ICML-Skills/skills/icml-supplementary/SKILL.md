@@ -12,7 +12,8 @@ in the main paper because reviewers may choose whether to inspect supplements.
 ## Placement map
 
 - Main 8-page body: contribution, method, essential assumptions, central theory, headline
-  experiments, limitations, impact statement placement, and evidence needed for judgment.
+  experiments, limitations, and evidence needed for judgment. The impact and AI Disclosure
+  statements follow the body, before the References, and do not count toward the 8 pages.
 - Same-PDF appendices: proofs, extended algorithms, expanded ablations, extra qualitative examples,
   dataset details, and analysis that supports but does not define the claim.
 - Supplementary manuscript: anonymized concurrent submissions or unusually long supporting text that

@@ -16,7 +16,7 @@ description: Use when building the exhibits for an Entrepreneurship Theory and P
 ## What ETP exhibits must do
 
 At ETP, exhibits carry two loads: the **empirical** (do the numbers support the claim?) and the **theoretical** (can a reader *see* the mechanism?).
-The journal's strong-theory identity means a **conceptual/mechanism figure is expected** in most papers — a diagram of the hypothesized chain (antecedents → entrepreneurial mechanism → outcomes, with moderators/mediators) — and for inductive work a **Gioia data structure** is essentially mandatory.
+The author guidelines require no particular exhibit, but a **conceptual/mechanism figure** helps most theory-driven papers — a diagram of the hypothesized chain (antecedents → entrepreneurial mechanism → outcomes, with moderators/mediators) — and inductive work should show a **Gioia data structure** or an equivalent.
 Format to **APA**: descriptive titles, defined abbreviations, notes that make the table self-contained.
 
 ## The exhibit suite by paper type

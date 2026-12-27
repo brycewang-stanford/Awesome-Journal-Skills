@@ -87,7 +87,7 @@ access patterns instead of relying on size ratios alone.
 > counter in the existing manifest, scores candidate merges by (read heat × lookup depth)
 > per byte of merge I/O, and schedules under a hard space-amplification cap. Deferral
 > never violates snapshot consistency: we state the invariant in Sec. 4.2 and sketch its
-> proof, with the full argument in the extended report.
+> proof, with the full argument in the separate appendix.
 >
 > **(¶4 — contributions as artifacts.)** (1) An access-aware compaction scoring rule and
 > scheduler (Sec. 4); (2) a proof that deferral preserves the consistency invariant and a

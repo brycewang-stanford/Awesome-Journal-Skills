@@ -82,7 +82,7 @@ not conference week:
 
 - Registration: ICCV 2025 authors agreed that at least one author of an accepted paper
   would register and present it at the conference. The 2027 rule, registration type and
-  deadline are not published yet (待核实); the acceptance email is authoritative.
+  deadline are not published yet (checked 2026-12-28); the acceptance email is authoritative.
 - Visas: start the moment the decision arrives; some consulate queues are longer
   than the June-to-October gap (planning ledger in `iccv-workflow`).
 - Tier deliverables: an oral needs a timed talk plus poster; a Highlight poster
@@ -102,7 +102,7 @@ long since published (fix per `iccv-related-work`); author-order or affiliation
 mismatches between the PDF, OpenReview, and the publisher form — the mismatch
 propagates into IEEE Xplore metadata and is painful to correct after indexing.
 
-## Reverify for the current cycle (all 待核实 for 2027 except the July 9 deadline)
+## Reverify for the current cycle (only the July 9 deadline is published for 2027, checked 2026-12-28)
 
 - Page allowance for the final version, and whether an
   extra page is granted for acknowledgements.

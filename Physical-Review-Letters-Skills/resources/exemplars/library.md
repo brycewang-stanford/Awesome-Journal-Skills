@@ -12,7 +12,7 @@
 > exactly `10.1103/PhysRevLett`.
 >
 > **Use principle (zero hallucination):** this file gives **design positioning only** — how each Letter
-> clears the PRL importance-and-broad-interest gate and structures one central claim. It does **not**
+> clears the PRL acceptance-criteria gate and structures one central claim. It does **not**
 > reproduce or invent measured values; read the original on `link.aps.org` before citing any number.
 
 ---
@@ -20,7 +20,7 @@
 ## How to use this library
 
 Pick the row whose **subfield × method** is closest to yours, then study how that Letter makes a single
-result clear the PRL **two-part gate** (importance AND broad interest — see
+result clear the PRL **gate** (at least one of the four acceptance criteria, argued for a broad audience — see
 [`../../skills/prl-scope-fit/SKILL.md`](../../skills/prl-scope-fit/SKILL.md)) and front-loads its central
 claim (see [`../../skills/prl-results-framing/SKILL.md`](../../skills/prl-results-framing/SKILL.md)). For
 each, ask the self-check question before claiming your Letter is "PRL-shaped."

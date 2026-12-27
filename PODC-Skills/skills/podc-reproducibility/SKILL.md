@@ -23,8 +23,8 @@ version, can:
 
 ## The self-contained proof appendix
 
-Because the 10-page merits budget cannot hold full proofs, the **full version** (submitted as the
-paper, and later posted to arXiv) carries them. Make it self-contained:
+Because the 15-page body often cannot hold full proofs, the **appendix or full version** (submitted with
+the paper, and posted to arXiv) carries them. Make it self-contained:
 
 ```text
 [Every lemma stated]     each lemma the main theorem uses appears with a full proof, or a precise
@@ -60,8 +60,8 @@ If the paper includes a simulation (many do not), make it reproducible *as an il
 - State the parameters, ranges, number of trials, and **random seeds**; pin the environment
   (language/version) in the full version or a linked bundle.
 - One-command reproduction is a nice-to-have, not a requirement — the result stands on the proof.
-- Keep any simulation repository/author-page link out of the anonymized submission (lightweight
-  double-blind), and add it only in the camera-ready / arXiv version.
+- PODC 2027 submissions are not anonymous, so a simulation repository or author page may be linked from
+  the submission; check the rule again for a later edition.
 - Never present simulation output as if it verified the theorem; label it "illustrative."
 
 ## Keeping the full version in sync
@@ -81,8 +81,7 @@ If the paper includes a simulation (many do not), make it reproducible *as an il
 - **Assumption used but not in the model box** — the reproducibility contract is broken.
 - **Body and full version disagree** on a theorem statement or constant.
 - **Simulation dressed as verification** — a plot presented as if it proved correctness.
-- **De-anonymizing link in the submission** — a simulation repo that reveals authorship under
-  double-blind.
+- **Simulation link that does not resolve** — the submission is posted publicly, so readers will try it.
 
 ## Output format
 
@@ -90,6 +89,6 @@ If the paper includes a simulation (many do not), make it reproducible *as an il
 [Proof appendix] self-contained? every lemma proved/precisely cited? base cases + invariants present?
 [Model box contract] every assumption the proofs use is declared and never silently strengthened?
 [Body <-> full version] theorem statements identical; full proofs reachable from the proceedings paper?
-[Simulation] absent / illustrative-with-seeds-and-ranges; no de-anonymizing links at review time?
+[Simulation] absent / illustrative-with-seeds-and-ranges; links resolve?
 [Fix queue] <omitted proofs to supply; undeclared assumptions; sync mismatches>
 ```

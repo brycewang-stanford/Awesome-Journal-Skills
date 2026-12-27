@@ -11,7 +11,7 @@
 
 [English](README.md) | 简体中文
 
-面向 **《发展经济学杂志》（Journal of Development Economics, JDE）** 投稿的智能体（agent）技能包。JDE 是 **发展经济学领域的旗舰期刊**，由 **爱思唯尔（Elsevier）** 出版，现任 Editor-in-Chief 为 **K. Macours**（ScienceDirect 编辑名单，2026-11-24 复核）。JDE 发表关于发展中国家经济与经济发展进程的理论与实证研究。
+面向 **《发展经济学杂志》（Journal of Development Economics, JDE）** 投稿的智能体（agent）技能包。JDE 是 **发展经济学领域的旗舰期刊**，由 **爱思唯尔（Elsevier）** 出版，现任 Co-Editors-in-Chief 为 **Lorenzo Casaburi**（2026 年 11 月 1 日起）与 **Karen Macours**（2026-12-28 复核）。JDE 发表关于发展中国家经济与经济发展进程的理论与实证研究。
 
 本仓库是有明确立场的，**不是**一个通用的经济学写作工具箱，而是 **专为 JDE 与发展经济学定制** 的技能栈：聚焦中低收入经济体的一阶（first-order）问题，在真实而嘈杂的田野环境中做可信识别（RCT / DID / IV / RDD），以福利相关的量纲呈现效应，配套详尽的在线附录，并准备一份 **在评审阶段即可被调取、强制要求的复制包**，托管于 Mendeley Data。
 
@@ -34,11 +34,11 @@ JDE 的约束条件与综合性顶刊或方法类期刊不同：
 | 投稿上限      | **每位作者 12 个月内不超过 3 篇**                               | 提前规划投稿节奏                              |
 | 特色通道      | 预结果评审（Registered Reports）+ 仿 AER: Insights 短文通道     | 一开始就选对赛道                              |
 
-官方 ScienceDirect 页面已于 **2026-06-20** 刷新到 [`resources/official-source-map.md`](resources/official-source-map.md)。投稿级建议前仍须重开 live 页面，因为费用、编辑名单、special issue 与政策措辞可能变化。
+官方信息已于 **2026-11-24** 重新核验（编辑、数据政策与预结果评审上限为 **2026-12-28**），见 [`resources/official-source-map.md`](resources/official-source-map.md)。投稿级建议前仍须重开 live 页面，因为费用、编辑名单、special issue 与政策措辞可能变化。
 
 ### 三条投稿通道
 
-- **全长（标准）通道：** 无固定篇幅限制；要求详尽的在线附录。
+- **全长（标准）通道：** 现行页面中未见篇幅上限，但 2024 年 1 月版投稿指南规定不超过 60 页（含图表与参考文献），请以现行指南为准；通常附详尽的在线附录（惯例，非 JDE 规定）。
 - **短文（有限修改）通道：** 仿照 **AER: Insights**——正文 ≤ 6000 词，展品（表/图）≤ 5 个，在线附录 ≤ 20 页；送审稿通常在 **6-8 周** 内决定，采用 conditional accept / reject 的有限修改结构。
 - **预结果评审（Registered Reports）：** **常设** 通道（与 **BITSS** 合作）——提交第一阶段方案（假设、流程、统计分析计划、功效分析、若有则含试点数据）≤ 60 页，摘要 ≤ 150 词；在 **结果未知前获得原则性接受**，之后再提交第二阶段稿件。
 
@@ -123,7 +123,7 @@ jde-rebuttal（修回与回复）
 ### 资源
 
 - [`resources/external_tools.md`](resources/external_tools.md) — 发展经济学数据源（LSMS / DHS / WDI / AEA RCT Registry）与可信设计田野工作的 Stata / R / Python 包
-- [`resources/official-source-map.md`](resources/official-source-map.md) — 当前 JDE 流程事实背后的官方链接，2026-06-20 已刷新
+- [`resources/official-source-map.md`](resources/official-source-map.md) — 当前 JDE 流程事实背后的官方链接，最近核验 2026-12-28
 
 ---
 

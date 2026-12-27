@@ -8,7 +8,7 @@ description: Use when preparing for the review phase of an ICDM (IEEE Internatio
 Prepare for the ICDM review phase under its defining reality: ICDM's tradition is **no author
 rebuttal**, and the ICDM 2026 Research and Applied Track calls describe no response window (the
 "responses become part of each submission" wording in the 2025/2026 calls refers to the
-reproducibility-checklist answers, not to a rebuttal; re-verified 2026-11-24). This skill
+reproducibility-checklist answers, not to a rebuttal; re-verified 2026-12-27). This skill
 therefore has two modes — the default "there is no rebuttal" plan, and a contingency reply in
 case a future edition adds a window. Confirm the current Research Track call before assuming
 either.

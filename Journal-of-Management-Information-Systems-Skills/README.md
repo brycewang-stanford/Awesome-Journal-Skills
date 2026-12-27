@@ -10,7 +10,7 @@ English | [简体中文](README.zh-CN.md)
 
 Twelve agent skills for manuscripts targeted at **Journal of Management Information Systems (JMIS)**. The pack is tuned to information systems, digital transformation, platforms, analytics, IT governance, and organizational impacts of technology; it keeps the manuscript distinct from MIS Quarterly, Information Systems Research, Journal of the AIS, and Management Science and emphasizes IS scholarship that connects technology mechanisms to organizational and managerial outcomes.
 
-**Official basis checked 2026-06** (re-check volatile details before submission): see [`resources/official-source-map.md`](resources/official-source-map.md).
+**Official basis re-verified 2026-12-27** (re-check volatile details before submission): see [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## Why a separate stack?
 

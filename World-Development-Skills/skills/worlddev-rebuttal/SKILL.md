@@ -15,7 +15,7 @@ description: Use when responding to a World Development (WD) decision letter —
 
 ## Reading a WD decision letter
 
-WD revisions are shaped by **double-anonymized, multidisciplinary** review, so two patterns recur. First, the **editor's letter is the binding contract** — referee reports advise, the editor decides; weight the editor's framing above any single referee. Second, because referees come from different evidentiary cultures, you will often face **conflicting demands**: one wants tighter identification, the other wants thicker context or reflexivity. You cannot satisfy both by capitulating to each; you must find the synthesis the editor will accept, and say so explicitly. Treat a reject-and-resubmit as a genuine second chance — WD uses it as a substantive invitation, not a soft no, but the bar is high and the cover letter must show real movement.
+WD revisions are shaped by **double-anonymized, multidisciplinary** review, so two patterns recur. First, the **editor's letter is the binding contract** — referee reports advise, the editor decides; weight the editor's framing above any single referee. Second, because referees come from different evidentiary cultures, you will often face **conflicting demands**: one wants tighter identification, the other wants thicker context or reflexivity. You cannot satisfy both by capitulating to each; you must find the synthesis the editor will accept, and say so explicitly. Treat a reject-and-resubmit as a genuine second chance — read the letter as a substantive invitation, not a soft no, but the bar is high and the cover letter must show real movement.
 
 ## Building the response letter
 

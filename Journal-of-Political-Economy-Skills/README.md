@@ -13,7 +13,7 @@ English | [简体中文](README.zh-CN.md)
 
 Agent skill stack for manuscripts targeted at the **Journal of Political Economy (JPE)** — a University of Chicago Press top-five economics journal, rooted in the Chicago price-theory tradition, now accompanied by field outlets (JPE: Microeconomics, JPE: Macroeconomics).
 
-This repository is opinionated. It is **not** a generic economics-writing toolbox. It is a **JPE-specific** stack built around the journal's organizing question — *"What does economic theory predict, and does the evidence bear it out?"* — covering mechanism-driven topic selection, author-date literature positioning, credible causal identification, structural and price-theoretic modeling, robustness against rival mechanisms, economically legible exhibits, JPE house style, AEA-standard replication packages, referee pre-mortems, submission preflight, and R&R rebuttals.
+This repository is opinionated. It is **not** a generic economics-writing toolbox. It is a **JPE-specific** stack built around the journal's organizing question — *"What does economic theory predict, and does the evidence bear it out?"* — covering mechanism-driven topic selection, author-date literature positioning, credible causal identification, structural and price-theoretic modeling, robustness against rival mechanisms, economically legible exhibits, JPE house style, DCAS-compliant replication packages, referee pre-mortems, submission preflight, and R&R rebuttals.
 
 > **Accuracy note.** Volatile specifics — the current editorial team, the exact submission fee, the precise word/format limits, and the latest data/code policy — change over time. This pack describes the journal's *durable* norms and tells you to verify current figures on the journal's official page.
 
@@ -34,7 +34,7 @@ JPE sits among the top-five but has a distinct house taste that differs material
 | References               | Author-date (Chicago/UChicago Press)                                 | Numbered/bracket citations are wrong house style                |
 | Format                   | Theory + empirics integrated; proofs/robustness in appendices        | Online appendix carries the heavy material                      |
 | Process                  | Editorial Manager; submission fee applies (verify)                   | Selective and demanding; decision withheld until fee is paid or waived |
-| Replication              | Data/code required for accepted papers (AEA standard; verify)        | Reproducible master script + README expected                    |
+| Replication              | Data/code required for accepted papers (JPE Data Editor, DCAS)       | Reproducible master script + README expected                    |
 
 Generic "scientific writing" or "economics writing" packs do not address these constraints.
 
@@ -111,9 +111,9 @@ jpe-rebuttal
 | `jpe-robustness`               | Specification robustness + rival-mechanism discrimination                     |
 | `jpe-tables-figures`           | Economically legible exhibits in UChicago Press style                         |
 | `jpe-writing-style`            | Spare, economics-first prose + author-date house conventions                  |
-| `jpe-replication-package`      | AEA Data Editor–standard data/code package and README                         |
+| `jpe-replication-package`      | Data/code package and README for the JPE Data Editor (DCAS)                   |
 | `jpe-referee-strategy`         | Pre-mortem: price-theory / GE / identification objections                     |
-| `jpe-submission`               | Editorial Manager preflight (format, references, fee, anonymity)              |
+| `jpe-submission`               | Editorial Manager preflight (format, references, fee, single-blind review)    |
 | `jpe-rebuttal`                 | R&R response-letter structure and revision plan                               |
 
 ### Resources

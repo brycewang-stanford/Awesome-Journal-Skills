@@ -22,7 +22,7 @@ sharing is not possible.
 
 ## What AgSy / Elsevier expects
 
-1. **Deposit research data in a repository.** Use a recognized repository (Mendeley Data, Zenodo, OSF,
+1. **Deposit research data in a repository.** Use a recognized repository (Mendeley Data, Zenodo, Dataverse,
    or a domain repository), **cite and link** the dataset in the article. Not a personal website.
 2. **Code and models count as data.** Deposit run scripts, parameter files, and — where licensing
    allows — the model code or a pointer to the exact model version. A black-box model with no access
@@ -49,7 +49,7 @@ sharing is not possible.
 - [ ] Software/model **versions pinned** (`renv.lock` / `requirements.txt` / environment file)
 - [ ] Exhibit numbers in the manuscript **match** the package output exactly
 - [ ] Restricted materials: exemption note + access instructions + synthetic example where feasible
-- [ ] **Data-availability statement** drafted for the manuscript
+- [ ] **Data-availability statement** drafted for the submission form
 
 ## Anti-patterns
 

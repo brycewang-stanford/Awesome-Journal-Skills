@@ -14,7 +14,7 @@ description: Use when designing figures and tables for a Journal of Economic Per
 
 ## The JEP exhibit bar
 
-A JEP exhibit must be **self-explanatory to a non-specialist** and earn its place in the *argument*. Clarity beats density: the reader should grasp the point from the exhibit and its caption alone, in seconds, without parsing the methods. JEP avoids significance asterisks and coefficient-table presentation in favor of exhibits that *show the idea*.
+A JEP exhibit must be **self-explanatory to a non-specialist** and earn its place in the *argument*. Clarity beats density: the reader should grasp the point from the exhibit and its caption alone, in seconds, without parsing the methods. Avoid significance asterisks and coefficient tables in favor of exhibits that *show the idea* (this pack's advice; the JEP pages set no exhibit rules).
 
 ## Design principles
 
@@ -67,5 +67,5 @@ A draft transplants a research-paper Table 3: eight columns of coefficients, sta
 【Uncertainty shown as】band / stated range (no asterisks)
 【Grayscale-safe + chartjunk-free?】[Y/N]
 【Count check】N exhibits, each load-bearing? [Y/N]
-【Next step】jep-writing-style
+【Next step】jep-balance-and-objectivity
 ```

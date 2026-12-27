@@ -7,7 +7,7 @@ description: Use when writing the response document for an Academy of Management
 
 ## When to trigger
 
-- You have an AMR R&R (Major Revision) or a Reject & Resubmit you intend to pursue
+- You have an AMR R&R (Major or Minor Revision) you intend to pursue
 - The theory has been revised and you now need the response-to-reviewers document
 - You must adjudicate conflicting reviewer requests in writing
 
@@ -44,7 +44,7 @@ description: Use when writing the response document for an Academy of Management
   after and the differentiation from the nearest prior theory, framed against Whetten's
   What/How/Why/Who-Where-When (AMR 1989, DOI 10.5465/amr.1989.4308371).
 - **Sharpen constructs** if distinctiveness was challenged — redefine with scope conditions
-  per Suddaby's construct-clarity criteria (AMR 2010, DOI 10.5465/amr.2010.0419).
+  per Suddaby's construct-clarity criteria (AMR 2010, DOI 10.5465/amr.35.3.zok346).
 - **Keep the tone collegial.** AMR review is developmental and typically runs **multiple
   rounds**, with the bar rising each round; the response should read as a conversation among
   theorists. (At AMR's empirical sibling AMJ, "we ran additional analyses and the result is
@@ -85,7 +85,7 @@ Location: [Section X / Proposition Pn / p. Y]
 ## Output format
 
 ```
-【Decision being answered】R&R / Reject & Resubmit
+【Decision being answered】Major / Minor revision (letter's wording)
 【Theory revised first?】yes (summary of changes) / no → revise first
 【Coverage】every editor+reviewer comment has a numbered response: yes/no
 【Data offered?】must be: none

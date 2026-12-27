@@ -14,11 +14,11 @@ access terms before use, and verify any Psychological Bulletin-specific policy i
 | Standard / venue | Provider | Use |
 |------------------|----------|-----|
 | **MARS** (Meta-Analysis Reporting Standards) | APA Style / JARS | Required items for reporting a meta-analysis |
-| **PRISMA 2020** (statement + checklist + flow diagram) | PRISMA | Required for systematic reviews; the records-flow diagram |
+| **PRISMA 2020** (statement + checklist + flow diagram) | PRISMA | Accepted replacement for JARS/MARS (2026 guidelines); the records-flow diagram |
 | **JARS** (Journal Article Reporting Standards) | APA Style | Quantitative / mixed-methods reporting structure |
 | **PRISMA extensions** (PRISMA-S search, PRISMA-P protocol, PRISMA-NMA) | PRISMA | Search reporting; protocol; network meta-analysis |
 | **PROSPERO** | CRD, University of York | Prospective registration of the review protocol |
-| **OSF Registries** | Center for Open Science | Preregister protocol/analysis plan; deposit materials |
+| **OSF Registries** | Center for Open Science | Preregister protocol/analysis plan (data and materials go to a repository, see §6) |
 | **TOP Guidelines** | Center for Open Science | Transparency/openness levels APA journals adopt |
 
 ## 2. Systematic search & screening
@@ -73,9 +73,10 @@ access terms before use, and verify any Psychological Bulletin-specific policy i
 - Moderator / meta-regression bubble plots; colorblind-safe palettes; vector output (PDF/EPS)
 
 ## 6. Writing, references & transparency package
-- Format to **APA 7th edition**; **abstract ≤ 250 words**; reference managers (Zotero/BibTeX/EndNote)
-- Prepare a **masked** manuscript (no author clues; neutralize self-citations) plus a separate title page
-- Deposit the **database, codebook, and analysis scripts** to a trusted repository (OSF / institutional)
+- Format to **APA 7th edition**; **abstract ≤ 250 words** (2025 guidelines; no limit on the March-2026 page); reference managers (Zotero/BibTeX/EndNote)
+- Prepare a **masked** manuscript (no author clues; neutralize self-citations); author names and
+  contact details go in the portal's cover-letter box
+- Deposit the **database, codebook, and analysis scripts** to a trusted repository (Zenodo / Figshare / Dataverse / institutional)
   with a persistent identifier; state availability per the journal's transparency policy
 
 ## 7. Cautions
@@ -87,4 +88,4 @@ access terms before use, and verify any Psychological Bulletin-specific policy i
    models, not naive independence.
 4. **Probe publication bias seriously.** Run several complementary diagnostics; no single test settles it.
 5. **Verify volatile specifics** (TOP level, abstract/length, accepted types, fee/APC) on the official
-   APA page — they change; unverified items are marked 待核实.
+   APA page — they change; unverified items are marked 需复核 in the source map.

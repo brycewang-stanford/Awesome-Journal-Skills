@@ -13,8 +13,9 @@ CFP lets authors **upload supplementary material in files separate from the subm
 (formal proofs sketched in the paper, code snippets detailing an algorithm, methodological
 detail important for reproducibility), but **PC members are not required to read it**, so
 the paper must stand alone. (OSDI '26 allowed no supplement at all.) Accepted papers get
-**14 pages plus references**; whether the '27 final paper again allows appendices and the
-two-page Artifact Appendix of the '26 rules is 待核实.
+**14 pages plus references**; the '27 CFP states no appendix
+allowance for the final paper, and the two-page Artifact Appendix is a '26 rule with no '27
+counterpart published (read 2026-12-28).
 
 ## The three destinations
 
@@ -24,8 +25,8 @@ Every piece of material has exactly one correct home:
 |---|---|---|
 | 12-page reviewed body | Everything a reviewer needs to judge correctness and significance | Submission (December) |
 | Separate supplementary file (optional, unread by default) | Full proofs only sketched in the body, algorithm code snippets, reproducibility-grade method detail | Submission (December), anonymized |
-| Final-paper material (post-acceptance) | Depth for readers: restored detail, extended results, any appendix/Artifact Appendix the '27 final rules allow (待核实) | Final papers (June 3, 2027) |
-| Public artifact | Code, traces, configurations, raw data, runbooks | Archived by the May artifact deadline |
+| Final-paper material (post-acceptance) | Depth for readers: restored detail, extended results, any appendix/Artifact Appendix the '27 final rules allow (none stated on 2026-12-28) | Final papers (June 3, 2027) |
+| Public artifact | Code, traces, configurations, raw data, runbooks | Archived by the artifact deadline (May 8 in the '26 cycle; '27 not published) |
 
 The triage question for any candidate paragraph, proof, table, or figure: **"Does a
 skeptical reviewer need this to accept the paper?"** Yes → it earns body space, and
@@ -100,7 +101,7 @@ an unmentioned deferral is indistinguishable from a gap.
 
 ## The Artifact Appendix
 
-Under the OSDI '26 rules (the '27 final-paper rules are 待核实), papers that passed
+Under the OSDI '26 rules (no '27 artifact rules were out on 2026-12-28), papers that passed
 artifact evaluation could add up to two pages
 documenting the artifact in a standard format: what the artifact contains, hardware
 and software requirements, how to reproduce which claims. Treat it as the public,

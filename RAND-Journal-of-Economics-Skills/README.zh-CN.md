@@ -27,13 +27,13 @@ RJE 的约束维度与综合性顶刊（QJE）或方法类期刊（Econometrica�
 | 篇幅       | **硬性页数上限**：正文 <=40 页，总计 <=50 页，双倍行距             | 管理的是**页数**而非字数；投稿时强制执行           |
 | 摘要       | **<=100 词**                                                 | 不能用 250 词的摘要                            |
 | 投稿费     | 每篇文章 **US$200**，且自 2026 年 1 月 1 日起**不退还**           | 需预算；不要指望退款（付款前在投稿门户再确认）      |
-| 投稿门户    | **Wiley Research Exchange**（`wiley.atyponrex.com/journal/RAND`） | 自 2025 年 4 月 23 日起强制使用（取代 Editorial Express）|
-| 评审       | 编辑初筛（可能 desk reject）→ **两位匿名审稿人**                  | IO 卖点必须在第一页就清晰可见                    |
+| 投稿门户    | **Wiley Research Exchange**（`wiley.atyponrex.com/journal/RAND`） | 新投稿必用；2025 年 4 月 23 日前开始的投稿仍在 Editorial Express 处理|
+| 评审       | 编辑初筛（可能 desk reject）→ **两位匿名审稿人**；单向匿名        | IO 卖点必须在第一页就清晰可见                    |
 | 体例       | 作者—年份制，**不含页码**、**不含期号**，子小节**不编号**          | 编号/脚注式引用显得不合规                       |
 | 用词规则    | 因果用 because/as 而非 *since*；转折用 whereas/although 而非 *while*；用 **"article"** 而非 *"paper"* | 文字编辑会强制执行                 |
 | 补充材料    | **"一般情况下不鼓励"**；期刊不直接托管；可能被拒收                  | 核心结果应留在正文 + 附录                       |
 
-通用的"科研写作"或"经济学写作"Skill 包不会处理这些约束。所有易变的具体信息（编辑、确切投稿费、页数上限、门户 URL、数据政策）会随时间变化——请**到 rje.org 与 Wiley For Authors 页面核实**。本工具栈无法从官方页面确认的条目均标注为 **待核实**。
+通用的"科研写作"或"经济学写作"Skill 包不会处理这些约束。所有易变的具体信息（编辑、确切投稿费、页数上限、门户 URL、数据政策）会随时间变化——请**到 rje.org 与 Wiley For Authors 页面核实**。官方页面未说明的规则，本工具栈会直接写明。
 
 ---
 
@@ -110,12 +110,12 @@ rje-rebuttal
 | `rje-writing-style`              | 作者—年份引用 + RJE 用词规则                                            |
 | `rje-replication-and-data-policy`| 可复现材料包 + RJE 对补充材料的"不鼓励"规则                              |
 | `rje-review-process`             | 编辑初筛 → 两位匿名审稿人 → 主审编辑                                     |
-| `rje-submission`                 | 页数上限、100 词摘要、$100 投稿费、Wiley Research Exchange 投前自检       |
+| `rje-submission`                 | 页数上限、100 词摘要、200 美元投稿费、Wiley Research Exchange 投前自检       |
 | `rje-rebuttal`                   | 在硬性页数上限内回复两位审稿人 + 编辑                                     |
 
 ### 资源
 
-- [`resources/official-source-map.md`](resources/official-source-map.md) —— 每条事实背后的 RJE / Wiley 官方 URL，含访问日期与 待核实 标记
+- [`resources/official-source-map.md`](resources/official-source-map.md) —— 每条事实背后的 RJE / Wiley 官方 URL，含访问日期
 - [`resources/external_tools.md`](resources/external_tools.md) —— IO 数据源（Nielsen/Kilts、FSRDC、FCC/FERC/DOT/CMS）与 Stata / R / Python 包（`pyblp`、`BLPestimatoR`、`csdid`、`fixest`）
 
 ---
@@ -125,7 +125,7 @@ rje-rebuttal
 | 维度       | RJE                                | QJE（综合性）              | Econometrica          |
 |----------|------------------------------------|--------------------------|-----------------------|
 | 范围      | 狭窄——产业组织                       | 全经济学、综合性           | 方法 / 理论            |
-| 篇幅控制   | **硬性页数上限**（40/50 页）          | 无硬上限；超长附录          | 无硬上限               |
+| 篇幅控制   | **硬性页数上限**（40/50 页）          | 无硬上限；超长附录          | 45 页（含参考文献与附录） |
 | 主打      | 市场/企业机制 + 福利启示              | 一个大的实证微观问题        | 一个方法 / 定理        |
 | 方法      | 结构式**或**简约式 IO                | 自然实验、图形优先          | 估计量性质             |
 | 体例      | 作者—年份，不含页码/期号              | 作者—年份（Chicago）       | 定理—证明式严谨        |
@@ -136,7 +136,7 @@ rje-rebuttal
 
 - 不替你写出可直接投稿的稿件
 - 不模拟任何具体编辑或审稿人的口味
-- 不臆断易变元数据（现任编辑、确切投稿费、页数上限、数据政策）——请到 rje.org 核实；未确认条目标注 待核实
+- 不臆断易变元数据（现任编辑、确切投稿费、页数上限、数据政策）——请到 rje.org 核实
 - 不评判你的 IO 问题是否真正"一阶重要"——这是研究者自己的判断
 
 ---

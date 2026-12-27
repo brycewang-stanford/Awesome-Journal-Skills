@@ -61,7 +61,7 @@ If you have published in the field, the survey must **not** read as a retrospect
 - Comprehensiveness theatre: equal-length summaries of every paper (no editorial judgment)
 - Vote-counting conflicting results instead of weighing credibility and estimand
 - Strawmanning the camp the author disagrees with
-- A survey that doubles as the author's CV (the most-punished JEL balance failure)
+- A survey that doubles as the author's CV (a serious balance failure)
 - Declaring a live controversy "resolved" by assertion rather than by laying out the evidentiary state
 - Crediting the popularizer of an idea over its originator
 

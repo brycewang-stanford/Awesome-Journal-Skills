@@ -77,8 +77,8 @@ which claims cannot be evaluated. Contact the chairs early about unusual hardwar
 [Mapping]     an explicit table: paper claim/figure -> script -> expected result (+ tolerance)
 [Scaling kit] scripts that sweep thread/core count and emit the paper's curve on the eval machine
 [Provenance]  exact hardware used, compiler/flags, driver versions, seeds, pinning policy
-[License]     an OSI-approved license so the artifact can be badged Reusable
-[Archive]     deposit in a DOI-issuing repository (Zenodo/figshare/Software Heritage) for Available
+[License]     an OSI-approved license (the 2027 page states no license rule, but reuse needs one)
+[Archive]     deposit in a DOI-issuing repository (Zenodo/figshare/Dryad) for Available
 ```
 
 ## Anonymized review artifact vs. badge artifact

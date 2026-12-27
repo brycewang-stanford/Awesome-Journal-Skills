@@ -38,7 +38,7 @@ Cell editors reject **most submissions before review**. The bar is **conceptual 
 | Figures over budget; fonts/colors/stats reporting off       | `cell-figures`      |
 | No Key Resources Table / Resource Availability incomplete   | `cell-star-methods` |
 | No data/code deposition plan or accessions                  | `cell-data`         |
-| References not in Cell author–date style                    | `cell-citation`     |
+| References not in Cell numbered superscript style           | `cell-citation`     |
 | About to submit; need a preflight + cover letter            | `cell-submission`   |
 | Received reviews / a revision decision                      | `cell-rebuttal`     |
 
@@ -52,7 +52,7 @@ Cell editors reject **most submissions before review**. The bar is **conceptual 
 6. `cell-data` — data / code deposition and the availability statement
 7. `cell-summary` — the ≤150-word Summary (late polish)
 8. `cell-highlights` — Highlights + eTOC blurb + Graphical Abstract (late polish)
-9. `cell-citation` — author–date reference pass
+9. `cell-citation` — numbered-superscript reference pass
 10. `cell-submission` — cover letter + preflight
 11. `cell-rebuttal` — after review
 
@@ -65,7 +65,7 @@ Cell editors reject **most submissions before review**. The bar is **conceptual 
 - "I have no Graphical Abstract / my Highlights are full sentences" → `cell-highlights`
 - "My Methods is a free-text section" → `cell-star-methods` (Cell uses STAR Methods)
 - "My antibodies/strains/software aren't tabulated" → `cell-star-methods` (Key Resources Table)
-- "My refs are numbered by appearance" → `cell-citation` (Cell is author–date)
+- "My refs are author–date" → `cell-citation` (Cell has used superscript numbers since October 2022)
 - "No GEO/PDB accession yet" → `cell-data`
 
 ## How Cell differs from its siblings and from Nature/Science
@@ -73,7 +73,7 @@ Cell editors reject **most submissions before review**. The bar is **conceptual 
 - **Cell** vs **Molecular Cell**: Molecular Cell wants the same rigor focused on a **molecular mechanism** in a narrower domain (gene expression, DNA/RNA, signaling, proteostasis). If the broad cross-field implication is thin but the molecular mechanism is deep, route to Molecular Cell.
 - **Cell** vs **Cell Reports**: Cell Reports is **more accepting** — solid, complete, but less broadly transformative work fits there. A common, honest outcome.
 - **Cell** vs **Cell Reports Medicine**: translational / clinically oriented complete stories.
-- **Cell** vs **Nature/Science**: all three gate on broad significance, but Cell most explicitly demands **mechanistic completeness** ("a complete story") and uses **author–date** references (opposite of Science's numbered-by-appearance), a **Summary** (not a one-sentence summary), **Highlights**, an **eTOC/In Brief blurb**, a **Graphical Abstract**, and **STAR Methods**. Do not port a Nature/Science manuscript over without these conversions.
+- **Cell** vs **Nature/Science**: all three gate on broad significance, but Cell most explicitly demands **mechanistic completeness** ("a complete story") and uses a **Summary** (not a one-sentence summary), **Highlights**, an **eTOC/In Brief blurb**, a **Graphical Abstract**, and **STAR Methods**. Do not port a Nature/Science manuscript over without these conversions.
 
 ## Stage tracker (fill and re-run the router)
 
@@ -95,7 +95,7 @@ STAR Methods + KRT + QSA      [todo]        cell-star-methods
 data / code deposition        [todo]        cell-data
 Summary (≤150 words)          [todo]        cell-summary       (late)
 Highlights / eTOC / GA        [todo]        cell-highlights    (late)
-author–date references        [todo]        cell-citation      (late)
+numbered references           [todo]        cell-citation      (late)
 cover letter + preflight      [todo]        cell-submission
 reviews / revision            [—]           cell-rebuttal
 

@@ -56,7 +56,7 @@ Name explicitly which applies:
 - **Declarative and specific**: "Protein X drives Y by mechanism Z" beats "Insights into Y."
 - The noun phrase carries the mechanism, not just the system.
 - Avoid "Towards", "A study of", "Characterization of", "Novel".
-- Cell titles are short and often name the molecular actor and the effect.
+- Cell titles are short — 10–12 words and no more than 85 characters including spaces in the final file requirements — and often name the molecular actor and the effect.
 
 ## Narrative anti-frames (rewrite these)
 

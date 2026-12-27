@@ -21,7 +21,9 @@ only**; Phonological Analysis is no longer listed as a section.
     under **9,000** (same counting). Language and Public Policy and Language Revitalization and
     Documentation: as General Research Article. Teaching Linguistics **10,000** (excluding references and
     appendices). Perspectives **10,000** and Commentary / Rejoinder **5,000**, both including references and
-    appendices. By invitation only: Review Article **5,000** (excluding references), Book Review
+    appendices; Commentaries are selected from submissions, and abstracts of up to three pages may be sent
+    first (re-read 2026-12-28). A separate **Commentaries** section (Discussions, Replies/Responses, Letters
+    to the Editor) allows **5,000**. By invitation only: Review Article **5,000** (excluding references), Book Review
     **2,000–4,000**.
   - **Every article submitted** needs an abstract (**maximum 200 words**), **5-7 keywords**, and a **cover
     letter**. Book Reviews and Rejoinders should carry no abstract or keywords.

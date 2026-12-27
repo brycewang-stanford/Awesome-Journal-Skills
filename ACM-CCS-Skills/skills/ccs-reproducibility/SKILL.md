@@ -36,7 +36,7 @@ expects this cycle. For CCS 2027, artifacts behind the registered anonymous URL 
 | Cryptographic protocol | Reference implementation and test vectors | Spec plus test vectors if the implementation is embargoed |
 
 Claiming an artifact is unavailable without a reason CCS accepts (a license, a disclosure
-embargo, subject safety) reads as evasion; state the specific reason and offer the closest
+embargo, subject safety, premature-release risk) reads as evasion; state the specific reason and offer the closest
 shareable substitute.
 
 ## Vignette: a measurement paper on vulnerable hosts

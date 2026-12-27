@@ -5,7 +5,7 @@ description: Use when hardening reproducibility evidence for a UAI paper, includ
 
 # UAI Reproducibility
 
-The UAI 2027 call imposes no formal reproducibility checklist (待核实 each cycle), but it
+The UAI 2027 call imposes no formal reproducibility checklist (read 2026-12-28; recheck each cycle), but it
 strongly encourages code and data availability, and the 2027 submission instructions say
 reproducibility will be considered alongside whether claims are supported by convincing
 evidence. They also require an AI-use statement, so log AI-generated code, proofs or

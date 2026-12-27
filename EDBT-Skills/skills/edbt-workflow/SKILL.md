@@ -27,7 +27,7 @@ Each EDBT cycle runs the same five-step arc (confirmed for EDBT 2027; reverify d
 [5] Notification #2        accept / reject on the revision
 ```
 
-The **revise** branch is a genuine in-cycle revise-and-resubmit re-read by the same reviewers — plan
+The **revise** branch is a genuine in-cycle revise-and-resubmit with a second round of reviews — plan
 for it, do not treat it as a formality. Papers accepted in **all three** cycles present at the same
 conference: the 2027 call says so explicitly, and the 2026 call did too.
 
@@ -53,15 +53,15 @@ for that call; do not shift these dates by a year.
 
 ## Milestones
 
-- **Venue fit + shape:** confirm EDBT over SIGMOD/VLDB/ICDE/ICDT and pick Regular / Experiments-&-
-  Analysis / Vision (`edbt-topic-selection`).
+- **Venue fit + shape:** confirm EDBT over SIGMOD/VLDB/ICDE/ICDT and pick Regular / short /
+  Experiments-&-Analysis / Vision (`edbt-topic-selection`).
 - **Evidence lock:** freeze workloads, datasets, baselines, measurements, and the artifact contents.
 - **Cycle choice:** commit to a cycle and back-plan from its deadline.
 - **Submission:** upload the PDF and artifact to Microsoft CMT.
 - **Author feedback:** answer the initial reviews concisely in the feedback window
   (`edbt-author-response`).
 - **Revise (if issued):** execute the revised paper plus a point-by-point change letter within the
-  in-cycle window, re-read by the original reviewers.
+  in-cycle window; it then gets a second round of reviews.
 - **Decision:** archive reviews, responses, and every submitted version.
 - **Acceptance:** prepare the OpenProceedings camera-ready, finalize the artifact and its DOI
   archive, register, and present at the edition.

@@ -7,9 +7,9 @@ description: Use when deciding which jams-* sub-skill to invoke next, or when se
 
 ## Overview
 
-This is the router. It tells you **which jams-* skill to use at the current stage** of a manuscript aimed at the *Journal of the Academy of Marketing Science* (JAMS) — the flagship journal of the **Academy of Marketing Science (AMS)**, published by **Springer** (ISSN 0092-0703 print / 1552-7824 online; bimonthly). JAMS is the broad **marketing-science** outlet: marketing strategy, B2B/industrial marketing, services, retailing, channels, sales, branding, innovation, the marketing–finance interface, and consumer behavior. Its defining tradition is **managerial relevance married to strong method** — every paper is expected to advance theory *and* tell a manager (or policy maker) something they can act on.
+This is the router. It tells you **which jams-* skill to use at the current stage** of a manuscript aimed at the *Journal of the Academy of Marketing Science* (JAMS) — the flagship journal of the **Academy of Marketing Science (AMS)**, published by **Springer** (ISSN 0092-0703 print / 1552-7824 online; bimonthly). JAMS is the broad **marketing-science** outlet: marketing strategy, B2B/industrial marketing, services, retailing, channels, sales, branding, innovation, the marketing–finance interface, and consumer behavior. Its defining tradition is **managerial relevance married to strong method** — this pack advises every paper to advance theory *and* tell a manager (or policy maker) something they can act on (the journal's own criterion is a contribution to "the science and/or practice of marketing").
 
-Default assumption: unless the user says otherwise, treat the target as JAMS. Operational tells that you are at JAMS and not a sibling: submission runs through **Springer Editorial Manager**; review is **double-anonymized** (fully blinded manuscript + separate title page with ORCID); the house citation style is **APA**; and the contribution test is explicitly **dual** — theory contribution *and* "what should a manager do." Co-Editors-in-Chief Stephanie M. Noble and Charles H. Noble (University of Tennessee) lead the journal (re-verified 2026-12-27). Re-verify volatile specifics on the Springer journal page (link.springer.com/journal/11747).
+Default assumption: unless the user says otherwise, treat the target as JAMS. Operational tells that you are at JAMS and not a sibling: submission runs through **Springer Editorial Manager**; review is **double-anonymized** (fully blinded manuscript + separate title page with ORCID); the house citation style is **APA**; and the contribution is judged on advancing "the science and/or practice of marketing". Co-Editors-in-Chief Stephanie M. Noble and Charles H. Noble (University of Tennessee) lead the journal (re-verified 2026-12-27). Re-verify volatile specifics on the Springer journal page (link.springer.com/journal/11747).
 
 ## When to trigger
 
@@ -83,7 +83,7 @@ else:                                -> jams-topic-selection
 
 - Treating JAMS as interchangeable with JM (AMA strategy outlet), JMR (methods/measurement), Marketing Science (analytical modeling), or JCR (consumer/interpretive)
 - Polishing prose before the theory, design, and managerial takeaway are stable
-- Skipping the managerial contribution and submitting a "theory only" paper — JAMS reviewers ask for both
+- Skipping the managerial contribution and submitting a "theory only" paper without checking that the theory carries it alone (JAMS's criterion is "science and/or practice")
 - Letting `jams-tables-figures` polish exhibits while estimation is still moving
 - Quoting volatile process facts (fees, limits, editors) as permanent rather than re-verifying
 

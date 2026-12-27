@@ -42,7 +42,7 @@ Although the deposit is required **on acceptance** (Replication and Disclosure P
 
 ## Fees / Open Option
 
-No mandatory submission or publication fee for standard subscription publication. **Open Option** (gold OA) is optional: a one-time **US$3,000** fee charged only after acceptance, before publication; it does not affect peer review.
+No mandatory submission or publication fee for standard subscription publication. **Open Option** (gold OA) is optional: a one-time **US$3,150** fee (guidelines via search rendering, 2026-12-28) charged only after acceptance, before publication; it does not affect peer review.
 
 ## Checklist
 
@@ -53,7 +53,7 @@ No mandatory submission or publication fee for standard subscription publication
 - [ ] Cover letter (Editor/AE-only) with self-overlap disclosure
 - [ ] 2 preferred AEs and 3 preferred reviewers suggested
 - [ ] Replication package assembled (code + licensed-data access/build)
-- [ ] Open Option decision noted (US$3,000, post-acceptance, optional)
+- [ ] Open Option decision noted (US$3,150, post-acceptance, optional)
 
 ## Automated preflight (run this first)
 
@@ -112,6 +112,6 @@ Map each output file to its manuscript exhibit by name; a reviewer or the AE sho
 【Front matter】abstract ≤200w; 3–6 keywords; INFORMS format
 【Handlers】2 preferred AEs + 3 reviewers; cover letter (Editor/AE-only)
 【Replication】code + data access/build ready
-【Fees】subscription (none) / Open Option US$3,000
+【Fees】subscription (none) / Open Option US$3,150
 【Next step】mksc-review-process
 ```

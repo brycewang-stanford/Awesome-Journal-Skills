@@ -10,7 +10,7 @@ interaction technique, an enabling piece of hardware, a toolkit or authoring sys
 or an algorithm that makes a previously impossible interaction possible. The venue
 grew out of demo culture and still reviews like it — the implicit first question is
 "what did you build, and can I imagine holding it?" Use this skill before any UIST
-plan is made; the March deadline punishes late routing discoveries.
+plan is made; the spring deadline punishes late routing discoveries.
 
 ## The artifact-subtraction test
 
@@ -51,7 +51,7 @@ Score each row 0-2 and be suspicious of any total under 8:
 [ ] Demonstrability: the contribution is visible in under three minutes of video
 [ ] Evaluation match: the planned evidence measures what the artifact claims (see uist-experiments)
 [ ] Community reuse: a builder could take the technique/toolkit and make something you didn't anticipate
-[ ] Timing: buildable and evaluable before the late-March abstract/paper deadlines
+[ ] Timing: buildable and evaluable before the spring abstract/paper deadlines (2027: March 31 / April 7)
 ```
 
 ## Where UIST-adjacent work actually belongs
@@ -117,7 +117,7 @@ Routing is cheapest at conception and expensive after a rejection. Three checkpo
 - The 2026 CFP was re-verified directly on 2026-11-24. UIST 2026 (Detroit,
   November 2-5, 2026) has met and all its tracks are closed, so a routing decision
   made today targets **UIST 2027** (Vienna, October 26-29, 2027; announced Papers
-  deadlines abstract March 31, full paper April 7, supplementary April 9) — its CFP is
+  deadlines abstract March 31, full paper April 7, supplementary April 9, each 5:00 PM Vienna time) — its CFP is
   not yet published, so its adjunct-track dates and format rules are still unknown.
 - Short papers (5 pages) exist for smaller-but-complete contributions; routing a
   half-built system to a short paper is legitimate, padding it to 10 pages is not.

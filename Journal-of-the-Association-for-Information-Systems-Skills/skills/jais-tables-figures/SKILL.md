@@ -15,7 +15,7 @@ description: Use when building the exhibits of a Journal of the Association for 
 
 ## The JAIS-specific constraint: the body must stand alone
 
-JAIS instructs that the article body may include **"text, tables, and figures only"** and that **"the body should function as a standalone document"**; complex materials go in separate files, and **links and multimedia belong in appendices** (检索于 2026-06；以官网为准). This is a real design constraint: every claim a reviewer needs to evaluate must be readable inside the body, on paper, without clicking out. Design exhibits that work in static, printed form.
+JAIS instructs that the article body may include **"text, tables, and figures only"** and that the body **"should represent a stand-alone document"**; complex materials go in separate files, and **links and multimedia belong in appendices** (检索于 2026-06；以官网为准). This is a real design constraint: every claim a reviewer needs to evaluate must be readable inside the body, on paper, without clicking out. Design exhibits that work in static, printed form.
 
 ## The theory figure earns its place at JAIS
 
@@ -41,7 +41,7 @@ Tables and figures are a common place double-blind anonymity leaks: a screenshot
 
 ## Style and reporting norms
 
-- **APA 7th edition** governs table/figure formatting and notes (JAIS's required reference style) (检索于 2026-06；以官网为准).
+- The **JAIS Style Guide** sets the table format and overrides APA 7th where they differ: thin border lines between cells, bold header row, caption above tables and below figures, table notes in the last row; landscape exhibits go to the appendix (read 2026-12-28).
 - Report **effect sizes / magnitudes**, not significance stars alone; precision (SEs, CIs) belongs in the exhibit.
 - Keep figures legible in grayscale print; do not rely on color or interactivity to convey meaning.
 - Number and reference every exhibit in the text; an exhibit the prose never points to is noise.
@@ -74,7 +74,7 @@ See a full fitted-result → exhibit chain in the [JF execution walkthrough](../
 - [ ] SEM paper includes the required correlation/covariance matrix + descriptives (appendix)
 - [ ] Theory figure and propositions table agree with the prose
 - [ ] Magnitudes/effect sizes reported with precision, not stars alone
-- [ ] APA 7th formatting; legible in grayscale; every exhibit referenced in text
+- [ ] JAIS Style Guide table format; legible in grayscale; every exhibit referenced in text
 - [ ] Exhibits trimmed so the manuscript stays within the length budget
 
 ## Worked vignette: the figure that breaks the standalone rule (illustrative)
@@ -97,7 +97,7 @@ A design-science team showcases its artifact with an interactive dashboard hoste
 【Exhibit inventory】measurement / results / event-study / artifact / framework / data-structure
 【SEM matrix】correlation/covariance + descriptives present: yes/fix
 【Reporting】effect sizes + precision (not stars only): yes/fix
-【Style】APA 7th; grayscale-legible; all referenced: pass/fix
+【Style】JAIS Style Guide tables; grayscale-legible; all referenced: pass/fix
 【Length impact】within ~15k words / 65pp: yes/trim
 【Next skill】jais-writing-style
 ```

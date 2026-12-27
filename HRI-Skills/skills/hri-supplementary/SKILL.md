@@ -40,8 +40,8 @@ Ask of every piece of content: **could a reviewer reach the accept/reject decisi
 this?**
 
 - **No → it belongs in the 8-page body.** The core design, the study design, the primary results and
-  their effect sizes, the main figures, and the central limitation must be *in the paper*. Reviewers
-  are not required to read the supplement to judge the paper, and decision-critical material hidden
+  their effect sizes, the main figures, and the central limitation must be *in the paper*. The HRI 2027
+  call says full papers must stand on their own without the appendix, and decision-critical material hidden
   in an appendix is effectively invisible.
 - **Yes → it can go to the supplement.** Full instrument text, tables of supplementary data, apparatus
   figures, and implementation detail live outside the body. **Additional analyses and results may not**:

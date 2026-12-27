@@ -6,8 +6,8 @@ description: Use when building the reproducibility story for an ATC (ACM SIGOPS 
 # ATC Reproducibility
 
 Build the reproducibility story alongside the system, not at the deadline. ATC has an active
-artifact culture inherited from USENIX: reviewers expect a runnable, anonymized artifact at review
-time, and after acceptance an Artifact Evaluation Committee awards **Available / Functional /
+artifact culture inherited from USENIX: an anonymized artifact at review time is
+optional, but the 2027 call says submissions are valued more highly with one, and after acceptance an Artifact Evaluation Committee awards **Available / Functional /
 Reproduced** badges (see `atc-artifact-evaluation`). The through-line is that a systems result other
 people can re-run is worth more than one they must take on faith — and systems provenance cannot be
 reconstructed after the fact.

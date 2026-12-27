@@ -11,7 +11,7 @@ This is the router. It does not do the work of any specialized skill; it tells y
 
 Default assumption: unless you say the target is a different outlet, work to JFE's culture — nuts-and-bolts methodological rigor, exhaustive robustness, and credible identification. JFE papers are typically more technical, longer, and more robustness-heavy than JF, and the referee culture rewards thoroughness over a single clever result.
 
-JFE at a glance (verify on jfinec.com): Elsevier/North-Holland, ISSN 0304-405X, founded 1974 by Michael C. Jensen; Editor-in-Chief Toni M. Whited (Michigan) with co-editors at Kellogg, Wharton, and NYU Stern; submit via **editorialmanager.com/finec** with a **US$850** fee (discounted by referee-earned submission rights; no fee on R&R); **100-word abstract**, double-spaced author-date format; mandatory **code + non-proprietary-data** deposit to Mendeley Data for post-2021 submissions; the **Jensen Prize** (corp fin) and **Fama-DFA Prize** (asset pricing) are its best-paper awards.
+JFE at a glance (verify on jfinec.com): Elsevier/North-Holland, ISSN 0304-405X, founded 1974 by Michael C. Jensen; Editor-in-Chief Toni M. Whited (Michigan) with co-editors at Kellogg, Wharton, and NYU Stern; submit via **editorialmanager.com/finec** with a **US$850** fee (discounted by referee-earned submission rights; no fee on R&R); **100-word abstract**, double-spaced author-date format; mandatory **code + non-proprietary-data** deposit to Mendeley Data at acceptance; the **Jensen Prize** (corp fin) and **Fama-DFA Prize** (asset pricing) are its best-paper awards.
 
 ## When to trigger
 

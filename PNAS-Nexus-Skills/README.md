@@ -46,7 +46,7 @@ PNAS Nexus imposes constraints that differ materially from flagship PNAS — and
 | Scope                     | Broad & explicitly cross-disciplinary; board spans NAS + NAE + NAM | Write for a reader in *another* division                    |
 | Significance Statement    | **50–120 words** (note the **minimum**), broad audience       | A too-short statement is non-compliant, not just a too-long one |
 | Abstract                  | **≤250 words**, single paragraph, **no headings**             | Quantify at least one result                                |
-| Length                    | **Page-based** (Research Report 6 pp pref / 12 max ≈ 4,000 words, 50 refs, 4 items) by article type | Captions, legends, abstract, and significance all count     |
+| Length                    | **Page-based** (Research Report 6 pp pref ≈ 4,000 words, 50 refs, 4 items; 12 pp max) by article type | Captions, legends, abstract, and significance all count     |
 | Methods location          | **Materials and Methods kept in the main text**               | Cannot be provided solely as Supporting Information         |
 | Data & code               | **Mandatory** public-repository deposition on publication; raw images retained; `[dataset]` citations; non-compliance → rejection/retraction | Build the deposition package as you go                      |
 | References                | **Any readable style at submission**                          | Don't burn effort house-styling up front — just be clean and complete |
@@ -133,7 +133,7 @@ pnasnexus-rebuttal       (after review)
 
 ### Resources
 
-- [`resources/official-source-map.md`](resources/official-source-map.md) — the authoritative fact-of-record (editors, APC, licenses, length, policy) with access dates and 待核实 flags
+- [`resources/official-source-map.md`](resources/official-source-map.md) — the authoritative fact-of-record (editors, APC, licenses, length, policy) with access dates and volatile items
 - [`resources/external_tools.md`](resources/external_tools.md) — OA/APC pages, deposition repositories, reporting standards, figure/stats tooling, official PNAS Nexus pages
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) — **real, web-verified PNAS Nexus articles** (`10.1093/pnasnexus/…` DOIs) across the three divisions, with a sibling-confusion guard
 - [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) — before→after of the Significance Statement + abstract (fictional teaching example)
@@ -166,9 +166,9 @@ targets (word/page counts, item limits, fees, license options, policy rules) ref
 author guidelines at the time of writing (**access date 2026-06-23**) and are recorded with sources in
 [`resources/official-source-map.md`](resources/official-source-map.md) — **always confirm against the
 current [PNAS Nexus author guidelines](https://academic.oup.com/pnasnexus/pages/general-instructions)**
-before submitting. The **APC is region/category-personalized** and **must be confirmed live** in
-OUP's calculator; OUP publishes no fixed figure (public third-party trackers disagree, ≈US$2,200–4,200),
-and the billed amount varies by region/category and may be waived or discounted. Editors rotate;
+before submitting. The **APC is USD 3,599 (Brief Report USD 2,101)** in OUP's charge table
+(archive copy of 2026-07-02, read 2026-12-28); it varies by category, is discounted or waived by country, and
+**must be confirmed live** in OUP's calculator. Editors rotate;
 re-verify the sitting editor-in-chief at submission time.
 
 ---

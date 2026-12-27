@@ -116,8 +116,9 @@ Papers people reflexively call "NDSS papers" that are not — do not cite them a
   matter is NDSS-typical; this paper is not NDSS.
 - **"The Matter of Heartbleed"** — the canonical Heartbleed measurement study is IMC 2014.
   Internet-scale measurement often routes to IMC when there is no adversarial contribution.
-- **SoK papers** — the `SoK:` systematization lane belongs to IEEE S&P; NDSS has no
-  equivalent labeled track, so do not promise reviewers an "NDSS SoK."
+- **SoK papers** — the best-known labeled `SoK:` lane is IEEE S&P's. NDSS has no separate track,
+  but its 2027 CFP puts systematization papers in scope with an optional "SoK:" prefix, so
+  check each SoK's venue before citing it as NDSS.
 
 ## Adding a new exemplar
 

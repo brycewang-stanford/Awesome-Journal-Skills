@@ -126,7 +126,7 @@ The authors answer for the accuracy of AI-assisted citations, methods, and text.
 | Template altered (margins, shrunk font, wrong class) | Named desk-reject ground | Recompile with the clean VGTC template; recover space editorially |
 | Author added after the abstract deadline | Not permitted | Nothing fixes this post-abstract; finalize authorship before 21 March 2027 |
 | Identity leak in a double-blind PDF, video, or repo link | Anonymity violation | Re-anonymize and re-host; scrub PDF and video metadata |
-| Supplemental video unplayable / wrong codec | Reviewers cannot assess it | Re-encode to the required format before the supplemental deadline |
+| Supplemental video unplayable / wrong codec | Reviewers cannot assess it | Re-encode to a widely playable format before the supplemental deadline |
 | Same or similar work under review at another venue | Strictly forbidden; rejected early in review | Withdraw one before submitting |
 
 ## Final-week order of operations

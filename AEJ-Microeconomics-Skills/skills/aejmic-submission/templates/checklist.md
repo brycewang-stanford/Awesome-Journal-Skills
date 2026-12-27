@@ -2,7 +2,7 @@
 
 A last-pass checklist for an *American Economic Journal: Microeconomics* (AEJ: Micro)
 manuscript before submitting via the AEA ScholarOne system. AEJ: Micro is the AEA's
-theory-first microeconomics journal (founded 2009 — 待核实, quarterly; submissions **author-anonymized** under the AEA's 2026 review RCT).
+theory-first microeconomics journal (first issue February 2009, quarterly; submissions **author-anonymized** under the AEA's 2026 review RCT).
 Verify volatile specifics (submission fee, abstract limit, current Data Editor, co-editor
 list) on the official AEA author pages — 检索于 2026-11-24；以官网为准.
 
@@ -19,13 +19,13 @@ list) on the official AEA author pages — 检索于 2026-11-24；以官网为�
 
 ## 3. Front matter
 - [ ] **Abstract ≤100 words** (hard limit)
-- [ ] **JEL codes** present (customary per AEA practice — not stated as a rule on the current pages; also routes to the right co-editor)
+- [ ] **JEL codes** present (customary per AEA practice — not stated as a rule on the current pages)
 - [ ] Keywords present
 - [ ] Within the 45-page recommendation at ≥12-point, 1.5 spacing, 1-inch margins, pages numbered (incl. references and in-paper appendices)
 
 ## 4. Results & proofs
 - [ ] Main results stated as **numbered** propositions/theorems, self-contained
-- [ ] Key proofs in the paper (main text or appendix); none exiled to supplementary files
+- [ ] Proofs of all formal results in the paper (main text or in-paper appendix); none only in the Supplemental Appendix
 - [ ] Each proof matches exactly what its proposition claims; no "it can be shown"
 
 ## 5. House statistical presentation (any empirical/experimental content)
@@ -45,5 +45,5 @@ list) on the official AEA author pages — 检索于 2026-11-24；以官网为�
 
 ## 8. Declarations & final
 - [ ] One Disclosure Statement PDF per coauthor (AEA policy; incomplete submissions are not reviewed)
-- [ ] Confirmed not under review elsewhere; AI not listed as an author
+- [ ] Confirmed not under review elsewhere; AI not listed as an author; any AI use described in the submission form
 - [ ] Co-author sign-off; corresponding author designated

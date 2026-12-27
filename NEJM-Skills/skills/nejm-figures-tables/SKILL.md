@@ -49,7 +49,7 @@ The flow diagram is mandatory for trials (see `nejm-reporting`): Enrollment → 
 
 ## Display-item budget and placement
 
-The ~2700-word Original Article format imposes a hard display-item budget. Main-paper slots go to what a clinician needs to judge the trial: Table 1, the primary-outcome figure (often Kaplan–Meier), the subgroup forest plot, and a safety table. Everything else moves to the **supplementary appendix** — which NEJM reviewers do read.
+An Original Article may carry **at most 5 tables and figures** in total (3 for a Brief Report). Main-paper slots go to what a clinician needs to judge the trial: Table 1, the primary-outcome figure (often Kaplan–Meier), the subgroup forest plot, and a safety table. Everything else moves to the **supplementary appendix** — which NEJM reviewers do read.
 
 - [ ] Every display item is cited in the text, in numerical order; an uncited item gets cut.
 - [ ] One message per figure — split or simplify a panel that needs a paragraph of caption.

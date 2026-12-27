@@ -16,7 +16,7 @@ perspective pieces** across all of psychology. Historically the home of major me
 and reform work, PoPS rewards a **field-shaping synthesis or argument**, not a primary empirical study.
 The pack keeps the manuscript distinct from *Psychological Science*, *Psychological Bulletin*, *Annual
 Review of Psychology*, and *Current Directions*, and treats exemplary open science as a first-class
-requirement.
+goal (the journal's own written rule covers only original data).
 
 **Official basis checked 2026-06** (re-check volatile details before submission): see [`resources/official-source-map.md`](resources/official-source-map.md).
 
@@ -28,7 +28,7 @@ requirement.
 | Contribution route | **Stand-alone** (proposal optional) vs. **cooperative / miscellaneous** (proposal required); a warm proposal reply is not an acceptance |
 | Organizing argument | The piece needs a real **spine** (taxonomy / unifying theory / reframe), or it fails as an annotated bibliography |
 | Balance | Field-spanning coverage, steelmanned camps, and **reform-minded but evidence-based** critique |
-| Open science | PoPS is an open-science leader; deposits, reproducible meta-science protocols, and disclosure are exemplary, not optional |
+| Open science | Original data must be in a repository (the journal's rule); reproducible meta-science protocols and full disclosure are this pack's standard, because PoPS published much of the reform literature |
 | Sibling boundary | Must explain why not *Psychological Science*, *Psychological Bulletin*, *Annual Review of Psychology*, or *Current Directions* |
 | Source discipline | Current process facts are cited or marked 待核实 |
 

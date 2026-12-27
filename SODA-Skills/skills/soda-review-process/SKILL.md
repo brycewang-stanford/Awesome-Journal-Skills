@@ -26,7 +26,7 @@ more again (both reported, not SIAM figures).
 | By September 1 | Initial reviews released | Read for factual errors first, opinions second |
 | September 4 | Responses due | Three days; preparation happened in August (`soda-author-response`) |
 | September-October | PC discussion and ranking | Reviews are debated; the response is evidence in that debate |
-| October | Decisions + final instructions | Accept/reject; no shepherding tier by default (待核实 per cycle) |
+| October | Decisions + final instructions | Accept/reject; the pages read describe no shepherding tier |
 
 ## Who reads you: the subreviewer economy
 

@@ -24,9 +24,9 @@ availability, not writing.
 | August 7 | Camera-ready | Public artifacts ready to ship simultaneously |
 | October 6-9 | Conference, San Francisco | Presenter, visa, poster all handled |
 
-**Live-phase note:** re-checked 2026-12-27 — the 2026 cycle is complete (the
+**Live-phase note:** re-checked 2026-12-28 — the 2026 cycle is complete (the
 conference met October 6-9). If you are planning fresh work, you are planning **COLM
-2027**: its dates are unannounced (待核实; no call on `colm.cc` yet), but its admission
+2027**: its dates are unannounced (no call on `colm.cc` yet), but its admission
 policy (COLM blog, December 16, 2026) says abstracts will be due *several weeks* before full
 papers, not five days. If the full-paper deadline stays near late March, which is only a
 working assumption, the abstract could fall in February or early March. Watch `colm.cc`
@@ -68,8 +68,8 @@ compute begged for in March.
   how many submissions each person is on. At most 5 per author are admitted to review, and
   admitted papers owe a submission fee, so name who pays.
 - **A reciprocal-reviewing map** — who is nominated for which submission across
-  the *whole group's* March portfolio; the same person cannot cover two papers,
-  and anyone on 4+ submissions is drafted into the pool regardless.
+  the *whole group's* March portfolio; the same person cannot cover two papers
+  unless no other author qualifies or the others already serve in other roles, and anyone on 4+ submissions is drafted into the pool regardless.
 - **A policy checklist per co-author** — OpenReview profile, Code of Ethics
   acknowledgment, LLM-usage disclosure input. These are the tasks only their
   owners can do, which is what makes them deadline risks.
@@ -122,12 +122,12 @@ misses March or is not archival-ready, the workshop lane keeps the project insid
 the COLM community's October gathering without burning the main-track shot — and a
 workshop audience in October is the best red team a March 2027 main-track version
 will ever get. Check each workshop's own pages; their deadlines and archival
-status vary (待核实 per workshop).
+status vary by workshop.
 
 ## Output format
 
 ```text
-[Target cycle] COLM 202X — deadline <confirmed / working assumption 待核实>
+[Target cycle] COLM 202X — deadline <confirmed / working assumption>
 [Phase now] <planning / experiments / freeze / submitted / rebuttal / decision / camera-ready>
 [Critical path] <compute / evaluation / writing / co-author policy items>
 [Ledger health] claims verified <k>/<n>; at-risk: <items>

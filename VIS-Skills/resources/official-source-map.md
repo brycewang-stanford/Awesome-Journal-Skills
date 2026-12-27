@@ -52,7 +52,7 @@ same PCS society but with separate calls; no fact here derives from them.
 | 9 | https://ieeevis.org/year/2027/info/committees/conference-committee/ | VIS 2027 Overall Paper Chairs, Area Paper Chair roster for all six areas, Short Paper Chairs, Publication & Open Practices Chairs | 2026-12-27 |
 | 10 | https://tc.computer.org/vgtc/publications/journal/ | TVCG Journal Track templates, required for VIS full papers at submission and camera-ready: LaTeX (github.com/ieeevgtc/tvcg-journal-latex, latest release 26 June 2026), Word (latest release 27 December 2022), Typst. Short papers, posters and workshops use https://tc.computer.org/vgtc/publications/conference/ instead | 2026-12-27 |
 | 11 | https://new.precisionconference.com/vgtc | PCS VGTC submission portal (reachable; redirects to login) | 2026-12-27 |
-| 12 | https://ieeevis.org/year/2027/info/call-participation/workshops/ and https://ieeevis.org/year/2027/info/call-participation/posters/ | Workshop proposals 25 February 2027, notification 2 April 2027 (23:59 AoE); poster dates, which are internally inconsistent (see 待核实) (not in the 2027 menu) | 2026-12-27 |
+| 12 | https://ieeevis.org/year/2027/info/call-participation/workshops/ and https://ieeevis.org/year/2027/info/call-participation/posters/ | Workshop proposals 25 February 2027, notification 2 April 2027 (23:59 AoE); poster dates, whose weekdays match 2026, not 2027 (see "Unsettled on the official pages") (not in the 2027 menu) | 2026-12-27 |
 | 13 | https://www.replicabilitystamp.org/ | Graphics Replicability Stamp Initiative (GRSI); TVCG Replicability Stamp for verified reproducible code/data | 2026-11-24 |
 | 14 | https://ieeevis.org/year/2026/info/call-participation/call-for-participation/ and https://ieeevis.org/year/2026/info/call-participation/paper-submission-guidelines/ | Previous edition: the VIS 2026 call (read 2026-11-24) and guidelines (re-read 2026-12-27 to compare with 2027) | 2026-12-27 |
 | 15 | https://ieeevis.org/year/2026/assets/VSC_Townhall_2026.pdf | VSC Town Hall 2026: announced the 2027 AI-use guidelines and author-contribution pilot, both now in source 2 | 2026-11-24 |
@@ -149,6 +149,9 @@ same PCS society but with separate calls; no fact here derives from them.
   **TVCG Replicability Stamp** for independently verified reproducible code/data, and the **Open
   Practices Committee** collects the Plan S requirement plus preprint and open-supplemental-material
   recommendations at camera-ready (sources 7, 13).
+- **OSF as the archive (dated note, 2026-12-28):** source 7 gives OSF as its example, but no new OSF
+  projects can be created since 2026-11-16 and all become read-only after 2027-02-19
+  (https://www.cos.io/osf-changes, read 2026-12-28). Use Zenodo or figshare for a new deposit.
 
 ## Previous edition: what changed from VIS 2026 to VIS 2027
 
@@ -187,15 +190,26 @@ a standalone TVCG submission. Do not conflate the two intake paths.
 - Open-Practices requirements, the AI disclosure rules, and whether author contribution statements
   become mandatory after the 2027 pilot.
 
-## 待核实 / UNVERIFIED
+## Unsettled on the official pages (read 2026-12-27; recheck each cycle)
 
 - **Short-paper dates** (30 April / 17 June / 1 July 2027): labelled "Preliminary Dates" on the
   official page and not yet linked from the 2027 menu; confirm before relying on them.
-- **Poster dates:** the 2027 poster page gives 24 June, 24 July and 21 August 2027 with weekdays that
-  match 2026, not 2027. They look carried over; do not plan on them until the page is corrected.
-- **Registration fees and presentation modality** for VIS 2027: not published as of 2026-12-27 (the
-  guidelines say modality is finalized closer to the conference).
-- **Abstract word limit:** none stated on the official pages read; the PCS form may enforce one.
+- **Poster dates:** the [2027 poster page](https://ieeevis.org/year/2027/info/call-participation/posters/)
+  gives Wednesday 24 June, Friday 24 July and Friday 21 August 2027. The
+  [2026 poster page](https://ieeevis.org/year/2026/info/call-participation/posters/) has the same days and
+  weekdays, which are right for 2026 and wrong for 2027, and the 2027 page still names Boston print shops.
+  Do not plan on these dates until the page is corrected.
+- **Registration fees** for VIS 2027: not published. The
+  [2027 registration address](https://ieeevis.org/year/2027/info/registration-and-travel/conference-registration/)
+  only redirects to the 2027 home page.
+- **Presentation modality** for full papers: the guidelines say it "will be finalized closer to the
+  conference start date" (source 2). Posters are presented physically at the conference (source 12).
+- **Reusing text from your own VIS short paper:** the Short Papers page (source 6) says a later full paper
+  "should not contain verbatim copies of previous content" and must be a novel scientific contribution; the
+  Paper Submission Guidelines (source 2) allow copied text when a short paper is substantially extended and
+  cited. Follow the stricter page, or ask the chairs (both read 2026-12-28).
+- **Abstract word limit:** the Call for Papers and the Paper Submission Guidelines do not state one; the
+  PCS form, which needs a login, may enforce one.
 - Preregistration / registered-report options: the 2027 Open Practices page does not mention
   preregistration among its requirement and recommendations; no registered-report route was found on
   the official pages read.

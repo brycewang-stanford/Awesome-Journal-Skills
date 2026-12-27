@@ -11,11 +11,11 @@ current cycle's official deadlines and work backwards from OpenReview cutoffs.
 ICLR is a conference, not a journal: it has no standing editor-in-chief and no article-processing
 charge. The rotating leadership is the per-edition General Chair, Senior Program Chair, and Program
 Chairs, and the cost model is registration fees, not APCs — proceedings are open-access on
-OpenReview. The ICLR 2027 committee is not recorded in this pack: the 2027 committees page 404s at
-the source map's access date, so no official page names it (the 2026 committee was General Chair Carl
-Vondrick, Senior PC Bharath Hariharan, and PCs Raffel, Pinto, Yang and Faust, and those appointments
-rotate). Program chairs are reachable at program-chairs@iclr.cc. Re-check the current CFP and
-committees page rather than carrying a name forward.
+OpenReview (ICLR 2027, three conference days: USD 450 student, 700 academic, 900 industry). The ICLR
+2027 Program Chairs are Jacob Andreas, Guy Van den Broeck, Andrej Risteski and Stella Yu; the official
+pages do not name a General Chair or Senior Program Chair (read 2026-12-27), and these appointments
+rotate every year. Program chairs are reachable at program-chairs@iclr.cc. Re-check the current CFP and
+blog rather than carrying a name forward.
 
 ## Milestones
 

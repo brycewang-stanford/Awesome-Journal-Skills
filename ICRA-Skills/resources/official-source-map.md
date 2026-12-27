@@ -3,11 +3,13 @@
 Access date: 2026-07-08. ICRA 2027 call, contribute, registration and announcement pages, the ICRA 2026
 call and final-submission page, and the IEEE RAS policy, RA-L and reviewer pages **re-verified
 2026-12-27**, first through Wayback Machine snapshots and then by direct fetch of the live pages; the
-PaperPlaza start page was read directly.
+PaperPlaza start page was read directly. The ICRA 2027 final-paper page, the RAS ICRA venue list, the
+RAS conference-awards page and the RAS ICRA series page were read **2026-12-28** by direct fetch.
 
-**Edition status, checked 2026-12-27.** ICRA 2027 (Seoul, May 24-28, 2027) is the latest published
-call, and **paper submission is closed** (deadline September 16, 2026, 23:59 PST). No official ICRA
-2028 page or call was found. The rules below and in the machine-readable block are the ICRA 2027
+**Edition status, checked 2026-12-28.** ICRA 2027 (Seoul, May 24-28, 2027) is the latest published
+call, and **paper submission is closed** (deadline September 16, 2026, 23:59 PST). RAS lists **ICRA
+2028 in Rio de Janeiro, Brazil, May 15-19, 2028** (source 16), but no ICRA 2028 site or call is
+published. The rules below and in the machine-readable block are the ICRA 2027
 rules, labelled as such; do not project the September date onto ICRA 2028.
 
 This map records the official sources behind every ICRA-specific fact in this pack.
@@ -45,6 +47,9 @@ and was replaced on the page within days; see the page-limit fact below.
 | 13 | https://2025.ieee-icra.org/announcements/paper-submissions/ | ICRA 2025 contrast: single-blind review, 6 pages plus references | 2026-07-08; re-read 2026-12-27 (snapshot of 2026-04-20) |
 | 14 | https://ras.papercept.net/ | PaperPlaza (PaperCept), the RAS submission and review platform; templates and PDF compliance test | 2026-07-08; re-read 2026-12-27 (direct fetch) |
 | 15 | https://dl.acm.org/doi/10.1109/ICRA.2016.7487258 (and sibling IEEE Xplore / DL records) | Proceedings ground truth used for the exemplars library: ICRA papers are archived in IEEE Xplore with `10.1109/ICRA.*` (and legacy `10.1109/ROBOT.*`) DOIs; specific exemplar rows verified individually in `exemplars/library.md`. | 2026-07-08 |
+| 16 | https://www.ieee-ras.org/conferences-workshops/fully-sponsored/icra/icra-venues-and-archive/ | Future ICRA venues: 2028 Rio de Janeiro (May 15-19), 2029 Milan (May 7-12), 2030 Bangkok (May 13-17); ICRA 2028 General and Program Chairs | 2026-12-28 (direct fetch) |
+| 17 | https://www.ieee-ras.org/awards-recognition/conference-awards/ | RAS list of the ICRA paper awards | 2026-12-28 (direct fetch) |
+| 18 | https://2027.ieee-icra.org/contribute/final-paper-submission-instructions/ | The page exists but still carries the ICRA 2025 text (March 6, 2025; 6 pages plus references). Not usable as a 2027 rule | 2026-12-28 (direct fetch) |
 
 ## Verified ICRA 2027 facts used in the skills (source 1 unless noted)
 
@@ -102,7 +107,9 @@ and was replaced on the page within days; see the page-limit fact below.
 
 - The RAS Conference Editorial Board has an Editor-in-Chief, about 24 Editors, about 450 Associate
   Editors (AEs) and several thousand reviewers. The AE must obtain at least **two** high-quality
-  reviews and writes the recommendation; the Editor endorses it.
+  reviews and writes the recommendation; the Editor endorses it. Reviewers give a letter grade
+  (A, B+, B, B-, C, C-, D, or U for unsuitable) and at least 1,200 non-white characters
+  (source 10, read 2026-12-28).
 - ICRA 2027 timeline: AEs assign reviewers from September 25; reviews due November 6; AE reports
   December 1; Editor reports December 8, 2026; decisions January 31, 2027. No author response or
   rebuttal stage appears in it.
@@ -132,16 +139,27 @@ and was replaced on the page within days; see the page-limit fact below.
 - Like every conference in this collection, ICRA has no standing editor-in-chief of its own content;
   organizing committees rotate annually and review runs through the RAS Conference Editorial Board.
 
-## Not found / still cycle-volatile (待核实 every cycle; re-checked 2026-12-27)
+## Future editions and awards (read 2026-12-28)
 
-- **ICRA 2028:** place, dates, deadline, and every rule. No official page found.
-- The ICRA 2027 final-paper page (instructions, checks, any extension of March 6, 2027). Not posted on
-  the snapshots read.
-- Acceptance rates for 2026/2027 (historical ~40-45% figures circulate but were
-  not verified against official statistics).
-- Whether any cycle adds a rebuttal/author-response phase or an artifact-evaluation track; the ICRA
-  2027 pages read show neither.
-- Award mechanics (best paper and area awards) for the current cycle.
+- **ICRA 2028:** Rio de Janeiro, Brazil, **May 15-19, 2028**. General Chairs C. J. Taylor, Mario Campos
+  and Fernando Lizarralde; Program Chairs led by M. Ani Hsieh (source 16). `2028.ieee-icra.org` does not
+  resolve yet, so there is no deadline or rule to cite.
+- **ICRA 2029:** Milan, May 7-12, 2029. **ICRA 2030:** Bangkok, May 13-17, 2030 (source 16).
+- **Awards:** RAS lists the ICRA Best Conference Paper Award, the Best Student Paper Award, and Best
+  Paper Awards in Automation, Human-Robot Interaction, Mechanisms and Design, Medical Robotics,
+  Multi-Robot Systems, Planning and Control, Robot Learning, Robot Manipulation and Locomotion, Robot
+  Perception, and Field and Service Robotics (source 17). The ICRA 2027 site gives no award
+  details yet; the ICRA 2026 finalists are at https://2026.ieee-icra.org/awards/.
+
+## Recheck each cycle (current state read 2026-12-28)
+
+- **ICRA 2028 call:** deadline and every rule. Not published.
+- **ICRA 2027 final paper:** the March 6, 2027 date stands on the RAS ICRA page (source 10) and no
+  extension is announced. The 2027 instructions page still shows ICRA 2025 text (source 18): do not
+  follow its 6-page rule; the 2027 limit is 8 pages in total.
+- **Acceptance rates:** the ICRA and RAS pages read state none for 2026 or 2027. Third-party figures
+  conflict, so none is quoted.
+- **Rebuttal or artifact evaluation:** the ICRA 2027 call and the RAS reviewer page describe neither.
 - Removed 2026-12-27 (now verified): the ICRA 2027 deadline, page limit, video windows, anonymity
   policy, AI policy, registration fees and no-show rule, and RA-L transfer window; the ICRA 2026
   notification and final-paper dates.
@@ -155,11 +173,12 @@ python3 tools/venue_rules.py --check fails if the two disagree.
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "ICRA 2027",
-  "verified": "2026-12-27",
+  "verified": "2026-12-28",
   "rules": {
-    "main_text_pages_max": {"value": 8, "source": "https://2027.ieee-icra.org/contribute/call-for-icra-2027-papers-now-accepting-submissions/", "note": "ICRA 2027 (latest published call; submission closed, no 2028 call found): 8 pages for the complete paper, references and acknowledgment included; longer papers are returned without review"},
+    "main_text_pages_max": {"value": 8, "source": "https://2027.ieee-icra.org/contribute/call-for-icra-2027-papers-now-accepting-submissions/", "note": "ICRA 2027 (latest published call; submission closed, no 2028 call published): 8 pages for the complete paper, references and acknowledgment included; longer papers are returned without review"},
     "page_limit_includes_references": {"value": true, "source": "https://2027.ieee-icra.org/contribute/call-for-icra-2027-papers-now-accepting-submissions/"},
     "review_mode": {"value": "double-blind", "source": "https://2027.ieee-icra.org/contribute/call-for-icra-2027-papers-now-accepting-submissions/", "note": "called double-anonymous; co-authors are entered in PaperPlaza and visible to editors and AEs only"},
+    "blind_acknowledgments": {"value": "ai-disclosure-only", "source": "https://2027.ieee-icra.org/contribute/call-for-icra-2027-papers-now-accepting-submissions/", "note": "ICRA 2027: AI-generated content 'must be disclosed in the acknowledgments section'; under the RAS double-anonymous rules people and funding agencies wait until acceptance"},
     "abstract_words_max": {"value": null, "note": "not stated on the ICRA 2027 call as of 2026-12-27"},
     "conditional_statements": {"value": ["ai_use_disclosure"], "source": "https://2027.ieee-icra.org/contribute/call-for-icra-2027-papers-now-accepting-submissions/", "note": "AI-generated text, figures, images or code must be disclosed in the acknowledgments section with the system, the sections and the manner of use; editing and grammar help is generally exempt"},
     "template": {"value": "ICRA double-column IEEE conference template from the PaperPlaza support pages", "source": "https://2027.ieee-icra.org/contribute/call-for-icra-2027-papers-now-accepting-submissions/"},

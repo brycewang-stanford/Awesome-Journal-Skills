@@ -82,8 +82,8 @@ re-open them before submitting.
   any time, including before submission".
 - **https://www.cambridge.org/core/journals/international-organization/information/about-this-journal/editorial-board**
   — Editors **Brett Ashley Leeds** and **Layna Mosley**; Associate Editors B. Peter Rosendorff and Ayşe
-  Zarakol; Managing Editor Elana Matthews. No successor team was announced on the pages read. (Their
-  five-year term from 1 July 2022 was recorded in June 2026 and not re-read.)
+  Zarakol; Managing Editor Elana Matthews. The board page was re-read 2026-12-28 and names no successor team; recheck each cycle. (The
+  Editors' five-year term from 1 July 2022 was recorded in June 2026 and not re-read.)
 - **https://www.cambridge.org/core/journals/international-organization/information/about-this-journal**
   — published on behalf of the International Organization Foundation; 4 issues per year; ISSN 0020-8183 /
   1531-5088. **Office breaks:** 19 December 2026 to 3 January 2027 (submissions after 18 December are
@@ -96,7 +96,12 @@ re-open them before submitting.
 
 ## UNVERIFIED / verify-before-quoting
 
-- Which file should carry funding and competing-interests wording under anonymous review.
+- Which file should carry funding and competing-interests wording under anonymous review: the official
+  pages conflict (all re-read 2026-12-28). IO's submission page asks for both "at the back of your manuscript".
+  Cambridge's general anonymising guide says to remove both for double-anonymous review; such details "will
+  generally be submitted in a title page, as a separate file", and the journal's own instructions decide what
+  goes there. IO's pages name only the abstract, word count, and acknowledgments as separate items. Ask the
+  editorial office.
 - How to handle data that cannot be shared: no procedure is published; ask the editorial office.
 - Referee counts and time to decision: not published.
 

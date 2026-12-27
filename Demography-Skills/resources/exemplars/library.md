@@ -48,7 +48,7 @@ the self-check question before claiming your paper is "*Demography*-shaped."
 
 ### Event-history with endogenous selection (timing / family demography)
 
-- **Lillard, Brien & Waite, "Premarital Cohabitation and Subsequent Marital Dissolution: A Matter of Self-Selection?," _Demography_ 1995, 32(4):437–457.**
+- **Lillard, Brien & Waite, "Premarital Cohabitation and Subsequent Marital Dissolution: A Matter of Self-Selection?," _Demography_ 1995, 32(3):437–457.**
   Verified: Springer `link.springer.com/article/10.2307/2061690`; PubMed PMID 8829976; RePEc `spr/demogr`.
   - **Why it is an exemplar:** models the **hazard of marital disruption** while treating the decision to
     cohabit as endogenous — correlated unobserved heterogeneity across two linked processes — so the
@@ -109,7 +109,7 @@ the self-check question before claiming your paper is "*Demography*-shaped."
 | Topic (component) | Verified _Demography_ exemplar | Year / vol(issue) | Method |
 | --- | --- | --- | --- |
 | Migration / residential segregation | Massey & Denton, "Hypersegregation" | 1989, 26(3) | Multidimensional measurement |
-| Family / union dynamics | Lillard, Brien & Waite, "Premarital Cohabitation & Marital Dissolution" | 1995, 32(4) | Event history w/ endogenous selection |
+| Family / union dynamics | Lillard, Brien & Waite, "Premarital Cohabitation & Marital Dissolution" | 1995, 32(3) | Event history w/ endogenous selection |
 | Mortality & aging | Manton & Land, "Active Life Expectancy Estimates" | 2000, 37(3) | Multistate (increment-decrement) life table |
 | Health & mortality | Hummer, Rogers, Nam & Ellison, "Religious Involvement & U.S. Adult Mortality" | 1999, 36(2) | Survival analysis |
 | Fertility | Hayford, "Evolution of Fertility Expectations" | 2009, 46(4) | Group-based trajectory analysis |

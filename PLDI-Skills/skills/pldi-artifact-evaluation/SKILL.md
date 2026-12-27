@@ -67,9 +67,9 @@ counts, same statistics. An artifact that reruns 3 iterations when the paper
 reports 30-run confidence intervals invites exactly the doubt AE exists to
 dispel.
 
-## 待核实 each cycle
+## Recheck each cycle
 
-The PLDI 2027 author-side Call for Artifacts was not finished on 2026-12-27, so the
+The PLDI 2027 author-side Call for Artifacts was not finished on 2026-12-28, so the
 registration and submission dates and the packaging format are still open. What is posted:
 reviewers finish a getting-started check by March 31, 2027 and the full step-by-step review by
 April 23, 2027, and talk with authors anonymously in between. The paper's own

@@ -11,7 +11,7 @@ rebuttal, IEEE Xplore camera-ready, task-matched evaluation, and the conference 
 Official basis checked on **2026-12-27** by direct fetch: the ICASSP 2027 (Toronto) call, paper kit,
 portal, author guidelines, conference and editorial policies, dates and registration pages, the
 OJSP-ICASSP 2027 page, and the ICASSP 2026 (Barcelona) kit for comparison. Exemplars were verified
-on dblp / IEEE Xplore on 2026-07-09. The complete trail, including every item still marked 待核实, is in
+on dblp / IEEE Xplore on 2026-07-09. The complete trail, including what the official pages do not state, is in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## What makes ICASSP unlike its neighbors
@@ -52,8 +52,8 @@ Because speech is only one ICASSP track, the pack teaches this choice explicitly
 | Dimension | ICASSP (IEEE SPS) | Interspeech (ISCA) |
 | --- | --- | --- |
 | Scope | All signal processing; speech is one track | Speech and spoken language only |
-| Anonymity | Single-blind (author list included) | Double-anonymous with anonymity period |
-| Deadline | September | Late February |
+| Anonymity | Single-blind (author list included) | Double-blind; no anonymity period (2027) |
+| Deadline | September | February (2027: 9 Feb) |
 | Portal | CMS (`cmsworkshops.com`) | Microsoft CMT |
 | Proceedings | IEEE Xplore | ISCA Archive (open access) |
 
@@ -81,7 +81,7 @@ Route a **signal-processing method** whose speech use is one instance to ICASSP;
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Twenty-four sources with URLs and access dates; the ICASSP 2027 rules and dates; a 2026 comparison; the 待核实 list; machine-readable submission rules. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Twenty-five sources with URLs and access dates; the ICASSP 2027 rules and dates; a 2026 comparison; the list of items the official pages do not state; machine-readable submission rules. |
 | [`resources/external_tools.md`](resources/external_tools.md) | The CMS portal, IEEE Xplore, the SPS site, and five author-side verification passes with a conflict rule. |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Six dblp/IEEE-Xplore-verified ICASSP exemplars (Deep-RNN ASR, LAS, LibriSpeech, Deep Clustering, CNN audio, x-vectors) with self-checks and a misattribution guard. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional array-processing (DOA) first page rewritten from generic-ML draft into the ICASSP mechanism-and-metric shape. |
@@ -143,10 +143,9 @@ Three statement classes are kept distinguishable throughout the pack:
 
 1. **Verified 2027-cycle facts** — traceable to a numbered source in the source map (the 4+1
    format, single-blind policy, required statements, CMS portal, 9-paper cap, dates, AI rules).
-2. **Reported facts** — found only in secondary renderings and labeled as such (the 2026 rebuttal
-   end date).
-3. **待核实 items** — unresolved at check time and phrased as questions, never as facts (2027 rebuttal
-   dates and length, acceptance rate, everything about the 2028 call).
+2. **Reported facts** — found only in secondary renderings and labeled as such.
+3. **Items the official pages do not state** — said so with the date read, never filled in (2027 rebuttal
+   dates and length, everything about the 2028 call as of 2026-12-27).
 
 If a skill states class-2/3 material as class 1, treat it as a bug and repair it against the live
 official pages.

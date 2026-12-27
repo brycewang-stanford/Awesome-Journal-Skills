@@ -50,7 +50,8 @@ is **double-blind**, reviewed by expert international-relations referees, and â€
 ## Desk-screen failure patterns (where IO papers die first)
 
 IO's editors triage for fit before sending anything out, so the highest-leverage move is surviving the
-screen. The recurring desk-stage rejections at this venue cluster as follows:
+screen. The patterns below are this pack's reading of IO's scope text; IO
+publishes no breakdown of desk rejections:
 
 | Screen verdict | What the editor saw | Repair before submitting |
 |----------------|---------------------|--------------------------|
@@ -60,8 +61,8 @@ screen. The recurring desk-stage rejections at this venue cluster as follows:
 | "Narrow significance" | a real finding that only IR-subfield specialists would care about | raise the stakes to a general theory of world politics |
 | "Wrong venue" | a pure methods or pure-economics contribution | confirm IO's IR/IPE remit fits the payoff |
 
-Because IO is a specialist flagship, the "not really IR" and "descriptive, not theoretical" screens are
-the two most common; both are about the *argument*, not the data.
+Because IO is a specialist flagship, check the "not really IR" and "descriptive, not theoretical" screens
+first; both are about the *argument*, not the data.
 
 ## What an expert IR referee actually scores
 

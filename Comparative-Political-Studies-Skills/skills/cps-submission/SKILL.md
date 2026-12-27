@@ -41,7 +41,7 @@ instructions before you click submit — volatile specifics change.
 - Remove author names, affiliations, acknowledgments, and grant numbers from the main file → title page.
 - Neutralize obvious self-references ("in our prior work" → "prior work [Author, year]").
 - Strip identifying metadata from the document and from any embedded files/figures.
-- Anonymize any linked materials (OSF/pre-analysis plan) used during review.
+- Anonymize any linked materials (OSF registration/pre-analysis plan) used during review.
 
 ## Comparative-leverage last check
 

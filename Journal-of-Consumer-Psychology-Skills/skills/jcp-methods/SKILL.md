@@ -15,7 +15,7 @@ description: Use when designing or stress-testing the experiments for a Journal 
 
 ## JCP's design bar: causal isolation of a psychological process
 
-JCP is an **experimental journal**: random assignment, manipulated independent variables, and measured (or manipulated) mediators are the default. The design must do more than show an effect — it must **rule out that the effect is anything other than the proposed process**. Since the rigor reforms of the 2010s, JCP reviewers expect adequately powered cells, clean manipulations with checks, pre-registered confirmatory studies where feasible, and a multi-study package whose studies each test a different link in the causal chain rather than re-running the same demonstration.
+JCP is a **mostly experimental journal** (survey and correlational work is also considered): random assignment, manipulated independent variables, and measured (or manipulated) mediators are the default. The design must do more than show an effect — it must **rule out that the effect is anything other than the proposed process**. Since the rigor reforms of the 2010s, JCP reviewers expect adequately powered cells, clean manipulations with checks, pre-registered confirmatory studies where feasible, and a multi-study package whose studies each test a different link in the causal chain rather than re-running the same demonstration.
 
 ## The multi-study chain
 

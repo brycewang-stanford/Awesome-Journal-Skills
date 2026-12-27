@@ -52,5 +52,5 @@ loaded <- intersect(c("lme4","lmerTest","emmeans","effectsize","brms","loo"),
                     rownames(installed.packages()))
 if (length(loaded))
   print(sapply(loaded, function(p) as.character(packageVersion(p))))
-# In a real project: pin with renv::snapshot(); deposit data+code+seed (OSF/Zenodo);
+# In a real project: pin with renv::snapshot(); deposit data+code+seed (Mendeley Data/Zenodo);
 # confirm a fresh-session run regenerates every fit, figure, and table.

@@ -2,7 +2,7 @@
 
 > Skeleton for a JAMA Original Investigation. Adapt headings for systematic reviews,
 > diagnostic studies, or research letters. Confirm all limits on the current
-> Instructions for Authors page; numbers below are placeholders, not fixed rules.
+> Instructions for Authors page; the limits below are from the 2026-12-20 archive capture.
 
 ## Title page
 
@@ -12,22 +12,24 @@
 > [Corresponding author: name, address, email]
 > [Word count: abstract / text]   [Number of references / tables / figures]
 
-## Key Points
+## Key Points (75-100 words)
 
 - **Question:** [The study question in one sentence.]
-- **Findings:** [Main result with the key number and significance; name the design and N — e.g., "In this randomized clinical trial of N patients, ..."]
+- **Findings:** [Main result in basic numbers, significant or not, without CIs or P values; name the design and N — e.g., "In this randomized clinical trial of N patients, ..."]
 - **Meaning:** [One restrained clinical takeaway.]
 
-## Structured Abstract (verify word ceiling, commonly ~350 words)
+## Structured Abstract (no more than 350 words)
 
 - **Importance:** [Why this matters to a broad clinician audience.]
 - **Objective:** [Precise question/hypothesis.]
-- **Design, Setting, and Participants:** [Design; dates; setting / number of sites; eligibility; sample size; follow-up.]
-- **Interventions** (or **Exposures**): [What was given/compared, or studied.]
-- **Main Outcomes and Measures:** [Pre-specified primary outcome + key secondary outcomes; flag any post hoc.]
+- **Design:** [Study type; years; follow-up.]
+- **Setting:** [Type and number of sites.]
+- **Participants:** [Eligibility; selection; sample size.]
+- **Intervention(s)** (or **Exposure(s)**): [What was given/compared, or studied.]
+- **Main Outcome(s) and Measure(s):** [Pre-specified primary outcome + key secondary outcomes; flag any post hoc.]
 - **Results:** [N and key demographics; primary outcome with effect size + 95% CI; key secondary outcomes; harms.]
 - **Conclusions and Relevance:** [What the primary outcome supports; clinical implication — no spin.]
-- **Trial Registration:** [Registry name + identifier, e.g., ClinicalTrials.gov NCT________ ] (reviews: PROSPERO ID)
+- **Trial Registration:** [Trials only: registry name, number, and URL, e.g., ClinicalTrials.gov, NCT________, https://clinicaltrials.gov]
 
 ## Introduction
 
@@ -55,7 +57,7 @@
 - [Analysis population (ITT primary for trials); effect measures + 95% CIs; multiplicity plan; missing-data method + sensitivity; software.]
 
 ### Ethics, Registration, and Oversight
-- [IRB/ethics approval; Declaration of Helsinki; informed consent; registry + identifier; data-monitoring if applicable.]
+- [IRB/ethics approval or waiver; informed consent; registry + identifier; data-monitoring if applicable.]
 
 ## Results
 
@@ -76,7 +78,8 @@
 ## Article Information / Required Statements
 
 - **Author Contributions:** [Contributorship; who had full data access and vouches for the analysis.]
-- **Conflict of Interest Disclosures:** [All authors.]
+- **Conflict of Interest Disclosures:** [All authors, or none reported.]
+- **Use of AI:** [If any: tool, version, manufacturer, dates, and what it was used for.]
 - **Funding/Support and Role of the Funder/Sponsor:** [Source; role in design/conduct/analysis/decision to publish.]
 - **Data Sharing Statement:** [Entered in the submission system, not required here. Prepare: what data/documents, when, with whom, by what mechanism.]
 - **Acknowledgments:** [Non-author contributors, with permission.]

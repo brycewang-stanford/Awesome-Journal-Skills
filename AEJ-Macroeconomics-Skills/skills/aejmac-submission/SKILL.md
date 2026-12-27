@@ -30,13 +30,13 @@ description: "Use when running the final pre-submission preflight for the Americ
 - [ ] **JEL codes** and keywords included (customary)
 - [ ] Within length guidance: ~40 pages (11pt, 1.5 spacing) / ~45 pages (12pt, 1.5 spacing), **including** figures, tables, references, and appendices (检索于 2026-11-24；以官网为准)
 - [ ] Tables report standard errors in parentheses with **no significance asterisks** (AEA style guide)
-- [ ] Figures/tables legible after AEA two-column typesetting; IRFs have stated confidence bands
+- [ ] Figures/tables legible after AEA typesetting; IRFs have stated confidence bands
 - [ ] Online appendix prepared for material beyond the page limit
 
 ### Files & fees for the AEA system
 - [ ] Anonymized manuscript PDF, title-page PDF, and anonymized supplemental appendix if any
 - [ ] Fee tier determined (member/nonmember × income tier); card ready
-- [ ] Replication package staged for the post-acceptance Data Editor check (incl. simulation/calibration code)
+- [ ] Replication package staged for the Data Editor check after conditional acceptance (incl. simulation/calibration code)
 - [ ] Field experiment: AEA RCT ID entered in the submission form (registration cited on the title page, not in the anonymized reference list)
 
 ### Declarations

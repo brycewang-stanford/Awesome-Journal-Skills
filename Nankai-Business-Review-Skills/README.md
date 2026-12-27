@@ -11,7 +11,7 @@
 
 English | [简体中文](README.zh-CN.md)
 
-Agent skill stack for manuscripts targeted at **《南开管理评论》 (Nankai Business Review, NBR)** — the top Chinese business-school journal, sponsored by Nankai University (Business School) and supervised by the Ministry of Education (founded 1998 from the earlier 《国际经贸研究》; ISSN 1008-3448; CN 12-1288/F).
+Agent skill stack for manuscripts targeted at **《南开管理评论》 (Nankai Business Review, NBR)** — the top Chinese business-school journal, sponsored by Nankai University (Business School) and supervised by the Ministry of Education (founded 1998; ISSN 1008-3448; CN 12-1288/F).
 
 This repository is opinionated. It is **not** a generic management-writing toolbox, and it is **not** an econometric-identification stack. It is an **NBR-specific** stack built around the journal's defining bar: **theory contribution + China context + measurement rigor**, delivered through survey-SEM, experiments, or multi-case / grounded-theory methods.
 
@@ -49,7 +49,7 @@ NBR imposes constraints that differ from economics / macro-policy journals (经�
 | `nbr-qualitative-case` | Multi-case comparison / grounded coding / saturation & trustworthiness |
 | `nbr-china-context` | How the China context changes construct relationships |
 | `nbr-discussion-contribution` | Discussion that loops back and advances a theory |
-| `nbr-submission` | Preflight: format, abstract limits, online system |
+| `nbr-submission` | Preflight: format, length, keywords, online system |
 | `nbr-rebuttal` | R&R response letter |
 
 ---
@@ -74,4 +74,4 @@ mkdir -p ~/.codex/skills && cp -R skills/nbr-* ~/.codex/skills/
 
 ---
 
-> Editorial policy evolves. Treat these skills as opinionated heuristics, not official policy — always confirm against the journal's latest 来稿规范说明 at [nbr.nankai.edu.cn](https://nbr.nankai.edu.cn/).
+> Editorial policy evolves. Treat these skills as opinionated heuristics, not official policy — always confirm against the journal's latest 投稿指南 at [nbr.nankai.edu.cn](https://nbr.nankai.edu.cn/).

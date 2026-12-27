@@ -23,6 +23,8 @@ RFS runs a **demanding multi-round review** under a handling Editor (within the 
 
 ## Response-letter structure
 
+RFS asks for **separate letters to the editor and to each referee** (unless the editor says otherwise); the referee letters must be **anonymous** and labeled with the referee number ("Reply to R1"). Resubmit through the portal within **18 months** of the decision and pay the submission fee (waived when conditionally accepted).
+
 1. **Cover note to the editor** (half a page): thank the editor and referees; summarize the 3–4 most important changes; note any comment you respectfully disagree with and why. Address the editor's own priorities first — the editor decides.
 2. **Per-referee, per-comment**: reproduce each comment verbatim, then respond directly beneath it.
 3. **For each comment** use a consistent format:

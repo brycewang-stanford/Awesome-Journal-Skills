@@ -17,12 +17,12 @@ description: Use when verifying trial registration, IRB/ethics approval, informe
 - Clinical trials must be **prospectively registered — before the first participant is enrolled** — in ClinicalTrials.gov or another ICMJE-accepted registry (e.g., a WHO ICTRP primary registry).
 - A trial registered **after enrollment began** is retrospectively registered; ICMJE journals including JAMA treat this as non-compliant, and it generally cannot be remedied at submission. Disclose it transparently if it happened — do not hide it.
 - Report the registry name and trial identifier in the abstract (Trial Registration line), the Methods, and any required submission field.
-- Systematic reviews/meta-analyses should register the protocol (e.g., PROSPERO) and cite it.
+- For systematic reviews/meta-analyses, registering the protocol (e.g., PROSPERO) and citing it is good practice; JAMA's instructions do not require it.
 
 ## Ethics and consent statements (in Methods)
 
 - Name the **IRB / research ethics committee** that approved the study (or state the basis for exemption).
-- State that the study followed the **Declaration of Helsinki** (and Good Clinical Practice for trials, as applicable).
+- Where there was no formal ethics review committee, JAMA asks that the **Declaration of Helsinki** principles be followed; otherwise a Helsinki (or Good Clinical Practice) statement is good practice, not a JAMA requirement.
 - State how **informed consent** was obtained, or justify any waiver.
 - For studies with identifiable individuals (including images/case details), obtain and state **consent for publication**.
 
@@ -30,7 +30,7 @@ description: Use when verifying trial registration, IRB/ethics approval, informe
 
 - Each author should meet the **ICMJE four authorship criteria**; non-qualifying helpers go in Acknowledgments.
 - Provide a **contributorship** statement (who did what).
-- Every author files an **ICMJE Disclosure of Potential Conflicts of Interest** form; summarize relevant financial and non-financial conflicts in the manuscript.
+- Give every author's conflict-of-interest disclosures, or a statement of none, in the Acknowledgment section at submission. Each author then completes JAMA's electronic **Authorship Form** (with an ICMJE-based disclosure section) from a link sent after submission; the two must match.
 - Disclose **funding sources** and the **role of the funder/sponsor** (design, conduct, analysis, decision to publish).
 - For trials, address **access to data / statistical responsibility** (which authors had full data access and vouch for the analysis).
 
@@ -38,9 +38,9 @@ description: Use when verifying trial registration, IRB/ethics approval, informe
 
 - Provide a **Data Sharing Statement** for every report of research, not only trials; JAMA collects it through questions in the submission system, not as a manuscript section: whether de-identified individual-participant data will be shared, what documents (protocol, statistical analysis plan), when, with whom, and by what mechanism.
 
-## Compliance gates JAMA enforces before review
+## Compliance gates to clear before review
 
-At the Journal of the American Medical Association, an ICMJE member journal, several integrity items are hard gates: a manuscript that fails them is stopped regardless of merit. Treat each as pass/fail — registration before first enrollment (ID in abstract and Methods); a named IRB / ethics committee and the Declaration of Helsinki; consent described or its waiver IRB-justified; the four ICMJE authorship criteria with per-author COI disclosure; and the funder's role plus a concrete ICMJE-style data-sharing plan.
+Preregistration is a condition of consideration for trials at the Journal of the American Medical Association. Treat the other integrity items the same way, as pass/fail — registration before first enrollment (ID in abstract and Methods); a named IRB / ethics committee, approval or waiver; consent described or its waiver IRB-justified; the four ICMJE authorship criteria with per-author COI disclosure; and the funder's role plus a concrete ICMJE-style data-sharing plan.
 
 ## Worked example: registration timing (illustrative)
 
@@ -51,21 +51,21 @@ Consequence and fix: generally not remediable; disclose the timing transparently
 ## Reviewer pushback and the JAMA fix
 
 - "Trial not registered before enrollment." Fix: state the dates plainly; if retrospective, disclose and accept the venue may decline — never hide it.
-- "IRB approval obtained" with no committee named. Fix: name the specific IRB and the Helsinki / GCP basis.
+- "IRB approval obtained" with no committee named. Fix: name the specific IRB and whether it approved or waived review.
 - "Data available upon request." Fix: replace with a concrete plan — what data, which documents, when, by what mechanism.
 
-Calibration anchors (hedge where uncertain): prospective-before-enrollment registration, the four ICMJE authorship criteria, the Declaration of Helsinki, and per-author COI forms are durable; the accepted-registry list and data-sharing wording evolve — confirm against current author guidelines.
+Calibration anchors (hedge where uncertain): prospective-before-enrollment registration, the four ICMJE authorship criteria, IRB approval, and per-author COI disclosures are durable; the accepted-registry list and data-sharing wording evolve — confirm against current author guidelines.
 
 ## Checklist
 
 - [ ] Trial prospectively registered before enrollment; registry + ID reported
-- [ ] Systematic-review protocol registered (e.g., PROSPERO) and cited
+- [ ] Systematic-review protocol registration (e.g., PROSPERO) cited, if there is one
 - [ ] IRB/ethics approval (or exemption) named in Methods
-- [ ] Declaration of Helsinki (and GCP for trials) stated
+- [ ] Declaration of Helsinki principles stated where no ethics committee exists (optional otherwise)
 - [ ] Informed-consent process described or waiver justified
 - [ ] Consent for publication for identifiable individuals
 - [ ] All authors meet ICMJE criteria; contributorship statement present
-- [ ] COI disclosure forms collected; conflicts summarized
+- [ ] COI disclosures collected from all authors and given in the Acknowledgment section
 - [ ] Funding source and funder role stated
 - [ ] Data-sharing statement drafted
 
@@ -83,7 +83,7 @@ Calibration anchors (hedge where uncertain): prospective-before-enrollment regis
 ```
 【Trial registration】prospective + ID: ... / retrospective (disclose) / n.a.
 【Protocol registration (review)】PROSPERO ID / n.a.
-【IRB + Helsinki + consent stated】yes / fixes: ...
+【IRB + consent stated】yes / fixes: ...
 【ICMJE authorship + contributorship】complete / issues: ...
 【COI + funding + funder role disclosed】yes / gaps: ...
 【Data-sharing statement】drafted / missing

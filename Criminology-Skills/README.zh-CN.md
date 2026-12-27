@@ -6,7 +6,7 @@
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Journal](https://img.shields.io/badge/journal-Criminology-1f3a5f)](https://onlinelibrary.wiley.com/journal/17459125)
-[![Field](https://img.shields.io/badge/field-犯罪学-1f6feb)](https://asc41.org/publications/criminology-an-interdisciplinary-journal/)
+[![Field](https://img.shields.io/badge/field-犯罪学-1f6feb)](https://asc41.org/criminology-an-interdisciplinary-journal/)
 [![Claude Code](https://img.shields.io/badge/agent-Claude%20Code-cc785c)](https://github.com/anthropics/claude-code)
 
 [English](README.md) | 简体中文
@@ -50,7 +50,7 @@
 - **Articles（论文）**——推进犯罪学理论或测量的完整原创研究；学科主力形式。
 - **Research Notes（研究札记）**——聚焦、自洽的贡献；《犯罪学》设有独立的研究札记通道：严格限 **5,000 词**
   （含摘要、注释与参考文献），图表合计不超过 **2** 个。
-- **复现 / 再评估研究**——重新检验或再现某一有影响力的已发表发现。
+- **复现 / 再评估研究**——重新检验或再现某一有影响力的已发表发现（不是单独的稿件类别，按 Article 或 Research Note 投稿）。
 
 ---
 
@@ -153,7 +153,7 @@ crim-rebuttal
 - [awesome-journal-skills](https://github.com/brycewang-stanford/awesome-journal-skills) — 期刊专属技能包索引
 - [Criminology（Taylor & Francis Online）](https://www.tandfonline.com/journals/ucrm20) — 2027 年 1 月起的出版方主页
 - [Criminology（Wiley Online Library）](https://onlinelibrary.wiley.com/journal/17459125) — 2026 年底前的出版方主页
-- [ASC 上的 Criminology](https://asc41.org/publications/criminology-an-interdisciplinary-journal/) — 所有者、范围、编辑
+- [ASC 上的 Criminology](https://asc41.org/criminology-an-interdisciplinary-journal/) — 所有者、范围、编辑
 
 ---
 

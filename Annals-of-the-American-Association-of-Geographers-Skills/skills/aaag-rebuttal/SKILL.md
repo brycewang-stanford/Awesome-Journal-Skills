@@ -99,5 +99,5 @@ the move editors reward over "we have addressed this."
 
 ## Supplementary resources
 
-- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — review model, editors, and decision categories
+- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — review model and editors
 - [`../../resources/README.md`](../../resources/README.md) — shared reviewer-objection-checklist background

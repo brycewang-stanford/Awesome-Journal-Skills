@@ -85,7 +85,7 @@ visibly respected without burying the new evidence.
 ## Output format
 
 ```text
-[Decision] R&R / reject-resubmit / conditional acceptance / other
+[Decision] R&R / conditional acceptance / rejection (final: RoF takes no resubmissions) / other
 [Revision thesis] <one sentence>
 [Required concerns] <issue -> manuscript change>
 [Suggestions] <accept, partially address, or explain>

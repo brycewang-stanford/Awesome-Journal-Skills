@@ -58,10 +58,10 @@ giving submission-ready advice.
 |---|---|---|---|
 | 1 | https://2027.ijcai.org/ | IJCAI 2027 identity (36th IJCAI), Kyoto August 7-13, 2027, Hengqin satellite August 15-17, 2027; headline dates (abstract January 4, full paper January 11, notification April 21, 2027, all 23:59 AoE); track calls (main track plus AI4Science, AI and Health, AI, the Arts and Creativity, AI for Social Good). | 2026-12-27 |
 | 2 | https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/ | Main-track CFP: full important-dates list; papers no longer than 9 pages in total — 7 pages of body including all figures/tables plus up to 2 additional pages of references; overlength papers rejected without review; optional ethics statement and the Use of AI statement in body or reference pages; double-blind review with anonymized paper, supplement and code, no acknowledgements or contribution statements, identifying PDF metadata removed; PDF in IJCAI 2027 style, reduced margins/fonts rejected without review; supplementary material up to 50MB in PDF or ZIP, anonymized; reproducibility guidelines and checklist "at the time of paper submission"; reciprocal-reviewer designation; AI rule (polish own text only, never generate the initial text; AI-assisted results, experiments or analysis labelled in place and described in a Use of AI statement); non-anonymous preprints do not cause rejection; dual-submission rule; Phase 1 summary rejection; in-person presentation in Kyoto or Hengqin. | 2026-12-27 |
-| 3 | https://2027.ijcai.org/ijcai-2027-submission-process/ | Submission site: **ChairingTool**, one link per track (Main Track: https://chairingtool.com/conferences/ijcai27/main-track?role=author); title, authors, contact details and brief abstract due at the abstract deadline, placeholder abstracts removed, minor title/abstract edits possible until the full-paper deadline; author information form and final author list at the Author Information deadline; ORCID validation compulsory; each author on no more than 8 submissions across Main Track and all Special Tracks; up to 3 content-area keywords ordered by relevance; accepted papers open access with IJCAI retaining copyright; reciprocal reviewer designated for at most two submissions, **Main Track only**; USD 100 fee on non-primary submissions. | 2026-12-27 |
+| 3 | https://2027.ijcai.org/ijcai-2027-submission-process/ | Submission site: **ChairingTool**, one link per track (Main Track: https://chairingtool.com/conferences/ijcai27/main-track?role=author); title, authors, contact details and brief abstract due at the abstract deadline, placeholder abstracts removed, minor title/abstract edits possible until the full-paper deadline; author information form and final author list at the Author Information deadline (reordering still possible during the camera-ready period); ORCID validation compulsory; each author on no more than 8 submissions across Main Track and all Special Tracks; up to 3 content-area keywords ordered by relevance; accepted papers open access with IJCAI retaining copyright; reciprocal reviewer designated for at most two submissions, **Main Track only**; USD 100 fee on non-primary submissions. | 2026-12-27 |
 | 4 | https://2027.ijcai.org/primary-paper-initiative/ | USD 100 fee for each main/special-track submission that is not a primary paper (a paper none of whose authors appears on any other IJCAI 2027 submission); proceeds fund reviewer recognition; excluded programs (Journal Track, Sister Conferences, Demos, Doctoral Consortium, etc.). Non-primary payment deadline January 18, 2027 is on the CFP (source 2). | 2026-12-27 |
-| 5 | https://2027.ijcai.org/reciprocal-review-policy/ | Reciprocal-reviewer qualification (at least five full papers at listed venues, or current PC/SPC/AC); the designated person must also **register as an IJCAI 2027 reviewer** (existing PC/SPC/AC duties count instead); an exemption must be requested, and the page's summary and its detailed section disagree on the grounds (see UNVERIFIED); desk rejection for missing/invalid designation or a designated reviewer missing Phase 1 or Phase 2 tasks. | 2026-12-27 |
-| 6 | https://2027.ijcai.org/reproducibility/ | Reproducibility as a review criterion with convincing/credible rubric; optional Reproducibility section; algorithm, theory, dataset and computational-experiment checklist items; code/data sharing encouraged but not strictly required; states authors are "not expected to submit" the checklist (conflicts with the CFP wording — see UNVERIFIED). | 2026-12-27 |
+| 5 | https://2027.ijcai.org/reciprocal-review-policy/ | Reciprocal-reviewer qualification (at least five full papers at listed venues, or current PC/SPC/AC); the designated person must also **register as an IJCAI 2027 reviewer** (existing PC/SPC/AC duties count instead); an exemption must be requested, and the page's summary and its detailed section disagree on the grounds (see Open conflicts); desk rejection for missing/invalid designation or a designated reviewer missing Phase 1 or Phase 2 tasks. | 2026-12-27 |
+| 6 | https://2027.ijcai.org/reproducibility/ | Reproducibility as a review criterion with convincing/credible rubric; optional Reproducibility section; algorithm, theory, dataset and computational-experiment checklist items; code/data sharing encouraged but not strictly required; states authors are "not expected to submit" the checklist (conflicts with the CFP wording — see Open conflicts). | 2026-12-27 |
 | 7 | https://www.ijcai.org/authors_kit | IJCAI 2027 formatting guidelines (FormattingGuidelines-IJCAI-27.zip: ijcai27.tex, .sty, .docx, .bst). The instructions in ijcai27.tex: 7 pages plus at most 2 for references and permitted statements; **line numbers must be switched on in submissions** (`\linenumbers`) and off in the camera-ready; an unnumbered "Use of AI" section, after all regular sections and before the references, does not count as content and must not reveal identities; **the abstract "should be no more than 200 words long"**; no Acknowledgements or Contribution Statement in anonymous submissions; the final-version page allowance is on https://proceedings.ijcai.org/info (not read: the site's TLS certificate had expired on 2026-12-27). | 2026-12-27 |
 | 8 | https://ijcai.org/generative_ai_policy/ | IJCAI Generative AI Policy, last updated 9 December 2026: AI cannot be an author or cited source; authors write the text themselves and may use AI only to polish it, not to generate it even as a first draft; AI may be used in the research (proofs, code, experiments, analysis) if labelled where it appears and described in a short **Use of AI statement** naming the tools, their use and how results were checked; no statement needed when AI only polished text; authors must check every reference against the work it cites; no AI-created/altered images of primary data; prompt injection forbidden; reviewers may not upload submissions to AI tools and must disclose AI use to chairs. | 2026-12-27 |
 | 9 | https://2027.ijcai.org/principles-of-peer-review-and-recognition/ | Peer Reviewer Recognition Policy – IJCAI 2027: reviewer confidentiality, limited reviewer AI use for readability, author participation, conflicts, Gold/Silver/Bronze reviewer tiers funded by PPI proceeds. | 2026-12-27 |
@@ -150,31 +150,43 @@ giving submission-ready advice.
   Proceedings and the cost model is registration fees; no APC appears on the 2027 pages, but
   the 2027 registration page is not yet published.
 
-## UNVERIFIED / 待核实 (as of 2026-12-27)
+## Open conflicts between official pages (待核实; read again 2026-12-27)
 
-- **Special-track abstract deadline**: see the note under the dates above.
-- **ChairingTool forms**: the submission site needs an account and was not opened, so the exact
-  form fields are unverified.
-- **Reciprocal-review scope and exemption**: the submission-process page and all special-track
-  calls say Main Track only, while the older policy page says "every submission to IJCAI
-  2027". The CFP also allows an exemption when all qualified authors have reached the
-  two-submission limit, and so does the policy page's opening summary, but that page's detailed
-  "Exemptions" section allows it "only if no author on the submission is qualified". Ask
+- **Special-track abstract deadline**: see the note under the dates above. All four special-track
+  calls were read again and still list no abstract deadline.
+- **Reciprocal-review exemption**: the CFP and the policy page's opening summary allow an exemption
+  when no author qualifies or when all qualified authors have reached the two-submission limit. The
+  policy page's detailed "Exemptions" section allows it "only if no author on the submission is
+  qualified". The CFP is the newer page (site map: 9 December against 27 October 2026). Ask
   pcchair@2027.ijcai.org before relying on the second ground.
 - **Reproducibility checklist at submission**: the CFP says authors "must follow the
   reproducibility guidelines and checklist at the time of paper submission", while the
-  reproducibility page says authors are not expected to submit it. Treat as unresolved; check
-  the submission form when it opens.
-- **Recent-rejection disclosure / Resubmission File**: required in 2026 (previous 12 months);
-  neither the 2027 CFP nor the submission-process page asks for it, and no 2027 submissions
-  FAQ exists (404). The CFP does mention a "resubmission policy" without stating one, and the
-  Arts and Creativity call says no extra files are needed for previously rejected papers. Not
-  confirmed either way for the main track; check the ChairingTool form.
-- **Author-response format** (2026: one-page template, no new results, no code links): no 2027
-  author-response FAQ is published yet.
-- Registration fees and the 2027 camera-ready page allowance (the Author Kit says it may change
-  and points to https://proceedings.ijcai.org/info).
+  reproducibility page says "We do not expect authors to submit this form". Check the submission
+  form.
+- **ChairingTool forms**: the submission site needs an account and was not opened, so the exact
+  form fields are unverified.
+
+## Settled by reading the 2027 pages (2026-12-27)
+
+- **Reciprocal-review scope**: Main Track only. The submission-process page and the special-track
+  calls say so; the older policy page's "every submission to IJCAI 2027" is superseded.
+- **Recent-rejection disclosure / Resubmission File**: required in 2026 (previous 12 months). The
+  2027 CFP, the submission-process page and the special-track calls do not ask for it. The CFP
+  mentions a "resubmission policy" without stating one, and the Arts and Creativity call says no
+  extra files are needed for previously rejected papers.
 - **Survey Track**: the 2027 CFP's list of tracks does not include one.
+
+## Recheck when published (not on the 2027 site as of 2026-12-27)
+
+- **Author-response format** (2026: one-page template, no new results, no code links): no 2027
+  author-response FAQ. The CFP only asks for concise responses.
+- **Registration fees**: no 2027 registration page (404).
+- **Camera-ready page allowance**: the Author Kit says it may change and points to
+  https://proceedings.ijcai.org/info. That site could not be read directly (TLS failure); a Wayback
+  snapshot of 12 August 2026 (https://web.archive.org/web/20260812105445/https://proceedings.ijcai.org/info)
+  shows the **IJCAI 2026** rules: Main Track 7 content pages plus 2 pages for acknowledgements,
+  ethics, contribution statement and references, with up to 2 extra pages at USD 300 per page.
+  Supplementary material was not published. Do not treat this as the 2027 rule.
 
 ## Still cycle-volatile
 

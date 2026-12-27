@@ -11,7 +11,7 @@
 
 English | [简体中文](README.zh-CN.md)
 
-Agent skill stack for manuscripts targeted at **《金融研究》 (Journal of Financial Research, JFR)** — sponsored by the China Society for Finance and Banking, edited and published by the People's Bank of China research-institute editorial office, and the top finance journal in China (monthly; ISSN 1002-7246; CN 11-1268/F).
+Agent skill stack for manuscripts targeted at **《金融研究》 (Journal of Financial Research, JFR)** — sponsored by the China Society for Finance and Banking, edited by the PBoC's research institute (中国人民银行金融研究所), published by 《金融研究》杂志社有限公司, and the top finance journal in China (monthly; ISSN 1002-7246; CN 11-1268/F).
 
 This repository is opinionated. It is **not** a generic finance-writing toolbox. It is a **Journal-of-Financial-Research-specific** stack built around the journal's defining bar: **rigorous identification PLUS concrete relevance to China's financial system**, and around its two parallel lines — **macro-finance** versus **micro corporate-finance**.
 
@@ -21,7 +21,7 @@ Verified journal facts live in [`resources/journal-profile.md`](resources/journa
 
 ## Why a Separate Stack?
 
-《金融研究》 sits between the clean-causal economics journals and the management journals, with constraints that differ from both:
+《金融研究》 sits between the clean-causal economics journals and the management journals, with constraints that differ from both. Only the Abstract and Notes rows are official rules; the other rows are this pack's reading of the journal:
 
 | Constraint | Journal of Financial Research | Implication |
 |------------|-------------------------------|-------------|
@@ -31,7 +31,7 @@ Verified journal facts live in [`resources/journal-profile.md`](resources/journa
 | Institutional detail | China's financial system, stated accurately | Wrong regulatory caliber or market segmentation kills the paper |
 | Policy implication | Monetary authority / regulators / institutions | More operational than 经济研究 |
 | Abstract | ~200 characters, 3–5 keywords, 3 JEL codes | Lead with finding and channel |
-| Notes | Numbered notes (①②③), continuous numbering | In-text-only citation off-style |
+| Notes | Footnotes numbered ①②③, restarting on each page | In-text-only citation off-style |
 
 ---
 
@@ -67,6 +67,9 @@ Verified journal facts live in [`resources/journal-profile.md`](resources/journa
 ### Option B — Manual Copy
 
 ```bash
+git clone https://github.com/brycewang-stanford/awesome-journal-skills.git
+cd awesome-journal-skills/Journal-of-Financial-Research-Skills
+
 mkdir -p ~/.claude/skills && cp -R skills/jfr-* ~/.claude/skills/
 # or
 mkdir -p ~/.codex/skills && cp -R skills/jfr-* ~/.codex/skills/
@@ -74,4 +77,4 @@ mkdir -p ~/.codex/skills && cp -R skills/jfr-* ~/.codex/skills/
 
 ---
 
-> Editorial policy evolves. Treat these skills as opinionated heuristics, not official policy — always confirm against the journal's latest 来稿须知 at [www.jryj.org.cn](http://www.jryj.org.cn/).
+> Editorial policy evolves. Treat these skills as opinionated heuristics, not official policy — always confirm against the journal's latest 投稿指南 at [www.jryj.org.cn](http://www.jryj.org.cn/).

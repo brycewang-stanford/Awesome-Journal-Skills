@@ -71,7 +71,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Official call, newest edition: https://iccv.thecvf.com/Conferences/2027/CallForPapers (ICCV 2027, Hong Kong, October 3-7, 2027; posted December 26, 2026 and read 2026-12-27). The `iccv-skills` source map, last checked 2026-11-23, predates it.
+- Official call, newest edition: https://iccv.thecvf.com/Conferences/2027/CallForPapers (ICCV 2027, Hong Kong, October 3-7, 2027; posted December 26, 2026 and read 2026-12-27). The `iccv-skills` source map, last checked 2026-12-28, covers it.
 - Verified for ICCV 2027 only, deadlines AoE:
   - Paper enrollment March 4, 2027 and submission March 11, 2027, both fixed with no extension; supplementary material March 18, 2027; rebuttal May 5-12, 2027; decisions June 9, 2027.
   - Submission on OpenReview; every co-author needs an up-to-date profile, and a new one made without an institutional email can take up to two weeks to activate.

@@ -78,16 +78,17 @@ decompositions, event-history curves, network diagrams — the same gate applies
 | First-stage / balance | Lives in the ≤10-page supplement | Occupies main-text panels |
 
 Calibration (hedged): the cap is 10 tables and figure panels combined, counting each panel of a
-multi-panel figure separately, with supplementary materials near 10 pages — verify the exact current
+multi-panel figure separately, with supplementary materials capped at 10 pages — verify the exact current
 numbers against the journal's submission guidelines, since exhibit limits can change between regimes.
 
 ## Worked vignette (illustrative)
 
-A motherhood-wage-penalty study has 14 candidate panels: a fixed-effects table, a 4-panel heterogeneity
-figure, two robustness tables, a balance table, a first-stage table. Rationing to ten: keep one
-marginal-effects plot (about 6% per child, illustrative, with 95% intervals), collapse the heterogeneity
-figure to the two panels that show the gradient, fold both robustness tables into one coefficient plot,
-and move balance and first-stage tables to the supplement — from 14 to roughly 7 main panels with
+A motherhood-wage-penalty study has 14 candidate panels: a fixed-effects table, a marginal-effects plot, two
+descriptive tables, a 4-panel heterogeneity figure, four robustness tables, a balance table, a first-stage
+table. Rationing to ten: keep the fixed-effects and descriptive tables and the marginal-effects plot (about 6%
+per child, illustrative, with 95% intervals), collapse the heterogeneity figure to the two panels that show the
+gradient, fold the robustness tables into one coefficient plot, and move balance and first-stage tables to the
+supplement — from 14 to 7 main panels with
 magnitude and uncertainty visible at a glance.
 
 Referee fixes: "table is not self-contained" → put units, sample, N, and estimand in title and note;

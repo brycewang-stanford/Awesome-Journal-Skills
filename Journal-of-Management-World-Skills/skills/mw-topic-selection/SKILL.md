@@ -13,7 +13,7 @@ description: Use when a Management-World manuscript is at the topic-selection st
 
 ## 三个硬约束
 
-《管理世界》对选题的硬约束：
+本包自设的三条硬约束（第 1 条对应官网《投稿须知》"研究中国问题"的要求，后两条是经验判断）：
 
 1. **中国情境嵌入**：选题必须能在第一段就回答"为什么这个问题在中国语境下值得做"
 2. **边际贡献可枚举**：能拆成 3–5 条独立的、互不重叠的贡献
@@ -42,7 +42,7 @@ description: Use when a Management-World manuscript is at the topic-selection st
 第四，[政策含义维度]——本文为[具体政策 / 部门]提供了……证据。
 ```
 
-四条都齐才算合格。少于四条 → 选题深度不够。
+四条都齐最好；写不满三条 → 选题深度不够。
 
 ## 期刊匹配判断
 
@@ -51,7 +51,7 @@ description: Use when a Management-World manuscript is at the topic-selection st
 | 偏好维度    | 管理学 + 应用经济 | 经济学 + 制度宏观 | 偏方法论的经济学 |
 | 政策含义    | **必须** | 必须     | 可选         |
 | 案例 / 质性 | 接受     | 较少     | 极少         |
-| 字数        | 1.5–2.5 万 | 1.5–2 万 | 1.5–2 万    |
+| 字数        | 1.5–2.5 万（官网） | 1.5–2.5 万（经验值，官网未写） | 一般不超过 1.5 万（官网） |
 
 如果稿子是纯方法论改进 + 跨国数据，**不要投《管理世界》**。
 

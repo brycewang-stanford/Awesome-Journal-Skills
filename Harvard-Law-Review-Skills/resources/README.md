@@ -11,7 +11,7 @@ material in the shared hub is referenced below only as **background** for the ra
 |---|---|
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | A before→after rewrite of a law-review article introduction in HLR house style (live problem → thesis → contribution → payoff → roadmap, with the argument front-loaded and support in footnotes). Illustrative **fictional** piece. |
 | [`exemplars/library.md`](exemplars/library.md) | Benchmark against **real, web-verified HLR pieces** organized by field × type (constitutional theory, privacy, the Supreme Court Foreword). Positioning and structure only — no fabricated holdings; includes a sibling-journal do-not-misattribute list. |
-| [`official-source-map.md`](official-source-map.md) | Venue-specific facts (student-edited model, HLR's own submission system, AI-disclosure and data policies, expedite / seven-day policy, Bluebook role, what HLR publishes) with sourcing discipline and 待核实 markers. |
+| [`official-source-map.md`](official-source-map.md) | Venue-specific facts (student-edited model, HLR's own submission system, AI-disclosure and data policies, expedite / seven-day policy, Bluebook role, what HLR publishes) with sourcing discipline and a note where HLR's pages are silent. |
 | [`external_tools.md`](external_tools.md) | Legal research databases (Westlaw, Lexis, HeinOnline, SSRN), citation tooling (The Bluebook, Shepard's/KeyCite, Perma.cc), and the submission ecosystem (Scholastica, ExpressO). |
 
 ## Background (shared empirical hub — for the rare empirical-legal piece only)

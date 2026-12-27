@@ -71,6 +71,14 @@ class TestValidate(unittest.TestCase):
         self.assertTrue(any("unknown key" in e for e in errs))
         self.assertTrue(any("not in" in e for e in errs))
 
+    def test_blind_acknowledgments_needs_a_known_value_and_blind_review(self):
+        def rules(value, mode):
+            return doc({"review_mode": {"value": mode, "source": SRC}, "blind_acknowledgments": {"value": value, "source": SRC}})
+        self.assertEqual(errors(rules("funding-without-institution", "double-blind")), [])
+        self.assertEqual(errors(rules("ai-disclosure-only", "triple-blind")), [])
+        self.assertTrue(any("not in" in e for e in errors(rules("allowed", "double-blind"))))
+        self.assertTrue(any("only for a venue" in e for e in errors(rules("ai-disclosure-only", "single-blind"))))
+
     def test_unknown_statement(self):
         errs = errors(doc({"required_statements": {"value": ["coi"], "source": SRC}}))
         self.assertTrue(any("unknown statement" in e for e in errs), errs)

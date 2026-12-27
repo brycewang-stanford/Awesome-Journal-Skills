@@ -140,4 +140,4 @@ Mapped to the pack's skill checklists:
 > *Mathematical Finance* papers whose introductions execute this theorem-first arc across risk
 > measures, arbitrage theory, term-structure and rough-volatility models, Lévy pricing, and
 > transaction-cost portfolio control; and [`../official-source-map.md`](../official-source-map.md) for
-> the journal's self-contained-proofs, appendix, and numerics-support-theory rules.
+> the journal's rigorous-style, appendix, and numerics-with-rigorous-analysis rules.

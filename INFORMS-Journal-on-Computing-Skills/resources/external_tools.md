@@ -12,6 +12,6 @@
 
 ## Method notes
 
-- Keep a reproducibility manifest even when the journal page does not require a deposit at first submission.
+- Keep a reproducibility manifest from the first submission. IJOC makes software release a condition of final acceptance when the primary contribution is computational experiments.
 - For review and management journals, document coding rules, construct definitions, and inclusion/exclusion criteria with the same care as datasets.
 - For empirical economics and finance journals, preserve raw-to-analysis data lineage and table-building scripts.

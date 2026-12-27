@@ -53,10 +53,10 @@ declaring your paper SODA-shaped.
 
 ### Algorithmic game theory / social choice: moving a stuck constant
 
-- **Charikar, Ramakrishnan & Wang (author order per proceedings: 待核实), "Breaking the
-  Metric Voting Distortion Barrier," SODA 2024.** Verified as SODA 2024 Best Paper
-  co-winner via the Stanford CS department announcement (`cs.stanford.edu`); pages/DOI:
-  待核实 on epubs before formal citation.
+- **Charikar, Ramakrishnan, Wang & Wu, "Breaking the
+  Metric Voting Distortion Barrier," SODA 2024, pp. 1621-1640.** Verified as SODA 2024 Best Paper
+  co-winner via the Stanford CS department announcement (`cs.stanford.edu`); authors,
+  pages and DOI `10.1137/1.9781611977912.65` from the Crossref record (read 2026-12-28).
   - **Why it is SODA-shaped:** the frontier is a *constant* (a distortion ratio), stuck
     and named as a barrier by the community — evidence that SODA progress need not be
     asymptotic in `n`, only genuinely stuck beforehand.
@@ -82,7 +82,7 @@ declaring your paper SODA-shaped.
 |---|---|---|---|
 | Numerical/algebraic algorithms | Peng & Vempala | 2021 | Sparse linear systems vs. matrix-multiplication time |
 | Graph algorithms | Henzinger, Li, Rao & Wang | 2024 | Deterministic weighted min-cut to near-linear time |
-| Social choice / AGT | Charikar, Ramakrishnan & Wang | 2024 | Metric voting distortion constant |
+| Social choice / AGT | Charikar, Ramakrishnan, Wang & Wu | 2024 | Metric voting distortion constant |
 | Coding theory | Srivastava | 2025 | Folded Reed-Solomon list size |
 
 Four lanes, four best-paper-level anchors, one shared skeleton: *named problem, stuck

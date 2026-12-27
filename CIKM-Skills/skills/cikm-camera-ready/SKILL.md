@@ -16,7 +16,7 @@ the camera-ready email arrives.
 
 | Day | Action |
 |---|---|
-| 0-1 | Reopen the camera-ready instructions; confirm final page allowance (待核实 whether acceptance adds pages) |
+| 0-1 | Reopen the camera-ready instructions; confirm the final page allowance (the CIKM 2026 pages state no extra page, read 2026-12-28) |
 | 1-3 | De-anonymization pass; apply the concern → edit ledger from `cikm-author-response` |
 | 3-5 | e-rights form completed by the designated author; copyright block generated |
 | 5-9 | TAPS-clean source: standard `acmart`, no forbidden packages, rights commands in place |
@@ -29,8 +29,8 @@ the camera-ready email arrives.
   page budget, since these lines cost space in a two-column layout.
 - Rewrite third-person self-citations into honest first-person where clarity gains
   ("we extend our earlier system [12]"), and un-blind any datasets or systems that
-  were pseudonymized for review — Applied Research papers especially, where the
-  deployment context can finally be named if the operator permits.
+  were pseudonymized for review on the double-blind tracks (Full, Short), if the operator
+  permits; Applied, Resource and Demo papers already carried names in 2026.
 - Replace anonymized artifact placeholders with the real repository, license chosen,
   README current, and test every URL logged out.
 - **Keep the GenAI Usage Disclosure section.** It was a submission requirement under

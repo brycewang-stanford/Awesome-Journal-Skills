@@ -19,7 +19,7 @@
 | Kouvelis et al., "Supply Chain Management Research and *Production and Operations Management*: Review, Trends, and Opportunities" | 2006, 15(3) — `10.1111/j.1937-5956.2006.tb00257.x` | Field-defining SCM research map | Review |
 | Prasad, Stecke & Zhao, "Advance Selling by a Newsvendor Retailer" | 2011, 20(1) — `10.1111/j.1937-5956.2010.01133.x` | Advance selling under demand uncertainty | Analytical (newsvendor) |
 | Kouvelis & Zhao, "The Newsvendor Problem and Price-Only Contract When Bankruptcy Costs Exist" | 2011, 20(6) — `10.1111/j.1937-5956.2010.01211.x` | Operations–finance interface in contracting | Analytical |
-| Su, "Controlling a Power Retailer's Gray Activities through Contract Design" | 2012, 21(3) — `10.1111/j.1937-5956.2011.01245.x` | Channel/gray-market contract design | Analytical (contracts) |
+| Su & Mukhopadhyay, "Controlling Power Retailer's Gray Activities through Contract Design" | 2012, 21(1):145–160 — `10.1111/j.1937-5956.2011.01245.x` | Channel/gray-market contract design | Analytical (contracts) |
 | Inderfurth et al., "The Impact of Information Sharing on Supply Chain Performance under Asymmetric Information" | 2013, 22(2) — `10.1111/j.1937-5956.2012.01372.x` | Trust and information sharing in SCs | Behavioral / lab experiment |
 
 ## How to use

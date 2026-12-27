@@ -14,7 +14,7 @@ description: Use when anticipating the objections a dual academic/policy IMF Eco
 
 ## How IMFER review works (plan around it)
 
-IMFER uses **double-blind review** through Editorial Manager (anonymize the main file and self-citations) (检索于 2026-12-27；以官网为准). The distinctive feature is the **referee pool**: typically one frontier international-macro researcher *and* readers attuned to **policy relevance and IMF-program realism**. The modal report attacks (1) the **credibility of the cross-country / policy-surprise design**, then (2) **country composition and external validity**, then (3) **whether the policy implication is actually warranted**. A clean estimate with an over-reached or under-developed policy claim is a common rejection. Plan to **pre-empt the predictable objections in the paper** and reserve the letter for genuinely new asks.
+IMFER uses **double-blind review** through Editorial Manager (anonymize the main file and self-citations) (检索于 2026-12-27；以官网为准). The journal does not describe its referee pool; this pack plans for one frontier international-macro researcher *and* readers attuned to **policy relevance and IMF-program realism**. Expect reports to attack (1) the **credibility of the cross-country / policy-surprise design**, then (2) **country composition and external validity**, then (3) **whether the policy implication is actually warranted**. A clean estimate with an over-reached or under-developed policy claim is a common rejection. Plan to **pre-empt the predictable objections in the paper** and reserve the letter for genuinely new asks.
 
 | Referee objection (by type) | Pre-emption to build in now |
 |-----------------------------|-----------------------------|

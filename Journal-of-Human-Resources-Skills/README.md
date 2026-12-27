@@ -31,6 +31,6 @@ per-author disclosure statements, and the JHR data/replication archive policy.
 ## Resources
 
 - `resources/official-source-map.md` records UW Press, JHR, and IRP sources
-  checked on 2026-06-01.
+  first checked on 2026-06-01 and re-verified on 2026-12-27.
 - `resources/external_tools.md` lists applied-micro data, causal-inference, and
   replication tools.

@@ -1,6 +1,6 @@
 ---
 name: isr-contribution-framing
-description: Use when turning results into an explicit contribution to IS for an Information Systems Research (ISR) manuscript and when drafting the mandatory ~500-word cover-letter contribution statement (required since June 1, 2023). Frames the contribution; it does not position the literature (isr-literature-positioning) or run the submission preflight (isr-submission).
+description: Use when turning results into an explicit contribution to IS for an Information Systems Research (ISR) manuscript and when drafting the mandatory cover-letter contribution statement of fewer than 500 words (required since June 1, 2023). Frames the contribution; it does not position the literature (isr-literature-positioning) or run the submission preflight (isr-submission).
 ---
 
 # Contribution Framing (isr-contribution-framing)
@@ -8,13 +8,13 @@ description: Use when turning results into an explicit contribution to IS for an
 ## When to trigger
 
 - Results exist but the "so what for IS?" is thin or implicit
-- You must write the **~500-word contribution statement** required in every ISR cover letter
+- You must write the **contribution statement (fewer than 500 words)** required in every ISR cover letter
 - A reviewer or Senior Editor says the contribution is incremental or single-paradigm
 - The paper reads as a competent study with no clear advance to an IS conversation
 
 ## ISR's mandatory contribution statement
 
-Since **June 1, 2023**, ISR requires a **~500-word contribution statement** in every cover letter. It must articulate the **novel, rigorous, original contribution to IS** — what the paper adds beyond existing literature and why it matters. Generic or missing statements are returned for revision, so this is not boilerplate; it is the first thing the EIC reads at the **fit gate** before a Senior Editor is assigned. Draft it to answer, concretely: What did we not know? What do we now know? Why does it matter for IS scholarship and for practice/policy/society?
+Since **June 1, 2023**, ISR requires a **contribution statement of fewer than 500 words** in every cover letter. It must explain (a) how the paper **adds to the existing literature** or can transform scholarship, and (b) how it can **influence practice, policy, or society**. Papers without one do not move forward, and the editors (EiC, SE, AE) weigh it during screening, so do not write boilerplate. Draft it to answer, concretely: What did we not know? What do we now know? Why does it matter for IS scholarship and for practice/policy/society?
 
 ## Frame the contribution to ISR's mission
 
@@ -31,7 +31,7 @@ The cover-letter statement and the manuscript must agree. State the contribution
 
 ## Checklist
 
-- [ ] ~500-word contribution statement drafted (novelty, what's added, why it matters)
+- [ ] Contribution statement drafted, under 500 words (novelty, what's added, why it matters)
 - [ ] Contribution advances a named IS conversation, not only a reference discipline
 - [ ] Intradisciplinary/silo-bridging angle stated where available
 - [ ] IT artifact is essential to the advance
@@ -59,7 +59,7 @@ Run this as a concrete capability pass. First lock the digital artifact or syste
 ## Output format
 
 ```
-【Contribution statement (~500 words)】drafted? [...]
+【Contribution statement (<500 words)】drafted? [...]
 【IS conversation advanced】[...]
 【Intradisciplinary bridge】[...]
 【IT-artifact dependence】[...]

@@ -9,7 +9,7 @@ Communication is **not a single-paradigm discipline**, and JoC reviewers reflect
 reason as a post-positivist media-effects scholar, another as an interpretive or critical/cultural
 scholar, another from computational communication. A JoC R&R therefore is less "satisfy everyone" and
 more "**broker across paradigms** without breaking the paper" — and you must do it inside JoC's **hard
-~35-page limit** (text, references, tables, figures, and endnotes all count). This skill is about that
+35-page limit** (text, references, tables, figures, and endnotes all count). This skill is about that
 brokering and the page budget, not about inventing data.
 
 ## When to trigger
@@ -17,7 +17,7 @@ brokering and the page budget, not about inventing data.
 - A JoC R&R arrived and you are scoping the revision before touching the manuscript
 - Two reviewers want changes that come from **different epistemologies** and partly conflict
 - Required additions threaten to push the paper over the 35-page cap
-- You are writing the cover memo to the Editor-in-Chief
+- You are writing the cover memo to the editors (editors-in-chief and action editor)
 
 ## Step 1 — Map the reviewers by paradigm before you write anything
 
@@ -25,7 +25,7 @@ For each reviewer, label the **stance** their comments come from (post-positivis
 critical / computational / mixed) and what "convincing" means to them — more controls and robustness,
 richer interpretive warrant, sharper theoretical/critical stakes, or stronger validation and code.
 A demand that looks unreasonable usually makes sense once you name the paradigm behind it. The
-Editor-in-Chief's letter tells you which demands are **load-bearing** vs. optional.
+decision letter, sent by the editors-in-chief, tells you which demands are **load-bearing** vs. optional.
 
 ## Step 2 — Decide each comment with the page budget in view
 
@@ -54,7 +54,7 @@ tries to be all paradigms at once usually loses its argument; defend what the st
   keep self-citations in the **third person**.
 - **Transparency**: update the **Data Availability Statement** and any **Open Science Badge** claims so
   new analyses, data, or materials are covered (see `joc-open-science-and-transparency`).
-- **Format**: still **APA 7th**, .docx, within ~35 pages; neither the JoC Forum (multi-book
+- **Format**: still **APA 7th**, .docx, within 35 pages; neither the JoC Forum (multi-book
   review essays) nor a "response to an article" (invitation only) is an alternative route for an R&R.
 
 ## Response memo structure (per reviewer, then a global note)
@@ -84,7 +84,7 @@ R# (paradigm: post-positivist / interpretive / critical / computational)
 【Reviewer paradigm map】R1/R2/R3 → stance + what "convincing" means to each
 【Editor's load-bearing points】listed and solved first?
 【Per-comment moves】in-text / supplement / reframe / decline — each with location
-【Page budget】revised length ≤ ~35 pp; what was cut or moved to supplement
+【Page budget】revised length ≤ 35 pp; what was cut or moved to supplement
 【Cross-paradigm conflicts】brokered in the open, paper's paradigm protected? [Y/N]
 【Anonymity + DAS/badges】third-person self-cites + transparency updated? [Y/N]
 【Next】resubmit via Manuscript Central
@@ -92,4 +92,4 @@ R# (paradigm: post-positivist / interpretive / critical / computational)
 
 ## Supplementary resources
 
-- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — review model, referee recommendations, page limit, and transparency policy
+- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — review model, page limit, and transparency policy

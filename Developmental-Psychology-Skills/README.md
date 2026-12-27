@@ -25,8 +25,8 @@ change-modeling analysis (**growth-curve / multilevel / SEM, mediation/moderatio
 JARS** reporting, the required **Public Significance Statement**, and the journal's **Transparency and
 Openness Promotion (TOP)** open-science commitments.
 
-**Official basis checked 2026-06.** Volatile specifics (editor, length tiers, abstract ceiling,
-masked-review and TOP wording) are marked **待核实** in
+**Official basis re-verified 2026-11-24** (editor, length tiers, abstract limit, masked review, TOP
+level). Items still open (editorial term, per-dimension TOP levels) are marked **需复核** in
 [`resources/official-source-map.md`](resources/official-source-map.md). **Verify on the official page.**
 
 ---
@@ -43,13 +43,13 @@ Its constraints differ sharply from a general empirical-psychology or a social-s
 | Analysis              | **Growth-curve / multilevel / SEM**, mediation/moderation, FIML/MI for attrition | Model change, don't snapshot it                                  |
 | Reporting             | **APA 7th edition + JARS** (JARS-Quant / JARS-Qual / MARS)                       | Effect sizes + CIs; full disclosure                             |
 | Front matter          | **Public Significance Statement** (2–3 sentences, ~30–70 words)                  | Lay-accessible relevance, no overclaim                          |
-| Length                | Tiered: ~4,500 (brief) / ~10,500 (larger) / ~15,000 (multi-study/longitudinal)  | Pick the right tier (检索于 2026-06；以官网为准)                 |
+| Length                | Maximum by tier: 4,500 (brief) / 10,500 (larger) / 15,000 (multi-study/longitudinal), total length | Pick the right tier (re-verified 2026-11-24) |
 | Ethics                | Consent **+ child assent**; vulnerable-population protections                    | Age-appropriate measures and data handling                      |
 | Publisher / portal    | **APA** / **Editorial Manager** (`editorialmanager.com/dvl`); **masked review for all submissions** | Anonymize the manuscript and the shared links                   |
-| Transparency          | **TOP** — data-availability statement, DOIs, preregistration, sample-size justification | Plan deposits early; share minors' data via permission archives |
+| Transparency          | **TOP "requirement" level** — "Transparency and Openness" Method subsection: data/code/materials availability, preregistration status; sample-size justification | Plan deposits early; share minors' data via permission archives |
 
 Developmental Psychology is the **broad APA lifespan-development** journal — distinct from **Child
-Development** (SRCD), **Developmental Science**, and **JPSP**. Unverified items are marked **待核实** in
+Development** (SRCD), **Developmental Science**, and **JPSP**. Unverified items are marked **需复核** in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ---
@@ -134,8 +134,8 @@ sample-size justification exist before data collection.
 
 ### Resources
 
-- [`resources/external_tools.md`](resources/external_tools.md) — preregistration (OSF), repositories (OSF/ICPSR/Databrary/Dataverse/Zenodo), developmental data archives, power simulation, growth/SEM/invariance/missing-data packages, `papaja`
-- [`resources/official-source-map.md`](resources/official-source-map.md) — official APA URLs behind every fact, with 待核实 markers
+- [`resources/external_tools.md`](resources/external_tools.md) — preregistration (OSF), repositories (ICPSR/Databrary/Dataverse/Zenodo), developmental data archives, power simulation, growth/SEM/invariance/missing-data packages, `papaja`
+- [`resources/official-source-map.md`](resources/official-source-map.md) — official APA URLs behind every fact, with 需复核 markers
 - [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) — a before→after Developmental Psychology Introduction (fictional)
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) — verified Developmental Psychology papers by method × developmental domain
 
@@ -156,7 +156,7 @@ sample-size justification exist before data collection.
 
 - It does not write a submittable manuscript for you
 - It does not simulate any specific editor's or reviewer's taste
-- It does not assert volatile metadata (current editor, exact length tiers, TOP wording) — verify on the official page; unverified items are marked 待核实
+- It does not assert volatile metadata (current editor, exact length tiers, TOP wording) — verify on the official page; unverified items are marked 需复核
 - It does not decide whether your finding is a credible developmental advance — that is the researcher's call
 
 ---

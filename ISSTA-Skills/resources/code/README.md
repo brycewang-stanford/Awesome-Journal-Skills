@@ -48,4 +48,5 @@ or *Results Reproduced* is decided by the evaluators actually running it, not by
   archive (Zenodo, FigShare, Dryad or similar), and that deposit is a distinct step from the anonymous review upload
   (`../../skills/issta-artifact-evaluation/SKILL.md`).
 - **The review-time copy is anonymized** — repository owners, commit authors, and container labels
-  scrubbed, because artifact review at ISSTA is double-anonymous alongside the paper.
+  scrubbed, because paper review is double-anonymous and a reviewer may open the
+  linked artifact; artifact evaluation itself comes after acceptance.

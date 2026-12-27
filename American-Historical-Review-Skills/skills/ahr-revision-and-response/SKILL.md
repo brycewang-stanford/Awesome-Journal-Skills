@@ -85,7 +85,7 @@ legible. Each new footnote is in Chicago form and the revised file remains maske
 
 ## Calibration anchors
 
-- An R&R at a journal with single-digit acceptance is a genuine signal; protect the historiographic
+- An R&R at a journal with roughly 8–10% acceptance is a genuine signal; protect the historiographic
   intervention rather than diluting it to placate every reader (confirm current acceptance figures against
   the journal's current submission guidelines).
 - The editor adjudicates among the AHA flagship's many readers; treat the editor's letter as the rubric and

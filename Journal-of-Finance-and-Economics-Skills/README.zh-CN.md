@@ -21,7 +21,7 @@
 
 ## 为什么需要一套独立的《财经研究》技能栈？
 
-《财经研究》的约束与 AER / AEJ / 顶级金融期刊有实质区别，甚至与纯经济学 CSSCI 期刊也不同：
+《财经研究》的约束与 AER / AEJ / 顶级金融期刊有实质区别，甚至与纯经济学 CSSCI 期刊也不同。下表只有"摘要"一行是官网原文规定；投稿指南另要求论文含文献综述及理论和实践意义，但各行的具体写法都是本包的经验判断：
 
 | 约束维度   | 《财经研究》                                              | 含义                                       |
 |-----------|----------------------------------------------------------|--------------------------------------------|
@@ -119,7 +119,7 @@ cfe-rebuttal
 ### 资源
 
 - [`skills/cfe-submission/templates/manuscript_template.md`](skills/cfe-submission/templates/manuscript_template.md) —— 标准稿件结构骨架（中英摘要、变量定义表、参考文献）
-- [`skills/cfe-submission/templates/checklist.md`](skills/cfe-submission/templates/checklist.md) —— 投稿前 8 类自检清单
+- [`skills/cfe-submission/templates/checklist.md`](skills/cfe-submission/templates/checklist.md) —— 投稿前 10 类自检清单
 - [`resources/external_tools.md`](resources/external_tools.md) —— 中文财经实证数据资源（国泰安 / Wind / CNRDS / 工企 / 海关 / CFPS）与 Stata / Python / R 软件包速查
 
 ---

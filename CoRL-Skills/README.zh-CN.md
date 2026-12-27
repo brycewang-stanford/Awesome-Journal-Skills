@@ -12,17 +12,17 @@ Papers、Instruction for Authors、rebuttal 与 reviewer 指南、CoRL 2026 Open
 group，以及 PMLR v78–v305 各卷页面。核验环境中直接抓取 `corl.org` 返回 403，
 因此官方页面通过搜索引擎对确切 URL 的渲染读取，并与 OpenReview、PMLR 卷页面、
 组织者公开声明交叉核对。**2026-11-24** 已通过直接抓取**重新核验** author、rebuttal、注册、组委会
-与首页，并据此更正了截止日期与会议日程划分；完整证据链与全部 待核实 条目见
+与首页，并据此更正了截止日期与会议日程划分；完整证据链与唯一仍 待核实 的条目（2026 年作者注册规则与费用）见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
-## 周期所处阶段（截至 2026-11-24）
+## 周期所处阶段（截至 2026-12-28）
 
 - **CoRL 2026 已全部走完。** 摘要 5 月 25 日、正文 5 月 28 日（补充材料 6 月 4 日）；
   评审意见与第一轮拒稿 8 月 4 日；**一页 PDF rebuttal** 8 月 11 日；reviewer–AC 讨论
   8 月 12–19 日；录用通知 **9 月 4 日**；camera-ready **10 月 12 日**；第 10 届会议在
   **德州 Austin 举行——主会 2026 年 11 月 9–11 日，workshop 11 月 12 日**（截止均为 AoE）。
-- **CoRL 2027 尚未公布**：截至 2026-11-24，corl.org 上没有地点、日期或 CFP。新项目请把
-  2026 规则作为标注清楚的先验来规划（近年惯例是五月下旬截稿）；选会与流程两个 skill
+- **CoRL 2027 尚未公布**：截至 2026-12-28，corl.org 上没有地点、日期或 CFP。新项目请把
+  2026 规则作为标注清楚的先验来规划（论文截稿 2026 年为 5 月 28 日，2025 年则为 4 月 30 日）；选会与流程两个 skill
   对这条分支有明确覆盖。
 
 ## CoRL 与相邻 venue 的关键差异
@@ -64,7 +64,7 @@ group，以及 PMLR v78–v305 各卷页面。核验环境中直接抓取 `corl.
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 10 个官方来源（URL + 访问日期）、访问方式说明、已核验/转述事实分级与 待核实 清单。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 16 个官方来源（URL + 访问日期）、访问方式说明、已核验/转述事实分级与未决/需复查清单。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 官方在线入口，以及每个周期都要跑的五道作者侧核验。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 6 篇经 PMLR 核验的范文（Chen 手内重定向、SayCan、RT-2、OpenVLA、VideoMimic、AnyPlace），附防误归属指南与核验流程。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 一篇虚构的力感知模仿学习论文摘要/引言的前后对照改写，逐条映射到本包标准。 |
@@ -131,9 +131,9 @@ frontmatter 中的 `description` 描述触发时机。典型用法：
 
 1. **已核验的 2026 周期事实**——带日期或上限，可追溯到 source map 中的编号
    来源（如 5 月 28 日截稿、9 月 4 日通知、250 MB 视频上限）。
-2. **转述事实**——仅有二手或渲染级证据，并已标注（如分数刻度的数值形式）。
-3. **待核实条目**——核验时无法落实，以问题而非事实的口吻出现（2026 卷号、
-   注册规则、CoRL 2027 日期）。
+2. **转述事实**——仅有二手或渲染级证据，并已标注（如首届 CoRL 的参会规模）。
+3. **未决条目**——尚未公布（2026 卷号、CoRL 2027 日期）或未能读取（2026 年作者注册
+   规则与费用，待核实），不得写成事实。
 
 若发现任何 skill 把第 2、3 类内容写成第 1 类，请视为 bug，对照在线页面修复。
 
@@ -143,8 +143,8 @@ frontmatter 中的 `description` 描述触发时机。典型用法：
   截止日期相关建议前必须重开当年站点。
 - 页数口径（8 页里含什么）与 rebuttal 形式在 CoRL 短短的历史中都变过，
   切勿跨年沿用。
-- 预期 corl.org 会拦截自动抓取；按 source map 记录的"搜索渲染 + 交叉核对"
-  方法读取，并记下访问日期。
+- 自 2026-11-24 起 corl.org 可直接抓取（2026 年 7 月时返回 403）；请直接读取官方页面，
+  并记下访问日期。
 - 新增范文请遵循 [`resources/exemplars/library.md`](resources/exemplars/library.md)
   末尾的核验流程——仅有 PMLR 链接不能证明 venue，RSS/CoRL 误归属非常常见。
 

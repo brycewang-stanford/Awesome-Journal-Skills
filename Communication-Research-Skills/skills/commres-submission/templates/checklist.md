@@ -2,7 +2,7 @@
 
 Companion to [`../SKILL.md`](../SKILL.md). Work top to bottom before uploading to **SAGE Track**
 (ScholarOne). Verify every volatile item against the current SAGE author page
-(`journals.sagepub.com/author-instructions/crx`) — items marked 待核实 change (检索于 2026-12-27；以官网为准).
+(`journals.sagepub.com/author-instructions/crx`) — these items change (检索于 2026-12-28；以官网为准).
 
 ## 0. Fit & contribution
 - [ ] The study is **quantitative and theory-testing** (experiment / survey-panel / content analysis)

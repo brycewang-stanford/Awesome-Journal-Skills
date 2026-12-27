@@ -38,7 +38,7 @@ AAMAS 不是通用 AI 会议，也不是单智能体机器学习会议。它的�
 | --- | --- | --- | --- |
 | Main Technical Track | 原创智能体/多智能体研究 | 8 页 + 参考文献；Proceedings 或 Findings | CFP + submission instructions |
 | AAAI Fast Track | 承接人类审稿人评分均不低于 5 的 AAAI 主赛道论文 | 单个 PDF：原稿、评审、AAMAS 格式修订稿（改动高亮）、≤2 页回应、相关性说明 | AAAI Track CFP |
-| JAAMAS Track | 展示近期 JAAMAS 期刊论文 | 2026：2 页 extended abstract + 1 页参考文献；截至 2026-12-27 未见 2027 征稿 | JAAMAS Track CFP |
+| JAAMAS Track | 展示近期 JAAMAS 期刊论文 | 2026：2 页 extended abstract + 1 页参考文献；截至 2026-12-28 未见 2027 征稿 | JAAMAS Track CFP |
 | Blue Sky Ideas | 前瞻性、设定议程的观点 | ≤4 页，参考文献页另计 | Blue Sky CFP |
 | Demo Track | 现场/交互式智能体系统 | 固定版式 ≤4 页 + ≤5 分钟视频；非 double-blind | Demo CFP |
 | Competitions Track | 基准与智能体竞赛 | 竞赛提案 | Competitions CFP |
@@ -73,7 +73,7 @@ AAMAS 不是通用 AI 会议，也不是单智能体机器学习会议。它的�
 ## Resources
 
 - [`resources/official-source-map.md`](resources/official-source-map.md)：核验过的事实锚点，含
-  URL、访问日期、访问方式说明与 待核实 清单。
+  URL、访问日期、访问方式说明，以及 2027 官方页面未写明的事项清单。
 - [`resources/external_tools.md`](resources/external_tools.md)：官方 IFAAMAS/AAMAS CFP、投稿、
   OpenReview、JAAMAS 与 proceedings 链接。
 - [`resources/exemplars/library.md`](resources/exemplars/library.md)：五篇 dblp 核验的 AAMAS

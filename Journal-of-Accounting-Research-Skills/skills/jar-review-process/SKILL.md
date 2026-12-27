@@ -28,7 +28,7 @@ Outcomes range from desk reject, to reject after review, to **revise-and-resubmi
 
 ## The distinctive tracks
 
-- **Ray Ball JAR Annual Conference.** A flagship conference at Chicago Booth funded by the Chookaszian Center; selected papers are considered **simultaneously** for the conference and for journal publication and appear in the **conference issue** (historically June) **subject to passing normal editorial review**. The **62nd (2027)** conference is themed **"Current Topics in Accounting Research by Emerging Scholars,"** giving **preference to untenured authors who received a PhD no earlier than 2017**; submission deadline **Dec 1, 2026**; conference dates **Apr 30-May 1, 2027**. Verify the current call.
+- **Ray Ball JAR Annual Conference.** A flagship conference at Chicago Booth funded by the Chookaszian Center; selected papers are considered **simultaneously** for the conference and for journal publication and appear in the **conference issue** (June since volume 61 in 2023, May before) **subject to passing normal editorial review**. The **62nd (2027)** conference is themed **"Current Topics in Accounting Research by Emerging Scholars,"** giving **preference to papers whose authors are all untenured at submission and received a PhD no earlier than 2017**; submission deadline **Dec 1, 2026** (passed); conference dates **Apr 30-May 1, 2027**. Verify the current call.
 - **Registered Reports.** A **two-stage** process pioneered at JAR in 2017 (with Robert Bloomfield): authors pre-register hypotheses and an analysis plan; after **Stage 1** protocol review the journal grants **in-principle acceptance**, guaranteeing publication regardless of whether results support predictions, provided the approved protocol is followed at **Stage 2**. Best for higher-outcome-risk work requiring new data collection.
 
 ## Checklist
@@ -58,5 +58,5 @@ Outcomes range from desk reject, to reject after review, to **revise-and-resubmi
 
 ## Resources
 
-- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — official JAR/Chicago Booth/Wiley URLs (accessed 2026-06-01); editor roster and conference theme are live-check items
+- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — official JAR/Chicago Booth/Wiley URLs (access dates in the map); editor roster and conference theme are live-check items
 - [`../../resources/external_tools.md`](../../resources/external_tools.md) — submission and reproducibility tooling

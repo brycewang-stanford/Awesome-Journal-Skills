@@ -28,7 +28,7 @@ A contribution that is new on only the substantive axis but mechanically identic
 
 ## Distinguish from the closest paper explicitly
 
-Name the single nearest paper and state, in one or two sentences, what is different — different mechanism, different identification, different data, or a result that overturns or qualifies theirs. Reviewers at JMR are domain experts (Coeditors route by domain), so a vague "we differ" will be caught.
+Name the single nearest paper and state, in one or two sentences, what is different — different mechanism, different identification, different data, or a result that overturns or qualifies theirs. Reviewers at JMR are domain experts, so a vague "we differ" will be caught.
 
 ## JMR positioning ledger
 
@@ -48,7 +48,7 @@ Turn the ledger into two sentences: "Relative to X, we ..." and "This matters fo
 
 ## Citation conventions
 
-JMR uses **AMA author-year** style (e.g., "Thorelli (1960)" / "(Thorelli 1960)"; list all authors up to three, "et al." for four or more). There is **no limit on the number of references**, so cite the relevant behavioral *and* modeling work rather than only one stream. Configure your reference manager to AMA, not APA-numeric.
+JMR uses **AMA author-year** style (e.g., "Thorelli (1960)" / "(Thorelli 1960)"; list all authors up to three, "et al." for four or more). There is **no limit on the number of references**, so cite the relevant behavioral *and* modeling work rather than only one stream. Configure your reference manager to AMA (marketing) author-year, not APA and not the numeric AMA medical style.
 
 ## Anti-patterns
 

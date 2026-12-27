@@ -11,7 +11,7 @@ IEEE Xplore 完成 camera-ready。
 important dates 页面、IEEE RAS 联合主办会议页与 RA-L 页面，以及 PaperPlaza。2026-07-09 直接抓取
 `2026.ieee-iros.org` 返回 HTTP 403，故当时通过搜索引擎对精确 URL 的渲染阅读官方内容，并与 IEEE RAS
 页面、PaperPlaza 及独立会议镜像交叉核对。**2026-11-24** 已通过直接抓取**重新核验** CFP、important
-dates、组委会、注册与报告说明页面（据此更正了页数上限与两个截止日期），并阅读了 IROS 2027 官网；完整证据链（含所有仍标注 待核实 的条目）见
+dates、组委会、注册与报告说明页面（据此更正了页数上限与两个截止日期），并阅读了 IROS 2027 官网；完整证据链（含每届需复查的条目）见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## IROS 与兄弟会议的区别
@@ -22,7 +22,7 @@ dates、组委会、注册与报告说明页面（据此更正了页数上限与
 - **IEEE/RSJ 联合身份。** IROS 由 IEEE RAS **与**日本机器人学会共同主办，创办于 1988 年，是真正的
   双机构会议，主办地区逐年轮换。这正是名字里 "IEEE/RSJ" 的由来，也是每届委员会与规则都会重置的原因。
 - **秋季档期。** IROS 是**秋季** IEEE-RAS 旗舰，与 ICRA 的春季档互为季节对应。从 IROS 的视角看机器人
-  日历：春季投稿截止、夏季评审静默、六月中旬通知、七月 camera-ready、九月末/十月开会。
+  日历：初春投稿截止、春季评审静默、六月中旬通知、七月 camera-ready、九月末/十月开会。
 - **更紧的视频规格。** 2026 cycle 的可选视频附件为 **60 秒、10 MB**——只有 ICRA（180 秒 / 20 MB）的
   一半，且有**独立的截止日期**，在论文截止后几天（dates 页写 2026 年 3 月 7 日，CFP 正文写 3 月 5 日）。为 ICRA 剪的视频必须重剪，而非直接重传。
 - **8 页、含参考文献，且没有 supplementary PDF。** IROS 2026 以**最多 8 页（含参考文献与附录）**取代
@@ -42,12 +42,13 @@ dates、组委会、注册与报告说明页面（据此更正了页数上限与
 - **具身证据文化。** 评审者对硬件清单、试验次数、reset 流程、失败分类与 sim-to-real 差距高度敏感；
   缺了这些，再精致的 demo 也像广告。
 
-## 届次快照（2026-11-24）
+## 届次快照（2026-12-28）
 
 IROS 2026（Pittsburgh，2026 年 9 月 27 日 - 10 月 1 日）已闭幕：论文截止 3 月 2 日、视频 3 月 7 日
 （CFP 正文写 3 月 5 日）、通知 6 月 16 日、final paper 与作者注册均为 7 月 16 日。**IROS 2027** 已由
 官网一手确认于 **2027 年 9 月 27 日 - 10 月 1 日在意大利 Florence 的 Fortezza da Basso** 举办（主题
-"Human-Centric Robots for Sustainable Life"），但截至 2026-11-24 其 CFP、截止日期与页数规则**尚未公布**。
+"Human-Centric Robots for Sustainable Life"），但截至 2026-12-28 其 CFP、截止日期与页数规则**尚未公布**。RAS 已公布
+General Chair Eugenio Guglielmelli 与 Program Chair Sami Haddadin。
 若你为 2027 投稿而读本包，请按春季截止规划、把 2026 规则作为标注清楚的先验，并重开 2027.ieee-iros.org。
 
 ## Skills
@@ -55,7 +56,7 @@ IROS 2026（Pittsburgh，2026 年 9 月 27 日 - 10 月 1 日）已闭幕：论�
 | Skill | 作用 |
 | --- | --- |
 | [`iros-topic-selection`](skills/iros-topic-selection/SKILL.md) | 识别集成系统贡献及其具身约束；从 IROS 秋季视角在 ICRA、RSS、CoRL、RA-L、T-RO、HRI、CASE 之间选会。 |
-| [`iros-workflow`](skills/iros-workflow/SKILL.md) | 从春季截止倒推：独立视频截止、夏季评审静默、六月通知、七月 camera-ready。 |
+| [`iros-workflow`](skills/iros-workflow/SKILL.md) | 从春季截止倒推：独立视频截止、春季评审静默、六月通知、七月 camera-ready。 |
 | [`iros-submission`](skills/iros-submission/SKILL.md) | PaperPlaza 终检：含参考文献的页数预算、IEEE 模板、双盲扫查、60 秒/10 MB 视频、一稿多投陷阱。 |
 | [`iros-writing-style`](skills/iros-writing-style/SKILL.md) | 任务优先的开篇、以系统图为主图、把 demo 话术改写为数字、无 supplement 的正文纪律。 |
 | [`iros-related-work`](skills/iros-related-work/SKILL.md) | 覆盖机器人系统各条脉络、处理并行 arXiv 工作、在双盲下保持自引匿名。 |
@@ -71,7 +72,7 @@ IROS 2026（Pittsburgh，2026 年 9 月 27 日 - 10 月 1 日）已闭幕：论�
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 8 个一手来源（URL + 访问日期）、二手来源标注、2026 cycle 已核验事实与显式 待核实 清单。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 13 个一手来源（URL + 访问日期）、二手来源标注、2026 cycle 已核验事实与每届复查清单。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 官方入口与五道作者侧核验（页数、匿名、视频、证据、时间）。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 5 篇经 DOI 核验的 IROS 论文（2012-2020），覆盖五条系统脉络，附自检问题与误归属防护。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 一个虚构的弹簧门移动操作摘要，从 demo 话术重写为 IROS 弧线，before → after。 |
@@ -135,8 +136,8 @@ IROS-Skills/
 1. **已核验的 2026 cycle 事实** —— 带日期/上限，且可追溯到 source map 中的编号行（如 60 秒/10 MB
    视频、8 页含参考文献上限、7 月 16 日 final paper、6 月 16 日通知、IROS 2027 Florence 会址）。
 2. **转述事实** —— 仅见于二手渲染或聚合站并如实标注（2026-11-24 直接重读后，目前无承重条目）。
-3. **核验时不可确证条目** —— 标 待核实 并以问句表述（如 2027 年双盲是否延续、camera-ready 页数规则、
-   IROS 2027 CFP）。
+3. **尚未发布的条目** —— 列入 source map 的复查清单（如 IROS 2027 CFP、2027 年双盲是否延续）。
+   官方来源无法确认的条目标 待核实。
 
 若某个 skill 把第 2、3 类当作第 1 类呈现，视为 bug，请对照当前官方页面修正。
 

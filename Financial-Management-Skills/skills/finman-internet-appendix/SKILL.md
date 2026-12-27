@@ -14,7 +14,7 @@ description: Use when deciding what belongs in a Financial Management (FM) inter
 
 ## The FM internet-appendix bar
 
-FM's "people actually read" brand and its **less weight on trivial robustness** stance make the internet appendix a strategic tool, not a dumping ground. The main paper should carry only what a reader needs to be convinced; everything that is *reassuring but not load-bearing* belongs in the internet appendix. The discipline is **traceability**: every internet-appendix exhibit must map to a specific main-text claim or referee concern, and the main text must point to it where relevant. An appendix that is a disorganized pile of leftover tables undercuts the paper; one that is a clean, indexed companion makes the main paper lean and the author look in command of the evidence. (FM's exact archiving/hosting and data-and-code policy — 待核实 against the Wiley author guidelines at submission time.)
+FM's "people actually read" brand and its **less weight on trivial robustness** stance make the internet appendix a strategic tool, not a dumping ground. The main paper should carry only what a reader needs to be convinced; everything that is *reassuring but not load-bearing* belongs in the internet appendix. The discipline is **traceability**: every internet-appendix exhibit must map to a specific main-text claim or referee concern, and the main text must point to it where relevant. An appendix that is a disorganized pile of leftover tables undercuts the paper; one that is a clean, indexed companion makes the main paper lean and the author look in command of the evidence. (FM's [policy](https://www.fma.org/financial-management-editorial-philosophy), read 2026-12-27, applies to initial submissions after 1 March 2023: after acceptance, authors are encouraged, not required, to give programs and data or pseudo-data to the Financial Management Dataverse.)
 
 ## What goes where
 
@@ -77,7 +77,7 @@ This three-way call is the actual craft; an appendix that is purely "everything 
 
 ## Code and data alongside the appendix
 
-The internet appendix usually travels with the replication materials. Keep them in sync from the first submission: the IA exhibits should be reproducible from the deposited code, variable definitions in the IA must match the code's construction, and any data-access restrictions (vendor licenses on Compustat, CRSP, governance feeds) should be stated so a referee or the editorial office knows what can and cannot be shared. (FM/Wiley's exact data-and-code policy — 待核实; confirm before depositing.)
+The internet appendix usually travels with the replication materials. Keep them in sync from the first submission: the IA exhibits should be reproducible from the deposited code, variable definitions in the IA must match the code's construction, and any data-access restrictions (vendor licenses on Compustat, CRSP, governance feeds) should be stated so a referee or the editorial office knows what can and cannot be shared. (FM encourages, and does not require, a deposit in the Financial Management Dataverse after acceptance; read 2026-12-27.)
 
 ## Output format
 
@@ -87,6 +87,6 @@ The internet appendix usually travels with the replication materials. Keep them 
 【Cross-references】both directions present? [Y/N]
 【Numbering】distinct IA prefix, no collisions? [Y/N]
 【Promotions/cuts】decisive checks promoted; dead weight cut? [Y/N]
-【Policy check】Wiley data/code & hosting policy verified or 待核实
+【Policy check】programs and data or pseudo-data ready for the FM Dataverse (encouraged)? [Y/N]
 【Next skill】finman-writing-style
 ```

@@ -22,10 +22,11 @@ Knowing how JoC screens and decides lets you pre-empt the failure modes before s
    person (see `joc-submission`).
 2. **Editorial screening first.** Manuscripts judged to fit the interests of JoC are sent out for
    external review; those that do not fit — too narrow, off-scope, or insufficiently significant for a
-   field-wide flagship — may be declined without full review.
+   field-wide flagship — may be declined without full review. Submissions that closely resemble the
+   authors' published articles are rejected immediately.
 3. **External review.** An editor-in-chief oversees the paper as action editor or assigns an associate
    editor, who secures the reviewers and judges on their feedback plus their own reading. The guidelines
-   do not state how many reviewers (待核实).
+   do not state how many reviewers (read 2026-12-28).
 4. **Decision categories**: typically **reject**, **revise and resubmit** (major or minor), or
    **accept** — the **editors-in-chief send the final decision**, weighing action-editor and reviewer input.
 5. **Timeline.** "In most instances" authors can expect a decision on an initial submission within
@@ -53,14 +54,14 @@ A JoC manuscript passes two distinct evaluations; a paper can be strong at one a
 
 | Gate | Who decides | What kills a paper here | Pre-empt by |
 |------|-------------|-------------------------|-------------|
-| Editorial fit screen | handling editor / EIC | "too narrow," off-scope, not significant enough | front-loading cross-subfield significance |
+| Editorial fit screen | editors-in-chief | "too narrow," off-scope, not significant enough | front-loading cross-subfield significance |
 | External expert review | reviewers chosen by the action editor, double-anonymous | weak theory advance, shaky measurement, no mechanism | answering the strongest objection in the design |
 
 The fit screen is fast; external review is slow and substantive. Both judge against ICA's breadth.
 Referee count, timeline, and decision wording are volatile — **confirm against the journal's current
 submission guidelines**.
 
-## Worked micro-example: reading a "reject-and-resubmit" signal (illustrative)
+## Worked micro-example: reading a "major revisions" signal (illustrative)
 
 A "major revisions" letter says "the framing effect is plausible but the paper does not advance
 framing theory." At the gate level this is an **external-review** objection (theory advance), not a

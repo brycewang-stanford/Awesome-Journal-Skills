@@ -36,7 +36,7 @@ respect outcome.
 
 | Signal in your result | Better home | Why |
 |---|---|---|
-| General TCS interest, mature proofs, ready by April 1 | **FOCS** | The fall flagship; full-version submissions welcome |
+| General TCS interest, mature proofs, ready by the FOCS deadline (April 1 in 2026) | **FOCS** | The fall flagship; full-version submissions welcome |
 | Same profile, but ready in autumn | **STOC** (ACM SIGACT) | The spring flagship; the other beat of the same community |
 | Algorithms with heavy implementation or fine-grained constants | **SODA / ESA** | Committees calibrated for algorithmic depth over breadth |
 | Complexity-internal progress (e.g., inside a known hierarchy) | **CCC** | Specialist referees who value the regime you improved |
@@ -105,7 +105,7 @@ verification). To use the lane safely:
 [Consequence outside subarea] <named problem or belief revised — or NONE>
 [Barrier bypassed] <named obstacle — or NONE>
 [Deletion test] remove best constants: still citable? yes/no
-[Cycle fit] proofs complete by April 1? yes/no
+[Cycle fit] proofs complete by the FOCS deadline (April 1 in 2026)? yes/no
 [Verdict] FOCS / STOC (autumn) / specialized venue: ____
 ```
 

@@ -24,8 +24,10 @@ IMC runs **two deadlines a year** (IMC 2027: cycle 1 17 Nov 2026, cycle 2 7 Apr 
   by 31 Mar 2027 for cycle 2). Miss registration and no PDF slot exists.
 - A paper **rejected** at one deadline cannot come back at the next: roughly 12 months must pass
   since the last IMC deadline it was submitted to (a paper rejected in IMC 2026 cycle 2 can go to
-  IMC 2027 cycle 2, not cycle 1). Format desk rejects are exempt.
-- Each cycle has its own HotCRP instance (`imc2027-cycle1.hotcrp.com`, `imc2027-cycle2.hotcrp.com`).
+  IMC 2027 cycle 2, not cycle 1). Format desk rejects are exempt. A previously
+  rejected paper must come with an anonymized summary of changes, uploaded via the submission form.
+- Each cycle has its own HotCRP instance (`imc2027-cycle1.hotcrp.com`, `imc2027-cycle2.hotcrp.com`;
+  the cycle 2 instance was not open on 2026-12-27).
 
 ## Format and page budget
 
@@ -33,9 +35,10 @@ IMC runs **two deadlines a year** (IMC 2027: cycle 1 17 Nov 2026, cycle 2 7 Apr 
   instructions give `\documentclass[10pt,sigconf,letterpaper,anonymous,nonacm]{acmart}`; Letter
   paper, 10-point font, numbered pages, PDF under 15 MB, abstract recommended at no more than
   200 words. This is the ACM path — do
-  not carry an IEEE two-column habit across from a sibling networking venue.
+  not carry an IEEE template across from a sibling networking venue.
 - Upload the **BBL file** of your references on the reviewing system, as the submission
-  instructions require — a missing BBL is a preventable processing failure.
+  instructions require (Word users: a plain-text file). It is there so reference validity can be
+  checked.
 - **Page budget (IMC 2027):** full papers **up to 13 pages** of technical content **+
   unlimited** references and appendices; short papers **up to 6 pages** of technical content +
   unlimited references and appendices. Any paper with **more than 6 pages of technical content is reviewed as a full paper**.
@@ -72,12 +75,14 @@ generative AI was used; a footnote for small AI-generated text spans). These are
 appendix sections reviewers are expected to read. The Ethics section is not boilerplate:
 
 - **Human subjects / user data** (traffic, DNS queries, social data, credentials): document
-  **IRB** approval or exemption, and attach the anonymized determination form if required. Reason
+  **IRB** approval or exemption; for human-subjects work, include the form used to determine IRB
+  status (anonymized). Reason
   explicitly against **Belmont Report** principles — respect for persons (consent), beneficence
   (risk vs. benefit), justice (who bears risk vs. who benefits).
 - **Active measurement**: argue that probing does not harm targets or intermediary networks, name
   opt-out/blocklist handling, and rate-limit disclosure.
-- **Vulnerability or exposure findings**: state a **responsible-disclosure** plan and its timeline.
+- **Vulnerability findings**: describe the **responsible disclosure** in this section. Undisclosed
+  vulnerabilities may mean rejection unless the paper argues convincingly for delay.
 
 Write this section early (see `imc-experiments`); ethics approvals cannot be retrofitted at the
 deadline.
@@ -86,9 +91,10 @@ deadline.
 
 Every submission carries a declaration: **full**, **partial**, or **no** availability.
 
-- Prefer **full**: an anonymized dataset/tool link the reviewers can inspect.
+- Prefer **full**. The artifact itself is not required at submission; an anonymized dataset/tool
+  link the reviewers can inspect helps.
 - **No availability** is acceptable *only* with a stated legitimate reason (proprietary data,
-  privacy, legal) in a specific section — a silent "none" reads as a weakness.
+  privacy, legal) in the Open Science section — a silent "none" reads as a weakness.
 - Accepted papers are **shepherded** to deliver what was promised, so do not over-declare.
 
 ## Desk-risk triage
@@ -97,7 +103,7 @@ Every submission carries a declaration: **full**, **partial**, or **no** availab
 |---|---|---|
 | Body over the page limit / appendix smuggling decision-critical content | Desk-reject-grade | Cut or restructure; the body must be self-contained |
 | Template altered or wrong `acmart` format | Named desk-reject ground | Recompile clean; recover space editorially |
-| Missing BBL upload | Processing failure | Generate and upload the BBL |
+| Missing BBL upload | Required file missing | Generate and upload the BBL |
 | Identity leak in PDF, dataset link, or vantage-point description | Anonymity violation | Re-anonymize infrastructure and links; scrub PDF metadata |
 | **No Ethics section** | Named rejection ground | Add a real Ethics section; document IRB/disclosure |
 | Missing Open Science or Generative AI appendix section (IMC 2027) | Mandatory-section gap | Add both sections, even if the answer is "none" |

@@ -9,7 +9,7 @@ for the venue's two-phase (sealed → public) release pattern.
 
 | Resource | Use it to... |
 | --- | --- |
-| [`official-source-map.md`](official-source-map.md) | Trace every 2026-cycle fact to its official URL and access date, see the access-method disclosure, and read the 待核实 list before trusting any deadline. |
+| [`official-source-map.md`](official-source-map.md) | Trace every 2026-cycle fact to its official URL and access date, see the access-method disclosure, and read the list of unstated items before trusting any deadline. |
 | [`external_tools.md`](external_tools.md) | Open the live official surfaces and run the five author-side verification passes (clock, kit, policy, duty, record). |
 | [`exemplars/library.md`](exemplars/library.md) | Position against five Springer-verified ECCV papers (COCO, SSD, Perceptual Losses, NeRF, RAFT) and dodge the big-three misattribution traps. |
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | Study a before → after rewrite of a fictional sparse-view reconstruction paper's first page against the ECCV bar. |

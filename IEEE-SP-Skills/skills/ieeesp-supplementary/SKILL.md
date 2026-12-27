@@ -26,13 +26,14 @@ does the convincing.
 | End-to-end exploit walkthrough (one target) | Body | Existence proof of the attack |
 | Per-target breakdown across 30 targets | Appendix | Verification depth, not persuasion |
 | Full protocol/proof details | Appendix, with theorem statements in body | Statements are claims; derivations are checks |
-| Ethics considerations | Body (submission); dedicated section added at camera-ready doesn't count against limits | Reviewed substance |
+| Ethics considerations | HotCRP field at registration (mandatory); details also welcome in the submitted PDF; dedicated section added at camera-ready doesn't count against limits | Reviewed substance |
 | Extended related work | Appendix | Positioning core stays in body (`ieeesp-related-work`) |
 | Measurement instrument details (query lists, scan configs) | Appendix | Reproducibility depth |
 
 ## The 5-page arithmetic
 
-References and appendices *share* the 5-page allowance. A security paper's
+References and appendices *share* the 5-page allowance (SoK papers are the
+exception: their references do not count). A security paper's
 bibliography routinely runs 2.5–3 pages in compsoc format, leaving perhaps
 two pages of real appendix. Consequences:
 
@@ -40,8 +41,12 @@ two pages of real appendix. Consequences:
 - Long tables (per-CVE results, device lists) may need an artifact-repository
   home instead — but then nothing argumentative may depend on them.
 - "Deferred to the extended version" is acceptable for proofs *only if* the
-  paper states the theorem and its assumptions fully in the body; check the
-  current CFP's stance on citing anonymous tech reports (待核实).
+  paper states the theorem and its assumptions fully in the body. The 2027 CFP
+  (read 2026-12-27) does not mention anonymous tech reports. It strongly
+  encourages theoretical papers to submit the proofs as artifacts in an
+  anonymized repository at paper submission time, frozen after the deadline.
+  Cite your own work in the third person and blind the reference only where
+  that is infeasible.
 
 ## Marking and mechanics
 
@@ -70,7 +75,7 @@ page check:               body ≤ 13 · refs+appendix ≤ 5 · total ≤ 18
 
 Reviewers often ask for material authors originally appendixed ("bring the
 adaptive evaluation into the main text"), either in an interactive rebuttal
-or as a public meta-review concern the shepherd must see resolved. Cheapest
+or as a public meta-review concern that stays in print unless resolved. Cheapest
 prevention: at first submission, put the *summary statistics* of every
 appendix experiment in the body with a pointer down — reviewers who can see
 the number rarely demand the relocation.
@@ -81,8 +86,8 @@ the number rarely demand the relocation.
   — reads as a page-limit dodge and draws the over-length flag.
 - Proof-by-appendix: a body theorem whose stated assumptions differ from the
   appendix proof's actual assumptions.
-- An appendix ethics discussion — at S&P ethics is reviewed substance and
-  the registration form asks for it directly.
+- Ethics discussed only in the appendix — the CFP allows details there, but
+  reviewers need not read it, and the registration field is mandatory.
 - Appendix-only artifacts descriptions when the availability statement in
   the body promises more than the appendix delivers.
 

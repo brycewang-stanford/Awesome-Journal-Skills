@@ -92,4 +92,4 @@ reason. (Counts illustrative.)
 
 ## Supplementary resources
 
-- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — decision categories and editorial process
+- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — editors, Evidence for Practice at revision, word and abstract caps

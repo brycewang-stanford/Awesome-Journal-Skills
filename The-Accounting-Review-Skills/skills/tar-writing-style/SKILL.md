@@ -30,7 +30,7 @@ rate," "cost of equity capital" mean specific things — use them exactly.
 - **Abstract:** **no more than 150 words**, beginning the article file; concrete about question,
   setting, finding, and contribution — not a teaser.
 - **Manuscript format:** 12-pt Times New Roman, double-spaced, 1-inch margins, serially numbered
-  pages; initial submission within the 55-page limit (including references, tables, figures,
+  pages; initial submissions and revisions within the 55-page limit (including references, tables, figures,
   appendices).
 - **AI disclosure statement:** placed immediately after the abstract and before the body (drafted
   here, finalized in `tar-submission`).

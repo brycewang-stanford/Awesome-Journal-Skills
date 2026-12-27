@@ -6,7 +6,8 @@ description: Use when packaging code, data, and logs for an ICDM (IEEE Internati
 # ICDM Artifact Evaluation
 
 Package the artifact so a reviewer can actually use it, under ICDM's anonymity rules. ICDM does
-not run a separate stamped artifact-badging track the way some venues do (verify per edition);
+not run a separate stamped artifact-badging track the way some venues do (none in the 2026 calls, read 2026-12-27; verify
+per edition);
 instead, the artifact's job is to be the **cited, anonymized evidence** that supports the paper.
 Because the Research Track is triple-blind and traditionally offers no rebuttal, the repository
 must be complete and anonymous *at submission time* — there is no later chance to reveal it.

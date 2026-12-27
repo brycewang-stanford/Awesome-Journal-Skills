@@ -15,7 +15,7 @@ determines blinding, format, and what reviewers judge.
 |---|---|---|---|
 | A reusable software system/framework | Open Source Software Competition | Single-blind | Adoption, quality, license, docs |
 | A new dataset/benchmark | Dataset track | Single-blind | Scale, quality, ethics, usefulness |
-| A reproduction of published results | Reproducibility track | Single-blind | Whether results rebuild; ACM badges |
+| A reproduction of published results | Reproducibility track | Single-blind | Whether results rebuild; badges only if the cycle's call offers them |
 | Supporting evidence for a method paper | Main-track supplement | Double-blind | Whether it backs the paper's claims |
 
 The named single-blind tracks exist *because* the artifact's identity cannot be hidden; a
@@ -38,8 +38,9 @@ release/   -> public repo + DOI, LICENSE, model weights, dataset card, citation
 
 ## Open Source Software Competition
 
-- The bar is a system others will *use*: clear install, documentation, examples, an
-  OSI-approved license, and evidence of quality or adoption.
+- The bar is a system others will *use*: clear install, documentation, examples, and
+  evidence of quality or adoption. The 2026 call requires source code under a licence allowing
+  free use in academic and research settings; an OSI-approved licence is the simplest way.
 - Reference models and reproducible examples matter more than a single benchmark number —
   this is the lane exemplified by community frameworks and portable libraries.
 

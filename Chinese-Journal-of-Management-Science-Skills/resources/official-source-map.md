@@ -1,7 +1,7 @@
 # 《中国管理科学》官方来源地图（Official Source Map）
 
 > 刊名：《中国管理科学》（Chinese Journal of Management Science，ISSN 1003-207X，CN 11-2835/G3）
-> 用途：登记本包所引事实的**官方/权威来源 URL**、核实说明与「待核实」清单，便于逐项复核。
+> 用途：登记本包所引事实的**官方/权威来源 URL**、核实说明、官方未写明的事项与仍待核实项，便于逐项复核。
 > 核实日期：官网规则页 re-verified 2026-12-27；标注"2026-07-16"的条目本轮没有重读。
 
 ## 读取方式（2026-12-27）
@@ -36,6 +36,7 @@
 | 来源 | URL |
 |------|-----|
 | 中国优选法统筹法与经济数学研究会 | http://www.scope.org.cn/ |
+| CSSCI 来源期刊目录（2023-2024），华南师范大学图书馆所存 PDF，2026-12-27 读 | https://statics.scnu.edu.cn/pics/lib/2025/1031/1761900032548492.pdf |
 | NSFC 关于 FMS 列表的报道 | https://www.nsfc.gov.cn/csc_phone/kqkd29/kjyq1/54811/index.html |
 | RCCSE 期刊评价页 | http://qk.nseac.com/a/1003-207X/ |
 | 本仓库广度束 profile（2026-05/06） | ../../Chinese-SocialScience-Journal-Skills/skills/chinese-journal-of-management-science/SKILL.md |
@@ -68,13 +69,13 @@
 19. **版权**：录用后由全体作者签署《版权转让协议书》。
 20. **一稿多投**：确认违规后拒稿，第一作者或通讯作者两年内禁止投稿。
 21. **领域**：官网列 22 个研究领域，从一般管理理论与方法、管理决策与优化到人力资源管理；没有列栏目名。
-22. **学界地位**：FMS 推荐列表 **T1 级**、国家自然科学基金委管理学部**管理科学 A 级重要期刊**、CSSCI、北大中文核心、CSCD 收录——均为官网自述，未逐条核对目录原件。
+22. **学界地位**：FMS 推荐列表 **T1 级**、国家自然科学基金委管理学部**管理科学 A 级重要期刊**、CSSCI、北大中文核心、CSCD 收录——均为官网自述。其中 CSSCI 已对上 2023-2024 目录：第 591 条，管理学；其余目录见下节。
 23. **联系**：010-69943756；zgglkx@casisd.cn；通讯地址北京市海淀区中关村北一条 15 号（北京 8712 信箱）；办公地址中关村东路 55 号中科院思源楼 1207 室，100190。
 
 ## 更正记录（2026-12-27）
 
 - 电话：010-62542629 → **010-69943756**（联系我们、投稿指南、登录页三处一致；010-62542628 为传真）。
-- 主编：第三方页"蔡晨"（待核实）→ 官网编委会页为**李建平**，蔡晨列为荣誉主编。
+- 主编：第三方页"蔡晨" → 官网编委会页为**李建平**，蔡晨列为荣誉主编。
 - 摘要"100–200 字"、关键词"3 个以上"：官网现行各规则页都没有这两个数字，来源只有本仓库广度束的旧记录，已撤下。
 - 参考文献"仅限直接阅读过的文献"：官网现行文本没有这句话，实际规定是"只择最主要的列入""未公开发表的资料请勿引用"。
 - 版权协议：旧走查写成投稿时上传 → 实为录用后签署。
@@ -82,15 +83,23 @@
 - 数据政策：本日早先记作"官网未说明" → 官网有专页，投稿须附数据可用性声明，录用阶段提交数据。
 - 新增：AI 使用说明、查重 10%、修改 2 个月、800 DPI、2026 年 3 月防诈骗声明。
 
-## 待核实清单（投稿前应向官网/编辑部确认）
+## 官方页面未写明的事项（2026-12-27 阅读）
 
-- [ ] **审稿费、版面费金额** —— 官网读到的页面没有列；以系统提示和编辑部通知为准。
-- [ ] **审稿匿名模式** —— 官网没有说明是否向审稿人隐去作者；投稿指南要求来稿写明作者和单位，未要求匿名稿。
-- [ ] **12 页是否包含附录、参考文献和英文块**。
-- [ ] **代码共享要求** —— 数据政策只谈数据，未提代码。
-- [ ] **见刊周期** —— 官网没有承诺；坊间"约 12–15 个月"只是经验值。
-- [ ] **收录状态逐条坐实** —— CSSCI、北大核心、CSCD 目录原件未核对。
-- [ ] **官网 2026-08-18 之后的改动** —— 直连恢复后补核。
+以下各项已读过相应官网页面（版本见上表），页面没有规定；投稿前以系统提示和编辑部答复为准。
+
+- **审稿费、版面费金额** —— 投稿指南列有收款账户但没有金额，也没有说明用途；出版伦理声明只说"出版费用将在论文发表前通知作者"；公告首页没有费用公告。
+- **审稿匿名模式** —— 出版伦理声明只要求对审稿人信息和投稿内容保密，没有说明是否向审稿人隐去作者；数据政策说数据的匿名私有链接可"用于论文或数据盲审"，但没有说明单盲还是双盲；投稿指南要求来稿写明作者和单位，未要求匿名稿。
+- **12 页是否包含附录、参考文献和英文块** —— 投稿指南只写"论文篇幅不超过12页"，撰写规范指导意见没有补充说明。
+- **代码共享要求** —— 数据政策只谈数据，未提代码。
+- **见刊周期** —— 投稿指南与出版伦理声明都没有承诺；坊间"约 12–15 个月"只是经验值。
+
+## 仍待核实
+
+- [ ] **收录状态** —— CSSCI（2025-2026）、北大核心、CSCD 目录原件未读到，**待核实**。2026-12-27 试过：限定南京大学评价中心网站的搜索没有返回名单，一份 CSCD 名单 PDF 返回 403。目录每两年左右换版，换版后复核。
+
+## 每次投稿前复核
+
+- 官网 2026-08-18 之后的改动：官网 2026-12-27 直连仍返回空响应，本表主要依据存档。
 
 ## 维护说明
 
@@ -115,7 +124,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     "required_statements": {"value": ["keywords", "data_availability"], "source": "https://www.zgglkx.com/CN/column/column14.shtml", "note": "所有投稿论文均须包含《数据可用性声明》, after the main text and before the references, even when the paper has no data (数据政策, 2025-04-16). Keywords come from the 投稿指南, which also requires 中图分类号, English title/abstract/keywords, corresponding author's bio and contact details"},
     "conditional_statements": {"value": ["ai_use_disclosure", "funding"], "source": "https://www.zgglkx.com/CN/column/item97.shtml", "note": "AI used: state purpose, tool, version, time and add screenshots in the manuscript. Funded: name and grant number (投稿指南)"},
     "llm_policy": {"value": "AI may not be an author or generate the structure, hypotheses, core model, key results or conclusions; language polishing, literature search and data processing are allowed if disclosed in the manuscript; do not upload the manuscript to public AI platforms; violations: rejection or withdrawal and a 5-10 year ban", "source": "https://www.zgglkx.com/CN/column/item97.shtml", "note": "editorial notice of October 2025, archive capture of 2026-07-14"},
-    "review_mode": {"value": null, "note": "official pages say at least two referees review in parallel but not whether author names are hidden; the guide asks for author names and affiliations in the manuscript"},
+    "review_mode": {"value": null, "note": "official pages say at least two referees review in parallel but not whether author names are hidden; the data policy mentions 盲审 (anonymous private links) without saying single or double; the guide asks for author names and affiliations in the manuscript"},
     "reference_style": {"value": "numbered in order of appearance (顺序编码制) with [J]/[M]/[C]/[D] type codes, English punctuation, first three authors then 等/et al; the samples add an English version after each Chinese reference", "source": "https://www.zgglkx.com/fileup/1003-207x/ITEM/20241015170318.doc"},
     "template": {"value": "投稿论文撰写规范指导意见 (.doc, 2024-10-15) with sample pages, under 下载中心", "source": "https://www.zgglkx.com/fileup/1003-207x/ITEM/20241015170318.doc", "note": "font sizes are on the separate 论文写作要求 page"},
     "portal": {"value": "作者中心 on www.zgglkx.com, which opens https://zgglkxauthor.manuscriptcloud.com; no submissions through agents", "source": "https://zgglkxauthor.manuscriptcloud.com"},

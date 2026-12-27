@@ -43,7 +43,7 @@ The strongest JEEM rebuttals concede where the referee is right and bound the da
 - [ ] Declines are backed by a reason and, where possible, a citation — never dismissive
 - [ ] Conflicting referees are reconciled explicitly for the editor
 - [ ] The welfare claim is re-bounded where a referee challenged its scope
-- [ ] Process/style facts re-verified against the current guide for authors (待核实)
+- [ ] Process/style facts re-verified against the current guide for authors
 
 ## Mapping the classic JEEM pushback to the revision move
 
@@ -73,7 +73,7 @@ A revision that the editor cannot verify quickly invites another round. Provide 
 
 ## Calibrating expectations for the JEEM review cycle
 
-JEEM reviews can be slow and instruments more than one round of revision is common; plan for it rather than treating the first R&R as the last word. Three practical calibrations: (1) a "major revision" that asks for new identification work is a genuine invitation, not a soft reject — invest in it. (2) JEEM does not reconsider a rejected paper unless the decision letter explicitly allows it. If yours does, the resubmission may incur the fee again (the Guide does not say; 待核实) — confirm before resubmitting, and make the new version substantially stronger, not cosmetically changed. (3) If a referee's demand would turn the paper into a different (e.g., methods-only) contribution, raise it with the editor rather than silently complying — the editor protects the paper's core welfare claim and can adjudicate scope creep.
+JEEM reviews can be slow and instruments more than one round of revision is common; plan for it rather than treating the first R&R as the last word. Three practical calibrations: (1) a "major revision" that asks for new identification work is a genuine invitation, not a soft reject — invest in it. (2) JEEM does not reconsider a rejected paper unless the decision letter explicitly allows it. If yours does, the resubmission may incur the fee again (the Guide does not say, read 2026-12-27) — ask the editorial office before resubmitting, and make the new version substantially stronger, not cosmetically changed. (3) If a referee's demand would turn the paper into a different (e.g., methods-only) contribution, raise it with the editor rather than silently complying — the editor protects the paper's core welfare claim and can adjudicate scope creep.
 
 ## Output format
 

@@ -62,8 +62,8 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Official-cycle checklist
 
-- Official call: https://conf.researchr.org/track/icse-2028/icse-2028-papers (facts below from the `icse-skills` source map, verified 2026-11-24; the call and its dates re-read 2026-12-27). Series page: https://conf.researchr.org/series/icse
-- **ICSE 2028:** 50th edition, Waikoloa, Hawaii, main conference May 3-5, 2028. Single submission cycle: mandatory abstract June 23, 2027, paper June 30, 2027 (AoE), as the call read on 2026-12-27. The `icse-skills` map still records June 24 and July 1; use the live call. ICSE 2027 has closed; the two-cycle calendar of 2025-2026 no longer applies.
+- Official call: https://conf.researchr.org/track/icse-2028/icse-2028-papers (facts below from the `icse-skills` source map, re-verified 2026-12-27). Series page: https://conf.researchr.org/series/icse
+- **ICSE 2028:** 50th edition, Waikoloa, Hawaii, main conference May 3-5, 2028. Single submission cycle: mandatory abstract June 23, 2027, paper June 30, 2027 (AoE), as the call read on 2026-12-27. ICSE 2027 has closed; the two-cycle calendar of 2025-2026 no longer applies.
 - **Length and format:** 10 pages of main text including figures, tables, and appendices, plus 2 pages of references only; ACM `sigconf` with `review,anonymous`. ICSE 2027 used the IEEE template, so check the template every year.
 - **Review:** double-anonymous; five criteria (novelty, rigor, relevance, verifiability and transparency, presentation); Accept / Major Revision / Reject; papers whose initial reviews are all negative are rejected before the response phase. Each submission must nominate one qualified potential reviewer.
 - **Required conduct:** share artifacts or explain in the paper why not; disclose AI-generated content in the Acknowledgements; fabricated references are desk-rejected.

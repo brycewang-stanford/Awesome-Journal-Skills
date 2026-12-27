@@ -66,7 +66,7 @@ Working queries (adapt per project):
 ```
 
 Log the search date. Between September submission and the December 3 resubmission,
-re-run the sweep — a five-week revision that misses a newly published near-neighbor
+re-run the sweep — a four-week revision that misses a newly published near-neighbor
 hands round-2 reviewers a free objection (`chi-author-response`).
 
 ## Distinguishing near-neighbors without combat

@@ -13,12 +13,13 @@ description: Use when sharpening the headline claim of an Entrepreneurship Theor
 - The contribution claimed in the abstract does not match what the evidence delivers
 - You cannot say which entrepreneurship belief your paper *changes*
 
-## ETP's dual contribution standard
+## A dual contribution: theory and practice
 
-ETP's identity is **theory AND practice**.
-A passing ETP contribution makes a **specific theoretical claim** — a new construct, a mechanism, a boundary condition, a reconciliation — *and* a **specific, mechanism-derived practice claim**.
-Both must be true, both must be earned by the evidence, and the practice claim cannot be a decorative afterthought.
-This is the single most ETP-specific framing demand: many strong-theory papers fail at ETP because their practice section reads as an obligatory paragraph.
+The author guidelines ask for research that develops, tests, or extends entrepreneurship theory and contributes significantly to knowledge; they set no practice requirement.
+This pack recommends framing for **theory AND practice** all the same.
+A strong pair makes a **specific theoretical claim** — a new construct, a mechanism, a boundary condition, a reconciliation — *and* a **specific, mechanism-derived practice claim**.
+Both should be true, both should be earned by the evidence, and the practice claim cannot be a decorative afterthought.
+The usual weakness is a practice section that reads as an obligatory paragraph.
 
 ## Build the contribution as a matched pair
 
@@ -43,7 +44,7 @@ The boundary condition is doing real work here — at ETP a contribution that ho
 
 ## Don't let the practice section sink you
 
-ETP's USASBE heritage means a reviewer may *be* a practitioner-facing scholar.
+A reviewer may *be* a practitioner-facing scholar.
 The practice implication should be (1) derived from your mechanism, (2) actionable by a named actor (founder, investor, family-firm successor, educator, policymaker), and (3) honest about what is not yet known.
 "Entrepreneurs should be alert to opportunities" is not a contribution; "investors should weight a founder's prior failure as a learning signal rather than a red flag, *because* failure speeds subsequent pivoting" is.
 

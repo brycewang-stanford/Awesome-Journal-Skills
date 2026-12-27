@@ -90,7 +90,7 @@ employees in 74 teams plus a lab experiment on the safety mechanism.
 > structured. *(applied + scientific relevance made explicit.)*
 >
 > All data, materials, and analysis code are openly available with persistent identifiers, and the
-> experiment was preregistered (links in the data-availability statement). *(transparency flagged where
+> experiment was preregistered (links in the "Transparency and openness" subsection). *(transparency flagged where
 > the venue expects it under TOP — see
 > [`joap-open-science-and-transparency`](../../skills/joap-open-science-and-transparency/SKILL.md). No
 > specific policy wording is invented here; confirm current requirements in
@@ -121,5 +121,5 @@ Mapped to the pack's skill checklists:
 
 > Next: harden the measurement and CMV/nesting plan with
 > [`joap-study-design`](../../skills/joap-study-design/SKILL.md), then the SEM/HLM mediation reporting
-> with [`joap-data-analysis`](../../skills/joap-data-analysis/SKILL.md). For the structured abstract that
+> with [`joap-data-analysis`](../../skills/joap-data-analysis/SKILL.md). For the abstract that
 > pairs with this Introduction, see [`joap-writing-style`](../../skills/joap-writing-style/SKILL.md).

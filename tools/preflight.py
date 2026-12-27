@@ -2963,7 +2963,7 @@ class Checker:
     TESTED = {
         "main_text_pages_max", "main_text_words_max", "total_words_max", "abstract_words_max",
         "abstract_chars_max", "main_text_chars_max", "keywords_min", "keywords_max", "title_words_max",
-        "title_chars_max", "words_per_exhibit", "exhibits_max", "review_mode", "abstract_format",
+        "title_chars_max", "words_per_exhibit", "exhibits_max", "review_mode", "blind_acknowledgments", "abstract_format",
         "jel_codes_required", "keywords_required", "page_limit_includes_references", "required_statements",
         "separate_upload_statements", "conditional_statements", "significance_stars", "references_max",
     }
@@ -3462,7 +3462,120 @@ class Checker:
         if maybe:
             self.add("ANON-SELFCITE", "FLAG", f"If this refers to another paper, it reveals the authors: {maybe[0]}", maybe[1])
 
+    # ---- venues whose own rules let part of the acknowledgments stay (``blind_acknowledgments``)
+    FUNDING = re.compile(r"\bfund(?:s|ed|ing|ers?)?\b|\bgrants?\b|\bawards?\b|\bfinanc(?:ed|ial(?:ly)?)\b|\bsponsor|\bscholarships?\b|\bfellowships?\b|"
+                         r"\bsupport(?:ed)?\s+(?:in part\s+)?(?:by|from)\b|基金|资助|项目|课题|批准号", re.I)
+    FUNDING_LABEL = re.compile(r"^\W*(?:funding(?:\s+(?:statement|sources?|information))?|基金项目|资助项目|基金资助)\s*[:：.]", re.I)
+    PERSONAL = re.compile(r"\b(?:comments?|suggestions?|discussions?|feedback|advice|seminar|referees?|helped)\b|\b(?:help|assistance) of\b|"
+                          r"\bread (?:\w+ ){1,3}(?:drafts?|versions?)\b|意见|建议|帮助|审稿|评审|研讨会", re.I)
+    AI_TOOL = re.compile(r"\bAI\b|\bartificial intelligence\b|\bLLMs?\b|\blanguage models?\b|\bgenerative\b|GPT|"
+                         r"\b(?:Claude|Gemini|Copilot|DeepSeek|Grammarly)\b|人工智能|大模型", re.I)
+    SCHOOL = re.compile(r"(?P<zh>[\u4e00-\u9fff]*?)(?:大学(?!生|教育|教师)|(?<!科)学院|党校)|"
+                        r"\b(?P<en>[A-Z][\w.'’&-]*)\s+(?:University|College|Polytechnic)\b|"
+                        r"\b(?:University|College|School) of (?!X)[A-Z]|\bUniversi\w+ (?:de|di|du|des|degli|zu|van) [A-Z]")
+    # a funder or an employer: only the author can tell
+    INSTITUTE = re.compile(r"[\u4e00-\u9fff]{2}(?:科学院|研究院|研究所|研究中心)|"
+                           r"\b(?!National\b)[A-Z][\w.'’&-]*\s+(?:Institute|Academy|Laboratory|Laboratories)\b|(?<!National )\b(?:Institute|Academy) of [A-Z]")
+
+    def _school(self, text: str) -> re.Match | None:
+        """The first school named in ``text``; "某大学", "XX University" and "高等学院" name none."""
+        for m in self.SCHOOL.finditer(text):
+            zh, en = m.group("zh"), m.group("en")
+            if zh is not None and re.search(r"(?:^|某|所在|高等|重点|全国|各|本|我|该)$", zh):
+                continue
+            if en and re.fullmatch(r"X+|Y+|The|This|Our|An?|Each|Anonymous|Anonymi[sz]ed|State|Central|National", en):
+                continue
+            return m
+        return None
+
+    @staticmethod
+    def _ack_sentences(text: str) -> list[str]:
+        text = re.sub(r"\b(Nos?|Dr|Prof|St|U\.S)\.\s+", lambda m: m.group(1) + ".\u00a0", text)  # not the end of a sentence
+        return [s.strip() for s in re.split(r"(?<=[.!?]) +(?=[A-Z])|(?<=[。！？])|\n+", text) if re.search(r"\w", s)]
+
+    def _ack_problem(self, text: str, whole: bool, block: bool) -> tuple[str, str] | None:
+        """What a venue that lets part of the acknowledgments stay still objects to in ``text``:
+        (severity, message), or None when all of it may stay. ``whole``: all of the text is an
+        acknowledgment, not just the sentence that reads like one. ``block``: an acknowledgments
+        section or \\thanks{}, which may stay only for the sake of what the venue allows."""
+        funding_ok = self.rule("blind_acknowledgments") == "funding-without-institution"
+        allowed = "funding information" if funding_ok else "a disclosure of AI use"
+        if block and not (self.FUNDING if funding_ok else self.AI_TOOL).search(text):
+            return "FAIL", (f"Acknowledgments / funding / thanks present in a double-blind submission; this venue lets only {allowed} stay, and "
+                            "there is none here. Remove the block until the camera-ready version.")
+        only = f"This venue lets only {allowed} stay in the blind manuscript; remove the rest until the camera-ready version."
+        doubt, hit = None, whole
+        for s in self._ack_sentences(text):
+            unquoted = re.sub(r"[“\"「《][^”\"」》]*[”\"」》]", " ", s)  # a project title may be about "comments" or universities
+            thanks, funding, ai = self.ACK.search(s), self.FUNDING.search(s), self.AI_TOOL.search(s)
+            hit = whole or thanks or (hit and funding)
+            if not hit:
+                continue
+            personal = self.PERSONAL.search(unquoted)
+            if funding_ok:
+                bad = personal or (thanks and not funding)
+            else:
+                bad = funding or (re.search(r"\b(?:comments|feedback|seminar|referees?)\b|意见", unquoted, re.I) if ai else thanks or personal)
+            if bad:
+                return "FAIL", f"Acknowledgments / funding / thanks present in a double-blind submission: '{s[:90]}'. {only}"
+            if not funding_ok:
+                continue
+            m = self._school(unquoted)
+            if m:
+                return "FAIL", (f"The funding information names an institution: '…{unquoted[max(0, m.start() - 20): m.end() + 20].strip()}…'. This venue "
+                                "lets funding stay in the blind manuscript only with the authors' institution hidden.")
+            m = self._school(s) or self.INSTITUTE.search(s)
+            if m and not doubt:
+                doubt = ("FLAG", f"The funding information mentions '…{s[max(0, m.start() - 20): m.end() + 20].strip()}…'. This venue lets funding "
+                                 "stay in the blind manuscript only with the authors' institution hidden; mask it if it is yours.")
+        return doubt
+
+    def _allowed_acknowledgments(self) -> None:
+        """ANON-ACK where the venue's rules let funding information or an AI-use disclosure stay."""
+        doc = self.doc
+        funding_ok = self.rule("blind_acknowledgments") == "funding-without-institution"
+        spots: list[tuple[str, bool, bool, str, bool]] = []  # text, whole, block, where, left out of the PDF by the class
+        for s in self.secs:
+            names = statement_names(s.heading) if s.heading else set()
+            acks, body = "acknowledgments" in names, s.text.strip()
+            if not body or not (acks or (funding_ok and "funding" in names)):
+                continue
+            if acks and not statement_heading(s.heading) and not re.search(r"acknowledge?ments\b|致\s*谢", s.heading, re.I) and not self.ACK.search(body):
+                continue  # "Domain, acknowledgement and durability"
+            if len(body) < 300 and re.search(r"withheld|omitted|removed|redacted|anonym|blind(?:ed)? (?:for|review)|suppressed|匿名", body, re.I) \
+                    and not self.ACK.search(body):
+                continue  # "[Omitted for review]"
+            head = next((ln for ln in doc.lines if ln.heading and ln.text == s.heading), None)
+            spots.append((body, True, acks, self.loc(head.no) if head else "acknowledgments", bool(head and head.no in doc.hidden_acks)))
+        for ln in doc.lines:
+            m = self.ACK.search(ln.text) or (self.FUNDING_LABEL.search(ln.text) if funding_ok else None)
+            if m and ln.kind != "ref" and not ln.heading:
+                spots.append((ln.text, ln.kind == "front" or bool(self.FUNDING_LABEL.search(ln.text)), False, self.at(ln, m.start()),
+                              ln.at(m.start()) in doc.hidden_acks))
+        spots += [(x, True, False, "front matter", bool(doc.hides_authors)) for x in doc.front.splitlines() if self.ACK.search(x)]
+        if doc.fmt == "tex":
+            spots += [(_group(doc.source, m.end())[0].replace("~", " "), True, True, "\\thanks{}", bool(doc.hides_authors))
+                      for m in re.finditer(r"\\(?:thanks|titlenote|authornote)\s*(?=\{\s*[^\s}])", doc.source)]
+        seen, kept = set(), False
+        for text, whole, block, where, hidden in spots:
+            problem = self._ack_problem(text, whole, block)
+            if problem and hidden:
+                problem = "INFO", f"{problem[1]} {doc.hides_authors} should drop it from the compiled PDF — check it."
+            if problem and problem not in seen:
+                seen.add(problem)
+                self.add("ANON-ACK", *problem, where)
+            elif not problem and not kept:
+                kept = True
+                self.add("ANON-ACK", "INFO", ("Funding information may stay in this venue's blind manuscript with the authors' institution hidden. No "
+                                              "institution was recognised; check for abbreviations and project titles that give it away." if funding_ok else
+                                              "This venue takes a disclosure of AI use in the acknowledgments of the blind manuscript. Check that "
+                                              "nothing else stands there: no people, funders or grant numbers.")
+                         + (f" {doc.hides_authors} leaves this block out of the compiled PDF; use a plain section if reviewers must see it."
+                            if hidden else ""), where)
+
     def _acknowledgments(self) -> None:
+        if self.rule("blind_acknowledgments"):
+            return self._allowed_acknowledgments()
         doc = self.doc
         where = dropped = ""  # dropped: the class leaves this acknowledgment out of the PDF
         for s in self.secs:

@@ -59,19 +59,38 @@ any open-access APC) on the official APA page before relying on them — journal
   **"Incoming (2027) editor (handling all new submissions in 2026)": Mo Wang, PhD, University of
   Florida**; **outgoing editor Lillian T. Eby, PhD, University of Georgia** ("handling invited
   revisions only in 2026").
-- **https://www.apa.org/pubs/journals/features/apl-manuscript-checklist.pdf** — Manuscript Preparation
-  Instructions / submission checklist (APA). Verifies: required preparation and masking steps; the
-  checklist gating submission. Open the live PDF when preparing the final upload packet.
+- **https://www.apa.org/pubs/journals/features/apl-manuscript-checklist.pdf** — "Manuscript Preparation
+  Instructions", the **methods checklist** (read 2026-12-28 in the Internet Archive capture of 2026-09-24:
+  https://web.archive.org/web/20260924221311/https://www.apa.org/pubs/journals/features/apl-manuscript-checklist.pdf).
+  It covers reporting only, by study type (quantitative, meta-analytic, qualitative/mixed, machine learning,
+  simulation), and has no masking steps. Among its items: effect sizes, with confidence or credibility
+  intervals "preferred"; for SEM at minimum χ² with df and p, fit indices, error indices with CIs, and
+  discrepancy indices; full indirect-effect results; if AI or an LLM generated analytic code, disclose it and
+  include the prompts and code in an appendix or supplement.
+- **https://www.apa.org/pubs/journals/features/apl-submission-checklist.pdf** — "Author(s) Agreement
+  Checklist", the **submission checklist** (read 2026-12-28 in the capture of 2025-02-19:
+  https://web.archive.org/web/20250219201231/https://www.apa.org/pubs/journals/features/apl-submission-checklist.pdf;
+  it still names the APA 6th edition, so confirm the current file). States: it goes on the first page of the
+  manuscript file; all authors' names and contact information, and any conflicts of interest, go in the cover
+  letter; author identity is concealed in the manuscript; failure to follow it can mean return without review.
 - **https://www.apa.org/pubs/authors/data-availability-statement** — APA data-availability statement
   guidance (APA). Background for the data-availability/transparency statement JAP expects under TOP.
 
 ## Open science (TOP framework)
 
 - Effective **November 1, 2021**, empirical research **including meta-analyses** submitted to JAP must,
-  **at a minimum, adhere to the TOP (Transparency and Openness Promotion) Levels** — data, materials,
-  and analysis-code availability with persistent identifiers, a data-availability statement, and
-  preregistration weighed in evaluation. Confirm the **current TOP level** and exact statement wording
-  on the official APA author page.
+  **at a minimum, adhere to the TOP (Transparency and Openness Promotion) Levels** listed on the
+  submission-guidelines page (see the `/apl/submit` entry above). For data, code and materials that is
+  **Level 1, disclosure**: the article states whether they are posted to a trusted repository and, if so, how
+  to access them (search rendering of the live page, 2026-12-28). Posting itself, a DOI, or a separately
+  titled data-availability statement is not required by that text; no page read says preregistration is
+  weighed in evaluation. (An earlier version of this entry said otherwise.)
+- **https://www.cos.io/osf-changes** and **https://help.osf.io/article/727-osf-projects-transition** (read
+  2026-12-28): since **November 16, 2026** no new OSF projects or components can be created; after **February
+  19, 2027** all OSF projects are read-only. OSF Registries (preregistration) and existing links and DOIs
+  continue. Search renderings of APA's TOP page (https://www.apa.org/pubs/journals/resources/transparency-openness-promotion)
+  repeat the November date and name Zenodo, ICPSR and institutional repositories; the JAP guidelines may still
+  mention APA's OSF repository. Use another repository for a new deposit.
 - **https://www.cos.io/initiatives/top-guidelines** — Center for Open Science, TOP Guidelines.
   Background on the TOP framework that APA journals (including JAP) adopt.
 
@@ -119,6 +138,8 @@ any open-access APC) on the official APA page before relying on them — journal
   wording from the live APA page during submission.
 - Submission is free; the gold open-access APC amount is not stated on the guidelines page — do not
   assert a figure.
+- No page read mentions a structured abstract, a separate non-anonymous title page file (names go in the
+  cover letter), Registered Reports, or a list of decision categories (2026-12-28).
 - Do not use third-party acceptance-rate estimates as policy.
 
 ## Machine-readable submission rules
@@ -144,7 +165,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     "data_code_policy": {"value": "TOP: Citation L2; Data, Code and Materials transparency L1 (state whether posted to a trusted repository); Design & Analysis L2 (JAP methods checklist + JARS); Study and Analysis-plan preregistration L2 (masked copy at submission)", "source": "https://www.apa.org/pubs/journals/apl/submit"},
     "submission_fee": {"value": "none (submitting a manuscript for peer review is free of charge)", "source": "https://www.apa.org/pubs/journals/apl/submit"},
     "apc": {"value": null, "note": "an APC applies only to the gold open-access option; the amount is not stated on the official pages as of 2026-11-24"},
-    "llm_policy": {"value": "generative-AI use in drafting must be disclosed in the method section and cited; AI cannot be an author", "source": "https://www.apa.org/pubs/journals/apl/submit"},
+    "llm_policy": {"value": "generative-AI use in drafting must be disclosed in the method section and cited; AI cannot be an author", "source": "https://www.apa.org/pubs/journals/apl/submit", "note": "methods checklist: if AI or an LLM generated analytic code, disclose it and include prompts and code in an appendix or supplement"},
     "preprint_policy": {"value": "preprints are allowed; no concurrent submission", "source": "https://www.apa.org/pubs/journals/apl/submit"}
   }
 }

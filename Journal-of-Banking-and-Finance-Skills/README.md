@@ -11,6 +11,7 @@ Core policy facts were refreshed from official ScienceDirect/Elsevier pages on
 2026-06-20: Editorial Manager submission, USD 350 unsolicited-manuscript fee,
 double-anonymized review, 150-word abstract, required data statement / Option C
 data deposit-or-explain policy, and current Managing Editor Christa Bouwman.
+The 150-word limit was found on 2026-11-24 (the June read recorded 250).
 
 ## Skills
 

@@ -2,16 +2,18 @@
 
 Access date: 2026-07-08. PVLDB Volume 20 submission guidelines, the VLDB 2027 research,
 industrial and demonstration calls, important dates, formatting guidelines, officers, the
-PVLDB reproducibility page and the VLDB 2028 site **re-verified 2026-11-24** against the live
-pages (direct fetch of `vldb.org`).
+PVLDB reproducibility page and the VLDB 2028 site read 2026-11-24 on the live pages. The PVLDB
+Volume 20 submission and formatting pages, publication policies, open-access statement, FAQ and
+rights page **re-verified 2026-12-28** (direct fetch of `vldb.org/pvldb`).
 
-**Edition status, checked 2026-11-24.** The live volume is still **PVLDB Volume 20**, feeding
+**Edition status, checked 2026-12-28.** The live volume is still **PVLDB Volume 20**, feeding
 **VLDB 2027** (53rd VLDB, Athens, Greece, August 23-27, 2027); its monthly deadlines run from
 April 1, 2026 to March 1, 2027. The **VLDB 2028** site is up — 54th VLDB, **Marrakech,
 Morocco, August 28 - September 1, 2028**, with its officers listed (General Program Chairs
 Bettina Kemme and Mohamed Mokbel) — but its Research Track call, Important Dates, Formatting
 and Submission Guidelines pages all read "This page is under construction. Information for
-VLDB 2028 will be available soon." PVLDB Volume 21 guidelines are therefore not published,
+VLDB 2028 will be available soon." PVLDB Volume 21 guidelines are therefore not published
+(on 2026-12-28 the PVLDB site still named Volume 20 as the current submission),
 and this pack stays on Volume 20 / VLDB 2027. Volume 20 papers accepted after July 1, 2027
 roll over to VLDB 2028.
 
@@ -25,7 +27,10 @@ not last volume's page — before giving deadline-ready advice.
 `dblp.org`, and `web.archive.org` returned HTTP 403, so that build relied on
 search-engine renderings and a GitHub mirror of the Vol 16 formatting instructions. On
 2026-11-24 every `vldb.org` page in rows 1-7 and 13-14 was fetched directly and read in
-full; rows still dated 2026-07-08 have not been re-read since.
+full; rows still dated 2026-07-08 have not been re-read since. On 2026-12-28 the conference pages
+under `/2027/` and `/2028/` returned HTTP 403 and were not retried; the VLDB 2027 submission
+guidelines and research call were read in Internet Archive captures of 2026-12-20 and 2026-12-07,
+and the PVLDB pages (sources 5, 15, 20-22) directly.
 
 ## Primary official sources
 
@@ -45,17 +50,20 @@ full; rows still dated 2026-07-08 have not been re-read since.
 | 12 | https://vldb.org/pvldb/reproducibility (cross-checked via https://dl.acm.org/doi/10.14778/3685800.3685840, "A Reproducible Tutorial on Reproducibility in Database Systems Research," PVLDB Vol 17) | The PVLDB Reproducibility effort: since PVLDB 2018, coordinated with SIGMOD's; accepted papers are submitted through the CMT reproducibility track on PVLDB's deadlines; artifact surfaces evaluators expect — prototype with source, configuration and build environment; input data and its generation; workload and configuration; scripts that turn raw results into the paper's figures and tables. | 2026-11-24 |
 | 13 | https://www.vldb.org/2028/ and https://www.vldb.org/2028/officers.html | VLDB 2028 = 54th VLDB, Marrakech, Morocco, August 28 - September 1, 2028; General Chairs Rachid Guerraoui and Karine Zeitouni; General Program Chairs Bettina Kemme (McGill) and Mohamed Mokbel (Minnesota); Industrial Track Chairs Karima Echihabi and Vincent Oria. | 2026-11-24 |
 | 14 | https://www.vldb.org/2028/call-for-research-track.html, https://www.vldb.org/2028/important-dates.html and https://www.vldb.org/2028/submission-guidelines.html | All three read "This page is under construction. Information for VLDB 2028 will be available soon." — no Volume 21 calendar or rules yet. | 2026-11-24 |
-| 15 | https://vldb.org/pvldb/general-information/publication-policies | PVLDB publication policies linked from the Volume 20 guidelines; no generative-AI policy found there or in the Volume 20 guidelines. | 2026-11-24 |
+| 15 | https://vldb.org/pvldb/general-information/publication-policies | PVLDB publication policies linked from the Volume 20 guidelines. §3.2.3: use of automated systems that generate sections of a work or assist in creating it "must be documented", and using them without disclosure "is a form of content falsification". §3.2.2: automated tools cannot be authors. §5: on acceptance the author "grants and assigns exclusively to the VLDB Endowment all rights of copyright" (source 21 says otherwise). | 2026-12-28 |
 | 16 | https://www.vldb.org/awards_10year.html (cross-checked via https://www.cwi.nl/en/news/2025-vldb-test-of-time-award-for-cwi-researcher-peter-boncz/ and https://cse.osu.edu/news/2024/09/cse-researchers-honored-2024-vldb-endowment-test-time-award) | VLDB Test of Time lineage used in the exemplars library: 2025 award to Leis, Gubichev, Mirchev, Kemper, Neumann & Boncz, "How Good Are Query Optimizers, Really?" (PVLDB 2015); 2024 award to the Hadoop-GIS spatial warehousing paper (2013); the VLDB 2015 ten-year award to C-Store (VLDB 2005). | 2026-07-08 |
 | 17 | https://dblp.org/rec/journals/pvldb/HuangLCFMXSTZHW20.html (cross-checked via https://www.vldb.org/pvldb/vol13/p3072-huang.pdf) | Huang et al., "TiDB: A Raft-based HTAP Database," PVLDB 13(12): 3072-3084, 2020 — industrial-systems exemplar verification. | 2026-07-08 |
 | 18 | https://github.com/BU-DiSC/pvldb-pdfa-resources/blob/main/VLDB-formatting.md | PVLDB Vol 16 formatting anchor (historical): PDF/A-2 or newer with all fonts embedded; no font below LaTeX scriptsize in figures; camera-ready file named p[ID]-[lastname].pdf plus a signed copyright form; demo and tutorial papers 4 pages in that volume. | 2026-07-08 |
 | 19 | https://dmki-tuwien.github.io/news-2026.html | Secondary source (April 2026 announcement) for Hose and Boehm as VLDB 2027 PC co-chairs / PVLDB Vol 20 EiCs — now confirmed on the official officers page (source 4). | 2026-07-08 |
+| 20 | https://vldb.org/pvldb/volumes/20/submission | PVLDB Volume 20 submission guidelines on the PVLDB site; same rules as source 1, plus: proceedings chairs contact authors by the 5th of the month after acceptance with camera-ready instructions; desk rejections for an incomplete abstract, unattested conflicts, formatting or exceeded caps do not trigger the 12-month embargo; related submissions under review must be self-declared. | 2026-12-28 |
+| 21 | https://vldb.org/pvldb/general-information/open-access-statement | PVLDB charges no publication or processing fee to authors and no download fee; CC BY-NC-ND 4.0; "The Copyright of all articles published in PVLDB is held by the owner/author(s). Publication rights are licensed to the VLDB Endowment." | 2026-12-28 |
+| 22 | https://vldb.org/pvldb/general-information/faq and https://vldb.org/pvldb/general-information/rights-and-responsiblities | Checked for camera-ready file naming and AI rules; neither states any. | 2026-12-28 |
 
-## Verified facts used across the skills (re-verified 2026-11-24)
+## Verified facts used across the skills (re-verified 2026-11-24, open items 2026-12-28)
 
 - PVLDB, not the conference site, is where VLDB research papers are submitted: acceptance
   into the volume is what earns the conference slot (source 2).
-- The live volume on 2026-11-24 is **Volume 20** (deadlines April 1, 2026 through
+- The live volume on 2026-12-28 is **Volume 20** (deadlines April 1, 2026 through
   March 1, 2027, feeding VLDB 2027 in Athens, August 23-27, 2027). Volume 20 papers
   accepted by July 1, 2027 present at VLDB 2027; the last revision deadline that still
   counts for VLDB 2027 is June 1, 2027; later acceptances roll over to VLDB 2028
@@ -84,25 +92,43 @@ full; rows still dated 2026-07-08 have not been re-read since.
   opt-in for most categories, mandatory for EA&B papers (which must link the full
   package at initial submission), and carries a Best Reproducible Paper Award
   (sources 1, 12).
+- **AI use must be documented.** PVLDB's publication policies require authors to document the use of
+  automated systems that generate text or other parts of a paper, or assist in creating it; undisclosed
+  use counts as content falsification, and automated tools cannot be authors. They do not say where
+  the disclosure goes, and the Volume 20 guidelines add nothing (sources 15, 20).
+- **Copyright**: two PVLDB pages disagree (both read 2026-12-28). The open-access statement says the
+  authors hold the copyright and license publication rights to the VLDB Endowment (source 21); §5 of the
+  publication policies says authors assign the copyright to the Endowment on acceptance (source 15).
+  Follow the form the proceedings chairs send. Published papers carry CC BY-NC-ND 4.0 (source 21).
 - Demonstrations (VLDB 2027): 4 pages inclusive of everything, single-anonymous,
   mandatory video, at most 3 proposals per author (source 6). Industrial track: 12 pages
   excluding references, single-blind, March 15, 2027 deadline (source 7).
 - VLDB is run by the VLDB Endowment; PVLDB papers are openly accessible on vldb.org and
-  there is no APC — the cost model is conference registration, with at least one author
+  there is no APC (source 21) — the cost model is conference registration, with at least one author
   of each accepted paper required to attend. The per-volume PVLDB Editors-in-Chief
   double as conference PC chairs: Katja Hose and Matthias Boehm for Vol 20 / VLDB 2027
   (source 4).
 
 ## 待核实 (could not be verified — do not guess)
 
-- PVLDB Volume 21 / VLDB 2028 research-track calendar, caps and page budgets: the 2028
-  pages are "under construction" as of 2026-11-24 (source 14).
-- Vol 20 camera-ready mechanics beyond "proceedings chairs will contact the authors by
-  the 5th of the month following acceptance": copyright workflow and whether the
-  p[ID]-[lastname].pdf process from Vol 16 still applies.
-- Tutorial page budget for VLDB 2027 (demos are now confirmed at 4 pages, source 6).
-- VLDB 2027 registration pricing.
-- Any generative-AI / LLM-use policy for PVLDB authors (none found in sources 1 and 15).
+- Tutorial page budget for VLDB 2027. Tried 2026-12-28: the live site answered HTTP 403, no archive
+  copy of a tutorial call was found, and the menus archived on 2026-12-07 and 2026-12-20 list
+  research, industrial, demonstration and workshop calls but no tutorial call. A search limited to
+  vldb.org found none either. Last year's rule, for scale only: the VLDB 2026 tutorial call set 4 pages
+  excluding references (https://vldb.org/2026/call-for-tutorials.html, search rendering 2026-12-28).
+- VLDB 2027 registration pricing. Tried 2026-12-28: the live registration page answered HTTP 403, no
+  archive copy was found, and the archived menus list no registration page.
+
+Settled 2026-12-28:
+
+- **Vol 20 camera-ready mechanics**: the Volume 20 submission and formatting pages, the FAQ and the
+  rights page state no file name or upload procedure; the chairs send instructions by the 5th of the
+  month after acceptance (source 20). The Vol 16 name p[ID]-[lastname].pdf is history.
+- **Generative-AI policy**: it exists, in the publication policies (source 15); the earlier entry
+  "none found" was wrong.
+
+Recheck each cycle: PVLDB Volume 21 / VLDB 2028 calendar, caps and page budgets. The 2028 pages read
+"under construction" on 2026-11-24 (source 14) and answered HTTP 403 on 2026-12-28.
 
 Removed from this list on 2026-11-24 after confirmation in sources 1, 2, 4 and 6: the
 exact single-blind wording, the Vol 20 conference cutoff (July 1, 2027 acceptance / June 1,
@@ -127,7 +153,7 @@ python3 tools/venue_rules.py --check fails if the two disagree.
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "PVLDB Volume 20 (VLDB 2027)",
-  "verified": "2026-11-24",
+  "verified": "2026-12-28",
   "rules": {
     "main_text_pages_max": {"value": 12, "source": "https://www.vldb.org/2027/submission-guidelines.html", "note": "PVLDB Vol 20 Regular Research and EA&B papers; Scalable Data Science 8, Vision 6; appendices and acknowledgements count, references unlimited"},
     "page_limit_includes_references": {"value": false, "source": "https://www.vldb.org/2027/submission-guidelines.html"},
@@ -137,9 +163,10 @@ python3 tools/venue_rules.py --check fails if the two disagree.
     "portal": {"value": "Microsoft CMT, https://cmt3.research.microsoft.com/PVLDBv20_2027/", "source": "https://www.vldb.org/2027/submission-guidelines.html"},
     "data_code_policy": {"value": "supplemental code/data/artifacts in a public archival repository (not a personal web page) or an explanation why not; EA&B papers must link the full reproducibility package and enter reproducibility evaluation", "source": "https://www.vldb.org/2027/submission-guidelines.html"},
     "supplement_policy": {"value": "supplemental material by URL at submission; no in-paper appendix beyond the page limit", "source": "https://www.vldb.org/2027/submission-guidelines.html"},
-    "apc": {"value": null, "note": "no APC stated on the official pages as of 2026-11-24; PVLDB is openly accessible and the cost is conference registration"},
-    "llm_policy": {"value": null, "note": "not stated on the official pages as of 2026-11-24"},
-    "abstract_words_max": {"value": null, "note": "not stated on the official pages as of 2026-11-24"}
+    "apc": {"value": "none: PVLDB charges authors no publication or processing fee; the cost is conference registration", "source": "https://vldb.org/pvldb/general-information/open-access-statement"},
+    "llm_policy": {"value": "use of automated tools that generate or assist the work must be documented; undisclosed use is content falsification; tools cannot be authors", "source": "https://vldb.org/pvldb/general-information/publication-policies", "note": "the place of the disclosure is not specified"},
+    "conditional_statements": {"value": ["ai_use_disclosure"], "source": "https://vldb.org/pvldb/general-information/publication-policies", "note": "only when automated tools helped to produce the work"},
+    "abstract_words_max": {"value": null, "note": "not stated in the Volume 20 guidelines as of 2026-12-28"}
   }
 }
 ```

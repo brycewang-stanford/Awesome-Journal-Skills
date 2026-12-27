@@ -1,6 +1,6 @@
 ---
 name: joap-submission
-description: Use when running the final pre-submission preflight for the Journal of Applied Psychology (JAP) via Editorial Manager — APA 7th-edition style, the APA submission/masking checklist, anonymization for masked review, the structured abstract, the data-availability/TOP statement, and persistent identifiers for data/materials/code. Final checks; it does not draft content.
+description: Use when running the final pre-submission preflight for the Journal of Applied Psychology (JAP) via Editorial Manager — APA 7th-edition style, the APA submission/masking checklist, anonymization for masked review, the 250-word abstract, the "Transparency and openness" subsection, and the data transparency appendix. Final checks; it does not draft content.
 ---
 
 # Submission Preflight (joap-submission)
@@ -14,7 +14,7 @@ abstract limit, checklist contents, current editor) on the official APA page fir
 
 - "Submitting tomorrow" — last pass before upload
 - Unsure what the masking and open-science requirements demand
-- Confirming the abstract, anonymization, data-availability statement, and deposits are in order
+- Confirming the abstract, anonymization, "Transparency and openness" subsection, and deposits are in order
 
 ## Process facts (re-verified 2026-11-24 on the APA submission-guidelines page)
 
@@ -38,6 +38,8 @@ abstract limit, checklist contents, current editor) on the official APA page fir
 - **Data transparency appendix:** last page of the manuscript, detailing every prior, concurrent or
   planned use of the data (original-use policy); identifying details go in the cover letter.
 - **Files:** Word (.docx) or a LaTeX ZIP with a PDF; the APA submission checklist is completed at upload.
+- **AI use:** generative-AI use is disclosed in the method section and cited; AI cannot be an author. If AI
+  generated analytic code, include the prompts and code in an appendix or supplement.
 - **Fee:** submission is free; an APC applies only to gold open access.
 - **Current Editor:** Mo Wang (University of Florida) — listed as "Incoming (2027) editor (handling all new submissions in 2026)"; Lillian T. Eby is outgoing editor handling invited revisions only in 2026 (APA editorial-board page, re-verified 2026-11-24).
 
@@ -52,12 +54,12 @@ abstract limit, checklist contents, current editor) on the official APA page fir
 ### Masking (for anonymized review)
 - [ ] No author names/affiliations anywhere in the manuscript
 - [ ] Self-citations neutralized ("as we showed in…" removed)
-- [ ] Repository / preregistration links **anonymized** (e.g., OSF anonymized view)
+- [ ] Repository / preregistration links **anonymized** (e.g., anonymized view-only link for an OSF registration, Figshare private link for data; names removed from the files too)
 - [ ] Identifying file metadata stripped (document properties, tracked-change authors)
-- [ ] Separate, non-anonymous title page prepared as a distinct file
+- [ ] Author names, affiliations and contact details in the cover letter only
 
 ### Open science (TOP)
-- [ ] **Data** deposited + DOI + codebook (or justified exemption)
+- [ ] **Data** deposited + DOI + codebook (advisable; the rule is to state whether and where they are posted)
 - [ ] **Materials** (scales, manipulations, instructions) deposited + DOI
 - [ ] **Analysis code** deposited; reproduces results in a fresh session
 - [ ] **"Transparency and openness"** Method subsection drafted (data / code / materials availability, preregistration status, JAP methods checklist followed)
@@ -77,24 +79,24 @@ Running the servant-leadership package through the gate the night before upload:
 ```
 Style:      APA 7th throughout; abstract 241/250 words + 5 keywords → PASS*
 Contribution: cross-level mechanism + boundary stated by p.3 → PASS
-Masking:    no names; self-cites neutralized; OSF anonymized-view links;
-            PDF metadata stripped; separate title page → PASS
-Open sci:   data + materials + code each have a DOI; data-availability
-            statement + prior-use note; experiment preregistration linked → PASS
+Masking:    no names; self-cites neutralized; repository/preregistration links anonymized;
+            PDF metadata stripped; names in cover letter only → PASS
+Open sci:   data + materials + code each have a DOI; "Transparency and
+            openness" + data transparency appendix; experiment preregistration linked → PASS
 Stats:      CFA fit + reliabilities reported; indirect = .13, 95% CI [.05, .23];
             multilevel model + ICC/r_wg; CMV remedies declared → PASS
 Verdict:    ready to upload to Editorial Manager.
 *Abstract limit (250) and Research Report cap (19 pages) re-verified 2026-11-24; re-check before upload.
 ```
 
-## Last-mile failure modes that trigger a return
+## Last-mile failure modes
 
 | Failure | Caught by | Quick fix |
 |---------|-----------|-----------|
-| Author name in self-citation or OSF link | masking check | neutralize self-cites; switch to anonymized view |
+| Author name in self-citation, repository or preregistration link | masking check | neutralize self-cites; switch to anonymized view |
 | Abstract over the current limit | abstract check | cut to the limit; keep contribution + design + result |
-| "Data on request" instead of a DOI | open-science check | deposit and mint a persistent identifier |
-| No data-availability statement | TOP check | draft it from the live DOIs |
+| Silent on whether data are posted | open-science check | state it, with access details; a deposit with a DOI is stronger than "on request" |
+| No "Transparency and openness" subsection | TOP check | draft it from the live links |
 | Table 1 missing reliabilities; paths lack CIs | exhibit check | add ω to the diagonal; add CIs + fit indices |
 
 > Volatile specifics (length caps, abstract limit, TOP level, checklist contents, current editor) change.
@@ -127,7 +129,7 @@ it lists as *not checked* still needs the manual items below.
 
 - Submitting with the theoretical contribution buried or absent
 - Broken masking (names, self-references, or identifying repository links)
-- "Available on request" instead of persistent DOIs; missing data-availability statement
+- "Available on request" where a deposit was possible; missing "Transparency and openness" subsection
 - Abstract over the current limit or missing the contribution/design/result
 - Tables/figures without reliabilities, CIs, or fit indices
 
@@ -136,8 +138,8 @@ it lists as *not checked* still needs the manual items below.
 ```
 【Style】APA 7th + article type + abstract ≤ 250 + ≤ 5 keywords? [Y/N]
 【Contribution legible early?】[Y/N]
-【Masking】manuscript + self-cites + repo links + metadata + title page? [Y/N]
-【Open science】data + materials + code + DOIs + availability statement? [Y/N]
+【Masking】manuscript + self-cites + repo links + metadata; names in cover letter only? [Y/N]
+【Open science】data + materials + code status in "Transparency and openness"; data transparency appendix? [Y/N]
 【Stats】measurement model + ES/CIs + indirect CIs + nesting + disclosure? [Y/N]
 【Next】await decision → joap-rebuttal on R&R
 ```

@@ -15,7 +15,7 @@ Official basis re-checked on **2026-12-27** by direct fetch: the SoCC 2026 (Sing
 2024 calls, the SoCC 2026 officers, awards, program and registration pages, and the SoCC HotCRP
 deadlines page. The ACM badging policy, ACM DL and dblp rows still date from 2026-07-09. SoCC 2026
 has taken place and **no SoCC 2027 call is published yet**, so every rule below describes the last
-published edition; the full trail, including everything still marked 待核实, is in [`resources/official-source-map.md`](resources/official-source-map.md).
+published edition; the full trail, including what to recheck each cycle, is in [`resources/official-source-map.md`](resources/official-source-map.md).
 
 > Name-collision warning: `ieee-socc.org` is the **IEEE International System-on-Chip Conference**, a
 > hardware venue, and is **not** this SoCC. No fact in this pack derives from it.
@@ -40,7 +40,7 @@ or an ML venue:
 - **The ACM `acmart` path.** SoCC uses the ACM Primary Article Template, `sigconf`, 9pt, with a
   **12-page** full-paper budget (industry papers 12, short and vision papers 6) and **unlimited
   references** — not the
-  USENIX template that OSDI/NSDI/ATC use.
+  USENIX template that OSDI/NSDI use.
 - **Systems-building and measurement/experience papers alike.** Clean-slate systems, production
   trace studies, benchmarks, deployment-experience papers, and cloud-economics work are all native
   here — a breadth that follows directly from the joint sponsorship.
@@ -69,7 +69,7 @@ or an ML venue:
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Sources with URLs and access dates; verified 2024-2026 facts; the access-method note; the explicit 待核实 list. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Sources with URLs and access dates; verified 2024-2026 facts; the access-method note; the list of items to recheck each cycle. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces plus cross-check sources for when the gateway blocks a direct fetch, and author-side verification passes. |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Five archival-verified SoCC papers across five contribution shapes (benchmark, trace study, storage QoS, resource management, serverless) with self-check questions. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional serverless-autoscaling study's abstract and introduction rebuilt to the SoCC arc, before → after. |
@@ -153,9 +153,9 @@ distinguishable:
 
 1. **Verified 2024-2026 facts** — carry dates/budgets and trace to a numbered source in the source
    map (e.g., the 2026 two-round calendar, the 12-page acmart budget, the SIGMOD+SIGOPS sponsorship).
-2. **Reported facts** — read only via secondary renderings and labeled as such (e.g., the ACM
-   article-processing charges).
-3. **Unverifiable-at-check-time items** — explicitly marked 待核实 (e.g., whether a
+2. **Reported facts** — not stated on the SoCC pages and labeled as such (e.g., the ACM
+   article-processing charges, taken from ACM-wide pricing).
+3. **Items not published yet** — named as such, to be rechecked each cycle (e.g., whether a
    future edition runs an artifact-evaluation track — no SoCC 2026 page announced one — and every
    SoCC 2027 date and rule).
 

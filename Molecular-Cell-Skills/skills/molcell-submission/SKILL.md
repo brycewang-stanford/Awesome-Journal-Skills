@@ -47,7 +47,7 @@ A **presubmission inquiry** (title, abstract, and why the work is significant) c
 ### STAR Methods
 - [ ] **Key Resources Table** complete (antibodies w/ Cat#+RRID; plasmids/oligos/purified proteins; deposited data w/ accession; software w/ version).
 - [ ] **Resource Availability** (main-text section after the Discussion, not in STAR Methods): Lead Contact / Materials Availability / Data and Code Availability.
-- [ ] Experimental Model and Subject Details incl. ethics (IRB/IACUC, consent, authentication, mycoplasma).
+- [ ] Experimental Model and Study Participant Details incl. ethics (IRB/IACUC, consent, authentication, mycoplasma).
 - [ ] Method Details reproducible (purification/reconstitution/pipelines); **Quantification and Statistical Analysis** consolidated.
 
 ### Data & code
@@ -93,7 +93,7 @@ When a revised manuscript goes back, run the checklist again but add: every prom
 - Molecular Cell uses **single-anonymous** review; do not strip author identity.
 - Preprints: only the **original submitted version** may be posted; Cell Press does not support posting later versions, including the accepted one.
 - Color figures carry charges under the subscription route (USD 1,000 for the first, USD 275 for each additional); they are waived with open access.
-- CRediT contributions, competing-interests, and funding statements must be structured fields, not only prose.
+- Author Contributions is a dedicated section after the Acknowledgments (CRediT encouraged); interests go in both the declaration form and the Declaration of Interests section; funding goes in the Acknowledgments.
 - Accession numbers and the Zenodo/Mendeley code DOI must appear identically in the KRT "Deposited Data" rows, the Data and Code Availability statement, and any Editorial Manager metadata field.
 
 ## Templates

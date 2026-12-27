@@ -1,6 +1,6 @@
 ---
 name: ors-writing-style
-description: Use when polishing the prose and notation of an Operations Research (OR) manuscript — enforcing the equation-free introduction, the text-only abstract under 200 words, clean theorem-proof exposition, and INFORMS author-year house style. Polishes language and house style; it does not formulate the model (ors-theory-development) or run the submission preflight (ors-submission).
+description: Use when polishing the prose and notation of an Operations Research (OR) manuscript — enforcing the equation-free introduction, the text-only abstract of at most 200 words, clean theorem-proof exposition, and INFORMS author-year house style. Polishes language and house style; it does not formulate the model (ors-theory-development) or run the submission preflight (ors-submission).
 ---
 
 # Writing Style & House Style (ors-writing-style)
@@ -29,7 +29,8 @@ description: Use when polishing the prose and notation of an Operations Research
 - Lead each formal result with a one-sentence plain-language statement of what it means
   before the symbols.
 - Keep the **main text** focused on ideas and proof sketches; route long proofs to the
-  **e-companion** (which must not be longer than the manuscript).
+  **e-companion** (which must not be longer than the manuscript). Focused Technical papers are
+  the exception: their proofs stay in the paper, and the e-companion takes code and experiment details only.
 - Define notation once, near first use; provide a notation table if the model is heavy.
 - Use consistent symbols across model, theorems, exhibits, and appendix.
 

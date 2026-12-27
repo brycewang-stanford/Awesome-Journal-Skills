@@ -8,8 +8,8 @@
 正确的 ACL Anthology 记录。
 
 官方依据核验日期：**2026-12-27**（直接读取）。已核验 EMNLP 2027 官网、EMNLP 2026 主会
-CFP，以及 ACL Rolling Review 的 CFP / dates / authors / qualifications / review form 页面；
-EMNLP 2026 其余页面最后读取于 2026-11-23。完整来源链与全部 待核实 条目见
+CFP、注册与日程页，以及 ACL Rolling Review 的 CFP / dates / authors / qualifications / review form 页面；
+EMNLP 2026 其余页面最后读取于 2026-11-23。完整来源链与每周期需复查的条目见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## 当前周期状态（截至 2026-12-27）
@@ -69,7 +69,7 @@ contributor 的投稿才保证获得评审，其余进入抽签，未抽中即 d
 
 | 路径 | 放着什么 |
 | :-- | :-- |
-| `resources/official-source-map.md` | 官方来源表（URL + 核验日期）、已核验的 2026 周期事实、EMNLP 2027 已公布信息、访问方式说明、明确的 待核实 清单。 |
+| `resources/official-source-map.md` | 官方来源表（URL + 核验日期）、已核验的 2026 周期事实、EMNLP 2027 已公布信息、访问方式说明、每周期复查清单。 |
 | `resources/external_tools.md` | 会议侧与 ARR 侧的官方入口，加上传前要跑的五个作者侧核验环节。 |
 | `resources/exemplars/library.md` | 6 篇经 Anthology 核验的真实 EMNLP 论文（从 GloVe 到统计功效方法论），按 topic × method 组织，附兄弟会议误归属防护清单。 |
 | `resources/worked-examples/01-introduction.md` | 一个虚构的多语摘要论文首页，从"架构先行"重建为"现象先行"，before → after。 |
@@ -101,7 +101,7 @@ EMNLP-Skills/
 ├── LICENSE（MIT）· assets/cover.svg  ← 许可证与封面
 ├── skills/emnlp-<topic>/SKILL.md     ← 12 个技能目录，每目录一个 SKILL.md
 └── resources/                         ← 资源层
-    ├── README.md（导览）· official-source-map.md（来源与待核实清单）
+    ├── README.md（导览）· official-source-map.md（来源与复查清单）
     ├── external_tools.md（官方入口）· exemplars/library.md（已核验范文）
     ├── worked-examples/01-introduction.md（首页改写示范）
     └── code/README.md（可复现工具包适配器）
@@ -128,9 +128,12 @@ EMNLP-Skills/
   2 日** · 录用通知 8 月 20 日 · camera-ready 8 月 30 日。
 - 格式：只用 ACL 模板 · long ≤ 8 页 / short ≤ 4 页正文 · 参考文献不限 · 强制且不计页
   的 Limitations 章节。
-- 录用层级：主会 + Findings of EMNLP（2025 年锚点：主会 1,810 篇、Findings 1,406 篇、
-  industry 194 篇、demo 78 篇）。
+- 录用层级：主会 + Findings of EMNLP（2025 年锚点：主会 1,809 篇、Findings 1,405 篇、
+  industry 193 篇、demo 77 篇）。
 - Industry Track：绕开 ARR 直投 OpenReview，截稿 2026-06-16 AoE。
+- Findings 于 10 月 27 日设有自愿参加的 poster 场次；主会论文注册截止为 2026-09-11，另收
+  论文报告费。
+- 规模：主会 2,704 篇、Findings 2,478 篇、industry 266 篇、demo 86 篇（ACL Anthology）。
 - 下一届：EMNLP 2027，2027 年 11 月 2-7 日，Barceló Maya Riviera；ARR 截稿 2027 年 4 月 5 日。
 - 出版：ACL Anthology，开放获取；官方页面未列出文章处理费。
 
@@ -140,9 +143,9 @@ EMNLP-Skills/
 
 1. **已核验的 2026 周期事实** — 日期与页限均可追溯到 source map 中编号来源（如 5 月
    25 日截稿、8 月 2 日 commitment）。
-2. **转述事实** — 来自页面渲染或组织者本人的公开发帖，并明确标注（如 2026 年 5 月周期的
-   投稿总数）。
-3. **核验时不可确认项** — 标注 待核实，以问题而非事实的口吻表述（如 Findings 报告形式、
+2. **转述事实** — 来自页面渲染或组织者本人的公开发帖，并明确标注（如 ARR 给出的
+   2026 年 5 月周期约 1.7 万篇投稿）。
+3. **尚未公布项** — 列在 source map 的复查清单中，以问题而非事实的口吻表述（如
    EMNLP 2027 在 4 月 5 日之后的全部日期）。
 
 任何把第 2、3 类当第 1 类陈述的文字都算 bug，请对照官方页面修正。

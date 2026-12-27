@@ -13,7 +13,7 @@ English | [简体中文](README.zh-CN.md)
 
 Agent skill stack for manuscripts targeted at **Science** (AAAS) — the flagship multidisciplinary research journal.
 
-This pack is opinionated. It is **not** a generic "scientific writing" toolbox. It is a **Science-specific** stack that encodes the journal's editorial bar — **broad significance and general interest** — and the concrete conventions that follow from it: the standard vs extended Research Article budgets, the one-sentence summary and ≤125-word abstract, display-item budgets, statistics and reproducibility reporting, mandatory data/code/materials deposition, Science numbered-reference style, and a significance-forward cover letter.
+This pack is opinionated. It is **not** a generic "scientific writing" toolbox. It is a **Science-specific** stack that encodes the journal's editorial bar — **broad significance and general interest** — and the concrete conventions that follow from it: the standard vs extended Research Article budgets, the ≤125-word abstract (with an optional one-sentence summary as a drafting aid), display-item budgets, statistics and reproducibility reporting, mandatory data/code/materials deposition, Science numbered-reference style, and a significance-forward cover letter.
 
 ---
 
@@ -25,7 +25,7 @@ Science imposes constraints that differ materially from field journals — and f
 |---------------------------|--------------------------------------------------------------|-------------------------------------------------------------|
 | Editorial bar             | Broad significance + general interest across disciplines      | Most papers are **desk-rejected without review** if specialist |
 | Formats                   | Research Article ≤3,000 w, 3–5 items (extended online ≤6,000 w, ≤6) | Wrong format or over length signals inexperience             |
-| One-sentence summary      | Required, ≤ ~125 characters, not the title                    | A missing/weak summary hurts at triage                       |
+| One-sentence summary      | Not requested in *Science*'s author instructions; optional drafting aid, ≤ ~125 characters | Forces a plain statement of the advance for the cover letter |
 | Abstract                  | ≤ ~125 words, single paragraph, no subheadings, quantified    | Long structured abstracts are off-style                     |
 | Methods location          | In **Supplementary Materials** for Research Articles          | Methods in the body bloats the main text                    |
 | References                | Numbered, in order of appearance, **one continuous list (incl. SM)**, full author lists | Author–date / Nature style must be converted        |
@@ -80,7 +80,7 @@ sci-statistics     (rigor + reproducibility)
         ▼
 sci-data           (data / code / materials availability)
         ▼
-sci-abstract       (one-sentence summary + ≤125-word abstract — polish)
+sci-abstract       (≤125-word abstract + optional one-sentence summary — polish)
         ▼
 sci-citation       (Science numbered style — polish)
         ▼
@@ -102,7 +102,7 @@ sci-rebuttal       (after review)
 | `sci-workflow`     | Router — decides which sub-skill to invoke next                          |
 | `sci-fit`          | Desk-reject filter: broad significance / general interest; venue routing |
 | `sci-framing`      | Lock the one-sentence advance, the "why now", and a declarative title    |
-| `sci-abstract`     | One-sentence summary (≤125 chars) + ≤125-word abstract                   |
+| `sci-abstract`     | ≤125-word abstract + optional one-sentence summary (≤125 chars)          |
 | `sci-writing`      | Standard vs extended Research Article; length budgets; Methods → Supplementary |
 | `sci-figures`      | Item budget, column sizing, ≥6 pt fonts, show-the-data, colorblind-safe   |
 | `sci-statistics`   | Effect size + CI + n + test; replication; randomization; reproducibility  |
@@ -125,7 +125,7 @@ sci-rebuttal       (after review)
 | Dimension          | Science                          | Nature                            | Science Advances / PNAS            |
 |--------------------|----------------------------------|-----------------------------------|------------------------------------|
 | Bar                | Top-1% broad significance        | Top-1% broad significance         | Broad but more accepting           |
-| Signature artifact | One-sentence summary             | Summary paragraph                 | PNAS: 120-word significance statement |
+| Signature artifact | ≤125-word abstract               | Summary paragraph                 | PNAS: 120-word significance statement |
 | References         | Numbered, order of appearance    | Different numbered convention     | Own styles                          |
 | Methods            | Supplementary (Research Articles) | Methods section conventions       | Varies                              |
 | When to switch     | —                                | Re-style before transfer          | If not top-1% general interest      |

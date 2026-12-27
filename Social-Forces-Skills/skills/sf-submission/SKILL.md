@@ -6,7 +6,7 @@ description: Use when running the final pre-submission preflight for Social Forc
 # Submission Preflight (sf-submission)
 
 The last check before pressing submit on **ScholarOne Manuscript Central** (`mc.manuscriptcentral.com/sf`).
-SF is **double-anonymized**, so the most common avoidable failures are an under-anonymized manuscript
+SF is **double-anonymized**, so the avoidable failures to rule out first are an under-anonymized manuscript
 and a manuscript that misses the **reference-inclusive 10,000-word cap** or the **10-panel** exhibit
 limit. Verify volatile specifics on the official page before relying on them.
 
@@ -41,7 +41,7 @@ limit. Verify volatile specifics on the official page before relying on them.
   plus informed consent.
 - **ORCID:** encouraged for authors at submission.
 - **Fee:** **$50 non-refundable** processing fee (**$20** for manuscripts written solely by students);
-  no page charges were stated in June 2026 (not re-confirmed since; post-acceptance OA APCs apply only if you choose Creative Commons — 待核实 amounts).
+  no page charges were stated in June 2026 (not re-confirmed since; post-acceptance OA APCs apply only if you choose Creative Commons — 需复核 amounts).
   *(Fee re-verified 2026-12-27.)* It is also charged on desk rejections, and review does not start until
   it is paid.
 
@@ -106,10 +106,9 @@ it lists as *not checked* still needs the manual items below.
 
 ## Desk-reject triage before upload
 
-Most avoidable SF declines at the screening stage are format and anonymity failures, not science
-failures. Triage in priority order — the first failure a screener sees ends the submission before review:
+Format and anonymity failures are the easiest to avoid before screening. Triage in priority order:
 
-| Screening check | Pass condition | Fails the desk if… |
+| Pre-upload check | Pass condition | Fails if… |
 |-----------------|----------------|--------------------|
 | Word count | ≤ 10,000 incl. text, endnotes, refs | Counted without references, over the real cap |
 | Panels | ≤ 10 tables + figure panels combined | An 11th panel hides in a multi-panel figure |
@@ -120,7 +119,7 @@ failures. Triage in priority order — the first failure a screener sees ends th
 This table is a working aid; the guidelines do not publish desk-reject criteria. A data availability
 statement is required in the paper, so include it now even though it is not a stated screening check.
 
-Calibration (hedged): the fee is reported as roughly $50 ($20 student-only), the portal is ScholarOne,
+Calibration (hedged): the fee is $50 ($20 student-only), the portal is ScholarOne,
 and the style is Chicago 17th author-date — fees, abstract limits, and OA terms are the volatile items
 to confirm against current guidelines.
 

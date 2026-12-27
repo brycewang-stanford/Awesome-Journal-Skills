@@ -57,7 +57,9 @@ typo in the PDF:
 | PDF fonts | Non-embedded fonts break Anthology rendering | Embed all fonts; validate the final PDF |
 
 The Anthology is open access, and no author fee or APC is stated on the official pages —
-budget for registration and travel instead.
+budget for registration and travel instead. EMNLP 2026 also charged a paper presentation fee
+($200 in person or $100 virtual for the first one or two papers; [registration page](https://2026.emnlp.org/registration/),
+read 2026-12-27).
 
 ## Artifact restoration
 
@@ -75,8 +77,9 @@ identity to maximizing findability:
 
 A Findings camera-ready is a full peer-reviewed publication in its own Anthology volume
 (`20XX.findings-emnlp`), on the same deadline. Presentation options for Findings papers
-have varied by edition and were unconfirmed for 2026 at check time — ask the program
-chairs rather than assuming a poster exists or does not. Cite your own paper as
+have varied by edition. EMNLP 2026 ran a [Findings poster session](https://2026.emnlp.org/program/) and made
+presenting optional: an unpresented Findings paper stayed in the proceedings without a paper fee
+(read 2026-12-27). Check the current edition's program and registration pages. Cite your own paper as
 "Findings of the Association for Computational Linguistics: EMNLP <year>" — miscrediting
 it to the main proceedings is a small dishonesty reviewers of your *next* paper will
 notice.
@@ -84,8 +87,9 @@ notice.
 ## Presentation and logistics (hybrid, verify specifics)
 
 - EMNLP 2026 offered in-person and virtual presentation, required every accepted paper to be
-  presented, and could reject papers without a presenting author registered by the
-  early-registration deadline. EMNLP 2027's terms and registration tiers are 待核实.
+  presented (Findings excepted), and removed papers not registered in time: the
+  [registration page](https://2026.emnlp.org/registration/) set September 11, 2026 for main-conference papers.
+  EMNLP 2027 has not published its terms (checked 2026-12-27); recheck.
 - Poster and talk formats, session assignment, and video or slide upload deadlines
   arrive by email between camera-ready and the conference; nominate one author to own
   that inbox.

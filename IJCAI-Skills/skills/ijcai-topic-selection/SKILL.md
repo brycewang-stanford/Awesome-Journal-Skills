@@ -39,7 +39,7 @@ a clearer audience elsewhere. Route by where the strongest reviewers and framing
 | Deep ML theory or representation learning | Sometimes | NeurIPS, ICML, COLT |
 | Heavy CV or NLP system | Rarely the best home | CVPR, ACL |
 | Mature area survey by established authors | No Survey Track listed for 2027 | Journal survey |
-| Polished, complete result wanting fast journal route | Main track plus AIJ/JAIR ecosystem | — |
+| Polished, complete result wanting fast journal route | Main track (expedited AIJ/JAIR review is by invitation, for selected distinguished papers only) | Submit to AIJ or JAIR directly |
 | Social-good, health, science or arts framing | Matching 2027 special track | Domain venue |
 
 ## Worked vignette: a game-theory mechanism

@@ -97,7 +97,7 @@ analysis, transparent evidence, and fair engagement across frameworks.
 【Key prior work】the strongest analyses engaged (across frameworks, fairly stated)
 【Tension】the unresolved problem (not an empty descriptive cell)
 【Our move】how the contribution adjudicates/reframes it → theory-building
-【If Note/Commentary】the target claim + the general lesson the critique teaches
+【If Commentary】the target claim + the general lesson the critique teaches
 【Next】lang-research-design
 ```
 

@@ -27,7 +27,7 @@ JIMF prose is **empirical, direct, and policy-aware**. It is not the model-first
 ### Abstract & front matter (Elsevier mechanics)
 - **Abstract ≤250 words** (re-checked 2026-11-24；以官网为准), factual, with the headline magnitude and the policy implication. No undefined acronyms.
 - **Highlights**: 3–5 short bullets (≤85 characters each including spaces — JIMF Guide for Authors, re-checked 2026-11-24), each a finding, not a topic.
-- **Keywords** plus **JEL codes** (F31, F32, F36, E44, G15 and neighbors are the usual JIMF territory).
+- **1 to 7 keywords** (Guide, 2026-12-27) plus **JEL codes** (F31, F32, F36, E44, G15 and neighbors are the usual JIMF territory).
 - Define every acronym on first use (UIP, ERPT, GFCy, FXI, NEER) — a policy reader may not share the academic shorthand.
 
 ## When to invoke this skill (and when not to)
@@ -62,7 +62,7 @@ JIMF's readership spans academic international-finance economists and policy eco
 
 - An intro that spends two pages on the literature before saying what the paper does
 - An abstract that says "we find significant effects" with no number and no policy point
-- Missing Highlights/keywords/JEL — an Elsevier submission gap that signals carelessness
+- Missing Highlights or keywords — a gap against the JIMF Guide that signals carelessness
 - Using "spillover," "contagion," and "transmission" interchangeably when they are distinct claims
 - Reporting raw coefficients the reader cannot interpret instead of scaled, unit-bearing magnitudes
 - Prose that would read identically if the paper were domestic — the international margin invisible in the writing

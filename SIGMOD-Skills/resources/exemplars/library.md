@@ -108,11 +108,10 @@ with system evidence — the twin disciplines taught in
 
 ## Excluded after checking (do not attribute to SIGMOD without re-verification)
 
-- **"DFI: The Data Flow Interface for High-Speed Networks" (Thostrup et al.)** — multiple
-  search renderings surfaced this as a "SIGMOD 2024/2025 best paper," but it is widely
-  recorded as the **SIGMOD 2021** research best paper. The year conflict in live renderings
-  is exactly the failure mode this library guards against: **待核实** against the ACM DL
-  before citing any year for it.
+- **"DFI: The Data Flow Interface for High-Speed Networks" (Thostrup, Skrzypczak, Jasny, Ziegler &
+  Binnig)** — search renderings surfaced this as a "SIGMOD 2024/2025 best paper". It is a **SIGMOD
+  2021** research best paper: ACM DL 10.1145/3448016.3452816 and SIGMOD's award list
+  (https://sigmod.org/sigmod-awards/sigmod-best-paper-award/, read 2026-12-28) agree. Cite 2021 only.
 - **"Efficiently Compiling Efficient Query Plans for Modern Hardware" (Neumann)** — a
   field-defining compilation paper, but it is **PVLDB (2011)**, not SIGMOD. Excluded.
 - **"Fast Algorithms for Mining Association Rules" (Agrawal & Srikant)** — **VLDB 1994**,
@@ -121,9 +120,11 @@ with system evidence — the twin disciplines taught in
 - **"C-Store: A Column-oriented DBMS" (Stonebraker et al.)** — **VLDB 2005**. Excluded.
 - **"MapReduce" (Dean & Ghemawat)** — **OSDI 2004**; heavily cited by database papers but
   not a database-venue paper at all. Excluded.
-- **SIGMOD 2025 research best papers** — renderings conflated 2021 and 2025 winners during
-  verification; no 2025 research-track title is asserted here. **待核实** via
-  `sigmod.org/2025-sigmod-awards/` opened directly.
+- **SIGMOD 2025 research best papers** — some renderings conflated the 2021 and 2025 winners. SIGMOD's
+  award list (same page, read 2026-12-28) gives two for 2025: "LpBound: Pessimistic Cardinality
+  Estimation Using Lp-Norms of Degree Sequences" (Zhang, Mayer, Abo Khamis, Olteanu & Suciu) and
+  "Low-Latency Transaction Scheduling via Userspace Interrupts: Why Wait or Yield When You Can
+  Preempt?" (Huang, Zhou, Zhao, Xie & Wang).
 
 Before adding a row: locate the paper's ACM DL proceedings record (or its award citation on
 `sigmod.org`), confirm the venue string names the SIGMOD conference or a PACMMOD SIGMOD

@@ -16,9 +16,7 @@ content to copy.
 | **Networks — theory consolidation** | Lin N. 1999. "Social Networks and Status Attainment." *Annu. Rev. Sociol.* 25:467–87. DOI 10.1146/annurev.soc.25.1.467 | Traces social-resources theory across two decades and organizes findings around a propositional structure — synthesis prose making studies talk to each other. |
 | **Education / inequality — mechanism framing** | Domina T, Penner AM, Penner EK. 2017. "Categorical Inequality: Schools as Sorting Machines." *Annu. Rev. Sociol.* 43:311–30. DOI 10.1146/annurev-soc-060116-053354 | Uses a single organizing metaphor/mechanism ("sorting machines") as the spine that reconciles disparate work on schooling and stratification — accessible across subfields. |
 
-> Note: DOI 10.1146/annurev-soc-060116-053354 (Domina et al.) was cross-checked against the
-> publisher and author copies; the earlier search returned a near-duplicate DOI stem — confirm the
-> exact suffix on the publisher page before citing.
+> Note: all four DOIs, volumes and page ranges above match the Crossref records (checked 2026-12-28).
 
 ## Guarded slots to fill from the live archive
 

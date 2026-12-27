@@ -94,7 +94,7 @@ topic-selection skills push toward.
 ### Real-world platform security (Test-of-Time)
 
 - **Felt, Chin, Hanna, Song & Wagner, "Android Permissions Demystified," CCS 2011.** Verified:
-  ACM DL `10.1145/2046707.2046779`; **CCS 2022 Test-of-Time Award**.
+  ACM DL `10.1145/2046707.2046779`; **CCS 2021 Test-of-Time Award**.
   - **Why it is an exemplar:** an empirical study of how a deployed permission system is
     actually (mis)used, with a tool and a dataset — a measurement contribution that reframed a
     platform-security problem. Pairs with `ccs-experiments`' validated-measurement bar.
@@ -112,7 +112,7 @@ topic-selection skills push toward.
 | Applied crypto + measurement | Adrian et al., "Imperfect Forward Secrecy" (Logjam) | 2015 / attack + ecosystem | — |
 | Privacy-preserving ML | Abadi et al., "Deep Learning with Differential Privacy" | 2016 / privacy mechanism | — |
 | Oblivious RAM / systems | Stefanov et al., "Path ORAM" | 2013 / construction + proof | ToT 2023 |
-| Platform security | Felt et al., "Android Permissions Demystified" | 2011 / validated measurement | ToT 2022 |
+| Platform security | Felt et al., "Android Permissions Demystified" | 2011 / validated measurement | ToT 2021 |
 
 > Six verified papers across six contribution types. Four are SIGSAC CCS Test-of-Time
 > winners, which is why they double as models of durable threat-model framing.

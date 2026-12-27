@@ -91,7 +91,7 @@ editor.
 - **The Professional Geographer** (also AAG / Taylor & Francis) — shorter articles and reports; sibling AAG journal.
 - **Transactions of the Institute of British Geographers** (RGS-IBG / Wiley) — UK flagship; not the AAG flagship.
 
-## Live-check / 需复核 items
+## Live-check / 需复核 (待核实) items
 
 - **Items resting only on the 2024 archive copy** (200-word abstract, ORCID "where available", disclosure
   statement, encouraged data sharing, no fees): the live Instructions could not be read. 需复核.

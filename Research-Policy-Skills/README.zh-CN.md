@@ -6,7 +6,7 @@
 
 面向 **Research Policy（Research Policy）** 投稿的 12 个 agent skills。本包围绕 innovation, science policy, technology management, entrepreneurship, R&D, and knowledge production 设计，帮助稿件区别于 Strategic Management Journal, Management Science, Industrial and Corporate Change, and Journal of Business Venturing，并强调 innovation-policy argument linking mechanisms, institutions, and technology evidence。
 
-**官方依据核验日期：2026-06**（投稿前需复核易变细节）：见 [`resources/official-source-map.md`](resources/official-source-map.md)。
+**官方依据核验日期：2026-12-28**（投稿前需复核易变细节）：见 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## 为什么需要单独的技能栈？
 

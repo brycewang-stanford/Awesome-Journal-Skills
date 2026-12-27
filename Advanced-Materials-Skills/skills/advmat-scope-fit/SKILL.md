@@ -15,12 +15,12 @@ description: Use when deciding whether a materials result clears Advanced Materi
 
 ## The two-part gate (both must pass)
 
-Advanced Materials publishes across all of materials science — materials chemistry, nanotechnology, energy materials (batteries, photovoltaics, catalysis), electronics and optoelectronics, biomaterials, soft matter, and structural materials. The gate is two tests, AND-ed:
+Advanced Materials publishes across all of materials science — materials chemistry, nanotechnology, energy materials (batteries, photovoltaics, catalysis), electronics and optoelectronics, biomaterials, soft matter, and structural materials. This pack's gate is two tests, AND-ed (a screening aid, not wording from the Wiley guidelines, which reject work that is insufficiently original, scientifically flawed, or out of scope):
 
 1. **Genuine advance** — Is there a *new material*, a *new mechanism*, or a *new property/performance regime* — not an incremental gain on an existing system? A record efficiency alone is not an advance if it comes from routine tuning; a new design principle that unlocks it is.
 2. **Broad impact** — Would researchers in a *neighboring* materials community (or a device/application field) find this consequential? An advance is broad if it transfers a design rule, opens a new material class, or resets a performance–property trade-off others were stuck on.
 
-A careful, well-characterized, but incremental result can **pass rigor and still fail the gate**. That is the most common Adv. Mater. rejection mode, and it is a venue judgment, not a quality judgment.
+A careful, well-characterized, but incremental result can **pass rigor and still fail the gate**. That is a common rejection risk at Adv. Mater., and it is a venue judgment, not a quality judgment.
 
 ## Decision table
 

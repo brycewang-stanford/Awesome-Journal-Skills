@@ -1,6 +1,8 @@
 # Official Source Map - ISCA
 
-Access date: 2026-07-08; **re-verified 2026-12-27** (rows dated below).
+Access date: 2026-07-08; **re-verified 2026-12-27** (rows dated below). The ISCA 2027 call,
+guidelines and home page and the ISCA 2026 registration, visa and remote-attendance pages were read
+**2026-12-28**.
 
 This map records the official sources behind every ISCA-specific fact in this pack.
 ISCA is jointly run by ACM SIGARCH and IEEE-CS TCCA, and each edition's organizing
@@ -8,7 +10,7 @@ committee re-decides deadlines, page rules, review mechanics, and artifact polic
 Reopen the current edition's site under `iscaconf.org` before giving submission-ready
 advice.
 
-**Edition status, checked 2026-12-27:** the newest published call is **ISCA 2027** (the
+**Edition status, checked 2026-12-28:** the newest published call is **ISCA 2027** (the
 54th). Its abstract and paper gates closed on November 9 and November 16, 2026; reviews
 are in progress and the rebuttal/revision period opens February 16, 2027. No ISCA 2028
 site exists (`iscaconf.org/isca2028/` returned 404). The 2027 artifact-evaluation and
@@ -34,6 +36,7 @@ keep the 2026-07-08 date, when they were read through search-engine renderings.
 | 8 | https://dl.acm.org/doi/proceedings/10.1145/3695053 and https://dblp.org/db/conf/isca/isca2025.html | Proceedings of the 52nd Annual International Symposium on Computer Architecture (ISCA 2025, Tokyo, Japan, June 21-25, 2025), published by ACM — the ordinal/venue anchor that makes 2026 the 53rd. | 2026-07-08 |
 | 9 | https://www.sigarch.org/benefit/awards/acm-sigarchieee-cs-tcca-influential-isca-paper-award/ | The ACM SIGARCH / IEEE-CS TCCA Influential ISCA Paper Award: presented annually at ISCA to a past ISCA paper judged most impactful in the intervening years; winner facts used in `exemplars/library.md` (2025 → Wang & Lee, ISCA 2007; 2024 → Sankaralingam et al., ISCA 2003; 2023 → Loh, ISCA 2008; 2022 → Fan, Weber & Barroso, ISCA 2007; 2021 → Donald & Martonosi, ISCA 2006; 2020 → Kumar, Zyuban & Tullsen, ISCA 2005). | 2026-12-27 |
 | 10 | https://dl.acm.org/conference/isca | ACM DL's ISCA conference hub: the venue's standing as the premier forum for new ideas and experimental results in computer architecture; ISCA '27's Atlanta dates are now confirmed directly by source 1. | 2026-07-08 |
+| 11 | https://iscaconf.org/isca2026/attend/register.php and https://iscaconf.org/isca2026/attend/visa.php | ISCA 2026 registration (history): each accepted paper needs its own full (non-student, non-lifetime) registration by the early deadline May 26, 2026; one registration covers one paper; ACM/IEEE member $800 early / $950, non-member $960 / $1,140; at least one author presents in person. Visa letters are requested during registration and take up to 7 days. | 2026-12-28 |
 
 ## Verified facts used in the skills: ISCA 2027
 
@@ -41,7 +44,7 @@ keep the 2026-07-08 date, when they were read through search-engine renderings.
   the Federated Computing Research Conference (source 1). General Co-Chairs Hyesoon Kim
   and Prashant Nair; Program Chair Yuan Xie; Vice Program Chairs Yen-Kuang Chen, Sheng
   Li, and Yu Wang; Industry Track Chair Pradip Bose.
-- Main track: **abstracts November 9, 2026**; **papers November 16, 2026**; Round 1
+- All deadlines are 11:59 PM AoE. Main track: **abstracts November 9, 2026**; **papers November 16, 2026**; Round 1
   reviews due January 5, 2027; Round 2 February 5, 2027; **rebuttal/revision February 16
   - March 8, 2027**; decisions March 26, 2027. Industry track: abstracts December 6,
   papers December 13, 2026; rebuttal/revision February 15-26, 2027; decisions March 26. The
@@ -75,6 +78,8 @@ keep the 2026-07-08 date, when they were read through search-engine renderings.
 - Publication: ACM open access. Without ACM Open coverage the 2027 APC is **$500**
   (ACM/SIG member) or **$750** (non-member). The call states no submission fee.
 - ISCA-54 will run artifact evaluation for accepted papers; no 2027 AE page yet.
+- **Selectivity:** the guidelines state "There will be no target acceptance rate" (source 2, read
+  2026-12-28).
 
 ## Verified facts used in the skills: ISCA 2026 and earlier
 
@@ -88,6 +93,9 @@ keep the 2026-07-08 date, when they were read through search-engine renderings.
   three badges (source 4) and no effect on decisions.
 - 2026 General Co-Chairs James Tuck and Huiyang Zhou; Program Co-Chairs Kevin Skadron and
   Carole-Jean Wu (source 6).
+- 2026 author registration: one full registration per accepted paper by the early deadline, and at least
+  one author presents in person (source 11). The ISCA 2026 pages read mention no poster or lightning
+  session.
 - ISCA is co-sponsored by **ACM SIGARCH and IEEE-CS TCCA**.
 - The **Influential ISCA Paper Award** (SIGARCH + TCCA) is presented annually at the
   conference to a past ISCA paper of demonstrated long-term impact; the 2020-2025
@@ -95,16 +103,16 @@ keep the 2026-07-08 date, when they were read through search-engine renderings.
 - ISCA 2025 was the 52nd, in Tokyo, Japan, June 21-25, 2025,
   with proceedings published by ACM (source 8).
 
-## Not found at check time (待核实 every cycle)
+## Recheck each cycle (current state read 2026-12-28)
 
-- The **ISCA 2028 call**: not published. Recent cycles put the abstract deadline in
+- The **ISCA 2028 call**: not published (`iscaconf.org/isca2028/` returns 404). Recent cycles put the abstract deadline in
   mid-November of the prior year, so plan for that — but do not state a 2028 date.
 - The 2027 camera-ready page allowance and deadline, rights-form workflow, artifact
-  calendar, AEC chairs, and badge set: pages not posted.
-- The length limit and file rules for the 2027 rebuttal/revision, and whether
-  shepherding is used.
-- Registration fees, in-person presentation obligations, and visa-letter mechanics.
-- Acceptance rates for any edition — do not quote a number without the PC chairs'
+  calendar, AEC chairs, and badge set: pages not posted (404). The 2026 values are above.
+- The 2027 call and guidelines state no length limit or file rule for the
+  rebuttal/revision and do not mention shepherding.
+- 2027 registration fees and author rules: not posted. Source 11 gives the 2026 terms.
+- Acceptance rates: the 2027 site states none. Do not quote a number without the PC chairs'
   message or proceedings front matter in hand.
 - Removed on 2026-12-27 (now verified): the ISCA 2027 call, venue, and ordinal; the 2026
   decision date, camera-ready rules, and chairs; the author cap, resubmission rule, and
@@ -119,11 +127,12 @@ python3 tools/venue_rules.py --check fails if the two disagree.
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "ISCA 2027",
-  "verified": "2026-12-27",
+  "verified": "2026-12-28",
   "rules": {
     "main_text_pages_max": {"value": 11, "source": "https://iscaconf.org/isca2027/submit/guidelines.php", "note": "ISCA 2027 main track: everything except references counts, including an appendix"},
     "page_limit_includes_references": {"value": false, "source": "https://iscaconf.org/isca2027/submit/guidelines.php"},
     "review_mode": {"value": "double-blind", "source": "https://iscaconf.org/isca2027/submit/guidelines.php"},
+    "blind_acknowledgments": {"value": "ai-disclosure-only", "source": "https://iscaconf.org/isca2027/submit/guidelines.php", "note": "ISCA 2027: generative-AI use is disclosed 'in the Acknowledgement section'; the double-blind rules cover everything else"},
     "template": {"value": "ACM acmart \\documentclass[sigconf, screen, review]{acmart} with \\settopmatter{printfolios=true}; US Letter, two columns, page numbers, title-page banner with submission number; margins, fonts and spacing unmodified", "source": "https://iscaconf.org/isca2027/submit/guidelines.php"},
     "file_format": {"value": "printable PDF", "source": "https://iscaconf.org/isca2027/submit/guidelines.php"},
     "portal": {"value": "HotCRP (isca2027.hotcrp.com); ISCA 2027 closed to submissions on 16 November 2026 and no 2028 call is published", "source": "https://iscaconf.org/isca2027/submit/guidelines.php"},

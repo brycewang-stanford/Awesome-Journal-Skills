@@ -117,10 +117,11 @@ a browser before relying on any volatile item.
   home page — the roster is long and turnover is routine.
 - **Do not quote impact metrics, acceptance rates, or handling times** as policy; the journal page
   shows current metrics if the user insists on them.
-- **Open access:** EPSL is hybrid; the subscription route has no author fee. The **APC is unsettled**: two ScienceDirect
-  pages rendered on 2026-12-27 disagree, with **USD 4,000** on the open-access page
-  (https://www.sciencedirect.com/journal/earth-and-planetary-science-letters/publish/open-access-options) and **USD 4,440** on the insights page
-  (https://www.sciencedirect.com/journal/earth-and-planetary-science-letters/about/insights), both excluding taxes. A personalized price is shown at submission. Quote the live figure.
+- **Open access:** EPSL is hybrid; the subscription route has no author fee. The **APC is
+  USD 4,000** / EUR 3,650 / GBP 3,200 excluding taxes on Elsevier's price list of 2 December 2026
+  (https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx, read directly 2026-12-28). The open-access page rendered on 2026-12-27 shows the same USD figure
+  (https://www.sciencedirect.com/journal/earth-and-planetary-science-letters/publish/open-access-options); the insights page showed **USD 4,440**
+  (https://www.sciencedirect.com/journal/earth-and-planetary-science-letters/about/insights), also excluding taxes. A personalized price is shown at submission. Quote the live figure.
 - For **Frontiers Papers**, the type is by **editor invitation** — verify any invitation claim
   against correspondence before selecting the type in Editorial Manager.
 
@@ -149,7 +150,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     "reference_style": {"value": "any consistent style at submission; author-date journal style applied at proof", "source": "https://www.sciencedirect.com/journal/earth-and-planetary-science-letters/publish/guide-for-authors"},
     "preprint_policy": {"value": "allowed; sharing a preprint does not count as prior publication", "source": "https://www.sciencedirect.com/journal/earth-and-planetary-science-letters/publish/guide-for-authors"},
     "portal": {"value": "Elsevier Editorial Manager (https://www.editorialmanager.com/epsl/)", "source": "https://www.editorialmanager.com/epsl/"},
-    "apc": {"value": null, "note": "two official pages rendered on 2026-12-27 disagree (USD 4,000 and USD 4,440, excluding taxes); optional, open-access route only; a personalized price is shown at submission"},
+    "apc": {"value": "USD 4,000 excluding taxes, only for the open-access route; subscription route has no author fee", "source": "https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx", "note": "price list as of 2 December 2026, read 2026-12-28; the insights page rendered on 2026-12-27 showed USD 4,440; a personalized price is shown at submission"},
     "cover_letter": {"value": null, "note": "could not be checked: the live guide was unreadable (HTTP 403) and the renderings did not show this section; the April 2024 archived guide describes what a cover letter should contain"},
     "submission_fee": {"value": null, "note": "could not be checked: the live guide was unreadable (HTTP 403); the April 2024 archived guide mentions none"}
   }

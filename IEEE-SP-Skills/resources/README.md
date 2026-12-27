@@ -9,9 +9,9 @@ first-page rewrite, and a pointer to reusable reproducibility tooling.
 
 | Resource | Use it to... |
 | --- | --- |
-| [`official-source-map.md`](official-source-map.md) | Trace every S&P fact (cycle dates, page caps, decision set, ethics rules, artifact badges) to its official URL and access date, and see exactly which items remain 待核实. |
+| [`official-source-map.md`](official-source-map.md) | Trace every S&P fact (cycle dates, page caps, decision set, ethics rules, artifact badges) to its official URL and access date, and see which items to recheck each cycle. |
 | [`external_tools.md`](external_tools.md) | Open the live S&P / IEEE-security / HotCRP / dblp / Xplore surfaces and run the author-side verification passes before registration and upload. |
-| [`exemplars/library.md`](exemplars/library.md) | Position against metadata-verified S&P papers across attack / defense / measurement / SoK lanes without misattributing sibling security venues. |
+| [`exemplars/library.md`](exemplars/library.md) | Position against metadata-verified S&P papers across attack and SoK lanes without misattributing sibling security venues. |
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | Watch a fictional side-channel opening rebuilt to survive S&P's first-round, no-rebuttal read (before → after). |
 | [`code/README.md`](code/README.md) | Reach the shared reproducibility kit and the S&P-specific checks — target snapshotting, disclosure timing, hardware sensitivity — the generic tooling cannot make. |
 
@@ -40,7 +40,7 @@ mistakes made by authors arriving from other conferences (all re-verified
   concerns, and second-round papers get a 750-word rebuttal (non-interactive
   or interactive with a revised PDF).
 - **Ethics is structural**: an Ethics Considerations field at registration, a
-  Research Ethics Committee that can reject on ethical grounds, the Menlo
+  Research Ethics Committee that can recommend rejection on ethical grounds, the Menlo
   Report as the named baseline, IRB disclosure, and harm mitigation for PII.
 - **13 body pages + ≤5 references/appendix (18 total), compsoc template**,
   with reviewers **not required to read appendices**.

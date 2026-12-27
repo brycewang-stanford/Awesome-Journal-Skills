@@ -84,17 +84,16 @@ a Communication or an Article is a separate call —
   - **Self-check:** does one well-characterized system *establish a principle*, so
     the advance is the idea, not the compound count?
 
-### Mechanistic / physical-organic — dissecting a bistable switch (physical chemistry)
+### Mechanistic / physical-organic — computing a bistable switch (physical chemistry)
 
-- **Choi, Tseng, Dichtel, Heath, Stoddart et al., "Mechanism of the
+- **Deng, Muller & Goddard, "Mechanism of the
   Stoddart–Heath Bistable Rotaxane Molecular Switch," JACS 2004,
-  126(19):6029–6030.** *(Author list verified on the ACS article page; cite the
-  page for the exact byline.)*
+  126(42):13562–13563.**
   Verified: `pubs.acs.org/doi/10.1021/ja036498x` (DOI 10.1021/ja036498x).
-  - **Why it is an exemplar:** quantitative mechanism (switching kinetics/
-    thermodynamics) underpinning a device-relevant molecule — physical-chemistry
-    rigor serving a broad-interest claim about how molecular switches work.
-  - **Self-check:** do your physical measurements *adjudicate a mechanism* the field
+  - **Why it is an exemplar:** quantum-mechanics calculations of structure and
+    current–voltage behavior explain how a device-relevant molecule switches, and
+    are checked against experiment — a broad-interest claim about molecular switches.
+  - **Self-check:** do your calculations or measurements *adjudicate a mechanism* the field
     debates, rather than report a number no one disputes?
 
 ### Chemical biology — a bioorthogonal reaction for living systems (biological chemistry)
@@ -119,7 +118,7 @@ a Communication or an Article is a separate call —
 | Organometallic catalysis | Sanford, Love & Grubbs, "Mechanism and Activity of Ru Metathesis Catalysts" | 2001, 123(27) | Mechanism / conceptual insight |
 | Cross-coupling methodology | Wolfe, Wagaw & Buchwald, "Improved Catalyst for Ar C–N Bond Formation" | 1996, 118(30) | Enabling method others adopt |
 | Supramolecular chemistry | Anelli, Spencer & Stoddart, "A Molecular Shuttle" | 1991, 113(13) | Concept (molecular machine) |
-| Physical-organic / mechanism | Choi … Heath, Stoddart et al., "Bistable Rotaxane Switch Mechanism" | 2004, 126(19) | Quantitative mechanism |
+| Physical-organic / mechanism | Deng, Muller & Goddard, "Bistable Rotaxane Switch Mechanism" | 2004, 126(42) | Computed mechanism |
 | Chemical biology | Agard, Prescher & Bertozzi, "Strain-Promoted Azide–Alkyne Cycloaddition" | 2004, 126(46) | Enabling utility (bioorthogonal) |
 
 ---

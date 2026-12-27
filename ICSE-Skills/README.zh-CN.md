@@ -9,9 +9,9 @@ Reject 三分决定模型，直至 camera-ready 与 ACM badge 认证的 artifact
 
 官方依据首次核验于 2026-07-08，并于 **2026-12-27 对照在线页面重新核验**：
 ICSE 2028 Research Track call、Q&A 与组委会页面，ICSE 2027 research track、
-NIER、Journal-first、artifact-evaluation 与 open-science 页面，ICSE 2026 会议
-记录，以及 SIGSOFT/ICSE 奖项页面（本次为直接抓取；2026-07-08 那次只能经由
-搜索引擎渲染读取）。完整来源链与全部"待核实"条目见
+NIER、Journal-first、artifact-evaluation 与 open-science 页面，以及 ICSE 2026
+HotCRP 页面（本次为直接抓取；2026-07-08 那次只能经由搜索引擎渲染读取）。其余
+ICSE 2026 记录与 SIGSOFT/ICSE 奖项页面沿用 2026-07-08 的核验。完整来源链与官方页面尚未说明的事项见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## ICSE 与相邻投稿目标的关键差异
@@ -64,7 +64,7 @@ SE 期刊转投 ICSE 的作者最容易踩的坑：
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 18 条官方来源（URL + 访问日期）、已核验的 2028 周期事实、明确的"待核实"清单。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 19 条官方来源（URL + 访问日期）、已核验的 2028 周期事实、官方页面尚未说明的事项清单。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 官方在线入口，以及五轮作者侧核验——第一轮就是"今年跑几个周期"。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 5 篇经档案核验的真实 ICSE 论文，覆盖五种贡献形状，其中 3 篇为 Most Influential Paper 得主，附自检问题。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 一篇虚构 flaky-test 论文的摘要与引言，按评审标准（2027 为四条，2028 为五条）逐步重写（before → after）。 |
@@ -131,7 +131,7 @@ ICSE-Skills/
   4 月 29 日 – 5 月 7 日**（主会 5 月 3–5 日）。General Chair Rick Kazman；
   Program Co-Chairs Yuanfang Cai、Lars Grunske。
 - Research track：单一周期；abstract（强制）2027-06-23，正文 2027-06-30，
-  均 23:59:59 AoE；HotCRP 站点"即将开放"（待核实）。
+  均 23:59:59 AoE；HotCRP 站点"即将开放"（2026-12-27 尚未建立）。
 - 流水线：author response 2027-09-28 至 10-01（官方标注为"3 days"）·
   放榜 2027-10-22 · Major Revision 截止 2027-11-19 · 直接录用 camera-ready 2027-11-25 · MR 终局决定
   2027-12-20 · MR camera-ready 2028-01-28。
@@ -152,9 +152,8 @@ ICSE-Skills/
 
 1. **已核验的 2028 周期事实**——带日期/页数预算，且能在 source map 中追溯到
    编号来源（如 10+2 页模型、2027-06-30 截稿、五条标准的完整定义）。
-2. **转述事实**——仅经由二手渲染读取并明确标注（如 ICSE 2026 录用统计，
-   仍待与 proceedings 卷首对照确认）。
-3. **核验时无法确认的条目**——明确标注 **待核实**，以"待解决问题"而非事实的
+2. **转述事实**——仅经由二手渲染读取并明确标注。
+3. **官方页面尚未说明的条目**——注明查阅日期，以"待解决问题"而非事实的
    口吻表述（如 2028 artifact 截止日、response 格式上限、注册规则、互惠
    审稿人资格）。
 
@@ -166,9 +165,9 @@ ICSE-Skills/
 - 上述日期与预算均为 **2028 周期快照**。ICSE 每届重设自身结构——投稿周期数
   在 2026 与 2027 之间变过，模板在 2026–2028 间经历 ACM → IEEE → ACM——所以
   每年第一件事是核验周期数与模板。
-- 2026-12-27 无法在线核验的条目已在 source map 中标注 **待核实**——尤其是
+- 截至 2026-12-27 官方页面尚未说明的条目已列入 source map——尤其是
   2028 HotCRP 地址、2028 Open Science 政策页、互惠审稿人资格、2028 NIER /
-  journal-first / artifact call、author-response 格式、注册规则。确认之前不得
+  journal-first / artifact call、author-response 格式、注册费用。公布之前不得
   当作事实陈述。
 - ICSE 没有常任编辑部；chairs 每届轮换。不要把期刊包里"主编连续性"式的假设
   带到这里。

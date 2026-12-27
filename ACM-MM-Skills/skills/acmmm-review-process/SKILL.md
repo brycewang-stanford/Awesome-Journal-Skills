@@ -30,7 +30,7 @@ cannot.
 |---|---|---|
 | Thematic-area choice | High | You pick who reviews you — choose the area that can judge the contribution |
 | Submission quality | High | The paper is the main lever; the rebuttal only patches |
-| Rebuttal | Medium | Fix factual errors and add small confirmatory results; rarely flips a strong reject |
+| Rebuttal | Medium | Fix factual errors from submitted evidence; the 2026 guidelines base the recommendation on the original paper, not new results |
 | Discussion | Low/indirect | You cannot see it; a clean rebuttal gives the AC ammunition |
 | Decision/tiers | None directly | Set by AC/PC after discussion |
 
@@ -53,8 +53,8 @@ try to identify or contact reviewers.
 ## What the rebuttal cannot do
 
 ```text
-CAN:   correct misreadings, add a promised small experiment/ablation, clarify scope, concede narrowly
-CANNOT: add new external links, change the contribution, add pages, argue the reviewer is unqualified
+CAN:   correct misreadings, point to submitted evidence, clarify scope, concede narrowly
+CANNOT: rely on new results (2026 reviewers may not ask for them), add new external links, change the contribution, add pages, argue the reviewer is unqualified
 ```
 
 ## Reading scores and the meta-review
@@ -70,9 +70,9 @@ CANNOT: add new external links, change the contribution, add pages, argue the re
 
 The pipeline has a long middle: reviews and rebuttal cluster in late spring, and the decision
 lands in early July (2026: rebuttal around June 4, notification early July). The strategic
-consequence is that the **confirmatory experiments a reviewer will ask for should be ready before
-reviews arrive** — the rebuttal window is too short to start a new user study or a large ablation
-from scratch.
+consequence is that the **confirmatory experiments a reviewer would want belong in the April
+submission** — 2026 recommendations rest on the original paper, and the rebuttal window is too
+short to start a new user study or a large ablation from scratch.
 
 ## Confidentiality and conduct
 

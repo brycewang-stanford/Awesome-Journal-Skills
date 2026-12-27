@@ -48,7 +48,7 @@ A paper shipping an adaptive optimizer includes training scripts, a pretrained c
 proof-checking notebook. The review package gives minimal commands, expected runtime, and the
 hardware assumption so a reviewer can map a command to a benchmark number, while the checkpoint
 filename and the notebook kernel are scrubbed of the lab name. Because accepted ICML supplements can
-become public, the team confirms the checkpoint is releasable and the license is stated before the
+become public, the team confirms the checkpoint is releasable and its license is settled before the
 deadline, then plans the public repository and OpenReview code URL for camera-ready.
 
 ## Output format

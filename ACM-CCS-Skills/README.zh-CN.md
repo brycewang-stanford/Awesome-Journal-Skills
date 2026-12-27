@@ -10,7 +10,7 @@ skills。CCS 是 SIGSAC 的旗舰会议，与 IEEE S&P、USENIX Security、NDSS 
 主页、新闻栏、组委会页面与 HotCRP 站点。本包现以 **CCS 2027（美国亚特兰大，2027 年 10 月 11-15 日）**
 为准；第一周期摘要截止 **2027 年 1 月 11 日**，全文截止 **1 月 15 日**（均为 AoE 23:59）。CCS 2026
 （海牙，2026 年 11 月 15-19 日）已举行，仅作为带标注的历史保留。官网新闻栏仍称已发布的 CFP 为待定稿的
-草案，故每次截止前请重新打开官方页面。完整追溯（含所有 待核实 项）见
+草案，故每次截止前请重新打开官方页面。完整追溯（含主办方尚未公布的事项）见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## CCS 与同类会议的区别
@@ -26,7 +26,7 @@ skills。CCS 是 SIGSAC 的旗舰会议，与 IEEE S&P、USENIX Security、NDSS 
   含参考文献与 appendix。
 - **R0 初筛为 2027 年新增。** 全文截止后不久，track chairs 会直接拒掉明显不成熟的论文，因此贡献、评测与
   可读性必须一眼可见。
-- **匿名投稿，自引用第三人称。** 未正确匿名的论文可能不经评审直接拒。
+- **匿名投稿，自引用第三人称。** 未正确匿名的论文会不经评审直接 desk-reject。
 - **"Open Science" appendix 强制**（2027）：放在正文与参考文献之后，列出评审所需全部 artifact 及其访问方式，
   不需要 artifact 也须声明。匿名 URL 须在全文截止前同时写入论文与 HotCRP；内容可在 3 天宽限期内上传，
   之后不得改动。
@@ -37,8 +37,8 @@ skills。CCS 是 SIGSAC 的旗舰会议，与 IEEE S&P、USENIX Security、NDSS 
 - **不接收 SoK 或 survey 论文**（2026 与 2027 均如此）。
 - **撤稿受限**：全文提交后，仅在特殊情况下并经 Program Chairs 批准方可撤稿。
 - **决定不是二元的。** Accept、minor revision（本周期内修改）、reject。
-- **录用后可选 artifact evaluation**，授予 ACM badge——Available、Functional、Reusable、Results
-  Reproduced，印在论文首页。
+- **录用后可选 artifact evaluation。** CCS 2026 授予 ACM badge——Available、Functional、Reusable、Results
+  Reproduced，印在论文首页；2027 年的 call for artifacts 尚未发布。
 - **审稿人具攻击性。** SIGSAC PC 会攻击你的 threat model，寻找让攻击变简单的假设，并要求 defense
   面对 adaptive attacker。
 
@@ -55,7 +55,7 @@ skills。CCS 是 SIGSAC 的旗舰会议，与 IEEE S&P、USENIX Security、NDSS 
 - `ccs-supplementary`：按评审状态而非方便在 12 页正文与 appendix（含 ethics 章节）之间切分。
 - `ccs-artifact-evaluation`：为 ACM badge ladder 打包攻击、防御与 measurement，每个核心结果一条命令。
 - `ccs-submission`：HotCRP 终审——摘要注册、页数与模板、匿名清扫、ethics 章节、篇数上限、一稿多投。
-- `ccs-review-process`：建模双周期流程、决定类别、ethics reviewer，以及作者杠杆所在。
+- `ccs-review-process`：建模双周期流程、决定类别、ethics 审查，以及作者杠杆所在。
 - `ccs-author-response`：把异议映射到 threat model、证据、ethics，用匿名且有证据锚点的 rebuttal 回应。
 - `ccs-camera-ready`：把录用转成正确的 ACM DL 条目——去匿名、rights form、badge 放置、disclosure
   时机与现场报告。
@@ -63,7 +63,7 @@ skills。CCS 是 SIGSAC 的旗舰会议，与 IEEE S&P、USENIX Security、NDSS 
 ## Resources
 
 - [`resources/official-source-map.md`](resources/official-source-map.md)：官方来源、URL 与访问
-  日期、CCS 2027 日程、2026 到 2027 的变化对照表、明确的 待核实 清单。
+  日期、CCS 2027 日程、2026 到 2027 的变化对照表、尚未公布事项的清单。
 - [`resources/external_tools.md`](resources/external_tools.md)：官方入口与投稿前的作者自查项。
 - [`resources/exemplars/library.md`](resources/exemplars/library.md)：六篇经元数据核验的 CCS 论文
   （四篇 Test-of-Time），跨六种贡献类型，附自查问题与防误标指南。
@@ -129,7 +129,7 @@ ACM-CCS-Skills/
 1. **已核验并标注届次的事实**——带日期/上限，且追溯到 source map 中带编号的来源（如 12 页正文、双周期结构、
    各周期截止日期）。
 2. **转述事实**——仅见于二手来源并如此标注。
-3. **核验时无法确认的项**——明确标 待核实 并以待解决问题呈现，绝不当作事实（如 2027 年 APC 金额、
+3. **截至 2026-12-28 官方未写明或尚未公布的事项**——在 source map 中如实列出，绝不当作事实（如 CCS 2027 的 rebuttal 格式、
    CCS 2027 的 call for artifacts）。
 
 若发现 skill 中把第 2、3 类材料当作第 1 类陈述，视为 bug，对照官方页面修正。
@@ -148,7 +148,8 @@ ACM-CCS-Skills/
   Open Science appendix · 需要时的 ethics appendix · 每作者每周期最多 **7 篇** ·
   第一周期被拒当年不得再投。
 - 可选 artifact evaluation；录用论文在 ACM Digital Library 开放获取。非 ACM Open 机构的作者可能需付 APC，
-  2027 年金额尚未公布。
+  CCS 2027 的 call 没有写金额；另一 ACM 会议（[EuroSys 2027](https://2027.eurosys.org/cfp.html)，2026-12-28 读取）引用的 ACM
+  2027 年补贴价为会员 500 美元、非会员 750 美元。
 
 **CCS 2026（历史，已截止）：** 海牙，2026 年 11 月 15-19 日。Cycle A 摘要 1 月 7 日 / 全文 1 月 14 日 / 通知
 4 月 9 日；Cycle B 摘要 4 月 22 日 / 全文 4 月 29 日 / 通知 7 月 17 日。APC：ACM/SIG 会员 250 美元，非会员
@@ -158,8 +159,8 @@ ACM-CCS-Skills/
 
 - 上述每个日期与上限都是 **CCS 2027 官方页面 2026-12-27 的快照**；涉及 deadline 的建议前，请重新打开当年
   `sigsac.org/ccs/CCS<year>` CFP 与该周期的 HotCRP 站点。
-- 2026-12-27 无法实时核验的项在 source map 中标为 待核实——尤其是 2027 年 APC 金额、rebuttal 格式、
-  HotCRP 投稿链接与 2027 年 call for artifacts。确认前不得当作事实。
+- 官方页面截至 2026-12-28 没有写明或尚未公布的事项列在 source map 中：rebuttal 格式、HotCRP 投稿链接、
+  注册费与 2027 年 call for artifacts。公布前不得当作事实。
 - CCS 的 chairs 与政策每届重设，且两个周期之间可能不同；把期刊包沿用的"编辑连续性"假设视为错误。
 - 新增 exemplar 论文时，遵循 [`resources/exemplars/library.md`](resources/exemplars/library.md)
   末尾的核验流程——著名的安全成果未必就是 CCS 论文。

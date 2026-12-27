@@ -47,8 +47,9 @@ paper's practicality assumption, and a distinct root cause from the CVE.
 
 - Independently concurrent arXiv or disclosure work: cite neutrally, state the technical
   difference, and avoid priority claims reviewers cannot verify.
-- Your own prior workshop or poster version: usually citable and non-archival, but verify
-  against the current CFP wording and phrase the citation to preserve double-blind review.
+- Your own prior workshop or poster version: a workshop with published proceedings counts
+  as prior publication under the CCS 2027 overlap rule; the call does not mention posters, so
+  ask the chairs. Phrase the citation to preserve double-blind review.
 - When unsure whether a co-located CCS workshop counts as archival overlap, declare it in the
   submission form rather than gambling on a chair's reading.
 

@@ -20,7 +20,7 @@ reason a draft reads as "assertions, not theory."
 1. **Define the constructs.** For each new or re-specified construct: a precise conceptual
    definition, its **domain** (what it includes and, crucially, excludes), scope conditions,
    and how it differs from neighboring constructs. This is the construct-clarity standard
-   from Suddaby's AMR editorial (2010, DOI 10.5465/amr.2010.0419): definition, scope
+   from Suddaby's AMR editorial (2010, DOI 10.5465/amr.35.3.zok346): definition, scope
    conditions, semantic relationships, coherence. A construct that overlaps an existing one
    without distinction will be challenged as a relabel.
 2. **State the assumptions.** What must be true about actors, the setting, and the world

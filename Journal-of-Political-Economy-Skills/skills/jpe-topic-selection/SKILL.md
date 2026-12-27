@@ -31,7 +31,7 @@ Since the **2023 launch** of the vertically integrated companions (first issues 
 - **JPE proper**: broad importance; theory + empirics integrated; appeals across fields.
 - **JPE Microeconomics** (lead editor John List, University of Chicago): micro theory, IO, contract/market design, applied micro with a tight mechanism.
 - **JPE Macroeconomics** (lead editor Greg Kaplan, University of Chicago): macro, growth, monetary, fiscal, quantitative macro / structural.
-- A narrow but deep contribution that a generalist would skip often fits a companion better — and a desk rejection at JPE proper sometimes routes there.
+- A narrow but deep contribution that a generalist would skip often fits a companion better. JPE Micro's instructions also accept papers JPE has already reviewed, and authors may ask for the JPE reports to be shared (2025-04-15 capture; confirm on the live page).
 
 ## Contribution framing (do this before writing the intro)
 

@@ -11,7 +11,7 @@ description: Use when the identification strategy is the bottleneck for a 《经
 - 有处理/外生变异，但识别假设没写清、没逐条辩护
 - 拿不准走结构估计还是准实验路线
 
-## CEQ 的铁律：要么结构，要么准实验
+## 本包的底线：要么结构，要么准实验
 
 CEQ 不接受"加一堆控制变量就声称因果"。两条合法路径：
 

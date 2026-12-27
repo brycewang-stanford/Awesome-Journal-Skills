@@ -48,7 +48,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
   - No firm page limit, but 35 to 45 double-spaced pages of text (12-point) is suggested, plus references, tables, figures, and appendices; very long papers are sent back for cuts. Abstract at most 200 words.
   - A plan for sharing information about data and methods is required at submission and must be carried out before acceptance.
   - References in APA style since January 2025.
-- Not verified: whether there is a submission fee. The guideline text read says nothing about fees; confirm in ScholarOne.
+- Fees: the depth pack's map records no submission fee and no mandatory publication fee (Sage author page, read 2026-05-30). The guideline copies read since then say nothing about fees, so confirm in ScholarOne.
 - For the full workflow install `asq-skills`.
 - Re-check the length guidance, anonymization, and the Data and Methods Transparency policy.
 - Re-check the AI-use guidance; authors are fully responsible for AI-assisted content, including citations.

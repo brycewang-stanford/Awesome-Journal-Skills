@@ -47,7 +47,7 @@ Funding  [Funder name(s); or "None".]
 
 ## Hard constraints
 
-- [ ] ≤ ~300 words (confirm current cap; treat 300 as the ceiling).
+- [ ] ≤300 words (confirm the current cap).
 - [ ] Exact headings: **Background, Methods, Findings, Interpretation, Funding** — "Findings" not "Results", "Interpretation" not "Conclusions".
 - [ ] **Registration number** present (in Methods).
 - [ ] Primary outcome reported with **effect size + 95% CI** (absolute and relative where applicable), not P alone.
@@ -56,7 +56,7 @@ Funding  [Funder name(s); or "None".]
 
 ## What an editor reads in the abstract at triage
 
-Because The Lancet rejects most submissions without external review, the abstract is the triage document. The editor scans Background and Interpretation for the practice- or policy-changing claim, then checks Methods for the registration number and Findings for the primary outcome carried as an effect with its 95% CI, not a bare P. The distinctive **Findings** and **Interpretation** headings signal whether the authors know the venue at all; the wrong headings are an immediate tell. An Interpretation that ends on "more research is needed" forfeits the one sentence that could have earned a review.
+Because The Lancet turns many papers away without external review, the abstract is the triage document. The editor scans Background and Interpretation for the practice- or policy-changing claim, then checks Methods for the registration number and Findings for the primary outcome carried as an effect with its 95% CI, not a bare P. The distinctive **Findings** and **Interpretation** headings signal whether the authors know the venue at all; the wrong headings are an immediate tell. An Interpretation that ends on "more research is needed" forfeits the one sentence that could have earned a review.
 
 | Abstract element the editor checks | Pass condition | Common miss |
 |------------------------------------|----------------|-------------|

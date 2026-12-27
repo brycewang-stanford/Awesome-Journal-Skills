@@ -58,8 +58,10 @@ traded it away — rather than summarizing each.
 ```text
 [Concurrent arXiv work]   cite neutrally, state the technical difference, avoid unverifiable
                           priority claims; keep the citation double-blind if opted in
-[Your short paper/poster] usually non-archival and citable, but confirm against the current call
-                          and phrase so anonymity survives
+[Your short paper]        archival (IEEE Xplore, DOI): cite it, add a novel scientific contribution,
+                          copy no text verbatim (Short Papers page; the Submission Guidelines are looser);
+                          phrase so anonymity survives
+[Your poster]             non-archival; cite it, and phrase so anonymity survives
 [Prior workshop version]  declare the overlap and state what the full paper adds beyond it
 [Archival status unclear] declare the overlap in the submission form rather than guessing a
                           chair's interpretation

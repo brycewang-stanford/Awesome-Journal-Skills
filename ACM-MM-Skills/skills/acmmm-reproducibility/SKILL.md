@@ -6,8 +6,9 @@ description: Use when strengthening the reproducibility of an ACM MM (ACM Multim
 # ACM MM Reproducibility
 
 Use this to make an ACM Multimedia result rebuildable — both for main-track credibility and
-for the dedicated **Reproducibility track**, which routes artifacts through ACM's
-badging pipeline. Multimedia adds a wrinkle: the data is often video, audio, or interactive
+for the dedicated **Reproducibility track**. The 2026 track page was a placeholder that names no
+badges (read 2026-12-28), so the ACM badge levels below are ACM's general model, not a confirmed
+ACM MM offer. Multimedia adds a wrinkle: the data is often video, audio, or interactive
 media, and "run the code" is not enough if a reviewer cannot obtain or render the media.
 
 ## What reproducibility means here

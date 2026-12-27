@@ -91,8 +91,8 @@ reader will resist on source grounds:
 - "Where is the consent / positionality account?" → add all three.
 
 Hedged calibration: as a humanities venue JAAR has no datasets, statistics, or replication archive —
-rigor is sourcing rigor, not reproducibility. Specific permissions practice for reproduced images and
-any data-availability language for fieldwork-based work should be confirmed against the journal's
+rigor is sourcing rigor, not reproducibility. JAAR encourages sharing data where ethically feasible and
+requires no data statement. Permissions practice for reproduced images should be confirmed against the journal's
 current submission guidelines, which can change with publisher policy.
 
 ## Supplementary resources

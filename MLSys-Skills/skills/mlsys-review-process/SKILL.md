@@ -23,7 +23,7 @@ reviewing — so reopen the current CFP and OpenReview group before strategic de
 - Review dates are **published in two versions**: the archived call has reviews January 18,
   responses January 21, notifications February 28, 2027; the newer dates page has
   February 12, February 16, and March 16, 2027. Check https://mlsys.org/2027/dates. (2026:
-  January 12, January 16, January 25-26.) There is no long discussion phase to rescue a paper — the response is
+  January 12, January 16, January 25-26.) The 2027 call describes no discussion after the response, so plan the response as
   a single, short shot (see `mlsys-author-response`).
 - Accepted papers publish on proceedings.mlsys.org; artifact evaluation follows as a
   separate, optional, badge-awarding stage (submission March 8, results April 16 in 2026).
@@ -118,7 +118,7 @@ reviewers; three reviewers independently doubting the baseline is one problem, n
 ## Cycle-volatility warnings
 
 - Response-window length, reciprocal reviewing, and AI-assisted reviewing are 2027 facts.
-  Discussion mechanics after the response are not on a public page (待核实) — confirm in
+  The 2027 call does not describe discussion after the response (read 2026-12-27) — confirm in
   OpenReview.
 - Acceptance-rate folklore changes yearly and is omitted here deliberately.
 

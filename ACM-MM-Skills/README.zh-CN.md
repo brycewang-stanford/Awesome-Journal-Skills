@@ -15,14 +15,14 @@ Challenge 各 track 的 call；ACM MM 2026 的 OpenReview groups；ACM Digital L
 对 `2026.acmmm.org` 的直接抓取在 2026-07-09 被拦截（HTTP 403），因此官方页面当时通过搜索引擎
 对精确 URL 的渲染阅读，并与 OpenReview、ACM DL、dblp、SIGMM news 交叉核对。**2026-11-24** 已通过
 直接抓取**重新核验** CFP、Author Instructions、Important Dates、各 track call、Open Access 通知与
-组委会页面，并阅读了 ACM MM 2027 官网；完整链路（含所有仍标注
-待核实 的条目）见 [`resources/official-source-map.md`](resources/official-source-map.md)。
+组委会页面，并阅读了 ACM MM 2027 官网；完整链路（含官方页面
+未写明的事项）见 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
-**周期状态（2026-11-24）：** ACM MM 2026（里约热内卢，2026 年 11 月 10–14 日）是最新已公布的一届，
+**周期状态（2026-12-28）：** ACM MM 2026（里约热内卢，2026 年 11 月 10–14 日）是最新已公布的一届，
 也是本包规则的锚点，现已闭幕：摘要 3 月 25 日、正文 4 月 1 日、补充材料 4 月 8 日、rebuttal
 6 月 4 日、通知 7 月 9 日（CFP 页写 7 月 7 日）、camera-ready 8 月 6 日。**ACM MM 2027** 已确定于
 **2027 年 11 月 8–12 日在中国香港特别行政区 AsiaWorld-Expo（亚洲国际博览馆）** 举办
-（2027.acmmm.org），并已发布 Area Chair 与 Reviewer 招募；截至 2026-11-24 其 CFP、截止日期与
+（2027.acmmm.org），并已发布 Area Chair 与 Reviewer 招募；截至 2026-12-28 其 CFP、截止日期与
 页数规则**尚未公布**，请以 2026 规则作为标注清楚的先验，并重新打开 2027 官网核对。
 
 ## ACM MM 与兄弟会议的不同
@@ -41,8 +41,8 @@ Challenge 各 track 的 call；ACM MM 2026 的 OpenReview groups；ACM Digital L
 - **双盲，但有明确例外。** 主 track 与多数 track 双盲；**Reproducibility、Open Source
   Software、Dataset** 三个 track 单盲，因为其 artifact 本身就是论文、无法匿名。
 - **专门的 track 生态。** 主 track 之外还有 Brave New Ideas（愿景论文）、Multimedia Grand
-  Challenge、Open Source Software Competition、带 ACM artifact badging 的 Reproducibility
-  track、Interactive Art、Doctoral Symposium 与 workshops——各有独立 call 与规则。
+  Challenge、Open Source Software Competition、Reproducibility
+  track（2026 年征稿页仅为占位页，未写明 badge）、Interactive Art、Doctoral Symposium 与 workshops——各有独立 call 与规则。
 - **OpenReview：评审期间不公开，结束后公开。** ACM MM 2026 在 OpenReview 上运行、含可选的
   匿名 rebuttal（不得含外部链接）；评审期间投稿不公开，流程结束后最终评审意见与作者回复在
   OpenReview 上公开。每位作者投稿超过 10 篇时，第 11 篇起被 desk-reject；所有作者自动成为
@@ -67,14 +67,14 @@ Challenge 各 track 的 call；ACM MM 2026 的 OpenReview groups；ACM Digital L
 | [`acmmm-artifact-evaluation`](skills/acmmm-artifact-evaluation/SKILL.md) | 构建匿名评审 artifact 与公开发布，并在 Open Source Software Competition、Dataset track 与主 track 补充证据间抉择。 |
 | [`acmmm-submission`](skills/acmmm-submission/SKILL.md) | 最终 OpenReview 审查：thematic area、sigconf 页数预算、匿名 vs. 具名单盲 track、媒体/链接排查、一稿多投、desk-reject 分诊与末周排序。 |
 | [`acmmm-review-process`](skills/acmmm-review-process/SKILL.md) | 建模 ACM MM 流程——thematic-area 路由、reviewer 与 AC、匿名 rebuttal、meta-review，以及 oral/poster 与奖项分层。 |
-| [`acmmm-author-response`](skills/acmmm-author-response/SKILL.md) | 把多份评审整理成一份合规的匿名 rebuttal：先纠事实错误、补小型确认实验、有分寸地让步、不加新链接。 |
+| [`acmmm-author-response`](skills/acmmm-author-response/SKILL.md) | 把多份评审整理成一份合规的匿名 rebuttal：先纠事实错误、用已提交的证据作答、有分寸地让步、不加新链接。 |
 | [`acmmm-camera-ready`](skills/acmmm-camera-ready/SKILL.md) | 交付 ACM 定稿：去匿名、ACM 版权/CCS 元数据、sigconf 合规、artifact 发布、注册与里约现场报告准备。 |
 
 ## Resources
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | ACM MM 2026 官方来源及访问日期、已核验的 2026 周期事实、访问方式说明与明确的 待核实 列表。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | ACM MM 2026 官方来源及访问日期、已核验的 2026 周期事实、访问方式说明与官方页面未写明事项的列表。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 在用官方入口（官网、OpenReview groups、ACM DL、dblp、SIGMM）以及每个周期要跑的作者侧核验流程。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 5 篇经元数据核验的 ACM MM 论文（Caffe、VLFeat、情感图像分类、对抗式与自编码器跨模态检索），附避免误标的护栏清单。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 一篇虚构跨模态论文首页的改写：before → after，让首页先讲多媒体贡献。 |
@@ -115,11 +115,11 @@ claude plugin install acm-mm-skills
 - 版式：正文 6–8 页、ACM `sigconf` 模板，参考文献最多额外两页且只放参考文献；超页 desk-reject；
   经 OpenReview 投稿。
 - Track：主 track（16 个 thematic area）、Dataset、Brave New Ideas、Multimedia Grand
-  Challenge、Open Source Software Competition、Reproducibility（ACM badging）、Interactive
+  Challenge、Open Source Software Competition、Reproducibility（badge 未确认）、Interactive
   Art、Doctoral Symposium、workshops、tutorials、panels、demos。
 - 评审：主 track 双盲；Reproducibility、Open Source Software、Dataset 单盲；含可选匿名 rebuttal。
 - 发表：ACM Digital Library，自 2026 年起开放获取（ACM Open 机构免 APC，否则 2026 年 APC 为
-  250/350 美元，可申请减免）；须现场报告；无常设主编——
+  250/350 美元，可申请减免；另一 ACM 会议 [EuroSys 2027](https://2027.eurosys.org/cfp.html) 引用的 2027 年价为 500/750 美元）；须现场报告；无常设主编——
   Program/General Chairs 每届轮换。
 
 ## 事实纪律
@@ -130,8 +130,8 @@ claude plugin install acm-mm-skills
    截止、6–8 页 sigconf 预算、具名单盲 track）。
 2. **据报事实**——有一致的二手来源并如实标注（目前无承重条目：8 月 6 日 camera-ready 与
    MM 2027 香港主办均已于 2026-11-24 在官方页面确认）。
-3. **核验时无法确证的条目**——明确标注 待核实 并以问题形式表述（如 7 月 7 日 vs. 7 月 9 日的
-   通知日期冲突、补充材料格式规则、2026 年之后的 APC 金额、各 track 奖项结构，以及 2027 年 CFP）。
+3. **官方页面没有写明的事项**——在 source map 中如实列出（如补充材料的文件格式、各 track 奖项
+   结构，以及 2027 年 CFP）。2026 年通知日期（7 月 7 日 vs. 7 月 9 日）按官方页面冲突记录。
 
 若某个 skill 把第 2/3 类材料当作第 1 类陈述，应视为 bug，并对照官方在线页面修正。
 

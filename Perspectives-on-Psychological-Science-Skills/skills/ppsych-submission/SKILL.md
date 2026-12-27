@@ -12,16 +12,16 @@ description: Use when running the final submission preflight for a Perspectives 
 - Confirming abstract limit, APA format, and the proposal/contribution-type route
 - Verifying open-science obligations and the suggested-reviewer requirement
 
-## Process facts (检索于 2026-06；以官网为准 — re-confirm on the SAGE/APS author pages)
+## Process facts (检索于 2026-12-27；以官网为准 — re-confirm on the SAGE/APS author pages)
 
-- **Publisher / venue.** PoPS is published by **SAGE** in partnership with **APS**; it is **bimonthly** and broad/integrative — distinct from *Psychological Science* (single studies), *Psychological Bulletin* (formal meta-analyses), *Annual Review of Psychology* (invited surveys), and *Current Directions* (short, non-technical) (检索于 2026-06；以官网为准).
-- **Portal.** Submit via **Manuscript Central / ScholarOne** at **http://mc.manuscriptcentral.com/pps** (检索于 2026-06；以官网为准).
-- **Contribution type & proposal.** Identify the category — stand-alone (proposal optional), cooperative, or miscellaneous (proposal required). A positive proposal reply is **not** an acceptance; identical review applies (检索于 2026-06；以官网为准).
-- **Abstract.** **No more than 200 words** (检索于 2026-06；以官网为准).
-- **Length.** No strict page limit for stand-alone articles (concise preferred); brief reports run **1,000–1,500 words** (检索于 2026-06；以官网为准).
-- **Style.** **APA style** for references, statistics, and exhibits — confirm the current APA edition and any SAGE house deviations (检索于 2026-06；以官网为准).
-- **Open science.** When original data are included they must be in a **repository**; the cover letter confirms ethical data collection; map deposits to TOP/Open-Practice expectations (检索于 2026-06；以官网为准).
-- **Suggested reviewers.** Provide **≥5 objective reviewers**, excluding mentors, colleagues, and collaborators (检索于 2026-06；以官网为准).
+- **Publisher / venue.** PoPS is published by **SAGE** in partnership with **APS**; it is **bimonthly** and broad/integrative — distinct from *Psychological Science* (single studies), *Psychological Bulletin* (formal meta-analyses), *Annual Review of Psychology* (invited surveys), and *Current Directions* (short, non-technical) (检索于 2026-12-27；以官网为准).
+- **Portal.** Submit via **Manuscript Central / ScholarOne** at **http://mc.manuscriptcentral.com/pps** (检索于 2026-12-27；以官网为准).
+- **Contribution type & proposal.** Identify the category — stand-alone (proposal optional), cooperative, or miscellaneous (proposal required). A positive proposal reply is **not** an acceptance; identical review applies (检索于 2026-12-27；以官网为准).
+- **Abstract.** **No more than 200 words** (检索于 2026-12-27；以官网为准).
+- **Length.** No strict page limit for stand-alone articles (concise preferred); brief reports run **1,000–1,500 words** (检索于 2026-12-27；以官网为准).
+- **Style.** **APA style** for references, statistics, and exhibits — **APA 7th edition**, at most four heading levels; tables and figures embedded in the text (检索于 2026-12-27；以官网为准).
+- **Open science.** When original data are included they must be in a **repository**; the cover letter confirms ethical data collection; the guidelines state no badge scheme, Research Transparency Statement or TOP level for PoPS (检索于 2026-12-27；以官网为准).
+- **Suggested reviewers.** Provide **≥5 objective reviewers**, excluding mentors, colleagues, and collaborators (检索于 2026-12-27；以官网为准).
 
 ## Preflight checklist
 
@@ -35,16 +35,17 @@ description: Use when running the final submission preflight for a Perspectives 
 ### Open science & transparency
 - [ ] Any original data deposited in a repository and cited
 - [ ] Meta-science: protocol/coding deposited and (ideally) preregistered; figures reproducible
-- [ ] Deposits mapped to TOP / Open-Practice badge expectations (待核实 current set)
+- [ ] No PoPS badge claimed: the guidelines state no badge scheme (read 2026-12-27)
 
 ### Declarations (cover letter / portal)
-- [ ] Cover letter confirms ethical data collection (检索于 2026-06)
+- [ ] If original data are included: cover letter confirms ethical data collection (检索于 2026-12-27)
+- [ ] If the paper was reviewed at another journal: those reviews and the decision letter included (检索于 2026-12-27)
 - [ ] Conflict-of-interest / funding disclosure prepared
-- [ ] AI not listed as an author; AI use disclosed per current policy
+- [ ] AI not listed as an author; model and purpose stated in the Method or Acknowledgements section ([APS editorial policies](https://www.psychologicalscience.org/publications/aps-editorial-policies), 检索于 2026-12-27)
 - [ ] ≥5 objective suggested reviewers (no mentors/colleagues/collaborators)
 
 ### Volatile re-confirms
-- [ ] Abstract limit, APA edition, portal URL, data policy, badge set, reviewer count — re-checked on SAGE/APS pages (检索于 2026-06)
+- [ ] Abstract limit, APA edition, portal URL, data policy, reviewer count — re-checked on SAGE/APS pages (检索于 2026-12-27)
 
 ## Automated preflight (run this first)
 

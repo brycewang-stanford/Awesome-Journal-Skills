@@ -33,7 +33,8 @@ The editor should be able to copy your second paragraph into a referee-invitatio
 - [ ] Manuscript type (Research Article; standard vs extended online format) and rough length.
 - [ ] Competing interests declaration (or "none").
 - [ ] Related manuscripts (yours) in press/under review, if any.
-- [ ] Suggested reviewers (a few) and opposed reviewers with brief reason, if applicable.
+- [ ] Items *Science* asks for: where all data are or will be deposited and any restriction such as an MTA; colleagues who have already seen the paper; pre-submission discussions with editors; informed-consent or animal-care statements where relevant; a note on AI use, if any.
+- [ ] Suggested reviewers and opposed reviewers with brief reason, if applicable; the system takes names and emails, up to 5 of each.
 - [ ] Any prior submission/transfer history if relevant.
 
 ## Tone
@@ -78,7 +79,7 @@ The strong version names the advance, the breadth (who beyond the subfield cares
 【Broad-significance paragraph】 reviewer-invitation-ready? yes/no
 【Novelty vs closest prior/concurrent work】 stated? yes/no
 【Manuscript type + length】 ...
-【Logistics checklist】 originality / COI / suggested-opposed reviewers / related subs
+【Logistics checklist】 originality / data availability / consent or animal care / COI / AI note / suggested-opposed reviewers / related subs
 【Next】 sci-submission
 ```
 

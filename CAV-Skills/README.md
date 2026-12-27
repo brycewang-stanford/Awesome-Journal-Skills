@@ -10,12 +10,12 @@ checkable proof witnesses); surviving the **two-stage review** with its early-re
 rebuttal; earning **AEC artifact badges** (mandatory for Tool Papers since CAV 2027); and delivering
 the **Springer LNCS** camera-ready.
 
-Official basis **re-verified 2026-11-24**: the CAV 2027 Call for Papers, Artifact Evaluation,
-Organizing Committee, Registration and Proceedings pages on `conferences.i-cav.org/2027/`, read by
+Official basis **re-verified 2026-12-27**: the CAV 2027 Call for Papers, Submission Instructions,
+Artifact Evaluation, Organizing Committee, Program Committee, Registration and Proceedings pages on `conferences.i-cav.org/2027/`, read by
 direct fetch. The pack now describes **CAV 2027** (39th edition, Amsterdam, July 19-23, 2027).
 Earlier facts (CAV 2026 call, SIGPLAN announcement of the 38th CAV, FLoC 2026, Springer LNCS
 proceedings for CAV 2024 and CAV 2025, dblp) were checked on 2026-07-09 via search-engine renderings
-when `i-cav.org` returned 403; the full trail, including everything still marked 待核实, is in
+when `i-cav.org` returned 403; the full trail, including the items not published yet, is in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## What makes CAV different from its siblings
@@ -62,13 +62,13 @@ formal-methods venue:
 | [`cav-review-process`](skills/cav-review-process/SKILL.md) | Model the pipeline — two-stage review, early reject, rebuttal, the AEC gate for Tool Papers — and where author leverage exists. |
 | [`cav-author-response`](skills/cav-author-response/SKILL.md) | Write the stage-2 rebuttal: answer soundness, benchmark-fairness, and novelty objections with verifiable evidence, anonymity intact. |
 | [`cav-artifact-evaluation`](skills/cav-artifact-evaluation/SKILL.md) | Package for the AEC: the two artifact rounds, Available / Functional / Reusable, smoke-test + full-review phases, DOI archives, benchmarks, seeds, and witnesses. |
-| [`cav-camera-ready`](skills/cav-camera-ready/SKILL.md) | De-anonymize, complete Springer LNCS metadata and open-access rights, permanentize artifact links, and hand off to the AEC badges. |
+| [`cav-camera-ready`](skills/cav-camera-ready/SKILL.md) | De-anonymize, complete Springer LNCS metadata and rights forms, permanentize artifact links, and hand off to the AEC badges. |
 
 ## Resources
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Nineteen sources with URLs and access dates; verified CAV 2027 facts and CAV 2026 history; the access-method note; the explicit 待核实 list; the machine-readable rules block. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Twenty-three sources with URLs and access dates; verified CAV 2027 facts and CAV 2026 history; the access-method note; the list of items to recheck each cycle; the machine-readable rules block. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces plus the SV-COMP/SMT-COMP/SMT-LIB benchmark references and cross-check sources for when the gateway blocks a direct fetch. |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Five archival-verified CAV papers across contribution shapes (technique, algorithm, SMT-solver tool paper, new domain, framework), with sibling-venue guardrails. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional portfolio-SMT paper's abstract and introduction rebuilt to the CAV arc, before → after. |
@@ -141,6 +141,8 @@ CAV-Skills/
 - Categories and limits (LNCS, excluding references + appendix): Regular **18 pp** (anonymized);
   Tool **18 pp** (single-blind, artifact mandatory); Application / Industrial Experience / Case
   Study **10 pp** (single-blind). Camera-ready 20 / 20 / 12 pp. At most 5 submissions per author.
+- Every paper needs a **Data Availability statement** and an **AI declaration** before the references
+  (outside the page limit), and a senior-author **reserve reviewer**. Portal: `cav2027.hotcrp.com`.
 - Publication: **Springer LNCS**. Review: **two-stage** with rebuttal. Artifacts: **AEC**
   (single-blind), badges **Available / Functional / Reusable**; mandatory for Tool Papers (at least
   Functional), invited and non-conditional otherwise.
@@ -157,8 +159,8 @@ distinguishable:
    AEC badges).
 2. **Reported facts** — read only via secondary renderings and labeled as such (e.g., the CAV 2026
    history rows read on 2026-07-09).
-3. **Unverifiable-at-check-time items** — explicitly marked 待核实 (e.g., the CAV 2027 HotCRP link,
-   the CAV 2027 LNCS volume and open-access arrangement, the full PC roster, registration fees).
+3. **Items not published at check time** — listed in the source map to recheck each cycle (e.g., the
+   CAV 2027 LNCS volume and open-access arrangement, registration fees, the artifact HotCRP link).
 
 If any statement presents class 2 or 3 material in class 1 voice, treat it as a bug and fix it
 against the live official pages.
@@ -168,7 +170,8 @@ against the live official pages.
 - Every date and limit above is a **cycle snapshot**. CAV re-decides its structure per edition —
   including the category set, the anonymization matrix, the artifact rule, and the two-stage-review
   timing (all of which changed between 2026 and 2027) — so verify before anything else each year.
-- CAV has no standing editor-in-chief and no author-facing per-paper APC; chairs rotate per edition.
+- CAV has no standing editor-in-chief; chairs rotate per edition. The CAV 2027 CFP mentions no
+  per-paper APC, which is not confirmation that there is none.
   CAV 2024-2025 LNCS proceedings were open access; confirm the CAV 2027 arrangement when its
   proceedings page is populated.
 - When adding exemplar papers, follow the verification recipe at the end of

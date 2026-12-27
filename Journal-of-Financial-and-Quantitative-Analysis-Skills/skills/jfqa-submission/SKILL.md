@@ -26,7 +26,7 @@ Run this before pressing submit on **Editorial Manager** (`editorialmanager.com/
 - [ ] Self-citations phrased neutrally; PDF metadata scrubbed of author identity.
 
 ### Disclosures & resubmission rule
-- [ ] If this paper was **previously rejected by JFQA** and substantially modified, the **cover letter explicitly discloses the prior rejection** — failing to do so triggers desk rejection **and a one-year submission ban** for the corresponding author.
+- [ ] JFQA does not take back rejected papers unless they are **substantially new papers**. If this one was **previously rejected by JFQA**, the **cover letter explicitly references the rejected paper and says why this is a new paper** — failing to do so triggers desk rejection **and a one-year submission ban** for the corresponding author.
 - [ ] Confirmed not under review elsewhere.
 - [ ] **Funding information** citing funding or support for the paper is provided (submissions page).
 - [ ] Experiments: IRB review/approval/exemption referenced (or explained); any pre-registration referenced through an **anonymized** link or anonymized PDF appendix.
@@ -70,7 +70,7 @@ it lists as *not checked* still needs the manual items below.
 | Scanned or image-only exhibits | breaks the text-searchable-PDF requirement | regenerate exhibits as embedded vector/text |
 | Manuscript far longer than the contribution | JFQA explicitly discourages over-long papers | move robustness to an Internet Appendix |
 | Author name in PDF Properties | de-anonymizes a double-anonymous process | scrub metadata, rebuild from a clean profile |
-| Undisclosed prior JFQA rejection | triggers desk rejection plus the one-year ban | disclose in the cover letter with the change summary |
+| Undisclosed prior JFQA rejection | triggers desk rejection plus the one-year ban | reference it in the cover letter and say why this is a new paper |
 | Descriptive essay without quantitative analysis | misses the journal's quantitative identity | retest fit via jfqa-topic-selection first |
 | Exception request sent after submission | the policy requires it at initial submission | fold the request into today's cover letter |
 
@@ -79,9 +79,10 @@ it lists as *not checked* still needs the manual items below.
 1. Rebuild the PDF from the final source on a clean user profile; verify searchability by text-searching a phrase from a table note.
 2. Open the PDF properties and confirm Author/Creator fields carry no names; re-export if they do.
 3. Re-count the abstract one final time — edits during revision quietly push it past 100 words.
-4. Log in to the Editorial Manager JFQA account (it is separate from any Cambridge Core login); enter all co-authors with current affiliations in the metadata, which stays hidden from reviewers.
-5. Paste the cover letter: prior-rejection disclosure if applicable, code-sharing exception request if needed, and a one-line fit statement naming the subfield.
-6. Pay the $350 by credit card; download and archive the submission confirmation and the exact PDF submitted, since the R&R must diff against it months later.
+4. Pay the $350 by credit card first: prepayment is required, and JFQA prefers the submission within 4 hours of payment. Keep the cardholder name, payment date, and Transaction ID at hand for the submission.
+5. Log in to the Editorial Manager JFQA account (it is separate from any Cambridge Core login); enter all co-authors with current affiliations in the metadata, which stays hidden from reviewers.
+6. Paste the cover letter: reference to a previously rejected version and why this is a new paper if applicable, code-sharing exception request if needed, and a one-line fit statement naming the subfield.
+7. Download and archive the submission confirmation and the exact PDF submitted, since the R&R must diff against it months later.
 
 Specific upload fields and fee mechanics evolve — confirm against the journal's current author guidelines on the day you submit.
 

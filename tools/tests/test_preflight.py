@@ -949,6 +949,65 @@ class TestAnonymity(Reported):
             with self.subTest(text=text):
                 self.assertFinds(self.md(text, blind=True), "ANON-ACK", "FAIL")
 
+    FUNDING_STAYS = {"review_mode": {"value": "double-blind"}, "blind_acknowledgments": {"value": "funding-without-institution"}}
+    AI_STAYS = {"review_mode": {"value": "double-blind"}, "blind_acknowledgments": {"value": "ai-disclosure-only"}}
+    GRANT = "\\* 基金项目：国家社会科学基金重大项目“服务核算方法研究”(17ZDA004)；全国统计科学研究重点项目“核算模式应用研究”(2018LY38)"
+
+    def test_funding_may_stay_where_the_venue_says_so(self):
+        for front in (self.GRANT + "。", "匿名作者\n\n" + self.GRANT + "；××大学科研项目；某大学基金；大学生就业项目。",
+                      "Anonymous Authors\n\nThis work was supported by the National Institute of Mental Health (Grant No. MH123456)."):
+            with self.subTest(front=front):
+                ck = self.md(front=front, rules=self.FUNDING_STAYS)
+                self.assertClean(ck, "ANON-ACK", "ANON-AUTHOR")
+                self.assertFinds(ck, "ANON-ACK", "INFO", count=1)
+                # without the field the same line fails, as it always did
+                self.assertFinds(self.md(front=front, rules={"review_mode": {"value": "double-blind"}}), "ANON-ACK", "FAIL", "remove them until")
+        ck = self.md("**Funding:** This research was supported by grant FT118118. The funders had no role in the study.", rules=self.FUNDING_STAYS)
+        self.assertClean(ck, "ANON-ACK")
+        self.assertClean(self.tex("Text.", pre="\\title{T\\thanks{Funded by NSF grant SES-1234567.}}", rules=self.FUNDING_STAYS), "ANON-ACK")
+
+    def test_a_visible_school_name_in_the_funding_line_still_fails(self):
+        for front in (self.GRANT + "；中央高校基本科研业务费专项资金（中南财经政法大学）。",
+                      "This work was supported by the University of Chicago.",
+                      "This work was supported by the NSF and Duke University."):
+            with self.subTest(front=front):
+                self.assertFinds(self.md(front="Anonymous Authors\n\n" + front, rules=self.FUNDING_STAYS), "ANON-ACK", "FAIL", "names an institution")
+        self.assertFinds(self.md(after="\n\n## 基金项目\n\n北京大学科研启动经费。\n" + REFS_MD, rules=self.FUNDING_STAYS), "ANON-ACK", "FAIL", "names an institution")
+        self.assertFinds(self.tex("Text.", pre="\\title{T\\thanks{Funded by Duke University.}}", rules=self.FUNDING_STAYS), "ANON-ACK", "FAIL", "names an institution")
+        # a project title about universities, or a funder that is also an employer, is the author's call
+        for front in ("基金项目：国家自然科学基金项目“中国大学科研效率研究”(71873001)。", "基金项目：中国科学院战略性先导科技专项(XDA1)。"):
+            with self.subTest(front=front):
+                self.assertFinds(self.md(front=front, rules=self.FUNDING_STAYS), "ANON-ACK", "FLAG", "mask it if it is yours")
+        ck = self.md(rules=self.FUNDING_STAYS)
+        for text, named in (("北京大学某大学", True), ("中国科学院大学", True), ("中国科学院", False), ("全国大学", False), ("高等学院", False),
+                            ("××大学", False), ("大学生", False), ("XX University", False), ("the Central Universities", False), ("Texas A&M University", True)):
+            with self.subTest(text=text):
+                self.assertEqual(bool(ck._school(text)), named)
+
+    def test_thanks_to_people_still_fail_where_funding_may_stay(self):
+        for text in ("We thank Jane Foster for comments. Grant No. NSF-12345.", "作者感谢匿名审稿人的意见。", "Jane Foster read a draft.",
+                     "We thank Jane Foster for comments and the NSF for funding."):
+            with self.subTest(text=text):
+                self.assertFinds(self.md(after=f"\n\n## Acknowledgments\n\n{text}\n" + REFS_MD, rules=self.FUNDING_STAYS), "ANON-ACK", "FAIL")
+
+    def test_only_an_ai_disclosure_may_stay(self):
+        acks = lambda text: self.md(after=f"\n\n## Acknowledgments\n\n{text}\n" + REFS_MD, rules=self.AI_STAYS)
+        ck = acks("We used ChatGPT to polish the text. All content was reviewed by the authors.")
+        self.assertClean(ck, "ANON-ACK")
+        self.assertFinds(ck, "ANON-ACK", "INFO", "disclosure of AI use")
+        for text in ("We used ChatGPT to polish the text. We thank Jane Foster for comments.", "Jane Foster read a draft.",
+                     "We used ChatGPT to polish the text. This work was supported by NSF grant SES-1234567."):
+            with self.subTest(text=text):
+                self.assertFinds(acks(text), "ANON-ACK", "FAIL")
+        self.assertFinds(self.md("This work was supported by the Example Fund.", rules=self.AI_STAYS), "ANON-ACK", "FAIL")
+        self.assertFinds(self.tex("Text.", pre="\\title{T\\thanks{Jane Doe is at MIT.}}", rules=self.AI_STAYS), "ANON-ACK", "FAIL")
+        self.assertEqual([f for f in self.md(rules=self.AI_STAYS).findings if f.check == "ANON-ACK"], [])
+
+    def test_a_class_that_hides_the_acknowledgments_also_hides_the_ai_disclosure(self):
+        ck = self.tex("\\begin{acks}\nWe used ChatGPT to write tests.\n\\end{acks}", rules=self.AI_STAYS, cls="\\documentclass[sigplan,anonymous]{acmart}")
+        self.assertFinds(ck, "ANON-ACK", "INFO", "out of the compiled PDF")
+        self.assertClean(ck, "ANON-ACK")
+
     def test_a_topical_heading_with_the_word_acknowledgement(self):
         head = "\\section{Design}\nText.\n\\paragraph{Domain, acknowledgement and durability.}\nThe store sends the host no acknowledgement of a row.\n"
         self.assertClean(self.tex(head, blind=True), "ANON-ACK")

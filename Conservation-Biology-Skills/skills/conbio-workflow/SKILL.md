@@ -1,6 +1,6 @@
 ---
 name: conbio-workflow
-description: Use as the entry point for any Conservation Biology manuscript. Routes to the right conbio sub-skill based on where you are in the science lifecycle and which article type (Contributed Paper, Research Letter, Review, Essay, Practice and Policy, Methods, Comment) fits. It dispatches; it does not draft content.
+description: Use when starting or resuming any Conservation Biology manuscript, as the entry point. Routes to the right conbio sub-skill based on where you are in the science lifecycle and which article type (Contributed Paper, Research Letter, Review, Essay, Practice and Policy, Methods, Comment) fits. It dispatches; it does not draft content.
 ---
 
 # Conservation Biology Workflow Router (conbio-workflow)

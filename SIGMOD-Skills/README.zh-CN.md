@@ -8,10 +8,10 @@ ACM on Management of Data）的**每年四轮**投稿，评审结果包含真正
 **Availability & Reproducibility Initiative（ARI）**，其徽章会嵌入 ACM DL 上的
 正式 PDF。
 
-官方依据核验日期：**2026-07-08**，并于 **2026-11-24 复核**。已核验 SIGMOD 2028
+官方依据核验日期：**2026-07-08**，并于 **2026-11-24 与 2026-12-28 复核**。已核验 SIGMOD 2028
 研究轨 Call for Papers 与 important-dates 日历（2026 年 11 月 8 日发布）、SIGMOD 2027
 站点与工业轨征稿、PACMMOD 作者指南、`reproducibility.sigmod.org` 的 ARI 页面，以及
-用于 exemplar 验证的 sigmod.org 奖项页面。精确 URL、已核验事实与"待核实"清单见
+用于 exemplar 验证的 sigmod.org 奖项页面。精确 URL、已核验事实与尚未公布事项清单见
 [`resources/official-source-map.md`](resources/official-source-map.md)。该文件同时
 记录了访问方式说明（ACM Digital Library 拒绝自动化抓取，经 Internet Archive 读取）。
 
@@ -23,7 +23,7 @@ ACM on Management of Data）的**每年四轮**投稿，评审结果包含真正
   本身就是一项策略技能。
 - **Revision 是一等公民。** major/minor revision 判定允许增加一页正文、给一个月
   时间，并要求提交最长四页、按审稿人分色标注修改的 revision letter——这一文体
-  在其他 CS 会议几乎不存在。
+  在单一截稿的 CS 会议中很少见。
 - **双匿名贯穿数月**，覆盖 feedback 阶段与 revision，这改变了 artifact、预印本
   与代码仓库的处理方式。
 - **可复现性被制度化。** PACMMOD 期望论文尽可能公开代码、数据、脚本与 notebook；
@@ -41,7 +41,7 @@ ACM on Management of Data）的**每年四轮**投稿，评审结果包含真正
 | `sigmod-camera-ready` | 执行 PACMMOD 版式移植、去匿名、按轮次排期的 issue 发表、ACM DL 元数据与会议报告安排。 |
 | `sigmod-artifact-evaluation` | 准备 ARI：HotCRP 注册、徽章阶梯、评估标准、硬件诚实披露、Best Artifact 定位。 |
 | `sigmod-reproducibility` | 把溯源做进论文：代码/配置/数据/负载/硬件五层锁定、方差底线、baseline 公平、复现债务台账。 |
-| `sigmod-supplementary` | 管理 12 页之外的材料：扩展技术报告、匿名冻结仓库、跨轮次托管卫生。 |
+| `sigmod-supplementary` | 管理 12 页之外的材料：单独的附录 PDF、匿名冻结仓库、跨轮次托管卫生。 |
 | `sigmod-review-process` | 建模轮次流水线：feedback 窗口、三值判定、一个月 revision、禁投期，以及"造系统的人"如何读稿。 |
 | `sigmod-writing-style` | 落实第一页契约、running example 手法、有边界的系统性能声明与 12 页预算。 |
 | `sigmod-related-work` | 覆盖五条文献线、防"重新发明"的深历史尽调、滚动venue的并发论文与重叠规则。 |
@@ -60,7 +60,7 @@ ACM on Management of Data）的**每年四轮**投稿，评审结果包含真正
   ToT 2024；k-Shape，ToT 2025；PolarDB-MP，2024 工业轨最佳论文），并记录了若干
   "著名但不属于 SIGMOD"的论文以防误引。
 - [`resources/official-source-map.md`](resources/official-source-map.md)——每条事实
-  的 URL 与核验日期、访问方式说明、待核实清单。
+  的 URL 与核验日期、访问方式说明、尚未公布事项清单。
 - [`resources/external_tools.md`](resources/external_tools.md)——官方入口与
   "禁止推断"规则。
 - [`resources/code/README.md`](resources/code/README.md)——共享 artifact 冒烟检查
@@ -84,7 +84,7 @@ ACM on Management of Data）的**每年四轮**投稿，评审结果包含真正
   的venue对比表（PVLDB 月度入口、ICDE、TODS），配合 `sigmod-review-process`
   把评审意见转成返工计划。
 
-## 核验快照（2026-11-24 复核）
+## 核验快照（2026-11-24 复核；2028 CFP 各行 2026-12-28 复核）
 
 | 事实 | 数值 | 来源 |
 | --- | --- | --- |
@@ -135,9 +135,9 @@ SIGMOD-Skills/
 ## 事实纪律
 
 本包中每条截止日期、页数与政策陈述只允许两种状态之一：对照具名官方 URL 核验过
-（最近一次复核 2026-11-24），或明确标注"待核实"。尚未发布或官方未说明的事项——
-SIGMOD 2028 工业轨日历、ARI 2027/2028 后勤安排、PACMMOD APC 金额——均列入
-source map 的待核实清单，而非猜测填充。
+（最近一次复核 2026-12-28），或列为尚未公布。尚未发布或官方未说明的事项——
+SIGMOD 2028 工业轨日历、ARI 2027/2028 后勤安排、2028 年的 APC 费率——均列入
+source map 的未公布清单，而非猜测填充。
 
 ## 维护说明
 

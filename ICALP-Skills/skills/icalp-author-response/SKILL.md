@@ -1,17 +1,19 @@
 ---
 name: icalp-author-response
-description: Use when writing an ICALP (EATCS) Track B rebuttal in response to initial reviews, or when handling a Track A correctness query — correcting reviewer misreadings of a proof, pointing to the exact lemma or step that answers an objection, conceding real gaps honestly, and staying within the lightweight double-blind rules and the short rebuttal window.
+description: Use when writing an ICALP (EATCS) Track B rebuttal in response to initial reviews, or when handling a Track A clarification query — correcting reviewer misreadings of a proof, pointing to the exact lemma or step that answers an objection, conceding real gaps honestly, and staying within the lightweight double-blind rules and the short rebuttal window.
 ---
 
 # ICALP Author Response
 
 Two very different situations live here, because the tracks differ:
 
-- **Track B** gives you a **rebuttal window** in each submission round (ICALP 2027 round 1: 5-9
-  November 2026; ICALP 2026: 21-24 March) to respond to initial reviews.
-- **Track A** had **no general rebuttal** in ICALP 2026; authors were contacted **only** if the PC
-  needed to resolve a **correctness issue** (the ICALP 2027 Track A call is not yet posted). If that
-  happens, answer narrowly and precisely.
+- **Track B** gives you a **rebuttal window** in each submission round (ICALP 2027 round 2: **1-5
+  April 2027**; round 1 was 5-9 November 2026) to respond to initial reviews. Instructions are sent to
+  authors before the window.
+- **Track A** has **no rebuttal** in ICALP 2027; the program committee **may** contact authors to clarify
+  a question or resolve a misunderstanding. If that happens, answer narrowly and precisely.
+- In **both tracks** the chairs may invite authors to an **optional short online conversation** with
+  committee members. It is for clarification only; the submitted paper remains the basis for evaluation.
 
 There is **no revision round** at ICALP (unlike a journal), so the response is your one and only chance
 to speak — and it can only move a paper by fixing **misreadings and correctness doubts**, never by
@@ -58,9 +60,9 @@ is very much winnable:
 - If the gap is **real and open**: say so. State exactly which results still hold and which are
   weakened. Honesty preserves your credibility and the salvageable parts.
 
-## Track A correctness contact
+## Track A clarification contact
 
-If Track A reaches out about correctness, treat it like a focused Track B correctness answer: address
+If Track A reaches out, treat it like a focused Track B correctness answer: address
 **only** the step in question, point to the proof, and provide the missing detail. Do not use it to
 argue significance or add new claims.
 
@@ -92,7 +94,7 @@ Reviewer 3
 ## Output format
 
 ```text
-[Track] B (rebuttal window) / A (correctness contact only)
+[Track] B (rebuttal window) / A (clarification contact only)
 [Triage] correctness doubts / misreadings / comparisons / taste / real gaps — counts
 [Priority answers] the correctness/misreading points that can actually change the decision
 [Concessions] real gaps, stated honestly, with what survives

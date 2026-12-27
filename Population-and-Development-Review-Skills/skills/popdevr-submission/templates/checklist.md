@@ -4,12 +4,13 @@ A last-pass checklist for a *Population and Development Review* (PDR) manuscript
 Wiley Research Exchange. PDR uses **Free Format** for the first round, so keep formatting consistent
 rather than perfect — but anonymization, the data statement, and the science must be in order. Verify
 volatile specifics (abstract limit, length norms, portal link, fee/Online Open options) on the Wiley
-author page. 待核实.
+author page.
 
 ## 1. Fit & article type
 - [ ] The paper connects a **population process** (fertility, mortality, migration, ageing, structure) to
       **social, economic, or environmental change** and/or **policy** — broad interest, not a narrow estimate
-- [ ] Article type chosen: Research Article / Notes & Commentary / Data & Perspectives / Book Review
+- [ ] Article type chosen: Research Article / Notes & Commentary / Data & Perspectives (book reviews are
+      committee-written or invited)
 - [ ] Length within the type's norm (Research Article ~8,000–10,000 words; Note short)
 
 ## 2. Anonymity (double-anonymized review)

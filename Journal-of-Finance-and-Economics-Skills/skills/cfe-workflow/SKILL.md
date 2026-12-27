@@ -9,7 +9,7 @@ description: Use when deciding which cfe-* sub-skill to invoke next, or when seq
 
 这是路由器，它不替代任何专用 Skill。它告诉你**当前阶段应该用哪一个 cfe-* skill**。
 
-默认假设：除非用户明确说明目标期刊不是《财经研究》，否则按 CSSCI 综合性财经期刊《财经研究》（上海财经大学主办）的编委口味处理——偏好有理论贡献、用现代因果识别、回应中国现实问题的实证研究。
+默认假设：除非用户明确说明目标期刊不是《财经研究》，否则按 CSSCI 综合性财经期刊《财经研究》（上海财经大学主办）的取向处理——（经验判断）偏好有理论贡献、用现代因果识别、回应中国现实问题的实证研究。
 
 ## 触发时机
 
@@ -64,7 +64,7 @@ description: Use when deciding which cfe-* sub-skill to invoke next, or when seq
 [ ] 4. 机制分析   → cfe-mechanism          机制路径有检验，不止"我们认为可能是"？
 [ ] 5. 异质性     → cfe-heterogeneity      切分维度与理论对应，不止东中西 / 国企非国企？
 [ ] 6. 表格图形   → cfe-tables-figures     主表列数受控，注释与数据来源规范？
-[ ] 7. 政策含义   → cfe-policy-implication 有可执行含义，非"加强完善推进"套话？
+[ ] 7. 政策含义   → cfe-policy-implication 落到意义层的具体含义，非"加强完善推进"套话？
 [ ] 8. 摘要       → cfe-abstract           五句法成立，含量化结果，中英文对齐？
 [ ] 9. 语言风格   → cfe-style              "具有重要意义"等套话已清零？
 [ ] 10. 投稿准备  → cfe-submission         preflight checklist 全部通过？
@@ -104,7 +104,7 @@ description: Use when deciding which cfe-* sub-skill to invoke next, or when seq
 
 ## 《财经研究》二次操作审查
 
-先锁定核心问题、识别链条、机制证据和可执行的政策含义，再判断稿件是否回应中文财经学术审稿人会同时追问选题政策价值、识别可信度和本刊栏目适配。
+先锁定核心问题、识别链条、机制证据和意义层的政策含义，再判断稿件是否回应中文财经学术审稿人会同时追问选题政策价值、识别可信度和本刊栏目适配。
 
 - **Router pass**：Run fit gate, evidence gate, writing gate, source-map gate, and output contract; stop when a gate lacks evidence.
 - **决策账本**：返回“主张 / 证据 / 阻断点 / 下一处改稿”四列，避免只给笼统建议。

@@ -47,7 +47,7 @@ The Style Guide PDF (#5) was also downloaded again and still gives the 200-word 
 | Whetten, D. A. (1989). What Constitutes a Theoretical Contribution? *AMR*, 14(4): 490–495. | 10.5465/amr.1989.4308371 | Title/author/vol/issue/pages confirmed via doi.org | The What/How/Why/Who-Where-When rubric for a theoretical contribution. |
 | Oliver, C. (1991). Strategic Responses to Institutional Processes. *AMR*, 16(1): 145–179. | 10.5465/amr.1991.4279002 | Confirmed via doi.org | Purely conceptual typology; extends institutional theory by argument, no data. |
 | Dyer, J. H., & Singh, H. (1998). The Relational View: Cooperative Strategy and Sources of Interorganizational Competitive Advantage. *AMR*, 23(4): 660–679. | 10.5465/amr.1998.1255632 | Confirmed via doi.org | Theory built by logical argument (relational rents); positioned vs. RBV and industry-structure views. |
-| Suddaby, R. (2010). Editor's Comments: Construct Clarity in Theories of Management and Organization. *AMR*, 35(3): 346–357. | 10.5465/amr.2010.0419 | Confirmed via doi.org | The field standard on construct definition, scope conditions, semantic relationships, and coherence. |
+| Suddaby, R. (2010). Editor's Comments: Construct Clarity in Theories of Management and Organization. *AMR*, 35(3): 346–357. | 10.5465/amr.35.3.zok346 | Corrected 2026-12-28: title/author/vol/issue/pages confirmed at https://api.crossref.org/works/10.5465/amr.35.3.zok346; the DOI given here before (suffix `amr.2010.0419`) is not registered | The field standard on construct definition, scope conditions, semantic relationships, and coherence. |
 
 ## Verified facts (with source #)
 
@@ -57,10 +57,11 @@ The Style Guide PDF (#5) was also downloaded again and still gives the 200-word 
   knowledge-based claims**," via one of four paths (new theory; challenge/clarify existing
   theory; synthesize advances into fresh theory; identify a novel theoretical problem).
 - AMR mission (Source 1): publish "theoretical insights that advance our understanding of
-  management and organizations"; conceptual articles "that challenge conventional wisdom."
+  management and organizations"; conceptual articles
+  "that challenge conventional wisdom" (this second quotation is from Source 8).
 - AMR metrics displayed by AOM on 2026-11-23: **13.8 Impact Factor**, **21.6 Five-Year
   Impact Factor**, and **10.66 Article Influence Score** (Clarivate 2026). (Source 1)
-- Published by the **Academy of Management** (on the SAGE platform); appears quarterly.
+- Published by the **Academy of Management** at journals.aom.org; appears quarterly.
   (Sources 1, 2)
 - AMR is the **theory counterpart to AMJ** (empirical); distinct from ASQ (theory +
   empirical) and SMJ (strategy, largely empirical). (Sources 1, 2)

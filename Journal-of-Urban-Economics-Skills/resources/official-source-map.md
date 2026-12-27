@@ -36,7 +36,7 @@ The live ScienceDirect pages return HTTP 403 to automated reads, so each fact be
 | Experimental papers: original instructions in full as an appendix, plus pilots and quizzes, at submission | policies archive 2024-01-22 |
 | **JUE Insight** short papers: at most 6,000 words (main text and footnotes/endnotes) and 5 one-page exhibits; 200 more words per exhibit below five; 7,000 with none; title must start "**JUE Insight:**" (singular, colon); article type "SI: JUE Insights Short Papers"; word count reported in the cover letter | JUE PDF, read directly |
 | **Prior-review option:** authors may submit all correspondence from an earlier submission to a listed general-interest or AEJ journal, as one PDF uploaded as the cover letter; leaving anything out means rejection | JUE PDF, read directly (the 2024 Guide limited it to top-5 journals) |
-| Open-access APC **USD 4,500** excluding taxes | home archive 2026-10-17; the open-access and Insights pages render USD 4,830, so the live figure needs a check |
+| Open-access APC **USD 4,500** excluding taxes | Elsevier's APC price list, prices as of 2 December 2026, read directly 2026-12-27 (https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx); home archive 2026-10-17. The USD 4,830 in search renderings of the open-access and Insights pages does not match the current list |
 | Portal: Editorial Manager, code `yjuec` | Guide archive; opened directly |
 
 The general research-data section of the current Guide renders as Elsevier Option A (deposit encouraged). JUE's own mandatory replication policy is stricter and is the one to follow.
@@ -51,11 +51,10 @@ Sibling boundary (Journal of Public Economics, Journal of Economic Geography, Re
 
 ## Unverified / volatile items
 
-- **JEL codes:** the 2024 Guide asked for up to 6; the current wording could not be read: **待核实**.
-- **Highlights:** not covered in the 2024 Guide text and not surfaced in renderings: **待核实**.
-- **APC:** two official figures (see the table): **待核实**.
-- **Significance stars:** no JUE rule found.
-- Exemplar articles must be verified in the official archive or DOI page before being cited as real examples.
+- **JEL codes:** the 2024 Guide asked for up to 6; the current wording could not be read: **待核实** (tried 2026-12-27: live Guide HTTP 403, no 2025–26 archive capture, three searches of sciencedirect.com did not surface the section).
+- **Highlights:** the 2024 Guide has no Highlights section, only "Graphical Abstracts / Highlights files (where applicable)" in its checklist; the current rule could not be read: **待核实** (same attempts as for JEL codes).
+- **Significance stars:** the archived Guide (2024-02-25, read 2026-12-27) states no rule.
+- Exemplar articles: bibliographic details of the five in `resources/exemplars/library.md` were read in the DOI records on 2026-12-27. Check any added paper the same way.
 
 ## Machine-readable submission rules
 
@@ -76,7 +75,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     "conditional_statements": {"value": ["ai_use_disclosure"], "source": "https://www.sciencedirect.com/journal/journal-of-urban-economics/publish/guide-for-authors", "note": "only if AI tools were used in manuscript preparation: new section before the references at first submission"},
     "separate_upload_statements": {"value": ["conflict_of_interest"], "source": "https://www.sciencedirect.com/journal/journal-of-urban-economics/publish/guide-for-authors", "note": "the Elsevier declarations tool must always be completed, even with nothing to declare; read via search-engine rendering of the live Guide (page itself HTTP 403)"},
     "data_code_policy": {"value": "mandatory replication folder (data, code, Read Me) in a major repository on acceptance and before publication; exemption for proprietary data only if requested in the cover letter at initial submission", "source": "https://web.archive.org/web/20240122085647/https://www.sciencedirect.com/journal/journal-of-urban-economics/about/policies-and-guidelines", "note": "the replication policy page also surfaced in a search rendering on 2026-12-27"},
-    "apc": {"value": "optional open access: USD 4,500 excluding taxes (home page captured 2026-10-17); search renderings of the open-access and Insights pages show USD 4,830, so confirm the live figure", "source": "https://web.archive.org/web/20261017120640/https://www.sciencedirect.com/journal/journal-of-urban-economics"},
+    "apc": {"value": "optional open access: USD 4,500 excluding taxes (Elsevier price list as of 2 December 2026)", "source": "https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx"},
     "portal": {"value": "Elsevier Editorial Manager (https://www.editorialmanager.com/yjuec/)", "source": "https://www.editorialmanager.com/yjuec/default2.aspx"},
     "reference_style": {"value": "any consistent style at submission; author-year journal style applied at proof stage", "source": "https://web.archive.org/web/20240225142102/https://www.sciencedirect.com/journal/journal-of-urban-economics/publish/guide-for-authors", "note": "2024 archived Guide; this section did not surface in the current rendering"},
     "llm_policy": {"value": "declare AI use in manuscript preparation in a new section before the references at first submission; AI tools cannot be authors", "source": "https://www.sciencedirect.com/journal/journal-of-urban-economics/publish/guide-for-authors", "note": "read via search-engine rendering of the live Guide (page itself HTTP 403)"},

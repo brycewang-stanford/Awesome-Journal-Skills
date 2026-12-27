@@ -39,7 +39,7 @@ JEG 的真实规范调校，而非泛泛而谈。JEG **不是** 综合性经济�
   **每次投稿与修回都必须提供可编辑源文件。**
 - **参考文献** 采用作者-年份正文引用，文献表用 **APA 第 7 版** 格式。
 - **标题页** 必须包含摘要（**150-250 词**）、**4-6 个关键词**、**JEL 分类代码**、
-  ORCID、通讯作者邮箱，以及 **Statements/Declarations（声明）** 部分。
+  ORCID（如有）、通讯作者邮箱，以及 **Statements/Declarations（声明）** 部分。
 - **官方未规定正文字数/篇幅上限。**
 - 需提供 **数据可得性声明（Data Availability Statement）**（遵循 Springer Nature
   研究数据政策）。官方强烈鼓励存入公共数据仓库；投稿指南**未规定** AEA/Econometrica 式的

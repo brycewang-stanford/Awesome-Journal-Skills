@@ -9,8 +9,8 @@ PACMSE 的 **journal-style Major Revision**；直到完成 PACMSE camera-ready �
 官方依据首次核验于 2026-07-09，并于 **2026-11-24 重新核验**：FSE 2027 research-papers call、
 Important Dates 与组委会页面、FSE 2026 call（历史）、FSE HotCRP 站点与 ESEC/FSE 奖项页面，均为
 直接抓取。本包描述 **FSE 2027**（深圳，2027 年 7 月 12-16 日），其唯一 research 截止日已过、评审
-进行中。`dl.acm.org` 仍返回 403，PACMSE 期刊页与 ACM badging 相关事实沿用 7 月核验结果；完整记录
-（含所有 待核实 项）见
+进行中。`dl.acm.org` 仍返回 403，PACMSE 期刊页于 2026-12-28 经 Internet Archive 快照读取；完整记录
+（含 FSE 2027 尚未公布的条目）见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 > 命名冲突提醒：`fse.iacr.org` 是密码学会议 *Fast Software Encryption*，**不是**本 FSE。本包中的
@@ -46,13 +46,13 @@ Important Dates 与组委会页面、FSE 2026 call（历史）、FSE HotCRP 站�
 | Skill | 作用 |
 | --- | --- |
 | [`fse-topic-selection`](skills/fse-topic-selection/SKILL.md) | 在 ESEC/FSE 与同类会议（ICSE、ASE、ISSTA、MSR、ICSME、EMSE/TSE/TOSEM）之间选路，用贡献形态、model-swap 与 re-label 测试及日历判断。 |
-| [`fse-workflow`](skills/fse-workflow/SKILL.md) | 从截止日倒排单周期年度计划，经注册、Major Revision 轮、artifact 评审、PACMSE camera-ready 与报告。 |
+| [`fse-workflow`](skills/fse-workflow/SKILL.md) | 从截止日倒排单周期年度计划，经注册（如当届设有）、Major Revision 轮、artifact 评审、PACMSE camera-ready 与报告。 |
 | [`fse-writing-style`](skills/fse-writing-style/SKILL.md) | 构建实证 SE 骨架：首页给出 SE 贡献、RQ 契约、会论证的 threats、篇幅纪律。 |
 | [`fse-related-work`](skills/fse-related-work/SKILL.md) | 覆盖 SE 文献 lane，写 delta-first 定位，并保持自引匿名。 |
 | [`fse-experiments`](skills/fse-experiments/SKILL.md) | 让证据匹配论断形态：真实 subject、公平 baseline、SE 统计与 effect size、定性严谨、防污染 LLM ablation、mining provenance。 |
 | [`fse-reproducibility`](skills/fse-reproducibility/SKILL.md) | 构建 open-science 证据：诚实的 Data Availability 声明、provenance pinning、匿名可运行 artifact。 |
 | [`fse-supplementary`](skills/fse-supplementary/SKILL.md) | 按决策重要性划分正文与 artifact —— 决定录用的证据不得置于正文之外。 |
-| [`fse-submission`](skills/fse-submission/SKILL.md) | HotCRP 终审：两步注册+投稿、ACM 模板与篇幅、heavy 匿名清扫、open-science 项、desk-reject 分诊。 |
+| [`fse-submission`](skills/fse-submission/SKILL.md) | HotCRP 终审：注册步骤（如当届设有）、ACM 模板与篇幅、heavy 匿名清扫、open-science 项、desk-reject 分诊。 |
 | [`fse-review-process`](skills/fse-review-process/SKILL.md) | 建模流程 —— heavy double-anonymity、通常 3 位审稿人（可 early rejection）、Accept/Major Revision/Reject、期刊式复审 —— 及作者的杠杆点。 |
 | [`fse-author-response`](skills/fse-author-response/SKILL.md) | 撰写两轮：初审 rebuttal 与把每条要求映射到 tracked change 的匿名 Major Revision 回复信。 |
 | [`fse-artifact-evaluation`](skills/fse-artifact-evaluation/SKILL.md) | 在 artifact track 自身截止日，将录用论文的包转化为 ACM 徽章（Available / Functional / Reusable / Reproduced）。 |
@@ -62,7 +62,7 @@ Important Dates 与组委会页面、FSE 2026 call（历史）、FSE HotCRP 站�
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 十个带 URL 与访问日期的来源；已核验 2026/2027 事实；访问方式说明；明确的 待核实 清单。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 十六个带 URL 与访问日期的来源；已核验 2026/2027 事实；访问方式说明；尚未公布条目清单。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 官方入口与网关阻断时的交叉核对来源，以及作者端核查清单。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 五篇经存档核验的 FSE 论文，覆盖五种贡献形态（含 Test-of-Time 与 Distinguished Paper），附自检问题。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 虚构 review-bot 研究的摘要与引言按 FSE 弧线重写，before → after。 |
@@ -114,7 +114,7 @@ FSE-Skills/
    与采集期钉死的 provenance 无法事后补救。
 3. **写作时** —— 用 `fse-writing-style` 对照 worked example 打磨正文，用 `fse-supplementary` 划分
    正文/artifact，用 `fse-related-work` 做 delta-first 定位。
-4. **截止周** —— 先在较早的注册截止日前完成注册，再用 `fse-submission` 对终稿 PDF 与 artifact
+4. **截止周** —— 若当届单设注册截止日（FSE 2026 有，FSE 2027 未列出），先完成注册，再用 `fse-submission` 对终稿 PDF 与 artifact
    逐项过审。
 5. **投稿后** —— 用 `fse-review-process` 校准预期，用 `fse-author-response` 应对 rebuttal 与任何
    Major Revision 轮，随后 `fse-artifact-evaluation` 与 `fse-camera-ready` —— 若结果不利，则用
@@ -133,7 +133,7 @@ FSE-Skills/
   USD750）。评审：**double-anonymous “heavy”**。决定：Accept / **Major Revision** / Reject。模板：
   ACM `acmart` `acmsmall`。出席会议不是发表的必要条件。
 - 历史：FSE 2026 为**第 34 届**，蒙特利尔，**2026 年 7 月 5-9 日**（投稿 2025-09-11）。截至
-  2026-11-24，FSE 2028 尚无官方页面。
+  2026-12-28，FSE 2028 尚无公开页面。
 
 ## 事实纪律
 
@@ -141,9 +141,9 @@ FSE-Skills/
 
 1. **已核验 FSE 2027 事实** —— 带日期/篇幅并追溯到 source map 中的编号来源（如 PACMSE 出版、
    FSE 2027 的 18+4 篇幅、heavy 匿名规则）。
-2. **转述事实** —— 仅经二手渲染读到并如实标注（如 `dl.acm.org` 无法访问期间沿用的 PACMSE 期刊页细节）。
-3. **核验期不可确定项** —— 明确标为 待核实（如 FSE 2027 artifact track 截止日与 research
-   camera-ready 日期）。
+2. **转述事实** —— 仅经二手渲染读到并如实标注（如经 Internet Archive 快照读取的 PACMSE 期刊页细节）。
+3. **尚未公布项** —— 注明核查日期（如 FSE 2027 artifact track 截止日与 research
+   camera-ready 日期；2026-12-28 核查）。
 
 若任何陈述以第 1 类口吻呈现第 2/3 类内容，视为 bug，对照官方页面修正。
 

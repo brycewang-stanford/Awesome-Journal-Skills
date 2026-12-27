@@ -1,13 +1,14 @@
 ---
 name: jaar-theory-and-method
-description: Use when articulating the theory and method of a Journal of the American Academy of Religion (JAAR) article. JAAR prizes method-conscious, reflexive, non-confessional scholarship and explicitly publishes studies of the methodologies by which religion is explored. Sharpens the theoretical/methodological frame; it does not gather sources.
+description: Use when articulating the theory and method of a Journal of the American Academy of Religion (JAAR) article. JAAR explicitly publishes studies of the methodologies by which religion is explored; this skill advises method-conscious, reflexive, non-confessional framing. Sharpens the theoretical/methodological frame; it does not gather sources.
 ---
 
 # Theory & Method (jaar-theory-and-method)
 
 What most distinguishes a JAAR article from a specialist-journal article is **methodological
 self-awareness**. JAAR publishes not only studies of traditions but **studies of the methods** by which
-religion is explored, and it expects scholarship to be **reflexive** and **non-confessional**. This
+religion is explored. Its author pages do not mention reflexivity or a non-confessional stance; this pack advises
+both, as **reflexive** and **non-confessional** work reads best across the whole field. This
 skill makes your theory/method explicit and load-bearing.
 
 ## When to trigger
@@ -68,8 +69,8 @@ problem and do real work. Match your lens to its move and risk.
 
 ## The insider/outsider and non-confessional line
 
-The reflexivity norm at JAAR has a sharp edge that trips theologically trained authors: the journal
-studies religion **about**, not **for**, a tradition. Hold this line:
+Reflexivity has a sharp edge that trips theologically trained authors: write **about**, not **for**, a
+tradition. This is advice, not a stated JAAR rule. Hold this line:
 
 - Represent insiders' claims **fairly** — then mark where your **analytic** claim begins.
 - A believer's truth-claim is **data** for your analysis, not a **premise** of it.
@@ -98,12 +99,12 @@ on what basis?
 - "Confessional" → re-draw the about/for line; bracket believers' truth-claims.
 - "Apples-to-oranges comparison" → defend the *tertium comparationis*.
 
-Hedged calibration: JAAR's openness to theological method is real but conditioned — it publishes
-analytic, non-confessional theology of religion, not advocacy. The editorial boundary shifts and is
+Hedged calibration: JAAR's 2012 guidelines count dogmatic Christian theologians in its audience, so
+theological method is not excluded; no page read sets a rule on confessional work. The boundary is
 best confirmed against recent issues and the journal's current submission guidelines rather than
 assumed from any single statement.
 
 ## Supplementary resources
 
 - [`../../resources/external_tools.md`](../../resources/external_tools.md) — theory/method references in the study of religion
-- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — JAAR publishes studies of methodology; reflexive, non-confessional scope
+- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — JAAR publishes studies of methodology

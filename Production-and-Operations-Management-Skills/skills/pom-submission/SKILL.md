@@ -15,38 +15,49 @@ description: Use when running the pre-submission preflight for a Production and 
 
 ## Route to a Department Editor
 
-POM's defining step: submit to **one named Department** (e.g., Behavioral Operations, Supply Chain Management, Healthcare Operations, Sustainable Operations, Operations Management Data Analytics, or an interface department). The cover letter must articulate the target department so the paper is routed correctly. Confirm the live roster (待核实) before selecting.
+POM's defining step: submit to **one named Department** (e.g., Behavioral Operations, Supply Chain Management, Healthcare Operations, Sustainable Operations, Operations Management Data Analytics, or an interface department). Naming the department and the fit in the cover letter helps routing; it is required only for "Topics Not Covered in Any Other Department", where the letter must say why the paper lies within that department's scope. The [departments page](https://www.poms.org/journal/review_board/) listed 21 departments on 2026-12-27; recheck it before selecting.
 
 ## Format and file checks
 
 - **32-page limit** for the main manuscript (original *and* revised), **including** abstract, tables, figures, appendices, and references; **1.5 spacing, size 11 font, one-inch margins** on all four sides.
-- Move proofs, lengthy derivations, large grids, and extended robustness to the **e-companion** (online-only, no page limit), submitted as a **separate file with the E-Companion designation** in ScholarOne.
+- Move proofs, lengthy derivations, large grids, and extended robustness to the **e-companion** (online-only, no page limit), submitted as a **separate file under the "Supplementary File" designation** in ScholarOne and titled **"E-Companion"** in both the file name and the document heading.
 - **Abstract ≤ 350 words**, no formulas/references/abbreviations; **title ≤ 25 words**; **1–6 keywords**.
 - Author-year citations with an alphabetical reference list.
 
 ## Double-blind anonymization
 
-Review is **double-blind**: remove author names and acknowledgments before submission. Scrub identity from the main file, the e-companion, file names, document metadata, and self-citations ("as we showed in…" → neutral phrasing).
+Review is **double-blind**: remove author names and acknowledgments before submission. Scrub identity from the main file, the e-companion, file names, document metadata, and self-citations ("as we showed in…" → neutral phrasing). POM also highly recommends removing copies of the manuscript, including prior drafts, from public websites.
 
 ## Cover letter: disclosures POM specifically requires
 
-- **Same-data / related-work disclosure:** outline all closely related prior works by the author(s), including papers using the **same data, subsets of the data, or the same project**.
-- **Department fit** statement; contribution to knowledge and practice.
+- **Same-data / related-work disclosure:** outline all closely related prior works by the author(s), including papers using the **same data, subsets of the data, or the same project**, with a clear explanation of what this manuscript adds.
+- **Prior-rejection disclosure:** state whether any earlier version was rejected by any POM Department. When in doubt, disclose; the journal may withdraw a manuscript whose authors did not.
+- **Department fit** statement; contribution to knowledge and practice (useful, but not a listed requirement).
 - Conflict/related-submission information as applicable.
+- **AI use:** the [POMS author instructions](https://www.poms.org/journal/author_instructions) link to a [shared AI policy](https://sites.google.com/view/policy-on-ai). Beyond grammar and copy-editing, disclose the tool, version, and use on the submission page and in the methods section, and justify it. AI may not write substantive content or make images and figures (checked 2026-12-27).
+
+## New rules from 1 January 2027
+
+- No author can be a co-author on more than **3 original submissions in a calendar year**.
+- **All authors need institutional e-mail addresses.** Ask the Editor-in-Chief, with an explanation, for an exception.
+
+Source: [POMS author instructions](https://www.poms.org/journal/author_instructions), read 2026-12-27.
 
 ## The one-shot rule
 
-Confirm the manuscript has **not** been rejected by POM before. A paper rejected in one department may **not** be resubmitted to the same or a different department unless the decision letter explicitly invited resubmission.
+Confirm the manuscript has **not** been rejected by POM before. A paper rejected in one department may **not** be resubmitted to the same or a different department unless the decision letter explicitly invited resubmission; in that case the cover letter must say so and justify the resubmission. A paper rejected in a special issue may not go to a regular issue, or the reverse.
 
 ## Checklist
 
-- [ ] Target Department chosen; cover letter states the route and fit
+- [ ] Target Department chosen (cover letter states the fit; required for "Topics Not Covered in Any Other Department")
 - [ ] Main document ≤ 32 pages; 1.5 spacing, 11-pt, one-inch margins
-- [ ] E-companion separate file, correctly designated
+- [ ] E-companion in a separate file, "Supplementary File" designation, titled "E-Companion"
 - [ ] Abstract ≤ 350 words (no formulas/refs/abbrev); title ≤ 25 words; 1–6 keywords
 - [ ] Double-blind: identity removed from files, names, metadata, self-citations
-- [ ] Same-data/related prior work disclosed in the cover letter
+- [ ] Same-data/related prior work and any prior POM rejection disclosed in the cover letter
 - [ ] Not a barred resubmission of a previously rejected paper
+- [ ] From 2027: no author above 3 original POM submissions this calendar year; every author has an institutional e-mail address
+- [ ] AI use beyond copy-editing disclosed and justified; no AI-made images or figures
 
 
 ## Submission readiness pass for Production and Operations Management

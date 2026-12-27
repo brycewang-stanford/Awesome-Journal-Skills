@@ -52,7 +52,7 @@ JPP&M welcomes normatively motivated questions but punishes advocacy untethered 
 
 ## Anti-patterns
 
-- **The bolted-on paragraph**: a consumer study with policy vocabulary appended in the discussion — JPP&M's signature desk reject
+- **The bolted-on paragraph**: a consumer study with policy vocabulary appended in the discussion — a likely desk reject at JPP&M
 - **Ghost-actor implications**: advice addressed to "policymakers" or "society"
 - **Authority errors**: recommendations outside the named agency's legal instruments
 - **Advocacy leakage**: recommendation strength driven by conviction rather than estimates

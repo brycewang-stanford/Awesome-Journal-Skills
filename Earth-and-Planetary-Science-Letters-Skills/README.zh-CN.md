@@ -31,7 +31,7 @@ EPSL 的约束既不同于专业地学期刊，也不同于泛科学期刊：
 | 约束 | EPSL | 含义 |
 |------|------|------|
 | 体裁 | **Letters**——正文 ≤ 6,500 词、图表合计 ≤ 10、参考文献 ≤ 70 | 一个决定性结果；不鼓励姊妹篇（companion papers） |
-| 看重 | 前沿性、**过程层面**的洞见 | 缺乏可迁移结论的区域个案研究会被桌面拒稿 |
+| 看重 | 前沿性、**过程层面**的洞见 | 缺乏可迁移结论的区域个案研究有桌面拒稿风险 |
 | 范围 | **地球与行星**（含系外行星）的物理/化学/力学过程 | 行星研究在范围内，描述性的地方性工作不在 |
 | 读者 | 地球化学家 + 地球物理学家 + 地球动力学家 + 行星科学家 | 审稿人通常横跨两个子领域 |
 | 严谨性 | 完整不确定度预算、标样/空白/衰变常数、MSWD、分辨率检验 | 未定义的 ± 至少会招致审稿质询 |
@@ -128,7 +128,7 @@ epsl-revision-and-rebuttal
 | `epsl-reporting-and-reproducibility` | 补充材料 + FAIR 存储（EarthChem/PANGAEA/IRIS/MagIC/PDS/Zenodo） |
 | `epsl-writing-style` | 快报式压缩；过程导向标题；跨领域可读性 |
 | `epsl-cover-letter` | 面向学科编辑的推介——进展、数字、可迁移性、干净的推荐审稿人 |
-| `epsl-review-process` | 桌面初筛 + 跨子领域配对审稿；投稿前自我加固 |
+| `epsl-review-process` | 桌面初筛 + 相关子领域审稿；投稿前自我加固 |
 | `epsl-submission` | Editorial Manager 投稿前检查（篇幅、声明、文件） |
 | `epsl-revision-and-rebuttal` | 逐条回应策略；新增内容进补充材料，守住字数上限 |
 

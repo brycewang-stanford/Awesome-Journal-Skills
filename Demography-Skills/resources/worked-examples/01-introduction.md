@@ -90,10 +90,10 @@ zero births.
 > in mortality (avoidable vs. postponed deaths) as readily as in fertility. *(Portability — the
 > population-science payoff that travels beyond the setting, per `demog-theory-building`.)*
 >
-> The paper proceeds as follows. Section 2 places the result in the tempo–quantum literature and
-> describes the data; Section 3 presents the decomposition and the competing-risks adjustment; Section 4
-> reports the cohort and subgroup decomposition and its sensitivity to the selection correction.
-> *(Brief roadmap — no over-signposting.)*
+> The paper proceeds as follows. We first place the result in the tempo–quantum literature and
+> describe the data, then present the decomposition and the competing-risks adjustment, and finally
+> report the cohort and subgroup decomposition and its sensitivity to the selection correction.
+> *(Brief roadmap — no over-signposting, and no section numbers: Demography does not number headings.)*
 
 ---
 

@@ -92,14 +92,14 @@ The 2026 window was eight days (May 28 - June 5). A schedule that survives it:
 
 ## What a rebuttal cannot do
 
-- **No new experiments as argument.** Reporting an existing measurement reviewers
-  missed is fair; describing studies you would run is a promise reviewers are told
-  to discount.
+- **No promised studies as argument.** The 2026 Author Guide lets a rebuttal include
+  novel material if it fits the length, in answer to reviewers' specific questions. A
+  number you already have is fair; a study you would run persuades nobody.
 - **No links, no attachments.** Self-contained plain text; a URL is both a rule
-  violation and an anonymity hazard.
+  violation (unless an AC explicitly asked for one) and an anonymity hazard.
 - **No hostility, no meta-complaints** about reviewer quality — the discussion
   phase that follows is among exactly those people, and your tone is data about
-  what you'd be like as a colleague in a small single-track community.
+  what you'd be like as a colleague in a tightly knit community.
 
 ## Deciding whether to rebut at all
 

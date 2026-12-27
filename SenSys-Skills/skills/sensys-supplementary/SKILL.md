@@ -42,7 +42,7 @@ Supplementary artifact links are the classic anonymity leak. During double-blind
 
 ```text
 [ ] Repo link is an anonymized mirror (no username, no lab/org in the URL).
-[ ] Zenodo/OSF deposit has authors anonymized.
+[ ] Zenodo/Figshare deposit has authors anonymized.
 [ ] No link resolves to a personal, lab, department, or company domain.
 [ ] Trace/data archives carry no author metadata or identifying paths.
 ```

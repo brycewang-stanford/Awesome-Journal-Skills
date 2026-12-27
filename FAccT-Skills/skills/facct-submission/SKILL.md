@@ -84,7 +84,7 @@ personal repository.
 
 ## Archival vs non-archival
 
-Choose deliberately: **archival** (the default) publishes in the ACM DL proceedings; **non-archival**
+Choose deliberately: **archival** publishes in the ACM DL proceedings; **non-archival**
 appears only as an abstract in the proceedings (useful for law, policy, humanities, and social-science
 work headed to a journal; a conference-length version of a paper under journal review is allowed
 **only** as non-archival, but a paper already accepted or published in a journal is not). The choice
@@ -108,7 +108,7 @@ is made at abstract registration and cannot be switched; reviewers are not told 
 
 1. Freeze the body early; endmatter statements can be drafted in parallel.
 2. Register title/abstract/authors/**focus areas** well before the abstract gate.
-3. Write the Generative AI Usage Statement; draft Ethical Considerations and Adverse Impacts.
+3. Write the Generative AI Usage Statement; draft Ethical Considerations (with adverse impacts).
 4. Run the mutual-anonymity checks on the *final* PDF and archive — and confirm positionality/acks
    are **out**.
 5. Fill every OpenReview field — focus areas, conflicts for every coauthor's institution and recent
@@ -122,7 +122,8 @@ is made at abstract registration and cannot be switched; reviewers are not told 
 - The page budget (14 + 1 endmatter page; 15 at Revision) and the exact acmart options.
 - Whether the Revise decision, OpenReview platform, Generative AI Usage requirement (all introduced
   in 2026), the merged revision-plus-rebuttal, and the all-authors reviewer duty (2027) persist,
-  plus the ACM Open APC level for the year (2026 subsidy $250/$350; 2027 not yet announced).
+  plus the ACM Open APC level for the year (2026 subsidy $250/$350; ACM's 2027 rates are quoted
+  elsewhere as $500/$750, not yet on the FAccT pages).
 
 ## Automated preflight (run this first)
 

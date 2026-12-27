@@ -50,7 +50,7 @@ every prioritized concern, either make the change and show it, or decline it wit
 [AC.3] Prioritized concern
        -> Action: DECLINED (with reason) | the requested field study cannot be run in the window
           without re-consenting participants; added a bounded limitation instead (§6) and an
-          Adverse Impacts note
+          Ethical Considerations note
 ```
 
 The rule that turns a Revise into an acceptance: **no unaddressed prioritized concern.** A concern
@@ -64,7 +64,7 @@ that is neither done nor explicitly and reasonably declined is what the re-revie
 | "The proxy for the protected attribute is not valid" | Construct-validity doubt | Validate the proxy, report its error, bound the claim |
 | "You speak for a community you did not study" | Standpoint/rigor objection | Add the community's data or scope the claim; note it in Positionality (at acceptance) |
 | "The legal claim misreads the doctrine" | Cross-lane correctness | Fix the framing, cite the doctrine correctly, or narrow the legal claim |
-| "This could be misused to justify deployment" | Adverse-impact concern | Strengthen the Adverse Impacts statement and the paper's caveats |
+| "This could be misused to justify deployment" | Adverse-impact concern | Strengthen the Ethical Considerations statement and the paper's caveats |
 
 ## Anonymity in the response (easy to slip)
 

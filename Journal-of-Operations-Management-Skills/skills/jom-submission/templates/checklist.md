@@ -1,6 +1,6 @@
 # JOM Pre-Submission Checklist
 
-> A completed checklist must accompany every JOM manuscript — "Submissions will not be considered in the absence of this checklist." Confirm current requirements on the Wiley JOM Author Guidelines and the JOM author-resource pages; items marked 待核实 in `resources/official-source-map.md` need verification.
+> A completed checklist must accompany every JOM manuscript — "Submissions will not be considered in the absence of this checklist." That checklist is JOM's own form on the jom-hub author-guidelines page; the list below is this pack's self-check and does not replace it. Confirm current requirements on the Wiley JOM Author Guidelines and the JOM author-resource pages; items marked 需复核 in `resources/official-source-map.md` need verification.
 
 ## 1. Fit & scope
 - [ ] Operations/supply-chain phenomenon is at the **heart** of the research question, not just the context
@@ -35,11 +35,11 @@
 - [ ] APA-consistent, self-explanatory exhibits
 
 ## 6. Formatting
-- [ ] ~40 pages or fewer (over-long manuscripts are returned for streamlining)
+- [ ] ~40 pages or fewer, including references and for-print appendices (over-long manuscripts are returned for streamlining)
 - [ ] Double-spaced, single-column, 11-point, one-inch margins
 - [ ] Pages numbered; no running headers/footers
 - [ ] APA citation/reference style (consistent format)
-- [ ] Abstract within limit (待核实 — confirm current word limit)
+- [ ] Abstract within limit (需复核 — confirm current word limit)
 
 ## 7. Integrity & similarity
 - [ ] iThenticate/CrossCheck run; no single source >~1% (outside quotations)
@@ -49,7 +49,7 @@
 ## 8. Anonymization (double-anonymous, asymmetric)
 - [ ] Author names, affiliations, acknowledgements removed from manuscript
 - [ ] Self-identifying citations masked; file metadata stripped
-- [ ] Full author identities entered in the Wiley ReX portal fields only
+- [ ] Full author identities only in the separate title-page file and the Wiley ReX portal fields
 
 ## 9. Disclosures & data
 - [ ] AI use disclosed
@@ -57,7 +57,7 @@
 - [ ] Prior use of the data disclosed and cited
 - [ ] Previous reject-and-resubmit (if any) disclosed
 - [ ] Wiley Data Availability Statement included
-- [ ] ORCID linked
+- [ ] Data and code retained for at least 10 years in vendor-neutral formats (csv, txt)
 
 ## 10. Cover letter
 - [ ] 2 Departments (one preferred) named

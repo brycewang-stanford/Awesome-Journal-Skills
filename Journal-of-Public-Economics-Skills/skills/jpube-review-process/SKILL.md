@@ -18,8 +18,8 @@ description: Use when you need to understand or plan around the Journal of Publi
 - **Minimum of two reviewers.** Suitable submissions are typically sent to at least two reviewers; expect substantive, specialist public-finance reports.
 - **Editorial leadership.** The current ScienceDirect masthead lists **Editors Nathaniel Hendren (MIT)** and **Wojciech Kopczuk (Columbia)**, supported by co-editors and advisory editors. A handling editor manages your manuscript and synthesizes the reports into the decision.
 - **Editorial Manager workflow.** Submission and all correspondence run through Elsevier's **Editorial Manager** system; decisions (desk reject / reject / major or minor revision / accept) and revision uploads happen there.
-- **SSRN preprint option.** At submission you may opt to have the manuscript posted publicly on **SSRN** after initial quality checks; this choice has **no effect on the editorial process or outcome**, so it is a free dissemination option, not a strategic lever.
-- **Generative-AI disclosure** is required at submission and is part of the editorial-integrity screen.
+- **SSRN preprint option.** At submission you may opt to have the manuscript posted publicly on **SSRN** once it passes initial desk review; this choice has **no effect on the editorial process or outcome**, so it is a free dissemination option, not a strategic lever.
+- **Generative-AI disclosure** is required at first submission if AI tools were used to prepare the manuscript.
 
 ## Appeals (verified)
 
@@ -37,7 +37,7 @@ description: Use when you need to understand or plan around the Journal of Publi
 - [ ] Expect ≥ 2 reviewers; address the obvious public-finance objections pre-emptively
 - [ ] Editorial Manager account and metadata ready
 - [ ] SSRN preprint decision made deliberately
-- [ ] AI-use disclosure prepared
+- [ ] AI-use disclosure prepared, if AI tools were used
 - [ ] Appeal reserved for a clear error, used at most once
 
 ## Anti-patterns

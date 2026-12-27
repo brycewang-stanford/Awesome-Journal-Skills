@@ -13,12 +13,13 @@ has to stand on its own.
 
 ## Process model
 
-- Submission and review run on **HotCRP** (CAV 2027; the CFP link was not yet posted on
-  2026-11-24 — **verify the live link**) with **partial double-anonymity**: in CAV 2027 only
+- Submission and review run on **HotCRP** (CAV 2027: https://cav2027.hotcrp.com/) with **partial double-anonymity**: in CAV 2027 only
   Regular Papers are anonymized; Tool Papers and Application/Industrial/Case Study Papers are
   single-blind. (CAV 2026 also anonymized Short Application Papers.)
 - **Stage 1:** each paper receives **two** reviews. Papers with sufficient support proceed; the
   rest are **rejected early** (CAV 2027 early rejection notification: 4 Mar 2027).
+- **Reserve reviewers:** each CAV 2027 paper names a senior author as reserve reviewer (exempt if it
+  has none, or one is on the PC); low-effort reserve reviews may get the paper desk-rejected.
 - **Tool Papers in parallel:** the mandatory tool-paper artifact is registered (8 Mar 2027),
   submitted (11 Mar 2027) and smoke-tested during the review; the paper is accepted only if the
   artifact earns at least the Functional badge.

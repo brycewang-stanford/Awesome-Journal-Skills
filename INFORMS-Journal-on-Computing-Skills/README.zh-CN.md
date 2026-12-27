@@ -55,7 +55,7 @@ ijoc-workflow → ijoc-topic-selection → ijoc-theory-development → ijoc-lite
 - [`resources/official-source-map.md`](resources/official-source-map.md) — 官方 URL 与易变信息
 - [`resources/external_tools.md`](resources/external_tools.md) — 数据库、方法与软件工具
 - [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) — 虚构引言改写示例
-- [`resources/exemplars/library.md`](resources/exemplars/library.md) — 真实论文槽位与来源纪律
+- [`resources/exemplars/library.md`](resources/exemplars/library.md) — 五篇经 Crossref 核对的 IJOC 论文与来源纪律
 - [`resources/code/`](resources/code/) — 适用时使用的实证代码脚手架
 
 ## 许可

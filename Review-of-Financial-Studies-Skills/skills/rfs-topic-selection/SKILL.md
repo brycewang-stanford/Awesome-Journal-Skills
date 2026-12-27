@@ -24,7 +24,7 @@ RFS prizes both. Score the idea on both axes before investing in empirics.
 
 **Rigor axis — can it be established cleanly?** The answer must survive `rfs-identification` and `rfs-robustness`. Novelty without a credible research design is a desk-reject risk; rigor on a stale question is a field-journal paper.
 
-**RFS-only consideration — the Registered Reports route.** RFS was the **first journal in finance/economics to offer Registered Reports** (pre-results review; G. Andrew Karolyi's 2014 editorial "Kick-Starting the Review Process," RFS 27(2)). If your question is important but the answer is genuinely uncertain — exactly the case where a "null" result would still be informative — consider the Registered Report path: the design is reviewed and granted **in-principle acceptance before results are known**, removing the incentive to manufacture significance. This is a topic-selection lever JF and JFE do not offer. A question whose value depends on the sign of the result is a weak Registered Report; a question whose value holds regardless of the answer is ideal.
+**RFS-only consideration — the Registered Reports route.** RFS was the **first journal in finance/economics to offer Registered Reports** (pre-results review; G. Andrew Karolyi's 2014 editorial "Kick-Starting the Review Process," RFS 27(2)). If your question is important but the answer is genuinely uncertain — exactly the case where a "null" result would still be informative — the Registered Report path fits: the design is reviewed and granted **in-principle acceptance before results are known**, removing the incentive to manufacture significance. RFS posts no open call now (sfs.org, read 2026-12-27; the sister journal RCFS takes them through its Winter Conference, whose 2027 call closed on 1 December 2026), so check for one before planning around it. A question whose value depends on the sign of the result is a weak Registered Report; a question whose value holds regardless of the answer is ideal.
 
 ## RFS-favored frontiers (durable, verify current calls for papers)
 
@@ -73,7 +73,7 @@ Draft three to five explicit contribution sentences for the introduction:
 【Novelty axis】new-question / new-mechanism / new-data / new-method (which + why)
 【Closest prior work】[Author year @ JF/JFE/RFS] → our delta
 【Rigor sketch】likely identification / asset-pricing strategy
-【Registered Report?】value independent of result sign → consider Stage 1 route
+【Registered Report?】value independent of result sign → consider Stage 1 route (only under an open RFS call)
 【RFS fit verdict】strong / borderline / field-journal
 【Next step】rfs-literature-positioning
 ```

@@ -18,9 +18,9 @@ Historical Association (AHA)**, founded in **1895** and published by **Oxford Un
 ancient to contemporary; Africa, Asia, Oceania, Latin America, the Middle East, Europe, and the
 Americas — and is read by historians of every field.
 
-This repository is opinionated, and it is **humanities, not social science**. There is **no
-data-availability or replication policy**, **no statistical-significance bar**, and **no results
-tables** here. An AHR article is a **historiographical intervention** built on **primary sources**,
+This repository is opinionated, and it is **humanities, not social science**. The AHR author
+pages mention **no data-availability or replication policy**, and there is **no
+statistical-significance bar** and **no results tables** here. An AHR article is a **historiographical intervention** built on **primary sources**,
 read critically, and argued in **clear prose** with **Chicago-style footnotes**. This stack is **not**
 a social-science template renamed for history — it is about **argument, archives, interpretation, and
 the historian's craft**.

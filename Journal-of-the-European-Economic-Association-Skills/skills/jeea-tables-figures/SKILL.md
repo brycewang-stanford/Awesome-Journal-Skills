@@ -1,6 +1,6 @@
 ---
 name: jeea-tables-figures
-description: Use when building or revising tables and figures for a Journal of the European Economic Association (JEEA) manuscript so exhibits read clean for a general-interest audience and respect JEEA house norms. Shapes exhibits; it does not change the underlying estimates.
+description: Use when building or revising tables and figures for a Journal of the European Economic Association (JEEA) manuscript so exhibits read clean for a general-interest audience and fit JEEA's figure and table rules. Shapes exhibits; it does not change the underlying estimates.
 ---
 
 # Tables & Figures (jeea-tables-figures)
@@ -14,7 +14,7 @@ description: Use when building or revising tables and figures for a Journal of t
 
 ## The JEEA exhibits bar
 
-JEEA is **general interest**, so exhibits must be legible to an economist outside the subfield: the **headline result should be readable from one table or one figure** with its note alone. JEEA follows the standard modern-economics presentation discipline — **report standard errors / confidence sets, not significance asterisks or boldface for significance** — and the final accepted version is copyedited to OUP house style, so do not over-format the submission. Lead with the exhibit that carries the claim; everything else supports it.
+JEEA is **general interest**, so exhibits must be legible to an economist outside the subfield: the **headline result should be readable from one table or one figure** with its note alone. This pack advises the modern-economics presentation discipline — **report standard errors / confidence sets, not significance asterisks or boldface for significance** (JEEA's guidelines state no rule on stars) — and JEEA's detailed formatting rules apply to accepted papers, so do not over-format the submission. Lead with the exhibit that carries the claim; everything else supports it.
 
 ## Table craft
 
@@ -28,7 +28,7 @@ JEEA is **general interest**, so exhibits must be legible to an economist outsid
 
 - **Event-study plots** with confidence bands and a visible pre-period (flat leads = the parallel-trends evidence).
 - **Model-fit overlays** (data vs. simulated moments) and **counterfactual curves with uncertainty bands** for structural work.
-- **Vector output** (`.eps`/`.pdf`) preferred for final files; raster at ≥300 dpi; readable axis labels and units; colorblind-safe palettes; no chartjunk.
+- **Vector output** (`.eps`/`.pdf`) preferred for final files; resolution-dependent artwork at 1200 dpi, as JEEA requires for accepted papers; readable axis labels and units; colorblind-safe palettes; no chartjunk.
 - Prefer a figure over a table when the **shape** of the result (dynamics, heterogeneity, distribution) is the point.
 
 ## Execution bridge (StatsPAI / Stata MCP)
@@ -65,11 +65,11 @@ A draft reports the main result in a 9-column regression table with three rows o
 
 ## Anti-patterns
 
-- Significance stars or bolded "significant" coefficients (against JEEA house norms)
+- Significance stars or bolded "significant" coefficients (they hide the magnitude)
 - A table no one can read without hunting through three paragraphs of text
 - Notes missing the clustering level, units, or sample definition
 - Leading with a regression table when an event-study figure tells the story better
-- Over-formatting to mimic the typeset journal style the copyeditor will apply anyway
+- Over-formatting a first submission to mimic the typeset journal style
 - Counterfactual or fit figures with no uncertainty representation
 - A factor-zoo or specification-grid table dumped in the main text with no headline exhibit
 

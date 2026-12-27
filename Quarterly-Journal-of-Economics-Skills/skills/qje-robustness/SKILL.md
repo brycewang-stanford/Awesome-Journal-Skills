@@ -14,7 +14,7 @@ description: Use when building the robustness suite and online appendix for a Qu
 
 ## QJE expectation: an exhaustive, organized appendix
 
-QJE imposes **no hard page limit** and the modern QJE empirical paper carries a **very extensive online appendix** — the Chetty–Hendren neighborhoods papers (QJE 2018) and Chetty–Hendren–Kline–Saez (QJE 2014) are the genre standard, with online appendices dwarfing the printed text. A short robustness section signals an unfinished paper. But volume is not the goal — *anticipation* is. The appendix should answer, in advance, every serious threat a smart referee would raise, organized so the handling Editor can find each answer fast. Note: at submission everything ships in **one PDF** (no separate appendix file at the initial stage), so the appendix must be cleanly sectioned within that document. Lead with the checks that defend the **identifying assumption**, then **measurement**, then **specification**.
+QJE imposes **no hard page limit** and the modern QJE empirical paper carries a **very extensive online appendix** — the Chetty–Hendren neighborhoods papers (QJE 2018) and Chetty–Hendren–Kline–Saez (QJE 2014) are the genre standard, with online appendices dwarfing the printed text. A short robustness section signals an unfinished paper. But volume is not the goal — *anticipation* is. The appendix should answer, in advance, every serious threat a smart referee would raise, organized so the handling Editor can find each answer fast. Note: at submission the complete manuscript is **one PDF**; online-only supplementary material goes in **separate PDFs** with "supplementary data" in the file name, uploaded at the same time and frozen at acceptance. Section the appendix cleanly wherever it sits. Lead with the checks that defend the **identifying assumption**, then **measurement**, then **specification**.
 
 ## Robustness priority ladder (defend in this order)
 
@@ -27,7 +27,7 @@ QJE imposes **no hard page limit** and the modern QJE empirical paper carries a 
 
 ## What goes in the body vs. the appendix
 
-| Goes in the main text                                  | Goes in the online appendix (same PDF at submission)     |
+| Goes in the main text                                  | Goes in the online appendix                              |
 |--------------------------------------------------------|----------------------------------------------------------|
 | The one or two checks that *make or break* the design  | The full battery of alternative specs                    |
 | The headline robustness figure (e.g., event study)     | All variant tables, by category                          |
@@ -59,7 +59,7 @@ the appendix; preserve the scripts for `qje-replication-package`.
 - [ ] Estimate shown to be insensitive to reasonable specification choices
 - [ ] Few-cluster / multiple-hypothesis inference handled
 - [ ] Appendix is organized by threat category, not dumped chronologically
-- [ ] Appendix is cleanly sectioned within the single submission PDF
+- [ ] Appendix is cleanly sectioned, in the manuscript PDF or in a separate supplementary-data PDF
 - [ ] Each appendix result is referenced and one-line-summarized in the main text
 - [ ] Magnitudes benchmarked against prior estimates in the literature
 

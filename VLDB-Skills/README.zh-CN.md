@@ -4,16 +4,17 @@
 (Proceedings of the VLDB Endowment) 的 12 个 agent skills。VLDB 是数据库领域两大
 旗舰会议之一，其结构与几乎所有 CS 会议都不同：**没有年度截稿日**。研究论文按
 **每月滚动截稿**投给某一卷 PVLDB —— 每月 1 日一个 deadline，一年十二次机会 ——
-采用期刊式的 **accept / revise / reject** 三值结果，revise 只有一次机会、最长三个
+采用期刊式的 **accept / revise / reject** 三值结果，revise 只有一次机会、最长 2.5 个
 月修改期，论文先按月出版、数月后才在会议上报告。
 
-官方依据核验日期：**2026-07-08**，并于 **2026-11-24 复核**。已核验 PVLDB Volume 20 submission guidelines、
+官方依据核验日期：**2026-07-08**，并于 **2026-11-24 与 2026-12-28 复核**。已核验 PVLDB Volume 20 submission guidelines、
 VLDB 2027 research-track call、PVLDB Volume 19 guidelines 与 VLDB 2026 research-track
 call、VLDB 2026/2027 会议网站、pVLDB reproducibility 页面，以及用于 exemplar 验证的
 VLDB Endowment 获奖记录。精确 URL、带日期的事实与 待核实 清单见
 [`resources/official-source-map.md`](resources/official-source-map.md)。注意其中记录的
 访问方式说明：7 月构建时 `vldb.org` 拒绝自动化抓取，只能读搜索引擎渲染；11 月复核
-直接抓取了现行 `vldb.org` 页面，包括 VLDB 2028 网站（其征稿页面仍在建设中）。
+直接抓取了现行 `vldb.org` 页面，包括 VLDB 2028 网站（其征稿页面当时仍在建设中）；
+2026-12-28 可直接读取 PVLDB 页面，会议网站则拒绝访问。
 
 ## PVLDB 模型一段话讲清
 
@@ -134,10 +135,10 @@ VLDB-Skills/
 
 ## 事实纪律
 
-本包中每个日期、页数、上限与政策，要么绑定到 2026-07-08 核验或 2026-11-24 复核过的
-具名 URL，要么明确标注 待核实。刻意不猜的条目 —— Volume 21 / VLDB 2028 规则（页面
-仍在建设中）、Vol 20 camera-ready 流程、tutorial 页数、注册费、生成式 AI 政策 —— 都列在
-source map 的待核实一节。单盲原文、被拒后 12 个月禁投期、Vol 20 会议 cutoff、demo
+本包中每个日期、页数、上限与政策，要么绑定到 2026-07-08 核验、2026-11-24 或 2026-12-28
+复核过的具名 URL，要么明确标注 待核实。目前仍待核实的有两项：VLDB 2027 的 tutorial 页数与
+注册费。Volume 21 / VLDB 2028 规则尚未公布；Vol 20 camera-ready 说明由 proceedings chairs 在
+录用后发送；PVLDB 出版政策要求作者说明 AI 工具的使用。单盲原文、被拒后 12 个月禁投期、Vol 20 会议 cutoff、demo
 4 页上限与 EiC 名单已在官方页面确认。
 
 ## 维护说明

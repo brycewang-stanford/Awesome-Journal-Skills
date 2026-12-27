@@ -14,7 +14,7 @@ description: Use when running the final pre-submission preflight for a Strategic
 
 ## Before anything: verify the live guidelines
 
-SMJ is published by **Wiley on behalf of the Strategic Management Society (SMS)**. New submissions go to SMJ's **Wiley Research Exchange** site (**wiley.atyponrex.com/journal/SMJ**); **ScholarOne Manuscript Central (mc.manuscriptcentral.com/smj)** is the legacy system for older papers. Per the SMJ Author Guidelines (last updated 23 May 2025; re-read 2026-11-23): "There is no fee for submitting manuscripts to SMJ. The only fee(s) associated with publishing an accepted article are optional" — open access (OnlineOpen, or free via a Wiley transformative agreement) is decided after acceptance. Page limits, fee/open-access options, and required statements are periodically updated. **Verify the current Author Guidelines on the official SMJ page** before submitting — do not rely on remembered numbers. Use this skill for the durable process; confirm volatile specifics yourself.
+SMJ is published by **Wiley on behalf of the Strategic Management Society (SMS)**. New submissions go to SMJ's **Wiley Research Exchange** site (**wiley.atyponrex.com/journal/SMJ**); **ScholarOne Manuscript Central (mc.manuscriptcentral.com/smj)** is the legacy system for older papers. Per the SMJ Author Guidelines (last updated 23 May 2025; re-read 2026-11-23): "There is no fee for submitting manuscripts to SMJ. The only fee(s) associated with publishing an accepted article are optional" — open access (OnlineOpen, or free via a Wiley transformative agreement) is decided after acceptance. The OnlineOpen charge is **USD 4,680 / GBP 3,120 / EUR 3,870** before tax (Wiley funded-access page, search rendering, 2026-12-28). Page limits, fee/open-access options, and required statements are periodically updated. **Verify the current Author Guidelines on the official SMJ page** before submitting — do not rely on remembered numbers. Use this skill for the durable process; confirm volatile specifics yourself.
 
 ## Manuscript readiness
 
@@ -24,7 +24,8 @@ SMJ is published by **Wiley on behalf of the Strategic Management Society (SMS)*
 - [ ] **Two abstracts**: a *research summary* (≤125 words, stands alone, no citations) **and** a *managerial summary* (≤125 words, plain practitioner language). This dual-abstract requirement is distinctive to SMJ — AMJ/ASQ require only one abstract
 - [ ] **Five (5) keywords** selected; length within the guidelines ("We strongly suggest that you limit the paper size to 40 pages, which includes figures and tables"; commentaries 20 pages; short research articles no more than 20 pages including title page, abstract, text, figures, tables, and references)
 - [ ] Format: 12-point readable font (preferably Times New Roman), double-spaced body, single-spaced references, 1-inch margins, Letter page, **page numbers on**, left-justified text, American English
-- [ ] Tables/figures self-contained; secondary material in an online supplement
+- [ ] Tables/figures self-contained, placed after the references with "INSERT TABLE 1 HERE" lines in the text; secondary material in an online appendix
+- [ ] No asterisks or significance cutoffs anywhere: standard errors and/or exact p-values, with effect sizes interpreted (SMJ does not accept papers that refer to cutoffs)
 - [ ] References in **APA 7th edition** author-date style (e.g., "(Collins, 2005a, 2005b)"); every in-text cite appears in the list and vice versa
 
 ## Anonymization (double-blind)
@@ -40,11 +41,11 @@ SMJ uses double-blind review. Before upload:
 
 ## Files & metadata in Research Exchange
 
-- [ ] Anonymized main manuscript (with embedded or separate exhibits per guidelines)
+- [ ] Anonymized main manuscript (tables and figures at the end, not embedded in the text; no tracked changes or comments showing)
 - [ ] Title page as a **separate file**: title, all authors' names, titles, emails, affiliations with addresses, a running head of up to 60 characters, acknowledgments
 - [ ] Word (.doc/.docx) or LaTeX (.tex, with PDF as a supplemental file)
 - [ ] Cover letter (see below)
-- [ ] Online appendix / supplementary materials, if any
+- [ ] Online appendix, if any, as a separate file
 - [ ] Tell the Editor at submission if access to the data or code is restricted (SMJ may ask authors to give editors/reviewers access to data and programs during review); acknowledge any generative-AI use in the paper
 - [ ] Requested Associate Editors or reviewers (no conflicts), named in the cover letter
 - [ ] Correct article type selected (Research Article, Commentary, Prospective, or Special Issue Article)
@@ -52,7 +53,7 @@ SMJ uses double-blind review. Before upload:
 ## Cover letter
 
 - **Required:** answer SMJ's three questions — (1) Has another manuscript from this same database been accepted or published in SMJ or elsewhere? (Yes/No) (2) Has another manuscript from this database been submitted to SMJ, or is one under review here or elsewhere? (Yes/No) (3) Does this manuscript cite all relevant published work of all authors? (Yes/No/N/A). A "yes" to 1-2 or "no" to 3 needs an explanation plus full citations of the related papers.
-- If the paper is a close variant of one SMJ rejected before, say so and explain the differences.
+- A revision or close variant of a paper SMJ rejected may **not** be submitted. If you believe a new paper differs enough from a rejected one, disclose the earlier manuscript and explain the differences.
 - Brief: state the title, the strategy contribution in 2–3 sentences, and why **SMJ** (not the SMS siblings SEJ or GSJ) is the right outlet.
 - Confirm the work is original, not under review elsewhere, and that all authors approve.
 - Note any special-issue call you are responding to.

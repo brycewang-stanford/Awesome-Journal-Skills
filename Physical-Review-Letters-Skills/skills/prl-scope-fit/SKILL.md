@@ -1,6 +1,6 @@
 ---
 name: prl-scope-fit
-description: Use when deciding whether a physics result clears Physical Review Letters' importance-and-broad-interest gate, or whether it belongs in Physical Review A–E / PR Research. Diagnoses venue fit; does not write or frame the result.
+description: Use when deciding whether a physics result meets at least one of Physical Review Letters' four acceptance criteria, or whether it belongs in Physical Review A–E / PR Research. Diagnoses venue fit; does not write or frame the result.
 ---
 
 # PRL Scope Fit (prl-scope-fit)
@@ -13,12 +13,19 @@ description: Use when deciding whether a physics result clears Physical Review L
 - An editor has previously bounced similar work on importance/breadth grounds
 - Before investing in figures and prose, you want a go / no-go on venue
 
-## The two-part gate (both must pass)
+## The gate: at least one of four criteria
 
-PRL publishes Letters across **all** of physics — condensed matter, AMO, particle/nuclear, gravitation/astro, statistical/soft, quantum information, and more. The gate is two tests, AND-ed:
+PRL publishes Letters across **all** of physics — condensed matter, AMO, particle/nuclear, gravitation/astro, statistical/soft, quantum information, and more. PRL asks a submission to meet **one or more** of these criteria (https://journals.aps.org/prl/about, read 2026-12-28):
+
+- open a new research area, or a new avenue within an established area;
+- solve, or make essential steps towards solving, a critical problem;
+- introduce techniques or methods with highly significant impact;
+- be of unusual intrinsic interest to PRL's broad audience.
+
+The author page adds that the work should combine impact, innovation, and interest. Broad interest is therefore one criterion of four, not a second mandatory test. Use two working questions to build the case:
 
 1. **Importance** — Does the result substantially advance its field? A genuinely new effect, a decisive measurement, a qualitative resolution of an open problem, a method that unlocks previously inaccessible regimes.
-2. **Broad interest** — Would physicists *outside* the immediate subfield want to know this? A result is broad if it changes how a neighboring community thinks, transfers a technique, or settles a question of general physical principle.
+2. **Broad interest** (can carry the case alone if unusual; otherwise it strengthens it) — Would physicists *outside* the immediate subfield want to know this? A result is broad if it changes how a neighboring community thinks, transfers a technique, or settles a question of general physical principle.
 
 A correct, careful, but incremental result can **pass rigor and still fail the gate**. That is the most common PRL rejection mode and it is not a quality judgment — it is a venue judgment.
 
@@ -43,6 +50,7 @@ A correct, careful, but incremental result can **pass rigor and still fail the g
 
 ## Checklist
 
+- [ ] The PRL criterion (or criteria) met is named
 - [ ] The single most important claim is stated in one sentence
 - [ ] Importance is articulated (new effect / decisive measurement / unlocked regime), not just "novel"
 - [ ] Broad interest is named for a concrete out-of-subfield audience
@@ -61,6 +69,7 @@ A correct, careful, but incremental result can **pass rigor and still fail the g
 
 ```
 【Central claim】one sentence
+【PRL criterion met】new area / critical problem / high-impact method / unusual interest
 【Importance】new effect / decisive measurement / unlocked regime / resolves open question
 【Broad interest】named out-of-subfield audience + why they care
 【Prior belief changed】...

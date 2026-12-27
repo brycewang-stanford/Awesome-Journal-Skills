@@ -15,7 +15,7 @@ description: Use when the empirical causal-identification argument is the bottle
 
 ## The EER identification bar
 
-EER publishes broadly across empirical economics, so identification is judged on **credibility legible to a general reader**: the **mapping from variation in the data to the causal object** must be explicit, the key assumption stated, and the most obvious threat pre-empted. Because review is **single-anonymized**, the referee is often a methods expert in your exact design — modern, design-appropriate estimators and honest inference are expected. Report **standard errors and confidence intervals** (EER house style; do not lean on significance stars — see `eer-tables-figures`). Match the size of the causal claim to what the design supports.
+EER publishes broadly across empirical economics, so identification is judged on **credibility legible to a general reader**: the **mapping from variation in the data to the causal object** must be explicit, the key assumption stated, and the most obvious threat pre-empted. Because review is **single-anonymized**, the referee is often a methods expert in your exact design — modern, design-appropriate estimators and honest inference are expected. Report **standard errors and confidence intervals** (discipline norm, not a written EER rule; do not lean on significance stars — see `eer-tables-figures`). Match the size of the causal claim to what the design supports.
 
 ## Branch paths
 
@@ -45,7 +45,7 @@ EER publishes broadly across empirical economics, so identification is judged on
 ## Execution bridge (StatsPAI / Stata MCP)
 
 Estimate and audit the design, don't only describe it. Full map:
-[`execution-with-mcp`](../../resources/shared/empirical-methods/execution-with-mcp.md). EER is a general economics field journal; the DiD/IV/RDD chain serves its applied lane.
+[`execution-with-mcp`](../../resources/shared/empirical-methods/execution-with-mcp.md). EER is a general-interest economics journal; the DiD/IV/RDD chain serves its applied lane.
 
 - `detect_design` → `recommend` → fit with `as_handle=true` → `audit_result`.
 - **Observational causal claims:** staggered DiD (`callaway_santanna` / `sun_abraham` +
@@ -72,7 +72,7 @@ run end-to-end (synthetic data, real returns) is in the [JF execution walkthroug
 - An IV with an asserted-but-undefended exclusion restriction
 - RDD with no manipulation test and a single hand-picked bandwidth
 - An experiment with no pre-registration mention and no estimand
-- Reporting significance with asterisks instead of SEs/CIs (against EER house style)
+- Reporting significance with asterisks instead of SEs/CIs
 - Generalizing a LATE or a local RDD effect to a population it does not identify
 
 ## Worked vignette (illustrative)

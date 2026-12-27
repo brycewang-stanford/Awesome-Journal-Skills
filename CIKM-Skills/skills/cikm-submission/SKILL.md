@@ -27,7 +27,8 @@ All tracks: ACM proceedings template (two-column), English, PDF. Applied Researc
 additionally requires practical-application evidence — a system launch, data
 release, or equivalent — as part of the claim, not as decoration. The 2026 call
 desk-rejects a paper with no metrics on post-launch performance and usage, and names
-testing only on synthetic data as an example.
+testing only on synthetic data as an example. Demonstration papers must include the URL of a
+3-minute demo video.
 
 ## The EasyChair form is part of the submission
 
@@ -39,7 +40,7 @@ testing only on synthetic data as an example.
   CIKM 2026 states plainly that failure to nominate leads to desk rejection — treat
   the nomination as a required field, assign the most senior eligible author, and
   record who was named.
-- **arXiv declaration.** If a non-anonymized version is online, or will go online
+- **arXiv declaration (Full and Short tracks).** If a non-anonymized version is online, or will go online
   before notification, that must be declared on the form. Not disclosing an existing
   public version is itself a desk-reject trigger — the risk is the silence, not the
   preprint. CIKM 2026 also required the preprint's **title and abstract to be

@@ -80,8 +80,8 @@ R2.3 [quoted requirement]
 - If two reviewers conflict, satisfy both where possible; otherwise state the
   conflict explicitly and justify the path chosen.
 - Nothing stops you asking the assigned meta-level contact (where the volume
-  provides one) about genuinely uninterpretable requirements early — 待核实
-  the current escalation channel on the live guidelines.
+  provides one) about genuinely uninterpretable requirements early. The Volume 20
+  guidelines (read 2026-12-28) name no separate escalation channel.
 
 ## Output format
 

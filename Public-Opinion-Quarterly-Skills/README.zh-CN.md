@@ -36,13 +36,13 @@ POQ 的约束不同于通用社科刊或纯方法刊：
 | 回应率 | 按 **AAPOR 标准定义**（RR1–RR6）计算并展示算法 | 单给一个百分比不够 |
 | 出版方 / 隶属 | **牛津大学出版社** / **AAPOR** | 通过 **ScholarOne Manuscripts** 投稿 |
 | 评审模式 | **双盲**，通常 2–3 名审稿人 | 稿件须匿名；副主编评审中可索取代码/数据 |
-| 篇幅 | **论文 ≤ 6,500**；**研究札记 < 3,000**；**Polls in Context ≤ 2,500** 词 | 上限计正文+注释；图表/附录不计入 |
+| 篇幅 | **论文 ≤ 6,500**；**研究札记 < 3,000**；**Polls in Context ≤ 2,500** 词 | 上限计正文+注释；图表/参考文献/附录不计入 |
 | 透明度 | **可复现材料包存入 POQ 的 Harvard Dataverse**，排版前归档 | 边做边建；须复现每一张表与图 |
 | 数据声明 | **录用后**篇末须含 **数据可得性声明（DAS）** | 规划 DAS 及任何禁运/受限数据路径 |
 | 首次投稿 | 任何常规引用格式均可；PDF 或 Word；所有表格须报告**精确 p 值**；每幅图的图注下须附**替代文本（alt text）** | 只标星号不够；上传前写好 alt text |
 
 易变的具体信息（编辑与任期、确切篇幅上限、栏目名称、费用/APC、禁运期、政策措辞）会变化——未直接核实项在
-[`resources/official-source-map.md`](resources/official-source-map.md) 中标记 **待核实**。
+[`resources/official-source-map.md`](resources/official-source-map.md) 中标记 **需复核**。
 **请以官方页面为准。**
 
 ### 五种投稿类型
@@ -138,7 +138,7 @@ poq-rebuttal
 ### 资源
 
 - [`resources/external_tools.md`](resources/external_tools.md) — 调查数据源（ANES / GSS / CES / Pew / Eurobarometer / ESS）+ 复杂抽样、加权、测量与预测试工具
-- [`resources/official-source-map.md`](resources/official-source-map.md) — 每条事实背后的 OUP / AAPOR 官方 URL，未核实项标 待核实
+- [`resources/official-source-map.md`](resources/official-source-map.md) — 每条事实背后的 OUP / AAPOR 官方 URL，未核实项标 需复核
 
 ---
 
@@ -146,7 +146,7 @@ poq-rebuttal
 
 - 不替你写出可直接投稿的稿件
 - 不模拟任何特定编辑或审稿人的口味
-- 不臆断易变元数据（现任编辑与任期、确切上限、栏目名称、费用/APC、政策措辞）——请以官方页面为准；未核实项标 待核实
+- 不臆断易变元数据（现任编辑与任期、确切上限、栏目名称、费用/APC、政策措辞）——请以官方页面为准；未核实项在来源表中标 需复核
 - 不替你判断你的贡献属于舆论还是调查效度——那是研究者的判断
 
 ---

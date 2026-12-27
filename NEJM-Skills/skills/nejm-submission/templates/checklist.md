@@ -49,16 +49,17 @@
 - [ ] IRB / ethics committee approval stated
 - [ ] Informed consent described (or waiver justified)
 - [ ] Declaration of Helsinki / GCP stated
-- [ ] ICMJE disclosure forms collected for all authors
+- [ ] Conflicts collected from all authors (ICMJE disclosure forms are filed through CONVEY at revision, before acceptance)
 - [ ] Competing-interests statement drafted
 - [ ] ICMJE authorship criteria met by each author; contributors acknowledged
 - [ ] Medical writers disclosed with funding
 - [ ] Role-of-the-funding-source statement; data access/vouching (sponsored trials)
 - [ ] Data-sharing statement, clinical trials (what / when / to whom / how)
+- [ ] AI use disclosed at submission; if used, described in both the cover letter and the manuscript
 
 ## 8. References
 - [ ] Vancouver / ICMJE numbered style, ordered by appearance
-- [ ] First six authors then et al. (confirm cutoff)
+- [ ] All authors if six or fewer; first three then et al. if seven or more
 - [ ] NLM / Index Medicus journal abbreviations
 - [ ] Reference count within cap: ______
 - [ ] All in-text superscript numbers resolve; no gaps/duplicates
@@ -69,14 +70,14 @@
 - [ ] Tables (incl. Table 1) + figures with legends + CONSORT flow diagram
 - [ ] Supplementary appendix: protocol + SAP + supp tables/figures
 - [ ] Completed reporting checklist (CONSORT/STROBE/PRISMA)
-- [ ] Cover letter, optional (clinical importance + what's practice-changing)
+- [ ] Cover letter, optional unless AI tools were used (clinical importance + what's practice-changing)
 - [ ] ORCIDs; CRediT / author contributions
-- [ ] Disclosure forms; funding statement; data-sharing statement (clinical trials)
+- [ ] Funding statement; data-sharing statement (clinical trials)
 
 ## 10. Final integrity sweep
 - [ ] No over-claiming beyond the evidence (abstract Conclusions + Discussion)
 - [ ] Registration number, denominators, primary-outcome numbers consistent everywhere
-- [ ] Blinding convention matches the journal (NEJM typically single-blind)
+- [ ] Manuscript not anonymized; title page lists all authors and institutions
 
 **Verdict:** ☐ GO  ☐ NO-GO
 **Top 3 fixes before upload:** 1) ______ 2) ______ 3) ______

@@ -2,7 +2,7 @@
 event_study_plot.py —— 事件研究 / 平行趋势图（matplotlib，发表级）
 
 输入：每个相对时点的系数与标准误（可从 Stata 估计后导出 CSV，或用 pyfixest 估计）。
-风格对齐《经济研究》图形规范（er-tables-figures）：黑白 + 单主色、95% CI、
+通用实证图形风格（cfe-tables-figures），配色以本刊要求为准：黑白 + 单主色、95% CI、
 处理时点垂直虚线、基准期系数为 0、≥300 dpi、图题在图下方（投 Word 时手动置于图下）。
 """
 from __future__ import annotations

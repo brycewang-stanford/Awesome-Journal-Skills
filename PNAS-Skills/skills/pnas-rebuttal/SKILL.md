@@ -13,7 +13,7 @@ description: Use after PNAS reviews arrive to triage the decision, prioritize ex
 
 ## Step 0: read the editor's letter first
 
-The **editor's** framing outranks individual reviewers. For Direct Submissions this is the PNAS-assigned editor; for Contributed Submissions the member who communicated the paper relays the reviews. Either way, identify:
+The **editor's** framing outranks individual reviewers. For Direct Submissions this is the PNAS-assigned editor; for Contributed Submissions the PNAS Editorial Office collects the reports and the reviewers are named. Either way, identify:
 
 - The decision type and whether a new review round is implied.
 - Which concerns the editor **emphasizes** (these are load-bearing — address fully).

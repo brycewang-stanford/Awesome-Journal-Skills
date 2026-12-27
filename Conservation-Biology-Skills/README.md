@@ -42,7 +42,7 @@ Conservation Biology's constraints differ from a general ecology journal or a me
 | Length                | Contributed Papers **7,000**; **abstract ≤ 300**                                  | Word count runs Abstract → Acknowledgments (excludes references, tables) |
 | Exhibits              | About **one table/figure per 1,000 words** (2023 Style Guide)                  | Every exhibit must earn its space; rest goes to SI               |
 | Transparency          | **Data-availability statement**; shareable data/code deposit encouraged        | Build the package as you go; protect sensitive species data      |
-| Sensitive data        | Mask precise locations of threatened / trafficked taxa                        | A map must not aid poaching or disturbance                       |
+| Sensitive data        | Conservation practice (pack advice): mask locations of threatened / trafficked taxa | A map must not aid poaching or disturbance                       |
 
 Use [`resources/official-source-map.md`](resources/official-source-map.md) for the source trail behind
 these claims. The final upload-week check belongs on the live Wiley Instructions for Authors page,

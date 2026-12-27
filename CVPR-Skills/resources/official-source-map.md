@@ -1,16 +1,17 @@
 # Official Source Map - CVPR
 
 Access date: 2026-07-08 (dead links re-checked 2026-11-23). CVPR 2027 home page, Call for
-Papers, Author Guidelines, Dates page, Reviewer Guidelines, OpenReview-profile page and
-Organizers page **re-verified 2026-11-24** against the live `cvpr.thecvf.com` pages (direct
-fetch; the 2026-07-08 HTTP 403 no longer occurs), and the pack was moved to CVPR 2027.
+Papers, Author Guidelines, Dates page, Reviewer Guidelines and Registration page
+**re-verified 2026-12-27** against the live `cvpr.thecvf.com` pages (direct fetch). The
+OpenReview-profile and Organizers pages were last read 2026-11-24, when the pack was moved
+to CVPR 2027.
 
 This map records the official sources behind every CVPR-specific fact in this pack.
 CVPR policy is rewritten by each edition's Program Chairs; before giving submission-ready
 advice, reopen the current-cycle Author Guidelines, Dates page, Call for Papers, Reviewer
 Guidelines, and the OpenReview group for the year you are targeting.
 
-**Edition status, checked 2026-11-24.** The live edition is **CVPR 2027**, **Seattle, WA,
+**Edition status, checked 2026-12-27.** The live edition is **CVPR 2027**, **Seattle, WA,
 June 20-24, 2027** (workshops and tutorials June 20-21, main conference June 22-24). Its Call
 for Papers (posted September 3, 2026), Author Guidelines and Dates page are published, so this
 pack now describes CVPR 2027. Its submission window has closed: paper registration (abstract
@@ -26,20 +27,22 @@ environment's gateway, so the CVPR 2026 pages were read through search-engine re
 the exact URLs and cross-checked against the CVPR OpenReview group, the CVF open-access
 repository index, the `cvpr-org/author-kit` GitHub repository, dblp records, and official
 CVPR press announcements mirrored on PR Newswire. The CVPR 2027 pages below were fetched
-directly on 2026-11-24.
+directly on 2026-11-24 and again on 2026-12-27.
 
-## Primary official sources (CVPR 2027, read 2026-11-24)
+## Primary official sources (CVPR 2027, read 2026-12-27 unless the row says otherwise)
 
 | # | Source URL | What it verifies | Access date |
 |---|---|---|---|
-| A1 | https://cvpr.thecvf.com/Conferences/2027/CallForPapers | CVPR 2027 topics list; dates (paper enrollment Nov 10, 2026 and submission Nov 16, 2026 AoE, both fixed; supplementary Nov 23, 2026; reviews released Jan 25, 2027; rebuttal Jan 25 - Feb 1, 2027; final decisions Feb 25, 2027); OpenReview `thecvf.com/CVPR/2027/Conference`; up-to-date OpenReview profiles for all co-authors (non-institutional profiles moderated for up to two weeks); dual-submission review period Nov 16, 2026 - Feb 22, 2027; mandatory reviewer service for all authors; IEEE submission policies; CVF releases accepted papers two weeks before the conference (patent disclosure date); contemporaneous work = online after Sept 15, 2026. | 2026-11-24 |
-| A2 | https://cvpr.thecvf.com/Conferences/2027/AuthorGuidelines | What is new in 2027: at most **25** submissions per author; new reciprocal-reviewer quota (at most one paper per author with no eligible reciprocal reviewer; eligibility = accepted main-track paper or journal article at listed venues by Nov 10, 2026, checked from the OpenReview profile only); consolidated Desk Rejection Policy (A quotas, B formatting/anonymity/administrative incl. missing LLM Usage Statement, C research integrity incl. dual submission, plagiarism, prompt injection, fabricated content, D highly irresponsible reviewing incl. uploading submissions to external LLMs, E papers that cannot be meaningfully reviewed); papers limited to **8** pages including figures and tables, with extra pages only for cited references and the **mandatory LLM Usage Statement** (after the main text, before the references, not counted, anonymous; missing = desk rejection); template `author-kit-CVPR2027-v1-latex.zip`; double-blind; author list frozen at the abstract deadline, order final at the paper deadline; dual submission = 20 percent or more overlap, publications are peer-reviewed works longer than four pages, arXiv is not a publication; supplementary material optional (videos, proofs, code encouraged), no formatting requirements; IRB statement required for human/animal-subject research; data-use and AI-processing consent at enrollment; conference-approved LLM tools in OpenReview process submissions during review (no opt-out; reviewers may not use external LLMs); one-page rebuttal PDF on the official template, no links, no new contributions, prompt-injection ban applies; media embargo until acceptance; at least one author registers and presents; Main Track and Findings Track with separate proceedings (Findings piloted at CVPR 2026, by AC recommendation and invitation); camera-ready discloses AI-generated content in the Acknowledgements (IEEE policy). | 2026-11-24 |
-| A3 | https://cvpr.thecvf.com/Conferences/2027/Dates | Meeting dates (workshops/tutorials June 20-21, main conference June 22-24, 2027); paper registration Nov 10, submission Nov 16, supplementary Nov 23, 2026; reviews due Jan 8, 2027; reviews released Jan 25, 2027; rebuttal Jan 25 - Feb 1, 2027; reviewer responses and AC-reviewer discussion Jan 25 - Feb 5; final reviewer recommendations Feb 5; AC triplets Feb 11-19; final decisions Feb 25, 2027 (all AoE). | 2026-11-24 |
-| A4 | https://cvpr.thecvf.com/Conferences/2027 | CVPR 2027 home page: Seattle WA, June 20-24, 2027; Call for Papers announced Sep 3, Call for Workshops Oct 2, 2026; IEEE/CVF co-sponsorship. | 2026-11-24 |
-| A5 | https://cvpr.thecvf.com/Conferences/2027/ReviewerGuidelines | Reviewer-side rules for 2027, including the dataset-release-by-camera-ready expectation and AC recommendation of papers to the Findings Track. | 2026-11-24 |
+| A1 | https://cvpr.thecvf.com/Conferences/2027/CallForPapers | CVPR 2027 topics list; dates (paper enrollment Nov 10, 2026 and submission Nov 16, 2026 AoE, both fixed; supplementary Nov 23, 2026; reviews released Jan 25, 2027; rebuttal Jan 25 - Feb 1, 2027; final decisions Feb 25, 2027); OpenReview `thecvf.com/CVPR/2027/Conference`; up-to-date OpenReview profiles for all co-authors (non-institutional profiles moderated for up to two weeks); dual-submission review period Nov 16, 2026 - Feb 22, 2027; mandatory reviewer service for all authors; IEEE submission policies; CVF releases accepted papers two weeks before the conference (patent disclosure date); contemporaneous work = online after Sept 15, 2026. | 2026-12-27 |
+| A2 | https://cvpr.thecvf.com/Conferences/2027/AuthorGuidelines | What is new in 2027: at most **25** submissions per author; new reciprocal-reviewer quota (at most one paper per author with no eligible reciprocal reviewer; eligibility = accepted main-track paper or journal article at listed venues by Nov 10, 2026, checked from the OpenReview profile only); consolidated Desk Rejection Policy (A quotas, B formatting/anonymity/administrative incl. missing LLM Usage Statement, C research integrity incl. dual submission, plagiarism, prompt injection, fabricated content, D highly irresponsible reviewing incl. uploading submissions to external LLMs, E papers that cannot be meaningfully reviewed); papers limited to **8** pages including figures and tables, with extra pages only for cited references and the **mandatory LLM Usage Statement** (after the main text, before the references, not counted, anonymous; missing = desk rejection); template `author-kit-CVPR2027-v1-latex.zip`; double-blind; author list frozen at the abstract deadline, order final at the paper deadline; dual submission = 20 percent or more overlap, publications are peer-reviewed works longer than four pages, arXiv is not a publication; supplementary material optional (videos, proofs, code encouraged), no formatting requirements; IRB statement required for human/animal-subject research; data-use and AI-processing consent at enrollment; conference-approved LLM tools in OpenReview process submissions during review (no opt-out; reviewers may not use external LLMs); one-page rebuttal PDF on the official template, no links, no new contributions, prompt-injection ban applies; media embargo until acceptance; at least one author registers and presents; Main Track and Findings Track with separate proceedings (Findings piloted at CVPR 2026, by AC recommendation and invitation); camera-ready discloses AI-generated content in the Acknowledgements (IEEE policy). | 2026-12-27 |
+| A3 | https://cvpr.thecvf.com/Conferences/2027/Dates | Meeting dates (workshops/tutorials June 20-21, main conference June 22-24, 2027); paper registration Nov 10, submission Nov 16, supplementary Nov 23, 2026; reviews due Jan 10, 2027 (quality-check window Jan 8-18, emergency reviews Jan 8-22); reviews released Jan 25, 2027; rebuttal Jan 25 - Feb 1, 2027; reviewer responses and AC-reviewer discussion Jan 25 - Feb 5; final reviewer recommendations Feb 5; AC triplets Feb 11-19; final decisions Feb 25, 2027 (all AoE); early-registration deadline May 8, 2027, 06:59 UTC. The only camera-ready date listed is for archival workshop papers (Apr 23, 2027). | 2026-12-27 |
+| A4 | https://cvpr.thecvf.com/Conferences/2027 | CVPR 2027 home page: Seattle WA, June 20-24, 2027; Call for Papers announced Sep 3, Call for Workshops Oct 2, Call for Tutorials Dec 2, Call for Art and Reviewer Training Material Dec 18, 2026; IEEE/CVF co-sponsorship. | 2026-12-27 |
+| A5 | https://cvpr.thecvf.com/Conferences/2027/ReviewerGuidelines | Reviewer-side rules for 2027, including the dataset-release-by-camera-ready expectation and AC recommendation of papers to the Findings Track, whose organizers then invite the authors; if they submit, the reviews and meta-reviews are shared with the Findings committee. | 2026-12-27 |
 | A6 | https://cvpr.thecvf.com/Conferences/2027/CompleteYourORProfile | OpenReview profile completion and DBLP import instructions used for conflicts and reciprocal-reviewer eligibility. | 2026-11-24 |
 | A7 | https://cvpr.thecvf.com/Conferences/2027/Organizers | CVPR 2027 General Chairs Deva Ramanan (Carnegie Mellon University) and Arun Ross (Michigan State University); Program Chairs Alexander Berg (UC Irvine), Liangliang Cao (Hong Kong Polytechnic University), Vicky Kalogeiton (École Polytechnique, IP Paris), Nicu Sebe (University of Trento), Humphrey Shi (NVIDIA / Georgia Tech), Angela Yao (NUS); Language Model Chairs from OpenReview. | 2026-11-24 |
 | A8 | https://openreview.net/group?id=thecvf.com/CVPR/2027/Conference | CVPR 2027 OpenReview submission group, as linked from the CFP and Author Guidelines (group page not opened). | 2026-11-24 |
+| A9 | https://cvpr.thecvf.com/Conferences/2027/Pricing2 | CVPR 2027 registration (open): every main-conference or workshop paper must be registered under an AUTHOR registration (a student author rate exists); one registration covers up to three papers; a virtual registration does not cover a paper; an author who cannot travel may attend virtually but still pays an author registration. Author or full passport, early (to May 7, 2027, 11:59 PM PDT) / standard: IEEE/CVF member $750 / $950, non-member $900 / $1,200, student member $525 / $675, student non-member $625 / $810. $65 cancellation fee before May 15, 2027, no refunds after. | 2026-12-27 |
+| A10 | https://cvpr.thecvf.com/Conferences/2026/News/ComputeReport | Compute Report news item (Oct 28, 2026): the 2026 compute forms were mandatory and came from 16,034 submitted papers; names Vladimir Pavlovic as a CVPR 2026 Program Chair. | 2026-12-27 |
 
 ## CVPR 2026 sources (historical edition, met June 3-7, 2026)
 
@@ -60,7 +63,7 @@ directly on 2026-11-24.
 | 13 | https://dblp.org/rec/conf/cvpr/RedmonDGF16.html plus CVF open-access paper pages | Metadata verification (venue, authors, pages) for every exemplar in `exemplars/library.md`. | 2026-07-08 |
 | 14 | https://cvpr.thecvf.com/Conferences/2026 (replaces the Colorado Convention Center event listing, removed after the event; the CVPR 2026 home page reads "Wed June 3 - Sun June 7, 2026 at the Colorado Convention Center", re-read 2026-11-23) and https://cvpr.thecvf.com/Conferences/2026/ExpoSchedule | CVPR 2026 ran June 3–7, 2026 at the Colorado Convention Center, Denver: workshops/tutorials June 3–4, main conference and expo June 5–7. | 2026-07-08 |
 
-## Verified CVPR 2027 facts used in the skills (re-verified 2026-11-24)
+## Verified CVPR 2027 facts used in the skills (re-verified 2026-12-27)
 
 - CVPR 2027 meets in Seattle, June 20-24, 2027 (workshops/tutorials June 20-21, main
   conference June 22-24), under IEEE Computer Society and CVF co-sponsorship (A3, A4).
@@ -102,9 +105,20 @@ directly on 2026-11-24.
 - Accepted papers: Main Track or Findings Track (separate proceedings); CVF releases papers
   two weeks before the conference; at least one author registers and presents; a dataset
   claimed as a contribution must be public by camera-ready (A1, A2, A5).
+- Findings Track: ACs recommend papers, the track's organizers invite the authors, and the
+  reviews and meta-reviews go to the Findings committee if the authors submit (A5). The
+  Author Guidelines say "Detailed guidelines will follow" (A2); no 2027 Findings page was
+  online on 2026-12-27.
+- Registration per paper: each paper needs an AUTHOR registration, one registration covers
+  up to three papers, and a virtual registration does not cover a paper (A9).
+- Supplementary files: the Author Guidelines, read 2026-12-27, state no size cap, no list of
+  permitted file types and no formatting requirements for supplementary PDFs (A2).
+- Camera-ready: on 2026-12-27 the Author Guidelines and Dates page give no main-conference
+  camera-ready deadline, no final page allowance and no copyright-form steps (A2, A3).
 - Reviews and author responses are never made public (A2).
 - The Compute Reporting Form used in 2026 is **not mentioned** in the CVPR 2027 CFP or
-  Author Guidelines (A1, A2); see 待核实.
+  Author Guidelines, read 2026-12-27 (A1, A2). Do not tell authors it is required for 2027.
+  The OpenReview submission form needs an author login and was not checked.
 - CVPR 2027 General Chairs Deva Ramanan and Arun Ross; Program Chairs Alexander Berg,
   Liangliang Cao, Vicky Kalogeiton, Nicu Sebe, Humphrey Shi, Angela Yao (A7).
 
@@ -157,28 +171,24 @@ directly on 2026-11-24.
   141 oral papers (~3.4%, four parallel tracks), 578 highlights (~14.1%), and 74
   best-paper award candidates for 2026. Consistent across several trackers but not
   re-read from a fetchable official statistics page — cross-check before quoting.
-- Dimitris Metaxas (Rutgers) as a CVPR 2026 General Co-Chair and Vladimir Pavlovic
-  (Rutgers) as a Program Co-Chair, per a Rutgers CS news item. The full chair rosters
-  were not directly fetchable; confirm at the official Organizers page.
+- Dimitris Metaxas (Rutgers) as a CVPR 2026 General Co-Chair, per a Rutgers CS news item;
+  check the official Organizers page before quoting. The same item's Vladimir Pavlovic
+  (Rutgers) is confirmed as a CVPR 2026 Program Chair by the conference's own news page (A10).
 - CVPR 2026 described as the 43rd edition of the series (secondary press only).
 
-## Not found / cycle-volatile (待核实, as of 2026-11-24)
+## Not stated yet; recheck each cycle (pages read 2026-12-27)
 
-- **Compute Reporting Form in 2027.** The 2027 CFP and Author Guidelines (A1, A2) do not
-  mention a CRF; whether OpenReview still asks for one could not be checked without an
-  author login. Do not tell authors it is required for 2027.
-- The supplementary-material size cap and permitted file types (the 2027 guidelines say
-  supplementary PDFs have no formatting requirements but state no byte limit) — 待核实.
-- Camera-ready mechanics for 2027: the camera-ready deadline, page allowance, IEEE
-  copyright/PDF-validation forms, and registration-per-paper requirements — 待核实.
-- Findings Track details for 2027 ("Detailed guidelines will follow") — 待核实.
-- Abstract length limit: none stated.
+- Main-conference camera-ready deadline, final page allowance and IEEE copyright or
+  PDF-validation steps: not on the Author Guidelines or Dates page (A2, A3).
+- Detailed Findings Track guidelines: announced as "will follow" (A2).
+- Supplementary size cap and file types: none stated (A2). The OpenReview form may set its
+  own limit; it needs an author login.
+- Abstract length limit: none stated (A1, A2).
 - The edition after CVPR 2027: no page published.
 
-Resolved on 2026-11-24 and removed from this list: whether authors must disclose LLM
-assistance (yes — the mandatory LLM Usage Statement, A2); in-person presentation (at least
-one author must register and present, A2); CVPR 2027 dates, venue, deadlines and policies
-(A1-A4).
+One page conflicts with the 2027 site: the Compute Report news item (A10) gives CVPR 2027 as
+June 19-26. The CVPR 2027 home page and Dates page (A3, A4) say June 20-24, and this pack
+follows them.
 
 ## Machine-readable submission rules
 
@@ -189,7 +199,7 @@ python3 tools/venue_rules.py --check fails if the two disagree.
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "CVPR 2027",
-  "verified": "2026-11-24",
+  "verified": "2026-12-27",
   "rules": {
     "main_text_pages_max": {"value": 8, "source": "https://cvpr.thecvf.com/Conferences/2027/AuthorGuidelines", "note": "CVPR 2027: eight pages including figures and tables; extra pages only for cited references and the mandatory LLM Usage Statement"},
     "page_limit_includes_references": {"value": false, "source": "https://cvpr.thecvf.com/Conferences/2027/AuthorGuidelines"},
@@ -199,11 +209,11 @@ python3 tools/venue_rules.py --check fails if the two disagree.
     "conditional_statements": {"value": ["ethics_approval", "informed_consent"], "source": "https://cvpr.thecvf.com/Conferences/2027/AuthorGuidelines", "note": "research on human or animal subjects must name the IRB or equivalent (or explain why none) and report consent; may go in the paper or the anonymized supplement"},
     "template": {"value": "CVPR 2027 Submission Template (author-kit-CVPR2027-v1-latex.zip), incl. one-page rebuttal template", "source": "https://cvpr.thecvf.com/Conferences/2027/AuthorGuidelines"},
     "portal": {"value": "OpenReview (thecvf.com/CVPR/2027/Conference)", "source": "https://cvpr.thecvf.com/Conferences/2027/CallForPapers"},
-    "supplement_policy": {"value": "optional, due one week after the paper (Nov 23, 2026); videos, proofs, extra results, code encouraged; anonymized; no external links that expand content; reviewers not obliged to read it", "source": "https://cvpr.thecvf.com/Conferences/2027/AuthorGuidelines"},
+    "supplement_policy": {"value": "optional, due one week after the paper (Nov 23, 2026); videos, proofs, extra results, code encouraged; anonymized; no external links that expand content; reviewers not obliged to read it; no size cap or file-type list stated", "source": "https://cvpr.thecvf.com/Conferences/2027/AuthorGuidelines"},
     "preprint_policy": {"value": "arXiv posting allowed and not a publication; no media discussion of the submission until acceptance; do not advertise it as under submission to CVPR", "source": "https://cvpr.thecvf.com/Conferences/2027/AuthorGuidelines"},
     "llm_policy": {"value": "authors may use LLMs but are fully responsible; mandatory LLM Usage Statement; LLMs cannot be authors; fabricated citations and prompt injection lead to (desk) rejection; submissions processed by conference-approved LLM tools in review, no opt-out", "source": "https://cvpr.thecvf.com/Conferences/2027/AuthorGuidelines"},
     "data_code_policy": {"value": "code in the supplement encouraged, not required; a dataset claimed as a contribution must be public by camera-ready", "source": "https://cvpr.thecvf.com/Conferences/2027/AuthorGuidelines"},
-    "abstract_words_max": {"value": null, "note": "not stated on the official pages as of 2026-11-24"}
+    "abstract_words_max": {"value": null, "note": "not stated on the official pages as of 2026-12-27"}
   }
 }
 ```

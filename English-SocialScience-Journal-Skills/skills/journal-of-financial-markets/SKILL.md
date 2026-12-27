@@ -37,17 +37,20 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - The introduction states the microstructure question, the mechanism, the identification or model, and the headline magnitude early.
 - Distinguish the contribution from the nearest microstructure papers explicitly; "no one has looked at this market" is not a contribution.
-- The abstract limit and any JEL-code rule could not be verified (see the checklist). An online appendix carries robustness, derivations, and secondary results.
+- Uses an abstract of at most 250 words and 1-7 keywords; whether JEL codes are still required could not be verified. An online appendix carries robustness, derivations, and secondary results.
 - Exhibits report economic magnitudes (not only t-stats); the central result should be readable from one table or figure.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Official author guidelines: https://www.sciencedirect.com/journal/journal-of-financial-markets/publish/guide-for-authors (checked 2026-11-24 in the depth pack and again 2026-12-27; the live page refuses automated reads and no recent snapshot exists, so **length, abstract, review-model, and JEL rules are not verified**).
+- Official author guidelines: https://www.sciencedirect.com/journal/journal-of-financial-markets/publish/guide-for-authors (verified 2026-12-27 in the depth pack's source map; the live page refuses automated reads, so it was read through search renderings of an undated copy, later than the January 2024 archive snapshot).
+- Verified essentials, as of that date:
+  - Double-anonymized review, with a separate title page and anonymized manuscript. Abstract of at most 250 words; 1-7 keywords; highlights required (separate file, 3-5 bullets of at most 85 characters). No length limit was found.
+  - Fee USD 275 for new submissions, half refunded on rejection without review. The January 2024 guide said USD 250, so confirm the amount on the payment screen before you budget.
+  - Depositing and linking research data is encouraged, not required. Declare generative-AI use before the references.
 - Verified on the journal home (archive snapshot of 2026-10-17): submit through the "Submit your article" link, https://submit.elsevier.com/JFM; optional open access USD 3,230 before tax; no publication fee on the subscription route.
-- A submission fee applies, but the amount is unconfirmed: search renderings of the guide showed USD 170 in June 2026 and USD 275, half refunded on desk rejection, in November and December 2026 (undated or older-dated copies), while an Elsevier journal list calls the fee nonrefundable. Confirm it on the live page before you budget.
 - For the full workflow install `jfm-skills`.
-- Read on the live guide before formatting: fee, abstract limit, highlights, whether the manuscript must be anonymized, and the disclosure policy.
+- Read on the live guide before formatting: fee, abstract limit, highlights, anonymization, JEL codes, reference style, and the disclosure policy.
 - Re-check the current data/code and online-appendix requirements and any replication expectations.
 - If the live official instructions conflict with this skill, the official instructions win.
 

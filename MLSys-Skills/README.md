@@ -16,8 +16,7 @@ industrial tracks; archive snapshot of 2026-11-27, because the rebuilt mlsys.org
 its pages in the browser), the 2027 organizer and dates pages, and archive snapshots of
 the 2026 calls, artifact-evaluation call, committee page, and registration FAQ. MLSys
 2027 submissions closed on October 30, 2026; no 2028 call exists. Every cycle-specific fact is traced to its source URL
-in [`resources/official-source-map.md`](resources/official-source-map.md), and items
-that could not be verified live are explicitly flagged 待核实 there rather than guessed.
+in [`resources/official-source-map.md`](resources/official-source-map.md), and the one item no official text settles (registration fee amounts) is flagged 待核实 there rather than guessed.
 
 ## What makes MLSys different
 
@@ -138,7 +137,7 @@ methodology depth and add an internal-approval owner (see `mlsys-workflow`).
 | --- | --- |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional abstract/introduction rewritten from product-announcement voice into the MLSys arc: measured bottleneck → insight → named mechanism → ranged payoff → honest tradeoff. |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Five verified MLSys-native exemplars (FlexFlow/SOAP, MLPerf Training, FedProx, transformer-inference scaling, AWQ) plus the misattribution traps (vLLM, PipeDream, FlashAttention are *not* MLSys papers). |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Source URL and access date for every 2026- and 2027-cycle fact, the machine-readable rules block, and the explicit 待核实 list. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Source URL and access date for every 2026- and 2027-cycle fact, the machine-readable rules block, and the list of open and recheck items. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live links: the CFPs, the AE call, dates page, OpenReview group, proceedings archive, registration FAQ. |
 | [`resources/code/README.md`](resources/code/README.md) | Adapter that bends the shared ML-conference reproducibility kit toward system-layer pinning and badge-tier packaging. |
 
@@ -180,8 +179,8 @@ methodology depth and add an internal-approval owner (see `mlsys-workflow`).
 - Reopen mlsys.org, the CFP, the AE call, and the OpenReview group before any
   deadline-sensitive advice; MLSys restructures its calls between cycles, and the
   Industrial Track is only two cycles old.
-- Camera-ready limits, presentation obligations, and the MLSys 2027 artifact call are
-  not on a public page as of 2026-12-27 and are marked 待核实 — do not let an agent
-  state them as fact until re-checked.
+- The camera-ready deadline, any presentation obligation, and the MLSys 2027 artifact call are
+  not on a public page as of 2026-12-27, and registration fee amounts are still 待核实 — do not
+  let an agent state them as fact until re-checked.
 - Treat every 2026 date in this pack as a historical anchor describing the venue's
   shape, and every 2027 rule as valid for MLSys 2027 only.

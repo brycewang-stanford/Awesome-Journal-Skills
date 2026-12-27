@@ -17,7 +17,7 @@ Code Availability Policy**. Concrete, Econometrica-specific specifics that diffe
 AER/AEJ (AEA Data Editor + openICPSR) pipeline:
 
 - The policy applies to papers with **empirical, experimental, and/or simulation** results.
-  A **pure-theory paper with no such results is effectively exempt** — but any requested
+  A **pure-theory paper with no such results is outside it** — but for any other paper, an
   exemption or limitation on data/code availability must be stated **at initial submission**
   (the handling Co-Editor decides; exemptions are not considered later).
 - Reproducibility is verified **before final acceptance** by the **Econometric Society Data
@@ -41,11 +41,11 @@ before finalizing — the specifics evolve.
 | Component | Requirement |
 |-----------|-------------|
 | Code | All scripts that produce every table, figure, and number in the paper *and* Supplemental Material |
-| Master script | One command (`run_all`) regenerates every exhibit end to end |
+| Master script | One command (`run_all`) regenerates every exhibit end to end ("strongly encouraged, and may be required" by the policy) |
 | Random seeds | Every stochastic step seeded and recorded, so Monte Carlo tables reproduce bit-for-bit (simulations are covered by the ES policy) |
 | Environment | Software, version numbers, and pinned dependencies (Docker / `renv` / `conda` / `Project.toml`) |
 | README (PDF) | Hardware, expected runtime, data sources, file-by-file description, exhibit ↔ script map; use the Social Science Data Editors' README template |
-| Data (empirical) | The data, or — when proprietary/restricted — exact provenance and an access path that lets a replicator obtain it |
+| Data (empirical) | The raw data, public data included; or, under an exemption granted for proprietary/restricted data, exact provenance and an access path **plus** temporary access for the ES team or a synthetic dataset |
 | Deposit | The Econometric Society Journals' Community at **Zenodo** (after the Data Editor's checks; reserve a DOI in advance), unless a trusted DOI repository is approved |
 | License / terms | Any data-use restrictions documented; redistribution rights respected |
 
@@ -62,11 +62,13 @@ before finalizing — the specifics evolve.
 
 ## Empirical data provenance
 
-- **Public data:** include it (or a script that downloads a fixed version) plus the citation.
+- **Public data:** include it plus the citation. A link is enough only when the exact extract sits in a
+  trusted FAIR repository with a permanent identifier (DOI); a download script alone is not.
 - **Proprietary / restricted data (e.g., licensed firm-level, confidential admin data):** you
   generally cannot redistribute it. Document the exact source, version, access procedure,
   required licenses/fees, and contact, so a replicator can obtain the *same* data. Provide all
-  code, and where allowed, a synthetic or example dataset that exercises the pipeline.
+  code. With an exemption the policy also asks for temporary access for the ES checks where possible;
+  otherwise a synthetic or simulated dataset that runs the code is required.
 - **Confidentiality:** strip personal identifiers; respect data-provider agreements; state any
   approvals obtained.
 
@@ -74,10 +76,10 @@ before finalizing — the specifics evolve.
 
 ```
 replication/
-  README.md            # provenance, environment, runtime, exhibit↔script map
+  README.pdf           # provenance, environment, runtime, exhibit↔script map
   run_all.{do,R,py,jl} # master script: one command rebuilds everything
   code/                # numbered scripts (setup → simulate/estimate → tables → figures)
-  data/                # public data or a synthetic example; provenance for restricted data
+  data/                # raw data; synthetic data and provenance where an exemption was granted
   output/              # generated tables/figures (regenerable, not hand-edited)
   env/                 # Dockerfile / renv.lock / environment.yml / Project.toml
 ```
@@ -89,9 +91,9 @@ replication/
 - [ ] Every random draw seeded; Monte Carlo tables reproduce bit-for-bit (simulations are in-scope)
 - [ ] Environment pinned (versions + dependencies)
 - [ ] README in **PDF** (Social Science Data Editors' template) documents hardware, runtime, data sources, and exhibit↔script map
-- [ ] Public data included or downloaded by script with a fixed version
-- [ ] Restricted data: provenance + access path documented; synthetic example provided if allowed
-- [ ] Any exemption/limitation requested **at initial submission** (theory paper with no empirical/experimental/simulation results may be exempt)
+- [ ] Public data included, or the exact extract cited by DOI in a trusted FAIR repository
+- [ ] Restricted data: provenance + access path documented; temporary ES access arranged or synthetic dataset included
+- [ ] Any exemption/limitation requested **at initial submission** (not needed for a paper with no empirical/experimental/simulation results)
 - [ ] Deposit plan: Econometric Society Journals' Community at **Zenodo** (DOI reserved); Data Editor checks pass at conditional acceptance
 - [ ] Confidentiality and data-use terms respected; identifiers removed
 - [ ] Verified against the *current* ES Data and Code Availability Policy and Data Editor site
@@ -113,7 +115,7 @@ replication/
 【Master script】present / missing
 【Seeds recorded】yes/no — bit-for-bit reproducible: yes/no
 【Environment pinned】yes/no (tool: ...)
-【Data】public-included / restricted-provenance-documented / theory-exempt / MISSING
+【Data】public-included / restricted-provenance-documented / outside-policy (pure theory) / MISSING
 【Exhibit↔script map】complete / gaps: [...]
 【Deposit】Zenodo (ES Journals' Community) DOI reserved: yes/no
 【Policy check】verified against current ES Data Editor policy: yes/no

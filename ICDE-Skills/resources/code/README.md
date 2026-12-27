@@ -1,7 +1,7 @@
 # ICDE Artifact Code Adapter
 
 ICDE weighs the **availability** of your supplemental material when scoring the paper, so the
-artifact you attach in Microsoft CMT is graded evidence, not an afterthought. This directory does
+artifact you link in Microsoft CMT is graded evidence, not an afterthought. This directory does
 not ship a database benchmark of its own; it forwards you to the collection's shared
 reproducibility scaffold and then tells you how to read that scaffold through data-systems eyes.
 

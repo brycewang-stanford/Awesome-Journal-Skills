@@ -14,7 +14,7 @@ Official basis re-checked on **2026-12-27** by reading the pages directly: the
 STOC 2027 Call for Papers, policy rationale, video instructions and HotCRP portal,
 the STOC 2026 call, and the SIGACT prize pages. (The first check, on 2026-07-08,
 used search renderings; ACM Digital Library and dblp entries date from then.) The
-full trail, including everything still marked 待核实, is in
+full trail, including what STOC has not published yet, is in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## What makes STOC unlike its neighbors
@@ -71,7 +71,7 @@ skills — and the mistakes of authors arriving from ML conferences or journals:
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Official sources with URLs and access dates, the verified 2027- and 2026-cycle fact lists, machine-readable submission rules, the access-method note, and the explicit 待核实 list. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Official sources with URLs and access dates, the verified 2027- and 2026-cycle fact lists, machine-readable submission rules, the access-method note, and the list of items not published yet. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces plus six author-side verification passes keyed to the skills. |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Five dblp/ACM-verified STOC papers across five decades and contribution types, with a STOC-vs-FOCS misattribution guard. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional dynamic-connectivity opening rebuilt from journal style into the STOC arc: result, lineage, barrier, technique, consequences. |
@@ -146,9 +146,8 @@ Three classes of statement are kept distinguishable throughout the pack:
 2. **Community customs** — practices documented only in how the venue behaves
    (chair-mediated clarification questions, subreviewer delegation), labeled as
    customs rather than rules.
-3. **Unverifiable-at-check-time items** — marked 待核实 and phrased as questions
-   (the entire STOC 2028 cycle, STOC-specific confirmation of the 2027 APC amount, the
-   first double-blind year).
+3. **Items not published or not stated** — listed with the check date
+   (the entire STOC 2028 cycle, the APC amount on a STOC page, talk length).
 
 Any statement presenting class 2 or 3 material as class 1 is a bug; fix it
 against the live official pages.

@@ -19,7 +19,7 @@ description: Use when running the final pre-submission preflight for The Journal
 - Refereeing is **single-blind**: the title page carries the title, **all author names**, and an **abstract of no more than 100 words**.
 - **Tiered submission fee by author economy and AFA membership** (high-income: **AFA member $400, non-member $525**; middle-income: **$100 / $150**; low-income: **no fee**). All authors must reside in a low/middle-income country to qualify for the reduced/zero tier.
 - **Refund policy**: a flat **$200** is returned on a desk rejection (high-income; not for resubmissions of previously rejected papers); the **entire fee is refunded if the first decision takes more than 100 days**. Applies to the first submission only.
-- **Editor: Antoinette Schoar (MIT)**, with Co-Editors **Kogan, Lewellen, Philippon, and Sunderam** (Adi Sunderam replaced Urban Jermann on 1 July 2025) and 50+ Associate Editors, plus a **Data Editor (Hong Ru)** — masthead confirmed on afajof.org/editorial-board 2026-11-23; re-verify before submission.
+- **Editor: Antoinette Schoar (MIT)**, with Co-Editors **Kogan, Lewellen, Philippon, and Sunderam** (Adi Sunderam replaced Urban Jermann on 1 July 2025) and 49 Associate Editors, plus a **Data Editor (Hong Ru)** — masthead confirmed on afajof.org/editorial-board-2/ 2026-12-28; re-verify before submission.
 
 ## Cover letter (JF norm — usually skip it)
 
@@ -28,7 +28,7 @@ description: Use when running the final pre-submission preflight for The Journal
 ## Formatting (confirm against current guidelines)
 
 - [ ] Manuscript **no more than 60 pages** — the limit **includes internal appendices, references, figures, and tables** (over-length papers are desk-rejected automatically) — **at least 1.5 line spacing**, **12-point font**, 1-inch side and 1.5-inch top/bottom margins, PDF
-- [ ] Title page with author names and an **abstract of no more than 100 words**; JEL codes and keywords as requested
+- [ ] Title page with author names and an **abstract of no more than 100 words**; JEL codes and keywords are good practice, not a stated JF rule
 - [ ] References in the journal's style; every in-text citation appears in the list and vice versa
 - [ ] Tables/figures numbered with the journal's running scheme; each self-contained
 - [ ] Standard-error/clustering conventions stated in every table note
@@ -43,7 +43,7 @@ description: Use when running the final pre-submission preflight for The Journal
 
 - [ ] **Disclosure statement** — a separate disclosure for **each author by name**, on the page **right after the title page** (same PDF, not a separate file; it does not count toward the 60 pages). Submissions without it are returned immediately; resubmissions need one too
 - [ ] AI use: tools may help draft/edit text or code, but authors stay accountable and AI is never a co-author; a brief description of tool use may be given at submission. New datasets/analyses built with AI must use open-source or clearly time-stamped proprietary models with detailed prompt documentation
-- [ ] **Replication code** ready — the **Data and Code Sharing Policy (in force since Sept 2016; current rev. 1 April 2024)** requires code with the final accepted version, published in Supplementary Information and checked by the Data Editor
+- [ ] **Replication code** ready — the **Data and Code Sharing Policy (in force since Sept 2016; current rev. 1 April 2024)** requires code with the final accepted version, published in Supplementary Information and checked by the Data Editor; give a **disclosure plan** (and any exemption request) at initial submission
 - [ ] Funding/acknowledgments drafted; suggested/opposed reviewers if asked (see `jf-referee-strategy`)
 
 ## Worked vignette — the night-before preflight

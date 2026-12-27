@@ -19,8 +19,9 @@ anticipate what reviewers will ask. The IRGP section has published an unusually 
 ## How the section judges a paper
 
 1. **Section routing.** The paper is handled by the editor of the section you submitted to (ASC, IRGP,
-   or PPID); a mis-fit paper can be re-routed or returned. Choose the section deliberately
-   (`jpsp-topic-selection`).
+   or PPID); a mis-fit paper can be re-routed or returned. **Rejection by one section editor counts as
+   rejection by all**, so do not send the paper to another section afterwards. Choose the section
+   deliberately (`jpsp-topic-selection`).
 2. **Triage.** Papers limited in theoretical scope or methodologically deficient may be **triaged
    (desk-screened)** so authors can move on quickly (IRGP guidance; verify per section).
 3. **Innovation gate.** Reviewers first judge whether the **underlying ideas** are sufficiently

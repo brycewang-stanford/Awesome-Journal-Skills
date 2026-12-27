@@ -48,6 +48,7 @@ and keywords drive reviewer assignment, and only minor edits are expected after 
 - **Rejected elsewhere in the last 12 months?** A revised version of a paper rejected from a
   double-blind conference with archival proceedings must include one anonymised PDF: a 1-page cover
   letter on what changed, the previous reviews and meta-review, and the previous submission.
+  Cover at most one previous conference, the most recent.
 - **Concurrent submission** to another archival venue is barred from 30 April to 16 July 2027.
 
 ## Double-blind sweep

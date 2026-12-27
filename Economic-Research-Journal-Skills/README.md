@@ -37,10 +37,10 @@ It is **not** a generic Chinese-economics writing toolbox. It is an Economic-Res
 | References                | **Author-year (作者，年份)** [official]                     | **Not** numbered `[1][2]` / `[J][M]` style                 |
 | Abstract                  | ~300-char 中文提要 + 5-element English Summary of ~4400 characters [official] | English Summary needs a Chinese mirror for editing (not published; the mirror's length is not set) |
 | Keywords                  | 3–5 + JEL codes [rule of thumb; the journal sets no count and does not ask for JEL] | Not 3–8                                                    |
-| Policy implications       | "Significance" level, not action memos                     | Different from 《管理世界》 actionable-policy style         |
+| Policy implications       | "Significance" level, not action memos; the guidelines still ask for workable advice grounded in China's conditions [official] | Less ministry-level detail than 《管理世界》, but not only principles |
 | Authorship                | ≤5 authors, ≤2 affiliations, one corresponding [official]  | Author info on a separate page; body anonymized            |
 
-> Every fact above is verified and sourced in [`resources/official-source-map.md`](resources/official-source-map.md). Where the journal does not publish a hard limit (word/table/formula counts), the tools treat numbers as "rules of thumb — defer to the current author guidelines," never as hard assertions.
+> The rows marked **[official]** are verified and sourced in [`resources/official-source-map.md`](resources/official-source-map.md); unmarked rows are this pack's reading, not stated rules. Where the journal does not publish a hard limit (word/table/formula counts), the tools treat numbers as "rules of thumb — defer to the current author guidelines," never as hard assertions.
 
 ---
 

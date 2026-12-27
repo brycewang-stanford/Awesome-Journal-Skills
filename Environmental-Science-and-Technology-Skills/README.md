@@ -45,7 +45,7 @@ ES&T's constraints differ from a pure-chemistry journal or a general-science ven
 | Companion             | **ES&T Letters** for urgent, high-impact short results                        | Match urgency to venue                                           |
 
 Volatile specifics (exact word limits and what they count, submission-system name, blinding model,
-current editor, metrics, any APC) change — items not directly confirmed are marked **待核实** in
+current editor, metrics, any APC) change — each is dated in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 **Verify on the official journal page.**
 
@@ -142,7 +142,7 @@ result is **urgent and high-impact** but short, route to `est-workflow` early to
 ### Resources
 
 - [`resources/external_tools.md`](resources/external_tools.md) — environmental data sources (EPA / PubChem / NIST / MassBank / GenBank), instruments and QA/QC, fate-transport models, and R / Python / reproducibility tooling
-- [`resources/official-source-map.md`](resources/official-source-map.md) — official ACS / ES&T URLs behind every fact, with 待核实 markers on unverified items
+- [`resources/official-source-map.md`](resources/official-source-map.md) — official ACS / ES&T URLs behind every fact, with the date each was read
 
 ---
 
@@ -150,7 +150,7 @@ result is **urgent and high-impact** but short, route to `est-workflow` early to
 
 - It does not write a submittable manuscript for you
 - It does not simulate any specific editor's or reviewer's taste
-- It does not assert volatile metadata (exact word limits and counting rules, submission-system name, blinding model, editor, metrics, APC) — verify on the official page; unverified items are marked 待核实
+- It does not assert volatile metadata (exact word limits and counting rules, submission-system name, blinding model, editor, metrics, APC) as permanent — verify on the official page
 - It does not decide whether your work has environmental significance — that is the researcher's call
 
 ---

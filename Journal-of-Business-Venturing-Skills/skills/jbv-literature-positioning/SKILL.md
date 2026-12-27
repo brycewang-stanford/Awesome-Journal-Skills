@@ -26,7 +26,7 @@ At an FT50 entrepreneurship flagship, "no one has studied this" is a weak motiva
 - Cite the foundational and the most recent JBV / entrepreneurship work on your topic; show you are current, not re-deriving settled results.
 - Identify the closest two or three papers and articulate the *delta* — what they assumed or were unable to see that you now show.
 
-## Field-editor routing implication
+## Area-editor routing implication
 
 Because manuscripts route through a domain-specific area-editor structure, your positioning signals which domain should handle the paper. Make the home conversation unmistakable in the first two pages so the paper routes to a sympathetic, expert editor and reviewers.
 
@@ -53,7 +53,7 @@ A study of equity crowdfunding has a draft intro that opens "equity crowdfunding
 - **Name the conversation**: it joins the financing-signals debate — does the *crowd* read founder signals the way professional VCs do, or differently?
 - **Problematize an assumption**: the field assumes funding signals are universally interpreted; the paper challenges that by showing non-professional backers weight *passion cues* over the credentials VCs prize.
 - **Closest-papers delta**: prior VC-signaling work assumed expert evaluators; this manuscript shows the inference shifts when evaluators are a dispersed crowd — the delta is the *evaluator*, not the signal.
-- **Field-editor signal**: positioning in entrepreneurial-finance plus cognition makes the home domain (and routing) unmistakable on page one.
+- **Area-editor signal**: positioning in entrepreneurial-finance plus cognition makes the home domain (and routing) unmistakable on page one.
 
 ## Positioning pass for Journal of Business Venturing
 
@@ -71,6 +71,6 @@ Treat this skill as an executable review pass, not a prose hint. First lock the 
 【Assumption problematized】...
 【Disciplines engaged】econ / psych / sociology ...
 【Closest papers + delta】[A] assumed ...; we show ...
-【Field-editor signal】home domain for routing ...
+【Area-editor signal】home domain for routing ...
 【Next step】jbv-methods or jbv-contribution-framing
 ```

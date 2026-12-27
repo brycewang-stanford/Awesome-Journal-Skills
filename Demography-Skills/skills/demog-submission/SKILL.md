@@ -30,8 +30,9 @@ with self-identifying references. Verify volatile specifics on the official page
 - **Research Notes** must carry "Research Note" in the title and say so in the abstract.
 - **Exhibits:** Articles **<= 8 tables + figures combined** (recommend **<= 75 references**); Notes and
   Commentaries **<= 4** (recommend **<= 15 references**); loosely **APA** reference style; Merriam-Webster spelling.
-- **Online appendix:** up to **15** additional tables/figures and **2,500** words of supplemental text,
-  as a separate PDF.
+- **Online appendix:** up to **15** additional tables/figures and **2,500** words of supplemental text.
+  The official pages differ on the file: Editorial Policy says a separate PDF, Preparing Manuscripts says to
+  insert appendices at the end of the manuscript for review. Follow the ScholarOne prompt or ask the office.
 - **Access model:** **Subscribe to Open (S2O)** — a volume opens only if its threshold is met by March 31
   (2021-2023 and 2026 are open; 2027 undecided); articles whose corresponding author is at a subscribing
   institution are guaranteed open. **Not** an APC journal.
@@ -53,14 +54,15 @@ with self-identifying references. Verify volatile specifics on the official page
 - [ ] Research Note: "Research Note" in the title and identified as such in the abstract
 
 ### Anonymity (double-blind)
-- [ ] No author names, affiliations, or acknowledgments in the manuscript
+- [ ] No author names, affiliations, or acknowledgments that name people or grants in the manuscript (an AI-use
+      disclosure must still appear in the Acknowledgments)
 - [ ] No self-identifying references ("as we showed in…"); self-citations neutralized
 - [ ] Identifying **file metadata stripped** (document properties, comments)
 - [ ] Separate (non-anonymous) title page prepared if required by ScholarOne
 
 ### Format & metadata
 - [ ] Loosely **APA** house style; consistent author-date citations; Merriam-Webster spelling
-- [ ] Figures/tables self-contained and accessible (see `demog-tables-figures`)
+- [ ] Figures/tables self-contained and accessible, with **alt text** for every figure (see `demog-tables-figures`)
 
 ### Compliance & files
 - [ ] Ethics / human-subjects compliance and disclosures complete
@@ -121,10 +123,10 @@ sees it. Map your type to its caps (confirm current numbers against the journal'
   [Author] showed" not "as we showed"), strip document-property metadata, and split off a non-anonymous title page.
 - *"This Note exceeds the Note caps."* -> Either trim to <= 4,000 words and <= 4 exhibits or move it to the
   Research Article track; do not submit an over-length Note hoping for leniency.
-- *"The data availability statement is missing."* -> Stage the statement and FAIR-repository deposit now,
-  even though it is finalized at acceptance (see `demog-data-and-reproducibility`).
-- *"Was this submitted through the right portal?"* -> Use ScholarOne Manuscripts; an old Editorial
-  Manager link routes nowhere since the 2024 migration.
+- *"The data availability statement is missing."* (raised after acceptance, when it is collected) -> Stage the
+  statement and FAIR-repository deposit now (see `demog-data-and-reproducibility`).
+- *"Was this submitted through the right portal?"* -> Use ScholarOne Manuscripts; new submissions
+  have not gone through Editorial Manager since May 31, 2024.
 
 ## Output format
 

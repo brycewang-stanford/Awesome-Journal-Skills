@@ -24,9 +24,9 @@ What was known **before** you did this study, and **how you found it**. This mus
 
 - The databases searched (e.g., MEDLINE/PubMed, Embase, the Cochrane Library, regional databases such as LILACS/Global Index Medicus for global-health work).
 - The **exact search terms / strategy** used.
-- The **date range** (and the date the search was last run).
-- Any **language restrictions** and inclusion criteria.
-- A brief synthesis of what that evidence showed and what remained uncertain — including the **quality/limitations** of prior evidence (a GRADE-style judgement is welcome).
+- The **exact start and end dates** of the search.
+- The inclusion and exclusion criteria. The search **should not be limited to English-language publications**.
+- A brief synthesis of what that evidence showed and what remained uncertain — including the **quality (risk of bias)** of prior evidence and, if appropriate, the pooled estimate from a meta-analysis of it.
 
 ### 2. Added value of this study
 
@@ -44,7 +44,7 @@ Research in context
 Evidence before this study
 We searched [databases] for [study types] published between [start date] and
 [end date / "the search was last updated on <date>"] using the terms
-"[term 1]" AND "[term 2]" [AND "[term 3]"], with [language restrictions / none].
+"[term 1]" AND "[term 2]" [AND "[term 3]"], with [no language restrictions / the restriction and why].
 [Inclusion criteria.] [What the existing evidence showed and its key
 uncertainties/limitations, ideally with a quality judgement.]
 
@@ -65,6 +65,7 @@ language and any equity/global-health implications.]
 - [ ] The search supports the introduction and the abstract's Background (consistent claims).
 - [ ] "Added value" is specific and non-promotional.
 - [ ] "Implications" speaks to practice, policy, **and** research — not just "more research is needed."
+- [ ] No references in the panel; cite the key studies in the main text.
 - [ ] Total panel is concise (typically a few hundred words; confirm the current word guidance).
 
 ## Output format

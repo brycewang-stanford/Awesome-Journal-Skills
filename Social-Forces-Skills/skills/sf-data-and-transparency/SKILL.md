@@ -25,7 +25,7 @@ is honest and complete.
    accession number, or the access process for restricted data.
 2. **Deposit where ethically feasible.** Authors are encouraged to deposit data (and ideally analysis
    code) in a **public repository** with persistent identifiers — e.g., openICPSR, Harvard Dataverse,
-   OSF, Zenodo. This is encouraged, not a journal-run verification step.
+   Zenodo. This is encouraged, not a journal-run verification step.
 3. **Documentation that supports reproducibility.** A master script + README + pinned versions + seeds,
    so the reported tables and figures can in principle be regenerated.
 
@@ -67,7 +67,7 @@ statement has to match the data type honestly. A routing table:
 | Data situation | Statement should say | Repository / mechanism |
 |----------------|----------------------|------------------------|
 | Public survey (GSS/PSID style) | Where to download + wave | Cite source; deposit construction code |
-| Author-collected, shareable | Deposited with persistent ID | openICPSR, Dataverse, OSF, Zenodo |
+| Author-collected, shareable | Deposited with persistent ID | openICPSR, Dataverse, Zenodo |
 | Restricted administrative | Why restricted + enclave path | Provider process; synthetic substitute |
 | Qualitative / interviews | What is documented + consent limits | Evidence tables; access controls |
 
@@ -79,7 +79,7 @@ feasible — not an editor-run pre-publication replication. Confirm wording agai
 A panel study of educational stratification links restricted administrative records to a public survey.
 The honest statement names the public survey and wave (downloadable), notes the linked records are
 reachable only through the provider's secure enclave with the application contact, and points to a
-synthetic analytic file plus master script on OSF so a reader can run the pipeline end to end — public
+synthetic analytic file plus master script on Zenodo so a reader can run the pipeline end to end — public
 where possible, a documented access path where not, a runnable substitute throughout.
 
 Referee fixes: "'available on request' is not enough" → name a repository or access process;

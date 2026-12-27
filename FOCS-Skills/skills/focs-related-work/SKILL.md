@@ -94,7 +94,8 @@ treat the bibliography's *form* as reviewed prose:
   references, and ten pages.
 - Order citations within a bracket chronologically so lineage sentences read
   as history: "[12, 31, 7]" forces the reviewer to reconstruct the timeline
-  you should have presented.
+  you should have presented. The 2026 CFP prefers alphanumeric labels with the
+  year (BibTeX `alpha` or `alphaurl`), which show it directly.
 - A reference list that omits the obvious experts is also a signal — the
   committee infers whom you expect as reviewers, and gaps look strategic
   even when they are accidental.

@@ -116,7 +116,7 @@ shorter retry loop.
   classic areas).
 - The per-author submission limit: "may be restricted", details promised by February 1,
   2027 (25 in 2025).
-- The ICCV 2027 Author Guidelines, not yet available on 2026-12-27.
+- The ICCV 2027 Author Guidelines, not yet available on 2026-12-28.
 - Sibling deadlines for the routing decision (next CVPR and ECCV CFPs).
 
 ## Output format
@@ -124,7 +124,7 @@ shorter retry loop.
 ```text
 [Route] ICCV <year> / CVPR / ECCV / WACV / journal / workshop / wait
 [Claim in one line] <the visual capability being claimed>
-[Calendar logic] evidence matures <date> vs deadline <date or 待核实>
+[Calendar logic] evidence matures <date> vs deadline <date or "not published">
 [Fit tally] seeing-claim / baselines / half-life / falsifiable / duty-tax → n/5
 [Option cost] <what waiting for the next cycle costs, one line>
 [Blocking gap] <the single item that decides the route>

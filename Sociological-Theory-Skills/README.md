@@ -11,7 +11,7 @@
 
 English | [简体中文](README.zh-CN.md)
 
-Agent skill stack for manuscripts targeted at **Sociological Theory (ST)** — the **American Sociological Association's (ASA) dedicated theory journal**, published by SAGE. ST publishes conceptual work that **advances sociological theory**: new substantive theories, history of theory, metatheory, formal theory construction, and synthetic contributions. It contains **no hypothesis tests, no estimation, and no results sections** — data, when present at all, is **illustrative**, never a test.
+Agent skill stack for manuscripts targeted at **Sociological Theory (ST)** — the **American Sociological Association's (ASA) dedicated theory journal**, published by SAGE. ST publishes conceptual work that **advances sociological theory**: new substantive theories, history of theory, metatheory, formal theory construction, and synthetic contributions. Its editors desk-reject papers that are "primarily empirical in aims and goals" (2025 annual report). This pack therefore plans for **no hypothesis tests, no estimation, and no results sections**, with data only as **illustration**; that is the pack's working rule, and the guidelines state no outright ban on data.
 
 This repository is opinionated. It is **not** a generic sociology-writing toolbox and it is **not** an empirical-sociology stack. It is an **ST-specific, theory-construction** stack covering theoretical-problem framing, tradition positioning, concept and proposition construction, argument validity, boundary conditions, conceptual exhibits, ASA house style, Manuscript Central submission, and the double-anonymous review.
 
@@ -32,7 +32,7 @@ ST imposes constraints that differ materially from empirical sociology journals 
 | Concepts              | Defined, bounded by extension, distinct from neighbors        | A relabeled concept is a desk-reject signal                  |
 | Tradition             | Intervene in a live conversation (field theory, pragmatism, mechanisms, cultural, systems, relational) | Freestanding speculation fails                  |
 | Boundary conditions   | Stated as part of the theory                                  | Treated as contribution, not as a disclaimer                 |
-| Contribution          | Differentiated "before → after"; what theory can now *see*    | "Not differentiated from existing theory" is the top reject reason |
+| Contribution          | Differentiated "before → after"; what theory can now *see*    | "Not differentiated from existing theory" is the objection to preempt |
 | Figures               | Conceptual: mechanism diagrams, typologies, process models    | No data plots — every box a concept, every arrow earned      |
 | Length                | Max 14,500 words **inclusive of footnotes, references, tables, figures, appendices**; abstract fewer than 150 words | References and footnotes are inside the cap     |
 | Review                | Double-anonymous, multi-round (Manuscript Central)            | Multiple rounds are normal; the bar rises across rounds      |

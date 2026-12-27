@@ -42,12 +42,12 @@ Demography's constraints differ from a general social-science or methods journal
 | Review model          | **Double-blind**                                                                 | Avoid self-identifying references; reviewers and authors anonymous |
 | Access model          | **Subscribe to Open (S2O)** — a volume opens if its threshold is met by March 31; **not** an APC journal | The $1,000 fee is **not** an open-access charge; 2027 volume status is undecided until March 31, 2027 |
 | Fees                  | **$50 submission** (nonrefundable; sole student authors exempt) + **$1,000 editorial-management at acceptance** (waivable) | Budget the $50; request a $1,000 waiver only after acceptance |
-| Length                | **Article <= 8,000 words**; **Note <= 4,000**; **Commentary <= 2,000**; **abstract <= 200** | Main-text counts exclude abstract/keywords/footnotes/refs |
+| Length                | **Article <= 8,000 words**; **Note <= 4,000**; **Commentary <= 2,000**; **abstract <= 200** | Main-text counts exclude abstract/keywords/footnotes/acknowledgments |
 | Front matter          | **3-5 highlights** (<= 85 chars each); **<= 5 keywords**; **loosely APA** style   | Highlights and keywords are required, formatted to spec          |
 | Transparency          | **Data availability statement** + persistent IDs; **reproducible code** encouraged | Demography hosts no repository — you deposit in a FAIR one        |
 
 Volatile specifics (editor and term, exact caps, fee amounts/waivers, which volume is open this year,
-policy wording) change — items not directly confirmed are marked **待核实** in
+policy wording) change — items not directly confirmed are marked **需复核** (re-check) in
 [`resources/official-source-map.md`](resources/official-source-map.md). **Verify on the official
 journal page.**
 
@@ -141,7 +141,7 @@ availability statement.
 ### Resources
 
 - [`resources/external_tools.md`](resources/external_tools.md) — population data sources (HMD / HFD / IPUMS / DHS / HRS / WPP) + R / Stata / Python demographic packages (life tables, decomposition, survival, APC, microsimulation)
-- [`resources/official-source-map.md`](resources/official-source-map.md) — official PAA / Duke URLs behind every fact, with 待核实 markers on unverified items
+- [`resources/official-source-map.md`](resources/official-source-map.md) — official PAA / Duke URLs behind every fact, with 需复核 (re-check) markers on unverified items
 
 ---
 
@@ -149,7 +149,7 @@ availability statement.
 
 - It does not write a submittable manuscript for you
 - It does not simulate any specific editor's or reviewer's taste
-- It does not assert volatile metadata (current editor and term, exact caps, fee amounts/waivers, which volume is open this year, policy wording) — verify on the official page; unverified items are marked 待核实
+- It does not assert volatile metadata (current editor and term, exact caps, fee amounts/waivers, which volume is open this year, policy wording) — verify on the official page; unverified items are marked 需复核 in the source map
 - It does not decide whether your question is of general interest to demographers — that is the researcher's call
 - It does not treat the $1,000 editorial-management fee as an open-access charge — open access is decided by the S2O threshold, not by an author payment
 

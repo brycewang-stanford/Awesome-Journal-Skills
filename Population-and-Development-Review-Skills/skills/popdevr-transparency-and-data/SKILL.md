@@ -26,7 +26,7 @@ put the statement on the separate title page at first submission.
    the results can be accessed. For public data, give the access method with a **persistent identifier**
    (DOI or accession number); for restricted data, state the access conditions.
 2. **FAIR repository + persistent identifiers.** Because PDR hosts no repository, deposit data and
-   materials in a **FAIR-aligned repository** (ICPSR/openICPSR, Harvard Dataverse, Zenodo, OSF) and cite
+   materials in a **FAIR-aligned repository** (ICPSR/openICPSR, Harvard Dataverse, Zenodo, Dryad) and cite
    it with a permanent link — not a personal website or generic cloud folder. Find one via
    FAIRsharing.org or re3data.org.
 3. **Reproducible, documented code.** Provide code that regenerates the results, with **software versions

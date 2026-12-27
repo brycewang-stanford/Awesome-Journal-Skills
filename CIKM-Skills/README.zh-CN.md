@@ -14,8 +14,8 @@ management/databases 三个社区共用一个会场的 ACM 会议。本包围绕
    证据）、Resource（≤4 页）、Demonstration（≤4 页）——"挪到附录"省不了任何空间，
    track 路由是第一级决策。
 3. **有后果的 EasyChair 表单。** 每个 track 都要求提名一位作者担任审稿人（漏填即
-   明文 desk reject）、要求申报任何公开的非匿名版本（arXiv 版本瞒报、或与投稿标题/摘要
-   相同，都有 desk reject 风险），并且 PDF 中必须包含 **GenAI Usage Disclosure** 一节，覆盖研究、代码、
+   明文 desk reject）；双盲 track（Full、Short）还要求申报任何公开的非匿名版本（arXiv 版本瞒报、或与投稿标题/摘要
+   相同，都有 desk reject 风险）；所有 track 的 PDF 中必须包含 **GenAI Usage Disclosure** 一节，覆盖研究、代码、
    数据与写作全流程。
 4. **信息家族日历里的秋季档。** 5 月摘要/全文关口、8 月 7 日通知、8 月 23 日
    camera-ready（同日为作者注册截止）、11 月开会——这让 CIKM 成为 SIGIR 一月关口或
@@ -27,8 +27,8 @@ important-dates 与 submission-policies 页、CIKM '25 的 ACM DL 论文集记�
 10.1145/3746252）、dblp 的 CIKM 索引，以及 SIGIR/SIGWEB 主办方页面。若干官方域名
 在 2026-07-08 只能通过搜索渲染读取（网关拦截了直接抓取）；**2026-11-24** 与
 **2026-12-27** 已通过直接抓取**重新核验** CIKM 2026 的日程、各 track 征稿页、政策页与主席页，11 月那次据此更正了 camera-ready
-日期、Applied track 截止日期与各 track 的评审方式；访问方式说明、完整来源清单与所有
-待核实条目见 [`resources/official-source-map.md`](resources/official-source-map.md)。
+日期、Applied track 截止日期与各 track 的评审方式；访问方式说明、完整来源清单与
+官方尚未写明的条目见 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## 已核验的 2026 周期锚点
 
@@ -41,18 +41,19 @@ important-dates 与 submission-policies 页、CIKM '25 的 ACM DL 论文集记�
 | Resource / Demo | 各 ≤4 页；**单盲**；demo 须附 3 分钟视频链接，进主论文集 | 每周期 |
 | 日程 | Full 与 Applied：摘要 5-16、全文 5-23；short/resource/demo：5-30 / 6-6；通知 8-7；camera-ready 与作者注册 8-23（均 AoE） | 每周期 |
 | 平台 | EasyChair，每篇选定对应 track | 每周期 |
-| 表单义务 | 作者-审稿人提名（漏填 desk reject）；arXiv 版本申报，且预印本标题/摘要须与投稿明显不同 | 每周期 |
+| 表单义务 | 作者-审稿人提名（漏填 desk reject）；Full/Short 另须申报 arXiv 版本，且预印本标题/摘要须与投稿明显不同 | 每周期 |
 | GenAI 政策 | 必须含不计页的 "GenAI Usage Disclosure" 节；遵守 ACM AI 政策；禁止 AI 代写审稿 | 每周期 |
 | 一稿多投 | 禁止与任何会议/期刊并行投稿；作者名单在摘要关口冻结 | 每周期 |
 | 审稿日程 | 公布的 full paper 审稿日程中没有作者回复环节；PC chairs 决策会 7-20 至 8-5 | 每周期 |
 | 参会 | 线下参会，至少一位作者 8-23 前注册；仅特殊情况可由代讲人报告；不接受预录视频 | 每周期 |
 | 出版 | ACM Digital Library（e-rights + TAPS）；2026 起开放获取（非 ACM Open 机构需付 APC，2026 补贴价 250/350 美元） | 每年 |
 
-**CIKM 2027（2026-12-27 核查）：已宣布，尚无征稿。** 地点为**澳大利亚悉尼**，但会期说法不一：承办方的
+**CIKM 2027（2026-12-28 核查）：已宣布，尚无征稿。** 地点为**澳大利亚悉尼**，但会期说法不一：承办方的
 预告页（[cikm2027.org](https://cikm2027.org/)，注明 "Full website coming soon"）写 2027 年 11 月 1-5 日，
 ACM SIGWEB 日历写 2027 年 10 月 25-29 日。投稿截止日、track 设置、页数上限与投稿平台均未公布，因此本包规则
-仍以 2026 届为标注清楚的先验。camera-ready
-页数放宽、费用金额与 2027 细节仍标注待核实而非断言。
+仍以 2026 届为标注清楚的先验。2026 届页面未写明
+camera-ready 是否放宽页数（2026-12-28 核查）；2026 年三日注册费早鸟价为 ACM 会员 990 欧元、非会员 1,120 欧元
+（[费用页](https://cikm2026.diag.uniroma1.it/fees/)），2027 年费用未公布。
 
 ## Skills
 
@@ -103,7 +104,7 @@ ACM SIGWEB 日历写 2027 年 10 月 25-29 日。投稿截止日、track 设置�
 ## Resources
 
 - [`resources/official-source-map.md`](resources/official-source-map.md)——每条
-  已核验事实附 URL 与访问日期；所有缺口标注待核实。
+  已核验事实附 URL 与访问日期；官方未写明或未公布的条目单独列出。
 - [`resources/exemplars/library.md`](resources/exemplars/library.md)——六篇经 dblp
   核验的 CIKM 里程碑（TAGME 2010 → BERT4Rec 2019），覆盖全部车道组合，并列出
   已查证的邻会误归属陷阱。
@@ -137,7 +138,7 @@ CIKM-Skills/
 ├── .claude-plugin/           # plugin.json + marketplace.json（12 条 skill 路径）
 ├── assets/cover.svg
 ├── resources/
-│   ├── official-source-map.md    # 已核验事实 + 待核实清单
+│   ├── official-source-map.md    # 已核验事实 + 官方未公布条目
 │   ├── external_tools.md         # 官方在线入口
 │   ├── exemplars/library.md      # 六篇 dblp 核验的 CIKM 里程碑
 │   ├── worked-examples/01-introduction.md

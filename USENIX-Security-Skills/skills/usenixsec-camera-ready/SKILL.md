@@ -25,9 +25,9 @@ from that:
 | Week after notification | Camera-ready lane | Artifact lane |
 |---|---|---|
 | 1 | Ingest decision + shepherd requests | Move artifacts from anonymous mirror to permanent home |
-| 2–3 | Apply required edits; shepherd sign-off | Submit availability materials; respond to AE contact |
-| 4 | De-anonymize; final template pass | Availability verified (Phase-1 complete) |
-| 5–6 | Upload finals + metadata; presenter forms | Decide on optional Phase-2 (Functional / Reproduced) |
+| 2 | Apply required edits; shepherd sign-off (day 12) | Submit availability materials (day 11, a day before the sign-off) |
+| 3 to finals | De-anonymize; final template pass | Respond to AE contact; decision comes two days before finals |
+| Finals week (4 in Cycle 2, 6 in Cycle 1) | Upload finals + metadata; presenter forms | Decide on optional Phase-2 (Functional / Reproduced), due one to two weeks after finals |
 
 ## De-anonymization done in the right order
 
@@ -52,10 +52,10 @@ should state their current status (vendor response, CVE assignment, patch releas
 ```bash
 # Final-paper checks
 pdftotext final.pdf - | grep -nEi 'anonym|under submission|double.blind' | head
-pdftotext final.pdf - | grep -noE 'https?://[^ ]+' | sort -u > urls.txt
-while read -r n url; do curl -sIL --max-time 10 "${url#*:}" -o /dev/null \
-  -w "%{http_code} ${url}\n"; done < <(tr ':' ' ' < urls.txt | head -40)
-pdffonts final.pdf | awk 'NR>2 && $4!="yes"'   # any non-embedded font lines = fix
+pdftotext final.pdf - | grep -oE 'https?://[^ ]+' | sort -u > urls.txt
+while read -r url; do curl -sIL --max-time 10 "$url" -o /dev/null \
+  -w "%{http_code} ${url}\n"; done < urls.txt
+pdffonts final.pdf | awk 'NR>2 && $(NF-4)!="yes"'   # any non-embedded font lines = fix
 ```
 
 Follow the current "Instructions for Presenters and Authors of Accepted Papers"
@@ -70,7 +70,8 @@ authors keep their copyright (USENIX is first publisher). The author-side
 obligations run through the conference instead: per the '27 CFP, at least one author
 registers at **full (non-student) price for each accepted paper** and presents at the
 symposium in Denver (Aug 11–13, 2027). The '27 presentation format was "not decided"
-on 2026-11-24 — 待核实 before booking anything. Final versions must list all funding
+on 2026-12-28 — recheck before booking anything ('26 used 12-minute or 3-minute talks plus a
+mandatory poster for every paper). Final versions must list all funding
 sources and relevant affiliations or interests.
 
 Cycle-1 '27 papers go online after the Cycle-1 finals deadline and Cycle-2 papers on
@@ -93,7 +94,7 @@ the gap, and make the proceedings version state clearly which version is canonic
 
 - Final-paper deadline for your cycle and the shepherd-approval interaction.
 - Whether Phase-1 availability verification remains a condition of acceptance.
-- Presentation format for '27 (not decided on 2026-11-24) and any remote option.
+- Presentation format for '27 (not decided on 2026-12-28) and any remote option.
 - Formatting and form requirements on the current instructions page.
 
 ## Output format

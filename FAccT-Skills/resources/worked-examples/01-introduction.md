@@ -124,7 +124,7 @@ Mapped to the skill checklists:
   recourse), and a qualitative reviewer (the interviews) each have something to evaluate
   (`facct-topic-selection`).
 - **Limitations and adverse impacts engaged where they live** — proxy validity is quantified in ¶4-5
-  and the misuse risk is named and pushed to the Adverse Impacts endmatter, not quarantined in a
+  and the misuse risk is named and pushed to the Ethical Considerations endmatter, not quarantined in a
   closing paragraph (`facct-writing-style`; `facct-supplementary`).
 - **Accountability documentation and honest release** — analysis code, a datasheet, the protocol, and
   the codebook are in an anonymized artifact, matching FAccT's transparency norms and mutual anonymity

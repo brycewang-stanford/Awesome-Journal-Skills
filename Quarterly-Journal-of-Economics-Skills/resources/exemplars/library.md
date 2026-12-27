@@ -105,9 +105,9 @@ To keep the list zero-hallucination, the following candidates were **excluded** 
 
 - **Dube, Lester & Reich, "Minimum Wage Effects Across State Borders" (2010)** — verified to be in the
   *Review of Economics and Statistics* 92(4):945–964, **not QJE**. Listed here only as a guardrail.
-- **Chetty, Friedman & Rockoff teacher value-added / Project STAR earnings work** — the closely related
-  "Measuring the Impacts of Teachers II" appeared in the *American Economic Review* (2014); a QJE
-  placement of the specific paper could not be cleanly confirmed by web search, so it is omitted.
+- **Chetty, Friedman & Rockoff, "Measuring the Impacts of Teachers II" (2014)** — in the *American
+  Economic Review*, **not QJE**. Do not confuse it with the Project STAR earnings paper (Chetty et al.
+  2011, 126(4)), which **is** QJE; see the source map.
 
 Before adding any new paper to this library, confirm it on `academic.oup.com/qje` (article page with
 volume/issue) and update the access-date header. When in doubt, omit.

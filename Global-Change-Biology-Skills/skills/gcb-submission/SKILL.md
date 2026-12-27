@@ -34,8 +34,8 @@ volatile specifics on the official page before relying on them.
 - **Format:** free format at initial submission; any consistent reference style; running title under 45
   characters; line numbers and double spacing help reviewers.
 - **Abstract:** **300-word limit**; **6–10 keywords or phrases**.
-- **Graphical abstract:** **required with revised and accepted manuscripts**, not at initial submission —
-  depicts the driver-to-response mechanism.
+- **Graphical abstract:** **required with revised and accepted manuscripts**, not at initial submission.
+  This pack's advice: depict the driver-to-response mechanism.
 - **Data/code:** data need not be supplied at initial submission, but before files go to the publisher the
   data must be archived with a persistent identifier such as a **DOI**, with a **data availability
   statement**, a citation in Methods, and an entry in the references. "Available on request" does not meet
@@ -57,7 +57,7 @@ volatile specifics on the official page before relying on them.
 - [ ] At least five suggested reviewers without conflicts
 - [ ] **Graphical abstract** showing driver → response mechanism planned (needed at revision/acceptance)
 - [ ] **Data availability statement** naming repository + access (not "on request") drafted
-- [ ] Data and code staged for a DOI deposit before acceptance (see `gcb-reporting-and-data-policy`)
+- [ ] Data and code staged for a DOI deposit before files go to the publisher (see `gcb-reporting-and-data-policy`)
 - [ ] Figures/tables self-contained and accessible (see `gcb-figures-and-tables`)
 
 ### Format & metadata
@@ -83,10 +83,10 @@ desk-reject letter.
 
 A meta-analysis is queued for upload. The preflight catches three things: the graphical abstract was a
 forest plot (a result, not the mechanism) — replaced with a warming → biomass-response arrow; the
-abstract ran an illustrative 340 words against an assumed ~300 cap — trimmed; and the data statement read
+abstract ran an illustrative 340 words against the 300-word limit — trimmed; and the data statement read
 "on request" — rewritten to name the Dryad and Zenodo DOIs with the access route. Article type is
 confirmed as a Review (open category), not an unsolicited GCB Review. With those fixed, the
-remaining metadata fields pass. Word counts and the cap are illustrative; verify the current caps before
+remaining metadata fields pass. The word count is illustrative; verify the current limits before
 submitting.
 
 ## Referee/editor pushback this preflight pre-empts

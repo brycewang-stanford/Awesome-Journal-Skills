@@ -51,7 +51,7 @@ mid-income country with a recent fertility transition and high-quality census an
 > **Can mass schooling do more than lower fertility — can it open the demographic-dividend window, the
 > period when a falling youth burden lets a country save and invest its way to faster growth?** We show
 > that the expansion of female lower-secondary schooling in this mid-income country lowered completed
-> fertility by **0.9 births per woman (95% CI 0.7–1.1)** between the 1970 and 2015 birth cohorts, and
+> fertility by **0.9 births per woman (95% CI 0.7–1.1)** between the 1950 and 1975 birth cohorts, and
 > that this decline did **most of the work** — about **62%** — of raising the economic support ratio
 > (workers per consumer) into the range that, elsewhere, has coincided with a sustained growth boost.
 > *(Population question + development stakes + headline quantity with magnitude and interval, in the
@@ -64,7 +64,7 @@ mid-income country with a recent fertility transition and high-quality census an
 > the demographic window can open without the economic payoff arriving. *(Why it is hard — the
 > identification problem and the conditional-dividend logic, in development-and-population terms.)*
 >
-> We combine complete-count census birth histories for the 1970–2015 female birth cohorts with a
+> We combine complete-count census birth histories for the 1950–1975 female birth cohorts with a
 > staggered rollout of a lower-secondary school-building program across districts, and we decompose the
 > change in the economic support ratio into its fertility-driven and mortality-driven components, with
 > bootstrap intervals on every component and an event-study check that fertility was not already falling

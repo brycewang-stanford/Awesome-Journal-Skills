@@ -13,7 +13,7 @@ English | [简体中文](README.zh-CN.md)
 
 Agent skill stack for manuscripts targeted at **Marketing Science** — the flagship *quantitative-marketing* journal of the **INFORMS Society for Marketing Science (ISMS)**, published by INFORMS.
 
-This repository is opinionated. It is **not** a generic "marketing writing" toolbox, and it is **not** a consumer-behavior (JCR-style) experiments pack. It is a **Marketing Science-specific** stack built around the journal's defining bar: work that **answers an important marketing question using mathematical modeling**. The dominant published genres are **structural econometric models** and **analytical (game-theoretic) models**; econometrics, statistics, machine learning, surveys, and experiments are welcome only when rigorously tied to a formal model. It covers modeling-driven topic selection, model and identification development, literature positioning, structural/analytical methods, estimation and counterfactual analysis, contribution framing, INFORMS house-style exhibits and prose, ScholarOne submission, the double-anonymous review process, and multi-round R&R rebuttals.
+This repository is opinionated. It is **not** a generic "marketing writing" toolbox, and it is **not** a consumer-behavior (JCR-style) experiments pack. It is a **Marketing Science-specific** stack built around the journal's defining bar: work that **answers an important marketing question using mathematical modeling**. The dominant published genres are **structural econometric models** and **analytical (game-theoretic) models**; econometrics, statistics, machine learning, surveys, and experiments are welcome, and this pack helps tie them to a formal model. (The guidelines also consider empirical papers that report significant findings without a specific modeling contribution.) It covers modeling-driven topic selection, model and identification development, literature positioning, structural/analytical methods, estimation and counterfactual analysis, contribution framing, INFORMS house-style exhibits and prose, ScholarOne submission, the double-anonymous review process, and multi-round R&R rebuttals.
 
 > Durable norms only. Editors, fees, exact word limits, and policies change — always verify on the official Marketing Science submission pages, the Replication and Disclosure Policy, and the INFORMS Author Portal.
 
@@ -26,9 +26,9 @@ Marketing Science imposes constraints that differ materially from behavior-first
 | Constraint              | Marketing Science                                                  | Implication                                                    |
 |-------------------------|--------------------------------------------------------------------|----------------------------------------------------------------|
 | Discipline              | Quantitative marketing (INFORMS / ISMS), not a marketing-association journal | OR/analytics lineage; formal-model rigor is the bar     |
-| Core bar                | Answer an important marketing question **using mathematical modeling** | Pure conceptual or scale-validation papers are off-fit     |
-| Dominant genres         | Structural econometrics; analytical / game-theoretic models        | Even empirical/behavioral work must connect to a formal model  |
-| Identification          | Demand/supply structure, equilibrium, instruments, exclusion logic | "Reduced-form correlation, no model" reads as off-venue        |
+| Core bar                | Answer an important marketing question **using mathematical modeling** | Pure conceptual or scale-validation papers are a hard sell |
+| Dominant genres         | Structural econometrics; analytical / game-theoretic models        | Empirical/behavioral work is stronger tied to a formal model   |
+| Identification          | Demand/supply structure, equilibrium, instruments, exclusion logic | "Reduced-form correlation, no model" is a hard sell            |
 | Analysis                | GMM/MLE/SMM estimation, counterfactuals, comparative statics       | A regression table without a model or policy experiment is thin |
 | Review                  | **Double-anonymous**; strict author-blinding | Single-blind habits from economics outlets do not apply      |
 | Transparency            | Mandatory **data + estimation code** deposit on acceptance         | Plan replication-ready code from day one                       |
@@ -118,7 +118,7 @@ mksc-rebuttal
 ### Resources
 
 - [`resources/external_tools.md`](resources/external_tools.md) — quantitative-marketing data sources (NielsenIQ/Kilts, Circana/IRI, scanner & clickstream, Compustat/CRSP) and modeling/estimation software (pyBLP, MATLAB/Julia, Stan/PyMC, Gurobi, econml)
-- [`resources/official-source-map.md`](resources/official-source-map.md) — every venue fact mapped to an official INFORMS URL (accessed 2026-06-01); unverified items flagged 待核实
+- [`resources/official-source-map.md`](resources/official-source-map.md) — every venue fact mapped to an official INFORMS URL (first read 2026-06-01, last checked 2026-12-28), with what the pages leave unstated
 
 ---
 
@@ -128,7 +128,7 @@ mksc-rebuttal
 |--------------------|------------------------------------------|----------------------------------|--------------------------------------|--------------------------------------|
 | Core contribution  | Marketing question via **mathematical modeling** | Consumer-behavior theory      | Broad (modeling + behavioral + methods) | OR/management science, multi-area    |
 | Signature methods  | Structural econometrics; analytical/game theory | Lab/field experiments        | Mixed (modeling and experiments)     | Optimization, stochastic models, econometrics |
-| Editorial structure| Senior Editors + Associate Editors       | Area/associate editors           | Area editors                         | Standing **departmental Area Editors** |
+| Editorial structure| Senior Editors + Associate Editors       | Area/associate editors           | Area editors                         | Departments with **Department Editors** |
 | Publisher          | INFORMS / ISMS                           | Oxford UP / ACR                  | American Marketing Association       | INFORMS                              |
 | Best fit           | Modeling-core pricing/advertising/channels/analytics | Conceptual consumer psychology | Quant or behavioral marketing       | General management-science modeling  |
 
@@ -138,7 +138,7 @@ If your contribution is a consumer-psychology experiment with no formal model, J
 
 ## Distinctive Marketing Science Norms
 
-- **Modeling core with methodological pluralism** — empirical or behavioral contributions must connect to or advance a mathematical/quantitative model; structural and analytical work dominate.
+- **Modeling core with methodological pluralism** — the journal focuses primarily on mathematical modeling, and structural and analytical work dominate; it also considers significant empirical findings without a modeling contribution and behavioral papers that inform models.
 - **Frontiers in Marketing Science** — a shorter, Science-like, faster-review track capped strictly at **6,000 words** (everything included), rewarding a major contribution on one primary dimension.
 - **Mandatory replication deposit** — data and estimation code on acceptance, under the journal's field-leading Replication and Disclosure Policy.
 - **Double-anonymous review** with strict author-blinding; the official guidelines state no single-blind track (the Practice Paper page does not mention blinding).

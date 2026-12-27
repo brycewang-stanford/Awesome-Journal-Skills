@@ -44,20 +44,20 @@
 - [ ] Question + finding + magnitude in the first ~3 pages
 - [ ] Accessible to a finance reader outside the subfield; jargon glossed
 - [ ] Abstract matches the introduction's claims
-- [ ] JEL codes and keywords included
+- [ ] JEL codes and keywords included (good practice; JF does not state a requirement)
 
 ## 7. References & disclosures
 
 - [ ] References in the journal's style; in-text ↔ list consistency checked
 - [ ] Foundational and recent JF/JFE/RFS references on the topic are present
 - [ ] Disclosure statement for each author, on the page after the title page (submissions without it are returned)
-- [ ] Data-availability / replication statement prepared; package ready for acceptance
+- [ ] Disclosure plan for data and code given at initial submission; package ready (generally due within 30 days of conditional acceptance)
 - [ ] JF refereeing is single-blind: author names stay on the title page (no anonymization needed)
 
 ## 8. Portal
 
 - [ ] Editorial Express account active (via the "Submit a Paper" link on afajof.org/submissions)
-- [ ] Current submission fee / AFA-membership requirement verified and handled
+- [ ] Current submission fee tier (economy, AFA membership) verified and paid
 - [ ] File formats and size limits meet current portal requirements
 - [ ] Suggested / opposed reviewers prepared if requested
 - [ ] Final version uploaded; metadata and on-screen info checked

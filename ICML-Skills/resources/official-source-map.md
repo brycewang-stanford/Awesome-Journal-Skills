@@ -18,7 +18,7 @@ is a single cycle: co-authors without an OpenReview account should create one by
 extensions), and the new **US$20 submission fee** must be paid, or a waiver granted, by
 **January 28, 2027** (AoE) or the paper is desk rejected. First-stage rejections arrive by
 **February 23, 2027** and final decisions on **May 3, 2027**. The Dates page lists no camera-ready
-date (待核实 below) and does not list the fee deadline, which is in the Call for Papers.
+date (see the last list below) and does not list the fee deadline, which is in the Call for Papers.
 
 **What changed since the 2026-11-23 check:** submission fees were announced (December 15, 2026);
 the Peer Review FAQ is now published; the reviewer timeline was revised and now agrees with the
@@ -133,7 +133,7 @@ group before submission-ready advice.
   **is** a submission fee of US$20 per paper, which goes to OpenReview (sources 1, 13), and
   accepted papers still need at least one author registration.
 
-## 待核实 / UNVERIFIED (as of 2026-12-27)
+## Not stated, or stated differently, on the official pages (read 2026-12-27; recheck each cycle)
 
 - **ICML 2027 camera-ready date.** The 2027 Author Instructions still print "May 28, 11:59pm AOE"
   and a May 11 in-person questionnaire without a year, identical to 2026; the 2027 Dates page
@@ -147,7 +147,9 @@ group before submission-ready advice.
   follow-up, author follow-up); the Author Instructions describe a response plus one additional
   round. These describe the same exchange.
 - Abstract word limit: none stated (only "ideally 4-6 sentences" at camera-ready).
-- Registration fees for ICML 2027.
+- **Registration fees for ICML 2027**: not published. The pricing page
+  (https://icml.cc/Conferences/2027/Pricing) exists, but its calculator returns no amounts; it gives the
+  end of early pricing (June 18, 2027 AoE) and the full-refund cut-off (July 12, 2027 AoE).
 
 ## Still cycle-volatile
 

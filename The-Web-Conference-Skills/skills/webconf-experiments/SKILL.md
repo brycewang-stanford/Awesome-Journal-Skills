@@ -85,7 +85,7 @@ need a user study or an online experiment, with ethics posture stated; claims ab
 *production viability* need load realism. If neither is obtainable, weaken the
 claim to what offline evidence supports — "improves offline ranking quality" is
 publishable; "improves user satisfaction" without users is a rebuttal-week wound
-that cannot be healed in seven days.
+that cannot be healed inside the rebuttal window.
 
 ## Predictable objections and their cheap preemptions
 

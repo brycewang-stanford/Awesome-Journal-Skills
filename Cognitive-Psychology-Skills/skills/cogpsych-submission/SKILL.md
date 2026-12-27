@@ -1,6 +1,6 @@
 ---
 name: cogpsych-submission
-description: Use when running the final pre-submission preflight for Cognitive Psychology (Elsevier) via Editorial Manager — scope/length fit, abstract and keywords, APA-style reporting, model-comparison completeness, reproducible model/analysis code, and the Elsevier research-data and competing-interest declarations. Final checks; it does not draft content. Verify volatile specifics on the official guide for authors.
+description: Use when running the final pre-submission preflight for Cognitive Psychology (Elsevier) via Editorial Manager — scope/length fit, abstract and keywords, APA-style reporting, model-comparison completeness, reproducible model/analysis code, the Elsevier competing-interest declaration, and the data availability statement. Final checks; it does not draft content. Verify volatile specifics on the official guide for authors.
 ---
 
 # Submission Preflight (cogpsych-submission)
@@ -26,11 +26,12 @@ on the official guide for authors first (检索于 2026-06；以官网为准).
 - **Scope:** attention, perception, memory, learning, language, categorization, reasoning,
   problem-solving, judgment and decision-making; modeling/neuroscientific approaches and substantive
   reviews welcome.
-- **Style:** APA-style statistical reporting and references; Elsevier formatting via the guide for
-  authors. Confirm the current reference style and any structured-abstract requirement.
-- **Open science:** authors are strongly encouraged to share **data, model/analysis code, and
-  materials**; complete the Elsevier **research-data statement** and **declaration of competing
-  interest**.
+- **Style:** APA-style statistical reporting and references (APA Publication Manual, 7th edition, per the
+  guide for authors, 2026-12-28); Elsevier formatting via the guide. Confirm any structured-abstract requirement.
+- **Open science:** authors are encouraged (Elsevier research-data Option B) to share **data, model/analysis
+  code, and materials**; a **data availability statement** is encouraged at submission.
+- **Declaration of competing interest:** required from all authors. Complete Elsevier's declarations tool
+  (option "I have nothing to declare" if none) and upload the resulting Word file at the attach-files step.
 - **Review model / length / abstract limits** (re-checked 2026-11-24 via search-engine rendering of the
   Guide for Authors): **single-anonymized** review, editor suitability screen, typically ≥ 2 reviewers;
   **abstract ≤ 250 words**; **1–7 keywords**; **highlights required** (3–5 bullets, ≤ 85 characters
@@ -61,7 +62,8 @@ on the official guide for authors first (检索于 2026-06；以官网为准).
 - [ ] Data deposited + DOI + codebook (or justified restriction)
 - [ ] **Model/analysis code** deposited; fits regenerate in a fresh session (run log)
 - [ ] Materials deposited + DOI
-- [ ] Elsevier **research-data statement** + **competing-interest declaration** + funding/contributions
+- [ ] **Competing-interest declaration** (Word file from Elsevier's declarations tool) uploaded; generative-AI
+      use declared if any; data availability statement (encouraged); funding/contributions
 - [ ] Preregistration linked where applicable
 
 ## Worked micro-example — preflight verdict (illustrative)
@@ -77,12 +79,12 @@ Exhibits:   z-ROC figure overlays observed data + both model curves; model-
             comparison table with free-parameter counts → PASS
 Open sci:   data + model code + materials each have a DOI; fits regenerate
             in a fresh session (run log attached) → PASS
-Declarations: competing interest (none) + research-data statement + funding
-            completed in Editorial Manager → PASS
+Declarations: competing interest (none; declarations-tool file uploaded) +
+            data availability statement + funding → PASS
 Verdict:    ready to upload to Editorial Manager.
 ```
 
-## Last-mile failure modes that trigger a return
+## Last-mile failure modes to fix before upload
 
 | Failure | Caught by | Quick fix |
 |---------|-----------|-----------|
@@ -90,7 +92,7 @@ Verdict:    ready to upload to Editorial Manager.
 | Fits don't regenerate from code | reproducibility check | deposit seeded code + a fresh-session run log |
 | Bars of means, no model overlay | exhibit check | redraw with observed data + model fit |
 | "Data on request" instead of a DOI | open-science check | deposit and mint a persistent identifier |
-| Competing-interest/data statement blank | declaration check | complete the Elsevier declarations before upload |
+| Competing-interest declaration missing | declaration check | run Elsevier's declarations tool and upload the file |
 
 > Volatile specifics (length guidance, abstract limit, review model, current editor, exact declarations)
 > change. Re-confirm every item above against the journal's current guide for authors before relying on
@@ -124,7 +126,7 @@ it lists as *not checked* still needs the manual items below.
 - A central model that is fit but never compared to a rival
 - Modeling that cannot be reproduced from the deposited code
 - Exhibits that hide the fit (bars of means) or assert "best fit" with no table
-- Missing Elsevier research-data / competing-interest declarations
+- Missing competing-interest declaration (required), or no data availability statement (encouraged)
 
 ## Output format
 
@@ -133,7 +135,7 @@ it lists as *not checked* still needs the manual items below.
 【Format】abstract + keywords + APA-style reporting + Elsevier formatting? [Y/N]
 【Modeling】comparison + recovery + hierarchy + diagnostics? [Y/N]
 【Open science】data + model code (reproducible) + materials + DOIs? [Y/N]
-【Declarations】competing interest + research-data + funding? [Y/N]
+【Declarations】competing interest (required) + data availability statement + funding? [Y/N]
 【Next】await decision → cogpsych-rebuttal on revision
 ```
 

@@ -13,7 +13,7 @@ English | [简体中文](README.zh-CN.md)
 
 Agent skill stack for manuscripts targeted at the **Journal of Monetary Economics (JME)** — Elsevier's leading outlet for **monetary economics and macroeconomics broadly defined**: monetary theory and policy, central banking, business cycles, growth, financial markets and intermediation, fiscal–monetary interactions, expectations, and the macroeconomic effects of money and finance. JME publishes both theoretical and empirical work, including DSGE / quantitative macro and applied policy analysis, and dedicates **one issue each year to the Carnegie-Rochester-NYU Conference Series on Public Policy** (plus a periodic Swiss National Bank Study Center Gerzensee macro-policy issue).
 
-This repository is opinionated. It is **not** a generic economics-writing toolbox. It is a **JME-specific** stack built around the journal's real constraints: an up-front submission fee, single-anonymized review, a strict length cap, a distinctive "up or out" first revision, and a ScienceDirect/Mendeley supplementary-materials policy.
+This repository is opinionated. It is **not** a generic economics-writing toolbox. It is a **JME-specific** stack built around the journal's real constraints: an up-front submission fee, single-anonymized review, a strict length cap on accepted papers, a distinctive "up or out" first revision, and a ScienceDirect/Mendeley supplementary-materials policy.
 
 ---
 
@@ -31,10 +31,10 @@ JME imposes constraints that differ materially from a generalist top-5 journal o
 | First revision          | **"Up or out"** — resubmission ends in accept or reject, no second R&R        | One revision must fully resolve every concern                       |
 | R&R signal              | Invited only at **~50%** publication likelihood                              | An R&R is a strong (not guaranteed) signal                          |
 | Length cap (accepted)   | **≤ 40 pages** text/refs/footnotes, **≤ 10 tables and figures** combined      | Push robustness to the online supplement (exempt)                   |
-| Abstract                | **≤ 100 words**, may **not** start with "This paper" or "We"                  | Open with the finding or the question                               |
-| References              | Author-date; journal titles **spelled out in full**; list after appendices    | Numbered/abbreviated styles read as off-template                    |
+| Abstract                | **≤ 250 words** (current Guide); draft to **100**, not opening with "This paper" or "We" (older JME style checklist) | Open with the finding or the question                               |
+| References              | Any **consistent style** at submission; the journal's author-date style is applied at proof; JME does not publish appendices | Draft in author-date with every required element                    |
 | Identification          | Identified shocks (high-frequency, narrative, proxy-SVAR, LP) or model-based  | A raw policy-rate change with no exogeneity argument fails          |
-| Data policy             | Deposit data/code/appendices on **ScienceDirect / Mendeley Data**; AI declaration required | Editor may require materials as a condition of publication          |
+| Data policy             | **Option C**: deposit data and link it, or state why not; **Highlights** file and competing-interests declaration at submission; AI use declared | Editor may require materials as a condition of publication          |
 
 Editors are **S. Borağan Aruoba** (University of Maryland) and **Eric Swanson** (University of California, Irvine; identified as editor-in-chief in Elsevier's editor interview). Generic "scientific writing" or "econ writing" packs do not address these constraints. Volatile specifics (editors, fee, page cap, policy wording) change — **verify them on the official journal page** (see [`resources/official-source-map.md`](resources/official-source-map.md)).
 
@@ -110,7 +110,7 @@ jme-rebuttal                 (the "up or out" revision)
 | `jme-identification-strategy`     | Credible shock/mechanism identification (HF, narrative, proxy-SVAR, LP, model)|
 | `jme-data-analysis`               | VAR / SVAR / local projections / DSGE estimation, IRFs, FEVDs, robustness      |
 | `jme-tables-figures`              | Fit exhibits under the ≤10 cap; route the rest to the online supplement        |
-| `jme-writing-style`               | JME house style — 100-word abstract, author-date refs, line numbers, JEL codes |
+| `jme-writing-style`               | JME house style — abstract drafted to 100 words (Guide cap 250), author-date refs, line numbers, JEL codes |
 | `jme-replication-and-data-policy` | ScienceDirect / Mendeley deposit + Elsevier generative-AI declaration          |
 | `jme-review-process`              | Single-blind, two-referee, "up or out", ~50% threshold, fee mechanics          |
 | `jme-submission`                  | Editorial Manager preflight (fee, 40 pages, line numbers, JEL codes)           |
@@ -118,7 +118,7 @@ jme-rebuttal                 (the "up or out" revision)
 
 ### Resources
 
-- [`resources/official-source-map.md`](resources/official-source-map.md) — official JME / Elsevier URLs behind every fact in this pack (accessed 2026-06-01), with unverified items marked **待核实**
+- [`resources/official-source-map.md`](resources/official-source-map.md) — official JME / Elsevier URLs behind every fact in this pack (last checked 2026-12-27), with unverified items marked **待核实**
 - [`resources/external_tools.md`](resources/external_tools.md) — macro/monetary data sources (FRED, BIS, ECB, real-time data) and software (Dynare, MATLAB/Julia, Stata `lpirf`, R `lpirfs`/`vars`) for VAR/LP/DSGE work
 
 ---
@@ -129,9 +129,9 @@ jme-rebuttal                 (the "up or out" revision)
 |--------------------|-------------------------------------------|---------------------------------------|-------------------------------|
 | Lead with          | A monetary/macro shock or mechanism       | A big empirical-micro question        | A method / theorem            |
 | Identification     | HF surprises / narrative / SVAR / LP / model | Natural experiment, figure-forward  | Estimator properties          |
-| Review model       | Single-blind, "up or out"                 | Double-blind, few rounds              | Single/double-blind, slow     |
-| Length             | Hard 40-page / ≤10 exhibit cap            | No hard cap, extensive appendix       | No hard cap                   |
-| Fee                | US$350 up front (US$200 PhD)              | No submission fee                     | Submission fee                |
+| Review model       | Single-blind, "up or out"                 | Not stated; authors named on the first page | Single-blind            |
+| Length             | 40-page / ≤10 exhibit cap on accepted papers | No page cap stated                 | 45 pages incl. references and appendices |
+| Fee                | US$350 up front (US$200 PhD)              | US$200 from January 2027 (none stated before) | Submission fee        |
 
 ---
 
@@ -140,7 +140,7 @@ jme-rebuttal                 (the "up or out" revision)
 - It does not write a submittable manuscript for you
 - It does not simulate any specific editor's or referee's taste
 - It does not assert volatile metadata (current editors, exact fee, deposit rules) — verify on the official page
-- It does not claim a formal AEA/Econometrica-style mandatory replication-verification gate exists at JME (that is **待核实**; the confirmed policy is a deposit recommendation plus editor discretion)
+- It does not claim a formal AEA/Econometrica-style mandatory replication-verification gate exists at JME (neither the Guide text read nor JME's For Authors page describes one, 2026-12-27; the stated policy is Elsevier Option C plus editor discretion)
 
 ---
 

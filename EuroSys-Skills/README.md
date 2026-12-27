@@ -12,8 +12,8 @@ Official basis **re-verified on 2026-11-24** by direct fetch: the EuroSys 2027 h
 for Papers and Organizing Committee, the sysartifacts EuroSys 2027 artifact pages, the EuroSys
 2026 home page, and the `eurosys.org` chapter and Test-of-Time pages. The original 2026-07-08
 pass (also covering the ACM DL EuroSys proceedings and dblp) read the `*.eurosys.org` pages via
-search-engine renderings because they were then blocked; the full trail, including everything
-still marked 待核实, is in [`resources/official-source-map.md`](resources/official-source-map.md).
+search-engine renderings because they were then blocked; the full trail, including the items
+not stated or not yet published on 2026-12-28, is in [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## What makes EuroSys different from its siblings
 
@@ -24,14 +24,14 @@ mistakes made by authors arriving from SOSP, OSDI, or NSDI habits:
   independent rounds (for 2027: spring, papers May 14, 2026; fall, papers
   September 24, 2026), both publishing in the same proceedings and presenting in Rabat
   in April 2027. Both 2027 rounds are closed; the EuroSys 2028 call is not yet out.
-- **A short author response.** Each round releases reviews a few days before an optional
+- **A short author response.** Each round releases reviews two days before an optional
   response (2027 fall: reviews January 6, responses January 8, 2027), limited to factual
   corrections and answers to reviewer questions, no new experiments, ideally 500 words.
 - **Three-way outcomes.** A submission is accepted (tentatively, until a PC shepherd
   approves the revision), rejected, or offered **revise-and-resubmit** to the following
   cycle with a list of specific concerns — no guarantee of acceptance.
 - **A one-year price for rejection.** A paper rejected at a round may not return until
-  the *same round of the next edition* — premature submission costs a season plus a year.
+  the *same round of the next edition* — premature submission costs about a year.
 - **12 technical pages, free references.** The SIGPLAN template the CFP encourages
   (`acmart[sigplan,twocolumn,review,anonymous]` in LaTeX), a 178 x 229 mm text block,
   ≥10-point type, an optional separate supplementary file, and at most three submissions
@@ -57,7 +57,7 @@ mistakes made by authors arriving from SOSP, OSDI, or NSDI habits:
 | [`eurosys-related-work`](skills/eurosys-related-work/SKILL.md) | Sweep the systems circuit (including EuroSys's own 2006– back catalog on dblp), state technical deltas, and manage workshop/arXiv/prior-round lineage. |
 | [`eurosys-experiments`](skills/eurosys-experiments/SKILL.md) | Design the four-layer evidence stack — end-to-end, decomposition, cost, boundary — with tuned baselines and workload realism that survives the PC's default suspicion. |
 | [`eurosys-reproducibility`](skills/eurosys-reproducibility/SKILL.md) | Keep a provenance ledger per reported number, tame run-to-run variance, and write availability statements for both double-blind review and the AEC. |
-| [`eurosys-supplementary`](skills/eurosys-supplementary/SKILL.md) | Decide what leaves the 12 pages — free references, anonymized artifact repo, appendix if the round allows one — without exporting decision-critical evidence. |
+| [`eurosys-supplementary`](skills/eurosys-supplementary/SKILL.md) | Decide what leaves the 12 pages — free references, anonymized artifact repo, reviewer-optional supplementary file — without exporting decision-critical evidence. |
 | [`eurosys-artifact-evaluation`](skills/eurosys-artifact-evaluation/SKILL.md) | Target the right badge set, build for an evaluator on foreign hardware, mint the archival DOI, and aim at the Distinguished Artifact award (formerly the Gilles Muller award) rather than a minimal pass. |
 | [`eurosys-submission`](skills/eurosys-submission/SKILL.md) | Final HotCRP audit: abstract and paper gates, page budget, template mode, identity sweep, dual-submission and resubmission-ban checks. |
 | [`eurosys-review-process`](skills/eurosys-review-process/SKILL.md) | Model the two-round decision machinery, the outcome triple, the resubmission ban, and what actually moves a systems PC discussion. |
@@ -68,7 +68,7 @@ mistakes made by authors arriving from SOSP, OSDI, or NSDI habits:
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Twelve official sources with URLs and access dates, verified 2027-cycle facts, the access-method note, and the explicit 待核实 list. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Thirteen official sources with URLs and access dates, verified 2027-cycle facts, the access-method note, and the list of items not stated or not yet published. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces plus five author-side verification passes to run before any upload. |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Award-verified exemplars from Dryad (EuroSys '07) through CacheBlend (EuroSys '25), each with a positioning lesson and self-check, plus a systems-canon misattribution guard. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional LSM-compaction paper's abstract and introduction rebuilt before → after into the EuroSys arc. |
@@ -117,9 +117,9 @@ EuroSys-Skills/
 
 ## 2027-cycle anchor facts (snapshot, not permanent rules)
 
-- EuroSys 2027: **Rabat, Morocco, April 2027** (the official page says both April 19—22 and
-  April 19 to 23 — end date 待核实); EuroSys 2026 was the 21st edition, Edinburgh, UK, April
-  27–30, 2026. EuroSys 2028: no call published on 2026-11-24.
+- EuroSys 2027: **Rabat, Morocco, April 19–22, 2027**, workshops April 19
+  ([home page](https://2027.eurosys.org/), read 2026-12-28); EuroSys 2026 was the 21st edition, Edinburgh, UK, April
+  27–30, 2026. EuroSys 2028: no call published on 2026-12-28.
 - Spring round (closed): abstracts **May 7, 2026**, papers **May 14, 2026**, responses July
   31, notification **August 21, 2026**, camera-ready **September 25, 2026**.
 - Fall round (under review): abstracts **September 17, 2026**, papers **September 24, 2026**
@@ -143,8 +143,8 @@ The pack keeps three classes of statement distinguishable:
    page budget, outcome policy).
 2. **Reported facts** — found only in secondary renderings and labeled as such
    (acceptance counts).
-3. **待核实 items** — phrased as questions to resolve, never as facts (the 2027 end date,
-   fall artifact dates, camera-ready page allowance, anything about EuroSys 2028).
+3. **Items not stated or not published** — never stated as facts (camera-ready page
+   allowance, acceptance statistics, anything about EuroSys 2028; checked 2026-12-28).
 
 If a skill statement presents class 2 or 3 material as class 1, treat it as a bug and fix
 it against the live official pages.

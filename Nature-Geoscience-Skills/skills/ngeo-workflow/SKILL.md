@@ -88,7 +88,7 @@ FIT   inside 3,000 words + 4-6 display      OPEN      ngeo-length-management
       items + ~50 refs
 CASE  cover letter argues broad interest   OPEN      ngeo-cover-letter
 DATA  data + code availability + Reporting  OPEN      ngeo-submission
-      Summary complete
+      Summary (if required) complete
 REFS  suggested / excluded referees named  OPEN      ngeo-referee-strategy
 -----------------------------------------  --------  ---------------------
 all rows CLOSED → ngeo-submission preflight → submit via the Nature Portfolio manuscript tracking system

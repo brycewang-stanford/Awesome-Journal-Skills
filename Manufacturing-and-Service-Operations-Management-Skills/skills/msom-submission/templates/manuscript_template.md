@@ -11,19 +11,19 @@
 
 ## Title page (separate / portal metadata — NOT in the anonymized PDF)
 
-- Title
+- Title (also at the top of the anonymized manuscript PDF)
 - Author(s), affiliation(s), contact, ORCID
 - Acknowledgments and funding
 - Chosen **Department** + two preferred **Department Editors** (respect the Manufacturing-and-Supply-Chain first/second rule)
-- Article type: standard research / OM Forum / Practice Platform
+- Article type: regular research / Data Set / Survey (OM Forum and Practice Platform are by invitation)
 
 ## Structured abstract (≤ 300 words, no technical jargon)
 
 - **Problem definition:** the operational decision/problem studied.
-- **Methodology-results:** analytical model class or empirical identification strategy, followed by the structural result or identified effect with magnitude.
+- **Methodology/results:** analytical model class or empirical identification strategy, followed by the structural result or identified effect with magnitude.
 - **Managerial implications:** what an operations manager should do differently.
 
-Keywords / history: prior conference or working-paper versions disclosed in the cover letter.
+Keywords: up to 5, chosen from the ScholarOne dropdown. History: prior conference or working-paper versions disclosed to the Editor (Step 6 text box or cover letter).
 
 ## 1. Introduction
 

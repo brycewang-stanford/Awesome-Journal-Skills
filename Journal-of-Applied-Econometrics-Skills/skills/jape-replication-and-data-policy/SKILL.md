@@ -21,7 +21,7 @@ JAE's defining norm: **authors of accepted papers must deposit a complete set of
 
 - Every dataset needs a **plain-text ASCII readme** (source, variables, units, provenance).
 - Data must be **plain ASCII / CSV**. **Proprietary binary (Stata `.dta`, SAS) is NOT acceptable on its own** — export to documented CSV/TXT.
-- Supply the **programs** that replicate the results, ordered so a master script runs end to end from raw inputs to every exhibit; note software/version and seeds.
+- Supply the **programs** too: the archive instructions invite programs, and JAE's replication page says any specialized programs are a precondition for publication. Pack advice: include all of them, ordered so a master script runs end to end from raw inputs to every exhibit; note software/version and seeds.
 
 ## Confidential-data exception
 
@@ -53,7 +53,7 @@ Plain ASCII, no markup — the archive's own holdings are flat text and the read
 
 ## Replication Articles and the archive trail
 
-JAE's dedicated replication track exists because the archive makes published results re-runnable. If you are submitting to it: pick a prominent target paper, obtain its archived (or otherwise public) data and code, and report what you find whether it confirms, qualifies, or overturns — negative replications are explicitly in scope. Separate three failure sources in your write-up: data revisions since the original, implementation/coding differences, and genuine fragility of the result. Confirm current track-specific instructions against the journal's author guidelines before submitting.
+JAE's dedicated replication track exists because the archive makes published results re-runnable. If you are submitting to it: pick a prominent target paper from JAE or a journal the section covers (see `jape-topic-selection`), stay within **12 double-spaced pages** (tables and figures count, title page and references do not), obtain its archived (or otherwise public) data and code, and report what you find whether it confirms, qualifies, or overturns — negative replications are explicitly in scope. Separate three failure sources in your write-up: data revisions since the original, implementation/coding differences, and genuine fragility of the result. Confirm current track-specific instructions against the journal's author guidelines before submitting.
 
 ## Deposit pitfalls that bounce packages
 

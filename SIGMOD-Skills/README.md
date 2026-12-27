@@ -9,11 +9,11 @@ a **12-month embargo** after rejection, and a flagship artifact program — the
 **Availability & Reproducibility Initiative (ARI)** — whose badges are embedded into the
 published PDF.
 
-Official basis checked on **2026-07-08** and **re-verified 2026-11-24**: the SIGMOD 2028
+Official basis checked on **2026-07-08** and **re-verified 2026-11-24 and 2026-12-28**: the SIGMOD 2028
 Call for Research Papers and important-dates calendar (posted November 8, 2026), the
 SIGMOD 2027 site and industrial call, the PACMMOD author guidelines, the ARI pages at
 `reproducibility.sigmod.org`, and the sigmod.org awards pages used for exemplar
-verification. Exact URLs, verified facts, and the 待核实 ledger live in
+verification. Exact URLs, verified facts, and the list of items not published yet live in
 [`resources/official-source-map.md`](resources/official-source-map.md), together with the
 access-method note (the ACM Digital Library refuses automated fetches and was read via the
 Internet Archive).
@@ -26,7 +26,7 @@ Internet Archive).
   round — and pricing the embargo if you lose it — is a strategic skill in itself.
 - **Revision is a first-class outcome.** A major/minor-revision verdict grants one extra
   content page and one month, and demands a four-page letter with per-reviewer color
-  highlighting. That genre barely exists at other CS venues.
+  highlighting. That genre is rare at single-deadline CS conferences.
 - **Reviewing is double-anonymous for months**, spanning feedback phases and revisions,
   which changes how artifacts, preprints, and repositories must be handled.
 - **Reproducibility is institutionalized.** PACMMOD expects code, data, scripts, and
@@ -46,7 +46,7 @@ Internet Archive).
 | `sigmod-camera-ready` | Runs the PACMMOD-format port, de-anonymization, per-round issue placement, ACM DL metadata, and conference-presentation logistics. |
 | `sigmod-artifact-evaluation` | Prepares ARI participation: HotCRP registration, the badge ladder, evaluator criteria, hardware honesty, Best Artifact positioning. |
 | `sigmod-reproducibility` | Engineers provenance into the paper: config/data/workload/hardware pinning, variance floors, baseline fairness, the repro-debt ledger. |
-| `sigmod-supplementary` | Manages what lives outside the 12 pages: extended reports, anonymous frozen repositories, multi-round hosting hygiene. |
+| `sigmod-supplementary` | Manages what lives outside the 12 pages: the separate appendix PDF, anonymous frozen repositories, multi-round hosting hygiene. |
 | `sigmod-review-process` | Models the round pipeline: feedback phase, three-valued verdicts, the one-month revision, the embargo, and how a builder-heavy PC reads. |
 | `sigmod-writing-style` | Enforces the page-one contract, the running-example device, scoped systems claims, and the 12-page budget. |
 | `sigmod-related-work` | Covers the five literature lines, deep-history diligence against reinvention, rolling-venue concurrency, and overlap rules. |
@@ -65,7 +65,7 @@ Beyond the skills, [`resources/`](resources/README.md) carries:
   k-Shape, ToT 2025; PolarDB-MP, 2024 industry best paper) plus a documented list of famous
   papers that are *not* SIGMOD papers.
 - [`resources/official-source-map.md`](resources/official-source-map.md) — every verified
-  fact with its URL and access date, the access-method note, and the 待核实 ledger.
+  fact with its URL and access date, the access-method note, and the not-yet-published list.
 - [`resources/external_tools.md`](resources/external_tools.md) — live official surfaces and
   do-not-infer rules.
 - [`resources/code/README.md`](resources/code/README.md) — the shared artifact smoke-check
@@ -90,7 +90,7 @@ Beyond the skills, [`resources/`](resources/README.md) carries:
   `sigmod-topic-selection`'s venue-race table (PVLDB's monthly gate, ICDE, TODS) plus
   `sigmod-review-process` to convert the reviews into the rework plan.
 
-## Verification snapshot (re-verified 2026-11-24)
+## Verification snapshot (re-verified 2026-11-24; 2028 CFP rows 2026-12-28)
 
 | Fact | Value | Source |
 | --- | --- | --- |
@@ -141,10 +141,9 @@ SIGMOD-Skills/
 ## Fact discipline
 
 Every deadline, page count, and policy statement in this pack carries one of two labels:
-verified against a named official URL (last re-check 2026-11-24), or explicitly marked
-待核实. Items not yet published or not stated — the SIGMOD 2028 industrial-track calendar,
-ARI 2027/2028 logistics, the PACMMOD APC amount — are listed in the source map's 待核实
-section rather than guessed.
+verified against a named official URL (last re-check 2026-12-28), or listed as not
+published. Those items — the SIGMOD 2028 industrial-track calendar, ARI 2027/2028 logistics, the APC
+rate for 2028 — are in the source map's not-published section rather than guessed.
 
 ## Maintenance notes
 
