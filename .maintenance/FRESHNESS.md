@@ -4,16 +4,16 @@
 
 `last_verified` is **parsed from each source map's own prose**, not stored separately — one source of truth per fact. To move a pack up this list, re-check its official pages and record the new access date in `resources/official-source-map.md`.
 
-**299 packs with a source map.** Oldest first.
+**302 packs with a source map.** Oldest first.
 
 | Verified | Packs |
 |---|---:|
 | 2026-06 | 6 |
 | 2026-08 | 3 |
 | 2026-11 | 154 |
-| 2026-12 | 136 |
+| 2026-12 | 139 |
 
-Provenance: 294 stated explicitly, 5 inferred from the newest date in the file, 0 with no date at all.
+Provenance: 297 stated explicitly, 5 inferred from the newest date in the file, 0 with no date at all.
 
 ## Per pack
 
@@ -182,6 +182,9 @@ Provenance: 294 stated explicitly, 5 inferred from the newest date in the file, 
 | USENIX-Security-Skills | depth | 2026-11-24 | stated |
 | VIS-Skills | depth | 2026-11-24 | stated |
 | VLDB-Skills | depth | 2026-11-24 | stated |
+| China-Journal-of-Econometrics-Skills | depth | 2026-12-14 | stated |
+| Journal-of-the-China-Society-for-Scientific-and-Technical-Information-Skills | depth | 2026-12-14 | stated |
+| Statistical-Research-Skills | depth | 2026-12-14 | stated |
 | AAMAS-Skills | depth | 2026-12-27 | stated |
 | ASPLOS-Skills | depth | 2026-12-27 | stated |
 | Accounting-Organizations-and-Society-Skills | depth | 2026-12-27 | stated |

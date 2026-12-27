@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "statistical-research-skills",
+  "version": "1.2.0",
+  "description": "Twelve author-side checks for 《统计研究》 (Statistical Research): accounting boundaries, survey inference, calibration, anonymous submission, AI disclosure, replication files and revision.",
+  "owner": {
+    "name": "Wilson Sun (wilsonsun02)"
+  },
+  "metadata": {
+    "pluginRoot": "./"
+  },
+  "plugins": [
+    {
+      "name": "statistical-research-skills",
+      "version": "1.2.0",
+      "description": "Twelve author-side checks for 《统计研究》 (Statistical Research): accounting boundaries, survey inference, calibration, anonymous submission, AI disclosure, replication files and revision.",
+      "author": {
+        "name": "Wilson Sun (wilsonsun02)"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/brycewang-stanford/Awesome-Journal-Skills",
+      "repository": "https://github.com/brycewang-stanford/Awesome-Journal-Skills",
+      "keywords": [
+        "statistical-research",
+        "tongji-yanjiu",
+        "tjyj",
+        "official-statistics",
+        "survey-sampling",
+        "national-accounts",
+        "reproducibility",
+        "chinese-journal"
+      ],
+      "source": "./",
+      "category": "academic",
+      "skills": [
+        "./skills/tjyj-workflow",
+        "./skills/tjyj-fit",
+        "./skills/tjyj-measurement",
+        "./skills/tjyj-survey",
+        "./skills/tjyj-inference",
+        "./skills/tjyj-simulation",
+        "./skills/tjyj-display",
+        "./skills/tjyj-anonymity",
+        "./skills/tjyj-submission",
+        "./skills/tjyj-ai-disclosure",
+        "./skills/tjyj-replication",
+        "./skills/tjyj-revision"
+      ]
+    }
+  ]
+}

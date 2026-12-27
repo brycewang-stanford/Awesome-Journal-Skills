@@ -1,0 +1,21 @@
+{
+  "name": "jcssti-skills",
+  "description": "Twelve skills for 《情报学报》 (JCSSTI): information needs, Chinese source coverage, retrieval, knowledge organization, bibliometrics, user studies, reviews, information services, editable figures, submission and revision.",
+  "version": "1.2.0",
+  "author": {
+    "name": "Wilson Sun",
+    "url": "https://github.com/wilsonsun02"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/brycewang-stanford/Awesome-Journal-Skills",
+  "repository": "https://github.com/brycewang-stanford/Awesome-Journal-Skills",
+  "keywords": [
+    "jcssti",
+    "qingbao-xuebao",
+    "information-science",
+    "information-retrieval",
+    "knowledge-organization",
+    "bibliometrics",
+    "chinese-journal"
+  ]
+}

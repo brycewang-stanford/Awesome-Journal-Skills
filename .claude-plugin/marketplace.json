@@ -9,6 +9,27 @@
   },
   "plugins": [
     {
+      "name": "cjoe-skills",
+      "source": "./China-Journal-of-Econometrics-Skills",
+      "description": "Author self-checks for 《计量经济学报》 (China Journal of Econometrics): theory and simulation, identification and forecast timing, review comparability, author–year references, and AIGC disclosure.",
+      "version": "1.2.0",
+      "category": "academic"
+    },
+    {
+      "name": "statistical-research-skills",
+      "source": "./Statistical-Research-Skills",
+      "description": "Twelve author-side checks for 《统计研究》 (Statistical Research): accounting boundaries, survey inference, calibration, anonymous submission, AI disclosure, replication files and revision.",
+      "version": "1.2.0",
+      "category": "academic"
+    },
+    {
+      "name": "jcssti-skills",
+      "source": "./Journal-of-the-China-Society-for-Scientific-and-Technical-Information-Skills",
+      "description": "Twelve skills for 《情报学报》 (JCSSTI): information needs, Chinese source coverage, retrieval, knowledge organization, bibliometrics, user studies, reviews, information services, editable figures, submission and revision.",
+      "version": "1.2.0",
+      "category": "academic"
+    },
+    {
       "name": "aaai-skills",
       "source": "./AAAI-Skills",
       "description": "Twelve AAAI-specific skills for AI conference submission strategy, grounded in official AAAI-27 submission instructions, review process, author policies, supplementary-material rules, the AAAI-26 rebuttal FAQ, and AI-assisted review FAQ.",

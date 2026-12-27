@@ -102,6 +102,7 @@ class TestDocumentedCounts(unittest.TestCase):
             entry = ("docs/capability.md", r"index of \*\*([\d,]+) venues\*\*", "venues")
             with mock.patch.object(audit_repo, "ROOT", root), \
                  mock.patch.object(audit_repo, "DOCUMENTED_COUNTS", [entry]), \
+                 mock.patch.object(audit_repo, "EXPECTED_VENUE_COUNT", 744), \
                  mock.patch.object(audit_repo, "live_documented_counts",
                                    lambda errs: {"venues": 744}):
                 audit_repo.check_documented_counts(errors)

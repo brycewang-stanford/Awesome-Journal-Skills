@@ -51,6 +51,9 @@ BUNDLES = {
 
 # Chinese-language depth packs.
 CHINA = {
+    "China-Journal-of-Econometrics-Skills",
+    "Statistical-Research-Skills",
+    "Journal-of-the-China-Society-for-Scientific-and-Technical-Information-Skills",
     "Economic-Research-Journal-Skills", "Journal-of-Management-World-Skills",
     "China-Industrial-Economics-Skills", "China-Economic-Quarterly-Skills",
     "China-Rural-Economy-Skills", "Chinese-Public-Administration-Skills",
@@ -254,6 +257,9 @@ def uses_econometric_execution(discipline: str) -> bool:
 # claims Marketing Science, Organization Science and Psychological Science; as a whole
 # name it claims the journal it was written for.
 DISC_EXACT: dict[str, str] = {
+    "China-Journal-of-Econometrics-Skills": "econometrics/methods",
+    "Statistical-Research-Skills": "statistics",
+    "Journal-of-the-China-Society-for-Scientific-and-Technical-Information-Skills": "information-science",
     "Science-Skills": "natural-science",
 }
 
