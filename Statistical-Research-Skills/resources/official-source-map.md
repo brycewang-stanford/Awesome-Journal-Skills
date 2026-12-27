@@ -13,7 +13,7 @@
 - 第 1–4 条：仅网络投稿；从官网“作者投稿查稿”进入。版式审查先于送审。Word 版本是推荐，并非已核实的格式白名单。
 - 第 5 条：初投上传稿不含署名、简介及作者英文译名；资助、引文、注释和正文也不得暴露身份。署名最多 4 人，超出时指南建议用课题组形式，不能擅删作者。
 - 中英文标题、内容提要、关键词（3–5 个），中图分类号、文献标识码、文章编号、正文和参考文献均列入要素。不要捏造编辑部分配的编号。**正文**不超过 1.8 万字（18000 字）。中文内容提要 300–500 字为宜，英文与中文对应。下限由作者手工核对，上限以软提示处理。
-- 第 6–9 条：著作权转让需作者自行审阅决定；退修应连同修改说明提交；不收审稿费、版面费；未获结果而拟撤稿或转投需先与编辑部联系。
+- 第 6–9 条：投稿时须对《论文著作权转让书》作出选择；选“不同意签署”，“则视为放弃向本刊投稿”（第 6 条，2026-12-27 复核）。是否同意由作者自行审阅决定；退修应连同修改说明提交；不收审稿费、版面费；未获结果而拟撤稿或转投需先与编辑部联系。
 
 ## F · 基本版式（2022，官网当前提供）
 
@@ -23,6 +23,7 @@
 2. **全文**不超过 18000 字，包含中英文摘要、参考文献等。与 G 的计数范围不同：分别记录正文和全文；后者超限时不得仅凭正文预检通过就报合规。按更严口径备稿是本包建议。
 3. 表中小数位最多 4 位，整数部分最多 5 位；图线用黑色线型区分，坐标和图例细节见第 3、4 节。
 4. 第 5 节规定参考文献最多 30 条，实引且双向对应。正文用著者–年份；文后条目有序号，中文在先按首位作者姓氏拼音排，英文在后按姓氏字母排。
+5. 第 7 节：“论文的总文字复制比不得高于5%”，引用作者自己已发表论文的内容也计算在内（2026-12-27 复核）。文件未指定检测系统，请作者以编辑部口径为准。
 
 ## D · 资料提交分两次核查
 
@@ -79,6 +80,10 @@ The checker cannot adjudicate source conflicts, assess anonymity exhaustively, m
       "value": 30,
       "source": "https://publishmedia.cbpt.cnki.net/portal/minio/webs/tjyj/media/web/2024/04/18/《统计研究》基本版式（2022）.docx",
       "note": "Layout section 5; author–year in text, ordered list at end."
+    },
+    "template": {
+      "value": "Layout file (2022): the ENTIRE article, including both abstracts and references, must stay within 18000 字 (this tool counts the body only, so check the total by hand); total text overlap (总文字复制比) at most 5%, the authors' own published work included.",
+      "source": "https://publishmedia.cbpt.cnki.net/portal/minio/webs/tjyj/media/web/2024/04/18/《统计研究》基本版式（2022）.docx"
     },
     "required_statements": {
       "value": [

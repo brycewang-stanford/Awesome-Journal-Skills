@@ -11,6 +11,10 @@ Run this check on a **versioned author copy** for 《统计研究》. Consult th
 
 G caps the main body at **18,000 字**. F also caps the entire article, explicitly including both abstracts and references, at **18,000 字**. Record the body and complete-document counts separately with the method, treatment of tables and notes, and any unextractable text. A parser’s approximation is not the editor’s counter. If the body is 17,200 and the file is 18,420, report “正文范围内；按基本版式全文超 420 字”, not a pass. Suggest planning against the tighter scope pending clarification; do not silently move evidence online.
 
+## Check the overlap ceiling
+
+F section 7 caps total text overlap (总文字复制比) at **5%**, and text reused from the authors’ own published papers counts. Ask the author for an existing similarity report and record its system, date and total figure; F does not name a detection system. Mark the item **not verified** without a report. Do not rewrite passages merely to lower the figure: reused text needs citation or the author’s own revision.
+
 ## Pair the front matter
 
 1. Inspect Chinese and English titles, summaries and keywords independently. The Chinese subtitle convention uses a long dash; English uses a colon with an initial capital thereafter. Do not add author lines to the anonymous upload.
@@ -26,7 +30,7 @@ Build two sets of author–year keys, from in-text citations and from the biblio
 
 - Check [blind files](../tjyj-anonymity/SKILL.md) and the guide’s four-person byline limit. For larger teams the guide suggests group authorship; the authors must resolve credit themselves.
 - Verify [AI disclosure](../tjyj-ai-disclosure/SKILL.md) and the [submission-time material inventory](../tjyj-replication/SKILL.md) separately. Do not mark either complete on the basis of manuscript text.
-- Direct the author to the journal’s online system. The copyright agreement requires the author’s own decision. Distinguish an automated reply after upload from an editorial receipt after format screening.
+- Direct the author to the journal’s online system. The copyright agreement (《论文著作权转让书》) requires the author’s own decision, but G item 6 treats choosing “不同意签署” as **withdrawing the submission** (“视为放弃向本刊投稿”). Tell the author this before they choose, and never tick the box for them. Distinguish an automated reply after upload from an editorial receipt after format screening.
 
 Return **blocking items**, **recommendations** and **not verified**, each keyed to a page or file. Report what the deterministic checker cannot see, especially the second language, both length scopes and actual author confirmations.
 

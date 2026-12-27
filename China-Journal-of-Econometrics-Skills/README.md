@@ -4,7 +4,7 @@ English | [简体中文](README.zh-CN.md) · [MIT](LICENSE) · [Official journal
 
 Twelve author self-checks for **China Journal of Econometrics** (CJoE), the Chinese-language journal sponsored by the Academy of Mathematics and Systems Science, Chinese Academy of Sciences. It is distinct from *Journal of Econometrics*. Skills are Chinese-first with English worked diagnostics.
 
-**Use this pack for checks, not authorship or peer review.** The [journal's AIGC statement](https://cjoe.cjoe.ac.cn/CN/column/item361.shtml) prohibits uploading submission or review material to public generative AI platforms. Do not supply a manuscript, reviewer correspondence or screenshots to a public model. Local installation does not guarantee local inference. Authors must retain control of scientific judgments and document permitted non-core assistance. The pack does not generate papers, hypotheses, core models, key results, conclusions or referee reports.
+**Use this pack for checks, not authorship or peer review.** The [journal's AIGC statement](https://cjoe.cjoe.ac.cn/CN/column/item361.shtml) prohibits uploading submission or review material to public generative AI platforms. (The statement page could not be independently re-checked on 2026-12-27; open it before relying on the details.) Do not supply a manuscript, reviewer correspondence or screenshots to a public model. Local installation does not guarantee local inference. Authors must retain control of scientific judgments and document permitted non-core assistance. The pack does not generate papers, hypotheses, core models, key results, conclusions or referee reports.
 
 ## Start without a manuscript
 
