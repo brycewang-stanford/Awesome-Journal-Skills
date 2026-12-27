@@ -29,12 +29,11 @@ Free sources only, by venue type
   ``fetch_abstracts.py``: it bills per request, and spending money is the maintainer's
   decision.
 
-**Almost no Chinese-language journal gets a subject vocabulary this way.** That is a
-measurement, not an assumption: 62 of the 114 state an ISSN in their own pack, and on
-2026-12-27 Crossref's journal endpoint knew three of them. Two are real (《中国软科学》 and
-Taiwan's 《組織與管理》); the third led to another publisher's articles (see
-``_FOREIGN_ISSN_PUBLISHERS``). The rest do not deposit article-level DOIs, and DBLP does
-not index them. Closing the gap means reading the journals' own sites (magtech, SUFE,
+**Few Chinese-language journals get a subject vocabulary this way.** That is a
+measurement, not an assumption: 76 of the 127 state an ISSN in their own pack, and on
+2026-12-27 Crossref's journal endpoint knew at least 11 of them. Two of the 11 led to another
+publisher's articles (see ``_FOREIGN_ISSN_PUBLISHERS``). The rest do not deposit
+article-level DOIs, and DBLP does not index them. Closing the gap means reading the journals' own sites (magtech, SUFE,
 CNKI-hosted, and several bespoke platforms), which is a different tool from this one.
 
 Resolution is exact or it does not happen

@@ -339,7 +339,7 @@ comparative-political-studies	american-journal-of-political-science	American Jou
 comparative-political-studies	british-journal-of-political-science	British Journal of Political Science	7	yes	depth	field	international
 comparative-political-studies	international-organization	International Organization	3	no	depth	field	international
 comparative-political-studies	world-politics	World Politics	3	yes	depth	field	international
-computer-science-journal	chinese-journal-of-computers	Chinese Journal of Computers	4	yes	depth	field	international
+computer-science-journal	chinese-journal-of-computers	Chinese Journal of Computers	4	yes	depth	field	china
 conext	sigcomm	SIGCOMM	31	yes	depth	field	international
 conext	imc	IMC	26	yes	depth	field	international
 conext	nsdi	NSDI	26	yes	depth	field	international
@@ -686,7 +686,7 @@ information-systems-research	mis-quarterly	MIS Quarterly	5	yes	depth	FT50 / UTD2
 informs-journal-on-computing	operations-research	Operations Research	12	no	depth	FT50 / UTD24	international
 informs-journal-on-computing	management-science	Management Science	7	no	depth	FT50 / UTD24	international
 informs-journal-on-computing	journal-of-communication	Journal of Communication	3	no	depth	field	international
-informs-journal-on-computing	journal-on-communications	Journal on Communications	2	no	depth	field	international
+informs-journal-on-computing	journal-on-communications	Journal on Communications	2	no	depth	field	china
 inquiry-into-economic-issues	economic-problems	经济问题	9	yes	breadth	field	china
 inquiry-into-economic-issues	macroeconomics	宏观经济研究	3	yes	breadth	field	china
 integration-of-constraint-programming-artificial-intelligence-and-operations-research	operations-research	Operations Research	5	yes	depth	FT50 / UTD24	international
@@ -824,7 +824,7 @@ journal-of-business-and-economic-statistics	quantitative-economics	Quantitative 
 journal-of-business-venturing	academy-of-management-journal	Academy of Management Journal	7	no	depth	FT50 / UTD24	international
 journal-of-business-venturing	entrepreneurship-theory-and-practice	Entrepreneurship Theory and Practice	6	yes	depth	field	international
 journal-of-business-venturing	strategic-management-journal	Strategic Management Journal	2	no	depth	FT50 / UTD24	international
-journal-of-cad-and-computer-graphics	chinese-journal-of-computers	Chinese Journal of Computers	2	yes	depth	field	international
+journal-of-cad-and-computer-graphics	chinese-journal-of-computers	Chinese Journal of Computers	2	yes	depth	field	china
 journal-of-cad-and-computer-graphics	cvpr	CVPR	2	no	depth	field	international
 journal-of-cad-and-computer-graphics	siggraph	SIGGRAPH	2	no	depth	field	international
 journal-of-chengdu-sport-university	china-sport-science	体育科学	2	yes	breadth	field	china
@@ -1017,7 +1017,7 @@ journal-of-shanghai-university-of-sport	china-sport-science-and-technology	中�
 journal-of-shanxi-university-of-finance-and-economics	business-management-journal	经济管理	4	no	breadth	field	china
 journal-of-software	fse	FSE	3	no	depth	field	international
 journal-of-software	icse	ICSE	3	no	depth	field	international
-journal-of-software	chinese-journal-of-computers	Chinese Journal of Computers	2	yes	depth	field	international
+journal-of-software	chinese-journal-of-computers	Chinese Journal of Computers	2	yes	depth	field	china
 journal-of-sports-research	sports-and-science	体育与科学	3	yes	breadth	field	china
 journal-of-sports-research	journal-of-shanghai-university-of-sport	上海体育大学学报	2	yes	breadth	field	china
 journal-of-systems-engineering	management-science-cn	管理科学	6	no	breadth	field	china
@@ -1051,7 +1051,7 @@ journal-of-world-economy	journal-of-economic-literature	Journal of Economic Lite
 journal-of-world-economy	economic-problems	经济问题	2	no	breadth	field	china
 journal-of-world-economy	world-economic-studies	世界经济研究	2	no	breadth	field	china
 journal-of-wuhan-sports-university	journal-of-chengdu-sport-university	成都体育学院学报	2	yes	breadth	field	china
-journal-on-communications	acta-electronica-sinica	Acta Electronica Sinica	2	yes	depth	field	international
+journal-on-communications	acta-electronica-sinica	Acta Electronica Sinica	2	yes	depth	field	china
 journal-on-communications	infocom	INFOCOM	2	no	depth	field	international
 kdd	icdm	ICDM	7	yes	depth	field	international
 kdd	wsdm	WSDM	7	yes	depth	field	international

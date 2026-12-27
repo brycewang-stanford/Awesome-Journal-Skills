@@ -161,7 +161,7 @@ def jaccard(left: frozenset[str], right: frozenset[str]) -> float:
     if not left or not right:
         return 0.0
     intersection = len(left & right)
-    union = len(left | right)
+    union = len(left) + len(right) - intersection
     return intersection / union if union else 0.0
 
 
@@ -175,7 +175,14 @@ def find_pairs(docs: list[SkillDoc], top: int) -> list[ClonePair]:
         if len(grouped_docs) < 2:
             continue
         for left, right in itertools.combinations(grouped_docs, 2):
+            # Two sets of very different size cannot overlap much: the smaller size over
+            # the larger bounds the score, and a pair under the bar needs no comparison.
+            sizes = sorted((len(left.shingles), len(right.shingles)))
+            if len(heap) == top and sizes[0] < heap[0][0] * sizes[1]:
+                continue
             score = jaccard(left.shingles, right.shingles)
+            if len(heap) == top and score < heap[0][0]:
+                continue
             pair = ClonePair(score, group, left.path, right.path)
             item = (score, rel(left.path), rel(right.path), pair)
             if len(heap) < top:

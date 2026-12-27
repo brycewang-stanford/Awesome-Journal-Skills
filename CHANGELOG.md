@@ -47,6 +47,8 @@ project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - **FT50 labels follow the April 2026 revision:** Academy of Management Annals, American
   Sociological Review and Psychological Science added; Human Relations, Journal of
   Business Ethics and Organization Studies removed.
+- `gen_venue_index.py` needs about a fifth of the CPU time it did and `clone_audit.py` a
+  third; their output is the same.
 - UAI moved to its 2027 call. COLM and EMNLP record what is announced for 2027 and keep
   the 2026 rules, labelled as the last published call.
 
@@ -63,6 +65,10 @@ project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   pairs), *Chem* and *Joule* share a publisher in parentheses, and six sport-science
   journals named each other in their descriptions. With more candidates to rank, R@10
   from a bare title is 65.4% (was 65.7%).
+- **Thirteen Chinese journals were indexed as international**, so `match_venues.py --region
+  china` skipped them: ten in computer science (《计算机学报》, 《软件学报》 and others),
+  《财贸经济》, 《中国管理科学》 and 《系统工程学报》. `audit_repo.py` now requires the label for
+  every pack that states a CN serial number.
 - **Bundle routers now name every profile.** In four bundles, 256 profiles were installed but
   never recommended, because the router skill did not list them. `audit_repo.py` now
   checks this.

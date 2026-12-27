@@ -247,17 +247,17 @@ class TestDeriveKeywords(unittest.TestCase):
 
 class TestRedundancy(unittest.TestCase):
     def test_a_word_already_inside_a_picked_phrase_is_redundant(self):
-        self.assertTrue(v._redundant("experiment", ["natural experiment"]))
+        self.assertTrue(v.PickedTerms(["natural experiment"]).covers("experiment"))
 
     def test_a_phrase_containing_a_picked_word_is_redundant(self):
-        self.assertTrue(v._redundant("natural experiment", ["experiment"]))
+        self.assertTrue(v.PickedTerms(["experiment"]).covers("natural experiment"))
 
     def test_cjk_overlap_is_by_substring(self):
         # The over-generated grams of one phrase would otherwise fill the slate.
-        self.assertTrue(v._redundant("金融学", ["金融学院"]))
+        self.assertTrue(v.PickedTerms(["金融学院"]).covers("金融学"))
 
     def test_unrelated_terms_are_not_redundant(self):
-        self.assertFalse(v._redundant("liquidity", ["natural experiment"]))
+        self.assertFalse(v.PickedTerms(["natural experiment"]).covers("liquidity"))
 
 
 class TestDiscoverCjkVocab(unittest.TestCase):

@@ -63,6 +63,16 @@ CHINA = {
     "Journal-of-World-Economy-Skills", "Nankai-Business-Review-Skills",
     "Social-Sciences-in-China-Skills", "Sociological-Studies-Skills",
     "Accounting-Research-Skills",
+    "Finance-and-Trade-Economics-Skills", "Chinese-Journal-of-Management-Science-Skills",
+    "Journal-of-Systems-Engineering-Skills",
+    # Computer science
+    "Acta-Automatica-Sinica-Skills", "Acta-Electronica-Sinica-Skills",
+    "Chinese-Journal-of-Computers-Skills", "Computer-Science-Journal-Skills",
+    "Journal-of-CAD-and-Computer-Graphics-Skills",
+    "Journal-of-Computer-Research-and-Development-Skills", "Journal-of-Software-Skills",
+    "Journal-on-Communications-Skills",
+    "Pattern-Recognition-and-Artificial-Intelligence-Skills",
+    "Scientia-Sinica-Informationis-Skills",
 }
 
 # Indicative tier for well-known flagships (approximate; not a ranking claim).
@@ -908,22 +918,43 @@ def candidate_terms(text: str) -> Counter:
     return counts
 
 
-def _redundant(term: str, picked: list[str]) -> bool:
-    """True when `term` adds nothing over an already-picked term.
+def _substrings(text: str) -> set[str]:
+    return {text[i:j] for i in range(len(text)) for j in range(i + 1, len(text) + 1)}
+
+
+class PickedTerms:
+    """The terms already picked for one venue, indexed so overlap is a set lookup.
 
     Latin terms overlap by whole word ('natural experiment' subsumes 'experiment');
     CJK n-grams overlap by substring, since the over-generated grams of one phrase
     would otherwise fill the whole keyword slate.
     """
-    for other in picked:
-        if term == other:
+
+    def __init__(self, terms: tuple | list = ()):
+        self.order: list[str] = []
+        self._terms: set[str] = set()
+        self._words: set[str] = set()       # every word of every picked term
+        self._cjk: set[str] = set()
+        self._cjk_parts: set[str] = set()   # every substring of every picked CJK term
+        for term in terms:
+            self.add(term)
+
+    def add(self, term: str) -> None:
+        self.order.append(term)
+        self._terms.add(term)
+        self._words.update(term.split())
+        if _CJK_RUN.fullmatch(term):
+            self._cjk.add(term)
+            self._cjk_parts |= _substrings(term)
+
+    def covers(self, term: str) -> bool:
+        """True when `term` adds nothing over an already-picked term."""
+        if term in self._terms or term in self._words:
             return True
-        if _CJK_RUN.fullmatch(term) and _CJK_RUN.fullmatch(other):
-            if term in other or other in term:
-                return True
-        elif term in other.split() or other in term.split():
+        if any(word in self._terms for word in term.split()):
             return True
-    return False
+        return bool(_CJK_RUN.fullmatch(term)) and (
+            term in self._cjk_parts or not self._cjk.isdisjoint(_substrings(term)))
 
 
 DF_CEILING = 0.35  # a term in >35% of venues cannot separate them
@@ -973,12 +1004,12 @@ def derive_keywords(docs: dict[str, str], top_n: int = 300) -> dict[str, list[st
                 score *= 1 + 0.25 * (len(term) - 2)
             scored.append((score, term))
         scored.sort(key=lambda x: (-x[0], x[1]))
-        picked: list[str] = []
+        picked = PickedTerms()
         for _, term in scored:
-            if _redundant(term, picked):
+            if picked.covers(term):
                 continue
-            picked.append(term)
-            if len(picked) >= top_n:
+            picked.add(term)
+            if len(picked.order) >= top_n:
                 break
-        out[vid] = picked
+        out[vid] = picked.order
     return out

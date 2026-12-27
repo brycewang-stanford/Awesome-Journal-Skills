@@ -56,13 +56,13 @@ measurement from its rarity among editorial prose.
 Three things follow that a reader should hold on to:
 
 - **Not every venue has one.** As committed, the subject vocabulary reaches 604 of the
-  758 venues — 96% of the international journals, 86% of the conference series, and only
-  **2** of the 114 Chinese-language journals. That last figure is a measurement, not a
-  shrug: 62 of those journals state an ISSN in their own pack, and on 2026-12-27 Crossref
-  knew three of them. One of the three led to another publisher's articles registered
-  under 《科学学研究》's ISSN, and is refused. Closing that gap means reading the journals'
-  own sites, which is a different tool. Resolution is exact or it does not happen, so
-  those venues compete on prose alone against neighbours that have both, which is a
+  758 venues — 98% of the international journals, 86% of the conference series, and only
+  **8** of the 127 Chinese-language journals. That last figure is a measurement, not a
+  shrug: 76 of those journals state an ISSN in their own pack, and on 2026-12-27 Crossref
+  knew at least 11 of them. Two of the 11 (《科学学研究》 and 《当代经济科学》) led to
+  another publisher's articles registered under the journal's ISSN, and are refused.
+  Closing that gap means reading the journals' own sites, which is a different tool.
+  Resolution is exact or it does not happen, so those venues compete on prose alone against neighbours that have both, which is a
   real asymmetry in the ranking. `tools/match_venues.py` marks such a candidate with `°`
   and says so in a warning rather than letting the gap pass as a fit judgement. On the
   gold set it costs them nothing measurable (R@10 unchanged at 70.0%), which is a reason

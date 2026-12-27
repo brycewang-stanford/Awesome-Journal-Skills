@@ -117,6 +117,16 @@ class TestUnroutedProfiles(unittest.TestCase):
             audit_repo.unrouted_profiles(text, ["chem", "nature", "nature-materials"]), ["nature"])
 
 
+class TestUnlabelledChinaPacks(unittest.TestCase):
+    def test_a_cn_serial_number_requires_the_china_label(self):
+        packs = {
+            "Journal-of-Software-Skills": "ISSN 1000-9825，CN 11-2560/TP",      # labelled
+            "New-Journal-Skills": "**CN 11-1234/F**",
+            "ACM-CCS-Skills": "CNS and ISSN 1002-1234 are not CN numbers",
+        }
+        self.assertEqual(audit_repo.unlabelled_china_packs(packs), ["New-Journal-Skills"])
+
+
 class TestUnsafeYamlScalar(unittest.TestCase):
     def test_values_a_strict_yaml_reader_rejects_or_truncates(self):
         for bad in ("Use when judging KDD papers: per-review rebuttal", "Use when the title ends in:",

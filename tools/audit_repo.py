@@ -14,7 +14,7 @@ import sys
 import urllib.parse
 from pathlib import Path
 
-from venue_lib import BUNDLES
+from venue_lib import BUNDLES, CHINA
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -569,6 +569,31 @@ def unrouted_profiles(router_text: str, slugs: list[str]) -> list[str]:
             if not re.search(rf"(?<![\w-]){re.escape(s)}(?![\w-])", router_text)]
 
 
+# A mainland serial number, "CN 11-2560/TP". Every Chinese-language journal has one.
+_CN_SERIAL = re.compile(r"\bCN\s?\d{2}-\d{4}")
+
+
+def unlabelled_china_packs(pack_text: dict[str, str]) -> list[str]:
+    """Depth packs that state a CN serial number but are not in ``venue_lib.CHINA``."""
+    return sorted(name for name, text in pack_text.items()
+                  if name not in CHINA and name not in BUNDLES and _CN_SERIAL.search(text))
+
+
+def check_china_packs(errors: list[str]) -> None:
+    """A pack missing from CHINA is indexed as international, and `--region china` skips it.
+
+    Thirteen journals were, among them 《计算机学报》 and 《中国管理科学》.
+    """
+    texts = {}
+    for source_map in sorted(ROOT.glob("*-Skills/resources/official-source-map.md")):
+        pack = source_map.parents[1]
+        readme = pack / "README.md"
+        texts[pack.name] = source_map.read_text(encoding="utf-8", errors="replace") + (
+            readme.read_text(encoding="utf-8", errors="replace") if readme.exists() else "")
+    for name in unlabelled_china_packs(texts):
+        errors.append(f"{name}: states a CN serial number but is not in venue_lib.CHINA")
+
+
 def check_bundle_routers(errors: list[str]) -> None:
     """A bundle's router must name every profile, or it can never recommend it.
 
@@ -914,6 +939,7 @@ def main() -> int:
     check_pack_documentation(errors)
     check_source_maps(errors)
     check_skill_frontmatter(errors)
+    check_china_packs(errors)
     check_bundle_routers(errors)
     check_showcase(errors)
     check_hero_assets(errors)

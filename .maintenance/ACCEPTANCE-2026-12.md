@@ -47,5 +47,5 @@ Preflight on 12 unseen real papers: 3 false of 45 FAILs, against 137 of 185 befo
   vocabularies. The other 591 were kept as committed; a full harvest is still due. Four
   matched venues have none: *Journal of Computer Research and Development*, *Harvard Law
   Review*, *Yale Law Journal* and *Journal of Machine Learning Research*.
-- Ten Chinese computer-science journals (discipline `cs-ai (CN journal)`, e.g. 《计算机学报》)
-  have region `international` in the venue index, so region counts and filters miss them.
+- Done after this note was written: Chinese journals labelled `international` in the venue
+  index (ten in computer science, plus 《财贸经济》, 《中国管理科学》 and 《系统工程学报》).
