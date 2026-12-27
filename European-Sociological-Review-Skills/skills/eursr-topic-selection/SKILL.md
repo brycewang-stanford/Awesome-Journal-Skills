@@ -45,9 +45,11 @@ A strong ESR paper usually clears all four:
 
 - **Article** — full quantitative study, portable mechanism, ~8,000 words (incl. endnotes + references).
 - **Comment/Reply** — a focused, rigorous critique of or reply to a published ESR piece; engage the
-  original on its own terms; do not smuggle a new study into a Comment.
+  original on its own terms; do not smuggle a new study into a Comment. Submit through ScholarOne; ESR does
+  not require sending it to the original authors first.
 - **Data Brief** — showcase a data source's sociological potential and describe its design, sampling,
-  and questionnaire content so it can become a key reference; not a vehicle for a full causal argument.
+  and questionnaire content so it can become a key reference; not a vehicle for a full causal argument. It is a
+  standard-length article, and ESR asks authors to contact the Editorial Office before proposing one.
 
 ## Fit-screening signals (will an ESR editor send it out?)
 

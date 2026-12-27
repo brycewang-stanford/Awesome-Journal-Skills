@@ -19,17 +19,31 @@ limit. Verify volatile specifics on the official page before relying on them.
 ## Process facts (verify volatile items on the official page)
 
 - **Owner / publisher:** UNC Chapel Hill (Dept. of Sociology) / **Oxford University Press**.
-- **Portal:** **ScholarOne Manuscript Central** (`mc.manuscriptcentral.com/sf`); Word or .odt.
+- **Portal:** **ScholarOne Manuscript Central** (`mc.manuscriptcentral.com/sf`); main document in Word or .odt
+  (not PDF or LaTeX). No journal formatting is needed at first submission; SF strongly prefers tables and
+  figures in line with the text.
 - **Review model:** **double-anonymized** — anonymize the manuscript; all identifying info on a
-  **separate title page**.
+  **separate title page**, which also carries the acknowledgements and the **abstract**.
 - **Length:** **≤ 10,000 words including text, endnotes, and references** (references count).
-- **Exhibits:** **≤ 10 tables and figure panels**; supplementary materials **≤ 10 pages**.
-- **Style:** **Chicago Manual of Style, 17th ed.** (author-date) required at final submission.
-- **Data availability statement:** **required** for publication (see `sf-data-and-transparency`).
+- **Exhibits:** **≤ 10 tables and figure panels**; supplementary materials **≤ 10 pages**,
+  mainly tables and figures, submitted with the manuscript.
+- **Style:** **Chicago Manual of Style, 17th ed.** (author-date) required at final submission; any readable
+  style is fine at first submission.
+- **Data availability statement:** authors are **required** to include one in the paper; the page does not say
+  it is checked at first submission, so include it now (see `sf-data-and-transparency`).
+- **AI:** disclose any AI use both in the **cover letter** and in the **Methods or Acknowledgements**
+  section; AI tools cannot be authors. In the anonymized file use the Methods section.
+- **Cover letter:** must also disclose, with copies, any similar or related preprint, dissertation or
+  paper by the same authors, and how this manuscript differs. Preprints do not bar submission.
+- **Conflicts of interest:** declared for all authors at submission, including whether an editor or board
+  member is an author.
+- **Human subjects:** a Methods statement naming the approving ethics body, or explaining the exemption,
+  plus informed consent.
 - **ORCID:** encouraged for authors at submission.
 - **Fee:** **$50 non-refundable** processing fee (**$20** for manuscripts written solely by students);
-  **no page charges** (post-acceptance OA APCs apply only if you choose Creative Commons — 待核实 amounts).
-  *(Fee/no-page-charges verified 2026-06-22; re-confirm current OUP amounts before payment.)*
+  no page charges were stated in June 2026 (not re-confirmed since; post-acceptance OA APCs apply only if you choose Creative Commons — 待核实 amounts).
+  *(Fee re-verified 2026-12-27.)* It is also charged on desk rejections, and review does not start until
+  it is paid.
 
 ## Preflight checklist
 
@@ -37,7 +51,7 @@ limit. Verify volatile specifics on the official page before relying on them.
 - [ ] **≤ 10,000 words including text, endnotes, AND references** (recount with references)
 - [ ] **≤ 10 tables and figure panels** total (count multi-panel figures by panel)
 - [ ] Supplementary materials ≤ 10 pages
-- [ ] Abstract present, in English, **no references** (length 待核实 — ~150-200 words is safe)
+- [ ] Abstract on the title page, **no references** (no length limit is stated)
 
 ### Anonymity (double-anonymized)
 - [ ] No author names, affiliations, acknowledgements, or funding details in the manuscript
@@ -47,7 +61,9 @@ limit. Verify volatile specifics on the official page before relying on them.
 - [ ] Funding sources entered in the ScholarOne fields (not the manuscript)
 
 ### Format & metadata
-- [ ] **Chicago 17th author-date** formatting; one consistent citation style
+- [ ] One consistent, readable citation style (**Chicago 17th author-date** only at final submission)
+- [ ] Main document is Word or .odt; tracked changes accepted; tables and figures in line with the text
+- [ ] AI use disclosed in the cover letter and the Methods section; related papers and preprints listed
 - [ ] ORCID ready for authors
 - [ ] Figures/tables self-contained and accessible (see `sf-tables-figures`)
 
@@ -83,8 +99,9 @@ it lists as *not checked* still needs the manual items below.
 - Counting words **without** references and missing the real 10,000-word cap
 - Discovering an 11th panel at upload (count panels, not figures)
 - Leaving acknowledgements/funding/self-references in the manuscript (breaks anonymity)
-- Formatting to ASA or an in-house style instead of Chicago 17th author-date
+- Formatting the **final** version to ASA or an in-house style instead of Chicago 17th author-date
 - Submitting without the required data availability statement
+- Using AI tools without disclosing them in both required places
 - Budgeting the wrong fee (it is $50 / $20-student, not ASR's $25 or AJS's $30)
 
 ## Desk-reject triage before upload
@@ -98,7 +115,10 @@ failures. Triage in priority order — the first failure a screener sees ends th
 | Panels | ≤ 10 tables + figure panels combined | An 11th panel hides in a multi-panel figure |
 | Anonymity | No names/affil/acks/funding in text | Self-references or metadata leak identity |
 | Title page | Separate file holds identifying info | Identity baked into the manuscript file |
-| Data statement | Present and concrete | Missing or "available on request" only |
+| Fee | $50 / $20 paid | Unpaid: review does not start |
+
+This table is a working aid; the guidelines do not publish desk-reject criteria. A data availability
+statement is required in the paper, so include it now even though it is not a stated screening check.
 
 Calibration (hedged): the fee is reported as roughly $50 ($20 student-only), the portal is ScholarOne,
 and the style is Chicago 17th author-date — fees, abstract limits, and OA terms are the volatile items
@@ -113,7 +133,7 @@ footnote names a grant. Fix: trim citations under 10,000, fold two tables into o
 move the acknowledgement to the title page. Now it survives.
 
 Referee fixes: "desk-rejected for length" → recount *with* references and endnotes; "anonymity
-compromised" → strip file metadata and neutralize self-citations to "Author (year)".
+compromised" → strip file metadata and word self-citations in the third person.
 
 ## Output format
 
@@ -121,7 +141,8 @@ compromised" → strip file metadata and neutralize self-citations to "Author (y
 【Length】≤ 10,000 words INCLUDING references? [Y/N] (count)
 【Exhibits】≤ 10 tables + figure panels? supplement ≤ 10pp? [Y/N]
 【Anonymized】text + self-refs + metadata clean; title page separate? [Y/N]
-【Chicago 17th + ORCID】[Y/N]
+【Word/.odt file + readable citation style + ORCID】[Y/N]
+【Cover letter】AI use + related papers disclosed? [Y/N/NA]
 【Data availability statement】included? [Y/N]
 【Fee】$50 / $20-student ready? [Y/N]
 【Next】await decision → sf-rebuttal on R&R

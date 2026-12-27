@@ -1,6 +1,6 @@
 {
   "name": "socc-skills",
-  "description": "A 12-skill depth pack for the ACM Symposium on Cloud Computing (SoCC), the only conference jointly sponsored by ACM SIGMOD and SIGOPS: the systems+data intersection of cloud research, the two-round-per-year deadline model with a rebuttal, dual-anonymous acmart/sigconf submission, systems-building and measurement/experience papers alike, cloud-economics and data-market scope, and ACM artifact/reproducibility badging. Grounded in the SoCC 2026 (Singapore) and SoCC 2025 calls, acmsocc.org, ACM DL, and dblp checked on 2026-07-09.",
+  "description": "A 12-skill depth pack for the ACM Symposium on Cloud Computing (SoCC), the only conference jointly sponsored by ACM SIGMOD and SIGOPS: the systems+data intersection of cloud research, per-edition submission rounds (two in 2026) with a rebuttal, dual-anonymous acmart/sigconf submission, systems-building and measurement/experience papers alike, cloud-economics and data-market scope, and ACM artifact/reproducibility badging. Grounded in the SoCC 2026 (Singapore), 2025 and 2024 calls on acmsocc.org, re-checked on 2026-12-27, plus ACM DL and dblp.",
   "version": "1.2.0",
   "author": {
     "name": "Bryce Wang",

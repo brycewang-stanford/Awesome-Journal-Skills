@@ -27,9 +27,10 @@ description: Use when applying the Journal of Economic Theory (JET) house style 
   out of the reference list.**
 - **Abstract / keywords / Highlights.** Keep the abstract to **250 words or fewer**, supply **1-7
   English keywords**, and include Highlights only if you can make **3-5 bullets** of **85 characters or
-  fewer** each. JEL codes are optional metadata rather than a substitute for clear keywords.
-- **Generative-AI disclosure** belongs in the submission, not the prose; reviewers/editors are barred
-  from using such tools — write so a human expert can follow every step.
+  fewer** each. The February 2024 Guide also asks for up to 6 JEL codes (current
+  wording not readable), so supply them alongside clear keywords.
+- **Generative-AI disclosure** goes in its own section before the reference list if such tools were used in
+  preparing the manuscript; reviewers/editors may not upload your manuscript to such tools — write so a human expert can follow every step.
 
 ## Prose targets
 

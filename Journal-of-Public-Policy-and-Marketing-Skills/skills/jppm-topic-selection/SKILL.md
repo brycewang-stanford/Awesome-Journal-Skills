@@ -37,7 +37,7 @@ The trap that catches the most teams: a rigorous consumer experiment whose "poli
 - **Anchor in the regulatory record.** Read the actual rule, guidance document, or complaint (FTC Act §5 cases, FDA labeling rules, CFPB actions, FTC Green Guides, COPPA, state privacy statutes). Topics sharpen fast once you know what is already mandated versus contested.
 - **Pick the contested margin.** Evaluating a settled rule is history; evaluating the margin under debate (extension, format, threshold, enforcement) is a contribution.
 - **Plan the counterfactual early.** If the topic is a policy evaluation, ask now whether a credible comparison exists (staggered adoption, eligibility cutoff, exempt segment). No counterfactual, no paper.
-- **Check the special-issue calendar.** JPP&M runs themed calls (e.g., misinformation, AI and consumer protection); a matching call raises fit and reviewer sympathy — check the AMA page for open calls.
+- **Check the special-issue calendar.** JPP&M runs themed calls (e.g., misinformation, AI and consumer protection); a matching call raises fit and reviewer sympathy — check the AMA page for open calls. Listed on 2026-12-27: "Advancing Wiser Consumption and Innovation," submission window January 1 to April 5, 2027.
 - **Draft the Policy Contribution Statement as a go/no-go memo** before investing in data.
 
 ## Checklist

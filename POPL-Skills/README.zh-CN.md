@@ -9,24 +9,23 @@ informal-to-formal 论证坡道、在 full double-blind 下通过每年唯一的
 让机械化证明开发以零 `admit` 通过 artifact evaluation，最终以 **PACMPL Issue POPL**
 期刊论文的形式发表并在 1 月的会议上报告。
 
-官方依据核验日期：**2026-07-08**。已核验 POPL 2027 research-papers call 与
-important-dates 页面（popl27.sigplan.org）、POPL 2027 与 POPL 2026 会议站点、
-POPL 2025/2026 artifact-evaluation track、ACM Digital Library 上的 PACMPL 期刊与
-各期页面，以及每个 exemplar 的 dblp 记录。核验环境中对 sigplan.org 与
-conf.researchr.org 的直接抓取返回 HTTP 403，因此官方页面通过搜索引擎对精确 URL 的
-渲染读取，并与 ACM DL、dblp 交叉核对。完整证据链（含所有 待核实 条目）见
+官方依据核验日期：**2026-12-27**，直接读取官方页面：POPL 2027 research-papers call 与
+FAQ、important dates、组委会、artifact track、HotCRP 首页，以及 POPL 2026 papers track。
+ACM Digital Library 上的 PACMPL 页面与各 exemplar 的 dblp 记录最近一次读取为
+2026-07-08（ACM DL 拒绝自动抓取）。完整证据链（含所有 待核实 条目）见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
-**内置的时间警告：** POPL 2027 的投稿截止是 **2026 年 7 月 9 日 11:59 PM AoE ——
-仅在上述核验日期之后一天**。任何在该日期附近使用本包的 agent，都必须先打开
-live 页面确认窗口是否仍然开放，再向作者给出建议。
+**时间状态：** POPL 2027 的投稿截止 **2026 年 7 月 9 日 11:59 PM AoE 已过**，核验当日
+尚无 POPL 2028 征稿。下述 POPL 2027 规则是最新公布的规则；不要把其日期外推到
+POPL 2028。
 
 ## POPL 的结构性特征
 
 以下六条经核验的机制驱动了本包的绝大部分建议：
 
 - **7 月截稿、1 月开会。** POPL 2027（第 54 届）：论文 2026 年 7 月 9 日经
-  `popl27.hotcrp.com` 截稿，**没有 abstract deadline**；通知 2026 年 10 月 5 日；
+  `popl27.hotcrp.com` 截稿，**没有 abstract deadline**；author response 为 9 月 7-10 日，通知 10 月 5 日，修订截止
+  10 月 26 日，camera-ready 2026 年 11 月 30 日；
   会议 2027 年 1 月 10-16 日在墨西哥城 Hilton Mexico City Reforma 举行。每年只有
   一个截稿；秋季属于修订、artifact 与差旅。
 - **Full double-blind，且明确区别于自身历史。** 自 POPL 2023 起采用 *full*
@@ -36,22 +35,25 @@ live 页面确认窗口是否仍然开放，再向作者给出建议。
   须在指定期限前向 Review Committee 提交令其满意的修订版，"否则有被拒风险"。
 - **25 页正文预算与明示的处罚。** 正文（不含参考文献）至多 25 页，使用单栏
   acmart/`acmsmall` PACMPL 版式（10 pt 字号 / 12 pt 行距）；版式偏离是
-  **summary rejection** 的直接依据，且不接受 Word。
+  **summary rejection** 的直接依据，且不接受 Word。附录一律作为补充材料上传，不得放进
+  主 PDF。
 - **证明 artifact 是本会的原生 artifact。** Artifact evaluation 面向有条件录用
-  论文、按邀请进行；徽章为 Artifacts Evaluated - Functional、Artifacts Evaluated -
+  论文、按邀请进行，采用单盲；2027 年推荐虚拟机镜像、不推荐 Docker。徽章为 Artifacts Evaluated - Functional、Artifacts Evaluated -
   Reusable、Artifacts Available（Zenodo/ACM DL 存档快照）。AE 页面以 Coq/Isabelle
   证明库作为 reusable artifact 的自有示例，并要求 reusable 证明必须完整——
   **Coq/Rocq 中不得有 `admit`，Lean/Isabelle 中不得有 `sorry`**。
 - **一个出版期刊的会议。** 录用论文以 PACMPL（Proceedings of the ACM on
   Programming Languages）Issue POPL 形式发表：Vol 2 = 2018、Vol 7 = 2023、
   Vol 10 = 2026（2026 年 1 月 8 日出版，2675 页）。PACMPL 为 Gold Open Access；
-  APC 为 400 美元，SIGPLAN 为无力支付的作者兜底，且 ACM 自 2026 年 1 月 1 日起
-  全面开放获取。
+  ACM Open 机构作者免费，否则 2027 年会议的 APC 为 500 美元（ACM/SIG 会员）或 750 美元
+  （非会员）。
 
 同样经核验：至多 10% 的录用论文可评为 Distinguished Papers；POPL 2026（第 53 届）
 于 2026 年 1 月 11-17 日在法国 Rennes 举行，CPP 共址（2027 年同样如此）；POPL 由
-SIGPLAN 主办、SIGACT 与 SIGLOG 协办。POPL 2027 的 author-response 窗口、修订
-截止与主席名单在核验时未能渲染，均记入 待核实。
+SIGPLAN 主办、SIGACT 与 SIGLOG 协办。POPL 2027 从 585 篇投稿中录用 108 篇；General
+Chair 为 Armando Solar-Lezama，Program Chair 为 Sharon Shoham。2027 年新规：机械化证明
+应随投稿上传（投稿时未提供的证明不得在 author response 中补交）；除豁免情形外，每篇论文须登记一位
+资深作者为 reserve reviewer。
 
 ## 十二个 skills
 
@@ -94,9 +96,8 @@ SIGPLAN 主办、SIGACT 与 SIGLOG 协办。POPL 2027 的 author-response 窗口
 
 ## Resources
 
-- [`resources/official-source-map.md`](resources/official-source-map.md)——12 条
-  带日期的官方来源、已核验事实清单、待核实登记表，以及针对 403 封锁站点的
-  访问方式说明。
+- [`resources/official-source-map.md`](resources/official-source-map.md)——17 条
+  带日期的官方来源、已核验事实清单、待核实登记表、访问方式说明，以及机器可读规则块。
 - [`resources/exemplars/library.md`](resources/exemplars/library.md)——6 篇经
   dblp/ACM DL 核验的里程碑论文，从 Cousot & Cousot 1977 到 PACMPL 2(POPL) 的
   RustBelt，外加 LICS/JCSS/FPCA/CGO 误归属陷阱。
@@ -146,9 +147,7 @@ benchmark 表撑起，投 PLDI；证据是用户研究或语料分析，投 OOPS
 
 ## 维护说明
 
-- 以上所有带日期的事实都是 **2026-07-08 的单周期快照**，且多数经搜索渲染读取
-  （直接抓取被封锁）。在依据任何截稿、页数或徽章规则行动前，先打开 live CFP。
-- 2026 年 7 月 9 日是 POPL 2027 的截稿，不是自然规律；不要外推到后续周期，
-  未渲染的 response 窗口与修订截止在直接打开 dates 页面之前一律视为未知。
+- 以上所有带日期的事实都是**单周期快照**；POPL 2027 的机制于 2026-12-27 直接读取。在依据任何截稿、页数或徽章规则行动前，先打开 live CFP。
+- 2026 年 7 月 9 日是 POPL 2027 的截稿，不是自然规律；不要外推到后续周期。
 - 主席名单、HotCRP 实例、徽章措辞与 double-blind 机制均为逐届决定；source map
   的易变项清单说明了每年需要复查什么。

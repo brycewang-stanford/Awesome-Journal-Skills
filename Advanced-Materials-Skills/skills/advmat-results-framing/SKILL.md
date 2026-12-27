@@ -1,6 +1,6 @@
 ---
 name: advmat-results-framing
-description: Use when an Advanced Materials result is sound but its central advance and significance are not yet sharp, or when a Communication's opening paragraph must double as its abstract. Structures the one-advance narrative; does not run characterization or design figures.
+description: Use when an Advanced Materials result is sound but its central advance and significance are not yet sharp, or when the abstract and opening paragraph bury it. Structures the one-advance narrative; does not run characterization or design figures.
 ---
 
 # Advanced Materials Results Framing (advmat-results-framing)
@@ -10,14 +10,14 @@ description: Use when an Advanced Materials result is sound but its central adva
 - You have the data but the "why this is an advance" is fuzzy
 - The draft reads like a chronological synthesis-then-characterization log, not one argument
 - You have several results and have not chosen the headline advance
-- You are writing a Communication and must fold the abstract into the opening paragraph
+- The abstract (at most 200 words) or the opening paragraph does not state the advance
 - `advmat-scope-fit` returned Adv. Mater. but flagged the impact framing as weak
 
 ## The one-advance discipline
 
 An Adv. Mater. paper is organized around **one central advance** — a new material, a new mechanism, or a new property regime. Everything else is support.
 
-- **Primary advance** — the single sentence the title and abstract (or opening paragraph) both encode.
+- **Primary advance** — the single sentence the title and abstract both encode.
 - **Supporting results** — the structure–property evidence and the device demonstration that establish the advance.
 - **Everything else** — process-optimization sweeps, ancillary characterization, secondary samples → Supporting Information (see `advmat-supplementary`).
 
@@ -33,9 +33,9 @@ Materials referees reward a clean causal chain. Frame the paper so each link is 
 
 The advance lives at whichever link is genuinely new; name it, and show the chain holds end to end. A paper that jumps from structure to a device metric without the property mechanism in between invites the "why does it work?" rejection.
 
-## The opening (Communication: opening paragraph = abstract)
+## The abstract and the opening paragraph
 
-In a Communication, there is no separate abstract — the **first paragraph carries the significance and must read as a self-contained mini-paper**. A reliable four-move pattern (also the model for a Research Article abstract):
+Every research and review type carries an abstract of at most 200 words. The abstract, and then the **first paragraph, must carry the significance and read as a self-contained mini-paper**. (Older Communications had no separate abstract; that article type is no longer listed.) A reliable four-move pattern for both:
 
 1. **The materials context** — one or two sentences a non-specialist materials scientist understands.
 2. **The open problem / limitation** — the trade-off, instability, or missing material that has blocked progress.
@@ -60,7 +60,7 @@ Do not open with a paragraph-long literature tour. The advance should appear in 
 - [ ] Title encodes the advance (new material/mechanism/property), not just the topic
 - [ ] Structure → property → function chain is explicit and unbroken
 - [ ] Opening / abstract reaches the advance within the first paragraph
-- [ ] For a Communication, the opening paragraph stands alone as the abstract
+- [ ] Abstract stands alone in at most 200 words
 - [ ] Significance tied to a design rule or trade-off it changes, not asserted
 - [ ] Supporting results genuinely reinforce the primary advance; the rest is in the SI
 
@@ -70,7 +70,7 @@ Do not open with a paragraph-long literature tour. The advance should appear in 
 - Metric-first framing with no new material science behind the number
 - A structure-to-device leap that skips the property mechanism
 - Overclaiming applications the material has not been shown to enable
-- A Communication opening paragraph that reads as background, not as an abstract
+- An opening paragraph that reads as background, with the advance nowhere in it
 
 ## Output format
 
@@ -79,7 +79,7 @@ Do not open with a paragraph-long literature tour. The advance should appear in 
 【Title encodes advance】yes / fix
 【Structure→property→function】all links present?  yes / gap: ...
 【Opening moves】context / problem / advance / significance — all present?
-【Communication abstract-in-paragraph-1】yes / n/a / fix
+【Abstract ≤200 words, stands alone】yes / fix
 【Demoted to SI】list
 【Next】advmat-methods (characterization) or advmat-figures (lead figure)
 ```

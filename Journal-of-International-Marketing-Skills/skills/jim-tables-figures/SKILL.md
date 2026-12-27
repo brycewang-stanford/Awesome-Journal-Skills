@@ -30,11 +30,12 @@ JIM's cap — 50 pages including title, 200-word abstract, keywords, text, footn
 
 ## Craft rules that read as house standard
 
-- Every exhibit self-contained: title states what and where ("…across 12 countries, 2023"), notes define abbreviations, samples, and significance conventions.
+- Every exhibit self-contained: title states what and where ("…across 12 countries, 2023"), notes define abbreviations and samples. Titles should state the take-away ("Factors That Impact Ad Recall," not "Study 1: Results").
 - Countries ordered by the theoretical dimension, not alphabetically — the ordering *is* an argument.
-- Report magnitudes visibly: standardized coefficients with CIs; don't let asterisks do the talking.
+- Report magnitudes visibly: standardized coefficients with CIs. AMA policy requires actual p-values and standard errors in tables and **does not allow asterisks** that mark p-value thresholds.
 - One decimal policy, one variable-naming policy, everywhere; "CET" in Table 2 cannot become "ethnocentrism" in Table 4.
 - Figures legible in grayscale print at final size; no chart-junk maps that add geography but no information.
+- Place tables and figures within the text, not at the end; tables must be editable, not pictures. Web Appendix exhibits are numbered W1, W2, ….
 - Number exhibits in order of first mention; every exhibit cited in text; nothing cited that doesn't exist.
 
 ## Prune with the claim test

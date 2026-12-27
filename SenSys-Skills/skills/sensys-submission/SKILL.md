@@ -9,39 +9,41 @@ Order the checks by how permanent the mistake is. A paper aimed at the wrong dea
 first-deadline reject re-entered without its required revision, is bounced before a reviewer ever
 opens it — nothing recovers that. Formatting and anonymity slips, by contrast, are fixable right
 up to upload. So the audit below front-loads the irreversible gates and leaves the mechanical
-sweeps for last. Treat every number as the 2026/2027 snapshot; the live HotCRP `/deadlines` page
-overrides it.
+sweeps for last. Treat every number as the SenSys 2027 snapshot (re-read 2026-12-27); the live call
+overrides it. **Both 2027 deadlines have passed** (June 5 and November 5, 2026) and no SenSys 2028
+call is published.
 
 ## Gate 1 — the deadline is real and yours
 
-SenSys submits through a **per-edition HotCRP instance** (e.g. `sensys27.hotcrp.com`) and offers
-**two deadlines per cycle**, each fully reviewed on its own. Confirm on the deadlines page:
+SenSys submits through **one HotCRP instance per deadline** (for 2027: `sensys27.hotcrp.com`, then
+`sensys27nov.hotcrp.com`) and offers **two deadlines per cycle**, each fully reviewed on its own.
+Confirm on the call and the deadlines page:
 
 - Whether the **open deadline is the first or the second**, and **which edition it feeds** — a
   mid-cycle submission competes for that edition's program, not one already decided.
-- Whether this edition requires **abstract registration** ahead of the paper, and its date.
+- The **abstract registration** date. SenSys 2027 closed it one week before each paper deadline.
 - That the cutoff is **AoE**, then convert it to each coauthor's wall clock — a Paris or New York
   time printed on the page is nobody's local midnight.
 
 The resubmission gate is the one authors miss: if you are re-entering a first-deadline reject at
 the second deadline, the submission is **invalid without a substantive revision and a "Response
-to Reviewers"** tying each prior concern to a concrete change (`sensys-author-response`). A
-repackaged reject is a desk reject.
+to Reviewers"** tying each prior concern to a concrete change (`sensys-author-response`). The 2027
+call puts it at the end of the paper as an appendix, at most 4 pages. A repackaged reject, or one
+without the statement, is a desk reject.
 
 ## Gate 2 — the geometry is legal
 
 | Item | Rule (2027 cycle) | How to check |
 |---|---|---|
 | Full paper | ≤ 12 pages including figures and tables | Count the compiled PDF |
-| Short paper | ≤ 6 pages (vision/experience track) | Confirm which track you entered |
+| Short paper | ≤ 6 pages (visions, experiences, tools, datasets, benchmarks only) | Confirm which category you entered |
 | References | unlimited, beyond the cap | Nothing load-bearing tucked among them |
-| Appendices | optional, after references, beyond the cap | Nothing a reviewer must read to believe the claim |
-| Template | ACM double-column, geometry from the class file | Diff against the template; never resize by hand |
+| Appendices | optional, beyond the cap | Nothing a reviewer must read to believe the claim |
+| Template | ACM `acmart.cls`, `sigconf` preferred: two-column, single-spaced, 9-pt | Diff against the template; never resize by hand |
 
 At SenSys the cap pressure is *figures* — power traces, latency CDFs, and testbed schematics eat
 the body. Relieve it by cutting content, not by `\vspace` tricks or shrinking a measurement plot
-past legibility; production and reviewers both notice. The exact template version and font floor
-are 待核实 for the cycle — read the CFP.
+past legibility; production and reviewers both notice.
 
 ## Gate 3 — nobody can tell whose paper it is
 
@@ -73,15 +75,17 @@ bidding, so pick for reviewer fit rather than breadth; and the full author list 
 conflict computation even while the PDF stays blind — a late author addition after assignment is a
 chairs-level problem. Declare conflicts exactly as the site defines them. Then clear the policy
 gates: no concurrent submission elsewhere; a stated delta for any overlapping workshop or poster;
-human-subjects and third-party-infrastructure handling addressed (wording 待核实); and the cycle's
-AI-use rule read live rather than assumed.
+an ethical statement for research with human participants, worded generically ("approved by an
+institutional review board", no institution named); and AI used to conduct the research described in
+the methods section, as the ACM authorship policy requires. AI help with writing needs no
+disclosure. arXiv preprints are allowed.
 
 ## Run-of-show
 
 ```text
 T-8d  account on the right instance + deadline; form fields drafted; conflicts entered
 T-7d  abstract registered if required; topic tags chosen for reviewer fit
-T-2d  content freeze; Gates 2-3 run on the near-final PDF; resubmission packet attached
+T-2d  content freeze; Gates 2-3 run on the near-final PDF; response appendix included
 T-1d  coauthors sign off; HotCRP title/abstract match the PDF verbatim
 T-0   upload → status ready; then re-download the stored file and open it — only server bytes count
 ```

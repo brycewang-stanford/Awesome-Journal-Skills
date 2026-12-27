@@ -139,4 +139,4 @@ Mapped to the skill checklists:
 > Next: see [`../exemplars/library.md`](../exemplars/library.md) for **real, web-verified SoCC
 > papers** whose first pages execute this arc, and
 > [`../official-source-map.md`](../official-source-map.md) for SoCC-specific submission policy and
-> the two-round cycle.
+> the round calendar.

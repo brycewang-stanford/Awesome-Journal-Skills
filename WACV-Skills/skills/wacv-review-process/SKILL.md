@@ -1,14 +1,14 @@
 ---
 name: wacv-review-process
-description: Use when reasoning about how WACV decides a paper, covering the two-round model, the Round 1 Accept / Revise-and-Resubmit / Reject recommendations, the optional Round 1 rebuttal, the no-rebuttal Round 2, area-chair consolidation, double-blind confidentiality, and where author leverage actually exists across the two rounds.
+description: Use when reasoning about how WACV decides a paper, covering the two-round model, the Round 1 Accept / Revise-and-Resubmit / Reject recommendations, the one-page rebuttal that accompanies a revision, the lack of any response for new Round 2 papers, area-chair consolidation, double-blind confidentiality, and where author leverage actually exists across the two rounds.
 ---
 
 # WACV Review Process
 
 Use this to model the machine WACV runs your paper through, so effort lands where it moves
 a decision. WACV's pipeline is unlike its CVF siblings: it is a **two-round, journal-style
-process** with an explicit revision path. Facts below are the WACV 2026/2027 cycles as read
-on 2026-07-09; reopen the current Reviewer Guidelines and Dates page before relying on a
+process** with an explicit revision path. Facts below are the WACV 2027 cycle as read
+on 2026-12-27; reopen the current Reviewer Guidelines and Dates page before relying on a
 date or rule.
 
 ## The two-round pipeline
@@ -19,8 +19,8 @@ the reviews and issues one of three recommendations:
 | R1 outcome | What it means | What happens next |
 |---|---|---|
 | **Accept** | The paper clears the bar as submitted | Proceeds to camera-ready |
-| **Revise and Resubmit** | Not accepted, but plausibly fixable within the cycle | Invited into **Round 2** with reviewer-requested revisions |
-| **Reject** | Concerns too large for a short-timeframe revision | Out for this cycle |
+| **Revise and Resubmit** | Not accepted, but plausibly fixable within the cycle | Revised paper + one-page rebuttal by the Round 2 deadline, back to the **same reviewers and ACs** |
+| **Reject** | Concerns too large for a short-timeframe revision | Out for this cycle; sending it to Round 2 as a new paper is a desk reject |
 
 Round 2 then reviews **two populations together**: the revised R1 (Revise-and-Resubmit)
 papers and brand-new Round 2 submissions. Round 2 recommendations are **Accept or Reject**
@@ -30,13 +30,13 @@ revise** — most papers live or die in the revision lap, not the first review.
 
 ## Where the rebuttal fits (and where it doesn't)
 
-- **Round 1 has an optional one-page rebuttal.** After R1 reviews arrive, authors may file
-  a single-page PDF (rebuttal template in the author kit) to correct factual errors and
-  answer the reviewers before the recommendation is set.
-- **Round 2 has no rebuttal.** For revised R1 papers, your "response" is the *revision plus
-  the change summary*, not a rebuttal PDF; for new R2 submissions, there is simply no
-  author-response step. Plan accordingly — an R2 paper cannot argue itself out of a weak
-  first submission after the fact.
+- **No rebuttal before the Round 1 decision.** Reviews and decisions are released together
+  (August 7 in 2026).
+- **The one-page rebuttal goes with the revision.** A Revise-and-Resubmit paper returns as a
+  revised PDF plus a single-page rebuttal (template in the author kit) that answers the concerns
+  and highlights the changes. The final decision follows with no further response step.
+- **New Round 2 papers have no rebuttal.** Plan accordingly — an R2 paper cannot argue itself
+  out of a weak first submission after the fact.
 
 ## Confidentiality and conduct
 
@@ -50,12 +50,12 @@ reviewer.
 ## Author leverage, by stage
 
 ```text
-R1 reviews land      → optional one-page rebuttal: fix factual errors, answer the top blocker
+R1 reviews+decision  → arrive together; nothing to file before the decision
 R1 = Accept          → move to camera-ready (see wacv-camera-ready)
-R1 = Revise&Resubmit → the real work: make the reviewer-requested changes, write the change
-                       summary, keep paper and artifact in sync for Round 2
+R1 = Revise&Resubmit → the real work: make the reviewer-requested changes, write the one-page
+                       rebuttal, keep paper and artifact in sync for Round 2
 R1 = Reject          → harvest the reviews; re-target (see wacv-topic-selection) or rebuild
-R2 (revised paper)   → no rebuttal; the revision *is* the argument
+R2 (revised paper)   → the revision and its one page are the whole argument
 R2 = Accept/Reject   → terminal for the cycle
 ```
 
@@ -76,16 +76,18 @@ exactly those changes, and documents them, converts far more often than one that
 
 - Whether the two-round model, the three R1 recommendations, and the R2 Accept/Reject set
   still hold.
-- The Round 1 rebuttal format and length, and the confirmation that Round 2 has none.
-- Reviewer count per paper and any reviewer-side LLM or conduct rules.
-- The exact R1/R2 review and decision dates (reported for 2027 — reconfirm).
+- The rebuttal's format and length, and that new Round 2 papers have none.
+- Reviewer count per paper and reviewer conduct rules. In 2027 all authors had to be willing to
+  review, and late or "highly irresponsible" reviews (including LLM-generated ones) could get the
+  reviewer's own papers desk rejected.
+- The exact R1/R2 review and decision dates.
 
 ## Output format
 
 ```text
-[Stage] R1 reviews / R1 decision / R2 review / R2 decision
+[Stage] R1 review / R1 decision / revision / R2 review / final decision
 [R1 outcome] Accept / Revise&Resubmit / Reject
-[Highest-leverage action now] <rebuttal fix | revision spec | re-target>
+[Highest-leverage action now] <revision spec | one-page rebuttal | re-target>
 [If R&R] reviewer-requested changes enumerated: yes/no
 [AC-facing clarity] <the one thing the AC must be able to conclude>
 ```

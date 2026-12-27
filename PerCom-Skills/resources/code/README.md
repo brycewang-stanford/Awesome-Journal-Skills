@@ -45,9 +45,9 @@ Papers and the PerCom skills for experiments, reproducibility, and artifact eval
   labeling protocol and inter-annotator agreement, and preprocessing (filtering, windowing,
   normalization) must be documented so a reader can size a reproduction and not silently change the
   pipeline (`../../skills/percom-reproducibility/SKILL.md`).
-- **Badge readiness is honest and cycle-checked.** Whether PerCom runs a formal reproducibility /
-  artifact-evaluation track and which IEEE badges (Open Research Objects / Results Reproduced) it
-  grants is **待核实** per edition; a DOI-issuing archive (IEEE DataPort, Zenodo) with an open
+- **Badge readiness is honest and cycle-checked.** PerCom offers optional artifact evaluation to
+  accepted papers; the 2026 call awarded Artifact-Certified and Result-Certified badges, and the 2027
+  details must be confirmed on the live page. A DOI-issuing archive (IEEE DataPort, Zenodo) with an open
   license is the portable minimum (`../../skills/percom-artifact-evaluation/SKILL.md`).
 
 This is not the econometrics/Stata kit used by the journal packs in this repository, and PerCom

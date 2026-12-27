@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "sociological-methods-and-research-skills",
   "version": "1.2.0",
-  "description": "An opinionated agent skill stack for manuscripts targeted at Sociological Methods & Research (SMR), the SAGE quantitative-sociology-methods flagship.",
+  "description": "An opinionated agent skill stack for manuscripts targeted at Sociological Methods & Research (SMR), the SAGE social-science methodology journal.",
   "owner": {
     "name": "Bryce Wang",
     "email": "brycew6m@stanford.edu"

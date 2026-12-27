@@ -36,7 +36,7 @@ description: Use when verifying trial registration, IRB/ethics approval, informe
 
 ## Data sharing
 
-- Provide a **data-sharing statement** (per ICMJE) for clinical trials and, increasingly, other study types: whether de-identified individual-participant data will be shared, what documents (protocol, statistical analysis plan), when, with whom, and by what mechanism.
+- Provide a **Data Sharing Statement** for every report of research, not only trials; JAMA collects it through questions in the submission system, not as a manuscript section: whether de-identified individual-participant data will be shared, what documents (protocol, statistical analysis plan), when, with whom, and by what mechanism.
 
 ## Compliance gates JAMA enforces before review
 

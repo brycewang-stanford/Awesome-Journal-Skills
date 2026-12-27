@@ -1,6 +1,6 @@
 ---
 name: icassp-review-process
-description: Use when reasoning about ICASSP peer review — the IEEE Signal Processing Society technical-committee pipeline, EDICS-based assignment, single-blind reviewing, the recently added short rebuttal, oral-versus-poster allocation, the roughly-even acceptance rate, and how a signal-processing decision is actually made and should be decoded.
+description: Use when reasoning about ICASSP peer review — the IEEE Signal Processing Society technical-committee pipeline, EDICS-based assignment, single-blind reviewing by at least three reviewers, the short optional rebuttal to the chairs, oral-versus-poster allocation, and how a signal-processing decision is actually made and should be decoded.
 ---
 
 # ICASSP Review Process
@@ -13,14 +13,17 @@ cycle and are governed by the Signal Processing Society, not by a standing progr
 
 - ICASSP review is organized by the **IEEE Signal Processing Society** through its **technical
   committees**; papers are routed by the **EDICS** subject category you select at submission.
-- Review is **single-blind**: reviewers see author identities; authors do not see reviewers.
-- Reviewers assess technical correctness, novelty and significance to the signal-processing
-  community, experimental soundness with task-appropriate metrics, clarity in four pages, and
-  reproducibility.
-- A **short rebuttal/author-response stage** exists in recent cycles (a recent change from
-  ICASSP's older no-rebuttal tradition); confirm it runs this year.
+- Review is **single-blind**: reviewers see author identities; authors do not see reviewers. Each
+  paper gets **at least three reviewers** after a format, plagiarism and author-cap check.
+- The 2027 criteria are importance, novelty, technical correctness, experimental validation,
+  language and clarity, and reference to prior work. "Insufficient validation", "has been done
+  before" and "does not cite relevant work" each imply rejection. Sharing data and code is encouraged
+  but is not a listed criterion.
+- An **optional rebuttal** of at least one week precedes decisions. It goes to the committee and area
+  chairs and is not shared with the original reviewers; confirm it runs this year.
 - Accepted papers are published in **IEEE Xplore** and presented in person, as **oral or poster**;
-  both are full proceedings papers, and poster is not a second-class outcome.
+  both are full proceedings papers, and the policies call the split a scheduling decision, not a
+  quality judgment.
 
 ## Who reviews here
 
@@ -49,8 +52,8 @@ cycle and are governed by the Signal Processing Society, not by a standing progr
   expert can carry more decision weight than a long one from a mismatched reviewer.
 - **Rebuttal** (if it runs): short and text-only; move the one decision-critical objection, do not
   relitigate everything (see `icassp-author-response`).
-- **Decision**: ICASSP acceptance rates have historically sat **near half** — competitive but not
-  NeurIPS-scarce; a clean, correct, well-measured four pages is a strong candidate.
+- **Decision**: track chairs recommend and the technical program chairs give final approval. No
+  official acceptance rate was found on the 2026 or 2027 sites, so do not quote one as fact.
 
 ## Decoding a decision letter
 
@@ -74,7 +77,7 @@ cycle and are governed by the Signal Processing Society, not by a standing progr
 
 ## Currency note
 
-Single-blind review, EDICS routing, the recent rebuttal, and the roughly-even acceptance rate
-were checked 2026-07-09 against ICASSP 2026 renderings and SPS guidelines (see
+Single-blind review, reviewer count, criteria, routing and the rebuttal were read on 2026-12-27 from
+the ICASSP 2027 editorial policies and paper kit (see
 `../../resources/official-source-map.md`). Any of these can change by cycle — re-verify before
 relying on them.

@@ -6,7 +6,7 @@
 
 面向 **Journal of Economic Perspectives（JEP）** 文章与 proposal 的 12 个 agent skills。本包针对可读、非技术化的经济学写作：判断主题是否有广泛 AEA 读者价值，撰写 proposal 或 symposium pitch，搭建叙事弧线，翻译技术证据，设计普通经济学读者能读懂的图表，保持平衡与客观，配合编辑打磨，完成投稿与修改。
 
-**官方依据核验日期：2026-06**：见 [`resources/official-source-map.md`](resources/official-source-map.md)。
+**官方依据核验日期：2026-12-27**：见 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## 快速开始
 

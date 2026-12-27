@@ -1,6 +1,6 @@
 ---
 name: gcb-cover-letter
-description: Use when writing the cover letter for a Global Change Biology (GCB) submission. The letter must convince the editor, in a paragraph or two, that the paper shows a mechanistic global-change advance of broad relevance that fits GCB's scope and article type. Structures the letter; it does not overstate the findings.
+description: Use when writing the cover-letter content for a Global Change Biology (GCB) submission, which the journal collects as short answers to set questions rather than a free-form letter. The answers must convince the editor, in a paragraph or two, that the paper shows a mechanistic global-change advance of broad relevance that fits GCB's scope and article type. Structures the letter; it does not overstate the findings.
 ---
 
 # Cover Letter (gcb-cover-letter)
@@ -8,6 +8,19 @@ description: Use when writing the cover letter for a Global Change Biology (GCB)
 The cover letter is the editor's first filter at a high-desk-rejection journal. In a short letter it
 must establish **scope fit**, the **global-change mechanism and advance**, and **broad relevance** —
 enough for the editor to send it out rather than desk-reject. Keep it honest; reviewers will check.
+
+**The questions are required; the letter is optional.** The current guidelines say you may submit a cover
+letter (the October 2024 version had replaced it), but everyone must answer set questions briefly in
+the submission system (50 words each on the current page; the October 2024 version said 250 characters):
+
+1. What scientific question is addressed?
+2. What are the key findings that answer it?
+3. Why is the work important and timely (October 2024: what is novel)?
+4. How does it fit GCB's scope: which biological **and** which global-change aspects?
+5. Which three most recently published papers are relevant?
+
+Suggested reviewers (at least five) are also required. Use the structure below for the optional letter, then
+compress each point to fit its question; the first editorial decision rests on these answers and the abstract.
 
 ## When to trigger
 
@@ -22,10 +35,10 @@ enough for the editor to send it out rather than desk-reject. Keep it honest; re
    relevance), not a local report.
 2. **State the advance.** One or two sentences on what is new — the mechanism, the scale, the synthesis,
    or the method — and why it matters beyond your system.
-3. **Name the article type.** Primary Research Article, Technical Advance, Research Review, or
+3. **Name the article type.** Research Article, Technical Advance, Review, or
    Opinion/Perspective (note that GCB Reviews are by invitation).
 4. **Make the required declarations.** Originality and that the work is not under consideration
-   elsewhere; suggested/excluded reviewers if invited; any conflicts; confirmation that data and code
+   elsewhere; at least five suggested reviewers; any conflicts; confirmation that data and code
    will be archived per policy.
 5. **Be brief and specific.** A focused paragraph or two beats a hard sell; quantify the headline result.
 
@@ -39,7 +52,7 @@ Para 3 — Declarations (originality, exclusivity, data/code archiving, conflict
 
 ## What the editor scans for in ten seconds
 
-GCB's handling editors triage from the letter before opening the PDF. Map your opening lines to what
+GCB's editors decide from the submission questions and the abstract whether to send a paper out. Map your answers, and any letter, to what
 that first scan rewards versus what tips it toward a desk reject.
 
 | Editor reads | Send-out signal | Desk-reject signal |
@@ -85,9 +98,9 @@ plots and combined it with a 90-site warming-experiment synthesis. Two openings,
 ```
 【Scope fit】driver → response named; why GCB (not regional/conservation)? [Y/N]
 【Advance】what is new + headline quantified result
-【Article type】Primary Research / Technical Advance / Research Review / Opinion / Perspective
+【Article type】Research Article / Technical Advance / Review / Opinion / Perspective
 【Declarations】originality + exclusivity + data/code archiving + conflicts? [Y/N]
-【Length】focused (1–2 paragraphs)? [Y/N]
+【Length】each question answered within its limit? [Y/N]
 【Next】gcb-review-process
 ```
 

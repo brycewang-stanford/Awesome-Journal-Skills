@@ -10,6 +10,11 @@ a distinctive shape: the "artifact" is often a **proof plus a simulator plus a t
 running code. The goal is that a competent reader could re-derive your bound, re-run your simulation
 to the same curves, and re-analyze your measurement to the same conclusions.
 
+**What the SIGMETRICS 2027 call requires:** declare at submission what data, code, and artifacts will be
+publicly released on acceptance and where (preferably a long-term host such as Zenodo), or why not. If
+accepted, the paper should carry a short paragraph on this in the contribution section of the
+introduction, which the shepherd verifies. Declare only what you will actually release.
+
 ## Evidence map
 
 - Map each theorem, bound, and reported number to a **verifiable location** — a proof in an
@@ -73,7 +78,7 @@ only approximately holds and how §6 bounds it.
 - Before submission: every reported number traces to a proof, a logged simulation run, or a
   measurement script; the artifact is anonymized (no owner strings, cluster paths, group names).
 - Before camera-ready: swap anonymized links for a permanent, DOI-issuing archive, and align the
-  artifact with any ACM badges you are pursuing (`sigmetrics-artifact-evaluation`).
+  artifact with the declaration you made at submission (`sigmetrics-artifact-evaluation`).
 
 ## Output format
 

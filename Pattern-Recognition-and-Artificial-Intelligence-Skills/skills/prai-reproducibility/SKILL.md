@@ -7,7 +7,7 @@ description: 在为《模式识别与人工智能》(Pattern Recognition and Art
 
 本技能帮助为《模式识别与人工智能》(Pattern Recognition and Artificial Intelligence, PR&AI) 论文
 建立可复现的实验证据。模式识别/机器学习结果易受随机性、环境与数据划分影响，可复现性直接关系外审
-对结果的信任。事实核验日期 2026-07-09，见 `resources/official-source-map.md`；本刊是否设**强制**
+对结果的信任。事实核验日期 2026-12-27，见 `resources/official-source-map.md`；本刊是否设**强制**
 代码/数据可用性或复现要求 **待核实**，以官网当期须知为准。
 
 ## 一、随机性控制

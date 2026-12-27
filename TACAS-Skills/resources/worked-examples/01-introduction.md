@@ -14,7 +14,7 @@ Because tool papers are **single-blind** at TACAS and carry a **mandatory artifa
 evaluated with the PC, the introduction should name the tool, state where it can be obtained, and
 promise exactly the evidence the artifact will let a reviewer reproduce.
 
-The framing also reflects `tacas-topic-selection`: a **regular tool** paper (≤16 pages) is the
+The framing also reflects `tacas-topic-selection`: a **regular tool** paper (≤18 pages in TACAS 2027) is the
 right category when the contribution is a usable, evaluated tool realizing a sound technique — as
 opposed to a **tool-demonstration** paper (≤6 pages) for a mature tool shown in use, a **research**
 paper for a new algorithm, or a **case-study** paper for applying existing methods to a substantial
@@ -25,7 +25,7 @@ paper.
 **Illustrative tool (fictional):** *"RelChk: A Bounded Refinement Checker for Concurrent Data
 Structures."* Fictional artifact: a checker that, given a concurrent data-structure implementation
 and a sequential specification, searches for a linearizability violation up to a bound, packaged as
-a VM image with a benchmark harness.
+a Docker image with a benchmark harness.
 
 ---
 
@@ -84,7 +84,7 @@ a VM image with a benchmark harness.
 > slower, we say so and explain why.
 >
 > *(¶5 — availability and reproducibility.)* RelChk and every benchmark, script, and expected output
-> are provided as the paper's **artifact**, packaged to run on the ETAPS evaluation VM without
+> are provided as the paper's **artifact**, packaged as a Docker image that needs no
 > network access; we target the **Available**, **Functional**, and **Reusable** badges. Section 2
 > gives the concurrency background; Section 3 the encoding and its bounded-soundness argument;
 > Section 4 the evaluation; Section 5 related tools; Section 6 concludes. *(brief roadmap.)*
@@ -106,7 +106,7 @@ Mapped to the skill checklists:
 - **Fair, reproducible evaluation** — named baseline, shared benchmarks, equal time budget, stated
   hardware, honest reporting of where the tool loses (`tacas-experiments`: match evidence to the
   claim and never show an untuned baseline).
-- **Availability and badges up front** — the artifact, its clean-VM packaging, and the target
+- **Availability and badges up front** — the artifact, its Docker packaging, and the target
   badges appear in the introduction, matching the **mandatory** tool-paper artifact that is
   evaluated with the PC (`tacas-artifact-evaluation`, `tacas-reproducibility`).
 - **Single-blind, so named** — because a tool paper is single-blind, RelChk and its authors are

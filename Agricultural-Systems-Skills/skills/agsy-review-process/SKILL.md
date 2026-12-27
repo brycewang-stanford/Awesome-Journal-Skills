@@ -8,7 +8,7 @@ description: Use to understand how Agricultural Systems (AgSy) evaluates a manus
 Knowing how AgSy screens and decides lets you pre-empt the failure modes before submitting. AgSy is
 **single anonymized** (reviewers see the authors), screens for **fit and genuine systems content**, and
 sends suitable papers to a **minimum of two expert reviewers**; the **editor** makes the decision.
-Source-map process facts were refreshed from ScienceDirect on 2026-06-20; live-check them before a
+Source-map process facts were refreshed on 2026-12-27; live-check them before a
 real upload because review wording and submission links can change.
 
 ## When to trigger
@@ -24,7 +24,7 @@ real upload because review wording and submission links can change.
    manuscript anonymization step (unlike a double-anonymous journal).
 2. **Editor screening / desk decision.** Editors screen for **scope and fit** first — is this a
    **systems** paper (interactions, hierarchical levels, modelling, trade-offs), and does it have the
-   substantive natural-science + interaction content AgSy requires? Single-factor field trials and
+   substantive natural-science or technological content and/or interaction analysis AgSy asks for? Single-factor field trials and
    black-box model demos are common desk rejections.
 3. **External review.** Suitable submissions go to a **minimum of two** expert reviewers for
    independent assessment of scientific quality.

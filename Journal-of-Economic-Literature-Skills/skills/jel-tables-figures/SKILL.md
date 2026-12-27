@@ -27,6 +27,7 @@ JEL exhibits **summarize across the literature**; they do not present the author
 - **Compare like with like.** Group studies that estimate the *same object*; never put non-comparable estimands in one magnitude column (the cross-study version of the pooling error from `jel-literature-synthesis`).
 - **Carry uncertainty and credibility.** A finding column without a credibility/identification note invites a referee to ask "but how good is that study?" — answer it in the table.
 - **Self-contained captions.** A JEL exhibit is read on its own; the caption states what the table shows, the unit, and how to read a row, and points to the source studies.
+- **Fit the JEL Style Guide.** Portrait orientation, **no more than 9 columns** including row headings, horizontal rules only, no abbreviated column headings, and **no asterisks for significance**: report standard errors in parentheses (检索于 2026-12-27). If the studies you summarize used stars, translate them into estimates with standard errors.
 - **Source every cell.** Each entry traces to a paper in the evidence matrix; a survey table with an unsourced number is indefensible.
 
 ## Meta-analysis caution
@@ -35,7 +36,7 @@ If you assemble effect sizes into a quantitative synthesis (forest plot, meta-re
 
 ## Reproduced vs. re-drawn figures
 
-When a figure from a surveyed paper is central, prefer a **re-drawn synthesis figure** (your own panel that places several studies on common axes) over copying one paper's exhibit. A re-drawn figure serves the survey's argument and avoids the consensus-by-accident of reprinting whichever paper had the prettiest chart; if you do reproduce an original figure, attribute it and secure any permission the AEA style guide requires.
+When a figure from a surveyed paper is central, prefer a **re-drawn synthesis figure** (your own panel that places several studies on common axes) over copying one paper's exhibit. A re-drawn figure serves the survey's argument and avoids the consensus-by-accident of reprinting whichever paper had the prettiest chart; if you do reproduce an original figure, attribute it and get the copyright holder's written consent; JEL cannot reprint third-party images, screenshots of web pages included, without it.
 
 ## Checklist
 
@@ -46,6 +47,7 @@ When a figure from a surveyed paper is central, prefer a **re-drawn synthesis fi
 - [ ] Any meta-evidence plot pools only commensurable estimates; bias diagnostics noted
 - [ ] Captions are self-contained (what / unit / how to read a row / sources)
 - [ ] Every cell sources to a paper in the evidence matrix
+- [ ] Tables have 9 columns or fewer and no significance asterisks; figures are vector files
 - [ ] Exhibits are placed where the argument needs them, sized for readability in print
 
 ## Anti-patterns

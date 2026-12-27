@@ -15,7 +15,7 @@
       "name": "aerj-skills",
       "version": "1.2.0",
       "source": "./",
-      "description": "Twelve-skill bundle covering the American Educational Research Journal (AERJ) manuscript lifecycle across quantitative, qualitative, and mixed-methods education research and the journal's two sections (Social and Institutional Analysis; Teaching, Learning, and Human Development).",
+      "description": "Twelve-skill bundle covering the American Educational Research Journal (AERJ) manuscript lifecycle across quantitative, qualitative, and mixed-methods education research, for the single integrated journal (the former SIA/TLHD sections no longer take submissions).",
       "author": {
         "name": "Bryce Wang",
         "email": "brycew6m@stanford.edu"

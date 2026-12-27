@@ -9,21 +9,27 @@ description: Use to build Molecular Cell's mandatory STAR Methods — the Key Re
 
 - The manuscript has a free-text Methods section (Molecular Cell requires STAR Methods).
 - There is no **Key Resources Table**, or reagents lack identifiers/RRIDs/catalog numbers.
-- The **Resource Availability** block is missing one of its required subsections.
+- The **Resource Availability** section is missing, misplaced, or lacks one of its required subsections.
 - Statistics are scattered in legends with no consolidated analysis section.
 
 **STAR Methods = Structured, Transparent, Accessible Reporting.** It is a Cell Press signature and is **mandatory** at Molecular Cell. Because Molecular Cell papers live or die on reagent- and construct-level detail, this is the single most scrutinized methods deliverable.
 
-## Mandatory STAR Methods structure (exact order)
+> **Timing:** the first submission has no fixed format. Cell Press asks for these components at revision, though the initial manuscript must already give enough experimental detail to be judged.
+
+## Required structure
+
+**Resource Availability is now a main-text section**, placed after the Discussion and before the Acknowledgments, not a STAR Methods subsection. It has three required subsections:
+
+- **Lead Contact** (exactly one, who must also be a corresponding author)
+- **Materials Availability**
+- **Data and Code Availability**
+
+**STAR Methods**, after the figure legends and tables, in this order:
 
 1. **Key Resources Table (KRT)**
-2. **Resource Availability** — required subsections:
-   a. **Lead Contact**
-   b. **Materials Availability**
-   c. **Data and Code Availability**
-3. **Experimental Model and Subject Details** (or **Experimental Model and Study Participant Details**)
-4. **Method Details**
-5. **Quantification and Statistical Analysis** (QSA)
+2. **Experimental Model and Subject Details** (or **Experimental Model and Study Participant Details**)
+3. **Method Details**
+4. **Quantification and Statistical Analysis** (QSA)
 
 > Some versions add **Additional Resources** at the end. Confirm the current Cell Press STAR Methods structure and headings.
 
@@ -58,7 +64,7 @@ Rules:
 - [ ] Deposited data list the **accession/DOI** for *this paper's* data (see `molcell-data`).
 - [ ] Software lists version and an identifier (RRID:SCR___ or DOI); custom code points to its archived repository.
 
-## 2. Resource Availability (required subsections)
+## 2. Resource Availability (main-text section, required subsections)
 
 - **Lead Contact** — one named corresponding author who fields resource/reagent requests, with email.
 - **Materials Availability** — how unique reagents (plasmids, cell lines, antibodies, purified proteins, mouse lines) are shared, via Addgene/repository or under an MTA; or "This study did not generate new unique reagents."

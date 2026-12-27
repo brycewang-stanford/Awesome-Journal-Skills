@@ -16,6 +16,14 @@ to the Clarivate 2026 release (13.8 / 21.6 / 10.66); and the editor transition i
 receiving new submissions on 1 July 2026, while Kris Byron is still listed on the current
 editorial-team page.
 
+Rules-block review, 2026-12-27: the AOM web pages now return HTTP 403 to automated reads, so
+the statement rules were classified from the Internet Archive copy of #8 captured 2026-10-08
+(<https://web.archive.org/web/20261008090659/https://www.aom.org/publications/journals/publishing-with-aom/author-and-reviewer-resources/author-resources/submitting-to-review/>)
+and of the AI policy #7 captured 2026-11-21
+(<https://web.archive.org/web/20261121201446/https://www.aom.org/publications/journals/publishing-with-aom/aom-artificial-intelligence-policy/>).
+Both predate the 2026-11-23 check and agree with it, so the verification date is unchanged.
+The Style Guide PDF (#5) was also downloaded again and still gives the 200-word abstract.
+
 ## Primary official sources
 
 | # | Source URL | What it verifies | Access date |
@@ -73,7 +81,7 @@ editorial-team page.
   body; 1.5-spaced headings; 1-inch margins; no page numbers or running heads; title page
   excluded from the version under review; abstract is no more than **200 words** on page 2.
   (Source 5)
-- **AI policy**: AI use must be disclosed by research stage with author accountability; language
+- **AI policy**: AI use, where there is any, must be disclosed by research stage with author accountability; language
   model use for journal submissions belongs in the cover letter and acknowledgements with model,
   purpose, source, verification, and limitation details. (Source 7)
 - **Length guide**: "As a general guide, initial submissions should not be more than **30**
@@ -121,7 +129,8 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     "page_limit_includes_references": {"value": false, "source": "https://www.aom.org/publications/journals/publishing-with-aom/author-and-reviewer-resources/author-resources/submitting-to-review/", "note": "excluding references, tables, and figures"},
     "abstract_words_max": {"value": 200, "source": "https://www.aom.org/wp-content/uploads/2025/07/aom_journal_style_guidea3b84b773e3649569a17a05e14cc6eaf.pdf"},
     "review_mode": {"value": "double-blind", "source": "https://www.aom.org/publications/journals/publishing-with-aom/author-and-reviewer-resources/author-resources/submitting-to-review/", "note": "Word file with the title page and all author-identifying references removed"},
-    "required_statements": {"value": ["ai_use_disclosure"], "source": "https://www.aom.org/publications/journals/publishing-with-aom/author-and-reviewer-resources/author-resources/submitting-to-review/", "note": "AI use disclosed in the cover letter and acknowledgements when AI was used; acknowledgments go in the cover letter"},
+    "required_statements": {"value": [], "source": "https://www.aom.org/publications/journals/publishing-with-aom/author-and-reviewer-resources/author-resources/submitting-to-review/", "note": "no statement must appear in every anonymous manuscript; see the conditional list"},
+    "conditional_statements": {"value": ["ai_use_disclosure"], "source": "https://www.aom.org/publications/journals/publishing-with-aom/author-and-reviewer-resources/author-resources/submitting-to-review/", "note": "only if AI was used: disclosed in the cover letter and the acknowledgements (which go in the cover letter, not the manuscript)"},
     "submission_fee": {"value": "none", "source": "https://www.aom.org/research/publishing-with-aom/author-resources"},
     "apc": {"value": "none; AOM does not support Gold author-funded OA", "source": "https://www.aom.org/publications/journals/publishing-with-aom/open-access/"},
     "portal": {"value": "ScholarOne Manuscripts (mc.manuscriptcentral.com/amr)", "source": "https://www.aom.org/research/publishing-with-aom/author-resources"},

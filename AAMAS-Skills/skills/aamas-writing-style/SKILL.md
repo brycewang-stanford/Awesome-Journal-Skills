@@ -21,7 +21,8 @@ validate it.
 - Pair every major claim with a proof sketch, a self-play or population experiment, or a
   deployment result.
 - Use the 8-page body for the core argument and push long proofs, extra opponents, and extended
-  ablations to the appendix (references are unlimited, so cite generously).
+  ablations to the supplementary zip; an appendix inside the PDF counts toward the 8 pages
+  (references are unlimited, so cite generously).
 - Keep double-blind wording in self-citations, prior-system references, acknowledgements, and
   artifact descriptions.
 
@@ -50,8 +51,8 @@ validate it.
 A draft with two theorems, a mechanism, six figures, and a sprawling related-work section: keep
 both theorem statements with one sketch each, the mechanism definition, and the two
 decision-critical figures (truthfulness-under-learning and the efficiency gap); compress related
-work into precise contrasts; move secondary lemmas and four figures to the appendix with forward
-references. The test of a good cut: a reviewer reconstructs the whole interaction argument
+work into precise contrasts; move secondary lemmas and four figures to the supplementary appendix
+with forward references. The test of a good cut: a reviewer reconstructs the whole interaction argument
 without opening the supplement.
 
 ## Output format

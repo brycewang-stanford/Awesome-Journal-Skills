@@ -1,6 +1,6 @@
 ---
 name: aamas-review-process
-description: Use when explaining or planning around AAMAS peer review, covering OpenReview review release, the double-blind rebuttal on preliminary reviews, area-chair discussion, the mixed game-theory, MARL, and systems reviewer pool, the public posting of reviews and decisions, and how acceptance criteria weigh the interaction contribution.
+description: Use when explaining or planning around AAMAS peer review, covering OpenReview review release, the double-blind rebuttal on preliminary reviews, area-chair discussion, the mixed game-theory, MARL, and systems reviewer pool, the Proceedings-versus-Findings decision, public review records, and how acceptance criteria weigh the interaction contribution.
 ---
 
 # AAMAS Review Process
@@ -17,7 +17,12 @@ review specifics move between editions.
   agents-and-multiagent-systems scope.
 - A rebuttal lets authors respond to preliminary reviews before the final decision; area chairs
   then synthesize.
-- Accepted papers and their reviews are published, so the review record is durable and public.
+- AAMAS 2027 decisions are Proceedings, Findings (full-length, archival, for sound but narrower
+  contributions) or reject; there are no extended abstracts.
+- In 2026 accepted papers' reviews were public on OpenReview; the 2027 pages do not say, so assume
+  the review record may become public.
+- Reviewers may not feed submissions to AI tools or use AI to generate review content or scores
+  (2027 reviewer guidelines).
 - The most useful rebuttal gives the area chair a clean rationale for acceptance, not a
   point-by-point defense of every comment.
 

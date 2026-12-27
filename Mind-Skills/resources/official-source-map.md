@@ -1,74 +1,121 @@
 # Mind Official Source Map
 
 Primary and authoritative sources behind the Mind-specific facts injected into this skill pack.
-Access date for all entries: **2026-06-02**. Re-verify volatile items (editors and editorial term,
-exact word/abstract caps, fee/open-access charges, house-style details, accepted content types) on
-the official page before relying on them — journal pages change.
+Policy facts **re-verified 2026-12-27**. Re-check volatile items (editors, length policy, open-access
+charges, house-style details) on the official page before relying on them — journal pages change.
+
+**How the pages were read.** academic.oup.com answers automated reads with HTTP 403 (a bot-check page), so
+the OUP pages were read as Wayback Machine snapshots: General Instructions **2026-07-19**, About
+**2026-12-14**, Why submit **2026-12-14**, Editorial Board **2025-11-13**. A same-day search rendering of
+the live General Instructions page agreed with the July snapshot on length, abstract, anonymity,
+self-citation, line numbering, and review word limits. The Mind Association site was read directly.
+
+**Main changes found against the previous (2026-06-02) map**
+
+- **The 8,000-word article limit is gone.** Old: "no longer than around 8,000 words in total", longer only
+  in exceptional circumstances. Now: "There is no formal limit on article length."
+- **Reviews and critical notices are commissioned only**; uninvited ones "will not be read".
+- **Discussions** must concern work previously published **in Mind**, not in any journal.
+- **"Papers not prepared for anonymous refereeing will not be read"** is no longer on the page. The
+  editorial office checks preparation first and may ask for changes.
+- **No 250-word submission abstract.** An abstract is required at submission; the only stated range is
+  50–200 words.
+- Self-citation limits, resubmission rule, AI disclosure, ORCID, and cover-letter disclosures were missing.
 
 ## Official journal, submission & author pages
 
 - **https://academic.oup.com/mind/pages/General_Instructions**
-  — Mind General Instructions (author guidance). Verifies: submission via the **ScholarOne** site
-  (`mc.manuscriptcentral.com/MIND`) in **Word or PDF**, with high-resolution image files sent at the
-  same time; **line numbering required** (LaTeX users are pointed to the `lineno` package); articles
-  **no longer than around 8,000 words in total**, with submissions exceeding this considered only in
-  **exceptional circumstances** (e.g., very extensive quotations from original texts); papers heavy in
-  symbolism should paginate equivalently to an 8,000-word article; review is **triple-anonymous** —
-  author identity is not revealed to editors or referees unless and until a paper is accepted; papers
-  **must be prepared for anonymous review** (revealing acknowledgements and self-identifying references
-  removed) and **papers not prepared for anonymous refereeing will not be read**; **no more than one
-  article may be submitted by any corresponding author during any twelve-month period**; the published
-  **abstract is 50–200 words** (a submission abstract to aid review may be longer, up to ~250 words);
-  a **MIND Stylesheet** is provided and accepted papers must be prepared in the **MIND house style**;
-  authors sign the **standard OUP copyright licence agreement**; an **open-access** option is available
-  for a charge; one set of **proofs** is sent and only corrections (not material changes) are accepted
-  at proof stage; alt-text for figures and funding declaration (CrossRef Funder Registry) are required.
-- **https://academic.oup.com/mind/pages/why-submit**
-  — Why submit to MIND. Verifies: a **triple-anonymised** peer-review process across all papers;
-  **quality is the sole criterion of publication, with no area, no style, and no school of philosophy
-  excluded**; the journal **receives over 800 submissions each year** and seeks advice from a large
-  number of expert referees, associate editors, and the Editorial Board; MIND publishes **articles,
-  discussions, book reviews, and critical notices**.
-- **https://academic.oup.com/mind** — Mind on Oxford Academic (publisher home, current issues, advance
-  articles).
+  — Mind General Instructions (snapshot:
+  https://web.archive.org/web/20260719020720/https://academic.oup.com/mind/pages/General_Instructions).
+  Verifies:
+  - **Types open to submission:** Papers, and Discussions ("short discussions of work previously published
+    in MIND (not elsewhere)"). Reviews and Critical Notices are commissioned; uninvited ones will not be read.
+  - **Length:** no formal limit; "until recently, MIND had a formal limit of 8000 words". Mind "sets a high
+    premium on article length", still believes most published papers over 8,000 words would have been better
+    shortened, and asks in review whether length is "proportionate to the point(s) being made". Discussions:
+    an upper limit of **4,000 words** "is a good guide". Commissioned reviews at most **4,000** and critical
+    notices at most **6,000** words, including front matter and references.
+  - **Abstract:** required with initial submissions; "between 50–**200** words will be required for
+    publication of Papers and Discussions". Not required for reviews or critical notices.
+  - **Triple-anonymous review:** Editors and Associate Editors do not know the author, reviewers do not know
+    the author, authors do not know the reviewers. Cite yourself in the third person; "as I argued in Jones
+    (2022)" and "as I argued in ANONYMIZED" are both unacceptable. Further anonymization is requested if the
+    author is cited more often than any other author or their work exceeds **25%** of the bibliography. No
+    acknowledgements, thanks, or funding information in the initial manuscript. Do not contact Editors directly.
+  - **Format:** continuous line numbering required (Word, or LaTeX `lineno`); not double-spaced (1.15 or 1.5);
+    any common format such as PDF or Word; one file with embedded figures and tables recommended, not required;
+    references in any consistent format at first submission. House style, source files, and separate
+    high-resolution figures at acceptance. Alt text goes under each figure legend in the manuscript.
+  - **Limits on submitting:** no more than one article by any corresponding author in any twelve-month
+    period; resubmissions must be declared; uninvited resubmissions will not be read. Current Editors,
+    Associate Editors, and Reviews Editors may not submit.
+  - **Process:** roughly **900** submissions a year; most are desk-rejected without comments; others typically
+    go to two reviewers, asked to report within 6 weeks; decision aimed for within four months; the same aim
+    applies to a revise-and-resubmit, where changes must be marked.
+  - **Declarations:** conflicts of interest disclosed at submission; funding sources (or none) named in the
+    submission process; ORCID iD required of the submitting author. AI use disclosed both in the cover letter
+    and in the Methods or Acknowledgements section; AI tools cannot be authors. Related preprints,
+    dissertations, and overlapping papers disclosed in the cover letter with copies and an explanation.
+  - **Publishing:** standard licence (no charge; exclusive licence to OUP; author keeps copyright) or open
+    access under CC BY-NC-ND for a charge. No page or colour charges. Read and Publish eligibility depends on the corresponding author's
+    primary affiliation at submission. Self-archiving follows OUP policy B.
+- **https://mc.manuscriptcentral.com/mind** — ScholarOne submission site named in the General Instructions
+  (not opened; it refuses automated reads).
+- **https://academic.oup.com/mind/pages/why-submit** — Why submit to MIND. Snapshot of 2026-12-14 read: publishing
+  platform and essay-prize information; no submission limits are stated there.
+- **https://academic.oup.com/mind** — Mind on Oxford Academic (publisher home, issues, advance articles).
 
 ## Owner, publisher, scope, history
 
 - **https://academic.oup.com/mind/pages/About**
-  — About Mind. Verifies: published by **Oxford University Press on behalf of the Mind Association**;
-  known for cutting-edge work in **epistemology, metaphysics, philosophy of language, philosophy of
-  logic, and philosophy of mind**, while welcoming **continental philosophy, history of philosophy, and
-  interdisciplinary work**; **founded in 1876**; content includes **articles, discussion notes, book
-  reviews, and critical notices**; **ISSN 0026-4423 (print), 1460-2113 (online)**.
+  — About Mind (snapshot of 2026-12-14). Verifies: four categories of work (articles, discussions, commissioned
+  reviews, commissioned critical notices); quality, understood as "generativity" (surprise, rigour,
+  significance), as the sole guide; no formal length limit; discussion notes engage work published in Mind "but
+  not elsewhere"; **founded in 1876**; "over 800 submissions each year" (the General Instructions say
+  roughly 900).
 - **https://academic.oup.com/mind/pages/Editorial_Board_and_Other_Officers**
-  — Editorial Board and Other Officers (current editor, associate editors, board). Use this page to
-  confirm the **current editorial team** rather than relying on any name cached here.
-- **https://en.wikipedia.org/wiki/Mind_(journal)** — Verifies: Mind is a **quarterly** peer-reviewed
-  philosophy journal, founded **1876**, published by Oxford University Press for the Mind Association;
-  long regarded as a leading journal in analytic philosophy.
+  — Editorial Board (snapshot of 2025-11-13). Joint Editors **Tim Button** and **James Wilson** (both UCL);
+  Reviews Editor **Robert Simpson** (UCL). Confirm names on the live page.
+- **https://mindassociation.org/officers/** — read directly on 2026-12-27: lists Tim Button (UCL) and James
+  Wilson (UCL) as Editor of MIND. The Association's home page says it is responsible for the management and financial support
+  of the journal.
+- **https://en.wikipedia.org/wiki/Mind_(journal)** — background only (quarterly, founded 1876); not re-read.
 
-## Book reviews & critical notices
+## Not verified / live-check items
 
-- **https://academic.oup.com/mind** (Book Reviews section) — Verifies: each issue carries **book
-  reviews** that summarise and evaluate recent publications, and **critical notices**, which are
-  **longer than book reviews** and let the author develop their own ideas in response to the book under
-  discussion.
+- **Open-access charge (APC):** a charge exists; the General Instructions send authors to OUP's charges page and
+  the snapshot shows no amount. 待核实.
+- **Submission fee:** none is mentioned in the General Instructions.
+- **Acceptance rate:** not stated on the pages read.
+- **Whether a discussion, or an invited resubmission, uses the one-article-per-twelve-months slot:** the rule says
+  "article" and does not address either case. Ask the editorial office. 待核实.
+- **Keywords, cover letter for every submission:** no keyword requirement was found; a cover letter is mentioned
+  only for disclosing AI use and related work.
 
-## Live-check / 需复核 items
+## Machine-readable submission rules
 
-- **Current Editors (verified 2026-06-22):** Joint Editors **Tim Button** and **James Wilson** (both
-  University College London); Reviews Editor **Robert Simpson** (UCL). Published by OUP for the Mind
-  Association. Re-confirm exact term start/end on the live Editorial Board page, as editors rotate.
-- **Exact submission-abstract maximum (250 words)**: the published abstract is stated as **50–200
-  words**; the longer submission-abstract figure is reported but should be confirmed on the live
-  General Instructions page. 需复核.
-- **Open-access charge (APC) amount and licences**: an open-access option exists for a charge, but the
-  exact APC, eligible licences (e.g., CC BY), and any read-and-publish / transformative-agreement
-  waivers are handled by OUP and were not pinned here. 需复核. There is **no submission fee**.
-- **Time-to-first-decision, desk-rejection rate, and acceptance rate**: not stated as fixed numbers on
-  the official pages (only ">800 submissions each year"). 需复核.
-- **Discussion-note and book-review/critical-notice word limits and how they are commissioned**: the
-  general 8,000-word figure is for articles; exact limits and commissioning practice for discussions,
-  book reviews, and critical notices were not pinned verbatim. 需复核 on the live pages.
-- **Whether resubmissions count toward the one-article-per-12-months limit**: resubmissions go through
-  ScholarOne; how they interact with the annual single-submission rule should be confirmed. 需复核.
+Compiled from the prose above for tools/preflight.py; the prose is authoritative and python3 tools/venue_rules.py --check fails if the two disagree.
+
+```json
+{
+  "schema": "ajs-preflight-rules/1",
+  "venue": "Mind",
+  "verified": "2026-12-27",
+  "rules": {
+    "main_text_words_max": {"value": null, "note": "the official guidelines set no formal limit on article length (the former 8,000-word cap was dropped); review asks whether length is proportionate to the point made. Discussions: 4,000 words is the stated guide"},
+    "abstract_words_max": {"value": 200, "soft": true, "source": "https://academic.oup.com/mind/pages/General_Instructions", "note": "an abstract is required with the initial submission; 50-200 words is the range stated for publication of Papers and Discussions"},
+    "review_mode": {"value": "triple-blind", "source": "https://academic.oup.com/mind/pages/General_Instructions", "note": "'triple-anonymous': Editors, Associate Editors and reviewers do not know the author. Cite own work in the third person; no 'ANONYMIZED' placeholders; own work at most 25% of the bibliography; no acknowledgements or funding in the manuscript"},
+    "separate_upload_statements": {"value": ["conflict_of_interest", "funding"], "source": "https://academic.oup.com/mind/pages/General_Instructions", "note": "disclosed during the submission process, not in the anonymized manuscript"},
+    "conditional_statements": {"value": ["ai_use_disclosure"], "source": "https://academic.oup.com/mind/pages/General_Instructions", "note": "if AI was used: disclose in the cover letter and in the Methods or Acknowledgements section (initial submissions carry no acknowledgements)"},
+    "llm_policy": {"value": "AI tools cannot be authors; AI use (content, images, code, data processing, translation) disclosed in the cover letter and in the Methods or Acknowledgements section", "source": "https://academic.oup.com/mind/pages/General_Instructions"},
+    "preprint_policy": {"value": "related or similar preprints must be disclosed in the cover letter, with copies and an explanation of how the submission differs; self-archiving under OUP policy B", "source": "https://academic.oup.com/mind/pages/General_Instructions"},
+    "file_format": {"value": "any common format such as PDF or Word; single file with embedded figures and tables recommended; continuous line numbering required; not double-spaced", "source": "https://academic.oup.com/mind/pages/General_Instructions"},
+    "reference_style": {"value": "any consistent format at initial submission; MIND house style (author-date) at acceptance", "source": "https://academic.oup.com/mind/pages/General_Instructions"},
+    "portal": {"value": "ScholarOne (https://mc.manuscriptcentral.com/mind)", "source": "https://academic.oup.com/mind/pages/General_Instructions"},
+    "apc": {"value": "optional open access (CC BY-NC-ND) for a charge set by OUP; amount not verified; no licence, page or colour charges under the standard licence", "source": "https://academic.oup.com/mind/pages/General_Instructions"},
+    "submission_fee": {"value": null, "note": "no submission fee is mentioned in the General Instructions (snapshot of 2026-07-19)"},
+    "cover_letter": {"value": null, "note": "not stated as required for every submission; it is where AI use and related preprints or papers must be disclosed"},
+    "keywords_required": {"value": null, "note": "no keyword requirement found in the General Instructions (snapshot of 2026-07-19)"}
+  }
+}
+```

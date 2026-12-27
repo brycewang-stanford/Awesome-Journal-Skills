@@ -48,13 +48,13 @@ them is a real strategic decision, not a formality:
 
 - **Direct ICRA submission.** One deadline per year (mid-September for a
   late-May/June conference), conference peer review, proceedings in IEEE Xplore,
-  6 pages plus up to 2 pages of references at submission in the 2026 cycle.
+  8 pages including references (ICRA 2026 and 2027).
 - **RA-L (IEEE Robotics and Automation Letters).** Year-round submission, first
   decision targeted within about three months, revise-and-resubmit possible,
-  6 pages including references with up to 2 extra pages at USD 175 each. Accepted
-  RA-L papers can be transferred, within the posted window and within 270 days of
-  acceptance, for presentation at an upcoming RAS conference such as ICRA — a journal
-  publication plus the same stage.
+  6 pages including references with up to 2 extra pages at USD 175 each. Review is
+  double-anonymous. Accepted RA-L papers can be transferred, within the posted window and within 270 days of
+  acceptance, for presentation at one upcoming RAS conference such as ICRA — a journal
+  publication plus the same stage. The ICRA 2027 window ran March 1 to December 31, 2026.
 
 Decide with these levers:
 
@@ -65,7 +65,8 @@ Decide with these levers:
 3. **CV target.** Some fields and hiring committees weight the journal line (RA-L)
    differently from the conference line (ICRA proceedings). Check what the career
    context rewards; the presentation looks identical at the venue.
-4. **Length.** Both cap near 6-8 pages, so length rarely decides; T-RO or IJRR is
+4. **Length.** Both cap at 8 pages including references (RA-L pages 7-8 cost extra), so
+   length rarely decides; T-RO or IJRR is
    the route for genuinely long papers.
 5. **Dual-submission trap.** The same manuscript must never sit in the ICRA
    conference pipeline and at RA-L simultaneously; that is a rejection offense in
@@ -78,7 +79,7 @@ Q1 Embodiment: does deleting the robot delete the contribution?
    no  -> route to the parent field's venue; stop.
 Q2 Maturity: results solid by early September?
    no  -> RA-L (rolling) or next IROS deadline (typically March).
-Q3 One clean contribution statable in 6 pages?
+Q3 One clean contribution statable in 8 pages, references included?
    no  -> T-RO / IJRR long-form, or split the project.
 Q4 Is the star the algorithmic idea (RSS), the learning method (CoRL),
    the user study (HRI), or the factory floor (CASE)?
@@ -112,7 +113,7 @@ submission of the same content, most do not — read the specific call's wording
 - Planning "we will add real-robot results during rebuttal" — the classic ICRA
   pipeline has no author-response phase to add them in (see
   `icra-review-process`), so the evidence must be complete at submission.
-- Ignoring that ICRA 2026 moved to double-anonymous review: a framing that leans
+- Ignoring that ICRA reviews double-anonymously since 2026: a framing that leans
   on "our lab's famous platform" no longer helps and may leak identity.
 
 ## Output format

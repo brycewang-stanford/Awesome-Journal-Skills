@@ -14,7 +14,7 @@ description: Use when working with the Journal of Economic Perspectives (JEP) ed
 
 ## The JEP editorial model
 
-JEP is run by an **editorial team led by editors and a long-serving managing editor**, and is **largely invited / commissioned** (检索于 2026-06；以官网为准). As of 2026 (editor roster re-verified 2026-06-22 against the AEA "Editors of the Journal of Economic Perspectives" page) the **Editor is Heidi Williams (Dartmouth)**; coeditors include **Jeffrey Kling** and **Jonathan Parker (MIT)**; the **Managing Editor is Timothy Taylor** (long-tenured), with an assistant managing editor — re-confirm the roster on the official editors page before relying on names. Unlike a refereed research journal, JEP review is **editor-driven and hands-on**: the editors actively shape framing, accessibility, and length, often across several rounds, rather than dispatching to anonymous referees. Expect direct, substantive editorial guidance and a strong house preference for readability.
+JEP is run by an **editorial team led by editors and a long-serving managing editor**, and is **largely invited / commissioned** (检索于 2026-12-27；以官网为准). As of 2026 (editor roster re-verified 2026-12-27 against the AEA "Editors of the Journal of Economic Perspectives" page) the **Editor is Heidi Williams (Dartmouth)**; coeditors include **Jeffrey Kling** and **Jonathan Parker (MIT)**; the **Managing Editor is Timothy Taylor** (long-tenured), with Emma Bender as assistant managing editor — re-confirm the roster on the official editors page before relying on names. Unlike a refereed research journal, JEP review is **editor-driven and hands-on**: the editors actively shape framing, accessibility, and length, often across several rounds; the published process does not mention outside referees. Once the shape is agreed you get several months to deliver a first draft by an agreed date, and the Managing Editor returns a full set of suggested edits. Expect direct, substantive editorial guidance and a strong house preference for readability.
 
 ## Working with the team
 
@@ -27,7 +27,7 @@ JEP is run by an **editorial team led by editors and a long-serving managing edi
 
 ## Scope & length negotiation
 
-- JEP has **no hard public word limit**, but the house norm is a focused, accessible essay — *shorter and tighter* than a JEL survey (检索于 2026-06；以官网为准). Argue scope in terms of *what the broad reader needs*, not *what the literature contains*.
+- JEP has **no hard public word limit**, but the house norm is a focused, accessible essay — *shorter and tighter* than a JEL survey (no length is stated on the official pages, 检索于 2026-12-27). Argue scope in terms of *what the broad reader needs*, not *what the literature contains*.
 - If asked to cut, cut **coverage** (exhaustiveness) before **clarity** (the through-line, examples, exhibits that carry the argument).
 - If asked to broaden, add *reach and stakes* for non-specialists, not more specialist detail.
 - Defer to editorial judgment on framing for the broad audience: the editors read JEP's readership daily and know what lands. Bring your expertise on the *substance*; trust them on the *translation* and on placement within an issue or symposium.
@@ -60,7 +60,7 @@ An invited author drafts a piece that has grown to JEL length because they tried
 
 ```
 【Process】invited/commissioned; editor-driven, hands-on (not anonymous referees)
-【Editor / managing editor】confirmed on official page? [Y/N] (Williams / Taylor as of 2026-06)
+【Editor / managing editor】confirmed on official page? [Y/N] (Williams / Taylor as of 2026-12)
 【Working contract】scope / angle / length agreed: [...]
 【Symposium frame (if any)】assigned angle: [...]
 【Scope/length plan】cut coverage before clarity / add reach not detail

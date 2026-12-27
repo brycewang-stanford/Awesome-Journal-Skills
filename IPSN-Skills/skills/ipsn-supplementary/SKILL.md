@@ -1,6 +1,6 @@
 ---
 name: ipsn-supplementary
-description: Use when deciding what belongs in an IPSN-lineage paper body versus its artifact, appendix, and demo/poster track, covering the ≤12-page ACM two-column budget, the rule that decision-critical evidence stays inside the reviewed pages, double-blind supplementary material, dataset release, and how to split a sensor-systems paper between body and package.
+description: Use when deciding what belongs in an IPSN-lineage paper body versus its artifact, appendix, and demo/poster track, covering the 12-page ACM two-column budget with references and appendices outside it (SenSys successor), the rule that decision-critical evidence stays inside the reviewed pages, double-blind supplementary material, dataset release, and how to split a sensor-systems paper between body and package.
 ---
 
 # IPSN Supplementary
@@ -27,8 +27,9 @@ mis-partitioned — move that evidence into the body.
 
 ## The ≤12-page discipline
 
-IPSN's ACM two-column budget (IPSN 2024: **≤12 pages inclusive** of figures, tables, and references;
-successor SenSys: 12/6) is compact and counts everything. Consequences:
+The successor's ACM two-column budget (SenSys 2027: **≤12 pages** full, ≤6 short) covers the body.
+**References and optional appendices are unlimited and outside it**, and reviewers need not read the
+appendices. (IPSN 2024 counted references inside its 12 pages; that no longer applies.) Consequences:
 
 - The energy/latency budget, the primary results with ground truth, and the limits section are
   decision-critical — keep them **in the body**.
@@ -36,8 +37,6 @@ successor SenSys: 12/6) is compact and counts everything. Consequences:
   to the artifact/appendix with explicit forward references.
 - Do not use the artifact to smuggle in a result that would not fit — an argument that only closes
   with material outside the reviewed pages reads as unreviewable.
-- There is no separate reference allowance in the inclusive budget; a bloated bibliography costs body
-  space directly.
 
 ## Double-blind supplementary rules
 
@@ -65,8 +64,9 @@ successor SenSys: 12/6) is compact and counts everything. Consequences:
   number.
 - Keep each appendix section referenced from the body at least once — orphaned material is invisible
   under discretionary review.
-- Confirm on the current call whether appendices count against the ≤12-page budget or attach
-  separately; this varies and changes the split.
+- SenSys 2027 allows in-paper appendices outside the 12-page budget. Re-check this on each call.
+- For a first-deadline reject resubmitted at the second deadline, the Response to Reviewers (≤4 pages)
+  is the final appendix.
 
 ## Vignette: splitting a deployment paper
 
@@ -81,7 +81,7 @@ artifact, because artifact inspection is discretionary and reviewers judge from 
 ```text
 [Supplement status] ready / needs fixes / not ready
 [Partition check] anything decision-critical outside the body? <none / move: what>
-[Page budget] body within ≤12 pp inclusive? appendices counted correctly? yes/no
+[Page budget] body within ≤12 pp, references and appendices after it? yes/no
 [Anonymity] archive + board files + imagery clean of identity? passed/issues
 [Body dependency] <what a reviewer can decide without opening the artifact/demo>
 ```

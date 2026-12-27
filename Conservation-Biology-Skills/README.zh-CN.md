@@ -35,8 +35,8 @@
 | 方法 | 野外生态、建模、综合、人文维度——各按其标准评判 | 设计与问题匹配，不要硬套同一模板 |
 | 出版方 / 所有者 | **Wiley** / **国际保护生物学学会（SCB）** | 通过 **ScholarOne Manuscript Central** 投稿 |
 | 评审模式 | **双盲**（2014 年起） | 稿件**与作者身份**均须匿名 |
-| 篇幅 | Wiley 当前列表中 Contributed Papers 为 **7,000 词**；**摘要 ≤ 300 词** | 字数从摘要首词到 Literature Cited 末词（不含表格） |
-| 图表 | 约**每四页正文一个表/图** | 每个图表都要物有所值，其余进 SI |
+| 篇幅 | Contributed Papers 为 **7,000 词**；**摘要 ≤ 300 词** | 字数从摘要计到致谢（不含参考文献与表格） |
+| 图表 | 约**每 1,000 词一个表/图**（2023 版体例指南） | 每个图表都要物有所值，其余进 SI |
 | 透明度 | **数据可得性声明**；鼓励存放可共享的数据/代码 | 边做边建；保护敏感物种数据 |
 | 敏感数据 | 遮蔽受威胁/被贩运物种的精确位置 | 地图不得助长盗猎或干扰 |
 
@@ -46,12 +46,11 @@
 
 ### 主要文章类型
 
-- **Contributed Papers（贡献论文）**——完整实证研究，IMRAD 结构，意义广泛（Wiley 当前列表显示
-  7,000 词）。
-- **Research Notes（研究札记）**——聚焦或初步的贡献。
+- **Contributed Papers（贡献论文）**——完整实证研究，IMRAD 结构，意义广泛（7,000 词）。
+- **Research Letters（研究快报，3,500 词；现行列表已无 Research Notes）**——聚焦或初步的贡献。
 - **Reviews（综述）**——对成熟文献的全面综合。
 - **Essays（述评）**——基于证据、面向未来的保护议题论证。
-- **Conservation Practice and Policy（保护实践与政策）**——应用工具、政策与管理经验。
+- **Practice and Policy（实践与政策）**——应用工具、政策与管理经验。
 - **Comments / Diversity / Letters**——短篇（无摘要）。在开放时亦有 Registered Reports。
 
 ---
@@ -131,7 +130,7 @@ conbio-revision-and-rebuttal
 | `conbio-writing-style` | 期刊体例指南；在各类型字数上限内的可读文风 |
 | `conbio-conservation-relevance-and-implications` | 凝练「所以呢」；可行、可迁移的建议 |
 | `conbio-review-process` | 双盲评审、编辑筛查、决定类别、Registered Reports |
-| `conbio-submission` | ScholarOne 投稿前检查（匿名化、上限、体例、数据声明） |
+| `conbio-submission` | ScholarOne 投稿前检查（匿名化、上限、封面页、数据声明） |
 | `conbio-revision-and-rebuttal` | 面向多位评审 + 责任编辑的回应信策略 |
 
 ### 资源

@@ -1,6 +1,6 @@
 ---
 name: crim-writing-style
-description: Use when drafting or polishing a Criminology (ASC / Wiley) manuscript so it reads for an interdisciplinary criminology audience, follows the journal's APA-based style, and uses bias-free, person-first language for justice-involved populations. Tightens prose and format; it does not invent content.
+description: Use when drafting or polishing a Criminology (ASC; Wiley through 2026, Taylor & Francis from January 2027) manuscript so it reads for an interdisciplinary criminology audience, follows the journal's APA-based style, and uses bias-free, person-first language for justice-involved populations. Tightens prose and format; it does not invent content.
 ---
 
 # Writing Style (crim-writing-style)
@@ -34,10 +34,11 @@ criminal justice, economics), formatted to the journal's **APA-based style**, an
 - **Manuscript**: prepare an **anonymized main document** plus a **separate title page** (the review
   model is double anonymized). Include a short author biography per author on the title page
   (< 100 words each).
-- **Formatting**: double-space everything (text, notes, tables, references); follow current Wiley
-  online submission file requirements.
-- **Length / abstract**: no numeric cap is encoded here; confirm on the live author-guidelines page and
-  stay within it.
+- **Formatting**: double-space everything (text, notes, tables, references); follow the current portal's
+  file requirements.
+- **Length / abstract**: abstract in one paragraph, **less than 200 words**; at most **12 footnotes**, each no
+  more than 6 lines, and no endnotes. No Article length cap was found; Research Notes are capped at 5,000 words
+  all-in. These are Wiley-era rules: re-check them on the Taylor & Francis page from January 2027.
 
 ## Bias-free, person-first language (a Criminology expectation)
 

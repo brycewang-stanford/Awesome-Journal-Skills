@@ -28,7 +28,7 @@ GEB is primarily a **theory** journal that *also* publishes experimental and com
 
 - **Examples illustrate, never substitute for, proofs.** Use a solver (e.g., Gambit, `nashpy`) to exhibit the equilibria your theorem describes and to make an abstract construction concrete.
 - **Boundary / counterexamples.** A clean numerical counterexample showing an assumption is necessary is high-value.
-- **Reproducible computation.** Set and report seeds; pin solver and library versions; ship a script that regenerates every example and figure (see geb-replication-and-data-policy — sharing is encouraged but not required at GEB).
+- **Reproducible computation.** Set and report seeds; pin solver and library versions; ship a script that regenerates every example and figure (see geb-replication-and-data-policy — Elsevier Option C asks for deposit, or a stated reason, at GEB).
 
 ## Anti-patterns
 

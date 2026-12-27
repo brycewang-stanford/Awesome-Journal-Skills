@@ -5,36 +5,41 @@ description: Use when converting an accepted ICRA paper into its final form — 
 
 # ICRA Camera-Ready
 
-Acceptance email to Xplore entry is a five-week administrative gauntlet (2026
-cycle: notification Jan 31, final upload Mar 6). Errors here are permanent —
+Acceptance email to Xplore entry is a five-week administrative gauntlet (ICRA 2027:
+notification Jan 31, author registration Mar 5, final paper Mar 6, 2027 per the RAS
+reviewer page; ICRA 2026 extended its final deadline to Mar 31). Errors here are permanent —
 the camera-ready is what IEEE Xplore archives forever — and some steps
 (copyright, registration) can block publication outright. Work the checklist,
 not vibes; and reverify every number on the current year's final-submission
 instructions page.
 
-## The page-geometry surprise
+## The page limit does not grow
 
-The 2026 final limit was **8 pages total, including references and everything
-else** — a different shape from the submission's 6-content + 2-reference split.
-Consequences:
+The limit is **8 pages total, including references and everything else**, both at
+submission and in the final version (ICRA 2026 and 2027). For ICRA 2026 the count was
+**checked by hand**, and papers over it were removed from the proceedings with no
+chance to correct them. Consequences:
 
-- A submission using its full 6+2 arrives at camera-ready already at the
-  ceiling; every reviewer-requested addition must displace something.
+- A submission that used all 8 pages arrives at camera-ready already at the
+  ceiling; every reviewer-requested addition must displace something. So must the
+  restored author block and acknowledgments.
 - Long bibliographies now compete with content — prune duplicate ICRA/RA-L
   citations (`icra-related-work`) before cutting analysis.
+- ICRA 2026 required the final version to "closely match the length and content" of the
+  accepted one, with changes only to address reviewers' comments.
 - No overlength purchase was offered in the 2026 ICRA instructions; do not
   assume the RA-L extra-page fee model (USD 175/page there) applies to the
   conference — different rules, verify each.
 
 ## Submission vs final: what changes shape
 
-| Dimension | At submission (2026) | At camera-ready (2026) |
+| Dimension | At submission | At camera-ready |
 |---|---|---|
-| Page rule | 6 content + 2 reference-only | 8 total, references included |
+| Page rule | 8 total, references included | 8 total, references included |
 | Authors | stripped from PDF (double-anonymous) | restored, must match metadata |
-| Acknowledgements | removed | restored with grant numbers |
+| Acknowledgements | no people or funders; AI-use disclosure only | restored with grant numbers, AI-use disclosure kept |
 | Artifact links | anonymized or omitted | permanent public URLs |
-| Video | anonymized footage, review windows | de-anonymized, final upload |
+| Video | anonymized footage, review windows | de-anonymized; only if one was submitted for review |
 | Legal state | none | eCF copyright transfer required |
 | Registration | not required | required and linked to paper |
 
@@ -83,19 +88,20 @@ typically launched from within PaperPlaza by the submitting author:
 
 IEEE RAS conferences tie publication to registration and presentation:
 
-- Expect a requirement that at least one author register (typically at the
-  full/member rate, not student rate) per paper by a stated deadline, and
-  present at the conference; papers not presented risk exclusion from Xplore
-  ("no-show" policies). The exact 2027 wording and fees were unpublished at
-  check time — treat as 待核实 and verify on the year-site.
-- Budget realities: Seoul 2027 (COEX, May 24-28) means flights, visas, and
-  ~10,000-attendee-scale hotel demand; registration opens around early
-  February 2027 per the conference site.
+- ICRA 2027 author registration closes March 5, 2027. A regular registration covers two
+  paper uploads, a student registration one. Early fees: RAS member $720, IEEE member
+  $800, non-member $1,100, RAS student member $420.
+- ICRA 2027 is on-site only. A paper with no on-site presenter is a no-show and is
+  skipped. ICRA 2026 required a regular (not day) registration before the final upload.
+- **AI screening:** ICRA 2026 screened accepted papers for AI-generated text and
+  hallucinated citations. A paper disqualified under the AI policy is withdrawn with no
+  registration refund. Check every reference before the final upload.
+- Budget realities: Seoul 2027 (COEX, May 24-28) means flights, visas, and hotels.
 
 ## Final video and multimedia
 
-The accepted paper's video attachment can usually be refreshed at final
-submission — de-anonymized (lab names allowed back), with the paper's final
+A video that was not submitted for review is not accepted later (ICRA 2027 call). One
+that was can usually be refreshed at final submission — de-anonymized (lab names allowed back), with the paper's final
 title card. Keep the evidence discipline from `icra-supplementary`; the video
 ships to Xplore alongside the paper and outlives the conference week.
 

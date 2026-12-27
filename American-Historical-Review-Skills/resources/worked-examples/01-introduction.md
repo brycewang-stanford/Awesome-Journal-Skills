@@ -52,7 +52,7 @@ admission registers in a (fictional) municipal archive.
 - **Sources unread** — the records are inventoried, not *criticized*; no provenance, genre, or silence.
   (`ahr-sources-and-archives`: read along *and against* the grain.)
 - **Over-signposted, time-only roadmap** doing the work the argument should do.
-  (`ahr-structure-and-exposition`: "Section headings that mark only time, not the argument's progress.")
+  (`ahr-structure-and-exposition`: "Section breaks that mark only time, not the argument's progress"; the AHR also bars headings and signposting.)
 
 ---
 

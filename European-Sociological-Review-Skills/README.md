@@ -26,7 +26,7 @@ portable mechanism, comparative or longitudinal leverage, correct multilevel/mea
 Statement**, and (for statistical/computational work) a **replication package** as a condition of
 publication.
 
-**Official basis checked 2026-06** (检索于 2026-06；以官网为准). Volatile specifics
+**Official basis checked 2026-12** (检索于 2026-12；以官网为准). Volatile specifics
 (editors and term, exact caps, replication-policy dates, OA charges) change — items not directly
 confirmed are marked **待核实** in
 [`resources/official-source-map.md`](resources/official-source-map.md). **Verify on the official
@@ -47,9 +47,10 @@ ESR's constraints differ from a general or US-sociology journal:
 | Review model          | **Double-blind** — completely anonymous manuscript                            | You *may* self-cite, just not identifyingly                      |
 | Length                | **Articles ~8,000 words** incl. endnotes + references; longer with justification | Endnotes and references count toward the target              |
 | Abstract              | **≤200 words**, non-identifying                                               | Tighter than journals that allow 250                            |
+| First submission      | **Format-free**; title page, cover letter, keywords, and a 50-100 word **biography per author** | House style applies later; collect the biographies early |
 | Style                 | English; **author-date** citations (e.g., "(Gans, 1962)")                     | OUP/ESR conventions                                             |
 | Transparency          | **Data Availability Statement (required)** + **replication package** for statistical work (subs. from 1 Jan 2025) | A condition of publication, not a norm |
-| Article types         | Research Articles, Comments/Replies, **Data Briefs**                          | A Data Brief showcases a data source, not a full causal argument |
+| Article types         | Research Articles, Comments/Replies, **Data Briefs** (contact the Editorial Office first) | A Data Brief showcases a data source, not a full causal argument |
 
 ---
 

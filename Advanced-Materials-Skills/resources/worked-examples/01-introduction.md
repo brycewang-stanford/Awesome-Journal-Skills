@@ -1,4 +1,4 @@
-> **Illustrative teaching example.** The Communication, the material, and every number below are
+> **Illustrative teaching example.** The paper, the material, and every number below are
 > **fictional** and exist only to demonstrate Advanced Materials house style. No real-paper facts are
 > stated and no policy is invented. Corresponding skills:
 > [`advmat-results-framing`](../../skills/advmat-results-framing/SKILL.md),
@@ -6,17 +6,18 @@
 > [`advmat-scope-fit`](../../skills/advmat-scope-fit/SKILL.md), and
 > [`advmat-methods`](../../skills/advmat-methods/SKILL.md).
 
-# Worked Example: An Adv. Mater. Communication Opening (before → after)
+# Worked Example: An Adv. Mater. Opening (before → after)
 
-In an Advanced Materials **Communication there is no separate abstract — the opening paragraph must
-serve as the abstract** (see [`advmat-results-framing`](../../skills/advmat-results-framing/SKILL.md)).
+The opening paragraph of an Advanced Materials paper should be **strong enough to stand as its
+abstract**; the journal also requires a separate abstract of at most 200 words, and the same arc works
+for both (see [`advmat-results-framing`](../../skills/advmat-results-framing/SKILL.md)).
 This demonstrates the **Adv. Mater. opening arc** — *materials context → open problem/trade-off → the
 central advance (with the key benchmarked metric) → why it matters broadly* — together with the
 `advmat-scope-fit` two-part gate (**genuine advance AND broad impact**), the `advmat-writing-style`
 rule to **de-hype and readable out-of-subfield**, and the `advmat-methods` demand for **multi-technique
 proof and fair benchmarking**.
 
-**Illustrative Communication (fictional):** *"A Strain-Engineered Layered Oxide Cathode with
+**Illustrative Research Article (fictional):** *"A Strain-Engineered Layered Oxide Cathode with
 Zero-Strain Multivalent Intercalation."* Fictional advance: an interlayer-expanded oxide whose lattice
 barely changes during cycling, breaking the capacity-vs-cycle-life trade-off.
 
@@ -35,7 +36,7 @@ barely changes during cycling, breaking the capacity-vs-cycle-life trade-off.
 **What's wrong (against the Adv. Mater. skills):**
 
 - **Leads with generic background**, not the advance — the `advmat-results-framing` anti-pattern
-  (opening buried under context; the Communication's abstract-in-paragraph-one is missing).
+  (opening buried under context; no abstract-grade first paragraph).
 - **Hype-stacked** ("tremendous," "novel," "successfully," "facile," "remarkably," "significantly") —
   the named `advmat-writing-style` failure; adjectives replace a benchmarked, mechanistic claim.
 - **Single-technique proof** ("XRD confirmed the layered structure") — fails `advmat-methods`
@@ -76,7 +77,7 @@ Mapped to the skill checklists:
 
 - **One central advance, stated first** — "near-zero-strain multivalent intercalation from interlayer
   pillaring"; the title encodes it and the opening leads with it, satisfying `advmat-results-framing`
-  (one primary advance; Communication opening paragraph serves as the abstract).
+  (one primary advance; the opening paragraph is abstract-grade).
 - **Structure → property → function chain is explicit** — pillared structure (structure) → <0.3% strain
   during redox (mechanism/property) → 235 mAh g⁻¹, 94% over 800 cycles (function), the `advmat-methods`
   chain closed end to end.

@@ -90,7 +90,7 @@ policy wording can change.
 | Open-access APC: **USD 4,400** excluding taxes (Internet Archive capture of 2026-10-17; was USD 4,760 on 2026-06-22); subscription route has no publication fee charged to authors | ScienceDirect home |
 | Current Editor-in-Chief: **K. Macours** (Paris School of Economics) — re-verified 2026-11-24 via the 2026-10-17 capture; A. Foster no longer listed as Editor-in-Chief | ScienceDirect home; editorial board |
 | Co-Editors: Anderson, Bazzi, Cai, Caunedo, Gonzalez-Navarro, Gulesci, Mahajan, McIntosh, Mejia Londoño, Romero, Vogl | Editorial board (2026-10-17 capture) |
-| Short-paper route: at most **6,000 words**, **5 exhibits**, and **20-page online appendix**; manuscripts must be self-contained | ScienceDirect home; Guide for Authors |
+| Short-paper route: at most **6,000 words**, **5 exhibits**, and **20-page online appendix**; manuscripts must be self-contained. These caps apply only when "Short Paper" is selected as the article type; no length or exhibit cap is stated for regular articles | ScienceDirect home; Guide for Authors |
 | Short-paper refereed decisions generally occur within **6-8 weeks**; standard-format rejections may be invited into short format with a no-further-review commitment if instructions are followed | ScienceDirect home; Guide for Authors |
 | Registered Reports / pre-results track available; Stage I and Stage II article types are selected in the submission portal | ScienceDirect home; Guide for Authors; BITSS/JDE pre-results guidance |
 | Stage I pre-results proposal cap: **60 pages**; abstract cap: **150 words** | JDE pre-results author guidelines (2026-06-20 read) |
@@ -113,7 +113,11 @@ policy wording can change.
   editorial-board page still showed "A. Foster and K. Macours" as Editors-in-Chief
   (an older index), so confirm on the live board page before naming editors.
 - **Data availability statement, Option C, editable source files, SSRN, references**
-  — read on 2026-06-20; not re-rendered on 2026-11-24.
+  — read on 2026-06-20; not re-rendered on 2026-11-24. A search-engine rendering of the
+  Guide on 2026-12-27 again reported that authors must state the availability of any data
+  at submission; the Guide's 2024-01-22 Internet Archive capture says it is
+  provided "during the submission process", i.e. a submission-system field and not a
+  manuscript section.
 - **Stage I pre-results caps (60 pages / 150 words)** — the afosterri.org author
   guidelines returned HTTP 406 on 2026-11-24.
 
@@ -167,9 +171,14 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
       "note": "the Guide calls it single anonymized; at least two reviewers after editor screening"
     },
     "required_statements": {
-      "value": ["highlights", "keywords", "jel_codes"],
+      "value": ["keywords", "jel_codes"],
       "source": "https://www.sciencedirect.com/journal/journal-of-development-economics/publish/guide-for-authors",
-      "note": "highlights: 3-5 bullets of at most 85 characters in a separate editable file. The data availability statement was also required at submission on the 2026-06-20 read but was not re-confirmed on 2026-11-24"
+      "note": "1 to 7 English keywords; up to 6 JEL codes requested"
+    },
+    "separate_upload_statements": {
+      "value": ["highlights", "data_availability"],
+      "source": "https://www.sciencedirect.com/journal/journal-of-development-economics/publish/guide-for-authors",
+      "note": "highlights go in a separate editable file with 'highlights' in the file name, not in the manuscript: 3-5 bullets of at most 85 characters each including spaces. Data availability statement: required, given during the online submission process (2026-06-20 read; not re-confirmed on 2026-11-24)"
     },
     "conditional_statements": {
       "value": ["ai_use_disclosure"],
@@ -193,14 +202,12 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
       "source": "https://www.editorialmanager.com/devec/default.aspx"
     },
     "main_text_words_max": {
-      "value": 6000,
-      "source": "https://www.sciencedirect.com/journal/journal-of-development-economics",
-      "note": "Short Paper track only (at most 5 exhibits, online appendix at most 20 pages); no word limit stated for regular articles"
+      "value": null,
+      "note": "no limit stated for regular articles; Short Papers only: at most 6,000 words and 5 exhibits, online appendix at most 20 pages"
     },
     "exhibits_max": {
-      "value": 5,
-      "source": "https://www.sciencedirect.com/journal/journal-of-development-economics",
-      "note": "Short Paper track only"
+      "value": null,
+      "note": "no limit stated for regular articles; Short Papers only: at most 5 exhibits (tables or figures)"
     }
   }
 }

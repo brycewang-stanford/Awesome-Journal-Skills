@@ -7,25 +7,29 @@ description: Use when anticipating how a New Media & Society (NM&S) manuscript w
 
 NM&S runs a **strictly anonymous** peer review: the reviewer's name is withheld from the author and the
 author's name from the reviewer (a double-anonymized model). Understanding what an **interdisciplinary**
-panel weighs — and how high the bar is, given the journal's very large submission volume — helps you
+panel weighs — and how high the bar is, given the reported surge in submissions — helps you
 preempt the objections before they become a decision.
 
 ## When to trigger
 
 - Before submission, to stress-test the paper against likely referee objections
 - After a decision, to read the letter and decide whether to revise (then go to `newms-rebuttal`)
-- Estimating odds and effort given NM&S's selectivity
+- Judging how much work the paper needs before it can clear an NM&S review
 
 ## How NM&S review works
 
 - **Anonymous (double-anonymized).** Reviewer and author identities are mutually withheld — so the
   manuscript must be **masked** (no identifying names, affiliations, or self-revealing phrasing); you may
   cite your own work, just not in a way that names you. Confirm the current masking rules at submission.
-- **High volume, high selectivity.** NM&S receives a very large number of submissions (on the order of
-  hundreds per month, per the journal's editor call). Desk rejection for fit/scope is common; clearing
-  the fit gate (`newms-topic-selection`) matters before craft.
-- **Editorial transition.** The journal is moving to new editor(s) in 2026; editor-specific preferences
-  may shift — anchor on the durable standards below, and verify volatile specifics on the live page.
+- **High volume.** The journal home reports a surge in submissions and warns of longer processing times
+  (search rendering, 2026-12-27); no submission count or rejection rate was verified. Papers out of scope
+  or otherwise unsuitable can be desk rejected without review, so clear the fit gate
+  (`newms-topic-selection`) before craft.
+- **Two reviews minimum.** Two independent reviews are required for a Revise or Accept decision;
+  reviewers advise and the Editor decides. Author-suggested reviewers are not accepted.
+- **New editors.** Crystal Abidin and Christian Katzenbach took over in July 2026 and the guidelines have
+  changed since (original research only, mandatory cover letter with AI disclosure). Anchor on the durable
+  standards below, and verify volatile specifics on the live page.
 
 ## What interdisciplinary referees weigh
 
@@ -70,10 +74,10 @@ Referee C (ethics): "Did you consent the forum users?" → state IRB position + 
 
 ## Calibration anchors
 
-- **Fit is the first gate.** With desk rejection common, an out-of-scope paper never reaches craft review.
+- **Fit is the first gate.** Papers can be desk rejected before review, so an out-of-scope paper never reaches craft review.
 - **Three fields, three objections.** An interdisciplinary panel means the weakest cross-field link sinks you.
 - **Verify volatile specifics.** Masking rules, decision labels, and editor preferences can change —
-  especially across the 2026 editorial transition; confirm on the live page.
+  especially under the new editors; confirm on the live page.
 
 ## Anti-patterns
 
@@ -81,7 +85,7 @@ Referee C (ethics): "Did you consent the forum users?" → state IRB position + 
 - Optimizing for one field's referee and ignoring the other two
 - Treating a major revision as a rejection instead of an invitation
 - Assuming a niche platform study will clear a high-volume desk screen
-- Relying on a specific editor's known taste during an editorial transition
+- Relying on a specific editor's assumed taste under a new editorial team
 
 ## Output format
 
@@ -96,4 +100,4 @@ Referee C (ethics): "Did you consent the forum users?" → state IRB position + 
 ## Supplementary resources
 
 - [`../../resources/exemplars/library.md`](../../resources/exemplars/library.md) — papers that cleared the bar, by method
-- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — review model, volume, editorial transition
+- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — review model, two-review rule, current editors

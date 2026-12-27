@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "jos-skills",
   "version": "1.2.0",
-  "description": "《软件学报》(Journal of Software, JOS) 投稿深度包：面向中科院软件所与 CCF 主办的 A 类中文科技期刊，覆盖软件学科选题、在线投稿与 GB/T 7714 格式、中英文摘要、多轮修回审稿、专刊征文、代码数据可用性与清样定稿。",
+  "description": "《软件学报》(Journal of Software, JOS) 投稿深度包：面向中科院软件所与 CCF 主办的 A 类中文科技期刊，覆盖软件学科选题、在线投稿与本刊排版及参考文献样式、中英文摘要、多轮修回审稿、专刊征文、代码数据可用性与清样定稿。",
   "owner": {
     "name": "Bryce Wang",
     "email": "brycew6m@stanford.edu"
@@ -28,8 +28,7 @@
         "软件学报",
         "jos",
         "ccf-chinese-journal",
-        "software-engineering",
-        "gb-t-7714"
+        "software-engineering"
       ],
       "category": "academic",
       "skills": [

@@ -31,7 +31,7 @@ or misfit empirical study. Apply it after the argument is built, as a polish pas
 
 ## Format constraints (verify on the live SAGE page)
 
-| Item | PiHG expectation (检索于 2026-07-16；以官网为准) |
+| Item | PiHG expectation (检索于 2026-12-27；以官网为准) |
 |------|--------------------------------------------------|
 | **Length** | Review article **~4,000–8,000 words**, **incl. endnotes**, **excl. bibliography** — short for a review |
 | **Abstract** | **Unstructured, ~100 words** — state the intervention and agenda, not just the topic |

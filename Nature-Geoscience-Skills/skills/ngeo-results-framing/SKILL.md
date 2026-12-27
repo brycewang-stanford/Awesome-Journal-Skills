@@ -89,4 +89,4 @@ Do not open with the study region's geography or a paragraph of instrument histo
 【Next】ngeo-methods (grounding) or ngeo-figures (lead figure)
 ```
 
-> Abstract and title conventions are durable; verify the current word/character limits and the "Here we show" guidance on the official Nature Geoscience author pages (Checked: 2026-07-16).
+> Abstract and title conventions are durable; verify the current word/character limits and the "Here we show" guidance on the official Nature Geoscience author pages (re-verified 2026-12-27).

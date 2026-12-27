@@ -7,7 +7,7 @@ description: Use when suggesting/excluding reviewers and pre-empting likely refe
 
 ## When to trigger
 
-- You are choosing suggested and excluded reviewers for Paragon Plus
+- You are choosing suggested and excluded reviewers for the cover letter and the ACS Publishing Center
 - You want to anticipate and disarm objections before submission
 - You are stress-testing the manuscript as a skeptical referee would
 - A revision is coming and you want to predict reviewer concerns
@@ -21,6 +21,10 @@ description: Use when suggesting/excluding reviewers and pre-empting likely refe
   reviewer who can speak to the general-interest claim, not only the niche.
 - **Excluded:** only with a brief, professional reason (direct competitor with a
   conflict, prior dispute). Keep the list short and credible.
+
+- **How many:** the JACS guidelines urge authors to suggest a minimum of six to eight
+  competent reviewers in the cover letter. Suggestions are advisory and not a condition for
+  submission; prefer institutional e-mail addresses and avoid your own institutions.
 
 ## Pre-empting the standard JACS objections
 

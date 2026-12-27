@@ -9,8 +9,9 @@ EPSL's review is run by working scientists: a team of editors, each handling man
 own specialty, screening first for whether the paper is a genuine Letter — concise, decisive, of
 broad Earth-and-planets interest — before sending it to expert referees. Knowing the two-gate
 structure (desk screen on significance and fit, then technical review on rigor) lets you harden the
-paper against each gate in advance. Volatile details (editor names, reviewer counts, timelines) drift;
-re-check them on the official site.
+paper against each gate in advance. Review is **single anonymized**, and suitable papers
+typically go to **at least two** reviewers (Guide for Authors, read 2026-12-27). Editor names and timelines
+drift; re-check them on the official site.
 
 ## When to trigger
 
@@ -76,7 +77,7 @@ does.
 - Preparing for one referee's specialty when the paper straddles two
 - Reading "major revision" as acceptance-with-chores
 - Responding to a Comment with rhetoric instead of data
-- Assuming timelines, reviewer counts, or editor assignments that the official page does not state
+- Assuming timelines or editor assignments that the official page does not state
 
 ## Output format
 

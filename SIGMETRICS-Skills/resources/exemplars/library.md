@@ -52,10 +52,11 @@ performance-evaluation contribution" looks like at this venue.
 
 ### Queueing theory — improving a foundational policy
 
-- **"Nudge: Stochastically Improving upon FCFS," SIGMETRICS 2021 (Best Paper Award).** Verified as
+- **Grosof, Yang, Scully & Harchol-Balter, "Nudge: Stochastically Improving upon FCFS," SIGMETRICS
+  2021 / POMACS 5(2) (Best Paper Award).** Verified as
   a SIGMETRICS 2021 Best Paper via the SIGMETRICS awards record; a queueing result showing a
-  policy that stochastically dominates First-Come-First-Served on response time. (Full author list
-  待核实 — confirm on ACM DL before citing.)
+  policy that stochastically dominates First-Come-First-Served on response time. (Author list and
+  issue confirmed 2026-12-27 from Crossref metadata for DOI 10.1145/3460088.)
   - **Why it is an exemplar:** it revisits the most-taught baseline in queueing (FCFS) and proves a
     strictly better policy exists — a crisp theoretical surprise with immediate systems relevance,
     exactly the "rigorous math with a systems payoff" SIGMETRICS prizes.

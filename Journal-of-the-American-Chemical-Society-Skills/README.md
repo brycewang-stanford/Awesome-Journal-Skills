@@ -13,7 +13,7 @@ English | [简体中文](README.zh-CN.md)
 
 Agent skill stack for manuscripts targeted at the **Journal of the American Chemical Society (JACS)** — a premier, broad-scope chemistry journal published by the American Chemical Society (ACS), spanning organic, inorganic, organometallic, catalysis, materials, physical, analytical, and biological chemistry.
 
-This repository is opinionated. It is **not** a generic "scientific writing" toolbox. It is a **JACS-specific** stack covering scope/venue fit, framing the chemical advance, synthesis and full characterization rigor (NMR / HRMS / IR/UV-vis / elemental analysis or HPLC / single-crystal X-ray with CCDC deposition / catalysis controls and mechanism), ACS-style schemes and figures, the Supporting Information, ACS house style, Article-vs-Communication sizing, the cover letter, Paragon Plus submission, referee strategy, and revision.
+This repository is opinionated. It is **not** a generic "scientific writing" toolbox. It is a **JACS-specific** stack covering scope/venue fit, framing the chemical advance, synthesis and full characterization rigor (NMR / HRMS / IR/UV-vis / elemental analysis or HPLC / single-crystal X-ray with CCDC deposition / catalysis controls and mechanism), ACS-style schemes and figures, the Supporting Information, ACS house style, Article-vs-Communication sizing, the cover letter, ACS Publishing Center submission, referee strategy, and revision.
 
 > This pack describes **durable norms**, not volatile specifics. Always verify current editors, article types, word/figure limits, fees, and policies on the official ACS author page for JACS.
 
@@ -33,7 +33,7 @@ JACS imposes constraints that differ materially from physics letters, math journ
 | Mechanism | Supported by controls / kinetics / labeling | A drawn cycle with no probes is "speculative" |
 | Supporting Information | Complete procedures, full data, spectra copies, CIFs | "Data on request" is unacceptable |
 | Formats | **Article** and **Communication** | Choosing the wrong format invites a misfit critique |
-| Submission | **ACS Paragon Plus**; TOC graphic required | Format/file rules are mechanical gates |
+| Submission | **ACS Publishing Center** (ACS ID); TOC graphic required | Format/file rules are mechanical gates |
 | Style | ACS numbered citations; bold compound numbers | Non-ACS formatting reads as careless |
 
 Generic "scientific writing" skill packs do not address these constraints.
@@ -112,7 +112,7 @@ jacs-revision
 | `jacs-writing-style` | ACS house style, nomenclature, units, and claim discipline |
 | `jacs-length-management` | Article vs Communication; trim to ACS format norms |
 | `jacs-cover-letter` | Editor-facing advance + fit statement |
-| `jacs-submission` | ACS Paragon Plus pre-submission preflight + manuscript template |
+| `jacs-submission` | ACS Publishing Center pre-submission preflight + manuscript template |
 | `jacs-referee-strategy` | Reviewer suggestions/exclusions + pre-empting standard objections |
 | `jacs-revision` | Triage referee reports + point-by-point response |
 

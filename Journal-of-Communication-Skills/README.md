@@ -38,11 +38,11 @@ JoC's constraints differ from a field journal or a methods journal:
 | Methods               | Quantitative, computational, qualitative, critical — judged on own terms       | Do not force one template onto every paper                       |
 | Publisher / owner     | **Oxford University Press** / **ICA**                                           | Submitted via **Manuscript Central** (ScholarOne), not Editorial Manager |
 | Review model          | **Double-anonymous**                                                            | Anonymize the main document *and* supplemental materials         |
-| Fee                   | **No submission fee** stated; hybrid open-access APC after acceptance           | Do not budget a submission fee                                   |
-| Length                | Main document **≤ 35 pages** (incl. refs/tables/figures); **abstract ≤ 150**    | Pages, not words, are the budget; everything counts              |
+| Fee                   | No submission fee mentioned; hybrid open-access APC after acceptance           | Do not budget a submission fee                                   |
+| Length                | Main document **≤ 35 pages** (incl. refs/tables/figures); **abstract ≤ 150**, **≥ 5 keywords** | Pages, not words, are the budget; everything counts              |
 | Style                 | **APA 7th edition**; Word (.docx), 12-pt Times New Roman, double-spaced         | Not Chicago/LaTeX-generic; self-citations in the third person    |
 | Transparency          | **Data Availability Statement required**; Open Science Badges available         | Build the statement and materials as you go                      |
-| Distinctive format    | **JoC Forum** (3,000–6,000 words) alongside articles and special issues         | Choose the right format up front                                 |
+| Distinctive format    | **JoC Forum** — review essays on three or more books (3,000–6,000 words)        | Contact the Forum editors first; not a short-article slot        |
 
 Volatile specifics (editors and term, exact caps, fee/APC, policy wording) change — items not directly
 confirmed are marked **待核实** in [`resources/official-source-map.md`](resources/official-source-map.md).
@@ -52,8 +52,10 @@ confirmed are marked **待核实** in [`resources/official-source-map.md`](resou
 
 - **Original research articles** — the field's main research format; main document **≤ 35 pages**
   including abstract, text, references, tables, figures, and endnotes.
-- **JoC Forum** — shorter, argument-driven contributions of **3,000–6,000 words** (see 待核实 on remit).
+- **JoC Forum** — peer-reviewed **review essays that pull together three or more books** around a central
+  question, **3,000–6,000 words**; contact the Forum editors before submitting. Not a short-article slot.
 - **Special issues** — occasional themed collections via calls for papers.
+- **Responses to articles** — by invitation only; no unsolicited submissions.
 - **Open Science Badges** — earn badges for **open data**, **open materials**, and **preregistration**.
 
 ---
@@ -115,8 +117,7 @@ joc-rebuttal
 
 `joc-workflow` is the router — it tells you which skill to use next based on where you are. If your
 design is **prospective**, route to `joc-open-science-and-transparency` early to **preregister** and
-plan your Open Science Badge materials; if your contribution is short and argument-driven, consider the
-**JoC Forum** format.
+plan your Open Science Badge materials. The **JoC Forum** is only for multi-book review essays.
 
 ---
 

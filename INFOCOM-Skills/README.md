@@ -4,19 +4,17 @@ Twelve agent skills for papers targeting **IEEE INFOCOM — the IEEE Internation
 Computer Communications**, the IEEE Communications Society (ComSoc) networking flagship and one of
 the largest, broadest venues in computer networking. The pack covers the full arc of an INFOCOM
 campaign: deciding whether a project is INFOCOM-shaped or belongs at SIGCOMM, NSDI, MobiCom, or an
-IEEE/ACM networking journal; building the analytical-and-systems evidence an INFOCOM reviewer
+IEEE networking journal; building the analytical-and-systems evidence an INFOCOM reviewer
 expects; packaging the double-blind **EDAS** submission inside the strict **IEEEtran** two-column
 page budget; surviving the automated review assignment and the **early-reject** phase; and
 delivering the IEEE Xplore camera-ready.
 
-Official basis checked on **2026-07-09**: the INFOCOM 2026 (Tokyo) and INFOCOM 2027 (Honolulu)
-Call for Papers and Submission Guidelines pages, the Final Paper Submission Guidelines, the EDAS
-portal, the ComSoc conference listing, IEEE Xplore, and dblp. Direct fetches of
-`ieee-infocom.org`, `ieeexplore.ieee.org`, and the stats mirrors returned 403 in the verification
-environment, so official pages were read via search-engine renderings of the exact URLs and
-cross-checked against the ComSoc listing, the IEEE/Wikipedia INFOCOM history, dblp proceedings,
-and community statistics; the full trail, including everything still marked 待核实, is in
-[`resources/official-source-map.md`](resources/official-source-map.md).
+Official basis re-read on **2026-12-27** by direct fetch: the INFOCOM 2027 (Honolulu) Call for
+Papers, Submission Guidelines, committee and registration pages, and the INFOCOM 2026 (Tokyo) call,
+guidelines, Final Paper Submission Guidelines, and accepted-paper list. **The INFOCOM 2027 cycle is
+closed** (papers were due 31 Jul 2026, decisions 8 Dec 2026) and no INFOCOM 2028 call is published.
+Acceptance-rate figures come from community statistics mirrors last read 2026-07-09. The full trail
+is in [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## What makes INFOCOM different from its siblings
 
@@ -35,13 +33,18 @@ an IEEE journal:
 - **A hard, appendix-inclusive page budget.** **10 pages maximum**, of which **≤9 pages** hold all
   text, figures, tables, **and appendices** — only references may spill into the 10th page. There
   is no separate supplementary channel; anything a reviewer must read lives inside the nine pages.
+  The 2027 (and 2026) guidelines also **forbid referring to an extended/technical report, even an
+  anonymous one**; only anonymous code/data repositories may be linked.
+- **A conditional AI disclosure (new in 2027).** If AI tools affected the scientific conclusions, the
+  paper needs a section titled "Use of AI Disclosure", counted inside the nine pages.
 - **Double-blind, on EDAS, with automated assignment.** Submission runs through **EDAS**; the PDF
   must be anonymous (title page, body, metadata); and papers are matched to TPC members by an
   automated assignment system that compares your manuscript to reviewers' publications.
 - **An early-reject phase and (traditionally) no author rebuttal.** INFOCOM 2027 posts an
-  **early-reject notification (9 Oct 2026)** well before final decisions (8 Dec 2026). Distinct
-  from SIGCOMM/NSDI, INFOCOM has **traditionally not offered a standard author rebuttal** — the
-  submitted PDF must defend itself. Whether a cycle adds a response window is 待核实 each year.
+  **early-reject notification (9 Oct 2026)** well before final decisions (8 Dec 2026).
+  INFOCOM has **traditionally not offered a standard author rebuttal** — the submitted PDF must defend
+  itself. The 2027 pages state no response window; recheck each year. (The SIGCOMM 2027 call also rules
+  out an author response period, so this no longer sets the two apart.)
 - **A five-paper-per-author cap.** An individual may appear on **at most five** submissions to a
   given INFOCOM; excess papers past the first five are dropped.
 - **An analytical/optimization tradition alongside systems.** INFOCOM's scope is broad — wireless,
@@ -53,7 +56,7 @@ an IEEE journal:
 
 | Skill | What it does |
 | --- | --- |
-| [`infocom-topic-selection`](skills/infocom-topic-selection/SKILL.md) | Route between INFOCOM and its siblings (SIGCOMM, NSDI, MobiCom, ICNP, IEEE/ACM ToN, JSAC) using contribution shape, the modeling-vs-building axis, and the calendar. |
+| [`infocom-topic-selection`](skills/infocom-topic-selection/SKILL.md) | Route between INFOCOM and its siblings (SIGCOMM, NSDI, MobiCom, ICNP, IEEE ToN, JSAC) using contribution shape, the modeling-vs-building axis, and the calendar. |
 | [`infocom-workflow`](skills/infocom-workflow/SKILL.md) | Run the single-summer cycle backward from the late-July deadline through the abstract-then-paper step, the early-reject checkpoint, notification, IEEE Xplore camera-ready, and presentation. |
 | [`infocom-writing-style`](skills/infocom-writing-style/SKILL.md) | Build the networking-paper skeleton: problem and system model up front, theorems or protocol design that pay off, evaluation on real or simulated networks, all inside the nine-page budget. |
 | [`infocom-related-work`](skills/infocom-related-work/SKILL.md) | Cover the networking literature lanes, write delta-first positioning, and keep self-citations double-blind on EDAS. |
@@ -70,7 +73,7 @@ an IEEE journal:
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Ten sources with URLs and access dates; verified 2026/2027 facts; the access-method note; the explicit 待核实 list. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Numbered sources with URLs and access dates; verified 2026/2027 facts; the access-method note; what is still unverified; the machine-readable rules block. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces plus cross-check sources for when the gateway blocks a direct fetch, and author-side verification passes. |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Verified INFOCOM papers across contribution shapes — analytical, protocol, and measurement — with self-check questions and sibling-venue guards. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional edge-scheduling study's abstract and introduction rebuilt to the INFOCOM arc, before → after. |
@@ -136,11 +139,11 @@ INFOCOM-Skills/
 - INFOCOM 2026 is the **45th** edition: Tokyo, Japan, **18-21 May 2026**. Abstract due 24 Jul 2025;
   full paper 31 Jul 2025 (AoE); notification 8 Dec 2025; camera-ready 9 Jan 2026. EDAS `N33581`.
 - INFOCOM 2027 is the **46th** edition: Honolulu, HI, USA, **24-27 May 2027**; abstract 24 Jul
-  2026, full paper 31 Jul 2026 (AoE); **early-reject 9 Oct 2026**; acceptance 8 Dec 2026. This is
-  the live next research target as of 2026-07-09.
+  2026, full paper 31 Jul 2026 (AoE); **early-reject 9 Oct 2026**; acceptance 8 Dec 2026. EDAS
+  `N34810`. **Closed** as of 2026-12-27; no INFOCOM 2028 call is published.
 - Publication: **IEEE Xplore**. Format: **IEEEtran** two-column, **10 pages max / ≤9 pages of
   text incl. appendices**. Review: **double-blind** on **EDAS** with automated assignment; ≤5
-  papers per author; traditionally **no rebuttal** (待核实 per cycle).
+  papers per author; traditionally **no rebuttal** (none stated for 2027).
 
 ## Fact discipline
 
@@ -151,9 +154,8 @@ distinguishable:
    map (e.g., the IEEEtran 10/9-page budget, the EDAS double-blind rule, the early-reject date).
 2. **Reported facts** — read only via secondary renderings and labeled as such (e.g., historical
    acceptance rates from statistics mirrors).
-3. **Unverifiable-at-check-time items** — explicitly marked 待核实 (e.g., whether the current cycle
-   offers any rebuttal, any artifact-evaluation track, the full TPC Co-Chair roster, AI-disclosure
-   policy).
+3. **Unverifiable-at-check-time items** — explicitly marked 待核实 or "not published" (e.g., the
+   INFOCOM 2027 camera-ready date, any INFOCOM 2028 date).
 
 If any statement presents class 2 or 3 material in class 1 voice, treat it as a bug and fix it
 against the live official pages.

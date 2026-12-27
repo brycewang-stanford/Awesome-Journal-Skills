@@ -1,6 +1,6 @@
 ---
 name: geb-submission
-description: Use when running the final pre-submission preflight for Games and Economic Behavior (GEB) via Elsevier Editorial Manager — Word/LaTeX (elsarticle) source, 250-word abstract, the mandatory conference-version disclosure in the cover letter, and the generative-AI declaration. Final checks; it does not draft content.
+description: Use when running the final pre-submission preflight for Games and Economic Behavior (GEB) via Elsevier Editorial Manager — Word/LaTeX (elsarticle) source, 250-word abstract, the conference-version explanation in the cover letter, Option C research data, the generative-AI declaration, and a check of who edits the journal after the seven Editors left in November 2026. Final checks; it does not draft content.
 ---
 
 # Submission Preflight (geb-submission)
@@ -14,33 +14,36 @@ description: Use when running the final pre-submission preflight for Games and E
 
 ## Process facts (verify volatile items on the official Guide for Authors; some are 待核实)
 
-- GEB is published by **Elsevier** and is an **official journal of the Game Theory Society**; founded 1989 by Ehud Kalai; Editor-in-Chief **Hervé Moulin** (University of Glasgow) since 2021 — re-confirmed current 2026-06-22 via ScienceDirect, the Game Theory Society page, and the Elsevier editorial-board listing (re-verify the full masthead before submission, as the seven-Editor roster is volatile).
-- Submission is via **Elsevier Editorial Manager** (linked from ScienceDirect). **Editable source files (Word or LaTeX) are required for final typesetting**; LaTeX uses the **elsarticle** template; the published citation style is **elsarticle-num**. At initial submission, format is flexible (any consistent style; LaTeX or Word both accepted) — strict formatting is deferred until acceptance.
-- **No upfront submission fee** is identified (待核实 — inferred from standard Elsevier practice, not an official quote). Optional **gold open access** carries an **Article Publishing Charge last verified at USD 2,860 excluding tax** (ScienceDirect GEB listing, 2026-06-22; a 2026-06-23 independent re-audit could not re-confirm the exact figure from a second authoritative source because Elsevier now serves APCs through its personalized submission flow rather than a static public number), only for accepted papers whose authors choose OA — confirm the live amount in the submission system before relying on it, as APCs change.
-- **Abstract must not exceed 250 words.** No fixed manuscript length/word/page limit is specified (treat as "not specified," not "confirmed absent").
-- The **cover letter must explain how the submission differs from any conference version** — GEB receives substantial CS/EC-conference-adjacent work, so prior conference publication is common and must be disclosed and distinguished.
-- Any use of generative AI/AI-assisted tools must be declared in a section titled **"Declaration of generative AI and AI-assisted technologies..."** (待核实 — Elsevier uses both "...in the writing process" and "...in the manuscript preparation process"; copy the exact heading from the live Guide for Authors), placed **before the reference list** (basic grammar/spell tools exempt).
-- Review is the **Editor-in-Charge model**: the chief editor assigns your paper to one of **seven Editors** (publicly known, final authority) over **anonymous** Advisory Editors and referees; **~one-third desk-rejected**, **~15% published** (see geb-review-process).
+- GEB is published by **Elsevier** (founded 1989 by Ehud Kalai). **Editorial change (November 2026):** the Game Theory Society ended its association with GEB effective November 15, 2026, and all seven Editors, including chief editor Hervé Moulin, resigned after Elsevier declined to renew his contract. No successor editors were named in the sources read on 2026-12-27. **Check the live masthead before you submit**, and do not address the letter to the former Editors (see geb-review-process).
+- Submission is via **Elsevier Editorial Manager** (https://www.editorialmanager.com/ygame/). **Editable source files (Word or LaTeX) are required for final typesetting**; the **elsarticle** class is recommended for LaTeX. References may use any consistent style at submission; the journal's own **author-year** style is applied at proof stage, so use **elsarticle-harv**, not a numbered style.
+- **No submission fee** is stated in the Guide text read on 2026-12-27; Editorial Manager would show one if it applied. Optional **gold open access** carries an **APC of USD 3,040 excluding tax** (open-access page, 2026-12-27; it was USD 2,860 in August 2025), only for accepted papers whose authors choose OA.
+- **Abstract must not exceed 250 words** (the March 2024 Guide said 150, so older checklists are outdated). Supply **1–7 English keywords** and **up to 6 JEL codes**; Highlights are encouraged (3–5 bullets, at most 85 characters each). No manuscript length limit appears in the Guide text read (treat as "not specified," not "confirmed absent").
+- If results have appeared in **published conference proceedings**, the **cover letter must explain how the submission differs from the conference version**, and the conference is acknowledged on acceptance. For computer-science conferences with a "forward to journal" agreement with GEB, authors must choose the **one-page extended abstract** option for the proceedings, so decide this *before* the conference camera-ready.
+- Any use of generative AI in preparing the manuscript must be declared in a new section placed **before the reference list** at first submission (basic grammar/spell/reference tools exempt). Elsevier's current heading is "Declaration of generative AI and AI-assisted technologies in the manuscript preparation process"; copy the exact wording from the live Guide.
+- **Research data: Elsevier Option C.** Deposit research data in a repository and cite and link it, or state why it cannot be shared. For experiments, the March 2024 Guide also asks for an appendix with the verbatim subject instructions, in English translation if needed.
+- **Competing interests:** complete Elsevier's declarations tool even if there is nothing to declare, and upload the Word file it produces.
+- Review is **single anonymized** under the **Editor-in-Charge model**: a chief editor assigns the paper to an Editor with final authority over **anonymous** Advisory Editors and referees. The ~one-third desk-rejection and ~15% publication figures describe the team that left in November 2026 (see geb-review-process).
 
 ## Preflight checklist
 
 ### Format & files
 - [ ] Manuscript in **LaTeX (elsarticle)** or **Word**, internally consistent
 - [ ] **Abstract ≤ 250 words**, stating the contribution and main result
-- [ ] References in a **single consistent style** (elsarticle-num is the published target)
+- [ ] References in a **single consistent style** (author-year, e.g. elsarticle-harv, matches the published form)
+- [ ] **1–7 keywords** and **up to 6 JEL codes** supplied
 - [ ] Theorems/lemmas numbered; proofs complete; appendix for long derivations
 - [ ] Figures/tables (game trees, payoff matrices) self-contained and print-legible
 - [ ] **Generative-AI declaration** present before the reference list, if AI tools were used
 
 ### Cover letter (GEB-specific)
 - [ ] States the contribution to **game theory** in one or two sentences
-- [ ] **Explicitly explains how the paper differs from any conference version** (or states there is none)
-- [ ] Notes the most relevant sub-field to aid routing to an Editor in Charge
+- [ ] If a conference version exists, **explains how the paper differs from it**
+- [ ] Notes the most relevant sub-field to aid routing; addressed to "the Editors", not to a former Editor by name
 - [ ] Confirms the paper is not under review elsewhere
 
 ### Declarations & data
-- [ ] Conflict-of-interest / funding disclosures prepared
-- [ ] Data/code sharing plan ready — **encouraged, not required** at GEB (see geb-replication-and-data-policy)
+- [ ] Declarations-tool Word file (competing interests) uploaded; funding disclosed
+- [ ] Research data **deposited, cited and linked**, or a statement of why not (Option C; see geb-replication-and-data-policy)
 - [ ] Suggested/excluded referees prepared if requested (expert, fair, conflict-free)
 
 ### Final content sanity
@@ -72,26 +75,28 @@ it lists as *not checked* still needs the manual items below.
 
 ## Anti-patterns
 
-- Omitting the conference-version explanation in the cover letter (a GEB-specific must)
+- Omitting the conference-version explanation when a proceedings version exists (a GEB-specific must)
 - An abstract over 250 words
 - Mixed/inconsistent reference styles at submission
 - Forgetting the generative-AI declaration when AI tools were used
-- Budgeting for a mandatory data archive that GEB does not require, or for a submission fee not confirmed to exist
+- Treating data sharing as purely optional: Option C asks for deposit or an explanation
+- Submitting without checking who now edits the journal
 
 ## Output format
 
 ```
-【Format】elsarticle/Word, consistent; abstract ≤250 words? [Y/N each]
-【Cover letter】contribution + conference-version statement? [Y/N each]
+【Editors】current masthead checked since November 2026? [Y/N]
+【Format】elsarticle/Word, consistent; abstract ≤250 words; keywords + JEL? [Y/N each]
+【Cover letter】contribution + conference-version difference (if any)? [Y/N each]
 【AI declaration】present before references (if used)? [Y/N / NA]
-【Data plan】prepared (encouraged, not required)? [Y/N]
+【Data】deposited and linked, or reason stated (Option C)? [Y/N]
 【Declarations】COI / funding / not-under-review? [Y/N each]
-【Next step】submit on Editorial Manager → await Editor-in-Charge desk decision → geb-rebuttal on R&R
+【Next step】submit on Editorial Manager → await desk decision → geb-rebuttal on R&R
 ```
 
 ## Supplementary resources
 
-- [`templates/cover_letter_template.md`](templates/cover_letter_template.md) — GEB cover letter with the mandatory conference-version paragraph
+- [`templates/cover_letter_template.md`](templates/cover_letter_template.md) — GEB cover letter with the conference-version paragraph
 - [`templates/checklist.md`](templates/checklist.md) — pre-submission self-check
 - [`../../resources/external_tools.md`](../../resources/external_tools.md) — solvers, experiment platforms, and typesetting tools
 - [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — official GEB URLs behind every fact (with 待核实 flags)

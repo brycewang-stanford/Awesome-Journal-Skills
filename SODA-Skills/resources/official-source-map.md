@@ -1,6 +1,14 @@
 # Official Source Map - SODA
 
-Access date: 2026-07-08 (dead links re-checked 2026-11-23)
+Access date: 2026-07-08 (dead links re-checked 2026-11-23). SODA 2027 home, submissions,
+registration and HotCRP pages **re-verified 2026-12-27**; how each was read is in the
+access-method note.
+
+**Edition status, checked 2026-12-27.** SODA 2027 (38th, Philadelphia, January 24-27, 2027)
+is the **latest published call**. Its July 9, 2026 deadline has passed, decisions were due in
+October 2026, and the accepted-papers list is online. A search found no SODA 2028 page. The
+rules below and in the machine-readable block are the SODA 2027 rules; do not project the
+July 9 date onto SODA 2028.
 
 This map records the sources behind every SODA-specific fact in this pack. SODA
 (the ACM-SIAM Symposium on Discrete Algorithms) re-decides policy each cycle
@@ -14,13 +22,24 @@ exact URLs and cross-checked across SIAM conference pages, SIAM epubs proceeding
 records, dblp renderings, and institutional award announcements. Items that could
 not be pinned this way are explicitly marked 待核实 below and throughout the pack.
 
+**2026-12-27:** `siam.org` still answers scripted requests with HTTP 403 and was not pressed
+further. Instead: the SODA27 home page, registration page and accepted-papers page were
+read in full from Wayback Machine snapshots (October 22, December 8 and December 6, 2026);
+the submissions page has no readable snapshot (the only capture is a 403), so it was read
+through **search-engine renderings of the exact official URL**, in excerpts rather than as
+a whole page. Something the excerpts do not show is therefore "not seen", not "not
+required". `soda27.hotcrp.com` was read directly.
+
 ## Primary sources
 
 | # | Source URL | What it verifies | Access date |
 |---|---|---|---|
-| 1 | https://www.siam.org/conferences-events/siam-conferences/soda27/ | SODA 2027 identity, Philadelphia location, January 24-27, 2027 dates, joint SIAM/ACM sponsorship, co-location with ALENEX and SOSA. | 2026-07-08 |
-| 2 | https://www.siam.org/conferences-events/siam-conferences/soda27/submissions/ | July 9, 2026 submission deadline; no page limit with full-version encouragement; title page with 1-2 paragraph abstract; 11-point single-column letter-size format with 1-inch margins; summary-rejection warning; lightweight double-blind rules (no names/affiliations/emails; free dissemination incl. arXiv; important references not omitted or anonymized); reviews to authors by September 1, 2026 and responses due September 4, 2026; acceptance notices and final instructions in October 2026. | 2026-07-08 |
-| 3 | https://soda27.hotcrp.com/ | HotCRP as the SODA 2027 submission platform. | 2026-07-08 |
+| 1 | https://www.siam.org/conferences-events/siam-conferences/soda27/ | SODA 2027 identity, Philadelphia location, January 24-27, 2027 dates, joint SIAM/ACM sponsorship, co-location with ALENEX and SOSA. Re-read 2026-12-27: Program Committee Co-Chairs **Pankaj K. Agarwal and Kamesh Munagala (Duke University)**; venue Sheraton Philadelphia Downtown. | 2026-07-08; re-read 2026-12-27 (Wayback snapshot of 2026-10-22) |
+| 2 | https://www.siam.org/conferences-events/siam-conferences/soda27/submissions/ | July 9, 2026 submission deadline; no page limit with full-version encouragement; title page with 1-2 paragraph abstract; 11-point single-column letter-size format with 1-inch margins; summary-rejection warning; lightweight double-blind rules (no names/affiliations/emails; free dissemination incl. arXiv; important references not omitted or anonymized); reviews to authors by September 1, 2026 and responses due September 4, 2026; acceptance notices and final instructions in October 2026. Re-read 2026-12-27, which additionally pinned: material beyond the abstract, references and first ten pages after the title page is read at the committee's discretion; own work cited in the third person; **"Use of Generative AI (including LLMs)"** section (human authors only; grammar/style editing exempt; any other AI use disclosed in the Acknowledgements with tool, use and affected content; undisclosed use may mean rejection; reviewers may not upload papers to generative AI tools); results already published, or scheduled for publication before SODA, in a proceedings or journal are not accepted; no simultaneous submission to another conference with published proceedings; copyright transfer agreement with an affirmation about similar papers; PC members other than the co-chairs may submit; presenters register and attend, no remote or pre-recorded talks. A second independent read the same day also showed: papers are submitted electronically **in PDF format "without security restrictions on copying or printing"**; authors are encouraged to put the references at the very end and to refrain from "et al." in citations, listing all authors' surnames. | 2026-07-08; re-read 2026-12-27 (search rendering) |
+| 2a | https://www.siam.org/conferences-events/siam-conferences/soda27/registration/ | Fees cover SODA, ALENEX and SOSA. Early (to December 21, 2026) / standard: ACM/SIAM member $750/$850, non-member $970/$1070, student member $360/$390, student non-member $385/$415, one-day $485/$585. All speakers are required to register. | 2026-12-27 (Wayback snapshot of 2026-12-08) |
+| 2b | https://www.siam.org/conferences-events/siam-conferences/soda27/program/accepted-papers/ | SODA 2027 accepted-papers list is published. | 2026-12-27 (Wayback snapshot of 2026-12-06) |
+| 2c | https://acm-stoc.org/stoc2027/stoc2027-policy-explanations.pdf | Reported by the STOC 2027 committee, not SIAM: "SODA'27 got 50% more submissions than SODA'26". | 2026-12-27 (direct fetch) |
+| 3 | https://soda27.hotcrp.com/ | HotCRP as the SODA 2027 submission platform; calls the edition the 38th; deadline shown as July 10, 2026, 7:59 AM EDT (= July 9 AoE), now past. | 2026-07-08; re-read 2026-12-27 (direct fetch) |
 | 4 | https://www.siam.org/conferences-events/siam-conferences/soda26/ and .../past-event-archive/soda26/ | SODA 2026: 37th edition, January 11-14, 2026, Vancouver, Canada (Hyatt Regency Vancouver per SIAM general-information page). | 2026-07-08 |
 | 5 | https://epubs.siam.org/doi/book/10.1137/1.9781611978322 | SODA 2025 proceedings in the SIAM Publications Library (DOI prefix anchor). | 2026-07-08 |
 | 6 | https://epubs.siam.org/doi/10.1137/1.9781611978971 | SODA 2026 proceedings volume record (DOI prefix anchor). | 2026-07-08 |
@@ -62,21 +81,38 @@ not be pinned this way are explicitly marked 待核实 below and throughout the 
   analytic-combinatorics satellite, last appears in dblp for 2019.
 - Recent edition anchors: SODA 2024 = Alexandria, VA, January 7-10, 2024;
   SODA 2025 = 36th, New Orleans, January 12-15, 2025; SODA 2026 = 37th,
-  Vancouver, January 11-14, 2026; hence SODA 2027 = 38th (derived count).
+  Vancouver, January 11-14, 2026; hence SODA 2027 = 38th (stated on its HotCRP site, source 3).
+- Added 2026-12-27: PC co-chairs Pankaj K. Agarwal and Kamesh Munagala (source 1);
+  AI use beyond language editing is disclosed in the Acknowledgements, even in the
+  anonymized submission (source 2); first ten pages rule (source 2); all speakers
+  register, no remote or pre-recorded talks (sources 2, 2a); PDF without copying or
+  printing restrictions, references preferably at the very end, all surnames instead of
+  "et al." in citations (source 2).
 
-## 待核实 (could not be verified live on 2026-07-08)
+## Corrected on 2026-12-27
 
-- SODA 2027 program committee chair(s) — not indexed at check time.
-- Camera-ready mechanics: SIAM macro package name, final-version page allowance,
-  copyright/open-access terms for the 2027 volume (arrive with acceptance).
+- Dual submission: the pack said simultaneous review at "another conference with published
+  proceedings **or a journal**" is barred. The SODA27 page bars simultaneous submission to
+  another *conference* with published proceedings; for journals it asks for an affirmation
+  at the copyright transfer stage (source 2).
+- "2027 PC chairs not indexed" -> Pankaj K. Agarwal and Kamesh Munagala (source 1).
+- "Remove the acknowledgements section" -> remove names, grants and thanks, but keep an
+  AI-use disclosure there when one is due (source 2).
+
+## 待核实 (list re-checked 2026-12-27)
+
+- Camera-ready mechanics: SIAM macro package name, final-version page allowance and
+  open-access terms for the 2027 volume (arrive with acceptance).
 - Access model of SODA volumes on epubs.siam.org (free vs. subscription).
-- Registration and in-person presentation obligations for accepted papers.
-- Whether 2027 has any abstract-registration step besides the July 9 deadline.
 - Rebuttal mechanics details (length cap, HotCRP form fields).
+- The explicit arXiv/talks example in the double-blind section: seen 2026-07-08, not visible in
+  the 2026-12-27 excerpts, which show the general permission to share drafts as usual.
+- How authors declare conflicts of interest for SODA 2027 (not seen in the excerpts).
 - Exact edition at which SODA adopted double-blind reviewing.
-- SODA 2026 best-paper recipients; SODA 2027 dual-submission wording edge cases.
-- STOC 2027 / FOCS 2027 / ITCS 2027 exact dates (referenced only as seasonal
-  patterns in `soda-workflow`).
+- SODA 2026 best-paper recipients.
+- The whole SODA 2028 cycle, and FOCS 2027's deadline (https://focs.computer.org/2027/ was
+  HTTP 404).
+- ALENEX 2027 and SOSA 2027 deadlines were not re-read; they keep their 2026-07-08 date.
 
 ## Conflict rule
 
@@ -84,3 +120,29 @@ If sources disagree, the live SIAM SODA page for the target cycle outranks
 mirrors and aggregators; the acceptance email outranks the website for
 camera-ready mechanics; dblp and SIAM epubs outrank memory for attribution.
 Record any conflict here with both URLs and the date.
+
+## Machine-readable submission rules
+
+Compiled from the prose above for tools/preflight.py; the prose is authoritative and
+python3 tools/venue_rules.py --check fails if the two disagree.
+
+```json
+{
+  "schema": "ajs-preflight-rules/1",
+  "venue": "SODA 2027",
+  "verified": "2026-12-27",
+  "rules": {
+    "main_text_pages_max": {"value": null, "note": "SODA 2027 rules (latest published call; no SODA 2028 page found as of 2026-12-27): no page limit, full version encouraged; only the abstract, references and first ten pages after the title page are sure to be read"},
+    "abstract_words_max": {"value": null, "note": "no word limit seen for SODA 2027; the page asks for a 1-2 paragraph abstract on the title page"},
+    "review_mode": {"value": "double-blind", "source": "https://www.siam.org/conferences-events/siam-conferences/soda27/submissions/", "note": "SODA 2027, 'fairly lightweight' double-blind: no names, affiliations or emails; own work cited in the third person; important references never omitted or anonymized. An AI-use disclosure still belongs in the Acknowledgements, so an acknowledgements hit may be legitimate"},
+    "template": {"value": "no class file: 11-point or larger, single-column, single-spaced, 1-inch margins, letter paper", "source": "https://www.siam.org/conferences-events/siam-conferences/soda27/submissions/", "note": "deviation risks summary rejection"},
+    "portal": {"value": "HotCRP (soda27.hotcrp.com for SODA 2027, closed July 9, 2026 AoE)", "source": "https://soda27.hotcrp.com/"},
+    "conditional_statements": {"value": ["ai_use_disclosure"], "source": "https://www.siam.org/conferences-events/siam-conferences/soda27/submissions/", "note": "SODA 2027: any AI use beyond limited language editing must be disclosed in the Acknowledgements (tool, how used, content generated or changed); keep the section anonymous"},
+    "llm_policy": {"value": "human authors only; grammar and style editing exempt; other AI use disclosed in the Acknowledgements; undisclosed use may lead to rejection; reviewers may not upload papers to generative AI tools", "source": "https://www.siam.org/conferences-events/siam-conferences/soda27/submissions/"},
+    "preprint_policy": {"value": "authors may share ideas and draft versions as they normally would (arXiv, talks) under the lightweight double-blind rules; no simultaneous submission to another conference with published proceedings", "source": "https://www.siam.org/conferences-events/siam-conferences/soda27/submissions/", "note": "the general permission was re-read 2026-12-27; the explicit arXiv and talks example was last seen in the 2026-07-08 rendering"},
+    "reference_style": {"value": "no fixed style seen; references encouraged at the very end, all authors' surnames instead of 'et al.' in citations", "source": "https://www.siam.org/conferences-events/siam-conferences/soda27/submissions/", "note": "encouragement, not a rejection criterion; read in search excerpts, not as a whole page"},
+    "file_format": {"value": "PDF without security restrictions on copying or printing", "source": "https://www.siam.org/conferences-events/siam-conferences/soda27/submissions/"},
+    "apc": {"value": null, "note": "could not be checked: no charge or open-access term was visible in the excerpts read; the page describes a copyright transfer agreement"}
+  }
+}
+```

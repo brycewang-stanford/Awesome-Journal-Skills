@@ -37,24 +37,23 @@ GCB's constraints differ from a regional ecology journal or a conservation journ
 | Scope                 | **Global environmental change × biological systems** (molecular → biome)       | Need a global-change driver and a biological response/feedback    |
 | Premium on            | **Mechanism + broad relevance**, not local description                         | A single-site result with no mechanism is off-fit                 |
 | Distinct from         | **Conservation practice** (action/management)                                  | GCB wants mechanism/ecosystems, not conservation prescriptions    |
-| Publisher             | **Wiley**                                                                       | Submitted via **ScholarOne / Manuscript Central**, not Editorial Manager |
-| Review model          | Editor-mediated expert review; live-check current anonymity/transparent-review options | Pre-empt expert concerns and data-access requests      |
-| Length                | Research articles currently route to an **up to 8,000-word** main-body cap     | Confirm the current cap by article type before upload             |
+| Publisher             | **Wiley**                                                                       | Submitted via Wiley **Research Exchange**, not Editorial Manager   |
+| Review model          | **Single anonymized**; at least two independent reviewers                      | Pre-empt expert concerns and data-access requests                 |
+| Length                | Research Articles **up to 8,000 words** of main body                           | Abstract and references not counted; justify any excess           |
 | Abstract              | **300-word limit**; **6–10 keywords or phrases**                               | State aim, approach, quantified result, conclusion                |
-| Graphical abstract    | **Required** — depicts the driver-to-response mechanism                        | Not a site map or phylogeny                                       |
-| Data & code           | **Archived in a public repo with a DOI** as a condition of publication         | **"Available on request" is not accepted** — deposit before publication |
+| Graphical abstract    | **Required with revised/accepted manuscripts** — driver-to-response mechanism  | Not a site map or phylogeny                                       |
+| Data & code           | **Archived in a public repo with a DOI** as a condition of publication         | **"Available on request" is not enough** — deposit before publication |
 
 Volatile specifics (exact caps, accepted article types, fee/APC, policy wording, review model) change.
 [`resources/official-source-map.md`](resources/official-source-map.md) now routes each operational fact
-to Wiley, ScholarOne, or a DOI-capable repository source; live-check the official Wiley pages in a
+to Wiley or a DOI-capable repository source; live-check the official Wiley pages in a
 browser immediately before upload.
 
 ### Article types
 
-- **Primary Research Articles** — completed original studies with a global-change mechanism.
+- **Research Articles** — completed original studies with a global-change mechanism.
 - **Technical Advances** — new tools, methods, or modelling approaches for global-change biology.
-- **Reviews / Research Reviews** — integrative syntheses; **GCB Reviews are by invitation**, while the
-  **Research Reviews** section is open for unsolicited submission.
+- **Reviews / Mini Reviews** — syntheses of up to 8,000 / 3,000 words; **GCB Reviews are commissioned**.
 - **Opinions / Perspectives** — argued, forward-looking pieces; live-check the current word caps and
   eligibility before choosing this route.
 
@@ -117,8 +116,8 @@ gcb-revision-and-rebuttal
 
 `gcb-workflow` is the router — it tells you which skill to use next based on where you are and which
 **article type** fits. If your contribution is a **method/tool**, route to `gcb-study-design` as a
-**Technical Advance**; if it is a **synthesis**, route to `gcb-literature-positioning` for a **Research
-Review** (GCB Reviews are commissioned).
+**Technical Advance**; if it is a **synthesis**, route to `gcb-literature-positioning` for a
+**Review** (GCB Reviews are commissioned).
 
 ---
 
@@ -134,9 +133,9 @@ Review** (GCB Reviews are commissioned).
 | `gcb-figures-and-tables`         | Mechanism-first exhibits + the required graphical abstract                     |
 | `gcb-reporting-and-data-policy`  | DOI data/code archiving; data availability statement; sensitive-data path      |
 | `gcb-writing-style`              | Mechanism + significance up front; quantified, accessible, within caps         |
-| `gcb-cover-letter`               | Editor-facing scope-fit + advance in a focused letter                          |
-| `gcb-review-process`             | Desk screening, expert 2–3-reviewer review, decision categories                |
-| `gcb-submission`                 | ScholarOne preflight (article type, abstract, graphical abstract, data)        |
+| `gcb-cover-letter`               | Scope fit + advance for the portal's set questions and the optional letter     |
+| `gcb-review-process`             | Desk screening, single-anonymized expert review, decision categories           |
+| `gcb-submission`                 | Research Exchange preflight (article type, abstract, questions, data)          |
 | `gcb-revision-and-rebuttal`      | Point-by-point response defending mechanism, scale, and uncertainty            |
 
 ### Resources
@@ -160,7 +159,7 @@ Review** (GCB Reviews are commissioned).
 - [awesome-journal-skills](https://github.com/brycewang-stanford/awesome-journal-skills) — Index of journal-specific skill packs
 - [Global Change Biology (Wiley Online Library)](https://onlinelibrary.wiley.com/journal/13652486) — publisher home
 - [GCB author guidelines](https://onlinelibrary.wiley.com/page/journal/13652486/homepage/forauthors.html) — submission guidelines and policies
-- [ScholarOne / Manuscript Central](https://mc.manuscriptcentral.com/gcb) — submission portal
+- [Wiley Research Exchange](https://authors.wiley.com/journal/GCB) — submission portal
 
 ---
 

@@ -9,8 +9,8 @@ description: Use when preparing the data, annotation, and reproducibility materi
 serious work: a reader should be able to see the pattern and, where quantitative, re-run the model. But
 the requirements differ by subfield and evolve, and linguistic data carry **ethical obligations** to
 consultants and communities that generic "open data" rhetoric ignores. This skill helps you document,
-share, and protect your materials appropriately — without over-stating a deposit mandate the journal
-may not impose.
+share, and protect your materials appropriately — without confusing the statement *Language* requires with
+a deposit mandate it does not impose.
 
 ## When to trigger
 
@@ -47,9 +47,12 @@ may not impose.
 
 ## Calibration (do not over- or under-state, hedged)
 
-*Language* rewards transparency as craft, but the pack does **not** assert a specific editor-verified
-replication mandate — verify the current data-availability policy on the CUP/LSA author pages before
-claiming any gate. The honest posture: share what you ethically can, document what you cannot, and never
+*Language* separates two things. A **data availability statement is mandatory**: every submitted manuscript
+must contain one in the back matter, before the References, saying where the materials are or why they
+cannot be shared. **Depositing** data, code, or models is encouraged, not required, though quantitative and
+experimental papers should allow replication. An **ethics statement** (50–80 words) is also mandatory, or
+the sentence "Ethical approval was not required." Original fieldwork should report where, when, and how data
+were collected and the speakers' characteristics (checked 2026-12-27). The honest posture: share what you ethically can, document what you cannot, and never
 present restricted community data as if it were freely open. Illustrative: a variationist study shares
 the coded token file, the R script, and a codebook on OSF, but keeps the raw interview audio restricted
 under the community agreement and says so in the data statement — transparent and ethical at once.
@@ -110,7 +113,7 @@ evidence and who also respect the ethics of working with speakers and communitie
 【Shared】analysis data + script posted (repo/OSF)? [Y/N/NA]
 【Glossed examples】numbered, Leipzig, sourced? [Y/N]
 【Ethics】consent / community agreement / anonymization handled? [Y/N]
-【Data statement】accurate, no over-stated mandate? [Y/N]
+【Statements】data availability (before References) + ethics (50–80 words) present and accurate? [Y/N]
 【Next】lang-tables-figures
 ```
 

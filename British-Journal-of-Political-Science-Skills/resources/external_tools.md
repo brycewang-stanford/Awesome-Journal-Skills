@@ -91,22 +91,22 @@ licenses and current access terms before use, and verify any BJPS-specific polic
 - Typesetting: LaTeX (TeX Live / MacTeX, Overleaf) or **MS Word**; double-spaced, ≥ 12-point; prepare a
   **double-blind** manuscript (no identifying metadata, no funding notes, no self-references) plus a
   separate title page
-- Include an ORCID iD for the corresponding author (待核实 requirement)
+- Include an ORCID iD for the corresponding author (required at submission)
 
 ## 6. Process & portal
 | Item | Note |
 |------|------|
-| Submission portal | Editorial Manager (`editorialmanager.com/bjpols`) — confirm current URL (待核实) |
+| Submission portal | Editorial Manager (`editorialmanager.com/bjpols`) |
 | Owner / publisher | **Cambridge University Press**; associated with the British Academy |
 | Review model | **Double-blind**, usually ≥ 2 referees — anonymize the manuscript |
-| Formats | Research Articles (~10,000) · Letters (~4,000) · Comments |
-| Abstract | **≤ 150 words** (all article types) |
-| Submission fee | None stated; **Comments carry no APC**; verify any OA APC for Articles/Letters |
+| Formats | Research Articles (4,000–10,000) · Letters (≤ 4,000) · Comments; appendix and bibliography not counted |
+| Abstract | **≤ 150 words** (all article types) + 5–7 keywords |
+| Submission fee / APC | No submission fee listed; wholly Gold OA, so Articles/Letters carry an APC (£2,610 / US $3,655 plus tax) unless covered by an agreement or waiver; **Comments carry no APC** |
 | Data policy | DA-RT signatory; replication data + code to the **BJPolS Dataverse** at acceptance |
 
 ## 7. Cautions
 1. **Verify volatile specifics** (editors, exact caps, fee/APC, portal URL, data-policy wording) on the
-   official Cambridge/BJPS pages — they change; unverified items are marked 待核实.
+   official Cambridge/BJPS pages — they change (last checked 2026-12-27).
 2. **Anonymize properly** — BJPS is double-blind; strip author metadata, funding notes, website links,
    and obvious self-references.
 3. **Match method to subfield** — BJPS judges quantitative, qualitative, formal, and interpretive work

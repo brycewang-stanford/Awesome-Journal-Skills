@@ -95,10 +95,9 @@ self-check before claiming your paper is "Governance-shaped."
 
 ### Bureaucratic politics / agenda translation (qualitative, archival + interviews)
 
-- **Gilad, Alon-Barkat & Weiss, "Bureaucratic politics and the translation of movement agendas," Governance 2019, 32(待核实):369–385.**
-  Verified: Wiley Online Library DOI `10.1111/gove.12383` (journal = *Governance*; year, volume, and page
-  range confirmed). **Issue number not confirmed verbatim — 待核实**; confirm the issue on Wiley Online
-  Library before citing.
+- **Gilad, Alon-Barkat & Weiss, "Bureaucratic politics and the translation of movement agendas," Governance 2019, 32(2):369–385.**
+  Verified: Wiley Online Library DOI `10.1111/gove.12383` (journal = *Governance*); volume, issue and page
+  range confirmed in the Crossref record on 2026-12-27.
   - **Why it is an exemplar:** opens the "black box" of how bureaucracies translate social-movement
     demands into policy *between* agenda-setting and legislation, using archival work and elite
     interviews across many ministries — a qualitative design whose mechanism (bureaucratic translation)
@@ -117,7 +116,7 @@ self-check before claiming your paper is "Governance-shaped."
 | Administrative reform / NPM | Comparative, cross-national | Lapuente & Van de Walle, "Effects of NPM on the quality of public services" | 2020, 33(3):461–475 |
 | Policy process / policy experimentation | Configurational (QCA) | He, Fan & Su, "Unpack the black box of pilot sampling" | 2024, 37(3):803–824 |
 | Comparative institutions / delegation | Cross-country, panel | Bodea & Garriga, "Central bank independence in Latin America" | 2023, 36(1):59–80 |
-| Bureaucratic politics / agenda translation | Qualitative (archival + interviews) | Gilad, Alon-Barkat & Weiss, "Translation of movement agendas" | 2019, 32(待核实):369–385 |
+| Bureaucratic politics / agenda translation | Qualitative (archival + interviews) | Gilad, Alon-Barkat & Weiss, "Translation of movement agendas" | 2019, 32(2):369–385 |
 
 ---
 

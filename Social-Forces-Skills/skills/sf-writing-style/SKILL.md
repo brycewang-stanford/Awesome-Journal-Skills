@@ -14,7 +14,7 @@ is about reaching a general audience and respecting that format, not generating 
 
 - Drafting the introduction, framing the contribution, or final polish
 - Over the word cap and needing to cut (remember: references count)
-- Writing the abstract (English, no references; ~150-200 words is a safe target — exact cap 待核实)
+- Writing the abstract (no references; the guidelines set **no word limit**, so ~150-200 words is only a convention)
 - Aligning citations/headings/format to Chicago 17th author-date before submission
 
 ## Reach a general social-science audience
@@ -35,7 +35,9 @@ is about reaching a general audience and respecting that format, not generating 
   requirement specifically.
 - **Anonymize**: SF is **double-anonymized** — keep names, affiliations, acknowledgements, and funding
   details **out of the manuscript** and on a **separate title page** (see `sf-submission`).
-- **Abstract**: English, **no references**.
+- **Abstract**: **no references**; it goes on the **title page** file, not in the anonymized manuscript.
+- **AI use**: disclose any use (text, images, code, data processing, translation) in the cover letter and
+  in the Methods or Acknowledgements section.
 
 ## Fit the cap (it INCLUDES references)
 
@@ -70,7 +72,7 @@ and clarity gate:
 
 Calibration (hedged): the cap is roughly 10,000 words including text, endnotes, and references, with
 Chicago 17th-edition author-date required at final submission and an English abstract without references
-(150-200 words is usually safe). Confirm exact word and abstract limits against current guidelines.
+(no abstract length is stated). Confirm the limits against the current guidelines.
 
 ## Worked vignette (illustrative)
 

@@ -8,7 +8,9 @@ description: Use when positioning an ICASSP submission across the signal-process
 Use this to audit novelty and positioning. ICASSP is single-blind, so you **cite normally** — no
 anonymized references, no hiding your own prior work. Reopen the current call only for
 dual-submission and prior-publication rules. The four-page limit makes related work a
-precision instrument, not a survey.
+precision instrument, not a survey. It is still mandatory: the 2027 portal says a discussion of the
+relation to prior work must appear in the paper, and "does not cite relevant work" is a listed ground
+for rejection.
 
 ## Positioning checks
 
@@ -61,6 +63,7 @@ four pages cannot afford a paragraph per contrast.
   priority claims a reviewer cannot verify.
 - Your own workshop or prior-conference version: cite it in first person and state exactly what
   this paper adds, since single-blind review does not require hiding it.
+- An arXiv or TechRxiv preprint does not count as prior publication (2027 policies).
 - If a venue's archival status is unclear for dual-submission purposes, declare the overlap rather
   than gambling on an organizer's interpretation.
 

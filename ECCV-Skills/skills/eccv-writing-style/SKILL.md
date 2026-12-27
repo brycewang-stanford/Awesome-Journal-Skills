@@ -50,7 +50,8 @@ what single idea fixes it.
 - Single-column tables tolerate more columns than two-column CVF tables —
   merge your ablation grids instead of stacking small tables.
 - Keep the references-only rule literal: nothing but bibliography beyond the
-  limit — a stray appendix line on page 15 is a compliance failure.
+  limit, and no appendix anywhere in the main PDF — a stray appendix line on
+  page 15 is a compliance failure.
 
 ## Claim phrasing sized for the rebuttal
 

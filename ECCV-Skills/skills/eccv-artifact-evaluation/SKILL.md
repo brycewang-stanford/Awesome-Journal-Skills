@@ -17,7 +17,8 @@ conference makes the paper visible to the whole field.
   one week after the paper).
 - The submission text must not link to the authors' public repository even
   if it already exists — ECCV 2026 policy treated that as an anonymity
-  break, while arXiv posting itself was fine.
+  break, while arXiv posting itself was fine. Anonymous GitHub links and
+  anonymous dataset links were also ruled out: upload the files.
 - Assume one reviewer opens the archive for ten minutes. Optimize for that
   reader: a README that maps each main-table row to a command, pinned
   dependencies, and one tiny demo input that runs on CPU.
@@ -57,8 +58,9 @@ to ship the release the paper's readers will find:
 
 ## Dataset and benchmark releases
 
-If the contribution *is* a dataset or benchmark, plan hosting that outlives
-the conference cycle: institutional or community storage rather than a
+If the contribution *is* a dataset or benchmark, ECCV 2026's Dataset Release
+Policy required a stable public URL by the camera-ready deadline, on pain of
+removal from the proceedings. Plan hosting that outlives the conference cycle: institutional or community storage rather than a
 personal drive link, versioned splits, a datasheet, and licence terms
 compatible with the source imagery. A benchmark whose test server or
 download link dies before the next even-year ECCV is a citation dead end.

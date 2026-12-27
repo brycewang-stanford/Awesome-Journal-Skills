@@ -15,27 +15,38 @@ HPCA collects an **abstract-and-conflict registration** roughly a week before th
 full paper, both on HotCRP (`hpca<year>.hotcrp.com`). The registration step is not a
 placeholder: it finalizes the conflict list and seeds reviewer assignment, so a
 missed registration can forfeit the paper slot even if the PDF is ready. For HPCA
-2027 the paper deadline is **July 24, 2026 (AoE)**, with registration about a week
-earlier.
+2027 **registration closed July 24, 2026 and the paper deadline was July 31, 2026
+(AoE)**. Both have passed; no HPCA 2028 call was found on 2026-12-27.
 
 - Register the real title, abstract, authors, topics, and complete per-author
-  conflicts by the registration cutoff — not placeholders you plan to fix.
+  conflicts by the registration cutoff — not placeholders you plan to fix. In 2027 the
+  **title and author list could not change after registration** (author order could; the call
+  also let authors email the chairs about a change at least 48 hours before the paper deadline), and
+  a title, abstract, or conflict list that does not match the paper risks desk rejection.
+- Name a **senior author who may be asked to serve as a light-PC reviewer** (at most 6
+  papers), or claim one of the call's exemptions. Late reviews by that author delay the
+  release of your own paper's reviews.
 - Treat the paper step as a second hard deadline, not an extension of the first.
 
 ## Format and anonymity audit
 
-- Apply the current IEEE template without margin, font, or spacing hacks. Recent
-  cycles cap the main body at **11 pages excluding references**, with a minimum
-  **10pt font and 12pt leading**.
+- Apply the call's LaTeX template without margin, font, or spacing hacks. HPCA 2027
+  capped the paper at **11 pages excluding references**, with a minimum
+  **10pt font and 12pt leading**, captions at 9pt or larger, US Letter, page numbers, and
+  a title-page banner with the submission number and confidentiality notice.
 - References are **unlimited and uncounted** — but **each reference must list all of
   its authors**, or the paper can be rejected. Never abbreviate an author list with
   "et al." in the bibliography to save space.
 - Enforce double-blind: no author names anywhere outside the HotCRP form, scrubbed
   PDF metadata, and fully anonymized artifact links (repositories, dataset hosts).
 - Keep references **de-anonymized**: cite your own prior work in the third person,
-  but do not remove or blind citations for anonymity.
-- Disclose any AI-generated content in the **acknowledgments** per recent CFP
-  wording; the acknowledgments themselves stay anonymous until camera-ready.
+  but do not remove or blind citations for anonymity. The one exception is your own
+  arXiv, CAL, or non-archival workshop version: the paper may ignore it, you declare it
+  on the form, and an arXiv version calls for a **modified title** at HPCA.
+- Disclose any AI-generated content twice: in the **acknowledgments** (system,
+  sections, level of use), and in an appendix titled **"AI use"** placed after the
+  references, which does not count toward the page limit. Keep both anonymous. For
+  grammar editing the call recommends, but does not require, disclosure.
 
 ## Blocking risks
 
@@ -55,7 +66,7 @@ earlier.
 | Template tampering | Desk reject or chair flag | None |
 | Reference omits authors | Reject per CFP | Only before the deadline |
 | Identity leak in PDF or artifact link | Desk reject | None |
-| Missing AI-use disclosure | Policy flag | Fixable before the deadline |
+| Missing AI-use disclosure or "AI use" appendix | Policy flag | Fixable before the deadline |
 
 ## Final-week sequence for a simulation-plus-silicon paper
 

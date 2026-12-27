@@ -1,19 +1,20 @@
 # External Tools - ASPLOS
 
-Access date: 2026-07-08
+Access date: 2026-07-08; ASPLOS 2027 surfaces re-opened 2026-12-27.
 
 Open these official surfaces before acting on anything cycle-sensitive. ASPLOS resets
-its deadline structure, template, and review mechanics per edition — the 2027 cycle
-itself replaced the three-round model with two rounds, so even "how many deadlines are
+its deadline structure, template, and review mechanics per edition — ASPLOS 2025 ran
+three rounds, 2026 and 2027 two — so even "how many deadlines are
 there" is a fact to re-check, not to remember.
 
 ## Official workflow surfaces
 
 - ASPLOS 2027 Call for Papers: https://www.asplos-conference.org/asplos2027/cfp/
 - ASPLOS conference hub (current edition): https://www.asplos-conference.org/
-- April-cycle HotCRP (2027): https://asplos27-apr.hotcrp.com/ — the September-cycle
-  site was not yet confirmed on 2026-07-08 (待核实); find it via the CFP when the
-  window opens.
+- 2027 HotCRP sites, both closed to new submissions: https://asplos27-apr.hotcrp.com/
+  (April cycle) and https://asplos27-sep.hotcrp.com/ (September cycle).
+- 2027 artifact HotCRP: https://asplos27ae-summer.hotcrp.com/ (first cycle) and
+  https://asplos27ae-winter.hotcrp.com/ (second cycle, due December 29, 2026).
 - Artifact-evaluation pages: https://www.asplos-conference.org/asplos2027/artifact-evaluation/
   (submission info), .../ae-for-authors/ (author guide), .../ae-artifact-appendix/
   (the `ae.tex` appendix template), .../ae-faq/ (FAQ).
@@ -21,8 +22,8 @@ there" is a fact to re-check, not to remember.
 - Influential Paper Award list (for exemplars):
   https://www.sigarch.org/benefit/awards/acm-sigarch-sigplan-sigops-asplos-influential-paper-award/
 
-If `asplos-conference.org` or HotCRP is unreachable from your network (the gateway used
-to build this pack returned 403s), read the pages through a search engine's rendering
+If `asplos-conference.org` or HotCRP is unreachable from your network (it answered
+directly on 2026-12-27), read the pages through a search engine's rendering
 of the exact URL and cross-check against ACM DL and the SIGARCH postings — and say so
 when you relay a fact.
 
@@ -48,8 +49,8 @@ Run each pass against the artifacts you will actually upload, not against drafts
 
 ## Do not infer
 
-- Do not project the 2027 two-deadline calendar onto 2028; the round structure has
-  already changed once and can change again.
+- Do not project the 2027 two-deadline calendar onto 2028 (no 2028 call existed on
+  2026-12-27); the round structure has already changed once and can change again.
 - Do not carry page limits, rebuttal norms, revision mechanics, badge criteria, or
   template versions across editions without reopening the current pages.
 - Do not assume the ISCA/MICRO/SOSP conventions you know apply here — the citation

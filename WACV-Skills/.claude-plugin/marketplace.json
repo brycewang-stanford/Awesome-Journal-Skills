@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "wacv-skills",
   "version": "1.2.0",
-  "description": "Depth pack for WACV manuscript planning, applications-vs-algorithms track choice, the two-round Revise-and-Resubmit review, OpenReview submission, reproducibility, and IEEE/CVF camera-ready work.",
+  "description": "Depth pack for WACV manuscript planning, applications, algorithms, or evaluations-and-datasets track choice, the two-round Revise-and-Resubmit review, OpenReview submission, reproducibility, and IEEE/CVF camera-ready work.",
   "owner": {
     "name": "Bryce Wang",
     "email": "brycew6m@stanford.edu"

@@ -6,7 +6,7 @@ A concise title naming the mechanism or contribution.
 
 ## Abstract
 
-State the question, design or review frame, key finding, and implication. Re-check any journal-specific word limit.
+State the question, design or review frame, key finding, and implication. Unstructured, 100 words. Follow with 2–5 keywords.
 
 ## 1. Introduction
 

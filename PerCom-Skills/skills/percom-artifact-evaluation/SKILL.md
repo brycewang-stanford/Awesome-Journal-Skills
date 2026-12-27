@@ -1,16 +1,26 @@
 ---
 name: percom-artifact-evaluation
-description: Use when packaging an IEEE PerCom sensing artifact and dataset for reproducibility and any badging (IEEE Open Research Objects / Results Reproduced, IEEE DataPort or Zenodo deposit), covering what a ubicomp evaluator checks first for human-subjects sensing data, cross-subject reproduction, de-identification, and honest degrees of reproducibility.
+description: Use when packaging an IEEE PerCom sensing artifact and dataset for reproducibility and PerCom's optional artifact evaluation (Artifact-Certified and Result-Certified badges in the 2026 call; IEEE DataPort or Zenodo deposit), covering what a ubicomp evaluator checks first for human-subjects sensing data, cross-subject reproduction, de-identification, and honest degrees of reproducibility.
 ---
 
 # PerCom Artifact Evaluation
 
-Use this for reproducibility packaging. **First, a cycle caveat:** unlike SIGSOFT venues, PerCom
-has not historically run a *mandatory* formal artifact-evaluation track with a fixed badge set, and
-whether a given edition offers a reproducibility/badging track (e.g., **IEEE Open Research Objects
-/ Results Reproduced**) is **待核实** — confirm on the current call. Regardless of whether a badge
-is offered, a well-packaged, de-identified sensing dataset and reproducible pipeline is a scored
-strength in the double-blind review and a lasting community contribution.
+Use this for reproducibility packaging. **PerCom runs an optional artifact evaluation after
+acceptance.** The PerCom 2027 call says authors of accepted papers may submit an artifact, and that an
+artifact counts among the best-paper criteria. The detailed rules below are from the **PerCom 2026 Call
+for Artifacts** (archived copy, 6 March 2026); the 2027 artifact dates and rules could not be read as of
+2026-12-27, so confirm them on the live page.
+
+| PerCom 2026 artifact rule | Detail |
+|---|---|
+| Badges | **Artifact-Certified** and **Result-Certified** |
+| Effect on the paper decision | None; optional, for accepted papers |
+| Extra space | Two additional pages in a separate Artifacts section |
+| Submission | Artifact plus a guide of at most 2 pages, via EDAS |
+| Timing | Deadline 19 Jan 2026 (tentative); revision 20 Jan-6 Feb; notification 9 Feb; camera-ready 16 Feb |
+
+Whether or not you apply, a well-packaged, de-identified sensing dataset and reproducible pipeline is a
+strength in review and a lasting community contribution.
 
 ## What "reproducible" means for a ubicomp sensing paper
 
@@ -71,8 +81,7 @@ DOI. State honestly which results are turnkey and which need the full (slow) tra
 
 ## Calibration
 
-- Whether a badge/reproducibility track runs, and which badges, is **待核实** per cycle — confirm
-  on the current call rather than assuming a SIGSOFT-style scheme.
+- The badge set and dates change by edition; the 2026 details above are not a 2027 promise.
 - The DOI-issuing deposit and datasheet are portable value even when no badge is offered.
 - Anonymize the review package; de-identify (and confirm consent for) the public dataset — these
   are different obligations.
@@ -80,7 +89,7 @@ DOI. State honestly which results are turnkey and which need the full (slow) tra
 ## Output format
 
 ```text
-[Track status] formal reproducibility/badge track this cycle? yes/no/待核实
+[Track status] optional artifact call for this edition: open / closed / dates not posted
 [Artifact role] anonymized review package / public de-identified deposit
 [Contents] <recognizer/dataset/datasheet/scripts/ethics/license>
 [Ten-minute test] does install + demo on bundled sample data succeed on a clean machine? yes/no

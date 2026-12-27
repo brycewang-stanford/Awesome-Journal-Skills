@@ -1,23 +1,23 @@
 ---
 name: stoc-review-process
-description: Use when reasoning about how a STOC (ACM Symposium on Theory of Computing) submission is evaluated — the SIGACT program-committee model with external subreviewers, HotCRP mechanics, double-blind conflicts, the November-to-February decision arc, and what best-paper designation and rejection each actually mean.
+description: Use when reasoning about how a STOC (ACM Symposium on Theory of Computing) submission is evaluated — the SIGACT program-committee model with external subreviewers, HotCRP mechanics, confidential reviews of named submissions (STOC 2027 dropped double-blind), conflicts, the November-to-February decision arc, and what best-paper designation and rejection each actually mean.
 ---
 
 # STOC Review Process
 
-Model for the anchor cycle: STOC 2026 submissions went to HotCRP
-(`stoc26.hotcrp.com`) by November 4, 2025, and decisions were emailed on or
-before February 1, 2026 — a roughly thirteen-week arc with no author-visible
-intermediate stage announced in the CFP (checked 2026-07-08). The PC chair was
-Artur Czumaj (University of Warwick); chairs and committees are reconstituted
+Model for the anchor cycle: STOC 2027 submissions went to HotCRP
+(`stoc27.hotcrp.com`) by November 2, 2026, author videos were due two weeks later,
+and decisions are emailed on or before February 1, 2027 — a roughly thirteen-week arc
+with no author-response stage announced in the CFP (checked 2026-12-27). The PC chair
+is Shachar Lovett (UC San Diego); chairs and committees are reconstituted
 every year by SIGACT, so treat all names as one-cycle facts.
 
 ## Who actually reads the paper
 
 STOC uses the classical theory model, not the ML area-chair pyramid:
 
-- A single program committee of several dozen theoreticians covers the whole
-  field; each paper is assigned to a handful of PC members.
+- A single program committee of theoreticians (99 members for STOC 2027, per its policy
+  document) covers the whole field; each paper is assigned to a handful of PC members.
 - PC members widely delegate detailed proof-reading to **external subreviewers**
   — often the postdoc or specialist closest to the sub-area. In practice the
   most technically engaged report on your paper is frequently written by someone
@@ -49,36 +49,44 @@ And note the STOC-specific weight on breadth — a technically flawless result
 whose interest is confined to one subcommunity is precisely the paper that gets
 "strong work, better suited to <specialized venue>" at STOC.
 
-## Timeline anatomy (2026 cycle)
+## Timeline anatomy (STOC 2027 cycle)
 
 ```text
-Nov 1, 2025   opt-in LLM pre-submission feedback upload (experiment; authors-only output)
-Nov 4, 2025   submission deadline, 4:59pm EST (not AoE)
+before Nov 2  optional private AI feedback on a registered draft (authors-only output)
+Nov 2, 2026   paper deadline, 11:59pm AoE; submissions are then posted publicly
+Nov 16, 2026  author video deadline, AoE (some official text says Nov 17)
 Nov-Jan       assignment -> subreviews -> PC discussion on HotCRP
               possible chair-mediated author queries (custom, not guaranteed)
-<= Feb 1, 2026  accept/reject notification by email
-Mar 31, 2026  camera-ready (AoE) + full version public on arXiv/ECCC
-Jun 22-26, 2026  conference (Salt Lake City; TheoryFest program)
+<= Feb 1, 2027  accept/reject notification by email
+Apr 1, 2027   camera-ready (12 pages, acmart sigconf)
+Jun 6-10, 2027  conference (Atlanta, part of FCRC; AI day June 11)
 ```
 
-No rebuttal round existed in this arc; `stoc-author-response` covers what to do
+No rebuttal round is announced in this arc; `stoc-author-response` covers what to do
 instead. Reviews are typically released with the decision, at varying levels of
 detail.
 
-## Double-blind mechanics, HotCRP flavor
+## Who sees what: named authors, confidential reviews
 
-- STOC 2026 was double-blind: reviewers were not shown author identities, and
-  submissions had to avoid revealing them. Conflicts are declared on HotCRP by
-  authors against PC members; incomplete conflict declaration is an integrity
-  issue, not an oversight.
-- Subreviewer anonymity runs the other way too — you will likely never learn
+- **STOC 2027 submissions are not anonymous.** Reviewers see names and affiliations, and
+  the papers themselves are public; reviewer reports and PC deliberations remain
+  confidential. (STOC 2026 was double-blind; the next CFP decides again.)
+- Conflicts are declared on HotCRP by authors against PC members, limited to the
+  categories the CFP lists; incomplete conflict declaration is an integrity issue, not an
+  oversight.
+- **Reviewers may use LLMs** on the public submission, must disclose that use in the
+  review, and remain responsible for it; authors consent to this at submission. The CFP
+  says authors' own AI use is not weighed in the evaluation.
+- **The video is a review input.** Reviewers are not required to watch it, but the
+  instructions permit rejecting a paper with a poor talk solely for that reason.
+- Subreviewers stay anonymous to authors — you will likely never learn
   who verified your proofs. Do not fish for reviewer identity on social media
   or at the conference; theory is a small community and this is remembered.
 
 ## Where author leverage exists (and doesn't)
 
-Because the process has no author-visible stages between upload and decision,
-all leverage is front-loaded:
+Because the process has no author-visible stages between upload and decision
+(apart from the 2027 video), all leverage is front-loaded:
 
 - **Bid-stage leverage:** the HotCRP-form abstract and topic selections decide
   which PC members bid; a mis-scoped abstract routes the paper to reviewers
@@ -90,15 +98,16 @@ all leverage is front-loaded:
   sentences they will repeat in the meeting.
 - **No leverage:** contacting reviewers, lobbying the chair, or updating the
   preprint with "response to reviews" mid-cycle. None of these reach the
-  decision; the last can violate anonymity rules.
+  decision.
 
 ## Outcomes and their meanings
 
-- **Accept.** All accepted papers get talks under the TheoryFest program. The PC
-  may additionally designate up to four **Best Papers** (chosen by the PC subset
-  without submissions), and all-student-author papers compete automatically for
-  the **Danny Lewin Best Student Paper Award** (SIGACT prize pages, checked
-  2026-07-08).
+- **Accept.** One author of each accepted paper registers and gives a talk. The PC
+  may additionally designate up to three **Best Papers** (STOC 2026 and 2027 CFPs; the
+  standing SIGACT rules page still says four), chosen by the PC subset without
+  submissions. All-full-time-student papers are eligible for the **Danny Lewin Best
+  Student Paper Award** ($500) only if the box on the submission form is ticked
+  (checked 2026-12-27).
 - **Reject.** At a venue accepting a modest fraction of submissions (exact rate
   per cycle: 待核实), rejection frequently reads "true and correct, but not
   STOC-scale." The reviews distinguish which axis failed — correctness doubts
@@ -112,10 +121,9 @@ all leverage is front-loaded:
 ## Cycle-volatility warnings
 
 - PC chair, committee, meeting format, review-form wording, and any feedback
-  experiments are re-decided annually; the LLM-feedback program was explicitly
-  labeled an experiment for 2026 (待核实 for future cycles).
-- Double-blind is recent at STOC and its detailed rules (preprint interaction,
-  conflict granularity) may be refined; re-read the live CFP each fall.
+  experiments are re-decided annually; private AI feedback ran in both 2026 and 2027.
+- Anonymity flipped between consecutive editions (double-blind 2026, named 2027), and
+  the 2027 CFP calls its new rules experiments; re-read the live CFP each fall.
 
 ## Output format
 

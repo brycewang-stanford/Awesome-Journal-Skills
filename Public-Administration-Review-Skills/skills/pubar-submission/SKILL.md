@@ -1,6 +1,6 @@
 ---
 name: pubar-submission
-description: Use when running the final pre-submission preflight for Public Administration Review (PAR) — article-type selection, double-blind preparation, the ≤ 8,000-word and ≤ 150-word-abstract caps, Evidence for Practice points, APA formatting, and TOP transparency materials. Final checks; it does not draft content.
+description: Use when running the final pre-submission preflight for Public Administration Review (PAR) — article-type selection, double-blind preparation, the ≤ 8,000-word and ≤ 150-word-abstract caps, Evidence for Practice points, Chicago author-date formatting, and TOP transparency materials. Final checks; it does not draft content.
 ---
 
 # Submission Preflight (pubar-submission)
@@ -15,28 +15,37 @@ volatile specifics on the official page before relying on them.
 - Unsure which files/metadata the portal expects
 - Confirming the chosen article type's expectations are met and the manuscript is anonymized
 
-## Process facts (verify volatile items on the official page — 检索于 2026-06-22；以官网为准)
+## Process facts (verify volatile items on the official page — 检索于 2026-12-27；以官网为准)
 
 - **Owner / publisher:** American Society for Public Administration (ASPA) / **Wiley**.
-- **Editors (re-verified 2026-06-22):** Editors-in-Chief **Jos Raadschelders** (Ohio State) and
-  **Katherine Willoughby** (University of Georgia); **Editor Hongtao Yi** (Ohio State); term **2024–2026**.
-  Because the term runs through 2026, re-confirm the masthead on the editorial-board page before submitting.
-- **Portal:** online submission system — the PAR submission page lists **Editorial Manager**
-  (`editorialmanager.com/par`); some older guidance and the task seed reference **ScholarOne /
-  Manuscript Central**. **Confirm the live portal before submitting.** 待核实.
-- **Review model:** **double-blind** — anonymize the manuscript; separate title page.
-- **Article types:** Scholarly Take, Conceptualizing Public Administration, Early Career Intel,
-  Practically Speaking, Public Administration in Print (book reviews).
+- **Editors (term 2024–2026):** Co-Editors-in-Chief **Jos Raadschelders** (Ohio State) and
+  **Katherine Willoughby** (University of Georgia); **Editor Hongtao Yi** (Florida State). The term ends
+  with 2026 and no successor announcement was found on 2026-12-27: re-open the editorial-board page.
+- **Portal:** **Wiley Authors** (`authors.wiley.com/journal/PUAR`). Only submissions started before
+  **November 17, 2025** remain in Editorial Manager; PAR's WordPress page and older "Information for
+  Contributors" notes still link there, but do not start a new submission in it.
+- **Review model:** **double-blind** — the title page carries the title and abstract only, **no author
+  names**. Give author details through the portal, not in the manuscript.
+- **Per-author cap:** **two** pieces per author per calendar year, sole- and co-authored combined, across
+  all article types; accepted articles beyond it wait for the next calendar year.
+- **Article types:** Scholarly Take, Conceptualizing Public Administration (**invited**), Early Career
+  Intel, Practically Speaking (at least one scholar **and** one practitioner as co-authors, plus an
+  Executive Summary of ≤ 1,200 words), Public Administration in Print (book reviews).
 - **Word count:** **≤ 8,000 words including abstract, endnotes, and references**; **tables, figures,
   charts, and appendices are excluded.**
 - **Abstract:** **≤ 150 words**, on a page preceding the first page of the manuscript.
 - **Evidence for Practice:** **3–5** sentence-length takeaway points for practitioners — encouraged at
-  submission, **required at revision.**
-- **Style:** **APA author–date** (confirm current edition).
-- **Transparency:** TOP-guideline materials and a data-availability statement (Dataverse / QDR; see
-  `pubar-transparency-and-data`).
-- **Fee:** **no submission fee** (re-verified 2026-06-22; no source states one); open access is optional
-  and would carry a post-acceptance Wiley APC — confirm the current figure only if you opt in.
+  submission, **required at revision.** No in-text citations inside the points.
+- **Style:** **Chicago Manual of Style, author-date** (16th edition on PAR's own site), authors' **full
+  first names** in references, **endnotes** rather than footnotes. Title: aim for 8 words or fewer.
+- **AI use:** if generative AI helped develop any part of the manuscript, describe it in detail in Methods,
+  a disclosure or the Acknowledgements, and disclose it when submitting. Keep a record of each tool, its
+  purpose, its effect on key arguments and how you verified the output (PAR journal home). The author
+  guidelines exempt spelling and grammar tools; AI cannot be an author.
+- **Transparency:** TOP-guideline materials (Dataverse / QDR; see `pubar-transparency-and-data`). Data
+  sharing is encouraged; no page read makes a data-availability statement mandatory.
+- **Fee:** no official page states a submission fee; open access is optional, with a post-acceptance APC
+  of **USD 4,460** before tax (Wiley page, 2026-12-27).
 
 ## Preflight checklist
 
@@ -51,12 +60,13 @@ volatile specifics on the official page before relying on them.
 - [ ] Own prior work referred to in the **third person**; self-citations neutralized
 - [ ] Acknowledgments, institution names, identifying URLs removed
 - [ ] Identifying **file metadata stripped** (document properties, comments)
-- [ ] Separate (non-anonymous) title page prepared as a distinct file
+- [ ] Title page carries title + abstract only; author details entered in the portal, not the manuscript
 
 ### Format & transparency
-- [ ] APA author–date formatting; consistent citations
+- [ ] Chicago author-date formatting; full first names in references; endnotes, not footnotes
+- [ ] Generative-AI use, if any, described in the paper and disclosed at submission; usage record kept
 - [ ] Figures/tables self-contained, accessible (see `pubar-tables-figures`)
-- [ ] Data-availability statement + TOP materials staged (Dataverse/QDR)
+- [ ] TOP materials staged (Dataverse/QDR); data-availability statement drafted (good practice)
 - [ ] Ethics / IRB / human-subjects compliance documented
 
 ## Automated preflight (run this first)
@@ -87,7 +97,8 @@ it lists as *not checked* still needs the manual items below.
 - Forgetting that **references and endnotes count** toward the 8,000-word limit
 - Submitting without Evidence for Practice (required by revision)
 - Budgeting for a submission fee that is not charged (verify)
-- Submitting to the wrong portal because the system changed — confirm the live URL
+- Starting a new submission in Editorial Manager — PAR moved to Wiley Authors in November 2025
+- Formatting references in APA — PAR uses Chicago author-date
 
 ## Output format
 
@@ -97,9 +108,9 @@ it lists as *not checked* still needs the manual items below.
 【Abstract】word count (≤150)
 【Evidence for Practice】3-5 points present? [Y/N]
 【Anonymized】text + self-refs + file metadata clean? [Y/N]
-【APA style】[Y/N]
+【Chicago author-date style】[Y/N]
 【TOP materials】data-availability statement + repository staged? [Y/N]
-【Portal】confirmed live submission URL? [Y/N]
+【Portal】Wiley Authors (not Editorial Manager)? [Y/N]
 【Next】await decision → pubar-rebuttal on R&R
 ```
 

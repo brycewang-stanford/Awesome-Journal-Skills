@@ -9,7 +9,7 @@ description: Use when deciding which ijoc-* sub-skill to invoke next, or when se
 
 This is the router. It tells you **which ijoc-* skill to use at the current stage** of a manuscript aimed at the *INFORMS Journal on Computing* (IJOC) — the INFORMS journal at the **intersection of operations research / management science and computer science**. IJOC judges a paper on its **computational and/or methodological advance**: algorithm design and analysis, exact and heuristic optimization, integer/stochastic/robust programming, simulation, computational probability, machine learning for OR, data-science methodology, and the software/computational tooling that makes OR work. A clever application alone does not clear the bar; the *computing* must be the contribution.
 
-Operational tells that you are at IJOC and not a sibling: the author **selects one of the journal's 10 technical areas** at submission via **ScholarOne** (mc.manuscriptcentral.com/ijoc); the **Area Editor desk-rejects roughly 40%** of submissions and the **associate editor's identity is never disclosed** to authors; review is **single-blind** (reviewers see author names); and IJOC runs a **distinctive reproducibility regime** — accepted papers deposit code/data in the **IJOC Software and Data Repository on GitHub** (the INFORMSJoC organization), which snapshots a tagged release and mints a **separate code DOI (`…​.cd`)** alongside the article DOI. Editor-in-chief: **David L. Woodruff** (UC Davis), succeeding Alice E. Smith (whose term ended 2025-12-31); confirmed via INFORMS (检索于 2026-06-22；以官网为准). Re-verify volatile specifics on the official INFORMS pages.
+Operational tells that you are at IJOC and not a sibling: the author **selects one of the journal's technical areas** (nine listed in March 2026) at submission via **ScholarOne** (mc.manuscriptcentral.com/ijoc); the **Area Editor desk-rejects roughly 40%** of submissions and the **associate editor's identity is not disclosed** to authors (both per a 2025 editor's note); INFORMS announced **double-anonymous** review for IJOC from 2026-01-01, but the submission guidelines (snapshot 2026-02-26) still say single-blind, so confirm before uploading (待核实); and IJOC runs a **distinctive reproducibility regime** — papers whose primary contribution is computational experiments must release code/data in the **IJOC Software and Data Repository on GitHub** (the INFORMSJoC organization) as a condition of final acceptance, which freezes a snapshot and mints a **separate code DOI (`…​.cd`)** alongside the article DOI. Editor-in-chief: **Andrea Lodi** (Cornell Tech / Technion), effective 2026-01-01, succeeding Alice E. Smith; per INFORMS (检索于 2026-12-27；以官网为准). Re-verify volatile specifics on the official INFORMS pages.
 
 ## When to trigger
 
@@ -22,7 +22,7 @@ Operational tells that you are at IJOC and not a sibling: the author **selects o
 
 | Current symptom | Next skill |
 |-----------------|------------|
-| Unsure the paper is computing-first or which of the 10 areas fits | `ijoc-topic-selection` |
+| Unsure the paper is computing-first or which of the areas fits | `ijoc-topic-selection` |
 | The algorithm/model is described but its formulation, correctness, or guarantees are loose | `ijoc-theory-development` |
 | Contribution vs. OR/MS and CS prior art is fuzzy or oversold | `ijoc-literature-positioning` |
 | Method choice, baselines, or experimental protocol are not pinned down | `ijoc-methods` |

@@ -21,7 +21,7 @@ JLEO is an economics journal published by OUP; the exhibit conventions are stand
 2. **Show the comparison, not just the coefficient.** If the claim is "hierarchy beats market above a specificity threshold," a figure with the outcome by specificity, split by governance form, makes the institutional logic visible in a way a regression table cannot.
 3. **Event studies and comparative statics belong in figures.** Reform effects: plot leads and lags with CIs so the parallel-trends evidence is visible. Theory predictions: overlay the model's comparative static on the data.
 4. **Self-contained notes.** Every exhibit states sample, unit of observation, estimator, the institutional treatment, fixed effects, the clustering level, and what one unit of the coefficient means *institutionally* (e.g., "a one-SD rise in asset specificity").
-5. **Report uncertainty honestly.** Standard errors / confidence intervals on every estimate; for few-cluster institutional settings, report the bootstrap-based interval, not just the naive SE. Significance stars are acceptable house practice at JLEO, but SEs must be present and the institutional magnitude must be interpretable.
+5. **Report uncertainty honestly.** Standard errors / confidence intervals on every estimate; for few-cluster institutional settings, report the bootstrap-based interval, not just the naive SE. The JLEO style sheet has no rule for or against significance stars; whatever you do with them, SEs should be present and the institutional magnitude must be interpretable.
 
 ## Quick diagnostic
 

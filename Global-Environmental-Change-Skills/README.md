@@ -44,7 +44,7 @@ GEC's constraints differ from a disciplinary social-science journal or a natural
 | Transparency          | Elsevier **Option C** research-data policy; **Data Availability Statement**     | Deposit/cite/link data, or explain why sharing is impossible      |
 | Significance          | Multi-scale: local processes with **global / cross-scale consequences**        | Connect your case to scales beyond the local                      |
 
-The official ScienceDirect pages were refreshed on **2026-06-20** in
+The official ScienceDirect facts were re-verified on **2026-12-27** in
 [`resources/official-source-map.md`](resources/official-source-map.md). Re-check live pages before
 submission-ready advice because APCs, editors, special calls, and policy wording can change.
 
@@ -138,7 +138,7 @@ papers loop **framework ↔ design ↔ analysis** several times before writing-s
 ### Resources
 
 - [`resources/external_tools.md`](resources/external_tools.md) — environmental-change data sources (IPCC / ND-GAIN / FAOSTAT / WVS / Global Forest Watch) + R / Stata / Python and qualitative/CAQDAS and systems tooling
-- [`resources/official-source-map.md`](resources/official-source-map.md) — official Elsevier / ScienceDirect URLs behind current process facts, refreshed 2026-06-20
+- [`resources/official-source-map.md`](resources/official-source-map.md) — official Elsevier / ScienceDirect URLs behind current process facts, refreshed 2026-12-27
 
 ---
 

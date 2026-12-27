@@ -12,24 +12,31 @@ description: Use when running the final pre-submission preflight for a Journal o
 - Confirming the manuscript is double-anonymous-clean and within JEG's length/abstract limits
 - Deciding whether the paper fits the full-article or the shorter Emerging Voices lane
 
-## Process facts (检索于 2026-06；以官网为准)
+## Process facts (检索于 2026-12-27；以官网为准)
 
 - JEG is published by **Oxford University Press**; submission is through **ScholarOne / Manuscript Central** at `mc.manuscriptcentral.com/joeg` (the OUP submission system).
+- **Choose a section:** **Economics** (work primarily situated within economics as a discipline) or **Geography** (work situated within economic geography). Mixed work goes where its main contribution sits. The editors' classification is final, and clearly-Economics work submitted to Geography **will be rejected**.
+- **Submission fee:** the **Economics section charges USD 75**, non-refundable, whether or not the paper is sent for review or accepted; payment details are taken after the submission is completed. The text we could read states no fee for the Geography section — confirm in the portal.
 - Review is **double-anonymous**: the author's identity must be removed from the manuscript, not just the title page — referees and authors are mutually anonymized.
-- **Length:** standard articles are **≤8,000 words excluding references**; over-length papers may be asked to cut or to move non-essential material to an **online-only appendix**, and this can be a condition for review. The **Emerging Voices** format is shorter (≈5,000 words, few exhibits) for tighter contributions.
+- **Length:** standard articles are **≤8,000 words excluding references**; over-length papers may be asked to cut or to move non-essential material to an **online-only appendix**, and this can be a condition for review. The **Emerging Voices** format is **≤5,000 words** (excluding references, tables, and figures) with **at most 4 tables or figures**.
 - **Abstract ≤100 words**, followed by **four keywords** and **JEL codes**.
-- **ORCID iD** is required for the submitting author.
+- **ORCID iD** is required for the submitting author. **Funding sources** must be named (or stated as none) and **potential conflicts of interest** revealed at submission.
+- **File format:** editable (Word or LaTeX), not PDF-only. Affiliations must include the country. At most two manuscripts per author under review at once.
+- **Working papers and preprints** are allowed; a working-paper version must be posted before acceptance and not updated afterwards.
+- Papers previously reviewed at AER, Econometrica, JEEA, JPE, QJE, REStud or REStat may share those decision letters and reports with the editors (optional).
 - **Data/code policy** is encouragement-based and handled **after acceptance** (you are asked at acceptance whether associated data exist) — there is no pre-acceptance reproducibility archive.
-- Exact figure specs, fee/open-access details, and any updated limits are **待核实** — confirm on the OUP author-instructions page before submitting.
+- **References:** Harvard author-year in text, alphabetical list at the end; house style is required of revised and accepted manuscripts. **Alt text** is expected for figures; colour figures need 300 dpi at final size.
+- **Not stated in the guidelines read:** an author AI-use disclosure rule or a cover-letter requirement. **Open-access charge:** 待核实 — on a separate OUP page that could not be read.
 
 ## Preflight checklist
 
 ### Length & structure
-- [ ] Main text **≤8,000 words excluding references**; over-length material moved to an online appendix (待核实 exact limit)
+- [ ] Main text **≤8,000 words excluding references**; over-length material moved to an online appendix
 - [ ] Main text is **self-contained** — the appendix supports, it does not carry a key claim
-- [ ] Emerging Voices papers within that format's shorter limit (检索于 2026-06；以官网为准)
+- [ ] Emerging Voices: ≤5,000 words excluding references, tables, figures; ≤4 tables or figures
 
 ### Abstract, keywords, classification
+- [ ] **Section selected** (Economics or Geography) to match the main contribution; USD 75 fee budgeted if Economics
 - [ ] **Abstract ≤100 words**, contribution-first
 - [ ] **Four keywords** + **JEL codes** included
 - [ ] Title conveys the spatial economic contribution
@@ -42,13 +49,13 @@ description: Use when running the final pre-submission preflight for a Journal o
 - [ ] Maps/figures carry no identifying institutional watermarks
 
 ### House style & exhibits
-- [ ] **No significance asterisks**; standard errors / CIs reported; SE type (Conley/clustered) stated
+- [ ] Standard errors / CIs reported, not stars alone (craft advice; no JEG rule on asterisks); SE type (Conley/clustered) stated
 - [ ] Spatial-model tables report direct vs. indirect effects; W and cutoff noted
 - [ ] Maps make an argument, classification scheme stated, readable in grayscale
-- [ ] Figure/table specs meet OUP requirements (待核实)
+- [ ] Tables/figures numbered consecutively, placed at the end with their position marked in the text; colour figures ≥300 dpi; alt text written
 
 ### Files & declarations
-- [ ] Anonymized main PDF/Word + separate title page with authors, affiliations, ORCID
+- [ ] Anonymized main file in Word or LaTeX + separate title page with authors, affiliations, ORCID
 - [ ] **ORCID** for the submitting author ready
 - [ ] Online appendix file prepared if over length
 - [ ] Confirmed the paper is not under review elsewhere; AI not listed as an author
@@ -88,10 +95,11 @@ it lists as *not checked* still needs the manual items below.
 
 ## Anti-patterns
 
-- Submitting with author identity still visible (defeats double-anonymous review — common desk-reject)
+- Submitting with author identity still visible (defeats double-anonymous review)
 - Abstract over 100 words or missing keywords/JEL
 - Over-length manuscript with no online-appendix plan
-- Significance asterisks, or spatial-lag tables with no direct/indirect split
+- Sending a clearly-Economics paper to the Geography section to avoid the fee — it will be rejected
+- Significance asterisks without standard errors, or spatial-lag tables with no direct/indirect split
 - Confusing JEG's post-acceptance data policy with a pre-acceptance archive and over- or under-preparing
 - Treating ScholarOne for JEG like an Elsevier portal (it is OUP/Manuscript Central)
 
@@ -101,7 +109,8 @@ it lists as *not checked* still needs the manual items below.
 【Length】≤8,000 words excl. refs; appendix plan if over? [Y/N]
 【Abstract】≤100 words + 4 keywords + JEL? [Y/N]
 【Double-anonymous】body/citations/metadata/figures scrubbed? [Y/N]
-【House style】no asterisks; SE type + W/cutoff; maps argue? [Y/N]
+【Section】Economics (USD 75 fee) / Geography
+【Exhibits】SEs shown; SE type + W/cutoff; maps argue? [Y/N]
 【ORCID + files】ORCID ready; anonymized MS + separate title page? [Y/N]
 【Format】full article / Emerging Voices
 【Next step】submit via mc.manuscriptcentral.com/joeg → jegeo-rebuttal on decision

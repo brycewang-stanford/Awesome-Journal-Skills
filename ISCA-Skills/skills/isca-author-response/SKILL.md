@@ -5,12 +5,15 @@ description: Use when ISCA reviews arrive and the rebuttal-plus-revision window 
 
 # ISCA Author Response
 
-ISCA 2026 gave authors a combined **rebuttal/revision period, February 16 to
-March 6** — three weeks in which the team could both argue and *change the
+ISCA 2027 gives authors of papers that advance past round one a combined
+**rebuttal/revision period, February 16 to March 8, 2027** (industry track February
+15-26, called only "Rebuttal Period" on its own page; ISCA 2026 ran February 16 to March 6,
+with no revisions allowed in the industry track) — three weeks in which the team could both argue and *change the
 paper*. That design rewards teams that treat the window as an engineering sprint
 with a triage phase, and punishes teams that spend it composing indignation.
-Everything here assumes that verified 2026 structure; the 2027 window's
-existence, length, and rules are 待核实 until the new CFP posts.
+The dates and the window's name are published; response length, file format, and what a
+revised PDF may change are not stated in the 2027 call (待核实), so read the chairs'
+email and the HotCRP form when the window opens.
 
 ## Day 1-2: triage before any writing or computing
 
@@ -68,7 +71,7 @@ claim "all reviewers agree" about anything they don't.
 
 ## Using the revision half of the window
 
-If the cycle permits an updated PDF (2026's window was named rebuttal/revision):
+If the cycle permits an updated PDF (the window is named rebuttal/revision):
 
 - Make surgical edits keyed to objections: the missing baseline column, the
   config-table row, the limitation paragraph, the clarified walk-through.
@@ -106,7 +109,7 @@ If the cycle permits an updated PDF (2026's window was named rebuttal/revision):
 
 ## The three weeks on a calendar
 
-Using the 2026 window (Feb 16 - Mar 6) as the shape:
+Using the 2027 window (Feb 16 - Mar 8, 21 days) as the shape:
 
 | Days | Activity |
 |---|---|
@@ -120,4 +123,4 @@ Using the 2026 window (Feb 16 - Mar 6) as the shape:
 
 After the window, silence until decisions; outcome handling branches in
 `isca-review-process`, and calendar context lives in `isca-workflow`. Verified
-dates: `../../resources/official-source-map.md` (2026-07-08).
+dates: `../../resources/official-source-map.md` (2026-12-27).

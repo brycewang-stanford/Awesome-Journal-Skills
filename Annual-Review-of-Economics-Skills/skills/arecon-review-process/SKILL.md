@@ -14,7 +14,7 @@ description: Use when calibrating expectations for the Annual Review of Economic
 
 ## How an invited ARE review is evaluated
 
-Being invited gets your draft *reviewed*, not *accepted*. After delivery, the Editorial Committee assesses the manuscript for **accuracy, rigor, and balance**, and may route it to **another Committee member or an external expert** as appropriate (检索于 2026-06；以官网为准). The bar is the review-article bar, not the primary-research bar:
+Being invited gets your draft *reviewed*, not *accepted*. After delivery, the Editorial Committee assesses the manuscript for **accuracy, rigor, and balance**, through one or more of its **members and/or an external reviewer**; publication depends on their approval, and if an outside reviewer is used or rejection is recommended, the Editors decide (检索于 2026-12-27；以官网为准). The bar is the review-article bar, not the primary-research bar:
 
 | Stage | What happens | What it tests |
 |-------|-------------|---------------|
@@ -23,13 +23,13 @@ Being invited gets your draft *reviewed*, not *accepted*. After delivery, the Ed
 | Committee/expert review | a Committee member and/or external referee read it | accuracy, rigor, balance, accessibility, coverage |
 | Revision | author addresses comments (see `arecon-revision`) | gaps closed; fairness restored; spine sharpened |
 | Production | production editor copyedits, sets figures, applies house style | format, references, figure quality |
-| Volume publication | article appears in the annual volume (open access under S2O) | — |
+| Volume publication | article appears in the annual volume (open access if the S2O subscription threshold is met) | — |
 
-Special-case integrity: if a Committee member is the author, they **do not participate in reviewing their own article**, which is handled by another member or external expert under the same policies (检索于 2026-06；以官网为准).
+Special-case integrity: if a Committee member is the author, they **do not participate in reviewing their own article**, which is handled by another member or external expert under the same policies (检索于 2026-12-27；以官网为准).
 
 ## Timeline reality
 
-ARE runs on an **annual cadence**: one volume per year with fixed production deadlines (检索于 2026-06；以官网为准). This differs sharply from a rolling journal — there is no continuous queue, and a draft that misses a volume's production window can slip to the next volume. Treat the production editor's schedule as the binding constraint and plan revision time backward from it. Do not assume journal-style "decision in N months"; confirm the specific volume timeline with the editor.
+ARE runs on an **annual cadence**: one volume per year with fixed production deadlines. Invitations go out after the Committee's annual meeting, manuscripts are generally due 9–12 months later, and publication follows about 10 months after that (检索于 2026-12-27；以官网为准). This differs sharply from a rolling journal — there is no continuous queue, and a draft that misses a volume's production window can slip to the next volume. Treat the production editor's schedule as the binding constraint and plan revision time backward from it. Do not assume journal-style "decision in N months"; confirm the specific volume timeline with the editor.
 
 ## What referees push on (and how to pre-empt)
 
@@ -39,6 +39,7 @@ Because ARE referees judge the review *as a review*, the predictable pushbacks a
 - **"This slights school Z / over-cites the author."** → `arecon-evidence-standards` balance + self-citation audit.
 - **"This reads like an annotated bibliography."** → `arecon-organizing-framework`; make the spine explicit.
 - **"A non-specialist can't follow Section 4."** → `arecon-writing-style`; intuition-first.
+- **"We found unacknowledged AI text."** → every submission goes through an AI-text detector and iThenticate; acknowledge any AI use and do not recycle text from your own papers.
 - **"You mischaracterize study W."** → fix precisely; the reviewed author may be the referee.
 
 ## Checklist

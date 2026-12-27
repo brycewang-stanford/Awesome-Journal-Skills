@@ -18,13 +18,14 @@ qualitative evidence too.
 - Data cannot be fully shared (privacy, ethics, provider restrictions) and you need a path
 - Preparing a (optional) anonymized pre-analysis plan as supplementary material
 
-## What CPS requires (verify current wording — 检索于 2026-06；以官网为准)
+## What CPS requires (checked 2026-12-27)
 
 1. **Deposit to the CPS Dataverse.** Quantitative papers deposit replication materials — **data, code,
    log files, and documentation** — at the **CPS Dataverse on Harvard Dataverse**
    (`dataverse.harvard.edu/dataverse/cps`). This gates **final acceptance**, not post-publication.
 2. **Data availability statement.** Every paper includes a statement saying whether data are available,
-   where, and — if available but not shared — **why not**.
+   where, and — if available but not shared — **why not**. It goes on the separate **title page**, not in
+   the anonymized file.
 3. **Reproducibility.** Materials must let an independent researcher regenerate the manuscript's tables
    and figures: master script + README + pinned versions + seeds.
 4. **Restricted-data path.** If data cannot be shared and sharing is a publication requirement, **consult

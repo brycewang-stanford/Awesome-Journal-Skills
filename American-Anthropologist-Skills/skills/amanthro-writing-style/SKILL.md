@@ -36,7 +36,8 @@ practices that lift marginalized voices** — style here is partly an ethical co
   **DOIs** where available. Manage with Zotero/BibTeX.
 - **Abstract:** **200 words**.
 - **Anonymize:** AA review is **anonymous** — no author names/affiliations in the manuscript or file
-  name; supply a separate title page; neutralize obvious self-references and strip file metadata.
+  name; supply a separate title page; cite yourself as "(Author 2003, 13)", leave those works out
+  of the reference list, and strip file metadata.
 - **Land acknowledgment / positionality:** include where appropriate to the work and community.
 
 ## Fit the word cap (Research Articles ≤ 8,000 words incl. figures, tables, references, notes; abstract 200)

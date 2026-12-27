@@ -93,7 +93,7 @@ cites the new panel and line; the archived code is re-tagged so the figures repr
 【Mechanism/scale/uncertainty】defended with added analyses? [Y/N]
 【Reviewer conflicts】reconciled and explained to editor? [Y/N]
 【Archive updated】data/code DOI + availability statement in sync? [Y/N]
-【Next】resubmit via ScholarOne
+【Next】resubmit via the journal's submission portal, with a graphical abstract
 ```
 
 ## Supplementary resources

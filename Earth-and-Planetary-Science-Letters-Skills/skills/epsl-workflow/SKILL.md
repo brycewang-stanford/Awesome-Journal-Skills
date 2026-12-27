@@ -28,8 +28,8 @@ is a *Letter* — not a data report, not a regional case study, not two papers s
 | Field-wide synthesis | **Frontiers Paper** — by editor invitation only | do not self-select; query first |
 | Dispute with a published EPSL paper | Comment / Reply | `epsl-review-process` for etiquette |
 
-> Length is policed: the main text (introduction through conclusions) is capped near 6,500 words —
-> re-check the exact figure on the official Guide for Authors before trusting it.
+> Length is policed: the main text (introduction through conclusions) is capped at 6,500 words, with at
+> most 10 figures + tables and 70 references (Guide for Authors, read 2026-12-27).
 
 ## Routing map (stage → skill)
 
@@ -91,7 +91,7 @@ and analytical transparency — before any prose is written.
 - Treating EPSL as a general geoscience outlet — a sound regional dataset with no process insight is the classic desk decline
 - Planning companion papers; EPSL explicitly discourages them
 - Self-selecting "Frontiers Paper" without an editor's invitation
-- Discovering the ~6,500-word main-text cap after the draft is 9,000 words
+- Discovering the 6,500-word main-text cap after the draft is 9,000 words
 - Leaving data deposition and the methods supplement until submission week
 
 ## Output format

@@ -1,7 +1,7 @@
 # Annals of Mathematics Pre-Submission Checklist
 
-> Verify all volatile specifics (portal URL, accepted formats, length and cover-letter
-> expectations) on the official journal page before relying on this list.
+> Items marked **[Annals]** come from the official guidelines, read 2026-12-27; the rest are good practice.
+> Re-check the official page before submitting.
 
 ## 1. TeX and Compilation
 
@@ -14,7 +14,10 @@
 ## 2. Front Matter
 
 - [ ] Title and author/affiliation match the portal entries exactly
-- [ ] Abstract is self-contained and states the Main Theorem in plain terms
+- [ ] **[Annals]** Abstract is about 200 words or less, self-contained, without references to the
+      bibliography (plus an English version if the paper is in French or German)
+- [ ] **[Annals]** AI USE DECLARATION included; any AI-contributed idea or proof described and located
+- [ ] Abstract states the Main Theorem in plain terms
 - [ ] MSC primary and secondary classifications match the headline result
 - [ ] Keywords (if requested) reflect the area
 - [ ] Acknowledgments / funding stated as required
@@ -52,7 +55,8 @@
 ## 7. References
 
 - [ ] Bibliography uses a consistent style (BibTeX; MathSciNet abbreviations / `\MR`)
-- [ ] Every in-text citation appears in the bibliography and vice versa
+- [ ] **[Annals]** Entries include article titles and page ranges; BibTeX preferred
+- [ ] **[Annals]** Every in-text citation appears in the bibliography and vice versa
 - [ ] Preprints are labeled; versions of record used where available
 - [ ] Citations are accurate (author, year, exact statement relied upon)
 
@@ -61,5 +65,6 @@
 - [ ] Any machine computation is documented (software, version, exact claim checked)
 - [ ] Code/data for computer-assisted steps are archived and citable
 - [ ] arXiv preprint id ready to declare (if posted)
-- [ ] Cover letter prepared if the portal requests it
+- [ ] **[Annals]** PDF ready for EditFlow (https://ef.msp.org/submit/annals)
+- [ ] Cover letter prepared if the portal requests it (the guidelines do not mention one)
 - [ ] File size/format within portal limits; all coauthors approved the final version

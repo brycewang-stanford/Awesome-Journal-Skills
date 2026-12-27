@@ -5,8 +5,8 @@
 </p>
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
-[![Journal](https://img.shields.io/badge/journal-Chinese%20Public%20Administration-c0392b)](https://www.cpaj.com.cn/)
-[![Index](https://img.shields.io/badge/index-CSSCI-1f6feb)](https://www.cpaj.com.cn/)
+[![Journal](https://img.shields.io/badge/journal-Chinese%20Public%20Administration-c0392b)](http://www.cpaj.com.cn/)
+[![Index](https://img.shields.io/badge/index-CSSCI-1f6feb)](http://www.cpaj.com.cn/)
 [![Claude Code](https://img.shields.io/badge/agent-Claude%20Code-cc785c)](https://github.com/anthropics/claude-code)
 
 English | [简体中文](README.zh-CN.md)
@@ -139,7 +139,7 @@ cpa-rebuttal
 - It does not simulate reviewer preferences
 - It does not catalog 《中国行政管理》's historical rejection rate, impact factor, or other metadata
 - It does not judge whether your "theoretical contribution" is genuinely original — that is the researcher's own call
-- It does not assert volatile specifics (current editorial board, exact publication fees, word limits) — defer to the journal's official "投稿须知"
+- It does not fill gaps the journal leaves open: the official title, abstract, keyword and similarity limits are in [`resources/official-source-map.md`](resources/official-source-map.md) (checked 2026-12-27); the journal publishes no full-text word limit and no fee policy, so none is stated here
 
 ---
 

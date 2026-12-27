@@ -11,8 +11,8 @@ Database Theory.
 | --- | --- |
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | See a before-to-after abstract/introduction rewrite for a database-theory paper — model fixed first, theorem stated early, matching bounds. Illustrative fictional result; no policy invented. |
 | [`exemplars/library.md`](exemplars/library.md) | Benchmark against real, verified ICDT Test-of-Time papers across contribution shapes, and avoid the PODS/STOC/journal misattributions. |
-| [`official-source-map.md`](official-source-map.md) | Confirm the current cycle's deadlines, the revision option, the anonymity rule, the 15-page LIPIcs format, and the LIPIcs/CC-BY publication model before giving submission-ready advice. |
-| [`external_tools.md`](external_tools.md) | Open the official ICDT, EDBT/ICDT, CMT, and DROPS/LIPIcs surfaces, plus the cross-check sources for when the gateway blocks a direct fetch. |
+| [`official-source-map.md`](official-source-map.md) | Confirm the current cycle's deadlines, the rebuttal window, the anonymity, conflict and AI-use rules, the 15-page LIPIcs format, and the LIPIcs/CC-BY publication model before giving submission-ready advice. |
+| [`external_tools.md`](external_tools.md) | Open the official ICDT, EDBT/ICDT, CMT, and DROPS/LIPIcs surfaces, plus the cross-check sources. |
 | [`code/README.md`](code/README.md) | Understand why ICDT has no code-artifact track, and use the proof-artifact checklist (complete proofs, matching bounds, self-contained PDF, consistent full version). |
 
 ## Scope Note

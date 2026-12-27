@@ -1,6 +1,6 @@
 ---
 name: sigmetrics-review-process
-description: Use when reasoning about how an ACM SIGMETRICS submission is evaluated, covering the hybrid conference-journal model, double-anonymous review, the three first-round outcomes (Accept-with-shepherding / One-Shot Revision / Reject), the one-shot revision resubmitted to a subsequent rolling deadline, the 12-month resubmission bar, and how SIGMETRICS differs from IMC, SIGCOMM, and NSDI.
+description: Use when reasoning about how an ACM SIGMETRICS submission is evaluated, covering the hybrid conference-journal model, double-anonymous review, the three first-round outcomes (Accept with Shepherding / Resubmit / Reject), the resubmission treated as a new submission at one of the next three deadlines, the 12-month resubmission bar, the reciprocal-reviewing requirement, and how SIGMETRICS differs from IMC, SIGCOMM, and NSDI.
 ---
 
 # SIGMETRICS Review Process
@@ -8,9 +8,9 @@ description: Use when reasoning about how an ACM SIGMETRICS submission is evalua
 Model the pipeline before interpreting any single review. SIGMETRICS's process is a **hybrid of the
 conference and journal models**: papers are POMACS articles, and the first-round decision is one of
 **three** outcomes, not a binary accept/reject. The most consequential mental shift for authors
-arriving from a plain conference is that **One-Shot Revision** is a real revise-and-resubmit round —
-but, unlike an open-ended journal R&R, it is **single-shot** and re-reviewed against an explicit
-list of required changes.
+arriving from a journal is that **Resubmit is not a revise-and-resubmit with the same referees**: it
+waives the 12-month ban, but the revision is **treated the same as a new submission and may be
+reviewed by different reviewers** (SIGMETRICS 2026 and 2027 calls, read 2026-12-27).
 
 ## Process model
 
@@ -22,48 +22,56 @@ list of required changes.
 - **Three first-round outcomes:**
   - **Accept** — every accepted paper is **shepherded**, so reviewer-required changes are
     incorporated into the final POMACS version.
-  - **One-Shot Revision** — a major-revision decision: the authors receive a summary of merits and
-    a **list of necessary changes**, and may resubmit a revised version to **one of the two
-    subsequent SIGMETRICS/Performance deadlines**, where it is re-reviewed (generally by the
-    original reviewers).
+  - **Resubmit** — for papers close to the acceptance threshold that need a major revision. The
+    12-month ban is waived and the authors may submit a revision to **one of the next three
+    submission deadlines** (which may fall in the next conference year). It is handled as a new
+    submission, possibly by a different set of reviewers.
   - **Reject** — may **not** be resubmitted to any SIGMETRICS deadline within **12 months** of the
     initial submission.
-- Accepted papers publish in **POMACS**; summer/fall acceptances appear before the conference.
+- Accepted papers publish in **POMACS**; summer/fall acceptances appear before the conference. Authors
+  may instead opt out with a 1-2 page extended abstract in Performance Evaluation Review.
+- **Reciprocal reviewing (new for the Fall and Winter 2027 deadlines):** each submission nominates one
+  senior co-author as a referee. Missing a nominee when a suitable co-author exists, or a nominee who
+  does not deliver, leads to rejection. Papers with a TPC-member co-author or no senior co-author are
+  exempt.
+- The call describes **no author rebuttal** and no response-letter format.
 
 ## Reading a decision against the categories
 
 | Decision | What it means | Author move |
 |---|---|---|
 | Accept (shepherded) | Rigor and evidence hold; shepherd will enforce specific fixes | Execute the shepherd's list precisely; do not reopen scope |
-| One-Shot Revision | Repairable gaps: a missing proof case, an unvalidated assumption, a needed experiment | Treat as a single-shot R&R: close **every** listed change, resubmit to a subsequent deadline |
+| Resubmit | Near the bar, but needs a major revision: a missing proof case, an unvalidated assumption, a needed experiment | Fix every concern raised, then make the paper convincing to reviewers who never saw the first version; choose among the next three deadlines |
 | Reject | Structural: flawed model, wrong metric, unfixable evidence | Reframe or reroute; you cannot resubmit to SIGMETRICS for 12 months |
 
 The strategic reading: write the initial submission so that whatever is weakest is **fixable in one
 revision round** (a proof case you can add, a simulation you can run) rather than **structural** (a
-model that does not capture the system). The process rewards repairable papers, but the revision is
-**one shot** — a second revision is not offered.
+model that does not capture the system). The process rewards repairable papers, but a resubmission
+carries no presumption of acceptance.
 
-## The one-shot-revision mechanics (the distinctive SIGMETRICS move)
+## The Resubmit mechanics (the distinctive SIGMETRICS move)
 
-- You get **one** resubmission, targeting **one of the next two deadlines** — pick the one that
-  gives you enough time to close the list without rushing.
-- The revision is judged against the **explicit list of required changes**, not re-opened for new
-  objections in principle; unaddressed items are what turn the single shot into a reject.
-- **Simultaneous-submission caution:** a paper under one-shot revision is considered under
-  submission to SIGMETRICS. Submitting it elsewhere before withdrawing is a dual-submission
-  violation.
+- The revision may target **one of the next three deadlines** — pick the one that gives you enough
+  time to fix the paper without rushing.
+- **Expect new objections.** Because it is treated as a new submission and may get different
+  reviewers, fixing the old list is necessary but not sufficient; there is no closed-list guarantee.
+- **Simultaneous-submission caution:** the call says a paper being considered for a "one-shot
+  revision" (its wording in that paragraph) may not go to another conference or journal before it is
+  withdrawn from the SIGMETRICS process.
 
 ## How SIGMETRICS differs from its siblings
 
-- **vs. IMC (Internet Measurement Conference):** IMC is a single-annual-deadline, measurement-only
-  venue; SIGMETRICS runs three rolling deadlines, publishes in POMACS, and welcomes **theory** and
-  **learning** alongside measurement. Do not assume IMC's calendar, scope, or accept/reject binary.
-- **vs. SIGCOMM / NSDI:** those are networking-systems conferences with rebuttal-then-decision
-  cycles; SIGMETRICS's identity is the **rigorous performance-evaluation** framing (proofs of
-  bounds) and the one-shot-revision journal hybrid. A systems-building paper often fits NSDI/OSDI
+- **vs. IMC (Internet Measurement Conference):** IMC is a measurement-only venue with two deadlines a
+  year (IMC 2027: 17 November 2026 and 7 April 2027) and a one-shot revision seen by the same
+  reviewers; SIGMETRICS runs three rolling deadlines, publishes in POMACS, and welcomes **theory** and
+  **learning** alongside measurement. Do not assume IMC's calendar, scope, or revision model.
+- **vs. SIGCOMM / NSDI:** those are networking-systems conferences with their own revision rules;
+  SIGMETRICS's identity is the **rigorous performance-evaluation** framing (proofs of bounds) and the
+  three-deadline journal hybrid. A systems-building paper often fits NSDI/OSDI
   better than SIGMETRICS.
-- **vs. an open-ended journal (TON, Performance Evaluation):** those allow multiple revision rounds;
-  SIGMETRICS gives exactly **one** and ties publication to a conference presentation.
+- **vs. a journal (TON, Performance Evaluation):** journals usually keep a revision with its original
+  referees; SIGMETRICS treats a resubmission as new and ties publication to a conference
+  presentation.
 
 ## Who reads you
 
@@ -76,16 +84,16 @@ Vague assumptions and hand-waved proofs get caught, not skimmed.
 
 ```text
 [Before submission]  track + abstract -> reviewer pool               (largest lever)
-[Initial reviews]    factual corrections, a missing proof case, an added assumption-validity check
-[One-Shot Revision]  the strongest lever: close every listed change, resubmit to a later deadline,
-                     re-read by the same reviewers -- but only once
-[After reject]       no appeal; 12-month bar on SIGMETRICS resubmission -> reroute meanwhile
+[During review]      no author turn is described in the call
+[Resubmit]           a real second chance: fix every concern, use up to three later deadlines, and
+                     write for reviewers who may be new to the paper
+[After reject]       12-month bar on SIGMETRICS resubmission -> reroute meanwhile
 ```
 
 ## Misreadings to avoid
 
-- **Treating One-Shot Revision as a guaranteed accept** — the re-review is real and single-shot.
-- **Assuming you can revise twice** — you cannot; budget the one revision to close everything.
+- **Treating Resubmit as a conditional accept** — the revision is reviewed as a new submission.
+- **Assuming the same reviewers will see your fixes** — they may not; the paper must stand alone.
 - **Forgetting the 12-month bar** after a reject when planning the calendar.
 - **Ignoring the shepherd** on an accept — unincorporated shepherd requests can hold the final
   version.
@@ -93,9 +101,9 @@ Vague assumptions and hand-waved proofs get caught, not skimmed.
 ## Output format
 
 ```text
-[Process stage] pre-submission / awaiting reviews / one-shot revision / shepherding / accepted
-[Decision category] accept / one-shot revision / reject, with the criterion driving it
+[Process stage] pre-submission / awaiting reviews / resubmit / shepherding / accepted
+[Decision category] accept with shepherding / resubmit / reject, with the criterion driving it
 [Criterion map] each review point -> rigor | proof correctness | assumption validity | evidence | novelty | reproducibility
-[Revision plan] which subsequent deadline, and the closed-list of required changes
-[Forbidden moves] identity leak / dual-submission while under one-shot revision / unaddressed listed change
+[Revision plan] which subsequent deadline, and the concerns to fix for possibly new reviewers
+[Forbidden moves] identity leak / dual-submission before withdrawing / unaddressed reviewer concern
 ```

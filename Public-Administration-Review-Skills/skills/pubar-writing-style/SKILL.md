@@ -15,7 +15,7 @@ respecting the format — not about generating claims.
 - Drafting the introduction, framing the contribution, or final polish
 - Writing or tightening the **Evidence for Practice** takeaways
 - Over the word cap and needing to cut without losing the argument
-- Writing the **≤ 150-word abstract** or aligning citations to APA style
+- Writing the **≤ 150-word abstract** or aligning citations to Chicago author-date style
 
 ## Reach scholars and practitioners
 
@@ -24,7 +24,7 @@ respecting the format — not about generating claims.
    audience dig for the "so what."
 2. **Write the Evidence for Practice honestly.** 3–5 sentence-length takeaways that distill what the
    findings mean for practice — specific enough to inform a managerial decision, never over-claimed
-   beyond what the analysis supports. (Encouraged at submission, required at revision — 检索于 2026-06.)
+   beyond what the analysis supports. (Encouraged at submission, required at revision — 检索于 2026-12-27.)
 3. **Minimize jargon** or define it on first use; a budgeting scholar should follow a personnel paper,
    and a practitioner should follow both. Spell out acronyms.
 4. **Argument-first prose.** Lead with claims; use evidence to support them. Avoid "the data show…"
@@ -59,9 +59,10 @@ Most paragraphs can lead with one reader's need, but the introduction and discus
 the other reader waiting more than a paragraph. When prose becomes theory-heavy, add the administrative
 decision it informs. When prose becomes managerial, add the evidence or concept that keeps it scholarly.
 
-## Format (APA author–date; confirm current edition)
+## Format (Chicago author-date)
 
-- **Citations**: APA author–date style (manage with Zotero/BibTeX); keep one consistent style.
+- **Citations**: Chicago Manual of Style, author-date (manage with Zotero/BibTeX); spell out authors' full
+  first names in the references; use endnotes, not footnotes.
 - **Abstract**: **≤ 150 words**, stating question, approach, and finding, on a page preceding the text.
 - **Anonymize**: PAR is **double-blind** — no author names on the title page, refer to your own prior
   work in the third person, remove acknowledgments, institution names, and identifying URLs; strip
@@ -121,7 +122,7 @@ creep back in during late polishing.
 【Word count】≤8,000 incl. abstract/endnotes/references?
 【Practice calibration】each takeaway has finding / action / boundary / evidence anchor? [Y/N]
 【Dual-reader pass】scholar + practitioner both served by intro/discussion? [Y/N]
-【APA style + anonymized (double-blind)】[Y/N]
+【Chicago author-date + anonymized (double-blind)】[Y/N]
 【Next】pubar-transparency-and-data
 ```
 

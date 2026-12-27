@@ -1,89 +1,119 @@
 # Official Source Map - ACM PODS
 
-Access date: 2026-07-09 (dead links re-checked 2026-11-23)
+Access date: 2026-07-09. The PODS 2026, 2027 and 2028 calls, dates and committee pages and the
+sigmod.org PODS pages were **re-verified 2026-12-27** by direct `curl` fetch.
+
+**Edition status, checked 2026-12-27.** The newest published call is **PODS 2028** (Seoul, Korea,
+June 17-23, 2028). Both PODS 2027 cycles are closed to new papers (the second one took papers until
+December 10, 2026), so the next open deadline is **PODS 2028 Cycle 1: abstract May 26, 2027, paper
+June 2, 2027**. Rules below are PODS 2028's unless another edition is named.
 
 This map records the official and cross-check sources for PODS-specific facts in this pack.
 **PODS** is the ACM SIGMOD/SIGACT Symposium on **Principles of Database Systems** — the
 database-**theory** symposium held jointly with SIGMOD every year. Its research papers are
 published in the **PODS track of PACMMOD** (Proceedings of the ACM on Management of Data), and its
-calendar runs **multiple submission cycles per year**. Reopen the current-cycle PODS call, the
+calendar runs **two submission cycles per year**. Reopen the current-cycle PODS call, the
 Important Dates page, the PACMMOD PODS pages, and the sigmod.org PODS awards pages before giving
 submission-ready advice.
 
 ## Access method note
 
-Direct fetches of `2026.sigmod.org`, `2027.sigmod.org`, `sigmod.org`, and `dl.acm.org` returned
-**HTTP 403 Forbidden** from the verification gateway on 2026-07-09 (the same egress block seen when
-verifying other ACM venues in this repository; a WebFetch of
-`https://2026.sigmod.org/calls_papers_pods_research.shtml` returned 403). Official pages were
-therefore read through **search-engine renderings of the exact URLs** and cross-checked against the
-EasyChair CFP mirror, the ACM Digital Library / PACMMOD PODS tables of contents, dblp, and the
-`databasetheory.org` community site. Facts that could not be pinned to at least two independent
-surfaces are labeled **待核实**. Do not confuse this PODS with **PODC** (the ACM Symposium on
-Principles of *Distributed* Computing) — a different venue; no fact here derives from it.
+On 2026-12-27 `2026.sigmod.org`, `2027.sigmod.org`, `2028.sigmod.org`, `sigmod.org` and the EasyChair
+sign-in page answered direct fetches, so rows with that date are first-hand. `dl.acm.org` and
+`www.acm.org` returned HTTP 403, so the PACMMOD table of contents and the ACM policy pages were **not**
+read directly. Rows that still carry only 2026-07-09 come from the original pass, which read
+search-engine renderings because the SIGMOD hosts then returned 403. Facts that could not be pinned
+are labeled **待核实**. **Keep the two tracks apart:** `sigmod.org` pages list SIGMOD rounds and PODS cycles
+side by side, and SIGMOD's rounds, decision categories and one-year embargo are not PODS rules. Do not
+confuse this PODS with **PODC** (the ACM Symposium on Principles of *Distributed* Computing) — a
+different venue; no fact here derives from it.
 
 ## Primary official sources
 
 | # | Source URL | What it verifies | Access date |
 |---|---|---|---|
-| 1 | https://2026.sigmod.org/calls_papers_pods_research.shtml | PODS 2026 research call: two submission cycles, `acmsmall,review,anonymous` format, 15 pages + unlimited references + appendix, lightweight double-anonymous review, COI-at-submission | 2026-07-09 |
-| 2 | https://2026.sigmod.org/calls_papers_important_dates.shtml | PODS 2026 Important Dates: Cycle 1 (abstract 3 Jun 2025, paper 10 Jun 2025), Cycle 2 (abstract 3 Dec 2025, paper 10 Dec 2025); all 11:59pm AoE | 2026-07-09 |
-| 3 | https://2026.sigmod.org/ | PODS 2026 co-located with SIGMOD, Bengaluru, India, 31 May - 5 Jun 2026 | 2026-07-09 |
-| 4 | https://2027.sigmod.org/calls_papers_important_dates.shtml | PODS 2027 Important Dates: Cycle 1 (abstract 23 May 2026, paper 30 May 2026), Cycle 2 (abstract+COI 10 Oct 2026, paper 17 Oct 2026, feedback 10-17 Dec 2026, notify 19 Jan 2027, revision 19 Feb 2027, final 12 Mar 2027) | 2026-07-09 |
-| 5 | https://2027.sigmod.org/ | PODS 2027 co-located with SIGMOD, Huntington Beach, California, USA, 13-19 Jun 2027 | 2026-07-09 |
+| 1 | https://2026.sigmod.org/calls_papers_pods_research.shtml | PODS 2026 research call: two submission cycles, `acmsmall,review,anonymous` format, 15 pages + unlimited references + appendix, lightweight double-anonymous review, COI-at-submission | 2026-12-27 |
+| 2 | https://2026.sigmod.org/calls_papers_important_dates.shtml | PODS 2026 Important Dates: Cycle 1 (abstract 3 Jun 2025, paper 10 Jun 2025), Cycle 2 (abstract 3 Dec 2025, paper 10 Dec 2025, rebuttal 26-29 Jan 2026, initial notification 8 Feb 2026, revision 22 Feb 2026, final 1 Mar 2026); all 11:59pm AoE | 2026-12-27 |
+| 3 | https://2026.sigmod.org/ | PODS 2026 co-located with SIGMOD, Bengaluru, India, 31 May - 5 Jun 2026 | 2026-12-27 |
+| 4 | https://2027.sigmod.org/calls_papers_pods_research.shtml and https://2027.sigmod.org/calls_papers_important_dates.shtml | PODS 2027 call and dates: Cycle 1 (abstract 23 May 2026, paper 30 May 2026, final 1 Sep 2026); Cycle 2 (abstract **3 Dec 2026**, paper **10 Dec 2026**, rebuttal 26-29 Jan 2027, initial notification 8 Feb 2027, revision 22 Feb 2027, final 1 Mar 2027); same format and appendix rule; the page says both "double-blind" and "double-anonymous". The 10/17 Oct 2026 dates on the same page belong to a SIGMOD round. | 2026-12-27 |
+| 5 | https://2027.sigmod.org/ | PODS 2027 co-located with SIGMOD, Huntington Beach, California, USA, 13-18 Jun 2027 | 2026-12-27 |
 | 6 | https://dl.acm.org/journal/pacmmod/pods | PACMMOD PODS track: PODS research papers publish in Proceedings of the ACM on Management of Data, invited for presentation at PODS | 2026-07-09 |
 | 7 | https://easychair.org/cfp/PODS2026 (public EasyChair CFP listing; replaces the login-only `easychair.org/my/conference?conf=pods2026`, which now returns 404 to anonymous readers; re-read 2026-11-23) | PODS 2026 submission portal is EasyChair (`pods2026`): the listing names the submission link https://easychair.org/conferences/?conf=pods2026 (sign-in required) | 2026-07-09; re-read 2026-11-23 |
-| 8 | https://sigmod.org/pods-home/acm-pods-alberto-o-mendelzon-test-of-time-award/ | ACM PODS Alberto O. Mendelzon Test-of-Time Award (established 2007; paper published in PODS proceedings ten years prior) | 2026-07-09 |
+| 8 | https://sigmod.org/pods-home/acm-pods-alberto-o-mendelzon-test-of-time-award/ | ACM PODS Alberto O. Mendelzon Test-of-Time Award (established 2007; paper published in PODS proceedings ten years prior) | 2026-12-27 |
 | 9 | https://sigmod.org/pods-home/pods-best-paper-awards/ | PODS Best Paper Award; Best Newcomer Award (1997-2008) replaced by Best Student Paper Award from PODS 2009 | 2026-07-09 |
-| 10 | https://2026.sigmod.org/org_pods_pc.shtml | PODS 2026 PODS Program Committee page (PC Chair Ke Yi, HKUST) | 2026-07-09 |
+| 10 | https://2026.sigmod.org/org_pods_pc.shtml | PODS 2026 PODS Program Committee page (PC Chair Ke Yi, HKUST) | 2026-12-27 |
 | 11 | https://databasetheory.org/taxonomy/term/17 | Community CFP mirror and scope statement for PODS (theoretical foundations of data management) | 2026-07-09 |
+| 12 | https://2028.sigmod.org/calls/pods-research/ | PODS 2028 research call: scope, EasyChair `pods2028`, new per-author submission limits, `acmsmall,review,anonymous` format, 15 pages plus unlimited references plus appendix at submission, double-blind rules, COI list at submission, no cycle-1-to-cycle-2 resubmission without invitation, author list frozen at the full-paper deadline, ACM authorship policy incl. generative AI, both cycles' dates | 2026-12-27 |
+| 13 | https://2028.sigmod.org/ and https://2028.sigmod.org/calls/dates/ | PODS 2028 with SIGMOD in Seoul, Korea, June 17-23, 2028; combined dates table (all 11:59 PM AoE) | 2026-12-27 |
+| 14 | https://2028.sigmod.org/org/conference/ and https://2028.sigmod.org/org/pods-pc/ | PODS 2028 General Chair Yufei Tao (CUHK); PODS 2028 Program Chair Sara Cohen (Hebrew University of Jerusalem); PC members "will be announced soon" | 2026-12-27 |
+| 15 | https://2027.sigmod.org/org_pods_pc.shtml and https://2027.sigmod.org/org_conference_officers.shtml | PODS 2027 Program Chair Dan Olteanu (University of Zurich) with the full PC list; General Chair Yufei Tao | 2026-12-27 |
+| 16 | https://2027.sigmod.org/calls_papers_sigmod_research.shtml | SIGMOD (not PODS) research call, read to separate the two: accept/reject/revision categories, one-year embargo on rejected papers, and ACM's 2027 open-access charge of $500 (ACM/SIG members) or $750 (non-members) for authors outside ACM Open | 2026-12-27 |
+| 17 | https://easychair.org/conferences/?conf=pods2028 | PODS 2028 EasyChair sign-in page, open for new submissions | 2026-12-27 |
+| 18 | https://2028.sigmod.org/calls/sigmod-research/ | SIGMOD (not PODS) 2028 research call, read because it restates two ACM-wide policies: authors outside ACM Open pay an article processing charge (no 2028 rate given), and AI used to conduct research must be described in the methods section | 2026-12-27 |
 
-## Verified 2026/2027-cycle facts used in skills
+## Verified 2026-2028 facts used in skills
 
-- **PODS 2026 is the 45th edition** (PODS 2025 was the 44th, per the "Companion of the 44th
-  Symposium on Principles of Database Systems", ACM DL DOI 10.1145/3722234). PODS 2026 was held with
-  SIGMOD in **Bengaluru, India, 31 May - 5 June 2026** (source 3). As of the 2026-07-09 access date
-  this edition has already taken place, so the live *next* target is **PODS 2027**.
-- **PODS runs multiple submission cycles per year.** PODS 2026 had **two** cycles: Cycle 1
-  (abstract **3 Jun 2025**, full paper **10 Jun 2025**; rebuttal 29 Jul - 1 Aug 2025; initial
-  notification 11 Aug 2025; revision submission 25 Aug 2025; final notification 1 Sep 2025) and
-  Cycle 2 (abstract **3 Dec 2025**, full paper **10 Dec 2025**; later phases follow the same shape
-  a season later — exact Cycle-2 rebuttal/notification dates 待核实) (sources 1, 2).
-- **PODS 2027 (46th edition)** is co-located with SIGMOD in **Huntington Beach, California, USA,
-  13-19 June 2027** (source 5). Two cycles: Cycle 1 (abstract **23 May 2026**, paper **30 May
-  2026**; rebuttal 29 Jul - 1 Aug 2026; initial notification 11 Aug 2026; revision 25 Aug 2026;
-  final 1 Sep 2026) and Cycle 2 (abstract+COI **10 Oct 2026**, paper **17 Oct 2026**; author
-  feedback 10-17 Dec 2026; notification accept/reject/revision **19 Jan 2027**; revised paper 19 Feb
-  2027; final notification **12 Mar 2027**) (source 4). **As of 2026-07-09, PODS 2027 Cycle 1 has
-  closed and Cycle 2 (10/17 Oct 2026) is the live upcoming deadline.**
+- **PODS 2028** meets with SIGMOD in **Seoul, Korea, June 17-23, 2028** (sources 12-14). Two cycles,
+  all deadlines 11:59 PM AoE:
+
+  | Step | Cycle 1 | Cycle 2 |
+  |---|---|---|
+  | Abstract | May 26, 2027 | Dec 1, 2027 |
+  | Full paper | Jun 2, 2027 | Dec 8, 2027 |
+  | Rebuttal | Jul 26-29, 2027 | Jan 24-27, 2028 |
+  | Initial notification | Aug 11, 2027 | Feb 9, 2028 |
+  | Revision submission | Aug 25, 2027 | Feb 23, 2028 |
+  | Final notification | Sep 1, 2027 | Mar 1, 2028 |
+
+- **PODS 2027 (46th edition)** meets with SIGMOD in **Huntington Beach, California, June 13-18, 2027**
+  (sources 4, 5). Cycle 1: abstract 23 May, paper 30 May, rebuttal 29 Jul - 1 Aug, initial notification
+  11 Aug, revision 25 Aug, final 1 Sep 2026. Cycle 2: abstract **3 Dec 2026**, paper **10 Dec 2026**,
+  rebuttal 26-29 Jan, initial notification 8 Feb, revision 22 Feb, final **1 Mar 2027**. Submission is
+  closed for both. Program Chair: Dan Olteanu (source 15).
+- **PODS 2026 (45th edition)** met with SIGMOD in **Bengaluru, India, 31 May - 5 June 2026** (source 3).
+  Cycle 1: abstract 3 Jun, paper 10 Jun, final 1 Sep 2025. Cycle 2: abstract 3 Dec, paper 10 Dec 2025,
+  rebuttal 26-29 Jan, initial notification 8 Feb, revision 22 Feb, final 1 Mar 2026 (sources 1, 2).
+  Program Chair: Ke Yi (HKUST).
+- Edition numbers (45th, 46th) are counted from PODS 2025 as the 44th, per the title of its ACM
+  companion volume read on 2026-07-09; the conference sites read on 2026-12-27 do not number editions.
+- **New in 2028: per-author limits.** An author may appear on at most **3** submissions per cycle and
+  **5** over both cycles. Excess papers, last-registered abstracts first, are rejected without review
+  (source 12).
 - **Format is the ACM `acmart` class in the `acmsmall` review-anonymous variant:**
   `\documentclass[acmsmall,review,anonymous]{acmart}`. A submission may be **up to 15 pages, not
   including references**, plus **unlimited references**, plus a **clearly marked appendix of
-  unlimited length incorporated at submission time**; **online/external appendices are not
-  allowed** (source 1). This replaced the older two-column `sigconf` 12-page style; the change
-  aligns PODS with the PACMMOD publication format.
-- **Review is lightweight double-anonymous:** author names and institutions omitted, self-references
-  in the third person; a list of conflicts of interest is declared at submission (source 1). PODS
-  moved to double-anonymous from a long single-blind tradition in recent editions (the exact first
-  double-anonymous edition is **待核实**).
-- **Each cycle has two reviewing rounds with a revision/shepherd step.** Decisions are
-  **accept / reject / revision** (a revision may be minor or major); a revision is invited, the
-  authors have a bounded window to submit a revised version, and a shepherd judges whether the
-  revision is satisfactory (sources 1, 2; decision-category wording cross-checked against the joint
-  SIGMOD/PODS process — PODS-specific phrasing 待核实).
+  unlimited length incorporated at submission time** and **read at the discretion of the program
+  committee**. Longer or off-format papers risk rejection without consideration of their merits
+  (sources 1, 4, 12). The 2026 call added that "online appendices are not allowed"; the 2027 and 2028
+  calls drop that sentence but keep the appendix-at-submission rule.
+- **Review is double-blind:** names and institutions omitted; own related work in the third person; no
+  acknowledgements, grant numbers, or links to submitted papers in public repositories. Authors may
+  still post drafts on the web and give talks. A list of potential conflicts of interest is provided at
+  submission (source 12). All three calls say
+  "double-blind"; the 2026 one also says "lightweight double-anonymous" and the 2027 one
+  "double-anonymous". The first double-anonymous edition is **待核实**.
+- **Each cycle has a rebuttal phase of four calendar days, an initial notification, a revision
+  submission two weeks later, and a final notification** (sources 1, 4, 12). The PODS calls state no
+  length limit for the rebuttal, no minor/major split, and no shepherd.
+- **Resubmission:** a paper rejected in the first cycle of PODS 2028 may not go to the second cycle
+  unless the notification explicitly invites it. Papers must be unpublished and not under review
+  elsewhere, and the author list is frozen at the full-paper deadline (source 12). The one-year embargo
+  is a **SIGMOD** research-track rule (source 16), not stated in any PODS call read.
+- **Generative AI:** the 2028 call requires adherence to the ACM policy on authorship, "including its
+  rules on the use of generative AI tools" (source 12). The policy page itself returned HTTP 403; the
+  SIGMOD 2028 call restates it (source 18): when AI is used to conduct the research, "the specific
+  use(s) of AI tools must be described in detail in the methods section of the Work"; help with writing
+  needs no disclosure; AI tools cannot be authors.
 - **Publication venue is the PODS track of PACMMOD** (Proceedings of the ACM on Management of Data);
   PODS 2024 papers appear in PACMMOD Vol 2 (issues N2 and N5), PODS 2025 in PACMMOD Vol 3 N2 (source
   6). Accepted PODS-track articles are invited for presentation at the PODS symposium.
 - **The ACM PODS Alberto O. Mendelzon Test-of-Time Award**, established by the PODS Executive
   Committee in 2007, honors a PODS paper published ten years earlier with the most impact; the 2025
-  award went to "Joins via Geometric Resolutions" (PODS 2015) (source 8). A **PODS Best Paper Award**
+  award went to "Joins via Geometric Resolutions" (PODS 2015) and the 2026 award to "FAQ: Questions
+  Asked Frequently" (PODS 2016) (source 8). A **PODS Best Paper Award**
   and a **Best Student Paper Award** (which replaced the 1997-2008 Best Newcomer Award in 2009) are
   also given (source 9).
-- **PODS 2026 PODS PC Chair: Ke Yi (HKUST)** (source 10). Chairs rotate per edition; the **PODS 2027
-  PC Chair roster is 待核实**.
-- **Resubmission policy:** recent SIGMOD/PODS policy prohibits resubmitting research-track work that
-  was rejected within roughly the prior year of cycles; the exact PODS 2026/2027 wording (and any
-  cross-cycle carry rule for a *revision* decision) is **待核实** on the current call.
+- **Chairs rotate per edition:** Ke Yi (2026), Dan Olteanu (2027), Sara Cohen (2028) (sources 10, 14, 15).
 
 ## PODS is a theory symposium: what "artifact" and "experiments" mean here
 
@@ -99,18 +129,49 @@ badges. The analogue this pack adapts:
 - "Experiments" are **worst-case/average-case analyses, tight bounds, and separations** — with the
   occasional empirical validation where a paper claims practicality. See `pods-experiments`.
 
-## No editor-in-chief; no APC in the systems sense
+## No editor-in-chief; open-access charge
 
-PODS has **no standing editor-in-chief**; the rotating leadership is the per-edition PODS PC Chair
-and the PODS General/Steering officers appointed with ACM SIGMOD and SIGACT. PACMMOD is an
-open-access ACM journal; the cost model is conference registration and at least one author presents
-the accepted paper.
+PODS has **no standing editor-in-chief**; the rotating leadership is the per-edition PODS Program Chair
+and General Chair. PACMMOD is an open-access ACM journal. The PODS calls say nothing about an article
+processing charge. The co-located SIGMOD 2028 call says authors outside ACM Open institutions must pay
+one unless ACM grants a waiver, but gives no rate (source 18); the SIGMOD 2027 call quotes ACM's 2027
+rates, $500 members and $750 non-members (source 16). PODS authors outside ACM Open should ask the
+proceedings chair what applies and at what rate for 2028 (待核实).
 
 ## Still cycle-volatile (verify every year)
 
-- Number of submission cycles and every abstract/paper/rebuttal/notification/revision date and AoE cutoff.
-- The exact page budget and which `acmart` variant/revision the current call requires.
-- Decision-category wording, the revision/shepherd mechanics, and any cross-cycle resubmission rule.
-- Whether double-anonymity is "lightweight" and exactly what author-identifying material is barred.
-- PODS 2026/2027 full PC rosters beyond the named PC Chair (**待核实**), and any generative-AI use
-  disclosure policy (**待核实**).
+- Every abstract/paper/rebuttal/notification/revision date, the number of cycles, and per-author limits.
+- The exact page budget and which `acmart` variant the current call requires.
+- What a revision invitation asks for, and any cross-cycle resubmission rule.
+- What author-identifying material is barred.
+- The PODS 2028 PC roster (not announced on 2026-12-27) and the APC rate for 2028 papers (**待核实**).
+
+## Machine-readable submission rules
+
+Compiled from the prose above for tools/preflight.py; the prose is authoritative and
+python3 tools/venue_rules.py --check fails if the two disagree.
+
+```json
+{
+  "schema": "ajs-preflight-rules/1",
+  "venue": "PODS 2028",
+  "verified": "2026-12-27",
+  "rules": {
+    "main_text_pages_max": {"value": 15, "source": "https://2028.sigmod.org/calls/pods-research/", "note": "PODS 2028 research paper; excludes references and the clearly marked appendix; longer papers risk rejection without consideration"},
+    "page_limit_includes_references": {"value": false, "source": "https://2028.sigmod.org/calls/pods-research/"},
+    "review_mode": {"value": "double-blind", "source": "https://2028.sigmod.org/calls/pods-research/", "note": "no names, institutions, acknowledgements, grant numbers, or links to submitted papers in public repositories"},
+    "template": {"value": "\\documentclass[acmsmall,review,anonymous]{acmart}", "source": "https://2028.sigmod.org/calls/pods-research/"},
+    "portal": {"value": "EasyChair (https://easychair.org/conferences/?conf=pods2028); abstract due a week before the paper", "source": "https://2028.sigmod.org/calls/pods-research/"},
+    "supplement_policy": {"value": "clearly marked appendix of unlimited length, incorporated at submission time, read at the discretion of the program committee", "source": "https://2028.sigmod.org/calls/pods-research/"},
+    "preprint_policy": {"value": "drafts may be posted on the web and talks given; no links to them from the submission; must be unpublished and not under review elsewhere", "source": "https://2028.sigmod.org/calls/pods-research/"},
+    "llm_policy": {"value": "ACM policy on authorship applies, including its rules on the use of generative AI tools", "source": "https://2028.sigmod.org/calls/pods-research/", "note": "the PODS call does not restate the rules (see conditional_statements); the ACM policy page refused the fetch on 2026-12-27 (HTTP 403)"},
+    "separate_upload_statements": {"value": ["conflict_of_interest"], "source": "https://2028.sigmod.org/calls/pods-research/", "note": "list of potential conflicts of interest provided at the moment of submission, not in the manuscript"},
+    "conditional_statements": {"value": ["ai_use_disclosure"], "source": "https://2028.sigmod.org/calls/sigmod-research/", "note": "if AI was used to conduct the research, ACM policy wants the uses described in the methods section; writing help exempt. The PODS call makes the ACM policy binding; its text is as restated in the SIGMOD 2028 call"},
+    "required_statements": {"value": null, "note": "the PODS 2028 call requires no named statement inside the manuscript (read 2026-12-27)"},
+    "abstract_words_max": {"value": null, "note": "not stated in the PODS 2028 call (read 2026-12-27)"},
+    "reference_style": {"value": null, "note": "not stated in the PODS 2028 call beyond the acmart class (read 2026-12-27)"},
+    "apc": {"value": null, "note": "not stated in the PODS 2028 call (read 2026-12-27)"},
+    "data_code_policy": {"value": null, "note": "the PODS 2028 call states no artifact or data policy (read 2026-12-27)"}
+  }
+}
+```

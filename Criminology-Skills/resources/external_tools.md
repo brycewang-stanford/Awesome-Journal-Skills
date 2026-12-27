@@ -1,7 +1,7 @@
 # External Tools & Resources for Criminology-Style Research
 
-Data sources, software, and packages useful when preparing a submission to *Criminology* (the ASC /
-Wiley flagship). *Criminology* is **interdisciplinary** and **theory-forward**: a submission may be
+Data sources, software, and packages useful when preparing a submission to *Criminology* (the ASC
+flagship; Wiley through 2026, Taylor & Francis from January 2027). *Criminology* is **interdisciplinary** and **theory-forward**: a submission may be
 quantitative, qualitative, or mixed-methods, drawing on sociology, psychology, economics, public
 health, geography, and the criminal-legal system. Match tools to your design. Check licenses, IRB,
 and data-use agreements before use, and verify any *Criminology*-specific policy in
@@ -71,10 +71,11 @@ and data-use agreements before use, and verify any *Criminology*-specific policy
 ## 4. Transparency, preregistration & replication
 - Preregistration / pre-analysis plans: **OSF Registries**, AsPredicted. Wiley's current Author
   Compliance Tool row for *Criminology* says it **does not accept preprints**, so do not post a
-  manuscript preprint unless the live Wiley guidance changes.
+  manuscript preprint unless the journal confirms a new rule. The Taylor & Francis position from January 2027
+  was not readable on 2026-12-27.
 - Replication and restricted-data archiving: **ICPSR / NACJD** (incl. controlled-access deposits)
-- Wiley **Open Science / Open Research Badges** (Open Data, Open Materials, Preregistered) — see
-  `crim-data-and-transparency`; badge prompts depend on the live submission portal
+- **Open-science badges** (Open Data, Open Materials, Preregistered) were a Wiley program — see
+  `crim-data-and-transparency`; do not assume they continue under Taylor & Francis
 
 ## 5. Figures & exhibits
 - Age–crime curves, trajectory-group plots, survival/recidivism curves, coefficient/forest plots,
@@ -86,13 +87,13 @@ and data-use agreements before use, and verify any *Criminology*-specific policy
   form of APA; fall back to **APA 6th** for anything unspecified), author-date
 - Prepare an **anonymized main document** plus a **separate title page**; use **bias-free, person-first
   language** for justice-involved populations (per APA guidance)
-- Typesetting: LaTeX (TeX Live / MacTeX, Overleaf) or Word; submit via the official ASC/Wiley online
-  submission link
+- Typesetting: LaTeX (TeX Live / MacTeX, Overleaf) or Word; submit through the link shown on
+  the ASC journal page (publisher changes in January 2027)
 
 ## 7. Cautions
 1. **Verify volatile specifics** (length/abstract caps, portal prompts, editor text, and article-type
-   details) on the official Wiley/ASC pages at upload. The source map records current ACT facts for
-   review model, APC, ORCID, data-policy field, and preprints.
+   details) on the official ASC and Taylor & Francis pages at upload. The source map records the last
+   Wiley-era facts for review model, APC, ORCID, data policy, and preprints.
 2. **Mind the dark figure** — UCR/NIBRS (reported crime), NCVS (victimization), and self-report capture
    different things; triangulate and state which construct you measure.
 3. **Restricted data** — many criminology datasets (NACJD restricted-use, juvenile records) require DUAs

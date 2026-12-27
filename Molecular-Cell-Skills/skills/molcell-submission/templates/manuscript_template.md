@@ -17,24 +17,26 @@
 2. [Affiliation]
 \* Lead Contact: [name, email]  ·  ORCIDs: [...]
 
-## Highlights (3–4 bullets, each ≤ 85 characters incl. spaces)
+## Highlights (revision/final stage; three or four, each ≤ 85 characters incl. spaces)
 - [Actor does molecular action on substrate]            (__ chars)
 - [Mechanism: residue/interface/step drives process]    (__ chars)
 - [Point mutant uncouples activity from outcome]        (__ chars)
 - [Physiological consequence for the process]           (__ chars)
 
-## eTOC / In Brief blurb (~50 words, third person)
+## eTOC / In Brief blurb (revision/final stage; ≤50 words, third person)
 > [Author et al.] show that [plain-language molecular finding]. [One sentence of mechanism in accessible
 > terms.] [One sentence on why it matters for the process or for disease.] Never "we".
 
 ## Graphical Abstract
-> Single panel; left→right or top→bottom cause → mechanism → effect; minimal text; RGB; colorblind-safe.
+> Single panel; left→right or top→bottom cause → mechanism → effect; minimal text; 1200 × 1200 px at 300 dpi; colorblind-safe.
 > Describe here for the designer: [top state] → [mechanism icon] → [outcome].
 
-## Summary (single unstructured paragraph, ~150 words; no citations, no subheadings)
+## Summary (single unstructured paragraph, ≤150 words; no citations, no subheadings)
 [Molecular context/stakes.] [Gap/question.] [What we did + the mechanism, named at the molecular level,
 with ≥1 quantified result and the orthogonal evidence.] [Physiological consequence for a molecular-biology
 readership.]
+
+**Keywords:** [up to 10, separated by commas]
 
 ---
 
@@ -62,6 +64,32 @@ readership.]
 > Interpret, don't recap. State the molecular model, exclude the main alternative, state limitations,
 > end on the mechanistic significance / open molecular question.
 
+### Limitations of the Study
+[Required subsection of the Discussion in the final files: what the evidence does not show.]
+
+## Resource Availability
+> Main-text section, after the Discussion and before the Acknowledgments (not inside STAR Methods).
+- **Lead Contact:** [Name, email — one person, who is also a corresponding author]. Requests for resources/reagents go to the Lead Contact.
+- **Materials Availability:** [How unique reagents are shared — Addgene/MTA — or "did not generate new unique reagents."]
+- **Data and Code Availability:**
+  - [DATA] [...] deposited at [GEO/PDB+EMDB/PRIDE]; accession numbers in the Key Resources Table.
+  - [CODE] All original code deposited at [Zenodo/Mendeley Data]; DOIs in the Key Resources Table. / No original code.
+  - [ADDITIONAL] Any additional information is available from the Lead Contact upon request.
+
+## Acknowledgments
+[Thanks; all funding sources with grant numbers.]
+
+## Author Contributions
+[Who did what.]
+
+## Declaration of Interests
+[Statement matching the declaration of interests form.]
+
+## Declaration of Generative AI and AI-Assisted Technologies in the Manuscript Preparation Process
+[Only if used in preparing the manuscript: tool, purpose, and author responsibility.]
+
+> In the submitted file, figure legends (below) and tables come next, then STAR Methods, then References.
+
 ---
 
 ## STAR Methods
@@ -83,14 +111,6 @@ readership.]
 | [sgRNA/primer/probe sequence] | This paper | N/A |
 | **Recombinant DNA** | | Addgene #______ |
 | **Software and Algorithms** | | RRID:SCR______ / DOI |
-
-### Resource Availability
-- **Lead Contact:** [Name, email]. Requests for resources/reagents go to the Lead Contact.
-- **Materials Availability:** [How unique reagents are shared — Addgene/MTA — or "did not generate new unique reagents."]
-- **Data and Code Availability:**
-  - [DATA] [...] deposited at [GEO/PDB+EMDB/PRIDE]; accession numbers in the Key Resources Table.
-  - [CODE] All original code deposited at [Zenodo/Mendeley Data]; DOIs in the Key Resources Table. / No original code.
-  - [ADDITIONAL] Any additional information is available from the Lead Contact upon request.
 
 ### Experimental Model and Subject Details
 [Organisms/strains/cell lines: sex, age, source, passage, authentication, mycoplasma; expression hosts;

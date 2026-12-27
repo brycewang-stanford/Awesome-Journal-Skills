@@ -19,8 +19,8 @@ GEB is read across the game-theory community — economics, political science, b
 Format facts that shape the writing:
 
 - **Abstract must not exceed 250 words** — concise and factual; state the contribution and the main result, not just the topic.
-- **References:** no strict style is imposed at submission as long as it is **consistent**; the published style is **elsarticle-num**. (Avoid mixing styles.)
-- **Generative-AI use** must be disclosed in a section titled *"Declaration of generative AI and AI-assisted technologies..."* (待核实 — Elsevier uses both "...in the writing process" and "...in the manuscript preparation process"; copy the exact heading from the live Guide for Authors), placed **before the reference list** (basic grammar/spell tools exempt) — keep the prose your own and the declaration accurate.
+- **References:** no strict style is imposed at submission as long as it is **consistent**; the published style is **author-year** (`elsarticle-harv`), not numbered. (Avoid mixing styles.)
+- **Generative-AI use** must be disclosed in a new section placed **before the reference list**. Elsevier's current heading is *"Declaration of generative AI and AI-assisted technologies in the manuscript preparation process"*; copy the exact wording from the live Guide for Authors (basic grammar/spell tools exempt) — keep the prose your own and the declaration accurate.
 - This is a **late-stage** skill: polish only once theorems, assumptions, and (if any) experiments are settled.
 
 ## The introduction arc (GEB template)
@@ -72,7 +72,7 @@ GEB publishes both proofs and lab evidence, and each lane has its own exposition
 【Abstract】states the result + ≤250 words? [Y/N] — fix: ...
 【Intro arc】question / why-open / result / key idea / scope present? [Y/N each]
 【Result stated early】in words then formally? [Y/N]
-【References】consistent (elsarticle-num target)? [Y/N]
+【References】consistent (author-year / elsarticle-harv target)? [Y/N]
 【AI declaration】needed? present + placed before references? [Y/N / NA]
 【Next step】geb-replication-and-data-policy or geb-review-process
 ```

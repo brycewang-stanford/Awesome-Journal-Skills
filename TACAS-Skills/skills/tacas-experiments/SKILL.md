@@ -26,7 +26,7 @@ artifact** (mandatory for tool papers).
   how you validated answers (cross-checking against a reference tool, witness validation, known
   expected verdicts), and disclose any incorrect results rather than hiding them.
 - **Reproduce in the artifact.** Every table and figure must regenerate from a script in the artifact
-  on the **clean ETAPS VM**; a tool paper whose numbers cannot be reproduced fails the mandatory
+  on the **TACAS VM or in your Docker image**; a tool paper whose numbers cannot be reproduced fails the mandatory
   artifact evaluation and endangers the paper.
 - **Bound external validity.** Say which languages, property classes, or system sizes the results
   cover, and name the ones they do not.

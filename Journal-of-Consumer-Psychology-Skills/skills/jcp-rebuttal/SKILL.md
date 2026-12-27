@@ -70,5 +70,5 @@ At a process journal, you rarely win an R&R by argument alone. The strongest JCP
 【Alternatives ruled out】how (design/data)
 【Disagreements】where, with what evidence, aligned with editor
 【Tone check】concise, respectful, non-defensive? [Y/N]
-【Next step】resubmit via ScholarOne; if reject, jcp-review-process to reroute
+【Next step】resubmit via Wiley Research Exchange with the link to the online data; if reject, jcp-review-process to reroute
 ```

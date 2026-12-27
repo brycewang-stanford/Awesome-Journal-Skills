@@ -78,7 +78,7 @@
 - **Author Contributions:** [Contributorship; who had full data access and vouches for the analysis.]
 - **Conflict of Interest Disclosures:** [All authors.]
 - **Funding/Support and Role of the Funder/Sponsor:** [Source; role in design/conduct/analysis/decision to publish.]
-- **Data Sharing Statement:** [What data/documents, when, with whom, by what mechanism.]
+- **Data Sharing Statement:** [Entered in the submission system, not required here. Prepare: what data/documents, when, with whom, by what mechanism.]
 - **Acknowledgments:** [Non-author contributors, with permission.]
 
 ## References

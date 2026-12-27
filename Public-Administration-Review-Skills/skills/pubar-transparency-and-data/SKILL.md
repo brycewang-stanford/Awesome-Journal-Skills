@@ -6,7 +6,7 @@ description: Use when preparing the transparency / reproducibility materials for
 # Transparency & Data Policy (pubar-transparency-and-data)
 
 PAR **endorses the Center for Open Science's Transparency and Openness Promotion (TOP) Guidelines** and
-has adopted transparency standards for authors (检索于 2026-06；以官网为准). Build the materials as you
+has adopted transparency standards for authors (检索于 2026-12-27；以官网为准). Build the materials as you
 go so a transparency request at review or acceptance does not stall the paper.
 
 ## When to trigger
@@ -18,17 +18,18 @@ go so a transparency request at review or acceptance does not stall the paper.
 
 ## What PAR's TOP standards cover (verify current wording)
 
-1. **Data & materials citation.** Cite all research materials and data sources used, with persistent
+1. **Data & materials citation (required).** Cite all research materials and data sources used, with persistent
    identifiers where available — treat data as a citable research output.
 2. **Data sharing.** PAR encourages depositing data in an appropriate repository — **Dataverse** for
-   quantitative data, the **Qualitative Data Repository (QDR)** for qualitative data — with a
-   data-availability statement in the manuscript.
+   quantitative data, the **Qualitative Data Repository (QDR)** for qualitative data. This is
+   encouragement, not a mandate; no page read makes a data-availability statement compulsory, but
+   drafting one is good practice.
 3. **Reporting documentation.** PAR recommends documenting research design, data preparation, and
    analysis decisions in a **supplementary document**, following the relevant reporting standard where
    applicable (e.g., CONSORT for experiments, STROBE for observational, PRISMA for reviews, COREQ for
    qualitative).
-4. **Pre-registration.** Pre-registration of studies and/or analysis plans is supported, and
-   **badges** may be available — register *before* data collection/analysis (see `pubar-research-design`).
+4. **Pre-registration.** PAR takes no strong position on pre-registration but awards a **badge** for it
+   (badges also exist for open data and open materials) — register *before* data collection/analysis (see `pubar-research-design`).
 
 ## Build-as-you-go checklist
 

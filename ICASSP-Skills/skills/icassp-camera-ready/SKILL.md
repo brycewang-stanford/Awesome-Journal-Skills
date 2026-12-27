@@ -1,12 +1,12 @@
 ---
 name: icassp-camera-ready
-description: Use when preparing an accepted ICASSP paper for IEEE Xplore publication, covering the final 4+1 PDF, IEEE PDF eXpress validation, the IEEE electronic copyright form, integrating reviewer-requested fixes without changing the accepted claim, registration and in-person presentation, and choosing open-access options for the proceedings paper.
+description: Use when preparing an accepted ICASSP paper for IEEE Xplore publication, covering the final 4+1 PDF, embedded fonts and IEEE PDF requirements, the IEEE electronic copyright form, integrating reviewer-requested fixes without changing the accepted claim, registration and in-person presentation, and the difference between the proceedings and OJSP routes.
 ---
 
 # ICASSP Camera Ready
 
-Use this after acceptance. Reopen the current ICASSP camera-ready instructions, the IEEE author
-kit, PDF eXpress, the copyright-form flow, and the registration and presentation pages before
+Use this after acceptance. Reopen the current ICASSP camera-ready instructions, the paper kit,
+the copyright-form flow, and the registration and presentation pages before
 advising authors. Because ICASSP is single-blind, there is **no de-anonymization step** — the
 work is mostly compliance and polishing, not identity restoration.
 
@@ -14,9 +14,11 @@ work is mostly compliance and polishing, not identity restoration.
 
 - Apply the final format. ICASSP stays at the **4+1** shape for camera-ready in recent cycles;
   confirm the current page rule rather than assuming an extra page appeared.
-- Run the final PDF through **IEEE PDF eXpress** to produce an Xplore-compatible file with fonts
-  embedded; the portal rejects non-conforming PDFs.
-- Complete the **IEEE electronic copyright form (eCF)**; without it the paper cannot enter Xplore.
+- Meet the kit's IEEE PDF requirements: all fonts embedded and subset, no security settings, no page
+  numbers. The ICASSP 2026 and 2027 pages do not mention PDF eXpress; use it only if the acceptance
+  email asks for it.
+- Complete the **IEEE electronic copyright form (eCF)**, linked from the confirmation page after the
+  final upload (2027: accepted papers only); without it the paper cannot enter Xplore.
 - Fold in reviewer and committee fixes **without changing the accepted contribution** beyond
   normal clarification — camera-ready is not a place to add a new claim the reviewers never saw.
 - Confirm the title, author list, affiliations, and metadata exactly match what registration and
@@ -27,8 +29,9 @@ work is mostly compliance and polishing, not identity restoration.
 | Element | Submission | Camera-ready |
 |---|---|---|
 | Author block | Present (single-blind) | Unchanged — verify spelling, order, affiliations |
-| Acknowledgements / funding | Optional, page 5 | Add or finalize on page 5 |
-| PDF validation | eXpress pass to upload | eXpress pass again on the final file |
+| Acknowledgements / funding | Funding disclosed when there is any; may sit on page 5 | Finalize |
+| Statements | Conflict of interest and ethical standards present | Still present; add AI disclosure if it applies |
+| PDF check | Portal staff inspect the file | Fonts embedded again on the final file |
 | Copyright | Not yet | IEEE eCF signed and attached |
 | Reviewer fixes | n/a | Integrated within the accepted claim |
 | Data/code links | May be present | Finalize public, citable links |
@@ -43,8 +46,10 @@ equation, apply exactly that and nothing broader.
 
 ## Registration and presentation
 
-- ICASSP requires **in-person presentation by a registered author**; at least one author must
-  register, and a no-show can jeopardize the paper's inclusion or indexing.
+- ICASSP requires **in-person presentation by an author**. One author must register at a non-student
+  author rate by the author deadline (2027: 10 February), and one registration covers up to four
+  papers. Missing the deadline withdraws the paper; a paper nobody presents is not published on IEEE
+  Xplore. A proxy presenter needs advance approval from the technical program chairs.
 - Prepare both an oral and a poster fallback where the format is not yet fixed, and build slides
   or a poster that a signal-processing audience can read at a glance (one claim, the mechanism,
   the key metric).
@@ -53,8 +58,9 @@ equation, apply exactly that and nothing broader.
 
 ## Open-access and publication path
 
-- The standard proceedings paper is published in **IEEE Xplore**; ICASSP offers an **open-access
-  option** for the proceedings paper (confirm the fee and mechanics in the current kit).
+- The standard proceedings paper is published in **IEEE Xplore**, where it is free to read from 30 days
+  before the conference to its last day. No paid open-access option for a proceedings paper is
+  described on the 2027 pages.
 - If the work followed the **OJSP-ICASSP** track instead, publication is open-access in the IEEE
   Open Journal of Signal Processing and the paper is presented but **not** in the proceedings —
   a different copyright and camera-ready flow.
@@ -65,16 +71,16 @@ equation, apply exactly that and nothing broader.
 
 ```text
 [Camera-ready status] ready / needs fixes / blocked
-[Final package] PDF eXpress file / IEEE eCF / metadata / public artifacts
+[Final package] PDF with embedded fonts / IEEE eCF / metadata / public artifacts
 [Format] 4+1 confirmed for this cycle
 [Reviewer-change map] <concern -> exact final edit within accepted claim>
 [Registration] author registered / presentation format / demo fallback
-[Publication path] Xplore proceedings (+ open access?) / OJSP-ICASSP
+[Publication path] Xplore proceedings / OJSP-ICASSP
 ```
 
 ## Currency note
 
-The 4+1 camera-ready shape, PDF eXpress, and IEEE copyright flow were checked 2026-07-09 against
-ICASSP 2026 renderings (see `../../resources/official-source-map.md`). Registration pricing,
+The 4+1 shape, PDF rules, copyright flow, registration and no-show policy were read on 2026-12-27
+from the ICASSP 2027 pages (see `../../resources/official-source-map.md`). Registration pricing,
 copyright mechanics, and exact camera-ready dates change every cycle — confirm against the
 decision email and the current author kit.

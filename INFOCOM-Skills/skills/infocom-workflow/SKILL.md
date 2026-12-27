@@ -29,7 +29,7 @@ organizing-committee page rather than carrying a name forward.
   31 Jul 2026), within the 10-page / ≤9-page-of-text budget.
 - **Early-reject checkpoint (if the cycle runs one):** INFOCOM 2027 posts early-reject on 9 Oct
   2026 — a mid-cycle signal, not a final verdict.
-- **Notification:** final decision (INFOCOM 2026: 8 Dec 2025; 2027: 8 Dec 2026).
+- **Notification:** final decision (INFOCOM 2026: 8 Dec 2025; 2027: 8 Dec 2026, now past).
 - **Camera-ready:** eCF copyright, PDF eXpress validation, IEEE Xplore-compliant PDF (INFOCOM 2026:
   9 Jan 2026), plus author registration.
 - **Presentation:** at least one author registers and presents at the conference.
@@ -54,8 +54,9 @@ to a previous cycle's calendar.
 ## The single-summer calendar reality
 
 INFOCOM runs one annual research deadline in **late July**, with notification in **December** and
-the conference the following **May**. As of 2026-07-09, INFOCOM 2026 (Tokyo) is decided, so the
-live next target is **INFOCOM 2027** (Honolulu; abstract 24 Jul 2026, paper 31 Jul 2026). Two
+the conference the following **May** (the 2026 and 2027 pattern). As of 2026-12-27 the **INFOCOM
+2027** cycle (Honolulu; abstract 24 Jul 2026, paper 31 Jul 2026, decisions 8 Dec 2026) is closed and
+**no INFOCOM 2028 call is published** — treat the next deadline as unknown until ComSoc posts it. Two
 planning consequences:
 
 - **A near-miss on the July deadline costs a full year** at INFOCOM; a sibling flagship
@@ -76,7 +77,7 @@ planning consequences:
 
 ## Coordination notes
 
-- Assign one owner for the EDAS metadata/topic tags (they drive automated assignment) and another
+- Assign one owner for the EDAS metadata/topic tags (plus conflicts of interest) and another
   for the double-blind sweep; shared ownership is how both slip.
 - Archive the exact submitted PDF and the simulator/testbed configuration — the camera-ready must
   match, and any released artifact must reproduce it.

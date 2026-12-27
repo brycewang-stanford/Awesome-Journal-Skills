@@ -37,10 +37,10 @@ JAAR 的约束既不同于宗教学的专门刊，也不同于任何社会科学
 | 录用率 | **约 90% 拒稿**（每期约 8 篇、每年约 32 篇） | 领域级意义不可妥协 |
 | 篇幅 | **约 8,000–12,000 词**，含参考文献与脚注 | 脚注计入字数；只用于实质性补充 |
 | 摘要 | **≤ 150 词** | 简述问题、论证、贡献 |
-| 引用 | **正文内 author-date**（**不是**脚注引用）；CMOS 为兜底 | 脚注仅作实质性说明 |
+| 引用 | **正文内 author-date**，如 `(Wolf 1996, 33)`（**不是**脚注引用）；其余依 CMOS 第 18 版 | 脚注仅作实质性说明 |
 | 书评 | **仅约稿**（不接受自荐；不刊研究生书评） | 不是投稿入口 |
 
-易变信息（编辑与任期、确切篇幅、CMOS 版本、OA APC）会变化——未直接核实项在
+作者指南类事实已于 2026-12-27 重新核实。易变信息（编辑、OA APC）会变化——未直接核实项在
 [`resources/official-source-map.md`](resources/official-source-map.md) 中标 **待核实**。
 **请以官方期刊页面为准。**
 
@@ -118,7 +118,7 @@ jaar-revision-and-response
 | `jaar-theory-and-method` | 方法自觉、反身、非护教的框架；负责任的比较 |
 | `jaar-structure-and-exposition` | 在字数预算内搭建人文论文结构 |
 | `jaar-writing-style` | 清晰、分析性的散文；性别中立、序列逗号、外来词斜体 |
-| `jaar-citation-and-style` | **正文内 author-date** 引用；CMOS 兜底；按年份编排的参考文献表 |
+| `jaar-citation-and-style` | **正文内 author-date** 引用；CMOS 第 18 版；按年份编排的参考文献表 |
 | `jaar-review-process` | 编辑初筛、双盲评审、约 90% 拒稿、时间线 |
 | `jaar-submission` | ScholarOne 投稿前检查（匿名正文 + 标题页、立意、摘要） |
 | `jaar-revision-and-response` | 回应来自不同传统/方法审稿人的意见 |
@@ -134,7 +134,7 @@ jaar-revision-and-response
 
 - 不替你写出可直接投稿的文章
 - 不模拟任何特定编辑或审稿人的口味
-- 不臆断易变元数据（现任编辑与任期、确切篇幅、CMOS 版本、OA APC）——请以官方页面为准；未核实项标 待核实
+- 不臆断易变元数据（现任编辑与任期、OA APC）——请以官方页面为准；未核实项标 待核实
 - 不替你判断你的研究是否对宗教研究具有广泛而根本的意义——那是学者的判断
 
 ---

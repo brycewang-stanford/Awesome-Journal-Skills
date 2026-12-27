@@ -55,8 +55,9 @@ where the measurement study offered only characterization.
 [Concurrent arXiv work]   cite neutrally, state the technical difference, avoid unverifiable
                           priority claims; keep the citation dual-anonymous
 [Your workshop version]   a HotCloud/HotStorage-style short paper is usually citable and
-                          non-archival, but confirm against the current CFP and phrase so
-                          anonymity survives
+                          non-archival, but the SoCC 2026 call requires every paper to cite
+                          and clearly differentiate from prior publications including
+                          workshop papers; phrase it so anonymity survives
 [Prior short/poster]      declare the overlap and state what the full paper adds beyond it
 [Archival status unclear] declare the overlap in the submission form rather than guessing a
                           chair's interpretation

@@ -1,6 +1,6 @@
 ---
 name: bjps-writing-style
-description: Use when drafting or polishing a British Journal of Political Science (BJPS) manuscript so it reads for a broad, international political-science audience, follows Cambridge's house (Harvard author-date) style, and fits the word caps (Research Articles ~10,000 words; Letters ~4,000; abstract <= 150 words). Tightens prose and format; it does not invent content.
+description: Use when drafting or polishing a British Journal of Political Science (BJPS) manuscript so it reads for a broad, international political-science audience, follows Cambridge's house (Harvard author-date) style, and fits the word caps (Research Articles 4,000-10,000 words; Letters up to 4,000; abstract <= 150 words). Tightens prose and format; it does not invent content.
 ---
 
 # Writing Style (bjps-writing-style)
@@ -31,17 +31,17 @@ the word cap. This skill is about reaching a broad, international readership and
 
 ## Format to Cambridge house style
 
-- **Citations**: **Harvard author-date** in text (e.g., `(Elster 1983, 174)`); reference list with the
-  Cambridge format (`Elster J (1983) Explaining Technical Change. Cambridge: Cambridge University Press.`).
+- **Citations**: **Harvard author-date** in text (e.g., `(Elster 1983, 174)`); reference list in the
+  "Cambridge A" format (`Elster J (1983) Explaining Technical Change. Cambridge: Cambridge University Press.`).
   Keep one consistent style (manage with Zotero/BibTeX). References excluded from the word count.
 - **Manuscript prep**: double spacing, ≥ 12-point type, generous margins; accepted in **MS Word or
-  LaTeX** (待核实 current specifics).
+  LaTeX**. Tables and figures go in the text near where they are discussed, not at the end.
 - **Anonymize**: BJPS is **double-blind** — no author names/affiliations/acknowledgments or funding
   notes in the manuscript, no obvious self-references ("as we showed in…"), strip identifying file
   metadata, and prepare a separate title page.
-- **Abstract**: **≤ 150 words**, stating question, approach, and finding.
+- **Abstract**: **≤ 150 words**, stating question, approach, and finding; add **5–7 keywords**.
 
-## Fit the word cap (Research Article ~10,000; Letter ~4,000; caps 待核实)
+## Fit the word cap (Research Article 4,000–10,000; Letter up to 4,000)
 
 - Move balance tables, full specs, and extended robustness to the **online appendix**.
 - Cut throat-clearing and literature dumps; engage the debate, not every paper (see
@@ -63,7 +63,7 @@ the word cap. This skill is about reaching a broad, international readership and
 【Contribution stated by end of intro?】[Y/N]
 【Reads past subfield + country?】jargon/institutions glossed? [Y/N]
 【Abstract】word count (≤150)
-【Word count】Article ~10,000 / Letter ~4,000?
+【Word count】Article 4,000–10,000 / Letter ≤4,000?
 【Harvard author-date + anonymized】[Y/N]
 【Next】bjps-transparency-and-data
 ```
@@ -81,8 +81,8 @@ early, followed by the precise contribution against the literature.
 - BJPS is **international**: do not assume the reader knows your country's institutions, parties, or
   acronyms — gloss them on first use without padding the word count.
 - House style is **Harvard author-date**, not APSA or Chicago-generic; keep one consistent style, and
-  remember references are excluded from the word count while footnotes and exhibits are not (待核实 exact
-  counting rule on the live page).
+  remember that only the bibliography and the appendix are excluded from the word count; footnotes,
+  exhibits, and captions all count.
 
 ## Supplementary resources
 

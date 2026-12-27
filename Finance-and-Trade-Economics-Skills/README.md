@@ -23,20 +23,20 @@ This repository is opinionated. It is **not** a generic Chinese-economics writin
 
 | Constraint | Finance & Trade Economics | Implication |
 |---|---|---|
-| Discipline | Public finance / tax / money & finance / trade / consumption | Off-scene "generic" empirics are off-fit |
+| Discipline | Public finance & tax, money & finance, international & domestic trade, plus urban / real estate, industrial, service, tourism and information economics | Off-scene "generic" empirics are off-fit |
 | Topic | Theory + a concrete Chinese fiscal/financial/trade policy reality | Must say "which finance problem, why now" |
 | Institutional grounding | Anchored in China's fiscal/financial/trade institutions | Placeless, transplantable stories are desk-rejected |
 | Contribution sentences | 3–5 explicit "边际贡献" bullets in the intro | Cannot be a single paragraph |
 | Data | Firm / city / bank / household micro data, named to source | "public channels" wording reads as opaque data |
-| Identification | Quasi-experimental; policy endogeneity handled | OLS / descriptive stats often desk-rejected |
+| Identification | Quantitative papers: quasi-experimental, policy endogeneity handled (the editors also encourage qualitative research) | OLS / descriptives alone are weak |
 | Mechanism | Near-mandatory, on an identifiable channel | A "policy black box" rarely gets accepted |
 | Heterogeneity | Strongly preferred, on China-finance dimensions | "East / Central / West" only reads as lazy |
 | Policy implications | Significance-level but anchored in concrete levers | The "加强完善推进" formula is punished |
-| Length | ~15–25k Chinese characters incl. exhibits (verify on site) | Full structure expected |
+| Length | Normally 18,000–28,000 Chinese characters; abstract 300–400; 3–5 keywords (official) | Full structure expected |
 
 Generic "scientific writing" or "economics writing" skill packs do not address these constraints.
 
-> Accuracy note: exact word limits, reference caps, figure counts, the submission URL, and review specifics change year to year. This pack describes the durable norms — verify the current numbers on the journal's official 投稿须知 page.
+> Accuracy note: the official rules and their check dates are in [`resources/official-source-map.md`](resources/official-source-map.md) (the current 投稿须知 took effect on 2025-03-01). The site states no reference or exhibit cap. Re-open https://cmjj.ajcass.com before you submit.
 
 ---
 
@@ -132,7 +132,7 @@ cte-rebuttal
 | Dimension | Finance & Trade Economics | Neighboring venues |
 |---|---|---|
 | Pure asset pricing / corporate finance | Less central | 《金融研究》 |
-| International trade / open-macro | Accepted but not core | 《世界经济》 |
+| International trade / open-macro | International and trade economics is a listed core field; compare for open-macro | 《世界经济》 |
 | Specialized fiscal / tax policy | Accepted | 《财政研究》《税务研究》 |
 | More general theory contribution | Off-scope | 《经济研究》《管理世界》 |
 | Shared bar | China-policy grounding + credible identification + mechanism | — |

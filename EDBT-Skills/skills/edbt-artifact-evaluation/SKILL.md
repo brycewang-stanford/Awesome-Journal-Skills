@@ -8,13 +8,14 @@ description: Use when preparing an EDBT database-systems artifact and reproducib
 Use this for the artifact and reproducibility package. EDBT's community values re-runnable
 database-systems work, and the published record is **open access on OpenProceedings**, so a clean,
 archived package strengthens the paper and its permanent citation. Two things to internalize: an
-artifact is judged by an evaluator actually *running* it, and the review-time package (possibly
-anonymized) is not the same deliverable as the permanent, DOI-archived package cited at
+artifact is judged by an evaluator actually *running* it, and the review-time package is not the same deliverable as the permanent, DOI-archived package cited at
 camera-ready.
 
-> **待核实:** whether the current EDBT cycle runs a formal artifact-evaluation track, offers a
-> reproducibility badge, and makes it optional or required is decided per edition — confirm on the
-> current host-site call. The engineering below applies regardless of whether a badge is on offer.
+> **EDBT 2027 rule (read 2026-12-27):** supplemental material is required at submission (one ZIP, or
+> a link without access monitoring), reviewers weigh it, and the paper must carry a section named
+> **Artifacts** right before the references. If you have none, explain why there. Experiments &
+> Analysis papers must provide artifacts. The 2027 pages describe no separate artifact-evaluation
+> track or badge.
 
 ## What evaluators open first (database-systems flavor)
 
@@ -46,10 +47,9 @@ for the first ten minutes — a clean build and a small demo run — to succeed.
 
 ## Review-time package vs. permanent package
 
-- **At submission:** if the cycle is double-blind (**待核实** per cycle), the package must be
-  anonymized — no owner strings, cluster names, lab paths, or identity-revealing links; if
-  single-blind, still scrub stale paths and credentials.
-- **After acceptance:** deposit the de-anonymized, licensed package in a DOI-issuing archive; this is
+- **At submission:** EDBT 2027 is single-blind, so the package need not be anonymized; still scrub
+  stale paths and credentials. Host any link where visits are not tracked.
+- **After acceptance:** deposit the licensed package in a DOI-issuing archive; this is
   the version the camera-ready cites and the permanent open-access record points to.
 
 ## Worked vignette: packaging an operator + evaluation
@@ -68,13 +68,13 @@ State honestly which results are turnkey at small scale and which need the full 
 - For an **Experiments & Analysis** paper the artifact stakes are highest: the whole comparison
   should regenerate, with every system's configuration documented, because the study *is* the
   contribution.
-- Confirm the current cycle's artifact/reproducibility process, any badge, and its anonymity rules on
-  the host-site call (**待核实**).
+- Reopen the Artifact Availability section of the current call each edition; the 2026 and 2027 calls
+  carry the same rule.
 
 ## Output format
 
 ```text
-[Package role] review-time (anonymized?) / permanent DOI-archived
+[Package role] review-time / permanent DOI-archived
 [Contents] <system/build / workloads / harness / provenance / license>
 [Ten-minute test] does build + demo succeed on a clean machine? yes/no
 [Claim mapping] <claim -> script -> expected result present? yes/no>

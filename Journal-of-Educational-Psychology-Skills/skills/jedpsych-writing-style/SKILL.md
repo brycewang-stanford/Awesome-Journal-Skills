@@ -7,7 +7,7 @@ description: Use when drafting or polishing a Journal of Educational Psychology 
 
 The Journal of Educational Psychology uses a full-length APA format with real room to develop theory,
 method, and results — manuscripts generally **do not exceed 12,000 words** excluding references, tables,
-figures, and appendices (检索于 2026-06；以官网为准), with a **250-word abstract**, **APA 7th edition**
+figures, and appendices (检索于 2026-12-27；以官网为准), with a **250-word abstract**, **APA 7th edition**
 style, double-spaced. Writing well here means a disciplined empirical arc that earns its length, stays
 **masked**, and keeps the educational-psychology contribution legible throughout. This skill is about
 fitting and polishing — not generating claims.
@@ -23,7 +23,7 @@ fitting and polishing — not generating claims.
 
 - **Length:** generally **≤ 12,000 words** (≈ 40 double-spaced pages, 12-pt Times New Roman),
   **excluding** references, tables, figures, and appendices.
-- **Abstract:** **≤ 250 words** on a separate page.
+- **Abstract:** **≤ 250 words** on a separate page, then up to five keywords.
 - **Style:** **APA 7th edition**, double-spaced; statistics reported with effect sizes and CIs.
 - **Masked review:** the first page omits author names/affiliations; avoid self-identifying grant numbers,
   IRB/institution names, and self-citations phrased in the first person ("our prior work" → third-person).

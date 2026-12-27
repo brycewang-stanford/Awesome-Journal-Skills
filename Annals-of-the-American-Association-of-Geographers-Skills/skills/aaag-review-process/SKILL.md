@@ -7,7 +7,7 @@ description: Use when you need to understand how the Annals of the American Asso
 
 Knowing how the Annals judges a paper lets you pre-empt the objections that sink it. Submissions are
 routed to a **subject editor by area**, reviewed **double-anonymously**, and held to the broad
-four-area flagship's bar. Confirm volatile specifics on the official pages (检索于 2026-06；以官网为准).
+four-area flagship's bar. Confirm volatile specifics on the official pages (检索于 2026-12-27；以官网为准).
 
 ## When to trigger
 
@@ -20,7 +20,7 @@ four-area flagship's bar. Confirm volatile specifics on the official pages (检�
 - **Editorial structure.** A subject editor leads each area — **Geographic Methods; Human Geography;
   Nature and Society; Physical Geography, Earth & Environmental Sciences** — plus a **General
   Geography / cross-disciplinary** editor and a **Cartography Editor**. Editors serve **four-year terms**
-  (current editors are volatile — 检索于 2026-06；以官网为准).
+  (current editors are volatile — 检索于 2026-12-27；以官网为准).
 - **Review model.** **Double-anonymous** peer review for Articles, Special Issues, Forums, and
   Commentaries, by **one to three referees, one of whom is the editor or a designate**. **Commentary
   Responses** undergo **single-anonymous** review.

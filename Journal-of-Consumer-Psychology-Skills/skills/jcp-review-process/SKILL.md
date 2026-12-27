@@ -15,14 +15,14 @@ description: Use when calibrating expectations for the Journal of Consumer Psych
 
 ## How JCP review works
 
-A JCP submission goes to the **editor** (EiC **David Wooten** through 2026, with Co-Editors Rajesh Bagchi and Aparna Labroo; **Bagchi becomes EiC for 2027–2029** — verified 2026-06-22, re-verify the masthead), who may **desk-reject** for fit (no psychological process, wrong outlet, out of scope) or assign it to an **area/associate editor** who recruits reviewers — typically several SCP-community experts under **double-blind** review (confirm the exact model on the current Wiley/myscp author page). The editor synthesizes the reviews into a decision: reject, **major revision (R&R)**, minor revision, or accept. As at peer experimental journals, the most common positive outcome is a **major revision**, and at JCP that very often means **running new studies** — not just reanalysis — to nail down the process.
+A JCP submission goes to the **editor** (EiC **David Wooten** through December 31, 2026; **Rajesh Bagchi** from January 1, 2027, whose team handles all new submissions from that date — verified 2026-12-27, re-verify the masthead), who may **desk-reject** for fit (no psychological process, wrong outlet, out of scope) or assign it to an **area/associate editor** who recruits reviewers — typically several SCP-community experts under **double-blind** review (the guidelines say typically a minimum of two reviewers). Papers and revisions submitted January 1–31, 2027 enter review only from February 1, 2027; for revisions invited by the outgoing team, the new editors will try to keep the original review team. SCP has acknowledged long processing delays after the move to Research Exchange. The editor synthesizes the reviews into a decision: reject, **major revision (R&R)**, minor revision, or accept. As at peer experimental journals, the most common positive outcome is a **major revision**, and at JCP that very often means **running new studies** — not just reanalysis — to nail down the process.
 
 Outcomes to plan for:
 
 | Decision | What it usually means | Your move |
 |----------|-----------------------|-----------|
-| Desk reject | Fit/process problem the editor saw immediately | reroute (jcp-topic-selection) or rebuild the mechanism (jcp-theory-development) |
-| Reject after review | Core process claim not believed, or fatal confound | major rebuild or reroute; rarely worth appealing |
+| Desk reject | Fit/process problem the editor saw immediately | reroute (jcp-topic-selection); JCP does not reconsider rejected manuscripts |
+| Reject after review | Core process claim not believed, or fatal confound | reroute; a return to JCP takes a completely new manuscript (new studies, conceptualization, write-up, per editor invitation) that cites the earlier manuscript number |
 | Major revision (R&R) | The process is promising but not yet proven | plan new studies; this is the modal "good" outcome |
 | Minor revision | Mechanism convincing; polish and clarify | comply tightly; do not reopen settled issues |
 

@@ -8,7 +8,7 @@ description: Use when deciding what goes into an ASPLOS submission's appendices 
 ASPLOS 2027 lets appendices and supplemental material ride in the submission file
 with **no page limit** — under two conditions that define this entire skill: the
 11-page body must be **self-contained**, and reviewers are **neither required nor
-encouraged** to read anything past it (CFP, checked 2026-07-08). Supplementary
+encouraged** to read anything past it (CFP, re-read 2026-12-27). Supplementary
 material is therefore not extra space; it is a different medium with a different
 reader contract.
 
@@ -70,7 +70,7 @@ Bad:  "See Appendix C for why this is safe."
 ## Staging across the cycle
 
 - **Submission:** appendices frozen with the body; they share the PDF and the
-  deadline (September 9, 2026 for the live gate).
+  deadline.
 - **Response window:** you may point reviewers to specific appendix content that
   answers their question — this is the one moment unread appendices get read, and
   precise pointers (`asplos-author-response`) are what make it happen.

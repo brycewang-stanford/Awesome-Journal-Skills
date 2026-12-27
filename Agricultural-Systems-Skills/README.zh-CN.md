@@ -37,11 +37,11 @@ AgSy 的约束不同于田间试验型农学刊或泛用方法刊：
 | 出版方 | **Elsevier**（ISSN 0308-521X 印刷 / 1873-2267 在线） | 使用当前 **Submit your article** / Editorial Manager 路径 |
 | 评审模式 | **单向匿名**；至少两位评审；编辑决定 | 作者身份可见；面向系统领域专家评审论证 |
 | 篇幅 | 研究论文 **约 8,000 词**（短讯约 4,000；展望约 2,000；评论约 1,000） | 无硬性上限，但应贴近指南 |
-| 摘要 / 首页 | **摘要 ≤ 250 词** + **Highlights** + **图文摘要** | 投稿时三者齐备 |
+| 摘要 / 首页 | **结构式摘要 ≤ 250 词** + **Highlights** + **图文摘要** | 投稿时三者齐备 |
 | 声明 | **CRediT** 贡献 + **利益冲突声明** + 资助 / AI 使用披露 | 提前准备 |
 | 数据 / 代码 / 模型 | **存储、引用并链接研究数据**，或说明为何无法共享 | Elsevier 把代码与模型视作研究数据——边做边建 |
 
-当前 source map 已按 **2026-06-20** 可直接访问的 ScienceDirect / Elsevier 官方页面刷新。实际投稿前仍应
+当前 source map 已于 **2026-12-27** 刷新，并注明每个 ScienceDirect / Elsevier 页面的读取方式。实际投稿前仍应
 现场复核易变项，尤其是编辑、APC、投稿系统 URL、图文摘要规格，以及综述 / 展望文章的投稿前咨询规则。
 
 ### 文章类型
@@ -127,7 +127,7 @@ agsy-revision-and-rebuttal
 | `agsy-data-and-model-evaluation` | 评估指标、敏感性、不确定性、权衡与情景分析 |
 | `agsy-figures-and-tables` | 展示相互作用、动态、权衡与观测—模拟拟合的图表 |
 | `agsy-reproducibility-and-data-policy` | 存放数据、代码与模型；模型描述规范；豁免情形 |
-| `agsy-writing-style` | 清晰的科学写作；摘要 ≤ 250、Highlights、图文摘要 |
+| `agsy-writing-style` | 清晰的科学写作；结构式摘要 ≤ 250、Highlights、图文摘要 |
 | `agsy-impact-and-implications` | 决策 / 管理 / 政策相关性——系统结果为何重要 |
 | `agsy-review-process` | 单向匿名评审、桌面筛查、评审期待、决定类别 |
 | `agsy-submission` | Editorial Manager 投稿前检查（文章类型、摘要、声明、数据、文件） |

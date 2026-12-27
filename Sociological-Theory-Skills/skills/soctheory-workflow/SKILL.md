@@ -14,7 +14,7 @@ Default assumption: unless the user says otherwise, treat the target as **Sociol
 Theory**, the **American Sociological Association's (ASA) dedicated theory journal**, published
 by SAGE. ST publishes work "in all areas of theory, including new substantive theories,
 history of theory, metatheory, formal theory construction, and synthetic contributions"
-(submission guidelines, 检索于 2026-06；以官网为准). The deliverable is a **conceptual
+(submission guidelines, 检索于 2026-12-27；以官网为准). The deliverable is a **conceptual
 advance** — a new concept, a sharpened mechanism, a typology, a reconstruction of a tradition,
 or a metatheoretical clarification. There is **no hypothesis-testing, no estimation, and no
 results section**: data, when present at all, is **illustrative**, never a test. If the project
@@ -125,5 +125,5 @@ ST is also **not** *Theory and Society*, the *European Journal of Social Theory*
 
 > Volatile specifics (exact fee, word limit, ASA Style edition, portal) change — see
 > `resources/official-source-map.md` and confirm on the official ST / SAGE author page. The
-> 2024–2026 co-editor team is identified in the source map (verified 2026-06-22), but editors
-> rotate (next term begins 2027-01-01), so re-confirm the slate before naming editors.
+> 2024–2026 co-editor team hands over to **Paul Joosse, Larissa Buchholz, and Bin Xu** on
+> 1 January 2027 (see the source map, re-verified 2026-12-27); re-confirm the slate before naming editors.

@@ -28,11 +28,11 @@
       "id": "M3",
       "kind": "mechanical",
       "check": "STMT-MISSING",
-      "statement": "data_availability",
-      "find": "## Data Sharing Statement\n\nDeidentified individual participant data, the data dictionary, the trial protocol, the statistical analysis plan, and the analytic code will be made available beginning 6 months after publication to researchers who provide a methodologically sound proposal approved by an independent review committee. Requests should be directed to the corresponding author; a data use agreement will be required.\n\n",
+      "statement": "conflict_of_interest",
+      "find": "## Conflict of Interest Disclosures\n\nDr Okafor reported receiving grants from the Brightwater Cardiovascular Research Fund during the conduct of the study. Dr Whitfield reported receiving personal fees for serving on a clinical advisory board of a digital health company outside the submitted work. No other disclosures were reported.\n\n",
       "replace": "",
-      "description": "The Data Sharing Statement section is deleted; the manuscript no longer states what trial data will be shared, when, or how.",
-      "rule_basis": "JAMA-Skills jama-submission SKILL 'Required statements: Data-sharing statement' (ICMJE requirement for trial reports); not stated in official-source-map.md"
+      "description": "The Conflict of Interest Disclosures section is deleted; the manuscript no longer reports any author disclosures.",
+      "rule_basis": "JAMA-Skills official-source-map.md: conflict of interest disclosures are required in the manuscript. (Until 2026-12-27 this defect deleted the Data Sharing Statement; JAMA collects that in the submission system, not in the manuscript.)"
     },
     {
       "id": "M4",

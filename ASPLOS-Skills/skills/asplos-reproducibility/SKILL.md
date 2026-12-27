@@ -70,15 +70,15 @@ absolute numbers and calling it a failure.
 
 ## Timing across the ASPLOS cycle
 
-- **Before September 9:** ledger current; capture script in the repo; availability
+- **Before the submission deadline:** ledger current; capture script in the repo; availability
   tiers drafted (they inform the paper's own text).
 - **Response window:** the ledger is your defense when a reviewer doubts a number —
   you can state the exact conditions instead of hand-waving.
 - **Major Revision:** re-run under the *captured* original state where possible;
   where the environment has drifted, disclose the drift in the change note.
 - **After acceptance:** the ledger becomes the Artifact Appendix's dependency
-  section nearly verbatim; AE calendars for 2027 were 待核实 at pack-check time, so
-  confirm dates when notified.
+  section nearly verbatim. The artifact is due within days: December 29, 2026 for
+  papers notified December 21.
 
 ## One command per figure
 

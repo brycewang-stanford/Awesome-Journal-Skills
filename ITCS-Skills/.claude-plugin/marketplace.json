@@ -15,7 +15,7 @@
       "name": "itcs-skills",
       "version": "1.2.0",
       "source": "./",
-      "description": "Twelve ITCS-specific skills for the Innovations in Theoretical Computer Science conference and its open-access LIPIcs publication model, grounded in the ITCS 2026 Bocconi call, itcs-conf.org, the LIPIcs/DROPS proceedings, and dblp.",
+      "description": "Twelve ITCS-specific skills for the Innovations in Theoretical Computer Science conference and its open-access LIPIcs publication model, grounded in the ITCS 2027 Berkeley call (itcs-conf.org), the LIPIcs/DROPS proceedings, and dblp.",
       "author": {
         "name": "Bryce Wang",
         "email": "brycew6m@stanford.edu"

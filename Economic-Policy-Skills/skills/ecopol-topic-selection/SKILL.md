@@ -15,7 +15,7 @@ description: Use when judging whether a topic is a timely, important policy ques
 
 ## The EP topic bar: would the Panel commission this?
 
-Since the 2025 relaunch, EP is **commissioned and online-only** — the Managing Editor invites papers on the journal's thematic priorities; unsolicited papers are not accepted (检索于 2026-06；以官网为准). In practice the realistic route is to **become the obvious person to commission**: circulate a working draft, pitch the Managing Editor, or get visible inside the CEPR/CESifo/Sciences Po networks. So topic selection is really *Panel selection*: would the Panel put this in front of two discussants and a room of economists and policymakers?
+Since the 2025 relaunch, EP is **commissioned and online-only** — the Managing Editor invites papers on the journal's thematic priorities; unsolicited papers are not accepted (检索于 2026-12-27；以官网为准; no official page describes a pitching procedure, so what follows is networking advice, not a journal process). In practice the realistic route is to **become the obvious person to commission**: circulate a working draft, pitch the Managing Editor, or get visible inside the CEPR/CESifo/Sciences Po networks. So topic selection is really *Panel selection*: would the Panel put this in front of two discussants and a room of economists and policymakers?
 
 A topic clears the EP bar when it satisfies all four:
 
@@ -56,7 +56,7 @@ A topic clears the EP bar when it satisfies all four:
 - A topic pitched purely to economists, ignoring the policy discussant who will be in the room
 - Branding a single-country study as "European" without a comparative or institutional payoff
 - Reviving a settled debate with no live decision attached
-- Assuming you can submit unsolicited — confirm the commissioning route (检索于 2026-06；以官网为准)
+- Assuming you can submit unsolicited — the journal commissions every paper (检索于 2026-12-27；以官网为准)
 - Inventing editor names, conference dates, or fees instead of marking 待核实
 
 ## Output format

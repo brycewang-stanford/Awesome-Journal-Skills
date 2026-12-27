@@ -8,7 +8,7 @@ description: Use when designing or auditing the evaluation of a SOSP paper — m
 Use this while the evaluation is being designed — it determines whether the paper is
 writable at all. SOSP reviews concentrate their negative weight on evaluation
 soundness, and the venue's response phase forbids new experiments (CFP, 2026 cycle,
-checked 2026-07-08), so a hole discovered in review stays a hole. The evaluation's
+re-checked 2026-12-27), so a hole discovered in review stays a hole. The evaluation's
 job is to make each claim's evidence findable, fair, and attributable to the
 mechanism the paper credits.
 

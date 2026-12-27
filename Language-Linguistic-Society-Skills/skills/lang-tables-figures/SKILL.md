@@ -22,8 +22,8 @@ template before submission.
 
 - **Number every example consecutively** — `(1)`, `(2)`, `(3)` — with sub-parts lettered `(1a)`,
   `(1b)`; reference them in the text by number, never "the example above."
-- Give **object-language data in italics** (or the journal's current convention), followed by the gloss
-  and a free translation in single quotes.
+- Set numbered examples in **roman type** (bold for the part you highlight), followed by the gloss and a free
+  translation in single quotes. Italics are for object-language forms cited **in running text**.
 - Cite a **source** for each non-elicited token; mark elicited judgments (`*`, `?`, `#`) consistently.
 
 ## Interlinear glossing (Leipzig Glossing Rules)

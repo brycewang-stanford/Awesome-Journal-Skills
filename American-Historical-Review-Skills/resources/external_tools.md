@@ -40,7 +40,7 @@ Cite the **archive, collection, box/folder, and document** for unpublished mater
   consistent note style and **do not** generate a works-cited list / bibliography or in-text
   parenthetical citations.
 - **The Chicago Manual of Style** (online or print) — the authority for note form, shortened
-  citations, and ibid. usage; confirm the current edition and any AHR house departures.
+  citations, and ibid. usage; the AHR's 2027 style guide follows the **18th edition**.
 - **Turabian** (*A Manual for Writers*) — a student-facing companion to CMOS notes.
 
 ## 4. Reading, transcription & language tools
@@ -68,17 +68,17 @@ Cite the **archive, collection, box/folder, and document** for unpublished mater
 | Submission portal | **ScholarOne / Manuscript Central** (`mc.manuscriptcentral.com/ahrev`) — Word doc; no email |
 | Owner / publisher | **American Historical Association (AHA)** / **Oxford University Press** |
 | Review model | **Double-blind / anonymous** — mask the author's identity in the manuscript |
-| Article length | Ideally **≤ 8,000 words**, not counting notes, tables, and charts |
-| Notes | Chicago **footnotes/endnotes**; ~**2:1** text-to-notes guideline at initial submission |
+| Article length | **≤ 8,000 words**, not counting notes, tables, and charts; longer manuscripts are returned; max 8 images/graphs/figures |
+| Notes | Chicago (18th ed.) **footnotes/endnotes**, **≤ 5,000 words**; **2:1** text-to-notes guideline at initial submission |
 | Reviewers | **At least six scholars**, sometimes more; decision in **6–8 months** |
 | Acceptance | Roughly **8–10%** of ~360 submissions per year |
-| Fees | **No author processing fees**; 50% discount on up to 10 print copies |
-| Reviews section | Large **commissioned** book/media review section (~650/year) — not author-solicited |
+| Fees | No charge under the standard license; optional open access (CC BY-NC-ND) carries an APC; 50% discount on up to 10 print copies |
+| Reviews section | Large **commissioned** book/media review section (more than 600/year) — not author-solicited |
 
 ## 7. Cautions
 
-1. **Verify volatile specifics** (current editor, exact word/notes figures, whether an abstract is
-   required, OA/APC options, review counts and timelines) on the official OUP/AHA pages — they change;
+1. **Verify volatile specifics** (current editor, word/notes limits, ScholarOne prompts, the open-access
+   charge, review counts and timelines) on the official OUP/AHA pages — they change;
    unverified items are marked 待核实.
 2. **Mask the manuscript properly** — the AHR is anonymous; strip identifying metadata and avoid
    self-revealing phrasing ("in my earlier book…").

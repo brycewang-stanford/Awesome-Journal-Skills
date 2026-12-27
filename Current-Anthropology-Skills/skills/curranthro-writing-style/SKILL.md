@@ -1,16 +1,16 @@
 ---
 name: curranthro-writing-style
-description: Use when drafting or polishing a Current Anthropology (CA) manuscript so it reads across all subfields for a worldwide audience, follows CA house style (free-format accepted; final files use Chicago author-date), fits the article-type word caps (Major Article 6,000–10,000 words; Report 3,000–5,000; abstract ≤ 200 words), and uses clear, jargon-light, inclusive language. Tightens prose and format; it does not invent content.
+description: Use when drafting or polishing a Current Anthropology (CA) manuscript so it reads across all subfields for a worldwide audience, follows CA house style (CA Style Guide author-date, double-spaced, numbered endnotes), fits the article-type word caps (Major Article 6,000–10,000 words; Report 3,000–5,000; abstract ≤ 200 words), and uses clear, jargon-light, inclusive language. Tightens prose and format; it does not invent content.
 ---
 
 # Writing Style (curranthro-writing-style)
 
 A CA paper must be readable by an anthropologist outside its subfield and by CA's **worldwide audience**,
-written with a clear argument and a reflexive voice, formatted to **Chicago author-date** in final files,
+written with a clear argument and a reflexive voice, formatted to the **CA Style Guide** (author-date),
 and disciplined to the article type's word cap. Because a Major Article anchors the **CA✩ Treatment**,
 the prose must make the intervention *unmissable* — commentators and the editor should be able to state
-your claim in one sentence. CA explicitly **discourages overuse of jargon** and asks that main ideas be
-**comprehensible to nonspecialists**.
+your claim in one sentence. Keep jargon light and main ideas
+**comprehensible to nonspecialists**: Major Articles are expected to be read across anthropology's four fields.
 
 ## When to trigger
 
@@ -34,19 +34,22 @@ your claim in one sentence. CA explicitly **discourages overuse of jargon** and 
 
 ## Format to CA house style
 
-- **Citations:** CA (with UChicago Press) accepts **free-format** submissions; **final accepted files**
-  use **Chicago Manual of Style author-date**, with references listed **alphabetically** and **not
-  embedded in endnotes**. Include **DOIs** where available. Manage with Zotero/BibTeX.
-- **Abstract:** **≤ 200 words** for Major Articles and Reports.
-- **Preparation:** word-processing file (`.doc`/`.rtf`, not PDF); commonly 12-point, double-spaced;
-  endnotes (not embedded references). Figures supplied separately (see `curranthro-tables-figures`).
-- **Review note:** confirm the current review-anonymity expectation before deciding how to handle
+- **Citations:** follow the **CA Style Guide**: author-date, with a double-spaced References Cited list,
+  **alphabetical** by first author and **not embedded in endnotes**. The Instructions apply this format to all
+  manuscripts, not only final files; they do not offer free-format submission. Manage with Zotero/BibTeX.
+- **Abstract:** **≤ 200 words** for every type except discussion items.
+- **Preparation:** word-processing file (`.doc`/`.rtf`, not PDF); 12-point, double-spaced, pages
+  numbered; endnotes numbered in sequence at the end; acknowledgments as a separate paragraph at the end. Figures supplied separately (see `curranthro-tables-figures`).
+- **AI tools:** any use is cited twice, in the methods section and in an "AI Tools" subsection of the
+  references (tool, version, dates, tasks, extent). AI images are not accepted.
+- **Review note:** the Instructions state no anonymity model; ask the editorial office before deciding how to handle
   self-references (see `curranthro-review-process` / `curranthro-submission`).
 
 ## Fit the word cap
 
 - **Major Article 6,000–10,000 words** (incl. references and endnotes); **Report 3,000–5,000 words**
-  (incl. refs/notes); **Discussion/Comment ≤ 800 words** including references.
+  (incl. refs/notes); **discussion item ≤ 800 words** including references. A Major Article over 10,000 words or
+  a Report over 5,000 is returned without review.
 - Tighten throat-clearing and literature dumps; engage the conversation, not every paper
   (see `curranthro-literature-positioning`).
 - Choose the scenes and exhibits that argue; cut redundant description. Endnotes count toward the limit —
@@ -57,7 +60,7 @@ your claim in one sentence. CA explicitly **discourages overuse of jargon** and 
 
 - A subfield-insider intro that never states the all-fields intervention
 - Burying the contribution under pages of description before the argument appears
-- Heavy jargon (CA explicitly discourages it) or ideas a nonspecialist cannot follow
+- Heavy jargon or ideas a nonspecialist cannot follow
 - An abstract over 200 words or one that hides the finding
 - References embedded in endnotes, or a reference list not alphabetized, in final files
 - Padding a Report toward Major-Article length (or vice versa, cramming a field-shaping argument into a Report)
@@ -69,12 +72,12 @@ your claim in one sentence. CA explicitly **discourages overuse of jargon** and 
 【Reads across subfields / comprehensible to nonspecialists?】jargon defined / acronyms spelled? [Y/N]
 【Abstract】word count (≤ 200)
 【Word count】Major Article 6,000–10,000 / Report 3,000–5,000 (incl. refs/notes)?
-【Chicago author-date + alphabetized + DOIs (final files)】[Y/N]
+【CA Style Guide author-date + alphabetized】[Y/N]
 【Care-ful, inclusive language】[Y/N]
 【Next】curranthro-transparency-and-data
 ```
 
 ## Supplementary resources
 
-- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — word/abstract caps, Chicago author-date, jargon/nonspecialist guidance
+- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — word/abstract caps, CA Style Guide, AI policy
 - [`../../resources/worked-examples/01-introduction.md`](../../resources/worked-examples/01-introduction.md) — before→after CA-style introduction

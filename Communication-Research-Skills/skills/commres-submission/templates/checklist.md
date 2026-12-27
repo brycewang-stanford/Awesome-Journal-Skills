@@ -2,7 +2,7 @@
 
 Companion to [`../SKILL.md`](../SKILL.md). Work top to bottom before uploading to **SAGE Track**
 (ScholarOne). Verify every volatile item against the current SAGE author page
-(`journals.sagepub.com/author-instructions/crx`) — items marked 待核实 change (检索于 2026-06；以官网为准).
+(`journals.sagepub.com/author-instructions/crx`) — items marked 待核实 change (检索于 2026-12-27；以官网为准).
 
 ## 0. Fit & contribution
 - [ ] The study is **quantitative and theory-testing** (experiment / survey-panel / content analysis)
@@ -27,6 +27,7 @@ Companion to [`../SKILL.md`](../SKILL.md). Work top to bottom before uploading t
 
 ## 3. Abstract & exhibits
 - [ ] Abstract: **unstructured, <= 150 words**, placed between title and main body; states question + design + **tested mechanism** + finding (clinical-trial registration, if any, at the end of the abstract)
+- [ ] **At least 4 keywords** listed after the abstract
 - [ ] Main result reported with magnitude + uncertainty in interpretable units
 - [ ] A mechanism exhibit (path diagram / simple-slopes plot) included where central
 - [ ] Captions self-contained; figures colorblind-safe, grayscale-legible
@@ -36,16 +37,19 @@ Companion to [`../SKILL.md`](../SKILL.md). Work top to bottom before uploading t
 - [ ] **Supplemental materials also anonymized** (no identifying links/paths)
 - [ ] **Self-citations in the third person**
 - [ ] File metadata stripped (document properties, comments, tracked changes)
-- [ ] Separate, non-anonymous **title page** prepared as a distinct file
+- [ ] Separate, non-anonymous **title page** prepared as a distinct file, carrying acknowledgments and the
+      Statements and Declarations (ethics, consent to participate, consent for publication, conflicting
+      interest, funding, data availability; "Not applicable" where so)
 
 ## 5. Length, format & metadata
-- [ ] Manuscript **≤ 45 pages, double-spaced, inclusive of references** (检索于 2026-06；以官网为准)
+- [ ] Manuscript **≤ 45 pages, double-spaced, inclusive of abstract, text, references, tables, and figures** (检索于 2026-12-27；以官网为准)
 - [ ] Full specs, scale items, robustness grids, codebooks moved to the **online supplement**
 - [ ] **APA** formatting and citation style; consistent throughout
-- [ ] Corresponding-author **ORCID** ready (confirm requirement on the live page)
+- [ ] Submitting author's **ORCID iD** ready (required at submission)
 
 ## 6. Transparency & compliance
-- [ ] **Data-availability statement** drafted (repository + identifier, or exemption)
+- [ ] **Data-availability statement** drafted (repository + identifier, or exemption) for the title page
+- [ ] Material **AI use** disclosed on the title page and in the manuscript (Sage AI policy)
 - [ ] Materials staged: master script reproduces every table/figure; README; pinned versions; seeds
 - [ ] Restricted data: restriction explained + access path + synthetic data where feasible
 - [ ] Open-materials/data deposited if claiming open practices; preregistration noted in cover letter

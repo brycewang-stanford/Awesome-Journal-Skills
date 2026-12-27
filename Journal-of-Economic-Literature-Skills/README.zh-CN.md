@@ -6,7 +6,7 @@
 
 面向 **Journal of Economic Literature（JEL）** 综述与评论文章的 12 个 agent skills。本包服务于 proposal-first 的综述工作流：判断领域是否值得系统综述、撰写 proposal、构建文献地图、形成组织框架、平衡不同学派与证据、设计综述表格、使用 JEL voice、处理分类代码、投稿与修改。
 
-**官方依据核验日期：2026-06**：见 [`resources/official-source-map.md`](resources/official-source-map.md)。
+**官方依据核验日期：2026-12-27**：见 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## 快速开始
 

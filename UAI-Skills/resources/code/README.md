@@ -28,7 +28,7 @@ hand (or with the skills) the things that are distinctively UAI:
 - The supplement is **optional reading** for reviewers — nothing decision-critical may
   exist only in the ZIP (see `../../skills/uai-supplementary/SKILL.md`).
 - Appendices belong **inside the single submission PDF**, not in the archive
-  (2026 rule; reverify each cycle).
+  (2027 rule; reverify each cycle).
 - Inference artifacts should expose diagnostics — seeds plus R-hat/ESS for samplers,
   ELBO traces and restart rules for variational methods, coverage computation for
   interval methods (see `../../skills/uai-reproducibility/SKILL.md`).

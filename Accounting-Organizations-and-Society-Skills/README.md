@@ -15,7 +15,7 @@ Agent skill stack for manuscripts targeted at **Accounting, Organizations and So
 
 This repository is opinionated. It is **not** a generic "accounting writing" toolbox, and it is emphatically not a capital-markets stack. AOS exists to study the **social, organizational, behavioral and institutional** life of accounting: qualitative field studies, experimental/behavioral work, surveys, historical and critical scholarship, and archival designs that carry real social theory. The journal's canonical desk reject is the JAR/JAE/TAR-style archival-financial-economics paper with no organizational or social theorizing — so this stack is built theory-first, routes by intellectual tradition (institutional theory, governmentality, Bourdieu, actor-network theory, practice theory, psychological process), and enforces the qualitative rigor bar the journal itself canonized (Ahrens & Chapman 2006).
 
-> Durable norms only. Editors, portal behavior, article types, and open-access pricing change — always verify on the official ScienceDirect/Elsevier AOS pages and in Editorial Manager (facts in this pack checked 2026-07-16).
+> Durable norms only. Editors, portal behavior, article types, and open-access pricing change — always verify on the official ScienceDirect/Elsevier AOS pages and in Editorial Manager (facts in this pack re-verified 2026-12-27).
 
 ---
 
@@ -29,10 +29,10 @@ AOS's constraints differ in kind, not degree, from both the US archival accounti
 | Method stance         | Plural: field studies, experiments, surveys, historical, archival+theory | Advice must branch by tradition, and the bars differ per tradition |
 | Theory                | Theory-first: the conceptual claim is the product                        | Institutional / Foucault / Bourdieu / ANT / practice / JDM traditions must do real work |
 | Canon                 | 50 years of its own archive defines the conversations                    | Positioning happens against AOS threads, not JAR/TAR debates    |
-| Editors               | Three joint EiCs spanning the traditions (Annisette / Messner / Tan)     | Triage is tradition-aware; write for the editor who will champion you |
+| Editors               | Three EiCs spanning the traditions (Mennicken / Messner / Tan)           | Triage is tradition-aware; write for the editor who will champion you |
 | Review                | Double-anonymized, interdisciplinary referees                            | A sociology reader and a JDM reader may referee the same paper  |
 | Length                | No fixed word cap published; long interpretive papers normal             | Freedom is a discipline test — every page must be load-bearing  |
-| Fees                  | No submission fee found (re-check); optional hybrid OA with personalized APC | Budget only if electing gold OA; confirm the APC at submission |
+| Fees                  | No submission fee stated in the Guide; optional hybrid OA, list APC USD 3,460 (Oct 2026 snapshot) | Budget only if electing gold OA; confirm the APC at submission |
 | Field-data transparency | Consent and site anonymity restrict sharing                             | Disclose the corpus precisely; never oversell shareability      |
 
 Generic "scientific writing" or single-tradition method packs do not address these constraints.
@@ -118,7 +118,7 @@ aos-rebuttal
 ### Resources
 
 - [`resources/external_tools.md`](resources/external_tools.md) — tradition-by-tradition toolkit (NVivo/ATLAS.ti and evidence registers; Qualtrics/Prolific/oTree; survey psychometrics; Stata/R archival stack)
-- [`resources/official-source-map.md`](resources/official-source-map.md) — official Elsevier/ScienceDirect URLs behind every verified fact (checked 2026-07-16)
+- [`resources/official-source-map.md`](resources/official-source-map.md) — official Elsevier/ScienceDirect URLs behind every verified fact (re-verified 2026-12-27)
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) — the AOS canon by tradition × topic, each with a self-check question
 - [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) — before → after AOS-style introduction (fictional field study)
 

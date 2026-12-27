@@ -19,6 +19,9 @@ the user to the skill matching their stage and their method.
 
 ## First question: contribution & method
 
+NM&S publishes **original research articles only**: it no longer takes review articles or book reviews and
+currently accepts no special-issue proposals. Re-route a review essay before going further.
+
 NM&S asks two things up front. First, **does this say something about new media and society**, not
 just about one app or one dataset? Second, **what method carries the claim** — because design and
 analysis advice differ sharply:

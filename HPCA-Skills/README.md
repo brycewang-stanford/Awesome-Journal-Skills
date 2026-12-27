@@ -3,7 +3,7 @@
 Twelve agent skills for papers aimed at **HPCA — the IEEE International Symposium
 on High-Performance Computer Architecture**, the winter anchor of the computer-
 architecture year and the venue that pairs a mid-summer deadline with a
-February/March meeting. HPCA is run by the **IEEE Computer Society Technical
+winter meeting (January 31 in 2026, March 20 in 2027). HPCA is run by the **IEEE Computer Society Technical
 Committee on Computer Architecture (TCCA)** — a single-sponsor, IEEE-published
 venue, which changes the template, the badging scheme, and the camera-ready
 paperwork relative to its ACM-touched siblings. The pack walks the whole arc:
@@ -13,36 +13,28 @@ July abstract-then-paper gate on HotCRP; working the single rebuttal/revision
 window; and turning acceptance into an IEEE-badged paper presented in the winter
 slot.
 
-Official basis checked on **2026-07-09**: the HPCA 2027 call-for-papers and
-important-dates pages (`2027.hpca-conf.org`, mirrored on
-`conf.researchr.org/home/hpca-2027`), the HPCA 2026 main-conference, artifact-
-evaluation, and camera-ready pages (`2026.hpca-conf.org`), the HPCA 2025 call for
-papers (`hpca-conf.org/2025/`) for the format and blinding wording, the HPCA 2026
-HotCRP portal (`hpca2026.hotcrp.com`), the IEEE-CS TCCA site and the HPCA Test of
-Time Award pages (`ieeetcca.org`), and the dblp HPCA series index. The
-verification gateway returned HTTP 403 for direct fetches of `hpca-conf.org`,
-`2026.hpca-conf.org`, `2027.hpca-conf.org`, `conf.researchr.org`, and
-`ieeetcca.org`, so official pages were read through search-engine renderings of
-those exact URLs and cross-checked against one another; the full trail — including
+Official basis re-verified on **2026-12-27** by reading the live pages directly: the
+HPCA 2027 call, dates, Industry track, artifact-evaluation, camera-ready, and committee
+pages on the organizers' `conf.researchr.org/home/hpca-2027` site, the HPCA 2026 pages
+(`2026.hpca-conf.org`), and the IEEE-CS TCCA site with the HPCA Test of Time Award
+(`ieeetcca.org`). The series page `hpca-conf.org` and the HPCA 2025 call
+were also read; `2027.hpca-conf.org/call-for-papers/`, which the 2027 call points to,
+returned 404. The dblp series index was last checked on 2026-07-09. The full trail — including
 everything still marked 待核实 — is in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
-## Where the cycle stands (as of 2026-07-09)
+## Where the cycle stands (as of 2026-12-27)
 
-**The HPCA 2027 deadline is imminent.** HPCA 2027, the 33rd edition, is reported
-for Salt Lake City, Utah, in March 2027; its paper submission deadline is
-**July 24, 2026 (23:59 AoE)**, with abstract-and-conflict registration required
-about **one week earlier (~July 17, 2026)**. If you are reading this in early
-July 2026, the registration gate is days away, not months. HPCA 2026, the 32nd
-edition, was held in **Sydney, Australia, January 31 - February 4, 2026** — so at
-check time the previous edition had just concluded and the next deadline is the
-live target. Reported acceptance notification for HPCA 2027 is **November 6,
-2026**; the rebuttal/revision window between submission and notification was not
-published at check time (待核实).
+**HPCA 2027 is past notification.** The 33rd edition meets in Salt Lake City, Utah,
+**March 20-24, 2027**, co-located with CGO, PPoPP, and CC. Registration closed **July 24,
+2026** and papers **July 31, 2026**; the rebuttal/revision window ran September 28 -
+October 11; notification was November 6, 2026. What remains is artifact notification on
+January 11 and the **camera-ready on January 22, 2027 (AoE)**. No HPCA 2028 call was found,
+so a new paper has no confirmed gate yet (待核实); late July is only the recent pattern.
 
 ## What makes HPCA distinctive among its siblings
 
-Verified 2025-2027-cycle mechanics that drive the advice in these skills:
+Verified 2026-2027-cycle mechanics that drive the advice in these skills:
 
 - **Single IEEE sponsor, one publisher.** TCCA runs HPCA end to end; papers are
   IEEE-published and use an IEEE template, and artifacts are assessed under
@@ -51,20 +43,24 @@ Verified 2025-2027-cycle mechanics that drive the advice in these skills:
   every ACM-specific habit (badge names, rights forms, DL metadata) is the *wrong*
   habit here.
 - **The winter seat with a summer gate.** HPCA deadlines land in **late July**
-  and the conference meets in **February or March**. In the four-venue calendar it
+  and the conference meets in **winter** (between late January and March). In the four-venue calendar it
   is the last major architecture deadline of the summer and the first conference
   of the next year: ISCA (November deadline → June), MICRO (spring → October),
-  ASPLOS (multiple gates), and HPCA (July → February/March) tile the year.
+  ASPLOS (multiple gates), and HPCA (July → winter) tile the year.
 - **Two gates a week apart.** Abstract-and-conflict registration precedes the full
   paper by about a week; the earlier step finalizes the conflict list and seeds
   reviewer assignment, so it is a hard decision point, not a placeholder.
-- **11 pages of text, unlimited references — with a reference rule.** The main
-  body is capped (11 pages in recent cycles, excluding references), references are
+- **11 pages, unlimited references — with a reference rule.** The paper
+  is capped (11 pages in 2027, excluding references), references are
   uncounted, and **every reference must list all its authors** or the paper can be
   rejected. Never abbreviate an author list to save a line.
 - **Double-blind with a single rebuttal/revision window.** Names live only in the
   form; unlike ISCA's two review rounds, recent HPCA cycles run one combined
   window in which authors respond and the paper may be revised.
+- **AI use is disclosed twice.** In the acknowledgments, and in an appendix titled "AI
+  use" after the references, outside the page count.
+- **Submitting brings review duty.** Each 2027 paper named a senior author who could be
+  called as a light-PC reviewer (at most 6 papers), unless exempt.
 - **Voluntary, post-acceptance artifact evaluation** on a separate HotCRP, earning
   IEEE reproducibility badges printed on the paper — the architecture community's
   trust signal, delivered through the IEEE rather than the ACM pipeline.
@@ -95,7 +91,7 @@ Verified 2025-2027-cycle mechanics that drive the advice in these skills:
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Ten official sources with URLs and 2026-07-09 access dates; the verified cycle facts; the reported-only items (2027 dates, chair roster); the explicit 待核实 list; the access-method note. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Official sources with URLs and per-source access dates (re-verified 2026-12-27); the verified cycle facts; the explicit 待核实 list; the access-method note; the machine-readable rules block. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces and five author-side verification passes (calendar, format, blinding, portal, post-acceptance). |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Six HPCA Test of Time Award winners as contribution shapes, each with a self-check question and an attribution guard checked against dblp. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional prefetcher abstract and introduction rebuilt to the venue's bar, before → after, move by move. |
@@ -143,7 +139,7 @@ HPCA-Skills/
 
 ## Suggested use across a campaign
 
-1. **Early summer (now, for the July gate):** `hpca-topic-selection` with the
+1. **Early summer (for a July gate):** `hpca-topic-selection` with the
    exemplars library open; if fit holds, wire in `hpca-experiments` and
    `hpca-reproducibility` before the infrastructure hardens around bad choices.
 2. **The deadline fortnight:** `hpca-writing-style` against the worked example;
@@ -162,14 +158,17 @@ HPCA-Skills/
 - HPCA 2026 = **32nd edition**, Sydney, Australia, **January 31 - February 4,
   2026** (registration July 25, 2025; papers August 1, 2025; HotCRP
   `hpca2026.hotcrp.com`, AE on `hpca2026ae.hotcrp.com`).
-- HPCA 2027 = **33rd edition**, reported for Salt Lake City, Utah, March 2027;
-  papers **July 24, 2026 (AoE)**, registration ~one week earlier; reported
-  notification November 6, 2026.
-- Format (2025 cycle): **≤ 11 pages** of text, minimum 10pt font, references
-  excluded and unlimited, **each reference must list all authors**; IEEE template;
-  HotCRP submission.
-- Double-blind: names only in the form; a **single rebuttal/revision window**;
-  AI-generated content disclosed in the acknowledgments.
+- HPCA 2027 = **33rd edition**, Salt Lake City, Utah, **March 20-24, 2027**;
+  registration **July 24, 2026**, papers **July 31, 2026 (AoE)**; rebuttal/revision
+  September 28 - October 11, 2026; notification November 6, 2026; camera-ready
+  January 22, 2027. Program Co-Chairs Nael Abu-Ghazaleh and Paul V. Gratz.
+- Format (2027): **≤ 11 pages**, minimum 10pt font, references
+  excluded and unlimited, **each reference must list all authors**; provided LaTeX
+  template; HotCRP submission.
+- Double-blind: names only in the form; title and author list fixed at registration; a
+  **single rebuttal/revision window**; AI-generated content disclosed in the
+  acknowledgments and in an "AI use" appendix.
+- Camera-ready (2027): up to 12 pages excluding references, plus up to 2 more at $200 each.
 - Artifact evaluation: voluntary, post-acceptance, on a separate HotCRP, earning
   **IEEE reproducibility badges**.
 
@@ -178,11 +177,10 @@ HPCA-Skills/
 Three classes of statement, kept distinguishable throughout the pack:
 
 1. **Verified cycle facts** — dated and traceable to a numbered source in the
-   source map (the 11-page rule, the July 24 deadline).
-2. **Reported facts** — found only in secondary renderings and labeled as such
-   (HPCA 2027's exact March dates, the 2027 chair roster).
-3. **Unverified items** — marked 待核实 and phrased as questions to resolve (the
-   2027 rebuttal window, the 2027 page limit, AE calendar, acceptance rates).
+   source map (the 11-page rule, the July 24/31, 2026 gates).
+2. **Reported facts** — found only in secondary renderings and labeled as such.
+3. **Unverified items** — marked 待核实 and phrased as questions to resolve
+   (everything about HPCA 2028, registration fees, acceptance rates).
 
 Treat any statement in the skills that presents class 2 or 3 as class 1 as a bug;
 fix it against the live official pages.

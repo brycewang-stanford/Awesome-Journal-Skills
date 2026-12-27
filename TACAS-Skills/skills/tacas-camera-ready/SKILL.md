@@ -23,21 +23,26 @@ ETAPS/TACAS artifact and registration pages before advising.
   after publication than conference ones.
 - **Integrate reviewer-required changes** from the reviews and rebuttal faithfully — without
   strengthening claims beyond what was evaluated (or beyond what the artifact supports).
+- **Include the data availability statement:** mandatory in every ETAPS proceedings paper, just before
+  the references, outside the page limit. Cite the artifact's DOI there; the Available badge needs it.
 - **Add earned badges:** if the AEC awarded **Available / Functional / Reusable**, add the badge(s)
   to the **title page** per the current guidelines.
 - **Permanentize the artifact:** replace any anonymized or placeholder location with a public,
-  licensed, **DOI-issuing** archive (Zenodo/figshare/Software Heritage), and make the paper point at
+  licensed, **DOI-issuing** archive (Zenodo/figshare/Dryad), and make the paper point at
   it.
 - **Complete the Springer rights form:** ETAPS proceedings are gold open access under **CC-BY**;
   submit the consent-to-publish / license form correctly so the paper is released open access with
   copyright retained by the authors.
+
+In the 2027 cycle the final version is due **January 25, 2027**, two weeks after the voluntary artifact
+deadline (January 11) and before its result (February 11): a research paper cannot wait for its badge.
 
 ## De-anonymization sweep (research papers)
 
 | Anonymized at submission | Restore at camera-ready | Watch for |
 |---|---|---|
 | Author block, affiliations, ORCID | Full, correctly ordered | Wrong author order breaks the DOI citation |
-| Tool / system name | Real name throughout text, figures, artifact | A leftover placeholder name in a caption |
+| Tool / system name, if you replaced it (not required) | Real name throughout text, figures, artifact | A leftover placeholder name in a caption |
 | Acknowledgements, funding | Restored | Grant numbers required by funders |
 | Self-citations (third person) | Natural first-person where it aids clarity | Over-correcting and double-citing |
 | Anonymized artifact link | Public DOI archive | The old anonymized URL surviving in a footnote |

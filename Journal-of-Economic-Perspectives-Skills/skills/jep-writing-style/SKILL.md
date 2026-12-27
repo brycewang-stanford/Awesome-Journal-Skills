@@ -28,14 +28,14 @@ JEP prose is **engaging, clear, and authoritative-but-readable** — the famous 
 
 ## The abstract and opening
 
-- **Abstract:** plain-language, hook-forward — what question, what we now understand, why it matters. No estimating equations, no asterisks, no method-flexing. JEP applies AEA house style at copyediting, so write for *clarity*, not pre-formatting (re-confirm current abstract guidance on the official page; 检索于 2026-06).
+- **Abstract:** plain-language, hook-forward — what question, what we now understand, why it matters. No estimating equations, no asterisks, no method-flexing. The JEP pages state no abstract length or format, so write for *clarity* and ask the editors if you need a number (检索于 2026-12-27).
 - **Opening lines:** the hook from `jep-narrative-arc` (a puzzle, a fact, a vivid example, a live debate), never "The literature on X has grown rapidly."
 - **First page test:** a non-specialist economist should know the question, why it matters, and roughly the answer by the bottom of page one.
 
 ## House-style notes (verify on the official AEA pages)
 
-- AEA house style is applied by the copyeditor at acceptance; the submitted manuscript need not pre-conform — write for readability.
-- JEL codes and an abstract are part of AEA front matter (re-confirm exact JEP requirements; 检索于 2026-06；以官网为准).
+- JEP has no public style guide (unlike JEL); the Managing Editor sends a full set of suggested edits on the draft — write for readability.
+- JEL codes, keywords, and an abstract format are not mentioned on the JEP pages (检索于 2026-12-27；以官网为准); supply them if the editors ask.
 - References are part of the synthesis, not a flex — cite what carries the argument and the further-reading value, consistent with JEP's broad-audience role.
 
 ## Checklist
@@ -47,7 +47,7 @@ JEP prose is **engaging, clear, and authoritative-but-readable** — the famous 
 - [ ] Paragraphs lead with the point
 - [ ] Abstract is plain-language and hook-forward (no machinery)
 - [ ] First page conveys question + stakes + rough answer
-- [ ] Front matter (abstract / JEL / keywords) checked against current AEA guidance
+- [ ] Front matter (abstract / JEL / keywords) supplied as the editors ask
 
 ## Anti-patterns
 
@@ -66,6 +66,6 @@ JEP prose is **engaging, clear, and authoritative-but-readable** — the famous 
 【Abstract】plain-language, hook-forward, no machinery? [Y/N]
 【Opening hook】[puzzle / fact / example / debate]
 【First-page test】question + stakes + rough answer by p.1? [Y/N]
-【Front matter】abstract / JEL / keywords per AEA guidance? [Y/N]
+【Front matter】abstract / JEL / keywords as the editors ask? [Y/N]
 【Next step】jep-balance-and-objectivity
 ```

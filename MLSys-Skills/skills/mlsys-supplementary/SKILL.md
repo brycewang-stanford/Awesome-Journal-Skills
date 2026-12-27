@@ -6,7 +6,8 @@ description: Use when deciding what goes into an MLSys appendix versus the 10-pa
 # MLSys Supplementary
 
 Use this when splitting a Conference on Machine Learning and Systems submission between
-body and appendix. The 2026-cycle mechanics (verified 2026-07-08): appendices are
+body and appendix. The mechanics, identical in the 2026 and 2027 calls (verified 2026-12-27):
+appendices are
 **unlimited in length**, uploaded as a **separate file** from the main paper, due at the
 same time — and reviewers are **explicitly not required to read them**. That last clause
 is the design constraint everything below follows from.
@@ -61,6 +62,8 @@ appendix.pdf
   cluster hostnames, internal project codenames, or company-identifying trace fields.
 - Scrub trace data specifically — production traces leak identity through service
   names, datacenter labels, and timestamp patterns. Rename fields and state that you did.
+- If a public version of the paper exists, use the submission's different system name and title
+  here too (2027 rule).
 - Code pointers must go to anonymized mirrors; the real repository appears only at
   camera-ready and artifact evaluation.
 - Industrial-track supplements follow that track's looser rule (company identity may
@@ -112,9 +115,9 @@ keep a promises ledger.
 
 ## Cycle-volatility warning
 
-The separate-upload mechanic, unlimited length, and same-deadline rule are 2026-cycle
-facts; earlier cycles differed and the next may too. Confirm the current Call for
-Research Papers wording before finalizing the split.
+The separate-upload mechanic, unlimited length, and same-deadline rule are 2026 and 2027
+facts; the next cycle may differ. The mandatory AI Usage Disclosure belongs in the main
+paper after the references, not in the appendix. Confirm the current call's wording before finalizing the split.
 
 ## Output format
 

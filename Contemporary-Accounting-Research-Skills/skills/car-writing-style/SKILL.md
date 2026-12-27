@@ -26,10 +26,10 @@ CAR caps the abstract at **300 words** on an abstract page that begins the manus
 ## CAR Style Guide conventions
 
 - **Footnotes, not endnotes**, for in-text notes.
-- **References begin on a new page** after the manuscript text, in the author-date style typical of accounting journals (the CAR Style Guide governs the exact format — set your reference manager to an author-date style and reconcile against it).
+- **References begin on a new page** after the manuscript text, in a modified version of the *Chicago Manual of Style* author-date format (the CAR Style Guide governs the exact format — set your reference manager to Chicago author-date and reconcile against it).
 - 12-point, double-spaced; pages numbered sequentially after the abstract page.
 - Keep the manuscript **blind**: no author names, affiliations, or "our prior work" phrasing — self-cite neutrally.
-- Declare any **generative-AI** use and describe it in the Methods section (grammar/reference tools are exempt).
+- Declare any **generative-AI** use and describe it in the Methods section (data analysis, data management, spelling/grammar and referencing tools are exempt).
 
 ## Accounting-term consistency pass
 

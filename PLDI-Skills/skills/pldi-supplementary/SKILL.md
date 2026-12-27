@@ -6,12 +6,12 @@ description: Use when deciding what accompanies a PLDI submission beyond the 20 
 # PLDI Supplementary Material
 
 PLDI's cap is on *text pages excluding bibliography* in the main submission
-(20 for the 2026 cycle); everything else — complete proofs, full benchmark
-tables, anonymized implementations — is supporting material whose exact
-submission mechanics (appendix inside the PDF vs separate upload, size limits,
-reviewer obligations) are reset per cycle and were **not fully visible for 2026
-(待核实)**. Decide placement by role first, then check the live CFP for the
-mechanics.
+(20 for the 2027 cycle, AI Use section included); everything else — complete proofs, full
+benchmark tables, anonymized implementations — is supplementary material, uploaded at the
+same time as the paper, fully anonymized, and read only if a reviewer chooses to (PLDI 2027
+call, read 2026-12-27). Appendices belong there: the 2026 call said outright that they may
+not sit in the main submission PDF. The Data-Availability Statement is different — it goes in
+the paper, right before the references, and does not count toward the cap.
 
 ## Placement by role
 
@@ -19,13 +19,14 @@ mechanics.
 |---|---|---|
 | Proof sketches of main theorems | Main text | Reviewers judge soundness from the body |
 | Full proofs, case analyses | Appendix/supplement | Depth on demand; body states theorem + sketch |
+| Mechanized proof scripts (when a main contribution) | Supplement, at submission | 2027 rule: not accepted later at author response; state any axioms in the paper |
 | Headline benchmark results | Main text | The claim lives or dies here |
 | Per-benchmark raw tables, extra configurations | Supplement | Evidence of thoroughness, not the argument |
 | Anonymized source code | Anonymous link or upload | Early credibility; becomes the AE artifact later |
 | Semantics figures too large for the text block | Rethink first | If reviewers need it to follow §4, it is not supplementary |
 
 The governing rule: **the 20 pages must carry the whole argument.** PLDI
-reviewers are typically not obliged to read beyond the main paper, so a proof
+reviewers are not required to read beyond the main paper, so a proof
 step or baseline definition that exists only in the supplement effectively does
 not exist for a skeptical reviewer.
 
@@ -71,5 +72,5 @@ since the same package matures into the post-acceptance Zenodo artifact
 [Placement map] item -> body / appendix / code drop
 [Anonymity sweep] git dirs / metadata / paths / license headers / hosting
 [Consistency] body numbers recomputable from supplement? theorem numbering aligned?
-[Mechanics 待核实] appendix-vs-upload rules and size caps from the live CFP
+[Mechanics] appendix uploaded separately? proof scripts included? size caps (待核实) from the live form
 ```

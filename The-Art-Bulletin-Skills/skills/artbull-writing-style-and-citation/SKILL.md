@@ -7,8 +7,9 @@ description: Use when polishing prose and formatting citations for an Art Bullet
 
 The Art Bulletin follows **The Chicago Manual of Style**, using **endnotes (not footnotes)** for the
 scholarly apparatus, per the CAA Publications Style Guide. The prose must be precise about objects and
-arguments, and the notes and captions must be flawlessly consistent. (Verify the current Chicago
-edition — the Style Guide states the 17th; an older page referenced the 16th. See 待核实.)
+arguments, and the notes and captions must be flawlessly consistent. The current edition is the
+**18th**: CAA's preparation page and its August 2026 Style Guide both say so. An older preparation page
+still online cites the 16th, and the superseded 2021 guide the 17th; ignore both.
 
 ## When to trigger
 
@@ -20,7 +21,10 @@ edition — the Style Guide states the 17th; an older page referenced the 16th. 
 ## Style & citation norms
 
 1. **Chicago notes, as endnotes.** Numbered consecutively, superscript after punctuation; full
-   citation at first mention, short form thereafter (CMOS **chapter 14**). Not author-date.
+   citation at first mention, then surname, short title, page (CMOS **13.37** in the 18th ed.). Not
+   author-date, **no bibliography**, no "op. cit."; unlike CMOS, CAA still uses **"Ibid."** for the single
+   work cited in the note just before. CAA's preparation page asks for place of publication and publisher
+   in the full note, while its newer Style Guide drops the place: follow one consistently.
 2. **Precise art-historical prose.** Name media, techniques, and conventions correctly; describe
    works exactly; avoid vague evaluative adjectives that stand in for analysis.
 3. **Captions and credit lines.** Artist, *italicized title*, date, medium, dimensions (inches then
@@ -30,7 +34,7 @@ edition — the Style Guide states the 17th; an older page referenced the 16th. 
    every figure is cited in the prose.
 5. **Quotations and translations.** Original language where wording matters, with accurate
    translations; consistent treatment of titles, foreign terms, and transliteration.
-6. **Manuscript mechanics.** 12-point, double-spaced, Microsoft Word (not PDF); endnotes, not
+6. **Manuscript mechanics.** 12-point Times New Roman, double-spaced, US English, Microsoft Word (not PDF); endnotes, not
    footnotes; one consistent style throughout.
 
 ## Anti-patterns
@@ -49,7 +53,7 @@ copyeditor (and referee) will notice every slip.
 
 | Element | Correct here | Common error | Correction |
 |---|---|---|---|
-| Citation system | Chicago **notes** as endnotes (CMOS ch. 14) | Author-date, or footnotes | Convert to numbered endnotes; full first, short after |
+| Citation system | Chicago **notes** as endnotes (CMOS 18th ed.) | Author-date, or footnotes | Convert to numbered endnotes; full first, short after |
 | Caption content | Artist, *italic title*, date, medium, dimensions (in. then cm), collection, location | Missing dimensions or location | Complete every field in the prescribed order |
 | Credit line | The rights holder's exact mandated wording, parenthetical | Generic or omitted credit | Reproduce the wording the permission requires |
 | Prose | Precise about media, technique, convention | Evaluative filler ("masterful," "stunning") | Replace the adjective with what is observable |
@@ -68,22 +72,22 @@ collection, location, and the museum's mandated credit line in parentheses.
 ## Style objections an editor flags, and the house-style fix
 
 - *"These are author-date citations."* The venue uses Chicago notes; convert to endnotes and drop the
-  parentheticals (CMOS ch. 14).
+  parentheticals.
 - *"The captions are incomplete."* Add the missing dimensions, location, and the rights holder's exact
   credit line, since the permission is conditional on the wording.
 
 ## Calibration anchor (hedge where uncertain)
 
 - The apparatus rides in **endnotes**, which count toward the long-form word cap, so short-form
-  consistency matters across a long article (confirm the current Chicago edition and caps against the
+  consistency matters across a long article (confirm the caps against the
   journal's current submission guidelines); the credit line is the visible end of the image-permissions
   pipeline, and incorrect wording can breach the grant (`artbull-images-and-permissions`).
 
 ## Output format
 
 ```
-【Citation style】Chicago notes / endnotes, CMOS ch. 14? [Y/N]
-【Chicago edition】confirmed on live page? (17th per Style Guide; 待核实)
+【Citation style】Chicago notes / endnotes, no bibliography? [Y/N]
+【Chicago edition】18th (CAA preparation page and August 2026 Style Guide)? [Y/N]
 【Captions】full credit lines + mandated wording? [Y/N]
 【Figure refs】every figure cited, consistent "Figure n"? [Y/N]
 【Prose】precise about objects, no filler adjectives? [Y/N]
@@ -94,4 +98,4 @@ collection, location, and the museum's mandated credit line in parentheses.
 ## Supplementary resources
 
 - [`../../resources/external_tools.md`](../../resources/external_tools.md) — Chicago notes reference managers and manuscript tooling
-- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — Chicago edition (待核实), CMOS ch. 14, caption/credit-line format
+- [`../../resources/official-source-map.md`](../../resources/official-source-map.md) — Chicago edition (18th), notes style, caption/credit-line format

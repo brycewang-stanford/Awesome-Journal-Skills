@@ -18,7 +18,7 @@
 > **Use principle (zero hallucination):** this file gives **design positioning only**. It does not
 > reproduce or invent findings, coefficients, or quotations — read the original on the University of
 > Chicago Press site before citing any result. For JOP-specific policy (the **35-page** Research Article /
-> **10-page** Short Article budget, double-blind review, and the **acceptance-contingent-on-replicability**
+> **14-page** Short Article budget, double-blind review, and the **acceptance-contingent-on-replicability**
 > verification by a JOP replication analyst) and the do-not-misattribute list, see
 > [`../official-source-map.md`](../official-source-map.md).
 

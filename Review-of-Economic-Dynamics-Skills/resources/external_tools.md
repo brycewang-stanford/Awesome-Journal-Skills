@@ -46,7 +46,7 @@ models. Choose tools that produce a clean, runnable replication archive — RED'
 
 ## Writing & submission
 
-- **LaTeX** via Elsevier's `elsarticle` class (RED accepts LaTeX; initial formatting is "your paper your way").
+- **LaTeX** via Elsevier's `elsarticle` class (RED accepts LaTeX; upload editable source and separate figure files).
 - **BibTeX/biblatex** in **author-year (Harvard)** style to match RED's reference system.
 - **SSRN** — RED offers free preprint posting during submission (public once past desk screen).
 

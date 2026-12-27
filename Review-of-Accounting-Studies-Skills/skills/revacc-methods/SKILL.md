@@ -27,7 +27,7 @@ Accounting treatments — disclosure choices, conservatism, auditor selection, t
 | A plausibly exogenous shock to the information environment | Natural experiment; pre-trends shown |
 | Information content of an accounting signal | Short-window event study with a clean benchmark and confound check |
 
-State the **estimating equation**, the **unit and level**, the **fixed effects** (firm, year, industry-year), and the **identifying variation** explicitly. The design section must make a skeptic believe the variation is as-good-as-random conditional on controls. RAST's first-round-decision culture means a weak design is more likely to draw a reject than a "fix it in revision."
+State the **estimating equation**, the **unit and level**, the **fixed effects** (firm, year, industry-year), and the **identifying variation** explicitly. The design section must make a skeptic believe the variation is as-good-as-random conditional on controls. RAST's policy of committing early to accept-reject decisions means a weak design is more likely to draw a reject than a "fix it in revision."
 
 ## Measurement design is part of identification
 

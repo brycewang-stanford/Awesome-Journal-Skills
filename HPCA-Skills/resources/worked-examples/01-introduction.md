@@ -131,7 +131,7 @@ Mapped to the skill checklists:
   memory-system *behavior* is the contribution — a strong HPCA fit rather than a pure-theory
   or full-stack-co-design re-route (`hpca-topic-selection`).
 - **11-page discipline** — the characterization and mechanism carry the body while
-  exhaustive per-configuration tables and the artifact live in the appendix and the anonymized
+  exhaustive per-configuration tables and the artifact live in the anonymized
   mirror (`hpca-writing-style`; `hpca-supplementary`).
 
 > Next: see [`../exemplars/library.md`](../exemplars/library.md) for **real, dblp-verified

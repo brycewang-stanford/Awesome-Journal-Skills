@@ -1,6 +1,6 @@
 ---
 name: edbt-review-process
-description: Use when reasoning about how an EDBT research submission is evaluated, covering Microsoft CMT reviewing, the author-feedback phase, the accept / revise / reject decision, the in-cycle revise-and-resubmit second read by the original reviewers, the cycle-to-conference roll, and how EDBT's rolling model differs from SIGMOD/VLDB/ICDE and the co-located ICDT.
+description: Use when reasoning about how an EDBT research submission is evaluated, covering Microsoft CMT reviewing, the author-feedback phase, the accept / revise / reject decision, the in-cycle revise-and-resubmit second read by the original reviewers, which edition each cycle feeds, and how EDBT's rolling model differs from SIGMOD/VLDB/ICDE and the co-located ICDT.
 ---
 
 # EDBT Review Process
@@ -14,18 +14,22 @@ chance inside the same cycle, not a soft rejection.
 
 ## Process model
 
-- Reviewing runs in **Microsoft CMT** (Conference Management Toolkit). Confirm the blind policy for
-  the cycle — single- vs double-blind is decided per edition (**待核实**; EDBT has historically used
-  author-identified single-blind reviewing).
+- Reviewing runs in **Microsoft CMT** (Conference Management Toolkit). EDBT 2027
+  is **single-blind**: authors list names and affiliations, reviewers stay anonymous. Confirm it for
+  each edition.
 - Each paper is read by multiple program-committee members who weigh the significance of the
   data-management contribution, technical soundness, the fairness and honesty of the evaluation
   (real workloads, tuned baselines, realistic scale), reproducibility, and clarity.
-- The cycle includes an **author-feedback phase** on the initial reviews, then a first notification
+- The cycle includes a brief **author-feedback phase** on the initial reviews, in which authors may
+  only clarify misunderstandings, then a first notification
   of **accept / revise / reject**.
 - A **revise** becomes a revised submission plus a change letter, re-read — generally by the
   original reviewers — for a second notification of accept / reject **within the cycle**.
-- Accepted papers publish **open access on OpenProceedings.org** (CC-BY-NC-ND). Earlier-cycle
-  acceptances present at that year's conference; last-cycle acceptances roll to the next edition.
+  Revisions get about one month. The 2027 reviewer guidelines allow rejection at this point only if
+  a requested item was not satisfactorily done.
+- A small number of papers are accepted with **shepherding** after the revision.
+- Accepted papers publish **open access on OpenProceedings.org** (CC-BY-NC-ND). Papers
+  accepted in all three rounds present at the same edition (stated in the 2026 and 2027 calls).
 
 ## Reading a decision against the categories
 
@@ -87,7 +91,7 @@ list; the revision is scored heavily on whether each request got a direct, evide
   revision window like a deadline.
 - **Treating the author-feedback phase as the whole game** — it is short and decision-focused; the
   revision carries the real argument.
-- **Assuming the last cycle presents this year** — it rolls to the next edition.
+- **Assuming the last cycle rolls to the next edition** — all three rounds present together.
 - **Confusing EDBT and ICDT reviewing** — separate calls, separate PCs, despite the joint week.
 - **Projecting last year's cadence** — cycle count and per-cycle timing are decided per edition.
 
@@ -99,5 +103,5 @@ list; the revision is scored heavily on whether each request got a direct, evide
 [Decision category] accept / revise / reject, with the criterion driving it
 [Criterion map] each review point -> significance | soundness | evaluation | reproducibility | clarity
 [Leverage plan] the next-stage action that can actually change the outcome
-[Forbidden moves] unsupported new claims / (if double-blind) identity leak
+[Forbidden moves] unsupported new claims / new results pushed into the feedback phase
 ```

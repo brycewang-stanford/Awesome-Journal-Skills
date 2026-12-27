@@ -9,7 +9,7 @@ description: Use when deciding which expecon-* sub-skill to invoke next, or when
 
 This is the router. It tells you **which expecon-* skill to use at the current stage** of a manuscript aimed at *Experimental Economics* — the **official journal of the Economic Science Association (ESA)** and the field's flagship for **experimental METHODS in economics**: lab experiments, lab-in-the-field, field experiments, market and game experiments, methodology of experimentation, and replications. The journal is defined by **method, not topic**. A clean public-goods design and a clean matching-market design compete in the same queue; what they share is craft.
 
-Operational tells that you are at Experimental Economics and not a sibling: the journal moved from Springer to **Cambridge University Press in January 2025 (Vol. 28), fully open access (CC BY)** on behalf of the ESA (检索于 2026-06；以官网为准); submission runs through **Editorial Manager (editorialmanager.com/eec)** under **anonymous (double-blind) refereeing**, with **two editors** approving each accepted paper; **participant instructions must be supplied at submission**; and two hard gates dominate everything else — **real salient incentives** and the **ESA NO-DECEPTION norm**. A study that deceives participants is effectively a desk reject. Default assumption unless the user says otherwise: treat the target as Experimental Economics.
+Operational tells that you are at Experimental Economics and not a sibling: the journal moved from Springer to **Cambridge University Press in January 2025 (Vol. 28), fully open access** on behalf of the ESA (检索于 2026-12-27；以官网为准); submission runs through **Editorial Manager (editorialmanager.com/eec)** under **single-anonymized review** (referees see the authors' names), with **two editors** approving each accepted paper; **participant instructions must be supplied at submission**; and two hard gates dominate everything else — **real salient incentives** and the **ESA NO-DECEPTION norm**. A study that deceives participants is effectively a desk reject. Default assumption unless the user says otherwise: treat the target as Experimental Economics.
 
 ## When to trigger
 
@@ -88,5 +88,5 @@ A third, softer gate — **pre-registration / Registered Report intent** — is 
 【Next skill】<one expecon-* skill>
 【Reason】why this is the binding constraint
 【Gate check】incentives salient? no deception? instructions ready?
-【Source check】official facts verified or marked 检索于 2026-06；以官网为准 / 待核实
+【Source check】official facts verified or marked 检索于 2026-12-27；以官网为准 / 待核实
 ```

@@ -44,7 +44,7 @@ run n-gram or substring overlap between test instances and any accessible pretra
 or fine-tuning corpora; where training data is closed (API models), state that
 directly and, when feasible, add a post-cutoff or perturbed test slice. Report the
 audit even when it finds nothing — "we checked" is evidence; silence is a reviewer
-question you chose to receive in July instead of answering in May.
+question you chose to receive in the response window instead of answering before submission.
 
 ## Statistical practice that survives review
 

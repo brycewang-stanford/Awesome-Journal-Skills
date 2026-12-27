@@ -14,7 +14,7 @@ you invest in design.
 
 - Deciding whether an idea belongs in GCB versus a regional, taxon-specific, or conservation-practice journal
 - Framing the global-change **significance** and the **mechanism** up front
-- Choosing the article type (Primary Research Article, Technical Advance, Review, Opinion/Perspective)
+- Choosing the article type (Research Article, Technical Advance, Review, Opinion/Perspective)
 
 ## The GCB fit test
 
@@ -33,7 +33,7 @@ you invest in design.
 - State the driver, the response, the system, and the scale in one sentence.
 - Name the **mechanism** you will test and the alternative explanations you will rule out.
 - Decide whether the contribution is **empirical** (new mechanism/data), **methodological** (Technical
-  Advance), or **synthetic** (Research Review) — that sets the article type.
+  Advance), or **synthetic** (Review) — that sets the article type.
 
 ## Fit triage at a glance
 
@@ -46,7 +46,7 @@ screen tends to treat each pattern; it is guidance, not a guarantee.
 | Single-site phenology record, no mechanism | Weak | No | No | Reframe or redirect |
 | Conservation action plan for one reserve | No | No | No | Out of scope |
 | New flux-partitioning method tested globally | Implicit | Methodological | Yes | Technical Advance |
-| Synthesis of eCO2 effects on N cycling | Yes | Yes | Yes | Research Review |
+| Synthesis of eCO2 effects on N cycling | Yes | Yes | Yes | Review |
 
 ## Worked micro-example (illustrative)
 
@@ -55,7 +55,7 @@ out of scope. Sharpened for GCB: "we test whether drought-induced growth decline
 failure versus carbon starvation, and whether the threshold transfers across an aridity gradient from
 temperate to semi-arid forests." Now there is a named driver (drought), a contested mechanism (hydraulic
 vs carbon), and cross-system reach (the aridity gradient). The same data, reframed around mechanism and
-generality, becomes a candidate Primary Research Article. The framing is illustrative.
+generality, becomes a candidate Research Article. The framing is illustrative.
 
 ## Reframing pushback patterns
 
@@ -80,7 +80,7 @@ generality, becomes a candidate Primary Research Article. The framing is illustr
 【Mechanism】what is being explained, not just correlated
 【Broad relevance】why it matters beyond one site/species
 【Evidence type】manipulation / observation / modelling / synthesis
-【Article type】Primary Research Article / Technical Advance / Research Review / Opinion / Perspective
+【Article type】Research Article / Technical Advance / Review / Opinion / Perspective
 【Fit verdict】strong / needs reframing / out of scope → why
 【Next】gcb-literature-positioning
 ```

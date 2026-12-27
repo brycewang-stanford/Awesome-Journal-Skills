@@ -18,7 +18,7 @@ A CoNEXT reviewer will mentally check whether you engage the right bodies of wor
 - **Measurement:** IMC (and PAM) for internet/system measurement methodology and findings.
 - **Performance/modeling:** SIGMETRICS for analysis and evaluation methodology.
 - **Wireless/mobile:** MobiCom, MobiSys, and related venues when relevant.
-- **The journal and letters record:** IEEE/ACM ToN, CCR (SIGCOMM Computer Communication Review), and
+- **The journal and letters record:** IEEE ToN (formerly IEEE/ACM ToN), CCR (SIGCOMM Computer Communication Review), and
   now **PACMNET** itself.
 
 Missing the lane your paper lives in — e.g., a measurement paper that ignores IMC methodology, or a

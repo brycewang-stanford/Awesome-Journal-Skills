@@ -45,7 +45,7 @@ reaching population scientists and respecting the format — not about generatin
 - Cut throat-clearing and literature dumps; engage the demographic conversation, not every paper (see
   `demog-literature-positioning`).
 - Prefer one decisive figure (a Lexis surface, an age schedule) to three redundant tables.
-- Keep within the **table/figure limit** (~8 for Articles, 4 for Notes — see `demog-tables-figures`).
+- Keep within the **table/figure limit** (8 combined for Articles, 4 for Notes — see `demog-tables-figures`).
 
 ## Anti-patterns
 
@@ -57,7 +57,7 @@ reaching population scientists and respecting the format — not about generatin
 
 ## Calibration anchor: write the population process, not the association
 
-Demography, the open-access flagship of the Population Association of America at Duke University Press,
+Demography, the flagship of the Population Association of America at Duke University Press,
 reads as population science when the prose names a *process* — fertility, mortality, migration, family
 formation, or compositional change — and the quantity that measures it. Two illustrative rewrites
 (language invented to show the move):

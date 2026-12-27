@@ -24,14 +24,24 @@ before upload.
 - **Review model:** **double-blind anonymous** — anonymize the manuscript; supply author details
   separately as the system requires.
 - **Formats:** **Article** (≤ ~35 pages) and **Brief Report** (≤ ~25 pages), including abstract, text,
-  tables, and figures.
+  tables, and figures. The reference list does **not** count toward the Article total (JMF Style Guide), but a
+  Brief Report's **does** count inside the 25 pages and may run to at most 4 pages (JMF FAQ). Online supplemental appendix: **≤ 10 pages**.
+- **Notes and exhibits:** no footnotes or endnotes; embed tables and figures in the text for review; article
+  figures in grayscale; at most two decimal places in tables.
+- **Keywords:** choose up to **6** from the list in the portal.
 - **Abstract:** **structured, ~200–225 words** — Objective / Background / Method / Results /
   Conclusion / Implications — included in the main document.
 - **Style:** **modified APA**; Microsoft Word, 12-point font; **bias-free language** per APA.
 - **Data:** **data availability statement** per Wiley's data-sharing policy; replication-level detail
   and shared/restricted data access path.
-- **ORCID / fees:** ORCID is common in Wiley workflows; live-check the current portal for required
-  identifiers, submission charges, and open-access APC options.
+- **AI use:** if AI tools such as ChatGPT were used to develop any portion of the manuscript, describe that use
+  transparently and in detail in the **Methods** section (Wiley's JMF author page).
+- **ORCID / preprints:** Wiley lists ORCID as **required** for JMF and preprints as **accepted**.
+- **Submission fee:** 待核实. NCFR's last archived first-submission page (May 2024) charged a nonrefundable
+  **$25 (NCFR members) / $35 (nonmembers)** on first submissions. Whether it survived the June 2025 portal move
+  could not be confirmed, so check NCFR's page before upload.
+- **Open access (optional):** Wiley's two current pages disagree on the APC, USD 4,250 (price list) and
+  USD 4,460 (journal finder).
 
 ## Preflight checklist
 
@@ -49,8 +59,9 @@ before upload.
 ### Data, ethics & files
 - [ ] **Data availability statement** drafted (shared / restricted + access path)
 - [ ] Replication materials / code staged (OSF/ICPSR/Dataverse) where data terms allow
+- [ ] AI use, if any, described in the Methods section
 - [ ] Ethics / IRB / human-subjects protections documented
-- [ ] Corresponding-author **ORCID** ready if required; fee/OA status checked in the live portal
+- [ ] Corresponding-author **ORCID** ready (required); submission fee and OA status checked in the live portal
 
 ## Desk-handling patterns at JMF (avoid before upload)
 
@@ -83,7 +94,8 @@ availability statement and the live portal link get confirmed.
   named datasets you uniquely collected, and PDF metadata all leak identity in a double-blind venue.
 - *"Could identify participating families."* Generalize town names, employers, and rare family
   configurations so no couple or child is re-identifiable.
-- *"Format limit exceeded."* The page cap typically *includes* tables and figures; thin the exhibits or
+- *"Format limit exceeded."* The page cap *includes* the abstract, tables and figures (not the Article
+  reference list); thin the exhibits or
   move detail to supplements rather than shrinking margins or font.
 
 ## Calibration anchors (hedged where uncertain)

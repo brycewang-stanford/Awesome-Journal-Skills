@@ -14,7 +14,7 @@ description: Use when assembling data, code, and spatial-data documentation for 
 
 ## What JEG actually requires (and what it does not)
 
-JEG's data/code policy is **encouragement-based and triggered after acceptance**, not a mandatory pre-acceptance replication archive (检索于 2026-06；以官网为准). Authors are asked at acceptance whether associated data exist and whether they wish to publish them as supplementary material; ORCID is required at submission. This is a genuine point of difference from QE, AEJ, and the AEA journals, which run a Data Editor reproducibility check before acceptance.
+JEG's data/code policy is **encouragement-based and triggered after acceptance**, not a mandatory pre-acceptance replication archive (检索于 2026-12-27；以官网为准). The guidelines "strongly encourage" authors, where ethically feasible, to make all data and code available. Authors are asked immediately after acceptance whether associated data exist and whether they wish to publish them as supplementary material; if so, they indicate it at the end of the article. Data and software available online should be cited in the reference list. ORCID is required at submission. This is a genuine point of difference from QE, AEJ, and the AEA journals, which run a Data Editor reproducibility check before acceptance.
 
 The practical implication: at JEG you are not forced to deposit, but a credible, well-documented package is a strong signal and pre-empts the reproducibility objection. **Build it as if it were required** — referees increasingly expect it, and editors may ask — but understand the timing and the discretion the policy gives you.
 

@@ -6,8 +6,8 @@ description: Use when drafting a SOSP author response during the pre-PC-meeting 
 # SOSP Author Response
 
 Use this when SOSP reviews land and the response window opens. SOSP's response phase
-has an unusually narrow charter, stated in the CFP (verified 2026-07-08 for the 2026
-cycle): responses exist to **correct factual errors in the reviews** and to **answer
+has an unusually narrow charter, stated in the CFP (re-verified 2026-12-27 for the 2026
+cycle, whose window ran June 22-24): responses exist to **correct factual errors in the reviews** and to **answer
 questions reviewers explicitly posed**. They must not add new experiments or data,
 describe work done since submission, or promise follow-up work. Submitting a response
 is optional, and while no hard cap is stated, authors are strongly encouraged to stay
@@ -26,7 +26,7 @@ the paper.
 | "We have since run the benchmark on 128 nodes and..." | No | New data after the deadline |
 | "We will add a comparison against X in the final version" | No | Promised work |
 | Re-arguing novelty against a reviewer's taste judgment | Technically allowed, usually wasted words | Not a factual error |
-| Pointing to the supplementary document for detail the reviewer missed | Yes, sparingly | It was part of the submission |
+| Relying on the supplementary document for an answer | No | The CFP: PC members need not read it, so responses "must not rely on the existence of those materials" |
 
 ## Hour-zero triage
 
@@ -72,10 +72,10 @@ and Fig. 9 measures it at three log sizes.
 per-session (§2, invariant I2). The distinction affects the Rev A example: ...
 ```
 
-## Tone calibration for a single-track PC
+## Tone calibration for a PC meeting
 
-Every accepted SOSP paper is discussed in front of the whole committee, so your
-response's audience is wider than the three or four people who reviewed it. Write so a
+The CFP places the response ahead of final consideration at a program committee meeting, so
+assume your response's audience is wider than the three or four people who reviewed it. Write so a
 non-reviewer PC member encountering the paper for the first time at the meeting sees
 authors who are precise, unrattled, and honest about limits. Concede real weaknesses in
 one clean sentence ("The evaluation does not include workload X; the submitted results

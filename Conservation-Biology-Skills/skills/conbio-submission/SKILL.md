@@ -1,12 +1,12 @@
 ---
 name: conbio-submission
-description: Use when running the final pre-submission preflight for Conservation Biology via Wiley's ScholarOne Manuscript Central — article-type selection, double-blind preparation, word/abstract caps, Style Guide formatting, data-availability statement, and declarations. Final checks; it does not draft content.
+description: Use when running the final pre-submission preflight for Conservation Biology via Wiley's ScholarOne Manuscript Central — article-type selection, double-blind preparation, word/abstract caps, separate cover page (impact statement, keywords, AI-use statement), Transparency checklist, data-availability statement, and declarations. Final checks; it does not draft content.
 ---
 
 # Submission Preflight (conbio-submission)
 
 The last check before pressing submit on **Wiley ScholarOne Manuscript Central**
-(`mc.manuscriptcentral.com/cobi`). *Conservation Biology* is **double-blind**, so the single most
+(`mc.manuscriptcentral.com/conbio`). *Conservation Biology* is **double-blind**, so the single most
 common avoidable failure is an under-anonymized manuscript. Check upload-week specifics on the official
 page before relying on them (per-type caps can change — see `resources/official-source-map.md`).
 
@@ -19,18 +19,37 @@ page before relying on them (per-type caps can change — see `resources/officia
 ## Process facts
 
 - **Owner / publisher:** Society for Conservation Biology (SCB) / Wiley.
-- **Portal:** **Wiley ScholarOne Manuscript Central** (`mc.manuscriptcentral.com/cobi`).
+- **Portal:** **Wiley ScholarOne Manuscript Central** (`mc.manuscriptcentral.com/conbio`; the address in the
+  journal's Instructions and on SCB's journal page).
 - **Review model:** **double-blind** — anonymize the manuscript and author identities; provide a
-  separate title page.
-- **Article types & word limits:** Contributed Papers 7,000 in current Wiley listings; use the live
-  Instructions for Authors page for the final caps on Research Notes, Reviews, Essays, Conservation
-  Practice and Policy, Comments, Diversity, Letters, and any Registered Reports route.
-- **Abstract:** **≤ 300 words** (none for Letters, Comments, or Diversity).
-- **Word count:** runs from the **first word of the Abstract through the last word of Literature
-  Cited**; **excludes** tables, figure legends, and text in tables.
-- **Exhibits:** about **one table/figure per four pages** of text.
-- **Style:** *Conservation Biology* **Style Guide** (author-date); IMRAD for Contributed Papers,
-  Research Notes, and Practice & Policy.
+  separate cover page. Self-citations may stay; cover-page information must not appear in the manuscript.
+- **Article types & word limits:** Contributed Paper 7,000; Review and Systematic Review 8,000; Essay
+  5,000; Research Letter 3,500 (Research Note is no longer listed); Practice and Policy 5,000; Methods 5,000 in
+  the May 2025 PDF but 7,000 in a rendering of the web page (check); Registered Report ~3,500 (stage 1)
+  and 7,000 (stage 2); Comment 2,000; Diversity 2,000; Letter 1,000. Manuscripts substantially over the
+  limit are not sent for review.
+- **Abstract:** **≤ 300 words** per the Style Guide (none for Letters, Comments, or Diversity).
+- **Word count:** runs from the **Abstract through the Acknowledgments**; **excludes** the reference
+  list, table and figure legends, and the body of tables.
+- **Free format at first submission:** number all lines; IMRAD without combined Results/Discussion (not
+  required for Essays, Diversity, or Practice and Policy); author-year citations; tables and figures
+  after the references; no text boxes. The full Style Guide applies at revision.
+- **Exhibits:** the 2023 Style Guide allows about **one table/figure per 1,000 words**.
+- **Cover page (separate file):** title, article impact statement (≤ 140 characters), 5-8 keywords,
+  word count, affiliations, one corresponding author, Acknowledgments text, preprint link if any, and
+  the AI-use statement below.
+- **AI use:** the current web Instructions ask for a cover-page statement in **every** case: either that
+  AI was not used, or which section, tool/version/provider, human review, and effect on results. AI may
+  help find data and literature, streamline analysis, and improve English; it should not create data,
+  interpret literature or data, or compose the manuscript.
+- **Also required:** the Transparency, Openness, and Reproducibility Checklist, ORCID, a conflict-of-interest
+  declaration in ScholarOne, and suggested reviewers (6 in the May 2025 PDF, at least 4 in a rendering of
+  the web page).
+- **Costs:** the subscription route has **page charges** of US$150 per page (US$120 for SCB members;
+  paid-up members may request a full waiver); optional open access is US$3,570 on Wiley's Journal Finder and open-access
+  page but US$3,400 in the Instructions (check), less 20% for SCB members.
+- **Cover letter:** use it to describe any data, figures, or text already published, in press, or submitted
+  elsewhere.
 - **Data:** **data-availability statement** for research/synthesis articles; the journal-specific Wiley
   tier encourages data sharing, so archive shareable data/code in a DOI-capable repository and document
   restrictions for sensitive data.
@@ -38,37 +57,40 @@ page before relying on them (per-type caps can change — see `resources/officia
 ## Preflight checklist
 
 ### Article type & length
-- [ ] Article type chosen and its word cap met (count Abstract → Literature Cited)
+- [ ] Article type chosen and its word cap met (count Abstract → Acknowledgments, references excluded)
 - [ ] Abstract ≤ 300 words, states problem + approach + finding (omit where the type forbids it)
-- [ ] Exhibit count within ~one per four pages; extras moved to Supporting Information
+- [ ] Exhibit count within ~one per 1,000 words; extras moved to Supporting Information
 
 ### Anonymity (double-blind)
 - [ ] No author names, affiliations, or acknowledgments in the manuscript
-- [ ] Self-references neutralized ("as we showed in…" removed)
+- [ ] Self-references neutralized ("as we showed in…" removed); the preprint, if any, is not cited
 - [ ] Identifying **file metadata stripped** (document properties, comments)
-- [ ] Separate (non-anonymous) title page prepared as a distinct file
+- [ ] Separate (non-anonymous) cover page prepared as a distinct file, with impact statement (≤ 140
+      characters), 5-8 keywords, word count, Acknowledgments, and the AI-use statement
 
 ### Format & content
-- [ ] Style Guide formatting; consistent author-date citations; title-style rules followed
+- [ ] All lines numbered; author-year citations; Style Guide title rules followed (full Style Guide
+      formatting is only required at revision)
 - [ ] IMRAD order where required; no combined Results/Discussion; no separate Conclusion
 - [ ] Figures/tables/maps self-contained and accessible; sensitive localities masked
       (see `conbio-figures-and-tables`)
 - [ ] **Conservation relevance** stated explicitly (see `conbio-conservation-relevance-and-implications`)
 
 ### Compliance & data
-- [ ] Ethics / permits / animal-care / human-subjects compliance stated
+- [ ] Ethics / permits / animal-care / human-subjects compliance stated in Methods
+- [ ] Transparency, Openness, and Reproducibility Checklist completed (ScholarOne, Instructions and Forms)
 - [ ] **Data-availability statement** drafted; data/code package staged for a public repository
       (see `conbio-reporting-and-data-policy`)
 - [ ] Sensitive-species data masked; restricted-data access path provided
 
 ## ScholarOne file manifest (stage the upload in this order)
 
-`cobi` on Manuscript Central expects the pieces as separate files, not one merged PDF. Assemble:
+`conbio` on Manuscript Central expects the pieces as separate files, not one merged PDF. Assemble:
 
-1. **Anonymized main document** — blinded manuscript with the abstract, IMRAD body, Literature Cited,
+1. **Anonymized main document** — blinded manuscript with the abstract, IMRAD body, references,
    and the Supporting Information paragraph; no names, affiliations, or acknowledgments.
-2. **Separate title page** — the non-anonymous file carrying authors, affiliations, ORCID, and the
-   corresponding author. Keep it out of the blinded document entirely.
+2. **Separate cover page** — the only file with author identities: affiliations, the corresponding
+   author, impact statement, keywords, word count, Acknowledgments, and AI-use statement.
 3. **Figures, tables, and maps** — self-contained, colorblind-safe, legible in grayscale, with sensitive
    localities masked (see `conbio-figures-and-tables`).
 4. **Supporting Information** — full model output, balance/sensitivity runs, protocols.
@@ -85,10 +107,10 @@ Run these in order before the blinded document is final:
 - Strip **document metadata**: author name in file properties, tracked-change authorship, comment
   initials, and the PDF producer/author fields.
 - Neutralize **self-citation**: change "as we showed in (Author 2021)" to "as shown in (Author 2021)";
-  keep the reference in Literature Cited so the argument is intact.
+  keep the reference in the reference list so the argument is intact.
 - Blind **fieldwork tells**: an unusual site name, a named permit number, or a lab-specific dataset can
   identify the group as surely as a byline — describe the site generically in the blinded copy.
-- Move all **acknowledgments and funding** to the title page; they routinely leak identity.
+- Move all **acknowledgments and funding** to the cover page; they routinely leak identity.
 
 ## Automated preflight (run this first)
 
@@ -115,20 +137,21 @@ it lists as *not checked* still needs the manual items below.
 ## Anti-patterns
 
 - Leaving author identifiers in the text, acknowledgments, or file metadata (breaks double-blind)
-- Merging the title page into the blinded manuscript instead of uploading it as a separate file
+- Merging the cover page into the blinded manuscript instead of uploading it as a separate file
 - Abstract over 300 words; word count outside the chosen type's cap
-- Sending a long paper to the Research Note or Comment type
+- Sending a long paper to the Research Letter or Comment type
 - Choosing Registered Reports after results exist
 - Submitting with no data-availability statement or with sensitive locations exposed
 
 ## Output format
 
 ```
-【Article type】Contributed Paper / Note / Review / Essay / Practice & Policy / Comment (cap met? Y/N)
+【Article type】Contributed Paper / Research Letter / Review / Essay / Practice & Policy / Comment (cap met? Y/N)
 【Anonymized】text + self-refs + file metadata clean? [Y/N]
 【Abstract】word count (≤300, or N/A)
-【Word count】within cap (Abstract→Literature Cited)? [Y/N]
-【Style Guide + IMRAD + title rules】[Y/N]
+【Word count】within cap (Abstract→Acknowledgments)? [Y/N]
+【Cover page】impact statement + 5-8 keywords + AI-use statement? [Y/N]
+【IMRAD + title rules】[Y/N]
 【Data-availability statement + package staged】[Y/N]
 【Next】await decision → conbio-revision-and-rebuttal on revision
 ```

@@ -1,6 +1,6 @@
 # Official Source Map - ICASSP
 
-Access date: 2026-07-09
+Access date: 2026-12-27 (sources marked 2026-07-09 below were not re-read)
 
 This map records the sources behind every ICASSP-specific fact in this pack. ICASSP is the
 flagship conference of the **IEEE Signal Processing Society (SPS)** and is re-hosted by a new
@@ -8,67 +8,202 @@ local organizing committee each year, so the paper kit, dates, portal, and even 
 mechanics are cycle-specific. Reopen the current-year call for papers, paper kit, and SPS
 policy pages before giving submission-ready advice.
 
+**Cycle status on 2026-12-27:** the newest published call is **ICASSP 2027** (Toronto). Its paper
+deadline (23 September 2026) has passed; decisions are due 13 January 2027. **ICASSP 2028** has a
+home page with a date and city only: no call, kit or deadline. Every rule below is the ICASSP 2027
+rule unless it is labelled 2026.
+
 ## Access-method note (read first)
 
-Several primary ICASSP surfaces are served behind an edge gateway that returned **HTTP 403**
-to direct automated fetches on 2026-07-09 (`2027.ieeeicassp.org`, the `cmsworkshops.com`
-paper-kit pages). Those pages were therefore read through **search-engine renderings of the
-exact URLs** and **cross-checked** against the IEEE SPS society site, dblp, and IEEE Xplore
-DOIs. Where a value could be confirmed from at least two independent renderings it is listed
-as verified; where it rested on a single secondary rendering it is marked **待核实**. The
-first maintenance task each cycle is to re-open the primary URLs directly and refresh this
-file.
+On 2026-12-27 the 2026, 2027 and 2028 `ieeeicassp.org` sites, the `cmsworkshops.com` portal and
+paper kits, and the SPS society site were all read by **direct fetch** (HTTP 200). The 403 responses
+recorded on 2026-07-09 no longer occur. `dblp.org` answered with a bot-check page, so it was **not**
+re-read; its row keeps the older date.
 
 ## Primary official sources
 
 | # | Source URL | What it verifies | Access date |
 |---|---|---|---|
-| 1 | https://2026.ieeeicassp.org/ | ICASSP 2026 identity (51st ICASSP), Barcelona venue, 4-8 May 2026 dates, theme "Where Signals Meet Intelligence". | 2026-07-09 |
-| 2 | https://cmsworkshops.com/ICASSP2026/papers.php | ICASSP 2026 submission portal (Conference Management Services / CMS), single-blind policy, 9-paper-per-author cap, link to paper kit and templates. | 2026-07-09 |
-| 3 | https://cmsworkshops.com/ICASSP2026/papers/paper_kit.php | ICASSP 2026 paper-kit format rules: 4 content pages incl. figures/references + optional 5th page (references, funding acknowledgements, Compliance with Ethical Standards only). | 2026-07-09 |
-| 4 | https://2026.ieeeicassp.org/paper-submission-instructions/ | Single-blind statement ("include the author list"), rebuttal/author-response stage, dual-submission and editorial policy pointers. | 2026-07-09 |
-| 5 | https://2026.ieeeicassp.org/ojsp-track/ | OJSP-ICASSP track (8+1 pages, reviewed by the IEEE Open Journal of Signal Processing editorial board, published open access, presented but not in proceedings), pre-registration 10 Sep 2025 / submission 24 Sep 2025. | 2026-07-09 |
-| 6 | https://2026.ieeeicassp.org/publishing-and-paper-presentation-options/ | SPS-journal presentation option: eligible journals (SPM, JSTSP, OJSP, SPL, TASLP, TCI, TIFS, TIP, TMM, TSIPN, TSP), 12-month window before notification, not re-reviewed, not in proceedings. | 2026-07-09 |
-| 7 | https://signalprocessingsociety.org/events/2027-ieee-international-conference-acoustics-speech-and-signal-processing-icassp | ICASSP 2027 identity, Toronto, Canada, 16-21 May 2027. | 2026-07-09 |
-| 8 | https://2027.ieeeicassp.org/ | ICASSP 2027 call-for-papers landing page and full-paper deadline (403 on direct fetch; read via rendering). | 2026-07-09 |
-| 9 | https://dblp.org/db/conf/icassp/ | ICASSP proceedings index used to confirm every exemplar's edition and year (e.g. `conf/icassp/PanayotovCPK15`). | 2026-07-09 |
-| 10 | https://signalprocessingsociety.org/publications-resources/guidelines-reviewers | SPS reviewer guidelines and editorial policies that govern ICASSP review criteria. | 2026-07-09 |
+| 1 | https://2027.ieeeicassp.org/call-for-papers/ | 52nd ICASSP, scope, 2027 dates, OJSP track, journal presentations, Open Preview. | 2026-12-27, direct |
+| 2 | https://cmsworkshops.com/ICASSP2027/papers/paper_kit.php | ICASSP 2027 paper kit (page last updated 7 September 2026): 4+1 format, fonts, abstract and index terms, file rules, ORCID, preprints, copyright form, rebuttal, registration. | 2026-12-27, direct |
+| 3 | https://cmsworkshops.com/ICASSP2027/papers.php | ICASSP 2027 portal (last updated 21 September 2026): deadline clock, 9-paper cap, ORCID, LLM policy, relation-to-prior-work rule. | 2026-12-27, direct |
+| 4 | https://cmsworkshops.com/ICASSP2027/papers/PaperFormat/Template.tex | ICASSP 2027 LaTeX template (`spconf`): names on the PDF, 100-150 word abstract, relation to prior work. | 2026-12-27, direct |
+| 5 | https://2027.ieeeicassp.org/author-guidelines/ | 4+1 rule, registration covers up to four papers, IEEE AI-content disclosure rule. | 2026-12-27, direct |
+| 6 | https://2027.ieeeicassp.org/paper-submission-instructions/ | Prior-work discussion must appear; in-person presentation. | 2026-12-27, direct |
+| 7 | https://2027.ieeeicassp.org/important-dates/ | ICASSP 2027 dates. | 2026-12-27, direct |
+| 8 | https://2027.ieeeicassp.org/sps-policies/ | Conflict-of-interest and ethical-compliance statements, no-show, proxy, refund and preprint policies. | 2026-12-27, direct |
+| 9 | https://2027.ieeeicassp.org/about/editorial-policies/ | Single-anonymous review, at least three reviewers, triage, criteria, optional rebuttal, desk rejects, 9-paper cap, single submission. | 2026-12-27, direct |
+| 10 | https://2027.ieeeicassp.org/publishing-and-paper-presentation-options/ | Conference, OJ-SP and journal-presentation routes and eligibility. | 2026-12-27, direct |
+| 11 | https://2027.ieeeicassp.org/registration/ | Author registration rates and the 10 February 2027 deadline. | 2026-12-27, direct |
+| 12 | https://2027.ieeeicassp.org/sp-grand-challenges/ | ICASSP 2027 Grand Challenges and their own schedules. | 2026-12-27, direct |
+| 13 | https://2027.ieeeicassp.org/venue/ | Metro Toronto Convention Centre. | 2026-12-27, direct |
+| 14 | https://signalprocessingsociety.org/publications-resources/ieee-open-journal-signal-processing/information-authors-ojsp/conference-paper-submission-information | OJSP-ICASSP 2027 track: 8+1 pages, dates, APC. | 2026-12-27, direct |
+| 15 | https://signalprocessingsociety.org/events/2027-ieee-international-conference-acoustics-speech-and-signal-processing-icassp | ICASSP 2027 city, dates, 23 September 2026 deadline. | 2026-12-27, direct |
+| 16 | https://2028.ieeeicassp.org/ | ICASSP 2028: Tokyo, 28 May - 2 June 2028; nothing else published. | 2026-12-27, direct |
+| 17 | https://2026.ieeeicassp.org/ | ICASSP 2026: Barcelona, 4-8 May 2026, "Where Signals Meet Intelligence". | 2026-12-27, direct |
+| 18 | https://cmsworkshops.com/ICASSP2026/papers/paper_kit.php | ICASSP 2026 paper kit: same 4+1 rule, dates, week-long rebuttal. | 2026-12-27, direct |
+| 19 | https://cmsworkshops.com/ICASSP2026/papers.php | ICASSP 2026 portal: 9-paper cap, revision deadline 28 January 2026. | 2026-12-27, direct |
+| 20 | https://2026.ieeeicassp.org/ojsp-track/ | OJSP-ICASSP 2026 track: 8+1 pages, APC US$1795. | 2026-12-27, direct |
+| 21 | https://2026.ieeeicassp.org/camera-ready-instructions/ | ICASSP 2026 camera-ready: follow the portal and paper kit. | 2026-12-27, direct |
+| 22 | https://2026.ieeeicassp.org/eventtype/important-dates/ | ICASSP 2026 notification, camera-ready and registration dates. | 2026-12-27, direct |
+| 23 | https://open.ieee.org/author-guidelines-for-artificial-intelligence-ai-generated-text/ | IEEE rule on disclosing AI-generated content in the acknowledgments. | 2026-12-27, direct |
+| 24 | https://dblp.org/db/conf/icassp/ | ICASSP proceedings index used to confirm every exemplar's edition and year (e.g. `conf/icassp/PanayotovCPK15`). | 2026-07-09 (bot-check page on 2026-12-27, not re-read) |
 
-## Verified 2026-cycle facts used in skills
+## ICASSP 2027 format rules (sources 2-6)
 
-- ICASSP 2026 is the **51st** IEEE International Conference on Acoustics, Speech, and Signal
-  Processing, held in **Barcelona, Spain, 4-8 May 2026** (CCIB), theme
-  **"Where Signals Meet Intelligence."** (Some listings show tutorials beginning 3 May; 待核实.)
-- **Format:** a regular paper is **4 pages** of technical content including all text, figures,
-  and references, with an **optional 5th page** that may contain **only** references, funding
-  acknowledgements, and a Compliance-with-Ethical-Standards statement — the IEEE "4+1" rule.
-- **Review is single-blind.** ICASSP does **not** anonymize submissions; the author list must
-  appear in the submitted PDF. Reviewers see author identities; authors do not see reviewers.
-- **A rebuttal/author-response stage exists.** In the 2026 cycle authors could reply to
-  reviewer comments during a roughly week-long window (reported open until **22 Dec 2025**).
-  This is a comparatively recent addition — older ICASSP cycles had **no** rebuttal.
-- **Submission portal is CMS** (`cmsworkshops.com`, Conference Management Services), not
-  Microsoft CMT. Selection is by **EDICS** subject categories.
-- **Paper deadline for ICASSP 2026 was 17 September 2025**; the accepted-paper revision window
-  ran to **28 January 2026** (待核实 exact time zone/date).
-- **No single author may appear on more than 9 papers.**
-- **Alternative tracks:** the **OJSP-ICASSP** track (8+1 pages, open-access publication in the
-  IEEE Open Journal of Signal Processing, presented at ICASSP but not in the proceedings) and
-  the **SPS-journal presentation** option (present a recently accepted SPS-journal paper, not
-  re-reviewed, not in proceedings). Signal Processing **Grand Challenges** invite top-ranked
-  teams to submit a short paper and present.
-- Proceedings are published in **IEEE Xplore**; presentation is in person by a registered author.
+- **4+1 pages.** Up to **4 pages** of technical content including figures and references, plus one
+  optional **5th page** that may hold **only** references, funding acknowledgements and a
+  Compliance with Ethical Standards statement. A longer paper, or a 5th page with anything else,
+  "will be rejected" (source 2). Some sentences on official pages say the 5th page may hold *only
+  references* (sources 6 and 10, and the kit's own References paragraph); the kit's length rule, the
+  portal and the author guidelines use the wider wording,
+  and the policies page also allows the conflict-of-interest section on the references page.
+- **Abstract:** about 100 to **150 words**, guidance wording ("approximately"), and the same text as
+  in the web form. **Index terms:** up to **5** keywords. **Font:** 9 points or larger. **No page
+  numbers.** Title in capitals, without LaTeX math.
+- **File:** PDF or PostScript up to 5 MB, letter or A4, all fonts embedded, no security settings.
+  English only. Use the ICASSP 2027 templates (`spconf.sty`, `IEEEbib.bst` or the Word file).
+- **Relation to prior work must be discussed** somewhere in the paper (sources 3, 4, 6).
+- **ORCID (new in 2027):** every listed author needs a valid ORCID iD in the form. Papers without
+  them, or whose PDF lists a different set of authors than the form, are automatically withdrawn
+  (source 2). Author order must match as well.
 
-## ICASSP 2027 facts (the live cycle as of 2026-07-09)
+## ICASSP 2027 required and conditional statements (sources 5, 8, 23)
 
-- **ICASSP 2027: Toronto, Canada, 16-21 May 2027** (source 7).
-- **Full-paper submission deadline: 16 September 2026** per multiple aggregators of the 2027
-  call — **~2 months after this file's access date and the next major gate** (source 8; 待核实
-  until the 2027 CFP is readable directly, since one social post mis-stated the year).
+- **Conflict of interest: required in the paper**, including a statement that there is none, together
+  with any financial support. It belongs in the acknowledgments section, which may sit on the
+  references page.
+- **Compliance with Ethical Standards: required in the paper** "irrespective of whether ethical
+  approval was needed", as a separate section that may sit on page 5. For a simulation paper the
+  official sample is "This is a numerical simulation study for which no ethical approval was
+  required." Studies with human or animal subjects must state the review and approval or waiver.
+- **AI-generated content must be disclosed in the acknowledgments** (text, figures, images, code),
+  naming the system, the sections and the level of use. Disclosure is recommended, not required,
+  for editing and grammar help. The kit's list of what page 5 may hold does not name it.
+- The policies page also says to "adhere to the anonymization rules"; ICASSP 2027 itself is not
+  blind to reviewers, and the names stay on the PDF.
 
-## Still cycle-volatile (待核实 until re-opened)
+## ICASSP 2027 policies
 
-- Exact ICASSP 2027 deadlines, page-limit wording, portal, and whether the rebuttal recurs.
-- Whether ICASSP moves toward double-blind in any future cycle (single-blind verified for 2026).
-- Tutorial/day-0 dates, registration pricing, camera-ready and IEEE copyright-form mechanics.
-- Any AI-use / LLM-disclosure policy wording, and the precise ethical-standards statement text.
+- **LLM use** (source 3): no section may be entirely LLM-produced. Accepted: language editing, code
+  and visualization help, ideation. Not accepted: generating most or significant components of the
+  manuscript, or using LLM text or code without thorough checking.
+- **Review is single-anonymous** (source 9): reviewers see the authors' names. "ICASSP does not
+  perform blind reviews, so be sure to include the author list" (source 2).
+- **At least three reviewers** per paper. The first track the authors select routes it, with EDICS as
+  the topic list; track chairs may move a paper. Review forms score importance, novelty, technical correctness,
+  experimental validation, clarity and reference to prior work (source 9).
+- **Rebuttal:** optional, at least one week, before decisions. It goes to the technical-committee and
+  area chairs and is **not shared with the original reviewers** (source 9). The kit describes a
+  week-long rebuttal period with no discussion after it (source 2). The 2027 window's dates and
+  length limit are not on the pages read.
+- **Inspection:** the portal staff check page count, margins, fonts and author-list match before
+  review; the kit says 3-4 days are typically allowed to correct a failed file. Desk rejection by
+  two senior experts is possible for papers without adequate technical content.
+- **No single author on more than 9 submitted papers**, counting OJSP-ICASSP submissions (source 3)
+  and co-located workshops, challenges and demos (source 9). **Simultaneous submission elsewhere is
+  not permitted.** Papers are checked with iThenticate.
+- **Preprints** on arXiv, TechRxiv, a personal or employer site or a funder repository are allowed.
+- **Data and code** sharing is encouraged, not required (IEEE DataPort, Code Ocean, SigPort).
+- **Reviewed appendix or supplementary upload:** none is described on any 2027 page read.
+
+## ICASSP 2027 dates (sources 1, 3, 7, 11)
+
+| Item | Date |
+|---|---|
+| Conference | 16-21 May 2027, Metro Toronto Convention Centre, Toronto, Canada (52nd ICASSP) |
+| Full paper | **23 September 2026**, end of day anywhere on Earth |
+| OJSP-ICASSP | pre-registration 16 September 2026, manuscript 23 September 2026 |
+| Notification | 13 January 2027 |
+| Journal presentation request | 6 January 2027 |
+| Final paper | 27 January 2027 |
+| Author registration | 10 February 2027 |
+| Open Preview in IEEE Xplore | from 16 April 2027 |
+| Grand Challenge 2-page papers | 7 January 2027 (paper kit); individual challenges list later dates |
+
+The paper kit still prints the original 16 September 2026 paper deadline. The call, the dates page,
+the portal clock and the SPS event page all give 23 September 2026. The OJSP page says its own final
+date is "one week after the conference deadline (i.e. 23 September 2026)".
+
+## ICASSP 2027 after acceptance
+
+- Oral or poster assignment is a scheduling decision, not a quality ranking (source 9).
+- The IEEE electronic copyright form is collected **after** results, from accepted papers only
+  (source 2). The template still says to submit it with the paper.
+- **PDF eXpress is not mentioned** on any ICASSP 2026 or 2027 page read; the rule is IEEE's PDF
+  requirements v3.2 (fonts embedded) plus the portal's own inspection.
+- One author must register at a non-student author rate by 10 February 2027 and present in person.
+  One registration covers up to four papers. Author rates run from USD 250 to USD 1,450, and a fee
+  that covers a paper is not refundable. Missing the deadline withdraws the paper.
+- A paper that is not presented is not published on IEEE Xplore. A pre-approved qualified proxy may
+  present when no author can travel.
+- The proceedings are free to read from 30 days before the conference to its last day. No paid
+  open-access option for a proceedings paper is described on the pages read.
+
+## Alternative routes in 2027 (sources 10, 12, 14)
+
+- **OJSP-ICASSP:** 8+1 pages, OJSP template, review by the OJSP board, open access in
+  OJSP and presented at ICASSP, not in the proceedings. APC $2,160, reduced to **$1,500** with the
+  conference promotion code, plus an author registration.
+- **Journal presentation:** papers published or accepted in an SPS, APSIPA or EURASIP journal within
+  the 12 months before notification; not re-reviewed, not in the IEEE Xplore proceedings.
+- **Grand Challenges:** 2-page papers, by each challenge's own rules.
+
+## ICASSP 2026 (completed cycle, sources 17-22)
+
+- Barcelona, 4-8 May 2026; paper deadline 17 September 2025; notification 16 January 2026; final
+  paper 28 January 2026 (the kit page printed 13 February); registration 13 February 2026.
+- Same 4+1 format, 9-paper cap, single-blind review and week-long rebuttal as 2027. The kit required
+  the copyright form before review; 2027 moved it to after acceptance. OJSP APC was US$1795.
+
+## Corrected on 2026-12-27
+
+- ICASSP 2027 paper deadline: "~16 September 2026 (待核实)" became **23 September 2026** (sources 1,
+  3, 7, 15).
+- PDF eXpress as a submission and camera-ready gate had no official support and was removed.
+- A conflict-of-interest statement and the ethics statement are both required in the paper; the pack
+  named only the ethics statement (source 8).
+- The AI policy was 待核实; IEEE's disclosure rule and ICASSP's LLM rule are now recorded.
+- The rebuttal is read by the chairs, not returned to the reviewers (source 9).
+- A paid open-access option for the proceedings paper had no official support and was removed.
+
+## Not re-verified / not found (待核实)
+
+- ICASSP 2026 rebuttal end date (22 December 2025) was a 2026-07-09 search rendering and is on none
+  of the pages read today. The 2027 rebuttal dates and length limit were not found.
+- Acceptance rate: no official figure was found. The pack's "near half" is unsourced background.
+- Whether the portal accepts a multimedia file with the paper; no 2027 page read mentions one.
+- ICASSP 2028 deadlines, page limits, portal, statements and review mode.
+
+## Machine-readable submission rules
+
+Compiled from the prose above for tools/preflight.py; the prose is authoritative and
+python3 tools/venue_rules.py --check fails if the two disagree.
+
+```json
+{
+  "schema": "ajs-preflight-rules/1",
+  "venue": "ICASSP 2027",
+  "verified": "2026-12-27",
+  "rules": {
+    "main_text_pages_max": {"value": 4, "source": "https://cmsworkshops.com/ICASSP2027/papers/paper_kit.php", "note": "ICASSP 2027 rules (latest published call; deadline passed, no ICASSP 2028 call as of 2026-12-27): 4 pages with figures and any references that fit, plus one optional 5th page"},
+    "page_limit_includes_references": {"value": false, "source": "https://cmsworkshops.com/ICASSP2027/papers/paper_kit.php", "note": "references count on pages 1-4 but may continue on or move to the 5th page, which may otherwise hold only funding acknowledgements and the ethics statement; hard maximum 5 pages"},
+    "abstract_words_max": {"value": 150, "soft": true, "source": "https://cmsworkshops.com/ICASSP2027/papers/paper_kit.php", "note": "worded as approximately 100 to 150 words"},
+    "keywords_max": {"value": 5, "source": "https://cmsworkshops.com/ICASSP2027/papers/paper_kit.php", "note": "index terms, comma separated"},
+    "review_mode": {"value": "single-blind", "source": "https://2027.ieeeicassp.org/about/editorial-policies/", "note": "the author list must be on the submitted PDF"},
+    "required_statements": {"value": ["conflict_of_interest", "ethics_approval"], "source": "https://2027.ieeeicassp.org/sps-policies/", "note": "both are required even when there is nothing to declare: a conflict-of-interest and funding statement in the acknowledgments, and a section titled Compliance with Ethical Standards"},
+    "conditional_statements": {"value": ["ai_use_disclosure", "funding"], "source": "https://2027.ieeeicassp.org/author-guidelines/", "note": "AI-generated content is disclosed in the acknowledgments; funding is disclosed when the work was supported (sps-policies page)"},
+    "language": {"value": "English", "source": "https://cmsworkshops.com/ICASSP2027/papers/paper_kit.php"},
+    "file_format": {"value": "PDF or PostScript up to 5 MB, letter or A4, all fonts embedded, no page numbers", "source": "https://cmsworkshops.com/ICASSP2027/papers/paper_kit.php"},
+    "template": {"value": "ICASSP 2027 LaTeX (spconf.sty) or Word template, two columns, 9-point type or larger", "source": "https://cmsworkshops.com/ICASSP2027/papers/paper_kit.php"},
+    "reference_style": {"value": "IEEE numbered (IEEEbib.bst)", "source": "https://cmsworkshops.com/ICASSP2027/papers/paper_kit.php"},
+    "portal": {"value": "CMS (cmsworkshops.com/ICASSP2027); a valid ORCID iD is required for every author", "source": "https://cmsworkshops.com/ICASSP2027/papers.php"},
+    "preprint_policy": {"value": "allowed on arXiv, TechRxiv, personal, employer or funder sites; not a prior publication", "source": "https://cmsworkshops.com/ICASSP2027/papers/paper_kit.php"},
+    "llm_policy": {"value": "editing, coding help and ideation allowed; no section may be entirely LLM-produced; AI-generated content is disclosed in the acknowledgments", "source": "https://cmsworkshops.com/ICASSP2027/papers.php"},
+    "data_code_policy": {"value": "sharing encouraged, not required (IEEE DataPort, Code Ocean, SigPort)", "source": "https://2027.ieeeicassp.org/about/editorial-policies/"},
+    "apc": {"value": "none stated for the proceedings paper; the OJSP-ICASSP track charges $1,500 after the conference promotion code", "source": "https://signalprocessingsociety.org/publications-resources/ieee-open-journal-signal-processing/information-authors-ojsp/conference-paper-submission-information"},
+    "supplement_policy": {"value": null, "note": "official pages do not describe a supplementary upload or a reviewed appendix for ICASSP 2027"},
+    "submission_fee": {"value": null, "note": "official pages do not state a submission fee; each accepted paper needs a non-student author registration, which covers up to four papers"}
+  }
+}
+```

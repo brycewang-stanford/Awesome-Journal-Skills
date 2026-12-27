@@ -15,7 +15,7 @@
       "name": "colm-skills",
       "version": "1.2.0",
       "source": "./",
-      "description": "Twelve COLM-specific skills for language-modeling research submissions, grounded in the COLM 2026 Call for Papers, key-dates page, submission instructions, author guide, and OpenReview group, checked on 2026-07-08.",
+      "description": "Twelve COLM-specific skills for language-modeling research submissions, grounded in the COLM 2026 Call for Papers, key-dates page, submission instructions, author guide, and OpenReview group, plus the COLM 2027 reviewing admission policy, checked on 2026-12-27.",
       "author": {
         "name": "Bryce Wang",
         "email": "brycew6m@stanford.edu"

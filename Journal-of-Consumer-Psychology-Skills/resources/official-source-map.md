@@ -1,32 +1,90 @@
 # Journal of Consumer Psychology Official Source Map
 
-Primary source map for facts used in the JCP skill pack. **Access date: 2026-06.** Re-check editor names, fees, exact length limits, portal forms, data policies, and style details before relying on them. Items not confirmed from an official page are marked **待核实** in the skills.
+Primary source map for facts used in the JCP skill pack. **Re-verified 2026-12-27.** Re-check editor names, fees, exact length limits, portal forms, data policies, and style details before relying on them. Items not confirmed from an official page are marked **待核实** in the skills.
+
+**How the sources were read on 2026-12-27.** The Society for Consumer Psychology pages (myscp.org) opened directly. The Wiley pages (myscp.onlinelibrary.wiley.com) refused automated reads (HTTP 403). The Wiley author guidelines were read in full from an Internet Archive capture of 16 March 2024, and the current page was seen only through a search-engine rendering, which agreed on the abstract limit, page limits, APA edition, and review model and gave the newer portal address. Anything that rests on the 2024 capture alone is marked "(2024 capture)".
 
 ## Official pages
 
-- **https://www.sciencedirect.com/journal/journal-of-consumer-psychology** — official page used to verify or re-check JCP scope, submission, policy, or author guidance. Access date: 2026-06.
-- **https://www.elsevier.com/journals/journal-of-consumer-psychology/1057-7408/guide-for-authors** — official page used to verify or re-check JCP scope, submission, policy, or author guidance. Access date: 2026-06.
+- **https://myscp.onlinelibrary.wiley.com/hub/journal/15327663/forauthors.html** — Wiley author guidelines. HTTP 403; search rendering only.
+- **https://web.archive.org/web/20240316233702/https://myscp.onlinelibrary.wiley.com/hub/journal/15327663/forauthors.html** — the same guidelines, archived 16 March 2024. Read in full.
+- **https://myscp.org/journals/jcp/** — SCP's journal page: scope, editors, link to submission. Read directly.
+- **https://myscp.org/news/30903/** — SCP notice of December 23, 2026 on the January 2027 pause. Read directly.
+- **https://myscp.org/news/30507/** — SCP announcement of April 3, 2026 naming the incoming editorial team. Read directly.
+- **https://myscp.onlinelibrary.wiley.com/hub/journal/15327663/fundedaccess.html** — Wiley open-access charge page. HTTP 403; search rendering only.
+- **https://myscp.onlinelibrary.wiley.com/pb-assets/assets/15327663/SCP%20Journal%20Data%20Policy%202023%20July-1689009713860.pdf** — SCP Journal Data Policy, July 2023. Search rendering only.
 
 ## Facts used in the skills
 
-| Fact area | Source |
-|-----------|--------|
-| Journal scope: consumer psychology, judgment and decision-making, persuasion, emotion, identity, and consumption behavior | Official journal home / author instructions |
-| Publisher / owner: Elsevier for the Society for Consumer Psychology | Official journal home |
-| Submission route: Editorial Manager / Elsevier submission | Author instructions or submission portal |
-| Sibling boundary: Journal of Consumer Research, Journal of Marketing Research, Marketing Science, and Psychological Science | Inferred from journal scope and local repository taxonomy |
-| consumer mechanism | Official pages above; re-check live before submission |
-| experimental manipulation | Official pages above; re-check live before submission |
-| psychological process | Official pages above; re-check live before submission |
-| moderation logic | Official pages above; re-check live before submission |
+| Fact | Value | Source |
+|------|-------|--------|
+| Scope | Consumer judgment and decision processes, attitudes and persuasion, consumer information processing, affect, motivation, group and cultural differences | SCP journal page |
+| Publisher / owner | Wiley, for the Society for Consumer Psychology (SCP) | SCP and Wiley pages |
+| Editors | David Wooten Editor-in-Chief through December 31, 2026, with Rajesh Bagchi and Aparna Labroo; Rajesh Bagchi (Virginia Tech) Editor-in-Chief January 1, 2027 – December 31, 2029. **Co-editor lists differ:** the April 2026 announcement names Mathew Isaac, Sara Kim, Anne-Kathrin Klesse, and Blake McShane; the December 23, 2026 notice is signed by Bagchi, Isaac, Klesse, McShane, and Echo Wen Wan | SCP pages |
+| January 2027 pause | Manuscripts and revisions submitted January 1–31, 2027 can be uploaded but are not assigned or reviewed until February 1, 2027; no revisions fall due in January; contact jcpeditor@myscp.org | SCP notice, December 23, 2026 |
+| Submission portal | Wiley Research Exchange, **https://authors.wiley.com/journal/JCPY** (current guidelines, search rendering); the 2024 capture gave https://wiley.atyponrex.com/journal/JCPY | Wiley author guidelines |
+| Review model | Double blind; editor assessment, then typically at least two reviewers. Remove author identifiers from the manuscript, appendices, figures, and tables, and do not disclose where data were collected | Wiley author guidelines |
+| Manuscript types | Four: Research Articles, Research Reports, Conceptual Reviews, and Research Dialogues (by invitation). No Registered Report type is listed | Wiley author guidelines |
+| Length | Research Articles and Conceptual Reviews: 50 double-spaced pages including abstract, references, tables, and figures. Research Reports: under 4,000 words excluding abstract, title page, references, tables, and figures. Invited Research Dialogues: 50 pages for target articles, 30 for commentaries and rejoinders | Wiley author guidelines |
+| Abstract | Limited to 175 words; stands alone; references avoided | Wiley author guidelines |
+| Keywords | Required with the disidentified manuscript; no number given | Wiley author guidelines (2024 capture) |
+| Highlights | Optional: 3 to 5 bullets, at most 85 characters each, in a separate file | Wiley author guidelines (2024 capture) |
+| Style | APA Style; the guidelines name the Publication Manual's 6th edition. Tables follow the references, then figures, with insertion markers in the text | Wiley author guidelines |
+| Files | Letter to the editor; disidentified manuscript; separate title page with author information and author note; figures; tables; Methodological Details Appendix. Native word-processor format | Wiley author guidelines (2024 capture) |
+| Methodological Details Appendix (MDA) | Required for empirical manuscripts: full question and scale wording, scenarios, stimuli, procedure, extra statistics | Wiley author guidelines |
+| Statements | Conflicts of interest ("Conflicts of interest: none" if none); funding, with a set sentence if there was none; acknowledgments on the title page; authors certify APA ethical standards and participant protection at submission; who collected and analyzed the data, when, and where | Wiley author guidelines (2024 capture) |
+| Data | Data sharing is expected: commit to share on request at first submission; a revision must supply a link to the data stored online, accessible to the editor and AE; raise exceptions at submission. The guidelines also say papers are published only if data, methods, and materials are documented and available, with program code and codebooks. The SCP policy of July 2023 was introduced as a one-year pilot, but the search rendering of the current guidelines still asks for the data link with a revision | Wiley author guidelines; SCP data policy |
+| Preregistration | Optional | Wiley author guidelines (2024 capture) |
+| Preprints | Posting as an electronic preprint does not count as prior publication | Wiley author guidelines (2024 capture) |
+| Rejected manuscripts | Not considered again, even if revised. A completely new manuscript (new studies, conceptualization, and write-up, per editor invitation) must state the earlier manuscript number in the cover letter | Wiley author guidelines (2024 capture) |
+| Fees | No submission fee is mentioned on the pages read. Optional open-access charge: $3,940 USD / £2,630 GBP / €3,320 EUR | Wiley open-access page |
+| Sibling boundary | Journal of Consumer Research, Journal of Marketing Research, Marketing Science, and Psychological Science | Inferred from journal scope and local repository taxonomy |
 
-## Verified on official pages (2026-06-22)
+## Corrections made on 2026-12-27
 
-- **Editor-in-Chief: David Wooten** (term 2024–2026), with **Co-Editors Rajesh Bagchi and Aparna Labroo**; **incoming EiC Rajesh Bagchi (Virginia Tech), 2027–2029.** Published by **Wiley** for the **Society for Consumer Psychology (SCP)**. (myscp.org/news/30407 and myscp.org/news/26947; Wiley editorial-board page myscp.onlinelibrary.wiley.com/hub/journal/15327663/editorialboard.html — accessed 2026-06-22)
-- **Submission portal:** ScholarOne / Manuscript Central at **https://mc.manuscriptcentral.com/jconsumerpsychology**. (Wiley author guidelines — accessed 2026-06-22)
-- **Fees:** **no submission fee** for the standard subscription route; optional open-access APC is **$3,570 USD / £2,380 GBP / €3,010 EUR** (may be covered by a Wiley Open Access Account). (https://myscp.onlinelibrary.wiley.com/hub/journal/15327663/fundedaccess.html — accessed 2026-06-22)
+- Publisher and links were still given as Elsevier (ScienceDirect, Editorial Manager). JCP is published by Wiley.
+- The portal was given as ScholarOne (mc.manuscriptcentral.com/jconsumerpsychology). Submissions now go through Wiley Research Exchange.
+- The open-access charge was $3,570 / £2,380 / €3,010.
+- APA 7 was assumed; the guidelines name the 6th edition.
+- The abstract limit, the required Methodological Details Appendix, and the bar on resubmitting rejected manuscripts were missing.
+- Research Dialogue was listed as an open route; it is by invitation. The Registered Report route was removed, because the guidelines list no such type.
 
 ## Unverified / volatile items
 
-- Exact **word limits, abstract limits, and blinding rules** are **待核实** if not visible on the official pages above — confirm at submission time. Editor masthead and OA APC are time-sensitive; re-verify before relying on them.
+- **AI-tool policy:** the 2024 capture says nothing and the current page could not be opened. Check it before submitting.
+- **Portal address:** open it from the live Wiley author page; the address above comes from a search rendering.
+- **2024 capture items:** confirm on the live page, especially the file list and the data questions in the submission form.
+- **Co-editor list and backlog:** both may change early in 2027.
 - Exemplar articles must be verified in the official archive or DOI page before being cited as real examples.
+
+## Machine-readable submission rules
+
+Compiled from the prose above for tools/preflight.py; the prose is authoritative and python3 tools/venue_rules.py --check fails if the two disagree. Limits are for a Research Article.
+
+```json
+{
+  "schema": "ajs-preflight-rules/1",
+  "venue": "Journal of Consumer Psychology",
+  "verified": "2026-12-27",
+  "rules": {
+    "review_mode": {"value": "double-blind", "source": "https://myscp.onlinelibrary.wiley.com/hub/journal/15327663/forauthors.html", "note": "also remove the location where the data were collected"},
+    "main_text_pages_max": {"value": 50, "source": "https://myscp.onlinelibrary.wiley.com/hub/journal/15327663/forauthors.html", "note": "Research Article, double-spaced, including abstract, references, tables and figures. Research Reports have a cap of under 4,000 words instead"},
+    "page_limit_includes_references": {"value": true, "source": "https://myscp.onlinelibrary.wiley.com/hub/journal/15327663/forauthors.html"},
+    "abstract_words_max": {"value": 175, "source": "https://myscp.onlinelibrary.wiley.com/hub/journal/15327663/forauthors.html"},
+    "keywords_required": {"value": true, "source": "https://web.archive.org/web/20240316233702/https://myscp.onlinelibrary.wiley.com/hub/journal/15327663/forauthors.html", "note": "submission checklist: 'Disidentified manuscript, including abstract and keywords'"},
+    "keywords_max": {"value": null, "note": "the guidelines require keywords but state no number"},
+    "anonymized_supplement_required": {"value": true, "source": "https://web.archive.org/web/20240316233702/https://myscp.onlinelibrary.wiley.com/hub/journal/15327663/forauthors.html", "note": "author identifiers must be removed from appendices, figures and tables as well as the main body"},
+    "separate_upload_statements": {"value": ["conflict_of_interest", "funding", "ethics_approval"], "source": "https://web.archive.org/web/20240316233702/https://myscp.onlinelibrary.wiley.com/hub/journal/15327663/forauthors.html", "note": "acknowledgments go on the title page and ethics is a certification made at submission; the page does not say where the conflict statement goes, so keep identifying details out of the disidentified manuscript"},
+    "cover_letter": {"value": "required", "source": "https://web.archive.org/web/20240316233702/https://myscp.onlinelibrary.wiley.com/hub/journal/15327663/forauthors.html", "note": "'Text of the letter to the editor' is among the necessary files"},
+    "submission_fee": {"value": null, "note": "the pages read mention no submission fee and do not state that there is none"},
+    "apc": {"value": "optional open access: $3,940 USD / £2,630 GBP / €3,320 EUR", "source": "https://myscp.onlinelibrary.wiley.com/hub/journal/15327663/fundedaccess.html", "note": "read via search-engine rendering (live page HTTP 403)"},
+    "portal": {"value": "Wiley Research Exchange (https://authors.wiley.com/journal/JCPY)", "source": "https://myscp.onlinelibrary.wiley.com/hub/journal/15327663/forauthors.html", "note": "papers submitted January 1-31, 2027 enter review from February 1, 2027 (https://myscp.org/news/30903/)"},
+    "file_format": {"value": "native word-processor file, single column, double-spaced, not justified; tables after references, then figures", "source": "https://web.archive.org/web/20240316233702/https://myscp.onlinelibrary.wiley.com/hub/journal/15327663/forauthors.html"},
+    "reference_style": {"value": "APA Style (guidelines name the 6th edition)", "source": "https://myscp.onlinelibrary.wiley.com/hub/journal/15327663/forauthors.html"},
+    "data_code_policy": {"value": "data sharing expected: commitment to share on request at first submission; link to online data, accessible to editor and AE, required with a revision; program code, codebooks and materials must be available for published work", "source": "https://web.archive.org/web/20240316233702/https://myscp.onlinelibrary.wiley.com/hub/journal/15327663/forauthors.html"},
+    "supplement_policy": {"value": "Methodological Details Appendix required for empirical manuscripts", "source": "https://myscp.onlinelibrary.wiley.com/hub/journal/15327663/forauthors.html"},
+    "preprint_policy": {"value": "an electronic preprint does not count as prior publication", "source": "https://web.archive.org/web/20240316233702/https://myscp.onlinelibrary.wiley.com/hub/journal/15327663/forauthors.html", "note": "March 2024 capture"},
+    "llm_policy": {"value": null, "note": "could not be checked: the current Wiley page was unreadable (HTTP 403) and the March 2024 capture says nothing on AI tools"}
+  }
+}
+```

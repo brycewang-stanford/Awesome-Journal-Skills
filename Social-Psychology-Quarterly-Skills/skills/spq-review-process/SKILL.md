@@ -29,7 +29,9 @@ contribution to the field's traditions and must arrive properly blinded.
    (symbolic interaction, SSP, group processes, identity, affect) and sometimes an adjacent one.
 4. **Current masthead and metrics.** SAGE lists Joseph C. Dippong and Lisa Slattery Walker as editors,
    with a displayed acceptance rate of 10.7%, average manuscript review time of 7.9 weeks, and average
-   acceptance-to-online-publication time of 69 days. Treat these as planning signals, not promises.
+   acceptance-to-online-publication time of 69 days (snapshot of 2025-11-18). The editors' ASA annual report
+   for 2025 gives different figures on its own definitions: 14.5% acceptance, 9.9 weeks from submission to
+   decision, and 66% of new submissions sent out for review. Treat these as planning signals, not promises.
 5. **Decision pattern.** Outcomes are **reject**, **revise and resubmit**, or **accept** (accept usually
    after revision). An R&R is an opportunity, not a promise.
 6. **Data sharing is not a review criterion.** SPQ encourages sharing but **willingness to share data has

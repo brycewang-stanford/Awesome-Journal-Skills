@@ -13,7 +13,7 @@ skill to pressure-test fit before you invest.
 
 - Choosing among possible projects or framings for a Conservation Biology submission
 - A reviewer/colleague said the work feels "local," "descriptive," or "not generalizable"
-- Deciding between a **Contributed Paper** and a **Research Note**
+- Deciding between a **Contributed Paper** and a **Research Letter**
 - Considering an **Essay**, a **Review**, or **Conservation Practice and Policy**
 
 ## The Conservation Biology fit test
@@ -39,18 +39,19 @@ A strong submission usually clears all four:
 
 ## Article-type choice
 
-- **Contributed Paper** — full empirical study, IMRAD, broad relevance (~6,000–7,000 words).
-- **Research Note** — one focused or preliminary contribution (~3,000 words). Do not pad into a paper.
-- **Review** — comprehensive synthesis of a well-developed literature (~7,500–8,000 words).
-- **Essay** — a forward-looking, evidence-grounded argument on a conservation issue (~6,000 words).
-- **Conservation Practice and Policy** — applied tools, policy, or management lessons (~5,000 words).
+- **Contributed Paper** — full empirical study, IMRAD, broad relevance (7,000 words).
+- **Research Letter** — one focused or preliminary contribution (3,500 words; Research Note is no longer listed). Do not pad into a paper.
+- **Review** — comprehensive synthesis of a well-developed literature (8,000 words).
+- **Essay** — a forward-looking, evidence-grounded argument on a conservation issue (5,000 words).
+- **Practice and Policy** — applied tools, policy, or management lessons (5,000 words).
+- **Methods** — a novel conservation-science method or a test of an existing one (check the current cap).
 
 ## Anti-patterns
 
 - "First record / first study in region X" as the whole contribution (descriptive, local-only)
 - A clever model or method with no conservation payoff
 - A sound study whose result would not change any conservation decision
-- Choosing Contributed Paper length out of habit when a Research Note would land harder
+- Choosing Contributed Paper length out of habit when a Research Letter would land harder
 
 
 ## Fit pass for Conservation Biology
@@ -68,7 +69,7 @@ Use this as a second-pass capability check. First lock the species/system threat
 【Question】one sentence
 【Conservation problem】the decision or threat it informs
 【Novelty + transferability】what advances and who else can use it
-【Article type】Contributed Paper / Research Note / Review / Essay / Practice & Policy
+【Article type】Contributed Paper / Research Letter / Review / Essay / Practice & Policy / Methods
 【Fit verdict】strong / needs reframing / off-fit (why)
 【Next】conbio-literature-positioning
 ```

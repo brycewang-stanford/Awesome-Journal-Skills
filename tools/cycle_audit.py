@@ -24,15 +24,18 @@ classification. Nothing is stamped into the packs: the label is parsed from the 
 that already carries it, for the same reason `freshness_audit.py` parses its dates —
 a second copy of a fact is a fact free to drift.
 
-The four states
+The five states
 ---------------
 ``current``  — the newest edition named is a future calendar year, or a month-dated
                event for this year's edition is still ahead. Nothing to do.
 ``due``      — the newest edition named is *this* calendar year and no stated date for
                it is still in the future. The edition may have met and it may not; the
                file does not say. A human or a live check has to look.
-``stale``    — the newest edition named is a past calendar year. The meeting happened;
-               the pack is describing a closed cycle. Actionable without ambiguity.
+``awaiting`` — the newest edition named is a past one, but the map was re-read within
+               `AWAITING_GRACE` and recorded no newer call. The last call is then the
+               newest rule set that exists, and there is nothing to update yet.
+``stale``    — the newest edition named is a past calendar year and nobody has looked
+               recently. The pack is describing a closed cycle.
 ``retired``  — the source map itself states the venue stopped running, merged into
                another conference, or held a final edition. A last edition in the past
                is then correct, not stale. `IPSN-Skills` is the case that forced this
@@ -42,6 +45,14 @@ The four states
 ``due`` is deliberately not an error. Whether NeurIPS 2026 has met depends on a month
 this file may never state, and a check that guesses would either cry wolf every autumn
 or stay silent every spring. It reports; `--max-stale` is the part that can fail a build.
+That gate reads the calendar, so it runs in the scheduled `freshness` job and not in
+`run_checks.py`: as a push check it would have turned every build red on January 1, with
+no commit to blame.
+
+The report also lists packs whose prose announces an edition newer than the one their
+machine-readable rules block describes. That is normal between an announcement and its
+call, and it is where to look first when the call comes out. Informational, never a gate:
+biennial venues sit in that state for a year at a time.
 
 Outputs `.maintenance/CYCLE-CURRENCY.md`, holding only **stable** data (the parsed
 edition years, not a status) so the dashboard can be byte-checked in CI while the
@@ -62,7 +73,9 @@ import re
 import sys
 from collections import Counter
 
+from freshness_audit import last_verified
 from venue_lib import CONFERENCE_ALIASES, CONFERENCE_DEPTH_PACKS, ROOT, read
+from venue_rules import find_block
 
 OUT = ROOT / ".maintenance" / "CYCLE-CURRENCY.md"
 
@@ -110,6 +123,16 @@ RETIRED_PHRASE = (
     r"last held)"
 )
 RETIRED_GAP = 40
+
+# How long a re-check excuses a past edition. Between two calls the last one *is* the newest
+# published rule set, and nothing an editor of the pack can do changes that — so a pack
+# re-read recently is waiting, not stale. The window is shorter than the 65 days `AAAI-Skills`
+# had gone unread when issue #3 found it a whole cycle behind: a longer grace would have
+# excused the very case this tool was written for.
+AWAITING_GRACE = dt.timedelta(days=60)
+
+# ...and how far back that last edition may lie: two years covers the biennial venues.
+AWAITING_MAX_AGE_YEARS = 2
 
 # Editions outside this window are a typo, an ISSN or a history note, not a cycle.
 YEAR_FLOOR, YEAR_CEILING = 2015, 2035
@@ -172,7 +195,20 @@ def is_retired(text: str, names: tuple[str, ...]) -> bool:
     return False
 
 
-def collect() -> list[dict]:
+def rules_edition(text: str, names: tuple[str, ...]) -> int | None:
+    """The edition the machine-readable rules block says it describes, if it names one.
+
+    The prose can announce next year's dates while the rules are still last year's,
+    because the new call is not out. Only the block's own ``venue`` label separates them.
+    """
+    block, _, _ = find_block(text)
+    venue = block.get("venue") if isinstance(block, dict) else None
+    years = edition_years(venue, names) if isinstance(venue, str) else []
+    return years[-1] if years else None
+
+
+def collect(today: dt.date | None = None) -> list[dict]:
+    today = today or dt.date.today()
     records: list[dict] = []
     for pack in sorted(CONFERENCE_DEPTH_PACKS):
         source_map = ROOT / pack / "resources" / "official-source-map.md"
@@ -180,6 +216,7 @@ def collect() -> list[dict]:
             records.append({
                 "pack": pack, "alias": aliases_for(pack)[0], "edition": None,
                 "month": None, "retired": False, "note": "no source map",
+                "rules_edition": None, "verified": None,
             })
             continue
         text = read(source_map)
@@ -193,6 +230,8 @@ def collect() -> list[dict]:
             "month": latest_stated_month(text, newest) if newest else None,
             "retired": is_retired(text, names),
             "note": "" if newest else "no edition label found",
+            "rules_edition": rules_edition(text, names),
+            "verified": last_verified(text, today)[0],
         })
     return records
 
@@ -210,11 +249,21 @@ def status_of(record: dict, today: dt.date) -> str:
     if edition > today.year:
         return "current"
     if edition < today.year:
+        verified = record.get("verified")
+        if (verified is not None and today - verified <= AWAITING_GRACE
+                and today.year - edition <= AWAITING_MAX_AGE_YEARS):
+            return "awaiting"
         return "stale"
     month = record["month"]
     if month is not None and month >= today.month:
         return "current"
     return "due"
+
+
+def rules_lag(record: dict) -> bool:
+    """The prose names a newer edition than the one the rules block describes."""
+    rules, edition = record.get("rules_edition"), record["edition"]
+    return rules is not None and edition is not None and rules < edition
 
 
 def render(records: list[dict]) -> str:
@@ -232,19 +281,23 @@ def render(records: list[dict]) -> str:
         "",
         "The `edition` column is the newest year the source map states for its own "
         "venue, and `month` the latest month it names alongside that year (blank where "
-        "it names none). Both are parsed from the pack's own prose. **Status is not "
+        "it names none). Both are parsed from the pack's own prose. `Rules` is the edition "
+        "the machine-readable rules block names for itself (blank where it names no year): "
+        "where it is older than `edition`, the next edition is announced but the rules "
+        "preflight applies are still the last published call's. **Status is not "
         "stored here** — it depends on today's date, and this file has to stay "
         "byte-stable for CI. Run the tool to see it.",
         "",
         f"**{len(records)} conference packs.**",
         "",
-        "| Pack | Venue writes | Edition | Month | Retired | Note |",
-        "|---|---|---:|---:|---|---|",
+        "| Pack | Venue writes | Edition | Month | Rules | Retired | Note |",
+        "|---|---|---:|---:|---:|---|---|",
     ]
     for record in sorted(records, key=lambda r: (r["edition"] or 0, r["pack"])):
         lines.append(
             f"| {record['pack']} | {record['alias']} | "
             f"{record['edition'] or '—'} | {record['month'] or '—'} | "
+            f"{record['rules_edition'] or '—'} | "
             f"{'yes' if record['retired'] else 'no'} | {record['note'] or '—'} |"
         )
     lines.append("")
@@ -274,7 +327,7 @@ def main(argv: list[str]) -> int:
     else:
         today = dt.date.today()
 
-    records = collect()
+    records = collect(today)
     text = render(records)
 
     if args.check:
@@ -297,11 +350,13 @@ def main(argv: list[str]) -> int:
     print(f"Cycle audit scanned {len(records)} conference packs as of {today}.")
     print("  " + " · ".join(
         f"{counts.get(state, 0)} {state}"
-        for state in ("current", "due", "stale", "retired", "unknown")
+        for state in ("current", "awaiting", "due", "stale", "retired", "unknown")
     ))
 
     for state, heading in (
         ("stale", "Describing an edition that has already met"),
+        ("awaiting", f"Last edition has met; re-checked within {AWAITING_GRACE.days} days "
+                     "and no newer call found"),
         ("due", "This year's edition, no future date stated — needs a live check"),
         ("unknown", "No edition label found in the source map"),
     ):
@@ -312,6 +367,14 @@ def main(argv: list[str]) -> int:
         for record in sorted(rows, key=lambda r: (r["edition"] or 0, r["pack"])):
             print(f"  {record['pack']:<32} {record['alias']} "
                   f"{record['edition'] or '—'}")
+
+    lagging = [r for r in records if rules_lag(r)]
+    if lagging:
+        print("\nNext edition announced, rules block still on the last published call "
+              "(informational):")
+        for record in sorted(lagging, key=lambda r: r["pack"]):
+            print(f"  {record['pack']:<32} rules {record['rules_edition']}, "
+                  f"prose {record['edition']}")
 
     failures = 0
     stale = by_status.get("stale", [])

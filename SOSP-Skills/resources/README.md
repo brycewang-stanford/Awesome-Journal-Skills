@@ -9,7 +9,7 @@ for post-acceptance evaluation.
 
 | Resource | Use it to... |
 | --- | --- |
-| [`official-source-map.md`](official-source-map.md) | Trace every SOSP fact in this pack to its official URL and 2026-07-08 access date, see what is 待核实, and learn the gateway-blocked verification method. |
+| [`official-source-map.md`](official-source-map.md) | Trace every SOSP fact in this pack to its official URL and access date (re-read 2026-12-27), and see what is 待核实. |
 | [`external_tools.md`](external_tools.md) | Open the live venue systems — CFP, HotCRP, sysartifacts, ACM DL, SIGOPS Hall of Fame — with author-side checklists attached. |
 | [`exemplars/library.md`](exemplars/library.md) | Position against verified real SOSP papers and dodge the OSDI/ATC misattribution traps that embarrass related-work sections. |
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | Watch a fictional systems paper's first page rebuilt into the SOSP problem-to-principle arc. No real-paper facts, no invented policy. |

@@ -8,7 +8,7 @@ description: Use when preparing an ASPLOS artifact for the post-acceptance evalu
 Artifact evaluation at ASPLOS is a post-acceptance, opt-in, **collaborative**
 process: an independent committee works with authors to validate the paper's key
 results, and successful artifacts carry badges on the published paper (AE pages,
-checked 2026-07-08). It is also a tradition the venue itself highlights — systems
+re-read 2026-12-27). It is also a tradition the venue itself highlights — systems
 readers increasingly treat an unbadged systems paper as a weaker citation. Treat AE
 as part of the publication, budgeted like a small sixth section.
 
@@ -61,8 +61,9 @@ artifact/
 The recurring ASPLOS AE failure is a paper whose headline number needs silicon the
 committee lacks. Acceptable mitigations, in descending order of strength:
 
-1. Provide **remote access** to the platform for the evaluation window (with an
-   anonymity-safe access route if the process requires it).
+1. Provide **remote access** to the platform for the evaluation window. AE is
+   single-blind, so protect the evaluators' identities; the AE page allows this only for
+   rare hardware or proprietary software, with credentials sent to the AE chairs.
 2. Ship the **simulator-backed subset** as the reproducible core, and mark the
    silicon results as demonstrably-run (logs + analysis pipeline included).
 3. Offer a **scaled-down proxy** (smaller FPGA, reduced workload) with an explicit
@@ -74,8 +75,13 @@ against what you requested, so calibrated requests outperform hopeful ones.
 ## Collaboration protocol
 
 - Expect rounds: evaluators report blockers, authors fix and respond. Reserve
-  maintainer time in the weeks after camera-ready (exact 2027 AE dates: 待核实 —
-  confirm at notification).
+  maintainer time from notification onward. The 2027 schedule for the second cycle
+  (labelled "Summer" on the AE page): artifact submission December 29, 2026,
+  kick-the-tires January 8, 2027, reviews January 21, 2027, on
+  `asplos27ae-winter.hotcrp.com`. The first cycle ran August 13 / August 23 /
+  September 14, 2026.
+- Submit the paper PDF with the Artifact Appendix attached. The appendix has no page
+  limit at AE submission, but at most **2 pages** in the camera-ready.
 - Fix-forward, do not re-argue: an evaluator's confusion is a defect in the README.
 - Keep the artifact frozen at a tagged version during evaluation; hotfixes go on a
   branch the evaluators are told about.

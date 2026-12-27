@@ -8,8 +8,8 @@ description: Use when running the final pre-submission preflight for Global Envi
 The last check before pressing submit through Elsevier's online submission system. GEC is
 **double-anonymized**, so a
 common avoidable failure is an under-anonymized manuscript; the others are missing **Highlights** and a
-missing **Data Availability Statement**. Facts below were refreshed from the official Guide for Authors
-on 2026-06-20; re-check live pages before filing.
+missing **Data Availability Statement**. Facts below were re-checked against the official Guide for Authors
+on 2026-12-27 (archive copy plus search rendering); re-check live pages before filing.
 
 ## When to trigger
 
@@ -17,14 +17,14 @@ on 2026-06-20; re-check live pages before filing.
 - Unsure which files/metadata Elsevier's submission system expects
 - Confirming caps are met and the manuscript is properly anonymized
 
-## Process facts (verified 2026-06-20; re-confirm volatile items on the official page)
+## Process facts (verified 2026-12-27; re-confirm volatile items on the official page)
 
 - **Publisher:** **Elsevier** (ISSN 0959-3780 print / 1872-9495 online).
-- **Portal:** Elsevier's online submission system.
+- **Portal:** Elsevier's online submission system (Editorial Manager, https://www.editorialmanager.com/GEC/).
 - **Review model:** **double-anonymized** — submit a title page and anonymized manuscript as separate
-  files.
+  files. Acknowledgments and the declaration of interest go on the title page only.
 - **Article length:** Research Articles **up to 8,000 words** (including main text and table/figure
-  captions, excluding references); Perspectives **up to 3,000 words** (excluding references).
+  captions, excluding references; longer only occasionally, if the topic demands it); Perspectives **up to 3,000 words** (excluding references).
 - **Abstract:** **<=250 words**.
 - **Keywords:** **1-7 English keywords** for indexing.
 - **Highlights:** required, **3-5 bullets**, **<=85 characters each including spaces**, as a separate
@@ -33,8 +33,18 @@ on 2026-06-20; re-check live pages before filing.
   acceptance at proof.
 - **Data:** Elsevier **Option C** applies: deposit/cite/link research data, or explain why it cannot be
   shared; prepare a **Data Availability Statement**.
-- **Publishing fee:** subscription route has no author publication fee; gold OA APC is **USD 6,120**
-  excluding taxes (verified 2026-06-22; re-check the live ScienceDirect figure before submission).
+- **Competing interests:** complete Elsevier's declarations tool and upload the resulting Word file, even
+  with nothing to declare. **Funding** sources and the sponsor's role are disclosed, and co-author
+  contributions use **CRediT** roles; keep all of these out of the anonymized file.
+- **Generative AI:** declare writing use in a new section before the references at first submission (grammar
+  and spelling tools exempt). AI must not create or alter primary research images. AI-made explanatory
+  diagrams, and data plots derived reproducibly from the data, are allowed if disclosed in the caption or Methods
+  and in the AI statement. Do not use general-purpose AI image tools for the graphical abstract.
+- **Cover letter:** strongly recommended; in one page or less, without repeating the abstract, say why the
+  paper is conceptually and methodologically innovative, how it fits, and which GEC articles it builds on.
+- **Sections:** numbered (1, 1.1, 1.1.1); figures as separate files; captions in a separate file.
+- **Publishing fee:** subscription route has no author publication fee; gold OA APC is **USD 6,210**
+  excluding taxes (ScienceDirect, read 2026-12-27 by search rendering and a 2026-10-17 archive copy; it was USD 6,120 in 2025).
 
 ## Preflight checklist
 
@@ -51,12 +61,15 @@ on 2026-06-20; re-check live pages before filing.
 - [ ] Separate (non-anonymous) title page prepared as a distinct file
 
 ### Format & metadata
-- [ ] Elsevier formatting and reference style applied consistently
-- [ ] Corresponding-author **ORCID** ready (Elsevier requirement)
+- [ ] One consistent reference style (journal style is applied at proof); sections numbered
+- [ ] Corresponding-author **ORCID** ready (useful; the GEC Guide does not state it as a requirement)
 - [ ] Figures/tables self-contained and accessible (see `gec-figures-and-tables`)
 
 ### Compliance & files
-- [ ] **Declaration of competing interests** and any funding statement included
+- [ ] **Declaration of competing interests** Word file generated and uploaded; funding and CRediT roles ready
+- [ ] Generative-AI writing declaration placed before the references, if AI was used; no AI-made or AI-altered
+      primary research images; any other AI-made image disclosed in its caption
+- [ ] One-page cover letter written to GEC's own prompts
 - [ ] Ethics / IRB / human-subjects compliance and consent where applicable
 - [ ] **Option C data plan**: deposit/cite/link research data, or explain why sharing is restricted
 - [ ] **Data Availability Statement** + clean replication materials staged where sharing is possible

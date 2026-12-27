@@ -38,6 +38,7 @@ Use this triage before committing the venue:
 
 The Editor-in-Chief (W. Kip Viscusi) reserves the right to return papers that do not fit, so the topic decision is also a desk-rejection-avoidance decision. Papers most at risk of a fast return:
 
+- **Work JRU says it does not publish** (aims and scope page): finance or behavioral-finance research, game theory, note-length work, and papers that treat Likert-type scales as having cardinal significance. Review papers are welcome.
 - **Risk-incidental applications.** A labor or health study where uncertainty is background, not the object of measurement — better suited to a field journal.
 - **Method demonstrations.** A clever new lab procedure whose payoff is the procedure, not a sharper risk primitive — Experimental Economics territory.
 - **Broad behavioral grab-bags.** Several anomalies loosely themed around "irrationality" with no single decision-theoretic claim — JEBO territory.

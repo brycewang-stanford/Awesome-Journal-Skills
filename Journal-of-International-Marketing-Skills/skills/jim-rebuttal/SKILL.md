@@ -7,7 +7,7 @@ description: Use when responding to a Journal of International Marketing (JIM) d
 
 ## When to trigger
 
-- A JIM major/minor revision (or reject-and-resubmit) letter has arrived
+- A JIM major/minor revision letter has arrived
 - Reviewers demand new countries, invariance re-tests, or identification repairs and the team must decide what to concede
 - Reviewers contradict each other about the paper's core
 - The response letter is drafted but reads as defensive point-scoring
@@ -65,7 +65,7 @@ Address exactly what round one asked; introduce nothing new that was not request
 ## Output format
 
 ```text
-【Decision】major / minor / reject-and-resubmit / conditional accept
+【Decision】major / minor / conditional accept (a plain reject closes the file: see jim-review-process)
 【Must-do list】AE-endorsed items: [n]; paper-threatening: [which]
 【Data decision】new country/study: yes (rationale + timeline) / no (defense)
 【Grid status】comments mapped __ / __; analyses complete?

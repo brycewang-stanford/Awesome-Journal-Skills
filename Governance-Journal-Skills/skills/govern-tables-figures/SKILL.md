@@ -9,7 +9,7 @@ In a *Governance* paper the exhibits are where a comparative reviewer checks whe
 claim actually **travels**. A single-country result dressed up as a wall of coefficients reads as
 parochial; a clean cross-national table or a coefficient plot that shows where the effect holds and
 where it does not reads as a contribution to how the state governs. With a working cap of **≤ 9,000
-words excluding citations/bibliography** (检索于 2026-06；以官网为准), every exhibit must earn its place,
+words excluding citations/bibliography** (检索于 2026-12-27；以官网为准), every exhibit must earn its place,
 and the heavy robustness grids belong in the supplementary file, not the article.
 
 ## When to trigger

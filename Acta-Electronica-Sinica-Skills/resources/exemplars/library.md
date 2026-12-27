@@ -17,15 +17,15 @@
 > 结果：在信噪比 -5 dB 时，误码率较对比方法降低约 X%（多次运行均值±方差）。
 > 结论：所提方法在低信噪比场景下具有更优的检测性能与鲁棒性。
 
-配套英文 Abstract 信息量对应、术语标准、避免中式英语（见 `aes-writing-style`）。
+以上仅示结构；投稿模版要求中文摘要 500 字以上并给出具体数据。配套英文 Abstract 信息量对应、术语标准、避免中式英语（见 `aes-writing-style`）。
 
 ## 三、关键词与中图分类号示意
 
-- 关键词：信号检测；深度学习；低信噪比；误码率
-- Keywords: signal detection; deep learning; low SNR; bit error rate
+- 关键词：信号检测；深度学习；低信噪比；误码率；残差网络
+- Keywords: signal detection; deep learning; low SNR; bit error rate; residual network
 - 中图分类号：TN911.7（示意，据主题细分）
 
-## 四、参考文献示意（GB/T 7714 顺序编码制）
+## 四、参考文献示意（录用后采用的 GB/T 7714-2015 顺序编码制）
 
 ```
 [1] 张三, 李四. 一种基于深度学习的信号检测方法[J]. 电子学报, 2025, 53(3): 512-520.

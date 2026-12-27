@@ -31,8 +31,10 @@ JEG 的真实规范调校，而非泛泛而谈。JEG **不是** 综合性经济�
 
 - **投稿** 通过 Springer Nature 的 "Submit manuscript" 系统
   （`submission.nature.com/new-submission/10887/3`）——**不是** Editorial Express。
-- **无投稿/处理费。** 混合出版期刊；可选开放获取（Open Choice）的 APC 为
-  GBP 3,090 / USD 4,590 / EUR 3,590（截至 2026-06-01；会定期调整——请核实）。
+- **投稿费：请以投稿表单为准。** 2025-12-19 存档的投稿指南要求缴纳不可退还的 **USD 100** 投稿费
+  （无论是否送外审）；2026-06-08 存档的版本中已无该句，但没有官方页面说明该费用已取消。
+- **混合出版期刊；** 可选开放获取（Open Choice）的 APC 为 GBP 3,090 / USD 4,590 / EUR 3,590
+  （2026-12-27 核验；以录用时为准，逐年调整）。订阅出版不收费。
 - **首选 LaTeX**（Springer Nature 模板），**接受 Word (.docx)**。
   **每次投稿与修回都必须提供可编辑源文件。**
 - **参考文献** 采用作者-年份正文引用，文献表用 **APA 第 7 版** 格式。
@@ -40,11 +42,11 @@ JEG 的真实规范调校，而非泛泛而谈。JEG **不是** 综合性经济�
   ORCID、通讯作者邮箱，以及 **Statements/Declarations（声明）** 部分。
 - **官方未规定正文字数/篇幅上限。**
 - 需提供 **数据可得性声明（Data Availability Statement）**（遵循 Springer Nature
-  研究数据政策）。JEG **没有** AEA/Econometrica 式的强制代码存档或数据编辑制度
-  （待核实——见 source map）。
-- **作者贡献** 与 **利益冲突** 声明在投稿系统内填写；**大语言模型（LLM）不能作为作者**，
-  使用须披露。
-- **同行评审模式（单盲/双盲）官方未说明——待核实。**
+  研究数据政策）。官方强烈鼓励存入公共数据仓库；投稿指南**未规定** AEA/Econometrica 式的
+  强制代码存档或数据编辑制度。
+- **作者贡献** 与 **利益冲突** 声明在投稿系统内填写，利益冲突还须写入稿件的 Statements and
+  Declarations；**大语言模型（LLM）不能作为作者**，使用须在文中说明（仅语言润色除外）。
+- **同行评审模式（单盲/双盲）待核实：** 投稿指南未说明，期刊伦理页面未能读取。
 
 > 任何无法在 Springer 官方页面确认的内容，都会在技能与
 > [`resources/official-source-map.md`](resources/official-source-map.md) 中标记为
@@ -75,7 +77,7 @@ JEG 专有事实。
 
 ## 资源
 
-- [`resources/official-source-map.md`](resources/official-source-map.md) — 每个使用到的事实、其官方 URL、访问日期 2026-06-01，并标注 待核实。
+- [`resources/official-source-map.md`](resources/official-source-map.md) — 每个使用到的事实、其官方 URL、访问日期 2026-12-27，并标注 待核实。
 - [`resources/external_tools.md`](resources/external_tools.md) — 增长实证 **与** 理论的数据源与软件。
 
 ## 许可证

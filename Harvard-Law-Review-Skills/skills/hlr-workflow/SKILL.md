@@ -5,8 +5,8 @@ description: Use when starting or navigating any Harvard Law Review (HLR) articl
 
 # HLR Workflow Router (hlr-workflow)
 
-The orchestrator for a Harvard Law Review submission. HLR is **student-edited, not peer-reviewed**, and
-generalist across all of law. The router's first job is to set the right mental model: you write a
+The orchestrator for a Harvard Law Review submission. HLR is **student-edited** (many pieces
+also get a faculty peer-review step, but student editors decide), and generalist across all of law. The router's first job is to set the right mental model: you write a
 **near-final** article, run a **preemption check** before drafting, submit broadly across peer journals
 via **Scholastica** (but to **HLR through its own submission system**, not Scholastica), leverage offers
 with **expedite** requests, and then survive an intensive
@@ -71,7 +71,7 @@ student-editor-review → revision-and-editing`
 
 - Treating HLR like a peer-reviewed journal — it is **student-edited**; pitch and process differ
 - Skipping the preemption check and discovering the claim was published last year
-- Submitting outside the seasons, or single-submitting when the norm is multi-submit + expedite
+- Sending the peer-journal wave outside the seasons (HLR itself states no best time), or single-submitting when the norm is multi-submit + expedite
 - A descriptive doctrinal survey with no normative thesis (generalist editors reject "no payoff")
 - Loose, un-pinpointed citations that cannot survive the source-pull
 

@@ -10,7 +10,7 @@ English | [简体中文](README.zh-CN.md)
 
 Twelve agent skills for manuscripts targeted at **Annual Review of Economics (AREcon)**. The pack is tuned to commissioned review articles synthesizing major areas of economics for specialists and adjacent economists; it keeps the manuscript distinct from Journal of Economic Literature, Journal of Economic Perspectives, Handbook chapters, and Academy of Management Annals and emphasizes agenda-setting synthesis that clarifies what the field knows, disputes, and should do next.
 
-**Official basis checked 2026-06** (re-check volatile details before submission): see [`resources/official-source-map.md`](resources/official-source-map.md).
+**Official basis checked 2026-12-27** (re-check volatile details before submission): see [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## Why a separate stack?
 

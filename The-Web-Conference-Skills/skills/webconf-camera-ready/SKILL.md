@@ -5,10 +5,10 @@ description: Use when preparing a Web Conference (WWW) camera-ready after accept
 
 # Web Conference Camera-Ready
 
-The 2026 notification-to-camera-ready gap was twelve days (January 13 to January 25,
-2026) — short enough that de-anonymization, rights forms, registration, and artifact
-deposit must be prepared *before* the decision arrives. Everything below is anchored
-to the 2026 edition; the ACM pipeline steps are the publisher's standard flow and
+The 2027 schedule runs from notification on January 4 to the final version on
+January 31, 2027 (27 days); the 2026 gap was only twelve days. Either way,
+de-anonymization, rights forms, registration, and artifact deposit should be prepared
+*before* the decision arrives. The ACM pipeline steps are the publisher's standard flow and
 the WWW-specific instructions arrive by email after acceptance, so treat the
 sequence as fixed and the details as 待核实 until that email lands.
 
@@ -17,7 +17,7 @@ sequence as fixed and the details as 待核实 until that email lands.
 Accepted papers all receive the same maximum length: **12 pages, of which 8 are
 content pages**, in the ACM Digital Library. Note what did *not* change from
 submission: the content allowance. Unlike venues that grant an extra page for
-addressing reviews, the 2026 Web Conference held content at 8 pages, so every
+addressing reviews, the Web Conference holds content at 8 pages (2026 and 2027), so every
 rebuttal promise ("we will add baseline B to Table 2") must be paid for by cutting
 something. Budget the cuts when writing the rebuttal, not after acceptance.
 
@@ -60,42 +60,45 @@ pdfinfo main.pdf | grep -i "author\|title"  # metadata restored, not "anonymous"
    packages, hand-positioned floats, and bitmap-only figures are the usual
    casualties; run the source through TAPS early in the window and read the HTML
    rendering, which is what many readers will actually see.
-3. **ACM Open exposure**: whether an APC applies depends on the corresponding
-   author's institutional agreement with ACM; amounts, waivers, and any subsidy for
-   the 2026 volume were not verifiable when this pack was built — check the
-   acceptance email and https://www.acm.org/publications/openaccess before assuming
-   either "free" or a specific fee.
+3. **ACM Open exposure**: ACM has been fully open access since January 1, 2026. No APC
+   applies when the corresponding author's institution is in ACM Open. Otherwise the
+   2027 subsidised rate is **$500 for ACM/SIG members or $750 for non-members** (2026:
+   $250 / $350); the WWW 2027 call says 2027 is the subsidy's last year. The 2026 call
+   notes that hardship waivers are rare.
 
 ## Registration and presentation
 
-At least one author registering is the norm for ACM proceedings venues, and the
-2026 edition's postponement announcement explicitly extended the **author
-registration deadline to March 30, 2026** — evidence that author registration was a
-tracked obligation. The postponement also promised a format decision (in-person vs.
-hybrid) "by May," so presentation-mode rules for 2026 were genuinely fluid;
-whatever edition you are in, get the current attendance rule in writing from the
-official site rather than from precedent.
+The 2026 and 2027 calls state the rule explicitly: **every accepted paper needs its own
+registration**. Two papers need two registrations even with overlapping authors. It
+must be a Full (5-day) or Main (3-day) Conference registration at the standard,
+*non-student*, in-person rate, paid by the camera-ready deadline, whatever the
+presentation mode. A student author's registration does not cover a paper. All accepted
+papers prepare a poster; a subset also gets an oral slot, generally in person. Check
+the current edition's site for later changes: the 2026 postponement moved the author
+registration deadline.
 
 ## The artifact rider
 
-Artifact badging submissions were due **together with the camera-ready** in 2026.
-If the paper has a dataset, model, or code artifact, run `webconf-artifact-evaluation`
+Artifact badging submissions were due **with the camera-ready** in 2026 (that page
+listed February 18, 2026 for the main proceedings), and the paper itself had to carry
+the artifact DOI in a "Resource Availability" statement. For 2027 the badge is again
+optional; no separate 2027 badging page was found on 2026-12-27. If the paper has a dataset, model, or code artifact, run `webconf-artifact-evaluation`
 in parallel with this checklist — the archival deposit (DOI-bearing repository, not
 a bare GitHub URL) takes longer than the badge form. The final paper should cite
 the deposited artifact's persistent identifier, which means the deposit must exist
 *before* the final PDF freezes.
 
-## Edge cases the twelve days do not forgive
+## Edge cases a short window does not forgive
 
 - **Author corrections after the freeze.** The submission-time freeze allowed only
   spelling and affiliation fixes; a co-author who changed institutions between
-  October and January updates their affiliation now, but a missing contributor
+  submission and acceptance updates their affiliation now, but a missing contributor
   cannot be added at camera-ready either — that door closed at the abstract
   deadline, and pleading at production time fails.
 - **The masked platform that must stay masked.** If the data agreement never
   permitted naming the platform, the camera-ready keeps the anonymized
   description permanently. Decide this with the data owner *before* acceptance;
-  legal review does not fit in twelve days.
+  legal review does not fit in the camera-ready window.
 - **Postponement fallout.** The 2026 edition moved its dates after camera-ready
   closed. Published papers were unaffected, but visa letters, talk scheduling,
   and registration transfers all reopened. Keep the team's travel plans decoupled
@@ -106,7 +109,7 @@ the deposited artifact's persistent identifier, which means the deposit must exi
   reviewers conditioned acceptance on is the one camera-ready sin with reputation
   cost.
 
-## Twelve-day sequence
+## Twelve-day sequence (fits both the 2026 and 2027 windows)
 
 1. Days 1-2: e-rights form; lock licensing; start registration.
 2. Days 3-6: apply rebuttal-promised edits inside the 8-content-page budget;
@@ -122,6 +125,6 @@ the deposited artifact's persistent identifier, which means the deposit must exi
 [Budget] content=<n>/8, total=<n>/12; rebuttal promises paid for: yes/no
 [De-anonymization] author block / acks / self-citations / data names / metadata
 [ACM pipeline] e-rights done? TAPS compiled? HTML proof read?
-[Money] registration state; ACM Open status (verified / 待核实)
+[Money] one standard-rate registration per paper? ACM Open institution or APC due?
 [Artifact rider] deposit DOI in paper: yes / no / N-A
 ```

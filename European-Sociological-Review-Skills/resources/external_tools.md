@@ -72,7 +72,8 @@ licenses and current access terms before use, and verify any ESR-specific policy
 ## 5. Writing, references & reproducibility
 - Reference managers: Zotero, BibTeX/BibLaTeX, EndNote — format to OUP/ESR **author-date** style
 - Prepare a **completely anonymous** manuscript (no author identity, no identifying acknowledgments)
-- Repositories for the **replication package**: OSF, Zenodo, GESIS Data Archive (citable DOI)
+- Repositories for the **replication package**: OSF, Zenodo, GESIS Data Archive (citable DOI); ESR itself names OSF,
+  Dataverse and the CESSDA archives
 - Master script + pinned versions + seeds + archived harmonization code (see `resources/code/`)
 
 ## 6. Process & portal
@@ -81,8 +82,9 @@ licenses and current access terms before use, and verify any ESR-specific policy
 | Submission portal | **ScholarOne Manuscripts**, `mc.manuscriptcentral.com/esr` |
 | Owner / publisher | **ECSR** (European Consortium for Sociological Research) / **Oxford University Press** |
 | Review model | **Double-blind** — completely anonymous manuscript |
-| Article length | Articles **~8,000 words** incl. endnotes + references (tables/figures excluded); longer with justification (待核实 on any stricter cap) |
+| Article length | Articles **~8,000 words** incl. endnotes + references (tables/figures excluded); longer with justification; a guideline, not a hard cap |
 | Abstract | **≤200 words**, non-identifying |
+| First submission | Any common format (a single PDF or Word file is safest); separate title page, cover letter, keywords, 50-100 word biography per author |
 | Data policy | **Data Availability Statement required** (from 5 Sep 2022); **replication package** for statistical/computational work (submissions from 1 Jan 2025), qualitative exempt |
 | Article types | research Articles, Comments/Replies, **Data Briefs** |
 

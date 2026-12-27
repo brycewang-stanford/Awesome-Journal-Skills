@@ -27,16 +27,21 @@ section that stops at the last even year reads as two years stale.
 
 - Treat unpublished arXiv work from the months near the deadline as
   concurrent: cite it, mark it "(concurrent)", compare qualitatively if
-  feasible, but reviewers cannot require you to beat it. The exact cutoff
-  convention is per-cycle policy — 待核实 in the current author FAQ.
+  feasible. The ECCV 2026 FAQ says authors need not discuss or compare with
+  recent arXiv reports (but must cite those that inspired them), and that
+  failing to cite or beat one should not be the sole ground for rejection. It
+  states no cutoff in months.
 - ECCV 2026's dual-submission rule defined "publication" as peer-reviewed,
   accepted, and longer than four pages excluding references — arXiv
   preprints and tech reports did not count as publications, for your
   eligibility *and* for what you can be scooped by.
-- Your own prior arXiv posting is legal (not an anonymity violation), but
-  the submission must cite it in third person like a stranger's work, and
-  must **not cite your own public codebase** — that link is treated as an
-  identity leak.
+- Your own prior arXiv posting of the same work is legal (not an anonymity
+  violation) and, under the 2026 policy, "does NOT NEED to be cited"; if you
+  do cite related own work, use the third person. Do **not cite your own
+  public codebase** — that link is treated as an identity leak.
+- Cite the published version of a paper that first appeared on arXiv.
+- A concurrent submission of yours must be cited anonymously, included in
+  anonymized form in the supplement, and distinguished in the body.
 
 ## Venue attribution hygiene
 

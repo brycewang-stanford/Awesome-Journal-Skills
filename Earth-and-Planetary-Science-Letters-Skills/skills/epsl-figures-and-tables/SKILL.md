@@ -5,9 +5,9 @@ description: Use when building figures and tables for an Earth and Planetary Sci
 
 # Figures & Tables (epsl-figures-and-tables)
 
-In a letters-format paper the figures *are* the argument: with a main text near 6,500 words (re-check
-the cap on the official site), EPSL papers typically carry a small number of dense, layered exhibits
-plus a supplement. The venue-specific pressures are cross-disciplinary legibility — your map will be
+In a letters-format paper the figures *are* the argument: with a main text capped at 6,500 words and
+**figures and tables capped at 10 together** (no excessive multi-part figures; a table longer than one page
+goes to the supplement), EPSL papers carry a small number of dense, layered exhibits plus a supplement. The venue-specific pressures are cross-disciplinary legibility — your map will be
 read by someone who has never worked in that orogen — and uncertainty made visible, because the
 sub-fields EPSL serves treat an error-free plot as a red flag.
 

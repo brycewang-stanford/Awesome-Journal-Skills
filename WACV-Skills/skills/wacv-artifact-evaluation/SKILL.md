@@ -8,7 +8,7 @@ description: Use when packaging code, data, and models for a WACV paper, coverin
 Use this to build the two artifacts a WACV paper needs: a **sealed anonymous package** for
 review and a **public release** after acceptance. WACV's applications framing means the
 artifact must let a reviewer reproduce a *deployed* claim, and the two-round model means the
-artifact must survive a revision. Facts are the WACV 2026/2027 cycles as read on 2026-07-09.
+artifact must survive a revision. Facts are the WACV 2027 cycle as read on 2026-12-27.
 
 ## Two artifacts, two audiences
 
@@ -54,7 +54,8 @@ Round 2 artifact reproducing the Round 1 numbers will read it as an unfinished r
 ## Reverify each cycle
 
 - The camera-ready dataset/code-release obligation and its deadline.
-- Anonymity rules for artifacts submitted with review (待核实 size/format caps for 2026).
+- Anonymity rules and size caps for artifacts submitted with review (2027: supplement PDF or ZIP,
+  up to 200 MB; code encouraged, not required).
 - Any license or ethics requirements for released data.
 
 ## Output format

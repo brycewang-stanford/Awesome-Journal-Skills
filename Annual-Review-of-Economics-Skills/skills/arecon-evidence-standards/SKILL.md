@@ -34,7 +34,7 @@ Conflicting results are reconciled by **credibility and by what each study estim
 
 ## Comprehensiveness vs. selectivity: the ARE contract
 
-A review must be **comprehensive in coverage** yet **selective in emphasis** — and stay accessible in ~25–40 pages. Tier the corpus:
+A review must be **comprehensive in coverage** yet **selective in emphasis** — and stay accessible in ~20–35 pages. Tier the corpus:
 
 | Tier | Treatment |
 |------|-----------|

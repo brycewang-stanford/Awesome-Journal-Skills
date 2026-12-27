@@ -5,8 +5,8 @@
 </p>
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
-[![Journal](https://img.shields.io/badge/期刊-中国行政管理-c0392b)](https://www.cpaj.com.cn/)
-[![Index](https://img.shields.io/badge/索引-CSSCI-1f6feb)](https://www.cpaj.com.cn/)
+[![Journal](https://img.shields.io/badge/期刊-中国行政管理-c0392b)](http://www.cpaj.com.cn/)
+[![Index](https://img.shields.io/badge/索引-CSSCI-1f6feb)](http://www.cpaj.com.cn/)
 [![Workflow](https://img.shields.io/badge/工作流-研究设计+机制+政策含义-blue)](skills/cpa-workflow)
 [![Claude Code](https://img.shields.io/badge/agent-Claude%20Code-cc785c)](https://github.com/anthropics/claude-code)
 
@@ -140,7 +140,7 @@ cpa-rebuttal
 - 不模拟审稿人偏好
 - 不收录《中国行政管理》历年拒稿率、影响因子等元数据
 - 不评估你的"理论贡献"是否真有原创性——这是研究者本人的判断
-- 不提供易变的具体数字（现任编委、确切版面费、字数上限）——请以官网"投稿须知"为准
+- 不替官网补数字：题目、摘要、关键词、重复率等官方要求见 [`resources/official-source-map.md`](resources/official-source-map.md)（2026-12-27 核验）；官网没有公布全文字数上限和收费政策，本包不猜
 
 ---
 

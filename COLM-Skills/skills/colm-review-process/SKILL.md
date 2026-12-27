@@ -24,10 +24,20 @@ is what lets authors time their effort correctly.
 | Conference | October 6-9, San Francisco | Main program Oct 6-8, workshops Oct 9 |
 
 The pack was built on July 8, 2026 — COLM 2026's decision day. As of the
-2026-11-23 re-check the 2026 cycle is complete (the conference met October 6-9) and
+2026-12-27 re-check the 2026 cycle is complete (the conference met October 6-9) and
 no 2027 calendar has been published, so the table above is the latest verified
 cycle shape, not a schedule. Outcome triage still routes to `colm-camera-ready`
 (accept) or the resubmission logic below (reject).
+
+## What changes in 2027: a gate before review
+
+COLM 2027 will review a fixed budget of about 3,000 submissions (COLM blog, December 16, 2026).
+Between the abstract and the full-paper deadline, each submission is admitted or declined: 2,000
+places for submissions carrying a credit from a COLM 2025/2026 paper, an area chair or an
+organizer, and at least 1,000 places drawn at random. At most 5 submissions per author are
+admitted. Being declined there says nothing about quality, because nobody has read the paper;
+do not record it as a rejection or answer it with revisions. Admitted papers then get the usual
+process, including possible desk rejection.
 
 ## Who reviews you, and why it feels different
 
@@ -41,7 +51,7 @@ Three structural facts shape COLM reviews:
   requirements, and any author with 4+ submissions is drafted automatically. Your
   reviewers are substantially *this year's authors* — practically minded, current,
   and reading many similar papers in a short window.
-- **Young-venue variance.** With only two prior editions of precedent, calibration
+- **Young-venue variance.** With only three editions of precedent, calibration
   across reviewers is wider than at older venues: score meanings, appendix-reading
   habits, and rebuttal responsiveness vary. The rational response is to make the
   paper robust to the *strictest* plausible reviewer rather than tuning to an
@@ -91,7 +101,7 @@ order shapes what survives:
 4. The paper itself, selectively, where reviewers disagree.
 
 Score arithmetic is a poor predictor at a young venue: with wide reviewer
-calibration variance and no published acceptance rate (待核实), a 5-5-8 with an
+calibration variance and only a preliminary 29% accept rate quoted by the 2026 chairs, a 5-5-8 with an
 engaged champion routinely beats a flat 6-6-6. Optimize for giving one reviewer
 the material to argue your case in the discussion you cannot see, rather than for
 moving every score by one point.
@@ -100,8 +110,10 @@ moving every score by one point.
 
 - Mine the reviews for the bin-D items; they transfer to any venue.
 - The calendar is forgiving: a July 8 COLM decision precedes the autumn ICLR
-  deadline and the following spring's NeurIPS cycle, and COLM 2027's expected
-  late-March deadline (待核实) is a natural 8-month runway for a genuine revision.
+  deadline and the following spring's NeurIPS cycle.
+- COLM 2027's dates are not published (待核实). If they stay near late March, the runway is
+  about eight months. A rejected paper earns no admission credit, so without a credited
+  co-author it enters the 2027 random draw.
 - Re-run `colm-topic-selection` honestly — a common COLM reject pattern is a paper
   whose contribution was a task result wearing LM-analysis framing.
 
@@ -109,8 +121,8 @@ moving every score by one point.
 
 - All dates above; the phase structure itself (COLM has already adjusted process
   details in each of its three editions).
-- Reviewer-form contents, score scales, and any acceptance-rate figures (none
-  officially published; 待核实).
+- Reviewer-form contents, score scales, and any final acceptance-rate figures (none
+  published; 待核实).
 - Reciprocal-reviewing thresholds and enforcement.
 
 ## Output format

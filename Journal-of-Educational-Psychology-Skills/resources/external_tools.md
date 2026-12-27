@@ -50,11 +50,11 @@ code with persistent identifiers). Tools below support those norms. Verify any j
 | **Zenodo / figshare** | General-purpose data/material archiving with DOIs |
 | **GitHub + Zenodo release** | Versioned analysis code with a citable DOI |
 
-> JEP requires **persistent identifiers (DOIs)** for shared data/materials/code and a **Transparency and
-> Openness** subsection; for protected student data (FERPA/IRB/district), share de-identified/synthetic
+> JEP requires a **Transparency and Openness** subsection saying whether data/materials/code are in a trusted
+> repository (which assigns a **persistent identifier or DOI**) or not available; for protected student data (FERPA/IRB/district), share de-identified/synthetic
 > data + a documented access path and the analysis code.
 
-## 5. Reporting standards (required)
+## 5. Reporting standards (JEP encourages authors to consult JARS)
 - **APA JARS** — quantitative, qualitative, and mixed-methods reporting standards
 - **JARS-REC** — reporting on race, ethnicity, and culture
 - Meta-analysis reporting standards (for the occasional synthesis)
@@ -74,10 +74,10 @@ code with persistent identifiers). Tools below support those norms. Verify any j
 | Owner / publisher | **American Psychological Association (APA)** |
 | Review model | **Masked** (author + reviewer identities masked) |
 | Length | body **≤ 12,000 words** (excluding references/tables/figures/appendices) |
-| Abstract | **≤ 250 words** |
+| Abstract | **≤ 250 words**, then up to five keywords |
 | Style | **APA 7th edition**, double-spaced |
 | Transparency | **Transparency and Openness** subsection (data + materials + code with DOIs); JARS; preregistration encouraged |
-| Fee | **No submission fee** (free peer review) |
+| Fee | **No submission fee** (free peer review); optional open access APC USD 3,500 |
 
 ## 8. Cautions
 1. **Verify volatile specifics** (editor, exact word/abstract limits, transparency wording, badge rules)

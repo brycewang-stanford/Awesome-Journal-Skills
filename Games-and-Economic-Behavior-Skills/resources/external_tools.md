@@ -8,8 +8,8 @@ computation, or a well-powered experiment. Check licenses and current terms befo
 
 ## 1. Typesetting & theorem exposition (theory papers)
 
-- **LaTeX** with the Elsevier **elsarticle** class (the published format; `elsarticle-num` for
-  citations). Both LaTeX and Word are accepted at submission; strict formatting is deferred until
+- **LaTeX** with the Elsevier **elsarticle** class (the published format; `elsarticle-harv` for
+  author-year citations). Both LaTeX and Word are accepted at submission; strict formatting is deferred until
   acceptance.
 - `amsmath`, `amsthm`, `mathtools` — theorem/lemma/proof environments; number theorems so referees
   and the Editor in Charge can reference them precisely.
@@ -57,21 +57,21 @@ computation, or a well-powered experiment. Check licenses and current terms befo
 - Cluster at the **independent-session** level, not the individual — sessions are the unit of
   independent observation in interactive games.
 
-## 6. Reproducible computation (GEB data policy is *encouraged, not mandatory*)
+## 6. Reproducible computation (GEB data policy is Elsevier *Option C*)
 
-- GEB does **not** operate a mandatory data/code archive (unlike AER / Econometrica / JAE). Sharing is
-  encouraged via repositories such as **Mendeley Data** (free, open access), with an optional
-  data-availability statement or Data Brief — verify current wording on the Guide for Authors.
-- Even though deposit is optional, make results checkable: pin versions (`renv.lock`,
+- **Option C** requires research data to be deposited in a repository such as **Mendeley Data** (free,
+  open access) and cited and linked, or a statement of why it cannot be shared. The Guide text read on
+  2026-12-27 describes no code-verification step like that of AER / Econometrica.
+- Whatever you deposit, make results checkable: pin versions (`renv.lock`,
   `requirements.txt`, recorded Gambit/oTree versions), set and report random seeds for any simulation
   or randomization, and ship a `run_all` script that regenerates every numerical example, figure, and
   experimental table from raw data or solver inputs.
-- Archive on a stable repository (Mendeley Data, Zenodo, OSF) with a README, even when not required.
+- Archive on a stable repository (Mendeley Data, Zenodo, OSF) with a README.
 
 ## 7. References & disclosure
 
 - Reference managers: Zotero, BibTeX/BibLaTeX — no strict reference style is imposed at submission as
-  long as it is **consistent**; the published style is `elsarticle-num`.
+  long as it is **consistent**; the published style is author-year (`elsarticle-harv`).
 - **Generative-AI disclosure:** any use of generative AI / AI-assisted tools in manuscript preparation
   must be declared in a dedicated section titled *"Declaration of generative AI and AI-assisted
   technologies in the manuscript preparation process,"* placed before the reference list (basic
@@ -79,9 +79,9 @@ computation, or a well-powered experiment. Check licenses and current terms befo
 
 ## 8. Cautions
 
-1. **Verify volatile specifics** (chief editor, the seven Editors, ~45 Advisory Editors, APC, abstract
-   cap, AI-declaration wording, desk-reject / acceptance rates) on the official Guide for Authors and
-   the Game Theory Society page — they change, and some were drawn from search snippets (待核实).
+1. **Verify volatile specifics** (current editors, APC, abstract cap, AI-declaration wording) on the
+   official Guide for Authors and masthead. All seven Editors left in November 2026 and the Game
+   Theory Society ended its association with GEB; see `official-source-map.md`.
 2. **Disclose any conference version.** GEB receives substantial CS / EC-conference-adjacent work; the
    cover letter must state how the submission differs from any prior conference paper.
 3. **Match the toolkit to the claim** — a numerically "verified" equilibrium is an illustration, not a

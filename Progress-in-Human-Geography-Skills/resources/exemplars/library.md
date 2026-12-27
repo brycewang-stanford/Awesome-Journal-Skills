@@ -87,8 +87,8 @@ Beyond free-standing review articles, PiHG's signature formats are worth studyin
 
 - **Progress Reports** — *commissioned* critical surveys of a sub-field's recent work, rotated over a
   multi-year cycle. The clearest model of "synthesize + evaluate + point forward." (Not an open route.)
-- **The Progress in Human Geography Lecture** — an invited annual lecture published in the journal;
-  a model of a discipline-level agenda argument.
+- **The Progress in Human Geography Lecture** — an annual lecture formerly published in the journal; SAGE
+  says published versions have stopped (检索于 2026-12-27). Past ones remain a model of a discipline-level agenda argument.
 
 Read a handful of **recent** Progress Reports in your sub-field on SAGE Journals to calibrate scope, tone,
 and how a report leaves readers with a "what next." (检索于 2026-07-16；以官网为准.)

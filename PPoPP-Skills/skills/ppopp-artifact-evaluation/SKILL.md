@@ -1,13 +1,15 @@
 ---
 name: ppopp-artifact-evaluation
-description: Use when packaging a PPoPP artifact for the post-acceptance, CGO-shared artifact-evaluation track, covering PPoPP's specific badge policy (Functional or Reusable plus Results Reproduced, no "Results Replicated"; Available granted by the publisher from a deposit link), reproducible parallel measurements on evaluators' hardware, and the separate AE deadline.
+description: Use when packaging a PPoPP artifact for the post-acceptance artifact-evaluation track, covering PPoPP's specific badge policy (one of Functional or Reusable, plus Results Reproduced and Available assessed separately; no "Results Replicated"), reproducible parallel measurements on evaluators' hardware, and the separate AE deadline.
 ---
 
 # PPoPP Artifact Evaluation
 
 Use this for the artifact track. PPoPP runs a **post-acceptance** artifact evaluation with its own
-deadline (PPoPP 2026: artifact submission 17 November 2025, notification 5 January 2026),
-**separate from the camera-ready** and shared in culture with co-located **CGO**. Two things to
+committee, HotCRP site (`ppopp27ae.hotcrp.com`), and deadline (PPoPP 2027: artifact submission 9
+November 2026, notification 14 December 2026; both past), **separate from the camera-ready** and from
+co-located CGO's track. It is optional, single-blind, and at least two evaluators look at each
+artifact. Two things to
 internalize: PPoPP has a **distinctive badge policy**, and the hard part of a *parallel* artifact is
 that the results must reproduce on **someone else's hardware**, where core counts and topology
 differ from yours.
@@ -16,7 +18,7 @@ differ from yours.
 
 | Badge | Colour | What it certifies | How it is awarded |
 |---|---|---|---|
-| Artifacts Available | green | The artifact is publicly, permanently retrievable | By the **publisher**, from a deposited-artifact link — **no formal audit** |
+| Artifacts Available | green | The artifact is permanently and publicly archived with a persistent identifier (Zenodo, figshare, Dryad; a repository on GitHub alone is not enough) | 2027: requested in HotCRP and assessed separately, on evidence. 2026: granted by the **publisher** from a deposit link, no formal audit |
 | Artifacts Evaluated — Functional | lighter red | The artifact runs, is documented, consistent, complete, exercisable | AE committee runs it |
 | Artifacts Evaluated — Reusable | darker red | Functional **plus** quality that exceeds minimal functionality; carefully documented and structured for reuse | AE committee runs it |
 | Results Reproduced | darker blue | The paper's main results were obtained by the evaluators (within tolerance) | AE committee re-runs and matches |
@@ -25,9 +27,10 @@ Two PPoPP-specific facts to get right:
 
 - The committee awards **one of Functional / Reusable** (Reusable is the higher bar) **plus**
   possibly **Results Reproduced**.
-- PPoPP **does not award the lighter-blue "Results Replicated" badge** — do not target or claim it.
-  **Available** is not evaluated; it is publisher-granted from a link, so it is the cheapest badge
-  to secure and worth doing regardless.
+- PPoPP **does not offer the lighter-blue "Results Replicated" badge** (the 2026 page said so
+  outright; the 2027 page does not list it) — do not target or claim it. **Available** needs only a
+  sound archival deposit, so it is the cheapest badge to secure. Public release is not required for
+  the red or Results Reproduced badges.
 
 ## What makes a *parallel* artifact hard
 
@@ -58,6 +61,13 @@ within a stated tolerance. Design for portability of the *conclusion*, not the a
 
 Assume a bounded time budget on a clean machine; make the first ten minutes succeed.
 
+## What the 2027 track asked for
+
+The accepted paper PDF, a README, and the artifact: a ZIP or compressed tar of up to 600 MB, or a
+stable download link. **No separate artifact appendix is required.** The README opens with a
+getting-started test of about 30 minutes, then maps each step to a claim, figure, or table, and says
+which claims cannot be evaluated. Contact the chairs early about unusual hardware or remote access.
+
 ## Packaging plan
 
 ```text
@@ -81,13 +91,13 @@ Assume a bounded time budget on a clean machine; make the first ten minutes succ
 ## Calibration
 
 - The AE deadline is *after* acceptance and *independent* of the camera-ready; do not conflate them.
-- Confirm each cycle whether AE is run jointly with CGO, the exact badge set and colours, and
-  whether Available is auto-granted by the publisher (as verified) or handled by the committee.
+- Confirm each cycle the exact badge set and colours, and whether Available is granted by the
+  publisher (2026) or requested and assessed with the others (2027).
 
 ## Output format
 
 ```text
-[Target badges] Available (publisher) / Functional or Reusable / Results Reproduced  (NOT Replicated)
+[Target badges] Available / Functional or Reusable / Results Reproduced  (NOT Replicated)
 [Artifact role] anonymized review artifact / public badge artifact
 [Portability] scaled config whose trend matches the paper on modest hardware? tolerance stated?
 [Ten-minute test] build + demo succeeds on a clean machine? yes/no

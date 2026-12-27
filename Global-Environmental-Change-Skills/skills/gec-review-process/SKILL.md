@@ -8,7 +8,7 @@ description: Use to understand how Global Environmental Change (GEC) evaluates a
 Knowing how GEC screens and decides lets you pre-empt the failure modes before submitting. GEC uses
 **double-anonymized** review and screens first for **scope and social-science fit** — the most common
 avoidable rejection is a paper without a genuine human-dimensions contribution. Process facts were
-refreshed from the official Guide for Authors on 2026-06-20.
+re-checked against the official Guide for Authors on 2026-12-27.
 
 ## When to trigger
 
@@ -17,7 +17,7 @@ refreshed from the official Guide for Authors on 2026-06-20.
 - Understanding what interdisciplinary reviewers are likely to weigh
 - Deciding whether the social-science contribution is strong enough to clear the desk
 
-## How GEC review works (verified 2026-06-20; re-confirm volatile items)
+## How GEC review works (verified 2026-12-27; re-confirm volatile items)
 
 1. **Double-anonymized.** Reviewers do not know the authors and authors do not know reviewers; submit a
    separate title page and anonymized manuscript (see `gec-submission`).

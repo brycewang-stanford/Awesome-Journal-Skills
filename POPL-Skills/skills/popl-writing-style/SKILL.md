@@ -7,7 +7,7 @@ description: Use when drafting or revising POPL prose — building the informal-
 
 A POPL paper convinces twice: informally, that the problem is real and the idea
 natural; formally, that the theorems are exactly true. The craft is the ramp between
-the two. The 25-pages-of-text budget (POPL 2027 call, read 2026-07-08) is generous
+the two. The 25-pages-of-text budget (POPL 2027 call, read 2026-12-27) is generous
 compared with old conference caps — the failure mode is not compression but
 *unmotivated formalism*.
 

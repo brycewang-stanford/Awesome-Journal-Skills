@@ -112,9 +112,9 @@ Each of these has sunk real performance claims; check for them before a reviewer
 
 ## Cycle-volatility warning
 
-Whether MLSys requires a reproducibility checklist or statement at submission time is a
-per-cycle decision that could not be verified for 2026 (待核实) — check the current CFP
-and OpenReview form fields rather than assuming either way. Artifact-evaluation badge
+The MLSys 2027 call asks for no reproducibility checklist or statement at submission time;
+it does require an AI Usage Disclosure section covering, among others, experiment design,
+code, and data generation. Check the current CFP and OpenReview form fields each cycle. Artifact-evaluation badge
 mechanics live in `mlsys-artifact-evaluation`.
 
 ## Output format

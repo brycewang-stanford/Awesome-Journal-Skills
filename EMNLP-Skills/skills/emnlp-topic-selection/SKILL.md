@@ -60,9 +60,9 @@ all first-class, and mislabeling yours is a self-inflicted wound:
   language is one testbed among several; EMNLP reviewers will ask "what did we learn
   about language?" and dislike silence.
 - **EMNLP Industry Track** — deployed systems under production constraints (latency,
-  cost, drift, no clean test sets); direct submission, its own deadline (June 16, 2026),
-  its own reviewers. **Demo track** — working systems worth showing; verify the 2026
-  demo call before planning on it (dates were unposted at check time).
+  cost, drift, no clean test sets); direct submission, its own deadline (June 16 in 2026),
+  its own reviewers. **Demo track** — working systems worth showing; the 2026 call took
+  papers of up to 6 pages until July 10, 2026, reviewed single-blind (authors named). No 2027 track call is out (checked 2026-12-27).
 
 ## One project, three honest pitches
 
@@ -84,8 +84,8 @@ Pick the pitch whose evidence you actually have — not the venue with the next 
 Venue choice at an ARR conference is also a calendar choice, and the calendar can
 overrule taste. Questions to settle before committing the project to EMNLP:
 
-- Will the evidence be *complete* by the aligned ARR deadline (May 25 in 2026)?
-  A dataset whose annotation finishes in June fits the next cycle and therefore a
+- Will the evidence be *complete* by the aligned ARR deadline (April 5, 2027 for EMNLP 2027;
+  it was May 25 in 2026)? A dataset whose annotation finishes in May fits the next cycle and therefore a
   different conference — submitting the incomplete version to make the EMNLP date is
   how sound projects earn reject-shaped reviews.
 - Does anyone on the paper need the *proceedings date* rather than the acceptance

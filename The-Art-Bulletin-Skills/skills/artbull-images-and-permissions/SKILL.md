@@ -9,7 +9,7 @@ This is the skill that most distinguishes art-history publishing. The Art Bullet
 **illustrations**, and it is the **author's responsibility to obtain and pay for reproduction
 permissions and photography**. Clearance is **slow and expensive**, so start it the moment the key
 images are known — in parallel with the writing, not after. At submission, images go in **one Word
-file (max 20 images, ≤ 10 MB)**; **high-resolution files are supplied promptly on acceptance**.
+file (max 20 images, ≤ 10 MB)**, each image file counting as one figure (no composites); **high-resolution files are supplied promptly on acceptance**.
 
 ## When to trigger
 
@@ -37,7 +37,9 @@ file (max 20 images, ≤ 10 MB)**; **high-resolution files are supplied promptly
    size**, TIFF for photographs, vector for plans/diagrams — confirm specs at acceptance).
 6. **Write captions and credit lines correctly.** Artist, *italicized title*, date, medium,
    dimensions (inches then centimeters), collection and location, and the **required credit/copyright
-   line** in parentheses — using the exact wording the rights holder mandates.
+   line** in parentheses — using the exact wording the rights holder mandates. Say whether a copyright
+   is in the artwork or in the photograph, or note fair use there. Accepted manuscripts also need a
+   **15–30-word image description (alt text)** after each caption.
 7. **Keep a permissions log.** Per figure: rights holder, contact, fee, license scope, date granted,
    credit-line wording, and file source. This is your evidence at production.
 
@@ -56,6 +58,7 @@ file (max 20 images, ≤ 10 MB)**; **high-resolution files are supplied promptly
 - Licensing the wrong scope (print-only) and breaking the online / open-access edition
 - Low-resolution or manipulated files that misrepresent the object
 - Captions missing the mandated credit line wording
+- Combining several images into one figure to stay under 20
 
 ## Worked vignette: a figure program that nearly sank a paper
 

@@ -14,8 +14,8 @@ first, differentiation second.
 ## Search across three catalogs, because ISCA lives in two publishers
 
 ISCA's dual ACM/IEEE sponsorship means its proceedings are split across publisher
-libraries by edition (the 52nd, Tokyo 2025, was ACM-published; the 2026 edition
-carried IEEE branding — the pattern alternates). Consequences for search:
+libraries by edition (the 52nd, Tokyo 2025, was ACM-published; IEEE led 2026; ACM's
+template and publishing terms apply for 2027). Consequences for search:
 
 - **dblp** (`dblp.org/db/conf/isca/`) is the reliable spine: complete, per-edition,
   publisher-neutral. Start every sweep there.
@@ -50,12 +50,16 @@ cited author believed the same of theirs.
 | Classic paper that named the idea space | Cite it — omitting the acknowledged origin insults exactly the senior reviewers most likely to notice |
 | Concurrent preprint (recent arXiv) | Cite neutrally as concurrent; differentiate without claiming priority wars |
 
-## Double-blind mechanics, ISCA 2026 wording
+## Double-blind mechanics, ISCA 2027 wording
 
-The verified 2026 guidelines are specific and slightly unusual:
+The verified 2027 guidelines are specific and slightly unusual:
 
 - References must **not** be omitted or anonymized — the bibliography stays intact.
   Blinding happens in the *prose voice*, not the reference list.
+- Each bibliography entry must **list all authors**. "et al." is fine in running prose
+  but not in the reference list, and papers that break this rule "will be rejected".
+- If your manuscript is already on arXiv, the ISCA version must use a **different
+  title**, and you declare the earlier version on the submission form.
 - Your own prior papers are cited in third person: "extends the tracker of Chen et
   al. [7]" — never "our prior design [7]". Audit for possessives near citations.
 - Links to your artifacts (repos, project pages) must be **fully anonymized**;
@@ -89,7 +93,7 @@ it in the design or the framing, not in adjectives.
 
 ## Using the unlimited reference pages
 
-ISCA 2026 imposed no limit on reference pages, and architecture papers routinely
+ISCA 2027 imposes no limit on reference pages, and architecture papers routinely
 carry 60-90 citations. Never trim the bibliography for space — trim prose. A thin
 bibliography in an old field signals a shallow sweep to reviewers who know the
 depth exists. Depth means: the origin paper of each idea family, the strongest
@@ -123,5 +127,5 @@ lineage paragraphs rather than bolting on a "recent work also..." afterthought.
 [Blind-voice audit] first-person self-cites: 0 · identifying URLs: 0
 ```
 
-Blinding rules and reference policy verified 2026-07-08 against the ISCA 2026
-guidelines (`../../resources/official-source-map.md`); reconfirm for 2027 — 待核实.
+Blinding rules and reference policy verified 2026-12-27 against the ISCA 2027
+guidelines (`../../resources/official-source-map.md`); reconfirm for the next edition.

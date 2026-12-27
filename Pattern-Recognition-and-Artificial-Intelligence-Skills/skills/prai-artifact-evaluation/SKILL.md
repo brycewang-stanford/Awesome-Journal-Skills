@@ -8,7 +8,7 @@ description: 在为《模式识别与人工智能》(Pattern Recognition and Art
 本技能帮助为《模式识别与人工智能》(Pattern Recognition and Artificial Intelligence, PR&AI) 处理
 制品(代码/数据/模型)可用性。需要说明现状：本刊作为中文期刊，是否设立类似部分英文会议的**独立制品
 评审徽章(artifact badge)** 制度 **待核实**；不要臆断有 ACM 式徽章。本技能给的是稳妥、诚实的可用性
-做法。事实核验日期 2026-07-09，见 `resources/official-source-map.md`。
+做法。事实核验日期 2026-12-27，见 `resources/official-source-map.md`。
 
 ## 一、现状说明（不臆断徽章）
 

@@ -8,8 +8,9 @@ description: Use when planning author-side communication for WSDM, a venue that 
 At most ML and data-mining venues this skill would script a rebuttal. WSDM is
 different: the venue historically runs **no author response phase** - a fact
 documented as far back as the 2017 reviewing experiment conducted at the
-conference itself, and consistent with the short review window (August
-submission, October notification in the 2026 cycle). Plan as if you will never
+conference itself, and consistent with the short review window (August 24
+submission, November 2 notification in the 2027 cycle, whose calls list no response
+phase). Plan as if you will never
 speak to your reviewers. If the current edition's CFP announces a response
 phase, that instruction supersedes everything here; check it first.
 
@@ -46,7 +47,7 @@ Placement discipline for the answers:
 
 | Channel | Legitimate use | Never use for |
 |---|---|---|
-| EasyChair note / email to PC chairs | Withdrawal; a factual error you discovered (broken figure, corrupted PDF); a conflict-of-interest problem | Arguing merit, adding results, lobbying |
+| Portal (CMT in 2027) note / email to PC chairs | Withdrawal; a factual error you discovered (broken figure, corrupted PDF); a conflict-of-interest problem | Arguing merit, adding results, lobbying |
 | Ethics/conduct contact | Reporting reviewer misconduct or a genuine breach | Disagreement dressed as misconduct |
 | Camera-ready revision (if accepted) | Implementing reviewer-requested fixes the SPC noted | Adding claims reviewers never vetted |
 
@@ -82,9 +83,12 @@ fork in advance:
   (typically May) for a broad CIKM-shaped result, RecSys (spring) for
   recommendation, TheWebConf (typically October) for web-platform work. Re-frame
   for the destination - a WSDM-tuned paper is not automatically SIGIR-tuned.
-- **Short paper at the next WSDM:** since 2026 the series has a short-paper
-  track with September deadlines; a focused core finding can land there when the
-  long version keeps losing on breadth.
+- **Short paper at the same WSDM:** in the 2027 cycle the short-paper deadline
+  (November 17) came two weeks *after* full-paper notification (November 2), so a
+  rejected paper's focused core could be recast at once (4 pages, 10 per author). In
+  2026 the short deadline fell before notification; check the order each year.
+- **Findings offer (2027):** decide between committing (published, poster only) and
+  withdrawing to a sibling venue.
 
 ## Worked micro-example: rewriting an answer into the PDF
 
@@ -126,5 +130,5 @@ responses, adapt rather than assume:
 [Objection inventory] N objections; unresolved rows: <list or none>
 [In-PDF placements] <objection -> section/table map for the top 5>
 [Chair-contact check] any legitimate reason to write? yes+draft / no
-[Post-decision fork] resubmit WSDM / SIGIR / KDD / CIKM / RecSys / short paper, with re-framing note
+[Post-decision fork] Findings commit/withdraw / resubmit WSDM / SIGIR / KDD / CIKM / RecSys / short paper, with re-framing note
 ```

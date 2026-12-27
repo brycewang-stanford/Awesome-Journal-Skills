@@ -15,7 +15,7 @@ Agent skill stack for manuscripts targeted at **《财经研究》 (Journal of F
 
 This repository is opinionated. It is **not** a generic Chinese-economics writing toolbox. It is a **Journal-of-Finance-and-Economics-specific** stack covering topic selection with theoretical grounding, bilingual literature review, modern quasi-experimental identification, mechanism / heterogeneity analysis, CSSCI house style, policy implications, submission preflight, and double-blind R&R rebuttals.
 
-> Accuracy note: word limits, fees, editorial board, and impact metrics change over time. This stack encodes the journal's **durable norms**; always verify current numbers against the official 投稿须知 (Author Guidelines) before you submit.
+> Accuracy note: the current official rules (15,000–25,000 characters, abstract within 500, 3–6 keywords, double-blind, no review or page fees, a warranty that the paper is not AIGC text) and their check dates are in [`resources/official-source-map.md`](resources/official-source-map.md). Re-open the official 投稿指南 before you submit.
 
 ---
 
@@ -34,7 +34,7 @@ This repository is opinionated. It is **not** a generic Chinese-economics writin
 | Heterogeneity             | Strongly preferred                                         | Often requested in R&R if missing                          |
 | Policy implications       | Mandatory; framed as "significance" rather than "actions"  | Different from 《管理世界》 actionable-policy style         |
 | Data                      | Authoritative micro data named explicitly (CSMAR / Wind / CNRDS / 工企 / 海关 / CFPS) | "Public sources" wording is a red flag |
-| Abstract                  | Structured Chinese abstract + aligned English abstract     | "What we do + what we find" first, then significance       |
+| Abstract                  | Chinese abstract within 500 characters + aligned English abstract | "What we do + what we find" first, then significance       |
 
 Generic "scientific writing" or "economics writing" skill packs do not address these constraints.
 

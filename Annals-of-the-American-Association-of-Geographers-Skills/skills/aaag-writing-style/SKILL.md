@@ -7,7 +7,7 @@ description: Use when drafting or polishing the prose of an Annals of the Americ
 
 The Annals reaches the **whole discipline of geography** across four areas. The prose must make a
 specialist contribution legible to geographers outside the subfield, follow **Chicago Manual of Style
-(author-date)**, and fit a cap that counts almost everything (检索于 2026-06；以官网为准).
+(author-date)**, and fit a cap that counts almost everything (检索于 2026-12-27；以官网为准).
 
 ## When to trigger
 
@@ -18,10 +18,13 @@ specialist contribution legible to geographers outside the subfield, follow **Ch
 ## House style (verify on the Style Sheet)
 
 - **Chicago Manual of Style, author-date** citations and reference list.
-- **Abstract** followed by **3-5 keywords**, alphabetized and **italicized** at the end of the abstract.
+- **Unstructured abstract of about 200 words** followed by **3-5 keywords**, alphabetized and **italicized** at the end of the abstract.
 - **Word cap: ≤ 11,000 words for Articles, *including* abstract, references, notes, tables, and figure
   captions** — budget the whole document, not just the body. Forums and Commentaries differ (see
   `aaag-submission`).
+- Style Sheet points authors miss: no numbered headings (4.1, 4.2); "percent" spelled out in text; whole
+  numbers one to one hundred spelled out unless paired with a symbol or unit; dates as 25 November 2000;
+  endnotes kept to a minimum; software and data packages cited in the references.
 - US/standard academic English; define area-specific jargon for a general-geography reader.
 
 ## The introduction arc (make it read as geography)

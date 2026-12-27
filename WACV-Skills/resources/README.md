@@ -26,7 +26,7 @@ and anonymous review-package checks.
 
 1. Route and frame with
    [`../skills/wacv-topic-selection`](../skills/wacv-topic-selection/SKILL.md) (WACV vs
-   CVPR/ICCV/ECCV, and Applications vs Algorithms track) and
+   CVPR/ICCV/ECCV, and which of the three tracks) and
    [`../skills/wacv-writing-style`](../skills/wacv-writing-style/SKILL.md).
 2. Stress-test evidence with [`../skills/wacv-experiments`](../skills/wacv-experiments/SKILL.md),
    [`../skills/wacv-reproducibility`](../skills/wacv-reproducibility/SKILL.md), and

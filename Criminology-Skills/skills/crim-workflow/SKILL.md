@@ -1,6 +1,6 @@
 ---
 name: crim-workflow
-description: Use as the entry point for any Criminology (ASC / Wiley) manuscript. Routes to the right crim sub-skill based on where you are in the lifecycle and whether the paper is a full Article or a Research Note. Criminology is theory-forward and interdisciplinary, so the router first checks that the paper makes a criminological contribution, not just reports a crime correlation. It dispatches; it does not draft content.
+description: Use as the entry point for any Criminology (ASC; Wiley through 2026, Taylor & Francis from January 2027) manuscript. Routes to the right crim sub-skill based on where you are in the lifecycle and whether the paper is a full Article or a Research Note. Criminology is theory-forward and interdisciplinary, so the router first checks that the paper makes a criminological contribution, not just reports a crime correlation. It dispatches; it does not draft content.
 ---
 
 # Criminology Workflow Router (crim-workflow)
@@ -22,7 +22,7 @@ or measurement contribution** about crime, not just a finding about a crime data
 | Situation | Type | Route to |
 |-----------|------|----------|
 | Full original study advancing theory/measurement | **Article** | normal pipeline below |
-| One focused, self-contained contribution | **Research Note** | normal pipeline, tighter scope |
+| One focused, self-contained contribution (≤ 5,000 words all-in, ≤ 2 exhibits) | **Research Note** | normal pipeline, tighter scope |
 | Re-examining / reproducing a published finding | replication-style study | `crim-research-design` + `crim-data-and-transparency` |
 | Prospective design, data not yet collected | preregister first | `crim-data-and-transparency` (preregistration) early |
 
@@ -74,8 +74,8 @@ the skill that fixes it. These are the recurring flags for the ASC flagship.
 | "belongs at CPP" | scope/fit | crim-topic-selection |
 | "can't reproduce this" | transparency | crim-data-and-transparency |
 
-A Research Note routes through the same chain with a tighter scope; the pack does not encode a numeric
-cap, so check it against the journal's current submission guidelines before committing to the type.
+A Research Note routes through the same chain with a tighter scope: 5,000 words all-in and at most two figures
+or tables combined (Wiley-era rule; re-check after the January 2027 move to Taylor & Francis).
 
 ## Router pass for Criminology
 

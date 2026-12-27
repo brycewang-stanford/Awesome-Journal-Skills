@@ -7,24 +7,23 @@ description: Use when planning a UAI cycle end to end, from venue-fit confirmati
 
 Use this as the project-management layer over the other UAI skills. UAI is a conference
 run by the AUAI: there is no editor-in-chief and no rolling submission — one deadline
-per year, per-edition chairs, and PMLR publication funded by registration rather than
-author fees. The 2026 calendar below is the verified anchor (checked 2026-07-08);
-substitute the current year's official dates before planning anything.
+per year, per-edition chairs, and open-access PMLR publication with no stated author
+fee. The UAI 2027 calendar below was read from the official pages on
+2026-12-27; recheck the important-dates page before planning anything.
 
-## The 2026 shape of a UAI year
+## The UAI 2027 calendar
 
-| Phase | 2026 anchor | Owner-side work |
+| Phase | 2027 date | Owner-side work |
 |---|---|---|
 | Fit decision | months before | Confirm uncertainty is the contribution (uai-topic-selection) |
-| Submission opens | Jan 25 | OpenReview profiles, conflicts, subject areas ready |
-| Paper deadline | Feb 25, 23:59 AoE | Single PDF (8pp main + appendix), ≤15 MB, ZIP ≤50 MB |
-| Bidding | Mar 2–9 | Nothing — routing was set by your abstract |
-| Reviews written | Mar 21 – Apr 11 | Prepare response infrastructure; draft anticipated objections |
-| Author response | Apr 23 – May 2 | Evidence-anchored replies (uai-author-response) |
-| Reviewer–AC discussion | May 2–8 | Silence; the response argues for you |
+| Submission opens | Jan 25 | OpenReview accounts (suggested by this date), conflicts, subject areas, reciprocal reviewer chosen |
+| Paper deadline | Feb 26, 23:59 AoE | Single PDF (8pp main + AI-use statement + references + appendix), ≤20 MB, ZIP ≤50 MB |
+| Bidding and review writing | not posted (2026: Mar 2–9, then Mar 21 – Apr 11) | Nominated authors review; draft anticipated objections |
+| Reviews released; discussion with authors | Apr 23–30 | Evidence-anchored replies (uai-author-response) |
+| Reviewer–AC/SAC discussion | May 1–7 | Assume silence; the response argues for you |
 | Notification | Jun 1 | Triage outcome; celebrate or re-route |
 | Camera-ready | Jul 8 | PMLR files, public artifacts (uai-camera-ready) |
-| Conference | Aug 17–21, Amsterdam | Tutorials Mon, main Tue–Thu, workshops Fri |
+| Conference | Aug 16–20, The Carlu, Toronto | Tutorials Mon, main Tue–Thu, workshops Fri |
 
 ## Backward plan from the paper deadline
 
@@ -56,6 +55,8 @@ evidence_map:         # every claim -> exhibit; updated when any result changes
 appendix_integrity:   # body statements == appendix statements after every edit
 artifact_build:       # clean-export ZIP, manifest files, size cap
 openreview_form:      # profiles, conflicts, subject areas, abstract == PDF abstract
+reciprocal_reviewer:  # nominee qualified, available in spring, on at most five submissions
+ai_use_statement:     # collects AI-tool use from every coauthor; mandatory in the PDF
 response_marshal:     # archives submitted PDF; drafts objection bank before reviews
 camera_ready:         # PMLR forms, de-anonymization, public repo tag
 presentation:         # poster, spotlight, registration, travel/visa timeline
@@ -73,8 +74,10 @@ their proofs).
 - Rejected: run the axis triage from `uai-review-process` within a week while context
   is fresh; the natural re-route targets (AISTATS, NeurIPS/ICML, CLeaR, or a journal)
   have their own calendars, and reviews in hand are an asset that depreciates.
-- Either way: at least one author may be called to review for UAI — the volunteer
-  agreement signed at submission — so protect reviewing bandwidth in March–April.
+- Either way: under the 2027 rules each submission's nominated author serves as reviewer or
+  area chair, and anyone on three or more submissions must serve. Failing that duty risks
+  desk rejection of every paper the reviewer co-authors, so protect reviewing bandwidth
+  in spring.
 
 ## The cycle archive
 
@@ -98,7 +101,7 @@ Groups that skip the retrospective re-learn the same reviewer objection annually
 | Key experiment unfinished at T−1 | Cut the claim, not the caveats | Claims without exhibits fail the backing criterion |
 | Coauthor conflict list incomplete at deadline | Fix profiles before the form, even if tight | Conflict errors poison assignment invisibly |
 | Reviews arrive harsher than expected | Run axis triage before drafting anything | Emotion-first responses waste the short window |
-| Accepted but presenter cannot travel | Check the current remote-presentation rules immediately | 2026 said "physically or remotely", but details were 待核实 |
+| Accepted but presenter cannot travel | Check the current registration page immediately | The 2027 call says "physically or remotely"; 2026 accepted online-only registration, 2027 terms are not posted |
 | Rejected with fixable-axis reviews | Target the next honest-fit deadline within the month | Review memory and momentum decay fast |
 
 ## First-cycle notes
@@ -113,9 +116,9 @@ on correctness.
 
 - Never inherit dates from this file or from memory; the official important-dates page
   is the only calendar.
-- Registration fees, in-person requirements, and remote-presentation options were not
-  fully verifiable for 2026 at pack-check time (待核实) — confirm before booking travel
-  or promising remote attendance.
+- Registration fees and online-only terms are not posted for 2027 (待核实). In 2026 one
+  registered author per paper was enough, online-only included, at EUR 200–650 — confirm the
+  2027 page before booking travel or promising remote attendance.
 - One-deadline venues punish schedule slips brutally: a week late here is a year late.
 
 ## Output format

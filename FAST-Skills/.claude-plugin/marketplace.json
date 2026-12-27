@@ -15,7 +15,7 @@
       "name": "fast-skills",
       "version": "1.2.0",
       "source": "./",
-      "description": "Twelve FAST-specific skills for the USENIX Conference on File and Storage Technologies, covering its storage discipline, two-deadline USENIX double-blind cycle, one-shot revision, and artifact badging, grounded in the FAST '26/'27 calls, the USENIX artifact policy, ACM Digital Library, and dblp.",
+      "description": "Twelve FAST-specific skills for the USENIX Conference on File and Storage Technologies, covering its storage discipline, two-deadline USENIX double-blind cycle, one-shot revision, and artifact badging, grounded in the FAST '26-'28 calls, the USENIX artifact policy, ACM Digital Library, and dblp.",
       "author": {
         "name": "Bryce Wang",
         "email": "brycew6m@stanford.edu"

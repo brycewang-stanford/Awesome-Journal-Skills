@@ -1,12 +1,12 @@
 ---
 name: webconf-supplementary
-description: Use when deciding what belongs in the Web Conference (WWW) appendix versus the 8 main pages versus an external artifact, under the single-PDF 12-page ceiling where references and appendix share the tail, reviewers need not read past page 8, and no separate supplementary upload exists in the research tracks.
+description: Use when deciding what belongs in the Web Conference (WWW) appendix versus the 8 main pages versus an external artifact, under the single-PDF 12-page ceiling where references and appendix share the tail, reviewers need not read past page 8, and no separate supplementary upload is described for the research tracks.
 ---
 
 # Web Conference Supplementary Material
 
-The Web Conference's 2026 research tracks had **no separate supplementary upload**.
-Everything travels in one PDF: 8 pages of main paper, then references, then an
+The Web Conference's 2026 and 2027 research calls describe **no separate supplementary
+upload**. Everything travels in one PDF: 8 pages of main paper, then references, then an
 optional appendix, capped at 12 pages total. That design creates a zero-sum tail —
 every reference line competes with appendix space — and a hard rhetorical rule:
 reviewers are told they need not read past page 8, so the appendix can *support*
@@ -96,10 +96,10 @@ writing, before co-authors draft appendix sections that will not fit.
 
 ## Cross-track variation
 
-The single-PDF-with-appendix rule above is the *research tracks* rule for 2026.
-Short papers ran at 4 pages **including references** — effectively no tail at all —
-and companion-proceedings calls (demos, PhD symposium, workshops) each set their
-own limits. Never transplant this page arithmetic across calls; reopen the specific
+The single-PDF-with-appendix rule above is the *long-paper* rule for 2027 (industry
+long papers included). Short papers run at 4 pages **including references and
+appendix** — effectively no tail at all — and the resource, demo and PhD-symposium
+calls set 4 pages including references; workshops set their own. Never transplant this page arithmetic across calls; reopen the specific
 call's page before formatting.
 
 Note also the asymmetry at camera-ready: the proceedings budget re-labels the

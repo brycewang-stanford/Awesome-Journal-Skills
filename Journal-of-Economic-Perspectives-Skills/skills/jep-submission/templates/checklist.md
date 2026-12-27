@@ -3,12 +3,12 @@
 A last-pass checklist for a *Journal of Economic Perspectives* (JEP) proposal or
 manuscript before emailing the editorial team. Verify volatile specifics (editor
 roster, submission address, exact front-matter and disclosure rules) on the
-official AEA/JEP pages (检索于 2026-06；以官网为准).
+official AEA/JEP pages (检索于 2026-12-27；以官网为准).
 
 ## 1. Venue fit (is it JEP, not a sibling?)
 - [ ] An accessible **synthesis for a broad audience**, not a new research result (else: AER/AEJ/field journal)
 - [ ] Not the long, technical **survey of record** (else: Journal of Economic Literature, JEL)
-- [ ] Rigorous **synthesis**, not advocacy or an op-ed
+- [ ] Argues the author's **point of view** and treats other views fairly; not an op-ed, and not a **literature review** (JEP does not publish those)
 - [ ] Broadly interesting + timely ("why now") + synthesizable for non-specialists
 
 ## 2. Proposal vs. manuscript
@@ -38,10 +38,12 @@ official AEA/JEP pages (检索于 2026-06；以官网为准).
 
 ## 7. Front matter & house style
 - [ ] Plain-language, hook-forward **abstract** (no machinery)
-- [ ] **JEL codes** + keywords per current AEA guidance
-- [ ] Written for clarity (AEA house style applied by the copyeditor at acceptance)
+- [ ] **JEL codes** + keywords only if the editors ask (the JEP pages do not mention them)
+- [ ] Written for clarity (JEP publishes no style guide)
 
 ## 8. Declarations & sending
 - [ ] **AEA disclosure** statement (interested-party ≥ US$10,000 over 3 yrs; funding sources or "none")
-- [ ] **AI not listed as an author**; data & code aware (required at conditional acceptance if empirical)
+- [ ] One disclosure statement per author, even with nothing to disclose; IRB status included
+- [ ] **AI not listed as an author**; any AI use, editing included, described at submission
+- [ ] Data & code aware (required prior to acceptance if empirical)
 - [ ] Sent as **Word or PDF** by email to **jep@aeapubs.org** (re-confirmed on the official page)

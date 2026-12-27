@@ -9,8 +9,8 @@ Two decisions precede everything else: **is this an HRI paper at all**, and **wh
 tracks** does it enter. HRI is the flagship *interdisciplinary* venue for human-robot interaction —
 it uniquely rewards work that sits *between* robotics, HCI, psychology, and design. Getting the
 venue and track right is the highest-leverage move an author makes, because HRI judges each paper
-by the contribution type of its chosen track. Facts below were read from the HRI 2026/2027 calls on
-2026-07-09 (see `resources/official-source-map.md`); reopen the live call before deciding.
+by the contribution type of its chosen track. Facts below were read from the HRI 2027 calls on
+2026-12-27 (see `resources/official-source-map.md`); reopen the live call before deciding.
 
 ## The two gating tests
 
@@ -39,6 +39,7 @@ human study is real or decorative.
 | Robot-and-human *communication* with an engineering-comms framing | **RO-MAN** | RO-MAN overlaps; HRI is more selective and study-centric — a judgment call, decide by community fit |
 | Human-*agent* interaction where the agent is not a robot | **HAI** | Embodiment/robot focus is weaker |
 | A mature, extended study or synthesis better as an archival article | **THRI** (journal) | HRI is an 8-page conference paper, not a journal article |
+| A dataset, code release, or replication study as the contribution | **HRI Short Contributions** (4 pages) | Reviewed like full papers, but for sharing and replication |
 | Early-stage result or new idea, not yet a full study | **HRI Late-Breaking Reports** | Full papers need a complete, defensible study |
 | Bold, provocative, or unconventional work / methods | **HRI alt.HRI** | The main track expects standard rigor; alt.HRI invites the unorthodox |
 
@@ -53,7 +54,8 @@ that contribution type. Choose by **what your primary contribution is**, not by 
 
 - **User Studies** — new knowledge about human-robot interaction from a **study involving people**.
   The default home for empirical/behavioral work. Reproducibility studies also go here. Typically
-  the largest track (and may be split into multiple subcommittees).
+  the largest track, with subthemes in 2027. A User Studies paper may use no physical robot at all if
+  the knowledge is about human-robot interaction.
 - **Technical** — the primary contribution is an **algorithm, model, or method**, best judged by
   component-level testing rather than a full system evaluation (e.g., a perception or behavior-
   generation method for interaction).
@@ -77,9 +79,10 @@ robot and the human interaction are load-bearing**.
 
 ## Calendar as a routing input
 
-HRI runs an **annual** cycle with an early-fall full-paper deadline. For the 2026 cycle: **abstract
-22 Sep 2025**, **paper 30 Sep 2025** (AoE); **alt.HRI 17 Oct 2025**; **LBR / video / Student Design
-8 Dec 2025**; conference March. If the study will not be *complete and defensible* by the
+HRI runs an **annual** cycle with an early-fall full-paper deadline. For the 2027 cycle: **abstract
+September 11, 2026**, **paper September 18, 2026** (AoE); **Short Contributions and alt.HRI October 1**;
+**Videos & Demos and Student Design November 20**; **LBR December 8, 2026**; conference March 2027. The
+HRI 2028 call (Sapporo, March 13-17, 2028) is not published yet. If the study will not be *complete and defensible* by the
 full-paper deadline, the honest routes are **LBR** (early-stage) now and a full paper next cycle, or
 a different venue — not a thin full-paper submission that a User Studies subcommittee will see
 through.
@@ -92,5 +95,5 @@ through.
 [Re-label test] survives without robot? without human study? (both should be "no")
 [Track] User Studies / Technical / Design / Theory and Methods / Systems — why
 [If not HRI] recommended venue + reason
-[Calendar fit] complete by the full-paper deadline? else LBR/alt.HRI/next cycle
+[Calendar fit] complete by the full-paper deadline? else Short Contributions/LBR/alt.HRI/next cycle
 ```

@@ -13,7 +13,8 @@ proceedings are published open-access by IFAAMAS.
 
 - Convert the anonymous submission to the public version: author names, affiliations,
   acknowledgements, funding, and de-anonymized code, data, and environment links.
-- Apply the current final-page rules and template. Confirm whether the accepted-paper mode
+- Apply the current final-page rules and template (Proceedings and Findings papers share one length
+  and format in 2027). Confirm whether the accepted-paper mode
   changes the page budget from the 8-page submission body, and reflow accordingly.
 - Check proceedings metadata: title, abstract, author order and ORCID, subject areas,
   bibliography, and any required copyright or release form.
@@ -21,6 +22,9 @@ proceedings are published open-access by IFAAMAS.
   wording fix, a moved assumption, or an added caption line - not a new experiment.
 - Prepare the public artifact: repository, multiagent environments, opponent/population sets,
   seeds, checkpoints, and an archival citation, now that anonymity no longer applies.
+- Archive the revised supplement openly (IFAAMAS does not publish it) and cite it in the
+  camera-ready version.
+- Do not add, remove or reorder authors: AAMAS 2027 forbids it after acceptance.
 - Confirm registration and in-person presentation obligations for at least one author.
 
 ## Anonymous-to-final flip: what to recheck
@@ -42,7 +46,7 @@ proceedings are published open-access by IFAAMAS.
 - Material that fit under the tracking number can overflow once the author block and
   acknowledgements are added; confirm rather than assume the budget absorbs it.
 - Keep theorem, assumption, and game-definition numbering identical to the reviewed version so
-  the public reviews on OpenReview remain traceable to the final text.
+  the reviews (public on OpenReview in 2026) remain traceable to the final text.
 
 ## De-anonymization sweep
 

@@ -37,7 +37,8 @@ journal's current style requirements on the official page.
 \date{\today}
 \begin{abstract}
 [Self-contained. State the Main Theorem in plain terms, the advance over prior work,
-and the key idea in one or two sentences. No undefined notation.]
+and the key idea in one or two sentences. About 200 words or less; no undefined notation
+and no references to the bibliography.]
 \end{abstract}
 ```
 
@@ -98,6 +99,16 @@ Let [hypotheses, all explicit]. Then [precise conclusion].
 \section{Proof of the estimate in \Cref{lem:key}}
 [Long but routine computation; the main text states what this establishes.]
 ```
+
+## AI use declaration (mandatory at the Annals)
+
+```latex
+\section*{AI Use Declaration}
+[State whether AI tools or LLMs were used and how. If one contributed an idea or proof,
+describe it and give its location in the paper.]
+```
+
+The guidelines require the declaration in every manuscript but prescribe no position or wording.
 
 ## References (BibTeX)
 

@@ -1,6 +1,6 @@
 ---
 name: amanthro-submission
-description: Use when running the final pre-submission preflight for American Anthropologist (AA) via the Research Exchange platform — section selection, anonymization, word/abstract caps, Chicago author-date (free-format accepted), DOIs, ORCID, ethics statement, and figure permissions/alt text. Final checks; it does not draft content.
+description: Use when running the final pre-submission preflight for American Anthropologist (AA) via the Research Exchange platform — section selection, anonymization, word/abstract caps, Chicago author-date (free-format accepted), DOIs, ORCID, ethics disclosure, and figure permissions/alt text. Final checks; it does not draft content.
 ---
 
 # Submission Preflight (amanthro-submission)
@@ -16,9 +16,9 @@ relying on them.
 - "Submitting tomorrow" — last pass before upload
 - Unsure which files/metadata Research Exchange expects
 - Confirming the chosen section's caps are met and the manuscript is anonymized
-- Finalizing the ethics statement and figure permissions
+- Finalizing the ethics account and figure permissions
 
-## Process facts (checked 2026-06-20; verify live portal prompts)
+## Process facts (checked 2026-12-27; verify live portal prompts)
 
 - **Owner / publisher:** American Anthropological Association (AAA) / **Wiley**.
 - **Portal:** **Research Exchange** for new manuscripts since **15 April 2025**.
@@ -26,22 +26,29 @@ relying on them.
   page with author details.
 - **Sections & caps:** Research Article **≤ 8,000 words** (incl. figures, tables, references, notes;
   excl. transcriptions + abstract; extendable to ~10,500 on acceptance); Essay 2,000–3,000; Commentary
-  ≤ 1,500; Interview ~2,000; Review Essay ≤ 5,000 (2–5 books); Book Review ≤ 1,000.
+  ≤ 1,500; Interview ~2,000; Review Essay ≤ 5,000 (2–5 books; a 500-word proposal goes to
+  aa_bookreviews@americananthro.org first); Book Review ≤ 1,000 (undergraduate and graduate students are
+  not eligible to write book reviews). Initial Research Articles **over 8,000 words are not considered**.
 - **Abstract:** **200 words.**
 - **Style:** **Chicago Manual of Style author-date** (final accepted files); **free-format** accepted at
   submission; references **alphabetical** (not embedded in endnotes); include **DOIs** where available.
 - **Manuscript prep:** Word document; **12-pt Times New Roman**; **double-spaced**; **left-justified**;
   **endnotes** (not footnotes); no tracked changes/macros/fields in the final file. Figures as **TIF at
-  ≥ 300 dpi**; tables as Word with title, description, and alt text.
+  ≥ 300 dpi**; tables as Word with title, description, and alt text. Put separate lists of captions, alt
+  text, and image descriptions at the end of the manuscript, after the references. AA requires full
+  conformity only after acceptance and encourages it from the start.
 - **Special sections:** AA is **currently NOT accepting proposals for special sections or Vital Topics
   Forums** (verify live — section availability changes).
-- **Preprints / sharing:** the Wiley record for AA reads **"Does Not Accept Preprints"**; however AA lets
-  authors deposit the **submitted version** in AAA's **Open Anthropology Research Repository** before peer
-  review. Do not assume a generic preprint server is allowed — use the AA repository route.
+- **Preprints / sharing:** the two official records differ. Wiley's compliance workbook reads **"Does Not
+  Accept Preprints"** for AA; AA's own page supports uploading the **submitted version** to AAA's **Open
+  Anthropology Research Repository** before peer review. Use the AA repository route, and ask the
+  managing editor before relying on any other preprint server.
 - **ORCID:** **required** for AAA journals (corresponding author).
-- **Fee:** **no submission or publication fee** (verified 2026-06-22); OnlineOpen (open access) is
-  **optional** and only after acceptance. APC ~**USD 3,570** (per source map; verify the current Wiley
-  OnlineOpen amount before paying); license choice is **CC BY, CC BY-NC, or CC BY-NC-ND**.
+- **AI use:** AA's author page states no generative-AI rule (read 2026-12-27); Wiley's own author pages
+  could not be opened that day, so check them and the Research Exchange prompts before upload.
+- **Fee:** **no submission or publication fee** (verified 2026-12-27); OnlineOpen (open access) is
+  **optional** and only after acceptance. APC **USD 3,570** (Wiley compliance workbook modified
+  2026-12-15; verify the current OnlineOpen amount before paying); license choice is **CC BY, CC BY-NC, or CC BY-NC-ND**.
 
 ## Preflight checklist
 
@@ -53,7 +60,7 @@ relying on them.
 ### Anonymity (anonymous review)
 - [ ] No author names/affiliations/acknowledgments in the manuscript
 - [ ] **File name** carries no author info
-- [ ] Self-references neutralized ("as the author showed…") **and omitted from the reference list** at this stage
+- [ ] Self-citations written as **"(Author 2003, 13)"** and **omitted from the reference list** at this stage (AA's own instruction)
 - [ ] Identifying **file metadata stripped** (document properties, comments)
 - [ ] Separate (non-anonymous) title page prepared as a distinct file
 
@@ -63,7 +70,7 @@ relying on them.
 - [ ] Figures self-contained with **alt text** and **permissions/credits** (see `amanthro-tables-figures`)
 
 ### Ethics & files
-- [ ] **Ethics statement**: informed consent, IRB/ethics approval where applicable, anonymization
+- [ ] Ethics visible in the text: informed consent, IRB/ethics approval where applicable, anonymization (AA's author page does not ask for a separate ethics-statement file; follow any portal prompt)
 - [ ] Heritage/repatriation and vulnerable-community obligations addressed (see `amanthro-transparency-and-data`)
 - [ ] Image/media consent and permissions secured; sensitive material withheld appropriately
 - [ ] Original work, not under review elsewhere; for a preprint, use AAA's **Open Anthropology Research Repository** (no generic preprint server)
@@ -96,7 +103,7 @@ it lists as *not checked* still needs the manual items below.
 - Leaving author identifiers in the text, acknowledgments, or **file name/metadata** (breaks anonymity)
 - Abstract over 200 words; mis-sized piece sent to the wrong section
 - Missing figure permissions or alt text; publishing images without consent
-- No ethics statement, or one that ignores consent/heritage/vulnerability
+- No account of research ethics, or one that ignores consent/heritage/vulnerability
 - Budgeting for a submission fee that AA does not charge (verify OnlineOpen APC only if going OA)
 
 ## Output format
@@ -106,7 +113,7 @@ it lists as *not checked* still needs the manual items below.
 【Anonymized】text + self-refs + file name + metadata clean? [Y/N]
 【Abstract】word count (= 200)
 【Chicago author-date + DOIs + ORCID】[Y/N]
-【Ethics statement】consent / IRB / heritage / anonymization present? [Y/N]
+【Ethics account】consent / IRB / heritage / anonymization present? [Y/N]
 【Figures】alt text + permissions + consent? [Y/N]
 【Next】await decision → amanthro-rebuttal on R&R
 ```

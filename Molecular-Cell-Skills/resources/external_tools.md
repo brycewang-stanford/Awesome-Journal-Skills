@@ -22,8 +22,8 @@ the [STAR Methods guidelines](https://www.cell.com/star-methods).
 
 > **Mendeley Data is Elsevier's default repository** for datasets without a dedicated community repository.
 > Prefer a community repository (GEO, PDB/EMDB, PRIDE) when one exists — Molecular Cell's molecular focus
-> means most primary data have one. "Available upon request" is not acceptable for primary data; get
-> accessions/DOIs **before** submission and mirror them into the STAR Methods **Key Resources Table**
+> means most primary data have one. "Available upon request" is not acceptable for primary data. Cell Press
+> requires deposition **before acceptance**; having accessions/DOIs at submission is good practice. Mirror them into the STAR Methods **Key Resources Table**
 > ("Deposited Data"). Structures must be deposited with maps (cryo-EM) or structure factors (X-ray).
 
 ## 2. STAR Methods, reporting & integrity standards
@@ -38,9 +38,9 @@ the [STAR Methods guidelines](https://www.cell.com/star-methods).
 
 ## 3. The Cell Press signature artifacts
 
-- **Highlights** — 3–4 bullets, each ≤ 85 characters; see the author guidelines for exact formatting.
-- **eTOC / In Brief blurb** — ~50 words, third-person, for readers outside the exact subfield.
-- **Graphical Abstract** — single-panel visual summary of the mechanism; see the [Cell Press Graphical Abstract guidelines](https://www.cell.com/pb/assets/raw/shared/figureguidelines/GA_guide.pdf) for size and design rules.
+- **Highlights** — three or four, each ≤ 85 characters including spaces; see the author guidelines for exact formatting.
+- **eTOC / In Brief blurb** — at most 50 words, third-person, for readers outside the exact subfield.
+- **Graphical Abstract** — single-panel visual summary of the mechanism, 1200 × 1200 pixels at 300 dpi, Arial 12–16 pt; required with the final submission; see the [Cell Press Graphical Abstract guidelines](https://www.cell.com/pb/assets/raw/shared/figureguidelines/GA_guide.pdf) for size and design rules.
 
 ## 4. Molecular-biology stack (sequence, structure, imaging)
 
@@ -60,7 +60,7 @@ the [STAR Methods guidelines](https://www.cell.com/star-methods).
 ## 6. References & writing
 
 - Reference managers: [Zotero](https://www.zotero.org/), [EndNote](https://endnote.com/downloads/styles/molecular-cell/) — use the current **Molecular Cell / Cell Press** CSL/style. Cell Press is now **numbered** (superscript, order of appearance); verify full author lists and journal-abbreviation form on a final pass, and re-run the manager after any edit that adds/removes a citation.
-- Molecular Cell accepts Word or LaTeX; see the Cell Press LaTeX template and the Editorial Manager submission system.
+- Submit through Editorial Manager. The final submission must be in an editable format, preferably Microsoft Word; LaTeX is accepted with the PDF, .tex, and supporting files (.bbl, .bib, .sty, .bst). Cell Press provides both templates.
 
 ## 7. Useful pages
 
@@ -68,7 +68,7 @@ the [STAR Methods guidelines](https://www.cell.com/star-methods).
 |------|-----|
 | Molecular Cell — home | https://www.cell.com/molecular-cell/home |
 | Molecular Cell — information for authors | https://www.cell.com/molecular-cell/information-for-authors |
-| Molecular Cell — article types | https://www.cell.com/molecular-cell/article-types |
+| Molecular Cell — article types | https://www.cell.com/molecular-cell/information-for-authors/article-types |
 | Cell Press STAR Methods | https://www.cell.com/star-methods |
 | Cell Press numbered referencing style | https://www.cell.com/news-do/cell-press-referencing-style |
 | Graphical Abstract guidelines | https://www.cell.com/pb/assets/raw/shared/figureguidelines/GA_guide.pdf |
@@ -76,7 +76,7 @@ the [STAR Methods guidelines](https://www.cell.com/star-methods).
 
 ## 8. Notes
 
-1. **Single-blind** review is typical at Molecular Cell — do not anonymize unless instructed.
+1. **Single-anonymous** review is standard at Molecular Cell — do not anonymize. Cell Press lists the double-anonymous option only for other journals (One Earth, Immunity).
 2. Molecular Cell operates under **embargo**; coordinate any press through Cell Press.
 3. **Family fit**: solid and complete but mechanism not deep → **Cell Reports** (more accepting); broad cross-field complete story → **Cell**; specialist structural depth → **NSMB / Structure**. A referral/transfer may be offered.
 4. **One Lead Contact** is required in Resource Availability; keep raw source data, unprocessed images, and structure half-maps — editors/reviewers can request them at any stage.

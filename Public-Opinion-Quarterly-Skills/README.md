@@ -41,7 +41,8 @@ POQ's constraints differ from a general social-science journal or a pure methods
 | Review model          | **Double-blind**, typically 2–3 referees                                      | Anonymize the manuscript; the AE may request code/data in review |
 | Length                | **Article ≤ 6,500**; **Note < 3,000**; **Polls in Context ≤ 2,500** words     | Caps count text + notes; figures/tables/appendices excluded      |
 | Transparency          | **Replication package to POQ's Harvard Dataverse**, archived before typesetting | Build it as you go; it must reproduce every table and figure   |
-| Data statement        | **Data Availability Statement** required in the endmatter                     | Plan the DAS and any embargo / restricted-data path              |
+| Data statement        | **Data Availability Statement** required in the endmatter **on acceptance**   | Plan the DAS and any embargo / restricted-data path              |
+| First submission      | Any conventional citation format; PDF or Word; **exact p-values** in all tables; **alt text** under each figure legend | Stars alone are not enough; write the alt text before upload |
 
 Volatile specifics (editors and term, exact caps, section names, fee/APC, embargo, policy wording)
 change — items not directly confirmed are marked **待核实** in
@@ -52,9 +53,10 @@ change — items not directly confirmed are marked **待核实** in
 
 - **Original Articles** — full studies, **≤ 6,500 words** of text and notes; the journal's main format.
 - **Research Notes** — single findings, important extensions, or replications, **< 3,000 words**.
-- **Polls in Context** — short, timely interpretation of current poll data, **≤ 2,500 words** (section
-  naming — historical "The Polls — Trends / Review" vs. current "Poll Trends" / "Polls in Context" —
-  is 待核实).
+- **Polls in Context** — **secondary analysis** of how poll results on a topic vary with context (time,
+  country, question wording, mode, sampling), **≤ 2,500 words**. Usually not reviewed unsolicited: write
+  to the Polls in Context editor first. Not for primary data or causal tests. Updates of
+  past Poll Trends articles are welcome here.
 - **Research Syntheses** — integrative reviews of a literature, **≤ 6,500 words** (incl. notes).
 - **Book Reviews** — brief assessments of a recent relevant book, **~1,200 words**.
 

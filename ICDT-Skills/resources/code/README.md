@@ -6,7 +6,7 @@ artifact-evaluation track**. The deliverable that plays the role code plays else
 version. This directory therefore stays deliberately thin, and points reusable checks at the shared
 tooling only where they genuinely transfer.
 
-ICDT-specific *policy* (the two-cycle calendar, the Cycle-1 revision, anonymous review since 2024,
+ICDT-specific *policy* (the two-cycle calendar, the Cycle-2 rebuttal window, anonymous review since 2024,
 the `lipics-v2021` 15-page format, the no-online-appendix rule, LIPIcs/CC-BY publication) lives in
 the skills and in [`../official-source-map.md`](../official-source-map.md).
 
@@ -16,7 +16,7 @@ the skills and in [`../official-source-map.md`](../official-source-map.md).
   — generic pre-submission checklist; adapt it to the ICDT proof-completeness and anonymity items
   rather than to code packaging.
 - [`../../../shared-resources/submission-readiness/response-to-referees.md`](../shared/submission-readiness/response-to-referees.md)
-  — response scaffolding; adapt it to the **Cycle-1 revision letter** in
+  — response scaffolding; adapt it to the **rebuttal** in
   [`../../skills/icdt-author-response/SKILL.md`](../../skills/icdt-author-response/SKILL.md).
 
 Do **not** import the ML-conference reproducibility kit, Docker/`check_repro_package.py` layout

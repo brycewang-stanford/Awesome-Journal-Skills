@@ -98,12 +98,11 @@ def main(argv: list[str]) -> int:
             "--max-age-days", "365", "--max-unknown", "0",
         ],
         # Freshness says when a source map was re-read; this says which conference
-        # edition it was re-read about. `--max-stale 0` is a hard gate because a past
-        # edition is unambiguous — the meeting happened, so the page caps, chairs and
-        # deadlines in the pack belong to a cycle no reader can still submit to. The
-        # softer `due` state stays advisory: whether this year's edition has met is
-        # a fact most source maps never state.
-        ["python3", "tools/cycle_audit.py", "--check", "--max-stale", "0"],
+        # edition it was re-read about. Only the committed dashboard is checked here. The
+        # `--max-stale 0` gate depends on today's date, so it lives in the scheduled
+        # `freshness` job (repo-audit.yml): here it would fail every build from January 1
+        # on, whatever the commit.
+        ["python3", "tools/cycle_audit.py", "--check"],
         # The subject vocabulary is harvested over the network, so it is committed and
         # never rebuilt here. What CI can check offline is the half that goes wrong
         # silently: the postings address venues by row number, so a topic file built

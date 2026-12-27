@@ -30,7 +30,7 @@ JEEM prose is **welfare-economics prose with an environmental subject**: precise
 
 ## Abstract and section craft
 
-- **Abstract:** problem → variation/design → headline welfare number → implication, in that order; lead with substance, not method machinery. Keep within the journal's abstract limit (待核实 — re-check the guide for authors).
+- **Abstract:** problem → variation/design → headline welfare number → implication, in that order; lead with substance, not method machinery. Keep it to 250 words or fewer (检索于 2026-12-27；以官网为准).
 - **Mechanism sections** name the externality/resource structure before the regression; the empirical section should feel like it is testing a stated mechanism, not data-mining.
 - **Numbers carry interpretation** — every headline estimate appears in welfare units (dollars, percent of damages, lives) at least once.
 - **Policy paragraph, not policy sermon** — state the instrument implication and its caveats (second-best, leakage, distribution); do not advocate beyond the evidence.
@@ -58,7 +58,7 @@ The environmental mechanism should not appear only in the intro and conclusion �
 - [ ] The headline estimate appears in welfare units (not only a regression coefficient)
 - [ ] The contribution is staked against named prior work in one sentence
 - [ ] The policy implication is bounded (second-best / leakage / distribution), not advocacy
-- [ ] Abstract length and formatting conform to the current guide for authors (待核实)
+- [ ] Abstract ≤250 words, stands alone, avoids references; 1–7 keywords
 
 ## Anti-patterns
 

@@ -12,38 +12,44 @@ description: Use when running the final delivery preflight for a commissioned An
 - Confirming reference style, format, and figure specs are Annual Reviews-compliant
 - Verifying transparency obligations for the coverage account and any quantitative synthesis the review reports
 
-## Process facts (检索于 2026-06；以官网为准 — re-confirm on the Annual Reviews author pages)
+## Process facts (检索于 2026-12-27；以官网为准 — re-confirm on the Annual Reviews author pages)
 
-- **Publisher / venue.** ARSoc is published by **Annual Reviews** (nonprofit), founded **1975** (ISSN 0360-0572 print / 1545-2115 online), as an **annual volume**; it is a **review series**, distinct from ASR/AJS (sociology's primary-research flagships), *Sociological Theory* (theory development), and the sister Annual Reviews of Psychology/Economics. Articles are **invitation-led**: "experienced researchers are invited by journals' Editorial Committees to write Annual Reviews articles." There is **no cold-submission portal for unsolicited manuscripts** — delivery happens within the invited-article workflow (检索于 2026-06；以官网为准).
-- **How a topic gets onto the list / suggesting one.** There is no public author-submission portal; the **Editorial Committee sets the topic list and issues invitations**. The source map records no formal author topic-proposal channel, so if you want to propose a topic or be considered, route it informally to the Editorial Committee (see the Editorial Committee page) — **待核实** whether a formal proposal mechanism exists; confirm on the author pages (检索于 2026-06；以官网为准).
-- **Review/acceptance bar.** Annual Reviews states that review selections are assessed for **accuracy, rigor, and balance** (检索于 2026-06；以官网为准).
-- **Editors.** Co-editors **Douglas S. Massey & Mary C. Waters** (co-editors since Aug 2023; verified 2026-06-22 — re-confirm on the Editorial Committee page, editors rotate).
-- **Open access / fees.** Current volumes are published **open access under the Subscribe-to-Open (S2O) model**: Annual Reviews announced the S2O commitment in **2023** and reports that in **2024 all volumes were successfully published OA**. S2O is **library/subscriber-funded, not author-funded**, so it is not a pay-to-publish APC; treat any author-facing fee as **待核实** on the author pages (检索于 2026-06；以官网为准).
-- **Disclosure (required).** Annual Reviews requires authors to **disclose potential sources of bias / conflicts of interest**; funding sources are stated. Prepare the disclosure as the author pages specify (检索于 2026-06；以官网为准).
-- **Transparency of the review itself.** A pure review reports no new data. The transparency obligation bites on **your coverage account** (a documented, near-PRISMA-style search/selection record, from `arsoc-transparency-and-reproducibility`) and on **any meta-analysis/bibliometric analysis you contribute** — its data and code should be reproducible and depositable (检索于 2026-06；以官网为准).
-- **Reference & format style.** Annual Reviews applies its **own house format and reference style** (distinct from ASA author-date) at production; the production editor copyedits to house style, so the delivered draft need not pre-conform, but reference data must be complete and accurate (检索于 2026-06；以官网为准).
-- **Figures / permissions.** Confirm figure specs and secure permission for any reproduced exhibit (检索于 2026-06；以官网为准).
-- **Length / abstract limits.** Exact word/abstract/keyword limits are **待核实** and are **not asserted from the source map** — they are article-specific delivery facts set by the current author resources and your editor correspondence; confirm there rather than assuming a number (检索于 2026-06；以官网为准).
+- **Publisher / venue.** ARSoc is published by **Annual Reviews** (nonprofit), founded **1975** (ISSN 0360-0572 print / 1545-2115 online), as an **annual volume**; it is a **review series**, distinct from ASR/AJS (sociology's primary-research flagships), *Sociological Theory* (theory development), and the sister Annual Reviews of Psychology/Economics. Articles are **invitation-led**: "experienced researchers are invited by journals' Editorial Committees to write Annual Reviews articles." There is **no cold-submission portal for unsolicited manuscripts** — your **Production Editor sends the upload URL** before the due date.
+- **How a topic gets onto the list / proposing one.** The **Editorial Committee sets the topic list and issues invitations**, and Annual Reviews accepts **emailed review proposals** for this journal (title, authors, CV links, ~150-word abstract, short rationale, no attachments); committees consider them at their annual meeting. See `arsoc-proposal-and-commissioning`.
+- **Review/acceptance bar.** Submitted manuscripts are assessed for **accuracy, rigor, and balance** by one or more Editorial Committee members and/or an external reviewer. Publication is contingent on that approval: an invited article can be sent back for revision, moved to the next volume, or rejected.
+- **Editors.** Co-editors **Douglas S. Massey & Mary C. Waters** (re-verified 2026-12-27 on the Annual Reviews team page — re-confirm on the Editorial Committee page, editors rotate).
+- **Open access / fees.** "**Annual Reviews does not charge any author fees.**" All its journals have published under the library-funded **Subscribe-to-Open (S2O) model** since **2023**. Open access is decided volume by volume: if the subscription threshold is not met, the final article stays behind the paywall. Authors keep copyright and sign an exclusive license.
+- **Disclosure (required).** The current policy collects a signed **disclosure of bias form from every author after acceptance**, and the resulting statement is printed in the article; it covers employment, consultancies, boards, holdings, patents, and funding from the past three years. The older author handbook (revised February 2020) also asks authors to disclose financial interests when they submit, so raise a known conflict early. Funding that is not a conflict goes in the Acknowledgments.
+- **Generative AI.** AI "should not replace expert authors in initial generation of the article outline/précis and first draft"; it may be used to check completeness and improve readability. **Any use must be noted in the Acknowledgments**, and in the caption when AI made a figure. Annual Reviews runs every submission through an AI-text detector, and AI tools cannot be authors.
+- **Preprints.** Authors may post a preprint or the accepted manuscript, with the journal acknowledgment Annual Reviews specifies; typeset proofs may not be posted.
+- **Transparency of the review itself.** A pure review reports no new data. The transparency obligation bites on **your coverage account** (a documented, near-PRISMA-style search/selection record, from `arsoc-transparency-and-reproducibility`) and on **any meta-analysis/bibliometric analysis you contribute** — Annual Reviews asks for a data-availability statement where appropriate and FAIR deposit of the data.
+- **Reference & format style.** ARSoc uses Annual Reviews' **unnumbered name-and-year (Harvard) style**, under the heading "Literature Cited": (Allen et al. 2009, Zhang 2010), with no comma before the year and an ampersand for two authors. It resembles ASA author-date but differs in detail. The checklist asks for references "formatted per journal specifications", so do conform before delivery. Footnotes are discouraged.
+- **Figures / permissions.** One separate, editable or high-resolution file per figure, plus one PDF holding all figures; do not embed them in the text. Obtain permission for any reproduced exhibit, and pay any fee, **before** submitting.
+- **Files.** Editable manuscript (Word or TeX), tables at the end or in their own editable file, and a PDF of the whole manuscript; double-spaced, 12-point.
+- **Length / abstract limits.** **Abstract: 150 words maximum. Keywords: as many as 6.** Article length has no public number: it is assigned in the **letter of invitation** and includes figures and tables. The maximum number of references comes from your **Production Editor**.
+- **Optional elements.** Summary Points (up to 8), Future Issues (up to 8), Terms and Definitions (up to 20), Reference Annotations (up to 10), Related Resources (up to 10), and Sidebars (50–200 words).
 
 ## Preflight checklist
 
 ### Article & files
 - [ ] This is a **commissioned/invited** article delivered in the invited-article workflow (not a cold submission)
-- [ ] Manuscript complete; references complete and accurate (house style applied at production)
-- [ ] Title page: title, complete author affiliations, keywords; abstract in review style
-- [ ] Figures meet current specs; reproduced exhibits have permission and attribution
+- [ ] Manuscript complete; references complete, accurate, and in Annual Reviews' name-and-year style
+- [ ] Title page: title, author names, affiliations and emails, ORCIDs if available, corresponding author; up to 6 keywords; abstract of at most 150 words in review style
+- [ ] Length within the figure in the invitation letter; reference count within the Production Editor's maximum
+- [ ] Figures as separate files plus one combined PDF; reproduced exhibits have permission and attribution
+- [ ] Unreviewed sources (preprints, working papers) avoided where possible and labelled as unpublished
 
 ### Transparency
 - [ ] Coverage account documented (search strategy, inclusion/exclusion, saturation) — near-PRISMA where applicable
 - [ ] Any meta-analysis/bibliometrics the review reports: data + code reproducible and depositable (DOI)
 
 ### Declarations
-- [ ] Conflict-of-interest / potential-bias disclosure prepared per Annual Reviews policy
-- [ ] Funding sources stated
-- [ ] AI not listed as an author
+- [ ] Potential conflicts of interest known for every author and raised with the editor; ready to sign the disclosure form after acceptance
+- [ ] Funding acknowledged
+- [ ] Any AI use noted in the Acknowledgments (and in figure captions); AI not listed as an author
 
 ### Volatile re-confirms
-- [ ] Exact length/abstract limits, current reference style, figure specs, disclosure format, S2O/OA status, current editors — re-checked on the Annual Reviews author pages (检索于 2026-06)
+- [ ] Assigned length and reference maximum, figure specs, disclosure form, S2O/OA status of the volume, current editors — re-checked on the Annual Reviews author pages and in editor correspondence
 
 ## Automated preflight (run this first)
 
@@ -79,10 +85,10 @@ it lists as *not checked* still needs the manual items below.
 
 ```text
 【Article type】commissioned/invited review (not cold submission)? Y/N
-【References】complete + accurate (house style at production)? Y/N
-【Abstract + front matter】review-style abstract, keywords, affiliations? Y/N
+【References】complete + accurate + name-and-year style? Y/N
+【Abstract + front matter】review-style abstract ≤150 words, ≤6 keywords, affiliations? Y/N
 【Transparency】coverage account documented; meta-analysis (if any) reproducible? Y/N
-【Disclosure】COI / bias disclosure + funding prepared? Y/N
+【Disclosure】COI / bias disclosure + funding ready; AI use acknowledged? Y/N
 【Figures】specs met; permissions secured? Y/N
 【Volatile re-confirms】length / style / OA / disclosure / editors checked on Annual Reviews pages? Y/N
 【Next step】deliver to Annual Reviews → arsoc-revision after the Committee letter

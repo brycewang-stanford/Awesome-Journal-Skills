@@ -73,7 +73,7 @@ licenses and current access terms before use, and verify any AgSy-specific polic
 - Maps for landscape/regional variation (`sf`, `terra`, `tmap`); colorblind-safe palettes, vector output
 
 ## 6. Writing & references
-- Reference managers: Zotero, Mendeley, BibTeX/BibLaTeX — format to the journal's reference style
+- Reference managers: Zotero, Mendeley, BibTeX/BibLaTeX — keep one consistent style (any is accepted at submission)
 - Typesetting: LaTeX (Elsevier `elsarticle`) or Word; prepare **Highlights**, a **graphical abstract**,
   a **CRediT** statement, a **declaration of competing interest**, funding disclosure, and any required
   AI-use disclosure
@@ -85,8 +85,8 @@ licenses and current access terms before use, and verify any AgSy-specific polic
 | Publisher | **Elsevier** (ISSN 0308-521X print / 1873-2267 online) |
 | Review model | **Single anonymized**; suitable submissions typically go to a minimum of two reviewers; editor decides |
 | Article types | Original scientific papers (~8,000 words), short communications (~4,000), perspectives (~2,000, rapid review), comments (~1,000), reviews |
-| Abstract | **≤ 250 words**; 1-7 keywords; **Highlights** required as 3-5 bullets of max 85 characters each; **graphical abstract** required |
-| OA / subscription | Open Access APC **USD 3,850 excluding taxes**; subscription route has no publication fee charged to authors |
+| Abstract | **≤ 250 words**, structured under headings; 1-7 keywords; **Highlights** required as 3-5 bullets of max 85 characters each; **graphical abstract** required |
+| OA / subscription | Open Access APC **USD 3,700 excluding taxes** (price list of 2 December 2026); subscription route has no publication fee charged to authors |
 | Data/code policy | Option C: deposit research data, cite and link it, or explain why sharing is not possible; code and models are research data |
 
 ## 8. Cautions

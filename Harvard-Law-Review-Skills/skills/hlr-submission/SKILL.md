@@ -6,7 +6,7 @@ description: Use when running the final pre-submission preflight for the Harvard
 # Submission Preflight (hlr-submission)
 
 The last check before uploading through **HLR's own electronic submission system**
-(harvardlawreview.org). HLR does **not** intake through Scholastica — Scholastica/ExpressO are the
+(harvardlawreview.org). HLR's submissions page does **not** name Scholastica as a channel — Scholastica/ExpressO are the
 *general-market* platforms you use to multi-submit and expedite at **peer** journals
 (see `hlr-placement-strategy`); HLR itself takes the manuscript on its own portal. Unlike a
 peer-reviewed science journal, HLR receives a **near-final, fully footnoted** article — there is no
@@ -24,33 +24,42 @@ incomplete footnote apparatus, skipped anonymization, and mistimed submission.
 - **Owner / publisher:** the **Harvard Law Review Association** — an independent, student-run
   organization (editorially independent of Harvard Law School).
 - **Portal:** HLR's **own electronic submission system** (Microsoft **Word** documents encouraged;
-  mailing the Articles Office is a fallback). Not Scholastica. (检索于 2026-06；以官网为准 for any
-  additional channel.)
+  mailing the Articles Office is the stated alternative). Not Scholastica. (检索于 2026-12-27；以官网为准)
 - **Review model:** **student-edited**, reviewed **anonymously**; each piece is read by **≥ 3
   editors** and many proceed through an Articles Committee vote, a **preemption check**, a
   **faculty peer-review** stage, and a full-body vote. ("Student-edited" — but a faculty peer-review
   stage does exist; do not tell authors there is zero peer review.)
 - **Length** (count **includes text, footnotes, and appendices**): Articles preferred **≤ 25,000
   words**; over **30,000** weighs against selection; unconditional acceptance over **37,500** is
-  rare. Essays (Print/Forum) **12,000–17,500**; Forum Responses **8,000**; Commentaries **6,000**;
-  Book Review proposals a few pages.
-- **Anonymization (required):** keep name, affiliation, bio, and acknowledgments on a **separate
+  rare. Essays (Print/Forum) **12,000–17,500**; Forum Responses **8,000**; Commentaries **6,000**
+  (both typically solicited, proposals welcome); Book Review proposals a few pages.
+- **Anonymization (requested to support anonymous review):** keep name, affiliation, bio, and acknowledgments on a **separate
   cover page**; put the **title on the first text page**; **anonymize self-citations**.
 - **Citations:** **The Bluebook, 22nd edition** (HLR co-compiles it) — footnoted, pincited,
   signal-correct.
+- **AI disclosure:** AI may be used **without** disclosure for background research (as a search engine,
+  facts independently verified) and for copy-editing text the author wrote. **Any AI-drafted text in the
+  submission must be disclosed at submission in a separate document** naming the tool and how it was used.
+  Authors alone answer for accuracy, whatever tools they used.
+- **Empirical pieces (Data Disclosure Policy):** for original empirical analyses or calculations, a
+  replication package (all data, code, calculations, read-me) must be available **on request** — not
+  uploaded at submission, but have it ready; editors verify it after acceptance and HLR publishes it. If
+  data are proprietary or confidential, file the **HLR Data Submission and Publication Waiver with the
+  initial submission**.
 - **Expedite:** request via the unique link in your confirmation email; HLR honors requests where
   it can but **does not omit review stages**; a **≥ 7-day** offer-decision window is committed.
 - **What HLR publishes:** **Articles, Essays, Book Reviews** by outside authors; **Notes** and case/
   legislation comments by **student editors** (student writing is unsigned); the annual **Supreme
   Court issue** (November) with the **Foreword**, and a **Developments in the Law** issue (April).
-- **Leadership / no fee (re-verified 2026-09-14):** HLR is led by an **annually-elected student President**
+- **Leadership / fee (re-verified 2026-12-27):** HLR is led by an **annually-elected student President**
   (the law-review analogue of an editor-in-chief) — **Volume 140 (2026–2027)** is led by **Alex Zhao ('27)**,
   elected February 2026, succeeding G. Terrell Seabrooks ('26) who led Volume 139 (2025–2026);
   the masthead **rotates ANNUALLY each volume**, so **re-check the current masthead** before naming anyone.
-  Article selection is by **student editors**, and HLR charges **no submission fee / no APC** — Scholastica/ExpressO
-  fees, if any, belong to the *peer-journal* market, not HLR's own portal.
-- **Season:** submit in the **Feb-Mar** main window or the smaller **Aug** window; earlier is
-  stronger. Current intake **volume/season status**: 待核实 on the live page.
+  Article selection is by **student editors**. HLR's submissions page **mentions no submission fee or APC** (it does
+  not expressly say there is none); Scholastica/ExpressO fees belong to the *peer-journal* market.
+- **Season:** HLR says there is **"no best time"** to submit and that it never rejects for lack of space
+  (it holds pieces over to the next volume); the **Feb-Mar** / **Aug** windows matter for your *peer-journal*
+  wave. Intake status: accepting for **Volume 140** as of the 2026-11-26 archived page — re-check live.
 
 ## Preflight checklist
 
@@ -72,15 +81,17 @@ incomplete footnote apparatus, skipped anonymization, and mistimed submission.
 - [ ] Word manuscript (with footnotes) prepared; abstract written
 - [ ] **Anonymized cover page** separate from the manuscript body
 - [ ] CV / author info ready as the portal requires
+- [ ] AI-drafted text disclosed in a **separate document** (tool + how used), or none used
+- [ ] Empirical piece: replication package ready to send on request, or HLR's waiver attached
 - [ ] Submission set tiered and timed (see `hlr-placement-strategy`)
 - [ ] Expedite mechanics understood (only with an offer in hand)
 
 ### Timing & compliance
-- [ ] Submitting early in a season, not mid-window into a crowded topic
+- [ ] Peer-journal wave timed early in a season (HLR itself states no best time)
 - [ ] If you prefer HLR, submit it **≥ 2 weeks before** sending to other journals
 - [ ] Original, unpublished work; no overlapping commitment
-- [ ] Current intake volume/season status confirmed on the live page (待核实) — note HLR charges
-      **no submission fee / no APC**; re-check the current masthead (student President rotates annually)
+- [ ] Current intake volume status confirmed on the live page; no fee is mentioned there (confirm in the
+      portal); re-check the current masthead (student President rotates annually)
 
 ## Automated preflight (run this first)
 
@@ -113,6 +124,7 @@ it lists as *not checked* still needs the manual items below.
 - Skipping anonymization (cover page / self-citations) on an anonymously-reviewed submission
 - Uploading a draft you "plan to finish in editing" — HLR expects near-final
 - An incomplete or inconsistent footnote apparatus (it will not survive the source-pull)
+- Submitting AI-drafted text without the separate disclosure document
 - Single-submitting and forgoing expedite leverage (see `hlr-placement-strategy`)
 
 ## Output format
@@ -123,7 +135,8 @@ it lists as *not checked* still needs the manual items below.
 【Anonymized】cover page + self-citations neutralized? [Y/N]
 【Footnotes】pincited, Bluebook 22nd, pull-ready? [Y/N]
 【Originality】preemption re-checked near submission? [Y/N]
-【Timing】early in Feb-Mar / Aug season; ≥2 wks before other journals if HLR-first? [Y/N]
+【Disclosures】AI-drafting document / data waiver, if applicable? [Y/N or N/A]
+【Timing】≥2 wks before other journals if HLR-first; peer wave timed to Feb-Mar / Aug? [Y/N]
 【Next】await offers → hlr-placement-strategy (expedite) → hlr-student-editor-review (on acceptance)
 ```
 

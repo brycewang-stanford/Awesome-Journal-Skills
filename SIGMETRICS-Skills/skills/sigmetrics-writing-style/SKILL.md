@@ -26,8 +26,8 @@ reads like a systems demo (numbers, no model) or a theory paper with no systems 
 - **Validate the model against measurement.** The SIGMETRICS signature move is showing that the
   analytic prediction and the measured/simulated data agree; a theorem with no validation, or a
   measurement with no model, is half a paper.
-- **Respect the 20-page acmsmall budget as a design constraint.** References are unlimited, but body
-  text, figures, and in-body appendices are not. A paper that only fits by shrinking the assumptions
+- **Respect the 20-page acmsmall budget as a design constraint.** References are unlimited and
+  a correctness-only appendix is extra, but body text, figures, and tables are capped. A paper that only fits by shrinking the assumptions
   or the validation is over-scoped.
 - **Maintain double-anonymity** in self-citations, system names, trace provenance, and
   acknowledgements (except in the Operational Systems Track).
@@ -57,7 +57,7 @@ reads like a systems demo (numbers, no model) or a theory paper with no systems 
 
 ```text
 [Assumptions] list each (arrival, service, independence, stationarity); justify against the target
-[Analysis]    prove the bound; put full derivations in an appendix within the reviewed pages
+[Analysis]    prove the bound; put full derivations in the appendix (outside the 20 pages; may go unread)
 [Validation]  overlay analysis on simulation/measurement; report CIs and number of runs
 [Robustness]  quantify what happens when an assumption is stressed (estimation error, heavy tails)
 -> a theorem, its assumptions, and its validation are one unit -- present them together

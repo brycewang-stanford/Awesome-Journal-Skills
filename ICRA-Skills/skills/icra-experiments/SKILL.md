@@ -104,7 +104,7 @@ Full ablation grids are a simulation luxury. The hardware-honest pattern:
   intervals for success rates over normal approximations.
 - Paired designs (same object set for method and baseline) plus a paired test
   beat unpaired comparisons at the same n.
-- Do not run twelve significance tests on six pages; pick the one comparison
+- Do not run twelve significance tests in eight pages; pick the one comparison
   the claim rests on and treat the rest descriptively.
 - Learning components: report seeds and per-seed outcomes for training, then
   hold the *deployed* policy fixed across hardware trials so trial variance is

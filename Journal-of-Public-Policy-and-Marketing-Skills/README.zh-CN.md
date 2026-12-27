@@ -6,7 +6,7 @@
 
 面向 **Journal of Public Policy & Marketing（JPP&M）** 投稿的 12 个 agent skills。JPP&M 是 AMA 旗下、由 SAGE 出版的期刊，定位于营销、公共政策与消费者/社会福祉的交叉点。本包围绕其独有的"政策相关性硬门槛"设计：每篇论文都必须切入一个正在进行的政策议题（消费者保护、警示与标签、隐私与数据政策、公共健康营销、可持续性、金融福祉、弱势消费者、市场公平），并给出监管机构（FTC、FDA、CFPB）、NGO 或受监管营销者可以真正落地的政策含义。
 
-**官方依据核验日期：2026-07-16**（投稿前需复核易变细节）：见 [`resources/official-source-map.md`](resources/official-source-map.md)。
+**官方依据核验日期：2026-12-27**（投稿前需复核易变细节）：见 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## 为什么需要单独的技能栈？
 
@@ -53,7 +53,7 @@ jppm-workflow → jppm-topic-selection → jppm-theory-development → jppm-lite
 ## 资源
 
 - [`resources/README.md`](resources/README.md) — 资源索引
-- [`resources/official-source-map.md`](resources/official-source-map.md) — 官方 URL 与易变信息（核验于 2026-07-16）
+- [`resources/official-source-map.md`](resources/official-source-map.md) — 官方 URL 与易变信息（核验于 2026-12-27）
 - [`resources/external_tools.md`](resources/external_tools.md) — 监管记录、评估数据与软件工具
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) — 营销与政策经典文献及引用护栏
 - [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) — 带批注的 JPP&M 风格引言示例

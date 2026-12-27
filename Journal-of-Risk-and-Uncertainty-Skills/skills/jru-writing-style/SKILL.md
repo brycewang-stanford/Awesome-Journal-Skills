@@ -22,11 +22,12 @@ JRU prose is **precise about the decision model and honest about measurement**. 
 2. The method in a phrase (incentive-compatible elicitation; hedonic-wage estimation; an axiomatization).
 3. The headline result as a *number with a direction* (a magnitude, not "significant").
 4. The decision-theoretic interpretation — what it implies for EU vs. its alternatives.
-Keep within the journal's abstract limit (待核实 — verify exact word cap on the official guidelines).
+Keep it between 150 and 250 words, the range the official guidelines set.
 
 ### Introduction
 
 - Open on the **decision-theoretic puzzle**, not a news hook. The motivating tension should be a gap in how we represent or measure a risk primitive.
+- Write the opening for a wider reader than the rest of the paper: JRU's aims page expects introductions that set out the research and its implications in a way accessible to knowledgeable researchers in other disciplines.
 - State the contribution as a property of a primitive in the first page (mirror `jru-literature-positioning`).
 - Preview the identification in one or two sentences — JRU readers want to know *what pins the parameter* before the results.
 - Tell the reader what the paper does **not** claim; over-claiming is the fastest route to a skeptical referee.
@@ -61,7 +62,7 @@ JRU's referees are quick to flag prose that runs ahead of the identification. A 
 - [ ] Notation for u, w(p), priors, and reference point is defined once and used consistently
 - [ ] Effects are reported as magnitudes in interpretable units, with precision
 - [ ] The paper explicitly states what it does not claim
-- [ ] Abstract/length conform to the journal limits (verify exact caps; mark 待核实 if unconfirmed)
+- [ ] Abstract is 150-250 words; the whole paper is at most 40 pages including references and tables
 
 ## Anti-patterns
 
@@ -95,6 +96,6 @@ A paper that uses these terms cleanly reads as written by an insider; one that b
 【Abstract has】primitive + method + signed magnitude + EU-vs-alt interpretation [Y/N]
 【Intro】decision-theoretic puzzle + contribution on page 1 [Y/N]
 【Notation】consistent u / w(p) / priors / reference point [Y/N]
-【Limits】abstract/length within journal caps (待核实) [Y/N]
+【Limits】abstract 150-250 words; total ≤40 pages [Y/N]
 【Next skill】jru-replication-package
 ```

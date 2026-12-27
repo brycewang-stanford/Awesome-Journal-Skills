@@ -35,12 +35,15 @@ for published Comment — design exhibits that strengthen the argument and withs
    color carries meaning; legible transcripts with transcription conventions stated.
 6. **Reproducible (quant exhibits).** Numbers in tables/plots match the underlying analysis exactly.
 
-## CA figure caps & formats (checked 2026-06; verify live Instructions for Authors)
+## CA figure caps & formats (checked 2026-12-27; verify live Instructions for Authors)
 
 - **Major Article:** up to **12 figures and tables**.
-- **Report:** up to **4 figures and tables**.
+- **Report** and **literary ethnographic manuscript:** up to **4 figures and tables**.
+- **Visual essay:** **1–5 images** as the visual component.
+- **No AI-generated images** are accepted.
+- Each submitted video needs a still published as a figure; graphics for online enhancement need at least 300 dpi.
 - **File format:** submit text and tables in a single word-processing file (`.doc`/`.rtf`, not PDF);
-  submit figures (graphs and images) as **separate TIFF (`.tif`) or EPS (`.eps`) files**.
+  submit figures (graphs and images) as **separate TIFF (`.tif`) or EPS (`.eps`) files**; GIF and JPEG are refused.
 
 ## Discipline-specific exhibits
 - **Archaeology:** site maps, stratigraphic sections, artifact plates, distribution maps, chronologies.

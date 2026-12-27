@@ -8,8 +8,8 @@ description: Use when running the final pre-submission preflight for Earth and P
 The last pass before uploading to **Editorial Manager**, EPSL's Elsevier submission and peer-review
 system. The avoidable failures at this stage are mechanical: a main text over the letters cap, a
 missing data-availability statement, undeposited data, or incomplete declarations — each can bounce
-the manuscript before any science is read. Exact requirements (word cap, highlights, file formats)
-are volatile; re-check them on the official Guide for Authors the week you submit.
+the manuscript before any science is read. The limits below were read 2026-12-27 through search
+renderings of the Guide for Authors; re-check them on the live guide the week you submit.
 
 Templates in this skill: [`templates/checklist.md`](templates/checklist.md) and
 [`templates/manuscript_template.md`](templates/manuscript_template.md).
@@ -24,23 +24,33 @@ Templates in this skill: [`templates/checklist.md`](templates/checklist.md) and
 
 - **Publisher / system:** Elsevier; submission through **Editorial Manager** (the journal's entry link
   is on the ScienceDirect journal page).
-- **Format:** a Letter — main text (introduction through conclusions) capped near **6,500 words**
-  (re-check); concise titles; companion papers discouraged.
+- **Format:** a Letter — main text (introduction through conclusions) capped at **6,500 words**
+  (abstract, figures, tables, captions, acknowledgments, references, appendices and supplement excluded;
+  headings, in-text citations and equations included). **Figures + tables ≤ 10** together; **references
+  ≤ 70**. Concise titles; companion papers discouraged.
+- **Front matter:** abstract **≤ 250 words**; **1–7 keywords** in English; **Highlights required**, as a
+  separate editable file with 3–5 bullets of at most 85 characters each, spaces included.
 - **Article types:** Letters; invited **Frontiers Papers** (do not self-select without invitation);
-  Comments/Replies; Errata/Corrigenda; Special-Issue papers.
-- **Data:** Elsevier research-data policy — a **data-availability statement**, discipline-repository
-  deposition (EarthChem, PANGAEA, IRIS/EarthScope, MagIC, NASA PDS, Zenodo), linked at submission.
+  Comments/Replies (≤ 2,000 words, 1 figure, 10 references); Errata/Corrigenda; Special-Issue papers.
+- **Review:** **single anonymized** — author names stay on the manuscript; typically at least two reviewers.
+- **Data:** Elsevier research-data policy **Option C** — deposit the data in a relevant repository
+  (EarthChem, PANGAEA, IRIS/EarthScope, MagIC, NASA PDS, Zenodo) and cite and link it, **or** state why it
+  cannot be shared.
 - **Declarations:** competing interests, authorship/CRediT contributions, funding, and generative-AI
-  use per Elsevier policy; ORCID for the corresponding author.
-- **References:** Elsevier author–date house style (re-check the current instructions); DOIs included.
+  use per Elsevier policy; ORCID for the corresponding author. The AI declaration is a section at the end
+  of the manuscript, **before the references**, needed only if AI tools were used beyond basic grammar,
+  spelling and punctuation checks. The competing-interest form is a separate upload.
+- **References:** no strict format at submission as long as it is consistent; Elsevier applies the
+  journal's author–date style at proof. DOIs strongly encouraged. Preprints may be posted anywhere.
 - **Supplement:** uploaded with the manuscript and reviewed with it.
 
 ## Preflight checklist
 
 ### Format & length
-- [ ] Main text within the letters cap (count introduction → conclusions; re-check the figure)
+- [ ] Main text within the letters cap (≤ 6,500 words, introduction → conclusions); figures + tables ≤ 10; references ≤ 70
 - [ ] Title concise and process-forward; abstract self-contained with the headline number
-- [ ] Highlights prepared if the current guide requires them (re-check)
+- [ ] Abstract ≤ 250 words; 1–7 keywords
+- [ ] Highlights file prepared (required): 3–5 bullets, ≤ 85 characters each including spaces
 
 ### Files
 - [ ] Manuscript source file per the guide; figures at required resolution/format, vector line art
@@ -48,7 +58,7 @@ Templates in this skill: [`templates/checklist.md`](templates/checklist.md) and
 - [ ] Full data tables deposited; DOIs/accessions resolve
 
 ### Statements & metadata
-- [ ] Data-availability statement with repository DOIs
+- [ ] Data deposited, cited and linked (repository DOIs), or a statement why it cannot be shared
 - [ ] Competing-interest, authorship-contribution, funding, and AI-use declarations written
 - [ ] Corresponding-author ORCID linked; all coauthors approved this version
 - [ ] Suggested (and any opposed) reviewers entered; cover letter final (see `epsl-cover-letter`)
@@ -57,7 +67,7 @@ Templates in this skill: [`templates/checklist.md`](templates/checklist.md) and
 
 | Gate | Pass condition | Fixed in |
 |------|----------------|----------|
-| Letters length | main text within cap | `epsl-writing-style` |
+| Letters length | main text ≤ 6,500 words; ≤ 10 exhibits; ≤ 70 references | `epsl-writing-style` |
 | Data statement | present, identifiers resolve | `epsl-reporting-and-reproducibility` |
 | Declarations | COI / CRediT / funding / AI complete | this skill |
 | Figure files | format, resolution, colormaps compliant | `epsl-figures-and-tables` |
@@ -107,7 +117,8 @@ it lists as *not checked* still needs the manual items below.
 ## Output format
 
 ```
-【Length】main-text words vs cap (re-check) [count / cap]
+【Length】main-text words vs 6,500; exhibits vs 10; references vs 70 [counts]
+【Front matter】abstract ≤ 250 words, 1–7 keywords, Highlights file? [Y/N]
 【Files】manuscript + figures + supplement compliant? [Y/N]
 【Data statement】DOIs resolve? [Y/N]
 【Declarations】COI / CRediT / funding / AI / ORCID? [Y/N]

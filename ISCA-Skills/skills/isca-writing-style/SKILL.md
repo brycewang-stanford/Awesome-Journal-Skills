@@ -9,8 +9,9 @@ An ISCA paper is an argument that a piece of machine organization should exist. 
 prose conventions below are how the architecture community expects that argument to
 be laid out — learned from the venue's canon and enforced, softly but consistently,
 by its reviewers. Format facts (11 pages of single-spaced two-column text excluding
-references, IEEE-flavored template for the 2026 edition) are the verified 2026
-snapshot; recheck the current guidelines page before formatting.
+references, ACM `acmart` `sigconf` template) are the verified ISCA 2027
+snapshot (the 2026 edition used an IEEE template); recheck the current guidelines page
+before formatting.
 
 ## One insight, stated as a mechanism-behavior link
 
@@ -67,7 +68,7 @@ Absolute claims from relative instruments are the venue's best-known writing sin
 
 ## Budgeting the 11 pages
 
-References are unlimited (verified for 2026), so never starve the bibliography to
+References are unlimited (verified for 2027), so never starve the bibliography to
 save space. A budget that has served the venue's structure well:
 
 ```text
@@ -101,10 +102,10 @@ print size and a caption that states the takeaway, not just the contents.
 - Acronym hygiene: define at first use, and assume a reviewer from an adjacent
   subarea (a memory person reading your core paper) throughout.
 
-## Revision-friendliness is a 2026-cycle feature
+## Revision-friendliness is a feature of recent cycles
 
-Because ISCA's review process includes a revision phase (February 16 - March 6 in
-the 2026 cycle), write so the paper can absorb change: keep one results subsection
+Because ISCA's review process includes a revision phase (February 16 - March 8, 2027
+in the 2027 cycle), write so the paper can absorb change: keep one results subsection
 per claim (swappable), avoid cross-references to "the previous paragraph", and
 keep 0.5 page of slack. A paper packed to the last line at submission has nowhere
 to put the experiment a reviewer asks for.
@@ -118,9 +119,8 @@ to put the experiment a reviewer asks for.
 [ ] Every headline number names baseline + workload + instrument
 [ ] Figures legible printed at 100%; captions state takeaways
 [ ] 0.5 page of revision slack preserved
-[ ] References complete and NOT anonymized (2026 rule: never blind references)
+[ ] References complete, every author listed (no "et al."), and NOT anonymized
 ```
 
-Format numbers verified 2026-07-08 against the ISCA 2026 guidelines
-(`../../resources/official-source-map.md`); the 2027 template and limits are 待核实
-until the new site posts them.
+Format numbers verified 2026-12-27 against the ISCA 2027 guidelines
+(`../../resources/official-source-map.md`); recheck them for the next edition.

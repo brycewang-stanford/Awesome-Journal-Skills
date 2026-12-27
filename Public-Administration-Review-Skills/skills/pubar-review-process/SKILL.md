@@ -80,7 +80,7 @@ the scholarly and the practitioner lens to be in the room.
 - PAR practices methodological breadth — a rigorous qualitative or mixed-methods study is not
   second-class to a regression. Match the inference standard to the design.
 - Exact decision-category language, desk-screen criteria, and the editorial team can change — confirm
-  against the journal's current guidelines before relying on them (检索于 2026-06；以官网为准).
+  against the journal's current guidelines before relying on them (检索于 2026-12-27；以官网为准).
 
 ## Supplementary resources
 

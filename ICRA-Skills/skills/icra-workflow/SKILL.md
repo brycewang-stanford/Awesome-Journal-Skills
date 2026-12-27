@@ -11,22 +11,23 @@ There is no abstract-registration step, no rebuttal window to buy time, and the
 video attachment has its own separate deadlines that surprise first-time authors.
 This skill turns that clock into a working plan with named owners and fallbacks.
 
-## The verified 2026-cycle clock (anchor, not prophecy)
+## The ICRA 2027 clock (anchor, not prophecy)
 
-| Milestone | ICRA 2026 (Vienna) actual | Owner in your plan |
+| Milestone | ICRA 2027 (Seoul) | Owner in your plan |
 |---|---|---|
-| Submission site opens (PaperPlaza) | July 15, 2025 | corresponding author |
-| Video window 1 | Aug 5 – Sep 9, 2025 | experiments lead |
-| Paper deadline | Sep 15, 2025, 23:59 Pacific | everyone |
-| Video window 2 (post-deadline) | Sep 17 – 22, 2025 | experiments lead |
-| Review period (no author contact) | Oct 2025 – Jan 2026 | — |
-| Accept/reject notification | Jan 31, 2026 | corresponding author |
-| Camera-ready deadline | Mar 6, 2026 | writing lead |
-| Conference | Jun 1 – 5, 2026 | presenting author |
+| Video window 1 | Aug 5 – Sep 9, 2026 | experiments lead |
+| Paper deadline | Sep 16, 2026, 23:59 PST (extended by one day) | everyone |
+| Video window 2 (post-deadline) | Sep 18 – 22, 2026 | experiments lead |
+| Review period (no author contact) | reviews due Nov 6; AE reports Dec 1, 2026 | — |
+| Accept/reject notification | Jan 31, 2027 | corresponding author |
+| Author registration deadline | Mar 5, 2027 | presenting author |
+| Final paper | opens Feb 6; due Mar 6, 2027 per the RAS reviewer page | writing lead |
+| Conference | May 24 – 28, 2027 | presenting author |
 
-ICRA 2027 is announced for **May 24-28, 2027, COEX, Seoul**; its paper deadline was
-not yet posted at check time (2026-07-08) — plan against mid-September 2026 as the
-working hypothesis and verify at `2027.ieee-icra.org` before circulating dates.
+**ICRA 2027 submission is closed** (checked 2026-12-27). No official ICRA 2028 page or
+deadline was found; the last cycles used mid-September, but treat that as a pattern,
+not a date. The ICRA 2026 final-paper deadline was extended to March 31, 2026, so
+re-check the final date after notification.
 
 ## Backward planning from the September deadline
 
@@ -57,8 +58,8 @@ pings, no updated PDFs, no supplementary additions. Productive uses:
    never the identical manuscript, which would be dual submission).
 3. Draft the workshop or late-breaking submission for the same conference; those
    calls typically open in winter with their own deadlines.
-4. Budget conference logistics early: Vienna 2026 drew 8,000+ attendees and Seoul
-   2027 anticipates around 10,000, so housing and visas (Schengen, then Korea)
+4. Budget conference logistics early: Vienna 2026 expected around 8,000 attendees and Seoul
+   2027 is on-site only, so housing and visas (Schengen, then Korea)
    need lead time measured in months, not weeks.
 
 ## Fallback lattice
@@ -67,6 +68,7 @@ pings, no updated PDFs, no supplementary additions. Productive uses:
 Sep ICRA deadline missed or reject in Jan?
  ├─ RA-L: rolling submission, ~3-month first decision,
  │        accepted letters transferable to a later RAS conference stage
+ │        (ICRA 2027 window: Mar 1 – Dec 31, 2026)
  ├─ IROS: deadline typically ~March 1 for an autumn conference
  ├─ CoRL: learning-centric work, deadline typically ~June
  └─ ICRA workshops / late-breaking: same trip, lighter review,
@@ -99,17 +101,17 @@ Teams running both roads (see `icra-topic-selection`) need sequencing rules:
 - **Notification-day scramble.** No pre-chosen fallback means the January reject
   ages for a month while the team debates; the March IROS deadline then arrives
   with no revision done.
-- **Camera-ready compression panic.** The 2026 final limit was 8 pages *including*
-  references, while submissions ran 6+2; merging reviewer-requested additions into
-  a tighter effective budget takes the two weeks the calendar reserves for it.
+- **Camera-ready compression panic.** The limit is 8 pages *including* references at
+  submission and in the final version, so a full paper has no spare room; merging
+  reviewer-requested additions takes the two weeks the calendar reserves for it.
 
 ## Date-verification ritual
 
-Every date in this file is a 2026-cycle anchor. Before propagating any of them
+Every date in this file is an ICRA 2027 anchor. Before propagating any of them
 into a team plan:
 
 1. Open the current year-site (`<year>.ieee-icra.org`) contribute/CFP pages.
-2. Confirm the deadline's **time zone** — 2026 used Pacific, not AoE.
+2. Confirm the deadline's **time zone** — 2026 and 2027 used Pacific, not AoE.
 3. Confirm both video windows; they move independently of the paper deadline.
 4. Record what you verified and when in the project log, so the next teammate
    does not re-trust a stale screenshot.
@@ -122,7 +124,7 @@ into a team plan:
 [Hardware status] platform up? spares? trial count vs plan
 [Evidence status] baselines real/sim, main table % complete
 [Video status] raw footage hours banked, edit owner, window dates
-[Writing status] section owners, page budget vs 6+2
+[Writing status] section owners, page budget vs 8 total
 [Fallback] <RA-L / IROS / CoRL> pre-selected: yes/no
 [Next checkpoint] <date, ≤2 weeks out>
 ```

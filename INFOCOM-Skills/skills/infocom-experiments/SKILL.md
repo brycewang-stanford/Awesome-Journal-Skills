@@ -57,7 +57,7 @@ measurement.
 
 - List assumptions explicitly and justify each against real network conditions.
 - Give proof sketches in the body and full proofs in a tight in-budget appendix (it counts toward
-  the nine pages) or state where the full proof lives.
+  the nine pages). INFOCOM forbids pointing to an extended/technical report for the rest.
 - Validate the theory in simulation: show the bound is tight/loose where the analysis predicts.
 
 ## Vignette: evaluating a caching/offloading policy

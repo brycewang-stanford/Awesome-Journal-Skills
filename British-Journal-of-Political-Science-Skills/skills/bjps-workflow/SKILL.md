@@ -22,8 +22,8 @@ beyond a single subfield or national case.
 
 | Situation | Format | Route to |
 |-----------|--------|----------|
-| Full original study, broad interest | **Research Article** (~10,000 words; 待核实 exact cap) | normal pipeline below |
-| One crisp, focused contribution | **Letter** (short article, ~4,000 words; 待核实) | normal pipeline, tighter scope |
+| Full original study, broad interest | **Research Article** (generally 4,000–10,000 words) | normal pipeline below |
+| One crisp, focused contribution | **Letter** (short article, up to 4,000 words) | normal pipeline, tighter scope |
 | Critique / correction of a published BJPS piece | **Comment** | `bjps-literature-positioning` + `bjps-research-design` |
 
 > A Letter is not a half-finished Article — it is a complete, decisive contribution at short length.

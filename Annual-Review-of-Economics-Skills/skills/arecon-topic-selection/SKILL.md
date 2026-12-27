@@ -23,13 +23,13 @@ A literature belongs in ARE when it passes all four. If it fails one, route acco
 1. **Maturity.** There is a *body* of research — multiple research lines, accumulated evidence, recognizable debates — not a handful of recent working papers. A field still being born produces a *premature* review that dates within a volume cycle. (Fails → too young; wait.)
 2. **Broad importance.** The questions matter to economists generally, not only to a dozen specialists. ARE explicitly serves **adjacent economists**; a review that only its own subfield could love is a field-journal review, not an ARE article. (Fails → too niche.)
 3. **Need for an accessible synthesis.** A newcomer cannot currently get oriented without a guide, *and* existing entry points (a recent JEL survey, a Handbook chapter) have not already done the job. The value is the **accessible map**, not the **list**. (Fails → already synthesized; nothing to add.)
-4. **Tractable for ~25–40 pages.** ARE reviews are substantial but not Handbook-length (检索于 2026-06；以官网为准). One author/team must read and weigh the relevant literature within that envelope. (Fails → carve a coherent axis, or it is a Handbook chapter.)
+4. **Tractable for ~20–35 pages.** ARE reviews are substantial but not Handbook-length: recent Volume 18 (2026) articles ran 22–33 typeset pages, and the invitation letter sets the actual length (检索于 2026-12-27；以官网为准). One author/team must read and weigh the relevant literature within that envelope. (Fails → carve a coherent axis, or it is a Handbook chapter.)
 
 ## Decision table
 
 | Situation | Verdict | Action |
 |-----------|---------|--------|
-| Mature, broadly important, needs accessible synthesis, fits ~25–40 pp | ARE-shaped | → `arecon-proposal-framing` |
+| Mature, broadly important, needs accessible synthesis, fits ~20–35 pp | ARE-shaped | → `arecon-proposal-framing` |
 | Important but immature | Not yet | revisit in a volume or two |
 | Mature but narrow / specialist-only | Wrong venue | field-journal review section |
 | Mature, important, but enormous and exhaustive | Wrong venue | Handbook chapter or JEL (deeper, longer) |
@@ -45,7 +45,7 @@ An ARE review is organized by a **question about the field**, not by a topic lab
 
 ## Checklist
 
-- [ ] The field passes all four fit tests (maturity, broad importance, need, ~25–40 pp tractability)
+- [ ] The field passes all four fit tests (maturity, broad importance, need, ~20–35 pp tractability)
 - [ ] The animating *question about the field* is written in one sentence
 - [ ] The "why now" is concrete (new evidence / method shift / policy salience), not "no one has reviewed this"
 - [ ] The intended reader is the **adjacent / non-specialist economist**, and the payoff is stated
@@ -66,7 +66,7 @@ An ARE review is organized by a **question about the field**, not by a topic lab
 
 ```text
 【Field】<the literature>
-【Four tests】maturity / broad-importance / need-for-synthesis / ~25–40pp-tractable — pass or fail each
+【Four tests】maturity / broad-importance / need-for-synthesis / ~20–35pp-tractable — pass or fail each
 【Animating question】"What do we know about ___, and how sure are we?"
 【Why now】<new evidence / method shift / policy salience>
 【Reader payoff】<what an adjacent economist can do after reading>

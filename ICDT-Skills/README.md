@@ -6,17 +6,15 @@ access in LIPIcs** (Schloss Dagstuhl). The pack covers the full arc of an ICDT c
 whether a project is ICDT-shaped or belongs at **PODS**, the co-located EDBT systems track, a
 pure-TCS venue, or a journal; writing a theorem-proof paper with matching bounds; packaging the
 **anonymous** submission in the **`lipics-v2021`** 15-page format with a complete-proofs appendix;
-navigating the **two-submission-cycle** calendar and its **first-cycle revision**; and delivering the
+navigating the **two-submission-cycle** calendar and its **second-cycle rebuttal**; and delivering the
 LIPIcs camera-ready plus an archived full version.
 
-Official basis checked on **2026-07-09**: the ICDT 2026 and ICDT 2027 calls at databasetheory.org,
-the EDBT/ICDT 2026 (Tampere) and 2027 (Lille) event sites, the DROPS/LIPIcs series and the ICDT 2026
-proceedings volume, the `lipics-v2021` author instructions, the Microsoft CMT submission portal, and
-the ICDT awards pages. Direct fetches of `databasetheory.org`, `drops.dagstuhl.de`, and the event
-sites failed/returned 403 in the verification environment, so official pages were read via
-search-engine renderings of the exact URLs and cross-checked against dblp, the DROPS volume pages,
-the CMT/EasyChair CfP listings, and mailing-list archives; the full trail, including everything still
-marked 待核实, is in [`resources/official-source-map.md`](resources/official-source-map.md).
+Official basis re-verified on **2026-12-27**: the ICDT 2027 call and dates on the EDBT/ICDT 2027
+(Lille) event site, the EDBT/ICDT 2026 (Tampere) site, the ICDT 2026 proceedings volume on DROPS, and
+the LIPIcs author instructions, all read directly. `databasetheory.org` did not serve its pages on
+that date, so its ICDT 2026 and 2027 calls were read from Wayback Machine snapshots of 2026-08-17.
+Both ICDT 2027 cycles are closed and no ICDT 2028 call was found; the full trail, including the
+sources last read on 2026-07-09 and everything still marked 待核实, is in [`resources/official-source-map.md`](resources/official-source-map.md).
 
 > Name-collision warning: the SID *International Conference on Display Technology* (`sidicdt.org`)
 > and IARIA's *International Conference on Digital Telecommunications* also abbreviate to "ICDT" and
@@ -35,10 +33,14 @@ and most of the mistakes made by authors arriving from PODS, from a systems venu
   sharing a week and a venue with the EDBT systems track — same building, different reviewer culture:
   ICDT wants a proof, EDBT wants a system.
 - **Two submission cycles per year.** ICDT posts **two annual deadlines** (ICDT 2027: papers 10 Mar
-  2026 and 10 Sep 2026, AoE). The **first cycle carries a revision option**; a paper **rejected** in
-  Cycle 1 **cannot be resubmitted to Cycle 2 unless the reviewers invite it**.
+  2026 and 10 Sep 2026, AoE). **Neither cycle has a revision round**; Cycle 2 of ICDT 2027 had a
+  rebuttal window (3-7 Nov 2026). A paper **rejected** in Cycle 1 **cannot be submitted to Cycle 2
+  unless the reviewers request it**.
 - **Anonymous review since 2024.** Regular-track submissions carry no author names, affiliations, or
   acknowledgments. (The short **Database Theory in Action** track is *not* anonymous.)
+- **Two declarations with teeth.** Conflicts with PC members are declared by the abstract deadline;
+  undeclared or spurious ones mean desk rejection. AI use in proofs, conjectures, code, data or
+  figures must be described in the submission (ACM Policy on Authorship).
 - **Complete proofs expected.** ICDT is a proof venue: the 15-page body (excluding references) states
   the results and ideas, a **clearly marked appendix** (read at the PC's discretion) holds the full
   proofs, **online appendices are not allowed**, and an arXiv **full version** carries all proofs after
@@ -52,15 +54,15 @@ and most of the mistakes made by authors arriving from PODS, from a systems venu
 | Skill | What it does |
 | --- | --- |
 | [`icdt-topic-selection`](skills/icdt-topic-selection/SKILL.md) | Route between ICDT and its siblings (PODS, the co-located EDBT, LICS/ICALP/STACS, and journals like TODS/LMCS/TheoretiCS) by contribution shape, calendar, and the open-access-LIPIcs vs PACMMOD choice. |
-| [`icdt-workflow`](skills/icdt-workflow/SKILL.md) | Run the two-cycle year backward from a chosen deadline through abstract registration, the Cycle-1 revision, LIPIcs camera-ready, and the EDBT/ICDT talk. |
+| [`icdt-workflow`](skills/icdt-workflow/SKILL.md) | Run the two-cycle year backward from a chosen deadline through abstract registration, the Cycle-2 rebuttal, LIPIcs camera-ready, and the EDBT/ICDT talk. |
 | [`icdt-writing-style`](skills/icdt-writing-style/SKILL.md) | Build the theorem-proof skeleton: fix the data and computation model, state the result early, sketch-in-body-proofs-in-appendix within 15 pages. |
 | [`icdt-related-work`](skills/icdt-related-work/SKILL.md) | Cover the database-theory lanes, write delta-first positioning against the nearest prior bound, and keep self-citations anonymous. |
 | [`icdt-experiments`](skills/icdt-experiments/SKILL.md) | Match evidence to claim: matching bounds and constructions as the primary evidence, with a proportional experiment only for the rare algorithmic paper. |
 | [`icdt-reproducibility`](skills/icdt-reproducibility/SKILL.md) | The theory-venue analogue of reproducibility: complete self-contained proofs, pinned models, matching bounds, and paper/full-version consistency. |
 | [`icdt-supplementary`](skills/icdt-supplementary/SKILL.md) | Split content between the 15-page body and the marked appendix, given that online appendices are forbidden and the reviewed object is one PDF. |
-| [`icdt-submission`](skills/icdt-submission/SKILL.md) | Final CMT audit: pick the cycle, the two-step abstract+paper deadline, `lipics-v2021` and the page budget, the anonymity sweep, complete-proofs check, desk-risk triage. |
-| [`icdt-review-process`](skills/icdt-review-process/SKILL.md) | Model the pipeline — two cycles, anonymous review, Accept/Revise/Reject, the cross-cycle carry rule, proof-correctness scrutiny — and where author leverage exists. |
-| [`icdt-author-response`](skills/icdt-author-response/SKILL.md) | Write the Cycle-1 revision: close each named proof gap, document the change, keep the revised paper anonymous. |
+| [`icdt-submission`](skills/icdt-submission/SKILL.md) | Final CMT audit: pick the cycle, the two-step abstract+paper deadline, `lipics-v2021` and the page budget, conflict and AI-use declarations, the anonymity sweep, complete-proofs check, desk-risk triage. |
+| [`icdt-review-process`](skills/icdt-review-process/SKILL.md) | Model the pipeline — two cycles, anonymous review, the rebuttal window, no revision round, the cross-cycle carry rule, proof-correctness scrutiny — and where author leverage exists. |
+| [`icdt-author-response`](skills/icdt-author-response/SKILL.md) | Write the rebuttal where the cycle has one: supply each missing argument, correct misreadings, stay anonymous; use the reviews after a reject. |
 | [`icdt-artifact-evaluation`](skills/icdt-artifact-evaluation/SKILL.md) | Understand that ICDT has no code-artifact track: make the proof-artifact (marked appendix + arXiv full version) airtight instead of chasing ACM badges. |
 | [`icdt-camera-ready`](skills/icdt-camera-ready/SKILL.md) | De-anonymize, complete the LIPIcs metadata (CCS, keywords, ORCID), link the full version, pass the Dagstuhl/DROPS production checks under CC-BY. |
 
@@ -68,8 +70,8 @@ and most of the mistakes made by authors arriving from PODS, from a systems venu
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Ten sources with URLs and access dates; verified 2026/2027 facts; the access-method note; the explicit 待核实 list. |
-| [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces plus cross-check sources for when the gateway blocks a direct fetch, and author-side verification passes. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Fifteen sources with URLs and access dates; verified 2026/2027 facts; the access-method note; the explicit 待核实 list; the machine-readable rules block. |
+| [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces plus cross-check sources, and author-side verification passes. |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Four archival-verified ICDT Test-of-Time papers across four contribution shapes, with self-check questions and sibling-venue guards. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional consistent-query-answering result's abstract and introduction rebuilt to the ICDT arc, before → after. |
 | [`resources/code/README.md`](resources/code/README.md) | Why ICDT has no code artifact, plus the proof-artifact checklist the generic tooling cannot make. |
@@ -90,7 +92,7 @@ frontmatter `description` tells an agent when to trigger it. Typical invocations
 
 - "Is this an ICDT paper or should it go to PODS/EDBT?" → `icdt-topic-selection`
 - "Audit my draft against the ICDT regular-track rules" → `icdt-submission`
-- "We got a Cycle-1 revise — plan the revision" → `icdt-author-response`
+- "The Cycle-2 rebuttal window is open — plan our answer" → `icdt-author-response`
 - "Prepare the LIPIcs camera-ready" → `icdt-camera-ready`
 
 ## Pack structure
@@ -124,22 +126,23 @@ ICDT-Skills/
    `icdt-supplementary` for the body/appendix split, `icdt-related-work` for delta-first positioning.
 4. **Deadline weeks** — register the abstract before the earlier deadline in the chosen cycle, then
    `icdt-submission` end to end on the final PDF.
-5. **After submission** — `icdt-review-process` to calibrate, `icdt-author-response` for a Cycle-1
-   revision, then `icdt-camera-ready` — or the routing table in `icdt-topic-selection` if the decision
+5. **After submission** — `icdt-review-process` to calibrate, `icdt-author-response` for the
+   rebuttal window, then `icdt-camera-ready` — or the routing table in `icdt-topic-selection` if the decision
    goes the other way.
 
 ## 2026/2027-cycle anchor facts (historical snapshot, not permanent rules)
 
-- ICDT 2026 is the **29th** edition, within **EDBT/ICDT 2026**, Tampere, Finland; proceedings are
-  **LIPIcs Volume 365**. Review chair: **Balder ten Cate** (ILLC, University of Amsterdam). Event dates
-  differ between renderings (24-27 March vs 9-14 March 2026) and are **待核实**.
-- ICDT 2027 is the **30th** edition, within **EDBT/ICDT 2027**, **Lille, France, 6-9 April 2027**; PC
-  chair **Stijn Vansummeren** (Hasselt University). **Two cycles:** papers **10 Mar 2026** (Cycle 1,
-  notification 1 Jun 2026) and **10 Sep 2026** (Cycle 2, notification 1 Dec 2026), AoE. As of 2026-07-09
-  **Cycle 2 is the immediate live target.**
+- ICDT 2026 is the **29th** edition, within **EDBT/ICDT 2026**, Tampere, Finland,
+  **24-27 March 2026**; proceedings are **LIPIcs Volume 365**. PC chair: **Balder ten Cate** (ILLC,
+  University of Amsterdam).
+- ICDT 2027 is the **30th** edition, within **EDBT/ICDT 2027**, **Lille, France, 6-9 April 2027**
+  (ICDT itself 6-8 April); PC chair **Stijn Vansummeren** (Hasselt University). **Two cycles:** papers **10 Mar 2026** (Cycle 1,
+  notification 1 Jun 2026) and **10 Sep 2026** (Cycle 2, rebuttal 3-7 Nov, notification 1 Dec 2026),
+  AoE. **Both are closed**; the ICDT 2028 call is **待核实** as of 2026-12-27.
 - Publication: **LIPIcs**, open access, **CC-BY 4.0**, DOI on DROPS, no author APC. Review:
-  **anonymous** (regular track), **two cycles** with a **Cycle-1 revision**. Format: **`lipics-v2021`,
-  15 pages excl. references**, marked appendix, no online appendices. Portal: **Microsoft CMT**.
+  **anonymous** (regular track), **two cycles**, **no revision round**. Format: **`lipics-v2021`,
+  15 pages excl. references**, marked appendix, no online appendices. Portal: **Microsoft CMT** for
+  ICDT 2027 (EasyChair for ICDT 2026).
 
 ## Fact discipline
 
@@ -149,11 +152,10 @@ distinguishable:
 1. **Verified 2026/2027 facts** — carry dates/limits and trace to a numbered source in the source map
    (e.g., the LIPIcs publication, the 15-page `lipics-v2021` format, the two-cycle calendar, anonymous
    review since 2024).
-2. **Reported facts** — read only via secondary renderings and labeled as such (e.g., exact ICDT
-   session dates within the EDBT/ICDT event).
-3. **Unverifiable-at-check-time items** — explicitly marked 待核实 (e.g., the ICDT 2026 date
-   discrepancy, full PC rosters, any generative-AI disclosure policy, whether a short rebuilt/rebuttal
-   phase runs).
+2. **Reported facts** — read only via secondary renderings and labeled as such (e.g., the
+   Test-of-Time Award history).
+3. **Unverifiable-at-check-time items** — explicitly marked 待核实 (e.g., the ICDT 2028
+   cycle, the camera-ready page limit and deadline, the length and form of a rebuttal).
 
 If any statement presents class 2 or 3 material in class 1 voice, treat it as a bug and fix it against
 the live official pages.

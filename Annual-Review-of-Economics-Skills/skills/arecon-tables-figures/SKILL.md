@@ -31,7 +31,7 @@ ARE exhibits **summarize across the literature**; they do not present the author
 
 ## The conceptual figure is ARE's signature
 
-Because the readership is cross-field, the **framework figure carries disproportionate weight**: it is what an adjacent economist remembers and reuses. Invest in one diagram that renders the spine cleanly — a taxonomy tree, a mechanism flow, or the simple model — so a reader who recalls nothing else can reconstruct the field's structure from it. Annual Reviews production supports full-color figures; design for legibility in the published two-column format and confirm current figure specs on the author pages (检索于 2026-06；以官网为准).
+Because the readership is cross-field, the **framework figure carries disproportionate weight**: it is what an adjacent economist remembers and reuses. Invest in one diagram that renders the spine cleanly — a taxonomy tree, a mechanism flow, or the simple model — so a reader who recalls nothing else can reconstruct the field's structure from it. Annual Reviews production supports full-color figures; design for a maximum of 6.33 × 7.66 in with 7–9 pt sans-serif lettering, send editable vector files, and confirm current figure specs on the author pages (检索于 2026-12-27；以官网为准).
 
 ## Meta-analysis caution
 
@@ -39,7 +39,7 @@ If you assemble effect sizes into a quantitative synthesis (forest plot, meta-re
 
 ## Reproduced vs. re-drawn figures
 
-When a figure from a reviewed paper is central, prefer a **re-drawn synthesis figure** (your own panel placing several studies on common axes) over copying one paper's exhibit — it serves the review's argument and avoids consensus-by-accident. If you reproduce an original figure, attribute it and secure any permission Annual Reviews requires (检索于 2026-06；以官网为准).
+When a figure from a reviewed paper is central, prefer a **re-drawn synthesis figure** (your own panel placing several studies on common axes) over copying one paper's exhibit — it serves the review's argument and avoids consensus-by-accident. If you reproduce an original figure, credit the source at the end of the caption and obtain (and pay for) the copyright holder's permission before you submit (检索于 2026-12-27；以官网为准).
 
 ## Checklist
 

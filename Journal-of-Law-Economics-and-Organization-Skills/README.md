@@ -10,7 +10,7 @@ English | [简体中文](README.zh-CN.md)
 
 Twelve agent skills for manuscripts targeted at **Journal of Law, Economics, and Organization (JLEO)**. The pack is tuned to law, economics, and organization with emphasis on contracts, institutions, governance, and organizational design; it keeps the manuscript distinct from Journal of Law and Economics, Journal of Legal Studies, Organization Science, and American Law and Economics Review and emphasizes institutional-economics argument that integrates legal rules, governance, and organizational mechanisms.
 
-**Official basis checked 2026-06** (re-check volatile details before submission): see [`resources/official-source-map.md`](resources/official-source-map.md).
+**Official basis checked 2026-12-27** (re-check volatile details before submission): see [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## Why a separate stack?
 
@@ -65,6 +65,7 @@ jleo-workflow → jleo-topic-selection → jleo-literature-positioning → jleo-
 ## Related Links
 
 - https://academic.oup.com/jleo
+- https://academic.oup.com/jleo/pages/Submission_Online (the substantive author instructions)
 - https://academic.oup.com/jleo/pages/General_Instructions
 
 ## License

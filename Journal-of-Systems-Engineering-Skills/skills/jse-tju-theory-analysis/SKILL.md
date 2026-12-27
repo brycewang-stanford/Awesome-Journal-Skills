@@ -51,7 +51,7 @@ description: Use when designing or auditing propositions, theorems, corollaries,
 ### 3. 设计证明路线
 
 先写证明骨架：关键变换、采用的定理及条件核验、分情况节点、边界处理和结论闭合。正文可给
-机制和关键步骤，长代数放附录，但不可用“容易证明”隐藏关键跳步。
+机制和关键步骤；本刊 LaTeX 模板要求所有证明放在参考文献之后的附录（source map O6），但不可用“容易证明”隐藏关键跳步。
 
 ### 4. 连接系统机制
 

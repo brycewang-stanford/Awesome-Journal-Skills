@@ -81,7 +81,7 @@ tools to your design, check licenses and current access terms, and verify any Wo
 
 ## 5. Writing & references
 - Reference managers: Zotero, BibTeX/BibLaTeX, EndNote — follow the **World Politics Style Sheet**
-  (author-date house style); keep one consistent style
+  (author/date citations placed in **notes**, printed as footnotes, plus a reference list); keep one consistent style
 - Typesetting: LaTeX (TeX Live / MacTeX, Overleaf) or Word; manuscripts are **double spaced** with the
   **word count indicated**; prepare an **anonymized** manuscript (remove bylines and identifying
   information; remove self-citations where possible) for triple-blind review
@@ -92,12 +92,13 @@ tools to your design, check licenses and current access terms, and verify any Wo
 | Item | Note |
 |------|------|
 | Submission portal | **ScholarOne** (`mc.manuscriptcentral.com/wp`) — confirm current URL |
-| Sponsor / publisher | **PIIRS, Princeton University** / **Johns Hopkins University Press** (Cambridge through 2022) — 待核实 |
+| Sponsor / publisher | **PIIRS, Princeton University** / **Johns Hopkins University Press** (Cambridge through Vol. 74 / 2022) |
 | Review model | **Triple-blind** — anonymize the manuscript (bylines and self-cites removed) |
-| Article types | **Research articles** and **review articles** (review articles usually commissioned; all triple-blind reviewed) |
+| Article types | **Research articles** and **review articles** (propose a review article to the Executive Editor first; all triple-blind reviewed) |
 | Length | **≤ 12,500 words incl. notes and references**; tables/figures/appendixes excluded; abstract **≤ 150 words** |
 | Online supplement | **≤ 15 pages** |
 | Data policy | Quantitative data deposited in the **World Politics Dataverse** after acceptance, before publication; embargoes up to two years by editorial-committee approval |
+| AI use | AI writing help discouraged; other AI use must be **disclosed prominently in the manuscript** (tool + how used); submissions not desk rejected may be run through an AI detector (待核实) |
 | Ethics | **APSA Principles and Guidance for Human Subjects Research (2020)** for research engaging human participants |
 
 ## 7. Cautions

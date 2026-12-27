@@ -1,28 +1,33 @@
 ---
 name: pods-submission
-description: Use when auditing an ACM PODS research submission for EasyChair readiness, covering the chosen cycle's abstract-then-paper deadlines, the acmsmall[review,anonymous] format and 15-page budget, the at-submission proof appendix, lightweight double-anonymity, the declared conflicts of interest, PACMMOD-track publication, and desk-risk triage before the AoE cutoff.
+description: Use when auditing an ACM PODS research submission for EasyChair readiness, covering the chosen cycle's abstract-then-paper deadlines, the acmsmall[review,anonymous] format and 15-page budget, the at-submission proof appendix, double-blind rules, per-author submission limits, the declared conflicts of interest, PACMMOD-track publication, and desk-risk triage before the AoE cutoff.
 ---
 
 # PODS Submission
 
 Run this audit before uploading to the PODS EasyChair site. PODS research papers are published in the
-**PACMMOD PODS track** and presented at the symposium, and the review is **lightweight
-double-anonymous** with a proof appendix that ships with the submission. Every number below was read
-from the PODS 2026/2027 calls on 2026-07-09 via search renderings of the `sigmod.org` PODS pages (see
-`resources/official-source-map.md`); treat them as a one-cycle snapshot and reopen the live call
-first.
+**PACMMOD PODS track** and presented at the symposium, and the review is **double-blind**
+with a proof appendix that ships with the submission. Every number below was read from the
+**PODS 2028** call on 2026-12-27 (see `resources/official-source-map.md`); treat them as a one-edition
+snapshot and reopen the live call first.
 
 ## Pick the cycle, then the two-step deadline
 
-PODS runs **multiple cycles per year**; choose the cycle whose paper deadline your proofs will
+PODS runs **two cycles per year**; choose the cycle whose paper deadline your proofs will
 actually be complete for. Within a cycle there are two steps, both AoE:
 
-- **Abstract (and COI) registration** locks title, abstract, authors, and the declared conflicts of
-  interest about a week early (PODS 2026 Cycle 1: 3 Jun 2025; Cycle 2: 3 Dec 2025). Miss it and the
-  system will not accept the PDF.
-- **Full paper submission** uploads the anonymized PDF (PODS 2026 Cycle 1: 10 Jun 2025; Cycle 2: 10
-  Dec 2025). As of 2026-07-09 the live next deadline is **PODS 2027 Cycle 2: abstract+COI 10 Oct
-  2026, paper 17 Oct 2026**.
+- **Abstract submission** comes a week early (PODS 2028 Cycle 1: May 26, 2027; Cycle 2: Dec 1, 2027).
+- **Full paper submission** uploads the anonymized PDF (PODS 2028 Cycle 1: **June 2, 2027**; Cycle 2:
+  Dec 8, 2027). The author list cannot change after this deadline. Both PODS 2027 cycles are closed.
+
+The combined dates page lists SIGMOD rounds next to PODS cycles; read the PODS rows.
+
+**New per-author limits in 2028:** at most 3 submissions per author per cycle and 5 over both cycles,
+counted at the full-paper deadline. Excess papers are rejected without review, last-registered abstracts
+first, so co-authors must compare notes before registering.
+
+**No second try in the same edition:** a paper rejected in Cycle 1 may not go to Cycle 2 unless the
+notification explicitly invites it.
 
 Register with the *real* title and abstract; the abstract drives reviewer bidding, and a placeholder
 that diverges from the paper worsens your PC match.
@@ -32,15 +37,17 @@ that diverges from the paper worsens your PC match.
 - **`\documentclass[acmsmall,review,anonymous]{acmart}`**, unmodified, single-column review format —
   this is the current PODS format, not the older two-column `sigconf` style and not an IEEE template.
 - **Budget (verify per cycle):** up to **15 pages excluding references**, plus **unlimited
-  references**, plus a **clearly marked appendix of unlimited length incorporated in the same PDF**.
-  **No online/external appendices** — every proof ships with the submission.
+  references**, plus a **clearly marked appendix of unlimited length incorporated at submission**. The
+  committee reads the appendix at its discretion, so the 15 pages must convince on their own. (The 2026
+  call also ruled out online appendices in so many words.)
 - Margins, font, and spacing are fixed by `acmart`; recover space by editorial compression and by
   moving long proofs to the appendix, not by tampering with the template.
 
-## Lightweight double-anonymous sweep
+## Double-blind sweep
 
-PODS review is **double-anonymous**: omit author names and affiliations, phrase self-citations in the
-third person, and remove identity-revealing material from the body *and* the appendix.
+PODS review is **double-blind**: omit author names and institutions, phrase self-citations in the
+third person, and drop acknowledgements, grant numbers, and links to the submitted paper in public
+repositories, from the body *and* the appendix.
 
 ```bash
 # Mechanical pass on the submission PDF (single file: body + refs + appendix)
@@ -51,13 +58,12 @@ pdftotext paper.pdf - | grep -nEi 'arxiv\.org/abs|github\.com|https?://[a-z0-9.-
 
 The theory-specific leaks: an acknowledgement or funding line, a named system or prototype that
 identifies the group, a self-citation phrased in the first person ("in our earlier work [12] we..."),
-and a link to an author's arXiv preprint or homepage. Withhold or anonymize the arXiv full version
-until acceptance.
+and a link to an author's arXiv preprint or homepage. Posting a draft on arXiv or giving talks is
+explicitly allowed; linking to it from the submission is not.
 
 ## Conflicts of interest
 
-- Declare the full COI list at submission (PODS 2027 Cycle 2 pairs the COI declaration with the
-  abstract deadline of 10 Oct 2026). Include advisors, recent coauthors, and same-institution PC
+- Provide the list of potential conflicts of interest at the moment of submission. Include advisors, recent coauthors, and same-institution PC
   members per the call's definition.
 - An incomplete COI list is a real integrity problem, not a formality; assemble it a day early.
 
@@ -68,9 +74,10 @@ until acceptance.
 | A stated theorem with no complete proof (body or appendix) | Reject-grade | Complete the proof or scope the claim before submitting |
 | Body over 15 pages (excl. refs) | Format violation | Move long proofs to the appendix; references do not count |
 | Template altered, or old `sigconf`/two-column used | Format ground for return | Recompile in `acmsmall[review,anonymous]` |
-| Identity leak in body or appendix (acks, named system, arXiv link) | Anonymity violation | Scrub and re-anonymize; withhold the arXiv link |
-| Abstract/COI not registered by the earlier date | No submission slot | Nothing fixes this post-AoE — calendar it now |
-| A proof deferred to an external/online appendix | Not allowed at PODS | Fold all proofs into the single submitted PDF |
+| Identity leak in body or appendix (acks, grant number, arXiv link) | Anonymity violation | Scrub and re-anonymize; remove the link from the paper |
+| An author on more than 3 submissions this cycle (5 across both) | Excess rejected without review | Withdraw before the full-paper deadline |
+| Abstract not submitted by the earlier date | Misses the cycle's first deadline | Nothing fixes this post-AoE — calendar it now |
+| A proof deferred to an external/online appendix | Appendix must be incorporated at submission | Fold all proofs into the submitted appendix |
 | Same result under review elsewhere | Dual-submission exposure | Withdraw one; verify the current concurrent-submission wording |
 
 ## Final-week order of operations
@@ -86,8 +93,9 @@ until acceptance.
 
 - Which cycle you are targeting and its exact abstract/paper AoE dates.
 - The page budget and the exact `acmart` variant the current call names.
-- The revision/shepherd mechanics, the resubmission rule, and any AI-disclosure policy — all
-  cycle-volatile; none should be assumed stable.
+- The resubmission rule, the per-author limits, and the ACM authorship policy's generative-AI rules,
+  which the 2028 call makes binding (AI used to conduct the research is described in the methods
+  section; help with writing needs no disclosure; text as restated in the SIGMOD 2028 call) — all cycle-volatile; none should be assumed stable.
 
 ## Automated preflight (run this first)
 

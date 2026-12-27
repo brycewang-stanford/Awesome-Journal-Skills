@@ -5,10 +5,12 @@ description: Use when architecting everything beyond the first twelve pages of a
 
 # STOC Supplementary
 
-STOC has no supplementary-upload channel, no ZIP, and no page cap. One PDF
-carries everything, and the 2026 CFP draws the line inside that PDF: the
+STOC has no supplementary-upload channel for written material, no ZIP, and no page cap.
+One PDF carries everything, and the CFP draws the line inside that PDF: the
 abstract, the **table of contents**, and the first twelve pages are read;
-material beyond that is read at the committee's discretion (checked 2026-07-08).
+material beyond that is read at the committee's discretion (STOC 2027 CFP, checked
+2026-12-27). The author video STOC 2027 requires is supplementary to that PDF: it cannot
+introduce claims, correct an error, or supply a missing proof.
 So "supplementary material" at STOC means *the discretionary region of your own
 submission* — and designing it is a first-class writing task, because reviewers
 enter it selectively, through the pointers you leave.
@@ -105,12 +107,13 @@ Before camera-ready, the full version typically re-expands what the appendix
 compressed, restores the general statements, and becomes the canonical document
 (`stoc-camera-ready` and `stoc-reproducibility` handle that transition and its
 drift risks). During review, though, the single submitted PDF must stand alone:
-STOC 2026 was double-blind, and a reviewer following an external link to your
-named preprint is an anonymity event you caused.
+the STOC 2027 video instructions repeat that "all claims and proofs required to
+evaluate the submission must appear in the submitted paper." (In a double-blind cycle
+such as STOC 2026, a link to your named preprint would also identify you.)
 
 ## Cycle-volatility warnings
 
-- The guaranteed-read wording (abstract + ToC + 12 pages) is 2026 CFP text;
+- The guaranteed-read wording (abstract + ToC + 12 pages) is 2026 and 2027 CFP text;
   earlier cycles used a 10-page window, so re-read the live CFP each fall
   before budgeting pages (待核实 per cycle).
 - Font/margin specifics (11-point, 1-inch, letter) are also restated annually.

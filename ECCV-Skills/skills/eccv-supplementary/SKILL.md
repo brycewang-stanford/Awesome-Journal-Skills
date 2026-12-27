@@ -29,6 +29,10 @@ Illegitimate uses that reviewers punish:
   the main PDF must be able to reimplement the core.
 - Adding experiments the frozen body never mentions, hoping reviewers credit
   them anyway.
+- Uploading results from an improved version of the method, or a corrected paper PDF; ECCV 2026
+  policy bans both, and violations may be summarily rejected.
+- Linking out: external links that expand content (including anonymous GitHub links and dataset
+  links) are not allowed, so everything must be inside the upload.
 
 ## Supplement inventory for a vision paper
 
@@ -64,8 +68,8 @@ lands, and the protection (recipes, breakdowns) where suspicion lands.
 
 ## Size and format constraints
 
-Upload caps and allowed formats are set per cycle in OpenReview and were
-not re-verified for 2026 (待核实) — check the submission form early, because
+Upload caps and allowed formats are set per cycle in OpenReview; the 2026
+policy pages do not state them (待核实) — check the submission form early, because
 video compression to meet a cap takes an evening you do not want to
 discover on March 11. Keep one master script that rebuilds the whole
 supplement archive from sources so a size cut does not require manual

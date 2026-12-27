@@ -7,9 +7,9 @@ description: Use when deciding which jcp-* sub-skill to invoke next, or when seq
 
 ## Overview
 
-This is the router. It tells you **which jcp-* skill to use at the current stage** of a manuscript aimed at the *Journal of Consumer Psychology* (JCP) — the official journal of the **Society for Consumer Psychology (SCP)**, Division 23 of the American Psychological Association, published by **Wiley** (it moved from Elsevier; the resources/official-source-map.md still names the old publisher — 检索于 2026-06；以官网为准). JCP is the field's flagship for **theory-driven, mostly experimental** research on consumer judgment, decision-making, affect, motivation, identity, and persuasion. The contribution that gets a paper in is a **novel psychological PROCESS** — not a new effect, not a new context. A multi-study package that documents an effect, mediates it, and shows theory-predicted moderation is the modal accepted paper.
+This is the router. It tells you **which jcp-* skill to use at the current stage** of a manuscript aimed at the *Journal of Consumer Psychology* (JCP) — the official journal of the **Society for Consumer Psychology (SCP)**, Division 23 of the American Psychological Association, published by **Wiley** (it moved from Elsevier; 核验于 2026-12-27，见 resources/official-source-map.md). JCP is the field's flagship for **theory-driven, mostly experimental** research on consumer judgment, decision-making, affect, motivation, identity, and persuasion. The contribution that gets a paper in is a **novel psychological PROCESS** — not a new effect, not a new context. A multi-study package that documents an effect, mediates it, and shows theory-predicted moderation is the modal accepted paper.
 
-Operational tells that you are at JCP and not a sibling: the bar is a **psychological mechanism** (mediation/moderation-of-process), not theory-of-the-firm or strategy (that is JM), not interpretive/CCT meaning-making (that is JCR), and not a single flashy effect with no audience-specific implication (that is closer to Psychological Science). JCP runs **double-blind** review (待核实 — confirm on the Wiley author page), formats in **APA Style (7th)**, and takes four manuscript types: **Research Article** (≤50 double-spaced pages incl. everything), **Research Report** (<4,000 words excl. abstract/refs/tables/figures), **Conceptual Review**, and **Research Dialogue**.
+Operational tells that you are at JCP and not a sibling: the bar is a **psychological mechanism** (mediation/moderation-of-process), not theory-of-the-firm or strategy (that is JM), not interpretive/CCT meaning-making (that is JCR), and not a single flashy effect with no audience-specific implication (that is closer to Psychological Science). JCP runs **double-blind** review, formats in **APA Style** (the author guidelines still name the 6th edition), and takes four manuscript types: **Research Article** (≤50 double-spaced pages incl. everything), **Research Report** (<4,000 words excl. abstract/refs/tables/figures), **Conceptual Review** (≤50 pages), and **Research Dialogue** (by invitation). **Timing:** papers submitted January 1–31, 2027 are accepted by the system but enter review only from February 1, 2027 (SCP notice, December 23, 2026).
 
 ## When to trigger
 
@@ -31,7 +31,7 @@ Operational tells that you are at JCP and not a sibling: the bar is a **psycholo
 | The "what's new about the PROCESS" one-liner is not sharp | `jcp-contribution-framing` |
 | Means tables / mediation figures are cluttered or asterisk-driven | `jcp-tables-figures` |
 | Intro frames an effect not a mechanism; prose buries the contribution | `jcp-writing-style` |
-| Ready to submit via ScholarOne; need a preflight + open-science package | `jcp-submission` |
+| Ready to submit via Wiley Research Exchange; need a preflight + open-science package | `jcp-submission` |
 | Want to understand AE/reviewer timeline, desk-reject odds, R&R norms | `jcp-review-process` |
 | Received an R&R; need a response-letter and new-studies strategy | `jcp-rebuttal` |
 
@@ -51,7 +51,7 @@ JCP papers cluster into a few shapes, and the binding constraint differs by shap
 | Robust effect, weak process evidence | manipulated mediator / moderation-of-process design | `jcp-methods` → `jcp-data-analysis` |
 | Process clear, sibling overlap (looks like JCR/Psych Sci) | staking the consumer-psychology contribution | `jcp-literature-positioning` |
 | Short, clean single-mechanism finding | fit to the Research Report (<4,000 word) format | `jcp-topic-selection` → `jcp-submission` |
-| Confirmatory theory test, want pre-result review | Registered Report route (待核实) | `jcp-methods` |
+| Confirmatory theory test, want pre-result review | no Registered Report type in the JCP author guidelines; preregister and submit as a Research Article | `jcp-methods` |
 
 ## Worked routing example (illustrative)
 
@@ -63,13 +63,13 @@ A user says: "My three studies show that scarcity cues increase impulse purchase
 - Treating JCP like JM/JMR (strategy/firm questions belong there, not here)
 - Routing a single-effect paper straight to `jcp-writing-style` while the mechanism is still missing
 - Polishing exhibits before the mediation/moderation evidence settles
-- Quoting publisher/process facts from the stale source map without re-checking (it says Elsevier; JCP is now Wiley)
+- Quoting Elsevier-era or ScholarOne-era process facts; JCP is with Wiley and submits through Research Exchange
 
 ## Output format
 
 ```text
 【Target】Journal of Consumer Psychology
-【Archetype】new-effect / weak-process / sibling-overlap / research-report / registered-report
+【Archetype】new-effect / weak-process / sibling-overlap / research-report
 【Current bottleneck】fit / mechanism / positioning / design / process-evidence / exhibits / style / submission / revision
 【Next skill】<one jcp-* skill>
 【Reason】why this step is the binding constraint

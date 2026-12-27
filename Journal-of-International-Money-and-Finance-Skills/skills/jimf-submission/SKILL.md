@@ -17,8 +17,8 @@ description: Use when running the final pre-submission preflight for a Journal o
 - JIMF is an **Elsevier** journal (ISSN 0261-5606 print; 1873-0639 online; founded 1982), hosted on ScienceDirect. Submission is through **Elsevier Editorial Manager** (待核实 if the journal has moved to a newer Elsevier submission system).
 - **No society membership and no submission fee** for a standard paper; an open-access APC applies only if the author chooses gold OA (**USD 3,360** excluding taxes on the official journal home, re-checked 2026-11-24 via search-engine rendering；以官网为准). Some special-issue calls carry their own submission fee — read the call.
 - **Peer review:** JIMF follows a **single anonymized** review process (Guide for Authors, re-checked 2026-11-24 via search-engine rendering); suitable papers typically go to at least two reviewers. No blinded manuscript is needed.
-- **Abstract ≤250 words**; **Highlights** (3–5 bullets, ≤85 characters each, required at submission) and **keywords** required; **JEL codes** expected (F3x / E4x / G15 territory).
-- **Declarations** required by Elsevier: **Declaration of Competing Interest**, **CRediT** author-contribution statement, funding sources, and a **Data Availability Statement**.
+- **Abstract ≤250 words**; **Highlights** (3–5 bullets, ≤85 characters each, required at submission) and **keywords** required; **JEL codes** are customary for the field (F3x / E4x / G15 territory), but this pack has not confirmed that JIMF's guide requires them.
+- **Declarations** to have ready: **Declaration of Competing Interest** and funding sources. Also prepare a **CRediT** author-contribution statement and a **Data Availability Statement**: Elsevier's system often asks for both, but this pack has not confirmed that JIMF requires them, so check the live guide for authors.
 - **Editors: 待核实 (re-checked 2026-11-24).** The 2026-06-22 version of this pack listed Joshua Aizenman, Menzie D. Chinn, John Beirne, and Donghyun Park, but the newest readable copy of the official journal home (Internet Archive, 2025-08-25) names **K.G. Koedijk (Utrecht University) as Co-ordinating Editor**, and the editorial-board page could not be opened on 2026-11-24. Some aggregators (IDEAS-RePEc, older caches) still list the late James R. Lothian — that is stale. Re-verify the sitting editors on the live Elsevier board page before naming one in a cover letter.
 
 ## Preflight checklist
@@ -37,7 +37,7 @@ description: Use when running the final pre-submission preflight for a Journal o
 - [ ] Main manuscript (single-anonymized review — no blinded version needed)
 - [ ] Highlights file, and any supplementary appendix file(s)
 - [ ] **Declaration of Competing Interest** statement
-- [ ] **CRediT** author-contribution statement; funding/grant acknowledgments
+- [ ] Funding/grant acknowledgments; **CRediT** author-contribution statement if the live guide or the system asks for it
 - [ ] **Data Availability Statement**; data/code deposit (Mendeley Data or repository link) ready
 - [ ] Suggested reviewers if the journal requests them; cover letter naming the international contribution
 - [ ] Review model checked on the live Guide (single anonymized as of 2026-11-24)
@@ -87,9 +87,9 @@ it lists as *not checked* still needs the manual items below.
 
 ## Anti-patterns
 
-- Uploading without Highlights, keywords, or JEL codes — a visible Elsevier-compliance gap
+- Uploading without Highlights or keywords — a visible Elsevier-compliance gap
 - An abstract over 250 words or with undefined acronyms
-- Missing the Declaration of Competing Interest, CRediT statement, or Data Availability Statement
+- Missing the Declaration of Competing Interest, or a CRediT or data statement the submission system asks for
 - A cover letter that does not say why the paper is *international money and finance* specifically
 - Naming a current editor from memory when the board page is the source of truth
 - Treating the data/code deposit as a post-acceptance task instead of attaching it now

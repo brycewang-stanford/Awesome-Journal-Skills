@@ -6,11 +6,13 @@ description: Use when a POPL paper is conditionally accepted — planning the ma
 # POPL Camera-Ready and Conditional-Acceptance Revision
 
 POPL does not accept papers; it *conditionally* accepts them. Per the POPL 2027 call
-(read 2026-07-08), authors "must submit a satisfactory revision to the Review
+(read 2026-12-27), authors "must submit a satisfactory revision to the Review
 Committee by the requested deadline or risk rejection." The camera-ready is therefore
 two gates, not one: first satisfy the committee's revision requirements, then produce
-the PACMPL Issue POPL journal article. The 2027 revision deadline was not rendered at
-check time — 待核实; take it from your notification email, which controls.
+the PACMPL Issue POPL journal article. In the 2027 cycle: notification October 5, revision
+due October 26, final acceptance November 9, camera-ready November 30, 2026. Your own
+notification email controls. The revision goes in with a short description of the changes,
+which the original reviewers check.
 
 ## Gate 1: the committee revision
 
@@ -39,7 +41,7 @@ git diff submitted..camera-ready -- '*.tex' | grep -E '^\+' | \
 | Author block, ORCIDs, affiliations | PACMPL is a journal; metadata errors persist in the ACM DL record forever |
 | Acknowledgements and grants | Were deleted for full double-blind; restore from the pre-anonymization commit, not memory |
 | Third-person self-citations | Rewrite to first person where it reads naturally, and unmask anonymized citations |
-| Rights and open access | PACMPL is Gold OA; the APC was 400 USD with SIGPLAN support for authors who cannot pay and ACM Open coverage (verified 2026-07-08 — recheck amounts) |
+| Rights and open access | PACMPL is Gold OA. The POPL 2027 call: no APC for authors at ACM Open institutions, otherwise $500 (ACM/SIG members) or $750 (non-members) for 2027 conferences, waivers rare. Check your institution's ACM Open status early |
 | Artifact badge placement | Badges from artifact evaluation print on the published article; coordinate timing with `popl-artifact-evaluation` |
 | Citation form | Your own paper is now PACMPL vol(POPL), article N — teach your BibTeX file before others copy it wrong |
 
@@ -47,9 +49,10 @@ git diff submitted..camera-ready -- '*.tex' | grep -E '^\+' | \
 
 Notification lands in early October (October 5, 2026 for POPL 2027) and the
 conference runs mid-January (January 10-16, 2027, Mexico City). That quarter must
-absorb: the committee revision, artifact evaluation, PACMPL production, visa and
+absorb: the committee revision (three weeks in 2027), artifact evaluation, PACMPL production, visa and
 travel arrangements for a January international trip, and the talk. Book the visa
-appointment the week of notification; for many nationalities it is the longest pole.
+appointment the week of notification; for many nationalities it is the longest pole. The 2027 call encourages but does not require
+a talk, and offers a remote option, so a refused visa does not endanger publication.
 
 ## Output format
 

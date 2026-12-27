@@ -28,8 +28,8 @@ across the discipline screens for fit before sending a paper out.
    the contribution's significance, the soundness of theory and design, and the credibility of the
    evidence on the method's own terms.
 4. **Decision categories**: reject / revise-and-resubmit / (rarely on first round) accept. An R&R is a
-   genuine signal; conditional acceptance follows a convergent revision (待核实 exact category labels on
-   the live page).
+   genuine signal; conditional acceptance follows a convergent revision. (BJPS's review-process page,
+   read 2026-12-27, does not publish its category labels.)
 5. **Format-aware screening.** Letters are held to "complete short contribution" standards; Comments
    are judged on whether they engage the target article accurately and add to the record.
 
@@ -79,8 +79,9 @@ but expect the wide-interest question to be asked by all of them.
   is a common desk-screen casualty even when its within-niche execution is sound.
 - The journal practises **methodological pluralism**: a rigorous qualitative, formal, or interpretive
   paper is not second-class to a regression. Match the inference standard to the design.
-- Exact decision-category labels, referee count, and time-to-decision can change — confirm against the
-  journal's current peer-review guidelines before relying on them.
+- BJPS publishes neither decision-category labels nor a time-to-decision; "usually at least two
+  referees" is its only stated count. Appeals go to the Editor with reasons and are reviewed with an
+  editorial-team member who did not handle the manuscript.
 
 ## Supplementary resources
 

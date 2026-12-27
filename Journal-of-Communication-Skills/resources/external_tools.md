@@ -86,13 +86,13 @@ access terms before use, and verify any JoC-specific policy in
 ## 6. Process & portal
 | Item | Note |
 |------|------|
-| Submission portal | **Manuscript Central** (`mc.manuscriptcentral.com/jcom`) — confirm current URL |
+| Submission portal | **Manuscript Central** (`mc.manuscriptcentral.com/jcom`); email submissions not accepted |
 | Society / publisher | **ICA** / **Oxford University Press** |
 | Review model | **Double-anonymous** — anonymize the main document and supplemental materials |
-| Formats | Original research articles · occasional special issues · **JoC Forum** (3,000–6,000 words) |
-| Length | Main document **≤ 35 pages** (incl. abstract, text, references, tables, figures, endnotes); abstract **≤ 150 words** |
+| Formats | Original research articles · occasional special issues · **JoC Forum** (review essays on three or more books, 3,000–6,000 words; contact Forum editors first) |
+| Length | Main document **≤ 35 pages** (incl. abstract, text, references, tables, figures, endnotes); abstract **≤ 150 words**; **≥ 5 keywords** |
 | Style | **APA 7th edition**; Word (.docx), 12-pt Times New Roman, double-spaced |
-| Submission fee | None stated (verify); hybrid **open-access APC** handled by OUP after acceptance |
+| Submission fee | Author guidelines mention none; hybrid **open-access APC** handled by OUP after acceptance |
 | Data policy | **Data Availability Statement required**; Open Science Badges for open data/materials/preregistration |
 
 ## 7. Cautions
@@ -102,6 +102,6 @@ access terms before use, and verify any JoC-specific policy in
    supplemental materials, and write self-citations in the third person.
 3. **Match method to tradition** — JoC judges quantitative, computational, qualitative, and critical
    work on its own terms; do not force a single template onto every paper.
-4. **Prepare the Data Availability Statement and any badge materials as you go** — the statement is a
-   submission requirement, not an afterthought.
+4. **Prepare the Data Availability Statement and any badge materials as you go** — the statement is
+   required for every published article, not an afterthought.
 5. **Speak to communication broadly** — a JoC paper should matter beyond a single subfield or platform.

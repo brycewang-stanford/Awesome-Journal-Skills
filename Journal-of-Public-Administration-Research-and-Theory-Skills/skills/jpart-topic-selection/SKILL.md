@@ -29,7 +29,7 @@ A strong JPART paper usually clears all four:
 3. **Rigor JPART reviewers will accept.** Increasingly experimental and causal — survey/lab/field
    experiments on public employees or citizens, multilevel observational designs, mixed methods
    (see `jpart-research-design`).
-4. **An answerable scope within ~12,000 words** (the cap *includes* abstract, tables, and references —
+4. **An answerable scope within 12,000 words** (the cap *includes* abstract, tables, and references —
    see `jpart-writing-style`).
 
 ## Which public-administration venue? (route, don't misfile)
@@ -72,7 +72,7 @@ is weak.
 - "This setting has not been studied" as the whole contribution (descriptive, no theory)
 - A clean causal estimate with no public-management mechanism or theoretical stake
 - A policy-evaluation paper dressed up for JPART when JPAM is the real home
-- A sprawling question that cannot be answered within ~12,000 words (incl. refs and tables)
+- A sprawling question that cannot be answered within 12,000 words (incl. refs and tables)
 
 ## Output format
 

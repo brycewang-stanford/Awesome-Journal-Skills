@@ -17,7 +17,7 @@ Pair each with the relevant `skills/ngeo-*/SKILL.md`.
 ## Authoritative source
 
 Nature Geoscience policy (word/display-item/reference limits, content types, the online Methods
-requirement, the Nature Portfolio Reporting Summary, data/code availability, and the submission portal)
+requirement, reporting standards, data/code availability, and the submission portal)
 is **volatile** and lives on the **official author pages** — `nature.com/ngeo` — not duplicated here.
 Always verify the current limit and requirements there before submitting; the in-pack skills
 ([`ngeo-length-management`](../skills/ngeo-length-management/SKILL.md),

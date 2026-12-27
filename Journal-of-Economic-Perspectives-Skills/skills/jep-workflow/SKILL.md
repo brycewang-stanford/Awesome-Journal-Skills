@@ -7,9 +7,9 @@ description: Use when deciding which jep-* sub-skill to invoke next, or when seq
 
 ## Overview
 
-This is the router. It tells you **which jep-* skill to use at the current stage** of an article aimed at the *Journal of Economic Perspectives* (JEP) — the **open-access, non-technical synthesis** journal of the **American Economic Association**, founded 1987. JEP is **not** a primary-research outlet. It rewards articles that **synthesize and communicate** a body of economics to a broad audience — readable by **90 percent or more of the AEA membership** — avoiding formal models and heavy econometrics in the body. The product is a **compelling, accessible, balanced essay**, not an identification strategy or a replication package.
+This is the router. It tells you **which jep-* skill to use at the current stage** of an article aimed at the *Journal of Economic Perspectives* (JEP) — the **open-access, non-technical synthesis** journal of the **American Economic Association**, founded 1987. JEP is **not** a primary-research outlet. It rewards articles that **synthesize and communicate** a body of economics to a broad audience — readable by **90 percent or more of the AEA membership** — avoiding formal models and heavy econometrics in the body. The product is a **compelling, accessible essay that argues a point of view and is fair to others** (JEP does not publish literature reviews), not an identification strategy or a replication package.
 
-Default assumption: unless the user says otherwise, treat the target as JEP. Operational tells that you are at JEP and not a research journal or its sibling *Journal of Economic Literature* (JEL): JEP is **largely invited / commissioned** and organized in **symposia**; almost all articles begin as a **2–5 page proposal** emailed to **jep@aeapubs.org** (about 10–15% of published articles originate as unsolicited proposals); the writing must be legible to non-specialists; there are recurring **features** ("Recommendations for Further Reading", retrospectives). Editor as of 2026: **Heidi Williams**; Managing Editor **Timothy Taylor** (检索于 2026-06；以官网为准). Re-verify volatile specifics on the official AEA pages.
+Default assumption: unless the user says otherwise, treat the target as JEP. Operational tells that you are at JEP and not a research journal or its sibling *Journal of Economic Literature* (JEL): JEP is **largely invited / commissioned** and organized in **symposia**; almost all articles begin as a **2–5 page proposal** emailed to **jep@aeapubs.org** (about 10–15% of published articles originate as unsolicited proposals); the writing must be legible to non-specialists; there are recurring **features** ("Recommendations for Further Reading", retrospectives). Editor as of 2026: **Heidi Williams**; Managing Editor **Timothy Taylor** (检索于 2026-12-27；以官网为准). Re-verify volatile specifics on the official AEA pages.
 
 ## When to trigger
 
@@ -56,7 +56,7 @@ Default assumption: unless the user says otherwise, treat the target as JEP. Ope
 - Treating JEP like a research journal — leading with identification, a model, or a regression table
 - Confusing JEP with **JEL**: JEL is the long, technical *survey of record*; JEP is the short, non-technical, broad-audience essay
 - Letting `jep-exhibits-for-general-readers` polish a dense figure while the argument is still a literature dump
-- Advocacy framing that an editor will read as an op-ed, not a balanced synthesis
+- Advocacy framing that an editor will read as an op-ed, not an argument grounded in evidence; the opposite error is a neutral literature review, which JEP does not publish
 
 ## Routing by article archetype
 

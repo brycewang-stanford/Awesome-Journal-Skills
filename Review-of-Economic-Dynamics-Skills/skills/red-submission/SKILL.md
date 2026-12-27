@@ -16,14 +16,20 @@ description: Use when running the final pre-submission preflight for the Review 
 - **Fee gates review.** The current Elsevier Guide lists a **USD 195** standard submission fee; **USD
   100** if all coauthors are full-time students at submission; **no fee for papers being resubmitted a
   second or later time**. First invited resubmissions pay a new fee. **The review process does not begin
-  until the fee is received.**
+  until the fee is received**, and it is not refunded after a desk rejection. For the student rate, contact the
+  journal first for a discount code to enter in Editorial Manager.
 - **Route.** Submit via the journal's **ScienceDirect** page ("Submit your article"); the workflow runs
   through **Elsevier Editorial Manager**.
 - **Do NOT anonymize.** RED uses **single-anonymized** review — author identity is visible to reviewers.
 - **Abstract** ≤**250 words**, stand-alone, no internal references.
 - **Keywords**: **1 to 6**.
 - **References**: **author-year (Harvard)** style.
-- **Generative AI**: declare any use at submission.
+- **References at submission** may use any consistent format; the author-year journal style is applied at proof stage.
+- **Generative AI**: declare any use in a new section before the reference list at first submission. AI
+  images: explanatory diagrams are allowed if disclosed in the caption and the AI statement, plots must come
+  reproducibly from the data (tool named in the methods), and images of primary data may not be AI-made or altered.
+- **Competing interests**: always complete Elsevier's declarations tool and upload its Word file; disclose funding.
+- **Highlights** are encouraged, not required (separate file, 3 to 5 bullets of at most 85 characters).
 - **SSRN preprint**: RED offers **free SSRN preprint posting** during submission; the manuscript is made
   public once it passes the initial desk screen — opt in if you want early visibility.
 - **Replication and data readiness**: stage the RED data/code archive now and prepare the Elsevier Option C
@@ -36,7 +42,8 @@ description: Use when running the final pre-submission preflight for the Review 
 - [ ] Submitting via ScienceDirect → Editorial Manager
 - [ ] Manuscript **not** anonymized (single-anonymized model)
 - [ ] Abstract ≤250 words, stand-alone; 1–6 keywords; author-year references
-- [ ] Generative-AI declaration prepared
+- [ ] Generative-AI declaration placed before the references, if such tools were used
+- [ ] Declarations-tool Word file (competing interests) ready; funding disclosed
 - [ ] Replication archive staged; Option C data statement/repository metadata prepared
 - [ ] Proprietary-data exemption flagged if needed
 - [ ] SSRN preprint opt-in decided
@@ -97,8 +104,9 @@ error at this journal: the fee is per submission and the screen happens before r
 
 ## Upload-order note
 
-Stage files so Editorial Manager builds a clean review PDF: manuscript with embedded exhibits for the
-first round (allowed under "your paper your way"), then appendices, then declarations. Check the
+Stage files so Editorial Manager builds a clean review PDF. The Guide (snapshot 2026-03-24) asks for editable
+source (.docx or .tex, not PDF), tables as editable text, and **each figure as a separate file**; then add
+appendices and declarations. Check the
 system-built PDF renders all model equations, IRF figures, and fonts before approving the submission —
 a garbled Bellman equation at the desk screen is a self-inflicted wound.
 

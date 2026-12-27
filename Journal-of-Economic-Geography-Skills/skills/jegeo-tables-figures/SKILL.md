@@ -24,7 +24,7 @@ JEG is one of the few economics outlets where **the map is often the central exh
 
 ## Tables in JEG house style
 
-- **No significance asterisks.** Report coefficients with standard errors (and ideally confidence intervals); let magnitudes and precision speak. State the SE type (Conley/clustered) and, for spatial models, the W and cutoff in the note.
+- **Do not lean on significance asterisks.** (Craft advice: the JEG guidelines have no rule on stars.) Report coefficients with standard errors (and ideally confidence intervals); let magnitudes and precision speak. State the SE type (Conley/clustered) and, for spatial models, the W and cutoff in the note.
 - **One table answers one question.** A reader should know from the title what spatial claim it supports.
 - **Surface the spatial choices** that drive results in the table note: spatial scale/unit, weight matrix, cutoff distance, treatment timing.
 - **Direct vs. indirect (spillover) effects** must be reported separately for spatial-lag/SDM models — a single coefficient is uninterpretable there.
@@ -59,10 +59,10 @@ See a full fitted-result → exhibit chain in the [JF execution walkthrough](../
 - [ ] Choropleth classification scheme stated and chosen deliberately
 - [ ] Unit-size/projection distortion considered (cartogram or rate where needed)
 - [ ] Central map paired with the estimated magnitude
-- [ ] No significance asterisks; SEs/CIs reported; SE type and W/cutoff in the note
+- [ ] SEs/CIs reported, not stars alone (craft advice, not a JEG rule); SE type and W/cutoff in the note
 - [ ] Spatial-lag/SDM tables report direct vs. indirect effects separately
 - [ ] Event-study or distance-ring plot used where it beats a coefficient table
-- [ ] Exhibits readable in grayscale and within JEG's figure specs (检索于 2026-06；以官网为准)
+- [ ] Exhibits readable in grayscale and within JEG's figure specs (colour figures at least 300 dpi at final size; alt text supplied; 检索于 2026-12-27；以官网为准)
 
 ## Anti-patterns
 
@@ -102,7 +102,7 @@ A paper claims knowledge spillovers decay sharply with distance, but the evidenc
 【Central exhibit】which map/figure carries the argument + what it proves
 【Map craft】classification scheme / projection-distortion handling
 【Magnitude pairing】number attached to the map
-【Table style】no asterisks; SE type + W/cutoff in note; direct vs indirect if SDM
+【Table style】SEs shown, not stars alone; SE type + W/cutoff in note; direct vs indirect if SDM
 【Spatial plot】event-study leads / distance-ring decay where it beats a table
 【Next skill】jegeo-writing-style
 ```

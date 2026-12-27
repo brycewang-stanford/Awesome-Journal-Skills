@@ -44,16 +44,17 @@ AA's constraints differ from a single-subfield journal or a quantitative social-
 | Length                | Research Articles **≤ 8,000 words**; **abstract 200**; shorter sections vary     | Counts include figures, tables, references, notes                |
 | Style                 | **Chicago author-date**; **free-format** accepted; DOIs in references            | Not a rigid template at first submission; ORCID per Wiley         |
 | Ethics                | **Consent, anonymization, heritage/repatriation, accountability** are central   | Ethics is designed in, and gates publication                     |
-| Distinctive sections  | Vital Topics Forums · World / Public / Multimodal Anthropologies · Review Essays | Choose the right section up front                                |
+| Distinctive sections  | World / Public / Multimodal Anthropologies · Review Essays · Vital Topics Forums (proposals **paused**) | Choose the right section up front                                |
 
-> **Official basis checked 2026-06-20** — facts are anchored to the AA editorial site, AAA ethics and
+> **Official basis checked 2026-12-27** (AA site and Wiley workbook; AAA ethics pages last read 2026-06-20) — facts are anchored to the AA editorial site, AAA ethics and
 > news pages, AnthroSource/Wiley, and Wiley's Author Compliance Tool. Live Research Exchange prompts,
 > APCs, and editorial rosters can change; verify those at upload or acceptance.
 
 ### Sections at a glance
 
 - **Research Articles** — full studies, **≤ 8,000 words** (extendable to ~10,500 on acceptance).
-- **Vital Topics Forums** — curated multi-author debates on pressing issues (often invited/proposed).
+- **Vital Topics Forums** — curated multi-author debates on pressing issues; **AA is not accepting proposals
+  for these or for special sections** (checked 2026-12-27).
 - **World Anthropologies** — anthropology produced beyond the Anglophone center; decenters the canon.
 - **Public Anthropologies** — engaged, activist, publicly-facing scholarship.
 - **Multimodal Anthropologies** — image/sound/film as argument, treated as scholarship in its own right.
@@ -137,7 +138,7 @@ decisions, not final-step checks.
 | `amanthro-writing-style`           | Chicago author-date; reach four fields; care-ful, inclusive language           |
 | `amanthro-transparency-and-data`   | Ethics & accountability: consent, anonymization, heritage/repatriation         |
 | `amanthro-review-process`          | Anonymous review, ethics of care, screening, sections, decision categories     |
-| `amanthro-submission`              | Research Exchange preflight (anonymization, caps, ethics statement, ORCID)      |
+| `amanthro-submission`              | Research Exchange preflight (anonymization, caps, ethics, ORCID)                |
 | `amanthro-rebuttal`                | R&R response-letter strategy for cross-subfield reviewers + editor             |
 
 ### Resources

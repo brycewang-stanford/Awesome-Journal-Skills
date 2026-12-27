@@ -16,8 +16,16 @@ masthead of record), and lists Elea McDonnell Feit at **Ohio State University** 
 Factor 6.3 / 5-Year Impact Factor 8.5**, matching SAGE, so the earlier 5.0 discrepancy is
 gone. Rules (50 pages, 200-word abstract, title of no more than 25 words, up to 8 keywords,
 double-anonymized review, no-fee route) are unchanged. The Sage-hosted copy states a
-minimum of 3 keywords; it does not carry the "two independent reviews" sentence read on
-2026-06-21, which is kept but marked as not re-read.
+minimum of 3 keywords.
+Submission rules, editorial policies and the transparency policy were **re-verified 2026-12-27**
+(#2, #4 and #8 read directly with curl; #1 still HTTP 403, so re-read from the same Sage-hosted
+copy; #5, #6, #7 and #9 not re-read). No rule changed. The Sage-hosted copy does carry the
+sentence "Two independent reviews are required for a manuscript to reach a Revise or Accept
+decision" (the 2026-11-23 note here said otherwise). The AMA page lists the ethics, consent,
+conflicting-interest, funding and data-availability declarations under "FILE 1: Title Page", and
+says "Identifying information should not appear anywhere within the main document or Web Appendix files",
+so they are a separate upload and never part of the anonymized manuscript; a declaration that does
+not apply keeps its heading with "Not applicable".
 On **2026-06-21** the SAGE MRJ submission-guidelines page
 (journals.sagepub.com/author-instructions/MRJ) was read directly again. It confirmed
 the no-fee statement, optional Sage Choice open access, double-anonymized identity
@@ -83,7 +91,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "Journal of Marketing Research",
-  "verified": "2026-11-23",
+  "verified": "2026-12-27",
   "rules": {
     "main_text_pages_max": {"value": 50, "source": "https://www.ama.org/submission-guidelines-american-marketing-association-journals/", "note": "applies at all review stages; inclusive of title, abstract, keywords, text, footnotes, references, tables, figures, print appendices; Web Appendix excluded"},
     "page_limit_includes_references": {"value": true, "source": "https://www.ama.org/submission-guidelines-american-marketing-association-journals/"},
@@ -94,7 +102,8 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     "keywords_max": {"value": 8, "source": "https://www.ama.org/submission-guidelines-american-marketing-association-journals/", "note": "up to 8 primary keywords"},
     "keywords_required": {"value": true, "source": "https://www.ama.org/submission-guidelines-american-marketing-association-journals/"},
     "review_mode": {"value": "double-blind", "source": "https://www.ama.org/ama-journals-editorial-policies-procedures/", "note": "AMA: 'All reviews use a double-anonymous review process'"},
-    "required_statements": {"value": ["conflict_of_interest", "funding", "ethics_approval", "informed_consent", "data_availability"], "source": "https://www.ama.org/submission-guidelines-american-marketing-association-journals/", "note": "on the separate title page under Statements and Declarations; AI-generated content must be identified in the main document and in Acknowledgments if used"},
+    "separate_upload_statements": {"value": ["conflict_of_interest", "funding", "ethics_approval", "informed_consent", "data_availability"], "source": "https://www.ama.org/submission-guidelines-american-marketing-association-journals/", "note": "on the separate title page (File 1) under Statements and Declarations, never in the anonymized main document; write 'Not applicable' rather than omitting a heading"},
+    "conditional_statements": {"value": ["ai_use_disclosure"], "source": "https://www.ama.org/submission-guidelines-american-marketing-association-journals/", "note": "only if any content is AI-generated: identify it in the main document (e.g., Methods) and note it in the Acknowledgments on the title page"},
     "submission_fee": {"value": "none; no fees to submit or publish (optional Sage Choice OA)", "source": "https://journals.sagepub.com/author-instructions/mrj"},
     "portal": {"value": "ScholarOne (mc.manuscriptcentral.com/ama_jmr)", "source": "https://www.ama.org/submission-guidelines-american-marketing-association-journals/"},
     "file_format": {"value": "Word (PDF if LaTeX); 12-pt Times New Roman, double-spaced, 1-inch margins, no page numbers, line numbers, headers or footers", "source": "https://www.ama.org/submission-guidelines-american-marketing-association-journals/"},

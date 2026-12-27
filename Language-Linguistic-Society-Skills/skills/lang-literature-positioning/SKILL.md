@@ -15,7 +15,7 @@ this belongs at a subfield venue. This skill maps the conversation and locates y
 
 - Drafting or restructuring the literature/positioning section
 - A reader said the paper "ignores the obvious competing analysis" or "reinvents a known result"
-- Writing a **Discussion Note** or **Perspectives Commentary** that must engage a specific published
+- Writing a **Commentary** (a discussion, reply, or **Perspectives** response) that must engage a specific published
   claim precisely and fairly
 - Deciding which debates to foreground for a general linguistics readership
 
@@ -38,10 +38,10 @@ functionalist or usage-based reading of the same data (and vice versa) where it 
 goal is not to referee a framework war but to show your analysis wins on the **data and predictions**,
 whatever lens the reader brings.
 
-## Discussion Note / Commentary positioning
+## Commentary positioning
 
-If you are writing a **Discussion Note** on a published *Language* article or a **Perspectives
-Commentary**:
+If you are writing a **Commentary** (≤5,000 words) on published work or in response to a **Perspectives**
+target article:
 
 - Represent the **target claim faithfully** — quote or paraphrase it exactly before critiquing.
 - Make the critique **substantive and general**: it should teach the field something, not score a
@@ -70,7 +70,7 @@ phonology community — and interested syntacticians — recognize.
 - Straw-manning the rival account (double-anonymous reviewers from that tradition will notice)
 - "No one has studied X" instead of a genuine theoretical tension
 - Citing only your own framework's in-group for coverage
-- A Discussion Note that misreads or over-reads the target paper's actual claim
+- A Commentary that misreads or over-reads the target paper's actual claim
 
 ## Positioning pass for Language
 

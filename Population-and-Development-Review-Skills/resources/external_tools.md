@@ -89,18 +89,18 @@ access terms before use, and verify any PDR-specific policy in
 
 ## 6. Writing & references
 - Reference managers: Zotero, BibTeX/BibLaTeX, EndNote — **Free Format** first round (any consistent
-  style), **APA-style** house style applied at revision
+  style), **Harvard (author-date)** house style once accepted
 - Typesetting: LaTeX (TeX Live / MacTeX / Overleaf) or Word; prepare a **double-anonymized** manuscript
   (remove all co-author identifiers) plus abstract and keywords
 
 ## 7. Process & portal
 | Item | Note |
 |------|------|
-| Submission portal | **ScholarOne Manuscripts** (confirm current link) |
+| Submission portal | **Wiley Research Exchange** (https://authors.wiley.com/journal/PADR); no longer ScholarOne |
 | Owner / publisher | **Population Council** (owner) / **Wiley** (publisher); founded **1975** |
 | Review model | **Double-anonymized** (≥2 referees), editorial/committee screen first, ~3-month decision |
-| Submission format | **Free Format** first round; APA-style at revision |
-| Article types | Research Article (~8,000–10,000 words) · Notes & Commentary · Data & Perspectives · Archives · Book Review |
+| Submission format | **Free Format** first round; Harvard style once accepted |
+| Article types | Research Article (~8,000–10,000 words) · Notes & Commentary · Data & Perspectives · Book Review (committee-written or invited) |
 | Fees | **No author fees / no APC** under the standard model (Online Open APC optional) |
 | Data policy | **Data availability statement** + persistent IDs (Wiley framework); reproducible code |
 

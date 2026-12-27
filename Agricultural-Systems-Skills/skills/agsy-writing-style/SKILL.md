@@ -1,6 +1,6 @@
 ---
 name: agsy-writing-style
-description: Use when drafting or polishing an Agricultural Systems (AgSy) manuscript so it reads clearly for a systems-science audience, follows the journal's format, and meets front-matter requirements (abstract <= 250 words, Highlights, graphical abstract). Research papers run to about 8,000 words (no hard cap). Tightens prose and format; it does not invent content.
+description: Use when drafting or polishing an Agricultural Systems (AgSy) manuscript so it reads clearly for a systems-science audience, follows the journal's format, and meets front-matter requirements (structured abstract <= 250 words, Highlights, graphical abstract). Research papers run to about 8,000 words (no hard cap). Tightens prose and format; it does not invent content.
 ---
 
 # Writing Style (agsy-writing-style)
@@ -31,13 +31,15 @@ claims.
 5. **Signpost.** Clear IMRaD-style structure so a reader can navigate framing → model → evaluation →
    trade-offs → implications.
 
-## Format & front matter (source map refreshed 2026-06-20)
+## Format & front matter (source map refreshed 2026-12-27)
 
-- **Abstract**: **≤ 250 words**, stating purpose, principal results, and major conclusions.
+- **Abstract**: **≤ 250 words**, **organized under headings**, stating purpose, basic procedures,
+  principal results, and major conclusions. The current guide text we could read does not name the
+  headings; Context / Objective / Methods / Results and conclusions / Significance was the 2024 set.
 - **Highlights**: 3-5 short bullet points, each no more than 85 characters including spaces.
 - **Graphical abstract**: a separate figure file summarizing the work for an interdisciplinary audience
   — often a conceptual system diagram or a trade-off result; live-check current size/format specs.
-- **References**: format to the journal's style; manage with Zotero/Mendeley/BibTeX (Elsevier
+- **References**: any consistent style is accepted at submission; manage with Zotero/Mendeley/BibTeX (Elsevier
   `elsarticle` for LaTeX). 
 - **Declarations**: CRediT roles, declaration of competing interest, funding, and AI-use disclosure
   where applicable (see `agsy-submission`).
@@ -51,7 +53,7 @@ claims.
 ## Anti-patterns
 
 - An intro that never states the systems contribution or the trade-off at stake
-- An abstract over 250 words, or one that hides the result; missing Highlights / graphical abstract
+- An abstract over 250 words or without headings, or one that hides the result; missing Highlights / graphical abstract
 - Dropping a model's equations on the reader before explaining what it does
 - Describing a single factor as if it were a system; burying the interaction
 - Mixed reference styles or missing declarations
@@ -84,7 +86,7 @@ quantified trade-off (illustrative), and decision in one sentence.
 
 ## Calibration anchors (hedged where uncertain)
 
-- The ≤250-word abstract, Highlights, and graphical abstract are standing Elsevier front-matter
+- The ≤250-word structured abstract, Highlights, and graphical abstract are standing Elsevier front-matter
   expectations; confirm exact requirements on the current author guidelines.
 - The ~8,000-word figure is a guideline, not a hard cap — judgment plus current guidance governs length.
 
@@ -93,7 +95,7 @@ quantified trade-off (illustrative), and decision in one sentence.
 ```
 【Systems contribution stated by end of intro?】[Y/N]
 【System defined early?】boundary + components + level? [Y/N]
-【Abstract】word count (≤250)
+【Abstract】word count (≤250), headings present
 【Highlights + graphical abstract】prepared? [Y/N]
 【Length】near ~8,000 words; extras moved to supplementary? [Y/N]
 【References + declarations】styled + CRediT/COI/funding/AI disclosure ready? [Y/N]

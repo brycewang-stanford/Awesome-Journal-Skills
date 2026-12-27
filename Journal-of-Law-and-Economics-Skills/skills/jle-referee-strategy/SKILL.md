@@ -14,7 +14,7 @@ description: Use when anticipating the objections a law-and-economics referee at
 
 ## How JLE review works (plan around it)
 
-JLE uses **single-blind review**: the **authors' identities are visible to referees** (the title page carries your name), while referees stay anonymous (检索于 2026-06；以官网为准). This changes strategy in two ways. First, **do not anonymize the manuscript** — that is the AEJ/JLEO reflex, not JLE; the title page should name you. Second, because referees know who you are, your **track record and your self-citations are visible**, so positioning honestly and not over-claiming matters more, not less. Referees here are **economists who also know the legal institution**; the modal report attacks (1) whether the institution is described correctly and the rule really binds, (2) the credibility of the legal identification, then (3) magnitude/mechanism and external validity across jurisdictions. Pre-empt the predictable objections in the paper itself.
+JLE uses **single-blind review**: the **authors' identities are visible to referees** (the title page carries your name), while referees stay anonymous (检索于 2026-12-27；以官网为准). This changes strategy in two ways. First, **do not anonymize the manuscript** — that is the reflex from journals that ask for blinding, not JLE; the title page should name you. Second, because referees know who you are, your **track record and your self-citations are visible**, so positioning honestly and not over-claiming matters more, not less. Referees here are **economists who also know the legal institution**; the modal report attacks (1) whether the institution is described correctly and the rule really binds, (2) the credibility of the legal identification, then (3) magnitude/mechanism and external validity across jurisdictions. Pre-empt the predictable objections in the paper itself.
 
 ## The objection map (pre-empt in the paper)
 
@@ -49,7 +49,7 @@ Single-blind review is not a neutral detail — it shifts several decisions:
 - **Your reputation enters the read.** A junior author cannot hide behind anonymity, and a senior author cannot coast on it; the paper must stand on its identification regardless. Do not assume name recognition substitutes for a clean design.
 - **Self-citation is honest, not masked.** You can cite your own prior work normally (no "Author (2023)" contortions), which makes positioning cleaner — but it also means a referee sees exactly how this paper relates to your earlier ones, so the marginal contribution must be real.
 - **Tone is visible and remembered.** Because the editor and (often) the field know who you are, a defensive or sloppy submission carries a reputational cost a blinded one does not.
-- **Suggested/excluded reviewers.** If Editorial Manager invites reviewer suggestions, use them substantively — name people who know the institution, not just friendly economists.
+- **Suggested/excluded reviewers.** If Editorial Manager invites reviewer suggestions, use them substantively — name people who know the institution, not just friendly economists. JLE considers suggestions only if you name **at least five**, and they must not go in the cover letter, which referees see.
 
 ## Checklist
 

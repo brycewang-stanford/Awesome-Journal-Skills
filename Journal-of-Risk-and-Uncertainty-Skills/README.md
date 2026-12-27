@@ -10,7 +10,7 @@ English | [简体中文](README.zh-CN.md)
 
 Twelve agent skills for manuscripts targeted at **Journal of Risk and Uncertainty (JRU)**. The pack is tuned to risk, uncertainty, decision theory, behavioral choice, insurance, and experimental evidence on risky decisions; it keeps the manuscript distinct from Experimental Economics, Journal of Economic Behavior and Organization, Games and Economic Behavior, and Management Science and emphasizes decision-theoretic clarity with careful measurement of risk and uncertainty.
 
-**Official basis checked 2026-06** (re-check volatile details before submission): see [`resources/official-source-map.md`](resources/official-source-map.md).
+**Official basis checked 2026-12-27** (re-check volatile details before submission): see [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## Why a separate stack?
 
@@ -65,7 +65,7 @@ jru-workflow → jru-topic-selection → jru-literature-positioning → jru-iden
 ## Related Links
 
 - https://link.springer.com/journal/11166
-- https://www.springer.com/journal/11166/submission-guidelines
+- https://link.springer.com/journal/11166/submission-guidelines
 
 ## License
 

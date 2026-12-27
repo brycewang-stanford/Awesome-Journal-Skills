@@ -1,14 +1,14 @@
 ---
 name: fcr-experimental-design
-description: Use when designing or defending the field-experiment or modelling design of a Field Crops Research (FCR) manuscript — multi-environment trials, randomization and replication, blocking and split-plot layouts, genotype-by-environment (G×E) structure, and crop-model calibration/validation. FCR expects field experiments to span at least two seasons and/or multiple environments. Strengthens the design; it does not write code.
+description: Use when designing or defending the field-experiment or modelling design of a Field Crops Research (FCR) manuscript — multi-environment trials, randomization and replication, blocking and split-plot layouts, genotype-by-environment (G×E) structure, and crop-model calibration/validation. FCR requires field experiments to be repeated in at least two seasons or locations. Strengthens the design; it does not write code.
 ---
 
 # Experimental Design (fcr-experimental-design)
 
 FCR is demanding about **field-experimental rigour**. The design must credibly connect the agronomic
 question to evidence that generalises across environments. The single most important FCR-specific rule:
-field experiments should, unless exceptional circumstances apply, span **at least two seasons and/or
-multiple locations/environments**. Design for that from the start.
+field experiments **must be repeated in at least two seasons or locations** (the guide states no
+exception). Design for that from the start.
 
 ## When to trigger
 

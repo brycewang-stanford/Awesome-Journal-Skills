@@ -23,13 +23,13 @@ with survey error and **AAPOR-standard disclosure** taken seriously from the sta
 |-----------|------|----------|
 | Full study — opinion or methods contribution | **Original Article** (≤ 6,500 words text + notes) | normal pipeline below |
 | Single finding, extension, or replication | **Research Note** (< 3,000 words) | normal pipeline, tighter scope |
-| Short, timely read of current poll data | **Polls in Context** (≤ 2,500 words) | `poq-data-analysis` + `poq-writing-style` |
+| Secondary analysis of how poll results vary by time, country, wording or method | **Polls in Context** (≤ 2,500 words; contact the section editor first) | `poq-data-analysis` + `poq-writing-style` |
 | Integrative review of a literature | **Research Synthesis** (≤ 6,500 words) | `poq-literature-positioning` + `poq-theory-and-hypotheses` |
 | Brief assessment of a recent book | **Book Review** (~1,200 words) | `poq-writing-style` |
 
 > Word caps count **text and notes**, excluding figures, tables, references, and appendices — so the
-> AAPOR disclosure appendix does **not** eat your budget. Confirm the current caps (待核实 on section
-> names).
+> AAPOR disclosure appendix does **not** eat your budget. Caps and section
+> names checked against the 2026-10 guidelines.
 
 ## Routing map (stage → skill)
 

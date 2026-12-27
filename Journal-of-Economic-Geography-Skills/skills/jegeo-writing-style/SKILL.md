@@ -14,7 +14,7 @@ description: Use when the prose, intro, or abstract of a Journal of Economic Geo
 
 ## Writing for two audiences without watering down
 
-The hardest craft problem at JEG is that **every paragraph is read by an economist and a geographer**, and the masthead is drawn from both. The goal is not to dilute to a lowest common denominator but to make each move legible across the bridge:
+The hardest craft problem at JEG is that **every paragraph is read by an economist and a geographer**, and the editorial board is drawn from both. The goal is not to dilute to a lowest common denominator but to make each move legible across the bridge:
 
 - **Lead with the spatial economic question and its stakes**, in plain English, before any model or method. Both communities should agree on what the paper is about by the end of paragraph one.
 - **Translate, don't drop, the technical apparatus.** A formal modeler should state the mechanism in prose before the equations; a conceptual theorist should give a concrete instance before the abstraction.
@@ -31,7 +31,7 @@ The hardest craft problem at JEG is that **every paragraph is read by an economi
 
 ## The abstract (a hard constraint)
 
-- **≤100 words** (检索于 2026-06；以官网为准), followed by **four keywords** and **JEL codes**. This is tighter than most economics journals — every word fights for space.
+- **≤100 words** (检索于 2026-12-27；以官网为准), followed by **four keywords** and **JEL codes**. This is tighter than most economics journals — every word fights for space.
 - Front-load the spatial contribution; name the place/scale, the mechanism, and the headline magnitude. No literature throat-clearing.
 - It must read as economic geography to both communities in the first sentence.
 
@@ -39,7 +39,7 @@ The hardest craft problem at JEG is that **every paragraph is read by an economi
 
 - Active voice; one idea per paragraph; topic sentences that state the spatial claim.
 - Magnitudes in interpretable units (per 10km, per region, percent of the gradient), not just coefficients.
-- Keep the 8,000-word main text self-contained; the online appendix supports, it does not carry the argument (检索于 2026-06；以官网为准).
+- Keep the 8,000-word main text self-contained; the online appendix supports, it does not carry the argument (检索于 2026-12-27；以官网为准).
 - Double-anonymous review: scrub self-identifying phrasing ("in our earlier work in [city]") from the prose, not just the title page.
 
 ## Where to put the model and the geography

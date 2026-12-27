@@ -8,16 +8,15 @@ Sensing Systems** 论文的 12 个 agent skills。SenSys 是 SIGMOBILE 体系下
 的论文只有带**实质性修订**才能在第二截止日期重投；其证据标准用平台的语言书写——**每次操作的能耗、
 占空比、端上延迟与内存、传感 ground truth、以及长期部署**。
 
-官方依据核验日期：**2026-07-09**。已核验 `sensys.acm.org`（2026 与 2027）的主页与 Call for
-Papers、各届 HotCRP 站点、SenSys artifact-evaluation 与 Test-of-Time 页面，以及 dblp /
-ACM Digital Library（用于 exemplar 核验）。在核验环境中，直接抓取 `sensys.acm.org`、
-`hotcrp.com`、`dblp.org` 均返回 **HTTP 403**，因此以下每条事实都通过搜索引擎对官方 URL 的渲染
-读取并交叉核对；完整证据链（含所有 待核实 项）见
+官方依据复核日期：**2026-12-27**（直接抓取）。已核验 `sensys.acm.org` 上 SenSys 2027 的主页、
+Call for Papers、Call for Artifacts 与委员会页面、2026 届页面、各 HotCRP 站点、Test-of-Time 页面
+以及 CPS-IoT Week 2027 站点。用于 exemplar 核验的 dblp 与 ACM Digital Library 最近一次读取为
+2026-07-09。完整证据链（含所有 待核实 项）见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## SenSys 与兄弟会议的不同
 
-以下机制已按 2026 届与开放中的 2027 周期核验，驱动了大部分 skill 建议，也是从单截止日期会议或
+以下机制已按 2026 届与 2027 周期核验（2027 的两个截止日期均已过），驱动了大部分 skill 建议，也是从单截止日期会议或
 ML / 理论会议转来的作者最常踩的坑：
 
 - **合并后的更宽口径。** 从 2026 年起，SenSys、**IPSN**、**IoTDI** 合并为一个旗舰会议，定名
@@ -25,7 +24,7 @@ ML / 理论会议转来的作者最常踩的坑：
   一处——但评审文化仍是 systems-first：贡献必须**被实现并被测量**，而不是只做仿真或跑 benchmark。
 - **每周期两个截止日期，各自独立成轮。** SenSys 设两个投稿截止日期，各自完整评审。第一截止日期被
   拒的论文只有携带**实质性修订与一份 "Response to Reviewers"**（把每条意见映射到具体改动）才能进入
-  第二截止日期——重投是契约，而非换层漆。
+  第二截止日期——重投是契约，而非换层漆。重投稿按新投稿完整重审，没有 major-revision 通道。
 - **能耗是头号指标。** SenSys 评审要求能耗/功耗配有**明确的测量方法**——source-meter、分流电阻或
   power monitor，标明采样率与 wake/sleep 边界——而不是 "lightweight"、"low-power" 这类形容词。
 - **证据是物理的、部署的。** 真实 testbed、能量收集装置、长期部署与**诚实的传感 ground truth**是
@@ -49,7 +48,7 @@ ML / 理论会议转来的作者最常踩的坑：
 | [`sensys-related-work`](skills/sensys-related-work/SKILL.md) | 梳理 传感/嵌入式/IoT/端上 AI 各条线，用 dblp/ACM DL 核 venue 以避开 MobiCom/NSDI/IPSN 误引，并做匿名安全的自引。 |
 | [`sensys-experiments`](skills/sensys-experiments/SKILL.md) | 设计真实硬件评估：能耗与低功耗测量、testbed 与部署真实性、传感 ground truth、端上延迟/内存与诚实 baseline。 |
 | [`sensys-reproducibility`](skills/sensys-reproducibility/SKILL.md) | 保留能耗、硬件、固件与 ground-truth provenance 以跨 testbed 复现，并尽早决定哪些 trace 与固件可以公开。 |
-| [`sensys-supplementary`](skills/sensys-supplementary/SKILL.md) | 在正文、不限量的 references/appendices 与 HotCRP 字段之间安排内容，并让 response-to-reviewers 包不占正文。 |
+| [`sensys-supplementary`](skills/sensys-supplementary/SKILL.md) | 在正文、不限量的 references/appendices 与 HotCRP 字段之间安排内容，并把 response-to-reviewers 放在论文末尾的附录（至多 4 页）。 |
 | [`sensys-artifact-evaluation`](skills/sensys-artifact-evaluation/SKILL.md) | 为 AEC 打包：选择三枚 ACM 徽章中的哪些、为没有你 testbed 的评审者提供 hardware-optional 路径、以及证明可用的 smoke run。 |
 | [`sensys-submission`](skills/sensys-submission/SKILL.md) | 最终审查：正确的 HotCRP 站点与截止日期、AoE 时刻、12/6 页双栏检查、含硬件/部署泄露的匿名扫查、以及适用时的重投契约。 |
 | [`sensys-review-process`](skills/sensys-review-process/SKILL.md) | 解读双截止日期模型的结果空间——拒稿、下一截止日期"重投带修订"、录用——以及评审预期如何塑造修订。 |
@@ -60,7 +59,7 @@ ML / 理论会议转来的作者最常踩的坑：
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 官方来源（URL 与访问日期）、已核验事实清单、access-method 说明（三站点直取均 403）与显式的 待核实 登记。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 官方来源（URL 与访问日期）、已核验事实清单、access-method 说明与显式的 待核实 登记。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 官方在线入口，加上五道作者侧核验（轮次/时钟、格式、匿名、重投、artifact/部署）。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 五篇 venue-verified 的 SenSys Test-of-Time 论文，覆盖五类贡献，每篇带 self-check，并附 directed-diffusion / Glossy / TinyDB 误引护栏。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 一个虚构的 batteryless 分类器论文的摘要与引言，重写为 SenSys 测得行为 叙事，before → after。 |
@@ -88,9 +87,11 @@ claude plugin install sensys-skills
 
 - **SenSys 2026**（首个合并版）于 **2026 年 5 月 11-14 日在法国 Saint-Malo** 举办，程序已完成，
   proceedings 已入 ACM DL。
-- **SenSys 2027** 定于 **2027 年 5 月 10-13 日在美国纽约市**，经 `sensys27.hotcrp.com` 投稿；
-  **第一轮截止为 June 6, AoE**。第二轮截止与通知日期在核实前记为 待核实。
-- 格式（2027）：full **≤ 12 页**、short **≤ 6 页**，**references 与 appendices 不限量**且在页数
+- **SenSys 2027** 定于 **2027 年 5 月 17-20 日在美国科罗拉多州 Boulder**。两轮论文截止均已过：
+  **2026 年 6 月 5 日**（`sensys27.hotcrp.com`）与 **2026 年 11 月 5 日**
+  （`sensys27nov.hotcrp.com`），均为 AoE；第二轮结果定于 2027 年 1 月 28 日。截至 2026-12-27，
+  SenSys 2028 的 call 尚未发布。
+- 格式（2027）：full **≤ 12 页**、short **≤ 6 页**，9-pt `acmart` `sigconf`，**references 与 appendices 不限量**且在页数
   上限之外；HotCRP 上 **double-blind**，artifact 链接匿名。
 - Artifact evaluation 提供三枚 **ACM 徽章**；**SenSys Test-of-Time** 奖锚定经典。
 
@@ -98,11 +99,12 @@ claude plugin install sensys-skills
 
 全包始终区分三类陈述：
 
-1. **已核验的周期事实**——可溯源到 source map 编号来源（合并、双截止日期模型、12/6 页格式、
-   June 6 第一轮截止）。
-2. **转述事实**——仅由单一渲染承载并如实标注（如 2026 具体子截止日期、2027 通知时点）。
-3. **待核实 项**——显式标注并以问句表述（第二轮截止、2026/2027 chairs、模板几何、
-   ethics/AI-use 措辞）。
+1. **已核验的周期事实**——可溯源到 source map 编号来源（合并、双截止日期模型及其日期、12/6 页格式、
+   模板、ethics 与 AI-use 规则）。
+2. **转述事实**——仅由单一二手来源承载并如实标注（如 2027 年 3 月 30 日的 camera-ready 日期，仅见于
+   CPS-IoT Week 站点）。
+3. **待核实 项**——显式标注并以问句表述（SenSys 2028 的所有日期与规则、APC 金额、第二轮录用论文的
+   artifact 日期）。
 
 在 skills 任何位置把第 2、3 类当作第 1 类呈现即为 bug，须对照官方页面修正。
 
@@ -112,7 +114,7 @@ claude plugin install sensys-skills
   当年 CFP 与对应 HotCRP `/deadlines` 页。
 - 截止是 **AoE**，逐位作者换算，切勿沿用旧的本地换算。
 - **合并口径**是新变化——重新确认你的贡献仍应投 SenSys，而非其社区带着不同预期加入合并的另一会议。
-- Chairs 每届轮换，2026/2027 委员会姓名未能干净取得——署名前请查委员会页。
+- Chairs 每届轮换，source map 已列出 2027 届 chairs；引用之后各届姓名前请查委员会页。
 - 新增 exemplar 必须通过
   [`resources/exemplars/library.md`](resources/exemplars/library.md) 末尾的 venue 核验流程；传感
   领域最著名的论文最常被错分到 MobiCom、NSDI、IPSN。

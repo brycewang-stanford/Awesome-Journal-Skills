@@ -19,7 +19,7 @@ A Nature Geoscience Article carries **4–6 display items** (figures and/or tabl
 
 - **Lead figure (Fig. 1)** — conveys the headline advance at a glance. A reader skimming should grasp the result, and ideally its uncertainty, from this figure plus its caption alone. Often a map or cross-section that situates the study *and* shows the key signal.
 - **Supporting figures** — each makes exactly one additional point (a mechanism, a dependence, a data–model comparison, a time series with error envelope).
-- **Everything else** — extended maps, all model members, secondary proxies, raw traces → Supplementary Information (Fig. Sn).
+- **Everything else** — extended maps, all model members, secondary proxies, raw traces → Extended Data (at most 10 items) or Supplementary Information.
 
 If a display item does not advance the single headline result or one essential support, move it to SI.
 
@@ -84,4 +84,4 @@ If a display item does not advance the single headline result or one essential s
 【Next】ngeo-supplementary (SI) or ngeo-length-management (fit limit)
 ```
 
-> Display-item counts, figure specs, and colormap guidance are durable in spirit but specific in detail — verify current Nature Geoscience figure rules on the official author pages (Checked: 2026-07-16).
+> Display-item counts, figure specs, and colormap guidance are durable in spirit but specific in detail — verify current Nature Geoscience figure rules on the official author pages (re-verified 2026-12-27).

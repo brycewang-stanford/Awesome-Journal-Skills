@@ -4,99 +4,99 @@
 
 A conference pack's facts belong to one **edition**, not to a standing masthead. `.maintenance/FRESHNESS.md` records when each source map was last re-read; this records **which edition it was re-read about**, which is the half that goes wrong silently — a pack can be a month old, accurate, and entirely about a cycle that has already closed.
 
-The `edition` column is the newest year the source map states for its own venue, and `month` the latest month it names alongside that year (blank where it names none). Both are parsed from the pack's own prose. **Status is not stored here** — it depends on today's date, and this file has to stay byte-stable for CI. Run the tool to see it.
+The `edition` column is the newest year the source map states for its own venue, and `month` the latest month it names alongside that year (blank where it names none). Both are parsed from the pack's own prose. `Rules` is the edition the machine-readable rules block names for itself (blank where it names no year): where it is older than `edition`, the next edition is announced but the rules preflight applies are still the last published call's. **Status is not stored here** — it depends on today's date, and this file has to stay byte-stable for CI. Run the tool to see it.
 
 **90 conference packs.**
 
-| Pack | Venue writes | Edition | Month | Retired | Note |
-|---|---|---:|---:|---|---|
-| IPSN-Skills | IPSN | 2024 | 5 | yes | — |
-| COLM-Skills | COLM | 2026 | 10 | no | — |
-| CoNEXT-Skills | CoNEXT | 2026 | 12 | no | — |
-| EMNLP-Skills | EMNLP | 2026 | 10 | no | — |
-| NeurIPS-Skills | NeurIPS | 2026 | 12 | no | — |
-| SoCC-Skills | SoCC | 2026 | 11 | no | — |
-| UAI-Skills | UAI | 2026 | 8 | no | — |
-| AAAI-Skills | AAAI | 2027 | 2 | no | — |
-| AAMAS-Skills | AAMAS | 2027 | 5 | no | — |
-| ACL-Skills | ACL | 2027 | 8 | no | — |
-| ACM-CCS-Skills | CCS | 2027 | 10 | no | — |
-| ACM-MM-Skills | ACM MM | 2027 | 11 | no | — |
-| AISTATS-Skills | AISTATS | 2027 | 5 | no | — |
-| ASE-Skills | ASE | 2027 | 10 | no | — |
-| ASPLOS-Skills | ASPLOS | 2027 | 4 | no | — |
-| ATC-Skills | ATC | 2027 | 6 | no | — |
-| CAV-Skills | CAV | 2027 | 7 | no | — |
-| CHI-Skills | CHI | 2027 | 5 | no | — |
-| CIKM-Skills | CIKM | 2027 | — | no | — |
-| COLT-Skills | COLT | 2027 | 6 | no | — |
-| CVPR-Skills | CVPR | 2027 | 6 | no | — |
-| CoRL-Skills | CoRL | 2027 | — | no | — |
-| EACL-Skills | EACL | 2027 | 3 | no | — |
-| ECAI-Skills | ECAI | 2027 | 10 | no | — |
-| EDBT-Skills | EDBT | 2027 | — | no | — |
-| FAST-Skills | FAST | 2027 | 2 | no | — |
-| FAccT-Skills | FAccT | 2027 | 6 | no | — |
-| FOCS-Skills | FOCS | 2027 | 11 | no | — |
-| FSE-Skills | FSE | 2027 | 7 | no | — |
-| HPCA-Skills | HPCA | 2027 | 3 | no | — |
-| HRI-Skills | HRI | 2027 | 3 | no | — |
-| ICALP-Skills | ICALP | 2027 | 7 | no | — |
-| ICASSP-Skills | ICASSP | 2027 | 5 | no | — |
-| ICCV-Skills | ICCV | 2027 | 10 | no | — |
-| ICDM-Skills | ICDM | 2027 | 11 | no | — |
-| ICDT-Skills | ICDT | 2027 | 4 | no | — |
-| ICLR-Skills | ICLR | 2027 | 4 | no | — |
-| ICML-Skills | ICML | 2027 | 8 | no | — |
-| ICRA-Skills | ICRA | 2027 | 5 | no | — |
-| ICSME-Skills | ICSME | 2027 | 9 | no | — |
-| IJCAI-Skills | IJCAI | 2027 | 8 | no | — |
-| IMC-Skills | IMC | 2027 | 10 | no | — |
-| INFOCOM-Skills | INFOCOM | 2027 | 5 | no | — |
-| IROS-Skills | IROS | 2027 | 9 | no | — |
-| ISCA-Skills | ISCA | 2027 | 6 | no | — |
-| ISSTA-Skills | ISSTA | 2027 | 9 | no | — |
-| ITCS-Skills | ITCS | 2027 | — | no | — |
-| KDD-Skills | KDD | 2027 | 8 | no | — |
-| MICRO-Skills | MICRO | 2027 | 6 | no | — |
-| MLSys-Skills | MLSys | 2027 | — | no | — |
-| MobiCom-Skills | MobiCom | 2027 | 10 | no | — |
-| MobiSys-Skills | MobiSys | 2027 | 6 | no | — |
-| NAACL-Skills | NAACL | 2027 | 6 | no | — |
-| OOPSLA-Skills | OOPSLA | 2027 | 10 | no | — |
-| OSDI-Skills | OSDI | 2027 | 7 | no | — |
-| PLDI-Skills | PLDI | 2027 | — | no | — |
-| PODC-Skills | PODC | 2027 | 6 | no | — |
-| PODS-Skills | PODS | 2027 | 6 | no | — |
-| POPL-Skills | POPL | 2027 | 1 | no | — |
-| PPoPP-Skills | PPoPP | 2027 | 3 | no | — |
-| PerCom-Skills | PerCom | 2027 | 3 | no | — |
-| RSS-Skills | RSS | 2027 | 7 | no | — |
-| RecSys-Skills | RecSys | 2027 | 8 | no | — |
-| SIGCOMM-Skills | SIGCOMM | 2027 | 8 | no | — |
-| SIGGRAPH-Skills | SIGGRAPH | 2027 | 11 | no | — |
-| SIGIR-Skills | SIGIR | 2027 | 7 | no | — |
-| SIGMETRICS-Skills | SIGMETRICS | 2027 | 6 | no | — |
-| SODA-Skills | SODA | 2027 | 1 | no | — |
-| SOSP-Skills | SOSP | 2027 | — | no | — |
-| STOC-Skills | STOC | 2027 | — | no | — |
-| SenSys-Skills | SenSys | 2027 | 5 | no | — |
-| TACAS-Skills | TACAS | 2027 | 4 | no | — |
-| The-Web-Conference-Skills | The Web Conference | 2027 | — | no | — |
-| UIST-Skills | UIST | 2027 | 10 | no | — |
-| VIS-Skills | VIS | 2027 | 11 | no | — |
-| WACV-Skills | WACV | 2027 | 1 | no | — |
-| WSDM-Skills | WSDM | 2027 | 2 | no | — |
-| CSCW-Skills | CSCW | 2028 | — | no | — |
-| DAC-Skills | DAC | 2028 | — | no | — |
-| ECCV-Skills | ECCV | 2028 | — | no | — |
-| EuroSys-Skills | EuroSys | 2028 | — | no | — |
-| ICDE-Skills | ICDE | 2028 | — | no | — |
-| ICSE-Skills | ICSE | 2028 | 5 | no | — |
-| IEEE-SP-Skills | S&P | 2028 | — | no | — |
-| INTERSPEECH-Skills | INTERSPEECH | 2028 | 9 | no | — |
-| NDSS-Skills | NDSS | 2028 | — | no | — |
-| NSDI-Skills | NSDI | 2028 | — | no | — |
-| SIGMOD-Skills | SIGMOD | 2028 | 6 | no | — |
-| USENIX-Security-Skills | USENIX Security | 2028 | — | no | — |
-| VLDB-Skills | VLDB | 2028 | 9 | no | — |
+| Pack | Venue writes | Edition | Month | Rules | Retired | Note |
+|---|---|---:|---:|---:|---|---|
+| IPSN-Skills | IPSN | 2024 | 5 | 2024 | yes | — |
+| NeurIPS-Skills | NeurIPS | 2026 | 12 | 2026 | no | — |
+| AAAI-Skills | AAAI | 2027 | 2 | 2027 | no | — |
+| ACL-Skills | ACL | 2027 | 8 | 2027 | no | — |
+| ACM-CCS-Skills | CCS | 2027 | 10 | 2026 | no | — |
+| ACM-MM-Skills | ACM MM | 2027 | 11 | 2026 | no | — |
+| AISTATS-Skills | AISTATS | 2027 | 5 | — | no | — |
+| ASE-Skills | ASE | 2027 | 10 | 2027 | no | — |
+| ATC-Skills | ATC | 2027 | 6 | 2027 | no | — |
+| CAV-Skills | CAV | 2027 | 7 | 2027 | no | — |
+| CHI-Skills | CHI | 2027 | 5 | 2027 | no | — |
+| CIKM-Skills | CIKM | 2027 | — | 2026 | no | — |
+| COLM-Skills | COLM | 2027 | — | 2026 | no | — |
+| COLT-Skills | COLT | 2027 | 6 | — | no | — |
+| CVPR-Skills | CVPR | 2027 | 6 | 2027 | no | — |
+| CoNEXT-Skills | CoNEXT | 2027 | 12 | 2027 | no | — |
+| CoRL-Skills | CoRL | 2027 | — | 2026 | no | — |
+| EACL-Skills | EACL | 2027 | 3 | 2027 | no | — |
+| ECAI-Skills | ECAI | 2027 | 10 | — | no | — |
+| EMNLP-Skills | EMNLP | 2027 | 12 | 2026 | no | — |
+| FAccT-Skills | FAccT | 2027 | 6 | 2027 | no | — |
+| FOCS-Skills | FOCS | 2027 | 11 | 2026 | no | — |
+| FSE-Skills | FSE | 2027 | 7 | 2027 | no | — |
+| ICALP-Skills | ICALP | 2027 | 7 | 2027 | no | — |
+| ICCV-Skills | ICCV | 2027 | 10 | — | no | — |
+| ICDM-Skills | ICDM | 2027 | 11 | 2026 | no | — |
+| ICLR-Skills | ICLR | 2027 | 4 | 2027 | no | — |
+| ICML-Skills | ICML | 2027 | 8 | 2027 | no | — |
+| ICSME-Skills | ICSME | 2027 | 9 | — | no | — |
+| IJCAI-Skills | IJCAI | 2027 | 8 | 2027 | no | — |
+| IMC-Skills | IMC | 2027 | 10 | — | no | — |
+| IROS-Skills | IROS | 2027 | 9 | 2026 | no | — |
+| ISSTA-Skills | ISSTA | 2027 | 9 | 2027 | no | — |
+| KDD-Skills | KDD | 2027 | 8 | 2027 | no | — |
+| MICRO-Skills | MICRO | 2027 | 6 | 2026 | no | — |
+| MobiCom-Skills | MobiCom | 2027 | 10 | 2027 | no | — |
+| MobiSys-Skills | MobiSys | 2027 | 6 | 2027 | no | — |
+| NAACL-Skills | NAACL | 2027 | 6 | 2027 | no | — |
+| OOPSLA-Skills | OOPSLA | 2027 | 10 | 2027 | no | — |
+| OSDI-Skills | OSDI | 2027 | 7 | 2027 | no | — |
+| PODC-Skills | PODC | 2027 | 6 | 2026 | no | — |
+| RSS-Skills | RSS | 2027 | 7 | 2027 | no | — |
+| RecSys-Skills | RecSys | 2027 | 8 | — | no | — |
+| SIGCOMM-Skills | SIGCOMM | 2027 | 8 | 2027 | no | — |
+| SIGGRAPH-Skills | SIGGRAPH | 2027 | 11 | 2026 | no | — |
+| SIGIR-Skills | SIGIR | 2027 | 7 | 2027 | no | — |
+| SoCC-Skills | SoCC | 2027 | — | 2026 | no | — |
+| UAI-Skills | UAI | 2027 | 8 | 2027 | no | — |
+| UIST-Skills | UIST | 2027 | 10 | 2026 | no | — |
+| VIS-Skills | VIS | 2027 | 11 | 2026 | no | — |
+| AAMAS-Skills | AAMAS | 2028 | — | 2027 | no | — |
+| ASPLOS-Skills | ASPLOS | 2028 | — | 2027 | no | — |
+| CSCW-Skills | CSCW | 2028 | — | 2027 | no | — |
+| DAC-Skills | DAC | 2028 | — | 2027 | no | — |
+| ECCV-Skills | ECCV | 2028 | — | 2026 | no | — |
+| EDBT-Skills | EDBT | 2028 | — | 2027 | no | — |
+| EuroSys-Skills | EuroSys | 2028 | — | 2027 | no | — |
+| FAST-Skills | FAST | 2028 | 2 | 2028 | no | — |
+| HPCA-Skills | HPCA | 2028 | — | 2027 | no | — |
+| HRI-Skills | HRI | 2028 | 9 | 2027 | no | — |
+| ICASSP-Skills | ICASSP | 2028 | 5 | 2027 | no | — |
+| ICDE-Skills | ICDE | 2028 | — | 2027 | no | — |
+| ICDT-Skills | ICDT | 2028 | — | 2027 | no | — |
+| ICRA-Skills | ICRA | 2028 | 9 | 2027 | no | — |
+| ICSE-Skills | ICSE | 2028 | 5 | 2028 | no | — |
+| IEEE-SP-Skills | S&P | 2028 | — | 2027 | no | — |
+| INFOCOM-Skills | INFOCOM | 2028 | — | 2027 | no | — |
+| INTERSPEECH-Skills | INTERSPEECH | 2028 | 9 | 2027 | no | — |
+| ISCA-Skills | ISCA | 2028 | — | 2027 | no | — |
+| ITCS-Skills | ITCS | 2028 | — | 2027 | no | — |
+| MLSys-Skills | MLSys | 2028 | — | 2027 | no | — |
+| NDSS-Skills | NDSS | 2028 | — | 2027 | no | — |
+| NSDI-Skills | NSDI | 2028 | — | 2027 | no | — |
+| PLDI-Skills | PLDI | 2028 | — | 2027 | no | — |
+| PODS-Skills | PODS | 2028 | 6 | 2028 | no | — |
+| POPL-Skills | POPL | 2028 | — | 2027 | no | — |
+| PPoPP-Skills | PPoPP | 2028 | — | 2027 | no | — |
+| PerCom-Skills | PerCom | 2028 | — | 2027 | no | — |
+| SIGMETRICS-Skills | SIGMETRICS | 2028 | — | 2027 | no | — |
+| SIGMOD-Skills | SIGMOD | 2028 | 6 | 2028 | no | — |
+| SODA-Skills | SODA | 2028 | 7 | 2027 | no | — |
+| SOSP-Skills | SOSP | 2028 | — | 2026 | no | — |
+| STOC-Skills | STOC | 2028 | — | 2027 | no | — |
+| SenSys-Skills | SenSys | 2028 | 11 | 2027 | no | — |
+| TACAS-Skills | TACAS | 2028 | 4 | 2027 | no | — |
+| The-Web-Conference-Skills | The Web Conference | 2028 | — | 2027 | no | — |
+| USENIX-Security-Skills | USENIX Security | 2028 | — | 2027 | no | — |
+| VLDB-Skills | VLDB | 2028 | 9 | 2027 | no | — |
+| WACV-Skills | WACV | 2028 | — | 2027 | no | — |
+| WSDM-Skills | WSDM | 2028 | 8 | 2027 | no | — |

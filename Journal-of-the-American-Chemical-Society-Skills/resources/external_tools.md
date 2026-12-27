@@ -17,7 +17,7 @@ inorganic, catalysis, materials, physical, analytical, or biological chemistry.
 | ICSD | Inorganic crystal structures | For inorganic/extended solids |
 | Protein Data Bank (PDB) | Macromolecular / protein–ligand structures | For biological chemistry; obtain PDB ID |
 | BMRB | Biomolecular NMR data | For biomolecular NMR assignments |
-| ORCID | Author identifier | Increasingly expected; link in Paragon Plus |
+| ORCID | Author identifier | Submitting authors must have a validated ORCID iD by the revision stage; link it in the ACS Publishing Center profile, do not type iDs into the manuscript |
 | Crossref / DOI | Cite datasets and prior work | Use DOIs for data and software citations |
 
 ## 2. Characterization platforms (data you must report)
@@ -67,13 +67,13 @@ inorganic, catalysis, materials, physical, analytical, or biological chemistry.
 | EndNote | ACS output styles bundled; verify against current ACS guidelines |
 | Mendeley / Papers | ACS style available |
 
-JACS follows the **ACS numbered citation style** (superscript numbers; references in citation order). Use the *ACS Style Guide* conventions for author lists, abbreviated journal titles, and DOIs.
+JACS follows the **ACS numbered citation style** (superscript numbers; references in citation order). Use the *ACS Style Guide* conventions for author lists, abbreviated journal titles, and DOIs. JACS requires **article titles** in the reference list.
 
 ## 7. Submission system and manuscript prep
 
-- **ACS Paragon Plus** is the submission portal for JACS.
-- Manuscript: ACS provides Word and LaTeX templates; main text + a separate **Supporting Information** PDF + CIFs.
-- Graphics: a **Table of Contents (TOC) / abstract graphic** is required; follow ACS size and content rules.
+- **ACS Publishing Center** (ACS ID login) is the submission portal named in the current JACS guidelines; they no longer mention Paragon Plus.
+- Manuscript: ACS provides Word and LaTeX templates (strongly encouraged for Articles, not required); main text + a separate **Supporting Information** PDF + CIFs.
+- Graphics: a **Table of Contents (TOC) / abstract graphic** is required; no larger than 3.25 in × 1.75 in (8.25 × 4.45 cm), on the last page of the manuscript file; AI-generated images are not accepted for it.
 - Cover letter: required; states the advance and why it fits JACS (see `jacs-cover-letter`).
 
 ## 8. Reproducibility and integrity
@@ -88,8 +88,8 @@ JACS follows the **ACS numbered citation style** (superscript numbers; reference
 | Site | Purpose |
 |------|---------|
 | https://pubs.acs.org/journal/jacsat | JACS journal home |
-| ACS Paragon Plus | Manuscript submission |
-| ACS Author Guidelines (JACS) | Scope, formats, characterization and SI policy |
+| ACS Publishing Center | Manuscript submission |
+| https://researcher-resources.acs.org/publish/author_guidelines?coden=jacsat | ACS Author Guidelines (JACS): scope, formats, characterization and SI policy |
 | https://www.ccdc.cam.ac.uk | Crystal-structure deposition (CCDC) |
 | ACS Style Guide | Citation and nomenclature conventions |
 | ORCID.org | Author identifiers |

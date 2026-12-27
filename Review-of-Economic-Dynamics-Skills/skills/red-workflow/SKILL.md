@@ -25,7 +25,7 @@ description: Use when mapping the end-to-end lifecycle of a Review of Economic D
 8. **Stage replication** — Build the data/code archive early; RED's policy is code-first. → `red-replication-and-data-policy`
 9. **Understand review** — Desk screen, single-anonymized, ≥2 reviewers when sent out; plan around fast-review norms without assuming a guaranteed decision date. → `red-review-process`
 10. **Submit** — Pay the USD 195 fee (USD 100 all-student), submit via ScienceDirect / Editorial Manager. → `red-submission`
-11. **Revise** — Response-to-referees after an R&R; resubmissions are fee-exempt. → `red-rebuttal`
+11. **Revise** — Response-to-referees after an R&R; the first invited resubmission pays a new fee, later ones are free. → `red-rebuttal`
 
 ## Anti-patterns
 

@@ -16,10 +16,11 @@ resubmission.
 Before scheduling anything, pin down against the live CFP and HotCRP `/deadlines` page:
 
 - **Which deadline** you are targeting (first or second) and **which edition it feeds**. As of
-  2026-07-09 the open gate is **SenSys 2027** (New York, May 10-13, 2027), with a **first-round
-  deadline of June 6, AoE**; the second-round deadline is **待核实**.
+  2026-12-27 **both SenSys 2027 deadlines have passed** (Boulder, Colorado, May 17-20, 2027): papers
+  were due June 5, 2026 and November 5, 2026, AoE, and second-deadline results are due
+  January 28, 2027. The next gate is SenSys 2028, whose call is not published; do not project dates.
 - The **AoE** cutoff, converted per coauthor.
-- Whether an **abstract-registration** step precedes the paper upload this edition.
+- The **abstract-registration** date. For 2027 it was one week before each paper deadline.
 
 Treat the numbers here as a 2026-27 snapshot; the live page controls.
 

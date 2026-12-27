@@ -10,8 +10,8 @@ systems constrain each other — the CFP spans **systems for ML** (training, inf
 serving, compilers, runtimes, specialized hardware, hardware-efficient methods,
 benchmarks and tooling) and **ML for systems** (learned scheduling, LLM-driven hardware
 design and system optimization), plus adjacent lanes like federated learning, compound AI
-and agent systems, privacy/security for ML, and data preparation (2026 topics list,
-verified 2026-07-08). Fit failures here are usually routing failures: strong work aimed
+and agent systems, privacy/security for ML, and data preparation (2027 topics list,
+verified 2026-12-27). Fit failures here are usually routing failures: strong work aimed
 at the wrong reviewer pool.
 
 ## The co-design test
@@ -52,12 +52,13 @@ at a general systems venue; pure ML novelty measured for speed belongs at an ML 
 - The contribution survives this compression: *"We observed [ML property]; therefore we
   built [mechanism]; which yields [measured system payoff] at [stated cost]."*
 
-## Track choice within MLSys (2026 structure)
+## Track choice within MLSys (2026 and 2027 structure)
 
 - **Research track**: previously unpublished ideas, full double-blind, novelty judged
   against both literatures.
 - **Industrial track**: built-at-scale systems, design methodology and detailed
-  benchmarks required, novelty not required, company identity may remain visible.
+  benchmarks required, novelty not required, company identity may remain visible. The first
+  author and the majority of authors must be from industry, and the system must be real.
   Choosing it for a paper whose real asset is a clever new mechanism undersells the
   mechanism; choosing research track for a deployment report gets it rejected for
   novelty. Route by the paper's strongest honest asset.
@@ -79,7 +80,7 @@ If the metric line is blank              -> not ready for any venue; measure fir
 - Check the current cycle's topics list before finalizing — the venue's emphasis has
   drifted fast (the 2026 list added compound AI/agent systems and LLM-driven hardware
   design; assume continued drift).
-- Consider the calendar honestly: MLSys is annual (October deadline in the 2026 cycle).
+- Consider the calendar honestly: MLSys is annual (October 30 deadline in the 2026 and 2027 cycles).
   If the project peaks in March, a systems venue with a nearer deadline may serve the
   work better than a seven-month hold.
 

@@ -38,15 +38,17 @@ NM&S's constraints differ from a single-field or a quantitative-comm journal:
 | Premium on        | A portable concept/mechanism + interdisciplinary significance                          | A platform case study with no travelling idea is off-fit          |
 | Methods           | Qualitative, critical/theoretical, content/discourse, computational, mixed — judged on own terms | Don't force a regression template onto interpretive work |
 | Publisher         | **SAGE** (ISSN 1461-4448 / 1461-7315)                                                   | Submitted via **Sage Track**, `mc.manuscriptcentral.com/nms` |
-| Review model      | **Anonymized workflow** — masked manuscript + separate title page                       | Follow the detailed SAGE anonymization instructions                |
-| Length            | **~8,000-word target** — *all text incl. notes, references, tables, and charts*        | References and tables count; a few hundred over may mean no review |
-| Abstract          | **150 words**, unstructured; **≥4 keywords**                                           | Concise purpose + approach + findings                              |
+| Cover letter      | **Mandatory** — fit with the aims, **AI-use disclosure at every stage**, word count     | Missing AI disclosure is an avoidable return                     |
+| Review model      | **Double-anonymized** — masked manuscript + separate title page                         | Follow the detailed SAGE anonymization instructions                |
+| Article types     | **Original research articles only** — no review articles, book reviews, or special-issue proposals | Re-route review essays elsewhere |
+| Length            | **8,000 words maximum/target** — *all text incl. notes, references, tables, and charts* | References and tables count; more than a few hundred over is not considered |
+| Abstract          | **150 words**, unstructured; **4–10 keywords**                                         | Concise purpose + approach + findings                              |
 | Referencing       | **SAGE Harvard** (author-date)                                                         | Specific house citation style                                     |
 | Ethics & data     | **SAGE/COPE** ethics + data-availability statement; **online/platform-data ethics**    | Consent, anonymization, scraping & ToS matter                     |
 
-> **Official basis checked 2026-06-20** — facts are anchored to SAGE's NM&S author instructions,
-> journal home, and editorial-board pages. Live Sage Track prompts, editor transition details, and
-> optional open-access fees can change; verify those at upload or acceptance.
+> **Official basis checked 2026-12-27** — facts are anchored to SAGE's NM&S author instructions (archived
+> 2026-12-18). The guidelines changed under the new editors; live Sage Track prompts, masthead details,
+> and optional open-access fees can change again; verify those at upload or acceptance.
 
 ---
 
@@ -138,7 +140,7 @@ newms-rebuttal
 ## What This Repo Does Not Do
 
 - It does not write a submittable manuscript for you
-- It does not simulate any specific editor's or reviewer's taste (note the 2026 editorial transition)
+- It does not simulate any specific editor's or reviewer's taste (note the new editors since July 2026)
 - It does not hard-code volatile metadata beyond sourced facts; verify Sage Track prompts, editor changes, and optional OA charges on live SAGE pages
 - It does not decide whether your question is of broad interdisciplinary significance — that is the researcher's call
 

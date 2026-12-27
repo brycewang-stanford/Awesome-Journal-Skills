@@ -11,7 +11,7 @@ lightweight double-blind LIPIcs submission whose central claims are fully proved
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | See a before-to-after abstract/introduction rewrite for a **new-model** theory paper, executing the ITCS "innovation-first" arc. Illustrative fictional paper; no policy invented. |
 | [`exemplars/library.md`](exemplars/library.md) | Benchmark against real, verified ITCS/ICS papers across conceptual-contribution shapes, and avoid sibling-venue confusion with STOC, FOCS, SODA, CCC, and TCC. |
 | [`official-source-map.md`](official-source-map.md) | Confirm the current-cycle ITCS deadline, format, review model, LIPIcs publication, and conceptual-novelty ethos before giving submission-ready advice. |
-| [`external_tools.md`](external_tools.md) | Open the official ITCS, HotCRP, LIPIcs/DROPS, and preprint surfaces, plus the cross-check sources for when the gateway blocks a direct fetch. |
+| [`external_tools.md`](external_tools.md) | Open the official ITCS, HotCRP, LIPIcs/DROPS, and preprint surfaces, plus the cross-check sources. |
 | [`code/README.md`](code/README.md) | Understand why this pure-theory pack ships **no code kit**, and the proof-checkability passes that replace an artifact/reproducibility package. |
 
 ## Scope Note

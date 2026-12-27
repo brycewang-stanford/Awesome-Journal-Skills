@@ -24,14 +24,17 @@ import unittest
 
 from . import context  # noqa: F401  (import for the sys.path side effect)
 
-from cycle_audit import edition_years, is_retired, latest_stated_month, status_of
+from cycle_audit import (
+    edition_years, is_retired, latest_stated_month, rules_edition, rules_lag, status_of,
+)
 
 TODAY = dt.date(2026, 8, 26)
 
 
-def record(edition, month=None, retired=False):
+def record(edition, month=None, retired=False, verified=None, rules=None):
     return {"pack": "X-Skills", "alias": "X", "edition": edition,
-            "month": month, "retired": retired, "note": ""}
+            "month": month, "retired": retired, "note": "",
+            "verified": verified, "rules_edition": rules}
 
 
 class TestEditionYears(unittest.TestCase):
@@ -189,6 +192,44 @@ class TestStatusOf(unittest.TestCase):
         # The second guard on the misreading above: whatever the prose says, a venue
         # with a 2027 edition has not stopped running.
         self.assertEqual(status_of(record(2027, retired=True), TODAY), "current")
+
+    def test_a_past_edition_rechecked_recently_is_awaiting_the_next_call(self):
+        # On January 1 every "2026" pack becomes a past edition overnight. One re-read
+        # in December with no 2027 call published has nothing to update.
+        self.assertEqual(status_of(record(2026, verified=dt.date(2026, 12, 27)),
+                                   dt.date(2027, 1, 1)), "awaiting")
+
+    def test_the_grace_runs_out(self):
+        self.assertEqual(status_of(record(2026, verified=dt.date(2026, 12, 27)),
+                                   dt.date(2027, 3, 1)), "stale")
+
+    def test_the_grace_would_not_have_excused_issue_3(self):
+        # AAAI-Skills was 65 days old and one whole cycle behind.
+        today = dt.date(2027, 1, 10)
+        self.assertEqual(status_of(record(2026, verified=today - dt.timedelta(days=65)),
+                                   today), "stale")
+
+    def test_a_long_past_edition_is_stale_however_recently_it_was_read(self):
+        self.assertEqual(status_of(record(2023, verified=TODAY), TODAY), "stale")
+
+
+class TestRulesEdition(unittest.TestCase):
+    @staticmethod
+    def block(venue):
+        return ('FOCS 2027 meets in San Diego.\n```json\n{"schema": "ajs-preflight-rules/1", '
+                '"venue": "%s", "rules": {}}\n```\n' % venue)
+
+    def test_reads_the_blocks_own_label_not_the_prose(self):
+        self.assertEqual(rules_edition(self.block("FOCS 2026"), ("FOCS",)), 2026)
+
+    def test_a_block_without_a_year_or_no_block_is_unknown(self):
+        self.assertIsNone(rules_edition(self.block("FOCS"), ("FOCS",)))
+        self.assertIsNone(rules_edition("FOCS 2027", ("FOCS",)))
+
+    def test_lag_needs_both_years_and_an_older_rules_edition(self):
+        self.assertTrue(rules_lag(record(2027, rules=2026)))
+        self.assertFalse(rules_lag(record(2027, rules=2027)))
+        self.assertFalse(rules_lag(record(2027)))
 
 
 if __name__ == "__main__":

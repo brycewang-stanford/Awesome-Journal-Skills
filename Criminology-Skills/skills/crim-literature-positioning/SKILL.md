@@ -1,6 +1,6 @@
 ---
 name: crim-literature-positioning
-description: Use when positioning a Criminology (ASC / Wiley) manuscript against the literature so it reads as a contribution to the field's live debates, not a citation pile. Criminology readers expect engagement with the relevant theoretical tradition and the closest prior empirical work across the field's many disciplines. Stakes the contribution; it does not write the lit review.
+description: Use when positioning a Criminology (ASC; Wiley through 2026, Taylor & Francis from January 2027) manuscript against the literature so it reads as a contribution to the field's live debates, not a citation pile. Criminology readers expect engagement with the relevant theoretical tradition and the closest prior empirical work across the field's many disciplines. Stakes the contribution; it does not write the lit review.
 ---
 
 # Literature Positioning (crim-literature-positioning)

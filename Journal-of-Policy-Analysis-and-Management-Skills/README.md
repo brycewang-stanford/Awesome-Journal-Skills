@@ -6,7 +6,7 @@
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Journal](https://img.shields.io/badge/journal-JPAM-8a5a12)](https://onlinelibrary.wiley.com/journal/15206688)
-[![Field](https://img.shields.io/badge/field-Public%20Policy-1f6feb)](https://www.appam.org/news/jpam/)
+[![Field](https://img.shields.io/badge/field-Public%20Policy-1f6feb)](https://www.appam.org/news-publications/jpam/)
 [![Claude Code](https://img.shields.io/badge/agent-Claude%20Code-cc785c)](https://github.com/anthropics/claude-code)
 
 English | [简体中文](README.zh-CN.md)
@@ -25,9 +25,9 @@ or program effect** (RCT, DiD/event-study, RD, IV, synthetic control), **cost-be
 analysis, a **policy implication stated without overclaiming**, **double-blind** preparation, the **APPAM
 membership-or-fee** requirement, and an **archived replication package** so results can be reproduced.
 
-> **Official basis checked 2026-06-20** — facts are anchored to APPAM's JPAM pages, Wiley's journal /
-> author routes, Wiley 2026 editor-note search renderings, and the RePEc `wly:jpamgt` record. Live
-> submission prompts can change, so verify portal prompts and file metadata in Wiley Research Exchange.
+> **Official basis checked 2026-12-27** — facts are anchored to APPAM's JPAM pages, Wiley's author
+> guidelines (read through search renderings), the JPAM Style Guide, and the RePEc `wly:jpamgt` record. Live
+> submission prompts can change, so verify portal prompts and file metadata in Wiley Authors.
 
 ---
 
@@ -41,22 +41,22 @@ JPAM's constraints differ from a field economics journal or a public-management 
 | Premium on            | **Credible causal identification** of a policy/program effect                  | Selection-on-observables rarely clears the bar                   |
 | Distinctive layer     | **Cost-benefit + distributional** analysis — who gains, who pays               | An estimate alone is not enough; "should we do it?" matters       |
 | House voice           | A **clear policy implication, without overclaiming**                           | Calibrate the claim to the estimand; name the limits             |
-| Publisher / owner     | **Wiley** / **APPAM**                                                          | Submitted through Wiley Authors / **Research Exchange**          |
-| Review model          | **Double-blind / anonymized preflight**                                        | Anonymize the manuscript; keep a separate title page ready       |
+| Publisher / owner     | **Wiley** / **APPAM**                                                          | Submitted through **Wiley Authors**                              |
+| Review model          | **Double-blind**                                                               | Anonymize the manuscript; supply a separate title page file      |
 | Submission gate       | **APPAM membership OR a submission fee** (waivers available)                   | Members free; non-members **USD 100 professional / USD 40 student** |
-| Transparency          | **Archive data + code; data-availability statement**                          | Plan early for restricted administrative data                    |
+| Transparency          | **Publication contingent on archived data + code**; data-availability statement | Plan early for restricted administrative data                    |
 | Distinctive forum     | **Point/Counterpoint** (invited, not peer-reviewed) + Policy Insights          | Choose the right article type up front                           |
 
-Volatile specifics change. The source map separates confirmed APPAM/Wiley facts from live Research
-Exchange prompts that must be checked at upload.
+Volatile specifics change. The source map separates confirmed APPAM/Wiley facts from items that must
+be checked at upload.
 
 ### Article types
 
 - **Feature Research Articles** — full, credibly identified policy evaluations (the core format).
 - **Methods for Policy Analysis** — methodological advances for policy analysts (peer-reviewed).
-- **Policy Retrospectives** — reflective look-backs at a policy or literature.
+- **Policy Retrospectives** — review and synthesis of an area of policy, research or methodology.
 - **Point/Counterpoint** — **invited, not peer-reviewed** scholarly debate on a timely policy question.
-- **Policy Insights** — **invited, not peer-reviewed**, short (≤ 3,000 words) rapid takes.
+- **Policy Insights** — **open to submissions, not peer-reviewed**, short (≤ 3,000 words) rapid takes.
 - **Book Reviews** — invited/edited.
 
 ---
@@ -117,8 +117,8 @@ jpam-rebuttal
 ```
 
 `jpam-workflow` is the router — it tells you which skill to use next based on where you are and which
-**article type** fits. If you are pitching an invited type (Point/Counterpoint, Policy Insights), confirm
-the invitation and length rules before drafting.
+**article type** fits. Point/Counterpoint is by invitation; Policy Insights is
+open to submissions but capped at 3,000 words.
 
 ---
 
@@ -136,7 +136,7 @@ the invitation and length rules before drafting.
 | `jpam-writing-style`           | A clear policy implication without overclaiming; cross-field legibility        |
 | `jpam-transparency-and-data`   | Replication package + data-availability statement; restricted-data path        |
 | `jpam-review-process`          | Double-blind review, desk screen, article types, decision categories           |
-| `jpam-submission`              | Research Exchange preflight (anonymization, fee/membership, ORCID, data statement) |
+| `jpam-submission`              | Wiley Authors preflight (anonymization, fee/membership, ORCID, data statement) |
 | `jpam-rebuttal`                | R&R response across an identification reviewer and a policy reviewer           |
 
 ### Resources
@@ -153,7 +153,7 @@ the invitation and length rules before drafting.
 
 - It does not write a submittable manuscript for you
 - It does not simulate any specific editor's or reviewer's taste
-- It does not hard-code volatile metadata beyond sourced facts; verify live Research Exchange prompts before upload
+- It does not hard-code volatile metadata beyond sourced facts; verify live Wiley Authors prompts before upload
 - It does not decide whether your question is policy-relevant or your design credible — that is the researcher's call
 
 ---
@@ -173,7 +173,7 @@ the invitation and length rules before drafting.
 
 - [awesome-journal-skills](https://github.com/brycewang-stanford/awesome-journal-skills) — Index of journal-specific skill packs
 - [JPAM on Wiley Online Library](https://onlinelibrary.wiley.com/journal/15206688) — publisher home
-- [JPAM at APPAM](https://www.appam.org/news/jpam/) — owner, author guidelines, article types, fees
+- [JPAM at APPAM](https://www.appam.org/news-publications/jpam/) — owner, author guidelines, article types, fees
 
 ---
 

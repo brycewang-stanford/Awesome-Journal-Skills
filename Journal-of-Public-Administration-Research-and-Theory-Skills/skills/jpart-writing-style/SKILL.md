@@ -1,6 +1,6 @@
 ---
 name: jpart-writing-style
-description: Use when drafting or polishing a Journal of Public Administration Research and Theory (JPART) manuscript so it reads as theory-plus-rigor, follows OUP author-date style, and fits the ~12,000-word cap that includes the abstract, tables, and references. Tightens prose and format; it does not invent content.
+description: Use when drafting or polishing a Journal of Public Administration Research and Theory (JPART) manuscript so it reads as theory-plus-rigor, follows OUP author-date style, and fits the 12,000-word cap that includes the abstract, tables, and references. Tightens prose and format; it does not invent content.
 ---
 
 # Writing Style (jpart-writing-style)
@@ -34,7 +34,7 @@ theory** — the paper should follow the same arc.
 - **Keywords:** 3–5; the first three should signal **theory, research theme, and method** (JPART convention).
 - **Abstract:** state theoretical approach → method and data → results → implications for theory.
 - **Anonymize:** JPART is **double-blind** — omit your name and funding from the manuscript, cite your own
-  work in the third person, and keep acknowledgments/funding on the cover sheet only.
+  work in the third person, and keep acknowledgments/funding on the separate title page only.
 
 ## Abstract stress test
 
@@ -49,7 +49,7 @@ If sentence 1 could describe any public-sector setting, the paper is not framed 
 sentence 4 says only "policy implications," route back to `jpart-topic-selection` or
 `jpart-theory-building`.
 
-## Fit the word cap (~12,000 words including abstract, tables, references)
+## Fit the word cap (12,000 words including abstract, tables, references)
 
 - Move balance tables, full specs, and extended robustness to the **online supplement**.
 - Cut throat-clearing and literature dumps; engage the conversation, not every paper (see
@@ -83,7 +83,7 @@ reviewable at JPART.
 【Mechanism named in plain language?】[Y/N]
 【Abstract】theory → method/data → results → implications for theory? [Y/N]
 【Cut order used】generic setup / unused literature / redundant robustness / repeated methods / secondary mechanisms
-【Word count】≤ ~12,000 incl. abstract/tables/references? [Y/N]
+【Word count】≤ 12,000 incl. abstract/tables/references? [Y/N]
 【OUP author-date + 3-5 keywords + anonymized】[Y/N]
 【Next】jpart-transparency-and-data
 ```

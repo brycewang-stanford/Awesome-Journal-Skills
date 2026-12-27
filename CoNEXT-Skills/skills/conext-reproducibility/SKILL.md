@@ -1,6 +1,6 @@
 ---
 name: conext-reproducibility
-description: Use when building the reproducibility story for an ACM CoNEXT paper — pinned traces and configs, a runnable artifact, an honest data-availability posture, and the one-page artifact description the CoNEXT reproducibility committee needs — remembering that the ACM badge opt-in is due before the submission deadline.
+description: Use when building the reproducibility story for an ACM CoNEXT paper — pinned traces and configs, a runnable artifact, an honest data-availability posture, and the Artifact Appendix the CoNEXT artifact evaluation committee needs — remembering that the ACM badge opt-in is due before the submission deadline.
 ---
 
 # CoNEXT Reproducibility
@@ -15,11 +15,12 @@ a double-anonymous, one-shot-revision review.
 
 ```text
 [Before the submission deadline]  OPT IN for ACM badging (required for eligibility)
-[At submission]                   anonymized, runnable artifact referenced from the paper
-[Within ~1 week of acceptance]    send a ONE-PAGE artifact description to the reproducibility
-                                  committee with pointers to code and other artifacts
-[Camera-ready / post-accept]      committee evaluates for Available / Functional / Reusable /
-                                  Reproduced badges (see conext-artifact-evaluation)
+[At submission]                   artifact SUMMARY in the appendix (required if you plan any
+                                  release); no link that can identify you
+[AE window after acceptance]      submit to the artifact evaluation committee by its deadline
+                                  (CoNEXT 2027 dates not yet posted, checked 2026-12-27)
+[Camera-ready]                    promised releases are checked for availability; badge pointers and
+                                  description must be in the final paper (conext-artifact-evaluation)
 ```
 
 Miss the opt-in and the strongest artifact in the world cannot earn a badge this cycle.
@@ -60,16 +61,19 @@ You cannot reconstruct provenance after the campaign ends:
 
 ## Anonymity of the artifact (double-anonymous review)
 
-- Re-host the artifact behind an **anonymizing service** before submission; scrub commit metadata,
+- The call forbids references to external repositories or technical reports that can identify you, and
+  encourages simply stating that code will be released. If you do link an artifact, put it behind an
+  **anonymizing service** first; scrub commit metadata,
   internal hostnames, and owner-identifying paths.
 - Topology diagrams and configs can leak an operator or institution — sanitize AS numbers, hostnames,
   and IP ranges you own.
 - The reproducibility material referenced at review time must not de-anonymize you.
 
-## The one-page artifact description
+## The artifact description
 
-After acceptance, the committee wants a **one-page** description that lets an evaluator start
-quickly:
+The same content serves the submission-time appendix summary and, after acceptance, the Artifact
+Appendix for the evaluation committee (CoNEXT 2026 used the standard `ae.tex` template). It should let
+an evaluator start quickly:
 
 - What the artifact contains (code, traces, configs, testbed scripts) and pointers to each.
 - The hardware/software the evaluator needs, and any hardware you must provide access to (some
@@ -96,5 +100,5 @@ quickly:
 [Provenance] traces/configs/environment pinned at collection time
 [Availability] what is released, where (DOI), and any documented restriction
 [Anonymity] artifact anonymized for double-anonymous review
-[One-pager] artifact description drafted for the committee (post-accept)
+[Artifact description] appendix summary at submission; Artifact Appendix drafted (post-accept)
 ```

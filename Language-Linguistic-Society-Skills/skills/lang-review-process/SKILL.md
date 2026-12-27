@@ -15,7 +15,7 @@ before external review. This skill maps the process and stress-tests the paper a
 
 - Before submission, to predict reviewer objections and the likely outcome
 - After a decision letter, to read the outcome category correctly (then route to `lang-rebuttal`)
-- Deciding whether the piece fits a full article or a shorter/online section
+- Deciding whether the piece fits a full article or a shorter/specialized section
 - Calibrating expectations for a first-round outcome
 
 ## What the process looks like (verify on the author pages)
@@ -23,7 +23,7 @@ before external review. This skill maps the process and stress-tests the paper a
 - **Intake screen.** Editors check fit, section, anonymization, and whether the paper makes a
   theoretically grounded claim for a general audience. Data dumps and framework-internal exercises can
   be **returned without review**.
-- **Double-anonymous external review.** Referees from the relevant subfields — and often one from
+- **Double-anonymous external review.** At least **2 external reviewers** by default. Referees from the relevant subfields — and often one from
   outside it — assess the generalization, the analysis, the evidence, engagement across frameworks, and
   the transparency of data and glossing.
 - **Decision.** Typical categories: **accept** (rare on first pass), **minor revisions**, **major
@@ -76,7 +76,7 @@ prediction and tests it, and documents the measurement pipeline, rather than def
 【Predicted intake risk】data-dump / parochial / undocumented / wrong-venue / anon-break / none
 【Top reviewer objections】the 2–3 most likely, with the pre-empting skill
 【Likely first-round outcome】accept / minor / major-R&R / reject (hedged)
-【Section fit】full article / research report / online section / Perspectives
+【Section fit】full article / research report / specialized section / Perspectives
 【Action】fixes to make before submission
 【Next】lang-submission (pre-decision) or lang-rebuttal (post-decision)
 ```

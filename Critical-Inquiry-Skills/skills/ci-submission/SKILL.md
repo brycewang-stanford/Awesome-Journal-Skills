@@ -1,6 +1,6 @@
 ---
 name: ci-submission
-description: Use when running the final pre-submission preflight for Critical Inquiry (CI) via Editorial Manager — format selection, the 9,500-word limit (including discursive notes and all bibliographical information), Microsoft Word manuscript, Chicago (17th ed.) footnotes with no works-cited list, separate 300 ppi JPEG/TIFF images with author-secured permissions, and the no-simultaneous-submission rule. Final checks; it does not draft content.
+description: Use when running the final pre-submission preflight for Critical Inquiry (CI) via Editorial Manager — format selection, the 9,500-word limit (including discursive notes and all bibliographical information), Microsoft Word manuscript, Chicago (17th ed.) footnotes with no works-cited list, separate 300 ppi JPEG/TIFF images with author-secured permissions, the no-simultaneous-submission rule, and CI's refusal of work composed or enhanced with generative AI. Final checks; it does not draft content.
 ---
 
 # Submission Preflight (ci-submission)
@@ -22,18 +22,29 @@ page before relying on them.
 - **Portal:** **Editorial Manager** (`editorialmanager.com/ci/`); special-issue proposals may go to
   `cisubmissions[at]gmail.com`.
 - **Review model:** peer-reviewed; reviewed by the **editors-in-chief in consultation with the
-  editorial team**.
+  editorial team**. The submissions page does not say whether review is blind and gives no
+  anonymization instructions.
+- **AI policy (hard gate):** CI "does not accept articles or other contributions that have been
+  **composed or enhanced using generative AI**". Where a project needs AI (e.g. analysis of large data
+  sets, or accounts of AI programs themselves), the use — including creating or modifying images — must
+  be **clearly disclosed and documented during the submission process**.
 - **Formats & caps:** **Article ≤ 9,500 words** (**includes discursive notes and all bibliographical
-  information**); **Critical Response ≤ 3,000 words**; **Review ≤ 500 words**.
+  information**); **Critical Response ≤ 3,000 words** (responses to *Critical
+  Inquiry* articles only); **Review ≤ 500 words** (a **single, current monograph**; none of work by the
+  editors or University of Chicago faculty).
 - **Manuscript file:** **Microsoft Word**.
 - **Citations:** footnotes roughly following **The Chicago Manual of Style, 17th ed.**, numbered
-  consecutively; **no works-cited list**.
-- **Images:** **separate 300 ppi JPEG/TIFF** files, not embedded; **author secures permissions** before
+  consecutively and typed double-spaced; **no works-cited list**; no "op. cit.".
+- **Images:** **separate 300 ppi JPEG/TIFF** files, submitted with the manuscript, not embedded; **author secures permissions** before
   publication.
 - **Multiple submission:** **not accepted** — not under consideration elsewhere.
+- **Prior publication:** CI's general policy is not to publish material that has already appeared
+  **online or in print** unless it is specifically cited and in quotation marks — check before posting a
+  draft.
 - **Fee:** no separate submission fee listed in the checked submissions instructions; optional **Gold
-  open access** fee **$2,500** (confirmed on the CI submissions page 2026-06-22), requested at
-  submission or no later than acceptance when relevant. Re-verify the fee before submission.
+  open access** fee **$2,500** (CC BY-NC; CC BY costs more), requested at submission or no later than
+  acceptance, and meant mainly for authors whose funder mandates gold. Green OA is free: self-archiving
+  with a 12-month embargo.
 - **Abstract:** no separate abstract requirement is listed in the checked submissions instructions.
 
 ## Preflight checklist
@@ -54,7 +65,9 @@ page before relying on them.
 ### Policy & files
 - [ ] **Not** submitted simultaneously elsewhere
 - [ ] Original work; manuscript appropriate to CI's interdisciplinary remit
-- [ ] Special-issue proposal routed correctly (if applicable)
+- [ ] No text or argument **composed or enhanced with generative AI**; any permitted AI use disclosed and documented
+- [ ] Nothing in the essay has already appeared online or in print without citation and quotation marks
+- [ ] Special-issue proposal has a current CI editor as coeditor (if applicable)
 
 ## Automated preflight (run this first)
 
@@ -84,6 +97,7 @@ it lists as *not checked* still needs the manual items below.
 - Embedding images, supplying low-resolution files, or leaving permissions uncleared
 - Adding a works-cited list or using author-date instead of footnotes
 - Submitting to CI and another journal at once
+- Running the prose through a generative-AI "polish" — CI excludes AI-enhanced contributions, disclosed or not
 - Budgeting for a submission fee that is not charged
 
 
@@ -105,6 +119,7 @@ Use this as a second-pass capability check. First lock the object, theoretical s
 【Manuscript file】Microsoft Word? [Y/N]
 【Images】separate 300 ppi JPEG/TIFF + permissions? [Y/N]
 【Single submission】not elsewhere? [Y/N]
+【AI】not composed or enhanced with generative AI; permitted use documented? [Y/N]
 【Next】await decision → ci-revision-and-response
 ```
 

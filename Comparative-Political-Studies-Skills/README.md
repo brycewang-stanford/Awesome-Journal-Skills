@@ -26,9 +26,9 @@ beyond one region, a design defended on its own methodological terms, **anonymiz
 Track, and a **replication package deposited to the CPS Dataverse** that gates final acceptance for
 quantitative papers.
 
-**Official basis checked 2026-06.** Volatile specifics (current editors, exact caps, fees, policy
-wording, portal) are marked **(检索于 2026-06；以官网为准)** or **待核实** and must be confirmed on the
-official SAGE author page.
+**Official basis re-checked 2026-12-27** (via search renderings and a December 2024 archive, because the
+live Sage page refuses automated reads). Volatile specifics (current editors, exact caps, fees, policy
+wording, portal) must be confirmed on the official SAGE author page.
 
 ---
 
@@ -42,15 +42,15 @@ CPS's constraints differ from a general flagship or an IR journal:
 | Premium on            | A **portable mechanism** that travels across regions/regime types           | A single-case area study with no comparative claim is off-fit     |
 | Methods               | Quantitative, qualitative, formal, experimental, multi-method — judged on own terms | Do not force one template onto every paper                |
 | Publisher             | **SAGE Publications** (since 1968)                                           | Submitted via **SAGE Track (ScholarOne)**                         |
-| Review model          | **Anonymous** peer review                                                    | Anonymize the manuscript; identifying info on a separate title page |
+| Review model          | **Double-anonymized**; three independent reviews needed for a Revise or Accept | Anonymize the manuscript; identifying info on a separate title page |
 | Length                | Articles **max 11,000 words**; references, tables, figures **excluded**      | Spend space on exhibits; keep prose tight                        |
-| Abstract              | **Unstructured, ~150 words**                                                 | Not a structured abstract                                        |
+| Abstract              | **Unstructured, 150 words**, plus at least 2 keywords                        | Not a structured abstract                                        |
 | Style                 | **APA-style author-date** references (SAGE house)                            | Not APSA/Chicago; in-text and list must agree                    |
 | Identifiers           | **ORCID required for the submitting author**                                 | Link it in SAGE Track before submission                          |
-| Transparency          | **CPS Dataverse** replication deposit; **data availability statement** required | Quantitative final acceptance is gated on the deposit         |
-| Preregistration       | **Optional** anonymized pre-analysis plan as supplementary material          | Encouraged, not required; mark registered vs. exploratory        |
+| Transparency          | **CPS Dataverse** replication deposit; **data availability statement** on the title page | Quantitative final acceptance is gated on the deposit         |
+| Preregistration       | **Optional** anonymized pre-analysis plan as supplementary material          | Allowed, not required; mark registered vs. exploratory        |
 
-Items not directly confirmed are marked **待核实** in
+Items not directly confirmed are flagged in
 [`resources/official-source-map.md`](resources/official-source-map.md). **Verify on the official page.**
 
 ---
@@ -127,7 +127,7 @@ it routes back to `cps-topic-selection` / `cps-research-design` before anything 
 | `cps-research-design`          | Defend the design — cross-national panels, case comparison, experiments, multi-method |
 | `cps-data-analysis`            | Comparative-data hazards, inference, robustness, theory-driven heterogeneity   |
 | `cps-tables-figures`           | Self-contained, comparative-legible exhibits; SAGE production specs            |
-| `cps-writing-style`            | CPS arc, 11,000-word limit, ~150-word abstract, APA author-date references     |
+| `cps-writing-style`            | CPS arc, 11,000-word limit, 150-word abstract, APA author-date references     |
 | `cps-transparency-and-data`    | CPS Dataverse package, data availability statement, qualitative transparency   |
 | `cps-review-process`           | Desk screen, anonymous review, decision categories, what comparativists reward |
 | `cps-submission`               | SAGE Track preflight (anonymization, word count, ORCID, abstract, DAS)         |
@@ -136,7 +136,7 @@ it routes back to `cps-topic-selection` / `cps-research-design` before anything 
 ### Resources
 
 - [`resources/external_tools.md`](resources/external_tools.md) — comparative-politics data sources (V-Dem / Polity / CSES / Manifesto Project / QoG / ACLED / UCDP / Correlates of War) + R / Stata / Python and qualitative/CAQDAS tooling
-- [`resources/official-source-map.md`](resources/official-source-map.md) — official SAGE / CPS URLs behind every fact, with 待核实 markers on unverified items
+- [`resources/official-source-map.md`](resources/official-source-map.md) — official SAGE / CPS URLs behind every fact, with unverified items listed separately
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) — verified real CPS papers by subfield × method, with a sibling-journal do-not-misattribute list
 - [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) — a before→after CPS-style introduction (fictional teaching example)
 - [`resources/code/`](resources/code/) — reproducible Stata + Python causal-inference skeleton (vendored 2026-06)
@@ -147,7 +147,7 @@ it routes back to `cps-topic-selection` / `cps-research-design` before anything 
 
 - It does not write a submittable manuscript for you
 - It does not simulate any specific editor's or reviewer's taste
-- It does not assert volatile metadata (current editors and term, exact caps, fee/APC, policy wording) — verify on the official page; unverified items are marked 待核实
+- It does not assert volatile metadata (current editors and term, exact caps, fee/APC, policy wording) — verify on the official page; unverified items are flagged in the source map
 - It does not decide whether your question has genuine comparative leverage — that is the researcher's call
 
 ---

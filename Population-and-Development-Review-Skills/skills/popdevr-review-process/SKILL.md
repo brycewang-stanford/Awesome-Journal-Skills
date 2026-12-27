@@ -7,7 +7,7 @@ description: Use when you need to understand how Population and Development Revi
 
 Knowing how PDR screens and decides lets you pre-empt the failure modes before submitting. PDR runs an
 **editorial / committee screen** first, then **double-anonymized** external review by at least two
-referees, with a first decision typically around **three months** (verify current timelines). 待核实.
+referees, with a first decision typically around **three months** after submission.
 
 ## When to trigger
 
@@ -28,7 +28,7 @@ referees, with a first decision typically around **three months** (verify curren
 3. **Expert, cross-field referees.** Reviewers are typically expert demographers and/or development
    scholars; both the population evidence and its development meaning will be scrutinized.
 4. **Time to decision.** Authors can expect written comments and a decision roughly **three months** after
-   submission (a norm, not a guarantee — confirm on the author page). 待核实.
+   submission (a norm, not a guarantee, per the author guidelines).
 5. **Decision and revision.** Standard scholarly outcomes (reject / revise-and-resubmit / accept);
    confirm exact categories and any timelines on the official page. 待核实.
 

@@ -91,9 +91,13 @@ results can be obtained with it). Practical mapping:
 - **Results reproduction** rides on the Reproduce tier's design: modest
   runtime, clear tolerance, deterministic where possible.
 
-Which badges ISCA 2027 requests, the AE calendar, and the committee's platform
-offerings (cloud credits, provided machines) are per-edition decisions — 待核实
-against the 2027 AE page when it exists.
+ISCA 2026 offered three badges: **Artifacts Available, Artifacts Evaluated -
+Functional, and Results Reproduced**. Its calendar was tight: decisions March 27,
+artifact registration March 29, submission April 6, AE decisions May 1, 2026, with an
+optional free appendix of at most 2 pages in the camera-ready. The 2027 call confirms
+that ISCA-54 will run artifact evaluation, but no 2027 AE page was posted on
+2026-12-27, so the 2027 badge set, calendar, and platform offerings are 待核实.
+Decisions are due March 26, 2027; if 2026 is any guide, have the artifact ready by then.
 
 ## Working with evaluators
 
@@ -120,6 +124,6 @@ has drifted.
 - [ ] Licensed workloads handled by recipe; free subset runs end to end
 - [ ] Archival deposit made; DOI in the camera-ready's artifact statement
 
-Venue facts verified 2026-07-08 (`../../resources/official-source-map.md`);
+Venue facts verified 2026-12-27 (`../../resources/official-source-map.md`);
 badge definitions follow ACM's published badging policy — check the version the
 2027 AE chairs cite.

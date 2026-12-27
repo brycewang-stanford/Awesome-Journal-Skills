@@ -6,7 +6,7 @@ description: Use when deciding whether a project is PLDI-shaped — implementati
 # PLDI Topic Selection
 
 PLDI's scope statement is broad — all aspects of programming language research:
-design, implementation, theory, applications, performance (PLDI 2026 CFP) — but
+design, implementation, theory, applications, performance (PLDI 2027 CFP) — but
 its acceptance bar has a recognizable shape: **an idea about languages,
 compilers, analyses, runtimes, or verification tooling whose truth is
 demonstrated by a working implementation evaluated on convincing programs.** The
@@ -78,5 +78,5 @@ reject and burns a year.
 [Evidence home] theorem / implementation+benchmarks / study
 [Family alternative] POPL / OOPSLA / ICFP, with the switch cost
 [Outside routing] ASPLOS / CAV / ICSE / systems venue if applicable
-[Calendar] next feasible deadline, from live pages (PLDI 2027: 待核实)
+[Calendar] next feasible deadline, from live pages (PLDI 2027 closed Nov 12, 2026; PLDI 2028: 待核实)
 ```

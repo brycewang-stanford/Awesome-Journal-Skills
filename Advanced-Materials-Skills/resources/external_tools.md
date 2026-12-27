@@ -14,9 +14,9 @@ reference; always verify current Wiley Advanced Materials requirements on the of
 | **LaTeX (TeX Live / MacTeX)** | For math- or theory-heavy manuscripts |
 | **EndNote / Zotero / Mendeley** | Reference management with the Wiley Advanced Materials output style |
 
-> Length is counted in **typeset published pages**, not manuscript pages: ~4 pages for a Communication,
-> ~10 for a Research Article, with figures/schemes/tables counted together with text. Typeset in the
-> Wiley template to see the real page count. Verify the current limits on the author page.
+> No page limit is stated. A typical **Research Article** is about 3000–8000 words in its entirety with
+> 3–8 display items; longer papers are allowed when the scientific content justifies it. Communications
+> are no longer a listed article type. Verify the current guidance on the author page.
 
 ## 2. Materials characterization — data analysis
 
@@ -71,8 +71,9 @@ entries used for benchmarking.
 | **BioRender** | Schematics for biomaterials / device stacks |
 
 Figure norms: two-column-aware layout, in-image scale bars on every micrograph, color-blind-safe and
-grayscale-distinguishable palettes, vector line art, high-DPI raster for images. Color is free in
-Adv. Mater., but figures still count against the page budget. A designed TOC graphic + blurb is required.
+grayscale-distinguishable palettes, vector line art, high-DPI raster for images. Confirm any
+color charge with the editorial office (none was found stated in the guidelines read). A TOC entry is
+required: 50–60 words of text plus an image 55 mm × 50 mm or 110 mm × 20 mm.
 
 ## 5. Data and code availability
 
@@ -89,7 +90,7 @@ Wiley data policy and what must be deposited versus stated.
 
 ## 6. Writing and review aids
 
-- **Grammarly / LanguageTool** — grammar and style (use one English variant consistently)
+- **Grammarly / LanguageTool** — grammar and style (manuscripts must be in American English)
 - **latexdiff / Word track-changes** — generate a marked-up revision for resubmission
 - **Wiley Author Services** — proofs, ORCID linking, open-access ordering (verify current toolset)
 
@@ -98,15 +99,15 @@ Wiley data policy and what must be deposited versus stated.
 | Resource | Purpose |
 |----------|---------|
 | Wiley Advanced Materials journal + author-guidelines pages | Authoritative scope, article types, limits, format, and policy |
-| Wiley submission system (Research Exchange / ReX or legacy — verify) | Manuscript submission portal |
+| Wiley Authors, via "Submit an article" on the journal's author-guidelines page | Manuscript submission portal (Editorial Manager only for submissions started before 25 November 2025) |
 | Wiley Author Services | ORCID, proofs, open access, DEAL/transformative agreements |
 | Materials Project / ICSD | Property benchmarking and structure sourcing |
 
 ## 8. Notes
 
-1. **Verify volatile specifics** (article-type page limits, figure DPI/format, TOC-graphic spec,
+1. **Verify volatile specifics** (article-type lengths, figure DPI/format, TOC-graphic spec,
    portal, APC, required declarations) on the official Wiley Advanced Materials author page — they change.
-2. **Budget figures with text.** Length is counted in typeset pages; a large figure costs text.
+2. **Budget figures with text.** The typical 3000–8000 words come with 3–8 display items.
 3. **Keep the SI honest.** It is peer-reviewed; it is not a place to hide weak or contradictory data.
 4. **Triangulate + benchmark.** Multi-technique proof and fair state-of-the-art comparison are expected.
 5. **Reproducibility.** Archive data/code with a DOI, report full DFT/synthesis parameters, and disclose

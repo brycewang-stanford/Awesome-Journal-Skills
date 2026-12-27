@@ -1,7 +1,7 @@
 # PPoPP Replication-Package Code Adapter
 
 This directory routes PPoPP authors to the repository-level shared tooling. It stays deliberately
-thin: PPoPP-specific *policy* (the double-blind review, the single rebuttal, the CGO-shared
+thin: PPoPP-specific *policy* (the double-blind review, the single rebuttal, the post-acceptance
 artifact badges, the twin correctness+scalability bar) lives in the skills and in
 [`../official-source-map.md`](../official-source-map.md); reusable *tooling* lives in the shared
 kits so packs do not carry diverging copies.
@@ -46,7 +46,7 @@ evaluation.
   (`../../skills/ppopp-reproducibility/SKILL.md`).
 - **Badge readiness is a post-acceptance task with PPoPP's own badge set.** Target **Functional or
   Reusable** plus **Results Reproduced** (PPoPP does **not** award "Results Replicated"), and secure
-  the publisher-granted **Available** badge by depositing to a DOI-issuing archive
+  the **Available** badge by depositing to a DOI-issuing archive
   (Zenodo/figshare/Software Heritage) — on the AE track's own, post-acceptance deadline
   (`../../skills/ppopp-artifact-evaluation/SKILL.md`).
 - **Double-blind at review time.** The review-time package hides named machines/clusters, SLURM

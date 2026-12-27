@@ -13,7 +13,7 @@ guidance lives once in the shared empirical-methods hub and is linked below.
 | [`exemplars/library.md`](exemplars/library.md) | Benchmark against **real, web-verified Governance papers** organized by theme × method (regulatory governance, bureaucratic reform, policy process, comparative institutions, transparency/norm diffusion). Design positioning only — no fabricated findings; includes a sibling-journal do-not-misattribute list (PAR / JPART / JPAM / Regulation & Governance / Public Administration). |
 | [reviewer-objection-checklist](shared/empirical-methods/reviewer-objection-checklist.md) | The objections referees actually raise, by identification strategy (DiD / IV / RDD / DML / matching / mechanism), each with its preemption. Stress-test the design before drafting. |
 | [reporting-standards](shared/empirical-methods/reporting-standards.md) | Modern inference + reporting table stakes: SE clustering, weak-IV diagnostics, multiple-testing, DiD/RDD reporting, reproducibility. |
-| [`official-source-map.md`](official-source-map.md) | Venue-specific facts (word/abstract caps, blinding, Data Availability Statement, submission portal, reference style) with sourcing discipline and 待核实 markers. |
+| [`official-source-map.md`](official-source-map.md) | Venue-specific facts (word/abstract caps, blinding, Data Availability Statement, submission portal, reference style) with how each source was read and what is still not verified. |
 | [`external_tools.md`](external_tools.md) | External tools / packages relevant to this venue — comparative-governance data sources, software by method, QCA/fsQCA, CAQDAS, transparency repositories. |
 
 ## How to use

@@ -31,13 +31,14 @@ quotation, translation, and discursive notes. Get this right; reviewers and edit
    block quotations per the Handbook. Reproduce wording, spelling, and punctuation exactly; mark
    omissions and interpolations clearly.
 5. **Translations and non-English sources.** State your translation policy and apply it consistently;
-   cite both original and translation as appropriate. **Translations are excluded** from the PMLA word
+   cite both original and translation as appropriate. PMLA asks for a **translation of every quotation**
+   in a language other than English. **Translations are excluded** from the PMLA word
    count — but they must still be cited.
 6. **Discursive notes.** PMLA permits substantive notes, but they **count toward** the 6,000–9,000-word
    range. Use them for genuine elaboration, not citation dumping.
 7. **What the word count excludes.** The 6,000–9,000-word count is taken **including discursive notes**
    but **excluding the list of works cited and translations**. So your Works Cited list does not eat
-   into the budget — a full, properly formatted list never costs you words. (Verify the live cap.)
+   into the budget — a full, properly formatted list never costs you words. (Checked 2026-12-27.)
 
 ## A pre-submission style check
 
@@ -66,7 +67,8 @@ Blind review shapes the citation apparatus itself:
 - **Do not omit your own relevant work** to hide authorship; a visible gap is as telling as a
   first-person reference. Third-person citation solves both problems.
 - **Strip identifying acknowledgments and metadata** before upload (see `pmla-submission`).
-- **AI-generated content must be fully cited at submission** — a citation duty under PMLA policy.
+- **AI-generated content must be fully cited in the manuscript at submission** — a citation duty under PMLA
+  policy; the MLA's generative-AI policy adds a template "AI Use Statement" for how it was used.
 
 Reviewers read the Works Cited as part of the argument — audit it for coverage of the positions the
 essay contests, not only those it agrees with.

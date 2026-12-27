@@ -41,16 +41,20 @@ the paper's own bibliography where possible instead of restating entries.
 
 ## New-experiment judgment
 
-ECCV rebuttal norms on new results vary by cycle and are enforced by ACs, so
-check the current author FAQ before pasting fresh numbers (待核实 for any
-cycle you are in). The safe pattern regardless of cycle:
+ECCV 2026 told authors to "refrain from including new contributions or
+experimental results in the rebuttal, especially when not specifically
+requested to do so by the reviewers", and told reviewers not to request
+significant additional experiments. Recheck the wording for your cycle. The
+safe pattern:
 
 1. If a number already exists in the supplement, quote it — that is retrieval,
    not new work.
-2. If a small experiment is genuinely decisive and the FAQ permits it, report
-   it in one row with its protocol named, no new figure.
+2. If a reviewer specifically asked for a small experiment and it is genuinely
+   decisive, report it in one row with its protocol named, no new figure.
 3. Never promise a camera-ready experiment you have not already run; ECCV ACs
    read unbacked promises as concessions.
+4. No external links to videos, code or pages, and no identity leaks. A page
+   longer than one, or with altered margins, is not read.
 
 ## Nine-day schedule
 
@@ -58,7 +62,7 @@ cycle you are in). The safe pattern regardless of cycle:
 Day 0-1  (May 2-3):  read all reviews twice; classify every point:
                      misread / evidence-exists / real-gap / opinion
 Day 2-3:            draft answers for misread + evidence-exists points
-Day 4-5:            run at most ONE decisive check if the cycle allows it
+Day 4-5:            run at most ONE decisive check, only if a reviewer asked for it
 Day 6:              compress to one page in the official rebuttal template
 Day 7:              co-author pass — every claim gets a PDF pointer or dies
 Day 8  (May 10):    freeze; upload a day before the May 11 cutoff

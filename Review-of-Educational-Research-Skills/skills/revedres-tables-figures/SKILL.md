@@ -53,7 +53,8 @@ The exhibits should let a skim-reader reconstruct the search, the corpus, and th
 - [ ] Narrative/critical review has an evidence-map table arranged by the framework's cells
 - [ ] A conceptual figure renders the organizing model (for integrative syntheses)
 - [ ] Only commensurable outcomes are tabled together; metric noted per group
-- [ ] Tables/figures formatted to APA 7; legible in greyscale; embedded in the Word manuscript
+- [ ] Tables/figures formatted to APA 7; legible in greyscale; in the Word manuscript after the reference list (tables, then figures)
+- [ ] Large data tables moved to a supplementary file so the manuscript stays within 65 pages
 
 ## Anti-patterns
 

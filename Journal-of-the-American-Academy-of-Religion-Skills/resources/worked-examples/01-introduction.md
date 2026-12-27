@@ -60,10 +60,10 @@ a fictional community, read against scholarship on the category of "domestic" or
 >
 > The stakes reach past this one community. The category of **"domestic" or "lived" religion** was
 > introduced to recover practices that text- and institution-centered scholarship had ignored (Vance
-> 2019: 14–17). But if a signature "domestic" rite turns out to do **boundary work** — sorting insider
+> 2019, 14–17). But if a signature "domestic" rite turns out to do **boundary work** — sorting insider
 > from outsider at the literal threshold — then the category may quietly re-inscribe the very
 > public/private opposition it set out to dissolve. How we draw that line shapes what counts as religion
-> at all, a question that travels well beyond any single tradition (cf. Okonkwo 2021: 88). *(Broad and
+> at all, a question that travels well beyond any single tradition (cf. Okonkwo 2021, 88). *(Broad and
 > fundamental interest: the claim is about a category the whole field uses, named for scholars outside
 > the case.)*
 >
@@ -105,7 +105,7 @@ Mapped to the pack's skill checklists:
 - **Primary sources do the work** — the spoken formula and liturgical text are read closely, with the
   key term italicized, translated, and glossed on first use (`jaar-sources-and-evidence`,
   `jaar-writing-style`).
-- **In-text author-date citations** — `(Vance 2019: 14–17)`, `(Riala 2008)`, `(Delacroix 1994)` appear
+- **In-text author-date citations** — `(Vance 2019, 14–17)`, `(Riala 2008)`, `(Delacroix 1994)` appear
   **in the text, not in footnotes**; the one footnote in the "before" version (a bibliographic dump) is
   exactly the error `jaar-citation-and-style` warns against.
 - **No data, no hypothesis, no number** — the payoff is interpretive: it changes how a category is used,

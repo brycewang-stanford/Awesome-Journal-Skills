@@ -120,7 +120,7 @@ Mapped to the skill checklists:
 - **Not too psychological, not too macro** — it is neither a pure individual-cognition finding (JPSP /
   Psychological Science) nor a macro stratification pattern with no individual mechanism (ASR / AJS); the
   link *is* the contribution (`spq-topic-selection` fit verdict).
-- **Format discipline applies downstream** — the companion abstract must be **~150 words, non-identifying,
+- **Format discipline applies downstream** — the companion abstract must be **at most 150 words, non-identifying,
   with keywords**, and the manuscript blinded with a separate title page (`spq-writing-style`; venue facts
   in [`../official-source-map.md`](../official-source-map.md)).
 

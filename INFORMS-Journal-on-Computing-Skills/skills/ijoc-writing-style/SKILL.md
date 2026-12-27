@@ -15,7 +15,7 @@ description: Use when the prose, abstract, or introduction of an INFORMS Journal
 
 ## The IJOC voice
 
-IJOC readers are OR/MS researchers comfortable with computation and CS researchers comfortable with OR — write for both. The voice is **precise, methods-forward, and quantitative**: state the problem, state the method, state what it provably and empirically achieves, in that order. Avoid two failure modes the readership notices instantly — the *application-essay* voice that delays the method, and the *CS-conference* voice that drops OR rigor (no problem formulation, no fair baseline discussion). The house format reinforces brevity: single-column, 1.5-spaced, 12-point, 1-inch margins, with a **≤300-word abstract carrying no formulas or mathematical notation** (检索于 2026-06；以官网为准).
+IJOC readers are OR/MS researchers comfortable with computation and CS researchers comfortable with OR — write for both. The voice is **precise, methods-forward, and quantitative**: state the problem, state the method, state what it provably and empirically achieves, in that order. Avoid two failure modes the readership notices instantly — the *application-essay* voice that delays the method, and the *CS-conference* voice that drops OR rigor (no problem formulation, no fair baseline discussion). The house format reinforces brevity: single-column, 1.5-spaced, 12-point, 1-inch margins, with a **≤300-word abstract carrying no formulas or mathematical notation** (检索于 2026-12-27；以官网为准). Footnotes are not allowed; put the material in the text.
 
 ## The abstract: three moves in ≤300 words
 
@@ -31,7 +31,7 @@ Write algorithms as **numbered pseudocode**, not paragraphs; reserve prose for t
 
 ## Fitting the page limit
 
-The **main paper is capped at 25 pages including references, tables, and figures**, with up to **10 further pages of appendices**; longer appendices move to online supplements, and code/data live in the GitHub deposit (not the page count). Tighten by moving long proofs and exhaustive result tables to the supplement/deposit while keeping the **main paper self-contained on its central claims** — a reader must be able to follow the contribution without the supplement.
+The **main paper is capped at 25 pages including references, tables, and figures**, with up to **10 further pages of appendices**, packaged as an online supplement if longer than 2 pages, and code/data live in the GitHub deposit (not the page count). Tighten by moving long proofs and exhaustive result tables to the supplement/deposit while keeping the **main paper self-contained on its central claims** — a reader must be able to follow the contribution without the supplement.
 
 ## Word choices that signal computational rigor
 

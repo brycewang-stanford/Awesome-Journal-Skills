@@ -1,14 +1,14 @@
 ---
 name: infocom-review-process
-description: Use when reasoning about how an IEEE INFOCOM submission is evaluated, covering the large-scale double-blind pipeline, automated paper-reviewer assignment, the two-tier TPC and early-reject phase, the (traditional) absence of an author rebuttal, TPC discussion, and how INFOCOM's process differs from SIGCOMM/NSDI rebuttal-driven reviewing.
+description: Use when reasoning about how an IEEE INFOCOM submission is evaluated, covering the large-scale double-blind pipeline, automated paper-reviewer assignment, the two-tier TPC and early-reject phase, the (traditional) absence of an author rebuttal, TPC discussion, and how INFOCOM's process differs from SIGCOMM and NSDI.
 ---
 
 # INFOCOM Review Process
 
 Model the pipeline before interpreting any single review. INFOCOM's process is **large-scale and
-TPC-driven**: thousands of submissions are matched to a broad Technical Program Committee by an
+TPC-driven**: well over a thousand submissions are matched to a broad Technical Program Committee by an
 **automated assignment system**, screened through an **early-reject** phase, and decided in TPC
-discussion. The most consequential mental shift for authors arriving from SIGCOMM/NSDI is that
+discussion. The fact that should shape the draft most is that
 INFOCOM has **traditionally offered no author rebuttal** — the submitted PDF must defend itself,
 because you likely never get a turn to reply.
 
@@ -17,9 +17,9 @@ because you likely never get a turn to reply.
 - Submission and review run on **EDAS** with **double-blind** anonymity: identities are hidden from
   reviewers throughout.
 - **Automated review assignment** matches each manuscript to TPC members by comparing the paper's
-  content to reviewers' representative publications. Your topic tags and abstract are the levers
-  that route you to the right subarea — a mis-tagged paper lands with reviewers who read it as a
-  visitor.
+  content to reviewers' representative publications. The guidelines describe matching on
+  the submitted manuscript, not on topic tags, so make the title, abstract, and introduction state the
+  subarea plainly; choose accurate EDAS topics too.
 - **Early-reject phase.** INFOCOM 2027 posts an **early-reject notification (9 Oct 2026)** weeks
   before the final acceptance notification (8 Dec 2026). Papers that are out of scope, violate the
   double-blind/length rules, or draw uniformly weak initial scores are cut here without reaching the
@@ -42,14 +42,15 @@ it in the PDF, since you will not get to close it in a reply.
 
 ## How INFOCOM differs from its siblings
 
-- **vs. SIGCOMM / NSDI:** those are small, highly selective ACM/USENIX venues with a **rebuttal**
-  and a systems-building, artifact-heavy culture. INFOCOM is **large**, IEEE, double-blind on EDAS,
+- **vs. SIGCOMM / NSDI:** those are smaller ACM/USENIX venues with a systems-building,
+  artifact-heavy culture and a **revision path** (NSDI '27: one-shot revision). Do not assume they offer a
+  rebuttal: the SIGCOMM 2027 call rules out an author response period. INFOCOM is **large**, IEEE, double-blind on EDAS,
   with **automated assignment**, an **early-reject** screen, and (traditionally) **no rebuttal** —
   and it welcomes analytical/optimization contributions that SIGCOMM often routes elsewhere.
 - **vs. ICNP:** ICNP is a smaller IEEE protocols venue; INFOCOM's breadth and scale are its
   identity. Do not assume a shared reviewer pool or timeline.
-- **vs. IEEE/ACM ToN or JSAC:** the journals have no page ceiling and a revise-and-resubmit cycle;
-  INFOCOM is a single-shot conference decision with a hard nine-page budget. A study too long or too
+- **vs. IEEE ToN (formerly IEEE/ACM ToN) or JSAC:** the journals have longer limits (ToN: typically
+  up to 16 two-column pages; JSAC: 13) and a revise-and-resubmit cycle; INFOCOM is a single-shot conference decision with a hard nine-page budget. A study too long or too
   incremental for INFOCOM's page limit may belong in the journal.
 
 ## Who reads you
@@ -64,11 +65,11 @@ dismiss.
 ## Where author leverage actually exists
 
 ```text
-[Before submission]  topic tags + abstract -> reviewer pool via automated assignment  (largest lever)
+[Before submission]  manuscript text, title, abstract -> reviewers via automated assignment  (largest lever)
 [In the PDF]         pre-empt the obvious objection; the paper is your only argument
 [Early-reject stage] no appeal; treat the cut as signal, not noise
 [After reject]       no rebuttal existed to blame; fix the named weakness, reroute or resubmit next cycle
-[If a cycle adds a response window]  answer only the decision-critical, verifiable points (待核实)
+[If a cycle adds a response window]  answer only the decision-critical, verifiable points
 ```
 
 Since the traditional process gives no reply turn, the highest-leverage move is **defensive
@@ -78,19 +79,19 @@ must all be visible in the submitted pages.
 ## Misreadings to avoid
 
 - **Expecting a rebuttal.** Do not hold back an answer "for the response" — there usually is none
-  (verify the current cycle; 待核实).
+  (none is stated on the INFOCOM 2027 pages; verify the current cycle).
 - **Treating early-reject as a fluke.** It is a deliberate screen; a uniform low score means the
   paper did not read as INFOCOM-ready.
-- **Under-tagging the topic.** The automated assignment is only as good as your metadata; wrong
-  tags route you to the wrong readers.
-- **Assuming SIGCOMM norms.** Artifact-heavy, rebuttal-driven expectations do not transfer.
+- **Hiding the subarea.** The assignment system analyzes the manuscript itself; vague framing sends it
+  to the wrong readers.
+- **Assuming SIGCOMM norms.** Artifact-heavy, shepherded-revision expectations do not transfer.
 
 ## Output format
 
 ```text
 [Process stage] pre-submission / under review / early-reject / final decision / accepted
 [Decision category] early-reject / reject / accept, with the criterion driving it
-[Assignment risk] do topic tags + abstract route to the right subarea? yes/no
+[Assignment risk] do the abstract, framing, and topics route to the right subarea? yes/no
 [Defensive-writing gaps] <objections to pre-empt in the PDF, since no rebuttal>
-[If response window exists] <the decision-critical points to answer (待核实 the window itself)>
+[If response window exists] <the decision-critical points to answer>
 ```

@@ -10,7 +10,7 @@ English | [简体中文](README.zh-CN.md)
 
 Twelve agent skills for manuscripts targeted at **Journal of Economic Behavior and Organization (JEBO)**. The pack is tuned to behavioral economics, organization, institutions, experiments, and decision-making outside frictionless textbook settings; it keeps the manuscript distinct from Experimental Economics, Games and Economic Behavior, Management Science, and Journal of Public Economics and emphasizes mechanism-forward behavioral evidence with transparent experimental or institutional design.
 
-**Official basis checked 2026-06** (re-check volatile details before submission): see [`resources/official-source-map.md`](resources/official-source-map.md).
+**Official basis checked 2026-12-27** (re-check volatile details before submission; note the US$ 175 non-refundable submission fee): see [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## Why a separate stack?
 
@@ -65,7 +65,7 @@ jebo-workflow → jebo-topic-selection → jebo-literature-positioning → jebo-
 ## Related Links
 
 - https://www.sciencedirect.com/journal/journal-of-economic-behavior-and-organization
-- https://www.elsevier.com/journals/journal-of-economic-behavior-and-organization/0167-2681/guide-for-authors
+- https://www.sciencedirect.com/journal/journal-of-economic-behavior-and-organization/publish/guide-for-authors
 
 ## License
 

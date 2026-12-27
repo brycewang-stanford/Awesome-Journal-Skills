@@ -20,14 +20,16 @@ readers, to Editorial Board members, or to the editor.
 
 1. **Eligibility first.** The author (and all coauthors) must be **members of the MLA**. The essay
    must not have been **previously published in any language** or be **under consideration elsewhere**;
-   a **revised version of a manuscript previously submitted to PMLA is not considered**.
+   a **revised version of a manuscript previously submitted to PMLA is not considered**. The MLA may
+   also desk-reject an author's new submission sent within a year of the previous one.
 2. **Anonymous (blind) review.** Reviewers do not know the author; the author's name is concealed from
    readers, the Editorial Board, and the editor until a final decision. Reviewers, board members, or
    the editor **recuse** themselves if they suspect they know the author.
 3. **At least two reviewers.** Each eligible essay goes to **at least two** reviewers (often three),
    who are asked for thoughtful, substantive reports.
 4. **Editorial Board decides.** Essays recommended by reviewers go to the **Editorial Board**, which
-   meets periodically with the editor to **make final decisions**. The **Advisory Committee** reports
+   meets periodically with the editor to **make final decisions**. About **twenty percent** of articles
+   are recommended to the board, which discusses each at length and gives feedback. The **Advisory Committee** reports
    on submitted articles.
 5. **Generalist standard.** Decisions favor essays that address a **significant problem**, draw out
    their implications, and engage a **broad readership** — newer scholars publish alongside
@@ -39,14 +41,14 @@ readers, to Editorial Board members, or to the editor.
 - Engage the relevant criticism, including across periods/fields (see `pmla-scholarly-positioning`).
 - Ground every claim in close reading the reviewers can check (see `pmla-textual-evidence-and-close-reading`).
 - Anonymize thoroughly (see `pmla-submission`) — a self-identifying reference can compromise blind review.
-- Disclose any AI-tool-generated content at submission.
+- Cite all AI-created content, and say how AI was used, in the manuscript at submission.
 
 ## Anti-patterns
 
 - Submitting a narrow specialist piece to a generalist journal
 - Ignoring obvious related criticism
 - Leaving self-identifying references that break anonymity
-- Submitting while the essay is under review elsewhere, or resubmitting a previously declined PMLA essay
+- Submitting while the essay is under review elsewhere, or resubmitting a previously submitted PMLA essay
 - Forgetting the MLA-membership requirement for every author
 
 

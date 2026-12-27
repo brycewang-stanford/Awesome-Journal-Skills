@@ -6,7 +6,7 @@ description: Use when positioning a Current Anthropology (CA) manuscript against
 # Literature Positioning (curranthro-literature-positioning)
 
 At CA, positioning is not throat-clearing — it is how an all-fields readership *and your future
-commentators* see the gap and the move. Because Major Articles receive the **CA✩ Treatment** (signed
+commentators* see the gap and the move. Because Major Articles can receive the **CA✩ Treatment** (signed
 Comments from international scholars, then your Reply), the literature you engage doubles as a map of
 *who will be invited to comment*. Position the paper in a **live anthropological conversation** a reader
 outside your subfield can recognize, while practicing the citational politics a transnational journal

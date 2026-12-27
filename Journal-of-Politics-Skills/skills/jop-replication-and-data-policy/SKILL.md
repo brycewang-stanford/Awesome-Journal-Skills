@@ -30,13 +30,20 @@ materials before publication, and **manuscripts that are not replicable are reje
    the time of publication**.
 4. **The four required items.** A **readme** (lists/describes every file, plus operating system and
    software version), the **dataset(s)** (all variables used to produce every figure, table, and
-   quantitative result), a **codebook** (names and defines every variable), and the **code**.
+   quantitative result), a **codebook** (names and defines every variable), and the **code**. The
+   Instructions also ask for a **log** showing all replication files running smoothly.
+5. **Simulation work.** Set and report a seed. Where exact replication is impossible by design, results may
+   deviate from the published numbers by no more than **5 percent**.
 
 ## When data cannot be shared (access path)
 
+- **Tell the editor at initial submission**, in the cover-letter window of Editorial Manager, if data are
+  embargoed, confidential, or proprietary. Do not wait for acceptance.
+- Embargoes must be lifted before publication. For confidential or proprietary data you must submit the
+  code, a readme naming the restricted files, and a **log file** with the output reported in the paper.
 - **Explain why** the data cannot be shared (ethics, privacy, or provider/legal restriction).
 - Give **README instructions on exactly how others can obtain the data** (access process, contact).
-- Where possible, **provide synthetic or simulated data** so the code can be exercised end-to-end.
+- Good practice, not a stated JOP rule: **provide synthetic or simulated data** so the code can be exercised end-to-end.
 
 ## Build-as-you-go checklist
 

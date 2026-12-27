@@ -12,23 +12,27 @@ OpenProceedings author guidelines, the decision email, and the registration page
 
 ## Camera-ready audit
 
-- **Use the host/OpenProceedings template,** current revision, within the per-shape page budget plus
-  any camera-ready allowance the acceptance letter states. Do not switch to `acmart` or `IEEEtran`.
+- **Use the host template,** current revision, within the per-shape page budget plus any
+  camera-ready allowance the acceptance letter states. The 2027 submission template is an A4
+  adaptation of ACM `sigconf` with EDBT macros; do not switch to a stock `acmart` or to `IEEEtran`.
 - **Complete the OpenProceedings license and copyright step:** the **CC-BY-NC-ND 4.0** publishing
   license (or the exact license the current volume specifies) with author-retained copyright. This
   is different from an ACM e-rights or IEEE copyright transfer — do not fill in the wrong form.
 - **Enter the volume metadata:** title/abstract, author order and affiliations, ORCIDs where asked,
   and the fields OpenProceedings needs for the **ISBN-bearing** volume and the DBLP/Scholar/SCOPUS
   records. Metadata errors in an open-access record are awkward to fix after the volume is frozen.
-- **De-anonymize (if the cycle was double-blind):** restore the author block, affiliations,
-  acknowledgements, funding, and the real system and repository names.
+- **Check the author block:** EDBT reviews single-blind, so names are already in the paper. The
+  title and author list are frozen after submission, except rare revision cases approved by the PC
+  chairs. Add acknowledgements, funding, and any generative-AI disclosure.
 - **Integrate reviewer-required and revise changes** faithfully — without strengthening claims beyond
   what was evaluated.
-- **Permanentize the artifact:** replace any anonymized or temporary link with a public,
+- **Keep the "Artifacts" section and permanentize the artifact:** replace any temporary link with a public,
   DOI-issuing archive under a compatible license, and update the availability statement to point at
   it.
-- **Confirm registration and presentation:** at least one author presents at the edition your cycle
-  feeds (recall the last-cycle roll to the next year).
+- **Confirm registration and presentation** against the acceptance letter. Papers from all three
+  2027 cycles present in Lille, 6-9 April 2027. Camera-ready dates: 10 June 2026, 14 October 2026,
+  and 10 February 2027 for cycles 1-3. The 2027 camera-ready and registration pages were not
+  published as of 2026-12-27.
 
 ## Open-access metadata and rights checks
 
@@ -42,24 +46,22 @@ OpenProceedings author guidelines, the decision email, and the registration page
 [Links]      every artifact / availability link resolves from a logged-out browser
 ```
 
-## De-anonymization sweep (if the cycle was double-blind)
+## Identity and link sweep
 
-| Anonymized at submission | Restore at camera-ready | Watch for |
+EDBT 2027 submissions were not anonymous, so this is a consistency check, not a de-anonymization.
+
+| Item | Camera-ready state | Watch for |
 |---|---|---|
-| Author block, affiliations, ORCID | Full, correctly ordered | Wrong author order breaks the citation |
+| Author block, affiliations, ORCID | Full, in the order submitted in CMT | Wrong author order breaks the citation |
 | System / prototype name | Real name throughout text, figures, artifact | A leftover placeholder in a caption |
-| Acknowledgements, funding | Restored | Grant numbers required by funders |
-| Repository / artifact link | Public DOI archive | The old anonymized URL surviving in a footnote |
-
-If the cycle was single-blind, there is nothing to de-anonymize — but still confirm the artifact link
-is the permanent, public one.
+| Acknowledgements, funding | Complete | Grant numbers required by funders |
+| Repository / artifact link | Public DOI archive | A temporary review-time URL surviving in a footnote |
 
 ## Worked example: integrating a revise change
 
 The reviewers required adding a tuned baseline at larger scale and moving an overhead result from the
 appendix into the body. Camera-ready move: place the overhead result in the scope/discussion with its
-measurement, add the promised scaling table with variance, restore the real system name in the
-figures, and point the availability statement at the now-public DOI-archived artifact — without
+measurement, add the promised scaling table with variance, and point the availability statement at the now-public DOI-archived artifact — without
 expanding the claim the reviewers accepted.
 
 ## Hedged logistics
@@ -77,7 +79,7 @@ expanding the claim the reviewers accepted.
 [Template + budget] host/OpenProceedings template, per-shape budget met? yes/no
 [License] CC-BY-NC-ND completed, copyright retained (not ACM/IEEE)? yes/no
 [Metadata] authors/affiliations/ORCID/keywords + ISBN volume fields complete? yes/no
-[De-anonymization] (if double-blind) author block / system name / links restored? yes/no
+[Identity + links] author block matches CMT; Artifacts section and links final? yes/no
 [Reviewer-change map] <required change -> final edit, no scope creep>
 [Open science] artifact link is a permanent DOI archive? yes/no
 [Remaining owner] <person -> task>

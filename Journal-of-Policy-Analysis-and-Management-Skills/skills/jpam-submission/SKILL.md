@@ -1,52 +1,56 @@
 ---
 name: jpam-submission
-description: Use when running the final pre-submission preflight for the Journal of Policy Analysis and Management (JPAM) via Wiley Research Exchange — article-type selection, anonymized preparation, the APPAM membership-or-fee requirement, abstract/format, ORCID, data-availability statement, and declarations. Final checks; it does not draft content.
+description: Use when running the final pre-submission preflight for the Journal of Policy Analysis and Management (JPAM) via Wiley Authors — article-type selection, anonymized preparation, the APPAM membership-or-fee requirement, abstract/format, ORCID, data-availability statement, and declarations. Final checks; it does not draft content.
 ---
 
 # Submission Preflight (jpam-submission)
 
-The last check before pressing submit through **Wiley Authors / Research Exchange**. JPAM uses an
-anonymized preflight in this pack, so the most common avoidable failure is an under-anonymized manuscript — and unlike most journals, JPAM
+The last check before pressing submit through **Wiley Authors**. JPAM is
+**double-blind**, so the most common avoidable failure is an under-anonymized manuscript — and unlike most journals, JPAM
 requires **APPAM membership or a paid submission fee** before a paper is considered. Verify volatile
-specifics on the official author page before relying on them (检索于 2026-06-22；以官网为准). As of
-**2026-06-22**, **Erdal Tekin** (American University) is the sitting Editor-in-Chief and the fee
+specifics on the official author page before relying on them (检索于 2026-12-27；以官网为准). As of
+**2026-12-27**, **Erdal Tekin** (American University) is the sitting Editor-in-Chief and the fee
 schedule below (non-member USD 100 / USD 40 student) is current on the APPAM JPAM Authors page;
 re-verify before submission.
 
 ## When to trigger
 
 - "Submitting tomorrow" — last pass before upload
-- Unsure which files/metadata Research Exchange expects
+- Unsure which files/metadata Wiley Authors expects
 - Confirming anonymization, the fee/membership requirement, and the data-availability statement
 
 ## Process facts (verify volatile items on the official page)
 
 - **Owner / publisher:** Association for Public Policy Analysis and Management (APPAM) / **Wiley**.
-- **Portal:** **Wiley Authors / Research Exchange**. APPAM routes submitters through Wiley; a Wiley
-  2026 editor-note search rendering says JPAM recently transitioned from the older portal to Research
-  Exchange. Follow the live Research Exchange prompts at upload.
-- **Review model:** prepare as **double-blind/anonymized** — anonymize the manuscript; keep a separate
-  title page ready and follow Research Exchange file labels.
-- **Article types:** Feature Research Articles, Methods for Policy Analysis, Policy Retrospectives
-  (peer-reviewed); Point/Counterpoint and Policy Insights (invited, **not** peer-reviewed); Book Reviews.
+- **Portal:** **Wiley Authors** (`authors.wiley.com/journal/PAM`). Some older JPAM pages still point to
+  ScholarOne or Editorial Express; do not start a submission there.
+- **Review model:** **double-blind** — anonymize the manuscript and supply a **separate title page file**.
+  The title page carries co-author details and the data availability, funding, conflict-of-interest and
+  ethics statements that apply.
+- **Article types:** Feature Research Articles, Methods for Policy Analysis, Policy Retrospectives (review
+  and synthesis; review process not stated), Point/Counterpoint (**invited**, not peer-reviewed), Policy
+  Insights (**open to submissions**, not peer-reviewed), Book Reviews.
 - **Membership-or-fee:** APPAM members submit free with no submission cap; non-members pay a
-  **submission fee** (**USD 100 professionals / USD 40 students**, student ID required), with **no fee for
-  resubmission** and **waivers** for economically disadvantaged countries / financial hardship via
+  **submission fee** (**USD 100 professionals / USD 40 students**) per manuscript, with **no refunds** and **no fee for
+  resubmission**. The student rate applies only if **all co-authors are current students**, with IDs for
+  all of them. Upload the membership proof, fee receipt or approved waiver with the manuscript; **waivers** cover economically disadvantaged countries / financial hardship via
   info@appam.org.
-- **Abstract / length:** confirm the current abstract cap and feature-article length guidance on the
-  author page and live Research Exchange prompts. The sourced numeric cap in this pack is Policy
-  Insights at **3,000 words or fewer**.
-- **Style:** Wiley/APPAM house reference style; have the corresponding-author ORCID and standard
-  declarations ready if prompted.
-- **Data availability:** a data-availability statement and an archived data/code package are expected for
-  publication (see `jpam-transparency-and-data`).
+- **Abstract / length:** no feature-article or abstract word limit was found on an official page. Policy
+  Insights has a maximum of **3,000 words**, with no regression tables or equations in the main text.
+- **Style:** author-date; **APA 7th edition** with the exceptions in the JPAM Style Guide (2022). The current
+  author page names the **Chicago Manual of Style** as default for issues it does not cover, so check the live
+  page before final formatting. Have an ORCID iD ready.
+- **AI use:** disclose any AI-assisted technology, what was used and how, **in the initial submission**, in
+  the Acknowledgements or notes (keep identifying details out of the anonymized file).
+- **Data and code:** publication is **contingent on complete replication materials** in a public repository,
+  with a read-me (see `jpam-transparency-and-data`).
 
 ## Preflight checklist
 
 ### Type & length
-- [ ] Article type chosen; peer-review status understood (Feature vs. invited types)
-- [ ] Abstract within the current cap; states question + policy + design + finding + implication
-- [ ] Length within the current guidance for the chosen type
+- [ ] Article type chosen; peer-review status understood (Feature vs. non-reviewed types)
+- [ ] Abstract states question + policy + design + finding + implication
+- [ ] Policy Insights only: ≤ 3,000 words, no regression tables or equations in the main text
 
 ### Anonymity (double-blind)
 - [ ] No author names, affiliations, or acknowledgments in the manuscript
@@ -56,13 +60,15 @@ re-verify before submission.
 
 ### Fee / membership & metadata
 - [ ] APPAM membership current **or** submission fee paid **or** approved waiver in hand
-- [ ] Corresponding-author **ORCID** ready (confirm requirement)
+- [ ] Student rate used only if **all** co-authors are students (IDs for each)
+- [ ] **ORCID iD** ready
 - [ ] Figures/tables self-contained and accessible (see `jpam-tables-figures`)
 
 ### Compliance & files
 - [ ] Ethics / IRB / human-subjects compliance stated as needed
 - [ ] Original work; preprint status checked against Wiley policy
-- [ ] **Data-availability statement** included; replication package staged (see `jpam-transparency-and-data`)
+- [ ] AI-assisted technology disclosed, if used
+- [ ] **Data-availability statement** on the title page; replication package staged (see `jpam-transparency-and-data`)
 
 ## Automated preflight (run this first)
 
@@ -90,16 +96,16 @@ it lists as *not checked* still needs the manual items below.
 
 - Leaving author identifiers in the text, acknowledgments, or file metadata (breaks anonymity)
 - Forgetting the **membership-or-fee** step and having the submission held or returned
-- Sending a full research paper to the invited, non-reviewed Point/Counterpoint or Policy Insights slots
-- Submitting with no data-availability statement when the policy expects one
-- Following older portal instructions instead of Wiley Authors / Research Exchange
+- Sending a full research paper to the non-reviewed Point/Counterpoint (invited) or Policy Insights sections
+- Leaving the replication package for later: publication is contingent on it
+- Following older ScholarOne or Editorial Express instructions instead of Wiley Authors
 
 ## Output format
 
 ```
-【Type】Feature / Methods / Retrospective / (invited type) — peer-reviewed? [Y/N]
+【Type】Feature / Methods / Retrospective / Policy Insights / (invited) Point/Counterpoint — peer-reviewed? [Y/N]
 【Anonymized】text + self-refs + file metadata clean? [Y/N]
-【Abstract】within cap; states implication? [Y/N]
+【Abstract】states finding + implication? [Y/N]
 【Fee / membership】member / fee paid / waiver? [which]
 【ORCID + data-availability statement】[Y/N]
 【Repro package】staged (see jpam-transparency-and-data)? [Y/N]

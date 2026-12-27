@@ -10,7 +10,7 @@ English | [简体中文](README.zh-CN.md)
 
 Twelve agent skills for manuscripts targeted at **Journal of Environmental Economics and Management (JEEM)**. The pack is tuned to environmental economics, resource economics, climate policy, regulation, valuation, and natural-resource management; it keeps the manuscript distinct from Review of Environmental Economics and Policy, AEJ Economic Policy, Journal of Public Economics, and Nature Climate Change and emphasizes economic identification linked to environmental mechanisms and policy welfare.
 
-**Official basis checked 2026-06** (re-check volatile details before submission): see [`resources/official-source-map.md`](resources/official-source-map.md).
+**Official basis checked 2026-12-27** (re-check volatile details before submission): see [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## Why a separate stack?
 
@@ -18,7 +18,7 @@ Twelve agent skills for manuscripts targeted at **Journal of Environmental Econo
 |-------------------------|----------------|
 | Scope | The main claim must speak to environmental economics, resource economics, climate policy, regulation, valuation, and natural-resource management |
 | Sibling boundary | The paper must explain why it belongs here rather than Review of Environmental Economics and Policy, AEJ Economic Policy, Journal of Public Economics, and Nature Climate Change |
-| Evidence standard | Designs, models, reviews, or qualitative evidence must match economic identification linked to environmental mechanisms and policy welfare |
+| Evidence standard | Designs, models, or qualitative evidence must match economic identification linked to environmental mechanisms and policy welfare |
 | Source discipline | Current process facts are cited or marked 待核实 |
 
 ## Quick Start

@@ -24,9 +24,10 @@ fine paper that reads like a vague performance claim or a re-skinned ML result w
   overhead or failure cases; quantify them rather than hiding them. A database reviewer's first two
   objections are usually "unfair baseline" and "unrealistic scale" — pre-empt both.
 - **Respect the per-shape page budget** as a design constraint (Regular / Experiments-&-Analysis
-  ≤12 pages; Vision ≤6; references unlimited — reverify per cycle). References do not count, but
-  figures, tables, and appendices in the body do.
-- **Use the OpenProceedings/host template,** not `acmart` or `IEEEtran` carried from a US venue.
+  ≤12 pages; short / Vision ≤6; references unlimited — EDBT 2027). References and the required
+  Artifacts section do not count, but figures, tables, and all appendices do.
+- **Use the host template,** an A4 adaptation of ACM `sigconf` in 2027, not a stock US-letter
+  `acmart` or `IEEEtran` carried from another venue.
 
 ## Paper-shape skeletons
 

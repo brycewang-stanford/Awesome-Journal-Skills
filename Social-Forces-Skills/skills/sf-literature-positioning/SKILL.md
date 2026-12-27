@@ -50,7 +50,7 @@ positioning at SF is necessarily lean.
 ## What SF editors and referees expect from positioning
 
 Social Forces, a long-standing flagship general sociology journal published by Oxford University Press
-for the Southern Sociological Society, draws referees across stratification, demography, work, family,
+in partnership with the UNC Chapel Hill Department of Sociology, draws referees across stratification, demography, work, family,
 culture, networks, and religion. A positioning section passes this gate:
 
 | Referee question | Passing answer at SF | Early-decline signal |

@@ -10,8 +10,8 @@ that IPSN now submits through the merged **SenSys (Embedded AI and Sensing Syste
 | Resource | Use it to... |
 | --- | --- |
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | See a before-to-after abstract/introduction rewrite for a TinyML-on-a-microcontroller sensing paper. Illustrative fictional paper; no policy invented. |
-| [`exemplars/library.md`](exemplars/library.md) | Benchmark against real, verified IPSN papers across the IP track, the SPOTS track, and real deployments, and avoid sibling-venue confusion with SenSys, MobiCom, and NSDI. |
-| [`official-source-map.md`](official-source-map.md) | Confirm the IPSN-lineage facts (IP/SPOTS tracks, 12-page double-blind ACM format, awards) and the SenSys merger before giving submission-ready advice. |
+| [`exemplars/library.md`](exemplars/library.md) | Benchmark against real, verified IPSN papers across the IP and SPOTS shapes and real deployments, and avoid sibling-venue confusion with SenSys, MobiCom, and NSDI. |
+| [`official-source-map.md`](official-source-map.md) | Confirm the IPSN-lineage facts (history of the IP/SPOTS tracks, 12-page double-blind ACM format, awards), the SenSys merger, and the SenSys 2027 rules before giving submission-ready advice. |
 | [`external_tools.md`](external_tools.md) | Open the historical IPSN surfaces and the live successor SenSys / CPS-IoT Week pages, plus cross-check sources for when the gateway blocks a direct fetch. |
 | [`code/README.md`](code/README.md) | Use the shared replication-package tooling, plus the IPSN-specific hardware/firmware/deployment checks the generic kit cannot make. |
 
@@ -29,7 +29,7 @@ still-running standalone venue: route the actual submission to the successor Sen
 1. Route and frame with
    [`../skills/ipsn-topic-selection`](../skills/ipsn-topic-selection/SKILL.md) (IP vs SPOTS, and the
    merger routing) and [`../skills/ipsn-writing-style`](../skills/ipsn-writing-style/SKILL.md) —
-   picking the track and the venue before writing is the highest-leverage move.
+   picking the framing and the venue before writing is the highest-leverage move.
 2. Build evidence with [`../skills/ipsn-experiments`](../skills/ipsn-experiments/SKILL.md),
    [`../skills/ipsn-reproducibility`](../skills/ipsn-reproducibility/SKILL.md), and
    [`code/README.md`](code/README.md).

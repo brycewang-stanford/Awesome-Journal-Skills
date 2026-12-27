@@ -6,25 +6,25 @@ A concise title naming the mechanism or contribution.
 
 ## Abstract
 
-State the question, design or review frame, key finding, and implication. Re-check any journal-specific word limit.
+State the question, design, key finding, and implication. Maximum 250 words.
 
 ## 1. Introduction
 
 - Problem for the JHE audience.
-- Main result or synthesis.
+- Main result.
 - Contribution relative to American Journal of Health Economics, Journal of Public Economics, Health Economics, and AEJ Economic Policy.
 
 ## 2. Background and Framework
 
 Use the terms that matter: provider incentives, insurance design, patient selection, clinical-policy margin, health-data privacy.
 
-## 3. Evidence / Model / Review Design
+## 3. Evidence / Model
 
-Document data, assumptions, review protocol, or qualitative coding.
+Document data, assumptions, or qualitative coding.
 
-## 4. Results or Synthesis
+## 4. Results
 
-Report estimates, mechanisms, conceptual framework, or evidence map.
+Report estimates and mechanisms.
 
 ## 5. Robustness / Alternative Explanations
 

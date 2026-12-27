@@ -44,12 +44,12 @@ The Annals's constraints differ from a specialty geography journal or a methods 
 | Length                | **Article ≤ 11,000 words *including* abstract, refs, notes, tables, captions** | Budget the whole document, not just the body                     |
 | Other formats         | **Forums** (≤ 25,000 total) and **Commentaries** (< 2,000)                     | Choose the right format up front                                 |
 | Style                 | **Chicago Manual of Style** (author-date); 3–5 italicized keywords             | Not a generic style; keywords italicized & alphabetized          |
-| Exhibits              | **Maps held to cartographic standard** (projection, classification, legend)    | A Cartography Editor reviews; figures count toward the cap       |
+| Exhibits              | **Maps held to cartographic standard** (projection, classification, legend)    | A Cartography Editor reviews; table and caption words count toward the cap |
 | Transparency          | Spatial-data **provenance + geoprivacy**; T&F data policy                      | Document sources/CRS/processing; mask sensitive locations        |
 
 Volatile specifics (editors and terms, exact caps, abstract length, fee/APC, data-policy wording) change
 — items not directly confirmed are marked **待核实** in
-[`resources/official-source-map.md`](resources/official-source-map.md). **Official basis checked 2026-06.**
+[`resources/official-source-map.md`](resources/official-source-map.md). **Official basis checked 2026-12-27.**
 **Verify on the official journal page.**
 
 ### The four areas (declare one)

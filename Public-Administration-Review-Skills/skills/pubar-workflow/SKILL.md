@@ -22,13 +22,14 @@ contribution to scholarship *and* a defensible "so-what" for public managers.
 | Situation | Article type | Route to |
 |-----------|--------------|----------|
 | Full empirical study, broad PA significance | **Scholarly Take** (research manuscript, ≤ 8,000 words) | normal pipeline below |
-| Conceptual / theoretical or "state of PA" thought piece | **Conceptualizing Public Administration** | `pubar-theory-building` early |
+| Conceptual / theoretical or "state of PA" thought piece (**invited** section) | **Conceptualizing Public Administration** | `pubar-theory-building` early |
 | Research manuscript by an early-career scholar | **Early Career Intel** | normal pipeline, scope tightly |
-| Practitioner–scholar co-authored, practice-driven | **Practically Speaking** | `pubar-writing-style` (practitioner voice) early |
+| Co-authored by at least one scholar and one practitioner, practice-driven (Executive Summary ≤ 1,200 words) | **Practically Speaking** | `pubar-writing-style` (practitioner voice) early |
 | Book review | **Public Administration in Print** | out of scope for this empirical stack |
 
-> Whatever the type, **Evidence for Practice** (3–5 takeaway points for practitioners) is expected —
-> encouraged at first submission, required at revision (检索于 2026-06；以官网为准).
+> Scholarly Takes, Conceptualizing PA and Early Career Intel all carry **Evidence for Practice** (3–5
+> takeaway points for practitioners) — encouraged at first submission, required at revision (检索于
+> 2026-12-27；以官网为准).
 
 ## Routing map (stage → skill)
 

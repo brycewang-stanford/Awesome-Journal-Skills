@@ -115,7 +115,7 @@ Mapped to the skill checklists:
 - **Method demoted to a tool** — the heterogeneity-robust staggered estimator appears only where the design
   is discussed; the estimator choice follows the modern-staggered-DiD guidance in [`../code/`](../code/).
 - **Respects the cap** — three roadmap sections not seven, minimal jargon, framing legible to any PA reader
-  within the JPART word limit (`jpart-writing-style`: ~12,000 words including abstract, tables, references).
+  within the JPART word limit (`jpart-writing-style`: 12,000 words including abstract, tables, references).
 
 > Next: stress-test the design with the shared
 > [`../../../shared-resources/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md)

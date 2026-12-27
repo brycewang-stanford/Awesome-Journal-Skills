@@ -15,7 +15,7 @@
 >
 > **Use principle (zero hallucination):** this file gives **design positioning only**. It does not
 > reproduce or invent results, throughput numbers, or table figures — read the original on ACM DL
-> before citing anything. For SoCC-specific policy, scope, and the two-round model, see
+> before citing anything. For SoCC-specific policy, scope, and the round model, see
 > [`../official-source-map.md`](../official-source-map.md).
 
 ---

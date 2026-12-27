@@ -28,6 +28,12 @@ skill also covers the journal's **Highlights** requirement.
    colorblind-safe schemes; avoid implying precision the data lack.
 5. **Accessible.** Colorblind-safe palettes, legible in grayscale, vector output (PDF/EPS) for print;
    no information conveyed by color alone.
+6. **Generative AI, narrowly.** AI must not create or alter primary research images (brightness and contrast
+   included). Explanatory diagrams are allowed, and so are data plots derived reproducibly from the data with the
+   tool reported in Methods. Disclose AI images in the caption and the AI statement. Do not use general-purpose
+   AI image tools for a graphical abstract.
+7. **Study-area maps** show only the area studied and carry the Guide's note that map lines delineate study areas
+   and do not necessarily depict accepted national boundaries.
 
 ## Highlights (Elsevier requirement)
 

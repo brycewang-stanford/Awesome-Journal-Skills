@@ -7,7 +7,7 @@ Association's **open-access, non-technical synthesis** journal: a typical piece
 of economists, **not** a new identified result or a replication package. So the
 toolkit here is about **finding, organizing, and communicating** a literature —
 not about running regressions. Verify volatile process specifics on the official
-AEA/JEP pages (检索于 2026-06；以官网为准).
+AEA/JEP pages (检索于 2026-12-27；以官网为准).
 
 ## 1. Literature discovery & synthesis (the JEP core)
 
@@ -26,8 +26,8 @@ AEA/JEP pages (检索于 2026-06；以官网为准).
 ## 2. Reference management & writing
 
 - **Reference managers:** Zotero, BibTeX/BibLaTeX, EndNote — keep a clean,
-  complete bibliography; JEP applies **AEA house style at copyediting**, so the
-  submitted document need not pre-conform.
+  complete bibliography; JEP publishes no style guide, so any consistent style
+  will do for a proposal or first draft.
 - **Word vs. LaTeX:** JEP accepts **Word or PDF**; because the body carries **no
   equations**, Word is often the natural choice for an accessible essay (LaTeX is
   fine but its math edge is unneeded here).
@@ -61,11 +61,11 @@ shared-resources hub (reporting standards + reviewer-objection checklist) used a
 |------|------|
 | Venue | AEA, open access (free to read), four issues/year, founded 1987 |
 | What to send | A **2–5 page proposal** (preferred); ~10–15% of articles start unsolicited |
-| How to send | **Word or PDF email attachment to jep@aeapubs.org** (re-confirm); editor-driven review, no anonymous-referee portal |
+| How to send | **Word or PDF email attachment to jep@aeapubs.org** (re-confirm); editor-driven review, no online submission system |
 | Accessibility bar | Readable by **≥90% of AEA members**; intuition over notation |
 | Disclosure | AEA policy: interested-party ≥ US$10,000 / 3 yrs; funding sources stated |
-| Data & code | AEA repository at conditional acceptance, for any empirical content |
-| AI | Cannot be listed as an author |
+| Data & code | Trusted repository (such as the AEA's) prior to acceptance, for any empirical content |
+| AI | Cannot be listed as an author; any use, editing included, is described at submission |
 
 ## 6. Cautions
 
@@ -75,5 +75,5 @@ shared-resources hub (reporting standards + reviewer-objection checklist) used a
    effort on a full unsolicited draft.
 3. **Don't import research-paper apparatus** — no body equations, no coefficient
    tables, no significance asterisks; communicate via intuition and clear exhibits.
-4. **Stay a synthesizer, not an advocate** — the tooling above helps you *map and
-   weigh* a literature fairly, which is the JEP product.
+4. **Argue a view, fairly** — the tooling above helps you *map and weigh* a
+   literature; JEP then wants your point of view on it, not a literature review.

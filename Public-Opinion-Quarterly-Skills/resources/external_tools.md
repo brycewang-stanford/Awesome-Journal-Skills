@@ -72,7 +72,7 @@ terms before use, and verify any POQ-specific policy in
   wording, population, sample design, mode and dates, response rate + calculation, sample sizes +
   precision, clustering/weighting design effects)
 - Reproducibility hygiene: `renv.lock` / `requirements.txt`, set/report seeds, one master script
-- **Data Availability Statement** in the endmatter; restricted-data exemption + access path + synthetic data
+- **Data Availability Statement** in the endmatter; restricted data need a written exemption or embargo request to the editors
 
 ## 6. Figures & exhibits
 - Trend lines with uncertainty bands for opinion over time; coefficient/forest plots with design-based SEs
@@ -85,9 +85,10 @@ terms before use, and verify any POQ-specific policy in
 | Submission portal | **ScholarOne Manuscripts** (`mc.manuscriptcentral.com/poq`) — confirm current URL |
 | Publisher / affiliate | **Oxford University Press** / **AAPOR** |
 | Review model | **Double-blind** — anonymize the manuscript |
-| Submission types | Original Article (≤ 6,500 words) · Research Note (< 3,000) · Polls in Context (≤ 2,500) · Research Synthesis (≤ 6,500) · Book Review (~1,200) |
+| Submission types | Original Article (≤ 6,500 words) · Research Note (< 3,000) · Polls in Context (≤ 2,500; contact the section editor first) · Research Synthesis (≤ 6,500) · Book Review (~1,200) |
 | Disclosure | **Appendix A: Disclosure Elements** per AAPOR standards (response rate per AAPOR definitions, sampling, weighting) |
-| Data policy | Replication package to **POQ's Harvard Dataverse** + **Data Availability Statement**; archived before typesetting |
+| Data policy | Replication package to **POQ's Harvard Dataverse** + **Data Availability Statement** on acceptance; archived before typesetting |
+| First-submission format | PDF or Word, 12-point, double spaced; any conventional citation format (POQ's own style, adapted from Chicago 18th ed., applies on R&R); exact p-values in tables; alt text for figures |
 
 ## 8. Cautions
 1. **Verify volatile specifics** (editors, exact caps, section names, fee/APC, embargo, data-policy

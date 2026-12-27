@@ -1,6 +1,6 @@
 ---
 name: crim-data-analysis
-description: Use when executing and reporting the analysis for a Criminology (ASC / Wiley) manuscript so it survives expert review — honest uncertainty, robustness, and methods appropriate to crime counts, longitudinal panels, trajectory models, and recidivism survival. Guides analysis norms; it does not fabricate results.
+description: Use when executing and reporting the analysis for a Criminology (ASC; Wiley through 2026, Taylor & Francis from January 2027) manuscript so it survives expert review — honest uncertainty, robustness, and methods appropriate to crime counts, longitudinal panels, trajectory models, and recidivism survival. Guides analysis norms; it does not fabricate results.
 ---
 
 # Data Analysis (crim-data-analysis)

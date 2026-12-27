@@ -21,21 +21,31 @@ volatile specifics on the official page first.
 - **Owner / publisher:** American Academy of Religion (AAR) / Oxford University Press.
 - **Portal:** **ScholarOne / Manuscript Central**, `mc.manuscriptcentral.com/jaarel`. Upload uses a
   **Main Document (anonymous)** designation plus a separate **Title Page** (and Figure/Table/
-  Supplementary as needed).
+  Supplementary as needed). The upload page asks for **.doc, .rtf or .ps** and discourages LaTeX.
 - **Review:** **double-blind (double-anonymous).** Average time to a **first decision ≈ 106 days**
   (as of 2022); a final decision can take **up to ~6 months**. **Rejection rate ≈ 90%** (~8 articles
   per issue, ~32/year) — the broad-significance gate is the first hurdle.
-- **Length:** roughly **8,000–12,000 words including references and footnotes** (待核实 exact range).
+- **Length:** roughly **8,000–12,000 words including references and footnotes** (the page says
+  "roughly").
 - **Abstract:** **≤ 150 words.**
 - **Framing:** the article must address a question of **broad and fundamental interest to the study of
   religion** and reach beyond its subfield, or it is **returned for reframing before review**.
 - **Citations:** **in-text author-date**, NOT footnote citations; footnotes for substance only;
-  alphabetized year-keyed reference list. For issues the JAAR style sheet does not cover, consult the
-  **Chicago Manual of Style** (the sheet has cited the **15th ed.**; confirm the current edition —
-  待核实) (see `jaar-citation-and-style`).
+  alphabetized year-keyed reference list. Page numbers follow a **comma**: `(Wolf 1996, 33)`, not the older
+  colon form. Otherwise the sheet follows the **Chicago Manual of Style, 18th edition** (see
+  `jaar-citation-and-style`).
+- **Funding:** authors must **name their funding sources, or state that there are none, during the
+  submission process** (a portal field, not the anonymous main document).
+- **AI use:** JAAR follows OUP's AI policy. Disclose generative-AI use in the **cover letter and the
+  Acknowledgements** (and in the methods discussion if AI was part of the method); grammar correction and
+  reference formatting are exempt. Keep the acknowledgement on the title page while the paper is anonymous.
+- **Preprints:** allowed; a preprint does not bar submission, but its record must be updated with the
+  published DOI on acceptance.
+- **Data:** sharing data and code is strongly encouraged where ethically feasible; no data-availability
+  statement is required. Public datasets are cited in the reference list.
 - **House conventions:** gender-neutral language, serial comma, italicized foreign terms, consistent
   transliteration.
-- **Fees / open access:** **no submission fee** (verified 2026-06-22); an **optional open-access
+- **Fees / open access:** no submission fee is stated on the author pages (read 2026-12-27); an **optional open-access
   license** carries an OA charge alongside the standard license, and OUP **Read & Publish** agreements
   may cover it. OUP sets the exact APC on its live charges page — confirm there.
 
@@ -54,7 +64,9 @@ volatile specifics on the official page first.
       study," not "my prior study")
 - [ ] **Separate title page** with author info prepared as its own file
 - [ ] Identifying **file metadata stripped** (document properties)
-- [ ] Acknowledgments/funding moved off the anonymized document
+- [ ] Acknowledgments/funding moved off the anonymized document; funding sources (or "none") ready to enter
+      in the portal
+- [ ] Any generative-AI use disclosed in the cover letter and Acknowledgements
 
 ### Style & files
 - [ ] **In-text author-date** citations; footnotes substantive only; reference list keyed and alphabetized
@@ -118,7 +130,7 @@ pre-review for a recurring set of reasons. Clear all of these before you press s
 | Author identity in the main file | Anonymize body + strip document properties |
 | Footnote citations | Convert to author-date (`jaar-citation-and-style`) |
 | Over length / bloated notes | Prune notes; cite in-text |
-| Abstract over the limit | Trim to the limit (≤150 words, 待核实) |
+| Abstract over the limit | Trim to the limit (≤150 words) |
 | Unsolicited book review | Don't — reviews are commissioned via the Book Review Editor; not accepted unsolicited, and not from graduate students |
 | Wrong fit (advocacy or pure area study) | Re-pitch as analytic study of religion, or choose another venue |
 
@@ -138,9 +150,9 @@ Manuscript Central expects for double-anonymous review:
   and glossed; one transliteration system; abstract trimmed to the cap.
 
 Hedged calibration: the portal (ScholarOne / Manuscript Central at `mc.manuscriptcentral.com/jaarel`),
-the AAR/Oxford University Press ownership, and the double-anonymous model are stable anchors; the exact
-word range, the abstract cap, file-designation labels, and ethics/data statements are volatile — verify
-each on the journal's current submission guidelines before this final pass, as the prompt requires.
+the AAR/Oxford University Press ownership, and the double-anonymous model are stable anchors; the word
+range, the abstract cap, file-designation labels, and the funding/AI rules were read on 2026-12-27 and can
+change — recheck them on the journal's submission guidelines before this final pass.
 
 ## Supplementary resources
 

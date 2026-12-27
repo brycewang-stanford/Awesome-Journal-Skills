@@ -1,14 +1,16 @@
 ---
 name: pods-author-response
-description: Use when drafting ACM PODS author responses, covering the short ~48-hour double-anonymous rebuttal that corrects misreadings of proofs and definitions, and — distinctively — the shepherded revision cover letter that maps every required item to a concrete change in the resubmitted paper and survives the shepherd's second read.
+description: Use when drafting ACM PODS author responses, covering the four-day double-blind rebuttal phase that corrects misreadings of proofs and definitions, and — distinctively — the revision cover letter that maps every required item to a concrete change in the resubmitted paper before the final notification.
 ---
 
 # PODS Author Response
 
 Use this after PODS reviews are released. PODS has **two distinct speaking turns**, and conflating
-them is a common mistake: a short **rebuttal** (about 48 hours, a few thousand characters) right after
-reviews, and — if you receive a **revision** decision — a **revision cover letter** accompanying a
-resubmitted paper that a **shepherd** re-reads. Both stay double-anonymous: do not reveal authors,
+them is a common mistake: a **rebuttal** in a four-day phase
+after reviews (PODS 2028 Cycle 1: Jul 26-29, 2027; Cycle 2: Jan 24-27, 2028), and — if the initial
+notification asks for a **revision** — a **revision cover letter** with the resubmitted paper two weeks
+later. The calls state no length limit for either; follow the instructions in EasyChair and in your
+notification. Both stay double-blind: do not reveal authors,
 affiliations, or a named system, even to strengthen a point.
 
 ## Triage (both turns)
@@ -21,7 +23,7 @@ affiliations, or a named system, even to strengthen a point.
 - Keep every word anonymous: no institution, no funder, no real system name, no "our earlier work"
   phrased in the first person.
 
-## Turn 1 — the 48-hour rebuttal
+## Turn 1 — the rebuttal
 
 Short and correctness-focused. The rebuttal exists to **clarify misunderstandings and factual errors
 via pointers to the submitted paper** — not to present new mathematics.
@@ -29,14 +31,14 @@ via pointers to the submitted paper** — not to present new mathematics.
 - Point to the exact definition, lemma, or appendix proof the reviewer overlooked ("the proof the
   reviewer requests is already in Appendix B, Lemma 7").
 - Concede a genuine error plainly and state whether it is fixable in a revision.
-- Do **not** paste a new proof the reviewers cannot verify in 48 hours; promising an unwritten proof
+- Do **not** paste a new proof the reviewers cannot verify in a few days; promising an unwritten proof
   does not move a theory review — it flags the gap.
 
 ## Turn 2 — the revision cover letter (the distinctive PODS move)
 
-A revision (minor or major) is a genuine shepherded second round. The cover letter is a **change
+A revision is a genuine second read before the final notification. The cover letter is a **change
 ledger**: for every required item, either make the change and show exactly where, or explain precisely
-why it is unnecessary — and satisfy the shepherd.
+why it is unnecessary.
 
 ```text
 [R1.1] Required: "the complexity bound in Thm 3 is not justified"
@@ -50,7 +52,7 @@ why it is unnecessary — and satisfy the shepherd.
 ```
 
 The rule that turns a revision into an acceptance: **address every required item.** An item neither
-done nor explicitly and defensibly declined is what the shepherd's read punishes.
+done nor explicitly and defensibly declined is what the second read punishes.
 
 ## Reviewer pushback patterns
 
@@ -74,13 +76,13 @@ done nor explicitly and defensibly declined is what the shepherd's read punishes
 - Respond to the criterion the reviewer raised (correctness, tightness, modeling, novelty), not the one
   you would rather defend.
 - Length and format norms for both turns vary by cycle; confirm the current instructions before sending.
-- The shepherd decides the revised paper; make the **paper**, not the letter, carry the corrected
+- The revised paper is what gets decided; make the **paper**, not the letter, carry the corrected
   mathematics.
 
 ## Output format
 
 ```text
-[Turn] 48-hour rebuttal / revision cover letter
+[Turn] rebuttal / revision cover letter
 [Priority issue] <reviewer concern>
 [Decision dimension] correctness / tightness / modeling / significance / clarity
 [Change ledger] <required item -> DONE/PARTIAL/DECLINED + where in paper/appendix>

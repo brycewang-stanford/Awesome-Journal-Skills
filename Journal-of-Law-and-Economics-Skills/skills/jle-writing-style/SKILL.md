@@ -31,7 +31,7 @@ JLE prose is **plain, direct, and institution-aware**. The introduction should f
 3. **Name the legal variation plainly.** "We use the staggered adoption of state damages caps" beats euphemism; JLE readers want the identification stated.
 4. **Explain the institution in economists' terms.** State who is bound, when the rule binds, and the counterfactual rule — but in one efficient paragraph, not a treatise.
 5. **Calibrate the claim.** State the estimand (ATT / LATE / local-at-threshold) and what it does *not* establish; over-claiming a local legal effect as universal is a frequent referee complaint.
-6. **Chicago author-date citations**, plain English, active voice; write the abstract and intro last.
+6. **Chicago author-date citations** (required only once accepted), plain English, active voice; write the abstract (**150 words at most**) and intro last. JLE style spells out "e.g.," "i.e.," and "etc."
 
 ## Checklist
 

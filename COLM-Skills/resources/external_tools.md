@@ -1,6 +1,6 @@
 # External Tools - COLM
 
-Access date: 2026-07-08; URLs re-verified 2026-11-23 (COLM moved its site from `colmweb.org` to `colm.cc`).
+Access date: 2026-07-08; URLs re-verified 2026-12-27 (COLM moved its site from `colmweb.org` to `colm.cc`; the blog is still on `colmweb.org`).
 
 These are the live official surfaces for a COLM cycle plus the author-side passes to
 run against them. COLM rewrites parts of its policy every edition — it is three
@@ -9,7 +9,9 @@ editions old — so nothing here substitutes for reopening the current pages.
 ## Official surfaces
 
 - COLM home (venue, dates, program; `colmweb.org` now redirects here): https://colm.cc/
-- Key dates: https://colm.cc/Conferences/2026/Dates
+- COLM 2027 reviewing admission policy (credits, random draw, 5-per-author cap, fee): https://colmweb.org/colm-blog/2026/12/16/reviewing-admission-policy-2027/
+- COLM blog: https://colmweb.org/colm-blog/
+- Key dates (2026, latest published): https://colm.cc/Conferences/2026/Dates
 - Call for Papers (scope, format, page limit, anonymity, LLM-usage policy): https://colm.cc/Conferences/2026/CallForPapers
 - Submission instructions (deadlines, template, double submission): https://colm.cc/Conferences/2026/SubmissionInstructions
 - Author guide (Code of Ethics, supplementary material, process): https://colm.cc/Conferences/2026/AuthorGuide
@@ -39,7 +41,9 @@ cross-check against the OpenReview group before acting.
 4. **Reciprocal-reviewing pass** — the nominated reviewer qualifies, is not reused
    across your group's other submissions, and anyone with 4+ submissions knows they
    are now in the reviewer pool.
-5. **Evidence pass** — model versions (including API model strings and dates),
+5. **Admission pass (2027)** — a credit holder is a co-author or a fallback venue is ready; no
+   author is on more than 5 submissions; someone is named to pay the fee.
+6. **Evidence pass** — model versions (including API model strings and dates),
    decoding parameters, prompts, and compute are reported precisely enough that the
    evaluation could be re-run; contamination exposure is discussed rather than
    hidden.
@@ -47,11 +51,12 @@ cross-check against the OpenReview group before acting.
 ## Do not infer
 
 - Do not project the 2026 timeline onto 2027 (no 2027 call was published as of
-  2026-11-23); COLM has already moved its dates,
+  2026-12-27, and the 2027 abstract stage moves several weeks ahead of the full paper);
+  COLM has already moved its dates,
   venue continent, and policy details between its first three editions.
-- Do not assume an artifact track or an acceptance-rate figure — neither was
-  verifiable for 2026. The 2026 FAQ does grant one extra camera-ready page and rules
-  out remote presentation (in-person only); re-check both for the next edition.
+- Do not assume an artifact track or a final acceptance rate — neither was
+  verifiable for 2026 (the chairs quote only a preliminary 29%).
+  The 2026 FAQ does grant one extra camera-ready page and rules out remote presentation (in-person only); re-check both for the next edition.
 - Do not treat COLM as sharing machinery with ACL/EMNLP (no ARR, no anonymity
   embargo found) or with PMLR venues (no PMLR volume; papers live on OpenReview).
   Check the current COLM pages instead of importing sibling-venue rules.

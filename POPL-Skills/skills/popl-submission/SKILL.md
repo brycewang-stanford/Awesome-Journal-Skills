@@ -6,11 +6,9 @@ description: Use when preparing a POPL submission for the single July HotCRP dea
 # POPL Submission
 
 Audit against the cycle you are actually entering. The mechanics below come from the
-POPL 2027 research-papers call, read 2026-07-08 through search renderings of
-`popl27.sigplan.org` (direct fetches were blocked — see
-`resources/official-source-map.md`). POPL 2027's cutoff was July 9, 2026, 11:59 PM
-AoE, one day after that check: confirm the live dates page before assuming any window
-is open.
+POPL 2027 research-papers call (`popl27.sigplan.org`, read directly 2026-12-27). POPL
+2027's cutoff, July 9, 2026, 11:59 PM AoE, has passed and no POPL 2028 call is published
+yet: treat these as the latest known rules, and take the next cycle's from its own call.
 
 ## The 2027-cycle mechanics
 
@@ -23,6 +21,16 @@ is open.
   `acmsmall` option, single column, 10 pt font on 12 pt line spacing, a 5.478 in by
   7.884 in text block. The call names **summary rejection** as the consequence of a
   shrunken font or widened block, and PACMPL takes no Word files.
+- **Appendices go in the supplement, never in the main PDF.** One supplementary file (PDF
+  or tarball), fully anonymized; reviewers may ignore it.
+- **Proof scripts at submission (new for 2027).** If mechanized proofs are a main
+  contribution, upload the scripts with the paper: proofs you fail to present now cannot be
+  presented at author response. Name any non-standard axiom in the paper.
+- **Reserve reviewer (new for 2027).** Unless exempt, a senior author is listed on the form
+  and registers on TPMS; failure may mean desk rejection.
+- **AI use.** ACM no longer asks you to disclose AI help with *writing*. AI used to conduct the
+  research (code, data, analysis, artifacts) must be described in detail in the methods section,
+  per the ACM policy the call links (text as quoted in the PLDI 2027 call, read 2026-12-27).
 - **Full double-blind.** Since POPL 2023 this replaced the older lightweight regime:
   reviewers never see author names, and identities are revealed only after
   conditional-acceptance decisions, only for the papers that made it.
@@ -40,7 +48,9 @@ pdftotext main.pdf - | grep -niE 'our (previous|earlier) (work|paper)|github|git
 tar tzf supplement.tar.gz | grep -E '\.git/|home/[a-z]+/|_CoqProject.*~' | head
 ```
 
-Cite your own prior papers in the third person, scrub `\author` blocks and grant
+Do **not** rename an existing system to hide a link to your earlier work: the POPL FAQ says
+this harms the review more than it helps anonymity. Cite your own prior papers in the third
+person, scrub `\author` blocks and grant
 lines, and route any proof development through an anonymized mirror rather than the
 lab repository.
 
@@ -50,6 +60,8 @@ lab repository.
 |---|---|---|
 | Text beyond 25 pages or altered format | Summary rejection | No |
 | Word manuscript | Not accepted by PACMPL tooling | No |
+| Appendix left inside the main PDF | Breaks the submission guidelines | No |
+| No reserve reviewer registered | Possible desk rejection | No |
 | Author-identifying PDF or supplement | Chair action against double-blind policy | No |
 | Same result under review elsewhere | Dual-submission violation | No |
 | Main theorem stated without its assumptions | Survives triage, dies in review | Only before upload |

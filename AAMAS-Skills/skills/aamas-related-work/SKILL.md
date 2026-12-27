@@ -20,7 +20,8 @@ work lives at *other* venues, which shapes both positioning and eligibility.
   suspicious as one that ignores it.
 - Treat conference proceedings and journals as archival unless the current rules say otherwise.
 - Cite arXiv and workshop versions without breaking double-blind; do not point reviewers to an
-  identity-revealing page.
+  identity-revealing page. The 2026 rules said not to cite an earlier public version of the
+  submitted paper itself, and the 2027 Q&A asks authors not to post new preprints during review.
 - Explain overlap with any concurrent or prior version, and do not submit duplicate archival
   work.
 

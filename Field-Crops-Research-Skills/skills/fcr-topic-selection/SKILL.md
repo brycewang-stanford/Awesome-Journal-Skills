@@ -21,9 +21,8 @@ invest, because FCR's scope boundary is strict and a mismatch is a fast desk rej
 1. **Field-based.** Conducted in the field, not **exclusively** under controlled conditions
    (greenhouse, pots, or **any system that constricts root growth**). A controlled-environment
    component is fine only when integrated with, and subordinate to, field results.
-2. **Multi-season / multi-environment relevance.** Field experiments should, unless exceptional
-   circumstances apply, span **at least two seasons and/or multiple locations/environments**. A
-   single-site, single-season trial usually fails the gate.
+2. **Multi-season / multi-environment relevance.** Field experiments **must be repeated in
+   at least two seasons or locations**. A single-site, single-season trial fails the gate.
 3. **A field crop.** Crops grown for **food, fibre, feed, or biofuel**. **Out of scope:**
    horticultural (vegetable/fruit) species, woody perennials, medicinal and non-cultivated species,
    and natural grasslands.

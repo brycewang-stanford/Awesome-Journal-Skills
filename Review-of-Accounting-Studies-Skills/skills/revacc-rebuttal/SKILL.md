@@ -15,7 +15,7 @@ description: Use when a Review of Accounting Studies (RAST) revise-and-resubmit 
 
 ## An R&R at RAST is a strong signal — treat it accordingly
 
-Because RAST often decides on the first round, an R&R is a meaningful vote of confidence rather than routine. That raises the stakes on getting the revision right: you may not get a third round, so resolve the **editor's first-order concerns substantively**, not rhetorically. Do the analytical (or modeling) work **before** drafting the letter — a RAST R&R turns on whether you have actually strengthened **identification, the economic channel, construct measurement, or the model**, not on rhetorical skill.
+Because RAST reserves revise-and-resubmit decisions for papers with a clear path to publication, an R&R is a meaningful vote of confidence rather than routine. That raises the stakes on getting the revision right: you may not get a third round, so resolve the **editor's first-order concerns substantively**, not rhetorically. Do the analytical (or modeling) work **before** drafting the letter — a RAST R&R turns on whether you have actually strengthened **identification, the economic channel, construct measurement, or the model**, not on rhetorical skill.
 
 ## Triage the referee points
 
@@ -34,7 +34,7 @@ The editor's letter is the binding map — it tells you which points are first-o
 
 ## Keep the manuscript consistent and anonymized
 
-Re-align variable names, hypothesis labels, table numbers, and the contribution statement after the revision so the paper still reads as one story. Keep it **double-anonymized** for the next round (no acknowledgements or self-citation leaks introduced during revision). Refresh the data-provenance trail so it regenerates all revised exhibits; confirm any current data/code expectation on the official page (待核实; 检索于 2026-06).
+Re-align variable names, hypothesis labels, table numbers, and the contribution statement after the revision so the paper still reads as one story. Keep it **double-anonymized** for the next round (no acknowledgements or self-citation leaks introduced during revision). Refresh the data-provenance trail so it regenerates all revised exhibits; the Springer guidelines require a data availability statement and encourage, but do not mandate, depositing data (re-verified 2026-12-27).
 
 ## Checklist
 

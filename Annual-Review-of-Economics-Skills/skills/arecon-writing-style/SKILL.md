@@ -35,11 +35,11 @@ ARE prizes the **future-agenda** ending more than most outlets: the empty cells 
 
 ## The abstract
 
-A review abstract describes **what the review does for the reader** — the field, why a synthesis now, the organizing idea, the headline state-of-knowledge takeaway — not a single empirical finding. Avoid "we estimate / we find a coefficient of…"; that is a primary-paper abstract. Confirm length/format limits on the Annual Reviews author pages (检索于 2026-06；以官网为准).
+A review abstract describes **what the review does for the reader** — the field, why a synthesis now, the organizing idea, the headline state-of-knowledge takeaway — not a single empirical finding. Avoid "we estimate / we find a coefficient of…"; that is a primary-paper abstract. The limit is **150 words**, with up to 6 keywords (检索于 2026-12-27；以官网为准).
 
 ## House style notes
 
-Annual Reviews uses its own format, including a **numbered/name reference style** distinct from AEA author-year (检索于 2026-06；以官网为准); the production editor applies house style at acceptance, so the delivered draft need not pre-conform, but the reference data must be complete and accurate. Keep prose crisp: length is a privilege, and every section must earn its pages by advancing the argument about the field.
+Annual Reviews uses its own format, including the **name-and-year (Harvard) reference style** for Economics, which authors are asked to follow (style files are on the author page) (检索于 2026-12-27；以官网为准). Footnotes are discouraged. AI tools may improve the readability of text you wrote, but not write the first draft, and any use must be acknowledged. Keep prose crisp: length is a privilege, and every section must earn its pages by advancing the argument about the field.
 
 ## Checklist
 

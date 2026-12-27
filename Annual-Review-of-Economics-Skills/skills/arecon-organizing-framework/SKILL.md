@@ -35,7 +35,7 @@ Pick **one** primary spine; a second axis can order papers within a section, but
 
 Stress-test by placing 5 hard cases (papers that resist categorization). If three have no home, the spine is wrong — redesign before drafting.
 
-> The spine is also what lets an ARE review be *selective without being incomplete*: once each cell is defined, confirmatory studies can be cited in clusters within their cell while the prose discusses only the cell-defining work. This is how you honor coverage and the ~25–40-page accessibility envelope at once (检索于 2026-06；以官网为准). Design the spine before deciding what to foreground.
+> The spine is also what lets an ARE review be *selective without being incomplete*: once each cell is defined, confirmatory studies can be cited in clusters within their cell while the prose discusses only the cell-defining work. This is how you honor coverage and the ~20–35-page accessibility envelope at once. Design the spine before deciding what to foreground.
 
 ## Checklist
 

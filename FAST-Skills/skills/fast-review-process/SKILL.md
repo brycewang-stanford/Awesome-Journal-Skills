@@ -1,6 +1,6 @@
 ---
 name: fast-review-process
-description: Use when reasoning about how a USENIX FAST submission is evaluated, covering double-blind program-committee review with outside referees, the author-response (rebuttal) period, the Accept / Accept-with-shepherding / One-shot-Revision / Reject decision set, how a one-shot revision differs from a journal R&R and from OSDI/ATC handling, and where author leverage exists.
+description: Use when reasoning about how a USENIX FAST submission is evaluated, covering double-blind program-committee review with outside referees, the author-response (rebuttal) period, the Accept / One-shot-Revision / Reject decision set with shepherding of accepted papers, how a one-shot revision differs from a journal R&R and from OSDI/ATC handling, and where author leverage exists.
 ---
 
 # FAST Review Process
@@ -9,7 +9,7 @@ Model the pipeline before interpreting any single review. FAST — the USENIX Co
 Storage Technologies — uses the USENIX systems-review machinery: **double-blind** program-committee
 review, an **author-response** period, PC **shepherding** for accepted papers, and a **one-shot
 revision** track. The most consequential mental shift for authors is understanding that FAST has
-*four* outcomes, not two, and that a one-shot revision is a real, bounded second chance — not a soft
+*three* outcomes, not two, and that a one-shot revision is a real, bounded second chance — not a soft
 accept and not an open-ended journal R&R.
 
 ## Process model
@@ -20,18 +20,18 @@ accept and not an open-ended journal R&R.
 - The **program committee** reviews, assisted by **outside referees** when needed. Storage papers are
   matched to reviewers from their subarea (file systems, SSD/NVM, KV stores, caching, reliability),
   so device details and evaluation state are scrutinized, not skimmed.
-- There is an **author-response (rebuttal) period** before notification: a short window to answer
-  reviewer questions and correct misreadings.
-- First decisions fall into **Accept**, **Accept-with-shepherding**, **One-shot Revision**, or
-  **Reject**. Accepted papers are shepherded by a PC member to closure. Proceedings are open access
+- Some papers are **rejected early**, before the response period, and are then free to go elsewhere.
+- There is an **author-response (rebuttal) period** before notification: a three-day window, optional,
+  with a hard limit of **1000 words**.
+- First decisions fall into **Accept**, **One-shot Revision**, or **Reject**. Every accepted paper is
+  shepherded by a PC member to closure. Proceedings are open access
   via USENIX.
 
 ## Reading a decision against the categories
 
 | Decision | What it means | Author move |
 |---|---|---|
-| Accept | Contribution and evidence hold; polish only | Camera-ready + artifact; do not reopen scope |
-| Accept-with-shepherding | Accepted subject to specific, bounded fixes overseen by a PC shepherd | Make exactly the requested changes; keep the shepherd informed |
+| Accept (shepherded) | Contribution and evidence hold, subject to bounded fixes overseen by a PC shepherd | Make exactly the requested changes; keep the shepherd informed; camera-ready + artifact |
 | One-shot Revision | Likely-acceptable *if* specific changes (possibly new experiments) are made | Treat as a second deadline: do every required item, resubmit next cutoff |
 | Reject | Structural: wrong metric, no real-device evidence, thin storage contribution | Reframe or reroute (OSDI/ATC/EuroSys/HotStorage/TOS); do not lightly resubmit unchanged |
 
@@ -48,6 +48,9 @@ papers whose gaps are experiments, not premises.
   against system X" or "measure at steady state on device Y" — real work, not just editing.
 - **One shot:** the revised paper, resubmitted at the *subsequent* deadline, can only be **accepted
   or rejected** — there is no second revision. The revision must fully satisfy the list.
+- **Cycle-dependent:** the FAST '28 preliminary call offers the revise decision to papers from the
+  **Spring** cycle, resubmitted in the Fall. FAST '27 also offered it in the Fall, with the paper
+  moving to FAST '28's Spring deadline.
 - **Exclusive:** during the revision the paper is **still under review at FAST** and may not be
   submitted elsewhere unless withdrawn.
 
@@ -58,8 +61,9 @@ papers whose gaps are experiments, not premises.
   general-systems PC might not probe as hard. Never assume a shared calendar or template.
 - **vs. a journal R&R:** a one-shot revision is *bounded and terminal* (accept/reject after one
   round), unlike an open-ended journal revise-and-resubmit that can iterate.
-- **vs. a single-deadline conference:** FAST's two deadlines mean a revision or a near-miss has a
-  scheduled next on-ramp within the same year — plan around it.
+- **vs. a single-deadline conference:** a one-shot revision has a scheduled next on-ramp at the next
+  deadline, but a **Spring reject may not be resubmitted to the same edition's Fall deadline** — it
+  waits for the next edition or goes elsewhere.
 
 ## Who reads you
 
@@ -96,7 +100,7 @@ required item left undone is what turns the terminal second read into a rejectio
 
 ```text
 [Process stage] pre-submission / awaiting reviews / response / shepherding / one-shot revision / accepted
-[Decision category] accept / accept-with-shepherding / one-shot revision / reject, with the driving criterion
+[Decision category] accept (shepherded) / one-shot revision / reject, with the driving criterion
 [Criterion map] each review point -> storage-contribution | device evidence | baseline | tail latency | consistency | clarity
 [Leverage plan] the next-stage action that can actually change the outcome
 [Forbidden moves] identity leak / parallel submission during revision / unsupported new claims

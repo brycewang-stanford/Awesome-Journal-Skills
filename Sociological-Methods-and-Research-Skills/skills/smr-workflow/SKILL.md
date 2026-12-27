@@ -5,9 +5,10 @@ description: Use when sequencing a Sociological Methods & Research (SMR) manuscr
 
 # SMR Workflow
 
-Use this as the router for Sociological Methods & Research (SMR), the SAGE quantitative- and
-statistical-methodology flagship. SMR publishes papers that **develop, evaluate, or critically
-assess** methods; a pure application with no methodological contribution is out of scope. Reopen
+Use this as the router for Sociological Methods & Research (SMR), a SAGE journal covering
+"qualitative, quantitative, and survey methodology"; this pack targets its quantitative side. SMR papers
+**develop, evaluate, or critically assess** methods, or model state-of-the-art methods in substantive work;
+a routine application with no methodological payoff is a poor fit. Reopen
 the live SAGE author instructions before any deadline-ready advice — review model, fees, and policy
 wording can change.
 
@@ -59,7 +60,7 @@ Pause the route and repair before moving forward if:
 | Evidence gate | Monte Carlo with named competitors and a real-data illustration; each property has a finite-sample check | `smr-simulation-studies`, `smr-empirical-illustration` |
 | Exhibit/prose gate | Exhibits self-contained; abstract ≤150 words, no parenthetical citations; ASA style | `smr-tables-figures`, `smr-writing-style` |
 | Software gate | Released package/scripts reproduce the main tables, figures, and simulation | `smr-software-and-reproducibility` |
-| Conformance gate | ScholarOne fields, double-anonymization, availability statement, AI disclosure verified live | `smr-submission` |
+| Conformance gate | Cover letter with six reviewers, ScholarOne fields, double-anonymization, code and materials supplied, availability and preregistration statements, AI disclosure verified live | `smr-submission` |
 | Post-decision gate | Point-by-point response assembled; revision clock tracked | `smr-rebuttal` |
 
 A later gate never compensates for an earlier one: polished exhibits cannot rescue a paper whose
@@ -87,14 +88,16 @@ portal mechanics.
 
 Keep these SMR constants loaded while routing, reverifying volatile ones on live pages:
 
-- A **SAGE** journal; the quantitative/statistical-methodology flagship in sociology — distinct from
+- A **SAGE** social-science methodology journal (qualitative, quantitative, survey) — distinct from
   *Sociological Methodology* (ASA annual), *Psychological Methods* (APA), and *Political Analysis*.
 - Submission via **ScholarOne Manuscripts**; **double-anonymized** review (separate title page).
 - **ASA** in-text and reference style; **DataCite** for dataset references; abstract **≤150 words with
-  no parenthetical citations** (检索于 2026-06；以官网为准).
-- A **data-and-code availability statement** is required, with code/materials in a trusted repository;
-  a **generative-AI disclosure** in the back matter when AI tools were used.
-- No submission fee; Sage Choice open access is a paid option (检索于 2026-06；以官网为准).
+  no parenthetical citations** (检索于 2026-12-27；以官网为准).
+- **Anonymized code and materials** are due at submission, with an **availability statement** and a
+  **preregistration statement** in every manuscript; a **generative-AI disclosure** goes in the back matter
+  when AI tools were used.
+- A **cover letter** naming six possible reviewers is required.
+- No fee to publish on the subscription route, and no submission fee is mentioned; Sage Choice open access is a paid option (检索于 2026-12-27；以官网为准).
 
 ## Output format
 

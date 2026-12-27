@@ -72,7 +72,8 @@ learning that now costs a paragraph, not a year.
   bibliographical information).
 - **Critical Response** — a focused reply to or debate with a published CI piece, **≤ 3,000 words**;
   it argues, it does not summarize (see `ci-argument-and-intervention`).
-- **Review** — a short notice, **≤ 500 words**.
+- **Review** — a short notice of a single, current monograph, **≤ 500 words**; not of work by CI's editors
+  or University of Chicago faculty.
 
 ## Anti-patterns
 

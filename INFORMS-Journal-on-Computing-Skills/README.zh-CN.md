@@ -6,7 +6,7 @@
 
 面向 **INFORMS Journal on Computing（IJOC）** 投稿的 12 个 agent skills。本包围绕 operations research and computing, algorithms, optimization, machine learning, simulation, and computational decision systems 设计，帮助稿件区别于 Operations Research, Management Science, Manufacturing & Service Operations Management, and ACM/IEEE computing venues，并强调 computational OR contribution with transparent algorithms, benchmarks, and reproducibility。
 
-**官方依据核验日期：2026-06**（投稿前需复核易变细节）：见 [`resources/official-source-map.md`](resources/official-source-map.md)。
+**官方依据核验日期：2026-12-27**（依据官方页面的存档快照与搜索渲染；投稿前需复核易变细节）：见 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## 为什么需要单独的技能栈？
 

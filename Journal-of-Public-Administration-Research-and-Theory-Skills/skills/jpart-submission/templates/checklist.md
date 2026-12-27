@@ -34,6 +34,7 @@ Portal: **Editorial Express** (`editorialexpress.com/jpart`).
 - [ ] Effects shown with intervals, not stars-only
 - [ ] Mechanism visible in an exhibit (mediation / first stage / scope-condition interaction)
 - [ ] Every exhibit self-contained (title, units, N, inference, notes)
+- [ ] Alt text under every figure caption
 - [ ] Every exhibit numbered and referenced in text; values match the deposited code
 
 ## 5. Writing & craft
@@ -45,8 +46,8 @@ Portal: **Editorial Express** (`editorialexpress.com/jpart`).
 
 ## 6. Length, references & keywords
 
-- [ ] Manuscript ≤ ~12,000 words **including abstract, tables, and references**
-- [ ] OUP author-date style; reference list alphabetical **with DOIs**
+- [ ] Manuscript ≤ 12,000 words **including abstract, tables, and references**
+- [ ] Author-date style; reference list alphabetical, **a valid DOI for every reference that has one** (each one checked)
 - [ ] Every in-text citation in the list and vice versa
 - [ ] 3–5 keywords; first three signal **theory, research theme, and method**
 
@@ -55,13 +56,15 @@ Portal: **Editorial Express** (`editorialexpress.com/jpart`).
 - [ ] Main document free of author names, affiliations, funding, acknowledgments
 - [ ] Self-citations phrased in the third person
 - [ ] File metadata/properties scrubbed; file names contain no author names
-- [ ] Cover sheet (separate) carries name/funding/acknowledgments
-- [ ] Pre-registration report blinded (anonymized hyperlinks) or placed on the cover sheet
+- [ ] Separate title page carries names, affiliations + country, emails, a website/ORCID link per author,
+      word count, funding, human-subjects permission, acknowledgments (missing items = submission on hold)
+- [ ] Pre-registration linked through a working, anonymized hyperlink
+- [ ] Generative-AI use, if any, disclosed in the cover letter and in the Acknowledgements (on the title page)
 
 ## 8. Transparency & editorial system
 
 - [ ] **Data Availability Statement** drafted (what / where / access terms)
-- [ ] Data + software code staged for **public release** in a citable repository (or exemption + editor approval)
+- [ ] Data + software code staged for **public release** in a citable repository (or an exemption to request, with reasons, at conditional acceptance; "upon request" is not allowed)
 - [ ] Manuscript uploaded as a single PDF (title, abstract, text, references, tables/figures, appendices)
 - [ ] Declarations completed (originality, conflicts, data/ethics as applicable)
 - [ ] Confirmed not under review elsewhere

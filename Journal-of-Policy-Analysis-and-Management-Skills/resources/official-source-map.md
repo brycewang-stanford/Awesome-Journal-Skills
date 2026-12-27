@@ -1,105 +1,128 @@
 # JPAM Official Source Map
 
 Primary and authoritative sources behind the JPAM-specific facts injected into this skill pack.
-Access date for all entries: **2026-06-22**. Re-check volatile items (editorial-board roster,
-submission prompts, policy wording, article-type limits, open-access charges, and repository
-requirements) on the live Wiley/APPAM pages before using this pack for a live submission.
+**Re-verified 2026-12-27** except where an entry gives an older date. Re-check volatile items (editor,
+fees, portal prompts, policy wording) on the live Wiley/APPAM pages before a submission.
 
-**Live re-verification (2026-06-22):** Editor-in-Chief **Erdal Tekin** (American University) confirmed
-current — APPAM's "A Message from Erdal Tekin, JPAM Editor-in-Chief" page plus the APPAM JPAM Authors
-page both list him as the sitting EIC (term began July 1, 2018). The submission-fee schedule (non-member
-**USD 100 professionals / USD 40 students**, members free, no resubmission fee) was re-confirmed on the
-APPAM JPAM Authors page, which states in its own words that "the JPAM editorial office is located at
-American University under the current Editor-in-Chief Erdal Tekin". Source:
-https://www.appam.org/news-publications/jpam/jpam-authors/ . (APPAM has restructured `/news/` to
-`/news-publications/`, and the separate "A Message from Erdal Tekin" page it used to carry is gone;
-the authors page now carries the same fact.)
+## How the sources were read on 2026-12-27
 
-## Official journal, owner, scope & masthead
+- **APPAM pages** were read through the WebFetch reader (curl gets HTTP 403) and, for the authors page and
+  the JPAM landing page, in Internet Archive captures of 2026-09-17 and 2026-09-02:
+  https://web.archive.org/web/20260917000715/https://www.appam.org/news-publications/jpam/jpam-authors/ and
+  https://web.archive.org/web/20260902161423/https://www.appam.org/news-publications/jpam/
+- **Wiley pages** return HTTP 403. The current author guidelines were read through **search-engine rendering
+  restricted to onlinelibrary.wiley.com** (several independent queries), not as a full page. The newest full
+  archive capture is old (2024-02-15) and is cited only where stated.
 
-- **https://www.appam.org/news/jpam/** — APPAM JPAM landing page. Verifies: APPAM founded the
-  *Journal of Policy Analysis and Management* in **1981** through the merger of *Policy Analysis* and
-  *Public Policy*; Wiley-Blackwell/Wiley has published JPAM since 1981; JPAM is a **quarterly,
-  peer-reviewed** research journal; JPAM is APPAM's journal of record for multidisciplinary research in
-  public policy and management; JPAM welcomes unsolicited manuscripts; the editor is appointed to a
-  five-year term by APPAM Policy Council; **Erdal Tekin** is listed as editor from **2018-present**;
-  the editor works with associate/section editors and an editorial board; JPAM gives the Raymond Vernon
-  Memorial Prize; special sections include **Point/Counterpoint**, **Methods for Policy Analysis**,
-  **Policy Insights**, **Policy Retrospectives**, and **Book Reviews**; JPAM is online-only.
-- **https://www.appam.org/news/jpam/jpam-authors/** — APPAM JPAM Authors page. Verifies: the JPAM
-  editorial office is at **American University** under current Editor-in-Chief **Erdal Tekin**; JPAM
-  reviews and publishes **six categories**: Feature Research Articles, Point/Counterpoint, Methods for
-  Policy Analysis, Policy Insights, Policy Retrospectives, and Book Reviews; JPAM content covers the
-  full spectrum of public-policy interests, domestic and international, including child welfare,
-  education, employment and training, economics, family policy, health, housing and community
-  development, welfare, immigration, international affairs, public finance, public management,
-  regulation, science policy, environmental issues, and research methods.
-- **https://onlinelibrary.wiley.com/page/journal/15206688/homepage/editorialboard.html** — the
-  editorial board, at the address APPAM's own authors page now links to for it (its
-  `/news/jpam/jpam-editorial-board/` page is gone). Use as the live route for board/section-editor
-  checks; do not hard-code a roster from this pack.
-- **https://onlinelibrary.wiley.com/journal/15206688** — Wiley Online Library journal home. Use as the
-  publisher home, current issue, article, author-guidance, and Wiley submission-entry route.
-- **https://www.wiley.com/en-ae/journals/Journal%2Bof%2BPolicy%2BAnalysis%2Band%2BManagement-p-b15206688**
-  — Wiley product page. Cross-checks title, editor, publisher route, and ISSN metadata.
-- **https://ideas.repec.org/s/wly/jpamgt.html** — IDEAS/RePEc JPAM series page. Verifies the RePEc
-  series handle **wly:jpamgt** and recent JPAM issue/article metadata used for exemplar checking.
+## Owner, scope & masthead
 
-## Submission fees, article types & live portal
+- **https://www.appam.org/news-publications/jpam/** — APPAM JPAM landing page (the older `/news/jpam/`
+  address has been restructured). States: founded **1981** by merging *Policy Analysis* and *Public Policy*;
+  published by Wiley since 1981; quarterly, peer-reviewed, **online-only**; welcomes unsolicited
+  manuscripts; editor appointed to a five-year term by the APPAM Policy Council; **Erdal Tekin,
+  2018-present**; Raymond Vernon Memorial Prize; five special sections besides feature articles:
+  Point/Counterpoint, Methods for Policy Analysis, Policy Insights, Policy Retrospectives, Book Reviews.
+- **https://www.appam.org/news-publications/jpam/jpam-authors/** — editorial office at **American
+  University** under Editor-in-Chief **Erdal Tekin**; six categories; fees (below); right to desk-reject
+  without review.
+- **https://onlinelibrary.wiley.com/page/journal/15206688/homepage/editorialboard.html** — live route for
+  section editors; do not hard-code a roster.
+- **https://ideas.repec.org/s/wly/jpamgt.html** — RePEc series used for exemplar checks (read 2026-06-22).
 
-- **Submission-fee requirement used by this pack:** submitting author must provide proof of current
-  APPAM membership, APPAM membership payment, JPAM fee payment, or an approved waiver before the
-  manuscript moves forward to review.
-- **Fee amounts verified on APPAM JPAM Authors page:** current APPAM members may submit unlimited JPAM
-  manuscripts at no charge; non-members pay **USD 100** for professionals or **USD 40** for students;
-  student fee submissions require a current student ID; there is **no fee for resubmission**; waivers
-  are considered for authors from economically disadvantaged countries or authors facing financial
-  hardship via **info@appam.org**. Fees are not refunded regardless of outcome.
-- **Desk-screen rule:** APPAM states that JPAM reserves the right to desk-reject papers without review.
-- **Article-type guardrail:** APPAM lists six JPAM categories. The related APPAM JPIE page clarifies
-  that JPAM **Policy Insights** are brief, non-peer-reviewed essays of up to **3,000 words**, distinct
-  from JPIE's peer-reviewed article model.
-- **Submission route:** APPAM's JPAM landing page links submitters to Wiley Authors. Wiley's 2026
-  "Notes from the Editor" search rendering states that JPAM recently transitioned from an older Wiley
-  portal to **Research Exchange**. Active guidance in this pack therefore routes authors through Wiley
-  Authors / Research Exchange and treats older portal references as stale operational metadata.
-- **2026 policy-change watch item:** a Wiley 2026 "Notes from the Editor" search rendering says JPAM
-  will implement a new manuscript-submission policy beginning in Summer 2026. Because the article body
-  is controlled by Wiley's interactive access layer, this pack records only the existence of the public
-  Wiley notice and directs users to the live Research Exchange prompts for the operative rule.
+## Submission fee or APPAM membership
 
-## Review model, style & submission guardrails
+From the APPAM authors page and **https://www.appam.org/jpam-membership-requirement/**:
 
-- JPAM is source-backed as a peer-reviewed research journal through APPAM. The pack keeps
-  **double-blind/anonymized preparation** as the submission preflight because JPAM/Wiley materials and
-  issue/special-call material have historically used a double-blind referee model; the live Wiley
-  Authors / Research Exchange prompts govern final file labels and anonymity instructions at upload.
-- Do not encode a feature-article word cap or abstract cap unless the live Wiley Authors / Research
-  Exchange instructions show one. The source-backed numeric limit in this pack is **Policy Insights up
-  to 3,000 words**.
-- Keep the submission checklist centered on verifiable operational facts: article type, anonymous main
-  file, separate title page if prompted, fee/membership document, data-availability statement, ethics
-  declarations, and replication materials.
+- **In force since June 1**, announced by APPAM as "beginning this summer". Neither page prints the year;
+  the author guidelines captured in 2024 have no fee.
+- Non-members pay **USD 100** (professionals) or **USD 40** (students) **per manuscript**. Members of APPAM
+  submit without limit at no charge. **No fee for resubmission. No refunds**, whatever the outcome.
+- **Student rate or student membership: ALL co-authors must be current students**, and student IDs for all
+  authors go with the manuscript.
+- Upload one of: screenshot of current membership, membership receipt, submission-fee receipt (plus student
+  ID), or approved waiver. The manuscript does not move to review without it.
+- Waivers: authors from economically disadvantaged (low-income) countries, or facing financial hardship, case
+  by case (info@appam.org).
+- This fee is not an open-access charge. **https://onlinelibrary.wiley.com/page/journal/15206688/homepage/fundedaccess.html**
+  gives the optional open-access charge as **USD 3,960 / GBP 2,660 / EUR 3,310** before tax.
 
-## Transparency, data & open-science guardrails
+## Author guidelines (Wiley)
 
-- Current public APPAM pages verify the fee, desk-screen, editor, categories, and scope, but do not
-  publish a detailed repository mandate on the visible APPAM pages. Treat Research Exchange / Wiley
-  Authors as the operational source for any required data statement, repository selection, and
-  reproduction-verification prompt.
-- Recent JPAM Wiley article pages and RePEc metadata show data-availability statements that deposit
-  code/data in a JPAM/Harvard Dataverse repository with persistent identifiers. This pack treats that as
-  current practice evidence, not a universal repository mandate.
-- The practical default for policy-evaluation manuscripts is: prepare a data-availability statement,
-  deposit shareable data/code in a persistent repository, document restricted-data access paths, and make
-  every table/figure reproducible from a master script before acceptance-stage checks.
+**https://onlinelibrary.wiley.com/page/journal/15206688/homepage/forauthors.html** — states:
+
+- **Portal: Wiley Authors.** The older address submission.wiley.com/journal/pam redirects to
+  https://authors.wiley.com/journal/PAM. Wiley's journal home still showed an old notice sending authors to
+  ScholarOne; the author guidelines and the portal redirect supersede it.
+- **Double-blind** peer review: anonymize the manuscript and supply a **separate title page file**.
+- Free Format: an editable file with all required sections (abstract, introduction, methods, results,
+  conclusions); appendices as separate files; an **ORCID iD** is on the "you will need" list.
+- The **title page** carries co-author details and the ethics and integrity statements, which "may include"
+  data availability, funding, conflict of interest, ethics approval and others.
+- **Replication materials are mandatory**: "Publication in JPAM is contingent upon the provision of complete
+  replication materials." Authors must archive data and code in a suitable public repository, with a
+  **read-me file** describing the package and how to run the code. JPAM has space on Harvard Dataverse
+  (https://dataverse.harvard.edu/dataverse/jpam/), but any suitable public repository is accepted.
+  Exceptions for privacy, ethical or legal reasons are at the editor's discretion and must be stated in the
+  data availability statement.
+- Manuscripts that carry identifying information or ignore the formatting guidelines are **not processed**;
+  authors are asked to resubmit.
+- **AI**: any use of AI-assisted technology must follow Wiley's guidelines and be disclosed, saying exactly
+  what was used and how, **in the initial submission**, in the Acknowledgements or in the notes.
+- **Policy Insights**: open to practitioners, think-tank experts and scholars (**not invitation-only**); not
+  peer-reviewed; maximum **3,000 words**; no regression tables or equations in the main text.
+- **Point/Counterpoint**: short, **invited** articles; not peer-reviewed.
+- **Policy Retrospectives**: articles that review and synthesize areas of policy, research or methodology.
+  The text seen does not state how they are reviewed.
+- No length limit for feature articles and no abstract limit appeared in any rendering, and neither appears in
+  the 2024-02-15 capture
+  (https://web.archive.org/web/20240215203105/https://onlinelibrary.wiley.com/page/journal/15206688/homepage/forauthors.html).
+
+**https://onlinelibrary.wiley.com/pb-assets/assets/15206688/JPAM%20Style%20Guide_New-1665668306360.pdf** —
+JPAM Style Guide (2022; PDF opened and read 2026-12-27): JPAM "defaults to the Publication Manual of the
+American Psychological Association (7th edition)" with listed JPAM exceptions. The 2024 capture of the author
+guidelines says the same. **Conflict:** the current author guidelines (search rendering, three queries) now say
+JPAM "defaults to the **Chicago Manual of Style** for all stylistic issues not covered on this page", while
+their in-text citation example is still author-date with page, "(Smith, 1949, p. 385)". Use the Style Guide for
+references and citations, and re-open the author page before final formatting.
+
+## Not verified
+
+- **"Notes from the Editor"** (https://onlinelibrary.wiley.com/doi/10.1002/pam.70105, published 12 June
+  2026): text not readable. The submission policy it announces is most likely the fee above; this is an
+  inference.
+- **Preprint policy, keywords, JEL codes**: not seen in the renderings.
+- **Review status of Policy Retrospectives and Book Reviews**: not stated in the text seen.
 
 ## Pack-level guardrails
 
-- Do not cite nonofficial aggregators as the operational source for editors, fees, article types, or
-  submission routing.
-- Do not route authors to older portal names; use Wiley Authors / Research Exchange and verify the live
-  prompts.
-- Do not treat the JPAM submission fee as an open-access article-processing charge.
-- Do not hard-code volatile editorial-board rosters, impact metrics, detailed style editions, feature
-  word caps, abstract caps, or repository mandates unless a live official source shows them.
+- Do not encode a feature-article word cap or abstract cap unless a live official source shows one.
+- Do not use nonofficial aggregators for editors, fees, article types, or routing.
+- Do not treat the JPAM submission fee as an open-access charge.
+- Do not start a submission in ScholarOne or Editorial Express; older JPAM pages still mention both.
+
+## Machine-readable submission rules
+
+Compiled from the prose above for tools/preflight.py; the prose is authoritative and python3 tools/venue_rules.py --check fails if the two disagree. Values are for a Feature Research Article.
+
+```json
+{
+  "schema": "ajs-preflight-rules/1",
+  "venue": "Journal of Policy Analysis and Management",
+  "verified": "2026-12-27",
+  "rules": {
+    "review_mode": {"value": "double-blind", "source": "https://onlinelibrary.wiley.com/page/journal/15206688/homepage/forauthors.html", "note": "anonymized manuscript plus separate title page file; Policy Insights and Point/Counterpoint are not peer-reviewed; read via search-engine rendering (live page HTTP 403)"},
+    "separate_upload_statements": {"value": ["data_availability", "funding", "conflict_of_interest", "ethics_approval"], "source": "https://onlinelibrary.wiley.com/page/journal/15206688/homepage/forauthors.html", "note": "on the separate title page, as applicable ('may include any of the following')"},
+    "conditional_statements": {"value": ["ai_use_disclosure"], "source": "https://onlinelibrary.wiley.com/page/journal/15206688/homepage/forauthors.html", "note": "only if AI-assisted technology was used: say what and how, in the initial submission, in the Acknowledgements or notes"},
+    "submission_fee": {"value": "USD 100 professionals / USD 40 students per manuscript for non-members (student rate only if all co-authors are students); free for APPAM members; no fee for resubmission; no refunds; waivers", "source": "https://www.appam.org/news-publications/jpam/jpam-authors/"},
+    "apc": {"value": "optional open access: USD 3,960 / GBP 2,660 / EUR 3,310 before tax", "source": "https://onlinelibrary.wiley.com/page/journal/15206688/homepage/fundedaccess.html"},
+    "portal": {"value": "Wiley Authors (https://authors.wiley.com/journal/PAM)", "source": "https://authors.wiley.com/journal/PAM"},
+    "reference_style": {"value": "author-date; APA 7th edition with JPAM exceptions per the JPAM Style Guide (2022)", "source": "https://onlinelibrary.wiley.com/pb-assets/assets/15206688/JPAM%20Style%20Guide_New-1665668306360.pdf", "note": "the current author guidelines name the Chicago Manual of Style as the default for issues they do not cover (search rendering); confirm on the live page"},
+    "data_code_policy": {"value": "publication contingent on complete replication materials: data and code in a public repository with a read-me; exceptions at the editor's discretion, stated in the data availability statement", "source": "https://onlinelibrary.wiley.com/page/journal/15206688/homepage/forauthors.html"},
+    "llm_policy": {"value": "disclose any AI-assisted technology, what was used and how, in the initial submission (Acknowledgements or notes); follow Wiley's AI guidelines", "source": "https://onlinelibrary.wiley.com/page/journal/15206688/homepage/forauthors.html"},
+    "main_text_words_max": {"value": null, "note": "looked for: no feature-article limit appears in the text seen (search renderings and the 2024 archive capture). Policy Insights: 3,000 words maximum"},
+    "abstract_words_max": {"value": null, "note": "looked for: no abstract limit appears in the text seen (search renderings and the 2024 archive capture)"},
+    "preprint_policy": {"value": null, "note": "could not be checked: live author page unreadable (HTTP 403), not surfaced in search renderings"},
+    "jel_codes_required": {"value": null, "note": "could not be checked: live author page unreadable (HTTP 403), not surfaced in search renderings"}
+  }
+}
+```

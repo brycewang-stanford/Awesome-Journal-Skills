@@ -23,12 +23,12 @@ across cases or systems** and sits inside the journal's scope.
 | Situation | Type | Route to |
 |-----------|------|----------|
 | Original study posing a substantive comparative/IR question | **Research article** (≤ 12,500 words) | normal pipeline below |
-| Synthesis of thematically related books that reframes a field's agenda | **Review article** (usually commissioned; still triple-blind) | `wp-literature-positioning` + `wp-theory-building` |
+| Synthesis of thematically related books that reframes a field's agenda | **Review article** (send a proposal first; still triple-blind) | `wp-literature-positioning` + `wp-theory-building` |
 | Opinion / policy piece, stand-alone political theory, historical or journalistic narrative | **Out of scope** | stop — World Politics does not publish these |
 
 > Review articles "differ from conventional book reviews": they must **advance how a field should
-> pursue future work**, not just summarize books. They are usually commissioned — confirm before
-> investing (待核实).
+> pursue future work**, not just summarize books. Send the Executive Editor a
+> proposal of a paragraph or two plus a tentative book list before investing.
 
 ## Routing map (stage → skill)
 
@@ -60,7 +60,7 @@ Iterate: most papers loop theory ↔ design ↔ analysis several times before wr
 - Treating it like an IR-only journal — comparative-politics questions are equally central
 - Submitting an opinion/policy piece, stand-alone political theory, or a historical/journalistic
   narrative (explicitly out of scope)
-- Pitching an unsolicited review article without checking the commissioning norm
+- Drafting a review article without first sending the editor a proposal and book list
 
 ## Venue-routing calibration (where a paper belongs)
 

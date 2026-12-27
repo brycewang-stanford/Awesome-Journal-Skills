@@ -57,8 +57,9 @@ SoCC's `acmart` budget (full: **12 pages** of text and figures; short: **6 pages
 - Order appendix sections to mirror the result order; reviewers navigate by claim, not page number.
 - Keep each appendix section referenced from the body at least once — orphaned material is invisible
   under discretionary review.
-- Confirm on the current call whether in-paper appendices count against the 12/6-page budget; this
-  varies and changes the split.
+- The SoCC 2026 call allows 12 or 6 pages plus unlimited references and mentions no appendix or
+  supplementary upload, so count any in-paper appendix against the budget unless the chairs say
+  otherwise.
 
 ## Vignette: splitting a cloud-systems measurement paper
 

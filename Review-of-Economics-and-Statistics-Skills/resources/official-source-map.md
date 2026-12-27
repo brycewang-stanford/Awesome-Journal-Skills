@@ -15,7 +15,11 @@ now **Will Dobbie and Tavneet Suri** (Raymond Fisman is no longer listed); the *
 online-appendix cap applies to Short Papers only** — regular papers have a **45-page limit at
 acceptance** and online appendices without size restriction; the guidelines add a
 **generative-AI disclosure** requirement, fee waivers, and a peer-review taxonomy stating
-**single-anonymized** review.
+**single-anonymized** review. The submission guidelines were **re-verified 2026-12-27** from a
+newer Internet Archive copy, captured 2026-12-07
+(<https://web.archive.org/web/20261207173139/https://direct.mit.edu/rest/pages/submission-guidelines>):
+limits, fee and author rules unchanged; the page adds an AI rule for referees and a comments
+and corrections policy. The editorial-info page was not re-read that day.
 
 Use this map as a provenance ledger. MIT Press pages are the governing source for
 submission rules, editorial information, and data/code policy. Because these pages
@@ -35,7 +39,8 @@ uploading a manuscript or paying a fee.
   (abstract, acknowledgments, footnotes, references); "Mechanical limits will not be
   applied to the length of articles" at submission, but **at acceptance papers must be
   45 pages or less** (double-spaced, 12-point, one-inch margins, counting text, tables,
-  figures, references and all print parts) — encouraged, not required, at submission —
+  figures, references and all print parts) — "The 45-page limit is not required upon
+  submission, but it is encouraged", so it is guidance for a first submission —
   and **online appendices have no size restrictions**; **Short Papers** (since December
   2019) strictly **<= 6000 words and <= 5 exhibits**, with up to 200 extra words per
   exhibit below five (**<= 7,000 words** with no exhibits), word count from the AEA
@@ -45,7 +50,8 @@ uploading a manuscript or paying a fee.
   individual subscription or a majority of authors primarily work in low- or
   lower-middle-income economies; **AI Disclosure Policy** — all authors must disclose
   whether generative AI was used, with tool(s), model(s), version(s) and all purposes,
-  prompts encouraged if extensive; data, code and README posted before publication to
+  prompts encouraged if extensive; the page does not say whether the
+  disclosure goes in the manuscript or the cover letter; data, code and README posted before publication to
   permit replication, proprietary data indicated at submission; violators of the data
   or originality policies banned for five years; peer-review taxonomy "Identity
   transparency: **Single anonymized**".
@@ -141,14 +147,14 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
 {
   "schema": "ajs-preflight-rules/1",
   "venue": "The Review of Economics and Statistics",
-  "verified": "2026-11-23",
+  "verified": "2026-12-27",
   "rules": {
     "abstract_words_max": {"value": 100, "source": "https://direct.mit.edu/rest/pages/submission-guidelines"},
     "jel_codes_required": {"value": true, "source": "https://direct.mit.edu/rest/pages/submission-guidelines", "note": "EconLit classification number(s) required with the abstract; editors are assigned by JEL code"},
-    "main_text_pages_max": {"value": 45, "source": "https://direct.mit.edu/rest/pages/submission-guidelines", "note": "required at acceptance, encouraged but not required at submission; counts text, tables, figures, references and all print parts; online appendices excluded. Short Papers instead: 6000 words and 5 exhibits"},
+    "main_text_pages_max": {"value": 45, "soft": true, "source": "https://direct.mit.edu/rest/pages/submission-guidelines", "note": "regular papers: required at acceptance, encouraged but not required at submission; counts text, tables, figures, references and all print parts; online appendices excluded. Short Papers instead have hard limits of 6000 words and 5 exhibits, enforced at submission"},
     "page_limit_includes_references": {"value": true, "source": "https://direct.mit.edu/rest/pages/submission-guidelines"},
     "review_mode": {"value": "single-blind", "source": "https://direct.mit.edu/rest/pages/submission-guidelines", "note": "peer-review taxonomy: Single anonymized"},
-    "required_statements": {"value": ["ai_use_disclosure", "jel_codes"], "source": "https://direct.mit.edu/rest/pages/submission-guidelines", "note": "all authors disclose whether generative AI was used (tools, models, versions, purposes)"},
+    "required_statements": {"value": ["ai_use_disclosure", "jel_codes"], "source": "https://direct.mit.edu/rest/pages/submission-guidelines", "note": "all authors disclose whether generative AI was used, with tools, models, versions and purposes, but the page does not say whether in the manuscript or the cover letter; EconLit classification number(s) accompany the abstract"},
     "submission_fee": {"value": "USD 125 nonrefundable per new submission; waived for current individual subscribers or majority low/lower-middle-income author teams", "source": "https://direct.mit.edu/rest/pages/submission-guidelines"},
     "portal": {"value": "Editorial Express", "source": "https://direct.mit.edu/rest/pages/submission-guidelines"},
     "file_format": {"value": "PDF; 12-point font; double-spaced throughout", "source": "https://direct.mit.edu/rest/pages/submission-guidelines"},

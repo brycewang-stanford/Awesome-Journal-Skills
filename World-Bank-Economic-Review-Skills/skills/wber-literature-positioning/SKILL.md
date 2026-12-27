@@ -33,7 +33,7 @@ This is the highest-leverage positioning move. Get the boundary explicit:
 | **Journal of Development Economics (JDE)** | The rigorous-dev-econ *field* journal; method-forward | Your contribution is primarily methodological or the policy hook is thin; JDE tolerates less of a "World Bank audience" framing |
 | **World Development** | Interdisciplinary, broader on qualitative/mixed methods and institutions | The contribution is interdisciplinary or relies on non-econometric evidence |
 | **Economic Development and Cultural Change (EDCC)** | Long-run, cultural, institutional development | The angle is historical/cultural/long-run rather than a sharp policy evaluation |
-| **World Bank Research Observer** | Surveys and accessible overviews for nonspecialists; not refereed in the WBER sense | The paper is a survey, framework, or synthesis rather than original empirics |
+| **World Bank Research Observer** | Surveys and accessible overviews for nonspecialists; has its own guidelines and review process, so check them | The paper is a survey, framework, or synthesis rather than original empirics |
 | **AEJ: Applied** | Identification-driven applied micro, not development-specific | The result is general applied micro with no developing-country policy stake |
 
 Use the table to write one or two sentences in the intro that *pre-empt* the "why not JDE / why not World Development?" referee reflex. WBER referees are often the same people who referee for these siblings.

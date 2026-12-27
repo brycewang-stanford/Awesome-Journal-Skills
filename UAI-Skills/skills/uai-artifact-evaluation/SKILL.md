@@ -5,10 +5,10 @@ description: Use when packaging code, data, samplers, solvers, and logs for a UA
 
 # UAI Artifact Evaluation
 
-UAI posted no separate artifact-evaluation track or badge system for the 2026 cycle
-(existence of one in later cycles: 待核实). What it did post is sharper than a badge: code
+UAI's 2027 pages (checked 2026-12-27) mention no separate artifact-evaluation track or badge
+system (later cycles: 待核实). What they do say is sharper than a badge: code
 and data release is strongly encouraged, a 50 MB anonymous ZIP rides with the submission,
-and reviewers judge whether claims are "backed up convincingly." The artifact's job is to
+and papers are judged on whether claims are "supported by convincing evidence." The artifact's job is to
 convert a skeptical probabilistic-ML reviewer's spot-check into confirmation.
 
 ## Design for the five-minute skeptic
@@ -51,7 +51,7 @@ cd /tmp/uai-artifact
 grep -rniE 'university|\.edu|author|thanks|grant' --include='*.py' --include='*.md' . | head
 find . -name '*.ipynb' -exec grep -l '"authors"' {} \;      # notebook metadata
 rm -rf .git .github; find . -name '.DS_Store' -delete
-zip -r ../supplement.zip . && du -h ../supplement.zip        # must be ≤ 50 MB (2026 cap)
+zip -r ../supplement.zip . && du -h ../supplement.zip        # must be ≤ 50 MB (2027 cap)
 ```
 
 Watch for: license headers with names, `pyproject.toml` author fields, conda environment

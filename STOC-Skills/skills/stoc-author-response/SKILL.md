@@ -5,9 +5,11 @@ description: Use when planning author-side communication for a STOC (ACM Symposi
 
 # STOC Author Response
 
-Set expectations first: the STOC 2026 Call for Papers announced no author-response
-or rebuttal round, and the decision timeline ran directly from the November 4,
-2025 deadline to notification on or before February 1, 2026 (checked 2026-07-08).
+Set expectations first: neither the STOC 2026 nor the STOC 2027 Call for Papers
+announces an author-response or rebuttal round; the 2027 timeline runs from the
+November 2, 2026 deadline to notification on or before February 1, 2027 (checked
+2026-12-27). The one author-side input after the deadline is the video STOC 2027
+requires two weeks later, and it may not add claims or repair a proof.
 Historically STOC decisions arrive without authors ever seeing the reviews before
 the outcome. Whether any given cycle adds a feedback experiment is a per-year
 choice: 待核实 against the live CFP and PC-chair announcements each fall. This
@@ -47,7 +49,7 @@ solicit this contact; you can only be ready for it. If it comes:
   downgraded one lemma, and rejected papers whose authors papered over a gap.
 
 ```text
-Reply skeleton (keep under ~300 words, anonymous if the cycle is double-blind):
+Reply skeleton (keep under ~300 words; anonymous only if the cycle is double-blind):
 1. Restate the question in one line.
 2. The direct answer: the step holds because <argument>, see p.<n>, Eq. (<k>).
 3. If a hypothesis was implicit: name it, confirm it is satisfied where used.
@@ -64,7 +66,8 @@ written within a week, while the reviews are fresh:
   and presentation complaints (cheap to fix).
 - The default next stop is **FOCS**, whose deadline sits roughly five months after
   STOC notification (FOCS 2026: April 1, 2026, 21:00 UTC, for a November 2026
-  conference in New York — verified 2026-07-08 at `focs.computer.org/2026/`). The
+  conference in New York — verified 2026-07-08 at `focs.computer.org/2026/`; the FOCS
+  2027 call was not yet online on 2026-12-27). The
   same community reviews both venues; an unchanged resubmission is frequently
   re-reviewed by an overlapping pool, so visible improvement is strategy, not
   courtesy.
@@ -105,7 +108,7 @@ Decode them before reacting:
   the results are frozen — earlier, and the objections target statements that
   will change; later, and the discharge text has no pages left to live in.
 - A chair-mediated query, if it comes, tends to arrive mid-cycle
-  (December–January in the 2026 calendar) with a short fuse; keep the proof
+  (December–January) with a short fuse; keep the proof
   sources and the corrections file warm rather than reconstructing context
   under a 48-hour clock.
 - The resubmission memo has a one-week half-life: written immediately, it

@@ -47,14 +47,14 @@ one-line argument or move it to the appendix as a short proof.
 ```
 
 A one-sided bound presented as a settled answer is the most common verifiability failure ICDT
-referees catch — and the most common reason for a Cycle-1 "revise."
+referees catch — and ICDT has no revision round in which to repair it.
 
 ## Paper / full-version consistency
 
 - Before submission: the single PDF is self-contained; every acceptance-critical claim has a
   checkable proof inside it (online appendices are not allowed).
 - Before camera-ready: post/update the **arXiv full version** and confirm it states **the same
-  theorems and bounds** as the LIPIcs paper. If the revision changed a bound, change it in **both**.
+  theorems and bounds** as the LIPIcs paper. If a review changed a bound, change it in **both**.
 - A published LIPIcs paper whose full version silently proves a weaker (or stronger) result than
   claimed is a lasting citation hazard; keep them in lockstep (`icdt-camera-ready`).
 

@@ -33,8 +33,8 @@ A stimuli figure is uniquely load-bearing at this journal: agencies regulate for
 
 ## House conventions (AMA journals)
 
-- Follow the **AMA journals style** shared across JM/JMR/JPP&M: numbered tables and figures, descriptive titles, notes defining every abbreviation, references and tables may be single-spaced while text is double-spaced (per the AMA submission guidelines — re-check current specifics on ama.org before formatting).
-- Report **effect sizes and confidence intervals**; stars alone do not survive review.
+- Follow the **AMA journals style** shared across JM/JMR/JPP&M: numbered tables and figures, descriptive titles, titles that state the take-away, notes defining every abbreviation, exhibits placed within the text rather than at the end, references and tables single-spaced if you like while text is double-spaced (per the AMA submission guidelines — re-check current specifics on ama.org before formatting).
+- Report **exact p-values, standard errors, and effect sizes** (AMA reporting policy), plus confidence intervals; the policy **does not allow significance asterisks** in tables or figures.
 - State the **estimator, clustering level, and fixed effects** in each table's note so the exhibit stands alone.
 - Keep **Ns visible** (per cell / per group-time), including before/after exclusions.
 - Figures must survive **grayscale print** and small reproduction — policy briefs will screenshot them.

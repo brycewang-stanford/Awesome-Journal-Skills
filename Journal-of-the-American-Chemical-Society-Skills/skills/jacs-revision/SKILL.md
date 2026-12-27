@@ -42,6 +42,16 @@ support, reproducibility) first — these are the ones that block acceptance at 
 - If a requested experiment fails or contradicts a claim, report it honestly and
   adjust the claim rather than hiding it.
 
+## Clocks and gates (JACS guidelines, re-verified 2026-12-27)
+
+- **Return window:** 14 days for minor revisions of Articles and Communications; 30 days for a
+  major revision of an Article; 21 days for a major revision of a Communication. After the allotted
+  time the paper is handled as a new submission with a new receipt date.
+- **Appeal:** within one month of the decision, once per manuscript.
+- **Resubmitting a declined paper** needs the consent of the handling Associate Editor, stated in
+  the cover letter.
+- **ORCID:** the submitting author must have a validated ORCID iD linked before completing a revision.
+
 ## Tone
 
 - Professional, specific, and complete; never dismissive even when disagreeing.
@@ -95,7 +105,7 @@ recur in the next round.
 【New experiments】done? characterized + deposited? Y/N
 【Response letter】point-by-point complete? Y/N
 【Claims adjusted】[...]
-【Next】resubmit via Paragon Plus → await decision
+【Next】resubmit via the ACS Publishing Center → await decision
 ```
 
 ## Related resources

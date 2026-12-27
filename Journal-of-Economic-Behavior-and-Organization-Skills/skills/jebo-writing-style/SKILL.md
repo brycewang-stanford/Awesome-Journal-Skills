@@ -27,7 +27,7 @@ A reliable intro arc for JEBO:
 
 ## Abstract: write the behavior, not the procedure
 
-The abstract (**≤250 words**, 检索于 2026-06；以官网为准) should let a reader who skips the paper still learn the behavioral lesson. State the mechanism and the direction/size of the effect, not just "we run an experiment and find significant effects." Avoid undefined abbreviations and references in the abstract.
+The abstract (**≤250 words**, 核对于 2026-12-27；以官网为准) should let a reader who skips the paper still learn the behavioral lesson. State the mechanism and the direction/size of the effect, not just "we run an experiment and find significant effects." Avoid undefined abbreviations and references in the abstract.
 
 ## Calibrating jargon for a plural audience
 
@@ -38,13 +38,13 @@ The abstract (**≤250 words**, 检索于 2026-06；以官网为准) should let 
 | Field-specific lab shorthand (e.g., "MPCR", "strategy method") | expand at first mention |
 | Over-claiming external validity from a lab task | bound the claim to what the design supports |
 
-## Front-matter mechanics (Elsevier / ScienceDirect; 检索于 2026-06)
+## Front-matter mechanics (Elsevier / ScienceDirect; 核对于 2026-12-27)
 
-- **Abstract ≤250 words**; **1–7 keywords**; **JEL classification codes** included.
-- **References author-date (Elsevier Harvard)**: in-text "(Author, year)"; reference list "Author, Year. Title. Journal vol, pages." — sentence-case article titles, no quotation marks.
-- **Declaration of competing interest** and **declaration of generative-AI use** per Elsevier policy.
-- A **structured cover letter** is expected via Editorial Manager (see jebo-submission).
-- Highlights / graphical abstract optional per Elsevier (待核实 — confirm current requirement).
+- **Abstract ≤250 words**; **1–7 keywords**; **JEL codes** (up to 6 per the February 2024 Guide; current wording 待核实).
+- **References**: any consistent style is accepted at submission. The journal style applied at proof stage is author-year (February 2024 Guide): "Author, Year. Title. Journal vol, pages.", with journal names **not abbreviated**.
+- **Competing interests** go through Elsevier's declarations tool (Word file uploaded with the submission); **generative-AI use** is declared in a section before the reference list.
+- Write a **cover letter** for Editorial Manager (see jebo-submission).
+- **Highlights**: separate editable file, 3–5 bullets, each at most 85 characters. **Required** at submission.
 
 ## Checklist
 
@@ -52,7 +52,7 @@ The abstract (**≤250 words**, 检索于 2026-06；以官网为准) should let 
 - [ ] The headline result appears in the first page of the intro, not after the design section
 - [ ] The mechanism is named and tied to an economic primitive, legible across JEBO communities
 - [ ] Jargon from any one tradition is defined for the others
-- [ ] Keywords (1–7) + JEL codes present; references in author-date Elsevier Harvard
+- [ ] Keywords (1–7) + JEL codes present; references in one consistent style
 - [ ] Competing-interest and generative-AI declarations drafted
 - [ ] Claims are bounded to what the design supports (no silent ATE/external-validity leaps)
 
@@ -71,7 +71,7 @@ The abstract (**≤250 words**, 检索于 2026-06；以官网为准) should let 
 【Abstract】mechanism + effect direction/size stated? ≤250 words? [Y/N]
 【Intro arc】puzzle → result-early → mechanism → contribution → roadmap [Y/N]
 【Audience legibility】jargon defined across communities? [Y/N]
-【Front matter】keywords(1–7) + JEL + author-date refs + AI/COI declarations [Y/N]
+【Front matter】keywords(1–7) + JEL + Highlights file + consistent refs + AI/COI declarations [Y/N]
 【Claim discipline】bounded to design? [Y/N]
 【Next step】jebo-replication-package
 ```

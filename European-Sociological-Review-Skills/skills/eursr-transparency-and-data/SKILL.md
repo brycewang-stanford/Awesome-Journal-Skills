@@ -10,8 +10,8 @@ ESR's transparency expectations are **stricter than a sharing norm**: a **Data A
 authors using **statistical or computational methods must deposit a replication package as a condition
 of publication** (assembled by acceptance, typically required at conditional acceptance). **Qualitative-
 data work is exempt** from the package requirement. **Confirm the current wording and effective dates on
-the live OUP/ESR page** — this skill states the policy as verified in 2026-06; treat specifics as
-volatile.
+the live OUP/ESR page** — this skill states the policy as re-read on 2026-12-27 in an archived copy
+of the instructions; treat specifics as volatile.
 
 ## When to trigger
 
@@ -27,6 +27,11 @@ volatile.
 - **Replication package** for statistical/computational papers, due at conditional acceptance: the code,
   the constructed/analysis data (or a documented access path when redistribution is barred), and
   documentation sufficient to regenerate every reported result.
+- **Statement at first submission**: the package itself is not required then and is not part of review, but
+  authors "must clearly state in their initial submission that they either meet this standard or claim an
+  exemption". An anonymized package link for reviewers is welcome but optional.
+- **Where it goes**: a third-party repository such as OSF, Dataverse or a CESSDA archive, linked from the
+  DAS on the title page. The published article carries the DAS in the endmatter under "Data availability".
 - **Exemption**: research using qualitative data (interviews, participant observation) is not required
   to submit a replication package.
 - **Restricted data path**: where register/administrative data (e.g., national statistical offices,
@@ -41,7 +46,8 @@ volatile.
 - **Archive the harmonization/recoding code** (ISCED/CASMIN, ISCO/ISEI/EGP) — it is part of the result.
 - **README** documenting data sources and versions, run order, expected outputs, runtime, and any
   access restrictions.
-- Deposit in a citable repository (e.g., OSF, Zenodo, GESIS) and reference it in the DAS.
+- Deposit in a citable third-party repository (ESR names OSF, Dataverse and CESSDA archives such as GESIS)
+  and link it in the DAS.
 
 ## Transparency posture by data type (ESR)
 
@@ -101,6 +107,7 @@ redistributed and how to obtain it — exactly what ESR's mandate expects.
 ```
 【DAS】drafted, names archive/provider + version + access condition? [Y/N]
 【Package required?】statistical/computational (yes) vs. qualitative (exempt)
+【Initial submission states】standard met / exemption claimed? [Y/N]
 【Package contents】master script + data/access path + harmonization code + seeds + README? [Y/N]
 【Restricted data handled】code shared + documented access route? [Y/N]
 【Policy check】current ESR DAS + replication wording/dates confirmed? [Y/N/待核实]

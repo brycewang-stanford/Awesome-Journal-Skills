@@ -45,28 +45,27 @@ any Mind-specific policy in [`official-source-map.md`](official-source-map.md).
 ## 5. Writing, references & the MIND house style
 
 - Reference managers: Zotero, BibTeX/BibLaTeX, EndNote — but **do not rely on a generic style**: Mind
-  applies its own **MIND house style** (download the **MIND Stylesheet**), required for the final
-  accepted version. Keep a single, consistent citation style from the start to ease conversion.
+  applies its own **MIND house style** (set out in the author guidelines), required for the final
+  accepted version; any consistent format is fine at initial submission. Keep a single, consistent citation style from the start to ease conversion.
 - Typesetting: LaTeX (TeX Live / MacTeX, Overleaf) or Word. For LaTeX, use the `lineno` package to add
   the **line numbers Mind requires for review**; in Word, enable line numbering in page setup.
-- Prepare the manuscript **for anonymous review**: remove revealing acknowledgements and neutralize
-  self-identifying references; strip identifying file metadata (document properties).
-- Abstract: the published abstract is **50–200 words**; a longer submission abstract (up to ~250 words,
-  待核实) may accompany the manuscript to aid referees.
+- Prepare the manuscript **for anonymous review**: remove acknowledgements and funding, and cite your
+  own work in the third person (no "ANONYMIZED" placeholders); strip identifying file metadata (document properties).
+- Abstract: required with the initial submission; the stated range for publication is **50–200 words**.
 
 ## 6. Process & portal
 
 | Item | Note |
 |------|------|
-| Submission portal | **ScholarOne** (`mc.manuscriptcentral.com/MIND`) — Word or PDF + high-res images |
+| Submission portal | **ScholarOne** (`mc.manuscriptcentral.com/MIND`) — PDF, Word, or similar; ideally one file with figures embedded |
 | Owner / publisher | **Mind Association** / **Oxford University Press** |
 | Review model | **Triple-anonymous** — author identity hidden from editors and referees until acceptance |
-| Article length | **~8,000 words total**; longer only in exceptional circumstances (e.g., extensive quotations) |
-| Abstract | Published **50–200 words**; submission abstract may be longer (~250, 待核实) |
-| Content types | Articles · discussions · book reviews · critical notices |
+| Article length | **No formal limit** (former 8,000-word cap dropped); length must be proportionate to the point made |
+| Abstract | Required at submission; **50–200 words** for publication |
+| Content types | Articles · discussions of work in Mind (~4,000 words) · commissioned-only reviews (≤ 4,000) and critical notices (≤ 6,000) |
 | Submission limit | **One article per corresponding author per 12-month period** |
 | Submission fee | None stated (verify); optional open-access charge handled by OUP after acceptance |
-| References / style | **MIND house style** (MIND Stylesheet), applied for the final accepted version |
+| References / style | Any consistent format at submission; **MIND house style** for the final accepted version |
 
 ## 7. Cautions
 
@@ -74,9 +73,9 @@ any Mind-specific policy in [`official-source-map.md`](official-source-map.md).
    preregistration). A Mind paper is judged on the **soundness and significance of its argument**.
 2. **Verify volatile specifics** (editors, exact caps, open-access charges, house-style details,
    accepted content types) on the official OUP/Mind pages — they change; unverified items are 待核实.
-3. **Prepare for anonymous review properly** — Mind is triple-anonymous; a manuscript not prepared for
-   anonymous refereeing **will not be read**.
-4. **Use the MIND Stylesheet for the final version** — a generic Chicago/APA export is not the house
+3. **Prepare for anonymous review properly** — Mind is triple-anonymous; the editorial
+   office checks anonymization and line numbering before an editor is assigned.
+4. **Use the MIND house style for the final version** — a generic Chicago/APA export is not the house
    style; convert references to MIND style for the accepted copy.
 5. **Write for a broad philosophical readership** — keep technical material accompanied by informal
    exposition so a non-specialist philosopher can follow the argument.

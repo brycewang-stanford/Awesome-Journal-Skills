@@ -18,10 +18,15 @@ so conditional acceptance does not stall.
 - Data cannot be fully shared (privacy, ethics, legal/provider restrictions) and you need the path
 - Writing the **Data Availability Statement**
 
-## What IO requires (verify current wording on the policy page — 待核实 on verbatim text)
+## What IO requires (policy page re-read 2026-12-27)
 
 1. **No data at initial submission.** Authors **do not** provide data or command files when first
-   submitting (consistent with double-blind review).
+   submitting. **Exceptions that ARE due at first submission:** complete **proofs** for any formal model,
+   and all relevant **survey instruments** and **experimental protocols** (main text or supplement; the
+   20-page supplement norm is relaxed for these). A pre-analysis-plan link is requested, and an anonymized
+   link in the manuscript body is encouraged. Survey papers should also follow the disclosure items IO
+   lists (sampling/weighting, question wording and order, recruitment, attrition; no unqualified
+   "representative sample" for weighted data).
 2. **Data requested at conditional acceptance.** The editorial staff **request the data and command
    files at the time of conditional acceptance.**
 3. **Verification before final acceptance.** For papers using quantitative data, **IO staff re-run the
@@ -38,12 +43,14 @@ so conditional acceptance does not stall.
 
 ## When data cannot be shared (exemption path)
 
+- IO's policy page (2026-12-27) **states no exemption procedure** — raise the restriction with the
+  editorial office (`io@iojournal.org`) early. The items below are good practice, not quoted IO rules.
 - **Explain why** the relevant data are not available (ethical/privacy concerns or legal restrictions by
   the provider).
 - Provide **README instructions on exactly how others can obtain the data** (access process,
   application, provider contact).
-- Where possible, **provide synthetic or simulated data** so the code runs end-to-end. (Confirm the
-  current exemption procedure on the live policy page — 待核实.)
+- Where possible, **provide synthetic or simulated data** so the code runs end-to-end.
+- Avoid "data available on request" wording; IO asks authors not to use it.
 
 ## Build-as-you-go checklist
 
@@ -52,7 +59,9 @@ so conditional acceptance does not stall.
 - [ ] **Seeds** set and reported for every stochastic step
 - [ ] Software/package **versions pinned** (`renv.lock` / `requirements.txt` / recorded installs)
 - [ ] Exhibit numbers in the manuscript **match** the package output exactly (IO staff re-run them)
-- [ ] **Formal models**: a complete, checkable **proof appendix** for IO staff to verify
+- [ ] **Formal models**: a complete, checkable **proof appendix**, submitted with the first version and
+      later verified by IO staff
+- [ ] **Surveys/experiments**: instruments and protocols in the first submission
 - [ ] **Data Availability Statement** drafted (before the reference list)
 - [ ] Restricted data: exemption note + access instructions + synthetic data where feasible
 - [ ] Qualitative data: QDR deposit considered; sources documented for the claims
@@ -69,7 +78,7 @@ so conditional acceptance does not stall.
 ## Output format
 
 ```
-【Stage】initial (no data) / conditional acceptance (data requested) / pre-final (verification)
+【Stage】initial (no data, but proofs + survey instruments/protocols) / conditional acceptance (data requested) / pre-final (verification)
 【Quantitative reproduces?】master script re-runs all tables/figures locally? [Y/N]
 【Formal proofs】complete, checkable proof appendix? [Y/N/NA]
 【Repository】IO Dataverse (Harvard) staged + DOI plan? [Y/N]

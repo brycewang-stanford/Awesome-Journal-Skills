@@ -1,6 +1,6 @@
 ---
 name: crim-rebuttal
-description: Use when writing the response to a Criminology (ASC / Wiley) revise-and-resubmit. Criminology revisions usually require converting multiple expert reviewers across the field's disciplines while keeping the editor confident the revision is convergent and the theoretical contribution intact. Structures the response letter; it does not fabricate new results.
+description: Use when writing the response to a Criminology (ASC; Wiley through 2026, Taylor & Francis from January 2027) revise-and-resubmit. Criminology revisions usually require converting multiple expert reviewers across the field's disciplines while keeping the editor confident the revision is convergent and the theoretical contribution intact. Structures the response letter; it does not fabricate new results.
 ---
 
 # R&R Rebuttal (crim-rebuttal)
@@ -95,7 +95,7 @@ point engaged; the contribution holds.
 【Reviewer conflicts】reconciled and explained to editor? [Y/N]
 【Contribution protected】theory + scope conditions intact? [Y/N]
 【Anonymity + package updated】[Y/N]
-【Next】resubmit via the official ASC/Wiley online submission link
+【Next】resubmit through the link in the decision letter (check for the January 2027 publisher change)
 ```
 
 ## Supplementary resources

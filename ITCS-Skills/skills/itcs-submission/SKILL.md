@@ -1,6 +1,6 @@
 ---
 name: itcs-submission
-description: Use when auditing an ITCS submission for HotCRP readiness — the early-September abstract-then-paper deadlines, single-column >= 11pt format with no hard page limit, the first-10-pages merits window, complete proofs of all central claims, the lightweight double-blind sweep, and the archival-prior-publication check.
+description: Use when auditing an ITCS submission for HotCRP readiness — the early-September abstract-then-paper deadlines, single-column >= 11pt format with no hard page limit, the first-10-pages merits window, complete proofs of all central claims, the lightweight double-blind sweep, the conflict-of-interest declaration, the AI Disclosure statement, and the archival-prior-publication check.
 ---
 
 # ITCS Submission
@@ -8,21 +8,21 @@ description: Use when auditing an ITCS submission for HotCRP readiness — the e
 Run this audit before uploading to the ITCS HotCRP site. ITCS papers publish **open access in
 LIPIcs** and are reviewed **lightweight double-blind with no rebuttal**, so the submitted PDF has
 to be complete, self-defending, and correctly anonymized on the first and only try. Every rule
-below was read from the ITCS 2026/2025 calls on 2026-07-09 via search renderings of the
-`itcs2026.hotcrp.com` and `itcs-conf.org` URLs (see
-[`../../resources/official-source-map.md`](../../resources/official-source-map.md)); treat them as
-a one-cycle snapshot and reopen the live call first.
+below was read directly from the ITCS 2027 call at https://itcs-conf.org/ on 2026-12-27 (see
+[`../../resources/official-source-map.md`](../../resources/official-source-map.md)). ITCS 2027 is
+closed for submissions and no ITCS 2028 call was published at that date, so treat these as a
+one-cycle snapshot and reopen the live call first.
 
 ## The two-step deadline
 
 ITCS separates the **abstract/registration** from the **full-paper submission**, and the abstract
 cutoff is *earlier*:
 
-- **Abstract / registration** locks title, abstract, authors, and conflicts (ITCS 2026:
-  **4 September 2025**, 7:59:59 PM EDT). The abstract drives PC bidding — register the *real*
+- **Abstract / registration** locks title, abstract, authors, and conflicts (ITCS 2027:
+  **2 September 2026**, 4:59pm PDT = 7:59pm EDT). The abstract drives PC bidding — register the *real*
   title and abstract, not a placeholder.
-- **Full-paper submission** uploads the anonymized PDF with complete proofs (ITCS 2026:
-  **6 September 2025**, 7:59:59 PM EDT). Miss the registration and no submission slot exists.
+- **Full-paper submission** uploads the anonymized PDF with complete proofs (ITCS 2027:
+  **4 September 2026**, 4:59pm PDT = 7:59pm EDT). Miss the registration and no submission slot exists.
 
 ## Format and page policy
 
@@ -34,7 +34,7 @@ cutoff is *earlier*:
   clear presentation of the paper's merits, significance, innovations, and place in the
   literature. Reviewers judge the idea from this window; do not bury it (see
   [`itcs-writing-style`](../itcs-writing-style/SKILL.md)).
-- **Complete proofs of all central claims** must be included, in an appendix if needed. "Proof
+- **Clear proofs of all central claims** should be included, in an appendix if needed. "Proof
   omitted" or "see the full version" for a load-bearing claim is a substantive defect, not a
   formatting one (see [`itcs-supplementary`](../itcs-supplementary/SKILL.md)).
 
@@ -58,6 +58,17 @@ pdftotext paper.pdf - | grep -nEi '\\bwe (previously|earlier) (showed|proved)\\b
 - **A public arXiv/ECCC/ePrint full version is allowed** and encouraged; you need not delay it for
   anonymity. Just keep the *submitted* PDF blinded.
 
+## Declarations due at submission
+
+- **Conflicts of interest:** the ITCS 2027 call requires a declaration of conflicts upon
+  submission. Do it on the submission site, for every author.
+- **AI Disclosure statement:** ITCS 2027 follows the STOC 2026 / FOCS 2026 policy. If LLMs or
+  generative AI produced or materially affected substantive content, put an "AI Disclosure"
+  statement at the end of the paper naming the tool and the parts affected. Minor copy-editing
+  needs no disclosure. Only humans can be authors, and authors answer for fabricated references.
+- **Best student paper:** eligibility (all authors students, or graduated no earlier than
+  1 January 2026) is indicated with a note on the submission page.
+
 ## Prior-publication and dual-submission check
 
 - The result must **not** be published, presented, or under submission at another **archival**
@@ -78,6 +89,8 @@ pdftotext paper.pdf - | grep -nEi '\\bwe (previously|earlier) (showed|proved)\\b
 | References anonymized/removed | Breaks the lightweight rule; reads evasive | Restore normal citations |
 | Abstract/authors not registered by the earlier cutoff | No submission slot | Nothing fixes this post-deadline — calendar it now |
 | Result already at another archival venue | Dual-submission violation | Withdraw or reroute; journal parallel is OK |
+| Substantive AI use with no AI Disclosure statement | Policy violation (ITCS 2027) | Add the statement at the end of the paper |
+| Conflicts of interest not declared | Required at submission | Complete the declaration for every author |
 | Font < 11pt or multi-column | Formatting non-compliance | Recompile single-column, >= 11pt |
 
 ## Final-week order of operations
@@ -93,9 +106,9 @@ pdftotext paper.pdf - | grep -nEi '\\bwe (previously|earlier) (showed|proved)\\b
 
 ## Reverify each cycle
 
-- The two cutoff dates and their timezone (EDT/AoE).
+- The two cutoff dates and their timezone (2027: 4:59pm Pacific, not AoE).
 - Whether the current call still runs **no rebuttal** and lightweight double-blind.
-- The exact prior-publication/dual-submission wording and any generative-AI-disclosure rule.
+- The exact prior-publication/dual-submission wording and the generative-AI-disclosure rule.
 - That there is still no hard page limit and the 11pt/single-column format holds.
 
 ## Automated preflight (run this first)
@@ -128,6 +141,7 @@ it lists as *not checked* still needs the manual items below.
 [Format] single-column, >= 11pt? merits legible within ~10 pages? yes/no
 [Proofs] every central claim fully proved IN the PDF (not only the preprint)? yes/no
 [Anonymity] metadata clean, self-cites neutralized, references intact? yes/no
+[Declarations] conflicts declared? AI Disclosure statement present if AI use was substantive? yes/no
 [Prior publication] not at another archival venue (journal parallel OK)? yes/no
 [Fix queue] <ordered, with owners and dates before the early-September cutoff>
 ```

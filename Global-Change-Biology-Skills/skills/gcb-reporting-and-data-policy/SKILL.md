@@ -1,6 +1,6 @@
 ---
 name: gcb-reporting-and-data-policy
-description: Use when preparing the data availability statement and the data/code archive for a Global Change Biology (GCB) manuscript. GCB requires data and code to be archived in a public repository with a persistent DOI as a condition of publication, and "available on request" is not accepted. Prepares the deposit; it does not waive requirements.
+description: Use when preparing the data availability statement and the data/code archive for a Global Change Biology (GCB) manuscript. GCB requires data and code to be archived in a public repository with a persistent DOI as a condition of publication, and "available on request" does not satisfy it. Prepares the deposit; it does not waive requirements.
 ---
 
 # Reporting & Data Policy (gcb-reporting-and-data-policy)
@@ -8,7 +8,7 @@ description: Use when preparing the data availability statement and the data/cod
 GCB treats open data and code as a **condition of publication**, not a courtesy. Primary and secondary
 data supporting the results must be **archived in a publicly accessible repository with a persistent
 identifier (DOI)**, code/software likewise (e.g., Zenodo), and the manuscript must carry a **data
-availability statement**. Crucially, **"available on request" is not accepted**. Build the deposit as
+availability statement**. Crucially, **"available on request" does not meet this requirement**. Build the deposit as
 you go. Confirm current wording on the policy page before submission.
 
 ## When to trigger
@@ -25,9 +25,13 @@ you go. Confirm current wording on the policy page before submission.
    the data correctly — before acceptance/publication.
 2. **Archive code with a DOI.** Code, software, and documentation supporting the results go to an
    appropriate public repository (e.g., **Zenodo** via a GitHub release) with a persistent identifier.
+   GCB asks for this after acceptance, before files go to the publisher; modelling papers must also give
+   full equations and parameters in the text, supplement, or repository.
 3. **Data availability statement.** State exactly where the data and code live and how to access them;
    **"available on request" is not sufficient**.
-4. **Reviewer access.** Make data accessible to peer reviewers on request during evaluation.
+   Also cite the data in Materials and Methods and list them in the references.
+4. **Reviewer access.** Data need not be supplied at first submission, but be ready to share them with
+   reviewers; it is encouraged, especially for meta-analyses.
 5. **Reporting completeness.** Report sample sizes, replication, units, methods, and software versions
    well enough to reproduce every result.
 
@@ -71,8 +75,8 @@ DOIs here are illustrative placeholders; mint real ones before submission.
 
 ## Compliance pushback patterns and the fix
 
-- "Statement says available on request" → replace with named repository, DOI, and access route; GCB does
-  not accept request-only.
+- "Statement says available on request" → replace with named repository, DOI, and access route; GCB
+  requires the repository link and DOI.
 - "Code not archived, only data" → deposit the analysis/modelling code so every figure reproduces.
 - "Metadata insufficient" → add units, sampling design, and variable definitions a third party can read.
 - "Sensitive locations withheld with no pathway" → explain the restriction, give the application route,
@@ -80,7 +84,7 @@ DOIs here are illustrative placeholders; mint real ones before submission.
 
 ## Anti-patterns
 
-- "Data available on request" (explicitly rejected by GCB)
+- "Data available on request" (GCB requires repository links and DOIs in the statement)
 - A personal website or transient cloud link instead of a DOI-minting repository
 - Archiving data but not the code that produced the figures
 - Metadata too thin for a third party to interpret the data

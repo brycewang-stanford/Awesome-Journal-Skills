@@ -102,9 +102,9 @@ sequence they follow is predictable, so optimize for it in order:
    string ends your anonymity.
 
 Sizing note: keep the review package lean — cached outputs can be sampled down to
-what `verify` needs, with the full archive promised for release. No supplementary
-size cap was verifiable for COLM 2026 (待核实), but a multi-gigabyte upload fails
-socially even where it succeeds technically.
+what `verify` needs, with the full archive promised for release. The COLM 2026 author guide
+caps the supplementary zip at 50 MB and allows an anonymous URL for anything larger; a
+multi-gigabyte download fails socially even where it is permitted.
 
 ## Longevity: the two-year test
 

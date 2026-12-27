@@ -10,7 +10,7 @@ English | [简体中文](README.zh-CN.md)
 
 Twelve agent skills for manuscripts targeted at **Journal of Health Economics (JHE)**. The pack is tuned to health economics, insurance, provider incentives, medical technology, health policy, and health behavior; it keeps the manuscript distinct from American Journal of Health Economics, Journal of Public Economics, Health Economics, and AEJ Economic Policy and emphasizes policy-relevant causal evidence with institutional health-system detail.
 
-**Official basis checked 2026-06** (re-check volatile details before submission): see [`resources/official-source-map.md`](resources/official-source-map.md).
+**Official basis checked 2026-12-27** (re-check volatile details before submission): see [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## Why a separate stack?
 
@@ -18,7 +18,7 @@ Twelve agent skills for manuscripts targeted at **Journal of Health Economics (J
 |-------------------------|----------------|
 | Scope | The main claim must speak to health economics, insurance, provider incentives, medical technology, health policy, and health behavior |
 | Sibling boundary | The paper must explain why it belongs here rather than American Journal of Health Economics, Journal of Public Economics, Health Economics, and AEJ Economic Policy |
-| Evidence standard | Designs, models, reviews, or qualitative evidence must match policy-relevant causal evidence with institutional health-system detail |
+| Evidence standard | Designs, models, or qualitative evidence must match policy-relevant causal evidence with institutional health-system detail |
 | Source discipline | Current process facts are cited or marked 待核实 |
 
 ## Quick Start

@@ -1,6 +1,6 @@
 ---
 name: gcb-review-process
-description: Use to understand how a Global Change Biology (GCB) manuscript is judged — high desk-rejection screening for scope and significance, expert single-anonymous peer review with 2–3 reviewers, and the decision categories. Sets expectations and informs preparation; it does not contact editors or predict outcomes.
+description: Use to understand how a Global Change Biology (GCB) manuscript is judged — high desk-rejection screening for scope and significance, single-anonymized peer review with at least two independent reviewers, and the decision categories. Sets expectations and informs preparation; it does not contact editors or predict outcomes.
 ---
 
 # Review Process (gcb-review-process)
@@ -21,10 +21,11 @@ page before submission.
 
 1. **Editorial / desk screening (high bar).** Editors screen first for **scope fit** (a mechanistic
    global-change → biological-response advance), **significance / broad relevance**, and basic
-   soundness. A large fraction is **desk-rejected** quickly; a poor scope/significance fit is the most
-   common cause.
-2. **Expert peer review.** Matched experts assess mechanism, design, inference, uncertainty, and
-   reproducibility; live-check current anonymity / transparent-review options on the official page.
+   soundness, working from the **submission questions and the abstract**. In 2023, 35% of manuscripts
+   went on to review (average 6 days for this stage).
+2. **Expert peer review.** Single anonymized, with **at least two independent reviewers**, who assess
+   mechanism, design, inference, uncertainty, and reproducibility. In 2023, 17% of reviewed manuscripts
+   were accepted, with a decision after 52 days on average.
 3. **Reviewer access to data.** Reviewers may request access to data during evaluation — have the
    archive/availability ready.
 4. **Decision categories.** Accept (rare on first pass), **minor / major revision**, or **reject**;
@@ -32,7 +33,7 @@ page before submission.
 
 ## Prepare for the way it is judged
 
-- Make the **scope fit and significance unmistakable** in the title, abstract, and cover letter.
+- Make the **scope fit and significance unmistakable** in the title, abstract, and submission answers.
 - Pre-empt the predictable reviewer concerns: scale/extrapolation, confounding/pseudoreplication,
   uncertainty, and reproducibility.
 - Have **data and code archived (or staged)** so a reviewer request is trivial to satisfy.
@@ -47,7 +48,7 @@ that removes it, before the manuscript ever reaches a reviewer.
 | Scope mismatch | Reads as regional/conservation, not global-change | Lead title/abstract with driver → response mechanism |
 | Thin significance | Increment too small for a broad-readership venue | State magnitude and cross-system relevance up front |
 | Scale overreach | Plot result framed as global | Match the claim to the evidence; flag extrapolation |
-| Missing required element | No graphical abstract or data statement | Complete both before submitting |
+| Missing required element | Unanswered submission questions or fewer than five suggested reviewers | Complete both before submitting |
 | Reproducibility gap | No archiving plan visible | Stage the DOI deposit and say so |
 
 ## Worked micro-example (illustrative)
@@ -79,7 +80,7 @@ at the desk. Reviewer counts and roles are illustrative; confirm the current mod
 ```
 【Desk-screen risk】scope + significance unmistakable? [Y/N → why]
 【Reviewer concerns】scale / confounding / uncertainty / reproducibility pre-empted?
-【Review model】expert review; anonymity / transparent-review option live-checked? [Y/N]
+【Review model】single anonymized; scope answers + abstract ready for editor triage? [Y/N]
 【Data ready for reviewers】[Y/N]
 【Decision likely】revision categories anticipated
 【Next】gcb-submission (pre-decision) or gcb-revision-and-rebuttal (post-decision)

@@ -6,45 +6,57 @@ description: Use when running the final pre-deadline audit of an ISCA submission
 # ISCA Submission
 
 This audit assumes the deadline is days away and the PDF nearly final. Every hard
-rule cited below is the verified ISCA 2026 record (checked 2026-07-08); the 2027
-guidelines were not yet posted at check time, so confirm each line against the
-live `iscaconf.org` pages before trusting it (待核实).
+rule cited below is from the ISCA 2027 Call for Papers and Submission Guidelines,
+read 2026-12-27. The 2027 gate has closed and no ISCA 2028 call exists yet, so confirm
+each line against the next edition's `iscaconf.org` pages before trusting it.
 
 ## The two-step gate
 
-ISCA 2026 collected **abstracts November 10** and **full papers November 17,
-2025** — a seven-day gap with different stakes at each step:
+ISCA 2027 collected **abstracts November 9** and **full papers November 16,
+2026** (2026 edition: November 10 and 17, 2025) — a seven-day gap with different
+stakes at each step:
 
 - The abstract step registers title, abstract text, authors, topics, and
-  conflicts in HotCRP. It is what reviewer assignment works from. Submitting a
-  throwaway abstract and rewriting it at the paper step defeats its purpose and
-  can misroute the paper to the wrong reviewers.
+  conflicts in HotCRP. **Title, abstract, and the full author list must be final
+  here**: authors cannot change afterwards except to fix an honest error with chair
+  approval, placeholder abstracts are not allowed, and a paper that departs
+  substantially from its registered title or abstract may be desk-rejected.
 - The paper step uploads the reviewed PDF. New submissions cannot appear at this
   step — no abstract, no paper.
-- Industry-track submissions ran on their own later pair (December 5 / December
-  12, 2025); confirm which track's dates govern you.
+- Industry-track submissions ran on their own later pair (December 6 / December
+  13, 2026); confirm which track's dates govern you.
+- The form also asks for a **reserve reviewer**: at least one senior author per paper,
+  or "exempt" if the paper meets an exemption in the call.
 
 Treat the abstract deadline as the real deadline for *decisions* (title, claim,
 topic areas, author list, conflicts) and the paper deadline as the real deadline
 for *evidence and prose*.
 
-## Hard-format checklist, 2026 rules
+## Hard-format checklist, 2027 rules
 
-| Item | 2026 rule | Check |
+| Item | 2027 rule | Check |
 |---|---|---|
-| Body length | ≤ 11 pages of single-spaced two-column text, references NOT counted | Count pages up to the bibliography start |
-| References | Any number of pages | Never cut citations for space |
-| Template | ISCA 2026 IEEE LaTeX template suggested for LaTeX users | Build from the official class, unmodified |
-| File | Printable PDF | Fonts embedded; prints without errors |
-| Portal | HotCRP (`isca2026.hotcrp.com` pattern) | Account, form, and upload confirmed — not just saved |
+| Body length | ≤ 11 pages of single-spaced two-column text; only references are uncounted, so **an appendix counts** | Total pages minus reference pages |
+| References | Any number of pages; **every entry lists all authors** — "et al." in the bibliography is grounds for rejection | Never cut citations or author lists for space |
+| Template | **ACM** `acmart`: `\documentclass[sigconf, screen, review]{acmart}` (the 2026 edition used an IEEE template) | Margins, fonts, line spacing unmodified |
+| Page furniture | Page numbers (`\settopmatter{printfolios=true}`) and a title-page banner with submission number and confidentiality notice | Visible on the uploaded PDF |
+| File | Printable PDF, US Letter; colors distinguishable in grayscale | Fonts embedded; prints without errors |
+| Portal | HotCRP (`isca2027.hotcrp.com`; industry track has its own site) | Account, form, and upload confirmed — not just saved |
+| Author cap | At most **8 main-track submissions per author** | Excess is desk-rejected at random |
+| Change note | Work previously rejected at ISCA, HPCA, ASPLOS, MICRO, or **any** venue needs a separate note (about one page) | Omitting it risks desk rejection |
+| AI use | Disclose substantive generated content in an acknowledgments-style statement; language editing, code help, and literature search need none | Inside the 11 pages |
+
+A Phase 0 compliance check covers formatting, figure font size, page limits,
+anonymity, concurrent submission, prior publication, and AI disclosure, and clear
+violations are desk-rejected.
 
 Page-limit recovery should come from cutting content, not squeezing geometry:
 committees can and do check formatting mechanically, and a paper that reads as
 crammed invites the question of what a revision could even absorb.
 
-## Double-blind sweep — the three 2026-specific rules
+## Double-blind sweep — the four rules
 
-The verified guidelines make three demands that trip authors coming from other
+The verified guidelines make four demands that trip authors coming from other
 venues:
 
 1. **No author names on any submitted document** — they exist only in the HotCRP
@@ -54,7 +66,10 @@ venues:
 3. **Artifact links must be fully anonymized** (an anonymized repository service,
    not your lab's GitHub) — while **references must not be anonymized or
    omitted**. Blind the voice and the links, never the bibliography (details in
-   `isca-related-work`).
+   `isca-related-work`). Remove any link that cannot be fully anonymized.
+4. **A preprint needs a different title.** If the work is on arXiv (or in CAL or a
+   workshop without archived proceedings), the ISCA version must carry a different
+   title, and the earlier version is declared on the submission form.
 
 ```bash
 # Mechanical anonymity + format pass on the final PDF
@@ -96,8 +111,8 @@ Draft every field at the abstract step and re-verify at the paper step:
 4. Complete every HotCRP field; upload; confirm status shows submitted.
 5. Download the PDF back from HotCRP and open it cold on another machine. The
    uploaded artifact, not your local file, is the submission.
-6. Calendar the rebuttal/revision window now (mid-February to early March in the
-   2026 cycle) so the team is staffed when reviews land (`isca-author-response`).
+6. Calendar the rebuttal/revision window now (February 16 - March 8, 2027 in the
+   2027 cycle) so the team is staffed when reviews land (`isca-author-response`).
 
 ## Common last-week failures, ranked by frequency
 
@@ -114,17 +129,18 @@ Fill this in and circulate to all coauthors before each of the two deadlines:
 
 ```text
 [Gate] abstract step / paper step         [Deadline] <date, AoE-converted>
-[Format] body pages: __ /11 · refs pages: __ (uncounted) · template: official
+[Format] pages excl. references: __ /11 (appendix included) · refs: all authors listed ·
+         template: official · page numbers + banner
 [Blinding] names=form-only · metadata=clean · artifact-links=anonymized ·
            references=INTACT
-[HotCRP] title/abstract match PDF · topics deliberate · conflicts complete ·
-         status=SUBMITTED
+[HotCRP] title/abstract match PDF · author list final · topics deliberate ·
+         conflicts complete · reserve reviewer · change note · status=SUBMITTED
 [Freeze] repo tagged at figure-producing commit · env image stored
 [Open risks] <anything unresolved, with owner and hour-of-day plan>
 ```
 
 Every rule above is one edition's snapshot from
-`../../resources/official-source-map.md`. If the live 2027 pages disagree with
+`../../resources/official-source-map.md`. If the live pages disagree with
 this file, the live pages win.
 
 ## Automated preflight (run this first)

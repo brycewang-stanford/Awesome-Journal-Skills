@@ -50,7 +50,7 @@ description: Use as the final preflight before submitting to NEJM — a complete
 - [ ] **ICMJE disclosure forms** for all authors; competing-interests statement.
 - [ ] ICMJE **authorship criteria** met; contributors acknowledged; medical writers disclosed.
 - [ ] **Role-of-the-funding-source** statement; data access/vouching for sponsored trials.
-- [ ] **Data-sharing statement** (ICMJE) — what / when / to whom / how.
+- [ ] **Data-sharing statement** (ICMJE; clinical trials) — what / when / to whom / how.
 
 ### References
 - [ ] Vancouver / ICMJE numbered style, ordered by appearance.
@@ -61,10 +61,10 @@ description: Use as the final preflight before submitting to NEJM — a complete
 - [ ] Main text (title page, structured abstract, IMRAD, references).
 - [ ] Figures + legends; tables (incl. Table 1) and the CONSORT flow diagram.
 - [ ] Supplementary appendix: **protocol + SAP**, supp tables/figures.
-- [ ] Cover letter (clinical importance + what's practice-changing).
+- [ ] Cover letter — optional at NEJM (clinical importance + what's practice-changing).
 - [ ] Authors, affiliations, ORCIDs, corresponding author; CRediT/contributions.
 - [ ] Completed reporting checklist (CONSORT/STROBE/PRISMA).
-- [ ] Disclosure forms; data-sharing statement; funding statement.
+- [ ] Disclosure forms; data-sharing statement (clinical trials); funding statement.
 
 ## Final integrity sweep
 
@@ -124,5 +124,5 @@ it lists as *not checked* still needs the manual items below.
 
 - **Do not** upload a trial that was never prospectively registered without flagging it as a blocker.
 - **Do not** submit an RCT without the CONSORT flow diagram and completed checklist.
-- **Do not** omit the data-sharing statement or the role-of-the-funding-source statement.
+- **Do not** omit the data-sharing statement (clinical trials) or the role-of-the-funding-source statement.
 - **Do not** rely on memory; run the checklist top to bottom.

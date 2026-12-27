@@ -29,10 +29,13 @@ editors-in-chief in consultation with the editorial team**. The decisive questio
    that only a single subfield can follow or value is at risk (see `ci-scholarly-positioning`).
 4. **No multiple/simultaneous submission.** CI does **not** accept manuscripts under consideration
    elsewhere — submit to CI alone.
-5. **Commissioned and special-issue content.** Critical Responses and some pieces are commissioned;
+5. **Commissioned and special-issue content.** Some manuscripts are commissioned and get the same
+   editorial review; Critical Responses can be submitted unsolicited but only to CI articles;
    special-issue proposals are accepted only when at least one current CI editor serves as coeditor,
    with proposal routing through the address listed on the submissions page.
-6. **Revisions expected.** Acceptance typically follows author revisions; an invitation to revise is a
+6. **Generative AI is a gate.** CI does not accept contributions composed or enhanced with generative AI
+   (see `ci-submission` for the narrow, disclosed exceptions).
+7. **Revisions expected.** Acceptance is conditional on revisions made at the editors' request; an invitation to revise is a
    serious, encouraging signal (see `ci-revision-and-response`).
 
 ## Shape the essay to pass

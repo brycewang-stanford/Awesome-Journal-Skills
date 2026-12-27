@@ -35,13 +35,13 @@ FCR's constraints differ from a general plant-science or a controlled-environmen
 |-----------------------|-------------------------------------------------------------------------------|------------------------------------------------------------------|
 | Scope                 | **Field crops**: crop ecology, physiology, agronomy, crop improvement         | Tie the work to field-grown crops and their yield processes      |
 | Environment           | **Field-based**, multi-season / multi-environment                             | Controlled-environment-only work is **out of scope**             |
-| Multi-environment rule| Field experiments span **≥ 2 seasons and/or multiple environments**           | A single-site, single-season trial usually fails the gate        |
+| Multi-environment rule| Field experiments **must be repeated in ≥ 2 seasons or locations**            | A single-site, single-season trial is out of scope               |
 | Premium on            | **New scientific insight of general relevance** + yield/biophysical link      | Corroborative, descriptive, or local-only work is rejected       |
 | Species               | Field crops for food/fibre/feed/biofuel                                       | Horticultural, woody-perennial, non-cultivated species off-fit   |
 | Publisher / portal    | **Elsevier** / **Editorial Manager**                                          | Not OUP/Cambridge; submitted via Editorial Manager               |
 | Review model          | **Single anonymized**, typically ≥ 2 reviewers                                | Authors are not anonymized; expect expert agronomy review        |
 | Statistics            | **Appropriate** to the design (mixed models, G×E)                             | One-way ANOVA on pooled plots will not pass methods review       |
-| Abstract / highlights | Abstract **≤ 400 words**; **3–5 highlights** of ≤ 85 characters               | Build them early; highlights are findings, not topics            |
+| Abstract / highlights | **Structured** abstract **≤ 400 words** (four headings); **3–5 highlights** of ≤ 85 characters | Build them early; highlights are findings, not topics            |
 | Data policy           | **State data availability at submission**; declare generative-AI use          | Draft the statement before you upload                            |
 
 Use [`resources/official-source-map.md`](resources/official-source-map.md) for the official source
@@ -53,7 +53,7 @@ pages because editor names, prices, file prompts, and article-type menus can cha
 FCR explicitly **does not consider**:
 
 - Studies conducted **exclusively under controlled conditions** — greenhouse, pots, or any system that **constricts root growth**.
-- **One-year, single-location/-environment** field studies (the expectation is ≥ 2 seasons and/or multiple environments).
+- **One-year, single-location/-environment** field studies (field experiments must be repeated in at least two seasons or locations).
 - Work that is **corroborative, descriptive, or of only local significance**.
 - **Horticultural** (vegetable/fruit), **woody-perennial**, **medicinal**, and **non-cultivated** species, and natural grasslands.
 
@@ -135,7 +135,7 @@ write anything.
 | `fcr-data-analysis`                | Mixed models, G×E/stability, adjusted means + SED/LSD, model evaluation        |
 | `fcr-figures-and-tables`           | Self-contained exhibits with units and error; response curves and biplots     |
 | `fcr-reporting-and-data-policy`    | Agronomic reporting completeness; data-availability statement; AI disclosure  |
-| `fcr-writing-style`                | Concise results + interpretive discussion; abstract ≤400 words; highlights     |
+| `fcr-writing-style`                | Concise results + interpretive discussion; structured abstract ≤400 words; highlights |
 | `fcr-cover-letter`                 | Editor-facing letter establishing scope fit and the novel contribution        |
 | `fcr-review-process`               | Single-anonymized review, scope-based desk screening, decision categories     |
 | `fcr-submission`                   | Editorial Manager preflight (scope, format, reporting, declarations)          |

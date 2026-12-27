@@ -7,7 +7,7 @@ description: Use when positioning an EDBT submission against the data-management
 
 Use this to audit novelty and eligibility. EDBT reviewers are close to the data-management
 literature and expect to see where your paper sits relative to the nearest prior work — stated as a
-**delta**, not a list. Reopen the current call for the resubmission-ban wording, the blind policy,
+**delta**, not a list. Reopen the current call for the resubmission-ban wording
 and dual-submission rules before advising authors.
 
 ## Positioning checks
@@ -53,12 +53,13 @@ streaming system reshuffled everything.
 
 ```text
 [EDBT resubmission ban]   work rejected/withdrawn from an EDBT track cannot return to any EDBT
-                          track in the SAME paper format for 12 months; confirm status before
-                          citing/relying on the earlier version
-[Concurrent arXiv work]   cite neutrally, state the technical difference; if the cycle is
-                          double-blind, keep the citation anonymous
+                          track in the SAME paper format for 12 months (2027 call: not in the
+                          two subsequent rounds); confirm status before citing/relying on the
+                          earlier version
+[Concurrent arXiv work]   cite neutrally, state the technical difference
 [Your workshop/short ver] usually citable, but declare the overlap and state what the full paper
-                          adds; confirm against the current CFP
+                          adds. The 2027 call: a refereed paper of 5+ pages is a prior
+                          publication, to be cited with the relationship explained
 [Prior demo/vision]       an EDBT demo or Vision paper on the idea is not the full paper; declare
                           it and state the delta
 [Archival status unclear]  declare the overlap in the submission form rather than guessing a

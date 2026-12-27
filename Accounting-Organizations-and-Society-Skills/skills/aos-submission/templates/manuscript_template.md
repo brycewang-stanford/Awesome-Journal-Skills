@@ -11,7 +11,7 @@
 > * Corresponding author: name, email
 > Acknowledgments: … (site access thanks worded to preserve the organization's anonymity)
 > Funding: …
-> Declarations: competing interests; generative-AI use if any
+> Declarations: competing interests (the generative-AI declaration, if needed, goes in the manuscript before the References)
 
 ---
 
@@ -58,7 +58,8 @@ One self-contained paragraph: the puzzle about accounting's organizational/socia
 ### 7. Conclusion
 Brief: the claim, its consequence, the questions it opens.
 
-### References — author–date, per the current guide
+### Declaration of generative AI and AI-assisted technologies in the manuscript preparation process (only if used)
+### References — APA (7th ed.), per the current guide
 ### Appendices — interview guide (as consent allows), coding structure, supplementary exhibits
 
 ---
@@ -98,7 +99,8 @@ Question and why the process matters for accounting; theory; design (participant
 - Boundary conditions; where the effect should and should not generalize
 - Implications for the accounting literature first; for practice/standard-setting second
 
-### References — author–date, per the current guide
+### Declaration of generative AI and AI-assisted technologies in the manuscript preparation process (only if used)
+### References — APA (7th ed.), per the current guide
 ### Appendices — experimental instrument (full), supplementary analyses
 
 ---

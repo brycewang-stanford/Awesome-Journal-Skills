@@ -14,9 +14,11 @@ putting it in the wrong one either wastes body pages or leaks anonymity.
 1. **The 11-page body.** Only what the argument needs to stand: the characterization,
    the mechanism, and the headline evidence. Everything a reviewer must read to
    believe the claim.
-2. **The appendix (within the submitted PDF's allowance).** Extended methodology,
-   additional sensitivity studies, proofs of any modeled bounds — material a reviewer
-   *may* consult, kept out of the core argument.
+2. **An appendix, which has no allowance of its own.** The 2027 call puts only two things
+   outside the 11 pages: references and the "AI use" appendix (required when content is
+   AI-generated). Any other appendix has to fit inside the 11 pages, so extended
+   methodology and extra sensitivity studies compete with the argument for space or go to
+   the mirror.
 3. **The anonymized artifact mirror.** Code, configs, scripts, and reduced-input
    runs, with all identity scrubbed and links anonymized, so a reviewer can inspect
    during the window.
@@ -28,9 +30,10 @@ putting it in the wrong one either wastes body pages or leaks anonymity.
 | Material | Destination | Note |
 |---|---|---|
 | Mechanism description, headline results | Body | The paper's core |
-| Extra sensitivity sweeps, extended methodology | Appendix | Referenced from the body |
+| Extra sensitivity sweeps, extended methodology | Anonymized mirror, or body if a claim depends on it | An appendix would consume the 11 pages |
+| AI-use statement | "AI use" appendix after the references | Outside the page count |
 | Simulator, configs, regen scripts | Anonymized mirror | Fully scrubbed for review |
-| Machine-state logs, raw output | Anonymized mirror / appendix | Provenance for silicon |
+| Machine-state logs, raw output | Anonymized mirror | Provenance for silicon |
 | Licensed-workload recipes + checksums | Post-acceptance release | Cannot ship the suite itself |
 | De-anonymized artifact + README | Post-acceptance release | Badge round on AE HotCRP |
 
@@ -57,8 +60,8 @@ difference between answering an objection and deferring it.
 ## Triage pass
 
 ```text
-1. Body carries only what the claim needs — move the rest to appendix/mirror
-2. Appendix holds referenced extras, not orphan material
+1. Body carries only what the claim needs — move the rest to the mirror
+2. Total pages excluding references and the "AI use" appendix are at most 11
 3. Mirror is fully anonymized (names, paths, URLs, metadata)
 4. Licensed workloads reduced to recipes+checksums for later release
 5. Staging shelf holds pre-run likely-requested experiments
@@ -76,5 +79,5 @@ difference between answering an objection and deferring it.
 [Fixes] <ordered>
 ```
 
-Reopen the current CFP and AE page for the submitted-PDF appendix allowance and the
+Reopen the current CFP and AE page for the submitted-PDF appendix rule and the
 release mechanics — both are per-edition.

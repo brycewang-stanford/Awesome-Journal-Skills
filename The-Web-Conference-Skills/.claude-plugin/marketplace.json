@@ -15,7 +15,7 @@
       "name": "the-web-conference-skills",
       "version": "1.2.0",
       "source": "./",
-      "description": "Twelve Web Conference-specific skills for submitting to the ACM Web Conference (formerly WWW), grounded in the WWW 2026 research-tracks CFP, artifact-badging call, ACM Digital Library proceedings records, and SIGWEB venue announcements.",
+      "description": "Twelve Web Conference-specific skills for submitting to the ACM Web Conference (formerly WWW), grounded in the WWW 2027 research call, important dates and reviewer guidelines, and the WWW 2026 calls.",
       "author": {
         "name": "Bryce Wang",
         "email": "brycew6m@stanford.edu"

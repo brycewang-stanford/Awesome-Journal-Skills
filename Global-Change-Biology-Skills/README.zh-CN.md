@@ -34,23 +34,22 @@ GCB 的约束不同于地区性生态刊或保护类期刊：
 | 范围 | **全球环境变化 × 生物系统**（分子→生物群系） | 须有全球变化驱动因子与生物响应/反馈 |
 | 看重 | **机制 + 广泛意义**，而非局地描述 | 无机制的单点结果不合适 |
 | 区别于 | **保护实践**（行动/管理） | GCB 要机制/生态系统，而非保护处方 |
-| 出版方 | **Wiley** | 通过 **ScholarOne / Manuscript Central** 投稿（非 Editorial Manager） |
-| 评审模式 | 编辑介导的专家评审；匿名/透明评审选项以现行官方页为准 | 预先回应专家关切与数据访问要求 |
-| 篇幅 | 研究论文当前按 **最高 8,000 词**正文上限处理 | 投稿前按文章类型核对现行上限 |
+| 出版方 | **Wiley** | 通过 Wiley **Research Exchange** 投稿（非 Editorial Manager） |
+| 评审模式 | **单向匿名**；至少两位独立评审 | 预先回应专家关切与数据访问要求 |
+| 篇幅 | Research Articles 正文**最高 8,000 词** | 不含摘要与参考文献；超限须说明理由 |
 | 摘要 | **300 词上限**；**6–10 个关键词/短语** | 写明目的、方法、量化结果、结论 |
-| 图形摘要 | **必需**——展示驱动—响应机制 | 不是研究地点图或系统发育树 |
-| 数据与代码 | **存入带 DOI 的公共仓库**，作为发表前提条件 | **不接受“可应要求提供”**——须在发表前归档 |
+| 图形摘要 | **修回/录用稿必需**（初投不要求）——展示驱动—响应机制 | 不是研究地点图或系统发育树 |
+| 数据与代码 | **存入带 DOI 的公共仓库**，作为发表前提条件 | **仅写“可应要求提供”不符合要求**——须在发表前归档 |
 
 易变的具体信息（确切篇幅上限、文章类型、费用/APC、政策措辞、评审模式）会变化。
-[`resources/official-source-map.md`](resources/official-source-map.md) 现在为每条操作性事实标出 Wiley、
-ScholarOne 或 DOI 仓库来源路径；投稿前请在浏览器中即时核对官方 Wiley 页面。
+[`resources/official-source-map.md`](resources/official-source-map.md) 现在为每条操作性事实标出 Wiley
+或 DOI 仓库来源路径；投稿前请在浏览器中即时核对官方 Wiley 页面。
 
 ### 文章类型
 
-- **Primary Research Articles（原创研究论文）**——具备全球变化机制的完整原创研究。
+- **Research Articles（研究论文）**——具备全球变化机制的完整原创研究。
 - **Technical Advances（技术进展）**——面向全球变化生物学的新工具、新方法或新建模手段。
-- **Reviews / Research Reviews（综述）**——整合性综述；**GCB Reviews 为约稿**，而 **Research Reviews**
-  栏目向自由投稿开放。
+- **Reviews / Mini Reviews（综述/短综述）**——上限分别为 8,000 / 3,000 词；**GCB Reviews 为约稿**。
 - **Opinions / Perspectives（观点/展望）**——有论点、面向未来的文章；选择该路线前即时核对现行字数上限与资格要求。
 
 ---
@@ -112,7 +111,7 @@ gcb-revision-and-rebuttal
 
 `gcb-workflow` 是路由器——根据你所处阶段与合适的**文章类型**告诉你下一步用哪个技能。若贡献是**方法/工具**，
 按 **Technical Advance** 走 `gcb-study-design`；若是**综述**，走 `gcb-literature-positioning` 准备
-**Research Review**（GCB Reviews 为约稿）。
+**Review**（GCB Reviews 为约稿）。
 
 ---
 
@@ -128,9 +127,9 @@ gcb-revision-and-rebuttal
 | `gcb-figures-and-tables` | 机制优先的图表 + 必需的图形摘要 |
 | `gcb-reporting-and-data-policy` | 数据/代码 DOI 归档；数据可得性声明；敏感数据路径 |
 | `gcb-writing-style` | 机制与意义前置；量化、可读、不超篇幅 |
-| `gcb-cover-letter` | 面向编辑的范围契合 + 贡献，简洁投稿信 |
+| `gcb-cover-letter` | 范围契合 + 贡献：回答投稿系统的必答问题，并可附投稿信（可选） |
 | `gcb-review-process` | 桌面筛查、2–3 位专家评审、决定类别 |
-| `gcb-submission` | ScholarOne 投稿前检查（文章类型、摘要、图形摘要、数据） |
+| `gcb-submission` | Research Exchange 投稿前检查（文章类型、摘要、投稿问题、数据） |
 | `gcb-revision-and-rebuttal` | 逐条回应，捍卫机制、尺度与不确定性 |
 
 ### 资源
@@ -154,7 +153,7 @@ gcb-revision-and-rebuttal
 - [awesome-journal-skills](https://github.com/brycewang-stanford/awesome-journal-skills) — 期刊专属技能包索引
 - [Global Change Biology（Wiley Online Library）](https://onlinelibrary.wiley.com/journal/13652486) — 出版方主页
 - [GCB 作者指南](https://onlinelibrary.wiley.com/page/journal/13652486/homepage/forauthors.html) — 投稿指南与政策
-- [ScholarOne / Manuscript Central](https://mc.manuscriptcentral.com/gcb) — 投稿门户
+- [Wiley Research Exchange](https://authors.wiley.com/journal/GCB) — 投稿门户
 
 ---
 

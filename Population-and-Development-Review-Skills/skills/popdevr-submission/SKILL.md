@@ -1,11 +1,11 @@
 ---
 name: popdevr-submission
-description: Use when running the final pre-submission preflight for Population and Development Review (PDR, Wiley / Population Council) via ScholarOne Manuscripts — article-type selection, Free Format first-round submission, double-anonymized preparation, the data availability statement, ORCID, and confirmation that there are no author fees (no APC). Final checks; it does not draft content.
+description: Use when running the final pre-submission preflight for Population and Development Review (PDR, Wiley / Population Council) via Wiley Research Exchange — article-type selection, Free Format first-round submission, double-anonymized preparation, the data availability statement, ORCID, and confirmation that there are no author fees (no APC). Final checks; it does not draft content.
 ---
 
 # Submission Preflight (popdevr-submission)
 
-The last check before pressing submit on **ScholarOne Manuscripts**. PDR is **double-anonymized**, so the
+The last check before pressing submit on **Wiley Research Exchange**. PDR is **double-anonymized**, so the
 most common avoidable failure is a manuscript that still identifies its authors. PDR uses **Free Format**
 for the first round — strict formatting is deferred to revision — but the science, the anonymization, and
 the statements must be in order. Verify volatile specifics on the Wiley author page before relying on them.
@@ -13,41 +13,49 @@ the statements must be in order. Verify volatile specifics on the Wiley author p
 ## When to trigger
 
 - "Submitting tomorrow" — last pass before upload
-- Unsure which files/metadata ScholarOne expects
+- Unsure which files/metadata Research Exchange expects
 - Confirming the manuscript is anonymized and the right article type/length is chosen
 
 ## Process facts (verify volatile items on the official page)
 
 - **Owner / publisher:** **Population Council** (owner) / **Wiley** (publisher); quarterly; founded 1975.
-- **Portal:** **ScholarOne Manuscripts** (confirm the current submission link). 待核实.
-- **Review model:** **double-anonymized** — remove all identifying information about all co-authors; do
+- **Portal:** **Wiley Research Exchange**, https://authors.wiley.com/journal/PADR (linked from the author
+  guidelines). The journal has left ScholarOne; an older Wiley instructions page still names it.
+- **Review model:** **double-anonymized** — papers indicating authorship are not sent out; remove all identifying information about all co-authors; do
   not name yourself as author in the text or metadata.
 - **Free Format (first round):** simplified submission — references may be in **any consistent style**,
-  with strict formatting (APA-style house style) applied at revision. Confirm current Free Format scope. 待核实.
+  with journal formatting applied when a revision is invited and **Harvard style** once accepted.
 - **Article types:** Research Article (typically ~8,000–10,000 words), Notes & Commentary (short),
-  Data & Perspectives, Archives, Book Reviews (usually invited).
-- **Front matter:** abstract + keywords (confirm the current abstract word limit on the author page). 待核实.
+  Data & Perspectives. Book reviews are committee-written or invited; Archives is not open to submissions.
+- **Front matter:** an abstract is required. An older Wiley instructions page asks for **150 words** and a title
+  within 70 characters; the current author guidelines state no limit. 待核实.
 - **Fees:** **no author fees** — no submission fee and **no article-processing charge (APC)** under the
-  standard model (open-access/Online Open options may carry a separate Wiley APC if chosen). Consistent
-  with the Wiley author guidelines as of 2026-06-22; re-verify on the author page before submission. 待核实.
-- **ORCID + statements:** ORCID for the submitting author; **data availability statement**; funding,
-  conflict-of-interest, and ethics declarations (see `popdevr-transparency-and-data`).
+  standard model (open-access/Online Open options carry a separate optional Wiley APC, USD 3,190 in
+  Wiley's December 2026 price list).
+- **Title page (separate file):** author details plus the ethics and integrity statements: **data
+  availability, funding, conflict of interest, ethics approval, patient consent, permissions**. Keep them out
+  of the anonymized manuscript (see `popdevr-transparency-and-data`).
+- **Cover letter:** include a confirmation of authorship. **ORCID** is on the journal's "you will need" list
+  (Wiley's own compliance table only says "encouraged").
+- **Preprints:** allowed at any time; link the preprint to the published article.
+- **AI use:** disclose in Acknowledgments (drafting, editing, translation), Methods (research use) or figure
+  captions (visuals).
 
 ## Preflight checklist
 
 ### Type & length
 - [ ] Article type chosen and its length norm met (Article ~8,000–10,000 words; Note short)
-- [ ] Abstract and keywords present (within the current limit — 待核实)
+- [ ] Abstract present (aim for 150 words) and keywords if the portal asks
 - [ ] Exhibit set kept tight; extended material moved to supporting information
 
 ### Anonymity (double-anonymized)
 - [ ] No author names, affiliations, or acknowledgments in the manuscript file
 - [ ] No self-identifying references ("as we showed in…"); self-citations neutralized
 - [ ] Identifying **file metadata stripped** (document properties, comments)
-- [ ] Separate (non-anonymous) title page prepared as ScholarOne requires
+- [ ] Separate (non-anonymous) title page prepared, carrying the statements listed above
 
 ### Format & metadata (Free Format first round)
-- [ ] References in one **consistent** style (APA-style applied at revision)
+- [ ] References in one **consistent** style (Harvard style once accepted)
 - [ ] Figures/tables self-contained and accessible (see `popdevr-tables-figures`)
 - [ ] ORCID provided for the submitting author
 
@@ -95,10 +103,10 @@ on the science. Map your type to its norms (confirm current numbers on the Wiley
 | Item | Research Article | Notes & Commentary | Data & Perspectives |
 |------|------------------|--------------------|---------------------|
 | Length (norm) | ~8,000–10,000 words | short | focused on the data/indicator |
-| Abstract / keywords | required (limit 待核实) | required | required |
+| Abstract | required (150 words on an older page) | required | required |
 | Double-anonymized | required | required | required |
 | Data availability statement | required | required | required (central) |
-| ORCID (submitting author) | required | required | required |
+| ORCID (submitting author) | have one ready | have one ready | have one ready |
 
 ## Referee/editor pushback at the desk and the submission-side fix
 
@@ -109,16 +117,16 @@ on the science. Map your type to its norms (confirm current numbers on the Wiley
   track; do not submit an over-length Note.
 - *"The data availability statement is missing."* -> Stage the statement and FAIR-repository deposit now
   (see `popdevr-transparency-and-data`).
-- *"Was this submitted through the right portal?"* -> Use ScholarOne Manuscripts; confirm the current link
-  on the Wiley author page.
+- *"Was this submitted through the right portal?"* -> Use Wiley Research Exchange; a ScholarOne link for PDR is
+  out of date.
 
 ## Output format
 
 ```
 【Type】Article / Note / Data & Perspectives (length norm met? Y/N)
 【Anonymized】text + self-refs + file metadata clean? [Y/N]
-【Abstract / keywords】present + within limit (待核实)? [Y/N]
-【Free Format】references consistent (APA at revision)? [Y/N]
+【Abstract】present, near 150 words? [Y/N]
+【Free Format】references consistent (Harvard once accepted)? [Y/N]
 【Data statement + ORCID】drafted + repo staged + ORCID? [Y/N]
 【Fees】confirmed no submission fee / APC under standard model? [Y/N]
 【Next】await decision -> popdevr-rebuttal on R&R

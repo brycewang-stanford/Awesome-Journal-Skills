@@ -1,6 +1,6 @@
 ---
 name: socc-workflow
-description: Use when planning an ACM SoCC project timeline from venue fit through the two-round abstract+paper deadlines, the rebuttal, notification, camera-ready, and presentation, with backward-planning offsets for a cloud-systems measurement paper and honest handling of the two-rounds-per-year cadence and the no-cross-round-resubmission rule.
+description: Use when planning an ACM SoCC project timeline from venue fit through the abstract+paper deadlines of a round, the rebuttal, notification, camera-ready, and presentation, with backward-planning offsets for a cloud-systems measurement paper and honest handling of a round count that changes by edition (two in 2026, one in 2024 and 2025) and the no-cross-round-resubmission rule.
 ---
 
 # SoCC Workflow
@@ -8,14 +8,16 @@ description: Use when planning an ACM SoCC project timeline from venue fit throu
 Use this as the project-management skill for a SoCC submission. Replace every date with the current
 official timetable and work backwards from the **round's abstract-registration cutoff** — which
 precedes the paper deadline by about a week. SoCC — the ACM Symposium on Cloud Computing, jointly
-sponsored by SIGMOD and SIGOPS — runs **two review rounds per year**, so the first planning
-decision is *which round* you are genuinely ready for.
+sponsored by SIGMOD and SIGOPS — ran **two review rounds in 2026** but only one in 2024 and 2025, so
+the first planning step is to check how many rounds the target edition has and *which round* you are
+genuinely ready for.
 
 SoCC is a conference with **no standing editor-in-chief**; its rotating leadership is the
 per-edition **General Chair(s)** and **Program Committee Co-Chairs** appointed under SIGMOD and
-SIGOPS (SoCC 2026 PC Co-Chairs reported as Eric Lo and Ivan Beschastnikh, verified 2026-07-09 via
-committee-page rendering; confirm on the live page). The cost model is conference registration; at
-least one author presents.
+SIGOPS (SoCC 2026: PC Co-Chairs Eric Lo and Ivan Beschastnikh; General Chairs Yao Lu and the late Beng
+Chin Ooi; read directly 2026-12-27). Costs are conference registration — one full registration per
+accepted paper — plus the ACM open-access charge unless your institution is in ACM Open
+(`socc-camera-ready`). At least one author presents.
 
 ## Milestones
 
@@ -23,16 +25,17 @@ least one author presents.
   (`socc-topic-selection`), and confirm the contribution spans the systems-and-data intersection.
 - **Evidence lock:** freeze the system/mechanism, the testbed or trace, the workloads, the
   baselines, and the measurement pipeline.
-- **Round choice:** pick Round 1 or Round 2 knowing a Round-1 reject **cannot** be resubmitted to
-  Round 2 the same year.
+- **Round choice (two-round editions):** pick Round 1 or Round 2 knowing a Round-1 reject **cannot**
+  be resubmitted to Round 2.
 - **Abstract registration:** submit real title, abstract, authors, subject tags, and conflicts by
-  the round's abstract cutoff.
+  the round's abstract cutoff, and name the senior author who will be the **reserve reviewer** (2026
+  rule; needs a TPMS account).
 - **Submission:** upload the anonymized acmart PDF and (where possible) the artifact link by the
   round's paper deadline (AoE).
 - **Rebuttal:** during the round's author-response window, answer reviewers on the axes they raised.
-- **Notification:** accept / reject for that round; archive reviews, rebuttal, and every version.
-- **Acceptance:** prepare the camera-ready, pursue ACM artifact badges if the edition offers
-  evaluation, register, and present in Singapore (SoCC 2026).
+- **Notification:** shepherded accept / reject for that round; archive reviews, rebuttal, and every version.
+- **Acceptance:** satisfy the shepherd, prepare the camera-ready (17 Oct 2026 in the last edition),
+  pursue ACM artifact badges if the edition offers evaluation, register, and present.
 
 ## Backward plan from a round's paper deadline
 
@@ -50,18 +53,18 @@ least one author presents.
 These offsets are planning heuristics only — anchor every one to the current Important Dates /
 HotCRP deadlines page, never to a previous cycle's calendar.
 
-## Two-rounds-per-year: the honest calendar reality
+## One round or two: the honest calendar reality
 
-SoCC's twin-round model is a genuine advantage and a trap:
+SoCC 2026 had a February round beside the July one; SoCC 2024 and 2025 had July only. Do not
+plan on a February deadline until the call for your edition shows it. A two-round edition is an
+advantage and a trap:
 
-- **Advantage:** there are **two shots per calendar year** at the same venue (a winter/February
-  round and a summer/July round for SoCC 2026), so a paper that misses one round is only months
-  from the next.
-- **Trap:** a paper **rejected in Round 1 may not be resubmitted to Round 2** the same year, so a
+- **Advantage:** a paper that misses one round is only months from the next.
+- **Trap:** a paper **rejected in Round 1 may not be resubmitted to Round 2** of that edition, so a
   rushed Round-1 submission does not buy a discounted retry — it costs you the year at SoCC. Submit
   to the round you can make *strong*, not merely the nearer one.
-- As of 2026-07-09, the live target is **SoCC 2026 Round 2** (paper 14 Jul 2026); Round 1 (13 Feb
-  2026) has passed.
+- As of 2026-12-27 there is **no open SoCC deadline**: both 2026 rounds are decided, the conference
+  has met, and https://acmsocc.org/2027/ does not exist yet.
 
 ## Failure modes by stage
 

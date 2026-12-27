@@ -1,32 +1,36 @@
 ---
 name: emnlp-submission
-description: Use when auditing an EMNLP submission before the ACL Rolling Review deadline, covering ACL-template compliance, the 8-page long / 4-page short caps, the mandatory Limitations section, the Responsible NLP checklist and its desk-reject enforcement, anonymization without an anonymity period, venue preference, and reciprocal-reviewing duties.
+description: Use when auditing an EMNLP submission before the ACL Rolling Review deadline, covering ACL-template compliance, the 8-page long / 4-page short caps, the mandatory Limitations section, the Responsible NLP checklist and its desk-reject enforcement, anonymization without an anonymity period, venue preference, and the qualified service contributor ARR now requires for guaranteed review.
 ---
 
 # EMNLP Submission
 
 Run this audit before uploading to the ARR OpenReview site. EMNLP does not operate its own
 submission portal: the paper enters ACL Rolling Review, and the conference only sees it later
-at commitment. Everything below reflects the EMNLP 2026 / ARR May 2026 configuration read on
-2026-07-08 — reopen the live CFP and `aclrollingreview.org` before acting on any number.
+at commitment. The ARR rules below were re-read on
+2026-12-27. **For EMNLP 2027 the ARR submission deadline is April 5, 2027** (2027.emnlp.org);
+its call, commitment date and every later date are still unannounced, so conference-side facts
+below are EMNLP 2026's and labelled. Reopen both sites before acting on any number.
 
 ## The two-owner rule
 
 Half of the submission rules belong to ARR, half to the conference, and confusing the owners
 causes real mistakes:
 
-| Question | Who owns the answer | 2026 answer |
+| Question | Who owns the answer | Latest answer |
 |---|---|---|
-| Deadline for the reviewed PDF | ARR cycle calendar | May 25, 2026 (May cycle) |
+| Deadline for the reviewed PDF | ARR cycle calendar | EMNLP 2027: April 5, 2027 (EMNLP 2026 was May 25, 2026) |
 | Page caps and template | ARR CFP | ACL templates; long ≤ 8 content pages, short ≤ 4 |
 | Limitations section | ARR CFP | Mandatory, after the conclusion, uncounted |
-| Checklist | ARR Responsible NLP checklist | Filed at submission; desk-reject enforced |
-| Which venue the paper reaches | Conference commitment | EMNLP commitment due August 2, 2026 |
-| Acceptance decision | Conference SACs and PCs | Notification August 20, 2026 |
+| Checklist | ARR Responsible NLP checklist | Separate OpenReview form, due within 48 hours of the deadline; desk-reject enforced |
+| Whether the paper is reviewed at all | ARR sustainable-reviewing policy | Guaranteed only with a qualified service contributor; otherwise a lottery |
+| Which venue the paper reaches | Conference commitment | EMNLP 2027: TBA (EMNLP 2026 was August 2, 2026) |
+| Acceptance decision | Conference SACs and PCs | EMNLP 2027: TBA (EMNLP 2026 was August 20, 2026) |
 
 The May 2026 cycle fed both EMNLP 2026 and AACL-IJCNLP 2026, and the form asked authors to
-declare the intended venue at submission time. Declare deliberately — the declaration shapes
-which conference's area chairs eventually argue over your paper.
+declare the intended venue at submission time; a May submission that did not select EMNLP
+could not be committed to it. Whether the April 2027 cycle is shared is not announced. If the
+form asks, declare deliberately.
 
 ## Format gate
 
@@ -37,6 +41,9 @@ which conference's area chairs eventually argue over your paper.
   Limitations section — it is free and reviewers read it.
 - Short papers are a different genre, not a truncated long paper: one claim, one clean
   experiment, four pages. A compressed eight-page study reads as exactly that.
+- Appendices go after the references in the same PDF, in the double-column format; a
+  single-column appendix is a listed desk-rejection cause unless an ACLPUB
+  exception covers it.
 - Appendices and supplementary files are permitted for reproducibility, but reviewers are
   not promised to read them; the content-page body must carry the argument.
 
@@ -47,7 +54,9 @@ submission itself must still be double-blind. In practice this means the PDF can
 the loop between itself and your public identity:
 
 - Self-citations in the third person ("Kim et al. showed", never "we previously showed").
-- No acknowledgements, grant numbers, or lab names in the reviewed version.
+- No acknowledgements of people, grant numbers, or lab names in the reviewed version. The one
+  thing ARR lets the Acknowledgements section hold at submission is the generative-AI
+  disclosure.
 - Repository and demo links must be anonymized (anonymous.4open.science or equivalent) —
   a github.com/yourlab URL is a leak even though your arXiv preprint is legal.
 - Scrub PDF metadata and any dataset README inside supplementary archives.
@@ -70,11 +79,23 @@ questions skipped because the ratings came from crowdworkers "informally."
 
 ## Obligations that ride along
 
-- The author registration form was due May 27, 2026 EoD AoE — two days after submission;
-  a missed form jeopardizes the submission, not just goodwill.
-- ARR runs reciprocal reviewing: qualified authors on the submission absorb reviewing or
-  AC duties in the same cycle (17,087 submissions in May 2026 stretched the pool). Budget
-  that time into the group's summer before the deadline, not after the assignment email.
+- **Service contributor (ARR, since October 2026).** Name one qualified person, usually an
+  author, who will review or chair in this cycle and vouches that the paper is ready. One
+  person can cover at most 2 submissions. They must file the contributor form within 48 hours
+  of the submission deadline. Without this the paper goes into a lottery and is desk-rejected
+  if not drawn. From January 2027 the person must also qualify for the paper's track, unless they
+  have at least 2 ACL Anthology publications. Check with the tool at
+  aclrollingreview.org/qualifications.
+- **Per-author caps:** at most 20 submissions per cycle, and at most 5 as first or joint-first
+  author.
+- **OpenReview profiles:** every author needs a complete profile with ORCID within a week of
+  the deadline, and the submitting author before it. Listing a co-author by email only is no
+  longer enough.
+- **If the contributor drops out,** they must file the emergency form and supply a qualified
+  replacement, or every submission they serve or co-author is desk-rejected.
+- In 2026 all authors had to file a reviewer-registration form two days after submission. ARR
+  says that compulsory form is gone, but EMNLP 2027's date table still lists one (TBA).
+  Check the call.
 - The 2026 call singles out thinly sliced submissions, hallucinated citations, and fully
   AI-generated papers as sanctionable; AI writing assistance is allowed. Verify every
   reference resolves to a real paper before upload — citation hallucination is now a
@@ -90,6 +111,9 @@ The format choice is strategic, not cosmetic, and it interacts with the audit:
 - A short paper cannot absorb reviewer requests: there is no room to add the control
   experiment R2 wants, so short-paper responses lean harder on scope discipline being
   right the first time.
+- A previous ARR version must be linked, with a point-by-point account of the revisions. A
+  paper whose meta-review scored 1.5 must skip a cycle; one scored 1 cannot come back. A paper
+  withdrawn more than 48 hours after the deadline must also skip a cycle.
 - Resubmission across formats is possible between cycles, but reviewers who saw the
   long version will notice a short version that simply deleted the weaknesses.
 
@@ -114,7 +138,8 @@ undeclared one is not.
    direction is honest.
 4. Verify every citation resolves (DOI, Anthology ID, or arXiv ID) — no exceptions.
 5. Complete the OpenReview form, venue-preference declaration included, and confirm the
-   author registration form is calendared.
+   checklist form and the service-contributor form are calendared (both within 48 hours of
+   the deadline).
 
 ## Automated preflight (run this first)
 
@@ -145,6 +170,6 @@ it lists as *not checked* still needs the manual items below.
 [Format] template, content pages vs cap, Limitations present
 [Anonymity] clean / leaks: <where>
 [Checklist] consistent / contradictions: <items>
-[Obligations] registration form, reciprocal reviewing, venue declaration
+[Obligations] service contributor + form, checklist form, ORCID profiles, venue declaration
 [Fix queue] <ordered actions before the ARR deadline>
 ```

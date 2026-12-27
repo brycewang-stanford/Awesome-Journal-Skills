@@ -56,8 +56,11 @@ the same message so the editor has a clean path forward.
 
 - The **Forum** is YLJ's online companion (the Journal was the first leading law review to launch one;
   relaunched as the Forum in 2014) for **short, timely** pieces and **responses** to print articles
-  (检索于 2026-06；以官网为准).
-- Encouraged length **< 10,000 words incl. footnotes** (~20 pages); turnaround is faster than print.
+  (检索于 2026-12-27；以官网为准).
+- Encouraged length **6,000–10,000 words incl. footnotes**; over 10,000 weighs against acceptance, and
+  Forum Essays over 14,000 words need special approval. Turnaround is faster than print.
+- Forum drafts also need a word count on the first page and a **Preemption Memo** (≤ 500 words) uploaded
+  as a supplementary file.
 - A Forum response still needs a real claim, full Bluebook footnotes, and source-pull — "online" does
   not mean "informal."
 - If your idea is timely (a new opinion, a live debate) or directly answers a recent YLJ article,

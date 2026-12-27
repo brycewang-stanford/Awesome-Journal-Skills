@@ -75,12 +75,12 @@ CR-specific policy in [`official-source-map.md`](official-source-map.md).
 | Item | Note |
 |------|------|
 | Submission portal | **SAGE Track** (ScholarOne) — guidelines at `journals.sagepub.com/author-instructions/crx` |
-| Publisher | **SAGE Publishing**; founded 1974; bimonthly; ISSN 0093-6502 / 1552-3810 |
+| Publisher | **SAGE Publishing**; founded 1974; 8 issues/year; ISSN 0093-6502 / 1552-3810 |
 | Review model | **Double-anonymized**; **two independent reviews** required to back a Revise/Accept |
-| Length | Manuscript **≤ 45 pages, double-spaced, inclusive of references** (检索于 2026-06；以官网为准) |
+| Length | Manuscript **≤ 45 pages, double-spaced, inclusive of abstract, text, references, tables, and figures**; online appendices excluded (检索于 2026-12-27；以官网为准) |
 | Style | **APA**; report SDs and effect sizes |
-| Submission fee | None for the standard route; optional Gold-OA **APC** after acceptance (待核实) |
-| Data policy | **Data-availability statement**; open-materials/data and preregistration (待核实 on requirement level) |
+| Submission fee | None to submit or publish; optional Sage Choice open access for a fee after acceptance (amount 待核实) |
+| Data policy | Sharing data and a **data-availability statement** are *encouraged* by the policy text; the statement is listed among the **title-page** items. No preregistration rule stated |
 
 ## 8. Cautions
 1. **Verify volatile specifics** (editors, exact caps, fee/APC, data/ORCID requirement level) on the

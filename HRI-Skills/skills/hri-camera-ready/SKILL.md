@@ -9,8 +9,11 @@ Acceptance is not the finish line — the camera-ready is where a double-blind p
 public, dual-published ACM+IEEE record, and where every promise you made in the rebuttal comes due.
 HRI papers appear in **both the ACM Digital Library and IEEE Xplore**, so the metadata and rights
 work is real. This skill runs the de-anonymization, the ACM metadata, the promised changes, and the
-production checks. Timing for the HRI 2026 cycle: camera-ready ~9-12 Jan 2026 (**待核实** exact date;
-see `resources/official-source-map.md`).
+production checks. HRI 2027: camera-ready December 18, 2026, less than three weeks after the
+November 30 decisions (see `resources/official-source-map.md`).
+
+**Fixed at acceptance (HRI 2027):** authors cannot be added, removed, or reordered. The title may change
+only until the camera-ready date and must still fit the accepted work.
 
 ## De-anonymize systematically
 
@@ -47,6 +50,8 @@ HRI's dual publication means both publishers' metadata must be right:
   conference citation** must appear on the first page exactly as issued. Because papers also go to
   IEEE Xplore, follow any IEEE copyright/PDF-eXpress step the author kit specifies (**待核实** per
   cycle whether a separate IEEE step applies).
+- **Open-access charge** — ACM is fully open access. Outside ACM Open institutions the 2027 charge is
+  $500 for ACM/SIG members and $750 for non-members; SIGCHI has a hardship waiver.
 - **CCS concepts** — add the ACM Computing Classification System concepts for your paper.
 - **Author keywords** — the index terms readers and search will use.
 - **ORCID** — register/attach ORCIDs for authors as the metadata requires.
@@ -54,7 +59,8 @@ HRI's dual publication means both publishers' metadata must be right:
 
 ## Finalize the video and supplement
 
-- Provide the **final video figure** at the required format/size (**待核实** limits per cycle), now
+- If you have a video, provide the **final version** in the required format (HRI 2027 submission limits:
+  3 minutes, 300 MB, MPG/MPEG/MP4), now
   with correct attribution if public use was consented.
 - Ensure supplementary materials and the artifact archive are the final, de-anonymized versions and
   are referenced correctly from the paper (see `hri-supplementary`).
@@ -68,6 +74,8 @@ HRI's dual publication means both publishers' metadata must be right:
   acknowledgments, and rights block; these additions often push a tight paper over.
 - **Validate the PDF** against any portal checker (e.g., PDF eXpress if IEEE requires it) and re-open
   the final upload cold.
+- **Register an author** — HRI 2027 needs at least one registered author per paper by February 8, 2027.
+  One full registration covers up to two publications, a student registration one.
 - **Verify links** — the DOI archive and any URLs resolve and point to the public, permanent versions.
 
 ## Common camera-ready failures

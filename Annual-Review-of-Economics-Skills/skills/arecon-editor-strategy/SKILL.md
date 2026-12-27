@@ -14,7 +14,7 @@ description: Use when working with the Annual Review of Economics (ARE) Editoria
 
 ## Who you are working with at ARE
 
-ARE is run by an **Editorial Committee** of senior economists (current co-editors 检索于 2026-06-22：Philippe Aghion, Hélène Rey, Timothy Besley；re-verify before relying — the Committee rotates on five-year terms；以官网为准) plus the journal's **production editors** at Annual Reviews. Your primary partners differ by phase: the **commissioning editor / Committee** owns scope and acceptance; the **production editor** owns format, figures, copyediting, and the volume schedule. Because the article is **commissioned**, the relationship is more collaborative than adversarial — the Committee wants the review to succeed — but acceptance is **not** automatic: an invited manuscript still goes through review for accuracy, rigor, and balance (检索于 2026-06；以官网为准).
+ARE is run by an **Editorial Committee** of senior economists (current co-editors 检索于 2026-12-27：Philippe Aghion, Timothy Besley, Hélène Rey；re-verify before relying — the Committee rotates on five-year terms；以官网为准) plus the journal's **production editors** at Annual Reviews. Your primary partners differ by phase: the **commissioning editor / Committee** owns scope and acceptance; the **production editor** owns format, figures, copyediting, and the volume schedule. Because the article is **commissioned**, the relationship is more collaborative than adversarial — the Committee wants the review to succeed — but acceptance is **not** automatic: an invited manuscript still goes through review for accuracy, rigor, and balance (检索于 2026-12-27；以官网为准).
 
 ## How review differs for a review article
 
@@ -40,7 +40,7 @@ Referees of an ARE review are often **the reviewed authors themselves** — the 
 ## Scope negotiation with the Committee
 
 - **Lock scope early, in writing.** The invitation/acceptance stage is where scope is cheapest to change. Confirm the boundaries with the editor before months of reading.
-- **Negotiate, don't capitulate, on coverage asks.** If a referee or editor wants an added literature, assess whether it fits the spine; propose where it goes or explain why it is out of scope — a review cannot grow without bound and must stay in the ~25–40-page envelope (检索于 2026-06；以官网为准).
+- **Negotiate, don't capitulate, on coverage asks.** If a referee or editor wants an added literature, assess whether it fits the spine; propose where it goes or explain why it is out of scope — a review cannot grow without bound and must stay within the **length assigned in your invitation letter**, figures and tables included (检索于 2026-12-27；以官网为准). The Production Editor also caps the number of references.
 - **Surface conflicts of interest.** If a likely referee is a central author you must critique, tell the editor — Annual Reviews requires disclosure of potential bias, and it protects both the process and you.
 - **Respect the volume schedule.** ARE publishes one volume per year; production has fixed deadlines. A late draft can slip a whole volume. Confirm the timeline with the production editor and plan backward from it.
 - **Keep a coverage ledger.** Maintain a short, sharable record of what is in scope and why (and what was deliberately excluded), so when the editor or a referee asks "why not X?", you answer with a decision already made.

@@ -75,3 +75,9 @@ jobs:
 
       - name: Source-map freshness report
         run: python3 tools/freshness_audit.py --max-age-days 365 --max-unknown 0
+
+      # Fails when a conference pack describes a past edition and nobody has re-checked
+      # for the next call within 60 days. Date-dependent, so it is not a push check.
+      - name: Conference cycle report
+        if: always()
+        run: python3 tools/cycle_audit.py --max-stale 0

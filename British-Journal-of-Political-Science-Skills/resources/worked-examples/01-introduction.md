@@ -122,7 +122,7 @@ Mapped to the skill checklists:
   referenced in [`../code/`](../code/)).
 - **Reads past the subfield and the country, and respects the cap** — country-specific institutions are
   glossed, the roadmap is three sections not seven, and the framing is legible to a generalist within the
-  BJPS word limit (`bjps-writing-style`: Research Articles ~10,000 words, Letters ~4,000).
+  BJPS word limit (`bjps-writing-style`: Research Articles up to ~10,000 words, Letters up to 4,000).
 
 > Next: stress-test the design with the shared
 > [`../../../shared-resources/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md)

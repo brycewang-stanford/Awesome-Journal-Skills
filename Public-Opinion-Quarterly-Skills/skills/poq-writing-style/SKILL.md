@@ -14,7 +14,7 @@ against you. This skill is about reaching the POQ audience and respecting format
 
 - Drafting the introduction, framing the contribution, or final polish
 - Over the word cap and needing to cut without losing the argument
-- Writing the abstract (confirm the current requirement — 待核实 on exact cap)
+- Writing the abstract (the current guidelines state no length; an older POQ page says 250 words or fewer)
 - Aligning citations and format before submission
 
 ## Reach the POQ audience
@@ -31,13 +31,15 @@ against you. This skill is about reaching the POQ audience and respecting format
 
 ## Format & front matter
 
-- **Citations**: keep one consistent reference style (manage with Zotero/BibTeX); references excluded
-  from the word count.
+- **Citations**: any conventional format (MLA, APA, Chicago) is fine at first submission; an invited
+  revision must use POQ's own style, adapted from the *Chicago Manual of Style*, 18th ed. References are
+  excluded from the word count.
 - **Disclosure**: ensure the **"Appendix A: Disclosure Elements"** is present and referenced (see
   `poq-survey-design-and-measurement`); it does not count toward the cap.
 - **Anonymize**: POQ is **double-blind** — no author names/affiliations/acknowledgments in the
-  manuscript, no obvious self-references, strip identifying file metadata.
-- **Data Availability Statement**: plan the DAS for the endmatter (see `poq-transparency-and-data-policy`).
+  manuscript, no identifying grant numbers or data links, strip identifying file metadata. Cite your own
+  work in the third person; do not write "AUTHOR 2018", because reviewers must be able to find it.
+- **Data Availability Statement**: plan the DAS for the endmatter, required on acceptance (see `poq-transparency-and-data-policy`).
 
 ## Fit the type cap (text + notes; excludes figures, tables, references, appendices)
 
@@ -78,7 +80,7 @@ acronym walls — one undefined DEFF or AMCE in the intro reads as writing for i
 ```
 【Contribution stated by end of intro?】opinion / current-opinion / survey-validity [Y/N]
 【Methodological move named?】error source + design plain? [Y/N]
-【Abstract】present + within current requirement (待核实)
+【Abstract】present, concise (no length stated in the current guidelines)
 【Word count】Article ≤6,500 / Note <3,000 / Polls ≤2,500 (text + notes)?
 【Anonymized + DAS planned + Appendix A referenced】[Y/N]
 【Next】poq-transparency-and-data-policy

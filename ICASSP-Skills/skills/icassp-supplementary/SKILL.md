@@ -15,7 +15,7 @@ reviewer *may* consult but is not obliged to.
 | Shelf | What lives here | Reviewer obligation |
 |---|---|---|
 | Pages 1-4 | The claim, mechanism, and decision-critical results and figures | Must read |
-| Page 5 | References, funding acknowledgements, ethical-standards statement only | Must read (references) |
+| Page 5 | References, funding and conflict-of-interest acknowledgements, ethical-standards statement only | Must read (references) |
 | Optional release | Extended derivations, extra conditions, demo media, code | May consult, not guaranteed |
 
 If a result decides acceptance, it belongs on pages 1-4. If it merely strengthens or illustrates,
@@ -26,9 +26,8 @@ it can live in the optional release — but never assume a reviewer opened it.
 - Unlike double-blind ML venues with a reviewed appendix, ICASSP's optional material is usually a
   **public repository or a demo page**, and because review is single-blind it can carry your
   identity from the start.
-- Some cycles allow uploading a **multimedia file** (audio, image, or video) with the submission
-  through CMS; confirm the current paper kit for accepted formats and size limits before relying
-  on it.
+- The ICASSP 2027 kit and portal describe **no supplementary or multimedia upload** with the paper
+  (the paper file itself is capped at 5 MB). Check the current kit before relying on one.
 - Long proofs and derivations that will not fit four pages typically go to an **extended
   arXiv/technical-report version** cited from the paper, not to a reviewed appendix.
 
