@@ -1,6 +1,6 @@
 ---
 name: webconf-related-work
-description: Use when positioning a Web Conference (WWW) submission against prior literature — tracing lineage through three decades of WWW proceedings, contrasting with the WSDM/CIKM/SIGIR/KDD sibling circuit, handling the venue's preprint-non-citation rule, and budgeting references against the shared 12-page PDF tail.
+description: Use when positioning a Web Conference (WWW) submission against prior literature — tracing lineage through three decades of WWW proceedings, contrasting with the WSDM/CIKM/SIGIR/KDD sibling circuit, handling the venue's own-preprint rule, and budgeting references against the shared 12-page PDF tail.
 ---
 
 # Web Conference Related Work
@@ -62,14 +62,15 @@ lineage waypoints.
 
 ## The preprint rule shapes citation practice
 
-Two verified 2026 rules interact here: submissions must be original (nothing under
-review or published elsewhere), and your *own* anonymized preprint may exist on
-arXiv/SSRN **but the submission must not cite it**. For third-party preprints,
+Two rules in the 2026 and 2027 calls interact here: submissions must be original (nothing
+under review or published elsewhere), and work of your *own* already on arXiv/SSRN may
+be submitted, anonymized, **without citing it**. That is a permission, not a ban, but
+leaving it uncited is the safe choice under double-blind review. For third-party preprints,
 cite them when they are the real prior art — with arXiv IDs and honest framing as
 non-archival — but do not treat an uncited arXiv posting as license to claim
 novelty over it; track reviewers in fast-moving areas (retrieval-augmented AI
 especially) read arXiv daily. Concurrent work merits a labeled paragraph:
-"Concurrent and independent: [X] (arXiv, Sep 2025) addresses ...; we differ in ..."
+"Concurrent and independent: [X] (arXiv, <month year>) addresses ...; we differ in ..."
 
 ## Budgeting against the shared tail
 
@@ -90,8 +91,9 @@ for later is how misattributions survive into the submission. Pass 2,
 **argument** (with the draft stable): delete every citation the text does not
 discuss, write the lineage paragraph and the sibling-contrast sentences, and
 re-run a final search two weeks before the deadline for the fast-moving tracks —
-a September arXiv posting in retrieval-augmented AI can become the rebuttal's
-central objection if the October submission ignores it.
+an arXiv posting from the month before the deadline can become the rebuttal's central
+objection. The 2027 reviewer guidelines do tell reviewers not to demand comparison
+with work that appeared less than three months before the deadline.
 
 Ordering heuristic inside the section: lineage first (establishes you belong),
 nearest neighbors second (establishes the delta), adjacent-discipline anchors

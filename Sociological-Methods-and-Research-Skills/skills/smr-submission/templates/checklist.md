@@ -2,7 +2,7 @@
 
 > Verify all volatile specifics (ScholarOne portal, review model, abstract limit, citation style,
 > data-and-code policy, AI policy, fees, file formats) on the official SAGE author page before relying
-> on this list. Access basis: 检索于 2026-06；以官网为准.
+> on this list. Access basis: 检索于 2026-12-27；以官网为准.
 
 ## 1. Methods-paper completeness (the SMR scope gate)
 
@@ -16,7 +16,8 @@
 
 ## 2. Double-anonymized review
 
-- [ ] A separate title page carries all author identity, affiliations, and acknowledgments
+- [ ] A separate title page carries the title and all author names, degrees, affiliations, and mailing and email
+      addresses; acknowledgements go in the (anonymized) back matter, not on the title page
 - [ ] The main document, exhibits, and code contain no author-identifying content
 - [ ] PDF/file metadata and repository metadata are stripped of author identity
 - [ ] No "in our previous work" / institutional file paths remain in the body
@@ -24,14 +25,17 @@
 ## 3. Abstract and front matter
 
 - [ ] Abstract is ≤150 words
-- [ ] Abstract contains no parenthetical citations (non-parenthetical "Smith (2015)" is allowed)
+- [ ] Abstract contains no parenthetical citations — neither "(Smith 2015)" nor "Smith (2015)"; SMR's
+      acceptable form is "In their 2015 article, Smith et al. found…"
+- [ ] Title is 20 words or fewer
 - [ ] Abstract names the method, the problem it solves, and the evidence types
-- [ ] Keywords entered in ScholarOne match the manuscript
+- [ ] Any keywords entered in ScholarOne match the manuscript
 
 ## 4. Style and references
 
 - [ ] In-text citations and references follow ASA style
 - [ ] Dataset references follow DataCite style
+- [ ] Footnotes, not endnotes; double-spaced; 1¼-inch margins
 - [ ] Notation is consistent across equations, tables, and figures
 - [ ] Equations are numbered; estimand and estimator are visually distinct
 
@@ -44,8 +48,11 @@
 
 ## 6. Data, code, and reproducibility
 
-- [ ] A data-and-code availability statement describes how data, code, and materials can be permanently accessed
-- [ ] Code and materials are deposited in a trusted public repository (with DOI/URL)
+- [ ] Anonymized code and materials are supplied **with the submission** (anonymous repository link, Anonymous
+      GitHub, or .pdf/.txt/.docx supplementary files); data are optional until acceptance
+- [ ] The availability statement says where reviewers can access them and, if data are not shared yet, how they
+      will be shared or which exception applies
+- [ ] Planned for acceptance: data, code, and materials in a trusted public repository (with DOI/URL)
 - [ ] Restricted data state the reason and access conditions in the statement
 - [ ] A master script with fixed seeds reproduces the tables, figures, and simulation
 - [ ] An exhibit→script map lets a replicator find each result
@@ -53,9 +60,13 @@
 
 ## 7. Disclosures and logistics
 
-- [ ] Generative-AI tool use is disclosed in the back matter (none needed if no AI tool was used)
+- [ ] Generative-AI tool use is disclosed in the back matter (none needed if no AI tool was used); substantive
+      use is also disclosed on the title page, per SAGE's publisher-wide policy
 - [ ] Conflict-of-interest declaration included
-- [ ] Funding statement prepared (required at acceptance stage)
-- [ ] Preregistration statement included if applicable
+- [ ] Funding details entered in ScholarOne; funding statement ready for conditional acceptance
+- [ ] Preregistration statement included (required in every manuscript, even to say "not preregistered")
+- [ ] If preregistered: the statement says when, and an anonymized copy or link is supplied
+- [ ] Randomized trials submitted from July 2026: preregistered, with an anonymized registration link
+- [ ] Cover letter to the editor-in-chief: author approval, no concurrent submission, six possible reviewers
 - [ ] ORCID self-linked in ScholarOne (strongly encouraged)
 - [ ] File format is Word, LaTeX, or PDF; all coauthors approved the final version

@@ -7,7 +7,8 @@ description: Use when building figures, tables, and the mandatory graphical abst
 
 In GCB, exhibits carry the **mechanism**. The strongest papers show a clear **driver → biological
 response** relationship in the main figures, with uncertainty visible. GCB also **requires a graphical
-abstract** that depicts the mechanistic link (not a site map or phylogeny). Verify current figure specs
+abstract** with revised and accepted manuscripts (not at first submission); make it depict the mechanistic
+link (not a site map or phylogeny). Verify current figure specs
 on the live guidelines page before submission.
 
 ## When to trigger

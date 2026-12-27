@@ -5,10 +5,11 @@ description: Use when converting an accepted UAI paper into its PMLR proceedings
 
 # UAI Camera Ready
 
-Use this after the acceptance email. In the 2026 cycle, notification was June 1 and
-camera-ready files were due July 8, ahead of the August 17–21 conference in Amsterdam —
-roughly five weeks that also contain registration, travel, and poster production. The
-2026 camera-ready instructions (re-verified 2026-11-23) allowed up to 9 pages of content
+Use this after the acceptance email. For UAI 2027, notification is June 1 and
+camera-ready files are due July 8, 2027, ahead of the August 16–20 conference in Toronto —
+roughly five weeks that also contain registration, travel, and poster production. The 2027
+camera-ready instructions are not posted yet (checked 2026-12-27). The
+2026 ones (re-verified 2026-11-23) allowed up to 9 pages of content
 plus unlimited references and appendices in the same file, required
 `\documentclass[accepted]{uai2026}`, and asked for the final PDF, a LaTeX source ZIP and
 a signed PMLR license agreement on OpenReview. Reopen the current camera-ready
@@ -17,11 +18,11 @@ instructions on the UAI site before starting; these mechanics are settled per cy
 ## Where the paper is going
 
 Accepted UAI papers are published as a volume of the Proceedings of Machine Learning
-Research. The series is open access with no author-side publication fee; the conference
-is funded by registration. Recent anchors, useful for citing prior UAI work correctly
+Research. The series is open access, and no author-side publication fee is stated on the UAI or
+PMLR pages; registration is the cost to plan for. Recent anchors, useful for citing prior UAI work correctly
 and for knowing what your own entry will look like: UAI 2021 = PMLR v161, 2022 = v180,
-2023 = v216, 2024 = v244, 2025 = v286. The 2026 volume number is assigned by PMLR
-(待核实 until the volume page exists).
+2023 = v216, 2024 = v244, 2025 = v286, 2026 = v337. The 2027 volume number is assigned by
+PMLR (待核实 until the volume page exists).
 
 ```bibtex
 @inproceedings{deshpande24a,
@@ -47,6 +48,8 @@ Reverse every anonymity measure deliberately rather than by memory:
   OpenReview author list, which feeds proceedings metadata.
 - Rewrite third-person self-references back to natural phrasing where it helps clarity.
 - Reinstate acknowledgements and grant numbers that the submission rules forced out.
+- Keep the AI-use statement and make sure it is still true after the final edits; the 2027
+  template lists it as mandatory back matter, after Acknowledgements and before References.
 - Replace the anonymized supplementary archive with a public, versioned repository link;
   the CFP's strong encouragement of code and data release is easiest to honor now, when
   no anonymity constraint remains.
@@ -74,25 +77,25 @@ Reverse every anonymity measure deliberately rather than by memory:
 
 ## Presentation obligations
 
-For 2026 the conference stated that all accepted papers are presented in poster sessions
+For 2027 the call states that all accepted papers are presented in poster sessions
 and spotlight presentations, physically or remotely, with selected papers receiving
 longer slots. Practical consequences:
 
 - Prepare a poster and a short spotlight talk as the default; treat a longer oral as a
   bonus you learn about later.
-- The physically-or-remotely wording is UAI 2026's; whether remote presentation remains
-  available, and what registration category it requires, must be reconfirmed against the
-  current attendance and registration pages. In 2026 at least one author per paper had
-  to register, online-only registration counted, and fees ran EUR 200–650.
+- At least one author of each accepted paper must register (2027 rule). The 2027 call keeps
+  the physically-or-remotely wording, but no 2027 registration page is up; in 2026
+  online-only registration counted and fees ran EUR 200–650. Reconfirm the category a
+  remote presenter needs.
 - Build the poster from the paper's inference story — the model, the assumption set, the
   guarantee or diagnostic, one decisive experiment — rather than shrinking eight pages
   onto A0.
 
 ## Small print that bites in July
 
-- European venue logistics (2026: Amsterdam) put visa timelines on the critical path
-  for many authors — start the invitation-letter process the week of notification.
-- August conferences collide with European institutional holidays; confirm your
+- Toronto (2027) puts Canadian entry documents on the critical path for many authors — check
+  requirements and start the invitation-letter process the week of notification.
+- The July 8 deadline falls in summer-holiday season; confirm your
   co-authors' availability for the forms-and-proofread window before assuming it.
 - Poster printing on-site versus shipping is a real decision at international venues;
   decide two weeks out, not on arrival.

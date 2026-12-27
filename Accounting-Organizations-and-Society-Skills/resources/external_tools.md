@@ -5,8 +5,8 @@ External data sources, software, and writing tools for preparing a manuscript fo
 plural — qualitative field studies, behavioral experiments, surveys, historical work,
 and theory-carrying archival designs — the toolkit spans several research
 traditions; use the section matching yours. Verify licensing and current Elsevier/AOS
-policies before relying on any resource (see `official-source-map.md`, checked
-2026-07-16).
+policies before relying on any resource (see `official-source-map.md`, re-verified
+2026-12-27).
 
 ## 1. Qualitative field & historical research
 
@@ -54,16 +54,16 @@ descriptives.
 
 | Tool | Note |
 |------|------|
-| Zotero / EndNote | Set an author–date style; reconcile against the current AOS Guide for Authors |
+| Zotero / EndNote | The Guide asks for APA (7th ed.) in-text citations; reconcile the list against the current AOS Guide for Authors |
 | Word / LaTeX | Editorial Manager accepts standard source files and builds the review PDF |
-| Grammarly and similar | Language help permitted; generative-AI writing assistance must be declared per Elsevier policy |
+| Grammarly and similar | Language help permitted; basic grammar/spelling/reference tools are exempt, but AI use in preparing the manuscript must be declared in a new section before the reference list |
 
 ## 6. Submission & process
 
 - **Portal:** Editorial Manager at editorialmanager.com/AOS (fully online).
 - **Files:** anonymized manuscript + separate identified title page + competing-interests declaration; see `../skills/aos-submission/templates/checklist.md`.
 - **Review:** double-anonymized; scrub metadata and self-identifying phrasing.
-- **Open access:** optional (hybrid); APC personalized at submission — confirm there.
+- **Open access:** optional (hybrid); list APC USD 3,460 excluding taxes on the journal home page (Oct 2026 snapshot), adjusted to author circumstances — confirm at submission.
 
 ## 7. Transparency without breaching consent
 

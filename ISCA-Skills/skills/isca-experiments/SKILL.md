@@ -118,7 +118,7 @@ transparent tell; putting them in the main flow signals confidence.
 - A limitations paragraph that lists only limitations the design doesn't have.
 
 Verified cycle facts (page rules, dates, double-blind handling of artifact links)
-live in `../../resources/official-source-map.md`, checked 2026-07-08; methodology
+live in `../../resources/official-source-map.md`, checked 2026-12-27; methodology
 norms above are community practice, not CFP text, and should be applied with
 judgment. The manifests built here are reused verbatim by `isca-reproducibility`
 (freeze ritual) and `isca-artifact-evaluation` (claims table) — invest once,

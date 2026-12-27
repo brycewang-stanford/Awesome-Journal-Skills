@@ -54,8 +54,8 @@ tries to be all paradigms at once usually loses its argument; defend what the st
   keep self-citations in the **third person**.
 - **Transparency**: update the **Data Availability Statement** and any **Open Science Badge** claims so
   new analyses, data, or materials are covered (see `joc-open-science-and-transparency`).
-- **Format**: still **APA 7th**, .docx, within ~35 pages; the JoC Forum reply path is for shorter
-  exchanges, not full R&Rs.
+- **Format**: still **APA 7th**, .docx, within ~35 pages; neither the JoC Forum (multi-book
+  review essays) nor a "response to an article" (invitation only) is an alternative route for an R&R.
 
 ## Response memo structure (per reviewer, then a global note)
 

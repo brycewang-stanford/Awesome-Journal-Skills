@@ -29,7 +29,7 @@ Tables are for precise numbers a profile cannot give: final gaps, node counts, i
 - Report **dispersion** for stochastic results (mean ± sd, or median [IQR]), not bare means.
 - State the **time limit, hardware, and units** in the caption — a "time" column is meaningless without them.
 - Define every metric (how the gap is computed, what "solved" means) in the caption or a note.
-- Bold or mark the best per row sparingly and consistently; do **not** use significance asterisks — IJOC results are about magnitudes and statistical tests reported in text, not starred cells.
+- Bold or mark the best per row sparingly and consistently; avoid significance asterisks (style advice; the guidelines do not rule on them) — IJOC results are about magnitudes and statistical tests reported in text, not starred cells.
 - Aggregate: a summary table plus a deposited full-results file (in the GitHub `results/`) beats a 12-page raw dump.
 
 ## Make the exhibit answer the claim

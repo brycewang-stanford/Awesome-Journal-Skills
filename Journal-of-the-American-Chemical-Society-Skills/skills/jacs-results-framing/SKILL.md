@@ -38,7 +38,8 @@ Pick the dominant breadth driver and make the intro about it:
 ## Title and abstract discipline
 
 - Title states the chemistry, not the activity ("Catalytic Asymmetric X via Y",
-  not "Studies toward X"). Avoid vague boosters.
+  not "Studies toward X"). JACS titles may not contain "First" or "Novel", nor a
+  series or part number. Avoid vague boosters.
 - Abstract = problem → advance → key quantitative evidence → significance, in a
   few sentences. Put at least one hard number (yield, ee, TON, rate, λ, R-factor).
 - The TOC/abstract graphic must visually encode the central advance, not decorate.

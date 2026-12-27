@@ -1,6 +1,6 @@
 ---
 name: red-writing-style
-description: Use when applying Review of Economic Dynamics (RED) house style — the stand-alone abstract not exceeding 250 words, author-year (Harvard-style) references, 1 to 6 keywords, LaTeX via Elsevier's elsarticle class under "your paper your way", and the generative-AI declaration. Drafting conventions for a quantitative dynamic paper; it does not invent results.
+description: Use when applying Review of Economic Dynamics (RED) house style — the stand-alone abstract not exceeding 250 words, author-year (Harvard-style) references, 1 to 6 keywords, LaTeX via Elsevier's elsarticle class, and the generative-AI declaration. Drafting conventions for a quantitative dynamic paper; it does not invent results.
 ---
 
 # Writing Style for RED (red-writing-style)
@@ -19,9 +19,11 @@ description: Use when applying Review of Economic Dynamics (RED) house style —
 - **References**: **author-year (Harvard-style)** citation system; reference list alphabetical and consistent.
 - **Keywords**: **1 to 6** required.
 - **Formatting**: Elsevier's general Guide for Authors applies; **LaTeX accepted via the `elsarticle`
-  class**; initial submission is flexible ("your paper your way"), so you need not fully typeset to
-  Elsevier style for the first round.
-- **Generative AI**: any use of generative-AI tools must be **declared at submission**.
+  class**; any consistent reference format is accepted at first submission, but the whole
+  submission must be editable source (a PDF is not accepted as source) and figures are separate files.
+- **Generative AI**: any use of generative-AI tools must be **declared at first submission** in
+  a section before the reference list; AI-made explanatory diagrams are also disclosed in the
+  caption, and AI may not create or alter images of primary observed or experimental data.
 - **Length**: this pack does not encode a RED-specific manuscript word/page cap. Use the current Guide and
   Editorial Manager prompts for live file constraints; keep the paper as long as the contribution warrants
   and no longer.

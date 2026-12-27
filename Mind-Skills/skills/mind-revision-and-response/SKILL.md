@@ -1,19 +1,20 @@
 ---
 name: mind-revision-and-response
-description: Use when responding to a Mind decision — a revise-and-resubmit, a reject-with-encouragement, or referee reports to address before resubmitting. The response must answer expert philosophical objections without weakening the thesis, while keeping the manuscript prepared for triple-anonymous review. Structures the revision and the response letter; it does not fabricate new arguments.
+description: Use when responding to a Mind decision — a revise-and-resubmit or an accept-subject-to-minor-revisions (Mind does not read uninvited resubmissions). The response must answer expert philosophical objections without weakening the thesis, while keeping the manuscript prepared for triple-anonymous review. Structures the revision and the response letter; it does not fabricate new arguments.
 ---
 
 # Revision & Response (mind-revision-and-response)
 
-A Mind decision that invites resubmission is a strong signal at a venue with **>800 submissions a
-year**. The referees are expert and their objections are philosophical, not procedural. The task is to
+A Mind decision that invites resubmission is a strong signal at a venue with **roughly 900 submissions a
+year** that desk-rejects most of them. The referees are expert and their objections are philosophical, not procedural. The task is to
 **answer each objection on its merits** — rebut, concede-and-limit, or bite the bullet — without
 diluting the thesis that earned the invitation, and to keep the resubmission **prepared for
 triple-anonymous review**.
 
 ## When to trigger
 
-- A revise-and-resubmit or reject-with-encouragement arrived and you are planning the revision
+- A revise-and-resubmit or minor-revisions verdict arrived and you are planning the revision
+- A rejection arrived: **stop** — Mind does not read uninvited resubmissions, so revise for another journal
 - Referees disagree with each other and you must decide whom to follow
 - A referee raises an objection that would, if right, change the conclusion
 - Writing the response letter / cover note that accompanies the resubmission
@@ -33,7 +34,8 @@ triple-anonymous review**.
 5. **Reconcile conflicting referees openly.** When one wants the opposite of another, say so, choose a
    principled path, and explain the tradeoff to the editor. Do not silently satisfy one and ignore the other.
 6. **Keep it anonymous and house-style-ready.** The resubmission must remain prepared for
-   **triple-anonymous** review (no self-identifying additions), line-numbered, and consistent with the
+   **triple-anonymous** review (no self-identifying additions), line-numbered, **with all changes
+   marked**, declared as a resubmission, and consistent with the
    **MIND house style** for any accepted-stage copy (see `mind-citation-and-style`, `mind-submission`).
 
 ## Response-letter format
@@ -68,9 +70,11 @@ requires on the manuscript — making verification fast for editor and referees.
 - [ ] No new self-identifying material introduced by the revision (added acknowledgements,
       "as I argued elsewhere…") — the triple-anonymous preparation must survive the edit
 - [ ] Line numbering regenerated after revising, so locations cited in the response letter are accurate
-- [ ] Still within the ~8,000-word limit after additions — cut elsewhere rather than blow the cap
-- [ ] If unclear whether the resubmission interacts with the one-article-per-12-months rule, confirm
-      with the editorial office before uploading (需复核)
+- [ ] All changes marked in the resubmitted paper, as Mind asks; resubmission declared as such
+- [ ] Length still proportionate after additions (no formal limit, but reviewers weigh it) — cut
+      elsewhere rather than let the paper swell
+- [ ] If unclear whether an invited resubmission interacts with the one-article-per-12-months rule,
+      ask the editorial office before uploading (the guidelines do not say)
 
 ## Anti-patterns
 

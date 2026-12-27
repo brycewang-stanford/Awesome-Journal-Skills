@@ -4,7 +4,7 @@ Supporting material for the `jppm-*` skills: verified sources, exemplar guidance
 
 | Resource | Purpose |
 |----------|---------|
-| [`official-source-map.md`](official-source-map.md) | Official AMA/SAGE URLs, verified facts (checked 2026-07-16), and the volatile-items list |
+| [`official-source-map.md`](official-source-map.md) | Official AMA/SAGE URLs, verified facts (checked 2026-12-27), and the volatile-items list |
 | [`external_tools.md`](external_tools.md) | Regulatory records, evaluation datasets, and software for policy-evaluation work |
 | [`exemplars/library.md`](exemplars/library.md) | Canonical marketing-and-policy papers with venue guardrails |
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | Annotated JPP&M-style introduction (fictional) |

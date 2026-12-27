@@ -6,19 +6,27 @@ description: Use when reasoning about how MLSys peer review works, covering the 
 # MLSys Review Process
 
 Use this to model what happens to a Conference on Machine Learning and Systems submission
-between upload and decision. Mechanics below are 2026-cycle anchors (verified 2026-07-08);
-the venue is young and still redesigns its process — 2026 alone added an entire track —
-so reopen the current CFP and OpenReview group before strategic decisions.
+between upload and decision. Mechanics below were verified 2026-12-27 against the MLSys 2027
+call (archive snapshot of 2026-11-27) and the 2026 pages; the venue is young and still
+redesigns its process — 2026 added a track, 2027 an authorship quota and AI-assisted
+reviewing — so reopen the current CFP and OpenReview group before strategic decisions.
 
-## The pipeline (2026 anchors)
+## The pipeline (MLSys 2027, with 2026 for comparison)
 
-- Submission via OpenReview (`MLSys.org/2026/Conference` group) by October 30, 2025.
-- Double-blind review; arXiv posting allowed in parallel.
-- Reviews released January 12, 2026; author responses due January 16; notifications
-  January 25-26. There is no long discussion phase to rescue a paper — the response is
+- Submission via OpenReview (`MLSys.org/2027/Conference` group) by October 30, 2026. The
+  2026 cycle used HotCRP.
+- Automated screening with LLM tools for page limit, anonymization, missing AI Usage
+  Disclosure, fabricated references, and scope.
+- Double-blind review; arXiv posting allowed in parallel under a different system name and
+  title. Reviewers and area chairs also see **one labeled AI-generated review** per paper,
+  without scores or recommendation; the program committee makes all decisions.
+- Review dates are **published in two versions**: the archived call has reviews January 18,
+  responses January 21, notifications February 28, 2027; the newer dates page has
+  February 12, February 16, and March 16, 2027. Check https://mlsys.org/2027/dates. (2026:
+  January 12, January 16, January 25-26.) There is no long discussion phase to rescue a paper — the response is
   a single, short shot (see `mlsys-author-response`).
 - Accepted papers publish on proceedings.mlsys.org; artifact evaluation follows as a
-  separate, optional, badge-awarding stage (March 8 - April 8 in 2026).
+  separate, optional, badge-awarding stage (submission March 8, results April 16 in 2026).
 
 ## Who reviews here — the two-culture pool
 
@@ -33,7 +41,7 @@ compiler people. The same paper is read through two different quality lenses:
 | Appendix habits | May check math and extra ablations | Rarely reads it; judges the 10 pages |
 
 A submission that satisfies only one culture gets a split review set, and split reviews
-at a single-shot-response venue are dangerous: you have four days to convert one side.
+at a single-shot-response venue are dangerous: you have three or four days to convert one side.
 Write for both from the start — name the mechanism (systems lens) *and* show quality is
 preserved under the optimization (ML lens).
 
@@ -49,7 +57,7 @@ preserved under the optimization (ML lens).
 - **Honesty signals**: reported non-wins, stated tradeoffs, and cost accounting raise
   trust scores disproportionately at this venue.
 - **Industrial-track papers** are judged on different axes: scale realism, design
-  methodology depth, and benchmark detail — explicitly not novelty (2026 track rules).
+  methodology depth, and benchmark detail — explicitly not novelty (2026 and 2027 track rules).
   A research-track-style novelty defense in an industrial-track response misses the
   actual bar, and vice versa; know which rubric your reviewers were given.
 - **The appendix asymmetry**: since reviewers are not obliged to read the separate
@@ -66,7 +74,7 @@ Triage grid for an MLSys review set:
   R3 (systems): "wish you compared against X"       -> check X's publication date vs
                                                        your deadline; if after, say so
   All:          writing nits                        -> batch into two lines
-Rank by (decision impact) x (answerability in 4 days); ignore tone.
+Rank by (decision impact) x (answerability in 3-4 days); ignore tone.
 ```
 
 Meta-review synthesis rewards responses that resolve the *shared* objection across
@@ -93,6 +101,8 @@ reviewers; three reviewers independently doubting the baseline is one problem, n
 - Submissions are confidential to the review process; reviewers must not use or share
   them. Authors likewise must not fish for reviewer identities or contact PC members
   about their paper outside the platform.
+- At least one author per submission must sign up for reciprocal reviewing and may be
+  assigned 1-4 papers.
 - The double-blind-plus-arXiv model means a reviewer may recognize your preprint;
   policy treats good-faith anonymization by authors as the requirement, not reviewer
   ignorance. Do not exploit this by advertising the arXiv version at reviewers.
@@ -107,9 +117,9 @@ reviewers; three reviewers independently doubting the baseline is one problem, n
 
 ## Cycle-volatility warnings
 
-- Response-window length, discussion mechanics, reviewer-volunteer expectations for
-  authors, and any AI-use policy in reviewing were not verifiable for 2026 beyond the
-  dates above (待核实) — confirm on the live pages.
+- Response-window length, reciprocal reviewing, and AI-assisted reviewing are 2027 facts.
+  Discussion mechanics after the response are not on a public page (待核实) — confirm in
+  OpenReview.
 - Acceptance-rate folklore changes yearly and is omitted here deliberately.
 
 ## Output format

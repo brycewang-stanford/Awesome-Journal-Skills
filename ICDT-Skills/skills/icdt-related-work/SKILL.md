@@ -60,9 +60,9 @@ ICDT regular submissions are anonymous, so your own prior theorems need third-pe
 - Write "Building on the chase-based construction of [17]…", never "our earlier ICDT paper [17]."
 - Do not let a self-citation pattern (citing one author cluster heavily, in the first person)
   de-anonymize you.
-- If your result critically depends on an unpublished companion paper, cite it anonymously
-  ("[Anon]") per the current call's wording rather than naming yourself — confirm the exact
-  mechanism in the live CfP.
+- The ICDT 2027 call says references to your own prior work must not be distinguished from other
+  references. Anonymized citations ("[Anon]") are allowed only where that is impossible — for
+  example, a system to which you have privileged access.
 
 ## What not to do
 

@@ -1,6 +1,6 @@
 ---
 name: sosp-artifact-evaluation
-description: Use when preparing a SOSP artifact for the post-acceptance evaluation run by the sysartifacts community, registering within days of notification, packaging for the cooperative review process, and targeting the ACM badges — Artifacts Available, Artifacts Evaluated Functional, and Artifacts Evaluated Reusable.
+description: Use when preparing a SOSP artifact for the post-acceptance evaluation run by the sysartifacts community, registering within days of notification, packaging for the cooperative review process, and targeting the ACM badges SOSP offers — Available, Functional, and Reproduced.
 ---
 
 # SOSP Artifact Evaluation
@@ -8,10 +8,11 @@ description: Use when preparing a SOSP artifact for the post-acceptance evaluati
 Use this once a SOSP paper is accepted and the artifact-evaluation (AE) invitation
 arrives. SOSP's AE is optional, runs **after** acceptance (so it never threatens the
 paper decision), and is operated through the shared systems-community infrastructure at
-`sysartifacts.github.io` with its own HotCRP instance (for 2025:
-`sysartifacts.github.io/sosp2025/`, `sosp25ae.hotcrp.com`; verified 2026-07-08). The
-CFP describes the clock plainly: a few days after notification to **register** the
-artifact, then a few more days to polish it before evaluation begins.
+`sysartifacts.github.io` with its own HotCRP instance (for 2026:
+`sysartifacts.github.io/sosp2026/`, `sosp26ae.hotcrp.com`; re-verified 2026-12-27). The
+2026 clock: notification July 3, **artifact submission July 13 (AoE)**, kick-the-tires
+ends July 27, Functional and Reproduced decisions August 25, permanent archival for
+Available August 27, camera-ready August 28.
 
 ## The process is cooperative — plan to be online
 
@@ -28,15 +29,18 @@ conference logistics were competing for attention.
 
 ## Badge targeting
 
-SOSP badges follow the ACM artifact-review taxonomy. Choose targets deliberately — each
+SOSP uses ACM's badges, and the 2026 call lets authors apply for one of only three
+combinations: **Available + Functional + Reproduced**; **Available + Functional** (data
+sets, or environments you cannot give access to); or **Functional + Reproduced**
+(artifacts you cannot make public). It does not offer a Reusable target. Each
 badge has its own checklist, and chasing all of them with a hardware-bound artifact is
 a common own-goal.
 
 | Badge | What evaluators check | Typical blocker |
 |---|---|---|
-| Artifacts Available | Artifact deposited in a public archival repository with a DOI/stable link | Only a GitHub URL — repos are not archival; cut an archived release |
-| Artifacts Evaluated — Functional | Documented, consistent, complete, exercisable; evidence of verification | "Works on our cluster" scripts with hardcoded paths and hostnames |
-| Artifacts Evaluated — Reusable | Functional bar plus docs and structure that let others build on it | No way to run on inputs other than the paper's |
+| Available | Public archive with irrevocable versioning (e.g. Zenodo, not GitHub), a license allowing comparison and extension, a README citing the paper | Only a GitHub URL — repos are not archival; cut an archived release |
+| Functional | README with components, environment and expected resource use; all relevant code and data; a precise dependency list; a minimal working example | "Works on our cluster" scripts with hardcoded paths and hostnames |
+| Reproduced | One documented script per experiment and scripts that turn results into the paper's presentation; active time of a few minutes | Hand-run steps, or output that cannot be matched to the paper's claims |
 
 Artifacts earning all available badges compete for the **Distinguished Artifact**
 award — worth targeting when the artifact is genuinely the paper's contribution.
@@ -71,8 +75,7 @@ of Fig. 7's trend; absolute numbers vary with hardware").
 
 ## Kick-the-tires discipline
 
-Most SOSP-style AE processes open with a smoke-test phase. Whatever the current year
-calls it, build for it: a top-level path that a stranger on a fresh machine can
+SOSP 2026 AE opened with a two-week "kick the tires" phase (July 13-27). Build for it: a top-level path that a stranger on a fresh machine can
 complete in under half an hour, exercising the build and one small end-to-end run.
 Rehearse it literally on a fresh VM with a lab member who did not write the code, and
 time it. Every minute of evaluator confusion in the first session is paid back as
@@ -85,8 +88,8 @@ skepticism for the rest of the window.
 - It does not certify performance portability; badges say the artifact was exercised,
   not that your speedups hold on other silicon.
 - Badge names, phases, and dates are re-announced per cycle by the sysartifacts chairs;
-  the 2026-cycle SOSP AE page details were not yet pinned when this pack was written
-  (待核实) — read the year's call before promising badges to co-authors.
+  read the year's call before promising badges to co-authors. For scale, the 2026 results
+  page lists 33 available, 40 functional and 40 reproduced artifacts.
 
 ## Output format
 

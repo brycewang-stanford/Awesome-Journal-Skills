@@ -39,21 +39,20 @@ The AHR's constraints differ from a social-science journal or a specialist histo
 | Publisher / owner     | **Oxford University Press** / **AHA**                                          | Submit via **ScholarOne**, not a social-science portal           |
 | Review model          | **Double-blind / anonymous**, **≥ 6 readers**                                 | Mask the manuscript; expect intensive expert reports             |
 | Timeline / acceptance | Decision in **6–8 months**; **~8–10%** accepted                               | Plan a long cycle; significance and craft are decided early      |
-| Length                | Ideally **≤ 8,000 words** of text, **excluding notes**                        | The substantial note apparatus does not count toward the target  |
-| Style                 | **Chicago Manual of Style** footnotes; **no bibliography**, no in-text citation | Not author-date; all citation lives in the notes              |
+| Length                | **≤ 8,000 words** of text, **excluding notes**; footnotes **≤ 5,000 words**; max 8 images | Over-length manuscripts are returned; no headings or subheadings |
+| Style                 | **Chicago Manual of Style** (18th ed.) footnotes; **no bibliography**, no in-text citation | Not author-date; all citation lives in the notes              |
 | Sources               | **Primary-source criticism** is the core discipline                           | Provenance, bias, silences, representativeness all matter         |
 | Images                | Author clears **permissions**; **alt-text** required on every figure          | Budget time for rights; write alt-text up front                  |
-| Fees                  | **No author processing fees**                                                 | Do not budget an APC for submission/publication                  |
+| Fees                  | **No charge under the standard license**; optional open access carries an APC | Budget an APC only if you choose open access                     |
 
-Volatile specifics (current editor and term, exact word/notes figures, whether an abstract is required,
-OA/APC options, review counts and timelines) change — items not directly confirmed are marked **待核实**
-in [`resources/official-source-map.md`](resources/official-source-map.md).
+Length, notes, images, style edition, fees, and masthead were re-verified on 2026-12-27; items still not
+confirmed (such as the open-access charge) are marked **待核实** in [`resources/official-source-map.md`](resources/official-source-map.md).
 **Verify on the official journal page.**
 
 ### What the AHR publishes
 
-- **Research articles** — original, argument-driven history, ideally **≤ 8,000 words** of text.
-- **Reviews** — a large **commissioned** section (~650/year) of books, exhibits, films, podcasts,
+- **Research articles** — original, argument-driven history, **≤ 8,000 words** of text.
+- **Reviews** — a large **commissioned** section (more than 600/year) of books, exhibits, films, podcasts,
   video games, and digital history. Reviews are **invited**, not author-solicited.
 - **Distinctive forms** — features such as *History Unclassified*, *History Lab*, *AHR Syllabus*, and
   *Art as Historical Method* that experiment with how history is written and presented.
@@ -131,7 +130,7 @@ as the archive talks back before the structure and prose settle.
 | `ahr-argument-development`         | Turn archival findings into a sustained, contestable thesis                   |
 | `ahr-sources-and-archives`         | Primary vs. secondary; source criticism; archival citation; image permissions |
 | `ahr-interpretation-and-method`    | Choose and defend an interpretive lens and scale                              |
-| `ahr-structure-and-exposition`     | Weave narrative and analysis within the ~8,000-word target                    |
+| `ahr-structure-and-exposition`     | Weave narrative and analysis within the 8,000-word limit                      |
 | `ahr-writing-style`                | Lucid, narrative-aware prose for historians across fields                     |
 | `ahr-citation-and-style`           | Chicago notes — no bibliography, no in-text citation; the note apparatus      |
 | `ahr-review-process`               | Double-blind review, ≥ 6 readers, 6–8 months, 8–10% acceptance                |

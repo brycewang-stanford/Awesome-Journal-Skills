@@ -11,9 +11,9 @@ description: Use when drafting the cover note to the editors for an Annals of Ma
 - You need a short note conveying significance and scope fit to the editor
 - There is prior work, an arXiv posting, or overlap that should be disclosed up front
 
-> First verify on the official submission page whether a cover letter is expected and in
-> what form. Some math journals want a brief note; others collect the same information in
-> the portal. Keep it short either way — the paper carries the weight.
+> The Annals submission guidelines (read 2026-12-27) **do not mention a cover letter**; the EditFlow form
+> beyond its first page was not checked, so see whether it offers a field. Some math journals collect the
+> same information in the portal. Keep it short either way — the paper carries the weight.
 
 ## What an Annals cover letter does
 
@@ -37,7 +37,8 @@ re-prove anything.
 - **Be honest and specific** about the advance; do not inflate. Editors and referees will
   check, and overstatement damages credibility.
 - **Disclose proactively**: an arXiv preprint, a companion paper, partial prior
-  announcements, or a computer-assisted step. Surprises later read as concealment.
+  announcements, or a computer-assisted step. AI use belongs in the manuscript's mandatory AI USE
+  DECLARATION, not only in the letter. Surprises later read as concealment.
 - **Keep it to a page.** No proof sketches, no exhaustive literature review — that is the
   introduction's job.
 - Suggested referees and conflicts: only if the portal asks; keep it factual.

@@ -2,7 +2,7 @@
 
 Action-oriented resources for the SoCC skill pack. The `skills/` give advice; this directory lets
 an agent model a SoCC-shaped paper, benchmark against verified exemplars, and prepare a
-reproducibility package for the two-round, dual-anonymous ACM Symposium on Cloud Computing.
+reproducibility package for the dual-anonymous ACM Symposium on Cloud Computing.
 
 ## What's here
 

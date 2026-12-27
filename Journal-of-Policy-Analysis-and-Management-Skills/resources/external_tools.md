@@ -63,30 +63,30 @@ and verify any JPAM-specific policy in [`official-source-map.md`](official-sourc
 ## 4. Preregistration & transparency
 - Preregistration / pre-analysis plans: **OSF Registries**, AEA RCT Registry (for field experiments)
 - Replication repositories: **openICPSR**, **Harvard Dataverse**, **OSF** (persistent identifiers);
-  confirm the journal's designated/recommended repository on the author page
+  JPAM has a Harvard Dataverse space but accepts other public repositories
 - Restricted-data workflow: document the data-request process; share code + synthetic/derived data
   (see [`../skills/jpam-transparency-and-data/SKILL.md`](../skills/jpam-transparency-and-data/SKILL.md))
 
 ## 5. Figures & references
 - Coefficient/forest plots (`coefplot`, `ggplot2`/`broom`), event-study and RD plots, marginal-effects
   plots (`marginaleffects`); colorblind-safe palettes; vector output (PDF/EPS) for print
-- Reference managers: Zotero, BibTeX/BibLaTeX, EndNote — format to the current Wiley/APPAM house style
+- Reference managers: Zotero, BibTeX/BibLaTeX, EndNote — format to APA 7th edition with JPAM Style Guide exceptions (the current author page names Chicago as its default for other style issues; confirm)
 - Prepare a **double-blind** manuscript (no identifying metadata, no obvious self-references) + a
   separate title page; corresponding-author ORCID
 
 ## 6. Process & portal
 | Item | Note |
 |------|------|
-| Submission portal | **Wiley Authors / Research Exchange** — verify the live prompts before upload |
+| Submission portal | **Wiley Authors** (`authors.wiley.com/journal/PAM`) |
 | Owner / publisher | **APPAM** / **Wiley** |
-| Review model | **Double-blind/anonymized preflight** — anonymize the manuscript and keep a separate title page ready |
-| Article types | Feature Research · Methods for Policy Analysis · Policy Retrospective (peer-reviewed) · Point/Counterpoint · Policy Insights (invited, not reviewed) · Book Reviews |
-| Fee / membership | Free for APPAM members; non-members **USD 100 professional / USD 40 student**; no resubmission fee; waivers available |
-| Data policy | Prepare a data-availability statement plus archived code/data in a persistent repository; Research Exchange governs exact prompts |
+| Review model | **Double-blind** — anonymized manuscript plus separate title page file |
+| Article types | Feature Research · Methods for Policy Analysis · Policy Retrospective · Point/Counterpoint (invited, not reviewed) · Policy Insights (open, not reviewed) · Book Reviews |
+| Fee / membership | Free for APPAM members; non-members **USD 100 professional / USD 40 student** (all co-authors must be students); no resubmission fee; no refunds; waivers available |
+| Data policy | Publication contingent on complete replication materials (public repository + read-me); data-availability statement on the title page |
 
 ## 7. Cautions
 1. **Verify volatile specifics** (editor/team, exact caps, accepted types, data-policy wording,
-   portal prompts) on the official Wiley/APPAM pages and in Research Exchange.
+   portal prompts) on the official Wiley/APPAM pages and in Wiley Authors.
 2. **Anonymize properly** — JPAM is double-blind; strip metadata and obvious self-references.
 3. **Plan for restricted data** — policy evaluations often use administrative microdata; document an
    access path and provide runnable code on synthetic data.

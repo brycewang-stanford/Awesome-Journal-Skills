@@ -1,19 +1,22 @@
 ---
 name: stoc-submission
-description: Use when auditing a STOC (ACM Symposium on Theory of Computing) submission for HotCRP readiness — the abstract + table-of-contents + first-12-pages reading rule, single-column 11-point format, double-blind hygiene, the SIGACT prior/simultaneous-publication policy, and deadline-week sequencing before the November cutoff.
+description: Use when auditing a STOC (ACM Symposium on Theory of Computing) submission for HotCRP readiness — the abstract + table-of-contents + first-12-pages reading rule, single-column 11-point format, named (non-anonymous) authorship and the five-submission cap, public posting and the required author video introduced for STOC 2027, the AI methodology statement, the SIGACT prior/simultaneous-publication policy, and deadline-week sequencing before the November cutoff.
 ---
 
 # STOC Submission
 
-Run this audit before uploading to the STOC HotCRP site. Anchor cycle: STOC 2026
-(58th ACM Symposium on Theory of Computing), whose CFP set the paper deadline at
-Tuesday, November 4, 2025, 4:59pm EST, with no separate abstract-registration step
-(checked 2026-07-08 at `acm-stoc.org/stoc2026/stoc2026-cfp.html`). Reopen the live
-CFP for the cycle you are actually targeting before trusting any number below.
+Run this audit before uploading to the STOC HotCRP site. Anchor cycle: STOC 2027
+(59th ACM Symposium on Theory of Computing, Atlanta, June 6-10, 2027), whose CFP set
+the paper deadline at Monday, November 2, 2026, 11:59pm AoE and a second deadline two
+weeks later for a required author video (checked 2026-12-27 at
+`acm-stoc.org/stoc2027/stoc2027-cfp.html`). That deadline has passed; no STOC 2028 call
+was linked from `acm-stoc.org` on that date. STOC 2027 labels several of its rules "policy
+experiments", so reopen the live CFP for the cycle you are actually targeting before
+trusting any number below.
 
 ## The reading contract, not a page limit
 
-STOC does not cap submission length. Instead, the 2026 CFP guaranteed committee
+STOC does not cap submission length. Instead, the 2027 CFP (like 2026) guarantees committee
 attention only to the **abstract, the table of contents, and the first twelve
 pages**; everything after that is read at the committee's discretion. That is a
 contract about where your persuasion must happen, and it has three consequences:
@@ -24,8 +27,10 @@ contract about where your persuasion must happen, and it has three consequences:
   that does not reveal the proof architecture, wastes a guaranteed-read surface.
 - Proofs beyond page twelve are a courtesy to the diligent reviewer, not a
   substitute for a convincing overview inside the guaranteed pages.
+- The 2027 CFP adds that papers "may be desk rejected based on their low exposition
+  quality": the main ideas must be clear within the first 10-12 pages.
 
-## Format floor (2026 wording)
+## Format floor (2027 wording, unchanged from 2026)
 
 Typeset in 11-point or larger font, single-column, single-spaced with generous
 spacing, 1-inch margins on letter-size paper. There is no mandatory class file in
@@ -37,30 +42,50 @@ single-column pages hold. A minimal compliant preamble:
 \documentclass[11pt,letterpaper]{article}
 \usepackage[margin=1in]{geometry}
 \usepackage{amsmath,amsthm,amssymb}
-\usepackage[numbers]{natbib}
-% Double-blind: no \author block, no acknowledgements, no grant numbers.
+\usepackage{hyperref}            % cross-reference links are encouraged
+% STOC 2027 is NOT anonymous: names and affiliations are required.
 \title{Your Title}
-\author{}
+\author{Author One (Affiliation) \and Author Two (Affiliation)}
 \date{}
+% References: \bibliographystyle{alpha} or {alphaurl}, placed at the very end.
 ```
 
-## Anonymity, new to the house tradition
+The CFP prefers alphanumeric reference keys (`alpha`/`alphaurl`) over plain numbers and
+asks authors to avoid "et al." in favour of every author's surname.
 
-STOC 2026 used **double-blind reviewing**: the submission must not reveal author
-identity in any way. Because the venue only recently moved away from
-non-anonymous submissions (the exact first double-blind edition: 待核实), older
-lab templates and habits are the main leak source. Sweep for:
+## Authorship is open in 2027, not blind
 
-- self-citations phrased as "our earlier paper" instead of third person;
-- the full version already on arXiv under your names — posting is generally
-  compatible with theory double-blind norms, but confirm the current CFP's stance
-  before citing your own preprint in a de-anonymizing way (待核实 per cycle);
-- PDF metadata (`pdfinfo paper.pdf`), acknowledgements, and grant lines.
+STOC 2026 was double-blind; **STOC 2027 reversed that and "will not use anonymous
+submissions."** Names and affiliations of all authors must appear on the title page, all
+listed authors must be human, and an individual may appear on **at most five
+submissions**. Reviews and PC deliberations stay confidential. Undo anything left over
+from a 2026-style draft:
+
+- restore the author block, affiliations and any reference you had neutralised;
+- check every coauthor's STOC submission count before registering;
+- do not assume the next edition keeps this: re-read the CFP's author-identification
+  paragraph every cycle.
+
+## Three obligations that are new in 2027
+
+1. **Public posting.** The organizers make every submitted paper publicly available, and
+   authors must consent in HotCRP — so a submission is also a publication decision
+   for all coauthors (and for any patent or embargo question). Posting on arXiv, ECCC or
+   ePrint as well is recommended, not required.
+2. **Author video.** A 20-30 minute recording, presented by at least one listed author who
+   is visible in it, uploaded to HotCRP two weeks after the paper deadline. Without it the
+   paper is treated as **withdrawn**. It must not add claims, fix an error, or supply a
+   missing proof; the author, not an AI tool, must present; it is not made public. The
+   instructions allow reviewers to reject a paper on a poor talk alone.
+3. **AI methodology statement.** Substantive generative-AI use must be disclosed in a
+   statement at the end of the paper naming the tool and the affected parts; copy-editing
+   of your own text is exempt. Authors also consent to reviewers using LLMs on the
+   public submission.
 
 ## SIGACT prior/simultaneous-publication policy
 
-The 2026 CFP applied SIGACT's standing rule: work already published, or scheduled
-to appear before the conference (for STOC 2026: prior to July 2026), in another
+The 2027 CFP applies SIGACT's standing rule: work already published, or scheduled
+to appear before the conference (for STOC 2027: prior to July 2027), in another
 conference proceedings or a journal is ineligible, and simultaneous submission to
 such venues is barred. The stated exception is publication in **Science or
 Nature**. arXiv and ECCC preprints do not count as prior publication.
@@ -70,7 +95,9 @@ Nature**. arXiv and ECCC preprints do not count as prior publication.
 | Finding at upload time | Consequence at STOC | Can it be repaired after the deadline? |
 |---|---|---|
 | Main theorem stated only after page 12 | Committee may never register the result | No — the guaranteed-read window is fixed |
-| Author-identifying text or metadata | Violates the double-blind instruction; chair action | No |
+| Names or affiliations missing (STOC 2027) | Violates the author-identification rule | No |
+| No video by the video deadline (STOC 2027) | Paper considered withdrawn | No |
+| Sixth submission by one author (STOC 2027) | Over the five-submission limit | No |
 | Simultaneous submission to SODA/FOCS/a journal | Policy violation; rejection at both ends | No |
 | Missing table of contents | Loses a guaranteed-read surface; sloppy signal | No |
 | Font/margin shrinking to fake density | Read as circumventing the reading contract | No |
@@ -80,13 +107,17 @@ Nature**. arXiv and ECCC preprints do not count as prior publication.
 
 1. Freeze all theorem statements and check each appears within pages 1–12.
 2. Rebuild the table of contents so section titles narrate the proof strategy.
-3. Run the anonymity sweep: names, acknowledgements, self-references, metadata.
+3. Confirm the author block, affiliations, the per-author submission count, and every
+   coauthor's consent to public posting (STOC 2027).
 4. Verify the abstract in HotCRP matches the PDF abstract exactly.
-5. If the cycle offers the opt-in automated pre-submission feedback experiment
-   (STOC 2026 ran a Gemini-based rigor check, full paper due November 1, 5pm EST,
-   output visible to authors only), decide deliberately — it needs the paper
-   essentially done three days early.
-6. Upload a day ahead; the deadline is a US-Eastern clock time, not AoE.
+5. If the cycle offers the opt-in automated pre-submission feedback (STOC 2027 used
+   Google DeepReview, one review per registered submission, visible to authors only),
+   decide deliberately — it needs an essentially finished paper before the deadline.
+6. Upload a day ahead. STOC 2027 used an AoE deadline; STOC 2026 used 4:59pm US-Eastern,
+   so check the clock as well as the date.
+7. Book the video recording for the following week. For STOC 2027 the official pages
+   disagreed on its date (CFP header and conference page: November 17; CFP dates list and
+   video instructions: November 16) — work to the earlier one.
 
 ## What the portal itself will ask
 
@@ -100,7 +131,7 @@ and PDF are chair-visible:
 - Conflicts of interest against PC members must be complete and honest;
   under-declaring is an integrity problem, over-declaring shrinks your
   qualified-reviewer pool.
-- Author list and order are entered even though reviewers cannot see them;
+- Author list and order are entered on the form and, in 2027, visible to reviewers;
   fix them now, since changing authorship post-acceptance needs chair approval.
 
 ## Habits from other venues that break here
@@ -110,8 +141,9 @@ and PDF are chair-visible:
 | Two-column conference template | Wrong format; the submission stage wants loose single-column 11-point |
 | Deferring all proofs to a "supplementary file" | No such channel exists; one PDF carries everything |
 | Waiting for the rebuttal to clarify | There is no rebuttal (`stoc-author-response`) |
-| AoE mental arithmetic | The deadline is US-Eastern wall-clock time |
-| "Abstract deadline first, paper later" | 2026 had a single deadline; no placeholder week |
+| Anonymizing by reflex | STOC 2027 requires names and affiliations |
+| Assuming last year's clock | 2026 closed at 4:59pm US-Eastern, 2027 at 11:59pm AoE |
+| "Paper in, we are done" | STOC 2027 has a second, binding video deadline two weeks later |
 
 ## Automated preflight (run this first)
 
@@ -140,7 +172,9 @@ it lists as *not checked* still needs the manual items below.
 ```text
 [STOC readiness] Ready / Needs fixes / Not ready
 [Guaranteed-read audit] <theorems or claims currently outside abstract/ToC/first 12 pages>
-[Anonymity findings] <leaks discovered>
+[Authorship findings] <names/affiliations present, submission count per author, posting consent>
+[Video] recorded / scheduled / missing, against the earlier of the published dates
+[AI methodology statement] present / not needed / missing
 [Policy findings] <prior/simultaneous-publication conflicts>
 [Fix order] <ordered actions before the November deadline>
 ```

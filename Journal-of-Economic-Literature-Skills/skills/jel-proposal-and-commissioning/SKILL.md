@@ -12,14 +12,15 @@ description: Use when pitching a survey to the Journal of Economic Literature (J
 - You are unsure whether JEL is invitation-only (it is not exclusively — proposals and full papers are also considered)
 - You are weighing the proposal route vs. submitting a full draft
 
-## How JEL intake actually works (检索于 2026-06；以官网为准)
+## How JEL intake actually works (检索于 2026-12-27；以官网为准)
 
-JEL articles are frequently **commissioned/invited**, but the journal also **considers unsolicited proposals and full papers**. The official guidance (AEA JEL submission page, accessed 2026-06) describes a **proposal-first** route:
+**Most** JEL articles are **commissioned by the editor**, but the journal also **considers unsolicited proposals and full papers** and sometimes publishes them. The official guidance (AEA JEL submission and editorial-policy pages) describes a **proposal-first** route:
 
-- **Pre-proposal email (optional but efficient).** Authors who are unsure of fit may **email the editor to ask about potential interest** before formally submitting. Use this to test scope and avoid wasted effort. (Editor contact and address are volatile — confirm on the AEA JEL page; the listed editorial email as of 2026-06 was `d.romer@aeapubs.org`, 以官网为准.)
+- **Pre-proposal email (optional but efficient).** Authors who are unsure of fit may **email the editor to ask about potential interest** before formally submitting. Use this to test scope and avoid wasted effort. (Editor contact and address are volatile — confirm on the AEA JEL page; the address listed on 2026-12-27 was `d.romer@aeapubs.org`.) The proposal itself then goes in through **ScholarOne**, with a Disclosure Statement PDF for each author.
 - **The proposal.** A sketch of **roughly ten pages (not counting references)** describing (a) the contents of the proposed article, (b) **why the topic is of interest to readers**, and (c) **the main references to be covered**.
 - **Full-paper alternative.** Beginning with a proposal is "more efficient," but the journal **will also consider a full paper**; the submission mechanics are the same.
-- **Decision.** Editor (and referees, where used) appraise the proposal for scope, importance, and the author's command of the literature, then decide whether to invite/encourage a full draft. Re-confirm timeline and exact process on the official page.
+- **Decision.** If the editor finds the topic of interest, the outline is **sent to expert referees**. If they think it could become a promising article, the author is **invited to write it**, and the **full article is refereed again**; most published articles took several rounds of revision. No timeline is published.
+- **Not open to pitches.** Review essays (on recent books) and book reviews are commissioned only. AEA members may express general interest in reviewing, but not offer to review a specific book.
 
 > The proposal route is the leverage point: a strong ~10-page sketch can secure encouragement before you sink months into reading and drafting. Treat it as the single most consequential document in the JEL lifecycle.
 

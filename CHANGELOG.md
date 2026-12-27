@@ -9,6 +9,36 @@ project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Added
+
+- **Machine-readable venue rules for all 290 single-venue packs** (4212 rules, up from
+  163 packs and 2086 rules). The remaining 127 packs were re-verified on 2026-12-27, each
+  batch by one agent and then by a second one told to refute it. Where a publisher refuses
+  automated reads, the source map says which archive snapshot or search rendering was
+  used; 18 packs are only partly verified for that reason. The nine multi-venue bundles
+  carry no block, because one block cannot describe many venues.
+- **`cycle_audit.py`:** an `awaiting` state (last edition met, map re-read within 60 days,
+  no newer call out), and a list of packs whose next edition is announced while their
+  rules block still describes the last published call.
+
+### Changed
+
+- **The `--max-stale 0` conference gate moved from `run_checks.py` to the weekly
+  `freshness` job.** It depends on the date: as a push check it would have failed every
+  build from 2027-01-01 on, with no commit to blame.
+- UAI moved to its 2027 call. COLM and EMNLP record what is announced for 2027 and keep
+  the 2026 rules, labelled as the last published call.
+
+### Fixed
+
+- **Statement rules that raised a false FAIL** in 13 packs. Statements that are
+  conditional (trial registration, AI use) or uploaded separately (Elsevier highlights,
+  the JM and JMR title-page declarations, JAMA data sharing) are no longer required in
+  every manuscript. The JDE word and exhibit caps, which apply to Short Papers only, no
+  longer apply to full articles.
+- Benchmark defect M3 of the `jama-rct` fixture now deletes the conflict-of-interest
+  section; it used to delete a statement JAMA does not require in the manuscript.
+
 ## [1.2.0] — 2026-11-23
 
 **The pre-submission release.** The repository already covered most venues an author

@@ -8,12 +8,12 @@ conferences, OpenReview submission readiness, the 8-page-plus-references main tr
 double-blind rebuttal, IFAAMAS/open-access camera-ready, multiagent reproducibility, and the
 distinctive AAMAS track menu (main, AAAI, JAAMAS, Blue Sky Ideas, Demo, Competitions).
 
-Official basis checked on **2026-07-09**: AAMAS 2026 main-track Call for Papers, submission
-instructions, and important-dates page; the AAMAS 2026 and AAMAS 2027 OpenReview conference
-groups; the IFAAMAS foundation and proceedings; the JAAMAS journal; and the dblp `conf/atal`
-proceedings index. See [`resources/official-source-map.md`](resources/official-source-map.md)
-for the exact source map, including the access-method note for host pages that block automated
-fetches.
+Official basis checked on **2026-12-27**: AAMAS 2027 main-track Call for Papers, submission
+instructions, author Q&A, Findings, reviewer and track pages, and OpenReview group (all read
+directly); AAMAS 2026 pages (read in archive snapshots). The JAAMAS journal and the dblp
+`conf/atal` index were last checked on 2026-07-09. See
+[`resources/official-source-map.md`](resources/official-source-map.md) for the exact source map,
+including how each page was read.
 
 ## What makes AAMAS different
 
@@ -25,36 +25,38 @@ only exists because *multiple* self-interested or cooperating agents are present
 strong single-agent method with a multiagent label is the classic re-route. The skills encode
 that routing (AAMAS vs AAAI / IJCAI / NeurIPS / ICML) as a first-class decision.
 
-Three structural facts shape everything in this pack, all verified for the 2026 cycle:
+Three structural facts shape everything in this pack, verified for the 2027 cycle unless marked:
 
-- **Format.** Main-track papers are at most **8 pages plus any number of reference pages**, and
-  may be submitted as **full papers** or **2-page extended abstracts**. Blue Sky papers are at
-  most 4 pages including references.
+- **Format.** Main-track papers are at most **8 pages plus any number of reference pages**; an
+  appendix inside the PDF counts toward the 8. There are **no extended abstracts** in 2027: papers
+  not selected for the Proceedings are considered for the archival **Findings of AAMAS 2027**
+  unless the authors opt out. Blue Sky papers are at most 4 pages plus reference pages.
 - **Review.** AAMAS is **double-blind** and runs on **OpenReview** under the `ifaamas.org`
-  namespace, with a **rebuttal** window on preliminary reviews. Accepted papers *and their
-  reviews* become public on OpenReview, and papers are published **open-access by IFAAMAS**.
-- **Tracks.** Beyond the main track, AAMAS runs an **AAAI Track** (fast-track from AAAI with a
-  response to the AAAI reviews), a **JAAMAS Track** (oral slots for recently published JAAMAS
+  namespace, with a **rebuttal** window on preliminary reviews. Each submission must name a
+  qualified author as **reciprocal reviewer** or declare an exemption. Papers are published
+  open-access under CC-BY; in 2026 the reviews of accepted papers were also public.
+- **Tracks.** Beyond the main track, AAMAS runs an **AAAI Fast Track** (from the AAAI main track,
+  with the AAAI reviews and a response), a **JAAMAS Track** (oral slots for recently published JAAMAS
   journal articles), **Blue Sky Ideas**, **Demo**, and **Competitions** tracks - each with its
   own deadline and rules.
 
-## Track map (AAMAS 2026, verify each cycle)
+## Track map (AAMAS 2027, verify each cycle)
 
 | Track | What it is for | Format signal | Verify |
 | --- | --- | --- | --- |
-| Main Technical Track | Original agents/multiagent research | 8 pp + refs (full) or 2 pp + refs (extended abstract) | CFP + submission instructions |
-| AAAI Track | Redirecting strong AAAI submissions | Main-track format + ≤2 pp response to AAAI reviews, changes highlighted | AAAI Track CFP |
-| JAAMAS Track | Presenting recent JAAMAS journal papers | 2-page extended abstract of the journal article | JAAMAS Track CFP |
-| Blue Sky Ideas | Visionary, agenda-setting positions | ≤4 pp including references | Blue Sky CFP |
-| Demo Track | Live/interactive agent systems | Short paper + demo | Demo CFP |
+| Main Technical Track | Original agents/multiagent research | 8 pp + refs; Proceedings or Findings | CFP + submission instructions |
+| AAAI Fast Track | Redirecting AAAI main-track papers with no human rating below 5 | One PDF: original, reviews, revised paper in AAMAS format with changes highlighted, ≤2 pp response, relevance statement | AAAI Track CFP |
+| JAAMAS Track | Presenting recent JAAMAS journal papers | 2026: 2-page extended abstract + 1 page of refs; no 2027 call posted as of 2026-12-27 | JAAMAS Track CFP |
+| Blue Sky Ideas | Visionary, agenda-setting positions | ≤4 pp plus reference pages | Blue Sky CFP |
+| Demo Track | Live/interactive agent systems | ≤4 pp in a fixed layout + video ≤5 min; not double-blind | Demo CFP |
 | Competitions Track | Benchmarks and agent contests | Competition proposal | Competitions CFP |
 
 ## Skills
 
 - `aamas-topic-selection` - decide whether a project is AAMAS-shaped (agents are the research
   object) or better routed to AAAI, IJCAI, NeurIPS, ICML, EC, or a journal such as JAAMAS.
-- `aamas-submission` - audit OpenReview readiness, the 8-page-plus-references limit, full vs
-  extended-abstract choice, double-blind anonymity, supplement zip, track fit, and desk-reject
+- `aamas-submission` - audit OpenReview readiness, the 8-page-plus-references limit, the
+  Findings option, the reciprocal-reviewer duty, double-blind anonymity, supplement zip, track fit, and desk-reject
   triggers.
 - `aamas-author-response` - draft a focused, anonymous rebuttal to preliminary reviews without
   new results, identity leaks, or a revised-paper upload the process does not allow.
@@ -67,7 +69,7 @@ Three structural facts shape everything in this pack, all verified for the 2026 
 - `aamas-supplementary` - organize proofs, extended game definitions, extra multiagent
   experiments, and the anonymized artifact zip within the size cap.
 - `aamas-review-process` - reason about OpenReview review, the rebuttal, area-chair
-  discussion, public reviews, and the mixed game-theory/MARL/systems reviewer pool.
+  discussion, possibly public reviews, and the mixed game-theory/MARL/systems reviewer pool.
 - `aamas-writing-style` - revise for an interaction-first first page, named solution concepts,
   8-page compression, and double-blind wording.
 - `aamas-related-work` - position against multiagent, game-theory, and RL literature across
@@ -80,7 +82,7 @@ Three structural facts shape everything in this pack, all verified for the 2026 
 ## Resources
 
 - [`resources/official-source-map.md`](resources/official-source-map.md) - the verified fact
-  anchor, with URLs, access dates, the 403 access-method note, and the 待核实 list.
+  anchor, with URLs, access dates, the access-method note, and the 待核实 list.
 - [`resources/external_tools.md`](resources/external_tools.md) - official IFAAMAS/AAMAS CFP,
   submission, OpenReview, JAAMAS, and proceedings links.
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) - five dblp-verified AAMAS
@@ -102,25 +104,27 @@ Three structural facts shape everything in this pack, all verified for the 2026 
 4. **Finish.** Use `aamas-camera-ready` for the IFAAMAS open-access version, and
    `aamas-workflow` to keep every track deadline in view.
 
-## Verified fact anchors (checked 2026-07-09)
+## Verified fact anchors (checked 2026-12-27)
 
-These are historical anchors from the AAMAS 2026 cycle, not permanent rules. Each is sourced in
+These are anchors from the AAMAS 2027 and 2026 cycles, not permanent rules. Each is sourced in
 [`resources/official-source-map.md`](resources/official-source-map.md); re-verify before any
 deadline-sensitive use.
 
+- AAMAS 2027 is the **26th** edition, **3-7 May 2027** at the JW Marriott Hotel, **Hanoi,
+  Vietnam**. Main track (AoE): abstract **1 October 2026**, paper **8 October 2026**, rebuttal
+  **20-24 November 2026**, notification **21 December 2026**, camera-ready **25 January 2027**.
+- AAMAS 2027 track deadlines: Blue Sky paper **12 November 2026**, AAAI Fast Track
+  **11 December 2026**, Demonstrations **27 December 2026**.
 - AAMAS 2026 was the **25th** edition, held **May 25-29, 2026** at the Coral Beach Hotel &
   Resort, **Paphos, Cyprus**, under IFAAMAS.
-- Main-track timetable: abstract **October 1, 2025**, paper **October 8, 2025**, rebuttal
-  **November 21-25, 2025**, camera-ready **February 11, 2026** (all AoE).
-- Track deadlines differed: **AAAI Track November 17, 2025**; **JAAMAS Track January 6, 2026**.
-- Main-track papers: **at most 8 pages plus unlimited references**; full paper or 2-page
-  extended abstract; Blue Sky at most 4 pages including references.
-- Review is **double-blind** on **OpenReview** (`ifaamas.org/AAMAS/2026/Conference`); reviews
-  and decisions become public; papers are open-access via IFAAMAS.
-- Supplementary material: a single zip, **not exceeding 25 MB**.
-- The next cycle, **AAMAS 2027 (26th edition)**, already has an OpenReview group
-  (`ifaamas.org/AAMAS/2027/Conference`); its host city, dates, and deadlines were not cleanly
-  confirmable on 2026-07-09 (待核实).
+- AAMAS 2026 main-track timetable: abstract **October 1, 2025**, paper **October 8, 2025**, rebuttal
+  **November 21-25, 2025**, camera-ready **February 18, 2026** (all AoE).
+- AAMAS 2026 track deadlines differed: **AAAI Track November 17, 2025**; **JAAMAS Track January 6, 2026**.
+- Main-track papers: **at most 8 pages plus unlimited references** in both cycles; Blue Sky at most
+  4 pages plus reference pages. In 2026, 2-page extended abstracts were an acceptance outcome, not
+  a submission type; 2027 replaced them with Findings.
+- Review is **double-blind** on **OpenReview** (`ifaamas.org/AAMAS/2027/Conference`).
+- Supplementary material: a single zip, **not exceeding 25 MB** (both cycles).
 
 ## When AAMAS is the wrong home
 
@@ -140,11 +144,10 @@ environment, the contribution is single-agent and belongs elsewhere.
 ## Maintenance notes
 
 - Reopen current-cycle official sources before any deadline-sensitive advice; AAMAS rotates
-  hosts every year and the host page may block automated fetches (cross-check IFAAMAS,
-  OpenReview, ACM DL, and dblp).
-- Treat AAMAS 2026 facts as historical anchors. As of 2026-07-09 the live target is **AAMAS
-  2027** (26th edition); its OpenReview group exists but its host city, dates, deadlines, and
-  track list were not cleanly confirmable - see the 待核实 list in the source map.
-- Page limits, the extended-abstract option, rebuttal mechanics, supplement size caps, track
+  hosts every year, and a past host's pages can disappear (cross-check archive snapshots, IFAAMAS,
+  and OpenReview).
+- As of 2026-12-27 the AAMAS 2027 main-track submission window has closed and no AAMAS 2028 call
+  was found; treat 2027 rules as the latest published ones, not as 2028 rules.
+- Page limits, the Findings option, rebuttal mechanics, supplement size caps, track
   deadlines, the proceedings template, registration, and presentation obligations can all
   change by cycle.

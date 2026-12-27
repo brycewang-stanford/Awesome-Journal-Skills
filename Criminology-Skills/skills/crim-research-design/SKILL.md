@@ -1,6 +1,6 @@
 ---
 name: crim-research-design
-description: Use when defending the research design of a Criminology (ASC / Wiley) manuscript — causal identification for quantitative work, longitudinal and life-course designs, criminal-career and trajectory methods, place-based and experimental designs, or case selection and process tracing for qualitative work. Criminology judges each tradition on its own terms. Strengthens the design; it does not write code.
+description: Use when defending the research design of a Criminology (ASC; Wiley through 2026, Taylor & Francis from January 2027) manuscript — causal identification for quantitative work, longitudinal and life-course designs, criminal-career and trajectory methods, place-based and experimental designs, or case selection and process tracing for qualitative work. Criminology judges each tradition on its own terms. Strengthens the design; it does not write code.
 ---
 
 # Research Design (crim-research-design)

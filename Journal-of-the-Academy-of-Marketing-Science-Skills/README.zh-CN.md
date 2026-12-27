@@ -6,7 +6,7 @@
 
 面向 **Journal of the Academy of Marketing Science（JAMS）** 投稿的 12 个 agent skills。本包围绕 marketing strategy, consumer behavior, channels, branding, innovation, and marketing theory 设计，帮助稿件区别于 Journal of Marketing, Journal of Marketing Research, Marketing Science, and Journal of Consumer Research，并强调 marketing scholarship with clear managerial implications and theory contribution。
 
-**官方依据核验日期：2026-06**（投稿前需复核易变细节）：见 [`resources/official-source-map.md`](resources/official-source-map.md)。
+**官方依据复核日期：2026-12-27**（投稿前需复核易变细节）：见 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## 为什么需要单独的技能栈？
 

@@ -10,7 +10,7 @@ English | [简体中文](README.zh-CN.md)
 
 Twelve agent skills for manuscripts targeted at **Review of Accounting Studies (RAST)**. The pack is tuned to analytical, empirical, and experimental accounting research with strong economics foundations; it keeps the manuscript distinct from The Accounting Review, Journal of Accounting Research, Journal of Accounting and Economics, and Contemporary Accounting Research and emphasizes accounting research that links institutional reporting detail to credible economic mechanisms.
 
-**Official basis checked 2026-06** (re-check volatile details before submission): see [`resources/official-source-map.md`](resources/official-source-map.md).
+**Official basis re-verified 2026-12-27** (re-check volatile details before submission): see [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## Why a separate stack?
 

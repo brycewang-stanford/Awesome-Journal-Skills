@@ -1,25 +1,30 @@
 ---
 name: stoc-camera-ready
-description: Use when converting a STOC (ACM Symposium on Theory of Computing) acceptance into publishable form — the ACM proceedings version, de-anonymization, rights forms, the CFP-level expectation that the full paper with proofs goes public on arXiv or ECCC by the camera-ready deadline, and TheoryFest talk preparation.
+description: Use when converting a STOC (ACM Symposium on Theory of Computing) acceptance into publishable form — the 12-page acmart sigconf proceedings version, rights forms, ORCID iDs, ACM open-access charges, the public full version with complete proofs on arXiv or ECCC, and conference talk preparation.
 ---
 
 # STOC Camera-Ready
 
-Anchor cycle: STOC 2026 required camera-ready copies by **March 31, 2026 (AoE)**
-for the conference in Salt Lake City, June 22–26, 2026, with proceedings in the
-ACM Digital Library (58th proceedings: `dl.acm.org/doi/proceedings/10.1145/3798129`;
-checked 2026-07-08). Two deliverables leave your hands in this phase, and they are
+Anchor cycle: STOC 2027 requires camera-ready copies by **April 1, 2027**
+for the conference in Atlanta, June 6–10, 2027, with open-access proceedings in the
+ACM Digital Library (checked 2026-12-27; the 58th proceedings are
+`dl.acm.org/doi/proceedings/10.1145/3798129`). Two deliverables leave your hands in this phase, and they are
 not the same document.
 
 ## Deliverable A: the proceedings version
 
-- Reformat from the loose 11-point submission format into the ACM proceedings
-  template the acceptance email specifies; exact class file, page allowance, and
-  the production vendor's upload flow are per-cycle instructions (待核实 from the
-  acceptance packet, not from this file).
-- De-anonymize deliberately: author block with canonical name spellings and ORCID,
-  restored acknowledgements and grant numbers, self-citations back in first person
-  where that reads naturally.
+- Reformat from the loose 11-point submission format into the ACM template: the 2027
+  CFP (like 2026) sets a **12-page limit** for the proceedings version and requires
+  `\documentclass[sigconf,screen]{acmart}`, acmart v2.16 or newer. The production
+  vendor's upload flow comes with the acceptance packet.
+- Finalize the author block with canonical name spellings and an ORCID iD for every
+  coauthor (ACM collects them), plus acknowledgements and grant numbers. If the paper
+  was submitted in a double-blind cycle, restore whatever was anonymized.
+- **Settle the open-access charge early.** ACM proceedings are open access; a paper not
+  covered by an ACM Open institution may owe an APC unless ACM grants a waiver or
+  discount. The STOC 2027 CFP states no amount. ACM's general subsidized rates for 2027
+  conferences are reported as USD 500 (ACM/SIG member) and USD 750 (non-member), up from
+  $250 / $350 in 2026; confirm the figure with ACM at acceptance.
 - Complete the ACM rights form before final upload; the copyright block the form
   generates must be pasted into the paper, and the title/author list in the form
   must match the PDF character for character.
@@ -31,8 +36,10 @@ not the same document.
 
 The STOC 2026 CFP stated the expectation that authors of accepted papers make
 their **full papers, with proofs, publicly available on arXiv, ECCC, or a similar
-preprint service by the camera-ready deadline**. Treat this as a hard milestone
-with its own checklist:
+preprint service by the camera-ready deadline**. The STOC 2027 CFP replaces that
+sentence: the organizers post every *submission* publicly, and repository posting is
+recommended but not required. A 12-page proceedings version still cannot carry the
+proofs, so treat the full version as a milestone with its own checklist:
 
 - The full version must contain every proof the extended abstract defers, under
   the same theorem numbering or with an explicit correspondence table.
@@ -67,17 +74,17 @@ every reader cross-checking proofs pays for it.
 
 ## Conference obligations
 
-- STOC 2026 ran inside a five/six-day **TheoryFest** program (talks, workshops,
-  posters, invited events; the extra Saturday hosted a "Can AI do Theory?"
-  workshop). Expect a short talk slot; theory talks succeed on one theorem, one
+- STOC 2027 is part of FCRC in Atlanta (June 6–10, AI day June 11); accepted papers get
+  a talk. Expect a short slot; theory talks succeed on one theorem, one
   proof idea, one picture — rehearse to the slot length announced with the
   program.
-- Registration and physical-presentation requirements for accepted papers were
-  not verifiable from the CFP excerpts at check time: 待核实 in the acceptance
-  email before booking decisions.
-- Award eligibility is automatic: the PC may designate up to four **STOC Best
-  Papers**, and the **Danny Lewin Best Student Paper Award** applies when all
-  authors were full-time students at submission (`sigact.org/prizes`).
+- One author of each accepted paper is expected to register and present the talk.
+  Contact the program chair 3–4 weeks before the conference if circumstances such as
+  travel restrictions would leave no author able to attend.
+- Awards: the PC may designate up to three **STOC Best Papers** (2026 and 2027 CFPs),
+  all submissions being eligible. The **Danny Lewin Best Student Paper Award** needs
+  all authors to be full-time students at submission *and* the eligibility box ticked on
+  the submission form.
 
 ## Sequence from acceptance email to conference
 
@@ -101,7 +108,7 @@ every reader cross-checking proofs pays for it.
 - If a journal version follows (JACM, SICOMP, TheoretiCS and TALG are the usual
   homes), note that SIGACT's prior-publication policy runs one way: the journal
   version extending a STOC extended abstract is standard practice, expected by
-  editors, and should say "a preliminary version appeared in STOC 2026."
+  editors, and should say "a preliminary version appeared in STOC <year>."
 - Archive the exact submitted, accepted, and camera-ready sources; Test of Time
   and prize committees read the proceedings version decades later.
 
@@ -112,9 +119,9 @@ every reader cross-checking proofs pays for it.
   bugs (`stoc-reproducibility`'s drift vignette, realized in production).
 - Rights-form metadata typed from memory, so the DL entry spells an author
   differently from every other paper they have written.
-- The arXiv posting deferred "until after the conference," quietly breaking
-  the CFP's camera-ready expectation and leaving five months where the
-  community cites a proofless extended abstract.
+- The arXiv posting deferred "until after the conference," leaving months where the
+  community cites a proofless extended abstract (and, in a cycle worded like 2026,
+  breaking the CFP's camera-ready expectation).
 - A talk built as a proof walkthrough; twenty minutes of lemma dependencies
   loses even the specialists. One theorem, one idea, one picture.
 

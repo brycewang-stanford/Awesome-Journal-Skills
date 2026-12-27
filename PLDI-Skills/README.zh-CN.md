@@ -9,34 +9,36 @@ double-blind 投稿与短促的二月 author response、把录用论文以 **PAC
 PLDI** 期刊文章形式出版，并在录用后的 artifact evaluation 中通过 Zenodo 存档
 拿到 Functional / Reusable / Available 徽章。
 
-官方依据核验日期：**2026-07-08**。核验对象包括 PLDI 2026（第 47 届）Call for
-Papers、pldi26.sigplan.org 的 research-papers / research-artifacts /
-important-dates / organizing-committee 页面、SIGPLAN 博客的 "PLDI will join
-PACMPL" 公告、ACM Digital Library 的 PACMPL 页面，以及 SIGPLAN Empirical
-Evaluation Guidelines。核验环境中对 `sigplan.org` 与 `pldi26.sigplan.org` 的
-直接抓取返回 403，因此官方页面内容通过对准确 URL 的搜索引擎渲染读取，并与
-ACM DL、dblp 交叉核对；完整的来源链与所有仍标注"待核实"的条目见
+官方依据重新核验日期：**2026-12-27**（直接抓取）。核验对象包括 PLDI 2027（第 48 届）
+Call for Papers 及其 double-blind FAQ、PLDI 2027 的 artifact / 组委会 / HotCRP 页面、
+PLDI 2025/2026 papers track，以及 SIGPLAN Empirical Evaluation Guidelines。SIGPLAN 博客的
+"PLDI will join PACMPL" 公告与 ACM Digital Library 的 PACMPL 页面最近一次读取为
+2026-07-08（ACM DL 拒绝自动抓取）；完整的来源链与所有仍标注"待核实"的条目见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## PLDI 在结构上的特殊之处
 
-以下五条经核验的机制驱动了本包中的大部分建议，也解释了从 ML 会议或软件工程
+以下六条经核验的机制驱动了本包中的大部分建议，也解释了从 ML 会议或软件工程
 venue 转来的作者最常犯的错误：
 
 - **一个"出版期刊的会议"。** 自 PLDI 2023 起，录用论文以 PACMPL（Proceedings
   of the ACM on Programming Languages）Issue PLDI 形式出版（Vol 7 = 2023、
-  Vol 8 = 2024、Vol 9 = 2025），与 POPL、OOPSLA、ICFP 同属一本 Gold Open
+  Vol 8 = 2024、Vol 9 = 2025、Vol 10 = 2026），与 POPL、OOPSLA、ICFP 同属一本 Gold Open
   Access 期刊。评审仍是会议节奏，产出却是期刊文章，引用也要用期刊格式。
-- **每年只有一个 11 月截稿。** PLDI 2026 论文截稿为 2025 年 11 月 13 日，经
-  HotCRP（`pldi2026.hotcrp.com`）提交；author response 为 2026 年 2 月
-  17-21 日，notification 3 月 5 日，会议 6 月 15-19 日在美国科罗拉多州
-  Boulder 举行。错过 11 月就是等一年。
-- **格式红线有明文罚则。** 正文文本不超过 20 页（参考文献除外），使用单栏
+- **每年只有一个 11 月截稿，之后有两轮评审。** PLDI 2027 论文截稿为 2026 年 11 月
+  12 日，经 HotCRP（`pldi2027.hotcrp.com`）提交；author response 为 2027 年 2 月
+  16-18 日，3 月 4 日通知有条件录用，修订版 3 月 23 日截止，4 月 1 日最终录用通知，
+  4 月 15 日 camera-ready，会议 6 月 5-11 日在美国 Atlanta 举行。错过 11 月就是等一年。
+- **格式红线有明文罚则。** 正文文本不超过 20 页（AI Use 小节计入；Data-Availability
+  Statement 与参考文献不计入），使用单栏
   `acmsmall` 版式（10 pt 字号、12 pt 行距），该格式为兼容 PACMPL 而定 ——
   偏离格式的明文后果是 **summary rejection**。
+- **2027 年新增的投稿义务。** 参考文献之前须有 Data-Availability Statement；若用 AI 工具
+  生成代码、证明、数据或测试，正文须有 "AI Use" 小节；机械化证明若为主要贡献，脚本须随
+  论文一并提交；除豁免情形外，须有一位资深作者登记为 reserve reviewer。
 - **有牙齿的 artifact 文化。** artifact evaluation 在论文录用后进行；徽章为
-  Functional、Reusable、Available；Available 徽章要求把完整 artifact 存档到
-  Zenodo 并获得 DOI，而 Zenodo 的版本机制使 artifact 没有 camera-ready
+  Functional、Reusable、Available；Available 徽章要求公开存档（带 DOI 的
+  Zenodo 快照，或 ACM DL），而 Zenodo 的版本机制使 artifact 没有 camera-ready
   截止日期。徽章会印在 PACMPL 文章上。
 - **成文的测量标准。** SIGPLAN Empirical Evaluation Guidelines（Blackburn、
   Hauswirth、Berger、Hicks、Krishnamurthi，2018）给了审稿人一页 checklist：
@@ -44,11 +46,10 @@ venue 转来的作者最常犯的错误：
   审稿人拿起它之前先自己过一遍。
 
 其他已核验事实：double-blind 评审已实行多年；最多 10% 的录用论文可评为
-Distinguished Paper（PLDI 2025 为 89 篇中的 6 篇）；PACMPL 的 APC 为 400 美元
-（SIGPLAN 补贴，无力支付者由 SIGPLAN 代付），且 ACM 自 2026 年 1 月 1 日起
-全面开放获取；领导层逐届轮换（2026：General Chair Bor-Yuh Evan Chang，
-Program Chair Manu Sridharan）。核验日 PLDI 2027 网站仍是占位页 —— 其截稿
-日期属于"待核实"，不能默认为"2026 年 11 月"。
+Distinguished Paper（PLDI 2025 为 89 篇中的 6 篇）；2027 年会议的 APC 为 ACM/SIG 会员
+500 美元、非会员 750 美元，ACM Open 机构作者免付，减免据称很少；领导层逐届轮换（2027：
+General Chair Satish Chandra，Program Chair Zhendong Su）。核验日尚无 PLDI 2028 页面 ——
+其截稿日期属于"待核实"，不能默认为"2027 年 11 月"。
 
 ## 12 个 Skills
 
@@ -84,10 +85,10 @@ Program Chair Manu Sridharan）。核验日 PLDI 2027 网站仍是占位页 —�
   如何读论文、从截稿到 PACMPL 出版的逐阶段管线，以及 Distinguished Paper
   机制。
 - [`pldi-author-response`](skills/pldi-author-response/SKILL.md)：四类意见的
-  分诊（soundness 永远第一）、不引入新贡献的边界，以及五天窗口内可用的
+  分诊（soundness 永远第一）、不引入新贡献的边界，以及短窗口（2027 年为三天）内可用的
   response 骨架。
 - [`pldi-workflow`](skills/pldi-workflow/SKILL.md)：从 11 月截稿倒排计划，
-  并管理长尾：2 月 response、3 月决定、春季 artifact evaluation、6 月报告。
+  并管理长尾：2 月 response、3 月决定与修订、春季 artifact evaluation、6 月报告。
 
 录用之后：
 
@@ -100,7 +101,7 @@ Program Chair Manu Sridharan）。核验日 PLDI 2027 网站仍是占位页 —�
 ## Resources
 
 - [`resources/official-source-map.md`](resources/official-source-map.md)：
-  12 条带日期的官方来源、已核验事实清单与"待核实"登记表。
+  18 条带日期的官方来源、已核验事实清单与"待核实"登记表。
 - [`resources/exemplars/library.md`](resources/exemplars/library.md)：从
   DART（2005）到带徽章的 PACMPL 时代论文（2023）共 5 篇经 venue 核验的
   范文，附常见误归属陷阱。
@@ -122,9 +123,9 @@ Program Chair Manu Sridharan）。核验日 PLDI 2027 网站仍是占位页 —�
 3. **最后一个月：** 关闭 claim ledger、做 related-work 差量审计、组装补充
    材料并完成匿名清扫，最后对照 `pldi-submission` 的 summary-rejection
    分诊表再上传 HotCRP。
-4. **二月：** 在五天窗口内执行 response 剧本 —— soundness 质疑最优先、
+4. **二月：** 在窗口内执行 response 剧本 —— soundness 质疑最优先、
    用章节与行号作引证、绝不引入新贡献。
-5. **录用当周：** 立即启动 artifact 打包（`pldi-artifact-evaluation`），
+5. **有条件录用当周（3 月初）：** 在约三周内完成所要求的修订，同时立即启动 artifact 打包（`pldi-artifact-evaluation`），
    再做 camera-ready 的 diff 式去匿名与 PACMPL 元数据
    （`pldi-camera-ready`），并把六月的报告放进某个人的日历。
 
@@ -135,17 +136,16 @@ Program Chair Manu Sridharan）。核验日 PLDI 2027 网站仍是占位页 —�
 - "期刊版式意味着页数宽松" —— 20 页正文红线的明文后果是 summary
   rejection，与期刊形态无关。
 - "artifact 是可选的加分项" —— 徽章会印在文章上，评估在 notification 之后
-  立即开始，Available 徽章要求 Zenodo 的 DOI 存档而非 GitHub 链接。
+  立即开始，Available 徽章要求带 DOI 的公开存档（Zenodo 或 ACM DL）而非 GitHub 链接。
 - "一张大幅加速表就是评测" —— SIGPLAN 的成文 checklist 要求 claim、对比、
   benchmark 选择理由与方差报告，审稿人会逐条对照。
 
 ## 维护说明
 
-- 上文所有带日期的事实都是 **2026 届的快照**，且多数经由搜索渲染读取（直接
-  抓取被 403 拦截）；在给出任何截稿、页数或徽章建议之前，务必打开当届官方
-  页面。
-- PLDI 2027 的日期、地点与截稿在 2026-07-08 尚未公布，不要把"大约 11 月"
+- 上文所有带日期的事实都是 **2027 届的快照**；在给出任何截稿、页数或徽章建议之前，
+  务必打开当届官方页面。
+- PLDI 2028 的日期、地点与截稿在 2026-12-27 尚未公布，不要把"大约 11 月"
   外推成建议；请查
-  https://conf.researchr.org/home/pldi-2027 与 SIGPLAN announcements 页面。
+  https://conf.researchr.org/series/pldi 与 SIGPLAN announcements 页面。
 - 各届的 chairs、HotCRP 实例、AE 机制、response 窗口与开放获取条款都会轮换
   或演化；易变项清单见 source map。

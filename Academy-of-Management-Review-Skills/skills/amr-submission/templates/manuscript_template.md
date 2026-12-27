@@ -23,7 +23,7 @@ double-spaced pages, excluding references, tables, and figures ("Submitting to A
 > theoretical machinery (construct / process model / reconceptualization); and what
 > scholars can now explain that they could not. No data/results language — there are none.
 
-**Keywords:** [3–6 keywords per journal convention]
+> Keywords: the official AMR pages state no keyword count; enter them in ScholarOne if it asks.
 
 ---
 

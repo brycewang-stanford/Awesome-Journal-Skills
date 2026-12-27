@@ -6,7 +6,7 @@ description: Use when drafting or polishing a World Politics manuscript so it re
 # Writing Style (wp-writing-style)
 
 A World Politics article must read for a **comparative-politics and IR audience that works on other
-cases**, follow the **World Politics house style** (author-date), and respect the word limit. This
+cases**, follow the **World Politics house style** (author/date citations in footnotes), and respect the word limit. This
 skill is about reaching across cases and respecting the format — not about generating claims.
 
 ## When to trigger
@@ -29,12 +29,16 @@ skill is about reaching across cases and respecting the format — not about gen
 
 ## Format to World Politics house style
 
-- **Citations**: author-date per the **World Politics Style Sheet**; keep one consistent style (manage
-  with Zotero/BibTeX). Notes and references **count** toward the word limit.
+- **Citations**: the **World Politics Style Sheet** puts author/date citations **in footnotes**, not in
+  the text (a reference to Arendt is footnoted "Arendt 1973, 45"), with a reference list at the end;
+  it asks that dates not appear in body text. In-text "(Author 2020)" is not house style. In the submitted
+  file the notes follow the text; the journal prints them as footnotes. Notes and references **count** toward the word limit.
 - **Manuscript**: **double spaced**, word count **indicated** on the text.
 - **Anonymize**: World Politics is **triple-blind** — remove bylines and any identifying information;
   remove self-citations where possible; strip identifying file metadata.
 - **Abstract**: **≤ 150 words**, stating question, approach, and findings.
+- **AI use**: disclose any use prominently in the manuscript, with the tool and how it was used; AI help
+  in drafting the text or the reference list is discouraged (see `wp-review-process`).
 
 ## Fit the limits (≤ 12,500 words incl. notes and references; tables/figures/appendixes excluded)
 

@@ -8,7 +8,7 @@ description: Use when running the final pre-submission preflight for the Journal
 The last check before submitting through **Editorial Manager** (`editorialmanager.com/edu`). The things
 that most often sink a Journal of Educational Psychology submission are **broken masking**, **busting the
 word format**, and **incomplete transparency/JARS reporting**. Verify volatile specifics (format numbers,
-policy wording, current editor, portal) on the official APA page first (检索于 2026-06；以官网为准).
+policy wording, current editor, portal) on the official APA page first (检索于 2026-12-27；以官网为准).
 
 ## When to trigger
 
@@ -20,28 +20,48 @@ policy wording, current editor, portal) on the official APA page first (检索�
 
 - **Owner / publisher:** American Psychological Association (APA).
 - **Portal:** **Editorial Manager**, `editorialmanager.com/edu` (Word `.docx`, or LaTeX `.tex` zip + PDF).
+- **Editors:** in transition. **Young-Suk Kim** (UC Irvine) is incoming editor for 2027 and has handled all new
+  submissions in 2026; **Panayiota Kendeou** is outgoing (2021–26). The format limits below were last readable in
+  a February 2025 archive of the guidelines, under Kendeou, so check them on the live page.
 - **Review:** **masked** — both author and reviewer identities are masked.
 - **Length:** manuscripts generally **≤ 12,000 words** (≈ 40 double-spaced pages, **12-pt Times New
-  Roman**), **excluding** references, tables, figures, and appendices.
-- **Abstract:** **≤ 250 words** on a separate page.
+  Roman**), **excluding** references, tables, figures, and appendices. Editors may send an over-length paper
+  back to be shortened and returned **as a new submission**.
+- **Abstract:** **≤ 250 words** on a separate page, followed by **up to five keywords**.
+- **Cover letter:** carries the title and all authors' names and affiliations, and **identifies any masked
+  references** so the editor can see them. Mention badge eligibility here.
 - **Style:** **APA 7th edition** (APA Publication Manual, 7th ed.), double-spaced.
-- **Transparency:** a **Transparency and Openness subsection** stating data, materials, and analysis-code
-  availability with **persistent identifiers** (or justified unavailability).
+- **Transparency:** a **Transparency and Openness subsection at the end of the Method section** stating data,
+  materials, and analysis-code availability with **persistent identifiers** (or that they are not available), and
+  whether or not any work was preregistered. Empirical papers must meet the TOP "disclosure" level.
+- **Author contributions:** the submitting author is asked for every author's **CRediT** roles at submission.
+- **Author note (keep anything identifying out of the masked file):** funding, conflicts of interest, 2–4 sentences on any prior
+  dissemination of the data or findings, and a link to any preprint.
+- **AI use:** APA policy requires generative-AI use in drafting to be **disclosed in the manuscript and cited**;
+  AI used for editing must be disclosed too. Only grammar checkers, citation software, and plagiarism detectors
+  are outside the policy.
+- **Ethics:** state in writing that the sample was treated in line with APA ethical standards (APA supplies a
+  certification form); keep the name of the IRB's institution out of the masked file.
+- **At revision:** a 2–3 sentence **Educational impact and implications statement** in plain English goes after
+  the abstract of the revised manuscript.
 - **Standards:** **JARS** (quantitative/qualitative/mixed) and **JARS-REC**; **preregistration encouraged
   but not mandatory** (disclose status, provide links); **Open Science Badges** (Open Data, Open Data with
   Protected Access, Open Materials, Preregistered, Preregistered+Analysis Plan) available with a signed
   disclosure form.
-- **Fee / open access:** **no submission fee** (verified 2026-06-22; "submitting a manuscript for peer
-  review is free of charge"); peer review is free. Any **post-acceptance open-access / APC** charge is
-  set by APA if you choose OA — confirm the current figure on the APA author pages.
-- **Types:** primary empirical articles; occasional exceptionally important meta-analyses; single-
-  instrument validation studies are typically out of scope.
+- **Fee / open access:** **no submission fee** ("Submitting a manuscript for peer review is free of charge").
+  Optional open access costs an **APC of USD 3,500** across APA subscription journals (APA page as archived
+  2026-11-30), waived at Read and Publish institutions; it must be requested before publication.
+- **Types:** primary empirical articles; **Registered Reports** (two-stage; intervention studies and secondary
+  data analyses especially welcome); **direct replications** (put "A Replication of XX Study" in the subtitle and
+  abstract); occasional exceptionally important meta-analyses; single-instrument validation studies are
+  typically out of scope.
 
 ## Preflight checklist
 
 ### Format & abstract
 - [ ] Body **≤ 12,000 words** (excluding references, tables, figures, appendices)
-- [ ] Abstract **≤ 250 words** on a separate page
+- [ ] Abstract **≤ 250 words** on a separate page; up to five keywords after it
+- [ ] Cover letter with all author names/affiliations and any masked references identified
 - [ ] APA 7th edition, double-spaced, 12-pt Times New Roman; statistics with effect sizes + CIs
 
 ### Masked review (anonymization)
@@ -54,7 +74,9 @@ policy wording, current editor, portal) on the official APA page first (检索�
 - [ ] **Transparency and Openness subsection**: data, materials, analysis code availability + DOIs (or
   justified restriction)
 - [ ] **Analysis code** deposited; reproduces results in a fresh session
-- [ ] **Preregistration** disclosed + linked (if applicable); deviations noted (encouraged, not mandatory)
+- [ ] **Preregistration** status stated either way, linked if any; deviations noted (preregistering is optional, stating it is not)
+- [ ] Generative-AI use, if any (editing included), disclosed in the manuscript and cited
+- [ ] Written statement of compliance with APA ethical standards ready
 - [ ] **JARS / JARS-REC** items complete for the design; participant/context reporting done
 - [ ] Badge disclosure form signed (if applying for Open Science Badges)
 
@@ -89,7 +111,7 @@ Verdict:   ready to upload to Editorial Manager.
 | Abstract 280 words | abstract check | cut to ≤ 250; keep design + effect + implication |
 | Grant number / district name visible | masking check | remove all identifying cues before upload |
 | "Our previous study showed…" | masking check | rephrase self-citations in the third person |
-| "Data available on request" | transparency check | deposit with a DOI or document an access path |
+| No statement on data, materials, or code | transparency check | say where each is, or that it is not available; a DOI deposit is stronger than "on request" |
 | Clustered data, single-level model | rigor check | refit multilevel; report ICC (route to `jedpsych-data-analysis`) |
 
 > Volatile specifics (exact word/abstract limits, portal, current editor, badge wording) change.

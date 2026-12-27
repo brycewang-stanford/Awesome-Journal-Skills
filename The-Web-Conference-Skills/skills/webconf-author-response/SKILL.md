@@ -1,24 +1,27 @@
 ---
 name: webconf-author-response
-description: Use when drafting the Web Conference (WWW) rebuttal inside its one-week window, triaging reviews from the venue's mixed systems/mining/social-science reviewer pool, answering misread-track objections, protecting anonymity, and deciding what can honestly be promised for the camera-ready versus what needs new evidence.
+description: Use when drafting the Web Conference (WWW) rebuttal inside its short window (six days in 2027), triaging reviews from the venue's mixed systems/mining/social-science reviewer pool, answering misread-track objections, protecting anonymity, and deciding what can honestly be promised for the camera-ready versus what needs new evidence.
 ---
 
 # Web Conference Author Response
 
-The 2026 rebuttal window ran November 24 - December 1, 2025 — seven days, scheduled
-over a major holiday week in North America, between the October 7 paper deadline and
-the January 13 notification. Plan writing capacity for that specific week the moment
-the paper goes in. Exact mechanics (length caps, per-review vs. single response,
-revised-PDF permission) were not published in the sources this pack could verify;
-confirm them in the review platform the day reviews arrive, before drafting.
+The 2027 window ran December 15-20, 2026: reviews released and rebuttal due within six
+days, before the January 4, 2027 notification. Plan writing capacity for that
+specific week the moment the paper goes in. Two published mechanics matter. The 2027
+call says the period **includes an interactive discussion between authors and
+reviewers** (the 2026 call ruled that out), and the reviewer guidelines ask for
+questions answerable in a **one-page rebuttal** and tell reviewers to read it within 48
+hours. The exact form (character limits, revised-PDF permission) is not on the public
+pages; confirm it in OpenReview the day reviews arrive. The 2027 dates list no rebuttal
+period for short papers.
 
 ## Read the packet as a track artifact
 
 Web Conference reviews come from a track-scoped pool, and the venue's defining
 property is that neighboring tracks read the same paper differently. A
-recommendation paper reviewed in "User modeling, personalization and recommendation"
-gets offline-metric and baseline questions; the same paper in "Social networks and
-social media" gets construct-validity and user-harm questions. Before answering
+recommendation paper reviewed in "Search, Recommendation, and Retrieval-Augmented AI"
+gets offline-metric and baseline questions; the same paper in "Social Networks and
+Social Media" gets construct-validity and user-harm questions. Before answering
 anything, classify each review:
 
 | Reviewer stance | Diagnostic signal | Response strategy |
@@ -108,11 +111,11 @@ discount automatically.
 
 ## After the window
 
-Nothing can be added between December 1 and the January 13 notification; do not
-email chairs with supplements. If the outcome is rejection, the same cycle still
-offered later routes in 2026 — short papers (November deadlines) closed before
-notification, but the next edition's research tracks and the current edition's
-workshop calls remain; route via `webconf-workflow`.
+Nothing can be added between the end of the discussion (December 20) and the January 4
+notification; do not email chairs with supplements. If the outcome is rejection, the
+same edition's short-paper deadline (November 16) has passed and the workshop-paper
+deadline falls on notification day itself (January 4), so the realistic routes are sibling venues or the next edition;
+route via `webconf-workflow`.
 
 ## Output format
 
@@ -122,5 +125,5 @@ workshop calls remain; route via `webconf-workflow`.
 [New evidence] <small additions only, with source of numbers>
 [Concessions] <what is admitted and how the camera-ready will phrase it>
 [Anonymity check] pass / fail
-[Unverified mechanics] <length cap / format items confirmed in-platform>
+[In-platform mechanics] <length cap / format items confirmed in OpenReview>
 ```

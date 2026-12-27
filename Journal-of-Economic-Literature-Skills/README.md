@@ -9,7 +9,7 @@ English | [简体中文](README.zh-CN.md)
 
 Twelve agent skills for **Journal of Economic Literature (JEL)** survey and review articles. This pack is built for proposal-first synthesis work: choosing a field worth surveying, pitching the article, building a comprehensive literature map, imposing an organizing framework, balancing schools of thought, designing review tables, writing in the JEL voice, handling JEL codes, submission, and revision.
 
-**Official basis checked 2026-06**: see [`resources/official-source-map.md`](resources/official-source-map.md).
+**Official basis checked 2026-12-27**: see [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## Quick Start
 

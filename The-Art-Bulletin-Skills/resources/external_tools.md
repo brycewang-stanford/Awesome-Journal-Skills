@@ -31,7 +31,7 @@ any Art Bulletin–specific policy in [`official-source-map.md`](official-source
   of it carries its own rights claim — clear the **reproduction** you will actually print.
 - **Fair use**: the **College Art Association Code of Best Practices in Fair Use for the Visual Arts**
   is the field-standard reference; it is the **author's responsibility** to determine whether fair use
-  applies. CMOS **chapter 13** covers rights and permissions.
+  applies.
 - **Tracking**: keep a permissions log per figure (rights holder, contact, fee, license scope —
   world rights / print + electronic, edition, term — date granted, and the wording of the required
   **credit line**).
@@ -60,11 +60,12 @@ any Art Bulletin–specific policy in [`official-source-map.md`](official-source
 
 ## 5. Writing, citation & reference management
 
-- **Style**: **The Chicago Manual of Style** (notes / endnotes, **not** author-date), per the CAA
-  Publications Style Guide; citations follow **CMOS chapter 14**. Keep one consistent style.
+- **Style**: **The Chicago Manual of Style, 18th ed.** (notes / endnotes, **not** author-date, no
+  bibliography), per CAA's submission and preparation pages and Publications Style Guide (August 2026). Keep one
+  consistent style.
 - **Reference managers**: Zotero, EndNote, or BibTeX/BibLaTeX with a Chicago **notes** style; Zotero
   is well suited to images, museum objects, and archival items.
-- **Manuscript**: Microsoft Word (12-pt, double-spaced), **endnotes not footnotes**; prepare a
+- **Manuscript**: Microsoft Word (12-pt Times New Roman, double-spaced), **endnotes not footnotes**; prepare a
   **double-blind** manuscript (no author-identifying text or notes) plus a separate cover sheet.
 
 ## 6. Process & portal
@@ -74,11 +75,12 @@ any Art Bulletin–specific policy in [`official-source-map.md`](official-source
 | Submission | **Electronic only** — e-mail (`the.art.bulletin@collegeart.org`) or large-file transfer; **Microsoft Word, not PDF** |
 | Owner / publisher | **College Art Association (CAA)** / **Taylor & Francis (Routledge)** |
 | Review model | **Double-blind** — anonymize text and notes |
-| Article length | **Up to 16,000 words including endnotes** (verify) |
-| Abstract / bio | Abstract **≤ 100 words**; biographical statement **≤ 50 words** (verify) |
-| Illustrations | **Max 20 images** in a single Word file **≤ 10 MB** at submission; high-res supplied on acceptance |
+| Article length | **Up to 16,000 words including endnotes**; no bibliography |
+| Abstract / bio | Abstract **≤ 100 words**; biographical statement **≤ 50 words** |
+| Reviews | Commissioned only; unsolicited reviews not accepted |
+| Illustrations | **Max 20 images** (each file one figure, no composites) in a single Word file **≤ 10 MB** at submission; high-res supplied on acceptance |
 | Permissions | **Author** secures and pays for rights and photography; fair use per CAA code |
-| Open access | Hybrid (T&F **Open Select**); optional **APC** after acceptance (verify) |
+| Open access | Hybrid (T&F **Open Select**); optional **APC** after acceptance; no APC if you do not choose open access |
 
 ## 7. Cautions
 

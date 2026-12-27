@@ -15,7 +15,7 @@ description: Use when anticipating referee and editor objections before submitti
 
 ## Who referees WBER — and what they punish
 
-WBER's review is **single-anonymized** (referees are anonymous; your name is on the title page), and editors (Eric Edmonds and Nina Pavcnik, Dartmouth, 检索于 2026-06；以官网为准) draw on a development-economics referee pool that overlaps heavily with JDE, AEJ: Applied, and the AEA journals. Expect **two referee archetypes** and write for both:
+WBER's review is **single-anonymized** (referees are anonymous; your name is on the title page), with at least two referees from the World Bank and/or outside it (检索于 2026-12-27；以官网为准). The editor (Eric Edmonds, Dartmouth) and co-editors draw on a development-economics referee pool that overlaps heavily with JDE, AEJ: Applied, and the AEA journals. Expect **two referee archetypes** and write for both:
 
 - **The identification referee** — sophisticated about staggered-DiD bias, weak IV, RD manipulation, attrition, spillovers. Punishes asserted exclusion restrictions, TWFE on staggered timing, and overreach beyond the estimand.
 - **The policy/development referee** — asks "so what for development policy?", "does this generalize?", "what about general equilibrium and cost?". Punishes project-report framing and results with no scale-up relevance.
@@ -38,7 +38,7 @@ A paper that satisfies only one archetype is the canonical WBER R&R-or-reject. P
 - **Name the development question and the policy decision** in the first two sentences — give the editor the "why this journal" instantly.
 - **State the contribution as a claim** with a magnitude, and the identification in one line.
 - **Pre-empt the sibling question:** one sentence on why this is WBER, not JDE/World Development/Research Observer.
-- **Note the data/code package** is prepared and the data availability statement is in place.
+- **Note the data/code package** is prepared and the data availability statement is in place. If data are proprietary or cannot be released, the guidelines require you to **say so in this letter at submission**.
 - **Suggest reviewers honestly** (if the portal asks) across both archetypes; flag genuine conflicts.
 - Keep it under a page; do not restate the abstract verbatim.
 

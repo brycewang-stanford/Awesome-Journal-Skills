@@ -45,7 +45,7 @@ Default assumption: unless the user says otherwise, the target is **Nature Geosc
 6. `ngeo-writing-style` — Nature house style, "accessible to non-specialists," calibrated claims
 7. `ngeo-length-management` — fit the 3,000-word Article budget and 4–6 display-item ceiling (do this AFTER content is stable)
 8. `ngeo-cover-letter` — argue broad interest to the in-house editor who triages before review
-9. `ngeo-submission` — final preflight (Editorial Manager files, reporting summary, data/code availability)
+9. `ngeo-submission` — final preflight (tracking-system files, data/code availability, declarations)
 10. `ngeo-referee-strategy` — suggested / excluded referees; pre-empt likely objections
 11. `ngeo-revision` — after the referee reports arrive
 
@@ -60,7 +60,7 @@ Default assumption: unless the user says otherwise, the target is **Nature Geosc
 - "You can't read the main text without the Supplementary" → `ngeo-supplementary`
 - "I'm 800 words over and have seven figures" → `ngeo-length-management`
 - "The editor needs to see why this is cross-disciplinary" → `ngeo-cover-letter`
-- "Submitting tonight; is the Reporting Summary done?" → `ngeo-submission`
+- "Submitting tonight; are the availability statements done?" → `ngeo-submission`
 - "Who should I suggest as a referee?" → `ngeo-referee-strategy`
 - "Three referee reports just landed" → `ngeo-revision`
 
@@ -91,7 +91,7 @@ DATA  data + code availability + Reporting  OPEN      ngeo-submission
       Summary complete
 REFS  suggested / excluded referees named  OPEN      ngeo-referee-strategy
 -----------------------------------------  --------  ---------------------
-all rows CLOSED → ngeo-submission preflight → submit on Editorial Manager
+all rows CLOSED → ngeo-submission preflight → submit via the Nature Portfolio manuscript tracking system
 referee reports arrive → ngeo-revision
 ```
 
@@ -109,6 +109,6 @@ If `ngeo-scope-fit` returns a "specialist / regional" verdict, retarget rather t
 - **Do not** skip `ngeo-scope-fit` — Nature editors desk-reject the majority of submissions before review on interest grounds; a wrong-venue manuscript wastes a cycle
 - **Do not** run `ngeo-length-management` before content is stable — you will cut load-bearing evidence or uncertainty
 - **Do not** let the Supplementary Information become a dump the main text silently depends on
-- **Do not** treat data/code availability and the Reporting Summary as afterthoughts — they gate acceptance, not just submission
+- **Do not** treat data/code availability as an afterthought
 
-> Durable norms only. Verify current word/display-item/reference limits, content types, formats, and policies on the official Nature Geoscience author pages (Checked: 2026-07-16).
+> Durable norms only. Verify current word/display-item/reference limits, content types, formats, and policies on the official Nature Geoscience author pages (re-verified 2026-12-27).

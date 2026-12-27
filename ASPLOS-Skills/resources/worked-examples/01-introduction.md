@@ -8,7 +8,7 @@
 # Worked Example: Surviving the Two-Page Rapid Review (before → after)
 
 ASPLOS 2027 screens every submission with a **rapid review round that reads only the
-first two pages** (CFP, checked 2026-07-08). That mechanic dictates the rewrite below:
+first two pages** (CFP, re-read 2026-12-27). That mechanic dictates the rewrite below:
 by the end of page two, a screener must know (a) the cross-layer problem, (b) the
 insight that couples hardware and software, (c) the mechanism, and (d) the headline
 evidence with its methodology class (simulator, FPGA, or real silicon) named honestly.

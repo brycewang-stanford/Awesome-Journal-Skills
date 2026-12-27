@@ -22,8 +22,8 @@
 迁移**的论证、按其自身方法标准辩护的研究设计、面向 SAGE Track 的**匿名化**准备，以及一份**存入 CPS
 Dataverse 的复制材料包**——对定量论文而言，它是最终录用的前置条件。
 
-**官方依据核对于 2026-06。** 易变细节（现任主编、确切字数上限、费用、政策措辞、投稿平台）均标注
-**（检索于 2026-06；以官网为准）** 或 **待核实**，须在 SAGE 官方作者页面确认。
+**官方依据重新核对于 2026-12-27**（SAGE 实时页面拒绝自动读取，故经搜索呈现与 2024 年 12 月存档核对）。
+易变细节（现任主编、确切字数上限、费用、政策措辞、投稿平台）须在 SAGE 官方作者页面确认。
 
 ---
 
@@ -37,16 +37,16 @@ CPS 的约束不同于综合性旗舰刊或国际关系刊：
 | 看重             | 能跨地区/政体类型**迁移的可携带机制**                                 | 没有比较论断的单一案例区域研究不合适                        |
 | 方法             | 定量、定性、形式理论、实验、多方法——各按其自身标准评判               | 不要把单一模板硬套到每篇论文上                              |
 | 出版方           | **SAGE 出版社**（自 1968 年）                                         | 通过 **SAGE Track（ScholarOne）** 投稿                      |
-| 评审模式         | **匿名**同行评审                                                      | 正文匿名化；身份信息放在单独的标题页                        |
+| 评审模式         | **双向匿名**；“修改”或“录用”决定须有三份独立评审                      | 正文匿名化；身份信息放在单独的标题页                        |
 | 篇幅             | 论文**最多 11,000 词**；参考文献、表格、图形**不计入**                | 把篇幅花在图表上；正文保持紧凑                              |
-| 摘要             | **非结构化，约 150 词**                                               | 不是结构化摘要                                             |
+| 摘要             | **非结构化，150 词**，另附至少 2 个关键词                             | 不是结构化摘要                                             |
 | 体例             | **APA 式作者–年份**参考文献（SAGE 体例）                              | 非 APSA/Chicago；正文引用与文献表须一致                     |
 | 标识符           | **投稿作者须提供 ORCID**                                              | 投稿前在 SAGE Track 关联                                    |
-| 透明度           | **CPS Dataverse** 复制材料存放；须有**数据可得性声明**                | 定量论文的最终录用以材料存放为前置条件                      |
-| 预注册           | **可选**：匿名预分析计划作为补充材料                                  | 鼓励而非强制；标明已注册 vs. 探索性分析                     |
+| 透明度           | **CPS Dataverse** 复制材料存放；标题页须有**数据可得性声明**          | 定量论文的最终录用以材料存放为前置条件                      |
+| 预注册           | **可选**：匿名预分析计划作为补充材料                                  | 允许而非强制；标明已注册 vs. 探索性分析                     |
 
 未直接确认的条目在
-[`resources/official-source-map.md`](resources/official-source-map.md) 中标为 **待核实**。**请以官网为准。**
+[`resources/official-source-map.md`](resources/official-source-map.md) 中单独标出。**请以官网为准。**
 
 ---
 
@@ -121,7 +121,7 @@ cps-rebuttal
 | `cps-research-design`          | 辩护研究设计——跨国面板、案例比较、实验、多方法                              |
 | `cps-data-analysis`            | 比较数据的陷阱、推断、稳健性、由理论驱动的异质性                            |
 | `cps-tables-figures`           | 自洽、便于比较解读的图表；SAGE 出版规格                                     |
-| `cps-writing-style`            | CPS 行文弧线、11,000 词上限、约 150 词摘要、APA 作者–年份参考文献           |
+| `cps-writing-style`            | CPS 行文弧线、11,000 词上限、150 词摘要、APA 作者–年份参考文献           |
 | `cps-transparency-and-data`    | CPS Dataverse 材料包、数据可得性声明、定性透明度                            |
 | `cps-review-process`           | 案头筛选、匿名评审、决定类别、比较学者看重什么                              |
 | `cps-submission`               | SAGE Track 投稿前检查（匿名化、字数、ORCID、摘要、数据可得性声明）          |
@@ -130,7 +130,7 @@ cps-rebuttal
 ### 资源
 
 - [`resources/external_tools.md`](resources/external_tools.md) — 比较政治数据源（V-Dem / Polity / CSES / Manifesto Project / QoG / ACLED / UCDP / Correlates of War）与 R / Stata / Python 及定性/CAQDAS 工具
-- [`resources/official-source-map.md`](resources/official-source-map.md) — 支撑每条事实的官方 SAGE / CPS 链接，未核实条目标 待核实
+- [`resources/official-source-map.md`](resources/official-source-map.md) — 支撑每条事实的官方 SAGE / CPS 链接，未核实条目单独列出
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) — 经核实的真实 CPS 论文，按子领域 × 方法组织，附姊妹刊勿误标清单
 - [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) — CPS 风格引言的 改前→改后 示范（虚构教学例）
 - [`resources/code/`](resources/code/) — 可复现的 Stata + Python 因果推断骨架（2026-06 内置）
@@ -141,7 +141,7 @@ cps-rebuttal
 
 - 不替你写出可直接投稿的稿件
 - 不模拟任何特定主编或评审的口味
-- 不断言易变元数据（现任主编与任期、确切字数、费用/APC、政策措辞）——请以官网为准；未核实项标 待核实
+- 不断言易变元数据（现任主编与任期、确切字数、费用/APC、政策措辞）——请以官网为准；未核实项单独列出
 - 不替你判断你的问题是否具有真正的比较杠杆——那是研究者自己的判断
 
 ---

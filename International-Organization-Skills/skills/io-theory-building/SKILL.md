@@ -35,7 +35,7 @@ across the international level, scope conditions, and observable implications.
 - Keep assumptions **transparent and motivated**; flag which equilibria are robust to which assumptions.
 - Translate equilibrium predictions into **comparative statics** a reader can test or recognize in
   international politics.
-- Note: IO **verifies proofs of formal models before final acceptance** — write proofs to be checked
+- Note: IO requires **complete proofs at initial submission** and **verifies them before final acceptance** — write proofs to be checked
   (complete, in an appendix), not gestured at.
 
 ### Constructivist / ideational / interpretive paper

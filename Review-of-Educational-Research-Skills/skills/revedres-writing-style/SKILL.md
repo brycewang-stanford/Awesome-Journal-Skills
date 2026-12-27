@@ -34,10 +34,11 @@ The opening should, in order:
 - **Steelman before critiquing.** Give each perspective its strongest case before its limits.
 - **Critical, not neutral.** RER wants *critical* synthesis: judge the field's methods and assumptions, name what it gets wrong, and label your own read.
 
-## RER house style (检索于 2026-06；以官网为准)
+## RER house style (检索于 2026-12-27；以官网为准)
 
 - **APA 7th edition** throughout — citations, references, headings, tables, figures, and bias-free language.
-- **Abstract ≤ 150 words**, with keywords; written as a *review* abstract (question → corpus/method → what the synthesis shows → implications), not a single-study abstract.
+- **Length:** no more than **65 pages (or 15,000 words)**, including tables, figures, appendices, notes, and references.
+- **Abstract ≤ 150 words**, with 3 to 5 keywords; written as a *review* abstract (question → corpus/method → what the synthesis shows → implications), not a single-study abstract.
 - **Masked manuscript**: a blinded title page in the main file; no identifying self-references in the body (anonymize only limited-circulation self-citations — keep ordinary published self-citations visible). See `revedres-submission`.
 - Microsoft Word (not PDF); separate unblinded title page with APA-7 Author Note; Author Bios.
 

@@ -37,11 +37,11 @@ Verify any JAAR-specific policy in [`official-source-map.md`](official-source-ma
 - **Zotero** (with ATLA / library connectors), EndNote, BibTeX — but note JAAR uses **in-text
   author-date** citations, **not** footnote citations; footnotes are for substance only
 - Build an **alphabetized, year-keyed reference list** per the JAAR style sheet
-- Fallback for unaddressed issues: **Chicago Manual of Style** (confirm the current edition the live
-  style sheet cites — the downloadable sheet references the 15th edition; 待核实)
+- Page form is a comma, `(Wolf 1996, 33)`; the current sheet otherwise follows the **Chicago Manual of
+  Style, 18th edition**, so a Chicago 18 author-date style is the right starting point
 
 ## 5. Writing & manuscript prep
-- Word processor producing **.docx**; prepare an **anonymized main document** + a separate **title page**
+- Word processor (the upload page lists .doc, .rtf, and .ps; LaTeX is discouraged); prepare an **anonymized main document** + a separate **title page**
   for double-blind review
 - House conventions: **gender-neutral language**, **serial (Oxford) comma**, **italicize foreign words**
 - Abstract **≤ 150 words**; article roughly **8,000–12,000 words including references and footnotes**
@@ -56,14 +56,14 @@ Verify any JAAR-specific policy in [`official-source-map.md`](official-source-ma
 | Submission portal | **ScholarOne / Manuscript Central**, `mc.manuscriptcentral.com/jaarel` |
 | Owner / publisher | **American Academy of Religion (AAR)** / **Oxford University Press** |
 | Review model | **Double-blind (double-anonymous)** |
-| Length | **~8,000–12,000 words** incl. references + footnotes (待核实 exact range) |
+| Length | **~8,000–12,000 words** incl. references + footnotes ("roughly") |
 | Abstract | **≤ 150 words** |
-| Citations | **In-text author-date**; footnotes substantive only; CMOS fallback |
+| Citations | **In-text author-date**; footnotes substantive only; comma before page, `(Wolf 1996, 33)` |
 | Framing gate | Must address **broad and fundamental interest to the study of religion** or be returned to reframe |
 | Book reviews | **Commissioned only**; no unsolicited reviews; none from graduate students |
 
 ## 8. Cautions
-1. **Verify volatile specifics** (editors/term, exact length, CMOS edition, OA APC) on the official
+1. **Verify volatile specifics** (editors, length, style sheet, OA APC) on the official
    OUP/AAR pages — they change; unverified items are marked 待核实.
 2. **Reframe for broad significance** before submitting — subfield-only framing is returned pre-review.
 3. **Use in-text author-date citations**, not footnote citations — the most common JAAR style error.

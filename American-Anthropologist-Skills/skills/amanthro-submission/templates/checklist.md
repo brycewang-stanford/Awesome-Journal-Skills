@@ -11,7 +11,8 @@ wording) on the official AA / Wiley author pages and Research Exchange before su
 
 - [ ] The contribution matters to anthropology **broadly**, not only the home subfield
 - [ ] The right **section** is chosen (Research Article / Essay / Commentary / Interview / Review Essay /
-      Vital Topics Forum / World / Public / Multimodal Anthropologies)
+      World / Public / Multimodal Anthropologies; Vital Topics Forum and special-section proposals are
+      currently **not accepted**)
 - [ ] Distinguished from AAA siblings (not *American Ethnologist*, *Cultural Anthropology*, or
       *Current Anthropology* with its CA✩ comments format)
 - [ ] Confirmed against the current AA aims & scope
@@ -28,7 +29,8 @@ wording) on the official AA / Wiley author pages and Research Exchange before su
 
 - [ ] No author names, affiliations, or acknowledgments in the manuscript body
 - [ ] **File name** carries no author/institution information
-- [ ] Self-citations neutral ("the author (2019)"), never "our earlier study"
+- [ ] Self-citations written as "(Author 2019, 13)", never "our earlier study", and your own works left
+      out of the reference list entirely at this stage
 - [ ] Document file properties/metadata scrubbed of author identifiers
 - [ ] Separate (non-anonymous) **title page** prepared as a distinct file
 
@@ -52,7 +54,7 @@ wording) on the official AA / Wiley author pages and Research Exchange before su
 ## 6. Figures, media & permissions
 
 - [ ] Each exhibit is self-contained (caption, labels, source, date/place) and **argues**, not decorates
-- [ ] **Alt text** provided for figures; color encoding legible in grayscale where meaning depends on it
+- [ ] **Alt text**, image descriptions, and captions listed at the end of the manuscript, after the references; color encoding legible in grayscale where meaning depends on it
 - [ ] **Permissions/credits** secured for archival, museum, and others' images/media
 - [ ] People depicted **consented** to that use; identifiers handled per consent
 - [ ] Sacred/heritage materials and ancestral remains handled per community authority (some withheld)
@@ -64,13 +66,15 @@ wording) on the official AA / Wiley author pages and Research Exchange before su
 - [ ] **Anonymization** strategy protects vulnerable/criminalized interlocutors; limits stated
 - [ ] **Heritage / NAGPRA / repatriation** obligations met for remains, objects, and biological samples
 - [ ] Competing obligations (to people, communities, scholarship, profession) weighed and explained
-- [ ] **Ethics statement** included in the submission
+- [ ] Consent, approval, and anonymization described in the manuscript (AA's author page does not ask for
+      a separate ethics-statement file)
 
 ## 8. Portal & files (Research Exchange)
 
 - [ ] Submitted via **Research Exchange**; correct article/section type selected
 - [ ] **ORCID** ready for the corresponding author
-- [ ] Original, unpublished, not under review elsewhere; preprint status checked vs. Wiley policy
+- [ ] Original, unpublished, not under review elsewhere; any preprint is
+      in AAA's Open Anthropology Research Repository (Wiley's record for AA: "Does Not Accept Preprints")
 - [ ] No submission/publication fee due (OnlineOpen APC only if choosing open access)
-- [ ] Files staged: anonymized manuscript + separate title page + figures + ethics statement + any forms
+- [ ] Files staged: anonymized manuscript + separate title page + figures + any forms the portal requests
 - [ ] Within portal file-size and file-type limits

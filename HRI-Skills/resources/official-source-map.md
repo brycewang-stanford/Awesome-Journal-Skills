@@ -1,24 +1,33 @@
 # Official Source Map - ACM/IEEE HRI
 
-Access date: 2026-07-09
+Access date: 2026-07-09. The HRI 2027 calls and author pages, the HRI 2026 full-papers call and the
+SIGCHI event pages **re-verified 2026-12-27** by direct fetch.
+
+**Edition status, checked 2026-12-27.** HRI 2027 (22nd edition, Santa Clara, March 8-12, 2027) is the
+latest published call, and **its full-paper deadline has passed** (abstract September 11, 2026; paper
+September 18, 2026). The next edition is **HRI 2028 in Sapporo, Japan, March 13-17, 2028** (SIGCHI
+event page), but https://humanrobotinteraction.org/2028/ returns HTTP 404: **no HRI 2028 call,
+deadline or format is published**. The rules below and in the machine-readable block are the HRI 2027
+rules. Do not project the September dates onto HRI 2028.
 
 This map records the official and cross-check sources used for HRI-specific facts in this
 pack. HRI is the **ACM/IEEE International Conference on Human-Robot Interaction**, the flagship
 *interdisciplinary* venue for human-robot interaction, dual-sponsored by ACM (SIGCHI and the AI
-SIG) and IEEE (Robotics and Automation Society). Its five-track full-paper model, two-phase
-double-blind review with rebuttal, page budget, and human-subjects expectations are decided per
-edition. Reopen the current-cycle full-papers call, the Overview of Review Process page, the
-Reviewer Guidelines, and the ACM/IEEE author kits before giving submission-ready advice.
+SIG) and IEEE (Robotics and Automation Society). Its five-track full-paper model, double-blind
+review with rebuttal, page budget, and human-subjects expectations are decided per
+edition. Reopen the current-cycle full-papers call, the reviewer guidelines, and the author pages
+before giving submission-ready advice.
 
 ## Access method note
 
-Direct fetches of `humanrobotinteraction.org`, `dl.acm.org`, and `ieeexplore.ieee.org`
-returned **HTTP 403** from the verification gateway on 2026-07-09 (the same egress block seen
-when verifying other ACM/IEEE venues; a WebFetch of the HRI 2026 full-papers page returned 403
-Forbidden). Official pages were therefore read through **search-engine renderings of the exact
-URLs** and cross-checked against the ACM Digital Library HRI proceedings, IEEE Xplore, dblp
-(`db/conf/hri`), the IEEE-RAS conference listing, and the conference's own social announcements.
-Facts that could not be pinned to at least two independent surfaces are labeled **待核实**.
+**Updated 2026-12-27:** `humanrobotinteraction.org` and `sigchi.org` now answer a direct `curl` fetch
+(HTTP 200), so the 2027 facts are read first-hand. `dl.acm.org`, `ieeexplore.ieee.org`, `dblp.org` and
+`ieee-ras.org` were not re-read for this pack and keep their 2026-07-09 date.
+
+On 2026-07-09 direct fetches returned **HTTP 403**, so official pages were read through
+**search-engine renderings of the exact URLs** and cross-checked against the ACM Digital Library, IEEE
+Xplore, dblp and IEEE-RAS. That method produced a "mandatory" video figure and the wrong template
+options; both are corrected below. Facts that could not be pinned down are labeled **待核实**.
 
 > Name-collision warnings. **THRI** (ACM *Transactions on Human-Robot Interaction*) and the
 > older **JHRI** (*Journal of Human-Robot Interaction*) are journals, **not** this conference —
@@ -32,67 +41,99 @@ Facts that could not be pinned to at least two independent surfaces are labeled 
 
 | # | Source URL | What it verifies | Access date |
 |---|---|---|---|
-| 1 | https://humanrobotinteraction.org/2026/full-papers/ | HRI 2026 full-papers call: five tracks, 8-page acmart budget (incl. figures, excl. references), double-blind, abstract 22 Sep 2025 / paper 30 Sep 2025 AoE, PCS portal | 2026-07-09 |
-| 2 | https://humanrobotinteraction.org/2026/overview-of-review-process/ | Two-phase review; initial desk check + track changes; 1AC/2AC assignment; 3 external reviewers; rebuttal; online discussion; PC meeting | 2026-07-09 |
-| 3 | https://humanrobotinteraction.org/2026/full-paper-reviewer-guidelines/ | Contribution-type reviewing; five subcommittees (User Studies may split); favor impactful-but-flawed over polished-but-minor; reviewer form fields | 2026-07-09 |
-| 4 | https://humanrobotinteraction.org/2026/ | HRI 2026 (21st edition), theme "HRI Empowering Society," Edinburgh, Scotland, UK, 16-19 March 2026 | 2026-07-09 |
-| 5 | https://humanrobotinteraction.org/2026/late-breaking-reports/ | Late-Breaking Reports: 2-4 pages excl. references; early-stage work; deadline 8 Dec 2025 | 2026-07-09 |
-| 6 | https://humanrobotinteraction.org/2026/alt-hri/ | alt.HRI: bold/unconventional work, up to 8 pages excl. refs, papers/videos/pictorials, double-blind, deadline 17 Oct 2025 AoE; companion proceedings | 2026-07-09 |
-| 7 | https://dl.acm.org/doi/proceedings/10.1145/3757279 | HRI '26 proceedings in the ACM Digital Library (21st ACM/IEEE HRI) | 2026-07-09 |
-| 8 | https://www.ieee-ras.org/conferences-workshops/financially-co-sponsored/hri | IEEE-RAS financially co-sponsored listing: confirms ACM/IEEE dual sponsorship; accepted papers in ACM DL and IEEE Xplore | 2026-07-09 |
-| 9 | https://dblp.org/rec/conf/hri/RobinetteLAHW16.html | dblp record for a verified HRI conference full paper (Robinette et al., HRI 2016) used in the exemplars library | 2026-07-09 |
-| 10 | https://sigchi.org/events/hri-2027/ + https://humanrobotinteraction.org/ | HRI 2027 (22nd edition), Santa Clara, California, USA, 8-12 March 2027 — the live next cycle as of the access date | 2026-07-09 |
+| 1 | https://humanrobotinteraction.org/2027/full-papers/ | HRI 2027 full-papers call: dates, five tracks, page limit, template, supplementary-material rules, ethics statement, AI policy, open-access charges, desk-reject reasons | 2026-12-27 (direct fetch) |
+| 2 | https://humanrobotinteraction.org/2027/authorship-and-anonymization/ | HRI 2027 anonymization checklist, posting online, authorship changes after acceptance | 2026-12-27 (direct fetch) |
+| 3 | https://humanrobotinteraction.org/2027/reviewer-guidelines/ | HRI 2027 review steps, 1AC/2AC roles, rating scale, acceptance rate, "slightly flawed, impactful" guidance | 2026-12-27 (direct fetch) |
+| 4 | https://humanrobotinteraction.org/2027/thri-revision-option-process/ | THRI Revision Option for promising rejected papers | 2026-12-27 (direct fetch) |
+| 5 | https://humanrobotinteraction.org/2027/studies-with-human-participants/ | Methodology reporting and ethical approval statement | 2026-12-27 (direct fetch) |
+| 6 | https://humanrobotinteraction.org/2027/ and https://humanrobotinteraction.org/2027/organizers/ | HRI 2027 home, dates, theme, organizers | 2026-12-27 (direct fetch) |
+| 7 | https://humanrobotinteraction.org/2027/short-contributions/ , https://humanrobotinteraction.org/2027/alt-hri/ , https://humanrobotinteraction.org/2027/late-breaking-reports/ , https://humanrobotinteraction.org/2027/videos-demos/ , https://humanrobotinteraction.org/2027/student-design-competition/ | The other HRI 2027 tracks and their deadlines | 2026-12-27 (direct fetch) |
+| 8 | https://humanrobotinteraction.org/2027/registration-information/ | Author registration deadline, coverage and fees | 2026-12-27 (direct fetch) |
+| 9 | https://sigchi.org/events/hri-2027/ and https://sigchi.org/events/hri-2028/ | HRI 2027 and HRI 2028 dates and places | 2026-07-09 (2027 page); both read 2026-12-27 (direct fetch) |
+| 10 | https://humanrobotinteraction.org/2026/full-papers/ | HRI 2026 full-papers call (previous cycle) | 2026-07-09; re-read 2026-12-27 (direct fetch) |
+| 11 | https://humanrobotinteraction.org/2026/overview-of-review-process/ , https://humanrobotinteraction.org/2026/full-paper-reviewer-guidelines/ , https://humanrobotinteraction.org/2026/ | HRI 2026 review overview, reviewer guidelines and home page | 2026-07-09 |
+| 12 | https://dl.acm.org/doi/proceedings/10.1145/3757279 | HRI '26 proceedings in the ACM Digital Library (21st ACM/IEEE HRI) | 2026-07-09 |
+| 13 | https://www.ieee-ras.org/conferences-workshops/financially-co-sponsored/hri | IEEE-RAS financially co-sponsored listing: confirms ACM/IEEE dual sponsorship; accepted papers in ACM DL and IEEE Xplore | 2026-07-09 |
+| 14 | https://dblp.org/rec/conf/hri/RobinetteLAHW16.html | dblp record for a verified HRI conference full paper (Robinette et al., HRI 2016) used in the exemplars library | 2026-07-09 |
 
-## Verified 2026 facts used in skills
+## Verified HRI 2027 facts used in skills
 
-- **HRI 2026 is the 21st ACM/IEEE International Conference on Human-Robot Interaction**, theme
-  **"HRI Empowering Society,"** held in **Edinburgh, Scotland, UK, 16-19 March 2026**. As of the
-  2026-07-09 access date this edition has **already concluded**, so the live *next* full-paper
-  target is **HRI 2027** (source 4, 10).
-- **HRI 2026 full-paper calendar:** mandatory **abstract deadline 22 September 2025** (required
-  for every full paper), **paper submission 30 September 2025**, both 23:59 AoE; **rebuttal due
-  ~12 November 2025 AoE**; decisions in **December 2025**; **camera-ready ~9-12 January 2026**
-  (待核实 exact camera-ready date). Submitted via **Precision Conference Solutions (PCS)** at
-  `new.precisionconference.com` (sources 1, 2).
-- **Five full-paper tracks**, each mapped to one review subcommittee by contribution type:
-  **User Studies, Technical, Design, Theory and Methods, Systems.** Each paper is assigned to
-  exactly one track/subcommittee; **User Studies** typically receives the most submissions and may
-  be split. Reproducibility studies are directed to the **User Studies** track (sources 1, 3).
-- **Page budget: up to 8 pages**, including figures, **excluding references**; over-length is a
-  desk-reject ground. **Template: the ACM Primary Article Template (`acmart`)** in anonymous review
-  mode; the review-copy class options (e.g. `manuscript,review,anonymous`) and exact
-  `acmart` revision are **待核实 per cycle** (a secondary rendering also referenced "IEEE
-  Proceedings specifications," consistent with dual sponsorship — verify the current author kit)
-  (source 1).
-- **Review is double-blind and two-phase:** an initial PC-chair/track-chair/AC desk check
-  (desk rejections + track reassignment), then each paper goes to **one 1AC and one 2AC** with
-  **three external reviewers**; authors get a **rebuttal**; then online discussion among reviewers
-  and a **program-committee meeting** where final decisions are made. Every aspect of a submission
-  must be anonymized; violations lead to desk rejection (sources 2, 3).
-- **Human-subjects governance:** by submitting, authors accept ACM Publications Policies,
-  including ACM's **Policy on Research Involving Human Participants and Subjects**; alleged
-  violations can lead to full retraction and other penalties (source 3).
-- **Dual publication:** accepted papers appear in **both the ACM Digital Library and IEEE
-  Xplore**, reflecting the ACM/IEEE co-sponsorship (source 8).
-- **Selectivity:** HRI is highly selective. HRI 2025 accepted **100 of 400** full-paper
-  submissions (**25%**); HRI 2024 accepted **87 (~24.7%)** (reported via HRI community/press
-  renderings; treat exact counts as reported, not primary — 待核实 to the official program).
-- **Best-paper awards are given per track** (e.g., HRI 2018 awarded best full paper in HRI User
-  Studies, Technical Advances, Design, and Theory and Methods; HRI 2026 announced per-track winners
-  including User Studies and Theory) (sources 3, 4).
+- **HRI 2027 is the 22nd edition**, theme **"Innovative HRI"**, **Santa Clara, California, USA,
+  March 8-12, 2027** (sources 6, 9).
+- **Full-paper calendar (source 1), all 23:59 AoE:** abstract **September 11, 2026** (required;
+  complete title, abstract and author list, placeholders are deleted); paper **September 18, 2026**;
+  review notification October 28; rebuttal due **November 3**; decisions **November 30, 2026**;
+  camera-ready **December 18, 2026**. Submitted through **PCS** (`new.precisionconference.com`).
+- **Five full-paper tracks:** **User Studies, Technical, Design, Theory and Methods, Systems.** Each
+  paper goes to the subcommittee of its track. Authors name a track and an optional second choice with
+  the abstract; the program committee may suggest a change, but the final choice is the authors' by
+  the paper deadline. Reproducibility studies go to **User Studies**, which has subthemes. Clarifying or
+  incremental work is pointed to Short Contributions (sources 1, 7).
+- **Page budget: up to 8 pages**, including figures, **excluding references**; longer papers are
+  desk-rejected (source 1). Reviewers are told not to mark down a shorter paper (source 3).
+- **Template:** ACM Proceedings format, **`sigconf` double column, US letter, PDF**. The call says not
+  to use the SIGCHI format or the `manuscript,screen,review` class that the ACM Overleaf project sets
+  by default (source 1).
+- **Double-blind (sources 1, 2).** Any violation in the paper, artifacts or supplement means desk
+  rejection. Remove author and institution names from the cover, acknowledgments, body and metadata;
+  cite your own work un-anonymized in the third person; remove logos and institutional attire from
+  images and videos as much as possible. **Robots and study-setup pictures generally need not be
+  anonymized, even if the robot identifies the group.** Authors are asked **not to post the paper
+  online (own website, arXiv) until the final notification date**.
+- **Supplementary material is optional (source 1).** Up to three files. A **video is "not
+  mandatory"**: at most 3 minutes and 300 MB, MPG/MPEG/MP4, anonymized. **Appendices must not be in the
+  main document**, and may not carry additional analysis or results or get around the 8 pages; that is
+  a desk-reject ground. Artifacts need a text file on clearance and release. (HRI 2026 allowed a
+  1-minute, 100 MB video, also not mandatory: source 10.)
+- **Ethics (sources 1, 5).** Papers with human participants must include an **ethical approval
+  statement** (or explain why there was no review), report consent and, for children, assent, and
+  describe demographics, sampling, data collection, environment, any Wizard-of-Oz setup and the robot.
+  Institution names are anonymized for review. ACM's human-participants policy applies.
+- **Generative AI (source 1).** ACM policy: help with writing is allowed and needs no disclosure; AI
+  used in the research is described in detail in the methods section; AI cannot be an author. A
+  submission that is primarily AI-generated can be desk-rejected.
+- **Review steps (sources 1, 3).** The Track Chair assigns a 1AC, who finds three external reviewers.
+  The 1AC writes a meta-review with an initial recommendation, and the reviews go to the authors. The
+  **rebuttal is a self-contained text box of up to 5000 characters, with no links**, meant to clear up
+  misunderstandings, not to add major revisions. Discussion follows. A **2AC is assigned only then**
+  and writes an overall review; the program committee meeting decides. Ratings are on a 5-point scale.
+  Reviewers are told to recommend rejection when a paper needs new data, new analysis or major
+  restructuring. The acceptance rate is "typically around 25%".
+- **THRI Revision Option (source 4).** The program committee may nominate a few promising rejected
+  papers (typically 5-10 a year) for revision and submission to the journal THRI. Authors must opt in
+  on the submission form, and have 30 days to accept a nomination. The page says the option exists
+  "in years where ACM is the primary sponsor", so do not assume it for HRI 2028.
+- **Accessibility (source 1).** Authors are asked to mark up headings with the template styles, give a
+  text description for every figure, not rely on colour alone, use real tables and equations rather than
+  images, and set the document metadata (without author identity during review).
+- **Reviewing duty (source 1).** Authors of a submission are expected to review 3-4 papers between
+  them.
+- **After acceptance (sources 1, 2, 8).** No adding, removing or reordering authors; title changes only
+  until camera-ready. At least one author registers per paper by February 8, 2027; one full
+  registration covers up to two publications, a student one covers one.
+- **Open access (source 1).** ACM is fully open access. Outside ACM Open institutions, the 2027 charge is
+  **$500 for ACM/SIG members and $750 for non-members**; SIGCHI offers a hardship waiver.
+- **Publication:** accepted full papers appear in the ACM proceedings (source 1); the IEEE-RAS listing
+  gives both the ACM Digital Library and IEEE Xplore (source 13).
 
-## Companion / short tracks (verify each cycle)
+## Other HRI 2027 tracks (source 7; verify each cycle)
 
-- **alt.HRI** — bold, creative, unconventional or subversive work; up to 8 pages excl. refs;
-  papers, videos, and pictorials; double-blind; **deadline 17 Oct 2025 AoE**; published in the
-  **companion proceedings** and presented orally (source 6).
-- **Late-Breaking Reports (LBR)** — early-stage results/new ideas, **2-4 pages excl. refs**;
-  **deadline 8 Dec 2025**; entry point for newcomers (source 5).
-- **Interactivity / Videos & Demos** and the **Student Design Competition** — **deadline
-  8 Dec 2025** (announced together with LBR). At least one author must register for the papers to
-  appear in the proceedings/program (source 5 and conference announcements).
-- **Workshops + Tutorials** and the **HRI Pioneers Workshop** (21st edition, held 16 Mar 2026)
-  run alongside the main program; **Industry Day / Industry White Papers** run on the workshop day.
+- **Short Contributions** (datasets, code, replication): 4 pages excluding references, October 1, 2026.
+- **alt.HRI:** papers up to 8 pages excluding references, or pictorials; October 1, 2026. It no longer
+  takes videos.
+- **Videos & Demos** and **Student Design Competition:** November 20, 2026.
+- **Late-Breaking Reports (LBR):** 2-4 pages excluding references, no appendices, December 8, 2026;
+  notification January 13, 2027.
+- **Workshops and Tutorials** (October 5), **Industry White Papers** (October 10) and the **HRI
+  Pioneers** workshop (October 18, 2026) run on their own timelines.
+
+## Previous cycle: HRI 2026 (historical)
+
+- 21st edition, theme "HRI Empowering Society," Edinburgh, March 16-19, 2026. Abstract 22 September
+  2025, paper 30 September 2025 AoE; rebuttal about 12 November 2025 (sources 10, 11).
+- Reported selectivity: HRI 2025 accepted 100 of 400 full papers (25%) and HRI 2024 accepted 87 (about
+  24.7%), from secondary renderings — treat exact counts as reported.
+- Best-paper awards are given per track (source 11 and conference announcements).
 
 ## No editor-in-chief; no journal continuity
 
@@ -102,16 +143,44 @@ appointed with ACM SIGCHI / the AI SIG and IEEE-RAS. Proceedings are conference 
 standing journal); do **not** confuse the conference with **THRI** (ACM Transactions on Human-Robot
 Interaction) or the legacy **JHRI**, which are journals.
 
-## Still cycle-volatile (verify every year)
+## Still cycle-volatile (verify every year; list re-checked 2026-12-27)
 
-- All dates and AoE cutoffs; whether the abstract-then-paper two-step and its one-week gap persist.
-- Exact page budget, which `acmart` revision/class options are required, and whether an
-  ACM-vs-IEEE author kit distinction applies for camera-ready (**待核实**).
-- The exact list and naming of the five tracks and how User Studies is split into subcommittees.
-- Rebuttal length/format and whether new results may be referenced in a rebuttal (**待核实**).
-- Whether a given edition runs a formal reproducibility/artifact-badge track and, if so, which ACM
-  badges are offered (HRI's artifact/badge culture is **less formalized than SIGSOFT's** — **待核实**).
-- Any generative-AI use/disclosure policy and the exact human-subjects/ethics reporting fields
-  (**待核实**).
-- Exact acceptance counts and best-paper categories per edition (reported figures above; **待核实**
-  against the official program).
+- Every HRI 2028 date and rule except the place and conference dates — **待核实**, no call published.
+- Whether an edition uses shepherding or conditional acceptance — **待核实**; the HRI 2027 pages read do
+  not mention it.
+- Whether accepted papers can earn ACM artifact badges — **待核实**; the HRI 2027 pages read offer none.
+  Data, code and replication work has the Short Contributions track instead.
+- Camera-ready mechanics (rights form, any separate IEEE step) — **待核实**; not on the pages read.
+- Exact acceptance counts per edition — **待核实** against the official program.
+- Removed 2026-12-27 (now verified): template class options, rebuttal length and format, video limits,
+  the AI policy, the ethics reporting fields, and the camera-ready date.
+
+## Machine-readable submission rules
+
+Compiled from the prose above for tools/preflight.py; the prose is authoritative and
+python3 tools/venue_rules.py --check fails if the two disagree.
+
+```json
+{
+  "schema": "ajs-preflight-rules/1",
+  "venue": "HRI 2027",
+  "verified": "2026-12-27",
+  "rules": {
+    "main_text_pages_max": {"value": 8, "source": "https://humanrobotinteraction.org/2027/full-papers/", "note": "HRI 2027 full papers, figures included (latest published call; its deadline has passed and no 2028 call is out). Short Contributions and Late-Breaking Reports: 4 pages; alt.HRI papers: 8"},
+    "page_limit_includes_references": {"value": false, "source": "https://humanrobotinteraction.org/2027/full-papers/"},
+    "review_mode": {"value": "double-blind", "source": "https://humanrobotinteraction.org/2027/full-papers/", "note": "any violation, including in supplements, is desk-rejected; pictures of the robot need not be anonymized"},
+    "anonymized_supplement_required": {"value": true, "source": "https://humanrobotinteraction.org/2027/full-papers/", "note": "a supplement is optional, but whatever is uploaded must be anonymized"},
+    "abstract_words_max": {"value": null, "note": "not stated on the HRI 2027 full-papers call as of 2026-12-27"},
+    "keywords_max": {"value": null, "note": "not stated on the HRI 2027 full-papers call as of 2026-12-27"},
+    "conditional_statements": {"value": ["ethics_approval", "informed_consent", "ai_use_disclosure"], "source": "https://humanrobotinteraction.org/2027/full-papers/", "note": "ethics_approval and informed_consent: papers with human participants, or an explanation why not. ai_use_disclosure: AI used in conducting the research is described in the methods section; writing help needs no disclosure"},
+    "template": {"value": "ACM acmart sigconf, double column, US letter; not the SIGCHI format and not manuscript,screen,review", "source": "https://humanrobotinteraction.org/2027/full-papers/"},
+    "file_format": {"value": "PDF", "source": "https://humanrobotinteraction.org/2027/full-papers/"},
+    "portal": {"value": "PCS (new.precisionconference.com)", "source": "https://humanrobotinteraction.org/2027/full-papers/"},
+    "preprint_policy": {"value": "authors are asked not to post the paper online (own website, arXiv) until the final notification date", "source": "https://humanrobotinteraction.org/2027/authorship-and-anonymization/"},
+    "llm_policy": {"value": "ACM policy: writing help allowed without disclosure; AI used in the research described in the methods section; AI cannot be an author", "source": "https://humanrobotinteraction.org/2027/full-papers/"},
+    "supplement_policy": {"value": "optional, up to three files; video at most 3 minutes and 300 MB (MPG, MPEG, MP4); appendices as separate files only, without additional analyses or results", "source": "https://humanrobotinteraction.org/2027/full-papers/"},
+    "data_code_policy": {"value": "artifacts encouraged, with an anonymized link and a text file on clearance and release", "source": "https://humanrobotinteraction.org/2027/full-papers/"},
+    "apc": {"value": "ACM open access: free at ACM Open institutions, otherwise $500 (ACM/SIG members) or $750 (non-members) for 2027 conferences", "source": "https://humanrobotinteraction.org/2027/full-papers/"}
+  }
+}
+```

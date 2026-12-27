@@ -6,7 +6,7 @@
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Journal](https://img.shields.io/badge/journal-Language-4a2545)](https://www.cambridge.org/core/journals/language)
-[![Field](https://img.shields.io/badge/field-语言学-1f6feb)](https://www.linguisticsociety.org/publications/language)
+[![Field](https://img.shields.io/badge/field-语言学-1f6feb)](https://www.lsadc.org/language)
 [![Claude Code](https://img.shields.io/badge/agent-Claude%20Code-cc785c)](https://github.com/anthropics/claude-code)
 
 [English](README.md) | 简体中文
@@ -21,7 +21,7 @@ University Press）** 出版（自第 102 卷起 **完全开放获取**）。它
 本仓库是**有主见的**。它**不是**通用语言学写作工具箱，**也不是**把某个分支刊（如 *NLLT*、*Phonology*、
 *Journal of Semantics*、*Language Variation and Change*）改名。《Language》的门槛是**读者面广 + 分析深**：
 评审来自各分支、采用 **双盲（double-anonymous）** 评审；数据以 **带编号、按莱比锡规则（Leipzig）逐词注释的
-例句** 呈现；参考文献遵循 **Language / Unified Style Sheet**（**不是** APA 或 Chicago）；定量论断需建立在
+例句** 呈现；参考文献遵循 **LSA Journals Style Sheet**（**不是** APA 或 Chicago）；定量论断需建立在
 **恰当设定的模型**（R 的混合效应模型）与共享数据之上。
 
 ---
@@ -33,28 +33,29 @@ University Press）** 出版（自第 102 卷起 **完全开放获取**）。它
 | 约束 | Language（LSA） | 含义 |
 |------|----------------|------|
 | 所有者 / 出版方 | **LSA** / **剑桥大学出版社**（2026 年 1 月起；此前为 Project MUSE / JHU Press） | 通过 **CUP ScholarOne** 投稿；提供 Overleaf 模板 |
-| 获取方式 | 自第 102 卷（2026）起 **完全开放获取** | 核对 APC / 豁免 / read-and-publish 条款 |
+| 获取方式 | 自第 102 卷（2026）起 **完全开放获取** | APC 为 3,655 美元（LSA 会员 3,105 美元）；可用机构协议或申请豁免 |
 | 看重 | 面向综合读者的 **有理论根基的分析** | 描述性数据堆砌不合适（会被退稿） |
 | 框架立场 | **跨框架对话** | 单一形式主义的圈地会被扣分 |
 | 覆盖面 | 各分支，各按其标准 | 不要把同一模板硬套所有论文 |
-| 评审模式 | **双盲** | 稿件匿名化；改写自引以防暴露身份 |
-| 篇幅 | **General Research Article ≤ 18,000 词**（含注释/图表/附录，不含参考文献）；**超过 12,000 词** 从严评审 | 容忍长文但不鼓励；每页都要值得 |
+| 评审模式 | **双盲** | 上传匿名 PDF；以第三人称引用自己的工作 |
+| 篇幅 | **General Research Article 宜 ≤ 12,000 词，上限 18,000 词**（含注释/图表/附录，不含参考文献）；**超过 12,000 词** 从严评审；摘要 ≤ 200 词，关键词 5–7 个 | 容忍长文但不鼓励；每页都要值得 |
 | 例句 | **带编号、莱比锡注释**；**IPA** 用 Unicode 字体 | 注释错位、伪造 IPA 是常见错误 |
-| 体例 | **Language / Unified Style Sheet**（作者-年份） | **不是** APA 或 Chicago |
-| 数据 | 有文档、可复现；对发音人/社区合乎伦理 | 在合乎伦理的范围内共享；不夸大强制要求 |
+| 体例 | **LSA Journals Style Sheet**（作者-年份） | **不是** APA 或 Chicago；录用后才强制，送审稿不要求 |
+| 数据 | **数据可得性声明与伦理声明为必需**；鼓励（不强制）存放数据 | 在合乎伦理的范围内共享；不能共享的须说明原因 |
 
-易变信息（词数/摘要上限、可接受格式、开放获取条款、现任编辑名单、数据政策）在 2026 年更换出版方后仍在调整。
+易变信息（词数/摘要上限、可接受格式、开放获取条款、现任编辑名单、数据政策）在 2026 年更换出版方后有变，已于 2026-12-27 重新核实。
 [`resources/official-source-map.md`](resources/official-source-map.md) 为每条事实标出 LSA、剑桥大学出版社或
 体例表的官方来源；投稿前请在浏览器中即时核对这些操作性细节。
 
 ### 栏目一览
 
 - **General Research Article**——深入、面向综合读者、推进语言学理论（≤18,000 词）。
-- **Research Report**——更小、更聚焦的贡献。
-- **Review Article**——领域综述（≤5,000 词）。
-- **Discussion Notes**、**书评 / Book Notices**。
-- **仅线上栏目（2013 年起）：** **Perspectives**（靶子文章 + 评论 + 作者 Rejoinder）、
-  **Phonological Analysis**、**Language and Public Policy**、**Teaching Linguistics**。
+- **Research Report**——更小、更聚焦的贡献（少于 9,000 词）。
+- **Language and Public Policy**、**Language Revitalization and Documentation**、**Teaching Linguistics**——
+  各有栏目编辑的专门栏目。
+- **Perspectives**（靶子文章 ≤10,000 词 + 评论 + 作者 Rejoinder）与独立的 **Commentary**。
+- **仅限约稿：** **Review Article**（≤5,000 词）与 **书评**（2,000–4,000 词）。
+- 原 **Phonological Analysis** 栏目已不在剑桥现行栏目表中。
 
 ---
 
@@ -114,7 +115,7 @@ lang-rebuttal
 ```
 
 `lang-workflow` 是路由器——根据你所处阶段，以及稿件属于 **General Research Article**、**Research Report**、
-**Review Article**、**Discussion Note** 还是 **Perspectives** 靶子文章，告诉你下一步用哪个技能。
+**Commentary** 还是 **Perspectives** 靶子文章，告诉你下一步用哪个技能。
 《Language》论文通常在 writing-style 前多次循环 理论 ↔ 数据 ↔ 分析；解释模式的分析往往到后期才清晰。
 
 ---
@@ -131,7 +132,7 @@ lang-rebuttal
 | `lang-data-analysis` | 分析规范；混合效应建模；效应量；避免伪重复 |
 | `lang-data-and-transparency` | 有文档、可复现的数据；标注来源的例句；发音人/社区伦理 |
 | `lang-tables-figures` | 编号例句、莱比锡注释、IPA、树形图/tableau、图 alt text |
-| `lang-writing-style` | 面向综合读者的文风；Language / Unified Style Sheet；前置论断 |
+| `lang-writing-style` | 面向综合读者的文风；LSA Journals Style Sheet；前置论断 |
 | `lang-submission` | ScholarOne 投稿前检查——匿名化、词数、注释、体例、开放获取 |
 | `lang-review-process` | 双盲评审；退稿筛查；决定类别 |
 | `lang-rebuttal` | R&R 回应信 + Perspectives 作者 Rejoinder |
@@ -157,7 +158,7 @@ lang-rebuttal
 ## 相关
 
 - [awesome-journal-skills](https://github.com/brycewang-stanford/awesome-journal-skills) — 期刊专属技能包索引
-- [Language（LSA）](https://www.linguisticsociety.org/publications/language) — 美国语言学会的旗舰刊
+- [Language（LSA）](https://www.lsadc.org/language) — 美国语言学会的旗舰刊
 - [Language on Cambridge Core](https://www.cambridge.org/core/journals/language) — 出版方主页、作者说明、当前期号
 
 ---

@@ -1,6 +1,6 @@
 ---
 name: tacas-writing-style
-description: Use when revising a TACAS (ETAPS) paper for a clear construction-or-analysis contribution on the first page, a stated soundness/completeness claim, honest benchmark evidence, category-appropriate structure (research vs tool vs case-study vs tool-demo), disciplined use of the 16-page (or 6-page) LNCS budget, and correct handling of double-blind wording for research papers.
+description: Use when revising a TACAS (ETAPS) paper for a clear construction-or-analysis contribution on the first page, a stated soundness/completeness claim, honest benchmark evidence, category-appropriate structure (research vs tool vs case-study vs tool-demo), disciplined use of the 18-page (or 6-page) LNCS budget, and correct handling of double-blind wording for research papers.
 ---
 
 # TACAS Writing Style
@@ -24,11 +24,11 @@ without a crisp algorithmic claim or an honest evaluation.
 - **Match structure to category.** A research paper foregrounds the algorithm and its proof; a tool
   paper foregrounds the tool, its architecture, and its artifact; a case study foregrounds the
   system and the lessons; a tool-demo foregrounds a reproducible demonstration in six pages.
-- **Respect the page budget as a design constraint.** 16 pages (or 6 for a tool-demo) in `llncs.cls`,
+- **Respect the page budget as a design constraint.** 18 pages (or 6 for a tool-demo) in `llncs.cls` (TACAS 2027),
   excluding references and appendix — a contribution that only fits by compressing the soundness
   argument is over-scoped for the category.
 - **For a research (double-blind) paper, maintain anonymity in prose:** third-person self-citation,
-  no tool name that identifies you, no identifying acknowledgements. A tool/case-study paper is
+  no identifying acknowledgements. Keep your tool's real name: TACAS says you need not rename it. A tool/case-study paper is
   single-blind and names itself.
 
 ## Category skeletons
@@ -60,7 +60,7 @@ without a crisp algorithmic claim or an honest evaluation.
 -> place the guarantee near the algorithm and the evidence near the claim it supports
 ```
 
-## Vignette: compressing a research paper to 16 pages
+## Vignette: compressing a research paper to 18 pages
 
 A draft with a full proof, three optimizations, and a sprawling background: keep the algorithm, the
 soundness theorem with a proof sketch (full proof to the appendix), the one optimization that
@@ -76,5 +76,5 @@ the body alone.
 [First-page fix] <new framing: problem -> contribution -> guarantee -> evidence>
 [Guarantee audit] <soundness/completeness/bound stated? where argued?>
 [Evidence audit] <claim -> benchmark -> baseline -> fair? reproducible? yes/no>
-[Anonymity edits] (research only) <tool names / self-citations / acks to rewrite>
+[Anonymity edits] (research only) <self-citations / institutions / acks to rewrite; tool name stays>
 ```

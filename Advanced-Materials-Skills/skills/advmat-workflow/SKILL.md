@@ -16,7 +16,7 @@ Default assumption: unless told otherwise, the target is **Advanced Materials (A
 - User asks "what should I do next?" on a materials manuscript
 - User drops a draft and needs the current bottleneck diagnosed
 - User is unsure whether the result is "Adv. Mater.-worthy" or belongs in a sibling Advanced-portfolio journal
-- The manuscript is over the Communication/Article length format and content must be re-partitioned
+- The manuscript is well beyond the typical article-type length and content must be re-partitioned
 - User received a Wiley reviewer report and needs to switch into response mode
 
 ## Routing table
@@ -29,7 +29,7 @@ Default assumption: unless told otherwise, the target is **Advanced Materials (A
 | Figures are dense; no cover-quality lead figure or TOC graphic         | `advmat-figures`          |
 | Manuscript leans on the SI; reader can't follow without it             | `advmat-supplementary`    |
 | Prose is wordy, hedged, or not Wiley house style                       | `advmat-writing-style`    |
-| Over the Communication (~4 pp) or Article (~10 pp) format budget       | `advmat-length-management`|
+| Far over the typical Research Article size (~3000–8000 words, 3–8 items) | `advmat-length-management`|
 | Need a cover letter that argues advance + broad impact                 | `advmat-cover-letter`     |
 | Ready to submit; need format / file / metadata preflight               | `advmat-submission`       |
 | Choosing suggested/opposed referees; anticipating objections           | `advmat-referee-strategy` |
@@ -43,13 +43,13 @@ Default assumption: unless told otherwise, the target is **Advanced Materials (A
 4. `advmat-figures` — design the lead figure and the TOC graphic to convey the advance at a glance
 5. `advmat-supplementary` — partition extended data / methods into Supporting Information; the paper must stand alone
 6. `advmat-writing-style` — Wiley house style, concision, defined nomenclature and units
-7. `advmat-length-management` — fit the Communication or Article format (display items and words counted together)
+7. `advmat-length-management` — size the paper for its article type (words and display items)
 8. `advmat-cover-letter` — argue the advance + broad-impact case to the editors
 9. `advmat-submission` — final preflight (format, files, article type, ORCID, TOC graphic)
 10. `advmat-referee-strategy` — suggested / opposed referees; pre-empt the characterization / benchmarking objections
 11. `advmat-revision` — after the reviewer reports arrive
 
-> `advmat-writing-style` and `advmat-length-management` are **late polish stages**. Do not trim to the page format before the central advance, characterization, and figures are stable, or you will cut load-bearing evidence.
+> `advmat-writing-style` and `advmat-length-management` are **late polish stages**. Do not trim for length before the central advance, characterization, and figures are stable, or you will cut load-bearing evidence.
 
 ## Decision heuristics
 
@@ -58,7 +58,7 @@ Default assumption: unless told otherwise, the target is **Advanced Materials (A
 - "A referee will say the phase assignment isn't proven" → `advmat-methods`
 - "My lead figure has ten panels and no single takeaway" → `advmat-figures`
 - "You can't judge the material without reading the SI" → `advmat-supplementary`
-- "I'm over the page limit and every figure is huge" → `advmat-length-management`
+- "I'm far over the typical length and every figure is huge" → `advmat-length-management`
 - "The editor needs to be told why this matters beyond my subfield" → `advmat-cover-letter`
 - "Submitting tonight" → `advmat-submission`
 - "Who should I suggest as a referee?" → `advmat-referee-strategy`
@@ -82,7 +82,7 @@ FIG   lead figure + TOC graphic =          OPEN      advmat-figures
 SI    paper stands alone; SI holds         OPEN      advmat-supplementary
       extended data / full experimental
 STYLE Wiley house style, units defined     OPEN      advmat-writing-style
-FIT   inside Communication / Article        OPEN      advmat-length-management
+FIT   article type + typical length         OPEN      advmat-length-management
       format (display items counted)
 CASE  cover letter argues advance+impact    OPEN      advmat-cover-letter
 REFS  suggested / opposed referees named    OPEN      advmat-referee-strategy

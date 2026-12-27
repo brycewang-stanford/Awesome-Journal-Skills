@@ -6,8 +6,8 @@ description: Use when packaging IEEE INFOCOM code, simulators, and datasets for 
 # INFOCOM Artifact Evaluation
 
 Use this when you want to release an artifact. The first thing to internalize: **INFOCOM has no
-standing artifact-evaluation track and no mandatory badge process** (as of 2026-07-09; 待核实
-whether a cycle introduces one). Unlike SIGCOMM/NSDI/USENIX ATC — where a separate committee runs
+standing artifact-evaluation track and no mandatory badge process** (none appears on the INFOCOM
+2026 or 2027 author pages, checked 2026-12-27; recheck each cycle). Unlike SIGCOMM/NSDI/USENIX ATC — where a separate committee runs
 your artifact and awards badges — an INFOCOM artifact is **entirely optional and self-directed**.
 That changes the goal: you package not to pass an evaluator, but to make a large, skeptical,
 no-rebuttal reviewer pool believe your numbers.
@@ -17,7 +17,7 @@ no-rebuttal reviewer pool believe your numbers.
 | At an artifact-track venue (SIGCOMM/NSDI/ATC) | At INFOCOM |
 |---|---|
 | A committee runs your artifact on a deadline | No one is required to run it |
-| Badges (Available/Functional/Reproduced) are awarded | No INFOCOM badge exists (待核实 per cycle) |
+| Badges (Available/Functional/Reproduced) are awarded | No INFOCOM badge is described on the 2026/2027 pages |
 | Packaging is a graded deliverable | Packaging is a credibility investment you choose |
 | The artifact can lift a borderline decision | A released package pre-empts "I don't believe this" in the PDF |
 
@@ -25,13 +25,24 @@ Because no evaluator is guaranteed, the payoff of a release is **reviewer trust 
 impact**, not a badge. Optimize for a reader who *might* look, and for the researchers who will
 build on your simulator after publication.
 
+## What INFOCOM itself says about code and data
+
+- **At submission (INFOCOM 2027 guidelines):** authors are *encouraged* to open-source data and code
+  via an anonymous online repository (e.g. anonymous GitHub); reviewers are not required to review
+  it. Only code/data may be linked — a reference to an extended/technical report is prohibited.
+- **After acceptance (INFOCOM 2026 final-paper guidelines):** sharing was encouraged and the
+  organizers verified **availability, not functionality**. They suggested CodeOcean, or GitHub plus
+  Zenodo, and this sentence at the end of the Conclusion: "The authors have provided public access to
+  their code and/or data at [link]". The 2027 final-paper guidelines were not published as of
+  2026-12-27, so confirm before relying on this for 2027.
+
 ## IEEE reproducibility options you can opt into
 
 - **IEEE DataPort** — deposit datasets/traces with a DOI and a license.
 - **DOI-issuing archives** — Zenodo, figshare, or Software Heritage for a simulator or code release
   with a permanent identifier and an OSI-approved license.
-- Some IEEE venues offer **code/data availability badges**; INFOCOM does not mandate them — confirm
-  the current cycle's specifics before claiming one (**待核实**).
+- Some IEEE venues offer **code/data availability badges**; INFOCOM does not mandate them and
+  its 2026/2027 pages describe none — do not claim one unless the current cycle offers it.
 
 ## What a credible networking release contains
 
@@ -77,13 +88,13 @@ turnkey and which need the full (slow) trace.
 - There is **no artifact deadline** because there is **no artifact track** — do not invent one; the
   only related deadline is the IEEE Xplore camera-ready (`infocom-camera-ready`).
 - If a future cycle adds an artifact/badge process, confirm its rules, timing, and anonymity model
-  on the current call before advising (**待核实**).
+  on the current call before advising.
 
 ## Output format
 
 ```text
 [Release decision] release / no release, with reason
-[Target] credibility only / IEEE DataPort / DOI archive / (badge if a cycle offers one, 待核实)
+[Target] credibility only / IEEE DataPort / DOI archive / (badge only if the cycle offers one)
 [Contents] <simulator/tool + config + data + license>
 [Ten-minute test] does install + demo succeed on a clean machine? yes/no
 [Figure mapping] <figure -> script -> expected result present? yes/no>

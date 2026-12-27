@@ -32,7 +32,7 @@ IMFER exhibits serve two readers at once: a referee checking the econometrics an
 0. **The summary-statistics table earns its keep.** For a cross-country paper this is not boilerplate: report the dispersion across countries (not just the pooled mean), the coverage by income group, and the key conventions (currency, gross/net) so a referee can judge whether the sample supports the claim before reading a single regression.
 1. **One headline exhibit.** Decide the single table or figure that *is* the paper; make it self-contained — a reader who sees only it should grasp the result, the sample, and the uncertainty.
 2. **Make country coverage explicit.** State the economies and years in the note; if the panel is unbalanced, say so; a coverage table or map pre-empts the "which countries?" referee question.
-3. **No asterisks.** Report standard errors (or CIs); for the headline, prefer a confidence interval so the policy reader sees the range, not a star.
+3. **No asterisks (advice, not a journal rule).** IMFER's guidelines only bar asterisks from titles, table titles and subheads. Still, report standard errors (or CIs); for the headline, prefer a confidence interval so the policy reader sees the range, not a star.
 4. **Put magnitudes in policy units.** Translate coefficients into % of GDP, basis points, or a number a mission economist would quote.
 5. **Show dynamics with bands.** Spillover paths and IRFs need confidence bands and labeled horizons; event studies need visible pre-trend leads.
 6. **Self-contained notes.** Estimator, sample, clustering, and units in the note — the exhibit should not require the text to be intelligible.

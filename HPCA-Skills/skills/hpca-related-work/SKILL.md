@@ -52,8 +52,9 @@ intact:
 
 ## The concurrency and preprint question
 
-Recent HPCA guidance asks PC members not to hold arXiv or CAL preprints against a
-submission. Position honestly against concurrent work you know of, but do not use a
+The 2027 call says PC members are advised not to consider arXiv or CAL versions, and it
+asks authors with an arXiv version to modify the title for HPCA. Your own such version
+may go uncited, but it must be declared on the submission form. Position honestly against concurrent work you know of, but do not use a
 preprint to claim priority in a way that de-anonymizes you. When a truly concurrent
 result exists, name the difference in scope rather than ignoring it.
 

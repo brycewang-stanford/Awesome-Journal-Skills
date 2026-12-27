@@ -33,11 +33,11 @@ reviewers and the bar. Pick the closest, or General Geography if the contributio
 
 ## Article type (caps differ — see `aaag-submission`)
 
-| Format | Scope | Cap (verify; 检索于 2026-06) |
+| Format | Scope | Cap (verify; 检索于 2026-12-27) |
 |--------|-------|------------------------------|
 | **Article** | full original study | **≤ 11,000 words** incl. abstract, refs, notes, tables, figure captions |
 | **Forum** | curated multi-author debate | intro 2,500 + papers 5,000 each, **≤ 25,000 total** |
-| **Commentary** | response/short intervention | **< 2,000 words** incl. references |
+| **Commentary** | response to one published Annals article, within a year of its publication | **< 2,000 words** incl. references |
 
 ## Routing map (stage → skill)
 

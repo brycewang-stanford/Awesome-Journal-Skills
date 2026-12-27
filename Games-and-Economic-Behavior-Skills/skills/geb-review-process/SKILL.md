@@ -14,16 +14,20 @@ description: Use when you need to understand how Games and Economic Behavior (GE
 
 ## The GEB Editor-in-Charge model (distinctive)
 
-GEB's process is unusually transparent about *who handles your paper* while keeping evaluators anonymous:
+> **Editorial change (November 2026):** the Game Theory Society ended its association with GEB effective November 15, 2026, and all seven Editors, including chief editor Hervé Moulin, resigned after Elsevier declined to renew his contract. Hervé Moulin's statement of 1 December 2026 says Elsevier then reassigned manuscripts to its own staff, titled **Scientific Handling Editors**. Elsevier told Retraction Watch that it remains committed to GEB and is managing the editorial transition; no named successors were found on 2026-12-27. The model below is how the Guide for Authors still words it; **who fills the roles now is 待核实**.
+>
+> **Paper already under review?** That statement advises authors to download decision letters and referee reports from Editorial Manager, e-mail **geb@elsevier.com** to ask who handles the paper and whether earlier commitments stand, and withdraw only by e-mail to that address with the manuscript number and title, asking for written confirmation.
 
-- The **chief editor** (Hervé Moulin since 2021; 待核实 for the current masthead) assigns each submission to **one of seven Editors**, who becomes the **publicly known "Editor in Charge"** with **final decision authority** on your paper. You can see who holds your paper — unusual among journals.
-- The Editor in Charge typically routes the paper to an **anonymous Advisory Editor** (GEB has roughly **45** advisory editors; 待核实). The Advisory Editor **selects referees and recommends a decision**.
-- **Referees and Advisory Editors are anonymous to authors**; the Editor in Charge is not. This is best described as a **single-anonymized** model (authors known to evaluators; evaluators anonymous to authors) — the exact phrase is 待核实 against the official page.
-- GEB is an **official journal of the Game Theory Society** (Elsevier), so every layer is staffed by game-theory specialists.
+The model is unusually transparent about *who handles your paper* while keeping evaluators anonymous:
 
-## The numbers (set expectations)
+- The **chief editor** assigns each submission to **one of seven Editors**, who becomes the **publicly known "Editor in Charge"** with **final decision authority** on your paper. You can see who holds your paper — unusual among journals.
+- The Editor in Charge consults **anonymous Advisory Editors** (roughly **45** before November 2026, per the Game Theory Society page) and referees.
+- **Referees and Advisory Editors are anonymous to authors**; the Editor in Charge is not. The Guide calls this a **single anonymized** review process: evaluators see who the authors are.
+- GEB was affiliated with the **Game Theory Society** until November 14, 2026; it no longer is.
 
-- **~800 submissions per year** handled by seven Editors plus ~45 Advisory Editors (待核实).
+## The numbers (record of the pre-November-2026 team)
+
+- **~800 submissions per year**, handled by seven Editors plus ~45 Advisory Editors (Game Theory Society page).
 - **About one-third of submissions are desk-rejected** — the Editor in Charge will desk-reject papers judged to have no chance of meeting the publication criterion, before refereeing.
 - **Roughly 15%** of submitted papers are ultimately published.
 - Implication: the **first page and abstract must convince a specialist Editor fast**; clearing the desk screen is a distinct hurdle from passing referees.
@@ -37,7 +41,8 @@ GEB's process is unusually transparent about *who handles your paper* while keep
 
 ## Anti-patterns
 
-- Treating GEB like a double-blind general journal (the Editor in Charge is *known*; the model is single-anonymized — 待核实)
+- Treating GEB like a double-blind general journal (the model is single anonymized, and the Editor in Charge is *known*)
+- Assuming the pre-November-2026 Editors still handle papers, or addressing a cover letter to them
 - Assuming a fast accept; with ~one-third desk-rejected and ~15% published, the screen is hard
 - A vague intro that gives the Editor in Charge no fast reason to send it out
 - Naming or guessing referees/Advisory Editors in the manuscript
@@ -55,10 +60,10 @@ Use this as a second-pass capability check. First lock the primitives, equilibri
 ## Output format
 
 ```
-【Editor in Charge】one of seven Editors, publicly known, final authority
-【Advisory Editor】anonymous; selects referees + recommends (待核实 count ~45)
+【Editor in Charge】named in Editorial Manager? (editors changed 2026-11; confirm) final authority
+【Advisory Editor】anonymous; advises the Editor in Charge
 【Referees】anonymous; specialists; possibly nearest-prior-work authors
-【Model】single-anonymized (待核实 exact phrasing)
-【Odds】~1/3 desk-rejected; ~15% published
+【Model】single anonymized
+【Odds】~1/3 desk-rejected; ~15% published (pre-November-2026 record)
 【Action】sharpen page 1 for the Editor in Charge → geb-submission
 ```

@@ -1,6 +1,6 @@
 # External Tools - SODA
 
-Access date: 2026-07-08. SODA policy is reset per cycle by each edition's program
+Access date: 2026-07-08; SODA 2027 pages re-read 2026-12-27. SODA policy is reset per cycle by each edition's program
 committee; open the live pages before acting. Note: `siam.org` and `hotcrp.com`
 refused direct automated fetches during verification (HTTP 403) — if scripted
 access fails, read the same URLs through a search engine's rendering and
@@ -10,6 +10,7 @@ cross-check two independent surfaces before trusting a date.
 
 - SODA 2027 conference page: https://www.siam.org/conferences-events/siam-conferences/soda27/
 - SODA 2027 submissions page (deadlines, format, double-blind rules): https://www.siam.org/conferences-events/siam-conferences/soda27/submissions/
+- SODA 2027 registration (fees, speaker policy): https://www.siam.org/conferences-events/siam-conferences/soda27/registration/
 - SODA 2027 HotCRP: https://soda27.hotcrp.com/
 - ALENEX 2027 (co-located, experimental algorithmics + artifact evaluation): https://www.siam.org/conferences-events/siam-conferences/alenex27/
 - SOSA 2027 (co-located, simplicity in algorithms): https://www.siam.org/conferences-events/siam-conferences/sosa27/
@@ -25,8 +26,8 @@ cross-check two independent surfaces before trusting a date.
    title page with 1-2 paragraph abstract, no page limit used honestly
    (`skills/soda-submission`). Check `pdffonts` output for embedded fonts and
    `pdfinfo` for page size.
-3. **Anonymity pass** — no author block, no acknowledgements, clean PDF
-   metadata; but all important references present and un-anonymized, self-cites
+3. **Anonymity pass** — no author block, no thanks or grants (an AI-use disclosure in an
+   anonymized Acknowledgements section stays), clean PDF metadata; but all important references present and un-anonymized, self-cites
    in third person (lightweight double-blind is SODA-specific in this respect).
 4. **Lineage pass** — every row of the prior-bound table re-checked against dblp
    and, where journal versions exist, the journal's stated bound
@@ -39,9 +40,8 @@ cross-check two independent surfaces before trusting a date.
 
 - Do not project 2027 dates onto any later cycle; SODA deadlines drift within
   early-to-mid July and every other date follows the PC's calendar.
-- Do not assume camera-ready page allowances, SIAM macro names, registration
-  duties, or proceedings access terms — these arrive with the acceptance email
-  and are marked 待核实 in this pack until then.
+- Do not assume camera-ready page allowances, SIAM macro names, or proceedings access
+  terms — these arrive with the acceptance email and are marked 待核实 in this pack.
 - Do not treat co-location as policy coupling: ALENEX and SOSA have their own
   deadlines, formats, and review models; only geography is shared.
 - Where surfaces conflict, precedence is: live SIAM cycle page > HotCRP site

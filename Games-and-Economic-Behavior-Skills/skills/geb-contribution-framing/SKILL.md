@@ -14,7 +14,7 @@ description: Use when the "what does this advance in game theory?" sentence is m
 
 ## Why framing decides the desk screen
 
-At GEB the chief editor routes each paper to one of **seven Editors** as the **Editor in Charge**, who can desk-reject before any referee sees it — about **one-third of submissions are desk-rejected**. That Editor is a game theorist reading many papers; the advance must be unmistakable in the abstract and first page. With only **~15%** of submissions ultimately published, a paper whose contribution is implicit competes poorly against one that states it plainly. Framing is not spin — it is making a real advance legible fast.
+At GEB an **Editor in Charge** can desk-reject before any referee sees the paper. Under the team that left in November 2026, about **one-third of submissions were desk-rejected** (see geb-review-process for the change of editors). That Editor is a game theorist reading many papers; the advance must be unmistakable in the abstract and first page. With only **~15%** of submissions ultimately published under that team, a paper whose contribution is implicit competes poorly against one that states it plainly. Framing is not spin — it is making a real advance legible fast.
 
 ## The GEB contribution sentence
 
@@ -55,8 +55,8 @@ reads in sequence:
 
 1. **Abstract** (within the 250-word cap) — result stated, not just topic.
 2. **Cover letter** — the game-theory contribution plus the sub-field, which
-   helps the chief editor route the paper to the right one of the seven
-   Editors; any conference-version delta belongs in the same paragraph.
+   helps the journal route the paper to the right handling
+   editor; any conference-version delta belongs in the same paragraph.
 3. **Introduction, first page** — the claim cascade above.
 
 If the three versions claim different advances, referees will probe the gap;

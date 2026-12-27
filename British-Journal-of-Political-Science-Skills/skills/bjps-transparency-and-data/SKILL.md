@@ -26,21 +26,25 @@ which issues a citable DOI for the data. Build the package as you go so acceptan
    cloud link.
 2. **No withholding.** You may not withhold information used to produce an analysis in the paper.
    Treat the deposit as enabling independent replication, not as a formality.
-3. **Quantitative materials.** Data, code, and documentation sufficient to regenerate every reported
-   result. Master script + README + pinned versions + seeds.
-4. **Qualitative materials.** Share the materials and evidence used to support the claims (e.g.,
+3. **Quantitative materials.** The policy names four items: (1) the data, (2) a **codebook** or
+   equivalent, with sources and instructions for extracting the analysis data, (3) the exact **command
+   files** reproducing every table, figure, and exhibit, and (4) the software's **output/log file**.
+   Accepted articles are **held at copy-editing** until the deposit is made and checked. A master script,
+   README, pinned versions, and seeds make that check quick.
+4. **Qualitative materials.** The deposit mandate is written for quantitative data; BJPS says it is
+   flexible toward non-quantitative traditions. Good practice: share the materials and evidence used to support the claims (e.g.,
    evidence tables, annotated sources, interview protocols), with access controls where needed (the
    Qualitative Data Repository, QDR, supports controlled access).
 
 ## When data cannot be shared (restricted-access exemption)
 
-- **Explain why** the relevant data are not available — BJPS allows exemptions for **restricted-access
-  source data** (ethical/privacy concerns or provider/legal restrictions).
+- **Request the exception.** The editors *consider* exemptions for **restricted-access source data** on the
+  author's request, but state that "the strong presumption will be against such exceptions" — explain the
+  restriction (ethical/privacy, provider/legal) early rather than assuming it will be granted.
 - Provide **README instructions on exactly how others can obtain the data** (access process,
   application, provider contact).
-- Where possible, **provide synthetic data** resembling the unavailable data so the code can be run.
-- Questions about the replication policy can be directed to the BJPolS editorial staff (待核实 current
-  contact on the live policy page).
+- Good practice, not a stated BJPS rule: **provide synthetic data** resembling the unavailable data so the code can be run.
+- Questions about the replication policy go to the BJPolS editorial staff at `bjpols@cambridge.org`.
 
 ## Build-as-you-go checklist
 
@@ -48,6 +52,7 @@ which issues a citable DOI for the data. Build the package as you go so acceptan
 - [ ] **README** documents data provenance, construction steps, and how to reproduce each exhibit
 - [ ] **Seeds** set and reported for every stochastic step
 - [ ] Software/package **versions pinned** (`renv.lock` / `requirements.txt` / recorded installs)
+- [ ] **Codebook** and the **output/log file** included alongside data and code
 - [ ] Exhibit numbers in the manuscript **match** the package output exactly
 - [ ] Restricted data: exemption note + access instructions + synthetic data where feasible
 - [ ] Preregistration / pre-analysis plan linked (anonymized) where applicable

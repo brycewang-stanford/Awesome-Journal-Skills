@@ -15,7 +15,7 @@ reviewed by another.
 
 | Lane | Where that literature lives | The question the reviewer asks |
 |---|---|---|
-| Prior UAI work | PMLR volumes (v161 2021, v180 2022, v216 2023, v244 2024, v286 2025) and earlier AUAI-era proceedings | "Do they know this venue already treated this problem?" |
+| Prior UAI work | PMLR volumes (v161 2021, v180 2022, v216 2023, v244 2024, v286 2025, v337 2026) and earlier AUAI-era proceedings | "Do they know this venue already treated this problem?" |
 | Sibling ML conferences | AISTATS, NeurIPS, ICML, ICLR | "Is the nearest recent method compared or distinguished?" |
 | Statistics literature | JASA, Biometrika, Annals of Statistics, JMLR | "Is there a classical estimator or test that already does this?" |
 | Causality community | UAI itself, CLeaR, epidemiology and econometrics journals | "Which identification tradition does this extend — Pearl's graphical or the potential-outcomes one?" |
@@ -68,12 +68,11 @@ than inventing PMLR volumes for them.
 - Cite your own published prior work in the third person, exactly as you would cite a
   stranger's; omitting it entirely is worse, since reviewers who find it will suspect
   concealment.
-- The 2026 instructions forbade links that could reveal identity — so no linking your own
+- The 2027 instructions forbid links that may reveal identity — so no linking your own
   arXiv page or repository from the related-work section.
-- Workshop versions and arXiv preprints: UAI's dual-submission concern is other
-  archival venues; non-archival workshop exposure and preprints are traditionally
-  tolerated at ML conferences, but the current CFP's own wording controls (2026 fine
-  print: 待核实 before relying on it).
+- Workshop versions and arXiv preprints: the 2027 dual-submission policy says manuscripts in
+  conferences or workshops without proceedings, technical-report repositories and arXiv
+  are not dual submissions. Anything refereed with proceedings is.
 - Concurrent submissions of the same work to another archival conference violate the
   standard rule; overlapping-but-distinct papers should be disclosed to chairs if the
   form asks.
@@ -83,8 +82,8 @@ than inventing PMLR volumes for them.
 The reviewer most likely to sink a UAI submission is the one who wrote the adjacent
 paper you missed. Search deliberately:
 
-1. Sweep the last three UAI volumes' tables of contents (v216, v244, v286 as of this
-   pack's check) for your problem's keywords — titles at this venue are unusually
+1. Sweep the last three UAI volumes' tables of contents (v244, v286, v337 as of
+   2026-12-27) for your problem's keywords — titles at this venue are unusually
    literal, which makes the sweep fast.
 2. Repeat on the last two AISTATS volumes and, for causal work, CLeaR; these pools
    share reviewers with UAI.

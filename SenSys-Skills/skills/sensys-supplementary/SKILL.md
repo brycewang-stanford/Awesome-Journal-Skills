@@ -1,6 +1,6 @@
 ---
 name: sensys-supplementary
-description: Use when deciding what goes in a SenSys paper's body versus its unlimited references and appendices versus HotCRP fields — keeping the double-column body carrying the argument, moving full protocols, extra plots, and derivations to the appendix, blinding anonymous artifact links, and keeping the Response to Reviewers out of the body.
+description: Use when deciding what goes in a SenSys paper's body versus its unlimited references and appendices versus HotCRP fields — keeping the double-column body carrying the argument, moving full protocols, extra plots, and derivations to the appendix, blinding anonymous artifact links, and placing the Response to Reviewers in its end-of-paper appendix.
 ---
 
 # SenSys Supplementary Material
@@ -50,12 +50,13 @@ Supplementary artifact links are the classic anonymity leak. During double-blind
 A single un-blinded GitHub URL in the supplement can de-anonymize the whole submission — sweep the
 appendix with the same rigor as the body (`sensys-submission`).
 
-## Keep the resubmission packet out of the body
+## Put the Response to Reviewers in the end appendix
 
-If you are resubmitting at the next deadline, the **Response to Reviewers** is a separate document
-(`sensys-author-response`), not appended to the paper's body — it must not consume page budget and
-must follow the CFP's stated form (待核实 for the exact mechanism). The revised paper stands on its
-own; the response explains how it changed.
+If you are resubmitting a first-deadline reject at the second deadline, the **Response to
+Reviewers** (`sensys-author-response`) goes **at the end of the paper as an appendix**, in the same
+two-column format and at most 4 pages (SenSys 2027 call). It sits outside the body cap. The revised
+paper stands on its own; the response explains how it changed. Only the optional description of
+reviews from *another* conference is uploaded as a separate document.
 
 ## Structure the appendix so it is navigable
 
@@ -69,7 +70,7 @@ that. Cross-reference precisely — a reviewer checking one number should reach 
 [Body]     is every body paragraph load-bearing? list what should move to appendix
 [Appendix] is anything load-bearing hiding in the (optional-to-read) appendix?
 [Blind]    artifact/data links swept for anonymity — pass/gap
-[Resub]    response-to-reviewers kept out of the body? (if applicable)
+[Resub]    response-to-reviewers is the end appendix, ≤ 4 pages? (if applicable)
 [Nav]      body cross-references resolve to labeled appendix sections? pass/gap
 [Open]     the one placement decision most affecting how the paper reads
 ```

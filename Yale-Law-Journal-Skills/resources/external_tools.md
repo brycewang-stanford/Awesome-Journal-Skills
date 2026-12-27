@@ -31,7 +31,7 @@ See [`../skills/ylj-preemption-check/SKILL.md`](../skills/ylj-preemption-check/S
 
 | Tool | Use for | Notes |
 |------|---------|-------|
-| **The Bluebook: A Uniform System of Citation** | The controlling citation manual for YLJ | YLJ supplements it with its own citation requirements |
+| **The Bluebook: A Uniform System of Citation** | The controlling citation manual for YLJ (**22nd ed. 2025** per the Volume 136 Style Guide) | YLJ's own Style Guide takes precedence over it. YLJ requires pincites and, for *see also*, *cf.*, *but cf.*, *see generally*, explanatory parentheticals |
 | **KeyCite (Westlaw) / Shepard's (Lexis)** | Confirm a case/statute is still good law; find subsequent history | Run before relying on any authority |
 | **Reference managers (Zotero, with a legal/Bluebook style)** | Organize sources; draft cites for adaptation | Always hand-conform to Bluebook — auto-styles drift |
 | **Word/LaTeX footnote tooling** | Manage the heavy footnote apparatus, short forms, cross-refs | Re-audit `id.`/`supra` chains after every reorganization |
@@ -42,7 +42,7 @@ See [`../skills/ylj-sources-and-bluebook/SKILL.md`](../skills/ylj-sources-and-bl
 
 | Tool | Use for | Notes |
 |------|---------|-------|
-| **YLJ author submission portal** | Submitting and expediting **to YLJ** | YLJ does **NOT** use Scholastica/ExpressO — use its own system (检索于 2026-06；以官网为准) |
+| **YLJ author submission portal** | Submitting and expediting **to YLJ** | YLJ does **NOT** use Scholastica/ExpressO — use its own system (检索于 2026-12-27；以官网为准) |
 | **Scholastica** | Multi-submitting to the rest of the law-review market | The market standard for *other* reviews; not for YLJ |
 | **ExpressO** | Alternative multi-submission service for other reviews | Same caveat — not the YLJ channel |
 
@@ -50,7 +50,8 @@ See [`../skills/ylj-placement-strategy/SKILL.md`](../skills/ylj-placement-strate
 
 ## Empirical-legal-studies add-on (only if your piece has data)
 
-If an Article includes an original empirical component, the discipline-neutral method tooling lives in
+If an Article includes an original empirical component, YLJ requires data, replication code and a README on
+**its Dataverse within 48 hours of submission**, or a waiver explaining why they cannot be shared. The discipline-neutral method tooling lives in
 the shared hub — see [`README.md`](README.md) for the reporting-standards and reviewer-objection links.
 Most YLJ pieces will not need it.
 

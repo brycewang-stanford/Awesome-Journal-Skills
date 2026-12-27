@@ -10,7 +10,7 @@ English | [简体中文](README.zh-CN.md)
 
 Twelve agent skills for manuscripts targeted at **Entrepreneurship Theory and Practice (ETP)**. The pack is tuned to entrepreneurship theory, new ventures, founder teams, entrepreneurial finance, ecosystems, and family business; it keeps the manuscript distinct from Journal of Business Venturing, Strategic Entrepreneurship Journal, Research Policy, and Academy of Management Journal and emphasizes entrepreneurship theory with credible venture-level evidence and boundary conditions.
 
-**Official basis checked 2026-06** (re-check volatile details before submission): see [`resources/official-source-map.md`](resources/official-source-map.md).
+**Official basis checked 2026-12-27** (re-check volatile details before submission): see [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## Why a separate stack?
 

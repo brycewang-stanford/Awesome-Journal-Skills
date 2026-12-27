@@ -1,6 +1,6 @@
 # 官方来源核验表 — 《计算机研究与发展》(Journal of Computer Research and Development, JCRD)
 
-核验日期：2026-07-09
+复核日期：2026-12-27（re-verified 2026-12-27；首次核验 2026-07-09）
 
 本表记录构建本技能包所用的官方与交叉核对来源。《计算机研究与发展》(Journal of Computer
 Research and Development, JCRD) 是由中国科学院计算技术研究所与中国计算机学会 (CCF) 主办、
@@ -10,67 +10,127 @@ Research and Development, JCRD) 是由中国科学院计算技术研究所与中
 
 ## 访问方式说明 (access-method note)
 
-核验环境网关对 `crad.ict.ac.cn`、`eshukan.com`、`zh.wikipedia.org` 的直接抓取在 2026-07-09
-返回 **HTTP 403**（与本仓库核验其他站点时所见的网关封锁一致）。因此官方页面均通过**搜索引擎对精确
-URL 的渲染**阅读，并与 CNKI/NewCNKI、万方 (wanfangdata)、维普 (cqvip)、百度百科、CCF 推荐中文
-科技期刊目录 (PDF) 及中科院计算所学术出版物页面交叉核对。凡不能在 ≥2 个surface 上确认的数字一律
-标注 **待核实**，绝不杜撰影响因子、录用率、版面费、审稿周期或主编。所有事实锚定 2026 年状态。
+2026-12-27 复核时 `crad.ict.ac.cn` 可**直接读取**。各栏目页正文由官网自己的公开数据接口载入，本次
+读到的是该接口返回的正文，以及"资料下载"页上的官方文件（投稿声明、正刊模板、修改稿自检表、参考
+文献规范、缴费指引）。旧地址 `https://crad.ict.ac.cn/CN/column/column4.shtml` 现返回空白页，已停用，
+请改用下表的《投稿须知》地址。标注"未重读"的行沿用原访问日期。
 
 ## 主要官方来源
 
-| # | 来源 URL | 核验内容 | 访问日期 |
+| # | 来源 URL | 核验内容 | 读取方式 / 日期 |
 |---|---|---|---|
-| 1 | https://crad.ict.ac.cn/ | JCRD 官网首页：刊名、主办单位、当期目次与专题栏目 | 2026-07-09 |
-| 2 | https://crad.ict.ac.cn/CN/column/column4.shtml | 官方《投稿须知》：只收中文稿、双盲评审、征稿范围、稿件类型 | 2026-07-09 |
-| 3 | https://crad.ict.ac.cn/tougaozhinan | 投稿须知页（格式、摘要、参考文献、伦理与学术不端） | 2026-07-09 |
-| 4 | https://crad.ict.ac.cn/qikanjieanjie | 期刊简介：创刊 1958、旧称《电子计算机动态》、月刊、科学出版社 | 2026-07-09 |
-| 5 | https://crad.ict.ac.cn/changjianwenti | 常见问题 (Q&A)：投稿流程、状态查询、常见格式问题 | 2026-07-09 |
-| 6 | https://ict.cas.cn/xscbw/jsjyjyfz/ | 中科院计算所学术出版物页：JCRD 官方定位与主办关系 | 2026-07-09 |
-| 7 | https://www.ccf.org.cn/ccftjgjxskwml/ | CCF「计算领域高质量科技期刊分级目录」：JCRD 列 T1 类 | 2026-07-09 |
-| 8 | CCF 推荐中文科技期刊目录 (2019) PDF | JCRD 列 CCF A 类中文期刊 | 2026-07-09 |
-| 9 | https://www.newcnki.net/info/4452.html | CNKI 期刊页：ISSN 1000-1239、CN 11-1777/TP、月刊 | 2026-07-09 |
-| 10 | https://sns.wanfangdata.com.cn/perio/jsjyjyfz | 万方期刊主页：刊名英译、栏目与被收录情况 | 2026-07-09 |
+| 1 | https://crad.ict.ac.cn/ | JCRD 官网首页：刊名、主办单位、当期目次与专题征稿 | 直接读取，2026-12-27 |
+| 2 | https://crad.ict.ac.cn/tougaozhinan | 官方《投稿须知》：只收中文稿、双盲评审、征稿范围、稿件类型、篇幅建议、投稿声明 | 直接读取，2026-12-27 |
+| 3 | https://crad.ict.ac.cn/changjianwenti | 常见问题：审稿周期、费用、模板与 Word 要求、会议扩展、专题投稿方式 | 直接读取，2026-12-27 |
+| 4 | https://crad.ict.ac.cn/ziliaoxiazai | 资料下载：投稿声明、正刊模板（docx）、修改稿自检表、参考文献规范、不涉密证明、著作权转让声明、缴费指引 | 直接读取，2026-12-27 |
+| 5 | https://crad.ict.ac.cn/keyanchengxin | 科研诚信：AIGC 使用须披露和声明 | 直接读取，2026-12-27 |
+| 6 | https://crad.ict.ac.cn/data | 关联数据汇交：论文关联数据存缴共享政策 | 直接读取，2026-12-27 |
+| 7 | https://crad.ict.ac.cn/qikanjieanjie | 期刊简介：创刊 1958、月刊、科学出版社、CCF A 类与 T1 | 直接读取，2026-12-27 |
+| 8 | https://crad.ict.ac.cn/xianrenbianweihui | 第十届编委会（2026—2030）名单 | 直接读取，2026-12-27 |
+| 9 | https://crad.ict.ac.cn/lianxifangshi | 联系方式 | 直接读取，2026-12-27 |
+| 10 | https://www.ccf.org.cn/ccftjgjxskwml/ | CCF《计算领域高质量科技期刊分级目录（2025）》及其 PDF：JCRD 列 **T1** 类 | 直接读取，2026-12-27 |
+| 11 | https://ict.cas.cn/xscbw/jsjyjyfz/ | 中科院计算所学术出版物页：JCRD 官方定位与主办关系 | 未重读，2026-07-09 |
+| 12 | CCF 推荐中文科技期刊目录 (2019) PDF | JCRD 列 CCF A 类中文期刊 | 未重读，2026-07-09 |
+| 13 | https://www.newcnki.net/info/4452.html | CNKI 期刊页：ISSN 1000-1239、CN 11-1777/TP、月刊 | 未重读，2026-07-09 |
+| 14 | https://sns.wanfangdata.com.cn/perio/jsjyjyfz | 万方期刊主页：刊名英译、栏目与被收录情况 | 未重读，2026-07-09 |
 
 ## 已核验用于技能的 2026 事实
 
 - **刊名与英译**：《计算机研究与发展》，英文名 **Journal of Computer Research and Development
-  (JCRD)**（官网与万方一致）。刊名英文词 Journal / Computer / Research / Development 与本包目录名
+  (JCRD)**（来源 1、14）。刊名英文词 Journal / Computer / Research / Development 与本包目录名
   一致，正文各技能均自然复现。
 - **主办与出版**：中国科学院计算技术研究所 + 中国计算机学会 (CCF) 主办，**科学出版社**出版
-  （来源 1/4/6）。
+  （来源 7、11）。
 - **创刊与地位**：创刊于 **1958 年**，旧称《电子计算机动态》，为中国第一本计算机刊物；现为
-  **月刊**（来源 4）。
-- **刊号**：ISSN **1000-1239**，CN **11-1777/TP**（来源 9；两处 surface 一致）。
-- **分级**：CCF **A 类**中文期刊、CCF「计算领域高质量科技期刊分级目录」**T1** 类（来源 7/8）。
-- **语种**：**只接收中文稿，不受理英文稿**；要求无一稿多投、未在正式出版物发表（来源 2）。
-- **评审**：**双盲评审**——外审专家只见稿件内容、不见作者身份，作者稿件亦须隐去身份信息（来源 2）。
-- **稿件类型**：学术论文、技术报告、综述、研究热点论文（来源 2）。
-- **征稿范围**：计算机体系结构；计算机网络与通信；网络与信息安全；人工智能；软件技术；图形图像、
-  信息检索等应用技术；及其他计算机相关领域（来源 2）。
-- **专题栏目**：本刊定期以**专题(special topic)**组稿，由**客座编辑**牵头面向前沿主题征文（如
-  「应用驱动的大数据计算与分析技术专题」「优青专题」及人工智能、需求工程等主题专题），综述与原创
-  并重（来源 1/10；专题名称为历史样例）。
+  **月刊**（来源 7）。
+- **刊号**：ISSN **1000-1239**，CN **11-1777/TP**（来源 13）。
+- **分级**：CCF **A 类**中文期刊、CCF 分级目录（2025）**T1** 类（来源 7、10、12）。
+- **语种**：**只接收中文稿，不受理英文稿**，也不收译文；要求无一稿多投（来源 2、3）。
+- **评审**：**双盲评审**——上传文件须隐去作者、单位、基金与作者简介；修改稿与修改说明同样隐去
+  （来源 2）。
+- **投稿声明（投稿时必交）**：投稿时须上传**全体作者手写签名**的投稿声明，"如不提供不予受理"
+  （来源 2、4）。声明第 5 条要求：使用 AIGC 内容的，投稿时书面说明工具名称、版本、时间、用途与
+  生成内容。第一作者为学生的，声明还须导师签字。
+- **稿件类型与篇幅**：**学术论文、综述、快报短文**三类；官方**建议**学术论文不超过 **15 页**、综述
+  不超过 **20 页**、短文不超过 **4 页**（来源 2）。须知未说明是否计入参考文献。
+- **征稿范围**：计算机体系结构；并行与分布式计算；计算机网络与通信；网络与信息安全；人工智能；
+  软件技术；图形图像、信息检索等应用技术；及其他计算机相关领域（来源 2）。
+- **模板**：官网只提供 **Word（docx）** 正刊模板，没有 LaTeX 模板；投稿阶段模板仅作参考，不必严格
+  套用；**修改稿必须用 Word**（来源 3、4）。
+- **摘要、关键词与题名**：模板要求英文 Abstract **至少 200 个词**（否则影响 EI 收录）、关键词
+  **至少 5 个**；修改稿自检表要求中文摘要以 **300 字**左右为宜、中文题名一般不超过 **22 个**汉字、
+  英文题名不超过 10 个实词（来源 4）。自检表用于修改阶段，投稿时宜提前对齐。
+- **正文后声明**：模板在参考文献之前设"**AIGC 使用声明**"（默认语句为"本稿件不存在人工智能
+  生成内容的不当使用"；有实质使用则写明工具、版本、时间、用途与内容；拼写语法检查与文献格式整理
+  无需披露）和"**作者贡献声明**"（评审阶段隐去作者信息）（来源 4、5）。
+- **数据政策**：鼓励将论文关联数据存缴至科学数据银行 (ScienceDB)，推荐 CC-BY 4.0，允许设保护期或
+  按请求获取；《数据可用性声明》置于正文之后、参考文献之前；作者在**录用阶段**完成数据提交
+  （来源 6）。属鼓励性政策，不是投稿门槛。
+- **参考文献**：本刊自有《参考文献规范》（2008 版；格式与 GB/T 7714 相近，规范本身未写明依据）：顺序编码、标注 [J]/[C] 等类型标识、
+  作者 3 人以上加 "et al"、条目末尾不加句号；**中文文献先写英文条目，再在括号中写中文条目**并注
+  "(in Chinese)"（来源 4）。
+- **审稿周期**：常见问题称一般 **3~4 个月**，3 个月后可查询；超过 6 个月，作者书面通知编辑部并
+  收到确认回复后，方可自行处理（来源 2、4）。退稿后改投本刊，须至少 2 个月后且有明显改进，并附修改说明（来源 2）。
+- **费用**：收取**审稿费与版面费，具体金额官网未公布**；彩色印刷另收 400 元/版面；第一作者为 CCF
+  会员版面费 8.5 折（来源 2、3）。
+- **会议扩展**：已发表会议论文可扩展投稿，须有新的创新内容（不少于 1/3），并另附与会议论文的差异
+  说明（来源 3）。
+- **初审后与录用后**：初审通过后须邮寄一份含作者信息的纸质稿；录用后提交不涉密证明与著作权转让
+  声明；录用后不得变更作者与单位（来源 2、4）。录用稿在 CNKI 网络首发（来源 3）。
+- **编委会**：第十届（2026—2030），主编**徐志伟**；副主编郑纬民、吕建、钱德沛、冯登国、周志华、
+  李华伟（来源 8）。
+- **专题栏目**：本刊定期以**专题(special topic)**组稿，由**特邀编委**组织评审，综述与原创并重。
+  投专题时在"给编辑部留言"中写明专题名称，系统内没有单独的专题选项；专题评审可能在系统外进行，
+  稿件状态会停在"确认"（来源 3）。当前征稿："智能文明时代的社会计算前沿理论与方法"，截稿
+  2027-03-31，2027 年 8 月出版（来源 1）。
 - **联系方式**：编辑部邮箱 **crad@ict.ac.cn**；通信地址 北京 2704 信箱《计算机研究与发展》编辑部，
-  邮编 100190；电话 (010) 62620696（来源 2）。
-- **被收录**：Ei、Scopus、CSCD、CSTPCD、CNKI 等（来源 10；多 surface 转述）。
+  邮编 100190；电话 (010) 62620696、62600350（来源 9）。编辑部不接受中介代理投稿（来源 1）。
+- **被收录**：EI 等（来源 3、7）；Scopus、CSCD、CSTPCD、CNKI 见来源 14（二手转述）。
 
 ## 专题(special topic)组稿模型（本刊区分度所在）
 
 JCRD 与《计算机学报》(综合长文)、《软件学报》(软件方向) 等姊妹刊最大的区分在于**每期常围绕
-前沿主题组织专题**：编委会或**客座编辑**发布专题征稿启事，设定主题范围、投稿与出版时间表，专题内
-综述 (survey) 与原创研究并行刊出。作者投稿时既可投常规栏目，也可投**对口专题**——投专题需在系统内
-选择对应专题并可能受专题时间表约束。因此「选题→匹配专题/栏目」是本包 `jcrd-topic-selection` 的
-最高杠杆动作。专题的**具体主题、客座编辑名单与截稿时间逐期不同**，务必以官网当期专题征稿启事为准。
+前沿主题组织专题**：编委会或**特邀编委**发布专题征稿启事，设定主题范围、投稿与出版时间表，专题内
+综述 (survey) 与原创研究并行刊出。作者投稿时既可投常规栏目，也可投**对口专题**——投专题需在给
+编辑部的留言中注明专题名称，并受专题时间表约束。因此「选题→匹配专题/栏目」是本包
+`jcrd-topic-selection` 的最高杠杆动作。专题的**具体主题、特邀编委名单与截稿时间逐期不同**，务必以
+官网当期专题征稿启事为准。
 
 ## 仍需逐期/逐年核实（待核实）
 
-- **主编与编委会名单**：不同 surface 给出主编姓名不一致（一处作徐志伟，另有孙凝晖为前任之说），
-  以官网编委会页当期名单为准 —— **待核实**。
 - **影响因子**：不同来源差异较大（复合影响因子约 3.363~4.149、综合影响因子约 2.283~2.55 区间），
   统计口径与年份不同 —— **待核实**，引用前查最新《中国科技期刊引证报告》。
-- **版面费 / 审理费**具体数额 —— **待核实**（官方未公开统一数字，勿杜撰）。
-- **审稿周期**：投稿人经验约「总计 4 个月左右，编委初审约 1 周、外审约 1 个月」，为个案转述而非
-  官方承诺 —— **待核实**。
-- **摘要字数、篇幅上限、模板版本 (Word/LaTeX)** 的精确数值以当期《投稿须知》与官方模板为准 ——
-  部分 **待核实**。
-- **专题当期主题、客座编辑、截稿日** —— 逐期变动，**待核实**。
+- **审稿费与版面费**具体数额 —— 官网须知、常见问题与缴费指引均未写明金额，以缴费通知为准，
+  **待核实**（勿杜撰）。
+- **补充材料/多媒体附件**的格式与大小 —— 读到的页面未提及，**待核实**。
+- **专题当期主题、特邀编委、截稿日** —— 逐期变动，用前重开官网首页。
+
+## Machine-readable submission rules
+
+Compiled from the prose above for tools/preflight.py; the prose is authoritative and python3 tools/venue_rules.py --check fails if the two disagree.
+
+```json
+{
+  "schema": "ajs-preflight-rules/1",
+  "venue": "Journal of Computer Research and Development (计算机研究与发展)",
+  "verified": "2026-12-27",
+  "rules": {
+    "review_mode": {"value": "double-blind", "source": "https://crad.ict.ac.cn/tougaozhinan", "note": "hide authors, affiliations, funding and author bios in the uploaded file, the revision and the revision note"},
+    "main_text_pages_max": {"value": 15, "soft": true, "source": "https://crad.ict.ac.cn/tougaozhinan", "note": "recommended length for 学术论文 (full research article); 综述 20 pages, 快报短文 4 pages"},
+    "page_limit_includes_references": {"value": null, "note": "the guide does not say whether references count"},
+    "abstract_chars_max": {"value": 300, "soft": true, "source": "https://crad.ict.ac.cn/ziliaoxiazai", "note": "Chinese abstract about 300 characters, from the revised-manuscript self-check form; the English Abstract must have at least 200 words"},
+    "title_chars_max": {"value": 22, "soft": true, "source": "https://crad.ict.ac.cn/ziliaoxiazai", "note": "Chinese title, from the revised-manuscript self-check form"},
+    "keywords_required": {"value": true, "source": "https://crad.ict.ac.cn/ziliaoxiazai"},
+    "keywords_min": {"value": 5, "source": "https://crad.ict.ac.cn/ziliaoxiazai", "note": "official template and self-check form: at least 5"},
+    "conditional_statements": {"value": ["ai_use_disclosure"], "source": "https://crad.ict.ac.cn/keyanchengxin", "note": "AIGC use must be disclosed: in the signed 投稿声明 and in the AIGC使用声明 section before the references"},
+    "submission_fee": {"value": "review fee (审稿费) and page charge (版面费) apply; amounts are not published on the site; colour pages 400 CNY each; 15% off the page charge when the first author is a CCF member", "source": "https://crad.ict.ac.cn/changjianwenti"},
+    "portal": {"value": "https://crad.ict.ac.cn/ (作者中心); a 投稿声明 with handwritten signatures of all authors must be uploaded at submission or the paper is not handled; for a special topic, name it in the message to the editors", "source": "https://crad.ict.ac.cn/tougaozhinan"},
+    "template": {"value": "Word (docx) 正刊模板 only, for reference at submission; no LaTeX template", "source": "https://crad.ict.ac.cn/ziliaoxiazai"},
+    "file_format": {"value": "revised manuscripts must be Word", "source": "https://crad.ict.ac.cn/changjianwenti"},
+    "reference_style": {"value": "house 参考文献规范 (close to GB/T 7714, but the document does not name it as its basis): numbered in citation order, type codes, first 3 authors then et al; Chinese works in English first, then the Chinese entry in parentheses", "source": "https://crad.ict.ac.cn/ziliaoxiazai"},
+    "language": {"value": "Chinese only; no English manuscripts and no translations", "source": "https://crad.ict.ac.cn/tougaozhinan"},
+    "data_code_policy": {"value": "data sharing encouraged (ScienceDB, CC-BY 4.0 recommended); 数据可用性声明 goes after the body and before the references; data deposited at the acceptance stage", "source": "https://crad.ict.ac.cn/data"},
+    "llm_policy": {"value": "AIGC use must be disclosed and declared (tool, version, time, purpose, generated content); spelling, grammar and reference-formatting tools exempt; authors remain fully responsible", "source": "https://crad.ict.ac.cn/keyanchengxin", "note": "the page states the duty to disclose; the details and the exemption come from the 投稿声明 and the 正刊模板 (https://crad.ict.ac.cn/ziliaoxiazai)"}
+  }
+}
+```

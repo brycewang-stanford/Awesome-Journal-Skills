@@ -68,7 +68,7 @@ dependence recorded.
 
 ## How the Annals referee reads your prose
 
-Review at this journal is single-blind expert verification, frequently stretching past
+Review at this journal is expert verification of the proof, and it can stretch past
 a year. Assume every softening word will be tested: the referee's default at "it is
 easy to see" is to try to see it, and each failure erodes trust in the steps they
 cannot check. A first "clearly" that conceals a subtlety invites a report that

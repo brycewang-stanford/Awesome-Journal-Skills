@@ -15,7 +15,7 @@
       "name": "pldi-skills",
       "version": "1.2.0",
       "source": "./",
-      "description": "Twelve PLDI-specific skills for programming-languages conference strategy, grounded in the PLDI 2026 Call for Papers, pldi26.sigplan.org track pages, PACMPL author guidelines, and SIGPLAN's Empirical Evaluation Guidelines.",
+      "description": "Twelve PLDI-specific skills for programming-languages conference strategy, grounded in the PLDI 2027 Call for Papers, pldi27.sigplan.org track pages, PACMPL author guidelines, and SIGPLAN's Empirical Evaluation Guidelines.",
       "author": {
         "name": "Bryce Wang",
         "email": "brycew6m@stanford.edu"

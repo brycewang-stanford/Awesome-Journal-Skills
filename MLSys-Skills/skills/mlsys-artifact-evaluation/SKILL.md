@@ -1,6 +1,6 @@
 ---
 name: mlsys-artifact-evaluation
-description: Use when packaging an accepted MLSys paper's code, configs, and measurement scripts for the venue's post-acceptance artifact evaluation, targeting the Availability, Functional, and Reproducible badges, writing the Artifact Appendix, handling hardware that AE reviewers cannot access, and answering anonymous evaluator questions.
+description: Use when packaging an accepted MLSys paper's code, configs, and measurement scripts for the venue's post-acceptance artifact evaluation, targeting the Availability, Functional, and Reproducible badges, writing the Artifact Appendix, handling hardware that AE reviewers cannot access, and answering anonymous evaluators' questions.
 ---
 
 # MLSys Artifact Evaluation
@@ -8,12 +8,14 @@ description: Use when packaging an accepted MLSys paper's code, configs, and mea
 Use this after acceptance, when deciding whether and how to enter MLSys artifact
 evaluation. AE is one of this venue's defining institutions: a separate committee
 evaluates how well artifacts support the paper's claims and awards badges. In the 2026
-cycle (verified 2026-07-08): submission of artifact abstract, paper PDF, and Artifact
-Appendix to a dedicated AE site by March 8; evaluation window March 8 - April 8;
-badges for **Availability**, **Functional**, and **Reproducible**; anonymous
-reviewer-author interaction during evaluation; and a small number of Distinguished
-Artifact Awards for exceptional packages. Reopen the current Call for Artifact
-Evaluations before relying on any of these mechanics.
+cycle (archive snapshot, re-verified 2026-12-27): submission of artifact abstract, paper PDF,
+and Artifact Appendix to a dedicated AE site (`mlsys26ae.hotcrp.com`) by March 8, 20:00 UTC;
+evaluators at work March 8 - April 8; results April 16; badges for **Availability**,
+**Functional**, and **Reproducible** under the ACM badging policy; **single-blind** review, in
+which evaluators stay anonymous but authors do not; and a small number of Distinguished
+Artifact Awards for exceptional packages. The MLSys 2027 call confirms a voluntary,
+post-acceptance AE under the ACM policy that does not influence acceptance, but the 2027 Call
+for Artifact Evaluations was not published on 2026-12-27, so its dates are 待核实.
 
 ## Badge strategy — decide the target first
 
@@ -94,7 +96,7 @@ a hidden internet dependency mid-window will not restart with goodwill.
 
 ## During the evaluation window
 
-- Interaction is anonymous and mediated; respond within a day — the window is
+- Evaluators are anonymous and may contact you through the site; respond within a day — the window is
   finite (one month in 2026) and a stuck evaluator is a failed badge.
 - Treat every evaluator failure as a packaging bug to fix and re-push, not a user error
   to explain away; committees typically allow artifact updates during evaluation.
@@ -103,7 +105,8 @@ a hidden internet dependency mid-window will not restart with goodwill.
 
 ## Why bother
 
-Badges appear with the paper and signal to this community — where results are routinely
+Badges appear with the paper — in 2026, badge winners had to add the badges and the Artifact
+Appendix to the camera-ready — and signal to this community — where results are routinely
 questioned as hardware-specific — that a third party ran your code. The Distinguished
 Artifact Award exists because MLSys treats the artifact as part of the scholarship, and
 a badged artifact keeps producing citations after the conference ends.
@@ -112,7 +115,8 @@ a badged artifact keeps producing citations after the conference ends.
 
 - Badge names, the AE site, deadlines, and whether AE remains post-acceptance-optional
   are all per-cycle decisions; the 2026 mechanics above are anchors to verify.
-- The Artifact Appendix template, if one is mandated, comes from the current AE call.
+- The Artifact Appendix template comes from the current AE call; 2026 linked the cTuning
+  template (https://ctuning.org/ae/templates/ae-20190108.tex).
 
 ## Output format
 

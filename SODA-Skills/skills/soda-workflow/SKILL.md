@@ -5,8 +5,9 @@ description: Use when planning a SODA (ACM-SIAM Symposium on Discrete Algorithms
 
 # SODA Workflow
 
-The 2027 anchor calendar, checked 2026-07-08 (SIAM SODA27/ALENEX27/SOSA27 pages
-via search renderings; `siam.org` blocked direct fetches): papers due **July 9,
+The 2027 anchor calendar, SODA dates re-checked 2026-12-27 and satellite dates checked
+2026-07-08 (SIAM SODA27/ALENEX27/SOSA27 pages via archive and search renderings;
+`siam.org` blocks direct fetches): papers due **July 9,
 2026 (AoE)** on `soda27.hotcrp.com`; reviews to authors by September 1; responses
 due September 4; decisions October 2026; conference **January 24-27, 2027,
 Philadelphia**, co-located with ALENEX (papers due July 20, 2026) and SOSA
@@ -21,8 +22,8 @@ Theory groups plan around three rotating deadlines, and SODA's is the summer one
 | Beat | Deadline season | Conference season | 2026-27 anchors |
 |---|---|---|---|
 | SODA | early-mid July | January | July 9, 2026 → January 24-27, 2027 |
-| STOC | early November | June | pattern; 2027 dates 待核实 |
-| FOCS | early April | October-November | pattern; 2027 dates 待核实 |
+| STOC | early November | June | November 2, 2026 → June 6-10, 2027 (Atlanta) |
+| FOCS | early April | October-November | no FOCS 2027 call online on 2026-12-27 (FOCS 2026: April 1) |
 
 Sitting in SODA's seat, the planning consequences are:
 
@@ -36,7 +37,8 @@ Sitting in SODA's seat, the planning consequences are:
   twelve (next SODA). Theory culture never punishes a year's delay; it always
   punishes a broken lemma. When in doubt, wait.
 - January is also **ITCS** season: a conceptual paper rejected from SODA often
-  fits ITCS's early-September deadline pattern (2027 dates: 待核实).
+  fits ITCS, but not in the same cycle: ITCS 2027 closed September 4, 2026, before SODA
+  decisions, and bars papers submitted to another archival conference.
 
 ## Backward plan to July 9
 
@@ -55,8 +57,8 @@ the writing window converts both into deadline-night work.
 
 ## If the deadline is this week
 
-This pack's anchor deadline (July 9, 2026) sits in early July — so a reader in
-the first week of July 2026 is not planning, but triaging. Honest triage:
+SODA deadlines sit in early July (July 9 for SODA 2027), so a reader in that week is not
+planning, but triaging. Honest triage:
 
 | State of the paper today | Verdict |
 |---|---|

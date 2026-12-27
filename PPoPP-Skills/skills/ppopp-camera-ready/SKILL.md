@@ -5,7 +5,7 @@ description: Use when preparing a PPoPP camera-ready, covering systematic de-ano
 
 # PPoPP Camera-Ready
 
-Prepare the final version after acceptance (PPoPP 2026: final paper due 9 January 2026). The
+Prepare the final version after acceptance (**PPoPP 2027: final paper due 15 January 2027**). The
 camera-ready converts an anonymized submission into an archival ACM proceedings paper in the
 **two-column `acmart` `sigplan`** format. It is **separate from the artifact-evaluation deadline**;
 do not let one slip because you were focused on the other. Work through de-anonymization, ACM
@@ -36,15 +36,19 @@ identity now gets it back, and nowhere is left half-anonymized.
   class or column format at camera-ready.
 - Fill **CCS Concepts** and **keywords** — required ACM metadata that also feeds indexing; choose
   concepts under computing methodologies / parallel computing that match your contribution.
-- Confirm the paper title, author order, and abstract match what was accepted; late changes need
-  chair approval.
+- Confirm the paper title and abstract match what was accepted. **Authors cannot be added or
+  removed after submission**; only their order may be adjusted at this stage.
+- **License and charge (2027 call):** choose CC-BY or CC-BY-NC-ND. If the corresponding author's
+  institution is not in ACM Open, the subsidized 2027 APC is **$500 (ACM or SIG member)** or **$750
+  (non-member)**; low-income countries get a 100% waiver and lower-middle-income countries 50% off.
+- **Every author needs an ORCID iD.** Keep the generative-AI disclosure in the Acknowledgments.
 
 ## Artifact and badges
 
 - If the artifact earned badges (Functional/Reusable and/or Results Reproduced), add the **ACM badge
   images** the AE chairs specify and cite the archived artifact.
-- Add the **Artifacts Available** badge if you deposited the artifact and received the
-  publisher-granted green badge from your DOI link.
+- The **Artifacts Available** badge needs a permanent public archive with a persistent identifier;
+  follow the AE chairs' or publisher's notice on how it is applied.
 - Replace every anonymized/placeholder link with the **permanent DOI** (Zenodo/figshare/Software
   Heritage); a personal GitHub URL is not archival and may rot before the proceedings do.
 - Verify the paper's Data/Artifact Availability statement points at the final DOI, not a review-time
@@ -59,7 +63,7 @@ identity now gets it back, and nowhere is left half-anonymized.
 [Color]        readable in grayscale (many proceedings print/copy in B&W); don't encode data by hue alone
 [References]   full author lists (no "et al."); DOIs present; ACM reference format
 [Metadata]     rights block, DOI, CCS concepts, keywords, ORCIDs all filled
-[Page count]   within the camera-ready limit (the extra page some venues grant is cycle-specific — confirm)
+[Page count]   within the camera-ready limit (the 2027 call states no extra page — confirm in the acceptance email)
 ```
 
 ## Common camera-ready failures

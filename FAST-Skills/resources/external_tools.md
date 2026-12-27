@@ -1,11 +1,10 @@
 # External Tools - USENIX FAST
 
-Access date: 2026-07-09
+Access date: 2026-07-09; `usenix.org` links re-checked 2026-12-27
 
 Use these surfaces after reopening the current FAST cycle pages. FAST mechanics — number and dates
 of deadlines, page limits, one-shot-revision and shepherding rules, artifact badges — are decided
-per edition, and the `usenix.org`/`dl.acm.org` gateway may block direct fetches (read via search
-renderings and cross-check dblp and the USENIX proceedings mirror). Do not confuse this venue with
+per edition. Do not confuse this venue with
 same-named events in other communities; this is the **USENIX** File and Storage Technologies
 conference only.
 
@@ -15,9 +14,11 @@ conference only.
 - FAST '26 home (Santa Clara, Feb 24-26, 2026): https://www.usenix.org/conference/fast26
 - FAST '26 Call for Papers: https://www.usenix.org/conference/fast26/call-for-papers
 - FAST '26 double-blind guidance: https://www.usenix.org/conference/fast26/double-blind-guidance
-- FAST '27 Call for Papers (next live target): https://www.usenix.org/conference/fast27/call-for-papers
+- FAST '28 preliminary Call for Papers (next live target): https://www.usenix.org/conference/fast28/call-for-papers
+- FAST '27 Call for Papers (both rounds decided): https://www.usenix.org/conference/fast27/call-for-papers
+- FAST '27 final-paper instructions: https://www.usenix.org/conference/fast27/instructions-presenters
 - FAST '27 Call for Artifacts: https://www.usenix.org/conference/fast27/call-for-artifacts
-- FAST '27 Spring HotCRP: https://fast27spring.usenix.hotcrp.com/ (Fall uses a separate instance)
+- FAST '27 Spring HotCRP: https://fast27spring.usenix.hotcrp.com/ (Fall: https://fast27fall.usenix.hotcrp.com/)
 - USENIX paper templates (LaTeX/Word, two-column): https://www.usenix.org/conferences/author-resources/paper-templates
 - USENIX Test of Time Awards: https://www.usenix.org/conferences/test-of-time-awards
 - USENIX Best Papers: https://www.usenix.org/conferences/best-papers
@@ -35,7 +36,7 @@ conference only.
 
 - HotCRP profile, conflicts, coauthor emails, topic tags, and — critically — **which of the two
   deadlines** (Spring or Fall) you are targeting; each has a separate HotCRP site and cutoff.
-- USENIX two-column template compliance, the current page limit (FAST '27: 12 pages long / 6 short,
+- USENIX two-column template compliance, the current page limit (FAST '27/'28: 12 pages long / 6 short,
   **excluding references**), and PDF export at 10-point on 12-point leading.
 - Double-blind sweep: anonymize the PDF and references, write about your own prior work in the
   third person, and scrub identity from any linked artifact, tool name, or trace-hosting URL.

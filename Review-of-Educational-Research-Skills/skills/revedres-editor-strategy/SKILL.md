@@ -14,7 +14,11 @@ description: Use when anticipating editor and reviewer expectations, framing the
 
 ## How RER is refereed (and what that means for you)
 
-RER reviews are **submitted and peer-reviewed by AERA/SAGE** — there is no commissioning editor pre-clearing your topic, so the manuscript must win on its own. The co-editors (the most-recent-listed team based at Penn State — Boveda, Ford, Frankenberg, López; publicized as the 2022–2025 team, with no 2026+ successor team announced as of 2026-06-23 web search; 检索于 2026-06-23，以官网为准) desk-screen for fit and rigor before assigning masked reviewers. Two questions decide the manuscript:
+RER reviews are **submitted and peer-reviewed by AERA/SAGE** — there is no commissioning editor pre-clearing your topic, so the manuscript must win on its own. The co-editors desk-screen for fit and rigor before assigning masked reviewers.
+
+The co-editor team is changing (检索于 2026-12-27；以官网为准). The outgoing six are Mildred Boveda, Karly Sarita Ford, Erica Frankenberg, Daniel D. Liou, Francesca López, and Sadhana Puntambekar, whose term AERA says ends with 2026. For **2027–2029** AERA appointed a Johns Hopkins team: **Odis Johnson Jr., Norma L. Day-Vines, Rebecca A. Cruz, Amanda Neitzel, and Meagan Call-Cummings**. Look for their opening editorial before framing a new submission.
+
+Two questions decide the manuscript:
 
 1. **Is it genuinely integrative and advancing?** RER explicitly does not want annotated bibliographies or thin stock-takes. Reviewers ask: does the framework reorganize the field and move theory or policy?
 2. **Is the review itself rigorous?** For systematic reviews/meta-analyses: documented exhaustive search (PRISMA), reliable coding, defensible models, risk-of-bias, and sensitivity analysis. Process rigor is not negotiable.

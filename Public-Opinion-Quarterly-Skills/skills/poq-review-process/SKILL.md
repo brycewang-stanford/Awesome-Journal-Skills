@@ -21,18 +21,21 @@ and **AAPOR-standard disclosure** as hard as the substantive claim.
 
 1. **Double-blind.** Reviewers do not know the authors and authors do not know reviewers. Anonymize the
    manuscript accordingly (see `poq-submission`).
-2. **Editorial handling.** An associate editor manages the paper; the **AE may request code and data as
+2. **Editorial handling.** An Editor-in-Chief screens for fit, then an associate editor reads the paper
+   and decides whether it goes to review. The associate editor then manages the paper; the **AE may request code and data as
    a necessary part of peer review** — have your replication materials ready, not just at acceptance.
-3. **Referees.** Typically **two to three** expert referees evaluate the work.
+3. **Referees.** Typically at least **two**, most often **three**, referees evaluate the work. POQ aims to
+   finish review **within three months** for most papers but says it can take longer.
 4. **What referees weigh** (POQ-specific):
    - **Contribution** — to opinion/communication theory, current opinion, or survey validity.
    - **Survey design & Total Survey Error** — coverage, sampling, nonresponse, measurement, mode, weighting.
    - **AAPOR disclosure** — is **Appendix A** complete? Is the **response rate computed per AAPOR
      Standard Definitions**? Are sampling and weighting documented?
    - **Analysis** — design-based inference; reproducibility.
-5. **Decision categories** — reject, revise-and-resubmit, or accept (typical journal practice; confirm
-   current wording — 待核实). Acceptance generally needs the referees persuaded on both substance and
-   method.
+5. **Decisions** — usually **one** revision round: revised papers are almost always either rejected or
+   conditionally accepted after the second round, so treat the R&R as the only chance. Conditional
+   acceptance is not a guarantee of publication. **All rejections are final**, and POQ does not consider
+   revised versions of papers it has declined.
 
 ## Shape the paper to pass
 

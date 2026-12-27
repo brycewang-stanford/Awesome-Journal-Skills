@@ -14,7 +14,7 @@ description: Use when assembling the data and code deposit for a Journal of Envi
 
 ## JEEM's replication expectation
 
-JEEM has a long-standing policy: **all data used must be clearly documented, computational methods explained in enough detail to permit replication, and the data made available to any researcher for replication** — and the **Editor must be notified at submission if these conditions cannot be met** (检索于 2026-06；以官网为准; re-check the current guide for authors, as Elsevier data-availability and code-sharing requirements are tightening). Environmental papers routinely hit this wall because the data are spatial, sensor-derived, or proprietary; the package must show a *credible reproduction path* even when raw data cannot be posted.
+The current guide (2026-03 capture; 检索于 2026-12-27；以官网为准) applies Elsevier's research-data **Option C**: you are required to **deposit research data in a relevant repository, cite and link it in the article, or state why it cannot be shared**; research data here can include code and models. A data statement at submission is encouraged. The 2024 guide went further: on acceptance, authors had to post code, final datasets, and readme files on Mendeley Data or an equivalent repository, and **proprietary-data exemptions had to be requested at initial submission**. That section is absent from the 2026-03 guide; preparing to its standard, and raising any constraint at submission, is the safe course. Review is double anonymized, so keep identifying repository links out of the anonymized manuscript. Environmental papers routinely hit this wall because the data are spatial, sensor-derived, or proprietary; the package must show a *credible reproduction path* even when raw data cannot be posted.
 
 ## Why environmental papers fail replication more often
 
@@ -31,7 +31,7 @@ Three structural features make environmental replications fragile, and the packa
 
 ## Notifying the Editor about data constraints
 
-JEEM's policy requires telling the Editor *at submission* if the data-availability conditions cannot be fully met — do not wait for acceptance. Draft a short data-availability statement that says, per source, whether it is bundled, derived-and-bundled, or restricted-with-access-protocol, and name any source you genuinely cannot share with the reason (license, confidentiality). Pair every restricted source with what you *can* provide: aggregated data, the code that processed it, and synthetic/sample data so the pipeline runs. A candid, complete statement at submission is far better received than a discovered gap at the replication check.
+Tell the Editor *at submission* if data cannot be fully shared — do not wait for acceptance. (The 2024 guide required the exemption request then; the 2026-03 guide requires a statement of why data cannot be shared.) Draft a short data-availability statement that says, per source, whether it is bundled, derived-and-bundled, or restricted-with-access-protocol, and name any source you genuinely cannot share with the reason (license, confidentiality). Pair every restricted source with what you *can* provide: aggregated data, the code that processed it, and synthetic/sample data so the pipeline runs. A candid, complete statement at submission is far better received than a discovered gap at the replication check.
 
 ## Checklist
 

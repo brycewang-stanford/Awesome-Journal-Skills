@@ -7,8 +7,7 @@ description: Use when drafting a POPL author response during the optional multi-
 
 The POPL 2027 call describes the response phase plainly: authors get a multi-day
 period, responding is optional, and a response "must be concise, addressing specific
-points raised in the reviews" (read 2026-07-08; exact window dates were not rendered
-— 待核实 in `resources/official-source-map.md`). At POPL the response is usually the
+points raised in the reviews" (read 2026-12-27; the 2027 window was September 7-10, 2026). At POPL the response is usually the
 last input before the committee decides between reject and *conditional* acceptance,
 so its job is to remove doubts, not to renegotiate the paper.
 
@@ -33,7 +32,8 @@ broken" outweighs every fixed typo.
 
 - Answer the question asked, at the location asked. "See Section 3" without a page,
   definition number, or lemma name reads as evasion.
-- No new theorems, no new mechanization claims. If a reviewer's counterexample
+- No new theorems, no new mechanization claims. The 2027 call makes the second a rule: proofs
+  not presented at submission may not be presented at response time. If a reviewer's counterexample
   exposes a real gap, say what the repaired statement is and where the fix lands —
   the conditional-acceptance revision exists exactly for that.
 - Never hint at who you are; full double-blind holds through this phase, and

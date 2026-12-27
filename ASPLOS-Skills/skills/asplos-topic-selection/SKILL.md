@@ -1,6 +1,6 @@
 ---
 name: asplos-topic-selection
-description: Use when deciding whether a project belongs at ASPLOS or at a single-community venue — applying the cross-layer deletion test, matching against ASPLOS's architecture/PL/OS intersection identity, routing to ISCA/MICRO/HPCA, PLDI/POPL, SOSP/OSDI/EuroSys, SC, or MLSys instead, and choosing between the April and September deadlines.
+description: Use when deciding whether a project belongs at ASPLOS or at a single-community venue — applying the cross-layer deletion test, matching against ASPLOS's architecture/PL/OS intersection identity, routing to ISCA/MICRO/HPCA, PLDI/POPL, SOSP/OSDI/EuroSys, SC, or MLSys instead, and choosing between an edition's submission deadlines.
 ---
 
 # ASPLOS Topic Selection
@@ -8,7 +8,11 @@ description: Use when deciding whether a project belongs at ASPLOS or at a singl
 ASPLOS's self-description is unusually operational: it seeks work that improves the
 core disciplines — operating systems, programming languages, computer architecture —
 **and their intersection**, and its 2027 rapid-review round explicitly prioritizes
-submissions at that intersection (CFP, checked 2026-07-08). Venue fit is therefore
+submissions at that intersection (CFP, re-read 2026-12-27). Work is judged on four
+pillars: advancing architecture, operating systems, or programming languages, or
+introducing a new domain that also pertains to one of them. Single-pillar papers are
+welcome, but only with breakthrough results; work that advances none of the pillars is
+not considered. Venue fit is therefore
 not a prestige question here; it is a screening variable. A technically strong paper
 that lives cleanly inside one community can be filtered in the first round not
 because it is bad but because a single-community venue owns its reviewers.
@@ -64,14 +68,15 @@ Q5  Can the contribution be stated in one sentence that a rapid reviewer
     reading only two pages will believe? Draft that sentence now.
 ```
 
-## Choosing between the two 2027 deadlines
+## Choosing between an edition's deadlines
 
-ASPLOS 2027 offers two submission gates — April 15, 2026 (passed as of 2026-07-08)
-and **September 9, 2026** — framed by the CFP as "submit when ready." Treat the choice
-as an evidence-maturity decision, not a calendar accident:
+ASPLOS 2027 offered two submission gates, April 15 and September 9, 2026, framed by the
+CFP as "submit when ready." Both have passed, and no ASPLOS 2028 call was published on
+2026-12-27, so confirm the next gate before planning around it. Treat the choice as an
+evidence-maturity decision, not a calendar accident:
 
-- Submit September only if the evaluation matrix is complete; the two-deadline model
-  removed the mid-year round, so a miss costs roughly half a year.
+- Submit only if the evaluation matrix is complete. A rejection also bars the paper from
+  the next ASPLOS cycle, so a premature April submission costs the September gate too.
 - A Major Revision outcome effectively adds a private third gate (revision due at the
   camera-ready deadline, six weeks after notification) — but only for papers whose
   core was sound. Do not submit a hollow evaluation hoping for the revision path;
@@ -120,6 +125,6 @@ interrogation script afterward rather than assuming the patch took.
 [Boundary changed] <the named interface>
 [Deletion test] hardware-only remainder: Y/N · software-only remainder: Y/N
 [Route-away target] <venue + one-line reason, or n/a>
-[Deadline call] September 9, 2026 readiness: evidence gaps listed
+[Deadline call] next published gate + readiness: evidence gaps listed
 [Two-page sentence] <the one-sentence contribution a rapid reviewer must believe>
 ```

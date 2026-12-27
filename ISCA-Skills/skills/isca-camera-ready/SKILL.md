@@ -7,18 +7,21 @@ description: Use when converting an accepted ISCA paper into its published form 
 
 Acceptance starts a second, administrative project with real failure modes:
 papers have appeared with anonymization stubs intact, dead artifact links, and
-acknowledgments naming the wrong grant. The 2026 edition maintained a dedicated
-camera-ready guidelines page (`iscaconf.org/isca2026/submit/cameraready.php` —
-its detailed contents were not directly fetchable at verification time, so the
-specific instructions below marked *practice* are community-standard rather than
-quoted rules; the page itself is the authority — 待核实 per edition).
+acknowledgments naming the wrong grant. The 2026 edition's camera-ready page
+(`iscaconf.org/isca2026/submit/cameraready.php`, read 2026-12-27) set: **at most 13
+pages excluding references** (two more than at submission), an optional free artifact
+appendix of at most 2 pages for papers that passed evaluation, the IEEE proceedings
+template and IEEE CPS Author Kit, due May 6, 2026 at 5 PM PT. The 2027 camera-ready page
+was not posted on that date, so its allowance and deadline are 待核实.
 
 ## The publisher variable unique to ISCA
 
 ISCA's ACM SIGARCH + IEEE-CS TCCA co-sponsorship shows up concretely at
 camera-ready: the publishing arrangement varies by edition (the 52nd
-edition's proceedings were ACM-published; the 2026 edition carried IEEE
-branding and pointed LaTeX users at an IEEE template). Everything downstream —
+edition's proceedings were ACM-published; IEEE was the lead publisher for 2026; ISCA
+2027 uses the ACM `acmart` `sigconf` template and ACM open-access publishing, with a
+2027 APC of $500 for ACM/SIG members or $750 for non-members unless an ACM Open
+institution covers the paper). Everything downstream —
 rights forms, copyright blocks, final template, DOI issuer, submission portal
 for finals — follows the edition's publisher. Rule one of ISCA camera-ready:
 **identify this edition's publisher workflow before touching the LaTeX**, and
@@ -62,13 +65,14 @@ changed (a bug found post-acceptance, a rerun under the fixed seed), correct
 them and ensure abstract/intro claims still match the tables — publishing known-
 stale numbers because "it was accepted with them" is how errata happen. Do not
 add new contributions; the version of record should be the reviewed paper,
-healed. Any camera-ready page allowance beyond the submission's 11 text pages is
-edition-specific and was not verified — 待核实 before planning to grow.
+healed. Any camera-ready page allowance beyond the submission's 11 pages is
+edition-specific: 13 in 2026, not yet posted for 2027.
 
 ## Badges, statements, and the artifact block
 
 Coordinate with the AE track (`isca-artifact-evaluation`): earned badges are
-applied to the published paper under the ACM badging framework, and the
+applied to the published paper under the ACM badging framework (in 2026 production staff
+attached them, not the authors), and the
 camera-ready typically carries an artifact-availability statement with the
 archival DOI. Get the DOI *before* the camera-ready deadline by depositing the
 evaluated snapshot early; retrofitting a DOI after the proceedings freeze is
@@ -76,7 +80,7 @@ somewhere between painful and impossible.
 
 ## The June obligations
 
-The 2026 conference ran June 27 - July 1 in Raleigh. Between camera-ready and
+ISCA 2027 runs June 5-9, 2027 in Atlanta, co-located with FCRC. Between camera-ready and
 the conference, in rough order of deadline pressure:
 
 1. **Registration** — whether a specific author-registration category is
@@ -120,7 +124,7 @@ Buffer   Publisher back-and-forth (format rejections are routine, not
 - [ ] Portal's stored PDF downloaded back and re-verified
 - [ ] Registration done; talk slot known; travel and visa in motion
 
-Verified anchors (dates, sponsorship, AE arrangement, 2026 template flavor):
-`../../resources/official-source-map.md`, checked 2026-07-08. The camera-ready
+Verified anchors (dates, sponsorship, AE arrangement, templates):
+`../../resources/official-source-map.md`, checked 2026-12-27. The camera-ready
 page contents, page allowance, rights workflow, and attendance rules for the
 target edition are the controlling sources once posted.

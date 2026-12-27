@@ -56,7 +56,7 @@ to a scope ("directly", "always mediated") that can be defended precisely.
 
 ## Budgeting the defence within ~8,000 words
 
-Mind's ~8,000-word ceiling forces a decision about where the argument earns its space:
+Mind has no formal limit, but its ~8,000-word benchmark forces a decision about where the argument earns its space:
 
 - Give the **load-bearing premise the largest share** of the argumentative wordage; premises no
   competent opponent would contest get a sentence and a pointer.

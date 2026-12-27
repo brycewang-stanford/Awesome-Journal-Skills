@@ -1,6 +1,6 @@
 ---
 name: jop-workflow
-description: Use as the entry point for any The Journal of Politics (JOP) manuscript. Routes to the right JOP sub-skill based on where you are in the lifecycle and whether a Research Article (<= 35 pages) or a Short Article (<= 10 pages) fits. JOP counts pages, not words, and makes acceptance contingent on replicability. It dispatches; it does not draft content.
+description: Use as the entry point for any The Journal of Politics (JOP) manuscript. Routes to the right JOP sub-skill based on where you are in the lifecycle and whether a Research Article (<= 35 pages) or a Short Article (<= 14 pages) fits. JOP counts pages, not words, and makes acceptance contingent on replicability. It dispatches; it does not draft content.
 ---
 
 # JOP Workflow Router (jop-workflow)
@@ -14,7 +14,7 @@ the **page budget** and to start the replication package early.
 
 - Starting a new JOP paper and unsure where to begin
 - Mid-project and unsure which skill applies next
-- Deciding between a **Research Article** (≤ 35 pp) and a **Short Article** (≤ 10 pp)
+- Deciding between a **Research Article** (≤ 35 pp) and a **Short Article** (≤ 14 pp)
 - Returning with a decision letter (route to `jop-rebuttal`)
 
 ## First question: which category?
@@ -22,7 +22,8 @@ the **page budget** and to start the replication package early.
 | Situation | Category | Route to |
 |-----------|----------|----------|
 | Full original study, broad interest | **Research Article** (≤ 35 pages) | normal pipeline below |
-| Single sharp contribution, fits tight | **Short Article** (≤ 10 pages) | normal pipeline, tighter scope |
+| Single sharp contribution, fits tight | **Short Article** (≤ 14 pages) | normal pipeline, tighter scope |
+| Theory + design ready, no data accessed yet | **Registered Report** | `jop-research-design` + JOP's Registered Report Guidelines |
 | Lots of robustness / derivations / SI | keep main text lean | `jop-tables-figures` + Online Appendix (≤ 25 pp) |
 | Empirical/formal results to deposit | replication package | `jop-replication-and-data-policy` early |
 
@@ -38,7 +39,7 @@ What's the argument?             → jop-theory-building
 Is the design defensible?        → jop-research-design
 Are the analyses sound?          → jop-data-analysis
 Are the exhibits clear + lean?   → jop-tables-figures
-Does it fit 35 / 10 pages?       → jop-writing-style
+Does it fit 35 / 14 pages?       → jop-writing-style
 Repro package for the analyst?   → jop-replication-and-data-policy
 How will it be judged?           → jop-review-process
 Ready to submit?                 → jop-submission
@@ -93,7 +94,7 @@ Treat this skill as an executable review pass, not a prose hint. First lock the 
 
 ```
 【Stage】idea / positioning / theory / design / analysis / exhibits / writing / replication / review / submit / rebut
-【Category】Research Article (≤35 pp) / Short Article (≤10 pp)
+【Category】Research Article (≤35 pp) / Short Article (≤14 pp)
 【Route to】jop-<skill>
 【Why】one line
 【Then】the next skill after that

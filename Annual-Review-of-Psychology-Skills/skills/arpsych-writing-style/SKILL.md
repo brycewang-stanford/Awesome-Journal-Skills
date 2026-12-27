@@ -34,7 +34,7 @@ The introduction must promise exactly what the review delivers — so write it o
 4. **Previews the contribution** — what the reader will understand differently after.
 5. **Closes** by foreshadowing the future-directions agenda.
 
-The **abstract** is the most-read paragraph: organizing question, the framework, the headline synthesis, and the open agenda — no method-section throat-clearing.
+The **abstract** (150 words maximum) is the most-read paragraph: organizing question, the framework, the headline synthesis, and the open agenda — no method-section throat-clearing.
 
 ## The future-directions close (do not skip it)
 

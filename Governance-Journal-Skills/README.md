@@ -28,10 +28,10 @@ that travels **across cases and systems**, a design defended on its own methodol
 **double-blind** preparation with a **separate title page**, and a **Data Availability Statement** that
 states whether replication materials exist and how to reach them.
 
-> **Official basis checked 2026-06** — facts here are drawn from the Wiley Online Library journal page,
-> the journal's author guidelines, and IPSA SOG/RC27 sources. Volatile specifics (editors and term,
-> exact word/abstract caps, submission portal, fees/APC, ORCID and reference-style detail) change;
-> items not directly confirmed are marked **待核实** in
+> **Official basis checked 2026-12-27** — facts here are drawn from the Wiley Online Library journal page
+> and the journal's author guidelines, read through archive captures and search renderings because Wiley
+> blocks automated reads. Volatile specifics (editors, word/abstract caps, submission portal, fees/APC, AI
+> declaration) change; how each was read, and what is still open, is recorded in
 > [`resources/official-source-map.md`](resources/official-source-map.md). **Verify on the official
 > journal page before relying on any of them.**
 
@@ -47,22 +47,23 @@ a policy-analysis journal:
 | Scope                 | **Executive politics, public policy, public administration, the organization of the state**   | The paper must speak to comparative governance, not just one country/agency |
 | Premium on            | **A clear, original intervention** that travels across cases and institutional settings        | A purely local administrative report or descriptive case is off-fit       |
 | Methods               | Quantitative, qualitative, comparative-historical — any **rigorous** method making the point   | Match method to question; do not force one template                       |
-| Publisher / owner     | **Wiley(-Blackwell)** / in association with **IPSA SOG (RC27)**                                | Submit via the **Wiley submission system** (检索于 2026-06；以官网为准)    |
+| Publisher / owner     | **Wiley(-Blackwell)** / in association with **IPSA SOG (RC27)**                                | Submit via **Wiley Authors** (检索于 2026-12-27；以官网为准)                 |
 | Review model          | **Double-blind**; **at least two referees** review anonymously                                 | Anonymize the manuscript; supply a **separate title page**                |
 | Out of scope (hard)   | **Corporate governance**; typically **no literature reviews / bibliometric analyses**          | Do not pitch a corporate-governance or pure-review paper here             |
-| Length                | **≤ 9,000 words excluding citations/bibliography** (official); abstract **~150 words**          | Put the word count on the title page; mind the cap from the first draft   |
+| Length                | **≤ 9,000 words excluding citations/bibliography** (official); abstract **~150 words**          | Mind the cap from the first draft; title usually ≤ 12 words              |
 | Transparency          | **Data Availability Statement required**; DOI-citable repository recommended                    | Write the statement honestly; deposit replication materials where you can |
+| Generative AI         | **AI Use Declaration Statement** at submission if generative AI was used                       | Record tools, versions, dates, uses and how outputs were validated       |
 | Pre-analysis plans    | An **anonymized pre-analysis plan may be supplied** as supplementary material                  | Use it to signal prospective, confirmatory design where relevant          |
 
 > *Governance* requires a **Data Availability Statement**, but — unlike APSR's verified
 > reproducibility gate — it is a **mandatory statement**, not a hard pre-publication reproduction check
 > by the editorial office. Be honest about that distinction: build a clean replication package because
 > it is good practice and DOI-citable deposit is recommended, not because the editors will re-run it as
-> a condition of acceptance (检索于 2026-06；以官网为准).
+> a condition of acceptance (检索于 2026-12-27；以官网为准).
 
-The official author guidelines give the working word cap as **≤ 9,000 words** excluding
-citations/bibliography. A third-party listing reports a much lower **3,000–5,000 words**; treat the
-official 9,000 as the working cap and see the **待核实** note on the discrepancy in
+The official author guidelines give the word cap as **≤ 9,000 words** excluding citations/bibliography. The
+**3,000–5,000 words** range is for a different article type, the **Practitioner's Perspective**, for which
+authors contact the editors first. See
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ---
@@ -153,7 +154,7 @@ the cross-case stake explicit before you draft.
   (V-Dem / Quality of Government / World Bank WGI / OECD / Comparative Agendas / ParlGov / Manifesto
   Project / SGI) plus R / Stata / Python, QCA/fsQCA tooling, and CAQDAS for qualitative work
 - [`resources/official-source-map.md`](resources/official-source-map.md) — official Wiley / IPSA SOG
-  URLs behind every fact, with 待核实 markers on unverified items
+  URLs behind every fact, with a list of items not verified
 
 ---
 
@@ -177,8 +178,7 @@ the **comparative policy / administration / institutions** venue, and route off-
 - It does not write a submittable manuscript for you
 - It does not simulate any specific editor's or reviewer's taste
 - It does not assert volatile metadata (current editors and term, exact word/abstract caps,
-  submission portal, fee/APC, reference-style and ORCID specifics) — verify on the official page;
-  unverified items are marked 待核实
+  submission portal, fee/APC, AI-declaration wording) — verify on the official page
 - It does not decide whether your question is of comparative governance significance — that is the
   researcher's call
 - It does **not** turn a corporate-governance paper or a stand-alone literature review into a fit for

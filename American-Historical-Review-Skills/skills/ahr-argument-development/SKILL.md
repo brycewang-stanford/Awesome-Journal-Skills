@@ -76,8 +76,8 @@ house's story carries the periodization claim rather than replacing it.
 
 ## Calibration anchors
 
-- An AHR research article runs to roughly **8,000 words** of text (notes excluded; treat as a firm target
-  and confirm against the journal's current submission guidelines). A thesis that needs 15,000 words to
+- An AHR research article is capped at **8,000 words** of text (notes excluded); the AHA page says longer
+  manuscripts are returned to the author. A thesis that needs 15,000 words to
   defend is usually two articles or a book chapter.
 - The historiographic-stakes bar is **general**, not subfield-local: the claim must matter to historians
   who never work on your archive. "First to study X" clears nothing on its own.

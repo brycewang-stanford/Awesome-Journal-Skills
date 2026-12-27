@@ -95,8 +95,10 @@ licenses and current access terms before use, and verify any JMF-specific policy
 | Owner / publisher | **NCFR** (National Council on Family Relations) / **Wiley** |
 | Review model | **Double-blind anonymous** — anonymize the manuscript |
 | Article formats | Original research (quantitative / qualitative / multi-method); **brief reports** (≤ 25 pp.) for focused contributions, replications, innovative designs, important null findings |
-| Length | Article manuscript **≤ 35 pages** (incl. abstract, text, tables, figures); **Brief Report ≤ 25 pages** |
+| Length | Article manuscript **≤ 35 pages** (incl. abstract, text, tables, figures; reference list not counted); **Brief Report ≤ 25 pages**; online appendix ≤ 10 pages |
 | Style | **Modified APA**; structured abstract ~200–225 words; bias-free language |
+| AI use | Any use to develop the manuscript must be described in the **Methods** section (Wiley's JMF author page) |
+| ORCID / preprints | ORCID **required** and preprints **accepted**, per Wiley's JMF listing |
 | Data policy | Replication-level detail; Wiley Data Availability Statement; document shared/restricted data access path |
 
 ## 7. Cautions

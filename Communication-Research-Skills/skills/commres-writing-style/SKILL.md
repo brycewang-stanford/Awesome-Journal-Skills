@@ -7,7 +7,7 @@ description: Use when drafting or polishing a Communication Research (CR) manusc
 
 A CR paper must read as **quantitative communication science**: a clear theory-to-hypotheses build, an
 APA-formatted report, and discipline to the **45-page (double-spaced, inclusive of references)** limit
-(检索于 2026-06；以官网为准). This skill is about reaching CR's readership and respecting the format —
+(检索于 2026-12-27；以官网为准). This skill is about reaching CR's readership and respecting the format —
 not about generating claims.
 
 ## When to trigger
@@ -39,10 +39,10 @@ not about generating claims.
 - **Anonymize**: CR is **double-anonymized** — no author names/affiliations/acknowledgments in the
   main document **or** supplemental materials; write **self-citations in the third person**; strip file
   metadata; provide a separate title page.
-- **Abstract**: concise statement of question, method, and finding (confirm the exact cap on the SAGE
-  page — 待核实).
+- **Abstract**: unstructured, **no more than 150 words**, stating purpose, major findings, and
+  conclusions; **at least 4 keywords** follow it.
 
-## Fit the page limit (≤ 45 double-spaced pages, inclusive of references)
+## Fit the page limit (≤ 45 double-spaced pages, incl. abstract, references, tables, figures)
 
 - Move full specifications, robustness grids, scale items, and codebooks to the **online supplement**.
 - Cut throat-clearing and literature dumps; engage the empirical debate, not every paper (see
@@ -89,7 +89,7 @@ significance announcement.
 【Hypotheses stated by end of intro?】[Y/N]
 【Reads as cumulative social science?】theory→H→method→results→discussion? [Y/N]
 【Results in APA?】effect sizes + CIs/SDs, not stars only? [Y/N]
-【Abstract】states question + design + mechanism + finding? cap confirmed?
+【Abstract】states question + design + mechanism + finding? ≤ 150 words, ≥ 4 keywords?
 【Length】≤ 45 double-spaced pp incl. references? [Y/N]
 【APA + anonymized + third-person self-cites】[Y/N]
 【Next】commres-transparency-and-data

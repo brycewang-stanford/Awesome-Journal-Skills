@@ -54,7 +54,7 @@
 - [ ] ICMJE authorship criteria met by each author; contributors acknowledged
 - [ ] Medical writers disclosed with funding
 - [ ] Role-of-the-funding-source statement; data access/vouching (sponsored trials)
-- [ ] Data-sharing statement (what / when / to whom / how)
+- [ ] Data-sharing statement, clinical trials (what / when / to whom / how)
 
 ## 8. References
 - [ ] Vancouver / ICMJE numbered style, ordered by appearance
@@ -69,9 +69,9 @@
 - [ ] Tables (incl. Table 1) + figures with legends + CONSORT flow diagram
 - [ ] Supplementary appendix: protocol + SAP + supp tables/figures
 - [ ] Completed reporting checklist (CONSORT/STROBE/PRISMA)
-- [ ] Cover letter (clinical importance + what's practice-changing)
+- [ ] Cover letter, optional (clinical importance + what's practice-changing)
 - [ ] ORCIDs; CRediT / author contributions
-- [ ] Disclosure forms; funding statement; data-sharing statement
+- [ ] Disclosure forms; funding statement; data-sharing statement (clinical trials)
 
 ## 10. Final integrity sweep
 - [ ] No over-claiming beyond the evidence (abstract Conclusions + Discussion)

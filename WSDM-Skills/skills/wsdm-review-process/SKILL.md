@@ -1,29 +1,29 @@
 ---
 name: wsdm-review-process
-description: Use when reasoning about how WSDM reviews and decides papers - the hybrid single/double-blind architecture with Associate-Chair metadata visibility, at-least-three PC reviews plus senior PC assessment, the absence of a rebuttal phase, the August-to-October window, and what ~17% selectivity at a single-track venue implies.
+description: Use when reasoning about how WSDM reviews and decides papers - the hybrid single/double-blind architecture with Associate-Chair metadata visibility, at-least-three PC reviews plus senior PC assessment, the absence of a rebuttal phase, the August-to-November window, the new Findings outcome, and what ~17% main-track selectivity implies.
 ---
 
 # WSDM Review Process
 
-Model the machinery that turns an August submission into an October decision.
+Model the machinery that turns an August submission into an early-November decision.
 Understanding it changes writing decisions months earlier, because WSDM's
 process has two properties that most neighboring venues lack: authors never get
 to reply, and the venue's blinding design is unusually explicit about who sees
-what. Process details are re-set by each edition's chairs - the 2026-cycle
+what. Process details are re-set by each edition's chairs - the 2027-cycle
 anchors below are for calibration, not prediction.
 
 ## The pipeline
 
 ```text
-Aug 7   abstract registered      -> bidding/assignment signal for the PC
-Aug 14  full paper (AoE)         -> desk screening (format, scope, anonymity,
-                                     ethics section present)
-Aug-Oct at least 3 PC reviews    -> written independently; no author contact
+Aug 17  abstract registered      -> bidding/assignment signal for the PC;
+                                     author list locked
+Aug 24  full paper (AoE)         -> desk screening (format, scope, anonymity)
+Sep-Oct at least 3 PC reviews    -> written independently; no author contact
         + senior PC (SPC)        -> meta-assessment, consensus-building
         Associate Chairs         -> see metadata incl. authorship, manage COI
-Oct 23  notification (2026 anchor)
-        camera-ready + ACM production (dates 待核实 per edition)
-Feb     single-track conference
+Nov 2   notification: Main, Findings (commit or withdraw), or reject
+        camera-ready ("TBD" on the 2027 call; Dec 17 in the 2026 cycle)
+Feb     conference (Hong Kong, Feb 15-19, 2027)
 ```
 
 Roughly ten weeks from paper to decision - among the fastest of the major
@@ -31,8 +31,8 @@ mining venues, which is precisely why there is no room for a rebuttal round.
 
 ## Who sees what: the hybrid-blind design
 
-The 2025 and 2026 CFPs describe "a combination of single-blind reviewing and
-double-blind reviewing": reviewers and SPCs get anonymized PDFs; Associate
+The 2025, 2026 and 2027 CFPs describe "a combination of single-blind reviewing and
+double-blind reviewing": in 2026 and 2027 reviewers and SPCs get anonymized PDFs while Associate
 Chairs see submission metadata, including authorship, to detect undisclosed
 conflicts. Implications for authors:
 
@@ -97,14 +97,22 @@ phrases. A translation layer for triage (heuristics, not officialdom):
   selectivity with fixed program capacity; read the SPC's meta-review for the
   actual ranking rationale before blaming any reviewer.
 
+## The Findings tier (2027)
+
+WSDM 2027 adds **Findings of WSDM** for solid, well-executed papers that miss the main
+bar, "incremental, specialized, or narrower" work and negative results included. Main
+submissions are considered automatically; accepted Findings papers are published but
+presented only as posters, and authors may withdraw instead. A "not selected for main,
+offered Findings" decision is therefore a real choice, not a rejection.
+
 ## Selectivity arithmetic
 
-2025 anchor: more than 600 submissions, just over 100 acceptances (~16-17%).
-Single-track scheduling caps how many talks the program can hold, so acceptance
-volume does not stretch with submission growth the way multi-track venues
-absorb it. Strategic readings:
+2025 anchor: more than 600 submissions, just over 100 acceptances (~16-17%). No
+acceptance figure for 2026 or 2027, or for Findings, was found on the official pages.
+Strategic readings:
 
-- "Solid but unremarkable" occupies the rejection region: at one-in-six, papers
+- "Solid but unremarkable" sits below the main-track line (in 2027, in Findings
+  territory): at one-in-six, papers
   need a reason to be *chosen*, not merely no reason to be rejected.
 - The short-paper track (new since 2026) is the pressure valve for focused
   contributions that cannot win a long-paper slot on breadth.
@@ -121,5 +129,5 @@ absorb it. Strategic readings:
 [Blinding] hybrid design implications applied to this paper: <notes>
 [Pool coverage] academic read / industry read / SPC read: convinced or at-risk
 [Terminal-review risk] strongest single objection with no in-PDF answer: <item>
-[Selectivity call] long paper / short paper / different venue, with reason
+[Selectivity call] main / would accept Findings? / short paper / different venue, with reason
 ```

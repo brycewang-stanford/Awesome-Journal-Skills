@@ -1,16 +1,16 @@
 ---
 name: asplos-author-response
-description: Use when drafting an ASPLOS author response inside the short fixed window — triaging reviews into factual errors versus questions versus disagreements, budgeting for the ~800 words reviewers are expected to read, arguing only from evidence already in the submission, and positioning the paper for the Accept / Major Revision / Reject decision.
+description: Use when drafting an ASPLOS author response inside the short fixed window — triaging reviews into factual errors versus questions versus disagreements, budgeting for the ~800 words reviewers are expected to read, adding new data only where it directly answers a reviewer, and positioning the paper for the Accept / Major Revision / Reject decision.
 ---
 
 # ASPLOS Author Response
 
 The 2027 CFP defines the rebuttal's job narrowly: **(1) correct factual errors in
 the reviews, and (2) answer the questions reviewers posed.** There is no hard length
-cap, but reviewers are **not expected to read past 800 words** (verified
-2026-07-08). Both facts should shape every drafting decision below. The 2027
-windows are fixed and short — July 6-9, 2026 for the April cycle (open on this
-pack's check date) and December 1-4, 2026 for the September cycle.
+cap, but reviewers are **not expected to read past 800 words** (re-read on the CFP
+2026-12-27). Both facts should shape every drafting decision below. The 2027
+windows were fixed and short — July 6-9, 2026 for the April cycle and December 1-4,
+2026 for the September cycle; both have closed.
 
 ## Hour one: triage before prose
 
@@ -47,9 +47,12 @@ of Table 5)" outlasts three sentences of re-argument.
 
 ## Rules of evidence
 
-- Argue **only from the submitted PDF and its appendices**. New numbers produced
-  during a four-day window read as unreviewable and can poison trust in the
-  reviewed ones.
+- Lead with the submitted PDF and its appendices. The 2027 CFP says rebuttals **may
+  include new experiments and data when they directly address reviewers' concerns**, so
+  add a new number only against a named reviewer point, with its setup stated. If the
+  run does not fit the window, say so: reviewers weigh that when choosing between a
+  major revision and shepherded changes.
+- Plain text in HotCRP only: no attachments, graphs, or figures.
 - If a reviewer misread because the paper was unclear, say both halves: the correct
   reading, and that the text will be clarified — the misreading is data about your
   writing.
@@ -121,7 +124,7 @@ outright acceptance — write the revision-seed section accordingly.
 [Triage] errors: N · questions: N · disputes: N · judgment: N · revision seeds: N
 [Budget] main-body words: N/800 · items ordered worst-first: Y/N
 [Pointer audit] every answer carries §/Fig/Tab: Y/N
-[New-data check] zero unreviewable numbers introduced: Y/N
+[New-data check] every new number answers a named reviewer point, setup stated: Y/N
 [Revision terms offered] <the bounded fixes promised, one line each>
 [Submission] uploaded with ≥12h margin: Y/N
 ```

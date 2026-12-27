@@ -42,7 +42,7 @@ and the general-sociology journals:
 | Review model          | **Masked (blinded)** — blinded manuscript + **separate title page**           | Under-blinded papers are **temporarily rejected**                |
 | Fee                   | **$25** processing fee on first submission (waived for resubmissions & ASA student members) | Budget it unless you qualify for a waiver       |
 | Length                | **Articles ≤ 10,000 words** (all parts, excl. supplementary); **Notes ≤ 5,000** | Word count goes on the title page                              |
-| Abstract              | **~150 words**, **non-identifying**, with keywords; author names omitted      | A short, blinded abstract                                        |
+| Abstract              | **≤ 150 words**, **non-identifying**, with keywords; author names omitted      | A short, blinded abstract                                        |
 | Style                 | **ASA Style Guide** (author-date)                                             | Not APA; not Chicago-generic                                     |
 | Data / transparency   | Sharing data/code/materials **encouraged, NOT required**; **no impact on acceptance** | A norm, **not** a verified replication gate              |
 
@@ -133,10 +133,10 @@ whether you are writing a full **Article** or a **Note**.
 | `spq-research-design`          | Defend the design — experiments, surveys/secondary, observation/ethnography    |
 | `spq-data-analysis`            | Analysis norms, measurement quality, uncertainty, robustness                  |
 | `spq-tables-figures`           | Self-contained, ASA-style exhibits that show the structure–individual link    |
-| `spq-writing-style`            | ASA Style Guide; reach sociology + psychology within ~10,000 words            |
+| `spq-writing-style`            | ASA Style Guide; reach sociology + psychology within 10,000 words             |
 | `spq-data-and-transparency`    | ASA data-sharing norm; encouraged-not-required; qualitative confidentiality   |
 | `spq-review-process`           | Masked review, the blinding check, fit screening, decision pattern            |
-| `spq-submission`               | SageTrack preflight (blinding, title page, $25 fee, ~150-word abstract)       |
+| `spq-submission`               | SageTrack preflight (blinding, title page, $25 fee, ≤150-word abstract)       |
 | `spq-rebuttal`                 | R&R response-letter strategy across cross-tradition reviewers + editor        |
 
 ### Resources

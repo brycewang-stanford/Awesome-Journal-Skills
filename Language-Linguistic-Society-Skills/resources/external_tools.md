@@ -62,28 +62,29 @@ Check licenses and current access terms before use, and verify any *Language*-sp
 - **Alt text / descriptive captions** for every figure (see `lang-tables-figures`)
 
 ## 5. Writing & references
-- Reference managers: Zotero, BibTeX/BibLaTeX — format to the **Language Style Sheet / Unified Style
-  Sheet for Linguistics** (author-date), **not** APA or Chicago; a Unified Style Sheet CSL exists for
-  Zotero (verify it matches the current house style)
-- Typesetting: the journal's **Overleaf/CUP template**; LaTeX (`gb4e`/`expex`) or Word workflows
+- Reference managers: Zotero, BibTeX/BibLaTeX — format to the **LSA Journals Style Sheet**
+  (author-date), **not** APA or Chicago; if you start from a linguistics CSL in Zotero, check its output
+  against the LSA sheet
+- Typesetting: LaTeX (`gb4e`/`expex`) or Word to draft; submit an **anonymized PDF** for review. The journal's
+  **Overleaf/CUP template** and source files are for the accepted version
 
 ## 6. Process & portal
 | Item | Note |
 |------|------|
 | Publisher | **Cambridge University Press** (since Jan 2026; previously Project MUSE / JHU Press) |
-| Portal | **CUP ScholarOne**; Overleaf template available — confirm current URL |
-| Access | **Fully open access from Volume 102 (2026)** — check APC / waiver / read-and-publish |
+| Portal | **CUP ScholarOne**, `mc.manuscriptcentral.com/lsa-language`; Overleaf template available |
+| Access | **Fully open access from Volume 102 (2026)** — APC USD 3,655 / GBP 2,610 (LSA members USD 3,105 / GBP 2,220); agreements and waivers |
 | Review | **Double-anonymous** |
 | Editors | Shelome Gooden & Michael Putnam — verify the live masthead |
-| Sections | General Research Article (≤18,000 words, inclusive), Research Report, Review Article (≤5,000), Discussion Notes, Reviews; online-only: Perspectives, Phonological Analysis, Language & Public Policy, Teaching Linguistics |
+| Sections | General Research Article (ideally ≤12,000, max 18,000 words, inclusive), Research Report (<9,000), Language & Public Policy, Language Revitalization & Documentation, Teaching Linguistics (≤10,000), Perspectives (≤10,000 incl. references), Commentary (≤5,000); by invitation: Review Article (≤5,000), Book Review (2,000–4,000) |
 | Contact | language@lsadc.org |
 
 ## 7. Cautions
 1. **Verify volatile specifics** (word/abstract limits, accepted formats, open-access terms, current
    masthead, data policy) on the live CUP/LSA pages before submission; the source map records the route
    for each, but operational details change.
-2. **Use the Language / Unified Style Sheet**, not APA or Chicago — a key contrast with many venues.
-3. **Prepare for double-anonymous review** — no identifying information; neutralize self-citations.
+2. **Use the LSA Journals Style Sheet**, not APA or Chicago — a key contrast with many venues.
+3. **Prepare for double-anonymous review** — no identifying information; cite yourself in the third person, not as "Author".
 4. **Gloss to Leipzig conventions and use real IPA** — misaligned glosses and faked symbols are the most
    common example errors.
 5. **Model clustered data properly** — mixed-effects in R; avoid pseudoreplication (see

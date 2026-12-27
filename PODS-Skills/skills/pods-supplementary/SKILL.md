@@ -1,13 +1,14 @@
 ---
 name: pods-supplementary
-description: Use when deciding what belongs in an ACM PODS paper body versus its at-submission appendix, covering the acmsmall 15-page budget, the rule that PODS forbids online/external appendices so all proofs ship with the submission, the body/appendix split for a theory paper, and double-anonymous supplementary hygiene.
+description: Use when deciding what belongs in an ACM PODS paper body versus its at-submission appendix, covering the acmsmall 15-page budget, the rule that the appendix is incorporated at submission so all proofs ship with the paper, the body/appendix split for a theory paper, and double-blind supplementary hygiene.
 ---
 
 # PODS Supplementary
 
-Use this when assembling PODS supplementary material. The governing rule is specific to PODS: the
-**appendix is incorporated with the submission and there are no online or external appendices**, so
-"supplementary" means the appendix inside the same PDF — nothing lives off-paper. The body must be
+Use this when assembling PODS supplementary material. The governing rule is specific to PODS: a
+**clearly marked appendix, of unlimited length, is incorporated at submission time** and is **read at
+the discretion of the program committee** (PODS 2028 call, read 2026-12-27). So "supplementary" means
+the appendix that ships with the paper — nothing lives off-paper. The body must be
 readable as a self-contained mathematical narrative, and the appendix must contain every proof the
 body defers.
 
@@ -25,12 +26,12 @@ body defers.
 | References | Yes (unlimited, not in page count) | — |
 
 If a reviewer would have to trust an unproved step to accept the paper, it is mis-partitioned — the
-full proof must be in the appendix, because at PODS the appendix ships with the submission and is
-expected to be checked.
+full proof must be in the appendix, because at PODS the appendix ships with the submission. But no
+reviewer is obliged to open it: put the crux of every argument in the body.
 
 ## The acmsmall page-budget discipline
 
-PODS 2026's budget is **15 pages excluding references** in `\documentclass[acmsmall,review,anonymous]{acmart}`,
+PODS 2028's budget is **15 pages excluding references** in `\documentclass[acmsmall,review,anonymous]{acmart}`,
 plus **unlimited references** and the **at-submission appendix of unlimited length**. Consequences:
 
 - The **body** must stand alone: a reader should understand the model, the results, and *why* they
@@ -43,22 +44,23 @@ plus **unlimited references** and the **at-submission appendix of unlimited leng
 - References are unlimited and outside the page count, so there is no reason to trim the bibliography
   to save space.
 
-## No external appendix — the PODS-specific rule
+## Nothing off-paper — the PODS-specific rule
 
 ```text
 [One PDF]        body + references + appendix in a single submitted file; no separate archive, no URL
-[No online host]  a link to proofs "on a website" is not allowed and breaks anonymity — do not use one
+[No online host]  the 2026 call banned online appendices outright; later calls still require the appendix
+                 at submission and bar links to the submitted paper in public repositories
 [Complete]        every deferred proof is present in the appendix, self-contained and cite-correct
 [Reviewer path]   the body forward-references each appendix proof so a reviewer can find it fast
 ```
 
-## Double-anonymous supplementary hygiene
+## Double-blind supplementary hygiene
 
 ```text
 [No identity]   no authors, affiliations, acknowledgements, funding, or a named system anywhere in the
                 body or the appendix
 [Third person]  self-citations phrased in the third person, in the body and the appendix alike
-[No revealing link] no arXiv/homepage/repository link that discloses authorship; withhold or anonymize
+[No revealing link] no arXiv/homepage/repository link that discloses authorship (posting a draft is allowed; linking is not)
 [Clean PDF]     scrub PDF metadata (author/producer) before upload
 ```
 

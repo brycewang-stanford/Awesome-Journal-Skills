@@ -8,8 +8,8 @@ description: Use when organizing WACV supplementary material, covering what belo
 Use this to decide what leaves the 8-page body for the supplement and how to package it
 without leaking identity. WACV's applications work is often visual and systems-heavy, so the
 supplement carries videos and protocol detail — and the two-round model means it must stay
-consistent with the paper across a revision. Facts are the WACV 2026/2027 cycles as read on
-2026-07-09.
+consistent with the paper across a revision. Facts are the WACV 2027 cycle as read on
+2026-12-27.
 
 ## Body vs supplement split
 
@@ -24,6 +24,12 @@ must be able to follow the contribution without opening the supplement — and p
 | The claim → evidence pairing | Video demonstrations of the deployed system |
 | The core ablation | Additional ablations and sensitivity studies |
 | A short proof sketch (if any) | Full derivations |
+
+## What the supplement may not contain
+
+WACV 2027 barred three things: results on **additional datasets**, results from an **improved
+version of the method** (further tuning or training), and an updated or corrected paper PDF.
+Violations may be summarily rejected, so an extra-dataset table belongs in the body or nowhere.
 
 ## Anonymity is the hard constraint
 
@@ -40,7 +46,9 @@ Supplement anonymity sweep:
 
 Do not use an external link to smuggle content past the page limit or the anonymity rule; a
 reviewer following a link to an identifying site is an anonymity break, and content that
-review depends on must be in the uploaded files, not behind a URL.
+review depends on must be in the uploaded files, not behind a URL. The 2027 FAQ tolerated a link
+from the supplement only when absolutely necessary: the file exceeds the size limit, the host
+reveals no identity and does not track viewers, and a smaller copy is in the upload.
 
 ## Package it as evidence, not a dump
 
@@ -58,8 +66,8 @@ place for an identifying link or filename to slip back in.
 
 ## Reverify each cycle
 
-- The supplementary submission deadline (in some cycles it trails the paper deadline).
-- Supplementary size and file-type caps (not fetchable for 2026 — 待核实).
+- The supplementary submission deadline (two days after the paper in both 2027 rounds).
+- Supplementary size and file-type caps (2027: PDF or ZIP, up to 200 MB).
 - The anonymity and external-link rules for the current cycle.
 
 ## Output format

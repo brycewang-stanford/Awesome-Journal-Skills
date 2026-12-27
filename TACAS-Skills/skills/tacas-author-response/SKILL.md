@@ -10,6 +10,10 @@ turn**: a short, targeted author response before the PC finalizes decisions — 
 revise-and-resubmit. The job is to correct misreadings and supply the one or two checkable facts
 that move a borderline paper, not to rewrite the paper.
 
+TACAS 2027 gave three days for the paper rebuttal (Dec 7-9, 2026). Tool and tool-demonstration papers
+also had an earlier, separate **open rebuttal** with the artifact reviewers (Nov 28 - Dec 4, 2026):
+settle build and run problems there, where minor fixes can still be proposed.
+
 ## Triage
 
 - Answer what affects the decision: **soundness** of the algorithm, **fairness and reproducibility**
@@ -20,7 +24,7 @@ that move a borderline paper, not to rewrite the paper.
 - Correct factual misreadings first; a reviewer who misread a theorem or a benchmark table is often
   persuadable.
 - Respect anonymity **where it applies**: for a **double-blind research** paper the rebuttal must not
-  reveal authors, institutions, tool identity, or a repository owner; for a **single-blind tool /
+  reveal authors, institutions, or a repository owner; for a **single-blind tool /
   case-study** paper this constraint does not apply.
 
 ## The rebuttal shape
@@ -38,7 +42,7 @@ window.
        -> Response: the baseline was configured with an equal 900s timeout on the same machine
           (§4.1); the per-category table shows the comparison is fair, not cherry-picked
 [R3.1] Reviewer concern (artifact)
-       -> Response: the artifact builds offline on the VM; the smoke run is `smoke.sh`; we will
+       -> Response: the artifact builds on the TACAS VM; the smoke run is `smoke.sh`; we will
           clarify the one missing dependency note in the README
 ```
 
@@ -64,8 +68,8 @@ window.
 ## Anonymity check (research papers only)
 
 - Refer to your own prior work in the third person, as in the paper.
-- Do not name your tool's identifying name, institution, grant, or a private repository in the
-  response.
+- Do not name your institution, grant, or a private repository in the response. The tool's own name, as
+  used in the paper, is fine.
 - For a single-blind tool/case-study paper, none of this applies — answer plainly.
 
 ## Calibration

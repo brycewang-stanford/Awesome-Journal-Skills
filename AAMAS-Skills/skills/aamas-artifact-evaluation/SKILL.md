@@ -55,7 +55,7 @@ repeated congestion game, shown by self-play.
 
 - Supplement inspection at AAMAS is at reviewer discretion; assume only the README and one entry
   script get opened, and design the top level accordingly.
-- Supplement size and format caps vary by cycle (25 MB single zip in 2026); verify against the
+- Supplement size and format caps vary by cycle (25 MB single zip in 2026 and 2027); verify against the
   current OpenReview form rather than a past year.
 
 ## Output format

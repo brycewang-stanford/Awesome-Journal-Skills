@@ -1,6 +1,6 @@
 ---
 name: icra-writing-style
-description: Use when drafting or tightening an ICRA manuscript — leading with the robot task and physical constraint, compressing a systems story into 6 IEEE two-column pages, writing figure-first for skimming reviewers, quantifying instead of demo-speak, and keeping notation consistent across kinematics, control, and learning sections.
+description: Use when drafting or tightening an ICRA manuscript — leading with the robot task and physical constraint, compressing a systems story into 8 IEEE two-column pages including references, writing figure-first for skimming reviewers, quantifying instead of demo-speak, and keeping notation consistent across kinematics, control, and learning sections.
 ---
 
 # ICRA Writing Style
@@ -8,7 +8,7 @@ description: Use when drafting or tightening an ICRA manuscript — leading with
 An ICRA paper is read by a tired Associate Editor and two or three reviewers who
 between them skim hundreds of robotics PDFs each autumn. The style that survives
 this is figure-first, task-first, and ruthlessly quantitative. This skill rewrites
-drafts toward that shape inside the 6-content-page envelope.
+drafts toward that shape inside the 8-page total, references included.
 
 ## Lead with the task, not the technique
 
@@ -26,19 +26,22 @@ and what the headline number is.
 The second version names the task, the physical difficulty, the mechanism, and
 two measured numbers — before the reader decides whether to keep reading.
 
-## The six-page budget
+## The eight-page budget
+
+ICRA 2027 counts everything in the 8 pages, references included. The split is yours:
 
 | Section | Target share | Notes |
 |---|---|---|
 | Title/abstract/intro | ~1.0 page | contribution bullets end the intro |
-| Related work | ~0.5 page | positioning, not survey; see `icra-related-work` |
-| Method / system | ~1.75 pages | one architecture figure carries the load |
+| Related work | ~0.75 page | positioning, not survey; see `icra-related-work` |
+| Method / system | ~2.0 pages | one architecture figure carries the load |
 | Experimental setup | ~0.75 page | platform, task, protocol, metrics |
-| Results + analysis | ~1.5 pages | tables and failure analysis |
+| Results + analysis | ~2.0 pages | tables and failure analysis |
 | Conclusion + limitations | ~0.5 page | honest limits read as strength |
+| References + AI-use disclosure | ~1.0 page | every entry costs body space |
 
 Two structural rules follow from the budget. First, there is no appendix escape
-valve: unlike ML venues, the 2026 rules give no unlimited supplementary PDF, so
+valve: unlike ML venues, ICRA gives no unlimited supplementary PDF, so
 anything reviewers need must fit the body (the video can *show* but not *state*
 essential content — see `icra-supplementary`). Second, derivations longer than
 half a column belong in a cited technical report or the eventual journal
@@ -75,7 +78,7 @@ qualitative claim into a measurement or remove it:
 
 ## Notation across the stack
 
-ICRA papers routinely span kinematics, dynamics, estimation, and learning in six
+ICRA papers routinely span kinematics, dynamics, estimation, and learning in eight
 pages; notation collisions between these subcultures confuse reviewers fast.
 
 - Reserve q for configuration; do not reuse it as a Q-function five lines later
@@ -87,7 +90,7 @@ pages; notation collisions between these subcultures confuse reviewers fast.
   assigned reviewers may come from an adjacent RAS keyword.
 - SI units, comma-free equations, and bolded vectors per IEEE convention.
 
-## Anonymity-safe prose (2026-cycle rule)
+## Anonymity-safe prose (since ICRA 2026)
 
 Style intersects the double-anonymous policy in three recurring spots:
 
@@ -114,8 +117,8 @@ aware" instead of "authors overclaim."
 2. Figure chain self-sufficient; captions carry trial counts and units.
 3. Demo-speak sweep (table above) across every section.
 4. Notation table built privately; collisions resolved.
-5. Page budget enforced; derivations exported; body at 6.0 pages with
-   references isolated on pages 7-8.
+5. Page budget enforced; derivations exported; at most 8 pages with the
+   references included.
 6. Limitations paragraph pre-answering the top predicted objection.
 
 ## Output format
@@ -125,6 +128,6 @@ aware" instead of "authors overclaim."
 [Figure chain] self-sufficient y/n — weakest figure: <which>
 [Demo-speak] <count> unquantified claims, worst three listed
 [Notation] collisions found: <list or none>
-[Budget] content pages <n>/6 — overflow plan: <what moves/dies>
+[Budget] total pages <n>/8, references included — overflow plan: <what moves/dies>
 [Pre-answered objection] <the one the limitations ¶ now covers>
 ```

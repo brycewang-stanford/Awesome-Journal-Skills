@@ -10,7 +10,7 @@ English | [简体中文](README.zh-CN.md)
 
 Twelve agent skills for manuscripts targeted at **Economic Policy (Economic Policy)**. The pack is tuned to policy-relevant economics papers written for an expert but broad policy audience; it keeps the manuscript distinct from AEJ Economic Policy, Journal of Public Economics, IMF Economic Review, and World Bank Economic Review and emphasizes policy-first economics that states the decision problem, evidence, and limits plainly.
 
-**Official basis checked 2026-06** (re-check volatile details before submission): see [`resources/official-source-map.md`](resources/official-source-map.md).
+**Official basis checked 2026-12-27** (re-check volatile details before submission): see [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## Why a separate stack?
 
@@ -65,7 +65,8 @@ ecopol-workflow → ecopol-topic-selection → ecopol-literature-positioning →
 ## Related Links
 
 - https://academic.oup.com/economicpolicy
-- https://academic.oup.com/economicpolicy/pages/General_Instructions
+- https://academic.oup.com/economicpolicy/pages/author-guidelines
+- https://economic-policy.org/author-guidelines/
 
 ## License
 

@@ -45,8 +45,8 @@
 - [ ] ICMJE authorship + contributorship statement
 - [ ] Conflict-of-interest disclosures for all authors
 - [ ] Funding source + role of the funder/sponsor
-- [ ] Data-sharing statement
-- [ ] Access-to-data / statistical-responsibility statement (trials)
+- [ ] Data Sharing Statement answers ready for the submission system (all reports of research)
+- [ ] Access-to-data / statistical-responsibility statement in the Acknowledgment section (all reports of original data)
 
 ## 6. Files to upload
 

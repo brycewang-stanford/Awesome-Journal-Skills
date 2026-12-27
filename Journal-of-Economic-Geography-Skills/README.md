@@ -10,7 +10,7 @@ English | [简体中文](README.zh-CN.md)
 
 Twelve agent skills for manuscripts targeted at **Journal of Economic Geography (JEG)**. The pack is tuned to economic geography, spatial economics, regional development, innovation clusters, trade, and place-based policy; it keeps the manuscript distinct from Journal of Urban Economics, Regional Studies, Economic Geography, and Journal of International Economics and emphasizes spatial economic argument that combines maps, mechanisms, and regional theory.
 
-**Official basis checked 2026-06** (re-check volatile details before submission): see [`resources/official-source-map.md`](resources/official-source-map.md).
+**Official basis checked 2026-12-27** (re-check volatile details before submission): see [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## Why a separate stack?
 

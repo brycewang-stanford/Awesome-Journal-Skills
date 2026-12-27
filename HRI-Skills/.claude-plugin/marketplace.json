@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "hri-skills",
   "version": "1.2.0",
-  "description": "Depth pack for ACM/IEEE HRI: five-track full-paper submission, two-phase double-blind review with rebuttal, PCS portal, 8-page acmart budget, human-subjects study design, the video figure, ACM+IEEE dual publication, and the alt.HRI / LBR / video / Student Design tracks.",
+  "description": "Depth pack for ACM/IEEE HRI: five-track full-paper submission, two-phase double-blind review with rebuttal, PCS portal, 8-page acmart budget, human-subjects study design, the optional video, ACM+IEEE dual publication, and the alt.HRI / LBR / video / Student Design tracks.",
   "owner": {
     "name": "Bryce Wang",
     "email": "brycew6m@stanford.edu"

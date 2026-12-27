@@ -1,7 +1,7 @@
 # PDR Pre-Submission Self-Check (7 sections)
 
 A last-pass checklist for a *Population and Development Review* (PDR) manuscript before submitting via
-ScholarOne Manuscripts. PDR uses **Free Format** for the first round, so keep formatting consistent
+Wiley Research Exchange. PDR uses **Free Format** for the first round, so keep formatting consistent
 rather than perfect — but anonymization, the data statement, and the science must be in order. Verify
 volatile specifics (abstract limit, length norms, portal link, fee/Online Open options) on the Wiley
 author page. 待核实.
@@ -9,18 +9,18 @@ author page. 待核实.
 ## 1. Fit & article type
 - [ ] The paper connects a **population process** (fertility, mortality, migration, ageing, structure) to
       **social, economic, or environmental change** and/or **policy** — broad interest, not a narrow estimate
-- [ ] Article type chosen: Research Article / Notes & Commentary / Data & Perspectives / Archives / Book Review
+- [ ] Article type chosen: Research Article / Notes & Commentary / Data & Perspectives / Book Review
 - [ ] Length within the type's norm (Research Article ~8,000–10,000 words; Note short)
 
 ## 2. Anonymity (double-anonymized review)
 - [ ] All identifying information about **all co-authors** removed from the manuscript file
 - [ ] No self-identifying references ("as we showed in…"); self-citations neutralized
 - [ ] Identifying **file metadata stripped** (document properties, comments)
-- [ ] Separate (non-anonymous) title page prepared as ScholarOne requires
+- [ ] Separate (non-anonymous) title page carrying the ethics and integrity statements
 
 ## 3. Front matter & format (Free Format first round)
-- [ ] Abstract and keywords present (within the current abstract limit — 待核实)
-- [ ] References in one **consistent** style (APA-style house style applied at revision)
+- [ ] Abstract and keywords present (older instructions page: 150 words; current guidelines state no limit)
+- [ ] References in one **consistent** style (Harvard house style applied once accepted)
 - [ ] Figures/tables self-contained, accessible, and tied to the population-and-development point
 
 ## 4. Analysis & exhibits
@@ -42,5 +42,5 @@ author page. 待核实.
 
 ## 7. Fees & portal
 - [ ] Confirmed: **no submission fee and no APC** under the standard model (note any Online Open choice)
-- [ ] Submitting via **ScholarOne Manuscripts** (current link confirmed on the Wiley author page)
-- [ ] On R&R: apply APA-style formatting and keep new exhibits in sync with the deposit
+- [ ] Submitting via **Wiley Research Exchange** (link confirmed on the Wiley author page)
+- [ ] On R&R: apply the journal's formatting requirements and keep new exhibits in sync with the deposit

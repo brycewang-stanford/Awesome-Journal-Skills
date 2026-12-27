@@ -16,11 +16,11 @@ Sets expectations and strategy; it does not draft the response letter (etp-rebut
 
 ## How ETP review actually runs
 
-ETP uses **double-anonymized peer review** through ScholarOne, typically with a handling/associate editor and **two to three reviewers**.
+ETP uses **double-anonymized peer review** through ScholarOne, and requires **two independent reviews** before a Revise or Accept decision. The journal assigns the reviewers and takes no author recommendations; the Editor-in-Chief makes the final decision.
 Like its top management/entrepreneurship peers, ETP runs a **developmental review model**: reviewers and editors aim to help a promising paper become publishable across rounds, so a **major R&R is the realistic "good" first outcome** for a strong submission — outright first-round acceptance is rare.
 Expect substantive, theory-heavy reviews and an editor letter that prioritizes among reviewer concerns.
 
-Calibrate volatile specifics (current turnaround times, acceptance rate, editor) on the SAGE journal page and your ScholarOne dashboard (检索于 2026-06；以官网为准).
+The author guidelines say fewer than 10% of submissions are accepted (June 2025 archive). Calibrate volatile specifics (turnaround times, editor) on the SAGE journal page and your ScholarOne dashboard (核验于 2026-12-27；以官网为准).
 
 ## Reading the decision letter
 
@@ -41,7 +41,7 @@ When reviewers conflict, the editor usually signals whose view governs — follo
 - **Thin theory**: a mechanism that "could be about any firm"
 - **Missing practice mandate**: no credible implications-for-practice contribution
 - **Anonymization failure**: author identity leaks, mishandled under double-anonymized review
-- **Length/format**: over the page limit or non-APA, signaling carelessness
+- **Length/format**: over the page limit, an abstract that misses the 100-word rule, or non-APA references; the guidelines say non-conforming papers may be returned
 
 ## Choosing whether to fight for the R&R
 

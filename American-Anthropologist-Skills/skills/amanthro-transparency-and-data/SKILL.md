@@ -18,7 +18,7 @@ the start (run this skill early *and* before submission).
 - Working with vulnerable, criminalized, Indigenous, or displaced communities
 - Handling human remains, sacred objects, genetic/biological samples, or cultural heritage
 - Deciding what materials, transcripts, images, or data can — and cannot — be shared
-- Preparing the manuscript's ethics statement before submission
+- Writing the manuscript's account of research ethics before submission
 
 ## AAA ethics core (anchor every decision here)
 

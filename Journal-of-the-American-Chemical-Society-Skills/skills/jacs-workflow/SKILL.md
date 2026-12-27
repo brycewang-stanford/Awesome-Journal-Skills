@@ -34,7 +34,7 @@ advance of broad interest, with claims fully supported by data and controls.
 | Prose is vague, over-claimed, or not in ACS house style | `jacs-writing-style` |
 | Unsure whether to write an Article or a Communication / over length | `jacs-length-management` |
 | Need a cover letter stating the advance and fit | `jacs-cover-letter` |
-| Ready to submit; need the Paragon Plus preflight checklist | `jacs-submission` |
+| Ready to submit; need the ACS Publishing Center preflight checklist | `jacs-submission` |
 | Suggesting/excluding reviewers, anticipating referee objections | `jacs-referee-strategy` |
 | Decision letter / referee reports arrived; need a response strategy | `jacs-revision` |
 
@@ -48,7 +48,7 @@ advance of broad interest, with claims fully supported by data and controls.
 6. `jacs-writing-style` — ACS house style and claim discipline
 7. `jacs-length-management` — Article vs Communication; meet ACS format norms
 8. `jacs-cover-letter` — advance + fit statement to the editor
-9. `jacs-submission` — Paragon Plus preflight
+9. `jacs-submission` — ACS Publishing Center preflight
 10. `jacs-referee-strategy` — reviewer suggestions + objection pre-empting
 11. `jacs-revision` — after the decision letter
 
@@ -88,7 +88,7 @@ jacs-manuscript/
 │   └── crystallography/      # CIFs + CCDC deposition numbers    → jacs-supplementary
 ├── cover-letter.pdf          # advance + broad-interest fit      → jacs-cover-letter
 └── reviewers.txt             # suggested / excluded reviewers    → jacs-referee-strategy
-# upload target: ACS Paragon Plus                                 → jacs-submission
+# upload target: ACS Publishing Center                            → jacs-submission
 ```
 
 ## Differences vs. specialized ACS journal stacks

@@ -116,6 +116,6 @@ description: 当收到《中国科学：信息科学》(Scientia Sinica Informat
 [时限] 截止 <日期>，是否需申请延期
 ```
 
-参见 [`../ssi-review-process/SKILL.md`](../ssi-review-process/SKILL.md) 理解三审三校与修回轮次，
+参见 [`../ssi-review-process/SKILL.md`](../ssi-review-process/SKILL.md) 理解三级审稿与修回轮次，
 [`../ssi-experiments/SKILL.md`](../ssi-experiments/SKILL.md) 补强证据，
 [`../../resources/official-source-map.md`](../../resources/official-source-map.md) 的待核实清单。

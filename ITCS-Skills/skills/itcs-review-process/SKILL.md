@@ -12,10 +12,11 @@ calibrate expectations and pre-empt the objections you will never get to answer.
 
 ## The pipeline
 
-1. **Registration then submission.** Title/abstract/authors/conflicts lock ~2 days before the
-   paper (early September); the abstract drives PC bidding. Then the anonymized full PDF with
+1. **Registration then submission.** Title/abstract/authors/conflicts lock 2 days before the
+   paper (early September), and a conflict-of-interest declaration is required; the abstract drives PC bidding. Then the anonymized full PDF with
    complete proofs is uploaded to HotCRP.
-2. **PC + external review.** A program committee (order of a few dozen members) handles the load;
+2. **PC + external review.** A program committee (several dozen members; PC members other than the
+   chair may submit) handles the load;
    PC members review directly or solicit **external reviewers** (subreferees) for expertise. The
    PC — not the external reviewers — owns the decisions.
 3. **Reviewing on the novelty axis.** Reviewers are briefed to weight **conceptual contribution**
@@ -24,8 +25,8 @@ calibrate expectations and pre-empt the objections you will never get to answer.
    hardest theorem?" (contrast STOC/FOCS; see
    [`itcs-topic-selection`](../itcs-topic-selection/SKILL.md)).
 4. **PC decision.** The committee reaches **accept/reject**. There is **no Major Revision**
-   category and **no author-response phase** — the reviews are formed and the decision made
-   without your input.
+   category and **no author-response phase** announced (ITCS 2027 call) — the reviews are formed
+   and the decision made without your input.
 5. **Notification (~November)**, then camera-ready for LIPIcs.
 
 ## Lightweight double-blind, precisely
@@ -36,8 +37,8 @@ calibrate expectations and pre-empt the objections you will never get to answer.
   **encouraged to post a non-anonymous full version** to arXiv/ECCC/ePrint. Reviewers are not
   forbidden from encountering the preprint. The blinding reduces first-impression bias; it does
   not attempt airtight anonymity.
-- Some editions have handled this as a "reveal after initial review" middle ground; treat the
-  exact mechanism as cycle-volatile and read the current call (see
+- The ITCS 2027 call says the process is not meant to make it impossible to discover the authors.
+  Treat the exact mechanism as cycle-volatile and read the current call (see
   [`../../resources/official-source-map.md`](../../resources/official-source-map.md)).
 
 ## The no-rebuttal reality

@@ -78,20 +78,20 @@ current access terms before use, and verify any GCB-specific policy in
 ## 5. Data, code & references
 - Archive **data** in a DOI-minting public repository: **Dryad**, **Zenodo**, **PANGAEA** (Earth/
   environmental), Figshare; deposit **code** in **Zenodo** (GitHub release → Zenodo DOI)
-- A **data availability statement** is mandatory; **"available on request" is not accepted** — deposit
+- A **data availability statement** is mandatory; **"available on request" does not meet it** — deposit
   before acceptance (see `gcb-reporting-and-data-policy`)
-- Reference managers: Zotero, BibTeX/BibLaTeX, EndNote; GCB uses an author-date style — keep one
-  consistent style and confirm the current template
+- Reference managers: Zotero, BibTeX/BibLaTeX, EndNote; GCB accepts any consistent style at first
+  submission and typesets published references in APA (author-date)
 
 ## 6. Process & portal
 | Item | Note |
 |------|------|
-| Submission portal | **ScholarOne / Manuscript Central** (`mc.manuscriptcentral.com/gcb`) — confirm current URL |
+| Submission portal | **Wiley Research Exchange** (`https://authors.wiley.com/journal/GCB`) for new submissions |
 | Publisher | **Wiley** |
-| Review model | Editor-mediated expert review; live-check current anonymity / transparent-review options |
-| Article types | Research Articles · Technical Advances · Reviews · GCB Reviews · Mini Reviews · Opinions · Perspectives |
-| Length | Research Articles currently route to **up to 8,000 words**; abstract **300 words**; 6–10 keywords or phrases |
-| Graphical abstract | **Required** — driver-to-response mechanism |
+| Review model | **Single anonymized**; at least two independent reviewers |
+| Article types | Research Articles · Technical Advances · Reviews · Mini Reviews · Opinions · Reports · Perspectives · Letters (GCB Reviews commissioned) |
+| Length | Research Articles **up to 8,000 words** of main body; Technical Advances 4,000; abstract **300 words**; 6–10 keywords or phrases |
+| Graphical abstract | **Required with revised/accepted manuscripts**, not at first submission — driver-to-response mechanism |
 | Data / code policy | Archive data + code in a public repo with a **DOI** as a condition of publication |
 
 ## 7. Cautions
@@ -102,6 +102,6 @@ current access terms before use, and verify any GCB-specific policy in
 3. **Match scale and inference** — manipulative, observational/gradient, and modelling designs each have
    their own extrapolation limits; state them.
 4. **Archive data and code as you go** — deposit with a DOI before publication; "available on request" is
-   rejected.
+   not enough.
 5. **Quantify uncertainty** — propagate measurement, model, and scenario uncertainty; prefer ensembles to
    single runs.

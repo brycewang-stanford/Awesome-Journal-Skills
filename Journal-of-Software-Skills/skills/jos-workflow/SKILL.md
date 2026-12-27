@@ -21,7 +21,7 @@ description: 当你要把投向《软件学报》(Journal of Software, JOS) 的�
 | 阶段 | 做什么 | 调用技能 |
 | --- | --- | --- |
 | 选题定位 | 判断是否契合本刊、选栏目/专刊 | [`jos-topic-selection`](../jos-topic-selection/SKILL.md) |
-| 写作 | 搭中文写作骨架、GB/T 7714 | [`jos-writing-style`](../jos-writing-style/SKILL.md) |
+| 写作 | 搭中文写作骨架、本刊参考文献样式 | [`jos-writing-style`](../jos-writing-style/SKILL.md) |
 | 相关工作 | 差异优先定位增量 | [`jos-related-work`](../jos-related-work/SKILL.md) |
 | 实验 | RQ 契约、基线、统计、威胁 | [`jos-experiments`](../jos-experiments/SKILL.md) |
 | 可复现 | 材料与出处锁定 | [`jos-reproducibility`](../jos-reproducibility/SKILL.md) |
@@ -38,7 +38,7 @@ description: 当你要把投向《软件学报》(Journal of Software, JOS) 的�
 - **做实验时**：experiments 与 reproducibility 同步进行——威胁有效性在设计期命名、出处在
   采集期锁定，事后无法补。
 - **写作时**：writing-style 打磨首页弧线与摘要，related-work 讲清增量。
-- **投稿周**：submission 端到端审计格式、摘要、证据、GB/T 7714，再在线提交。
+- **投稿周**：submission 端到端审计格式、摘要、证据、参考文献，再在线提交。
 - **投稿后**：review-process 校准预期，author-response 处理每一轮修回。
 - **录用后**：camera-ready 定稿清样，supplementary/artifact 收尾材料。
 
@@ -54,7 +54,7 @@ description: 当你要把投向《软件学报》(Journal of Software, JOS) 的�
 ```text
 [ ] 选题已判定契合本刊、栏目/专刊已定
 [ ] 若投专刊，已确认截稿与特约编辑通道
-[ ] 写作完成首页弧线、摘要、GB/T 7714
+[ ] 写作完成首页弧线、摘要、参考文献
 [ ] 实验证据相称、威胁有效性齐备、材料可复现
 [ ] 投稿前完成 submission 审计
 [ ] 投稿后按状态链正确解读、按时修回
@@ -110,7 +110,7 @@ description: 当你要把投向《软件学报》(Journal of Software, JOS) 的�
 ```text
 1. topic-selection 确认主题落在开放专刊范围内，锁定截稿
 2. （如需）在 CCF ChinaSoft 中国软件大会作口头报告
-3. 按专刊征稿页与 2021 模板准备稿件，走专刊通道投稿
+3. 按专刊征稿页与当前排版样例准备稿件，投稿类型选"专刊投稿"，附投稿声明
 4. 特约（客座）编辑组织的聚焦评审→修回
 5. 录用→ camera-ready 随专刊出版
 ```

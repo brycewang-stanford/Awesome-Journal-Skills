@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "demog-skills",
   "version": "1.2.0",
-  "description": "An opinionated agent skill stack for manuscripts targeted at Demography, the flagship open-access journal of the Population Association of America, published by Duke University Press.",
+  "description": "An opinionated agent skill stack for manuscripts targeted at Demography, the flagship Subscribe-to-Open journal of the Population Association of America, published by Duke University Press.",
   "owner": {
     "name": "Bryce Wang",
     "email": "brycew6m@stanford.edu"

@@ -13,7 +13,7 @@ This demonstrates the AgSy arc drawn **only from this pack's own skill files**:
 **systems question (interaction / trade-off) → system boundary, components & hierarchical level →
 model described and *independently evaluated*, not a black box → trade-offs across the farming system on
 multiple objectives → scoped, decision-relevant implication** — with the journal front matter
-(`agsy-writing-style`): an **abstract ≤ 250 words**, **Highlights**, and a **graphical abstract**.
+(`agsy-writing-style`): a **structured abstract ≤ 250 words**, **Highlights**, and a **graphical abstract**.
 
 The two skill tests this example is built to pass:
 
@@ -65,30 +65,28 @@ whole-farm bio-economic model. All quantities are invented.
 
 ## After (AgSy arc — system, evaluated model, trade-offs, scoped decision)
 
-> **Abstract.** *(fictional; ~210 words, ≤ 250)* Mixed crop–livestock farms in semi-arid regions are
+> **Abstract.** *(fictional; ~210 words, ≤ 250)* **Context.** Mixed crop–livestock farms in semi-arid regions are
 > managed as **one system**, yet calving date, crop rotation, and feed reserves are usually optimised
-> separately. **We ask how re-timing calving interacts with the cropping program to shift whole-farm
+> separately. **Objective.** **We ask how re-timing calving interacts with the cropping program to shift whole-farm
 > trade-offs between profit, downside risk, and soil cover under rainfall variability** — an interaction a
-> field trial on calving date alone cannot reveal. We couple a calibrated crop process model (driving
+> field trial on calving date alone cannot reveal. **Methods.** We couple a calibrated crop process model (driving
 > grain yield and stubble) to a whole-farm bio-economic model spanning the field-to-farm levels, and
 > evaluate the crop component against independent multi-season observations (1:1 fit reported: RMSE and
 > modelling efficiency). Across 100 stochastic weather years we compare four management configurations on
-> four objectives. Re-timing calving to follow stubble availability raises mean whole-farm gross margin by
+> four objectives. **Results and conclusions.** Re-timing calving to follow stubble availability raises mean whole-farm gross margin by
 > a modelled **9%** and cuts the worst-decile income shortfall by **18%**, but **lowers minimum ground
 > cover by 6 percentage points** in dry years — a profit-versus-erosion-risk trade-off that is invisible
 > when calving and cropping are tuned in isolation. The benefit arises because the regime synchronises
 > animal feed demand with crop residue supply; absent that crop–livestock coupling the farm behaves like
-> two independent enterprises and the gain disappears. We map the trade-off and identify the rainfall
+> two independent enterprises and the gain disappears. **Significance.** We map the trade-off and identify the rainfall
 > conditions under which a farm manager should, or should not, adopt the re-timed regime.
 
 > **Highlights** *(fictional)*
-> - Calving date and cropping are analysed as **one interacting whole-farm system**, not separately.
-> - A **calibrated, independently evaluated** crop–livestock model (1:1 fit, sensitivity, 100 stochastic
->   years) drives the analysis.
-> - Re-timing calving raises modelled gross margin **9%** and cuts worst-decile shortfall **18%**…
-> - …but **reduces dry-year ground cover 6 pp** — an explicit **profit vs. erosion-risk trade-off**.
-> - The gain exists **only** through crop-residue–feed-demand coupling; it vanishes if the enterprises
->   are decoupled.
+> - Calving date and cropping are analysed as **one interacting farm system**.
+> - An **independently evaluated** crop–livestock model is run over 100 stochastic years.
+> - Re-timed calving lifts gross margin **9%** and cuts worst-decile shortfall **18%**.
+> - It lowers dry-year ground cover **6 pp**: a **profit vs. erosion-risk trade-off**.
+> - The gain exists **only** through crop-residue and feed-demand coupling.
 
 > **Graphical abstract** *(fictional, described):* a conceptual system diagram (crop ↔ residue ↔ feed ↔
 > herd, with rainfall as an external driver) beside a **trade-off plot** of whole-farm gross margin
@@ -149,7 +147,7 @@ Mapped to this pack's skill checklists:
   coupling and vanishes if the enterprises are decoupled.
 - **Scoped, honest implication; no invented policy** — the recommendation is tied to rainfall conditions
   and the farm type, and explicitly does not transfer (`agsy-impact-and-implications`).
-- **Front matter present** — abstract ≤ 250 words that *states* the result and the trade-off, Highlights,
+- **Front matter present** — structured abstract ≤ 250 words that *states* the result and the trade-off, Highlights,
   and a graphical abstract pairing a system diagram with a trade-off plot (`agsy-writing-style`).
 
 > Next: see [`../exemplars/library.md`](../exemplars/library.md) for **real, web-verified** *Agricultural

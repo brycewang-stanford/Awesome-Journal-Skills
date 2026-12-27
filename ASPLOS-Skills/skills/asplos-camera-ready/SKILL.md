@@ -8,15 +8,17 @@ description: Use when converting an ASPLOS acceptance or Major Revision decision
 The camera-ready deadline at ASPLOS 2027 sits roughly **six weeks after
 notification** — verified indirectly, via the CFP's statement that Major Revisions
 are resubmitted "at the camera ready deadline (6 weeks from notification)"
-(checked 2026-07-08; the exact date and page allowance for camera-ready are 待核实
-and arrive with the acceptance email). The window is shared by two very different
-tasks, so the first step is knowing which track you are on.
+(re-read 2026-12-27; the exact camera-ready date is 待核实 and arrives with the
+acceptance email). **Page allowance (CFP): two extra pages, so 13, at no charge, for
+accepted papers and for major revisions; accepted papers may buy one or two more.**
+The window is shared by two very different tasks, so the first step is knowing which
+track you are on.
 
 ## Two tracks through the same deadline
 
 | Track | What is due | Judged by |
 |---|---|---|
-| **Accepted paper** | Final, de-anonymized, ACM-formatted PDF + forms | Publication staff + shepherd if assigned (shepherding for 2027: 待核实) |
+| **Accepted paper** | Final, de-anonymized, ACM-formatted PDF + forms | Shepherd (acceptance is conditional; the CFP says **all** accepted papers are shepherded) + publication staff |
 | **Major Revision** | The *revised submission* — still a reviewed document | The program committee, as a submission on record |
 
 Do not apply camera-ready instincts to a Major Revision: it stays within submission
@@ -56,16 +58,20 @@ pdfinfo final.pdf | grep -iE 'author|creator'   # metadata now SHOULD name you
   corrupt citation records for years.
 - ASPLOS proceedings publish in the ACM DL in multiple volumes per edition under
   the multi-cycle model; your cycle determines your volume. Production workflow
-  details (TAPS or classic, camera-ready page allowance) for 2027: 待核实 with the
-  acceptance instructions.
+  details (TAPS or classic) for 2027: 待核实 with the acceptance instructions.
+- **Every author needs an ORCID iD** to complete ACM publishing.
+- **Open-access charge:** ACM papers are 100% open access. If no participating ACM Open
+  institution covers the paper, the 2027 subsidized APC is **$500 (ACM/SIG member)** or
+  **$750 (non-member)**; waivers are described as rare.
 
 ## Artifact integration
 
 Camera-ready is when artifact evaluation converges with the paper
 (`asplos-artifact-evaluation`):
 
-- The **Artifact Appendix** is finalized against the actual archived artifact —
-  its dependency list is a promise readers will act on.
+- The **Artifact Appendix** (at most **2 pages** in the camera-ready) is finalized
+  against the actual archived artifact — its dependency list is a promise readers will
+  act on.
 - **Badges** earned (Available / Functional / Reproducible) are attached by the
   authors or ACM; confirm placement follows the 2027 instructions rather than
   copying a previous year's badge layout.
@@ -83,9 +89,10 @@ Camera-ready is when artifact evaluation converges with the paper
 5. **Week 6:** upload with margin; confirm the system shows the final version;
    archive the tagged source.
 
-Presentation and registration obligations for 2027 (who must attend Heraklion,
-April 11-15, 2027; fees; remote options) were 待核实 at pack-check time — read the
-acceptance email's requirements before booking or skipping travel.
+The CFP expects one author of each accepted paper to attend Heraklion (April 11-15,
+2027) and present in person, unless all authors face serious limits such as visas,
+care-giving, or disability. Registration fees and any remote option were 待核实 on
+2026-12-27 — read the acceptance email's requirements before booking or skipping travel.
 
 ## Final-build quality gate
 
@@ -123,5 +130,5 @@ Run on the exact PDF going to production, not the working draft:
 [De-anonymization] diff complete · residue sweep clean: Y/N
 [ACM forms] rights done · title/author exact-match verified: Y/N
 [Artifact] deposit public + DOI minted · appendix synced · badges per instructions
-[待核实] camera-ready date / page allowance / shepherding / attendance rules
+[Pages] body ≤ 13 (+1-2 purchased) · artifact appendix ≤ 2 · [待核实] camera-ready date / registration fee
 ```

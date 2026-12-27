@@ -1,12 +1,11 @@
 # External Tools - TACAS (ETAPS)
 
-Access date: 2026-07-09
+Access date: 2026-07-09; ETAPS 2026-2028 pages re-read directly 2026-12-27
 
 Use these surfaces after reopening the current ETAPS cycle. TACAS mechanics — the four paper
 categories, per-category anonymity, mandatory tool-paper artifact rounds, ETAPS Artifact Badges,
 page limits, and the SV-COMP schedule — are set per edition through the ETAPS joint CfP and the
-per-conference TACAS page, and the `etaps.org` / `link.springer.com` / `tacas.info` gateway may
-block direct fetches (read via search renderings and cross-check Springer LNCS and dblp).
+per-conference TACAS page. `link.springer.com` and dblp may refuse automated fetches.
 
 ## Official workflow
 
@@ -14,11 +13,14 @@ block direct fetches (read via search renderings and cross-check Springer LNCS a
 - TACAS 2026 conference page (Turin): https://etaps.org/2026/conferences/tacas/
 - ETAPS 2026 Joint Call for Papers: https://etaps.org/2026/cfp/
 - ETAPS 2026 home (dates, venue): https://etaps.org/2026/
-- TACAS 2027 conference page (Copenhagen, next live target): https://etaps.org/2027/conferences/tacas/
+- TACAS 2027 conference page (Copenhagen; submission closed, latest published rules): https://etaps.org/2027/conferences/tacas/
+- TACAS 2027 artifact evaluation: https://etaps.org/2027/conferences/ae-tacas/
+- ETAPS 2028 (Karlsruhe, Apr 2-7, 2028; no call yet): https://etaps.org/2028/
+- ETAPS badge guidelines: https://etaps.org/about/artifact-badges/
 - ETAPS 2027 Joint Call for Papers: https://etaps.org/2027/cfp/
-- TACAS series / artifact-evaluation home: https://tacas.info/ (per-year `artifacts-NN.php`)
+- TACAS series home and past artifact pages: https://tacas.info/
 - ETAPS proceedings + open-access policy: https://etaps.org/about/proceedings/
-- SV-COMP (hosted at TACAS): https://sv-comp.sosy-lab.org/2026/
+- SV-COMP (hosted at TACAS): https://sv-comp.sosy-lab.org/2027/
 - VerifyThis on-site competition (co-located): https://verifythis.github.io/onsite/
 - Submission portal: the **EasyChair** author interface of the current TACAS edition.
 
@@ -35,13 +37,16 @@ block direct fetches (read via search renderings and cross-check Springer LNCS a
 
 - EasyChair profile, co-author records, category selection (research / case-study / regular tool /
   tool-demonstration), and topic keywords for the current TACAS edition.
-- LNCS `llncs.cls` compliance and the correct page limit for your category (16 pages research /
+- LNCS `llncs.cls` compliance and the correct page limit for your category (TACAS 2027: 18 pages research /
   case-study / regular tool; 6 pages tool-demonstration; bibliography and appendix excluded).
 - The **right blind mode for your category**: anonymize a **regular research** paper (no names,
   third-person self-citation, no identifying acknowledgements); a tool / case-study paper is
   **single-blind** and names its authors and tool.
 - For a **regular tool or tool-demonstration** paper: prepare the **mandatory artifact** for the
-  post-paper deadline — it is evaluated with the PC and gates acceptance.
+  post-paper deadline (OpenReview, DOI archive already in place) — it is evaluated with the PC and gates
+  acceptance.
+- **Data availability statement** just before the references (mandatory in ETAPS proceedings papers), and
+  no more than 5 submissions per author.
 - For a **research or case-study** paper: plan the **voluntary, post-acceptance** artifact if you
   want the Available / Functional / Reusable badges on the title page.
 - SV-COMP participation, if applicable: register the verifier, meet the benchmark/rule format, and

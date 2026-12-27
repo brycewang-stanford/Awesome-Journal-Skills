@@ -15,7 +15,7 @@ description: Use when drafting or revising the prose of a Journal of Public Poli
 
 ## Write for the reader who can act
 
-A JPP&M paper is read by marketing academics, by scholars in law and policy, and — if it succeeds — by people inside agencies and NGOs. The prose contract: the **policy problem carries the story**, the evidence carries the authority, and any reader should be able to extract the actionable takeaway without decoding the econometrics. That means plain-language topic sentences, technical depth layered underneath rather than in front, and a strict separation between what the data show and what the authors prefer. The manuscript is double-spaced, at most 50 pages including everything, with a **200-word unstructured abstract** and at least three keywords (per the AMA journals guidelines; re-check current specifics on ama.org).
+A JPP&M paper is read by marketing academics, by scholars in law and policy, and — if it succeeds — by people inside agencies and NGOs. The prose contract: the **policy problem carries the story**, the evidence carries the authority, and any reader should be able to extract the actionable takeaway without decoding the econometrics. That means plain-language topic sentences, technical depth layered underneath rather than in front, and a strict separation between what the data show and what the authors prefer. The manuscript is double-spaced, at most 50 pages including everything, with a **200-word unstructured abstract** in third person and three to eight keywords (per the AMA journals guidelines; re-check current specifics on ama.org).
 
 ## The JPP&M introduction, beat by beat
 

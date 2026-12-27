@@ -106,7 +106,8 @@ self-check before claiming your paper is "Annals-shaped."
 | Nature and Society / climate | Drought, agriculture, land tenure (paired regions) | Liverman, "Drought Impacts in Mexico" | 1990, 80(1):49–72 |
 
 > Note on the **Physical Geography, Earth & Environmental** area: it is core to the journal (its editor
-> at access time, David R. Butler, works in geomorphology/biogeography; 检索于 2026-06；以官网为准). A
+> since January 2025, Michaela Buenemann, works in GIS, remote sensing, landscape ecology and
+> biogeography; 检索于 2026-12-27；以官网为准). A
 > pure-physical exemplar was not added here because no candidate was confirmed to the exact volume/issue/
 > page standard above during this pass — **待核实**; consult the Physical area's current issues on Taylor &
 > Francis Online and add one with full citation before relying on it.

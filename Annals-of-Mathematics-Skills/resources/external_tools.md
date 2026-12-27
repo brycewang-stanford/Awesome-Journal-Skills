@@ -7,8 +7,8 @@ journal's official page (annals.math.princeton.edu) before submitting.
 
 ## 1. Typesetting
 
-Annals of Mathematics is typeset in TeX, in the AMS / Annals house style. A manuscript
-should compile cleanly with a standard distribution and use AMS packages.
+Annals of Mathematics encourages LaTeX. Its class file, **`aomart`**, is on CTAN; authors are not
+required to use it. A manuscript should compile cleanly with a standard distribution.
 
 | Tool | Notes |
 |------|-------|
@@ -61,7 +61,9 @@ These do not replace a human-readable proof, but can catch errors in long argume
 
 > If a result depends on machine computation, describe the computation precisely,
 > make the code/data available, and state what was checked — referees must be able
-> to reproduce or audit it.
+> to reproduce or audit it. The editors' statement on computer-assisted proofs asks for the code, its
+> documentation and the computer output, which the Annals keeps on its website.
+> If an AI tool contributed an idea or proof, the required AI USE DECLARATION must describe and locate it.
 
 ## 4. Diagrams and Figures (rare in pure math)
 
@@ -87,9 +89,12 @@ These do not replace a human-readable proof, but can catch errors in long argume
 
 ## 6. Submission Logistics
 
-- Submission is electronic; check the official **Submission** page for the current
-  portal, accepted formats (typically a compiled PDF plus, on acceptance, TeX source),
-  and any cover-letter expectations.
+- Submit a **PDF** through MSP's EditFlow at https://ef.msp.org/submit/annals (the only route for new
+  papers since August 22, 2026); source material is requested after acceptance. The guidelines do not
+  mention a cover letter.
+- Every manuscript must contain an **AI USE DECLARATION**.
+- The abstract is about 200 words or less and must not refer to the bibliography; a paper in French or
+  German also needs an English abstract.
 - Keep an arXiv preprint identifier handy if you have posted one; many authors do.
 - Expect a long review: detailed verification of proofs by experts can take a year or
   more. Plan correspondence and revisions accordingly.

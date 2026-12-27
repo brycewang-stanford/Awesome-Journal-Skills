@@ -14,7 +14,7 @@ description: Use when anticipating referee objections for a Journal of Economic 
 
 ## The defining feature: you will face both communities
 
-JEG's review almost always pairs **an economist** and **a geographer** (the board is drawn from both, and editors deliberately route across the bridge). Their objections are systematically different, and a paper that satisfies one often provokes the other. Plan for both, in one manuscript, under **double-anonymous** review.
+Prepare for **both an economist and a geographer** on the panel. This is a planning assumption, not a published rule: the journal says its editors and board are drawn equally from the two disciplines, but it does not say how referees are paired, and submissions now enter through either an **Economics** or a **Geography** section, which will tilt the panel (检索于 2026-12-27；以官网为准). Their objections are systematically different, and a paper that satisfies one often provokes the other. Plan for both, in one manuscript, under **double-anonymous** review.
 
 | The economist referee tends to attack | The geographer referee tends to attack |
 |----------------------------------------|----------------------------------------|
@@ -45,7 +45,7 @@ JEG's review almost always pairs **an economist** and **a geographer** (the boar
 
 ## The cover letter as a routing signal
 
-Under double-anonymous review the cover letter is your one chance to tell the editor how to balance the panel. Use it deliberately:
+Under double-anonymous review the cover letter is your chance to tell the editor how to balance the panel. Use it deliberately, and make it consistent with the section (Economics or Geography) you select — the editors' classification is final:
 
 - Name the paper's contribution in a sentence that signals *both* communities — so the editor knows to seek one economist and one geographer rather than two of either.
 - If the paper leans strongly to one tradition, say what it offers the other; this pre-empts the editor reading it as out-of-scope for half the board.
@@ -65,7 +65,7 @@ A cover letter that frames the paper as single-community invites a single-commun
 ## Anti-patterns
 
 - Armoring only the side you come from and leaving the other community's objection wide open
-- Assuming both referees are economists (or both geographers) — JEG rarely works that way
+- Assuming both referees will be economists (or both geographers) and armoring only one side
 - A reviewer-suggestion list drawn entirely from one tradition
 - Hoping a known spatial-scale or mechanism weakness goes unnoticed rather than pre-answering it
 - Trying to stack an all-friendly panel instead of building a paper that survives scrutiny

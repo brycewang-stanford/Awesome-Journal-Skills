@@ -31,7 +31,7 @@ A WBER introduction should, in order:
 
 ## The abstract
 
-- ~100–150 words (confirm the current limit on the OUP page; 待核实).
+- **Short Papers: 150 words maximum.** For standard articles the guidelines state no abstract limit (检索于 2026-12-27); ~100–150 words is a sensible target, not a rule.
 - Sentence 1: the development question and why it matters.
 - Sentence 2–3: the setting, data, and identification in plain terms.
 - Sentence 4: the headline result in policy units, with magnitude.
@@ -43,7 +43,7 @@ A WBER introduction should, in order:
 - **Magnitudes over significance.** "Enrollment rose 4 percentage points" beats "the effect is significant at 1%."
 - **Define development jargon once.** Spell out program names, local institutions, and acronyms (PMT, CCT, LSMS) on first use — practitioners and economists from other fields read WBER.
 - **Active, claim-first sentences.** Topic-sentence each paragraph with its point.
-- **Reference style** is Chicago-style author-date as applied by OUP (verify current style on the author guidelines; 待核实). Keep citations engaging the best version of prior work, not a strawman.
+- **Reference style** is Chicago Manual of Style author-date, **18th edition**, per a search rendering of the current guidelines (检索于 2026-12-27; the live page could not be opened, so confirm before final formatting). Keep citations engaging the best version of prior work, not a strawman.
 - **Honest hedging.** Scope every policy claim to the estimand and external-validity argument; do not let the conclusion outrun the design.
 
 ## Checklist

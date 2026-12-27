@@ -9,24 +9,19 @@ The organizing constraint everywhere is the biennial cadence: an ECCV bet is a
 two-year bet, made in a single-column 14-page format that none of the venue's
 siblings use.
 
-Official basis checked on **2026-07-08**: the ECCV 2026 Dates, Call for Papers,
-Submission Policies, What's New, FAQ, and Reviewer Guide pages, the ECCV 2026
-OpenReview group, SpringerLink's ECCV proceedings series, and ECVA's papers
-portal. Direct fetches of `eccv.ecva.net` returned HTTP 403 in the verification
-environment, so official pages were read through search-engine renderings of
-the exact URLs and cross-checked against OpenReview, SpringerLink, ECVA, and
-dblp. The full trail — sources, access dates, reported-only facts, and every
+Official basis checked on **2026-12-27** by direct fetch: the ECCV 2026 Dates,
+Call for Papers, Submission Policies, author kit, What's New, FAQ, Suggested
+Practices, Reviewer Guide, and Registration pages, and the camera-ready
+instructions. SpringerLink's ECCV proceedings series, ECVA's papers portal,
+and the OpenReview group were last checked on 2026-07-08. The full trail — sources, access dates, reported-only facts, and every
 待核实 item — is in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
-**Cycle status (2026-07-08):** ECCV 2026 (Malmö, Sweden, September 8–13 at
-Malmö Arena and Malmömässan) is mid-cycle: the March 5 paper deadline, May 2–11
-rebuttal window, and June 17 decisions are behind us, and the June 30 AoE
-camera-ready deadline has just passed. The pack therefore teaches the **live
-phases** — Springer camera-ready cleanup, the June-to-September artifact
-release runway, the ECVA open-access appearance (~4 weeks pre-conference), and
-reviews-driven retargeting toward CVPR's November deadline — plus full-cycle
-planning for **ECCV 2028**, whose every detail is still unannounced (待核实).
+**Cycle status (2026-12-27):** ECCV 2026 (19th edition; Malmö, Sweden,
+September 8–12 at Malmö Arena and Malmömässan) has been held and its Springer
+volumes are out. The pack uses the 2026 rules as the latest published anchors
+for post-mortems, retargeting, and full-cycle planning for **ECCV 2028**, whose
+every detail is still unannounced (待核实).
 
 ## The facts this pack is built around
 
@@ -40,22 +35,25 @@ Verified 2026-cycle anchors (each traced in the source map):
   the conversion) → supplementary March 12. The trailing supplement week that
   CVF siblings have abandoned survives here.
 - **Springer LNCS format.** 14 pages single-column **including figures and
-  tables**, extra pages for cited references only, template changed since
-  2024. A different page economy from any two-column CVF venue.
+  tables**, extra pages for cited references only, no appendix in the main
+  PDF, template changed since 2024. A different page economy from any two-column CVF venue.
 - **One page in May.** Reviews out May 2; optional rebuttal due May 11 as a
   one-page two-column PDF **with references counted inside the page**;
   reviewers receive it May 12; decisions June 17.
+- **Contribution types.** Authors pick one primary type; choosing
+  Datasets/Benchmarks commits them to a public data URL by camera-ready.
 - **Enforcement against authors.** All authors were expected to be willing to
   review; late or "highly irresponsible" reviews — including LLM-policy
   violations under the CVPR-2026-aligned LLM ban — exposed *all* of a
-  reviewer's own submissions to desk rejection.
-- **Springer + ECVA publication.** Camera-ready June 30 AoE (extended);
-  publication conditional on at least one author's registration; open-access
+  reviewer's own submissions to desk rejection, at the PCs' discretion.
+- **Springer + ECVA publication.** Camera-ready June 30 AoE (extended), 15 pages
+  excluding references; publication conditional on a full registration of a
+  listed author; open-access
   copies via Springer and/or ECVA no earlier than ~4 weeks before the
   conference; the free mirror lives at ecva.net, not openaccess.thecvf.com.
 - **Scale anchor (reported).** ECCV 2024 (Milan, 18th edition): LNCS volumes
   15059–15147, 2,387 papers from 8,585 submissions.
-- **Ecosystem.** 93 workshops listed for 2026 (Sept 8–9); ECVA's Koenderink
+- **Ecosystem.** About 93 workshops listed for 2026 (Sept 8–9); ECVA's Koenderink
   Prize honors a ten-year-old ECCV paper each edition — used here as a
   durability taste signal, not a rule.
 
@@ -80,7 +78,7 @@ Verified 2026-cycle anchors (each traced in the source map):
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Ten sources with access dates, verified vs reported vs 待核实 grading, and the access-method disclosure. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Fifteen sources with access dates, verified vs reported vs 待核实 grading, and the access-method disclosure. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces plus five author-side verification passes (clock, kit, policy, duty, record). |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Five Springer-verified ECCV exemplars (COCO, SSD, Perceptual Losses, NeRF, RAFT) with self-checks and a big-three misattribution guard list. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional sparse-view reconstruction paper's first page, before → after, with a transfer checklist. |
@@ -137,11 +135,9 @@ Statements in this pack come in three grades, kept distinguishable everywhere:
    rebuttal with references inside it, the reviewer-duty enforcement, the
    Springer/ECVA publication route).
 2. **Reported facts** — consistent secondary renderings, labeled as such (the
-   2024 acceptance arithmetic, the 15-page camera-ready allowance and its
-   counting basis, the 93-workshop count).
-3. **待核实 items** — phrased as open questions (the 2026 edition number,
-   rebuttal new-results wording, supplement size caps, presentation
-   obligations, and the *entire* 2028 process).
+   2024 acceptance arithmetic, the 93-workshop count).
+3. **待核实 items** — phrased as open questions (supplement size caps, 2026
+   submission and acceptance counts, and the *entire* 2028 process).
 
 A skill asserting grade-2/3 material as grade-1 is a bug; fix it against the
 live pages.

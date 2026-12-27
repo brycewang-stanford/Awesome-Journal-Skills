@@ -12,15 +12,17 @@ description: Use when running the final pre-submission preflight for World Devel
 - Confirming the manuscript is correctly anonymized for double-anonymized review
 - Confirming abstract, keywords, and structure meet WD/Elsevier requirements
 
-## Process facts (检索于 2026-06；以官网为准)
+## Process facts (检索于 2026-12-27；以官网为准)
 
-- WD is **Elsevier's** multidisciplinary development-studies journal (ISSN 0305-750X; online 1873-5991), founded 1973, published monthly. Submission is through **Elsevier Editorial Manager** (verify the live link). Co-Editors-in-Chief (verified 2026-06-22): **Jampel Dell'Angelo and Angelika Rettberg** — Arun Agrawal (EiC 2013–2021) has since stepped down. Re-confirm on the live journal page before naming an editor.
+- WD is **Elsevier's** multidisciplinary development-studies journal (ISSN 0305-750X; online 1873-5991), founded 1973, published monthly. Submission is through **Elsevier Editorial Manager** (verify the live link). Editors-in-Chief (home page captured 2026-10-17): **Jampel Dell'Angelo and Angelika Rettberg**; Arun Agrawal is a previous Editor-in-Chief. Re-confirm on the live journal page before naming an editor.
 - **Review model: double-anonymized.** Author and reviewer identities are mutually concealed — this drives the anonymization requirements below.
 - **Abstract ≤250 words**, single unstructured paragraph; **3–6 keywords** in English; abstract must stand alone (no undefined abbreviations, no in-text references).
-- **Article length / word limit: 待核实.** WD full articles are substantial; confirm the current maximum on the live Guide for Authors before relying on any number — do not assume a short limit borrowed from a sibling title.
-- **"Your Paper Your Way":** initial submission formatting is flexible (single file, references in any consistent style accepted at first round); strict Elsevier reference formatting is applied at revision/acceptance. Re-verify.
-- **Open-access option** available (APC) alongside the subscription route; exact fees and waivers (e.g., Research4Life country waivers) are **待核实**.
-- **Declarations** expected per Elsevier policy: declaration of competing interests, funding sources, CRediT author-contribution statement, data-availability statement, and ethics/consent approval for human-subjects research.
+- **Article length:** Regular Papers run from **4,500 to approximately 10,000 words**, excluding abstract, title page, references, endnotes, figures, and tables. **Development Reviews** run 10,000–15,000 words with up to 150 references and start from a 500-word abstract proposal, due 15 February, May, August, or November. **Insights** (at most 3,000 words) are by invitation only.
+- **Highlights:** 3–5, each at most **125 characters without spaces**, on a separate double-spaced page (last read 2026-06-28; not re-confirmed on 2026-12-27).
+- **Files:** upload the title page (author details, acknowledgements) and the anonymized manuscript as **separate files** — the old single-file "Your Paper Your Way" wording does not override this. References may be in any consistent style at first submission; house style is APA 7th edition in the text, with endnotes, not footnotes.
+- **Open-access option** alongside the subscription route: APC **USD 4,910** excluding taxes (home page captured 2026-10-17; it was USD 4,750 in 2026-06); a personalized figure is shown at submission. Country waivers were not verified (**待核实**).
+- **Replication data:** revised papers with empirical, simulation, or experimental work must supply data, code, and computational details, which are published with accepted articles. **Notify the editors at initial submission** if data are proprietary or this cannot be met: they decide whether the paper can be reviewed, and later exceptions are not considered.
+- **Declarations** expected per Elsevier policy: declaration of competing interests, funding sources, CRediT author-contribution statement, data-availability statement (required at submission), and ethics/consent approval for human-subjects research. If generative AI was used in preparing the manuscript, add a declaration in a new section before the references.
 
 ## Preflight checklist
 
@@ -33,10 +35,10 @@ description: Use when running the final pre-submission preflight for World Devel
 
 ### Format & style
 - [ ] Abstract **≤250 words**, single paragraph, stands alone; **3–6 keywords**
-- [ ] No significance asterisks; standard errors / confidence intervals reported in exhibits
+- [ ] No significance asterisks (this pack's advice; no such WD rule was found); standard errors / confidence intervals reported in exhibits
 - [ ] Tables and figures legible at print size; grayscale- and color-blind-safe; maps clearly classified
 - [ ] Effect sizes in interpretable, development-relevant units
-- [ ] References in a single consistent style (Elsevier formatting can wait for revision); confirm length against live limit (待核实)
+- [ ] References in a single consistent style (Elsevier formatting can wait for revision); Regular Paper within 4,500 to about 10,000 words
 
 ### Files & declarations for Editorial Manager
 - [ ] Blinded main manuscript + separate title page
@@ -44,6 +46,8 @@ description: Use when running the final pre-submission preflight for World Devel
 - [ ] Declaration of competing interests; funding statement; CRediT contributions
 - [ ] Data-availability statement (matched to reality; review-safe)
 - [ ] Ethics/IRB approval and consent statements for human-subjects or qualitative fieldwork
+- [ ] Cover letter flags proprietary or restricted data now, if any (no later exceptions)
+- [ ] Highlights page: 3–5 items, ≤125 characters each without spaces
 - [ ] Suggested/opposed reviewers if the form invites them (span the relevant disciplines)
 - [ ] Confirm not under review elsewhere; AI not listed as an author
 
@@ -52,7 +56,7 @@ description: Use when running the final pre-submission preflight for World Devel
 Use a three-state decision before any file enters Editorial Manager:
 
 - **GO:** blinded manuscript, separate title page, cover letter, declarations, ethics/consent text, and data-availability statement are all present; author identity is absent from the blinded file and metadata; all volatile facts in the cover letter or manuscript have been re-checked or marked **待核实** outside the submitted prose.
-- **CONDITIONAL HOLD:** the manuscript package is complete, but one external fact still needs live confirmation (for example current word limit, APC/waiver detail, portal label, or editor name). Do not invent the fact; either verify it on the official page or remove the assertion from the upload package.
+- **CONDITIONAL HOLD:** the manuscript package is complete, but one external fact still needs live confirmation (for example APC/waiver detail, portal label, or editor name). Do not invent the fact; either verify it on the official page or remove the assertion from the upload package.
 - **HOLD:** any anonymization leak, missing declaration, over-limit abstract, identifying repository URL, unclear data-access route, or cover letter that cannot explain WD fit without pitching the paper as a narrow JDE/WBER-style econometrics article.
 
 The gate is deliberately stricter than "all checklist boxes mostly done." A final preflight that returns HOLD should output the exact blocker and the file/section where it appears, not a generic request to "review submission materials."

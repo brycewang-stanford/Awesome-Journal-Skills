@@ -9,7 +9,7 @@ A STOC submission is read by two different people you must satisfy at once: a
 program-committee member from a neighboring sub-area deciding whether the result
 is a big deal, and a specialist subreviewer deciding whether it is true. STOC's
 reading contract (abstract + table of contents + first twelve pages guaranteed;
-STOC 2026 CFP, checked 2026-07-08) forces both conversations into the same
+STOC 2027 CFP, checked 2026-12-27) forces both conversations into the same
 window. The house style below is how successful papers manage that.
 
 ## The first page: theorem before context
@@ -67,8 +67,11 @@ Modern STOC papers devote two to four of the twelve pages to a section titled
   actually knows the literature (`stoc-related-work`) does this job.
 - Open problems at the end are a genre convention and a service: two or three
   crisp questions, each with its parameterization pinned down.
-- Under double-blind (in force for STOC 2026), self-reference goes third
-  person: "extending the technique of [12]" even when [12] is you.
+- STOC 2027 submissions carry author names, so plain first-person self-reference is
+  fine; in a double-blind cycle (STOC 2026) it goes third person: "extending the
+  technique of [12]" even when [12] is you.
+- The CFP asks for all surnames instead of "et al." and prefers alphanumeric keys
+  (`alpha`, `alphaurl`) to bare numbers.
 
 ## Budgeting the twelve pages
 
@@ -117,10 +120,10 @@ pointer discipline of `stoc-supplementary`. Two smells that the budget failed:
 ## Cycle-volatility warnings
 
 - The guaranteed-read geometry (and hence all page budgeting above) follows the
-  current CFP; the window was 10 pages in earlier cycles and 12 in 2026
-  (待核实 each year).
-- Anonymization phrasing rules apply only in double-blind cycles; confirm the
-  live policy before rewriting self-references.
+  current CFP; the window was 10 pages in earlier cycles and 12 in 2026 and 2027
+  (re-check each year).
+- Anonymization phrasing rules apply only in double-blind cycles (2026 was one, 2027 is
+  not); confirm the live policy before rewriting self-references.
 
 ## Output format
 

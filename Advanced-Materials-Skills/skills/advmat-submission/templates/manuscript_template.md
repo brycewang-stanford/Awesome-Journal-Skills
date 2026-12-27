@@ -1,15 +1,16 @@
 # Advanced Materials — Manuscript Skeleton
 
 > An Adv. Mater. paper is built around ONE central advance (new material / mechanism /
-> property) and is budgeted against a typeset page limit that counts figures, schemes,
-> tables, and text together. Choose the article type first (Communication vs. Research
-> Article) — it sets the whole structure. Verify current limits and specs on the official
+> property). Choose the article type first; it sets the whole structure. No page limit is
+> stated, but the scientific content must justify the length. Manuscripts must be in
+> American English. Verify current guidance and specs on the official
 > Wiley Advanced Materials author page.
 
 ## Article type
 
-> [ ] Communication (~4 typeset pages; opening paragraph = abstract; ~4 display items)
-> [ ] Research Article (~10 typeset pages; short abstract + 3–7 keywords; ~3–8 display items)
+> [ ] Research Article (typically ~3000–8000 words in total; abstract ≤200 words + 3–7 keywords; 3–8 display items)
+> [ ] Review (typically 10,000–20,000 words; abstract ≤200 words + 3–7 keywords; 5–15 display items)
+> [ ] Perspective / Correspondence (see the author guidelines)
 
 ## Title
 
@@ -22,22 +23,23 @@
 > 1 Institution, City, Country
 > 2 Institution, City, Country
 > * Corresponding author: email; ORCID: ____
+> Statements: data availability, funding, and conflict of interest (all required); as applicable,
+> ethics approval, patient consent, permissions, clinical-trial registration
 
 ## Abstract / opening
 
-> Research Article — Abstract (~200 words), finding-first:
+> Abstract (at most 200 words, present tense, no references), finding-first:
 >   context (1 sentence) → what we made/did (1 clause) → the advance + key benchmarked metric
 >   → why it matters broadly (1 sentence).
-> Communication — NO separate abstract: the OPENING PARAGRAPH must serve as the abstract,
->   self-contained and intelligible to a materials scientist outside the subfield.
+> Keep it self-contained and intelligible to a materials scientist outside the subfield.
 
-[Abstract / opening-paragraph text]
+[Abstract text]
 
-> Keywords (Research Article): 3–7 terms.
+> Keywords: 3–7 terms.
 
 ## Body
 
-> Typeset budget set by article type. Argue the structure → property → function chain;
+> Argue the structure → property → function chain;
 > do not narrate the experiment chronologically.
 
 ### Opening / introduction (the gate paragraph)
@@ -82,25 +84,32 @@
 > instruments/settings (concise), measurement protocols. Full recipes / sweeps → SI.
 [...]
 
+### Statistical Analysis
+
+> Required at the end of the Experimental Section for original research: pre-processing, data
+> presentation (mean ± SD), sample size n, statistical tests, and software.
+[...]
+
 ## Table-of-Contents (TOC) entry
 
-> Graphic (designed, self-explaining) + a short blurb (one or two sentences) that sells the
-> advance to a browsing reader. Prepare to Wiley's current TOC spec.
+> Graphic (designed, self-explaining; 55 mm × 50 mm or 110 mm × 20 mm) + 50–60 words of
+> third-person, present-tense text that sells the advance to a browsing reader.
 [ TOC graphic ]
 [ TOC text ]
 
 ## Acknowledgments
 
-> Funding and thanks per Wiley instructions.
+> All funding sources with grant numbers. Disclose any generative-AI use here or in the Methods.
 
 ## Conflict of interest / Data availability
 
-> Competing-interest statement. Data-availability statement (repository + DOI where required).
+> Competing-interest statement. Data-availability statement (repository + DOI where required);
+> the data-availability statement is mandatory.
 
 ## References
 
-> Current Wiley Advanced Materials reference style. Count against the page budget —
-> keep to novelty-establishing and trust-establishing citations.
+> One consistent style with full article titles; numbered citations in square brackets preferred.
+> Typesetters apply the journal style after acceptance. Keep to novelty-establishing and trust-establishing citations.
 [1] ...
 [2] ...
 

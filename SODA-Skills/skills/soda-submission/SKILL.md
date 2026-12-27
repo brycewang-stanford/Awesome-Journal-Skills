@@ -1,18 +1,17 @@
 ---
 name: soda-submission
-description: Use when preparing or auditing a SODA (ACM-SIAM Symposium on Discrete Algorithms) submission — the no-page-limit full-version norm, the title-page abstract, 11-point single-column letter format, lightweight double-blind rules, HotCRP entry, and the July AoE deadline with its summary-rejection triggers.
+description: Use when preparing or auditing a SODA (ACM-SIAM Symposium on Discrete Algorithms) submission — the no-page-limit full-version norm, the title-page abstract, 11-point single-column letter format, lightweight double-blind rules, generative-AI disclosure in the Acknowledgements, HotCRP entry, and the July AoE deadline with its summary-rejection triggers.
 ---
 
 # SODA Submission
 
 Anchor cycle: SODA 2027, the ACM-SIAM Symposium on Discrete Algorithms in
 Philadelphia, January 24-27, 2027, jointly sponsored by the SIAM Activity Group on
-Discrete Mathematics and ACM SIGACT. Facts below were checked 2026-07-08 against the
-SIAM SODA27 submission page (read via search rendering; `siam.org` refused direct
-fetches) and `soda27.hotcrp.com`. The 2027 paper deadline is **July 9, 2026,
-anywhere on Earth** — if you are reading this in early July 2026, the clock is
-already inside the final week. Re-verify every number on the live SIAM page for any
-later cycle.
+Discrete Mathematics and ACM SIGACT. Facts below were re-checked 2026-12-27 against the
+SIAM SODA27 submission page (read via search rendering; `siam.org` refuses direct
+fetches) and `soda27.hotcrp.com`. The 2027 paper deadline was **July 9, 2026,
+anywhere on Earth** and has passed; no SODA 2028 page was found. Re-verify every
+number on the live SIAM page for any later cycle.
 
 ## Submit the full version — SODA means it
 
@@ -24,6 +23,8 @@ version of the paper. This inverts the instinct trained by page-capped venues:
 - The document still needs an act structure. Committee members triage hundreds of
   submissions; the ones they champion make the result and the technique graspable
   before page 5, with the complete proofs behind that front matter.
+- Material beyond the abstract, references, and the **first ten pages** after the title
+  page is read at the committee's discretion, so the case must close inside them.
 - The title page carries the title plus an abstract of one to two paragraphs
   summarizing the contributions — this abstract is the bidding surface for the PC,
   so it must state the theorem, the prior bound it beats, and the new idea.
@@ -33,7 +34,9 @@ version of the paper. This inverts the instinct trained by page-capped venues:
 Typeset in 11-point or larger font, single column, single-spaced between lines with
 ample spacing throughout, 1-inch margins on all sides, letter-size (8.5 x 11 inch)
 paper. The CFP warns that a submission deviating from the guidelines "risks summary
-rejection without consideration of its merits." A compliant skeleton:
+rejection without consideration of its merits." Upload a PDF without security restrictions
+on copying or printing. The page also encourages references at the very end and all authors'
+surnames instead of "et al." in citations. A compliant skeleton:
 
 ```latex
 \documentclass[11pt,letterpaper]{article}
@@ -65,17 +68,32 @@ flavor wrong hurts in both directions:
 | Important references must not be omitted or anonymized | Cite your own prior work normally, in third person — hiding it is the violation |
 | Anonymity is best-effort, not forensic | Reviewers who recognize the arXiv version are not a policy problem; a signed PDF is |
 
-Sweep before upload: `pdfinfo paper.pdf` for metadata, acknowledgements section
+Sweep before upload: `pdfinfo paper.pdf` for metadata, thanks and grant lines
 removed, self-references rewritten from "we showed in [7]" to "as shown in [7]."
+
+## Generative AI: disclosed in the Acknowledgements
+
+The SODA27 page has its own AI section. All listed authors must be human and take full
+responsibility for the work. Limited language editing (grammar, style) needs no
+acknowledgment; **any other use of AI, LLMs included, must be disclosed in the
+Acknowledgements** — which tool, how it was used, and what content it generated or
+changed. Misrepresented or undisclosed use may lead to rejection or further action.
+Reviewers may not upload papers under review to any generative AI tool.
+
+This collides with the usual anonymity habit of deleting the section: if there is AI use
+to disclose, keep an Acknowledgements section holding *only* that disclosure, with no
+names, grants or thanks.
 
 ## Prior and concurrent work constraints
 
-Submissions must be original: not previously published and not simultaneously under
-review at another conference with published proceedings or a journal. arXiv posting
-does not count as prior publication. The dangerous overlap cases for an algorithms
-group are ESA, ICALP, STOC, and FOCS windows — a paper still alive at one of these
-when SODA's deadline closes is a dual submission (exact 2027 policy wording: 待核实
-against the live CFP before relying on edge cases).
+Results previously published in another conference proceedings or journal, or scheduled
+for publication before SODA, are not accepted, and simultaneous submission to **another conference with
+published proceedings** is not allowed. Journals are handled at signing: the author must
+affirm, with SODA's copyright transfer agreement, that no such agreement permitting a
+similar paper elsewhere has been signed. The page does not list parallel *journal review*
+as barred, so ask the PC chairs before relying on that. The dangerous overlap cases for an
+algorithms group are ESA, ICALP, STOC, and FOCS windows — a paper still alive at one of
+these when SODA's deadline closes is a dual submission.
 
 ## HotCRP mechanics
 
@@ -108,7 +126,7 @@ Mechanical audit commands worth scripting once per group:
 pdfinfo paper.pdf | grep -iE 'author|title|producer'   # metadata leaks
 pdffonts paper.pdf | awk 'NR>2 && $5=="no"'            # unembedded fonts
 pdftotext paper.pdf - | grep -inE 'full version|supplementary|anonym'
-pdftotext paper.pdf - | grep -inE 'acknowledg|grant no|we thank'
+pdftotext paper.pdf - | grep -inE 'acknowledg|grant no|we thank'   # an AI-only disclosure may stay
 ```
 
 Each grep hit is either a leftover from another venue's template or an
@@ -121,6 +139,7 @@ anonymity leak; both are five-minute fixes at T-36h and unfixable at T+1.
 | Missed AoE deadline | No submission; next stop STOC (November) or wait a year | No |
 | Two-column or 10-point formatting | Summary-rejection risk per CFP | No |
 | Author names in PDF or metadata | Double-blind violation, chair discretion | No |
+| AI use beyond language editing not disclosed | Rejection or further action | No |
 | Key lemma unproved "for space" | Reviewers treat the result as unestablished | No — there was no space constraint to blame |
 | Abstract oversells vs. theorem | Credibility damage during rebuttal | Partially, in the September response |
 
@@ -152,6 +171,7 @@ it lists as *not checked* still needs the manual items below.
 [SODA readiness] Ready / Needs fixes / Not ready
 [Format audit] <font/column/margins/title-page findings>
 [Anonymity audit] <names, metadata, self-citation phrasing>
+[AI disclosure] <none needed / anonymized Acknowledgements entry present>
 [Completeness audit] <unproved claims, missing comparisons>
 [HotCRP audit] <record, conflicts, form-PDF mismatches>
 [Fix order] <ranked actions before the AoE cutoff>

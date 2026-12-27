@@ -29,11 +29,11 @@ their community's prior work is being rediscovered.
 ML-systems moves on a months-scale clock: serving engines, compilers, and quantization
 methods ship major improvements between your experiments and your reviews.
 
-- Re-run a literature sweep in the final month before the deadline (in the 2026 cycle:
-  October), specifically for new arXiv postings and release notes of your baselines.
+- Re-run a literature sweep in the final month before the deadline (October in
+  the 2026 and 2027 cycles), specifically for new arXiv postings and release notes of your baselines.
 - Pin the exact version/commit of every compared system in the paper; "we compare
   against X" without a version is unanswerable when X improves next month.
-- Reviews arrive months after submission (January, for the 2026 cycle). Expect "why not
+- Reviews arrive months after submission (January in the 2026 cycle; January or February for 2027). Expect "why not
   compare against Y?" where Y postdates your submission — you cannot pre-cite it, but
   you can pre-empt the mechanism: if Y's approach is a known design point, place it in
   your taxonomy even before a specific system ships.
@@ -117,7 +117,8 @@ gaps, one pointer to where the claims are tested.
 
 Cite your own prior systems in third person, and be careful with self-identifying
 version lineages ("we extend our earlier scheduler" → "we extend the scheduler of
-[12]"). arXiv posting of the submission itself is permitted (2026 rule), but the
+[12]"). arXiv posting of the submission itself is permitted, provided the submission uses
+a different system name and title from the public version (2027 rule); the
 related-work text must not link the submission to that preprint.
 
 ## Output format

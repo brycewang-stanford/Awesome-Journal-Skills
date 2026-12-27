@@ -3,7 +3,7 @@
 This document collects the data sources, repositories, computation, figure, and manuscript tools
 commonly used when preparing a Nature Geoscience (Nat. Geosci.) submission. It is a practical
 reference; always verify current Nature Geoscience / Nature Portfolio requirements on the official
-author pages (Checked: 2026-07-16).
+author pages (limits and policy re-verified 2026-12-27; see `official-source-map.md`).
 
 ## 1. Earth-system observational and reanalysis data
 
@@ -77,7 +77,7 @@ author pages (Checked: 2026-07-16).
 | **Zenodo** | DOI-minting archive for datasets and code; pairs with a GitHub release |
 | **Dryad** | Curated data repository with DOIs |
 | **figshare** | Datasets, figures, supplementary files with DOIs |
-| **ESSOAr / EarthArXiv** | Earth-science preprint servers (disclose any preprint to the editor) |
+| **ESSOAr / EarthArXiv** | Earth-science preprint servers (encouraged by the journal; disclose the preprint DOI and licence at submission) |
 | **GitHub / GitLab** | Code hosting; archive a release to Zenodo for a citable code DOI |
 
 State a concrete repository + accession/DOI, not "available on request"; verify current Nature Portfolio
@@ -89,7 +89,7 @@ data and code policy and the preferred-repository list.
 |------|-----|
 | **Overleaf + Springer Nature LaTeX template** | Nature-format authoring; or submit in Word per the current template |
 | **Zotero / Mendeley / EndNote** | Reference management; Nature reference style |
-| **Nature Portfolio Reporting Summary** | Required submission form — complete it consistently with Methods |
+| **Nature Portfolio Reporting Summary** | Required for research articles in the life, behavioural/social, and ecological/environmental sciences; otherwise complete it if the editor asks. Keep it consistent with Methods. The editor's e-mail says which forms are needed |
 | **Grammarly / LanguageTool** | Grammar/style; but Nature edits substantially for non-specialist accessibility |
 | **latexdiff / Word track-changes** | Marked-up manuscript for resubmission |
 

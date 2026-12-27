@@ -40,7 +40,7 @@ The generalization engine of a JIM paper is the *dimension*, not the sampled cou
 
 ## Insight papers
 
-JIM's short format (under 4,000 words, all inclusive; expedited review — re-check current terms on the AMA guidelines page) trades depth for one sharp, decision-relevant finding. The framing discipline tightens: a single ledger row, stated in the first paragraph, with the managerial decision rule as the headline and theory positioned in two paragraphs at most. Do not compress a rejected full paper into the format; the genre is different, not smaller.
+JIM's short format trades depth for one sharp, decision-relevant finding, with a final decision within two review rounds. Two AMA pages state different caps (both read 2026-12-27): the shared submission guidelines say **under 4,000 words including all components**; the dedicated Insight Papers page says **under 5,000 words, excluding the web appendix**. Staying under 4,000 satisfies both; otherwise ask jim@ama.org. The format also has two admission conditions: (1) a ground for expedited review, argued in the cover letter — either time-sensitivity (what would be lost on the regular track) or correction/confirmation of a consequential published finding — and (2) evidence that is already substantial as submitted; a single experiment rarely suffices. Missing either one means desk rejection or redirection to the regular track. The framing discipline tightens: a single ledger row, stated in the first paragraph, with the managerial decision rule as the headline and theory positioned in two paragraphs at most. Do not compress a rejected full paper into the format; the genre is different, not smaller.
 
 ## Checklist
 

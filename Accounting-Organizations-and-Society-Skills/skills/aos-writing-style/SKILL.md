@@ -23,20 +23,20 @@ AOS prose is **essayistic but accountable**: long-form argument in which every i
 
 ## Length without a cap
 
-AOS publishes long papers and states no rigid word limit in its Guide for Authors (re-check the current guide — norms evolve). Treat that freedom as a discipline test: interpretive papers commonly run 12,000–15,000 words, and every one of them must be load-bearing. Cut scene-setting that does no theoretical work, second examples that prove the same point, and literature reviews of threads the paper never rejoins.
+AOS publishes long papers and states no rigid word limit in its Guide for Authors (re-check the current guide — norms evolve). Treat that freedom as a discipline test: interpretive papers commonly run 12,000–15,000 words (a rule of thumb, not a figure from the Guide), and every one of them must be load-bearing. Cut scene-setting that does no theoretical work, second examples that prove the same point, and literature reviews of threads the paper never rejoins.
 
 ## Front matter
 
-- **Abstract**: one self-contained paragraph — the question, the setting/design, the conceptual answer, and what it changes in the conversation. No citations, no suspense.
-- **Keywords** chosen so both accounting and social-science indexers find the paper.
+- **Abstract**: one self-contained paragraph of at most **250 words** (Guide for Authors) — the question, the setting/design, the conceptual answer, and what it changes in the conversation. No citations, no suspense.
+- **Keywords** (1 to 7, in English) chosen so both accounting and social-science indexers find the paper.
 - **Introduction** executes the positioned arc (see `aos-literature-positioning`) and previews the conceptual answer — AOS readers expect to know the claim before the methods.
 
 ## Anonymization and mechanics
 
 - Double-anonymized review: strip names, affiliations, acknowledgments, grant numbers, and self-revealing phrasing ("in our earlier study at this site") from the manuscript file; cite your own work in the third person.
 - Scrub document properties/metadata; keep identifying material on the separate title page only.
-- References in the journal's author–date style; reconcile the reference list against the current Guide for Authors rather than trusting the citation manager.
-- Declare any generative-AI writing assistance per Elsevier policy (a declaration in the manuscript; AI tools cannot be authors).
+- In-text citations in APA style (7th ed.), as the Guide specifies; reconcile the reference list against the current Guide for Authors rather than trusting the citation manager.
+- Declare AI use in preparing the manuscript in a new section placed before the reference list (basic grammar, spelling and reference tools are exempt; AI tools cannot be authors).
 
 ## The paragraph audit
 

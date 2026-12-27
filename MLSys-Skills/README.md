@@ -11,10 +11,11 @@ building an evaluation that survives systems reviewers, fitting the argument int
 and converting acceptance into camera-ready publication on proceedings.mlsys.org plus
 Availability / Functional / Reproducible artifact badges.
 
-Official basis checked on 2026-07-08: the MLSys 2026 Call for Research Papers, the
-first-ever Industrial Track CFP, the Call for Artifact Evaluations, the dates and
-organizing-committee pages, the OpenReview conference group, the proceedings archive,
-and the author-registration FAQ. Every cycle-specific fact is traced to its source URL
+Official basis re-checked on 2026-12-27: the MLSys 2027 Call for Papers (research and
+industrial tracks; archive snapshot of 2026-11-27, because the rebuilt mlsys.org renders
+its pages in the browser), the 2027 organizer and dates pages, and archive snapshots of
+the 2026 calls, artifact-evaluation call, committee page, and registration FAQ. MLSys
+2027 submissions closed on October 30, 2026; no 2028 call exists. Every cycle-specific fact is traced to its source URL
 in [`resources/official-source-map.md`](resources/official-source-map.md), and items
 that could not be verified live are explicitly flagged 待核实 there rather than guessed.
 
@@ -33,10 +34,13 @@ This pack is written around the venue's distinctives, not generic conference adv
   code and awards Availability, Functional, and Reproducible badges, with Distinguished
   Artifact Awards on top; packaging for re-measurement is a first-class skill here.
 - **A compressed rebuttal.** The 2026 cycle gave authors four days between review
-  release and response deadline — rebuttal strategy at MLSys is a scheduling problem.
+  release and response deadline, and 2027 plans three or four — rebuttal strategy at MLSys is a scheduling problem.
 - **Two tracks since 2026.** The research track demands novelty under full double-blind;
   the industrial track wants production-scale design and benchmarks, novelty explicitly
   not required, with company identity allowed to remain visible.
+- **Mandatory AI-usage disclosure and an authorship quota (new in 2027).** Every
+  submission must carry an "AI Usage Disclosure" section after the references, and
+  papers that push any author over the quota are desk-rejected.
 - **Performance claims with four coordinates.** Throughput, latency tails, memory, and
   cost travel together; naked speedups are treated as marketing.
 
@@ -63,8 +67,9 @@ This pack is written around the venue's distinctives, not generic conference adv
 ### Submitting and being reviewed
 
 - [`mlsys-submission`](skills/mlsys-submission/SKILL.md) — audit the 10-page body,
-  separate appendix upload, full-author references, double-blind-with-arXiv-allowed
-  anonymity, dual-submission exceptions, and desk-reject triggers.
+  separate appendix upload, full-author references, the mandatory AI Usage Disclosure,
+  the authorship quota, double-blind-with-arXiv-allowed anonymity (under a different
+  system name and title), dual-submission exceptions, and desk-reject triggers.
 - [`mlsys-supplementary`](skills/mlsys-supplementary/SKILL.md) — split body versus
   appendix knowing reviewers are not obliged to read the appendix, structure the
   separate file for auditability, and keep traces and configs blinded.
@@ -74,7 +79,7 @@ This pack is written around the venue's distinctives, not generic conference adv
 - [`mlsys-review-process`](skills/mlsys-review-process/SKILL.md) — model the OpenReview
   pipeline, the two-culture reviewer pool, industrial-track review axes, and what
   decisions actually turn on.
-- [`mlsys-author-response`](skills/mlsys-author-response/SKILL.md) — run the four-day
+- [`mlsys-author-response`](skills/mlsys-author-response/SKILL.md) — run the three-to-four-day
   response clock: hour-zero triage, the two runnable experiments, and reply skeletons
   for the classic systems-reviewer objections.
 
@@ -107,7 +112,7 @@ A typical research-track project touches the pack in this order:
 4. **Ship** — `mlsys-submission` runs the compliance and desk-reject audit;
    `mlsys-workflow` has been tracking gates and owners since step 1.
 5. **Defend** — `mlsys-review-process` interprets the review packet;
-   `mlsys-author-response` executes the four-day clock.
+   `mlsys-author-response` executes the response-week clock.
 6. **Deliver** — `mlsys-camera-ready` and `mlsys-artifact-evaluation` run in parallel
    after acceptance, sharing the same weeks and mostly the same people.
 
@@ -118,10 +123,12 @@ methodology depth and add an internal-approval owner (see `mlsys-workflow`).
 
 - Research groups deciding whether their systems result belongs at MLSys or at
   OSDI/ASPLOS/NSDI — and what changes if the answer is MLSys.
-- Industry teams considering the (new in 2026) industrial track, where the bar is
-  benchmark and methodology depth rather than novelty.
+- Industry teams considering the industrial track (since 2026), where the bar is
+  benchmark and methodology depth rather than novelty, and where the first author and
+  the majority of authors must be from industry.
 - Authors who have an acceptance and now face the camera-ready / artifact-evaluation /
-  registration pile-up between late January and early April.
+  registration pile-up in the weeks after notification (late January to mid-April in the
+  2026 cycle, later in 2027).
 - Agents drafting, auditing, or responding on behalf of any of the above, with the
   source map keeping them honest about which facts are verified and which are 待核实.
 
@@ -131,11 +138,26 @@ methodology depth and add an internal-approval owner (see `mlsys-workflow`).
 | --- | --- |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional abstract/introduction rewritten from product-announcement voice into the MLSys arc: measured bottleneck → insight → named mechanism → ranged payoff → honest tradeoff. |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Five verified MLSys-native exemplars (FlexFlow/SOAP, MLPerf Training, FedProx, transformer-inference scaling, AWQ) plus the misattribution traps (vLLM, PipeDream, FlashAttention are *not* MLSys papers). |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Source URL and access date for every 2026-cycle fact, and the explicit 待核实 list. |
-| [`resources/external_tools.md`](resources/external_tools.md) | Live links: both CFPs, the AE call, dates page, OpenReview group, proceedings archive, registration FAQ. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Source URL and access date for every 2026- and 2027-cycle fact, the machine-readable rules block, and the explicit 待核实 list. |
+| [`resources/external_tools.md`](resources/external_tools.md) | Live links: the CFPs, the AE call, dates page, OpenReview group, proceedings archive, registration FAQ. |
 | [`resources/code/README.md`](resources/code/README.md) | Adapter that bends the shared ML-conference reproducibility kit toward system-layer pinning and badge-tier packaging. |
 
-## Verified 2026-cycle anchors (replace before reuse)
+## Verified 2027-cycle anchors (current; submissions closed)
+
+- Tenth conference, June 21-25, 2027, Hyatt Regency Bellevue. Paper deadline was
+  October 30, 2026 (21:00 UTC), on OpenReview.
+- The review calendar is **published in two versions**. The archived call (2026-11-27)
+  lists reviews January 18, responses January 21, notifications February 28, 2027; the
+  newer dates page lists February 12, February 16, and March 16, 2027. Check
+  https://mlsys.org/2027/dates and OpenReview, and keep authors available for both.
+- 10 pages excluding references; the AI Usage Disclosure section is mandatory and is not
+  counted. A preprint is allowed, but under a different system name and title.
+- Authorship quota: from 2 papers (all single-author) to 20 (all with ten authors);
+  author lists frozen at the deadline. At least one author per paper signs up for
+  reciprocal reviewing.
+- General Chair Joseph Gonzalez; Program Chairs Rashmi Vinayak and Song Han.
+
+## Verified 2026-cycle anchors (historical)
 
 - Ninth conference, May 18-22, 2026, Hyatt Regency Bellevue; began as SysML (2018,
   Stanford), renamed MLSys with the 2020 Austin edition.
@@ -146,18 +168,20 @@ methodology depth and add an internal-approval owner (see `mlsys-workflow`).
   not read.
 - Double-blind with arXiv posting allowed; industrial-track papers hide author names
   but may keep company identity.
-- Artifact evaluation: submission by March 8, 2026; window March 8 - April 8; badges
-  Availability, Functional, Reproducible; Distinguished Artifact Awards.
+- Artifact evaluation: submission by March 8, 2026; evaluators at work March 8 -
+  April 8; results April 16; single-blind; badges Availability, Functional,
+  Reproducible; Distinguished Artifact Awards.
+- The 2026 cycle ran on HotCRP (`mlsys26.hotcrp.com`); 2027 moved to OpenReview.
 - Leadership (rotates yearly): General Chair Luis Ceze; Program Chairs Zhihao Jia and
-  Aakanksha Chowdhery. No APC; open proceedings at proceedings.mlsys.org.
+  Aakanksha Chowdhery. No publication charge is stated in any call; open proceedings at proceedings.mlsys.org.
 
 ## Maintenance notes
 
-- Reopen mlsys.org, both CFPs, the AE call, and the OpenReview group before any
+- Reopen mlsys.org, the CFP, the AE call, and the OpenReview group before any
   deadline-sensitive advice; MLSys restructures its calls between cycles, and the
-  Industrial Track is only one cycle old.
-- Camera-ready limits, presentation obligations, AI-use policy, and all MLSys 2027
-  facts were unverifiable on 2026-07-08 and are marked 待核实 — do not let an agent
+  Industrial Track is only two cycles old.
+- Camera-ready limits, presentation obligations, and the MLSys 2027 artifact call are
+  not on a public page as of 2026-12-27 and are marked 待核实 — do not let an agent
   state them as fact until re-checked.
-- Treat every 2026 date and page count in this pack as a historical anchor describing
-  the venue's shape, never as the next cycle's rule.
+- Treat every 2026 date in this pack as a historical anchor describing the venue's
+  shape, and every 2027 rule as valid for MLSys 2027 only.

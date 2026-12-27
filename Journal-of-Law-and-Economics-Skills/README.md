@@ -10,7 +10,7 @@ English | [简体中文](README.zh-CN.md)
 
 Twelve agent skills for manuscripts targeted at **The Journal of Law and Economics (JLE)**. The pack is tuned to law and economics, regulation, property rights, contracts, liability, antitrust, and legal institutions; it keeps the manuscript distinct from Journal of Legal Studies, JLEO, American Law and Economics Review, and Journal of Public Economics and emphasizes economics-first legal analysis that respects doctrine, timing, and institutional assignment.
 
-**Official basis checked 2026-06** (re-check volatile details before submission): see [`resources/official-source-map.md`](resources/official-source-map.md).
+**Official basis checked 2026-12-27** (re-check volatile details before submission): see [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## Why a separate stack?
 

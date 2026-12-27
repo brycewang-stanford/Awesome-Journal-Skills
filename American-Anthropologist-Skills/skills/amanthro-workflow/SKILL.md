@@ -22,11 +22,11 @@ across subfields, with reflexivity and an ethics of care built in from the start
 | Situation | Section | Route to |
 |-----------|---------|----------|
 | Full original study, broad anthropological significance | **Research Article** (≤ 8,000 words) | normal pipeline below |
-| Multi-voice debate on a pressing issue | **Vital Topics Forum** | `amanthro-topic-selection` + `amanthro-writing-style` |
+| Multi-voice debate on a pressing issue | **Vital Topics Forum** (proposals currently **not accepted**) | `amanthro-topic-selection` + `amanthro-writing-style` |
 | Anthropology produced outside the US/Anglophone center | **World Anthropologies** | `amanthro-topic-selection` + `amanthro-literature-positioning` |
 | Engaged / activist / publicly-facing work | **Public Anthropologies** | `amanthro-topic-selection` + `amanthro-transparency-and-data` |
 | Image / sound / film / installation as argument | **Multimodal Anthropologies** | `amanthro-tables-figures` + `amanthro-writing-style` |
-| Assessing 2–5 recent books | **Review Essay** (≤ 5,000 words) | `amanthro-literature-positioning` |
+| Assessing 2–5 recent books | **Review Essay** (≤ 5,000 words; 500-word proposal first) | `amanthro-literature-positioning` |
 
 > AA spans four fields: **sociocultural, archaeology, biological/physical, linguistic**, plus
 > reflexive/public anthropology. The methods and the transparency/ethics demands differ by subfield —

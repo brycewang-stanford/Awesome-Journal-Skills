@@ -1,12 +1,12 @@
 ---
 name: curranthro-topic-selection
-description: Use when deciding whether an anthropology project fits Current Anthropology (CA) and which article type to target. CA is the transnational, all-fields Wenner-Gren journal whose Major Articles receive the CA✩ comment-and-reply Treatment, so the test is field-shaping significance worth international debate, not single-subfield novelty. Helps frame the question and pick an article type; it does not collect data or conduct fieldwork.
+description: Use when deciding whether an anthropology project fits Current Anthropology (CA) and which article type to target. CA is the transnational, all-fields Wenner-Gren journal whose Major Articles can receive the CA✩ comment-and-reply Treatment, so the test is field-shaping significance worth international debate, not single-subfield novelty. Helps frame the question and pick an article type; it does not collect data or conduct fieldwork.
 ---
 
 # Topic Selection & Fit (curranthro-topic-selection)
 
 CA publishes for a **worldwide audience across all subfields** of anthropology, and its flagship Major
-Articles undergo the **CA✩ Treatment** — solicited Comments from international scholars, then the
+Articles can undergo the **CA✩ Treatment** (the author chooses at submission) — solicited Comments from international scholars, then the
 author's Reply, all printed together. So the bar is higher than "new to my subfield": a CA Major Article
 should make a **theoretical or methodological intervention** that **sets the terms of future research**
 and that commentators around the world would *want to argue about*. Use this skill to pressure-test fit
@@ -16,7 +16,7 @@ and article type before you invest.
 
 - Choosing among possible projects or framings for a CA submission
 - A reviewer/colleague said the paper feels "too narrow" or "a solid case but not field-shaping"
-- Deciding between a **Major Article** (CA✩) and a **Report**, **Forum**, or **Discussion item**
+- Deciding between a **Major Article** (with or without CA✩ commentaries), a **Report**, and a shorter format
 - A field or community partner has reframed what the project is *for*
 
 ## The CA fit test
@@ -49,13 +49,19 @@ A strong CA Major Article usually clears all five:
 ## Article type choice
 
 - **Major Article** — field-shaping intervention, **6,000–10,000 words** (incl. references and
-  endnotes); **abstract ≤ 200 words**; up to 12 figures/tables. **Receives the CA✩ Treatment.**
+  endnotes); **abstract ≤ 200 words**; up to 12 figures/tables. Choose **with
+  commentaries** (the CA✩ Treatment) or **without**, a route CA says is likely faster to publish.
 - **Report** — a sharp finding, provocation, or new framework, **3,000–5,000 words** (incl. refs/notes);
   abstract ≤ 200 words; up to 4 figures/tables. (Reports are *not* given the full CA✩ commentary.)
-- **Forum** — a curated multi-author debate on a pressing issue.
-- **Discussion / Comment** — a critique or reply to a CA piece from roughly the prior 8 months,
+- **Literary ethnographic manuscript** — experimental form without an extensive literature review, **under
+  5,000 words**; up to 4 figures/tables.
+- **Short manuscript with translation** — **under 5,000 words** in English plus a translation into the
+  field-site language.
+- **Visual essay** — **1–5 images** with a **2,000–3,000-word** exegetical essay.
+- **Discussion item** — a critique or reply to research published in the previous 8 months,
   **≤ 800 words** including references (see `curranthro-rebuttal`).
-- **Current Applications** — open-access section bridging academic and applied anthropology.
+- **Not listed any more:** Forums (7,500 words in the January 2025 Instructions) and "Current Applications"
+  are absent from the current format list; ask the editorial office first.
 
 ## Anti-patterns
 
@@ -72,7 +78,7 @@ A strong CA Major Article usually clears all five:
 【All-fields reach】who outside the subfield cares, and why
 【Intervention】reframing / new framework / agenda-setting synthesis / decisive case
 【Commentary-worthy?】would international commentators argue about it? [Y/N]
-【Article type】Major Article (CA✩) / Report / Forum / Discussion / Current Applications
+【Article type】Major Article (with CA✩ / without) / Report / literary ethnography / translation / visual essay / discussion item
 【Ethics flag】any consent / community-accountability / heritage issue to design for now?
 【Fit verdict】strong / needs reframing / off-fit (why)
 【Next】curranthro-literature-positioning

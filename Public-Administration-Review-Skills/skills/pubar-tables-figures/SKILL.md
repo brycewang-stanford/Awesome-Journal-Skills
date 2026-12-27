@@ -7,7 +7,7 @@ description: Use when building tables and figures for a Public Administration Re
 
 Exhibits are where an expert reviewer checks whether the result is real — and where a practitioner
 reads the magnitude that drives your **Evidence for Practice**. At PAR the word count *excludes* tables,
-figures, charts, and appendices (检索于 2026-06；以官网为准), so the constraint is clarity, not word
+figures, charts, and appendices (检索于 2026-12-27；以官网为准), so the constraint is clarity, not word
 budget: every exhibit must communicate a magnitude with its uncertainty, fast.
 
 ## When to trigger
@@ -86,7 +86,7 @@ See a full fitted-result → exhibit chain in the [JF execution walkthrough](../
 
 - A PAR exhibit serves **two readers**: an expert checking whether the result is real, and a practitioner
   reading the magnitude that drives the Evidence for Practice. Design for both.
-- Because the word count **excludes** tables, figures, charts, and appendices (检索于 2026-06；以官网为准),
+- Because the word count **excludes** tables, figures, charts, and appendices (检索于 2026-12-27；以官网为准),
   use the supplement freely for secondary exhibits — but keep the main argument to a few decisive ones.
 - Confirm the current figure/table formatting and file-type requirements on the journal's author page;
   Wiley production specs evolve.

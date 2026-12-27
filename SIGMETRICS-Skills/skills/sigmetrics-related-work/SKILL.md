@@ -8,8 +8,8 @@ description: Use when positioning an ACM SIGMETRICS submission against the perfo
 Use this to audit novelty and eligibility. SIGMETRICS reviewers are close to the
 performance-evaluation literature and expect to see where your paper sits relative to the nearest
 prior model, bound, or measurement — stated as a **delta**, not a list. Reopen the current call for
-the simultaneous-submission and prior-publication rules (a paper under one-shot revision counts as
-under submission) before advising authors.
+the simultaneous-submission and prior-publication rules (a paper still in the SIGMETRICS process
+counts as under submission) before advising authors.
 
 ## Positioning checks
 
@@ -36,7 +36,7 @@ under submission) before advising authors.
 | Systems (when you claim a systems payoff) | NSDI, OSDI, SIGCOMM, ATC | Whether the system you improve/measure is credited and fairly baselined |
 | Measurement | IMC, PAM, INFOCOM | Whether prior measurements of the same system/workload are engaged |
 | Learning (Learning track) | NeurIPS, ICML, COLT | Whether the learning-theoretic predecessor (regret bounds, algorithms) is cited to its origin |
-| Networking/queueing journals | IEEE/ACM TON, QUESTA, Stochastic Models | Whether deeper journal-length analyses of the model are engaged |
+| Networking/queueing journals | IEEE TON (formerly IEEE/ACM TON), QUESTA, Stochastic Models | Whether deeper journal-length analyses of the model are engaged |
 
 A bibliography that cites only your own subarea tells a reviewer the delta may be smaller than
 claimed; one that reaches the neighboring theory, systems, and measurement venues signals command of
@@ -57,11 +57,12 @@ and a **policy with analysis** where the measurement gave only characterization.
 [Concurrent arXiv work]   cite neutrally, state the technical difference (tighter bound? weaker
                           assumption? newer measurement?), avoid unverifiable priority claims;
                           keep the citation double-anonymous
-[Your workshop version]   usually non-archival and citable, but confirm against the current call
-                          wording and phrase so anonymity survives
+[Your workshop version]   allowed as a base if the paper adds substantial new material; cite it
+                          anonymously and explain the differences (rule of thumb: at most 6 pages
+                          excluding references)
 [Prior short version]     declare the overlap and state what the full paper adds (proofs, validation)
-[Paper under one-shot revision] it is under submission to SIGMETRICS -- do not submit it elsewhere
-                          before withdrawing
+[Paper offered Resubmit]  do not submit it elsewhere before withdrawing it from the SIGMETRICS
+                          process
 ```
 
 ## Eligibility red flags

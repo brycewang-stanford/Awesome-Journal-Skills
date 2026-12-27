@@ -1,17 +1,18 @@
 ---
 name: conext-author-response
-description: Use when drafting ACM CoNEXT author responses, covering the initial-review rebuttal and — distinctively — the one-shot "major" revision response letter that must stay double-anonymous, map every "minimum necessary change" to a concrete tracked edit, and survive a single re-review by the original reviewers and a shepherd under PACMNET.
+description: Use when drafting ACM CoNEXT author responses, above all the one-shot "major" revision package (revised paper, cover letter, change-marked version) that must stay double-anonymous, map every "minimum necessary change" to a concrete edit, and survive a single re-review, plus what to do if the PC contacts you although the call describes no rebuttal.
 ---
 
 # CoNEXT Author Response
 
-Use this after CoNEXT reviews are released. CoNEXT has **two distinct speaking turns**, and
-conflating them is a common mistake: a short initial rebuttal, and — if you receive a **one-shot
-major revision** — a full, journal-style **response letter** accompanying a revised paper that the
-original reviewers re-read exactly once. Both must respect double-anonymity: the letter itself must
-not reveal authors, institutions, testbeds, or repository ownership.
+Use this after CoNEXT reviews are released. The CoNEXT call describes **one speaking turn**: if you
+receive a **one-shot major revision**, a full, journal-style revision package that is re-read exactly
+once, "to the extent possible" by the same reviewers. **The 2025, 2026, and 2027 calls and date lists
+mention no initial rebuttal** (checked 2026-12-27), so do not plan on one. Everything you send must
+respect double-anonymity: the letter itself must not reveal authors, institutions, testbeds, or
+repository ownership.
 
-## Triage (both turns)
+## Triage
 
 - Answer what affects the decision: significance, soundness, measurement quality, baseline fairness,
   clarity, and reproducibility.
@@ -21,17 +22,26 @@ not reveal authors, institutions, testbeds, or repository ownership.
 - Keep every word anonymous. Do not name your system's real name, your institution, your operator
   partner, a grant, or a private repository, even to strengthen a point.
 
-## Turn 1 — the initial rebuttal
+## If the PC does contact you before a decision
 
-Short and decision-focused. One decision-critical point per reviewer beats an exhaustive reply.
+No rebuttal is scheduled, but the PC chairs say they may reach out during review (for example about
+ethical questions). Keep any reply short and decision-focused. One decision-critical point per reviewer beats an exhaustive reply.
 Concede what is true, correct what is misread, and point to exactly where the answer lives in the
 submitted paper or artifact. Do not paste large new results the reviewers cannot verify in the time
 they have.
 
-## Turn 2 — the one-shot major-revision response letter (the distinctive CoNEXT move)
+## The one-shot major-revision package (the distinctive CoNEXT move)
 
-A major revision is a genuine, **one-shot** revise-and-resubmit against a list of **minimum
-necessary changes**. The letter is a **change ledger**: for every item on that list (and every
+A major revision is a genuine, **one-shot** revision against a list of **minimum necessary
+changes**. By the revision deadline (CoNEXT 2027: 28 May 2027 for December papers, 12 November 2027
+for June papers) you must submit three things:
+
+1. the **revised paper** (authors may be given up to two extra pages to address review comments);
+2. a **cover letter** explaining the differences from the original submission;
+3. an **additional version with the changes clearly marked**.
+
+The paper remains under review meanwhile: submitting it elsewhere requires withdrawing it first. Your
+decision email carries the detailed instructions and overrides this list. The letter is a **change ledger**: for every item on that list (and every
 substantive reviewer request), either make the change and show it, or decline it with a reason.
 
 ```text
@@ -48,7 +58,8 @@ substantive reviewer request), either make the change and show it, or decline it
 
 The rule that turns a one-shot revision into an acceptance: **no silent omissions.** A
 minimum-necessary change that is neither done nor explicitly declined is exactly what the single
-second read punishes. Assume a **shepherd** will check each item against the revised PDF.
+second read punishes. The call says reviewers judge the revision primarily on whether it meets the
+listed requirements, so expect each item to be checked against the revised PDF.
 
 ## Reviewer pushback patterns
 
@@ -71,17 +82,18 @@ second read punishes. Assume a **shepherd** will check each item against the rev
 ## Calibration
 
 - Respond to the criterion the reviewer actually raised, not the one you would rather defend.
-- Length and format norms for both turns, and the exact revision window, vary by cycle; confirm the
-  current instructions before sending.
-- The TPC discussion and the shepherd decide; write the letter as evidence for an advocate, and make
+- Letter length and format, and the exact revision window, vary by cycle; confirm the current
+  instructions before sending.
+- The reviewers decide; write the letter as evidence for an advocate, and make
   the revised paper — not the letter — carry the argument.
-- Remember it is **one shot**: there is no second revision round, so leave nothing on the change list
-  unaddressed.
+- Remember it is **one shot**: there is no second revision round, and a rejection bars the paper from every
+  CoNEXT deadline for 12 months from its initial submission. Leave nothing on the list unaddressed.
 
 ## Output format
 
 ```text
-[Turn] initial rebuttal / one-shot major-revision response letter
+[Turn] one-shot major-revision package / reply to a PC query
+[Package] revised paper + cover letter + change-marked version present? yes/no
 [Priority issue] <reviewer concern>
 [Decision dimension] significance / soundness / measurement quality / baselines / clarity / reproducibility
 [Change ledger] <minimum-necessary change -> DONE/PARTIAL/DECLINED + where in paper/artifact>

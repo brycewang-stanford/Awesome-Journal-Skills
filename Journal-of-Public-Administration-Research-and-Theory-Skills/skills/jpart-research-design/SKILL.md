@@ -14,7 +14,7 @@ public-management reviewer will raise.
 
 - Specifying identification, an experiment, sampling, or measurement
 - A reviewer questioned causal claims, common-method bias, endogeneity, or external validity
-- Preparing a **pre-analysis plan** / preregistration (JPART accepts blinded pre-reg reports)
+- Preparing a **pre-analysis plan** / preregistration (JPART asks for a working, anonymized link)
 - Justifying why the design adjudicates the rival account from `jpart-literature-positioning`
 
 ## Design-choice gate

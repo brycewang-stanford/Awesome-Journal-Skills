@@ -1,21 +1,22 @@
 ---
 name: ipsn-topic-selection
-description: Use when deciding whether a sensing/embedded project is an IPSN Information-Processing (IP) contribution or a Sensor Platforms, Tools and Design Methods (SPOTS) contribution, and whether it should go to the IPSN lineage (now the merged SenSys at CPS-IoT Week), a CPS-IoT Week neighbor (RTAS/ICCPS/HSCC), MobiSys/MobiCom, INFOCOM, or a signal-processing journal.
+description: Use when deciding whether a sensing/embedded project is an IPSN-style Information-Processing (IP) contribution or a Sensor Platforms, Tools and Design Methods (SPOTS) contribution (historical tracks, now a framing test), and whether it should go to the IPSN lineage (now the merged SenSys at CPS-IoT Week), a CPS-IoT Week neighbor (RTAS/ICCPS/HSCC), MobiSys/MobiCom, INFOCOM, or a signal-processing journal.
 ---
 
 # IPSN Topic Selection
 
-Decide two things before drafting: **which track** and **which venue**. IPSN — the ACM/IEEE
-International Conference on Information Processing in Sensor Networks — split its research papers into
-the **Information Processing (IP) track** and the **Sensor Platforms, Tools and Design Methods
-(SPOTS) track**, and it lived inside **CPS-IoT Week**. As of 2026-07-09 IPSN no longer runs
-standalone — it merged into **SenSys (Embedded AI and Sensing Systems)** — but the IP-vs-SPOTS
-instinct still decides how your paper is read and where its evidence bar sits, so keep it.
+Decide two things before drafting: **which framing** and **which venue**. In its earlier editions IPSN
+— the ACM/IEEE International Conference on Information Processing in Sensor Networks, inside
+**CPS-IoT Week** — split its research papers into the **Information Processing (IP) track** and the
+**Sensor Platforms, Tools and Design Methods (SPOTS) track**. The split had left its calls by 2017, and
+IPSN itself no longer runs: it merged into **SenSys (Embedded AI and Sensing Systems)**, which has no
+such tracks (checked 2026-12-27). The IP-vs-SPOTS instinct still helps you decide how your paper is
+read and where its evidence bar sits, so keep it as a framing test.
 
-## First decision: IP track or SPOTS track
+## First decision: IP framing or SPOTS framing
 
-This is the choice with no sibling analogue. Get it wrong and your platform paper is judged by
-theory reviewers, or your estimator is judged by hardware reviewers.
+Get it wrong and your platform paper is judged on theory, or your estimator is judged on hardware.
+In the tables below, "track" means this framing, not a field on the form.
 
 | Signal in your project | Track | Why |
 |---|---|---|
@@ -52,8 +53,10 @@ and IoTDI; the live venue is **SenSys — Embedded AI and Sensing Systems**, sti
 Practical consequences:
 
 - "Submit to IPSN" now means **submit to SenSys** with an IP-track or SPOTS-track *style* of
-  contribution. Confirm on the current SenSys call whether it keeps an explicit track split or folds
-  it into one technical track with categories (待核实).
+  contribution. The SenSys 2027 call has no track split: there is one call, plus a category for
+  visions, experiences, tools, datasets, and benchmarks that may be a full or a short paper.
+- Both SenSys 2027 deadlines (June 5 and November 5, 2026) have passed; no SenSys 2028 call is
+  published yet.
 - Do not send authors to an archived `ipsn.acm.org/2026` — no such standalone conference exists.
 
 ## The model-swap and platform-swap tests

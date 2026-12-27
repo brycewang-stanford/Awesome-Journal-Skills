@@ -2,7 +2,7 @@
 
 Action-oriented resources for the PODS skill pack. The `skills/` give advice; this directory lets
 an agent model a PODS-shaped (theory) paper, benchmark against verified exemplars, and prepare the
-proof appendix and full-version-on-arXiv package for the multi-cycle, lightweight double-anonymous,
+proof appendix and full-version-on-arXiv package for the two-cycle, double-blind,
 revision-capable PODS process that publishes in the **PODS track of PACMMOD**.
 
 ## What's here
@@ -21,8 +21,8 @@ This is a database-**theory** symposium pack. PODS is co-located with SIGMOD but
 theorems, models, and bounds — not systems or benchmark results. Do **not** import a systems-DB
 artifact-evaluation kit, a TPC-style benchmark harness, or an ML-leaderboard framing. PODS evidence
 is a **correct, complete proof** with the appendix incorporated at submission and, by community norm,
-a full version on arXiv. The review is multi-cycle, lightweight double-anonymous, with a shepherded
-**revision** round, and the paper publishes in the **PACMMOD PODS track**.
+a full version on arXiv. The review runs in two cycles a year, double-blind, with a **revision**
+submission before the final notification, and the paper publishes in the **PACMMOD PODS track**.
 
 ## Suggested Workflow
 

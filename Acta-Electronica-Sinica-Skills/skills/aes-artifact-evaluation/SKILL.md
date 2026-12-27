@@ -7,7 +7,7 @@ description: 当你为《电子学报》(Acta Electronica Sinica, AES) 投稿准
 
 需要先厘清现状：与部分国际会议 (如 ACM/USENIX 系) 不同，《电子学报》(Acta Electronica Sinica, AES)
 作为中国电子学会 (Chinese Institute of Electronics) 主办的中文学报，**目前没有独立的 artifact
-evaluation 徽章委员会或强制制品评审环节**（截至 2026-07-09 官网 ejournal.org.cn 与期刊主页未见公开
+evaluation 徽章委员会或强制制品评审环节**（截至 2026-12-27 官网 ejournal.org.cn 与期刊主页未见公开
 的制品评审章程，标 **待核实**）。因此本技能的目标不是"过徽章"，而是：在没有强制要求的前提下，
 **主动、规范地开放并披露研究制品**，让外审专家更愿意相信你的结果，从而提高录用概率与论文影响力。
 

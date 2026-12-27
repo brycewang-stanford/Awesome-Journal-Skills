@@ -15,7 +15,7 @@
 
 本仓库是有立场的。它**不是**通用的"会计写作"工具箱，更不是资本市场研究的技能栈。AOS 的使命是研究会计的**社会、组织、行为与制度**面向：定性田野研究、实验/行为会计、问卷调查、历史与批判研究，以及真正承载社会理论的档案研究。该刊最典型的直接拒稿类型，就是没有任何组织/社会理论化的 JAR/JAE/TAR 式档案—金融经济学论文 —— 因此本技能栈以理论为先，按思想传统导航（制度理论、治理术/福柯、布迪厄、行动者网络理论、实践理论、心理过程理论），并内置该刊亲手立下的定性研究严谨性标准（Ahrens & Chapman 2006）。
 
-> 仅描述持久规范。主编、投稿系统行为、文章类型与开放获取定价都会变化 —— 请务必以 ScienceDirect/Elsevier 官方页面及 Editorial Manager 为准（本包事实核查于 2026-07-16）。
+> 仅描述持久规范。主编、投稿系统行为、文章类型与开放获取定价都会变化 —— 请务必以 ScienceDirect/Elsevier 官方页面及 Editorial Manager 为准（本包事实复核于 2026-12-27）。
 
 ---
 
@@ -29,10 +29,10 @@ AOS 的约束与美国档案派会计期刊、乃至管理学期刊都存在**�
 | 方法立场       | 多元：田野研究、实验、问卷、历史研究、档案+理论                | 建议必须按传统分支，且各传统的标准互不相同                 |
 | 理论           | 理论为先：概念性主张就是论文的产品                              | 制度理论／福柯／布迪厄／ANT／实践理论／JDM 必须真正发挥作用 |
 | 学术脉络       | 期刊自身 50 年的经典文库定义了对话                              | 定位须对准 AOS 自己的脉络，而非 JAR/TAR 的争论              |
-| 主编           | 三位联合主编横跨各传统（Annisette / Messner / Tan）             | 分诊按传统进行；要为可能力挺你的主编写作                    |
+| 主编           | 三位主编横跨各传统（Mennicken / Messner / Tan）                 | 分诊按传统进行；要为可能力挺你的主编写作                    |
 | 评审           | 双向匿名、跨学科审稿人                                          | 同一篇论文可能同时由社会学读者与 JDM 读者评审               |
 | 篇幅           | 未公布固定字数上限；长篇阐释性论文属常态                        | 自由即纪律 —— 每一页都必须承重                              |
-| 费用           | 未发现投稿费（请复核）；可选混合 OA，APC 按作者情境个性化定价    | 仅在选择金色 OA 时需预算；投稿系统内确认 APC                 |
+| 费用           | 作者指南未载明投稿费；可选混合 OA，APC 标价 USD 3,460（2026 年 10 月快照）    | 仅在选择金色 OA 时需预算；投稿系统内确认 APC                 |
 | 田野数据透明度 | 知情同意与田野匿名限制共享                                      | 精确披露语料规模；绝不夸大可共享性                          |
 
 通用的"科研写作"或单一传统的方法技能包无法覆盖这些约束。
@@ -118,7 +118,7 @@ aos-rebuttal（R&R 答复）
 ### 资源
 
 - [`resources/external_tools.md`](resources/external_tools.md) —— 按传统组织的工具箱（NVivo/ATLAS.ti 与证据登记表；Qualtrics/Prolific/oTree；问卷心理测量；Stata/R 档案研究栈）
-- [`resources/official-source-map.md`](resources/official-source-map.md) —— 本技能包每条已核实事实背后的 Elsevier/ScienceDirect 官方链接（核查于 2026-07-16）
+- [`resources/official-source-map.md`](resources/official-source-map.md) —— 本技能包每条已核实事实背后的 Elsevier/ScienceDirect 官方链接（复核于 2026-12-27）
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) —— 按传统 × 主题组织的 AOS 经典文库，每篇附自检问题
 - [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) —— AOS 风格引言的前后对照改写（虚构田野研究）
 

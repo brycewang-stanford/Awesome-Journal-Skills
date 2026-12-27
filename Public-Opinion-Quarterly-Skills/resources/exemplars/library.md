@@ -90,8 +90,8 @@ For each, ask the self-check before claiming your paper is "POQ-shaped." Every p
 - **Norrander & Wilcox, "Trends in Abortion Attitudes: From Roe to Dobbs," POQ 2023, 87(2):427–458.**
   Verified: `academic.oup.com/poq/article-abstract/87/2/427/7159704`.
   - **Why it is an exemplar:** a disciplined read of **current public opinion** across decades and
-    states — the model for a "Polls in Context"-style argument about *why a movement matters now* and
-    *how the polls support the read*, with attention to label and conditional-item wording.
+    states — a model for Polls in Context work, which analyzes *how poll results change with context*
+    (here, time and state), with attention to label and conditional-item wording.
   - **Self-check:** does your trend rest on comparable, fixed instruments across waves (so a scale or
     wording change is not misread as opinion movement — see the worked example)?
 

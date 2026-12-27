@@ -45,8 +45,8 @@ A field-crop paper is reproducible only if the methods report all of:
 
 - **Generative AI.** Declare any use of generative-AI tools in the manuscript-preparation process at
   submission, per Elsevier policy.
-- **Ethics / authorship / conflicts.** Standard Elsevier declarations (CRediT roles, competing
-  interests, funding) where applicable.
+- **Ethics / authorship / conflicts.** CRediT roles, funding sources, and the competing-interest
+  declaration (declarations-tool Word file, completed even with nothing to declare) are required.
 
 ## Minimum agronomic metadata table (what an FCR methods reviewer audits)
 

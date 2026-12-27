@@ -63,21 +63,24 @@ before use, and verify any NM&S-specific policy in [`official-source-map.md`](of
 ## 4. Writing & references
 - Reference managers: Zotero, BibTeX/BibLaTeX, EndNote — format to **SAGE Harvard** (author-date)
 - Prepare a **masked manuscript** (no identifying names/affiliations/phrasing) + a **separate title page**
-- **Unstructured abstract 150 words**; **≥4 keywords**; include a word count
+- **Unstructured abstract 150 words**; **4–10 keywords**
+- **Cover letter (mandatory)**: fit with the aims, AI-use disclosure at every project stage, all-in word count
 
 ## 5. Process & portal
 | Item | Note |
 |------|------|
 | Submission portal | **Sage Track**, `mc.manuscriptcentral.com/nms` |
 | Publisher | **SAGE** (since 1999; ISSN 1461-4448 / 1461-7315) |
-| Review model | **Anonymized workflow** — masked manuscript + separate title page |
-| Length | **8,000-word target** — all text incl. notes, references, tables, and charts |
-| Abstract / keywords | **150 words**, unstructured; **≥4 keywords** |
+| Article types | **Original research articles only**; no review articles, book reviews, or special-issue proposals |
+| Review model | **Double-anonymized** — masked manuscript + separate title page |
+| Length | **8,000 words maximum/target** — all text incl. notes, references, tables, and charts |
+| Abstract / keywords | **150 words**, unstructured; **4–10 keywords** |
+| Cover letter | **Mandatory**: fit, AI-use disclosure, word count |
 | Referencing | **SAGE Harvard** (author-date) |
 | Ethics | **SAGE/COPE** + **ICMJE**; data availability statement; online/platform-data ethics (consent, anonymization, ToS) |
 
 ## 6. Cautions
-1. **Verify volatile specifics** (editor transition, optional open-access fee, and Sage Track prompts)
+1. **Verify volatile specifics** (masthead, optional open-access fee, and Sage Track prompts)
    on the official SAGE/NM&S pages before upload or acceptance.
 2. **Respect platform ToS and ethics** — "publicly available" is not consent; paraphrase verbatim quotes
    to resist reverse-search, strip handles, blur screenshots, and document API/scraping method.

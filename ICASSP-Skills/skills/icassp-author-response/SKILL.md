@@ -1,20 +1,22 @@
 ---
 name: icassp-author-response
-description: Use when drafting an ICASSP rebuttal or author response to reviews, covering the recently added and short author-response window, the single-blind setting where reviewers already know you, answering signal-processing reviewers from the four-page record without a revised PDF, and writing for the technical-committee decision rather than for tone.
+description: Use when drafting an ICASSP rebuttal or author response to reviews, covering the short, optional author-response window, the single-blind setting, answering signal-processing objections from the four-page record in a text that goes to the committee and area chairs and not back to the reviewers, and writing for the technical-committee decision rather than for tone.
 ---
 
 # ICASSP Author Response
 
 Use this after ICASSP reviews are released. First confirm whether the current cycle even runs a
-rebuttal: ICASSP historically had **no** author-response stage, and a short window is a
-comparatively **recent addition** (in the 2026 cycle authors could reply until ~22 December
-2025). Reopen the current call before promising reviewers anything.
+rebuttal. The 2026 and 2027 paper kits both describe a week-long window before decisions, and the
+2027 editorial policies promise **at least one week** for an **optional** rebuttal. The 2027 dates
+and length limit were not on the public pages; they come with the reviews.
 
 ## What the rebuttal is and is not
 
-- It is a **short, text-based reply** to the reviews, not a chance to upload a revised PDF or new
-  experiments. Argue from what you already submitted.
-- ICASSP is **single-blind**, so the reviewers know your identity; write professionally and do
+- It is a **short reply** to the reviews. The official pages describe no revised-PDF upload at this
+  stage; argue from what you already submitted.
+- The rebuttal goes to the **technical-committee and area chairs and is not shared with the original
+  reviewers**, and chairs may decide how much weight to give it. There is no discussion afterwards.
+- ICASSP is **single-blind**, so your identity is known; write professionally and do
   not attempt to re-establish anonymity or drop identifying hints to sway a reviewer.
 - The audience is the **area/technical-committee decision**: give whoever aggregates the reviews
   a clean reason to accept, not a point-by-point defense that wins arguments but not the paper.
@@ -60,7 +62,7 @@ generalize. Reply skeleton:
 
 - Reply **early**; ICASSP rebuttal windows are brief and a late, exhaustive reply is worth less
   than a prompt, precise one.
-- Do not paste new derivations or fresh result tables the reviewers cannot verify against the
+- Do not paste new derivations or fresh result tables the chairs cannot verify against the
   submitted PDF.
 - Keep within any stated length/format cap; if none is stated, be concise anyway — committee
   members read many rebuttals in one sitting.
@@ -78,6 +80,6 @@ generalize. Reply skeleton:
 
 ## Currency note
 
-The 2026 rebuttal window (reported open to ~22 December 2025) was checked 2026-07-09 via
-official-page renderings (see `../../resources/official-source-map.md`). Whether a rebuttal
+The rebuttal rules were read on 2026-12-27 from the ICASSP 2027 paper kit and editorial policies
+(see `../../resources/official-source-map.md`). Whether a rebuttal
 recurs, and its dates and length, are cycle-specific — verify on the current call before drafting.

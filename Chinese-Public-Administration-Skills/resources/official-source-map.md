@@ -1,46 +1,97 @@
 # 《中国行政管理》官方来源核查表（official source map）
 
-> 期刊：《中国行政管理》（Chinese Public Administration）
-> 核查日期：2026-05-31
->
-> 说明：本表用于约束后续事实更新。当前只新增来源地图，不改 `skills/*/SKILL.md`。
+> 期刊：《中国行政管理》（Chinese Public Administration），ISSN 1006-0863，CN 11-1145/D
+> 核查日期：官网规则页与维普期刊页 re-verified 2026-12-27；第三方费用线索仍为 2026-06-22 检索，未重读。
 
-## 官方/权威来源清单
+## 读取方式（2026-12-27）
 
-| 来源 | URL | 核实内容 | 当前状态 |
-| --- | --- | --- | --- |
-| 杂志官网 | https://www.cpaj.com.cn/ | 官网主页、在线投稿入口、通知公告 | 官方站点可检索；本次抓取未返回稳定正文，待人工浏览器复核 |
-| 投稿系统通知 | https://www.cpaj.com.cn/notices.shtml | 在线投稿系统入口与系统维护通知 | 入口线索；具体投稿须知需人工复核 |
-| 中国行政管理学会 | 以学会当前官网为准 | 主办单位、学术活动、期刊归属 | 权威背景来源 |
-| 维普期刊页 | https://www.cqvip.com/journal/81961X | 主管/主办、学科定位、收录信息 | 交叉核对来源，非投稿规则最终来源 |
-| 第三方投稿导航 | eshukan / kanzhiwang 等 | 是否收费、匿名审稿、栏目等线索 | 只能作为线索；不得单独写成官方事实 |
+- 官网 `www.cpaj.com.cn` 的 https 证书已于 2021-10-10 过期，https 直连失败；**http 直连正常**，下列官网页面均为当日直接读取的原页，不是搜索摘要或存档。
+- 官网规则页未标修订日期，网站「本刊启事」最新一条约在 2021–2022 年，首页「最新目录」停在 2022 年第 2 期。规则仍是官网现行文本，但可能多年未更新，投稿前宜电话确认。
+- 官网 `zuixinmulu.aspx`（最新目录）和 `member.aspx`（旧查稿页）当日返回 HTTP 500。
+- 投稿系统登录页可打开；投稿协议和栏目清单要登录后才能看到，未读取。
 
-## 本包已落地事实及依据
+## 官方来源清单
 
-- `resources/external_tools.md` 已把《中国行政管理》官网列为投稿与投稿须知入口，并要求格式、
-  字数、附件以官网当年要求为准。
-- 该包重点在公共管理方法、政策文本、定性/定量数据和伦理合规；若后续补充投稿硬规则，应先
-  完成官网复核。
+| 来源 | URL | 核实内容 |
+| --- | --- | --- |
+| 投稿须知 | http://www.cpaj.com.cn/notices.shtml | 文件格式、栏目、审稿环节、重复率、手机号、在线投稿链接、编辑审校流程图 |
+| 稿件规范 | http://www.cpaj.com.cn/gaojian.shtml | 题目、摘要、关键词、参考文献、英文部分、版权 |
+| 审稿流程 | http://www.cpaj.com.cn/shengao.shtml | 匿名评审、环节、周期 |
+| 本刊启用新版投稿系统的通知（署期 2019 年 9 月，页面发布 2020-3-9） | http://www.cpaj.com.cn/news/20191010/n82345803.shtml | 删除作者信息、重复率、不得重复投稿 |
+| 杂志简介 | http://www.cpaj.com.cn/ggzz_jj.shtml | 主管主办、创刊年、刊期、宗旨、板块 |
+| 编委会简介 | http://www.cpaj.com.cn/news/bwhjj/index.shtml | 编委会名单 |
+| 联系方式 | http://www.cpaj.com.cn/contactus.shtml | 电话、地址、邮箱 |
+| 投稿系统登录页 | http://118.31.110.250:8090/DM/ | 官网「在线投稿」链接的目标；写明"目前支持谷歌浏览器" |
 
-## 已核实事实（检索于 2026-06-22；以官网为准）
+非官方来源（只作旁证）：维普期刊页 https://www.cqvip.com/journal/81961X/detail （2026-12-27 读取）；万维学术 https://wanweixueshu.com/journal/detail/507 与易书馆 http://eshukan.com/displayj.aspx?jid=1992 （2026-06-22 检索，本轮未重读）。
 
-- **主办/主管**：主办单位为中国行政管理学会，主管单位为国务院办公厅；编辑部邮箱 cpa@mail.gov.cn，电话 010-63099125（万方/维普等数据库页交叉确认，检索于 2026-06-22）。
-- **版面费/审稿费**：多家投稿导航（万维学术、易书馆等，≥2 来源一致）显示该刊**不收版面费、审稿费**，并声明不以任何形式收取中介费等费用。**仍建议投稿前以官网"投稿须知/稿约"或编辑部公告再次确认**（检索于 2026-06-22）。
-  - 来源：万维学术 https://wanweixueshu.com/journal/detail/507 ；易书馆 http://eshukan.com/displayj.aspx?jid=1992
-- **主编（需复核）**：检索到"解亚红"长期与该刊编辑工作相关（多数来源列其为主编，亦有较早来源记其 2015 年时任副主编），来源不一致且无权威官网当前页逐字确认。**暂不写死现任主编姓名，投稿前以官网编委会/版权页为准**（检索于 2026-06-22）。
-  - 来源：万方 https://sns.wanfangdata.com.cn/perio/zgxzgl ；百度百科 https://baike.baidu.com/item/中国行政管理/1192862
+## 已核实事实（官网，2026-12-27）
 
-## 深核坐实（2026-06-23，主编已坐实）
+- **主管 / 主办**：国务院办公厅主管，中国行政管理学会主办；1985 年创刊；综合性月刊。
+- **题目**：一般不超过二十（20）个字。
+- **摘要**：一般在 200-300 字；要素为研究目的、方法、主要内容和结论；突出新见解，不能写成导言，不能照搬小标题或结论，不能作自我评价，不得简单重复题名。
+- **关键词**：3-6 个，切忌对题目做简单拆分。
+- **英文部分**：题目、摘要、关键词和作者简介译成英文；题名一般为短语；未规定英文摘要字数。
+- **参考文献**：文后列出，顺序与文中出现顺序一致，用阿拉伯数字标识；期刊列作者、文章标题、刊名、刊期，书籍列作者、书名、出版地、出版社、出版时间、页码。官网未点名 GB/T 7714。
+- **评审方式**：所有稿件一律匿名评审；2019 年通知要求作者把稿件全文中有关作者信息的地方全部删除。两条合看即作者身份对审稿人隐去，规则块记为 double-blind；官网没有使用"双盲"一词。
+- **环节与周期**：初审、专家外审、编辑加工、执行主编阅审、主编审定；初审一个月左右，稿件周期为三个月。
+- **重复率**：投稿须知写"主要内容与已公开发表文献重复率超过 10% 的，作者将被列入学术失范登记库"；2019 年通知写"不得超过 10%"，登记线为 30%。两页登记线不一致，按较严的 10% 准备。
+- **文件与投稿**：DOC、DOCX；注册后按栏目投稿；同一稿件只能投一次，不得跨栏目或反复投稿；必须留手机号码，不留者一律不予采用。
+- **浏览器**：投稿须知写 IE 8.0 以上，登录页写目前支持谷歌浏览器，以登录页为准。
+- **编委会**：主任江小涓，副主任鲍静；解亚红列为委员。页面没有写明主编。
+- **联系**：编辑部 010-63093464、63099125；北京西安门大街 22 号；通信地址北京中南海 1745 信箱，100017；邮箱 cpabjb@163.com。
 
-- **现任主编：解亚红**。≥2 来源一致记其为现任主编：
-  - 来源①：维普期刊官网期刊详情页 https://cqvip.com/journal/81961X/detail —— 主编：解亚红（访问日期 2026-06-23）。
-  - 来源②：官网 www.cpaj.com.cn「杂志介绍」页相关检索摘要 + 多家期刊导航交叉一致记现任主编为解亚红（访问日期 2026-06-23）。
-  - 说明：早期（约 2006–2015）来源记解亚红为编委/副主编，系历史职务；现任主编为其本人，非冲突。**投前仍以官网编委会/版权页为准**（官网证书过期/抓取不稳，正文措辞保留"以官网为准"提示）。
+## 只有非官方来源的事项
+
+- **主编**：维普期刊页记为解亚红（2026-12-27）。官网审稿流程提到"执行主编"和"主编"两个职务，但没有给姓名，故本包不写作官方事实。
+- **费用**：2026-06-22 第三方投稿导航称不收版面费、审稿费。官网上述页面**既没有写收费，也没有写不收费**，仍为待核实。
+
+## 官网查过但没有写明的事项（2026-12-27）
+
+- 全文字数上限、参考文献条数、图表数量。
+- 版面费、审稿费。
+- 生成式人工智能使用政策、数据或代码公开政策、预印本政策、利益冲突声明。
+- 中图分类号、JEL 分类号。
+
+## 更正记录（2026-12-27）
+
+- 编辑部邮箱：旧记 cpa@mail.gov.cn（数据库页）→ 官网联系方式页为 cpabjb@163.com。
+- 费用："多来源一致不收费" → 降为第三方线索，官网无条款。
+- 主编："官网交叉坐实" → 官网不写主编姓名，只有维普记载。
+- 摘要、关键词、匿名、重复率、文件格式、参考文献体例、ISSN/CN：由待核实改为已核实（ISSN 与 CN 据维普页）。
 
 ## 待复核清单
 
-- [ ] 当前投稿须知页面的稳定 URL。
-- [ ] 创刊年、刊期、ISSN、CN、栏目。
-- [ ] 在线投稿系统是否仍通过 `cpaj.com.cn/notices.shtml` 进入。
-- [ ] 字数、摘要、关键词、参考文献体例、匿名审稿、稿件附件和文件格式。
-- [x] 现任主编姓名：已坐实——**解亚红**（维普期刊详情页 + 官网/多家导航交叉一致，2026-06-23）。早期"副主编/编委"系历史职务，非冲突。投前仍以官网编委会/版权页为准。
+- [ ] 投稿系统内的投稿协议、栏目清单和附件要求（需登录）。
+- [ ] 费用政策的官方文本。
+- [ ] 规则页是否仍与编辑部现行做法一致（页面无日期）。
+
+## Machine-readable submission rules
+
+Compiled from the prose above for tools/preflight.py; the prose is authoritative and python3 tools/venue_rules.py --check fails if the two disagree.
+
+```json
+{
+  "schema": "ajs-preflight-rules/1",
+  "venue": "中国行政管理 (Chinese Public Administration)",
+  "verified": "2026-12-27",
+  "rules": {
+    "title_chars_max": {"value": 20, "soft": true, "source": "http://www.cpaj.com.cn/gaojian.shtml", "note": "一般不超过二十个字"},
+    "abstract_chars_max": {"value": 300, "soft": true, "source": "http://www.cpaj.com.cn/gaojian.shtml", "note": "一般在200-300字; covers purpose, method, main content and conclusion, no self-evaluation. No length is given for the English abstract"},
+    "keywords_required": {"value": true, "source": "http://www.cpaj.com.cn/gaojian.shtml", "note": "Chinese and English"},
+    "keywords_min": {"value": 3, "source": "http://www.cpaj.com.cn/gaojian.shtml"},
+    "keywords_max": {"value": 6, "source": "http://www.cpaj.com.cn/gaojian.shtml"},
+    "required_statements": {"value": ["keywords"], "source": "http://www.cpaj.com.cn/gaojian.shtml", "note": "title, abstract, keywords and author bio must also be given in English; the bio identifies authors, so keep it out of the anonymous file"},
+    "review_mode": {"value": "double-blind", "source": "http://www.cpaj.com.cn/news/20191010/n82345803.shtml", "note": "本刊实行匿名评审: authors must delete all author information from the full text. The site says 匿名, not 双盲"},
+    "reference_style": {"value": "numbered with Arabic numerals in order of appearance, listed after the text; articles need author, title, journal, issue; books need author, title, place, publisher, date, pages", "source": "http://www.cpaj.com.cn/gaojian.shtml", "note": "the site does not name GB/T 7714"},
+    "file_format": {"value": "DOC or DOCX", "source": "http://www.cpaj.com.cn/notices.shtml"},
+    "portal": {"value": "在线投稿 link on http://www.cpaj.com.cn/notices.shtml (register, choose one column, submit once; a mobile number is mandatory)", "source": "http://www.cpaj.com.cn/notices.shtml", "note": "the link opens http://118.31.110.250:8090/DM/ - an unencrypted page on a bare IP address"},
+    "submission_fee": {"value": null, "note": "no fee clause, and no statement that it is free, on the official pages read 2026-12-27; 'no fees' appears only on third-party sites"},
+    "main_text_chars_max": {"value": null, "note": "not stated on the official pages read 2026-12-27"},
+    "references_max": {"value": null, "note": "not stated on the official pages read 2026-12-27"},
+    "jel_codes_required": {"value": null, "note": "the 稿件规范 mentions neither JEL codes nor a CLC number (read 2026-12-27)"},
+    "llm_policy": {"value": null, "note": "not stated on the official pages read 2026-12-27; the submission agreement inside the login was not readable"},
+    "data_code_policy": {"value": null, "note": "not stated on the official pages read 2026-12-27"}
+  }
+}
+```

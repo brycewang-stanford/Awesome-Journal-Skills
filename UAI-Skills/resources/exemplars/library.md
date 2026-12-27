@@ -121,7 +121,7 @@ attaches a checkable uncertainty property to its method — the pack's recurring
    which is the typeset record.
 3. Record the edition ↔ volume pair against the anchor list in
    [`../official-source-map.md`](../official-source-map.md) (v124=2020, v161=2021,
-   v180=2022, v216=2023, v244=2024, v286=2025).
+   v180=2022, v216=2023, v244=2024, v286=2025, v337=2026).
 4. For pre-PMLR classics (the venue dates to the 1980s), cite AUAI Press / the original
    proceedings and verify via DBLP — never guess a PMLR volume.
 5. When verification fails, omit the row or mark it 待核实 with no author attribution.

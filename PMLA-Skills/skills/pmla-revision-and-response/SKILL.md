@@ -53,7 +53,7 @@ entry with the location of every change so the editor can verify quickly.
 ## What is distinctive about revising for PMLA
 
 - **The invitation is the only door.** PMLA will not consider **revised versions of manuscripts it
-  previously declined** — an invitation to revise is the essay's one resubmission channel. Use it
+  previously received** — an invitation to revise is the essay's one resubmission channel. Use it
   fully.
 - **You are persuading a committee.** Recommended essays go to the **Editorial Board**, which meets
   with the editor to decide. Write the opening summary so a Board member who has read only the

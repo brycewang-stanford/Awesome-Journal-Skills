@@ -8,8 +8,9 @@ description: Use when packaging an ACM SoCC artifact for the ACM Artifact Review
 Use this for artifact preparation. SoCC — as an ACM venue — follows the **ACM Artifact Review and
 Badging** scheme where an edition offers evaluation. **First, verify whether the current SoCC
 edition runs a dedicated artifact-evaluation track, and which badges it offers** — unlike some
-sibling systems flagships that run a standing AE process, SoCC's artifact track and badge set are
-decided per edition and are **待核实** as of 2026-07-09. The advice below applies once the edition's
+sibling systems flagships that run a standing AE process, SoCC decides this per edition. **No SoCC
+2026 page announced an artifact-evaluation track** (call, officers, program, awards and registration
+pages read 2026-12-27), and there is no SoCC 2027 call yet. The advice below applies once the edition's
 call confirms evaluation.
 
 Two things to internalize: badges are earned by evaluators actually **reproducing** your cloud
@@ -77,8 +78,7 @@ testbed.
 
 ## Calibration
 
-- **Confirm the track exists** for this edition before planning; SoCC's AE track and badge set are
-  **待核实** per cycle.
+- **Confirm the track exists** for this edition before planning; the 2026 edition announced none.
 - Reproducing **tail and cost**, not just the mean, is the cloud-specific bar; design the package so
   an evaluator can regenerate them.
 - Badge names, the exact set offered, and whether evaluation is single- or double-anonymous vary by

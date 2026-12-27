@@ -1,6 +1,6 @@
 ---
 name: fast-submission
-description: Use when auditing a USENIX FAST submission for HotCRP readiness, covering the choice between the Spring and Fall deadlines, abstract registration, the USENIX two-column template and 12-page (long) / 6-page (short) limit excluding references, double-blind anonymization, the artifact-availability story, and desk-reject triage before the AoE cutoff.
+description: Use when auditing a USENIX FAST submission for HotCRP readiness, covering the choice between the Spring and Fall deadlines, the USENIX two-column template and 12-page (long) / 6-page (short) limit excluding references, double-blind anonymization, the author cap and generative-AI rule, the artifact-availability story, and desk-reject triage before the AoE cutoff.
 ---
 
 # FAST Submission
@@ -8,42 +8,60 @@ description: Use when auditing a USENIX FAST submission for HotCRP readiness, co
 Run this audit before uploading to the FAST HotCRP site. FAST — the USENIX Conference on File and
 Storage Technologies — publishes **open access via USENIX**, reviews **double-blind**, and runs
 **two deadlines a year**. The first decision you make is not about the PDF but about *which
-deadline* you are aiming at. Every number below was read from the FAST '26/'27 calls on 2026-07-09
-via search renderings of the `usenix.org` URLs (see `resources/official-source-map.md`); treat them
+deadline* you are aiming at. Every number below was read from the FAST '27 call and the FAST '28
+*preliminary* call on 2026-12-27 (see `resources/official-source-map.md`); treat them
 as a one-cycle snapshot and reopen the live call first.
 
 ## Pick the deadline first
 
-FAST '27 runs a **Spring** deadline (17 Mar 2026) and a **Fall** deadline (15 Sep 2026), each with
+FAST '28 runs a **Spring** deadline (16 Mar 2027) and a **Fall** deadline (7 Sep 2027), each with
 its own HotCRP instance, author-response window, and notification date. Consequences:
 
 - Choose by readiness, not habit: a study that will be steady-state-solid in August targets **Fall**;
   do not rush it into a Spring slot it will fail.
 - Register at the **right** HotCRP site — the Spring and Fall instances are different URLs; an
   abstract registered on the wrong one does not carry over.
-- As of 2026-07-09 the live actionable target is the **FAST '27 Fall deadline, 15 Sep 2026**.
+- **A Spring reject cannot come back in the Fall of the same edition**; it waits for the next
+  edition's deadlines. Only a one-shot revision carries over.
+- As of 2026-12-27 both FAST '27 rounds are decided; the live target is the **FAST '28 Spring
+  deadline, 16 Mar 2027 (23:59 AoE)**. The submission form was not yet open on that date.
 
-## Register the abstract early
+## No separate abstract deadline, but the author list locks
 
-FAST expects title, authors, abstract, and topics registered in HotCRP; some cycles require this a
-few days before the full-paper cutoff. Register with the *real* title and abstract — they drive
-reviewer bidding and PC match — not a placeholder you intend to swap.
+The FAST '27 and '28 calls state there is **no separate deadline for abstract submissions**. Create
+the HotCRP entry early anyway, with the *real* title and abstract. FAST '28 adds rules that bite at
+upload:
+
+- **Author list is final at submission**: no adding, removing, or changing authors afterwards for
+  that cycle.
+- **Author cap**: one person may be an author on at most **4** FAST '28 submissions.
+- **Generative AI**: papers produced entirely or substantively by generative AI are not allowed, and
+  using AI to write an entire section (related work and conclusion included) is a violation. Using AI
+  tools to improve the grammar and clarity of human-written text is encouraged.
+- **Title prefixes**: a short paper's title starts with "Short Paper: " and a deployed-systems
+  paper's with "Deployed System: ", and the matching checkbox is ticked.
+- **Prior versions**: arXiv, technical reports, and talks are permitted but must be disclosed to the
+  chairs in the form. If the paper was submitted to any venue in the last 6 months, add an anonymized
+  change summary (about 500 words).
 
 ## Format and page limit
 
 - **USENIX two-column template** (LaTeX or Word), unmodified: 10-point on 12-point leading, a 7" x
   9" text block, 0.33" inter-column gap, US-letter. This is the USENIX path — not ACM `acmart`, not
   IEEE 10+2. Do not carry a two-column ACM/IEEE habit over.
-- **Page limit (verify per cycle):** FAST '27 posts **≤12 pages for a long paper** and **≤6 pages
+- **Page limit (verify per cycle):** FAST '27 and '28 post **≤12 pages for a long paper** and **≤6 pages
   for a short paper**, **excluding references** — the bibliography is uncapped and does not count.
-  Camera-ready allowances are larger (reported 13 / 7 excluding references), so do not pad the
-  submission toward the camera-ready size.
+  An in-paper appendix has no exemption. Do not count on extra camera-ready space: FAST '26 allowed
+  13 / 7 final pages, but FAST '27 final papers are held to the same 12 / 6.
+- **Supplemental material** is optional, a single separate PDF without a page limit, anonymized;
+  reviewers are not required to read it.
 - Everything a reviewer must read to judge the paper lives in those pages; the artifact supports,
   it does not hold the argument.
 
 ## Double-blind sweep
 
-FAST review is **double-blind**: anonymize the PDF and references and refer to your own prior work
+FAST review is **double-blind** (in a deployed-systems paper the product or company may be named,
+the authors may not): anonymize the PDF and references and refer to your own prior work
 in the **third person**. Storage papers leak identity through devices, tools, and traces, so the
 surface is wide:
 
@@ -77,6 +95,7 @@ USENIX values sharing. Concretely for the submission:
 | Body over the 12/6-page limit | Desk-reject-grade | Cut or move to the artifact; references don't absorb body text |
 | Wrong template (ACM/IEEE, altered margins/font) | Named format-reject ground | Recompile in the USENIX template; recover space editorially |
 | Identity leak in PDF, artifact, tool, or trace URL | Anonymity violation | Re-anonymize and re-host; scrub PDF and SMART/config metadata |
+| Section written by generative AI, or an author on more than 4 submissions (FAST '28) | Policy violation | Rewrite in the authors' own words; withdraw the excess paper before the cutoff |
 | Registered on the wrong deadline's HotCRP | No valid submission there | Re-register on the correct Spring/Fall instance before its cutoff |
 | No device/firmware detail in the evaluation | Storage-soundness weakness | Add the testbed table before submission, not in rebuttal |
 | Same work under review elsewhere | Concurrent-submission violation | Withdraw one venue; a one-shot revision also blocks parallel submission |
@@ -96,8 +115,8 @@ USENIX values sharing. Concretely for the submission:
 
 - Both deadline dates and which HotCRP instance is live now.
 - The page limit and which USENIX template revision is required.
-- Artifact timing, one-shot-revision and shepherding wording, concurrent-submission rules, and any
-  AI-disclosure policy — all cycle-volatile.
+- Artifact timing, one-shot-revision and shepherding wording, concurrent-submission rules, the author
+  cap, and the generative-AI rule (new for FAST '28; its call is still marked preliminary).
 
 ## Automated preflight (run this first)
 

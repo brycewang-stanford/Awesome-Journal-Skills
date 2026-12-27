@@ -7,16 +7,19 @@ description: Use when explaining or strategizing around EMNLP's two-stage pipeli
 
 Use this to reason about what happens to the paper after upload. EMNLP outsources
 reviewing to ACL Rolling Review and keeps only the decision: understanding which body
-controls which lever is most of review-stage strategy. Mechanics below are the May 2026
-cycle configuration (checked 2026-07-08); ARR revises its own rules midyear, so reconfirm
-on `aclrollingreview.org` before relying on any of it.
+controls which lever is most of review-stage strategy. Dates below are the completed EMNLP 2026
+cycle; ARR mechanics were re-read on 2026-12-27. EMNLP 2027 uses an ARR deadline of April 5,
+2027, with every later date still TBA. ARR revises its own rules midyear, so reconfirm on
+`aclrollingreview.org` before relying on any of it.
 
 ## Pipeline anatomy
 
 ```text
 ARR side (owns reviewing)                Conference side (owns deciding)
 ─────────────────────────                ───────────────────────────────
-submit PDF + checklist (May 25)
+submit PDF (May 25), checklist form
+  → since Oct 2026: service contributor
+    named, or the paper enters a lottery
   → AC assigned, reviewers assigned
   → 3(ish) reviews, scored              commit reviewed paper (by Aug 2)
   → author response + discussion          → SACs rank committed papers
@@ -28,17 +31,18 @@ submit PDF + checklist (May 25)
 
 Nothing on the left is a decision; nothing on the right adds new reviews. A paper is
 therefore argued twice — once in front of reviewers, once (silently, via the record) in
-front of SACs — and the response you write in July serves both audiences.
+front of SACs — and the author response you write serves both audiences.
 
 ## What the scores mean strategically
 
-Since February 2025, ARR reviewers file three scores plus text:
+ARR reviewers file three scores, each on a 1-5 scale, plus text (review form re-read
+2026-12-27):
 
 | Score | What it measures | Who consumes it hardest |
 |---|---|---|
 | Soundness | Is the evidence valid for the claims as scoped? | The Findings bar — sound work is publishable |
 | Excitement | Would the community care? | The Main-vs-Findings boundary |
-| Overall recommendation | The reviewer's synthesis | SAC triage ordering |
+| Overall assessment | The reviewer's synthesis: 4 = conference, 3 = Findings, 2 = resubmit next cycle, 1 = do not resubmit | SAC triage ordering |
 
 The operational asymmetry: **soundness is repairable in a response; excitement rarely
 is.** A soundness objection usually names a missing control, test, or scope edit that
@@ -55,8 +59,8 @@ substantive concerns were addressed or shown mistaken.* Practical consequences:
   sentence.
 - If reviewers disagree with each other, say so explicitly and give the AC the
   resolution — ACs synthesize, and unresolved contradictions default to caution.
-- The discussion window (July 7-13 in 2026) is short and reviewers may engage once;
-  front-load your strongest material rather than staging it.
+- The response window (July 7-13 in 2026) is short, you get one response per review plus one
+  general response, and reviewers may engage once; front-load your strongest material rather than staging it.
 
 ## Resubmission dynamics
 
@@ -68,8 +72,11 @@ edges:
   gets a fresh read, but a cosmetically edited one faces reviewers holding the diff.
 - ARR asks for a revision note explaining what changed; write it as an audit trail
   keyed to the previous reviews.
+- Low meta-review scores restrict the route: 1.5 means skipping the next cycle, 1 means the
+  paper can never be resubmitted.
+- A resubmission needs a service contributor again, or it faces the lottery like a new paper.
 - Cycle arithmetic matters: each ARR cycle aligns to specific conferences. Revising out
-  of the May cycle meant targeting whatever the next cycle fed, not EMNLP 2026.
+  of the May 2026 cycle meant targeting whatever the next cycle fed, not EMNLP 2026.
 
 ## Ethics and integrity lanes
 
@@ -83,14 +90,15 @@ answers, and verified references.
 ## Scale effects you should price in
 
 The May 2026 cycle carried 17,087 submissions across a pool of roughly 10,600 reviewers
-and 1,400 area chairs. Scale has predictable consequences for any single paper:
+and 1,400 area chairs. ARR's answer, from October 2026, is to cap reviewed submissions at
+reviewer capacity through service contributors and a lottery. Scale has predictable consequences for any single paper:
 
 - Reviewer expertise is matched statistically, not curated; expect one close expert,
   one adjacent reader, and occasionally one genuine mismatch. Write the paper so the
   adjacent reader can follow the argument — they are the median vote.
-- Late, short, or template-flavored reviews happen; the remedy is the discussion
-  window and, where a review is substantively deficient, a calm note to the AC — not
-  a public quarrel in the thread.
+- Late, short, or template-flavored reviews happen; the remedy is the author response
+  and, where a review is substantively deficient, ARR's review-issue report form (it opens
+  after the response period) — not a public quarrel in the thread.
 - Meta-review quality varies with AC load. A response that pre-writes the synthesis
   (short summary block, numbered resolutions) is partly self-defense against a rushed
   meta-review.

@@ -1,13 +1,13 @@
 # Language (LSA) Manuscript Skeleton
 
 A section-by-section skeleton for a *Language* **General Research Article**, anonymized for
-double-anonymous review and conformant to the Language Style Sheet, Leipzig glossing, and IPA
-conventions. Replace bracketed guidance; delete the notes before submission. An Overleaf/CUP template
-is the authoritative source for exact formatting — verify against it.
+double-anonymous review and using Leipzig glossing and IPA conventions. Replace bracketed guidance; delete
+the notes before submission. Papers under review need not follow the style sheet; upload an anonymized
+PDF. The Overleaf/CUP template matters for the accepted version.
 
 ---
 
-## Title page (SEPARATE FILE — not in the anonymized manuscript)
+## Title page and author details (ScholarOne fields or a separate file — never in the anonymized manuscript)
 
 ```
 Title:
@@ -15,8 +15,8 @@ Author(s), affiliation(s), ORCID:
 Corresponding author email:
 Acknowledgments / funding:   [goes ONLY here, never in the manuscript body]
 Word count (inclusive rule): [notes + tables + appendices; references excluded]
-Section: General Research Article / Research Report / Review Article / ...
-Data availability: [repository/OSF link or access statement]
+Section: General Research Article / Research Report / ...
+Competing interests: [required on the title page: "The author(s) declare none" or details for every author]
 ```
 
 ## Manuscript file (anonymized)
@@ -25,7 +25,7 @@ Data availability: [repository/OSF link or access statement]
 [Descriptive and general enough that a non-specialist sees the topic. No author identifiers.]
 
 ### Abstract
-[~150 words (verify current limit). State the question/puzzle, the data/language(s), the analysis, and
+[Maximum 200 words, then 5–7 keywords. State the question/puzzle, the data/language(s), the analysis, and
 the finding. No citations if avoidable; readable on its own.]
 
 ### 1. Introduction
@@ -36,10 +36,10 @@ adjudicates. Introduce a lead numbered example early.]
 Example format:
 
 ```
-(1)  a.  object-language-form           ← italics; object line
+(1)  a.  object-language-form           ← roman, not italics; object line
          morph-morph-morph              ← Leipzig gloss line, aligned; small-caps labels (PST, 3SG, ERG)
          'free translation'             ← single quotes
-     b.  ...                            (source: Author fieldnotes / Corpus 2019)
+     b.  ...                            (source: author's fieldnotes / Corpus 2019)
 ```
 
 ### 2. Background / the generalization
@@ -74,13 +74,22 @@ with the exhibit carrying the main generalization. Numbered examples and figures
 ### Appendices
 [Supplementary tables/derivations, labeled A1, A2, ... Count toward the inclusive word limit.]
 
+### Ethics statement
+[50–80 words: committee, approval number, consent type, anonymity — or "Ethical approval was not required."
+The journal wants the committee named at submission; if that would identify you, ask the Editor first.]
+
+### Data availability statement
+[Required, before the References: where and how readers can access the materials, or why they cannot. Use an
+anonymized link while under review.]
+
 ### References
-[Language / Unified Style Sheet author-date form. Excluded from the word count. Not APA/Chicago.]
+[Author-date, full first names. Excluded from the word count. The LSA journals style sheet is binding at
+acceptance. Not APA/Chicago.]
 
 ---
 
 ## Pre-upload reminders
-- Strip all identifiers and file metadata; acknowledgments live only on the separate title page.
+- Strip all identifiers and file metadata; acknowledgments wait until acceptance.
 - Confirm the word count on the inclusive rule; earn any length past 12,000 words.
 - Every figure has alt text; every gloss line aligns; IPA is a real Unicode font.
 - Run the full [`checklist.md`](checklist.md) before submitting via ScholarOne.

@@ -6,7 +6,7 @@
 
 面向 **Journal of Law, Economics, and Organization（JLEO）** 投稿的 12 个 agent skills。本包围绕 law, economics, and organization with emphasis on contracts, institutions, governance, and organizational design 设计，帮助稿件区别于 Journal of Law and Economics, Journal of Legal Studies, Organization Science, and American Law and Economics Review，并强调 institutional-economics argument that integrates legal rules, governance, and organizational mechanisms。
 
-**官方依据核验日期：2026-06**（投稿前需复核易变细节）：见 [`resources/official-source-map.md`](resources/official-source-map.md)。
+**官方依据核验日期：2026-12-27**（投稿前需复核易变细节）：见 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## 为什么需要单独的技能栈？
 

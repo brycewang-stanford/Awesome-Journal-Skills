@@ -34,7 +34,7 @@ JUE referees read the first page to decide whether the paper is a real urban-eco
 
 ## Section discipline
 
-- **Abstract:** spatial question → design → headline magnitude → implication, in ~150 words; references in full if cited (检索于 2026-06；以官网为准 for exact limits).
+- **Abstract:** spatial question → design → headline magnitude → implication, in ~150 words (journal maximum 250); references in full if cited (检索于 2026-12-27；以官网为准).
 - **Data section:** make the geography legible — units, coverage, how locations are defined and matched.
 - **Results:** lead each table with the mechanism it tests, not "Table 3 shows."
 - **Conclusion:** the equilibrium and policy reading, with the local-estimand caveat restated.

@@ -15,7 +15,7 @@ description: Use when results exist but the "so what for accounting" is thin for
 
 ## State the contribution as what accounting learns
 
-A RAST contribution is not "we run X regression" or "we prove Proposition 1." It is a sentence of the form: **"We show that [accounting construct/mechanism] [does what] through [friction/channel], which means [implication for reporting, standard-setting, investors, auditors, or theory]."** RAST's fast first-round-decision culture means the editor reads the contribution claim hard on the first pass; an underframed or overclaimed contribution is a leading reject reason.
+A RAST contribution is not "we run X regression" or "we prove Proposition 1." It is a sentence of the form: **"We show that [accounting construct/mechanism] [does what] through [friction/channel], which means [implication for reporting, standard-setting, investors, auditors, or theory]."** RAST's policy of early accept-reject decisions means the editor reads the contribution claim hard on the first pass; an underframed or overclaimed contribution is a leading reject reason.
 
 Calibrate the claim to the evidence:
 

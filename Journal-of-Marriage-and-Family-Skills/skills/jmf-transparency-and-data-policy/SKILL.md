@@ -23,8 +23,9 @@ transparency around *access*, not redistribution. Live-check the current JMF/Wil
    measures, coding, and analytic approach in enough detail that a competent reader could reproduce
    the study. Brief reports are explicitly welcomed for **replications** and **important null findings**.
 2. **Data availability statement.** Wiley's data-sharing policy requires a statement in research and
-   synthesis articles confirming whether data are shared and how they can be accessed; check whether
-   JMF adds journal-specific wording at upload.
+   synthesis articles confirming whether data are shared and how they can be accessed. Wiley's own pages
+   disagree on JMF's tier (**Encourages** in the compliance table, **Expects** in the journal finder); both
+   tiers need the statement. NCFR's style guide encourages, but does not require, sharing analysis code.
 3. **Analysis code.** Deposit code that regenerates the reported tables and figures in an approved
    repository (e.g., **OSF**, **ICPSR**, Harvard Dataverse) where data terms allow. Master script +
    README + pinned versions + seeds.

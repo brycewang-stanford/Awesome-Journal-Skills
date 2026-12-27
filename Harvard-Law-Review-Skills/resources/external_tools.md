@@ -2,8 +2,8 @@
 
 Databases, citation tooling, and the submission ecosystem useful when preparing a *Harvard Law Review*
 (HLR) Article, Essay, or Book Review. HLR is **generalist and student-edited**, cited per **The Bluebook**
-(which HLR co-publishes), and placed through the U.S. law-review market (Scholastica multi-submit +
-expedite). Check licenses and current access terms before use, and verify any HLR-specific policy in
+(which HLR co-publishes). HLR takes manuscripts through its own electronic system; the rest of the U.S.
+law-review market runs on Scholastica multi-submit + expedite. Check licenses and current access terms before use, and verify any HLR-specific policy in
 [`official-source-map.md`](official-source-map.md).
 
 ## 1. Legal research & preemption databases
@@ -47,26 +47,28 @@ expedite). Check licenses and current access terms before use, and verify any HL
 | **ExpressO** (bepress) | Alternative/legacy submission service used by some journals |
 | Season trackers | Community spreadsheets and Scholastica's submission-season resources track open dates and offer activity |
 
-> Submit in the **Feb-Mar** main season or the smaller **Aug** season; expedite **only with an offer in
+> Send the peer-journal wave in the **Feb-Mar** main season or the smaller **Aug** season (HLR itself says there is no best time); expedite **only with an offer in
 > hand** (see [`../skills/hlr-placement-strategy/SKILL.md`](../skills/hlr-placement-strategy/SKILL.md)).
 
 ## 5. Writing & manuscript prep
 
 - Word processors with robust footnote handling (Word, or LaTeX for authors who prefer it)
 - A clean **source file**: every cited source kept with the cited page marked, for the cite-check / source-pull
-- Abstract + CV ready for the Scholastica package
+- Abstract + CV ready for the peer-journal Scholastica package
 
 ## 6. Process & portal (verify volatile items)
 
 | Item | Note |
 |------|------|
-| Owner / publisher | **Harvard Law Review Association**; affiliated with **Harvard Law School** |
-| Review model | **Student-edited** (not peer-reviewed); rigorous editorial process incl. cite-check / source-pull |
-| Portal | **Scholastica** (检索于 2026-06；以官网为准 for any additional channel) |
+| Owner / publisher | **Harvard Law Review Association**; student-run and, in its own words, independent of **Harvard Law School** |
+| Review model | **Student-edited**, read anonymously by at least three editors; many pieces also go through a faculty peer-review step; rigorous editorial process incl. cite-check / source-pull |
+| Portal | **HLR's own electronic submission system** (harvardlawreview.org), or mail to the Articles Office; Scholastica is for peer journals (检索于 2026-12-27；以官网为准) |
 | Citation style | **The Bluebook** (HLR co-publisher) |
 | What HLR publishes | Articles, Essays, Book Reviews; student Notes (unsigned); the Supreme Court issue + Foreword |
-| Expedite / decision window | Honors expedites where possible without skipping review stages; ≥ 7-day decision window committed (检索于 2026-06；以官网为准) |
-| Fee | **No submission fee / no APC** — HLR takes manuscripts on its own electronic submission system, and article selection is by student editors (Scholastica/ExpressO fees, where they exist, are the peer-journal market, not HLR's own intake). Verified 2026-06-22; 以官网为准 |
+| Expedite / decision window | Honors expedites where possible without skipping review stages; ≥ 7-day decision window committed (检索于 2026-12-27；以官网为准) |
+| AI use | No disclosure needed for search-style background research or copy-editing; any AI-drafted text must be disclosed at submission in a **separate document** naming the tool and how it was used |
+| Empirical data | Replication package (data, code, calculations, read-me) on request during selection and published on acceptance; waiver form due **with the initial submission** if the data cannot be shared |
+| Fee | HLR's submissions page **mentions no submission fee or APC**, but does not expressly say there is none (检索于 2026-12-27；以官网为准). Scholastica/ExpressO fees belong to the peer-journal market |
 
 ## 7. Cautions
 

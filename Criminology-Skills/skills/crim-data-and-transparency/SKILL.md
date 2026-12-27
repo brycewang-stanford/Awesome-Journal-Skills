@@ -1,6 +1,6 @@
 ---
 name: crim-data-and-transparency
-description: Use when preparing the data, replication, and transparency materials for a Criminology (ASC / Wiley) manuscript — data-availability statements, reproducibility packages, preregistration, and handling restricted criminal-justice data under DUAs. Criminology operates under growing open-science norms (Wiley open-science badges, ICPSR/NACJD archiving). Prepares the package; it does not waive requirements.
+description: Use when preparing the data, replication, and transparency materials for a Criminology (ASC; Wiley through 2026, Taylor & Francis from January 2027) manuscript — data-availability statements, reproducibility packages, preregistration, and handling restricted criminal-justice data under DUAs. Criminology operates under growing open-science norms (Wiley open-science badges, ICPSR/NACJD archiving). Prepares the package; it does not waive requirements.
 ---
 
 # Data & Transparency (crim-data-and-transparency)
@@ -10,7 +10,8 @@ that your reported tables and figures could be reproduced. Wiley's general data-
 a Data Availability Statement for research- and synthesis-based articles, while the current Wiley ACT row
 for *Criminology* lists the journal-specific data-sharing policy field as **No Policy**. Treat that as:
 prepare a credible statement and package, but do not claim a journal-specific mandatory repository deposit
-unless the live portal requires it.
+unless the live portal requires it. All of this is Wiley policy; Taylor & Francis takes over in January 2027 and
+its data-sharing rule for the journal was not readable on 2026-12-27, so check it before submitting.
 
 ## When to trigger
 
@@ -21,16 +22,15 @@ unless the live portal requires it.
 
 ## What to prepare
 
-1. **Data-availability statement.** State where data and code live (e.g., **ICPSR / NACJD**, OSF, a
-   Wiley/Dryad repository) or why they cannot be shared. Use Wiley DAS templates and the live portal
+1. **Data-availability statement.** State where data and code live (e.g., **ICPSR / NACJD**, OSF, Dryad) or why they cannot be shared. Use Wiley DAS templates and the live portal
    wording; do not imply mandatory deposit where restricted data make that impossible.
 2. **Reproducibility package.** Data (or synthetic/derived substitutes), a **master script** that
    regenerates every table and figure, a **README** documenting provenance and construction, **seeds**
    for stochastic steps, and **pinned** software/package versions.
 3. **Preregistration (prospective work).** Lodge a pre-analysis plan (OSF Registries, AsPredicted) and
-   mark **registered vs. exploratory** analyses. Wiley ACT currently says *Criminology* does **not**
-   accept preprints, so separate preregistration from manuscript preprint posting.
-4. **Open-science badges.** Wiley offers **Open Data**, **Open Materials**, and **Preregistered** badges
+   mark **registered vs. exploratory** analyses. Wiley's compliance table says *Criminology* does **not**
+   accept preprints (no Taylor & Francis statement was readable), so separate preregistration from manuscript preprint posting.
+4. **Open-science badges (Wiley era; may not continue).** Wiley offers **Open Data**, **Open Materials**, and **Preregistered** badges
    via the Center for Open Science on participating journals; follow the live submission prompts.
 
 ## Restricted criminal-justice data (common in criminology)
@@ -42,7 +42,7 @@ unless the live portal requires it.
 
 ## Build-as-you-go checklist
 
-- [ ] Data-availability statement drafted to Wiley/current portal wording
+- [ ] Data-availability statement drafted to the current publisher's wording
 - [ ] One **master script** regenerates **every** table and figure from raw/constructed data
 - [ ] **README** documents data provenance, construction, and how to reproduce each exhibit
 - [ ] **Seeds** set/reported for every stochastic step (bootstrap, RI, EM-based trajectory fits)
@@ -61,7 +61,7 @@ unless the live portal requires it.
 ## Restricted-data transparency decision table (criminology specifics)
 
 Criminal-justice data is often restricted — juvenile records, agency systems, NACJD restricted-use
-files behind enclaves. The ASC/Wiley open-science direction still expects a *credible reproducibility
+files behind enclaves. The open-science direction of the field still expects a *credible reproducibility
 path*, so the answer is rarely "cannot share." Match your situation to a tier.
 
 | Data situation | Acceptable transparency move | What to deposit |
@@ -90,7 +90,7 @@ the restriction, the legal basis, and the access route — not "available on req
 ## Output format
 
 ```
-【Data-availability statement】drafted to Wiley/current portal wording? [Y/N]
+【Data-availability statement】drafted to the current publisher's wording? [Y/N]
 【Reproduces tables/figures?】master script verified locally? [Y/N]
 【Documentation】README + provenance + seeds + pinned versions? [Y/N]
 【Restricted data?】exemption note + access path (NACJD/agency) + synthetic data?

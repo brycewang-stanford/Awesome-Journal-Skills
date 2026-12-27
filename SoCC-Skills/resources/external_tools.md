@@ -1,11 +1,10 @@
 # External Tools - ACM SoCC
 
-Access date: 2026-07-09
+Access date: 2026-07-09; `acmsocc.org` and HotCRP links re-checked 2026-12-27.
 
-Use these surfaces after reopening the current SoCC cycle pages. SoCC mechanics — the two-round
+Use these surfaces after reopening the current SoCC cycle pages. SoCC mechanics — the round
 calendar, page budget, rebuttal format, and any artifact-evaluation track — are decided per
-edition, and the `acmsocc.org`/`dl.acm.org`/`dblp.org` gateway may block direct fetches (read via
-search renderings and cross-check ACM DL and dblp). **Do not confuse this venue with
+edition. `acmsocc.org` answered direct fetches on 2026-12-27; `acm.org` refused automated reads (403). **Do not confuse this venue with
 `ieee-socc.org`** (the IEEE International System-on-Chip Conference, a hardware venue).
 
 ## Official workflow
@@ -14,6 +13,9 @@ search renderings and cross-check ACM DL and dblp). **Do not confuse this venue 
 - SoCC 2026 home (Singapore, Nov 18-20, 2026): https://acmsocc.org/2026/
 - SoCC 2026 research-papers call: https://acmsocc.org/2026/papers.html
 - SoCC 2026 program committee: https://acmsocc.org/2026/program-committee.html
+- SoCC 2026 officers, registration, awards: https://acmsocc.org/2026/officers.html ,
+  https://acmsocc.org/2026/register.html , https://acmsocc.org/2026/awards.html
+- SoCC 2027: https://acmsocc.org/2027/ returned 404 on 2026-12-27; no call yet.
 - SoCC 2026 HotCRP: https://socc26.hotcrp.com/  (deadlines: https://socc26.hotcrp.com/deadlines)
 - SoCC 2025 research-papers call (prior cycle, for comparison): https://acmsocc.org/2025/papers.html
 - ACM DL SoCC series: https://dl.acm.org/conference/socc
@@ -31,10 +33,11 @@ search renderings and cross-check ACM DL and dblp). **Do not confuse this venue 
 ## Author-side checks
 
 - HotCRP profile, conflicts, coauthor emails, topic/subject tags, and the **abstract-registration
-  step** that precedes each round's full-paper deadline (SoCC runs abstract + paper in the same
-  week per round).
-- ACM Primary Article Template (`sigconf`) compliance at **9pt**, the **12-page (full) / 6-page
-  (short)** budget with **unlimited references**, and a single US-Letter PDF ≤10 MB.
+  step** that precedes each round's full-paper deadline by one week.
+- 2026 additions: generative-AI use disclosed in the paper; a senior author registered as reserve
+  reviewer (form + https://torontopapermatching.org/); the paper type as the subtitle.
+- ACM Primary Article Template (`sigconf`) compliance at **9pt**, the **12-page (full, industry) /
+  6-page (short, vision)** budget with **unlimited references**, and a single US-Letter PDF ≤10 MB.
 - Dual-anonymous sweep: anonymize the PDF metadata, self-citations, tool/system names, cluster and
   dataset names, deployment/company hints, and any repository or data-availability link.
 - A reproducibility/data-availability posture appropriate to a systems-and-data paper: released
@@ -44,12 +47,12 @@ search renderings and cross-check ACM DL and dblp). **Do not confuse this venue 
 
 ## Do not infer
 
-- Do not infer the number of review rounds or their dates: SoCC runs (currently) **two rounds per
-  year**; confirm both rounds' abstract/submission/response/notification dates and the **no
+- Do not infer the number of review rounds or their dates: SoCC 2026 had **two
+  rounds**, SoCC 2024 and 2025 had **one**; confirm each round's abstract/submission/response/notification dates and the **no
   cross-round resubmission** rule on the current Important Dates / HotCRP page.
 - Do not assume the page budget, acmart revision, rebuttal format, artifact track, or
   reproducibility and AI-disclosure wording carry over between editions.
 - Do not assume SoCC runs a heavyweight artifact-evaluation track like some sibling systems
-  venues — whether it does, and which badges apply, is **待核实** per edition.
+  venues — no SoCC 2026 page announced one.
 - If pages disagree, treat the newest research-papers call, the HotCRP deadline page, or a direct
   chair announcement as controlling, and record the conflict.

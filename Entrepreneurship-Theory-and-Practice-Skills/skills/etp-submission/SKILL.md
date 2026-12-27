@@ -14,19 +14,23 @@ Final checks; it does not draft content.
 - Deciding between Original Article and Research Brief
 - Verifying the manuscript is properly anonymized for double-anonymized review
 
-## Process facts (source map refreshed 2026-06; re-confirm on the SAGE author-instructions page)
+## Process facts (source map refreshed 2026-12-27; re-confirm on the SAGE author-instructions page)
 
-- ETP is published by **SAGE on behalf of Baylor University** and is the **official journal of USASBE**.
+- ETP is published by **SAGE**; its Dataset Guidelines carry the address "c/o Whitman School of Management" (Syracuse University), which may change with the editor, and **USASBE** lists it among its publications. Baylor University ownership was not confirmed on a page read in December 2026 (待核实).
   Submission is through **ScholarOne Manuscripts** at **mc.manuscriptcentral.com/ETP**.
-  Manuscript file format: **Word preferred**.
-- **Editor-in-Chief:** **Johan Wiklund (Syracuse University)** is the editor of record (verified 2026-06-22). A 2026 "ETP at 50" editorial signals his departure and an editorial transition; a successor was not yet named publicly as of 2026-06-22, so confirm the current Editor-in-Chief on the SAGE ETP editorial-board page before addressing a cover letter to a named editor.
-- **Peer review is double-anonymized** — the manuscript itself (not just the title page) must be scrubbed of author identity: remove author names/affiliations, anonymize self-citations ("Author, 2020"), strip acknowledgments and identifying file metadata, and avoid telltale dataset or institution references.
-- **Length:** Original Articles are typically **≤40 pages**, double-spaced, **12-pt Times New Roman**, **1-inch margins** (no lower limit). **Research Briefs ≤20 pages** plus tables and references.
-  Confirm whether tables/references count against the limit on the current author-instructions page (待核实).
+  Manuscript file format: **Word preferred**; LaTeX accepted.
+- **Editor-in-Chief:** **Johan Wiklund (Syracuse University)** is still listed on the SAGE editorial-board page (search rendering, 2026-12-27). His "ETP at 50" editorial in the July 2026 issue announces his departure after nine years; no successor was found in public sources, so confirm the current Editor-in-Chief on the SAGE ETP editorial-board page before addressing a cover letter to a named editor.
+- **Peer review is double-anonymized** — the manuscript itself (not just the title page) must be scrubbed of author identity: remove author names/affiliations, anonymize self-citations ("Author, 2020"), strip acknowledgments and identifying file metadata, and avoid telltale dataset or institution references. ETP assigns the reviewers and **does not accept author recommendations**.
+- **Length:** Original Articles are typically **≤40 pages, all inclusive** (tables and references count), double-spaced, **12-pt Times New Roman**, **1-inch margins** (no lower limit). For **Research Briefs** the same page gives two figures: no longer than **20 pages plus tables and references**, and typically no more than **25 pages**; staying within both is safe.
+- **Research Brief types:** replication studies (preregistration recommended), registered reports, theoretical briefs, and methodological briefs. A short general paper belongs under Original Article.
 - **References:** **APA** style throughout.
-- **Abstract:** required; confirm the exact word limit on the current author-instructions page (待核实).
-- **ORCID, data availability / open-data statements, and any funding/conflict declarations:** SAGE policies apply — confirm which are required at submission on the current page (待核实).
-- **Fees:** ETP is a subscription (hybrid) journal; there is **no submission fee**, and an APC applies only if you choose open access (Sage Choice) (verified 2026-06-22) — confirm the current APC figure and waiver terms before relying on them.
+- **Abstract:** unstructured, **100 words**; the page says submissions that miss this requirement will not be considered. **Keywords:** 2–5, after the abstract.
+- **Declarations:** put a "Statements and Declarations" section on the **title page** (after Acknowledgements) with every sub-heading: ethical considerations, consent to participate, consent for publication, declaration of conflicting interest, funding statement, data availability. Write "Not applicable" where one does not apply; do not drop the heading.
+- **ORCID:** required for the submitting author.
+- **Reused datasets:** ETP's Dataset Guidelines ask you to disclose in the cover letter all earlier or ongoing work from the same dataset, with a table comparing research questions, theory, variables, and sample.
+- **Preprints:** accepted; enter the DOI at submission and do not update the preprint during review.
+- **AI tools:** chatbots cannot be authors; SAGE's generative-AI policy applies.
+- **Fees:** **no fees to submit or publish**; an open-access fee applies only if you choose Sage Choice, and the author page gives no amount.
 
 ## Preflight checklist
 
@@ -39,16 +43,17 @@ Final checks; it does not draft content.
 
 ### Format & style
 - [ ] Word file; **double-spaced**, **12-pt Times New Roman**, **1-inch margins**
-- [ ] Original Article ≤40 pages (or Research Brief ≤20 pages) — article type chosen deliberately
+- [ ] Original Article ≤40 pages all-inclusive (or Research Brief ≤20 pages plus tables and references) — article type chosen deliberately
 - [ ] **APA** references throughout; in-text citations match the reference list
-- [ ] Abstract present and within the current limit (待核实)
+- [ ] Abstract unstructured and within 100 words; 2–5 keywords
 - [ ] Tables/figures formatted per SAGE/APA, called out near placement
 - [ ] A theoretical/mechanism figure (and Gioia data structure for inductive work) included
 
 ### Files & declarations on ScholarOne
 - [ ] Anonymized main manuscript + separate title page (with author details)
-- [ ] Cover letter naming the contribution to entrepreneurship theory AND practice and why ETP
-- [ ] ORCID linked; data availability statement; conflict/funding declarations as required (待核实)
+- [ ] "Statements and Declarations" complete on the title page, every sub-heading present
+- [ ] Cover letter disclosing any other work from the same dataset, and naming the contribution to entrepreneurship theory AND practice and why ETP
+- [ ] ORCID of the submitting author linked; preprint DOI entered if there is one
 - [ ] Confirmed the paper is not under review elsewhere; AI not listed as an author
 
 ## Automated preflight (run this first)
@@ -88,9 +93,10 @@ it lists as *not checked* still needs the manual items below.
 【Format】Word / double-spaced / 12pt Times / 1in margins? [Y/N]
 【Length】Original ≤40pp or Brief ≤20pp; article type chosen? [Y/N]
 【Style】APA references + matched in-text cites? [Y/N]
-【Abstract】present and within limit (待核实)? [Y/N]
+【Abstract】unstructured, within 100 words; 2–5 keywords? [Y/N]
 【Exhibits】mechanism figure (+ Gioia if inductive) included? [Y/N]
-【Declarations】ORCID / data statement / conflicts as required (待核实)? [Y/N]
+【Declarations】ORCID + all "Statements and Declarations" sub-headings on the title page? [Y/N]
+【Dataset overlap】other work from the same data disclosed in the cover letter? [Y/N/NA]
 【Cover letter】names theory + practice contribution and why ETP? [Y/N]
 【Next step】submit via ScholarOne (mc.manuscriptcentral.com/ETP) → etp-review-process
 ```

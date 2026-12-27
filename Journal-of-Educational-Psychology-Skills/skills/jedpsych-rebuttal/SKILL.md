@@ -36,6 +36,8 @@ educational relevance, while keeping the manuscript within the word budget.
 6. **Keep the revision masked.** No author names, grant numbers, site/IRB names, or first-person self-
    citations in the revised manuscript or links; keep shared scripts/data in sync (see
    `jedpsych-open-science-and-transparency`).
+7. **Add the impact statement.** The guidelines ask for a 2–3 sentence "Educational impact and implications
+   statement" in plain English after the abstract of the **revised** manuscript.
 
 ## Response-letter format
 

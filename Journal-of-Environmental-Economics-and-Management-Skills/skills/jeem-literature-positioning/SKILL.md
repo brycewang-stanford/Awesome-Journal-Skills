@@ -25,7 +25,7 @@ JEEM referees are environmental and resource economists; they read the literatur
 
 | Confused with | How JEEM differs | What you must show |
 |---------------|------------------|---------------------|
-| **JAERE** (AERE's journal) | same field, different outlet — closest substitute | a contribution argument, not a venue argument; verify "AERE official" claims (待核实) |
+| **JAERE** (AERE's journal) | same field, different outlet — closest substitute | a contribution argument, not a venue argument; JEEM is no longer AERE-affiliated |
 | **AEJ: Economic Policy** | general policy/welfare audience | the *environmental* mechanism is the contribution, not generic policy evaluation |
 | **Journal of Public Economics** | taxation/public-goods audience | externality/resource structure central; not just a Pigouvian-tax footnote |
 | **Ecological Economics** | interdisciplinary, pluralist methods | neoclassical welfare framing; preferences and optimization, not biophysical accounting |
@@ -66,7 +66,7 @@ Force the contribution into one of these shapes before writing the intro; if it 
 - [ ] The contribution is framed as environmental-economic (damage / instrument / resource / value), not just "new data"
 - [ ] One sentence states the delta and which prior bias or gap it closes
 - [ ] Positioning against JAERE and at least one general-interest sibling is explicit
-- [ ] No "AERE official journal" or ownership claim asserted without verification (待核实)
+- [ ] JEEM is not described as an AERE journal (AERE publishes JAERE and REEP)
 - [ ] The literature is engaged, not name-dropped; reviews cited but not padded
 
 ## Anti-patterns

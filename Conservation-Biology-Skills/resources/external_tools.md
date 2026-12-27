@@ -77,18 +77,18 @@ current access terms before use, and verify any journal-specific policy in
 - Reference managers: Zotero, BibTeX/BibLaTeX, EndNote — format to the *Conservation Biology* Style
   Guide (the journal uses an author-date style); keep one consistent style
 - Typesetting: LaTeX (TeX Live / MacTeX, Overleaf) or Word; prepare a **double-blind** manuscript
-  (no author names/affiliations; neutralize identifying self-references) plus a separate title page
-- Respect per-type word limits (counts run from the first word of the Abstract through the last word of
-  Literature Cited; tables and figure legends are excluded); keep the abstract within the cap
+  (no author names/affiliations; neutralize identifying self-references) plus a separate cover page
+- Respect per-type word limits (counts run from the Abstract through the Acknowledgments; the
+  reference list, tables, and figure legends are excluded); keep the abstract within the cap
 
 ## 6. Process & portal
 | Item | Note |
 |------|------|
-| Submission portal | **Wiley ScholarOne Manuscript Central** (`mc.manuscriptcentral.com/cobi`) |
+| Submission portal | **Wiley ScholarOne Manuscript Central** (`mc.manuscriptcentral.com/conbio`) |
 | Owner / publisher | **Society for Conservation Biology (SCB)** / **Wiley** |
 | Review model | **Double-blind** (adopted 2014) — anonymize the manuscript and the authors' identities |
-| Article types | Contributed Papers · Research Notes · Reviews · Essays · Conservation Practice and Policy · Comments · Diversity · Letters (plus Registered Reports) |
-| Word limits | Contributed Papers 7,000 in current Wiley listings; abstract ≤ 300; final caps for other article types belong to the live Instructions for Authors page |
+| Article types | Contributed Papers · Reviews · Systematic Reviews · Essays · Research Letters · Practice and Policy · Methods · Registered Reports · Comments · Diversity · Letters |
+| Word limits | Contributed Papers 7,000; Reviews 8,000; Essays 5,000; Research Letters 3,500; Practice and Policy 5,000; abstract ≤ 300 (see the source map for the rest) |
 | Data policy | Data-availability statement required for research/synthesis articles; journal-specific Wiley tier encourages data sharing; archive shareable data/code with a persistent identifier and document restrictions for sensitive data |
 
 ## 7. Cautions

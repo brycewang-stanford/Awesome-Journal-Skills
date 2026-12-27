@@ -7,7 +7,7 @@ description: Use when drafting the cover letter to the editor for a Journal of t
 
 ## When to trigger
 
-- The manuscript is ready and you need the cover letter for Paragon Plus
+- The manuscript is ready and you need the cover letter for the ACS Publishing Center
 - You must justify broad interest and JACS fit to the handling editor
 - You need to disclose related/prior submissions or overlapping work
 - You want to flag suggested or excluded reviewers in the letter
@@ -25,7 +25,12 @@ complements, never repeats, the abstract.
 3. **Why JACS (broad interest)** — the breadth driver (generality / concept / enabling utility) and who beyond your subfield will care.
 4. **Key evidence** — one line on the decisive support (e.g., scope + X-ray + kinetics), signaling rigor.
 5. **Integrity statements** — original, not under consideration elsewhere; any prior preprint/related submission disclosed; conflicts and funding noted as required.
-6. **Optional** — suggested reviewers and any justified exclusions (see `jacs-referee-strategy`).
+6. **Suggested reviewers** — the JACS guidelines urge a minimum of six to eight names in the letter (advisory, not a condition for submission), plus any justified exclusions (see `jacs-referee-strategy`).
+
+JACS requires a cover letter with every submission. It must also carry the corresponding
+author's name, postal address, e-mail and telephone number; the link to any preprint and how the
+manuscript has been updated since; and, for a **Communication**, a brief statement of how the work
+meets the urgency and significance criteria. Presubmission inquiries are not considered.
 
 ## Tone and content rules
 
@@ -43,7 +48,9 @@ complements, never repeats, the abstract.
 - [ ] Originality / no-concurrent-submission statement included
 - [ ] Preprint, prior, or companion work disclosed if applicable
 - [ ] Conflicts/funding handled per current ACS requirements
-- [ ] Suggested/excluded reviewers added if used
+- [ ] Corresponding author postal address, e-mail, and telephone given
+- [ ] Communication: urgency/significance statement included
+- [ ] Six to eight suggested reviewers, plus any exclusions
 
 ## Anti-patterns
 

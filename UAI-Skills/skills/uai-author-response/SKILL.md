@@ -5,9 +5,11 @@ description: Use when drafting UAI author responses during the OpenReview rebutt
 
 # UAI Author Response
 
-Use this once reviews land. In the 2026 cycle the author response and discussion period
-ran April 23 – May 2, and the reviewers' discussion with area chairs followed on
-May 2 – 8 — meaning your reply is debated in a room you have already left. Write for
+Use this once reviews land. For UAI 2027 reviews are released April 23, 2027. The
+important-dates page gives a response/discussion period of April 23 – May 7, but the submission
+instructions split it: April 23–30 is discussion among reviewers, authors and area chairs, and
+May 1–7 is discussion among reviewers and (senior) area chairs — meaning your reply is debated
+in a room you have already left. Write for
 that second room. Reconfirm the current cycle's response mechanics on the UAI pages and
 in the OpenReview forum instructions before drafting; formats change year to year.
 
@@ -34,8 +36,9 @@ a reply that answers the wrong axis reads as evasion.
   promise.
 - Stay anonymous. The double-blind rules do not expire at review release; institution
   hints, grant references, and identifying links remain forbidden in responses.
-- Do not paste external URLs into the forum unless the current cycle's instructions
-  explicitly allow them — assume they do not until verified.
+- Do not paste identity-revealing URLs into the forum: the 2027 double-blind policy forbids
+  links that may reveal identity or affiliation. Whether anonymous links are welcome in
+  responses is not stated, so assume not until verified.
 
 ## A skeleton that survives the AC discussion
 
@@ -63,8 +66,8 @@ outperform four paragraphs of context-setting.
 - Check whether reviewers already answered each other — one review praising the exact
   aspect another attacks is material you can quote neutrally.
 - Note each reviewer's stated requests for clarification; the 2026 reviewer
-  instructions explicitly asked them to articulate these, so unanswered explicit
-  requests read as evasion.
+  instructions explicitly asked them to articulate these (the 2027 reviewer page is not
+  posted yet), so unanswered explicit requests read as evasion.
 
 ## Prioritization under a short window
 
@@ -79,22 +82,23 @@ outperform four paragraphs of context-setting.
 - Budget the window: draft everything by the midpoint, then spend the second half
   cutting. Responses shrink well and never grow well.
 
-## Working the ten-day window
+## Working the eight-day window
 
-A schedule that has held up in practice for a short response period like 2026's
-April 23 – May 2:
+A suggested schedule for the author-facing half of the 2027 period, April 23–30 (the 2026
+window ran ten days, to May 2):
 
 - **Days 1–2** — read all reviews twice; the first read is for emotion disposal, the
   second for the axis map. Assign each objection an owner and an anchor.
-- **Days 3–5** — draft every reply in full. Where an anchor is missing, decide now
+- **Days 3–4** — draft every reply in full. Where an anchor is missing, decide now
   between honest concession and a scoped camera-ready promise.
-- **Day 6** — external pass: a colleague who has not seen the reviews reads only your
+- **Day 5** — external pass: a colleague who has not seen the reviews reads only your
   responses and guesses the objections. Where they guess wrong, the reply is unclear.
-- **Days 7–8** — cut by a third. Merge overlapping answers to different reviewers into
+- **Day 6** — cut by a third. Merge overlapping answers to different reviewers into
   consistent wording; ACs notice contradictions between per-reviewer replies.
-- **Day 9** — post. Late responses compete with reviewer fatigue, and the
-  reviewer–AC discussion opens immediately after the window closes.
-- **Day 10** — buffer you should not need. If you are using it, cut more, not less.
+- **Day 7** — post. Late responses compete with reviewer fatigue, and the
+  reviewer–AC discussion opens on May 1. Posting earlier leaves room for a follow-up.
+- **Day 8** — answer follow-ups, or keep it as buffer. If you are still drafting, cut more,
+  not less.
 
 ## Pre-send checklist
 

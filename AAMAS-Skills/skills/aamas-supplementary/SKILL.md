@@ -15,7 +15,9 @@ appendix reads as unreviewable within the page limit.
   documentation, and robustness tables in a clean appendix or supplementary document.
 - Put executable assets - game code, environments, learning rules - in the anonymized zip when
   the current OpenReview form allows it.
-- Respect the current supplement size cap (25 MB single zip in 2026) and the deadline.
+- Respect the current supplement size cap (25 MB single zip in 2026 and 2027) and the deadline.
+- An appendix placed inside the paper PDF counts toward the 8 pages (AAMAS 2027 Q&A), so put
+  appendix material in the zip.
 - Keep every supplementary file double-blind: no authors, institutions, acknowledgements,
   private paths, repository owners, or identifying metadata.
 - Do not hide essential motivation, the core game definition, the main theorem statements, or

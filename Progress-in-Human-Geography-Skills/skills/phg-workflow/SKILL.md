@@ -38,7 +38,7 @@ PiHG is the wrong venue; consider an empirical geography journal instead.
 |-------|-----------|-------|
 | **Review article** | Free-standing, unsolicited critical review (~4,000–8,000 words) | full default order below |
 | **Progress Report** | **Commissioned** critical survey of a sub-field's recent work | same craft, but scope to the report's remit; confirm with the editor |
-| **PiHG Lecture / commentary** | Invited; formats vary | confirm current practice on the SAGE page (`phg-submission`) |
+| **Classics / book review symposium** | Occasional features, arranged with the editors | confirm current practice on the SAGE page (`phg-submission`) |
 
 Progress Reports are **invited by the editors** — you cannot submit one cold. If you have a report
 commission, the same skills apply, scoped to the agreed remit.
@@ -77,7 +77,7 @@ Iterate: most essays loop theory ↔ synthesis ↔ intervention several times be
 ## Output format
 
 ```
-【Genre】review article / Progress Report (commissioned) / lecture-commentary
+【Genre】review article / Progress Report (commissioned) / occasional feature
 【Stage】topic / theory / positioning / synthesis / intervention / framing / exhibits / writing / submit / review / rebut
 【Fit gate】not-empirical? review-worthy? has-intervention? synthetic? [Y/N each]
 【Route to】phg-<skill>

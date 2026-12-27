@@ -49,7 +49,8 @@ this treatment should be the ones a hostile reviewer would name.
   competitor's system.
 - Your own arXiv postings and tech reports are **not prior publications** under the
   2027 CFP, and the submission **may ignore them** — you are not forced into
-  contortions differentiating against your own preprint.
+  contortions differentiating against your own preprint. Do not advertise that posting
+  from two weeks before the deadline until the cycle's results are out (2027 CFP).
 - A workshop paper this submission extends, or your related manuscript under review
   elsewhere, goes in as **anonymized supplemental material** so reviewers can judge
   the delta (mechanics in `asplos-supplementary`).
@@ -57,7 +58,7 @@ this treatment should be the ones a hostile reviewer would name.
 
 ## Format constraints that reshape this section
 
-ASPLOS's citation rules (verified 2026-07-08) have an underappreciated interaction
+ASPLOS's citation rules (re-read 2026-12-27) have an underappreciated interaction
 with related work: every entry needs **all co-authors' full first and last names**
 and a DOI/link, which makes each citation *long*. Since references are outside the
 11-page limit this costs no body pages — but it means bibliography hygiene is a
@@ -67,7 +68,7 @@ mechanical sweep) rather than discovering 90 malformed entries at the deadline.
 ## Timing and staleness
 
 - Sweep the most recent two editions of ASPLOS, ISCA, MICRO, SOSP/OSDI, and
-  PLDI before each gate (the September 9, 2026 deadline follows a spring conference
+  PLDI before each gate (a September deadline, as in 2026, follows a spring conference
   season — its output is your reviewers' freshest context).
 - Concurrent work that appears between cycles: acknowledge it neutrally in a
   revision or camera-ready; a Major Revision's change note is an expected place to

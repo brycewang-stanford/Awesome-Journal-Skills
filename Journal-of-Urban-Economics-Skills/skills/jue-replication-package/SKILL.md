@@ -13,15 +13,15 @@ description: Use when assembling the data and code deposit for a Journal of Urba
 - A spatial pipeline (geocoding, GIS joins, distance/ring construction) is undocumented and not reproducible
 - A coauthor assumes the deposit can wait until after publication — it cannot
 
-## JUE's mandatory replication policy (检索于 2026-06；以官网为准)
+## JUE's mandatory replication policy (检索于 2026-12-27；以官网为准)
 
-JUE will publish a paper only if the data and code are **clearly documented and readily available for replication**. At **acceptance, before publication**, authors of papers with empirical work, simulations, or experiments must upload a **replication folder to a major data repository**. The minimum deposit is:
+JUE will publish a paper only if the data and code are **clearly documented and readily available for replication**. At **acceptance, before publication**, authors of papers with empirical work, simulations, or experiments must upload a **replication folder to a major data repository**: Mendeley Data is the integrated option, others such as ICPSR are accepted, and author websites are not. The Guide places this after a conditional accept and before the final accept. A **Read Me file** is compulsory. The minimum deposit is:
 
 1. **The dataset(s)** used to generate all estimates reported in the paper;
 2. **A description of how intermediate datasets and programs** were used to build the final dataset(s);
 3. **The complete set of code** from raw data to final results — except where code would reveal confidential information about the data.
 
-**Proprietary / confidential data:** authors may request an exemption from providing data and/or code. The request must be made in the **submission cover letter to the editor**. Even with an exemption, document the pipeline and provide whatever code does not reveal confidential information so the path to results is auditable.
+**Proprietary / confidential data:** authors may request an exemption from providing data and/or code. The request must be made in the **cover letter at initial submission**, saying whether and how independent researchers can obtain the data; the editors may decline to review the paper, and exceptions are not considered later. Even with an exemption, document the pipeline and provide whatever code does not reveal confidential information so the path to results is auditable.
 
 ## Spatial-data deposits are harder than they look
 

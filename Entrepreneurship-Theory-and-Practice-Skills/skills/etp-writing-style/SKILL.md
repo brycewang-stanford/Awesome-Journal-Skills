@@ -37,7 +37,7 @@ Write the introduction *after* the analysis and contribution settle; an intro dr
 
 The abstract should state the puzzle, the mechanism, the key finding *with a sense of magnitude*, and the dual contribution (theory + practice).
 A common ETP abstract failure is spending most of the words on data and method while never saying what the reader should now believe.
-Confirm the current abstract length limit on the SAGE author-instructions page before finalizing (检索于 2026-06；以官网为准).
+The abstract is unstructured and **100 words** (核验于 2026-12-27); the guidelines say submissions that miss this will not be considered. That is roughly one sentence for each of the elements above, so data and method get a clause, not a sentence.
 
 ## Keep the phenomenon and the mechanism visible
 
@@ -58,7 +58,7 @@ ETP discussions that end on a perfunctory "managers should pay attention" underc
 - [ ] Entrepreneurial construct names are used consistently; defined once, stable throughout
 - [ ] Claims are anchored to concrete venturing situations
 - [ ] The practice section is mechanism-derived and actor-specific
-- [ ] APA style throughout; abstract within the current limit (待核实)
+- [ ] APA style throughout; abstract unstructured and within 100 words
 
 ## Anti-patterns
 
@@ -89,6 +89,6 @@ Note it was written *after* the analysis settled.
 【Construct discipline】names consistent, defined once? Y/N
 【Phenomenon visible】claims anchored to concrete venturing? Y/N
 【Practice section】mechanism-derived + actor-named? Y/N
-【APA / abstract limit】confirmed (待核实)? Y/N
+【APA / abstract ≤100 words】Y/N
 【Next skill】etp-submission
 ```

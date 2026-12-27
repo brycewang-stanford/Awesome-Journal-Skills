@@ -6,18 +6,21 @@ description: Use when running the final pre-upload audit of an ASPLOS submission
 # ASPLOS Submission
 
 This is the audit to run in the final week, against the exact PDF that will be
-uploaded. Every rule below is the ASPLOS 2027 cycle as verified 2026-07-08 through
-the CFP and the April-cycle HotCRP pages; the numbers are one edition's snapshot.
+uploaded. Every rule below is the ASPLOS 2027 cycle, re-read on the live CFP
+2026-12-27; both 2027 gates have closed and no ASPLOS 2028 call is published yet, so
+the numbers are one edition's snapshot to re-check, not the next edition's rules.
 
 ## Hard-format gates
 
 | Gate | 2027 rule | Failure mode |
 |---|---|---|
 | Length | ≤ 11 pages, single-spaced, two-column — the count includes **all text, figures, tables, and footnotes** | Rejection without review is the stated risk for violations |
-| References | Excluded from the 11 pages, unlimited | — |
-| Template | The provided LaTeX template is **mandatory** | Geometry hacks are detectable and named as reject-risk |
+| Outside the count | References (unlimited), appendices, and an Acknowledgments section used only for the GenAI disclosure | Anything else past page 11 is overlength |
+| Template | ACM `acmart` with `\documentclass[sigplan,anonymous,review,nonacm]{acmart}` is **mandatory**; US Letter, numbered pages | Space-squeezing (`\vspace` and similar) is named as a rejection ground, even if HotCRP's format check passes |
+| Fonts | Body 10pt or larger; nothing in figures or tables below 8pt, preferably 9pt or larger | HotCRP does not check this; the authors must |
+| Author cap | At most **4 submissions per author per cycle** | Chairs desk-reject the excess at random |
 | Appendices | Allowed in the same file, unlimited — but the 11 pages must be **self-contained**; reviewers are neither required nor encouraged to read appendices | Decision-critical content parked past page 11 simply does not exist |
-| Deadline | 11:59 PM AoE on the cycle date (next: **September 9, 2026**) | HotCRP *saved-but-incomplete* is not submitted |
+| Deadline | 11:59 PM AoE on the cycle date (2027: April 15 and September 9, 2026, both past) | HotCRP *saved-but-incomplete* is not submitted |
 
 ## The citation rules almost everyone gets wrong on the first try
 
@@ -46,9 +49,12 @@ pdftk paper.pdf dump_data 2>/dev/null | grep -c URI || true
   as anonymized supplemental material instead.
 - Do **not** write "removed for blind review" — the 2027 CFP disallows the
   placeholder itself.
-- arXiv postings, tech reports, and talks are not prior publications, and the
+- arXiv postings and tech reports are not prior publications, and the
   submission may *ignore* them to preserve anonymity — you are not obligated to cite
   or differentiate your own preprint.
+- Uploading to arXiv is allowed, but **advertising** the work (social media, blogs,
+  web pages) is barred from two weeks before the deadline until the cycle's results
+  are out.
 - Sweep PDF metadata, embedded file paths, repository URLs, acknowledgments, and
   grant numbers. Workload traces or testbeds identifiable to one lab need neutral
   description.
@@ -60,6 +66,12 @@ pdftk paper.pdf dump_data 2>/dev/null | grep -c URI || true
   immediately before the References.
 - **Concurrent submission:** related manuscripts of your own that are under review
   elsewhere are handled through the anonymized-supplemental mechanism, not silence.
+- **Resubmission note:** work previously submitted to ASPLOS *or any other venue*
+  needs a separate note (about one page) uploaded with it, describing the changes.
+- **Resubmission ban:** a paper rejected from ASPLOS, at the rapid round or after full
+  review, may not go to the next cycle (ASPLOS'26 Summer rejects could return only at
+  the ASPLOS'27 September gate); violations are desk-rejected.
+- **Author list:** declare everyone at submission; later changes are generally refused.
 - **Revision lineage:** if this submission follows a prior ASPLOS Major Revision,
   the change note must describe deltas **relative to the revision**, since the
   revision itself counted as a submission.

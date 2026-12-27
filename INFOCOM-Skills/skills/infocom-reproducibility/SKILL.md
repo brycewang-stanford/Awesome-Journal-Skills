@@ -6,8 +6,8 @@ description: Use when strengthening IEEE INFOCOM reproducibility even though the
 # INFOCOM Reproducibility
 
 Use this before submission and again before camera-ready. INFOCOM has **no formal
-artifact-evaluation track** (as of 2026-07-09; 待核实 whether a cycle adds one), so reproducibility
-is a matter of **credibility, not a badge you are forced to earn**. The goal is that a competent
+artifact-evaluation track** (none appears on the INFOCOM 2026 or 2027 author pages, checked
+2026-12-27), so reproducibility is a matter of **credibility, not a badge you are forced to earn**. The goal is that a competent
 networking reader could rebuild your evidence and reach your conclusions from the paper plus any
 material you choose to release — which, at a large venue with no rebuttal, is how you convert a
 skeptical reviewer.
@@ -21,8 +21,10 @@ skeptical reviewer.
   is a weakness a reviewer cannot rebut for you.
 - For simulation/measurement, report the simulator and version, topology and traffic model, seeds,
   number of runs, and the parameters — enough to re-run.
-- **Releasing code/data is optional but persuasive.** Where you can, deposit the simulator scripts,
-  the trace, and the plotting code in a public archive; where you cannot (proprietary traces,
+- **Releasing code/data is optional but officially encouraged.** The INFOCOM 2027 guidelines ask
+  authors to open-source data and code through an **anonymous online repository** at submission;
+  reviewers are not required to review it. Where you can, include the simulator scripts, the trace,
+  and the plotting code; where you cannot (proprietary traces,
   privacy), say so and why.
 - Keep the paper and any released material **consistent**: a number in the PDF that no released
   script or stated configuration produces reads as carelessness.
@@ -31,7 +33,7 @@ skeptical reviewer.
 
 | Claim in the paper | Weak reproducibility answer | INFOCOM-persuasive answer |
 |---|---|---|
-| "We prove Theorem 1" | "Proof omitted for space" (no pointer) | Proof sketch in body + full proof in the in-budget appendix or a stated report |
+| "We prove Theorem 1" | "Proof omitted for space" (no pointer) | Proof sketch in body + full proof in the in-budget appendix (no reference to an external report: prohibited) |
 | "We simulate at scale" | "ns-3 simulation" (no setup) | Named simulator + version, topology/traffic, seeds, runs, CIs; scripts if releasable |
 | "On a real trace" | "a real dataset" (unnamed) | The trace's source and access, preprocessing, and inclusion criteria |
 | "Our policy beats X" | Point estimates only | Seeded runs with CIs; released config so the comparison can be re-run |
@@ -42,8 +44,8 @@ convert every hand-wave into a stated configuration or a released file.
 ## Provenance and setup pinning
 
 ```text
-[Analysis]   list assumptions; give full proofs (in-budget appendix or a cited technical report);
-             state all parameters used in the theorems
+[Analysis]   list assumptions; give full proofs in the in-budget appendix where they fit
+             (a technical report may not be cited at submission); state all parameters used in the theorems
 [Simulation] name and version the simulator; pin topology, traffic model, seeds, run count;
              archive the scripts and configs if releasable
 [Measurement] record the trace source and dates; document preprocessing, filtering, and confounds
@@ -55,8 +57,9 @@ convert every hand-wave into a stated configuration or a released file.
 
 - IEEE offers reproducibility avenues (e.g., **IEEE DataPort** for datasets, and code/data badges
   on some IEEE venues) that authors may use to deposit artifacts with a DOI. INFOCOM does not
-  mandate them; treat them as a way to strengthen a released package, and confirm the current
-  cycle's specifics (**待核实**).
+  mandate them. The INFOCOM **2026** final-paper guidelines encouraged authors of accepted papers to
+  share code/data and offered to verify *availability only, not functionality*; the INFOCOM 2027
+  final-paper guidelines were not published as of 2026-12-27.
 - A public repository with an OSI-approved license and a one-screen README makes a released
   simulator far more credible than a bare tarball.
 

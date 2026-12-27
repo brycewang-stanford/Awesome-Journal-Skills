@@ -25,7 +25,7 @@ review. Knowing the gates lets you avoid the common early deaths and set realist
 3. **Selectivity.** ~90% rejection; roughly **eight articles per issue / ~32 per year**. Strong,
    field-significant, thesis-driven, method-conscious work clears; description does not.
 4. **Timeline.** Plan for a months-long process — up to **six months** to a final decision (an average
-   time to first decision around **106 days** was reported as of 2022; 待核实 current figures).
+   time to first decision around **106 days** was reported for 2022; OUP has posted no newer figure).
 5. **Decisions.** Reject, revise and resubmit, or accept; expect substantive revision for promising work
    (handled in `jaar-revision-and-response`).
 

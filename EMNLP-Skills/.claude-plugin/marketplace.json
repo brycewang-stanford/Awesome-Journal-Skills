@@ -15,7 +15,7 @@
       "name": "emnlp-skills",
       "version": "1.2.0",
       "source": "./",
-      "description": "Twelve EMNLP-specific skills for empirical NLP conference submission strategy, grounded in the EMNLP 2026 Call for Papers, the ACL Rolling Review May 2026 cycle, OpenReview groups, and the ACL Anthology.",
+      "description": "Twelve EMNLP-specific skills for empirical NLP conference submission strategy, grounded in the EMNLP 2026 Call for Papers, the EMNLP 2027 dates page, current ACL Rolling Review rules, OpenReview groups, and the ACL Anthology.",
       "author": {
         "name": "Bryce Wang",
         "email": "brycew6m@stanford.edu"

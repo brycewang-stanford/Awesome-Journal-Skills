@@ -11,13 +11,13 @@ English | [简体中文](README.zh-CN.md)
 
 Twelve agent skills for **invited review articles** targeted at the **Annual Review of Psychology (ARPsych)** — the *Annual Reviews* (nonprofit) survey series, founded 1950 and among the highest-impact journals in the field. The pack is tuned to commissioned, authoritative reviews that synthesize a topic across cognitive, social, developmental, clinical, biological/neuro, I-O, and methods psychology for the whole field and adjacent disciplines. It keeps the manuscript distinct from *Psychological Bulletin* (submitted reviews/meta-analyses), *Annual Review of Clinical Psychology* (the clinical sister), and *Perspectives on Psychological Science* (essays), and it emphasizes the one thing that makes or breaks a review of record: an **organizing framework** that turns a literature into an argument.
 
-**Official basis checked 2026-06** (re-check volatile details before delivery): see [`resources/official-source-map.md`](resources/official-source-map.md).
+**Official basis checked 2026-12-27** (re-check volatile details before delivery): see [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## Why a separate stack?
 
 | ARPsych constraint | What it forces |
 |--------------------|----------------|
-| Invitation-only | Articles are **commissioned by the Editorial Committee**; you earn an invitation, you do not cold-submit (检索于 2026-06；以官网为准) |
+| Invitation-only | Articles are **commissioned by the Editorial Committee**; you earn an invitation or e-mail a topic proposal; finished manuscripts are not considered unsolicited (检索于 2026-12-27；以官网为准) |
 | Review, not research | The artefact **appraises others' studies**; there is no preregistration or power analysis of your own |
 | Organizing framework | A spine (taxonomy / process / levels / theory-contest) is the contribution; an annotated bibliography fails |
 | Balance is editorial currency | The Committee judges **accuracy, rigor, and balance**; self-promotion and advocacy are punished |

@@ -19,7 +19,7 @@ description: Use when running the final pre-submission preflight for an Academy 
 - **Length:** papers typically should **not exceed 40 double-spaced pages** (Times New Roman 12-point, one-inch margins) **inclusive of all content** — text, references, tables, figures, and appendices all count. Longer manuscripts may be considered when warranted, and manuscripts are judged on their contribution-to-length ratio. (AOM uses a **page** guideline, not a word cap.)
 - **Formatting:** Word file; body text double-spaced (section headings 1.5-spaced), **Times New Roman 12-point**, Letter page, **1-inch margins**; **no page numbers or running heads** (AOM Style Guide).
 - **Abstract:** no more than **200 words**, placed with the title on page 2 (AOM Style Guide).
-- **Keywords:** **three** keywords supplied at submission.
+- **Keywords:** **three** keywords, selected from the ScholarOne drop-down list at submission (not a manuscript section).
 - **Submission portal:** ScholarOne Manuscripts at **mc.manuscriptcentral.com/AMJ**.
 - **Review:** blind review; the editor screens first (desk reject or desk edit), then assigns an action editor and **three reviewers**; AMJ strives to give developmental feedback within **60 days**. Authors who submit are expected to reciprocate by reviewing for AMJ when asked.
 - **Style:** APA conventions per the AMJ Style Guide for Authors (citations, reference list, headings, tables).
@@ -40,7 +40,7 @@ description: Use when running the final pre-submission preflight for an Academy 
 ### Format (verify against the current AOM Style Guide)
 
 - [ ] No author-identifying title page in the review files (title page is added only for the accepted version)
-- [ ] Title + abstract ≤ 200 words on page 2; **three** keywords supplied
+- [ ] Title + abstract ≤ 200 words on page 2; **three** keywords selected in ScholarOne
 - [ ] AOM/APA-style citations and reference list, alphabetized and complete
 - [ ] Headings follow the AOM hierarchy; **double-spaced, Times New Roman 12-pt, 1-inch margins, no page numbers or running heads**
 - [ ] Tables and figures placed/numbered as the portal requires; each self-contained

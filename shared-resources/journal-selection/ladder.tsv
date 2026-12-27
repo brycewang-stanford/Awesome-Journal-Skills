@@ -12,7 +12,7 @@ aaai-acm-conference-on-ai-ethics-and-society	facct	FAccT	5	no	depth	field	intern
 aaai-conference-on-human-computation-and-crowdsourcing	aaai	AAAI	7	no	depth	field	international
 aaai-conference-on-human-computation-and-crowdsourcing	cscw	CSCW	4	no	depth	field	international
 aaai-conference-on-human-computation-and-crowdsourcing	chi	CHI	3	no	depth	field	international
-aamas	aaai	AAAI	29	yes	depth	field	international
+aamas	aaai	AAAI	28	yes	depth	field	international
 aamas	neurips	NeurIPS	13	yes	depth	field	international
 aamas	icml	ICML	12	yes	depth	field	international
 aamas	ijcai	IJCAI	11	yes	depth	field	international
@@ -131,7 +131,7 @@ acm-workshop-on-hot-topics-in-networks	sigmetrics	SIGMETRICS	2	no	depth	field	in
 acs-catalysis	nature-catalysis	Nature Catalysis	2	yes	breadth	field	international
 acs-central-science	journal-of-the-american-chemical-society	Journal of the American Chemical Society	3	no	depth	field	international
 acs-energy-letters	energy-and-environmental-science	Energy & Environmental Science	2	no	breadth	field	international
-acta-automatica-sinica	automatica	Automatica	67	no	breadth	field	international
+acta-automatica-sinica	automatica	Automatica	68	no	breadth	field	international
 administrative-science-quarterly	strategic-management-journal	Strategic Management Journal	11	yes	depth	FT50 / UTD24	international
 administrative-science-quarterly	academy-of-management-journal	Academy of Management Journal	10	yes	depth	FT50 / UTD24	international
 administrative-science-quarterly	academy-of-management-review	Academy of Management Review	5	yes	depth	FT50 / UTD24	international
@@ -275,10 +275,11 @@ china-economic-studies	economic-problems	经济问题	9	yes	breadth	field	china
 china-industrial-economics	journal-of-economic-literature	Journal of Economic Literature	3	yes	depth	field	international
 china-public-administration-review	management-review	管理评论	10	no	breadth	field	china
 china-public-administration-review	public-administration-review	Public Administration Review	2	yes	depth	field	international
-china-rural-economy	rural-economy	农村经济	68	yes	breadth	field	china
+china-rural-economy	rural-economy	农村经济	66	yes	breadth	field	china
 china-rural-economy	china-rural-survey	中国农村观察	14	yes	breadth	field	china
 china-rural-economy	economic-problems	经济问题	6	no	breadth	field	china
 china-rural-economy	issues-in-agricultural-economy	农业经济问题	6	no	breadth	field	china
+china-rural-economy	journal-of-economic-literature	Journal of Economic Literature	4	no	depth	field	international
 china-rural-survey	rural-economy	农村经济	6	yes	breadth	field	china
 china-rural-survey	journal-of-agrotechnical-economics	农业技术经济	2	no	breadth	field	china
 china-soft-science	soft-science	软科学	15	yes	breadth	field	china
@@ -328,14 +329,14 @@ comparative-political-studies	british-journal-of-political-science	British Journ
 comparative-political-studies	international-organization	International Organization	3	no	depth	field	international
 comparative-political-studies	world-politics	World Politics	3	yes	depth	field	international
 computer-science-journal	chinese-journal-of-computers	Chinese Journal of Computers	4	yes	depth	field	international
-conext	sigcomm	SIGCOMM	32	yes	depth	field	international
+conext	sigcomm	SIGCOMM	31	yes	depth	field	international
+conext	imc	IMC	26	yes	depth	field	international
 conext	nsdi	NSDI	26	yes	depth	field	international
-conext	imc	IMC	23	yes	depth	field	international
 conext	acm-conext	ACM CoNEXT	13	no	breadth	field	international
 conext	sigmetrics	SIGMETRICS	11	yes	depth	field	international
 conext	mobicom	MobiCom	7	yes	depth	field	international
 conext	acm-conference-on-computer-and-communications-security	ACM Conference on Computer and Communications Security	4	no	breadth	field	international
-conext	acm-sigcomm	ACM SIGCOMM	4	no	breadth	field	international
+conext	acm-sigcomm	ACM SIGCOMM	3	no	breadth	field	international
 conference-on-computational-natural-language-learning	acl	ACL	2	no	depth	field	international
 conference-on-health-inference-and-learning	kdd	KDD	2	no	depth	field	international
 conference-on-lifelong-learning-agents	iclr	ICLR	2	no	depth	field	international
@@ -392,8 +393,8 @@ east-china-economic-management	management-science-cn	管理科学	2	no	breadth	f
 ecai	ijcai	IJCAI	108	yes	depth	field	international
 ecai	aaai	AAAI	21	yes	depth	field	international
 ecai	aamas	AAMAS	16	yes	depth	field	international
-eccv	cvpr	CVPR	34	yes	depth	field	international
-eccv	iccv	ICCV	21	yes	depth	field	international
+eccv	cvpr	CVPR	35	yes	depth	field	international
+eccv	iccv	ICCV	22	yes	depth	field	international
 eccv	wacv	WACV	7	yes	depth	field	international
 eccv	british-machine-vision-conference	British Machine Vision Conference	6	no	breadth	field	international
 eccv	asian-conference-on-computer-vision	Asian Conference on Computer Vision	3	no	breadth	field	international
@@ -418,12 +419,12 @@ economic-research-journal	journal-of-economic-literature	Journal of Economic Lit
 economic-research-journal	american-economic-review	American Economic Review	5	no	breadth	field	international
 economic-theory-and-business-management	business-management-journal	经济管理	10	no	breadth	field	china
 economic-theory-and-business-management	management-science-cn	管理科学	2	no	breadth	field	china
-edbt	icdt	ICDT	37	yes	depth	field	international
+edbt	icdt	ICDT	35	yes	depth	field	international
 edbt	sigmod	SIGMOD	25	yes	depth	field	international
 edbt	icde	ICDE	20	yes	depth	field	international
 edbt	vldb	VLDB	19	yes	depth	field	international
 edbt	pods	PODS	2	yes	depth	field	international
-emnlp	acl	ACL	34	yes	depth	field	international
+emnlp	acl	ACL	32	yes	depth	field	international
 emnlp	conference-on-computational-natural-language-learning	Conference on Computational Natural Language Learning	3	no	breadth	field	international
 emnlp	eacl	EACL	2	yes	depth	field	international
 emnlp	naacl	NAACL	2	yes	depth	field	international
@@ -509,6 +510,7 @@ games-and-economic-behavior	experimental-economics	Experimental Economics	9	no	d
 games-and-economic-behavior	journal-of-economic-theory	Journal of Economic Theory	9	no	depth	field	international
 games-and-economic-behavior	american-economic-review	American Economic Review	3	no	breadth	field	international
 games-and-economic-behavior	econometrica	Econometrica	3	no	depth	top-5 econ	international
+games-and-economic-behavior	journal-of-economic-literature	Journal of Economic Literature	3	no	depth	field	international
 governance-journal	public-administration-review	Public Administration Review	8	yes	depth	field	international
 governance-journal	journal-of-policy-analysis-and-management	Journal of Policy Analysis and Management	5	no	depth	field	international
 governance-journal	journal-of-public-administration-research-and-theory	Journal of Public Administration Research and Theory	5	yes	depth	field	international
@@ -518,7 +520,8 @@ harvard-law-review	yale-law-journal	Yale Law Journal	3	yes	depth	field	internati
 hpca	isca	ISCA	17	yes	depth	field	international
 hpca	micro	MICRO	15	yes	depth	field	international
 hpca	asplos	ASPLOS	13	yes	depth	field	international
-hri	chi	CHI	18	yes	depth	field	international
+hpca	ppopp	PPoPP	2	yes	depth	field	international
+hri	chi	CHI	17	yes	depth	field	international
 hri	icra	ICRA	13	yes	depth	field	international
 hri	iros	IROS	11	yes	depth	field	international
 hri	corl	CoRL	8	yes	depth	field	international
@@ -539,10 +542,10 @@ icalp	acm-ieee-symposium-on-logic-in-computer-science	ACM/IEEE Symposium on Logi
 icalp	acm-conference-on-computer-and-communications-security	ACM Conference on Computer and Communications Security	6	no	breadth	field	international
 icassp	european-economic-review	European Economic Review	6	no	depth	field	international
 icassp	isca	ISCA	6	yes	depth	field	international
-icassp	neurips	NeurIPS	4	yes	depth	field	international
 icassp	aaai	AAAI	3	yes	depth	field	international
 icassp	iclr	ICLR	3	yes	depth	field	international
 icassp	icml	ICML	3	yes	depth	field	international
+icassp	neurips	NeurIPS	3	yes	depth	field	international
 icassp	ieee-automatic-speech-recognition-and-understanding-workshop	IEEE Automatic Speech Recognition and Understanding Workshop	2	no	breadth	field	international
 icassp	ieee-spoken-language-technology-workshop	IEEE Spoken Language Technology Workshop	2	no	breadth	field	international
 iccv	cvpr	CVPR	42	yes	depth	field	international
@@ -560,8 +563,8 @@ icdm	wsdm	WSDM	8	yes	depth	field	international
 icdm	icde	ICDE	4	yes	depth	field	international
 icdm	sigmod	SIGMOD	2	yes	depth	field	international
 icdm	vldb	VLDB	2	yes	depth	field	international
-icdt	pods	PODS	39	yes	depth	field	international
-icdt	edbt	EDBT	37	yes	depth	field	international
+icdt	edbt	EDBT	41	yes	depth	field	international
+icdt	pods	PODS	41	yes	depth	field	international
 icdt	sigmod	SIGMOD	9	yes	depth	field	international
 icdt	acm-conference-on-computer-and-communications-security	ACM Conference on Computer and Communications Security	8	no	breadth	field	international
 icdt	acm-ieee-symposium-on-logic-in-computer-science	ACM/IEEE Symposium on Logic in Computer Science	6	no	breadth	field	international
@@ -580,7 +583,7 @@ icml	iclr	ICLR	5	yes	depth	field	international
 icml	journal-of-machine-learning-research	Journal of Machine Learning Research	4	no	breadth	field	international
 icml	mlsys	MLSys	3	yes	depth	field	international
 icml	uai	UAI	3	yes	depth	field	international
-icra	iros	IROS	23	yes	depth	field	international
+icra	iros	IROS	35	yes	depth	field	international
 icra	corl	CoRL	9	yes	depth	field	international
 icra	rss	RSS	8	yes	depth	field	international
 icra	hri	HRI	5	yes	depth	field	international
@@ -663,10 +666,10 @@ imf-economic-review	journal-of-economic-literature	Journal of Economic Literatur
 imf-economic-review	journal-of-money-credit-and-banking	Journal of Money Credit and Banking	12	no	depth	field	international
 imf-economic-review	economic-policy	Economic Policy	6	no	depth	field	international
 infocom	sigcomm	SIGCOMM	30	yes	depth	field	international
-infocom	nsdi	NSDI	27	yes	depth	field	international
+infocom	nsdi	NSDI	26	yes	depth	field	international
 infocom	ieee-infocom	IEEE INFOCOM	19	no	breadth	field	international
+infocom	ieee-journal-on-selected-areas-in-communications	IEEE Journal on Selected Areas in Communications	12	no	breadth	field	international
 infocom	mobicom	MobiCom	12	yes	depth	field	international
-infocom	ieee-journal-on-selected-areas-in-communications	IEEE Journal on Selected Areas in Communications	10	no	breadth	field	international
 infocom	acm-mobicom	ACM MobiCom	2	no	breadth	field	international
 infocom	acm-sigcomm	ACM SIGCOMM	2	no	breadth	field	international
 infocom	mobisys	MobiSys	2	yes	depth	field	international
@@ -716,8 +719,8 @@ international-economic-review-cn	economic-problems	经济问题	2	no	breadth	fie
 international-economic-review-cn	international-economic-review	International Economic Review	2	yes	depth	field	international
 international-economics-and-trade-research	economic-problems	经济问题	2	no	breadth	field	china
 international-natural-language-generation-conference	acl	ACL	5	no	depth	field	international
+international-organization	american-political-science-review	American Political Science Review	5	no	depth	top-3 polisci	international
 international-organization	american-journal-of-political-science	American Journal of Political Science	4	no	depth	top-3 polisci	international
-international-organization	american-political-science-review	American Political Science Review	4	no	depth	top-3 polisci	international
 international-organization	journal-of-politics	Journal of Politics	4	no	depth	field	international
 international-semantic-web-conference	cikm	CIKM	3	yes	depth	field	international
 international-symposium-on-empirical-software-engineering-and-measurement	acm-symposium-on-virtual-reality-software-and-technology	ACM Symposium on Virtual Reality Software and Technology	2	yes	breadth	field	international
@@ -739,12 +742,12 @@ interspeech	acl	ACL	8	yes	depth	field	international
 interspeech	ieee-automatic-speech-recognition-and-understanding-workshop	IEEE Automatic Speech Recognition and Understanding Workshop	6	no	breadth	field	international
 interspeech	ieee-spoken-language-technology-workshop	IEEE Spoken Language Technology Workshop	6	no	breadth	field	international
 interspeech	neurips	NeurIPS	5	yes	depth	field	international
-ipsn	sensys	SenSys	58	yes	depth	field	international
+ipsn	sensys	SenSys	104	yes	depth	field	international
 ipsn	comparative-political-studies	Comparative Political Studies	35	no	depth	field	international
 ipsn	mobicom	MobiCom	14	yes	depth	field	international
 ipsn	mobisys	MobiSys	11	yes	depth	field	international
 ipsn	infocom	INFOCOM	10	yes	depth	field	international
-ipsn	acm-conference-on-computer-and-communications-security	ACM Conference on Computer and Communications Security	5	no	breadth	field	international
+ipsn	acm-conference-on-computer-and-communications-security	ACM Conference on Computer and Communications Security	4	no	breadth	field	international
 ipsn	nsdi	NSDI	3	yes	depth	field	international
 ipsn	icassp	ICASSP	2	yes	depth	field	international
 iros	icra	ICRA	33	yes	depth	field	international
@@ -754,9 +757,9 @@ iros	ieee-international-conference-on-automation-science-and-engineering	IEEE In
 iros	hri	HRI	4	yes	depth	field	international
 iros	ase	ASE	3	yes	depth	field	international
 iros	cvpr	CVPR	2	yes	depth	field	international
-isca	micro	MICRO	17	yes	depth	field	international
-isca	hpca	HPCA	12	yes	depth	field	international
-isca	asplos	ASPLOS	11	yes	depth	field	international
+isca	micro	MICRO	18	yes	depth	field	international
+isca	hpca	HPCA	13	yes	depth	field	international
+isca	asplos	ASPLOS	12	yes	depth	field	international
 issta	fse	FSE	15	yes	depth	field	international
 issta	icse	ICSE	13	yes	depth	field	international
 issta	cav	CAV	12	yes	depth	field	international
@@ -768,8 +771,8 @@ issta	tacas	TACAS	2	yes	depth	field	international
 issues-in-agricultural-economy	economic-problems	经济问题	9	yes	breadth	field	china
 issues-in-agricultural-economy	journal-of-agrotechnical-economics	农业技术经济	5	yes	breadth	field	china
 issues-in-agricultural-economy	rural-economy	农村经济	2	no	breadth	field	china
-itcs	stoc	STOC	27	yes	depth	field	international
-itcs	focs	FOCS	23	yes	depth	field	international
+itcs	stoc	STOC	30	yes	depth	field	international
+itcs	focs	FOCS	24	yes	depth	field	international
 itcs	soda	SODA	17	yes	depth	field	international
 itcs	acm-conference-on-computer-and-communications-security	ACM Conference on Computer and Communications Security	7	no	breadth	field	international
 itcs	icalp	ICALP	3	yes	depth	field	international
@@ -837,7 +840,7 @@ journal-of-econometrics	econometric-theory	Econometric Theory	5	yes	depth	field	
 journal-of-econometrics	journal-of-business-and-economic-statistics	Journal of Business and Economic Statistics	5	yes	depth	field	international
 journal-of-econometrics	quantitative-economics	Quantitative Economics	5	no	depth	field	international
 journal-of-economic-behavior-and-organization	games-and-economic-behavior	Games and Economic Behavior	11	no	depth	field	international
-journal-of-economic-behavior-and-organization	journal-of-economic-literature	Journal of Economic Literature	11	no	depth	field	international
+journal-of-economic-behavior-and-organization	journal-of-economic-literature	Journal of Economic Literature	8	no	depth	field	international
 journal-of-economic-behavior-and-organization	experimental-economics	Experimental Economics	5	no	depth	field	international
 journal-of-economic-behavior-and-organization	journal-of-economic-perspectives	Journal of Economic Perspectives	3	no	depth	field	international
 journal-of-economic-behavior-and-organization	management-science	Management Science	3	no	depth	FT50 / UTD24	international
@@ -846,22 +849,24 @@ journal-of-economic-geography	journal-of-urban-economics	Journal of Urban Econom
 journal-of-economic-geography	journal-of-international-economics	Journal of International Economics	11	no	depth	field	international
 journal-of-economic-geography	journal-of-economic-literature	Journal of Economic Literature	9	no	depth	field	international
 journal-of-economic-geography	siam-international-conference-on-data-mining	SIAM International Conference on Data Mining	7	no	breadth	field	international
+journal-of-economic-geography	american-economic-review	American Economic Review	2	no	breadth	field	international
 journal-of-economic-growth	journal-of-economic-literature	Journal of Economic Literature	10	no	depth	field	international
-journal-of-economic-literature	journal-of-economic-perspectives	Journal of Economic Perspectives	8	yes	depth	field	international
+journal-of-economic-literature	journal-of-economic-perspectives	Journal of Economic Perspectives	9	yes	depth	field	international
 journal-of-economic-literature	american-economic-review	American Economic Review	2	no	breadth	field	international
 journal-of-economic-literature	annual-review-of-economics	Annual Review of Economics	2	yes	depth	field	international
 journal-of-economic-perspectives	journal-of-economic-literature	Journal of Economic Literature	27	yes	depth	field	international
 journal-of-economic-perspectives	journal-of-political-economy	Journal of Political Economy	2	yes	depth	top-5 econ	international
 journal-of-economic-theory	quarterly-journal-of-economics	Quarterly Journal of Economics	4	no	depth	top-5 econ	international
-journal-of-educational-psychology	journal-of-economic-perspectives	Journal of Economic Perspectives	63	no	depth	field	international
+journal-of-economic-theory	journal-of-economic-literature	Journal of Economic Literature	2	no	depth	field	international
+journal-of-educational-psychology	journal-of-economic-perspectives	Journal of Economic Perspectives	65	no	depth	field	international
 journal-of-educational-psychology	american-educational-research-journal	American Educational Research Journal	2	no	depth	field	international
 journal-of-educational-psychology	review-of-educational-research	Review of Educational Research	2	no	depth	field	international
 journal-of-empirical-finance	journal-of-economic-literature	Journal of Economic Literature	2	no	depth	field	international
 journal-of-environmental-economics-and-management	economic-policy	Economic Policy	5	no	depth	field	international
+journal-of-environmental-economics-and-management	journal-of-economic-literature	Journal of Economic Literature	4	no	depth	field	international
 journal-of-environmental-economics-and-management	journal-of-public-economics	Journal of Public Economics	4	no	depth	field	international
 journal-of-environmental-economics-and-management	nature-climate-change	Nature Climate Change	3	no	breadth	field	international
 journal-of-environmental-economics-and-management	aej-economic-policy	AEJ Economic Policy	2	no	depth	field	international
-journal-of-environmental-economics-and-management	journal-of-economic-literature	Journal of Economic Literature	2	no	depth	field	international
 journal-of-finance	journal-of-financial-economics	Journal of Financial Economics	24	yes	depth	top-3 finance	international
 journal-of-finance	review-of-financial-studies	Review of Financial Studies	15	yes	depth	top-3 finance	international
 journal-of-finance-and-economics	journal-of-finance	Journal of Finance	7	no	depth	top-3 finance	international
@@ -883,7 +888,7 @@ journal-of-financial-research	management-review	管理评论	2	no	breadth	field	
 journal-of-geophysical-research-atmospheres	atmospheric-chemistry-and-physics	Atmospheric Chemistry and Physics	2	yes	breadth	field	international
 journal-of-health-economics	journal-of-public-economics	Journal of Public Economics	6	no	depth	field	international
 journal-of-health-economics	economic-policy	Economic Policy	5	no	depth	field	international
-journal-of-health-economics	journal-of-economic-literature	Journal of Economic Literature	4	no	depth	field	international
+journal-of-health-economics	journal-of-economic-literature	Journal of Economic Literature	5	no	depth	field	international
 journal-of-health-economics	the-english-historical-review	The English Historical Review	4	no	breadth	field	international
 journal-of-health-economics	aej-economic-policy	AEJ Economic Policy	2	no	depth	field	international
 journal-of-hepatology	hepatology	Hepatology	11	yes	breadth	field	international
@@ -909,11 +914,11 @@ journal-of-international-money-and-finance	journal-of-monetary-economics	Journal
 journal-of-international-money-and-finance	journal-of-international-economics	Journal of International Economics	21	no	depth	field	international
 journal-of-international-money-and-finance	journal-of-money-credit-and-banking	Journal of Money Credit and Banking	20	yes	depth	field	international
 journal-of-international-money-and-finance	journal-of-financial-economics	Journal of Financial Economics	19	yes	depth	top-3 finance	international
-journal-of-international-money-and-finance	journal-of-economic-literature	Journal of Economic Literature	12	no	depth	field	international
+journal-of-international-money-and-finance	journal-of-economic-literature	Journal of Economic Literature	11	no	depth	field	international
 journal-of-jiangxi-university-of-finance-and-economics	contemporary-finance-and-economics	当代财经	2	yes	breadth	field	china
 journal-of-labor-economics	american-economic-review	American Economic Review	9	no	breadth	field	international
 journal-of-labor-economics	comparative-political-studies	Comparative Political Studies	8	no	depth	field	international
-journal-of-law-and-economics	journal-of-law-economics-and-organization	Journal of Law Economics and Organization	22	yes	depth	field	international
+journal-of-law-and-economics	journal-of-law-economics-and-organization	Journal of Law Economics and Organization	20	yes	depth	field	international
 journal-of-law-and-economics	journal-of-public-economics	Journal of Public Economics	2	no	depth	field	international
 journal-of-law-economics-and-organization	journal-of-law-and-economics	Journal of Law and Economics	30	yes	depth	field	international
 journal-of-law-economics-and-organization	organization-science	Organization Science	9	no	depth	field	international
@@ -988,7 +993,7 @@ journal-of-risk-and-uncertainty	experimental-economics	Experimental Economics	14
 journal-of-risk-and-uncertainty	journal-of-economic-behavior-and-organization	Journal of Economic Behavior and Organization	13	no	depth	field	international
 journal-of-risk-and-uncertainty	management-science	Management Science	4	no	depth	FT50 / UTD24	international
 journal-of-risk-and-uncertainty	games-and-economic-behavior	Games and Economic Behavior	3	no	depth	field	international
-journal-of-risk-and-uncertainty	journal-of-economic-literature	Journal of Economic Literature	2	no	depth	field	international
+journal-of-risk-and-uncertainty	journal-of-economic-literature	Journal of Economic Literature	3	no	depth	field	international
 journal-of-shanxi-university-of-finance-and-economics	business-management-journal	经济管理	2	no	breadth	field	china
 journal-of-software	fse	FSE	3	no	depth	field	international
 journal-of-software	icse	ICSE	3	no	depth	field	international
@@ -1016,6 +1021,7 @@ journal-of-the-european-economic-association	european-economic-review	European E
 journal-of-the-european-economic-association	the-economic-journal	The Economic Journal	5	yes	depth	field	international
 journal-of-urban-economics	journal-of-economic-geography	Journal of Economic Geography	3	no	depth	field	international
 journal-of-urban-economics	journal-of-public-economics	Journal of Public Economics	3	no	depth	field	international
+journal-of-urban-economics	journal-of-economic-literature	Journal of Economic Literature	2	no	depth	field	international
 journal-of-urban-economics	the-journal-of-roman-studies	The Journal of Roman Studies	2	no	breadth	field	international
 journal-of-world-economy	journal-of-economic-literature	Journal of Economic Literature	4	no	depth	field	international
 journal-of-world-economy	economic-problems	经济问题	2	no	breadth	field	china
@@ -1173,9 +1179,9 @@ osdi	atc	ATC	22	yes	depth	field	international
 osdi	eurosys	EuroSys	8	yes	depth	field	international
 osdi	fast	FAST	8	yes	depth	field	international
 pacific-graphics	siggraph	SIGGRAPH	4	no	depth	field	international
-percom	sensys	SenSys	16	yes	depth	field	international
+percom	sensys	SenSys	18	yes	depth	field	international
 percom	mobicom	MobiCom	15	yes	depth	field	international
-percom	ipsn	IPSN	12	yes	depth	field	international
+percom	ipsn	IPSN	8	yes	depth	field	international
 percom	mobisys	MobiSys	6	yes	depth	field	international
 perspectives-on-psychological-science	psychological-science	Psychological Science	32	yes	depth	field	international
 perspectives-on-psychological-science	psychological-bulletin	Psychological Bulletin	10	yes	depth	flagship psych (review)	international
@@ -1204,16 +1210,16 @@ podc	osdi	OSDI	4	yes	depth	field	international
 podc	nsdi	NSDI	2	yes	depth	field	international
 podc	sigmod	SIGMOD	2	yes	depth	field	international
 pods	icdt	ICDT	34	yes	depth	field	international
-pods	sigmod	SIGMOD	28	yes	depth	field	international
+pods	sigmod	SIGMOD	32	yes	depth	field	international
 pods	vldb	VLDB	13	yes	depth	field	international
 pods	icde	ICDE	10	yes	depth	field	international
 pods	acm-ieee-symposium-on-logic-in-computer-science	ACM/IEEE Symposium on Logic in Computer Science	9	no	breadth	field	international
 pods	acm-conference-on-computer-and-communications-security	ACM Conference on Computer and Communications Security	4	no	breadth	field	international
 pods	edbt	EDBT	4	yes	depth	field	international
 pods	icalp	ICALP	4	yes	depth	field	international
+popl	pldi	PLDI	9	yes	depth	field	international
 popl	acm-ieee-symposium-on-logic-in-computer-science	ACM/IEEE Symposium on Logic in Computer Science	8	no	breadth	field	international
 popl	oopsla	OOPSLA	8	yes	depth	field	international
-popl	pldi	PLDI	8	yes	depth	field	international
 popl	acm-sigplan-international-conference-on-functional-programming	ACM SIGPLAN International Conference on Functional Programming	6	no	breadth	field	international
 popl	cav	CAV	6	yes	depth	field	international
 popl	tacas	TACAS	2	yes	depth	field	international
@@ -1221,7 +1227,7 @@ population-and-development-review	demography	Demography	11	yes	depth	field	inter
 ppopp	pldi	PLDI	26	yes	depth	field	international
 ppopp	popl	POPL	18	yes	depth	field	international
 ppopp	asplos	ASPLOS	17	yes	depth	field	international
-ppopp	hpca	HPCA	16	yes	depth	field	international
+ppopp	hpca	HPCA	15	yes	depth	field	international
 ppopp	acm-conference-on-computer-and-communications-security	ACM Conference on Computer and Communications Security	4	no	breadth	field	international
 ppopp	oopsla	OOPSLA	3	yes	depth	field	international
 privacy-enhancing-technologies-symposium	annual-computer-security-applications-conference	Annual Computer Security Applications Conference	4	yes	breadth	field	international
@@ -1264,12 +1270,11 @@ research-policy	strategic-management-journal	Strategic Management Journal	13	no	
 research-policy	management-science	Management Science	3	no	depth	FT50 / UTD24	international
 research-policy	journal-of-business-venturing	Journal of Business Venturing	2	no	depth	field	international
 research-policy	journal-of-economic-literature	Journal of Economic Literature	2	no	depth	field	international
-review-of-accounting-studies	journal-of-accounting-research	Journal of Accounting Research	17	yes	depth	top-3 accounting	international
+review-of-accounting-studies	journal-of-accounting-research	Journal of Accounting Research	16	yes	depth	top-3 accounting	international
 review-of-accounting-studies	the-accounting-review	The Accounting Review	16	yes	depth	top-3 accounting	international
 review-of-accounting-studies	contemporary-accounting-research	Contemporary Accounting Research	14	yes	depth	field	international
 review-of-accounting-studies	accounting-research	Accounting Research	4	yes	depth	field	china
 review-of-accounting-studies	journal-of-accounting-and-economics	Journal of Accounting and Economics	2	yes	depth	top-3 accounting	international
-review-of-accounting-studies	journal-of-economic-literature	Journal of Economic Literature	2	no	depth	field	international
 review-of-economic-studies	american-economic-review	American Economic Review	9	no	breadth	field	international
 review-of-economic-studies	econometrica	Econometrica	6	no	depth	top-5 econ	international
 review-of-economic-studies	quarterly-journal-of-economics	Quarterly Journal of Economics	5	yes	depth	top-5 econ	international
@@ -1322,6 +1327,7 @@ sensys	ipsn	IPSN	19	yes	depth	field	international
 sensys	mobicom	MobiCom	13	yes	depth	field	international
 sensys	mobisys	MobiSys	5	yes	depth	field	international
 sensys	nsdi	NSDI	4	yes	depth	field	international
+sensys	comparative-political-studies	Comparative Political Studies	3	no	depth	field	international
 sensys	osdi	OSDI	2	yes	depth	field	international
 siam-international-conference-on-data-mining	kdd	KDD	5	no	depth	field	international
 siam-international-conference-on-data-mining	icdm	ICDM	4	no	depth	field	international
@@ -1352,7 +1358,7 @@ sigir	acm-sigir-conference-on-human-information-interaction-and-retrieval	ACM SI
 sigir	recsys	RecSys	4	yes	depth	field	international
 sigir	emnlp	EMNLP	3	yes	depth	field	international
 sigir	iclr	ICLR	3	yes	depth	field	international
-sigmetrics	imc	IMC	18	yes	depth	field	international
+sigmetrics	imc	IMC	19	yes	depth	field	international
 sigmetrics	nsdi	NSDI	18	yes	depth	field	international
 sigmetrics	acm-sigmetrics	ACM SIGMETRICS	16	no	breadth	field	international
 sigmetrics	sigcomm	SIGCOMM	12	yes	depth	field	international
@@ -1387,14 +1393,14 @@ sociological-methods-and-research	american-sociological-review	American Sociolog
 sociological-theory	american-journal-of-sociology	American Journal of Sociology	25	yes	depth	top-3 sociology	international
 sociological-theory	american-sociological-review	American Sociological Review	25	yes	depth	top-3 sociology	international
 sociological-theory	annual-review-of-sociology	Annual Review of Sociology	2	yes	depth	field	international
-soda	stoc	STOC	22	yes	depth	field	international
-soda	focs	FOCS	14	yes	depth	field	international
-soda	itcs	ITCS	11	yes	depth	field	international
+soda	stoc	STOC	23	yes	depth	field	international
+soda	focs	FOCS	16	yes	depth	field	international
+soda	itcs	ITCS	12	yes	depth	field	international
 soda	icalp	ICALP	9	yes	depth	field	international
 soda	podc	PODC	2	yes	depth	field	international
 soft-science	china-soft-science	中国软科学	2	yes	breadth	field	china
 soft-science	management-science-cn	管理科学	2	no	breadth	field	china
-sosp	osdi	OSDI	25	yes	depth	field	international
+sosp	osdi	OSDI	24	yes	depth	field	international
 sosp	atc	ATC	13	yes	depth	field	international
 sosp	eurosys	EuroSys	10	yes	depth	field	international
 sosp	nsdi	NSDI	8	yes	depth	field	international
@@ -1405,7 +1411,7 @@ sosp	vldb	VLDB	3	yes	depth	field	international
 starsem-conference-on-computational-semantics	acl	ACL	6	no	depth	field	international
 starsem-conference-on-computational-semantics	international-natural-language-generation-conference	International Natural Language Generation Conference	3	yes	breadth	field	international
 starsem-conference-on-computational-semantics	emnlp	EMNLP	2	no	depth	field	international
-stoc	focs	FOCS	34	yes	depth	field	international
+stoc	focs	FOCS	37	yes	depth	field	international
 stoc	soda	SODA	14	yes	depth	field	international
 stoc	itcs	ITCS	5	yes	depth	field	international
 stoc	colt	COLT	3	yes	depth	field	international
@@ -1452,16 +1458,16 @@ the-lancet-psychiatry	jama	JAMA	2	yes	depth	field	international
 the-lancet-public-health	the-lancet	The Lancet	10	yes	breadth	field	international
 the-lancet-respiratory-medicine	the-lancet	The Lancet	9	yes	breadth	field	international
 the-plant-cell	the-plant-journal	The Plant Journal	2	no	breadth	field	international
-the-web-conference	kdd	KDD	15	yes	depth	field	international
+the-web-conference	kdd	KDD	14	yes	depth	field	international
 the-web-conference	sigir	SIGIR	14	yes	depth	field	international
 the-web-conference	wsdm	WSDM	12	yes	depth	field	international
 the-web-conference	cikm	CIKM	9	yes	depth	field	international
-uai	aistats	AISTATS	20	yes	depth	field	international
-uai	icml	ICML	11	yes	depth	field	international
-uai	neurips	NeurIPS	11	yes	depth	field	international
-uai	colt	COLT	6	yes	depth	field	international
-uai	journal-of-machine-learning-research	Journal of Machine Learning Research	3	no	breadth	field	international
-uai	iclr	ICLR	2	yes	depth	field	international
+uai	aistats	AISTATS	21	yes	depth	field	international
+uai	icml	ICML	12	yes	depth	field	international
+uai	neurips	NeurIPS	12	yes	depth	field	international
+uai	colt	COLT	7	yes	depth	field	international
+uai	journal-of-machine-learning-research	Journal of Machine Learning Research	4	no	breadth	field	international
+uai	iclr	ICLR	3	yes	depth	field	international
 uist	chi	CHI	16	yes	depth	field	international
 uist	cscw	CSCW	7	yes	depth	field	international
 uist	acm-conference-on-intelligent-user-interfaces	ACM Conference on Intelligent User Interfaces	5	no	breadth	field	international
@@ -1494,12 +1500,12 @@ vldb	nsdi	NSDI	2	yes	depth	field	international
 wacv	cvpr	CVPR	16	yes	depth	field	international
 wacv	eccv	ECCV	12	yes	depth	field	international
 wacv	iccv	ICCV	12	yes	depth	field	international
+wacv	neurips	NeurIPS	3	yes	depth	field	international
 wacv	aistats	AISTATS	2	yes	depth	field	international
 wacv	icml	ICML	2	yes	depth	field	international
-wacv	neurips	NeurIPS	2	yes	depth	field	international
 world-bank-economic-review	journal-of-development-economics	Journal of Development Economics	23	yes	depth	field	international
 world-bank-economic-review	world-development	World Development	17	no	depth	field	international
-world-bank-economic-review	journal-of-economic-literature	Journal of Economic Literature	4	no	depth	field	international
+world-bank-economic-review	journal-of-economic-literature	Journal of Economic Literature	5	no	depth	field	international
 world-development	journal-of-development-economics	Journal of Development Economics	20	no	depth	field	international
 world-development	world-bank-economic-review	World Bank Economic Review	12	no	depth	field	international
 world-politics	journal-of-politics	Journal of Politics	11	yes	depth	field	international

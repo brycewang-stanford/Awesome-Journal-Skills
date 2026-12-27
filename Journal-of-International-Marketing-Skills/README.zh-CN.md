@@ -6,7 +6,7 @@
 
 面向 **Journal of International Marketing（JIM）** 投稿的 12 个 agent skills。JIM 是美国营销学会（AMA）旗下、由 SAGE 出版的国际营销领域顶级专业期刊（季刊）。本包围绕 JIM 的核心门槛设计：**国际维度必须是论文的理论引擎**，而不是样本标签——需要多国数据、完整的**测量不变性**（measurement invariance）证据链，以及跨境经营企业可以执行的管理启示。它帮助稿件区别于 JIBS、Journal of Marketing 与 International Marketing Review，并预先规避 JIM 的典型 desk-reject 模式（单一国家数据贴"国际"标签、用文化事后解释结果、跨文化量表未做不变性检验）。
 
-**官方依据核验日期：2026-07-16**（投稿前请复核易变细节）：见 [`resources/official-source-map.md`](resources/official-source-map.md)。
+**官方依据核验日期：2026-12-27**（投稿前请复核易变细节）：见 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## 为什么需要单独的技能栈？
 
@@ -16,7 +16,7 @@
 | 等价性门槛 | 多国量表需要翻译规程与 configural→metric→scalar 不变性阶梯，之后才允许跨国比较 |
 | 双重贡献 | 对国际营销理论的增量 **加上** 跨境企业可执行的决策规则 |
 | 硬性格式上限 | 全文（含图表、参考文献、附录）不超过 50 页；摘要 200 词、第三人称；ScholarOne 双匿名两文件投稿 |
-| 来源纪律 | 易变流程事实标注核验日期（2026-07-16）或明确写"以官网为准" |
+| 来源纪律 | 易变流程事实标注核验日期（2026-12-27）或明确写"以官网为准" |
 
 ## 快速开始
 
@@ -53,7 +53,7 @@ jim-workflow → jim-topic-selection → jim-theory-development → jim-literatu
 ## 资源
 
 - [`resources/README.md`](resources/README.md) — 资源索引
-- [`resources/official-source-map.md`](resources/official-source-map.md) — 官方 AMA/SAGE 链接与易变事实台账（核验于 2026-07-16）
+- [`resources/official-source-map.md`](resources/official-source-map.md) — 官方 AMA/SAGE 链接与易变事实台账（核验于 2026-12-27）
 - [`resources/external_tools.md`](resources/external_tools.md) — 国家层数据、多国样本面板与不变性/多层模型软件
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) — 12 篇经典文献（标注真实发表期刊）
 - [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) — JIM 式引言改写示例（虚构）

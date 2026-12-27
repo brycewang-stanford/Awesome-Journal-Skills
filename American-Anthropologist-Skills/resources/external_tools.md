@@ -74,7 +74,7 @@ constraints override convenience** — see
 - Reference managers: Zotero, BibTeX/BibLaTeX, EndNote — format to **Chicago Manual of Style
   author-date**; AA accepts **free-format** at first submission but keep one consistent style and
   include **DOIs**
-- Typesetting: Word or LaTeX (TeX Live / MacTeX, Overleaf); prepare an **anonymized** manuscript
+- Typesetting: AA asks for a **Word document** (convert any LaTeX draft before upload); prepare an **anonymized** manuscript
   (no identifying metadata, anonymized **file name**, no obvious self-references) plus a separate title page
 - Include the **200-word abstract**; ORCID is required for AAA journals
 
@@ -84,7 +84,7 @@ constraints override convenience** — see
 | Submission portal | **Research Exchange** for new manuscripts since 15 Apr 2025 |
 | Owner / publisher | **AAA** / **Wiley** |
 | Review model | **Anonymous** — anonymize the manuscript and **file name**; ethics of care |
-| Sections | Research Articles · Vital Topics Forums · World / Public / Multimodal Anthropologies · Essays · Commentaries · Interviews · Review Essays · Book Reviews |
+| Sections | Research Articles · Vital Topics Forums (proposals currently not accepted) · World / Public / Multimodal Anthropologies · Essays · Commentaries · Interviews · Review Essays · Book Reviews |
 | Length | Research Articles **≤ 8,000 words** (extendable ~10,500 on acceptance); abstract **200 words** |
 | Fee | **None** for submission/publication; OnlineOpen APC **USD 3,570** if choosing open access |
 | Ethics & data | AAA *Principles of Professional Responsibility*; Wiley ACT lists no AA-specific data-sharing tier; consent/heritage central |

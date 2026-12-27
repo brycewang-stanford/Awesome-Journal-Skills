@@ -1,12 +1,10 @@
 # External Tools - POPL
 
-Access date: 2026-07-08
+Access date: 2026-07-08; POPL 2027 pages re-read directly 2026-12-27
 
 Open the current cycle's pages before acting on anything below; POPL re-decides its
-mechanics every edition, and the 2027 deadline (July 9, 2026 AoE) sat one day after
-this file's check date. Direct fetches of the sigplan.org sites returned 403 in the
-verification environment — if that happens, read the same URLs through a search
-engine's rendering and cross-check the ACM DL and dblp, as documented in
+mechanics every edition. The 2027 deadline (July 9, 2026 AoE) has passed and no POPL 2028
+site existed on 2026-12-27. How each source was read is recorded in
 [`official-source-map.md`](official-source-map.md).
 
 ## Official venue surfaces
@@ -15,6 +13,7 @@ engine's rendering and cross-check the ACM DL and dblp, as documented in
 - POPL 2027 site (54th edition, Mexico City, Jan 10-16, 2027): https://popl27.sigplan.org/
 - POPL 2027 important dates: https://popl27.sigplan.org/dates
 - POPL 2027 HotCRP submission: https://popl27.hotcrp.com
+- POPL 2027 artifact evaluation: https://popl27.sigplan.org/track/POPL-2027-artifact-evaluation
 - POPL series index: https://conf.researchr.org/series/POPL
 - POPL 2026 artifact evaluation (badge criteria, proof-artifact rules): https://popl26.sigplan.org/track/POPL-2026-artifact-evaluation
 - PACMPL journal home (Gold OA, APC terms): https://dl.acm.org/journal/pacmpl
@@ -41,8 +40,8 @@ engine's rendering and cross-check the ACM DL and dblp, as documented in
 
 ## Do not infer
 
-- Do not project POPL 2027's July 9 deadline onto POPL 2028, and do not guess the
-  author-response window or revision deadline — both were unrendered at check time.
+- Do not project POPL 2027's July 9 deadline or its response window and
+  revision dates onto POPL 2028.
 - Do not assume badge wording, page caps, or double-blind mechanics carry over
   between editions; the 2023 shift from lightweight to full double-blind is the
   standing proof that POPL changes structural rules.

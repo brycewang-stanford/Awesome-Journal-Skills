@@ -7,7 +7,7 @@ description: Use when handling research ethics, consent, community accountabilit
 
 At CA, "transparency" is not primarily a reproducibility package — it is **research ethics and
 accountability** toward the people and communities anthropologists work with. The single most important
-rule: **protecting people can override sharing data.** Because Major Articles receive the **CA✩
+rule: **protecting people can override sharing data.** Because Major Articles can receive the **CA✩
 Treatment**, an unresolved ethics problem will be exposed to international, signed Comment — design
 ethics in from the start (run this skill early *and* before submission). CA also requires **assignment of
 copyright to the Wenner-Gren Foundation** for major articles, reports, forums, discussion items, and
@@ -53,7 +53,7 @@ commentaries — factor that into any data/material reuse plan.
 
 - Share what you ethically can (codebooks, non-sensitive materials, analysis details for quantitative
   subfields) and **document why** sensitive data are withheld, with an access/contact path where
-  appropriate. Follow any UChicago Press / Editorial Manager data-availability prompt at upload.
+  appropriate. CA's Instructions state no data-availability requirement; follow any UChicago Press / Editorial Manager data-availability prompt at upload.
 - For biological/archaeological quantitative work, normal reproducibility hygiene applies: documented
   procedures, pinned versions, seeds — *subject to* the ethics constraints above. Sharing never trumps
   consent or community harm.

@@ -30,7 +30,7 @@ NEJM imposes clinical constraints that differ materially from basic-science jour
 | Abstract                  | **Structured ≤250 words**: Background/Methods/Results/Conclusions, with NCT number + funding | Unstructured abstracts are off-style       |
 | Statistics                | **CIs over bare P**; ITT primary; absolute risk + NNT         | Relative-risk-only / P-only reporting is flagged            |
 | Display items             | Table 1 (no baseline P values); Kaplan–Meier with numbers-at-risk; forest plots | Wrong conventions read as inexperience       |
-| Ethics & integrity        | IRB + consent; **ICMJE disclosures + data-sharing statement** | Missing disclosures/data-sharing block submission           |
+| Ethics & integrity        | IRB + consent; **ICMJE disclosures**; data-sharing statement for trials    | Trials without registration or a data-sharing statement do not meet policy |
 | References                | **Vancouver / ICMJE** numbered, six authors then et al.       | Author–date style must be converted                         |
 | Over-claiming / causation | A top rejection reason; causal claims on observational data flagged | Conclusions must be calibrated to the design          |
 

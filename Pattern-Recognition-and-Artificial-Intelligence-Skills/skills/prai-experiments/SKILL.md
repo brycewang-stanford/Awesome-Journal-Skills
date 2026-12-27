@@ -7,7 +7,7 @@ description: 在为《模式识别与人工智能》(Pattern Recognition and Art
 
 本技能把《模式识别与人工智能》(Pattern Recognition and Artificial Intelligence, PR&AI) 论文的实证
 部分落到可执行清单。本刊聚焦模式识别与机器学习，外审对实验严谨性要求高：公平基线、统计口径、消融、
-开销缺一易被质疑。事实核验日期 2026-07-09，见 `resources/official-source-map.md`。
+开销缺一易被质疑。事实核验日期 2026-12-27，见 `resources/official-source-map.md`。
 
 ## 一、从主张到 RQ
 

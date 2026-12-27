@@ -1,6 +1,6 @@
 # Advanced Materials — Pre-Submission Checklist
 
-> Verify all volatile specifics (page/word limits per article type, figure DPI/format,
+> Verify all volatile specifics (length guidance per article type, figure DPI/format,
 > TOC-graphic spec, submission portal, APC, required declarations) on the official Wiley
 > Advanced Materials author page before submitting.
 
@@ -12,20 +12,20 @@
 
 ## 2. Article type and length
 
-- [ ] Correct type chosen: Communication (~4 typeset pages) or Research Article (~10 typeset pages)
-- [ ] Length measured as typeset pages in the Wiley template, not manuscript pages
-- [ ] Display items (figures, schemes, tables) counted together with text
+- [ ] Correct type chosen: Research Article, Review, Perspective, or Correspondence ("Communication" is no longer listed)
+- [ ] Research Article: typically ~3000–8000 words in its entirety; longer only if the science justifies it
+- [ ] Display items (figures, schemes, tables): typically 3–8
 - [ ] No double-column figure unless the data require it
-- [ ] Communication: opening paragraph serves as the abstract
-- [ ] Research Article: short abstract (~200 words) + 3–7 keywords
+- [ ] Abstract of at most 200 words, present tense, no references
+- [ ] 3–7 keywords
 
 ## 3. Format and nomenclature
 
-- [ ] Prepared in the Wiley Advanced Materials template / accepted format
+- [ ] Free-format submission: editable file, or a single PDF generated from LaTeX (template encouraged)
 - [ ] SI units; consistent significant figures; number–unit spacing
 - [ ] Every abbreviation, chemical formula, and sample name defined and consistent across text/figures/SI
-- [ ] One English variant (British or American) used consistently
-- [ ] References in current Wiley Advanced Materials style
+- [ ] American English throughout (required)
+- [ ] References complete and in one consistent style (numbered in square brackets preferred; full article titles)
 
 ## 4. Science and characterization
 
@@ -35,6 +35,8 @@
 - [ ] Device metrics report full measurement protocol (area, conditions, scan rate)
 - [ ] Headline number carries sample count and spread (n, mean ± s.d.)
 - [ ] Experimental Section is reproducible (bulky detail in the SI, cited)
+- [ ] "Statistical Analysis" sub-section closes the Experimental Section
+- [ ] Composition of every central material disclosed; Data Reporting Checklist completed if one applies
 
 ## 5. Figures and TOC graphic
 
@@ -44,7 +46,7 @@
 - [ ] Consistent sample/condition color-coding across figures
 - [ ] Legible at two-column print size; color-blind-safe and grayscale-distinguishable
 - [ ] Figures at Wiley's required resolution/format (vector line art; high-DPI raster)
-- [ ] TOC graphic + blurb prepared to spec
+- [ ] TOC entry: 50–60 words of third-person text + image 55 mm × 50 mm or 110 mm × 20 mm
 
 ## 6. Supporting Information
 
@@ -61,7 +63,7 @@
 - [ ] All figure files at production resolution/format
 - [ ] Supporting Information file (separate, labeled)
 - [ ] TOC graphic + blurb
-- [ ] Cover letter (argues advance + broad impact)
+- [ ] Cover letter (argues advance + broad impact; reports any earlier rejection by the journal)
 - [ ] Bibliography / reference file as required
 
 ## 8. Metadata, authors, and integrity
@@ -69,13 +71,14 @@
 - [ ] Title / abstract / author list consistent with the manuscript
 - [ ] ORCID provided as required (corresponding author at minimum)
 - [ ] Affiliations and corresponding-author contact correct
-- [ ] Funding and CRediT contributions recorded if required
+- [ ] Funding statement with grant numbers on the title page / in the Acknowledgements
 - [ ] All authors meet criteria and approved submission
 - [ ] Originality / not-under-consideration-elsewhere confirmed
 - [ ] Prior preprint (ChemRxiv / arXiv) disclosed
 - [ ] Competing-interest statement present
 - [ ] Ethics / biosafety statements if biomaterials or animal/human-derived samples involved
-- [ ] Data-availability statement present
+- [ ] Data-availability statement present (required)
+- [ ] Generative-AI use, if any, disclosed in detail; no AI-generated images
 
 ## 9. Referees
 

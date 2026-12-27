@@ -8,8 +8,10 @@ description: Use when handling data documentation, sharing, and spatial-data eth
 The Annals (Taylor & Francis, for the AAG) follows publisher and disciplinary norms for **data
 availability and research integrity** rather than (as at some journals) a mandatory, editor-run
 replication check before publication. The right posture is: **document spatial-data provenance
-thoroughly, share what you ethically can, and protect location privacy.** Confirm the current data-
-availability / sharing policy on the Taylor & Francis journal page (检索于 2026-06；以官网为准).
+thoroughly, share what you ethically can, and protect location privacy.** The journal applies the
+**Taylor & Francis Basic Data Sharing Policy**: sharing, repository deposit and a data-availability
+statement are **encouraged**, and ScholarOne asks whether a dataset is associated with the paper
+(Instructions for Authors, 2024-03-15 archive copy, read 2026-12-27; re-check live).
 
 ## When to trigger
 

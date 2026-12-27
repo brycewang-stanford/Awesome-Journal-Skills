@@ -31,7 +31,7 @@ Write the introduction and abstract **last**, after results stabilize, so the pr
 
 ## Abstract and section discipline
 
-- **Abstract:** state question, framework, method, key finding (with magnitude), and the managerial implication — a compact arc, not a method recital. Follow JAMS/Springer length and structure conventions (typically ~200–250 words; structured per house convention — 检索于 2026-06；以官网为准).
+- **Abstract:** state question, framework, method, key finding (with magnitude), and the managerial implication — a compact arc, not a method recital. Keep it to **150 words at most** (Instructions for Authors, re-verified 2026-12-27); no structured abstract is asked for.
 - **Hypotheses:** number them, state them as testable sentences, and keep the wording identical across intro, model figure, hypotheses section, and results.
 - **Discussion:** lead with the theoretical contribution, then a substantive **managerial implications** subsection that names decisions and magnitudes (JAMS readers expect this section to be real), then limitations and future research.
 - **Construct consistency:** one name per construct throughout; do not let a construct drift between synonyms.

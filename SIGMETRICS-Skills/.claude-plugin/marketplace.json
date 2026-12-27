@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "sigmetrics-skills",
   "version": "1.2.0",
-  "description": "Depth pack for ACM SIGMETRICS manuscript routing, the three-cycle rolling POMACS model, hybrid conference-journal review with one-shot revision and shepherding, double-anonymous acmsmall submission, performance-evaluation evidence, and ACM artifact badging.",
+  "description": "Depth pack for ACM SIGMETRICS manuscript routing, the three-cycle rolling POMACS model, hybrid conference-journal review with a Resubmit outcome and shepherding, double-anonymous acmsmall submission, performance-evaluation evidence, and ACM artifact badging.",
   "owner": {
     "name": "Bryce Wang",
     "email": "brycew6m@stanford.edu"
@@ -27,7 +27,7 @@
         "sigmetrics",
         "pomacs",
         "performance-evaluation",
-        "one-shot-revision",
+        "resubmit-decision",
         "queueing-theory",
         "artifact-evaluation"
       ],

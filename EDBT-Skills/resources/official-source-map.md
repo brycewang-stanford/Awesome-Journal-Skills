@@ -1,110 +1,162 @@
 # Official Source Map - EDBT
 
-Access date: 2026-07-09
+Access date: 2026-12-27 (**re-verified 2026-12-27** against the EDBT 2027 host site, the EDBT
+Association site and OpenProceedings; rows with an older date were not re-read)
 
 This map records the official and cross-check sources used for EDBT-specific facts in this pack.
 EDBT is the **International Conference on Extending Database Technology** — the European database-
 systems flagship, held jointly with **ICDT** (its database-theory sibling) and published
 **open-access on OpenProceedings.org** rather than in the ACM Digital Library or IEEE Xplore.
-Its defining mechanic is a **multiple-cycle rolling submission model** (three cycles per year since
-2022), each carrying an in-cycle **revise-and-resubmit** round. Reopen the current EDBT/ICDT host
-site's research call, the Important Dates page, the OpenProceedings volume page, and the EDBT
-Association pages before giving submission-ready advice.
+Its defining mechanic is a **multiple-cycle submission model** (three cycles per year since 2022),
+each carrying an in-cycle **revise-and-resubmit** round. Reopen the current EDBT/ICDT host site's
+research call, the Important Dates page, the OpenProceedings volume page, and the EDBT Association
+pages before giving submission-ready advice.
+
+**State of play on 2026-12-27:** all three EDBT 2027 submission deadlines have passed; cycle 3 is
+in its revision phase (revised papers due 4 January 2027). No EDBT 2028 site or call was found
+(`edbticdt2028.github.io` returned 404), so there is no live EDBT submission deadline to quote.
+Do not project the 2027 dates forward.
 
 ## Access method note
 
-Direct fetches of `edbticdt2026.github.io`, `edbt.org`, and `openproceedings.org` returned
-**HTTP 403** from the verification gateway on 2026-07-09 (WebFetch of the EDBT 2026 research CFP
-returned 403 Forbidden). Official pages were therefore read through **search-engine renderings of
-the exact URLs** and cross-checked against the OpenProceedings.org volume tables of contents, the
-EDBT Association site (`edbt.org`), dblp, WikiCFP, and the co-located ICDT call on
-`databasetheory.org`. Facts that could not be pinned to at least two independent surfaces are
-labeled **待核实**. Do not confuse EDBT (databases) with unrelated acronyms such as EDTM (IEEE
-Electron Devices Technology and Manufacturing); no fact here derives from any non-database venue.
+On 2026-12-27 `edbticdt2027.github.io`, `edbticdt2026.github.io`, `edbt.org` and the
+`openproceedings.org` volume page all answered **direct fetches with HTTP 200** (the 403 recorded on
+2026-07-09 no longer applies). The 2027 host site is a shell that loads fragments: the address
+`?contents=EDBT_CFP.html` displays `contents/EDBT_CFP.html`, and it was the fragment that was read.
+The submission template was read from the ZIP linked in the 2027 call. The bare
+`openproceedings.org` home page returned only a "Preview" stub, so platform facts come from the
+volume page. Do not confuse EDBT (databases) with unrelated acronyms such as EDTM (IEEE Electron
+Devices Technology and Manufacturing); no fact here derives from any non-database venue.
 
 ## Primary official sources
 
 | # | Source URL | What it verifies | Access date |
 |---|---|---|---|
-| 1 | https://edbticdt2026.github.io/ | EDBT/ICDT 2026 Joint Conference: 29th EDBT, Tampere, Finland, 24-27 March 2026 | 2026-07-09 |
-| 2 | https://edbticdt2026.github.io/?contents=EDBT_CFP.html | EDBT 2026 Research Track call (identity, cycles, OpenProceedings publication) — read via rendering; 403 on direct fetch | 2026-07-09 |
-| 3 | https://edbticdt2026.github.io/?contents=call_for_IAP.html | EDBT 2026 Industrial and Application Track existence | 2026-07-09 |
-| 4 | https://edbt.org/ | EDBT Association: three submission/publication cycles since 2022; Microsoft CMT review; 12-month resubmission ban; publication timeline (Jul/Nov/Mar) | 2026-07-09 |
-| 5 | https://openproceedings.org/ | OpenProceedings.org: open-access platform started by ICDT and EDBT; CC-BY-NC-ND, ISBN per volume, DBLP/Scholar/SCOPUS indexing | 2026-07-09 |
-| 6 | https://openproceedings.org/html/pages/2026_edbt.html | OpenProceedings EDBT 2026 (29th) proceedings volume page | 2026-07-09 |
-| 7 | https://conferences.inf.ed.ac.uk/edbticdt2022/contents/EDBT_CFP.html | EDBT 2022 research CFP: Regular & Experiments-&-Analysis ≤12 pages + unlimited references; Vision ≤6 pages; the five-step cycle timeline (submit → author feedback → accept/revise/reject → revision → accept/reject) | 2026-07-09 |
-| 8 | http://www.wikicfp.com/cfp/program?id=830 | EDBT series cycle deadlines; EDBT 2027 cycle deadlines 4 Feb 2026 / 10 Jun 2026 / 7 Oct 2026 | 2026-07-09 |
-| 9 | https://dblp.org/db/conf/edbt/index.html | EDBT proceedings series and the EDBT 2026 (29th) Tampere volume for edition number and exemplar verification | 2026-07-09 |
-| 10 | https://databasetheory.org/node/152 + https://easychair.org/cfp/ICDT2026 | ICDT 2026 co-located theory call — the boundary between EDBT (systems/applied) and ICDT (theory) | 2026-07-09 |
+| 1 | https://edbticdt2027.github.io/ | EDBT/ICDT 2027: 30th EDBT, Lille, France, 6-9 April 2027; news items | 2026-12-27 (direct) |
+| 2 | https://edbticdt2027.github.io/?contents=EDBT_CFP.html | EDBT 2027 research call: paper types, page limits, template, non-anonymous submission, artifacts, COI, submission cap, resubmission rule, all three cycles | 2026-12-27 (direct) |
+| 3 | https://edbticdt2027.github.io/?contents=important_dates.html | Every EDBT 2027 and ICDT 2027 date used here | 2026-12-27 (direct) |
+| 4 | https://edbticdt2027.github.io/?contents=EDBT_Reviewer_Guidelines.html | Purpose of author feedback, one-month revision, acceptance rule after revision, shepherding, reviewer AI rule | 2026-12-27 (direct) |
+| 5 | https://edbticdt2027.github.io/?contents=guidelines-for-scientific-misconduct.html | Generative-AI authorship and disclosure rule; misconduct penalties | 2026-12-27 (direct) |
+| 6 | https://edbticdt2027.github.io/?contents=conference_officers.html | EDBT/ICDT 2027 chairs | 2026-12-27 (direct) |
+| 7 | https://edbticdt2027.github.io/?contents=call_for_IAP.html , https://edbticdt2027.github.io/?contents=call_for_demos.html , https://edbticdt2027.github.io/?contents=call_for_tutorials.html | Industrial & Application, Demo and Tutorial tracks 2027 | 2026-12-27 (direct) |
+| 8 | https://drive.google.com/file/d/1dtNEVPLPNTlKm1_agOxlHWuQK-Szd8Lo/view | The EDBT 2027 LaTeX template ZIP linked from source 2: modified ACM `sigconf`, A4, ACM-Reference-Format, CC BY-NC-ND footer | 2026-12-27 (direct download) |
+| 9 | https://edbt.org/ | EDBT Association: three cycles since 2022; 12-month resubmission ban; past editions, chairs, Test-of-Time Award | 2026-12-27 (direct) |
+| 10 | https://openproceedings.org/html/pages/2027_edbt.html | EDBT 2027 proceedings, Volume 30: numbers, dates, ISBNs, licence | 2026-12-27 (direct) |
+| 11 | https://edbticdt2026.github.io/?contents=EDBT_CFP.html | EDBT 2026 research call: same page limits, artifact rule, and all three cycles presented at the same edition | 2026-12-27 (direct) |
+| 12 | https://conferences.inf.ed.ac.uk/edbticdt2022/contents/EDBT_CFP.html | EDBT 2022 research call (historical) | 2026-07-09 |
+| 13 | https://dblp.org/db/conf/edbt/index.html | EDBT proceedings series; exemplar verification | 2026-07-09 |
+| 14 | https://databasetheory.org/node/152 + https://easychair.org/cfp/ICDT2026 | ICDT 2026 co-located theory call — the boundary between EDBT (systems/applied) and ICDT (theory) | 2026-07-09 |
 
-## Verified 2026/2027 facts used in skills
+## Verified EDBT 2027 research-track facts
 
-- **EDBT 2026 is the 29th International Conference on Extending Database Technology**, held as the
-  **EDBT/ICDT 2026 Joint Conference** in **Tampere, Finland, 24-27 March 2026**, organized by
-  Tampere University (sources 1, 6, 9; Tampere University news). As of the 2026-07-09 access date
-  this edition has already been held, so the live *next* research target is the EDBT 2027 cycle.
-- **Publication is open-access on OpenProceedings.org**, the platform **started by ICDT and EDBT**;
-  papers are licensed **CC-BY-NC-ND 4.0** with copyright retained by authors, each volume carries
-  an **ISBN**, and volumes are indexed in **DBLP, Google Scholar, and SCOPUS** (sources 5, 6). EDBT
-  proceedings have appeared on OpenProceedings since 2014. There is **no ACM/IEEE paywall and no
-  article-processing charge**.
-- **Multiple-cycle rolling model:** since 2022 EDBT runs **three submission/publication cycles per
-  year** (source 4). Cycle publication clusters historically fall around **July, November, and
-  March** (source 4; verify per edition).
-- **In-cycle revise-and-resubmit:** each cycle runs submit → **author feedback phase** →
-  notification of **accept / revise / reject** → **revised paper submission** → notification of
-  **accept / reject** on the revision (source 7, EDBT 2022 timeline; treat exact dates as
-  per-cycle).
-- **EDBT 2027 cycle deadlines:** **4 February 2026**, **10 June 2026**, and **7 October 2026**
-  (source 8). As of 2026-07-09, cycles 1 and 2 have passed and **cycle 3 (7 Oct 2026)** is the live
-  upcoming deadline.
-- **Paper shapes and page budget (EDBT 2022 research CFP, source 7 — reverify per cycle):**
-  **Regular** research papers and **Experiments & Analysis** papers at most **12 pages** plus
-  unlimited references; **Vision** papers at most **6 pages** plus unlimited references.
-- **Review is managed in Microsoft CMT** (Conference Management Toolkit), with a **12-month
-  resubmission ban** on work rejected or withdrawn from an EDBT track in the same paper format
-  (source 4).
-- **Additional tracks** at EDBT include **Industrial & Application**, **Demonstrations**,
-  **Tutorials**, **Workshops** (EDBT/ICDT 2026 workshop proceedings appeared in CEUR-WS Vol-4192),
-  and a **PhD Workshop** (sources 3, 4; CEUR-WS).
-- **EDBT Test-of-Time Award** has run since 2014; from 2018 it honors the most impactful EDBT paper
-  from **ten years prior** (source 4; Athena Research Center announcement).
+- **Edition:** 30th EDBT, joint EDBT/ICDT 2027, **Lille, France, 6-9 April 2027** (source 1).
+  EDBT 2026 was the 29th: Tampere, Finland, 24-27 March 2026 (source 9).
+- **Paper types and limits (source 2):** regular Research papers and Experiments & Analysis papers
+  at most **12 pages**; short Research papers and Vision papers at most **6 pages**. Extra pages
+  are unlimited **for references only**: all other content, appendices included, must fit the
+  limit. Titles start with "[Short Paper]", "[EA&B]" or "[Vision Paper]" for those types. The call
+  names the study type "Experiments, Analysis & Benchmarks"; the news page announced it for the
+  second and third deadlines.
+- **Template (sources 2, 8):** a new **A4-based** LaTeX template, no change to fonts, margins,
+  spacing or footers. It is a modified ACM `sigconf` file (`\documentclass[sigconf,review]{acmart}`
+  plus `edbt-macros.tex`) with the ACM-Reference-Format bibliography style. A stock `acmart` file
+  is therefore not it: that one is US-letter and carries ACM rights text.
+- **Submission (source 2):** one PDF through **Microsoft CMT**
+  (`https://cmt3.research.microsoft.com/EDBT2027`). Every author registers in CMT with an ORCID;
+  the CMT author list must be identical to the PDF. Violating length, file type or formatting means
+  desk rejection. Wrong or incomplete authorship or conflict information risks immediate rejection.
+- **Review mode (source 2):** non-anonymous submissions, anonymous reviewers, i.e. **single-blind**.
+  Authors must list names and affiliations.
+- **Artifacts (source 2):** authors must submit supplemental material (one ZIP, or a link on a page
+  without access monitoring); if they cannot, they document why during submission. The paper must
+  have a section named **Artifacts** right before the references explaining access and use, or why
+  there are none. That section does not count toward the limit. Experiments & Analysis papers are
+  required to provide artifacts. No separate artifact-evaluation badge is described on the pages
+  read.
+- **Submission cap (source 2):** at most three submissions per author per cycle.
+- **Three cycles, one conference (source 2):** papers accepted in **all three** rounds are presented
+  at EDBT 2027. The 2026 call said the same for EDBT 2026 (source 11). This pack previously said
+  the last cycle rolls to the next edition; that is wrong.
+- **Resubmission:** the 2027 call says a paper rejected in any round cannot be resubmitted to the
+  two subsequent rounds, so a round 2 rejection can return only in round 2 of the next year
+  (source 2). The Association words it as a **12-month resubmission ban** on rejected and withdrawn
+  papers in the same paper format (source 9). The 2027 round rule states no same-format exception.
+- **Decisions (sources 2, 4):** submit, author feedback, accept / revise / reject, revised paper,
+  accept / reject. Feedback is only for clarifying misunderstandings. Revisions get about one month,
+  and a revised paper may be rejected only if a requested item was not satisfactorily done. Some
+  accepted papers are shepherded.
+- **After submission (source 2):** no title or authorship changes, except rare revision cases
+  approved by the PC chairs.
+- **Generative AI (source 5):** AI tools may not be authors; using them to create content is
+  permitted but must be fully disclosed in the paper, for example in the acknowledgements. Basic
+  spelling, grammar, word-processing and translation tools are exempt. Reviewers may not upload
+  submissions to generative-AI tools (source 4).
+- **Publication (sources 8, 10):** OpenProceedings.org, Volume 30: Number 1 on 25 July 2026 (ISBN
+  978-3-89318-106-3) and Number 2 on 30 November 2026 (ISBN 978-3-89318-107-0), series ISSN
+  2367-2005, **CC BY-NC-ND 4.0**; the template footer reads "Copyright held by the
+  owner/author(s)".
 
-## The multiple-cycle rolling model (honest reading of the cadence question)
+| Cycle (2027; all 5 pm PT) | Paper | Author feedback | Notification 1 | Revised paper | Notification 2 | Camera-ready |
+|---|---|---|---|---|---|---|
+| 1 | 4 Feb 2026 | 19 Mar 2026 | 4 Apr 2026 | 4 May 2026 | 27 May 2026 | 10 Jun 2026 |
+| 2 | 10 Jun 2026 | 23 Jul 2026 | 8 Aug 2026 | 7 Sep 2026 | 30 Sep 2026 | 14 Oct 2026 |
+| 3 | 7 Oct 2026 | 19 Nov 2026 | 5 Dec 2026 | 4 Jan 2027 | 27 Jan 2027 | 10 Feb 2027 |
 
-EDBT's identity as a submission process is the **rolling three-cycle model**, not a single annual
-deadline. A paper submitted to any cycle receives real reviews, an author-feedback exchange, and an
-accept/**revise**/reject verdict; a *revise* becomes a revised submission re-read within the **same
-cycle** before a final accept/reject. **Papers accepted in the earlier cycles of a conference year
-present at that year's conference; papers accepted in the last cycle roll to the next year's
-conference** — so the same physical meeting draws from multiple cycles, and one cycle's acceptances
-seed the following edition. Whether a given year runs exactly three cycles, and the precise author-
-feedback and revision dates inside each, are decided per edition — **verify the cycle count and the
-per-cycle timeline on the current host site before advising**, and never carry a previous year's
-calendar forward.
+- **Other 2027 tracks (sources 3, 7):** Industrial & Application papers due 27 November 2026 (at
+  least one author with a non-academic affiliation), at most 8 pages plus unlimited references,
+  notification 29 January 2027; demonstrations
+  due 27 November 2026, 4 pages including references plus a video; tutorials due 10 December 2026.
+- **Chairs (source 6):** General Chairs Pierre Bourhis and Nofar Carmeli; EDBT PC Chairs Felix
+  Naumann and Senjuti Basu Roy; ICDT PC Chair Stijn Vansummeren. EDBT 2026 PC Chairs: Wolfgang
+  Lehner and Vanessa Braganholo (source 9). EDBT has no standing editor-in-chief.
+- **Test-of-Time Award** has run since 2014 (source 9).
 
-## No editor-in-chief; no APC; open access by construction
+## Reported on 2026-07-09, not re-verified
 
-EDBT has **no standing editor-in-chief**; the rotating analogue is the per-edition General Chairs
-and Program/PC Chairs appointed with the EDBT Association. OpenProceedings is **open access with no
-article-processing charge**: the cost model is conference registration, at least one author
-presents, and the published PDF is freely redistributable under CC-BY-NC-ND. This is the sharpest
-structural contrast with the US database flagships (SIGMOD/ICDE in the ACM/IEEE paywalled DLs;
-PVLDB as a journal-style monthly).
+- OpenProceedings indexing in DBLP, Google Scholar and SCOPUS, and "no article-processing charge":
+  the platform home page was not readable in full on 2026-12-27 and no page read that day states a
+  charge or its absence.
+- EDBT/ICDT 2026 workshop proceedings in CEUR-WS Vol-4192.
 
-## Still cycle-volatile (verify every year)
+## Still open (待核实)
 
-- The number of cycles (three since 2022) and every per-cycle date, including author-feedback and
-  revision windows and any AoE cutoffs.
-- Exact page budgets per paper shape and the required OpenProceedings/host LaTeX template revision
-  (12+unlimited / 6+unlimited read from the EDBT 2022 CFP — **待核实** for the current cycle).
-- Whether reviewing is single-blind or double-blind for the current cycle (**待核实**; EDBT has
-  historically used author-identified single-blind reviewing, unconfirmed to two surfaces here).
-- Whether a distinct **short-paper** category is offered (EDBT 2021 called for short papers; EDBT
-  2022 used Regular / Experiments-&-Analysis / Vision) — **待核实** per cycle.
-- The EDBT reproducibility / availability mechanism and whether artifact submission or a badge is
-  offered or required (**待核实**; the database community's reproducibility roots trace to EDBT/
-  SIGMOD, but EDBT's exact current program is unconfirmed here).
-- EDBT 2027 host city and country, and the full EDBT 2026/2027 General/PC Chair rosters
-  (**待核实**).
-- Any generative-AI authorship or disclosure policy (**待核实**).
+- EDBT 2028 host, dates and rules: nothing published was found.
+- EDBT 2027 camera-ready instructions and registration rules or fees: the expected pages returned
+  404. Check the acceptance letter.
+- An explicit statement about article-processing charges.
+- Settled 2026-12-27 (were 待核实): review mode (single-blind); current page budgets; the
+  short-paper category (offered, 6 pages); the artifact requirement; the 2027 host city; the chairs;
+  the generative-AI rule; per-cycle feedback and revision dates.
+
+## Machine-readable submission rules
+
+Compiled from the prose above for tools/preflight.py; the prose is authoritative and
+python3 tools/venue_rules.py --check fails if the two disagree.
+
+```json
+{
+  "schema": "ajs-preflight-rules/1",
+  "venue": "EDBT 2027",
+  "verified": "2026-12-27",
+  "rules": {
+    "main_text_pages_max": {"value": 12, "source": "https://edbticdt2027.github.io/?contents=EDBT_CFP.html", "note": "regular Research and Experiments & Analysis papers; short Research and Vision papers 6. Appendices count; references and the Artifacts section do not"},
+    "page_limit_includes_references": {"value": false, "source": "https://edbticdt2027.github.io/?contents=EDBT_CFP.html", "note": "unlimited extra pages for references only"},
+    "review_mode": {"value": "single-blind", "source": "https://edbticdt2027.github.io/?contents=EDBT_CFP.html", "note": "authors must list names and affiliations"},
+    "template": {"value": "EDBT 2027 A4 LaTeX template (modified acmart sigconf plus edbt-macros.tex), unmodified", "source": "https://edbticdt2027.github.io/?contents=EDBT_CFP.html"},
+    "reference_style": {"value": "ACM-Reference-Format (as set in the EDBT 2027 template)", "source": "https://drive.google.com/file/d/1dtNEVPLPNTlKm1_agOxlHWuQK-Szd8Lo/view"},
+    "file_format": {"value": "single PDF", "source": "https://edbticdt2027.github.io/?contents=EDBT_CFP.html"},
+    "portal": {"value": "Microsoft CMT (EDBT2027); every author registered with ORCID", "source": "https://edbticdt2027.github.io/?contents=EDBT_CFP.html"},
+    "data_code_policy": {"value": "a section named Artifacts right before the references is required (access and use, or why none); uncounted; Experiments & Analysis papers must provide artifacts", "source": "https://edbticdt2027.github.io/?contents=EDBT_CFP.html"},
+    "supplement_policy": {"value": "supplemental material (code, data, artifacts) must be submitted as one ZIP or an unmonitored link, or its absence documented at submission", "source": "https://edbticdt2027.github.io/?contents=EDBT_CFP.html"},
+    "anonymized_supplement_required": {"value": false, "source": "https://edbticdt2027.github.io/?contents=EDBT_CFP.html", "note": "submissions are non-anonymous; links must not monitor access, to protect reviewer anonymity"},
+    "conditional_statements": {"value": ["ai_use_disclosure"], "source": "https://edbticdt2027.github.io/?contents=guidelines-for-scientific-misconduct.html", "note": "required when generative AI created content; may go in the acknowledgements"},
+    "llm_policy": {"value": "generative AI cannot be an author; content creation permitted if fully disclosed in the paper; basic language and translation tools exempt", "source": "https://edbticdt2027.github.io/?contents=guidelines-for-scientific-misconduct.html"},
+    "required_statements": {"value": null, "note": "the one required section is 'Artifacts', which has no matching key in this schema; see data_code_policy and check it by hand"},
+    "abstract_words_max": {"value": null, "note": "not stated in the EDBT 2027 research call or template as of 2026-12-27"},
+    "keywords_required": {"value": null, "note": "not stated in the call; the template carries a keywords field"},
+    "preprint_policy": {"value": null, "note": "the EDBT 2027 research call has no preprint rule as of 2026-12-27"},
+    "submission_fee": {"value": null, "note": "no fee is mentioned in the EDBT 2027 research call; the registration page returned 404 on 2026-12-27"},
+    "apc": {"value": null, "note": "no page read on 2026-12-27 states a charge or its absence; the OpenProceedings home page was not readable in full"}
+  }
+}
+```

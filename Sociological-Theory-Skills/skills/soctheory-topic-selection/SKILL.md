@@ -16,7 +16,7 @@ description: Use when deciding whether an idea is a genuine theoretical problem 
 
 ST publishes work "in all areas of theory" — new substantive theories, history of theory,
 metatheory, formal theory construction, and synthetic contributions (submission guidelines,
-检索于 2026-06；以官网为准). A fit problem is one where the deliverable is a **conceptual
+检索于 2026-12-27；以官网为准). A fit problem is one where the deliverable is a **conceptual
 advance**: existing theory cannot see, name, or explain something, and your paper supplies the
 concept, mechanism, distinction, or reconstruction that lets it. Abend's "The Meaning of
 'Theory'" (ST 2008, 26(2):173–199) is the discipline-level reminder that "theory" is several

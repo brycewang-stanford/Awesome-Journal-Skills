@@ -9,14 +9,14 @@ matrix, and benchmark framing against landmark materials papers. Pair these with
 
 | Resource | Use it to... |
 | --- | --- |
-| [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | See a before→after rewrite of a **Communication opening paragraph** (which doubles as the abstract) in Adv. Mater. house style — advance-first, de-hyped, structure→property→function, benchmarked, broad-impact named. Illustrative **fictional** material — no real-paper facts, no invented policy. |
+| [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | See a before→after rewrite of an **abstract-grade opening paragraph** in Adv. Mater. house style — advance-first, de-hyped, structure→property→function, benchmarked, broad-impact named. Illustrative **fictional** material — no real-paper facts, no invented policy. |
 | [`exemplars/library.md`](exemplars/library.md) | Benchmark your framing against **real, web-verified *Adv. Mater.* landmarks** (MXenes, superhydrophobic surfaces, e-skin, ultra-flyweight carbon aerogels, AIE, hollow nanostructures — DOIs `10.1002/adma...`), organized by material class × advance type, plus a **venue-trap list** (graphene, MOF-5, perovskite PV, ... are *not* Adv. Mater. papers). Design positioning only — no fabricated numbers. |
 | [`external_tools.md`](external_tools.md) | The materials-characterization analysis stack, the **DFT / simulation** toolchain (VASP, Materials Project, ...), figure tools, and data repositories — plus where to confirm the **live** Adv. Mater. article-type limits and submission requirements. |
 | [`official-source-map.md`](official-source-map.md) | The real official Wiley URLs behind the pack's hard facts, with a "Checked" date, so every claim is grounded and re-verifiable. |
 
 ## Authoritative source
 
-Adv. Mater.-specific policy (article-type page limits, abstract/keyword rules, figure DPI/format, the
+Adv. Mater.-specific policy (article-type lengths, abstract/keyword rules, figure DPI/format, the
 TOC-graphic spec, the submission portal, the APC, and required declarations) is **volatile** and lives
 on the **official Wiley Advanced Materials author pages** — `advanced.onlinelibrary.wiley.com` — not
 duplicated here. Always verify the current limits and requirements there before submitting; the in-pack

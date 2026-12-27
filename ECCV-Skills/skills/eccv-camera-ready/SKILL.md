@@ -27,10 +27,9 @@ its DOIs — fix them in the source, not in a later erratum.
 
 ## Page budget and rewrite pass
 
-- The 2026 Dates page listed a **15-page camera-ready limit excluding cited
-  references** — one page more than the submission's 14-including-figures rule,
-  but with a different counting basis, so re-verify the author kit wording
-  before planning the extra space (page-count basis: 待核实 in detail).
+- ECCV 2026 allowed **15 pages excluding cited references** (and at least 6) —
+  one page more than the submission, on the same counting basis. The organizers
+  asked for acknowledgements on page 15, so do not plan the whole page for text.
 - Spend the gained room in priority order: (1) rebuttal promises made to
   reviewers, (2) acknowledgements and funding, (3) camera-ready-only
   clarifications ACs asked for. Do not add claims nobody reviewed.
@@ -40,12 +39,19 @@ its DOIs — fix them in the source, not in a later erratum.
 
 ## Springer-specific mechanics
 
-- Publication in the proceedings required at least one author to **register
-  for the conference** and a compliant camera-ready before the deadline —
-  registration is a publication precondition, not a travel detail.
-- Springer's pipeline consumes LaTeX source, not just a PDF; keep the project
-  compilable with the official kit and expect a copyright/licence form per
-  paper.
+- Publication in the proceedings required every paper to be covered by a **full
+  registration of a listed author** (not student, not virtual; one covers up to
+  two papers; by July 17 in 2026) and a compliant camera-ready before the
+  deadline. An author or authorized delegate is expected to present in person;
+  unattended papers might be removed from the proceedings.
+- Springer's Meteor system takes **one upload only**: a single PDF plus source
+  files (LaTeX or Word) that match it exactly, with supplementary material in a
+  `Supplementary_Material` folder. The Licence-to-Publish is signed online there.
+- Authors cannot be added or removed, and the title changes only if the review
+  process asked for it. Papers may be screened again for AI-generated content,
+  plagiarism and hallucinated references, even after acceptance.
+- A Datasets/Benchmarks paper must include a stable public URL to the data by
+  this deadline or be removed from the proceedings.
 - ORCID, affiliation, and email fields feed SpringerLink's indexed metadata;
   have every co-author confirm their own entry.
 
@@ -66,7 +72,7 @@ Unkept promises are visible to the same reviewers at the poster in Malmö.
    (`eccv-artifact-evaluation`), arXiv update, project page.
 3. **~Mid-August**: ECVA/Springer open-access copies surface (~4 weeks before
    the conference) — verify your PDF and supplement render correctly.
-4. **September 8–13, Malmö**: poster/talk, workshops on the 8th–9th; Schengen
+4. **September 8–12, Malmö**: poster/talk, workshops on the 8th–9th; Schengen
    visa and travel booked well before August.
 
 ## Output format

@@ -6,21 +6,25 @@ description: Use when reasoning about UAI peer review on OpenReview, including b
 # UAI Review Process
 
 Use this to model what happens to a UAI submission after upload, and to time author
-effort where it changes outcomes. Stage dates below are the published 2026 pipeline
-(verified 2026-07-08); the shape tends to persist across cycles, the dates never do.
+effort where it changes outcomes. Stage dates below are the published UAI 2027
+pipeline (verified 2026-12-27), with 2026 dates where 2027 has none; the shape tends to
+persist across cycles, the dates never do.
 
-## The 2026 pipeline, stage by stage
+## The 2027 pipeline, stage by stage
 
-| Stage | 2026 window | Who acts | Author leverage |
+| Stage | 2027 window | Who acts | Author leverage |
 |---|---|---|---|
-| Submission closes | Feb 25 (AoE) | Authors | Total — last moment anything enters the record |
-| Bidding | Mar 2–9 | SACs, ACs, reviewers | Indirect: title, abstract, subject areas drive matching |
-| Review writing | Mar 21 – Apr 11 | Reviewers | None — the paper speaks alone |
-| Author response | Apr 23 – May 2 | Authors | High on misreadings; low on true weaknesses |
-| Reviewer–AC discussion | May 2–8 | Reviewers + ACs | Only via the response already filed |
+| Submission closes | Feb 26 (AoE) | Authors | Total — last moment anything enters the record |
+| Bidding | not posted (2026: Mar 2–9) | SACs, ACs, reviewers | Indirect: title, abstract, subject areas drive matching |
+| Review writing | not posted (2026: Mar 21 – Apr 11) | Reviewers | None — the paper speaks alone |
+| Reviews out; reviewer/author/AC discussion | Apr 23–30 | Authors, reviewers, ACs | High on misreadings; low on true weaknesses |
+| Reviewer–AC/SAC discussion | May 1–7 | Reviewers + (S)ACs | Only via the response already filed |
 | Notification | Jun 1 | Program Chairs | None |
 | Camera-ready | Jul 8 | Authors | Presentation of accepted content |
-| Conference | Aug 17–21 | Everyone | Talks, posters, corridor conversations — reputation, not decision |
+| Conference | Aug 16–20, Toronto | Everyone | Talks, posters, corridor conversations — reputation, not decision |
+
+The important-dates page gives one window, April 23 – May 7; the submission instructions split
+it as above, with authors named only in the first half. Plan to be finished by April 30.
 
 Note the gaps: reviews are written weeks before authors see them, and the decisive
 reviewer–AC conversation happens after authors go silent. Both asymmetries reward
@@ -45,14 +49,15 @@ technical questions. Planning consequences:
   assumption chains for verification, not persuasion.
 - Empirical-only papers face a pool that instinctively asks "where is the uncertainty in
   your uncertainty estimate?" — variance reporting is table stakes.
-- The author agreement (one author reviews if asked) means your own team may be inside
-  someone else's pipeline simultaneously; wall off conflicts early and honor
-  confidentiality both ways — review misconduct falls under the AUAI code of conduct.
+- Reciprocal reviewing (new in 2027) puts your own team inside someone else's pipeline: each
+  submission nominates a qualified author to serve, authors with three or more submissions
+  must serve, and a reviewer cannot see reviews of their own papers until their assigned
+  reviews are in. Inadequate reviewing risks desk rejection of all their submissions.
 
 ## Scale and format context
 
 UAI is a compact meeting by ML-conference standards — each edition fits a single
-PMLR volume (2025: v286), far smaller than NeurIPS-scale venues. Practically: your
+PMLR volume (2026: v337), far smaller than NeurIPS-scale venues. Practically: your
 paper is likelier to be read by people who work on exactly its topic, reviewer
 anonymity is thinner in niche subfields (write accordingly), and poster sessions
 carry real technical conversation. Session structure and track layout are set per
@@ -60,8 +65,8 @@ edition — verify rather than assume.
 
 ## Reading a UAI decision
 
-Accepted papers are all presented as posters plus spotlights (physically or remotely in
-2026), with longer slots for selected papers. So an acceptance may arrive with a
+Accepted papers are all presented as posters plus spotlights (physically or remotely, per
+the 2027 call), with longer slots for selected papers. So an acceptance may arrive with a
 presentation-format distinction; treat a longer slot as a visibility bonus, not a
 different publication class — the PMLR volume records all accepted papers identically.
 
@@ -112,15 +117,16 @@ outperform any generic advice about "what UAI wants".
 ## Confidentiality and conduct boundaries
 
 - Submissions are confidential inputs to the process; do not quote reviews publicly or
-  contact reviewers. Escalation path is the program chairs (uai2026chairs+program
-  address for that cycle).
+  contact reviewers. Escalation path is the program chairs (uai2027chairs+program
+  at gmail.com for this cycle).
 - The AUAI code of conduct covers the review ecosystem, official communication
   channels, and social media, and names fabrication, falsification, and plagiarism as
   misconduct.
-- UAI 2026's LLM policy (re-verified 2026-11-23): authors may use LLMs as a
-  general-purpose writing aid and bear full responsibility, LLMs cannot be authors, and
-  reviewers/ACs may not use LLMs to write reviews or meta-reviews beyond grammar checks.
-  Beyond that, default to the confidentiality rule — no feeding others' submissions or
+- UAI 2027's author policy (verified 2026-12-27): AI tools may assist research and writing,
+  cannot be authors, and their use must be declared in a mandatory statement before the
+  References. The 2027 reviewer instructions are not posted; in 2026 reviewers and ACs could
+  not use LLMs to write reviews or meta-reviews beyond grammar checks. Until the 2027 rule
+  appears, default to the confidentiality rule — no feeding others' submissions or
   reviews into external services.
 
 ## Output format
@@ -130,5 +136,5 @@ outperform any generic advice about "what UAI wants".
 [Days to next transition] <n, from the current official dates>
 [Routing quality] subject areas + abstract match actual verifiers? 
 [Predicted objection axes] <correctness / novelty / backing / clarity, ranked>
-[Process risks] <conflicts, confidentiality, volunteer-reviewer load>
+[Process risks] <conflicts, confidentiality, reciprocal-reviewer load>
 ```

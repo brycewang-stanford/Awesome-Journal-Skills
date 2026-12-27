@@ -1,6 +1,6 @@
 ---
 name: sigmetrics-camera-ready
-description: Use when preparing an accepted ACM SIGMETRICS paper for its POMACS camera-ready, covering de-anonymization, the acmsmall template and POMACS journal metadata (DOI, ORCID, CCS concepts), incorporating the shepherd's required changes without scope creep, permanentizing artifact links, and the ACM artifact-badge handoff.
+description: Use when preparing an accepted ACM SIGMETRICS paper for its POMACS camera-ready, covering de-anonymization, the acmsmall template and POMACS journal metadata (DOI, ORCID, CCS concepts), incorporating the shepherd's required changes without scope creep, permanentizing artifact links, the reproducibility paragraph the shepherd verifies, and the open-access charge.
 ---
 
 # SIGMETRICS Camera Ready
@@ -23,11 +23,21 @@ advising.
   after publication than conference ones.
 - **Incorporate the shepherd's required changes** faithfully — the shepherd verifies that specific
   reviewer requests are in the final version — without strengthening claims beyond what was
-  evaluated.
+  evaluated. The shepherd must **approve the camera-ready before any upload to ACM's system**, and no
+  unauthorized changes to body or references are allowed after that.
+- **Add the reproducibility paragraph:** a short statement in the contribution section of the
+  introduction covering the data, code, and artifacts you declared at submission; the shepherd
+  verifies it.
+- **Settle the open-access charge:** nothing to pay if covered by an ACM Open institution; otherwise the
+  2027 subsidised APC is US$500 (ACM/SIG members) or US$750 (non-members) unless waived. Extended
+  abstracts carry no APC.
+- **Or opt out of POMACS:** a 1-2 page extended abstract in Performance Evaluation Review with a link to
+  the full paper, still shepherded and presented; several journals offer expedited review.
 - **Permanentize reproducibility:** replace every anonymized artifact link with a public, licensed,
   DOI-issuing archive, and make sure the seeded simulator, proofs, and processed data are the
   reviewed versions.
-- **Confirm registration and presentation** obligations; at least one author presents at SIGMETRICS.
+- **Confirm registration and presentation** obligations; at least one co-author must attend in person, and a
+  3-minute video summary will be requested.
 
 ## De-anonymization sweep
 
@@ -61,8 +71,9 @@ statement and proof appendix still match, and point the artifact link at the now
 
 ## Artifact-badge handoff
 
-Where an artifact track runs, badges are typically pursued around acceptance and are separate from
-the shepherded camera-ready. Make the paper's reproducibility statement consistent with the badges
+No artifact track or badge call is described on the SIGMETRICS 2027 site (checked 2026-12-27). If a
+cycle adds one, badges are typically pursued around acceptance and are separate from the shepherded
+camera-ready. Make the paper's reproducibility statement consistent with the badges
 you are pursuing (Available at minimum; Functional/Reusable/Reproduced if the track grants them),
 and add any badge acknowledgement only per the current instructions.
 

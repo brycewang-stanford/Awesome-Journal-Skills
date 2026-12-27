@@ -1,10 +1,9 @@
 # External Tools - SOSP
 
-Access date: 2026-07-08
+Access date: 2026-07-08; SOSP, HotCRP and sysartifacts links re-checked 2026-12-27
 
 Open these after re-checking the current SOSP cycle's pages; every rule below the
-links can change year to year. If direct access to `sigops.org` fails (it returned
-403 through the gateway used to build this pack), verify via search renderings of
+links can change year to year. If direct access to `sigops.org` fails, verify via search renderings of
 the exact URL plus an ACM DL or dblp cross-check — see
 [`official-source-map.md`](official-source-map.md).
 
@@ -13,7 +12,7 @@ the exact URL plus an ACM DL or dblp cross-check — see
 - SOSP 2026 call for papers: https://sigops.org/s/conferences/sosp/2026/cfp.html
 - SOSP 2026 author guidelines (camera-ready): https://sigops.org/s/conferences/sosp/2026/authors.html
 - SOSP 2026 HotCRP (submissions + deadlines): https://sosp26.hotcrp.com/
-- Artifact evaluation (sysartifacts): https://sysartifacts.github.io/sosp2026/
+- Artifact evaluation (sysartifacts): https://sysartifacts.github.io/sosp2026/ (submissions: https://sosp26ae.hotcrp.com/)
 - SIGOPS conference index and announcements: https://www.sigops.org/
 - SOSP historical archive (all editions since 1967): https://www.sosp.org/
 - Proceedings of record: https://dl.acm.org/conference/sosp
@@ -30,7 +29,8 @@ the exact URL plus an ACM DL or dblp cross-check — see
 - Response-phase readiness: figure and invariant numbering stable enough to cite
   from a sub-500-word response.
 - After acceptance: shepherd thread, ACM rights form, 13/14-page budget, sysartifacts
-  registration within days of notification.
+  submission within days of notification, and the ACM open-access charge if your
+  institution is not in ACM Open.
 
 ## Do not infer
 

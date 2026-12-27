@@ -1,9 +1,32 @@
 # JMF Official Source Map
 
 Primary sources behind the Journal of Marriage and Family facts used in this skill pack.
-Access date for this refresh: **2026-06-20**. Before an actual upload, live-check the
-NCFR submission pages for portal links, page-limit wording, fees, editor roster, and any
-journal-specific policy changes.
+Submission, format, review and policy facts **re-verified 2026-12-27**. Before an actual upload,
+live-check the NCFR submission pages for the submission fee, portal link and editor roster.
+
+**How each source was read on 2026-12-27:** ncfr.org and Wiley Online Library return HTTP 403
+(Cloudflare) to automated reads.
+
+- **Style guide:** full Internet Archive copy of **2026-12-07**
+  (https://web.archive.org/web/20261207174227/https://www.ncfr.org/jmf/submit-jmf/jmf-style-guide).
+- **First-submission guidelines:** current page through search-engine renderings of ncfr.org; full text only
+  in an archive copy of 2024-05-28, which predates the June 2025 portal change
+  (https://web.archive.org/web/20240528011418/https://www.ncfr.org/jmf/submit-jmf/guidelines-first-submission-jmf).
+- **Submit page and FAQ:** current page through search-engine renderings; FAQ also in an archive copy of 2024-09-15.
+- **Editorial review process page:** archive copy of 2024-12-06 plus a current search rendering.
+- **Wiley author-guidelines page for JMF:** current search-engine renderings only.
+- **Editorial board:** search-engine rendering plus an archive copy of 2025-06-24.
+- **Wiley journal finder, Author Compliance Tool and OnlineOpen price list, Wiley data policy:** read directly.
+- **Not re-read:** the other reviewer pages and the Wiley journal home; those keep their 2026-06-20 date.
+
+**Changes found on 2026-12-27**
+
+- The **reference list does not count** toward the Article page total, and the online supplemental appendix is
+  limited to **10** pages (style guide).
+- A **submission fee** existed on the last archived first-submission page and was missing from this pack; its
+  current status is open (see below).
+- Wiley's JMF author-guidelines page carries an **AI-disclosure rule** (Methods section); the pack had none.
+- Wiley lists **ORCID as required** and **preprints as accepted** for JMF.
 
 ## Journal Identity, Scope, and Ownership
 
@@ -27,7 +50,9 @@ journal-specific policy changes.
 - **https://onlinelibrary.wiley.com/page/journal/17413737/homepage/forauthors.html** —
   Wiley author-guidelines landing page for JMF. It points authors back to NCFR for the
   current submission guidelines; use it as a publisher-side route check, not as a
-  substitute for the NCFR instructions.
+  substitute for the NCFR instructions. Current search renderings of this page also give the
+  AI rule: if AI content tools such as ChatGPT were used "to develop any portion of a
+  manuscript, their use must be described transparently and in detail in the Methods section".
 
 ## Submission, Format, and Style
 
@@ -42,9 +67,9 @@ journal-specific policy changes.
   or previously published; new submissions after June 25, 2025 use Wiley Research
   Exchange; the manuscript should be double-spaced, 12-point font, in Microsoft Word;
   Article manuscripts are limited to **35 pages** including abstract, text, tables, and
-  figures; Brief Reports are limited to **25 pages**; JMF uses modified APA style; the
+  figures (the style guide words this as "approximately 35 pages total" with the reference list not counted); Brief Reports are limited to **25 pages**; JMF uses modified APA style; the
   abstract appears in the main manuscript; no footnotes or endnotes are allowed; up to
-  six keywords may be supplied; and tables are embedded in the text for review.
+  six (6) keywords are chosen from a list in the portal; and tables are embedded in the text for review.
 - **https://www.ncfr.org/jmf/submit-jmf/jmf-style-guide** — JMF Style Guide, updated May
   2024. Verifies modified APA style with JMF exceptions; Merriam-Webster's Collegiate
   Dictionary, 11th ed., as the spelling reference; double spacing, ragged-right text,
@@ -52,16 +77,16 @@ journal-specific policy changes.
   of roughly **200-225 words** with **Objective**, **Background**, **Method**, **Results**,
   **Conclusion**, and optional **Implications** headings; avoidance of first person in
   the abstract; no footnotes/endnotes except acknowledgments; self-contained tables and
-  figures; two decimal places at most in tables; analytic sample sizes in each table or
+  figures; online supplemental appendix of no more than **10** pages; analysis code encouraged but not required; two decimal places at most in tables; analytic sample sizes in each table or
   model; Word tables; grayscale article figures; and title-history guidance for pre-2001
   citations.
 - **https://www.ncfr.org/jmf/submit-jmf/frequently-asked-questions** — NCFR FAQ, updated
   June 2025. Verifies that JMF publishes standard full-length manuscripts, Brief Reports,
   and comments; Brief Reports suit focused contributions such as replications, innovative
-  designs, and important null findings; the reference list can be up to four pages for a
-  Brief Report; online-only appendices are excluded from the Brief Report page count; JMF
-  receives over 700 submissions per year; and accepted papers typically appear in print
-  approximately six to nine months after acceptance.
+  designs, and important null findings; a Brief Report is at most 25 pages counting the title page, abstract, text,
+  references, tables, figures and any appendices, with a reference list of at most 4 pages; online-only appendices are excluded from the Brief Report page count; JMF
+  receives over 700 submissions per year; and reconsideration requests must be made in writing
+  within **30 days** and only for serious reviewer error.
 
 ## Blind Review and Editorial Process
 
@@ -70,15 +95,14 @@ journal-specific policy changes.
   names, affiliations, contact information, and acknowledgments; avoid self-citations
   that reveal identity; do not replace names with "Author"; and temporarily remove
   revealing under-review or forthcoming self-citations during review.
-- **https://www.ncfr.org/jmf/submit-jmf/frequently-asked-questions** — Verifies the
+- **https://www.ncfr.org/jmf/jmf-reviewers/editorial-review-process** — Verifies the
   review pathway: editor screening; outright rejection when the paper is inappropriate
   or unlikely to succeed; about **35%** of submissions rejected at that stage; three
   potential reviewers identified by the editor or designate when the paper proceeds;
   reviewers have **21 days** after accepting; decisions include reject, revise and
   resubmit, or additional review; acceptance with almost no revision is rare; revisions
   include a revision memo; at least one original reviewer often reads the revision; and
-  reconsideration requests must be submitted in writing within **30 days** when there is
-  a serious reviewer error.
+  accepted papers appear in print approximately six to nine months after acceptance.
 - **https://www.ncfr.org/jmf/jmf-reviewers/reviewer-guidelines** — Reviewer-facing
   expectations and conduct guidance for evaluating JMF manuscripts.
 - **https://www.ncfr.org/jmf/jmf-reviewers/responsibilities-and-rights-peer-reviewers** —
@@ -100,10 +124,55 @@ journal-specific policy changes.
   explicitly welcomes Brief Reports for replications, innovative designs, and important
   null findings, which raises the premium on clean replication materials.
 
-## Operational Live-Check Items
+- **https://www.wiley.com/en-us/journal-finder/journal/jomf** — Wiley journal finder (read directly). Verifies:
+  editor **Spencer Olmstead**; double anonymized review; preprints accepted; ORCID required; Free Format
+  submission: no; submission link https://authors.wiley.com/journal/JOMF; data policy "Expects"; APC USD
+  **4,460**; 9 days submission to first decision; 12% acceptance rate.
+- **https://authors.wiley.com/asset/ACT.xlsx** (file dated 2026-12-15) — `JOMF` row: hybrid open access; CC BY,
+  CC BY-NC or CC BY-NC-ND; accepts preprints; ORCID required; double anonymized; data policy "Encourages"; accepted
+  version after a 12-month embargo (the journal finder says 24 months); APC USD 4,250.
+- **https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx** (file dated 2026-12-23) — JMF APC
+  **USD 4,250 / GBP 2,830 / EUR 3,570**.
 
-Do not hard-code these items into a manuscript plan without checking the current official
-page: the Wiley Research Exchange upload link, any current fee or open-access charge, exact
-file requirements, editor/deputy-editor roster, and whether the journal has added
-JMF-specific data-sharing language beyond Wiley's general Data Availability Statement
-requirement.
+## UNVERIFIED / verify-before-quoting
+
+- **Submission fee.** The archived first-submission page (2024-05-28 copy) lists a nonrefundable fee on first
+  submissions of **$25 for NCFR members and $35 for nonmembers**. Renderings of the current page did not show a
+  fee item, and the page itself could not be opened. Do not tell an author there is no fee. 待核实.
+- **APC:** USD 4,250 in the price list and compliance table, USD 4,460 in the journal finder. 待核实.
+- **Data-sharing tier and accepted-version embargo:** Wiley's pages disagree (Encourages or Expects; 12 or 24
+  months). A Data Availability Statement is needed under either tier.
+- **AI-use policy:** the disclosure rule comes from search renderings of Wiley's JMF page. No NCFR page with its own
+  AI policy surfaced, and the live pages could not be opened.
+- **Brief Report references:** the FAQ (archive copy and current rendering) counts references inside the 25 pages and
+  caps them at 4 pages; the style guide's 25-page sentence does not mention references. Follow the stricter FAQ.
+
+## Machine-readable submission rules
+
+Compiled from the prose above for tools/preflight.py; the prose is authoritative and python3 tools/venue_rules.py --check fails if the two disagree. Limits are for a standard full-length Article.
+
+```json
+{
+  "schema": "ajs-preflight-rules/1",
+  "venue": "Journal of Marriage and Family",
+  "verified": "2026-12-27",
+  "rules": {
+    "review_mode": {"value": "double-blind", "source": "https://www.ncfr.org/jmf/submit-jmf/guidelines-first-submission-jmf", "note": "no names, affiliations, contact information or acknowledgments in the manuscript"},
+    "main_text_pages_max": {"value": 35, "soft": true, "source": "https://www.ncfr.org/jmf/submit-jmf/jmf-style-guide", "note": "Article, double-spaced, 'approximately 35 pages total' including abstract, text, tables and figures; reference list not counted; the first-submission page says 35 without 'approximately'; Brief Reports 25"},
+    "page_limit_includes_references": {"value": false, "source": "https://www.ncfr.org/jmf/submit-jmf/jmf-style-guide", "note": "Articles only; for Brief Reports the FAQ counts references inside the 25 pages"},
+    "abstract_words_max": {"value": 225, "soft": true, "source": "https://www.ncfr.org/jmf/submit-jmf/jmf-style-guide", "note": "'roughly 200-225 words'"},
+    "abstract_format": {"value": "structured", "source": "https://www.ncfr.org/jmf/submit-jmf/jmf-style-guide", "note": "Objective, Background, Method, Results, Conclusion; Implications optional; no first person"},
+    "conditional_statements": {"value": ["ai_use_disclosure"], "source": "https://onlinelibrary.wiley.com/page/journal/17413737/homepage/forauthors.html", "note": "only if AI content tools were used to develop any portion of the manuscript: describe the use in the Methods section; read via search renderings"},
+    "keywords_max": {"value": 6, "source": "https://www.ncfr.org/jmf/submit-jmf/guidelines-first-submission-jmf", "note": "chosen from a list in the submission portal"},
+    "file_format": {"value": "Microsoft Word, double-spaced, 12-point Times New Roman, one-inch margins; tables and figures embedded in the text for review; no footnotes or endnotes", "source": "https://www.ncfr.org/jmf/submit-jmf/jmf-style-guide"},
+    "reference_style": {"value": "APA with JMF exceptions", "source": "https://www.ncfr.org/jmf/submit-jmf/jmf-style-guide"},
+    "supplement_policy": {"value": "online supplemental appendix of no more than 10 pages", "source": "https://www.ncfr.org/jmf/submit-jmf/jmf-style-guide"},
+    "portal": {"value": "Wiley Research Exchange (https://authors.wiley.com/journal/JOMF)", "source": "https://www.wiley.com/en-us/journal-finder/journal/jomf"},
+    "preprint_policy": {"value": "accepted", "source": "https://www.wiley.com/en-us/journal-finder/journal/jomf"},
+    "data_code_policy": {"value": "Data Availability Statement in all research articles (Wiley policy); analysis code encouraged, not required", "source": "https://authors.wiley.com/author-resources/Journal-Authors/open-access/data-sharing-citation/data-sharing-policy.html"},
+    "submission_fee": {"value": null, "note": "could not be checked: the current NCFR page was not readable (HTTP 403); the last archived copy (2024-05-28) charged USD 25 for NCFR members and USD 35 for nonmembers on first submissions"},
+    "apc": {"value": "optional open access; USD 4,250 / GBP 2,830 / EUR 3,570 in Wiley's price list, USD 4,460 on its journal-finder page", "source": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx"},
+    "llm_policy": {"value": "use of AI content tools to develop any portion of the manuscript must be described transparently and in detail in the Methods section", "source": "https://onlinelibrary.wiley.com/page/journal/17413737/homepage/forauthors.html", "note": "read via search renderings of the Wiley page; no separate NCFR AI policy surfaced"}
+  }
+}
+```

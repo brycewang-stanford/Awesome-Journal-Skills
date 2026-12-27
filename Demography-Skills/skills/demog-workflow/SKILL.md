@@ -58,7 +58,7 @@ among life-table, decomposition, event-history, or APC framings) before writing-
 - Treating Demography like a generic applied-stats venue — the question must be about population change
 - Forcing one demographic method (e.g., a regression) when the question calls for a life table, a
   decomposition, or an event-history model
-- Calling the $1,000 editorial-management fee an open-access charge (Demography is free to read via S2O)
+- Calling the $1,000 editorial-management fee an open-access charge (open access follows from the S2O threshold)
 - Leaving the data availability statement until acceptance — build it as you go
 
 

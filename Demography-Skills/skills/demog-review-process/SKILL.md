@@ -29,7 +29,9 @@ external review.
    help select expert reviewers, synthesize the reviews, and make a recommendation to the Editor.
 4. **External review.** Manuscripts passing the desk go to expert demographer reviewers.
 5. **Decision and revision.** Standard scholarly outcomes (reject / revise-and-resubmit / accept);
-   confirm the exact categories and any timelines on the official page (see 待核实).
+   the Editor decides, usually in consultation with the Deputy Editor. The journal reports a **16%**
+   acceptance rate for 2024 submissions and median times of **9 days** to first decision (reject or send
+   for review) and **87 days** to the first post-review decision.
 
 ## Shape the paper to pass
 

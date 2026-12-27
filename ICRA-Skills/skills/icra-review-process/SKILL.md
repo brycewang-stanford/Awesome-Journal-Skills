@@ -13,16 +13,16 @@ mis-model them — most consequentially around the rebuttal that never comes.
 ## The pipeline
 
 ```text
-Sep 15   PaperPlaza deadline
+Sep 16   PaperPlaza deadline (ICRA 2027 dates)
    │
-   ▼     Editor (area lead) assigns paper to an Associate Editor (AE)
-   │     by keyword match from your chosen PaperPlaza topics
+   ▼     Editor (about 24 of them) assigns paper to an Associate Editor (AE,
+   │     about 450) by keyword match from your chosen PaperPlaza topics
    ▼
-Oct-Dec  AE recruits 2-3 reviewers; reviews written on the standard
+Oct-Nov  AE must obtain at least 2 reviews (due Nov 6); written on the standard
    │     RAS form (contribution, technical soundness, clarity,
    │     experimental validation, video comments)
    ▼
-Dec-Jan  AE writes a summary report reconciling the reviews and
+Dec-Jan  AE writes a summary report (due Dec 1; Editor report Dec 8) reconciling the reviews and
    │     recommends; Editors + program committee calibrate across areas
    ▼
 Jan 31   accept or reject — no conditional accepts, no shepherding,
@@ -35,13 +35,13 @@ Two structural notes. First, keyword choice at submission is not paperwork — i
 routes the manuscript to an Editor's area and thereby to the reviewer pool most
 or least sympathetic to it. Second, reviewer identity practice: reviewers are
 anonymous to authors, and from the 2026 cycle authors are anonymous to reviewers
-too (double-anonymous; before 2025 inclusive, single-blind). Policies are set
+too (double-anonymous, kept for 2027; up to and including 2025, single-blind). Policies are set
 per cycle — confirm on the current year-site.
 
 ## No rebuttal: consequences, not complaints
 
 The classic ICRA pipeline gives authors no reply channel between submission and
-decision (individual cycles have experimented; verify the current one). Plan
+decision (none in the ICRA 2027 timeline; verify the current one). Plan
 for it:
 
 - **The paper must anticipate objections in advance** — the limitations
@@ -84,7 +84,7 @@ With no rebuttal, influence concentrates before upload:
 
 ## Calibrating expectations
 
-- ICRA is large (thousands of submissions; Vienna 2026 drew 8,000+ attendees);
+- ICRA is large (5,088 submissions for Vienna 2026, by its call page);
   historical acceptance rates have floated in the 40-45% band, far gentler than
   ML flagship venues but with high variance across areas. Treat any specific
   rate as unverified until the year's numbers are published.

@@ -1,37 +1,125 @@
 # CR Official Source Map
 
 Primary source map for *Communication Research* (CR)-specific facts encoded in
-this pack. Official pages were re-checked on **2026-06-21**.
+this pack. Submission rules, statements, AI policy, and editors **re-verified 2026-12-27**.
+
+**How the sources were read on 2026-12-27.** SAGE pages return HTTP 403 (bot check) to a direct
+request. The Submission Guidelines were therefore read in full from an Internet Archive capture dated
+**2026-12-18**, nine days old. The other access routes are named per row. Rows still dated 2026-06-21
+were not re-read.
 
 ## Official journal, submission, and policy pages
 
-| # | URL | What it verifies | Accessed |
-|---|---|---|---|
-| 1 | https://journals.sagepub.com/author-instructions/crx | SAGE Submission Guidelines; access model; fees; article type/length; abstract; review policy; Sage Track submission; peer-review identity model; data/preprint/ethics/publishing rules | 2026-06-21 |
-| 2 | https://journals.sagepub.com/home/crx | SAGE journal home; journal identity, aims/scope, publisher, issue context, and masthead context | 2026-06-21 |
-| 3 | https://us.sagepub.com/en-us/nam/submitting-your-manuscript | SAGE submission-system context, including SAGE Track / ScholarOne mechanics | 2026-06-21 |
-| 4 | https://us.sagepub.com/en-us/nam/open-access-at-sage | SAGE open-access options and Sage Choice context | 2026-06-21 |
-| 5 | https://journals.sagepub.com/home/nms | Sibling-journal guard for New Media & Society | 2026-06-21 |
-| 6 | https://academic.oup.com/joc | Sibling-journal guard for Journal of Communication | 2026-06-21 |
-| 7 | https://academic.oup.com/hcr | Sibling-journal guard for Human Communication Research | 2026-06-21 |
+| # | URL | What it verifies | How read | Accessed |
+|---|---|---|---|---|
+| 1 | https://journals.sagepub.com/author-instructions/crx | Submission Guidelines: access model, fees, length, abstract, keywords, title page, declarations, data, preprints, ORCID, peer review, editor contacts | Archive capture 2026-12-18 (https://web.archive.org/web/20261218172607/https://journals.sagepub.com/author-instructions/crx) | 2026-12-27 |
+| 2 | https://journals.sagepub.com/home/crx | Journal home and scope | Archive capture 2026-10-16 | 2026-12-27 |
+| 3 | https://us.sagepub.com/en-us/nam/journal/communication-research | SAGE product page: editors, frequency, aims and scope, review time | Archive capture 2025-12-19 | 2026-12-27 |
+| 4 | https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy | Sage-wide AI policy | Archive capture 2026-12-24 | 2026-12-27 |
+| 5 | https://journals.sagepub.com/editorial-board/crx | Editorial board | Search rendering only | 2026-12-27 |
+| 6 | https://www.comm.ucsb.edu/people/jennifer-gibbs | UCSB profile: Jennifer Gibbs is "past Editor of Communication Research" | Direct | 2026-12-27 |
+| 7 | https://mc.manuscriptcentral.com/commresearch | Sage Track (ScholarOne) site linked from #1 | Link only; site refuses automated reads | 2026-12-27 |
+| 8 | https://us.sagepub.com/en-us/nam/open-access-at-sage | Open-access options and Sage Choice context | Not re-read | 2026-06-21 |
+| 9 | https://journals.sagepub.com/home/nms | Sibling guard: New Media & Society | Not re-read for this pack | 2026-06-21 |
+| 10 | https://academic.oup.com/joc | Sibling guard: Journal of Communication | Not re-read for this pack | 2026-06-21 |
+| 11 | https://academic.oup.com/hcr | Sibling guard: Human Communication Research | Not re-read | 2026-06-21 |
+
+## Corrections made on 2026-12-27
+
+- **Co-Editor.** The pack named Jennifer Gibbs. The current Co-Editors are **Silvia
+  Knobloch-Westerwick (Technische Universität Berlin)** and **Stephen A. Rains (University of Arizona)**
+  (#1 contact section, #3, #5). Gibbs is a former editor (#3, #6). Knobloch-Westerwick's affiliation was
+  also out of date (Ohio State).
+- **Frequency.** The pack said bimonthly. SAGE's product page lists **8 issues per year** (#3); the
+  journal home still carries the older phrase "published bi-monthly" (#2).
+- **What the page limit counts.** It covers abstract, main text, references, tables, **and figures**, not
+  only text plus references (#1).
+- **Bootstrapping.** Confidence intervals **must** be reported when bootstrapping is used; the pack said
+  "encouraged" (#1).
+- **Where statements go.** Funding, conflicts, ethics, consent, and data availability go on the
+  **title page**, not in the anonymized manuscript. The title page does not ask for an author biography (#1).
+- **ORCID.** The submitting author's ORCID iD is listed as required information, not "where requested" (#1).
 
 ## Verified facts encoded in the pack
 
-- **Publisher / identity:** SAGE journal in communication studies; subscription access with optional open-access route. (#1, #2)
-- **No standard submit/publish fee:** SAGE page states no fees payable to submit or publish in the journal; optional open access via Sage Choice/Open Access agreements may carry separate charges after acceptance. (#1, #4)
-- **Scope fit screen:** submissions must be in scope and of sufficient quality; out-of-scope/unsuitable manuscripts may be returned or desk rejected before peer review. (#1)
+- **Publisher / identity:** SAGE; subscription access with an optional open-access route. (#1)
+- **Fees:** no fees payable to submit or publish. Optional open access through Sage Choice or an
+  institutional agreement is for a fee; color is free online, and print color may be charged. (#1)
+- **Scope:** theoretically driven communication research using "the most rigorous empirical methods OR
+  … a review of a research area"; most articles are empirical, but overview/review articles are also
+  considered (#3). Out-of-scope or unsuitable papers can be desk rejected (#1). Neither page states a
+  quantitative-only rule; that emphasis in the skills is this pack's reading of the published record.
 - **Special issues:** CR does not publish special issues and does not work with guest editors. (#1)
-- **Length:** manuscripts no more than 45 double-spaced pages, inclusive of references; supplementary files do not count toward the page limit. (#1)
-- **Abstract:** unstructured abstract no more than 150 words between title and main body; clinical-trial registration details, if applicable, go at the end of the abstract. (#1)
-- **Reporting / statistics:** statistics should follow APA guidance, including standard deviations and effect sizes where applicable; power analysis, confidence intervals for bootstrapping, and correlation matrices as online appendix are encouraged where relevant. (#1)
-- **Review identity:** double-anonymized review. (#1)
-- **Review process:** initial evaluation before peer review; peer review after initial pass; two independent reviews required for Revise or Accept decisions; reviewers make recommendations to Co-editors, who make final decisions. (#1)
-- **Reviewer suggestions:** journal assigns reviewers and does not accept author recommendations. (#1)
-- **Submission route:** Sage Track / ScholarOne. (#1, #3)
-- **Preprints:** accepted as prior posting, with DOI supplied at submission and final-version link added if accepted. (#1)
+- **Length:** no more than **45** pages, double spaced, inclusive of the abstract, main text, references,
+  tables, and figures. Supplementary files and online appendices do not count. (#1)
+- **Abstract:** unstructured, no more than **150** words, between title and main body; clinical-trial
+  registry name, URL, and number go at its end. (#1)
+- **Keywords:** a minimum of **4**, after the abstract; no maximum stated. (#1)
+- **File layout:** Word preferred, no template; figures and tables at the end of the manuscript file,
+  tables editable and in APA format; figures at 300 dpi. (#1)
+- **Statistics:** APA reporting with standard deviations and effect sizes when applicable; CIs mandatory
+  with bootstrapping; power analysis and correlation matrices (online appendix) strongly recommended. (#1)
+- **Reporting guidelines:** follow the relevant EQUATOR guideline for the study type and upload its
+  checklist. (#1)
+- **Reference style:** APA (edition not named). (#1)
+- **Title page (not sent to reviewers):** full author list and affiliations, corresponding-author contact,
+  acknowledgments, conflicting interest, funding, ethical approval and informed consent, data
+  availability. The "Statements and Declarations" section goes there, every sub-heading present, with
+  "Not applicable" where so. (#1)
+- **Data:** authors are *encouraged* to share data in a public repository, include a data-availability
+  statement, and cite the data; the statement is on the title-page list. (#1)
+- **AI:** AI tools cannot be authors (#1, #4). Material AI use must be disclosed on the title page **and**
+  within the main manuscript; spelling, basic grammar, formatting, and reference management normally need
+  no disclosure (#4).
+- **Preprints:** accepted; enter the DOI at submission, do not update the preprint during review, and link
+  it to the final article after acceptance. (#1)
+- **Review:** double-anonymized; initial evaluation, then peer review; two independent reviews are
+  required for a Revise or Accept decision; reviewers recommend and the Co-editors decide. The journal
+  assigns reviewers and cannot accept author recommendations. (#1)
+- **Review time:** the product page says a paper sent to review is "typically completed in eight to ten
+  weeks" (#3). The guidelines page gives no timeline.
+- **Older instructions on the product page (#3).** It still carries an earlier set of submission notes that
+  differ from the guidelines: 4 to 5 keywords, author biographies of up to 100 words on the cover file, and
+  APA 6th edition. The pack follows the current guidelines page (#1), which has none of these.
 
-## Bounded live-check rules
+## UNVERIFIED / live-check items
 
-- **Current Co-Editors (verified 2026-06-22):** **Silvia Knobloch-Westerwick (Ohio State University)** and **Jennifer Gibbs (University of California, Santa Barbara)**, per the SAGE Communication Research editorial-board page (`journals.sagepub.com/editorial-board/crx`). Re-open the live SAGE masthead before relying on the slate, since editor roles rotate.
-- Do not assert a registered-reports track for CR unless it appears in the live guidelines or calls for papers.
-- Re-open the live SAGE open-access page before quoting any optional OA amount, since standard submission/publication is fee-free but open-access charges vary.
+- **Open-access fee amount:** not on the pages read.
+- **Decision categories:** not stated on the pages read.
+- **Registered reports:** no such track appears in the guidelines; do not assert one.
+- **Cover letter:** not in the listed file set. It is mentioned only for declaring third-party writing
+  assistance.
+
+## Machine-readable submission rules
+
+Compiled from the prose above for tools/preflight.py; the prose is authoritative and python3 tools/venue_rules.py --check fails if the two disagree.
+
+```json
+{
+  "schema": "ajs-preflight-rules/1",
+  "venue": "Communication Research",
+  "verified": "2026-12-27",
+  "rules": {
+    "main_text_pages_max": {"value": 45, "source": "https://journals.sagepub.com/author-instructions/crx", "note": "double spaced; counts abstract, main text, references, tables and figures; supplementary files and online appendices excluded (archive capture 2026-12-18)"},
+    "page_limit_includes_references": {"value": true, "source": "https://journals.sagepub.com/author-instructions/crx"},
+    "abstract_words_max": {"value": 150, "source": "https://journals.sagepub.com/author-instructions/crx"},
+    "abstract_format": {"value": "unstructured", "source": "https://journals.sagepub.com/author-instructions/crx"},
+    "keywords_required": {"value": true, "source": "https://journals.sagepub.com/author-instructions/crx"},
+    "keywords_min": {"value": 4, "source": "https://journals.sagepub.com/author-instructions/crx"},
+    "keywords_max": {"value": null, "note": "no maximum in the current guidelines; SAGE's older product-page notes say 4 to 5"},
+    "review_mode": {"value": "double-blind", "source": "https://journals.sagepub.com/author-instructions/crx", "note": "'double-anonymized': identifying information goes on a separate title page that reviewers do not see"},
+    "separate_upload_statements": {"value": ["acknowledgments", "conflict_of_interest", "funding", "ethics_approval", "informed_consent", "data_availability"], "source": "https://journals.sagepub.com/author-instructions/crx", "note": "on the title page, not in the anonymized manuscript; keep every declaration heading and write 'Not applicable' where so"},
+    "conditional_statements": {"value": ["ai_use_disclosure"], "source": "https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy", "note": "if AI materially contributed: disclose on the title page and in the manuscript; routine grammar/formatting help exempt"},
+    "reference_style": {"value": "APA (edition not named)", "source": "https://journals.sagepub.com/author-instructions/crx"},
+    "file_format": {"value": "Word preferred; no template; figures and tables at the end of the manuscript file; separate title page", "source": "https://journals.sagepub.com/author-instructions/crx"},
+    "submission_fee": {"value": "none to submit or publish", "source": "https://journals.sagepub.com/author-instructions/crx"},
+    "apc": {"value": null, "note": "optional open access is for a fee; the amount was not on the pages read"},
+    "portal": {"value": "Sage Track / ScholarOne (https://mc.manuscriptcentral.com/commresearch)", "source": "https://journals.sagepub.com/author-instructions/crx"},
+    "data_code_policy": {"value": "encouraged: share data in a public repository, include a data-availability statement, cite the data", "source": "https://journals.sagepub.com/author-instructions/crx"},
+    "supplement_policy": {"value": "online appendices and supplementary files allowed and outside the 45-page limit; use appendices sparingly", "source": "https://journals.sagepub.com/author-instructions/crx"},
+    "preprint_policy": {"value": "accepted; give the DOI at submission; do not update the preprint during review; link to the published article after acceptance", "source": "https://journals.sagepub.com/author-instructions/crx"},
+    "llm_policy": {"value": "AI cannot be an author; disclose material AI use on the title page and in the manuscript", "source": "https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy"},
+    "cover_letter": {"value": null, "note": "guidelines neither require nor discourage one; mentioned only for declaring third-party writing assistance"}
+  }
+}
+```

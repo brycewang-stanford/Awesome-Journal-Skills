@@ -25,13 +25,13 @@ If removing the SI breaks the argument, the partition is wrong — pull the esse
 
 ## Methods vs. SI (a common confusion)
 
-Nature Geoscience has *both* an online Methods section and Supplementary Information; they are not the same:
+Nature Geoscience has an online Methods section, **Extended Data**, *and* Supplementary Information; they are not the same. Extended Data is a set of at most 10 online-only figures/tables giving essential background to the main paper. The journal wants Supplementary Figures used only when Extended Data is not appropriate:
 
 | Content                                              | Home           |
 |------------------------------------------------------|----------------|
 | Reproducible protocol (instrument, model config, statistics) | online Methods |
 | Full uncertainty budget / error propagation           | online Methods |
-| Extended data figures, additional maps/sections       | SI             |
+| Essential background figures, key additional maps/sections | Extended Data (≤10) |
 | Full model ensemble members, sensitivity sweeps        | SI             |
 | Supporting derivations / lengthy algebra               | SI             |
 | Secondary proxies, additional sites, robustness checks | SI             |
@@ -42,7 +42,7 @@ Nature Geoscience has *both* an online Methods section and Supplementary Informa
 ## SI organization
 
 - Mirror the Article's logic: order SI sections to match the order they are cited in the main text and Methods.
-- Give SI sections clear headings and self-contained captions; label figures/tables **Fig. Sn / Table Sn / Supplementary Note n**.
+- Give SI sections clear headings and self-contained captions; label items **Supplementary Fig. n / Supplementary Table n / Supplementary Note**, always with the word "Supplementary", and supply text, figures, and simple tables as one PDF.
 - Every SI item is **cited from the main text or Methods** at the point it is relevant; nothing goes uncited.
 - Keep notation, units, and symbol definitions consistent with the main text and Methods.
 - Keep the SI honest: it is peer-reviewed alongside the Article, not a place to bury weak results, unvalidated model runs, or claims the referees did not vet.
@@ -54,8 +54,8 @@ Nature Geoscience has *both* an online Methods section and Supplementary Informa
 - [ ] Reproducible protocol is in online Methods, not scattered in SI
 - [ ] Every SI item is cited from the main text or Methods at the relevant point
 - [ ] SI sections ordered to match their citation order
-- [ ] SI figures/tables labeled Fig. Sn / Table Sn distinctly
-- [ ] Extended data, full ensembles, and derivations live in SI
+- [ ] SI figures/tables labeled "Supplementary Fig. n" / "Supplementary Table n", numbered separately from Extended Data
+- [ ] Essential background figures are in Extended Data (≤10); full ensembles and derivations live in SI
 - [ ] Notation and units consistent across main text, Methods, and SI
 
 ## Anti-patterns
@@ -75,9 +75,9 @@ Nature Geoscience has *both* an online Methods section and Supplementary Informa
 【Methods vs. SI split correct】yes / fix
 【SI sections】S1: ... / S2: ... (cited from main text/Methods?)
 【Headline evidence only in SI?】none / move back: ...
-【SI labels】Fig. Sn / Table Sn?  yes / fix
+【SI labels】"Supplementary Fig. n" / "Supplementary Table n"?  yes / fix
 【Notation consistent across all three】yes / fix
 【Next】ngeo-writing-style or ngeo-length-management
 ```
 
-> SI scope, labeling, and the Methods/SI boundary evolve — verify on the official Nature Geoscience author pages (Checked: 2026-07-16).
+> SI scope, labeling, and the Methods/SI boundary evolve — verify on the official Nature Geoscience author pages (re-verified 2026-12-27).

@@ -14,7 +14,7 @@ description: Use when anticipating the experimentalist referee's objections for 
 
 ## Who reviews you here, and what they look for
 
-Experimental Economics uses **anonymous (double-blind) refereeing**, and accepted papers need the approval of **two editors** (检索于 2026-06；以官网为准). Your referees are practicing experimentalists. They are unimpressed by topical novelty and intensely focused on **design integrity**. They read in a predictable order: gates first, then the contrast, then inference, then reproducibility. Pre-empt each.
+Experimental Economics uses **single-anonymized review** — referees know who you are, you do not know who they are — and accepted papers need the approval of **two editors** (检索于 2026-12-27；以官网为准). Your referees are practicing experimentalists. They are unimpressed by topical novelty and intensely focused on **design integrity**. They read in a predictable order: gates first, then the contrast, then inference, then reproducibility. Pre-empt each.
 
 ## The standard pushbacks, ranked by lethality
 
@@ -63,7 +63,7 @@ An auction experiment expects the "your stakes are hypothetical in the practice 
 
 ## Shaping the cover letter and reviewer pool
 
-Under double-blind review you cannot influence the referees' identities, but you can influence *who the editors think should review it* and *how they frame the contribution*. A cover letter that names the methods advance in one crisp sentence steers the paper toward experimentalist referees rather than topical ones. Suggesting two or three non-conflicted experts who know the *procedure* you use (not just the topic) helps the editors route the paper to readers who can evaluate the design on its merits — and who are less likely to mistake a methods paper for a JEBO-style topic paper.
+Under single-anonymized review the referees can see your names and your earlier work, and you will not learn theirs; what you can influence is *who the editors think should review it* and *how they frame the contribution*. A cover letter that names the methods advance in one crisp sentence steers the paper toward experimentalist referees rather than topical ones. Suggesting two or three non-conflicted experts who know the *procedure* you use (not just the topic) helps the editors route the paper to readers who can evaluate the design on its merits — and who are less likely to mistake a methods paper for a JEBO-style topic paper.
 
 ## Checklist
 

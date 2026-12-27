@@ -55,7 +55,7 @@ A careful, well-characterized, but incremental result can **pass rigor and still
 
 - Equating a *record number* with an *advance* — Adv. Mater. rewards the new principle behind the number
 - Claiming broad impact by listing applications the material has not been shown to enable
-- "Salami-slicing" a broader study into a thin Communication to chase the venue
+- "Salami-slicing" a broader study into a thin paper to chase the venue
 - Submitting an optimization paper reframed with impact language but no new material science
 - Ignoring that editors desk-reject on novelty/impact before any characterization is read
 

@@ -9,20 +9,20 @@ ITCS runs on **one annual cycle** with a distinctive rhythm: submit in **early S
 **yes/no in November with no rebuttal in between**, and present the following **January**, with
 open-access publication in **LIPIcs**. There is no second round, no revise-and-resubmit, and no
 author-response phase, so the leverage is almost entirely *before* the deadline. Plan the year
-backward from that September date. Every date below is the **ITCS 2026 snapshot** (Bocconi,
-Milan); reopen the current call — see
+backward from that September date. Every date below is the **ITCS 2027 snapshot** (Simons
+Institute, UC Berkeley), read on 2026-12-27; reopen the current call — see
 [`../../resources/official-source-map.md`](../../resources/official-source-map.md).
 
-## The single-cycle calendar (ITCS 2026 anchor)
+## The single-cycle calendar (ITCS 2027 anchor)
 
-| Phase | ITCS 2026 date | What actually happens |
+| Phase | ITCS 2027 date | What actually happens |
 |---|---|---|
-| Abstract / registration | **4 Sep 2025** (7:59:59 PM EDT) | Title, abstract, authors, conflicts locked in HotCRP; the abstract drives PC bidding |
-| Full-paper submission | **6 Sep 2025** (7:59:59 PM EDT) | Anonymized PDF with complete proofs uploaded |
-| Reviewing (no rebuttal) | Sep-Oct 2025 | PC + external reviewers read; **no author-response phase** |
-| Notification | **~10 Nov 2025** | Accept / reject; there is no Major Revision category |
-| Camera-ready | Late 2025 (per call) | `lipics-v2021` class, de-anonymized, LIPIcs metadata |
-| Conference | **27-30 Jan 2026** | Talks, Graduating Bits session, community mixing at Bocconi |
+| Abstract / registration | **2 Sep 2026** (4:59pm PDT) | Title, abstract, authors, conflicts locked in HotCRP; the abstract drives PC bidding |
+| Full-paper submission | **4 Sep 2026** (4:59pm PDT) | Anonymized PDF with complete proofs uploaded; conflicts of interest declared; AI Disclosure statement if due |
+| Reviewing (no rebuttal) | Sep-Oct 2026 | PC + external reviewers read; **no author-response phase announced** |
+| Notification | **6 Nov 2026** | Accept / reject; there is no Major Revision category |
+| Camera-ready | Set in the acceptance instructions (not on the call) | `lipics-v2021` class, de-anonymized, LIPIcs metadata |
+| Conference | **12-15 Jan 2027** | In-person talks, Graduating Bits session, community mixing at the Simons Institute |
 
 Because there is no rebuttal and no second deadline, treat the September upload as **final** in a
 way authors from rebuttal venues underestimate: the paper must answer the reviewer's objections
@@ -60,11 +60,13 @@ objections in the prose.
 
 - **Accept:** move to [`itcs-camera-ready`](../itcs-camera-ready/SKILL.md) — switch to
   `lipics-v2021`, de-anonymize, complete ACM CCS / keywords / funding, and hit the LIPIcs
-  production deadline. Register at least one author to present. Consider submitting a Graduating
+  production deadline. Register at least one author to present, and record the 20-25 minute talk
+  that ITCS 2027 asks authors to upload. Consider submitting a Graduating
   Bits talk if a coauthor is near graduation.
 - **Reject:** there is no resubmission to a later ITCS round this year (single cycle). Route the
-  paper — often to STOC/FOCS/SODA on depth, or to a journal — via the table in
-  [`itcs-topic-selection`](../itcs-topic-selection/SKILL.md). The reviews, though not rebuttable,
+  paper — often to FOCS/SODA/STOC on depth, or to a journal — via the table in
+  [`itcs-topic-selection`](../itcs-topic-selection/SKILL.md). Check the calendar: STOC 2027 closed
+  on 2 November 2026, four days before the ITCS 2027 notification. The reviews, though not rebuttable,
   are usually substantive; use them to sharpen the next submission.
 
 ## The Graduating Bits and community layer
@@ -78,11 +80,11 @@ talk.
 
 ## Reverify each cycle
 
-- The exact abstract and paper deadlines, and the AoE/EDT timezone of the cutoff.
+- The exact abstract and paper deadlines, and the timezone of the cutoff (2027: Pacific).
 - Whether the current call still runs **no rebuttal** (the theory-venue norm, but confirm).
 - The camera-ready deadline and the current LIPIcs class/version.
-- The host, city, and dates — **ITCS 2027 is 待核实** as of 2026-07-09; do not carry Bocconi
-  forward.
+- The host, city, and dates — **ITCS 2028 is 待核实** (no call published as of 2026-12-27); do not
+  carry Berkeley forward.
 
 ## Output format
 

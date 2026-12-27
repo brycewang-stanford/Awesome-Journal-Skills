@@ -39,7 +39,7 @@ If you assemble effect sizes into a quantitative synthesis (forest plot, meta-re
 
 ## Reproduced vs. re-drawn figures
 
-When a figure from a reviewed study is central, prefer a **re-drawn synthesis figure** (your own panel placing several studies on common axes) over copying one study's exhibit — it serves the review's argument and avoids consensus-by-accident. If you reproduce an original figure, attribute it and secure any permission Annual Reviews requires (检索于 2026-06；以官网为准).
+When a figure from a reviewed study is central, prefer a **re-drawn synthesis figure** (your own panel placing several studies on common axes) over copying one study's exhibit — it serves the review's argument and avoids consensus-by-accident. If you reproduce an original figure, credit the source at the end of the caption and obtain permission, paying any fee, **before you submit** (检索于 2026-12-27；以官网为准).
 
 ## Checklist
 

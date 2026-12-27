@@ -1,7 +1,7 @@
 # CPS Submission Preflight Checklist
 
 Copy-paste and tick before submitting to **SAGE Track (ScholarOne)**. Verify every volatile item on the
-live SAGE author-instructions page for *Comparative Political Studies* (检索于 2026-06；以官网为准).
+live SAGE author-instructions page for *Comparative Political Studies* (last checked 2026-12-27).
 
 ## Fit & contribution
 - [ ] The paper makes a **comparative** claim (cross-national, subnational, or over-time) with leverage
@@ -11,9 +11,10 @@ live SAGE author-instructions page for *Comparative Political Studies* (检索�
 
 ## Manuscript & formatting
 - [ ] **Anonymized** main file (no names, affiliations, acknowledgments, grant numbers, or identifying metadata)
-- [ ] Separate **title page** with all author/contact/acknowledgment info
+- [ ] Separate **title page** with all author/contact/acknowledgment info and every **Statements and
+      Declarations** sub-heading ("Not applicable" where relevant)
 - [ ] Word count **≤ 11,000** (references, tables, figures **excluded**); count reported as required
-- [ ] **Unstructured abstract, ~150 words**, between title and body
+- [ ] **Unstructured abstract, 150 words**, between title and body; at least **2 keywords** after it
 - [ ] References in **APA-style author-date** (SAGE house); every in-text cite has a list entry and vice versa
 - [ ] Double-spaced, 1" margins, 12-pt (Times New Roman preferred)
 - [ ] Self-references neutralized ("our prior work" → "[Author, year]")
@@ -25,13 +26,14 @@ live SAGE author-instructions page for *Comparative Political Studies* (检索�
 
 ## Identifiers & transparency
 - [ ] **ORCID** linked for the submitting author in SAGE Track (co-authors encouraged to link before acceptance)
-- [ ] **Data availability statement** included (available where / why not shared)
+- [ ] **Data availability statement** on the title page (available where / why not shared)
 - [ ] Quantitative papers: replication materials (data, code, log files, README, seeds, pinned versions)
       **staged for the CPS Dataverse** — final acceptance is gated on the deposit
 - [ ] Restricted data: explanation + access instructions; editorial office consulted if sharing is required
 - [ ] Optional **anonymized pre-analysis plan** attached as supplementary material; registered vs. exploratory marked
 
 ## Final pass
+- [ ] Cover letter explains why the paper suits CPS; any generative-AI use disclosed per Sage policy
 - [ ] Supplementary / online appendix complete and referenced from the main text
 - [ ] Every printed result reproduces from the deposited script
 - [ ] All claims re-verified against the live SAGE author-instructions page

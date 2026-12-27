@@ -39,7 +39,7 @@ A strong POQ paper usually clears all four:
 |-------------------------|--------------|
 | Substantive opinion finding | what it changes about how we understand attitudes, behavior, or communication |
 | Methodological | what survey-error source it reduces or quantifies, and for whom it generalizes |
-| Trend / current opinion | why this movement matters now and how the polls support the read (Polls in Context) |
+| Trend / current opinion | how poll results on a topic shift with time, country, wording or method, from secondary data (Polls in Context) |
 | Replication / extension | which influential finding it tests and what is newly learned (Research Note) |
 
 ## Type choice
@@ -47,8 +47,12 @@ A strong POQ paper usually clears all four:
 - **Original Article** — full study, broad claim, ≤ 6,500 words of text and notes.
 - **Research Note** — one crisp contribution (a single finding, a decisive replication, a focused
   methods result), < 3,000 words. Do not pad it into an Article.
-- **Polls in Context** — short, timely interpretation of current poll data, ≤ 2,500 words.
-- **Research Synthesis** — integrative review consolidating a literature, ≤ 6,500 words.
+- **Polls in Context** — secondary analysis of how context (time, country, wording, mode, sampling)
+  shapes poll results on a topic, ≤ 2,500 words. Contact the section editor before submitting. POQ says
+  it should not involve primary data collection or test causal hypotheses or mechanisms; for time
+  trends, focus on questions asked repeatedly in near-identical wording.
+- **Research Synthesis** — integrative review consolidating a literature, ≤ 6,500 words; the title must
+  begin with RESEARCH SYNTHESIS, and authors are encouraged to contact the editors first.
 
 ## Reframing toward POQ (before → after)
 
@@ -65,8 +69,9 @@ micro-rewrites in the POQ register:
   (measurement) with stated generalizability.
 - **Poll dump → current opinion.** *Before:* "Recent polls on issue X are summarized." → *After:*
   "Three probability polls fielded across the campaign show opinion moved only among low-attention
-  independents — evidence against the saturation account." That is a Polls in Context claim, not a
-  compilation.
+  independents." Drawn from existing polls, that is descriptive variation over time and across groups,
+  so it can go to Polls in Context; testing a causal mechanism for the shift
+  belongs in a Research Note or Article.
 
 If no rewrite produces a mechanism, an error source, or an interpretable movement in opinion, the
 project is off-fit — stop before drafting.

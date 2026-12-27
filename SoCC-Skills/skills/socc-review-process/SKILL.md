@@ -1,12 +1,13 @@
 ---
 name: socc-review-process
-description: Use when reasoning about how an ACM SoCC submission is evaluated, covering dual-anonymous review, the two-round-per-year model with the no-cross-round-resubmission rule, the author-response (rebuttal) period, the joint SIGMOD+SIGOPS reviewer pool that reads for both systems and data quality, and how SoCC's process differs from OSDI/NSDI/EuroSys.
+description: Use when reasoning about how an ACM SoCC submission is evaluated, covering dual-anonymous review, the per-edition round count (two rounds in 2026) with the no-cross-round-resubmission rule, the author-response (rebuttal) period, the joint SIGMOD+SIGOPS reviewer pool that reads for both systems and data quality, and how SoCC's process differs from OSDI/NSDI/EuroSys.
 ---
 
 # SoCC Review Process
 
 Model the pipeline before interpreting any single review. SoCC — the ACM Symposium on Cloud
-Computing — evaluates papers through a **dual-anonymous, two-round** process with a **rebuttal**,
+Computing — evaluates papers through a **dual-anonymous** process with a **rebuttal** (two rounds in
+the 2026 edition, one in 2024 and 2025),
 and its reviewer pool is drawn from **both SIGMOD and SIGOPS**. The most consequential mental shift
 for authors arriving from a pure systems or pure data venue is that your paper is judged on **both**
 axes at once: a systems reviewer probes the mechanism and the deployment, a data/measurement
@@ -16,16 +17,18 @@ both.
 ## Process model
 
 - Submission and review run on **HotCRP** with **dual anonymity**: reviewers do not see authors and
-  authors do not see reviewers.
-- SoCC runs **two rounds per year**, each a self-contained accept/reject cycle with its own
-  abstract, submission, **author-response window**, and notification. A paper **rejected in Round 1
-  cannot be resubmitted to Round 2** the same year.
+  authors do not see reviewers. Industry papers may name the company or product, not the authors.
+- SoCC 2026 ran **two rounds**, each a self-contained accept/reject cycle with its own abstract,
+  submission, **author-response window**, and notification. A paper **rejected in Round 1 could not be
+  resubmitted to Round 2**. Check the round count of the edition you target.
+- Some papers are **early-rejected** before the response window and get no rebuttal.
 - Each paper is read by multiple PC members spanning the systems-and-data pool, who weigh the
   significance of the cloud contribution, soundness of the design, quality of the measurement
   (throughput, latency, **tail**, and **cost**), realism of the deployment or trace, and
   reproducibility.
 - Decisions are **accept / reject** per round (SoCC does not run a journal-style Major-Revision
-  cycle); the **rebuttal** is the author's one written turn to move a borderline paper before the
+  cycle). Every non-rejected paper is **shepherded**, and final acceptance is conditional on the
+  shepherd's approval. The **rebuttal** is the author's one written turn to move a borderline paper before the
   PC discussion.
 - Accepted papers appear in the ACM DL SoCC proceedings and are presented at the symposium.
 
@@ -54,9 +57,9 @@ other's expense.
 - **vs. EuroSys / ATC:** both are broad systems venues; SoCC narrows to cloud and adds the SIGMOD
   half of the reviewer pool. A paper with a genuine data-management dimension is read more
   natively at SoCC than at a pure-systems venue.
-- **vs. a single-deadline venue:** SoCC's **two rounds** give a second chance within the year — but
-  only to a *different* (or the same, next-year) paper, since a Round-1 reject cannot re-enter Round
-  2.
+- **vs. a single-deadline venue:** a two-round edition such as SoCC 2026 gives a second
+  deadline within the year — but only for a *different* paper, since a Round-1 reject cannot re-enter
+  Round 2.
 
 ## Who reads you
 

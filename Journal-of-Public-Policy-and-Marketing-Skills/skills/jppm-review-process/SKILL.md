@@ -43,11 +43,13 @@ If two or more of these describe the draft, fix upstream (`jppm-topic-selection`
 
 | Decision | Reading | Move |
 |----------|---------|------|
-| Desk reject | fit failure — usually one of the six patterns above | rework fit or reroute; do not resubmit cosmetics |
-| Reject after review | counterfactual or contribution not credible to either camp | major rebuild; consider JCA/Macromarketing if the lever was the weak part |
+| Desk reject | fit failure — usually one of the six patterns above | reroute; AMA journals do not reconsider a rejected manuscript, revised or not |
+| Reject after review | counterfactual or contribution not credible to either camp | take it elsewhere (consider JCA/Macromarketing if the lever was the weak part); only a sufficiently new paper, with its history disclosed, can come back to JPP&M |
 | Major revision | the policy question is valued; evidence or framing must tighten | budget realistically — new analyses are common, new data sometimes |
 | Minor revision | substance accepted | comply precisely; keep the page cap in mind as you add |
 | Conditional accept | editorial polish | execute; verify statements still current at resubmission |
+
+An appeal is only for a demonstrable error that decided the outcome, not for disagreement with the editors' judgment: a letter of two pages or less to the Editors in Chief within three months of the decision. An unsuccessful appeal forfeits further appeals for that editor's term.
 
 Timelines vary with the reviewer mix and editor transition; expect an experimental-plus-policy pool to take longer than a single-discipline one, and re-check current turnaround expectations with the editorial office rather than folklore.
 
@@ -62,7 +64,7 @@ Timelines vary with the reviewer mix and editor transition; expect an experiment
 
 ## Anti-patterns
 
-- **Resubmitting a desk reject** with a rewritten discussion and the same fit problem
+- **Resubmitting a desk reject**, however rewritten — AMA policy returns it without review
 - **Answering the loud reviewer** while the AE's stated concern goes unaddressed
 - **Treating "strengthen policy contribution" as a word-count task** rather than an evidence/framing task
 - **Ignoring the practitioner reviewer** because their comments lack citations — their realism check often decides the AE

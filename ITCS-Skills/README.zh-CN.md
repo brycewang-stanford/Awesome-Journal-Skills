@@ -8,12 +8,10 @@
 或期刊；把概念贡献写得让程序委员会在看到定理之前就先看到创新；准备轻量双盲的 LIPIcs 投稿并附
 **完整证明**；理解 **无 rebuttal** 的评审；以及完成开放获取的 LIPIcs camera-ready。
 
-官方依据核验于 **2026-07-09**：ITCS 2026（米兰 Bocconi）HotCRP 站点与截止日期页、`itcs-conf.org`
-的历年 call for papers、LIPIcs/DROPS 会议录（第 362 卷 = ITCS 2026）、dblp 的 `conf/innovations`
-数据流、Bocconi 计算科学系的 ITCS 2026 页面，以及维基百科的历史条目。在核验环境中直接抓取
-`itcs2026.hotcrp.com`、`itcs-conf.org`、`cs.unibocconi.eu`、`drops.dagstuhl.de` 均返回 403，因此
-官方页面通过对确切 URL 的搜索引擎渲染阅读，并至少在两个独立来源之间交叉核对；完整证据链（含所有仍
-标注 待核实 的条目）见 [`resources/official-source-map.md`](resources/official-source-map.md)。
+官方依据于 **2026-12-27** 直接阅读官方页面重新核验：ITCS 2027 征稿页（https://itcs-conf.org/）、
+其 HotCRP 截止日期页与本地信息站点、ITCS 2026 征稿页、LIPIcs 会议录页（第 362 卷 = ITCS 2026）以及
+LIPIcs 作者说明。dblp 与维基百科历史条目的最近阅读日期仍为 2026-07-09。ITCS 2027 已截稿，当日尚无
+ITCS 2028 征稿页；完整证据链（含所有仍标注 待核实 的条目）见 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 > 缩写撞名提醒：有若干无关会议也缩写为 "ITCS"（IEEE 智能交通系统会议实为 *ITSC*；WikiCFP 上还有各种
 > "Information Technology and Computer Science / Convergence and Services" workshop）。**本包无一事实
@@ -21,7 +19,7 @@
 
 ## ITCS 与兄弟会议有何不同
 
-以下 2026 周期已核验的会议机制，驱动了各技能中的大部分建议，也是从 STOC/FOCS、SODA 或期刊转投而来
+以下 2027 周期已核验的会议机制，驱动了各技能中的大部分建议，也是从 STOC/FOCS、SODA 或期刊转投而来
 的作者最常犯错之处：
 
 - **概念创新是遴选标准，而非并列时的加分项。** ITCS 明确寻找引入新模型、提出新问题、建立意外联系的
@@ -30,14 +28,17 @@
 - **纯理论：思想与证明，没有代码。** 这里 **没有 artifact 评审、没有可复现性打包**。"可复现性"的对应
   物是一份**完整、可核验的证明**；"artifact"的对应物是让评审能验证每一条核心论断的**完整版附录或
   arXiv/ECCC 预印本**。
-- **每年一次截稿，在九月初。** ITCS 2026 于 **2025 年 9 月 6 日** 截稿，十一月通知，次年一月开会
-  （Bocconi，2026 年 1 月 27–30 日）。每年仅一次投稿截止——没有滚动轮次，没有第二周期。
+- **每年一次截稿，在九月初。** ITCS 2027 于 **2026 年 9 月 4 日** 截稿，11 月 6 日通知，次年一月开会
+  （Berkeley，2027 年 1 月 12–15 日）。每年仅一次投稿截止——没有滚动轮次，没有第二周期。
 - **轻量双盲。** 投稿隐去姓名、单位、邮箱，但**鼓励作者把完整版发到 arXiv / ECCC / Cryptology
   ePrint**，且重要参考文献**不**匿名。之所以"轻量"，是因为通过预印本去匿名被容忍而非查处。
-- **无 rebuttal。** 遵循理论会议惯例，ITCS 在**没有作者答辩轮次**、没有 revise-and-resubmit 的情况下
-  作出接收/拒稿决定。没有第二次申辩的机会——投稿必须在提交前就回应审稿人的可能异议。
+- **投稿时的两项声明。** 2027 年征稿要求投稿时申报利益冲突；若生成式 AI 实质影响了论文内容，还须在
+  论文末尾附 "AI Disclosure" 声明。
+- **未公布 rebuttal。** 遵循理论会议惯例，ITCS 2027 征稿与日期页**均未列出作者答辩轮次**，也没有
+  revise-and-resubmit。没有第二次申辩的机会——投稿必须在提交前就回应审稿人的可能异议。
 - **LIPIcs 开放获取，无 APC。** 论文以 `lipics-v2021` 文类发表于 **LIPIcs**（Schloss Dagstuhl），
-  开放获取、CC 许可、**无版面费**。这是 Dagstuhl 路线，不是 ACM `acmart`、也不是 IEEE `IEEEtran`。
+  开放获取、CC 许可、作者**无版面费**。这是 Dagstuhl 路线，不是 ACM `acmart`、也不是 IEEE `IEEEtran`。
+  作者可请求程序主席只在会议录中发表一页摘要并链接全文。
 - **版面宽松但需完整证明，并有前 10 页"亮点窗口"。** 投稿单栏、字号 >= 11pt，**无硬性页数上限**；
   惯例是前 10 页呈现论文的亮点与意义，随后附**完整证明**（可置于附录）。
 - **Graduating Bits 文化。** 一个由临近毕业（前后皆可）的研究者作简短报告的固定环节，赋予 ITCS 一种
@@ -54,7 +55,7 @@
 | [`itcs-experiments`](skills/itcs-experiments/SKILL.md) | 把证据匹配到*理论*论断：证明为主要证据，配以举例与分离结果，以及罕见且界定清晰的示例性实验或模拟。 |
 | [`itcs-reproducibility`](skills/itcs-reproducibility/SKILL.md) | 让数学可核验：完整证明、自足定义、arXiv/ECCC 上的完整版，以及对所依赖前人结果的追溯。 |
 | [`itcs-supplementary`](skills/itcs-supplementary/SKILL.md) | 按"审稿人必须核验什么"在正文与附录/完整版之间切分——任何核心证明都不得只存在于 PC 无需阅读的预印本里。 |
-| [`itcs-submission`](skills/itcs-submission/SKILL.md) | 最终 HotCRP 审查：单栏 >= 11pt 格式、前 10 页亮点窗口、轻量双盲清查、证明完整性、以及归档式先前发表检查。 |
+| [`itcs-submission`](skills/itcs-submission/SKILL.md) | 最终 HotCRP 审查：单栏 >= 11pt 格式、前 10 页亮点窗口、轻量双盲清查、利益冲突与 AI 声明、证明完整性、以及归档式先前发表检查。 |
 | [`itcs-review-process`](skills/itcs-review-process/SKILL.md) | 建模评审流程——PC 加外审、概念创新权重、轻量双盲、**无 rebuttal**、接收/拒稿——以及作者（有限的）着力点。 |
 | [`itcs-author-response`](skills/itcs-author-response/SKILL.md) | 应对 ITCS **没有 rebuttal** 的现实：在投稿中预先化解异议，并处理决定后的通信、改投选路与 camera-ready 窗口。 |
 | [`itcs-artifact-evaluation`](skills/itcs-artifact-evaluation/SKILL.md) | 把"artifact"适配到纯理论：完整证明附录与 arXiv/ECCC 完整版*就是* artifact——如何在无代码轨道下让论断可独立核验。 |
@@ -64,8 +65,8 @@
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 十个带 URL 与访问日期的来源；已核验的 2026 事实；访问方法说明；显式的 待核实 清单。 |
-| [`resources/external_tools.md`](resources/external_tools.md) | 官方站点与网关受阻时的交叉核对来源，以及作者侧核验环节。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 十五个带 URL 与访问日期的来源；已核验的 2027 事实；访问方法说明；显式的 待核实 清单；机器可读规则块。 |
+| [`resources/external_tools.md`](resources/external_tools.md) | 官方站点与交叉核对来源，以及作者侧核验环节。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 跨概念贡献类型、已核验的 ITCS 论文，附自检问题与兄弟会议防混淆护栏。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 一篇虚构新模型论文的摘要与引言，按 ITCS"创新先行"结构重写，前 -> 后对照。 |
 | [`resources/code/README.md`](resources/code/README.md) | 为何这一纯理论包不附带代码工具集，以及取而代之的证明可核验性检查。 |
@@ -102,26 +103,29 @@ claude plugin install itcs-skills
    与决定后改投；随后用 `itcs-camera-ready` 完成 LIPIcs 生产环节——若结果相反，则回到
    `itcs-topic-selection` 的选路表。
 
-## 2026 周期锚点事实（历史快照，非永久规则）
+## 2027 周期锚点事实（单周期快照，非永久规则）
 
-- ITCS 2026 是第 **17** 届：**意大利米兰 Bocconi 大学，2026 年 1 月 27–30 日**；摘要/注册
-  2025 年 9 月 4 日，投稿 9 月 6 日（美东时间 19:59:59），通知约 11 月 10 日；经
-  `itcs2026.hotcrp.com`。会议录：**LIPIcs 第 362 卷**。
+- ITCS 2027 是第 **18** 届：**加州大学伯克利分校 Simons 研究所，2027 年 1 月 12–15 日**；摘要/注册
+  2026 年 9 月 2 日，投稿 9 月 4 日（太平洋时间 16:59），通知 11 月 6 日；经
+  `itcs2027.hotcrp.com`；程序主席 Yuval Ishai（Technion 与 AWS）。
+- ITCS 2026 是第 **17** 届：**意大利米兰 Bocconi 大学，2026 年 1 月 27–30 日**；会议录
+  **LIPIcs 第 362 卷**，由程序主席 Shubhangi Saraf 编辑。
 - 出版：**LIPIcs**（Schloss Dagstuhl），开放获取，无 APC，`lipics-v2021` 文类。评审：
   **轻量双盲**、**无 rebuttal**、接收/拒稿。
-- 格式：单栏、字号 >= 11pt、**无硬性页数上限**；前 10 页亮点窗口；须附**所有核心论断的完整证明**
+- 格式：单栏、字号 >= 11pt、**未规定页数上限**；前 10 页亮点窗口；须附**所有核心论断的清晰证明**
   （允许放附录）。
-- ITCS 2027 的主办地/日期/截稿在 2026-07-09 时点仍为 **待核实**——请重开当期 call。
+- 录用论文：由已注册作者现场报告，并上传 20–25 分钟的预录报告。
+- ITCS 2028 的主办地/日期/截稿在 2026-12-27 时点仍为 **待核实**——请重开当期 call。
 
 ## 事实纪律
 
 本包区分三类陈述，各技能均力求保持其可辨：
 
-1. **已核验的 2026 事实** —— 带日期/格式并可溯源到源图中的编号来源（如 LIPIcs 第 362 卷、九月初
-   截稿、轻量双盲规则、无 rebuttal 惯例）。
-2. **转述事实** —— 仅经单一二手渲染读到并如实标注（如 ITCS 2026 程序主席姓名与本地组织者名单）。
-3. **核验时不可确认项** —— 显式标 待核实（如 ITCS 2027 主办地/日期、camera-ready 页数上限、2026
-   接收率与论文数）。
+1. **已核验的 2027（或明确标注的 2026）事实** —— 带日期/格式并可溯源到源图中的编号来源（如 LIPIcs 第 362 卷、九月初
+   截稿、轻量双盲规则、2027 征稿未列 rebuttal）。
+2. **转述事实** —— 仅经单一二手渲染读到并如实标注（如 ITCS 2026 本地组织者名单）。
+3. **核验时不可确认项** —— 显式标 待核实（如 ITCS 2028 主办地/日期、camera-ready 页数上限、2026
+   接收率）。
 
 若任何陈述以第一类口吻呈现第二、三类材料，视为 bug，须对照官方现行页面修正。
 

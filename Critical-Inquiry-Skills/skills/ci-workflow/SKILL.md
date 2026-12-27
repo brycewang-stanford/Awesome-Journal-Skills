@@ -23,8 +23,8 @@ discipline's house organ — so the router's first job is to make sure the essay
 |-----------|--------|----------|
 | Full original argument, interdisciplinary stakes | **Article** (≤ 9,500 words) | normal pipeline below |
 | Reply to or debate with a published CI piece | **Critical Response** (≤ 3,000 words) | `ci-argument-and-intervention` + `ci-scholarly-positioning` |
-| Short notice of a book/exhibition | **Review** (≤ 500 words) | `ci-writing-style` + `ci-submission` |
-| A themed cluster of essays | **Special issue** (editor-proposed) | `ci-review-process` (proposal route) |
+| Short notice of a single, current monograph | **Review** (≤ 500 words) | `ci-writing-style` + `ci-submission` |
+| A themed cluster of essays | **Special issue** (needs a current CI editor as coeditor) | `ci-review-process` (proposal route) |
 
 > The 9,500-word article cap **includes discursive notes and all bibliographical information** — plan
 > the notes into the budget from the start (see `ci-writing-style`).
@@ -79,6 +79,7 @@ Iterate: most essays loop argument ↔ objects ↔ theory several times before t
 - A survey or literature review with no claim of its own (CI wants an intervention, not a digest)
 - Theory used as decoration rather than as an instrument that does work on an object
 - Skipping image permissions and Chicago-note discipline until the end
+- Drafting or polishing the essay with generative AI: CI does not accept it (see `ci-submission`)
 
 
 ## Router pass for Critical Inquiry

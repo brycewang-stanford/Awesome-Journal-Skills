@@ -1,6 +1,6 @@
 ---
 name: jop-submission
-description: Use when running the final pre-submission preflight for The Journal of Politics (JOP) via Editorial Manager — category selection, double-blind preparation, the page budget (Research Article <= 35 / Short Article <= 10, double-spaced 12-point), the Online Appendix <= 25 pages, abstract and keywords, and JOP Style Guide formatting. Final checks; it does not draft content.
+description: Use when running the final pre-submission preflight for The Journal of Politics (JOP) via Editorial Manager — category selection, double-blind preparation, the page budget (Research Article <= 35 / Short Article <= 14, double-spaced 12-point), the Online Appendix <= 25 pages, abstract and keywords, and JOP Style Guide formatting. Final checks; it does not draft content.
 ---
 
 # Submission Preflight (jop-submission)
@@ -15,32 +15,53 @@ failure modes dominate: an **over-the-page-budget** manuscript (JOP counts **pag
 - Unsure which files/metadata Editorial Manager expects
 - Confirming the category's page limit is met and the manuscript is properly anonymized
 
-## Process facts (refreshed 2026-06-20; live-check volatile items on the official page)
+## Process facts (refreshed 2026-12-27; live-check volatile items on the official page)
 
 - **Owner / publisher:** Southern Political Science Association (SPSA) / University of Chicago Press.
 - **Portal:** **Editorial Manager** (`editorialmanager.com/jop`).
+- **Hiatus windows:** JOP periodically closes to new submissions. The Instructions page read 2026-12-27
+  lists **December 16 to January 11** (no year given); resubmissions of revised manuscripts are still accepted.
 - **Review model:** **double-blind** — upload an anonymous version; provide a separate title page.
-- **Categories & length:** **Research Article ≤ 35 pages**, **Short Article ≤ 10 pages**, each
+- **Categories & length:** **Research Article ≤ 35 pages**, **Short Article ≤ 14 pages**, each
   **double-spaced, 12-pt, one-inch margins**, **including** text, footnotes, references, and tables/figures.
+  Official pages disagree on Short Articles: the Instructions and Short Article pages say **14**, while the
+  Style Guide, reviewer, and conditional-accept pages still say 10 — confirm with the editorial office if
+  you are between the two. Treat 35 as a real limit: the Style Guide says initial submissions "may not
+  exceed" it, although the July 2025 archived Instructions called page limits guidance until acceptance and
+  said excessive overruns are returned.
+  **Registered Reports** are a third, permanent submission type with their own guidelines page.
 - **Online Appendix:** separate file, **≤ 25 pages**, **excluded** from the 35-page limit.
 - **Abstract:** **≤ 150 words** (question + approach + findings; no citations); **4–5 keywords**.
 - **Style:** **The JOP Style Guide** (house author-date).
-- **Fee:** no submission/upload-stage charge (verified 2026-06-22 — UChicago Press author
-  instructions/open-access page state no submission fee; green self-archiving is free). Gold OA is
-  optional and granted at the editor's discretion (typically for funder mandates); a UChicago OA
-  request fee around **USD 2,500** has been cited — confirm the current figure on the live page.
+- **Fee:** the Instructions mention no submission fee; green self-archiving is free (12-month embargo).
+  Gold OA is optional, meant mainly for authors whose funder mandates it: **USD 2,500**, CC BY-NC, requested
+  at submission and no later than acceptance; a CC BY licence costs extra.
+- **AI writing is barred:** JOP prohibits using AI tools "to perform core authorial functions such as writing
+  or rewriting text and generating arguments". Disclosure does not make such use acceptable.
+- **AI disclosure (mandatory):** disclose **any** AI tool used on any element of the manuscript or the
+  research behind it — compiling references, copyediting, code, statistics, tables, and figures included —
+  naming the exact version(s) and date(s). Put it at the bottom of the **title and abstract page** and in
+  the **"Additional Information"** field of the submission questionnaire. AI may only do what a research
+  assistant would, cannot be an author, and undisclosed generative-AI use can mean rejection at any stage.
+- **Preprints:** the Instructions are silent; the press's general policy allows noncommercial preprint servers but
+  urges caution under blind review. Tell the editor about any posting.
+- **Human participants:** state that the study complied with relevant law and was approved or deemed exempt
+  by the ethics committee (or followed the Declaration of Helsinki where none exists).
+- **Preregistration:** encouraged for original experiments. Put the link in the letter to the editor, say in
+  the first footnote that the study was preregistered **without** the identifying link, and add the
+  anonymized plan to the appendix (July 2025 archived Instructions).
 
 ## Preflight checklist
 
 ### Category & length (pages, not words)
-- [ ] Category chosen and its **page limit** met (Research ≤ 35 / Short ≤ 10)
+- [ ] Category chosen and its **page limit** met (Research ≤ 35 / Short ≤ 14)
 - [ ] Manuscript **double-spaced, 12-pt, one-inch margins** — measured at the real page count
 - [ ] Footnotes, references, and exhibits counted toward the limit
 - [ ] Online Appendix is a separate file and **≤ 25 pages**
 - [ ] Abstract ≤ 150 words (no citations); **4–5 keywords** listed
 
 ### Anonymity (double-blind)
-- [ ] No author names, affiliations, or acknowledgments in the manuscript
+- [ ] No author names, affiliations, acknowledgments, or grant/funding statements in the manuscript
 - [ ] No first-person self-references ("as we showed in…"); self-citations in third person
 - [ ] Identifying **file metadata stripped** (document properties, comments)
 - [ ] Separate (non-anonymous) title/abstract page prepared as a distinct file
@@ -48,7 +69,10 @@ failure modes dominate: an **over-the-page-budget** manuscript (JOP counts **pag
 ### Format & compliance
 - [ ] JOP Style Guide formatting; consistent author-date citations
 - [ ] Figures/tables self-contained and code-generated (see `jop-tables-figures`)
-- [ ] Ethics / IRB / human-subjects compliance addressed
+- [ ] Ethics / IRB / human-subjects statement included where the work involves human participants
+- [ ] No AI-written or AI-rewritten text, and no AI-generated arguments
+- [ ] **AI-use disclosure** on the title and abstract page **and** in the questionnaire, with versions and dates
+- [ ] Not inside a JOP hiatus window; restricted data flagged to the editor in the cover letter
 - [ ] Replication package staged for the JOP Dataverse, ready for the analyst at conditional acceptance
       (see `jop-replication-and-data-policy`)
 
@@ -115,11 +139,12 @@ bibliography is trimmed, and footnotes fold into the text, bringing it to 34 pag
 ## Output format
 
 ```
-【Category】Research Article (≤35 pp) / Short Article (≤10 pp) — page limit met? [Y/N]
+【Category】Research Article (≤35 pp) / Short Article (≤14 pp) — page limit met? [Y/N]
 【Format】double-spaced 12-pt; exhibits/notes/refs counted? [Y/N]
 【Online Appendix】separate file, ≤25 pp? [Y/N]
 【Abstract + keywords】≤150 words, no citations; 4–5 keywords? [Y/N]
 【Anonymized】text + self-refs + file metadata clean? [Y/N]
+【AI】no AI-written text or arguments; disclosure on title/abstract page + questionnaire, versions + dates? [Y/N]
 【Repro package】staged for JOP Dataverse? [Y/N]
 【Next】await decision → jop-rebuttal on R&R
 ```

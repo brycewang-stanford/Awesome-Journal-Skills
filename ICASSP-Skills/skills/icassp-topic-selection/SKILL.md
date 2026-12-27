@@ -66,6 +66,8 @@ decide.
 ## Sharpening moves before committing
 
 - State the primitive in one sentence; if you cannot, the ICASSP framing does not yet exist.
+- Check the calendar: the ICASSP 2027 deadline (23 September 2026) has passed, and no ICASSP 2028
+  deadline is published as of 2026-12-27.
 - Confirm the result fits four pages with a task-matched metric and a standard baseline; a claim
   that needs journal-length exposition should go to an SPS journal or the OJSP track.
 - For speech work, run the ICASSP-vs-Interspeech table explicitly rather than defaulting to

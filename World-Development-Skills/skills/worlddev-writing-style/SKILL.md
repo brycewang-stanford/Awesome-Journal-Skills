@@ -27,7 +27,7 @@ WD is read by economists, political scientists, sociologists, geographers, publi
 
 ### Abstract discipline (verify limits)
 
-- **≤250 words** (检索于 2026-06；以官网为准); **3–6 keywords**, in English.
+- **≤250 words** (检索于 2026-12-27；以官网为准); **3–6 keywords**, in English.
 - Unstructured, single paragraph; state purpose, approach, key result with magnitude, and the development implication.
 - Avoid undefined abbreviations and in-text references; the abstract must stand alone.
 - Lead with the finding and its stakes, not the method. A WD abstract that never states what was learned about development is a desk-screen risk.

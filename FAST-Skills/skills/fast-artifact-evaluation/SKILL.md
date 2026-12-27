@@ -1,6 +1,6 @@
 ---
 name: fast-artifact-evaluation
-description: Use when packaging a USENIX FAST artifact for the USENIX Artifact Evaluation scheme (Artifacts Available, Artifacts Functional, Results Reproduced), covering what a storage AEC checks first, DOI-issuing archives, the artifact appendix, and the special challenges of storage artifacts that need specific devices, large traces, or long endurance runs on the separate post-acceptance timeline.
+description: Use when packaging a USENIX FAST artifact for the USENIX Artifact Evaluation scheme (Artifacts Available, Artifacts Functional, Results Reproduced), covering what a storage AEC checks first, accepted archives, the artifact appendix, and the special challenges of storage artifacts that need specific devices, large traces, or long endurance runs on the separate post-acceptance timeline.
 ---
 
 # FAST Artifact Evaluation
@@ -15,7 +15,7 @@ deliverable as the badge artifact (de-anonymized, permanently archived, with an 
 
 | Badge | What it certifies | What earns it |
 |---|---|---|
-| Artifacts Available | The artifact is permanently, publicly retrievable | Deposit in a DOI-issuing archive (Zenodo, figshare, Software Heritage) |
+| Artifacts Available | The artifact is permanently, publicly retrievable | Deposit in a repository, not a personal webpage. FAST '27 encourages Chameleon Trovi, CloudLab or Zenodo and also accepts institutional repositories, figshare, Dryad, Software Heritage, GitHub and GitLab |
 | Artifacts Functional | The artifact works and is useful for the paper's outcomes | A documented build/run, a demo, and expected outputs on the AEC's setup |
 | Results Reproduced | An evaluator reproduced the paper's main results | A path from the artifact to the headline numbers |
 
@@ -61,7 +61,8 @@ Assume an evaluator gives your package a bounded time budget. Design for the fir
 [Data]        the archived traces and raw device-counter logs, not just names
 [Provenance]  device models + firmware, host/kernel, mkfs/mount options, seeds
 [License]     an OSI-approved license so the artifact can be evaluated toward Functional/Reproduced
-[Archive]     deposit in a DOI-issuing repository for the Available badge
+[Archive]     deposit in an accepted public repository for the Available badge (no personal pages;
+              a DOI-issuing archive such as Zenodo is the safest choice, not a FAST '27 requirement)
 [Appendix]    write the artifact appendix; add the earned badges to the camera-ready appendix after AE
 ```
 
@@ -85,11 +86,14 @@ drive's and which are the trend.
 
 ## Calibration
 
-- The artifact timeline is *after* acceptance and independent of the camera-ready deadline; do not
-  conflate them.
-- Badge names, the exact set offered, and whether AE is single- or double-anonymous vary by cycle
-  (**待核实** for the precise FAST '27 AEC anonymity model) — confirm on the current Call for
-  Artifacts.
+- The window is short and closes *before* the final-paper deadline. FAST '27: Spring artifacts due
+  16 Jun 2026, decisions 23 Jul; Fall artifacts due 17 Dec 2026, decisions 21 Jan 2027, final files
+  26 Jan 2027. Start packaging while the paper is under review.
+- FAST '27 AE is **single-blind**: evaluators know the authors, authors do not know the evaluators, so
+  the artifact site must carry no analytics or tracking.
+- The Artifact Appendix is up to **two pages**, using the USENIX template.
+- Badge names and the set offered are re-announced per edition (re-checked 2026-12-27 for FAST '27; no
+  FAST '28 Call for Artifacts yet).
 
 ## Output format
 

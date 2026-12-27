@@ -6,8 +6,8 @@ description: Use when hardening the reproducibility story of an ECCV paper — t
 # ECCV Reproducibility
 
 Use this before the ECCV paper freeze. ECCV publishes through Springer LNCS
-with no standing mandatory reproducibility checklist across cycles (whether
-the current cycle adds one: 待核实 against the live author guidelines), so
+with no mandatory reproducibility checklist (ECCV 2026's Suggested Practices
+page only offered one as a guide for authors and reviewers), so
 the reproducibility bar is enforced socially: by reviewers who try to match
 your numbers, and by the two-year gap before you could publish a correction
 at the same venue.

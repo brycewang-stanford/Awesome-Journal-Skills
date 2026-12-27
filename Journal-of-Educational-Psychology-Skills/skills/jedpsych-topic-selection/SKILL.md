@@ -68,7 +68,7 @@ Candidate B (strong): cluster-randomized comprehension-strategy intervention,
 |-------------------|-------------|-----|
 | One completed learning study, results in hand | Primary empirical article | the standard JEP slot |
 | A cumulative claim built across studies | Multi-study article | each study must add inference, not repeat |
-| A prospective classroom/school trial, not yet run | Primary article (preregister) | settle nesting + power before recruiting |
+| A prospective classroom/school trial, not yet run | Registered Report, or primary article (preregister) | JEP invites two-stage Registered Reports, especially for interventions; settle nesting + power before recruiting |
 | A field-defining quantitative synthesis | Meta-analysis | only if "exceptionally important"; follow MARS |
 | Validation of one instrument | Specialty measurement journal | JEP does not typically publish these |
 

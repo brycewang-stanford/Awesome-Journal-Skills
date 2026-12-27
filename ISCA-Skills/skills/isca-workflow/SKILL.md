@@ -1,6 +1,6 @@
 ---
 name: isca-workflow
-description: Use when planning a full ISCA campaign on a calendar — working back from the expected mid-November abstract and paper deadlines to freeze simulation evidence in time, staffing the winter two-round review wait, preparing for the February-March rebuttal and revision window, and branching to camera-ready, artifacts, and the June conference.
+description: Use when planning a full ISCA campaign on a calendar — working back from the mid-November abstract and paper deadlines to freeze simulation evidence in time, staffing the winter two-round review wait, preparing for the February-March rebuttal and revision window, and branching to camera-ready, artifacts, and the June conference.
 ---
 
 # ISCA Workflow
@@ -8,29 +8,31 @@ description: Use when planning a full ISCA campaign on a calendar — working ba
 An ISCA year has one gate. Miss mid-November and the next identical opportunity is
 twelve months away, which is why experienced groups treat the ISCA calendar as an
 engineering schedule with the deadline as tape-out. This skill lays out that
-schedule using the verified ISCA 2026 dates as the template; as of 2026-07-08 the
-ISCA 2027 CFP was not yet posted, so every 2027 date below is an expectation to
-confirm against `iscaconf.org/isca2027/` the moment it exists (待核实).
+schedule using the published ISCA 2027 dates (read 2026-12-27). The 2027 gate has
+closed: papers under review now face the February window, and a new paper targets ISCA
+2028, for which no call or date was published (待核实).
 
-## The verified 2026-cycle skeleton
+## The verified skeleton, 2027 with 2026 alongside
 
-| Milestone | ISCA 2026 date (verified) | What it means operationally |
-|---|---|---|
-| Abstract registration | November 10, 2025 | Title, abstract, authors, conflicts locked in HotCRP; paper content still fluid |
-| Full paper | November 17, 2025 | The reviewed PDF — one week after abstracts, so the abstract week is a writing week, not a buffer |
-| Round 1 reviews due | December 19, 2025 | First reviewer wave completes before the holidays |
-| Round 2 reviews due | February 13, 2026 | Additional reviews on papers that advanced |
-| Rebuttal + revision | February 16 - March 6, 2026 | Authors see reviews, respond, and may revise — a three-week working window |
-| Conference | June 27 - July 1, 2026 (Raleigh, NC) | Presentation; artifact badges resolved before publication |
+| Milestone | ISCA 2027 | ISCA 2026 | What it means operationally |
+|---|---|---|---|
+| Abstract registration | November 9, 2026 | November 10, 2025 | Title, abstract, and author list final in HotCRP; paper content still fluid |
+| Full paper | November 16, 2026 | November 17, 2025 | The reviewed PDF — one week after abstracts, so the abstract week is a writing week, not a buffer |
+| Round 1 reviews due | January 5, 2027 | January 8, 2026 | Three reviews on every compliant paper |
+| Round 2 reviews due | February 5, 2027 | February 13, 2026 | One more review on papers that advanced |
+| Rebuttal + revision | **February 16 - March 8, 2027** | February 16 - March 6, 2026 | Authors see reviews, respond, and may revise — a three-week working window |
+| Decisions | March 26, 2027 | March 27, 2026 | Camera-ready and artifact work start at once |
+| Conference | June 5-9, 2027 (Atlanta, with FCRC) | June 27 - July 1, 2026 (Raleigh, NC) | Presentation; artifact badges resolved before publication |
 
-Industry-track submissions ran about a month behind (abstracts December 5, papers
-December 12, 2025). Final notification date for 2026 was not captured in this
-pack's verification — 待核实.
+The 2027 industry track runs about a month behind: abstracts December 6, papers
+December 13, 2026; rebuttal February 15-26, 2027; decisions March 26, 2027. The
+industry page calls that window "Rebuttal Period", and the 2026 industry track allowed no
+revisions, so do not assume a revised PDF is accepted there.
 
 ## Working backward from November
 
-Count in weeks from the expected paper deadline (call it P, likely mid-November
-2026 for ISCA 2027):
+Count in weeks from the paper deadline (call it P; November 16, 2026 for ISCA 2027,
+unpublished for ISCA 2028):
 
 - **P minus 16 weeks (late July):** venue decision final (`isca-topic-selection`);
   simulation or prototype infrastructure chosen and validated
@@ -42,8 +44,8 @@ Count in weeks from the expected paper deadline (call it P, likely mid-November
   sensitivity studies and reviewer-anticipation runs, not to the headline.
 - **P minus 4 weeks:** full draft exists — bad prose, complete structure. Internal
   "mock PC" read by two colleagues who did not build the system.
-- **P minus 1 week (abstract deadline):** title/abstract/topics/conflicts final in
-  HotCRP. The abstract steers reviewer assignment; write it for bidding, not as a
+- **P minus 1 week (abstract deadline):** title/abstract/author list/topics/conflicts
+  final in HotCRP. The abstract steers reviewer assignment; write it for bidding, not as a
   placeholder.
 - **P:** upload per `isca-submission`, then freeze the artifact snapshot that
   matches the submitted numbers (`isca-reproducibility`).
@@ -53,8 +55,8 @@ Count in weeks from the expected paper deadline (call it P, likely mid-November
 Between November and mid-February the authors' only jobs are (a) keep the
 evaluation environment resurrectable and (b) pre-build rebuttal ammunition: the
 five most likely objections, each with a ready experiment or a pointer into the
-submitted PDF. The 2026 cycle then opened a combined **rebuttal/revision period**
-(February 16 - March 6) — unusually long by conference standards precisely because
+submitted PDF. The cycle then opens a combined **rebuttal/revision period**
+(February 16 - March 8, 2027) — unusually long by conference standards precisely because
 ISCA lets authors *change the paper*, not just argue about it. Staff those three
 weeks like a sprint: compute reserved, coauthors on call, no conference travel
 booked. Details of what to do inside the window live in `isca-author-response`.
@@ -63,7 +65,7 @@ booked. Details of what to do inside the window live in `isca-author-response`.
 
 - **Accept:** camera-ready under the edition's publisher workflow
   (`isca-camera-ready`), voluntary artifact submission (`isca-artifact-evaluation`),
-  talk and travel for late June.
+  talk and travel for June.
 - **Reject with salvageable reviews:** map every misunderstanding to the sentence
   that permitted it; decide MICRO (spring gate) vs HPCA (summer gate) within two
   weeks while the reviews are fresh.
@@ -76,11 +78,12 @@ Keep a single tracking file in the paper repo; every risk has one owner.
 
 ```yaml
 # isca-campaign.yaml
-target: ISCA 2027            # 54th by arithmetic - ordinal 待核实
+target: ISCA 2027            # 54th edition, Atlanta, June 5-9, 2027
 gate:
-  abstract: TBD-2026-11      # confirm on iscaconf.org/isca2027 when live
-  paper:    TBD-2026-11
-  source:   "not yet posted as of 2026-07-08"
+  abstract: 2026-11-09       # passed
+  paper:    2026-11-16       # passed
+  window:   2027-02-16..2027-03-08
+  source:   "iscaconf.org/isca2027, read 2026-12-27; ISCA 2028 not posted"
 owners:
   claim_and_story:   <name>   # one sentence, defended weekly
   simulation_infra:  <name>   # versions pinned, configs archived
@@ -105,7 +108,9 @@ checks:
 - **The unstaffed revision:** ISCA's revision option is leverage only for teams
   that can produce new results in days; treat the window as scheduled work.
 - **The stale retarget:** rejected papers resubmitted unchanged to MICRO carry
-  their ISCA reviews' fingerprints; committees overlap. Budget a real revision.
+  their ISCA reviews' fingerprints; committees overlap. Budget a real revision, and in
+  the other direction note that ISCA 2027 required a change note for work rejected at
+  any venue and could desk-reject resubmissions with no substantial improvement.
 
 ## Milestone-to-skill routing
 
@@ -119,7 +124,7 @@ checks:
 | February window | `isca-author-response` |
 | Post-decision | `isca-camera-ready`, `isca-artifact-evaluation`, or the retarget branch |
 
-All dates above are the 2026-cycle record
-(`../../resources/official-source-map.md`, checked 2026-07-08). Confirm the 2027
+All dates above are from the official record
+(`../../resources/official-source-map.md`, checked 2026-12-27). Confirm the
 calendar, page rules, and review mechanics on the official site before acting on
 any of them.

@@ -28,8 +28,8 @@ economists, political scientists, and public-management scholars alike.
 | Short, fast-turnaround take on a pressing issue (≤ 3,000 words, not peer-reviewed) | **Policy Insights** | `jpam-writing-style` + `jpam-topic-selection` |
 | Reflective look back at how a policy/literature evolved | **Policy Retrospective** | `jpam-literature-positioning` + `jpam-theory-building` |
 
-> Point/Counterpoint and Policy Insights are **invited / not peer-reviewed** — confirm the current
-> invitation and length rules on the author page before pitching (检索于 2026-06；以官网为准).
+> Neither Point/Counterpoint nor Policy Insights is peer-reviewed. Point/Counterpoint is **invited**; Policy
+> Insights is **open to submissions** (检索于 2026-12-27；以官网为准).
 
 ## Routing map (stage → skill)
 
@@ -72,7 +72,7 @@ better fit for a field economics/political-science journal (see sibling guard in
 - Treating JPAM like a field economics journal — the policy decision and cross-field reach must be explicit
 - A clean estimate with no stated policy implication (or an implication the design cannot support)
 - Confusing JPAM with AEJ: Economic Policy / J. of Public Economics (economics field venues) or PAR / JPART (public management)
-- Pitching a peer-reviewed Feature article into the invited, non-reviewed Point/Counterpoint or Policy Insights slots
+- Pitching a peer-reviewed Feature article into the non-reviewed Point/Counterpoint (invited) or Policy Insights sections
 
 ## Output format
 

@@ -15,7 +15,7 @@
       "name": "mlsys-skills",
       "version": "1.2.0",
       "source": "./",
-      "description": "Twelve MLSys-specific skills for machine-learning-and-systems conference submission strategy, grounded in the official MLSys 2026 Call for Research Papers, Industrial Track CFP, Call for Artifact Evaluations, and dates/organization pages.",
+      "description": "Twelve MLSys-specific skills for machine-learning-and-systems conference submission strategy, grounded in the official MLSys 2027 Call for Papers and the MLSys 2026 research, industrial-track and artifact-evaluation calls.",
       "author": {
         "name": "Bryce Wang",
         "email": "brycew6m@stanford.edu"

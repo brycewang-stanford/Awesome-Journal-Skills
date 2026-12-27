@@ -1,10 +1,10 @@
 # External Tools - PLDI
 
-Access date: 2026-07-08
+Access date: 2026-07-08; PLDI 2027 links added and opened 2026-12-27
 
 Open these systems only after rereading the current cycle's track pages. PLDI resets
-its deadlines, HotCRP instance, and artifact rules every edition, and the PLDI 2027
-site was still a placeholder at the access date.
+its deadlines, HotCRP instance, and artifact rules every edition. PLDI 2027 is the latest
+published call (submission closed November 12, 2026); no PLDI 2028 site existed on 2026-12-27.
 
 ## Official venue systems
 
@@ -13,7 +13,10 @@ site was still a placeholder at the access date.
 - PLDI 2026 research-papers track: https://pldi26.sigplan.org/track/pldi-2026-papers
 - PLDI 2026 research-artifacts track: https://pldi26.sigplan.org/track/pldi-2026-pldi-research-artifacts
 - PLDI 2026 HotCRP: https://pldi2026.hotcrp.com/
-- PLDI 2027 (placeholder at access date): https://conf.researchr.org/home/pldi-2027
+- PLDI 2027 site (current edition): https://pldi27.sigplan.org/
+- PLDI 2027 research papers, call and double-blind FAQ: https://pldi27.sigplan.org/track/pldi-2027-papers
+- PLDI 2027 research artifacts: https://pldi27.sigplan.org/track/pldi-2027-pldi-research-artifacts
+- PLDI 2027 HotCRP (papers): https://pldi2027.hotcrp.com/ ; artifacts: https://pldi27ae.hotcrp.com/
 - SIGPLAN announcements (CFPs are posted here): https://www.sigplan.org/announce/
 
 ## Publication and indexing
@@ -26,14 +29,17 @@ site was still a placeholder at the access date.
 ## Method and artifact standards
 
 - SIGPLAN Empirical Evaluation Guidelines and checklist: https://www.sigplan.org/Resources/EmpiricalEvaluation/
-- Zenodo (required archival home for the Available badge): https://zenodo.org/
+- Zenodo (standard archival home for the Available badge; the ACM DL is the other route): https://zenodo.org/
 - ACM artifact badging terminology: https://www.acm.org/publications/policies/artifact-review-and-badging-current
 
 ## Author-side checks before touching HotCRP
 
 - Correct HotCRP instance for the current cycle, with profile, conflicts, and topics set.
 - Unmodified `acmsmall` single-column format; page count within the current cap
-  measured on text excluding bibliography.
+  (20 for 2027) measured on text excluding references, the Data-Availability Statement and
+  supplementary material.
+- Data-Availability Statement before the references; AI Use section if AI tools produced
+  code, proofs, data or tests; reserve reviewer named and registered on TPMS.
 - Double-blind sweep across PDF metadata, acknowledgements, grant numbers, tool
   names, benchmark-suite hosting, and repository URLs.
 - Anonymous supplementary material and any anonymized code links.
@@ -42,11 +48,11 @@ site was still a placeholder at the access date.
 
 ## Do not infer
 
-- Do not project PLDI 2026 dates onto PLDI 2027; the 2027 CFP was unpublished at
-  the access date.
+- Do not project PLDI 2027 dates onto PLDI 2028; the 2028 CFP was unpublished on
+  2026-12-27.
 - Do not assume page caps, response-window mechanics, badge criteria, or the
   HotCRP URL carry over between editions.
 - Do not treat PACMPL's journal formatting as license to write journal-length
   prose: the submission cap is enforced with summary rejection.
 - If two official pages disagree, prefer the newer CFP or a direct statement from
-  the current Program Chair, and record the conflict in your notes.
+  the current Associate Editor ("Program Chair"), and record the conflict in your notes.

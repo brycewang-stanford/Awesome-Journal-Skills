@@ -12,7 +12,7 @@ description: Use when running the final pre-submission preflight for a Review of
 - You are unsure which files RER expects (blinded vs. unblinded title page, bios)
 - You want to confirm reporting-standard attachments before the portal flags an incomplete submission
 
-## RER intake at a glance (检索于 2026-06；以官网为准)
+## RER intake at a glance (检索于 2026-12-27；以官网为准)
 
 | Item | What RER expects |
 |------|------------------|
@@ -20,24 +20,31 @@ description: Use when running the final pre-submission preflight for a Review of
 | Artefact | A **comprehensive, critical, integrative review of literature related to education** — RER **does not publish original empirical research** unless it is incorporated in a broader integrative review. **Interdisciplinary** submissions (psychology, sociology, history, economics) are welcome **provided they address educational issues**. RER also occasionally runs **solicited but refereed** analytic reviews of special topics |
 | Review process | **Masked (anonymized) review** — manuscript anonymized so reviewers do not see author identity |
 | Style | **APA 7th edition** throughout |
-| Abstract | **≤ 150 words**, with keywords (separately and on page 2 after the blinded title page) |
+| Length | Manuscripts should **not exceed 65 pages (or 15,000 words)**, including tables, figures, appendices, notes, and references; the anonymized title page, abstract, and supplementary files do not count. Over 65 pages may be **returned without review** |
+| Layout | 8½" x 11", 1-inch margins, 12-pt Times New Roman, everything double-spaced |
+| Abstract | **≤ 150 words**, with **3 to 5 keywords** (separately and on page 2 after the blinded title page) |
 | File format | **Microsoft Word** (not PDF) — the system converts it |
-| Files | (a) separate **unblinded title page** with APA-7 Author Note; (b) **main manuscript** with a **BLINDED title page**, abstract + keywords, and the body incl. tables/figures; (c) **Author Bios** |
+| Files | (a) separate **unblinded title page** with APA-7 Author Note; (b) **main manuscript** with a **BLINDED title page**, abstract + keywords, and the body incl. tables/figures; (c) **Author Bios**; (d) a **cover letter** — RER's 2020 formatting checklist requires one (all authors agree with content and order; own work; not under review elsewhere), and the current guidelines use it to explain any prior publication or overlap |
 | Masking | Manuscript anonymized for masked review; anonymize **only limited-circulation** self-citations (forthcoming/in press/unpublished), not ordinary published self-cites |
 | Reporting standards | Systematic reviews/meta-analyses: consult **PRISMA** and the APA **Reporting Standards for Research in Psychology** (MARS/JARS); authors should also consult RER's **Guidelines for Reviewers** |
 | Publication | RER is an **AERA** journal published by **SAGE**, **established 1931**, issued **bimonthly (six issues/year)**; DOI stem `10.3102/` |
-| Volatile | **Fee/APC** (none stated in the captured guidance — do not assert one), **exact length/word maximum**, current **editors/contact**, and **decision timelines / reviewer counts** — **re-confirm on the SAGE/AERA RER pages** (待核实) |
+| Fee | **None** to submit or publish, per the SAGE guidelines page |
+| Datasets | Reference each publicly available dataset with title, author, date, and a persistent identifier; studies analyzed but not cited in the text can go in a separate supplementary reference list |
+| AI use | Not mentioned in the RER guidelines text read (December 2024 print); Sage's publisher-wide policy requires material AI use (e.g., literature selection or synthesis, coding, analysis, translation, figures) to be disclosed on the title page **and** in the manuscript |
+| Editors | The 2022–2025 team's term ends with 2026; for **2027–2029** the co-editors are **Odis Johnson Jr., Norma L. Day-Vines, Rebecca A. Cruz, Amanda Neitzel, and Meagan Call-Cummings** (Johns Hopkins). New editors can revise the guidelines, so re-read them before upload |
+| Contact | REReditors@aera.net for questions, not for manuscripts (December 2024 guidelines; may change with the new team) |
+| Volatile | **decision timelines / reviewer counts** — not verified (待核实) |
 
 ## Preflight (work top to bottom)
 
 1. **Venue fit.** It is a comprehensive, critical, integrative review (systematic / meta-analytic / critical-integrative) of literature bearing on education — **not** original empirical research (unless folded into a broader integrative review), else route per `revedres-editor-strategy`. Interdisciplinary angles are fine if they address educational issues. Review is **masked/anonymized**, so masking must hold.
 2. **Masking is correct.** Body de-identified; blinded title page in the main file; **only** limited-circulation self-citations anonymized; a separate unblinded title page + Author Note + Author Bios prepared.
 3. **APA 7 conformance.** Citations, references, headings, tables, figures, and bias-free language all APA 7th.
-4. **Abstract ≤ 150 words**, review-style, with keywords, in both required locations.
-5. **Exhibits attached and reconciling.** PRISMA flow (counts reconcile), study table with risk-of-bias, forest/funnel for meta-analyses — embedded in the Word file.
+4. **Abstract ≤ 150 words**, review-style, with 3 to 5 keywords, in both required locations; manuscript **≤ 65 pages (or 15,000 words)**.
+5. **Exhibits attached and reconciling.** PRISMA flow (counts reconcile), study table with risk-of-bias, forest/funnel for meta-analyses — in the Word file, tables after the reference list and figures after the tables (RER's formatting checklist asks for neither in the body text nor "Place Table 5 here" notes).
 6. **Reporting-standard checklists** completed (PRISMA, MARS) and registration (PROSPERO/OSF) cited; open-materials links ready; **Guidelines for Reviewers** consulted.
-7. **File set + format.** Word (not PDF); the three-file set (unblinded title page / blinded main manuscript / Author Bios) assembled.
-8. **Volatile re-confirms.** Fee, length, current editors/contact, and any policy specifics checked on the official RER pages today.
+7. **File set + format.** Word (not PDF); unblinded title page / blinded main manuscript / Author Bios / cover letter assembled; author name removed from the Word document properties.
+8. **Volatile re-confirms.** Length, current editors/contact, and any policy specifics checked on the official RER pages today.
 
 See `templates/checklist.md` for the full last-pass list.
 
@@ -47,11 +54,12 @@ See `templates/checklist.md` for the full last-pass list.
 - [ ] Body masked; blinded title page in main file; only limited-circulation self-cites anonymized
 - [ ] Separate unblinded title page + APA-7 Author Note + Author Bios prepared
 - [ ] APA 7 throughout (citations, references, headings, bias-free language)
-- [ ] Abstract ≤ 150 words, review-style, with keywords, in both locations
-- [ ] PRISMA flow / study table / forest / funnel embedded and reconciling
+- [ ] ≤ 65 pages (or 15,000 words) incl. tables, figures, appendices, notes, references
+- [ ] Abstract ≤ 150 words, review-style, with 3 to 5 keywords, in both locations
+- [ ] PRISMA flow / study table / forest / funnel in the Word file (after the references) and reconciling
 - [ ] PRISMA + MARS checklists done; PROSPERO/OSF registration cited; open materials ready
-- [ ] Files in **Word** (not PDF); three-file set assembled for Manuscript Central
-- [ ] Volatile facts (fee, length, editors/contact) re-confirmed on the RER pages today
+- [ ] Files in **Word** (not PDF); three-file set plus cover letter assembled for Manuscript Central
+- [ ] Volatile facts (length, editors/contact) re-confirmed on the RER pages today
 
 ## Automated preflight (run this first)
 
@@ -82,18 +90,20 @@ it lists as *not checked* still needs the manual items below.
 - A 200+-word abstract, or one written like a single-study report
 - Missing the unblinded title page or Author Bios → an **incomplete** submission
 - No PRISMA/MARS checklist attached for a systematic review/meta-analysis
-- Asserting fee/length/editor facts from memory instead of re-checking the official pages
+- Submitting past 65 pages when large tables could go in a "Supplementary File for Review"
+- Asserting length/editor facts from memory instead of re-checking the official pages
 
 ## Output format
 
 ```
 【Venue fit】review (not original empirical)? Y/N
 【Masking】body blinded; blinded title page in main file; only ltd-circ self-cites anonymized? Y/N
-【File set】unblinded title page + blinded manuscript + Author Bios, all Word? Y/N
+【Length】≤65 pages (or 15,000 words), references included? Y/N
+【File set】unblinded title page + blinded manuscript + Author Bios + cover letter, all Word? Y/N
 【APA 7】citations/refs/headings/bias-free language conform? Y/N
 【Abstract】≤150 words, review-style, keywords, both locations? Y/N
-【Exhibits】PRISMA + study table + forest/funnel embedded and reconciling? Y/N
+【Exhibits】PRISMA + study table + forest/funnel after the references and reconciling? Y/N
 【Reporting standards】PRISMA + MARS done; PROSPERO/OSF cited; open materials ready? Y/N
-【Volatile re-confirmed】fee / length / editors / portal checked today? Y/N
+【Volatile re-confirmed】length / editors / portal checked today? Y/N
 【Next step】→ revedres-revision (after the decision letter)
 ```

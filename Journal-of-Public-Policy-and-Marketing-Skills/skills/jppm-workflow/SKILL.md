@@ -7,7 +7,7 @@ description: Use when deciding which jppm-* sub-skill to invoke next, or when se
 
 ## Overview
 
-This router directs work on a manuscript aimed at the *Journal of Public Policy & Marketing* (JPP&M) — the American Marketing Association journal, published by SAGE, that lives at the intersection of **marketing, public policy, and consumer/societal welfare**. Since April 1, 2026, new submissions are handled by joint Editors in Chief **Melissa Bublitz and Stacey Finkelstein**, who succeeded Jeremy Kees and Beth Vallen (checked 2026-07-16 on ama.org; re-check the masthead before submitting). The journal's home turf: consumer protection and deception, warning and disclosure design, public-health marketing (tobacco, alcohol, food and nutrition labeling), privacy and data policy, sustainability, financial well-being, vulnerable consumers, and equity in marketplaces.
+This router directs work on a manuscript aimed at the *Journal of Public Policy & Marketing* (JPP&M) — the American Marketing Association journal, published by SAGE, that lives at the intersection of **marketing, public policy, and consumer/societal welfare**. Since April 1, 2026, new submissions are handled by joint Editors in Chief **Melissa Bublitz and Stacey Finkelstein**, who succeeded Jeremy Kees and Beth Vallen (checked 2026-12-27 on ama.org; re-check the masthead before submitting). The journal's home turf: consumer protection and deception, warning and disclosure design, public-health marketing (tobacco, alcohol, food and nutrition labeling), privacy and data policy, sustainability, financial well-being, vulnerable consumers, and equity in marketplaces.
 
 What makes JPP&M unlike any other marketing outlet is a **hard policy-relevance bar**. Every submission must include a **Policy Contribution Statement** (max 300 words, first page of the main document, excluded from the page cap) that names the policy conversation the paper joins, the advance over existing marketing-and-policy literature, and the specific stakeholders — FTC, FDA, CFPB, state regulators, NGOs, or marketers navigating regulation — who could act on the findings. A technically excellent consumer study with a policy paragraph stapled to the discussion is the journal's signature desk reject. Review is **double-anonymized**; manuscripts run at most **50 double-spaced pages inclusive of everything** at every stage; submission goes through SageTrack at mc.manuscriptcentral.com/ama_jppm.
 
@@ -71,5 +71,5 @@ A user says: "We ran three studies showing calorie counts on menus reduce orderi
 【Current bottleneck】fit / theory-of-the-lever / positioning / design / estimates / policy-framing / exhibits / style / submission / revision
 【Next skill】<one jppm-* skill>
 【Reason】why this is the binding constraint now
-【Source check】official facts verified (2026-07-16) or flagged "re-check on the official site"
+【Source check】official facts verified (2026-12-27) or flagged "re-check on the official site"
 ```

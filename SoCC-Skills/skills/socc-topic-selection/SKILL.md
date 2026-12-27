@@ -79,7 +79,7 @@ apply.
           -> 3+ recent papers = a reviewer pool exists; 0 = opening or mismatch
 [Citations] is your bibliography a mix of systems (OSDI/NSDI/EuroSys/ATC/SoCC) and data
           (SIGMOD/VLDB) venues? -> a SoCC paper usually cites both lanes
-[Calendar] SoCC has two rounds/year; compare the nearer round with OSDI/NSDI/EuroSys/ATC and
+[Calendar] SoCC had two rounds in 2026, one in 2024/2025; compare the nearer round with OSDI/NSDI/EuroSys/ATC and
           SIGMOD/VLDB dates -> route to the nearest honest fit, but never reuse a Round-1 reject
           in Round 2
 ```
@@ -95,5 +95,5 @@ apply.
 ```
 
 Run this before the writing skills; a wrong venue decision wastes every later step. When the
-verdict is SoCC, continue with `socc-workflow` for the two-round calendar and `socc-writing-style`
+verdict is SoCC, continue with `socc-workflow` for the round calendar and `socc-writing-style`
 for the paper shape.

@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "icdt-skills",
   "version": "1.2.0",
-  "description": "Depth pack for ICDT (International Conference on Database Theory): PODS-vs-ICDT routing, the two-round LIPIcs calendar with a first-cycle revision, anonymous CMT submission, complete-proofs full-version rigor, and lipics-v2021 camera-ready production.",
+  "description": "Depth pack for ICDT (International Conference on Database Theory): PODS-vs-ICDT routing, the two-cycle LIPIcs calendar with a second-cycle rebuttal window, anonymous CMT submission, complete-proofs full-version rigor, and lipics-v2021 camera-ready production.",
   "owner": {
     "name": "Bryce Wang",
     "email": "brycew6m@stanford.edu"

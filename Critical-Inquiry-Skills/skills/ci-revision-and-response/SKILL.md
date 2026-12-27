@@ -5,8 +5,8 @@ description: Use when revising a Critical Inquiry (CI) essay after a decision an
 
 # Revision & Response (ci-revision-and-response)
 
-A request to revise from *Critical Inquiry* is an encouraging signal — acceptance typically **follows
-author revisions**, and the **editors-in-chief read closely**. The revision must make the intervention
+A request to revise from *Critical Inquiry* is an encouraging signal — acceptance is **conditional on
+revisions made at the editors' request**, and the **editors-in-chief read closely**. The revision must make the intervention
 sharper and the readings more earned; the response letter must address every point while **protecting
 the argument** that drew the invitation in the first place.
 
@@ -57,6 +57,7 @@ with the location of every change so the editors can verify quickly.
 - "We thank the reader" with no actual change or argued reason
 - Letting the revision spill past the word cap because notes were not counted
 - Adding new figures without clearing permissions
+- Using generative AI to redraft passages — CI does not accept AI-composed or AI-enhanced contributions
 
 
 ## Operating pass for Critical Inquiry

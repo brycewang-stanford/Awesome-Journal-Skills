@@ -93,8 +93,8 @@ presence of their Lord, a mystery that words cannot capture." A JAAR pass:
 | "Inconsistent transliteration" | Style drift | Declare one system; apply it throughout |
 
 Hedged calibration: gender-neutral language, the serial (Oxford) comma, and italicized foreign terms
-are stable JAAR house conventions, but spelling (American vs. British) and any current style-sheet
-specifics should be confirmed against the journal's submission guidelines, since house style can be
+are stable JAAR house conventions, and the current style sheet asks for American spelling, singular *they*, and no
+laudatory descriptors ("seminal," "groundbreaking") for cited scholars. Recheck the sheet before the final pass, since house style can be
 updated under the publisher.
 
 ## Supplementary resources

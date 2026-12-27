@@ -1,11 +1,13 @@
 ---
 name: socc-camera-ready
-description: Use when preparing an accepted ACM SoCC paper for its camera-ready, covering de-anonymization, the acmart/sigconf final format and ACM metadata (DOI, ORCID, CCS concepts), integrating reviewer-required changes without scope creep, permanentizing released code and traces, the ACM rights/e-copyright form, and the presentation obligation in Singapore.
+description: Use when preparing an accepted ACM SoCC paper for its camera-ready, covering de-anonymization, the acmart/sigconf final format and ACM metadata (DOI, ORCID, CCS concepts), integrating reviewer-required changes without scope creep, permanentizing released code and traces, shepherd approval, the ACM rights/e-copyright form and publication charge, and the registration and presentation obligation.
 ---
 
 # SoCC Camera Ready
 
-Use this after acceptance in a SoCC round. The camera-ready turns the anonymized `acmart`
+Use this after a SoCC round returns a non-reject decision. That decision is conditional: every such
+paper is **shepherded**, and final acceptance needs the shepherd's approval, so agree the change list
+with the shepherd first. The camera-ready turns the anonymized `acmart`
 submission into the final ACM Digital Library version of your ACM Symposium on Cloud Computing
 paper. Reopen the current SoCC author instructions, the acceptance email, and the ACM rights page
 before advising — SoCC is jointly SIGMOD+SIGOPS, and its camera-ready is an ACM production step,
@@ -27,8 +29,13 @@ not just a formatting pass.
 - **Permanentize reproducibility:** replace anonymized artifact links with a public, licensed,
   DOI-issuing archive, and make released code, workload generators, and traces available (or
   document why a trace cannot be released).
-- **Confirm registration and presentation:** SoCC 2026 is in person in Singapore (Nov 18-20, 2026);
-  at least one author presents.
+- **Confirm registration and presentation:** SoCC 2026 was in person (Singapore, Nov 18-20, 2026).
+  Each accepted paper needed at least one **full** registration, even with a student presenter, and at
+  least one author is expected to present.
+- **Budget the ACM publication charge:** the SoCC pages state none, but ACM proceedings have been open
+  access since January 2026. For 2026 conferences ACM charges USD 250 (ACM or SIG member) or USD 350
+  (non-member) unless the corresponding author's institution is in ACM Open; for 2027 conferences the
+  rates are USD 500 / USD 750. Confirm the rate for your edition with ACM.
 
 ## De-anonymization sweep
 
@@ -67,11 +74,13 @@ If the edition runs artifact evaluation, the camera-ready and the artifact proce
 deadlines. Do not wait for the artifact result to finalize the paper, but make the paper's
 availability statement consistent with the ACM badges you are pursuing (Available at minimum;
 Functional / Reusable / Reproduced if the track grants them). Add any badge acknowledgement only per
-the current instructions. Whether SoCC offers evaluation for a given edition is **待核实** — confirm
-on the current call (`socc-artifact-evaluation`).
+the current instructions. No SoCC 2026 page announced an evaluation track; for a later edition
+confirm on the current call (`socc-artifact-evaluation`).
 
 ## Hedged logistics
 
+- SoCC 2026 set one camera-ready deadline, 17 October 2026, for both rounds; its call grants no extra
+  camera-ready pages.
 - Page allowances, metadata fields, rights-form mechanics, and exact camera-ready dates change each
   cycle and per round; confirm against the acceptance email and current SoCC instructions rather
   than a prior year.
@@ -80,6 +89,7 @@ on the current call (`socc-artifact-evaluation`).
 
 ```text
 [Camera-ready status] ready / needs fixes / blocked
+[Shepherd] change list agreed / approval received?
 [De-anonymization] author block / system+trace names / acks / links restored? yes/no
 [ACM metadata] ORCID / CCS / keywords / rights form complete? yes/no
 [Reviewer-change map] <required change -> final edit, no scope creep>

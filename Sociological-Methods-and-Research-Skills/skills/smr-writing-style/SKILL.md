@@ -1,6 +1,6 @@
 ---
 name: smr-writing-style
-description: Use when revising prose for a Sociological Methods & Research (SMR) manuscript — methods-paper introduction arc, ASA citation style, the ≤150-word non-parenthetical abstract, and clear exposition of estimands, assumptions, and results. Edits prose and conformance; does not derive or simulate.
+description: Use when revising prose for a Sociological Methods & Research (SMR) manuscript — methods-paper introduction arc, ASA citation style, the ≤150-word abstract without parenthetical citations, and clear exposition of estimands, assumptions, and results. Edits prose and conformance; does not derive or simulate.
 ---
 
 # SMR Writing Style
@@ -26,9 +26,9 @@ A compact roadmap closes the introduction; do not over-signpost.
 
 ## The abstract (a hard, checkable rule)
 
-- **≤150 words** and **no parenthetical citations** (检索于 2026-06；以官网为准). SAGE allows
-  non-parenthetical citations ("Smith (2015) showed…") but not "(Smith 2015)". Rewrite any parenthetical
-  cite or drop it.
+- **≤150 words** and **no parenthetical citations** (检索于 2026-12-27；以官网为准). SMR's own examples rule out
+  both "(Smith et al. 2015)" and "Smith et al. (2015) found…"; the acceptable form is "In their 2015
+  article, Smith et al. found…". Rewrite any parenthetical cite or drop it.
 - The abstract must name the **method, the problem it solves, and the evidence type** — not just the
   topic. A methods abstract that reads like a substantive abstract signals scope confusion.
 
@@ -44,11 +44,14 @@ A compact roadmap closes the introduction; do not over-signpost.
 ## ASA style and house conventions
 
 - In-text citations and references in **ASA style**; **dataset references in DataCite style** (检索于
-  2026-06；以官网为准). Use a reference manager configured for ASA rather than hand-formatting.
+  2026-12-27；以官网为准). Use a reference manager configured for ASA rather than hand-formatting.
 - Keep the **title page separate** from the main document for double-anonymized review; remove
   self-identifying phrasing ("in our previous paper") from the body.
 - Disclose **generative-AI tool use** in the back matter when applicable; if none was used, no
   acknowledgement is needed.
+- Use **footnotes, not endnotes**, and keep the title to 20 words.
+- For non-causal estimates, SMR prefers "association" or "coefficient" to "effect"; report point estimates
+  with confidence intervals, and never stars or p-values without standard errors or intervals.
 
 ## Before/after micro-rewrites in the SMR register
 

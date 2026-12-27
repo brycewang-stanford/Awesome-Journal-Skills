@@ -9,7 +9,7 @@ description: Use when deciding which geb-* sub-skill to invoke next, or when seq
 
 This is the router. It does not replace any specialized skill. It tells you **which geb-* skill to use at the current stage** of a manuscript aimed at *Games and Economic Behavior* (GEB).
 
-Default assumption: unless the user says otherwise, treat the target as GEB — the leading specialist **game-theory** journal, published by Elsevier and an official journal of the **Game Theory Society** (founded 1989 by Ehud Kalai; chief editor Hervé Moulin since 2021). GEB judges work on whether it **advances the frontiers of game theory and its applications** — theory, mechanism design, behavioral, and experiments — not general-economics interest alone. Its process is distinctive: the chief editor assigns each paper to one of **seven Editors** (your publicly known "Editor in Charge"), who routes it to an **anonymous Advisory Editor** and anonymous referees. About **one-third of submissions are desk-rejected** and only **~15%** are eventually published. Re-verify volatile specifics (chief editor, the seven Editors, abstract cap, fees) on the official Guide for Authors; several are marked 待核实 in the source map.
+Default assumption: unless the user says otherwise, treat the target as GEB — a leading specialist **game-theory** journal published by Elsevier (founded 1989 by Ehud Kalai). GEB judges work on whether it **advances the frontiers of game theory and its applications** — theory, mechanism design, behavioral, and experiments — not general-economics interest alone. **Editorial change (November 2026):** the Game Theory Society ended its association with GEB effective November 15, 2026, and all seven Editors, including chief editor Hervé Moulin, resigned after Elsevier declined to renew his contract. **Raise this before routing a new submission**: no successor editors were named in the sources read on 2026-12-27, so the author should confirm who now handles papers. The Guide for Authors still describes the older process: the chief editor assigns each paper to one of **seven Editors** (your "Editor in Charge"), who consults **anonymous Advisory Editors** and referees, with about **one-third of submissions desk-rejected** and **~15%** published under that team. Details and advice for papers already under review are in `resources/official-source-map.md`.
 
 ## When to trigger
 
@@ -29,7 +29,7 @@ Default assumption: unless the user says otherwise, treat the target as GEB — 
 | Experimental data / numerical examples need analysis or are under-powered| `geb-data-analysis`                 |
 | Game trees, payoff matrices, or result tables are unclear                | `geb-tables-figures`                |
 | Prose buries the model; abstract is over 250 words                       | `geb-writing-style`                 |
-| Need a data/code-sharing plan (encouraged, not required at GEB)          | `geb-replication-and-data-policy`   |
+| Need a data/code-sharing plan (Option C: deposit and link, or explain)   | `geb-replication-and-data-policy`   |
 | Want to understand the Editor-in-Charge review path before submitting    | `geb-review-process`                |
 | Ready to submit via Editorial Manager; need a preflight + cover letter   | `geb-submission`                    |
 | Received an R&R; need a response-letter strategy                         | `geb-rebuttal`                      |
@@ -43,7 +43,7 @@ Default assumption: unless the user says otherwise, treat the target as GEB — 
 5. `geb-data-analysis` — experimental analysis / verified numerical examples
 6. `geb-tables-figures` — game trees, payoff matrices, clean result exhibits
 7. `geb-writing-style` — land the model for a general game-theory reader (abstract ≤250 words)
-8. `geb-replication-and-data-policy` — optional but recommended sharing plan
+8. `geb-replication-and-data-policy` — Option C: deposit and link research data, or state why not
 9. `geb-review-process` — understand the Editor-in-Charge path
 10. `geb-submission` — Editorial Manager preflight + conference-version cover letter
 11. `geb-rebuttal` — after the R&R
@@ -62,7 +62,7 @@ results       theorems stated, assumptions listed, proofs readable ..... [?]
 evidence      experiment powered / numerical examples verified ......... [?]
 exhibits      game trees and payoff matrices self-contained ............ [?]
 prose         abstract ≤250 words; model reachable within intro ........ [?]
-sharing       data/code plan drafted (encouraged, not required) ........ [?]
+sharing       data deposited and linked, or reason stated ............. [?]
 process       Editor-in-Charge path + desk-reject risks reviewed ....... [?]
 submit        Editorial Manager preflight; conference version flagged .. [?]
 --- decision letter in hand? ignore every line above → geb-rebuttal ---

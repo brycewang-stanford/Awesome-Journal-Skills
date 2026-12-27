@@ -25,7 +25,7 @@ Verify exact caps on the live guidelines page before submission.
    global change, beyond a single site/species.
 3. **Quantified claims.** Effect sizes with intervals and units in the abstract and results; avoid vague
    "increased significantly" without magnitude.
-4. **Structured, disciplined abstract.** 300-word limit; state aim,
+4. **Disciplined abstract.** 300-word limit; state aim,
    approach, key quantitative result, and conclusion; 6–10 keywords.
 5. **Honest scope.** Be explicit about the system, scale, and extrapolation limits — generality claimed
    only as far as the evidence reaches.
@@ -33,9 +33,10 @@ Verify exact caps on the live guidelines page before submission.
    subfield.
 
 ## Length & structure
-- Respect the article-type word ceiling; Research Articles currently route to an up to 8,000-word cap.
+- Respect the article-type word ceiling; Research Articles have an up to 8,000-word cap on the main body
+  (abstract and references not counted).
   Cut method minutiae to supporting information.
-- Standard IMRaD for Primary Research Articles; argument-led structure for Opinions/Perspectives.
+- Standard IMRaD for Research Articles; argument-led structure for Opinions/Perspectives.
 
 ## Sentence-level rewrites for a global-change audience
 

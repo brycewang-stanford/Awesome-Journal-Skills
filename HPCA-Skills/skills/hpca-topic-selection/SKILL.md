@@ -44,7 +44,10 @@ just missed a spring venue often lands naturally in the HPCA winter cycle.
 HPCA runs an **Industry track** alongside the main track. Route there when the
 contribution is evidence from a *deployed or productized* system — the value is the
 real-world measurement and the lessons, not a novel research mechanism. Route to the
-main track when a new mechanism or machine is the claim.
+main track when a new mechanism or machine is the claim. The 2027 Industry track set
+author conditions too: the first author and a majority of the authors from industry. It
+used its own HotCRP site and the same 11-page limit, and company or product names need not
+be anonymized.
 
 ## Fit test
 

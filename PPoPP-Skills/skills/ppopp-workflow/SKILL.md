@@ -1,37 +1,38 @@
 ---
 name: ppopp-workflow
-description: Use when planning a PPoPP submission campaign end to end, sequencing the summer paper deadline, the author-response rebuttal window, notification, the post-acceptance CGO-shared artifact-evaluation round, the camera-ready, and the presentation inside the co-located HPCA/CGO/PPoPP/CC week.
+description: Use when planning a PPoPP submission campaign end to end, sequencing the summer paper deadline, the author-response rebuttal window, notification, the post-acceptance artifact-evaluation round, the camera-ready, and the presentation inside the co-located HPCA/CGO/PPoPP/CC week.
 ---
 
 # PPoPP Workflow
 
 Plan the whole cycle backward from the submission deadline. PPoPP's calendar is entangled with the
-co-located **HPCA/CGO/PPoPP/CC** week, so several dates (artifact evaluation, camera-ready,
-registration) move in step with CGO. The dates below are the PPoPP 2026/2027 snapshot read on
-2026-07-09 (see `resources/official-source-map.md`); reopen the live Important Dates page first,
-and confirm whether the year runs one submission round or two.
+co-located **HPCA/CGO/PPoPP/CC** week, so venue and registration are shared, while PPoPP sets its
+own paper, artifact, and camera-ready dates. The dates below are the PPoPP 2026/2027 snapshot read
+on 2026-12-27 (see `resources/official-source-map.md`); reopen the live Important Dates page first.
 
-## The cycle at a glance (PPoPP 2026, the 31st edition)
+## The cycle at a glance
 
 ```text
-Sep  1, 2025  Full-paper submission (abstract 100-400 words + PDF), AoE
-Oct 27-29     Author-response period (the rebuttal window)
-Nov 10        Author notification
-Nov 17        Artifact submission to the AE committee
-Jan  5, 2026  Artifact-evaluation notification
-Jan  9, 2026  Final (camera-ready) paper due
-Jan 31-Feb 4  Conference, Sydney (co-located with HPCA/CGO/CC)
+                                      PPoPP 2027 (32nd)      PPoPP 2026 (31st)
+Full paper (abstract + PDF), AoE      Aug  3, 2026  past     Sep  1, 2025
+Author response (rebuttal window)     Oct 13-15     past     Nov  2-4
+Author notification                   Oct 26        past     Nov 10
+Artifact submission                   Nov  9        past     Nov 24
+Artifact notification                 Dec 14        past     Jan  5, 2026
+Final (camera-ready) paper due        Jan 15, 2027  NEXT     Jan  9, 2026
+Conference                            Mar 20-24, 2027        Jan 31-Feb 4, 2026
+                                      Salt Lake City         Sydney
 ```
 
-For **PPoPP 2027** (the 32nd edition, Salt Lake City, March 20–24, 2027), the **summer round**
-posts submission **3 August 2026** (`ppopp27-summer.hotcrp.com`), author response **6–8 October
-2026**, notification **26 October 2026**. Whether a **fall round** also runs is 待核实 — confirm
-before you assume a second bite.
+The 2027 call lists **one submission date and no fall round**, although its HotCRP site is named
+`ppopp27-summer`. One paragraph of that call still says the response period was October 6–8; its
+Important Dates list and the dates page both say **October 13–15**. The next open gate belongs to
+PPoPP 2028, whose call was not found on 2026-12-27 (待核实).
 
 ## Backward plan from the deadline
 
 ```text
-T-0    Submission: 10-page two-column acmart PDF + 100-400 word abstract, double-blind
+T-0    Submission: 10-page two-column acmart PDF (no appendix) + 100-400 word abstract, double-blind
 T-1wk  Freeze the scalability figures; run the double-blind sweep; set PC+ERC conflicts
 T-3wk  Final experiments: fill in the core sweep, the strongest baseline, variance bars
 T-6wk  Draft complete; run ppopp-writing-style and ppopp-experiments against it
@@ -45,9 +46,9 @@ final figures.
 
 ## The rebuttal window (author response)
 
-- The **author-response period** (PPoPP 2026: 27–29 October 2025) is a fixed 2–3 day window between
+- The **author-response period** (PPoPP 2027: 13–15 October 2026) is a fixed three-day window between
   reviews and notification. Treat it as a scheduled deliverable, not a surprise.
-- It is short and word-capped; you cannot run a month of new experiments. The experiments that
+- It is short, and the 2027 call states no word limit (read the form); you cannot run a month of new experiments. The experiments that
   answer "does it scale?" and "what about baseline X?" must be **anticipated and pre-run** before
   reviews arrive. See `ppopp-author-response`.
 
@@ -60,27 +61,27 @@ final figures.
 - **Rejected outright:** reroute via `ppopp-topic-selection` (CGO/PLDI/ASPLOS/SC or a later PPoPP
   round) rather than resubmitting unchanged.
 
-## The artifact round (post-acceptance, CGO-shared)
+## The artifact round (post-acceptance)
 
-- Artifact submission comes **about a week after notification** (PPoPP 2026: 17 November 2025) and
-  evaluation runs into the new year (notification 5 January 2026). It is **separate from and
-  independent of** the camera-ready.
-- PPoPP's AE culture is shared with co-located **CGO**; confirm each cycle which committee runs it
-  and which badge set applies. Build the reproducible package now — `ppopp-artifact-evaluation` and
+- Artifact submission comes **two weeks after notification** (PPoPP 2027: 9 November 2026, decisions
+  14 December 2026). It is **separate from and independent of** the camera-ready.
+- For 2027 PPoPP ran its **own** AE committee and HotCRP site (`ppopp27ae.hotcrp.com`); co-located
+  CGO ran a separate track. Build the reproducible package now — `ppopp-artifact-evaluation` and
   `ppopp-reproducibility` — not after the camera-ready.
 
 ## Camera-ready and presentation
 
-- Camera-ready (PPoPP 2026: 9 January 2026) de-anonymizes, completes ACM rights/metadata, and
+- Camera-ready (**PPoPP 2027: 15 January 2027**) de-anonymizes, completes ACM rights/metadata, and
   fixes the artifact DOI and any earned badges — see `ppopp-camera-ready`.
-- Presentation happens inside the co-located week; at least one author registers and presents.
+- Presentation happens inside the co-located week. The 2027 call states no author-registration or
+  in-person rule (待核实), so read the acceptance email.
   Registration and travel for the HPCA/CGO/PPoPP/CC venue are shared logistics — book early.
 
 ## Calibration and reverify
 
 - Confirm the number of submission rounds and every date on the current Important Dates page.
-- Confirm the artifact deadline is post-acceptance and CGO-shared, and the exact badge set.
-- Do not assume last year's cadence; the summer/fall split is exactly the kind of thing that moves.
+- Confirm the post-acceptance artifact deadline and the exact badge set.
+- Do not assume last year's cadence; dates moved within the 2026 and 2027 cycles too.
 
 ## Output format
 
@@ -89,5 +90,5 @@ final figures.
 [Critical path] machine reservation -> experiments -> draft -> double-blind -> submit
 [Rebuttal readiness] pre-run experiments for the likely "does it scale / baseline X" asks
 [Post-notification] talk / poster (auto-considered) / reroute
-[Artifact] AE submission date, badge target, CGO-shared? camera-ready separate
+[Artifact] AE submission date, badge target; camera-ready separate
 ```

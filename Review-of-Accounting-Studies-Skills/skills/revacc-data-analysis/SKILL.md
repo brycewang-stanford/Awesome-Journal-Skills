@@ -38,7 +38,7 @@ Use measures with precedent in prior RAST/JAR/JAE/TAR work (discretionary accrua
 
 ## Provenance is a deliverable, not a courtesy
 
-RAST does not run JAE's mandatory archive or JAR's posted package as the headline, but referees and the editor still expect a credible, reconstructable sample. Keep top-to-bottom runnable scripts that regenerate every table from raw extracts; document **screens, vintages, and access dates** for each source; respect database terms of use. If the work entered through the **RAST Conference** path, keep the version history clean for the conference-issue timeline. Confirm current data/code expectations on the official page (待核实; 检索于 2026-06).
+RAST does not run JAE's mandatory archive or JAR's posted package as the headline, but referees and the editor still expect a credible, reconstructable sample. Keep top-to-bottom runnable scripts that regenerate every table from raw extracts; document **screens, vintages, and access dates** for each source; respect database terms of use. If the work entered through the **RAST Conference** path, keep the version history clean for the conference-issue timeline. The Springer guidelines require a **data availability statement** in every original research article and strongly encourage, but do not mandate, sharing the data (re-verified 2026-12-27).
 
 ## Execution bridge (StatsPAI / Stata MCP)
 

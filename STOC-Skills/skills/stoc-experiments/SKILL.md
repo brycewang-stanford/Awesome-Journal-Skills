@@ -6,9 +6,9 @@ description: Use when judging whether computation belongs in a STOC (ACM Symposi
 # STOC Experiments
 
 The ground truth about this venue: STOC papers are accepted on the strength of
-theorems, and the STOC 2026 Call for Papers asks for original research on the
+theorems, and the STOC 2027 Call for Papers asks for original research on the
 theory of computation with no empirical-evaluation requirement of any kind
-(checked 2026-07-08). Most STOC papers contain zero computation. The question
+(checked 2026-12-27). Most STOC papers contain zero computation. The question
 this skill answers is not "how do I run experiments for STOC" but "does this
 computation have a legitimate job in a STOC paper, and if so, which job?"
 

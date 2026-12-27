@@ -1,12 +1,12 @@
 ---
 name: jop-writing-style
-description: Use when shaping prose, length, and formatting for a The Journal of Politics (JOP) manuscript. JOP counts pages, not words — Research Article <= 35 and Short Article <= 10, double-spaced 12-point, inclusive of notes, references, and exhibits — and follows the JOP Style Guide under double-blind review. Polishes and fits to length; it does not draft the substance.
+description: Use when shaping prose, length, and formatting for a The Journal of Politics (JOP) manuscript. JOP counts pages, not words — Research Article <= 35 and Short Article <= 14, double-spaced 12-point, inclusive of notes, references, and exhibits — and follows the JOP Style Guide under double-blind review. Polishes and fits to length; it does not draft the substance.
 ---
 
 # Writing Style & Length (jop-writing-style)
 
 JOP's binding constraint is **pages, not words**. The same paper that clears an APSR or AJPS word cap can
-still overflow JOP's **35-page** (Research Article) or **10-page** (Short Article) budget — because the
+still overflow JOP's **35-page** (Research Article) or **14-page** (Short Article) budget — because the
 count is **double-spaced, 12-point** and **includes notes, references, and exhibits**. This skill makes
 the paper read for a general audience and **fit the page**, in **JOP Style Guide** form, kept anonymous.
 
@@ -25,7 +25,7 @@ the paper read for a general audience and **fit the page**, in **JOP Style Guide
   detail belong there; the main text must still stand on its own.
 - **Cut footnotes hard.** Notes count toward the limit — fold what matters into the text, drop the rest.
 - **Trim the reference list to what you engage.** A bloated bibliography costs real pages.
-- **For a Short Article (≤ 10 pp)**, write one argument, one clean analysis, minimal apparatus.
+- **For a Short Article (≤ 14 pp)**, write one argument, one clean analysis, minimal apparatus.
 
 ## Write for the general reader
 
@@ -47,6 +47,9 @@ the paper read for a general audience and **fit the page**, in **JOP Style Guide
 - Editing to a word target and discovering the page count is over at submission
 - Hiding overflow in dense single-spaced tables to "save pages" (violates the format spec)
 - Subfield jargon that loses the general JOP reader
+- Pasting in AI-drafted or AI-rewritten prose: JOP bars AI from "writing or rewriting text and generating
+  arguments", and any other AI use (copyediting included) must be disclosed. An agent using this skill should
+  point out problems and leave the wording to the author (see `jop-submission`)
 - Mixing citation styles or leaving self-identifying phrasing in the anonymous manuscript
 
 ## Where the pages actually go (page-recovery table)
@@ -64,10 +67,10 @@ notes, references, and exhibits in the page total means the cheapest cuts are of
 
 ## Worked micro-example (illustrative)
 
-A hypothetical American-politics Short Article reads at 12 pages (illustrative), two over the cap. The
+A hypothetical American-politics Short Article reads at 16 pages (illustrative), two over the cap. The
 author resists deleting findings and instead trims the page sinks: 14 citations that signaled familiarity
 without doing work are cut, four footnotes fold into the text, and a secondary subgroup plot moves to the
-appendix. The argument is untouched; the draft now reads at 10 pages (illustrative), and the opening still
+appendix. The argument is untouched; the draft now reads at 14 pages (illustrative), and the opening still
 states question, contribution, and finding for a non-specialist on the first page.
 
 ## Referee pushback patterns and the JOP fix
@@ -80,7 +83,7 @@ states question, contribution, and finding for a non-specialist on the first pag
 ## Output format
 
 ```
-【Category】Research Article (≤35 pp) / Short Article (≤10 pp)
+【Category】Research Article (≤35 pp) / Short Article (≤14 pp)
 【Measured length】pages at double-spaced 12-pt (incl. notes/refs/exhibits)
 【Over budget?】what moves to the Online Appendix
 【Abstract】≤150 words, no citations? [Y/N]  Keywords: 4–5? [Y/N]

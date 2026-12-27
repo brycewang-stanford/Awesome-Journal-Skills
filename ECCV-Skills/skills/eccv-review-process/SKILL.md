@@ -9,15 +9,15 @@ Use this to reason about what happens to an ECCV paper between upload and
 decision. ECCV is run by the **European Computer Vision Association (ECVA)**
 with per-edition program chairs; there is no standing editorial board, and
 process rules are rewritten every two years — the 2026 mechanics below are
-verified anchors (2026-07-08), not permanent law.
+verified anchors (2026-12-27), not permanent law.
 
 ## The 2026 pipeline
 
 | Stage | 2026 dates | What actually happens |
 |---|---|---|
-| Registration → submission | Feb 26 → Mar 5 | OpenReview record created; late profile fixes until Mar 2 |
-| Review period | Mar 13 → Jun 17 | ACs assign; reviewers work on OpenReview |
-| Reviews to authors | May 2 | Typically three reviews with ratings |
+| Registration → submission | Feb 26 → Mar 5 | OpenReview record created; late profile fixes until Mar 6 (final extension) |
+| Review period | Mar 13 → Jun 17 (reviewers assigned Mar 31, reviews due Apr 21) | ACs assign; reviewers work on OpenReview |
+| Reviews to authors | May 2 | Minimum of three reviews, with ratings |
 | Rebuttal | due May 11; to reviewers May 12 | One page, two-column, references included |
 | AC discussion → decision | May–Jun; decisions **Jun 17** | AC synthesizes; borderline fates decided here |
 | Camera-ready | Jun 30 AoE (extended) | Springer LNCS pipeline takes over |
@@ -28,12 +28,17 @@ The distinctive 2026 process fact: **review quality was enforced against
 authors**. All authors were expected to be willing to review if asked, and:
 
 - A reviewer missing the review deadline faced desk rejection of all papers
-  they co-authored.
+  they co-authored, at PC discretion.
 - A review judged "highly irresponsible" — explicitly including LLM policy
   violations — triggered the same, at PC discretion.
 - The LLM policy (aligned with CVPR 2026) barred using LLMs to write reviews
   or share substantial paper content, while allowing background research and
-  short grammar checks; reviews were screened for violations.
+  short grammar checks.
+
+Reviewers also judged each paper through its declared **Contribution Type**
+(Algorithms/General, Theory/Foundational, Applied/Systems, Datasets/Benchmarks,
+Concept & Feasibility): a dataset paper should not be penalized for lacking a
+new method. Reviews and rebuttals were never made public.
 
 Strategic consequence: your paper's risk surface includes every co-author's
 reviewing inbox. Track assignments like deadlines.
@@ -69,7 +74,7 @@ Actions that do not:
 
 - **Accept**: the Springer/ECVA machine starts (`eccv-camera-ready`); open
   access appears ~4 weeks pre-conference on ecva.net.
-- **Reject**: the biennial gap makes the reroute decision urgent — reviews
+- **Reject**: the biennial gap makes the reroute decision urgent — decisions
   arrive in June, and CVPR's November deadline is the natural next stop.
   Convert each review point into a revision ticket while context is fresh.
 - Award structure exists (ECVA's Koenderink Prize honors a ten-year-old ECCV

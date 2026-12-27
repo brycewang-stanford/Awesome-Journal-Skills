@@ -22,7 +22,17 @@ description: Use when choosing between an Article and a Communication and meetin
 | Timeliness vs completeness | Timeliness dominates | Completeness dominates |
 
 > Verify the **current** article types, length, figure, and word limits on the
-> JACS author page — these change and differ by format. Do not hard-code limits.
+> JACS author page — these change and differ by format.
+
+Limits in the JACS guidelines (page last updated December 18, 2026; re-verified 2026-12-27):
+
+| Element | Communication | Article |
+|---------|---------------|---------|
+| Length | ≤2200 words, abstract through end of main text, including titles/footnotes/captions of about five graphics; title, authors, affiliations, and references excluded | No word cap; norm of 8–10 journal pages, and longer papers may be returned for shortening |
+| Abstract | Required; should not exceed about 250 words | Required; should not exceed about 250 words |
+| Section headings | None | Introduction, Experimental (or in SI), Results, Discussion labelled; Conclusion recommended |
+
+Fitting the old four-page template is no longer the test for a Communication; word count is.
 
 ## Right-sizing the main text
 

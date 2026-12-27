@@ -16,7 +16,7 @@ description: Use when an IMF Economic Review (IMFER) manuscript's prose must lan
 
 ## Writing for IMFER's two readers
 
-Every IMFER paper is read by a frontier referee *and* a policy reader. The prose must satisfy both without talking down to either: the **academic claim** must be precise and the **policy "so what"** must be explicit and early. The house conventions reinforce a clean, readable register — the abstract is **italicized** and followed by **JEL codes**, style follows the **Chicago Manual of Style** with **American spelling**, and author biographies (≤80 words each) and contact details go in a **separate file** for double-blind review (检索于 2026-06；以官网为准). Write so the result and its implication survive a skim.
+Every IMFER paper is read by a frontier referee *and* a policy reader. The prose must satisfy both without talking down to either: the **academic claim** must be precise and the **policy "so what"** must be explicit and early. The house conventions reinforce a clean, readable register — the abstract is **italicized** and followed by **JEL codes**, style follows the **Chicago Manual of Style** with **American spelling**, and author biographies (≤80 words each) and contact details go in a **separate file** for double-blind review (检索于 2026-12-27；以官网为准). Write so the result and its implication survive a skim.
 
 ### The introduction (IMFER recipe)
 1. **Hook with the policy-relevant puzzle** — the international-macro tension a policymaker recognizes.
@@ -48,6 +48,7 @@ The hardest sentence in an IMFER paper is the policy implication: too timid and 
 - [ ] Abstract italicized, compact, with a policy-unit magnitude; JEL codes present
 - [ ] Chicago style, American spelling; acronyms (CFM, DSA, GFC) defined on first use
 - [ ] Author bios (≤80 words) and contact details in a separate file (double-blind)
+- [ ] "and others", not "et al.", for works with four or more authors
 - [ ] Headline results stated as magnitudes, not "significant effects"
 
 ### The one-paragraph contribution test

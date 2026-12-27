@@ -1,11 +1,15 @@
 # External Tools - The Web Conference (WWW)
 
-Access date: 2026-07-08. See `official-source-map.md` for what each source verified
-and for the gateway access-method note that applied when this pack was built.
+Access date: 2026-07-08; conference sites re-checked 2026-12-27. See
+`official-source-map.md` for what each source verified and how it was read.
 
 ## Official venue surfaces
 
 - Conference series portal: https://thewebconf.org/
+- WWW 2027 edition site: https://www2027.thewebconf.org/
+- WWW 2027 research call (long and short): https://www2027.thewebconf.org/research-track-papers/
+- WWW 2027 important dates: https://www2027.thewebconf.org/important-dates/
+- WWW 2027 reviewer guidelines: https://www2027.thewebconf.org/reviewer-guidelines/
 - WWW 2026 edition site: https://www2026.thewebconf.org/
 - WWW 2026 research-tracks CFP: https://www2026.thewebconf.org/calls/research-tracks.html
 - WWW 2026 important dates: https://www2026.thewebconf.org/important-dates.html
@@ -25,6 +29,7 @@ and for the gateway access-method note that applied when this pack was built.
 
 ## Submission platforms (verify per edition and per track)
 
+- 2027 tracks run on OpenReview (https://openreview.net/group?id=ACM.org/TheWebConf/2027).
 - 2026 research tracks ran on EasyChair (per the CFP); 2024-2025 editions used
   OpenReview (`ACM.org/TheWebConf/2025/Conference` etc.); the 2026 Industry track
   used OpenReview (`ACM.org/TheWebConf/2026/Industry`). The platform is a per-track,
@@ -35,13 +40,13 @@ and for the gateway access-method note that applied when this pack was built.
 
 - Current track list and per-track scope (re-cut most editions).
 - Abstract vs. paper deadline pair, rebuttal window, notification, camera-ready.
-- Page arithmetic for the chosen lane (research 8+refs+appendix ≤ 12 in 2026;
-  short papers 4 including references in 2026).
+- Page arithmetic for the chosen lane (2027 long papers 8+refs+appendix ≤ 12;
+  short papers 4 including references and appendix).
 - Author-list freeze timing, per-author submission cap, preprint and LLM policy
   wording.
 - All co-authors' platform profiles complete before the abstract deadline.
-- Registration deadlines and presentation obligations — in 2026 these moved after
-  the postponement; official channels only.
+- Registration deadlines and presentation obligations — one standard-rate
+  registration per accepted paper in 2026 and 2027; official channels only.
 
 ## Conflict rule
 

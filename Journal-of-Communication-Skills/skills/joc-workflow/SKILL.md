@@ -22,7 +22,7 @@ broadly, not just one subfield or platform.
 | Situation | Format | Route to |
 |-----------|--------|----------|
 | Full original study, broad significance | **Original article** (main doc ≤ 35 pages) | normal pipeline below |
-| Short, argument-driven contribution | **JoC Forum** (3,000–6,000 words) | normal pipeline, tighter scope |
+| Review essay covering three or more books | **JoC Forum** (3,000–6,000 words) | contact the Forum editors, then `joc-writing-style` + `joc-submission` |
 | Responding to a themed call | **Special issue** | `joc-topic-selection` (fit to the call) + pipeline |
 | Prospective design, data not yet collected | preregister first | `joc-open-science-and-transparency` early |
 
@@ -56,7 +56,7 @@ Iterate: most papers loop theory ↔ design ↔ analysis several times before wr
 
 - Treating JoC like a niche subfield outlet — the contribution must reach communication research broadly
 - Forcing a quantitative template onto computational, qualitative, or critical work (JoC judges each on its own terms)
-- Padding a short, focused argument into a full article when the JoC Forum would land harder
+- Routing a short research argument to the JoC Forum, which takes only multi-book review essays
 - Leaving the Data Availability Statement and badge materials until acceptance
 
 

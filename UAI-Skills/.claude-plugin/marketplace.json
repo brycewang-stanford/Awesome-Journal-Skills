@@ -15,7 +15,7 @@
       "name": "uai-skills",
       "version": "1.2.0",
       "source": "./",
-      "description": "Twelve UAI-specific skills for probabilistic-AI conference submission strategy, grounded in official AUAI / UAI 2026 conference pages, the UAI OpenReview group, PMLR proceedings volumes, and the AUAI Code of Conduct.",
+      "description": "Twelve UAI-specific skills for probabilistic-AI conference submission strategy, grounded in official AUAI / UAI 2027 conference pages, the UAI OpenReview group, PMLR proceedings volumes, and the AUAI Code of Conduct.",
       "author": {
         "name": "Bryce Wang",
         "email": "brycew6m@stanford.edu"

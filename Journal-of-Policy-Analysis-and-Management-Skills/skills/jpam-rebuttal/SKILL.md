@@ -75,7 +75,7 @@ the location of the change so the editor can verify quickly.
 【Two-reviewer reconciliation】identification vs policy resolved + explained? [Y/N]
 【Core protected】implication still calibrated to the design? [Y/N]
 【Anonymity + package updated】[Y/N]
-【Next】resubmit via Wiley Research Exchange
+【Next】resubmit via Wiley Authors (no fee for resubmission)
 ```
 
 ## Supplementary resources

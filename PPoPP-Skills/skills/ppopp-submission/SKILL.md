@@ -1,15 +1,15 @@
 ---
 name: ppopp-submission
-description: Use when auditing a PPoPP research-paper submission for HotCRP readiness, covering the two-column acmart sigplan template, the 10-page text+figures budget with unlimited references, the 100-400 word abstract, double-blind anonymity for parallel-systems work, conflict declaration against the PC and External Review Committee, and desk-reject triage before the AoE cutoff.
+description: Use when auditing a PPoPP research-paper submission for HotCRP readiness, covering the two-column acmart sigplan template, the 10-page text+figures budget with unlimited references and no appendices, the 100-400 word abstract, the generative-AI disclosure, double-blind anonymity for parallel-systems work, conflict declaration against the PC and External Review Committee, and desk-reject triage before the AoE cutoff.
 ---
 
 # PPoPP Submission
 
-Run this audit before uploading to the PPoPP HotCRP site (PPoPP 2027's summer round used
-`ppopp27-summer.hotcrp.com`). PPoPP is the ACM SIGPLAN Symposium on Principles and Practice of
+Run this audit before uploading to the PPoPP HotCRP site (PPoPP 2027 used
+`ppopp27-summer.hotcrp.com`, now closed; no PPoPP 2028 call was found on 2026-12-27). PPoPP is the ACM SIGPLAN Symposium on Principles and Practice of
 Parallel Programming; its submissions are conference papers in the **two-column `acmart`
-`sigplan`** format, not journal manuscripts. Every number below was read from the PPoPP 2026/2027
-calls on 2026-07-09 via search renderings (see `resources/official-source-map.md`); treat them as a
+`sigplan`** format, not journal manuscripts. Every number below was read directly from the PPoPP
+2027 call on 2026-12-27 (see `resources/official-source-map.md`); treat them as a
 one-cycle snapshot and reopen the live call first.
 
 ## Abstract and registration
@@ -17,24 +17,32 @@ one-cycle snapshot and reopen the live call first.
 - Submit **electronically** with an **abstract of 100–400 words**, full author contact info, and
   the complete author/affiliation list (no "et al." in the author field).
 - In recent editions the abstract and the full paper share a single deadline (PPoPP 2026:
-  1 September 2025; PPoPP 2027 summer round: 3 August 2026, AoE). Whether a year adds a separate
-  earlier abstract-registration date, or a second (fall) round, is cycle-volatile — 待核实.
+  1 September 2025; PPoPP 2027: 3 August 2026, AoE). The 2027 call lists one submission date, with
+  no separate abstract registration and no fall round.
+- **The author list is fixed at submission.** Nobody can be added or removed after the deadline;
+  author order may be adjusted only at camera-ready.
 - Write the real abstract, not a placeholder: it drives reviewer bidding and TPMS matching, and a
   parallel-programming abstract that hides the actual system or workload gets mismatched reviewers.
 
 ## Format and page budget
 
-- **Two-column ACM Conference Format**: the `acmart` document class in the `sigplan` proceedings
-  mode, via `ppopp-acmart-sigplanproc-template.tex`. This is the SIGPLAN two-column look — **not**
+- **Two-column ACM Conference Format**: the `acmart` document class with the `sigplan` option and
+  10-point font, from ACM's proceedings-template page (the 2027 call no longer names the separate
+  `ppopp-acmart-sigplanproc-template.tex` file that 2026 used). Captions are at least 9 pt and all
+  fonts in figures and tables at least 8 pt. This is the SIGPLAN two-column look — **not**
   PLDI's single-column review style and **not** an IEEE box.
 - **Page budget:** **10 pages** of text and figures. **References are excluded and unlimited** —
-  include the full author list for every citation (no "et al."). There is no separate unlimited
-  appendix inside the reviewed budget; anything reviewers must read to judge the paper lives in the
-  10 pages (see `ppopp-supplementary` for what may move to the artifact).
+  include the full author list for every citation (no "et al.") and spell out the publication year
+  and venue rather than only a DOI link. **Appendices are not allowed.** Proofs or source code may go
+  in a separate supplementary PDF or ZIP that reviewers read at their discretion, so anything they
+  must read to judge the paper lives in the 10 pages (see `ppopp-supplementary`).
 - The PDF must be **printable on both A4 and US-letter** paper. Papers that exceed the length,
   deviate from the template, or arrive late are rejected — this is stated, not discretionary.
 - Margins, font, and column geometry are fixed by `acmart`; recover space by cutting, not by
   shrinking the template.
+- **Generative AI** used to create text, code, figures, or data must be **fully disclosed in the
+  Acknowledgments section** of the paper, worded anonymously for review. AI tools cannot be authors,
+  and undisclosed AI content or fabricated references may be desk-rejected.
 
 ## Double-blind sweep
 
@@ -66,7 +74,9 @@ in the review PDF. Describe hardware by its architecture ("a 2-socket 64-core AM
 
 | Finding at audit time | Severity | Real fix |
 |---|---|---|
-| Body over 10 pages (text+figures) | Stated reject ground | Cut or move to artifact; references do not absorb body text |
+| Body over 10 pages (text+figures) | Stated reject ground | Cut or move to the supplementary file; references do not absorb body text |
+| Appendix inside the PDF | Not allowed by the call | Move it to the supplementary PDF/ZIP |
+| Generative-AI use not disclosed | Possible desk reject | Add the disclosure to Acknowledgments |
 | Single-column / wrong template | Format-deviation reject | Recompile with `acmart` `sigplan` two-column |
 | "et al." in the paper's author field or citations | Requirement violation | Spell out all authors |
 | Named cluster/user/grant reveals identity | Anonymity break | Re-describe hardware architecturally; scrub scripts and metadata |
@@ -85,9 +95,9 @@ in the review PDF. Describe hardware by its architecture ("a 2-socket 64-core AM
 
 ## Reverify each cycle
 
-- The number of submission rounds (the 2027 "summer" HotCRP suggests a possible split — 待核实).
-- The exact page budget and which `acmart` revision is required.
-- Artifact-track timing and badge set, dual-submission wording, and any AI-disclosure rule.
+- The number of submission rounds (one submission date in 2027, despite the "summer" HotCRP name).
+- The exact page budget, the appendix rule, and which `acmart` revision is required.
+- Artifact-track timing and badge set, dual-submission wording, and the AI-disclosure rule.
 
 ## Automated preflight (run this first)
 

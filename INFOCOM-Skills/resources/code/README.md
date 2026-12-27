@@ -32,7 +32,7 @@ Papers and the INFOCOM skills for experiments, reproducibility, and (optional) a
 
 - **There is no artifact-evaluation track, so a release is optional and self-directed.** Package for
   a skeptical reviewer's credibility and for post-publication reuse, not to pass an evaluator or earn
-  an INFOCOM badge (none is confirmed; 待核实) — see
+  an INFOCOM badge (none is described on the 2026/2027 pages) — see
   [`../../skills/infocom-artifact-evaluation/SKILL.md`](../../skills/infocom-artifact-evaluation/SKILL.md).
 - **The page budget counts appendices.** A full proof or a big table in an in-paper appendix eats
   the same nine-page text budget as the body; the smoke checker cannot see this — verify it against

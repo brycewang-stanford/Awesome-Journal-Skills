@@ -10,7 +10,7 @@ include a **Transparency and Openness subsection** that states whether **data, m
 code** are deposited in **trusted repositories with persistent identifiers** — or states that they are
 unavailable (with reasons). Reporting follows **JARS**; **preregistration is encouraged but not
 mandatory** (disclose status and link); and **Open Science Badges** (Open Data, Open Materials,
-Preregistered) are available with a signed disclosure form (检索于 2026-06；以官网为准). Prepare this
+Preregistered) are available with a signed disclosure form (检索于 2026-12-27；以官网为准). Prepare this
 early — and keep every shared link **anonymized** for masked review.
 
 ## When to trigger
@@ -23,14 +23,16 @@ early — and keep every shared link **anonymized** for masked review.
 
 ## What JEP expects (verify current wording on the official page)
 
-1. **Transparency and Openness subsection.** State, for **data**, **materials**, and **analysis code**,
+1. **Transparency and Openness subsection**, at the end of the Method section. Empirical papers, meta-analyses
+   included, must meet the TOP "disclosure" level. State, for **data**, **materials**, and **analysis code**,
    whether each is openly available, available under restriction, or unavailable — and where (repository +
    **persistent identifier / DOI**). If something is not shared, say so and why.
-2. **JARS reporting standards.** Follow the APA Journal Article Reporting Standards for your design
+2. **JARS reporting standards.** The guidelines "encourage" authors to consult JARS; treat it as the working
+   standard anyway, since the sample transparency statement cites it. Follow the APA Journal Article Reporting Standards for your design
    (quantitative, qualitative, or mixed methods), and **JARS-REC** for race, ethnicity, and culture
    reporting. Meta-analyses follow the meta-analysis reporting standards.
-3. **Preregistration (encouraged).** Disclose whether the study was preregistered and provide the registry
-   link; report deviations from the plan. Preregistration is weighed favorably but is not required.
+3. **Preregistration (encouraged).** Articles must state whether or not any work was preregistered, and give
+   the registry link if so; report deviations from the plan. Preregistration is weighed favorably but is not required.
 4. **Persistent identifiers.** Use trusted repositories (OSF, ICPSR, Dataverse, Zenodo) with DOIs — not
    transient personal links.
 5. **Open Science Badges.** Optionally earn Open Data, Open Materials, and Preregistered badges; each

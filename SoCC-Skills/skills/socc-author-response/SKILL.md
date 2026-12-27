@@ -6,9 +6,11 @@ description: Use when drafting an ACM SoCC author response (rebuttal) during a r
 # SoCC Author Response
 
 Use this after SoCC reviews are released, during the round's **author-response (rebuttal) window**
-(SoCC 2026 Round 2: 10-12 Sep 2026). SoCC gives you **one written turn**, not a journal-style
+(three days per round in SoCC 2026, e.g. 10-12 Sep 2026 for Round 2). Papers **early-rejected** before
+the window get no response. SoCC gives you **one written turn**, not a journal-style
 revise-and-resubmit — there is no Major Revision to repair the paper in, so the rebuttal must do all
-the persuading before the PC discussion decides. Because the reviewer pool is drawn from **both
+the persuading before the PC discussion decides. (Papers that survive are shepherded, but that step
+bounds final edits; it does not reopen a reject.) Because the reviewer pool is drawn from **both
 SIGMOD and SIGOPS**, a winning rebuttal answers the *systems* reviewer and the *data/measurement*
 reviewer, not one at the expense of the other.
 
@@ -72,8 +74,8 @@ defending a measurement point they did not make.
 ## Calibration
 
 - Respond to the criterion the reviewer actually raised, not the one you would rather defend.
-- Length and format of the response vary by cycle; confirm the current instructions and the
-  character/word limit before sending.
+- The SoCC 2026 call states no length limit or format for the response; confirm the current HotCRP
+  instructions and any word limit before sending.
 - The PC discussion decides; the rebuttal is evidence for an advocate. Remember there is **no
   fallback revision round** — this turn is the paper's last word before the verdict.
 

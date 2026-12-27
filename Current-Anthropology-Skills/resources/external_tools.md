@@ -7,7 +7,7 @@ your subfield and design. Check licenses, ethics, and current access terms befor
 CA-specific policy in [`official-source-map.md`](official-source-map.md). Remember that **ethics
 constraints override convenience** — see
 [`../skills/curranthro-transparency-and-data`](../skills/curranthro-transparency-and-data/SKILL.md) — and
-that a **Major Article will be debated in public** under the CA✩ Treatment, so document your evidence
+that a **Major Article will be debated in public** under the CA✩ Treatment (if submitted with commentaries), so document your evidence
 trail accordingly.
 
 ## 1. Data, archives & primary sources by subfield
@@ -77,11 +77,10 @@ trail accordingly.
 - Respect figure/table caps: **12** (Major Article) / **4** (Report)
 
 ## 5. Writing & references
-- Reference managers: Zotero, BibTeX/BibLaTeX, EndNote — final files use **Chicago Manual of Style
-  author-date**, references **alphabetized** and **not embedded in endnotes**; **free-format** is accepted
-  at first submission; include **DOIs**
-- Typesetting: Word or LaTeX (TeX Live / MacTeX, Overleaf); CA wants the text + tables as a single
-  **`.doc`/`.rtf`** file (not PDF)
+- Reference managers: Zotero, BibTeX/BibLaTeX, EndNote — follow the **CA Style Guide** (author-date,
+  alphabetized References Cited, endnotes not used for references); the format rules apply at first submission
+- Typesetting: Word; CA wants the text + tables as a single **`.doc`/`.rtf`** file (not PDF, no LaTeX route
+  stated), double-spaced, 12-point, pages numbered
 - Include the **≤ 200-word abstract**; keep jargon minimal so nonspecialists across subfields can follow
 
 ## 6. Process & portal
@@ -89,16 +88,17 @@ trail accordingly.
 |------|------|
 | Submission portal | **Editorial Manager** |
 | Publisher / sponsor | **University of Chicago Press** for the **Wenner-Gren Foundation** |
-| Signature process | **CA✩ Treatment** — published signed Comments + author's Reply (Major Articles only) |
-| Article types | Major Article (6,000–10,000) · Report (3,000–5,000) · Forum · Discussion/Comment (≤ 800) · Current Applications |
-| Abstract | **≤ 200 words** (Major Article and Report) |
+| Signature process | **CA✩ Treatment** — published Comments + author's Reply (Major Articles only; author chooses with or without at submission) |
+| Article types | Major Article (6,000–10,000) · Report (3,000–5,000) · Literary ethnographic (< 5,000) · Short manuscript with translation (< 5,000) · Visual essay (2,000–3,000 + 1–5 images) · Discussion item (≤ 800) |
+| Abstract | **≤ 200 words** (all types except discussion items) |
+| AI tools | Allowed if cited (methods + "AI Tools" reference subsection); no AI images |
 | Copyright | Assignment to the **Wenner-Gren Foundation** for major articles, reports, forums, discussion items, commentaries |
 | Founded / ISSN | 1959 (Sol Tax); ISSN 0011-3204 (print) / 1537-5382 (web) |
 
 ## 7. Cautions
 1. **Verify volatile specifics** (editors, portal prompts, caps, copyright/data wording, acceptance
    figures) on the official CA / UChicago Press / Wenner-Gren pages and Editorial Manager.
-2. **Build for the CA✩ Treatment** — a Major Article will be commented on in print; document evidence and
+2. **Build for the CA✩ Treatment** — a Major Article submitted with commentaries will be commented on in print; document evidence and
    pre-engage likely commentators.
 3. **Ethics first** — consent, anonymization, and heritage/repatriation obligations override data-sharing
    convenience; protecting people can mean not sharing.

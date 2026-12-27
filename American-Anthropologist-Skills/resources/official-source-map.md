@@ -1,9 +1,20 @@
 # AA Official Source Map
 
 Primary and authoritative sources behind the American Anthropologist (AA)-specific facts injected into
-this skill pack. Access date for all entries: **2026-06-20**. Re-check volatile items (portal prompts,
-editorial-board roster, section availability, APCs, funder rules, and production-file details) on the
-live AA / AAA / Wiley pages before using this pack for a live submission.
+this skill pack. Re-check volatile items (portal prompts, editorial-board roster, section availability,
+APCs, funder rules, and production-file details) on the live AA / AAA / Wiley pages before using this pack
+for a live submission.
+
+Submission rules, sections, fees, masthead, and sharing rules **re-verified 2026-12-27**. How each source
+was read that day:
+
+- **Read directly:** the AA editorial site (how-to-submit, about, online-content) and Wiley's Author
+  Compliance Tool workbook (file modified 2026-12-15).
+- **Archive only:** the AAA news item on the 2027 editors (live page HTTP 403; Internet Archive snapshot of
+  2026-06-11) and Wiley's AnthroSource author-guidelines page (live HTTP 403; snapshot of 2025-03-13,
+  which only points to the AA site plus rich-media, ORCID, and transfer notes).
+- **Not readable (HTTP 403), last read 2026-06-20:** the AAA ethics pages, the AnthroSource home and
+  open-access pages, and the AAA author-rights page. Their entries below keep the older date.
 
 ## Official journal, scope, masthead & transition
 
@@ -17,8 +28,8 @@ live AA / AAA / Wiley pages before using this pack for a live submission.
   **flagship journal of the American Anthropological Association**; it advances research on humankind in
   archaeological, biological, sociocultural, and linguistic research, including practicing
   anthropologists and anthropologists outside the academy; current Editor-in-Chief **Elizabeth J. Chin**
-  (ArtCenter College of Design) — **current through 2026, re-confirmed 2026-06-22** (Dána-Ain Davis &
-  Sameena Mulla take over 2027-01-01) — Managing Editor **Julian Gantt**, associate editors across archaeology,
+  (ArtCenter College of Design), whose term ends with 2026 (Dána-Ain Davis & Sameena Mulla take over
+  2027-01-01), Managing Editor **Paolo Manunza** (this map previously named Julian Gantt), associate editors across archaeology,
   biological anthropology, cultural anthropology, linguistic anthropology, multimodal anthropology,
   public anthropology, world anthropology, book reviews, obituaries, and online content, plus an
   editorial board.
@@ -32,7 +43,7 @@ live AA / AAA / Wiley pages before using this pack for a live submission.
   home. Use as publisher home, current issue, ISSN route, article access, open-access, and author-rights
   entry point.
 - **https://authors.wiley.com/asset/ACT.xlsx** — Wiley Author Compliance Tool workbook, `AMAN` /
-  ISSN route `15481433` row checked 2026-06-20. Verifies: **Hybrid Open Access**; CC license choice
+  ISSN `15481433` row, read 2026-12-27. Verifies: **Hybrid Open Access**; CC license choice
   **CC BY, CC BY-NC, or CC BY-NC-ND**; optional open-access APC **USD 3,570**; self-archiving policy
   **Non-Standard Policy** with submitted version allowed on submission and accepted version governed by
   copyright/managing-editor guidance; journal-specific Wiley data-sharing tier **No Policy**; Wiley
@@ -46,23 +57,26 @@ live AA / AAA / Wiley pages before using this pack for a live submission.
   - **Aims and scope:** AA advances research on humankind in archaeological, biological,
     sociocultural, and linguistic research, including applied/practicing and international work, and
     welcomes experimental and multimodal contributions.
-  - **Portal:** all new manuscripts are submitted through **Research Exchange** as of **2025-04-15**;
-    manuscripts started before that date use the earlier workflow.
+  - **Portal:** all new manuscripts are submitted through **Research Exchange**
+    (https://wiley.atyponrex.com/journal/AMAN) as of 2025-04-15; manuscripts started before that date,
+    and book reviews, still use ScholarOne.
   - **Fees:** AA charges authors **no submission fee and no publication fee**; optional OnlineOpen is
     separate and only applies when authors choose open access after acceptance.
   - **Current section availability:** AA states it is currently **not accepting proposals for special
-    sections or Vital Topics Forums**.
+    sections or Vital Topics Forums** (stated twice; an older sentence on the same page still says
+    special-section proposals are welcome, so the starred notice is the one to follow).
   - **Research Articles:** up to **8,000 words** including figures, tables, references, and notes, but
     excluding transcriptions and the **200-word abstract**; initial submissions above 8,000 words are
     not considered; accepted research articles may extend to **10,500 words** at associate-editor and
     editor-in-chief discretion.
   - **Shorter formats:** Essays **2,000 to 3,000 words**; Commentaries up to **1,500 words**;
     Interviews around **2,000 words**; Review Essays up to **5,000 words** covering **2 to 5** recent
-    publications; single-book reviews **1,000 words**.
+    publications, after a **500-word** proposal; single-book reviews **1,000 words** (undergraduate and
+    graduate students are not eligible to write them).
   - **Review/anonymity:** AA conducts anonymous review; upload a Word main document with no identifying
     author information in the file name, a separate title page with author details, and figures with no
-    identifying author information in file names; self-references should be anonymized and omitted from
-    the reference list at this stage.
+    identifying author information in file names; self-references are written "(Author 2003, 13)" and
+    omitted from the reference list at this stage.
   - **Preparation:** Word document; 12-point Times New Roman; double spaced; left-justified; endnotes;
     final manuscript without tracked changes, macros, fields, or other encoded text.
   - **Style:** AAA journals accept **free-format** submissions; references must include DOI when
@@ -74,7 +88,12 @@ live AA / AAA / Wiley pages before using this pack for a live submission.
     quotations, song lyrics, and most fiction/poetry outside the public domain.
   - **Figures/media:** figures should be TIF files at **300 dpi or greater**; tables should be Word
     documents with title, description, alt text, and image descriptions; videos should include
-    description and captioning where appropriate.
+    description and captioning where appropriate; separate lists of captions, alt text, and image
+    descriptions go at the end of the manuscript, after the references.
+  - **Timing:** AA does not require full conformity to its editorial guidelines at submission; the
+    checklist is binding once a paper is accepted.
+  - **Not stated on the page:** keywords, cover letter, data-availability or conflict-of-interest
+    statements for articles, a separate ethics-statement file, and any generative-AI rule.
   - **Author responsibilities:** authors are responsible for content accuracy, quotation attribution,
     legal rights to publish submitted material, manuscript form, and avoiding simultaneous journal
     consideration or prior publication.
@@ -128,3 +147,30 @@ live AA / AAA / Wiley pages before using this pack for a live submission.
   page and AAA news.
 - Do not impose a data-deposit mandate on sensitive ethnographic or heritage data. AA/AAA ethics can
   require withholding or masking material even when other fields would share.
+
+## Machine-readable submission rules
+
+Compiled from the prose above for tools/preflight.py; the prose is authoritative and python3 tools/venue_rules.py --check fails if the two disagree.
+
+```json
+{
+  "schema": "ajs-preflight-rules/1",
+  "venue": "American Anthropologist",
+  "verified": "2026-12-27",
+  "rules": {
+    "total_words_max": {"value": 8000, "source": "https://www.americananthropologist.org/how-to-submit", "note": "Research Article: figures, tables, references and notes count; transcriptions and abstract do not. Longer initial submissions are not considered; up to 10,500 words possible only after acceptance"},
+    "abstract_words_max": {"value": 200, "source": "https://www.americananthropologist.org/how-to-submit", "note": "page says 'abstract (200 words)'"},
+    "review_mode": {"value": "double-blind", "source": "https://www.americananthropologist.org/how-to-submit", "note": "AA calls it 'anonymous review'; Wiley's compliance workbook lists 'Double anonymized'. Separate title page; no author names in file names; cite own work as (Author 2003, 13) and leave it out of the reference list"},
+    "submission_fee": {"value": "none; no publication fee either", "source": "https://www.americananthropologist.org/how-to-submit"},
+    "apc": {"value": "USD 3,570, only if the author chooses optional OnlineOpen open access after acceptance", "source": "https://authors.wiley.com/asset/ACT.xlsx"},
+    "portal": {"value": "Wiley Research Exchange (https://wiley.atyponrex.com/journal/AMAN)", "source": "https://www.americananthropologist.org/how-to-submit"},
+    "file_format": {"value": "Word document, 12-point Times New Roman, double spaced, left-justified, endnotes; figures as separate TIF files at 300 dpi or greater", "source": "https://www.americananthropologist.org/how-to-submit"},
+    "reference_style": {"value": "free-format at submission; Chicago author-date after acceptance; DOIs where available", "source": "https://www.americananthropologist.org/how-to-submit"},
+    "preprint_policy": {"value": "submitted version may be uploaded to AAA's Open Anthropology Research Repository before peer review; Wiley's compliance workbook separately lists AA as 'Does Not Accept Preprints', so ask the editors before using another server", "source": "https://www.americananthropologist.org/how-to-submit"},
+    "data_code_policy": {"value": "no journal-specific data-sharing policy ('No Policy')", "source": "https://authors.wiley.com/asset/ACT.xlsx"},
+    "keywords_required": {"value": null, "note": "the AA submissions page does not mention keywords (read 2026-12-27); the portal may ask for them"},
+    "cover_letter": {"value": null, "note": "not stated on the AA submissions page (read 2026-12-27)"},
+    "llm_policy": {"value": null, "note": "the AA submissions page states no AI rule (read 2026-12-27); Wiley's live author pages could not be read that day (HTTP 403), so a publisher-level rule may apply"}
+  }
+}
+```

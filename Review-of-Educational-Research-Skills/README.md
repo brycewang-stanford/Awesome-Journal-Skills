@@ -11,19 +11,20 @@ English | [简体中文](README.zh-CN.md)
 
 Twelve agent skills for **Review of Educational Research (RER)** systematic reviews, meta-analyses, and critical integrative syntheses. RER is the **American Educational Research Association's (AERA)** review journal of record, published by **SAGE** (founded 1931): it publishes **comprehensive, critical, integrative reviews of research bearing on education** and **does not publish original empirical research** unless it is incorporated in a broader review. Crucially — unlike an invited *Annual Review* — RER reviews are **submitted and peer-reviewed**, so the rigor of the **review itself** (a documented PRISMA search, reliable coding, defensible meta-analytic models, risk-of-bias and sensitivity analysis, and an organizing framework that advances theory or policy) is the contribution. This pack is built for that work: scoping a synthesis-worthy question, a preregistered protocol, systematic search and screening, the conceptual framework, comprehensiveness with robustness, PRISMA/MARS transparency, RER's masked APA-7 house style, submission, and revision.
 
-**Official basis checked 2026-06**: see [`resources/official-source-map.md`](resources/official-source-map.md).
+**Official basis checked 2026-12-27**: see [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## Why a separate stack?
 
 A review for RER is not a primary-research paper, and its constraints are specific:
 
-| Constraint | What RER expects (检索于 2026-06；以官网为准) |
+| Constraint | What RER expects (检索于 2026-12-27；以官网为准) |
 |---|---|
 | Artefact | Comprehensive, **critical, integrative review** — no original empirical research of the author's own |
 | Process rigor | Systematic reviews/meta-analyses need a documented search + **PRISMA flow**, reliable double-coding, risk-of-bias, and sensitivity analysis |
 | Contribution | An **organizing framework that advances theory or policy** — not an annotated bibliography or a vote-count |
-| Style | **APA 7th edition**; **abstract ≤ 150 words** + keywords; **Microsoft Word** (not PDF) |
-| Review model | **Masked** review; only **limited-circulation** self-citations anonymized; unblinded title page + blinded manuscript + Author Bios |
+| Length | **≤ 65 pages (or 15,000 words)** including tables, figures, appendices, notes, and references |
+| Style | **APA 7th edition**; **abstract ≤ 150 words** + 3 to 5 keywords; **Microsoft Word** (not PDF) |
+| Review model | **Masked** review; only **limited-circulation** self-citations anonymized; unblinded title page + blinded manuscript + Author Bios + cover letter |
 | Reporting | Consult **PRISMA** + APA **Reporting Standards** (MARS/JARS); PROSPERO/OSF registration is good practice |
 
 ## Quick Start

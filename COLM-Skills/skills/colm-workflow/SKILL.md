@@ -24,13 +24,18 @@ availability, not writing.
 | August 7 | Camera-ready | Public artifacts ready to ship simultaneously |
 | October 6-9 | Conference, San Francisco | Presenter, visa, poster all handled |
 
-**Live-phase note:** re-checked 2026-11-23 — the 2026 cycle is complete (the
+**Live-phase note:** re-checked 2026-12-27 — the 2026 cycle is complete (the
 conference met October 6-9). If you are planning fresh work, you are planning **COLM
-2027**: dates unannounced (待核实; no call on `colm.cc` yet), with late March the
-reasonable working assumption to be corrected the moment `colm.cc` posts the real
-calendar.
+2027**: its dates are unannounced (待核实; no call on `colm.cc` yet), but its admission
+policy (COLM blog, December 16, 2026) says abstracts will be due *several weeks* before full
+papers, not five days. If the full-paper deadline stays near late March, which is only a
+working assumption, the abstract could fall in February or early March. Watch `colm.cc`
+from January.
 
 ## Backward plan from a March deadline
+
+This is the 2026 shape. For 2027, move the abstract, the credit decision and the author count
+several weeks earlier, and treat the admission notice as a gate before the final writing push.
 
 ```text
 T-20w (Nov)  route the project (colm-topic-selection); if COLM, freeze the
@@ -58,6 +63,10 @@ compute begged for in March.
 
 - **A claims ledger** — every claim, its owner, its evidence status
   (verified / running / at-risk). The T-4w freeze operates on this ledger.
+- **An admission map (new for 2027)** — who holds a COLM credit (one per paper accepted at
+  COLM 2025 or 2026, one per current area chair or organizer), which submission uses it, and
+  how many submissions each person is on. At most 5 per author are admitted to review, and
+  admitted papers owe a submission fee, so name who pays.
 - **A reciprocal-reviewing map** — who is nominated for which submission across
   the *whole group's* March portfolio; the same person cannot cover two papers,
   and anyone on 4+ submissions is drafted into the pool regardless.
@@ -86,6 +95,7 @@ calendar with different bottlenecks:
 |---|---|
 | No compute reserve | Anchor claims on open-weight models small enough to rerun; design the paper so API spend is evaluation-only and capped |
 | One person does everything | The T-4w claim freeze becomes T-6w; the last month is writing and packaging only |
+| No COLM 2025/2026 paper, no area chair on the team | In 2027 the submission goes into the open set and is admitted by random draw; keep a second venue ready |
 | No internal red team | Trade cold reads with a neighboring group in February — the four-attacks review (`colm-experiments`) does not require seniority, only distance |
 | Advisor bandwidth | Book the advisor's full-draft read for a named week in February; "when it's ready" means March 29 |
 | Single submission | Reciprocal-reviewing is simpler (one nominee) but the 4+ auto-draft rule may still catch a prolific advisor — check |

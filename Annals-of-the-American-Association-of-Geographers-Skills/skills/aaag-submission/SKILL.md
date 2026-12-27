@@ -8,7 +8,7 @@ description: Use when running the final pre-submission preflight for the Annals 
 The last check before pressing submit on **ScholarOne Manuscripts**. The Annals is **double-anonymous**
 and caps almost everything against the word limit, so the two most common avoidable failures are an
 under-anonymized manuscript and an over-length one. Verify volatile specifics on the official pages
-before relying on them (检索于 2026-06；以官网为准).
+before relying on them (检索于 2026-12-27；以官网为准).
 
 ## When to trigger
 
@@ -22,22 +22,30 @@ before relying on them (检索于 2026-06；以官网为准).
 - **Portal:** **ScholarOne Manuscripts** (via the Taylor & Francis journal page).
 - **Review model:** **double-anonymous** for Articles, Special Issues, Forums, and Commentaries — by
   **one to three referees, one of which is the editor or a designate**. **Commentary Responses** get
-  **single-anonymous** review. Anonymize the manuscript; provide a separate title page.
+  **single-anonymous** review. The Instructions for Authors ask for an **anonymous title page** inside
+  the manuscript; author names, affiliations and contact details are entered in ScholarOne, and
+  acknowledgments and bio sketches wait for the final files after acceptance.
 - **Areas (four + a cross-track):** declare one — **Geographic Methods; Human Geography; Nature and
   Society; Physical Geography, Earth, and Environmental Sciences** — plus a **General Geography /
   cross-disciplinary** track. A **subject editor leads each area** (plus a **Cartography Editor**), all
-  on **four-year terms**; your area routes the manuscript. **Current area editors (verified 2026-06-22
-  via AAG announcements):** Human Geography — **Paul Adams** (since Jan 2024); Nature and Society —
+  on **four-year terms**; your area routes the manuscript. **Current area editors (AAG page, read
+  2026-12-27):** Human Geography — **Paul Adams** (since Jan 2024); Nature and Society —
   **Brian King** (since Jan 2024); General Geography / cross-discipline — **Rachel Franklin** (since
   Jan 2025); Physical Geography, Earth & Environmental Sciences — **Michaela Buenemann** (since Jan
-  2025); Geographic Methods — **Anthony Howell** (since Jan 2026). Re-confirm on the AAG page, as terms rotate.
+  2025); Geographic Methods — **Anthony Howell** (since Jan 2026). AAG is
+  recruiting new Human Geography and Nature and Society editors for terms starting 1 January 2028; re-confirm on the AAG page.
 - **Article types & caps:** **Article (regular) ≤ 11,000 words** (incl. abstract, references, notes,
   tables, figure captions); **Forum** intro 2,500 + papers 5,000 each, ≤ 25,000 total; **Commentary**
-  < 2,000 incl. references; **Special-Issue papers ~5,000 words**. (检索于 2026-06；以官网为准)
-- **Style:** **Chicago Manual of Style, author-date**; abstract + **3-5 italicized, alphabetized keywords**.
-- **ORCID:** provide for authors (Taylor & Francis standard; verify requirement).
-- **Fee:** no submission fee stated for standard articles; any open-access APC handled by Taylor &
-  Francis after acceptance (待核实).
+  < 2,000 incl. references, responding to one published Annals article within a year of its publication;
+  **Special-Issue papers ~5,000 words**, by invitation after an open call for abstracts. Forums start from
+  a proposal by the organizer. (AAG page, read 2026-12-27)
+- **Style:** **Chicago Manual of Style, author-date**; **unstructured abstract of 200 words** (Instructions for
+  Authors, 2024-03-15 archive copy) + **3-5 italicized, alphabetized keywords**; no numbered headings (4.1, 4.2);
+  discursive endnotes discouraged.
+- **ORCID:** requested "where available", not mandatory, in that archived copy.
+- **Fee:** the archived Instructions state **no submission fees, publication fees or mandatory page
+  charges**. Print color is free for four figures, then **$200** per additional figure (AAG page, read
+  2026-12-27). Open access is optional; the APC amount is not verified here (待核实).
 
 ## Preflight checklist
 
@@ -45,13 +53,13 @@ before relying on them (检索于 2026-06；以官网为准).
 - [ ] Area declared (Geographic Methods / Human / Nature and Society / Physical, Earth & Environmental / General-cross)
 - [ ] Article type chosen and its cap met (Article ≤ 11,000 / Forum ≤ 25,000 / Commentary < 2,000 / Special-Issue ~5,000)
 - [ ] Total word count **includes** abstract, references, notes, tables, and figure captions
-- [ ] Abstract present + **3-5 keywords**, italicized and alphabetized at the abstract's end
+- [ ] Unstructured abstract of about **200 words** + **3-5 keywords**, italicized and alphabetized at the abstract's end
 
 ### Anonymity (double-anonymous)
 - [ ] No author names, affiliations, or acknowledgments in the manuscript
 - [ ] No obvious self-references; self-citations neutralized
 - [ ] Identifying **file metadata stripped**; study-site detail not de-anonymizing
-- [ ] Separate (non-anonymous) title page prepared as a distinct file
+- [ ] Title page inside the manuscript is **anonymous**; author details ready to enter in ScholarOne; no names in file names
 
 ### Format, exhibits & metadata
 - [ ] Chicago author-date formatting; consistent reference list
@@ -61,7 +69,7 @@ before relying on them (检索于 2026-06；以官网为准).
 ### Compliance & data
 - [ ] Ethics / IRB / consent and **geoprivacy** handled (see `aaag-transparency-and-data`)
 - [ ] Data-availability statement drafted; provenance + CRS documented
-- [ ] Original work; preprint status checked against Taylor & Francis policy; AI-use policy reviewed
+- [ ] Original work; preprint status checked against Taylor & Francis policy; any generative-AI use disclosed in the article (tool name + version, how and why used)
 
 ## Geography-specific anonymity trap
 
@@ -76,10 +84,13 @@ de-anonymize as effectively as a name in the header. Mitigations:
 
 ## File set for ScholarOne (verify current requirements)
 
-- Anonymized main manuscript (no identifiers, clean metadata)
-- Separate, non-anonymous title page (authors, affiliations, ORCID, acknowledgments)
-- Figures/maps at required resolution per the Graphics Guidelines
-- Cover letter (area, contribution, fit); data-availability statement; any supplementary materials
+- Anonymized main manuscript in Word (LaTeX: PDF plus source files), double-spaced and paginated, in this
+  order: anonymous title page, abstract, keywords, main text, endnotes, references, appendices
+- Tables, figures and captions **embedded in the text** near where they are discussed for peer review; separate
+  high-resolution files per the Graphics Guidelines are for the accepted version
+- Author names, affiliations, contact details and ORCIDs typed into ScholarOne, not placed in the manuscript
+- Cover letter (area, contribution, fit; not a stated requirement); data-availability statement if a dataset
+  is associated; any supplementary materials
 
 ## Automated preflight (run this first)
 

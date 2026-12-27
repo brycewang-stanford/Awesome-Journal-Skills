@@ -45,12 +45,12 @@ Nature Geoscience referees are sharp about the gap between what data show and wh
 Nature Portfolio requires explicit statements — plan them here, not at submission:
 
 - **Data availability**: deposit in a **community repository** where one exists (e.g. PANGAEA for Earth-system data, NCEI, IRIS/SAGE for seismology, GenBank for sequences), otherwise a general repository (Figshare, Dryad, Zenodo). State accession/DOI. "Available on request" alone is not sufficient for the underlying data.
-- **Code availability**: custom code that generates the central results must be made available (repository + DOI, or at minimum to editors/referees); state it explicitly.
-- **Reporting Summary**: the Nature Portfolio Reporting Summary accompanies submission (see `ngeo-submission`); its content must be consistent with Methods.
+- **Code availability**: a statement is needed when custom code is central to the findings, and the code must be available to editors and referees on request; public release (repository + DOI) is strongly encouraged.
+- **Reporting Summary**: the Nature Portfolio form is required for papers in the life, behavioural/social, and ecological/environmental sciences, otherwise if the editor asks; its content must be consistent with Methods.
 
 ## Sentence patterns that buy referee trust
 
-- **Validation clause (main text):** "Simulated surface fluxes reproduce the observed seasonal cycle to within X% (Methods, Fig. Sn)."
+- **Validation clause (main text):** "Simulated surface fluxes reproduce the observed seasonal cycle to within X% (Methods, Extended Data Fig. n)."
 - **Split uncertainty:** "We estimate a rate of value ± (measurement) ± (model spread), the latter dominated by [source]."
 - **Age-model flag (paleo):** "Ages are on the [framework] timescale; the reconstruction is robust to alternative age models (Methods)."
 - **Ensemble one-liner:** "Results are consistent across all N ensemble members (Methods)."
@@ -64,7 +64,7 @@ Nature Portfolio requires explicit statements — plan them here, not at submiss
 - [ ] The headline number carries a stated, propagated uncertainty
 - [ ] Data availability names a repository + accession/DOI (community repo preferred)
 - [ ] Code availability is stated for custom analysis code
-- [ ] Methods are consistent with the Reporting Summary
+- [ ] Methods are consistent with any Reporting Summary
 
 ## Anti-patterns
 
@@ -87,4 +87,4 @@ Nature Portfolio requires explicit statements — plan them here, not at submiss
 【Next】ngeo-figures (lead figure) or ngeo-supplementary (SI partition)
 ```
 
-> Methods length allowances, repository lists, and reporting-summary requirements evolve — verify current Nature Geoscience / Nature Portfolio policy on the official author pages (Checked: 2026-07-16).
+> Methods length allowances, repository lists, and reporting-summary requirements evolve — verify current Nature Geoscience / Nature Portfolio policy on the official author pages (re-verified 2026-12-27).

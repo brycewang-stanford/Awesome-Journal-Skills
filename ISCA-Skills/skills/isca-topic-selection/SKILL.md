@@ -39,13 +39,13 @@ is a results report, and every top venue struggles to accept those.
 ISCA's November deadline and June conference define one corner of a four-venue
 rotation. Retargeting between them is normal practice; plan it as a calendar
 decision, not an act of desperation. Dates below reflect the most recent verified
-cycle (ISCA 2026) — reopen each venue's current CFP before committing.
+cycle (ISCA 2027) — reopen each venue's current CFP before committing.
 
 | Venue | Typical deadline seat | Conference seat | Takes best what |
 |---|---|---|---|
-| **ISCA** | mid-November (Nov 10/17, 2025 for the 2026 edition) | late June | Broad architecture ideas: cores, memory, accelerators, interconnect, evaluation methodology |
+| **ISCA** | mid-November (Nov 9/16, 2026 for the 2027 edition) | June | Broad architecture ideas: cores, memory, accelerators, interconnect, evaluation methodology |
 | **MICRO** | spring (roughly April) | October | Microarchitecture depth: front-end, prediction, scheduling, implementation-level mechanisms |
-| **HPCA** | mid-summer (roughly July/August) | February | Architecture with a performance-systems flavor; a fast second gate after a June ISCA reject |
+| **HPCA** | mid-summer (July 24/31, 2026 for the 2027 edition) | winter (March 20-24, 2027 for the 2027 edition) | Architecture with a performance-systems flavor; a fast second gate after a June ISCA reject |
 | **ASPLOS** | multiple gates per edition | spring | Work whose hardware and software halves are inseparable |
 
 The practical rhythm from ISCA's seat: a paper rejected from ISCA's November gate
@@ -56,8 +56,8 @@ notices work dressed for a different room.
 
 ## Main track or industry track
 
-ISCA 2026 ran a separate industry track with its own later deadlines (abstracts
-December 5, papers December 12, 2025). Choose it when the contribution's value is
+ISCA 2027 ran a separate industry track with its own later deadlines (abstracts
+December 6, papers December 13, 2026). Choose it when the contribution's value is
 *evidence from real products at scale* — measurements, deployment lessons, or
 design retrospectives that academia cannot produce — rather than a novel mechanism.
 A novel mechanism from an industrial lab still belongs in the main track.
@@ -117,8 +117,8 @@ one metric.
 [Evidence deadline] <date evidence must freeze for a mid-November submission>
 ```
 
-Facts here are the 2026-cycle snapshot verified 2026-07-08
-(`../../resources/official-source-map.md`); the ISCA 2027 CFP was not yet posted at
-check time, so treat the November seat as expected, not promised — 待核实. Scope,
+Facts here are the 2027-cycle snapshot verified 2026-12-27
+(`../../resources/official-source-map.md`); the ISCA 2028 call was not yet posted at
+check time, so treat the next November seat as expected, not promised — 待核实. Scope,
 track structure, and topics lists are re-decided per edition: reread the live CFP's
 topics enumeration before declaring anything out of scope.

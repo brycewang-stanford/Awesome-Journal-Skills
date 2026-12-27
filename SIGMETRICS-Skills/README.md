@@ -7,17 +7,14 @@ campaign: deciding whether a project is SIGMETRICS-shaped or belongs at IMC, SIG
 learning venue, or a performance journal; building evidence that pairs a **proven bound** with
 **validation and measurement**; packaging the double-anonymous `acmsmall` submission across the
 **three rolling deadlines**; navigating the **hybrid conference-journal review** with its
-**one-shot revision** and mandatory shepherding in **POMACS**; and delivering the POMACS
-camera-ready plus an ACM-badged artifact.
+**Resubmit** outcome and mandatory shepherding in **POMACS**; and delivering the POMACS
+camera-ready plus the artifacts you declared at submission.
 
-Official basis checked on **2026-07-09**: the SIGMETRICS 2026 and 2027 calls and Important Dates,
-the POMACS journal pages, the per-deadline SIGMETRICS HotCRP sites, the ACM Artifact Review and
-Badging policy, and the SIGMETRICS awards pages. Direct fetches of `sigmetrics.org`, `dl.acm.org`,
-and the `*.hotcrp.com` sites returned 403 in the verification environment (a WebFetch of the 2027
-summer HotCRP returned 403 Forbidden), so official pages were read via search-engine renderings of
-the exact URLs and cross-checked against the ACM Digital Library (POMACS), dblp, the SIGARCH
-call-for-contributions posts, and the OpenAccept statistics tracker; the full trail, including
-everything still marked 待核实, is in
+Official basis re-read on **2026-12-27** by direct fetch: the SIGMETRICS 2027 and 2026 calls, the
+2027 organization page, the three SIGMETRICS 2027 HotCRP sites, and the SIGMETRICS awards page.
+`dl.acm.org` and `acm.org` still refuse automated fetches (403), so POMACS-journal and ACM badging
+facts keep their 2026-07-09 date. **The next open deadline is SIGMETRICS 2027 winter: abstract 4
+January 2027, paper 11 January 2027 (AoE).** The full trail, including what is still unverified, is in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
 > Acronym-collision warning: SIGMETRICS is **not** IMC (ACM Internet Measurement Conference, pure
@@ -34,49 +31,53 @@ learning venue:
   **POMACS (Proceedings of the ACM on Measurement and Analysis of Computing Systems)**, an
   open-access ACM journal, submitted through **three deadlines a year — summer, fall, winter**. There
   is no single annual deadline; you choose the cycle whose POMACS timing fits.
-- **A hybrid conference-journal review with a one-shot revision.** First decisions are **Accept**
-  (every accepted paper is **shepherded**), **One-Shot Revision** (a major-revision decision:
-  resubmit a revised paper to one of the next two deadlines, re-reviewed once against an explicit
-  list of required changes), or **Reject** (no SIGMETRICS resubmission for 12 months). The revision
-  is genuinely **single-shot** — not an open-ended journal R&R.
+- **A hybrid conference-journal review with a Resubmit outcome.** First decisions are **Accept with
+  Shepherding**, **Resubmit** (near the bar but needing a major revision: the 12-month ban is waived
+  and a revision may go to one of the **next three** deadlines, where it is **treated as a new
+  submission and may get different reviewers**), or **Reject** (no SIGMETRICS resubmission for 12
+  months). It is not a journal R&R with the same referees.
+- **Obligations at submission (2027).** Nominate a **senior co-author as a reviewer** (new for
+  Fall/Winter, with exemptions), disclose AI/LLM use in the **Methods section**, declare what data and
+  code you will release, and attest to ethical compliance.
 - **A rigor culture: proofs of performance bounds.** SIGMETRICS papers carry **theorems** — a
   tail-latency bound, a stability condition, a regret rate — validated numerically or empirically.
   Reviewers check proofs and assumptions, not just plots. This is unlike the pure-measurement IMC or
   the systems-building SIGCOMM/NSDI.
-- **A theory + measurement + learning blend.** The tracks — **Theory**, **Measurement & Applied
-  Modeling**, **Learning**, and the new **Operational Systems Track** — reflect a community that
+- **A theory + measurement + learning + systems blend.** The five tracks — **Theory**, **Measurement &
+  Applied Modeling**, **Learning**, **Systems**, and the **Operational Systems Track** — reflect a community that
   prizes stochastic modeling *and* real measurement, often in one paper.
-- **The ACM `acmsmall` journal template.** SIGMETRICS 2026 posts **up to 20 pages** of technical
-  content (single-column, including tables and figures) **plus unlimited references** — not a
+- **The ACM `acmsmall` journal template.** SIGMETRICS 2027 allows **up to 20 pages** of technical
+  content (single-column, including tables and figures) **plus unlimited references and an appendix of
+  unconstrained length** that may only justify technical correctness — not a
   two-column conference box.
 - **Double-anonymous review, with one exception.** Anonymity is expected throughout, except in the
   **Operational Systems Track**, which may reveal the deploying organization or the deployed system.
 - **Reproducibility by default.** A seeded simulator that regenerates the figures and matches the
-  analysis, pinned measurement provenance, and ACM badges (Available / Functional / Reusable /
-  Reproduced) are the community's expectations.
+  analysis and pinned measurement provenance are the community's expectations. The call requires a
+  release declaration at submission; it describes no artifact track or badges.
 
 ## Skills
 
 | Skill | What it does |
 | --- | --- |
 | [`sigmetrics-topic-selection`](skills/sigmetrics-topic-selection/SKILL.md) | Route between SIGMETRICS and its neighbors (IMC, SIGCOMM/NSDI/OSDI, NeurIPS/ICML, Performance Evaluation/TON/QUESTA) using the rigor test and pick the right track. |
-| [`sigmetrics-workflow`](skills/sigmetrics-workflow/SKILL.md) | Plan across the three rolling deadlines, through registration, shepherding, the one-shot revision, POMACS publication, and presentation. |
+| [`sigmetrics-workflow`](skills/sigmetrics-workflow/SKILL.md) | Plan across the three rolling deadlines, through registration, shepherding, the Resubmit outcome, POMACS publication, and presentation. |
 | [`sigmetrics-writing-style`](skills/sigmetrics-writing-style/SKILL.md) | Build the performance-evaluation skeleton: contribution on the first page, stated assumptions, theorems paired with validation, 20-page discipline. |
 | [`sigmetrics-related-work`](skills/sigmetrics-related-work/SKILL.md) | Cover the performance-evaluation lanes, write delta-first positioning (tighter bound / weaker assumption / newer data), keep self-citations anonymous. |
 | [`sigmetrics-experiments`](skills/sigmetrics-experiments/SKILL.md) | Match evidence to claim: proofs, analysis-vs-simulation agreement, real traces, fair baselines, confidence intervals, learning guarantees, measurement provenance. |
 | [`sigmetrics-reproducibility`](skills/sigmetrics-reproducibility/SKILL.md) | Treat proofs and seeded simulators as artifacts: regenerate figures, match the analysis, pin trace provenance, state the reproducibility level honestly. |
 | [`sigmetrics-supplementary`](skills/sigmetrics-supplementary/SKILL.md) | Split content by decision-criticality — theorem statements, assumptions, and headline validation stay in the body; full proofs to an appendix. |
-| [`sigmetrics-submission`](skills/sigmetrics-submission/SKILL.md) | Final HotCRP audit: choose the deadline, register the abstract + track, acmsmall page budget, double-anonymity sweep, desk-risk triage. |
-| [`sigmetrics-review-process`](skills/sigmetrics-review-process/SKILL.md) | Model the pipeline — double-anonymous, three outcomes, one-shot revision to a subsequent deadline, the 12-month bar — and where author leverage exists. |
-| [`sigmetrics-author-response`](skills/sigmetrics-author-response/SKILL.md) | Write the one-shot revision response letter that closes every item on the reviewers' required-changes list in a single re-reviewed round. |
-| [`sigmetrics-artifact-evaluation`](skills/sigmetrics-artifact-evaluation/SKILL.md) | Convert the package into ACM badges (Available / Functional / Reusable / Reproduced) — where a figure must regenerate and match the analysis. |
+| [`sigmetrics-submission`](skills/sigmetrics-submission/SKILL.md) | Final HotCRP audit: choose the deadline, register the abstract + track, acmsmall page budget, required declarations, double-anonymity sweep, desk-risk triage. |
+| [`sigmetrics-review-process`](skills/sigmetrics-review-process/SKILL.md) | Model the pipeline — double-anonymous, three outcomes, resubmission to one of the next three deadlines, the 12-month bar — and where author leverage exists. |
+| [`sigmetrics-author-response`](skills/sigmetrics-author-response/SKILL.md) | Act on a Resubmit decision: close every reviewer concern in the paper itself, for reviewers who may be new to it. |
+| [`sigmetrics-artifact-evaluation`](skills/sigmetrics-artifact-evaluation/SKILL.md) | Package artifacts to the ACM badge standard and meet the release declaration — where a figure must regenerate and match the analysis. |
 | [`sigmetrics-camera-ready`](skills/sigmetrics-camera-ready/SKILL.md) | De-anonymize, incorporate the shepherd's required changes, complete POMACS metadata, permanentize artifacts, pass ACM production checks. |
 
 ## Resources
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Eleven sources with URLs and access dates; verified 2026/2027 facts; the access-method note; the explicit 待核实 list. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Numbered sources with URLs and access dates; verified 2027/2026 facts; the access-method note; what is still unverified; the machine-readable rules block. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces (per-deadline HotCRP, POMACS, ACM badging) plus cross-check sources for when the gateway blocks a direct fetch. |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Four archival-verified SIGMETRICS papers across the venue's three cultures — queueing theory, measurement, learning-with-guarantees — with self-check questions. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional scheduling study's abstract and introduction rebuilt to the SIGMETRICS arc (theorem + validation), before → after. |
@@ -98,7 +99,7 @@ whose frontmatter `description` tells an agent when to trigger it. Typical invoc
 
 - "Is this a SIGMETRICS paper or should it go to IMC/NSDI?" → `sigmetrics-topic-selection`
 - "Which rolling deadline should we target, and audit my draft" → `sigmetrics-submission`
-- "We got a One-Shot Revision — plan the response letter" → `sigmetrics-author-response`
+- "We got a Resubmit decision — plan the revision" → `sigmetrics-author-response`
 - "Get this simulator/artifact ready for the ACM badges" → `sigmetrics-artifact-evaluation`
 
 ## Pack structure
@@ -135,20 +136,21 @@ SIGMETRICS-Skills/
 4. **Deadline weeks** — register the abstract and track before the earlier cutoff, then
    `sigmetrics-submission` end to end on the final PDF and artifact.
 5. **After submission** — `sigmetrics-review-process` to calibrate, `sigmetrics-author-response` for
-   the one-shot revision, then `sigmetrics-artifact-evaluation` and `sigmetrics-camera-ready` — or
+   a Resubmit decision, then `sigmetrics-artifact-evaluation` and `sigmetrics-camera-ready` — or
    the routing table in `sigmetrics-topic-selection` if the decision goes the other way.
 
 ## 2026/2027-cycle anchor facts (historical snapshot, not permanent rules)
 
-- SIGMETRICS 2026 is the **52nd** edition: University of Michigan, Ann Arbor, USA (Michigan Union),
+- SIGMETRICS 2026 was held at the University of Michigan, Ann Arbor, USA (Michigan Union),
   **June 8-12, 2026**. Three deadlines: Summer (paper Jul 29, 2025), Fall (paper Oct 14, 2025),
   Winter (paper Jan 13, 2026), all 23:59 AoE.
-- SIGMETRICS 2027 is in **Atlanta, Georgia, USA, June 7-11, 2027**; the summer-round abstract
-  registration was **July 3, 2026** — the live next target as of 2026-07-09 (summer paper deadline
-  待核实; winter reported as paper Jan 11 / notification Mar 10, 2027).
-- Publication: **POMACS**, open access, no APC. Review: **double-anonymous**, hybrid
-  conference-journal. Decisions: Accept (shepherded) / **One-Shot Revision** / Reject. Template: ACM
-  **acmsmall**, ≤20 pages technical content + unlimited references.
+- SIGMETRICS 2027 is in **Atlanta, Georgia, USA, June 7-10, 2027**, as part of ACM **FCRC**. Summer
+  (paper Jul 10, 2026) and Fall (paper Oct 9, 2026) are closed; **Winter is next: abstract Jan 4,
+  paper Jan 11, notification Mar 10, 2027**. No SIGMETRICS 2028 call is published.
+- Publication: **POMACS**, open access; an **APC of US$500 (ACM/SIG members) or US$750 (non-members)**
+  applies in 2027 unless covered by an ACM Open institution or waived. Review: **double-anonymous**,
+  hybrid conference-journal. Decisions: Accept with Shepherding / **Resubmit** / Reject. Template: ACM
+  **acmsmall**, ≤20 pages technical content + unlimited references + correctness-only appendix.
 
 ## Fact discipline
 
@@ -156,12 +158,11 @@ This pack separates three classes of statement, and the skills are written to ke
 distinguishable:
 
 1. **Verified 2026/2027 facts** — carry dates/budgets and trace to a numbered source in the source
-   map (e.g., the three rolling deadlines, the 20-page acmsmall budget, the one-shot-revision rule).
-2. **Reported facts** — read only via secondary renderings and labeled as such (e.g., the reported
-   2027 winter dates; historical acceptance-rate figures).
-3. **Unverifiable-at-check-time items** — explicitly marked 待核实 (e.g., the exact 2027 summer
-   *paper* deadline, the full track count, whether an artifact track runs this cycle, exact award
-   names).
+   map (e.g., the three rolling deadlines, the 20-page acmsmall budget, the Resubmit rule).
+2. **Reported facts** — read only via secondary renderings and labeled as such (e.g.,
+   historical acceptance-rate figures).
+3. **Unverifiable-at-check-time items** — explicitly marked 待核实 or "not published" (e.g.,
+   any SIGMETRICS 2028 date, current-cycle acceptance rates).
 
 If any statement presents class 2 or 3 material in class 1 voice, treat it as a bug and fix it
 against the live official pages.
@@ -171,8 +172,8 @@ against the live official pages.
 - Every date and budget above is a **cycle snapshot**. SIGMETRICS re-decides its three deadline
   dates, page budget, track list, and any artifact track per edition — verify them before anything
   else each cycle.
-- SIGMETRICS has **rotating per-edition General and Program Chairs** and **no APC**; POMACS is open
-  access. Treat continuity assumptions about people as errors even though the *publication* is a
+- SIGMETRICS has **rotating per-edition General and Program Chairs**; POMACS is open access and may
+  charge an APC (re-check the yearly rate). Treat continuity assumptions about people as errors even though the *publication* is a
   journal.
 - When adding exemplar papers, follow the verification recipe at the end of
   [`resources/exemplars/library.md`](resources/exemplars/library.md) — a familiar

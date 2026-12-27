@@ -47,7 +47,7 @@ After acceptance, the enduring "artifact" is the **full version**, typically on 
 [Consistency] identical theorem statements and bounds to the LIPIcs paper — no silent divergence
 [Link]        referenced from the camera-ready via \relatedversion (icdt-camera-ready)
 [Openness]    arXiv is open access, matching LIPIcs's CC-BY spirit; both are permanent, citable
-[Timing]      post/refresh it around camera-ready, after the revision's fixes are folded in
+[Timing]      post/refresh it around camera-ready, after the referees' fixes are folded in
 ```
 
 The full version is what the community actually reads and builds on; a conference paper whose full

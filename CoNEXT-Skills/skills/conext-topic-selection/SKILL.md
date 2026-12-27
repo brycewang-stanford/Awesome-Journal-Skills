@@ -20,7 +20,7 @@ Networking has several strong flagships with overlapping scope, so ask two thing
 1. **Which networking community and rigor bar fits this contribution?** (CoNEXT vs. SIGCOMM/NSDI/
    IMC/SIGMETRICS/MobiCom.)
 2. **Which of CoNEXT's two cycles is the nearest honest deadline my evidence is ready for?**
-   (December vs. June — a real lever unique to CoNEXT.)
+   (December vs. June. IMC also runs two deadlines a year, so compare calendars.)
 
 A strong paper is often publishable at more than one venue; the nearer honest deadline and the best
 community fit usually win.
@@ -30,10 +30,10 @@ community fit usually win.
 | Signal in your project | Better home | Why |
 |---|---|---|
 | Broad networking contribution — systems, measurement, or architecture — evaluated on a real platform, ready for the nearer CoNEXT cycle | **CoNEXT** | Two-cycle PACMNET track; broad systems-networking scope |
-| Top-tier, polished result aimed at the field's most selective single-deadline stage | **SIGCOMM** | The flagship; single annual deadline, its own bar and calendar |
+| Top-tier, polished result aimed at the field's most selective stage | **SIGCOMM** | The flagship; its own bar and calendar (its 2027 call also publishes in PACMNET) |
 | Systems paper centered on a built-and-deployed networked system with a strong implementation story | **NSDI** | Networked-systems design and implementation focus; USENIX proceedings |
-| The whole contribution is a measurement study of the Internet or a large system | **IMC** | Purpose-built internet-measurement venue |
-| Core is performance modeling, analysis, or evaluation methodology | **SIGMETRICS** | Measurement-and-modeling home (also a PACMNET-family stream) |
+| The whole contribution is a measurement study of the Internet or a large system | **IMC** | Purpose-built internet-measurement venue; two deadlines a year with a one-shot revision |
+| Core is performance modeling, analysis, or evaluation methodology | **SIGMETRICS** | Measurement-and-modeling home; publishes in POMACS, not PACMNET |
 | Wireless/mobile systems are the heart | **MobiCom / MobiSys** | Mobile/wireless-systems scope |
 | Early idea or position with an argument but little evaluation | **HotNets** (or CoNEXT Student Workshop) | Venue for provocative early work |
 
@@ -77,8 +77,9 @@ Fit is necessary but not sufficient: the same idea sits at different doors depen
 evidence has come. An idea with an argument but little evaluation is a HotNets or Student-Workshop
 paper; a mechanism evaluated only in simulation needs a testbed before the research track; a
 measurement too preliminary for the bar belongs in a workshop first. Submitting one step early earns
-a "promising, but..." — but CoNEXT's two cycles soften this: the next honest deadline is months
-away, not a year.
+a "promising, but..." — and it is costly here: a paper **rejected at any stage is barred from every
+CoNEXT deadline for 12 months** from its initial submission. The two cycles let you *wait* a few
+months for the next honest deadline; they do not let you retry in six months.
 
 ## Cheap reconnaissance before committing
 

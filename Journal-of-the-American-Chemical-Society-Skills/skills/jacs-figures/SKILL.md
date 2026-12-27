@@ -53,8 +53,10 @@ alerts, and search results at thumbnail size. Design for that scale:
   by zooming the export to ~25%.
 - **Match the abstract's claim.** Editors compare the two; a graphic promising
   more than the text is a credibility leak.
-- Follow the current ACS size/aspect specification for abstract graphics — check
-  the author page rather than reusing an old template.
+- ACS size specification: no larger than 3.25 in × 1.75 in (8.25 × 4.45 cm), text preferably
+  8 pt and at least 6 pt, TIFF at 300 dpi (color) or 1200 dpi (black and white) or EPS. It must
+  be original and unpublished, not reuse a graphic already in the text, and contain no
+  AI-generated images.
 
 ## Caption discipline (worked micro-edit)
 

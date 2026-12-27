@@ -1,30 +1,64 @@
 # Population and Development Review — Official Source Map
 
-Primary and authoritative sources behind the PDR-specific facts injected into this skill pack. Access
-date for all entries: **2026-06** (检索于 2026-06；以官网为准). Re-verify volatile items (current
-editors and editorial term, exact abstract/length caps, submission portal link, fee and Online Open
-options, data-policy wording, Free Format scope) on the official page before relying on them — journal
-pages change.
+Primary and authoritative sources behind the PDR-specific facts injected into this skill pack. First compiled
+2026-06; submission rules, portal, editors, fees and APC **re-verified 2026-12-27**. Journal pages change, so
+re-open the Wiley author page before upload.
+
+**How each source was read on 2026-12-27**
+
+- Wiley Online Library returns HTTP 403 (Cloudflare) to automated reads. The Author Guidelines were read in
+  full in the newest Internet Archive capture (**2024-12-03**), and current wording was checked in a
+  search-engine rendering of the same official page.
+- The Population Council page (last modified 2026-11-10), Wiley's journal-finder page, the Author Compliance
+  Tool workbook (file dated 2026-12-15) and the OnlineOpen price list (file dated 2026-12-23) were read directly.
+- Not re-read: Wikipedia, JSTOR, the PDR50 preface and the cumulative index; those entries keep their 2026-06 date.
+
+**Changes found on 2026-12-27**
+
+- **Portal:** new submissions go through **Wiley Research Exchange**, not ScholarOne Manuscripts. The Population
+  Council page and the Wiley guidelines both say so.
+- **Reference style:** the pack said APA-style house referencing. No PDR source says APA. The journal's
+  instructions page asks for **Harvard** style once a paper is accepted; first round is Free Format.
+- **Article types:** "Archives" is not among the sections open to submissions.
+- **Statements** (data availability, funding, conflict of interest, ethics, patient consent, permissions) go on the
+  **separate title page** at first submission.
 
 ## Official journal, author & submission pages
 
-- **https://onlinelibrary.wiley.com/journal/17284457**
-  — *Population and Development Review* on Wiley Online Library (publisher home, current issues).
-  Verifies: published by **Wiley** on behalf of the **Population Council**; quarterly; ISSN
-  1728-4457 (online).
+- **https://popcouncil.org/population-and-development-review-journal/** (direct)
+  — Population Council's PDR page. Verifies: the journal "seeks to advance knowledge of the relationships between
+  population and social, economic, and environmental change"; **quarterly**, published by **Wiley on behalf of the
+  Population Council**; contains Research Articles, Notes and Commentary, Data and Perspectives, and book reviews;
+  "accepts submissions using **Research Exchange**"; **Editors: Raya Muttarak and Joshua Wilde**; Rachel Friedman is
+  Associate Director/Managing Editor.
 - **https://onlinelibrary.wiley.com/page/journal/17284457/homepage/forauthors.html**
-  — Author Guidelines. Verifies: electronic submission via **ScholarOne Manuscripts**; **Free Format**
-  first-round submission (references in any consistent style, strict formatting deferred to revision);
-  required author fees for submission and publication: **none** under the standard model; data sharing
-  / data availability statement under Wiley's framework. Open the live page for exact abstract,
-  length-cap, and Online Open APC wording.
-- **https://popcouncil.org/population-and-development-review-journal/**
-  — Population Council's PDR page. Verifies: the journal "seeks to advance knowledge of the
-  relationships between **population and social, economic, and environmental change**" and addresses
-  related **policy** issues; **quarterly**; **Wiley publishes on behalf of the Population Council**;
-  article types include **research articles, policy analysis, sociographic/critical pieces, notes and
-  commentaries, data interpretation, book reviews, and archival materials**; complimentary subscriptions
-  for qualified applicants in developing countries.
+  — Author Guidelines (archive copy
+  https://web.archive.org/web/20241203192955/https://onlinelibrary.wiley.com/page/journal/17284457/homepage/forauthors.html
+  plus rendering). Verifies: papers are "typically **8,000-10,000** words"; sections open to submissions are Articles,
+  Notes and Commentary, and Data and Perspectives; submission via Research Exchange (link given as
+  https://wiley.atyponrex.com/journal/PADR in the archive copy and as https://authors.wiley.com/journal/PADR on
+  the journal-finder page and in the current rendering); **required author fees for submission and publication: none**; **Free Format** first round
+  with references in any consistent style, journal formatting requested at revision; anonymized manuscript plus a
+  **separate title page** with author details and the statements on data availability, funding, conflict of interest,
+  ethics approval, patient consent and permissions; an ORCID iD on the "you will need" list; confirmation of
+  authorship in the **cover letter**; preprints and working papers accepted and may be posted at any time; optional
+  CRediT statement in Acknowledgments. Abstract is a required section, with **no word limit stated**.
+  The current rendering also gives an AI-disclosure rule: Acknowledgments for drafting, editing, translation or
+  formatting; Methods for research use; figure captions for AI-generated or edited visuals.
+- **https://onlinelibrary.wiley.com/page/journal/17284457/homepage/guide.htm** (search rendering only)
+  — an older instructions page that Wiley still serves. It asks for a **150**-word abstract, a title of no more than **70**
+  characters including spaces, identifying information only on the title page, and **Harvard** references once accepted (all author
+  names in the list; "et al." in text for more than two authors). It still names ScholarOne, so it predates the
+  move to Research Exchange; treat its numbers as guidance until the editorial office confirms them.
+- **https://www.wiley.com/en-us/journal-finder/journal/padr** (direct)
+  — Wiley journal finder. Verifies: double anonymized review; Free Format submission: yes; data-sharing policy
+  "Expects"; preprints accepted; ORCID "Not Required"; APC USD **3,190**; 18 days submission to first decision; 8% acceptance rate.
+- **https://authors.wiley.com/asset/ACT.xlsx** and
+  **https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx** (direct)
+  — `PADR` rows. Verify: hybrid open access; CC BY, CC BY-NC or CC BY-NC-ND; submitted version may be archived on
+  submission, accepted version after a **24**-month embargo; data policy **Expects**; accepts preprints; ORCID
+  "Encouraged"; double anonymized. APC: the newer price list says **USD 3,190 / GBP 2,110 / EUR 2,680**; the
+  Compliance Tool still shows 3,100.
 
 ## Scope, history & owner
 
@@ -42,27 +76,51 @@ pages change.
 
 ## Review process
 
-- Verifies (from the author guidelines and secondary corroboration): review is **double-anonymized** —
-  authors must **remove all identifying information about all co-authors**; an **editorial committee**
-  decides whether to send a paper out; if sent for review, it goes to **at least two referees**; authors
-  can expect written comments and a decision **approximately three months** after submission. Confirm
-  current categories and timelines on the official author page.
+- From the Author Guidelines: editors desk-reject papers that do not fit; the rest go to Editorial Committee members
+  and are discussed at group meetings. If the Committee sends a paper out, it goes to **at least two referees** and
+  authors can expect comments and a decision about **three months** after submission. Review is
+  **double-anonymized**: papers indicating authorship are not sent out, and a paper that goes out with authors listed by
+  accident is unsubmitted. Appeals are allowed only for peer-reviewed papers and only for clear misapplication of
+  methods or concepts.
 
-## Bounded live-check rules
+## Data policy
 
-- Treat the Wiley author-guidelines page as controlling for submission mechanics; re-open it before
-  quoting exact abstract or per-type length limits.
-- **Editors (verified 2026-06-22):** **Raya Muttarak and Joshua Wilde** are the current Editors —
-  confirmed by their joint **"Editors' Note on the December 2025 Issue"** and a March 2026 Editors' Note
-  on Wiley Online Library, with the Editorial Committee listing both as Editor and Rachel Friedman as
-  Associate Director/Managing Editor. Paul Demeny remains historical founding-editor context. Re-check the
-  live masthead before submission since the roster rotates.
-- Free Format is safe to encode for first-round routing, but final style and file requirements should
-  be taken from the live Wiley author page.
-- Standard submission/publication under the non-OA route has no author fee in this map. Optional Online
-  Open charges are a Wiley post-acceptance choice and should be checked only if selected.
-- Use ScholarOne Manuscripts as the working submission system but follow the live Wiley "Submit" link
-  for the exact portal URL.
-- Data-availability statements follow Wiley's framework; do not overstate the policy as a verified
-  pre-publication replication gate.
-- Do not encode desk-rejection rates or decision-time distributions as fixed policy.
+- PDR "**expects** you to archive all data from which your published results are derived in a public repository" and
+  publishes a data availability statement with every accepted paper. Data may be withheld for legal or ethical reasons
+  if the statement says so. This is not a pre-publication replication check.
+
+## UNVERIFIED / verify-before-quoting
+
+- **Abstract and title limits:** 150 words and 70 characters come only from the older instructions page. 待核实.
+- **Keywords:** no requirement found in the guidelines text that could be read.
+- **Reference style after acceptance:** Harvard, on the older instructions page only.
+- **Current live wording of the Author Guidelines:** the page could not be opened directly (HTTP 403).
+
+## Machine-readable submission rules
+
+Compiled from the prose above for tools/preflight.py; the prose is authoritative and python3 tools/venue_rules.py --check fails if the two disagree. Limits are for a standard research article.
+
+```json
+{
+  "schema": "ajs-preflight-rules/1",
+  "venue": "Population and Development Review",
+  "verified": "2026-12-27",
+  "rules": {
+    "review_mode": {"value": "double-blind", "source": "https://www.wiley.com/en-us/journal-finder/journal/padr", "note": "'double anonymized'; papers indicating authorship are not sent out for review"},
+    "main_text_words_max": {"value": 10000, "soft": true, "source": "https://onlinelibrary.wiley.com/page/journal/17284457/homepage/forauthors.html", "note": "'typically 8,000-10,000 words' - a norm, not a cap; the page does not say what is counted"},
+    "abstract_words_max": {"value": 150, "soft": true, "source": "https://onlinelibrary.wiley.com/page/journal/17284457/homepage/guide.htm", "note": "from an older Wiley instructions page read via search rendering; the author guidelines state no limit"},
+    "title_chars_max": {"value": 70, "soft": true, "source": "https://onlinelibrary.wiley.com/page/journal/17284457/homepage/guide.htm", "note": "including spaces; from an older Wiley instructions page read via search rendering; the author guidelines state no limit"},
+    "separate_upload_statements": {"value": ["data_availability", "funding", "conflict_of_interest", "ethics_approval", "informed_consent"], "source": "https://onlinelibrary.wiley.com/page/journal/17284457/homepage/forauthors.html", "note": "on the separate title page, not in the anonymized manuscript; the guidelines word the last one 'patient consent statement' and also list permissions for reproduced material"},
+    "conditional_statements": {"value": ["ai_use_disclosure"], "source": "https://onlinelibrary.wiley.com/page/journal/17284457/homepage/forauthors.html", "note": "if AI was used: Acknowledgments (drafting, editing, translation), Methods (research use) or figure captions (visuals); read via search rendering"},
+    "cover_letter": {"value": "required", "source": "https://onlinelibrary.wiley.com/page/journal/17284457/homepage/forauthors.html", "note": "'a confirmation of authorship should be included in your cover letter'; the cover letter is not repeated in the 'you will need' list"},
+    "submission_fee": {"value": "none", "source": "https://onlinelibrary.wiley.com/page/journal/17284457/homepage/forauthors.html"},
+    "apc": {"value": "no charge on the subscription route; optional open access USD 3,190 / GBP 2,110 / EUR 2,680", "source": "https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx"},
+    "portal": {"value": "Wiley Research Exchange (https://authors.wiley.com/journal/PADR)", "source": "https://popcouncil.org/population-and-development-review-journal/"},
+    "reference_style": {"value": "any consistent style at first submission (Free Format); Harvard author-date once accepted", "source": "https://onlinelibrary.wiley.com/page/journal/17284457/homepage/guide.htm", "note": "the Harvard requirement comes from an older Wiley instructions page"},
+    "data_code_policy": {"value": "expects data archived in a public repository; data availability statement published with every accepted paper", "source": "https://onlinelibrary.wiley.com/page/journal/17284457/homepage/forauthors.html"},
+    "preprint_policy": {"value": "accepted; may be posted at any time and should link to the final article", "source": "https://onlinelibrary.wiley.com/page/journal/17284457/homepage/forauthors.html"},
+    "keywords_required": {"value": null, "note": "not stated in the archived (2024-12-03) guidelines or the current rendering; the live page could not be opened"},
+    "exhibits_max": {"value": null, "note": "not stated in the archived (2024-12-03) guidelines"}
+  }
+}
+```

@@ -17,7 +17,7 @@ skills live in `../skills/`.
 | [`exemplars/library.md`](exemplars/library.md) | Benchmark against **real, web-verified RER articles** (confirmed via Crossref to be in *Review of Educational Research*) organized by review type. Design positioning only — no fabricated findings; includes a sibling-confusion guard vs. *Educational Researcher*, AERJ, and *Educational Measurement* (the shared `10.3102/` AERA DOI stem). |
 | [reviewer-objection-checklist](shared/empirical-methods/reviewer-objection-checklist.md) | The objections referees raise of an empirical design, by identification strategy (DiD / IV / RDD / DML / matching / mechanism). **Use here to set the risk-of-bias / credibility tier of the primary studies your review weighs** — the review does not run these designs, but it must appraise them fairly. |
 | [reporting-standards](shared/empirical-methods/reporting-standards.md) | Modern inference + reporting stakes (SE clustering, weak-IV diagnostics, multiple testing, DiD/RDD reporting, reproducibility). **Use as the yardstick when grading how credible each included study actually is.** |
-| [`official-source-map.md`](official-source-map.md) | Venue-specific facts (APA 7, 150-word abstract, masking, Word-not-PDF file set, PRISMA/MARS, Manuscript Central, volatile fee/editors) with sourcing discipline. |
+| [`official-source-map.md`](official-source-map.md) | Venue-specific facts (APA 7, 150-word abstract, masking, Word-not-PDF file set, PRISMA/MARS, Manuscript Central, 65-page/15,000-word limit, 2027–2029 editors) with sourcing discipline. |
 | [`external_tools.md`](external_tools.md) | Discovery databases, screening/coding tools, reporting standards, and meta-analysis software relevant to a review. |
 
 ## How to use

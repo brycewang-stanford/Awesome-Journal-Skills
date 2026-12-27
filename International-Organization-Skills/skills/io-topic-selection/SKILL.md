@@ -48,8 +48,8 @@ A strong IO paper usually clears all four:
 - **Research Article** — full study, generalizable IR theory + evidence, **≤ 14,000 words**.
 - **Research Note** — one crisp IR contribution (a decisive test, a focused reappraisal, a measurement
   or theoretical advance), **≤ 8,000 words**. Do not pad it into an Article.
-- **Essay** — a conceptual, agenda-setting, or debate piece, **≤ 10,000 words** (verify the current
-  Essay remit on the live page — 待核实).
+- **Essay** — a conceptual, agenda-setting, or debate piece, **≤ 10,000 words**: state-of-the-field,
+  application, agenda-setting, or expository essays of interest to a broad IR audience.
 
 ## Fit-verdict decision table (run before you invest)
 

@@ -28,7 +28,7 @@ A strong JoC paper usually clears all four:
 3. **Credible on its own methodological terms.** Quantitative, computational, qualitative, or critical
    — each is welcome, but each must be done rigorously (see `joc-research-design`).
 4. **A clean, answerable scope.** Sharp enough to answer convincingly within a **35-page** main
-   document (article) or **3,000–6,000 words** (JoC Forum).
+   document.
 
 ## Subfield framing (write past your home subfield)
 
@@ -43,8 +43,10 @@ A strong JoC paper usually clears all four:
 ## Format choice
 
 - **Original article** — full study, broad claim, main document ≤ 35 pages.
-- **JoC Forum** — one crisp, argument-driven contribution (a provocation, a synthesis, a reframing),
-  **3,000–6,000 words**. Faster to read; do not pad it into an article.
+- **JoC Forum** — a **review essay that pulls together three or more books** around a central question,
+  theme, or concept, **3,000–6,000 words**, peer-reviewed. Contact the Forum editors before submitting.
+  Single-book reviews and short standalone arguments do not belong here.
+- **Response to an article** — by invitation only; do not submit one unsolicited.
 - **Special issue** — your paper must fit the call's theme *and* still clear the general-significance bar.
 
 ## Fit-screen decision table (what survives the editorial gate)
@@ -81,7 +83,7 @@ platform is merely the empirical site — a credible JoC original article, not a
 - "No one has studied this on platform X" as the whole contribution (descriptive, platform-only)
 - A clever computational pipeline with no substantive communication payoff
 - A sprawling question that cannot be answered within 35 pages
-- Choosing article length out of habit when a JoC Forum piece would land harder
+- Sending a short argument piece to the JoC Forum, which takes only multi-book review essays
 
 ## Output format
 

@@ -132,5 +132,5 @@ Mapped to the skill checklists:
 > Next: see [`../exemplars/library.md`](../exemplars/library.md) for **real, web-verified**
 > Sociological Methods & Research papers (causal inference, missing data, SEM/fit, decomposition,
 > networks, computational text) whose introductions execute this method-plus-evidence arc, and
-> [`../official-source-map.md`](../official-source-map.md) for the ≤150-word non-parenthetical
-> abstract, ASA-style, and data-and-code availability rules this example is written to.
+> [`../official-source-map.md`](../official-source-map.md) for the ≤150-word abstract with no
+> parenthetical citations, ASA-style, and data-and-code availability rules this example is written to.

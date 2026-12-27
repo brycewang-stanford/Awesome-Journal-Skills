@@ -1,33 +1,87 @@
 # Economic Policy Official Source Map
 
-Primary source map for facts used in the Economic Policy skill pack. **Access date: 2026-06.** Re-check editor names, fees, exact length limits, portal forms, data policies, and style details before relying on them. Items not confirmed from an official page are marked **待核实** in the skills.
+Primary source map for facts used in the Economic Policy skill pack, **re-verified 2026-12-27**. The journal relaunched (changes announced from December 2025, first new-format issue in 2026) as *Economic Policy: Papers on European and Global Issues*: online-only from issue 125, two issues a year, and **commissioned papers only**. There is no open submission route, so most "submission" facts below apply to invited authors.
+
+**How the sources were read (2026-12-27).** academic.oup.com answers automated requests with HTTP 403 (a bot-check page), so OUP pages were read as Internet Archive snapshots, dated below. The journal's own site, economic-policy.org, was read directly.
 
 ## Official pages
 
-- **https://academic.oup.com/economicpolicy** — official page used to verify or re-check Economic Policy scope, submission, policy, or author guidance. Access date: 2026-06.
-- **https://academic.oup.com/economicpolicy/pages/General_Instructions** — official page used to verify or re-check Economic Policy scope, submission, policy, or author guidance. Access date: 2026-06.
+| Page | Read as | Used for |
+|------|---------|----------|
+| https://academic.oup.com/economicpolicy/pages/author-guidelines | Archive snapshot 2026-04-08 (https://web.archive.org/web/20260408191448/https://academic.oup.com/economicpolicy/pages/author-guidelines) | commissioning, review, declarations, data policy, charges, format |
+| https://academic.oup.com/ECONOMICPOLICY/pages/About | Archive snapshot 2026-04-08 | scope, editorial model, verification |
+| https://academic.oup.com/economicpolicy | Archive snapshot 2026-12-15 | Managing Editor, board, latest issue (vol. 41, issue 125, Summer 2026) |
+| https://economic-policy.org/author-guidelines/ | direct | commissioning, referees, template, alt text, data, contact |
+| https://economic-policy.org/changes/ | direct | relaunch: online-only, sole editor, two issues a year |
+| https://economic-policy.org/managing-editor/ and https://economic-policy.org/co-chairs/ | direct | editor and Co-Chairs |
+| http://www.economic-policy.org/wp-content/uploads/2013/03/Style_instructions_May05.pdf | direct (PDF, May 2005) | legacy style sheet the OUP guidelines still link |
+
+The former OUP page `pages/General_Instructions` has no archive capture after December 2024 and the journal menu now links `pages/author-guidelines`; do not use the old URL.
 
 ## Facts used in the skills
 
-| Fact area | Source |
-|-----------|--------|
-| Journal scope: policy-relevant economics papers written for an expert but broad policy audience | Official journal home / author instructions |
-| Publisher / owner: Oxford University Press / CEPR and partner institutions | Official journal home |
-| Submission route: OUP submission | Author instructions or submission portal |
-| Sibling boundary: AEJ Economic Policy, Journal of Public Economics, IMF Economic Review, and World Bank Economic Review | Inferred from journal scope and local repository taxonomy |
-| policy question | Official pages above; re-check live before submission |
-| European policy debate | Official pages above; re-check live before submission |
-| CEPR audience | Official pages above; re-check live before submission |
-| welfare implication | Official pages above; re-check live before submission |
+| Fact area | What the official pages say |
+|-----------|-----------------------------|
+| Scope | Research on macro stability, trade, capital flows, money, public finance, labour, climate and technology, "with a distinctly European perspective and global reach" |
+| Ownership / publisher | Jointly owned by CEPR, CESifo and Sciences Po; published by Oxford University Press |
+| Submission route | "All articles are invited by the Managing Editor"; "unsolicited submissions are not accepted". Invited authors get timelines, format and procedures from the editorial office |
+| Managing Editor | **Şebnem Kalemli-Özcan** (Brown University) |
+| Co-Chairs | **Clemens Fuest, Moritz Schularick, Charles Wyplosz** |
+| Review | OUP: **non-anonymized (open) peer review**; evaluation by the Editorial Board and appointed discussants, then two invited discussants act as referees at the summer or winter conference. The journal's own site adds "external referees" and "referee reports" |
+| Publication | Final papers appear with the discussants' comments within **six months** of the conference |
+| Verification | "Before publication, all accepted papers undergo fact-checking and replication" |
+| Data policy | Authors of accepted papers are **required** to submit data sets, programs, a full list of sources and replication information; the **journal carries out the replication**; editors may refuse to publish where materials are withheld without justifiable reason. Those who cannot comply give a reason and access information |
+| AI | AI tools cannot be authors; AI use "should be disclosed both in cover letters to editors and in the Methods or Acknowledgements section" |
+| Conflicts | All authors disclose potential conflicts at the point of submission |
+| Funding | Funding sources are named **in the manuscript** |
+| Preprints | Allowed; the cover letter discloses related preprints and papers and explains how the submission differs |
+| Files | Editable Word or LaTeX, with author affiliations; alt text for every figure under its legend, preceded by "Alt text:"; abstracts in English |
+| Charges | No page charges, no colour charges; open access optional under CC BY, CC BY-NC or CC BY-NC-ND (fee, or a Read and Publish agreement) |
+| Contact | ep.pegi@economic-policy.org |
 
-## Verified on official pages (2026-06-22)
+**Legacy length guidance.** The 2005 style sheet says that, "unless otherwise specified", the published paper is about 35 journal pages at 460 words per page, asks for a 200-word summary at final-draft stage, UK spelling, few footnotes and a minimum of equations in the main text. It names editors who left long ago and predates the relaunch. It is background only, not a current limit.
 
-- **Managing Editor: Şebnem Kalemli-Özcan (Brown University).** (economic-policy.org Managing-Editor page; CEPR/Brown profiles; accessed 2026-06-22.) **STALE-FIX:** the prior listing of **Roberto Galbiati and Isabelle Méjean** as Managing Editors is out of date for the relaunched journal; do not use it. Re-verify the sitting editor on the live editorial-board page before signalling interest.
-  - https://economic-policy.org/managing-editor/
-  - https://cepr.org/about/people/sebnem-kalemli-ozcan
-- **Submission model changed for the 2025/2026 relaunch (*Economic Policy: Papers on European and Global Issues*): Economic Policy now publishes only commissioned papers and does NOT accept unsolicited submissions** — all articles are invited by the Managing Editor; papers are presented and discussed at biannual conferences before publication (Brookings-Papers-style). Authors may signal interest via the editorial office. Jointly owned by CEPR, CESifo, and Sciences Po, published by OUP. (OUP / CEPR / economic-policy.org; accessed 2026-06-22.)
+## Corrections made on 2026-12-27
+
+- Data policy: the pack said EP runs no pre-acceptance verification and that the bar is only "where possible". The current guidelines require submission of data and programs for accepted papers and pre-publication replication by the journal.
+- The claim that a summary of the panel discussion is published with the paper was removed; the current pages mention only the discussants' comments.
+- The earlier note that authors "may signal interest via the editorial office" was removed: no official page describes such a route. The pack's networking advice is labelled as advice.
+- Alt text specification settled (it was marked 待核实).
 
 ## Unverified / volatile items
 
-- Exact **length/format limits and any OA charge** are **待核实** if not visible on the official pages above — confirm before signalling interest.
+- **No word, abstract, keyword or JEL rule** appears on the public pages; invited authors receive a template.
+- **Open-access charge:** 待核实. OUP lists it on a separate page that could not be read, live or archived.
+- Data deposit location and README format: not specified on the public pages.
+- Sibling boundaries (AEJ: Economic Policy, Journal of Public Economics, IMF Economic Review, World Bank Economic Review) are inferred from scope, not stated by the journal.
 - Exemplar articles must be verified in the official archive or DOI page before being cited as real examples.
+
+## Machine-readable submission rules
+
+Compiled from the prose above for tools/preflight.py; the prose is authoritative and python3 tools/venue_rules.py --check fails if the two disagree.
+
+```json
+{
+  "schema": "ajs-preflight-rules/1",
+  "venue": "Economic Policy",
+  "verified": "2026-12-27",
+  "rules": {
+    "review_mode": {"value": "open", "source": "https://academic.oup.com/economicpolicy/pages/author-guidelines", "note": "'non-anonymized peer review (also known as open peer review)': do not anonymize; author affiliations belong in the file. Papers are commissioned, then discussed by two invited discussants"},
+    "portal": {"value": "none for unsolicited papers: every article is commissioned by the Managing Editor and unsolicited submissions are not accepted; invited authors get instructions from the editorial office (ep.pegi@economic-policy.org)", "source": "https://economic-policy.org/author-guidelines/"},
+    "required_statements": {"value": ["funding"], "source": "https://academic.oup.com/economicpolicy/pages/author-guidelines", "note": "funding sources must be named in the manuscript"},
+    "separate_upload_statements": {"value": ["conflict_of_interest"], "source": "https://academic.oup.com/economicpolicy/pages/author-guidelines", "note": "all authors disclose potential conflicts at the point of submission, including any role on the journal; placement in the manuscript is not specified"},
+    "conditional_statements": {"value": ["ai_use_disclosure"], "source": "https://academic.oup.com/economicpolicy/pages/author-guidelines", "note": "only if AI was used: disclose in the cover letter AND in the Methods or Acknowledgements section"},
+    "data_code_policy": {"value": "required for accepted papers: data sets, programs, full source list and replication information; the journal replicates before publication and may refuse a paper that withholds them without justifiable reason", "source": "https://academic.oup.com/economicpolicy/pages/author-guidelines"},
+    "llm_policy": {"value": "AI tools cannot be authors; AI use disclosed in the cover letter and in Methods or Acknowledgements", "source": "https://academic.oup.com/economicpolicy/pages/author-guidelines"},
+    "file_format": {"value": "editable Word or LaTeX, with author affiliations; alt text directly under each figure legend, preceded by 'Alt text:'", "source": "https://academic.oup.com/economicpolicy/pages/author-guidelines"},
+    "template": {"value": "journal template and style guidance supplied at commissioning", "source": "https://economic-policy.org/author-guidelines/"},
+    "preprint_policy": {"value": "preprints allowed; related preprints and papers disclosed in the cover letter; update the preprint with the DOI after publication", "source": "https://academic.oup.com/economicpolicy/pages/author-guidelines"},
+    "main_text_words_max": {"value": null, "note": "not stated on the current guidelines; a linked May 2005 style sheet expects about 35 published journal pages, but it predates the 2026 relaunch - follow the commissioning template"},
+    "abstract_words_max": {"value": null, "note": "not stated; the guidelines only require an abstract in English"},
+    "keywords_required": {"value": null, "note": "not stated on the official pages"},
+    "jel_codes_required": {"value": null, "note": "not stated on the official pages"},
+    "submission_fee": {"value": null, "note": "not stated on the official pages; papers are invited, and there are no page or colour charges"},
+    "apc": {"value": null, "note": "not checked: the guidelines refer to a separate OUP charges page that could not be read on 2026-12-27 (blocked live and in the archive)"}
+  }
+}
+```

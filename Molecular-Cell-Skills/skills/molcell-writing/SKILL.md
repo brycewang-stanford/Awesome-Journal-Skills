@@ -1,6 +1,6 @@
 ---
 name: molcell-writing
-description: Use to structure a Molecular Cell Article and hold its length — Summary, Introduction, Results, Discussion, STAR Methods, figure legends, references — with the ~7,000-word main-text and ~7-display-item budgets, and Results subheadings that carry the single-mechanism argument.
+description: Use to structure a Molecular Cell Article and hold its length — Summary, Introduction, Results, Discussion, STAR Methods, figure legends, references — with the 7,000-word main-text and 7-display-item limits, and Results subheadings that carry the single-mechanism argument.
 ---
 
 # Main-Text Writing & Structure (molcell-writing)
@@ -17,19 +17,23 @@ description: Use to structure a Molecular Cell Article and hold its length — S
 1. **Summary** — single paragraph (`molcell-summary`).
 2. **Introduction** — ~3 short paragraphs posing the molecular question (`molcell-framing`).
 3. **Results** — the bulk; organized by the proof of mechanism, **with descriptive subheadings**.
-4. **Discussion** — concise interpretation, model, limitations; does **not** re-list results.
-5. **STAR Methods** — Structured, Transparent, Accessible Reporting (`molcell-star-methods`).
-6. **Figure legends** — each stands alone (title + per-panel + statistics).
-7. **References** — Cell Press numbered style (`molcell-citation`).
-8. **Supplemental information** — supporting figures/tables/videos.
+4. **Discussion** — concise interpretation, model, limitations; does **not** re-list results. Include a **Limitations of the Study** subsection (asked for in the final files of Research and Resource Articles).
+5. **Resource Availability** — Lead Contact, Materials Availability, Data and Code Availability (`molcell-data`).
+6. **Acknowledgments, Author Contributions, Declaration of Interests, Declaration of Generative AI** (the last only if AI was used).
+7. **Supplemental information titles and legends; figure legends** — each stands alone (title + per-panel + statistics); **tables**.
+8. **STAR Methods** — Structured, Transparent, Accessible Reporting (`molcell-star-methods`).
+9. **References** — Cell Press numbered style (`molcell-citation`).
+
+> This is the revision-stage and final format. The **first submission has no fixed format**: a title, author details, an abstract, and enough experimental detail for editors to judge the work.
+> Up to 10 keywords follow the Summary.
 
 > Molecular Cell does **not** use a free-text Methods section — methods live in **STAR Methods** with a Key Resources Table. This is non-negotiable for Cell Press.
 
 ## Length and display-item budget (verify on the official site)
 
-- **Article main text** ≈ **7,000 words**, counting Introduction, Results, Discussion, **and main figure legends**, but **excluding** STAR Methods, supplemental item legends, and references. A working target — confirm the current cap.
-- **Display items**: up to **~7** figures/tables for a standard Article; additional supporting items go to Supplemental Information.
-- **Short Article**: ~**4,000 words** for a single, fully validated conceptual point — consider it when the mechanism is decisive but compact.
+- **Article main text** should not exceed **7,000 words**, counting **main figure legends** but **excluding** STAR Methods, supplemental item legends, and references.
+- **Display items**: up to **7** figures/tables for a standard Article; additional supporting items go to Supplemental Information.
+- **Short Article**: up to **4,000 words** (title, authors, affiliations, summary, and figure legends included) and up to **4 display items**, for a single, fully validated conceptual point — consider it when the mechanism is decisive but compact.
 - STAR Methods and references sit outside the main-text word budget but have their own expectations.
 
 > Numbers are working targets. The principle is fixed: Molecular Cell Articles are deep but tightly written; validation and orthogonal controls go to Supplemental Information and STAR Methods.
@@ -67,7 +71,7 @@ description: Use to structure a Molecular Cell Article and hold its length — S
 【Sections present】 Summary / Intro / Results / Discussion / STAR Methods / legends / refs
 【Methods format】 free-text (FIX → STAR Methods) / STAR Methods (ok)
 【Main-text length】 ~N words incl. main legends → over/under ~7,000 (or ~4,000 Short Article)
-【Display items】 N → within ~7? main vs Supplemental split
+【Display items】 N → within 7 (Short Article: 4)? main vs Supplemental split
 【Results subheadings】 molecular-claim style + proof-ordered? yes/no
 【Discussion】 interpretive (model + excluded alternative)? limitations stated? yes/no
 【Next】 molcell-figures

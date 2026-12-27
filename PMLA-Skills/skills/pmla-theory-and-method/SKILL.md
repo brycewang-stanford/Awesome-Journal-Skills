@@ -14,7 +14,7 @@ home base for the **Theories and Methodologies** and **The Changing Profession**
 
 - Choosing a critical/theoretical framework and justifying it
 - A reader said the essay is "theory applied mechanically" or "under-theorized"
-- Writing a **Theories and Methodologies** or **The Changing Profession** piece
+- Proposing or contributing to a **Theories and Methodologies** or **The Changing Profession** cluster
 - Deciding how much theoretical apparatus the argument actually needs
 
 ## Deploy theory well
@@ -33,10 +33,14 @@ home base for the **Theories and Methodologies** and **The Changing Profession**
 
 ## Theories and Methodologies / The Changing Profession (special features)
 
-- These shorter pieces (~3,500 words, 待核实) comment on **recent scholarship**, a **method**, or
-  **new and emerging fields** and the state of the profession.
+- These features are **clusters** of typically 6–10 essays (≤ 3,500 words each, counting discursive
+  endnotes but not translations or works cited) proposed by one or more coordinators. Theories and
+  Methodologies takes up **a timely issue or recent scholarship**; The Changing Profession, **new and
+  emerging fields in the humanities**.
 - Make one timely point clearly; engage current work; address the membership, not only specialists.
-- Proposals carry their own deadline and a short abstract (待核实 — confirm on the live page).
+- The proposal needs a 2–3-page description and rationale, a contributor list, and an abstract of at most
+  100 words per contribution, emailed by the posted deadline (15 October each fall). Contributors must be
+  or become MLA members on acceptance; waivers can be requested for people outside MLA fields or academia.
 
 ## The "illumination" test (PMLA-specific)
 
@@ -69,7 +73,7 @@ method; blind review means the frame cannot borrow authority from your name. Rep
 - Can a generalist **verify the resulting reading against the quoted text**, or must the school's
   premises be taken on faith?
 - Is the apparatus **proportionate** to the 6,000–9,000-word budget?
-- For special-feature pieces (~3,500 words, 待核实): **one point, made timely** — not a compressed
+- For special-feature pieces (≤ 3,500 words): **one point, made timely** — not a compressed
   regular article?
 
 ## Anti-patterns

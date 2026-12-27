@@ -61,21 +61,22 @@ policies before relying on any resource.
 
 | Tool | Note |
 |------|------|
-| Zotero | Free; configure to an author-date style, then reconcile to the CAR Style Guide |
+| Zotero | Free; configure to Chicago author-date, then reconcile to the CAR Style Guide (which modifies it) |
 | EndNote | Broad style support |
-| Overleaf / LaTeX | CAR accepts LaTeX; accepted papers may use Wiley's New Journal Design (NJD) template |
+| Overleaf / LaTeX | CAR accepts LaTeX; the June 2026 guidelines and May 2026 Style Guide name no template |
 | Microsoft Word | CAR accepts Word; submit final files in Word or PDF |
-| Grammarly / language tools | Permitted, but generative-AI use must be declared and described in Methods |
+| Grammarly / language tools | Spelling/grammar checking needs no disclosure; AI that generates any manuscript content must be declared at submission and described in Methods |
 
-CAR's exact reference format is governed by the **CAR Style Guide** (author-date
-style typical of accounting journals); set your manager to an author-date style and
+CAR's exact reference format is governed by the **CAR Style Guide** (May 2026): a
+modified version of the author-date style in *The Chicago Manual of Style*, with URLs or
+DOIs for all sources where available. Set your manager to Chicago author-date and
 reconcile against the current Style Guide before final submission.
 
 ## 4. Submission & Process
 
 - **Submission portal**: Editorial Manager (EM) at editorialmanager.com/car.
 - **Required files**: separate title page, blind manuscript, signed author declaration, ethics-approval verification (any human participants), and proof of payment for the submission fee.
-- **Submission fee**: CA/US $250 (CAAA members) / $600 (non-members), Visa or Mastercard; receipt uploaded; reviewer-earned fee waivers accepted as proof of payment.
+- **Submission fee**: CA $300 (CAAA members) / CA $700 (non-members) on the CAAA site as of 2026-12-27, Visa or Mastercard; receipt uploaded; reviewer-earned fee waivers accepted as proof of payment.
 - **Bilingual abstracts**: the CAAA translates your abstract into French for publication.
 - **Originality**: no concurrent submission; disclose substantial overlap with any other paper in the author declaration.
 

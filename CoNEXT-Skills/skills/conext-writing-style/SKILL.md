@@ -8,7 +8,7 @@ description: Use when shaping the prose and structure of an ACM CoNEXT paper —
 Write to the CoNEXT reader: a networking systems/measurement expert who wants the **networking
 contribution and the evaluation platform on the first page**, evidence **proportional to the claim**
 and drawn from the **real target**, and a limitations posture visible from the start. Because CoNEXT
-papers are **PACMNET** journal articles judged in a two-round, one-shot-revision process, the draft
+papers are **PACMNET** journal articles judged in a multi-round, one-shot-revision process, the draft
 must read like a manuscript whose claims are already backed, not a promising sketch.
 
 ## The first-page arc
@@ -76,7 +76,7 @@ place you can pre-empt the reviewer's strongest objection.
 | Failure | Why it hurts at CoNEXT | Fix |
 |---|---|---|
 | Simulation stands in for the real platform | Platform-realism is a core CoNEXT expectation | Add a testbed/deployment run, or scope the claim |
-| Claim outruns the measurement | The two-round review catches it | Pair each claim with evidence, or soften the claim |
+| Claim outruns the measurement | The multi-round review catches it | Pair each claim with evidence, or soften the claim |
 | Limitations deferred to one closing paragraph | Misses the chance to pre-empt objections | Argue the central threat where the result lives |
 | Model/leaderboard framing | Reads as an ML paper wearing a networking title | Reframe around the networking lesson (topic-selection) |
 | Over-signposted roadmap | Substitutes structure for argument | One-line roadmap; let the contributions carry it |

@@ -15,7 +15,7 @@
       "name": "population-and-development-review-skills",
       "version": "1.2.0",
       "source": "./",
-      "description": "Twelve-skill bundle covering the Population and Development Review (PDR) manuscript lifecycle across the demography-and-development intersection, with demographic methods (life tables, decomposition, event history, age-period-cohort, projections), synthetic-essay craft, double-anonymized review, Free Format ScholarOne submission, and no author fees under the standard model.",
+      "description": "Twelve-skill bundle covering the Population and Development Review (PDR) manuscript lifecycle across the demography-and-development intersection, with demographic methods (life tables, decomposition, event history, age-period-cohort, projections), synthetic-essay craft, double-anonymized review, Free Format Research Exchange submission, and no author fees under the standard model.",
       "author": {
         "name": "Bryce Wang",
         "email": "brycew6m@stanford.edu"

@@ -34,8 +34,8 @@ call and the HRI skills for experiments, reproducibility, supplementary/video, a
 ## HRI-specific checks the generic tooling cannot make
 
 - **The video and de-identified data are anonymized too.** Double-blind extends past the PDF: the
-  **video** must not show faces, hearable participant/experimenter voices, or lab logos at review
-  time, and de-identified data must not carry re-identifying free text
+  **video** must not show author names, team members, or lab logos at review time (the robot itself may
+  be shown), and de-identified data must not carry re-identifying free text
   (`../../skills/hri-supplementary/SKILL.md`).
 - **Human-subjects governance is documented.** IRB/ethics approval (or an explicit exemption
   rationale), an informed-consent summary, and any deception/debriefing protocol are part of the

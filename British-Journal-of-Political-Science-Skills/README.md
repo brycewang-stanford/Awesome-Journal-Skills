@@ -26,9 +26,9 @@ political-science interest** that travels beyond a single subfield *and* a singl
 that is portable, a design defended on its own methodological terms, **double-blind** preparation, and a
 **replication-data package** deposited to the **BJPolS Dataverse** on Harvard Dataverse at acceptance.
 
-**Official basis checked 2026-06** (检索于 2026-06；以官网为准) — see
+**Official basis re-checked 2026-12-27** — see
 [`resources/official-source-map.md`](resources/official-source-map.md) for every source URL and the
-`待核实` markers on unverified items.
+items still marked unverified.
 
 ---
 
@@ -43,21 +43,21 @@ BJPS's constraints differ from a US flagship, a comparative specialist, or a met
 | Methods               | Quantitative, qualitative, formal, experimental, interpretive — judged on own terms | Do not force one template onto every paper                 |
 | Publisher / owner     | **Cambridge University Press** (assoc. British Academy)                        | Submitted via the journal's online portal, not a US system       |
 | Review model          | **Double-blind**, usually ≥ 2 referees                                         | Anonymize the manuscript; remove funding notes + self-references |
-| Fee                   | No submission fee stated; **Comments carry no APC**                            | Do not budget a submission fee; verify any OA APC                |
-| Length                | Research Articles **~10,000 words**; Letters **~4,000**; abstract **≤ 150** (待核实) | Choose the right format up front                            |
+| Fee                   | No submission fee listed; **wholly Gold OA** — Articles/Letters APC £2,610 / US $3,655; Comments none | Check agreement/waiver coverage for the APC |
+| Length                | Research Articles **4,000–10,000 words**; Letters **≤ 4,000**; abstract **≤ 150** + 5–7 keywords | Choose the right format up front                            |
 | Style                 | **Cambridge house style — Harvard author-date**                               | Not Chicago/APSA; MS Word or LaTeX accepted                      |
 | Transparency          | **DA-RT signatory**; replication data + code to the **BJPolS Dataverse** at acceptance | Build the package as you go                              |
 | Distinctive formats   | Research Articles + Letters (short papers) + Comments                          | A Letter is a complete short paper, not a truncated Article      |
 
 Volatile specifics (editors and term, exact caps, fee/APC, portal URL, policy wording) change — items
-not directly confirmed are marked **待核实** in
+not directly confirmed are flagged in
 [`resources/official-source-map.md`](resources/official-source-map.md). **Verify on the official
 journal page.**
 
 ### Three publication formats
 
-- **Research Articles** — the discipline's main research format, **~10,000 words** (待核实).
-- **Letters** — focused, complete short contributions, **~4,000 words** (待核实).
+- **Research Articles** — the discipline's main research format, generally **4,000–10,000 words**.
+- **Letters** — focused, complete short contributions, **up to 4,000 words**.
 - **Comments** — critiques, corrections, or reappraisals of a specific published BJPS article (no APC).
 
 ---
@@ -146,7 +146,7 @@ published BJPS finding, consider a **Comment**.
 - [`resources/external_tools.md`](resources/external_tools.md) — political-science data sources (V-Dem / CSES / ESS / WVS / COW / ACLED / Manifesto Project / KOF) + R / Stata / Python and qualitative/CAQDAS tooling
 - [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) — a before→after BJPS-style introduction (fictional)
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) — verified real BJPS papers by subfield × method, with a sibling-journal guardrail
-- [`resources/official-source-map.md`](resources/official-source-map.md) — official Cambridge / BJPS URLs behind every fact, with 待核实 markers on unverified items
+- [`resources/official-source-map.md`](resources/official-source-map.md) — official Cambridge / BJPS URLs behind every fact, with unverified items listed separately
 
 ---
 
@@ -158,7 +158,7 @@ published BJPS finding, consider a **Comment**.
 | **APSR** | APSA / Cambridge University Press | US discipline-wide flagship; double-anonymous; APSA Style; APSR Dataverse — a US generalist sibling |
 | **AJPS** | Midwest PSA / Wiley | US general flagship with a strong empirical/quantitative reputation; not CUP |
 | **Comparative Political Studies (CPS)** | SAGE | Comparative-politics **specialist**, not a discipline-wide generalist |
-| **World Politics** | Cambridge University Press / Princeton | Comparative + IR specialist with a theory premium; narrower than BJPS's full-discipline remit |
+| **World Politics** | Johns Hopkins University Press / Princeton | Comparative + IR specialist with a theory premium; narrower than BJPS's full-discipline remit |
 
 Do not misattribute famous papers across these venues — see the omissions list in
 [`resources/exemplars/library.md`](resources/exemplars/library.md).
@@ -169,7 +169,7 @@ Do not misattribute famous papers across these venues — see the omissions list
 
 - It does not write a submittable manuscript for you
 - It does not simulate any specific editor's or referee's taste
-- It does not assert volatile metadata (current editors and term, exact caps, fee/APC, portal, policy wording) — verify on the official page; unverified items are marked 待核实
+- It does not assert volatile metadata (current editors and term, exact caps, fee/APC, portal, policy wording) — verify on the official page; unverified items are flagged in the source map
 - It does not decide whether your question is of wide disciplinary interest — that is the researcher's call
 
 ---

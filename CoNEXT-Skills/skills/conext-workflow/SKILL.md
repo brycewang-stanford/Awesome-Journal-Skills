@@ -7,24 +7,33 @@ description: Use when planning an ACM CoNEXT campaign backward from a deadline, 
 
 Plan the whole campaign backward from the cutoff. CoNEXT's defining feature is **two submission
 cycles a year** — a **December** deadline and a **June** deadline — both feeding one annual program
-and one rolling PACMNET volume. The first decision is therefore not "when do I write?" but "which
-cycle am I targeting, and is my evidence ready for it?" Every date below is the CoNEXT 2026 snapshot
-read on 2026-07-09 (see [`../../resources/official-source-map.md`](../../resources/official-source-map.md));
-reopen the live Important Dates page before committing.
+and the PACMNET journal. The first decision is therefore not "when do I write?" but "which
+cycle am I targeting, and is my evidence ready for it?" Every date below is from the CoNEXT 2027 call
+(Rio de Janeiro; conference dates 6-9 December 2027 still marked "to be confirmed"), read on
+2026-12-27 (see [`../../resources/official-source-map.md`](../../resources/official-source-map.md));
+reopen the live Important Dates section before committing.
 
 ## Choose the cycle
 
 ```text
-[December cycle]  register 5 Dec 2025 -> submit 12 Dec 2025 -> early-reject Feb 2026
-                  -> notify 31 Mar 2026 -> camera-ready 30 Apr 2026 -> June 2026 PACMNET issue
-   (major revision path) revision due 29 May 2026 -> resubmit 5 Jun 2026 -> camera-ready 31 Jul 2026
-[June cycle]      submit 5 Jun 2026 -> (its own review round, notification, and later PACMNET issue)
+[December cycle]  CLOSED: register 27 Nov 2026 -> submit 4 Dec 2026 -> early-reject Feb 2027
+                  -> notify 31 Mar 2027 -> camera-ready 30 Apr 2027 -> June 2027 PACMNET issue
+   (major revision path) revision due 28 May 2027 -> final decision 21 Jun 2027
+                  -> camera-ready 30 Jul 2027 -> September 2027 issue
+[June cycle]      NEXT OPEN: register 28 May 2027 -> submit 4 Jun 2027 -> early-reject late Jul-early Aug
+                  -> notify 10 Sep 2027 -> camera-ready 11 Oct 2027 -> December 2027 issue
+   (major revision path) revision due 12 Nov 2027 -> final decision 14 Dec 2027
+                  -> camera-ready 21 Jan 2028 -> March 2028 issue
 ```
+All cutoffs are 23:59 AoE.
 
 - Target the **nearer honest deadline** your evidence is actually ready for. A half-finished testbed
   campaign rushed into December scores worse than a complete one in June.
-- If you earn a one-shot major revision in the December cycle, the resubmission lands in the spring —
-  so the two cycles are two entry points into the same program, not two separate conferences.
+- If you earn a one-shot major revision in the December cycle, the **revision is due in late May** and
+  gets its own final decision in June; it is not a new submission to the June cycle.
+- **A rejection closes both doors for a year.** Papers rejected at any stage may not be resubmitted to
+  *any* CoNEXT deadline within **12 months** of the initial submission, so do not spend the December
+  slot on a draft you plan to "fix for June".
 - Both cycles publish in **PACMNET**; the issue you land in depends on your cycle and revision path.
 
 ## Backward plan from a chosen cutoff (T = submission day)
@@ -39,8 +48,8 @@ T minus 4-8 weeks    Draft against conext-writing-style and the worked example. 
 T minus 2 weeks      Freeze the body. Build the anonymized artifact. Decide badging.
 T minus 1 week       REGISTER (title/abstract/authors/conflicts). OPT IN for the reproducibility
                      badge before the submission deadline if you want it.
-T minus 1-2 days     conext-submission end to end: acmart budget, double-anonymous sweep, HotCRP
-                     fields, conflicts.
+T minus 1-2 days     conext-submission end to end: acmart budget, ethics statement, AI-use
+                     description, .bbl file, double-anonymous sweep, HotCRP fields, conflicts.
 T                    Submit; re-download and read the uploaded PDF cold.
 ```
 
@@ -48,16 +57,18 @@ T                    Submit; re-download and read the uploaded PDF cold.
 
 ```text
 [Early-reject window]   Some cycles notify clearly-below-bar papers partway through. No action but
-                        to plan the next cycle or a sibling venue if it comes.
-[Reviews / discussion]  Two rounds + TPC meeting. Prepare an initial rebuttal if the cycle offers one
-                        (conext-author-response, Turn 1).
+                        to plan a sibling venue if it comes (the 12-month bar applies).
+[Reviews / discussion]  "Multiple rounds of scrutiny" per the call. The 2025-2027 calls mention no
+                        rebuttal; plan for none unless the PC writes to you.
 [Decision]              Accept / Reject / one-shot major revision.
-[One-shot revision]     ~2 months to address the minimum-necessary changes; same reviewers re-read
-                        once; a shepherd checks the changes (conext-author-response, Turn 2).
+[One-shot revision]     ~2 months to address the minimum-necessary changes; re-read once, "to the
+                        extent possible" by the same reviewers. Submit the revised paper, a cover
+                        letter, and a change-marked version (conext-author-response).
 [Accept]                Camera-ready to acmart + PACMNET metadata (conext-camera-ready). If you opted
-                        in, send the one-page artifact description within a week (conext-artifact-evaluation).
-[Reject]                No appeal. Reroute via conext-topic-selection to a sibling venue or the other
-                        CoNEXT cycle, revised.
+                        in for badges, submit to the artifact evaluation committee by its deadline
+                        (conext-artifact-evaluation).
+[Reject]                Reroute via conext-topic-selection to a sibling venue. No CoNEXT deadline is
+                        open to the paper for 12 months from its initial submission.
 ```
 
 ## Roles and hand-offs
@@ -65,11 +76,11 @@ T                    Submit; re-download and read the uploaded PDF cold.
 - **Registration owner** — one author confirms title/abstract/authors/conflicts before the earlier
   registration cutoff; a missed registration means no submission slot.
 - **Artifact owner** — pins traces/configs and stages the anonymized artifact; owns the badge opt-in
-  before submission and the one-page description after acceptance.
+  before submission and the artifact-committee submission after acceptance.
 - **Anonymity owner** — runs the double-anonymous sweep on the final PDF, figures (topologies!), and
   archive, and on the major-revision response letter.
-- **Shepherd liaison** — after a revision or conditional accept, the corresponding author tracks each
-  required change to a tracked edit for the shepherd.
+- **Revision owner** — after a one-shot revision decision, the corresponding author maps each required
+  change to a marked edit and assembles the cover letter and change-marked version.
 
 ## Calendar hygiene
 
@@ -84,6 +95,6 @@ T                    Submit; re-download and read the uploaded PDF cold.
 ```text
 [Target] CoNEXT <year>, <December | June> cycle, submission <date + time zone>
 [Backward plan] <milestones with dates: platform freeze, evidence, draft, register, opt-in, submit>
-[Risk] <the milestone most likely to slip, and the fallback cycle/venue>
+[Risk] <the milestone most likely to slip, and the fallback cycle (if never submitted) or venue>
 [Post-submission] <decision-contingent branches: revision window, camera-ready, badge>
 ```

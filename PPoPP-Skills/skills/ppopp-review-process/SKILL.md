@@ -18,10 +18,11 @@ guaranteed revise-and-resubmit round — the rebuttal is your one written turn, 
 - Papers are read by the **Program Committee** and an **External/Extended Review Committee (ERC)**;
   declare conflicts against **both** pools. Reviewer assignment may use the **Toronto Paper Matching
   System (TPMS)**, so your abstract and topic tags shape who reads you.
-- After the initial reviews there is a fixed **author-response period** (PPoPP 2026: 27–29 October
-  2025). Authors respond within a word cap; reviewers then discuss and decide.
-- The primary decision is **accept / reject** for a regular presentation. Whether an explicit
-  intermediate **"Revision"** category is offered in a given cycle is 待核实 — do not assume it.
+- After the initial reviews there is a fixed **author-response period** (PPoPP 2027: 13–15 October
+  2026). The call states no length limit for the response; reviewers then discuss and decide.
+- The primary decision is **accept / reject** for a regular presentation. The 2027 call mentions no
+  intermediate **"Revision"** category — do not assume one.
+- PPoPP 2027's HotCRP site reports **69 of 420 submissions accepted** (about 16%).
 - **Automatic poster consideration:** submissions not accepted for a talk are automatically
   considered for the poster track, with a **two-page summary in the proceedings**.
 
@@ -43,7 +44,7 @@ guaranteed revise-and-resubmit round — the rebuttal is your one written turn, 
 | Accept (talk) | Contribution and evidence hold | Camera-ready + artifact; do not reopen scope |
 | Poster (auto-considered) | The idea is of interest but not a full talk this cycle | Decide in advance whether the 2-page proceedings summary is worth it |
 | Reject | Structural: wrong scope, weak baseline, no scaling story | Reframe or reroute (CGO/PLDI/ASPLOS/SC or a later round) |
-| "Revision" (if offered — 待核实) | Repairable gaps within a bounded window | Treat as an R&R; make or explicitly decline every request with evidence |
+| "Revision" (not in the 2027 call) | Repairable gaps within a bounded window | Treat as an R&R; make or explicitly decline every request with evidence |
 
 The strategic reading: because there is (as verified) one written turn, design the submission so
 its weakest point is **answerable in the rebuttal with a number you already have** (a pre-run
@@ -65,7 +66,7 @@ baseline, an extra core-count) rather than something requiring a month of new ma
 [Before submission]  abstract + topic tags -> TPMS/PC matching        (largest early lever)
 [Initial reviews]    factual corrections, a pre-run number, a clarified interleaving argument
 [Rebuttal]           the decisive turn: answer "does it scale?" and "baseline X?" with data
-                     already in hand, within the word cap
+                     already in hand, briefly
 [After reject]       no appeal; reroute to a co-located sibling or the next round
 ```
 
@@ -79,7 +80,7 @@ the authors having only the one machine's numbers.
 Weight reviews before answering. A review that cites your speedup figure, your baseline choice, and
 your correctness argument was read closely; answer each reviewer on the axis they raised —
 correctness reviewers with an interleaving argument, performance reviewers with a number. A review
-that only questions novelty has left soundness to the others; do not spend your word budget there.
+that only questions novelty has left soundness to the others; do not spend your response there.
 
 ## Misreadings to avoid
 

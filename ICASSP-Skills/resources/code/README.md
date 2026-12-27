@@ -45,5 +45,5 @@ Cross-reference each item against
   claim carries an actual latency or real-time-factor measurement.
 
 Venue policy always comes from the live official pages
-([`../official-source-map.md`](../official-source-map.md) records the 2026-07-09 trail); this
+([`../official-source-map.md`](../official-source-map.md) records the 2026-12-27 trail); this
 adapter never substitutes for the current paper kit.

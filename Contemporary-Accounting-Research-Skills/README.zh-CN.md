@@ -27,7 +27,7 @@
 |----------------|----------------------------------------------------------------|------------------------------------------------------------|
 | 范围           | 会计学所有主题领域；**任何合适的方法**                          | 一个技能栈须同时覆盖档案、实验、解析、定性                  |
 | 主流方法       | 实践中以档案/资本市场为主，但政策上是"大帐篷"                   | 分析建议必须按研究传统分支，不能默认单一方法                |
-| 投稿费         | **CA/US $250（会员）/ $600（非会员）**（Visa/Mastercard）       | 区别于免费投稿的管理期刊；须预算并上传收据                  |
+| 投稿费         | **CA $300（会员）/ CA $700（非会员）**（Visa/Mastercard）       | 区别于免费投稿的管理期刊；须预算并上传收据                  |
 | 篇幅           | **全文 50 页、正文 30 页**；超出部分进在线附录                  | 以页数（非字数）管控                                        |
 | 摘要           | **≤ 300 词** + 至多六个关键词；以**英语 + 法语**双语发表        | 行文须便于翻译；CAAA 会翻译每一篇摘要                        |
 | 伦理           | 任何涉及人类被试的研究须**REB/IRB 核验**                        | 仅作声明会被拒；必须上传证明文件                            |
@@ -118,7 +118,7 @@ car-rebuttal（R&R 答复）
 ### 资源
 
 - [`resources/external_tools.md`](resources/external_tools.md) —— 会计研究数据源（Compustat / CRSP / I/B/E/S / Audit Analytics / WRDS / Qualtrics / Prolific）与分析软件（Stata `reghdfe`/`csdid` / SAS / R `fixest` / PROCESS / Mathematica），并对应 CAR 的代码共享政策
-- [`resources/official-source-map.md`](resources/official-source-map.md) —— 本技能包每条已核实事实背后的 CAAA/CAR 官方链接（访问于 2026-06-01）
+- [`resources/official-source-map.md`](resources/official-source-map.md) —— 本技能包每条已核实事实背后的 CAAA/CAR 官方链接（复核于 2026-12-27）
 
 ---
 

@@ -2,31 +2,28 @@
 
 面向 **HPCA（IEEE International Symposium on High-Performance Computer
 Architecture，IEEE 高性能计算机体系结构国际研讨会）** 论文的 12 个 agent skills。HPCA 是
-计算机体系结构一年中的冬季旗舰会议，特点是**盛夏截稿、冬季（二月/三月）开会**。它由
+计算机体系结构一年中的冬季旗舰会议，特点是**盛夏截稿、冬季开会**（2026 届 1 月 31 日、2027 届
+3 月 20 日开幕）。它由
 **IEEE 计算机学会计算机体系结构技术委员会（TCCA）** 单独主办，属于 IEEE 单一主办方、
 IEEE 出版的会议——这与它带 ACM 色彩的姊妹会（ISCA/MICRO/ASPLOS）在模板、徽章体系和
 camera-ready 手续上都不同。本包覆盖完整链路：判断真正的贡献是一台机器、一个机制还是一次
 测量；构建能通过体系结构 PC 的评测；在 HotCRP 上闯过七月的「先注册摘要、再交全文」两道门；
 应对单一的 rebuttal/revision 窗口；并把录用转化为带 IEEE 徽章、在冬季档期宣讲的论文。
 
-官方依据核验日期：**2026-07-09**。已核验 HPCA 2027 的 call-for-papers 与 important-dates
-页面（`2027.hpca-conf.org`，镜像于 `conf.researchr.org/home/hpca-2027`）、HPCA 2026 主会、
-artifact evaluation 与 camera-ready 页面（`2026.hpca-conf.org`）、HPCA 2025 call for papers
-（`hpca-conf.org/2025/`，用于格式与匿名措辞）、HPCA 2026 HotCRP（`hpca2026.hotcrp.com`）、
-IEEE-CS TCCA 站点与 HPCA Test of Time Award 页面（`ieeetcca.org`），以及 dblp 的 HPCA
-系列索引。核验网关对 `hpca-conf.org`、`2026.hpca-conf.org`、`2027.hpca-conf.org`、
-`conf.researchr.org`、`ieeetcca.org` 的直接抓取返回 HTTP 403，因此这些官方页面是通过对上述
-精确 URL 的搜索引擎渲染读取并相互交叉核对的；完整证据链（含所有仍标注 待核实 的条目）见
+官方依据复核日期：**2026-12-27**，直接读取线上页面：组织方 `conf.researchr.org/home/hpca-2027`
+站点上的 HPCA 2027 征稿、日期、Industry track、artifact evaluation、camera-ready 与委员会页，
+HPCA 2026 各页（`2026.hpca-conf.org`），以及 IEEE-CS TCCA 站点与 HPCA Test of Time Award
+（`ieeetcca.org`）。系列主页 `hpca-conf.org` 与 HPCA 2025 征稿也已重读；2027 届
+征稿所指的 `2027.hpca-conf.org/call-for-papers/` 返回 404；dblp 系列索引最近一次核对为 2026-07-09。完整证据链（含所有仍标注 待核实 的条目）见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
-## 当前周期状态（截至 2026-07-09）
+## 当前周期状态（截至 2026-12-27）
 
-**HPCA 2027 的截稿已迫在眉睫。** HPCA 2027 为第 33 届，据报道在美国犹他州盐湖城，2027 年
-3 月举行；其全文截稿为 **2026 年 7 月 24 日（23:59 AoE）**，摘要与冲突（conflict）注册需
-提前约**一周（约 7 月 17 日）**。如果你在 2026 年 7 月初读到这里，注册门槛只剩几天，而不是
-几个月。HPCA 2026 为第 32 届，已于 **2026 年 1 月 31 日至 2 月 4 日在澳大利亚悉尼**举行——
-因此核验时上一届刚结束，下一届截稿即为当前目标。HPCA 2027 报道的录用通知日期为
-**2026 年 11 月 6 日**；从投稿到通知之间的 rebuttal/revision 窗口在核验时尚未公布（待核实）。
+**HPCA 2027 已过录用通知。** 第 33 届将于 **2027 年 3 月 20-24 日**在美国犹他州盐湖城举行，与
+CGO、PPoPP、CC 同址。摘要与冲突（conflict）注册已于 **2026 年 7 月 24 日**截止，全文于
+**2026 年 7 月 31 日**截止；rebuttal/revision 窗口为 9 月 28 日至 10 月 11 日；通知日期为 2026 年
+11 月 6 日。剩余节点是 1 月 11 日的 artifact 结果与 **2027 年 1 月 22 日（AoE）的 camera-ready**。
+未发现 HPCA 2028 征稿，新论文暂无已确认的关卡（待核实）；七月下旬只是近年惯例。
 
 ## HPCA 相对姊妹会的独特之处
 
@@ -36,16 +33,20 @@ IEEE-CS TCCA 站点与 HPCA Test of Time Award 页面（`ieeetcca.org`），以�
   artifact 采用 **IEEE reproducibility badging**，而非 ISCA/MICRO/ASPLOS 使用的 ACM
   Artifact Review and Badging。没有 ACM/IEEE 交替出版的问题——但任何 ACM 专属习惯（徽章名、
   版权表、DL 元数据）在这里都是**错的**习惯。
-- **夏季截稿、冬季开会的档期。** HPCA 截稿在**七月下旬**，会议在**二月或三月**。在四会日历
+- **夏季截稿、冬季开会的档期。** HPCA 截稿在**七月下旬**，会议在**冬季**（一月底至三月之间）。在四会日历
   中，它是盛夏最后一个体系结构大截稿，也是来年第一个会议：ISCA（11 月截稿 → 6 月）、
-  MICRO（春季 → 10 月）、ASPLOS（多档）、HPCA（7 月 → 2/3 月）铺满全年。
+  MICRO（春季 → 10 月）、ASPLOS（多档）、HPCA（7 月 → 冬季）铺满全年。
 - **相隔一周的两道门。** 摘要与冲突注册早于全文约一周；较早那一步锁定 conflict list 并触发
   审稿分配，是硬性决策点，而非占位。
-- **11 页正文、参考文献不限——但有一条参考文献规则。** 正文有页数上限（近周期为 11 页，
+- **11 页、参考文献不限——但有一条参考文献规则。** 论文有页数上限（2027 届为 11 页，
   不含参考文献），参考文献不计页数，且**每条参考文献必须列出全部作者**，否则论文可能被拒。
   绝不为省一行而缩写作者名单。
 - **双盲评审 + 单一 rebuttal/revision 窗口。** 姓名只出现在表单里；与 ISCA 的两轮评审不同，
   近周期的 HPCA 采用一个合并窗口，作者在其中答复、论文可被修订。
+- **AI 使用须披露两处。** 除 acknowledgments 外，还须在参考文献之后附题为 "AI use" 的附录，
+  不计页数。
+- **投稿附带审稿义务。** 2027 届每篇论文须指定一名资深作者，可能被征召为 light PC 审稿人
+  （至多 6 篇），符合豁免条件者除外。
 - **自愿的、录用后的 artifact evaluation**，在单独的 HotCRP 上进行，赢得印在论文上的
   **IEEE reproducibility 徽章**——体系结构社区的可信度信号，走 IEEE 而非 ACM 流程。
 - **Industry track**（工业赛道）与主赛道并行，面向以已部署系统证据、而非研究原型为贡献的工作。
@@ -73,7 +74,7 @@ IEEE-CS TCCA 站点与 HPCA Test of Time Award 页面（`ieeetcca.org`），以�
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 十个官方来源，带 URL 与 2026-07-09 访问日期；已核验的周期事实；仅为报道的条目（2027 具体日期、chair 名单）；明确的 待核实 清单；访问方式说明。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 官方来源，带 URL 与逐条访问日期（2026-12-27 复核）；已核验的周期事实；明确的 待核实 清单；访问方式说明；机器可读规则块。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 现行官方入口与五道作者自查（日历、格式、匿名、门户、录用后）。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 六篇 HPCA Test of Time Award 获奖论文作为贡献形态，每篇附一个自查问题与经 dblp 核对的署名护栏。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 一个虚构 prefetcher 的摘要与引言，按会议标准逐步重建，before → after。 |
@@ -119,7 +120,7 @@ HPCA-Skills/
 
 ## 一次投稿的建议用法
 
-1. **初夏（现在，为七月门）：** 打开 exemplars library 用 `hpca-topic-selection`；若适配成立，
+1. **初夏（为七月门）：** 打开 exemplars library 用 `hpca-topic-selection`；若适配成立，
    在基础设施定型前接入 `hpca-experiments` 与 `hpca-reproducibility`。
 2. **截稿两周内：** 对照 worked example 用 `hpca-writing-style`；跑 `hpca-related-work` 的
    dblp/Xplore 扫描；用 `hpca-supplementary` 做仓库/暂存分流；再从头到尾跑 `hpca-submission`
@@ -133,21 +134,23 @@ HPCA-Skills/
 
 - HPCA 2026＝**第 32 届**，澳大利亚悉尼，**2026 年 1 月 31 日至 2 月 4 日**（注册 2025-07-25，
   全文 2025-08-01；HotCRP `hpca2026.hotcrp.com`，AE 在 `hpca2026ae.hotcrp.com`）。
-- HPCA 2027＝**第 33 届**，据报道在犹他州盐湖城，2027 年 3 月；全文 **2026-07-24（AoE）**，
-  注册约提前一周；报道通知日期 2026-11-06。
-- 格式（2025 周期）：**≤ 11 页**正文，最小 10pt 字体，参考文献不计且不限，**每条参考文献须
-  列全作者**；IEEE 模板；HotCRP 投稿。
-- 双盲：姓名只在表单；**单一 rebuttal/revision 窗口**；AI 生成内容需在 acknowledgments 披露。
+- HPCA 2027＝**第 33 届**，犹他州盐湖城，**2027-03-20 至 03-24**；注册 **2026-07-24**，全文
+  **2026-07-31（AoE）**；rebuttal/revision 2026-09-28 至 10-11；通知 2026-11-06；camera-ready
+  2027-01-22。Program Co-Chairs 为 Nael Abu-Ghazaleh 与 Paul V. Gratz。
+- 格式（2027 届）：**≤ 11 页**，最小 10pt 字体，参考文献不计且不限，**每条参考文献须
+  列全作者**；使用官方提供的 LaTeX 模板；HotCRP 投稿。
+- 双盲：姓名只在表单；标题与作者名单在注册时锁定；**单一 rebuttal/revision 窗口**；AI 生成内容
+  需在 acknowledgments 与 "AI use" 附录中披露。
+- Camera-ready（2027 届）：不含参考文献最多 12 页，另可按每页 $200 加至多 2 页。
 - Artifact evaluation：自愿、录用后、单独 HotCRP，赢得 **IEEE reproducibility 徽章**。
 
 ## 事实纪律
 
 全包始终区分三类陈述：
 
-1. **已核验周期事实**——带日期、可溯至 source map 的编号来源（11 页规则、7 月 24 日截稿）。
-2. **报道事实**——仅见于二手渲染并如此标注（HPCA 2027 的 3 月具体日期、2027 chair 名单）。
-3. **未核实条目**——标 待核实 并写成待解决的问题（2027 rebuttal 窗口、2027 页数上限、AE
-   日历、录用率）。
+1. **已核验周期事实**——带日期、可溯至 source map 的编号来源（11 页规则、2026 年 7 月 24/31 日两道门）。
+2. **报道事实**——仅见于二手渲染并如此标注。
+3. **未核实条目**——标 待核实 并写成待解决的问题（HPCA 2028 的一切、注册费、录用率）。
 
 若 skills 中把第 2、3 类当作第 1 类呈现，即为 bug；请对照现行官方页面修正。
 

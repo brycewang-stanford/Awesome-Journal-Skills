@@ -10,7 +10,7 @@ reproducibility tooling.
 
 | Resource | Use it to... |
 | --- | --- |
-| [`official-source-map.md`](official-source-map.md) | Trace every 2026-cycle ISCA fact (deadlines, 11-page rule, blinding rules, AE arrangement, sponsorship) to a URL and access date, and see exactly what remains 待核实 — including everything about ISCA 2027. |
+| [`official-source-map.md`](official-source-map.md) | Trace every ISCA 2026 and 2027 fact (deadlines, 11-page rule, blinding rules, AE arrangement, sponsorship) to a URL and access date, and see exactly what remains 待核实 — including everything about ISCA 2028. |
 | [`external_tools.md`](external_tools.md) | Open the live official surfaces (iscaconf.org, HotCRP, SIGARCH/TCCA postings, ACM DL/dblp) and run the author-side verification passes before upload. |
 | [`exemplars/library.md`](exemplars/library.md) | Study six Influential-ISCA-Paper-Award-verified papers as contribution shapes — what the venue's own long-run judgment says an ISCA paper can be. |
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | Watch a fictional cache-hierarchy paper's abstract and introduction get rebuilt to the venue's bar: measured motivation, mechanism precision, calibrated claims. |
@@ -41,5 +41,5 @@ adapter in `code/README.md` says exactly what carries over and what does not.
    [`../skills/isca-supplementary`](../skills/isca-supplementary/SKILL.md), and
    [`../skills/isca-submission`](../skills/isca-submission/SKILL.md).
 4. **Verify last:** everything in [`official-source-map.md`](official-source-map.md)
-   is a dated snapshot; the ISCA 2027 pages, once live, override this pack on
+   is a dated snapshot; the live pages of the target edition override this pack on
    contact.

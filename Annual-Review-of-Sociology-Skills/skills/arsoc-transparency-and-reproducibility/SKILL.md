@@ -34,13 +34,13 @@ Carry forward the saturation log from `arsoc-literature-synthesis` into a brief,
 | Saturation | where forward/backward snowballing stopped yielding new must-cites |
 | Counts | rough numbers screened vs. discussed, so "comprehensive" is auditable |
 
-Sociology reviews are rarely strict PRISMA systematic reviews, but a *near*-PRISMA narrative of the search makes the coverage defensible and is increasingly expected. Confirm whether the topic warrants a formal PRISMA flow on the author pages (检索于 2026-06；以官网为准).
+Sociology reviews are rarely strict PRISMA systematic reviews, but a *near*-PRISMA narrative of the search makes the coverage defensible and is increasingly expected. The Annual Reviews policies and handbook do not ask for a PRISMA flow (检索于 2026-12-27；以官网为准); use one when the topic warrants it, and ask your editor.
 
 ## When the review runs its own analysis
 
 If the review contributes a meta-analysis or bibliometric study:
 
-- **Deposit data + code** in a public repository (OSF, Dataverse, Zenodo) so the synthesis is reproducible; cite the DOI.
+- **Deposit data + code** in a public repository (OSF, Dataverse, Zenodo) so the synthesis is reproducible; cite the DOI. Annual Reviews asks for a data-availability statement in such cases and FAIR deposit in public databases.
 - **State the protocol:** inclusion criteria, effect-size extraction, coding rules, weighting, heterogeneity and publication-bias diagnostics.
 - **Pool only commensurable studies** — never reduce qualitative or theoretical work to a spurious effect size (see `arsoc-tables-figures`).
 - **Make the coding reproducible:** a second coder could re-derive your study-level codes from your codebook.

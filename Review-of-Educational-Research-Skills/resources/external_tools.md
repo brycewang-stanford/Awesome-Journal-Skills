@@ -69,15 +69,19 @@ If the review pools effect sizes, treat it as a meta-analysis with its assumptio
   and bias-free language. Reference managers can apply APA 7 automatically; verify
   output.
 
-## 6. Process & portal (verify on the official SAGE/AERA RER pages — 检索于 2026-06)
+## 6. Process & portal (verify on the official SAGE/AERA RER pages — 检索于 2026-12-27)
 | Item | Note |
 |------|------|
 | Submission portal | **Manuscript Central / ScholarOne** (`mc.manuscriptcentral.com/rer`) |
 | Artefact | Comprehensive, critical, integrative review (no original empirical research) |
-| Style | **APA 7th**; abstract **≤ 150 words** + keywords; **Word** (not PDF) |
-| Files | Unblinded title page + blinded manuscript + Author Bios; masked review |
+| Length | **65 pages (or 15,000 words)** maximum, incl. tables, figures, appendices, notes, references |
+| Style | **APA 7th**; abstract **≤ 150 words** + 3 to 5 keywords; **Word** (not PDF) |
+| Files | Unblinded title page + blinded manuscript + Author Bios + cover letter; masked review |
 | Reporting standards | PRISMA + APA Reporting Standards (MARS) for systematic reviews/meta-analyses |
-| Fee / editors / length / timeline | **待核实 / volatile** — re-confirm on the SAGE/AERA RER pages |
+| Fee | None to submit or publish |
+| Editors | Johns Hopkins team for 2027–2029 (see the source map) |
+| Contact | REReditors@aera.net for questions (December 2024 guidelines; may change with the new team) |
+| Timeline | **待核实 / volatile** — re-confirm on the SAGE/AERA RER pages |
 
 ## 7. Cautions
 1. **Verify volatile specifics** (editors, fee, length, formatting) on the official

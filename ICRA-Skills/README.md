@@ -9,17 +9,16 @@ presentation**), building real-robot evidence, producing the video attachment,
 surviving a review pipeline with **no rebuttal**, and landing the camera-ready in
 IEEE Xplore.
 
-Official basis checked on **2026-07-08**: the ICRA 2026 (Vienna) call-for-papers and
-final-submission pages, the announced ICRA 2027 (Seoul) year-site, IEEE RAS series
-and RA-L author pages, and PaperPlaza. Direct fetches of the `ieee-icra.org`
-year-sites returned 403 in the verification environment, so official pages were read
-via search-engine renderings of the exact URLs and cross-checked against IEEE RAS
-pages and IEEE Xplore records; the full trail — including everything still marked
+Official basis re-checked on **2026-12-27**: the ICRA 2027 (Seoul) call, registration
+and announcement pages, the ICRA 2026 (Vienna) call and final-submission pages, and the
+IEEE RAS policy, reviewer and RA-L pages. The `ieee-icra.org` and `ieee-ras.org` sites
+sometimes refuse scripted fetches; they were read as Wayback Machine snapshots (dates in
+the map) and then checked against the live pages. PaperPlaza was read directly. The full trail — including everything still marked
 待核实 — is in [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## What makes ICRA different from its siblings
 
-These venue mechanics, verified for the 2026 cycle, drive the advice in the skills
+These venue mechanics, verified for the 2027 cycle, drive the advice in the skills
 — and most of the mistakes made by authors arriving from ML conferences:
 
 - **Two roads to the same podium.** A direct ICRA submission (one September
@@ -33,17 +32,19 @@ These venue mechanics, verified for the 2026 cycle, drive the advice in the skil
 - **The video is a first-class artifact.** Up to 180 seconds and 20 MB, uploaded
   only in fixed windows (one of which closes *after* the paper deadline), watched
   by reviewers before they read — with its own review-form field.
-- **Tight page geometry, no appendix.** The 2026 cycle allowed 6 content pages
-  plus 2 reference-only pages at submission, and 8 pages *total including
-  references* at camera-ready. There is no supplementary PDF; everything
-  load-bearing lives in the body.
-- **Anonymity just flipped.** ICRA 2025 was single-blind; ICRA 2026 switched to
+- **Tight page geometry, no appendix.** ICRA 2026 and 2027 allow 8 pages *total
+  including references*, at submission and in the final version. There is no
+  supplementary PDF; everything load-bearing lives in the body.
+- **Double-anonymous since 2026.** ICRA 2025 was single-blind; 2026 and 2027 are
   double-anonymous. Habits like "our previous platform [7]" and lab-branded video
-  footage became desk risks overnight.
+  footage are desk risks.
+- **AI use must be disclosed.** AI-generated text, figures, images, or code go in the
+  acknowledgments section with the system and the sections named. A disqualified paper
+  gets no registration refund.
 - **Hardware evidence culture.** Reviewers are calibrated to trial counts,
   success criteria, failure taxonomies, and sim-to-real deltas; a polished demo
   without them reads as an advertisement.
-- **Pacific-time deadline.** 23:59 PT in the 2026 cycle, not AoE — a five-hour
+- **Pacific-time deadline.** 23:59 PT in the 2026 and 2027 cycles, not AoE — a five-hour
   trap for ML-conference-calibrated teams.
 
 ## Skills
@@ -52,22 +53,22 @@ These venue mechanics, verified for the 2026 cycle, drive the advice in the skil
 | --- | --- |
 | [`icra-topic-selection`](skills/icra-topic-selection/SKILL.md) | Run the embodiment test, weigh direct ICRA vs the RA-L pathway, and route against IROS, RSS, CoRL, T-RO, HRI, and CASE. |
 | [`icra-workflow`](skills/icra-workflow/SKILL.md) | Plan backward from the September deadline through video windows, winter review silence, January notification, March camera-ready, and the conference. |
-| [`icra-submission`](skills/icra-submission/SKILL.md) | Final PaperPlaza audit: 6+2 page geometry, template compliance, double-anonymous sweep, video specs and windows, dual-submission traps. |
-| [`icra-writing-style`](skills/icra-writing-style/SKILL.md) | Task-first openings, figure-first structure, demo-speak-to-numbers rewrites, cross-stack notation, and the 6-page budget. |
+| [`icra-submission`](skills/icra-submission/SKILL.md) | Final PaperPlaza audit: 8-page total, template compliance, AI-use disclosure, double-anonymous sweep, video specs and windows, dual-submission traps. |
+| [`icra-writing-style`](skills/icra-writing-style/SKILL.md) | Task-first openings, figure-first structure, demo-speak-to-numbers rewrites, cross-stack notation, and the 8-page budget. |
 | [`icra-related-work`](skills/icra-related-work/SKILL.md) | Cover the five lanes robotics reviewers check, handle concurrent arXiv work, and keep self-citations anonymous. |
 | [`icra-experiments`](skills/icra-experiments/SKILL.md) | Match claim altitude to the evidence ladder; trials, resets, baseline fairness, sim-to-real deltas, failure taxonomies, small-n statistics. |
 | [`icra-reproducibility`](skills/icra-reproducibility/SKILL.md) | Split rerunnable from auditable claims; hardware specification ledgers, rosbag logging discipline, honest availability statements. |
 | [`icra-supplementary`](skills/icra-supplementary/SKILL.md) | Treat the 180-second video as evidence: storyboard, uncut takes, labeled speeds, shown failures, 20 MB encoding, footage anonymization. |
 | [`icra-artifact-evaluation`](skills/icra-artifact-evaluation/SKILL.md) | Package the six-layer robotics artifact stack for the five-minute skeptic, with review-time and acceptance-time states. |
 | [`icra-review-process`](skills/icra-review-process/SKILL.md) | Model the RAS Conference Editorial Board pipeline, the no-rebuttal consequences, and the contrast with RA-L journal review. |
-| [`icra-author-response`](skills/icra-author-response/SKILL.md) | Respond in the channels that exist: camera-ready revision, RA-L response letters, and reject-to-IROS/RA-L resubmission memos. |
+| [`icra-author-response`](skills/icra-author-response/SKILL.md) | Respond in the channels that exist: camera-ready revision, RA-L response letters, reject-to-IROS/RA-L resubmission memos, and the IROS–ICRA transfer response file. |
 | [`icra-camera-ready`](skills/icra-camera-ready/SKILL.md) | The 8-page-total final limit, de-anonymization, IEEE copyright (eCF), registration obligations, final video, IEEE Xplore. |
 
 ## Resources
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Ten primary sources with URLs and access dates, secondary-source labeling, verified 2026-cycle facts, and the explicit 待核实 list. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Primary sources with URLs, access and snapshot dates, verified ICRA 2027 facts, and the explicit 待核实 list. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces plus five author-side verification passes (geometry, anonymity, video, evidence, timing). |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Five DOI-verified ICRA papers (2000-2018) across five topic lanes, with self-check questions and a venue-misattribution guard. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional slip-regrasping abstract and introduction rebuilt from demo-speak to the ICRA arc, before → after. |
@@ -131,42 +132,41 @@ ICRA-Skills/
    `icra-author-response` for the channel that applies, then `icra-camera-ready`
    or the resubmission lattice toward IROS/RA-L.
 
-## 2026-cycle anchor facts (historical snapshot, not permanent rules)
+## ICRA 2027 anchor facts (dated snapshot, not permanent rules)
 
-- ICRA 2026: **June 1-5, 2026, Messe Wien, Vienna, Austria**, theme "Robots for
-  all," 8,000+ attendees.
-- Live target: **ICRA 2027, May 24-28, 2027, COEX, Seoul, Republic of Korea**;
-  registration opens early February 2027; **paper deadline not yet posted** at
-  check time (recent pattern: mid-September of the prior year).
-- 2026 submission: PaperPlaza, deadline September 15, 2025, 23:59 Pacific;
-  6 content pages + 2 reference-only pages; double-anonymous.
+- **ICRA 2027: May 24-28, 2027, COEX, Seoul, Republic of Korea**, on-site only.
+  **Submission is closed**: the deadline was September 16, 2026, 23:59 PST.
+- PaperPlaza; 8 pages total including references; double-anonymous; at least three
+  RAS keywords.
 - Video attachment: ≤ 180 s, ≤ 20 MB, mpeg/mp4/mpg, windows Aug 5-Sep 9 and
-  Sep 17-22, 2025.
-- Decision January 31, 2026 and camera-ready March 6, 2026 (secondary-sourced;
-  reconfirm); final papers 8 pages total including references; IEEE Xplore
-  publication after eCF copyright transfer.
+  Sep 18-22, 2026.
+- Decisions January 31, 2027; author registration by March 5; final paper March 6, 2027
+  (RAS reviewer page). IEEE Xplore publication after eCF copyright transfer.
+- ICRA 2026 (June 1-5, 2026, Vienna) is over. Its final papers were due March 31, 2026,
+  an extended deadline.
+- No official ICRA 2028 page was found as of 2026-12-27.
 - RA-L pathway: rolling submission, 6 pages including references (+2 at USD
   175/page), ~3-month first decision, conference presentation via transfer within
-  270 days of acceptance.
+  270 days of acceptance (ICRA 2027 window: March 1 - December 31, 2026).
 
 ## Fact discipline
 
 The pack keeps three classes of statement distinguishable:
 
-1. **Verified 2026-cycle facts** — carry dates/caps and trace to a numbered row in
-   the source map (e.g., the 6+2 page split, the video specs).
+1. **Verified ICRA 2027 facts** — carry dates/caps and trace to a numbered row in
+   the source map (e.g., the 8-page total, the video specs).
 2. **Reported facts** — found only in secondary renderings or aggregators and
-   labeled as such (e.g., the January 31 notification date).
+   labeled as such (e.g., historical acceptance rates).
 3. **Unverifiable-at-check-time items** — marked 待核实 and phrased as questions
-   (e.g., the ICRA 2027 deadline, whether double-anonymity persists, registration
-   fees, any AI-use policy).
+   (e.g., every ICRA 2028 date and rule, any extension of the ICRA 2027 final-paper
+   date).
 
 If a skill ever presents class 2 or 3 material as class 1, treat it as a bug and
 fix it against the live official pages.
 
 ## Maintenance notes
 
-- Every number above is a **2026-cycle snapshot**. The 2025→2026 single-blind →
+- Every number above is an **ICRA 2027 snapshot**. The 2025→2026 single-blind →
   double-anonymous flip is proof that ICRA rules genuinely change between cycles;
   reopen `<year>.ieee-icra.org` before deadline-sensitive advice.
 - ICRA has no standing editor-in-chief; organizing committees and the RAS

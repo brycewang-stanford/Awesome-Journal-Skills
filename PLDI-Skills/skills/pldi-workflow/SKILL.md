@@ -1,6 +1,6 @@
 ---
 name: pldi-workflow
-description: Use when planning a PLDI campaign across its annual clock — backward-planning from the November deadline through winter reviewing, the February response window, March notification, post-acceptance artifact evaluation, PACMPL production, and the June conference, with owners for each deliverable.
+description: Use when planning a PLDI campaign across its annual clock — backward-planning from the November deadline through winter reviewing, the February response window, March conditional acceptance and revision, post-acceptance artifact evaluation, PACMPL production, and the June conference, with owners for each deliverable.
 ---
 
 # PLDI Workflow
@@ -8,16 +8,14 @@ description: Use when planning a PLDI campaign across its annual clock — backw
 PLDI is an annual, single-deadline venue with a long tail: the paper is due in
 November, but the project is not finished until the PACMPL article, the badged
 Zenodo artifact, and the June talk have all shipped. Plan all three from the
-start. Anchor dates below are the 2026 cycle (deadline Nov 13, 2025; response
-Feb 17-21, 2026; notification Mar 5, 2026; registration opened Mar 16;
-conference in Boulder Jun 15-19, 2026) — reread the current dates page before
-scheduling anything, and note that PLDI 2027's calendar was unpublished as of
-2026-07-08 (待核实).
+start. Anchor dates below are the 2027 cycle, read 2026-12-27 (deadline Nov 12, 2026; response
+Feb 16-18, 2027; notification Mar 4; revision due Mar 23; final acceptance Apr 1;
+camera-ready Apr 15; conference in Atlanta Jun 5-11, 2027) — reread the current dates page
+before scheduling anything. PLDI 2028's calendar is unpublished (待核实).
 
-PLDI has no standing editor-in-chief and charges no submission fee; leadership
-rotates per edition (2026: General Chair Bor-Yuh Evan Chang, Program Chair Manu
-Sridharan), the conference is funded through registration, and the PACMPL
-open-access cost is handled through SIGPLAN/ACM Open arrangements at
+PLDI has no standing editor-in-chief, and the 2027 call mentions no submission fee; leadership
+rotates per edition (2027: General Chair Satish Chandra, Program Chair Zhendong Su), the conference is funded through registration, and the PACMPL
+open-access cost is handled through ACM Open coverage or an APC at
 camera-ready time (`pldi-camera-ready`), not at submission.
 
 ## Backward plan from the November deadline
@@ -30,7 +28,7 @@ camera-ready time (`pldi-camera-ready`), not at submission.
 | 4 | Complete draft in `acmsmall`; proofs or soundness argument internally reviewed |
 | 3 | Mock review by a PL colleague outside the project; ablation gaps closed |
 | 2 | Final measurement run from clean scripts; claim ledger reconciled (`pldi-writing-style`) |
-| 1 | Anonymity sweep, supplement assembly, HotCRP fields, dual-submission check |
+| 1 | Anonymity sweep, supplement assembly, HotCRP fields, reserve reviewer on TPMS, Data-Availability Statement, AI Use section, dual-submission check |
 | 0 | Upload with a day of slack |
 
 ## The long tail after the deadline
@@ -39,14 +37,15 @@ camera-ready time (`pldi-camera-ready`), not at submission.
 Nov: submit; archive exact PDF + scripts + raw results
 Dec-Jan: keep the artifact warm — the response window may need a rerun
 Feb: response window (days, not weeks): triage -> draft -> co-author pass -> submit
-Mar: decision. Accept: start AE packaging same week; camera-ready plan.
-     Reject: file reviews against the claim ledger; decide POPL/OOPSLA/next PLDI.
-Apr-May: artifact evaluation runs; PACMPL production; register; build the talk.
+Mar: decision. Conditional accept: revision due in about three weeks (Mar 4 -> Mar 23, 2027);
+     start AE packaging the same week. Reject: file reviews against the claim ledger; decide POPL/OOPSLA/next PLDI.
+Apr-May: final acceptance (Apr 1), camera-ready (Apr 15), artifact evaluation, PACMPL
+     production; register; build the talk.
 Jun: conference. Post-talk: sync the Zenodo record with the final article.
 ```
 
 Two scheduling traps dominate. First, the response window is short and fixed —
-a co-author on vacation in late February is a real project risk; put the window
+a co-author on vacation in mid-February is a real project risk; put the window
 on calendars in November. Second, artifact evaluation begins right after
 notification, so the team that celebrates acceptance for two weeks starts AE
 already behind (`pldi-artifact-evaluation`).

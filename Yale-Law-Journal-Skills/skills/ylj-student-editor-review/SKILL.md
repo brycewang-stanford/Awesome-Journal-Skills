@@ -1,6 +1,6 @@
 ---
 name: ylj-student-editor-review
-description: Use when working with The Yale Law Journal (YLJ) student editors during evaluation and acceptance — the Articles & Essays Committee read, the Notes Development process for student authors, and the source-pull. It explains how the student-edited model works; it does not run the intensive line-edit cycle (ylj-revision-and-editing).
+description: Use when working with The Yale Law Journal (YLJ) student editors during evaluation and acceptance — the Articles & Essays Committee read, the Development Editor process for student authors, and the source-pull. It explains how the student-edited model works; it does not run the intensive line-edit cycle (ylj-revision-and-editing).
 ---
 
 # Student-Editor Review (ylj-student-editor-review)
@@ -13,7 +13,7 @@ acceptance, and the source-pull; the multi-round line editing afterward is `ylj-
 ## When to trigger
 
 - You want to understand who evaluates the piece and on what criteria
-- You are a Yale Law student starting a **Note or Comment** (Notes Development process)
+- You are a Yale Law student starting a **Note or Comment** (Development Editor process)
 - An offer arrived and the source-pull / verification is beginning
 - You're unsure why a student-edited review differs from peer review
 
@@ -29,14 +29,18 @@ acceptance, and the source-pull; the multi-round line editing afterward is `ylj-
 
 ## The student-author path (Notes & Comments)
 
-- **Notes** (substantial student scholarship, first-time cap ~20,000 words incl. footnotes) and
-  **Comments** (shorter, first-time cap ~7,000 words) are written by **Yale Law students**, often with
-  **Notes Development Editors** who help shape the thesis and structure
-  (检索于 2026-06；以官网为准).
+- **Notes** (substantial student scholarship, first submission ≤ 20,000 words incl. footnotes; second ≤
+  22,500) and **Comments** (first submission 4,000–8,000 words) are written by **Yale Law students**. The
+  Committee does not review first submissions outside these limits (Volume 136 guidelines, 检索于
+  2026-12-27；以官网为准).
 - Notes/Comments are also reviewed **anonymously**; identity is revealed to the Committee only after
   acceptance.
-- If you are a Yale Law student, engage Notes Development early — the thesis-shaping help is part of the
-  model, not a sign of weakness.
+- **Notes / Comments Development Editors (NDE/CDE)** are available only to students who have **already
+  submitted, received a Feedback Letter, and want to resubmit**; assignment is first-come, first-served.
+  So submit at the earliest drop date you can. Before a first submission, the Empirical Scholarship
+  Editor's office hours are open for data-driven pieces.
+- Student submissions also need a **Statement of Originality** and are expected to be entirely the
+  student's own work; AI-generated passages or fabricated sources may lead to revocation and referral.
 
 ## The source-pull (what makes student editing distinctive)
 
@@ -68,7 +72,7 @@ novelty gaps to `ylj-preemption-check`, and source gaps to `ylj-footnotes-and-ci
 
 - [ ] Manuscript persuades anonymously (no reliance on author reputation)
 - [ ] Submitted as near-final, not a draft to be co-developed
-- [ ] (Students) Notes Development engaged early for a Note/Comment
+- [ ] (Students) Early drop date chosen; NDE/CDE requested after a Feedback Letter
 - [ ] Footnote apparatus complete and source-pull-ready before submission
 - [ ] Every cite verifiably supports its sentence (spot-checked the hard ones)
 
@@ -77,13 +81,13 @@ novelty gaps to `ylj-preemption-check`, and source gaps to `ylj-footnotes-and-ci
 - Expecting peer-review-style developmental rounds before a decision (YLJ decides on the finished piece)
 - Name-dropping or signaling prestige in an anonymized manuscript
 - Submitting with an incomplete apparatus, planning to "finish cites if accepted"
-- (Students) treating Notes Development help as optional or remedial
+- (Students) expecting a Development Editor before a first submission — they are assigned after a Feedback Letter
 - Sloppy paraphrase that will trip the source-pull integrity check
 
 ## Output format
 
 ```
-【Track】Article/Essay (anonymized read) or Note/Comment (student, Notes Development)
+【Track】Article/Essay (anonymized read) or Note/Comment (student, NDE/CDE after Feedback Letter)
 【Anonymized-ready】no reputation cues? Y/N
 【Editor-read packet】claim map + preemption ledger + Part map + source-risk register complete? Y/N
 【Source-pull-ready】apparatus complete + cites support sentences? Y/N

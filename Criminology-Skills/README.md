@@ -13,7 +13,8 @@ English | [简体中文](README.zh-CN.md)
 
 Agent skill stack for manuscripts targeted at **Criminology** — the **flagship, interdisciplinary
 journal of the American Society of Criminology (ASC)**, established in **1963** (as *Criminologica*,
-renamed in **1970**) and published **quarterly** by **Wiley**. *Criminology* publishes the leading
+renamed in **1970**) and published **quarterly**: by **Wiley** through 2026 and by **Taylor & Francis from
+January 2027**. *Criminology* publishes the leading
 scholarship on the **etiology, patterning, and control of crime and deviance**: criminological theory,
 criminal-career and life-course processes, victimization, neighborhoods and crime, deterrence and
 procedural justice, and the criminal-legal system — drawing on sociology, psychology, economics, and
@@ -39,23 +40,23 @@ credible **data-and-transparency** path.
 | Methods               | Quantitative, qualitative, mixed — judged on own terms                        | Do not force one template onto every paper                       |
 | Crime measurement     | Reported (**UCR/NIBRS**), victimization (**NCVS**), self-report differ        | State the construct; address the **dark figure**                 |
 | Life-course claims    | **Within- vs. between-person** change must be separated                       | Fixed-effects / hybrid models for developmental arguments        |
-| Publisher / owner     | **Wiley** / **American Society of Criminology**                               | Use the official online submission link from ASC/Wiley            |
+| Publisher / owner     | **Wiley** through 2026, **Taylor & Francis** from January 2027 / **American Society of Criminology** | Confirm on the ASC page where new papers go; Wiley's portal and rules are being retired |
 | Review model          | **Double anonymized**                                                         | Anonymized main document + separate title page                   |
 | Style                 | **A form of APA** (fall back to APA 6th); bias-free, person-first language    | Not Chicago; double-spaced; < 100-word author bios               |
 | Exclusivity           | **One journal at a time** — simultaneous submission not allowed               | Submission is a commitment to publish in *Criminology*           |
 | Sister journal        | Policy evaluation belongs at **Criminology & Public Policy**                  | Route program evaluations there, not here                        |
 
-Volatile specifics still change. The pack now encodes only source-backed current facts in
-[`resources/official-source-map.md`](resources/official-source-map.md): interim editor text, Wiley ACT
-review/OA/ORCID/preprint fields, and the Research Note track. It deliberately does **not** encode a
-word/page cap or abstract cap; use the live Wiley author-guidelines page at upload.
+**Publisher change.** The author rules in this pack are the Wiley-era rules (abstract under 200 words, at most
+12 footnotes, Research Notes 5,000 words). Taylor & Francis instructions for the journal could not be read on
+2026-12-27, so re-check every limit there before submitting in 2027. Sources and open questions are in
+[`resources/official-source-map.md`](resources/official-source-map.md).
 
 ### Article types
 
 - **Articles** — full original studies advancing criminological theory or measurement; the field's main format.
 - **Research Notes** — focused, self-contained contributions; *Criminology* hosts a distinct Research Note
-  track; the pack does not encode a numeric cap, so check the live Wiley Research Note description before
-  committing to the format.
+  track: strictly **5,000 words** including abstract, notes and references, and at most **two** figures or tables
+  combined.
 - **Replication / reappraisal** studies — re-examining or reproducing an influential published finding.
 
 ---
@@ -142,7 +143,7 @@ on `crim-research-design` + `crim-data-and-transparency`.
 ### Resources
 
 - [`resources/external_tools.md`](resources/external_tools.md) — crime & life-course data (UCR / NIBRS / NCVS / NACJD / Add Health / NLSY / PHDCN / Pathways) + R / Stata / Python (trajectory, survival, spatial) and CAQDAS
-- [`resources/official-source-map.md`](resources/official-source-map.md) — official ASC / Wiley URLs behind every encoded current fact
+- [`resources/official-source-map.md`](resources/official-source-map.md) — official ASC / publisher URLs behind every encoded current fact
 
 ---
 
@@ -150,7 +151,7 @@ on `crim-research-design` + `crim-data-and-transparency`.
 
 - It does not write a submittable manuscript for you
 - It does not simulate any specific editor's or reviewer's taste
-- It does not guess volatile metadata missing from official sources; live Wiley/ASC pages govern submission-day caps and portal behavior
+- It does not guess volatile metadata missing from official sources; live ASC/publisher pages govern submission-day caps and portal behavior
 - It does not decide whether your question makes a criminological contribution — that is the researcher's call
 
 ---
@@ -158,7 +159,8 @@ on `crim-research-design` + `crim-data-and-transparency`.
 ## Related
 
 - [awesome-journal-skills](https://github.com/brycewang-stanford/awesome-journal-skills) — Index of journal-specific skill packs
-- [Criminology (Wiley Online Library)](https://onlinelibrary.wiley.com/journal/17459125) — publisher home
+- [Criminology (Taylor & Francis Online)](https://www.tandfonline.com/journals/ucrm20) — publisher home from January 2027
+- [Criminology (Wiley Online Library)](https://onlinelibrary.wiley.com/journal/17459125) — publisher home through 2026
 - [Criminology at ASC](https://asc41.org/publications/criminology-an-interdisciplinary-journal/) — owner, scope, editors
 
 ---

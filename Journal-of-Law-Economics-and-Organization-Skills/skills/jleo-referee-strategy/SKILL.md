@@ -33,7 +33,7 @@ JLEO referees are drawn from the institutional and organizational economics and 
 
 1. **Triage by severity.** Separate fatal objections (identification, contribution) from fixable ones (an extra robustness table). Fix the fatal ones before submitting; do not gamble that the referee will miss them.
 2. **Pre-empt in the text, not just in your head.** For each anticipated objection, put the defense where the referee will look — a paragraph, a robustness table, a footnote — so the report can say "the authors already address this."
-3. **Use the cover letter for honest limitations.** Flag a known limitation transparently rather than hoping it goes unnoticed; institutional referees respect candor and punish concealment.
+3. **Use the cover letter for honest limitations.** Notify the editor at submission if the data are proprietary or confidential — the data policy asks for this up front. Flag a known limitation transparently rather than hoping it goes unnoticed; institutional referees respect candor and punish concealment.
 4. **Suggest reviewers who know the tradition.** If the system allows suggestions, name scholars in the relevant TCE/PPE conversation who will read the mechanism charitably and competently — and note conflicts to avoid.
 5. **Decide the sibling-boundary defense in advance.** Have a one-paragraph answer to "why JLEO and not JLE/Org Science" ready, because a referee may raise it as a desk-level concern.
 

@@ -41,4 +41,4 @@ you would use for ISCA, MICRO, or ASPLOS.
    [`code/README.md`](code/README.md).
 3. Benchmark against [`exemplars/library.md`](exemplars/library.md), then confirm
    current official rules in [`official-source-map.md`](official-source-map.md) and
-   [`external_tools.md`](external_tools.md) before the July gate.
+   [`external_tools.md`](external_tools.md) before the submission gate.

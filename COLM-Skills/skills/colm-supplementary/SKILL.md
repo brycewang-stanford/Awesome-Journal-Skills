@@ -97,8 +97,8 @@ and a renumbered revision breaks every pointer in the discussion thread.
   reads as evasion.
 - Data whose license or ToS forbids redistribution — describe it and state the
   restriction instead (`colm-artifact-evaluation`).
-- 待核实: no supplementary size cap was verifiable for 2026; check the OpenReview
-  form's actual limits rather than assuming.
+- More than the cap: the 2026 author guide allows code and data as **one zipped file of at
+  most 50 MB**, or an anonymous download URL. Recheck the limit for 2027.
 
 ## Timing note for the 2026-style calendar
 
@@ -117,5 +117,5 @@ will be tired and have eighteen days.
 [Prompt appendix] verbatim + system prompts ▢   [Tried-ledger] ▢   [Contamination appendix] ▢
 [Anonymity scan] clean / hits: <files>
 [Pointer integrity] all anchors resolve / dangling: <refs>
-[Package] built via clean export ▢  size: <n> MB (cap 待核实)
+[Package] built via clean export ▢  size: <n> MB (2026 cap: 50 MB)
 ```

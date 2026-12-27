@@ -14,7 +14,7 @@ description: Use when systematically gathering, reading, and synthesizing a larg
 
 ## Coverage discipline: read the field, not a convenience sample
 
-A JEL survey's credibility rests on the reader's belief that you read **everything that matters**. Build coverage systematically rather than from memory:
+A JEL survey's credibility rests on the reader's belief that you read **everything that matters**. Build coverage systematically rather than from memory. This is about what you *read*: JEL asks for selective coverage in the article itself and says citing every paper in an area is not necessary.
 
 1. **Seed set.** Start from the proposal's key references and the field's canonical pieces.
 2. **Forward + backward snowball.** Backward: every paper's reference list. Forward: who cites the seeds (Google Scholar / Scopus citation counts). Iterate until new searches stop turning up unseen important work (*saturation*).

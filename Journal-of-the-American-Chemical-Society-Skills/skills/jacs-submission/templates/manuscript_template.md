@@ -2,8 +2,8 @@
 
 A structural skeleton for a JACS Article or Communication plus the Supporting
 Information. Adapt section depth to the format; verify current formatting and
-limits on the JACS author page. Use the ACS Word/LaTeX template for the real
-submission.
+limits on the JACS author page. The ACS Word/LaTeX template is strongly
+encouraged for the real submission but not required.
 
 ---
 
@@ -18,20 +18,23 @@ submission.
 > 1. Department, Institution, City, Country
 > 2. Department, Institution, City, Country
 > *Corresponding author: email@institution.edu
-> ORCID: list for each author as required
+> (Do not type ORCID iDs here; ACS takes them from the linked portal profile.)
 
 ## Abstract
 
 > Problem → advance → key quantitative evidence → significance. Include at least
-> one hard number (yield, ee, TON, rate, λmax, R-factor). A few sentences.
+> one hard number (yield, ee, TON, rate, λmax, R-factor). Should not exceed about 250 words (Article and Communication).
 
 ## TOC / Abstract Graphic
 
-> Single graphic encoding the central advance (per ACS size/content rules).
+> Single graphic encoding the central advance (≤3.25 in × 1.75 in;
+> last page of the file, labelled "For Table of Contents Only"; no AI-generated imagery).
 
 ---
 
 ## Main Text
+
+> Headings below are for an **Article**. A **Communication** has no section headings.
 
 ### Introduction
 
@@ -61,19 +64,22 @@ submission.
 
 ### Associated Content
 
-- Supporting Information statement; data availability statement.
+- Supporting Information description (contents and file type of each file), placed before the
+  Acknowledgment; data availability statement if used (strongly encouraged by ACS).
 
 ### Author Information
 
-- Corresponding author, ORCIDs, author contributions, notes (conflicts).
+- Corresponding author; equal-authorship note if needed (itemized author contributions are not
+  permitted); notes (conflicts, as entered at submission).
 
 ### Acknowledgments
 
-- Funding and facilities (kept out of double-blind text if applicable).
+- All funding sources with grant numbers (also entered in the Funder Registry Tool); facilities.
+- Generative-AI use, if any: tool and version, purpose, portions affected.
 
 ### References
 
-- ACS numbered style, in citation order, abbreviated journal titles.
+- ACS numbered style, in citation order, article titles included, abbreviated journal titles.
 
 ---
 
@@ -122,4 +128,6 @@ For each new compound (by bold number):
 - Compound numbers in **bold**; the same number always means the same structure.
 - SI units, italic variables (J, k, T), spaces between number and unit.
 - Figure/scheme count disciplined; full data in SI, not the main text.
-- Communication: keep the main text concise; full proof lives in the SI.
+- Communication: ≤2200 words (abstract through main text, captions included, references excluded);
+  full proof lives in the SI.
+- Article: norm of 8–10 journal pages.

@@ -39,6 +39,7 @@ JLEO editors and referees come from the institutional and organizational economi
 - **Lead each reply with the action, not the argument.** "We have added X (Table 3)" before "we believe the original was adequate."
 - **Concede where right; defend with evidence where not.** A defended point needs a new exhibit or a citation, not just rhetoric. Never claim a change you did not make.
 - **Keep the institutional framing consistent.** If you reframe the mechanism for one referee, propagate it through the abstract, intro, and the other referee's reply so the paper reads coherently.
+- **No second fee.** Invited revisions carry no submission fee (检索于 2026-12-27；以官网为准).
 - **Summarize the major changes up front** in a cover letter to the editor, mapped to the binding concerns.
 
 ## Checklist

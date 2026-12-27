@@ -1,6 +1,6 @@
 ---
 name: molcell-data
-description: Use to build Molecular Cell's data and code deposition plan and the Data and Code Availability statement inside STAR Methods Resource Availability — approved repositories (GEO, PDB/EMDB, PRIDE), accessions/DOIs at submission, and Cell Press's standardized availability format with Mendeley Data as Elsevier's default.
+description: Use to build Molecular Cell's data and code deposition plan and the Data and Code Availability statement in the main-text Resource Availability section — approved repositories (GEO, PDB/EMDB, PRIDE), accessions/DOIs before acceptance, and Cell Press's standardized availability format with Mendeley Data as Elsevier's default.
 ---
 
 # Data & Code Availability (molcell-data)
@@ -10,11 +10,11 @@ description: Use to build Molecular Cell's data and code deposition plan and the
 - There is no Data and Code Availability statement, or it says "available on request."
 - Sequencing / structures / proteomics / datasets are not deposited or lack accessions.
 - Custom analysis code is not in a public, archived repository.
-- You need to draft the standardized statement for STAR Methods Resource Availability.
+- You need to draft the standardized statement for the Resource Availability section.
 
 ## Where the statement lives
 
-Molecular Cell's **Data and Code Availability** statement is a required subsection of **Resource Availability** inside **STAR Methods** (see `molcell-star-methods`) — not a free-floating paragraph. Datasets deposited for *this paper* must also appear in the **Key Resources Table** under "Deposited Data."
+Molecular Cell's **Data and Code Availability** statement is a required subsection of **Resource Availability**, a main-text section between the Discussion and the Acknowledgments (see `molcell-star-methods`). It is no longer placed inside STAR Methods. Datasets deposited for *this paper* must also appear in the **Key Resources Table** under "Deposited Data."
 
 ## Deposit in approved repositories (with accession/DOI)
 
@@ -34,8 +34,8 @@ Molecular Cell's **Data and Code Availability** statement is a required subsecti
 
 > **Mendeley Data is Elsevier's default repository** for datasets without a dedicated community repository. Prefer a community repository (GEO, PDB/EMDB, PRIDE) when one exists for the data type — Molecular Cell's molecular focus means most primary data have one.
 
-- Obtain **accession numbers / DOIs before submission**; reviewers and editors expect them in hand, and for structures they will check map-model fit against the deposited entry.
-- Code that reproduces the analysis must be **public and archived** (a citable DOI via Zenodo) — a bare GitHub link is not durable.
+- Cell Press requires standardized datasets to be deposited **before acceptance**, with accession numbers in the published paper and public access by publication. Obtaining **accession numbers / DOIs before submission** is still good practice: reviewers may ask, and for structures they will check map-model fit against the deposited entry.
+- Original code must be deposited in a repository that mints DOIs, or included in the supplement, **before acceptance** (e.g., Zenodo) — a bare GitHub link is not durable.
 
 ## Cell Press Data and Code Availability format
 
@@ -89,6 +89,6 @@ Each item must be addressed even if the answer is "this paper does not report…
 - **Do not** deposit a structure model without its map/structure factors.
 - **Do not** link only to a personal/lab website — use an archival repository with a DOI.
 - **Do not** forget to mirror accessions into the Key Resources Table.
-- **Do not** submit without accession numbers/DOIs in hand.
+- **Do not** leave deposition until after acceptance; it is a condition of acceptance.
 
 > Confirm repository requirements and the exact availability wording against current Cell Press / STAR Methods guidelines.

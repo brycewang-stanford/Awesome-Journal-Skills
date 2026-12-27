@@ -11,6 +11,12 @@ is **voluntary, post-acceptance, and run on a separate HotCRP**
 Artifact Review and Badging policy the ACM-touched siblings use. Package for the IEEE
 pipeline and for an evaluator who has never seen your infrastructure.
 
+For HPCA 2027 (read 2026-12-27) artifacts were due **December 7, 2026** on
+`hpca2027ae.hotcrp.com`, with decisions on January 11, 2027. A paper undergoing AE must
+carry an **Artifact Appendix of at most 2 pages**, free of charge, in the camera-ready.
+The open-research badge needs the artifact in an archival repository, not only on GitHub.
+A Distinguished Artifact Award is offered.
+
 ## Scope the reproducibility tiers
 
 Not every claim can be reproduced cheaply. Decide, per headline result, what an

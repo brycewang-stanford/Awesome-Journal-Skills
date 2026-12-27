@@ -19,12 +19,12 @@
 
 | 工具 | 用途 |
 |---|---|
-| 本刊官方 Word/LaTeX 模板 | 唯一正式排版依据（从投稿系统获取） |
-| LaTeX + BibTeX/BibLaTeX | 公式与参考文献排版，配 GB/T 7714 样式 |
+| 本刊 Word 投稿模版 / 录用稿件修改模版 | 官网下载中心 https://www.ejournal.org.cn/cn/newsInfo/6274/0 ；投稿模版建议使用、非强制 |
+| Word（.doc/.docx） | 投稿必须交 Word 源文件和转换的 PDF；未见 LaTeX 模板 |
 | 公式编辑器（LaTeX/MathType） | 公式排版，避免截图 |
 | 三线表工具 | 规范表格 |
 
-参考文献务必按 **GB/T 7714 顺序编码制**，中英文著录统一（见 `aes-writing-style`）。
+参考文献投稿时不限格式，录用后按 **GB/T 7714-2015** 重新规范（见 `aes-writing-style`）。
 
 ## 三、可复现与制品
 
@@ -45,7 +45,8 @@
 
 ## 五、投稿与流程管理
 
-- 本刊在线投稿系统（ejournal.org.cn）：注册、上传、缴评审费、查状态。
+- 现行投审稿系统（2025-09-29 起）：https://www.scicloudcenter.com/dzxb/login/index ，也可从官网 https://www.ejournal.org.cn/ 进入。
+- 撤稿、申诉：通讯作者发邮件至 new@ejournal.org.cn，抄送全体合作者。
 - 投稿档案目录（本地）：稿件各版本、修改说明、审稿意见、往来邮件、缴费凭证（见 `aes-workflow`）。
 
 所有工具仅为辅助，最终格式与流程以《电子学报》(Acta Electronica Sinica, AES) 官方规定为准。

@@ -84,7 +84,7 @@ page count. Reviewers can smell a template. Write it like a technical section:
 
 ## Compression without loss
 
-The 9-page inclusive budget (2026 anchor; see `wsdm-supplementary` for the
+The 9-page inclusive budget (2026 and 2027; see `wsdm-supplementary` for the
 arithmetic) rewards specific habits:
 
 - One idea per paragraph; delete paragraph-final summary sentences that repeat

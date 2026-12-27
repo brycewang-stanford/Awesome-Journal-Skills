@@ -7,16 +7,16 @@ description: Use when deciding which revacc-* sub-skill to invoke next, or when 
 
 ## Overview
 
-This is the router. It tells you **which revacc-* skill to use at the current stage** of a manuscript aimed at *Review of Accounting Studies* (RAST) — the **Springer** top-tier accounting journal edited by Paul Fischer (待核实; 检索于 2026-06；以官网为准). RAST sits squarely in financial accounting and reporting: disclosure, earnings quality and management, valuation and capital markets, analysts and forecasting, audit, taxation, and the economic consequences of accounting. Crucially, RAST publishes **three method lanes side by side** — empirical archival, **analytical (modeling)**, and some experimental work — and is known for methodological rigor with a relatively fast, well-run process.
+This is the router. It tells you **which revacc-* skill to use at the current stage** of a manuscript aimed at *Review of Accounting Studies* (RAST) — the **Springer** top-tier accounting journal led by Managing Editor Lakshmanan (Shiva) Shivakumar of London Business School (re-verified 2026-12-27). RAST sits squarely in financial accounting and reporting: disclosure, earnings quality and management, valuation and capital markets, analysts and forecasting, audit, taxation, and the economic consequences of accounting. Crucially, RAST publishes **three method lanes side by side** — empirical archival, **analytical (modeling)**, and some experimental work — and is known for methodological rigor with a relatively fast, well-run process.
 
-Default assumption: unless the user says otherwise, treat the target as RAST. Operational tells that you are at RAST and not a sibling or a generic top journal: submission runs through **Editorial Manager** (Springer), with a **submission fee of USD $500 payable within 7 days or the paper is withdrawn** (待核实; 检索于 2026-06); review is **double-blind**; the journal advertises **prompt turnaround and an explicit tradition of making an accept/reject decision on the first round for most manuscripts** (rather than many R&R cycles); abstracts run roughly **150–250 words** (待核实); and there is a recurring **RAST Conference** whose accepted papers feed a **conference issue** while all conference submissions are also considered for the regular journal. Re-verify volatile specifics on the official Springer page.
+Default assumption: unless the user says otherwise, treat the target as RAST. Operational tells that you are at RAST and not a sibling or a generic top journal: submission runs through **Editorial Manager** (Springer), with a **submission fee of USD $500 payable within 7 days or the paper is removed from consideration**; review is **double-blind**; the journal advertises **prompt turnaround and early accept-reject commitments** (most *accepted* papers get that decision on the initial submission or first revision); abstracts are capped at **150 words**; and there is an annual **RAST Conference**. Facts re-verified 2026-12-27; re-check volatile specifics on the official Springer page.
 
 ## When to trigger
 
 - The user asks "what should I do next?" with a half-built RAST manuscript
 - A draft's current bottleneck — fit, model, identification, evidence, exhibits, prose — is unclear
 - Work is ping-ponging between modeling/estimation, framing, writing, and the response letter
-- A RAST decision letter arrived (often a terse first-round accept/reject) and the user must decide whether to rebut, revise, or redirect
+- A RAST decision letter arrived (sometimes a terse early reject) and the user must decide whether to rebut, revise, or redirect
 
 ## Routing table
 
@@ -31,7 +31,7 @@ Default assumption: unless the user says otherwise, treat the target as RAST. Op
 | Exhibits are dense, off house style, or do not answer the question | `revacc-tables-figures` |
 | Prose buries the result; intro/abstract do not land | `revacc-writing-style` |
 | Ready to submit via Editorial Manager; need a preflight and the fee/anonymization check | `revacc-submission` |
-| Want to understand RAST's first-round-decision norm, conference path, or timeline | `revacc-review-process` |
+| Want to understand RAST's early accept-reject policy, conference path, or timeline | `revacc-review-process` |
 | Received an R&R (rarer at RAST); need a response-letter strategy | `revacc-rebuttal` |
 
 ## Default order
@@ -45,7 +45,7 @@ Default assumption: unless the user says otherwise, treat the target as RAST. Op
 7. `revacc-tables-figures` — finalize main exhibits in accounting house style
 8. `revacc-writing-style` — full-manuscript prose polish (abstract + intro last)
 9. `revacc-submission` — Editorial Manager preflight (anonymization, fee, files)
-10. `revacc-review-process` — calibrate expectations for the first-round-decision model
+10. `revacc-review-process` — calibrate expectations for the early accept-reject policy
 11. `revacc-rebuttal` — after an R&R, revise then draft the response
 
 > `revacc-tables-figures` and `revacc-writing-style` are **late-stage polish**. Do not invoke them while identification, the model, or the contribution is still unsettled.
@@ -63,7 +63,7 @@ RAST's three lanes have different first bottlenecks. Read the archetype, then en
 
 ## Difference vs. the AAA/Chicago/Elsevier family
 
-- **RAST** is the **Springer** top accounting outlet that explicitly welcomes **both archival and analytical** work, with a fast first-round-decision culture and the RAST Conference path.
+- **RAST** is the **Springer** top accounting outlet that explicitly welcomes **both archival and analytical** work, with a policy of early accept-reject decisions and the RAST Conference path.
 - **TAR** (The Accounting Review, AAA) is method-agnostic and contribution-first but archival-dominated; **JAR** (Chicago Booth/Wiley) prizes identification and posts a data-and-code package; **JAE** (Elsevier) leans economics-of-accounting with an archival house style and the JAE data archive; **CAR** (CPA Canada/Wiley) is broad and methodologically catholic. If your study is purely a methods demonstration with no accounting payoff, RAST is the wrong venue.
 
 ## Worked routing example (illustrative)
@@ -75,7 +75,7 @@ A user says: "My analytical disclosure model solves, but a referee says the equi
 - Treating RAST as **archival-only** and shoehorning an analytical paper through an empirical chain (or vice versa)
 - Treating RAST like TAR, JAR, JAE, or CAR — different owners, portals, data policies, and decision cultures
 - Polishing prose or exhibits before identification, the model, and the contribution are stable
-- Assuming many R&R rounds: RAST's first-round-decision norm raises the bar on the *initial* submission
+- Assuming many R&R rounds: RAST's early accept-reject policy raises the bar on the *initial* submission
 
 ## Output format
 

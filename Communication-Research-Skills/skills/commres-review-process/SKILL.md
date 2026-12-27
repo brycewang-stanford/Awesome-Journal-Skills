@@ -1,6 +1,6 @@
 ---
 name: commres-review-process
-description: Use to understand how Communication Research (CR) evaluates a manuscript — double-anonymized review, editorial screening for quantitative/theory fit, external review, and the requirement that two independent positive reviews back a Revise or Accept decision. Sets expectations and shapes the paper to survive review; it does not contact editors.
+description: Use to understand how Communication Research (CR) evaluates a manuscript — double-anonymized review, editorial screening for quantitative/theory fit, external review, and the requirement that two independent reviews back a Revise or Accept decision. Sets expectations and shapes the paper to survive review; it does not contact editors.
 ---
 
 # Review Process (commres-review-process)
@@ -26,15 +26,15 @@ methodological rigor.
    full review. CR screens for a **tested communication mechanism**, not a platform description.
 3. **External review.** Manuscripts that pass go to expert referees under the double-anonymized model.
 4. **Two independent reviews to advance.** CR requires **two independent reviews** to back a **Revise
-   or Accept** decision (检索于 2026-06；以官网为准) — a single enthusiastic reviewer is not enough, so
+   or Accept** decision (检索于 2026-12-27；以官网为准) — a single enthusiastic reviewer is not enough, so
    the paper must satisfy more than one expert at once.
 5. **Decision categories**: typically **reject**, **revise and resubmit** (major or minor), or
-   **accept** — the final call is the editor's, weighing the reviews.
+   **accept** — the final call is the Co-editors', weighing the reviews.
 
 ## Open practices in review
 
-- A **data-availability statement** is expected; **preregistration** (if any) should be noted in the
-  cover letter; **open-materials/data** claims must be deposited to be credited (see
+- A **data-availability statement** is encouraged and belongs on the title page; **preregistration**
+  (if any) should be noted in the cover letter; **open-materials/data** claims must be deposited to be credited (see
   `commres-transparency-and-data`).
 
 ## Shape the paper to pass
@@ -53,8 +53,10 @@ methodological rigor.
 | Editorial fit/rigor screen | handling editor / EIC | qualitative for the venue, descriptive, atheoretical, weak measurement | front-loading a tested mechanism + valid measures |
 | External expert review | independent referees (≥2 to advance) | weak theory advance, shaky measurement, no mechanism, CMV/confound | answering each referee's strongest objection in the design |
 
-The fit screen is fast; external review is slow and substantive. Referee count, decision wording, and
-timeline are volatile — **confirm against the journal's current submission guidelines (待核实)**.
+The fit screen is fast; external review is slow and substantive. The two-review
+minimum was re-verified 2026-12-27. SAGE's product page says a paper sent to review is "typically
+completed in eight to ten weeks" (older text, archived 2025-12-19; treat as indicative). The guidelines
+page states neither a timeline nor the decision wording (待核实).
 
 ## Worked micro-example: reading a "major revisions" signal (illustrative)
 
@@ -62,15 +64,16 @@ A "major revisions" letter says "the framing effect is plausible but the mediati
 This is an **external-review** objection (the tested mechanism), not a fit screen-out — the editor
 already judged the topic and design CR-relevant. The path is a sharper mediation test (manipulate or
 better-measure the mediator; report bootstrap CIs), not more covariates. Reading it as a call for
-controls is the classic misread that loses a winnable R&R — and because CR needs **two** reviewers on
-side, you must convince the skeptical second reviewer, not only the encouraging first.
+controls is the classic misread that loses a winnable R&R — and because CR needs **two** reviews before
+a Revise or Accept, plan to convince the skeptical second reviewer, not only the encouraging first. (The
+rule is about the number of reviews; it does not say both must be positive.)
 
 ## Anti-patterns
 
 - Submitting a qualitative or descriptive paper to a quantitative venue (fit screen-out)
 - Ignoring measurement-validity or common-method-variance concerns reviewers will raise
 - Expecting acceptance without revision — most accepted papers go through at least one R&R
-- Satisfying one reviewer while ignoring the second (CR needs two on side to advance)
+- Satisfying one reviewer while ignoring the second (CR needs two reviews to advance)
 - Leaving identifiers in supplemental materials (breaks double-anonymization)
 
 ## Review-risk pass for Communication Research

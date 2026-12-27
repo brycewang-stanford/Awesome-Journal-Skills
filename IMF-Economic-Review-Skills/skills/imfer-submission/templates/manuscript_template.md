@@ -6,7 +6,7 @@ A concise title naming the mechanism or contribution.
 
 ## Abstract
 
-State the question, design or review frame, key finding, and implication. Re-check any journal-specific word limit.
+State the question, design or review frame, key finding, and implication. Set it in italics and follow it with the JEL codes; the journal states no abstract word limit.
 
 ## 1. Introduction
 

@@ -1,13 +1,22 @@
 ---
 name: ipsn-author-response
-description: Use when drafting an IPSN-lineage rebuttal, covering the double-blind response to sensor-systems reviewers on ground truth, baseline fairness, deployment realism, energy accounting, and simulation-vs-real-hardware doubts, without leaking identity and without promising experiments not yet run.
+description: Use when answering reviews of an IPSN-lineage paper, now mainly the SenSys "Response to Reviewers" for a second-deadline resubmission (or a rebuttal if the live call offers one), covering the double-blind response to sensor-systems reviewers on ground truth, baseline fairness, deployment realism, energy accounting, and simulation-vs-real-hardware doubts, without leaking identity and without promising experiments not yet run.
 ---
 
 # IPSN Author Response
 
-Use this after IPSN-lineage reviews are released. IPSN is conference-style: a short, decision-focused
-**rebuttal** (verify the window and format on the current successor call), not a journal-style
-revise-and-resubmit letter. The rebuttal must stay **double-blind** — no author names, institutions,
+Use this after IPSN-lineage reviews are released. First check which channel exists. **SenSys 2027 lists
+no rebuttal stage** (call read 2026-12-27). Its response document is the **"Response to Reviewers"** that
+must accompany a first-deadline reject resubmitted at the second deadline:
+
+- at the **end of the paper as an appendix**, same two-column format, **at most 4 pages**;
+- first the title and paper number of the original submission, then short bullets on the main
+  improvements, then each concern, the reviewer(s) who raised it, and how it is addressed;
+- missing, or attached to a substantially unchanged paper: desk reject.
+
+Here the revision may and should contain new experiments. The rebuttal advice below applies if a later
+edition adds a rebuttal (IPSN had a short one, by invitation, in 2018 and 2019), and its triage applies to both. Any response
+must stay **double-blind** — no author names, institutions,
 lab-named testbeds, or identity-revealing dataset/firmware links — and it must answer on the axes a
 sensor-systems reviewer actually raised.
 
@@ -16,8 +25,8 @@ sensor-systems reviewer actually raised.
 - Answer what affects the decision: **evidence realism** (simulation vs real hardware), **soundness**
   of the method/platform, **baseline fairness**, **ground-truth validity**, **deployment honesty**,
   and **energy/latency accounting**.
-- Use evidence that already exists or a number you can compute from data you already have — never a
-  vague promise to run an experiment.
+- In a rebuttal, use evidence that already exists or a number you can compute from data you already
+  have. In a Response to Reviewers, run the experiment and report it. Never promise one vaguely.
 - Correct factual misreadings first; a reviewer who misread an energy table or a yield number is
   often persuadable.
 - Keep every word anonymous. Do not name your board, testbed, institution, or a resolvable dataset
@@ -48,7 +57,7 @@ window.
 | "Energy is estimated, not measured" | Accounting doubt | Point to the instrumented-rail measurement and conditions; if only estimated, say so and bound it |
 | "Deployment numbers look idealized" | Honesty doubt | Report yield, sync error, and failures as measured; do not sand off the losses |
 | "Ground truth is circular / weak" | Construct doubt | Name the independent reference and its error; state the residual limit |
-| "Wrong track / out of scope" | Track or venue mismatch | Clarify the primary contribution's track; hard to fully fix in rebuttal |
+| "Out of scope" | Framing or venue mismatch | Clarify the primary contribution; hard to fully fix in a response |
 
 ## Anonymity in the rebuttal (easy to slip)
 
@@ -63,13 +72,13 @@ window.
 - Respond to the criterion the reviewer actually raised, not the one you would rather defend.
 - The PC discussion decides; write the rebuttal as evidence for an advocate, and let the measured
   evidence already in the paper carry the argument.
-- IPSN is not a Major-Revision venue: there is usually no guaranteed second read, so a rebuttal that
-  promises future experiments rarely helps. Confirm the current mechanics on the successor call.
+- This is not a Major-Revision venue: SenSys re-reviews a resubmission as a new submission, with no
+  promise of the same reviewers. A response that promises future experiments rarely helps.
 
 ## Output format
 
 ```text
-[Turn] rebuttal (conference-style; confirm window/format on the current call)
+[Turn] Response to Reviewers appendix (≤4 pages) / rebuttal, if the live call has one
 [Priority issue] <reviewer concern>
 [Decision dimension] evidence-realism / soundness / baseline / ground-truth / deployment-honesty / energy
 [Answer] <where the answer lives in paper/artifact, or the honest concession + scope>

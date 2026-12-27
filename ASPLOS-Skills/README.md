@@ -10,13 +10,12 @@ simulators, FPGAs, and real silicon, surviving the two-page rapid-review screen,
 navigating the two-deadline cycle with its Major Revision channel, and converting
 acceptance into a badged, artifact-backed ACM publication.
 
-Official basis checked on **2026-07-08**: the ASPLOS 2027 Call for Papers, the
-conference hub with the 2027 timeline, the April-cycle HotCRP deadline page, the
-artifact-evaluation pages, the ACM DL proceedings for the 30th and 31st editions,
-and the SIGARCH/SIGPLAN/SIGOPS Influential Paper Award pages. Direct fetches of
-`asplos-conference.org`, HotCRP, and dblp were blocked in the verification
-environment, so official pages were read via search-engine renderings of the exact
-URLs and cross-checked against the ACM Digital Library and SIGARCH postings; the
+Official basis re-verified on **2026-12-27** by reading the live pages directly: the
+ASPLOS 2027 Call for Papers, committees, both HotCRP sites, the artifact-evaluation
+pages, and the ASPLOS 2025 and 2026 calls. The ACM DL proceedings pages for the 30th
+and 31st editions were last checked on 2026-07-08 through search renderings (ACM DL
+refuses automated reads). **Both ASPLOS 2027 gates have closed and no ASPLOS 2028 call
+is published yet**, so the rules here are the 2027 rules. The
 full trail, including everything still marked 待核实, is in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
@@ -25,14 +24,15 @@ full trail, including everything still marked 待核实, is in
 These 2027-cycle mechanics drive most of the advice in the skills — and most of the
 mistakes made by authors arriving from single-community venues:
 
-- **The intersection is the admission ticket.** ASPLOS wants work in operating
-  systems, programming languages, computer architecture, *and their intersection* —
-  and its rapid-review round explicitly prioritizes intersection work. A clean
+- **Four pillars, intersection first.** The 2027 CFP judges how a paper advances
+  architecture, operating systems, programming languages, or an entirely new domain
+  tied to one of them, and its rapid-review round prioritizes intersection work. A
+  single-pillar paper is welcome only with breakthrough results; an ordinary
   single-community paper belongs at ISCA/MICRO, PLDI/POPL, or SOSP/OSDI instead.
-- **Two deadlines per edition, not one and not three.** ASPLOS 2027 accepts papers
-  on April 15, 2026 and September 9, 2026 (both AoE, no abstract deadline),
-  replacing the recent three-round model. As of this pack's check date the April
-  round's author-response window (July 6-9, 2026) was literally in progress.
+- **Two deadlines, and a rejection skips the next one.** ASPLOS 2027 took papers
+  on April 15 and September 9, 2026 (both AoE, no abstract deadline); 2025 had three
+  rounds, 2026 two. A rejected paper may not go to the next cycle, and each author
+  may be on at most 4 submissions per cycle.
 - **A two-page rapid review.** The first screening round reads only the first two
   pages of each submission, double-blind, and a majority of submissions may not
   advance past it. Pages 1-2 are a survival organ, engineered separately.
@@ -40,8 +40,8 @@ mistakes made by authors arriving from single-community venues:
   revision channel: resubmit at the camera-ready deadline six weeks after
   notification, and the revision itself counts as a submission on record.
 - **Rebuttals have an attention budget.** No hard word cap, but reviewers are not
-  expected to read beyond 800 words, and the CFP scopes rebuttals to correcting
-  factual errors and answering questions.
+  expected to read beyond 800 words. The CFP scopes rebuttals to correcting
+  factual errors and answering questions, and allows new data that does so.
 - **Citation rules with teeth.** References (excluded from the 11-page limit) must
   give every co-author's full first and last name — no "et al." — with hyperlinked
   citation numbers and DOIs per entry.
@@ -55,7 +55,7 @@ mistakes made by authors arriving from single-community venues:
 | Skill | What it does |
 | --- | --- |
 | [`asplos-topic-selection`](skills/asplos-topic-selection/SKILL.md) | Apply the cross-layer deletion test and route between ASPLOS, ISCA/MICRO/HPCA, PLDI/POPL, SOSP/OSDI/EuroSys, SC, and MLSys; pick a deadline by evidence maturity. |
-| [`asplos-workflow`](skills/asplos-workflow/SKILL.md) | Run the two-gate 2027 calendar with owners per risk, a September-9 countdown, and branch plans for accept, revision, and both reject types. |
+| [`asplos-workflow`](skills/asplos-workflow/SKILL.md) | Run the two-gate 2027 calendar with owners per risk, a worked September-gate countdown, and branch plans for accept, revision, and both reject types. |
 | [`asplos-writing-style`](skills/asplos-writing-style/SKILL.md) | Engineer pages 1-2 for the rapid review, distill the one-sentence cross-layer insight, structure per-layer mechanism sections, budget figures inside 11 pages. |
 | [`asplos-related-work`](skills/asplos-related-work/SKILL.md) | Cover five literature lanes across three communities, differentiate on boundary placement, and handle own-work/arXiv material under the 2027 double-blind rules. |
 | [`asplos-experiments`](skills/asplos-experiments/SKILL.md) | Match claims to instruments — silicon, FPGA, simulator — with cycle-accuracy caveats, strong tuned baselines, per-layer ablations, and honest adverse results. |
@@ -64,14 +64,14 @@ mistakes made by authors arriving from single-community venues:
 | [`asplos-artifact-evaluation`](skills/asplos-artifact-evaluation/SKILL.md) | Build the `ae.tex` Artifact Appendix, target the three badges, lay out an evaluator-navigable package, and plan mitigations for hardware-dependent claims. |
 | [`asplos-submission`](skills/asplos-submission/SKILL.md) | Final pre-upload audit: 11-page geometry, mandatory template, full-name/DOI citations, anonymity sweep, GenAI disclosure, HotCRP completion before AoE. |
 | [`asplos-review-process`](skills/asplos-review-process/SKILL.md) | Model the staged pipeline — rapid screen, full review, response, Accept/Major Revision/Reject — and where author leverage exists at each stage. |
-| [`asplos-author-response`](skills/asplos-author-response/SKILL.md) | Triage reviews into the CFP's sanctioned buckets, budget for 800 read words, argue only from submitted evidence, and negotiate revision terms. |
+| [`asplos-author-response`](skills/asplos-author-response/SKILL.md) | Triage reviews into the CFP's sanctioned buckets, budget for 800 read words, add new data only against a named reviewer point, and negotiate revision terms. |
 | [`asplos-camera-ready`](skills/asplos-camera-ready/SKILL.md) | Convert the decision into a publishable ACM paper in six weeks: de-anonymization diff, rights forms, change notes for revisions, badge and artifact integration. |
 
 ## Resources
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Ten official sources with URLs and 2026-07-08 access dates; verified 2027-cycle facts; the explicit 待核实 list; the gateway access-method note. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Official sources with URLs and per-source access dates (re-verified 2026-12-27); verified 2027-cycle facts; the explicit 待核实 list; the machine-readable rules block. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces plus five author-side verification passes (geometry, citations, anonymity, two-page, HotCRP status). |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Five Influential-Paper-Award-verified ASPLOS papers as contribution shapes, each with a self-check question and a venue-attribution guard. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional CXL-tiering abstract and introduction rebuilt to survive the two-page rapid review, before → after, mapped to skill rules. |
@@ -93,7 +93,7 @@ instruction file whose frontmatter `description` tells an agent when to trigger 
 Typical invocations:
 
 - "Is this accelerator paper ASPLOS or ISCA?" → `asplos-topic-selection`
-- "Red-team my first two pages before the September deadline" → `asplos-writing-style`
+- "Red-team my first two pages before the deadline" → `asplos-writing-style`
 - "We got a Major Revision — plan the six weeks" → `asplos-review-process` + `asplos-camera-ready`
 - "Package the gem5 experiments for artifact evaluation" → `asplos-artifact-evaluation`
 
@@ -127,25 +127,29 @@ ASPLOS-Skills/
 - April cycle: response July 6-9, 2026; notification July 27, 2026. September
   cycle: response December 1-4, 2026; notification December 21, 2026.
 - Format: ≤ **11 pages** single-spaced two-column including all text, figures,
-  tables, and footnotes; references excluded and unlimited; mandatory LaTeX
-  template; appendices allowed but reviewers neither required nor encouraged to
-  read them.
+  tables, and footnotes; references (unlimited), appendices, and a GenAI-disclosure
+  acknowledgment excluded; mandatory ACM `acmart` `sigplan` template at 10pt;
+  reviewers neither required nor encouraged to read appendices. Accepted papers and
+  major revisions get 2 extra pages.
+- Publication: ACM open access; without ACM Open coverage the 2027 APC is $500
+  (ACM/SIG member) or $750 (non-member).
 - Review: double-blind; **two-page rapid review** first; rebuttal read expectation
   ~**800 words**; outcomes Accept / **Major Revision** (due 6 weeks after
   notification, counts as a submission) / Reject.
 - Artifacts: post-acceptance evaluation; badges **Available / Functional /
-  Reproducible**; Artifact Appendix from `ae.tex`.
+  Reproducible**; Artifact Appendix from `ae.tex` (2 pages at most in the
+  camera-ready); second-cycle artifacts due December 29, 2026.
 
 ## Fact discipline
 
 Three classes of statement are kept distinguishable throughout the pack:
 
 1. **Verified 2027-cycle facts** — carry dates/caps and trace to a numbered source
-   in the source map (e.g., the 11-page rule, the September 9 deadline).
+   in the source map (e.g., the 11-page rule, the 4-submission author cap).
 2. **Derived or secondary facts** — labeled as such (e.g., "32nd edition" is
    arithmetic from the ACM DL's 31st-edition title, not a fetched ordinal).
 3. **Unverifiable-at-check-time items** — marked 待核实 and phrased as questions
-   (e.g., camera-ready page allowance, 2027 chairs, attendance rules, AE dates).
+   (e.g., the exact camera-ready date, registration fees, the ASPLOS 2028 calendar).
 
 If any skill states class-2 or class-3 material as class 1, treat it as a bug and
 fix it against the live official pages.
@@ -153,12 +157,11 @@ fix it against the live official pages.
 ## Maintenance notes
 
 - Every date and cap above is a **2027-cycle snapshot**. The deadline structure
-  itself changed between 2026 and 2027 (three rounds → two); assume nothing for
+  itself changed between 2025 and 2026 (three rounds → two); assume nothing for
   2028 without reopening `asplos-conference.org`.
-- Items not verifiable live on 2026-07-08 are listed in the source map's 待核实
-  sections — notably the 2027 chairs, the September-cycle HotCRP URL, camera-ready
-  page allowance, registration/attendance rules, AE calendar, and any per-author
-  submission cap. Do not state these as facts until confirmed.
+- Items not verifiable live on 2026-12-27 are listed in the source map's 待核实
+  sections — notably the ASPLOS 2028 calendar, the exact 2027 camera-ready date, and
+  registration fees. Do not state these as facts until confirmed.
 - Program leadership rotates per edition; there is no standing editor-in-chief and
   no policy memory to appeal to across years.
 - When adding exemplars, follow the recipe at the end of

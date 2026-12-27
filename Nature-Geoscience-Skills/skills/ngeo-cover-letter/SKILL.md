@@ -27,7 +27,7 @@ It is not an abstract, not a summary, and not a place to oversell. It is a conci
 2. **The headline advance** — one or two sentences stating the single result plainly, with the key quantitative finding and its significance.
 3. **Why it is an Earth-system advance** — what is new: a newly identified process, a decisive constraint, a resolved controversy, a dataset revealing a hidden signal. Tie it to a prior belief it changes.
 4. **Why it is of broad, cross-disciplinary interest** — name the Earth-science communities beyond your subfield who will care and *why*. This is the paragraph editors weigh most.
-5. **Housekeeping** — originality / not under consideration elsewhere; relation to any prior preprint (e.g. ESSOAr/EarthArXiv) or conference version; data/code availability status; suggested and excluded referees (per `ngeo-referee-strategy`); whether you opt into double-blind review; any related manuscripts under consideration.
+5. **Housekeeping** — originality / not under consideration elsewhere; relation to any prior preprint (e.g. ESSOAr/EarthArXiv) or conference version; data/code availability status; suggested and excluded referees (per `ngeo-referee-strategy`); whether you opt into double-anonymized review (if so, put all author names, affiliations, and contact details here, not in the manuscript); any earlier discussion with a Nature Geoscience editor; any related manuscripts under consideration.
 
 ## The broad-interest paragraph (the load-bearing one)
 
@@ -48,7 +48,7 @@ It is not an abstract, not a summary, and not a place to oversell. It is a conci
 - [ ] Originality / concurrent-submission statement included
 - [ ] Prior preprint / conference version disclosed if applicable
 - [ ] Suggested / excluded referees noted (coordinate with ngeo-referee-strategy)
-- [ ] Double-blind opt-in indicated if chosen
+- [ ] Double-anonymized opt-in indicated if chosen, with author details in the letter
 - [ ] Tone is specific and measured, not promotional
 
 ## Anti-patterns
@@ -68,9 +68,9 @@ It is not an abstract, not a summary, and not a place to oversell. It is a conci
 【Importance】new process / decisive constraint / resolved controversy + belief changed
 【Broad interest】named out-of-subfield audiences + concrete reason (the key paragraph)
 【Grounding】data/model + quantified uncertainty noted?  yes / fix
-【Housekeeping】originality / preprint / referees / double-blind opt-in
+【Housekeeping】originality / preprint / referees / double-anonymized opt-in
 【Tone】specific & measured?  yes / fix
 【Next】ngeo-referee-strategy then ngeo-submission
 ```
 
-> Cover-letter expectations, the no-presub policy, and review options are durable in spirit but can change — verify on the official Nature Geoscience author pages (Checked: 2026-07-16).
+> Cover-letter expectations, the no-presub policy, and review options are durable in spirit but can change — verify on the official Nature Geoscience author pages (re-verified 2026-12-27).

@@ -8,19 +8,21 @@ description: Use when packaging a PLDI artifact for the post-acceptance evaluati
 PLDI runs artifact evaluation **after** paper acceptance, deliberately separating
 paper review from artifact review, and it accepts "any artifact authors wish to
 submit, broadly defined" — compilers, proofs, benchmark suites, measurement
-infrastructure (PLDI 2026 research-artifacts track, read 2026-07-08; AE co-chairs
-for 2026 were Raphaël Monat and Qirun Zhang). Badges appear on the published
+infrastructure (PLDI 2027 research-artifacts track, read 2026-12-27; AE co-chairs
+for 2027 are Raphaël Monat and Chengyu Zhang). Evaluation is voluntary, does not affect the
+paper decision, and is single-anonymous: the artifact need not hide its authors. It is judged
+against the **submitted** version of the paper, not the camera-ready. Badges appear on the published
 PACMPL article, so the artifact is part of the paper's permanent record.
 
 ## The badge ladder
 
-| Badge | 2026-cycle criterion | What actually earns it |
+| Badge | 2027-cycle criterion | What actually earns it |
 |---|---|---|
 | Functional | Artifact supports the paper's claims and works as documented | An evaluator reproduces your headline flow from the README alone |
 | Reusable | Only awarded to Functional artifacts judged especially well packaged, documented, and designed for future research | Extension points documented; someone could swap in a new benchmark or pass |
-| Available | Automatic once the complete artifact is archived publicly in an archival location | A Zenodo snapshot with a DOI — a lab GitHub link does not qualify |
+| Available | Automatic once the complete artifact is archived publicly in an archival location | A Zenodo snapshot with a DOI, or an upload to the ACM through Conference Publishing — a lab GitHub link does not qualify |
 
-Two structural kindnesses in the 2026 rules: artifacts are requested only after
+Two structural kindnesses in the rules: artifacts are requested only after
 acceptance, and there is **no artifact camera-ready deadline** because Zenodo
 accepts new versions at any time. Use that slack for polish, not procrastination —
 the evaluation itself still runs on the AE committee's timetable.
@@ -67,9 +69,12 @@ dispel.
 
 ## 待核实 each cycle
 
-Kick-the-tires/rebuttal phases, badge wording, submission format (VM vs
-container), and the AE timetable are reset per edition — reread the current
-research-artifacts track page before packaging.
+The PLDI 2027 author-side Call for Artifacts was not finished on 2026-12-27, so the
+registration and submission dates and the packaging format are still open. What is posted:
+reviewers finish a getting-started check by March 31, 2027 and the full step-by-step review by
+April 23, 2027, and talk with authors anonymously in between. The paper's own
+Data-Availability Statement must already say whether an artifact will be submitted. Reread
+the current research-artifacts track page before packaging.
 
 ## Output format
 

@@ -1,6 +1,6 @@
 ---
 name: popdevr-writing-style
-description: Use when drafting or polishing a Population and Development Review (PDR, Wiley / Population Council) manuscript so it reads for a broad demography-and-development audience, follows the journal's house conventions (APA-style references; Free Format first round), and fits typical length norms (Research Articles ~8,000–10,000 words). PDR prizes lucid, essayistic prose. Tightens prose and format; it does not invent content.
+description: Use when drafting or polishing a Population and Development Review (PDR, Wiley / Population Council) manuscript so it reads for a broad demography-and-development audience, follows the journal's house conventions (Free Format first round; Harvard author-date references once accepted), and fits typical length norms (Research Articles ~8,000–10,000 words). PDR prizes lucid, essayistic prose. Tightens prose and format; it does not invent content.
 ---
 
 # Writing Style (popdevr-writing-style)
@@ -36,10 +36,13 @@ not about generating claims.
 
 - **Free Format first round.** PDR offers **Free Format** submission: references may be in **any
   consistent style** for the first round, and strict formatting is deferred to revision. Keep one
-  consistent style throughout (manage with Zotero/BibTeX). 待核实 the current Free Format scope.
-- **House reference style.** PDR's house style is **APA-style** (author–date); apply it at revision.
-- **Abstract & keywords.** Include a concise abstract and keywords; confirm the current abstract word
-  limit on the author page. 待核实.
+  consistent style throughout (manage with Zotero/BibTeX).
+- **House reference style.** The older Wiley instructions page, the only PDR source that names a style, asks for
+  **Harvard style** (author–date) once a paper is accepted: give all author names in the reference list and use "et al." in
+  text for more than two authors.
+- **Abstract & keywords.** Include a concise abstract and keywords; an older Wiley instructions page asks for a
+  **150-word** abstract and a title within 70 characters, while the current author guidelines state neither;
+  aim for 150 words. 待核实.
 - **Anonymize.** Review is **double-anonymized** — remove all identifying information about all
   co-authors; avoid self-identifying references ("as we showed in…") and strip identifying file metadata
   (see `popdevr-submission`).
@@ -91,9 +94,9 @@ development consequence, and the time horizon a PDR reader expects.
 ```
 【Contribution + development stakes stated by end of intro?】[Y/N]
 【Reads across fields?】jargon defined / acronyms + data sources spelled? [Y/N]
-【Abstract + keywords】present, within limits (待核实)? [Y/N]
+【Abstract + keywords】present, abstract near 150 words? [Y/N]
 【Word count】Article ~8,000–10,000 / Note short — within norm? [Y/N]
-【House conventions + anonymized】APA-style (at revision) + Free Format + no self-ID refs? [Y/N]
+【House conventions + anonymized】Free Format now, Harvard style once accepted + no self-ID refs? [Y/N]
 【Next】popdevr-transparency-and-data
 ```
 

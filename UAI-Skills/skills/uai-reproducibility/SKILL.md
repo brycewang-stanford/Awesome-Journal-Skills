@@ -5,9 +5,11 @@ description: Use when hardening reproducibility evidence for a UAI paper, includ
 
 # UAI Reproducibility
 
-UAI's 2026 CFP did not impose a formal reproducibility checklist (one may appear later —
-待核实 each cycle), but it strongly encouraged code and data availability and instructed
-reviewers to judge whether claims are backed up convincingly. At this venue "convincing"
+The UAI 2027 call imposes no formal reproducibility checklist (待核实 each cycle), but it
+strongly encourages code and data availability, and the 2027 submission instructions say
+reproducibility will be considered alongside whether claims are supported by convincing
+evidence. They also require an AI-use statement, so log AI-generated code, proofs or
+figures as you go. At this venue "convincing"
 has a technical meaning: stochastic-inference results carry diagnostics, not just point
 estimates. This skill turns that norm into an audit.
 

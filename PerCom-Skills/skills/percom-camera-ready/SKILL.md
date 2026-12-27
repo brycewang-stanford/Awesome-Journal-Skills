@@ -1,6 +1,6 @@
 ---
 name: percom-camera-ready
-description: Use when preparing an accepted IEEE PerCom paper for its IEEE Xplore camera-ready, covering de-anonymization, the IEEEtran compsocconf template and page budget, IEEE Xplore metadata (PDF eXpress, eCopyright, ORCID, index terms), integrating reviewer-required changes without scope creep, permanentizing the dataset links, and IEEE production checks.
+description: Use when preparing an accepted IEEE PerCom paper for its IEEE Xplore camera-ready, covering de-anonymization, the IEEE two-column template and page budget, extra-page charges, IEEE Xplore metadata (PDF eXpress, eCopyright, ORCID, index terms), integrating reviewer-required changes without scope creep, permanentizing the dataset links, and IEEE production checks.
 ---
 
 # PerCom Camera Ready
@@ -10,12 +10,19 @@ Use this after acceptance. PerCom papers publish in **IEEE Xplore**, so the came
 copyright (eCopyright) form — not just a formatting pass. Reopen the current camera-ready
 instructions, the decision email, and the registration/presentation pages before advising.
 
+**PerCom 2027 date:** the PerCom home page (news item of 7 December 2026, read in an archived copy of 20
+December) says the 2027 camera-ready instructions are out: main track due **17 January 2027**;
+workshops, demos, WiP, and PhD Forum due 24 January 2027 (AoE). The CFP PDF still says "Feb. 2027". The
+2027 instructions page itself could not be read, so the format, fee, and registration details below are
+the **2026** ones unless marked 2027; open the live page before you act on them.
+
 ## Camera-ready audit
 
 - **De-anonymize completely:** restore the author block, affiliations, ORCIDs, acknowledgements,
   funding, and the real testbed/system/dataset names that double-blind review forced you to hide.
-- **Apply the final format:** IEEEtran `\documentclass[10pt, conference, compsocconf]{IEEEtran}`,
-  within the current page budget (9+1) plus any camera-ready allowance the acceptance letter states.
+- **Apply the final format:** IEEEtran `\documentclass[10pt, conference, compsocconf]{IEEEtran}`, US
+  letter (PerCom 2026 camera-ready instructions), within the current page budget (9+1) plus any
+  allowance the acceptance letter states. PerCom 2026 sold at most two extra pages at EUR 150 each.
 - **Complete IEEE Xplore metadata:** title/abstract, author order and ORCIDs, and **IEEE index
   terms / keywords** (and ACM CCS concepts if requested). Journal-grade metadata errors are harder
   to fix after publication than they look.
@@ -27,7 +34,9 @@ instructions, the decision email, and the registration/presentation pages before
   evaluated in the (single-round) review.
 - **Permanentize open data:** replace every anonymized dataset/code link with a public, licensed,
   DOI-issuing archive, and update the availability statement to point at it.
-- **Confirm registration and in-person presentation:** at least one author registers and presents;
+- **Confirm registration and in-person presentation:** at least one author takes a full registration
+  and presents, or the paper is excluded from the proceedings and IEEE Xplore (PerCom 2026: one full,
+  non-student registration covers two accepted papers);
   remote/pre-recorded presentation is not permitted except in stated special circumstances.
 
 ## De-anonymization sweep
@@ -73,7 +82,8 @@ honestly anything (raw video, re-identifiable traces) that stays restricted and 
 
 - Page allowances, metadata fields, PDF eXpress and eCopyright mechanics, and exact camera-ready
   dates change each cycle; confirm against the decision email and current instructions rather than a
-  prior year. Whether a reproducibility-badge track runs is **待核实** per edition.
+  prior year. An optional artifact evaluation runs after acceptance (`percom-artifact-evaluation`); its
+  2027 dates were not readable on 2026-12-27.
 
 ## Output format
 

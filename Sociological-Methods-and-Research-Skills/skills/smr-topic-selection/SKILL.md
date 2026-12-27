@@ -11,7 +11,9 @@ applied analysis with no methodological payoff for other researchers.
 
 ## The three SMR contribution modes
 
-A submission must clearly be one (or more) of these — name yours before drafting:
+Most method papers are one (or more) of these — name yours before drafting. (SMR also lists substantive
+research that models state-of-the-art methods, occasional methodological overviews, and focused comments on
+papers it has published. Qualitative and survey methodology are in scope, not only statistics.)
 
 - **Develop**: a new estimator, design, diagnostic, identification result, or computational tool that
   did not exist or could not be used before. The deliverable is a *method other people can adopt*.
@@ -21,7 +23,8 @@ A submission must clearly be one (or more) of these — name yours before drafti
 - **Critically assess**: a rigorous critique that exposes a hidden assumption, a common misuse, or a
   misconception, and gives a corrected procedure. The deliverable is *a fix, not just a complaint*.
 
-If you cannot place the paper in one mode in a single sentence, it is not yet an SMR paper.
+If you cannot place the paper in one mode, or in one of those other categories, in a single sentence, it is
+not yet an SMR paper.
 
 ## The application test (the desk-reject filter)
 
@@ -40,7 +43,9 @@ contribution is the substantive result and the method is the vehicle, send it th
 | New estimator/diagnostic with derivation + simulation + illustration | In scope | Canonical "develop" paper |
 | Monte Carlo evaluation of a widely-used method's failure modes | In scope | Canonical "evaluate" paper |
 | Critique exposing a misused assumption + corrected procedure | In scope | Canonical "assess" paper |
-| Strong substantive finding using a standard method | Out of scope | Belongs in ASR/AJS |
+| Strong substantive finding using a standard method | Poor fit | Belongs in ASR/AJS |
+| Substantive study that models a state-of-the-art method | Possible | SMR lists this category; make the methodological lesson explicit |
+| Qualitative or survey-methodology contribution | In scope | Named in SMR's own scope statement |
 | New method with no real-data illustration | Repair first | SMR expects substantive relevance |
 | Software/package note with no methodological novelty | Out of scope (or a software journal) | No method contribution |
 
@@ -49,7 +54,7 @@ contribution is the substantive result and the method is the vehicle, send it th
 - *Sociological Methodology* (ASA annual): longer, often more exploratory or programmatic methods
   pieces — a different cadence and editorial model. Confirm fit before assuming overlap.
 - *Psychological Methods* (APA): psychology-facing measurement/statistics audience.
-- *Political Analysis*: political-science methods. SMR is the **SAGE quantitative-sociology-methods**
+- *Political Analysis*: political-science methods. SMR is a **SAGE social-science-methodology**
   venue; if your audience is sociologists and social scientists broadly, SMR fits.
 
 ## Checklist

@@ -9,7 +9,7 @@ data vendors.
 
 > Volatile specifics (editorial team, exact length/abstract limits, processing fee, portal
 > requirements) change. Always verify submission-stage requirements against the official ST /
-> SAGE author pages before submission (检索于 2026-06；以官网为准).
+> SAGE author pages before submission (检索于 2026-12-27；以官网为准).
 
 ## 1. Locating the theoretical conversation
 
@@ -45,7 +45,7 @@ conversation you are in** matters more than any single citation.
 | Paperpile | Browser-native; works well with Google Docs drafting |
 
 ST follows the **ASA Style Guide** (author-date in-text; full reference list; 7th edition, June
-2022 — verify current). Configure your manager to ASA author-date output and verify against the
+2022). Configure your manager to ASA author-date output and verify against the
 current ASA Style Guide. **References and footnotes count toward ST's inclusive length cap**, so
 prune from the first draft.
 
@@ -83,8 +83,8 @@ reviewers do.
 
 | Tool | Note |
 |------|------|
-| Microsoft Word | Common final format for SAGE submissions; double-spaced |
-| Overleaf / LaTeX | Acceptable for drafting; convert to the required format before submission |
+| Microsoft Word | **The format ST asks for** ("All manuscripts should be submitted as Microsoft Word documents"); 12-point, double-spaced, 1.5-inch margins |
+| Overleaf / LaTeX | Drafting only; convert to Word before submission |
 | Grammarly / language editing services | Clarity polish — but do not let it flatten the precise definitional language theory requires |
 
 ## 7. Submission system & official pages
@@ -92,7 +92,7 @@ reviewers do.
 | Resource | Use |
 |----------|-----|
 | Manuscript Central (`mc.manuscriptcentral.com/soct`) | ST submission and review system |
-| SAGE Track | Where the $25 processing fee is paid (waived for ASA student members — verify) |
+| SAGE Track | Where the $25 processing fee is paid (waived for ASA student members) |
 | Sociological Theory submission guidelines (SAGE) | Scope, length, format — the binding source |
 | ASA Style Guide | In-text and reference formatting |
 | ASA Code of Ethics | Authorship, originality, simultaneous-submission prohibition |

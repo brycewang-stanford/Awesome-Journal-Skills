@@ -1,6 +1,6 @@
 ---
 name: infocom-topic-selection
-description: Use when deciding whether a networking project belongs at IEEE INFOCOM or should be routed to SIGCOMM, NSDI, MobiCom, ICNP, or an IEEE/ACM networking journal (ToN, JSAC), distinguishing INFOCOM by its breadth, its analytical/optimization tradition alongside systems, and the modeling-vs-building axis.
+description: Use when deciding whether a networking project belongs at IEEE INFOCOM or should be routed to SIGCOMM, NSDI, MobiCom, ICNP, or an IEEE networking journal (ToN, JSAC), distinguishing INFOCOM by its breadth, its analytical/optimization tradition alongside systems, and the modeling-vs-building axis.
 ---
 
 # INFOCOM Topic Selection
@@ -29,7 +29,7 @@ deployment story. Use the finer signals below and the live calendar to choose.
 | A systems artifact whose case is a real implementation and hard performance numbers | **USENIX NSDI** | Networked-systems building, artifact-heavy |
 | Wireless/mobile system with real devices, PHY/MAC + measurement | **ACM MobiCom / MobiSys** | Mobile-computing center of gravity |
 | A focused protocol-design/analysis contribution | **IEEE ICNP** | Protocols venue; narrower than INFOCOM |
-| Study too long or too incremental for a nine-page conference limit | **IEEE/ACM ToN, IEEE JSAC** | Journals with no page ceiling and a revise-and-resubmit cycle |
+| Study too long or too incremental for a nine-page conference limit | **IEEE ToN (formerly IEEE/ACM), IEEE JSAC** | Journals with longer limits (ToN typically up to 16 two-column pages, JSAC 13) and a revise-and-resubmit cycle |
 
 ## Contribution shapes INFOCOM rewards
 
@@ -72,7 +72,7 @@ slots — submit when the analysis *and* the evaluation are both ready.
           -> several recent papers = a reviewer pool exists; near-zero = mismatch or opening
 [Shape]   is your core a model/algorithm, a built system, or a measurement?
           -> model/algorithm leans INFOCOM; built-and-deployed leans SIGCOMM/NSDI
-[Calendar] compare the next INFOCOM deadline (late July) with SIGCOMM/NSDI/MobiCom/journal dates
+[Calendar] compare the next INFOCOM deadline (late July in 2025 and 2026; 2028 call not out) with SIGCOMM/NSDI/MobiCom/journal dates
           -> route to the nearest honest fit rather than idling a year
 ```
 

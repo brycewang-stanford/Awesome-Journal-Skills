@@ -1,6 +1,6 @@
 ---
 name: ngeo-length-management
-description: Use when a Nature Geoscience manuscript exceeds the ~3,000-word Article limit, the 4-6 display-item ceiling, or the reference cap, where content must be relocated to online Methods or Supplementary Information. Triages what to cut, compress, or move; does not rewrite content from scratch.
+description: Use when a Nature Geoscience manuscript exceeds the ~3,000-word Article limit, the 4-6 display-item ceiling, or the recommended reference count, where content must be relocated to online Methods, Extended Data, or Supplementary Information. Triages what to cut, compress, or move; does not rewrite content from scratch.
 ---
 
 # Nature Geoscience Length Management (ngeo-length-management)
@@ -17,19 +17,20 @@ description: Use when a Nature Geoscience manuscript exceeds the ~3,000-word Art
 
 An Article is **short and tightly bounded** (verify current values on the author pages):
 
-- **Main text**: up to ~3,000 words, *excluding* abstract, online Methods, references, and figure legends.
-- **Abstract**: up to ~200 words, unreferenced.
-- **Title**: up to ~90 characters.
+- **Main text**: up to 3,000 words, *excluding* abstract, online Methods, references, and figure legends.
+- **Abstract**: up to 200 words, unreferenced.
+- **Title**: up to 90 characters including spaces.
 - **Display items**: 4–6 figures and/or tables combined.
-- **References**: typically up to ~50 in the main list.
-- **Brief Communication** (the short format): ~1,000–1,500 words, ≤2 display items, ≤20 references, ~70-word abstract.
+- **References**: "typically recommend up to 50" — guidance, not a hard cap.
+- **Extended Data**: at most 10 online-only figures/tables, outside the 4–6 count.
+- **Brief Communication** (the short format): 1,000–1,500 words, ≤2 display items, about 20 references, 3-sentence abstract of up to 70 words.
 
-Unlike a deductible page budget, Nature counts these categories **separately**: text, display items, and references each have their own ceiling. The relief valves are the online **Methods** (excluded from the word count) and the **Supplementary Information** — the main text stays lean by pushing the reproducible and extended material outward.
+Unlike a deductible page budget, Nature counts these categories **separately**: text, display items, and references each have their own ceiling. The relief valves are the online **Methods** (excluded from the word count), **Extended Data**, and the **Supplementary Information** — the main text stays lean by pushing the reproducible and extended material outward.
 
 ## Triage order (cut from cheapest loss to most painful)
 
 1. **Move protocol to online Methods first.** Instrument detail, model configuration, statistical procedure, and the full uncertainty budget belong in Methods, which does *not* count against the 3,000-word main-text limit. This is usually the largest, lowest-pain saving (see `ngeo-methods`).
-2. **Move extended data to SI.** Additional maps, full model ensembles, sensitivity sweeps, secondary proxies → Supplementary Information (see `ngeo-supplementary`).
+2. **Move supporting display items out.** The most important go to Extended Data (at most 10); the rest, such as additional maps, full model ensembles, sensitivity sweeps, secondary proxies, go to Supplementary Information (see `ngeo-supplementary`).
 3. **Merge / cut display items.** Combine related panels; move non-essential figures to SI to get within 4–6.
 4. **Prune references** to the works that establish importance or are needed for trust; consolidate where Nature style permits, to stay near ~50.
 5. **Tighten prose** (apply `ngeo-writing-style`): remove padding, hedging, regional-setting tours, and figure-transcribing sentences.
@@ -54,7 +55,7 @@ Unlike a deductible page budget, Nature counts these categories **separately**: 
 - [ ] Display items within the 4–6 ceiling
 - [ ] References near / under the ~50 cap, pruned to essentials
 - [ ] Reproducible protocol and full uncertainty budget are in online Methods, not the main text
-- [ ] Extended data and sensitivity tests are in SI
+- [ ] Supporting display items are in Extended Data (≤10) or SI
 - [ ] Prose padding, hedging, and regional tours removed (cross-check `ngeo-writing-style`)
 - [ ] The main text still stands alone after trimming (cross-check `ngeo-supplementary`)
 
@@ -80,4 +81,4 @@ Unlike a deductible page budget, Nature counts these categories **separately**: 
 【Next】ngeo-cover-letter or ngeo-submission
 ```
 
-> The word/display-item/reference limits and content-type definitions are exactly the kind of volatile specifics that change — always verify current limits on the official Nature Geoscience author pages (Checked: 2026-07-16).
+> The word/display-item/reference limits and content-type definitions are exactly the kind of volatile specifics that change — always verify current limits on the official Nature Geoscience author pages (re-verified 2026-12-27).

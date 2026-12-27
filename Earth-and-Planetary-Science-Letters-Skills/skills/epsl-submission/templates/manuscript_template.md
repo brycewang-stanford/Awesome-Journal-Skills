@@ -1,8 +1,8 @@
 # EPSL Letter — Manuscript Skeleton
 
 > A structural template for an Earth and Planetary Science Letters **Letter**. Section proportions
-> reflect the letters format: a main text (introduction through conclusions) near the ~6,500-word cap
-> (re-check the exact figure on the live Guide for Authors), with the traceability chain and bulk data
+> reflect the letters format: a main text (introduction through conclusions) within the 6,500-word cap
+> (at most 10 figures + tables and 70 references), with the traceability chain and bulk data
 > in the supplementary material and discipline repositories. Replace every bracketed slot; delete
 > nothing silently.
 
@@ -17,14 +17,14 @@ Avoid the pattern *"[Method] of [rock unit], [place], [country]"* — it signals
 **Authors & affiliations** — with the corresponding author marked; ORCID for the corresponding
 author at minimum.
 
-**Highlights** — if required by the current guide (re-check): 3–5 bullets, each a finding not a topic,
-within the character limit stated there.
+**Highlights** — required, as a separate editable file: 3–5 bullets, each a finding not a topic, at most
+85 characters including spaces.
 
-**Keywords** — per the current guide's count; include the process, the method family, and the setting.
+**Keywords** — 1 to 7, in English; include the process, the method family, and the setting.
 
 ---
 
-## Abstract (single paragraph)
+## Abstract (single paragraph, ≤ 250 words)
 
 Slots, in order:
 
@@ -74,16 +74,20 @@ Portable claims only; no new material; no hedging that contradicts the abstract.
 
 **CRediT authorship contribution statement** — one line per author, standard role names.
 
-**Declaration of competing interests** — Elsevier standard wording, or the specific disclosure.
+**Declaration of competing interests** — Elsevier standard wording, or the specific disclosure; also
+completed as a separate upload.
 
-**Acknowledgements** — funding with grant numbers; facilities; constructive input. Generative-AI use
-disclosed here per Elsevier policy, if applicable.
+**Declaration of generative AI and AI-assisted technologies in the manuscript preparation process** —
+only if AI tools were used beyond basic language checks; its own section, directly before the references.
+
+**Acknowledgements** — funding with grant numbers; facilities; constructive input.
 
 **Data availability** — pattern:
 > All [data type] are available at [EarthChem / PANGAEA / MagIC / IRIS-EarthScope / NASA PDS]
 > (DOI: …). [Reduction scripts / model configurations] are archived at Zenodo (DOI: …).
 
-**References** — journal author–date house style (re-check current instructions); DOIs included;
+**References** — at most 70, any consistent style at submission (journal author–date style is applied at
+proof); DOIs included;
 decay-constant and reference-material sources cited like any other constraint.
 
 ---

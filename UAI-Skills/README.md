@@ -8,33 +8,35 @@ is genuinely the contribution, building inference-grade evidence, packaging the
 single-PDF submission, surviving OpenReview review and author response, and delivering
 the PMLR camera-ready plus poster and spotlight.
 
-Official basis checked on **2026-07-08**: the UAI 2026 Call for Papers, submission
-instructions, important-dates page, reviewer/AC instructions, the UAI 2026 OpenReview
-group, the AUAI code of conduct, and the PMLR proceedings volumes for UAI 2020–2025.
-Direct fetches of `auai.org` were blocked in the verification environment, so official
-pages were read via search-engine renderings of the exact URLs and cross-checked
-against OpenReview, PMLR volume pages, and the `mlresearch` metadata repositories; the
+Official basis checked on **2026-12-27** for the **UAI 2027** cycle: the Call for Papers,
+submission instructions, important dates, conflict-of-interest page, code of conduct and
+LaTeX template on `auai.org`, all read directly, plus the PMLR volumes for UAI 2020–2026.
+Reviewer/AC instructions, camera-ready instructions and registration are not posted for
+2027 yet; the pack uses the UAI 2026 pages there and labels them. The
 full trail, including everything still marked 待核实, is in
 [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## What makes UAI different from its siblings
 
-These venue mechanics, verified for the 2026 cycle, drive most of the advice in the
+These venue mechanics, verified for the 2027 cycle, drive most of the advice in the
 skills — and most of the mistakes made by authors arriving from other conferences:
 
 - **One PDF carries everything reviewed.** The 8-page main part is followed by
-  unlimited references and appendices *in the same file* (≤ 15 MB). There is no
+  unlimited references and appendices *in the same file* (≤ 20 MB). There is no
   separate supplement deadline; proofs are always on the reviewed record.
 - **The ZIP is optional reading.** A supplementary archive (≤ 50 MB, code/data) may
   accompany the PDF, but reviewers are explicitly not required to consult it — so
   nothing decision-critical may live only there.
-- **Four posted criteria.** Reviews assess technical correctness, novelty, whether
-  claims are backed up convincingly, and clarity of writing.
-- **A reviewer-volunteer clause.** Submitting authors agree that at least one author
-  will review if the Program Chairs ask.
+- **Four posted criteria.** Submissions are judged on technical correctness, novelty,
+  whether claims are supported by convincing evidence, and clarity of writing.
+- **A mandatory AI-use statement (new in 2027).** It sits immediately before the References,
+  does not count toward the 8 pages, and is required even if no AI tools were used.
+- **Reciprocal reviewing (new in 2027).** Each submission nominates a qualified author to
+  review; at most five submissions share a nominee; authors with three or more submissions
+  must serve; no author may appear on more than 10 papers.
 - **All accepted papers get posters plus spotlights** (physically or remotely in the
-  2026 wording), with longer talks for selected papers, and all are published
-  open-access in a PMLR volume with no author fee.
+  2027 wording), with longer talks for selected papers, and all are published
+  open-access in a PMLR volume; no author fee is stated.
 - **Uncertainty is the subject.** The reviewer pool concentrates on probabilistic
   inference, graphical models, causality, and Bayesian statistics; papers where the
   probability is decorative get re-routed by reviewers even when technically solid.
@@ -51,7 +53,7 @@ skills — and most of the mistakes made by authors arriving from other conferen
 | [`uai-reproducibility`](skills/uai-reproducibility/SKILL.md) | Build determinism ledgers, sampler diagnostics, ELBO and coverage traces, and honest availability statements. |
 | [`uai-supplementary`](skills/uai-supplementary/SKILL.md) | Split content across the three tiers — 8-page body, in-PDF appendix, optional ZIP — by review status, not by convenience. |
 | [`uai-artifact-evaluation`](skills/uai-artifact-evaluation/SKILL.md) | Package code and data for the five-minute skeptic: one command per claim, anonymous end to end, under the size cap. |
-| [`uai-submission`](skills/uai-submission/SKILL.md) | Final OpenReview audit: caps, template, anonymity sweep with mechanical checks, dual-submission and volunteer-reviewer items, desk-risk triage. |
+| [`uai-submission`](skills/uai-submission/SKILL.md) | Final OpenReview audit: caps, template, anonymity sweep with mechanical checks, dual-submission, AI-use-statement and reciprocal-reviewer items, desk-risk triage. |
 | [`uai-review-process`](skills/uai-review-process/SKILL.md) | Model the pipeline — bidding, reviews, author response, reviewer-AC discussion, decision — and where author leverage actually exists. |
 | [`uai-author-response`](skills/uai-author-response/SKILL.md) | Map objections onto the four criteria and answer with numbered, evidence-anchored, anonymous replies built for the AC discussion. |
 | [`uai-camera-ready`](skills/uai-camera-ready/SKILL.md) | Convert acceptance into a correct PMLR entry: de-anonymization, forms, public artifacts, poster and spotlight preparation. |
@@ -60,7 +62,7 @@ skills — and most of the mistakes made by authors arriving from other conferen
 
 | Path | Contents |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | Ten official sources with URLs and access dates; verified 2026 facts; the explicit 待核实 list. |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | Sixteen source rows with URLs and access dates; verified 2027 facts; the explicit 待核实 list. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces plus five author-side verification passes to run before upload. |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | Five metadata-verified UAI papers (PMLR v161/v216/v244) across five topic × method lanes, with self-check questions and an anti-misattribution guide. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional causal-discovery abstract and introduction rebuilt to the four review criteria, before → after. |
@@ -123,45 +125,43 @@ UAI-Skills/
    `uai-author-response` when reviews land, then `uai-camera-ready` or the rejection
    triage depending on June's email.
 
-## 2026 anchor facts (historical snapshot, not permanent rules)
+## 2027 anchor facts (one cycle's snapshot, not permanent rules)
 
-- UAI 2026 is the **42nd** edition: Amsterdam, Netherlands, **August 17–21, 2026**
+- UAI 2027 is the **43rd** edition: The Carlu, Toronto, Canada, **August 16–20, 2027**
   (tutorials Monday, main conference Tuesday–Thursday, workshops Friday).
-- Submission window: **January 25 – February 25, 2026, 23:59 AoE**, on OpenReview.
-- 2026 pipeline: bidding Mar 2–9 · reviews Mar 21–Apr 11 · author response
-  Apr 23–May 2 · reviewer-AC discussion May 2–8 · notification Jun 1 ·
-  camera-ready Jul 8 (re-verified 2026-11-23; camera-ready body up to 9 pages).
-- Format: UAI LaTeX template · main part ≤ 8 pages · unlimited references/appendices in
-  the same PDF · PDF ≤ 15 MB · optional ZIP ≤ 50 MB.
-- Proceedings: PMLR (open access, no author fee). Volume anchors: v124 = 2020,
-  v161 = 2021, v180 = 2022, v216 = 2023, v244 = 2024, v286 = 2025.
+- Submission window: **January 25 – February 26, 2027, 23:59 AoE**, on OpenReview.
+- 2027 pipeline: reviews released Apr 23 · discussion with authors Apr 23–30 ·
+  reviewer-AC/SAC discussion May 1–7 · notification Jun 1 · camera-ready Jul 8.
+- Format: UAI 2027 LaTeX template · main part ≤ 8 pages · mandatory AI-use statement
+  (uncounted) · unlimited references/appendices in the same PDF · PDF ≤ 20 MB · optional
+  ZIP ≤ 50 MB.
+- Last edition: UAI 2026, Amsterdam, August 17–21, 2026 (camera-ready body up to 9 pages;
+  the 2027 allowance is not posted).
+- Proceedings: PMLR (open access; no author fee stated). Volume anchors: v124 = 2020,
+  v161 = 2021, v180 = 2022, v216 = 2023, v244 = 2024, v286 = 2025, v337 = 2026.
 
 ## Fact discipline
 
 This pack separates three classes of statement, and the skills are written to keep
 them distinguishable:
 
-1. **Verified 2026-cycle facts** — carry dates/caps and trace to a numbered source in
-   the source map (e.g., the 8-page main part, the February 25 deadline).
+1. **Verified cycle facts** — carry dates/caps and trace to a numbered source in
+   the source map (e.g., the 8-page main part, the February 26, 2027 deadline).
 2. **Reported facts** — found only in secondary sources and labeled as such (none
-   currently: the 2026 chairs were confirmed on the official committee page on
-   2026-11-23).
+   currently).
 3. **Unverifiable-at-check-time items** — explicitly marked 待核实 and phrased as
-   questions to resolve, never as facts (e.g., the 2026 PMLR volume number).
+   questions to resolve, never as facts (e.g., the 2027 camera-ready page allowance).
 
 If you find any statement in the skills that presents class 2 or 3 material as
 class 1, treat it as a bug and fix it against the live official pages.
 
 ## Maintenance notes
 
-- Every date and cap above is a **2026-cycle snapshot**; reopen the current
+- Every date and cap above is a **2027-cycle snapshot**; reopen the current
   `auai.org/uai<year>/` pages before giving deadline-sensitive advice.
-- Items still unverified are marked 待核实 in the source map — notably the 2026 PMLR
-  volume number and everything about the next edition, which AUAI had not announced as
-  of the 2026-11-23 re-check. The 2026 Program Chairs (Emilija Perković, Daniel
-  Malinsky), the 9-page camera-ready allowance, the registration rule (at least one
-  author per paper, online-only allowed) and the LLM policy (writing aid allowed, LLMs
-  cannot be authors) were confirmed on 2026-11-23. Do not state open items as facts.
+- Items still unverified are marked 待核实 in the source map — notably the 2027 organizing
+  committee beyond Program Chairs Tom Claassen and Jiji Zhang, the reviewer instructions,
+  the camera-ready page allowance, and registration fees. Do not state open items as facts.
 - UAI chairs rotate per edition and policy is re-set annually; treat editor-style
   continuity assumptions (carried over from journal packs) as errors here.
 - When adding exemplar papers, follow the verification recipe at the end of

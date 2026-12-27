@@ -33,7 +33,7 @@ contribution is a mechanism or a configuration.
 | Work is solid but not flagship-tier | BMVC or WACV now beats a two-year ECCV gamble |
 | Contribution needs >14 LNCS pages of development | IJCV or TPAMI; conference length will amputate it |
 | Learning contribution where vision is one testbed | NeurIPS/ICML/ICLR panels will value it more precisely |
-| Dataset/benchmark contribution | Strong ECCV genre (COCO precedent) — but plan hosting beyond the cycle |
+| Dataset/benchmark contribution | Strong ECCV genre (COCO precedent), with its own Contribution Type — but the data must be public by camera-ready; plan hosting beyond the cycle |
 
 ## Five questions before committing
 
@@ -58,7 +58,9 @@ contribution is a mechanism or a configuration.
 - The pitch depends on beating a SOTA number that three groups are visibly
   chasing — it will be stale by September.
 - The core contribution is engineering integration without an isolable idea
-  — strong WACV/demo material, weak flagship material.
+  — strong WACV/demo material, weak flagship material. (ECCV 2026 did open an
+  Applied/Systems Contribution Type for real deployed systems; use it only when
+  the system itself is the evidence.)
 - The paper's audience is one company's product context rather than the
   research community.
 

@@ -20,7 +20,7 @@ terms before use, and verify any AERJ-specific policy in
 | Civil Rights Data Collection (CRDC) | OCR | Discipline, access, equity indicators by school |
 | Stanford Education Data Archive (SEDA) | Stanford | District/county achievement gaps over time |
 
-### International / comparative (SIA & comparative-education work)
+### International / comparative
 | Source | Provider | Typical use |
 |--------|----------|-------------|
 | PISA / TALIS | OECD | Cross-national achievement, teacher/teaching surveys |
@@ -86,7 +86,7 @@ terms before use, and verify any AERJ-specific policy in
   keep one consistent style throughout
 - Typesetting: Word or LaTeX (apa7 class / `papaja` for R Markdown); prepare a **masked manuscript**
   (no identifying metadata, citations, or self-references) plus a separate **title page file**
-- Include a **100–120-word abstract**; an ORCID iD for the corresponding author
+- Include a **100–120-word abstract** and keywords (typically 3 to 5); have an ORCID iD ready for ScholarOne
 
 ## 6. Process & portal
 | Item | Note |
@@ -97,7 +97,7 @@ terms before use, and verify any AERJ-specific policy in
 | Review model | **Double-anonymous / masked** — anonymize the manuscript; names only on the title page file |
 | Length | Manuscript **maximum 50 pages**, double-spaced, 12-pt, 1" margins, inclusive of tables/figures/notes/references |
 | Abstract | **100–120 words** |
-| Style | **APA 7th edition** (author-date) |
+| Style | **APA 7th edition** (author-date), reference list included |
 | Submission fee | SAGE guidelines state **no fee to publish or submit**; gold OA via **SAGE Choice** for a fee |
 | Reporting standards | **AERA Standards for Reporting on Empirical Social Science Research** (quant + qual) |
 

@@ -1,6 +1,6 @@
 ---
 name: webconf-topic-selection
-description: Use when deciding whether a project belongs at the Web Conference (WWW) at all, which of the ten research tracks should review it, whether the short-paper or Web4Good lane fits better, and when the work should instead route to WSDM, SIGIR, CIKM, KDD, ICWSM, WebSci, or an ML flagship.
+description: Use when deciding whether a project belongs at the Web Conference (WWW) at all, which of the twelve WWW 2027 research tracks should review it, whether the short-paper, industry or resource lane fits better, and when the work should instead route to WSDM, SIGIR, CIKM, KDD, ICWSM, WebSci, or an ML flagship.
 ---
 
 # Web Conference Topic Selection
@@ -35,41 +35,48 @@ Web-native?                                  -> route
   practice lessons                              the research tracks
 ```
 
-## Decision 2: track fit (2026 lineup)
+## Decision 2: track fit (2027 lineup)
 
-The 2026 research tracks, with the question each pool is primed to ask:
+The twelve WWW 2027 research tracks, with the question each pool is primed to ask:
 
-| Track (2026) | The pool's primary question |
+| Track (2027) | The pool's primary question |
 |---|---|
-| Economics, online markets and human computation | Are incentives/welfare modeled, not just predicted? |
-| Graph algorithms and modeling for the Web | Does the graph method respect web-graph properties? |
+| Brave New Ideas for the Future of the Web | Is the idea genuinely new, *and* backed by some evidence or analysis? |
+| Web Economics and Digital Society | Are incentives/welfare modeled, not just predicted? |
+| Graph Algorithms and Modeling for the Web | Does the graph method respect web-graph properties? |
 | Responsible Web | Are harms, fairness, or governance the *contribution*? |
-| Search and retrieval-augmented AI | What beats strong current retrieval/RAG baselines? |
-| Security and privacy | Is there a real threat model and adversary? |
-| Semantics and knowledge | Does it advance KGs/ontologies/structured data on the web? |
-| Social networks and social media | Is the social measurement or model construct-valid? |
-| Systems and infrastructure (Web, mobile, WoT) | Does it hold under realistic load/deployment? |
-| User modeling, personalization and recommendation | Is the personalization gain real and leak-free? |
-| Web mining and content analysis | Is the extracted signal novel and robust at scale? |
+| Search, Recommendation, and Retrieval-Augmented AI | What beats strong current retrieval/recommendation/RAG baselines? |
+| Security and Privacy | Is there a real threat model and adversary? |
+| Semantics and Knowledge | Does it advance KGs/ontologies/structured data on the web? |
+| Social Networks and Social Media | Is the social measurement or model construct-valid? |
+| Web Infrastructure and Agentic Systems | Does it hold under realistic load/deployment? |
+| User Modeling, Personalization and Agentic Web Users | Is the claim about users (or agents acting for them) valid and leak-free? |
+| Web Mining, Multimedia and Multilingual Content Analysis | Is the extracted signal novel and robust at scale? |
+| Evaluation, Human Computation, and Resources | Is the method, crowd study or resource useful, documented and available? |
+
+The 2027 re-cut moved recommendation out of the user-modeling track into the search
+track, and human computation out of the economics track into the evaluation track. The
+question column is this pack's reading of each scope, not official wording.
 
 Tie-breaks: pick the track whose *evidence you actually have*, not whose name
-flatters the abstract. A RAG-for-recommendation paper with strong offline ranking
-tables but no retrieval-baseline sweep survives better in "User modeling ..." than
-in "Search and retrieval-augmented AI." Track names are re-cut most editions —
-confirm the current list before deciding, and remember the cap: at most 7
-submissions per author across all research tracks in 2026.
+flatters the abstract. A paper on how people delegate to a recommender agent, with a
+user study but no ranking-baseline sweep, survives better in "User Modeling ..." than
+in "Search, Recommendation, and Retrieval-Augmented AI." Track names are re-cut most editions —
+confirm the current list before deciding, and remember the 2027 cap: at most 7
+long and 7 short submissions per author.
 
 ## Lane selection inside the venue
 
 - **Full research paper** (8+refs+appendix ≤ 12 pages): a complete evidence
   program. The default.
-- **Short paper** (4 pages incl. references in 2026; main proceedings): one sharp
-  idea with focused evidence; the later deadline (+6 weeks in 2026) is a schedule
-  fact, not a quality discount.
-- **Web4Good** (2026 special track; main proceedings): work whose center is
-  measurable societal benefit; do not spin ordinary work into it.
-- **Industry track**: deployment truth over methodological novelty; different
-  platform (OpenReview in 2026) and reviewer expectations.
+- **Short paper** (4 pages incl. references and appendix; double-blind in 2027): one
+  sharp idea with focused evidence; the later deadline (three weeks after the long
+  papers in 2027) is a schedule fact, not a quality discount.
+- **Resource Track** (2027; 4 pages, named authors, Companion Proceedings): a dataset,
+  tool or service with a license, documentation and a working access link.
+- **Industry track**: deployment truth over methodological novelty; submitted through
+  the same OpenReview long/short forms in 2027 with "Industry Paper" set to Yes.
+- Web4Good, a 2026 special track, is **not** part of 2027.
 - **Workshops** (companion proceedings): early-stage or community-building work.
 
 ## The two chronic misroutes
@@ -80,23 +87,22 @@ submissions per author across all research tracks in 2026.
    Route it to the ML flagship and cite the web experiment as evidence there.
 2. **The homeless interdisciplinary paper**: strong social-science finding, thin
    computational novelty, submitted to a methods-leaning track. It needed
-   "Social networks and social media" (measurement-tolerant) or ICWSM. The fix is
+   "Social Networks and Social Media" (measurement-tolerant) or ICWSM. The fix is
    pool choice, not more models.
 
 ## Boundary cases of the current era
 
-- **LLM/RAG papers.** The venue added "Search and retrieval-augmented AI" as a
-  2026 track, so LLM work is welcome — *when the Web is load-bearing*: retrieval
+- **LLM/RAG papers.** The 2027 "Search, Recommendation, and Retrieval-Augmented AI"
+  track names LLMs, RAG and agentic search, so LLM work is welcome — *when the Web is load-bearing*: retrieval
   over live/adversarial corpora, LLM-generated content polluting web ecosystems,
   agents navigating real sites. An LLM fine-tuning method evaluated on static QA
   benchmarks remains an ML-venue paper wearing a web costume.
-- **Dataset and benchmark contributions.** The 2026 lineup had no dedicated
-  resource track (unlike some earlier editions and unlike KDD's separate
-  datasets-and-benchmarks track); a dataset paper competes inside a topical track
-  on the strength of its measurement or enabling analysis. Check the current
-  edition's calls before assuming either way.
-- **Web3/blockchain, WoT, and mobile.** In 2026 these lived inside "Systems and
-  infrastructure for Web, mobile, and WoT" and the economics track rather than as
+- **Dataset and benchmark contributions.** In 2027 there are two homes: the
+  "Evaluation, Human Computation, and Resources" research track (full review as a
+  long or short paper) and the separate 4-page Resource Track (Companion
+  Proceedings). Choose the first when the paper also carries a research claim.
+- **Web3/blockchain, WoT, and mobile.** In 2027 these live inside "Web Infrastructure
+  and Agentic Systems", "Security and Privacy" and "Web Economics and Digital Society" rather than as
   standalone tracks — evidence expectations follow the host track, not the
   subfield's own conferences.
 - **Ethics-centered work.** If harms analysis is the contribution, "Responsible
@@ -109,7 +115,7 @@ submissions per author across all research tracks in 2026.
       `webconf-writing-style`).
 - [ ] Track chosen by evidence held; second-choice track named in case the lineup
       changes at the portal.
-- [ ] Lane chosen (full/short/Web4Good/industry/workshop) with the calendar
+- [ ] Lane chosen (long/short/industry/resource/workshop) with the calendar
       (`webconf-workflow`) in view.
 - [ ] Per-author submission counts across the team checked against the cap.
 - [ ] The nearest sibling-venue alternative named, so the team knows its plan B.
@@ -119,7 +125,7 @@ submissions per author across all research tracks in 2026.
 ```text
 [Web-native] yes: <mechanism> / no: <reroute target>
 [Track] <primary> (evidence basis); fallback <secondary>
-[Lane] full / short / Web4Good / industry / workshop
+[Lane] long / short / industry / resource / workshop
 [Misroute risks] <dressed-up ML / homeless interdisciplinary / track mismatch>
 [Plan B] <sibling venue + what reframing it would need>
 ```

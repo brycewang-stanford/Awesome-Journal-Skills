@@ -22,9 +22,9 @@ PAR 的标志性特征是 **沟通研究与实践**：每篇文章都被期望�
 "so-what"**、一套在其自身方法论标准上站得住脚的研究设计、**双盲**准备，以及一份符合 **TOP 透明度准则**
 的材料（Dataverse / QDR）。
 
-官方依据核对于 **2026-06**（检索于 2026-06；以官网为准）。易变信息（主编与任期、确切字数上限、费用/APC、
+官方依据核对于 **2026-12-27**（检索于 2026-12-27；以官网为准）。易变信息（主编与任期、确切字数上限、费用/APC、
 投稿系统、政策措辞）会变化——未能直接确认的条目在
-[`resources/official-source-map.md`](resources/official-source-map.md) 中标记为 **待核实**。**请以官网为准。**
+[`resources/official-source-map.md`](resources/official-source-map.md) 中列为**未核实**。**请以官网为准。**
 
 ---
 
@@ -38,20 +38,20 @@ PAR 的约束不同于理论导向的 PA 期刊或政策分析期刊：
 | 看重             | **学科普遍意义 + 实务相关性**（研究↔实践的桥梁）                       | 纯学术、没有 "so-what" 的发现属于不对口            |
 | 方法             | 定量、实验、定性、混合方法——各按其标准评判                            | 不要把单一模板套到每篇论文                        |
 | 标志性要求       | **Evidence for Practice**——3–5 条面向实务者的要点                     | 与贡献一起起草，而非最后补上                      |
-| 出版方 / 所有方  | **Wiley** / **ASPA**                                                  | Wiley 投稿系统；请确认现行投稿门户                |
+| 出版方 / 所有方  | **Wiley** / **ASPA**                                                  | 经 **Wiley Authors** 投稿；自 2025 年 11 月起不再用 Editorial Manager |
 | 评审模式         | **双盲**                                                             | 匿名化稿件；以第三人称引用自己的既往工作          |
-| 费用             | 未列明 **投稿费**                                                     | 不要预算投稿费（请核实）待核实                    |
+| 费用             | 未列明 **投稿费**                                                     | 不要预算投稿费；可选开放获取 APC 为 4,460 美元    |
 | 篇幅             | **≤ 8,000 词**（含摘要/尾注/参考文献）；摘要 **≤ 150 词**             | 表、图、附录不计入字数                            |
-| 体例             | **APA 著者—年份制**                                                   | 请确认当前版次                                    |
-| 透明度           | **TOP 准则签署方**——Dataverse/QDR、数据可得性声明                     | 边做边准备材料；记录设计/数据处理决策            |
+| 体例             | **Chicago 著者—年份制**                                               | 参考文献写作者全名；用尾注，不用脚注              |
+| 透明度           | **TOP 准则签署方**——鼓励经 Dataverse/QDR 共享数据                     | 边做边准备材料；记录设计/数据处理决策            |
 | 文章类型         | Scholarly Take · Conceptualizing PA · Early Career Intel · Practically Speaking | 提前选定类型                          |
 
 ### 文章类型
 
 - **Scholarly Takes** —— 投稿的研究型稿件；主要的实证形式。
-- **Conceptualizing Public Administration** —— 概念/理论思想性文章与"PA 现状"评述。
+- **Conceptualizing Public Administration** —— **约稿**的概念/理论思想性文章与"PA 现状"评述。
 - **Early Career Intel** —— 青年学者的研究型稿件；同等严谨、范围更聚焦。
-- **Practically Speaking** —— 实务者与学者合著（常源自 PAR Talk / On PAR）。
+- **Practically Speaking** —— 至少一位学者与一位实务者合著；须附不超过 1,200 词的 Executive Summary。
 - **Public Administration in Print** —— 书评（不属于本实证技能栈范围）。
 
 ---
@@ -127,7 +127,7 @@ pubar-rebuttal
 | `pubar-research-design`         | 论证设计——改革 DiD、官僚/公民实验、案例、混合方法                           |
 | `pubar-data-analysis`           | 分析规范、不确定性、稳健性；让估计能支撑 Evidence for Practice              |
 | `pubar-tables-figures`          | 自足、可访问、向管理者展示效应量的图表                                      |
-| `pubar-writing-style`           | APA 体例；同时面向学者与实务者；写出诚实的 Evidence for Practice            |
+| `pubar-writing-style`           | Chicago 著者—年份体例；同时面向学者与实务者；写出诚实的 Evidence for Practice            |
 | `pubar-transparency-and-data`   | TOP 透明度；Dataverse/QDR；数据可得性声明；受限数据路径                     |
 | `pubar-review-process`          | 双盲评审、初筛、文章类型分流、决定谱系                                      |
 | `pubar-submission`              | 提交前检查——匿名化、字数/摘要上限、Evidence for Practice、投稿门户          |
@@ -136,7 +136,7 @@ pubar-rebuttal
 ### 资源
 
 - [`resources/external_tools.md`](resources/external_tools.md) —— PA 数据源（FedScope / FEVS / 政府普查 / WGI / QoG）及 R / Stata / Python 与定性/CAQDAS 工具
-- [`resources/official-source-map.md`](resources/official-source-map.md) —— 每条事实背后的 Wiley / ASPA 官方网址，未确认项标注 待核实
+- [`resources/official-source-map.md`](resources/official-source-map.md) —— 每条事实背后的 Wiley / ASPA 官方网址，未核实项在来源图中单独列出
 - [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) —— PAR 风格引言的 before→after 范例（虚构）
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) —— 按子领域 × 方法整理、经网络核实的真实 PAR 论文
 - [`resources/code/`](resources/code/) —— 内置的 Stata + Python 因果推断脚手架
@@ -159,7 +159,7 @@ pubar-rebuttal
 
 - 不替你写出可直接投稿的稿件
 - 不模拟任何特定编辑或审稿人的口味
-- 不断言易变元数据（现任主编与任期、确切上限、费用/APC、投稿门户、政策措辞）——请以官网为准；未确认项标注 待核实
+- 不断言易变元数据（现任主编与任期、确切上限、费用/APC、投稿门户、政策措辞）——请以官网为准；未核实项在来源图中单独列出
 - 不替你判断问题是否具备学科普遍意义、或实务要点是否诚实——这是研究者的责任
 
 ---

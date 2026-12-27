@@ -18,40 +18,53 @@ common avoidable failure is an under-anonymized manuscript; the second is forget
 ## Process facts (verify volatile items on the official page)
 
 - **Owner / publisher:** Public Management Research Association (PMRA) / Oxford University Press (OUP).
-- **Editors (re-verified 2026-06-22):** Editor-in-Chief **Ole Helby Petersen** and Co-Editor **Kim Sass
-  Mikkelsen** (both Roskilde University), serving a four-year term; re-verify the masthead on the live
+- **Editors (re-verified 2026-12-27):** **Ole Helby Petersen** and **Kim Sass Mikkelsen** (both Roskilde
+  University), serving a four-year term; re-verify the masthead on the live
   Editorial Board page before relying on it.
 - **Portal:** **Editorial Express** (`editorialexpress.com/jpart`). Submit one PDF containing title,
-  abstract, text, references, all tables/figures, plus any appendices.
+  abstract, text, references, all tables/figures, plus any appendices, and a **separate title page**.
+  The site can close for breaks (closed 24–31 December 2026).
 - **Review model:** **double-blind** — anonymize the manuscript; identifying info (name, funding,
-  acknowledgments) goes on the **cover sheet** only.
-- **Length:** **no longer than ~12,000 words, *including* abstract, tables, and references** (检索于
-  2026-06-22；以官网为准).
+  acknowledgments) goes on the **title page / cover sheet** only.
+- **Title page contents:** full title; names, affiliations (with country), valid emails and **a website or
+  ORCID link for each author**; word count; funding, human-subjects permission and acknowledgments if
+  applicable. Submissions with missing items are placed **on hold**.
+- **Length:** **no longer than 12,000 words, *including* abstract, tables, and references** (检索于
+  2026-12-27；以官网为准).
 - **Abstract:** state **theoretical approach, method and data, results, and implications for theory**
-  (no fixed word limit stated — 待核实).
+  (the Instructions state no word limit).
 - **Keywords:** **3–5**; the first three should indicate **theory, research theme, and method**.
-- **Style:** OUP **author-date**; alphabetical reference list **with DOIs**.
+- **Style:** **author-date**; alphabetical reference list with **valid DOIs at submission** for every
+  reference that has one (the page says "where available"). The editors check them, and AI-generated DOIs that do not resolve can mean rejection
+  without resubmission. JPART-specific formatting is needed only on acceptance.
+- **Alt text:** required for every figure, placed directly under its caption.
 - **Data policy:** authors must, where ethically possible, **publicly release data and code** as a
   condition of publication, with a mandatory **Data Availability Statement** (see
-  `jpart-transparency-and-data`).
-- **Fee:** **no submission fee** (re-verified 2026-06-22); open-access publication requires an OUP-handled
-  APC after acceptance (current figure 待核实 — confirm on the OUP page if choosing open access).
-- **ORCID:** not confirmed as required on the guidelines page (待核实).
+  `jpart-transparency-and-data`). "Available upon request" is not accepted.
+- **Fee:** no submission fee is stated; optional open access carries an OUP charge after acceptance (amount
+  not found on an official page — 待核实).
+- **AI use:** the JPART page has no disclosure rule of its own, but OUP's author policy requires
+  generative-AI use to be disclosed at initial submission in **both the cover letter and the
+  Acknowledgements** (tool and version, how used, how you checked it). At JPART acknowledgments sit on the
+  title page. Spelling, grammar and reference formatting are exempt; AI cannot be an author.
 
 ## Preflight checklist
 
 ### Length & format
-- [ ] Manuscript ≤ ~12,000 words *including abstract, tables, and references*
+- [ ] Manuscript ≤ 12,000 words *including abstract, tables, and references*
 - [ ] Abstract states theory → method/data → results → implications for theory
 - [ ] 3–5 keywords; first three signal theory / research theme / method
-- [ ] OUP author-date citations; reference list alphabetical with DOIs
+- [ ] Author-date citations; reference list alphabetical; every available DOI included and opened to confirm it resolves
+- [ ] Generative-AI use, if any, disclosed in the cover letter and in the Acknowledgements (title page)
+- [ ] Alt text under every figure caption
 
 ### Anonymity (double-blind)
 - [ ] No author names, affiliations, funding, or acknowledgments in the manuscript
 - [ ] Self-citations phrased in the third person; no "as we showed in…"
 - [ ] Identifying **file metadata stripped** (document properties, comments)
-- [ ] Separate **cover sheet** prepared with name/funding/acknowledgments
-- [ ] Pre-registration report blinded (hyperlinks anonymized) or placed on the cover sheet
+- [ ] Separate **title page** with names, affiliations + country, emails, website/ORCID links, word count,
+      funding, human-subjects permission, acknowledgments
+- [ ] Pre-registration linked through a working, anonymized hyperlink
 
 ### Transparency & compliance
 - [ ] **Data Availability Statement** drafted; data + code staged for public release
@@ -92,8 +105,8 @@ it lists as *not checked* still needs the manual items below.
 ## Output format
 
 ```
-【Length】≤ ~12,000 words incl. abstract/tables/references? [Y/N]
-【Anonymized】text + self-refs + file metadata clean; cover sheet separate? [Y/N]
+【Length】≤ 12,000 words incl. abstract/tables/references? [Y/N]
+【Anonymized】text + self-refs + file metadata clean; title page separate? [Y/N]
 【Abstract】theory → method/data → results → implications for theory? [Y/N]
 【Keywords】3-5, theory/theme/method first? [Y/N]
 【OUP author-date + DOIs】[Y/N]

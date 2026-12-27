@@ -8,7 +8,7 @@ description: Use when deciding whether a systems project is SOSP-shaped — a bu
 Use this months before any deadline, when the routing decision is still cheap. SOSP
 solicits work on "the design, implementation, analysis, evaluation, and deployment
 of computer systems software" (2026 CFP at `sigops.org/s/conferences/sosp/2026/cfp.html`,
-checked 2026-07-08) — a broad charter that in practice is filtered through one
+re-checked 2026-12-27) — a broad charter that in practice is filtered through one
 question: *is there an operating-systems principle here, embodied in something built
 and measured?*
 

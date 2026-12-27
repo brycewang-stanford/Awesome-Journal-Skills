@@ -1,6 +1,6 @@
 {
   "name": "wsdm-skills",
-  "description": "A 12-skill depth pack for WSDM (ACM International Conference on Web Search and Data Mining): venue fit, EasyChair submission audit, the no-rebuttal review reality, camera-ready via ACM production, artifacts and reproducibility for log-driven research, appendix-inclusive page budgeting, writing style, related work, experiments, and the single-cycle calendar. Grounded in the WSDM 2026 CFP (19th edition, Boise), WSDM 2025/2027 official pages, ACM DL proceedings, and dblp records checked on 2026-07-08.",
+  "description": "A 12-skill depth pack for WSDM (ACM International Conference on Web Search and Data Mining): venue fit, Microsoft CMT submission audit, the no-rebuttal review reality, camera-ready via ACM production, artifacts and reproducibility for log-driven research, appendix-inclusive page budgeting, writing style, related work, experiments, the Findings tier, and the single-cycle calendar. Grounded in the WSDM 2027 calls (20th edition, Hong Kong) and the WSDM 2026/2025 official pages checked on 2026-12-27, plus ACM DL and dblp records.",
   "version": "1.2.0",
   "author": {
     "name": "Bryce Wang",

@@ -28,8 +28,8 @@ A strong PMLA essay usually clears all four:
    why it matters. PMLA's readership is large and heterogeneous; write toward it.
 3. **An argument, not a survey.** PMLA publishes a claim defended through reading and reasoning, with
    the implications drawn out — not a literature digest or a descriptive account.
-4. **An answerable scope.** Sharp enough to argue convincingly in **6,000–9,000 words** (or ~3,500 for
-   a special feature), with close reading that earns its space.
+4. **An answerable scope.** Sharp enough to argue convincingly in **6,000–9,000 words** (at most
+   3,500 for a contribution to an accepted special feature), with close reading that earns its space.
 
 ## Framing past your specialty (write for the membership)
 
@@ -43,10 +43,13 @@ A strong PMLA essay usually clears all four:
 ## Venue choice
 
 - **Regular article** — full argument, broad interest, 6,000–9,000 words.
-- **Theories and Methodologies / The Changing Profession** — a timely, shorter intervention
-  (~3,500 words) on recent scholarship, a method, or the state of a field (see `pmla-theory-and-method`).
-- **Criticism in Translation** — a significant critical text made available in English.
-- **Little-known Documents** — an archival find presented with scholarly commentary
+- **Theories and Methodologies / The Changing Profession** — a **cluster** of typically 6–10 short
+  essays (≤ 3,500 words each) that a coordinator proposes to the Editorial Board, on a timely issue or
+  recent scholarship, or on a new and emerging field (see `pmla-theory-and-method`). You cannot send in
+  a single essay for these.
+- **Criticism in Translation** — a proposal to publish a significant critical text not yet available in
+  English.
+- **Little-known Documents** — a proposal to publish an archival find with an introductory statement
   (see `pmla-textual-evidence-and-close-reading`).
 
 ## Reframing micro-example (specialist pitch → PMLA pitch)
@@ -69,15 +72,18 @@ Fit is not only intellectual; the submission rules shape the decision:
   specialist journal may serve better.
 - **A declined manuscript cannot return.** Revised versions of previously submitted manuscripts are
   not considered — submit at full strength, not as a trial balloon.
+- **It uses your turn.** The MLA may desk-reject a new submission sent within a year of your last one,
+  and may refuse one while another of yours is under review.
 - **Special features run on their own clock**: Theories and Methodologies and The Changing
-  Profession proposals carry a **15 October** deadline and a **100-word** abstract (待核实).
+  Profession proposals are due **15 October** each fall (check the current year's date), with abstracts
+  of at most **100 words** for every contribution.
 
 ## Anti-patterns
 
 - "This text has never been read alongside that one" as the whole contribution (descriptive, narrow)
 - A theory showcase with no sustained reading of a text
 - A sprawling problem that cannot be argued within the word range
-- Choosing article length out of habit when a special feature would land harder
+- Writing a stand-alone 3,500-word piece for a special feature nobody has proposed
 
 ## Output format
 

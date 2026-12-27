@@ -71,8 +71,9 @@ materials and method, check access terms, and verify any PMLA-specific policy in
 | Review model | **Anonymous (blind)** — at least two reviewers, then the Editorial Board decides |
 | Article length | **6,000–9,000 words** (discursive notes included; Works Cited and translations excluded) |
 | Style | **MLA style** per the most recent **MLA Handbook** (in-text + Works Cited) |
-| Special features | Theories and Methodologies · The Changing Profession · Criticism in Translation · Little-known Documents · special-topic issues |
-| AI disclosure | Cite, at submission, all content created by an AI tool |
+| Special features | By proposal to the Editorial Board: Theories and Methodologies · The Changing Profession (clusters of essays) · Criticism in Translation · Little-known Documents · special issues |
+| AI disclosure | Cite, in the manuscript at submission, all content created by an AI tool; MLA template "AI Use Statement" |
+| Competing interests | Declaration on the title page / cover sheet, covering all authors (Cambridge) |
 
 ## 7. Cautions
 

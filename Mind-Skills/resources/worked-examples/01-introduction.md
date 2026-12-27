@@ -126,5 +126,5 @@ Mapped to this pack's skill checklists:
 
 > Next: see [`../exemplars/library.md`](../exemplars/library.md) for **real, web-verified Mind articles**
 > whose openings state a sharp thesis and enter a live debate, and
-> [`../official-source-map.md`](../official-source-map.md) for Mind's ~8,000-word limit, accessibility
+> [`../official-source-map.md`](../official-source-map.md) for Mind's length policy, accessibility
 > expectation, and triple-anonymous review.

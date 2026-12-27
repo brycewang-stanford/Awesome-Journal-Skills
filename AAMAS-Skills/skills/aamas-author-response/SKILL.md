@@ -7,15 +7,17 @@ description: Use when drafting an AAMAS rebuttal to preliminary OpenReview revie
 
 Use this after AAMAS preliminary reviews are released. Reopen the current OpenReview
 instructions and the rebuttal-window rules before drafting; response mechanics are
-cycle-specific and AAMAS reviews and decisions become public afterward.
+cycle-specific, and in 2026 the reviews of accepted papers became public afterward (the 2027 pages
+do not say).
 
 ## Triage
 
 - Answer only what can move the decision: correctness of the game model or proofs, the reality
   of the interaction claim, baseline/opponent fairness, reproducibility, and scope.
 - Use evidence already in the submission: sections, appendices, the supplement, theorem
-  statements, learning curves, and opponent-set definitions. AAMAS rebuttals do not add new
-  results and typically do not upload a revised paper.
+  statements, learning curves, and opponent-set definitions. Treat the rebuttal as
+  no place for new results (house advice; the 2027 pages state no such rule), and note that the
+  paper, supplement and metadata cannot be changed after the paper deadline.
 - Keep the reply anonymous: no institution, no named system, no private URLs or repository
   owners.
 - Correct outright factual errors first, then address requests for missing comparisons,

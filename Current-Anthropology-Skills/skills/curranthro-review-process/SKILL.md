@@ -15,26 +15,31 @@ debated in print.
 ## When to trigger
 
 - Before submitting, to stress-test against editorial screening and the CA✩ commentary
-- Choosing the right **article type** (only Major Articles get the full CA✩ Treatment)
+- Choosing the right **article type** (only Major Articles can get the CA✩ Treatment) and whether to request commentaries
 - Interpreting a decision letter and setting expectations
 - Understanding what reviewers — and later, commentators — are asked to weigh
 
 ## How CA review works
 
 1. **Editorial screening first.** The editor(s) assess fit, all-fields significance, and obvious ethics
-   issues before sending out for review. A technically fine but subfield-bound paper can be returned or
+   issues before sending out for review. Major Articles over 10,000 words and Reports over 5,000 are returned
+   without review. A technically fine but subfield-bound paper can be returned or
    redirected here. (CA receives roughly 230 manuscripts a year and accepts on the order of ~10% —
-   treat these as approximate, verify on the live site.)
-2. **Peer review.** Expert, often cross-subfield, referees evaluate the manuscript. Confirm the current
-   anonymity model on the live Instructions for Authors before assuming single/double anonymized.
-3. **The CA✩ Treatment (Major Articles).** Once a Major Article is accepted, the editors solicit
+   figures from a 2023 editor search, treat these as approximate.)
+2. **Peer review.** Expert, often cross-subfield, referees evaluate the manuscript. The Instructions
+   state no anonymity model, let authors suggest and oppose reviewers, and place acknowledgments in the
+   manuscript; ask the editorial office before assuming single- or double-anonymized review.
+3. **The CA✩ Treatment (Major Articles, author's choice).** At submission the author picks consideration **with
+   or without commentaries**; CA says articles without them will likely publish faster. On the commentary
+   route, once a Major Article is accepted, the editors solicit
    **Comments from an international range of relevant anthropologists**. These **signed Comments are
    published with the article**, and the **author writes a Reply** that is printed alongside. This is the
    journal's signature: your paper appears *with* its critics and your response, all at once.
 4. **Decision categories.** Reject; revise-and-resubmit (major/minor); accept. R&R is the common positive
    outcome; exact portal labels are not fixed in this pack.
-5. **Article-type-specific paths.** Reports go through review **without** the full CA✩ commentary; Forums
-   are curated multi-author debates; Discussion items/Comments (≤ 800 words) respond to recent CA pieces.
+5. **Article-type-specific paths.** Reports and the shorter formats go through review **without**
+   the CA✩ commentary; discussion items (≤ 800 words) respond to research from the previous 8 months. An
+   author may have only one submission under consideration at a time.
 
 ## The two audiences you must satisfy
 
@@ -56,7 +61,7 @@ debated in print.
 ## Anti-patterns
 
 - Submitting a single-subfield paper to an all-fields journal with no broad framing
-- Forgetting the CA✩ Treatment: writing an argument that cannot survive published, signed Comments
+- Taking the commentary route unprepared: writing an argument that cannot survive published, signed Comments
 - Targeting a Major Article when the work is really a Report (or vice versa)
 - Ignoring an obvious related literature or a non-metropolitan scholarship (your commentators won't)
 - Leaving consent/heritage/anonymization unresolved and hoping review will overlook it
@@ -65,18 +70,18 @@ debated in print.
 
 ```
 【Screening check】fit / all-fields significance / ethics — any red flags?
-【Article type】Major Article (CA✩) / Report / Forum / Discussion (right path?)
+【Article type】Major Article (with CA✩ / without) / Report / shorter format / discussion item (right path?)
 【Significance】broad enough to clear "subfield-only"? [Y/N]
 【Commentary-readiness】bold + defensible enough for published Comments? [Y/N]
 【Likely commentators】camps anticipated and pre-engaged? [Y/N]
 【Ethics cleared】consent / anonymization / heritage resolved? [Y/N]
-【Realistic outcome】reject / R&R / (rare) accept → then CA✩ Comments for Major Articles
+【Realistic outcome】reject / R&R / (rare) accept → then CA✩ Comments if that route was chosen
 【Next】curranthro-submission (or curranthro-rebuttal if decided / Comments received)
 ```
 
 ## Calibration anchors (hedged)
 
-- The **CA✩ Treatment applies to Major Articles**: expect to write a Reply to published Comments — a
+- The **CA✩ Treatment applies to Major Articles submitted with commentaries**: expect to write a Reply to published Comments — a
   different task from a normal R&R (see `curranthro-rebuttal`).
 - Manuscript volume (~230/yr) and acceptance (~10%) figures circulate publicly but vary by year — verify
   on the live Wenner-Gren / UChicago Press pages.

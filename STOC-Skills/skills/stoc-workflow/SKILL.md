@@ -1,26 +1,28 @@
 ---
 name: stoc-workflow
-description: Use when planning a STOC (ACM Symposium on Theory of Computing) project calendar — backward planning to the early-November deadline, the STOC/FOCS alternating two-deadline year that theory groups schedule around, full-version and camera-ready milestones, and the June TheoryFest endpoint.
+description: Use when planning a STOC (ACM Symposium on Theory of Computing) project calendar — backward planning to the early-November deadline, the STOC/FOCS alternating two-deadline year that theory groups schedule around, the author video, full-version and camera-ready milestones, and the June conference endpoint.
 ---
 
 # STOC Workflow
 
 STOC is a conference with per-edition leadership, not a journal: SIGACT appoints
-a fresh program committee and chair every year (STOC 2026: PC chair Artur
-Czumaj; verified 2026-07-08 via the CFP), there is no standing editor, and
-publication costs ride on conference registration rather than author fees.
-Anchor timeline, 2026 cycle: submissions November 4, 2025 (4:59pm EST);
-notification by February 1, 2026; camera-ready and public full version March 31,
-2026 (AoE); conference June 22–26, 2026, Salt Lake City, inside a five/six-day
-TheoryFest program. Every date below is that cycle's snapshot — reopen
-`acm-stoc.org` for the live year before acting on any of them.
+a fresh program committee and chair every year (STOC 2027: PC chair Shachar
+Lovett; verified 2026-12-27 via the CFP), and there is no standing editor.
+Publication is open access and **may carry an article processing charge**: papers
+not covered by an ACM Open institution can owe an APC unless ACM grants a waiver.
+Anchor timeline, 2027 cycle: papers November 2, 2026 (11:59pm AoE); author video two
+weeks later; notification by February 1, 2027; camera-ready April 1, 2027; conference
+June 6–10, 2027, Atlanta, as part of FCRC, with an AI day on June 11. Every date below
+is that cycle's snapshot — reopen `acm-stoc.org` for the live year before acting on
+any of them.
 
 ## The two-beat theory year
 
 The field's real planning unit is not one deadline but the STOC/FOCS pair:
 STOC submissions close in early November for a June conference; FOCS closes in
 early April for a fall conference (FOCS 2026: deadline April 1, 2026, 21:00
-UTC; conference November 8–11, 2026, New York — verified 2026-07-08). The same
+UTC; conference November 8–11, 2026, New York — verified 2026-07-08; no FOCS 2027
+call was online on 2026-12-27). The same
 community, largely overlapping reviewer pools, near-identical scope. Strategic
 consequences:
 
@@ -51,47 +53,49 @@ broken proof for arriving on time.
 - **T−3 weeks:** hostile-read by a colleague outside the sub-area; their
   confusion map drives the final overview rewrite.
 - **T−1 week:** literature re-sweep (arXiv/ECCC), objection-ledger check
-  (`stoc-author-response`), anonymity sweep and HotCRP dry run
-  (`stoc-submission`). If opting into a pre-submission feedback experiment
-  (2026: full paper due ~3 days early), the paper must be done here.
-- **T:** upload with hours to spare; the deadline is a US-Eastern wall-clock
-  time, not AoE, and this catches Europeans annually.
+  (`stoc-author-response`), author-block and HotCRP dry run
+  (`stoc-submission`). If opting into pre-submission AI feedback, the paper must
+  be done here.
+- **T:** upload with hours to spare; the clock changes by cycle (4:59pm US-Eastern
+  for 2026, 11:59pm AoE for 2027).
+- **T+2 weeks (STOC 2027):** the required 20–30 minute author video is due; a paper
+  without one is considered withdrawn.
 
 ## Between submission and decision (Nov–Feb)
 
-- Post or refresh the arXiv/ECCC version if the cycle's double-blind rules
-  permit (待核实 — check the live CFP's stance on preprints during review).
+- Post or refresh the arXiv/ECCC version. STOC 2027 recommends it (the organizers
+  make every submission public anyway); STOC 2026 also allowed preprints.
 - Keep a corrections file: any bug or improvement found post-submission goes in
   it, dated. If a chair-mediated query arrives, answers come from this file; if
   acceptance arrives, it becomes the camera-ready worklist.
 - Do not silently rewrite the posted preprint mid-review in ways that diverge
   from the submitted PDF; reviewers may be reading both.
 
-## From acceptance to Salt Lake City (Feb–Jun)
+## From acceptance to the conference (Feb–Jun)
 
 1. Triage the corrections file into camera-ready fixes vs. full-version-only
    improvements (`stoc-camera-ready`).
-2. Hit both March 31 deliverables: the ACM proceedings version and the public
-   full version with complete proofs — the CFP treats the second as an
-   expectation of acceptance, not a courtesy.
+2. Hit the camera-ready deadline (April 1, 2027) with the 12-page `acmart` sigconf
+   version, and keep a public full version with complete proofs. STOC 2026 expected that
+   full version by camera-ready; STOC 2027 instead posts the submissions themselves.
 3. Prepare the TheoryFest talk: one theorem, one technique, one open problem;
    rehearse to the announced slot length. Poster/workshop add-ons follow the
    program announcement (待核实 per cycle).
-4. Confirm registration and attendance obligations from the acceptance email
-   (待核实; not stated in the CFP excerpts verified for this pack).
+4. Register: one author of each accepted paper is expected to register and present.
+   If travel restrictions may leave no author able to attend, contact the program chair
+   3–4 weeks before the conference (STOC 2027 CFP).
 
-## The cycle at a glance (2026 snapshot)
+## The cycle at a glance (STOC 2027 snapshot)
 
 ```text
-2025-11-01  optional LLM-feedback upload (experiment; 3 days early)
-2025-11-04  STOC deadline, 4:59pm EST
-2026-02-01  decisions out (at the latest)
-2026-02..03 accepted: corrections triage, ACM reformat, talk draft
+2026-11-02  STOC paper deadline, 11:59pm AoE (HotCRP)
+2026-11-16  author video deadline, AoE (header and conference page say 11-17)
+2027-02-01  decisions out (at the latest)
+2027-02..03 accepted: corrections triage, ACM reformat, talk draft
             rejected: repair memo -> FOCS decision point
-2026-03-31  camera-ready (AoE) + full version live on arXiv/ECCC
-2026-04-01  FOCS 2026 deadline, 21:00 UTC (the other beat)
-2026-06-22  STOC / TheoryFest week opens, Salt Lake City
-2026-11-08  FOCS 2026 conference, New York
+2027-04-01  camera-ready; also workshop-proposal deadline
+2027-06-06  STOC opens, Atlanta (FCRC); AI day on 2027-06-11
+FOCS 2027   deadline not published as of 2026-12-27 (FOCS 2026 was April 1)
 ```
 
 Print the equivalent table for the live year from the current CFPs before
@@ -100,16 +104,18 @@ using it; both venues move their dates by days-to-weeks between cycles.
 ## Ownership map for multi-author teams
 
 Name one owner each for: proof verification, the twelve-page story, the
-literature sweep, anonymity/format compliance, and the full-version release.
+literature sweep, format and disclosure compliance, the author video, and the
+full-version release.
 The two that slip when shared are verification ("I thought you checked Lemma
 5") and the full version ("the arXiv update can wait") — both are
 reputation-priced at this venue.
 
 ## Cycle-volatility warnings
 
-- Deadlines, the guaranteed-read window, double-blind details, and any feedback
-  experiments are re-set annually in the CFP; the TheoryFest format itself
-  evolves (待核实 whether future editions keep the expanded-week structure).
+- Deadlines, the guaranteed-read window, the anonymity rule (double-blind in 2026,
+  named in 2027), the video and submission-cap experiments, and AI feedback are
+  re-set annually in the CFP; the conference week changes shape too (a standalone
+  TheoryFest in 2026, part of FCRC in 2027).
 - FOCS mechanics are set independently by the IEEE TCMF side; never infer one
   venue's rules from the other's.
 

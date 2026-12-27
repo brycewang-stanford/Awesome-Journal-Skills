@@ -10,7 +10,7 @@ English | [简体中文](README.zh-CN.md)
 
 Twelve agent skills for manuscripts targeted at **The World Bank Economic Review (WBER)**. The pack is tuned to policy-relevant development economics, impact evaluation, institutions, trade, labor, agriculture, and poverty; it keeps the manuscript distinct from Journal of Development Economics, World Development, Economic Development and Cultural Change, and AEJ Applied and emphasizes development-policy evidence with transparent data construction and actionable interpretation.
 
-**Official basis checked 2026-06** (re-check volatile details before submission): see [`resources/official-source-map.md`](resources/official-source-map.md).
+**Official basis checked 2026-12-27** (re-check volatile details before submission): see [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## Why a separate stack?
 
@@ -65,7 +65,7 @@ wber-workflow → wber-topic-selection → wber-literature-positioning → wber-
 ## Related Links
 
 - https://academic.oup.com/wber
-- https://academic.oup.com/wber/pages/General_Instructions
+- https://academic.oup.com/wber/pages/Author_Guidelines
 
 ## License
 

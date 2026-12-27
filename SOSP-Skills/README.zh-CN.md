@@ -10,14 +10,13 @@ SOSP 形态、按春季 abstract 与全文两道 HotCRP 关口倒排日程、把
 范围极窄的 author response、把 7 月的录用转化为 shepherd 把关的 13/14 页
 camera-ready，并通过 sysartifacts 的 artifact evaluation 争取 ACM badges。
 
-官方依据核验日期：2026-07-08。已核验 sigops.org 上的 SOSP 2026 Call for Papers 与
+官方依据最近复核日期：2026-12-27。已核验 sigops.org 上的 SOSP 2026 Call for Papers 与
 author guidelines、sosp26 HotCRP deadlines 页、sysartifacts 的 SOSP 2025/2026
 artifact-evaluation 页面、SIGOPS 年度化公告、SIGOPS Hall of Fame、ACM Digital
 Library 的 SOSP proceedings 以及 dblp。每条逐年变化的事实都能在
 [`resources/official-source-map.md`](resources/official-source-map.md) 中追溯到
-URL；无法当场钉死的条目一律标注 **待核实**，绝不臆测。构建期间对 sigops.org 的直接
-抓取被网关拦截（403），source map 同时记录了"搜索引擎渲染 + ACM DL/dblp 交叉验证"的
-替代核验方法。
+URL；无法当场钉死的条目一律标注 **待核实**，绝不臆测。SOSP、HotCRP 与 sysartifacts 页面
+均在该日直接读取。
 
 ## SOSP 的独特之处
 
@@ -36,13 +35,13 @@ URL；无法当场钉死的条目一律标注 **待核实**，绝不臆测。构
 - **职责范围极窄的 response。** PC 会议前的 author response 只做两件事：纠正评审
   中的事实错误、回答审稿人明确提出的问题 —— 不得加新实验、不得承诺后续工作，强烈
   建议 500 词以内。
-- **决定在会议室里做出。** 单轨 PC meeting 会现场辩论每篇候选论文；正文与 response
+- **决定在会议室里做出。** 论文的最终审议在 PC meeting 上进行；正文与 response
   都要写给"替你辩护的人"，而不是为了抬高平均分。
 - **带 shepherd 的 camera-ready，页数扩容。** 终版 13 页 technical content，
   shepherd 可批准第 14 页 —— 多出的空间是留给评审意见的。
 - **录用后的合作式 artifact evaluation。** sysartifacts 社区在决定之后运行 SOSP 的
-  AE：single-blind，窗口期内允许作者修复问题，badge 目标（Available / Functional /
-  Reusable，外加 Distinguished Artifact）由作者自选。
+  AE：single-blind，窗口期内允许作者修复问题，作者从三种 badge 组合中选择目标（Available /
+  Functional / Reproduced，外加 Distinguished Artifact）。
 - **可引用的学术谱系。** SIGOPS Hall of Fame 与五十余年的 proceedings 意味着
   related work 会被一个熟知谱系的 PC 检验；exemplars library 收录了核验过的 SOSP
   经典，以及绝不能误归给 SOSP 的 OSDI/ATC 名作。
@@ -57,7 +56,7 @@ URL；无法当场钉死的条目一律标注 **待核实**，绝不臆测。构
 | [`sosp-artifact-evaluation`](skills/sosp-artifact-evaluation/SKILL.md) | 通知后数日内在 sysartifacts 注册、按可运行性给 claim 分层、选定 badge、为交互窗口配人。 |
 | [`sosp-reproducibility`](skills/sosp-reproducibility/SKILL.md) | 把平台钉死到用户态以下、机械化采集环境、让每张图一条命令即可从日志重建。 |
 | [`sosp-supplementary`](skills/sosp-supplementary/SKILL.md) | 在正文与独立补充文档之间切分内容，绝不把评审关键证据流放到补充材料。 |
-| [`sosp-review-process`](skills/sosp-review-process/SKILL.md) | 建模分轮评审、response 窗口与 PC meeting；按"还能改变什么"给评审意见分诊。 |
+| [`sosp-review-process`](skills/sosp-review-process/SKILL.md) | 建模评审各阶段、response 窗口与 PC meeting；按"还能改变什么"给评审意见分诊。 |
 | [`sosp-writing-style`](skills/sosp-writing-style/SKILL.md) | 以可提取的 principle 开篇、搭建首页论证弧线、给 12 页做预算、让图自己说话。 |
 | [`sosp-related-work`](skills/sosp-related-work/SKILL.md) | 沿 SOSP/OSDI 谱系按结构轴定位；处理第三人称自引与 concurrent work。 |
 | [`sosp-experiments`](skills/sosp-experiments/SKILL.md) | 把 claim 映射到实验、公平调优 baseline、覆盖微基准/端到端/trace 三层、带分布报告尾延迟。 |
@@ -68,7 +67,7 @@ URL；无法当场钉死的条目一律标注 **待核实**，绝不臆测。构
 
 | 资源 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 本包全部事实的官方 URL，核验日期 2026-07-08，含网关受阻时的核验方法与待核实清单。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 本包全部事实的官方 URL，2026-12-27 复核，含读取方式、机器可读规则与待核实清单。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 在线官方系统（CFP、HotCRP、sysartifacts、ACM DL、Hall of Fame）及作者侧检查清单与"禁止推断"规则。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 按"问题 × principle"组织的已核验 SOSP 经典，以及绝不能归到 SOSP 名下的 OSDI/ATC/EuroSys 名作。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 一篇虚构系统论文的摘要与引言按 SOSP 首页弧线逐步重写的前后对照。 |
@@ -80,13 +79,16 @@ URL；无法当场钉死的条目一律标注 **待核实**，绝不臆测。构
 | --- | --- |
 | Abstract registration | 2026-03-27（AoE 为 03-26） |
 | 全文截止 | 2026-04-02 7:59:59 AM EDT（AoE 为 04-01） |
+| Author response | 2026-06-22 至 06-24 |
 | 录用通知 | 2026-07-03 |
+| Artifact 提交 | 2026-07-13（AoE） |
 | Camera-ready | 2026-08-28 |
 | 会议（布拉格，捷克） | 2026-09-29 至 10-02 |
 
-以本包核验日（2026-07-08）计，2026 届的决定刚刚公布：录用团队正处于
-shepherding/AE/行程三线冲刺中，被拒团队正在年度化的 SOSP/OSDI 巡回上改投。
-SOSP 2027 尚无任何公开日期（待核实）；永远不要对着"推断出来的截止日"倒排日程。
+截至 2026-12-27，2026 周期已全部结束。SIGOPS 公告把 SOSP 2027 的举办地列为加拿大
+温哥华，但尚无 SOSP 2027 的征稿、日期或截止时间；永远不要对着"推断出来的截止日"
+倒排日程。SOSP 2026 论文适用 ACM 开放获取模式：除非作者机构已加入 ACM Open，否则需付
+APC（ACM/SIG 会员 250 美元，非会员 350 美元）。
 
 ## 目录结构
 

@@ -68,7 +68,7 @@ JM uses **AMA house style**: author-date in-text citations, full author names fo
 - **Submission portal**: ScholarOne / Manuscript Central (Sage Track) at **mc.manuscriptcentral.com/ama_jm**; online submission only.
 - **Anonymization**: double-anonymized review — remove all author/institution identifiers from the manuscript.
 - **Plagiarism/originality**: screened with **iThenticate**.
-- **Data Availability Statement** required on the title page of final manuscripts.
+- **Data Availability Statement** required on the separate title page file at submission (and in the final manuscript), not in the anonymized main document.
 
 ## 5. Reproducibility & Transparency (JM Dataverse)
 

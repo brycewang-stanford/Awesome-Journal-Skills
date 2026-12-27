@@ -9,7 +9,7 @@ description: Use when deciding which wber-* sub-skill to invoke next, or when se
 
 This is the router. It tells you **which wber-* skill to use at the current stage** of a manuscript aimed at *The World Bank Economic Review* (WBER) — the **rigorous empirical development-economics** journal published by **Oxford University Press for the World Bank** (founded 1986, quarterly). WBER prizes two things at once: **credible identification** AND **clear development-policy relevance** for a World Bank / policymaker audience. A paper that nails one and ignores the other is the classic WBER misfire.
 
-Default assumption: unless the user says otherwise, treat the target as WBER. Operational tells that you are at WBER and not a sibling: the journal **requires public release of all data and code as a condition of publication** (it is, by repute, the only development *field* journal that does this routinely); review is **single-anonymized** (referees blind, author names on the title page); there is a **40-page total cap** including everything; and WBER welcomes **short-format policy-relevant papers** alongside full articles. Editors as of 2026: **Eric Edmonds and Nina Pavcnik (Dartmouth)** (检索于 2026-06；以官网为准). Re-verify volatile specifics on the OUP WBER pages.
+Default assumption: unless the user says otherwise, treat the target as WBER. Operational tells that you are at WBER and not a sibling: the journal **requires public release of data and code, where ethically possible, as a condition of publication**; review is **single-anonymized** (referees blind, author names on the title page); there is a **40-page total cap** including everything; and WBER takes **Short Papers** (main text under 7,000 words, abstract ≤150 words, up to 5 exhibits) alongside full articles. Editor: **Eric Edmonds (Dartmouth)** (检索于 2026-12-27；以官网为准). Re-verify volatile specifics on the OUP WBER pages.
 
 ## When to trigger
 
@@ -27,7 +27,7 @@ Default assumption: unless the user says otherwise, treat the target as WBER. Op
 | Causal design (RCT/DiD/RD/IV) credibility is the bottleneck | `wber-identification` |
 | A development model is needed to interpret or to run a counterfactual | `wber-theory-model` |
 | Results may be specification-, sample-, or inference-sensitive | `wber-robustness` |
-| Exhibits are dense; significance asterisks still present | `wber-tables-figures` |
+| Exhibits are dense; inference shown only by significance asterisks | `wber-tables-figures` |
 | Prose buries the policy "so what"; intro/abstract do not land | `wber-writing-style` |
 | Data + code deposit, README, DOI link, restricted-data path | `wber-replication-package` |
 | Want to anticipate referee objections before submitting | `wber-referee-strategy` |
@@ -41,7 +41,7 @@ Default assumption: unless the user says otherwise, treat the target as WBER. Op
 3. `wber-identification` — make the causal design credible
 4. `wber-theory-model` — only if interpretation or counterfactual needs a model
 5. `wber-robustness` — threat-by-threat, not an appendix dump
-6. `wber-tables-figures` — exhibits a policymaker can read; no asterisks
+6. `wber-tables-figures` — exhibits a policymaker can read; SEs/CIs, not stars alone
 7. `wber-writing-style` — make the policy contribution land (abstract + intro last)
 8. `wber-replication-package` — assemble the data + code deposit with a DOI
 9. `wber-referee-strategy` — pre-empt the predictable objections
@@ -54,9 +54,9 @@ Default assumption: unless the user says otherwise, treat the target as WBER. Op
 
 - Treating WBER as interchangeable with the **Journal of Development Economics** (the rigorous-dev-econ *field* journal — equally demanding on method but less insistent on a World Bank policy hook)
 - Treating WBER as **World Development** (interdisciplinary, broader on qualitative/mixed methods)
-- Routing a **survey or literature overview** to WBER — that belongs at the **World Bank Research Observer** (not refereed; Editorial-Board reviewed)
+- Routing a **survey or literature overview** to WBER — that belongs at the **World Bank Research Observer** (accessible overviews for non-specialists; check its own review process)
 - Polishing prose before design, contribution, and the evidence hierarchy are stable
-- Letting the appendix carry claims the main 40 pages must establish
+- Letting the online appendix carry claims the main 40 pages must establish
 
 ## Routing by paper archetype
 
@@ -68,7 +68,7 @@ WBER spans several development archetypes, and the binding constraint differs. R
 | policy-reform DiD / RD around a developing-country reform | staggered-DiD bias or RD manipulation | `wber-identification` |
 | measurement / poverty / inequality using LSMS/DHS/admin data | data construction transparency + reproducibility | `wber-replication-package` → `wber-robustness` |
 | development model + structural counterfactual | what identifies parameters; policy-invariance | `wber-theory-model` → `wber-identification` |
-| short-format policy note | sharp single result + tight framing | `wber-topic-selection` → `wber-writing-style` |
+| Short Paper (focused result with policy implications) | sharp single result + tight framing | `wber-topic-selection` → `wber-writing-style` |
 
 ## Worked routing example (illustrative)
 

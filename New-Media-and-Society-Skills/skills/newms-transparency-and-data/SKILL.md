@@ -48,6 +48,12 @@ documentation that lets a stranger judge your claims without overstating a repli
   raw platform data cannot be redistributed (give a documented access path).
 - **Qualitative**: protect informants first; share coding schemes and anonymized excerpts that support
   the claims without exposing participants.
+- **AI use**: disclose it at every stage (ideation, data identification, collection, management, analysis,
+  writing) in the **mandatory cover letter**; Sage policy also wants material AI use disclosed on the
+  title page and in the manuscript.
+- **Survey and panel studies**: disclose sampling design, sample size, weighting assumptions, question
+  wording/order, recruitment and retention, age/gender if collected, and attrition in the supplementary
+  materials; do not write "representative sample" for weighted data without stating the assumptions.
 - **Confidentiality outranks sharing**: state clearly when and why data cannot be shared, and what *can*.
 
 ## Worked micro-example (illustrative)
@@ -72,8 +78,8 @@ Transparency statement: "Coding scheme, anonymized excerpts, and analysis code a
 
 - **Public ≠ consented.** The ethics question is harm and reasonable expectations, not mere availability.
 - **Anonymize against reverse-search.** Verbatim posts and visible handles can re-identify users — paraphrase.
-- **Transparency, not a replication gate.** SAGE asks authors to include a data-availability statement
-  and encourages sharing data where ethical/legal constraints allow; do not promise raw platform data
+- **Transparency, not a replication gate.** SAGE encourages sharing data and including a data-availability
+  statement (it is on the title-page list) where ethical/legal constraints allow; do not promise raw platform data
   that cannot be shared.
 
 ## Anti-patterns

@@ -1,6 +1,6 @@
 ---
 name: hri-author-response
-description: Use when writing the single ACM/IEEE HRI full-paper rebuttal that responds to three external reviewers and two area chairs — triaging study-design and statistics critiques, correcting misreadings, promising only what a camera-ready can deliver, staying anonymous and within the length limit, and giving the online reviewer discussion reasons to raise scores.
+description: Use when writing the single ACM/IEEE HRI full-paper rebuttal that responds to three external reviewers and the 1AC meta-review (and is later read by a 2AC) — triaging study-design and statistics critiques, correcting misreadings, promising only what a camera-ready can deliver, staying anonymous and within the 5000-character limit, and giving the online reviewer discussion reasons to raise scores.
 ---
 
 # HRI Author Response (Rebuttal)
@@ -9,13 +9,15 @@ HRI gives you **one** rebuttal, and it matters: because reviewers **discuss and 
 after** it, a focused rebuttal routinely changes decisions. But it is a conference rebuttal, not a
 journal revise-and-resubmit — you cannot run a new study before the deadline, and there is **no
 in-cycle major-revision round**. The job is to make the reviewers who read your paper feel their
-concerns were heard and, where they are genuinely wrong, corrected. Timing for the HRI 2026 cycle:
-rebuttal due ~12 Nov 2025 (see `resources/official-source-map.md`); confirm the length/format limit
-in the current instructions (**待核实**).
+concerns were heard and, where they are genuinely wrong, corrected. HRI 2027 rules (read 2026-12-27, see
+`resources/official-source-map.md`): a **self-contained text box of up to 5000 characters, no links**
+(reviewers are told to ignore any). Reviews came out October 28 and rebuttals were due November 3,
+2026, so plan for about a week. The rebuttal is for clearing up misunderstandings, not for adding major
+revisions.
 
 ## Before writing: triage every point
 
-For each concern across the three externals and two ACs, sort into:
+For each concern across the three externals and the 1AC meta-review, sort into:
 
 - **Misreading** — the reviewer misunderstood something already in the paper. Correct it crisply,
   quoting where it is (section/figure), without blaming the reviewer.
@@ -61,7 +63,7 @@ broken ones.
   once, well, and note it addresses R1/R3.
 - Lead with the **most decisive** points; a tight limit means the last third may be skimmed.
 - Be **concrete and quantitative**: quote the section, give the number, name the exact change.
-- **Stay within the length limit** and any format rules; over-length rebuttals can be truncated.
+- **Stay within the length limit** (HRI 2027: 5000 characters) and put nothing behind a link.
 - **Stay anonymous** — no author/institution names, no identifying links, no "as we showed in [our
   other paper]" in first person.
 - **Professional tone.** Thank reviewers briefly, never argue with their competence or tone; give the
@@ -76,9 +78,11 @@ broken ones.
 
 ## After the rebuttal
 
-The 1AC opens an **online discussion**; you will not see it. Your rebuttal is the last input you
+The 1AC opens an **online discussion**; you will not see it. A 2AC then reads the reviews, the
+meta-review, and your rebuttal for the first time, so write for a reader new to the paper. Your rebuttal is the last input you
 control before the PC meeting, so make it self-sufficient. If accepted (possibly with shepherding),
-carry every promise into `hri-camera-ready`; if rejected, mine the reviews and re-route with
+carry every promise into `hri-camera-ready`; if rejected, check for a **THRI Revision
+Option** nomination (30 days to accept, if you opted in), then mine the reviews and re-route with
 `hri-topic-selection`.
 
 ## Output format
@@ -88,6 +92,6 @@ carry every promise into `hri-camera-ready`; if rejected, mine the reviews and r
 [Decisive points] the 2-3 objections the rebuttal must win, per reviewer
 [Responses] each: correction or promised change, concrete + quantitative
 [Promises] all deliverable in camera-ready within 8 pages? no new-study promises?
-[Anonymity + length] third-person, within limit?
+[Anonymity + length] third-person, ≤ 5000 characters, no links?
 [Draft] <the rebuttal, grouped by concern, decisive-first>
 ```

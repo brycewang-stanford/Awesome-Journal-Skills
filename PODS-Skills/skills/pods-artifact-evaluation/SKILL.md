@@ -41,12 +41,12 @@ the appendix so each proof is found and checked without reconstructing context.
 
 ```text
 [Appendix]     complete proofs of every deferred result, in the submitted PDF (acmsmall, unlimited
-               appendix); PODS forbids external/online appendices
+               appendix), incorporated at submission; read at the committee's discretion
 [Mapping]      an explicit body -> proof map: each theorem/lemma forward-references its proof location
 [Self-contain] each proof restates the claim, lists assumptions, cites the exact prior lemmas used
 [Assumptions]  every conditional bound labeled with its conjecture where it is used
-[Full version] an arXiv full version prepared: anonymized (or withheld) at submission, public at
-               camera-ready with a DOI link to the PACMMOD article
+[Full version] an arXiv full version prepared: may be posted before submission but never linked from it;
+               completed at camera-ready with a DOI link to the PACMMOD article
 [Optional code] only if the paper claims practicality: a small, documented public repo, clearly
                secondary, that reproduces the illustrative measurements
 ```
@@ -54,8 +54,8 @@ the appendix so each proof is found and checked without reconstructing context.
 ## Anonymized submission package vs. public full version
 
 - **At submission:** the proof appendix ships inside the anonymized PDF — no author names,
-  acknowledgements, funding, or a named system; any arXiv full version is withheld or anonymized so it
-  cannot reveal authorship.
+  acknowledgements, or grant numbers, and no link to the arXiv version (posting a draft there is
+  allowed).
 - **After acceptance:** post the de-anonymized full version on arXiv, add the DOI link in the
   camera-ready, and (if a code illustration exists) make its repository public. This is the PODS
   analogue of releasing an artifact — a readable full proof, not a runnable badge.
@@ -83,6 +83,6 @@ add a small optional repository — stated honestly as illustration, not evidenc
 [Appendix] every deferred proof present in the submitted PDF? yes/no
 [Claim mapping] <theorem -> proof location present and forward-referenced? yes/no>
 [Assumptions] <conditional bounds labeled at point of use? yes/no>
-[Full-version plan] <arXiv prepared, anonymized now, DOI-linked at camera-ready>
+[Full-version plan] <arXiv prepared, not linked from the submission, DOI-linked at camera-ready>
 [Optional code] <present only if practicality claimed; clearly secondary? yes/no/NA>
 ```

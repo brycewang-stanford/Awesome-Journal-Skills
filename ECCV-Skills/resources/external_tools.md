@@ -1,12 +1,11 @@
 # External Tools - ECCV
 
-Access date: 2026-07-08
+Access date: 2026-12-27 (ECCV 2026 pages; other links 2026-07-08)
 
 Open these surfaces before giving cycle-specific ECCV advice. ECCV rules are
-rewritten every two years; direct fetches of `eccv.ecva.net` were blocked in the
-verification environment (see the access-method note in
-[`official-source-map.md`](official-source-map.md)), so confirm each page loads
-for you directly.
+rewritten every two years; the ECCV 2026 pages opened directly on 2026-12-27 (see
+the access-method note in [`official-source-map.md`](official-source-map.md)), and
+no ECCV 2028 page existed yet.
 
 ## Official surfaces
 
@@ -15,6 +14,9 @@ for you directly.
 - Call for papers: https://eccv.ecva.net/Conferences/2026/CallForPapers
 - Submission policies: https://eccv.ecva.net/Conferences/2026/SubmissionPolicies
 - Author FAQs: https://eccv.ecva.net/Conferences/2026/FAQs
+- ECCV 2026 author kit (LaTeX): https://github.com/paolo-favaro/paper-template
+- Contribution types: https://eccv.ecva.net/Conferences/2026/AuthorContributionTypes
+- Registration rules for papers: https://eccv.ecva.net/Conferences/2026/Registration
 - What's new (process changes per cycle): https://eccv.ecva.net/Conferences/2026/WhatIsNew
 - OpenReview group: https://openreview.net/group?id=thecvf.com/ECCV/2026/Conference
 - ECVA association + open-access papers: https://www.ecva.net/ and https://www.ecva.net/papers.php
@@ -28,7 +30,7 @@ for you directly.
    convention for both loses hours.
 2. **Kit pass** — download the current author kit and rebuild the PDF from it;
    the LNCS template changed after 2024 and will change again. Check the page
-   count with figures included, references excluded.
+   count with figures included, references excluded, and no appendix.
 3. **Policy pass** — reread the dual-submission four-page definition, the
    codebase-citation ban, and the social-media embargo against your project's
    actual arXiv/repo/announcement state.

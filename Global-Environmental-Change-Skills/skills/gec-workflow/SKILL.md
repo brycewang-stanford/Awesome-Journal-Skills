@@ -26,7 +26,7 @@ social-science component** and a real-world / policy payoff, not just an environ
 | Integrative synthesis needing methods/data analysis | Usually **Research Article** | `gec-literature-positioning` + `gec-conceptual-framework` |
 | Prospective design, data not yet collected | plan transparency early | `gec-research-design` + `gec-review-process` |
 
-> The 8,000-word and 3,000-word caps were refreshed from the official Guide on 2026-06-20. Re-check the
+> The 8,000-word and 3,000-word caps were re-checked against the official Guide on 2026-12-27. Re-check the
 > live Guide before filing, especially for special issue instructions.
 
 ## Routing map (stage → skill)

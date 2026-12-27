@@ -26,11 +26,11 @@ Molecular Cell rewards a different thing than *Cell* or a broad field journal �
 | Editorial bar             | A **deep molecular mechanism** with orthogonal validation   | Descriptive / correlative or single-technique papers are **pre-review rejected** |
 | Depth vs. breadth         | Mechanism to the residue/base/step, physiologically anchored | Broad-but-shallow stories belong at *Cell*; deep-but-narrow at Mol. Cell |
 | Article structure         | Summary · Intro · Results · Discussion · **STAR Methods**    | A free-text Methods section is off-style                    |
-| Length budget             | Article ~**7,000 words** / ~**7** display items; Short Article ~**4,000** | Comprehensiveness is not rewarded — tighten to the mechanism |
+| Length budget             | Article up to **7,000 words** / **7** display items; Short Article up to **4,000** / **4** | Comprehensiveness is not rewarded — tighten to the mechanism |
 | Methods                   | **STAR Methods** + Key Resources Table + Resource Availability | Every antibody, plasmid, oligo, and purified protein needs source + identifier |
 | Data & structures         | Deposited with accession/DOI; structures with maps/structure factors | "On request" is not acceptable for primary data           |
 | References                | **Cell Press numbered** (superscript, order of appearance), full author lists | Author–date manuscripts must be **renumbered**            |
-| Signature artifacts       | **Highlights**, **eTOC blurb**, **Graphical Abstract**      | Missing/weak artifacts hurt at every editorial stage        |
+| Signature artifacts       | **Highlights**, **eTOC blurb**, **Graphical Abstract**      | Needed at revision and final submission, not at first upload |
 | Over-interpretation       | A top rejection reason; reviewers demand the mechanism be airtight | Conclusions (and structures) must not outrun the evidence |
 
 Generic "scientific writing" packs do not encode these venue constraints.
@@ -73,7 +73,7 @@ molcell-fit            (clear the deep-mechanism + orthogonal-validation bar fir
         ▼
 molcell-framing        (lock the single-mechanism arc: question → mechanism → physiological consequence)
         ▼
-molcell-writing        (Article structure; ~7,000-word budget; STAR Methods, not free-text)
+molcell-writing        (Article structure; 7,000-word limit; STAR Methods, not free-text)
         ▼
 molcell-figures        (display items within ~7; show the data; blot/structure/genomics integrity)
         ▼
@@ -81,7 +81,7 @@ molcell-star-methods   (Key Resources Table + Resource Availability + QSA)
         ▼
 molcell-data           (GEO/PDB/EMDB/PRIDE deposition + availability statement)
         ▼
-molcell-summary        (~150-word Summary — polish)
+molcell-summary        (≤150-word Summary — polish)
         ▼
 molcell-highlights     (Highlights + eTOC blurb + Graphical Abstract — polish)
         ▼
@@ -103,12 +103,12 @@ molcell-rebuttal       (after review)
 | `molcell-workflow`     | Router — decides which sub-skill to invoke next                            |
 | `molcell-fit`          | Pre-review filter: deep mechanism + orthogonal validation; Cell Press venue routing |
 | `molcell-framing`      | Lock the single-mechanism arc and a declarative title                     |
-| `molcell-writing`      | Article structure; ~7,000-word / ~7-item budget; STAR Methods location    |
+| `molcell-writing`      | Article structure; 7,000-word / 7-item limits; STAR Methods location    |
 | `molcell-figures`      | Column sizing (85/114/174 mm), show-the-data, blot/structure/genomics integrity |
 | `molcell-star-methods` | Key Resources Table + Resource Availability (3 subsections) + QSA          |
 | `molcell-data`         | Deposition (GEO/PDB/EMDB/PRIDE/Mendeley Data), accessions, availability statement |
-| `molcell-summary`      | ~150-word unstructured Summary, molecular mechanism named, quantified     |
-| `molcell-highlights`   | Highlights (≤85 chars), eTOC blurb (~50 words), Graphical Abstract         |
+| `molcell-summary`      | ≤150-word unstructured Summary, molecular mechanism named, quantified     |
+| `molcell-highlights`   | Highlights (≤85 chars), eTOC blurb (≤50 words), Graphical Abstract         |
 | `molcell-citation`     | Cell Press **numbered** superscript references, order of appearance, full author lists |
 | `molcell-submission`   | Full preflight checklist + manuscript/cover-letter templates              |
 | `molcell-rebuttal`     | Decision triage, experiment prioritization, point-by-point response       |
@@ -118,7 +118,7 @@ molcell-rebuttal       (after review)
 - [`skills/molcell-submission/templates/checklist.md`](skills/molcell-submission/templates/checklist.md) — full preflight checklist
 - [`skills/molcell-submission/templates/manuscript_template.md`](skills/molcell-submission/templates/manuscript_template.md) — Molecular Cell manuscript skeleton (STAR Methods, KRT, eTOC blurb, Highlights, cover-letter scaffold)
 - [`resources/external_tools.md`](resources/external_tools.md) — deposition repositories, STAR Methods/RRID standards, the molecular-biology stack, and Cell Press author pages
-- [`resources/official-source-map.md`](resources/official-source-map.md) — official URLs + verified journal facts (checked 2026-07-16)
+- [`resources/official-source-map.md`](resources/official-source-map.md) — official URLs + verified journal facts (re-verified 2026-12-27)
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) — method × topic positioning with a sibling-confusion guard
 - [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) — annotated Summary + mechanistic opening
 
@@ -130,7 +130,7 @@ molcell-rebuttal       (after review)
 |--------------------|---------------------------------------|-----------------------------------|-------------------------------------|
 | Bar                | **Deep molecular mechanism** + orthogonal validation | Complete, broad, mechanistic story | Top-1% broad significance          |
 | Depth vs. breadth  | Depth first; defined domain           | Breadth + depth                   | Breadth first                       |
-| Abstract           | **Summary**, ~150 w, unstructured     | Summary, ≤150 w                   | Science ≤125 w + one-sentence summary |
+| Abstract           | **Summary**, ≤150 w, unstructured     | Summary, ≤150 w                   | Science ≤125 w + one-sentence summary |
 | Methods            | **STAR Methods** + KRT                | STAR Methods + KRT                | Methods section / Supplementary     |
 | References         | **Cell Press numbered** (superscript) | Cell Press numbered               | Science: numbered by appearance     |
 | When to switch     | —                                     | Broad cross-field complete story  | If you want the widest audience     |

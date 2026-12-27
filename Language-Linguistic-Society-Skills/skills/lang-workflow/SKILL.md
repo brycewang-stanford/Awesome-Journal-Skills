@@ -1,6 +1,6 @@
 ---
 name: lang-workflow
-description: Use when starting or navigating any manuscript aimed at Language (Linguistic Society of America) and unsure which skill applies — it reads your stage and piece type (General Research Article, Research Report, Review Article, Discussion Note, or an online-only section: Perspectives, Phonological Analysis, Language and Public Policy, Teaching Linguistics) and routes you to the matching sub-skill. It dispatches; it does not draft analysis.
+description: Use when starting or navigating any manuscript aimed at Language (Linguistic Society of America) and unsure which skill applies — it reads your stage and piece type (General Research Article, Research Report, Commentary, Perspectives, Language and Public Policy, Language Revitalization and Documentation, or Teaching Linguistics) and routes you to the matching sub-skill. It dispatches; it does not draft analysis.
 ---
 
 # Language Workflow Router (lang-workflow)
@@ -19,20 +19,21 @@ insiders.
 - Starting a new *Language* manuscript and unsure where to begin
 - Mid-project and unsure which skill applies next
 - Deciding whether the work is a full **General Research Article** or a shorter **Research Report**
-- Considering an online-only section (Perspectives / Phonological Analysis / Language and Public
-  Policy / Teaching Linguistics)
+- Considering a specialized section (Perspectives / Language and Public Policy / Language Revitalization
+  and Documentation / Teaching Linguistics)
 - Returning with a decision letter (route to `lang-rebuttal`)
 
 ## First question: which piece type?
 
 | Situation | Piece type | Route to |
 |-----------|-----------|----------|
-| In-depth study advancing linguistic theory for a general audience | **General Research Article** (≤18,000 words incl. notes/tables/appendices, excl. references) | full pipeline below |
-| Smaller, sharply targeted empirical or analytic contribution | **Research Report** | `lang-topic-selection` → compressed pipeline |
-| State-of-the-art synthesis of a research area (≤5,000 words) | **Review Article** | `lang-literature-positioning` → `lang-writing-style` |
-| Comment on a published *Language* piece / a focused analytic point | **Discussion Note** | `lang-literature-positioning` + `lang-rebuttal` |
-| Field-shaping thesis inviting responses | **Perspectives** (target article + Commentaries + Rejoinder) | `lang-theory-building` + `lang-rebuttal` |
-| Pedagogy analysis / policy application | **Teaching Linguistics** / **Language and Public Policy** (online-only) | `lang-topic-selection` |
+| In-depth study advancing linguistic theory for a general audience | **General Research Article** (ideally ≤12,000, never over 18,000 words incl. notes/tables/appendices, excl. references) | full pipeline below |
+| Smaller, sharply targeted empirical or analytic contribution | **Research Report** (under 9,000 words) | `lang-topic-selection` → compressed pipeline |
+| State-of-the-art synthesis of a research area (≤5,000 words) | **Review Article** — **by invitation only**; write to the Editor first | `lang-literature-positioning` → `lang-writing-style` |
+| Discussion of, or reply to, published work; a point about the field | **Commentary** (≤5,000 words) | `lang-literature-positioning` + `lang-rebuttal` |
+| Field-shaping thesis inviting responses | **Perspectives** (target article ≤10,000 words incl. references + Commentaries + Rejoinder) | `lang-theory-building` + `lang-rebuttal` |
+| Pedagogy analysis / policy application | **Teaching Linguistics** (≤10,000 words) / **Language and Public Policy** | `lang-topic-selection` |
+| Documentation or revitalization work with a point for general linguists | **Language Revitalization and Documentation** | `lang-topic-selection` + `lang-data-and-transparency` |
 
 > A General Research Article over **12,000 words** is held to a more stringent standard — length must
 > be earned. Confirm current section rules in `lang-submission`.
@@ -106,7 +107,7 @@ full General Research Article — but every section must earn its place under th
 
 ```
 【Stage】idea / theory / positioning / design / analysis / transparency / exhibits / writing / submit / review / rebut
-【Type】General Research Article / Research Report / Review Article / Discussion Note / Perspectives / Teaching Linguistics / Language & Public Policy
+【Type】General Research Article / Research Report / Commentary / Perspectives / Teaching Linguistics / Language & Public Policy / Language Revitalization & Documentation
 【Route to】lang-<skill>
 【Why】one line
 【Then】the next skill after that

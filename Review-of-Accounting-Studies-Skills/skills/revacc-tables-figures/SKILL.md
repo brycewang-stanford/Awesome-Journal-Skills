@@ -39,7 +39,7 @@ A RAST table must be readable without the body text. The title states what is es
 
 ## House-style discipline
 
-Follow the journal's formatting (待核实; 检索于 2026-06；以官网为准): consistent decimal places, a stated significance convention, numbered tables/figures referenced in order, and an abstract within the journal's limit (~150–250 words, 待核实). Keep exhibits anonymized for double-blind review (no author-identifying file names or acknowledgements embedded).
+Follow the journal's formatting (Springer guidelines, re-verified 2026-12-27: panels of one table with different numbers of columns are set as separate tables; bold or italics preferred to shading or color in tables; footnotes to tables use superscript lower-case letters, with asterisks for significance values): consistent decimal places, a stated significance convention, numbered tables/figures referenced in order, and an abstract within the journal's limit (150 words maximum). Keep exhibits anonymized for double-blind review (no author-identifying file names or acknowledgements embedded).
 
 ## Execution bridge (StatsPAI / Stata MCP)
 
@@ -81,6 +81,6 @@ See a full fitted-result → exhibit chain in the [JF execution walkthrough](../
 【Identification figure】DiD event-time / IV first stage / RD plot
 【Analytical figure】comparative static illustrated? yes/no
 【Self-contained?】each exhibit readable alone; anonymized for double-blind
-【House style】decimals/significance convention/abstract limit (待核实)
+【House style】decimals/significance convention/abstract limit (150 words)
 【Next skill】revacc-writing-style
 ```

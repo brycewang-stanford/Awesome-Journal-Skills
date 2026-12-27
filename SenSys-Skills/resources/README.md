@@ -9,7 +9,7 @@ ML kits that do not speak to embedded and sensing evidence.
 
 | Resource | Use it to... |
 | --- | --- |
-| [`official-source-map.md`](official-source-map.md) | Confirm current-cycle SenSys identity, the two-deadline model, format, anonymity, and artifact rules — with the access-method note (why direct fetches 403'd) and the 待核实 register — before giving submission-ready advice. |
+| [`official-source-map.md`](official-source-map.md) | Confirm current-cycle SenSys identity, the two-deadline model, format, anonymity, and artifact rules — with the access-method note and the 待核实 register — before giving submission-ready advice. |
 | [`external_tools.md`](external_tools.md) | Open the live CFP, the per-edition HotCRP site, and the artifact system, then run the five author-side verification passes (round/clock, format, blindness, resubmission, artifact/deployment). |
 | [`exemplars/library.md`](exemplars/library.md) | Benchmark against real, dblp-verified SenSys papers (Test-of-Time roll) and avoid mis-attributing MobiCom/NSDI/IPSN canon to SenSys. |
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | See a before-to-after abstract/introduction rewrite in SenSys house style for a low-power sensing / on-device-inference paper. Illustrative fictional paper; no policy invented. |

@@ -1,6 +1,6 @@
 ---
 name: molcell-summary
-description: Use to write Molecular Cell's Summary — a single unstructured paragraph (~150 words; re-check on the official site) that conveys the molecular question, the mechanism, and its physiological consequence, named and quantified for a molecular-biology readership. Late-stage polish.
+description: Use to write Molecular Cell's Summary — a single unstructured paragraph (at most 150 words) that conveys the molecular question, the mechanism, and its physiological consequence, named and quantified for a molecular-biology readership. Late-stage polish.
 ---
 
 # Summary / Abstract (molcell-summary)
@@ -14,7 +14,7 @@ description: Use to write Molecular Cell's Summary — a single unstructured par
 
 ## What Molecular Cell calls it
 
-Molecular Cell's abstract is the **Summary**: a **single, unstructured paragraph** (no subheadings, no citations) of roughly **≤150 words** (treat as a ceiling; confirm the current cap). It is written for a **molecular-biology readership** — you can assume familiarity with the process but must still name the mechanism and quantify. It must convey the molecular question, the mechanism, and why it matters physiologically.
+Molecular Cell's abstract is the **Summary**: a **single, unstructured paragraph** (no subheadings, no citations) of **at most 150 words**. It is written for a **molecular-biology readership** — you can assume familiarity with the process but must still name the mechanism and quantify. It must convey the molecular question, the mechanism, and why it matters physiologically.
 
 ## Five-move structure (no labels in the text)
 
@@ -28,7 +28,7 @@ Because Molecular Cell rewards depth, the Summary should make clear the mechanis
 
 ## Hard constraints
 
-- [ ] ≤ ~150 words (confirm the current cap on the official site).
+- [ ] ≤ 150 words.
 - [ ] Single paragraph; **no subheadings, no citations**, no figure/table references.
 - [ ] Define any acronym on first use, or avoid it.
 - [ ] Names the **molecular mechanism** explicitly (the *how*), not only the observation.
@@ -82,4 +82,4 @@ The "after" version names the actor (XYZ), the molecular mechanism (β-hairpin g
 - **Do not** pad past the ceiling; the limit is a feature.
 - **Do not** confuse the Summary with the eTOC blurb (that one is third-person and lay; see `molcell-highlights`).
 
-> The ~150-word cap is a working default — confirm against the current Molecular Cell information-for-authors page.
+> The 150-word cap is from the Molecular Cell revision guidelines and Final File Requirements (re-verified 2026-12-27) — re-check the information-for-authors page before final submission.

@@ -15,7 +15,7 @@ description: Use when a Journal of Urban Economics (JUE) decision letter (R&R or
 
 ## Read the editor first, then the referees
 
-The editor's letter, not the longest referee report, sets the bar. JUE editors (检索于 2026-06；以官网为准) signal which concerns are **binding** for acceptance and which are advisory. Build the plan around the binding spatial concerns; do not exhaust effort on a referee's cosmetic asks while the editor's identification worry goes half-answered.
+The editor's letter, not the longest referee report, sets the bar. JUE editors (检索于 2026-12-27；以官网为准) signal which concerns are **binding** for acceptance and which are advisory. Build the plan around the binding spatial concerns; do not exhaust effort on a referee's cosmetic asks while the editor's identification worry goes half-answered.
 
 ## Triage every comment
 

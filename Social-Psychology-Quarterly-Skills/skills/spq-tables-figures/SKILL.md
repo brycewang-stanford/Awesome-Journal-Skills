@@ -28,7 +28,9 @@ SSP survey table, or vice versa).
 4. **Accessible to a mixed readership.** Colorblind-safe palettes; legible in grayscale; no chartjunk.
    Define construct names a reader outside your tradition may not know.
 5. **ASA Style Guide formatting.** Table and figure conventions, notes, and significance reporting per
-   ASA style; keep numbering consistent with the text.
+   ASA style; keep numbering consistent with the text. SPQ's guidelines set `*`, `**`, `***` for p < .05,
+   .01, .001 and ask authors to "always specify one-tailed or two-tailed tests"; each table goes on its own
+   page, with a "Table 2 About Here" note in the text.
 
 ## Tradition-specific exhibits
 - Group processes/experiments: cell-means/interaction plots, treatment-effect plots with intervals.
@@ -37,7 +39,7 @@ SSP survey table, or vice versa).
 
 ## Article vs. supplementary materials
 - Keep the few exhibits that carry the argument in the article; move balance checks, full specifications,
-  scale items, and extended robustness to **supplementary materials** (excluded from the ~10,000-word
+  scale items, and extended robustness to **supplementary materials** (excluded from the 10,000-word
   budget) — this is also how you fit the cap.
 
 ## Execution bridge (StatsPAI / Stata MCP)

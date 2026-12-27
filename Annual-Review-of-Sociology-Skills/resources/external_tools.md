@@ -2,7 +2,7 @@
 
 An ARSoc review is a **systematic synthesis of others' work**, so the tooling is bibliographic and
 organizational, not estimation software. Confirm any deposit/format requirement on the Annual
-Reviews author pages (检索于 2026-06；以官网为准).
+Reviews author pages (检索于 2026-12-27；以官网为准).
 
 ## Literature discovery & coverage
 
@@ -12,14 +12,14 @@ Reviews author pages (检索于 2026-06；以官网为准).
 | **Web of Science** / **Scopus** | forward-citation snowballing (who cites the seeds) and cross-discipline reach |
 | **JSTOR** | back-catalogue access to canonical sociology (ASR, AJS, *Social Forces*, etc.) |
 | **Google Scholar** | broad forward/backward snowballing, working papers, grey literature |
-| **SocArXiv** / **SSRN** | preprints and forthcoming work (the frontier) |
+| **SocArXiv** / **SSRN** | preprints and forthcoming work (the frontier); Annual Reviews asks authors to avoid citing unreviewed material where possible and to label it as unpublished when they must |
 | **ASA journal archives** (ASR, *Contexts*, *Socius*, *Sociological Theory*) | locate sibling-venue work and check venue before citing |
 
 ## Synthesis & reference management
 
 | Tool / source | Use |
 |---------------|-----|
-| **Zotero** / **EndNote** | build the citation corpus; export to the evidence matrix |
+| **Zotero** / **EndNote** (Annual Reviews supplies an EndNote style file for this journal) | build the citation corpus; export to the evidence matrix |
 | **PRISMA / PRISMA-ScR templates** | document the coverage account (flow diagram, search log) where a near-systematic review is warranted |
 | **Rayyan** / spreadsheet matrix | screening and the evidence matrix (claim / method-mode / finding / tradition / credibility / tension) |
 | **metafor / robumeta (R)** | only if the review contributes its own meta-analysis of commensurable estimates |

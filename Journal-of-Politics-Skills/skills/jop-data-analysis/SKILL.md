@@ -41,7 +41,7 @@ uncertainty within the **page budget**.
 
 - Lead with the result that carries the argument; do not narrate every regression.
 - Move the robustness grid, balance tables, and diagnostics to the **Online Appendix (≤ 25 pp)**.
-- A Short Article (≤ 10 pp) should show one clean, decisive analysis, not a buffet.
+- A Short Article (≤ 14 pp) should show one clean, decisive analysis, not a buffet.
 
 ## Execution bridge (StatsPAI / Stata MCP)
 

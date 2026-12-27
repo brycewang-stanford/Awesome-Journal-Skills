@@ -14,7 +14,7 @@ data, statistics, or code. So, unlike the empirical-economics packs, this direct
 | --- | --- |
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | See a before→after rewrite of an analytic-philosophy article **introduction** in Mind house style — a sharp deniable thesis, an explicit premises→conclusion argument, engagement with the target view, and the strongest objection anticipated. Illustrative **fictional** paper; rigorous prose, not data. |
 | [`exemplars/library.md`](exemplars/library.md) | Benchmark against **real, web-verified Mind papers** (DOI `10.1093/mind/...`) organized by area (metaphysics / language / logic / philosophy of mind / ethics). Dialectical positioning only — no paraphrased arguments, with a sibling-journal "do-not-misattribute" list. |
-| [`official-source-map.md`](official-source-map.md) | **Mind-specific policy & facts:** ScholarOne submission, ~8,000-word article limit, triple-anonymous review, 50–200-word abstract, scope/history, and the authoritative source map. |
+| [`official-source-map.md`](official-source-map.md) | **Mind-specific policy & facts:** ScholarOne submission, length policy (no formal limit), triple-anonymous review, 50–200-word abstract, scope/history, and the authoritative source map. |
 | [`external_tools.md`](external_tools.md) | External tools and services referenced by the pack (PhilPapers, SEP, JSTOR, argument-mapping, LaTeX `lineno`, reference managers). |
 
 ## Suggested workflow

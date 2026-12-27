@@ -2,7 +2,7 @@
 
 Copy this into your submission notes and tick every box before uploading to **ScholarOne Manuscripts**.
 Verify volatile specifics (caps, fee/APC, ORCID requirement, policy wording) on the official Taylor &
-Francis / AAG pages first (检索于 2026-06；以官网为准).
+Francis / AAG pages first (检索于 2026-12-27；以官网为准).
 
 ## 1. Area & article type
 - [ ] Area declared: Geographic Methods / Human Geography / Nature and Society / Physical Geography,
@@ -13,11 +13,11 @@ Francis / AAG pages first (检索于 2026-06；以官网为准).
 ## 2. Length (caps are INCLUSIVE)
 - [ ] Article ≤ 11,000 words **including abstract, references, notes, tables, and figure captions**
 - [ ] Forum: intro ≤ 2,500 + individual papers ≤ 5,000 each, ≤ 25,000 total (if applicable)
-- [ ] Commentary < 2,000 words including references (if applicable)
+- [ ] Commentary < 2,000 words including references, on one Annals article published within the past year (if applicable)
 - [ ] Total word count computed over the whole document, not just the body
 
 ## 3. Abstract & keywords
-- [ ] Abstract present (verify length on the Style Sheet)
+- [ ] Unstructured abstract of about 200 words (Instructions for Authors, 2024-03-15 archive copy; re-check live)
 - [ ] 3-5 keywords, **italicized and alphabetized**, at the end of the abstract
 
 ## 4. Anonymity (double-anonymous)
@@ -25,7 +25,7 @@ Francis / AAG pages first (检索于 2026-06；以官网为准).
 - [ ] Self-citations neutralized; no "as we showed in …"
 - [ ] File metadata stripped (document properties, comments)
 - [ ] Study-site / fieldwork detail does not de-anonymize the authors
-- [ ] Separate, non-anonymous title page prepared as a distinct file
+- [ ] Title page inside the manuscript is anonymous; author details go into ScholarOne, not the file or file name
 
 ## 5. Style & references
 - [ ] Chicago Manual of Style, author-date, throughout
@@ -36,7 +36,8 @@ Francis / AAG pages first (检索于 2026-06；以官网为准).
 - [ ] Scale bar / legend / data source / date present; areal data normalized (rates, not raw counts)
 - [ ] Colorblind-safe and grayscale-legible
 - [ ] Remote-sensing figures: band/stretch + accuracy/error panel + extent/resolution
-- [ ] Graphics meet the journal's resolution/format specs (Graphics Guidelines)
+- [ ] Review version: tables, figures and captions embedded in the text
+- [ ] Accepted version: TIFF or EPS, 600 dpi, CMYK color, at most 18 cm wide, text above 6 pt (Graphics Guidelines)
 - [ ] Captions/tables/figures counted toward the inclusive word cap
 
 ## 7. Data, ethics & transparency
@@ -47,10 +48,11 @@ Francis / AAG pages first (检索于 2026-06；以官网为准).
 - [ ] Reproducibility: master script + README + seeds + pinned versions (quantitative)
 
 ## 8. Metadata & policy
-- [ ] ORCID ready for authors (verify requirement)
+- [ ] ORCID ready for authors where available
 - [ ] Preprint status checked against Taylor & Francis policy
-- [ ] AI-use policy reviewed and any use disclosed per journal policy
-- [ ] No submission fee assumed beyond what the official page states; OA APC noted if applicable
+- [ ] Any generative-AI use disclosed in the article: tool + version, how used, why (Taylor & Francis AI policy)
+- [ ] Disclosure statement present, including when there are no competing interests
+- [ ] No submission, publication or page charges; OA APC noted only if choosing open access
 
 ## 9. Final
 - [ ] Cover letter states area, contribution, and fit with the Annals

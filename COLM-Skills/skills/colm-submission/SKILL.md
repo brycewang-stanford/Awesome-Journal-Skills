@@ -6,15 +6,34 @@ description: Use when preparing or auditing a COLM submission on OpenReview — 
 # COLM Submission
 
 Everything below is the COLM 2026 cycle as read from `colmweb.org` on 2026-07-08 and
-re-verified on `colm.cc` (COLM's new site) on 2026-11-23. COLM 2026 is still the
-latest published edition; no 2027 call is out yet.
+re-verified on `colm.cc` (COLM's new site) on 2026-12-27. COLM 2026 is still the
+latest published call. COLM 2027 has no call or dates yet, but its admission policy is out and
+changes what a submission is; read the next section first.
 COLM re-issues its instructions each edition and has already changed details between
 2024, 2025, and 2026 — reopen the current submission-instructions page before acting
 on any number here.
 
+## COLM 2027: admission to review comes first
+
+From the COLM blog post of December 16, 2026 (source 22 in the source map):
+
+- **Abstracts are due several weeks before full papers.** After the abstract deadline each
+  submission is admitted to review or declined; only admitted ones go on.
+- **With a credit, admission is expected.** Each paper accepted at COLM 2025 or 2026 earns one
+  credit, and current area chairs and organizers get one each. The submission must have an
+  author of the credited paper as co-author.
+- **Without a credit, it is a random draw** for at least 1,000 open places, out of a total
+  review budget of 3,000.
+- **At most 5 submissions per author are admitted**, credits or not. Beyond that, papers are
+  dropped at random, so choose which five yourself.
+- **Admitted papers pay a submission fee.** The amount comes with the call for papers.
+
+Practical order: find out which co-authors hold credits, decide which paper uses each one, count
+submissions per author, and prepare a second venue for any paper that relies on the draw.
+
 ## The 2026 mechanics
 
-- **Two deadlines a week apart:** abstract March 26, 2026; full paper March 31,
+- **Two deadlines five days apart in 2026:** abstract March 26, 2026; full paper March 31,
   2026. The abstract is not decorative — it routes reviewer bidding — so submit the
   real abstract, not a stub you plan to overwrite.
 - **Platform:** OpenReview, group `colmweb.org/COLM/2026/Conference`, opened
@@ -26,7 +45,8 @@ on any number here.
   them). Optional ethics and reproducibility statements and an optional
   acknowledgments section (each ≤ 1 page) sit outside the limit — but in the
   *submitted* version there must be no acknowledgments at all, because review is
-  double-blind. No author may appear on more than 25 submissions.
+  double-blind. No author could appear on more than 25 submissions in
+  2026; the 2027 limit is 5 admitted to review.
 - **Anonymity:** no author names, no acknowledgments, and no links that resolve to
   you — the instructions call out GitHub links explicitly. LM papers leak identity
   through unusual channels; sweep them (next section).
@@ -36,7 +56,7 @@ on any number here.
 - **LLM-usage disclosure:** COLM 2026 adopted the ICLR 2026 LLM policy *minus* minor
   writing/code assistance. Disclose LLM-originated ideas, LLM-written content
   (including references), LLM-generated data or plots, and LLM-based evaluation.
-  Fill this in truthfully; a judge-model evaluation pipeline is disclosable use.
+  The disclosure goes in the submitted paper itself, not only in the form. A judge-model evaluation pipeline is disclosable use.
 - **Reciprocal reviewing:** there is a per-submission and a per-reviewer
   requirement; an author with 4+ submissions enters the reviewer pool
   automatically, and two submissions cannot lean on the same reciprocal reviewer
@@ -70,8 +90,9 @@ blocking.
 | Missing or false LLM-usage disclosure | Policy violation with integrity flavor | Disclose accurately; the policy exempts minor assistance, so honesty is cheap |
 | Code of Ethics not acknowledged by a co-author | Form incompleteness | Chase co-author acknowledgments days early — you cannot click for them |
 | Reciprocal reviewer double-booked across your group's papers | Requirement violation | Reassign nominees across the submission set |
-| Placeholder abstract at the March 26 deadline | Misrouted bidding, weak reviewer match | Submit the genuine abstract; edits before the paper deadline are the escape hatch |
-| Same work under review elsewhere | Dual-submission exposure | Withdraw one venue before March 31 |
+| Placeholder abstract at the March 26 deadline | Misrouted bidding, weak reviewer match | Submit the genuine abstract. COLM removes placeholder abstracts, and after the abstract deadline only minor edits are safe: major changes are desk-rejection grounds |
+| Same work under review elsewhere | Dual-submission exposure | Withdraw one venue before the full-paper deadline (March 31 in 2026) |
+| Fabricated references | The 2026 chairs desk-rejected around 20 papers for completely fabricated references | Resolve every reference to a real paper before upload |
 
 ## Deadline-week order of operations
 
@@ -98,9 +119,9 @@ slack — they are the last point where cheap decisions are still available:
 - **Subject-area selections route the paper.** Choose the lane where your weakest
   section will be judged most fairly — an evaluation-critique paper mis-filed
   under "training methods" gets reviewers who ask for training contributions.
-- **The withdraw option is real.** If the claims ledger still has red entries at
-  the abstract deadline, submitting the abstract costs nothing, and withdrawing
-  before March 31 costs only pride. Submitting a paper whose headline experiment
+- **The withdraw option is real, but no longer free of cost.** Under the 2026 rules an
+  abstract cost nothing and could be withdrawn before March 31. In 2027 an abstract may use up
+  a co-author's credit or one of their five places, so do not file placeholders. Submitting a paper whose headline experiment
   finished an hour before upload costs a year at this venue.
 
 ```text
@@ -116,10 +137,11 @@ Abstract-week triage:
 - All dates (the March 26 / March 31 pair is a 2026 fact, not a pattern; 2024's
   deadline was in late March too, but COLM has not promised stability).
 - The 9-page cap, acknowledgment allowance, and template version.
+- The 2027 admission policy, its fee, and how credits are entered in the form.
 - LLM-policy wording — 2026's is one edition old and explicitly adapted from
   another venue's; expect revision.
 - Reciprocal-reviewing thresholds and mechanics.
-- Supplementary and abstract rules (verified 2026-11-23): code/data go in one
+- Supplementary and abstract rules (verified 2026-12-27): code/data go in one
   anonymized zip of at most 50 MB or an anonymous URL; after the abstract deadline
   only minor title/abstract edits are allowed, and major changes are
   desk-rejection grounds.
@@ -153,5 +175,6 @@ it lists as *not checked* still needs the manual items below.
 [Format] page count vs 9-page cap; template OK?
 [Anonymity] clean / leaks: <channel list>
 [Policy items] ethics-ack ▢  llm-disclosure ▢  reciprocal-reviewer ▢
+[2027 admission] credit holder: <name/none>  submissions per author: <max>  fallback venue: <name>
 [Fix queue] <ordered, with owners — co-author items first>
 ```

@@ -23,7 +23,7 @@ is **double-blind**, reviewed by expert international-relations referees, and �
 2. **Editorial screening.** Editors assess fit first: is the international/cross-border phenomenon a
    **major cause or effect**, and does the paper offer a **generalizable IR theory**? Papers that are
    really domestic-politics, or descriptive single-case accounts, are at risk early.
-3. **Expert IR review.** Manuscripts go to expert referees (commonly two or more); their **reviews are
+3. **Expert IR review.** Manuscripts go to expert referees; their **reviews are
    returned anonymously to the author**, and the editors write a decision letter.
 4. **Decision + R&R.** Outcomes include reject, revise-and-resubmit, and (eventually) accept. As at peer
    flagships, a first-round accept is rare; an R&R is the realistic good outcome for a strong paper.
@@ -32,8 +32,12 @@ is **double-blind**, reviewed by expert international-relations referees, and �
    proofs**, and editors **withhold final acceptance until all reported analyses are confirmed** (see
    `io-transparency-and-data-policy`).
 
-> Exact referee counts, desk-rejection rates, and timelines are not published as fixed numbers —
-> treat them as **待核实** and confirm on the live page.
+> IO's own figures (read 2026-12-27): about **40 percent** of submissions are judged not ready or
+> appropriate for external review, and about **5 percent** are ultimately published. Referee counts and
+> decision timelines are not published. **A rejection is final:** revised versions of papers previously
+> submitted to IO are not evaluated. Appeals go to `io@iojournal.org` within ninety days. After a post-review
+> rejection you may ask to **transfer the reviews** within four weeks (bilateral agreements: APSR,
+> *International Studies Quarterly*, *Review of International Organizations*).
 
 ## Shape the paper to pass
 
@@ -74,7 +78,8 @@ should not be over-read).
 
 - Submitting a domestic-politics or single-IGO descriptive paper to an IR-theory flagship
 - Expecting an accept on first submission; under-investing in the R&R
-- Leaving an unscripted analysis or incomplete proofs to "fix at acceptance" — verification will stall
+- Submitting a formal paper without complete proofs (due at first submission), or leaving an unscripted
+  analysis to "fix at acceptance" — verification will stall
 - Breaking anonymity with first-person self-references in a double-blind manuscript
 - Reading a thin desk-reject letter as a comment on data quality when it is usually about theoretical reach
 
@@ -84,7 +89,7 @@ should not be over-read).
 【Fit check】international phenomenon = major cause/effect + generalizable theory? [Y/N]
 【IR debate engaged】across relevant traditions? [Y/N]
 【Strongest rival】answered in the design? [Y/N]
-【Verification-ready】code re-runs + proofs complete for the post-conditional check? [Y/N]
+【Verification-ready】proofs complete at submission; code re-runs for the post-conditional check? [Y/N]
 【Realistic outcome】reject / R&R / (rare) accept
 【Next】io-submission (or io-rebuttal if decided)
 ```

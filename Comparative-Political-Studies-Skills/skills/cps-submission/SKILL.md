@@ -18,16 +18,20 @@ instructions before you click submit — volatile specifics change.
 
 ## Submission components
 
-| Component | Requirement (检索于 2026-06；以官网为准) |
+| Component | Requirement (checked 2026-12-27; confirm on the live Sage page) |
 |-----------|------|
 | Portal | **SAGE Track (ScholarOne)** — reuse an existing account if you have reviewed/authored within the past year |
 | Anonymized manuscript | Identifying info removed from the main file (sent to reviewers) |
-| Title page (separate) | Authors, affiliations, contact, acknowledgments — kept off the review file |
-| Word count | Article **max 11,000 words**; references, tables, figures **excluded** |
-| Abstract | **Unstructured, ~150 words** between title and body |
+| Title page (separate) | Authors, affiliations, contact, acknowledgments, and a **Statements and Declarations** section — kept off the review file. Include every sub-heading (ethical considerations, consent to participate, consent for publication, conflicting interest, funding, data availability); write "Not applicable" rather than dropping one |
+| Word count | Article **max 11,000 words**; references, tables, figures **excluded** (notes are not listed as excluded). Longer papers "will not be considered" |
+| Abstract | **Unstructured, 150 words**, between title and body; submissions missing it are not considered |
+| Keywords | **At least 2**, after the abstract |
+| File type | Word preferred; LaTeX accepted, but do **not** use `Sagej.cls` for the submission file |
+| Cover letter | Say why the manuscript suits CPS |
+| AI use | AI chatbots cannot be authors; Sage's publisher policy requires disclosure of generative use on the title page and in the manuscript |
 | References | **APA-style author-date** (SAGE house); in-text and list agree |
 | ORCID | **Required for the submitting author**; co-authors encouraged to link before acceptance |
-| Data availability statement | Required — available where / why not shared |
+| Data availability statement | Required, on the **title page** — available where / why not shared |
 | Replication materials | Quantitative papers: staged for the **CPS Dataverse** (gates final acceptance) |
 | Pre-analysis plan | Optional, anonymized, as supplementary material |
 | Supplementary / online appendix | Robustness grids and secondary material |
@@ -58,10 +62,11 @@ desk-rejected if the comparative contribution is invisible.
 
 - [ ] Anonymized manuscript + separate title page prepared
 - [ ] Word count ≤ 11,000 (references/tables/figures excluded); count reported as required
-- [ ] Unstructured ~150-word abstract present
+- [ ] Unstructured 150-word abstract and at least 2 keywords present
 - [ ] APA-style author-date references; every in-text cite has a list entry
 - [ ] ORCID for the submitting author linked in SAGE Track
-- [ ] Data availability statement included
+- [ ] Title page carries every Statements and Declarations sub-heading, data availability included
+- [ ] Generative-AI use disclosed per Sage policy, if any; cover letter written
 - [ ] Replication package staged for the CPS Dataverse (quantitative papers)
 - [ ] Figures meet SAGE specs (grayscale-safe, vector/high-res); exhibit numbers consistent
 - [ ] All claims verified against the live SAGE author-instructions page
@@ -103,11 +108,11 @@ it lists as *not checked* still needs the manual items below.
 【Portal】SAGE Track (ScholarOne) — account ready? [Y/N]
 【Anonymized】main file clean + separate title page? [Y/N]
 【Length】words / 11,000 (refs/tables/figures excluded)
-【Abstract】unstructured ~150 words? [Y/N]
+【Abstract】unstructured, 150 words, ≥2 keywords? [Y/N]
 【Comparative leverage visible?】claim + rival + scope condition stated? [Y/N]
 【References】APA author-date, in-text=list? [Y/N]
 【ORCID】submitting author linked? [Y/N]
-【Data availability statement】present? [Y/N]
+【Title-page declarations】all sub-headings, incl. data availability? [Y/N]
 【Dataverse package】staged (quant)? [Y/N/NA]
 【Next】cps-rebuttal (after a decision)
 ```

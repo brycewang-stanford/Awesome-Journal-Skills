@@ -73,18 +73,18 @@ and current access terms before use, and check any FCR-specific policy in
 | Publisher | **Elsevier** (ISSN **0378-4290**) |
 | Review model | **Single anonymized** — typically ≥ 2 reviewers |
 | Article types | Original Research Paper · Review (usually invited) · Short Communication · Opinion · Loomis Review (invited) |
-| Multi-environment rule | Field experiments should include **≥ 2 seasons and/or multiple locations/environments** |
-| Abstract / highlights | Abstract **≤ 400 words**; **3–5 highlights**, each **≤ 85 characters** |
+| Multi-environment rule | Field experiments **must be repeated in at least two seasons or locations** |
+| Abstract / highlights | Abstract **≤ 400 words**, structured under Context and Objective / Methods / Results and Conclusions / Significance; **3–5 highlights**, each **≤ 85 characters** |
 | Data policy | Elsevier Policy Type 3 / Option C: **state data availability at submission**; co-submit data/methods to **Data in Brief / MethodsX** where relevant |
 | AI disclosure | **Declare any use of generative AI** in preparation |
-| Open access | Optional OA APC shown by ScienceDirect: **USD 3,500** excluding taxes; subscription route has no open-access publication fee |
+| Open access | Optional OA APC: **USD 3,950** excluding taxes (Elsevier price list of 2 December 2026); subscription route has no open-access publication fee |
 
 ## 7. Cautions
 1. **Scope first** — FCR rejects controlled-environment-only (greenhouse/pot/root-restricting) work,
    horticultural/woody-perennial/non-cultivated species, and corroborative/descriptive/local-only
    studies. Confirm fit before investing (see `fcr-topic-selection`).
-2. **Multi-environment relevance** — a single-site, single-season trial usually does not meet the bar;
-   design for **≥ 2 seasons and/or multiple environments** and analyse **G×E** properly.
+2. **Multi-environment relevance** — a single-site, single-season trial is out of scope;
+   design for **at least two seasons or locations**, ideally both, and analyse **G×E** properly.
 3. **Use the right statistics** — mixed models for MET / block-design / split-plot data; report **SED/LSD**
    and estimated marginal means, not bare means with stars.
 4. **Document the agronomy** — cultivar, soil, weather (linked to phenology), and management must let a

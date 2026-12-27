@@ -15,7 +15,7 @@ volatile specifics on the official page before relying on them.
 - Unsure which files/metadata ScholarOne expects
 - Confirming length/abstract limits, masking, and APA compliance
 
-## Process facts (verified 2026-06-20; re-check live page before upload)
+## Process facts (re-verified 2026-12-27 against the guidelines page as archived 2026-12-23; re-check live page before upload)
 
 - **Owner / publisher:** American Educational Research Association (AERA) / SAGE. AERJ is the
   **flagship journal of AERA**.
@@ -24,13 +24,25 @@ volatile specifics on the official page before relying on them.
   integrated AERJ began receiving new manuscripts on **July 1, 2015** and publishing on
   **January 1, 2016**. Submit to the single integrated journal; do not pick between the former sections.
 - **Portal:** **ScholarOne Manuscripts** at **https://mc.manuscriptcentral.com/aerj**.
-- **Review model:** **double-anonymous / masked** — names only on the **separate title page file**.
+- **Review model:** **double-anonymous / masked** — names only on the **separate title page file**, which must
+  carry every author's name, affiliation, street address, e-mail, and phone number. **Funding sources must be
+  removed** from the manuscript as well as names and affiliations.
+- **Self-citations:** the guidelines ask you to cite your own work as "Author, year" (first inside the
+  parentheses; "Author & --, year" with outside co-authors) and to list these entries at the **top** of the
+  reference list with no title or journal. Do not cite in a way that signals ownership.
 - **Length:** manuscript **maximum 50 pages**, double-spaced, 12-pt, 1" margins, **inclusive** of tables,
   figures, notes, and references; 8.5" x 11" paper.
-- **Abstract:** **100–120 words**.
-- **Style:** manuscripts follow **APA 7th edition**; AERJ uses the **SAGE Harvard reference style** on
-  its submission-guidelines page for the reference list (verify against the live guidelines).
-- **ORCID:** required for the corresponding author.
+- **Abstract:** **100–120 words**, plus keywords (AERA journals typically list **3 to 5**).
+- **Style:** **APA 7th edition** for the whole manuscript, **including the reference list** ("All references
+  should follow APA style"). It is not SAGE Harvard.
+- **Files:** Word, or LaTeX submitted with the corresponding PDF. Tables on separate sheets after the
+  references, editable; figure captions on their own sheet; one high-quality file per figure.
+- **Appendices:** count toward the 50 pages. Anything beyond goes in a separate file headed "ONLINE
+  SUPPLEMENTARY MATERIALS" with "online" in the file name.
+- **ORCID:** not mentioned in the guidelines text read on 2026-12-27; have an iD ready in case ScholarOne asks (待核实).
+- **AI use:** the AERJ guidelines do not mention AI. Sage's publisher-wide policy requires material AI use
+  (e.g., analysis, coding, literature synthesis, translation, code, figures) to be disclosed on the title page
+  **and** in the main manuscript; spelling, grammar, and formatting help is exempt.
 - **Fee:** the SAGE guidelines state there is **no fee to publish or submit**; gold OA via **SAGE Choice** is available for a fee.
 - **Decision timeline / acceptance rate / AERA-membership-to-submit:** not stated in the pack source map
   — treat as **待核实/需复核** and confirm on the live SAGE author-instructions and AERA journal pages.
@@ -43,22 +55,24 @@ volatile specifics on the official page before relying on them.
 - [ ] Abstract **100–120 words**, stating purpose + method + finding + significance
 
 ### Masking (anonymous review)
-- [ ] No author names/affiliations/acknowledgments in the manuscript file
-- [ ] No identifying citations, references, or footnotes ("as we showed in…" neutralized)
+- [ ] No author names/affiliations/acknowledgments/**funding sources** in the manuscript file
+- [ ] No identifying citations, references, or footnotes; own work cited as "Author, year" and listed first in the references
 - [ ] Identifying **file metadata stripped** (document properties, comments)
-- [ ] Separate **title page file** with all author/affiliation/contact details
+- [ ] Separate **title page file** with all author/affiliation/contact details; corresponding author marked
 - [ ] Anonymized preregistration / OSF link if referenced
 
 ### Format & metadata
-- [ ] **APA 7th edition** formatting; reference list per the **SAGE Harvard reference style** on the guidelines page (verify live)
+- [ ] **APA 7th edition** formatting throughout, including the reference list, with DOIs
 - [ ] Double-spaced, 12-pt, 1" margins
-- [ ] Corresponding-author **ORCID** ready
+- [ ] Keywords supplied (typically 3 to 5)
+- [ ] Corresponding-author **ORCID** ready (not stated as a requirement in the guidelines text)
 - [ ] Figures/tables self-contained, accessible, anonymized (see `aerj-tables-figures`)
 
 ### Compliance & materials
 - [ ] IRB / human-subjects / consent compliance per AERA ethics
 - [ ] Reporting meets the AERA standard for the method (see `aerj-transparency-and-data-policy`)
 - [ ] Data/code availability or access plan documented
+- [ ] Material AI use, if any, disclosed on the title page and in the manuscript (Sage policy)
 
 ## Automated preflight (run this first)
 

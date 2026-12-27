@@ -1,8 +1,7 @@
 # PAR Submission Preflight Checklist
 
 Copy-paste this and tick each box before uploading to the Public Administration Review portal.
-Verify every volatile figure on the official page (检索于 2026-06；以官网为准); items marked 待核实
-were not fully confirmable at build time.
+Verify every volatile figure on the official page (检索于 2026-12-27；以官网为准).
 
 ## 1. Article type & fit
 - [ ] Article type chosen: Scholarly Take / Conceptualizing PA / Early Career Intel / Practically Speaking
@@ -24,10 +23,10 @@ were not fully confirmable at build time.
 - [ ] Own prior work cited in the **third person**; self-citations neutralized
 - [ ] Acknowledgments, institution names, identifying URLs removed
 - [ ] Identifying **file metadata** stripped (document properties, tracked-changes authors, comments)
-- [ ] Separate, non-anonymous **title page** prepared as a distinct file
+- [ ] Title page carries title + abstract only; author details entered in the portal
 
 ## 5. Format & references
-- [ ] **APA author–date** formatting; one consistent citation style throughout
+- [ ] **Chicago author-date** formatting; authors' full first names in references; endnotes, not footnotes
 - [ ] Tables/figures self-contained, accessible (colorblind-safe, grayscale-legible)
 - [ ] Effect sizes + intervals shown (not stars only)
 
@@ -41,8 +40,10 @@ were not fully confirmable at build time.
 ## 7. Compliance & files
 - [ ] Ethics / IRB / human-subjects compliance documented
 - [ ] Original work; preprint/prior-dissemination status checked against Wiley policy
-- [ ] **Live submission portal confirmed** (Editorial Manager `editorialmanager.com/par` vs. ScholarOne — 待核实)
-- [ ] No submission fee assumed unless confirmed; any post-acceptance OA APC noted 待核实
+- [ ] Submitting through **Wiley Authors** (`authors.wiley.com/journal/PUAR`), not Editorial Manager
+- [ ] Per-author cap checked: two pieces per calendar year, sole- and co-authored combined
+- [ ] Generative-AI use, if any, described in Methods / disclosure / Acknowledgements and disclosed at submission; record of tools, purpose and verification kept
+- [ ] No submission fee is stated; optional post-acceptance OA APC (USD 4,460 before tax) budgeted if chosen
 
 ## Handoff
 ```

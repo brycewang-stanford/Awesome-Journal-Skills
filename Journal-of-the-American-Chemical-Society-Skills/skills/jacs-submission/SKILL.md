@@ -1,35 +1,35 @@
 ---
 name: jacs-submission
-description: Use when running the final pre-submission preflight for a Journal of the American Chemical Society (JACS) manuscript via ACS Paragon Plus — files, TOC graphic, SI, CIFs/CCDC, disclosures, and format. Runs the submission checklist — it does not improve the science or prose.
+description: Use when running the final pre-submission preflight for a Journal of the American Chemical Society (JACS) manuscript via the ACS Publishing Center — files, TOC graphic, SI, CIFs/CCDC, disclosures, and format. Runs the submission checklist — it does not improve the science or prose.
 ---
 
 # Pre-Submission Preflight (jacs-submission)
 
 ## When to trigger
 
-- "We're submitting today" — last check before the Paragon Plus upload
-- You are unsure which files Paragon Plus expects
+- "We're submitting today" — last check before the ACS Publishing Center upload
+- You are unsure which files the ACS Publishing Center expects
 - You need a final, mechanical gate on format, SI, and disclosures
 
 ## Pre-submission checklist
 
 ### Files and system
 
-- [ ] Manuscript in ACS Word or LaTeX template format
+- [ ] Manuscript in the ACS Word or LaTeX template (strongly encouraged for Articles, not required; without it use Times and Symbol fonts, 1.5 or double spacing)
 - [ ] Separate **Supporting Information** PDF
-- [ ] **CIF** files for all crystal structures; CCDC numbers obtained and cited
-- [ ] **TOC / abstract graphic** prepared per ACS size/content rules
+- [ ] **CIF** files for all crystal structures; deposited **before** submission, CCDC numbers obtained and cited; combined checkCIF PDF uploaded as Supporting Information for Review Only
+- [ ] **TOC / abstract graphic** on the last page of the manuscript file, labelled "For Table of Contents Only", ≤3.25 in × 1.75 in (8.25 × 4.45 cm), original, no AI-generated imagery
 - [ ] Figures at ACS-specified resolution/format; embedded or uploaded as required
-- [ ] Submitting via **ACS Paragon Plus** with a registered account
+- [ ] Submitting via the **ACS Publishing Center** with an ACS ID
 
 ### Format
 
-- [ ] Title, author list, affiliations, corresponding author(s) correct
-- [ ] ORCID linked for authors as required
-- [ ] Abstract within format norms; TOC graphic matches the abstract's message
-- [ ] Citations in **ACS numbered style**, in order, with abbreviated journal titles
+- [ ] Title, author list, affiliations, corresponding author(s) correct; title does not contain "First" or "Novel", a series/part number, or unfamiliar acronyms
+- [ ] ORCID linked in the submitting author's profile (required by revision); iDs **not** typed into the manuscript
+- [ ] Abstract present (Articles and Communications) and no more than about 250 words; TOC graphic matches the abstract's message
+- [ ] Citations in **ACS numbered style**, in order, with abbreviated journal titles **and article titles** (any complete, consistent style is accepted at initial submission)
 - [ ] Compound numbering consistent across text, schemes, and SI
-- [ ] Article type (Article / Communication) selected to match the manuscript
+- [ ] Article type (Article / Communication) selected to match the manuscript; a Communication is ≤2200 words with no section headings
 
 ### Characterization and data (rigor gate)
 
@@ -42,32 +42,34 @@ description: Use when running the final pre-submission preflight for a Journal o
 
 ### Disclosures and integrity
 
-- [ ] Cover letter included (advance + fit)
-- [ ] Conflict-of-interest statement per ACS policy
-- [ ] Funding/acknowledgments handled (kept out of double-blind text if applicable)
-- [ ] Data availability statement present
+- [ ] Cover letter included — required for every submission (advance + fit; urgency statement for a Communication; reviewer suggestions)
+- [ ] Conflict-of-interest statement entered by the corresponding author during submission
+- [ ] All funding for all authors entered in **both** the Funder Registry Tool and the manuscript (JACS review is single-anonymized, so nothing is blinded)
+- [ ] Generative-AI use, if any, disclosed in the Acknowledgments (tool and version, purpose, portions affected; more detail in Methods for substantial use); AI is not an author and may not create or alter data, results, or images of results, or supply the substance of the analysis
+- [ ] Author contributions limited to a simple equal-authorship note; itemized contributions are not permitted
+- [ ] Data shared publicly and a data availability statement considered (ACS strongly encourages both; the statement is not mandatory for JACS)
 - [ ] Preprint / prior / companion-paper disclosure if applicable
 - [ ] Safety hazards disclosed for dangerous reagents/procedures
 - [ ] No image manipulation beyond uniform, disclosed adjustments
 
 ### Reviewers
 
-- [ ] Suggested reviewers entered (independent, no conflicts)
+- [ ] Suggested reviewers listed in the cover letter and entered (six to eight urged; independent, no conflicts)
 - [ ] Excluded reviewers entered with brief justification, if any
 
 > Confirm the **current** required files, limits, and policies on the JACS author
-> page in Paragon Plus before submitting; specifics change over time.
+> page (see `resources/official-source-map.md`) before submitting; specifics change over time.
 
-## Paragon Plus operation notes
+## ACS Publishing Center operation notes
 
-- Upload main text, SI, CIFs, and graphics in the slots Paragon Plus designates.
+- Upload main text, SI, CIFs, and graphics in the slots the portal designates.
 - Verify the assembled proof PDF renders all figures, schemes, and Greek/math correctly.
 - Enter ORCID, conflicts, funders, and reviewer suggestions in the system fields.
 - Keep file sizes within the portal limits; check the generated PDF before approving.
 
 ## Assembled-proof audit (the last human read)
 
-The merged PDF that Paragon Plus builds is what the editor first sees. Read it
+The merged PDF that the portal builds is what the editor first sees. Read it
 end-to-end once, hunting only for assembly damage:
 
 - [ ] Superscripts/subscripts survived conversion (¹³C, m/z, R1/wR2, °C, Å, δ)
@@ -81,7 +83,7 @@ end-to-end once, hunting only for assembly damage:
 ## Timeline discipline (avoid same-day chaos)
 
 - **Days before:** deposit CIFs with the CCDC and obtain numbers; run checkCIF;
-  collect every co-author's ORCID and conflict statement; confirm the reviewer
+  collect every co-author's contact details and conflict statement; confirm the reviewer
   list with the corresponding author.
 - **Day before:** freeze compound numbering; regenerate the SI PDF from the
   frozen text so spectra order matches; verify HRMS calcd/found pairs against
@@ -123,7 +125,7 @@ it lists as *not checked* still needs the manual items below.
 
 - Submitting with CIFs undeposited or CCDC numbers as placeholders
 - SI missing spectra copies for some compounds
-- "Data available on request" instead of a real availability statement
+- "Data available on request" instead of deposited data and complete SI
 - TOC graphic that violates ACS size rules or doesn't show the chemistry
 - Non-ACS reference formatting left from a reference manager
 - Forgetting the cover letter or the conflict/funding disclosures
@@ -132,7 +134,7 @@ it lists as *not checked* still needs the manual items below.
 
 ```
 【Files】manuscript / SI / CIFs / TOC graphic — present? [...]
-【Format】ACS template, citations, numbering — OK / fix: [...]
+【Format】ACS layout, citations, numbering — OK / fix: [...]
 【Rigor gate】characterization + CCDC + mechanism support — OK / gaps: [...]
 【Disclosures】COI / funding / data / preprint / safety — OK / missing: [...]
 【Reviewers】suggested / excluded — entered? Y/N
@@ -144,4 +146,4 @@ it lists as *not checked* still needs the manual items below.
 
 - [`templates/checklist.md`](templates/checklist.md) — full pre-submission self-check by section
 - [`templates/manuscript_template.md`](templates/manuscript_template.md) — JACS-style manuscript skeleton (Article/Communication, SI structure)
-- [`../../resources/external_tools.md`](../../resources/external_tools.md) — Paragon Plus, CCDC deposition, ACS templates and styles
+- [`../../resources/external_tools.md`](../../resources/external_tools.md) — submission portal, CCDC deposition, ACS templates and styles

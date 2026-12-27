@@ -1,18 +1,19 @@
 ---
 name: ppopp-author-response
-description: Use when writing a PPoPP author-response rebuttal, covering the short fixed word-capped window, answering the recurring "does it scale?" and "what about baseline X?" questions with pre-run numbers, correcting factual misreadings of a concurrency argument, staying double-blind, and prioritizing the points that can actually move a decision.
+description: Use when writing a PPoPP author-response rebuttal, covering the short fixed window, answering the recurring "does it scale?" and "what about baseline X?" questions with pre-run numbers, correcting factual misreadings of a concurrency argument, staying double-blind, and prioritizing the points that can actually move a decision.
 ---
 
 # PPoPP Author Response
 
-Write the rebuttal for the fixed **author-response window** (PPoPP 2026: 27–29 October 2025). This
-is a **short, word-capped, single written turn** — as verified there is no guaranteed
+Write the rebuttal for the fixed **author-response window** (PPoPP 2027: 13–15 October 2026; PPoPP
+2026: 2–4 November 2025). This is a **short, single written turn**. The 2027 call states no word
+limit, so check the HotCRP form, and stay brief either way — as verified there is no guaranteed
 revise-and-resubmit round to fall back on. Reviewers read it, discuss, and decide. Spend the budget
 on the points that can change a verdict, answered with data, not adjectives.
 
 ## What the window is and is not
 
-- It is a **2–3 day** window with a **word cap**; you cannot run a month of new experiments.
+- It is a **three-day** window; you cannot run a month of new experiments.
 - It is **not** a debate forum or a place to relitigate taste. It is where you correct factual
   misreadings and supply the specific number a reviewer said was missing.
 - It stays **double-blind**: reveal no identity, name no cluster/grant, add no author-revealing
@@ -59,7 +60,7 @@ the section and give the one clarifying sentence that dissolves the objection.
   load.
 - **Quote the reviewer's ask** in a few words so the mapping is unambiguous, then answer it.
 - **Number your responses** to reviewer/point so the discussion can follow them.
-- **Fit the cap.** Cut acknowledgements and restatement; every sentence should either supply a fact
+- **Keep it short.** Cut acknowledgements and restatement; every sentence should either supply a fact
   or correct one.
 - **Concede what you cannot fix** and say what you will do — a candid, scoped concession reads
   better than an evasive claim, and reviewers reward honesty in the discussion.
@@ -74,11 +75,11 @@ the section and give the one clarifying sentence that dissolves the objection.
 ## Output format
 
 ```text
-[Window] author-response dates, word cap
+[Window] author-response dates, length limit shown on the form (if any)
 [Triage] blocking-fixable / blocking-not-fixable / non-blocking — points sorted
 [Scaling answer] higher-core / second-machine number ready and stated? yes/no
 [Baseline answer] comparison to the named competitor ready and stated? yes/no
 [Correctness fix] misread interleaving corrected precisely? yes/no
 [Anonymity] no identity/machine/grant/repo leak? yes/no
-[Cuts] what to drop to fit the cap
+[Cuts] what to drop to keep it short
 ```

@@ -14,9 +14,8 @@ English | [简体中文](README.zh-CN.md)
 Agent skill stack for manuscripts targeted at **Progress in Human Geography (PiHG)** — the discipline's
 **leading review and theory journal**, founded in **1977** (originally at Edward Arnold) and published by
 **SAGE**. PiHG is not an outlet for original empirical work: it publishes **critical, agenda-setting
-review essays**, commissioned **Progress Reports** that survey a sub-field's recent work, the annual
-**Progress in Human Geography Lecture**, and shorter interventions across economic, political, social,
-cultural, urban, feminist, and more-than-human geographies. Review is **double-anonymous** via **SAGE
+review essays** and commissioned **Progress Reports** that survey a sub-field's recent work, across economic, political,
+social, cultural, urban, feminist, and more-than-human geographies. Review is **double-anonymous** via **SAGE
 Track**.
 
 This repository is opinionated. It is **not** a generic writing toolbox and it is **not** an empirical
@@ -36,19 +35,19 @@ PiHG's constraints differ sharply from an empirical human-geography journal:
 |-----------------------|--------------------------------------------------------------------------------|------------------------------------------------------------------|
 | What it publishes     | **Critical reviews, theory, and agenda-setting essays** — not empirical results | A "study with findings" is off-fit; lead with an argument, not data |
 | Premium on            | A **synthetic, forward-looking contribution** that re-orders a literature       | Summary is not enough; you must argue and intervene              |
-| Distinctive genres    | **Review articles**, commissioned **Progress Reports**, the **PiHG Lecture**    | Know which genre you are writing; Progress Reports are invited    |
-| Publisher / owner     | **SAGE** (since 1977; originally Edward Arnold)                                  | Submitted via **SAGE Track** (ScholarOne-based)                  |
+| Distinctive genres    | **Review articles** and commissioned **Progress Reports**                       | Know which genre you are writing; Progress Reports are invited    |
+| Publisher / owner     | **SAGE** (journal founded 1977 at Edward Arnold)                                 | Submitted via **SAGE Track** (ScholarOne-based)                  |
 | Review model          | **Double-anonymous** peer review                                                | Anonymize the manuscript and neutralize self-citation            |
 | Length                | Review article **4,000–8,000 words**, incl. endnotes, **excl. bibliography**    | Budget the argument tightly; the cap is short for a review       |
 | Abstract & keywords   | **Unstructured abstract ~100 words**; **minimum 5 keywords**                    | State the intervention, not just the topic, in ~100 words        |
 | Style                 | **SAGE Harvard** author–date referencing                                        | Not Chicago; consistent Harvard throughout                       |
 | Exhibits              | **Conceptual** tables/diagrams (typologies, framework maps) — rarely data       | Figures do synthesis work, not report results                    |
-| Ethics                | **COPE** member; ORCID; SAGE research-integrity and AI-use policies             | Disclose per policy; declare positionality where relevant        |
+| Ethics                | **COPE** member; ORCID; PiHG's own **2026 AI policy statement**                 | Declare AI use **or non-use** with every submission              |
 
 Volatile specifics (current editors, exact caps and abstract length, fee/OA options, policy wording)
 change — items not directly confirmed are marked **待核实** in
 [`resources/official-source-map.md`](resources/official-source-map.md). **Official basis checked
-2026-07-16. Verify on the official journal page.**
+2026-12-27. Verify on the official journal page.**
 
 ### The core test (run before anything else)
 

@@ -14,7 +14,7 @@ description: Use when anticipating likely referee objections for a Journal of Ri
 
 ## Who reviews for JRU, and what they hunt for
 
-JRU's reviewer pool is specialized — decision theorists, experimental risk researchers, and VSL/insurance empiricists, under a single-blind model typical of Springer econ journals (待核实). Each subculture has a signature objection. Wargame the report by reading the paper as each of these referees would.
+JRU's reviewer pool is specialized — decision theorists, experimental risk researchers, and VSL/insurance empiricists, under single-anonymous review (referees see your names). Each subculture has a signature objection. Wargame the report by reading the paper as each of these referees would.
 
 | Referee type | Their reflex objection | Pre-empt by |
 |--------------|------------------------|-------------|

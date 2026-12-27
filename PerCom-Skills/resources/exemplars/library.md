@@ -125,7 +125,8 @@ exactly the sibling-venue confusions the header warns about:
   them here without matching the venue string.
 - **RF-based sensing landmarks (e.g. RF human sensing)** — much of that lineage is **MobiCom or
   NSDI**, not PerCom. Omitted.
-- **Low-power sensor-platform / networked-sensing systems papers** — typically **SenSys or IPSN**,
+- **Low-power sensor-platform / networked-sensing systems papers** — typically **SenSys or IPSN** (merged into
+  SenSys from 2026),
   the networked-sensor-systems venues, not PerCom's human-centric center. Omitted.
 - **UbiComp/IMWUT activity-recognition datasets** — published in the ACM IMWUT journal, a
   different venue and model; cite them to IMWUT, not PerCom.

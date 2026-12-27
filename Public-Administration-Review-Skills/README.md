@@ -24,9 +24,9 @@ of **field-wide significance to public administration**, a credible **practition
 design defended on its own methodological terms, **double-blind** preparation, and a **TOP-compliant
 transparency package** (Dataverse / QDR).
 
-Official basis checked **2026-06** (检索于 2026-06；以官网为准). Volatile specifics (editors and term,
-exact caps, fee/APC, portal, policy wording) change — items not directly confirmed are marked **待核实**
-in [`resources/official-source-map.md`](resources/official-source-map.md). **Verify on the official
+Official basis checked **2026-12-27** (检索于 2026-12-27；以官网为准). Volatile specifics (editors and term,
+exact caps, fee/APC, portal, policy wording) change — items not directly confirmed are listed as **not
+verified** in [`resources/official-source-map.md`](resources/official-source-map.md). **Verify on the official
 journal page.**
 
 ---
@@ -41,20 +41,20 @@ PAR's constraints differ from a theory-driven PA journal or a policy-analysis jo
 | Premium on            | **Field-wide significance + practitioner relevance** (research↔practice bridge)| A purely academic finding with no "so-what" is off-fit            |
 | Methods               | Quantitative, experimental, qualitative, mixed — judged on own terms           | Do not force one template onto every paper                       |
 | Signature requirement | **Evidence for Practice** — 3–5 takeaway points for practitioners              | Draft it with the contribution, not at the end                  |
-| Publisher / owner     | **Wiley** / **ASPA**                                                           | Wiley submission system; confirm the live portal                 |
+| Publisher / owner     | **Wiley** / **ASPA**                                                           | Submit via **Wiley Authors**, not Editorial Manager (since Nov 2025) |
 | Review model          | **Double-blind**                                                               | Anonymize the manuscript; refer to prior work in the third person|
-| Fee                   | **No submission fee** stated                                                   | Do not budget a submission fee (verify) 待核实                    |
+| Fee                   | **No submission fee** stated                                                   | Do not budget a submission fee; optional OA APC USD 4,460         |
 | Length                | **≤ 8,000 words** incl. abstract/endnotes/references; abstract **≤ 150**       | Tables/figures/appendices are excluded from the count           |
-| Style                 | **APA author–date**                                                            | Confirm the current edition                                      |
-| Transparency          | **TOP-guidelines signatory** — Dataverse/QDR, data-availability statement      | Build materials as you go; document design/prep decisions       |
+| Style                 | **Chicago author-date**                                                        | Full first names in references; endnotes, not footnotes          |
+| Transparency          | **TOP-guidelines signatory** — Dataverse/QDR data sharing encouraged           | Build materials as you go; document design/prep decisions       |
 | Article types         | Scholarly Take · Conceptualizing PA · Early Career Intel · Practically Speaking| Choose the right type up front                                   |
 
 ### Article types
 
 - **Scholarly Takes** — submitted research manuscripts; the main empirical format.
-- **Conceptualizing Public Administration** — conceptual/theoretical thought pieces and "state of PA."
+- **Conceptualizing Public Administration** — **invited** conceptual/theoretical thought pieces and "state of PA."
 - **Early Career Intel** — research manuscripts by junior scholars; same rigor, tighter scope.
-- **Practically Speaking** — practitioner–scholar co-authored pieces (often from PAR Talk / On PAR).
+- **Practically Speaking** — co-authored by at least one scholar and one practitioner; Executive Summary ≤ 1,200 words.
 - **Public Administration in Print** — book reviews (out of scope for this empirical stack).
 
 ---
@@ -131,7 +131,7 @@ the end.
 | `pubar-research-design`          | Defend the design — reform DiD, bureaucrat/citizen experiments, case, mixed    |
 | `pubar-data-analysis`            | Analysis norms, uncertainty, robustness; estimates that bear Evidence for Practice |
 | `pubar-tables-figures`           | Accessible, self-contained exhibits that show magnitude to managers           |
-| `pubar-writing-style`            | APA style; reach scholars + practitioners; write honest Evidence for Practice  |
+| `pubar-writing-style`            | Chicago author-date style; reach scholars + practitioners; write honest Evidence for Practice  |
 | `pubar-transparency-and-data`    | TOP transparency; Dataverse/QDR; data-availability statement; restricted data  |
 | `pubar-review-process`           | Double-blind review, desk screening, article-type routing, decision spectrum   |
 | `pubar-submission`               | Preflight — anonymization, word/abstract caps, Evidence for Practice, portal    |
@@ -163,7 +163,7 @@ the end.
 
 - It does not write a submittable manuscript for you
 - It does not simulate any specific editor's or reviewer's taste
-- It does not assert volatile metadata (current editors and term, exact caps, fee/APC, portal, policy wording) — verify on the official page; unverified items are marked 待核实
+- It does not assert volatile metadata (current editors and term, exact caps, fee/APC, portal, policy wording) — verify on the official page; the source map lists what could not be verified
 - It does not decide whether your question is of field-wide significance or whether your practitioner takeaway is honest — that is the researcher's call
 
 ---

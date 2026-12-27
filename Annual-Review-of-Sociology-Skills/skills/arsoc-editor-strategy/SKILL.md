@@ -14,7 +14,7 @@ description: Use when working with the Annual Review of Sociology (ARSoc) Editor
 
 ## Who you are working with at ARSoc
 
-ARSoc is run by an **Editorial Committee** — an editor (检索于 2026-06：co-editors Douglas Massey & Mary C. Waters；以官网为准), associate editors, regular members serving multi-year terms, and occasional one-year guest members — plus the journal's **production team** at Annual Reviews. Your primary partners differ by phase: the **commissioning editor / Committee** owns scope and acceptance; the **production editor** owns format, figures, copyediting, and the volume schedule. Because the article is **commissioned**, the relationship is more collaborative than adversarial — the Committee wants the review to succeed — but acceptance is **not** automatic: an invited manuscript is still assessed for **accuracy, rigor, and balance** (检索于 2026-06；以官网为准).
+ARSoc is run by an **Editorial Committee** — co-editors Douglas S. Massey & Mary C. Waters (检索于 2026-12-27；以官网为准), regular members serving five-year terms, and occasional one-year guest members — plus the journal's **production team** at Annual Reviews. Your primary partners differ by phase: the **commissioning editor / Committee** owns scope and acceptance; the **production editor** owns format, figures, copyediting, and the volume schedule. Because the article is **commissioned**, the relationship is more collaborative than adversarial — the Committee wants the review to succeed — but acceptance is **not** automatic: an invited manuscript is still assessed for **accuracy, rigor, and balance**, by Committee members and/or an external reviewer (检索于 2026-12-27；以官网为准).
 
 ## How review differs for a review article
 
@@ -40,9 +40,9 @@ Reviewers of an ARSoc review are often **the reviewed authors themselves** — t
 ## Scope negotiation with the Committee
 
 - **Lock scope early, in writing.** The invitation/acceptance stage is where scope is cheapest to change. Confirm the boundaries — including which traditions and methods are in — before months of reading.
-- **Negotiate, don't capitulate, on coverage asks.** If a referee or editor wants an added literature, assess whether it fits the spine; propose where it goes or explain why it is out of scope — a review cannot grow without bound and must stay in the word/page envelope (检索于 2026-06；以官网为准).
+- **Negotiate, don't capitulate, on coverage asks.** If a referee or editor wants an added literature, assess whether it fits the spine; propose where it goes or explain why it is out of scope — a review cannot grow without bound and must stay in the length assigned in the letter of invitation.
 - **Surface conflicts of interest.** If a likely reviewer is a central author you must critique, tell the editor — Annual Reviews requires disclosure of potential bias, and it protects both the process and you.
-- **Respect the volume schedule.** ARSoc publishes one volume per year; production has fixed deadlines. A late draft can slip a whole volume. Confirm the timeline with the production editor and plan backward from it.
+- **Respect the volume schedule.** ARSoc publishes one volume per year; production has fixed deadlines. Annual Reviews describes publication about 10 months after the due date. A late draft can slip a whole volume, and a reviewer can also defer an article to the following volume. Confirm the timeline with the production editor and plan backward from it.
 - **Keep a coverage ledger.** Maintain a short, sharable record of what is in scope and why (and what was deliberately excluded), so when the editor or a referee asks "why not X?", you answer with a decision already made.
 
 ## Checklist

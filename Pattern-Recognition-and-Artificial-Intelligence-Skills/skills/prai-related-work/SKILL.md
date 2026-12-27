@@ -7,7 +7,7 @@ description: 在为《模式识别与人工智能》(Pattern Recognition and Art
 
 本技能帮助在《模式识别与人工智能》(Pattern Recognition and Artificial Intelligence, PR&AI) 的稿件
 中把相关工作写成**创新性论证**而非文献堆砌。本刊只发表具创新价值的成果，外审会重点质疑"与已有
-工作的区别"。事实核验日期 2026-07-09，见 `resources/official-source-map.md`。
+工作的区别"。事实核验日期 2026-12-27，见 `resources/official-source-map.md`。
 
 ## 一、delta 优先的组织原则
 

@@ -15,7 +15,7 @@
       "name": "aamas-skills",
       "version": "1.2.0",
       "source": "./",
-      "description": "Twelve AAMAS-specific skills for autonomous-agents and multiagent-systems submission strategy, grounded in the official AAMAS 2026 Call for Papers, submission instructions, IFAAMAS proceedings, and the AAMAS 2027 OpenReview group.",
+      "description": "Twelve AAMAS-specific skills for autonomous-agents and multiagent-systems submission strategy, grounded in the official AAMAS 2027 Call for Papers, submission instructions, author Q&A, track calls, and OpenReview group.",
       "author": {
         "name": "Bryce Wang",
         "email": "brycew6m@stanford.edu"

@@ -3,37 +3,34 @@
 面向 **IEEE PerCom —— IEEE International Conference on Pervasive Computing and Communications**
 论文的 12 个 agent skills。PerCom 是 IEEE 在**以人为中心的普适计算**方向的旗舰会议：活动识别、
 上下文建模、移动与可穿戴感知、智能环境。本包覆盖一次 PerCom 投稿的完整流程：判断项目属于 PerCom
-还是应投 ACM UbiComp/IMWUT、MobiCom、SenSys 或 IPSN；构建能经受普适计算审稿人审视的人体被试感知
+还是应投 ACM UbiComp/IMWUT、MobiCom 或 SenSys（现已并入 IPSN）；构建能经受普适计算审稿人审视的人体被试感知
 证据；准备 **double-blind 的 HotCRP** 投稿及其 **IEEEtran 9+1** 篇幅；应对**单轮 rebuttal** 评审
 及其 early-rejection 阶段；直到完成 IEEE Xplore camera-ready 与可复现的感知数据集。
 
-官方依据核验日期：**2026-07-09**。已核验 PerCom 2027 的 Call for Papers 与 Important Dates 页面、
-PerCom HotCRP 站点、Work-in-Progress 征稿、Mark Weiser Best Paper 与 Test of Time 奖项页面、
-IEEE Xplore 及 dblp。核验环境中直接抓取 `percom.org` 返回 403，因此通过搜索引擎对精确 URL 的渲染
-阅读官方页面，并与 PerCom HotCRP、IEEE Xplore / IEEE Computer Society Digital Library 及 dblp
-交叉核对；完整记录（含所有 待核实 项）见
+官方依据于 **2026-12-27** 重读：PerCom 2027 CFP PDF（当前版本）与 HotCRP 截止日页面为直接抓取；
+CFP、artifact 与 camera-ready 页面通过带日期的 Internet Archive 存档阅读，因为 `percom.org` 对自动访问
+显示机器人验证。奖项、IEEE Xplore 与 dblp 类事实保留 2026-07-09 的日期。完整记录（含仍未核实的事项）见
 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
-> 时间提示：截至 2026-07-09，**PerCom 2026（意大利 Pisa，2026-03-16 至 20）已结束**，因此 live
-> 的下一个 research 目标是 **PerCom 2027（印度 Goa，2027-03-08 至 12）**。所有投稿周期建议均锚定
-> PerCom 2027 的 call。
+> 时间提示：截至 2026-12-27，**PerCom 2027（印度 Goa，2027-03-08 至 12）投稿周期已结束**，且未找到
+> PerCom 2028 征稿。所有投稿建议以 PerCom 2027 的 call 作为最新已发布规则，而非仍开放的截止日。
 
 ## PerCom 与相邻会议的区别
 
 以下会议机制（按 2026/2027 cycle 核验）驱动了 skills 中的大部分建议，也对应了从 ACM UbiComp/IMWUT、
-网络化传感器会议（SenSys/IPSN）或 ML 会议转投作者最常犯的错误：
+网络化传感器会议（SenSys）或 ML 会议转投作者最常犯的错误：
 
 - **它是 IEEE，且以人为中心。** PerCom 是 IEEE Computer Society 的普适计算旗舰；重心是**人** ——
-  活动识别、上下文感知、可穿戴、智能空间 —— 而非 SenSys/IPSN 那种纯网络化传感器系统。论文发表在
+  活动识别、上下文感知、可穿戴、智能空间 —— 而非 SenSys 那种纯网络化传感器系统。论文发表在
   **IEEE Xplore**，用 **IEEE 双栏 conference 模板**，而非 ACM `acmart`。
-- **每年单一截止日，进入带 rebuttal 的单一评审轮。** PerCom 2027 注册 2026-09-04 截止，投稿
-  2026-09-11（AoE）。没有期刊式 revise-and-resubmit，周期内也没有第二个截止日。
+- **每年单一截止日，进入带 rebuttal 的单一评审轮。** PerCom 2027 注册 2026-09-11 截止，投稿
+  2026-09-18（AoE），均比最初公布晚一周。没有期刊式 revise-and-resubmit，周期内也没有第二个截止日。
 - **有界 rebuttal，前置 early-rejection。** 初审后，无任何正面评价的论文被 **early-reject**（约
   2026-11-20 通知）以便作者尽早改投；至少有一个 “weak accept” 的论文被**邀请提交 rebuttal**
-  （约 2026-11-26），回答审稿人的明确问题。call 声明**不期望补充新实验** —— 投稿时证据必须已经到位。
+  （2026-11-27 截止），回答审稿人的明确问题。call 声明**不期望补充新实验** —— 投稿时证据必须已经到位。
 - **Double-blind 评审。** 匿名 PDF、数据集/仓库链接、testbed/实验室名称，并以**第三人称**引用
   自己的既往工作，而非省略。
-- **篇幅很紧。** **9 页**正文（10pt 双栏 `compsocconf` IEEEtran）**+ 1 页**仅参考文献 —— 只有
+- **篇幅很紧。** **9 页**正文（10pt 双栏 IEEE 模板）**+ 1 页**仅参考文献 —— 只有
   单栏 ACM 篇幅的一小部分。靠编辑压缩，而非改模板，来塞下内容。
 - **人体被试、跨被试的证据文化。** 真实被试、IRB/伦理处理、**leave-one-subject-out** 评估、
   以及在类别不平衡下用 **F1 而非 pooled accuracy**，是审稿群体即便无明文也会执行的社区规范。
@@ -45,7 +42,7 @@ IEEE Xplore 及 dblp。核验环境中直接抓取 `percom.org` 返回 403，因
 
 | Skill | 作用 |
 | --- | --- |
-| [`percom-topic-selection`](skills/percom-topic-selection/SKILL.md) | 在 PerCom 与相邻会议（ACM UbiComp/IMWUT、MobiCom、SenSys、IPSN、MobiSys）之间选路，用贡献形态、以人为中心测试与 model-swap 测试判断。 |
+| [`percom-topic-selection`](skills/percom-topic-selection/SKILL.md) | 在 PerCom 与相邻会议（ACM UbiComp/IMWUT、MobiCom、SenSys、MobiSys）之间选路，用贡献形态、以人为中心测试与 model-swap 测试判断。 |
 | [`percom-workflow`](skills/percom-workflow/SKILL.md) | 从 9 月截止日倒排单周期年度计划，经注册、early-rejection 关卡、rebuttal、IEEE Xplore camera-ready 与线下报告。 |
 | [`percom-writing-style`](skills/percom-writing-style/SKILL.md) | 构建普适计算骨架：首页给出 ubicomp 贡献、跨被试论断、会论证的 limitations、9 页篇幅纪律。 |
 | [`percom-related-work`](skills/percom-related-work/SKILL.md) | 覆盖 ubicomp/移动/感知 lane，写 delta-first 定位，并保持自引 double-blind。 |
@@ -55,14 +52,14 @@ IEEE Xplore 及 dblp。核验环境中直接抓取 `percom.org` 返回 403，因
 | [`percom-submission`](skills/percom-submission/SKILL.md) | HotCRP 终审：注册+投稿两步、IEEEtran 9+1 篇幅、double-blind 清扫、open-data 计划、desk-reject 分诊。 |
 | [`percom-review-process`](skills/percom-review-process/SKILL.md) | 建模流程 —— double-blind、三名 TPC 审稿人、early-rejection 关卡、有界单轮 rebuttal —— 及作者杠杆点。 |
 | [`percom-author-response`](skills/percom-author-response/SKILL.md) | 撰写有界 rebuttal：回答审稿人明确问题、纠正误读、不添加无支撑的新论断，并保持 double-blind。 |
-| [`percom-artifact-evaluation`](skills/percom-artifact-evaluation/SKILL.md) | 打包可复用的感知 artifact 与数据集用于复现/徽章（IEEE DataPort / Zenodo，若提供则 IEEE Open Research Objects —— 逐年核验）。 |
+| [`percom-artifact-evaluation`](skills/percom-artifact-evaluation/SKILL.md) | 打包可复用的感知 artifact 与数据集用于复现及 PerCom 录用后的可选 artifact evaluation（IEEE DataPort / Zenodo 存档；徽章逐届核验）。 |
 | [`percom-camera-ready`](skills/percom-camera-ready/SKILL.md) | 去匿名、补全 IEEE Xplore 元数据（PDF eXpress、版权、ORCID）、把数据集链接永久化、通过 IEEE 生产检查。 |
 
 ## Resources
 
 | 路径 | 内容 |
 | --- | --- |
-| [`resources/official-source-map.md`](resources/official-source-map.md) | 十个带 URL 与访问日期的来源；已核验 2026/2027 事实；访问方式说明；明确的 待核实 清单。 |
+| [`resources/official-source-map.md`](resources/official-source-map.md) | 带 URL 与访问日期的编号来源；已核验 2026/2027 事实；访问方式说明；仍未核实的事项；机器可读规则块。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 官方入口与网关阻断时的交叉核对来源，以及作者端核查清单。 |
 | [`resources/exemplars/library.md`](resources/exemplars/library.md) | 五篇经存档核验的 PerCom 论文，覆盖五种贡献形态（含 Mark Weiser Best Paper 与 Test of Time），附自检问题。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 虚构的进食识别研究摘要与引言按 PerCom 弧线重写，before → after。 |
@@ -124,22 +121,22 @@ PerCom-Skills/
 
 - PerCom 2026 为**第 24 届**：意大利 Pisa，**2026-03-16 至 20**；**Test of Time Award** 在此首设，
   表彰 “LANDMARC”（PerCom 2003）。
-- PerCom 2027 为**第 25 届**：印度 Goa，**2027-03-08 至 12**；research 注册 **2026-09-04**，投稿
-  **2026-09-11**（AoE）；early-reject / rebuttal 邀请 **2026-11-20**，rebuttal **2026-11-26**，
-  通知 **2026-12-18**；篇幅 **9 页 + 1** 页参考文献；每篇 **3** 名 TPC 审稿人。这是 2026-07-09 时
-  的下一个 live research 目标。
+- PerCom 2027 为**第 25 届**：印度 Goa，**2027-03-08 至 12**；research 注册 **2026-09-11**，投稿
+  **2026-09-18**（AoE，均延长一周）；early-reject / rebuttal 邀请 **2026-11-20**，rebuttal
+  **2026-11-27**，通知 **2026-12-18**，主会 camera-ready **2027-01-17**；篇幅 **9 页 + 1** 页参考文献；每篇 **3** 名 TPC 审稿人。截至
+  2026-12-27 **已截止**；未找到 PerCom 2028 征稿。
 - 出版：**IEEE Xplore**。评审：**double-blind**，单轮带**有界 rebuttal** 与 **early-rejection**
-  关卡。模板：**IEEEtran**（`compsocconf`，10pt，双栏）。门户：**HotCRP**。
+  关卡。模板：**IEEE conference**（10pt，双栏）。门户：**HotCRP**。
 
 ## 事实纪律
 
 本包区分三类陈述，skills 的写法保持其可区分：
 
 1. **已核验 2026/2027 事实** —— 带日期/篇幅并追溯到 source map 中的编号来源（如 9+1 IEEEtran
-   篇幅、double-blind rebuttal 模型、2026-09-11 截止）。
-2. **转述事实** —— 仅经二手渲染读到并如实标注（如完整组委名单，或约 14-15% 的历史录用率）。
-3. **核验期不可确定项** —— 明确标为 待核实（如 PerCom 2027 TPC Chair 名单、camera-ready 日期、
-   是否有正式复现徽章 track、任何 AI 披露政策）。
+   篇幅、double-blind rebuttal 模型、2026-09-18 截止）。
+2. **转述事实** —— 仅经二手渲染读到并如实标注（如约 14-15% 的历史录用率）。
+3. **核验期不可确定项** —— 明确标为 待核实（如 PerCom 2027 的 artifact 日期、注册费、无法读取页面上
+   是否有 AI 披露政策）。
 
 若任何陈述以第 1 类口吻呈现第 2/3 类内容，视为 bug，对照官方页面修正。
 
@@ -150,7 +147,7 @@ PerCom-Skills/
 - PerCom 无常任 editor-in-chief、无 APC；chairs 每届轮换。成本模型是 IEEE 注册，至少一位作者线下报告。
 - 新增 exemplar 论文时，遵循
   [`resources/exemplars/library.md`](resources/exemplars/library.md) 末尾的核验流程 —— 熟悉的系统名
-  并不能证明该论文发表于 PerCom（大量 ubicomp 工作在 UbiComp/IMWUT、MobiCom、SenSys 或 IPSN）。
+  并不能证明该论文发表于 PerCom（大量 ubicomp 工作在 UbiComp/IMWUT、MobiCom、SenSys 或原 IPSN）。
 
 ## License
 

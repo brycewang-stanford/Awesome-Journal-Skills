@@ -27,7 +27,7 @@ CAR imposes constraints that differ materially from US-based accounting and mana
 |-------------------------|------------------------------------------------------------------------|-------------------------------------------------------------------|
 | Scope                   | All topic areas of accounting; **any appropriate method**              | One stack must handle archival, experimental, analytical, qualitative |
 | Dominant method         | Archival/capital-markets in practice, but broad-tent by policy         | Analysis advice must branch by tradition, not assume one method   |
-| Submission fee          | **CA/US $250 members / $600 non-members** (Visa/Mastercard)            | Unusual vs. fee-free management journals; budget and upload receipt |
+| Submission fee          | **CA $300 members / CA $700 non-members** (Visa/Mastercard)             | Unusual vs. fee-free management journals; budget and upload receipt |
 | Length                  | **50 pages overall, 30-page main text**; overflow → online appendix    | Page-based governance, not a word count                            |
 | Abstract                | **≤ 300 words** + up to six keywords; published in **English + French**| Write to translate cleanly; the CAAA translates every abstract    |
 | Ethics                  | Mandatory **REB/IRB verification** for any human participants          | A bare assertion is rejected; documentation must be uploaded       |
@@ -118,7 +118,7 @@ car-rebuttal
 ### Resources
 
 - [`resources/external_tools.md`](resources/external_tools.md) — accounting-research data sources (Compustat / CRSP / I/B/E/S / Audit Analytics / WRDS / Qualtrics / Prolific) and analysis software (Stata `reghdfe`/`csdid` / SAS / R `fixest` / PROCESS / Mathematica) mapped to CAR's code-sharing policy
-- [`resources/official-source-map.md`](resources/official-source-map.md) — official CAAA/CAR URLs behind every verified fact in this pack (accessed 2026-06-01)
+- [`resources/official-source-map.md`](resources/official-source-map.md) — official CAAA/CAR URLs behind every verified fact in this pack (re-verified 2026-12-27)
 
 ---
 

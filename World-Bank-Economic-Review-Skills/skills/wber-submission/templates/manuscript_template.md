@@ -6,7 +6,7 @@ A concise title naming the mechanism or contribution.
 
 ## Abstract
 
-State the question, design or review frame, key finding, and implication. Re-check any journal-specific word limit.
+State the question, design or review frame, key finding, and implication. Limit: 150 words for a Short Paper; the guidelines state none for a standard article.
 
 ## 1. Introduction
 

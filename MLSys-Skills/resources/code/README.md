@@ -30,7 +30,7 @@ these on top:
   topology. A `requirements.txt` alone cannot reproduce a latency claim
   ([`../../skills/mlsys-reproducibility/SKILL.md`](../../skills/mlsys-reproducibility/SKILL.md)).
 - MLSys artifact evaluation is **post-acceptance and badge-based** (Availability, Functional,
-  Reproducible in the 2026 cycle), so the anonymity constraints differ from submission-time
+  Reproducible in the 2026 cycle, evaluated single-blind), so the anonymity constraints differ from submission-time
   supplements — check the current Call for Artifact Evaluations via
   [`../official-source-map.md`](../official-source-map.md) before packaging.
 

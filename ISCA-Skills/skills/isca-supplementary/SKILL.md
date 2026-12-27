@@ -5,11 +5,12 @@ description: Use when deciding what accompanies an ISCA submission beyond the 11
 
 # ISCA Supplementary Strategy
 
-ISCA's verified 2026 format was spare: a printable PDF of at most 11 pages of
-text plus unlimited references, uploaded to HotCRP. The public guidelines
-described no separate supplementary-file channel and no appendix regime — the
-only sanctioned overflow surface they mention is a **fully anonymized artifact
-link** inside the paper. Strategy at this venue is therefore not "what goes in
+ISCA's format is spare: a printable PDF of at most 11 pages plus unlimited
+references, uploaded to HotCRP. The 2026 and 2027 guidelines state that **everything
+other than references, including any appendix, must fit within the page limit**, and
+they describe no supplementary-file channel (the resubmission change note is the one
+separate upload). The only overflow surface they mention is a **fully anonymized
+artifact link** inside the paper. Strategy at this venue is therefore not "what goes in
 the supplement" but **"what earns a place in the only document reviewers are
 given"** — and what waits, staged, for the revision window and the camera-ready.
 
@@ -19,7 +20,7 @@ given"** — and what waits, staged, for the revision window and the camera-read
 |---|---|---|
 | Anything a claim depends on (mechanism detail, methodology, headline evidence, overheads) | The 11 pages | Reviewers judge the submission PDF; content elsewhere is invisible at decision time |
 | Full config dumps, per-workload result tables, extra sweeps | Anonymized artifact repo, referenced once | Available to the curious without spending pages; not assumed read |
-| Experiments anticipating likely objections | Staged, unpublished — ready for the rebuttal/revision window | The 2026 process let authors add evidence in February (`isca-author-response`) |
+| Experiments anticipating likely objections | Staged, unpublished — ready for the rebuttal/revision window | The rebuttal/revision window lets authors add evidence in February (`isca-author-response`) |
 | Tutorials, extended lineage, code documentation | Post-acceptance artifact and camera-ready pointers | Serves readers and evaluators, not reviewers |
 
 The discipline mirrors tape-out: the submission PDF is the mask set. Everything
@@ -27,8 +28,8 @@ else is either supporting collateral or inventory for a later window.
 
 ## What the anonymized link may carry — and what it may not
 
-The 2026 guidelines explicitly required artifact links (e.g., repositories) to
-be fully anonymized. Practical protocol:
+The guidelines (2026 and 2027) require artifact links (e.g., repositories) to
+be fully anonymized, and links that cannot be must be removed. Practical protocol:
 
 - Host on an anonymization-friendly mirror (anonymous review services or a
   scrubbed repo under a neutral account), never the lab's GitHub organization.
@@ -66,7 +67,7 @@ repo. Compression moves that keep evidence reviewable:
 ## The staging shelf: supplementary material in time, not space
 
 ISCA's process gives material a second entry point: the rebuttal/revision window
-(three weeks in the 2026 cycle). Maintain a staging shelf from day one:
+(three weeks: February 16 - March 8, 2027). Maintain a staging shelf from day one:
 
 ```text
 staging/
@@ -93,8 +94,8 @@ versioned against the paper.
 ## Failure modes specific to this venue's spareness
 
 - **The phantom appendix:** authors trained at appendix-friendly venues put the
-  proof-of-overhead in "Appendix A" past page 11 — at ISCA that page either
-  violates the format or does not exist; the overhead analysis must be *in*
+  proof-of-overhead in "Appendix A" past page 11 — at ISCA an appendix counts toward
+  the limit, so that page violates the format; the overhead analysis must be *in*
   the 11 (or its space earned by cuts elsewhere).
 - **The revealing repo:** an immaculate PDF and a mirror whose commit log names
   the lab. Sweep contents, not just URLs.
@@ -121,5 +122,5 @@ Any item marked "fatal if invisible" that is not in the 11 pages is a layout
 bug — fix the budget, not the claim.
 
 Verified format and blinding facts: `../../resources/official-source-map.md`
-(2026-07-08). Whether 2027 adds an appendix allowance, a supplement upload, or
-different link rules is 待核实 — reread the new guidelines before triaging.
+(2026-12-27, ISCA 2027 guidelines). Reread the target edition's guidelines before
+triaging.

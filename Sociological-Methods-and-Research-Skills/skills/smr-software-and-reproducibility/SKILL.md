@@ -33,12 +33,15 @@ Every exhibit in the paper must be regenerable:
 
 ## The SMR availability statement
 
-SMR requires a **data-and-code availability statement** (检索于 2026-06；以官网为准):
+SMR's Open Science Policy covers every manuscript submitted after June 1, 2025 (检索于 2026-12-27；以官网为准):
 
-- Disclose **how the study data, code, and materials can be permanently accessed** — repository name,
-  DOI/URL, and any access conditions.
-- **Code and materials** are expected; **data** should be deposited where possible, and restricted data
-  must state the reason and the access path/conditions in the statement.
+- **At submission**: anonymized **code and materials are required**; data are encouraged. The availability
+  statement says where reviewers can access them and, if data are held back, how they will be shared on
+  acceptance or which exception applies.
+- **Before acceptance**: **data, code, and materials** must be openly available in a trusted public
+  repository, and the statement updated with the permanent location (repository name, DOI/URL).
+- **Exceptions** (public source data, proprietary data, sensitive data) must be explained in the statement
+  with an access path; "available upon request from the authors" is generally not accepted.
 - Use a **trusted public repository**; reference datasets in **DataCite** style.
 - Write the statement at submission, not at acceptance — it is part of the manuscript's conformance.
 
@@ -46,8 +49,10 @@ SMR requires a **data-and-code availability statement** (检索于 2026-06；以
 
 - The released materials submitted for review must not deanonymize: strip author names, institutional
   paths, and account handles from code, README, and repository metadata.
-- Use an **anonymized repository** (e.g., a blinded archive) for the review copy; reveal the public,
-  citable version at acceptance.
+- Use a repository with **anonymous link sharing** (preferred), an Anonymous GitHub link, or
+  .pdf/.txt/.docx supplementary files for the review copy; reveal the public, citable version at acceptance.
+- SMR lists links to a personal or institutional page, an unanonymized GitHub, or **CRAN** as unacceptable
+  at submission, so do not cite your own released package by its public address in the review copy.
 
 ## Checklist
 

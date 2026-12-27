@@ -168,10 +168,10 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
       "source": "https://www.sciencedirect.com/journal/journal-of-public-economics/publish/guide-for-authors",
       "note": "Guide read via search-engine rendering on 2026-11-24 (ScienceDirect returned HTTP 403)"
     },
-    "required_statements": {
+    "separate_upload_statements": {
       "value": ["highlights"],
       "source": "https://www.sciencedirect.com/journal/journal-of-public-economics/publish/guide-for-authors",
-      "note": "highlights (3-5 bullets, at most 85 characters each) as a separate editable file at submission; a generative-AI declaration is required only if AI was used (see conditional_statements)"
+      "note": "required at submission; highlights go in a separate editable file with 'highlights' in the file name, not in the manuscript: 3-5 bullets of at most 85 characters each including spaces"
     },
     "conditional_statements": {
       "value": ["ai_use_disclosure"],

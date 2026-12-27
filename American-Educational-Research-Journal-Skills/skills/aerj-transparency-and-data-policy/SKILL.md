@@ -30,6 +30,13 @@ transparency in as you write, not after acceptance.
 4. **Qualitative transparency.** Make the analytic process inspectable — coding scheme, exemplar
    evidence, audit trail, reflexivity — rather than dumping raw transcripts. QDR supports controlled
    access where raw data are sensitive.
+5. **AI use.** Sage's publisher-wide AI policy asks authors to disclose material AI use (analysis, coding or
+   classification of data, thematic analysis, literature synthesis, code, figures) on the title page and in the
+   main manuscript, with the tool, the task, and how outputs were checked; describe it in Methods when AI is
+   part of the research method.
+
+The AERJ submission guidelines themselves (read 2026-12-27) state no separate data-availability-statement
+requirement; they point to the AERA research-conduct standards and Code of Ethics.
 
 ## When data cannot be shared
 
