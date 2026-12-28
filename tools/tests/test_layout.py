@@ -48,10 +48,20 @@ class TestCovers(unittest.TestCase):
         self.assertEqual(gen_catalog.cover_of(row(region="china", aliases="Nature"), {"nature"}), "")
 
 
+class TestRootFolders(unittest.TestCase):
+    def test_a_folder_git_ignores_is_not_a_layout_error(self):
+        # The owner keeps design files in an ignored folder; .gitignore names it and _site/.
+        self.assertEqual(audit_repo.root_folders() - audit_repo.ROOT_DIRS, set())
+        self.assertIn("journals", audit_repo.root_folders())
+
+
 class TestGeneratedPages(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.rows = gen_catalog.load()
+
+    def test_a_former_name_is_not_shown_as_an_acronym(self):
+        self.assertIn("NeurIPS", {gen_catalog.label(r) for r in self.rows})
 
     def test_every_venue_is_on_exactly_one_discipline_page(self):
         pages = {s: gen_catalog.render_section(s, self.rows) for s in SECTIONS}

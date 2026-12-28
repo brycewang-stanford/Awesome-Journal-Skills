@@ -103,7 +103,7 @@
 | [MobiSys](MobiSys-Skills/) | **完整流程包** Full pack | `mobisys-skills` | `mobisys-workflow` |
 | [NAACL](NAACL-Skills/) | **完整流程包** Full pack | `naacl-skills` | `naacl-workflow` |
 | [NDSS](NDSS-Skills/) | **完整流程包** Full pack | `ndss-skills` | `ndss-workflow` |
-| [NeurIPS (NIPS)](NeurIPS-Skills/) | **完整流程包** Full pack | `neurips-skills` | `neurips-workflow` |
+| [NeurIPS](NeurIPS-Skills/) | **完整流程包** Full pack | `neurips-skills` | `neurips-workflow` |
 | [NSDI](NSDI-Skills/) | **完整流程包** Full pack | `nsdi-skills` | `nsdi-workflow` |
 | [OOPSLA](OOPSLA-Skills/) | **完整流程包** Full pack | `oopsla-skills` | `oopsla-workflow` |
 | [OSDI](OSDI-Skills/) | **完整流程包** Full pack | `osdi-skills` | `osdi-workflow` |

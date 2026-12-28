@@ -48,7 +48,7 @@ const NAME_MAP = {
   'poster-02': '02-workflow-atlas.png',
   'poster-03': '03-discipline-map.png',
   'poster-04': '04-journal-cover-wall.png',
-  'poster-05': '05-copaper-cta.png',
+  'poster-05': '05-cta.png',
 };
 
 const browser = await chromium.launch();

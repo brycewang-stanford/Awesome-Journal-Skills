@@ -11,6 +11,7 @@ import csv
 import json
 import re
 import struct
+import subprocess
 import sys
 import urllib.parse
 from pathlib import Path
@@ -186,10 +187,15 @@ def misplaced_packs(rows: list[dict]) -> list[str]:
             if row["coverage"] == "depth" and row["pack_dir"].split("/")[1:2] != [section_of(row)]]
 
 
+def root_folders() -> set[str]:
+    """Top-level folders git holds or would add; ignored and empty ones are the owner's business."""
+    listed = subprocess.run(["git", "ls-files", "-z", "--cached", "--others", "--exclude-standard"],
+                            cwd=ROOT, capture_output=True, check=True).stdout.decode("utf-8")
+    return {path.split("/", 1)[0] for path in listed.split("\0") if "/" in path}
+
+
 def check_layout(errors: list[str]) -> None:
-    tracked = {p.name for p in ROOT.iterdir()
-               if p.is_dir() and p.name not in {".git", ".claude", ".vscode", ".idea", "node_modules", "_site"}}
-    for name in sorted(tracked - ROOT_DIRS):
+    for name in sorted(root_folders() - ROOT_DIRS):
         errors.append(f"{name}/: unexpected folder at the repository root; packs go in "
                       "journals/<section>/, artwork in assets/")
     folders = {p.name for p in (ROOT / "journals").iterdir() if p.is_dir()}

@@ -39,6 +39,12 @@ project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   its JOSS paper is published, not in submission.
 - `audit_repo.py` accepts links to the seven other public StatsPAI repositories the
   READMEs now point to, and checks the two StatsPAI logo files.
+- **Posters** in `assets/social/` show the current counts and the StatsPAI logo.
+
+### Fixed
+
+- 《管理世界》 shows its cover again, and NeurIPS is no longer listed as "NeurIPS (NIPS)".
+- `audit_repo.py` no longer reports folders that git ignores as misplaced.
 
 ## [1.3.0] — 2026-12-28
 

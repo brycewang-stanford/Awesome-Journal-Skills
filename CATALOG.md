@@ -316,7 +316,7 @@
 | [MobiSys](journals/computer-science/MobiSys-Skills/) | **完整流程包** Full pack | `mobisys-skills` | `mobisys-workflow` |
 | [NAACL](journals/computer-science/NAACL-Skills/) | **完整流程包** Full pack | `naacl-skills` | `naacl-workflow` |
 | [NDSS](journals/computer-science/NDSS-Skills/) | **完整流程包** Full pack | `ndss-skills` | `ndss-workflow` |
-| [NeurIPS (NIPS)](journals/computer-science/NeurIPS-Skills/) | **完整流程包** Full pack | `neurips-skills` | `neurips-workflow` |
+| [NeurIPS](journals/computer-science/NeurIPS-Skills/) | **完整流程包** Full pack | `neurips-skills` | `neurips-workflow` |
 | [NSDI](journals/computer-science/NSDI-Skills/) | **完整流程包** Full pack | `nsdi-skills` | `nsdi-workflow` |
 | [OOPSLA](journals/computer-science/OOPSLA-Skills/) | **完整流程包** Full pack | `oopsla-skills` | `oopsla-workflow` |
 | [OSDI](journals/computer-science/OSDI-Skills/) | **完整流程包** Full pack | `osdi-skills` | `osdi-workflow` |

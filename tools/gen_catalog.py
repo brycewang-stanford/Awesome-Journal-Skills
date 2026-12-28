@@ -104,7 +104,8 @@ def load() -> list[dict]:
         row["target"] = row["pack_dir"] if row["coverage"] == "depth" else str(Path(row["profile_path"]).parent)
         names_zh = [n for n in [row["display_name"], *aliases] if _CJK.search(n)]
         row["name_zh"] = names_zh[0] if row["region"] == "china" and names_zh else ""
-        row["acronym"] = "" if row["name_zh"] else next(
+        # A one-word name is already short: NIPS is NeurIPS's former name, not its acronym.
+        row["acronym"] = "" if row["name_zh"] or " " not in row["display_name"] else next(
             (a for a in aliases if _ACRONYM.fullmatch(a) and a != row["display_name"]), "")
     return rows
 
