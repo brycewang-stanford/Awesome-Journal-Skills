@@ -103,7 +103,7 @@ class SiteTest(unittest.TestCase):
         self.assertEqual(empty, [])
 
     def test_chinese_pages_show_the_chinese_introduction(self):
-        # From README.zh-CN.md; the 53 packs whose Chinese README is in English are marked as such.
+        # From README.zh-CN.md; a Chinese README written in English is marked as such.
         for venue_id in ("quarterly-journal-of-economics", "neurips"):
             self.assertIn('<article lang="zh-CN">', self.venue(venue_id))
             self.assertIn('<article lang="en">', self.venue(venue_id, "en/"))
