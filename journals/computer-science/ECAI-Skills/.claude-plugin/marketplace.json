@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "ecai-skills",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "description": "Depth pack for ECAI (European Conference on Artificial Intelligence, EurAI): broad/symbolic and applied-AI routing, the abstract-then-paper two-deadline flow, two-phase double-blind review with one author response, open-access proceedings, the co-located PAIS track, and the standalone ECAI 2027 cycle in Athens.",
   "owner": {
     "name": "Bryce Wang",
@@ -13,7 +13,7 @@
   "plugins": [
     {
       "name": "ecai-skills",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "source": "./",
       "description": "Twelve ECAI-specific skills for the EurAI European Conference on Artificial Intelligence, grounded in the ECAI 2027 main-track and PAIS calls and Important Dates (checked 2026-12-27), earlier ECAI calls, the FAIA volumes, eurai.org, and dblp.",
       "author": {

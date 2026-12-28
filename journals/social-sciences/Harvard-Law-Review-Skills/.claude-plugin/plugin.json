@@ -1,7 +1,7 @@
 {
   "name": "harvard-law-review-skills",
   "description": "Agent skill stack for legal scholarship targeted at the Harvard Law Review (HLR) — one of the oldest student-edited, generalist American law reviews, published by the Harvard Law Review Association, a student-run organization independent of Harvard Law School. HLR is student-edited, takes manuscripts through its own submission system, and sits in the distinctive U.S. law-review ecosystem (near-final manuscript submitted to many peer journals at once via Scholastica, leveraged with expedite requests across the February-March and August seasons). This pack encodes that reality: building a normative legal claim, running a preemption check (SSRN / Westlaw / HeinOnline) before writing, structuring the doctrine-to-theory-to-prescription argument, mastering the heavy footnote apparatus and Bluebook pinpoint citation (HLR co-publishes The Bluebook), preparing for the intensive student-editor substantive edit and the full cite-check / source-pull, timing placement and expedites, and surviving the revision cycle. Covers Articles, Essays, Book Reviews, and the annual Supreme Court issue and Foreword. Bilingual en / zh-CN docs.",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "author": {
     "name": "Bryce Wang",
     "email": "brycew6m@stanford.edu"

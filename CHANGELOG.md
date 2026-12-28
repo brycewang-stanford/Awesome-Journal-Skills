@@ -9,6 +9,8 @@ project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [1.5.0] — 2026-12-29
+
 ### Added
 
 - **The matcher knows what 125 Chinese journals publish.** Their subject vocabularies come from 47,455

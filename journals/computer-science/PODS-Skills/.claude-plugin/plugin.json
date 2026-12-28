@@ -1,7 +1,7 @@
 {
   "name": "pods-skills",
   "description": "A 12-skill depth pack for ACM PODS (the SIGMOD/SIGACT Symposium on Principles of Database Systems), the database-THEORY symposium co-located with SIGMOD: routing theory work between PODS and its systems siblings, the two-cycles-per-year submission calendar, double-blind EasyChair review with a rebuttal and a revision step, the acmsmall 15-page-plus-unlimited-references-and-appendix budget, rigorous proof appendices and full-version-on-arXiv norms, PACMMOD PODS-track publication, and the Alberto O. Mendelzon Test-of-Time culture. Grounded in the PODS 2026 (Bengaluru), PODS 2027 (Huntington Beach) and PODS 2028 (Seoul) calls, the sigmod.org/PODS pages, ACM DL / PACMMOD, and dblp; calls re-read on 2026-12-27.",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "author": {
     "name": "Bryce Wang",
     "email": "brycew6m@stanford.edu"

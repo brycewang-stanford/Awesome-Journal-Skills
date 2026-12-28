@@ -1,7 +1,7 @@
 {
   "name": "aerj-skills",
   "description": "Agent skill stack for manuscripts targeted at the American Educational Research Journal (AERJ) — the flagship journal of the American Educational Research Association (AERA), published by SAGE, submitted via ScholarOne Manuscript Central under double-anonymous peer review with no fee to submit or publish. AERJ spans the whole field of education research across all subfields, levels, and methods, and is one integrated journal: the former Social and Institutional Analysis (SIA) and Teaching, Learning, and Human Development (TLHD) sections stopped taking new manuscripts in 2015. Facts covered include the 100–120-word abstract, the 50-page manuscript maximum (double-spaced, 12-point, 1-inch margins, inclusive of tables/figures/notes/references), APA 7th-edition style including references, the AERA Standards for Reporting on Empirical Social Science Research (quantitative + qualitative), and the AERA Code of Ethics data-availability expectations. Covers education-research topic selection (including naming the dominant education lens), cross-subfield literature positioning, theory and conceptual frameworks, research design across quantitative / qualitative / mixed methods, data-analysis norms, exhibits, APA-style writing, transparency and data policy, the masked review process, submission preflight, and R&R rebuttals. Bilingual en / zh-CN docs.",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "author": {
     "name": "Bryce Wang",
     "email": "brycew6m@stanford.edu"

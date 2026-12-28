@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "jcrd-skills",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "description": "《计算机研究与发展》(Journal of Computer Research and Development, JCRD) 深度技能包：面向 CCF A 类中文旗舰月刊的专题组稿、双盲评审、中英文摘要、本刊参考文献规范与多轮同行评审全流程。",
   "owner": {
     "name": "Bryce Wang",
@@ -13,7 +13,7 @@
   "plugins": [
     {
       "name": "jcrd-skills",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "source": "./",
       "description": "面向《计算机研究与发展》(Journal of Computer Research and Development, JCRD) 的 12 个投稿技能，覆盖专题选题、中文科技写作、实验与综述、双盲投稿、审稿与修回、录用定稿及代码数据可用性，于 2026-12-27 据官网 crad.ict.ac.cn 与 CCF 分级目录直接复核。",
       "author": {
