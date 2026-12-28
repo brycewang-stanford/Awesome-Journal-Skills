@@ -1,89 +1,80 @@
-// Render the banner HTML sources to 2400x860 PNGs (1200x430 @2x).
-// Usage: node assets/banner-src/render_banners.mjs
+// Render the README artwork at 2x: assets/banner-{zh,en}.png and assets/partners-{zh,en}.png.
+// Usage: node assets/banner-src/render_banners.mjs   (needs Playwright and Google Chrome)
 import path from 'path';
 import fs from 'fs';
-import { fileURLToPath } from 'url';
+import { fileURLToPath, pathToFileURL } from 'url';
 import { createRequire } from 'module';
 import { execSync, spawnSync } from 'child_process';
 
 const require = createRequire(import.meta.url);
-let chromium = null;
-try {
-  const gRoot = execSync('npm root -g').toString().trim();
-  ({ chromium } = require(path.join(gRoot, 'playwright')));
-} catch {
-  // A fresh maintainer checkout may have Chrome but no global Playwright.
-}
+const { chromium } = require(path.join(execSync('npm root -g').toString().trim(), 'playwright'));
 
-const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const root = path.resolve(__dirname, '..', '..');
+const here = path.dirname(fileURLToPath(import.meta.url));
+const root = path.resolve(here, '..', '..');
+const assets = path.join(root, 'assets');
 
-function* walk(dir) {
-  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
-    if (entry.name === '.git') continue;
-    const target = path.join(dir, entry.name);
-    if (entry.isDirectory()) yield* walk(target);
-    else yield target;
-  }
-}
-
-const catalogData = JSON.parse(fs.readFileSync(path.join(root, 'catalog.json'), 'utf8'));
-const venues = catalogData.venues ?? catalogData;
+const venues = JSON.parse(fs.readFileSync(path.join(root, 'catalog.json'), 'utf8')).venues;
+const count = (test) => String(venues.filter(test).length);
 const counts = {
-  SKILL_COUNT: [...walk(root)].filter((p) => p.endsWith(`${path.sep}SKILL.md`)).length,
-  PACK_COUNT: JSON.parse(fs.readFileSync(path.join(root, '.claude-plugin', 'marketplace.json'), 'utf8')).plugins.length,
-  JOURNAL_COUNT: venues.filter((v) => v.venue_type === 'journal').length,
-  CONFERENCE_COUNT: venues.filter((v) => v.venue_type === 'conference').length,
-  VENUE_COUNT: venues.length,
+  VENUE_COUNT: String(venues.length),
+  JOURNAL_COUNT: count((v) => v.venue_type === 'journal'),
+  CONFERENCE_COUNT: count((v) => v.venue_type === 'conference'),
+  CHINA_COUNT: count((v) => v.region === 'china'),
 };
 
-function renderTemplate(file) {
-  let html = fs.readFileSync(file, 'utf8');
-  for (const [key, value] of Object.entries(counts)) {
-    html = html.replaceAll(`{{${key}}}`, String(value));
-  }
-  return html;
-}
+// Covers on the banner, most recognisable ones where the wall is brightest (right side).
+const WALL = `
+  journal-of-finance economic-research the-lancet cell nature american-economic-review science management-world nejm
+  econometrica accounting-research nature-medicine review-of-financial-studies immunity quarterly-journal-of-economics cancer-cell china-industrial-economics jama
+  strategic-management-journal sociological-studies neuron marketing-science physical-review-letters journal-of-political-economy pnas journal-of-world-economy nature-energy
+  mis-quarterly journal-of-financial-research joule operations-research nature-physics academy-of-management-journal science-advances social-sciences-in-china circulation
+  management-science nankai-business-review gut journal-of-marketing nature-climate-change review-of-economic-studies nature-communications china-economic-quarterly the-bmj
+  the-accounting-review china-rural-economy blood journal-of-financial-economics nature-genetics administrative-science-quarterly advanced-materials journal-of-management-sciences-china chem
+  information-systems-research journal-of-management matter journal-of-accounting-research nature-chemistry academy-of-management-review molecular-cell china-soft-science nature-materials
+`.trim().split(/\s+/);
+const missing = WALL.filter((slug) => !fs.existsSync(path.join(assets, 'covers', `${slug}.png`)));
+if (missing.length) console.warn('no PNG cover, skipped:', missing.join(', '));
+const spare = fs.readdirSync(path.join(assets, 'covers')).filter((f) => /^nature-.*\.png$/.test(f))
+  .map((f) => f.slice(0, -4)).filter((s) => !WALL.includes(s));
+const covers = WALL.map((slug) => (missing.includes(slug) ? spare.shift() : slug))
+  .map((slug) => `<img src="${pathToFileURL(path.join(assets, 'covers', `${slug}.png`))}">`).join('');
 
-const jobs = [
-  { html: path.join(__dirname, 'banner-zh.html'), out: path.join(root, 'assets', 'banner-zh.png') },
-  { html: path.join(__dirname, 'banner-en.html'), out: path.join(root, 'assets', 'banner-en.png') },
-];
+const STRINGS = {
+  zh: {
+    LANG: 'zh-CN', UNIT: '本期刊<br>与会议', UNIT_SIZE: '34px', LINE_SIZE: '27px',
+    LINE: '每一本，都有自己的投稿 Skill', F_JOURNALS: '本期刊', F_CONFERENCES: '个学术会议', F_CHINA: '本中文刊',
+    P_STATSPAI: '面向 AI Agent 的因果推断与计量经济学工具', P_REAP: '由 Stanford REAP 团队开发与维护', P_QR: '扫码访问 GitHub',
+  },
+  en: {
+    LANG: 'en', UNIT: 'journals and<br>conferences', UNIT_SIZE: '30px', LINE_SIZE: '26px',
+    LINE: 'Each with its own submission skill', F_JOURNALS: 'journals', F_CONFERENCES: 'conferences', F_CHINA: 'Chinese-language',
+    P_STATSPAI: 'Agent-native causal inference for Python', P_REAP: 'Built by the Stanford REAP team', P_QR: 'StatsPAI on GitHub',
+  },
+};
+const JOBS = [['hero', 'banner', 520], ['partners', 'partners', 250]];
 
-if (chromium) {
-  let browser;
-  try {
-    browser = await chromium.launch({ channel: 'chrome' });
-  } catch {
-    browser = await chromium.launch();
-  }
-  for (const job of jobs) {
-    const page = await browser.newPage({ viewport: { width: 1200, height: 430 }, deviceScaleFactor: 2 });
-    await page.setContent(renderTemplate(job.html));
-    await page.waitForTimeout(300);
-    await page.locator('.banner').screenshot({ path: job.out });
+const browser = await chromium.launch({ channel: 'chrome' });
+for (const [lang, strings] of Object.entries(STRINGS)) {
+  for (const [template, output, height] of JOBS) {
+    let html = fs.readFileSync(path.join(here, `${template}.html`), 'utf8');
+    const values = { ...counts, ...strings, COVERS: covers, ASSETS: pathToFileURL(assets).href };
+    html = html.replace(/(<!--[\s\S]*?-->)|{{([A-Z_]+)}}/g, (whole, comment, key) => {
+      if (comment) return '';
+      if (!(key in values)) throw new Error(`${template}.html: unknown token {{${key}}}`);
+      return values[key];
+    });
+    const temp = path.join(here, `.${template}-${lang}.html`);   // a file:// page may load file:// images
+    fs.writeFileSync(temp, html);
+    const page = await browser.newPage({ viewport: { width: 1200, height }, deviceScaleFactor: 2 });
+    await page.goto(pathToFileURL(temp).href, { waitUntil: 'load' });
+    const out = path.join(assets, `${output}-${lang}.png`);
+    await page.screenshot({ path: out, omitBackground: true });
     await page.close();
-    console.log('rendered', path.relative(root, job.out));
-  }
-  await browser.close();
-} else {
-  const chrome = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
-  const tempDir = fs.mkdtempSync(path.join(process.env.TMPDIR || '/tmp', 'ajs-banner-'));
-  try {
-    for (const job of jobs) {
-      const rendered = path.join(tempDir, path.basename(job.html));
-      const profile = path.join(tempDir, `${path.basename(job.html, '.html')}-profile`);
-      fs.writeFileSync(rendered, renderTemplate(job.html));
-      const result = spawnSync(chrome, [
-        '--headless', '--hide-scrollbars', '--no-first-run', '--disable-default-apps',
-        `--user-data-dir=${profile}`, '--force-device-scale-factor=2',
-        '--window-size=1200,430', `--screenshot=${job.out}`, `file://${rendered}`,
-      ], { encoding: 'utf8' });
-      if (result.status !== 0) throw new Error(result.stderr || `Chrome exited ${result.status}`);
-      console.log('rendered', path.relative(root, job.out));
-    }
-  } finally {
-    fs.rmSync(tempDir, { recursive: true, force: true });
+    fs.unlinkSync(temp);
+    // 256 colours cut the banner from 2.1 MB to a quarter of that, with no visible change.
+    const small = spawnSync('magick', [out, '-colors', '256', `PNG8:${out}`]);
+    if (small.status !== 0) console.warn('ImageMagick not available, left uncompressed');
+    console.log('rendered', path.relative(root, out));
   }
 }
-console.log('done');
+await browser.close();

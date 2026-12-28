@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<!-- Top banner. {{TOKENS}} are filled by render_banners.mjs: counts come from catalog.json,
+     copy from the STRINGS table there, covers from assets/covers. -->
+<html lang="{{LANG}}">
+<head>
+<meta charset="UTF-8">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:1200px;height:520px;background:transparent}
+  .stage{
+    width:1200px;height:520px;position:relative;overflow:hidden;border-radius:18px;
+    background:#0b0d14;color:#f3efe6;
+    font-family:"Helvetica Neue","PingFang SC","Hiragino Sans GB",sans-serif;
+  }
+  /* the wall of covers */
+  .wall{
+    position:absolute;left:470px;top:-150px;width:980px;
+    display:grid;grid-template-columns:repeat(9,96px);gap:12px;
+    transform:rotate(-9deg);transform-origin:50% 50%;
+  }
+  .wall img{width:96px;height:128px;object-fit:cover;border-radius:4px;display:block;
+    box-shadow:0 6px 18px rgba(0,0,0,.45)}
+  .wall img:nth-child(9n+2),.wall img:nth-child(9n+4),
+  .wall img:nth-child(9n+6),.wall img:nth-child(9n+8){transform:translateY(46px)}
+  .veil{position:absolute;inset:0;background:
+    linear-gradient(90deg,#0b0d14 0%,#0b0d14 40%,rgba(11,13,20,.86) 50%,rgba(11,13,20,.28) 70%,rgba(11,13,20,.10) 100%),
+    linear-gradient(0deg,rgba(11,13,20,.55) 0%,rgba(11,13,20,0) 30%)}
+  .copy{position:absolute;left:60px;top:0;bottom:0;width:560px;display:flex;flex-direction:column;justify-content:center}
+  .name{font-size:19px;font-weight:500;letter-spacing:.01em;color:#c9cbd3}
+  .big{display:flex;align-items:flex-end;gap:20px;margin:10px 0 0 -6px}
+  .num{font-family:"Iowan Old Style","Palatino",Georgia,serif;font-weight:700;font-size:190px;line-height:.98;letter-spacing:-.035em;color:#fff}
+  .unit{font-size:{{UNIT_SIZE}};line-height:1.25;font-weight:600;color:#fff;padding-bottom:28px}
+  .line{margin-top:10px;font-size:{{LINE_SIZE}};line-height:1.4;font-weight:600;color:#f3efe6}
+  .facts{margin-top:26px;display:flex;gap:30px;font-size:17px;color:#a9adba}
+  .facts b{color:#8fa0ff;font-weight:600;font-size:21px;margin-right:5px}
+</style>
+</head>
+<body>
+<div class="stage">
+  <div class="wall">{{COVERS}}</div>
+  <div class="veil"></div>
+  <div class="copy">
+    <div class="name">Awesome Journal Skills</div>
+    <div class="big"><div class="num">{{VENUE_COUNT}}</div><div class="unit">{{UNIT}}</div></div>
+    <div class="line">{{LINE}}</div>
+    <div class="facts">
+      <span><b>{{JOURNAL_COUNT}}</b>{{F_JOURNALS}}</span>
+      <span><b>{{CONFERENCE_COUNT}}</b>{{F_CONFERENCES}}</span>
+      <span><b>{{CHINA_COUNT}}</b>{{F_CHINA}}</span>
+    </div>
+  </div>
+</div>
+</body>
+</html>

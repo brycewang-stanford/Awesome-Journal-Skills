@@ -1,45 +1,17 @@
 # Awesome Journal Skills (AJS)
 
 <p align="center">
-  <img src="assets/banner-en.png" alt="Awesome Journal Skills (AJS): 4202 agent skills, 303 packs, and 740 journal and conference venues" width="100%">
+  <a href="CATALOG.md"><img src="assets/banner-en.png" alt="Awesome Journal Skills: 740 journals and conferences, each with its own submission skill" width="100%"></a>
+  <a href="https://github.com/brycewang-stanford/StatsPAI"><img src="assets/partners-en.png" alt="StatsPAI × Stanford REAP: built by the Stanford REAP team" width="100%"></a>
 </p>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Claude Code](https://img.shields.io/badge/agent-Claude%20Code-cc785c)](https://github.com/anthropics/claude-code)
-[![Maintained by CoPaper.AI from Stanford REAP](https://img.shields.io/badge/Maintained%20by-CoPaper.AI%20from%20Stanford%20REAP-blue)](https://copaper.ai)
-[![Powered by StatsPAI](https://img.shields.io/badge/Powered%20by-StatsPAI-orange)](https://github.com/brycewang-stanford/StatsPAI)
+[![StatsPAI from Stanford REAP](https://img.shields.io/badge/Maintained%20by-StatsPAI%20·%20Stanford%20REAP-2340F5)](https://github.com/brycewang-stanford/StatsPAI)
+[![JOSS](https://joss.theoj.org/papers/10.21105/joss.10604/status.svg)](https://doi.org/10.21105/joss.10604)
 
 English | [简体中文](README.md)
-
-<div align="center">
-  <table>
-    <tr>
-      <td align="center">
-        <a href="https://copaper.ai"><img src="assets/copaper-logo.png" alt="CoPaper.AI" width="240" /></a>
-      </td>
-      <td width="56"></td>
-      <td align="center">
-        <a href="https://reap.fsi.stanford.edu/"><img src="assets/stanford-reap-logo.png" alt="Stanford REAP" width="360" /></a>
-      </td>
-    </tr>
-  </table>
-  <sub><strong>Stanford REAP × CoPaper.AI</strong> · Curated and maintained by Stanford's empirical-methodology team</sub>
-  <br/>
-  <table>
-    <tr>
-      <td align="center">
-        <a href="https://copaper.ai"><img src="assets/copaper-qrcode.png" alt="Visit copaper.ai" width="180" /></a><br/>
-        <strong>Visit <a href="https://copaper.ai">copaper.ai</a></strong>
-      </td>
-      <td width="40"></td>
-      <td align="center">
-        <img src="assets/copaper-wechat.jpg" alt="CoPaper.AI WeChat" width="180" /><br/>
-        <strong>WeChat: CoPaper.AI</strong>
-      </td>
-    </tr>
-  </table>
-</div>
 
 ## ✅ Pre-submission polishing: a mechanical preflight first, then the referees
 
@@ -2223,7 +2195,7 @@ Quality bar for inclusion in this index:
 
 Broader-scope agent skill collections (complementary to this journal-specific index):
 
-- [Auto-Empirical-Research-Skills](https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills) — curated 23,000+ agent skills across 8 social-science disciplines (maintained by CoPaper.AI / Stanford REAP).
+- [Auto-Empirical-Research-Skills](https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills) — curated 23,000+ agent skills across 8 social-science disciplines (maintained by StatsPAI / Stanford REAP).
 - [academic-research-skills](https://github.com/Imbad0202/academic-research-skills) — generic research → write → review → revise → finalize skill pipeline for Claude Code.
 
 Listed as external resources, no longer vendored into this repository:
@@ -2254,15 +2226,14 @@ Natural-science / life-science skill libraries (broad, not journal-specific — 
 
 ## 👥 Maintainers
 
-This index is curated and maintained by the team behind **[CoPaper.AI](https://copaper.ai)** — an empirical-research AI assistant **incubated by researchers at [Stanford REAP](https://reap.fsi.stanford.edu/)**. The venue-specific editorial standards encoded across these packs come out of Stanford REAP's empirical-economics methodology and applied causal-inference tradition.
+This index is curated and maintained by the **[StatsPAI](https://github.com/brycewang-stanford/StatsPAI)** team at **[Stanford REAP](https://reap.fsi.stanford.edu/)**. The journal-specific editorial standards encoded in these packs draw on Stanford REAP's long record in empirical-economics methodology and applied causal inference.
 
-| Layer | Anchor | Role |
-|-------|--------|------|
-| 🏛️ **Academic lineage** | **Stanford REAP** | The empirical-economics methodology and applied causal-inference tradition behind the venue-specific identification and editorial standards encoded here |
-| 🔧 **Engineering delivery** | **[CoPaper.AI](https://copaper.ai)** | Empirical-research AI assistant that chains these journal-specific Skills into an end-to-end manuscript workflow, with the author reviewing and finalizing the paper |
-| ⚙️ **Open-source engine** | **[StatsPAI](https://github.com/brycewang-stanford/StatsPAI)** | The causal-inference engine (900+ functions, MIT-licensed, JOSS in submission) powering CoPaper.AI |
+| Layer | Backed by | Role |
+|------|------|------|
+| 🏛️ **Academic lineage** | **[Stanford REAP](https://reap.fsi.stanford.edu/)** | The empirical-economics methodology and applied causal-inference tradition behind this repo's identification standards and editorial conventions |
+| ⚙️ **Execution engine** | **[StatsPAI](https://github.com/brycewang-stanford/StatsPAI)** | Agent-native Python toolkit for causal inference and econometrics (MIT-licensed, published in [JOSS](https://doi.org/10.21105/joss.10604)); it runs the identification strategies these skills describe |
 
-> 💡 **Want it out of the box?** Skip the assembly — try [**→ copaper.ai**](https://copaper.ai) and let the Stanford methodology team run the empirical pipeline end-to-end for you.
+> 💡 **Want to run the analysis?** `pip install statspai`, or add its Claude Code plugin: `/plugin marketplace add brycewang-stanford/statspai-plugin`, then `/plugin install statspai@statspai`.
 
 ---
 
@@ -2272,41 +2243,10 @@ MIT
 
 ---
 
-<div align="center">
-  <table>
-    <tr>
-      <td align="center">
-        <a href="https://copaper.ai"><img src="assets/copaper-logo.png" alt="CoPaper.AI" width="220" /></a>
-      </td>
-      <td width="40"></td>
-      <td align="center">
-        <a href="https://reap.fsi.stanford.edu/"><img src="assets/stanford-reap-logo.png" alt="Stanford REAP" width="320" /></a>
-      </td>
-    </tr>
-  </table>
-
-  <sub><strong>Stanford REAP × CoPaper.AI</strong> · An academic-industrial AI toolkit for empirical research</sub>
-
-  <br/><br/>
-
-  <table>
-    <tr>
-      <td align="center">
-        <a href="https://copaper.ai"><img src="assets/copaper-qrcode.png" alt="Visit copaper.ai" width="170" /></a><br/>
-        <strong>Visit <a href="https://copaper.ai">copaper.ai</a></strong>
-      </td>
-      <td width="40"></td>
-      <td align="center">
-        <img src="assets/copaper-wechat.jpg" alt="CoPaper.AI WeChat" width="170" /><br/>
-        <strong>WeChat: CoPaper.AI</strong>
-      </td>
-    </tr>
-  </table>
-
-  <br/>
-
-  Maintained by <a href="https://copaper.ai"><strong>CoPaper.AI</strong></a>, incubated at <a href="https://reap.fsi.stanford.edu/"><strong>Stanford REAP</strong></a> · Powered by <a href="https://github.com/brycewang-stanford/StatsPAI">StatsPAI</a> (900+ functions, MIT)
-</div>
+<p align="center">
+  <a href="https://github.com/brycewang-stanford/StatsPAI"><img src="assets/partners-en.png" alt="StatsPAI × Stanford REAP: built by the Stanford REAP team" width="720"></a><br>
+  Maintained by the <a href="https://github.com/brycewang-stanford/StatsPAI"><strong>StatsPAI</strong></a> team at <a href="https://reap.fsi.stanford.edu/"><strong>Stanford REAP</strong></a> · Paper in <a href="https://doi.org/10.21105/joss.10604">JOSS</a>
+</p>
 
 ## Star History
 

@@ -1,45 +1,17 @@
 # Awesome Journal Skills (AJS)
 
 <p align="center">
-  <img src="assets/banner-zh.png" alt="Awesome Journal Skills (AJS)：4202 个 Agent Skill、303 个 Pack、740 个期刊与会议 venue" width="100%">
+  <a href="CATALOG.md"><img src="assets/banner-zh.png" alt="Awesome Journal Skills：740 本期刊与会议，每一本都有自己的投稿 Skill" width="100%"></a>
+  <a href="https://github.com/brycewang-stanford/StatsPAI"><img src="assets/partners-zh.png" alt="StatsPAI × Stanford REAP：由 Stanford REAP 团队开发与维护" width="100%"></a>
 </p>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Claude Code](https://img.shields.io/badge/agent-Claude%20Code-cc785c)](https://github.com/anthropics/claude-code)
-[![Maintained by CoPaper.AI from Stanford REAP](https://img.shields.io/badge/Maintained%20by-CoPaper.AI%20from%20Stanford%20REAP-blue)](https://copaper.ai)
-[![Powered by StatsPAI](https://img.shields.io/badge/Powered%20by-StatsPAI-orange)](https://github.com/brycewang-stanford/StatsPAI)
+[![StatsPAI from Stanford REAP](https://img.shields.io/badge/Maintained%20by-StatsPAI%20·%20Stanford%20REAP-2340F5)](https://github.com/brycewang-stanford/StatsPAI)
+[![JOSS](https://joss.theoj.org/papers/10.21105/joss.10604/status.svg)](https://doi.org/10.21105/joss.10604)
 
 [English](README.en.md) | 简体中文
-
-<div align="center">
-  <table>
-    <tr>
-      <td align="center">
-        <a href="https://copaper.ai"><img src="assets/copaper-logo.png" alt="CoPaper.AI" width="240" /></a>
-      </td>
-      <td width="56"></td>
-      <td align="center">
-        <a href="https://reap.fsi.stanford.edu/"><img src="assets/stanford-reap-logo.png" alt="Stanford REAP" width="360" /></a>
-      </td>
-    </tr>
-  </table>
-  <sub><strong>Stanford REAP × CoPaper.AI</strong> · 由斯坦福实证方法论团队精选与维护</sub>
-  <br/>
-  <table>
-    <tr>
-      <td align="center">
-        <a href="https://copaper.ai"><img src="assets/copaper-qrcode.png" alt="访问 copaper.ai" width="180" /></a><br/>
-        <strong>访问 <a href="https://copaper.ai">copaper.ai</a></strong>
-      </td>
-      <td width="40"></td>
-      <td align="center">
-        <img src="assets/copaper-wechat.jpg" alt="CoPaper.AI 微信" width="180" /><br/>
-        <strong>微信：CoPaper.AI</strong>
-      </td>
-    </tr>
-  </table>
-</div>
 
 ## ✅ 投稿前打磨：先跑一遍机检，再让"审稿人"挑刺
 
@@ -2223,7 +2195,7 @@ GitHub Actions 会运行同一套硬门槛检查。它会检查 canonical skill 
 
 更宽口径的 agent skill 合集（与本索引互补）：
 
-- [Auto-Empirical-Research-Skills](https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills) — 精选 23,000+ agent skills，覆盖 8 大社科学科的实证研究（由 CoPaper.AI / Stanford REAP 维护）。
+- [Auto-Empirical-Research-Skills](https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills) — 精选 23,000+ agent skills，覆盖 8 大社科学科的实证研究（由 StatsPAI / Stanford REAP 维护）。
 - [academic-research-skills](https://github.com/Imbad0202/academic-research-skills) — 通用的 research → write → review → revise → finalize 科研流水线 skill 包。
 
 以外链形式收录（不再 vendored 进本仓库；点击前往各自上游仓库）：
@@ -2254,15 +2226,14 @@ GitHub Actions 会运行同一套硬门槛检查。它会检查 canonical skill 
 
 ## 👥 维护团队
 
-本索引由 **[CoPaper.AI](https://copaper.ai)** 团队精选与维护 —— 一款**由 [Stanford REAP](https://reap.fsi.stanford.edu/) 研究人员孵化**的实证研究 AI 助手。各 pack 中编码的单刊编委标准，源自 Stanford REAP 在实证经济学方法论与应用因果推断上的长期积累。
+本索引由 **[StatsPAI](https://github.com/brycewang-stanford/StatsPAI)** 团队（**[Stanford REAP](https://reap.fsi.stanford.edu/)**）精选与维护。各 pack 中编码的单刊编委标准，源自 Stanford REAP 在实证经济学方法论与应用因果推断上的长期积累。
 
 | 层次 | 依托 | 角色 |
 |------|------|------|
-| 🏛️ **学术血统** | **Stanford REAP** | 本仓库单刊识别标准与编委规范背后的实证经济学方法论与应用因果推断传统 |
-| 🔧 **工程交付** | **[CoPaper.AI](https://copaper.ai)** | 将这些单刊 Skills 串成端到端论文工作流的实证研究 AI 助手，稿件由作者审阅定稿 |
-| ⚙️ **开源引擎** | **[StatsPAI](https://github.com/brycewang-stanford/StatsPAI)** | 驱动 CoPaper.AI 的因果推断引擎（900+ 函数，MIT 许可，JOSS 在投） |
+| 🏛️ **学术血统** | **[Stanford REAP](https://reap.fsi.stanford.edu/)** | 本仓库单刊识别标准与编委规范背后的实证经济学方法论与应用因果推断传统 |
+| ⚙️ **执行引擎** | **[StatsPAI](https://github.com/brycewang-stanford/StatsPAI)** | 面向 AI Agent 的 Python 因果推断与计量经济学工具（MIT 许可，论文已发表于 [JOSS](https://doi.org/10.21105/joss.10604)），负责把 Skill 里的识别策略真正跑出来 |
 
-> 💡 **想开箱即用？** 跳过自行组装 —— 试试 [**→ copaper.ai**](https://copaper.ai)，让斯坦福方法论团队为你跑通端到端的实证流水线。
+> 💡 **想直接跑实证？** `pip install statspai`，或在 Claude Code 里安装它的插件：`/plugin marketplace add brycewang-stanford/statspai-plugin`，再 `/plugin install statspai@statspai`。
 
 ---
 
@@ -2272,41 +2243,10 @@ MIT
 
 ---
 
-<div align="center">
-  <table>
-    <tr>
-      <td align="center">
-        <a href="https://copaper.ai"><img src="assets/copaper-logo.png" alt="CoPaper.AI" width="220" /></a>
-      </td>
-      <td width="40"></td>
-      <td align="center">
-        <a href="https://reap.fsi.stanford.edu/"><img src="assets/stanford-reap-logo.png" alt="Stanford REAP" width="320" /></a>
-      </td>
-    </tr>
-  </table>
-
-  <sub><strong>Stanford REAP × CoPaper.AI</strong> · 面向实证研究的产学一体 AI 工具箱</sub>
-
-  <br/><br/>
-
-  <table>
-    <tr>
-      <td align="center">
-        <a href="https://copaper.ai"><img src="assets/copaper-qrcode.png" alt="访问 copaper.ai" width="170" /></a><br/>
-        <strong>访问 <a href="https://copaper.ai">copaper.ai</a></strong>
-      </td>
-      <td width="40"></td>
-      <td align="center">
-        <img src="assets/copaper-wechat.jpg" alt="CoPaper.AI 微信" width="170" /><br/>
-        <strong>微信公众号：CoPaper.AI</strong>
-      </td>
-    </tr>
-  </table>
-
-  <br/>
-
-  由 <a href="https://copaper.ai"><strong>CoPaper.AI</strong></a> 维护，孵化于 <a href="https://reap.fsi.stanford.edu/"><strong>Stanford REAP</strong></a> · 由 <a href="https://github.com/brycewang-stanford/StatsPAI">StatsPAI</a> 驱动（900+ 函数，MIT）
-</div>
+<p align="center">
+  <a href="https://github.com/brycewang-stanford/StatsPAI"><img src="assets/partners-zh.png" alt="StatsPAI × Stanford REAP：由 Stanford REAP 团队开发与维护" width="720"></a><br>
+  由 <a href="https://github.com/brycewang-stanford/StatsPAI"><strong>StatsPAI</strong></a> 团队（<a href="https://reap.fsi.stanford.edu/"><strong>Stanford REAP</strong></a>）维护 · 论文见 <a href="https://doi.org/10.21105/joss.10604">JOSS</a>
+</p>
 
 ## Star History
 

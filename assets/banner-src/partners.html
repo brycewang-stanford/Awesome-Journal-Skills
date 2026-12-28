@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<!-- Brand strip under the banner: StatsPAI × Stanford REAP. Rendered by render_banners.mjs.
+     Palette is StatsPAI's 2026-12 kit: Klein blue #2340F5, ink #15161A, paper #F3EFE6. -->
+<html lang="{{LANG}}">
+<head>
+<meta charset="UTF-8">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:1200px;height:250px;background:transparent}
+  .stage{width:1200px;height:250px;border-radius:18px;background:#f3efe6;color:#15161a;
+    display:grid;grid-template-columns:510px 1fr 190px;align-items:center;padding:0 44px 0 56px;
+    font-family:"Helvetica Neue","PingFang SC","Hiragino Sans GB",sans-serif}
+  .lockup{display:flex;align-items:center;gap:24px}
+  .lockup .mark{width:92px;height:92px}
+  .lockup .word{height:62px}
+  .sub{margin-top:18px;font-size:19px;color:#55575f}
+  .reap{height:154px;border-left:1px solid #d8d2c4;display:flex;flex-direction:column;justify-content:center;padding-left:42px}
+  .reap img{width:356px;mix-blend-mode:multiply}
+  .reap .sub{margin-top:24px}
+  .qr{justify-self:end;text-align:center;font-size:14px;color:#55575f}
+  .qr .code{background:#fff;border-radius:12px;padding:11px;width:138px;height:138px;margin-bottom:9px}
+  .qr img{width:116px;height:116px;display:block;image-rendering:pixelated}
+</style>
+</head>
+<body>
+<div class="stage">
+  <div>
+    <div class="lockup"><img class="mark" src="{{ASSETS}}/brand/statspai-mark.svg"><img class="word" src="{{ASSETS}}/brand/statspai-wordmark.png"></div>
+    <div class="sub">{{P_STATSPAI}}</div>
+  </div>
+  <div class="reap"><img src="{{ASSETS}}/stanford-reap-logo.png"><div class="sub">{{P_REAP}}</div></div>
+  <div class="qr"><div class="code"><img src="{{ASSETS}}/brand/statspai-github-qr.png"></div>{{P_QR}}</div>
+</div>
+</body>
+</html>

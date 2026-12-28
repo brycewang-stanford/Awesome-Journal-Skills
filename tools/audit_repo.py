@@ -77,6 +77,7 @@ KNOWN_OWN_REPOS = {
     "aer-skills",
     "auto-empirical-research-skills",
     "statspai",
+    "statspai-plugin",
 }
 OWN_REPO_RE = re.compile(
     r"(?:github\.com/|marketplace add\s+)" + OWN_ACCOUNT + r"/([A-Za-z0-9._-]+?)(?:\.git)?(?![A-Za-z0-9_-])",
@@ -261,20 +262,19 @@ def check_readme_badges(errors: list[str]) -> None:
         if str(EXPECTED_VENUE_COUNT) not in text:
             errors.append(f"{rel(path)} does not mention expected venue count {EXPECTED_VENUE_COUNT}")
 
-    required_banner_tokens = {
-        "{{SKILL_COUNT}}", "{{PACK_COUNT}}", "{{JOURNAL_COUNT}}",
-        "{{CONFERENCE_COUNT}}", "{{VENUE_COUNT}}",
-    }
-    for path in (ROOT / "assets/banner-src/banner-zh.html", ROOT / "assets/banner-src/banner-en.html"):
-        text = path.read_text(encoding="utf-8")
-        missing = sorted(required_banner_tokens - set(re.findall(r"{{[A-Z_]+}}", text)))
-        if missing:
-            errors.append(f"{rel(path)} missing generated count token(s): {missing}")
+    # The banner states counts, so they must come from catalog.json at render time.
+    hero = ROOT / "assets/banner-src/hero.html"
+    text = hero.read_text(encoding="utf-8")
+    required = {"{{VENUE_COUNT}}", "{{JOURNAL_COUNT}}", "{{CONFERENCE_COUNT}}", "{{CHINA_COUNT}}"}
+    missing = sorted(required - set(re.findall(r"{{[A-Z_]+}}", text)))
+    if missing:
+        errors.append(f"{rel(hero)} missing generated count token(s): {missing}")
 
 
 # The two READMEs differ only in prose language; the catalogue they present must be
 # the same one. These are the language-specific assets, exempt by construction.
-README_LOCALE_ASSETS = {"assets/banner-zh.png", "assets/banner-en.png"}
+README_LOCALE_ASSETS = {"assets/banner-zh.png", "assets/banner-en.png",
+                        "assets/partners-zh.png", "assets/partners-en.png"}
 PACK_LINK_RE = re.compile(r'href="([^"]+-Skills/[^"]*)"|\]\(([^)]*-Skills/[^)]*)\)')
 README_ASSET_RE = re.compile(r'src="(assets/[^"]+)"')
 
@@ -717,11 +717,12 @@ def check_own_repo_urls(errors: list[str]) -> None:
 # floors below sit at roughly half of each asset's committed size, which is loose
 # enough for an honest re-export and tight enough to catch a substitution.
 HERO_ASSETS = [
-    ("assets/banner-zh.png", 2400, 860, 250_000),
-    ("assets/banner-en.png", 2400, 860, 250_000),
-    ("assets/copaper-logo.png", 1252, 512, 40_000),
+    ("assets/banner-zh.png", 2400, 1040, 250_000),
+    ("assets/banner-en.png", 2400, 1040, 250_000),
+    ("assets/partners-zh.png", 2400, 500, 20_000),
+    ("assets/partners-en.png", 2400, 500, 20_000),
+    ("assets/brand/statspai-wordmark.png", 1483, 287, 8_000),
     ("assets/stanford-reap-logo.png", 812, 178, 15_000),
-    ("assets/copaper-qrcode.png", 444, 528, 3_000),
 ]
 
 PNG_MAGIC = b"\x89PNG\r\n\x1a\n"
