@@ -36,6 +36,13 @@ class TestToolNotesAreNotScope(unittest.TestCase):
                 self.assertNotIn("statspai-plugin", v.depth_scope_text(pack))
 
 
+class TestRecentSubjectsAreNotScope(unittest.TestCase):
+    def test_the_section_is_cut_and_its_neighbours_are_kept(self):
+        for heading in ("近年选题（按标题统计）", "Recent subjects, counted from titles"):
+            text = f"---\na: 1\n---\n## 选题偏好\n甲\n\n## {heading}\n\n- **乙**\n\n## 方法与证据\n丙\n"
+            self.assertEqual(v.scope_body(text), "## 选题偏好\n甲\n\n## 方法与证据\n丙\n")
+
+
 class TestTokenize(unittest.TestCase):
     def test_drops_stopwords_and_short_words(self):
         self.assertEqual(v.tokenize("The and of a minimum wage"), ["minimum", "wage"])

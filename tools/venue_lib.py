@@ -1069,6 +1069,18 @@ TOOL_NOTES_RE = re.compile(
     r"<!-- BEGIN statspai-run\b.*?<!-- END statspai-run -->\n*", re.S)
 
 
+# The guides of the Chinese journals list what the journal has recently printed, counted from
+# the same titles that ``topic-postings.tsv`` is built from. Read here as well, those titles
+# would speak twice.
+RECENT_SUBJECTS_RE = re.compile(
+    r"^## (?:近年选题（按标题统计）|Recent subjects, counted from titles)\n.*?(?=^## |\Z)",
+    re.M | re.S)
+
+
+def scope_body(skill_md: str) -> str:
+    return RECENT_SUBJECTS_RE.sub("", strip_frontmatter(skill_md))
+
+
 def depth_scope_text(pack: Path) -> str:
     """Scope-describing prose for a depth pack: every skill, the README, and aims/scope.
 
@@ -1082,7 +1094,7 @@ def depth_scope_text(pack: Path) -> str:
         limit = (SCOPE_CHARS_FIT_SKILL
                  if any(h in skill.parent.name for h in SCOPE_SKILL_HINTS)
                  else SCOPE_CHARS_PER_SKILL)
-        parts.append(strip_frontmatter(body)[:limit])
+        parts.append(scope_body(body)[:limit])
     readme = pack / "README.md"
     if readme.exists():
         parts.append(TOOL_NOTES_RE.sub("", read(readme))[:SCOPE_CHARS_README])
@@ -1102,7 +1114,7 @@ def depth_scope_text(pack: Path) -> str:
 def breadth_scope_text(skill_path: Path) -> str:
     body = read(skill_path)
     return (frontmatter_description(body) + "\n"
-            + strip_frontmatter(body)[:SCOPE_CHARS_PROFILE])
+            + scope_body(body)[:SCOPE_CHARS_PROFILE])
 
 
 # --- keyword derivation -----------------------------------------------------

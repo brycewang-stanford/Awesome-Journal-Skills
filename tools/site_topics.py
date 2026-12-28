@@ -30,6 +30,8 @@ import argparse
 import csv
 import hashlib
 import math
+import os
+import re
 import sys
 from collections import Counter
 from pathlib import Path
@@ -118,6 +120,20 @@ def derive(corpus: dict[str, list[str]], depth: int = fvt.TOPIC_DEPTH) -> dict[s
     return {v: terms for v, terms in out.items() if terms}
 
 
+def source_page(rows: list[dict]) -> str:
+    """The address all titles from the journal's main site have in common.
+
+    A host is not enough: some platforms carry thirty of these journals.
+    """
+    hosts = Counter(urlsplit(r["url"]).netloc for r in rows)
+    top = hosts.most_common(1)[0][0]
+    pages = {r["url"] for r in rows if urlsplit(r["url"]).netloc == top}
+    common = os.path.commonprefix(sorted(pages))
+    path = re.split(r"[?#\s]", common)[0]
+    # Two pages that part in the middle of a name share only the directory above it.
+    return path if path != common or len(pages) == 1 else path.rpartition("/")[0] + "/"
+
+
 def counters() -> tuple[int, int]:
     header = fvt.postings_header()
     return int(header.get("gold-titles-dropped") or 0), int(header.get("titles") or 0)
@@ -150,8 +166,7 @@ def command_build(directory: Path, venues: list[dict]) -> int:
                 if v in titles and s["provider"] == "site")
     for venue_id, terms in derive(corpus).items():
         rows = titles[venue_id]
-        site = Counter(urlsplit(r["url"]).scheme + "://" + urlsplit(r["url"]).netloc
-                       for r in rows).most_common(1)[0][0]
+        site = source_page(rows)
         years = sorted(r["year"] for r in rows)
         topics[venue_id] = terms
         built_from[venue_id] = site

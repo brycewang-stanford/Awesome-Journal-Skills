@@ -110,10 +110,21 @@ class TestBuild(unittest.TestCase):
         self.assertNotIn("stale", topics["farm"])
         self.assertIn("农户", topics["farm"])
         self.assertNotIn("thin", topics)
-        self.assertEqual((built["other"], built["farm"]), ("1234-5678", "https://farm.example"))
+        self.assertEqual((built["other"], built["farm"]), ("1234-5678", "https://farm.example/i"))
         self.assertEqual((sources["farm"]["provider"], sources["farm"]["works"]), ("site", 80))
         self.assertEqual(sources["farm"]["rule"], "issue lists 2010-2025")
         self.assertEqual({r["true_venue_id"] for r in held}, {"farm", "audit"})
+
+
+class TestSourcePage(unittest.TestCase):
+    def test_a_shared_platform_gives_each_journal_its_own_page(self):
+        def page(*urls):
+            return st.source_page([{"url": u} for u in urls])
+        self.assertEqual(page("https://p.cn/oaj/jjyj?page=1&y=2024", "https://p.cn/oaj/jjyj?page=2&y=2023"),
+                         "https://p.cn/oaj/jjyj")
+        self.assertEqual(page("http://j.cn/CN/Y2024/V1/I1", "http://j.cn/CN/Y2023/V2/I2"), "http://j.cn/CN/")
+        self.assertEqual(page("https://a.cn/list POST year=2024", "https://a.cn/list POST year=2023",
+                              "https://b.cn/x"), "https://a.cn/list")
 
 
 class TestScore(unittest.TestCase):

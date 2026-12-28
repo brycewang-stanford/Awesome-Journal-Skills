@@ -1,10 +1,10 @@
 venue_id	provider	source_key	issns	source_name	works	rule
-accounting-and-economics-research	site	https://aer.lixin.edu.cn	1009-6701;2096-9554	会计与经济研究	292	issue lists 2020-2026
+accounting-and-economics-research	site	https://aer.lixin.edu.cn/cn/article/	1009-6701;2096-9554	会计与经济研究	292	issue lists 2020-2026
 accounting-organizations-and-society	crossref	0361-3682	0361-3682	Accounting Organizations and Society	2221	crossref-issn
-accounting-research	site	https://www.asc.net.cn	1003-2886	Accounting Research	393	issue lists 2023-2026
-auditing-and-economics-research	site	https://search.napstic.cn		审计与经济研究	407	issue lists 2019-2024
-auditing-research	site	https://sjyz.cbpt.cnki.net	1002-4239	审计研究	397	issue lists 2022-2026
-china-accounting-review	site	https://book.interlib.cn		中国会计评论	146	issue lists 2015-2026
+accounting-research	site	https://www.asc.net.cn/AccountingResearch/NewestArticleListCS.aspx	1003-2886	Accounting Research	393	issue lists 2023-2026
+auditing-and-economics-research	site	https://search.napstic.cn/literature/oaj/sjyjjyj		审计与经济研究	407	issue lists 2019-2024
+auditing-research	site	https://sjyz.cbpt.cnki.net/portal/journal/portal/client/	1002-4239	审计研究	397	issue lists 2022-2026
+china-accounting-review	site	https://book.interlib.cn/sscr/1110/product/		中国会计评论	146	issue lists 2015-2026
 contemporary-accounting-research	crossref	0823-9150	0823-9150;1911-3846	Contemporary Accounting Research	2465	crossref-title
 journal-of-accounting-and-economics	crossref	0165-4101	0165-4101	Journal of Accounting and Economics	1866	crossref-title
 journal-of-accounting-research	crossref	0021-8456	0021-8456;1475-679X	Journal of Accounting Research	2804	crossref-title
@@ -129,16 +129,16 @@ nature-machine-intelligence	crossref	2522-5839	2522-5839	Nature Machine Intellig
 siam-international-conference-on-data-mining	dblp	conf/sdm		SIAM International Conference on Data Mining (SDM)	0	dblp-venue
 siam-journal-on-computing	crossref	0097-5397	0097-5397;1095-7111	SIAM Journal on Computing	3910	crossref-title
 text-retrieval-conference	dblp	conf/trec		Text Retrieval Conference (TREC)	0	dblp-venue
-acta-automatica-sinica	site	https://www.aas.net.cn	0254-4156;1874-1029	Acta Automatica Sinica	382	issue lists 2024-2026
-acta-electronica-sinica	site	https://www.ejournal.org.cn	0372-2112	Acta Electronica Sinica	399	issue lists 2025-2026
-chinese-journal-of-computers	site	https://search.napstic.cn	0254-4164	Chinese Journal of Computers	399	issue lists 2022-2024
-computer-science-journal	site	https://www.jsjkx.com	1002-137X	Computer Science Journal	400	issue lists 2026-2026
-journal-of-cad-and-computer-graphics	site	https://search.napstic.cn	1003-9775	Journal of CAD and Computer Graphics	400	issue lists 2023-2026
-journal-of-computer-research-and-development	site	https://crad.ict.ac.cn	1000-1239	Journal of Computer Research and Development	83	issue lists 2026-2026
-journal-of-software	site	https://www.jos.org.cn	1000-9825	Journal of Software	400	issue lists 2025-2026
-journal-on-communications	site	https://www.joconline.com.cn	1000-436X	Journal on Communications	70	issue lists 2015-2026
-pattern-recognition-and-artificial-intelligence	site	http://manu46.magtech.com.cn	1003-6059	Pattern Recognition and Artificial Intelligence	315	issue lists 2022-2026
-scientia-sinica-informationis	site	https://search.napstic.cn	1674-7267	Scientia Sinica Informationis	409	issue lists 2022-2024
+acta-automatica-sinica	site	https://www.aas.net.cn/cn/article/	0254-4156;1874-1029	Acta Automatica Sinica	382	issue lists 2024-2026
+acta-electronica-sinica	site	https://www.ejournal.org.cn/cn/issue/	0372-2112	Acta Electronica Sinica	399	issue lists 2025-2026
+chinese-journal-of-computers	site	https://search.napstic.cn/literature/oaj/jsjxb	0254-4164	Chinese Journal of Computers	399	issue lists 2022-2024
+computer-science-journal	site	https://www.jsjkx.com/CN/volumn/	1002-137X	Computer Science Journal	400	issue lists 2026-2026
+journal-of-cad-and-computer-graphics	site	https://search.napstic.cn/literature/oaj/jsjfzsjytxxxb	1003-9775	Journal of CAD and Computer Graphics	400	issue lists 2023-2026
+journal-of-computer-research-and-development	site	https://crad.ict.ac.cn/	1000-1239	Journal of Computer Research and Development	83	issue lists 2026-2026
+journal-of-software	site	https://www.jos.org.cn/jos/article/issue/	1000-9825	Journal of Software	400	issue lists 2025-2026
+journal-on-communications	site	https://www.joconline.com.cn/	1000-436X	Journal on Communications	70	issue lists 2015-2026
+pattern-recognition-and-artificial-intelligence	site	http://manu46.magtech.com.cn/prai/CN/	1003-6059	Pattern Recognition and Artificial Intelligence	315	issue lists 2022-2026
+scientia-sinica-informationis	site	https://search.napstic.cn/literature/oaj/zgkx-fc	1674-7267	Scientia Sinica Informationis	409	issue lists 2022-2024
 aaai	dblp	conf/aaai		AAAI Conference on Artificial Intelligence (AAAI)	0	dblp-acronym
 aamas	dblp	conf/ifaamas		International Conference on Autonomous Agents and Multiagent Systems (AAMAS)	0	dblp-acronym
 acl	dblp	conf/acl		Annual Meeting of the Association for Computational Linguistics (ACL)	0	dblp-acronym
@@ -249,56 +249,56 @@ nature-reviews-earth-and-environment	crossref	2662-138X	2662-138X	Nature Reviews
 reviews-of-geophysics	crossref	8755-1209	8755-1209;1944-9208	Reviews of Geophysics	2707	crossref-title
 the-cryosphere	crossref	1994-0424	1994-0424	The Cryosphere	3504	crossref-title
 water-resources-research	crossref	0043-1397	0043-1397;1944-7973	Water Resources Research	23376	crossref-title
-china-journal-of-econometrics	site	https://search.napstic.cn	2096-9732	China Journal of Econometrics	163	issue lists 2022-2026
+china-journal-of-econometrics	site	https://search.napstic.cn/literature/oaj/jljjxb	2096-9732	China Journal of Econometrics	163	issue lists 2022-2026
 econometric-theory	crossref	0266-4666	0266-4666;1469-4360	Econometric Theory	2654	crossref-title
 econometrica	crossref	0012-9682	0012-9682;1468-0262	Econometrica	7307	crossref-issn
 journal-of-applied-econometrics	crossref	0883-7252	0883-7252;1099-1255	Journal of Applied Econometrics	2611	crossref-issn
 journal-of-business-and-economic-statistics	crossref	0735-0015	0735-0015;1537-2707	Journal of Business and Economic Statistics	3044	crossref-title
 journal-of-econometrics	crossref	0304-4076	0304-4076;1872-6895	Journal of Econometrics	6466	crossref-title
-journal-of-quantitative-and-technological-economics	site	https://www.jqte.net	1000-3894	Journal of Quantitative and Technological Economics	394	issue lists 2023-2026
+journal-of-quantitative-and-technological-economics	site	https://www.jqte.net/sljjjsjjyj/ch/reader/issue_list.aspx	1000-3894	Journal of Quantitative and Technological Economics	394	issue lists 2023-2026
 the-econometrics-journal	crossref	1368-4221	1368-4221;1368-423X	Econometrics Journal	809	crossref-title
 aer-insights	crossref	2640-205X	2640-205X;2640-2068	American Economic Review Insights	265	crossref-issn
 american-economic-review	crossref	0002-8282	0002-8282;1944-7981	American Economic Review	5654	crossref-title
 annual-review-of-economics	crossref	1941-1383	1941-1383;1941-1391	Annual Review of Economics	494	crossref-title
 brookings-papers-on-economic-activity	crossref	0007-2303	0007-2303;1533-4465	Brookings Papers on Economic Activity	1214	crossref-title
-china-economic-quarterly	site	https://nsd.pku.edu.cn	2095-1086	China Economic Quarterly	388	issue lists 2023-2026
-china-economic-studies	site	https://ces.xmu.edu.cn		中国经济问题	371	issue lists 2021-2026
-china-industrial-economics	site	https://ciejournal.ajcass.com	1006-480X	China Industrial Economics	337	issue lists 2024-2026
-comparative-economic-and-social-systems	site	https://search.napstic.cn	1003-3947	经济社会体制比较	392	issue lists 2020-2026
-contemporary-economy-of-japan	site	https://xdrj.cbpt.cnki.net		现代日本经济	373	issue lists 2018-2026
-economic-aspects	site	https://search.napstic.cn	1007-7685	经济纵横	379	issue lists 2022-2026
-economic-perspectives	site	https://search.napstic.cn		经济学动态	383	issue lists 2021-2026
-economic-problems	site	https://search.napstic.cn		经济问题	400	issue lists 2022-2025
-economic-research-journal	site	https://search.napstic.cn	0577-9154	Economic Research Journal	439	issue lists 2022-2026
-economic-review-cn	site	http://jer.whu.edu.cn		经济评论	408	issue lists 2020-2026
-economic-science	site	https://ccj.pku.edu.cn		经济科学	382	issue lists 2021-2026
-economist-cn	site	http://jjxj.swufe.edu.cn	1003-5656	经济学家	400	issue lists 2024-2026
+china-economic-quarterly	site	https://nsd.pku.edu.cn/xzyj/cbw/jjxjk/qkml/	2095-1086	China Economic Quarterly	388	issue lists 2023-2026
+china-economic-studies	site	https://ces.xmu.edu.cn/CN/volumn/		中国经济问题	371	issue lists 2021-2026
+china-industrial-economics	site	https://ciejournal.ajcass.com/Magazine/GetIssueContentList	1006-480X	China Industrial Economics	337	issue lists 2024-2026
+comparative-economic-and-social-systems	site	https://search.napstic.cn/literature/oaj/jjshtzbj	1003-3947	经济社会体制比较	392	issue lists 2020-2026
+contemporary-economy-of-japan	site	https://xdrj.cbpt.cnki.net/portal/journal/portal/client/guokan_list		现代日本经济	373	issue lists 2018-2026
+economic-aspects	site	https://search.napstic.cn/literature/oaj/jjzh	1007-7685	经济纵横	379	issue lists 2022-2026
+economic-perspectives	site	https://search.napstic.cn/literature/oaj/jjxdt		经济学动态	383	issue lists 2021-2026
+economic-problems	site	https://search.napstic.cn/literature/oaj/jjwt		经济问题	400	issue lists 2022-2025
+economic-research-journal	site	https://search.napstic.cn/literature/oaj/jjyj	0577-9154	Economic Research Journal	439	issue lists 2022-2026
+economic-review-cn	site	http://jer.whu.edu.cn/dqml/		经济评论	408	issue lists 2020-2026
+economic-science	site	https://ccj.pku.edu.cn/Journal/GetJournalArticle		经济科学	382	issue lists 2021-2026
+economist-cn	site	http://jjxj.swufe.edu.cn/CN/	1003-5656	经济学家	400	issue lists 2024-2026
 european-economic-review	crossref	0014-2921	0014-2921	European Economic Review	6182	crossref-title
-inquiry-into-economic-issues	site	http://www.jjwtts.com	1006-2912	经济问题探索	412	issue lists 2018-2026
+inquiry-into-economic-issues	site	http://www.jjwtts.com/CN/	1006-2912	经济问题探索	412	issue lists 2018-2026
 international-economic-review	crossref	0020-6598	0020-6598;1468-2354	International Economic Review	3579	crossref-title
 journal-of-economic-literature	crossref	0022-0515	0022-0515;2328-8175	Journal of Economic Literature	1840	crossref-title
 journal-of-economic-perspectives	crossref	0895-3309	0895-3309	Journal of Economic Perspectives	2342	crossref-issn
 journal-of-political-economy	crossref	0022-3808	0022-3808;1537-534X	Journal of Political Economy	15822	crossref-issn
 journal-of-the-european-economic-association	crossref	1542-4766	1542-4766;1542-4774	Journal of the European Economic Association	1706	crossref-issn
-journal-of-zhongnan-university-of-economics-and-law	site	https://search.napstic.cn		中南财经政法大学学报	390	issue lists 2020-2026
-modern-economic-science	site	https://search.napstic.cn	1002-2848	当代经济科学	393	issue lists 2017-2026
-nankai-economic-studies	site	https://nkes.nankai.edu.cn	1001-4691	南开经济研究	394	issue lists 2023-2026
+journal-of-zhongnan-university-of-economics-and-law	site	https://search.napstic.cn/literature/oaj/zncjzfdxxb		中南财经政法大学学报	390	issue lists 2020-2026
+modern-economic-science	site	https://search.napstic.cn/literature/oaj/ddjjkx	1002-2848	当代经济科学	393	issue lists 2017-2026
+nankai-economic-studies	site	https://nkes.nankai.edu.cn/api/api/Web/OAList	1001-4691	南开经济研究	394	issue lists 2023-2026
 quantitative-economics	crossref	1759-7323	1759-7323;1759-7331	Quantitative Economics	617	crossref-issn
 quarterly-journal-of-economics	crossref	0033-5533	0033-5533;1531-4650	The Quarterly Journal of Economics	6660	crossref-title
-reform	site	https://refo.cbpt.cnki.net		改革	397	issue lists 2023-2026
-reform-of-economic-system	site	https://jjtzgg.publish.founderss.cn	1006-012X	经济体制改革	411	issue lists 2023-2026
-research-on-economics-and-management	site	https://rem.cueb.edu.cn	1000-7636	经济与管理研究	398	issue lists 2023-2026
+reform	site	https://refo.cbpt.cnki.net/portal/journal/portal/client/		改革	397	issue lists 2023-2026
+reform-of-economic-system	site	https://jjtzgg.publish.founderss.cn/rc-pub/front/front-article/getArticlesByPeriodicalIdGroupByColumn/	1006-012X	经济体制改革	411	issue lists 2023-2026
+research-on-economics-and-management	site	https://rem.cueb.edu.cn/gkll/	1000-7636	经济与管理研究	398	issue lists 2023-2026
 review-of-economic-studies	crossref	0034-6527	0034-6527;1467-937X	The Review of Economic Studies	4281	crossref-title
-review-of-political-economy	site	http://crpe.ruc.edu.cn	1674-7542	政治经济学评论	346	issue lists 2020-2025
-shanghai-journal-of-economics	site	https://hsyj.cbpt.cnki.net	1005-1309	上海经济研究	400	issue lists 2023-2026
-south-china-journal-of-economics	site	http://www.nanfangjingji.cn	1000-6249	南方经济	401	issue lists 2022-2026
+review-of-political-economy	site	http://crpe.ruc.edu.cn/CN/	1674-7542	政治经济学评论	346	issue lists 2020-2025
+shanghai-journal-of-economics	site	https://hsyj.cbpt.cnki.net/portal/journal/portal/client/	1005-1309	上海经济研究	400	issue lists 2023-2026
+south-china-journal-of-economics	site	http://www.nanfangjingji.cn/CN/	1000-6249	南方经济	401	issue lists 2022-2026
 the-economic-journal	crossref	0013-0133	0013-0133;1468-0297	The Economic Journal	19702	crossref-issn
-industrial-economics-research	site	https://cyjj.cbpt.cnki.net		产业经济研究	400	issue lists 2020-2026
+industrial-economics-research	site	https://cyjj.cbpt.cnki.net/portal/journal/portal/client/guokan_list		产业经济研究	400	issue lists 2020-2026
 rand-journal-of-economics	crossref	0741-6261	0741-6261;1756-2171	The RAND Journal of Economics	1789	crossref-title
-china-rural-survey	site	https://zgncgc.ajcass.com	1006-4583	中国农村观察	360	issue lists 2020-2026
-issues-in-agricultural-economy	site	https://njwt.cbpt.cnki.net		农业经济问题	381	issue lists 2023-2026
-journal-of-agrotechnical-economics	site	https://nyjs.cbpt.cnki.net	1000-6370	农业技术经济	390	issue lists 2022-2026
-rural-economy	site	https://ncjj.publish.founderss.cn	1003-7470	农村经济	386	issue lists 2024-2026
+china-rural-survey	site	https://zgncgc.ajcass.com/Magazine/GetIssueContentList	1006-4583	中国农村观察	360	issue lists 2020-2026
+issues-in-agricultural-economy	site	https://njwt.cbpt.cnki.net/portal/journal/portal/client/		农业经济问题	381	issue lists 2023-2026
+journal-of-agrotechnical-economics	site	https://nyjs.cbpt.cnki.net/portal/journal/portal/client/	1000-6370	农业技术经济	390	issue lists 2022-2026
+rural-economy	site	https://ncjj.publish.founderss.cn/rc-pub/front/front-article/getArticlesByPeriodicalIdGroupByColumn/	1003-7470	农村经济	386	issue lists 2024-2026
 aej-applied-economics	crossref	1945-7782	1945-7782;1945-7790	American Economic Journal Applied Economics	843	crossref-issn
 review-of-economics-and-statistics	crossref	0034-6535	0034-6535;1530-9142	The Review of Economics and Statistics	7616	crossref-title
 journal-of-economic-behavior-and-organization	crossref	0167-2681	0167-2681;0167-2681	Journal of Economic Behavior & Organization	7844	crossref-title
@@ -307,35 +307,35 @@ journal-of-development-economics	crossref	0304-3878	0304-3878	Journal of Develop
 world-bank-economic-review	crossref	0258-6770	0258-6770;1564-698X	The World Bank Economic Review	1496	crossref-title
 journal-of-environmental-economics-and-management	crossref	0095-0696	0095-0696;1096-0449	Journal of Environmental Economics and Management	3119	crossref-title
 experimental-economics	crossref	1386-4157	1386-4157;1573-6938	Experimental Economics	931	crossref-title
-journal-of-finance-and-economics	site	https://qks.sufe.edu.cn		Journal of Finance and Economics	396	issue lists 2023-2026
+journal-of-finance-and-economics	site	https://qks.sufe.edu.cn/J/CJYJ.html		Journal of Finance and Economics	396	issue lists 2023-2026
 games-and-economic-behavior	crossref	0899-8256	0899-8256;1090-2473	Games and Economic Behavior	4317	crossref-issn
 journal-of-economic-geography	crossref	1468-2702	1468-2702;1468-2710	Journal of Economic Geography	1278	crossref-title
 journal-of-economic-growth	crossref	1381-4338	1381-4338;1573-7020	Journal of Economic Growth	419	crossref-issn
 journal-of-health-economics	crossref	0167-6296	0167-6296	Journal of Health Economics	3040	crossref-title
-asia-pacific-economic-review	site	https://ytjj.cbpt.cnki.net		亚太经济	402	issue lists 2021-2026
+asia-pacific-economic-review	site	https://ytjj.cbpt.cnki.net/portal/journal/portal/client/		亚太经济	402	issue lists 2021-2026
 imf-economic-review	crossref	2041-4161	2041-4161;2041-417X	IMF Economic Review	477	crossref-title
-international-economic-review-cn	site	http://www.iwep.org.cn		国际经济评论	373	issue lists 2019-2026
+international-economic-review-cn	site	http://www.iwep.org.cn/dzqk/gjjjpl/zzqk/		国际经济评论	373	issue lists 2019-2026
 journal-of-international-economics	crossref	0022-1996	0022-1996	Journal of International Economics	4213	crossref-issn
-journal-of-international-trade	site	https://gjmw.cbpt.cnki.net		国际贸易问题	397	issue lists 2023-2026
-journal-of-world-economy	site	https://sjjj.magtech.com.cn	1002-9621	Journal of World Economy	395	issue lists 2022-2026
-world-economic-papers	site	http://sjjjwh.magtech.com.cn	0488-6364	世界经济文汇	396	issue lists 2017-2026
-world-economic-studies	site	https://jing.cbpt.cnki.net	1007-6964	世界经济研究	407	issue lists 2023-2026
+journal-of-international-trade	site	https://gjmw.cbpt.cnki.net/portal/journal/portal/client/		国际贸易问题	397	issue lists 2023-2026
+journal-of-world-economy	site	https://sjjj.magtech.com.cn/CN/	1002-9621	Journal of World Economy	395	issue lists 2022-2026
+world-economic-papers	site	http://sjjjwh.magtech.com.cn/CN/	0488-6364	世界经济文汇	396	issue lists 2017-2026
+world-economic-studies	site	https://jing.cbpt.cnki.net/portal/journal/portal/client/	1007-6964	世界经济研究	407	issue lists 2023-2026
 journal-of-human-resources	crossref	0022-166X	0022-166X;1548-8004	The Journal of Human Resources	2943	crossref-issn
 journal-of-labor-economics	crossref	0734-306X	0734-306X;1537-5307	Journal of Labor Economics	1923	crossref-title
-studies-in-labor-economics	site	https://sle.ajcass.com	2095-6703	劳动经济研究	297	issue lists 2019-2026
+studies-in-labor-economics	site	https://sle.ajcass.com/Magazine/	2095-6703	劳动经济研究	297	issue lists 2019-2026
 aej-macroeconomics	crossref	1945-7707	1945-7707;1945-7715	American Economic Journal Macroeconomics	744	crossref-issn
 journal-of-monetary-economics	crossref	0304-3932	0304-3932	Journal of Monetary Economics	4011	crossref-issn
-macroeconomics	site	https://search.napstic.cn	1008-2069	宏观经济研究	390	issue lists 2021-2024
+macroeconomics	site	https://search.napstic.cn/literature/oaj/hgjjyj	1008-2069	宏观经济研究	390	issue lists 2021-2024
 review-of-economic-dynamics	crossref	1094-2025	1094-2025	Review of Economic Dynamics	1403	crossref-issn
 aej-microeconomics	crossref	1945-7669	1945-7669;1945-7685	American Economic Journal Microeconomics	862	crossref-issn
 aej-economic-policy	crossref	1945-7731	1945-774X;1945-774X;1945-7731	American Economic Journal Economic Policy	919	crossref-issn
 economic-policy	crossref	0266-4658	0266-4658;1468-0327	Economic Policy	893	crossref-title
-finance-and-trade-economics	site	https://cmjj.ajcass.com	1002-8102	Finance and Trade Economics	400	issue lists 2023-2026
+finance-and-trade-economics	site	https://cmjj.ajcass.com/Magazine/GetIssueContentList	1002-8102	Finance and Trade Economics	400	issue lists 2023-2026
 journal-of-public-economics	crossref	0047-2727	0047-2727	Journal of Public Economics	5429	crossref-issn
-public-finance-research	site	https://search.napstic.cn	1003-2878	财政研究	401	issue lists 2020-2026
-social-security-studies	site	https://sbpl.cbpt.cnki.net	2096-3211	社会保障评论	407	issue lists 2019-2026
-tax-research	site	https://swxh.cbpt.cnki.net		税务研究	404	issue lists 2025-2026
-economic-theory-and-business-management	site	http://jjll.ruc.edu.cn		经济理论与经济管理	400	issue lists 2022-2026
+public-finance-research	site	https://search.napstic.cn/literature/oaj/czyj	1003-2878	财政研究	401	issue lists 2020-2026
+social-security-studies	site	https://sbpl.cbpt.cnki.net/portal/journal/portal/client/	2096-3211	社会保障评论	407	issue lists 2019-2026
+tax-research	site	https://swxh.cbpt.cnki.net/portal/journal/portal/client/		税务研究	404	issue lists 2025-2026
+economic-theory-and-business-management	site	http://jjll.ruc.edu.cn/CN/		经济理论与经济管理	400	issue lists 2022-2026
 journal-of-economic-theory	crossref	0022-0531	0022-0531;1095-7235	Journal of Economic Theory	6261	crossref-issn
 journal-of-urban-economics	crossref	0094-1190	0094-1190;1095-9068	Journal of Urban Economics	2829	crossref-title
 american-educational-research-journal	crossref	0002-8312	0002-8312;1935-1011	American Educational Research Journal	4159	crossref-issn
@@ -405,13 +405,13 @@ journal-of-ecology	crossref	0022-0477	0022-0477;1365-2745	Journal of Ecology	108
 molecular-ecology	crossref	0962-1083	0962-1083;1365-294X	Molecular Ecology	12772	crossref-title
 nature-ecology-and-evolution	crossref	2397-334X	2397-334X	Nature Ecology & Evolution	3127	crossref-title
 trends-in-ecology-and-evolution	crossref	0169-5347	0169-5347	Trends in Ecology & Evolution	8136	crossref-title
-chinese-review-of-financial-studies	site	https://jrpl.ajcass.com		金融评论	335	issue lists 2018-2026
-contemporary-finance-and-economics	site	http://cfejxufe.magtech.com.cn		当代财经	400	issue lists 2024-2026
-finance-and-economics	site	https://search.napstic.cn	1000-8306	财经科学	400	issue lists 2022-2026
+chinese-review-of-financial-studies	site	https://jrpl.ajcass.com/		金融评论	335	issue lists 2018-2026
+contemporary-finance-and-economics	site	http://cfejxufe.magtech.com.cn/ddcj/CN/volumn/		当代财经	400	issue lists 2024-2026
+finance-and-economics	site	https://search.napstic.cn/literature/oaj/cjkx	1000-8306	财经科学	400	issue lists 2022-2026
 financial-management	crossref	0046-3892	0046-3892;1755-053X	Financial Management	2153	crossref-title
-financial-regulation-research	site	https://search.napstic.cn	2095-3291	金融监管研究	324	issue lists 2018-2026
+financial-regulation-research	site	https://search.napstic.cn/literature/oaj/jrjgyj	2095-3291	金融监管研究	324	issue lists 2018-2026
 journal-of-banking-and-finance	crossref	0378-4266	0378-4266	Journal of Banking & Finance	7512	crossref-title
-journal-of-central-university-of-finance-and-economics	site	https://xbbjb.cufe.edu.cn	1000-1549	中央财经大学学报	409	issue lists 2023-2026
+journal-of-central-university-of-finance-and-economics	site	https://xbbjb.cufe.edu.cn/CN/	1000-1549	中央财经大学学报	409	issue lists 2023-2026
 journal-of-corporate-finance	crossref	0929-1199	0929-1199	Journal of Corporate Finance	2844	crossref-issn
 journal-of-empirical-finance	crossref	0927-5398	0927-5398	Journal of Empirical Finance	1856	crossref-title
 journal-of-finance	crossref	1540-6261	0022-1082;1540-6261	The Journal of Finance	15529	crossref-issn
@@ -419,22 +419,22 @@ journal-of-financial-and-quantitative-analysis	crossref	0022-1090	0022-1090;1756
 journal-of-financial-economics	crossref	0304-405X	0304-405X	Journal of Financial Economics	4520	crossref-issn
 journal-of-financial-intermediation	crossref	1042-9573	1042-9573;1096-0473	Journal of Financial Intermediation	1036	crossref-issn
 journal-of-financial-markets	crossref	1386-4181	1386-4181	Journal of Financial Markets	916	crossref-title
-journal-of-financial-research	site	http://www.jryj.org.cn	1002-7246	Journal of Financial Research	407	issue lists 2023-2026
-journal-of-guangdong-university-of-finance-and-economics	site	https://xb.gdufe.edu.cn		广东财经大学学报	389	issue lists 2019-2026
+journal-of-financial-research	site	http://www.jryj.org.cn/CN/	1002-7246	Journal of Financial Research	407	issue lists 2023-2026
+journal-of-guangdong-university-of-finance-and-economics	site	https://xb.gdufe.edu.cn/article/		广东财经大学学报	389	issue lists 2019-2026
 journal-of-international-money-and-finance	crossref	0261-5606	0261-5606	Journal of International Money and Finance	3810	crossref-title
-journal-of-jiangxi-university-of-finance-and-economics	site	http://cfejxufe.magtech.com.cn		江西财经大学学报	405	issue lists 2021-2026
+journal-of-jiangxi-university-of-finance-and-economics	site	http://cfejxufe.magtech.com.cn/xb/CN/volumn/		江西财经大学学报	405	issue lists 2021-2026
 journal-of-money-credit-and-banking	crossref	0022-2879	0022-2879;1538-4616	Journal of money credit and banking	4552	crossref-title
-journal-of-shanghai-university-of-finance-and-economics	site	https://qks.sufe.edu.cn		上海财经大学学报（哲学社会科学版）	400	issue lists 2020-2026
-journal-of-shanxi-university-of-finance-and-economics	site	https://sxcj.cbpt.cnki.net		山西财经大学学报	408	issue lists 2023-2026
+journal-of-shanghai-university-of-finance-and-economics	site	https://qks.sufe.edu.cn/J/CDXB.html		上海财经大学学报（哲学社会科学版）	400	issue lists 2020-2026
+journal-of-shanxi-university-of-finance-and-economics	site	https://sxcj.cbpt.cnki.net/portal/journal/portal/client/guokan_list		山西财经大学学报	408	issue lists 2023-2026
 mathematical-finance	crossref	0960-1627	0960-1627;1467-9965	Mathematical Finance	1253	crossref-issn
-modern-finance-and-economics	site	https://xcxb.cbpt.cnki.net	1005-1007	现代财经（天津财经大学学报）	405	issue lists 2021-2026
-modern-financial-research	site	https://search.napstic.cn	2097-5481	现代金融研究	398	issue lists 2020-2024
-research-on-financial-and-economic-issues	site	https://cjwt.cbpt.cnki.net	1000-176X	财经问题研究	404	issue lists 2023-2026
+modern-finance-and-economics	site	https://xcxb.cbpt.cnki.net/portal/journal/portal/client/guokan_list	1005-1007	现代财经（天津财经大学学报）	405	issue lists 2021-2026
+modern-financial-research	site	https://search.napstic.cn/literature/oaj/csjrlt	2097-5481	现代金融研究	398	issue lists 2020-2024
+research-on-financial-and-economic-issues	site	https://cjwt.cbpt.cnki.net/portal/journal/portal/	1000-176X	财经问题研究	404	issue lists 2023-2026
 review-of-finance	crossref	1572-3097	1572-3097;1573-692X;1875-824X	Review of Finance	1142	crossref-title
 review-of-financial-studies	crossref	0893-9454	0893-9454;1465-7368	Review of Financial Studies	3276	crossref-title
-securities-market-herald	site	https://zqscdb.szse.cn	1005-1589	证券市场导报	326	issue lists 2018-2026
-studies-of-financial-economics	site	https://jiro.cbpt.cnki.net	2097-1346	金融经济学研究	400	issue lists 2020-2026
-studies-of-international-finance	site	http://www.gjjryj.org.cn		国际金融研究	400	issue lists 2022-2026
+securities-market-herald	site	https://zqscdb.szse.cn/data/tplData	1005-1589	证券市场导报	326	issue lists 2018-2026
+studies-of-financial-economics	site	https://jiro.cbpt.cnki.net/portal/journal/portal/	2097-1346	金融经济学研究	400	issue lists 2020-2026
+studies-of-international-finance	site	http://www.gjjryj.org.cn/CN/		国际金融研究	400	issue lists 2022-2026
 annals-of-the-american-association-of-geographers	crossref	2469-4452	2469-4452;2469-4460	Annals of the American Association of Geographers	1452	crossref-issn
 progress-in-human-geography	crossref	0309-1325	0309-1325;1477-0288	Progress in Human Geography	4866	crossref-issn
 american-historical-review	crossref	0002-8762	0002-8762;1937-5239	The American Historical Review	134358	crossref-issn
@@ -453,22 +453,22 @@ modern-language-quarterly	crossref	0026-7929	0026-7929;1527-1943	Modern Language
 new-literary-history	crossref	0028-6087	0028-6087;1080-661X	New Literary History	2543	crossref-title
 the-classical-quarterly	crossref	0009-8388	0009-8388;1471-6844	The Classical Quarterly	6590	crossref-title
 critical-inquiry	crossref	0093-1896	0093-1896;1539-7858	Critical Inquiry	3602	crossref-title
-journal-of-the-china-society-for-scientific-and-technical-information	site	https://qbxb.istic.ac.cn	1000-0135	Journal of the China Society for Scientific and Technical Information	400	issue lists 2023-2026
+journal-of-the-china-society-for-scientific-and-technical-information	site	https://qbxb.istic.ac.cn/CN/volumn/	1000-0135	Journal of the China Society for Scientific and Technical Information	400	issue lists 2023-2026
 information-systems-research	crossref	1047-7047	1047-7047;1526-5536	Information Systems Research	1950	crossref-issn
 journal-of-management-information-systems	crossref	0742-1222	0742-1222;1557-928X	Journal of Management Information Systems	1801	crossref-title
 journal-of-the-association-for-information-systems	crossref	1536-9323	1536-9323;1536-9323	Journal of the Association for Information Systems	1044	crossref-title
 mis-quarterly	crossref	0276-7783	0276-7783;2162-9730	MIS Quarterly	2261	crossref-title
-bulletin-of-chinese-academy-of-sciences	site	http://www.bulletin.cas.cn		中国科学院院刊	354	issue lists 2025-2026
-china-soft-science	site	https://www.cssm.com.cn	1005-0566	中国软科学	376	issue lists 2025-2026
-forum-on-science-and-technology-in-china	site	http://www.zgkjlt.org.cn	1002-6711	中国科技论坛	404	issue lists 2025-2026
-research-and-development-management	site	http://www.rdmana.net	1004-8308	研究与发展管理	412	issue lists 2022-2026
+bulletin-of-chinese-academy-of-sciences	site	http://www.bulletin.cas.cn/browse/getPArticleList		中国科学院院刊	354	issue lists 2025-2026
+china-soft-science	site	https://www.cssm.com.cn/zgrkx/article/issue/	1005-0566	中国软科学	376	issue lists 2025-2026
+forum-on-science-and-technology-in-china	site	http://www.zgkjlt.org.cn/CN/volumn/	1002-6711	中国科技论坛	404	issue lists 2025-2026
+research-and-development-management	site	http://www.rdmana.net/yjyfz/article/issue/	1004-8308	研究与发展管理	412	issue lists 2022-2026
 research-policy	crossref	0048-7333	0048-7333	Research Policy	5231	crossref-title
-science-and-technology-progress-and-policy	site	https://www.kjjb.org	1001-7348	科技进步与对策	396	issue lists 2025-2026
-science-of-science-and-management-of-st	site	https://search.napstic.cn	1002-0241	科学学与科学技术管理	386	issue lists 2022-2024
-science-research-management	site	https://www.kygl.net.cn	1000-2995	科研管理	385	issue lists 2025-2026
-scientific-management-research	site	https://kxgy.cbpt.cnki.net	1004-115X	科学管理研究	412	issue lists 2023-2026
-soft-science	site	https://search.napstic.cn		软科学	402	issue lists 2023-2026
-studies-in-science-of-science	site	https://kxxyj.magtechjournal.com	1003-2053	科学学研究	404	issue lists 2025-2026
+science-and-technology-progress-and-policy	site	https://www.kjjb.org/CN/	1001-7348	科技进步与对策	396	issue lists 2025-2026
+science-of-science-and-management-of-st	site	https://search.napstic.cn/literature/oaj/kxxykxjsgl	1002-0241	科学学与科学技术管理	386	issue lists 2022-2024
+science-research-management	site	https://www.kygl.net.cn/CN/	1000-2995	科研管理	385	issue lists 2025-2026
+scientific-management-research	site	https://kxgy.cbpt.cnki.net/portal/journal/portal/client/	1004-115X	科学管理研究	412	issue lists 2023-2026
+soft-science	site	https://search.napstic.cn/literature/oaj/rkx		软科学	402	issue lists 2023-2026
+studies-in-science-of-science	site	https://kxxyj.magtechjournal.com/kxxyj/CN/	1003-2053	科学学研究	404	issue lists 2025-2026
 journal-of-international-business-studies	crossref	0047-2506	0047-2506;1478-6990;0047-8210	Journal of International Business Studies	3309	crossref-issn
 harvard-law-review	crossref	0017-811X	0017-811X;2161-976X	Harvard Law Review	19370	crossref-title
 yale-law-journal	crossref	0044-0094	0044-0094	The Yale Law Journal	16101	crossref-title
@@ -519,32 +519,32 @@ academy-of-management-annals	crossref	1941-6520	1941-6520;1941-6067	Academy of M
 academy-of-management-journal	crossref	0001-4273	0001-4273;1948-0989	Academy of Management Journal	4516	crossref-title
 academy-of-management-review	crossref	0363-7425	0363-7425;1930-3807	Academy of Management Review	4395	crossref-title
 administrative-science-quarterly	crossref	0001-8392	0001-8392;1930-3815	Administrative Science Quarterly	4304	crossref-title
-business-management-journal	site	https://jjgl.ajcass.com		经济管理	344	issue lists 2024-2026
-chinese-journal-of-management	site	https://manu68.magtech.com.cn	1672-884X	管理学报	386	issue lists 2025-2026
-east-china-economic-management	site	https://hdjj.cbpt.cnki.net		华东经济管理	387	issue lists 2024-2026
-foreign-economics-and-management	site	https://qks.sufe.edu.cn		外国经济与管理	401	issue lists 2023-2026
+business-management-journal	site	https://jjgl.ajcass.com/Magazine/		经济管理	344	issue lists 2024-2026
+chinese-journal-of-management	site	https://manu68.magtech.com.cn/glxb/CN/	1672-884X	管理学报	386	issue lists 2025-2026
+east-china-economic-management	site	https://hdjj.cbpt.cnki.net/portal/journal/portal/client/		华东经济管理	387	issue lists 2024-2026
+foreign-economics-and-management	site	https://qks.sufe.edu.cn/J/WJGL.html		外国经济与管理	401	issue lists 2023-2026
 human-relations	crossref	0018-7267	0018-7267;1741-282X	Human Relations	4897	crossref-title
 human-resource-management	crossref	1099-050X	0090-4848;1099-050X	Human Resource Management	3235	crossref-issn
-journal-of-business-economics	site	https://syjg.cbpt.cnki.net		商业经济与管理	393	issue lists 2022-2026
-journal-of-macro-quality-research	site	https://hgly.cbpt.cnki.net	2095-607X	宏观质量研究	401	issue lists 2019-2026
+journal-of-business-economics	site	https://syjg.cbpt.cnki.net/portal/journal/portal/client/guokan_list		商业经济与管理	393	issue lists 2022-2026
+journal-of-macro-quality-research	site	https://hgly.cbpt.cnki.net/portal/journal/portal/client/	2095-607X	宏观质量研究	401	issue lists 2019-2026
 journal-of-management	crossref	0149-2063	0149-2063;1557-1211	Journal of Management	3266	crossref-title
-journal-of-management-cn	site	https://xxxy.cbpt.cnki.net	1674-6511	管理学刊	349	issue lists 2020-2026
+journal-of-management-cn	site	https://xxxy.cbpt.cnki.net/portal/journal/portal/client/	1674-6511	管理学刊	349	issue lists 2020-2026
 journal-of-management-studies	crossref	0022-2380	0022-2380;1467-6486	Journal of Management Studies	3752	crossref-title
-journal-of-management-world	site	http://www.mwm.net.cn	1002-5502	Journal of Management World	400	issue lists 2023-2026
-management-review	site	http://123.57.61.11		管理评论	400	issue lists 2025-2026
-nankai-business-review	site	https://nbr.nankai.edu.cn	1008-3448	Nankai Business Review	325	issue lists 2025-2027
-organization-and-management	site	https://om.taom.org.tw	1996-8760	组织与管理	146	issue lists 2008-2026
+journal-of-management-world	site	http://www.mwm.net.cn/Web/GetGKList	1002-5502	Journal of Management World	400	issue lists 2023-2026
+management-review	site	http://123.57.61.11/jweb_glpl/CN/		管理评论	400	issue lists 2025-2026
+nankai-business-review	site	https://nbr.nankai.edu.cn/nkglpl/article/abstract/	1008-3448	Nankai Business Review	325	issue lists 2025-2027
+organization-and-management	site	https://om.taom.org.tw/redirect.php	1996-8760	组织与管理	146	issue lists 2008-2026
 organization-science	crossref	1047-7039	1047-7039;1526-5455	Organization Science	2624	crossref-issn
 organization-studies	crossref	0170-8406	0170-8406;1741-3044	Organization Studies	4218	crossref-title
-scientific-decision-making	site	https://www.qkkxjc.cn	1006-4885	科学决策	393	issue lists 2023-2026
+scientific-decision-making	site	https://www.qkkxjc.cn/cn/article/	1006-4885	科学决策	393	issue lists 2023-2026
 strategic-management-journal	crossref	1097-0266	0143-2095;1097-0266	Strategic Management Journal	4423	crossref-issn
-chinese-journal-of-management-science	site	https://www.zgglkx.com	1003-207X	Chinese Journal of Management Science	409	issue lists 2025-2026
-frontiers-of-engineering-management-science-and-technology	site	https://search.napstic.cn	2097-0145	工程管理科技前沿	399	issue lists 2019-2026
-journal-of-industrial-engineering-and-engineering-management	site	https://glgu.cbpt.cnki.net	1004-6062	管理工程学报	401	issue lists 2023-2026
-journal-of-management-sciences-in-china	site	https://search.napstic.cn	1007-9807	Journal of Management Sciences in China	444	issue lists 2020-2024
-journal-of-systems-engineering	site	https://jse.tju.edu.cn	1000-5781	Journal of Systems Engineering	380	issue lists 2021-2026
-management-science-cn	site	http://glkx.hit.edu.cn	1672-0334	管理科学	402	issue lists 2019-2026
-systems-engineering-theory-and-practice	site	https://search.napstic.cn	1000-6788	系统工程理论与实践	395	issue lists 2023-2026
+chinese-journal-of-management-science	site	https://www.zgglkx.com/CN/volumn/	1003-207X	Chinese Journal of Management Science	409	issue lists 2025-2026
+frontiers-of-engineering-management-science-and-technology	site	https://search.napstic.cn/literature/oaj/yuc	2097-0145	工程管理科技前沿	399	issue lists 2019-2026
+journal-of-industrial-engineering-and-engineering-management	site	https://glgu.cbpt.cnki.net/portal/journal/portal/client/	1004-6062	管理工程学报	401	issue lists 2023-2026
+journal-of-management-sciences-in-china	site	https://search.napstic.cn/literature/oaj/glkxxb	1007-9807	Journal of Management Sciences in China	444	issue lists 2020-2024
+journal-of-systems-engineering	site	https://jse.tju.edu.cn/ch/reader/issue_list.aspx	1000-5781	Journal of Systems Engineering	380	issue lists 2021-2026
+management-science-cn	site	http://glkx.hit.edu.cn/	1672-0334	管理科学	402	issue lists 2019-2026
+systems-engineering-theory-and-practice	site	https://search.napstic.cn/literature/oaj/xtgcllysj	1000-6788	系统工程理论与实践	395	issue lists 2023-2026
 journal-of-consumer-psychology	crossref	1057-7408	1057-7408;1532-7663	Journal of Consumer Psychology	1877	crossref-title
 journal-of-consumer-research	crossref	0093-5301	0093-5301;1537-5277	Journal of Consumer Research	3421	crossref-title
 journal-of-international-marketing	crossref	1069-031X	1069-031X;1547-7215	Journal of International Marketing	960	crossref-title
@@ -667,41 +667,41 @@ psychological-review	crossref	0033-295X	0033-295X;1939-1471	Psychological Review
 psychological-science	crossref	0956-7976	0956-7976;1467-9280	Psychological Science	5721	crossref-title
 journal-of-educational-psychology	crossref	0022-0663	0022-0663;1939-2176	Journal of Educational Psychology	12003	crossref-issn
 journal-of-applied-psychology	crossref	0021-9010	0021-9010;1939-1854	Journal of Applied Psychology	12811	crossref-issn
-china-public-administration-review	site	https://gogl.cbpt.cnki.net		公共管理评论	319	issue lists 2018-2026
-chinese-public-administration	site	https://search.napstic.cn	1006-0863	Chinese Public Administration	380	issue lists 2023-2024
-e-government	site	https://search.napstic.cn	1672-7223	电子政务	380	issue lists 2021-2026
+china-public-administration-review	site	https://gogl.cbpt.cnki.net/portal/journal/portal/client/		公共管理评论	319	issue lists 2018-2026
+chinese-public-administration	site	https://search.napstic.cn/literature/oaj/zgxzgl	1006-0863	Chinese Public Administration	380	issue lists 2023-2024
+e-government	site	https://search.napstic.cn/literature/oaj/dzzw	1672-7223	电子政务	380	issue lists 2021-2026
 governance-journal	crossref	0952-1895	0952-1895;1468-0491	Governance	2157	crossref-issn
-governance-studies	site	http://journal08.magtech.org.cn	2097-5406	治理研究	408	issue lists 2020-2026
+governance-studies	site	http://journal08.magtech.org.cn/Jwk3_zlyj/CN/	2097-5406	治理研究	408	issue lists 2020-2026
 journal-of-public-administration-research-and-theory	crossref	1053-1858	1053-1858;1477-9803	Journal of Public Administration Research and Theory	1750	crossref-title
-journal-of-public-management	site	https://gggl.cbpt.cnki.net		公共管理学报	396	issue lists 2019-2026
-public-administration-and-policy-review	site	http://ggglyzc.ruc.edu.cn	2095-4026	公共管理与政策评论	399	issue lists 2020-2026
+journal-of-public-management	site	https://gggl.cbpt.cnki.net/portal/journal/portal/client/		公共管理学报	396	issue lists 2019-2026
+public-administration-and-policy-review	site	http://ggglyzc.ruc.edu.cn/CN/	2095-4026	公共管理与政策评论	399	issue lists 2020-2026
 public-administration-review	crossref	0033-3352	0033-3352;1540-6210	Public Administration Review	8802	crossref-title
 journal-of-policy-analysis-and-management	crossref	0276-8739	0276-8739;1520-6688	Journal of Policy Analysis and Management	5558	crossref-title
 harvard-theological-review	crossref	0017-8160	0017-8160;1475-4517	Harvard Theological Review	4056	crossref-title
 history-of-religions	crossref	0018-2710	0018-2710;1545-6935	History of Religions	2590	crossref-title
 journal-of-the-american-academy-of-religion	crossref	0002-7189	0002-7189;1477-4585	Journal of the American Academy of Religion	12765	crossref-issn
 the-journal-of-religion	crossref	0022-4189	0022-4189;1549-6538	The Journal of Religion	15431	crossref-title
-social-sciences-in-china	site	https://www.cssn.cn	1002-4921	Social Sciences in China	405	issue lists 2023-2026
+social-sciences-in-china	site	https://www.cssn.cn/dkzgxp/zgxp_zgshkx/	1002-4921	Social Sciences in China	405	issue lists 2023-2026
 american-journal-of-sociology	crossref	0002-9602	0002-9602;1537-5390	American Journal of Sociology	27763	crossref-title
 american-sociological-review	crossref	0003-1224	0003-1224;1939-8271	American Sociological Review	13227	crossref-title
 annual-review-of-sociology	crossref	0360-0572	0360-0572;1545-2115	Annual Review of Sociology	1380	crossref-issn
 european-sociological-review	crossref	0266-7215	0266-7215;1468-2672	European Sociological Review	2181	crossref-title
 social-forces	crossref	0037-7732	0037-7732;1534-7605	Social Forces	21067	crossref-title
 sociological-methods-and-research	crossref	0049-1241	0049-1241;1552-8294	Sociological Methods & Research	1540	crossref-title
-sociological-studies	site	https://shxyj.ajcass.com	1002-5936	Sociological Studies	397	issue lists 2020-2026
+sociological-studies	site	https://shxyj.ajcass.com/Magazine/	1002-5936	Sociological Studies	397	issue lists 2020-2026
 sociological-theory	crossref	1467-9558	0735-2751;1467-9558	Sociological Theory	963	crossref-issn
 journal-of-marriage-and-family	crossref	0022-2445	0022-2445;1741-3737	Journal of Marriage and Family	7061	crossref-title
 social-psychology-quarterly	crossref	0190-2725	0190-2725;1939-8999	Social Psychology Quarterly	1421	crossref-issn
-china-sport-science	site	https://search.napstic.cn		体育科学	409	issue lists 2021-2026
-china-sport-science-and-technology	site	https://zgty.cbpt.cnki.net		中国体育科技	408	issue lists 2023-2026
-journal-of-beijing-sport-university	site	https://bjtd.cbpt.cnki.net		北京体育大学学报	400	issue lists 2024-2026
-journal-of-chengdu-sport-university	site	https://search.napstic.cn		成都体育学院学报	400	issue lists 2021-2024
-journal-of-physical-education	site	https://tyxk.scnu.edu.cn		体育学刊	416	issue lists 2023-2026
-journal-of-shanghai-university-of-sport	site	https://styb.cbpt.cnki.net		上海体育大学学报	400	issue lists 2023-2026
-journal-of-shenyang-sport-university	site	https://stxb.magtech.com.cn		沈阳体育学院学报	396	issue lists 2023-2026
-journal-of-sports-research	site	http://ntxb.nipes.cn		体育学研究	400	issue lists 2020-2026
-journal-of-tianjin-university-of-sport	site	https://tjty.cbpt.cnki.net		天津体育学院学报	410	issue lists 2022-2026
-journal-of-wuhan-sports-university	site	https://search.napstic.cn		武汉体育学院学报	425	issue lists 2022-2026
-journal-of-xian-physical-education-university	site	https://xaty.cbpt.cnki.net		西安体育学院学报	400	issue lists 2021-2026
-sports-and-science	site	https://tyyk.cbpt.cnki.net		体育与科学	393	issue lists 2021-2026
-statistical-research	site	https://tjyj.cbpt.cnki.net		Statistical Research	393	issue lists 2024-2026
+china-sport-science	site	https://search.napstic.cn/literature/oaj/tykx		体育科学	409	issue lists 2021-2026
+china-sport-science-and-technology	site	https://zgty.cbpt.cnki.net/portal/journal/portal/client/		中国体育科技	408	issue lists 2023-2026
+journal-of-beijing-sport-university	site	https://bjtd.cbpt.cnki.net/portal/journal/portal/client/		北京体育大学学报	400	issue lists 2024-2026
+journal-of-chengdu-sport-university	site	https://search.napstic.cn/literature/oaj/cdtyxyxb		成都体育学院学报	400	issue lists 2021-2024
+journal-of-physical-education	site	https://tyxk.scnu.edu.cn/book/		体育学刊	416	issue lists 2023-2026
+journal-of-shanghai-university-of-sport	site	https://styb.cbpt.cnki.net/portal/journal/portal/client/		上海体育大学学报	400	issue lists 2023-2026
+journal-of-shenyang-sport-university	site	https://stxb.magtech.com.cn/CN/		沈阳体育学院学报	396	issue lists 2023-2026
+journal-of-sports-research	site	http://ntxb.nipes.cn/tyxyj/njtyxyxbsk/article/issue/		体育学研究	400	issue lists 2020-2026
+journal-of-tianjin-university-of-sport	site	https://tjty.cbpt.cnki.net/portal/journal/portal/client/		天津体育学院学报	410	issue lists 2022-2026
+journal-of-wuhan-sports-university	site	https://search.napstic.cn/literature/oaj/whtyxyxb		武汉体育学院学报	425	issue lists 2022-2026
+journal-of-xian-physical-education-university	site	https://xaty.cbpt.cnki.net/portal/journal/portal/		西安体育学院学报	400	issue lists 2021-2026
+sports-and-science	site	https://tyyk.cbpt.cnki.net/portal/journal/portal/client/		体育与科学	393	issue lists 2021-2026
+statistical-research	site	https://tjyj.cbpt.cnki.net/portal/journal/portal/client/		Statistical Research	393	issue lists 2024-2026
