@@ -44,8 +44,8 @@ Journals reject for different reasons: AER often over identification, 《管理�
 | [**Mathematics & Physical Sciences**](journals/math-physical-sciences/) | 61 | Annals of Mathematics · PRL · JACS · Advanced Materials · Nature Physics |
 | [**Social Sciences**](journals/social-sciences/) | 55 | ASR · AJS · APSR · AJPS · Psychological Science · Demography ·《社会学研究》 |
 | [**Medicine & Health**](journals/medicine/) | 54 | NEJM · The Lancet · JAMA · The BMJ · Nature Medicine · Circulation |
-| [**Agriculture, Environment & Earth**](journals/agriculture-environment-earth/) | 47 | ES&T · Nature Geoscience · Global Change Biology · Field Crops Research |
-| [**Life Sciences**](journals/life-sciences/) | 40 | Cell · Cancer Cell · Molecular Cell · Neuron · Immunity · Nature Genetics |
+| [**Life Sciences**](journals/life-sciences/) | 44 | Cell · Cancer Cell · Molecular Cell · Neuron · Immunity · Nature Genetics |
+| [**Agriculture, Environment & Earth**](journals/agriculture-environment-earth/) | 43 | ES&T · Nature Geoscience · Global Change Biology · Field Crops Research |
 | [**Engineering & Technology**](journals/engineering/) | 40 | Proceedings of the IEEE · Automatica · Acta Materialia · Nature Electronics |
 | [**Humanities**](journals/humanities/) | 37 | AHR · PMLA · Mind · Critical Inquiry · The Art Bulletin |
 | [**Sport Science**](journals/sport-science/) | 12 | 《体育科学》·《中国体育科技》·《北京体育大学学报》 |

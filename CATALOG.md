@@ -10,7 +10,7 @@
 
 还没定投哪本 · Not sure where to submit: `/plugin install research-toolkit-skills`, then ask `rt-journal-match`.
 
-[经济与管理 197](#economics-business) · [计算机与 AI 186](#computer-science) · [数学与物理科学 61](#math-physical-sciences) · [社会科学 55](#social-sciences) · [医学与健康 54](#medicine) · [农业、环境与地球科学 47](#agriculture-environment-earth) · [生命科学 40](#life-sciences) · [工程与技术 40](#engineering) · [人文学科 37](#humanities) · [体育科学 12](#sport-science) · [综合与交叉 11](#multidisciplinary)
+[经济与管理 197](#economics-business) · [计算机与 AI 186](#computer-science) · [数学与物理科学 61](#math-physical-sciences) · [社会科学 55](#social-sciences) · [医学与健康 54](#medicine) · [生命科学 44](#life-sciences) · [农业、环境与地球科学 43](#agriculture-environment-earth) · [工程与技术 40](#engineering) · [人文学科 37](#humanities) · [体育科学 12](#sport-science) · [综合与交叉 11](#multidisciplinary)
 
 <a id="economics-business"></a>
 
@@ -630,67 +630,11 @@
 | [The Lancet Public Health](journals/medicine/Clinical-Medicine-Journal-Skills/skills/the-lancet-public-health/) | 单页指南 One-page guide | `clinical-medicine-journal-skills` | `the-lancet-public-health` |
 | [The Lancet Respiratory Medicine](journals/medicine/Clinical-Medicine-Journal-Skills/skills/the-lancet-respiratory-medicine/) | 单页指南 One-page guide | `clinical-medicine-journal-skills` | `the-lancet-respiratory-medicine` |
 
-<a id="agriculture-environment-earth"></a>
-
-## 农业、环境与地球科学 · Agriculture, Environment & Earth (47)
-
-### 国际期刊 · International journals (47)
-
-| 期刊 / 会议 Venue | 形式 Coverage | 安装 Install | 从这个 skill 开始 Start with |
-|---|---|---|---|
-| [Agricultural Systems](journals/agriculture-environment-earth/Agricultural-Systems-Skills/) | **完整流程包** Full pack | `agsy-skills` | `agsy-workflow` |
-| [Conservation Biology](journals/agriculture-environment-earth/Conservation-Biology-Skills/) | **完整流程包** Full pack | `conbio-skills` | `conbio-workflow` |
-| [Earth and Planetary Science Letters (EPSL)](journals/agriculture-environment-earth/Earth-and-Planetary-Science-Letters-Skills/) | **完整流程包** Full pack | `epsl-skills` | `epsl-workflow` |
-| [Environmental Science and Technology (ES&T)](journals/agriculture-environment-earth/Environmental-Science-and-Technology-Skills/) | **完整流程包** Full pack | `est-skills` | `est-workflow` |
-| [Field Crops Research (FCR)](journals/agriculture-environment-earth/Field-Crops-Research-Skills/) | **完整流程包** Full pack | `fcr-skills` | `fcr-workflow` |
-| [Global Change Biology (GCB)](journals/agriculture-environment-earth/Global-Change-Biology-Skills/) | **完整流程包** Full pack | `gcb-skills` | `gcb-workflow` |
-| [Global Environmental Change (GEC)](journals/agriculture-environment-earth/Global-Environmental-Change-Skills/) | **完整流程包** Full pack | `gec-skills` | `gec-workflow` |
-| [Nature Geoscience](journals/agriculture-environment-earth/Nature-Geoscience-Skills/) | **完整流程包** Full pack | `ngeo-skills` | `ngeo-workflow` |
-| [Agricultural and Forest Meteorology](journals/agriculture-environment-earth/Agriculture-Environment-Journal-Skills/skills/agricultural-and-forest-meteorology/) | 单页指南 One-page guide | `agriculture-environment-journal-skills` | `agricultural-and-forest-meteorology` |
-| [Agriculture, Ecosystems & Environment](journals/agriculture-environment-earth/Agriculture-Environment-Journal-Skills/skills/agriculture-ecosystems-and-environment/) | 单页指南 One-page guide | `agriculture-environment-journal-skills` | `agriculture-ecosystems-and-environment` |
-| [Agronomy for Sustainable Development](journals/agriculture-environment-earth/Agriculture-Environment-Journal-Skills/skills/agronomy-for-sustainable-development/) | 单页指南 One-page guide | `agriculture-environment-journal-skills` | `agronomy-for-sustainable-development` |
-| [Annual Review of Environment and Resources](journals/agriculture-environment-earth/Agriculture-Environment-Journal-Skills/skills/annual-review-of-environment-and-resources/) | 单页指南 One-page guide | `agriculture-environment-journal-skills` | `annual-review-of-environment-and-resources` |
-| [Annual Review of Plant Biology](journals/agriculture-environment-earth/Agriculture-Environment-Journal-Skills/skills/annual-review-of-plant-biology/) | 单页指南 One-page guide | `agriculture-environment-journal-skills` | `annual-review-of-plant-biology` |
-| [Atmospheric Chemistry and Physics (ACP)](journals/multidisciplinary/English-NaturalScience-Journal-Skills/skills/atmospheric-chemistry-and-physics/) | 单页指南 One-page guide | `english-natsci-journal-skills` | `atmospheric-chemistry-and-physics` |
-| [Bulletin of the American Meteorological Society (BAMS)](journals/agriculture-environment-earth/Agriculture-Environment-Journal-Skills/skills/bulletin-of-the-american-meteorological-society/) | 单页指南 One-page guide | `agriculture-environment-journal-skills` | `bulletin-of-the-american-meteorological-society` |
-| [Communications Earth & Environment](journals/agriculture-environment-earth/Agriculture-Environment-Journal-Skills/skills/communications-earth-and-environment/) | 单页指南 One-page guide | `agriculture-environment-journal-skills` | `communications-earth-and-environment` |
-| [Earth System Science Data (ESSD)](journals/agriculture-environment-earth/Agriculture-Environment-Journal-Skills/skills/earth-system-science-data/) | 单页指南 One-page guide | `agriculture-environment-journal-skills` | `earth-system-science-data` |
-| [Earth's Future](journals/multidisciplinary/English-NaturalScience-Journal-Skills/skills/earths-future/) | 单页指南 One-page guide | `english-natsci-journal-skills` | `earths-future` |
-| [Environment International](journals/agriculture-environment-earth/Agriculture-Environment-Journal-Skills/skills/environment-international/) | 单页指南 One-page guide | `agriculture-environment-journal-skills` | `environment-international` |
-| [Environmental Health Perspectives](journals/agriculture-environment-earth/Agriculture-Environment-Journal-Skills/skills/environmental-health-perspectives/) | 单页指南 One-page guide | `agriculture-environment-journal-skills` | `environmental-health-perspectives` |
-| [Environmental Pollution](journals/agriculture-environment-earth/Agriculture-Environment-Journal-Skills/skills/environmental-pollution/) | 单页指南 One-page guide | `agriculture-environment-journal-skills` | `environmental-pollution` |
-| [Food Chemistry](journals/agriculture-environment-earth/Agriculture-Environment-Journal-Skills/skills/food-chemistry/) | 单页指南 One-page guide | `agriculture-environment-journal-skills` | `food-chemistry` |
-| [Forest Ecology and Management](journals/agriculture-environment-earth/Agriculture-Environment-Journal-Skills/skills/forest-ecology-and-management/) | 单页指南 One-page guide | `agriculture-environment-journal-skills` | `forest-ecology-and-management` |
-| [Geology](journals/agriculture-environment-earth/Agriculture-Environment-Journal-Skills/skills/geology/) | 单页指南 One-page guide | `agriculture-environment-journal-skills` | `geology` |
-| [Geophysical Research Letters (GRL)](journals/multidisciplinary/English-NaturalScience-Journal-Skills/skills/geophysical-research-letters/) | 单页指南 One-page guide | `english-natsci-journal-skills` | `geophysical-research-letters` |
-| [Global Biogeochemical Cycles (GBC)](journals/agriculture-environment-earth/Agriculture-Environment-Journal-Skills/skills/global-biogeochemical-cycles/) | 单页指南 One-page guide | `agriculture-environment-journal-skills` | `global-biogeochemical-cycles` |
-| [Journal of Cleaner Production](journals/agriculture-environment-earth/Agriculture-Environment-Journal-Skills/skills/journal-of-cleaner-production/) | 单页指南 One-page guide | `agriculture-environment-journal-skills` | `journal-of-cleaner-production` |
-| [Journal of Climate](journals/agriculture-environment-earth/Agriculture-Environment-Journal-Skills/skills/journal-of-climate/) | 单页指南 One-page guide | `agriculture-environment-journal-skills` | `journal-of-climate` |
-| [Journal of Geophysical Research: Atmospheres](journals/multidisciplinary/English-NaturalScience-Journal-Skills/skills/journal-of-geophysical-research-atmospheres/) | 单页指南 One-page guide | `english-natsci-journal-skills` | `journal-of-geophysical-research-atmospheres` |
-| [Journal of Hydrology](journals/agriculture-environment-earth/Agriculture-Environment-Journal-Skills/skills/journal-of-hydrology/) | 单页指南 One-page guide | `agriculture-environment-journal-skills` | `journal-of-hydrology` |
-| [Limnology and Oceanography](journals/agriculture-environment-earth/Agriculture-Environment-Journal-Skills/skills/limnology-and-oceanography/) | 单页指南 One-page guide | `agriculture-environment-journal-skills` | `limnology-and-oceanography` |
-| [Nature Climate Change](journals/multidisciplinary/English-NaturalScience-Journal-Skills/skills/nature-climate-change/) | 单页指南 One-page guide | `english-natsci-journal-skills` | `nature-climate-change` |
-| [Nature Food](journals/agriculture-environment-earth/Agriculture-Environment-Journal-Skills/skills/nature-food/) | 单页指南 One-page guide | `agriculture-environment-journal-skills` | `nature-food` |
-| [Nature Plants](journals/agriculture-environment-earth/Agriculture-Environment-Journal-Skills/skills/nature-plants/) | 单页指南 One-page guide | `agriculture-environment-journal-skills` | `nature-plants` |
-| [Nature Reviews Earth & Environment](journals/multidisciplinary/English-NaturalScience-Journal-Skills/skills/nature-reviews-earth-and-environment/) | 单页指南 One-page guide | `english-natsci-journal-skills` | `nature-reviews-earth-and-environment` |
-| [Nature Sustainability](journals/multidisciplinary/English-NaturalScience-Journal-Skills/skills/nature-sustainability/) | 单页指南 One-page guide | `english-natsci-journal-skills` | `nature-sustainability` |
-| [Nature Water](journals/multidisciplinary/English-NaturalScience-Journal-Skills/skills/nature-water/) | 单页指南 One-page guide | `english-natsci-journal-skills` | `nature-water` |
-| [New Phytologist](journals/agriculture-environment-earth/Agriculture-Environment-Journal-Skills/skills/new-phytologist/) | 单页指南 One-page guide | `agriculture-environment-journal-skills` | `new-phytologist` |
-| [One Earth](journals/multidisciplinary/English-NaturalScience-Journal-Skills/skills/one-earth/) | 单页指南 One-page guide | `english-natsci-journal-skills` | `one-earth` |
-| [Resources, Conservation & Recycling](journals/agriculture-environment-earth/Agriculture-Environment-Journal-Skills/skills/resources-conservation-and-recycling/) | 单页指南 One-page guide | `agriculture-environment-journal-skills` | `resources-conservation-and-recycling` |
-| [Reviews of Geophysics](journals/multidisciplinary/English-NaturalScience-Journal-Skills/skills/reviews-of-geophysics/) | 单页指南 One-page guide | `english-natsci-journal-skills` | `reviews-of-geophysics` |
-| [Soil Biology & Biochemistry](journals/agriculture-environment-earth/Agriculture-Environment-Journal-Skills/skills/soil-biology-and-biochemistry/) | 单页指南 One-page guide | `agriculture-environment-journal-skills` | `soil-biology-and-biochemistry` |
-| [The Cryosphere (TC)](journals/multidisciplinary/English-NaturalScience-Journal-Skills/skills/the-cryosphere/) | 单页指南 One-page guide | `english-natsci-journal-skills` | `the-cryosphere` |
-| [The Plant Journal](journals/agriculture-environment-earth/Agriculture-Environment-Journal-Skills/skills/the-plant-journal/) | 单页指南 One-page guide | `agriculture-environment-journal-skills` | `the-plant-journal` |
-| [Trends in Food Science & Technology](journals/agriculture-environment-earth/Agriculture-Environment-Journal-Skills/skills/trends-in-food-science-and-technology/) | 单页指南 One-page guide | `agriculture-environment-journal-skills` | `trends-in-food-science-and-technology` |
-| [Water Research](journals/multidisciplinary/English-NaturalScience-Journal-Skills/skills/water-research/) | 单页指南 One-page guide | `english-natsci-journal-skills` | `water-research` |
-| [Water Resources Research (WRR)](journals/agriculture-environment-earth/Agriculture-Environment-Journal-Skills/skills/water-resources-research/) | 单页指南 One-page guide | `agriculture-environment-journal-skills` | `water-resources-research` |
-
 <a id="life-sciences"></a>
 
-## 生命科学 · Life Sciences (40)
+## 生命科学 · Life Sciences (44)
 
-### 国际期刊 · International journals (40)
+### 国际期刊 · International journals (44)
 
 | 期刊 / 会议 Venue | 形式 Coverage | 安装 Install | 从这个 skill 开始 Start with |
 |---|---|---|---|
@@ -698,6 +642,7 @@
 | [Cell](journals/life-sciences/Cell-Skills/) | **完整流程包** Full pack | `cell-skills` | `cell-workflow` |
 | [Molecular Cell](journals/life-sciences/Molecular-Cell-Skills/) | **完整流程包** Full pack | `molcell-skills` | `molcell-workflow` |
 | [Annual Review of Ecology, Evolution, and Systematics (AREES)](journals/multidisciplinary/English-NaturalScience-Journal-Skills/skills/annual-review-of-ecology-evolution-and-systematics/) | 单页指南 One-page guide | `english-natsci-journal-skills` | `annual-review-of-ecology-evolution-and-systematics` |
+| [Annual Review of Plant Biology](journals/agriculture-environment-earth/Agriculture-Environment-Journal-Skills/skills/annual-review-of-plant-biology/) | 单页指南 One-page guide | `agriculture-environment-journal-skills` | `annual-review-of-plant-biology` |
 | [Cell Host & Microbe](journals/multidisciplinary/English-NaturalScience-Journal-Skills/skills/cell-host-and-microbe/) | 单页指南 One-page guide | `english-natsci-journal-skills` | `cell-host-and-microbe` |
 | [Cell Metabolism](journals/multidisciplinary/English-NaturalScience-Journal-Skills/skills/cell-metabolism/) | 单页指南 One-page guide | `english-natsci-journal-skills` | `cell-metabolism` |
 | [Cell Reports Medicine](journals/multidisciplinary/English-NaturalScience-Journal-Skills/skills/cell-reports-medicine/) | 单页指南 One-page guide | `english-natsci-journal-skills` | `cell-reports-medicine` |
@@ -723,8 +668,10 @@
 | [Nature Methods](journals/multidisciplinary/English-NaturalScience-Journal-Skills/skills/nature-methods/) | 单页指南 One-page guide | `english-natsci-journal-skills` | `nature-methods` |
 | [Nature Microbiology](journals/multidisciplinary/English-NaturalScience-Journal-Skills/skills/nature-microbiology/) | 单页指南 One-page guide | `english-natsci-journal-skills` | `nature-microbiology` |
 | [Nature Neuroscience](journals/multidisciplinary/English-NaturalScience-Journal-Skills/skills/nature-neuroscience/) | 单页指南 One-page guide | `english-natsci-journal-skills` | `nature-neuroscience` |
+| [Nature Plants](journals/agriculture-environment-earth/Agriculture-Environment-Journal-Skills/skills/nature-plants/) | 单页指南 One-page guide | `agriculture-environment-journal-skills` | `nature-plants` |
 | [Nature Structural & Molecular Biology (NSMB)](journals/multidisciplinary/English-NaturalScience-Journal-Skills/skills/nature-structural-and-molecular-biology/) | 单页指南 One-page guide | `english-natsci-journal-skills` | `nature-structural-and-molecular-biology` |
 | [Neuron](journals/multidisciplinary/English-NaturalScience-Journal-Skills/skills/neuron/) | 单页指南 One-page guide | `english-natsci-journal-skills` | `neuron` |
+| [New Phytologist](journals/agriculture-environment-earth/Agriculture-Environment-Journal-Skills/skills/new-phytologist/) | 单页指南 One-page guide | `agriculture-environment-journal-skills` | `new-phytologist` |
 | [Nucleic Acids Research (NAR)](journals/multidisciplinary/English-NaturalScience-Journal-Skills/skills/nucleic-acids-research/) | 单页指南 One-page guide | `english-natsci-journal-skills` | `nucleic-acids-research` |
 | [PLOS Biology](journals/multidisciplinary/English-NaturalScience-Journal-Skills/skills/plos-biology/) | 单页指南 One-page guide | `english-natsci-journal-skills` | `plos-biology` |
 | [Science Immunology](journals/multidisciplinary/English-NaturalScience-Journal-Skills/skills/science-immunology/) | 单页指南 One-page guide | `english-natsci-journal-skills` | `science-immunology` |
@@ -732,8 +679,61 @@
 | [The EMBO Journal](journals/multidisciplinary/English-NaturalScience-Journal-Skills/skills/the-embo-journal/) | 单页指南 One-page guide | `english-natsci-journal-skills` | `the-embo-journal` |
 | [The ISME Journal](journals/multidisciplinary/English-NaturalScience-Journal-Skills/skills/the-isme-journal/) | 单页指南 One-page guide | `english-natsci-journal-skills` | `the-isme-journal` |
 | [The Plant Cell](journals/multidisciplinary/English-NaturalScience-Journal-Skills/skills/the-plant-cell/) | 单页指南 One-page guide | `english-natsci-journal-skills` | `the-plant-cell` |
+| [The Plant Journal](journals/agriculture-environment-earth/Agriculture-Environment-Journal-Skills/skills/the-plant-journal/) | 单页指南 One-page guide | `agriculture-environment-journal-skills` | `the-plant-journal` |
 | [Trends in Cognitive Sciences (TiCS)](journals/multidisciplinary/English-NaturalScience-Journal-Skills/skills/trends-in-cognitive-sciences/) | 单页指南 One-page guide | `english-natsci-journal-skills` | `trends-in-cognitive-sciences` |
 | [Trends in Ecology & Evolution](journals/multidisciplinary/English-NaturalScience-Journal-Skills/skills/trends-in-ecology-and-evolution/) | 单页指南 One-page guide | `english-natsci-journal-skills` | `trends-in-ecology-and-evolution` |
+
+<a id="agriculture-environment-earth"></a>
+
+## 农业、环境与地球科学 · Agriculture, Environment & Earth (43)
+
+### 国际期刊 · International journals (43)
+
+| 期刊 / 会议 Venue | 形式 Coverage | 安装 Install | 从这个 skill 开始 Start with |
+|---|---|---|---|
+| [Agricultural Systems](journals/agriculture-environment-earth/Agricultural-Systems-Skills/) | **完整流程包** Full pack | `agsy-skills` | `agsy-workflow` |
+| [Conservation Biology](journals/agriculture-environment-earth/Conservation-Biology-Skills/) | **完整流程包** Full pack | `conbio-skills` | `conbio-workflow` |
+| [Earth and Planetary Science Letters (EPSL)](journals/agriculture-environment-earth/Earth-and-Planetary-Science-Letters-Skills/) | **完整流程包** Full pack | `epsl-skills` | `epsl-workflow` |
+| [Environmental Science and Technology (ES&T)](journals/agriculture-environment-earth/Environmental-Science-and-Technology-Skills/) | **完整流程包** Full pack | `est-skills` | `est-workflow` |
+| [Field Crops Research (FCR)](journals/agriculture-environment-earth/Field-Crops-Research-Skills/) | **完整流程包** Full pack | `fcr-skills` | `fcr-workflow` |
+| [Global Change Biology (GCB)](journals/agriculture-environment-earth/Global-Change-Biology-Skills/) | **完整流程包** Full pack | `gcb-skills` | `gcb-workflow` |
+| [Global Environmental Change (GEC)](journals/agriculture-environment-earth/Global-Environmental-Change-Skills/) | **完整流程包** Full pack | `gec-skills` | `gec-workflow` |
+| [Nature Geoscience](journals/agriculture-environment-earth/Nature-Geoscience-Skills/) | **完整流程包** Full pack | `ngeo-skills` | `ngeo-workflow` |
+| [Agricultural and Forest Meteorology](journals/agriculture-environment-earth/Agriculture-Environment-Journal-Skills/skills/agricultural-and-forest-meteorology/) | 单页指南 One-page guide | `agriculture-environment-journal-skills` | `agricultural-and-forest-meteorology` |
+| [Agriculture, Ecosystems & Environment](journals/agriculture-environment-earth/Agriculture-Environment-Journal-Skills/skills/agriculture-ecosystems-and-environment/) | 单页指南 One-page guide | `agriculture-environment-journal-skills` | `agriculture-ecosystems-and-environment` |
+| [Agronomy for Sustainable Development](journals/agriculture-environment-earth/Agriculture-Environment-Journal-Skills/skills/agronomy-for-sustainable-development/) | 单页指南 One-page guide | `agriculture-environment-journal-skills` | `agronomy-for-sustainable-development` |
+| [Annual Review of Environment and Resources](journals/agriculture-environment-earth/Agriculture-Environment-Journal-Skills/skills/annual-review-of-environment-and-resources/) | 单页指南 One-page guide | `agriculture-environment-journal-skills` | `annual-review-of-environment-and-resources` |
+| [Atmospheric Chemistry and Physics (ACP)](journals/multidisciplinary/English-NaturalScience-Journal-Skills/skills/atmospheric-chemistry-and-physics/) | 单页指南 One-page guide | `english-natsci-journal-skills` | `atmospheric-chemistry-and-physics` |
+| [Bulletin of the American Meteorological Society (BAMS)](journals/agriculture-environment-earth/Agriculture-Environment-Journal-Skills/skills/bulletin-of-the-american-meteorological-society/) | 单页指南 One-page guide | `agriculture-environment-journal-skills` | `bulletin-of-the-american-meteorological-society` |
+| [Communications Earth & Environment](journals/agriculture-environment-earth/Agriculture-Environment-Journal-Skills/skills/communications-earth-and-environment/) | 单页指南 One-page guide | `agriculture-environment-journal-skills` | `communications-earth-and-environment` |
+| [Earth System Science Data (ESSD)](journals/agriculture-environment-earth/Agriculture-Environment-Journal-Skills/skills/earth-system-science-data/) | 单页指南 One-page guide | `agriculture-environment-journal-skills` | `earth-system-science-data` |
+| [Earth's Future](journals/multidisciplinary/English-NaturalScience-Journal-Skills/skills/earths-future/) | 单页指南 One-page guide | `english-natsci-journal-skills` | `earths-future` |
+| [Environment International](journals/agriculture-environment-earth/Agriculture-Environment-Journal-Skills/skills/environment-international/) | 单页指南 One-page guide | `agriculture-environment-journal-skills` | `environment-international` |
+| [Environmental Health Perspectives](journals/agriculture-environment-earth/Agriculture-Environment-Journal-Skills/skills/environmental-health-perspectives/) | 单页指南 One-page guide | `agriculture-environment-journal-skills` | `environmental-health-perspectives` |
+| [Environmental Pollution](journals/agriculture-environment-earth/Agriculture-Environment-Journal-Skills/skills/environmental-pollution/) | 单页指南 One-page guide | `agriculture-environment-journal-skills` | `environmental-pollution` |
+| [Food Chemistry](journals/agriculture-environment-earth/Agriculture-Environment-Journal-Skills/skills/food-chemistry/) | 单页指南 One-page guide | `agriculture-environment-journal-skills` | `food-chemistry` |
+| [Forest Ecology and Management](journals/agriculture-environment-earth/Agriculture-Environment-Journal-Skills/skills/forest-ecology-and-management/) | 单页指南 One-page guide | `agriculture-environment-journal-skills` | `forest-ecology-and-management` |
+| [Geology](journals/agriculture-environment-earth/Agriculture-Environment-Journal-Skills/skills/geology/) | 单页指南 One-page guide | `agriculture-environment-journal-skills` | `geology` |
+| [Geophysical Research Letters (GRL)](journals/multidisciplinary/English-NaturalScience-Journal-Skills/skills/geophysical-research-letters/) | 单页指南 One-page guide | `english-natsci-journal-skills` | `geophysical-research-letters` |
+| [Global Biogeochemical Cycles (GBC)](journals/agriculture-environment-earth/Agriculture-Environment-Journal-Skills/skills/global-biogeochemical-cycles/) | 单页指南 One-page guide | `agriculture-environment-journal-skills` | `global-biogeochemical-cycles` |
+| [Journal of Cleaner Production](journals/agriculture-environment-earth/Agriculture-Environment-Journal-Skills/skills/journal-of-cleaner-production/) | 单页指南 One-page guide | `agriculture-environment-journal-skills` | `journal-of-cleaner-production` |
+| [Journal of Climate](journals/agriculture-environment-earth/Agriculture-Environment-Journal-Skills/skills/journal-of-climate/) | 单页指南 One-page guide | `agriculture-environment-journal-skills` | `journal-of-climate` |
+| [Journal of Geophysical Research: Atmospheres](journals/multidisciplinary/English-NaturalScience-Journal-Skills/skills/journal-of-geophysical-research-atmospheres/) | 单页指南 One-page guide | `english-natsci-journal-skills` | `journal-of-geophysical-research-atmospheres` |
+| [Journal of Hydrology](journals/agriculture-environment-earth/Agriculture-Environment-Journal-Skills/skills/journal-of-hydrology/) | 单页指南 One-page guide | `agriculture-environment-journal-skills` | `journal-of-hydrology` |
+| [Limnology and Oceanography](journals/agriculture-environment-earth/Agriculture-Environment-Journal-Skills/skills/limnology-and-oceanography/) | 单页指南 One-page guide | `agriculture-environment-journal-skills` | `limnology-and-oceanography` |
+| [Nature Climate Change](journals/multidisciplinary/English-NaturalScience-Journal-Skills/skills/nature-climate-change/) | 单页指南 One-page guide | `english-natsci-journal-skills` | `nature-climate-change` |
+| [Nature Food](journals/agriculture-environment-earth/Agriculture-Environment-Journal-Skills/skills/nature-food/) | 单页指南 One-page guide | `agriculture-environment-journal-skills` | `nature-food` |
+| [Nature Reviews Earth & Environment](journals/multidisciplinary/English-NaturalScience-Journal-Skills/skills/nature-reviews-earth-and-environment/) | 单页指南 One-page guide | `english-natsci-journal-skills` | `nature-reviews-earth-and-environment` |
+| [Nature Sustainability](journals/multidisciplinary/English-NaturalScience-Journal-Skills/skills/nature-sustainability/) | 单页指南 One-page guide | `english-natsci-journal-skills` | `nature-sustainability` |
+| [Nature Water](journals/multidisciplinary/English-NaturalScience-Journal-Skills/skills/nature-water/) | 单页指南 One-page guide | `english-natsci-journal-skills` | `nature-water` |
+| [One Earth](journals/multidisciplinary/English-NaturalScience-Journal-Skills/skills/one-earth/) | 单页指南 One-page guide | `english-natsci-journal-skills` | `one-earth` |
+| [Resources, Conservation & Recycling](journals/agriculture-environment-earth/Agriculture-Environment-Journal-Skills/skills/resources-conservation-and-recycling/) | 单页指南 One-page guide | `agriculture-environment-journal-skills` | `resources-conservation-and-recycling` |
+| [Reviews of Geophysics](journals/multidisciplinary/English-NaturalScience-Journal-Skills/skills/reviews-of-geophysics/) | 单页指南 One-page guide | `english-natsci-journal-skills` | `reviews-of-geophysics` |
+| [Soil Biology & Biochemistry](journals/agriculture-environment-earth/Agriculture-Environment-Journal-Skills/skills/soil-biology-and-biochemistry/) | 单页指南 One-page guide | `agriculture-environment-journal-skills` | `soil-biology-and-biochemistry` |
+| [The Cryosphere (TC)](journals/multidisciplinary/English-NaturalScience-Journal-Skills/skills/the-cryosphere/) | 单页指南 One-page guide | `english-natsci-journal-skills` | `the-cryosphere` |
+| [Trends in Food Science & Technology](journals/agriculture-environment-earth/Agriculture-Environment-Journal-Skills/skills/trends-in-food-science-and-technology/) | 单页指南 One-page guide | `agriculture-environment-journal-skills` | `trends-in-food-science-and-technology` |
+| [Water Research](journals/multidisciplinary/English-NaturalScience-Journal-Skills/skills/water-research/) | 单页指南 One-page guide | `english-natsci-journal-skills` | `water-research` |
+| [Water Resources Research (WRR)](journals/agriculture-environment-earth/Agriculture-Environment-Journal-Skills/skills/water-resources-research/) | 单页指南 One-page guide | `agriculture-environment-journal-skills` | `water-resources-research` |
 
 <a id="engineering"></a>
 

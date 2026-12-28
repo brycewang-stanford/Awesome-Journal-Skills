@@ -44,8 +44,8 @@
 | [**数学与物理科学**](journals/math-physical-sciences/) | 61 | Annals of Mathematics · PRL · JACS · Advanced Materials · Nature Physics |
 | [**社会科学**](journals/social-sciences/) | 55 | ASR · AJS · APSR · AJPS · Psychological Science · Demography ·《社会学研究》 |
 | [**医学与健康**](journals/medicine/) | 54 | NEJM · The Lancet · JAMA · The BMJ · Nature Medicine · Circulation |
-| [**农业、环境与地球科学**](journals/agriculture-environment-earth/) | 47 | ES&T · Nature Geoscience · Global Change Biology · Field Crops Research |
-| [**生命科学**](journals/life-sciences/) | 40 | Cell · Cancer Cell · Molecular Cell · Neuron · Immunity · Nature Genetics |
+| [**生命科学**](journals/life-sciences/) | 44 | Cell · Cancer Cell · Molecular Cell · Neuron · Immunity · Nature Genetics |
+| [**农业、环境与地球科学**](journals/agriculture-environment-earth/) | 43 | ES&T · Nature Geoscience · Global Change Biology · Field Crops Research |
 | [**工程与技术**](journals/engineering/) | 40 | Proceedings of the IEEE · Automatica · Acta Materialia · Nature Electronics |
 | [**人文学科**](journals/humanities/) | 37 | AHR · PMLA · Mind · Critical Inquiry · The Art Bulletin |
 | [**体育科学**](journals/sport-science/) | 12 | 《体育科学》·《中国体育科技》·《北京体育大学学报》 |

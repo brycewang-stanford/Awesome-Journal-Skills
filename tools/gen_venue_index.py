@@ -33,6 +33,8 @@ import json
 import re
 
 from venue_lib import (
+    BREADTH_DISCIPLINE,
+    BREADTH_LANE,
     DISPLAY_NAMES,
     BUNDLES,
     CHINA,
@@ -207,15 +209,16 @@ def collect() -> list[dict]:
                 if len(same) == 1:          # only a certain match hands its names over
                     by_owner[same[0]]["_aliases"] += [display, *aliases]
                 continue
-            disc = discipline_of(
+            venue_id = f"{slug}-cn" if any(r["venue_id"] == slug for r in records) else slug
+            disc = BREADTH_DISCIPLINE.get(venue_id) or discipline_of(
                 "-".join(w.capitalize() for w in slug.split("-")), meta["discipline"]
             )
-            lane = "interpretive/theory" if disc in NON_EMPIRICAL_DISCIPLINES else "empirical"
+            lane = BREADTH_LANE.get(venue_id) or (
+                "interpretive/theory" if disc in NON_EMPIRICAL_DISCIPLINES else "empirical")
             scope = breadth_scope_text(skill)
             owner = f"{bundle_name}/{slug}"
             for key in keys:
                 seen.setdefault(key, (owner, long_names))
-            venue_id = f"{slug}-cn" if any(r["venue_id"] == slug for r in records) else slug
             records.append({
                 "venue_id": venue_id,
                 "display_name": display,

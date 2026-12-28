@@ -498,6 +498,17 @@ class TestDisciplineOf(unittest.TestCase):
     def test_management_science_is_an_operations_journal(self):
         self.assertEqual(v.discipline_of("Management-Science-Skills"), "operations")
 
+    def test_stated_labels_name_venues_that_exist_and_reach_the_index(self):
+        with (v.ROOT / "shared-resources/journal-selection/venue-index.tsv").open(encoding="utf-8") as handle:
+            index = {row["venue_id"]: row for row in csv.DictReader(handle, delimiter="\t")}
+        wrong = {venue: label for venue, label in v.BREADTH_DISCIPLINE.items()
+                 if index.get(venue, {}).get("discipline") != label}
+        self.assertEqual(wrong, {})
+        # Each was filed by one word of its name, or by nothing but its bundle.
+        self.assertEqual(index["nature-communications"]["discipline"], "natural-science")
+        self.assertEqual(index["american-economic-review"]["discipline"], "economics")
+        self.assertEqual({v for v, row in index.items() if row["discipline"] == "social-science"}, set())
+
 
 class TestExecutionBridgeScope(unittest.TestCase):
     """Which disciplines the StatsPAI / Stata execution bridge is actually for.

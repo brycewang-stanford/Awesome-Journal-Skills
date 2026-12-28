@@ -1,39 +1,28 @@
 discipline	adjacent_discipline	edges	share_pct
-clinical-medicine	medicine	7	58.3
-communication	cs-ai (conference)	5	35.7
-cs-ai	cs-ai (conference)	138	77.5
+clinical-medicine	medicine	8	66.7
+cs-ai	cs-ai (conference)	145	75.5
 cs-ai (CN journal)	cs-ai (conference)	5	50.0
-cs-ai (conference)	cs-ai	41	8.4
-econometrics/methods	economics	8	38.1
-econometrics/methods	social-science	3	14.3
-economics	social-science	9	17.6
-economics	econometrics/methods	6	11.8
-economics/agricultural	social-science	5	50.0
-economics/development	economics	3	33.3
-economics/international	economics	6	35.3
-economics/international	social-science	3	17.6
-economics/macro	economics	4	33.3
+cs-ai (conference)	cs-ai	48	9.9
+econometrics/methods	economics	11	52.4
+economics	econometrics/methods	6	9.5
+economics	management	5	7.9
+economics/applied	economics	4	44.4
+economics/development	economics	4	44.4
+economics/international	economics	9	50.0
+economics/macro	economics	5	41.7
 entrepreneurship	management	3	50.0
-finance	economics	10	15.9
-finance	social-science	6	9.5
-finance	economics/macro	4	6.3
+environment/ecology	life-sciences	3	21.4
+finance	economics	9	15.0
+finance	management	5	8.3
+finance	economics/macro	4	6.7
 information-systems	operations	4	26.7
 international-business	management	3	100.0
-life-sciences	natural-science	3	30.0
-management	operations	3	6.1
-management/OR	operations	4	57.1
-medicine	natural-science	6	50.0
-natural-science	life-sciences	6	8.6
-natural-science	cs-ai (conference)	5	7.1
-natural-science	chemistry	4	5.7
-natural-science	environment	4	5.7
-natural-science	materials-science	4	5.7
+management	economics	5	7.4
+management	management/OR	5	7.4
+management/OR	operations	3	20.0
+medicine	natural-science	3	12.5
 operations/computing	operations	3	60.0
 political-science/IR	political-science	3	100.0
-public-admin	social-science	4	26.7
-public-admin	public-policy	3	20.0
-social-science	management	7	9.1
-social-science	operations	7	9.1
-social-science	economics	4	5.2
+public-admin	public-policy	3	15.8
 sociology	demography	4	18.2
 sociology/social-psych	sociology	3	60.0
