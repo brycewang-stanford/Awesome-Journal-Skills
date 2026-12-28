@@ -104,3 +104,29 @@ Preflight on 12 unseen real papers: 3 false of 45 FAILs, against 137 of 185 befo
 - Wiley's Author Compliance Tool (https://authors.wiley.com/asset/ACT.xlsx) lists the review
   model of every Wiley journal. All packs and profiles that match a row were compared with
   it on 2026-12-28; it is a quick source for the next check.
+
+## Night of 2026-12-28 to 29 (v1.5.0)
+
+Measured, and how to repeat it:
+
+- Chinese venue matching: `python3 tools/eval_journal_match.py`, rows `zh …`. R@10 55.5% on 625
+  held-out titles, 27.7% without the new vocabulary. Settings were chosen on the other 625 titles
+  (`python3 tools/site_topics.py --evaluate --split dev`).
+- All 47,490 harvested titles were found again on the saved copy of the page they came from. The
+  title tables are not in the repository; `venue-sources.tsv` names the page used for each journal.
+- Chinese pre-submission check: 132 of 134 planted errors, then 51 of 56 on papers written by a
+  second tester. Regression tests: `tools/tests/test_preflight_chinese.py`.
+
+Known limits:
+
+- For 28 of the 125 journals most titles come from a public literature platform, not from the
+  journal's own site, because the site refused automated reading. For many of them the titles stop
+  in 2024. Each guide says which years are missing.
+- 近年选题 counts words in titles. A subject that titles do not name is not counted, and a count says
+  nothing about the chance of acceptance. At most six subjects are listed for a journal.
+- 《中国农村经济》, 《国际经贸探索》 and 《现代经济探讨》 had too few readable titles and keep their prose
+  vocabulary.
+- The check does not find a missing citation whose author's name is also a common word (高峰, 李文化): it
+  says INFO, not FAIL. Table numbers such as 表3-1 and 表一 are listed as not checked.
+- Published two-column PDFs are read only in part; the check says so.
+- Website search does not know traditional characters.

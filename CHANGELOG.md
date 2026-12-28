@@ -26,6 +26,13 @@ project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Changed
 
+- **The pre-submission check reads Chinese manuscripts.** Of 134 errors planted in Chinese LaTeX, Markdown
+  and Word files it finds 132 (90 before); on 20 more papers written to break the change, 51 of 56 (30
+  before), with 3 findings outside the list of planted errors instead of 55. It now reads numbers next to
+  Chinese characters, author-year and full-width citations, 作者简介 and 基金 lines, captions and headings
+  without spaces, and says so when the text layer of a PDF is damaged. Results on the English benchmark
+  are the same (45 of 47).
+- **37 packs have a Chinese README written in Chinese.** The old ones were a template half in English.
 - **37 one-page conference guides have shorter skill names**, such as `ieee-icassp` for
   `ieee-international-conference-on-acoustics-speech-and-signal-processing`. Agents such as Codex drop
   a skill whose name is over 64 characters. Website addresses are unchanged.
