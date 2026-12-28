@@ -11,7 +11,7 @@ Twelve author self-checks for **China Journal of Econometrics** (CJoE), the Chin
 Use the existing marketplace from this repository or invoke a local copy of the whole plugin from the repository root:
 
 ```bash
-claude --plugin-dir ./China-Journal-of-Econometrics-Skills
+claude --plugin-dir ./journals/economics-business/China-Journal-of-Econometrics-Skills
 ```
 
 With a skill-aware client, open [cjoe-workflow](skills/cjoe-workflow/SKILL.md) first. Keep `skills/` and `resources/` together; copying a single skill without its references breaks local links. Try a fictional request: “The study has a variance bound and a monthly forecast. I want to check whether revised indicators were available at the forecast origin.” The first stop is `cjoe-forecast-validation`, not a proof review.

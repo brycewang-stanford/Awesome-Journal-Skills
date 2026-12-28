@@ -144,7 +144,7 @@ Review phase and after:
 The pack ships as a Claude Code plugin. From this repository:
 
 ```bash
-claude plugin marketplace add ./WSDM-Skills
+claude plugin marketplace add ./journals/computer-science/WSDM-Skills
 claude plugin install wsdm-skills
 ```
 

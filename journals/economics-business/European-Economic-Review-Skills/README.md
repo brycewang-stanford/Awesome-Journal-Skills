@@ -15,7 +15,7 @@ Twelve agent skills for manuscripts targeted at **European Economic Review (EER)
 ## Quick Start
 
 ```
-/plugin marketplace add ./European-Economic-Review-Skills
+/plugin marketplace add ./journals/economics-business/European-Economic-Review-Skills
 /plugin install eer-skills
 ```
 

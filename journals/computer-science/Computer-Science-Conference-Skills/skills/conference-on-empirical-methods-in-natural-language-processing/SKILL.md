@@ -38,7 +38,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Use this profile only when the manuscript's central contribution is genuinely in empirical NLP
   and the author can say why EMNLP reviewers are the primary audience, not merely a convenient
   deadline.
-- Closest roster neighbors to compare before final routing: `annual-meeting-of-the-association-for-computational-linguistics` (ACL), `north-american-chapter-of-the-association-for-computational-linguistics` (NAACL), `european-chapter-of-the-association-for-computational-linguistics` (EACL). Break ties by contribution type, evidence shape, reviewer community,
+- Closest roster neighbors to compare before final routing: `annual-meeting-of-the-association-for-computational-linguistics` (ACL), `naacl-conference` (NAACL), `eacl-conference` (EACL). Break ties by contribution type, evidence shape, reviewer community,
   and the current official CFP from 2027.emnlp.org once it is out.
 
 ## EMNLP-specific routing detail

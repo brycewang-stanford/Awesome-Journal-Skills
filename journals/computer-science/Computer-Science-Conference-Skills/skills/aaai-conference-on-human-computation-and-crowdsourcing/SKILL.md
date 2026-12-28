@@ -103,7 +103,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-Better fit elsewhere: `acm-chi-conference-on-human-factors-in-computing-systems` or `acm-conference-on-computer-supported-cooperative-work-and-social-computing` for user or collaboration studies, `acm-conference-on-intelligent-user-interfaces` for an AI-infused interface, and `aaai-conference-on-artificial-intelligence` when the algorithm is the result.
+Better fit elsewhere: `acm-chi-conference-on-human-factors-in-computing-systems` or `acm-cscw` for user or collaboration studies, `acm-conference-on-intelligent-user-interfaces` for an AI-infused interface, and `aaai-conference-on-artificial-intelligence` when the algorithm is the result.
 
 Right topic but not yet a full paper: HCOMP's own non-archival talks (1,500 words), posters, and demos, which leave a later journal submission open.
 

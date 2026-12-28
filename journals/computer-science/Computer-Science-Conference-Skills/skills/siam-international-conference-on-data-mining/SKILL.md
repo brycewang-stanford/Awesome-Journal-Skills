@@ -100,7 +100,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 **Better fit elsewhere:** `acm-sigkdd-conference-on-knowledge-discovery-and-data-mining` for deployed or large-scale applied work, `ieee-international-conference-on-data-mining` for mining methods without the mathematical emphasis, `artificial-intelligence-and-statistics` for statistical learning. None is an easier route.
 
-**If the paper misses SDM's bar:** `european-conference-on-machine-learning-and-principles-and-practice-of-knowledge-discovery` or `acm-international-conference-on-information-and-knowledge-management` for a broader audience, or `international-conference-on-discovery-science` for scientific-discovery work.
+**If the paper misses SDM's bar:** `ecml-pkdd-conference` or `acm-cikm` for a broader audience, or `international-conference-on-discovery-science` for scientific-discovery work.
 
 ## Output format
 

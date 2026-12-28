@@ -13,7 +13,7 @@
 > **Sibling-journal guard.** *Operations Research* is **not** *Management Science*, *Mathematics of
 > Operations Research*, *Manufacturing & Service Operations Management* (M&SOM), *INFORMS Journal on
 > Computing*, *Operations Research Letters*, or *Mathematical Programming*. Several famous "OR" results
-> live in those venues; the [Omitted](#omitted-for-lack-of-full-verification-do-not-attribute-to-operations-research)
+> live in those venues; the [Omitted](#omitted-for-lack-of-full-verification-do-not-attribute-to-operations-research-without-re-checking)
 > section records the traps checked and rejected. INFORMS publishes several of these siblings, so a
 > `10.1287/...` DOI alone does **not** prove *Operations Research* — confirm the `opre` stem.
 >

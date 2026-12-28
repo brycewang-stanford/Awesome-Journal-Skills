@@ -20,7 +20,7 @@
 ## 快速开始
 
 ```text
-/plugin marketplace add ./Journal-of-Economic-Behavior-and-Organization-Skills
+/plugin marketplace add ./journals/economics-business/Journal-of-Economic-Behavior-and-Organization-Skills
 /plugin install jebo-skills
 ```
 

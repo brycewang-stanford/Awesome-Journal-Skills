@@ -32,7 +32,7 @@ Guidelines 与 Editorial Board 页；DCAS 背书；以及 JEEA Zenodo 社区。�
 **作为 Claude Code 插件** —— 将 marketplace 指向本目录并启用插件：
 
 ```
-/plugin marketplace add ./Journal-of-the-European-Economic-Association-Skills
+/plugin marketplace add ./journals/economics-business/Journal-of-the-European-Economic-Association-Skills
 /plugin install jeea-skills
 ```
 

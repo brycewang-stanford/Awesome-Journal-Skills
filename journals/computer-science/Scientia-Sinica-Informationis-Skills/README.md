@@ -63,7 +63,7 @@
 
 ```bash
 # 在仓库克隆中
-claude plugin marketplace add ./Scientia-Sinica-Informationis-Skills
+claude plugin marketplace add ./journals/computer-science/Scientia-Sinica-Informationis-Skills
 claude plugin install ssi-skills
 ```
 

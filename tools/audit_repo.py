@@ -98,6 +98,13 @@ LINK_RE = re.compile(
     r"|<img\s+[^>]*src=[\"']([^\"']+)[\"']",
     re.IGNORECASE,
 )
+# A folder given to Claude Code, relative to the root of a clone, and a page of this repository.
+LOCAL_PLUGIN_RE = re.compile(r"(?:marketplace add|--plugin-dir)\s+\./([\w./-]*\w)")
+OWN_PAGE_RE = re.compile(
+    r"github\.com/" + OWN_ACCOUNT + r"/awesome-journal-skills/(?:blob|tree)/main/([^\s)\"'`<>#?]*[^\s)\"'`<>#?.,;:])",
+    re.IGNORECASE)
+# Codex, among others, drops a skill whose name is longer.
+MAX_SKILL_NAME = 64
 FENCE_RE = re.compile(r"^\s*(```|~~~)")
 INLINE_CODE_RE = re.compile(r"`[^`]*`")
 FRONTMATTER_KEY_RE = re.compile(r"^([A-Za-z0-9_-]+):", re.MULTILINE)
@@ -503,6 +510,9 @@ def check_skill_frontmatter(errors: list[str]) -> None:
         if name_match:
             name = name_match.group(1).strip()
             first_party_names.setdefault(name, []).append(path)
+            if len(name) > MAX_SKILL_NAME:
+                errors.append(f"{rel(path)}: name has {len(name)} characters; some agents drop a skill "
+                              f"over {MAX_SKILL_NAME}. Shorten it and keep the venue's id in venue_lib.VENUE_IDS")
             if name != path.parent.name:
                 errors.append(
                     f"{rel(path)}: frontmatter name {name!r} != folder {path.parent.name!r}"
@@ -638,6 +648,52 @@ def check_markdown_links(errors: list[str]) -> None:
                     continue
                 if not resolved.exists():
                     errors.append(f"{rel(path)}:{lineno}: broken local link {target!r}")
+
+
+def heading_anchors(text: str) -> set[str]:
+    """The anchors GitHub gives a file's headings, and the ids written in its HTML."""
+    anchors = set(re.findall(r"\b(?:id|name)=[\"']([^\"']+)[\"']", text))
+    seen: dict[str, int] = {}
+    in_fence = False
+    for line in text.splitlines():
+        if FENCE_RE.match(line):
+            in_fence = not in_fence
+        heading = None if in_fence else re.match(r"#{1,6}\s+(.*?)\s*#*$", line)
+        if heading:
+            words = re.sub(r"!?\[([^\]]*)\]\([^)]*\)", r"\1", heading[1]).lower()
+            words = re.sub(r"(?<!\w)(_+)(\S(?:.*?\S)?)\1(?!\w)", r"\2", words)       # _emphasis_
+            slug = re.sub(r"[^\w\- ]", "", words).replace(" ", "-")
+            anchors.add(f"{slug}-{seen[slug]}" if slug in seen else slug)
+            seen[slug] = seen.get(slug, 0) + 1
+    return anchors
+
+
+def stale_references(text: str) -> list[tuple[int, str]]:
+    """(line, problem) for what a move or a renamed heading leaves behind and no link check reads:
+    a folder in an install command, the address of a page of this repository, an in-page anchor."""
+    found = []
+    for lineno, line in enumerate(text.splitlines(), 1):
+        for folder in LOCAL_PLUGIN_RE.findall(line):
+            if not (ROOT / folder).is_dir():
+                found.append((lineno, f"install command names ./{folder}, which is not in the repository"))
+        for page in OWN_PAGE_RE.findall(line):
+            if not (ROOT / urllib.parse.unquote(page)).exists():
+                found.append((lineno, f"links to {page} on GitHub, which is not in the repository"))
+    anchors = heading_anchors(text)
+    for lineno, line in iter_markdown_link_lines(text):
+        for match in LINK_RE.finditer(line):
+            target = next(group for group in match.groups() if group)
+            if target.startswith("#") and urllib.parse.unquote(target[1:]) not in anchors:
+                found.append((lineno, f"no heading for the link {target}"))
+    return found
+
+
+def check_stale_references(errors: list[str]) -> None:
+    for path in markdown_files_to_check():
+        if path.name == "CHANGELOG.md":           # history keeps the paths of its day
+            continue
+        for lineno, problem in stale_references(path.read_text(encoding="utf-8", errors="replace")):
+            errors.append(f"{rel(path)}:{lineno}: {problem}")
 
 
 def check_own_repo_urls(errors: list[str]) -> None:
@@ -891,6 +947,7 @@ def main() -> int:
     check_showcase(errors)
     check_hero_assets(errors)
     check_markdown_links(errors)
+    check_stale_references(errors)
     check_own_repo_urls(errors)
 
     if errors:

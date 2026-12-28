@@ -12,7 +12,7 @@
 
 针对 **154 本英文主流自然科学 / 临床医学 / 物理科学 / 形式科学期刊** 的一套 agent skill：覆盖三大通刊（Nature、Science、PNAS）、Cell Press 与 Nature 子刊家族、APS Physical Review 家族、ACS / RSC / Wiley 化学旗舰、四大综合医学刊与各临床学会旗舰，以及顶尖数学期刊。
 
-这是 [`English-SocialScience-Journal-Skills`](../../economics-business/English-SocialScience-Journal-Skills/)（英文经管 100 刊）的自然科学姊妹包，与之互补。延续姊妹包的设计：**每本期刊一个自包含的“选刊定位 + 写作风格”skill**，外加一个 `en-natsci-journal-workflow` 路由 skill。每个期刊 skill 回答四个问题：稿件是否对口、应如何重新框定、本刊要求什么方法与证据、投稿前必须重新核对哪些官方要求。
+这是 [`English-SocialScience-Journal-Skills`](https://github.com/brycewang-stanford/Awesome-Journal-Skills/tree/main/journals/economics-business/English-SocialScience-Journal-Skills)（英文经管 100 刊）的自然科学姊妹包，与之互补。延续姊妹包的设计：**每本期刊一个自包含的“选刊定位 + 写作风格”skill**，外加一个 `en-natsci-journal-workflow` 路由 skill。每个期刊 skill 回答四个问题：稿件是否对口、应如何重新框定、本刊要求什么方法与证据、投稿前必须重新核对哪些官方要求。
 
 父仓库中已有 first-party 深度包的旗舰刊（Science、Cell、PNAS、NEJM、The Lancet）与第三方 Nature 包，在本包中同样以“快速选刊卡”形式收录——与 `american-economic-review` 同时出现在深度包和经管 breadth 包中的处理完全一致。
 

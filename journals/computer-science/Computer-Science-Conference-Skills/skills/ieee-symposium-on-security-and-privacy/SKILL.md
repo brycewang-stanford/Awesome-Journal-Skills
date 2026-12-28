@@ -99,7 +99,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper fits better elsewhere: `privacy-enhancing-technologies-symposium` when privacy is the core, `acm-conference-on-security-and-privacy-in-wireless-and-mobile-networks` for wireless and mobile security. `usenix-security-symposium`, `acm-conference-on-computer-and-communications-security`, and `network-and-distributed-system-security-symposium` are peers with a comparable bar: send them a revised paper that answers the S&P reviews, not the rejected version unchanged.
+If the paper fits better elsewhere: `privacy-enhancing-technologies-symposium` when privacy is the core, `acm-wisec` for wireless and mobile security. `usenix-security-symposium`, `acm-conference-on-computer-and-communications-security`, and `network-and-distributed-system-security-symposium` are peers with a comparable bar: send them a revised paper that answers the S&P reviews, not the rejected version unchanged.
 
 Broader options for solid work with a smaller advance: `european-symposium-on-research-in-computer-security`, `annual-computer-security-applications-conference` for applied results, and `acm-asia-conference-on-computer-and-communications-security`.
 

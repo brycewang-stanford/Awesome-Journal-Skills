@@ -25,7 +25,7 @@ Materials and Methods**；**强制性**的数据/代码存放政策（含原始�
 格式不作硬性要求**。
 
 > ⚠️ **PNAS Nexus ≠ 旗舰刊 PNAS。** 若你要投的是 *Proceedings of the National Academy of Sciences*
-> （带 Direct/Contributed 通道的混合式旗舰刊），请改用姊妹包 [PNAS-Skills](../PNAS-Skills/)。两刊的主编、
+> （带 Direct/Contributed 通道的混合式旗舰刊），请改用姊妹包 [PNAS-Skills](https://github.com/brycewang-stanford/Awesome-Journal-Skills/tree/main/journals/multidisciplinary/PNAS-Skills)。两刊的主编、
 > 商业模式、投稿流程、篇幅规则与参考文献风格都不同——切勿混用其事实。
 
 ---
@@ -138,7 +138,7 @@ pnasnexus-rebuttal       （评审之后）
 
 ## 与旗舰刊 PNAS 的差异
 
-| 维度           | PNAS Nexus                                   | 旗舰刊 PNAS（[PNAS-Skills](../PNAS-Skills/)） |
+| 维度           | PNAS Nexus                                   | 旗舰刊 PNAS（[PNAS-Skills](https://github.com/brycewang-stanford/Awesome-Journal-Skills/tree/main/journals/multidisciplinary/PNAS-Skills)） |
 |----------------|----------------------------------------------|-----------------------------------------------|
 | 出版方         | **牛津大学出版社**（代表 NAS）                | NAS / PNAS                                     |
 | 获取模式       | **完全金色 OA + APC**                         | 混合（订阅 + 可选 OA）                         |
@@ -148,7 +148,7 @@ pnasnexus-rebuttal       （评审之后）
 | 篇幅           | **以页数计**、按类型（6 页 / 上限 12 页）     | 页数/字符预算                                  |
 | 参考文献       | **投稿时任何可读风格**                        | 投稿即须编号、按出现顺序                       |
 
-旗舰刊 PNAS 请见姊妹包 [PNAS-Skills](../PNAS-Skills/)。
+旗舰刊 PNAS 请见姊妹包 [PNAS-Skills](https://github.com/brycewang-stanford/Awesome-Journal-Skills/tree/main/journals/multidisciplinary/PNAS-Skills)。
 
 ---
 

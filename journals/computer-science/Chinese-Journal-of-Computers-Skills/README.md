@@ -63,7 +63,7 @@ CCF 期刊分级目录；完整记录（含官网未写明的项目）见
 
 ```bash
 # 在仓库克隆目录下
-claude plugin marketplace add ./Chinese-Journal-of-Computers-Skills
+claude plugin marketplace add ./journals/computer-science/Chinese-Journal-of-Computers-Skills
 claude plugin install cjc-skills
 ```
 

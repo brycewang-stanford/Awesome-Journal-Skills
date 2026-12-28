@@ -85,7 +85,7 @@ Special Interest Group on Data Communication）的旗舰会议**，是计算机�
 
 ```bash
 # 从仓库克隆目录执行
-claude plugin marketplace add ./SIGCOMM-Skills
+claude plugin marketplace add ./journals/computer-science/SIGCOMM-Skills
 claude plugin install sigcomm-skills
 ```
 

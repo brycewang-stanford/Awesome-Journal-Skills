@@ -24,7 +24,7 @@ Twelve agent skills for manuscripts targeted at **Journal of the Association for
 ## Quick Start
 
 ```text
-/plugin marketplace add ./Journal-of-the-Association-for-Information-Systems-Skills
+/plugin marketplace add ./journals/economics-business/Journal-of-the-Association-for-Information-Systems-Skills
 /plugin install jais-skills
 ```
 

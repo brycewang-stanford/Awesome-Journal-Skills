@@ -73,7 +73,7 @@ assisted desk reject rubric、SIGCHI 的 accessibility 与 video 作者指南，
 
 ```bash
 # 在仓库克隆目录下
-claude plugin marketplace add ./CHI-Skills
+claude plugin marketplace add ./journals/computer-science/CHI-Skills
 claude plugin install chi-skills
 ```
 

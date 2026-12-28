@@ -38,7 +38,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 ## Close-neighbor routing guardrail
 
 - Use this profile only when the research question is about the Web itself: its infrastructure, content, users, or economy.
-- Closest neighbors to compare: `acm-sigir-conference-on-research-and-development-in-information-retrieval` (SIGIR), `acm-sigkdd-conference-on-knowledge-discovery-and-data-mining` (KDD), `acm-international-conference-on-web-search-and-data-mining` (WSDM), `acm-international-conference-on-information-and-knowledge-management` (CIKM).
+- Closest neighbors to compare: `acm-sigir` (SIGIR), `acm-sigkdd-conference-on-knowledge-discovery-and-data-mining` (KDD), `acm-international-conference-on-web-search-and-data-mining` (WSDM), `acm-cikm` (CIKM).
 
 ## Method & evidence bar
 
@@ -89,8 +89,8 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-- **Better fit elsewhere:** `acm-sigir-conference-on-research-and-development-in-information-retrieval` or `acm-international-conference-on-web-search-and-data-mining` for search and recommendation methods, `acm-sigkdd-conference-on-knowledge-discovery-and-data-mining` for mining methods, a general ML venue when the Web is only the source of the data. All are competitive, so change venue for fit alone.
-- **Web question, smaller result:** a WWW short paper (a choice made before submission, since the 2027 short deadline fell before the long-paper reviews came out), `acm-international-conference-on-information-and-knowledge-management` (CIKM), or, outside this bundle, ICWSM for social-media studies and ACM Web Science for interdisciplinary ones.
+- **Better fit elsewhere:** `acm-sigir` or `acm-international-conference-on-web-search-and-data-mining` for search and recommendation methods, `acm-sigkdd-conference-on-knowledge-discovery-and-data-mining` for mining methods, a general ML venue when the Web is only the source of the data. All are competitive, so change venue for fit alone.
+- **Web question, smaller result:** a WWW short paper (a choice made before submission, since the 2027 short deadline fell before the long-paper reviews came out), `acm-cikm` (CIKM), or, outside this bundle, ICWSM for social-media studies and ACM Web Science for interdisciplinary ones.
 
 ## Output format
 

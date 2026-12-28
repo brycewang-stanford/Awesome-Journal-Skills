@@ -73,7 +73,7 @@ Call for Papers（2026 年 12 月为 Cycle 2 修订）、'27 Preliminary Call fo
 
 ```bash
 # 在仓库克隆中执行
-claude plugin marketplace add ./USENIX-Security-Skills
+claude plugin marketplace add ./journals/computer-science/USENIX-Security-Skills
 claude plugin install usenix-security-skills
 ```
 

@@ -132,7 +132,7 @@ The pack ships as a Claude Code plugin. From this repository:
 
 ```bash
 # add the marketplace rooted at this directory, then install the plugin
-claude plugin marketplace add ./KDD-Skills
+claude plugin marketplace add ./journals/computer-science/KDD-Skills
 claude plugin install kdd-skills
 ```
 

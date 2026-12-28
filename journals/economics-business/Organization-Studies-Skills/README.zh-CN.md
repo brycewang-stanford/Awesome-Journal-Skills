@@ -21,7 +21,7 @@
 ## 快速开始
 
 ```text
-/plugin marketplace add ./Organization-Studies-Skills
+/plugin marketplace add ./journals/economics-business/Organization-Studies-Skills
 /plugin install organization-studies-skills
 ```
 

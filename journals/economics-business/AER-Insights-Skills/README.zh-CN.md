@@ -38,7 +38,7 @@ AER: Insights 是美国经济学会（AEA）于 **2019 年** 创办的期刊，�
 **作为 Claude Code 插件** —— 将插件市场指向本目录并启用插件：
 
 ```
-/plugin marketplace add ./AER-Insights-Skills
+/plugin marketplace add ./journals/economics-business/AER-Insights-Skills
 /plugin install aer-insights-skills
 ```
 

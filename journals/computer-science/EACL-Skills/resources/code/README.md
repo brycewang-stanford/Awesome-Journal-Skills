@@ -23,7 +23,7 @@ before the ARR deadline — never on deadline night, because after an edition's 
 cycle there is no later one to absorb a surprise:
 
 ```bash
-python3 ../../../shared-resources/ml-conference-methods/code/check_repro_package.py /path/to/anonymous-supplement
+python3 ../shared/ml-conference-methods/code/check_repro_package.py /path/to/anonymous-supplement
 ```
 
 The checker only catches mechanical problems (missing entry points, unreadable archives). A

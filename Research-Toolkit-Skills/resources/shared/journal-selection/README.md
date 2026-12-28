@@ -18,7 +18,7 @@ ranked, reasoned shortlist across the whole repository. Complements the per-jour
 | [`scope-postings.tsv`](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/shared-resources/journal-selection/scope-postings.tsv) | The retrieval index behind the matcher: the same ranked vocabulary, 900 terms deep, inverted. Generated; not meant to be read. |
 | [`topic-postings.tsv`](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/shared-resources/journal-selection/topic-postings.tsv) | The **second** retrieval index, in the register a query is actually in: what each venue *publishes about*, derived from the titles of its own articles rather than from prose about how to submit to it. Same shape, same weighting, merged at match time. Generated over the network by [`tools/fetch_venue_topics.py`](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/tools/fetch_venue_topics.py); not meant to be read. |
 | [`venue-sources.tsv`](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/shared-resources/journal-selection/venue-sources.tsv) | Which bibliographic source each venue was resolved to, and by which rule. This one **is** meant to be read: a wrong resolution does not degrade the ranking, it fills a venue's vocabulary with another venue's subjects, so every mapping is a reviewable line with its ISSN or DBLP stream key next to it. |
-| [`ladder.tsv`](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/shared-resources/journal-selection/ladder.tsv) | **1,444 adjacency edges** for the resubmission ladder: which venues each pack names as siblings or alternatives, with a mention count and a same-discipline flag. Candidate adjacency, not a ranking. |
+| [`ladder.tsv`](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/shared-resources/journal-selection/ladder.tsv) | **1,400 adjacency edges** for the resubmission ladder: which venues each pack names as siblings or alternatives, with a mention count and a same-discipline flag. Candidate adjacency, not a ranking. |
 | [`discipline-adjacency.tsv`](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/shared-resources/journal-selection/discipline-adjacency.tsv) | Which disciplines routinely stand in for one another, collapsed from the venue graph. Widens the matcher's discipline prior so a finance paper still reaches general economics. A pair needs at least three edges to be listed; disciplines without one, `economics/labor` among them, have no row and are not widened. |
 | [`eval/`](eval/README.md) | A 1,745-paper gold set, split into a tuning half and a held-out half, and a harness that scores the candidate-generation step — so an index regression shows up as a failing number rather than a quietly worse recommendation. |
 
@@ -50,26 +50,25 @@ the true venue was not retrieved at any depth for one gold paper in seven.
 
 `topic-postings.tsv` supplies the missing register. For each venue it holds a ranked
 TF-IDF vocabulary over the titles of articles the venue actually published, harvested
-from Crossref (journals) and DBLP (conference series). The two files have the same
+from Crossref (journals), DBLP (conference series) and, for Chinese journals, their issue
+lists. The two files have the same
 shape, are weighted the same way, and are merged at match time; document frequency is
 computed **per file**, because a term's rarity among published titles is a different
 measurement from its rarity among editorial prose.
 
 Three things follow that a reader should hold on to:
 
-- **Not every venue has one.** As committed, the subject vocabulary reaches 586 of the
-  740 venues — 98% of the international journals, 85% of the conference series, and only
-  **8** of the 128 Chinese-language journals. That last figure is a measurement, not a
-  shrug: 76 of those journals state an ISSN in their own pack, and on 2026-12-27 Crossref
-  knew 11 of them. Two of the 11 (《科学学研究》 and 《当代经济科学》) led to
-  another publisher's articles registered under the journal's ISSN, and are refused.
-  Closing that gap means reading the journals' own sites, which is a different tool.
-  Resolution is exact or it does not happen, so those venues compete on prose alone against neighbours that have both, which is a
-  real asymmetry in the ranking, and it costs them places: for the 40 held-out gold
-  papers whose true venue has no subject vocabulary, R@10 is 35.0% with
-  `topic-postings.tsv` loaded and 50.0% on the prose alone (measured 2026-12-28).
-  `tools/match_venues.py` marks such a candidate with `°`, and adds a warning once about
-  a third of the shortlist is marked, rather than letting the gap pass as a fit judgement.
+- **Not every venue has one.** The subject vocabulary reaches 703 of the 740 venues: 437 of
+  the 442 international journals, 144 of the 170 conferences and 125 of the 128
+  Chinese-language journals. Crossref knew only 11 of the 76 Chinese journals that state an
+  ISSN (2026-12-27), and two of those led to another publisher's articles, so their titles
+  come from the journals' own issue lists or, where a site could not be read, from a public
+  literature platform (`tools/site_topics.py`; `venue-sources.tsv` names the page used for
+  each). Three Chinese journals had too few readable titles: 《中国农村经济》, 《国际经贸探索》
+  and 《现代经济探讨》. Venues without a subject vocabulary compete on prose alone against
+  neighbours that have both, which costs them places. `tools/match_venues.py` marks such a
+  candidate with `°`, and adds a warning once about a third of the shortlist is marked,
+  rather than letting the gap pass as a fit judgement.
 - **The harvest is a maintainer step, not a CI step.** It needs the network; its output
   is committed and CI only checks that the committed file still describes the current
   venue ordering.

@@ -34,8 +34,8 @@ Free sources only, by venue type
 measurement, not an assumption: 76 of the 127 then indexed state an ISSN in their own pack, and on
 2026-12-27 Crossref's journal endpoint knew 11 of them. Two of the 11 led to another
 publisher's articles (see ``_FOREIGN_ISSN_PUBLISHERS``). The rest do not deposit
-article-level DOIs, and DBLP does not index them. Closing the gap means reading the journals' own sites (magtech, SUFE,
-CNKI-hosted, and several bespoke platforms), which is a different tool from this one.
+article-level DOIs, and DBLP does not index them. Their vocabularies come from the journals'
+own issue lists instead: ``site_topics.py``, provider ``site``. No pass of this tool touches them.
 
 Resolution is exact or it does not happen
 -----------------------------------------

@@ -9,12 +9,12 @@ kits so packs do not carry diverging copies.
 
 ## Shared kits
 
-- [`../../../shared-resources/ml-conference-methods/reproducibility-artifact-checklist.md`](../shared/ml-conference-methods/reproducibility-artifact-checklist.md)
+- [`../shared/ml-conference-methods/reproducibility-artifact-checklist.md`](../shared/ml-conference-methods/reproducibility-artifact-checklist.md)
   — anonymous-review and public-release checks that transfer to any SE replication package.
-- [`../../../shared-resources/ml-conference-methods/code/check_repro_package.py`](../shared/ml-conference-methods/code/check_repro_package.py)
+- [`../shared/ml-conference-methods/code/check_repro_package.py`](../shared/ml-conference-methods/code/check_repro_package.py)
   — dependency-free smoke checker for package layout.
-- [`../../../shared-resources/submission-readiness/readiness-checklist.md`](../shared/submission-readiness/readiness-checklist.md)
-  and [`../../../shared-resources/submission-readiness/response-to-referees.md`](../shared/submission-readiness/response-to-referees.md)
+- [`../shared/submission-readiness/readiness-checklist.md`](../shared/submission-readiness/readiness-checklist.md)
+  and [`../shared/submission-readiness/response-to-referees.md`](../shared/submission-readiness/response-to-referees.md)
   — generic pre-submission and response scaffolding; adapt the latter to the ASE rebuttal and the
   revision-round summary-of-changes in
   [`../../skills/ase-author-response/SKILL.md`](../../skills/ase-author-response/SKILL.md).
@@ -23,7 +23,7 @@ kits so packs do not carry diverging copies.
 
 ```bash
 # Smoke-check the anonymized artifact before the HotCRP upload
-python3 ../../../shared-resources/ml-conference-methods/code/check_repro_package.py \
+python3 ../shared/ml-conference-methods/code/check_repro_package.py \
   /path/to/ase-artifact-staging
 ```
 

@@ -109,11 +109,10 @@ def warnings_for(hits, discipline: str | None, matcher=None) -> list[str]:
         if len(prose_only) >= max(1, int(PROSE_ONLY_SHARE * len(hits))):
             out.append(
                 f"⚠ Uneven evidence: {len(prose_only)} of {len(hits)} candidates "
-                "(marked °) were searched over their pack's prose only. No "
-                "bibliographic source could be resolved for them, so the subject "
+                "(marked °) were searched over their pack's prose only. No list of "
+                "their published titles could be resolved, so the subject "
                 "vocabulary — what the venue actually publishes about — is missing on "
-                "one side of this comparison. It is mostly Chinese-language journals "
-                "that neither Crossref nor DBLP indexes. Their absence from the top of "
+                "one side of this comparison. Their absence from the top of "
                 "the list is weak evidence about fit; read them before ruling them out.")
     return out
 

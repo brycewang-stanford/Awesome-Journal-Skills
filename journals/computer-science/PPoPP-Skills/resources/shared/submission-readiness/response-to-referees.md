@@ -39,7 +39,7 @@ simulated-referee (rehearse the attack)  →  fix via the pack skills + executio
    skill + execution bridge — e.g. *"R1: TWFE under staggered adoption → re-estimated with
    `callaway_santanna`; added `bacon_decomposition` (new Table IA.4); effect now 3.1pp."*
    The number in the reply must be one you actually computed (see
-   [`../empirical-methods/execution-with-mcp.md`](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/shared-resources/empirical-methods/execution-with-mcp.md)).
+   [`execution-with-mcp.md`](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/shared-resources/empirical-methods/execution-with-mcp.md)).
 5. **Write the letter.** Quote each comment verbatim, then respond directly beneath it;
    point to the exact location of every change. Respectful, specific, complete.
 6. **Summarize the changes** in a short table the editor can scan.

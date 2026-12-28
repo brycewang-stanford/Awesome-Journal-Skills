@@ -92,7 +92,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-Better fit elsewhere: general data-mining or ML methods go to `european-conference-on-machine-learning-and-principles-and-practice-of-knowledge-discovery` or `ieee-international-conference-on-data-mining`, and knowledge acquisition to `international-conference-on-knowledge-capture`. The two data-mining venues are larger and more competitive, so they are not fallbacks. For work that is not ready, the 2026 edition offered 2-page late-breaking abstracts with a poster slot; a workshop at a larger venue is the other option.
+Better fit elsewhere: general data-mining or ML methods go to `ecml-pkdd-conference` or `ieee-international-conference-on-data-mining`, and knowledge acquisition to `international-conference-on-knowledge-capture`. The two data-mining venues are larger and more competitive, so they are not fallbacks. For work that is not ready, the 2026 edition offered 2-page late-breaking abstracts with a poster slot; a workshop at a larger venue is the other option.
 
 ## Output format
 

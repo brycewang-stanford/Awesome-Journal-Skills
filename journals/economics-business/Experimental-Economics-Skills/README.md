@@ -24,7 +24,7 @@ Twelve agent skills for manuscripts targeted at **Experimental Economics (Experi
 ## Quick Start
 
 ```text
-/plugin marketplace add ./Experimental-Economics-Skills
+/plugin marketplace add ./journals/economics-business/Experimental-Economics-Skills
 /plugin install experimental-economics-skills
 ```
 

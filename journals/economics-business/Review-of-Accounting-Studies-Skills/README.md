@@ -24,7 +24,7 @@ Twelve agent skills for manuscripts targeted at **Review of Accounting Studies (
 ## Quick Start
 
 ```text
-/plugin marketplace add ./Review-of-Accounting-Studies-Skills
+/plugin marketplace add ./journals/economics-business/Review-of-Accounting-Studies-Skills
 /plugin install review-of-accounting-studies-skills
 ```
 

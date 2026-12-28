@@ -70,7 +70,7 @@ Machine 快照读取（快照日期见 source map），再与官方在线页面�
 
 ```bash
 # 在仓库克隆目录中
-claude plugin marketplace add ./ICRA-Skills
+claude plugin marketplace add ./journals/computer-science/ICRA-Skills
 claude plugin install icra-skills
 ```
 

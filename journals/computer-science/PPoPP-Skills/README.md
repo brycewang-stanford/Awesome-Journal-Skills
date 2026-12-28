@@ -87,7 +87,7 @@ manifest):
 
 ```bash
 # From a clone of the repository
-claude plugin marketplace add ./PPoPP-Skills
+claude plugin marketplace add ./journals/computer-science/PPoPP-Skills
 claude plugin install ppopp-skills
 ```
 

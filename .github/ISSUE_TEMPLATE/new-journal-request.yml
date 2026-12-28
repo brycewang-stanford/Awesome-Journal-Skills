@@ -32,7 +32,7 @@ body:
     id: why
     attributes:
       label: 为什么值得收录 · Why this venue matters
-      description: 学科地位、目标作者群、与现有 195 个 pack 的差异 · Standing, audience, gap vs existing packs
+      description: 学科地位、目标作者群、与现有 pack 的差异 · Standing, audience, gap vs existing packs
     validations:
       required: true
   - type: checkboxes

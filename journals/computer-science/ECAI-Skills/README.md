@@ -97,7 +97,7 @@ manifest):
 
 ```bash
 # From a clone of the repository
-claude plugin marketplace add ./ECAI-Skills
+claude plugin marketplace add ./journals/computer-science/ECAI-Skills
 claude plugin install ecai-skills
 ```
 

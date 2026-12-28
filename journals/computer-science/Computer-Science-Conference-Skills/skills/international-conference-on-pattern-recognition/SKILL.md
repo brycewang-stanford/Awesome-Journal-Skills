@@ -100,7 +100,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-- **Better fit elsewhere:** `winter-conference-on-applications-of-computer-vision` or `british-machine-vision-conference` for vision, `ieee-international-conference-on-acoustics-speech-and-signal-processing` for signals, and ICDAR (no profile in this bundle) for document analysis.
+- **Better fit elsewhere:** `winter-conference-on-applications-of-computer-vision` or `british-machine-vision-conference` for vision, `ieee-icassp` for signals, and ICDAR (no profile in this bundle) for document analysis.
 - **Smaller-scope options:** if the evidence supports only one focused claim, recast it as an ICPR Short Paper; otherwise look at regional pattern-recognition meetings such as ACPR or CAIP (no profiles), or a workshop.
 
 ## Output format

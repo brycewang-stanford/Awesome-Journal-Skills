@@ -13,7 +13,7 @@
 > **Sibling-journal guard.** *Journal of Communication* is **not** *Communication Research*, *Human
 > Communication Research*, *Communication Theory*, *Communication Methods and Measures*, or *Journal of
 > Computer-Mediated Communication* — several of which are also ICA journals. Many famous "communication"
-> papers live in those venues; the [Omitted](#omitted-for-lack-of-full-verification-do-not-attribute-to-journal-of-communication)
+> papers live in those venues; the [Omitted](#omitted-for-lack-of-full-verification-do-not-attribute-to-journal-of-communication-without-re-checking)
 > section records the traps checked and rejected.
 >
 > **Rechecked 2026-12-28:** title, authors, volume, issue and pages of every paper below and in the omitted list, against

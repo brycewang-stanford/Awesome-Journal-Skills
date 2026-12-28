@@ -80,7 +80,7 @@ Arena 与 Malmömässan）已经举办，Springer 论文集各卷已出版。本
 ## 安装与使用
 
 本目录本身就是一个带 marketplace 清单的 Claude Code 插件。在仓库克隆内
-先执行 `claude plugin marketplace add ./ECCV-Skills`，再执行
+先执行 `claude plugin marketplace add ./journals/computer-science/ECCV-Skills`，再执行
 `claude plugin install eccv-skills` 即完成安装。
 
 不装插件也可以：每个 `skills/eccv-*/SKILL.md` 的 frontmatter 已声明触发

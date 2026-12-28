@@ -76,7 +76,7 @@ Xplore 交叉核对；完整记录（含 2027 届尚未公布的事项）见
 
 ```bash
 # 从仓库克隆处
-claude plugin marketplace add ./ASE-Skills
+claude plugin marketplace add ./journals/computer-science/ASE-Skills
 claude plugin install ase-skills
 ```
 

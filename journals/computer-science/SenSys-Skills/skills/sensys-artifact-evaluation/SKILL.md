@@ -73,7 +73,7 @@ Prove the package installs and runs from clean before an evaluator ever sees it:
 
 ```bash
 # Package hygiene (manifests, seeds, scripts) — see resources/code/README.md
-python3 ../../../shared-resources/ml-conference-methods/code/check_repro_package.py ./artifact
+python3 ../../resources/shared/ml-conference-methods/code/check_repro_package.py ./artifact
 # Then the SenSys-specific smoke: does the trace-replay reproduce a headline figure?
 cd artifact/analysis && ./reproduce_fig4.sh   # should regenerate Fig. 4 from traces/, no hardware
 ```

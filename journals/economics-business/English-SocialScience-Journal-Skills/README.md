@@ -12,7 +12,7 @@ English | [简体中文](README.zh-CN.md)
 
 An opinionated agent skill stack for the **100 mainstream English-language economics / finance / management / accounting / marketing / operations / information-systems journals** on the parent repository's roadmap — every economics "top-5", the finance "top-3", the AOM / SMS management elite, and the FT50 / UTD24 / ABS 4★ venues.
 
-This is the English-language sibling of [`Chinese-SocialScience-Journal-Skills`](../Chinese-SocialScience-Journal-Skills/). Like that bundle, it ships **one self-contained fit-and-house-style skill per journal**, plus `en-journal-workflow` for routing. Each journal skill helps answer: *is my manuscript on-target, how should it be framed, what method and evidence does this venue expect, and what official submission details must be re-checked?*
+This is the English-language sibling of [`Chinese-SocialScience-Journal-Skills`](https://github.com/brycewang-stanford/Awesome-Journal-Skills/tree/main/journals/economics-business/Chinese-SocialScience-Journal-Skills). Like that bundle, it ships **one self-contained fit-and-house-style skill per journal**, plus `en-journal-workflow` for routing. Each journal skill helps answer: *is my manuscript on-target, how should it be framed, what method and evidence does this venue expect, and what official submission details must be re-checked?*
 
 For the AEA flagship, a full lifecycle pack ships separately as `AER-skills` (the `aer-*` skills). The `american-economic-review` profile here is the quick fit layer that routes into it — exactly as the Chinese `economic-research` profile routes into the deep `Economic-Research-Journal-Skills` pack.
 

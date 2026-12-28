@@ -10,4 +10,4 @@ Each slot holds one real article. Authors, title, volume, issue and pages were c
 | information systems theory | Bostrom, Gupta and Thomas (2009), "A Meta-Theory for Understanding Information Systems Within Sociotechnical Systems," JMIS 26(1), 17–48. [doi:10.2753/MIS0742-1222260102](https://doi.org/10.2753/MIS0742-1222260102) | Citation verified 2026-12-27 | Read the paper before copying its design or quoting a result |
 | organizational technology | Lim, Stratopoulos and Wirjanto (2011), "Path Dependence of Dynamic Information Technology Capability: An Empirical Investigation," JMIS 28(3), 45–84. [doi:10.2753/MIS0742-1222280302](https://doi.org/10.2753/MIS0742-1222280302) | Citation verified 2026-12-27 | Read the paper before copying its design or quoting a result |
 
-Shared reviewer-objection reference: [`../../../shared-resources/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).
+Shared reviewer-objection reference: [`../shared/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).

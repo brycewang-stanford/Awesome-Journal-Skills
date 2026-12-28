@@ -137,7 +137,7 @@ The pack ships as a Claude Code plugin. From this repository:
 
 ```bash
 # add the marketplace rooted at this directory, then install the plugin
-claude plugin marketplace add ./ICDM-Skills
+claude plugin marketplace add ./journals/computer-science/ICDM-Skills
 claude plugin install icdm-skills
 ```
 

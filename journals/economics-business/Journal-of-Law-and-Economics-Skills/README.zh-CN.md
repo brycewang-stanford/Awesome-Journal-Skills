@@ -20,7 +20,7 @@
 ## 快速开始
 
 ```text
-/plugin marketplace add ./Journal-of-Law-and-Economics-Skills
+/plugin marketplace add ./journals/economics-business/Journal-of-Law-and-Economics-Skills
 /plugin install jle-skills
 ```
 

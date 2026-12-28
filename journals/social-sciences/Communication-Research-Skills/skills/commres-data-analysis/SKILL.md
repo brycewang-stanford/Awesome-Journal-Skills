@@ -62,7 +62,7 @@ Run the battery, don't just enumerate it. Full map:
 - **Exhibits:** `etable` / `did_summary_to_latex` from the handle — no retyped numbers.
 
 Keep the decisive checks in the body and the exhaustive battery in the supplement. See
-the executed chain in the [JF execution walkthrough](../../../../economics-business/Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md).
+the executed chain in the [JF execution walkthrough](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/journals/economics-business/Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md).
 ## Anti-patterns
 
 - Stars-only tables with no effect sizes, SDs, or intervals (an APA-reporting failure at CR)

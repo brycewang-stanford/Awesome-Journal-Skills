@@ -14,7 +14,7 @@ Twelve agent skills for manuscripts targeted at **The Review of Economics and St
 ## Quick Start
 
 ```
-/plugin marketplace add ./Review-of-Economics-and-Statistics-Skills
+/plugin marketplace add ./journals/economics-business/Review-of-Economics-and-Statistics-Skills
 /plugin install restat-skills
 ```
 

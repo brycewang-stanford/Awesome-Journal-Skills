@@ -102,7 +102,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 **Better fit elsewhere, not easier:** `international-conference-on-machine-learning`, `neural-information-processing-systems`, or `international-conference-on-learning-representations` when the result matters to machine learning at large, `international-conference-on-automated-machine-learning` for search and configuration, `conference-on-robot-learning` for learning on robots.
 
-**If the paper misses CoLLAs's bar:** `asian-conference-on-machine-learning` or `european-conference-on-machine-learning-and-principles-and-practice-of-knowledge-discovery` for a complete result, and the CoLLAs non-archival track or a continual-learning workshop for work in progress.
+**If the paper misses CoLLAs's bar:** `asian-conference-on-machine-learning` or `ecml-pkdd-conference` for a complete result, and the CoLLAs non-archival track or a continual-learning workshop for work in progress.
 
 ## Output format
 

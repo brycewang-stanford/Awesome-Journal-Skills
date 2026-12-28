@@ -26,7 +26,7 @@ Twelve agent skills for manuscripts targeted at the **Journal of International M
 ## Quick Start
 
 ```text
-/plugin marketplace add ./Journal-of-International-Marketing-Skills
+/plugin marketplace add ./journals/economics-business/Journal-of-International-Marketing-Skills
 /plugin install jim-skills
 ```
 

@@ -20,7 +20,7 @@
 ## 快速开始
 
 ```text
-/plugin marketplace add ./Review-of-Accounting-Studies-Skills
+/plugin marketplace add ./journals/economics-business/Review-of-Accounting-Studies-Skills
 /plugin install review-of-accounting-studies-skills
 ```
 

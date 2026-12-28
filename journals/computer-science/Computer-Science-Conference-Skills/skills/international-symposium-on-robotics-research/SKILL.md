@@ -99,7 +99,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 **Better fit elsewhere:** `international-symposium-on-experimental-robotics` when the experiments are the contribution, `conference-on-robot-learning` for learning, `robotics-science-and-systems` for a technical result that needs no wider agenda. CoRL and RSS are not easier.
 
-**If the paper misses ISRR's bar, or the next edition is too far off:** `ieee-international-conference-on-robotics-and-automation` or `ieee-rsj-international-conference-on-intelligent-robots-and-systems`, which are larger, broader, and annual.
+**If the paper misses ISRR's bar, or the next edition is too far off:** `ieee-international-conference-on-robotics-and-automation` or `ieee-rsj-iros`, which are larger, broader, and annual.
 
 ## Output format
 

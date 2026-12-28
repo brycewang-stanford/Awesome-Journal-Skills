@@ -83,7 +83,7 @@ MobiSys、MobiCom 或纯信号处理会议转投作者最常犯的错误：
 
 ```bash
 # 从仓库克隆处
-claude plugin marketplace add ./IPSN-Skills
+claude plugin marketplace add ./journals/computer-science/IPSN-Skills
 claude plugin install ipsn-skills
 ```
 

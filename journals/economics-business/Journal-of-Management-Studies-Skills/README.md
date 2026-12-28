@@ -24,7 +24,7 @@ Twelve agent skills for manuscripts targeted at **Journal of Management Studies 
 ## Quick Start
 
 ```text
-/plugin marketplace add ./Journal-of-Management-Studies-Skills
+/plugin marketplace add ./journals/economics-business/Journal-of-Management-Studies-Skills
 /plugin install jms-skills
 ```
 

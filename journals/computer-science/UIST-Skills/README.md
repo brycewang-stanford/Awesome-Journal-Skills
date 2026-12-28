@@ -78,7 +78,7 @@ marketplace manifest):
 
 ```bash
 # From a clone of the repository
-claude plugin marketplace add ./UIST-Skills
+claude plugin marketplace add ./journals/computer-science/UIST-Skills
 claude plugin install uist-skills
 ```
 

@@ -24,7 +24,7 @@ Twelve agent skills for manuscripts targeted at **Journal of Money, Credit and B
 ## Quick Start
 
 ```text
-/plugin marketplace add ./Journal-of-Money-Credit-and-Banking-Skills
+/plugin marketplace add ./journals/economics-business/Journal-of-Money-Credit-and-Banking-Skills
 /plugin install jmcb-skills
 ```
 

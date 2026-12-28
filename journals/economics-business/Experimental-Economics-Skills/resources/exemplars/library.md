@@ -10,4 +10,4 @@ Each article below was checked on 2026-12-28 against its DOI record, which the p
 | treatment contrast | Engel, "Dictator games: a meta study," 2011, 14(4): 583–610. [10.1007/s10683-011-9283-7](https://doi.org/10.1007/s10683-011-9283-7) | DOI record checked 2026-12-28 | Design positioning only; read the article before citing a result |
 | subject-pool design | Anderson et al., "Self-selection and variations in the laboratory measurement of other-regarding preferences across subject pools: evidence from one college student and two adult samples," 2013, 16(2): 170–189. [10.1007/s10683-012-9327-7](https://doi.org/10.1007/s10683-012-9327-7) | DOI record checked 2026-12-28 | Design positioning only; read the article before citing a result |
 
-Shared reviewer-objection reference: [`../../../shared-resources/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).
+Shared reviewer-objection reference: [`../shared/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).

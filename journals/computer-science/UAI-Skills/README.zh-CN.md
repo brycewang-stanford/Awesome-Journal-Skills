@@ -70,7 +70,7 @@ instructions、camera-ready instructions 与注册页面尚未发布，相关内
 
 ```bash
 # 在仓库克隆目录下
-claude plugin marketplace add ./UAI-Skills
+claude plugin marketplace add ./journals/computer-science/UAI-Skills
 claude plugin install uai-skills
 ```
 

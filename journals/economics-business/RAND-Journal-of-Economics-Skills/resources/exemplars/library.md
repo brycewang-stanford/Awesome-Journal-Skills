@@ -14,7 +14,7 @@
 > **Sibling-journal guard.** RJE is **not** the *Journal of Industrial Economics* (JIE), the *International
 > Journal of Industrial Organization* (IJIO), the *American Economic Journal: Microeconomics*, the *Journal
 > of Econometrics*, or the general-interest top-5 (AER, QJE, JPE, Econometrica, ReStud). Many famous "IO"
-> papers live in those venues; the [Omitted](#omitted-for-lack-of-full-verification-do-not-attribute-to-rje)
+> papers live in those venues; the [Omitted](#omitted-for-lack-of-full-verification-do-not-attribute-to-rje-without-re-checking)
 > section records the traps checked and rejected — several canonical demand and entry papers are in
 > Econometrica, JPE, or AER, **not** RJE.
 >
@@ -33,7 +33,7 @@ the RJE bar (see [`../../skills/rje-identification-strategy/SKILL.md`](../../ski
 [`../../skills/rje-contribution-framing/SKILL.md`](../../skills/rje-contribution-framing/SKILL.md), and
 [`../../skills/rje-writing-style/SKILL.md`](../../skills/rje-writing-style/SKILL.md)). For each, ask the
 self-check question before claiming your paper is "RJE-shaped." The cross-cutting design checks live in
-[`../../../shared-resources/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).
+[`../shared/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).
 
 ---
 

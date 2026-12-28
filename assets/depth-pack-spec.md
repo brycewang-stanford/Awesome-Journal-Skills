@@ -1,12 +1,12 @@
 # Depth-Pack Authoring Contract (single source of truth)
 
 This file is the **exact** standard for first-party journal **depth packs** in this
-repository (e.g. `Economic-Research-Journal-Skills/`). Every pack-builder agent MUST
+repository (e.g. `journals/economics-business/Economic-Research-Journal-Skills/`). Every pack-builder agent MUST
 follow it to the letter so all packs are structurally identical and only their
 expert content differs.
 
 Reference pack to imitate for tone/structure (read it first):
-`Economic-Research-Journal-Skills/` — its `skills/er-workflow/SKILL.md`,
+`journals/economics-business/Economic-Research-Journal-Skills/` — its `skills/er-workflow/SKILL.md`,
 `skills/er-identification/SKILL.md`, `skills/er-submission/SKILL.md`,
 `README.md`, `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json`.
 
@@ -30,7 +30,9 @@ Reference pack to imitate for tone/structure (read it first):
 
 ## 1. Per-pack identity (provided to you in the task)
 
-- `DIR`         — directory name, e.g. `Quarterly-Journal-of-Economics-Skills`
+- `DIR`         — directory, always under its discipline: `journals/<section>/<Pack>`, e.g.
+                  `journals/economics-business/Quarterly-Journal-of-Economics-Skills`
+                  (sections: `tools/sections.py`)
 - `PREFIX`      — skill prefix, e.g. `qje`
 - `PLUGIN`      — plugin name (lowercase-dashed), e.g. `qje-skills`
 - `TITLE`       — display title, e.g. `Quarterly Journal of Economics (QJE)`
@@ -174,8 +176,8 @@ the faithful Chinese mirror with `[English](README.md) | 简体中文`.
   "version": "0.1.0",
   "author": { "name": "Bryce Wang", "email": "brycew6m@stanford.edu" },
   "license": "MIT",
-  "homepage": "https://github.com/brycewang-stanford/{PLUGIN}",
-  "repository": "https://github.com/brycewang-stanford/{PLUGIN}",
+  "homepage": "https://github.com/brycewang-stanford/awesome-journal-skills",
+  "repository": "https://github.com/brycewang-stanford/awesome-journal-skills",
   "keywords": ["...8–12 journal/discipline keywords..."]
 }
 ```
@@ -198,8 +200,8 @@ the faithful Chinese mirror with `[English](README.md) | 简体中文`.
       "description": "Twelve-skill bundle covering the <TITLE> manuscript lifecycle.",
       "author": { "name": "Bryce Wang", "email": "brycew6m@stanford.edu" },
       "license": "MIT",
-      "homepage": "https://github.com/brycewang-stanford/{PLUGIN}",
-      "repository": "https://github.com/brycewang-stanford/{PLUGIN}",
+      "homepage": "https://github.com/brycewang-stanford/awesome-journal-skills",
+      "repository": "https://github.com/brycewang-stanford/awesome-journal-skills",
       "keywords": ["...7 keywords..."],
       "category": "academic",
       "skills": ["skills/{prefix}-workflow", "...all 12 in workflow order..."]

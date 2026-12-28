@@ -38,7 +38,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Use this profile when access for people with disabilities or older adults is the research question,
   not an application example.
 - Closest roster neighbors: `acm-chi-conference-on-human-factors-in-computing-systems` (CHI) for HCI at
-  large and `acm-international-joint-conference-on-pervasive-and-ubiquitous-computing` (UbiComp) for
+  large and `acm-ubicomp` (UbiComp) for
   sensing.
 
 ## What distinguishes this venue from its closest siblings
@@ -98,7 +98,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ASSETS has smaller formats of its own: a focused, finished result fits a short paper, and work in progress goes to Posters and Demos.
 
-Better fit elsewhere: `acm-chi-conference-on-human-factors-in-computing-systems` when the lesson is for HCI at large, `acm-symposium-on-user-interface-software-and-technology` for an interface technique, `acm-conference-on-computer-supported-cooperative-work-and-social-computing` for collaboration. Choose these for fit, not because they are easier. Narrower options without a profile here are the Web for All conference (W4A) for web accessibility and the journal ACM TACCESS for a study that needs more room.
+Better fit elsewhere: `acm-chi-conference-on-human-factors-in-computing-systems` when the lesson is for HCI at large, `acm-symposium-on-user-interface-software-and-technology` for an interface technique, `acm-cscw` for collaboration. Choose these for fit, not because they are easier. Narrower options without a profile here are the Web for All conference (W4A) for web accessibility and the journal ACM TACCESS for a study that needs more room.
 
 ## Output format
 

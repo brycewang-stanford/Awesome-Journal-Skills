@@ -39,8 +39,8 @@ Because CS conferences change deadlines, templates, page limits, review workflow
   and mining and the author can say why WSDM reviewers are the primary audience, not merely a
   convenient deadline.
 - Closest roster neighbors to compare before final routing:
-  `acm-sigir-conference-on-research-and-development-in-information-retrieval` (SIGIR), `the-web-conference` (WWW),
-  `acm-international-conference-on-information-and-knowledge-management` (CIKM),
+  `acm-sigir` (SIGIR), `the-web-conference` (WWW),
+  `acm-cikm` (CIKM),
   `acm-sigkdd-conference-on-knowledge-discovery-and-data-mining` (KDD). Break ties
   by contribution type, evidence shape, reviewer community, and the current official CFP from
   www.wsdm-conference.org.
@@ -102,9 +102,9 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-**Better fit elsewhere:** `acm-sigir-conference-on-research-and-development-in-information-retrieval` for retrieval methods and evaluation, `acm-sigkdd-conference-on-knowledge-discovery-and-data-mining` for general mining methods, `the-web-conference` for the wider web, `acm-conference-on-recommender-systems` when recommendation is the whole claim. None of the four is an easier target.
+**Better fit elsewhere:** `acm-sigir` for retrieval methods and evaluation, `acm-sigkdd-conference-on-knowledge-discovery-and-data-mining` for general mining methods, `the-web-conference` for the wider web, `acm-conference-on-recommender-systems` when recommendation is the whole claim. None of the four is an easier target.
 
-**Fallback for solid but incremental or specialized work:** a Findings offer if the next edition keeps that track, `acm-international-conference-on-information-and-knowledge-management` (broader), or `european-conference-on-information-retrieval` (retrieval and recommendation).
+**Fallback for solid but incremental or specialized work:** a Findings offer if the next edition keeps that track, `acm-cikm` (broader), or `european-conference-on-information-retrieval` (retrieval and recommendation).
 
 ## Output format
 

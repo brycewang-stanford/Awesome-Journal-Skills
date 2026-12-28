@@ -12,7 +12,7 @@
 
 面向 **40 个旗舰英文工程技术期刊** 的 agent skill 合集 —— 专门补齐自然科学合集留白的工程版图。覆盖 IEEE Transactions / Proceedings 家族（控制、信息论、信号处理、通信、电力、工业电子、天线、机器人、医学影像、生医工程），Automatica 与 IJRR，光学/光子学旗舰（Optica、Light: Science & Applications、Laser & Photonics Reviews），Nature Electronics 与 Nature Biomedical Engineering，力学/流体/制造/航空，AIChE 及化工/过程与能源工程，以及材料工程与土木/交通旗舰。
 
-本合集是 [`English-NaturalScience-Journal-Skills`](../../multidisciplinary/English-NaturalScience-Journal-Skills/) 与 [`English-SocialScience-Journal-Skills`](../../economics-business/English-SocialScience-Journal-Skills/) 的工程姊妹包。与姊妹包一致：**每刊一张自洽的「定位 + 写作风格」skill**，外加 `en-engtech-journal-workflow` 路由卡。每张 skill 回答：*我的稿件是否对口、该如何框定、该刊期待什么方法/验证/可复现性、投稿前必须回官网复核哪些细则。*
+本合集是 [`English-NaturalScience-Journal-Skills`](https://github.com/brycewang-stanford/Awesome-Journal-Skills/tree/main/journals/multidisciplinary/English-NaturalScience-Journal-Skills) 与 [`English-SocialScience-Journal-Skills`](https://github.com/brycewang-stanford/Awesome-Journal-Skills/tree/main/journals/economics-business/English-SocialScience-Journal-Skills) 的工程姊妹包。与姊妹包一致：**每刊一张自洽的「定位 + 写作风格」skill**，外加 `en-engtech-journal-workflow` 路由卡。每张 skill 回答：*我的稿件是否对口、该如何框定、该刊期待什么方法/验证/可复现性、投稿前必须回官网复核哪些细则。*
 
 ## 覆盖
 

@@ -27,7 +27,7 @@ staggered-adoption difference-in-differences, IV, RDD, matching on human-dimensi
 subset, the venue-neutral standard referee objections apply. That prose is shared across journal packs
 and lives in the repo's shared hub:
 
-- [`../../shared-resources/empirical-methods/reviewer-objection-checklist.md`](shared/empirical-methods/reviewer-objection-checklist.md)
+- [`shared/empirical-methods/reviewer-objection-checklist.md`](shared/empirical-methods/reviewer-objection-checklist.md)
   — the standard referee objections (identification, inference, robustness, mechanism) and how to
   pre-empt them. **Apply this to a GEC paper's quasi-experimental / observational claims**; it does not
   apply to qualitative, conceptual, or purely descriptive work.
@@ -35,7 +35,7 @@ and lives in the repo's shared hub:
 **The econometric CODE kit is *not* vendored into this pack.** Unlike economics-method packs, GEC is
 methodologically pluralist and social-science-leading, so this resource layer deliberately ships
 **no** Stata/Python causal-inference pipeline. If your GEC submission needs that code, use the shared
-hub's own `code/` directory (`../../shared-resources/empirical-methods/code`) directly rather than a
+hub's own `code/` directory (`shared-resources/empirical-methods/code`) directly rather than a
 copy here.
 
 ## Suggested workflow

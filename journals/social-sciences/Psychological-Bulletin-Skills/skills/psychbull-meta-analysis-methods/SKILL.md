@@ -55,7 +55,7 @@ primary-study reanalysis): [`execution-with-mcp`](../../resources/shared/empiric
 - **Exhibits:** `etable` / `plot_from_result` for any reanalysis tables/figures.
 
 Be explicit about what is meta-analytic (dedicated tools) vs primary reanalysis
-(this chain). [JF execution walkthrough](../../../../economics-business/Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md).
+(this chain). [JF execution walkthrough](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/journals/economics-business/Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md).
 ## Anti-patterns
 
 - A fixed-effect model imposed on an obviously heterogeneous literature

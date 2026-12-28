@@ -17,6 +17,28 @@ project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   listed as such. The free text is in Chinese on the Chinese pages (`tools/site_rules.zh.json`).
 - **Three comparison pages**: fees; length, abstract and keywords; peer review, AI and preprints.
 
+### Changed
+
+- **37 one-page conference guides have shorter skill names**, such as `ieee-icassp` for
+  `ieee-international-conference-on-acoustics-speech-and-signal-processing`. Agents such as Codex drop
+  a skill whose name is over 64 characters. Website addresses are unchanged.
+- The website finds venues by more of the names people type: a year (`AAAI-26`) or 期刊 after the name, spaces
+  between Chinese characters, `T-PAMI`, 柳叶刀, English names of Chinese journals. It says so when a
+  filter hides the result or the search data does not load.
+- Venue pages show the full name behind an acronym, the Chinese introduction on Chinese pages where the
+  pack has one, and short labels for the skills; instructions meant for the agent are left out. Text in
+  the other language is marked.
+
+### Fixed
+
+- Install commands that name a folder (`marketplace add ./…`, `--plugin-dir ./…`) and commands that run
+  `check_repro_package.py` use the paths of the `journals/` layout and of an installed pack.
+- Links from one pack to another work after an install: they point to GitHub.
+- "Often considered together" and the resubmission ladder no longer take an acronym with another
+  meaning for a journal (JEL codes, ASR as speech recognition). ICML and CHI, which had dropped out,
+  are back.
+- Three names: *Governance*, *Language*, and *IEEE Symposium on Security and Privacy*.
+
 ## [1.4.0] — 2026-12-28
 
 ### Added

@@ -86,7 +86,7 @@ manifest):
 
 ```bash
 # From a clone of the repository
-claude plugin marketplace add ./INFOCOM-Skills
+claude plugin marketplace add ./journals/computer-science/INFOCOM-Skills
 claude plugin install infocom-skills
 ```
 

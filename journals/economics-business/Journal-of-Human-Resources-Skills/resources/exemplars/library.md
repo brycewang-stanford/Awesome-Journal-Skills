@@ -15,7 +15,7 @@
 > Economic Review*, or the general-interest top-5 (AER, QJE, JPE, Econometrica, ReStud). Recall too that
 > JHR is an **empirical-microeconomics** journal despite its name — it does **not** publish HR-management
 > or personnel research. Many famous "human-resources" papers live in sibling venues; the
-> [Omitted](#omitted-for-lack-of-full-verification-do-not-attribute-to-jhr) section records the traps
+> [Omitted](#omitted-for-lack-of-full-verification-do-not-attribute-to-jhr-without-re-checking) section records the traps
 > checked and rejected — notably one half of the *Blinder–Oaxaca* decomposition is in JHR while the other
 > is in *International Economic Review*.
 >
@@ -34,7 +34,7 @@ bar (see [`../../skills/jhr-identification-strategy/SKILL.md`](../../skills/jhr-
 [`../../skills/jhr-contribution-framing/SKILL.md`](../../skills/jhr-contribution-framing/SKILL.md), and
 [`../../skills/jhr-writing-style/SKILL.md`](../../skills/jhr-writing-style/SKILL.md)). For each, ask the
 self-check question before claiming your paper is "JHR-shaped." The cross-cutting design checks live in
-[`../../../shared-resources/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).
+[`../shared/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).
 
 ---
 

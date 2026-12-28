@@ -75,7 +75,7 @@ sigarch.org 公告，以及 PPoPP HotCRP 站点。ACM Artifact Review and Badgin
 
 ```bash
 # 从仓库克隆处
-claude plugin marketplace add ./PPoPP-Skills
+claude plugin marketplace add ./journals/computer-science/PPoPP-Skills
 claude plugin install ppopp-skills
 ```
 

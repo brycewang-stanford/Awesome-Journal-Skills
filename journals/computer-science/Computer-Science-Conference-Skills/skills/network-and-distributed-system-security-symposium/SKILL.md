@@ -97,7 +97,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 **Better fit elsewhere:** `privacy-enhancing-technologies-symposium` when privacy is the primary lens, `acm-conference-on-computer-and-communications-security` for proof-centered applied cryptography, and IMC (`imc-skills`) for Internet measurement without an adversary. `ieee-symposium-on-security-and-privacy`, `usenix-security-symposium`, and CCS are peers for a revised paper, not fallbacks.
 
-**Broader, narrower, or less selective:** `annual-computer-security-applications-conference` for applied defenses, `european-symposium-on-research-in-computer-security`, `international-symposium-on-research-in-attacks-intrusions-and-defenses`, `acm-asia-conference-on-computer-and-communications-security`, and `acm-conference-on-security-and-privacy-in-wireless-and-mobile-networks` for wireless and mobile security.
+**Broader, narrower, or less selective:** `annual-computer-security-applications-conference` for applied defenses, `european-symposium-on-research-in-computer-security`, `raid-symposium`, `acm-asia-conference-on-computer-and-communications-security`, and `acm-wisec` for wireless and mobile security.
 
 ## Output format
 

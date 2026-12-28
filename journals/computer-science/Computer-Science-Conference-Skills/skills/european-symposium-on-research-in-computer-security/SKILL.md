@@ -37,7 +37,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Use this profile only when the manuscript's central contribution is genuinely in security and
   the author can say why ESORICS reviewers are the primary audience, not merely a convenient
   deadline.
-- Closest roster neighbors to compare before final routing: `privacy-enhancing-technologies-symposium` (PETS), `annual-computer-security-applications-conference` (ACSAC), `acm-asia-conference-on-computer-and-communications-security` (ASIACCS), `international-symposium-on-research-in-attacks-intrusions-and-defenses` (RAID). Break ties by contribution type,
+- Closest roster neighbors to compare before final routing: `privacy-enhancing-technologies-symposium` (PETS), `annual-computer-security-applications-conference` (ACSAC), `acm-asia-conference-on-computer-and-communications-security` (ASIACCS), `raid-symposium` (RAID). Break ties by contribution type,
   evidence shape, reviewer community, and the current official CFP from the edition site.
 
 ## What distinguishes this venue from its closest siblings
@@ -97,7 +97,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-Better fit elsewhere: `privacy-enhancing-technologies-symposium` for privacy as the main contribution, `financial-cryptography-and-data-security` for payments and blockchains. When the topic fits but ESORICS declines, compare `acm-asia-conference-on-computer-and-communications-security` for general security, `annual-computer-security-applications-conference` for applied work, and `international-symposium-on-research-in-attacks-intrusions-and-defenses` for attacks and defenses. The four flagships (IEEE S&P, USENIX Security, CCS, NDSS) are a step up, not a fallback.
+Better fit elsewhere: `privacy-enhancing-technologies-symposium` for privacy as the main contribution, `financial-cryptography-and-data-security` for payments and blockchains. When the topic fits but ESORICS declines, compare `acm-asia-conference-on-computer-and-communications-security` for general security, `annual-computer-security-applications-conference` for applied work, and `raid-symposium` for attacks and defenses. The four flagships (IEEE S&P, USENIX Security, CCS, NDSS) are a step up, not a fallback.
 
 ## Output format
 

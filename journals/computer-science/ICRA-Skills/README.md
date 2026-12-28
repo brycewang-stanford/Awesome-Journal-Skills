@@ -81,7 +81,7 @@ marketplace manifest):
 
 ```bash
 # From a clone of the repository
-claude plugin marketplace add ./ICRA-Skills
+claude plugin marketplace add ./journals/computer-science/ICRA-Skills
 claude plugin install icra-skills
 ```
 

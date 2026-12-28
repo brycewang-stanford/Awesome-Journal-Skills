@@ -6,11 +6,12 @@ JOURNAL FACT SEED, the SKILL SET (the 12 skill slugs), a COVER spec, and any ADA
 This file is the generic contract. Follow it to the letter.
 
 ## Hard rules
-- Work ONLY inside the new directory `DIR` you create. Do NOT touch root README files, `tools/`,
+- Work ONLY inside the new directory `DIR` you create; it is always `journals/<section>/<Pack>`
+  (sections: `tools/sections.py`). Do NOT touch root README files, `tools/`,
   other packs, `.maintenance/`, or anything outside `DIR`. Never run `git init`, never create a
   nested `.git`, never commit.
 - Read FIRST: `assets/depth-pack-spec.md` (exact authoring contract) and the reference pack
-  `Quantitative-Economics-Skills/` (skills/qe-workflow, skills/qe-submission,
+  `journals/economics-business/Quantitative-Economics-Skills/` (skills/qe-workflow, skills/qe-submission,
   skills/qe-identification-strategy, README.md, both .claude-plugin/*.json, resources/README.md,
   resources/official-source-map.md, resources/external_tools.md,
   resources/worked-examples/01-introduction.md, resources/exemplars/library.md, assets/cover.svg).
@@ -19,7 +20,7 @@ This file is the generic contract. Follow it to the letter.
 ## Files to create (exact)
 ```
 DIR/.gitignore                         # copy spec §3 verbatim
-DIR/LICENSE                            # MIT, "Copyright (c) 2026 Bryce Wang" (body of Quantitative-Economics-Skills/LICENSE)
+DIR/LICENSE                            # MIT, "Copyright (c) 2026 Bryce Wang" (body of journals/economics-business/Quantitative-Economics-Skills/LICENSE)
 DIR/README.md                          # English; see README section
 DIR/README.zh-CN.md                    # Simplified Chinese mirror
 DIR/.claude-plugin/plugin.json         # spec §7

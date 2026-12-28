@@ -10,4 +10,4 @@ Access date: 2026-12-28. Title, authors, journal, volume, issue and pages of eve
 | management field map | Kilduff, M., & Brass, D. J. (2010). Organizational social network research: Core ideas and key debates. *Annals*, 4(1), 317–357. [DOI](https://doi.org/10.5465/19416520.2010.494827) | verified 2026-12-28 | Do not import a sibling-journal paper without checking venue |
 | conceptual reconciliation | Cropanzano, R., Anthony, E. L., Daniels, S. R., & Hall, A. V. (2017). Social exchange theory: A critical review with theoretical remedies. *Annals*, 11(1), 479–516. [DOI](https://doi.org/10.5465/annals.2015.0099) | verified 2026-12-28 | Do not import a sibling-journal paper without checking venue |
 
-Shared reviewer-objection reference: [`../../../shared-resources/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).
+Shared reviewer-objection reference: [`../shared/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).

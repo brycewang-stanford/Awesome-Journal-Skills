@@ -60,7 +60,7 @@ Run the battery, don't just enumerate it. Full map:
 - **Exhibits:** `etable` / `did_summary_to_latex` from the handle — no retyped numbers.
 
 Keep the decisive checks in the body and the exhaustive battery in the appendix. See the
-executed chain in the [JF execution walkthrough](../../../Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md).
+executed chain in the [JF execution walkthrough](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/journals/economics-business/Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md).
 ## Checklist
 
 - [ ] Qual: data structure (first-order → second-order → dimensions) documented

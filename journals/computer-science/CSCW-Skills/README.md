@@ -82,7 +82,7 @@ marketplace manifest):
 
 ```bash
 # From a clone of the repository
-claude plugin marketplace add ./CSCW-Skills
+claude plugin marketplace add ./journals/computer-science/CSCW-Skills
 claude plugin install cscw-skills
 ```
 

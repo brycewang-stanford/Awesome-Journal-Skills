@@ -24,7 +24,7 @@ Twelve agent skills for manuscripts targeted at **World Development (World Devel
 ## Quick Start
 
 ```text
-/plugin marketplace add ./World-Development-Skills
+/plugin marketplace add ./journals/economics-business/World-Development-Skills
 /plugin install world-development-skills
 ```
 

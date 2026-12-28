@@ -24,7 +24,7 @@ Twelve agent skills for manuscripts targeted at **Journal of Economic Geography 
 ## Quick Start
 
 ```text
-/plugin marketplace add ./Journal-of-Economic-Geography-Skills
+/plugin marketplace add ./journals/economics-business/Journal-of-Economic-Geography-Skills
 /plugin install journal-of-economic-geography-skills
 ```
 

@@ -99,7 +99,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-`ieee-symposium-on-security-and-privacy`, `acm-conference-on-computer-and-communications-security`, and `network-and-distributed-system-security-symposium` are peers: choose among them by fit and deadline after a real revision. Better fit elsewhere: `privacy-enhancing-technologies-symposium` for privacy, SOUPS (no profile here) for human-subject studies. When the work is sound but below the flagship bar, consider `annual-computer-security-applications-conference`, `international-symposium-on-research-in-attacks-intrusions-and-defenses`, `european-symposium-on-research-in-computer-security`, or `acm-asia-conference-on-computer-and-communications-security`.
+`ieee-symposium-on-security-and-privacy`, `acm-conference-on-computer-and-communications-security`, and `network-and-distributed-system-security-symposium` are peers: choose among them by fit and deadline after a real revision. Better fit elsewhere: `privacy-enhancing-technologies-symposium` for privacy, SOUPS (no profile here) for human-subject studies. When the work is sound but below the flagship bar, consider `annual-computer-security-applications-conference`, `raid-symposium`, `european-symposium-on-research-in-computer-security`, or `acm-asia-conference-on-computer-and-communications-security`.
 
 ## Output format
 

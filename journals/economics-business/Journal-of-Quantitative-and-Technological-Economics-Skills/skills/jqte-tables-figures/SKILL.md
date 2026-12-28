@@ -43,7 +43,7 @@ JQTE 是数量/技术经济刊，**读者要的是"量多大、占多少、排�
   标准误/聚类注记自带。
 - **每个表注**写明估计量与聚类层次，并以可解释单位报告经济量级。
 
-完整“拟合结果 → 图表”链见 [JF 执行 walkthrough](../../../Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md)。
+完整“拟合结果 → 图表”链见 [JF 执行 walkthrough](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/journals/economics-business/Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md)。
 ## 自检清单
 
 - [ ] 每张主表/图都对应一个可量化的判断

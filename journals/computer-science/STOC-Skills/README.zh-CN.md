@@ -72,7 +72,7 @@ proceedings 版本加社区真正阅读的 arXiv/ECCC 完整版。
 
 ```bash
 # 在仓库克隆目录下
-claude plugin marketplace add ./STOC-Skills
+claude plugin marketplace add ./journals/computer-science/STOC-Skills
 claude plugin install stoc-skills
 ```
 

@@ -76,7 +76,58 @@ CHINA = {
 }
 
 # The folder name is the display name, except where the journal calls itself otherwise.
-DISPLAY_NAMES = {"China-Rural-Economy-Skills": "Chinese Rural Economy"}
+DISPLAY_NAMES = {
+    "China-Rural-Economy-Skills": "Chinese Rural Economy",
+    "Governance-Journal-Skills": "Governance",
+    "IEEE-SP-Skills": "IEEE Symposium on Security and Privacy",
+    "Language-Linguistic-Society-Skills": "Language",
+}
+
+# Agents such as Codex drop a skill whose name is longer than 64 characters, so these guides are
+# named by acronym. The venue keeps the id it had: the website address, the gold set and
+# topic-postings.tsv (whose rows follow the order of the ids) all use it.
+VENUE_IDS = {
+    "acm-chiir":
+        "acm-sigir-conference-on-human-information-interaction-and-retrieval",
+    "acm-hpdc":
+        "acm-international-symposium-on-high-performance-parallel-and-distributed-computing",
+    "acm-ieee-models":
+        "acm-ieee-international-conference-on-model-driven-engineering-languages-and-systems",
+    "acm-mobilehci":
+        "acm-international-conference-on-mobile-human-computer-interaction",
+    "acm-tei":
+        "acm-international-conference-on-tangible-embedded-and-embodied-interaction",
+    "acm-ubicomp":
+        "acm-international-joint-conference-on-pervasive-and-ubiquitous-computing",
+    "acm-wisec":
+        "acm-conference-on-security-and-privacy-in-wireless-and-mobile-networks",
+    "cp-conference":
+        "international-conference-on-principles-and-practice-of-constraint-programming",
+    "cpaior-conference":
+        "integration-of-constraint-programming-artificial-intelligence-and-operations-research",
+    "dars-symposium":
+        "international-symposium-on-distributed-autonomous-robotic-systems",
+    "ecml-pkdd-conference":
+        "european-conference-on-machine-learning-and-principles-and-practice-of-knowledge-discovery",
+    "esem-symposium":
+        "international-symposium-on-empirical-software-engineering-and-measurement",
+    "ieee-case":
+        "ieee-international-conference-on-automation-science-and-engineering",
+    "ieee-ro-man":
+        "ieee-international-conference-on-robot-and-human-interactive-communication",
+    "ieee-saner":
+        "ieee-international-conference-on-software-analysis-evolution-and-reengineering",
+    "kr-conference":
+        "international-conference-on-principles-of-knowledge-representation-and-reasoning",
+    "lrec-coling-conference":
+        "joint-international-conference-on-computational-linguistics-language-resources-and-evaluation",
+    "raid-symposium":
+        "international-symposium-on-research-in-attacks-intrusions-and-defenses",
+    "sat-conference":
+        "international-conference-on-theory-and-applications-of-satisfiability-testing",
+    "sc-conference":
+        "international-conference-for-high-performance-computing-networking-storage-and-analysis",
+}
 
 # Indicative tier for well-known flagships (approximate; not a ranking claim). Keyed by pack
 # directory, or by venue_id where the venue's index row is a profile inside a bundle.
@@ -247,6 +298,16 @@ CONFERENCE_ALIASES: dict[str, tuple[str, ...]] = {
 # states in a form `venue_aliases` does not read. Keyed like TIER.
 STATED_ALIASES: dict[str, tuple[str, ...]] = {
     "NeurIPS-Skills": ("NIPS",),
+    "DAC-Skills": ("Design Automation Conference",),
+    "EuroSys-Skills": ("European Conference on Computer Systems",),
+    "FSE-Skills": ("ESEC/FSE",),
+    "ICALP-Skills": ("International Colloquium on Automata, Languages, and Programming",),
+    "IMC-Skills": ("ACM Internet Measurement Conference", "Internet Measurement Conference"),
+    "MobiCom-Skills": ("International Conference on Mobile Computing and Networking",),
+    "MobiSys-Skills": ("International Conference on Mobile Systems, Applications, and Services",),
+    "SenSys-Skills": (
+        "ACM/IEEE International Conference on Embedded Artificial Intelligence and Sensing Systems",),
+    "SoCC-Skills": ("ACM Symposium on Cloud Computing",),
     "AEJ-Applied-Economics-Skills": ("AEJ: Applied",),
     "AEJ-Economic-Policy-Skills": ("AEJ: Policy",),
     "AEJ-Macroeconomics-Skills": ("AEJ: Macro",),
@@ -254,14 +315,17 @@ STATED_ALIASES: dict[str, tuple[str, ...]] = {
     "AER-Insights-Skills": ("American Economic Review: Insights", "AERI"),
     "Annals-of-the-American-Association-of-Geographers-Skills": ("Annals of the AAG",),
     "British-Journal-of-Political-Science-Skills": ("BJPS",),
-    "Governance-Journal-Skills": ("Governance",),
-    "Language-Linguistic-Society-Skills": ("Language",),
     "MIS-Quarterly-Skills": ("MISQ", "Management Information Systems Quarterly"),
     "Manufacturing-and-Service-Operations-Management-Skills": ("MSOM",),
-    "NEJM-Skills": ("New England Journal of Medicine",),
+    "Lancet-Skills": ("柳叶刀",),
+    "NEJM-Skills": ("New England Journal of Medicine", "新英格兰医学杂志"),
     "Review-of-Accounting-Studies-Skills": ("RAST",),
     "Review-of-Economic-Studies-Skills": ("REStud",),
+    "american-economic-review": ("美国经济评论",),
+    "ieee-transactions-on-pattern-analysis-and-machine-intelligence": ("T-PAMI", "IEEE TPAMI"),
+    "journal-of-shanghai-university-of-sport": ("上海体育学院学报",),       # its former name
     "journal-of-the-acm": ("JACM",),
+    "the-bmj": ("BMJ", "British Medical Journal"),
     "the-astrophysical-journal": ("ApJ",),
     "the-astrophysical-journal-letters": ("ApJL",),
     "ieee-automatic-speech-recognition-and-understanding-workshop": (

@@ -14,7 +14,7 @@ Twelve agent skills for manuscripts targeted at **The Economic Journal (EJ)**, t
 ## Quick Start
 
 ```
-/plugin marketplace add ./The-Economic-Journal-Skills
+/plugin marketplace add ./journals/economics-business/The-Economic-Journal-Skills
 /plugin install economic-journal-skills
 ```
 

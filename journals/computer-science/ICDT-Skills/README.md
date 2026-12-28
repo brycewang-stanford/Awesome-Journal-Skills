@@ -83,7 +83,7 @@ manifest):
 
 ```bash
 # From a clone of the repository
-claude plugin marketplace add ./ICDT-Skills
+claude plugin marketplace add ./journals/computer-science/ICDT-Skills
 claude plugin install icdt-skills
 ```
 

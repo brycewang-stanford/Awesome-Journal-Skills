@@ -78,7 +78,7 @@ Member Portal 公告交叉核对。**2026-12-27 已直接抓取复核** NAACL 20
 
 ```bash
 # 在仓库克隆内执行
-claude plugin marketplace add ./NAACL-Skills
+claude plugin marketplace add ./journals/computer-science/NAACL-Skills
 claude plugin install naacl-skills
 
 # 或在 agent 配置中按路径直接引用某个技能：
@@ -110,7 +110,7 @@ claude plugin install naacl-skills
 
 ## 与本仓库兄弟包的分工
 
-[`ACL-Skills`](../ACL-Skills/)、[`EMNLP-Skills`](../EMNLP-Skills/) 与本包
+[`ACL-Skills`](https://github.com/brycewang-stanford/Awesome-Journal-Skills/tree/main/journals/computer-science/ACL-Skills)、[`EMNLP-Skills`](https://github.com/brycewang-stanford/Awesome-Journal-Skills/tree/main/journals/computer-science/EMNLP-Skills) 与本包
 覆盖共用同一套评审机器、但身份与日历不同的三个 venue。分工原则：各包只在
 自己 venue 的决策需要的范围内叙述 ARR 通用机制；而本包独有的内容——停办年
 规划、间隔年之后的 commitment 竞争、美洲语言的数据治理与写作规范——

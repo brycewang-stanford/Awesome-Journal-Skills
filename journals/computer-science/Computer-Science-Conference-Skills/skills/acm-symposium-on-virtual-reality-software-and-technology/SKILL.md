@@ -40,7 +40,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Closest roster neighbors to compare before final routing:
   `ieee-conference-on-virtual-reality-and-3d-user-interfaces` (IEEE VR), `ieee-international-symposium-on-mixed-and-augmented-reality` (ISMAR),
   `acm-symposium-on-user-interface-software-and-technology` (UIST),
-  `acm-international-conference-on-tangible-embedded-and-embodied-interaction` (TEI).
+  `acm-tei` (TEI).
   Break ties by contribution type, evidence shape, reviewer community, and the current
   official CFP from vrst.acm.org.
 

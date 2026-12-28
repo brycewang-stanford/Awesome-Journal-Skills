@@ -76,7 +76,7 @@ marketplace manifest):
 
 ```bash
 # From a clone of the repository
-claude plugin marketplace add ./UAI-Skills
+claude plugin marketplace add ./journals/computer-science/UAI-Skills
 claude plugin install uai-skills
 ```
 

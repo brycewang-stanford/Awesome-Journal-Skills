@@ -12,7 +12,7 @@
 
 面向 **30 个旗舰英文农业·环境·地球科学期刊** 的 agent skill 合集 —— 专门补齐自然科学合集几乎留白的农业与环境版图。覆盖农业/食品/植物/土壤/作物旗舰（Nature Food、Nature Plants、New Phytologist、The Plant Journal、Annual Review of Plant Biology、Field Crops Research、土壤与农艺刊、Food Chemistry、Trends in Food Science & Technology）；环境/可持续/污染旗舰（Global Change Biology、Environment International、Environmental Health Perspectives、Journal of Cleaner Production、Resources Conservation & Recycling、Environmental Pollution）；以及地球/大气/水文/海洋/气候旗舰（Journal of Climate、Water Resources Research、Earth and Planetary Science Letters、Geology、Global Biogeochemical Cycles、Earth System Science Data 等）。
 
-本合集是 [`English-NaturalScience-Journal-Skills`](../../multidisciplinary/English-NaturalScience-Journal-Skills/) 与 [`Engineering-Technology-Journal-Skills`](../../engineering/Engineering-Technology-Journal-Skills/) 的农业环境姊妹包。与姊妹包一致：**每刊一张自洽的「定位 + 写作风格」skill**，外加 `en-agrienv-journal-workflow` 路由卡。每张 skill 回答：*我的稿件是否对口、该如何框定、该刊期待什么田间证据/数据托管/报告规范、投稿前必须回官网复核哪些细则。*
+本合集是 [`English-NaturalScience-Journal-Skills`](https://github.com/brycewang-stanford/Awesome-Journal-Skills/tree/main/journals/multidisciplinary/English-NaturalScience-Journal-Skills) 与 [`Engineering-Technology-Journal-Skills`](https://github.com/brycewang-stanford/Awesome-Journal-Skills/tree/main/journals/engineering/Engineering-Technology-Journal-Skills) 的农业环境姊妹包。与姊妹包一致：**每刊一张自洽的「定位 + 写作风格」skill**，外加 `en-agrienv-journal-workflow` 路由卡。每张 skill 回答：*我的稿件是否对口、该如何框定、该刊期待什么田间证据/数据托管/报告规范、投稿前必须回官网复核哪些细则。*
 
 ## 覆盖
 

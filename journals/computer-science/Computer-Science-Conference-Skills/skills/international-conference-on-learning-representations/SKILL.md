@@ -104,7 +104,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 **Better fit elsewhere:** `artificial-intelligence-and-statistics` for statistical methods, `conference-on-learning-theory` for theorem-first work, and the vision or NLP venues above for application-first work.
 
-**Fallback for sound work of narrower interest:** `asian-conference-on-machine-learning`, `european-conference-on-machine-learning-and-principles-and-practice-of-knowledge-discovery`, or an ICLR workshop.
+**Fallback for sound work of narrower interest:** `asian-conference-on-machine-learning`, `ecml-pkdd-conference`, or an ICLR workshop.
 
 ## Output format
 

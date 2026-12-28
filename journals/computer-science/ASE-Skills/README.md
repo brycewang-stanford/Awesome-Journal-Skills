@@ -84,7 +84,7 @@ manifest):
 
 ```bash
 # From a clone of the repository
-claude plugin marketplace add ./ASE-Skills
+claude plugin marketplace add ./journals/computer-science/ASE-Skills
 claude plugin install ase-skills
 ```
 

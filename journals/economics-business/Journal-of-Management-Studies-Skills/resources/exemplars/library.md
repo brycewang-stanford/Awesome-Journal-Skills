@@ -10,4 +10,4 @@ Every paper below was checked on 2026-12-28 against its Crossref DOI record (tit
 | international management | Wright, Filatotchev, Hoskisson & Peng (2005), "Strategy Research in Emerging Economies: Challenging the Conventional Wisdom," 42(1), 1–33. https://doi.org/10.1111/j.1467-6486.2005.00487.x | verified 2026-12-28 | Do not import a sibling-journal paper without checking venue |
 | phenomenon-driven contribution | Mair & Rathert (2025), "The Political Side of Social Enterprises: A Phenomenon-Based Study of Sociocultural and Policy Advocacy," 62(6), 2358–2386. https://doi.org/10.1111/joms.13134 | verified 2026-12-28 | Do not import a sibling-journal paper without checking venue |
 
-Shared reviewer-objection reference: [`../../../shared-resources/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).
+Shared reviewer-objection reference: [`../shared/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).

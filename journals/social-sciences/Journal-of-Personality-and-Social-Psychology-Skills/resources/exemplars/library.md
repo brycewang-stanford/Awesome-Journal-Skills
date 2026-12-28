@@ -15,7 +15,7 @@
 > *Personality and Social Psychology Bulletin* (PSPB), *Journal of Research in Personality* (JRP),
 > *Journal of Personality*, *Journal of Personality Assessment*, *Psychological Science*, or *Science*.
 > Several famous "personality / social psychology" papers — and several iconic measurement scales — live
-> in those venues; the [Omitted](#omitted-for-lack-of-full-verification-do-not-attribute-to-jpsp) section
+> in those venues; the [Omitted](#omitted-for-lack-of-full-verification-do-not-attribute-to-jpsp-without-re-checking) section
 > records the traps checked and rejected.
 >
 > **Use principle (zero hallucination):** this file gives **design positioning only**. It does not

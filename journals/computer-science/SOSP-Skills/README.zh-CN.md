@@ -105,7 +105,7 @@ SOSP-Skills/
 │   ├── external_tools.md
 │   ├── exemplars/library.md
 │   ├── worked-examples/01-introduction.md
-│   └── code/README.md        # 指向 ../shared-resources/ml-conference-methods 的适配器
+│   └── code/README.md        # 指向 shared-resources/ml-conference-methods 的适配器
 ├── README.md / README.zh-CN.md
 └── LICENSE（MIT）
 ```

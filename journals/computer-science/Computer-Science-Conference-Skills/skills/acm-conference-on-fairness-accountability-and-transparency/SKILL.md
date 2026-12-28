@@ -39,7 +39,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
   AI and the author can say why FAccT reviewers are the primary audience, not merely a
   convenient deadline.
 - Closest roster neighbors to compare before final routing: `aaai-acm-conference-on-ai-ethics-and-society`
-  (AIES), `acm-conference-on-computer-supported-cooperative-work-and-social-computing`
+  (AIES), `acm-cscw`
   (CSCW), `acm-chi-conference-on-human-factors-in-computing-systems` (CHI). Break ties by
   contribution type, evidence shape, reviewer community, and the current official CFP from
   facctconference.org.
@@ -104,7 +104,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-Better fit elsewhere: a fairness method without a social setting goes to an ML venue such as `neural-information-processing-systems`; a study of how people use a system to `acm-chi-conference-on-human-factors-in-computing-systems`; a study of groups or platforms to `acm-conference-on-computer-supported-cooperative-work-and-social-computing`. If the topic fits but the paper is not selected, `aaai-acm-conference-on-ai-ethics-and-society` is the closest broader venue. A law or social-science paper can also go to a journal in its own discipline.
+Better fit elsewhere: a fairness method without a social setting goes to an ML venue such as `neural-information-processing-systems`; a study of how people use a system to `acm-chi-conference-on-human-factors-in-computing-systems`; a study of groups or platforms to `acm-cscw`. If the topic fits but the paper is not selected, `aaai-acm-conference-on-ai-ethics-and-society` is the closest broader venue. A law or social-science paper can also go to a journal in its own discipline.
 
 ## Output format
 

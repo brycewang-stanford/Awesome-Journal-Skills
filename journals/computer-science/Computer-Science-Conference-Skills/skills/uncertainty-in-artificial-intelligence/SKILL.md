@@ -96,7 +96,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-`artificial-intelligence-and-statistics` is the closest peer, for statistical ML in which uncertainty is not the central object. `neural-information-processing-systems` and `international-conference-on-machine-learning` are larger and broader, not fallbacks for a paper that misses UAI's bar. Realistic fallbacks are `asian-conference-on-machine-learning` or `european-conference-on-machine-learning-and-principles-and-practice-of-knowledge-discovery` for general ML, and, outside this roster, the smaller PGM (probabilistic graphical models) and CLeaR (causal learning and reasoning) conferences.
+`artificial-intelligence-and-statistics` is the closest peer, for statistical ML in which uncertainty is not the central object. `neural-information-processing-systems` and `international-conference-on-machine-learning` are larger and broader, not fallbacks for a paper that misses UAI's bar. Realistic fallbacks are `asian-conference-on-machine-learning` or `ecml-pkdd-conference` for general ML, and, outside this roster, the smaller PGM (probabilistic graphical models) and CLeaR (causal learning and reasoning) conferences.
 
 ## Output format
 

@@ -70,7 +70,7 @@ ACM DL 与 dblp 条目仍为 2026-07-09 的核验结果。SoCC 2026 已经举办
 
 ```bash
 # 从仓库克隆处
-claude plugin marketplace add ./SoCC-Skills
+claude plugin marketplace add ./journals/computer-science/SoCC-Skills
 claude plugin install socc-skills
 ```
 

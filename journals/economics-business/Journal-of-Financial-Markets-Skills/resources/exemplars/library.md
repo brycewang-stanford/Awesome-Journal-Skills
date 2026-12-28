@@ -10,4 +10,4 @@ Titles, authors, volumes and pages below were read on 2026-12-27 in the publishe
 | price discovery | Baillie, Booth, Tse & Zabotina (2002), "Price discovery and common factor models", 5(3), 309–321, [doi:10.1016/s1386-4181(02)00027-7](https://doi.org/10.1016/s1386-4181(02)00027-7) | DOI record read 2026-12-27 | Topic fit from the title; read the article before citing its design |
 | high-frequency evidence | Hasbrouck & Saar (2013), "Low-latency trading", 16(4), 646–679, [doi:10.1016/j.finmar.2013.05.003](https://doi.org/10.1016/j.finmar.2013.05.003) | DOI record read 2026-12-27 | Topic fit from the title; read the article before citing its design |
 
-Shared reviewer-objection reference: [`../../../shared-resources/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).
+Shared reviewer-objection reference: [`../shared/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).

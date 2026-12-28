@@ -11,7 +11,7 @@
 ## 快速开始
 
 ```
-/plugin marketplace add ./Review-of-Economics-and-Statistics-Skills
+/plugin marketplace add ./journals/economics-business/Review-of-Economics-and-Statistics-Skills
 /plugin install restat-skills
 ```
 

@@ -20,7 +20,7 @@
 ## 快速开始
 
 ```text
-/plugin marketplace add ./Research-Policy-Skills
+/plugin marketplace add ./journals/economics-business/Research-Policy-Skills
 /plugin install research-policy-skills
 ```
 

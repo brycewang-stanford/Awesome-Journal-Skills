@@ -24,7 +24,7 @@ Twelve agent skills for manuscripts targeted at **Journal of the Academy of Mark
 ## Quick Start
 
 ```text
-/plugin marketplace add ./Journal-of-the-Academy-of-Marketing-Science-Skills
+/plugin marketplace add ./journals/economics-business/Journal-of-the-Academy-of-Marketing-Science-Skills
 /plugin install jams-skills
 ```
 

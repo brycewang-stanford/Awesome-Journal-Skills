@@ -39,9 +39,9 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Use this profile only when the central contribution concerns dialogue or discourse and the author
   can say why SIGDIAL reviewers are its primary audience.
 - Closest roster neighbors to compare before final routing:
-  `european-chapter-of-the-association-for-computational-linguistics` (EACL),
+  `eacl-conference` (EACL),
   `international-natural-language-generation-conference` (INLG),
-  `joint-international-conference-on-computational-linguistics-language-resources-and-evaluation`
+  `lrec-coling-conference`
   (LREC-COLING, a 2024-only joint edition; LREC and COLING now run separate calls),
   `starsem-conference-on-computational-semantics` (*SEM). Break ties by contribution type,
   evidence shape, reviewer community, and the current official CFP from www.sigdial.org.

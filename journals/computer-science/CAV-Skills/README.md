@@ -81,7 +81,7 @@ manifest):
 
 ```bash
 # From a clone of the repository
-claude plugin marketplace add ./CAV-Skills
+claude plugin marketplace add ./journals/computer-science/CAV-Skills
 claude plugin install cav-skills
 ```
 

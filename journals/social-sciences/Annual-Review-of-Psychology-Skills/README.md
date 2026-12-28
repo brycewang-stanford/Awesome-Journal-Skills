@@ -28,7 +28,7 @@ Twelve agent skills for **invited review articles** targeted at the **Annual Rev
 ## Quick Start
 
 ```text
-/plugin marketplace add ./Annual-Review-of-Psychology-Skills
+/plugin marketplace add ./journals/social-sciences/Annual-Review-of-Psychology-Skills
 /plugin install annual-review-of-psychology-skills
 ```
 

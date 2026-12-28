@@ -88,7 +88,7 @@ marketplace manifest.
 
 ```bash
 # From a clone of the repository
-claude plugin marketplace add ./NAACL-Skills
+claude plugin marketplace add ./journals/computer-science/NAACL-Skills
 claude plugin install naacl-skills
 
 # Or reference skills directly in an agent setup by path:
@@ -120,7 +120,7 @@ Typical invocations once installed:
 
 ## Sibling packs in this repository
 
-[`ACL-Skills`](../ACL-Skills/), [`EMNLP-Skills`](../EMNLP-Skills/), and this
+[`ACL-Skills`](https://github.com/brycewang-stanford/Awesome-Journal-Skills/tree/main/journals/computer-science/ACL-Skills), [`EMNLP-Skills`](https://github.com/brycewang-stanford/Awesome-Journal-Skills/tree/main/journals/computer-science/EMNLP-Skills), and this
 pack cover three venues that share one review machine but differ in
 identity and calendar. The division of labor: venue-generic ARR mechanics
 appear in each pack only as far as its own venue's decisions require, and

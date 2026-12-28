@@ -12,7 +12,7 @@
 > **Sibling-journal guard.** *Organization Science* is **not** *Administrative Science Quarterly* (ASQ),
 > *Academy of Management Journal* / *Academy of Management Review* (AMJ / AMR), *Management Science*, or
 > *Strategic Management Journal* (SMJ). Many famous "organizations" papers live in those venues; the
-> [Omitted](#omitted-for-lack-of-full-verification-do-not-attribute-to-organization-science) section
+> [Omitted](#omitted-for-lack-of-full-verification-do-not-attribute-to-organization-science-without-re-checking) section
 > records the traps checked and rejected. *Organization Science* is the INFORMS theory-driven venue that
 > is methodologically eclectic and distinctively open to qualitative/inductive work; *Management Science*
 > is its more identification-leaning INFORMS sibling with a code-and-data mandate; ASQ is the Cornell/SAGE

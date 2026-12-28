@@ -98,7 +98,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-Better fit elsewhere: `acm-sigplan-symposium-on-principles-of-programming-languages` for programming-language principles, `international-conference-on-computer-aided-verification` for verification algorithms and tools, `international-conference-on-principles-of-knowledge-representation-and-reasoning` for knowledge representation, and `icalp-skills` when automata or complexity carry the result. Choose these for fit, not as easier targets.
+Better fit elsewhere: `acm-sigplan-symposium-on-principles-of-programming-languages` for programming-language principles, `international-conference-on-computer-aided-verification` for verification algorithms and tools, `kr-conference` for knowledge representation, and `icalp-skills` when automata or complexity carry the result. Choose these for fit, not as easier targets.
 
 For a sound result that LICS finds too narrow, choose by topic among the more specialized logic and semantics conferences, such as CSL, FoSSaCS, CONCUR, or FSCD (no profiles here). The LICS version is on arXiv under your names by then, so check the next venue's preprint and anonymity rules.
 

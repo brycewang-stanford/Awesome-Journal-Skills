@@ -38,10 +38,10 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Use this profile only when the manuscript's central contribution is of use to the RoboCup
   community, for example through league tasks, shared benchmarks, or team robotics.
 - Closest roster neighbors to compare before final routing:
-  `ieee-rsj-international-conference-on-intelligent-robots-and-systems` (IROS),
+  `ieee-rsj-iros` (IROS),
   `international-symposium-on-experimental-robotics` (ISER),
   `ieee-ras-international-conference-on-humanoid-robots` (Humanoids),
-  `international-symposium-on-distributed-autonomous-robotic-systems` (DARS); ISER
+  `dars-symposium` (DARS); ISER
   and DARS do not meet every year. Break ties by contribution type, evidence shape, reviewer
   community, and the current official CFP from www.robocup.org.
 
@@ -101,7 +101,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-**Better fit elsewhere, not easier:** `ieee-rsj-international-conference-on-intelligent-robots-and-systems` or `ieee-international-conference-on-robotics-and-automation` for general robotics results, `ieee-ras-international-conference-on-humanoid-robots` for humanoid platforms, `international-symposium-on-distributed-autonomous-robotic-systems` for multi-robot coordination. RSS and CoRL are more selective still.
+**Better fit elsewhere, not easier:** `ieee-rsj-iros` or `ieee-international-conference-on-robotics-and-automation` for general robotics results, `ieee-ras-international-conference-on-humanoid-robots` for humanoid platforms, `dars-symposium` for multi-robot coordination. RSS and CoRL are more selective still.
 
 **If the paper misses the Main Track's bar:** Open Platforms & Tools when the reusable artifact is stronger than the research claim, IEEE ICARSC (autonomous robot systems and competitions, no profile here), or a robotics workshop for early league results.
 

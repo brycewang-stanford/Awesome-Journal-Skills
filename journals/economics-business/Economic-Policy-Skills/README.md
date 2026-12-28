@@ -24,7 +24,7 @@ Twelve agent skills for manuscripts targeted at **Economic Policy (Economic Poli
 ## Quick Start
 
 ```text
-/plugin marketplace add ./Economic-Policy-Skills
+/plugin marketplace add ./journals/economics-business/Economic-Policy-Skills
 /plugin install economic-policy-skills
 ```
 

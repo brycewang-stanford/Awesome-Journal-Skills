@@ -123,7 +123,7 @@ Web 研究的旗舰会议——研究对象是 Web 本身：网页图、平台�
 
 ```bash
 # 在仓库根目录执行
-claude plugin marketplace add ./The-Web-Conference-Skills
+claude plugin marketplace add ./journals/computer-science/The-Web-Conference-Skills
 claude plugin install the-web-conference-skills
 ```
 

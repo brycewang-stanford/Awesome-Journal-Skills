@@ -99,7 +99,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 Better fit elsewhere: `neural-information-processing-systems`, `international-conference-on-machine-learning`, or `international-conference-on-learning-representations` when the contribution is a general learning method, `conference-on-machine-learning-and-systems` when it is infrastructure. None is a fallback.
 
-For a sound method that AutoML rejects, `european-conference-on-machine-learning-and-principles-and-practice-of-knowledge-discovery` and `asian-conference-on-machine-learning` are more realistic. Early ideas can go to AutoML's own late-breaking abstracts (two pages, non-archival; the 2026 deadline was August 31). Appeal only if a review broke the call's criteria or the area chair gave too little reason.
+For a sound method that AutoML rejects, `ecml-pkdd-conference` and `asian-conference-on-machine-learning` are more realistic. Early ideas can go to AutoML's own late-breaking abstracts (two pages, non-archival; the 2026 deadline was August 31). Appeal only if a review broke the call's criteria or the area chair gave too little reason.
 
 ## Output format
 

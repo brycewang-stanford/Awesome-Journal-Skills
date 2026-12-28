@@ -67,7 +67,7 @@ Run the asset-pricing battery, don't just specify it. Full map:
 - **Exhibits:** `etable`; hand formatting to the tables/figures skill.
 
 Report the economic magnitude (bps/month alpha, Sharpe gain); full factor grid → appendix.
-[JF execution walkthrough](../../../Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md).
+[JF execution walkthrough](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/journals/economics-business/Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md).
 ## Checklist
 
 - [ ] Every constructed key variable has a definition a reader could rebuild

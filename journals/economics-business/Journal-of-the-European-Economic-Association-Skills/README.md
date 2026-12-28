@@ -35,7 +35,7 @@ community. Sources are in [`resources/official-source-map.md`](resources/officia
 **As a Claude Code plugin** — point your marketplace at this directory and enable the plugin:
 
 ```
-/plugin marketplace add ./Journal-of-the-European-Economic-Association-Skills
+/plugin marketplace add ./journals/economics-business/Journal-of-the-European-Economic-Association-Skills
 /plugin install jeea-skills
 ```
 

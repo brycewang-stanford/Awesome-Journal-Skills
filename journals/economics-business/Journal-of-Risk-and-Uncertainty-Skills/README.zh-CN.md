@@ -20,7 +20,7 @@
 ## 快速开始
 
 ```text
-/plugin marketplace add ./Journal-of-Risk-and-Uncertainty-Skills
+/plugin marketplace add ./journals/economics-business/Journal-of-Risk-and-Uncertainty-Skills
 /plugin install jru-skills
 ```
 

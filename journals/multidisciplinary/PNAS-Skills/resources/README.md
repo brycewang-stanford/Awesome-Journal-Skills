@@ -25,7 +25,7 @@ The venue-specific value lives in the two house-style pieces and the verified ex
 
 PNAS is multidisciplinary; a single econometrics or causal-inference command kit would fit only a sliver
 of its Social-Sciences readership and none of the Biological/Physical work. So, unlike
-[`../../Quarterly-Journal-of-Economics-Skills/resources/code/`](../../../economics-business/Quarterly-Journal-of-Economics-Skills/resources/code/),
+[`Quarterly-Journal-of-Economics-Skills/resources/code/`](https://github.com/brycewang-stanford/Awesome-Journal-Skills/tree/main/journals/economics-business/Quarterly-Journal-of-Economics-Skills/resources/code),
 **this pack vendors no `code/` directory.** Discipline-appropriate analysis software (R, Python,
 domain-specific tools) and the data/code-deposition repositories PNAS requires are listed in
 [`external_tools.md`](external_tools.md).

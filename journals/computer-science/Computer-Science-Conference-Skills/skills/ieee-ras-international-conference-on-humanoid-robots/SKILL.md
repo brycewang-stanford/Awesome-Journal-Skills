@@ -38,7 +38,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
   a convenient deadline.
 - Closest roster neighbors to compare before final routing:
   `ieee-international-conference-on-robotics-and-automation` (ICRA),
-  `ieee-rsj-international-conference-on-intelligent-robots-and-systems` (IROS), `robocup`
+  `ieee-rsj-iros` (IROS), `robocup`
   (RoboCup). Break ties by contribution type, evidence shape, reviewer community, and the
   current official CFP on the edition's own site.
 
@@ -100,7 +100,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-Better fits elsewhere: `ieee-international-conference-on-robotics-and-automation` or `ieee-rsj-international-conference-on-intelligent-robots-and-systems` when the result holds for robots in general, `conference-on-robot-learning` when the learning method is the contribution, and `acm-ieee-international-conference-on-human-robot-interaction` for interaction studies. CoRL and `robotics-science-and-systems` are selective, so they are not fallbacks. More realistic options are `ieee-international-conference-on-robot-and-human-interactive-communication` for social or physical interaction, the `robocup` symposium for league-tested humanoids, and robotics workshops for early results.
+Better fits elsewhere: `ieee-international-conference-on-robotics-and-automation` or `ieee-rsj-iros` when the result holds for robots in general, `conference-on-robot-learning` when the learning method is the contribution, and `acm-ieee-international-conference-on-human-robot-interaction` for interaction studies. CoRL and `robotics-science-and-systems` are selective, so they are not fallbacks. More realistic options are `ieee-ro-man` for social or physical interaction, the `robocup` symposium for league-tested humanoids, and robotics workshops for early results.
 
 ## Output format
 

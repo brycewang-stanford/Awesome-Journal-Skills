@@ -78,7 +78,7 @@ alt.HRI、Late-Breaking Reports、Videos & Demos、Student Design 与注册页�
 
 ```bash
 # 从仓库克隆目录执行
-claude plugin marketplace add ./HRI-Skills
+claude plugin marketplace add ./journals/computer-science/HRI-Skills
 claude plugin install hri-skills
 ```
 

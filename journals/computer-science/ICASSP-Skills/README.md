@@ -94,7 +94,7 @@ manifest):
 
 ```bash
 # From a clone of the repository
-claude plugin marketplace add ./ICASSP-Skills
+claude plugin marketplace add ./journals/computer-science/ICASSP-Skills
 claude plugin install icassp-skills
 ```
 

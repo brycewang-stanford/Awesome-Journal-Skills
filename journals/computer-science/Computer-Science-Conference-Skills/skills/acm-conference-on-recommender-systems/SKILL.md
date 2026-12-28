@@ -39,7 +39,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
   systems and the author can say why RecSys reviewers are the primary audience, not merely a
   convenient deadline.
 - Closest roster neighbors to compare before final routing:
-  `acm-sigir-conference-on-research-and-development-in-information-retrieval` (SIGIR),
+  `acm-sigir` (SIGIR),
   `acm-international-conference-on-web-search-and-data-mining` (WSDM),
   `acm-sigkdd-conference-on-knowledge-discovery-and-data-mining` (KDD),
   `acm-conference-on-intelligent-user-interfaces` (IUI). Break ties by contribution type, evidence shape, reviewer community, and the current
@@ -98,9 +98,9 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-**Better fit elsewhere:** `acm-sigir-conference-on-research-and-development-in-information-retrieval` for search and ranking, `acm-international-conference-on-web-search-and-data-mining` for web-scale mining, `acm-sigkdd-conference-on-knowledge-discovery-and-data-mining` for data-mining methods, `acm-conference-on-intelligent-user-interfaces` for interface questions. These are selective too, so a paper with thin evidence will not do better there.
+**Better fit elsewhere:** `acm-sigir` for search and ranking, `acm-international-conference-on-web-search-and-data-mining` for web-scale mining, `acm-sigkdd-conference-on-knowledge-discovery-and-data-mining` for data-mining methods, `acm-conference-on-intelligent-user-interfaces` for interface questions. These are selective too, so a paper with thin evidence will not do better there.
 
-**Fallback for a sound but narrower paper:** a RecSys short paper in the next cycle if one finding stands alone, `european-conference-on-information-retrieval` (its scope includes recommender systems), or `acm-international-conference-on-information-and-knowledge-management` for a broader audience.
+**Fallback for a sound but narrower paper:** a RecSys short paper in the next cycle if one finding stands alone, `european-conference-on-information-retrieval` (its scope includes recommender systems), or `acm-cikm` for a broader audience.
 
 ## Output format
 

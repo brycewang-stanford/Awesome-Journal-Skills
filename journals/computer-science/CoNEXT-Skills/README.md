@@ -94,7 +94,7 @@ manifest):
 
 ```bash
 # From a clone of the repository
-claude plugin marketplace add ./CoNEXT-Skills
+claude plugin marketplace add ./journals/computer-science/CoNEXT-Skills
 claude plugin install conext-skills
 ```
 

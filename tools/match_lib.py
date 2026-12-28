@@ -128,8 +128,8 @@ class VenueMatcher:
     from each pack's prose, which is about a process. ``topic-postings.tsv`` says what
     the venue *publishes about*; it is derived from the titles of its own articles,
     which is the register a query is in. Neither one is sufficient: the scope vocabulary
-    carries the Chinese venues, the breadth bundles and everything a bibliographic API
-    could not resolve, and the topic vocabulary carries the subject words no pack ever
+    carries the review and house rules, and is all there is for a venue whose titles no source
+    has, and the topic vocabulary carries the subject words no pack ever
     had a reason to write down. They are loaded and weighted identically and merged.
 
     The topic file is optional. Without it the matcher behaves exactly as it did before
@@ -147,9 +147,8 @@ class VenueMatcher:
         self.postings: dict[str, list[tuple[int, float]]] = defaultdict(list)
         self.topics_loaded = False
         # Which venues the subject vocabulary actually reached. Not every venue has one:
-        # a Chinese-language journal that neither Crossref nor DBLP indexes competes on
-        # its scope prose alone, against neighbours that have both vocabularies. That is
-        # a real asymmetry and the tools say so rather than hiding it — see
+        # one whose published titles no source has competes on its scope prose alone,
+        # against neighbours that have both vocabularies. That is a real asymmetry and the tools say so rather than hiding it — see
         # `match_venues.py`, which marks such a candidate in the shortlist.
         self.subject_venues: set[str] = set()
         self._merge(self._weighted_postings(postings_path))

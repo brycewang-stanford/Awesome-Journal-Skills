@@ -70,7 +70,7 @@ CVPR 2026（丹佛，2026 年 6 月 3–7 日）保留为规模与程序的历�
 
 ```bash
 # 在仓库克隆内执行
-claude plugin marketplace add ./CVPR-Skills
+claude plugin marketplace add ./journals/computer-science/CVPR-Skills
 claude plugin install cvpr-skills
 ```
 

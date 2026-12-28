@@ -38,7 +38,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Use this profile only when the manuscript's central contribution is genuinely in performance
   measurement and the author can say why SIGMETRICS reviewers are the primary audience, not
   merely a convenient deadline.
-- Closest roster neighbors to compare before final routing: `ieee-infocom` (INFOCOM), `acm-international-symposium-on-high-performance-parallel-and-distributed-computing` (HPDC), `acm-workshop-on-hot-topics-in-networks` (HotNets), `acm-sigcomm` (SIGCOMM), and IMC (`imc-skills`) when the contribution is Internet measurement itself. Break ties by contribution type, evidence shape, reviewer community, and
+- Closest roster neighbors to compare before final routing: `ieee-infocom` (INFOCOM), `acm-hpdc` (HPDC), `acm-workshop-on-hot-topics-in-networks` (HotNets), `acm-sigcomm` (SIGCOMM), and IMC (`imc-skills`) when the contribution is Internet measurement itself. Break ties by contribution type, evidence shape, reviewer community, and
   the current official CFP from www.sigmetrics.org.
 
 ## SIGMETRICS-specific routing detail

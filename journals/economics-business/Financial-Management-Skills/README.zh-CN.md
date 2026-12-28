@@ -20,7 +20,7 @@
 ## 快速开始
 
 ```text
-/plugin marketplace add ./Financial-Management-Skills
+/plugin marketplace add ./journals/economics-business/Financial-Management-Skills
 /plugin install financial-management-skills
 ```
 

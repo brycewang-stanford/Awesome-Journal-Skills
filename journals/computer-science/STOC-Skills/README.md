@@ -84,7 +84,7 @@ marketplace manifest):
 
 ```bash
 # From a clone of the repository
-claude plugin marketplace add ./STOC-Skills
+claude plugin marketplace add ./journals/computer-science/STOC-Skills
 claude plugin install stoc-skills
 ```
 

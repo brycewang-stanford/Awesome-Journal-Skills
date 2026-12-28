@@ -94,7 +94,7 @@ manifest:
 
 ```bash
 # From a clone of the repository
-claude plugin marketplace add ./CoRL-Skills
+claude plugin marketplace add ./journals/computer-science/CoRL-Skills
 claude plugin install corl-skills
 ```
 

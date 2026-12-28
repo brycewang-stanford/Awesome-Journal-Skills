@@ -123,7 +123,7 @@ Blue Sky 征稿与注册费官方尚未公布（2026-12-28 查看）；来源地
 
 ```bash
 # 添加以本目录为根的 marketplace，然后安装插件
-claude plugin marketplace add ./KDD-Skills
+claude plugin marketplace add ./journals/computer-science/KDD-Skills
 claude plugin install kdd-skills
 ```
 

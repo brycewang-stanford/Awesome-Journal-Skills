@@ -24,7 +24,7 @@ Twelve agent skills for manuscripts targeted at **Journal of Risk and Uncertaint
 ## Quick Start
 
 ```text
-/plugin marketplace add ./Journal-of-Risk-and-Uncertainty-Skills
+/plugin marketplace add ./journals/economics-business/Journal-of-Risk-and-Uncertainty-Skills
 /plugin install jru-skills
 ```
 

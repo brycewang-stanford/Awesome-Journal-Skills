@@ -10,13 +10,13 @@ check even though SODA has no checklist to satisfy:
 
 ## Shared kit (packaging checks only)
 
-- [`../../../shared-resources/ml-conference-methods/README.md`](../shared/ml-conference-methods/README.md)
-- [`../../../shared-resources/ml-conference-methods/reproducibility-artifact-checklist.md`](../shared/ml-conference-methods/reproducibility-artifact-checklist.md)
-- [`../../../shared-resources/ml-conference-methods/code/check_repro_package.py`](../shared/ml-conference-methods/code/check_repro_package.py)
+- [`../shared/ml-conference-methods/README.md`](../shared/ml-conference-methods/README.md)
+- [`../shared/ml-conference-methods/reproducibility-artifact-checklist.md`](../shared/ml-conference-methods/reproducibility-artifact-checklist.md)
+- [`../shared/ml-conference-methods/code/check_repro_package.py`](../shared/ml-conference-methods/code/check_repro_package.py)
 
 ```bash
 # Smoke-check an anonymity-safe verification archive before linking it:
-python3 ../../../shared-resources/ml-conference-methods/code/check_repro_package.py /path/to/verification-archive
+python3 ../shared/ml-conference-methods/code/check_repro_package.py /path/to/verification-archive
 ```
 
 ## What the generic kit cannot check (SODA-specific, do by hand)

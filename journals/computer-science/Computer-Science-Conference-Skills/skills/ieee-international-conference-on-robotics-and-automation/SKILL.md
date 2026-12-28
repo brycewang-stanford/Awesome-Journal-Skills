@@ -38,7 +38,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
   or automation and the author can say why ICRA reviewers are the primary audience, not merely
   a convenient deadline.
 - Closest roster neighbors to compare before final routing:
-  `ieee-rsj-international-conference-on-intelligent-robots-and-systems` (IROS),
+  `ieee-rsj-iros` (IROS),
   `robotics-science-and-systems` (RSS). Break ties by contribution type, evidence shape, reviewer community, and the current official CFP from
   2027.ieee-icra.org.
 
@@ -103,9 +103,9 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 **Better fit elsewhere:** `robotics-science-and-systems` for algorithmic foundations and `conference-on-robot-learning` when learning is the contribution; neither is a fallback. `acm-ieee-international-conference-on-human-robot-interaction` fits human-subject questions.
 
-**Closest peer, not a fallback:** `ieee-rsj-international-conference-on-intelligent-robots-and-systems` has the same breadth and meets later in the year, so it is the next cycle for a paper whose gaps have been fixed (no IROS 2027 deadline was posted on 2026-12-27).
+**Closest peer, not a fallback:** `ieee-rsj-iros` has the same breadth and meets later in the year, so it is the next cycle for a paper whose gaps have been fixed (no IROS 2027 deadline was posted on 2026-12-27).
 
-**Narrower work:** use `ieee-ras-international-conference-on-humanoid-robots`, `international-symposium-on-distributed-autonomous-robotic-systems` (multi-robot; held every two years), or `ieee-international-conference-on-robot-and-human-interactive-communication`.
+**Narrower work:** use `ieee-ras-international-conference-on-humanoid-robots`, `dars-symposium` (multi-robot; held every two years), or `ieee-ro-man`.
 
 ## Output format
 

@@ -123,7 +123,7 @@ ICDM 2026（2026-11-12 至 15，沈阳）已闭幕。截至 2026-12-27 未找到
 
 ```bash
 # 添加以本目录为根的 marketplace，再安装插件
-claude plugin marketplace add ./ICDM-Skills
+claude plugin marketplace add ./journals/computer-science/ICDM-Skills
 claude plugin install icdm-skills
 ```
 

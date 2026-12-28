@@ -70,7 +70,7 @@ NDSS 2028 尚未发布 CFP。本次复核纠正了大部分 2027 评审日程日
 
 ```bash
 # 从仓库克隆处
-claude plugin marketplace add ./NDSS-Skills
+claude plugin marketplace add ./journals/computer-science/NDSS-Skills
 claude plugin install ndss-skills
 ```
 

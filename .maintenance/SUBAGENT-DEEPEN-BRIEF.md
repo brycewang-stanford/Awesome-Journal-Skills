@@ -7,10 +7,10 @@ map" table, "Evidence block N", "<X> fit notes", "Stage-specific moves" skeleton
 quality of the reference packs — WITHOUT changing structure, manifests, or the resource layer.
 
 ## Read first (the quality bar)
-- `Quantitative-Economics-Skills/skills/qe-workflow/SKILL.md`, `.../qe-submission/SKILL.md`,
+- `journals/economics-business/Quantitative-Economics-Skills/skills/qe-workflow/SKILL.md`, `.../qe-submission/SKILL.md`,
   `.../qe-identification-strategy/SKILL.md` — the gold standard for tone/specificity/output contracts.
-- `AEJ-Applied-Economics-Skills/skills/` — a hand-built econ pack at the target quality (94/100).
-- For a management-family pack also skim `Academy-of-Management-Journal-Skills/skills/` for theory-
+- `journals/economics-business/AEJ-Applied-Economics-Skills/skills/` — a hand-built econ pack at the target quality (94/100).
+- For a management-family pack also skim `journals/economics-business/Academy-of-Management-Journal-Skills/skills/` for theory-
   development / methods / review-process craft.
 - The pack you are deepening: read ALL 12 of its current `skills/*/SKILL.md` to learn the exact
   folder names, the current `description:`, and what each skill is supposed to cover.

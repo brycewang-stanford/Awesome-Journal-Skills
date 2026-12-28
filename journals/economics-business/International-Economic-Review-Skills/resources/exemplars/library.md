@@ -10,4 +10,4 @@ Every paper below was checked on 2026-12-27 against its Crossref DOI record (tit
 | theory-empirics balance | Burdett & Mortensen (1998), "Wage Differentials, Employer Size, and Unemployment," 39(2), 257–273. https://doi.org/10.2307/2527292 | verified 2026-12-27 | Do not import a sibling-journal paper without checking venue |
 | concise identification | Carneiro, Hansen & Heckman (2003), "Estimating Distributions of Treatment Effects with an Application to the Returns to Schooling and Measurement of the Effects of Uncertainty on College Choice" (2001 Klein Lecture), 44(2), 361–422. https://doi.org/10.1111/1468-2354.t01-1-00074 | verified 2026-12-27 | Do not import a sibling-journal paper without checking venue |
 
-Shared reviewer-objection reference: [`../../../shared-resources/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).
+Shared reviewer-objection reference: [`../shared/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).

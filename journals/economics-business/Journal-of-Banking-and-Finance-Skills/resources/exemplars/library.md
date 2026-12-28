@@ -21,7 +21,7 @@
 > "banking" and "corporate-finance" papers people *think* are in JBF are actually in one of those three,
 > or in **_Journal of Money, Credit and Banking_ (JMCB)**, the **_World Bank Economic Review_ (WBER)**, or
 > **_Journal of Financial Intermediation_ (JFI)** — a sibling in this very repo. The
-> [Omitted](#omitted-for-lack-of-full-verification-do-not-attribute-to-jbf) section records the specific
+> [Omitted](#omitted-for-lack-of-full-verification-do-not-attribute-to-jbf-without-re-checking) section records the specific
 > traps checked and rejected. When a paper "feels canonical," that is a signal to **suspect JF/RFS/JFE**,
 > not JBF.
 >

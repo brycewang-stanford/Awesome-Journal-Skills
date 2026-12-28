@@ -10,4 +10,4 @@ Every paper below was checked on 2026-12-28 against its Crossref DOI record (tit
 | organizational mechanism | Aguinis & Glavas (2012), "What We Know and Don't Know About Corporate Social Responsibility: A Review and Research Agenda," 38(4), 932–968 (review separating mediators from moderators). https://doi.org/10.1177/0149206311436079 | verified 2026-12-28 | Do not import a sibling-journal paper without checking venue |
 | boundary conditions | Gonzalez-Mulé & Aguinis (2018), "Advancing Theory by Assessing Boundary Conditions With Metaregression: A Critical Review and Best-Practice Recommendations," 44(6), 2246–2273. https://doi.org/10.1177/0149206317710723 | verified 2026-12-28 | Do not import a sibling-journal paper without checking venue |
 
-Shared reviewer-objection reference: [`../../../shared-resources/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).
+Shared reviewer-objection reference: [`../shared/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).

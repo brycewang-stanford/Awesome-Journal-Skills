@@ -20,7 +20,7 @@
 ## 快速开始
 
 ```text
-/plugin marketplace add ./Journal-of-International-Money-and-Finance-Skills
+/plugin marketplace add ./journals/economics-business/Journal-of-International-Money-and-Finance-Skills
 /plugin install jimf-skills
 ```
 

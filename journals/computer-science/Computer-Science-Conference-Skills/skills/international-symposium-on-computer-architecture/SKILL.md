@@ -99,7 +99,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-`ieee-international-symposium-on-high-performance-computer-architecture`, `ieee-acm-international-symposium-on-microarchitecture`, and `architectural-support-for-programming-languages-and-operating-systems` are peers: send a revised paper there for fit or timing, not because it fell short. Better fit elsewhere: `international-conference-for-high-performance-computing-networking-storage-and-analysis` for system-scale HPC, DAC (pack `dac-skills`) for design automation. For a narrower result, consider specialist venues without a profile here: ISPASS (performance analysis), IISWC (workload characterization), PACT (parallel architectures and compilers), or ICCD (computer design).
+`ieee-hpca`, `ieee-acm-international-symposium-on-microarchitecture`, and `acm-asplos` are peers: send a revised paper there for fit or timing, not because it fell short. Better fit elsewhere: `sc-conference` for system-scale HPC, DAC (pack `dac-skills`) for design automation. For a narrower result, consider specialist venues without a profile here: ISPASS (performance analysis), IISWC (workload characterization), PACT (parallel architectures and compilers), or ICCD (computer design).
 
 ## Output format
 

@@ -24,7 +24,7 @@ Twelve agent skills for manuscripts targeted at **Journal of Health Economics (J
 ## Quick Start
 
 ```text
-/plugin marketplace add ./Journal-of-Health-Economics-Skills
+/plugin marketplace add ./journals/economics-business/Journal-of-Health-Economics-Skills
 /plugin install jhe-skills
 ```
 

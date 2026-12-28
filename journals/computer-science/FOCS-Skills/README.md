@@ -89,7 +89,7 @@ own marketplace manifest):
 
 ```bash
 # From a clone of the repository
-claude plugin marketplace add ./FOCS-Skills
+claude plugin marketplace add ./journals/computer-science/FOCS-Skills
 claude plugin install focs-skills
 ```
 

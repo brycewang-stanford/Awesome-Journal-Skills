@@ -10,4 +10,4 @@ Citations checked 2026-12-28 against the publisher's DOI metadata (Crossref): ti
 | moderation logic | Iacobucci et al. (2015), "The median split: Robust, refined, and revived," 25(4), 690–704, the authors' rebuttal; read with their original article, 25(4), 652–665 (https://doi.org/10.1016/j.jcps.2014.12.002), and the critique by McClelland et al. (2015), 25(4), 679–689 (https://doi.org/10.1016/j.jcps.2015.05.006) | Citation verified: https://doi.org/10.1016/j.jcps.2015.06.014 | Do not import a sibling-journal paper without checking venue |
 | consumer welfare | Dunn, Gilbert & Wilson (2011), "If money doesn't make you happy, then you probably aren't spending it right," 21(2), 115–125 | Citation verified: https://doi.org/10.1016/j.jcps.2011.02.002 | Do not import a sibling-journal paper without checking venue |
 
-Shared reviewer-objection reference: [`../../../shared-resources/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).
+Shared reviewer-objection reference: [`../shared/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).

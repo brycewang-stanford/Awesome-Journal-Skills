@@ -136,7 +136,7 @@ Review phase and after:
 The pack ships as a Claude Code plugin. From this repository:
 
 ```bash
-claude plugin marketplace add ./SIGIR-Skills
+claude plugin marketplace add ./journals/computer-science/SIGIR-Skills
 claude plugin install sigir-skills
 ```
 

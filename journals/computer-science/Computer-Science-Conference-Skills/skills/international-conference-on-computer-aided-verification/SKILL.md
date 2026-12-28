@@ -99,7 +99,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-**Better fit elsewhere:** `acm-sigplan-symposium-on-principles-of-programming-languages` or `acm-sigplan-conference-on-programming-language-design-and-implementation` when a language, type system, or program analysis is the core, `acm-ieee-symposium-on-logic-in-computer-science` for logical foundations, `international-conference-on-theory-and-applications-of-satisfiability-testing` for solver advances. POPL, PLDI, and LICS are not easier targets.
+**Better fit elsewhere:** `acm-sigplan-symposium-on-principles-of-programming-languages` or `acm-pldi` when a language, type system, or program analysis is the core, `acm-ieee-symposium-on-logic-in-computer-science` for logical foundations, `sat-conference` for solver advances. POPL, PLDI, and LICS are not easier targets.
 
 **Closest alternatives:** TACAS (`tacas-skills`), with heavy overlap and a spring calendar; FMCAD for hardware-oriented or applied model checking and VMCAI for abstract interpretation and earlier-stage work (neither in this roster).
 

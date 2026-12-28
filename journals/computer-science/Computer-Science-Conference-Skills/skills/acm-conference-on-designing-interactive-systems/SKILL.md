@@ -38,8 +38,8 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Use this profile when the paper's main result is design knowledge that a DIS subcommittee would
   recognize, not when design is only the wrapper for a behavioral or technical result.
 - Closest roster neighbors to compare before final routing: `acm-chi-conference-on-human-factors-in-computing-systems`
-  (CHI), `acm-conference-on-computer-supported-cooperative-work-and-social-computing`
-  (CSCW), `acm-international-conference-on-tangible-embedded-and-embodied-interaction` (TEI),
+  (CHI), `acm-cscw`
+  (CSCW), `acm-tei` (TEI),
   `acm-interactive-surfaces-and-spaces` (ISS). Break ties by contribution type and evidence shape.
 
 ## DIS-specific routing detail
@@ -95,7 +95,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-- **Better fit elsewhere (not easier):** `acm-chi-conference-on-human-factors-in-computing-systems` for empirical HCI findings; `acm-symposium-on-user-interface-software-and-technology` for a new interface technology; `acm-conference-on-computer-supported-cooperative-work-and-social-computing` for collaborative practice; `acm-international-conference-on-tangible-embedded-and-embodied-interaction` for tangible and embodied work.
+- **Better fit elsewhere (not easier):** `acm-chi-conference-on-human-factors-in-computing-systems` for empirical HCI findings; `acm-symposium-on-user-interface-software-and-technology` for a new interface technology; `acm-cscw` for collaborative practice; `acm-tei` for tangible and embodied work.
 - **Smaller venues or formats:** ACM Creativity & Cognition or NordiCHI (no profiles in this bundle), or a design or HCI journal when the argument needs a longer reflective or longitudinal presentation. At DIS itself, a visually argued piece can go to Pictorials, and a working piece to Interactivity & Arts.
 
 ## Output format

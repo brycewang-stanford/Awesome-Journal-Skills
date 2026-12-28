@@ -74,7 +74,7 @@ Important Dates 与组委会页面、FSE 2026 call（历史）、FSE HotCRP 站�
 
 ```bash
 # 从仓库克隆处
-claude plugin marketplace add ./FSE-Skills
+claude plugin marketplace add ./journals/computer-science/FSE-Skills
 claude plugin install fse-skills
 ```
 

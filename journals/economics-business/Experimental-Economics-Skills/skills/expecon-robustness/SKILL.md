@@ -54,7 +54,7 @@ Run the battery, don't just enumerate it. Full map:
 - **Exhibits:** `etable` / `did_summary_to_latex` from the handle — no retyped numbers.
 
 Decisive checks in the body, exhaustive battery in the appendix.
-[JF execution walkthrough](../../../Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md).
+[JF execution walkthrough](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/journals/economics-business/Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md).
 ## Checklist
 
 - [ ] Sample size justified via MDE + power **at the group/session unit**; realized power reported

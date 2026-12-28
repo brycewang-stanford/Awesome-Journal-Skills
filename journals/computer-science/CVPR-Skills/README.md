@@ -85,7 +85,7 @@ marketplace manifest):
 
 ```bash
 # From a clone of the repository
-claude plugin marketplace add ./CVPR-Skills
+claude plugin marketplace add ./journals/computer-science/CVPR-Skills
 claude plugin install cvpr-skills
 ```
 

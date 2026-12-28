@@ -10,4 +10,4 @@ Access date: 2026-12-28. Title, authors, journal, volume, issue and pages of eve
 | workforce analytics | Minbaeva, D. B. (2018). Building credible human capital analytics for organizational competitive advantage. *HRM*, 57(3), 701–713. [DOI](https://doi.org/10.1002/hrm.21848) | verified 2026-12-28 | Do not import a sibling-journal paper without checking venue |
 | strategic HR | Wright, P. M., McMahan, G. C., McCormick, B., & Sherman, W. S. (1998). Strategy, core competence, and HR involvement as determinants of HR effectiveness and refinery performance. *HRM*, 37(1), 17–29. [DOI](https://doi.org/10.1002/%28SICI%291099-050X%28199821%2937:1%3C17::AID-HRM3%3E3.0.CO;2-Y) | verified 2026-12-28 | Do not import a sibling-journal paper without checking venue |
 
-Shared reviewer-objection reference: [`../../../shared-resources/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).
+Shared reviewer-objection reference: [`../shared/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).

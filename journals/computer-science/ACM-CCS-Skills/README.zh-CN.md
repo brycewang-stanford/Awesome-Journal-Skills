@@ -78,7 +78,7 @@ skills。CCS 是 SIGSAC 的旗舰会议，与 IEEE S&P、USENIX Security、NDSS 
 
 ```bash
 # 在仓库克隆中
-claude plugin marketplace add ./ACM-CCS-Skills
+claude plugin marketplace add ./journals/computer-science/ACM-CCS-Skills
 claude plugin install acm-ccs-skills
 ```
 

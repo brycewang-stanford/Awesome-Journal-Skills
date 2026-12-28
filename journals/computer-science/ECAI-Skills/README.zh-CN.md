@@ -82,7 +82,7 @@ ECAI 2027 尚未公布的项）见 [`resources/official-source-map.md`](resource
 
 ```bash
 # 在仓库克隆中执行
-claude plugin marketplace add ./ECAI-Skills
+claude plugin marketplace add ./journals/computer-science/ECAI-Skills
 claude plugin install ecai-skills
 ```
 

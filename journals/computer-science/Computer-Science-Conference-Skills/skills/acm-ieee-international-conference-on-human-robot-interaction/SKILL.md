@@ -38,9 +38,9 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Use this profile when the paper would lose its main claim if the interaction between people and
   robots were taken out.
 - Closest neighbors to compare before final routing:
-  `ieee-international-conference-on-robot-and-human-interactive-communication` (RO-MAN),
+  `ieee-ro-man` (RO-MAN),
   `acm-chi-conference-on-human-factors-in-computing-systems` (CHI),
-  `ieee-rsj-international-conference-on-intelligent-robots-and-systems` (IROS), and
+  `ieee-rsj-iros` (IROS), and
   `robotics-science-and-systems` (RSS). Check the current call on humanrobotinteraction.org.
 
 ## What distinguishes HRI from its closest siblings
@@ -105,8 +105,8 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-- **Better fit elsewhere:** `acm-chi-conference-on-human-factors-in-computing-systems` when the insight is about people and technology in general; `ieee-international-conference-on-robotics-and-automation` or `ieee-rsj-international-conference-on-intelligent-robots-and-systems` when the robot capability is the result.
-- **Broader or smaller-scope options:** `ieee-international-conference-on-robot-and-human-interactive-communication`; HRI's own Short Contributions (datasets, code, replication; 4 pages in 2027); or its Late-Breaking Reports for early results. The 2027 deadlines of both HRI tracks have passed (October 1 and December 8, 2026).
+- **Better fit elsewhere:** `acm-chi-conference-on-human-factors-in-computing-systems` when the insight is about people and technology in general; `ieee-international-conference-on-robotics-and-automation` or `ieee-rsj-iros` when the robot capability is the result.
+- **Broader or smaller-scope options:** `ieee-ro-man`; HRI's own Short Contributions (datasets, code, replication; 4 pages in 2027); or its Late-Breaking Reports for early results. The 2027 deadlines of both HRI tracks have passed (October 1 and December 8, 2026).
 
 ## Output format
 

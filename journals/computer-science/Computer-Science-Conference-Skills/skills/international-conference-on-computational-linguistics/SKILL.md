@@ -37,7 +37,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Use this profile only when the manuscript's central contribution is genuinely in computational
   linguistics and the author can say why COLING reviewers are the primary audience, not merely
   a convenient deadline.
-- Closest roster neighbors to compare before final routing: `annual-meeting-of-the-association-for-computational-linguistics` (ACL), `conference-on-empirical-methods-in-natural-language-processing` (EMNLP), `north-american-chapter-of-the-association-for-computational-linguistics` (NAACL), `joint-international-conference-on-computational-linguistics-language-resources-and-evaluation` (LREC / LREC-COLING). Break ties by contribution type, evidence shape, reviewer community, and the
+- Closest roster neighbors to compare before final routing: `annual-meeting-of-the-association-for-computational-linguistics` (ACL), `conference-on-empirical-methods-in-natural-language-processing` (EMNLP), `naacl-conference` (NAACL), `lrec-coling-conference` (LREC / LREC-COLING). Break ties by contribution type, evidence shape, reviewer community, and the
   current official CFP for the edition you are targeting.
 
 ## COLING-specific routing detail
@@ -92,7 +92,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-`annual-meeting-of-the-association-for-computational-linguistics` and `conference-on-empirical-methods-in-natural-language-processing` are peers or more selective, not fallbacks; `north-american-chapter-of-the-association-for-computational-linguistics` and `european-chapter-of-the-association-for-computational-linguistics` are other general options when their calls are open. Smaller, more focused venues are realistic next steps: `starsem-conference-on-computational-semantics` for semantics (it takes ARR commitments in 2027), `conference-on-computational-natural-language-learning` (direct submission in 2027), `international-natural-language-generation-conference` for generation, and `sigdial-conference-on-discourse-and-dialogue` for dialogue. COLING takes language-resource papers too, but when the resource itself is the whole contribution, compare LREC (`joint-international-conference-on-computational-linguistics-language-resources-and-evaluation`).
+`annual-meeting-of-the-association-for-computational-linguistics` and `conference-on-empirical-methods-in-natural-language-processing` are peers or more selective, not fallbacks; `naacl-conference` and `eacl-conference` are other general options when their calls are open. Smaller, more focused venues are realistic next steps: `starsem-conference-on-computational-semantics` for semantics (it takes ARR commitments in 2027), `conference-on-computational-natural-language-learning` (direct submission in 2027), `international-natural-language-generation-conference` for generation, and `sigdial-conference-on-discourse-and-dialogue` for dialogue. COLING takes language-resource papers too, but when the resource itself is the whole contribution, compare LREC (`lrec-coling-conference`).
 
 ## Output format
 

@@ -80,7 +80,7 @@ Report the **economic magnitude** the QJE body expects; route the full diagnosti
 battery to the appendix, and keep every number reproducible for `qje-replication-package`.
 If StatsPAI/Stata are not connected, adapt the vendored `resources/code/` skeleton and
 flag any unverified number. A run end-to-end (synthetic data, real returns) is in the
-[JF execution walkthrough](../../../Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md).
+[JF execution walkthrough](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/journals/economics-business/Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md).
 
 ## Checklist
 

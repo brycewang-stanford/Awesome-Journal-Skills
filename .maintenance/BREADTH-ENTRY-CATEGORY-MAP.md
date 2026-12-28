@@ -220,16 +220,16 @@ one-conference-one-depth-pack work. It preserves the AI-first ordering requested
 - `acm-sigkdd-conference-on-knowledge-discovery-and-data-mining`
 - `ieee-international-conference-on-data-mining`
 - `siam-international-conference-on-data-mining`
-- `european-conference-on-machine-learning-and-principles-and-practice-of-knowledge-discovery`
+- `ecml-pkdd-conference`
 - `acm-conference-on-recommender-systems`
 - `the-web-conference`
 - `acm-international-conference-on-web-search-and-data-mining`
-- `acm-international-conference-on-information-and-knowledge-management`
+- `acm-cikm`
 - `international-semantic-web-conference`
 - `international-conference-on-knowledge-capture`
-- `acm-sigir-conference-on-research-and-development-in-information-retrieval`
+- `acm-sigir`
 - `european-conference-on-information-retrieval`
-- `acm-sigir-conference-on-human-information-interaction-and-retrieval`
+- `acm-chiir`
 - `acm-ieee-joint-conference-on-digital-libraries`
 - `conference-and-labs-of-the-evaluation-forum`
 - `text-retrieval-conference`
@@ -237,11 +237,11 @@ one-conference-one-depth-pack work. It preserves the AI-first ordering requested
 ### Planning, Reasoning, Agents, Constraints, and Responsible AI (9)
 
 - `international-conference-on-automated-planning-and-scheduling`
-- `international-conference-on-principles-of-knowledge-representation-and-reasoning`
-- `international-conference-on-autonomous-agents-and-multiagent-systems`
-- `international-conference-on-principles-and-practice-of-constraint-programming`
-- `international-conference-on-theory-and-applications-of-satisfiability-testing`
-- `integration-of-constraint-programming-artificial-intelligence-and-operations-research`
+- `kr-conference`
+- `aamas-conference`
+- `cp-conference`
+- `sat-conference`
+- `cpaior-conference`
 - `aaai-acm-conference-on-ai-ethics-and-society`
 - `acm-conference-on-fairness-accountability-and-transparency`
 - `aaai-conference-on-human-computation-and-crowdsourcing`
@@ -273,44 +273,44 @@ one-conference-one-depth-pack work. It preserves the AI-first ordering requested
 
 - `annual-meeting-of-the-association-for-computational-linguistics`
 - `conference-on-empirical-methods-in-natural-language-processing`
-- `north-american-chapter-of-the-association-for-computational-linguistics`
-- `european-chapter-of-the-association-for-computational-linguistics`
+- `naacl-conference`
+- `eacl-conference`
 - `international-conference-on-computational-linguistics`
 - `conference-on-computational-natural-language-learning`
 - `international-natural-language-generation-conference`
 - `sigdial-conference-on-discourse-and-dialogue`
-- `joint-international-conference-on-computational-linguistics-language-resources-and-evaluation`
+- `lrec-coling-conference`
 - `starsem-conference-on-computational-semantics`
 - `interspeech`
-- `ieee-international-conference-on-acoustics-speech-and-signal-processing`
+- `ieee-icassp`
 - `ieee-automatic-speech-recognition-and-understanding-workshop`
 - `ieee-spoken-language-technology-workshop`
 
 ### Robotics and Automation (12)
 
 - `ieee-international-conference-on-robotics-and-automation`
-- `ieee-rsj-international-conference-on-intelligent-robots-and-systems`
+- `ieee-rsj-iros`
 - `robotics-science-and-systems`
 - `conference-on-robot-learning`
 - `acm-ieee-international-conference-on-human-robot-interaction`
-- `ieee-international-conference-on-robot-and-human-interactive-communication`
-- `ieee-international-conference-on-automation-science-and-engineering`
+- `ieee-ro-man`
+- `ieee-case`
 - `international-symposium-on-robotics-research`
 - `international-symposium-on-experimental-robotics`
 - `robocup`
 - `ieee-ras-international-conference-on-humanoid-robots`
-- `international-symposium-on-distributed-autonomous-robotic-systems`
+- `dars-symposium`
 
 ### HCI, Visualization, Accessibility, and Interactive Systems (15)
 
 - `acm-chi-conference-on-human-factors-in-computing-systems`
 - `acm-symposium-on-user-interface-software-and-technology`
-- `acm-conference-on-computer-supported-cooperative-work-and-social-computing`
+- `acm-cscw`
 - `acm-conference-on-designing-interactive-systems`
 - `acm-conference-on-intelligent-user-interfaces`
-- `acm-international-joint-conference-on-pervasive-and-ubiquitous-computing`
-- `acm-international-conference-on-mobile-human-computer-interaction`
-- `acm-international-conference-on-tangible-embedded-and-embodied-interaction`
+- `acm-ubicomp`
+- `acm-mobilehci`
+- `acm-tei`
 - `acm-sigaccess-conference-on-computers-and-accessibility`
 - `international-conference-on-advanced-visual-interfaces`
 - `ieee-visualization-conference`
@@ -332,13 +332,13 @@ one-conference-one-depth-pack work. It preserves the AI-first ordering requested
 - `eurosys`
 - `usenix-annual-technical-conference`
 - `usenix-conference-on-file-and-storage-technologies`
-- `architectural-support-for-programming-languages-and-operating-systems`
+- `acm-asplos`
 - `international-symposium-on-computer-architecture`
 - `ieee-acm-international-symposium-on-microarchitecture`
-- `ieee-international-symposium-on-high-performance-computer-architecture`
-- `international-conference-for-high-performance-computing-networking-storage-and-analysis`
-- `acm-sigplan-symposium-on-principles-and-practice-of-parallel-programming`
-- `acm-international-symposium-on-high-performance-parallel-and-distributed-computing`
+- `ieee-hpca`
+- `sc-conference`
+- `acm-ppopp`
+- `acm-hpdc`
 - `acm-sigmetrics`
 - `acm-workshop-on-hot-topics-in-networks`
 
@@ -349,29 +349,29 @@ one-conference-one-depth-pack work. It preserves the AI-first ordering requested
 - `acm-conference-on-computer-and-communications-security`
 - `network-and-distributed-system-security-symposium`
 - `privacy-enhancing-technologies-symposium`
-- `international-symposium-on-research-in-attacks-intrusions-and-defenses`
+- `raid-symposium`
 - `annual-computer-security-applications-conference`
 - `european-symposium-on-research-in-computer-security`
 - `acm-asia-conference-on-computer-and-communications-security`
-- `acm-conference-on-security-and-privacy-in-wireless-and-mobile-networks`
+- `acm-wisec`
 - `iacr-conference-on-cryptographic-hardware-and-embedded-systems`
 - `financial-cryptography-and-data-security`
 
 ### Software Engineering, Programming Languages, and Formal Methods (16)
 
 - `international-conference-on-software-engineering`
-- `acm-international-conference-on-the-foundations-of-software-engineering`
-- `ieee-acm-international-conference-on-automated-software-engineering`
-- `acm-sigsoft-international-symposium-on-software-testing-and-analysis`
+- `acm-fse`
+- `ieee-acm-ase`
+- `acm-issta`
 - `mining-software-repositories`
-- `ieee-international-conference-on-software-maintenance-and-evolution`
-- `ieee-international-conference-on-software-analysis-evolution-and-reengineering`
-- `international-symposium-on-empirical-software-engineering-and-measurement`
+- `ieee-icsme`
+- `ieee-saner`
+- `esem-symposium`
 - `ieee-international-requirements-engineering-conference`
-- `acm-ieee-international-conference-on-model-driven-engineering-languages-and-systems`
-- `acm-sigplan-conference-on-programming-language-design-and-implementation`
+- `acm-ieee-models`
+- `acm-pldi`
 - `acm-sigplan-symposium-on-principles-of-programming-languages`
-- `acm-sigplan-conference-on-object-oriented-programming-systems-languages-and-applications`
+- `acm-oopsla`
 - `acm-sigplan-international-conference-on-functional-programming`
 - `international-conference-on-computer-aided-verification`
 - `acm-ieee-symposium-on-logic-in-computer-science`

@@ -38,10 +38,10 @@ Because CS conferences change deadlines, templates, page limits, review workflow
   outlet.
 - Closest roster neighbors to compare before final routing:
   `conference-and-labs-of-the-evaluation-forum` (CLEF, the other evaluation campaign here),
-  `acm-sigir-conference-on-research-and-development-in-information-retrieval` (SIGIR),
+  `acm-sigir` (SIGIR),
   `european-conference-on-information-retrieval` (ECIR),
-  `acm-international-conference-on-information-and-knowledge-management` (CIKM),
-  `acm-sigir-conference-on-human-information-interaction-and-retrieval` (CHIIR). Break ties by
+  `acm-cikm` (CIKM),
+  `acm-chiir` (CHIIR). Break ties by
   contribution type, evidence shape, reviewer community, and the current official CFP from
   trec.nist.gov.
 
@@ -104,7 +104,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the work is a finished paper, send it to a reviewed venue: `acm-sigir-conference-on-research-and-development-in-information-retrieval` for a strong general IR contribution, `european-conference-on-information-retrieval` (which has separate resource and replicability calls), `acm-international-conference-on-information-and-knowledge-management` when data or knowledge management shares the claim, or `acm-sigir-conference-on-human-information-interaction-and-retrieval` for user studies of search.
+If the work is a finished paper, send it to a reviewed venue: `acm-sigir` for a strong general IR contribution, `european-conference-on-information-retrieval` (which has separate resource and replicability calls), `acm-cikm` when data or knowledge management shares the claim, or `acm-chiir` for user studies of search.
 
 If no TREC track fits or registration has closed, the other evaluation campaign profiled here is `conference-and-labs-of-the-evaluation-forum`, whose labs have their own registration window (open until April 16, 2027 for CLEF 2027). A test collection you built yourself is a resource paper, or a proposal for a future TREC track.
 

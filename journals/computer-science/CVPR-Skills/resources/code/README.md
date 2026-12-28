@@ -7,14 +7,14 @@ automated by the shared script.
 
 ## Shared kit entry points
 
-- [`../../../shared-resources/ml-conference-methods/README.md`](../shared/ml-conference-methods/README.md)
-- [`../../../shared-resources/ml-conference-methods/experiment-matrix.md`](../shared/ml-conference-methods/experiment-matrix.md)
-- [`../../../shared-resources/ml-conference-methods/reproducibility-artifact-checklist.md`](../shared/ml-conference-methods/reproducibility-artifact-checklist.md)
-- [`../../../shared-resources/ml-conference-methods/code/check_repro_package.py`](../shared/ml-conference-methods/code/check_repro_package.py)
+- [`../shared/ml-conference-methods/README.md`](../shared/ml-conference-methods/README.md)
+- [`../shared/ml-conference-methods/experiment-matrix.md`](../shared/ml-conference-methods/experiment-matrix.md)
+- [`../shared/ml-conference-methods/reproducibility-artifact-checklist.md`](../shared/ml-conference-methods/reproducibility-artifact-checklist.md)
+- [`../shared/ml-conference-methods/code/check_repro_package.py`](../shared/ml-conference-methods/code/check_repro_package.py)
 
 ```bash
 # Smoke-check the anonymous supplement's code directory before zipping it
-python3 ../../../shared-resources/ml-conference-methods/code/check_repro_package.py /path/to/supplement/code
+python3 ../shared/ml-conference-methods/code/check_repro_package.py /path/to/supplement/code
 ```
 
 ## What the shared kit does NOT check (CVPR-specific, do manually)

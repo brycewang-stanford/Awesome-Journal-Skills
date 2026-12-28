@@ -99,7 +99,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-Better fit elsewhere: `acm-mobicom` when the wireless or network mechanism is the result, `acm-international-joint-conference-on-pervasive-and-ubiquitous-computing` when user behavior or context is, `usenix-symposium-on-networked-systems-design-and-implementation` when the system is not specifically mobile. All three are highly selective too, so choose them for fit, not as an easier second try.
+Better fit elsewhere: `acm-mobicom` when the wireless or network mechanism is the result, `acm-ubicomp` when user behavior or context is, `usenix-symposium-on-networked-systems-design-and-implementation` when the system is not specifically mobile. All three are highly selective too, so choose them for fit, not as an easier second try.
 
 Bold idea without a full on-device evaluation: the Emerging Ideas track, HotMobile, or a workshop.
 

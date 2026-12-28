@@ -72,7 +72,7 @@ proceedings 与 dblp）因 `*.eurosys.org` 当时返回 HTTP 403，是通过搜�
 
 ```bash
 # 在仓库克隆目录下
-claude plugin marketplace add ./EuroSys-Skills
+claude plugin marketplace add ./journals/computer-science/EuroSys-Skills
 claude plugin install eurosys-skills
 ```
 

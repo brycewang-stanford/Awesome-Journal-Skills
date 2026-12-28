@@ -93,7 +93,7 @@ manifest):
 
 ```bash
 # From a clone of the repository
-claude plugin marketplace add ./IPSN-Skills
+claude plugin marketplace add ./journals/computer-science/IPSN-Skills
 claude plugin install ipsn-skills
 ```
 

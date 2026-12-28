@@ -10,14 +10,14 @@ referenced here - wrong toolchain for log-driven mining work.)
 
 | Piece | Path |
 | --- | --- |
-| Kit overview | [`../../../shared-resources/ml-conference-methods/README.md`](../shared/ml-conference-methods/README.md) |
-| Experiment matrix template | [`../../../shared-resources/ml-conference-methods/experiment-matrix.md`](../shared/ml-conference-methods/experiment-matrix.md) |
-| Artifact checklist | [`../../../shared-resources/ml-conference-methods/reproducibility-artifact-checklist.md`](../shared/ml-conference-methods/reproducibility-artifact-checklist.md) |
-| Package smoke checker | [`../../../shared-resources/ml-conference-methods/code/check_repro_package.py`](../shared/ml-conference-methods/code/check_repro_package.py) |
+| Kit overview | [`../shared/ml-conference-methods/README.md`](../shared/ml-conference-methods/README.md) |
+| Experiment matrix template | [`../shared/ml-conference-methods/experiment-matrix.md`](../shared/ml-conference-methods/experiment-matrix.md) |
+| Artifact checklist | [`../shared/ml-conference-methods/reproducibility-artifact-checklist.md`](../shared/ml-conference-methods/reproducibility-artifact-checklist.md) |
+| Package smoke checker | [`../shared/ml-conference-methods/code/check_repro_package.py`](../shared/ml-conference-methods/code/check_repro_package.py) |
 
 ```bash
 # run the structural smoke check on the anonymous repo before the PDF cites it
-python3 ../../../shared-resources/ml-conference-methods/code/check_repro_package.py /path/to/anon-artifact
+python3 ../shared/ml-conference-methods/code/check_repro_package.py /path/to/anon-artifact
 ```
 
 ## Reading the kit through WSDM eyes

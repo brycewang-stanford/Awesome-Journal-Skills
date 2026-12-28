@@ -86,7 +86,7 @@ marketplace manifest):
 
 ```bash
 # From a clone of the repository
-claude plugin marketplace add ./SODA-Skills
+claude plugin marketplace add ./journals/computer-science/SODA-Skills
 claude plugin install soda-skills
 ```
 

@@ -12,7 +12,7 @@
 
 面向 **30 个旗舰英文临床专科期刊** 的 agent skill 合集 —— 在综合四大刊（NEJM、Lancet、JAMA、BMJ）与自然科学合集已覆盖的宽专科刊之上，进一步加深临床医学版图。覆盖 JAMA Network 专科子刊（内科、肿瘤、心脏、神经、儿科、精神、外科），Lancet 专科子刊（呼吸、糖尿病与内分泌、公共卫生、精神病学），以及肿瘤、呼吸/重症、肾脏、内分泌、肝病/消化、变态反应/免疫、风湿、神经病学、放射、麻醉、妇产、泌尿等领域的学会/专科旗舰刊。
 
-本合集是 [`English-NaturalScience-Journal-Skills`](../../multidisciplinary/English-NaturalScience-Journal-Skills/) 的临床专科姊妹包（综合四大刊与宽专科刊在自然科学合集内）。与姊妹包一致：**每刊一张自洽的「定位 + 写作风格」skill**，外加 `en-clinmed-journal-workflow` 路由卡。每张 skill 回答：*我的研究是否对口该专科刊、该如何框定、该刊期待什么临床证据与报告规范、投稿前必须回官网复核哪些细则（文章类型、报告清单、试验注册、伦理、利益冲突披露）。*
+本合集是 [`English-NaturalScience-Journal-Skills`](https://github.com/brycewang-stanford/Awesome-Journal-Skills/tree/main/journals/multidisciplinary/English-NaturalScience-Journal-Skills) 的临床专科姊妹包（综合四大刊与宽专科刊在自然科学合集内）。与姊妹包一致：**每刊一张自洽的「定位 + 写作风格」skill**，外加 `en-clinmed-journal-workflow` 路由卡。每张 skill 回答：*我的研究是否对口该专科刊、该如何框定、该刊期待什么临床证据与报告规范、投稿前必须回官网复核哪些细则（文章类型、报告清单、试验注册、伦理、利益冲突披露）。*
 
 > 这些 skill 仅为**选刊定位与写作风格**辅助，**不构成临床、诊断或监管建议**。
 

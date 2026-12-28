@@ -95,7 +95,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 - **Peers for another cycle, not a fallback:** `acm-sigmod-international-conference-on-management-of-data` and `international-conference-on-very-large-data-bases`. A paper rejected from ICDE may not return to ICDE for a year, so compare their calendars first.
 - **Better fit elsewhere:** `acm-sigkdd-conference-on-knowledge-discovery-and-data-mining` when the mining method is the result.
-- **Smaller or broader:** EDBT (pack `edbt-skills`), `acm-international-conference-on-information-and-knowledge-management`, or SSDBM and DASFAA (no profiles here).
+- **Smaller or broader:** EDBT (pack `edbt-skills`), `acm-cikm`, or SSDBM and DASFAA (no profiles here).
 
 ## Output format
 

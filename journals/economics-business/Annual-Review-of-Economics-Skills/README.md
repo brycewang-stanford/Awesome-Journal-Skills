@@ -24,7 +24,7 @@ Twelve agent skills for manuscripts targeted at **Annual Review of Economics (AR
 ## Quick Start
 
 ```text
-/plugin marketplace add ./Annual-Review-of-Economics-Skills
+/plugin marketplace add ./journals/economics-business/Annual-Review-of-Economics-Skills
 /plugin install annual-review-of-economics-skills
 ```
 

@@ -20,7 +20,7 @@
 ## 快速开始
 
 ```text
-/plugin marketplace add ./World-Development-Skills
+/plugin marketplace add ./journals/economics-business/World-Development-Skills
 /plugin install world-development-skills
 ```
 

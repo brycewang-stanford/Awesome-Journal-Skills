@@ -24,7 +24,7 @@ Twelve agent skills for manuscripts targeted at **Journal of Consumer Psychology
 ## Quick Start
 
 ```text
-/plugin marketplace add ./Journal-of-Consumer-Psychology-Skills
+/plugin marketplace add ./journals/economics-business/Journal-of-Consumer-Psychology-Skills
 /plugin install jcp-skills
 ```
 

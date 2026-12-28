@@ -21,7 +21,7 @@
 ## 快速开始
 
 ```text
-/plugin marketplace add ./Journal-of-Public-Policy-and-Marketing-Skills
+/plugin marketplace add ./journals/economics-business/Journal-of-Public-Policy-and-Marketing-Skills
 /plugin install jppm-skills
 ```
 

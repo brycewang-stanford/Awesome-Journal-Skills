@@ -10,4 +10,4 @@ Access date: 2026-12-28. Title, authors, journal, volume, issue and pages of eve
 | regulatory incidence | Peltzman, S. (1976). Toward a more general theory of regulation. *JLE*, 19(2), 211–240. [DOI](https://doi.org/10.1086/466865) | verified 2026-12-28 | Do not import a sibling-journal paper without checking venue |
 | court or statute design | Landes, W. M. (1971). An economic analysis of the courts. *JLE*, 14(1), 61–107. [DOI](https://doi.org/10.1086/466704) | verified 2026-12-28 | Do not import a sibling-journal paper without checking venue |
 
-Shared reviewer-objection reference: [`../../../shared-resources/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).
+Shared reviewer-objection reference: [`../shared/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).

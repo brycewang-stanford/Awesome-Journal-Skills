@@ -76,7 +76,7 @@ winter：abstract 2027-01-04、投稿 2027-01-11（AoE）。** 完整记录（�
 
 ```bash
 # 从仓库克隆处
-claude plugin marketplace add ./SIGMETRICS-Skills
+claude plugin marketplace add ./journals/computer-science/SIGMETRICS-Skills
 claude plugin install sigmetrics-skills
 ```
 

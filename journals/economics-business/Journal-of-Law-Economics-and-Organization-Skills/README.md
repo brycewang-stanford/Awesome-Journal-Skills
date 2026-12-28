@@ -24,7 +24,7 @@ Twelve agent skills for manuscripts targeted at **Journal of Law, Economics, and
 ## Quick Start
 
 ```text
-/plugin marketplace add ./Journal-of-Law-Economics-and-Organization-Skills
+/plugin marketplace add ./journals/economics-business/Journal-of-Law-Economics-and-Organization-Skills
 /plugin install jleo-skills
 ```
 

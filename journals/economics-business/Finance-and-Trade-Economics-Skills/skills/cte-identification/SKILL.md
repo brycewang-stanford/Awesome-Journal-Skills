@@ -82,7 +82,7 @@ description: Use when the empirical identification strategy is the bottleneck fo
 - **敏感性：**`oster_delta` / `sensemakr` 评估未观测混淆。
 
 正文报告**经济量级**（相当于均值百分比 / 折算金额），完整 battery 进附录；每个数字都能复现。端到端真跑示例见
-[JF 执行 walkthrough](../../../Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md)。若 StatsPAI / Stata 未连接，改用 `resources/code/` 并标注未验证数字。
+[JF 执行 walkthrough](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/journals/economics-business/Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md)。若 StatsPAI / Stata 未连接，改用 `resources/code/` 并标注未验证数字。
 
 ## 必查清单
 

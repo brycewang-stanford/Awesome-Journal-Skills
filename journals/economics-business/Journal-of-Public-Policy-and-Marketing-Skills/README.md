@@ -26,7 +26,7 @@ Twelve agent skills for manuscripts targeted at the **Journal of Public Policy &
 ## Quick Start
 
 ```text
-/plugin marketplace add ./Journal-of-Public-Policy-and-Marketing-Skills
+/plugin marketplace add ./journals/economics-business/Journal-of-Public-Policy-and-Marketing-Skills
 /plugin install jppm-skills
 ```
 

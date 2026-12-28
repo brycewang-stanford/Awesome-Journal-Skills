@@ -114,7 +114,7 @@ SOSP-Skills/
 │   ├── external_tools.md
 │   ├── exemplars/library.md
 │   ├── worked-examples/01-introduction.md
-│   └── code/README.md        # adapter to ../shared-resources/ml-conference-methods
+│   └── code/README.md        # adapter to shared-resources/ml-conference-methods
 ├── README.md / README.zh-CN.md
 └── LICENSE (MIT)
 ```

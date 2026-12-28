@@ -20,7 +20,7 @@
 ## 快速开始
 
 ```text
-/plugin marketplace add ./Entrepreneurship-Theory-and-Practice-Skills
+/plugin marketplace add ./journals/economics-business/Entrepreneurship-Theory-and-Practice-Skills
 /plugin install entrepreneurship-theory-and-practice-skills
 ```
 

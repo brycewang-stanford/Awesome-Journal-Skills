@@ -73,7 +73,7 @@ theorem-proof 论文；以 **匿名** 方式、按 **`lipics-v2021`** 15 页格�
 
 ```bash
 # 从仓库克隆处
-claude plugin marketplace add ./ICDT-Skills
+claude plugin marketplace add ./journals/computer-science/ICDT-Skills
 claude plugin install icdt-skills
 ```
 

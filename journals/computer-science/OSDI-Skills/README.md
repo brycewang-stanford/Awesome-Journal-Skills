@@ -90,7 +90,7 @@ marketplace manifest):
 
 ```bash
 # From a clone of the repository
-claude plugin marketplace add ./OSDI-Skills
+claude plugin marketplace add ./journals/computer-science/OSDI-Skills
 claude plugin install osdi-skills
 ```
 

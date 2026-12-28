@@ -82,7 +82,7 @@ manifest):
 
 ```bash
 # From a clone of the repository
-claude plugin marketplace add ./SoCC-Skills
+claude plugin marketplace add ./journals/computer-science/SoCC-Skills
 claude plugin install socc-skills
 ```
 

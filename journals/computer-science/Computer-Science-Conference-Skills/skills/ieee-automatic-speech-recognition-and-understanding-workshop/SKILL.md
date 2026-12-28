@@ -94,7 +94,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ASLI has a second tier of its own: accepted papers that are not selected for the main proceedings appear in Findings of ASLI.
 
-After a rejection, `interspeech` (speech broadly) and `ieee-international-conference-on-acoustics-speech-and-signal-processing` (signal processing broadly) are the natural next stops. Use an ACL-family venue such as `conference-on-empirical-methods-in-natural-language-processing` only when language modeling is the core contribution; it is a better fit then, not an easier target.
+After a rejection, `interspeech` (speech broadly) and `ieee-icassp` (signal processing broadly) are the natural next stops. Use an ACL-family venue such as `conference-on-empirical-methods-in-natural-language-processing` only when language modeling is the core contribution; it is a better fit then, not an easier target.
 
 ## Output format
 

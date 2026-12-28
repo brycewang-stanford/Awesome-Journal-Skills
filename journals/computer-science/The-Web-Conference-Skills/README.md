@@ -141,7 +141,7 @@ Review phase and after:
 
 ```bash
 # from this repository root
-claude plugin marketplace add ./The-Web-Conference-Skills
+claude plugin marketplace add ./journals/computer-science/The-Web-Conference-Skills
 claude plugin install the-web-conference-skills
 ```
 

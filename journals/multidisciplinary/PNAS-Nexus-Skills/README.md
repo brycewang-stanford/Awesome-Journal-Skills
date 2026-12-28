@@ -29,7 +29,7 @@ retention and retraction teeth); and references that are **format-neutral at sub
 
 > ⚠️ **PNAS Nexus ≠ flagship PNAS.** If you want the *Proceedings of the National Academy of Sciences*
 > (the hybrid flagship with the Direct/Contributed tracks), use the sibling
-> [PNAS-Skills](../PNAS-Skills/) pack instead. The two journals have different editors, business models,
+> [PNAS-Skills](https://github.com/brycewang-stanford/Awesome-Journal-Skills/tree/main/journals/multidisciplinary/PNAS-Skills) pack instead. The two journals have different editors, business models,
 > submission processes, length rules, and reference styles — do not mix their facts.
 
 ---
@@ -144,7 +144,7 @@ pnasnexus-rebuttal       (after review)
 
 ## Differences vs. flagship PNAS
 
-| Dimension          | PNAS Nexus                                   | Flagship PNAS ([PNAS-Skills](../PNAS-Skills/)) |
+| Dimension          | PNAS Nexus                                   | Flagship PNAS ([PNAS-Skills](https://github.com/brycewang-stanford/Awesome-Journal-Skills/tree/main/journals/multidisciplinary/PNAS-Skills)) |
 |--------------------|----------------------------------------------|------------------------------------------------|
 | Publisher          | **Oxford University Press** (for the NAS)     | NAS / PNAS                                      |
 | Access model       | **Fully gold OA + APC**                       | Hybrid (subscription + optional OA)             |
@@ -154,7 +154,7 @@ pnasnexus-rebuttal       (after review)
 | Length             | **Page-based** by article type (6 pp / 12 max) | Page/character budget                          |
 | References         | **Any readable style at submission**          | Numbered, in order of appearance, up front      |
 
-For flagship PNAS, see the sibling [PNAS-Skills](../PNAS-Skills/) pack.
+For flagship PNAS, see the sibling [PNAS-Skills](https://github.com/brycewang-stanford/Awesome-Journal-Skills/tree/main/journals/multidisciplinary/PNAS-Skills) pack.
 
 ---
 

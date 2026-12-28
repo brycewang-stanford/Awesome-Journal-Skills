@@ -101,7 +101,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-Better fit elsewhere: `siam-international-conference-on-data-mining` for mathematical or statistical methods, `acm-international-conference-on-web-search-and-data-mining` for web and search data. `acm-sigkdd-conference-on-knowledge-discovery-and-data-mining` is a step up, not a fallback. If ICDM declines a sound paper, broader options are `acm-international-conference-on-information-and-knowledge-management` and `european-conference-on-machine-learning-and-principles-and-practice-of-knowledge-discovery`; `international-conference-on-discovery-science` is a smaller one for work on scientific discovery.
+Better fit elsewhere: `siam-international-conference-on-data-mining` for mathematical or statistical methods, `acm-international-conference-on-web-search-and-data-mining` for web and search data. `acm-sigkdd-conference-on-knowledge-discovery-and-data-mining` is a step up, not a fallback. If ICDM declines a sound paper, broader options are `acm-cikm` and `ecml-pkdd-conference`; `international-conference-on-discovery-science` is a smaller one for work on scientific discovery.
 
 ## Output format
 

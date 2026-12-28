@@ -10,4 +10,4 @@ Checked 2026-12-27. Title, authors, journal, volume and pages come from the publ
 | network geography | Glückler (2007), "Economic geography and the evolution of networks", *JEG* 7(5), 619-634. [doi:10.1093/jeg/lbm023](https://doi.org/10.1093/jeg/lbm023) | verified 2026-12-27 ([record](https://api.crossref.org/works/10.1093/jeg/lbm023)) | Do not import a sibling-journal paper without checking venue |
 | innovation ecosystem | Crescenzi, Rodríguez-Pose & Storper (2007), "The territorial dynamics of innovation: a Europe-United States comparative analysis", *JEG* 7(6), 673-709. [doi:10.1093/jeg/lbm030](https://doi.org/10.1093/jeg/lbm030) | verified 2026-12-27 ([record](https://api.crossref.org/works/10.1093/jeg/lbm030)) | Do not import a sibling-journal paper without checking venue |
 
-Shared reviewer-objection reference: [`../../../shared-resources/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).
+Shared reviewer-objection reference: [`../shared/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).

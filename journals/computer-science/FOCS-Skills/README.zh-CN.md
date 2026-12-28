@@ -78,7 +78,7 @@ FOCS 2027 的倒排规划。2026-12-27 复核：FOCS 2027 定于圣迭戈，2027
 
 ```bash
 # 在仓库克隆目录下
-claude plugin marketplace add ./FOCS-Skills
+claude plugin marketplace add ./journals/computer-science/FOCS-Skills
 claude plugin install focs-skills
 ```
 

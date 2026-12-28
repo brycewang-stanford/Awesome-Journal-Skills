@@ -66,7 +66,7 @@
 
 ```bash
 # 在仓库克隆目录下
-claude plugin marketplace add ./Journal-of-Software-Skills
+claude plugin marketplace add ./journals/computer-science/Journal-of-Software-Skills
 claude plugin install jos-skills
 ```
 

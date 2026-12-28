@@ -20,7 +20,7 @@
 ## 快速开始
 
 ```text
-/plugin marketplace add ./Human-Resource-Management-Skills
+/plugin marketplace add ./journals/economics-business/Human-Resource-Management-Skills
 /plugin install human-resource-management-skills
 ```
 

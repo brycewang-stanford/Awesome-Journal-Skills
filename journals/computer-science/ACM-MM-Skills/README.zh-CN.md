@@ -94,7 +94,7 @@ Challenge 各 track 的 call；ACM MM 2026 的 OpenReview groups；ACM Digital L
 
 ```bash
 # 在仓库克隆目录下
-claude plugin marketplace add ./ACM-MM-Skills
+claude plugin marketplace add ./journals/computer-science/ACM-MM-Skills
 claude plugin install acm-mm-skills
 ```
 

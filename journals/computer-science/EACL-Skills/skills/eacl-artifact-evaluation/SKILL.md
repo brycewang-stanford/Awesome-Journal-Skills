@@ -48,7 +48,7 @@ supplement omitted**.
 Run the shared smoke checker before upload:
 
 ```bash
-python3 ../../../shared-resources/ml-conference-methods/code/check_repro_package.py /path/to/anonymous-supplement
+python3 ../../resources/shared/ml-conference-methods/code/check_repro_package.py /path/to/anonymous-supplement
 ```
 
 ## Licensing and documentation for the public release

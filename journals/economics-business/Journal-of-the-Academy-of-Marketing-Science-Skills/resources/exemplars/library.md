@@ -10,4 +10,4 @@ Every paper below was checked on 2026-12-28 against its Crossref DOI record (tit
 | managerial relevance | Cleeren, Dekimpe & van Heerde (2017), "Marketing Research on Product-Harm Crises: A Review, Managerial Implications, and an Agenda for Future Research," 45(5), 593–615. https://doi.org/10.1007/s11747-017-0558-1 | verified 2026-12-28 | Do not import a sibling-journal paper without checking venue |
 | marketing theory | Vargo & Lusch (2008), "Service-Dominant Logic: Continuing the Evolution," 36(1), 1–10. https://doi.org/10.1007/s11747-007-0069-6 | verified 2026-12-28 | Do not import a sibling-journal paper without checking venue |
 
-Shared reviewer-objection reference: [`../../../shared-resources/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).
+Shared reviewer-objection reference: [`../shared/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).

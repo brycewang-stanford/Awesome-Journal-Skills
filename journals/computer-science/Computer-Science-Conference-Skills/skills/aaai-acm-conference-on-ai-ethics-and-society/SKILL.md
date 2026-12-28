@@ -38,7 +38,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Use this profile when the paper's main claim is about the ethics or societal effects of AI, so
   that readers from law, philosophy, and social science can judge it alongside computer scientists.
 - Closest roster neighbors to compare before final routing: `acm-conference-on-fairness-accountability-and-transparency` (FAccT),
-  `acm-conference-on-computer-supported-cooperative-work-and-social-computing` (CSCW),
+  `acm-cscw` (CSCW),
   `aaai-conference-on-artificial-intelligence` (AAAI). Break ties by contribution type, evidence shape, reviewer community,
   and the current official CFP from www.aies-conference.com.
 
@@ -100,7 +100,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-- **Better fit elsewhere:** `acm-conference-on-fairness-accountability-and-transparency` when accountability of a specific computational system is the core; `acm-conference-on-computer-supported-cooperative-work-and-social-computing` when the finding is about people working or interacting through technology; `aaai-conference-on-artificial-intelligence` when the result is an AI method.
+- **Better fit elsewhere:** `acm-conference-on-fairness-accountability-and-transparency` when accountability of a specific computational system is the core; `acm-cscw` when the finding is about people working or interacting through technology; `aaai-conference-on-artificial-intelligence` when the result is an AI method.
 - **If the paper is sound but falls short at AIES:** consider an AI-ethics journal or a workshop on the specific policy area. A version already under journal review can come to AIES only under the non-archival option.
 
 ## Output format

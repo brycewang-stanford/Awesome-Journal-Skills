@@ -21,7 +21,7 @@
 ## 快速开始
 
 ```text
-/plugin marketplace add ./Journal-of-International-Marketing-Skills
+/plugin marketplace add ./journals/economics-business/Journal-of-International-Marketing-Skills
 /plugin install jim-skills
 ```
 

@@ -89,7 +89,7 @@ manifest):
 
 ```bash
 # From a clone of the repository
-claude plugin marketplace add ./DAC-Skills
+claude plugin marketplace add ./journals/computer-science/DAC-Skills
 claude plugin install dac-skills
 ```
 

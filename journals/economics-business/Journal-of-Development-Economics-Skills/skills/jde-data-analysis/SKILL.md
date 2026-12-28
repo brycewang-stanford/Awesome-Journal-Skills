@@ -63,7 +63,7 @@ Run the battery, don't just enumerate it. Full map:
 - **Exhibits:** `etable` / `did_summary_to_latex` from the handle — no retyped numbers.
 
 Keep the decisive checks in the body and the exhaustive (now actually-run) battery in
-the appendix. See the executed chain in the [JF execution walkthrough](../../../Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md).
+the appendix. See the executed chain in the [JF execution walkthrough](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/journals/economics-business/Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md).
 ## Anti-patterns
 
 - Standard errors not clustered at the design level; ignoring few-cluster bias

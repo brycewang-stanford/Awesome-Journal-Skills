@@ -84,7 +84,7 @@ group。FAccT 2026 页面（CFP、committees、CRAFT 与 Doctoral Colloquium cal
 
 ```bash
 # 从仓库克隆处
-claude plugin marketplace add ./FAccT-Skills
+claude plugin marketplace add ./journals/computer-science/FAccT-Skills
 claude plugin install facct-skills
 ```
 

@@ -104,7 +104,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-**Better fit elsewhere:** learning methods to `international-conference-on-machine-learning` or `neural-information-processing-systems`; agents, planning, and knowledge representation to `international-conference-on-autonomous-agents-and-multiagent-systems`, `international-conference-on-automated-planning-and-scheduling`, or `international-conference-on-principles-of-knowledge-representation-and-reasoning`. None of these, nor IJCAI, is an easier version of AAAI.
+**Better fit elsewhere:** learning methods to `international-conference-on-machine-learning` or `neural-information-processing-systems`; agents, planning, and knowledge representation to `aamas-conference`, `international-conference-on-automated-planning-and-scheduling`, or `kr-conference`. None of these, nor IJCAI, is an easier version of AAAI.
 
 **If a sound paper misses AAAI on significance:** consider `european-conference-on-artificial-intelligence`, `asian-conference-on-machine-learning` for learning work, or the workshop nearest to the topic.
 

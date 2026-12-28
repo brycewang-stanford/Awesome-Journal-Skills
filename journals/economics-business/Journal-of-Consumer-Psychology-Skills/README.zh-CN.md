@@ -20,7 +20,7 @@
 ## 快速开始
 
 ```text
-/plugin marketplace add ./Journal-of-Consumer-Psychology-Skills
+/plugin marketplace add ./journals/economics-business/Journal-of-Consumer-Psychology-Skills
 /plugin install jcp-skills
 ```
 

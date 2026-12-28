@@ -37,7 +37,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 - Use this profile only when the central contribution is a microarchitectural mechanism or insight
   and the author can say why MICRO reviewers are its primary audience.
-- Closest roster neighbors to compare before final routing: `architectural-support-for-programming-languages-and-operating-systems` (ASPLOS), `international-symposium-on-computer-architecture` (ISCA), `ieee-international-symposium-on-high-performance-computer-architecture` (HPCA), `international-conference-for-high-performance-computing-networking-storage-and-analysis` (SC). Break ties by contribution type, evidence shape, reviewer
+- Closest roster neighbors to compare before final routing: `acm-asplos` (ASPLOS), `international-symposium-on-computer-architecture` (ISCA), `ieee-hpca` (HPCA), `sc-conference` (SC). Break ties by contribution type, evidence shape, reviewer
   community, and the current official CFP from www.microarch.org.
 
 ## Method & evidence bar
@@ -92,7 +92,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-Better fit elsewhere, at a similar bar: `international-symposium-on-computer-architecture` for broader architecture, `ieee-international-symposium-on-high-performance-computer-architecture` for high-performance systems, `architectural-support-for-programming-languages-and-operating-systems` when the compiler or OS shares the contribution, and `acm-symposium-on-operating-systems-principles` when it sits above the hardware.
+Better fit elsewhere, at a similar bar: `international-symposium-on-computer-architecture` for broader architecture, `ieee-hpca` for high-performance systems, `acm-asplos` when the compiler or OS shares the contribution, and `acm-symposium-on-operating-systems-principles` when it sits above the hardware.
 
 Sound but narrower result: PACT or ICS for parallel and high-performance architecture, ISPASS for performance analysis, the journal ACM TACO for a fuller study, or IEEE Computer Architecture Letters for one early idea; none of these is in this bundle.
 

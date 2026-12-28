@@ -37,7 +37,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 - Use this profile when the paper needs both halves: remove the ML workload, or the system, and
   the contribution should no longer stand.
-- Closest roster neighbors to compare before final routing: `architectural-support-for-programming-languages-and-operating-systems` (ASPLOS),
+- Closest roster neighbors to compare before final routing: `acm-asplos` (ASPLOS),
   `usenix-symposium-on-operating-systems-design-and-implementation` (OSDI),
   `eurosys` (EuroSys), `usenix-annual-technical-conference` (now ACM SIGOPS ATC). Break ties by contribution type, evidence shape, reviewer community, and the
   current official CFP from mlsys.org.
@@ -94,7 +94,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-- **Better fit elsewhere:** `usenix-symposium-on-operating-systems-design-and-implementation` when the systems idea holds beyond ML; `architectural-support-for-programming-languages-and-operating-systems` for hardware/compiler co-design; `international-conference-for-high-performance-computing-networking-storage-and-analysis` (HPC for Machine Learning area) for scaling studies; `neural-information-processing-systems` when the learning method is the result.
+- **Better fit elsewhere:** `usenix-symposium-on-operating-systems-design-and-implementation` when the systems idea holds beyond ML; `acm-asplos` for hardware/compiler co-design; `sc-conference` (HPC for Machine Learning area) for scaling studies; `neural-information-processing-systems` when the learning method is the result.
 - **Broader options:** `usenix-annual-technical-conference` (now ACM SIGOPS ATC) for practical systems work, IEEE IPDPS or ACM SoCC (no profiles in this bundle) for distributed-training or cloud-serving work, or an ML-systems workshop for early results.
 
 ## Output format

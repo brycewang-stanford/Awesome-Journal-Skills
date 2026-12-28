@@ -70,7 +70,7 @@ URL 并跨源交叉验证；完整证据链与仍未解决的条目见
 
 ```bash
 # 在仓库克隆目录下
-claude plugin marketplace add ./SODA-Skills
+claude plugin marketplace add ./journals/computer-science/SODA-Skills
 claude plugin install soda-skills
 ```
 

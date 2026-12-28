@@ -95,7 +95,7 @@ marketplace manifest):
 
 ```bash
 # From a clone of the repository
-claude plugin marketplace add ./INTERSPEECH-Skills
+claude plugin marketplace add ./journals/computer-science/INTERSPEECH-Skills
 claude plugin install interspeech-skills
 ```
 

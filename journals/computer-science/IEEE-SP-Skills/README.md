@@ -87,7 +87,7 @@ own marketplace manifest):
 
 ```bash
 # From a clone of the repository
-claude plugin marketplace add ./IEEE-SP-Skills
+claude plugin marketplace add ./journals/computer-science/IEEE-SP-Skills
 claude plugin install ieee-sp-skills
 ```
 

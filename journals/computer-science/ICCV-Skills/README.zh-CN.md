@@ -106,7 +106,7 @@ OpenReview group、CVF open access、CVF upcoming-conferences 列表与 PAMI-TC 
 
 ```bash
 # 在仓库克隆目录内
-claude plugin marketplace add ./ICCV-Skills
+claude plugin marketplace add ./journals/computer-science/ICCV-Skills
 claude plugin install iccv-skills
 ```
 

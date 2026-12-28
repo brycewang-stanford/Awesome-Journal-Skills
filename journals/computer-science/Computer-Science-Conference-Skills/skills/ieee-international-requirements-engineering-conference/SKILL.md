@@ -39,9 +39,9 @@ Because CS conferences change deadlines, templates, page limits, review workflow
   engineering and the author can say why RE reviewers are the primary audience, not merely a
   convenient deadline.
 - Closest roster neighbors to compare before final routing:
-  `acm-ieee-international-conference-on-model-driven-engineering-languages-and-systems` (MODELS),
+  `acm-ieee-models` (MODELS),
   `international-conference-on-software-engineering` (ICSE),
-  `international-symposium-on-empirical-software-engineering-and-measurement` (ESEM). Break ties by
+  `esem-symposium` (ESEM). Break ties by
   contribution type, evidence shape, reviewer community, and the current official CFP from
   conf.researchr.org.
 
@@ -105,9 +105,9 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-**Better fit elsewhere:** `acm-ieee-international-conference-on-model-driven-engineering-languages-and-systems` for modeling languages, `ieee-acm-international-conference-on-automated-software-engineering` for automation where requirements are only the input. ICSE and FSE take requirements work but are not easier.
+**Better fit elsewhere:** `acm-ieee-models` for modeling languages, `ieee-acm-ase` for automation where requirements are only the input. ICSE and FSE take requirements work but are not easier.
 
-**If the paper misses the RE Research Track bar:** RE's own RE@Next! and Industrial Innovation tracks, `international-symposium-on-empirical-software-engineering-and-measurement` for empirical studies, or REFSQ (no profile here), another conference dedicated to requirements engineering.
+**If the paper misses the RE Research Track bar:** RE's own RE@Next! and Industrial Innovation tracks, `esem-symposium` for empirical studies, or REFSQ (no profile here), another conference dedicated to requirements engineering.
 
 ## Output format
 

@@ -12,7 +12,7 @@
 
 面向 **36 个旗舰英文人文期刊** 的 agent skill 合集 —— 专门补齐现有 breadth 合集偏薄的人文版图。覆盖历史（The American Historical Review、Past & Present、The Journal of Modern History）、哲学（The Philosophical Review、Mind、Noûs、Ethics、Philosophy & Public Affairs）、文学研究（PMLA、Critical Inquiry、New Literary History、Representations）、古典学（The Classical Quarterly、The Journal of Roman Studies）、艺术与建筑史（The Art Bulletin、Art History、October、The Burlington Magazine）、宗教学、语言学（Language、Linguistic Inquiry），以及音乐学与美学。
 
-本合集是 [`English-SocialScience-Journal-Skills`](../../economics-business/English-SocialScience-Journal-Skills/) 与 [`English-NaturalScience-Journal-Skills`](../../multidisciplinary/English-NaturalScience-Journal-Skills/) 的人文姊妹包。与姊妹包一致：**每刊一张自洽的「定位 + 写作风格」skill**，外加 `en-humanities-journal-workflow` 路由卡。每张 skill 回答：*我的论证是否对口该刊、该如何框定、该刊期待什么样的史料/文献功底与理论语汇、投稿前必须回官网复核哪些细则（文章类型、引用体例、双盲匿名、图像版权）。*
+本合集是 [`English-SocialScience-Journal-Skills`](https://github.com/brycewang-stanford/Awesome-Journal-Skills/tree/main/journals/economics-business/English-SocialScience-Journal-Skills) 与 [`English-NaturalScience-Journal-Skills`](https://github.com/brycewang-stanford/Awesome-Journal-Skills/tree/main/journals/multidisciplinary/English-NaturalScience-Journal-Skills) 的人文姊妹包。与姊妹包一致：**每刊一张自洽的「定位 + 写作风格」skill**，外加 `en-humanities-journal-workflow` 路由卡。每张 skill 回答：*我的论证是否对口该刊、该如何框定、该刊期待什么样的史料/文献功底与理论语汇、投稿前必须回官网复核哪些细则（文章类型、引用体例、双盲匿名、图像版权）。*
 
 其中若干旗舰刊在母库另有自有**深度包**（The Art Bulletin、Critical Inquiry、PMLA、Mind、The American Historical Review）；本合集也以快速 fit 卡形态收录它们 —— 与 `american-economic-review` 同时双形态收录的做法一致。
 

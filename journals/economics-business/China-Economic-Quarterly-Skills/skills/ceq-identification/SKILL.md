@@ -72,7 +72,7 @@ CEQ 不接受"加一堆控制变量就声称因果"。两条合法路径：
 - **敏感性：**`oster_delta` / `sensemakr`。
 
 正文报告**经济量级**，完整 battery 进附录；每个数字都能复现。端到端真跑示例见
-[JF 执行 walkthrough](../../../Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md)。若 StatsPAI/Stata 未连接，改用 `resources/code/` 并标注未验证数字。
+[JF 执行 walkthrough](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/journals/economics-business/Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md)。若 StatsPAI/Stata 未连接，改用 `resources/code/` 并标注未验证数字。
 ## 反模式
 
 - "我们认为该政策外生"却无任何证据

@@ -97,7 +97,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 ## Re-routing decision
 
 - **Better fit elsewhere:** `acm-sigkdd-conference-on-knowledge-discovery-and-data-mining` for data mining, PODS (outside this bundle) for database theory. `acm-sigmod-international-conference-on-management-of-data` and `ieee-international-conference-on-data-engineering` share the field; choose them for cycle and community, not as a fallback.
-- **Solid but narrower:** EDBT or DASFAA (outside this bundle), `acm-international-conference-on-information-and-knowledge-management` for work closer to information management, or a VLDB demonstration or workshop. A rejected paper cannot return to PVLDB for 12 months.
+- **Solid but narrower:** EDBT or DASFAA (outside this bundle), `acm-cikm` for work closer to information management, or a VLDB demonstration or workshop. A rejected paper cannot return to PVLDB for 12 months.
 
 ## Output format
 

@@ -72,7 +72,7 @@ CSCW 长着会议的外形，运转着期刊的内核 —— 而且正在结构�
 
 ```bash
 # 在仓库克隆内
-claude plugin marketplace add ./CSCW-Skills
+claude plugin marketplace add ./journals/computer-science/CSCW-Skills
 claude plugin install cscw-skills
 ```
 

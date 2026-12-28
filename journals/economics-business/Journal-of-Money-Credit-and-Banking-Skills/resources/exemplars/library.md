@@ -10,4 +10,4 @@ Each slot holds one real article. Authors, title, volume, issue and pages were c
 | central-bank relevance | Ehrmann and Fratzscher (2007), "Communication by Central Bank Committee Members: Different Strategies, Same Effectiveness?," JMCB 39(2–3), 509–541. [doi:10.1111/j.0022-2879.2007.00034.x](https://doi.org/10.1111/j.0022-2879.2007.00034.x) | Citation verified 2026-12-27 | Read the paper before copying its design or quoting a result |
 | macro-finance identification | Lanne and Lütkepohl (2008), "Identifying Monetary Policy Shocks via Changes in Volatility," JMCB 40(6), 1131–1149. [doi:10.1111/j.1538-4616.2008.00151.x](https://doi.org/10.1111/j.1538-4616.2008.00151.x) | Citation verified 2026-12-27 | Read the paper before copying its design or quoting a result |
 
-Shared reviewer-objection reference: [`../../../shared-resources/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).
+Shared reviewer-objection reference: [`../shared/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).

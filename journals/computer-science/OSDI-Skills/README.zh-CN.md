@@ -76,7 +76,7 @@ OSDI '27 尚未公布的事项见 [`resources/official-source-map.md`](resources
 
 ```bash
 # 在仓库克隆内执行
-claude plugin marketplace add ./OSDI-Skills
+claude plugin marketplace add ./journals/computer-science/OSDI-Skills
 claude plugin install osdi-skills
 ```
 

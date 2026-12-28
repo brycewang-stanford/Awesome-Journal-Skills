@@ -88,7 +88,7 @@ multiple-testing haircut; an econometric referee wants the weak-IV-robust CI). N
 **structural estimation, optimization, and analytical modeling are outside this
 causal-inference toolchain** — use the field's own solvers and say so. A run end-to-end
 (synthetic data, real returns) is in the
-[JF execution walkthrough](../../../Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md).
+[JF execution walkthrough](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/journals/economics-business/Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md).
 
 ## Anti-patterns
 

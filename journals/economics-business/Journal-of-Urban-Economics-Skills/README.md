@@ -24,7 +24,7 @@ Twelve agent skills for manuscripts targeted at **Journal of Urban Economics (JU
 ## Quick Start
 
 ```text
-/plugin marketplace add ./Journal-of-Urban-Economics-Skills
+/plugin marketplace add ./journals/economics-business/Journal-of-Urban-Economics-Skills
 /plugin install jue-skills
 ```
 
