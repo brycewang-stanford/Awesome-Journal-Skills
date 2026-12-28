@@ -173,6 +173,9 @@ SOURCE_OVERRIDES: dict[str, tuple[str, str, str]] = {
                "Conference on Emerging Network Experiment and Technology (CoNEXT)"),
 }
 HARVESTABLE = ("crossref", "dblp", "openalex")
+# Titles read from the journal's own site by a maintainer; see ``site_topics.py``. No pass of
+# this tool can fetch them again, so it keeps their vocabularies and source rows as they are.
+SITE = "site"
 
 # How many published titles to read per venue. Measured on the dev half at the pilot
 # stage: 400 titles is where the vocabulary stops changing much and the harvest still
@@ -1346,7 +1349,9 @@ def main(argv: list[str]) -> int:
         return command_check(venues)
 
     if args.resolve:
-        existing = {} if args.refresh else read_sources()
+        existing = read_sources()
+        if args.refresh:
+            existing = {v: r for v, r in existing.items() if r["provider"] == SITE}
         print(f"Resolving {len(venues)} venues "
               f"({len(existing)} already mapped){' + OpenAlex' if args.source == 'openalex' else ''}")
         resolved = resolve_all(venues, use_openalex=(args.source == "openalex"),
@@ -1422,6 +1427,10 @@ def main(argv: list[str]) -> int:
                 continue
             topics[venue_id] = previous[venue_id][:TOPIC_DEPTH]
             retained += 1
+        for venue_id, record in resolved.items():
+            if record["provider"] == SITE and previous.get(venue_id):
+                topics[venue_id] = previous[venue_id]
+                built_from[venue_id] = str(record["key"])
         # An empty list is not a vocabulary: it must not count as a covered venue.
         topics = {venue_id: terms for venue_id, terms in topics.items() if terms}
         POSTINGS.write_text(

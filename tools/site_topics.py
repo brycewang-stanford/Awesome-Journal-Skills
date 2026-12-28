@@ -50,6 +50,11 @@ DF_CEILING = 0.4
 CUTOFFS = (1, 5, 10, 20)
 
 
+def title_key(title: str) -> str:
+    """A title without case, spaces and punctuation: sites print one with “” or "" or none."""
+    return fvt.norm_title(title).replace(" ", "")
+
+
 def read_titles(directory: Path) -> dict[str, list[dict]]:
     out = {}
     for path in sorted(directory.glob("*.tsv")):
@@ -57,22 +62,22 @@ def read_titles(directory: Path) -> dict[str, list[dict]]:
             rows = list(csv.DictReader(handle, delimiter="\t", quoting=csv.QUOTE_NONE))
         seen: set[str] = set()
         out[path.stem] = [r for r in rows if r["title"]
-                          and not (fvt.norm_title(r["title"]) in seen
-                                   or seen.add(fvt.norm_title(r["title"])))]
+                          and not (title_key(r["title"]) in seen
+                                   or seen.add(title_key(r["title"])))]
     return out
 
 
 def draw(title: str) -> str:
     """A fixed random number for a title, so that a rebuild holds out the same ones."""
-    return hashlib.sha256(fvt.norm_title(title).encode("utf-8")).hexdigest()
+    return hashlib.sha256(title_key(title).encode("utf-8")).hexdigest()
 
 
 def split_holdout(titles: dict[str, list[dict]]) -> list[dict]:
     """The same number of titles from every journal; one printed by two journals is no test."""
-    printed = Counter(fvt.norm_title(r["title"]) for rows in titles.values() for r in rows)
+    printed = Counter(title_key(r["title"]) for rows in titles.values() for r in rows)
     out = []
     for venue_id, rows in sorted(titles.items()):
-        own = sorted((r for r in rows if printed[fvt.norm_title(r["title"])] == 1),
+        own = sorted((r for r in rows if printed[title_key(r["title"])] == 1),
                      key=lambda r: draw(r["title"]))
         out += [{"title": r["title"], "true_venue_id": venue_id, "year": r["year"],
                  "split": "dev" if n % 2 else "test"}
@@ -122,8 +127,8 @@ def command_build(directory: Path, venues: list[dict]) -> int:
         writer.writeheader()
         writer.writerows(held)
     # Also out of the other journals' tables: two of them may print one title.
-    drop = {fvt.norm_title(r["title"]) for r in held} | fvt.gold_titles()
-    corpus = {v: [r["title"] for r in rows if fvt.norm_title(r["title"]) not in drop]
+    drop = {title_key(r["title"]) for r in held} | {title_key(t) for t in fvt.gold_titles()}
+    corpus = {v: [r["title"] for r in rows if title_key(r["title"]) not in drop]
               for v, rows in titles.items()}
     topics, sources = fvt.read_postings(venues), fvt.read_sources()
     built_from = fvt.read_built_from()
