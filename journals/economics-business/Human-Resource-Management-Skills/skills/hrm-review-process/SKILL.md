@@ -14,11 +14,11 @@ description: Use when calibrating expectations for the Human Resource Management
 
 ## How HRM review works (durable norms; verify specifics on the official site)
 
-1. **EIC fit-and-relevance screen.** The Editor-in-Chief decides whether a paper meets the journal's quality and relevance bar **before** it is sent out. A paper missing either half of the dual contribution — a scholarly advance *or* a practical implication — is desk-rejected here. This is the single biggest filter at HRM.
+1. **EIC fit-and-relevance screen.** The Editor-in-Chief decides whether a paper meets the journal's quality and relevance bar **before** it is sent out. A paper missing either half of the dual contribution — a scholarly advance *or* a practical implication — risks a desk rejection here. Treat this screen as the first real hurdle; the journal publishes no desk-reject rate that this pack could find.
 2. **Routing.** Papers that pass are assigned to an associate/action editor in the relevant domain (strategic HRM, micro/OB, employment relations, etc.).
 3. **Double-blind peer review.** Typically several reviewers, who cannot see author identities, evaluate the contribution, the design rigor (multilevel structure, CMB, endogeneity, construct validity), and the practice payoff. Anonymization failures can derail this stage.
 4. **Action-editor synthesis.** The action editor weighs the reviews, forms an independent judgment, and writes the decision letter. **The editor's letter — not a vote count — drives the outcome.**
-5. **Decision.** Common outcomes: reject; reject with encouragement to resubmit as new; **major revision (R&R)**; minor revision; (rarely) accept. First-round acceptance is essentially unheard of.
+5. **Decision.** Common outcomes: reject; reject with encouragement to resubmit as new; **major revision (R&R)**; minor revision; accept. Do not plan on acceptance in the first round (this pack's advice; its source map has no acceptance figures).
 
 > Editorial team, exact timelines, and policies change. As of 2026-06, Co-Editors-in-Chief are **Fang Lee Cooke** and **Shaun Pichler (Co-EIC from Jan 2025)** (检索于 2026-06；以官网为准). Verify the current team and turnaround on the official Wiley page; the norms above are durable.
 

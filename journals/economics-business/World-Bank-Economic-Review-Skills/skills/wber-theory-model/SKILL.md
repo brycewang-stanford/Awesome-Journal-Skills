@@ -15,7 +15,7 @@ description: Use when a development model is needed to interpret an empirical re
 
 ## Does WBER even want a model here?
 
-WBER publishes both **theoretical and empirical** development research, but most accepted papers are empirical, and **a formal model is a means, not a merit badge**. Add a model only when it earns its place:
+WBER publishes both **theoretical and empirical** development research. In this pack's reading most of its papers are empirical, and **a formal model is a means, not a merit badge**. Add a model only when it earns its place:
 
 - **To interpret** — convert a reduced-form coefficient into a structural parameter (an elasticity, a friction) policymakers can reason about.
 - **To extrapolate** — answer a counterfactual the data alone cannot (an un-tried transfer size, a national roll-out, a price change).

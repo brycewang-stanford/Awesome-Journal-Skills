@@ -15,7 +15,7 @@ description: Use when the central theorem of an Econometrica manuscript must be 
 This is the heart of an Econometrica paper. The product is a **complete, correct proof** of a
 **general, cleanly stated** theorem. Econometrica is the field's theorem-proof journal: the
 referee pool (routed by the handling co-editor) reads proofs line by line, and a single
-genuine gap can sink an otherwise strong paper — this is the most common rejection cause
+genuine gap can sink an otherwise strong paper — this is a common rejection cause
 here, in contrast to applied siblings (AER / QJE / JPE / REStud) where a credible empirical
 narrative can carry the day. Plan around the **45-page** main-text limit (incl. references
 and appendices): the body conveys the theorem, its interpretation, and the architecture of

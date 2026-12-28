@@ -6,7 +6,7 @@ description: Use when running the final pre-submission preflight for Environment
 # Submission Preflight (est-submission)
 
 The last check before pressing submit on the **ACS Publishing Center** (peer-review environment:
-**ACS Paragon Plus**). The most common avoidable failures at ES&T are a **missing TOC graphic**, an
+**ACS Paragon Plus**). Common avoidable failures at ES&T are a **missing TOC graphic**, an
 over-limit word count, or an absent data-availability statement. Verify volatile specifics on the
 official page before relying on them.
 

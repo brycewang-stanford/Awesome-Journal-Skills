@@ -8,7 +8,7 @@ description: Use when positioning a SOSP submission against the systems literatu
 Use this when writing or auditing the related-work section of a SOSP paper. At this
 venue the section is a load-bearing wall: the PC contains authors of the systems you
 must compare against, the meeting will replay any positioning gap out loud, and the
-"how does this differ from X" review is the most common avoidable negative. Rules
+"how does this differ from X" review is a common avoidable negative. Rules
 below reflect the 2026-cycle CFP's double-blind policy (re-checked 2026-12-27).
 
 ## Know the lineage or be corrected in public

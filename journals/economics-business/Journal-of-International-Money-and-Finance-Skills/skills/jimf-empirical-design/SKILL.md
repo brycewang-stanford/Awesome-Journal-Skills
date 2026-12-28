@@ -94,7 +94,7 @@ Before estimating, lock five decisions and write the one-line justification for 
 4. **The exchange-rate convention** — USD bilateral, NEER, or REER, nominal or real, and whether the claim is about the dollar or the effective rate.
 5. **The flow/risk object** — gross vs. net, BoP vs. fund flows, CDS vs. spread, and which the mechanism actually predicts.
 
-Settling these up front prevents the most common revision loop, where a measurement choice the authors never justified turns out to drive the headline result.
+Settling these up front prevents a common revision loop, where a measurement choice the authors never justified turns out to drive the headline result.
 
 ## Output format
 

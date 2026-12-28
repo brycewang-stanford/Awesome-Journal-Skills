@@ -7,7 +7,7 @@ description: Use when positioning a SODA (ACM-SIAM Symposium on Discrete Algorit
 
 Positioning at SODA is quantitative: the related-work section's job is to
 establish, bound by bound, exactly where your result sits in a lineage the
-referees already know. The most common positioning failure is not a missing
+referees already know. A common positioning failure is not a missing
 citation but a *mis-stated bound* — quoting a superseded conference version,
 missing a stronger journal version, or comparing against the randomized bound
 when a better deterministic one exists.

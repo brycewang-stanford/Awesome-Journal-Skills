@@ -33,7 +33,7 @@ plus a reproducible pipeline (see
 ## Software ecosystems common in SMR papers
 
 - **R** (e.g., packages on CRAN for SEM/`lavaan`-style models, multilevel models, missing-data
-  multiple imputation, finite mixtures/latent class, network analysis, and text-as-data) — the most
+  multiple imputation, finite mixtures/latent class, network analysis, and text-as-data) — a
   common environment for releasing a method.
 - **Stata** (user-written `.ado` packages and the SSC archive) — widely used for regression-model
   methods, marginal effects, and decomposition/mediation tools.

@@ -47,7 +47,7 @@ beats an exhaustive catalogue every time.
 
 ## The empirical-trap check (PiHG-specific)
 
-The most common misfit is an **empirical study dressed as a review**. Ask: if you deleted every "we
+A common misfit is an **empirical study dressed as a review**. Ask: if you deleted every "we
 find / the data show," is there still a review? If the piece's spine is your own findings, PiHG is the
 wrong venue — this is a study, and it belongs at an empirical journal.
 

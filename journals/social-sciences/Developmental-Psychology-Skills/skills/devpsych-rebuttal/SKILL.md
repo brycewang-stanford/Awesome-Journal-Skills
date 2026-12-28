@@ -82,7 +82,7 @@ Change: Results (FIML); attrition + sensitivity analysis → Supplement S2.
 ## Recurring R&R pushback and the venue fix
 
 - "Trajectory without invariance" → add the configural→metric→scalar test and interpret change only at
-  the level achieved; this is the single most common developmental R&R request.
+  the level achieved; this is a common developmental R&R request.
 - "You deleted dropouts" → refit with FIML/MI and add the attrition analysis; never argue from completers
   alone.
 - "Added analysis quietly weakens the effect" → disclose it, interpret it, and scale the claim; concealment

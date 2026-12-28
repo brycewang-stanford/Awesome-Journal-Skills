@@ -29,7 +29,7 @@ Resources that recur in marketing-and-public-policy research. Availability and a
 
 - **Stata**: `csdid`, `did_multiplegt`, `eventstudyinteract` (staggered DiD); `rdrobust`, `rddensity` (RDD); `synth`/`synth_runner`; `boottest` (wild cluster). See the vendored kit in [`code/`](code/).
 - **R**: `did`, `fixest`, `HonestDiD`, `rdrobust`, `tidysynth`; `metafor` for meta-analysis of label/warning effects.
-- **Experiments**: G*Power for a priori power; AsPredicted/OSF for pre-registration; PROCESS or `lavaan` where a mechanism layer supports the policy claim.
+- **Experiments**: G*Power for a priori power; AsPredicted/OSF Registries for pre-registration; PROCESS or `lavaan` where a mechanism layer supports the policy claim.
 - **Text/records**: comment-letter scraping from Regulations.gov for stakeholder-position analysis.
 
 ## Method notes

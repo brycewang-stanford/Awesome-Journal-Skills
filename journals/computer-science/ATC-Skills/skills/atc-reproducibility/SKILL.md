@@ -58,7 +58,7 @@ At submission the artifact must be **runnable yet double-blind**:
 - The system's own **name** can de-anonymize you — use a neutral placeholder if the real name is
   identifying, and reconcile it in the camera-ready.
 - Verify the package runs from a **clean checkout** on a fresh machine — "works on the author's
-  laptop" is the most common Functional failure.
+  laptop" is a common Functional failure.
 
 ## Honest reproducibility posture
 

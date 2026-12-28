@@ -5,8 +5,8 @@ description: Use when running the final pre-submission preflight for Population 
 
 # Submission Preflight (popdevr-submission)
 
-The last check before pressing submit on **Wiley Research Exchange**. PDR is **double-anonymized**, so the
-most common avoidable failure is a manuscript that still identifies its authors. PDR uses **Free Format**
+The last check before pressing submit on **Wiley Research Exchange**. PDR is **double-anonymized**, so a
+common avoidable failure is a manuscript that still identifies its authors. PDR uses **Free Format**
 for the first round — strict formatting is deferred to revision — but the science, the anonymization, and
 the statements must be in order. Verify volatile specifics on the Wiley author page before relying on them.
 

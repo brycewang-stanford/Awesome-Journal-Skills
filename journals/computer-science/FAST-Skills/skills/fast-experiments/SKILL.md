@@ -15,7 +15,7 @@ realistic state** — not a throughput bar on a fresh drive.
 - **Match the metric to the storage claim.** A claim about *endurance* needs bytes-written / P/E
   cycles, not throughput; a claim about *responsiveness* needs **tail latency** (p99/p99.9), not the
   mean; a claim about *space* needs measured on-media footprint; a claim about *durability* needs a
-  crash-consistency test. The wrong metric is the most common FAST reject.
+  crash-consistency test. The wrong metric is a common FAST reject.
 - **Use real devices, and name them.** Model, capacity, interface (SATA/SAS/NVMe), and — critically
   — **firmware version**, plus host, kernel, and filesystem/mkfs options. Nominally identical drives
   differ part-to-part and across firmware; a result without the device table is not auditable.

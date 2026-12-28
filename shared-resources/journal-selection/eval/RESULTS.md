@@ -16,12 +16,12 @@ This is a retrieval floor, not a ceiling on the capability: an agent reads each 
 
 | Configuration | n | R@1 | R@5 | R@10 | R@20 | MRR | any-rank | wrong-lane@10 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| `title` | 862 | 25.8% | 53.2% | 66.0% | 76.9% | 0.385 | 96.4% | 4.3% |
-| `title (scope only)` | 862 | 18.2% | 37.0% | 46.3% | 54.4% | 0.269 | 84.9% | 6.3% |
-| `title+abstract` | 403 | 32.8% | 58.6% | 72.0% | 81.4% | 0.452 | 100.0% | 3.8% |
-| `title+context` | 862 | 40.7% | 71.2% | 80.5% | 87.1% | 0.539 | 97.8% | 4.3% |
-| `title+discipline` | 862 | 36.3% | 68.0% | 78.0% | 83.3% | 0.502 | 96.4% | 4.2% |
-| `oracle-discipline` | 862 | 41.9% | 76.9% | 85.8% | 91.1% | 0.567 | 96.4% | 3.9% |
+| `title` | 862 | 25.8% | 53.5% | 66.0% | 76.8% | 0.384 | 96.4% | 4.3% |
+| `title (scope only)` | 862 | 18.2% | 36.9% | 46.6% | 54.6% | 0.269 | 84.9% | 6.3% |
+| `title+abstract` | 403 | 32.5% | 58.1% | 71.2% | 81.6% | 0.449 | 100.0% | 3.9% |
+| `title+context` | 862 | 41.0% | 71.2% | 80.6% | 87.0% | 0.540 | 97.8% | 4.3% |
+| `title+discipline` | 862 | 36.3% | 67.7% | 77.8% | 83.3% | 0.502 | 96.4% | 4.2% |
+| `oracle-discipline` | 862 | 41.9% | 77.1% | 85.7% | 91.1% | 0.566 | 96.4% | 3.9% |
 | _random baseline_ | — | 0.1% | 0.7% | 1.4% | 2.7% | — | — | — |
 
 `any-rank` = the true venue was retrieved at all, at any depth (it shares at least one index term with the query, in either vocabulary) — the ceiling every cutoff above is working against. It stops bounding anything once the query is long: `title+abstract` sends a median of 130 terms against a 900-deep index, so *some* term reaches the true venue essentially always, and its 100% is a property of the query length rather than a solved problem. Read it on the title rows. `wrong-lane@10` = share of top-10 slots given to a venue that publishes no empirical work, for a paper whose true venue does — the cheapest kind of obviously wrong suggestion, and the one an author notices first.
@@ -32,8 +32,8 @@ The matcher has five weighting constants (`RANK_DECAY`, `PHRASE_BONUS`, `PART_DI
 
 | Half | n | R@10 | MRR |
 |---|---:|---:|---:|
-| `dev` (tuned on) | 883 | 67.3% | 0.385 |
-| `test` (reported) | 862 | 66.0% | 0.385 |
+| `dev` (tuned on) | 883 | 66.9% | 0.386 |
+| `test` (reported) | 862 | 66.0% | 0.384 |
 
 A large gap between the two rows would mean the constants had been fitted to noise; they track each other closely, which is the point of publishing both.
 
@@ -79,8 +79,8 @@ No gold paper above is written in Chinese. This table is computed on 625 titles 
 
 | Vocabulary | n | R@1 | R@5 | R@10 | R@20 | MRR |
 |---|---:|---:|---:|---:|---:|---:|
-| prose only | 625 | 4.5% | 16.5% | 27.7% | 39.2% | 0.116 |
-| prose + subject | 625 | 17.1% | 40.5% | 55.5% | 70.2% | 0.295 |
+| prose only | 625 | 5.0% | 16.5% | 27.5% | 38.9% | 0.119 |
+| prose + subject | 625 | 17.1% | 40.6% | 55.2% | 70.9% | 0.294 |
 
 `prose + subject` is what the tools use. The subject vocabulary comes from the journals' issue lists (`tools/site_topics.py`); its settings were chosen on five other titles per journal, the `dev` rows of the same file. The figures are not comparable with the table above: these are ordinary recent papers, not known ones, and most of the journals print economics, finance or management, where a title often fits several. The held-out papers come from the same years as the vocabulary, so a special issue can be on both sides.
 

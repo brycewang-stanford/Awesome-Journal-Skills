@@ -38,7 +38,7 @@ graded on novelty plus evidence depth; Short Research on the sharpness of a sing
 finding, not breadth; Applied Research on the credibility of deployment evidence
 (launch, data release) and transferable lessons; Resource on documentation,
 licensing, and likely reuse; Demonstration on what a visitor can actually do with
-the prototype. Reviewing a submission against the wrong track's bar — the most
+the prototype. Reviewing a submission against the wrong track's bar — a
 common self-review error — produces both false confidence and false alarm.
 
 ## What moves a borderline

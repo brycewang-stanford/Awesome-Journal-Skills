@@ -26,7 +26,7 @@ during writing:
 
 The audit question for each row: does the *formal statement* of every theorem
 that transitively needs this hypothesis mention it? Silent standing hypotheses
-are the most common correctness complaint theory referees file, and the
+are a common correctness complaint theory referees file, and the
 cheapest to fix before submission.
 
 ## 2. Statement freeze across versions

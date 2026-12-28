@@ -26,7 +26,7 @@ The response letter is read by busy specialists; make compliance **visible and v
 
 ## Microstructure-specific moves that win R&Rs
 
-- **Measurement-artifact comment** → add the alternative liquidity/impact construct and show the effect holds; this is the single most common JFM ask.
+- **Measurement-artifact comment** → add the alternative liquidity/impact construct and show the effect holds; this is a common JFM ask.
 - **Endogeneity comment** → strengthen the design (find/justify the exogenous market-structure variation) rather than adding controls.
 - **Inference comment** → re-report with two-way clustering / NW and state it; usually cheap and fully closes the point.
 - **"Not microstructure enough"** → sharpen the mechanism framing and add the heterogeneity exhibit showing the effect where the trading-process theory predicts.

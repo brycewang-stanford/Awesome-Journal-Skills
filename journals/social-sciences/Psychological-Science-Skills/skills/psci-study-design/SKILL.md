@@ -22,7 +22,7 @@ analysis where appropriate). This skill hardens the design before data collectio
    smallest effect of interest, a precision/AIPE rationale, or (for sequential/Bayesian designs) the
    decision rule. State the assumed effect size and where it came from.
 2. **Preregister the confirmatory core.** Specify hypotheses, design, conditions, measures, exclusion
-   rules, and the analysis plan in advance (OSF/AsPredicted, or a Registered Report Stage 1). This is
+   rules, and the analysis plan in advance (OSF Registries/AsPredicted, or a Registered Report Stage 1). This is
    what converts a claim from exploratory to confirmatory.
 3. **Control researcher degrees of freedom.** Decide in advance: conditions, the full set of measures,
    exclusion criteria, covariates, and how stopping is determined. Undisclosed flexibility inflates

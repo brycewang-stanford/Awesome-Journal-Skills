@@ -5,7 +5,7 @@ description: Use when running the final pre-submission preflight for the Journal
 
 # Submission Preflight (jpart-submission)
 
-The last check before pressing submit on **Editorial Express**. JPART is **double-blind**, so the most
+The last check before pressing submit on **Editorial Express**. JPART is **double-blind**, so a
 common avoidable failure is an under-anonymized manuscript; the second is forgetting that the word cap
 *includes the abstract, tables, and references*. Verify volatile specifics on the official page first.
 

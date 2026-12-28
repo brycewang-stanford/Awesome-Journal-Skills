@@ -33,7 +33,7 @@ Where natively authored data cannot be had, say so and mark the limitation
   engineering effort, and the same test-set exposure; report the attempt
   counts.
 - Separate "our method with our infrastructure" from "baseline as published"
-  — mixing the two in one column is the most common fairness foul.
+  — mixing the two in one column is a common fairness foul.
 - When a hosted API model is a baseline, record query dates and note that
   the comparison is against a moving target.
 

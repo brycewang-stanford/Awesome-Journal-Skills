@@ -6,7 +6,7 @@ description: Use when running the final pre-submission preflight for Conservatio
 # Submission Preflight (conbio-submission)
 
 The last check before pressing submit on **Wiley ScholarOne Manuscript Central**
-(`mc.manuscriptcentral.com/conbio`). *Conservation Biology* is **double-blind**, so the single most
+(`mc.manuscriptcentral.com/conbio`). *Conservation Biology* is **double-blind**, so a
 common avoidable failure is an under-anonymized manuscript. Check upload-week specifics on the official
 page before relying on them (per-type caps can change — see `resources/official-source-map.md`).
 
@@ -101,7 +101,7 @@ Information, and an optional graphical abstract. Assemble:
 Confirm the exact file prompts, declaration wording, and any per-type caps on the live Wiley Instructions
 for Authors page during upload week; treat all of them as live-check items.
 
-## Anonymization scrub sequence (the most common avoidable failure)
+## Anonymization scrub sequence (a common avoidable failure)
 
 Run these in order before the blinded document is final:
 

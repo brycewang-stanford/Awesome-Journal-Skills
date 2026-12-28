@@ -45,7 +45,7 @@ Each claim needs: **effect size + uncertainty + n + test + what n means.**
 
 ## Pre-registration & transparency (where relevant)
 
-- For confirmatory studies (especially with human subjects/behavioral work), note **pre-registration** (OSF/AsPredicted) if done.
+- For confirmatory studies (especially with human subjects/behavioral work), note **pre-registration** (OSF Registries/AsPredicted) if done.
 - Separate pre-specified analyses from post-hoc exploration explicitly in the text.
 
 

@@ -59,7 +59,7 @@ Footage leaks identity through channels prose never has:
 - Include the trial ledger and analysis scripts (`rss-reproducibility`); exclude
   caches, checkpoints beyond the necessary, and any credential.
 - Test the archive on a machine that has never seen the project; broken relative
-  paths are the most common silent failure.
+  paths are a common silent failure.
 - Remember the ordering gift: the final paper freezes first (April 16, 2027). The
   three supplement days are for packaging existing evidence — footage shot after the
   paper deadline supports nothing the reviewers are judging.

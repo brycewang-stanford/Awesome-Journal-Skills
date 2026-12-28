@@ -6,7 +6,7 @@ description: Use when running the final pre-submission preflight for Social Psyc
 # Submission Preflight (spq-submission)
 
 The last check before pressing submit on **SageTrack / ScholarOne Manuscript Central**. SPQ is **masked**,
-so the single most common avoidable failure is an under-blinded manuscript — which the editorial office
+so a common avoidable failure is an under-blinded manuscript — which the editorial office
 will **temporarily reject** and return for reformatting. Live-check SageTrack for the current upload
 fields and payment prompt before relying on a saved checklist.
 

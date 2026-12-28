@@ -33,7 +33,7 @@ re-verified 2026-12-27; check the live pages during submission week.
 
 ## 6. Experimental / own-data
 - [ ] Survey instruments / experiment instructions ready
-- [ ] Pre-registration (AEA RCT Registry / AsPredicted / OSF) cited; deviations reported
+- [ ] Pre-registration (AEA RCT Registry / AsPredicted / OSF Registries) cited; deviations reported
 
 ## 7. Reproducibility readiness (AEA Data Editor checks before publication)
 - [ ] Paper is buildable into an openICPSR package: one master script regenerates all exhibits from raw data

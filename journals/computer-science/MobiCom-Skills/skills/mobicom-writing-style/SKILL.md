@@ -29,7 +29,7 @@ for a before→after that executes this arc.
 
 ## Name the operating regime
 
-The single most common wireless-writing failure is a claim with an unstated envelope. Every
+A common wireless-writing failure is a claim with an unstated envelope. Every
 headline claim carries its regime:
 
 | Vague | MobiCom-calibrated |

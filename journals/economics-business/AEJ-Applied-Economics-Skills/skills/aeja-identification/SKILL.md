@@ -21,7 +21,7 @@ AEJ: Applied is **identification-driven applied micro**: the **mapping from a so
 
 ### Path A: RCT / field experiment (own data)
 - **Estimand stated** (ITT vs. LATE/TOT); randomization unit and stratification described.
-- **Pre-registration** (AEA RCT Registry / AsPredicted / OSF); report deviations from the pre-analysis plan.
+- **Pre-registration** (AEA RCT Registry / AsPredicted / OSF Registries); report deviations from the pre-analysis plan.
 - **Balance table** on baseline covariates; **attrition** examined and bounded (Lee bounds if differential).
 - **Multiple-hypothesis adjustment** across outcomes/subgroups; explicit external-validity discussion.
 

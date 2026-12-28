@@ -6,7 +6,7 @@ description: Use when running the final pre-submission preflight for the America
 # Submission Preflight (ajps-submission)
 
 The last check before pressing submit on **Editorial Manager** (`editorialmanager.com/ajps`). AJPS is
-**double-blind**, so the most common avoidable failure is an under-anonymized manuscript — and AJPS's
+**double-blind**, so a common avoidable failure is an under-anonymized manuscript — and AJPS's
 anonymizing rules are strict (no acknowledgments, funding lines, or conference mentions, third-person
 self-citation). Official AJPS baseline re-verified 2026-11-24; live-check Editorial Manager prompts before upload.
 

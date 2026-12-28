@@ -53,7 +53,7 @@ submitted PDF is frozen; a supplement that introduces results the body never men
 effectively smuggles content past the page limit, and reviewers treat it that way.
 Legitimate week-two work: rendering video, cleaning code, formatting the extended
 tables the body already cites. Every body reference ("see Suppl. B") must resolve — a
-dangling pointer is the most common supplement bug at every CVF venue.
+dangling pointer is a common supplement bug at every CVF venue.
 
 ## Structure a tired reviewer can navigate
 

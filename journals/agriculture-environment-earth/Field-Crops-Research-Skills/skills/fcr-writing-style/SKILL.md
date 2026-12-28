@@ -57,7 +57,7 @@ editor expects between draft and submission.
 ## Worked discussion-rewrite vignette (illustrative)
 
 *Illustrative.* A results-echoing discussion opens: "As shown in Table 3, the new cultivar yielded 0.9
-t ha⁻¹ more than the check" — restating the result, the most common FCR reviewer complaint. The
+t ha⁻¹ more than the check" — restating the result, a common FCR reviewer complaint. The
 interpretive rewrite leads with the **mechanism and its generality**: "The advantage concentrated in
 high-N environments, consistent with greater post-anthesis N remobilisation in the stay-green line; in
 the two dry site-years it vanished, marking water — not N — as limiting." Now the paragraph explains

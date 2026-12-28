@@ -77,7 +77,7 @@ Not every revision invitation is worth taking, and a clean reject sometimes sign
 
 ## Set author expectations before the wait
 
-Tell coauthors what an EIC-led quarterly looks like so silence is not misread: a multi-month first round is normal, a major revision is the most common positive first-round outcome at a top journal, and the AE's letter — not the harshest referee — sets the agenda for the revision. Decide up front who will own which class of revision (identification, measurement, exhibits, prose) so that when the letter arrives the team moves into `jmis-rebuttal` without relitigating roles.
+Tell coauthors what an EIC-led quarterly looks like so silence is not misread: a multi-month first round is normal, a major revision is a common positive first-round outcome at a top journal, and the AE's letter — not the harshest referee — sets the agenda for the revision. Decide up front who will own which class of revision (identification, measurement, exhibits, prose) so that when the letter arrives the team moves into `jmis-rebuttal` without relitigating roles.
 
 ## Output format
 

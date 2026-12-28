@@ -8,7 +8,7 @@ description: Use when running the final pre-submission preflight for Current Ant
 The last check before submitting on **Editorial Manager** (CA's submission system). CA is published by
 the **University of Chicago Press for the Wenner-Gren Foundation**; a Major Article
 can, on acceptance, receive the **CA✩ Treatment** — simultaneous publication of multiple peer commentaries
-with your Reply — and you choose **with or without commentaries at submission** (Major Articles only). The most common avoidable
+with your Reply — and you choose **with or without commentaries at submission** (Major Articles only). Common avoidable
 failures are wrong **article-type/word-count** fit, **figures embedded in the PDF** instead of supplied as
 separate files, and an **unresolved ethics or permissions** issue. Verify volatile specifics on the
 official Instructions for Authors before relying on them.

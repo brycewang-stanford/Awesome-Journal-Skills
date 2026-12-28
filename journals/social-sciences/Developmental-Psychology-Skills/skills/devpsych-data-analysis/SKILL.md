@@ -8,7 +8,7 @@ description: Use when analyzing and reporting results for a Developmental Psycho
 Developmental Psychology holds analyses to a developmental and a credibility standard at once: the model
 must actually capture **change** (not just a cross-sectional snapshot), and reporting must meet **JARS** —
 **effect sizes with confidence intervals**, full disclosure, and a clean **confirmatory vs. exploratory**
-split. The most common fatal error is interpreting trajectories without first establishing that the
+split. A common fatal error is interpreting trajectories without first establishing that the
 construct is measured the same way across ages.
 
 ## When to trigger

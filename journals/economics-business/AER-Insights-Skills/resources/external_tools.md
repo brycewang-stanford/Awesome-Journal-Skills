@@ -35,7 +35,7 @@ specifics on the official AEA pages.
 
 ## 2. Statistical & computational software
 
-### Empirical micro / econometrics (the most common AER: Insights paper)
+### Empirical micro / econometrics (a common AER: Insights paper)
 - Stata: `reghdfe`, `ivreghdfe`, `csdid` / `did_multiplegt_dyn` (modern DiD),
   `rdrobust` / `rddensity` (RDD), `boottest` (wild-cluster), `eventstudyinteract`
 - R: `fixest`, `did`, `rdrobust`, `sandwich` / `clubSandwich`

@@ -5,7 +5,7 @@ description: Use when running the final pre-submission preflight for the British
 
 # Submission Preflight (bjps-submission)
 
-The last check before pressing submit. BJPS is **double-blind**, so the single most common avoidable
+The last check before pressing submit. BJPS is **double-blind**, so a common avoidable
 failure is an under-anonymized manuscript. Verify volatile specifics on the official Cambridge/BJPS
 page before relying on them.
 

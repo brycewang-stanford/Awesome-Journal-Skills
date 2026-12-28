@@ -6,7 +6,7 @@ description: Use when running the final pre-submission preflight for Progress in
 # Submission Preflight (phg-submission)
 
 The last check before pressing submit on **SAGE Track**. PiHG is **double-anonymous** and has a **short,
-inclusive word cap**, so the two most common avoidable failures are an **under-anonymized** manuscript and
+inclusive word cap**, so two common avoidable failures are an **under-anonymized** manuscript and
 an **over-length** one — plus the fatal misfit of sending an **empirical study** to a review journal.
 Verify volatile specifics on the official pages before relying on them (检索于 2026-12-27；以官网为准).
 

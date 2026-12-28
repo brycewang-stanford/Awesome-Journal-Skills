@@ -75,7 +75,7 @@ Before submitting the light-rail capitalization paper, the team lists the JUE re
 
 ## The desk-reject gate is the first referee
 
-At a high-volume field flagship the editor's triage *is* the first review, and it is unforgiving. Before submission, read your own first page as the handling editor: in two minutes can they see (1) it is genuinely spatial, (2) the identification is credible against the obvious confounds, (3) the magnitude matters for cities, and (4) why JUE and not a sibling? If any of these is not visible on page one, the paper risks a desk-reject before a referee ever weighs in. The cover letter is your one chance to supply what the first page cannot — frame it for the editor, not the eventual referee.
+At JUE the editors may reject without outside review, so the editor's triage *is* the first review. Before submission, read your own first page as the handling editor: in two minutes can they see (1) it is genuinely spatial, (2) the identification is credible against the obvious confounds, (3) the magnitude matters for cities, and (4) why JUE and not a sibling? If any of these is not visible on page one, the paper risks a desk-reject before a referee ever weighs in. The cover letter is your one chance to supply what the first page cannot — frame it for the editor, not the eventual referee.
 
 ## Output format
 

@@ -85,7 +85,7 @@ Check licenses and current access terms before use, and verify any *Language*-sp
    for each, but operational details change.
 2. **Use the LSA Journals Style Sheet**, not APA or Chicago — a key contrast with many venues.
 3. **Prepare for double-anonymous review** — no identifying information; cite yourself in the third person, not as "Author".
-4. **Gloss to Leipzig conventions and use real IPA** — misaligned glosses and faked symbols are the most
+4. **Gloss to Leipzig conventions and use real IPA** — misaligned glosses and faked symbols are
    common example errors.
 5. **Model clustered data properly** — mixed-effects in R; avoid pseudoreplication (see
    `lang-data-analysis`).

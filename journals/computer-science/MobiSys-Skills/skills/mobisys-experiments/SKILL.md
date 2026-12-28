@@ -61,7 +61,7 @@ your own audit.
 ## Comparators a systems reviewer will trust
 
 - Compare against the **system people actually run**, configured the way its own documentation
-  prescribes — an untuned baseline is the most common credibility wound in systems reviewing.
+  prescribes — an untuned baseline is a common credibility wound in systems reviewing.
 - Include the **do-less** baseline: the trivial fix (a smaller model, a fixed low frame rate,
   more aggressive quantization). If the system cannot beat it at equal quality, that is the
   finding.

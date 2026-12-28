@@ -56,7 +56,7 @@ It is not an abstract, not a summary, and not a place to oversell. It is a conci
 - A cover letter that just restates the abstract
 - Asserting "broad interest to the geoscience community" with no concrete audience
 - Overselling significance or impact the manuscript does not support
-- Omitting the broad-interest argument (the single most common miss at a triage-heavy journal)
+- Omitting the broad-interest argument (a common miss at a triage-heavy journal)
 - Hiding a prior preprint the editor will find anyway
 - Forgetting there is no presub safety net — the letter must carry the full case
 

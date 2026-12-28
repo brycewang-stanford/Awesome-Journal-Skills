@@ -26,7 +26,7 @@ were hard deadlines with no extensions, and both have passed (checked 2026-12-28
   that counts — a draft sitting in the form is not a submission.
 
 Convert 5:59 pm EST to every coauthor's time zone in writing. It is 10:59 pm in
-London, 6:59 am *the next day* in Beijing — the single most common OSDI logistics
+London, 6:59 am *the next day* in Beijing — a common OSDI logistics
 error is an AoE reflex from ML venues.
 
 ## Format gate (rejection-grade)

@@ -87,7 +87,7 @@ Candidate B (strong): two-wave multilevel field study (N = 612 in 74 teams)
 
 ## Anti-patterns
 
-- A rigorous study with no advance in I-O theory (the most common JAP desk reject)
+- A rigorous study with no advance in I-O theory (a common JAP desk reject)
 - A known effect demonstrated in one new sample or context, framed as novel
 - Cross-sectional single-source self-report as the entire evidentiary base
 - Choosing a Feature Article when the contribution is genuinely a Research Report (over-claiming scope)

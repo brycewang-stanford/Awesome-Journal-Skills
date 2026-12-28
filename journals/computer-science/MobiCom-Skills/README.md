@@ -192,7 +192,7 @@ against the live pages.
   above were read on 2026-11-24).
 - New exemplars must pass the venue-verification recipe at the end of
   [`resources/exemplars/library.md`](resources/exemplars/library.md); the wireless canon's
-  most famous papers are the most frequently misfiled across INFOCOM/SIGCOMM/NSDI.
+  most famous papers are easy to misfile across INFOCOM/SIGCOMM/NSDI.
 
 ## License
 

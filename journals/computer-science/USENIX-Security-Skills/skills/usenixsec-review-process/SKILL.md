@@ -43,7 +43,7 @@ scheme, where a major revision returned to the same reviewers in a later cycle.
 - **Early reject / reject** — out of the cycle. In '27, papers rejected from either
   '26 cycle may be submitted, but **a '27 Cycle-1 reject may not be submitted to '27
   Cycle 2**. Always check the current restriction text before queuing a
-  resubmission — this is the venue's most frequently misremembered rule.
+  resubmission — this rule is easy to misremember.
 
 Strategic consequence: the paper must be finished at submission. The old
 major-revision safety net — submit at 85% and repair through revision — no longer

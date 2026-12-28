@@ -38,7 +38,7 @@ Devote real space to how the program/market actually works — eligibility, paym
 
 ## Calibrating the policy claim in prose
 
-JHE prose lives or dies on **scope discipline** — claiming exactly what the design identifies, in words. The most common overreach is treating utilization or coverage language as welfare language. Write the verb that matches the estimand: a coverage expansion "raised take-up," "shifted who pays," or "increased preventive visits" — it "improved welfare" only if a model says so. Magnitudes should be in **policy-legible units**: percentage-point changes in coverage, dollars of spending, lives or QALYs only if estimated. Avoid the two extremes JHE referees dislike — breathless overclaiming and hedged mush that never states a number.
+JHE prose lives or dies on **scope discipline** — claiming exactly what the design identifies, in words. A common overreach is treating utilization or coverage language as welfare language. Write the verb that matches the estimand: a coverage expansion "raised take-up," "shifted who pays," or "increased preventive visits" — it "improved welfare" only if a model says so. Magnitudes should be in **policy-legible units**: percentage-point changes in coverage, dollars of spending, lives or QALYs only if estimated. Avoid the two extremes JHE referees dislike — breathless overclaiming and hedged mush that never states a number.
 
 ## Reporting conventions that signal a health economist wrote this
 

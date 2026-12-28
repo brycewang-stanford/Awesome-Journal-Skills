@@ -39,7 +39,7 @@ current access terms before use; verify volatile process specifics on the offici
 - R: `fixest`, `did`, `rdrobust`, `sandwich`/`clubSandwich`.
 - Python: `linearmodels`, `statsmodels`, `doubleml`/`econml`.
 - Experiments: **oTree** / **z-Tree** to run; **Prolific** / **MTurk** to recruit;
-  pre-registration via **AEA RCT Registry** / **AsPredicted** / **OSF**.
+  pre-registration via **AEA RCT Registry** / **AsPredicted** / **OSF Registries**.
 
 ## 4. Figures & exhibits (AEJ: Micro house rules)
 - Schematic theory figures: extensive-form timelines, type-space / signal partitions,

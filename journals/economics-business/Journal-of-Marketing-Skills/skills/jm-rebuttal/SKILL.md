@@ -14,7 +14,7 @@ description: Use when planning a revision and drafting the point-by-point respon
 
 ## Sequence: revise first, then respond
 
-JM R&Rs are developmental and often multi-round. Revise the manuscript first; the response letter documents changes that already exist. Lead the work with the **Coeditor's decisive concerns** — at JM these almost always include the two gatekeeping bars: **substantive novelty** (compelling new insight, not a new-context replication) and **managerial/policy/societal relevance**. A revision that polishes peripheral points but leaves a gatekeeping concern unaddressed will not advance.
+JM R&Rs are developmental and may take several rounds. Revise the manuscript first; the response letter documents changes that already exist. Lead the work with the **Coeditor's decisive concerns** — at JM these almost always include the two gatekeeping bars: **substantive novelty** (compelling new insight, not a new-context replication) and **managerial/policy/societal relevance**. A revision that polishes peripheral points but leaves a gatekeeping concern unaddressed will not advance.
 
 ## Build the response letter
 

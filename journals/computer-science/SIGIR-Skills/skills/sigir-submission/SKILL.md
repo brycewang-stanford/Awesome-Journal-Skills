@@ -18,7 +18,7 @@ industry and policies pages published since November), not a permanent rule. Dea
 SIGIR's full and short formats are not a long and a short version of the same bar.
 A 4-page short paper is a complete argument about one focused finding; a 9-page full
 paper is expected to carry a rounded evidence program (multiple collections, ablations,
-significance tests, efficiency notes). The most common self-inflicted wound is
+significance tests, efficiency notes). A common self-inflicted wound is
 submitting a compressed full paper as a short paper — reviewers see missing evidence,
 not admirable focus.
 

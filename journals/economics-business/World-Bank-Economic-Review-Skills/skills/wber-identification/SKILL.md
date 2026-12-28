@@ -21,7 +21,7 @@ WBER demands the **same identification rigor as a top applied-micro field journa
 
 ### Path A: RCT / program evaluation (own or admin data)
 - **Estimand stated** (ITT vs. LATE/TOT); randomization unit and stratification described.
-- **Pre-registration** where applicable (AEA RCT Registry / OSF); report deviations from the analysis plan.
+- **Pre-registration** where applicable (AEA RCT Registry / OSF Registries); report deviations from the analysis plan.
 - **Balance table** on baseline covariates; **attrition** examined and bounded (Lee bounds if differential) — attrition is endemic in field settings.
 - **Spillovers / SUTVA**: in dense developing-country settings, treatment can leak to controls; design or test for it.
 - **Multiple-hypothesis adjustment** across outcomes/subgroups; explicit external-validity and scale-up discussion.

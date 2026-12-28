@@ -32,7 +32,7 @@ QE is the Econometric Society's **empirical/quantitative** general-interest jour
 - Inference clustered at the assignment level; address few-cluster issues (wild-cluster bootstrap).
 
 ### Branch C: Experimental
-- **Pre-registration** in a recognized registry (AEA RCT Registry / AsPredicted / OSF) — required for own-data studies effective Jan 1, 2026 (not where data collection began before that date); report deviations.
+- **Pre-registration** in a recognized registry (AEA RCT Registry / AsPredicted / OSF Registries) — required for own-data studies effective Jan 1, 2026 (not where data collection began before that date); report deviations.
 - Detailed **instructions / survey transcripts** included at initial submission.
 - Randomization balance; attrition (Lee bounds if differential); multiple-hypothesis adjustment; explicit estimand and external-validity discussion.
 

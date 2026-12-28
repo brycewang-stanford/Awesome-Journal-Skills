@@ -40,7 +40,7 @@ paper and let appendices sit outside the page limit. Neither holds in 2027.)
 
 ## The first two pages are not a teaser
 
-The most common ATC mistake is an opening that only makes sense after reading section 4. Round one
+A common ATC mistake is an opening that only makes sense after reading section 4. Round one
 may never get there. Move the real problem, the real contribution, and a real measured result into
 the abstract and introduction (see `atc-writing-style`); do not defer them to "as shown in §5."
 

@@ -27,7 +27,7 @@ not done; find the sentence about language models that the number supports.
 
 ## Scope discipline: the "for the models tested" rule
 
-Unscoped generalization is the most common COLM prose bug. Claims about "LLMs" must
+Unscoped generalization is a common COLM prose bug. Claims about "LLMs" must
 either carry coverage (multiple families, multiple scales) or shrink to their
 evidence:
 

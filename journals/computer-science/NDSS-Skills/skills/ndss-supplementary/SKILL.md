@@ -32,7 +32,7 @@ acceptance?*
 - **No** → decision-critical content has leaked out of the body. Promote the load-bearing
   part, demote something decorative instead.
 
-The most common leak in security drafts: the *only* evidence that a defense survives
+A common leak in security drafts: the *only* evidence that a defense survives
 adaptive attack sits in an appendix table. Round 2's discussion phase will treat unread
 appendix evidence as missing evidence.
 

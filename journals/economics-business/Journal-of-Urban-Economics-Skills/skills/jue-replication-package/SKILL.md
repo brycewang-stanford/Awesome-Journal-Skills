@@ -40,7 +40,7 @@ Urban papers carry data hazards that generic replication checklists miss:
 2. **README** mapping each table/figure to the script that produces it; list data sources with access tiers and the GIS-layer vintages.
 3. **Separate raw, intermediate, and final data** so reviewers can re-run from any stage.
 4. **Confidential path:** if exempt, the README states what is withheld, why, and how a researcher with access can reproduce it; the cover-letter exemption is filed.
-5. **Verify on a clean machine** before deposit — the most common failure is hard-coded local paths and unstated CRS/geocoder versions.
+5. **Verify on a clean machine** before deposit — a common failure is hard-coded local paths and unstated CRS/geocoder versions.
 
 ## Restricted-data access paths common in urban work
 

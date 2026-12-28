@@ -71,7 +71,7 @@ Post-credibility-revolution, an APA section editor can screen a JPSP manuscript 
 
 *Illustrative — wording to adapt, not a quotation of any real manuscript.*
 
-A preregistered three-study PPID package would carry a disclosure paragraph like: *"Data, analysis code, and materials for all three studies are available at [anonymized Dataverse link; DOI on publication]. Studies 1 and 2 were preregistered (links in the repository); Study 3 was exploratory and labeled as such. Reporting follows JARS-Quant. We will maintain availability for at least five years after publication."* Note the four parts a reviewer checks: repository + DOI, the confirmatory/exploratory split, the JARS commitment, and the masking-safe link. A missing part is the most common avoidable transparency flag at JPSP. The five-year availability figure is an APA-wide norm — confirm the precise duration against the journal's current submission guidelines.
+A preregistered three-study PPID package would carry a disclosure paragraph like: *"Data, analysis code, and materials for all three studies are available at [anonymized Dataverse link; DOI on publication]. Studies 1 and 2 were preregistered (links in the repository); Study 3 was exploratory and labeled as such. Reporting follows JARS-Quant. We will maintain availability for at least five years after publication."* Note the four parts a reviewer checks: repository + DOI, the confirmatory/exploratory split, the JARS commitment, and the masking-safe link. A missing part is a common avoidable transparency flag at JPSP. The five-year availability figure is an APA-wide norm — confirm the precise duration against the journal's current submission guidelines.
 
 ## Output format
 

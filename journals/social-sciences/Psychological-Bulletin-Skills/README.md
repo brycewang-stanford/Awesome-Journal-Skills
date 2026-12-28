@@ -58,7 +58,7 @@ types, fee/APC) change — items not directly confirmed are marked **需复核**
 - **Meta-review / meta-synthesis** — synthesize across prior reviews or qualitative findings.
 - **Qualitative / narrative review** — rigorous, integrative evaluation where a database resists pooling.
 
-> The single most common off-fit: submitting an original empirical study, or pure new theory. Those
+> A common off-fit: submitting an original empirical study, or pure new theory. Those
 > belong to other APA journals (*Psychological Review* for theory). Bulletin synthesizes what exists.
 
 ---

@@ -15,7 +15,7 @@ description: "Use when the one-sentence claim is not sharp for a Human Resource 
 
 ## HRM's dual contribution is the whole game
 
-*Human Resource Management* states plainly that submissions must **advance the academic literature (theoretically, empirically, and/or methodologically) AND have practical significance — clear implications for workforce policy or HRM practice.** Most desk rejections at HRM trace to one of two failures: a rigorous paper with no realistic practice payoff, or a relevant paper with no scholarly advance. The framing task is to make **both halves** undeniable, in the abstract and the first two pages.
+*Human Resource Management* states plainly that submissions must **advance the academic literature (theoretically, empirically, and/or methodologically) AND have practical significance — clear implications for workforce policy or HRM practice.** This pack plans for two ways to be desk-rejected: a rigorous paper with no realistic practice payoff, or a relevant paper with no scholarly advance. The framing task is to make **both halves** undeniable, in the abstract and the first two pages.
 
 Write the contribution as two linked sentences:
 

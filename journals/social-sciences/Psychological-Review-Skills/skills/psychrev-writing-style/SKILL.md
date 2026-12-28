@@ -26,7 +26,7 @@ example in `resources/worked-examples/01-introduction.md`.
 
 ## Register: the vocabulary is theory, not data
 
-The single most common tell of a wrong-register draft is empirical vocabulary. At Psychological
+A common tell of a wrong-register draft is empirical vocabulary. At Psychological
 Review you write about a **model**, its **assumptions**, **mechanisms**, **parameters**,
 **predictions**, and **scope** — not about "the study," "we found," "results," "significant," or
 "p < .05" (you ran no experiment). Existing data are *evidence the model confronts*, never the

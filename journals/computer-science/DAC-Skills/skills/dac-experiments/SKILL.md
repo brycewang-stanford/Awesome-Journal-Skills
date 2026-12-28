@@ -18,7 +18,7 @@ quality against the strongest baseline on recognized benchmarks** — not novelt
   similar for ML-for-EDA, and **OpenROAD / OpenROAD-flow-scripts** for full-flow experiments. A
   private-benchmark-only evaluation is a scored weakness.
 - **Compare against the true state of the art,** tuned with a documented, equal effort. An untuned
-  or outdated baseline is the most common DAC reject cause; the assigned reviewer often *is* the
+  or outdated baseline is a common DAC reject cause; the assigned reviewer often *is* the
   author of the stronger tool you skipped.
 - **Report the whole suite, not a subset.** Per-benchmark tables with the full circuit set; a
   cherry-picked average invites "what happened on the circuits you dropped?"

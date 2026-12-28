@@ -37,7 +37,7 @@ optional. Use the current NCFR pages for live editor roster, portal, and timelin
 - Make the **family-science significance** explicit and central (avoids "this isn't really about
   families" or "incremental").
 - Engage the relevant literatures **across disciplines** (avoids "missed obvious work").
-- Address **selection** and **non-independence** up front (the most common methodological objections).
+- Address **selection** and **non-independence** up front (common methodological objections).
 - Clear ethics/IRB and human-subjects protections for couples, children, and families.
 - Write a strong **structured abstract** — it is your audition for good reviewers.
 

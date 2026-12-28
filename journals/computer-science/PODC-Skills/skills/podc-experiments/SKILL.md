@@ -34,7 +34,7 @@ standard, because together they *close the problem*. Before submission, ask:
 
 ## Stress-test the model and assumptions
 
-The most common fatal flaw at PODC is a proof that quietly relies on an assumption stronger than the
+A common fatal flaw at PODC is a proof that quietly relies on an assumption stronger than the
 stated model. Audit every assumption:
 
 ```text

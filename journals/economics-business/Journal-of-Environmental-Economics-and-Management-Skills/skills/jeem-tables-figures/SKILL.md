@@ -68,7 +68,7 @@ A regulation-DiD paper reports a single coefficient: "treatment lowered PM2.5 by
 
 ## A note on dollar translation
 
-The single most common JEEM exhibit failure is leaving the result as a regression coefficient. A coefficient on log price, a hazard ratio, or a logit utility weight is not a welfare statement. Every headline exhibit should carry the conversion the reader needs: a hedonic coefficient → implied $ WTP per unit of the amenity; a mortality coefficient → avoided deaths and their valuation; a discrete-choice utility weight → compensating variation. Put the conversion and its CI in the table note or a dedicated column so the referee never has to do the arithmetic — and so the welfare claim is auditable on the page.
+A common JEEM exhibit failure is leaving the result as a regression coefficient. A coefficient on log price, a hazard ratio, or a logit utility weight is not a welfare statement. Every headline exhibit should carry the conversion the reader needs: a hedonic coefficient → implied $ WTP per unit of the amenity; a mortality coefficient → avoided deaths and their valuation; a discrete-choice utility weight → compensating variation. Put the conversion and its CI in the table note or a dedicated column so the referee never has to do the arithmetic — and so the welfare claim is auditable on the page.
 
 ## Significance stars vs. magnitude
 

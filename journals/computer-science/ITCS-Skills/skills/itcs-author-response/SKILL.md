@@ -43,7 +43,7 @@ Also disarm the objections you *can* foresee about your own paper:
   deferred proof cannot ask you to clarify (see
   [`itcs-reproducibility`](../itcs-reproducibility/SKILL.md)).
 - **Add a "why not the obvious approach" remark** where a reviewer might think your problem is
-  easy; this is the single most common unspoken objection to a new-model paper.
+  easy; this is a common unspoken objection to a new-model paper.
 
 ## Part 2 — After the decision
 

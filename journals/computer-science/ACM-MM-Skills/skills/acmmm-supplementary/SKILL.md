@@ -28,7 +28,7 @@ A reviewer must be able to follow the body **without** the supplement; the suppl
 
 ## Packaging media that actually plays
 
-The single most common ACM MM supplement failure is media a reviewer cannot open.
+A common ACM MM supplement failure is media a reviewer cannot open.
 
 ```text
 video:  H.264/MP4, standard resolution, plays in a browser/VLC; no exotic codec

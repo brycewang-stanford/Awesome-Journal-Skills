@@ -118,7 +118,7 @@ Reviews Clinical Oncology author instructions.
 
 ## Common desk-reject triggers
 
-- Unsolicited primary research (original trial, cohort, or dataset) — the single most common misfit.
+- Unsolicited primary research (original trial, cohort, or dataset) — a common misfit.
 - A systematic review, meta-analysis, or case study, which the journal states it does not publish.
 - A full unsolicited manuscript where a pre-submission topic proposal was the expected route.
 - Narrow, single-study, or self-citation-heavy reviews lacking balanced coverage.

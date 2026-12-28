@@ -46,7 +46,7 @@ arriving from NLP or big-ML venues:
   all), and desk-rejects papers entirely developed or written by AI
   and papers citing non-existing references.
 - **Reviewers listen.** Audio sample pages are consumed as evidence for synthesis,
-  conversion, and enhancement papers — and are also the most common anonymity leak.
+  conversion, and enhancement papers — and are also a common anonymity leak.
 - **Double-anonymous, but no preprint embargo.** The 2025 anonymity period (no
   non-anonymized posting from one month before the deadline until decisions) was dropped
   in 2026 and is absent from the 2027 policy too: preprints are allowed, with a note that

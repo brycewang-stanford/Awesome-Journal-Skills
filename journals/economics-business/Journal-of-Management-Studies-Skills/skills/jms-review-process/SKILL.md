@@ -17,10 +17,10 @@ description: Use when you need to understand or set expectations for the Journal
 ## How JMS review works (durable norms)
 
 1. **Submission & routing.** A fully anonymised manuscript enters via ScholarOne (mc.manuscriptcentral.com/jmstudies). A General Editor (or an Associate/handling Editor) screens it and, if it passes, routes it to a handling editor in the relevant area.
-2. **Desk decision.** Manuscripts that are off-fit, that lack a clear **theoretical contribution**, that are out of scope, or that are not engaged with a management/organization conversation may be desk-rejected without external review. The most common desk-reject reason is "no clear contribution to theory."
+2. **Desk decision.** Manuscripts that are off-fit, that lack a clear **theoretical contribution**, that are out of scope, or that are not engaged with a management/organization conversation may be desk-rejected without external review. In this pack's reading, the reason to guard against first is "no clear contribution to theory."
 3. **External peer review.** Three reviewers evaluate the theoretical contribution and the rigor of the method — held to the same bar whether the paper is quantitative or qualitative.
 4. **Editor synthesis.** The handling editor weighs the reviews, forms an independent judgment, and writes the decision letter. The **editor's letter — not a vote count** — drives the outcome.
-5. **Decision.** Common outcomes: reject; reject with possible resubmission as new; **major revision (R&R)**; minor revision; (rarely) accept. A first-round acceptance is essentially unheard of.
+5. **Decision.** Common outcomes: reject; reject with possible resubmission as new; **major revision (R&R)**; minor revision; accept. Plan for at least one revision; do not count on a first-round acceptance.
 
 ## JMS is developmental and pluralist
 

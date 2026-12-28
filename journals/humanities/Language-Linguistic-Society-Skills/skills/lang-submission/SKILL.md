@@ -7,7 +7,7 @@ description: Use when running the final pre-submission preflight for Language (L
 
 The last check before you press submit on **Cambridge University Press ScholarOne** — the portal for
 *Language* since **January 2026**, when the journal moved to CUP and became **fully open access from
-Volume 102**. *Language* is **double-anonymous**, so the most common avoidable failures are an
+Volume 102**. *Language* is **double-anonymous**, so common avoidable failures are an
 under-anonymized manuscript and self-citations that unmask the author. Also verify the **section and
 word limits**, the **mandatory statements**, and the **Leipzig glossing / IPA** before upload.
 Verify all volatile items on the live CUP/LSA author pages immediately before submission.
@@ -100,7 +100,7 @@ Verify all volatile items on the live CUP/LSA author pages immediately before su
 
 ## Calibration (Language-specific posture, hedged)
 
-Reflects *Language*'s house and culture, not universal rules; confirm on the live pages. The most
+Reflects *Language*'s house and culture, not universal rules; confirm on the live pages. A
 common avoidable failure is an under-anonymized file under double-anonymous review; the second is a word
 count that misreads the **inclusive** General Research Article rule (notes and tables count; references
 do not). Illustrative: a 12,800-word General Research Article catches three triage issues at preflight —

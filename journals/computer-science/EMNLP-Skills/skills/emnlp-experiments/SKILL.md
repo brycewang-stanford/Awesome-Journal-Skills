@@ -13,8 +13,8 @@ for the easiest way to make the headline number lie.
 ## The five probes reviewers run
 
 1. **Baseline fairness.** Did the comparison systems get the same tuning budget, data,
-   and prompt engineering effort as yours? A win over an under-tuned baseline is the
-   most common EMNLP soundness objection.
+   and prompt engineering effort as yours? A win over an under-tuned baseline is a
+   common EMNLP soundness objection.
 2. **Coverage-claim match.** Do the datasets, domains, and languages span the claim?
    English-only evidence supports English-only sentences.
 3. **Contamination.** Could the pretrained or API model have seen the test data? For

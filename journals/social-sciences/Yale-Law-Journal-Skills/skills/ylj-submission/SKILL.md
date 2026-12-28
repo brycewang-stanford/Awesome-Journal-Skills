@@ -6,7 +6,7 @@ description: Use when running the final pre-submission preflight for The Yale La
 # Submission Preflight (ylj-submission)
 
 The last check before uploading to **YLJ's own online submission system** (not Scholastica/ExpressO).
-YLJ review is **anonymized**, so the most common avoidable failure is leaving identity cues in the
+YLJ review is **anonymized**, so a common avoidable failure is leaving identity cues in the
 manuscript. The rules below are the **Volume 136** rules, read 2026-12-27. **Volume 136 is
 closed; Volume 137 opens in early 2027** and may change them, so re-check the submissions page first.
 

@@ -25,7 +25,7 @@ Experimental Economics is the **ESA method flagship**. The editors do not ask "i
 The center of an ExpEcon paper is the **minimal pair**: two conditions identical except for the one thing your hypothesis is about. Spend your design budget here.
 
 - Strip the contrast to a *single* manipulated dimension; a treatment that changes payoffs *and* framing *and* matching identifies nothing.
-- Pre-commit to the **primary outcome and primary comparison** in a pre-analysis plan (AEA RCT Registry / OSF / AsPredicted). For high-stakes or surprising claims, consider a **Registered Report**: in-principle acceptance before data collection insulates a clean null from publication bias, and **Registered Report** is one of the journal's listed article types (检索于 2026-12-28；以官网为准).
+- Pre-commit to the **primary outcome and primary comparison** in a pre-analysis plan (AEA RCT Registry / OSF Registries / AsPredicted). For high-stakes or surprising claims, consider a **Registered Report**: in-principle acceptance before data collection insulates a clean null from publication bias, and **Registered Report** is one of the journal's listed article types (检索于 2026-12-28；以官网为准).
 - Decide matching (partner vs. stranger), information, and one-shot vs. repeated *now* — these are identification choices, not implementation details.
 
 ## Sibling boundary — pick the right home deliberately

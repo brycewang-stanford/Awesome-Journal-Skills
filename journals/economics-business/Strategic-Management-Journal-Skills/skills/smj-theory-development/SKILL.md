@@ -61,7 +61,7 @@ SMJ is a **theory-develop-and/or-test** journal: its guidelines say it seeks pap
 
 ## Anti-patterns
 
-- "X is positively associated with Y" with no mechanism — the most common SMJ theory weakness
+- "X is positively associated with Y" with no mechanism — a common SMJ theory weakness
 - Hypothesis salad: many predictions, no integrating logic
 - Re-deriving an established result and calling it theory
 - A moderator with no theoretical reason for changing the effect

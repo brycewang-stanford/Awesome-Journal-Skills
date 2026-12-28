@@ -13,7 +13,7 @@ science, not primary research. Its articles are long, scholarly syntheses that m
 field, weigh conflicting evidence, expose open problems, and set the agenda for future
 work. Reviews are **by invitation of the editors only**; authors with an idea submit a
 proposal form first, not a manuscript. The journal is affiliated with The Combustion
-Institute. The single most common misfit is a
+Institute. A common misfit is a
 primary-research manuscript (new experiments or one model) submitted as if it were a
 review; another is a shallow literature survey that catalogs papers without critical
 judgment. A submission succeeds only if its authors can credibly claim field-level

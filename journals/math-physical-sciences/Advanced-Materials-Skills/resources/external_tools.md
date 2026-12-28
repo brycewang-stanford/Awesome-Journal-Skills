@@ -10,7 +10,7 @@ reference; always verify current Wiley Advanced Materials requirements on the of
 |------|-----|
 | **Wiley Advanced Materials template** | Word / LaTeX templates matching the journal's two-column typeset layout |
 | **Overleaf** | Online LaTeX collaboration; hosts Wiley/Adv. Mater. templates |
-| **Microsoft Word** | The most common Adv. Mater. submission format for experimental groups |
+| **Microsoft Word** | A common Adv. Mater. submission format for experimental groups |
 | **LaTeX (TeX Live / MacTeX)** | For math- or theory-heavy manuscripts |
 | **EndNote / Zotero / Mendeley** | Reference management with the Wiley Advanced Materials output style |
 

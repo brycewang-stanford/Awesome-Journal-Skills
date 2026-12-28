@@ -115,7 +115,7 @@ pointer discipline of `stoc-supplementary`. Two smells that the budget failed:
    crypto, or quantum) PC member needs to care; make sure they exist on page 1.
 4. **The consistency pass:** every constant, exponent, and model detail in the
    abstract must match the formal statements exactly — abstract inflation is
-   the most commonly caught overclaim.
+   an overclaim referees catch.
 
 ## Cycle-volatility warnings
 

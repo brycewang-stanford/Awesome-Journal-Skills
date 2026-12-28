@@ -14,8 +14,8 @@ description: Use when building the actual theory or formal/computational model f
 
 ## The build order
 
-A Psychological Review theory is assembled in a disciplined sequence. Skipping a step is the
-most common reason a draft reads as "a story, not a theory."
+A Psychological Review theory is assembled in a disciplined sequence. Skipping a step is a
+common reason a draft reads as "a story, not a theory."
 
 1. **State the assumptions (primitives).** What entities, representations, and processes does
    the theory posit, and what is taken as given? Separate **core commitments** (the theory

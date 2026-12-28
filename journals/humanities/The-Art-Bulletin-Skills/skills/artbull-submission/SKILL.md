@@ -7,7 +7,7 @@ description: Use when running the final pre-submission preflight for The Art Bul
 
 The last check before e-mailing the submission to **the.art.bulletin@collegeart.org** (or via a
 large-file transfer service). The Art Bulletin is **double-blind** and accepts **Microsoft Word
-only** — no PDFs, because PDFs cannot be anonymized for review. The most common avoidable failures are
+only** — no PDFs, because PDFs cannot be anonymized for review. Common avoidable failures are
 broken anonymity, a PDF submission, and an over-length manuscript. Verify volatile specifics on the
 official page first.
 
@@ -123,7 +123,7 @@ plates into one file.
 
 ## Calibration anchor (hedge where uncertain)
 
-- The most common avoidable failures here are a PDF submission, broken anonymity (text, notes, or
+- Common avoidable failures here are a PDF submission, broken anonymity (text, notes, or
   metadata), and an over-length manuscript once endnotes are counted — verify every volatile cap on the
   journal's current submission guidelines, and stage the author-funded high-resolution images for
   acceptance.

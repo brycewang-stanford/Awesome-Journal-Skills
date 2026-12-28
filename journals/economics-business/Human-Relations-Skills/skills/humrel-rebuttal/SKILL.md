@@ -30,7 +30,7 @@ HR review is **developmental and theory-first**. Reviewers and the handling edit
 
 ## Handling hard cases
 
-- **"Deepen the contribution":** the most common HR ask. Show concretely how the theory is now sharper, the mechanism more specified, the social-relational stakes clearer — not just more tables or more cases.
+- **"Deepen the contribution":** expect this request at HR. Show concretely how the theory is now sharper, the mechanism more specified, the social-relational stakes clearer — not just more tables or more cases.
 - **Reviewers disagree:** state both positions, explain your resolution, and let the editor see you reasoned it through. Do not silently side with one and ignore the other.
 - **A request would harm the paper:** explain *why* (theoretical or evidentiary cost), propose an alternative that meets the underlying concern, and defer to the editors.
 - **"It reads like a sibling-journal paper":** answer by re-foregrounding the relational/theoretical contribution that makes it HR, not by adding managerial implications.

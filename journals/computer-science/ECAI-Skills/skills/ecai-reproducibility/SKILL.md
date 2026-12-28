@@ -18,7 +18,7 @@ Pick the mode that matches your contribution.
 - The body sketches; the **supplement carries every full proof**. A theorem stated without a
   checkable proof is a claim, not a result.
 - State **all assumptions explicitly** (finiteness, admissibility, monotonicity, language
-  fragment). The most common reject-driving misreading is a reviewer assuming a hidden condition.
+  fragment). A common reject-driving misreading is a reviewer assuming a hidden condition.
 - If the theory has a computational side (a solver, an encoding, complexity results), include a
   **reference implementation or the exact encoding** so a reviewer can re-run a small instance.
 - Define objects once, precisely; ECAI's symbolic-AI reviewers check definitions against lemmas.

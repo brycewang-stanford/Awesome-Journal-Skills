@@ -41,7 +41,7 @@ EP papers often use confidential administrative or central-bank data. When you c
 
 ## Craft moves
 
-- **One-command reproducibility.** A reviewer should clone, run `master`, and get your exhibits. Hard-coded `/Users/yourname/` paths are the most common failure.
+- **One-command reproducibility.** A reviewer should clone, run `master`, and get your exhibits. Hard-coded `/Users/yourname/` paths are a common failure.
 - **Pin software versions.** "Stata 18.0", "R 4.4.1 with fixest 0.12" — not "recent version".
 - **Map every headline number** to the line of code that produces it; the conference is live and you may be asked to show provenance.
 - **Seed every simulation / bootstrap** and report the seed.

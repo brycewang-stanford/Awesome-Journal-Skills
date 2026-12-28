@@ -32,7 +32,7 @@ AEJ: Applied referees probe whether the headline number is **stable, honestly in
 2. **One threat → one check.** A robustness table should read as "here is the worry, here is the evidence it is not a problem."
 3. **Show stability, not just significance.** The persuasive object is that the *point estimate* barely moves, not that it stays starred.
 4. **Be honest about where it weakens.** A check that shifts the estimate is information; report it and bound the implication rather than hiding it.
-5. **Match inference to the data structure** (clustering, spatial dependence, few clusters) — wrong SEs are the most common AEJ: Applied robustness failure.
+5. **Match inference to the data structure** (clustering, spatial dependence, few clusters) — wrong SEs are a common AEJ: Applied robustness failure.
 
 ## Execution bridge (StatsPAI / Stata MCP)
 

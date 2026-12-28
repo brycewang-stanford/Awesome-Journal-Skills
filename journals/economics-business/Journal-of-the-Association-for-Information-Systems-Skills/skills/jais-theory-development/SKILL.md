@@ -29,7 +29,7 @@ JAIS is the AIS flagship and the Basket journal that treats **theory as a contri
 
 ## Build a *new* construct properly (the Theory-category trap)
 
-A relabeled existing construct is the most common Theory desk-reject. To clear the bar: define the construct precisely; distinguish it from its nearest neighbors (discriminant logic, not just a new name); specify its dimensions and how it would be measured; and embed it in a nomological net of antecedents and consequences. JAIS reviewers reward a construct that *does work* the field's existing vocabulary cannot.
+A relabeled existing construct is a common Theory desk-reject. To clear the bar: define the construct precisely; distinguish it from its nearest neighbors (discriminant logic, not just a new name); specify its dimensions and how it would be measured; and embed it in a nomological net of antecedents and consequences. JAIS reviewers reward a construct that *does work* the field's existing vocabulary cannot.
 
 ## Cross- and inter-disciplinary borrowing is a feature, used correctly
 

@@ -70,7 +70,7 @@ split *rule* (e.g., "train < 2025-06-01 ≤ test"), not just percentages, and th
 artifact should ship the split-generation code rather than opaque index files
 alone. If the paper uses a random split on temporal data for comparability with
 prior work, say so and add one temporal split as a robustness check — this
-one-sentence-plus-one-table addition preempts the most common modern objection.
+one-sentence-plus-one-table addition preempts a common modern objection.
 
 ## Vignette: the benchmark that dissolved
 

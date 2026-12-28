@@ -8,8 +8,8 @@ description: Use when designing or auditing experiments for a CoRL robot-learnin
 At CoRL the object under evaluation is a *learned policy*, which makes the
 evidence problem statistical twice over: training is stochastic (seeds, data
 order, initialization) and execution is stochastic (initial states, physics,
-sensor noise). An experimental design that controls only one of the two is the
-most common weakness this reviewer pool writes up.
+sensor noise). An experimental design that controls only one of the two is a
+common weakness this reviewer pool writes up.
 
 ## Match the evidence to the claim, not the venue
 

@@ -17,7 +17,7 @@ at least two reviewers**.
 
 ## How FCR review works
 
-1. **Editor scope screening first.** Editors assess suitability before review. The most common
+1. **Editor scope screening first.** Editors assess suitability before review. Common
    **desk-rejection** grounds are scope failures:
    - **Controlled-environment only** — greenhouse, pots, or any root-restricting system as the main evidence.
    - **Single site, single season** — field experiments must be repeated in at least two seasons or locations.

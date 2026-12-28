@@ -130,7 +130,7 @@ deadline-sensitive use.
 
 ## When AAMAS is the wrong home
 
-The most common re-routes the `aamas-topic-selection` skill encodes:
+Common re-routes the `aamas-topic-selection` skill encodes:
 
 - A **general ML method** that uses an agent environment only as a benchmark → NeurIPS or ICML.
 - Broad **AI reasoning, planning, or knowledge representation** with no particular bearing on

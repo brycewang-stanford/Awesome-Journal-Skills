@@ -25,7 +25,7 @@ JQTE prints policy-effect evaluations, as 经济研究 / 经济学（季刊） /
 
 | Constraint | JQTE | Implication |
 |------------|------|-------------|
-| Contribution | Effect evaluation / measurement / method-application / forecasting | "We find X causes Y" is the most common shape in recent titles but not the only path — and a weak causal story hurts |
+| Contribution | Effect evaluation / measurement / method-application / forecasting | "We find X causes Y" is a common shape in recent titles but not the only path — and a weak causal story hurts |
 | Method node | The method section is the centerpiece | Construction must be transparent and reproducible |
 | Robustness | Sensitivity to method/parameter choices | In measurement papers, "different DEA/SFA spec, same conclusion?" matters more than placebo tests; effect evaluations still need their identification checks |
 | Forecasting | Out-of-sample evaluation | In-sample fit alone is a desk-reject risk |

@@ -39,7 +39,7 @@ be removed without changing the paper's value, EctJ fit is also weak.
 
 ## Shape of an accepted EctJ methods paper
 
-Calibration anchors, hedged where practice varies: the modal accepted structure is a compact
+Calibration anchors, hedged where practice varies: a workable structure is a compact
 chain — motivation through an econometric failure, the leading-case theory, a Monte Carlo section
 summarized within about a page of main text, and an empirical illustration that changes a real
 decision — inside the roughly 20-page printed format, with full grids and secondary material in

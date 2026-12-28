@@ -23,7 +23,7 @@ By the end of page one, a Round-1 reviewer should be able to fill in this table 
 | How proven? | The evidence type: end-to-end exploit, testbed defense evaluation, population measurement |
 | Is it handled responsibly? | One sentence signaling disclosure/harm posture, expanded later |
 
-The single most common Round-1 kill is an adversary described by adjective ("powerful",
+A common Round-1 kill is an adversary described by adjective ("powerful",
 "realistic") instead of by capability. Write attackers the way you would write an API
 contract: what they can call, what they cannot.
 

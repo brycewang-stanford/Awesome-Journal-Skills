@@ -93,7 +93,7 @@ it lists as *not checked* still needs the manual items below.
 
 ## Last-mile consistency checks
 
-The cheapest rejections come from internal inconsistencies a careful pass would catch. Confirm: the title, abstract, and intro state the **same headline magnitude**; every liquidity measure is **defined on first use** and labeled identically across tables; **units** (bps/cents/shares/horizon) are consistent everywhere; table notes **all** name the clustering scheme; the **data-availability statement** matches the proprietary-feed access path documented in the Internet Appendix; and the reference list is complete and in one consistent style. Run a final figure check that every event study shows pre-event leads. These take an hour and remove the most common avoidable desk-screen failures for a microstructure submission.
+The cheapest rejections come from internal inconsistencies a careful pass would catch. Confirm: the title, abstract, and intro state the **same headline magnitude**; every liquidity measure is **defined on first use** and labeled identically across tables; **units** (bps/cents/shares/horizon) are consistent everywhere; table notes **all** name the clustering scheme; the **data-availability statement** matches the proprietary-feed access path documented in the Internet Appendix; and the reference list is complete and in one consistent style. Run a final figure check that every event study shows pre-event leads. These take an hour and remove common avoidable desk-screen failures for a microstructure submission.
 
 ## Output format
 

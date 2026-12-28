@@ -63,7 +63,7 @@ never hand-edit the copyright block.
 | CCS concepts + keywords | Often placeholder | Final — they drive DL indexing |
 
 Test the public repository logged out; a camera-ready pointing at a still-private repo
-is the most common post-publication complaint at ACM venues.
+is a common post-publication complaint at ACM venues.
 
 ## Money and access
 

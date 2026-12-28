@@ -5,7 +5,7 @@ description: Use when running the final pre-submission preflight for Mind via Sc
 
 # Submission Preflight (mind-submission)
 
-The last check before submitting on **ScholarOne**. Mind is **triple-anonymous**, so the single most
+The last check before submitting on **ScholarOne**. Mind is **triple-anonymous**, so a
 common avoidable failure is a manuscript that is not properly prepared for anonymous review — the
 editorial office checks this first and sends the paper back for changes. Verify volatile specifics on the official page before relying on them.
 

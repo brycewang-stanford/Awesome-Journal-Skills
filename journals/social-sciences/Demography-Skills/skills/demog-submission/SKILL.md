@@ -6,7 +6,7 @@ description: Use when running the final pre-submission preflight for Demography 
 # Submission Preflight (demog-submission)
 
 The last check before pressing submit on **ScholarOne Manuscripts** (Demography moved off Editorial
-Manager in 2024). Demography is **double-blind**, so the most common avoidable failure is a manuscript
+Manager in 2024). Demography is **double-blind**, so a common avoidable failure is a manuscript
 with self-identifying references. Verify volatile specifics on the official page before relying on them.
 
 ## When to trigger

@@ -33,7 +33,7 @@ JUE referees probe whether the spatial estimate is **stable across the spatial c
 1. **Lock the primary spatial specification first** — the scale, FE geography, and bandwidth you prefer — then perturb around it. Do not present five co-equal spatial specs.
 2. **One spatial threat → one check.** Each robustness exhibit reads "here is the worry (MAUP / spillover / sorting / spatial SEs), here is the evidence it is not the story."
 3. **Show stability of the point estimate**, not just that significance survives — across scales, radii, and FE geographies the coefficient should barely move.
-4. **Stress-test inference for spatial dependence.** Report Conley SEs at several distance cutoffs; wrong (non-spatial) SEs are the most common JUE robustness failure.
+4. **Stress-test inference for spatial dependence.** Report Conley SEs at several distance cutoffs; wrong (non-spatial) SEs are a common JUE robustness failure.
 5. **Report honestly where it weakens.** A check that shifts the estimate is information — bound the implication rather than hiding the specification.
 
 ## Execution bridge (StatsPAI / Stata MCP)

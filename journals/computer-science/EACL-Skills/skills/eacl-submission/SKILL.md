@@ -33,7 +33,7 @@ before trusting any number below.
   for references and appendices, plus unlimited space after the conclusion for the **required
   Limitations section** and an optional ethics statement.
 - A missing Limitations section or overlength content is an explicit desk-reject condition
-  under the ARR CFP — the most common self-inflicted rejection.
+  under the ARR CFP — a common self-inflicted rejection.
 - Use the official ACL LaTeX/Word style files unmodified; margin, font, or spacing tampering
   is treated as a length violation and can be rejected without review.
 - Appendices go after references in the same PDF; reviewers are not obliged to read them, so

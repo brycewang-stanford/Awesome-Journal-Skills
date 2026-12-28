@@ -24,7 +24,7 @@ happens later in `ylj-footnotes-and-cite-check`.
   flagged in source-pull.
 - **Pinpoint, always.** Cite the exact page (`id. at 412`), section (`§ 1983`), or paragraph — never
   just the first page of a long opinion when you rely on a holding deep inside it.
-- **The source must actually say it.** A cite that doesn't support the sentence is the single most
+- **The source must actually say it.** A cite that doesn't support the sentence is a
   common source-pull failure; quote or paraphrase only what the page contains.
 - **Bluebook form by source type** (typeface, order of authorities, signals, short forms):
 

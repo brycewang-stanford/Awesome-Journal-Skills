@@ -43,7 +43,7 @@ paper where an agronomist or crop scientist anywhere can see the gap, the mechan
 
 ## Local-to-general conversion table
 
-The single most common positioning failure at FCR is a real, well-run study framed as a regional report.
+A common positioning failure at FCR is a real, well-run study framed as a regional report.
 Each row turns a local frame the editors would screen out into the general, mechanism-anchored claim the
 journal rewards.
 

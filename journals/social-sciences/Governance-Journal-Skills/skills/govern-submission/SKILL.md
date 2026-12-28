@@ -6,7 +6,7 @@ description: "Use when running the final pre-submission preflight for a Governan
 # Submission Preflight (govern-submission)
 
 The last check before pressing submit on **Wiley Authors**. *Governance* is **double-blind**,
-so the single most common avoidable failure is an under-anonymized manuscript — followed closely by a
+so a common avoidable failure is an under-anonymized manuscript — followed closely by a
 scope miss (corporate governance or a literature review) that the desk rejects on sight. Verify the
 volatile specifics on the official page before relying on them.
 

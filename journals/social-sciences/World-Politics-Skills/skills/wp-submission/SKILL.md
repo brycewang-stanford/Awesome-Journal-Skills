@@ -6,7 +6,7 @@ description: Use when running the final pre-submission preflight for World Polit
 # Submission Preflight (wp-submission)
 
 The last check before pressing submit on **ScholarOne** (`mc.manuscriptcentral.com/wp`). World Politics
-is **triple-blind**, so the most common avoidable failure is an under-anonymized manuscript. Verify
+is **triple-blind**, so a common avoidable failure is an under-anonymized manuscript. Verify
 volatile specifics on the official page before relying on them.
 
 ## When to trigger
@@ -95,7 +95,7 @@ it lists as *not checked* still needs the manual items below.
 
 ## Avoidable-rejection map (what trips submissions)
 
-The most common avoidable failures at a triple-blind comparative-and-IR venue are anonymity and
+Common avoidable failures at a triple-blind comparative-and-IR venue are anonymity and
 length, not the science. Sort the risk before upload.
 
 | Trip-wire | Why it bites at World Politics | The fix |

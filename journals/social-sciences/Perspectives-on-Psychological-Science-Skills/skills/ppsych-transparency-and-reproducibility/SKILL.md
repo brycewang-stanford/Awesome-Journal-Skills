@@ -36,7 +36,7 @@ PoPS is a **leading venue for the open-science and replication movement** — mu
 
 For a reform/meta-science piece, the protocol *is* the design — make it auditable:
 
-1. **Preregister** the sampling frame, inclusion/exclusion rules, and the coding scheme (OSF/AsPredicted) **before** coding, and report the registration link. Mark any deviation as a deviation.
+1. **Preregister** the sampling frame, inclusion/exclusion rules, and the coding scheme (OSF Registries/AsPredicted) **before** coding, and report the registration link. Mark any deviation as a deviation.
 2. **Deposit** the coded dataset, the coding manual, and the analysis scripts (R/Python) in a public repository (Dataverse, Figshare, or GitHub + Zenodo DOI).
 3. **Report reliability** for subjective coding (two coders, inter-rater agreement) so the prevalence claims are not one reader's judgment.
 4. **Make figures reproducible** — every prevalence/forest exhibit regenerates from the deposited data and script.

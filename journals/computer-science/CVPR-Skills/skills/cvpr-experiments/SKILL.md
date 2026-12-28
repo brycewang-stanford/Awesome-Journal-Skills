@@ -21,7 +21,7 @@ work, why does it work, when does it fail, and what does it cost.
   it was too strong.
 - **Fairness**: match backbones, pretraining corpora, input resolution, and training
   schedule wherever possible — or tabulate the mismatch explicitly. Beating a
-  ResNet-era method with a ViT-L and calling it method innovation is the single most
+  ResNet-era method with a ViT-L and calling it method innovation is a
   common CVPR review objection.
 - **Provenance**: mark which numbers are re-runs under your protocol vs. quoted from
   papers; asterisk and footnote the re-runs.
@@ -90,7 +90,7 @@ Plan the program backward from the paper's skeleton:
 3. Spend on order-of-information value: the ablation that could falsify the core
    claim runs *first*, not last — discovering in October that A1 ≈ A0 should redirect
    the project, not decorate it.
-4. Reserve 15–20% of budget for rebuttal week; the most common January request is a
+4. Reserve 15–20% of budget for rebuttal week; a common January request is a
    small matched-setting re-run, and having compute standing by converts a weakness
    into a mini-table.
 5. Log everything into the recipe ledger (`cvpr-reproducibility`) as it runs; the compute

@@ -79,7 +79,7 @@ errors.
 1. **Verify volatile specifics** (portal routing, editors, open themed calls) on the official
    journal pages before submission.
 2. **Match the Monte Carlo to the theory** — a theorem with no finite-sample evidence, or
-   simulations that never stress the assumptions, is the most common methodological weakness.
+   simulations that never stress the assumptions, is a common methodological weakness.
 3. **State and check every regularity condition** — referees will probe whether they are primitive,
    verifiable, and not silently assuming the conclusion.
 4. **Reproducibility is expected** — build the estimator command and the `run_all` pipeline as you

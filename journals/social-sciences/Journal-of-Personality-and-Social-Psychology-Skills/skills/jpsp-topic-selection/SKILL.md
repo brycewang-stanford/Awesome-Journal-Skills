@@ -49,7 +49,7 @@ cause of a desk re-route or rejection — each section is edited separately.
 
 ## Borderline routing: when two sections both seem to fit
 
-The most common section-choice errors at JPSP. Decide by the **theoretical question**, name the section in the cover letter, and confirm live remits against the submission guidelines.
+Common section-choice errors at JPSP. Decide by the **theoretical question**, name the section in the cover letter, and confirm live remits against the submission guidelines.
 
 | If the paper is about… | Tempting wrong call | Decide by |
 |------------------------|---------------------|-----------|

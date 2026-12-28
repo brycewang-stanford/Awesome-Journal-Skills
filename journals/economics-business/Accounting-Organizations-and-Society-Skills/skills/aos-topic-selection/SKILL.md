@@ -18,7 +18,7 @@ Anthony Hopwood launched AOS in 1976 precisely because the leading journals of t
 
 ## The desk-reject genre — know it before you submit
 
-The most common AOS misfire is a competent archival-financial-economics paper — Compustat/CRSP panel, fixed effects, identification appendix — with no organizational or social theorizing. Method is not the problem; AOS publishes archival work when the *question* is institutional or organizational and the theory is real. The problem is importing JAR's contribution logic into a journal whose founding editorial rejected it. If your draft's motivation section could open a JAE paper unchanged, stop and rethink before spending months on polish.
+A common AOS misfire is a competent archival-financial-economics paper — Compustat/CRSP panel, fixed effects, identification appendix — with no organizational or social theorizing. Method is not the problem; AOS publishes archival work when the *question* is institutional or organizational and the theory is real. The problem is importing JAR's contribution logic into a journal whose founding editorial rejected it. If your draft's motivation section could open a JAE paper unchanged, stop and rethink before spending months on polish.
 
 ## Pick the tradition the question demands
 

@@ -30,7 +30,7 @@ The best WD papers **anticipate both columns**. Map each anticipated objection t
 
 ## Predictable WD objections and the fix
 
-- *"Interesting, but what's the development contribution?"* → Foreground stakes and policy/practice implication; this is the most common WD desk-or-referee killer.
+- *"Interesting, but what's the development contribution?"* → Foreground stakes and policy/practice implication; this is a common WD desk-or-referee killer.
 - *"This is an applied paper that could be set anywhere."* → Show what the development context specifically teaches; argue external relevance.
 - *"OLS with controls is presented as causal."* → Strengthen the design or downgrade the claim (see `worlddev-identification`).
 - *"The qualitative evidence is cherry-picked."* → Add negative cases and a systematic display.

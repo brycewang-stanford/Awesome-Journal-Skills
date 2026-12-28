@@ -43,7 +43,7 @@ the theory also explains its limit.
 
 ## What the theory does NOT claim
 
-State the non-claims explicitly. This pre-empts the most common reviewer move ("you're
+State the non-claims explicitly. This pre-empts a common reviewer move ("you're
 implying…") and protects the contribution:
 
 - It does not claim to explain phenomena outside the substantive domain.

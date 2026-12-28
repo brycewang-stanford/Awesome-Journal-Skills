@@ -14,7 +14,7 @@ description: Use when planning a revision and drafting the point-by-point respon
 
 ## Sequence: revise first, then respond
 
-JAMS R&Rs are **developmental and often multi-round**. Revise the manuscript first; the response letter documents changes that already exist. Lead the work with the **editor's decisive concerns**, which often concern the **theoretical contribution** or the **managerial contribution**. A revision that polishes peripheral points but leaves a decisive concern unaddressed will not advance — and area editors track whether each round actually moves on the issues they flagged.
+JAMS R&Rs are **developmental and may take several rounds**. Revise the manuscript first; the response letter documents changes that already exist. Lead the work with the **editor's decisive concerns**, which often concern the **theoretical contribution** or the **managerial contribution**. A revision that polishes peripheral points but leaves a decisive concern unaddressed will not advance — and area editors track whether each round actually moves on the issues they flagged.
 
 ## Build the response letter
 
@@ -51,7 +51,7 @@ The fastest way to lose a JAMS R&R is to spend the revision on tier-3 polish whi
 
 ## Show movement across rounds
 
-JAMS R&Rs are often multi-round, and area editors track whether each revision actually moves on the concerns they flagged. In a second-round letter, briefly remind the editor what changed since the prior round and how the remaining concerns were addressed, so progress is visible rather than buried. Avoid re-litigating points already settled in an earlier round; reopening a resolved issue signals that the paper is going backward. The trajectory the editor wants to see is a paper that is demonstrably stronger on the theory and managerial gates with each pass.
+JAMS R&Rs may take several rounds, and area editors track whether each revision actually moves on the concerns they flagged. In a second-round letter, briefly remind the editor what changed since the prior round and how the remaining concerns were addressed, so progress is visible rather than buried. Avoid re-litigating points already settled in an earlier round; reopening a resolved issue signals that the paper is going backward. The trajectory the editor wants to see is a paper that is demonstrably stronger on the theory and managerial gates with each pass.
 
 ## Handle conflicting reviewers
 

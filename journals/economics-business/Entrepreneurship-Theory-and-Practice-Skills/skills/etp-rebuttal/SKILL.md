@@ -17,7 +17,7 @@ description: Use when drafting the response to an Entrepreneurship Theory and Pr
 
 ETP's review is **developmental** — an R&R is an invitation, and the editor and reviewers have invested in the paper's improvement.
 The winning posture is **gracious, thorough, and responsive**: take every point seriously, do the work where it is reasonable, and disagree only with evidence and a clear rationale.
-A defensive or selective response squanders the goodwill an R&R represents and is the most common way authors lose a winnable revision.
+A defensive or selective response squanders the goodwill an R&R represents and is a common way authors lose a winnable revision.
 
 ## Structure the response letter
 

@@ -74,7 +74,7 @@ it is posted. Two planning consequences:
 
 ## Failure modes by stage
 
-- **Missing the abstract-registration gate** — the single most common fatal error; without a
+- **Missing the abstract-registration gate** — a common fatal error; without a
   registered abstract and focus areas there is no paper slot at all.
 - **Leaving endmatter statements to the final night** — a rushed Ethical Considerations statement
   (it covers adverse impacts) reads as an afterthought to reviewers who take reflexivity seriously.

@@ -34,7 +34,7 @@ The **editor's** framing **outranks** individual reviewers. Identify:
 | **Defend** (wrong/out of scope) | Push back respectfully, with data/citations — not assertion. |
 | **Defer** (future work) | Acknowledge; add a sentence to the text; don't over-promise. |
 
-Most rejections-on-revision come from **silently skipping** a load-bearing comment or **defending** when an experiment was actually required to complete the mechanism.
+A revision can be lost by **silently skipping** a load-bearing comment or **defending** when an experiment was actually required to complete the mechanism.
 
 ## Prioritize the experiments (impact × feasibility)
 

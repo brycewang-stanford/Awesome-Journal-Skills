@@ -75,7 +75,7 @@ The same result earns credit differently depending on the paper's genre, and ove
 
 ## Test the contribution against the EIC's fit gate
 
-Before handing off to exhibits and prose, read the contribution as the EIC will at intake: is this an advance to an IS-management/economics conversation, or a reference-discipline result with an IS setting? If a sharp colleague could say "this is really an economics/CS/marketing paper," the framing has not yet earned its place at JMIS. Strengthen the IS-artifact dependence and the managerial payload until the contribution is unambiguously an IS contribution — that is the single most common reason a competent paper is returned.
+Before handing off to exhibits and prose, read the contribution as the EIC will at intake: is this an advance to an IS-management/economics conversation, or a reference-discipline result with an IS setting? If a sharp colleague could say "this is really an economics/CS/marketing paper," the framing has not yet earned its place at JMIS. Strengthen the IS-artifact dependence and the managerial payload until the contribution is unambiguously an IS contribution — that is a common reason a competent paper is returned.
 
 ## Output format
 

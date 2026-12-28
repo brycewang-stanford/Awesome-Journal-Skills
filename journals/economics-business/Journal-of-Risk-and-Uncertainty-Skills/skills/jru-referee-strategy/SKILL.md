@@ -36,7 +36,7 @@ JRU's reviewer pool is specialized — decision theorists, experimental risk res
 
 Regardless of referee type, certain questions recur in this journal's reports. Have an answer ready for each:
 
-- *What exactly does your model predict that expected utility does not?* — the single most common decision-theory probe.
+- *What exactly does your model predict that expected utility does not?* — a common decision-theory probe.
 - *How do you separate utility curvature from probability weighting (or risk from ambiguity)?* — the measurement probe.
 - *Is the elicitation incentive-compatible, and under what assumptions?* — the experimental probe.
 - *Does the headline parameter survive a different functional form?* — the methods probe.

@@ -45,7 +45,7 @@ Show the coding structure and an audit trail so a reader can follow how raw mate
 
 ## Tie every result back to the theory
 
-JAIS is theory-forward, so analysis that floats free of the theoretical argument reads as dredging. After each estimate, evaluation, or coded theme, state explicitly which hypothesis, proposition, or construct it bears on and what it implies for the mechanism. A results section that marches through coefficients without re-connecting to the theory invites the "strong finding, thin contribution" critique — the most common JAIS pushback. The discipline is to report the number and immediately say what the field now knows because of it.
+JAIS is theory-forward, so analysis that floats free of the theoretical argument reads as dredging. After each estimate, evaluation, or coded theme, state explicitly which hypothesis, proposition, or construct it bears on and what it implies for the mechanism. A results section that marches through coefficients without re-connecting to the theory invites the "strong finding, thin contribution" critique — a common JAIS pushback. The discipline is to report the number and immediately say what the field now knows because of it.
 
 ## Prepare the JAIS data materials
 

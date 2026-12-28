@@ -14,7 +14,7 @@ description: Use when building the actual theory for a Sociological Theory (ST) 
 
 ## The build order
 
-ST theory is assembled in a disciplined sequence. Skipping a step is the most common reason a
+ST theory is assembled in a disciplined sequence. Skipping a step is a common reason a
 draft reads as "assertions, not theory." This is **theory construction** in Abend's formal
 sense (ST 2008, 26(2):173–199) — the explicit work of making concepts and their relations.
 

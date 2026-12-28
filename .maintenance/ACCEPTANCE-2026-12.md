@@ -109,8 +109,8 @@ Preflight on 12 unseen real papers: 3 false of 45 FAILs, against 137 of 185 befo
 
 Measured, and how to repeat it:
 
-- Chinese venue matching: `python3 tools/eval_journal_match.py`, rows `zh …`. R@10 55.5% on 625
-  held-out titles, 27.7% without the new vocabulary. Settings were chosen on the other 625 titles
+- Chinese venue matching: `python3 tools/eval_journal_match.py`, rows `zh …`. R@10 55.2% on 625
+  held-out titles, 27.5% without the new vocabulary. Settings were chosen on the other 625 titles
   (`python3 tools/site_topics.py --evaluate --split dev`).
 - All 47,490 harvested titles were found again on the saved copy of the page they came from. The
   title tables are not in the repository; `venue-sources.tsv` names the page used for each journal.

@@ -15,7 +15,7 @@ description: Use when the economic mechanism, analytical model, or testable pred
 
 ## RAST is a genuine home for analytical accounting
 
-Unlike outlets where modeling is marginal, RAST runs a real **analytical lane** alongside archival and experimental work. That raises two distinct bars depending on the lane, and the most common failure is mixing them up.
+Unlike outlets where modeling is marginal, RAST runs a real **analytical lane** alongside archival and experimental work. That raises two distinct bars depending on the lane, and a common failure is mixing them up.
 
 - **Analytical / modeling.** State primitives — players, **information structure** (who knows what, when), payoffs — then solve for equilibrium and present **propositions with proofs** and **comparative statics**. The RAST-specific demand: the model must be the **minimal structure** that delivers an *accounting* implication (optimal disclosure granularity, the demand for conservatism, signaling through reporting choices, audit-effort incentives, performance-measure design, the real effects of mandatory reporting). An elegant equilibrium with no accounting payoff is a math paper RAST will reject.
 - **Empirical archival.** Derive directional predictions from accounting and information economics *before* estimation. Name the friction the accounting acts on and the channel verb (reduces information asymmetry, tightens monitoring, relaxes a covenant, disciplines investment, deters tax aggressiveness).

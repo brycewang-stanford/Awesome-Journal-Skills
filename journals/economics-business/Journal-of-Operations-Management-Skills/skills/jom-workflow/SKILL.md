@@ -43,7 +43,7 @@ Default assumption: unless the user says otherwise, treat the target as **JOM** 
 
 ## Bottleneck-to-skill diagnosis
 
-When the next step is unclear, diagnose from the symptom rather than the calendar. The table reads the most common JOM-specific failure signals; route accordingly and confirm scope questions against the current author guidelines.
+When the next step is unclear, diagnose from the symptom rather than the calendar. The table reads common JOM-specific failure signals; route accordingly and confirm scope questions against the current author guidelines.
 
 | Symptom in the manuscript | Likely bottleneck | Route to |
 |---------------------------|-------------------|----------|

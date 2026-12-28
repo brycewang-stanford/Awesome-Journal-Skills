@@ -53,7 +53,7 @@ Lead with a brief editor-facing digest of the headline changes (new mechanism ev
 qualifications, added uncertainty analyses); organize by referee; close each item with the exact
 location so the editor can spot-check quickly.
 
-## Triage table for the most common GCB reviewer demands
+## Triage table for common GCB reviewer demands
 
 Sort the comments before drafting. This maps the recurring global-change critique to the response that
 lands with expert ecological reviewers.

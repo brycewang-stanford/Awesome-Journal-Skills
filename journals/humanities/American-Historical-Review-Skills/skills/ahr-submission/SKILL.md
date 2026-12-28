@@ -6,7 +6,7 @@ description: Use when running the final pre-submission preflight for The America
 # Submission Preflight (ahr-submission)
 
 The last check before uploading to **ScholarOne / Manuscript Central** (`mc.manuscriptcentral.com/ahrev`).
-The AHR is **anonymous (double-blind)**, so the most common avoidable failure is an under-masked
+The AHR is **anonymous (double-blind)**, so a common avoidable failure is an under-masked
 manuscript. Verify volatile specifics on the official page before relying on them.
 
 ## When to trigger

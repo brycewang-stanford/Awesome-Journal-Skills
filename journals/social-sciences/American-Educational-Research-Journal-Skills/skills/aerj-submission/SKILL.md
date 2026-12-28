@@ -5,8 +5,8 @@ description: Use when running the final pre-submission preflight for the America
 
 # Submission Preflight (aerj-submission)
 
-The last check before pressing submit on **ScholarOne Manuscript Central**. AERJ is **masked**, so the
-single most common avoidable failure is an under-anonymized manuscript or identifying metadata. Verify
+The last check before pressing submit on **ScholarOne Manuscript Central**. AERJ is **masked**, so a
+common avoidable failure is an under-anonymized manuscript or identifying metadata. Verify
 volatile specifics on the official page before relying on them.
 
 ## When to trigger
@@ -107,7 +107,7 @@ it lists as *not checked* still needs the manual items below.
 ## Desk-reject triggers at upload (AERJ-specific)
 
 ScholarOne screening and the editors catch avoidable failures before review. This table maps
-the most common pre-submission errors to their consequence so you can clear each one.
+common pre-submission errors to their consequence so you can clear each one.
 
 | Failure at upload | What it breaks | Avoidable fix |
 |-------------------|----------------|---------------|

@@ -7,7 +7,7 @@ description: Use when running the final pre-submission preflight for Criminology
 
 The last check before pressing submit. **First confirm where to submit:** *Criminology* leaves Wiley for
 **Taylor & Francis in January 2027**, and the rules below are the Wiley-era ones.
-*Criminology* uses **double-anonymized** review, so the most common avoidable failure is an
+*Criminology* uses **double-anonymized** review, so a common avoidable failure is an
 under-anonymized main document.
 
 ## When to trigger
@@ -103,7 +103,7 @@ it lists as *not checked* still needs the manual items below.
 
 ## Anonymity failure modes that trip the desk (Criminology specifics)
 
-Because *Criminology* runs a blinded workflow, the most common avoidable bounce-back at the
+Because *Criminology* runs a blinded workflow, a common avoidable bounce-back at the
 desk is a main document that quietly de-anonymizes the author. Crime research has its own leak channels.
 Scan for each before upload.
 

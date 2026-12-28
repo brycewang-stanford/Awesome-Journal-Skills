@@ -93,7 +93,7 @@ per week*:
    finish secondary tables, but nothing the paper itself claims can wait for it. After
    that only the rebuttal remains, and in 2025 reviewers were told not to request
    significant new experiments.
-5. **Rebuttal reserve**: hold 10–20% of compute for May; the most common
+5. **Rebuttal reserve**: hold 10–20% of compute for May; a common
    winnable rebuttal item is a small matched re-run reported as a mini-table
    (`iccv-author-response`).
 

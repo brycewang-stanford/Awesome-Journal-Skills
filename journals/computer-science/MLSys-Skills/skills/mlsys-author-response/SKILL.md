@@ -27,7 +27,7 @@ camera-ready or artifact instead of gambling the reply on it.
 
 ## What systems reviewers actually object to
 
-- **"The workload is not representative."** The most common MLSys objection. Answer with
+- **"The workload is not representative."** A common MLSys objection. Answer with
   evidence the workload matches a public trace, a named benchmark family (reviewers know the
   MLPerf lineage), or a measured production characteristic — or concede the scope and say so
   in one sentence.

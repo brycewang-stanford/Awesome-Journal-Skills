@@ -29,7 +29,7 @@ Keep one machine-readable record per reported number. Minimum fields:
 
 ## Variance discipline
 
-Single-run numbers are the most common silent reproducibility failure in
+Single-run numbers are a common silent reproducibility failure in
 systems evaluation:
 
 - Repeat every headline measurement enough times to see its spread; report

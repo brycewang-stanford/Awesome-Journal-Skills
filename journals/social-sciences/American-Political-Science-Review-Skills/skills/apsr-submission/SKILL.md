@@ -5,8 +5,8 @@ description: Use when running the final pre-submission preflight for the America
 
 # Submission Preflight (apsr-submission)
 
-The last check before pressing submit on **Editorial Manager**. APSR is **double-anonymous**, so the
-single most common avoidable failure is an under-anonymized manuscript. Verify volatile specifics on
+The last check before pressing submit on **Editorial Manager**. APSR is **double-anonymous**, so a
+common avoidable failure is an under-anonymized manuscript. Verify volatile specifics on
 the official page before relying on them.
 
 ## When to trigger

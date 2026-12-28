@@ -63,7 +63,7 @@ t, p = st.ttest_rel(ours, base)            # paired t-test across topics
 
 ## Baseline fairness — the objection that kills
 
-The most common fatal review at SIGIR is some form of "the baselines were not given
+A common fatal review at SIGIR is some form of "the baselines were not given
 the same care." Inoculation checklist:
 
 - Equal tuning budget per system, documented (search space, trials, dev split).

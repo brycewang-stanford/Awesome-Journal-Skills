@@ -54,7 +54,7 @@ PNAS spans **Biological, Physical, and Social Sciences**, so match the rigor con
 
 ## Pre-registration & transparency (where relevant)
 
-- For confirmatory studies (especially human-subjects / behavioral work in the Social Sciences division), note **pre-registration** (OSF/AsPredicted) if done.
+- For confirmatory studies (especially human-subjects / behavioral work in the Social Sciences division), note **pre-registration** (OSF Registries/AsPredicted) if done.
 - Separate pre-specified analyses from post-hoc exploration explicitly in the text.
 
 ## Before / after: a reporting sentence in PNAS register

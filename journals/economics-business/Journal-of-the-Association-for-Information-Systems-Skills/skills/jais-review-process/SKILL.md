@@ -37,7 +37,7 @@ Each category Senior Editor brings that genre's standards, so the *identity* of 
 |----------|-----------------------|-----------|
 | **Desk reject** | fit, theory, or contribution failed the editor's screen | re-diagnose fit/contribution for another outlet; JAIS does not take rejected papers back |
 | **Reject (after review)** | reviewers see a fundamental theory or design flaw | treat as terminal unless explicitly invited to resubmit |
-| **Major revision** | promise is real but substantial work remains | the most common path to a JAIS paper — engage fully |
+| **Major revision** | promise is real but substantial work remains | a common path to a JAIS paper — engage fully |
 | **Minor revision** | the contribution is accepted; execution polish remains | address precisely; do not reopen settled debates |
 
 A developmental SE letter on a major revision is closer to a roadmap than a verdict. Mine it for the editor's priorities; those, not reviewer word-count, set your revision plan.
@@ -66,7 +66,7 @@ JAIS's "developmental reviewing" is a resource, not just a label. When an SE let
 
 ## Worked reading of a decision letter (illustrative)
 
-An SE writes: "All three reviewers find the phenomenon timely, but the theoretical contribution is not yet distinct from prior work; R2's identification concern is secondary to this." Read correctly, this is a developmental **major revision** whose single binding constraint is the theory contribution — not R2's identification point, which the SE has explicitly demoted. The revision plan should therefore lead with sharpening the construct/framework (route to `jais-theory-development` and `jais-contribution-framing`), then address identification proportionately. Spending the revision budget on robustness checks while leaving the theory thin would answer the loudest reviewer and miss the editor — the most common way a promising JAIS R&R fails.
+An SE writes: "All three reviewers find the phenomenon timely, but the theoretical contribution is not yet distinct from prior work; R2's identification concern is secondary to this." Read correctly, this is a developmental **major revision** whose single binding constraint is the theory contribution — not R2's identification point, which the SE has explicitly demoted. The revision plan should therefore lead with sharpening the construct/framework (route to `jais-theory-development` and `jais-contribution-framing`), then address identification proportionately. Spending the revision budget on robustness checks while leaving the theory thin would answer the loudest reviewer and miss the editor — a common way a promising JAIS R&R fails.
 
 ## Anti-patterns
 

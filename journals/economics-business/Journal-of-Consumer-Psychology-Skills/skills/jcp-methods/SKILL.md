@@ -44,7 +44,7 @@ Vary the operationalization across studies (different manipulations of the same 
 
 ## Pre-registration and transparency as design choices
 
-- **Pre-register** confirmatory studies (OSF/AsPredicted): hypotheses, design, sample size, analysis plan, exclusions. The JCP guidelines say authors *may choose* to preregister with an analysis plan; report deviations transparently.
+- **Pre-register** confirmatory studies (OSF Registries/AsPredicted): hypotheses, design, sample size, analysis plan, exclusions. The JCP guidelines say authors *may choose* to preregister with an analysis plan; report deviations transparently.
 - Plan the **open data + materials** deposit and the code from the start (see jcp-submission), not at acceptance.
 - JCP's author guidelines list four manuscript types and **no Registered Report**; do not plan on results-blind acceptance.
 - Draft the required **Methodological Details Appendix** (full measures, scenarios, stimuli, procedure) while the study is being built.

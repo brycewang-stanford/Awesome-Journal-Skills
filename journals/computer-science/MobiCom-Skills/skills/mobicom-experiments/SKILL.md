@@ -61,7 +61,7 @@ survive your own audit.
 ## Baselines on tuned hardware
 
 - Compare against the **incumbent people actually run**, configured the way its own
-  documentation prescribes — an untuned baseline is the most common credibility wound in
+  documentation prescribes — an untuned baseline is a common credibility wound in
   systems and wireless reviewing.
 - Include the **do-less** baseline: the trivial fix (more power, a fixed high rate, another
   antenna). If the mechanism cannot beat it at equal cost, that is the finding.

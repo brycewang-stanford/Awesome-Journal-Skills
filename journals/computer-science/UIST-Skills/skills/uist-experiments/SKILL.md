@@ -72,7 +72,7 @@ Interactive systems are pipelines, and reviewers want the credit assignment:
 - Where components interact, test the two-way combinations that your claims
   depend on, not the full factorial — and say that is what you did.
 - Ablations also protect the rebuttal: "does the gain come from X or from Y?" is
-  among the most common reviewer questions at this venue, and the answer must
+  among common reviewer questions at this venue, and the answer must
   already exist by then (see `uist-author-response`).
 
 ## The objections this venue actually raises

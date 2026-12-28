@@ -61,7 +61,7 @@ is data, not an embarrassment to hide. A single controlled bench run is not a de
 
 Compare against the right prior system **on the same platform**, tuned as well as your own. An
 apples-to-oranges comparison — your system on an optimized MCU against a baseline you ran
-untuned, or against numbers copied from a paper that used different silicon — is the most common
+untuned, or against numbers copied from a paper that used different silicon — is a common
 reviewer objection. If you must cite cross-hardware numbers, say so and bound the comparison.
 
 ## Intermittent power and harvesting

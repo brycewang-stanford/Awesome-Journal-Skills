@@ -72,7 +72,7 @@ Figure 1. Effortful-control trajectories, ages 4-8, by maternal scaffolding.
 - Individual variation is part of the developmental story — show the spread of trajectories, not only the
   average, especially when heterogeneity in change is theoretically interesting.
 - A small invariance table is cheap insurance: it tells reviewers the construct is the same thing across
-  the ages you compare, pre-empting the most common developmental objection.
+  the ages you compare, pre-empting a common developmental objection.
 - Accessibility is part of credibility: colorblind-safe palettes and grayscale-legible encodings.
 
 ## Anti-patterns

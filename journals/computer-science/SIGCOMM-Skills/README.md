@@ -195,7 +195,7 @@ against the live pages.
   roster above was read on 2026-12-27).
 - New exemplars must pass the venue-verification recipe at the end of
   [`resources/exemplars/library.md`](resources/exemplars/library.md); the networking canon's
-  most famous papers are the most frequently misfiled, and CCR editorial notes are not
+  most famous papers are easy to misfile, and CCR editorial notes are not
   main-track papers.
 
 ## License

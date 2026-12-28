@@ -44,7 +44,7 @@ A single run on an unpinned machine is noise dressed as a result.
 
 ## Tune baselines honestly
 
-The most common HPCA methodology objection is an under-tuned baseline. Give prior
+A common HPCA methodology objection is an under-tuned baseline. Give prior
 mechanisms their best reasonable configuration, sweep the parameters that matter, and
 report where your mechanism is **neutral or loses** — a paper that only ever wins is
 less believable, not more.

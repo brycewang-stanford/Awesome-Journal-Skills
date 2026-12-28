@@ -5,8 +5,8 @@ description: Use when running the final pre-submission preflight for Public Opin
 
 # Submission Preflight (poq-submission)
 
-The last check before pressing submit on **ScholarOne Manuscripts**. POQ is **double-blind**, so the
-single most common avoidable failure is an under-anonymized manuscript — and the second is a missing or
+The last check before pressing submit on **ScholarOne Manuscripts**. POQ is **double-blind**, so a
+common avoidable failure is an under-anonymized manuscript — and the second is a missing or
 incomplete **Appendix A: Disclosure Elements**. Verify volatile specifics on the official page before
 relying on them.
 

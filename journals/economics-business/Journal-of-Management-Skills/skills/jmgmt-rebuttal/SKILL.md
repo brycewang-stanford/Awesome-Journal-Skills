@@ -15,7 +15,7 @@ description: Use when drafting the response-to-reviewers for a Journal of Manage
 
 ## The JOM rebuttal stance
 
-JOM's review is **developmental and masked**, so the response letter is read by the action editor and the (anonymous) reviewers as evidence of whether the paper can become publishable. Two principles govern everything: **the editor's priorities come first**, and **revise before you rebut** — when you disagree, you must still respond with new analysis, theory, or evidence, not just a counter-argument. A defensive letter that wins arguments but changes nothing is the most common way a viable R&R dies.
+JOM's review is **developmental and masked**, so the response letter is read by the action editor and the (anonymous) reviewers as evidence of whether the paper can become publishable. Two principles govern everything: **the editor's priorities come first**, and **revise before you rebut** — when you disagree, you must still respond with new analysis, theory, or evidence, not just a counter-argument. A defensive letter that wins arguments but changes nothing is a common way a viable R&R dies.
 
 ## Structure of the response
 

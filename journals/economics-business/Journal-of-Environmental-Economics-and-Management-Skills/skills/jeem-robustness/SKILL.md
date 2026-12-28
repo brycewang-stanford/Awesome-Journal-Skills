@@ -33,7 +33,7 @@ JEEM referees probe whether the welfare-relevant number is **stable, spatially h
 1. **Lock the primary specification first.** Everything else is a perturbation around it; do not present five co-equal specs and let the reader guess the preferred one.
 2. **One threat → one check.** A robustness table reads as "here is the worry, here is the evidence it is not a problem."
 3. **Show stability of the welfare number, not just significance.** The persuasive object is that the *damage / WTP / pass-through* barely moves, not that an asterisk survives.
-4. **Treat space as first-order.** Wrong (non-spatial) SEs are the single most common JEEM robustness failure; vary the Conley cutoff and report it.
+4. **Treat space as first-order.** Wrong (non-spatial) SEs are a common JEEM robustness failure; vary the Conley cutoff and report it.
 5. **Be honest where it weakens.** A check that shifts the estimate is information — bound the implication rather than hiding it.
 
 ## The environmental robustness checks referees expect first

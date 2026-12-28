@@ -36,7 +36,7 @@ Standard errors are where IMFER robustness most often fails, because country pan
 1. **Lock the primary specification first.** Everything else perturbs it; do not present five co-equal panels and let the referee guess the preferred one.
 2. **Lead with the country-composition checks.** Leave-one-country-out and drop-the-dominant-economy are the *first* things an IMFER referee runs in their head — show them in the main paper.
 3. **Stress the global common shock.** Demonstrate the effect is not the global financial cycle masquerading as your policy variable.
-4. **Match inference to cross-country structure.** Driscoll–Kraay or two-way clustering, and wild-cluster bootstrap when the country count is small — wrong SEs are the most common IMFER robustness failure.
+4. **Match inference to cross-country structure.** Driscoll–Kraay or two-way clustering, and wild-cluster bootstrap when the country count is small — wrong SEs can undo an otherwise sound panel result.
 5. **Report stability, not just significance.** Show the *point estimate* range across checks; a check that moves it is information — bound the implication for policy rather than hiding it.
 
 ## Execution bridge (StatsPAI / Stata MCP)
@@ -86,7 +86,7 @@ A panel estimate of the spillover from US tightening to EM inflows is −0.8% of
 
 ## The composition check IMFER referees run first
 
-Because IMFER panels are small in the country dimension and dominated by a few large economies, the single most predictable referee move is "drop the obvious country and show me it survives." Build this into the paper, not the appendix: report a leave-one-country-out distribution (or a coefficient plot with each country excluded), and if one economy is decisive, say so and bound the implication. A panel where China, the US, or one euro-area crisis country silently drives the headline is the most common IMFER robustness failure — and the easiest to pre-empt.
+Because IMFER panels are small in the country dimension and dominated by a few large economies, the single most predictable referee move is "drop the obvious country and show me it survives." Build this into the paper, not the appendix: report a leave-one-country-out distribution (or a coefficient plot with each country excluded), and if one economy is decisive, say so and bound the implication. A panel where China, the US, or one euro-area crisis country silently drives the headline is a common IMFER robustness failure — and the easiest to pre-empt.
 
 ## Output format
 

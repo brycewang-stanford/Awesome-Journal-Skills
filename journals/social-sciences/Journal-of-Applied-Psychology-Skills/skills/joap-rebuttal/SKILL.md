@@ -5,7 +5,7 @@ description: Use when writing the response to a Journal of Applied Psychology (J
 
 # R&R Rebuttal (joap-rebuttal)
 
-A JAP **R&R** is demanding and usually multi-round. Reviewers and the **action editor** typically ask
+A JAP **R&R** is demanding and may take several rounds. Reviewers and the **action editor** typically ask
 for a **sharper theoretical contribution**, **added methodological rigor** (alternative models, CMV
 diagnostics, robustness, measurement evidence), and **fuller transparency**. The response letter must
 **convert every reviewer**, **reassure the editor on the dual gate** (theory + rigor), and keep the
@@ -88,8 +88,8 @@ Change: Method (design separation), Results (marker test), Transparency statemen
 
 - "Theory is still thin" → do not just expand the literature; articulate the new mechanism/boundary and
   rederive the hypotheses (route to `joap-theory-and-hypotheses`).
-- "You didn't rule out the alternative" → run the rival model and report the comparison; this is the
-  most common reason a JAP R&R fails.
+- "You didn't rule out the alternative" → run the rival model and report the comparison; this is a
+  common reason a JAP R&R fails.
 - "Added analysis quietly weakens the effect" → disclose it, interpret it, adjust the claim;
   concealment is the cardinal sin.
 - "Data/code don't reflect the revision" → update the deposit and the "Transparency and openness" subsection.

@@ -6,7 +6,7 @@ description: Use when running the final pre-submission preflight for Communicati
 # Submission Preflight (commres-submission)
 
 The last check before pressing submit on **SAGE Track** (ScholarOne). CR is **double-anonymized**, so
-the single most common avoidable failure is an under-anonymized main document or supplement. Verify
+a common avoidable failure is an under-anonymized main document or supplement. Verify
 volatile specifics on the SAGE author page before relying on them.
 
 ## When to trigger

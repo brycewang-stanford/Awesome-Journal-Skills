@@ -108,7 +108,7 @@ grep -rinE 'copyright|institute|univers' *.tex | grep -v style | head
    already scripted; late numbers breed inconsistent tables.
 2. Rebuild every figure and table from logged results with one command, so the PDF and the
    future artifact cannot diverge.
-3. Move one decision-critical element back from the appendix into the body — the most common
+3. Move one decision-critical element back from the appendix into the body — a common
    MLSys structural error is a main paper that outsources its proof of work.
 4. Run the anonymity sweep above on PDF, appendix, and any linked anonymous repo.
 5. Verify the bibliography lists all authors per reference; regenerate with a compliant style.

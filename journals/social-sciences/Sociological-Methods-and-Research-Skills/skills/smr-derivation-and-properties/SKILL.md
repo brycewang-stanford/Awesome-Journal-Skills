@@ -6,7 +6,7 @@ description: Use when stating assumptions, identification, and analytical proper
 # SMR Derivation and Properties
 
 Use this for theory integrity. SMR is a methods journal: a property that is asserted but neither
-derived nor argued is the most common reviewer wound. You do not need Econometrica-level generality,
+derived nor argued is a common reviewer wound. You do not need Econometrica-level generality,
 but every claim about what the method *does* must be traceable from stated assumptions.
 
 ## The traceable chain

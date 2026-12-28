@@ -14,7 +14,7 @@ description: Use when building the actual theory for an Academy of Management Re
 
 ## The build order
 
-AMR theory is assembled in a disciplined sequence. Skipping a step is the most common
+AMR theory is assembled in a disciplined sequence. Skipping a step is a common
 reason a draft reads as "assertions, not theory."
 
 1. **Define the constructs.** For each new or re-specified construct: a precise conceptual

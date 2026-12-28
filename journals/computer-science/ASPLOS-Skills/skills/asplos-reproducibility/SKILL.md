@@ -64,7 +64,7 @@ time:
 
 State which conclusions should survive environmental drift and which are
 environment-specific: "the ordering of policies is stable across kernels 6.6-6.9;
-absolute runtimes are not." This single sentence pattern prevents the most common
+absolute runtimes are not." This single sentence pattern prevents a common
 failed-reproduction dispute — an evaluator matching your ordering but not your
 absolute numbers and calling it a failure.
 

@@ -38,7 +38,7 @@ graphics audience can *see*. Apply three tests:
 | A mature, comprehensive result with no conference talk needed | **Direct-to-TOG (rolling)** | Journal-only, off-cycle |
 | Early-stage but promising graphics idea | SIGGRAPH at **<= 9 pages** (a Conference Paper acceptance stays possible) or, at SIGGRAPH Asia, Technical Communications | Thin validation is the usual reason such papers miss the Journal |
 
-The neural-rendering / generative-3D overlap with CVPR is the most common routing decision: if the
+The neural-rendering / generative-3D overlap with CVPR is a common routing decision: if the
 lesson survives swapping the network (a graphics capability), aim SIGGRAPH; if the network *is* the
 contribution and the graphics is a testbed, aim a vision venue.
 

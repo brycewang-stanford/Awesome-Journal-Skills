@@ -18,10 +18,9 @@ aamas	neurips	NeurIPS	15	yes	depth	field	international
 aamas	icml	ICML	14	yes	depth	field	international
 aamas	ijcai	IJCAI	12	yes	depth	field	international
 aamas	international-conference-on-automated-planning-and-scheduling	International Conference on Automated Planning and Scheduling	2	no	breadth	field	international
-academy-of-management-annals	academy-of-management-review	Academy of Management Review	11	yes	depth	FT50 / UTD24	international
-academy-of-management-annals	academy-of-management-journal	Academy of Management Journal	8	yes	depth	FT50 / UTD24	international
-academy-of-management-annals	journal-of-management	Journal of Management	4	yes	depth	field	international
-academy-of-management-annals	journal-of-management-studies	Journal of Management Studies	3	yes	depth	field	international
+academy-of-management-annals	academy-of-management-review	Academy of Management Review	10	yes	depth	FT50 / UTD24	international
+academy-of-management-annals	academy-of-management-journal	Academy of Management Journal	9	yes	depth	FT50 / UTD24	international
+academy-of-management-annals	journal-of-management	Journal of Management	3	yes	depth	field	international
 academy-of-management-journal	academy-of-management-review	Academy of Management Review	17	yes	depth	FT50 / UTD24	international
 academy-of-management-journal	administrative-science-quarterly	Administrative Science Quarterly	9	yes	depth	FT50 / UTD24	international
 academy-of-management-journal	strategic-management-journal	Strategic Management Journal	9	yes	depth	FT50 / UTD24	international
@@ -146,9 +145,8 @@ annual-computer-security-applications-conference	european-symposium-on-research-
 annual-computer-security-applications-conference	privacy-enhancing-technologies-symposium	Privacy Enhancing Technologies Symposium	4	yes	breadth	field	international
 annual-computer-security-applications-conference	ndss	NDSS	3	no	depth	field	international
 annual-review-of-ecology-evolution-and-systematics	trends-in-ecology-and-evolution	Trends in Ecology & Evolution	2	yes	breadth	field	international
-annual-review-of-economics	journal-of-economic-literature	Journal of Economic Literature	12	yes	depth	field	international
-annual-review-of-economics	journal-of-economic-perspectives	Journal of Economic Perspectives	9	yes	depth	field	international
-annual-review-of-economics	academy-of-management-annals	Academy of Management Annals	2	no	depth	field	international
+annual-review-of-economics	journal-of-economic-literature	Journal of Economic Literature	11	yes	depth	field	international
+annual-review-of-economics	journal-of-economic-perspectives	Journal of Economic Perspectives	8	yes	depth	field	international
 annual-review-of-psychology	psychological-bulletin	Psychological Bulletin	9	yes	depth	flagship psych (review)	international
 annual-review-of-psychology	perspectives-on-psychological-science	Perspectives on Psychological Science	5	yes	depth	field	international
 annual-review-of-sociology	american-journal-of-sociology	American Journal of Sociology	12	yes	depth	top-3 sociology	international
@@ -354,9 +352,10 @@ econometrica	journal-of-political-economy	Journal of Political Economy	12	no	dep
 econometrica	quarterly-journal-of-economics	Quarterly Journal of Economics	12	no	depth	top-5 econ	international
 economic-aspects	reform-of-economic-system	经济体制改革	2	yes	breadth	field	china
 economic-policy	aej-economic-policy	AEJ Economic Policy	4	yes	depth	field	international
-economic-policy	journal-of-public-economics	Journal of Public Economics	4	no	depth	field	international
-economic-policy	imf-economic-review	IMF Economic Review	3	no	depth	field	international
-economic-policy	world-bank-economic-review	World Bank Economic Review	3	no	depth	field	international
+economic-policy	journal-of-public-economics	Journal of Public Economics	3	no	depth	field	international
+economic-policy	brookings-papers-on-economic-activity	Brookings Papers on Economic Activity	2	no	breadth	field	international
+economic-policy	imf-economic-review	IMF Economic Review	2	no	depth	field	international
+economic-policy	world-bank-economic-review	World Bank Economic Review	2	no	depth	field	international
 economic-research-journal	american-economic-review	American Economic Review	5	yes	breadth	top-5 econ	international
 edbt	icdt	ICDT	36	yes	depth	field	international
 edbt	sigmod	SIGMOD	25	yes	depth	field	international
@@ -370,7 +369,7 @@ emnlp	naacl	NAACL	2	yes	depth	field	international
 emnlp	neurips	NeurIPS	2	yes	depth	field	international
 entrepreneurship-theory-and-practice	academy-of-management-journal	Academy of Management Journal	19	no	depth	FT50 / UTD24	international
 entrepreneurship-theory-and-practice	journal-of-business-venturing	Journal of Business Venturing	19	yes	depth	field	international
-entrepreneurship-theory-and-practice	research-policy	Research Policy	5	no	depth	field	international
+entrepreneurship-theory-and-practice	research-policy	Research Policy	4	no	depth	field	international
 environmental-health-perspectives	environment-international	Environment International	2	yes	breadth	field	international
 ethics	philosophy-and-public-affairs	Philosophy & Public Affairs	2	yes	breadth	field	international
 eurographics	siggraph	SIGGRAPH	10	no	depth	field	international
@@ -404,11 +403,8 @@ eurovis	vis	VIS	4	no	depth	field	international
 eurovis	chi	CHI	2	no	depth	field	international
 eurovis	international-conference-on-advanced-visual-interfaces	International Conference on Advanced Visual Interfaces	2	yes	breadth	field	international
 eurovis	uist	UIST	2	no	depth	field	international
-experimental-economics	journal-of-economic-behavior-and-organization	Journal of Economic Behavior and Organization	18	no	depth	field	international
-experimental-economics	aej-microeconomics	AEJ Microeconomics	7	no	depth	field	international
-experimental-economics	games-and-economic-behavior	Games and Economic Behavior	2	no	depth	field	international
-experimental-economics	journal-of-risk-and-uncertainty	Journal of Risk and Uncertainty	2	no	depth	field	international
-experimental-economics	management-science	Management Science	2	no	depth	FT50 / UTD24	international
+experimental-economics	journal-of-economic-behavior-and-organization	Journal of Economic Behavior and Organization	17	no	depth	field	international
+experimental-economics	aej-microeconomics	AEJ Microeconomics	8	no	depth	field	international
 facct	chi	CHI	10	yes	depth	field	international
 facct	neurips	NeurIPS	9	yes	depth	field	international
 facct	icml	ICML	7	yes	depth	field	international
@@ -423,11 +419,11 @@ field-crops-research	agricultural-systems	Agricultural Systems	5	yes	depth	field
 finance-and-trade-economics	public-finance-research	财政研究	5	yes	breadth	field	china
 finance-and-trade-economics	tax-research	税务研究	3	yes	breadth	field	china
 financial-cryptography-and-data-security	privacy-enhancing-technologies-symposium	Privacy Enhancing Technologies Symposium	2	yes	breadth	field	international
-financial-management	journal-of-corporate-finance	Journal of Corporate Finance	11	yes	depth	field	international
-financial-management	journal-of-financial-and-quantitative-analysis	Journal of Financial and Quantitative Analysis	10	yes	depth	field	international
+financial-management	journal-of-corporate-finance	Journal of Corporate Finance	10	yes	depth	field	international
+financial-management	journal-of-financial-and-quantitative-analysis	Journal of Financial and Quantitative Analysis	9	yes	depth	field	international
 financial-management	review-of-financial-studies	Review of Financial Studies	9	yes	depth	top-3 finance	international
-financial-management	journal-of-financial-economics	Journal of Financial Economics	6	yes	depth	top-3 finance	international
-financial-management	journal-of-banking-and-finance	Journal of Banking and Finance	4	yes	depth	field	international
+financial-management	journal-of-financial-economics	Journal of Financial Economics	8	yes	depth	top-3 finance	international
+financial-management	journal-of-banking-and-finance	Journal of Banking and Finance	3	yes	depth	field	international
 financial-regulation-research	securities-market-herald	证券市场导报	2	yes	breadth	field	china
 financial-regulation-research	studies-of-international-finance	国际金融研究	2	yes	breadth	field	china
 focs	stoc	STOC	35	yes	depth	field	international
@@ -472,13 +468,11 @@ hri	icra	ICRA	13	yes	depth	field	international
 hri	iros	IROS	11	yes	depth	field	international
 hri	corl	CoRL	8	yes	depth	field	international
 human-relations	journal-of-management-studies	Journal of Management Studies	14	yes	depth	field	international
-human-relations	academy-of-management-journal	Academy of Management Journal	11	yes	depth	FT50 / UTD24	international
+human-relations	academy-of-management-journal	Academy of Management Journal	13	yes	depth	FT50 / UTD24	international
 human-relations	organization-studies	Organization Studies	8	yes	depth	field	international
-human-relations	administrative-science-quarterly	Administrative Science Quarterly	2	yes	depth	FT50 / UTD24	international
-human-resource-management	academy-of-management-journal	Academy of Management Journal	13	yes	depth	FT50 / UTD24	international
-human-resource-management	journal-of-applied-psychology	Journal of Applied Psychology	13	no	depth	field	international
-human-resource-management	journal-of-management	Journal of Management	3	yes	depth	field	international
-human-resource-management	human-relations	Human Relations	2	yes	depth	field	international
+human-resource-management	journal-of-applied-psychology	Journal of Applied Psychology	15	no	depth	field	international
+human-resource-management	academy-of-management-journal	Academy of Management Journal	12	yes	depth	FT50 / UTD24	international
+human-resource-management	journal-of-management	Journal of Management	2	yes	depth	field	international
 icalp	focs	FOCS	18	yes	depth	field	international
 icalp	soda	SODA	18	yes	depth	field	international
 icalp	stoc	STOC	18	yes	depth	field	international
@@ -587,9 +581,9 @@ imc	conext	CoNEXT	8	yes	depth	field	international
 imc	usenix-security	USENIX Security	4	yes	depth	field	international
 imf-economic-review	journal-of-international-economics	Journal of International Economics	22	yes	depth	field	international
 imf-economic-review	journal-of-international-money-and-finance	Journal of International Money and Finance	21	no	depth	field	international
-imf-economic-review	journal-of-money-credit-and-banking	Journal of Money Credit and Banking	12	no	depth	field	international
-imf-economic-review	economic-policy	Economic Policy	6	no	depth	field	international
-imf-economic-review	aej-macroeconomics	AEJ Macroeconomics	3	no	depth	field	international
+imf-economic-review	journal-of-money-credit-and-banking	Journal of Money Credit and Banking	10	no	depth	field	international
+imf-economic-review	economic-policy	Economic Policy	5	no	depth	field	international
+imf-economic-review	aej-macroeconomics	AEJ Macroeconomics	4	no	depth	field	international
 infocom	sigcomm	SIGCOMM	30	yes	depth	field	international
 infocom	nsdi	NSDI	26	yes	depth	field	international
 infocom	ieee-journal-on-selected-areas-in-communications	IEEE Journal on Selected Areas in Communications	12	no	breadth	field	international
@@ -599,9 +593,8 @@ infocom	mobisys	MobiSys	2	yes	depth	field	international
 information-systems-research	journal-of-management-information-systems	Journal of Management Information Systems	16	yes	depth	field	international
 information-systems-research	management-science	Management Science	13	no	depth	FT50 / UTD24	international
 information-systems-research	mis-quarterly	MIS Quarterly	5	yes	depth	FT50 / UTD24	international
-informs-journal-on-computing	operations-research	Operations Research	12	no	depth	FT50 / UTD24	international
-informs-journal-on-computing	management-science	Management Science	7	no	depth	FT50 / UTD24	international
-informs-journal-on-computing	manufacturing-and-service-operations-management	Manufacturing and Service Operations Management	2	no	depth	field	international
+informs-journal-on-computing	operations-research	Operations Research	11	no	depth	FT50 / UTD24	international
+informs-journal-on-computing	management-science	Management Science	6	no	depth	FT50 / UTD24	international
 inquiry-into-economic-issues	macroeconomics	宏观经济研究	3	no	breadth	field	china
 inquiry-into-economic-issues	economic-problems	经济问题	2	yes	breadth	field	china
 integration-of-constraint-programming-artificial-intelligence-and-operations-research	international-conference-on-automated-planning-and-scheduling	International Conference on Automated Planning and Scheduling	3	yes	breadth	field	international
@@ -635,14 +628,14 @@ international-conference-on-principles-of-knowledge-representation-and-reasoning
 international-conference-on-principles-of-knowledge-representation-and-reasoning	ijcai	IJCAI	3	no	depth	field	international
 international-conference-on-principles-of-knowledge-representation-and-reasoning	international-semantic-web-conference	International Semantic Web Conference	2	yes	breadth	field	international
 international-conference-on-theory-and-applications-of-satisfiability-testing	cav	CAV	2	no	depth	field	international
+international-economic-review	american-economic-review	American Economic Review	16	yes	breadth	top-5 econ	international
 international-economic-review	econometrica	Econometrica	16	no	depth	top-5 econ	international
-international-economic-review	american-economic-review	American Economic Review	15	yes	breadth	top-5 econ	international
-international-economic-review	journal-of-political-economy	Journal of Political Economy	5	yes	depth	top-5 econ	international
-international-economic-review	quarterly-journal-of-economics	Quarterly Journal of Economics	5	yes	depth	top-5 econ	international
-international-economic-review	european-economic-review	European Economic Review	3	yes	depth	field	international
+international-economic-review	journal-of-political-economy	Journal of Political Economy	4	yes	depth	top-5 econ	international
+international-economic-review	quarterly-journal-of-economics	Quarterly Journal of Economics	4	yes	depth	top-5 econ	international
 international-economic-review	journal-of-international-economics	Journal of International Economics	3	no	depth	field	international
-international-economic-review	the-economic-journal	The Economic Journal	3	yes	depth	field	international
-international-economic-review	quantitative-economics	Quantitative Economics	2	yes	depth	field	international
+international-economic-review	quantitative-economics	Quantitative Economics	3	yes	depth	field	international
+international-economic-review	european-economic-review	European Economic Review	2	yes	depth	field	international
+international-economic-review	the-economic-journal	The Economic Journal	2	yes	depth	field	international
 international-economic-review-cn	international-economic-review	International Economic Review	2	no	depth	field	international
 international-natural-language-generation-conference	acl	ACL	7	no	depth	field	international
 international-natural-language-generation-conference	eacl	EACL	2	no	depth	field	international
@@ -749,9 +742,9 @@ journal-of-communication	new-media-and-society	New Media and Society	5	yes	depth
 journal-of-consumer-psychology	journal-of-consumer-research	Journal of Consumer Research	23	yes	depth	FT50 / UTD24	international
 journal-of-consumer-psychology	journal-of-marketing-research	Journal of Marketing Research	15	yes	depth	FT50 / UTD24	international
 journal-of-consumer-psychology	psychological-science	Psychological Science	9	no	depth	field	international
-journal-of-consumer-psychology	marketing-science	Marketing Science	7	yes	depth	FT50 / UTD24	international
+journal-of-consumer-psychology	marketing-science	Marketing Science	6	yes	depth	FT50 / UTD24	international
+journal-of-consumer-psychology	journal-of-marketing	Journal of Marketing	3	yes	depth	FT50 / UTD24	international
 journal-of-consumer-psychology	journal-of-economic-perspectives	Journal of Economic Perspectives	2	no	depth	field	international
-journal-of-consumer-psychology	journal-of-marketing	Journal of Marketing	2	yes	depth	FT50 / UTD24	international
 journal-of-consumer-research	journal-of-consumer-psychology	Journal of Consumer Psychology	17	yes	depth	field	international
 journal-of-consumer-research	journal-of-marketing-research	Journal of Marketing Research	15	yes	depth	FT50 / UTD24	international
 journal-of-consumer-research	marketing-science	Marketing Science	3	yes	depth	FT50 / UTD24	international
@@ -765,14 +758,13 @@ journal-of-ecology	functional-ecology	Functional Ecology	2	yes	breadth	field	int
 journal-of-econometrics	econometric-theory	Econometric Theory	5	yes	depth	field	international
 journal-of-econometrics	journal-of-business-and-economic-statistics	Journal of Business and Economic Statistics	5	yes	depth	field	international
 journal-of-econometrics	quantitative-economics	Quantitative Economics	5	no	depth	field	international
-journal-of-economic-behavior-and-organization	experimental-economics	Experimental Economics	5	no	depth	field	international
-journal-of-economic-behavior-and-organization	games-and-economic-behavior	Games and Economic Behavior	4	no	depth	field	international
+journal-of-economic-behavior-and-organization	experimental-economics	Experimental Economics	4	no	depth	field	international
+journal-of-economic-behavior-and-organization	games-and-economic-behavior	Games and Economic Behavior	3	no	depth	field	international
 journal-of-economic-behavior-and-organization	journal-of-economic-perspectives	Journal of Economic Perspectives	3	no	depth	field	international
-journal-of-economic-behavior-and-organization	management-science	Management Science	3	no	depth	FT50 / UTD24	international
 journal-of-economic-behavior-and-organization	aej-applied-economics	AEJ Applied Economics	2	no	depth	field	international
-journal-of-economic-behavior-and-organization	journal-of-public-economics	Journal of Public Economics	2	no	depth	field	international
-journal-of-economic-geography	journal-of-urban-economics	Journal of Urban Economics	19	no	depth	field	international
-journal-of-economic-geography	journal-of-international-economics	Journal of International Economics	11	no	depth	field	international
+journal-of-economic-behavior-and-organization	management-science	Management Science	2	no	depth	FT50 / UTD24	international
+journal-of-economic-geography	journal-of-urban-economics	Journal of Urban Economics	18	no	depth	field	international
+journal-of-economic-geography	journal-of-international-economics	Journal of International Economics	10	no	depth	field	international
 journal-of-economic-geography	american-economic-review	American Economic Review	2	no	breadth	top-5 econ	international
 journal-of-economic-literature	journal-of-economic-perspectives	Journal of Economic Perspectives	9	yes	depth	field	international
 journal-of-economic-literature	american-economic-review	American Economic Review	2	yes	breadth	top-5 econ	international
@@ -782,24 +774,23 @@ journal-of-economic-perspectives	journal-of-political-economy	Journal of Politic
 journal-of-economic-theory	quarterly-journal-of-economics	Quarterly Journal of Economics	3	no	depth	top-5 econ	international
 journal-of-educational-psychology	american-educational-research-journal	American Educational Research Journal	2	no	depth	field	international
 journal-of-educational-psychology	review-of-educational-research	Review of Educational Research	2	no	depth	field	international
-journal-of-environmental-economics-and-management	aej-economic-policy	AEJ Economic Policy	6	no	depth	field	international
-journal-of-environmental-economics-and-management	journal-of-public-economics	Journal of Public Economics	4	no	depth	field	international
-journal-of-environmental-economics-and-management	nature-climate-change	Nature Climate Change	3	no	breadth	field	international
+journal-of-environmental-economics-and-management	aej-economic-policy	AEJ Economic Policy	5	no	depth	field	international
+journal-of-environmental-economics-and-management	journal-of-public-economics	Journal of Public Economics	3	no	depth	field	international
+journal-of-environmental-economics-and-management	nature-climate-change	Nature Climate Change	2	no	breadth	field	international
 journal-of-finance	journal-of-financial-economics	Journal of Financial Economics	23	yes	depth	top-3 finance	international
 journal-of-finance	review-of-financial-studies	Review of Financial Studies	17	yes	depth	top-3 finance	international
 journal-of-financial-economics	review-of-financial-studies	Review of Financial Studies	22	yes	depth	top-3 finance	international
 journal-of-financial-economics	journal-of-finance	Journal of Finance	4	yes	depth	top-3 finance	international
 journal-of-financial-intermediation	journal-of-banking-and-finance	Journal of Banking and Finance	3	yes	depth	field	international
 journal-of-financial-intermediation	journal-of-financial-economics	Journal of Financial Economics	2	yes	depth	top-3 finance	international
-journal-of-financial-markets	review-of-financial-studies	Review of Financial Studies	20	yes	depth	top-3 finance	international
-journal-of-financial-markets	journal-of-financial-economics	Journal of Financial Economics	14	yes	depth	top-3 finance	international
+journal-of-financial-markets	review-of-financial-studies	Review of Financial Studies	19	yes	depth	top-3 finance	international
+journal-of-financial-markets	journal-of-financial-economics	Journal of Financial Economics	13	yes	depth	top-3 finance	international
 journal-of-financial-markets	journal-of-financial-and-quantitative-analysis	Journal of Financial and Quantitative Analysis	7	yes	depth	field	international
-journal-of-financial-markets	journal-of-finance	Journal of Finance	3	yes	depth	top-3 finance	international
-journal-of-financial-markets	management-science	Management Science	2	no	depth	FT50 / UTD24	international
+journal-of-financial-markets	journal-of-finance	Journal of Finance	2	yes	depth	top-3 finance	international
 journal-of-financial-research	management-review	管理评论	2	no	breadth	field	china
 journal-of-geophysical-research-atmospheres	atmospheric-chemistry-and-physics	Atmospheric Chemistry and Physics	2	yes	breadth	field	international
-journal-of-health-economics	journal-of-public-economics	Journal of Public Economics	6	no	depth	field	international
-journal-of-health-economics	aej-economic-policy	AEJ Economic Policy	5	no	depth	field	international
+journal-of-health-economics	journal-of-public-economics	Journal of Public Economics	5	no	depth	field	international
+journal-of-health-economics	aej-economic-policy	AEJ Economic Policy	4	no	depth	field	international
 journal-of-hepatology	hepatology	Hepatology	2	yes	breadth	field	international
 journal-of-industrial-engineering-and-engineering-management	management-science-cn	管理科学	5	yes	breadth	field	china
 journal-of-industrial-engineering-and-engineering-management	systems-engineering-theory-and-practice	系统工程理论与实践	2	yes	breadth	field	china
@@ -817,36 +808,34 @@ journal-of-international-marketing	journal-of-international-business-studies	Jou
 journal-of-international-marketing	journal-of-marketing	Journal of Marketing	5	yes	depth	FT50 / UTD24	international
 journal-of-international-marketing	journal-of-consumer-research	Journal of Consumer Research	3	yes	depth	FT50 / UTD24	international
 journal-of-international-marketing	journal-of-consumer-psychology	Journal of Consumer Psychology	2	yes	depth	field	international
-journal-of-international-money-and-finance	journal-of-monetary-economics	Journal of Monetary Economics	22	no	depth	field	international
-journal-of-international-money-and-finance	journal-of-international-economics	Journal of International Economics	21	no	depth	field	international
-journal-of-international-money-and-finance	journal-of-money-credit-and-banking	Journal of Money Credit and Banking	20	yes	depth	field	international
-journal-of-international-money-and-finance	journal-of-financial-economics	Journal of Financial Economics	19	yes	depth	top-3 finance	international
+journal-of-international-money-and-finance	journal-of-monetary-economics	Journal of Monetary Economics	21	no	depth	field	international
+journal-of-international-money-and-finance	journal-of-international-economics	Journal of International Economics	20	no	depth	field	international
+journal-of-international-money-and-finance	journal-of-money-credit-and-banking	Journal of Money Credit and Banking	19	yes	depth	field	international
+journal-of-international-money-and-finance	journal-of-financial-economics	Journal of Financial Economics	18	yes	depth	top-3 finance	international
 journal-of-jiangxi-university-of-finance-and-economics	contemporary-finance-and-economics	当代财经	6	yes	breadth	field	china
 journal-of-jiangxi-university-of-finance-and-economics	business-management-journal	经济管理	2	no	breadth	field	china
 journal-of-labor-economics	american-economic-review	American Economic Review	8	no	breadth	top-5 econ	international
-journal-of-law-and-economics	journal-of-law-economics-and-organization	Journal of Law Economics and Organization	20	yes	depth	field	international
-journal-of-law-and-economics	journal-of-public-economics	Journal of Public Economics	2	no	depth	field	international
-journal-of-law-economics-and-organization	journal-of-law-and-economics	Journal of Law and Economics	30	yes	depth	field	international
+journal-of-law-and-economics	journal-of-law-economics-and-organization	Journal of Law Economics and Organization	21	yes	depth	field	international
+journal-of-law-economics-and-organization	journal-of-law-and-economics	Journal of Law and Economics	32	yes	depth	field	international
 journal-of-law-economics-and-organization	organization-science	Organization Science	9	no	depth	field	international
-journal-of-management	academy-of-management-journal	Academy of Management Journal	20	yes	depth	FT50 / UTD24	international
-journal-of-management	strategic-management-journal	Strategic Management Journal	15	yes	depth	FT50 / UTD24	international
-journal-of-management	journal-of-management-studies	Journal of Management Studies	14	yes	depth	field	international
+journal-of-management	academy-of-management-journal	Academy of Management Journal	22	yes	depth	FT50 / UTD24	international
+journal-of-management	strategic-management-journal	Strategic Management Journal	16	yes	depth	FT50 / UTD24	international
+journal-of-management	journal-of-management-studies	Journal of Management Studies	15	yes	depth	field	international
 journal-of-management	organization-science	Organization Science	5	yes	depth	field	international
 journal-of-management-cn	chinese-journal-of-management	管理学报	8	yes	breadth	field	china
 journal-of-management-cn	management-science-cn	管理科学	6	no	breadth	field	china
 journal-of-management-cn	journal-of-management	Journal of Management	3	yes	depth	field	international
 journal-of-management-cn	management-review	管理评论	2	yes	breadth	field	china
-journal-of-management-information-systems	information-systems-research	Information Systems Research	24	yes	depth	FT50 / UTD24	international
+journal-of-management-information-systems	information-systems-research	Information Systems Research	25	yes	depth	FT50 / UTD24	international
 journal-of-management-information-systems	journal-of-the-association-for-information-systems	Journal of the Association for Information Systems	11	yes	depth	field	international
-journal-of-management-information-systems	management-science	Management Science	10	no	depth	FT50 / UTD24	international
-journal-of-management-information-systems	mis-quarterly	MIS Quarterly	2	yes	depth	FT50 / UTD24	international
+journal-of-management-information-systems	management-science	Management Science	9	no	depth	FT50 / UTD24	international
 journal-of-management-sciences-in-china	management-science-cn	管理科学	28	yes	breadth	field	china
 journal-of-management-sciences-in-china	management-review	管理评论	7	no	breadth	field	china
+journal-of-management-studies	strategic-management-journal	Strategic Management Journal	12	yes	depth	FT50 / UTD24	international
 journal-of-management-studies	academy-of-management-journal	Academy of Management Journal	11	yes	depth	FT50 / UTD24	international
-journal-of-management-studies	strategic-management-journal	Strategic Management Journal	11	yes	depth	FT50 / UTD24	international
 journal-of-management-studies	organization-studies	Organization Studies	8	yes	depth	field	international
-journal-of-management-studies	academy-of-management-review	Academy of Management Review	6	yes	depth	FT50 / UTD24	international
-journal-of-management-studies	journal-of-management	Journal of Management	3	yes	depth	field	international
+journal-of-management-studies	academy-of-management-review	Academy of Management Review	7	yes	depth	FT50 / UTD24	international
+journal-of-management-studies	journal-of-management	Journal of Management	2	yes	depth	field	international
 journal-of-management-world	american-economic-review	American Economic Review	11	no	breadth	top-5 econ	international
 journal-of-marketing	journal-of-marketing-research	Journal of Marketing Research	16	yes	depth	FT50 / UTD24	international
 journal-of-marketing	marketing-science	Marketing Science	14	yes	depth	FT50 / UTD24	international
@@ -862,12 +851,11 @@ journal-of-monetary-economics	journal-of-international-economics	Journal of Inte
 journal-of-monetary-economics	review-of-economic-dynamics	Review of Economic Dynamics	10	yes	depth	field	international
 journal-of-monetary-economics	econometrica	Econometrica	2	no	depth	top-5 econ	international
 journal-of-monetary-economics	quarterly-journal-of-economics	Quarterly Journal of Economics	2	no	depth	top-5 econ	international
-journal-of-money-credit-and-banking	journal-of-monetary-economics	Journal of Monetary Economics	21	no	depth	field	international
+journal-of-money-credit-and-banking	journal-of-monetary-economics	Journal of Monetary Economics	20	no	depth	field	international
 journal-of-money-credit-and-banking	aej-macroeconomics	AEJ Macroeconomics	11	no	depth	field	international
-journal-of-money-credit-and-banking	review-of-economic-dynamics	Review of Economic Dynamics	10	no	depth	field	international
-journal-of-money-credit-and-banking	journal-of-financial-intermediation	Journal of Financial Intermediation	4	yes	depth	field	international
-journal-of-money-credit-and-banking	journal-of-banking-and-finance	Journal of Banking and Finance	2	yes	depth	field	international
-journal-of-money-credit-and-banking	journal-of-finance	Journal of Finance	2	yes	depth	top-3 finance	international
+journal-of-money-credit-and-banking	review-of-economic-dynamics	Review of Economic Dynamics	9	no	depth	field	international
+journal-of-money-credit-and-banking	journal-of-banking-and-finance	Journal of Banking and Finance	3	yes	depth	field	international
+journal-of-money-credit-and-banking	journal-of-financial-intermediation	Journal of Financial Intermediation	3	yes	depth	field	international
 journal-of-money-credit-and-banking	journal-of-financial-economics	Journal of Financial Economics	2	yes	depth	top-3 finance	international
 journal-of-money-credit-and-banking	review-of-financial-studies	Review of Financial Studies	2	yes	depth	top-3 finance	international
 journal-of-operations-management	management-science	Management Science	3	yes	depth	FT50 / UTD24	international
@@ -894,10 +882,9 @@ journal-of-public-management	governance-studies	治理研究	2	yes	breadth	field
 journal-of-public-policy-and-marketing	journal-of-consumer-psychology	Journal of Consumer Psychology	14	yes	depth	field	international
 journal-of-public-policy-and-marketing	journal-of-consumer-research	Journal of Consumer Research	8	yes	depth	FT50 / UTD24	international
 journal-of-public-policy-and-marketing	journal-of-marketing-research	Journal of Marketing Research	5	yes	depth	FT50 / UTD24	international
-journal-of-risk-and-uncertainty	experimental-economics	Experimental Economics	14	no	depth	field	international
-journal-of-risk-and-uncertainty	journal-of-economic-behavior-and-organization	Journal of Economic Behavior and Organization	13	no	depth	field	international
-journal-of-risk-and-uncertainty	management-science	Management Science	4	no	depth	FT50 / UTD24	international
-journal-of-risk-and-uncertainty	games-and-economic-behavior	Games and Economic Behavior	2	no	depth	field	international
+journal-of-risk-and-uncertainty	experimental-economics	Experimental Economics	13	no	depth	field	international
+journal-of-risk-and-uncertainty	journal-of-economic-behavior-and-organization	Journal of Economic Behavior and Organization	12	no	depth	field	international
+journal-of-risk-and-uncertainty	management-science	Management Science	3	no	depth	FT50 / UTD24	international
 journal-of-shanghai-university-of-finance-and-economics	business-management-journal	经济管理	2	no	breadth	field	china
 journal-of-shanghai-university-of-sport	china-sport-science-and-technology	中国体育科技	2	yes	breadth	field	china
 journal-of-shanxi-university-of-finance-and-economics	business-management-journal	经济管理	4	no	breadth	field	china
@@ -908,10 +895,10 @@ journal-of-sports-research	sports-and-science	体育与科学	3	yes	breadth	fiel
 journal-of-sports-research	journal-of-shanghai-university-of-sport	上海体育大学学报	2	yes	breadth	field	china
 journal-of-systems-engineering	management-science-cn	管理科学	6	yes	breadth	field	china
 journal-of-systems-engineering	systems-engineering-theory-and-practice	系统工程理论与实践	5	yes	breadth	field	china
-journal-of-the-academy-of-marketing-science	journal-of-marketing-research	Journal of Marketing Research	14	yes	depth	FT50 / UTD24	international
+journal-of-the-academy-of-marketing-science	journal-of-marketing-research	Journal of Marketing Research	13	yes	depth	FT50 / UTD24	international
 journal-of-the-academy-of-marketing-science	marketing-science	Marketing Science	12	yes	depth	FT50 / UTD24	international
-journal-of-the-academy-of-marketing-science	journal-of-consumer-research	Journal of Consumer Research	11	yes	depth	FT50 / UTD24	international
-journal-of-the-academy-of-marketing-science	journal-of-marketing	Journal of Marketing	3	yes	depth	FT50 / UTD24	international
+journal-of-the-academy-of-marketing-science	journal-of-consumer-research	Journal of Consumer Research	10	yes	depth	FT50 / UTD24	international
+journal-of-the-academy-of-marketing-science	journal-of-marketing	Journal of Marketing	2	yes	depth	FT50 / UTD24	international
 journal-of-the-acm	acm-ieee-symposium-on-logic-in-computer-science	ACM/IEEE Symposium on Logic in Computer Science	2	yes	breadth	field	international
 journal-of-the-acm	focs	FOCS	2	no	depth	field	international
 journal-of-the-acm	soda	SODA	2	no	depth	field	international
@@ -919,16 +906,16 @@ journal-of-the-acm	stoc	STOC	2	no	depth	field	international
 journal-of-the-american-chemical-society	acs-central-science	ACS Central Science	5	yes	breadth	field	international
 journal-of-the-american-college-of-cardiology	circulation	Circulation	2	yes	breadth	field	international
 journal-of-the-association-for-information-systems	information-systems-research	Information Systems Research	17	yes	depth	FT50 / UTD24	international
-journal-of-the-association-for-information-systems	journal-of-management-information-systems	Journal of Management Information Systems	12	yes	depth	field	international
-journal-of-the-association-for-information-systems	management-science	Management Science	5	no	depth	FT50 / UTD24	international
+journal-of-the-association-for-information-systems	journal-of-management-information-systems	Journal of Management Information Systems	11	yes	depth	field	international
+journal-of-the-association-for-information-systems	management-science	Management Science	4	no	depth	FT50 / UTD24	international
 journal-of-the-association-for-information-systems	mis-quarterly	MIS Quarterly	2	yes	depth	FT50 / UTD24	international
 journal-of-the-european-economic-association	european-economic-review	European Economic Review	11	yes	depth	field	international
 journal-of-the-european-economic-association	the-economic-journal	The Economic Journal	5	yes	depth	field	international
 journal-of-tianjin-university-of-sport	china-sport-science	体育科学	3	yes	breadth	field	china
 journal-of-tianjin-university-of-sport	china-sport-science-and-technology	中国体育科技	2	yes	breadth	field	china
-journal-of-urban-economics	aej-applied-economics	AEJ Applied Economics	7	no	depth	field	international
-journal-of-urban-economics	journal-of-economic-geography	Journal of Economic Geography	3	no	depth	field	international
-journal-of-urban-economics	journal-of-public-economics	Journal of Public Economics	3	no	depth	field	international
+journal-of-urban-economics	aej-applied-economics	AEJ Applied Economics	6	no	depth	field	international
+journal-of-urban-economics	journal-of-economic-geography	Journal of Economic Geography	2	no	depth	field	international
+journal-of-urban-economics	journal-of-public-economics	Journal of Public Economics	2	no	depth	field	international
 journal-of-world-economy	economic-problems	经济问题	3	no	breadth	field	china
 journal-of-world-economy	world-economic-studies	世界经济研究	2	yes	breadth	field	china
 journal-of-wuhan-sports-university	journal-of-chengdu-sport-university	成都体育学院学报	2	yes	breadth	field	china
@@ -1068,10 +1055,10 @@ organization-science	academy-of-management-journal	Academy of Management Journal
 organization-science	administrative-science-quarterly	Administrative Science Quarterly	20	yes	depth	FT50 / UTD24	international
 organization-science	management-science	Management Science	20	no	depth	FT50 / UTD24	international
 organization-science	information-systems-research	Information Systems Research	2	no	depth	FT50 / UTD24	international
-organization-studies	academy-of-management-review	Academy of Management Review	13	yes	depth	FT50 / UTD24	international
-organization-studies	administrative-science-quarterly	Administrative Science Quarterly	11	yes	depth	FT50 / UTD24	international
-organization-studies	journal-of-management-studies	Journal of Management Studies	10	yes	depth	field	international
-organization-studies	organization-science	Organization Science	6	yes	depth	field	international
+organization-studies	academy-of-management-review	Academy of Management Review	12	yes	depth	FT50 / UTD24	international
+organization-studies	administrative-science-quarterly	Administrative Science Quarterly	10	yes	depth	FT50 / UTD24	international
+organization-studies	journal-of-management-studies	Journal of Management Studies	9	yes	depth	field	international
+organization-studies	organization-science	Organization Science	5	yes	depth	field	international
 organization-studies	academy-of-management-journal	Academy of Management Journal	3	yes	depth	FT50 / UTD24	international
 osdi	nsdi	NSDI	24	yes	depth	field	international
 osdi	sosp	SOSP	24	yes	depth	field	international
@@ -1161,13 +1148,11 @@ research-on-economics-and-management	business-management-journal	经济管理	5	
 research-on-economics-and-management	foreign-economics-and-management	外国经济与管理	3	no	breadth	field	china
 research-on-economics-and-management	management-review	管理评论	2	no	breadth	field	china
 research-on-financial-and-economic-issues	business-management-journal	经济管理	4	no	breadth	field	china
-research-policy	strategic-management-journal	Strategic Management Journal	13	no	depth	FT50 / UTD24	international
-research-policy	management-science	Management Science	3	no	depth	FT50 / UTD24	international
-research-policy	journal-of-business-venturing	Journal of Business Venturing	2	no	depth	field	international
-review-of-accounting-studies	journal-of-accounting-research	Journal of Accounting Research	16	yes	depth	top-3 accounting	international
-review-of-accounting-studies	the-accounting-review	The Accounting Review	16	yes	depth	top-3 accounting	international
-review-of-accounting-studies	contemporary-accounting-research	Contemporary Accounting Research	14	yes	depth	field	international
-review-of-accounting-studies	journal-of-accounting-and-economics	Journal of Accounting and Economics	2	yes	depth	top-3 accounting	international
+research-policy	strategic-management-journal	Strategic Management Journal	12	no	depth	FT50 / UTD24	international
+research-policy	management-science	Management Science	2	no	depth	FT50 / UTD24	international
+review-of-accounting-studies	journal-of-accounting-research	Journal of Accounting Research	15	yes	depth	top-3 accounting	international
+review-of-accounting-studies	the-accounting-review	The Accounting Review	15	yes	depth	top-3 accounting	international
+review-of-accounting-studies	contemporary-accounting-research	Contemporary Accounting Research	13	yes	depth	field	international
 review-of-economic-studies	american-economic-review	American Economic Review	9	yes	breadth	top-5 econ	international
 review-of-economic-studies	econometrica	Econometrica	6	no	depth	top-5 econ	international
 review-of-economic-studies	quarterly-journal-of-economics	Quarterly Journal of Economics	5	yes	depth	top-5 econ	international
@@ -1384,9 +1369,9 @@ wacv	aistats	AISTATS	2	yes	depth	field	international
 wacv	icml	ICML	2	yes	depth	field	international
 world-bank-economic-review	journal-of-development-economics	Journal of Development Economics	23	yes	depth	field	international
 world-bank-economic-review	world-development	World Development	17	no	depth	field	international
-world-bank-economic-review	aej-applied-economics	AEJ Applied Economics	4	no	depth	field	international
-world-development	journal-of-development-economics	Journal of Development Economics	18	no	depth	field	international
-world-development	world-bank-economic-review	World Bank Economic Review	11	no	depth	field	international
+world-bank-economic-review	aej-applied-economics	AEJ Applied Economics	3	no	depth	field	international
+world-development	journal-of-development-economics	Journal of Development Economics	17	no	depth	field	international
+world-development	world-bank-economic-review	World Bank Economic Review	10	no	depth	field	international
 world-politics	journal-of-politics	Journal of Politics	11	yes	depth	field	international
 world-politics	international-organization	International Organization	7	no	depth	field	international
 world-politics	american-journal-of-political-science	American Journal of Political Science	6	yes	depth	top-3 polisci	international

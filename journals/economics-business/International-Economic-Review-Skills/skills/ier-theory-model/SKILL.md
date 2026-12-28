@@ -46,7 +46,7 @@ At an applied journal a model is often a framing device for the empirics, and a 
 
 ### The "is it new or is it notation?" gate
 
-The single most common theory-paper rejection at a rigor journal is "this re-derives a known result in new notation." Pre-empt it by stating, in one sentence near the start, what is *new* relative to the closest existing result — a weaker assumption, a sharper conclusion, a previously-unproven case, or a reversal. If you cannot complete the sentence "unlike [closest paper], we show that ___," the contribution may be presentational rather than substantive, and you should revisit `ier-literature-positioning` before investing in the proofs. A genuinely new result usually has a *boundary* the old result lacked — the regime where the conclusion changes — and naming that boundary is the cleanest proof of novelty.
+The objection to expect for a theory paper at a rigor journal is "this re-derives a known result in new notation." Pre-empt it by stating, in one sentence near the start, what is *new* relative to the closest existing result — a weaker assumption, a sharper conclusion, a previously-unproven case, or a reversal. If you cannot complete the sentence "unlike [closest paper], we show that ___," the contribution may be presentational rather than substantive, and you should revisit `ier-literature-positioning` before investing in the proofs. A genuinely new result usually has a *boundary* the old result lacked — the regime where the conclusion changes — and naming that boundary is the cleanest proof of novelty.
 
 ### Generality without overreach
 

@@ -127,7 +127,7 @@ altogether.
 ## Coordination rules that save cycles
 
 - One owner for the checklist, one for anonymity, one for the supplement —
-  the three most common last-day failures are all ownerless tasks.
+  three common last-day failures are all ownerless tasks.
 - Freeze a "submitted" tag in the repo: the author response may only cite
   what that tag contains.
 - Calendar the response window and the commitment deadline the day you submit;

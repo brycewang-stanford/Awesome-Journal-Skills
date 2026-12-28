@@ -29,7 +29,7 @@ cannot poke the central claim.
 - Give the adversary a named model with capabilities enumerated once and referenced by name;
   CCS readers audit whether every attack step stays inside those capabilities.
 - Separate what the attacker knows from what it can do from where it sits in the system; a
-  conflated model is the most common source of "the attack assumes too much" reviews.
+  conflated model is a common source of "the attack assumes too much" reviews.
 - State the security goal as a property (confidentiality, integrity, availability,
   unlinkability) and say what "broken" means quantitatively.
 - When a defense is evaluated, name the adaptive attacker it was tested against; a defense

@@ -6,8 +6,8 @@ description: Use when running the final pre-submission preflight for PMLA (Publi
 # Submission Preflight (pmla-submission)
 
 The last check before submitting on **PMLA's ScholarOne site** (`mc.manuscriptcentral.com/pmla`). PMLA
-is **anonymous (blind)**, so the most common avoidable failure is a self-identifying manuscript — and
-the most common eligibility failure is a non-member author. Verify volatile specifics on the official
+is **anonymous (blind)**, so a common avoidable failure is a self-identifying manuscript — and
+a common eligibility failure is a non-member author. Verify volatile specifics on the official
 page before relying on them.
 
 ## When to trigger

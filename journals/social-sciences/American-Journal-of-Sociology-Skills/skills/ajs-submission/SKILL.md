@@ -6,7 +6,7 @@ description: Use when running the final pre-submission preflight for the America
 # Submission Preflight (ajs-submission)
 
 The last check before pressing submit on **Editorial Manager** (`editorialmanager.com/ucp-ajs`). AJS
-is **double-blind**, so the most common avoidable failures are an under-anonymized manuscript and a
+is **double-blind**, so common avoidable failures are an under-anonymized manuscript and a
 cover page left inside the manuscript file. Also unique to AJS: a **$30 submission fee** and **AJS's
 own house style** (not the ASA Style Guide). Verify volatile items on the live pages before submission.
 
@@ -83,7 +83,7 @@ Recurring pre-review failures specific to AJS's portal and double-blind model. C
 
 ## Calibration (AJS-specific posture, hedged)
 
-Reflects AJS's house and culture, not universal rules; confirm wording against the journal's current submission guidelines. The most common avoidable style failure is mis-applying the ASA Style Guide — AJS uses its own author-date system. Length is tolerated, not rewarded: no fixed word cap, but referees may need more time over an illustrative ~18,000 words. The $30 fee is waived only for graduate students submitting as sole authors; a coauthored paper does not qualify. Illustrative: a sole-author candidate's 17,500-word article catches three triage issues — an acknowledgments footnote naming the committee, references in ASA style from a prior ASR attempt, and two figures lacking alt text — and after fixes the waiver applies and the submission clears pre-review checks.
+Reflects AJS's house and culture, not universal rules; confirm wording against the journal's current submission guidelines. A common avoidable style failure is mis-applying the ASA Style Guide — AJS uses its own author-date system. Length is tolerated, not rewarded: no fixed word cap, but referees may need more time over an illustrative ~18,000 words. The $30 fee is waived only for graduate students submitting as sole authors; a coauthored paper does not qualify. Illustrative: a sole-author candidate's 17,500-word article catches three triage issues — an acknowledgments footnote naming the committee, references in ASA style from a prior ASR attempt, and two figures lacking alt text — and after fixes the waiver applies and the submission clears pre-review checks.
 
 ## Automated preflight (run this first)
 

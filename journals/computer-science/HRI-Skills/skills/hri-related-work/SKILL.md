@@ -47,7 +47,7 @@ HRI reviewers reward a crisp statement of what is **new**:
 
 ## Credit theory correctly (the interdisciplinary trap)
 
-The most common HRI positioning error is citing a psychological or design construct only through its
+A common HRI positioning error is citing a psychological or design construct only through its
 HRI re-uses:
 
 - If you measure **trust**, **anthropomorphism**, **social presence**, or **persuasion**, cite the

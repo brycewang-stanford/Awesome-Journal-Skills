@@ -35,7 +35,7 @@ the method or from what it was fed:
 | Foundation-model access | API model in your pipeline, none in baselines | Give baselines the same tool or ablate it out |
 
 One honest matched row protects the paper better than three inflated rows —
-the mismatched-substrate objection is the most common substantive ECCV
+the mismatched-substrate objection is a common substantive ECCV
 review attack and cannot be answered in a one-page rebuttal without a
 matched number already in hand.
 

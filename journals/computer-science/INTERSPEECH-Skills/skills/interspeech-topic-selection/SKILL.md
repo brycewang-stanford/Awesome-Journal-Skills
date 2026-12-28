@@ -51,7 +51,7 @@ time. Misfiled papers draw reviewers with the wrong evaluation instincts:
 - **Interaction-side**: spoken dialogue, SLU, speech translation, audio LLMs.
 - **Resource-side**: corpora, benchmarks, evaluation methodology, challenges.
 
-A phonetics claim reviewed by ASR engineers (or vice versa) is the most common
+A phonetics claim reviewed by ASR engineers (or vice versa) is a common
 self-inflicted rejection at this venue; pick the area for the *claim*, not the tools.
 
 ## Track choice inside Interspeech (since 2026)

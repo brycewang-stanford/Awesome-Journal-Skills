@@ -48,7 +48,7 @@ JEEA review is **single-blind**: referees know the authors. Every submission is 
 
 Think of the decision as two gates, and target the defense at the right one:
 
-1. **The co-editor gate (general interest + fit).** Cleared by `jeea-topic-selection`, `jeea-literature-positioning`, and `jeea-writing-style`: a legible, traveling contribution stated in the abstract and intro. Most desk rejections die here, before any referee reads the paper.
+1. **The co-editor gate (general interest + fit).** Cleared by `jeea-topic-selection`, `jeea-literature-positioning`, and `jeea-writing-style`: a legible, traveling contribution stated in the abstract and intro. A paper that fails here is rejected before any referee reads it.
 2. **The referee gate (execution).** Cleared by `jeea-identification`, `jeea-theory-model`, `jeea-robustness`, and `jeea-replication-package`: a credible design or disciplined model, robust results, and a verifiable replication path.
 
 A paper strong at gate 2 but weak at gate 1 is desk-rejected; a paper strong at gate 1 but weak at gate 2 draws a hostile referee report. Diagnose which gate is at risk and route accordingly.

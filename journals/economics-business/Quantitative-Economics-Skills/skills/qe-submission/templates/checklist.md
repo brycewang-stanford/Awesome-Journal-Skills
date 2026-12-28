@@ -29,7 +29,7 @@ submitting via the Econometric Society online portal. Verify volatile specifics
 
 ## 6. Experimental / own-data (effective Jan 1, 2026)
 - [ ] Detailed experimental instructions / survey transcripts included at submission
-- [ ] Own-data studies (RCT / lab / lab-in-the-field / online) pre-registered (AEA RCT Registry / AsPredicted / OSF), or prior editor exemption obtained, or data collection began before Jan 1, 2026 (rule does not apply)
+- [ ] Own-data studies (RCT / lab / lab-in-the-field / online) pre-registered (AEA RCT Registry / AsPredicted / OSF Registries), or prior editor exemption obtained, or data collection began before Jan 1, 2026 (rule does not apply)
 
 ## 7. Reproducibility readiness (ES Data Editor checks before acceptance)
 - [ ] Raw data, code, and documentation assembled; one master script regenerates all results

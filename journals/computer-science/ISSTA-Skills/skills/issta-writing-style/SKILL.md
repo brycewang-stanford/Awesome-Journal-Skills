@@ -17,7 +17,7 @@ showed — to a reviewer who already knows the nearest tool and benchmark.
 - State the threat model or analysis scope before the technique. Reviewers judge soundness against
   the scope you set, so an unstated scope is an unbounded claim they will puncture.
 - Make the evaluation a contract: subjects, baselines, metric, and statistic, declared before the
-  numbers. "Outperforms prior work" without that contract is the single most common weak sentence.
+  numbers. "Outperforms prior work" without that contract is a common weak sentence.
 - Pair every claim with evidence: a table, a benchmark result, an artifact path, or a scoped
   limitation. A declarative sentence near a result is something a specialist reviewer will check.
 - Write a real threats-to-validity section: internal (confounds in the measurement), external

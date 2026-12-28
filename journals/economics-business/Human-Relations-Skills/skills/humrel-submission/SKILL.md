@@ -70,7 +70,7 @@ it lists as *not checked* still needs the manual items below.
 
 ## Anti-patterns
 
-- Leaving author-identifying traces in a double-anonymous submission (the most common desk return)
+- Leaving author-identifying traces in a double-anonymous submission (review is double-blind)
 - Exceeding 13k words and assuming an appendix is "free"
 - A cover letter that describes the topic but not the *theoretical contribution* — a scoping-screen risk
 - Submitting a stand-alone critical review outside the annual special-issue call

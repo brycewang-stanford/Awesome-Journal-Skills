@@ -26,7 +26,7 @@ sweep order for an ICCV 2027 submission (paper due March 11, 2027 AoE)
   6. classics that define the problem (pre-window)
 ```
 
-The most common positioning failure at biennial venues is a related-work section
+A common positioning failure at biennial venues is a related-work section
 written when the project started — 18 months stale by the deadline. Diff your
 .bib's newest entry date against the deadline; a gap over ~4 months means the
 sweep never re-ran.

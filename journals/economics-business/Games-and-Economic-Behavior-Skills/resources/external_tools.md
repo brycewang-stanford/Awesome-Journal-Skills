@@ -41,7 +41,7 @@ computation, or a well-powered experiment. Check licenses and current terms befo
 - **oTree** (Python/Django) — browser-based interactive games (public goods, bargaining, auctions,
   beauty contest); the modern standard for game-theory experiments.
 - **z-Tree** — classic lab-experiment platform still common in the literature.
-- **Pre-registration:** AEA RCT Registry, OSF — register hypotheses and the analysis plan for a
+- **Pre-registration:** AEA RCT Registry, OSF Registries — register hypotheses and the analysis plan for a
   behavioral-game experiment before data collection.
 - **Power analysis:** `pwr` (R), `statsmodels` power tools, or simulation — justify the sample size
   per treatment cell; under-powered experimental games are a common referee objection.

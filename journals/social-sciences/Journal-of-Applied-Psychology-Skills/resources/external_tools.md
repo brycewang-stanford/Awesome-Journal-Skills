@@ -75,7 +75,7 @@ Tools below support those norms. Verify any journal-specific policy in
 ## 8. Cautions
 1. **Verify volatile specifics** (editor, length caps, abstract limit, exact TOP level, accepted types)
    on the official APA page — they change.
-2. **Theory is the first gate** — a rigorous but atheoretical paper is the venue's most common reject.
+2. **Theory is the first gate** — a rigorous but atheoretical paper is a poor fit for the venue.
 3. **Design against CMV and model the nesting** before data; a post hoc Harman's test is not enough.
 4. **Report measurement before structure** — CFA fit and reliabilities precede the structural model.
 5. **Open science is held to TOP** — write the "Transparency and openness"

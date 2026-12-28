@@ -27,7 +27,7 @@ disclosure — an appendix counts inside the 4 pages, so there is nowhere to hid
 - Name the release, not the family: "LibriSpeech test-other", "VoxCeleb1-O cleaned
   trial list", "CHiME-6 eval per the challenge rules" — each token is checkable.
 - If you re-partition, justify it and publish the split manifests; private splits
-  are the single most common irreproducibility at this venue.
+  are a common irreproducibility at this venue.
 - State licenses (see `interspeech-artifact-evaluation`); a reader must know whether
   they *can* obtain your training data.
 - For multilingual claims, list the languages and hours per language — "50+

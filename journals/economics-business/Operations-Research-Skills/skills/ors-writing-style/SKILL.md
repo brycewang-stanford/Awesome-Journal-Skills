@@ -68,7 +68,7 @@ After (intro-legal): "We show that the cost-minimizing replenishment policy is a
 threshold rule — order up to a single critical level — and we characterize that level."
 
 The symbols, the discount factor, and the optimality equation move to the model section;
-the introduction keeps only the decision-relevant reading. This is the single most
+the introduction keeps only the decision-relevant reading. This is a
 common style repair on first-round OR revisions.
 
 ## Self-audit before handing to ors-submission

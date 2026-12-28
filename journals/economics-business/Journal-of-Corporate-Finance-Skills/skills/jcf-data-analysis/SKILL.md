@@ -45,7 +45,7 @@ Before adding robustness, build a ledger:
 Claim | Firm sample | Event/date rule | Variable formula | FE/clustering | Output file
 ```
 
-Use it to catch the most common JCF weaknesses:
+Use it to catch common JCF weaknesses:
 
 - fiscal-year alignment changes treatment timing;
 - financial firms/utilities exclusions alter the estimand;

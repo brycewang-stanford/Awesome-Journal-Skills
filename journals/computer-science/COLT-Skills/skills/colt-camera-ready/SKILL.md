@@ -53,7 +53,7 @@ the *complete* record — there is no separately hosted supplement to lean on la
 - Reconcile the arXiv version: theory readers will diff arXiv against PMLR, so either
   update arXiv to match or note the differences in the arXiv comments field.
 - Run a final pass on cross-references — `\ref` breakage introduced by de-anonymization
-  edits is the most common camera-ready defect in proof-heavy papers.
+  edits is a common camera-ready defect in proof-heavy papers.
 
 ## PMLR metadata and citation hygiene
 

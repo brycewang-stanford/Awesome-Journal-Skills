@@ -49,7 +49,7 @@ argument itself lives in `jpsp-theory-and-hypotheses`.
 
 ## "Incremental" — the reviewer charge and the section-specific fix
 
-"The contribution is incremental" is the most common JPSP positioning rejection. The fix differs by what the reviewer distrusts:
+"The contribution is incremental" is a common JPSP positioning rejection. The fix differs by what the reviewer distrusts:
 
 | Charge beneath "incremental" | Fix that reads as JPSP-scale |
 |------------------------------|-------------------------------|

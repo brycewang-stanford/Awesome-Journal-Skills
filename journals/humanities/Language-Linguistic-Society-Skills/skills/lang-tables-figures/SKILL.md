@@ -33,7 +33,7 @@ template before submission.
   (`-` for affixes, `=` for clitics, `.` for a single-word gloss of a portmanteau).
 - Use **small-caps grammatical labels** (`PST`, `3SG`, `ERG`, `NMLZ`) from the Leipzig list; define any
   non-standard abbreviation in a list of glossing abbreviations.
-- Keep the number of morphemes on the gloss line equal to the object line; misalignment is the most
+- Keep the number of morphemes on the gloss line equal to the object line; misalignment is a
   common example error reviewers flag.
 
 ## Transcription (IPA)

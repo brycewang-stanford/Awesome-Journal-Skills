@@ -34,7 +34,7 @@ Frame the contribution as one (or a clear combination) of these, and make the *p
 
 ## Application is the motivation, not the contribution
 
-The most common framing error at IJOC is leading with the application ("we study airline crew scheduling") rather than the computing ("we design a column-generation acceleration that…"). State the application in one or two sentences as motivation, then pivot hard to the methodological news. If you remove the application and the paper still has a contribution, you are framed correctly; if it collapses, the computing is not yet the contribution — return to `ijoc-topic-selection`.
+The framing error to avoid at IJOC is leading with the application ("we study airline crew scheduling") rather than the computing ("we design a column-generation acceleration that…"). State the application in one or two sentences as motivation, then pivot hard to the methodological news. If you remove the application and the paper still has a contribution, you are framed correctly; if it collapses, the computing is not yet the contribution — return to `ijoc-topic-selection`.
 
 ## Calibrating the claim to the evidence
 

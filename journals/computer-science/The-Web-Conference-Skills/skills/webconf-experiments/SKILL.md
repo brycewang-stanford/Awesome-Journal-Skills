@@ -54,7 +54,7 @@ specific leaks to audit:
 
 Baselines come from the **sibling circuit's current cycle** (WWW, WSDM, SIGIR,
 KDD, CIKM within ~2 years), tuned with the same budget as your method — state the
-search space for both, since asymmetric tuning is the most common quiet unfairness.
+search space for both, since asymmetric tuning is a common quiet unfairness.
 Ablate the *claimed mechanism*, not everything: if the paper's story is "the
 crawl-time signal is what helps," the ablation table must contain exactly the row
 that removes it.

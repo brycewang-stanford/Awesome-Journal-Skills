@@ -47,7 +47,7 @@ Paragraph 2 (the technique):
 
 Everything after the overview is verification; the overview itself must let a
 non-specialist theorist reconstruct *why the result is true* at cartoon
-resolution. Ingredients, in order of most common omission:
+resolution. Ingredients, in the order this pack checks them:
 
 1. **Barrier paragraph** — what specifically stops the previous technique.
    Papers that skip this get "incremental" reviews from readers who cannot see

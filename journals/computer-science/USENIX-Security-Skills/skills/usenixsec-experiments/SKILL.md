@@ -23,7 +23,7 @@ regenerable) and `usenixsec-writing-style` (reporting them).
 
 The recurring failure is the **non-adaptive defense evaluation**. A defense that
 stops the attack it was designed against proves little; reviewers want the attacker
-who adapts to the defense, and its absence is the single most common reason a
+who adapts to the defense, and its absence is a common reason a
 technically sound defense paper is rejected here.
 
 ## The base-rate discipline for detection

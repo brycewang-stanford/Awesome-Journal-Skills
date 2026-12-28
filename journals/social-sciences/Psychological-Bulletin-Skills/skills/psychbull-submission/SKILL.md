@@ -6,7 +6,7 @@ description: Use when running the final pre-submission preflight for Psychologic
 # Submission Preflight (psychbull-submission)
 
 The last check before pressing submit on **APA Editorial Manager**. Psychological Bulletin uses
-**masked review**, so the most common avoidable failure is an under-masked manuscript — and the second
+**masked review**, so a common avoidable failure is an under-masked manuscript — and the second
 is a synthesis whose MARS/PRISMA reporting is incomplete. Verify volatile specifics on the official APA
 page before relying on them.
 

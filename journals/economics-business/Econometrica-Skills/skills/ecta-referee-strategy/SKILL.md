@@ -44,7 +44,7 @@ Attack your own manuscript in the order a referee will:
    nesting/generality statement (see `ecta-topic-selection`, `ecta-literature-positioning`).
 2. **Is every proof complete?** Hunt for "easy to see," unstated regularity conditions, a CLT
    or fixed-point theorem whose hypotheses you have not verified, a uniqueness claim with no
-   argument. This is the most common rejection cause (see `ecta-theory-model`).
+   argument. This is a common rejection cause (see `ecta-theory-model`).
 3. **Are the assumptions minimal and defensible?** A referee will ask why each is needed and
    whether a weaker one suffices. Have the answer ready (or weaken the assumption now).
 4. **Is there finite-sample evidence?** Asymptotics with no Monte Carlo invites rejection. Are

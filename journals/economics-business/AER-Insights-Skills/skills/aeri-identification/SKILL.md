@@ -18,7 +18,7 @@ A short paper has **no room to rescue a weak design** with pages of robustness. 
 
 ## Branch paths
 
-### Branch A: Empirical causal design (the most common AER: Insights paper)
+### Branch A: Empirical causal design (a common AER: Insights paper)
 - **DiD / event study:** with staggered adoption move beyond TWFE (Callaway–Sant'Anna, Sun–Abraham, de Chaisemartin–D'Haultfœuille); the **single event-study figure with clean leads** is often the paper's central exhibit.
 - **RDD:** density test (Cattaneo–Jansson–Ma), optimal bandwidth, covariate smoothness, bias-corrected CIs; one well-made RD plot can be the whole identification.
 - **IV:** strong first stage; weak-IV-robust inference (Anderson–Rubin) if needed; defend the exclusion restriction in one tight paragraph.

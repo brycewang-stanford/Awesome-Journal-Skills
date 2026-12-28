@@ -46,7 +46,7 @@ one-line argument or move it to the appendix as a short proof.
 [Gaps]         if a bound is one-sided, say so honestly rather than implying tightness
 ```
 
-A one-sided bound presented as a settled answer is the most common verifiability failure ICDT
+A one-sided bound presented as a settled answer is a common verifiability failure ICDT
 referees catch — and ICDT has no revision round in which to repair it.
 
 ## Paper / full-version consistency

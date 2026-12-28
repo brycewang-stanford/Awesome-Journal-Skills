@@ -45,7 +45,7 @@ theoretical claim from `lang-theory-building`.
 
 ## Match design to claim
 
-The single most common *Language* reviewer objection: **the data cannot bear the generalization.** Walk
+A common *Language* reviewer objection: **the data cannot bear the generalization.** Walk
 the chain: claim → prediction → the observation that would confirm/disconfirm it → the design's leverage
 on that observation. A three-language convenience sample cannot ground a universal; either narrow the
 claim or widen the evidence — do not overreach.

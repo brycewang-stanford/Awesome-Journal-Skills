@@ -41,7 +41,7 @@ A proof that says "the remaining case is symmetric" is fine only if it truly is;
 
 ## The model/assumption box is the reproducibility contract
 
-The single most common reason a PODC result fails to reproduce is an **assumption used but not
+A common reason a PODC result fails to reproduce is an **assumption used but not
 declared**. Treat the model box (see `podc-writing-style`) as a contract:
 
 - Every assumption the proofs use must be *in the box*. If a proof needs a shared coin, the box must

@@ -105,7 +105,7 @@ treat the bibliography's *form* as reviewed prose:
 1. Every bibliography entry checked against dblp or the publisher page — no
    entries inherited untested from other papers' `.bib` files.
 2. Every "best known bound" claim paired with a citation dated within the
-   last year — improvements you missed are the most common review correction.
+   last year — improvements you missed are a common review correction.
 3. Every reliance on an external theorem carries theorem number and version
    (this doubles as the checkability audit in `focs-reproducibility`).
 4. arXiv swept for the last six months of your keywords; concurrent work

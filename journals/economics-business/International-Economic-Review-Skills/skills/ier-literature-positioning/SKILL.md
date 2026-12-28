@@ -35,7 +35,7 @@ A structural labor paper positions itself as "the first dynamic model of occupat
 
 ### Common positioning failure and its fix
 
-The most frequent IER positioning failure is a "first to study X in setting Y" claim, where Y is just a new dataset or country. That is a field-journal frame. The fix is always the same: convert the *setting* novelty into a *mechanism* or *method* novelty, then name the second reader segment for whom the mechanism (not the setting) is the news. If you cannot make that conversion, the paper is correctly positioned at a field journal, and `ier-topic-selection` should have caught it.
+A common IER positioning failure is a "first to study X in setting Y" claim, where Y is just a new dataset or country. That is a field-journal frame. The fix is always the same: convert the *setting* novelty into a *mechanism* or *method* novelty, then name the second reader segment for whom the mechanism (not the setting) is the news. If you cannot make that conversion, the paper is correctly positioned at a field journal, and `ier-topic-selection` should have caught it.
 
 ### Positioning by branch (the gap looks different in each)
 

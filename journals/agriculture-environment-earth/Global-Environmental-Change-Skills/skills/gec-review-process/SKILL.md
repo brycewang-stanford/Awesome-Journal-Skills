@@ -6,7 +6,7 @@ description: Use when you need to understand how Global Environmental Change (GE
 # Review Process (gec-review-process)
 
 Knowing how GEC screens and decides lets you pre-empt the failure modes before submitting. GEC uses
-**double-anonymized** review and screens first for **scope and social-science fit** — the most common
+**double-anonymized** review and screens first for **scope and social-science fit** — a common
 avoidable rejection is a paper without a genuine human-dimensions contribution. Process facts were
 re-checked against the official Guide for Authors on 2026-12-27.
 
@@ -31,7 +31,7 @@ re-checked against the official Guide for Authors on 2026-12-27.
 
 ## Shape the paper to pass
 
-- Make the **human/policy contribution and scope fit explicit** (avoids the most common screen-out).
+- Make the **human/policy contribution and scope fit explicit** (avoids a common screen-out).
 - Engage the relevant **interdisciplinary** literatures (a single-silo paper invites a fit objection).
 - Anticipate reviewers from different disciplines — define terms, justify methods on their own terms.
 - Clear ethics/IRB and human-subjects compliance and the data statement up front.

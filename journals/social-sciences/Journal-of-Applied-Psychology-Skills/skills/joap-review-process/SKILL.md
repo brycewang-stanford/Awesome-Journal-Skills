@@ -80,7 +80,7 @@ Counter-case: same finding, one cross-sectional single-source survey, no prereg,
 
 ## Anti-patterns
 
-- A rigorous but atheoretical paper (the venue's most common rejection)
+- A rigorous but atheoretical paper (a clear rejection risk)
 - Cross-sectional single-source self-report as the whole evidentiary base
 - Exploratory results dressed as confirmatory
 - Weak or absent transparency (counts against the paper)

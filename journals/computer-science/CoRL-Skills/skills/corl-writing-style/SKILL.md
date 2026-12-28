@@ -85,7 +85,7 @@ mandatory and cutting it to reclaim space is not an option).
   the policy actually commands.
 - Draw the learned/engineered boundary in one explicit paragraph ("grasp
   proposals are scripted; the insertion policy is learned"). Blurring this line
-  is the most common honesty complaint in reviews of systems-flavored papers.
+  is a common honesty complaint in reviews of systems-flavored papers.
 - Prefer one strong figure per idea: an execution filmstrip with per-frame
   annotations often communicates a robot result faster than any paragraph — but
   every figure claim needs its number in a table too; filmstrips are anecdotes.

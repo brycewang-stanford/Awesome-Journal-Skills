@@ -54,7 +54,7 @@ The general-interest Econometric Society readership wants the payoff, not the pl
 | "We measure [object] previously assumed, getting [magnitude, s.e.]" | a fact the field lacked | strong fit |
 | "We propose a new [estimator]" with a toy application | machinery, not an answer | Econometrica lane |
 
-The most common desk-reject framing is the **method-as-contribution sentence**: a computational or inference device with no economic quantity attached. Re-anchor it on the number the method delivers.
+A common desk-reject framing is the **method-as-contribution sentence**: a computational or inference device with no economic quantity attached. Re-anchor it on the number the method delivers.
 
 ## Worked vignette: a dynamic retirement model (illustrative)
 

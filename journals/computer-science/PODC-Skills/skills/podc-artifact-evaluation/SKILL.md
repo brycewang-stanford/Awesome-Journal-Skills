@@ -48,7 +48,7 @@ precisely enough that others can prove new results in it and trust yours:
 [ ] Definitions match standard usage, or deviations are flagged explicitly
 ```
 
-Run the assumption audit from `podc-experiments`; this is the single most common source of a PODC
+Run the assumption audit from `podc-experiments`; this is a common source of a PODC
 soundness rejection.
 
 ### 3. Optional-simulation transparency (the analogue of "Available")

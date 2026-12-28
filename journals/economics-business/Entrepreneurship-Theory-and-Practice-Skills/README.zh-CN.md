@@ -62,7 +62,7 @@ etp-workflow → etp-topic-selection → etp-theory-development → etp-literatu
 
 - [`resources/README.md`](resources/README.md) — 参考资料目录
 - [`resources/official-source-map.md`](resources/official-source-map.md) — 官方网页出处、核对日期和容易变动的规定
-- [`resources/external_tools.md`](resources/external_tools.md) — 备稿清单：复现说明、变量与构念说明、脚本和图表核对，以及要对照的 JBV、SEJ 等刊物
+- [`resources/external_tools.md`](resources/external_tools.md) — 按用途列出的数据库、软件和本包代码
 - [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) — 一段虚构引言的改写前后对照
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) — 五篇本刊真实论文，书目信息已按 DOI 记录核对；引用其结论前请读原文
 - [`resources/code/`](resources/code/) — Stata 和 Python 实证代码：DID、IV、RDD、机制和稳健性检验；定性和概念性论文用不上

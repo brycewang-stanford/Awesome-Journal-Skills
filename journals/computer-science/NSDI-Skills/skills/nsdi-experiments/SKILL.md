@@ -46,7 +46,7 @@ A minimal matrix for a design-track paper:
 
 - Compare against the **deployed** incumbent (the mature system operators actually
   run), not only the nearest academic prototype — and tune it the way its own
-  documentation says to. An untuned baseline is the most common credibility wound in
+  documentation says to. An untuned baseline is a common credibility wound in
   systems reviewing.
 - Include the **do-less** baseline: the trivial fix (bigger timeout, more replicas,
   overprovisioning). If the paper cannot beat overprovisioning at equal cost, that is

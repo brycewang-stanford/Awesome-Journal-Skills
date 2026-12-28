@@ -56,7 +56,7 @@ PLDI 2023 and later papers are journal articles, not proceedings entries:
 ```
 
 Pre-2023 PLDI papers keep `@inproceedings` form with page ranges. Mixing the two
-conventions — or citing a PACMPL article as "In PLDI '23, pp. ..." — is the most
+conventions — or citing a PACMPL article as "In PLDI '23, pp. ..." — is a
 common bibliography error since the switch, and PL reviewers notice.
 
 ## Verification before submission

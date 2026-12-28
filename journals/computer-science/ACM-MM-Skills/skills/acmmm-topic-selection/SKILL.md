@@ -71,7 +71,7 @@ in the Open Source competition than buried as a main-track artifact.
 
 ## The single-modality trap
 
-The most common misroute is a **single-modality paper wearing a multimedia costume**: audio or
+A common misroute is a **single-modality paper wearing a multimedia costume**: audio or
 text is bolted on but never shown to matter. If a leave-one-modality-out ablation would leave
 the result essentially unchanged, the paper is not cross-modal, and an ACM MM reviewer will say
 so. Either make the second modality load-bearing or route the paper to its true home venue

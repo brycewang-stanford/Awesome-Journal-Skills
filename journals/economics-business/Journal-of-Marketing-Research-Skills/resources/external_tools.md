@@ -38,7 +38,7 @@ organized around that split. Always verify licensing terms and current AMA/SAGE 
 ### Behavioral experiments (design, estimation, process)
 - **R**: `afex`/`emmeans` (ANOVA, contrasts, estimated marginal means), `lme4` (mixed designs), `effectsize` (Cohen's d, eta-squared, reporting effect sizes JMR requires).
 - **PROCESS macro** (Hayes) in SPSS/R — mediation, moderation, conditional indirect effects with bootstrapped CIs.
-- **Power**: G*Power, R `pwr`/`simr`, and simulation for interactions; pre-registration on AsPredicted / OSF.
+- **Power**: G*Power, R `pwr`/`simr`, and simulation for interactions; pre-registration on AsPredicted / OSF Registries.
 
 ### Econometric & structural marketing-science modeling
 - **Stata**: `reghdfe` (high-dimensional FE), `ivreghdfe`/`ivreg2` (IV/2SLS), `csdid`/`did` (modern DiD), `xtreg`.

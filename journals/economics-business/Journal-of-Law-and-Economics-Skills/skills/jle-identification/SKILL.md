@@ -74,7 +74,7 @@ run end-to-end (synthetic data, real returns) is in the [JF execution walkthroug
 
 ## Getting the legal timing and bindingness right (the JLE-specific failure)
 
-The single most common identification flaw a law-and-economics referee catches is **mis-specifying when and on whom the rule operates** — a problem generic econometrics training does not flag. Before estimating, pin down:
+A common identification flaw a law-and-economics referee catches is **mis-specifying when and on whom the rule operates** — a problem generic econometrics training does not flag. Before estimating, pin down:
 
 - **Signing vs. effective vs. enforcement date.** A statute may be signed in one year, take effect the next, and be enforced only once an agency issues rules. Date treatment to when behavior could actually respond; show the others as robustness.
 - **Who is bound and who is exempt.** Grandfather clauses, small-firm carve-outs, and phase-ins mean the "treated" group is narrower than the jurisdiction; mis-coding exemptions attenuates the estimate.

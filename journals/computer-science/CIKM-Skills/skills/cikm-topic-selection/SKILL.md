@@ -82,7 +82,7 @@ indexing, recommendation, query, corpus, metadata, provenance — because the pa
 *about* information and knowledge objects. If the underlined terms are instead
 "architecture, layers, loss, benchmark, SOTA," the paper is currently written as a
 model paper that happens to touch information data, and either the framing or the
-venue should change. This check costs five minutes and predicts the most common
+venue should change. This check costs five minutes and predicts a common
 CIKM review complaint: "unclear what this offers the information-management
 community specifically."
 

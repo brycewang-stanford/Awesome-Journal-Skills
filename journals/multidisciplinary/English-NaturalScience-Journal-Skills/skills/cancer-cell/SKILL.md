@@ -16,7 +16,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - The author names Cancer Cell as the target venue.
 - A mechanistic cancer study asks whether its translational framing and evidence depth meet the bar.
 - A manuscript sits between Cancer Cell and Cancer Discovery, Nature Cancer, or Cell and the author needs to differentiate.
-- The author needs Cancer Cell's most common desk-reject patterns and credible re-routing options.
+- The author needs common desk-reject patterns at Cancer Cell and credible re-routing options.
 
 ## Scope & topic fit
 

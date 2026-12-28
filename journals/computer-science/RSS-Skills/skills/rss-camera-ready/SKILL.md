@@ -57,7 +57,7 @@ slice — the preparation bar is accordingly higher:
    problem matters outside your niche, before any method detail.
 2. Show real footage early; a single uncut clip buys more belief than an
    architecture diagram.
-3. Rehearse the failure question — "when does it break?" is the most common
+3. Rehearse the failure question — "when does it break?" is a common
    single-track question, and your failure table is the prepared answer.
 4. The 2027 presentation format is not published (checked 2026-12-27). In 2026 every paper
    gave a four-minute plenary talk plus a poster; prepare the poster to carry the trial evidence the talk compresses away.

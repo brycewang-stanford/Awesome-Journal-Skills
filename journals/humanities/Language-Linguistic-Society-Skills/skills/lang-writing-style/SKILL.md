@@ -65,7 +65,7 @@ conform strictly. Put first-round effort into clarity and completeness, then con
 ## Calibration (Language voice, hedged)
 
 Reflects *Language*'s house and readership, not universal rules; confirm wording on the Style Sheet.
-The most common avoidable style failure is prose that assumes the reader already lives inside your
+A common avoidable style failure is prose that assumes the reader already lives inside your
 formalism — a general reader bounces off undefined notation. The second is mis-applied citation style
 (APA/Chicago instead of the LSA Journals Style Sheet). Illustrative: a Minimalist syntax paper opens
 with three pages of framework machinery before any data; the fix leads with the descriptive

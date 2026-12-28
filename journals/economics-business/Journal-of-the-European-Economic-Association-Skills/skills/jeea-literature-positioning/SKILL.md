@@ -22,7 +22,7 @@ JEEA is a **general-interest** journal, so positioning must convince a broad rea
 - **Name the delta.** Finish the sentence "Relative to [closest paper], we are the first to show that …" with something a referee cannot already point to.
 - **Separate three kinds of novelty:** (i) a new **question/answer**, (ii) a new **identification** of an old question, (iii) a new **theoretical result/mechanism**. JEEA rewards (i) and (iii) most; (ii) must be paired with a substantive payoff.
 - **Travel test.** State why the contribution matters beyond the immediate literature — the general-interest lesson — so the paper is not "one more entry" in a niche.
-- **Credit honestly.** Acknowledge what close papers got right; over-claiming against them is the single most common referee complaint.
+- **Credit honestly.** Acknowledge what close papers got right; over-claiming against them is a common referee complaint.
 
 ## Contribution paragraph template
 

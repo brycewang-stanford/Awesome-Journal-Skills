@@ -8,7 +8,7 @@ description: Use when responding to a revise-and-resubmit or referee report for 
 ## When to trigger
 
 - An R&R or rejection arrived and you must decide what to concede, contest, or re-run
-- A referee asks for a **new treatment or more sessions** — the costliest and most common ExpEcon request
+- A referee asks for a **new treatment or more sessions** — the costliest request to answer
 - A reviewer raised a **deception** or **power/inference-unit** concern that could be decisive
 - Two referees disagree, or the two editors' priorities differ, and you need a coherent plan
 

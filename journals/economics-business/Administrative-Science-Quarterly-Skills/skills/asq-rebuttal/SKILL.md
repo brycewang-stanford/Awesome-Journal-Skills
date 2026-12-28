@@ -31,7 +31,7 @@ ASQ's review is developmental — treat reviewers as collaborators who took the 
 
 - **Reviewers disagree:** state both positions, explain your resolution, and let the editor see you reasoned it through. Do not silently side with one and ignore the other.
 - **A request would harm the paper:** explain *why* (theoretical or evidentiary cost), propose an alternative that meets the underlying concern, and defer to the editor.
-- **"Deepen the contribution":** this is the most common ASQ ask — show concretely how the theory is now sharper, the surprise clearer, the mechanism more specified. Mechanical additions alone will not satisfy it.
+- **"Deepen the contribution":** this is a common ASQ ask — show concretely how the theory is now sharper, the surprise clearer, the mechanism more specified. Mechanical additions alone will not satisfy it.
 - **Out-of-scope requests:** politely note scope and, if useful, flag them as future work.
 
 ## Tone and craft

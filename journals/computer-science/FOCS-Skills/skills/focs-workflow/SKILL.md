@@ -82,7 +82,7 @@ phase. Practical coordination rules:
 | HotCRP metadata, conflicts, topics | Corresponding author | T-3 days |
 | arXiv/ECCC full version | Lead author | At or shortly after submission |
 
-The most common workflow failure at this venue is not missing the deadline —
+A common workflow failure at this venue is not missing the deadline —
 it is arriving at T-2 weeks with proofs done and the ten-page front unwritten,
 because the team treated FOCS like a journal where the whole manuscript is
 read. Guard the T-5-week milestone above all others.

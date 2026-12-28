@@ -50,7 +50,7 @@ description: Use when converting a reference list to Science (AAAS) numbered sty
 
 ## Why the continuous-numbering rule bites at Science specifically
 
-Most general journals keep main-text and supplement references separate. Science's heavy reliance on Supplementary Materials means the SM often carries the bulk of the citations, and the house convention threads them into **one** consecutively numbered list (the SM continues the count from the main text). A reference first cited in fig. S7's legend gets the next free number, not a parallel "S" series. This is the single most common style defect when a manuscript is ported from a Nature-style or author–date template, because those tools renumber the SM independently. Confirm the exact current convention against the author guidelines, but build the list as one stream.
+Most general journals keep main-text and supplement references separate. Science's heavy reliance on Supplementary Materials means the SM often carries the bulk of the citations, and the house convention threads them into **one** consecutively numbered list (the SM continues the count from the main text). A reference first cited in fig. S7's legend gets the next free number, not a parallel "S" series. This is a common style defect when a manuscript is ported from a Nature-style or author–date template, because those tools renumber the SM independently. Confirm the exact current convention against the author guidelines, but build the list as one stream.
 
 ## Worked micro-example (illustrative)
 

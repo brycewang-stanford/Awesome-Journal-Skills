@@ -5,8 +5,8 @@ description: Use when running the final pre-submission preflight for the Journal
 
 # Submission Preflight (joc-submission)
 
-The last check before pressing submit on **Manuscript Central**. JoC is **double-anonymous**, so the
-single most common avoidable failure is an under-anonymized main document or supplement. Verify
+The last check before pressing submit on **Manuscript Central**. JoC is **double-anonymous**, so a
+common avoidable failure is an under-anonymized main document or supplement. Verify
 volatile specifics on the official page before relying on them.
 
 ## When to trigger

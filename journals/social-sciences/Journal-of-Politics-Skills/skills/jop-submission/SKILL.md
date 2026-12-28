@@ -131,7 +131,7 @@ bibliography is trimmed, and footnotes fold into the text, bringing it to 34 pag
 
 - *"Over the page budget."* Never shrink font or spacing; move robustness and derivations to the appendix
   and trim the bibliography to works you engage.
-- *"Anonymity is compromised."* The most common leak is PDF document properties, not the text — strip
+- *"Anonymity is compromised."* A common leak is PDF document properties, not the text — strip
   metadata and keep the title page a separate file.
 - *"Confirm fee / OA terms."* Fee and open-access policies can change; confirm against the journal's
   current submission guidelines and Editorial Manager screen rather than assuming.

@@ -15,7 +15,7 @@ description: Use when understanding how Journal of the Academy of Marketing Scie
 ## How JAMS review works
 
 - **Double-anonymized.** Authors and reviewers are concealed from each other; keep every round anonymized, including revised files and any preregistration links.
-- **Developmental philosophy.** JAMS, like the AMS journals, runs a **developmental review** — area editors and reviewers aim to improve promising papers across rounds, not merely gatekeep. A well-run R&R is the realistic best case; first-round acceptance is essentially unheard of.
+- **Developmental philosophy.** JAMS, like the AMS journals, runs a **developmental review** — area editors and reviewers aim to improve promising papers across rounds, not merely gatekeep. A well-run R&R is the realistic goal for a first round; do not count on immediate acceptance.
 - **Decision structure.** Manuscripts are handled by an **Area Editor** under the Co-Editors-in-Chief (Stephanie M. Noble and Charles H. Noble, University of Tennessee, named as current editors on the AMS page, re-verified 2026-12-27; their term began on June 1, 2024; re-check the masthead before submission). Your keyword/area choices in Editorial Manager influence routing, so choose them to reach the right editor and reviewers.
 - **What reviewers weigh.** The Instructions for Authors judge a paper on its contribution to "the science **and/or** practice of marketing", with fundamentally new insights, conceptual rigor and, for empirical work, methodological rigor as minimum criteria. In practice prepare for questions on both (1) the **theoretical contribution** and (2) the **managerial contribution** — what a decision maker should do. Expect probes on construct validity / CMV (survey), endogeneity / identification (secondary data), mechanism and power (experiments), and on whether the contribution is more than a new-context replication.
 - **Integrity.** Springer plagiarism screening; no concurrent submission; research-data and ethics policies apply.
@@ -26,7 +26,7 @@ description: Use when understanding how Journal of the Academy of Marketing Scie
 |---|---|
 | Desk reject | Out of scope, or no new insight on a substantive marketing issue |
 | Reject (after review) | Theoretical or managerial contribution, or identification/validity, judged insufficient |
-| Major revision (R&R) | Promising core; substantial work required (often multi-round) |
+| Major revision (R&R) | Promising core; substantial work required (may take several rounds) |
 | Minor revision | Contribution sound; targeted fixes |
 | Conditional acceptance | Final checks — the data availability statement (already due with the submission) is accurate, and any deposit you promised is live; AMS strongly encourages deposit but does not require it |
 
@@ -40,7 +40,7 @@ description: Use when understanding how Journal of the Academy of Marketing Scie
 
 ## Calibrate expectations before you submit
 
-- **First-round R&R, not acceptance, is the goal.** JAMS's developmental review means most successful papers go through two or more revision rounds; budget months, not weeks, between rounds.
+- **First-round R&R, not acceptance, is the goal.** Plan for more than one revision round, and budget months, not weeks, between rounds (this pack's advice; JAMS publishes no figures on rounds).
 - **Desk-reject risk is highest on scope and relevance.** A paper that is narrow, modeling-first, or purely consumer-psychology is at most risk (this pack's judgement) — fix fit (`jams-topic-selection`) before submitting.
 - **Reviewer continuity matters.** The same reviewers usually see your revision, so a response that visibly addresses *their* concern (not a generic improvement) is what advances the paper.
 - **Routing is partly in your hands.** Keyword and area-of-interest choices in Editorial Manager steer the manuscript toward an area editor whose domain matches the paper; a mismatch slows the process and risks an unsympathetic read.

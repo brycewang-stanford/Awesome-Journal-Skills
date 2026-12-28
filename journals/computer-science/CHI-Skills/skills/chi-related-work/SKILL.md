@@ -25,7 +25,7 @@ around October 25).
 | Feeder disciplines | Psychology, sociology, design, communication, health, ML — wherever your constructs come from | The reviewer trained in that discipline |
 | Domain/application literature | The practice context you study (education, accessibility, health...) | The reviewer who lives in that context |
 
-The feeder-discipline lane is CHI-distinctive and the most common hole: a paper
+The feeder-discipline lane is CHI-distinctive and a common hole: a paper
 measuring "trust" that cites no trust literature outside HCI, or one deploying
 thematic analysis citing only its HCI users, reads as unserious to exactly the
 reviewer the descriptor matching recruited to check it.

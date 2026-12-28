@@ -14,7 +14,7 @@ description: "Use when the contribution of an American Economic Journal: Microec
 
 ## Positioning a theory result
 
-For a theory-first journal, positioning is **theorem-relative**: identify the **closest existing result** and state precisely the **delta** — what your model relaxes, generalizes, characterizes, or overturns. Vague "we contribute to the literature on X" framing is the most common avoidable weakness. AEJ: Micro referees are subject-matter experts; they know the nearest theorem and will measure your delta against it.
+For a theory-first journal, positioning is **theorem-relative**: identify the **closest existing result** and state precisely the **delta** — what your model relaxes, generalizes, characterizes, or overturns. Vague "we contribute to the literature on X" framing is a common avoidable weakness. AEJ: Micro referees are subject-matter experts; they know the nearest theorem and will measure your delta against it.
 
 ### How to find and state the delta
 1. **Name the closest result**, not a vague body of work: "Closest is [Author, Year], who shows P under assumptions A. We…"

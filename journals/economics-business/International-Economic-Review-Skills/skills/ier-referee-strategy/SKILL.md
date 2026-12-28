@@ -14,7 +14,7 @@ description: Use when anticipating referee objections before submitting an Inter
 
 ## How IER referees read
 
-An IER referee is usually a rigor-minded economist who reads for **whether the contribution is correct, general, and tightly linked to its evidence**. Unlike a top-5 referee, they are not primarily asking "is this important enough"; they are asking "is this right, and does it teach a general lesson." The most common reasons an IER paper stalls are: an undefended load-bearing assumption, identification that is "calibration in disguise," a headline number that moves under a reasonable perturbation, or a proof that is not airtight. Pre-empt by archetype:
+An IER referee is usually a rigor-minded economist who reads for **whether the contribution is correct, general, and tightly linked to its evidence**. Unlike a top-5 referee, they are not primarily asking "is this important enough"; they are asking "is this right, and does it teach a general lesson." Common reasons an IER paper stalls are: an undefended load-bearing assumption, identification that is "calibration in disguise," a headline number that moves under a reasonable perturbation, or a proof that is not airtight. Pre-empt by archetype:
 
 | Archetype | The objection that sinks it | Pre-empt by |
 |-----------|-----------------------------|-------------|
@@ -34,7 +34,7 @@ An IER referee is usually a rigor-minded economist who reads for **whether the c
 
 ### Calibrating expectations for an IER review
 
-IER's review is rigor-gated, so the realistic outcomes skew toward "revise to make it correct and general" rather than "reject because not important enough." The desk filter is the first hurdle — the editor decides whether the paper is general-interest enough for IER or belongs at a field journal / an Econometric Society outlet, which is why the cover letter's general-interest framing matters so much. Past the desk, expect referees to drill on the single load-bearing assumption and the identification; a paper that pre-empts those two cleanly converts to an R&R far more often than one that is broad but loose. The Penn IER pages publish no review times or desk-reject rates (read 2026-12-27) — do not promise the user a timeline.
+IER's review is rigor-gated, so the realistic outcomes skew toward "revise to make it correct and general" rather than "reject because not important enough." The desk filter is the first hurdle — the editor decides whether the paper is general-interest enough for IER or belongs at a field journal / an Econometric Society outlet, which is why the cover letter's general-interest framing matters so much. Past the desk, expect referees to drill on the single load-bearing assumption and the identification. Settle those two before you broaden the paper. The Penn IER pages publish no review times or desk-reject rates (read 2026-12-27) — do not promise the user a timeline.
 
 ### Worked example (illustrative)
 
@@ -69,7 +69,7 @@ A defense placed in an appendix the referee never opens is no defense. For each 
 ### Branch-specific soft spots to audit before submitting
 
 - **Theory:** is any key result proved only for a convenient functional form? Is uniqueness asserted? Those are the first things a theory referee probes.
-- **Structural:** can a reader see what identifies each parameter, and is the counterfactual's policy-invariance argued? "Calibration in disguise" is the modal structural reject.
+- **Structural:** can a reader see what identifies each parameter, and is the counterfactual's policy-invariance argued? "Calibration in disguise" is the objection to expect.
 - **Method:** is there a head-to-head against the incumbent estimator with finite-sample evidence? Asymptotics alone rarely satisfy.
 - **Applied:** is the design modern (no naive staggered TWFE), and does the answer speak to a general mechanism rather than one institution?
 

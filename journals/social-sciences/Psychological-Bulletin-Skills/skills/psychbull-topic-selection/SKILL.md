@@ -54,7 +54,7 @@ chooses the synthesis type; it does not draft content.
 
 ## Fit screening as a referee would apply it
 
-At the APA's flagship review journal, the most common early death is a topic that is not actually a
+At the APA's flagship review journal, a common early death is a topic that is not actually a
 research synthesis, or one with too little to synthesize. The fit bar reviewers apply:
 
 | Fit dimension | Review-worthy at this venue | Off-fit / desk-reject trigger |

@@ -52,7 +52,7 @@ skill is about reaching the field and respecting the format — not about genera
 
 JoC is the International Communication Association's flagship at Oxford University Press, so the
 desk editor reads the opening pages as a generalist and asks one question fast: does this advance
-**communication theory** in a way the whole field can use? The table below maps the most common
+**communication theory** in a way the whole field can use? The table below maps common
 prose-level failure signals to what a JoC handling editor infers and the venue-specific fix.
 
 | Prose signal the editor sees | What it reads as at JoC | Field-wide fix |

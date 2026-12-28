@@ -111,7 +111,7 @@ the real organization/account, add the actual license, tag the release that
 matches the camera-ready numbers, and archive a snapshot (e.g., a DOI-issuing
 archive) so the URL in the ACM DL version outlives your CI. Update the README's
 claim-to-script table against final camera-ready table numbers - drift between
-repo and proceedings is the most common post-publication complaint.
+repo and proceedings is a common post-publication complaint.
 
 One more conversion detail: if the paper used the public-benchmark-mirror
 rung, keep both pipelines in the public repo permanently - the mirror is what

@@ -33,7 +33,7 @@ JEEM referees are environmental and resource economists; they read the literatur
 
 ## The "incremental green replication" trap
 
-The most common reason a competent JEEM paper is rejected on contribution is that it reads as a known design re-run on a new environmental dataset: another hedonic on another amenity, another DiD on another regulation, another contingent valuation of another good. The data being new is not a contribution. To escape the trap, the positioning must point to something the prior literature got *wrong* or *could not do* — a bias the new variation corrects, a margin (adaptation, leakage, general equilibrium) the prior partial analysis missed, a welfare quantity never before identified. If you cannot name what your paper fixes, the contribution is not yet there.
+A common reason a competent JEEM paper is rejected on contribution is that it reads as a known design re-run on a new environmental dataset: another hedonic on another amenity, another DiD on another regulation, another contingent valuation of another good. The data being new is not a contribution. To escape the trap, the positioning must point to something the prior literature got *wrong* or *could not do* — a bias the new variation corrects, a margin (adaptation, leakage, general equilibrium) the prior partial analysis missed, a welfare quantity never before identified. If you cannot name what your paper fixes, the contribution is not yet there.
 
 ## How to build the positioning
 

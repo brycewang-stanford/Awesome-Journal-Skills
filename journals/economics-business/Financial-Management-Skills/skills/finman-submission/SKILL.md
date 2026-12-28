@@ -54,7 +54,7 @@ The submission path is two-stage and trips up first-time FM authors who expect a
 2. **Pay the fee** at the FMA step, choosing the correct tier; note that the nonmember tiers bundle a one-year membership for the submitting author.
 3. **Move on to Wiley's submission system** (Research Exchange for new manuscripts), where you upload the manuscript files and metadata.
 4. **Confirm the manuscript and files arrived in the Wiley system** — the two-stage handoff is where uploads occasionally fail silently.
-Skipping the FMA form and trying to go straight to the Wiley system is the most common process error.
+Skipping the FMA form and trying to go straight to the Wiley system is a common process error.
 
 ## Automated preflight (run this first)
 
@@ -91,7 +91,7 @@ it lists as *not checked* still needs the manual items below.
 Set the author's expectations so the wait is read correctly:
 
 - **Fast clock.** The editors target a **median 6–8 week turnaround including desk rejections**, so silence past a couple of months is unusual — but median is not maximum.
-- **Desk-reject is common and quick.** With 300+ submissions a year and sub-10% acceptance, a fit/interest desk-reject can come within days; the explanatory note tells you whether to re-target (fit) or revise (execution).
+- **A desk-reject can come quickly.** The 6–8 week median includes desk rejections, so a fit/interest rejection may arrive well before that (the official pages read give no acceptance rate); the explanatory note tells you whether to re-target (fit) or revise (execution).
 - **Feedback on every submission.** FM commits to explanatory feedback even on rejections — treat it as a free referee read before spending a second fee elsewhere.
 - **The fee is per submission.** A rejection means a new fee on resubmission (and the nonmember tiers already bundled a year of membership), so use the feedback before re-engaging.
 

@@ -15,7 +15,7 @@ description: Use when a Journal of Economic Geography (JEG) decision letter arri
 
 ## Read the panel before you write a word
 
-At JEG expect reports that may come from **both communities** (the journal publishes no pairing rule), and the most common rebuttal failure is answering the referee you understand and brushing off the other. Before drafting, classify every comment by where it comes from and what it really wants:
+At JEG expect reports that may come from **both communities** (the journal publishes no pairing rule), and a common rebuttal failure is answering the referee you understand and brushing off the other. Before drafting, classify every comment by where it comes from and what it really wants:
 
 | Comment type | Likely source | What it actually demands |
 |--------------|---------------|--------------------------|

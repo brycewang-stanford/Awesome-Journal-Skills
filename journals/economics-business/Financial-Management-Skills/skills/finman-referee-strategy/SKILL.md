@@ -14,7 +14,7 @@ description: Use when pre-empting the objections a Financial Management (FM) ref
 
 ## How FM referees read a paper
 
-An FM referee is an applied-finance academic evaluating against the journal's five criteria — **originality, rigor, timeliness, practical relevance, quality** — and against the brand of papers "people actually read." With **300+ submissions a year and a sub-10% acceptance rate**, the default disposition is rejection, and the fastest paths to it are: *not interesting enough for a general audience*, *belongs in a specialist journal*, *identification not credible*, or *no clear so-what*. Notably, because FM **under-weights trivial robustness**, "you didn't run check X" is rarely fatal unless X addresses a real alternative explanation — so do not over-insure against busywork objections; insure against the four that actually sink papers here. The editors aim for a **median 6–8 week turnaround**, so reports tend to be focused; a paper that telegraphs its contribution and pre-empts the live concerns reads as ready.
+An FM referee is an applied-finance academic evaluating against the journal's five criteria — **originality, rigor, timeliness, practical relevance, quality** — and against the brand of papers "people actually read." In this pack's reading, the fastest paths to rejection are: *not interesting enough for a general audience*, *belongs in a specialist journal*, *identification not credible*, or *no clear so-what*. Notably, because FM **under-weights trivial robustness**, "you didn't run check X" is rarely fatal unless X addresses a real alternative explanation — so do not over-insure against busywork objections; insure against the four that actually sink papers here. The editors aim for a **median 6–8 week turnaround**, so reports tend to be focused; a paper that telegraphs its contribution and pre-empts the live concerns reads as ready.
 
 ## Red-team the four FM-fatal objections
 
@@ -65,7 +65,7 @@ A cover letter that argues with imagined referees, rather than framing the value
 
 FM advertises a **median 6–8 week turnaround including desk rejections**, and the editors commit to explanatory feedback on every submission. Two strategic implications:
 
-- **Desk-reject risk is real and quick.** A paper that does not pass the interest/fit screen on the first page can be returned in days. Front-load the contribution and the general-interest hook so a co-editor skimming the intro sees the value immediately.
+- **A desk-reject can come quickly.** A paper that does not pass the interest/fit screen on the first page may be returned without review. Front-load the contribution and the general-interest hook so a co-editor skimming the intro sees the value immediately.
 - **Reports are focused, not exhaustive.** A short, fast review tends to zero in on the one or two things that would sink the paper. Pre-empting the four fatal objections matters more than covering every conceivable minor point — and means you should not pad the paper trying to anticipate trivial requests.
 - **Feedback even on rejection is usable.** If desk-rejected, the explanatory note is a free read on whether the problem is fit (re-target) or execution (revise) before you spend a second fee.
 

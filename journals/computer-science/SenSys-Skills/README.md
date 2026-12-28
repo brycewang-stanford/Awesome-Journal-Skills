@@ -169,7 +169,7 @@ the live pages.
   naming anyone for a later edition.
 - New exemplars must pass the venue-verification recipe at the end of
   [`resources/exemplars/library.md`](resources/exemplars/library.md); the sensing canon's most
-  famous papers are the most frequently misfiled across MobiCom, NSDI, and IPSN.
+  famous papers are easy to misfile across MobiCom, NSDI, and IPSN.
 
 ## License
 

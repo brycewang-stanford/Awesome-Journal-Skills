@@ -14,8 +14,8 @@ project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - **The matcher knows what 125 Chinese journals publish.** Their subject vocabularies come from 47,455
   article titles read from the journals' issue lists, or from a public literature platform where a site
   could not be read (`tools/site_topics.py`). On 625 held-out Chinese titles the true journal is in the
-  top 10 for 55.5%; on the packs' prose alone it was 27.7%. English results did not move by more than
-  0.5 points.
+  top 10 for 55.2%; on the packs' prose alone it is 27.5%. English results moved by less than 1.5 points
+  (`eval/RESULTS.md`).
 - **近年选题 in 125 Chinese journal guides**: four to six subjects each journal has printed lately, counted
   from titles, with examples, the source page, the years covered and the years missing.
 - **Submission requirements on the website.** The page of each of the 293 venues with a full pack now
@@ -33,6 +33,9 @@ project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   without spaces, and says so when the text layer of a PDF is damaged. Results on the English benchmark
   are the same (45 of 47).
 - **37 packs have a Chinese README written in Chinese.** The old ones were a template half in English.
+- **33 economics and management packs have their own README, worked example and tool list.** The old ones
+  were one template with the journal's name filled in. The new worked examples are invented papers, marked
+  as such, whose arithmetic and design were refereed by a second reader.
 - **37 one-page conference guides have shorter skill names**, such as `ieee-icassp` for
   `ieee-international-conference-on-acoustics-speech-and-signal-processing`. Agents such as Codex drop
   a skill whose name is over 64 characters. Website addresses are unchanged.
@@ -49,6 +52,9 @@ project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   a listed subject that no recent title touches. The evidence is in the titles counted above.
 - 236 venues of the bundles have the discipline they belong to: the *American Economic Review* was
   `social-science`, *Nature Communications* `communication`.
+- About 250 statements such as "the single most common reason for rejection" that no source supports now
+  say "a common reason". Statements with official figures behind them, such as CHI's, are unchanged.
+- Preregistration advice names OSF Registries, which stay open; OSF projects take no new entries.
 - Install commands that name a folder (`marketplace add ./…`, `--plugin-dir ./…`) and commands that run
   `check_repro_package.py` use the paths of the `journals/` layout and of an installed pack.
 - Links from one pack to another work after an install: they point to GitHub.

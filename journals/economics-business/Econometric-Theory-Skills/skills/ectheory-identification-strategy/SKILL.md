@@ -15,7 +15,7 @@ description: Use when the assumptions, regularity conditions, and asymptotic res
 ## The ET rigor bar (theory journal — adapt "identification" accordingly)
 
 At ET the analogue of an "identification strategy" is a **complete, defensible assumption set plus a
-correct, general proof**. The most common ET referee objection is an unstated or implausibly strong
+correct, general proof**. A common ET referee objection is an unstated or implausibly strong
 regularity condition. Treat the assumption-result-proof triple as the spine:
 
 1. **Assumptions.** State each one explicitly and minimally. For every assumption ask: is it
@@ -64,7 +64,7 @@ regularity condition. Treat the assumption-result-proof triple as the spine:
 
 ## The assumption-audit table ET referees run first
 
-The single most common Econometric Theory objection is that a regularity condition is too strong or not
+A common Econometric Theory objection is that a regularity condition is too strong or not
 primitive. Audit each assumption against the columns below before drafting theorems.
 
 | Assumption | Primitive or high-level? | Necessary or convenience? | Holds in a leading example? |

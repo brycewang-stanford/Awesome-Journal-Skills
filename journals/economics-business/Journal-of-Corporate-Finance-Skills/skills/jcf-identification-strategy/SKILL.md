@@ -53,7 +53,7 @@ Hypothetical, numbers illustrative: a paper claims staggered anti-takeover statu
 
 ## Selection-into-treatment: the paragraph referees look for
 
-Every JCF design with treated firms needs one explicit paragraph: who became treated, why, and what that implies. Cover (a) the institutional reason treatment landed where it did, (b) a pre-treatment covariate comparison or trends table, (c) the direction of bias if a selection story survives, and (d) why the estimate is then a lower or upper bound. Omitting this paragraph is among the most common reasons an otherwise clean JCF design draws a second-round identification objection.
+Every JCF design with treated firms needs one explicit paragraph: who became treated, why, and what that implies. Cover (a) the institutional reason treatment landed where it did, (b) a pre-treatment covariate comparison or trends table, (c) the direction of bias if a selection story survives, and (d) why the estimate is then a lower or upper bound. Omitting this paragraph is among common reasons an otherwise clean JCF design draws a second-round identification objection.
 
 ## Execution bridge (StatsPAI / Stata MCP)
 

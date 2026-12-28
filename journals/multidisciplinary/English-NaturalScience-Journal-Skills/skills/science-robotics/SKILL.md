@@ -16,7 +16,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - The author names Science Robotics or Sci Robot as the target venue.
 - A robotics paper claims broad significance and demonstrated capability and the author is evaluating AAAS tier versus IEEE or Nature-family alternatives.
 - A paper from an adjacent field (materials, biology, medicine) involves a robotic system with field-level significance and needs venue framing.
-- The author wants to identify the most common desk-reject risks for this venue.
+- The author wants to identify common desk-reject risks for this venue.
 
 ## Scope & topic fit
 

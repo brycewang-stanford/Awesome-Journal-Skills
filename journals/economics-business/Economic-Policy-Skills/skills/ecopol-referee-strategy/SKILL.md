@@ -35,7 +35,7 @@ Concretely: **name two plausible real discussants** for your paper (by subfield 
 - **Build an objection ledger:** every anticipated point, its source persona, and your response (fix vs. defend).
 - **Prepare the live answers** to the top objections you choose not to pre-fix — a sentence and, ideally, a backup slide/appendix exhibit.
 - **Make the policy bottom line unmissable** so the policy discussant cannot say "I don't know what to do with this."
-- **Tighten the central magnitude's robustness** — the most common live takedown is "your number isn't stable."
+- **Tighten the central magnitude's robustness** — a common live takedown is "your number isn't stable."
 - **Have the replication package ready** (`ecopol-replication-package`) so a provenance challenge is answerable on the spot.
 
 ## Checklist

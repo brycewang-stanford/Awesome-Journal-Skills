@@ -24,7 +24,7 @@ Decide what *kind* of claim you are making, then design to it:
 | "Here is how people make sense of robots" (qualitative) | A rigorous qualitative method (thematic/grounded), reflexivity, transferable insight — not counts |
 | "This method/measure is valid" (methods) | Psychometric or methodological evidence, not a single-use demo |
 
-A mismatch — e.g., claiming behavior change but measuring only a liking scale — is the most common
+A mismatch — e.g., claiming behavior change but measuring only a liking scale — is a common
 reason an HRI study is judged inadequate.
 
 ## Choose the design deliberately

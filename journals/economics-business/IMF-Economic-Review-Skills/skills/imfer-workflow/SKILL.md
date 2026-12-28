@@ -69,7 +69,7 @@ A user says: "My cross-country panel shows capital-flow controls dampen crisis r
 
 ## Anti-patterns
 
-- Treating IMFER like JIE (pure international trade/finance theory-and-empirics, less policy framing) or JIMF (broader, faster, less selective)
+- Treating IMFER like JIE (pure international trade/finance theory-and-empirics, less policy framing) or JIMF (broader open-economy money and finance)
 - Polishing prose before identification, the model, and robustness are stable
 - Letting the online appendix carry a claim the main text must establish
 - Forgetting the **policy "so what"** — a clean estimate with no IMF-relevant implication reads as the wrong journal

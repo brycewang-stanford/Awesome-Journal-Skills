@@ -43,7 +43,7 @@ International-macro inputs are rarely all-public or all-secret; classify each on
 2. **Separate public from restricted up front.** Write the data-availability statement first; it dictates what ships and what needs access instructions.
 3. **Script the build, do not hand-edit.** Every transformation from raw to analysis dataset must be in code, so a replicator with the restricted input can reconstruct your sample.
 4. **Pin the environment.** International-macro pipelines often span Stata, R, and Python; lock each so results do not drift with package updates.
-5. **Regenerate exhibits from scratch** in a clean environment before submission — the most common failure is a figure that no longer matches the script.
+5. **Regenerate exhibits from scratch** in a clean environment before submission — a common failure is a figure that no longer matches the script.
 6. **Document country and currency conventions** in the codebook; a replicator must know your USD/local, gross/net, deflator choices.
 
 ## Checklist

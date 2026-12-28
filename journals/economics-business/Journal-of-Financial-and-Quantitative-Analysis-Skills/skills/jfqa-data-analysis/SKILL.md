@@ -46,7 +46,7 @@ If the paper is theoretical, lighten this skill: replace empirical estimation wi
 | Overlapping long-horizon returns | Newey-West/Hodrick lags matched to the horizon | non-overlapping subsample check |
 | Generated regressors (betas, fitted values) | bootstrap or an errors-in-variables correction | the uncorrected SEs flagged as such |
 
-An unjustified clustering choice is among the most common JFQA referee complaints; pre-empt it in the table notes, not just the text.
+An unjustified clustering choice is among common JFQA referee complaints; pre-empt it in the table notes, not just the text.
 
 ## Worked pass: a corporate-finance panel (numbers illustrative)
 

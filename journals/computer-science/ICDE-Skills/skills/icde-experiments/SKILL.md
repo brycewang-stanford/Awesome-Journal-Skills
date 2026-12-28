@@ -12,7 +12,7 @@ where a systems paper is won or lost; a builder-heavy committee reads them adver
 
 - Map each performance claim to a **figure, table, or measured crossover** — no orphan claims.
 - Run **tuned baselines**, not straw men. Document the tuning budget you gave each competitor;
-  an untuned baseline is the single most common ICDE reject trigger.
+  an untuned baseline is a common ICDE reject trigger.
 - Prefer **curves over points**: show behavior across scale factors, data sizes, or contention
   levels, not one operating point where you happen to win.
 - Report **throughput and tail latency with variance** — multiple runs, and captions that say

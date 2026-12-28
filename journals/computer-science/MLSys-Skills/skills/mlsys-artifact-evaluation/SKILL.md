@@ -100,7 +100,7 @@ a hidden internet dependency mid-window will not restart with goodwill.
   finite (one month in 2026) and a stuck evaluator is a failed badge.
 - Treat every evaluator failure as a packaging bug to fix and re-push, not a user error
   to explain away; committees typically allow artifact updates during evaluation.
-- Keep one author on call who can debug environment issues; the most common failure
+- Keep one author on call who can debug environment issues; a common failure
   mode is driver/container mismatch on the evaluator's machine, not your code.
 
 ## Why bother

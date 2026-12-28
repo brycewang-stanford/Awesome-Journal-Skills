@@ -45,13 +45,13 @@ show the design actually supports the theoretical claim from `ajs-theory-buildin
 
 ## Match design to claim
 
-The single most common AJS reviewer objection: **the design cannot bear the theoretical claim.** Walk
+A common AJS reviewer objection: **the design cannot bear the theoretical claim.** Walk
 the chain: claim → mechanism → observable implication → the design's leverage on it. If a step is
 weak, tighten the claim or strengthen the design — do not overclaim.
 
 ## Referee-pushback patterns by tradition (the modal AJS objection)
 
-The most common AJS design rejection is "the design cannot bear the theoretical claim." Recurring objections by tradition; confirm method expectations against the journal's current submission guidelines.
+A common AJS design rejection is "the design cannot bear the theoretical claim." Recurring objections by tradition; confirm method expectations against the journal's current submission guidelines.
 
 | Referee writes… | Tradition | The AJS-appropriate fix |
 |-----------------|-----------|------------------------|

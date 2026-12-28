@@ -16,7 +16,7 @@ description: Use when positioning a Journal of the Association for Information S
 
 ## What positioning is for at JAIS
 
-Positioning is not a courtesy survey of prior work; at a theory-forward journal it is where you earn the right to make a contribution. The front end must convince a pluralistic editor of three things in quick succession: that there is a live IS conversation worth advancing, that you know it well enough to move it, and that JAIS is where this move belongs. Everything else in the paper — theory, method, evidence — is read against the stake you set here. Weak positioning is not a stylistic flaw; it is the most common reason a competent paper is desk-rejected for fit.
+Positioning is not a courtesy survey of prior work; at a theory-forward journal it is where you earn the right to make a contribution. The front end must convince a pluralistic editor of three things in quick succession: that there is a live IS conversation worth advancing, that you know it well enough to move it, and that JAIS is where this move belongs. Everything else in the paper — theory, method, evidence — is read against the stake you set here. Weak positioning is not a stylistic flaw; it is a common reason a competent paper is desk-rejected for fit.
 
 ## Position for a pluralistic, theory-forward audience
 

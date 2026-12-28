@@ -17,7 +17,7 @@ description: Use when revising an Academy of Management Annals (Annals) review f
 Annals is read by management and organization scholars across subfields, plus allied audiences (organizational psychology, sociology of organizations). The voice is that of a trusted, fair expert who has read the whole field and is willing to **say what it got right, what it got wrong, and what to do next**. Four qualities define it:
 
 1. **Authoritative.** Confident judgments about what is known, contested, and how good the evidence is. The reader wants the author's *appraisal*, not neutrality-as-evasion — but authority is earned by comprehensiveness and balance, never asserted.
-2. **Has attitude.** This is the Annals signature. The review takes a critical, potentially provocative position grounded in the evidence: it names the field's blind spots, over-studied questions, and conceptual confusions. A balanced, accurate, *positionless* review is the most common stylistic miss.
+2. **Has attitude.** This is the Annals signature. The review takes a critical, potentially provocative position grounded in the evidence: it names the field's blind spots, over-studied questions, and conceptual confusions. A balanced, accurate, *positionless* review is a common stylistic miss.
 3. **Integrative, not descriptive.** Sentences make streams *talk to each other* ("Whereas the X tradition treats … as …, the Y stream implies …"), reorganizing the field rather than touring it stream by stream.
 4. **Agenda-setting.** The review points forward. The payoff is what becomes researchable *after* it — propositions, open questions, a future-research roadmap tied to the framework's empty cells.
 

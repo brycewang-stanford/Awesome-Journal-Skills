@@ -13,7 +13,7 @@ are expected to wear their linguistic scope on the surface.
 
 ## Scope discipline: say which languages, every time
 
-The most common NAACL-bound prose failure is the unscoped universal:
+A common NAACL-bound prose failure is the unscoped universal:
 
 | Draft sentence | What a reviewer writes | Repaired sentence |
 |---|---|---|

@@ -21,7 +21,7 @@ description: Use when you need to understand or set expectations for the Journal
 2. **Desk decision.** Off-fit, atheoretical, or fatally under-designed papers — and reviews/meta-analyses with no organizing framework or no theoretical advance — may be desk-rejected without external review. A clear **theoretical contribution** and an appropriate design are what get a paper past the desk.
 3. **External peer review.** Typically multiple (often two to three) masked reviewers from the focal conversation evaluate the theoretical contribution, design rigor, and analysis. Because JOM covers research methods, expect a **methodologically exacting** reading (CMB, endogeneity, measurement, multilevel modeling, meta-analytic corrections).
 4. **Action editor synthesis.** The action editor weighs the reviews, forms an independent judgment, and writes the decision letter. **The editor's letter — not a vote count — drives the outcome.**
-5. **Decision.** Common outcomes: reject; reject with encouragement to resubmit as new; major revision (R&R); minor revision; (rarely) accept. A first-round acceptance is essentially unheard of.
+5. **Decision.** Common outcomes: reject; reject with encouragement to resubmit as new; major revision (R&R); minor revision; (rarely) accept. Plan for at least one revision; the pack has no official acceptance figures.
 
 ## The Review Issue track
 

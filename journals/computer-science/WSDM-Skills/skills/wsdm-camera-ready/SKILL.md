@@ -48,7 +48,7 @@ Removing `anonymous` from the class options is the trivial part. The real work:
 - The rounded or role-anonymized platform descriptions (see `wsdm-submission`)
   can now be made precise *if* your organization's disclosure review permits it.
   Industry authors: start internal publication approval the day of acceptance -
-  it is the most common cause of missed camera-ready deadlines, not LaTeX.
+  it is a common cause of missed camera-ready deadlines, not LaTeX.
 - Acknowledge funders and colleagues; ACM's authorship policy governs who may be
   listed as an author, and the WSDM 2027 call permits no additions or removals after
   the abstract deadline.

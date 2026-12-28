@@ -3,6 +3,7 @@
 //   node site_search.js <site> '[["type", "qje"], ["kind", "china"], ["offline"], ["online"], ["enter"], ["all"]]'
 "use strict";
 const fs = require("fs");
+const vm = require("vm");
 const [site, steps] = [process.argv[2], JSON.parse(process.argv[3])];
 
 const opened = [];
@@ -52,7 +53,7 @@ globalThis.fetch = async () => {
   return { json: async () => JSON.parse(fs.readFileSync(`${site}/static/venues.json`, "utf8")) };
 };
 
-eval(fs.readFileSync(`${site}/static/app.js`, "utf8"));
+vm.runInThisContext(fs.readFileSync(`${site}/static/app.js`, "utf8"), { filename: "app.js" });
 (async () => {
   const seen = [];
   for (const [step, value] of steps) {

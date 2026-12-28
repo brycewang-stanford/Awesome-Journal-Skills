@@ -32,7 +32,7 @@ interaction, not the hardware on a bench.
 
 ## Implementation prose that earns trust
 
-Vague implementation writing is the most common style failure in UIST rejections.
+Vague implementation writing is a common style failure in UIST rejections.
 Specificity is cheap and convincing:
 
 ```text

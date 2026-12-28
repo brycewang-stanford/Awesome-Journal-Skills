@@ -23,7 +23,7 @@ cites is `ylj-sources-and-bluebook`, and the editorial cycle that triggers sourc
 1. **Existence.** The source is real and retrievable (case in the reporter, statute in the code,
    article in the journal). Dead or invented cites are the gravest source-pull failure.
 2. **Support.** The cited page/section actually says what the sentence claims. The cite-doesn't-support
-   failure is the most common — read the pinpoint, not just the source's headnote.
+   failure is a common one: read the pinpoint, not just the source's headnote.
 3. **Pinpoint.** The cite points to the exact page/section/paragraph relied on, not the source's first
    page.
 4. **Form.** Bluebook form is correct for the source type, with the right signal and consistent short

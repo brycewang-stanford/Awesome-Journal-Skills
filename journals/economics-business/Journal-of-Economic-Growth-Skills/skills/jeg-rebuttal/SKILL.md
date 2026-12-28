@@ -44,7 +44,7 @@ The response letter should show which evidence changed the manuscript, not just 
 
 ## JEG referee objection playbook
 
-Map the objections most common at this journal to their accepted repairs:
+Map common objections to their repairs:
 
 - "Spatial autocorrelation inflates your significance" → recompute Conley SEs at several distance cutoffs, add a spatially correlated placebo distribution, and put both in the revised table notes — not only in the letter.
 - "The exclusion restriction is implausible" → confront each published alternative channel for the instrument, control for those channels directly, and add an over-identification or bounding exercise rather than restating the assumption with more conviction.

@@ -9,7 +9,7 @@ The SenSys resubmission is a **contract**, not a rebuttal debate. Because the tw
 lets a first-deadline reject return at the second deadline **only with a substantive revision and a
 Response to Reviewers**, the response's job is to prove that each concern the reviewers raised
 has been *closed in the revised paper* — most often with a new measurement, not an argument. A
-response that argues instead of measures is the most common way a resubmission fails again.
+response that argues instead of measures is a common way a resubmission fails again.
 
 ## The required form (SenSys 2027 call, re-read 2026-12-27)
 

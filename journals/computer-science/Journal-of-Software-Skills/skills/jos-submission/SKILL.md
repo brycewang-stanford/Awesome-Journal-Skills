@@ -87,7 +87,7 @@ description: 当你要把一篇稿件投向《软件学报》(Journal of Softwar
 - **数据与代码**：如提供可复现材料，须确保其合法可分享（见
   [`jos-reproducibility`](../jos-reproducibility/SKILL.md)）。
 
-## 六、退稿风险自查（初审最常见问题）
+## 六、退稿风险自查（初审常见问题）
 
 - **学科不契合**：偏离软件学科主线且近期目次没有同类论文，或贡献不清——责任编委初审即可退。
 - **贡献单薄**：增量太小、与已有工作区分度低（见 [`jos-related-work`](../jos-related-work/SKILL.md)）。

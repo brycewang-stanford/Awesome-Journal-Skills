@@ -45,7 +45,7 @@ description: Use when running the final pre-submission preflight for an Economet
   implies consent to the journal's **Refine** AI check at conditional acceptance
   ([policy page](https://www.econometricsociety.org/publications/econometrica/editorial-procedures-and-policies), read 2026-12-27).
 - **Experiments and own-data studies (from January 1, 2026):** include full instructions or survey
-  transcripts at initial submission, and upload the **pre-registration** (AEA RCT Registry, AsPredicted, OSF) as a
+  transcripts at initial submission, and upload the **pre-registration** (AEA RCT Registry, AsPredicted, OSF Registries) as a
   separate file. Studies whose data collection began before that date need no pre-registration; ask the Editor for any
   other exemption before submitting.
 - **Disclosure:** every author completes a disclosure form in the submission system.

@@ -6,7 +6,7 @@ description: Use when running the final pre-submission preflight for American An
 # Submission Preflight (amanthro-submission)
 
 The last check before submitting on **Research Exchange** (AA's platform since 15 April 2025). AA review
-is **anonymous**, so the most common avoidable failure is an under-anonymized file. AA accepts
+is **anonymous**, so a common avoidable failure is an under-anonymized file. AA accepts
 **free-format** submissions (you need not perfectly style-conform up front), but ethics, anonymization,
 permissions, and section fit must be right. Verify volatile specifics on the official page before
 relying on them.

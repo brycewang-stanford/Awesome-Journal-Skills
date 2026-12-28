@@ -6,7 +6,7 @@ description: Use when revising an EMNLP draft for the venue's empirical voice â€
 # EMNLP Writing Style
 
 Use this during revision. EMNLP's house voice is that of a careful experimentalist: the
-paper reports what was measured, in prose that never outruns the tables. The most common
+paper reports what was measured, in prose that never outruns the tables. A common
 style failure at this venue is not bad English â€” it is *claim inflation*, where the
 abstract promises "understanding" and the evidence delivers accuracy on four datasets.
 

@@ -47,7 +47,7 @@ preserved under the optimization (ML lens).
 
 ## What decisions actually turn on
 
-- **Workload representativeness** is the most common fatal objection: a system evaluated
+- **Workload representativeness** is a common fatal objection: a system evaluated
   only on microbenchmarks or toy models loses both cultures at once.
 - **Baseline strength**: comparing against an untuned or outdated system is treated as
   invalidating, not just weakening, the result — the field's baselines (serving engines,

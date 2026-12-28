@@ -68,7 +68,7 @@ remain welcome under the track that matches their contribution to language proce
    the project's goals? If not, ask what would push it into the main program
    — usually analysis depth or evaluation breadth — and plan that now.
 5. Verify novelty against the last two \*ACL rounds specifically
-   (see `acl-related-work`); ACL's most common fit failure is a project
+   (see `acl-related-work`); a common fit failure at ACL is a project
    scooped between conception and cycle deadline.
 
 ## Vignette: routing an LLM evaluation project

@@ -50,7 +50,7 @@ article.
 
 ## Desk-reject and referee patterns at the AHR, with the remedy
 
-Because the AHR is the discipline's general-history flagship, the most frequent positioning failures are
+Because the AHR is the discipline's general-history flagship, common positioning failures are
 ones where the intervention is invisible to a historian outside the author's field. The first two rows
 below are common grounds for an early editorial decline; confirm screening specifics against the journal's
 current submission guidelines.

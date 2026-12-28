@@ -50,7 +50,7 @@ DAC is an *engineering* research venue: a beautiful idea with no measured QoR ad
 survives, and a large QoR number with thin novelty gets read as an engineering result, not a
 research contribution. Winning papers pair **a genuinely new mechanism** with **a fair,
 benchmark-grounded QoR gain** (PPA, wirelength, timing slack, coverage, or runtime) over the
-**strongest** prior technique. The most common reject cause is not a broken idea but an
+**strongest** prior technique. A common reject cause is not a broken idea but an
 **unconvincing comparison** — a baseline the reviewer does not accept as state of the art or as
 fairly tuned.
 

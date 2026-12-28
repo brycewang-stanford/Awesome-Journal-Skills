@@ -31,7 +31,7 @@ RP runs a **double-blind** process (re-verified 2026-11-24): with no single Edit
 
 - **Desk reject (scope):** the literature/framing signaled the wrong audience. Re-anchor in innovation studies (→ `respol-topic-selection`, `respol-literature-positioning`) before any other venue.
 - **Desk reject (contribution):** the so-what was not RP-grade. Sharpen the advance (→ `respol-contribution-framing`), or consider a sibling honestly.
-- **Major revision:** the most common path to acceptance. Triage referee points into (a) must-fix identification/construct issues, (b) framing/positioning, (c) discretionary. Plan the analysis before drafting the letter.
+- **Major revision:** a common path to acceptance. Triage referee points into (a) must-fix identification/construct issues, (b) framing/positioning, (c) discretionary. Plan the analysis before drafting the letter.
 - **Minor revision:** mostly exhibits, clarity, and framing — handle with `respol-tables-figures` / `respol-writing-style`.
 - **Research Note pivot:** if the contribution is real but compact, the Note format (~3–5k words, with a justifying cover letter) may fit better than padding a thin full article.
 

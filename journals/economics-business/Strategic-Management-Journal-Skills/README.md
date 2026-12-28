@@ -131,7 +131,7 @@ smj-rebuttal
 | Data               | Usual; qualitative, verbal-theory, and formal work also welcome | Required                           | None                     |
 | Identification bar | Very high (endogeneity central)   | High                               | N/A                      |
 | Contribution test  | Advances **strategy** theory      | Advances management/OB theory      | New theory itself        |
-| Most common reject  | Unaddressed endogeneity; off-strategy contribution | Fit / theory | Insufficient theoretical novelty |
+| Common reject       | Unaddressed endogeneity; off-strategy contribution | Fit / theory | Insufficient theoretical novelty |
 
 ---
 

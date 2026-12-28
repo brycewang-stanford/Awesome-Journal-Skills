@@ -33,7 +33,7 @@ A COLT artifact plan is a verification plan:
   between Lemma 4 and Theorem 1 is the theory equivalent of a failing test.
 - List every external result invoked (concentration inequalities, minimax theorems,
   reductions) with a precise citation including theorem number, and check that your
-  setting satisfies that result's hypotheses — the most common hidden bug.
+  setting satisfies that result's hypotheses — a common hidden bug.
 - Have a coauthor who did not write a proof verify it cold, logging time-to-verify.
   Sections that take a fresh expert more than an hour per page need restructuring
   before a time-pressed referee sees them.

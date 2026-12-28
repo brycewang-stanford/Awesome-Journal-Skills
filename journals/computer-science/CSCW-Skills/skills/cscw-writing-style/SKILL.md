@@ -28,7 +28,7 @@ asserts that the contribution needs it. Practical calibration:
 
 ## The group-level sentence
 
-The single most common style failure at this venue is drift back to the individual
+A common style failure at this venue is drift back to the individual
 user. Audit every claim sentence:
 
 | Drifted (individual) | Anchored (collective) |

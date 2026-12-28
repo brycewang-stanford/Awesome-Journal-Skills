@@ -30,7 +30,7 @@ JDE also runs a permanent **pre-results review / Registered Reports** track: a p
 ## Branch paths
 
 ### RCT / field experiment (the development workhorse)
-- Pre-registered PAP (AEA RCT Registry / OSF); report deviations honestly.
+- Pre-registered PAP (AEA RCT Registry / OSF Registries); report deviations honestly.
 - **Power / MDE** justified at the level of randomization; clustered designs need cluster-level power.
 - Balance table; attrition analysis with **Lee bounds** if differential.
 - **Inference at the unit of randomization** (cluster); few clusters → wild-cluster bootstrap or randomization inference.

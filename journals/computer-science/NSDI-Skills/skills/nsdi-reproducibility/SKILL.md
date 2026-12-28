@@ -98,7 +98,7 @@ has a checklist:
 1. `provenance.json` per experiment, written by the runner script (an hour to
    automate).
 2. Figure Makefile with raw-log inputs (removes an entire class of revision pain).
-3. Baseline config diffs recorded (rebuts the most common reviewer attack).
+3. Baseline config diffs recorded (rebuts a common reviewer attack).
 4. Variance characterization for the two headline results.
 5. Early legal check on trace release — licensing takes longer than deadline gaps.
 

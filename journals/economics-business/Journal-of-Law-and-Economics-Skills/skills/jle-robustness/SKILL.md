@@ -33,7 +33,7 @@ JLE referees — economists who know the institution — probe whether the estim
 2. **One threat → one check.** A robustness table should read "here is the worry, here is the evidence it is not a problem."
 3. **Stress the legal-design choices specifically.** Re-dating the rule, swapping the control jurisdictions, and varying enforcement assumptions are the JLE-characteristic checks a referee who knows the institution will demand.
 4. **Show stability of the point estimate**, not just surviving significance.
-5. **Match inference to the data structure.** With few states/jurisdictions, asymptotic clustered SEs over-reject; report a wild-cluster bootstrap or randomization inference — the single most common JLE robustness failure.
+5. **Match inference to the data structure.** With few states/jurisdictions, asymptotic clustered SEs over-reject; report a wild-cluster bootstrap or randomization inference — a common JLE robustness failure.
 6. **Be honest about where it weakens.** A check that moves the estimate is information; report it and bound the implication.
 7. **Use placebos on uncovered legal areas.** A distinctive and persuasive JLE robustness move is a placebo on an outcome the rule should *not* affect (an uncapped tort alongside a capped one, an unregulated adjacent market) — a null there isolates the legal channel far more credibly than another control regression.
 

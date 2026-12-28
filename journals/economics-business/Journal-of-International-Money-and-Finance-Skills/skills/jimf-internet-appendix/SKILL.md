@@ -28,7 +28,7 @@ The appendix is for material that *supports but does not carry* a main claim. JI
 
 ## Why JIMF referees actually open the appendix
 
-Unlike some journals where the appendix is a courtesy, JIMF referees use it to verify the claims the main text makes economically: the full country-by-country results behind a pooled coefficient, the alternative-measure tables that show the headline is not an artifact, and the variable definitions that confirm you measured what you say. Build it for that reader. The single most common appendix failure is the orphan table — an exhibit with no main-text sentence it supports — which signals the analysis was run but never integrated into the argument. The index at the top is the cure: it forces every appendix item to declare its main-text home.
+Unlike some journals where the appendix is a courtesy, JIMF referees use it to verify the claims the main text makes economically: the full country-by-country results behind a pooled coefficient, the alternative-measure tables that show the headline is not an artifact, and the variable definitions that confirm you measured what you say. Build it for that reader. A common appendix failure is the orphan table — an exhibit with no main-text sentence it supports — which signals the analysis was run but never integrated into the argument. The index at the top is the cure: it forces every appendix item to declare its main-text home.
 
 ## Replication & data policy (Elsevier; verify on the live Guide for Authors)
 

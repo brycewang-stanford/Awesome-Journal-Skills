@@ -26,7 +26,7 @@ shows this arc rebuilt from a benchmark-first draft.
 
 ## Lead with the AI contribution, not the application of a model
 
-The most common re-route signal is a paper that leads with "we apply <model> to <task>." ECAI
+A common re-route signal is a paper that leads with "we apply <model> to <task>." ECAI
 rewards a contribution that **generalizes** — a mechanism, a guarantee, a characterization, an
 understanding — over a single benchmark delta. Apply the **model-swap test**: if you replaced the
 underlying model/solver with another, would a lasting AI lesson remain? If not, the paper may belong

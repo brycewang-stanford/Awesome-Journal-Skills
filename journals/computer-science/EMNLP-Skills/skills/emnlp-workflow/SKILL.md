@@ -125,7 +125,7 @@ after the deadline. Put that on the same calendar as the submission, with a name
 - Annotation started at week 6 delivers labels at week 1 with no time to measure
   agreement — the reviewers will ask for kappa you cannot compute.
 - Skipping baseline reproduction until late converts "our method wins" into "our method
-  wins against a baseline we misconfigured," the most common EMNLP rebuttal disaster.
+  wins against a baseline we misconfigured," a common EMNLP rebuttal disaster.
 - Treating the author-response window as vacation: it is the only synchronous contact with
   reviewers in the entire pipeline.
 - Forgetting that Findings acceptance may carry no presentation slot (EMNLP 2026 had an optional

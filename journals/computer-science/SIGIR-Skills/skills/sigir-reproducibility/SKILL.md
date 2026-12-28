@@ -93,7 +93,7 @@ checkpoints). Plan for the second audience explicitly:
 
 ## Reproducibility as review defense for regular papers
 
-- Close comparisons without variance are the most common SIGIR experimental
+- Close comparisons without variance are a common SIGIR experimental
   criticism; three seeds with mean ± sd is cheap insurance for neural systems.
 - An honest "we could not reproduce baseline X's published number; we report our
   best faithful configuration (details in repo)" reads as strength, not weakness —

@@ -6,7 +6,7 @@ description: Use when running the final pre-submission preflight for the Annals 
 # Submission Preflight (aaag-submission)
 
 The last check before pressing submit on **ScholarOne Manuscripts**. The Annals is **double-anonymous**
-and caps almost everything against the word limit, so the two most common avoidable failures are an
+and caps almost everything against the word limit, so two common avoidable failures are an
 under-anonymized manuscript and an over-length one. Verify volatile specifics on the official pages
 before relying on them (检索于 2026-12-27；以官网为准).
 

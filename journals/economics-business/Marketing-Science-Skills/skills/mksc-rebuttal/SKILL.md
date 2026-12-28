@@ -12,7 +12,7 @@ description: Use when drafting the revision and response letter after a Marketin
 - You must reconcile conflicting reviewer demands for the AE
 - A later-round decision asks you to defend or extend prior changes
 
-> Write the response **after** revising the manuscript and re-running the analysis — it documents changes, not promises. The process is developmental and typically multi-round; resubmit the revised manuscript, response document, and updated replication materials through ScholarOne (mc.manuscriptcentral.com/mksc), keeping the same handling team where possible and the manuscript blinded.
+> Write the response **after** revising the manuscript and re-running the analysis — it documents changes, not promises. The process is developmental and may take several rounds; resubmit the revised manuscript, response document, and updated replication materials through ScholarOne (mc.manuscriptcentral.com/mksc), keeping the same handling team where possible and the manuscript blinded.
 
 ## Response-document structure
 

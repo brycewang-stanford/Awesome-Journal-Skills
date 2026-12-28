@@ -26,7 +26,7 @@ overhead"; it does not support "improves datacenter TCO." The lineage here is th
 venue's own: CACTI 6.0 (MICRO 2007) and McPAT (MICRO 2009) were published *at MICRO*
 precisely because the community polices modeling fidelity.
 
-## Baseline construction — where most rejections start
+## Baseline construction — where a submission is easily lost
 
 - The baseline core must be **configured like a current product**, not a textbook
   default: wide OoO, capable branch predictor, competent multi-stream prefetcher,

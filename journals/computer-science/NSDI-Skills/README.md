@@ -187,7 +187,7 @@ fix it against the live pages.
   co-chairs above were read on 2026-11-24).
 - New exemplars must pass the venue-verification recipe at the end of
   [`resources/exemplars/library.md`](resources/exemplars/library.md); the systems
-  canon's most famous papers are the most frequently misfiled.
+  canon's most famous papers are easy to misfile.
 
 ## License
 

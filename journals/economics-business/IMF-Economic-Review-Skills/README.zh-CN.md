@@ -29,7 +29,7 @@
 | 期刊 | 它的重心 | IMFER 的不同 |
 |------|----------|--------------|
 | Journal of International Economics | 国际贸易和国际金融，方法前沿，较少谈政策 | 政策含义要摆在前面 |
-| Journal of International Money and Finance（JIMF） | 开放经济的货币与金融，范围宽，门槛低一些 | 更挑稿，也更看重政策 |
+| Journal of International Money and Finance（JIMF） | 开放经济的货币与金融，范围宽 | 更看重结论对政策的含义 |
 | Journal of Money, Credit and Banking（JMCB） | 货币经济学，常以封闭经济为对象 | 必须有国际或开放经济这一层 |
 | Economic Policy | 偏欧洲的政策经济学，只发约稿 | 接受自由投稿，读者是全球的国际机构和央行 |
 | AEJ: Macroeconomics | 一般宏观，只谈美国的题目也常见 | 要有国际维度，还要有政策用处 |

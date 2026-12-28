@@ -20,7 +20,7 @@ on workloads, datasets, and scales a skeptic would accept, against baselines a s
   corpora), not a single toy input. Say how the workload was derived.
 - **Choose fair, tuned baselines,** including the strongest current technique and a
   simple-but-reasonable alternative, configured with a documented, equal budget. An untuned baseline
-  is the most common EDBT reviewer objection.
+  is a common EDBT reviewer objection.
 - **Measure honestly:** report variance across repeated runs, warm/cold state, the metric definition,
   and the hardware/cluster configuration. State what you controlled and what you did not.
 - **Cover the regimes:** where the technique helps, where it is neutral, and its overhead or failure

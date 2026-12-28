@@ -36,7 +36,7 @@ review as a compliance demand, not an opinion to debate.
 |---|---|---|
 | Threat model unrealistic | Reviewer rejects the attacker capabilities | Defend with deployment evidence, or narrow the claim explicitly |
 | Ethics gap / disclosure question | Compliance flag, possibly chair-visible | Answer completely; state disclosure timeline and vendor contact status |
-| Evaluation missing an adaptive attacker | Defense papers' most common kill | Present the adaptive experiment if it exists; if not, narrow the claim and state the limitation, since shepherding covers text changes, not new experiments |
+| Evaluation missing an adaptive attacker | A defense paper can fail on this alone | Present the adaptive experiment if it exists; if not, narrow the claim and state the limitation, since shepherding covers text changes, not new experiments |
 | Overlap with concurrent work | Cycle collision, common with two cycles/year | Date the overlap, differentiate mechanism and evidence |
 | "Measurement may be artifact of vantage point" | Methodology doubt | Show cross-vantage or cross-time consistency numbers |
 

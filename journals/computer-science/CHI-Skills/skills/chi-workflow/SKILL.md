@@ -53,7 +53,7 @@ The revise-and-resubmit window cannot be extended, so buy time before it opens:
 Before round-1 results arrive (October):
 [ ] Keep the study environment alive — do not archive the analysis pipeline,
     delete participant contact channels, or let IRB approval lapse; a small
-    follow-up analysis is the most common revision request you can predict.
+    follow-up analysis is a common revision request you can predict.
 [ ] Pre-agree author availability for the four weeks around Nov-Dec.
 [ ] Set up the tracked-changes toolchain now (latexdiff or Word tracking)
     so day 1 of the window is spent revising, not configuring.

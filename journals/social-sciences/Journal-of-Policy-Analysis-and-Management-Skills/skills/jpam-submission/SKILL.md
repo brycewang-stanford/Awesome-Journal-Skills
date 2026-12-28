@@ -6,7 +6,7 @@ description: Use when running the final pre-submission preflight for the Journal
 # Submission Preflight (jpam-submission)
 
 The last check before pressing submit through **Wiley Authors**. JPAM is
-**double-blind**, so the most common avoidable failure is an under-anonymized manuscript — and unlike most journals, JPAM
+**double-blind**, so a common avoidable failure is an under-anonymized manuscript — and unlike most journals, JPAM
 requires **APPAM membership or a paid submission fee** before a paper is considered. Verify volatile
 specifics on the official author page before relying on them (检索于 2026-12-27；以官网为准). As of
 **2026-12-27**, **Erdal Tekin** (American University) is the sitting Editor-in-Chief and the fee

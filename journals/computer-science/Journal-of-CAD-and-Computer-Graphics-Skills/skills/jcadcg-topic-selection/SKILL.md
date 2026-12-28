@@ -8,7 +8,7 @@ description: 在为《计算机辅助设计与图形学学报》(Journal of Comp
 在为《计算机辅助设计与图形学学报》(Journal of Computer-Aided Design & Computer Graphics,
 JCAD&CG) 动笔前，先用本技能确认选题落在本刊版图。本刊是 CCF A 类**图形学/CAD 方向专门刊**，
 Journal of Computer-Aided Design & Computer Graphics 的英文刊名已点明两大支柱：计算机辅助
-设计与计算机图形学。选错落点是初审"不符宗旨"退稿的首要原因，本技能帮你在投入写作前做出
+设计与计算机图形学。选错落点是初审"不符宗旨"退稿的常见原因，本技能帮你在投入写作前做出
 判断。事实核验见 `resources/official-source-map.md`（核验日期 2026-12-27）。
 
 ## 一、本刊的版图（栏目边界）
