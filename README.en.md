@@ -135,7 +135,7 @@ print(f"ATT {att.estimate:.4f}  SE {att.se:.4f}")     # ATT 0.1104  SE 0.0387
 
 | Test | Result |
 |---|---|
-| [Venue matching](shared-resources/journal-selection/eval/RESULTS.md) | 403 published papers, title and abstract only: the true venue is in the top 10 for 72.0%. 625 Chinese papers, title only: 55.5% |
+| [Venue matching](shared-resources/journal-selection/eval/RESULTS.md) | 403 published papers, title and abstract only: the true venue is in the top 10 for 71.2%. 625 Chinese papers, title only: 55.2% |
 | [Pre-submission check](showcase/presubmission-benchmark/RESULTS.md) | Finds 45 of 47 planted mechanical defects; the misses are published |
 | [Empirical cases](showcase/README.md) | Five real-data cases covering DiD, IV, RDD, synthetic control and DML, with full run logs |
 
