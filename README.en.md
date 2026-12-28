@@ -9,6 +9,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Claude Code](https://img.shields.io/badge/agent-Claude%20Code-cc785c)](https://github.com/anthropics/claude-code)
 [![StatsPAI from Stanford REAP](https://img.shields.io/badge/Maintained%20by-StatsPAI%20·%20Stanford%20REAP-2340F5)](https://github.com/brycewang-stanford/StatsPAI)
+[![StatsPAI on PyPI](https://img.shields.io/pypi/v/StatsPAI.svg?label=StatsPAI%20on%20PyPI)](https://pypi.org/project/StatsPAI/)
 [![JOSS](https://joss.theoj.org/papers/10.21105/joss.10604/status.svg)](https://doi.org/10.21105/joss.10604)
 
 English | [简体中文](README.md)
@@ -83,6 +84,50 @@ Use rt-journal-match: here is my abstract. Where should I submit, and in what or
 Use rt-submission-readiness on paper.pdf. I submit to the Journal of Finance next week.
 ```
 
+<a id="statspai"></a>
+
+## The numbers in your paper: run them with StatsPAI
+
+The journal packs tell you what referees will ask. Answering them means running the analysis. [**StatsPAI**](https://github.com/brycewang-stanford/StatsPAI) is an open-source Python library for causal inference and econometrics from the same team at Stanford REAP (MIT license, [published in JOSS](https://doi.org/10.21105/joss.10604)). The empirical packs here call it when a number has to be computed, and it produced the [five executed cases](showcase/README.md). If your paper has no regressions or causal claims, skip this section.
+
+After `pip install statspai`, this runs as is. It is a staggered DiD on real data for 50 U.S. states, and R's `did` package gives the same result.
+
+```python
+import statspai as sp
+
+df = sp.datasets.castle_doctrine(event_time=True)
+cs = sp.callaway_santanna(df, y="l_homicide", g="gvar", t="year", i="sid",
+                          control_group="nevertreated", base_period="varying")
+att = sp.aggte(cs, type="simple")
+print(f"ATT {att.estimate:.4f}  SE {att.se:.4f}")     # ATT 0.1104  SE 0.0387
+```
+
+**Let an agent run it.** In Claude Code, the StatsPAI plugin checks every estimator call while the script runs. For Codex, Cursor and other clients, see the [agent and MCP guide](https://brycewang-stanford.github.io/StatsPAI/tasks/ai-agents-mcp/).
+
+```text
+/plugin marketplace add brycewang-stanford/statspai-plugin
+/plugin install statspai@statspai
+```
+
+**Learn the methods first.** [*Causal Inference with AI Agents*](https://brycewang-stanford.github.io/statspai-book/) is a free online book in English and Chinese, with code in Python, Stata and R.
+
+<details>
+<summary><b>Common referee questions and the functions that answer them</b></summary>
+
+| Referees often ask | Answer it with | Runnable example |
+|---|---|---|
+| Is TWFE biased under staggered timing? What if parallel trends fail? | `sp.callaway_santanna` · `sp.bacon_decomposition` · `sp.honest_did` | [Staggered DiD](https://brycewang-stanford.github.io/StatsPAI/tasks/staggered-did-python-packages/) |
+| Is the instrument weak? | `sp.ivreg` · `sp.effective_f_test` · `sp.anderson_rubin_ci` | [IV / 2SLS](https://brycewang-stanford.github.io/StatsPAI/tasks/iv-2sls/) |
+| Is there manipulation at the cutoff? | `sp.rdrobust` · `sp.rddensity` | [Regression discontinuity](https://brycewang-stanford.github.io/StatsPAI/tasks/regression-discontinuity/) |
+| How do you do inference with one treated unit? | `sp.synth` · `sp.sdid` | [Synthetic control](https://brycewang-stanford.github.io/StatsPAI/tasks/synthetic-control/) |
+| Do the results depend on functional form with many controls? | `sp.dml` · `sp.dml_sensitivity` | [Double machine learning](https://brycewang-stanford.github.io/StatsPAI/tasks/double-machine-learning/) |
+| Regression tables in Word, Excel or LaTeX | `sp.regtable` | [Regression tables](https://brycewang-stanford.github.io/StatsPAI/tasks/regression-tables/) |
+| You already have Stata do-files | `sp.stata("...", data=df)` | [Stata to Python](https://brycewang-stanford.github.io/StatsPAI/tasks/stata-to-python/) |
+
+</details>
+
+<sub>Not every function has been compared with R or Stata. Before a number goes into a paper, check its evidence with `sp.parity_status("function_name")`.</sub>
+
 ## How well it works
 
 | Test | Result |
@@ -124,7 +169,8 @@ MIT licensed.
 
 <p align="center">
   <a href="https://github.com/brycewang-stanford/StatsPAI"><img src="assets/partners-en.png" alt="StatsPAI × Stanford REAP: built by the Stanford REAP team" width="720"></a><br>
-  Maintained by the <a href="https://github.com/brycewang-stanford/StatsPAI"><strong>StatsPAI</strong></a> team at <a href="https://reap.fsi.stanford.edu/"><strong>Stanford REAP</strong></a> · Paper in <a href="https://doi.org/10.21105/joss.10604">JOSS</a>
+  Maintained by the <a href="https://github.com/brycewang-stanford/StatsPAI"><strong>StatsPAI</strong></a> team at <a href="https://reap.fsi.stanford.edu/"><strong>Stanford REAP</strong></a> · Paper in <a href="https://doi.org/10.21105/joss.10604">JOSS</a><br>
+  Product: <a href="https://copaper.ai">CoPaper.AI</a>, an AI assistant for empirical research that computes with StatsPAI
 </p>
 
 ## Star History
@@ -136,3 +182,13 @@ MIT licensed.
     <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=brycewang-stanford/Awesome-Journal-Skills&type=Date" />
   </picture>
 </a>
+
+<!-- BEGIN statspai-ecosystem (generated from brycewang-stanford/ecosystem.json) -->
+
+## StatsPAI ecosystem
+
+- **Library.** [StatsPAI](https://github.com/brycewang-stanford/StatsPAI) (causal inference and econometrics in Python, checked against R and Stata)
+- **Tools and evidence.** [stata-code](https://github.com/brycewang-stanford/stata-code) (lets coding agents, Jupyter and VS Code drive Stata) · [statspai-book](https://github.com/brycewang-stanford/statspai-book) (Causal Inference with AI Agents, a free online book in English and Chinese) · [awesome-econometric-books-with-code](https://github.com/brycewang-stanford/awesome-econometric-books-with-code) (econometrics textbooks redone in Python and checked against Stata, number by number) · [p-hacking-lab](https://github.com/brycewang-stanford/p-hacking-lab) (measures specification search by coding agents)
+- **Skills and workflows.** [Auto-Empirical-Research-Skills](https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills) (agent skills for empirical research) · [Awesome-Journal-Skills](https://github.com/brycewang-stanford/Awesome-Journal-Skills) (journal-specific skill packs) · [Free-Research-Crew](https://github.com/brycewang-stanford/Free-Research-Crew) (a crew of RA agents, you stay the PI) · [Paper-WorkFlow](https://github.com/brycewang-stanford/Paper-WorkFlow) (staged workflow from idea to draft)
+
+<!-- END statspai-ecosystem -->

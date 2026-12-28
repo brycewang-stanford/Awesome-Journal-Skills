@@ -9,6 +9,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Claude Code](https://img.shields.io/badge/agent-Claude%20Code-cc785c)](https://github.com/anthropics/claude-code)
 [![StatsPAI from Stanford REAP](https://img.shields.io/badge/Maintained%20by-StatsPAI%20·%20Stanford%20REAP-2340F5)](https://github.com/brycewang-stanford/StatsPAI)
+[![StatsPAI on PyPI](https://img.shields.io/pypi/v/StatsPAI.svg?label=StatsPAI%20on%20PyPI)](https://pypi.org/project/StatsPAI/)
 [![JOSS](https://joss.theoj.org/papers/10.21105/joss.10604/status.svg)](https://doi.org/10.21105/joss.10604)
 
 [English](README.en.md) | 简体中文
@@ -83,6 +84,50 @@
 用 rt-submission-readiness 检查 paper.pdf，下周投 Journal of Finance。
 ```
 
+<a id="statspai"></a>
+
+## 稿子里的数字：用 StatsPAI 跑出来
+
+期刊包告诉你审稿人会追问什么，要回答还得把结果真的跑出来。[**StatsPAI**](https://github.com/brycewang-stanford/StatsPAI) 是同一团队（Stanford REAP）开发的开源 Python 因果推断与计量库（MIT 许可，[JOSS 已发表](https://doi.org/10.21105/joss.10604)）。本仓库实证类 pack 的跑数环节调用的就是它，[五条实证案例](showcase/README.md)也由它跑出。你的稿子没有回归或因果推断的话，可以跳过这一节。
+
+`pip install statspai` 之后可以直接运行下面的例子（美国 50 个州的真实数据，交错 DID，与 R 的 `did` 包结果相同）：
+
+```python
+import statspai as sp
+
+df = sp.datasets.castle_doctrine(event_time=True)
+cs = sp.callaway_santanna(df, y="l_homicide", g="gvar", t="year", i="sid",
+                          control_group="nevertreated", base_period="varying")
+att = sp.aggte(cs, type="simple")
+print(f"ATT {att.estimate:.4f}  SE {att.se:.4f}")     # ATT 0.1104  SE 0.0387
+```
+
+**让智能体来跑。** 在 Claude Code 里装上 StatsPAI 插件，它会在脚本运行时检查每一次估计器调用。Codex、Cursor 等客户端的配置见[智能体与 MCP 说明](https://brycewang-stanford.github.io/StatsPAI/zh/tasks/ai-agents-mcp/)。
+
+```text
+/plugin marketplace add brycewang-stanford/statspai-plugin
+/plugin install statspai@statspai
+```
+
+**想先学方法。** 免费在线教材[《用 AI 智能体做因果推断》](https://brycewang-stanford.github.io/statspai-book/zh/)，中英双语，配有 Python、Stata 和 R 代码。
+
+<details>
+<summary><b>审稿人常问的问题，用哪个函数回答</b></summary>
+
+| 审稿人常问 | 用什么回答 | 可运行的例子 |
+|---|---|---|
+| 处理时点交错，TWFE 有没有偏误？平行趋势不成立怎么办？ | `sp.callaway_santanna` · `sp.bacon_decomposition` · `sp.honest_did` | [交错 DID](https://brycewang-stanford.github.io/StatsPAI/zh/tasks/staggered-did-python-packages/) |
+| 工具变量弱不弱？ | `sp.ivreg` · `sp.effective_f_test` · `sp.anderson_rubin_ci` | [工具变量](https://brycewang-stanford.github.io/StatsPAI/zh/tasks/iv-2sls/) |
+| 断点附近有没有人为操纵？ | `sp.rdrobust` · `sp.rddensity` | [断点回归](https://brycewang-stanford.github.io/StatsPAI/zh/tasks/regression-discontinuity/) |
+| 只有一个处理单位，怎么做推断？ | `sp.synth` · `sp.sdid` | [合成控制](https://brycewang-stanford.github.io/StatsPAI/zh/tasks/synthetic-control/) |
+| 控制变量很多，结果依赖函数形式吗？ | `sp.dml` · `sp.dml_sensitivity` | [双重机器学习](https://brycewang-stanford.github.io/StatsPAI/zh/tasks/double-machine-learning/) |
+| 回归表要 Word / Excel / LaTeX 格式 | `sp.regtable` | [回归表导出](https://brycewang-stanford.github.io/StatsPAI/zh/tasks/regression-tables/) |
+| 手上是 Stata do 文件 | `sp.stata("...", data=df)` | [从 Stata 迁移](https://brycewang-stanford.github.io/StatsPAI/zh/tasks/stata-to-python/) |
+
+</details>
+
+<sub>不是每个函数都与 R / Stata 逐一对照过。写进论文之前，用 `sp.parity_status("函数名")` 查它的核对依据。</sub>
+
 ## 效果如何
 
 | 测试 | 结果 |
@@ -124,7 +169,8 @@ MIT 许可。
 
 <p align="center">
   <a href="https://github.com/brycewang-stanford/StatsPAI"><img src="assets/partners-zh.png" alt="StatsPAI × Stanford REAP：由 Stanford REAP 团队开发与维护" width="720"></a><br>
-  由 <a href="https://github.com/brycewang-stanford/StatsPAI"><strong>StatsPAI</strong></a> 团队（<a href="https://reap.fsi.stanford.edu/"><strong>Stanford REAP</strong></a>）维护 · 论文见 <a href="https://doi.org/10.21105/joss.10604">JOSS</a>
+  由 <a href="https://github.com/brycewang-stanford/StatsPAI"><strong>StatsPAI</strong></a> 团队（<a href="https://reap.fsi.stanford.edu/"><strong>Stanford REAP</strong></a>）维护 · 论文见 <a href="https://doi.org/10.21105/joss.10604">JOSS</a><br>
+  应用产品：<a href="https://copaper.ai">CoPaper.AI</a>，以 StatsPAI 为计算引擎的实证研究 AI 助手
 </p>
 
 ## Star History
@@ -136,3 +182,13 @@ MIT 许可。
     <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=brycewang-stanford/Awesome-Journal-Skills&type=Date" />
   </picture>
 </a>
+
+<!-- BEGIN statspai-ecosystem (generated from brycewang-stanford/ecosystem.json) -->
+
+## StatsPAI ecosystem
+
+- **Library.** [StatsPAI](https://github.com/brycewang-stanford/StatsPAI) (causal inference and econometrics in Python, checked against R and Stata)
+- **Tools and evidence.** [stata-code](https://github.com/brycewang-stanford/stata-code) (lets coding agents, Jupyter and VS Code drive Stata) · [statspai-book](https://github.com/brycewang-stanford/statspai-book) (Causal Inference with AI Agents, a free online book in English and Chinese) · [awesome-econometric-books-with-code](https://github.com/brycewang-stanford/awesome-econometric-books-with-code) (econometrics textbooks redone in Python and checked against Stata, number by number) · [p-hacking-lab](https://github.com/brycewang-stanford/p-hacking-lab) (measures specification search by coding agents)
+- **Skills and workflows.** [Auto-Empirical-Research-Skills](https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills) (agent skills for empirical research) · [Awesome-Journal-Skills](https://github.com/brycewang-stanford/Awesome-Journal-Skills) (journal-specific skill packs) · [Free-Research-Crew](https://github.com/brycewang-stanford/Free-Research-Crew) (a crew of RA agents, you stay the PI) · [Paper-WorkFlow](https://github.com/brycewang-stanford/Paper-WorkFlow) (staged workflow from idea to draft)
+
+<!-- END statspai-ecosystem -->

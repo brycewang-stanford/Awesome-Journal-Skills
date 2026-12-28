@@ -64,6 +64,30 @@ mkdir -p ~/.codex/skills && cp -R skills/mw-* ~/.codex/skills/
 Use mw-workflow to tell me which skill I should use next for my Management-World manuscript.
 ```
 
+<!-- BEGIN statspai-run (tool notes, not venue scope: skipped by tools/gen_venue_index.py) -->
+### Run the Estimates with StatsPAI
+
+These skills set out what Management World looks for. The estimates and robustness checks still have to be computed. [StatsPAI](https://github.com/brycewang-stanford/StatsPAI) is an open-source Python library for causal inference and econometrics from the same team at Stanford REAP. Install it with `pip install statspai`.
+
+| What you need | Functions | Runnable example |
+|---|---|---|
+| Staggered timing, where TWFE can be biased | `sp.callaway_santanna` · `sp.bacon_decomposition` · `sp.honest_did` | [Staggered DiD](https://brycewang-stanford.github.io/StatsPAI/tasks/staggered-did-python-packages/) |
+| Instruments and weak-instrument inference | `sp.ivreg` · `sp.effective_f_test` · `sp.anderson_rubin_ci` | [IV / 2SLS](https://brycewang-stanford.github.io/StatsPAI/tasks/iv-2sls/) |
+| Regression discontinuity and manipulation tests | `sp.rdrobust` · `sp.rddensity` | [Regression discontinuity](https://brycewang-stanford.github.io/StatsPAI/tasks/regression-discontinuity/) |
+| Many controls, handled with double ML | `sp.dml` · `sp.dml_sensitivity` | [Double machine learning](https://brycewang-stanford.github.io/StatsPAI/tasks/double-machine-learning/) |
+| Multi-column tables in Word, Excel or LaTeX | `sp.regtable` | [Regression tables](https://brycewang-stanford.github.io/StatsPAI/tasks/regression-tables/) |
+| You already have Stata do-files | `sp.stata("...", data=df)` | [Stata to Python](https://brycewang-stanford.github.io/StatsPAI/tasks/stata-to-python/) |
+
+To let an agent run it, install the plugin in Claude Code:
+
+```bash
+/plugin marketplace add brycewang-stanford/statspai-plugin
+/plugin install statspai@statspai
+```
+
+Before a number goes into the paper, `sp.parity_status("function_name")` tells you whether that function has been compared with R or Stata.
+<!-- END statspai-run -->
+
 ---
 
 ## Default Workflow

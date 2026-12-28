@@ -20,6 +20,22 @@ import venue_lib as v
 import gen_venue_index as g  # noqa: E402
 
 
+class TestToolNotesAreNotScope(unittest.TestCase):
+    def test_statspai_block_is_cut_and_the_rest_is_kept(self):
+        text = ("## Quick Start\n\n<!-- BEGIN statspai-run (note) -->\n### Run\nstatspai\n"
+                "<!-- END statspai-run -->\n\n---\n\n## Workflow\n")
+        self.assertEqual(v.TOOL_NOTES_RE.sub("", text),
+                         "## Quick Start\n\n---\n\n## Workflow\n")
+
+    def test_no_pack_scope_mentions_the_block(self):
+        marked = [p for p in v.pack_dirs()
+                  if "BEGIN statspai-run" in v.read(p / "README.md")]
+        self.assertTrue(marked)
+        for pack in marked:
+            with self.subTest(pack=pack.name):
+                self.assertNotIn("statspai-plugin", v.depth_scope_text(pack))
+
+
 class TestTokenize(unittest.TestCase):
     def test_drops_stopwords_and_short_words(self):
         self.assertEqual(v.tokenize("The and of a minimum wage"), ["minimum", "wage"])

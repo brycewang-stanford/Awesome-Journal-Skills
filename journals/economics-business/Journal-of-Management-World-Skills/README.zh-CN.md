@@ -72,6 +72,30 @@ mkdir -p ~/.codex/skills && cp -R skills/mw-* ~/.codex/skills/
 用 mw-workflow 告诉我这份《管理世界》目标稿子下一步该做什么。
 ```
 
+<!-- BEGIN statspai-run (tool notes, not venue scope: skipped by tools/gen_venue_index.py) -->
+### 用 StatsPAI 跑出数字
+
+这些 skill 告诉你《管理世界》看重什么，估计和稳健性结果还要实际跑出来。[StatsPAI](https://github.com/brycewang-stanford/StatsPAI) 是同一团队（Stanford REAP）开发的开源 Python 因果推断与计量库，`pip install statspai` 即可使用。
+
+| 需要做的 | 函数 | 可运行的例子 |
+|---|---|---|
+| 政策分批落地，TWFE 有偏误风险 | `sp.callaway_santanna` · `sp.bacon_decomposition` · `sp.honest_did` | [交错 DID](https://brycewang-stanford.github.io/StatsPAI/zh/tasks/staggered-did-python-packages/) |
+| 工具变量与弱工具变量检验 | `sp.ivreg` · `sp.effective_f_test` · `sp.anderson_rubin_ci` | [工具变量](https://brycewang-stanford.github.io/StatsPAI/zh/tasks/iv-2sls/) |
+| 断点回归与操纵检验 | `sp.rdrobust` · `sp.rddensity` | [断点回归](https://brycewang-stanford.github.io/StatsPAI/zh/tasks/regression-discontinuity/) |
+| 控制变量很多，用双重机器学习 | `sp.dml` · `sp.dml_sensitivity` | [双重机器学习](https://brycewang-stanford.github.io/StatsPAI/zh/tasks/double-machine-learning/) |
+| 多列回归表，导出 Word / Excel / LaTeX | `sp.regtable` | [回归表导出](https://brycewang-stanford.github.io/StatsPAI/zh/tasks/regression-tables/) |
+| 手上是 Stata do 文件 | `sp.stata("...", data=df)` | [从 Stata 迁移](https://brycewang-stanford.github.io/StatsPAI/zh/tasks/stata-to-python/) |
+
+想让智能体来跑，可以在 Claude Code 里装插件：
+
+```bash
+/plugin marketplace add brycewang-stanford/statspai-plugin
+/plugin install statspai@statspai
+```
+
+写进论文之前，用 `sp.parity_status("函数名")` 查这个函数是否与 R / Stata 对照过。
+<!-- END statspai-run -->
+
 ---
 
 ## 默认工作流

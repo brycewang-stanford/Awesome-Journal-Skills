@@ -923,6 +923,12 @@ SCOPE_CHARS_README = 6000
 SCOPE_CHARS_AIMS = 4000
 SCOPE_CHARS_PROFILE = 12000
 
+# Some pack READMEs carry a section on running the analysis with StatsPAI. It says nothing
+# about the venue, and indexing it reordered the keywords of thirty venues that had not
+# changed, so the marked block is cut out before the README is read for scope.
+TOOL_NOTES_RE = re.compile(
+    r"<!-- BEGIN statspai-run\b.*?<!-- END statspai-run -->\n*", re.S)
+
 
 def depth_scope_text(pack: Path) -> str:
     """Scope-describing prose for a depth pack: every skill, the README, and aims/scope.
@@ -940,7 +946,7 @@ def depth_scope_text(pack: Path) -> str:
         parts.append(strip_frontmatter(body)[:limit])
     readme = pack / "README.md"
     if readme.exists():
-        parts.append(read(readme, SCOPE_CHARS_README))
+        parts.append(TOOL_NOTES_RE.sub("", read(readme))[:SCOPE_CHARS_README])
     sm = pack / "resources" / "official-source-map.md"
     if sm.exists():
         # Aims/scope section only — never the volatile-facts sections.

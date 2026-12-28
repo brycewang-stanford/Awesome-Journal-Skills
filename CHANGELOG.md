@@ -23,9 +23,20 @@ project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - **The 201 navigation folders at the root are gone.** Their publisher, ISSN, founding year and website
   are now on the discipline pages, from `shared-resources/journal-selection/journal-facts.json`.
   97 of the folders led to a one-page guide without mentioning that the journal has a full pack.
-- **README rewritten**, from 2,300 lines to about 140 in each language. The discipline table, the eleven
+- **README rewritten**, from 2,300 lines to under 200 in each language. The discipline table, the eleven
   discipline pages and `CATALOG.md` are generated from the venue index, so they cannot disagree.
-- **Header rebranded to StatsPAI**, replacing CoPaper.AI.
+- **New banner and a StatsPAI brand strip** at the top of both READMEs.
+- **Both READMEs now show how to run the analysis with StatsPAI**: a runnable example, a
+  table from common referee questions to the functions that answer them, and the plugin
+  install lines. The header, footer and banners read Stanford REAP × StatsPAI. CoPaper.AI
+  is one line at the foot of the page.
+- The QJE, 管理世界 and 经济研究 pack READMEs have a short section on running the
+  estimates with StatsPAI. No skill changed, and the venue index skips the section, so
+  journal matching is unaffected.
+- Corrected two outdated statements about StatsPAI: it has 2,000+ functions, not 900+, and
+  its JOSS paper is published, not in submission.
+- `audit_repo.py` accepts links to the seven other public StatsPAI repositories the
+  READMEs now point to, and checks the two StatsPAI logo files.
 
 ## [1.3.0] — 2026-12-28
 
