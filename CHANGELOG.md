@@ -9,6 +9,20 @@ project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Changed
+
+- **Both READMEs now show how to run the analysis with StatsPAI**: a runnable example, a
+  table from common referee questions to the functions that answer them, and the plugin
+  install lines. The header, footer and banners read Stanford REAP × StatsPAI. The
+  CoPaper.AI links and QR codes moved to the foot of the page.
+- The QJE, 管理世界 and 经济研究 pack READMEs have a short section on running the
+  estimates with StatsPAI. No skill changed, and the venue index skips the section, so
+  journal matching is unaffected.
+- Corrected two outdated statements about StatsPAI: it has 2,000+ functions, not 900+, and
+  its JOSS paper is published, not in submission.
+- `audit_repo.py` accepts links to the seven other public StatsPAI repositories the
+  READMEs now point to, and checks the two StatsPAI logo files.
+
 ## [1.3.0] — 2026-12-28
 
 ### Added

@@ -77,6 +77,15 @@ KNOWN_OWN_REPOS = {
     "aer-skills",
     "auto-empirical-research-skills",
     "statspai",
+    # The StatsPAI ecosystem block at the foot of both READMEs, and the plugin they
+    # tell readers to install. All public as of 2026-12-28.
+    "statspai-plugin",
+    "statspai-book",
+    "stata-code",
+    "awesome-econometric-books-with-code",
+    "p-hacking-lab",
+    "free-research-crew",
+    "paper-workflow",
 }
 OWN_REPO_RE = re.compile(
     r"(?:github\.com/|marketplace add\s+)" + OWN_ACCOUNT + r"/([A-Za-z0-9._-]+?)(?:\.git)?(?![A-Za-z0-9_-])",
@@ -719,6 +728,8 @@ def check_own_repo_urls(errors: list[str]) -> None:
 HERO_ASSETS = [
     ("assets/banner-zh.png", 2400, 860, 250_000),
     ("assets/banner-en.png", 2400, 860, 250_000),
+    ("assets/statspai-logo.png", 2400, 677, 35_000),
+    ("assets/statspai-logo-dark.png", 2400, 677, 35_000),
     ("assets/copaper-logo.png", 1252, 512, 40_000),
     ("assets/stanford-reap-logo.png", 812, 178, 15_000),
     ("assets/copaper-qrcode.png", 444, 528, 3_000),

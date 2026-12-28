@@ -7,8 +7,9 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Claude Code](https://img.shields.io/badge/agent-Claude%20Code-cc785c)](https://github.com/anthropics/claude-code)
-[![Maintained by CoPaper.AI from Stanford REAP](https://img.shields.io/badge/Maintained%20by-CoPaper.AI%20from%20Stanford%20REAP-blue)](https://copaper.ai)
 [![Powered by StatsPAI](https://img.shields.io/badge/Powered%20by-StatsPAI-orange)](https://github.com/brycewang-stanford/StatsPAI)
+[![StatsPAI on PyPI](https://img.shields.io/pypi/v/StatsPAI.svg?label=StatsPAI%20on%20PyPI)](https://pypi.org/project/StatsPAI/)
+[![JOSS](https://joss.theoj.org/papers/10.21105/joss.10604/status.svg)](https://doi.org/10.21105/joss.10604)
 
 [English](README.en.md) | 简体中文
 
@@ -16,7 +17,7 @@
   <table>
     <tr>
       <td align="center">
-        <a href="https://copaper.ai"><img src="assets/copaper-logo.png" alt="CoPaper.AI" width="240" /></a>
+        <a href="https://github.com/brycewang-stanford/StatsPAI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/statspai-logo-dark.png" /><img src="assets/statspai-logo.png" alt="StatsPAI" width="300" /></picture></a>
       </td>
       <td width="56"></td>
       <td align="center">
@@ -24,21 +25,7 @@
       </td>
     </tr>
   </table>
-  <sub><strong>Stanford REAP × CoPaper.AI</strong> · 由斯坦福实证方法论团队精选与维护</sub>
-  <br/>
-  <table>
-    <tr>
-      <td align="center">
-        <a href="https://copaper.ai"><img src="assets/copaper-qrcode.png" alt="访问 copaper.ai" width="180" /></a><br/>
-        <strong>访问 <a href="https://copaper.ai">copaper.ai</a></strong>
-      </td>
-      <td width="40"></td>
-      <td align="center">
-        <img src="assets/copaper-wechat.jpg" alt="CoPaper.AI 微信" width="180" /><br/>
-        <strong>微信：CoPaper.AI</strong>
-      </td>
-    </tr>
-  </table>
+  <sub><strong>Stanford REAP × StatsPAI</strong> · 由斯坦福实证方法论团队精选与维护</sub>
 </div>
 
 ## ✅ 投稿前打磨：先跑一遍机检，再让"审稿人"挑刺
@@ -76,6 +63,47 @@
 >
 > 有些出版社拒绝自动读取，这类事实来自存档页或搜索结果，各包的 source map 里都有注明。明细见 [CHANGELOG](CHANGELOG.md)，未覆盖的部分见[验收记录](.maintenance/ACCEPTANCE-2026-12.md)。
 
+<a id="statspai"></a>
+
+## ⚙️ 稿子里的数字：用 StatsPAI 跑出来
+
+期刊包告诉你审稿人会追问什么，要回答还得把结果真的跑出来。[**StatsPAI**](https://github.com/brycewang-stanford/StatsPAI) 是同一团队（Stanford REAP）开发的开源 Python 因果推断与计量库（MIT 许可，[JOSS 已发表](https://doi.org/10.21105/joss.10604)）。本仓库实证类 pack 的跑数环节调用的就是它，[五条实证案例](showcase/README.md)也由它跑出。你的稿子没有回归或因果推断的话，可以跳过这一节。
+
+`pip install statspai` 之后可以直接运行下面的例子（美国 50 个州的真实数据，交错 DID，与 R 的 `did` 包结果相同）：
+
+```python
+import statspai as sp
+
+df = sp.datasets.castle_doctrine(event_time=True)
+cs = sp.callaway_santanna(df, y="l_homicide", g="gvar", t="year", i="sid",
+                          control_group="nevertreated", base_period="varying")
+att = sp.aggte(cs, type="simple")
+print(f"ATT {att.estimate:.4f}  SE {att.se:.4f}")     # ATT 0.1104  SE 0.0387
+```
+
+| 审稿人常问 | 用什么回答 | 可运行的例子 |
+|---|---|---|
+| 处理时点交错，TWFE 有没有偏误？平行趋势不成立怎么办？ | `sp.callaway_santanna` · `sp.bacon_decomposition` · `sp.honest_did` | [交错 DID](https://brycewang-stanford.github.io/StatsPAI/zh/tasks/staggered-did-python-packages/) |
+| 工具变量弱不弱？ | `sp.ivreg` · `sp.effective_f_test` · `sp.anderson_rubin_ci` | [工具变量](https://brycewang-stanford.github.io/StatsPAI/zh/tasks/iv-2sls/) |
+| 断点附近有没有人为操纵？ | `sp.rdrobust` · `sp.rddensity` | [断点回归](https://brycewang-stanford.github.io/StatsPAI/zh/tasks/regression-discontinuity/) |
+| 只有一个处理单位，怎么做推断？ | `sp.synth` · `sp.sdid` | [合成控制](https://brycewang-stanford.github.io/StatsPAI/zh/tasks/synthetic-control/) |
+| 控制变量很多，结果依赖函数形式吗？ | `sp.dml` · `sp.dml_sensitivity` | [双重机器学习](https://brycewang-stanford.github.io/StatsPAI/zh/tasks/double-machine-learning/) |
+| 回归表要 Word / Excel / LaTeX 格式 | `sp.regtable` | [回归表导出](https://brycewang-stanford.github.io/StatsPAI/zh/tasks/regression-tables/) |
+| 手上是 Stata do 文件 | `sp.stata("...", data=df)` | [从 Stata 迁移](https://brycewang-stanford.github.io/StatsPAI/zh/tasks/stata-to-python/) |
+
+**让智能体来跑。** 在 Claude Code 里装上 StatsPAI 插件，它会在脚本运行时检查每一次估计器调用。Codex、Cursor 等客户端的配置见[智能体与 MCP 说明](https://brycewang-stanford.github.io/StatsPAI/zh/tasks/ai-agents-mcp/)。
+
+```text
+/plugin marketplace add brycewang-stanford/statspai-plugin
+/plugin install statspai@statspai
+```
+
+**想先学方法。** 免费在线教材[《用 AI 智能体做因果推断》](https://brycewang-stanford.github.io/statspai-book/zh/)，中英双语，配有 Python、Stata 和 R 代码。
+
+<sub>不是每个函数都与 R / Stata 逐一对照过。写进论文之前，用 `sp.parity_status("函数名")` 查它的核对依据。</sub>
+
+---
+
 <p align="center"><b>按 11 个主流学科板块覆盖</b></p>
 
 <ul>
@@ -100,6 +128,7 @@
     <a href="#-快速浏览与布局指南">🧭 布局指南</a> ·
     <a href="#-skill-pack-一览">📚 Skill Pack 一览</a> ·
     <a href="#-如何使用">⚡ 如何使用</a> ·
+    <a href="#statspai">⚙️ 用 StatsPAI 跑数</a> ·
     <a href="showcase/README.md">🧪 自动实证 Showcase（真实运行证据）</a> ·
     <a href="shared-resources/journal-selection/venue-index.tsv">🔎 Venue 索引（740 个 venue，机读表）</a> ·
     <a href="#-路线图">🗺 路线图</a> ·
@@ -412,6 +441,7 @@ python3 tools/match_venues.py --title 中国工业经济      # 也可以直接�
 | [为什么按期刊](#-为什么要按期刊做-skills) | [根目录 201 个期刊入口](#-根目录-201-个期刊文件夹) | [Pack 选择速查](#-pack-选择速查) |
 | [路线图](#-路线图) | [仓库结构](#-仓库结构) | [贡献](#-贡献) |
 | [相关项目](#-相关项目) | [维护团队](#-维护团队) | [🌐 English README](README.en.md) |
+| [用 StatsPAI 跑数](#statspai) | [自动实证 Showcase](showcase/README.md) | [StatsPAI 任务示例](https://brycewang-stanford.github.io/StatsPAI/zh/tasks/) |
 
 ### 📊 覆盖一览
 
@@ -1646,6 +1676,8 @@ cd awesome-journal-skills
 | 断点回归 (RDD) | [差额胜选与议员投票行为](showcase/rdd-close-elections/README.md) | RD 效应 43.85 ADA 分（密度检验 p=0.72） |
 | 双重机器学习 (DML) | [教育回报的 DML 估计](showcase/dml-returns-to-schooling/README.md) | 0.074（灵活控制基准） |
 
+**换成你自己的数据。** 五条案例都由 [StatsPAI](https://github.com/brycewang-stanford/StatsPAI) 跑出，`pip install statspai` 即可使用。DID、IV、断点、合成控制和 DML 各有一页[可运行的例子](https://brycewang-stanford.github.io/StatsPAI/zh/tasks/)，也可以[交给智能体来跑](#statspai)。
+
 **投稿前打磨也有证据层**（2026-11-23，2026-12-28 补测）：
 - [植入缺陷基准](showcase/presubmission-benchmark/RESULTS.md)：在 6 个 venue 家族中，确定性预检抓到 45/47 处机械缺陷，6 篇合成对照稿零误报（另在 12 篇未见过的真实预印本上测试，45 条 FAIL 中 3 条为误报；2026-12-28 又换一批稿件跑了 48 次，116 条 FAIL 中 113 条属实）；审稿模拟以"主要意见"抓到 23/24 处实质缺陷，预检的 2 处已知盲区也全部补上。
 - [真实预印本全流程](showcase/presubmission-real-preprint/README.md)：对 arXiv:2611.21070 按 AER: Insights 跑完整流程，并把这次运行暴露的预检问题逐条修复。
@@ -1708,6 +1740,7 @@ cp -R awesome-journal-skills/Economic-Research-Journal-Skills/skills/er-* ~/.cla
 | AI / ML / CS 会议论文，需要先选会和定位              | `Computer-Science-Conference-Skills` |
 | 中国情境实证 + 政策可操作                          | `management-world-skills` |
 | 中国情境 + 理论贡献突出                            | `Economic-Research-Journal-Skills`|
+| 要重跑回归、补稳健性检验或导出回归表 | [StatsPAI 插件](#statspai) |
 
 ---
 
@@ -2223,7 +2256,7 @@ GitHub Actions 会运行同一套硬门槛检查。它会检查 canonical skill 
 
 更宽口径的 agent skill 合集（与本索引互补）：
 
-- [Auto-Empirical-Research-Skills](https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills) — 精选 23,000+ agent skills，覆盖 8 大社科学科的实证研究（由 CoPaper.AI / Stanford REAP 维护）。
+- [Auto-Empirical-Research-Skills](https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills) — 精选 23,000+ agent skills，覆盖 8 大社科学科的实证研究（由 Stanford REAP × StatsPAI 团队维护）。
 - [academic-research-skills](https://github.com/Imbad0202/academic-research-skills) — 通用的 research → write → review → revise → finalize 科研流水线 skill 包。
 
 以外链形式收录（不再 vendored 进本仓库；点击前往各自上游仓库）：
@@ -2254,15 +2287,15 @@ GitHub Actions 会运行同一套硬门槛检查。它会检查 canonical skill 
 
 ## 👥 维护团队
 
-本索引由 **[CoPaper.AI](https://copaper.ai)** 团队精选与维护 —— 一款**由 [Stanford REAP](https://reap.fsi.stanford.edu/) 研究人员孵化**的实证研究 AI 助手。各 pack 中编码的单刊编委标准，源自 Stanford REAP 在实证经济学方法论与应用因果推断上的长期积累。
+本索引由 **[Stanford REAP](https://reap.fsi.stanford.edu/) × [StatsPAI](https://github.com/brycewang-stanford/StatsPAI)** 团队精选与维护。各 pack 中编码的单刊编委标准，源自 Stanford REAP 在实证经济学方法论与应用因果推断上的长期积累。
 
 | 层次 | 依托 | 角色 |
 |------|------|------|
 | 🏛️ **学术血统** | **Stanford REAP** | 本仓库单刊识别标准与编委规范背后的实证经济学方法论与应用因果推断传统 |
-| 🔧 **工程交付** | **[CoPaper.AI](https://copaper.ai)** | 将这些单刊 Skills 串成端到端论文工作流的实证研究 AI 助手，稿件由作者审阅定稿 |
-| ⚙️ **开源引擎** | **[StatsPAI](https://github.com/brycewang-stanford/StatsPAI)** | 驱动 CoPaper.AI 的因果推断引擎（900+ 函数，MIT 许可，JOSS 在投） |
+| ⚙️ **开源引擎** | **[StatsPAI](https://github.com/brycewang-stanford/StatsPAI)** | 跑出估计、诊断和回归表的 Python 库（2,000 余个函数，MIT 许可，[JOSS 已发表](https://doi.org/10.21105/joss.10604)） |
+| 🔧 **应用产品** | **[CoPaper.AI](https://copaper.ai)** | 以 StatsPAI 为计算引擎的实证研究 AI 助手，稿件由作者审阅定稿 |
 
-> 💡 **想开箱即用？** 跳过自行组装 —— 试试 [**→ copaper.ai**](https://copaper.ai)，让斯坦福方法论团队为你跑通端到端的实证流水线。
+> 💡 **想自己跑？** `pip install statspai`，从[一页一例的任务页](https://brycewang-stanford.github.io/StatsPAI/zh/tasks/)开始。**想开箱即用？** 试试 [copaper.ai](https://copaper.ai)。
 
 ---
 
@@ -2276,7 +2309,7 @@ MIT
   <table>
     <tr>
       <td align="center">
-        <a href="https://copaper.ai"><img src="assets/copaper-logo.png" alt="CoPaper.AI" width="220" /></a>
+        <a href="https://github.com/brycewang-stanford/StatsPAI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/statspai-logo-dark.png" /><img src="assets/statspai-logo.png" alt="StatsPAI" width="260" /></picture></a>
       </td>
       <td width="40"></td>
       <td align="center">
@@ -2285,7 +2318,7 @@ MIT
     </tr>
   </table>
 
-  <sub><strong>Stanford REAP × CoPaper.AI</strong> · 面向实证研究的产学一体 AI 工具箱</sub>
+  <sub><strong>Stanford REAP × StatsPAI</strong> · 面向实证研究的开源工具箱</sub>
 
   <br/><br/>
 
@@ -2305,7 +2338,7 @@ MIT
 
   <br/>
 
-  由 <a href="https://copaper.ai"><strong>CoPaper.AI</strong></a> 维护，孵化于 <a href="https://reap.fsi.stanford.edu/"><strong>Stanford REAP</strong></a> · 由 <a href="https://github.com/brycewang-stanford/StatsPAI">StatsPAI</a> 驱动（900+ 函数，MIT）
+  CoPaper.AI 是实证研究 AI 助手，计算引擎为 <a href="https://github.com/brycewang-stanford/StatsPAI"><strong>StatsPAI</strong></a>（2,000 余个函数，MIT 开源）。
 </div>
 
 ## Star History
@@ -2317,3 +2350,13 @@ MIT
     <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=brycewang-stanford/Awesome-Journal-Skills&type=Date" />
   </picture>
 </a>
+
+<!-- BEGIN statspai-ecosystem (generated from brycewang-stanford/ecosystem.json) -->
+
+## StatsPAI ecosystem
+
+- **Library.** [StatsPAI](https://github.com/brycewang-stanford/StatsPAI) (causal inference and econometrics in Python, checked against R and Stata)
+- **Tools and evidence.** [stata-code](https://github.com/brycewang-stanford/stata-code) (lets coding agents, Jupyter and VS Code drive Stata) · [statspai-book](https://github.com/brycewang-stanford/statspai-book) (Causal Inference with AI Agents, a free online book in English and Chinese) · [awesome-econometric-books-with-code](https://github.com/brycewang-stanford/awesome-econometric-books-with-code) (econometrics textbooks redone in Python and checked against Stata, number by number) · [p-hacking-lab](https://github.com/brycewang-stanford/p-hacking-lab) (measures specification search by coding agents)
+- **Skills and workflows.** [Auto-Empirical-Research-Skills](https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills) (agent skills for empirical research) · [Awesome-Journal-Skills](https://github.com/brycewang-stanford/Awesome-Journal-Skills) (journal-specific skill packs) · [Free-Research-Crew](https://github.com/brycewang-stanford/Free-Research-Crew) (a crew of RA agents, you stay the PI) · [Paper-WorkFlow](https://github.com/brycewang-stanford/Paper-WorkFlow) (staged workflow from idea to draft)
+
+<!-- END statspai-ecosystem -->

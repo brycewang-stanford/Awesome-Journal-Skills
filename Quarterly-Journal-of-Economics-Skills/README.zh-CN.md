@@ -65,6 +65,29 @@ mkdir -p ~/.codex/skills && cp -R skills/qje-* ~/.codex/skills/
 用 qje-workflow 告诉我这份 QJE 目标稿子下一步该用哪个 skill。
 ```
 
+<!-- BEGIN statspai-run (tool notes, not venue scope: skipped by tools/gen_venue_index.py) -->
+### 用 StatsPAI 跑出数字
+
+这些 skill 告诉你 QJE 的识别标准，估计和稳健性结果还要实际跑出来。[StatsPAI](https://github.com/brycewang-stanford/StatsPAI) 是同一团队（Stanford REAP）开发的开源 Python 因果推断与计量库，`pip install statspai` 即可使用。
+
+| 需要做的 | 函数 | 可运行的例子 |
+|---|---|---|
+| 政策分批落地，TWFE 有偏误风险 | `sp.callaway_santanna` · `sp.bacon_decomposition` · `sp.honest_did` | [交错 DID](https://brycewang-stanford.github.io/StatsPAI/zh/tasks/staggered-did-python-packages/) |
+| 工具变量与弱工具变量检验 | `sp.ivreg` · `sp.effective_f_test` · `sp.anderson_rubin_ci` | [工具变量](https://brycewang-stanford.github.io/StatsPAI/zh/tasks/iv-2sls/) |
+| 断点回归与操纵检验 | `sp.rdrobust` · `sp.rddensity` | [断点回归](https://brycewang-stanford.github.io/StatsPAI/zh/tasks/regression-discontinuity/) |
+| 只有一个或少数处理单位 | `sp.synth` · `sp.sdid` | [合成控制](https://brycewang-stanford.github.io/StatsPAI/zh/tasks/synthetic-control/) |
+| 多列回归表，导出 Word / Excel / LaTeX | `sp.regtable` | [回归表导出](https://brycewang-stanford.github.io/StatsPAI/zh/tasks/regression-tables/) |
+
+想让智能体来跑，可以在 Claude Code 里装插件：
+
+```bash
+/plugin marketplace add brycewang-stanford/statspai-plugin
+/plugin install statspai@statspai
+```
+
+写进论文之前，用 `sp.parity_status("函数名")` 查这个函数是否与 R / Stata 对照过。
+<!-- END statspai-run -->
+
 ---
 
 ## 默认工作流

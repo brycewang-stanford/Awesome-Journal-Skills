@@ -7,8 +7,9 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Claude Code](https://img.shields.io/badge/agent-Claude%20Code-cc785c)](https://github.com/anthropics/claude-code)
-[![Maintained by CoPaper.AI from Stanford REAP](https://img.shields.io/badge/Maintained%20by-CoPaper.AI%20from%20Stanford%20REAP-blue)](https://copaper.ai)
 [![Powered by StatsPAI](https://img.shields.io/badge/Powered%20by-StatsPAI-orange)](https://github.com/brycewang-stanford/StatsPAI)
+[![StatsPAI on PyPI](https://img.shields.io/pypi/v/StatsPAI.svg?label=StatsPAI%20on%20PyPI)](https://pypi.org/project/StatsPAI/)
+[![JOSS](https://joss.theoj.org/papers/10.21105/joss.10604/status.svg)](https://doi.org/10.21105/joss.10604)
 
 English | [简体中文](README.md)
 
@@ -16,7 +17,7 @@ English | [简体中文](README.md)
   <table>
     <tr>
       <td align="center">
-        <a href="https://copaper.ai"><img src="assets/copaper-logo.png" alt="CoPaper.AI" width="240" /></a>
+        <a href="https://github.com/brycewang-stanford/StatsPAI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/statspai-logo-dark.png" /><img src="assets/statspai-logo.png" alt="StatsPAI" width="300" /></picture></a>
       </td>
       <td width="56"></td>
       <td align="center">
@@ -24,21 +25,7 @@ English | [简体中文](README.md)
       </td>
     </tr>
   </table>
-  <sub><strong>Stanford REAP × CoPaper.AI</strong> · Curated and maintained by Stanford's empirical-methodology team</sub>
-  <br/>
-  <table>
-    <tr>
-      <td align="center">
-        <a href="https://copaper.ai"><img src="assets/copaper-qrcode.png" alt="Visit copaper.ai" width="180" /></a><br/>
-        <strong>Visit <a href="https://copaper.ai">copaper.ai</a></strong>
-      </td>
-      <td width="40"></td>
-      <td align="center">
-        <img src="assets/copaper-wechat.jpg" alt="CoPaper.AI WeChat" width="180" /><br/>
-        <strong>WeChat: CoPaper.AI</strong>
-      </td>
-    </tr>
-  </table>
+  <sub><strong>Stanford REAP × StatsPAI</strong> · Curated and maintained by Stanford's empirical-methodology team</sub>
 </div>
 
 ## ✅ Pre-submission polishing: a mechanical preflight first, then the referees
@@ -76,6 +63,47 @@ Next come the nine-dimension scorecard and independent referees writing on the v
 >
 > Some publishers refuse automated reads; those facts come from archived pages or search results, and each pack's source map says so. Details are in the [CHANGELOG](CHANGELOG.md), and what is not covered is in the [acceptance record](.maintenance/ACCEPTANCE-2026-12.md).
 
+<a id="statspai"></a>
+
+## ⚙️ The numbers in your paper: run them with StatsPAI
+
+The journal packs tell you what referees will ask. Answering them means running the analysis. [**StatsPAI**](https://github.com/brycewang-stanford/StatsPAI) is an open-source Python library for causal inference and econometrics from the same team at Stanford REAP (MIT license, [published in JOSS](https://doi.org/10.21105/joss.10604)). The empirical packs here call it when a number has to be computed, and it produced the [five executed cases](showcase/README.md). If your paper has no regressions or causal claims, skip this section.
+
+After `pip install statspai`, this runs as is. It is a staggered DiD on real data for 50 U.S. states, and R's `did` package gives the same result.
+
+```python
+import statspai as sp
+
+df = sp.datasets.castle_doctrine(event_time=True)
+cs = sp.callaway_santanna(df, y="l_homicide", g="gvar", t="year", i="sid",
+                          control_group="nevertreated", base_period="varying")
+att = sp.aggte(cs, type="simple")
+print(f"ATT {att.estimate:.4f}  SE {att.se:.4f}")     # ATT 0.1104  SE 0.0387
+```
+
+| Referees often ask | Answer it with | Runnable example |
+|---|---|---|
+| Is TWFE biased under staggered timing? What if parallel trends fail? | `sp.callaway_santanna` · `sp.bacon_decomposition` · `sp.honest_did` | [Staggered DiD](https://brycewang-stanford.github.io/StatsPAI/tasks/staggered-did-python-packages/) |
+| Is the instrument weak? | `sp.ivreg` · `sp.effective_f_test` · `sp.anderson_rubin_ci` | [IV / 2SLS](https://brycewang-stanford.github.io/StatsPAI/tasks/iv-2sls/) |
+| Is there manipulation at the cutoff? | `sp.rdrobust` · `sp.rddensity` | [Regression discontinuity](https://brycewang-stanford.github.io/StatsPAI/tasks/regression-discontinuity/) |
+| How do you do inference with one treated unit? | `sp.synth` · `sp.sdid` | [Synthetic control](https://brycewang-stanford.github.io/StatsPAI/tasks/synthetic-control/) |
+| Do the results depend on functional form with many controls? | `sp.dml` · `sp.dml_sensitivity` | [Double machine learning](https://brycewang-stanford.github.io/StatsPAI/tasks/double-machine-learning/) |
+| Regression tables in Word, Excel or LaTeX | `sp.regtable` | [Regression tables](https://brycewang-stanford.github.io/StatsPAI/tasks/regression-tables/) |
+| You already have Stata do-files | `sp.stata("...", data=df)` | [Stata to Python](https://brycewang-stanford.github.io/StatsPAI/tasks/stata-to-python/) |
+
+**Let an agent run it.** In Claude Code, the StatsPAI plugin checks every estimator call while the script runs. For Codex, Cursor and other clients, see the [agent and MCP guide](https://brycewang-stanford.github.io/StatsPAI/tasks/ai-agents-mcp/).
+
+```text
+/plugin marketplace add brycewang-stanford/statspai-plugin
+/plugin install statspai@statspai
+```
+
+**Learn the methods first.** [*Causal Inference with AI Agents*](https://brycewang-stanford.github.io/statspai-book/) is a free online book in English and Chinese, with code in Python, Stata and R.
+
+<sub>Not every function has been compared with R or Stata. Before a number goes into a paper, check its evidence with `sp.parity_status("function_name")`.</sub>
+
+---
+
 <p align="center"><b>Coverage by 11 mainstream discipline areas</b></p>
 
 <ul>
@@ -100,6 +128,7 @@ Click any discipline name to jump to its explanation. Representative subfields a
     <a href="#-quick-browsing--layout-guide">🧭 Layout Guide</a> ·
     <a href="#-the-skill-packs">📚 The Skill Packs</a> ·
     <a href="#-how-to-use">⚡ How to Use</a> ·
+    <a href="#statspai">⚙️ Run it with StatsPAI</a> ·
     <a href="showcase/README.md">🧪 Executed Empirical Showcase</a> ·
     <a href="shared-resources/journal-selection/venue-index.tsv">🔎 Venue Index (740 venues, machine-readable)</a> ·
     <a href="#-roadmap">🗺 Roadmap</a> ·
@@ -412,6 +441,7 @@ Once there is a ladder, `rt-ladder-ev` prices it: "top journal first, then desce
 | [Why journal-specific](#-why-journal-specific-skills) | [201 Root Journal Folders](#-201-root-journal-folders) | [Pack Picker](#-pack-selection-cheat-sheet) |
 | [Roadmap](#-roadmap) | [Repository Layout](#-repository-layout) | [Contributing](#-contributing) |
 | [Related Projects](#-related-projects) | [Maintainers](#-maintainers) | [🌐 中文 README](README.md) |
+| [Run it with StatsPAI](#statspai) | [Executed Showcase](showcase/README.md) | [StatsPAI task examples](https://brycewang-stanford.github.io/StatsPAI/tasks/) |
 
 ### 📊 Coverage at a Glance
 
@@ -1646,6 +1676,8 @@ The "automated empirical research" claim in this repository has a verifiable evi
 | Regression discontinuity (RDD) | [Close elections & legislator voting](showcase/rdd-close-elections/README.md) | RD effect 43.85 ADA points (density test p=0.72) |
 | Double machine learning (DML) | [DML returns to schooling](showcase/dml-returns-to-schooling/README.md) | 0.074 (flexible-controls benchmark) |
 
+**Use your own data.** All five cases were run with [StatsPAI](https://github.com/brycewang-stanford/StatsPAI), available through `pip install statspai`. DiD, IV, RD, synthetic control and DML each have [one page with runnable code](https://brycewang-stanford.github.io/StatsPAI/tasks/), or you can [let an agent run it](#statspai).
+
 **Pre-submission polishing has an evidence layer too** (2026-11-23, extended 2026-12-28):
 - [Seeded-defect benchmark](showcase/presubmission-benchmark/RESULTS.md): across six venue families, the deterministic preflight catches 45/47 mechanical defects with zero false alarms on six synthetic clean controls (on 12 unseen real preprints, 3 of its 45 FAILs were false; over 48 further runs on 2026-12-28, 113 of 116 FAILs were true). The referee panel keeps 23/24 planted substantive flaws as major concerns and catches both of preflight's known blind spots.
 - [Real-preprint end-to-end run](showcase/presubmission-real-preprint/README.md): arXiv:2611.21070 run through the full pipeline against AER: Insights, with every preflight problem the run exposed fixed in this release.
@@ -1709,6 +1741,7 @@ use next for my manuscript targeted at <journal>.
 | AI / ML / CS conference paper needing venue routing    | `Computer-Science-Conference-Skills` |
 | China-context empirical paper with policy actionability   | `management-world-skills`   |
 | China-context paper with theoretical grounding            | `Economic-Research-Journal-Skills`  |
+| Regressions to rerun, robustness checks to add, or tables to export | [StatsPAI plugin](#statspai) |
 
 ---
 
@@ -2223,7 +2256,7 @@ Quality bar for inclusion in this index:
 
 Broader-scope agent skill collections (complementary to this journal-specific index):
 
-- [Auto-Empirical-Research-Skills](https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills) — curated 23,000+ agent skills across 8 social-science disciplines (maintained by CoPaper.AI / Stanford REAP).
+- [Auto-Empirical-Research-Skills](https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills) — curated 23,000+ agent skills across 8 social-science disciplines (maintained by the Stanford REAP × StatsPAI team).
 - [academic-research-skills](https://github.com/Imbad0202/academic-research-skills) — generic research → write → review → revise → finalize skill pipeline for Claude Code.
 
 Listed as external resources, no longer vendored into this repository:
@@ -2254,15 +2287,15 @@ Natural-science / life-science skill libraries (broad, not journal-specific — 
 
 ## 👥 Maintainers
 
-This index is curated and maintained by the team behind **[CoPaper.AI](https://copaper.ai)** — an empirical-research AI assistant **incubated by researchers at [Stanford REAP](https://reap.fsi.stanford.edu/)**. The venue-specific editorial standards encoded across these packs come out of Stanford REAP's empirical-economics methodology and applied causal-inference tradition.
+This index is curated and maintained by the **[Stanford REAP](https://reap.fsi.stanford.edu/) × [StatsPAI](https://github.com/brycewang-stanford/StatsPAI)** team. The venue-specific editorial standards encoded across these packs come out of Stanford REAP's empirical-economics methodology and applied causal-inference tradition.
 
 | Layer | Anchor | Role |
 |-------|--------|------|
 | 🏛️ **Academic lineage** | **Stanford REAP** | The empirical-economics methodology and applied causal-inference tradition behind the venue-specific identification and editorial standards encoded here |
-| 🔧 **Engineering delivery** | **[CoPaper.AI](https://copaper.ai)** | Empirical-research AI assistant that chains these journal-specific Skills into an end-to-end manuscript workflow, with the author reviewing and finalizing the paper |
-| ⚙️ **Open-source engine** | **[StatsPAI](https://github.com/brycewang-stanford/StatsPAI)** | The causal-inference engine (900+ functions, MIT-licensed, JOSS in submission) powering CoPaper.AI |
+| ⚙️ **Open-source engine** | **[StatsPAI](https://github.com/brycewang-stanford/StatsPAI)** | The Python library that runs the estimates, diagnostics and regression tables (2,000+ functions, MIT license, [published in JOSS](https://doi.org/10.21105/joss.10604)) |
+| 🔧 **Application** | **[CoPaper.AI](https://copaper.ai)** | An empirical-research AI assistant that uses StatsPAI as its engine, with the author reviewing and finalizing the paper |
 
-> 💡 **Want it out of the box?** Skip the assembly — try [**→ copaper.ai**](https://copaper.ai) and let the Stanford methodology team run the empirical pipeline end-to-end for you.
+> 💡 **Want to run it yourself?** `pip install statspai`, then start from the [one-page task examples](https://brycewang-stanford.github.io/StatsPAI/tasks/). **Want it out of the box?** Try [copaper.ai](https://copaper.ai).
 
 ---
 
@@ -2276,7 +2309,7 @@ MIT
   <table>
     <tr>
       <td align="center">
-        <a href="https://copaper.ai"><img src="assets/copaper-logo.png" alt="CoPaper.AI" width="220" /></a>
+        <a href="https://github.com/brycewang-stanford/StatsPAI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/statspai-logo-dark.png" /><img src="assets/statspai-logo.png" alt="StatsPAI" width="260" /></picture></a>
       </td>
       <td width="40"></td>
       <td align="center">
@@ -2285,7 +2318,7 @@ MIT
     </tr>
   </table>
 
-  <sub><strong>Stanford REAP × CoPaper.AI</strong> · An academic-industrial AI toolkit for empirical research</sub>
+  <sub><strong>Stanford REAP × StatsPAI</strong> · An open-source toolkit for empirical research</sub>
 
   <br/><br/>
 
@@ -2305,7 +2338,7 @@ MIT
 
   <br/>
 
-  Maintained by <a href="https://copaper.ai"><strong>CoPaper.AI</strong></a>, incubated at <a href="https://reap.fsi.stanford.edu/"><strong>Stanford REAP</strong></a> · Powered by <a href="https://github.com/brycewang-stanford/StatsPAI">StatsPAI</a> (900+ functions, MIT)
+  CoPaper.AI is an empirical-research AI assistant. Its engine is <a href="https://github.com/brycewang-stanford/StatsPAI"><strong>StatsPAI</strong></a> (2,000+ functions, MIT license).
 </div>
 
 ## Star History
@@ -2317,3 +2350,13 @@ MIT
     <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=brycewang-stanford/Awesome-Journal-Skills&type=Date" />
   </picture>
 </a>
+
+<!-- BEGIN statspai-ecosystem (generated from brycewang-stanford/ecosystem.json) -->
+
+## StatsPAI ecosystem
+
+- **Library.** [StatsPAI](https://github.com/brycewang-stanford/StatsPAI) (causal inference and econometrics in Python, checked against R and Stata)
+- **Tools and evidence.** [stata-code](https://github.com/brycewang-stanford/stata-code) (lets coding agents, Jupyter and VS Code drive Stata) · [statspai-book](https://github.com/brycewang-stanford/statspai-book) (Causal Inference with AI Agents, a free online book in English and Chinese) · [awesome-econometric-books-with-code](https://github.com/brycewang-stanford/awesome-econometric-books-with-code) (econometrics textbooks redone in Python and checked against Stata, number by number) · [p-hacking-lab](https://github.com/brycewang-stanford/p-hacking-lab) (measures specification search by coding agents)
+- **Skills and workflows.** [Auto-Empirical-Research-Skills](https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills) (agent skills for empirical research) · [Awesome-Journal-Skills](https://github.com/brycewang-stanford/Awesome-Journal-Skills) (journal-specific skill packs) · [Free-Research-Crew](https://github.com/brycewang-stanford/Free-Research-Crew) (a crew of RA agents, you stay the PI) · [Paper-WorkFlow](https://github.com/brycewang-stanford/Paper-WorkFlow) (staged workflow from idea to draft)
+
+<!-- END statspai-ecosystem -->
