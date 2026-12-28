@@ -7,7 +7,7 @@ description: Use when targeting Laser & Photonics Reviews or deciding whether a 
 
 ## Journal positioning
 
-Laser & Photonics Reviews is a Wiley journal for laser physics and photonics. Despite
+Laser & Photonics Reviews (ISSN 1863-8880) is a Wiley journal for laser physics and photonics. Despite
 its title it is **not a review-only venue**: it publishes original Research Articles, which
 authors submit unsolicited, alongside Reviews and Perspectives, and in a sample of its 2026
 output original research made up most of the papers (OpenAlex, checked 2026-12-28). Wiley

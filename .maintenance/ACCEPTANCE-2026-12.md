@@ -126,6 +126,10 @@ Known limits:
   nothing about the chance of acceptance. At most six subjects are listed for a journal.
 - 《中国农村经济》, 《国际经贸探索》 and 《现代经济探讨》 had too few readable titles and keep their prose
   vocabulary.
+- After v1.5.0, 27 more venues got a subject vocabulary (703 to 730 of 740): 22 conferences from
+  Crossref, EuroVis from DBLP, and four journals once their ISSN was stated. Ten still have none: *Harvard Law Review*, *Yale
+  Law Journal*, *Journal of Machine Learning Research*, *The Burlington Magazine*, COLM, Eurographics,
+  Pacific Graphics and the three Chinese journals above.
 - The check does not find a missing citation whose author's name is also a common word (高峰, 李文化): it
   says INFO, not FAIL. Table numbers such as 表3-1 and 表一 are listed as not checked.
 - Published two-column PDFs are read only in part; the check says so.

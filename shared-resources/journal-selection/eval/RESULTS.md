@@ -16,12 +16,12 @@ This is a retrieval floor, not a ceiling on the capability: an agent reads each 
 
 | Configuration | n | R@1 | R@5 | R@10 | R@20 | MRR | any-rank | wrong-lane@10 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| `title` | 862 | 25.8% | 53.5% | 66.0% | 76.8% | 0.384 | 96.4% | 4.3% |
+| `title` | 862 | 25.1% | 53.4% | 66.2% | 77.3% | 0.381 | 96.6% | 4.4% |
 | `title (scope only)` | 862 | 18.2% | 36.9% | 46.6% | 54.6% | 0.269 | 84.9% | 6.3% |
-| `title+abstract` | 403 | 32.5% | 58.1% | 71.2% | 81.6% | 0.449 | 100.0% | 3.9% |
-| `title+context` | 862 | 41.0% | 71.2% | 80.6% | 87.0% | 0.540 | 97.8% | 4.3% |
-| `title+discipline` | 862 | 36.3% | 67.7% | 77.8% | 83.3% | 0.502 | 96.4% | 4.2% |
-| `oracle-discipline` | 862 | 41.9% | 77.1% | 85.7% | 91.1% | 0.566 | 96.4% | 3.9% |
+| `title+abstract` | 403 | 32.0% | 58.6% | 72.0% | 81.6% | 0.447 | 100.0% | 3.9% |
+| `title+context` | 862 | 40.8% | 71.1% | 80.6% | 87.2% | 0.539 | 98.0% | 4.4% |
+| `title+discipline` | 862 | 36.3% | 68.1% | 78.1% | 83.4% | 0.503 | 96.6% | 4.2% |
+| `oracle-discipline` | 862 | 42.0% | 77.0% | 85.5% | 90.7% | 0.567 | 96.6% | 3.9% |
 | _random baseline_ | — | 0.1% | 0.7% | 1.4% | 2.7% | — | — | — |
 
 `any-rank` = the true venue was retrieved at all, at any depth (it shares at least one index term with the query, in either vocabulary) — the ceiling every cutoff above is working against. It stops bounding anything once the query is long: `title+abstract` sends a median of 130 terms against a 900-deep index, so *some* term reaches the true venue essentially always, and its 100% is a property of the query length rather than a solved problem. Read it on the title rows. `wrong-lane@10` = share of top-10 slots given to a venue that publishes no empirical work, for a paper whose true venue does — the cheapest kind of obviously wrong suggestion, and the one an author notices first.
@@ -32,8 +32,8 @@ The matcher has five weighting constants (`RANK_DECAY`, `PHRASE_BONUS`, `PART_DI
 
 | Half | n | R@10 | MRR |
 |---|---:|---:|---:|
-| `dev` (tuned on) | 883 | 66.9% | 0.386 |
-| `test` (reported) | 862 | 66.0% | 0.384 |
+| `dev` (tuned on) | 883 | 66.4% | 0.380 |
+| `test` (reported) | 862 | 66.2% | 0.381 |
 
 A large gap between the two rows would mean the constants had been fitted to noise; they track each other closely, which is the point of publishing both.
 
@@ -52,8 +52,8 @@ A large gap between the two rows would mean the constants had been fitted to noi
 
 | Discipline | R@10 | n |
 |---|---:|---:|
-| cs-ai (conference) | 64.5% | 262 |
-| economics | 32.1% | 53 |
+| cs-ai (conference) | 63.0% | 262 |
+| economics | 30.2% | 53 |
 | finance | 82.5% | 40 |
 | accounting | 88.6% | 35 |
 | psychology | 57.6% | 33 |

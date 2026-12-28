@@ -29,6 +29,7 @@ accounts-of-chemical-research	crossref	0001-4842	0001-4842;1520-4898	Accounts of
 acs-catalysis	crossref	2155-5435	2155-5435;2155-5435	ACS Catalysis	17583	crossref-title
 acs-central-science	crossref	2374-7943	2374-7943;2374-7951	ACS Central Science	2830	crossref-title
 angewandte-chemie-international-edition	crossref	1433-7851	1433-7851;1521-3773	Angewandte Chemie International Edition	81442	crossref-title
+chem	crossref	2451-9294	2451-9294	Chem	2922	crossref-issn
 chemical-reviews	crossref	0009-2665	0009-2665;1520-6890	Chemical Reviews	10681	crossref-title
 chemical-society-reviews	crossref	0306-0012	0306-0012;1460-4744	Chemical Society Reviews	9298	crossref-title
 coordination-chemistry-reviews	crossref	0010-8545	0010-8545;0010-8545	Coordination Chemistry Reviews	10652	crossref-title
@@ -74,14 +75,21 @@ aaai-conference-on-human-computation-and-crowdsourcing	dblp	conf/hcomp		AAAI Con
 acm-asia-conference-on-computer-and-communications-security	dblp	conf/asiaccs		ACM Asia Conference on Computer and Communications Security (AsiaCCS)	0	dblp-venue
 acm-conference-on-designing-interactive-systems	dblp	conf/ACMdis		Conference on Designing Interactive Systems (DIS)	0	dblp-core-name
 acm-conference-on-intelligent-user-interfaces	dblp	conf/iui		International Conference on Intelligent User Interfaces (IUI)	0	dblp-core-name
+acm-conference-on-security-and-privacy-in-wireless-and-mobile-networks	crossref-proceedings	security and privacy in wireless and mobile networks		ACM Conference on Security and Privacy in Wireless and Mobile Networks	0	proceedings-title
 acm-ieee-international-conference-on-model-driven-engineering-languages-and-systems	dblp	conf/models		ACM/IEEE International Conference on Model Driven Engineering Languages and Systems (MoDELS)	0	dblp-venue
 acm-ieee-joint-conference-on-digital-libraries	dblp	conf/jcdl		ACM/IEEE Joint Conference on Digital Libraries (JCDL)	0	dblp-venue
 acm-ieee-symposium-on-logic-in-computer-science	dblp	conf/lics		ACM/IEEE Symposium on Logic in Computer Science (LICS)	0	dblp-venue
+acm-interactive-surfaces-and-spaces	crossref-proceedings	interactive surfaces and spaces		ACM Interactive Surfaces and Spaces	0	proceedings-title
+acm-international-conference-on-mobile-human-computer-interaction	crossref-proceedings	mobile human computer interaction		ACM International Conference on Mobile Human-Computer Interaction	0	proceedings-title
 acm-international-conference-on-multimedia-retrieval	dblp	conf/mir		International Conference on Multimedia Retrieval (ICMR)	0	dblp-core-name
+acm-international-conference-on-tangible-embedded-and-embodied-interaction	crossref-proceedings	tangible embedded and embodied interaction		ACM International Conference on Tangible, Embedded, and Embodied Interaction	0	proceedings-title
 acm-international-joint-conference-on-pervasive-and-ubiquitous-computing	dblp	conf/huc		ACM International Joint Conference on Pervasive and Ubiquitous Computing (UbiComp)	0	dblp-venue
 acm-international-symposium-on-high-performance-parallel-and-distributed-computing	dblp	conf/hpdc		International Symposium on High-Performance Parallel Distributed Computing (HPDC)	0	dblp-core-name
 acm-sigaccess-conference-on-computers-and-accessibility	dblp	conf/assets		International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS)	0	dblp-generic-prefix
 acm-siggraph-asia	dblp	conf/siggrapha		ACM SIGGRAPH Conference and Exhibition on Computer Graphics and Interactive Techniques in Asia (SIGGRAPH Asia)	0	dblp-org-acronym
+acm-siggraph-eurographics-symposium-on-computer-animation	crossref-proceedings	symposium on computer animation		ACM SIGGRAPH/Eurographics Symposium on Computer Animation	0	proceedings-title
+acm-siggraph-symposium-on-interactive-3d-graphics-and-games	crossref-proceedings	symposium on interactive 3d graphics and games		ACM SIGGRAPH Symposium on Interactive 3D Graphics and Games	0	proceedings-title
+acm-sigir-conference-on-human-information-interaction-and-retrieval	crossref-proceedings	human information interaction and retrieval		ACM SIGIR Conference on Human Information Interaction and Retrieval	0	proceedings-title
 acm-sigplan-international-conference-on-functional-programming	dblp	conf/icfp		ACM SIGPLAN International Conference on Functional Programming (ICFP)	0	dblp-venue
 acm-symposium-on-virtual-reality-software-and-technology	dblp	conf/vrst		ACM Symposium on Virtual Reality Software and Technology (VRST)	0	dblp-venue
 acm-workshop-on-hot-topics-in-networks	dblp	conf/hotnets		ACM Workshop on Hot Topics in Networks (HotNets)	0	dblp-venue
@@ -93,9 +101,16 @@ conference-and-labs-of-the-evaluation-forum	dblp	conf/clef		Conference and Labs 
 conference-on-computational-natural-language-learning	dblp	conf/conll		Conference on Computational Natural Language Learning (CoNLL)	0	dblp-venue
 conference-on-health-inference-and-learning	dblp	conf/chil		Conference on Health, Inference, and Learning (CHIL)	0	dblp-venue
 conference-on-lifelong-learning-agents	dblp	conf/collas		Conference on Lifelong Learning Agents (CoLLAs)	0	dblp-venue
+european-conference-on-information-retrieval	crossref-proceedings	advances in information retrieval		European Conference on Information Retrieval	0	proceedings-title
+european-conference-on-machine-learning-and-principles-and-practice-of-knowledge-discovery	crossref-proceedings	machine learning and knowledge discovery in databases		European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases	0	proceedings-title
 european-symposium-on-research-in-computer-security	dblp	conf/esorics		European Symposium on Research in Computer Security (ESORICS)	0	dblp-venue
+eurovis	dblp	conf/vissym		Eurographics Conference on Visualization (EuroVis)	0	dblp-acronym
 financial-cryptography-and-data-security	dblp	conf/fc		Financial Cryptography and Data Security (FC)	0	dblp-venue
+iacr-conference-on-cryptographic-hardware-and-embedded-systems	crossref	2569-2925		IACR Transactions on Cryptographic Hardware and Embedded Systems	0	override
+ieee-automatic-speech-recognition-and-understanding-workshop	crossref-proceedings	automatic speech recognition and understanding workshop		IEEE ASLI, formerly ASRU	0	proceedings-title
 ieee-conference-on-virtual-reality-and-3d-user-interfaces	dblp	conf/vr		IEEE Conference on Virtual Reality and 3D User Interfaces (VR)	0	dblp-venue
+ieee-international-conference-on-automation-science-and-engineering	crossref-proceedings	automation science and engineering		IEEE International Conference on Automation Science and Engineering	0	proceedings-title
+ieee-international-conference-on-robot-and-human-interactive-communication	crossref-proceedings	robot and human interactive communication		IEEE International Conference on Robot and Human Interactive Communication	0	proceedings-title
 ieee-international-conference-on-software-analysis-evolution-and-reengineering	dblp	conf/saner		IEEE International Conference on Software Analysis, Evolution, and Reengineering (SANER)	0	dblp-venue
 ieee-international-requirements-engineering-conference	dblp	conf/re		IEEE International Requirements Engineering Conference (RE)	0	dblp-venue
 ieee-international-symposium-on-biomedical-imaging	dblp	conf/isbi		IEEE International Symposium on Biomedical Imaging (ISBI)	0	dblp-venue
@@ -107,6 +122,7 @@ ieee-transactions-on-pattern-analysis-and-machine-intelligence	crossref	0162-882
 integration-of-constraint-programming-artificial-intelligence-and-operations-research	dblp	conf/cpaior		Integration of Constraint Programming, Artificial Intelligence, and Operations Research (CPAIOR)	0	dblp-venue
 international-conference-for-high-performance-computing-networking-storage-and-analysis	dblp	conf/sc		International Conference for High Performance Computing, Networking, Storage and Analysis (SC)	0	dblp-venue
 international-conference-on-3d-vision	dblp	conf/3dim		International Conference on 3D Vision (3DV)	0	dblp-venue
+international-conference-on-advanced-visual-interfaces	crossref-proceedings	advanced visual interfaces		International Conference on Advanced Visual Interfaces	0	proceedings-title
 international-conference-on-automated-machine-learning	dblp	conf/automl		International Conference on Automated Machine Learning (AutoML)	0	dblp-venue
 international-conference-on-automated-planning-and-scheduling	dblp	conf/icaps		International Conference on Automated Planning and Scheduling (ICAPS)	0	dblp-venue
 international-conference-on-computational-linguistics	dblp	conf/coling		International Conference on Computational Linguistics (COLING)	0	dblp-venue
@@ -116,18 +132,26 @@ international-conference-on-pattern-recognition	dblp	conf/icpr		International Co
 international-conference-on-principles-and-practice-of-constraint-programming	dblp	conf/cp		International Conference on Principles and Practice of Constraint Programming (CP)	0	dblp-venue
 international-conference-on-principles-of-knowledge-representation-and-reasoning	dblp	conf/kr		International Conference on Principles of Knowledge Representation and Reasoning (KR)	0	dblp-venue
 international-conference-on-theory-and-applications-of-satisfiability-testing	dblp	conf/sat		International Conference on Theory and Applications of Satisfiability Testing (SAT)	0	dblp-venue
+international-natural-language-generation-conference	crossref-proceedings	natural language generation		International Natural Language Generation Conference	0	proceedings-title
 international-semantic-web-conference	dblp	conf/semweb		International Semantic Web Conference (ISWC)	0	dblp-venue
 international-symposium-on-distributed-autonomous-robotic-systems	dblp	conf/dars		International Symposium on Distributed Autonomous Robotic Systems (DARS)	0	dblp-venue
 international-symposium-on-empirical-software-engineering-and-measurement	dblp	conf/esem		International Symposium on Empirical Software Engineering and Measurement (ESEM)	0	dblp-venue
 international-symposium-on-experimental-robotics	dblp	conf/iser		International Symposium on Experimental Robotics (ISER)	0	dblp-venue
+international-symposium-on-research-in-attacks-intrusions-and-defenses	crossref-proceedings	research in attacks intrusions and defenses		International Symposium on Research in Attacks, Intrusions and Defenses	0	proceedings-title
+international-symposium-on-robotics-research	crossref-proceedings	robotics research		International Symposium on Robotics Research	0	proceedings-title
+joint-international-conference-on-computational-linguistics-language-resources-and-evaluation	crossref-proceedings	language resources and evaluation		Joint International Conference on Computational Linguistics, Language Resources and Evaluation	0	proceedings-title
 journal-of-machine-learning-research	crossref	1532-4435	1532-4435	Journal of Machine Learning Research	0	crossref-title
 journal-of-the-acm	crossref	0004-5411	0004-5411;1557-735X	Journal of the ACM	3332	crossref-title
 machine-learning-for-health	crossref	3049-477X	3049-477X	Machine Learning Health	54	crossref-title
 medical-image-computing-and-computer-assisted-intervention	dblp	conf/miccai		International Conference on Medical Image Computing and Computer-Assisted Intervention (MICCAI)	0	dblp-venue
 mining-software-repositories	dblp	conf/msr		IEEE/ACM International Conference on Mining Software Repositories (MSR)	0	dblp-generic-prefix
 nature-machine-intelligence	crossref	2522-5839	2522-5839	Nature Machine Intelligence	1287	crossref-title
+privacy-enhancing-technologies-symposium	crossref	2299-0984		Proceedings on Privacy Enhancing Technologies	0	override
+robocup	crossref-proceedings	robot world cup		RoboCup Symposium	0	proceedings-title
 siam-international-conference-on-data-mining	dblp	conf/sdm		SIAM International Conference on Data Mining (SDM)	0	dblp-venue
 siam-journal-on-computing	crossref	0097-5397	0097-5397;1095-7111	SIAM Journal on Computing	3910	crossref-title
+sigdial-conference-on-discourse-and-dialogue	crossref-proceedings	special interest group on discourse and dialogue		SIGDIAL Conference on Discourse and Dialogue	0	proceedings-title
+starsem-conference-on-computational-semantics	crossref-proceedings	lexical and computational semantics		StarSem Conference on Computational Semantics	0	proceedings-title
 text-retrieval-conference	dblp	conf/trec		Text Retrieval Conference (TREC)	0	dblp-venue
 acta-automatica-sinica	site	https://www.aas.net.cn/cn/article/	0254-4156;1874-1029	Acta Automatica Sinica	382	issue lists 2024-2026
 acta-electronica-sinica	site	https://www.ejournal.org.cn/cn/issue/	0372-2112	Acta Electronica Sinica	399	issue lists 2025-2026
@@ -369,6 +393,7 @@ journal-of-fluid-mechanics	crossref	0022-1120	0022-1120;1469-7645	Journal of Flu
 journal-of-membrane-science	crossref	0376-7388	0376-7388	Journal of Membrane Science	26448	crossref-title
 journal-of-power-sources	crossref	0378-7753	0378-7753;0378-7753	Journal of Power Sources	40876	crossref-title
 journal-of-the-mechanics-and-physics-of-solids	crossref	0022-5096	0022-5096	Journal of the Mechanics and Physics of Solids	7677	crossref-title
+laser-and-photonics-reviews	crossref	1863-8880	1863-8880;1863-8899	Laser & Photonics Review	6103	crossref-issn
 light-science-and-applications	crossref	2047-7538	2047-7538	Light Science & Applications	2837	crossref-title
 nature-biomedical-engineering	crossref	2157-846X	2157-846X	Nature Biomedical Engineering	1759	crossref-title
 nature-electronics	crossref	2520-1131	2520-1131	Nature Electronics	1683	crossref-title
@@ -451,6 +476,7 @@ representations	crossref	0734-6018	0734-6018;1533-855X	Representations	2167	cros
 comparative-literature	crossref	0010-4124	0010-4124;1945-8517	Comparative Literature	3888	crossref-title
 modern-language-quarterly	crossref	0026-7929	0026-7929;1527-1943	Modern Language Quarterly	4960	crossref-title
 new-literary-history	crossref	0028-6087	0028-6087;1080-661X	New Literary History	2543	crossref-title
+pmla	crossref	0030-8129	0030-8129;1938-1530	PMLA/Publications of the Modern Language Association of America	16618	crossref-issn
 the-classical-quarterly	crossref	0009-8388	0009-8388;1471-6844	The Classical Quarterly	6590	crossref-title
 critical-inquiry	crossref	0093-1896	0093-1896;1539-7858	Critical Inquiry	3602	crossref-title
 journal-of-the-china-society-for-scientific-and-technical-information	site	https://qbxb.istic.ac.cn/CN/volumn/	1000-0135	Journal of the China Society for Scientific and Technical Information	400	issue lists 2023-2026
@@ -623,6 +649,7 @@ analysis	crossref	0003-2638	0003-2638;1467-8284	Analysis	8101	crossref-title
 ethics	crossref	0014-1704	0014-1704;1539-297X	Ethics	11112	crossref-title
 mind	crossref	0026-4423	0026-4423;1460-2113	Mind	16165	crossref-issn
 nous	crossref	0029-4624	0029-4624;1468-0068	Noûs	2976	crossref-title
+philosophy-and-public-affairs	crossref	0048-3915	0048-3915;1088-4963	Philosophy & Public Affairs	803	crossref-issn
 the-journal-of-aesthetics-and-art-criticism	crossref	0021-8529	0021-8529;1540-6245	Journal of Aesthetics and Art Criticism	11421	crossref-title
 the-journal-of-philosophy	crossref	0022-362X	0022-362X	The Journal of Philosophy	12801	crossref-title
 the-philosophical-review	crossref	0031-8108	0031-8108;1558-1470	The Philosophical Review	10367	crossref-title

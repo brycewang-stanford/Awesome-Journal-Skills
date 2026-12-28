@@ -135,7 +135,7 @@ print(f"ATT {att.estimate:.4f}  SE {att.se:.4f}")     # ATT 0.1104  SE 0.0387
 
 | 测试 | 结果 |
 |---|---|
-| [选刊](shared-resources/journal-selection/eval/RESULTS.md) | 403 篇已发表论文，只给标题和摘要，71.2% 的真实发表刊排进前 10；625 篇中文论文，只给标题，55.2% |
+| [选刊](shared-resources/journal-selection/eval/RESULTS.md) | 403 篇已发表论文，只给标题和摘要，72.0% 的真实发表刊排进前 10；625 篇中文论文，只给标题，55.2% |
 | [投稿前检查](showcase/presubmission-benchmark/RESULTS.md) | 47 处植入的机械缺陷找到 45 处，漏检项已公开 |
 | [实证案例](showcase/README.md) | 5 个真实数据案例，覆盖 DiD、IV、RDD、合成控制和 DML，附完整运行记录 |
 

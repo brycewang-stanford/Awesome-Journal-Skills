@@ -38,7 +38,7 @@ PMLA's constraints differ from a narrow specialist journal or a social-science v
 | Premium on            | A **significant problem** + implications drawn out                            | A narrow, specialist-only reading is off-fit                     |
 | Evidence              | **The text** — close reading, not data or statistics                          | No dataset, no replication; rigor means precise reading          |
 | Method                | **All methods and theoretical perspectives** welcome                          | Theory must illuminate texts, not replace reading                |
-| Publisher / owner     | **Cambridge University Press** / **MLA**                                       | Submitted via **PMLA's ScholarOne**, not Editorial Manager       |
+| Publisher / owner     | **Cambridge University Press** / **MLA**; ISSN 0030-8129                                       | Submitted via **PMLA's ScholarOne**, not Editorial Manager       |
 | Review model          | **Anonymous (blind)** — ≥ 2 reviewers, Editorial Board decides                | Remove first-person self-identification; use a cover sheet       |
 | Eligibility           | **MLA membership required** for the author (and all coauthors)                | Join the MLA before you submit                                   |
 | Length                | **Articles 6,000–9,000 words**; discursive notes counted                      | Works Cited and translations are excluded from the count         |

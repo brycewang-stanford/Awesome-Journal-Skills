@@ -247,6 +247,51 @@ class TestSourceOverrides(unittest.TestCase):
         self.assertEqual(sorted(set(fvt.SOURCE_OVERRIDES) - known), [])
 
 
+class TestProceedings(unittest.TestCase):
+    """A conference read from Crossref gets the papers of its own volumes only."""
+
+    def test_volumes_of_the_conference(self):
+        for container, words in (
+            ("Proceedings of the 2014 ACM conference on Security and privacy in wireless &amp; "
+             "mobile networks", "security and privacy in wireless and mobile networks"),
+            ("2024 33rd IEEE International Conference on Robot and Human Interactive "
+             "Communication (ROMAN)", "robot and human interactive communication"),
+            ("Machine Learning and Knowledge Discovery in Databases. Applied Data Science Track",
+             "machine learning and knowledge discovery in databases"),
+            ("RoboCup 2019: Robot World Cup XXIII", "robot world cup"),
+            ("Robotics Research", "robotics research"),
+        ):
+            self.assertTrue(fvt.is_volume_of(container, words), container)
+
+    def test_events_and_books_with_a_similar_name(self):
+        for container, words in (
+            ("Nordic Human-Computer Interaction Conference", "mobile human computer interaction"),
+            ("Handbook of Research on Mobile Human Computer Interaction",
+             "mobile human computer interaction"),
+            ("Advances in Natural Language Processing and Information Retrieval",
+             "advances in information retrieval"),
+            ("Advances in Robotics Research: From Lab to Market", "robotics research"),
+            ("Proceedings of the Second Workshop on Natural Language Generation, Evaluation, "
+             "and Metrics (GEM)", "natural language generation"),
+            ("Natural Language Generation", "natural language generation"),
+        ):
+            self.assertFalse(fvt.is_volume_of(container, words), container)
+
+    def test_one_year_does_not_fill_the_list(self):
+        page = {"message": {"items": [
+            {"title": [f"Paper {i}"], "container-title": ["Robotics Research"]} for i in range(9)]
+            + [{"title": ["Author Index"], "container-title": ["Robotics Research"]},
+               {"title": ["A chapter"], "container-title": ["Handbook of Robotics Research"]}]}}
+        with unittest.mock.patch.object(fvt, "fetch", return_value=page) as fetch:
+            titles = fvt.proceedings_titles("robotics research", 8)
+        self.assertEqual(titles, ["Paper 0", "Paper 1"] * 4)
+        self.assertEqual(fetch.call_count, 4)
+
+    def test_every_conference_is_in_the_index(self):
+        known = {v["venue_id"] for v in fvt.load_index()}
+        self.assertEqual(sorted(set(fvt.PROCEEDINGS) - known), [])
+
+
 class TestCrossrefAliasGuard(unittest.TestCase):
     """An alternate title that is another venue's *name* is that venue's, not an alias."""
 

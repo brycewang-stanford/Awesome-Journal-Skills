@@ -7,7 +7,7 @@ description: Use when targeting Philosophy & Public Affairs or deciding whether 
 
 ## Journal positioning
 
-Philosophy & Public Affairs, published by Wiley, brings philosophical rigor to **matters of
+Philosophy & Public Affairs (ISSN 0048-3915), published by Wiley, brings philosophical rigor to **matters of
 public concern** — justice, rights, equality, war and its ethics, democracy, immigration,
 bioethics, the environment, and questions of policy. Its defining expectation is a **rigorous,
 original argument** that genuinely bears on a problem people outside academic philosophy care

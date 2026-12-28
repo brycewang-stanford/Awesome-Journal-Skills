@@ -25,6 +25,8 @@ Free sources only, by venue type
 * **conferences → DBLP.** ``/search/venue/api`` resolves a name to a stream key
   (``conf/recsys``), then ``/search/publ/api?q=stream:conf/recsys:`` pages the titles.
   DBLP is the only free source that models a conference *series* as one thing.
+  Where its search does not resolve one, ``PROCEEDINGS`` names the words that the volume
+  titles of that conference carry in Crossref.
 * **OpenAlex is opt-in** (``--source openalex``), on the same reasoning as
   ``fetch_abstracts.py``: it meters usage against a daily budget. A request without a key,
   which is what this script sends, has $0.10 a day (its help pages, 2026-12-28) and is
@@ -137,6 +139,7 @@ import urllib.parse
 import urllib.request
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
+from datetime import date
 from pathlib import Path
 
 from venue_lib import ROOT, index_digest, tokenize
@@ -171,8 +174,66 @@ SOURCE_OVERRIDES: dict[str, tuple[str, str, str]] = {
              "Innovations in Theoretical Computer Science (ITCS)"),
     "conext": ("dblp", "conf/conext",
                "Conference on Emerging Network Experiment and Technology (CoNEXT)"),
+    # Conferences that publish in a journal of their own.
+    "iacr-conference-on-cryptographic-hardware-and-embedded-systems": (
+        "crossref", "2569-2925", "IACR Transactions on Cryptographic Hardware and Embedded Systems"),
+    "privacy-enhancing-technologies-symposium": (
+        "crossref", "2299-0984", "Proceedings on Privacy Enhancing Technologies"),
 }
-HARVESTABLE = ("crossref", "dblp", "openalex")
+# Conferences read from their proceedings in Crossref: venue -> the words every volume title
+# carries, normalised. For conferences the DBLP search does not resolve; it also answers some
+# scripts with a bot check, which this tool does not get around. Volume titles seen 2026-12-29.
+PROCEEDINGS: dict[str, str] = {
+    "acm-conference-on-security-and-privacy-in-wireless-and-mobile-networks":
+        "security and privacy in wireless and mobile networks",
+    "acm-interactive-surfaces-and-spaces": "interactive surfaces and spaces",
+    "acm-international-conference-on-mobile-human-computer-interaction":
+        "mobile human computer interaction",
+    "acm-international-conference-on-tangible-embedded-and-embodied-interaction":
+        "tangible embedded and embodied interaction",
+    "acm-siggraph-eurographics-symposium-on-computer-animation": "symposium on computer animation",
+    "acm-siggraph-symposium-on-interactive-3d-graphics-and-games":
+        "symposium on interactive 3d graphics and games",
+    "acm-sigir-conference-on-human-information-interaction-and-retrieval":
+        "human information interaction and retrieval",
+    "european-conference-on-information-retrieval": "advances in information retrieval",
+    "european-conference-on-machine-learning-and-principles-and-practice-of-knowledge-discovery":
+        "machine learning and knowledge discovery in databases",
+    "ieee-automatic-speech-recognition-and-understanding-workshop":
+        "automatic speech recognition and understanding workshop",
+    "ieee-international-conference-on-automation-science-and-engineering":
+        "automation science and engineering",
+    "ieee-international-conference-on-robot-and-human-interactive-communication":
+        "robot and human interactive communication",
+    "international-conference-on-advanced-visual-interfaces": "advanced visual interfaces",
+    "international-natural-language-generation-conference": "natural language generation",
+    "international-symposium-on-research-in-attacks-intrusions-and-defenses":
+        "research in attacks intrusions and defenses",
+    "international-symposium-on-robotics-research": "robotics research",
+    "joint-international-conference-on-computational-linguistics-language-resources-and-evaluation":
+        "language resources and evaluation",
+    "robocup": "robot world cup",
+    "sigdial-conference-on-discourse-and-dialogue": "special interest group on discourse and dialogue",
+    "starsem-conference-on-computational-semantics": "lexical and computational semantics",
+}
+# What a volume title may hold besides those words. Any other word makes it another event:
+# "Nordic Human-Computer Interaction Conference", "Workshop on Hybrid Intelligence for ...".
+_VOLUME_WORDS = frozenset("""
+a acm and annual applied asian companion conference data demo european eurographics first
+generation challenges ieee in international joint meeting of on part proceedings research robocup
+science second sem siggraph sigir sigdial symposium the third track fourth fifth sixth seventh
+eighth ninth tenth eleventh twelfth thirteenth fourteenth fifteenth sixteenth seventeenth
+eighteenth nineteenth twentieth wisec iss mobilehci tei sca i3d chiir ecir ecml pkdd asru case ro
+man roman avi inlg raid isrr lrec coling
+""".split())
+_VOLUME_NUMBER = re.compile(r"(19|20)\d\d|\d{1,3}(st|nd|rd|th)?|[ivxl]+")
+# Also the title of a book, whose chapters are not the conference's papers.
+_TEXTBOOK_TITLES = frozenset({"natural language generation"})
+_NOT_A_PAPER = re.compile(
+    r"^(correction|erratum|retract|preface|foreword|keynote|welcome|front ?matter|back ?matter)"
+    r"|copyright (page|notice)|(author|subject) index|table of contents|title page|\bcommittees?$"
+    r"|\bpreface$|^(program|technical program|sponsors|reviewers|message from)\b", re.I)
+HARVESTABLE = ("crossref", "crossref-proceedings", "dblp", "openalex")
 # Titles read from the journal's own site by a maintainer; see ``site_topics.py``. No pass of
 # this tool can fetch them again, so it keeps their vocabularies and source rows as they are.
 SITE = "site"
@@ -811,6 +872,9 @@ def resolve_one(venue: dict, taken: set[str], use_openalex: bool) -> dict | None
     others = taken - {norm_name(name)}
     order = ((dblp_conference, crossref_journal) if venue["venue_type"] == "conference"
              else (crossref_journal, dblp_conference))
+    if venue["venue_id"] in PROCEEDINGS:
+        return {"provider": "crossref-proceedings", "key": PROCEEDINGS[venue["venue_id"]],
+                "issns": [], "name": name, "works": 0, "rule": "proceedings-title"}
     override = SOURCE_OVERRIDES.get(venue["venue_id"])
     if override:
         provider, key, source_name = override
@@ -1040,7 +1104,51 @@ def openalex_titles(source_id: str, want: int) -> list[str]:
     return titles[:want]
 
 
+def is_volume_of(container: str, words: str) -> bool:
+    """Whether a volume title names the event ``words`` stands for, and nothing else."""
+    text = html.unescape(html.unescape(container)).lower().replace("&", " and ")
+    text = " ".join(re.findall(r"[a-z0-9]+", text))
+    if text == words and words in _TEXTBOOK_TITLES:
+        return False
+    before, found, after = f" {text} ".partition(f" {words} ")
+    return bool(found) and all(w in _VOLUME_WORDS or _VOLUME_NUMBER.fullmatch(w)
+                               for w in (before + " " + after).split())
+
+
+def proceedings_titles(words: str, want: int) -> list[str]:
+    """Paper titles of a conference, newest volumes first.
+
+    Crossref has no record for a conference series, only a relevance search over volume
+    titles that also returns every similar event, so each result's volume is checked.
+    No year gives more than a quarter of the list: one volume is one year's fashion.
+    """
+    titles: list[str] = []
+    for year in range(date.today().year, FROM_YEAR - 1, -1):
+        url = ("https://api.crossref.org/works?" + urllib.parse.urlencode({
+            "query.container-title": words, "rows": 200, "select": "title,container-title",
+            "filter": "type:proceedings-article,type:book-chapter,"
+                      f"from-pub-date:{year}-01-01,until-pub-date:{year}-12-31"}))
+        if _mailto():
+            url += f"&mailto={urllib.parse.quote(_mailto())}"
+        try:
+            items = fetch(url).get("message", {}).get("items") or []
+        except Refused:
+            break
+        except Declined:
+            _CUT_SHORT.add(words)
+            break
+        own = [clean_title(raw) for item in items
+               if any(is_volume_of(c, words) for c in item.get("container-title") or [])
+               for raw in item.get("title") or []]
+        titles += [c for c in own if c and not _NOT_A_PAPER.search(c)][:max(1, want // 4)]
+        if len(titles) >= want:
+            break
+    return titles[:want]
+
+
 def harvest_titles(record: dict, want: int = HARVEST_TITLES) -> list[str]:
+    if record["provider"] == "crossref-proceedings":
+        return proceedings_titles(record["key"], want)
     if record["provider"] == "crossref":
         return crossref_titles(record.get("issns") or [record["key"]], want)
     if record["provider"] == "dblp":

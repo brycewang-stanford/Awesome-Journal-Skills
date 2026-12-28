@@ -9,6 +9,13 @@ project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Added
+
+- **27 more venues have a subject vocabulary**, 730 of 740 in all: 23 conferences such as CHES, PETS,
+  ECIR, ECML PKDD, TEI, RO-MAN and SIGDIAL, and *Chem*, *Laser & Photonics Reviews*, *PMLA* and *Philosophy &
+  Public Affairs*. Before, a title alone could hardly reach them. Results on the test papers are level
+  (top 10 for 72.0% with title and abstract).
+
 ## [1.5.0] — 2026-12-29
 
 ### Added

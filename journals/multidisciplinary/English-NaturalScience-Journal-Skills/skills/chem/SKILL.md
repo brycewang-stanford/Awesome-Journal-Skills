@@ -7,7 +7,7 @@ description: Use when targeting Chem (Cell Press) or deciding whether a chemistr
 
 ## Journal positioning
 
-Chem is the Cell Press flagship chemistry journal, publishing fundamental chemical discoveries that address big problems — sustainability, energy, medicine, materials — rather than incremental advances within a subfield. The readership spans all of chemistry and expects a paper to matter to someone working in a different area of chemistry or at the chemistry-biology/physics interface. Chem explicitly rewards work that connects chemical insight to large-scale societal or scientific challenges. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the Cell Press / Chem site and submission system.
+Chem (ISSN 2451-9294) is the Cell Press flagship chemistry journal, publishing fundamental chemical discoveries that address big problems — sustainability, energy, medicine, materials — rather than incremental advances within a subfield. The readership spans all of chemistry and expects a paper to matter to someone working in a different area of chemistry or at the chemistry-biology/physics interface. Chem explicitly rewards work that connects chemical insight to large-scale societal or scientific challenges. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the Cell Press / Chem site and submission system.
 
 ## When to trigger
 

@@ -15,7 +15,7 @@ ranked, reasoned shortlist across the whole repository. Complements the per-jour
 | [`venue-index.tsv`](venue-index.tsv) | **Stable** index of **740 venues** — every venue the repository covers, whether as a depth pack or as a profile inside a discipline bundle. Human-readable: 40 scope terms per venue. |
 | [`scope-postings.tsv`](scope-postings.tsv) | The retrieval index behind the matcher: the same ranked vocabulary, 900 terms deep, inverted. Generated; not meant to be read. |
 | [`topic-postings.tsv`](topic-postings.tsv) | The **second** retrieval index, in the register a query is actually in: what each venue *publishes about*, derived from the titles of its own articles rather than from prose about how to submit to it. Same shape, same weighting, merged at match time. Generated over the network by [`tools/fetch_venue_topics.py`](../../tools/fetch_venue_topics.py); not meant to be read. |
-| [`venue-sources.tsv`](venue-sources.tsv) | Which bibliographic source each venue was resolved to, and by which rule. This one **is** meant to be read: a wrong resolution does not degrade the ranking, it fills a venue's vocabulary with another venue's subjects, so every mapping is a reviewable line with its ISSN or DBLP stream key next to it. |
+| [`venue-sources.tsv`](venue-sources.tsv) | Which bibliographic source each venue was resolved to, and by which rule. This one **is** meant to be read: a wrong resolution does not degrade the ranking, it fills a venue's vocabulary with another venue's subjects, so every mapping is a reviewable line with its ISSN, DBLP stream key or proceedings title next to it. |
 | [`ladder.tsv`](ladder.tsv) | **1,385 adjacency edges** for the resubmission ladder: which venues each pack names as siblings or alternatives, with a mention count and a same-discipline flag. Candidate adjacency, not a ranking. |
 | [`discipline-adjacency.tsv`](discipline-adjacency.tsv) | Which disciplines routinely stand in for one another, collapsed from the venue graph. Widens the matcher's discipline prior so a finance paper still reaches general economics. A pair needs at least three edges to be listed; disciplines without one, `economics/labor` among them, have no row and are not widened. |
 | [`eval/`](eval/README.md) | A 1,745-paper gold set, split into a tuning half and a held-out half, and a harness that scores the candidate-generation step — so an index regression shows up as a failing number rather than a quietly worse recommendation. |
@@ -48,7 +48,7 @@ the true venue was not retrieved at any depth for one gold paper in seven.
 
 `topic-postings.tsv` supplies the missing register. For each venue it holds a ranked
 TF-IDF vocabulary over the titles of articles the venue actually published, harvested
-from Crossref (journals), DBLP (conference series) and, for Chinese journals, their issue
+from Crossref (journals, and the proceedings of 20 conferences), DBLP (conference series) and, for Chinese journals, their issue
 lists. The two files have the same
 shape, are weighted the same way, and are merged at match time; document frequency is
 computed **per file**, because a term's rarity among published titles is a different
@@ -56,8 +56,8 @@ measurement from its rarity among editorial prose.
 
 Three things follow that a reader should hold on to:
 
-- **Not every venue has one.** The subject vocabulary reaches 703 of the 740 venues: 437 of
-  the 442 international journals, 144 of the 170 conferences and 125 of the 128
+- **Not every venue has one.** The subject vocabulary reaches 730 of the 740 venues: 438 of
+  the 442 international journals, 167 of the 170 conferences and 125 of the 128
   Chinese-language journals. Crossref knew only 11 of the 76 Chinese journals that state an
   ISSN (2026-12-27), and two of those led to another publisher's articles, so their titles
   come from the journals' own issue lists or, where a site could not be read, from a public
