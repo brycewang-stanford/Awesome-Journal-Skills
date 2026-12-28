@@ -567,6 +567,29 @@ def read(path: Path, limit: int | None = None) -> str:
     return text[:limit] if limit else text
 
 
+def pack_dirs(root: Path | None = None) -> list[Path]:
+    """Every installable pack, by name: ``journals/<section>/<Pack>`` plus the root toolkit.
+
+    The order is by pack name, not by path, so generated files do not depend on which
+    discipline folder a pack sits in.
+    """
+    root = root or ROOT
+    plugins = [*root.glob("*/.claude-plugin/plugin.json"),
+               *root.glob("journals/*/*/.claude-plugin/plugin.json")]
+    return sorted((p.parent.parent for p in plugins), key=lambda p: p.name)
+
+
+def pack_path(name: str) -> Path:
+    """Directory of a pack given its folder name; a non-existent path if there is none."""
+    return next((p for p in pack_dirs() if p.name == name), ROOT / "journals" / name)
+
+
+def pack_of(path: Path) -> str:
+    """Folder name of the pack that holds ``path`` (first path component outside packs)."""
+    parts = path.relative_to(ROOT).parts
+    return parts[2] if parts[0] == "journals" and len(parts) > 2 else parts[0]
+
+
 def is_depth_pack(pack: Path) -> bool:
     """A depth pack = one venue, many venue-specific skills."""
     if not (pack / ".claude-plugin" / "plugin.json").exists():
@@ -1068,7 +1091,7 @@ def _skill_slugs() -> set[str]:
     took roughly half of every English pack's keyword budget.
     """
     slugs: set[str] = set()
-    for skill in ROOT.glob("*/skills/*/SKILL.md"):
+    for skill in (s for pack in pack_dirs() for s in pack.glob("skills/*/SKILL.md")):
         parts = skill.parent.name.split("-")
         for cut in range(2, len(parts) + 1):
             slugs.add("-".join(parts[:cut]))

@@ -8,7 +8,7 @@ body:
     attributes:
       label: 位置 · Where
       description: 文件路径（最好带行号）· File path, ideally with line number
-      placeholder: e.g. NEJM-Skills/skills/nejm-submission/SKILL.md:42
+      placeholder: e.g. journals/medicine/NEJM-Skills/skills/nejm-submission/SKILL.md:42
     validations:
       required: true
   - type: textarea

@@ -76,7 +76,7 @@ node_modules/
 ## 4. `LICENSE` (verbatim)
 
 Standard MIT License, `Copyright (c) 2026 Bryce Wang`. Copy the body of
-`Economic-Research-Journal-Skills/LICENSE` exactly.
+`journals/economics-business/Economic-Research-Journal-Skills/LICENSE` exactly.
 
 ## 5. Discipline skill-sets (12 skills; replace `{p}` with PREFIX)
 
@@ -156,7 +156,7 @@ description: Use when <precise trigger condition> for a <TITLE> manuscript. <One
 
 ## 6. README skeleton (both languages)
 
-Mirror `Economic-Research-Journal-Skills/README.md`:
+Mirror `journals/economics-business/Economic-Research-Journal-Skills/README.md`:
 title + centered cover `<img src="assets/cover.svg" ...>` (use `.svg` placeholder;
 do **not** invent a binary), 4 shields (License/Journal/Index/Claude Code),
 `English | [简体中文](README.zh-CN.md)` switcher, one-paragraph positioning, a

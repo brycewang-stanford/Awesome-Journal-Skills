@@ -74,7 +74,7 @@ import sys
 from collections import Counter
 
 from freshness_audit import last_verified
-from venue_lib import CONFERENCE_ALIASES, CONFERENCE_DEPTH_PACKS, ROOT, read
+from venue_lib import CONFERENCE_ALIASES, CONFERENCE_DEPTH_PACKS, ROOT, pack_path, read
 from venue_rules import find_block
 
 OUT = ROOT / ".maintenance" / "CYCLE-CURRENCY.md"
@@ -211,7 +211,7 @@ def collect(today: dt.date | None = None) -> list[dict]:
     today = today or dt.date.today()
     records: list[dict] = []
     for pack in sorted(CONFERENCE_DEPTH_PACKS):
-        source_map = ROOT / pack / "resources" / "official-source-map.md"
+        source_map = pack_path(pack) / "resources" / "official-source-map.md"
         if not source_map.exists():
             records.append({
                 "pack": pack, "alias": aliases_for(pack)[0], "edition": None,

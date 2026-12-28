@@ -25,7 +25,7 @@ import re
 import sys
 from pathlib import Path
 
-from venue_lib import IMPORTED, ROOT
+from venue_lib import IMPORTED, ROOT, pack_dirs
 
 ROOT_MARKETPLACE = ROOT / ".claude-plugin" / "marketplace.json"
 SEMVER = re.compile(r"^\d+\.\d+\.\d+$")
@@ -40,11 +40,7 @@ def dump(path: Path, data: dict) -> None:
 
 
 def first_party_packs() -> list[Path]:
-    return [
-        plugin.parent.parent
-        for plugin in sorted(ROOT.glob("*/.claude-plugin/plugin.json"))
-        if plugin.parent.parent.name not in IMPORTED
-    ]
+    return [pack for pack in pack_dirs() if pack.name not in IMPORTED]
 
 
 def main(argv: list[str]) -> int:
@@ -89,7 +85,7 @@ def main(argv: list[str]) -> int:
         root["version"] = args.version
     updated = 0
     for entry in root.get("plugins", []):
-        source = entry.get("source", "").lstrip("./").rstrip("/")
+        source = Path(entry.get("source", "")).name
         if source in touched:
             entry["version"] = args.version
             updated += 1

@@ -2,7 +2,7 @@
 
 **Manuscript:** Otani and Yang, "Trade Tensions Meet the Gig Economy: Evidence from the 2025 Halving of Chinese Travel to Japan," arXiv:2611.21070v1 (CC BY 4.0). Read in full: LaTeX source `07_1_main_tourism_shock.tex` (532 lines), all ten table `.tex` files, the main-text figures, and the compiled PDF (39 pp.).
 **Hypothetical target:** *American Economic Review: Insights*.
-**Venue bar:** `AER-Insights-Skills/resources/official-source-map.md` (submission rules re-verified 2026-11-23) and the pack skills `aeri-topic-selection`, `aeri-identification`, `aeri-robustness`, `aeri-tables-figures`, `aeri-writing-style`, `aeri-replication-package`, `aeri-referee-strategy`, `aeri-submission`.
+**Venue bar:** `journals/economics-business/AER-Insights-Skills/resources/official-source-map.md` (submission rules re-verified 2026-11-23) and the pack skills `aeri-topic-selection`, `aeri-identification`, `aeri-robustness`, `aeri-tables-figures`, `aeri-writing-style`, `aeri-replication-package`, `aeri-referee-strategy`, `aeri-submission`.
 **Method:** `shared-resources/submission-readiness/readiness-checklist.md`. Dimension 7 uses the stage-0 preflight (`00-preflight.json`, `00-preflight-pdf.txt`).
 
 Locations use the PDF numbering. Main text: §1 Introduction (pp. 2–5), §2 Data (2.1 Tourism, 2.2 Spot-work), §3 Empirical Strategy, §4 Results (4.1 DiD, 4.2 Event study, 4.3 Additional analysis, 4.4 Robustness), §5 Conclusion (p. 16). References are on pp. 17–18 and the Supplementary Appendix on pp. 19–39 (A Tourism data, B Spot-work data, C.1–C.8 additional analysis). There are five main-text exhibits: Fig. 1 (p. 3), Fig. 2 (p. 7), Table 1 (p. 11), Fig. 3 (p. 13) and Fig. 4 (p. 14).

@@ -22,7 +22,7 @@ Stata MCP. This campaign fixes that.
   `resources/README`. The section is mostly a pointer + which estimators matter for that
   venue, so it stays well under the clone-audit similarity threshold.
 - **Validated, not asserted:** the loop was run end-to-end on synthetic data —
-  [`Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md`](../Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md)
+  [`Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md`](../journals/economics-business/Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md)
   — every number there is a real tool return (CS −0.0272 vs biased TWFE −0.0227,
   pre-trends p=0.155, honest-DiD breakdown point).
 

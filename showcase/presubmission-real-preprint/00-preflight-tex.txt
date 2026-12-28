@@ -1,5 +1,5 @@
 【Preflight】07_1_main_tourism_shock.tex (tex) → AER: Insights
-【Venue rules】American Economic Review: Insights — verified 2026-11-23 (AER-Insights-Skills/resources/official-source-map.md)
+【Venue rules】American Economic Review: Insights — verified 2026-11-23 (journals/economics-business/AER-Insights-Skills/resources/official-source-map.md)
 【Mechanical verdict】NO-GO  (2 FAIL · 1 FLAG · 2 INFO)
 【Counts】abstract_words=100, abstract_chars=100, main_text_words=5051, main_text_chars=5051, main_exhibits=5, word_cap_after_exhibits=6000, keywords=5
 

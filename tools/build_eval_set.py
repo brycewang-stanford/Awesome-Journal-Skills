@@ -71,7 +71,7 @@ def harvest() -> list[dict]:
 
     gold: list[dict] = []
     seen_titles: set[str] = set()
-    for pack_dir, venue in sorted(by_pack.items()):
+    for pack_dir, venue in sorted(by_pack.items(), key=lambda kv: Path(kv[0]).name):
         library = ROOT / pack_dir / "resources" / "exemplars" / "library.md"
         if not library.exists():
             continue

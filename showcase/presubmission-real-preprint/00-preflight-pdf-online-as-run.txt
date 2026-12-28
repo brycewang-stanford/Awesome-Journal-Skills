@@ -1,5 +1,5 @@
 【Preflight】paper.pdf (pdf) → AER: Insights
-【Venue rules】American Economic Review: Insights — verified 2026-11-23 (AER-Insights-Skills/resources/official-source-map.md)
+【Venue rules】American Economic Review: Insights — verified 2026-11-23 (journals/economics-business/AER-Insights-Skills/resources/official-source-map.md)
 【Mechanical verdict】NO-GO  (4 FAIL · 3 FLAG · 0 INFO)
 【Counts】abstract_words=100, abstract_chars=100, main_text_words=5565, main_text_chars=5565, keywords=5, references=23, in_text_citations=31
 

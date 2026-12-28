@@ -62,35 +62,35 @@ python3 tools/match_venues.py \
   1. Journal of Human Resources  [journal-of-human-resources]
      economics/labor · journal · empirical · international · tier: field · depth
      match 1.00 via: earnings, low-wage, mandates, labor, motherhood, administrative earnings
-     read: Journal-of-Human-Resources-Skills/resources/official-source-map.md
+     read: journals/economics-business/Journal-of-Human-Resources-Skills/resources/official-source-map.md
   2. Journal of Labor Economics  [journal-of-labor-economics]
      economics/labor · journal · empirical · international · tier: field · depth
      match 0.76 via: earnings, wage, labor, employer, effects, leave
-     read: Journal-of-Labor-Economics-Skills/resources/official-source-map.md
+     read: journals/economics-business/Journal-of-Labor-Economics-Skills/resources/official-source-map.md
   3. Journal of Policy Analysis and Management  [journal-of-policy-analysis-and-management]
      public-policy · journal · empirical · international · tier: field · depth
      match 0.38 via: policy, family leave, paid family, take-up, leave, paid
-     read: Journal-of-Policy-Analysis-and-Management-Skills/resources/official-source-map.md
+     read: journals/social-sciences/Journal-of-Policy-Analysis-and-Management-Skills/resources/official-source-map.md
   4. AEJ Economic Policy  [aej-economic-policy]
      economics/policy · journal · empirical · international · tier: field · depth
      match 0.24 via: policy, take-up, effects, estimates, earnings, staggered
-     read: AEJ-Economic-Policy-Skills/resources/official-source-map.md
+     read: journals/economics-business/AEJ-Economic-Policy-Skills/resources/official-source-map.md
   5. World Bank Economic Review  [world-bank-economic-review]
      economics/development · journal · empirical · international · tier: field · depth
      match 0.21 via: policy, labor, take-up, force, earnings, labor force
-     read: World-Bank-Economic-Review-Skills/resources/official-source-map.md
+     read: journals/economics-business/World-Bank-Economic-Review-Skills/resources/official-source-map.md
   6. European Sociological Review  [european-sociological-review]
      sociology · journal · empirical · international · tier: field · depth
      match 0.20 via: wage, mothers, effects, family, paid, growth
-     read: European-Sociological-Review-Skills/resources/official-source-map.md
+     read: journals/social-sciences/European-Sociological-Review-Skills/resources/official-source-map.md
   7. Journal of Public Economics  [journal-of-public-economics]
      economics/public · journal · empirical · international · tier: field · depth
      match 0.20 via: policy, take-up, labor, earnings, wage, estimates
-     read: Journal-of-Public-Economics-Skills/resources/official-source-map.md
+     read: journals/economics-business/Journal-of-Public-Economics-Skills/resources/official-source-map.md
   8. American Sociological Review  [american-sociological-review]
      sociology · journal · empirical · international · tier: top-3 sociology · depth
      match 0.19 via: motherhood, mothers, administrative, labor, earnings, family
-     read: American-Sociological-Review-Skills/resources/official-source-map.md
+     read: journals/social-sciences/American-Sociological-Review-Skills/resources/official-source-map.md
 
 Next: open each candidate's pack before ranking it. Live facts (fees, acceptance, turnaround, page limits) are only in the source map.
 ```

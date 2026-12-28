@@ -37,7 +37,7 @@ import re
 import sys
 from collections import Counter
 
-from venue_lib import ROOT, is_depth_pack, read
+from venue_lib import ROOT, is_depth_pack, pack_dirs, read
 
 OUT = ROOT / ".maintenance" / "FRESHNESS.md"
 
@@ -81,8 +81,7 @@ def last_verified(text: str, today: dt.date) -> tuple[dt.date | None, str]:
 
 def collect(today: dt.date) -> list[dict]:
     records: list[dict] = []
-    for plugin in sorted(ROOT.glob("*/.claude-plugin/plugin.json")):
-        pack = plugin.parent.parent
+    for pack in pack_dirs():
         source_map = pack / "resources" / "official-source-map.md"
         if not source_map.exists():
             continue

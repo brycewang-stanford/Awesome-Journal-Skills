@@ -7,7 +7,7 @@
 ## Summary block
 
 ```text
-【Venue / family】ACL 2027 via ACL Rolling Review (January 2027 cycle, submission 4 Jan 2027) / form B, the ARR review form (calibrated 2026-11-23 from ACL-Skills/resources/official-source-map.md, acl-review-process, acl-experiments, acl-related-work, acl-reproducibility, acl-submission)
+【Venue / family】ACL 2027 via ACL Rolling Review (January 2027 cycle, submission 4 Jan 2027) / form B, the ARR review form (calibrated 2026-11-23 from journals/computer-science/ACL-Skills/resources/official-source-map.md, acl-review-process, acl-experiments, acl-related-work, acl-reproducibility, acl-submission)
 【Desk-screen】send out — in scope (multilingual instruction-data selection, core *ACL topic), Limitations section present, anonymized repository; desk-reject risk LOW
 【Referee forms】R1 (soundness/evaluation): Soundness 3 · Excitement 3.5 · Overall 3 · Conf 4
                 R2 (excitement/novelty/positioning): Soundness 3.5 · Excitement 2.5 · Overall 3 · Conf 4

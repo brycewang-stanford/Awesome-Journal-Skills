@@ -23,7 +23,7 @@
 >
 > The diagnostic battery belongs in the bundled Internet Appendix. Standard JF attacks are "already in [paper]", "not general-interest", "data mining / multiple testing", and "economically trivial". The mechanics (60-page limit, abstract of 100 words or fewer, per-author disclosure, IA format) are covered by preflight. A JF referee does not soften, but does not raise objections the paper already answers.
 
-Sources: `Journal-of-Finance-Skills/resources/official-source-map.md`, `skills/jf-referee-strategy/SKILL.md`, `skills/jf-identification/SKILL.md`.
+Sources: `journals/economics-business/Journal-of-Finance-Skills/resources/official-source-map.md`, `skills/jf-referee-strategy/SKILL.md`, `skills/jf-identification/SKILL.md`.
 
 ---
 

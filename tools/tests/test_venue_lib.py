@@ -279,7 +279,7 @@ class TestCommittedIndex(unittest.TestCase):
                  for name in (row["display_name"], *row["aliases"].split(";"))}
         lost = []
         for bundle, meta in v.BUNDLES.items():
-            for skill in (v.ROOT / bundle / "skills").glob("*/SKILL.md"):
+            for skill in (v.pack_path(bundle) / "skills").glob("*/SKILL.md"):
                 name = v.h1_display_name(v.read(skill), "")
                 if (name and not skill.parent.name.endswith("-workflow")
                         and (meta["region"], v.name_key(name)) not in names):
@@ -292,7 +292,7 @@ class TestCommittedIndex(unittest.TestCase):
 
     def test_every_chinese_depth_pack_states_its_chinese_name(self):
         missing = [r["venue_id"] for r in self.rows.values()
-                   if r["pack_dir"] in v.CHINA and not re.search("[一-鿿]", r["aliases"])]
+                   if r["pack_dir"].rsplit("/", 1)[-1] in v.CHINA and not re.search("[一-鿿]", r["aliases"])]
         self.assertEqual(missing, [])
 
 

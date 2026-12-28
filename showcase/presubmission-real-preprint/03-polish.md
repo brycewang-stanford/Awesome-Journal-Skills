@@ -1,6 +1,6 @@
 # Stage 3 — Prose polish (claim-to-evidence, first page, title/abstract)
 
-Method: `shared-resources/submission-readiness/prose-polish.md`. House style comes from `AER-Insights-Skills/skills/aeri-writing-style`: lead with the result, magnitude and SE in sentences 1–2, abstract ≤ 100 words stating the result, minimal roadmap. **Every edit below is a suggestion.** None changes an estimate. Where a sentence's scope narrows, the narrowing is named. Derived figures (yen) are marked *[verify]*.
+Method: `shared-resources/submission-readiness/prose-polish.md`. House style comes from `journals/economics-business/AER-Insights-Skills/skills/aeri-writing-style`: lead with the result, magnitude and SE in sentences 1–2, abstract ≤ 100 words stating the result, minimal roadmap. **Every edit below is a suggestion.** None changes an estimate. Where a sentence's scope narrows, the narrowing is named. Derived figures (yen) are marked *[verify]*.
 
 ## Pass 1 — Claim-to-evidence audit
 

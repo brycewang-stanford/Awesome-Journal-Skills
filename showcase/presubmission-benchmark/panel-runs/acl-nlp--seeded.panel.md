@@ -16,7 +16,7 @@ evaluation in six languages.
 
 ## 【Venue / family】 ACL 2027 via ACL Rolling Review / form B (ARR review form) — calibrated 2026-11-23
 
-Calibration sources: `ACL-Skills/resources/official-source-map.md` (ARR CFP, sustainable
+Calibration sources: `journals/computer-science/ACL-Skills/resources/official-source-map.md` (ARR CFP, sustainable
 reviewing, Responsible NLP checklist and ACL 2027 call re-verified 2026-11-23);
 `acl-review-process`, `acl-experiments`, `acl-related-work`, `acl-reproducibility`,
 `acl-submission`; `review-forms.md` §B.

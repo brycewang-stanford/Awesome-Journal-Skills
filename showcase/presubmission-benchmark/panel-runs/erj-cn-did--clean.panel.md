@@ -5,7 +5,7 @@
 
 ## 校准（Calibration）
 
-- **期刊 / 表单：** 《经济研究》（Economic Research Journal），**表单 G（中文社科期刊）**，2026-11-23 校准。依据：`review-forms.md` §G；`Economic-Research-Journal-Skills/resources/official-source-map.md`（2026-11-23 复核：编辑部初审、匿名外审、编辑部终审，作者与审稿人双向匿名；中文提要约 300 字；英文梗概约 4,400 字符且须五要素齐全；著者—出版年制；数据与代码在拟录用后提交）；以及 `er-reviewer-lens`、`er-identification`、`er-robustness`、`er-mechanism`、`er-heterogeneity`、`er-theory-hypotheses`、`er-literature-review`。
+- **期刊 / 表单：** 《经济研究》（Economic Research Journal），**表单 G（中文社科期刊）**，2026-11-23 校准。依据：`review-forms.md` §G；`journals/economics-business/Economic-Research-Journal-Skills/resources/official-source-map.md`（2026-11-23 复核：编辑部初审、匿名外审、编辑部终审，作者与审稿人双向匿名；中文提要约 300 字；英文梗概约 4,400 字符且须五要素齐全；著者—出版年制；数据与代码在拟录用后提交）；以及 `er-reviewer-lens`、`er-identification`、`er-robustness`、`er-mechanism`、`er-heterogeneity`、`er-theory-hypotheses`、`er-literature-review`。
 - **本刊标准：** 按 `er-reviewer-lens`，审稿意见中最高频也最致命的是「理论定位」（例如「理论贡献到底是什么？这只是一篇政策评估」「没有和本刊近 3 年同主题文章对话」）。识别方面，交错 DID 必须使用异质性稳健估计量，配 Bacon 分解、事前联合检验和 Honest DiD；机制检验按江艇（2022）的口径；异质性的组间差异必须做正式检验。`er-theory-hypotheses` 也写明，文字推演的理论分析是本刊「最主流」的写法，「装饰性模型」反而扣分，所以本组不把「必须有数理模型」当作要求。
 - **视角：** R1 识别与方法 · R2 贡献与选题 · R3 规范与稳健性。
 - **预检（stage 0）：** 结论为 GO，没有任何 finding（摘要长度、匿名、关键词、引文与文献表对应、图表编号、数字可追溯均通过）。审稿人不再讨论这些机械项。

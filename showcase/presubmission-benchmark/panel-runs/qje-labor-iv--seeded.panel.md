@@ -17,7 +17,7 @@
 
 ## 0. Calibration (from the pack, not memory)
 
-- **Bar.** QJE has about 1–4% acceptance, a ~60%+ desk-reject rate and ~2-week desk decisions by five Harvard editors (`Quarterly-Journal-of-Economics-Skills/resources/official-source-map.md`; `qje-referee-strategy`). Referees are typically two. The paper usually gets one substantive shot. "Fundamentals must be resolved before submission, not deferred to R&R."
+- **Bar.** QJE has about 1–4% acceptance, a ~60%+ desk-reject rate and ~2-week desk decisions by five Harvard editors (`journals/economics-business/Quarterly-Journal-of-Economics-Skills/resources/official-source-map.md`; `qje-referee-strategy`). Referees are typically two. The paper usually gets one substantive shot. "Fundamentals must be resolved before submission, not deferred to R&R."
 - **Identification bar** (`qje-identification`, Branch B IV / Branch D RCT). Exclusion must be argued in three registers (theory, institutions, falsification). Report the reduced form and OLS. State the LATE/complier interpretation, with "the claim never exceeds what the design supports". Attrition analysis is required, with Lee bounds if attrition is differential. Use multiple-hypothesis adjustment. Weak-IV-robust inference (AR) whenever the first stage is not strong.
 - **Robustness bar** (`qje-robustness`): selection and attrition come second on the priority ladder, right after identification threats.
 - **Form C** (`review-forms.md`). Lenses: identification · contribution/general interest · inference/robustness.

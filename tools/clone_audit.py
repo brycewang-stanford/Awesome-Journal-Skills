@@ -17,6 +17,8 @@ from collections import defaultdict
 from dataclasses import dataclass
 from pathlib import Path
 
+from venue_lib import pack_of, pack_path
+
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -65,7 +67,7 @@ def rel(path: Path) -> str:
 
 
 def top_level(path: Path) -> str:
-    return path.relative_to(ROOT).parts[0]
+    return pack_of(path)
 
 
 def is_hidden_or_git(path: Path) -> bool:
@@ -83,7 +85,7 @@ def split_slug(value: str) -> set[str]:
 
 def local_terms(path: Path) -> set[str]:
     terms: set[str] = set()
-    for part in path.relative_to(ROOT).parts:
+    for part in (top_level(path), *path.relative_to(ROOT).parts[-3:]):
         if part in {"skills", "SKILL.md"}:
             continue
         terms.update(split_slug(part))
@@ -125,9 +127,9 @@ def role_group(path: Path, force_group: str | None = None) -> str:
 
 
 def iter_skill_files(scope: str, bundle: str | None) -> list[Path]:
-    base = ROOT / bundle if bundle else ROOT
+    base = pack_path(bundle.rstrip("/").rsplit("/", 1)[-1]) if bundle else ROOT
     files = []
-    for path in sorted(base.rglob("SKILL.md")):
+    for path in sorted(base.rglob("SKILL.md"), key=lambda p: (pack_of(p), p.as_posix())):
         if is_hidden_or_git(path) or is_nature_plugin_mirror(path):
             continue
         imported = top_level(path) in IMPORTED_ROOTS

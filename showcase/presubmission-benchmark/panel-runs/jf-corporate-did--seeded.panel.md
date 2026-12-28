@@ -11,7 +11,7 @@ Preflight: `agent1-paperA.md.preflight.json`, verdict **NO-GO** (mechanics, not 
 ---
 
 ## 【Venue / family】
-The Journal of Finance (AFA flagship, top-3 finance) / **form C** (economics & finance: prose report to authors + confidential letter; reject · major revision · minor revision · accept). Calibrated 2026-11-23 from `Journal-of-Finance-Skills/resources/official-source-map.md` (~5% acceptance, ~33–45% desk rejection, 60-page limit including exhibits, single-blind, disclosure statement per author required at submission), `jf-referee-strategy`, `jf-identification`, `jf-empirical-design`, `jf-robustness`, `jf-submission`, and the shared `reviewer-objection-checklist` §1 (staggered DiD).
+The Journal of Finance (AFA flagship, top-3 finance) / **form C** (economics & finance: prose report to authors + confidential letter; reject · major revision · minor revision · accept). Calibrated 2026-11-23 from `journals/economics-business/Journal-of-Finance-Skills/resources/official-source-map.md` (~5% acceptance, ~33–45% desk rejection, 60-page limit including exhibits, single-blind, disclosure statement per author required at submission), `jf-referee-strategy`, `jf-identification`, `jf-empirical-design`, `jf-robustness`, `jf-submission`, and the shared `reviewer-objection-checklist` §1 (staggered DiD).
 
 Lenses (family C): R1 identification · R2 contribution / general interest · R3 inference / robustness.
 

@@ -34,7 +34,7 @@ def parse_args(argv: list[str]) -> argparse.Namespace:
     parser.add_argument(
         "--skip-reports",
         action="store_true",
-        help="skip report-only source-map and root-entry audits",
+        help="skip the report-only source-map audit",
     )
     parser.add_argument(
         "--strict-reports",
@@ -132,11 +132,7 @@ def main(argv: list[str]) -> int:
 
     if not args.skip_reports:
         report_suffix = ["--strict"] if args.strict_reports else []
-        for command in (
-            ["python3", "tools/source_map_audit.py", *report_suffix],
-            ["python3", "tools/root_entry_audit.py", *report_suffix],
-        ):
-            failures += 1 if run(command) else 0
+        failures += 1 if run(["python3", "tools/source_map_audit.py", *report_suffix]) else 0
 
     if failures:
         print(f"\n{failures} check(s) failed.", file=sys.stderr)

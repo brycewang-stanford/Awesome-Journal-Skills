@@ -36,7 +36,7 @@ import re
 import sys
 from pathlib import Path
 
-from venue_lib import ROOT
+from venue_lib import ROOT, pack_dirs
 
 SHARED = ROOT / "shared-resources"
 GITHUB = "https://github.com/brycewang-stanford/Awesome-Journal-Skills"
@@ -82,7 +82,7 @@ def bundle_files(name: str) -> list[str]:
 
 
 def packs() -> list[Path]:
-    return sorted(p.parent.parent for p in ROOT.glob("*/.claude-plugin/plugin.json"))
+    return pack_dirs()
 
 
 def github_url(target: Path) -> str:

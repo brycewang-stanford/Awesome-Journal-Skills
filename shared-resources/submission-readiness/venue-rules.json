@@ -75,7 +75,7 @@
      "value": "AAAI-27 Author Kit, AAAI two-column camera-ready style, US Letter"
     }
    },
-   "source_map": "AAAI-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/AAAI-Skills/resources/official-source-map.md",
    "venue": "AAAI-27",
    "verified": "2026-12-28"
   },
@@ -166,7 +166,7 @@
      "value": "LaTeX mandatory: \\documentclass[sigconf,anonymous]{aamas} from the AAMAS 2027 template zip; no changes to margins, typeface or spacing"
     }
    },
-   "source_map": "AAMAS-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/AAMAS-Skills/resources/official-source-map.md",
    "venue": "AAMAS 2027",
    "verified": "2026-12-28"
   },
@@ -256,7 +256,7 @@
      "value": "Official ACL style files (acl-org/acl-style-files), unmodified; other conferences' templates not allowed"
     }
    },
-   "source_map": "ACL-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/ACL-Skills/resources/official-source-map.md",
    "venue": "ACL 2027 (via ACL Rolling Review)",
    "verified": "2026-12-28"
   },
@@ -331,7 +331,7 @@
      "value": "unaltered ACM sigconf two-column format (CCS 2027 sample: sample-ccs27.tex, anonymous option on); CCS concepts, keywords, ACM reference format and rights information retained"
     }
    },
-   "source_map": "ACM-CCS-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/ACM-CCS-Skills/resources/official-source-map.md",
    "venue": "ACM CCS 2027",
    "verified": "2026-12-28"
   },
@@ -408,7 +408,7 @@
      "value": "ACM Article Template, double-column sigconf (\\documentclass[sigconf, screen, review, anonymous]{acmart} for review)"
     }
    },
-   "source_map": "ACM-MM-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/ACM-MM-Skills/resources/official-source-map.md",
    "venue": "ACM MM 2026",
    "verified": "2026-12-28"
   },
@@ -489,7 +489,7 @@
      "value": "AEA templates optional; if used, in review mode"
     }
    },
-   "source_map": "AEJ-Applied-Economics-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/AEJ-Applied-Economics-Skills/resources/official-source-map.md",
    "venue": "American Economic Journal: Applied Economics",
    "verified": "2026-12-27"
   },
@@ -584,7 +584,7 @@
      "value": "AEA templates optional; if used, in review mode"
     }
    },
-   "source_map": "AEJ-Economic-Policy-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/AEJ-Economic-Policy-Skills/resources/official-source-map.md",
    "venue": "American Economic Journal: Economic Policy",
    "verified": "2026-12-27"
   },
@@ -675,7 +675,7 @@
      "value": "AEA templates optional; if used, in review mode"
     }
    },
-   "source_map": "AEJ-Macroeconomics-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/AEJ-Macroeconomics-Skills/resources/official-source-map.md",
    "venue": "American Economic Journal: Macroeconomics",
    "verified": "2026-12-28"
   },
@@ -766,7 +766,7 @@
      "value": "AEA templates optional; if used, in review mode"
     }
    },
-   "source_map": "AEJ-Microeconomics-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/AEJ-Microeconomics-Skills/resources/official-source-map.md",
    "venue": "American Economic Journal: Microeconomics",
    "verified": "2026-12-28"
   },
@@ -863,7 +863,7 @@
      "value": 200
     }
    },
-   "source_map": "AER-Insights-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/AER-Insights-Skills/resources/official-source-map.md",
    "venue": "American Economic Review: Insights",
    "verified": "2026-11-23"
   },
@@ -929,7 +929,7 @@
      "value": "official AISTATS 2027 LaTeX style (aistats2027.sty, AISTATS2027PaperPack.zip)"
     }
    },
-   "source_map": "AISTATS-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/AISTATS-Skills/resources/official-source-map.md",
    "venue": "AISTATS",
    "verified": "2026-12-28"
   },
@@ -1017,7 +1017,7 @@
      "value": "IEEE Conference Proceedings format: \\documentclass[10pt,conference]{IEEEtran}, no compsoc/compsocconf; 24pt title, 10pt text"
     }
    },
-   "source_map": "ASE-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/ASE-Skills/resources/official-source-map.md",
    "venue": "ASE 2027",
    "verified": "2026-12-27"
   },
@@ -1100,7 +1100,7 @@
      "value": "ACM acmart \\documentclass[sigplan,anonymous,review,nonacm]{acmart}; US Letter, two columns, body 10pt or larger, figure and table text at least 8pt, numbered pages"
     }
    },
-   "source_map": "ASPLOS-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/ASPLOS-Skills/resources/official-source-map.md",
    "venue": "ASPLOS 2027",
    "verified": "2026-12-27"
   },
@@ -1166,7 +1166,7 @@
      "value": "ACM acmart \\documentclass[sigplan,10pt]{acmart}; A4 or US letter, 178 x 229 mm block, two columns 8 mm apart, 10-point Times on 12-point leading, numbered pages, hyperlinked references"
     }
    },
-   "source_map": "ATC-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/ATC-Skills/resources/official-source-map.md",
    "venue": "ACM SIGOPS ATC 2027",
    "verified": "2026-12-28"
   },
@@ -1230,7 +1230,7 @@
      "value": "none (AOM does not charge any fees for author submissions)"
     }
    },
-   "source_map": "Academy-of-Management-Annals-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Academy-of-Management-Annals-Skills/resources/official-source-map.md",
    "venue": "Academy of Management Annals",
    "verified": "2026-12-28"
   },
@@ -1328,7 +1328,7 @@
      "value": "none"
     }
    },
-   "source_map": "Academy-of-Management-Journal-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Academy-of-Management-Journal-Skills/resources/official-source-map.md",
    "venue": "Academy of Management Journal",
    "verified": "2026-12-28"
   },
@@ -1409,7 +1409,7 @@
      "value": "none"
     }
    },
-   "source_map": "Academy-of-Management-Review-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Academy-of-Management-Review-Skills/resources/official-source-map.md",
    "venue": "Academy of Management Review",
    "verified": "2026-11-23"
   },
@@ -1497,7 +1497,7 @@
      "value": null
     }
    },
-   "source_map": "Accounting-Organizations-and-Society-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Accounting-Organizations-and-Society-Skills/resources/official-source-map.md",
    "venue": "Accounting, Organizations and Society",
    "verified": "2026-12-27"
   },
@@ -1577,7 +1577,7 @@
      "value": "《会计研究》投稿格式样板.doc (a sample formatted paper) attached to the submission guide"
     }
    },
-   "source_map": "Accounting-Research-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Accounting-Research-Skills/resources/official-source-map.md",
    "venue": "会计研究 (Accounting Research)",
    "verified": "2026-12-28"
   },
@@ -1684,7 +1684,7 @@
      "value": "no template needed for the initial submission; Word and LaTeX templates apply to the final copy"
     }
    },
-   "source_map": "Acta-Automatica-Sinica-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/Acta-Automatica-Sinica-Skills/resources/official-source-map.md",
    "venue": "自动化学报 (Acta Automatica Sinica)",
    "verified": "2026-12-28"
   },
@@ -1791,7 +1791,7 @@
      "value": "Word 投稿模版 from the download centre, recommended but not mandatory; no LaTeX template offered"
     }
    },
-   "source_map": "Acta-Electronica-Sinica-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/Acta-Electronica-Sinica-Skills/resources/official-source-map.md",
    "venue": "电子学报 (Acta Electronica Sinica)",
    "verified": "2026-12-27"
   },
@@ -1865,7 +1865,7 @@
      "value": "supplemental material may be placed online, anonymized, and linked from the manuscript"
     }
    },
-   "source_map": "Administrative-Science-Quarterly-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Administrative-Science-Quarterly-Skills/resources/official-source-map.md",
    "venue": "Administrative Science Quarterly",
    "verified": "2026-12-28"
   },
@@ -1990,7 +1990,7 @@
      "value": null
     }
    },
-   "source_map": "Advanced-Materials-Skills/resources/official-source-map.md",
+   "source_map": "journals/math-physical-sciences/Advanced-Materials-Skills/resources/official-source-map.md",
    "venue": "Advanced Materials",
    "verified": "2026-12-27"
   },
@@ -2084,7 +2084,7 @@
      "value": null
     }
    },
-   "source_map": "Agricultural-Systems-Skills/resources/official-source-map.md",
+   "source_map": "journals/agriculture-environment-earth/Agricultural-Systems-Skills/resources/official-source-map.md",
    "venue": "Agricultural Systems",
    "verified": "2026-12-27"
   },
@@ -2152,7 +2152,7 @@
      "value": 8000
     }
    },
-   "source_map": "American-Anthropologist-Skills/resources/official-source-map.md",
+   "source_map": "journals/social-sciences/American-Anthropologist-Skills/resources/official-source-map.md",
    "venue": "American Anthropologist",
    "verified": "2026-12-27"
   },
@@ -2250,7 +2250,7 @@
      "value": "material beyond the 50 pages goes in a separate file headed 'ONLINE SUPPLEMENTARY MATERIALS' with 'online' in the file name; published online only"
     }
    },
-   "source_map": "American-Educational-Research-Journal-Skills/resources/official-source-map.md",
+   "source_map": "journals/social-sciences/American-Educational-Research-Journal-Skills/resources/official-source-map.md",
    "venue": "American Educational Research Journal",
    "verified": "2026-12-28"
   },
@@ -2329,7 +2329,7 @@
      "value": null
     }
    },
-   "source_map": "American-Historical-Review-Skills/resources/official-source-map.md",
+   "source_map": "journals/humanities/American-Historical-Review-Skills/resources/official-source-map.md",
    "venue": "The American Historical Review",
    "verified": "2026-12-27"
   },
@@ -2421,7 +2421,7 @@
      "value": "Supporting Information up to 25 pages for original submissions, with title page and table of contents, uploaded as 'Appendix' and cited in the main text; anonymized pre-analysis plans as a separate Appendix file with no length limit"
     }
    },
-   "source_map": "American-Journal-of-Political-Science-Skills/resources/official-source-map.md",
+   "source_map": "journals/social-sciences/American-Journal-of-Political-Science-Skills/resources/official-source-map.md",
    "venue": "American Journal of Political Science",
    "verified": "2026-11-24"
   },
@@ -2502,7 +2502,7 @@
      "value": "USD 30 per new submission; waived for graduate students submitting as sole authors (proof may be requested); none for invited revisions, comments and book reviews"
     }
    },
-   "source_map": "American-Journal-of-Sociology-Skills/resources/official-source-map.md",
+   "source_map": "journals/social-sciences/American-Journal-of-Sociology-Skills/resources/official-source-map.md",
    "venue": "American Journal of Sociology",
    "verified": "2026-12-28"
   },
@@ -2603,7 +2603,7 @@
      "value": "supplementary appendices may be uploaded for reviewers; distinguish print from online appendices; table of contents if more than one; anonymized preregistration/PAP in the online appendix or via an anonymized OSF link"
     }
    },
-   "source_map": "American-Political-Science-Review-Skills/resources/official-source-map.md",
+   "source_map": "journals/social-sciences/American-Political-Science-Review-Skills/resources/official-source-map.md",
    "venue": "American Political Science Review",
    "verified": "2026-11-24"
   },
@@ -2700,7 +2700,7 @@
      "value": "USD 25 non-refundable manuscript processing fee via Sage Track; waived for ASA student members; R&Rs not charged"
     }
    },
-   "source_map": "American-Sociological-Review-Skills/resources/official-source-map.md",
+   "source_map": "journals/social-sciences/American-Sociological-Review-Skills/resources/official-source-map.md",
    "venue": "American Sociological Review",
    "verified": "2026-12-27"
   },
@@ -2774,7 +2774,7 @@
      "value": null
     }
    },
-   "source_map": "Annals-of-Mathematics-Skills/resources/official-source-map.md",
+   "source_map": "journals/math-physical-sciences/Annals-of-Mathematics-Skills/resources/official-source-map.md",
    "venue": "Annals of Mathematics",
    "verified": "2026-12-27"
   },
@@ -2881,7 +2881,7 @@
      "value": 11000
     }
    },
-   "source_map": "Annals-of-the-American-Association-of-Geographers-Skills/resources/official-source-map.md",
+   "source_map": "journals/social-sciences/Annals-of-the-American-Association-of-Geographers-Skills/resources/official-source-map.md",
    "venue": "Annals of the American Association of Geographers",
    "verified": "2026-12-27"
   },
@@ -2968,7 +2968,7 @@
      "value": "Word, or LaTeX with the Annual Reviews style file for this journal"
     }
    },
-   "source_map": "Annual-Review-of-Economics-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Annual-Review-of-Economics-Skills/resources/official-source-map.md",
    "venue": "Annual Review of Economics",
    "verified": "2026-12-27"
   },
@@ -3061,7 +3061,7 @@
      "value": "none"
     }
    },
-   "source_map": "Annual-Review-of-Psychology-Skills/resources/official-source-map.md",
+   "source_map": "journals/social-sciences/Annual-Review-of-Psychology-Skills/resources/official-source-map.md",
    "venue": "Annual Review of Psychology",
    "verified": "2026-12-27"
   },
@@ -3143,7 +3143,7 @@
      "value": "none; Annual Reviews does not charge any author fees"
     }
    },
-   "source_map": "Annual-Review-of-Sociology-Skills/resources/official-source-map.md",
+   "source_map": "journals/social-sciences/Annual-Review-of-Sociology-Skills/resources/official-source-map.md",
    "venue": "Annual Review of Sociology",
    "verified": "2026-12-27"
   },
@@ -3232,7 +3232,7 @@
      "value": "none listed on the fees page"
     }
    },
-   "source_map": "British-Journal-of-Political-Science-Skills/resources/official-source-map.md",
+   "source_map": "journals/social-sciences/British-Journal-of-Political-Science-Skills/resources/official-source-map.md",
    "venue": "British Journal of Political Science",
    "verified": "2026-12-27"
   },
@@ -3296,7 +3296,7 @@
      "value": "Springer LNCS format (llncs), Times Roman"
     }
    },
-   "source_map": "CAV-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/CAV-Skills/resources/official-source-map.md",
    "venue": "CAV 2027",
    "verified": "2026-12-27"
   },
@@ -3379,7 +3379,7 @@
      "value": "ACM single-column review format: \\documentclass[manuscript,review,anonymous]{acmart} or the 1-column ACM Word template; double-column and extended-abstract formats desk-rejected"
     }
    },
-   "source_map": "CHI-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/CHI-Skills/resources/official-source-map.md",
    "venue": "CHI 2027",
    "verified": "2026-12-28"
   },
@@ -3442,7 +3442,7 @@
      "value": "ACM Master Article template, 2-column sigconf (acmart, anonymous=true for double-blind tracks)"
     }
    },
-   "source_map": "CIKM-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/CIKM-Skills/resources/official-source-map.md",
    "venue": "CIKM 2026",
    "verified": "2026-12-28"
   },
@@ -3521,7 +3521,7 @@
      "value": "COLM 2026 LaTeX style files (github.com/COLM-org/Template, release 2026); packages must not alter template parameters"
     }
    },
-   "source_map": "COLM-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/COLM-Skills/resources/official-source-map.md",
    "venue": "COLM 2026 (Conference on Language Modeling)",
    "verified": "2026-12-28"
   },
@@ -3594,7 +3594,7 @@
      "value": "COLT/PMLR LaTeX style with the [anon] option for submission"
     }
    },
-   "source_map": "COLT-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/COLT-Skills/resources/official-source-map.md",
    "venue": "COLT",
    "verified": "2026-12-27"
   },
@@ -3667,7 +3667,7 @@
      "value": "ACM single-column acmsmall (Word: interim ACM Small template from the PACMHCI submission-templates page); a completely different template is desk rejected"
     }
    },
-   "source_map": "CSCW-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/CSCW-Skills/resources/official-source-map.md",
    "venue": "CSCW 2027 (PACM HCI/CSCW rolling)",
    "verified": "2026-12-27"
   },
@@ -3742,7 +3742,7 @@
      "value": "CVPR 2027 Submission Template (author-kit-CVPR2027-v1-latex.zip), incl. one-page rebuttal template"
     }
    },
-   "source_map": "CVPR-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/CVPR-Skills/resources/official-source-map.md",
    "venue": "CVPR 2027",
    "verified": "2026-12-27"
   },
@@ -3828,7 +3828,7 @@
      "value": 145
     }
    },
-   "source_map": "Cancer-Cell-Skills/resources/official-source-map.md",
+   "source_map": "journals/life-sciences/Cancer-Cell-Skills/resources/official-source-map.md",
    "venue": "Cancer Cell",
    "verified": "2026-12-28"
   },
@@ -3901,7 +3901,7 @@
      ]
     }
    },
-   "source_map": "Cell-Skills/resources/official-source-map.md",
+   "source_map": "journals/life-sciences/Cell-Skills/resources/official-source-map.md",
    "venue": "Cell",
    "verified": "2026-12-28"
   },
@@ -4000,7 +4000,7 @@
      "value": "CNY 200 submission fee + CNY 1000 review fee once the paper passes the initial screen (both non-refundable) when any author is not a current student; waived if all authors are students (since 2023-10-17)"
     }
    },
-   "source_map": "China-Economic-Quarterly-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/China-Economic-Quarterly-Skills/resources/official-source-map.md",
    "venue": "经济学(季刊) (China Economic Quarterly)",
    "verified": "2026-12-28"
   },
@@ -4069,7 +4069,7 @@
      "value": null
     }
    },
-   "source_map": "China-Industrial-Economics-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/China-Industrial-Economics-Skills/resources/official-source-map.md",
    "venue": "中国工业经济 (China Industrial Economics)",
    "verified": "2026-11-23"
   },
@@ -4117,7 +4117,7 @@
      "value": "None: 本刊不收取稿件审理费. Page charges are not mentioned on the journal profile, the ethics statement or the submission guide (archived copies read 2026-12-27)."
     }
    },
-   "source_map": "China-Journal-of-Econometrics-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/China-Journal-of-Econometrics-Skills/resources/official-source-map.md",
    "venue": "计量经济学报 (China Journal of Econometrics)",
    "verified": "2026-12-27"
   },
@@ -4208,7 +4208,7 @@
      "value": null
     }
    },
-   "source_map": "China-Rural-Economy-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/China-Rural-Economy-Skills/resources/official-source-map.md",
    "venue": "中国农村经济 (Chinese Rural Economy)",
    "verified": "2026-12-27"
   },
@@ -4297,7 +4297,7 @@
      "value": "Word and LaTeX templates on the site, for reference only (其它模板 allowed if the paper is well formed); A4 two-column; related work separate from the introduction; English Background at the end"
     }
    },
-   "source_map": "Chinese-Journal-of-Computers-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/Chinese-Journal-of-Computers-Skills/resources/official-source-map.md",
    "venue": "计算机学报 (Chinese Journal of Computers)",
    "verified": "2026-12-27"
   },
@@ -4384,7 +4384,7 @@
      "value": "投稿论文撰写规范指导意见 (.doc, 2024-10-15) with sample pages, under 下载中心"
     }
    },
-   "source_map": "Chinese-Journal-of-Management-Science-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Chinese-Journal-of-Management-Science-Skills/resources/official-source-map.md",
    "venue": "中国管理科学 (Chinese Journal of Management Science)",
    "verified": "2026-12-27"
   },
@@ -4473,7 +4473,7 @@
      "value": 20
     }
    },
-   "source_map": "Chinese-Public-Administration-Skills/resources/official-source-map.md",
+   "source_map": "journals/social-sciences/Chinese-Public-Administration-Skills/resources/official-source-map.md",
    "venue": "中国行政管理 (Chinese Public Administration)",
    "verified": "2026-12-28"
   },
@@ -4564,7 +4564,7 @@
      "value": "single-column 10pt ACM small: \\documentclass[acmsmall,anonymous,review]{acmart}"
     }
    },
-   "source_map": "CoNEXT-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/CoNEXT-Skills/resources/official-source-map.md",
    "venue": "ACM CoNEXT 2027 (PACMNET)",
    "verified": "2026-12-28"
   },
@@ -4630,7 +4630,7 @@
      "value": "CoRL 2026 LaTeX template (corl_2026; [final] option at camera-ready)"
     }
    },
-   "source_map": "CoRL-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/CoRL-Skills/resources/official-source-map.md",
    "venue": "CoRL 2026",
    "verified": "2026-12-28"
   },
@@ -4711,7 +4711,7 @@
      ]
     }
    },
-   "source_map": "Cognitive-Psychology-Skills/resources/official-source-map.md",
+   "source_map": "journals/social-sciences/Cognitive-Psychology-Skills/resources/official-source-map.md",
    "venue": "Cognitive Psychology",
    "verified": "2026-12-28"
   },
@@ -4817,7 +4817,7 @@
      "value": "online appendices and supplementary files allowed and outside the 45-page limit; use appendices sparingly"
     }
    },
-   "source_map": "Communication-Research-Skills/resources/official-source-map.md",
+   "source_map": "journals/social-sciences/Communication-Research-Skills/resources/official-source-map.md",
    "venue": "Communication Research",
    "verified": "2026-12-28"
   },
@@ -4919,7 +4919,7 @@
      "value": "none to submit or publish; optional open access charged separately"
     }
    },
-   "source_map": "Comparative-Political-Studies-Skills/resources/official-source-map.md",
+   "source_map": "journals/social-sciences/Comparative-Political-Studies-Skills/resources/official-source-map.md",
    "venue": "Comparative Political Studies",
    "verified": "2026-12-28"
   },
@@ -5030,7 +5030,7 @@
      "value": 15
     }
    },
-   "source_map": "Computer-Science-Journal-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/Computer-Science-Journal-Skills/resources/official-source-map.md",
    "venue": "计算机科学 (Computer Science, JSJKX)",
    "verified": "2026-12-27"
   },
@@ -5133,7 +5133,7 @@
      "value": null
     }
    },
-   "source_map": "Conservation-Biology-Skills/resources/official-source-map.md",
+   "source_map": "journals/agriculture-environment-earth/Conservation-Biology-Skills/resources/official-source-map.md",
    "venue": "Conservation Biology",
    "verified": "2026-12-27"
   },
@@ -5241,7 +5241,7 @@
      "value": "CA $300 for CAAA members, CA $700 for non-members; 50% refund on desk rejection; invited revisions free"
     }
    },
-   "source_map": "Contemporary-Accounting-Research-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Contemporary-Accounting-Research-Skills/resources/official-source-map.md",
    "venue": "Contemporary Accounting Research",
    "verified": "2026-12-27"
   },
@@ -5313,7 +5313,7 @@
      "value": null
     }
    },
-   "source_map": "Criminology-Skills/resources/official-source-map.md",
+   "source_map": "journals/social-sciences/Criminology-Skills/resources/official-source-map.md",
    "venue": "Criminology",
    "verified": "2026-12-27"
   },
@@ -5378,7 +5378,7 @@
      "value": 9500
     }
    },
-   "source_map": "Critical-Inquiry-Skills/resources/official-source-map.md",
+   "source_map": "journals/humanities/Critical-Inquiry-Skills/resources/official-source-map.md",
    "venue": "Critical Inquiry",
    "verified": "2026-12-28"
   },
@@ -5467,7 +5467,7 @@
      "value": 10000
     }
    },
-   "source_map": "Current-Anthropology-Skills/resources/official-source-map.md",
+   "source_map": "journals/social-sciences/Current-Anthropology-Skills/resources/official-source-map.md",
    "venue": "Current Anthropology",
    "verified": "2026-12-27"
   },
@@ -5557,7 +5557,7 @@
      "value": "IEEE Templates (conference), double-column, 9 or 10-pt font"
     }
    },
-   "source_map": "DAC-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/DAC-Skills/resources/official-source-map.md",
    "venue": "DAC 2027",
    "verified": "2026-12-27"
   },
@@ -5655,7 +5655,7 @@
      "value": "online appendix of up to 15 additional tables/figures and 2,500 words of supplemental text, as a separate PDF"
     }
    },
-   "source_map": "Demography-Skills/resources/official-source-map.md",
+   "source_map": "journals/social-sciences/Demography-Skills/resources/official-source-map.md",
    "venue": "Demography",
    "verified": "2026-12-28"
   },
@@ -5743,7 +5743,7 @@
      "value": 15000
     }
    },
-   "source_map": "Developmental-Psychology-Skills/resources/official-source-map.md",
+   "source_map": "journals/social-sciences/Developmental-Psychology-Skills/resources/official-source-map.md",
    "venue": "Developmental Psychology",
    "verified": "2026-11-24"
   },
@@ -5823,7 +5823,7 @@
      "value": "official ACL style files (acl-org/acl-style-files), unmodified"
     }
    },
-   "source_map": "EACL-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/EACL-Skills/resources/official-source-map.md",
    "venue": "EACL 2027",
    "verified": "2026-12-27"
   },
@@ -5920,7 +5920,7 @@
      "value": "ECAI 2027 LaTeX template, double-blind option; files not published yet on 2026-12-28"
     }
    },
-   "source_map": "ECAI-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/ECAI-Skills/resources/official-source-map.md",
    "venue": "ECAI",
    "verified": "2026-12-28"
   },
@@ -5996,7 +5996,7 @@
      "value": "ECCV 2026 author kit (Springer LNCS, eccv.sty with the review option, line numbers and paper ID); Word authors use the Springer LNCS Word template"
     }
    },
-   "source_map": "ECCV-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/ECCV-Skills/resources/official-source-map.md",
    "venue": "ECCV 2026",
    "verified": "2026-12-27"
   },
@@ -6089,7 +6089,7 @@
      "value": "EDBT 2027 A4 LaTeX template (modified acmart sigconf plus edbt-macros.tex), unmodified"
     }
    },
-   "source_map": "EDBT-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/EDBT-Skills/resources/official-source-map.md",
    "venue": "EDBT 2027",
    "verified": "2026-12-28"
   },
@@ -6182,7 +6182,7 @@
      "value": "Official ACL style template, unmodified; another conference's template or altered margins/fonts is rejected without review"
     }
    },
-   "source_map": "EMNLP-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/EMNLP-Skills/resources/official-source-map.md",
    "venue": "EMNLP 2026 (via ACL Rolling Review)",
    "verified": "2026-12-27"
   },
@@ -6283,7 +6283,7 @@
      "value": null
     }
    },
-   "source_map": "Earth-and-Planetary-Science-Letters-Skills/resources/official-source-map.md",
+   "source_map": "journals/agriculture-environment-earth/Earth-and-Planetary-Science-Letters-Skills/resources/official-source-map.md",
    "venue": "Earth and Planetary Science Letters",
    "verified": "2026-12-27"
   },
@@ -6375,7 +6375,7 @@
      "value": "supplementary material submitted with the article and reviewed with it; not typeset; main paper including all proofs as self-contained as possible"
     }
    },
-   "source_map": "Econometric-Theory-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Econometric-Theory-Skills/resources/official-source-map.md",
    "venue": "Econometric Theory",
    "verified": "2026-12-28"
   },
@@ -6475,7 +6475,7 @@
      "value": "supplemental appendix up to 25 pages, same formatting, non-essential additional results and robustness only, posted as Supplemental Material and not typeset; main paper must be self-contained"
     }
    },
-   "source_map": "Econometrica-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Econometrica-Skills/resources/official-source-map.md",
    "venue": "Econometrica",
    "verified": "2026-12-28"
   },
@@ -6563,7 +6563,7 @@
      "value": "journal template and style guidance supplied at commissioning"
     }
    },
-   "source_map": "Economic-Policy-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Economic-Policy-Skills/resources/official-source-map.md",
    "venue": "Economic Policy",
    "verified": "2026-12-27"
   },
@@ -6640,7 +6640,7 @@
      "value": null
     }
    },
-   "source_map": "Economic-Research-Journal-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Economic-Research-Journal-Skills/resources/official-source-map.md",
    "venue": "经济研究 (Economic Research Journal)",
    "verified": "2026-12-28"
   },
@@ -6746,7 +6746,7 @@
      "value": "none"
     }
    },
-   "source_map": "Entrepreneurship-Theory-and-Practice-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Entrepreneurship-Theory-and-Practice-Skills/resources/official-source-map.md",
    "venue": "Entrepreneurship Theory and Practice",
    "verified": "2026-12-27"
   },
@@ -6849,7 +6849,7 @@
      "value": "Supporting Information submitted at the same time as separate file(s), available to reviewers and free to readers; descriptive SI list before Acknowledgments"
     }
    },
-   "source_map": "Environmental-Science-and-Technology-Skills/resources/official-source-map.md",
+   "source_map": "journals/agriculture-environment-earth/Environmental-Science-and-Technology-Skills/resources/official-source-map.md",
    "venue": "Environmental Science & Technology",
    "verified": "2026-12-28"
   },
@@ -6919,7 +6919,7 @@
      "value": "A4 or US letter, 178 x 229 mm text block, two columns at least 8 mm apart, at least 10-point font on 12-point leading, numbered pages; SIGPLAN LaTeX or Word template encouraged"
     }
    },
-   "source_map": "EuroSys-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/EuroSys-Skills/resources/official-source-map.md",
    "venue": "EuroSys 2027",
    "verified": "2026-12-28"
   },
@@ -6991,7 +6991,7 @@
      "value": "EUR 125 non-refundable (EUR 100 PhD-student contact author; EUR 50 Research4Life Group B; waiver for Group A via voucher requested in advance); VAT for European authors"
     }
    },
-   "source_map": "European-Economic-Review-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/European-Economic-Review-Skills/resources/official-source-map.md",
    "venue": "European Economic Review",
    "verified": "2026-12-28"
   },
@@ -7091,7 +7091,7 @@
      "value": 8000
     }
    },
-   "source_map": "European-Sociological-Review-Skills/resources/official-source-map.md",
+   "source_map": "journals/social-sciences/European-Sociological-Review-Skills/resources/official-source-map.md",
    "venue": "European Sociological Review",
    "verified": "2026-12-27"
   },
@@ -7195,7 +7195,7 @@
      "value": null
     }
    },
-   "source_map": "Experimental-Economics-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Experimental-Economics-Skills/resources/official-source-map.md",
    "venue": "Experimental Economics",
    "verified": "2026-12-27"
   },
@@ -7272,7 +7272,7 @@
      "value": null
     }
    },
-   "source_map": "FAST-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/FAST-Skills/resources/official-source-map.md",
    "venue": "USENIX FAST '28",
    "verified": "2026-12-27"
   },
@@ -7343,7 +7343,7 @@
      "value": "ACM TAPS workflow; LaTeX acmart \\documentclass[manuscript,screen,review,anonymous]{acmart} (from sample-sigconf-authordraft.tex) or Microsoft Word; single-column"
     }
    },
-   "source_map": "FAccT-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/FAccT-Skills/resources/official-source-map.md",
    "venue": "ACM FAccT 2027",
    "verified": "2026-12-28"
   },
@@ -7402,7 +7402,7 @@
      "value": "no class file: 11-point or larger, single-column, single-spaced, at least 1-inch margins, letter paper"
     }
    },
-   "source_map": "FOCS-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/FOCS-Skills/resources/official-source-map.md",
    "venue": "FOCS 2026",
    "verified": "2026-12-27"
   },
@@ -7473,7 +7473,7 @@
      "value": "ACM acmart, \\documentclass[acmsmall,screen,review,anonymous]{acmart} (single-column; numeric or author-year citations)"
     }
    },
-   "source_map": "FSE-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/FSE-Skills/resources/official-source-map.md",
    "venue": "FSE 2027",
    "verified": "2026-12-28"
   },
@@ -7563,7 +7563,7 @@
      "value": null
     }
    },
-   "source_map": "Field-Crops-Research-Skills/resources/official-source-map.md",
+   "source_map": "journals/agriculture-environment-earth/Field-Crops-Research-Skills/resources/official-source-map.md",
    "venue": "Field Crops Research",
    "verified": "2026-12-27"
   },
@@ -7665,7 +7665,7 @@
      "value": null
     }
    },
-   "source_map": "Finance-and-Trade-Economics-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Finance-and-Trade-Economics-Skills/resources/official-source-map.md",
    "venue": "财贸经济 (Finance & Trade Economics)",
    "verified": "2026-12-27"
   },
@@ -7725,7 +7725,7 @@
      "value": "USD 250 FMA member (Professional or PhD) / 350 Professional nonmember / 290 PhD nonmember; nonmember fees include one year of FMA membership; all but USD 100 refunded on desk rejection"
     }
    },
-   "source_map": "Financial-Management-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Financial-Management-Skills/resources/official-source-map.md",
    "venue": "Financial Management",
    "verified": "2026-12-28"
   },
@@ -7814,7 +7814,7 @@
      "value": null
     }
    },
-   "source_map": "Games-and-Economic-Behavior-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Games-and-Economic-Behavior-Skills/resources/official-source-map.md",
    "venue": "Games and Economic Behavior",
    "verified": "2026-12-27"
   },
@@ -7905,7 +7905,7 @@
      "value": "none"
     }
    },
-   "source_map": "Global-Change-Biology-Skills/resources/official-source-map.md",
+   "source_map": "journals/agriculture-environment-earth/Global-Change-Biology-Skills/resources/official-source-map.md",
    "venue": "Global Change Biology",
    "verified": "2026-12-27"
   },
@@ -8005,7 +8005,7 @@
      "value": null
     }
    },
-   "source_map": "Global-Environmental-Change-Skills/resources/official-source-map.md",
+   "source_map": "journals/agriculture-environment-earth/Global-Environmental-Change-Skills/resources/official-source-map.md",
    "venue": "Global Environmental Change",
    "verified": "2026-12-27"
   },
@@ -8092,7 +8092,7 @@
      "value": 12
     }
    },
-   "source_map": "Governance-Journal-Skills/resources/official-source-map.md",
+   "source_map": "journals/social-sciences/Governance-Journal-Skills/resources/official-source-map.md",
    "venue": "Governance: An International Journal of Policy, Administration, and Institutions",
    "verified": "2026-12-27"
   },
@@ -8175,7 +8175,7 @@
      "value": "the HPCA 2027 LaTeX template (suggested); US Letter, two columns, minimum 10pt font on 12pt leading, captions 9pt or larger, page numbers, title-page banner with submission number"
     }
    },
-   "source_map": "HPCA-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/HPCA-Skills/resources/official-source-map.md",
    "venue": "HPCA 2027",
    "verified": "2026-12-28"
   },
@@ -8257,7 +8257,7 @@
      "value": "ACM acmart sigconf, double column, US letter; not the SIGCHI format and not manuscript,screen,review"
     }
    },
-   "source_map": "HRI-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/HRI-Skills/resources/official-source-map.md",
    "venue": "HRI 2027",
    "verified": "2026-12-27"
   },
@@ -8324,7 +8324,7 @@
      "value": 25000
     }
    },
-   "source_map": "Harvard-Law-Review-Skills/resources/official-source-map.md",
+   "source_map": "journals/social-sciences/Harvard-Law-Review-Skills/resources/official-source-map.md",
    "venue": "Harvard Law Review",
    "verified": "2026-12-27"
   },
@@ -8403,7 +8403,7 @@
      "value": 13000
     }
    },
-   "source_map": "Human-Relations-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Human-Relations-Skills/resources/official-source-map.md",
    "venue": "Human Relations",
    "verified": "2026-12-28"
   },
@@ -8473,7 +8473,7 @@
      "value": "double-blind"
     }
    },
-   "source_map": "Human-Resource-Management-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Human-Resource-Management-Skills/resources/official-source-map.md",
    "venue": "Human Resource Management",
    "verified": "2026-12-28"
   },
@@ -8528,7 +8528,7 @@
      "value": "title page (title, abstract, no authors); readable fonts (e.g. 11-point), single column, ample spacing (e.g. 1-inch margins); LIPIcs document class recommended (Track B call only); pdflatex or similar mandatory"
     }
    },
-   "source_map": "ICALP-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/ICALP-Skills/resources/official-source-map.md",
    "venue": "ICALP 2027",
    "verified": "2026-12-27"
   },
@@ -8628,7 +8628,7 @@
      "value": "ICASSP 2027 LaTeX (spconf.sty) or Word template, two columns, 9-point type or larger"
     }
    },
-   "source_map": "ICASSP-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/ICASSP-Skills/resources/official-source-map.md",
    "venue": "ICASSP 2027",
    "verified": "2026-12-27"
   },
@@ -8697,7 +8697,7 @@
      "value": null
     }
    },
-   "source_map": "ICCV-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/ICCV-Skills/resources/official-source-map.md",
    "venue": "ICCV",
    "verified": "2026-12-28"
   },
@@ -8760,7 +8760,7 @@
      "value": "IEEE conference format (double-column); negative spaces or content in margins are violations"
     }
    },
-   "source_map": "ICDE-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/ICDE-Skills/resources/official-source-map.md",
    "venue": "ICDE 2027 (research track)",
    "verified": "2026-12-28"
   },
@@ -8815,7 +8815,7 @@
      "value": "IEEE 2-column conference template"
     }
    },
-   "source_map": "ICDM-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/ICDM-Skills/resources/official-source-map.md",
    "venue": "ICDM 2026",
    "verified": "2026-12-27"
   },
@@ -8898,7 +8898,7 @@
      "value": "LIPIcs style (lipics-v2021)"
     }
    },
-   "source_map": "ICDT-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/ICDT-Skills/resources/official-source-map.md",
    "venue": "ICDT 2027",
    "verified": "2026-12-27"
   },
@@ -8961,7 +8961,7 @@
      "value": "ICLR 2027 LaTeX style files (iclr-2027-style-files.zip)"
     }
    },
-   "source_map": "ICLR-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/ICLR-Skills/resources/official-source-map.md",
    "venue": "ICLR 2027",
    "verified": "2026-12-27"
   },
@@ -9036,7 +9036,7 @@
      "value": "ICML 2027 LaTeX style files (icml2027.zip), US letter; no non-LaTeX support"
     }
    },
-   "source_map": "ICML-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/ICML-Skills/resources/official-source-map.md",
    "venue": "ICML 2027",
    "verified": "2026-12-27"
   },
@@ -9109,7 +9109,7 @@
      "value": "ICRA double-column IEEE conference template from the PaperPlaza support pages"
     }
    },
-   "source_map": "ICRA-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/ICRA-Skills/resources/official-source-map.md",
    "venue": "ICRA 2027",
    "verified": "2026-12-28"
   },
@@ -9188,7 +9188,7 @@
      "value": "ACM Primary Article Template, LaTeX sigconf with review and anonymous options (ICSE 2027 used IEEEtran)"
     }
    },
-   "source_map": "ICSE-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/ICSE-Skills/resources/official-source-map.md",
    "venue": "ICSE 2028 Research Track",
    "verified": "2026-12-27"
   },
@@ -9265,7 +9265,7 @@
      "value": "IEEE two-column conference format, \\documentclass[conference]{IEEEtran}; Word users US Letter template"
     }
    },
-   "source_map": "ICSME-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/ICSME-Skills/resources/official-source-map.md",
    "venue": "IEEE ICSME",
    "verified": "2026-12-28"
   },
@@ -9339,7 +9339,7 @@
      "value": "IEEE compsoc conference template: IEEEtran.cls 1.8b with options conference,compsoc; US letter"
     }
    },
-   "source_map": "IEEE-SP-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/IEEE-SP-Skills/resources/official-source-map.md",
    "venue": "IEEE S&P 2027",
    "verified": "2026-12-27"
   },
@@ -9425,7 +9425,7 @@
      "value": "IJCAI 2027 formatting guidelines (FormattingGuidelines-IJCAI-27.zip, LaTeX and Word) from the IJCAI Author Kit"
     }
    },
-   "source_map": "IJCAI-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/IJCAI-Skills/resources/official-source-map.md",
    "venue": "IJCAI 2027",
    "verified": "2026-12-27"
   },
@@ -9497,7 +9497,7 @@
      "value": "ACM acmart: \\documentclass[10pt,sigconf,letterpaper,anonymous,nonacm]{acmart}; Letter paper, 10-point, numbered pages"
     }
    },
-   "source_map": "IMC-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/IMC-Skills/resources/official-source-map.md",
    "venue": "ACM Internet Measurement Conference (IMC)",
    "verified": "2026-12-27"
   },
@@ -9586,7 +9586,7 @@
      "value": null
     }
    },
-   "source_map": "IMF-Economic-Review-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/IMF-Economic-Review-Skills/resources/official-source-map.md",
    "venue": "IMF Economic Review",
    "verified": "2026-12-27"
   },
@@ -9681,7 +9681,7 @@
      "value": "unmodified IEEEtran.cls v1.8, \\documentclass[10pt, conference, letterpaper]{IEEEtran}, or the IEEE Word template; US letter, two-column"
     }
    },
-   "source_map": "INFOCOM-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/INFOCOM-Skills/resources/official-source-map.md",
    "venue": "IEEE INFOCOM 2027",
    "verified": "2026-12-28"
   },
@@ -9800,7 +9800,7 @@
      "value": "JOC-template.tex (LaTeX strongly preferred; Word accepted)"
     }
    },
-   "source_map": "INFORMS-Journal-on-Computing-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/INFORMS-Journal-on-Computing-Skills/resources/official-source-map.md",
    "venue": "INFORMS Journal on Computing",
    "verified": "2026-12-27"
   },
@@ -9881,7 +9881,7 @@
      "value": "Interspeech 2027 Paper Kit, LaTeX only (Interspeech27.cls); Word not accepted; layout must not be modified"
     }
    },
-   "source_map": "INTERSPEECH-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/INTERSPEECH-Skills/resources/official-source-map.md",
    "venue": "Interspeech 2027",
    "verified": "2026-12-28"
   },
@@ -9955,7 +9955,7 @@
      "value": "ACM acmart.cls, sigconf option preferred; two-column, single-spaced, 9-pt"
     }
    },
-   "source_map": "IPSN-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/IPSN-Skills/resources/official-source-map.md",
    "venue": "SenSys 2027 (successor to IPSN; last standalone edition IPSN 2024)",
    "verified": "2026-12-27"
   },
@@ -10028,7 +10028,7 @@
      "value": "IEEE conference template (LaTeX or MS Word), US letter"
     }
    },
-   "source_map": "IROS-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/IROS-Skills/resources/official-source-map.md",
    "venue": "IROS 2026",
    "verified": "2026-12-28"
   },
@@ -10111,7 +10111,7 @@
      "value": "ACM acmart \\documentclass[sigconf, screen, review]{acmart} with \\settopmatter{printfolios=true}; US Letter, two columns, page numbers, title-page banner with submission number; margins, fonts and spacing unmodified"
     }
    },
-   "source_map": "ISCA-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/ISCA-Skills/resources/official-source-map.md",
    "venue": "ISCA 2027",
    "verified": "2026-12-28"
   },
@@ -10184,7 +10184,7 @@
      "value": "ACM acmart, \\documentclass[acmsmall,screen,review,anonymous]{acmart} (single-column; numeric or author-year citations)"
     }
    },
-   "source_map": "ISSTA-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/ISSTA-Skills/resources/official-source-map.md",
    "venue": "ISSTA 2027",
    "verified": "2026-12-27"
   },
@@ -10253,7 +10253,7 @@
      "value": "no class file: 11-point or larger, single column; lipics-v2021 only for the final version"
     }
    },
-   "source_map": "ITCS-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/ITCS-Skills/resources/official-source-map.md",
    "venue": "ITCS 2027",
    "verified": "2026-12-27"
   },
@@ -10327,7 +10327,7 @@
      "value": "ISR template; double-spaced including abstract, references and footnotes; standard font of at least 11 points; one-inch margins"
     }
    },
-   "source_map": "Information-Systems-Research-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Information-Systems-Research-Skills/resources/official-source-map.md",
    "venue": "Information Systems Research",
    "verified": "2026-12-27"
   },
@@ -10394,7 +10394,7 @@
      "value": "USD 150 (JPY 15,000 via the Japan office), paid after submitting; no review until received"
     }
    },
-   "source_map": "International-Economic-Review-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/International-Economic-Review-Skills/resources/official-source-map.md",
    "venue": "International Economic Review",
    "verified": "2026-12-27"
   },
@@ -10480,7 +10480,7 @@
      "value": "should rarely exceed twenty pages; longer accepted for full survey instruments, protocols or proofs, which are due at initial submission"
     }
    },
-   "source_map": "International-Organization-Skills/resources/official-source-map.md",
+   "source_map": "journals/social-sciences/International-Organization-Skills/resources/official-source-map.md",
    "venue": "International Organization",
    "verified": "2026-12-27"
   },
@@ -10574,7 +10574,7 @@
      ]
     }
    },
-   "source_map": "JAMA-Skills/resources/official-source-map.md",
+   "source_map": "journals/medicine/JAMA-Skills/resources/official-source-map.md",
    "venue": "JAMA",
    "verified": "2026-12-28"
   },
@@ -10637,7 +10637,7 @@
      "value": "USD 750 (Tier One) / 500 (Tier Two) / 50 (Tier Three), by residence of all authors; due within one week of submission"
     }
    },
-   "source_map": "Journal-of-Accounting-Research-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Journal-of-Accounting-Research-Skills/resources/official-source-map.md",
    "venue": "Journal of Accounting Research",
    "verified": "2026-12-28"
   },
@@ -10711,7 +10711,7 @@
      "value": "USD 750 for unsolicited new manuscripts; no fee for resubmissions; considered only after payment"
     }
    },
-   "source_map": "Journal-of-Accounting-and-Economics-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Journal-of-Accounting-and-Economics-Skills/resources/official-source-map.md",
    "venue": "Journal of Accounting and Economics",
    "verified": "2026-12-27"
   },
@@ -10783,7 +10783,7 @@
      "value": "none"
     }
    },
-   "source_map": "Journal-of-Applied-Econometrics-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Journal-of-Applied-Econometrics-Skills/resources/official-source-map.md",
    "venue": "Journal of Applied Econometrics",
    "verified": "2026-11-24"
   },
@@ -10869,7 +10869,7 @@
      "value": "none (submitting a manuscript for peer review is free of charge)"
     }
    },
-   "source_map": "Journal-of-Applied-Psychology-Skills/resources/official-source-map.md",
+   "source_map": "journals/social-sciences/Journal-of-Applied-Psychology-Skills/resources/official-source-map.md",
    "venue": "Journal of Applied Psychology",
    "verified": "2026-11-24"
   },
@@ -10934,7 +10934,7 @@
      "value": "USD 350 for unsolicited new manuscripts; non-refundable; resubmission of an editor-rejected paper counts as new; discount codes for eligible authors"
     }
    },
-   "source_map": "Journal-of-Banking-and-Finance-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Journal-of-Banking-and-Finance-Skills/resources/official-source-map.md",
    "venue": "Journal of Banking & Finance",
    "verified": "2026-11-24"
   },
@@ -11014,7 +11014,7 @@
      ]
     }
    },
-   "source_map": "Journal-of-Business-Venturing-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Journal-of-Business-Venturing-Skills/resources/official-source-map.md",
    "venue": "Journal of Business Venturing",
    "verified": "2026-12-27"
   },
@@ -11096,7 +11096,7 @@
      "value": "submission fees start 2027-01-06; amount not confirmed"
     }
    },
-   "source_map": "Journal-of-Business-and-Economic-Statistics-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Journal-of-Business-and-Economic-Statistics-Skills/resources/official-source-map.md",
    "venue": "Journal of Business & Economic Statistics",
    "verified": "2026-12-27"
   },
@@ -11213,7 +11213,7 @@
      "value": 20
     }
    },
-   "source_map": "Journal-of-CAD-and-Computer-Graphics-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/Journal-of-CAD-and-Computer-Graphics-Skills/resources/official-source-map.md",
    "venue": "计算机辅助设计与图形学学报 (Journal of Computer-Aided Design & Computer Graphics, JCAD&CG)",
    "verified": "2026-12-28"
   },
@@ -11305,7 +11305,7 @@
      "value": "optional; one anonymized Word document, not counted in the 35 pages"
     }
    },
-   "source_map": "Journal-of-Communication-Skills/resources/official-source-map.md",
+   "source_map": "journals/social-sciences/Journal-of-Communication-Skills/resources/official-source-map.md",
    "venue": "Journal of Communication",
    "verified": "2026-12-28"
   },
@@ -11395,7 +11395,7 @@
      "value": 22
     }
    },
-   "source_map": "Journal-of-Computer-Research-and-Development-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/Journal-of-Computer-Research-and-Development-Skills/resources/official-source-map.md",
    "venue": "Journal of Computer Research and Development (计算机研究与发展)",
    "verified": "2026-12-27"
   },
@@ -11494,7 +11494,7 @@
      "value": "Methodological Details Appendix required for empirical manuscripts"
     }
    },
-   "source_map": "Journal-of-Consumer-Psychology-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Journal-of-Consumer-Psychology-Skills/resources/official-source-map.md",
    "venue": "Journal of Consumer Psychology",
    "verified": "2026-12-28"
   },
@@ -11591,7 +11591,7 @@
      "value": "web appendix as a separate file (max 40 MB), excluded from the page limit and included after the manuscript in the anonymized reviewer PDF"
     }
    },
-   "source_map": "Journal-of-Consumer-Research-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Journal-of-Consumer-Research-Skills/resources/official-source-map.md",
    "venue": "Journal of Consumer Research",
    "verified": "2026-11-24"
   },
@@ -11658,7 +11658,7 @@
      "value": "USD 340 per new submission, non-refundable (including desk rejections); no second fee for article transfers"
     }
    },
-   "source_map": "Journal-of-Corporate-Finance-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Journal-of-Corporate-Finance-Skills/resources/official-source-map.md",
    "venue": "Journal of Corporate Finance",
    "verified": "2026-11-24"
   },
@@ -11745,7 +11745,7 @@
      "value": "USD 50 non-refundable for original manuscripts; USD 25 full-time students; waived for corresponding authors in low- and middle-income economies (AEA designation); no second fee on Elsevier transfer"
     }
    },
-   "source_map": "Journal-of-Development-Economics-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Journal-of-Development-Economics-Skills/resources/official-source-map.md",
    "venue": "Journal of Development Economics",
    "verified": "2026-12-28"
   },
@@ -11825,7 +11825,7 @@
      "value": "USD 75, nonrefundable, for new submissions and resubmissions over one year; no exceptions; proof of payment required"
     }
    },
-   "source_map": "Journal-of-Econometrics-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Journal-of-Econometrics-Skills/resources/official-source-map.md",
    "venue": "Journal of Econometrics",
    "verified": "2026-12-28"
   },
@@ -11918,7 +11918,7 @@
      "value": "US$ 175 for new and unsolicited manuscripts; non-refundable; paid before the submission is considered"
     }
    },
-   "source_map": "Journal-of-Economic-Behavior-and-Organization-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Journal-of-Economic-Behavior-and-Organization-Skills/resources/official-source-map.md",
    "venue": "Journal of Economic Behavior & Organization",
    "verified": "2026-12-27"
   },
@@ -12022,7 +12022,7 @@
      "value": "online-only appendix for non-essential material"
     }
    },
-   "source_map": "Journal-of-Economic-Geography-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Journal-of-Economic-Geography-Skills/resources/official-source-map.md",
    "venue": "Journal of Economic Geography",
    "verified": "2026-12-27"
   },
@@ -12133,7 +12133,7 @@
      "value": null
     }
    },
-   "source_map": "Journal-of-Economic-Growth-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Journal-of-Economic-Growth-Skills/resources/official-source-map.md",
    "venue": "Journal of Economic Growth",
    "verified": "2026-12-27"
   },
@@ -12208,7 +12208,7 @@
      "value": "AEA templates for LaTeX, Scientific Word, and Word may be used; no title page"
     }
    },
-   "source_map": "Journal-of-Economic-Literature-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Journal-of-Economic-Literature-Skills/resources/official-source-map.md",
    "venue": "Journal of Economic Literature",
    "verified": "2026-12-27"
   },
@@ -12285,7 +12285,7 @@
      "value": null
     }
    },
-   "source_map": "Journal-of-Economic-Perspectives-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Journal-of-Economic-Perspectives-Skills/resources/official-source-map.md",
    "venue": "Journal of Economic Perspectives",
    "verified": "2026-12-28"
   },
@@ -12375,7 +12375,7 @@
      "value": null
     }
    },
-   "source_map": "Journal-of-Economic-Theory-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Journal-of-Economic-Theory-Skills/resources/official-source-map.md",
    "venue": "Journal of Economic Theory",
    "verified": "2026-12-27"
   },
@@ -12477,7 +12477,7 @@
      "value": "none"
     }
    },
-   "source_map": "Journal-of-Educational-Psychology-Skills/resources/official-source-map.md",
+   "source_map": "journals/social-sciences/Journal-of-Educational-Psychology-Skills/resources/official-source-map.md",
    "venue": "Journal of Educational Psychology",
    "verified": "2026-12-27"
   },
@@ -12568,7 +12568,7 @@
      "value": "USD 100 for all unsolicited manuscripts; USD 50 for full-time students; non-refundable; one waiver for reviewers who report on time; no page charges"
     }
    },
-   "source_map": "Journal-of-Environmental-Economics-and-Management-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Journal-of-Environmental-Economics-and-Management-Skills/resources/official-source-map.md",
    "venue": "Journal of Environmental Economics and Management",
    "verified": "2026-12-27"
   },
@@ -12644,7 +12644,7 @@
      "value": "Internet Appendix placed at the end of the same PDF, titled 'Internet Appendix', not a separate upload; paper must be self-contained"
     }
    },
-   "source_map": "Journal-of-Finance-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Journal-of-Finance-Skills/resources/official-source-map.md",
    "venue": "The Journal of Finance",
    "verified": "2026-11-23"
   },
@@ -12742,7 +12742,7 @@
      "value": 20
     }
    },
-   "source_map": "Journal-of-Finance-and-Economics-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Journal-of-Finance-and-Economics-Skills/resources/official-source-map.md",
    "venue": "财经研究 (Journal of Finance and Economics, SUFE)",
    "verified": "2026-12-27"
   },
@@ -12824,7 +12824,7 @@
      "value": "online appendix attached to the end of the main manuscript file, clearly marked, no author names; nothing uploaded as Supplementary Material"
     }
    },
-   "source_map": "Journal-of-Financial-Economics-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Journal-of-Financial-Economics-Skills/resources/official-source-map.md",
    "venue": "Journal of Financial Economics",
    "verified": "2026-12-28"
   },
@@ -12910,7 +12910,7 @@
      "value": "USD 500 for all new submissions; not refunded on desk rejection; no second fee for article transfers"
     }
    },
-   "source_map": "Journal-of-Financial-Intermediation-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Journal-of-Financial-Intermediation-Skills/resources/official-source-map.md",
    "venue": "Journal of Financial Intermediation",
    "verified": "2026-12-28"
   },
@@ -12993,7 +12993,7 @@
      "value": "USD 275 for new submissions; half refunded if rejected without review"
     }
    },
-   "source_map": "Journal-of-Financial-Markets-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Journal-of-Financial-Markets-Skills/resources/official-source-map.md",
    "venue": "Journal of Financial Markets",
    "verified": "2026-12-27"
   },
@@ -13074,7 +13074,7 @@
      "value": "no downloadable template — 请参照本刊PDF全文; body text 宋体小4号, 20-pt line spacing, 2-character first-line indent"
     }
    },
-   "source_map": "Journal-of-Financial-Research-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Journal-of-Financial-Research-Skills/resources/official-source-map.md",
    "venue": "金融研究 (Journal of Financial Research, PBoC)",
    "verified": "2026-11-24"
   },
@@ -13139,7 +13139,7 @@
      "value": "USD 350, credit card only; USD 275 refunded if the paper is not sent to a reviewer"
     }
    },
-   "source_map": "Journal-of-Financial-and-Quantitative-Analysis-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Journal-of-Financial-and-Quantitative-Analysis-Skills/resources/official-source-map.md",
    "venue": "Journal of Financial and Quantitative Analysis",
    "verified": "2026-11-24"
   },
@@ -13228,7 +13228,7 @@
      "value": null
     }
    },
-   "source_map": "Journal-of-Health-Economics-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Journal-of-Health-Economics-Skills/resources/official-source-map.md",
    "venue": "Journal of Health Economics",
    "verified": "2026-12-27"
   },
@@ -13315,7 +13315,7 @@
      "value": "USD 175 for initial submissions; nonrefundable; no fee for invited revisions; hardship exemption on request"
     }
    },
-   "source_map": "Journal-of-Human-Resources-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Journal-of-Human-Resources-Skills/resources/official-source-map.md",
    "venue": "Journal of Human Resources",
    "verified": "2026-12-27"
   },
@@ -13389,7 +13389,7 @@
      "value": 10000
     }
    },
-   "source_map": "Journal-of-International-Business-Studies-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Journal-of-International-Business-Studies-Skills/resources/official-source-map.md",
    "venue": "Journal of International Business Studies",
    "verified": "2026-11-24"
   },
@@ -13459,7 +13459,7 @@
      "value": "USD 190 non-refundable (USD 95 when all authors are PhD students); VAT for relevant European authors"
     }
    },
-   "source_map": "Journal-of-International-Economics-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Journal-of-International-Economics-Skills/resources/official-source-map.md",
    "venue": "Journal of International Economics",
    "verified": "2026-12-27"
   },
@@ -13583,7 +13583,7 @@
      "value": 25
     }
    },
-   "source_map": "Journal-of-International-Marketing-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Journal-of-International-Marketing-Skills/resources/official-source-map.md",
    "venue": "Journal of International Marketing",
    "verified": "2026-12-27"
   },
@@ -13652,7 +13652,7 @@
      "value": "USD 250 per submission, non-refundable; no second fee for a paper moved through Elsevier's article transfer service"
     }
    },
-   "source_map": "Journal-of-International-Money-and-Finance-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Journal-of-International-Money-and-Finance-Skills/resources/official-source-map.md",
    "venue": "Journal of International Money and Finance",
    "verified": "2026-12-27"
   },
@@ -13726,7 +13726,7 @@
      "value": 20000
     }
    },
-   "source_map": "Journal-of-Labor-Economics-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Journal-of-Labor-Economics-Skills/resources/official-source-map.md",
    "venue": "Journal of Labor Economics",
    "verified": "2026-12-27"
   },
@@ -13822,7 +13822,7 @@
      "value": "USD 100, non-refundable, for new manuscripts; no fee for invited revisions; exempt if all authors are from countries on OUP lists A and B"
     }
    },
-   "source_map": "Journal-of-Law-Economics-and-Organization-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Journal-of-Law-Economics-and-Organization-Skills/resources/official-source-map.md",
    "venue": "The Journal of Law, Economics, and Organization",
    "verified": "2026-12-27"
   },
@@ -13926,7 +13926,7 @@
      "value": "USD 100 for every manuscript submitted from 2026-05-01; non-refundable; review does not start until paid"
     }
    },
-   "source_map": "Journal-of-Law-and-Economics-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Journal-of-Law-and-Economics-Skills/resources/official-source-map.md",
    "venue": "The Journal of Law and Economics",
    "verified": "2026-12-27"
   },
@@ -14014,7 +14014,7 @@
      "value": "online appendix may be supplied as a separate file; survey instruments not in the paper go as a separate anonymized attachment"
     }
    },
-   "source_map": "Journal-of-Management-Information-Systems-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Journal-of-Management-Information-Systems-Skills/resources/official-source-map.md",
    "venue": "Journal of Management Information Systems",
    "verified": "2026-12-27"
   },
@@ -14096,7 +14096,7 @@
      "value": "None: 所有投稿稿件免收稿件评审费 (no review fee), stated on the NSFC co-sponsor's journal page"
     }
    },
-   "source_map": "Journal-of-Management-Sciences-in-China-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Journal-of-Management-Sciences-in-China-Skills/resources/official-source-map.md",
    "venue": "管理科学学报 (Journal of Management Sciences in China)",
    "verified": "2026-12-27"
   },
@@ -14175,7 +14175,7 @@
      "value": 15
     }
    },
-   "source_map": "Journal-of-Management-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Journal-of-Management-Skills/resources/official-source-map.md",
    "venue": "Journal of Management",
    "verified": "2026-12-28"
   },
@@ -14253,7 +14253,7 @@
      "value": 13000
     }
    },
-   "source_map": "Journal-of-Management-Studies-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Journal-of-Management-Studies-Skills/resources/official-source-map.md",
    "venue": "Journal of Management Studies",
    "verified": "2026-12-28"
   },
@@ -14325,7 +14325,7 @@
      "value": "None (本刊不收审稿费、版面费); no author payment"
     }
    },
-   "source_map": "Journal-of-Management-World-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Journal-of-Management-World-Skills/resources/official-source-map.md",
    "venue": "管理世界 (Management World)",
    "verified": "2026-12-27"
   },
@@ -14430,7 +14430,7 @@
      "value": 25
     }
    },
-   "source_map": "Journal-of-Marketing-Research-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Journal-of-Marketing-Research-Skills/resources/official-source-map.md",
    "venue": "Journal of Marketing Research",
    "verified": "2026-12-27"
   },
@@ -14535,7 +14535,7 @@
      "value": 25
     }
    },
-   "source_map": "Journal-of-Marketing-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Journal-of-Marketing-Skills/resources/official-source-map.md",
    "venue": "Journal of Marketing",
    "verified": "2026-12-27"
   },
@@ -14625,7 +14625,7 @@
      "value": "online supplemental appendix of no more than 10 pages"
     }
    },
-   "source_map": "Journal-of-Marriage-and-Family-Skills/resources/official-source-map.md",
+   "source_map": "journals/social-sciences/Journal-of-Marriage-and-Family-Skills/resources/official-source-map.md",
    "venue": "Journal of Marriage and Family",
    "verified": "2026-12-27"
   },
@@ -14722,7 +14722,7 @@
      "value": "JME does not publish appendices; secondary material goes to ScienceDirect supplementary files"
     }
    },
-   "source_map": "Journal-of-Monetary-Economics-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Journal-of-Monetary-Economics-Skills/resources/official-source-map.md",
    "venue": "Journal of Monetary Economics",
    "verified": "2026-12-27"
   },
@@ -14783,7 +14783,7 @@
      "value": "USD 150 subscribers / 200 non-subscribers; refunded minus USD 50 on desk rejection without referees; no fee for resubmitted revisions"
     }
    },
-   "source_map": "Journal-of-Money-Credit-and-Banking-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Journal-of-Money-Credit-and-Banking-Skills/resources/official-source-map.md",
    "venue": "Journal of Money, Credit and Banking",
    "verified": "2026-12-27"
   },
@@ -14872,7 +14872,7 @@
      "value": "double-spaced, single column, eleven-point font, one-inch margins, numbered pages, no running headers or footers"
     }
    },
-   "source_map": "Journal-of-Operations-Management-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Journal-of-Operations-Management-Skills/resources/official-source-map.md",
    "venue": "Journal of Operations Management",
    "verified": "2026-12-27"
   },
@@ -14966,7 +14966,7 @@
      "value": "none (submitting a manuscript for peer review is free of charge)"
     }
    },
-   "source_map": "Journal-of-Personality-and-Social-Psychology-Skills/resources/official-source-map.md",
+   "source_map": "journals/social-sciences/Journal-of-Personality-and-Social-Psychology-Skills/resources/official-source-map.md",
    "venue": "Journal of Personality and Social Psychology",
    "verified": "2026-11-24"
   },
@@ -15042,7 +15042,7 @@
      "value": "USD 100 professionals / USD 40 students per manuscript for non-members (student rate only if all co-authors are students); free for APPAM members; no fee for resubmission; no refunds; waivers"
     }
    },
-   "source_map": "Journal-of-Policy-Analysis-and-Management-Skills/resources/official-source-map.md",
+   "source_map": "journals/social-sciences/Journal-of-Policy-Analysis-and-Management-Skills/resources/official-source-map.md",
    "venue": "Journal of Policy Analysis and Management",
    "verified": "2026-12-27"
   },
@@ -15097,7 +15097,7 @@
      "value": "through 2026-12-31: USD 250 nonsubscribers / USD 125 individual JPE subscribers; from 2027-01-01: USD 500 nonsubscribers / USD 375 subscribers; non-refundable; waiver for 3+ JPE referee reports in the prior 12 months"
     }
    },
-   "source_map": "Journal-of-Political-Economy-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Journal-of-Political-Economy-Skills/resources/official-source-map.md",
    "venue": "Journal of Political Economy",
    "verified": "2026-11-23"
   },
@@ -15187,7 +15187,7 @@
      "value": "separate anonymous 'Online Appendix' file, at most 25 pages, not counted in the 35"
     }
    },
-   "source_map": "Journal-of-Politics-Skills/resources/official-source-map.md",
+   "source_map": "journals/social-sciences/Journal-of-Politics-Skills/resources/official-source-map.md",
    "venue": "The Journal of Politics",
    "verified": "2026-12-27"
   },
@@ -15276,7 +15276,7 @@
      "value": 12000
     }
    },
-   "source_map": "Journal-of-Public-Administration-Research-and-Theory-Skills/resources/official-source-map.md",
+   "source_map": "journals/social-sciences/Journal-of-Public-Administration-Research-and-Theory-Skills/resources/official-source-map.md",
    "venue": "Journal of Public Administration Research and Theory",
    "verified": "2026-12-27"
   },
@@ -15347,7 +15347,7 @@
      "value": "USD 250 nonrefundable for new submissions; student discount offered, amount not confirmed; no second fee on Elsevier article transfer"
     }
    },
-   "source_map": "Journal-of-Public-Economics-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Journal-of-Public-Economics-Skills/resources/official-source-map.md",
    "venue": "Journal of Public Economics",
    "verified": "2026-12-27"
   },
@@ -15472,7 +15472,7 @@
      "value": 25
     }
    },
-   "source_map": "Journal-of-Public-Policy-and-Marketing-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Journal-of-Public-Policy-and-Marketing-Skills/resources/official-source-map.md",
    "venue": "Journal of Public Policy & Marketing",
    "verified": "2026-12-27"
   },
@@ -15557,7 +15557,7 @@
      "value": 20
     }
    },
-   "source_map": "Journal-of-Quantitative-and-Technological-Economics-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Journal-of-Quantitative-and-Technological-Economics-Skills/resources/official-source-map.md",
    "venue": "数量经济技术经济研究 (The Journal of Quantitative & Technological Economics)",
    "verified": "2026-12-28"
   },
@@ -15670,7 +15670,7 @@
      "value": "Springer Nature LaTeX template (recommended for LaTeX)"
     }
    },
-   "source_map": "Journal-of-Risk-and-Uncertainty-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Journal-of-Risk-and-Uncertainty-Skills/resources/official-source-map.md",
    "venue": "Journal of Risk and Uncertainty",
    "verified": "2026-12-27"
   },
@@ -15734,7 +15734,7 @@
      "value": "Word 排版样例2026年版 from 作者园地 on the home page; single-column layout"
     }
    },
-   "source_map": "Journal-of-Software-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/Journal-of-Software-Skills/resources/official-source-map.md",
    "venue": "Journal of Software (软件学报)",
    "verified": "2026-12-27"
   },
@@ -15831,7 +15831,7 @@
      "value": "LaTeX package 系统工程学报Latex排版要求.rar (2024-03-14) under 下载区"
     }
    },
-   "source_map": "Journal-of-Systems-Engineering-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Journal-of-Systems-Engineering-Skills/resources/official-source-map.md",
    "venue": "系统工程学报 (Journal of Systems Engineering)",
    "verified": "2026-12-27"
   },
@@ -15921,7 +15921,7 @@
      "value": "USD 100 nonrefundable for new submissions; USD 50 for full-time students; VAT added for European authors; waivers for some low-income countries; no fee for invited resubmissions"
     }
    },
-   "source_map": "Journal-of-Urban-Economics-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Journal-of-Urban-Economics-Skills/resources/official-source-map.md",
    "venue": "Journal of Urban Economics",
    "verified": "2026-12-27"
   },
@@ -15988,7 +15988,7 @@
      "value": 26
     }
    },
-   "source_map": "Journal-of-World-Economy-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Journal-of-World-Economy-Skills/resources/official-source-map.md",
    "venue": "世界经济 (The Journal of World Economy)",
    "verified": "2026-12-27"
   },
@@ -16085,7 +16085,7 @@
      "value": null
     }
    },
-   "source_map": "Journal-of-the-Academy-of-Marketing-Science-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Journal-of-the-Academy-of-Marketing-Science-Skills/resources/official-source-map.md",
    "venue": "Journal of the Academy of Marketing Science",
    "verified": "2026-12-27"
   },
@@ -16168,7 +16168,7 @@
      "value": 12000
     }
    },
-   "source_map": "Journal-of-the-American-Academy-of-Religion-Skills/resources/official-source-map.md",
+   "source_map": "journals/humanities/Journal-of-the-American-Academy-of-Religion-Skills/resources/official-source-map.md",
    "venue": "Journal of the American Academy of Religion",
    "verified": "2026-12-27"
   },
@@ -16278,7 +16278,7 @@
      "value": "ACS Word or LaTeX template strongly encouraged for Articles, not required"
     }
    },
-   "source_map": "Journal-of-the-American-Chemical-Society-Skills/resources/official-source-map.md",
+   "source_map": "journals/math-physical-sciences/Journal-of-the-American-Chemical-Society-Skills/resources/official-source-map.md",
    "venue": "Journal of the American Chemical Society",
    "verified": "2026-12-27"
   },
@@ -16350,7 +16350,7 @@
      "value": 15000
     }
    },
-   "source_map": "Journal-of-the-Association-for-Information-Systems-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Journal-of-the-Association-for-Information-Systems-Skills/resources/official-source-map.md",
    "venue": "Journal of the Association for Information Systems",
    "verified": "2026-12-28"
   },
@@ -16404,7 +16404,7 @@
      "value": "Use the journal's 论文模板, linked from the author center as lwmb.doc."
     }
    },
-   "source_map": "Journal-of-the-China-Society-for-Scientific-and-Technical-Information-Skills/resources/official-source-map.md",
+   "source_map": "journals/social-sciences/Journal-of-the-China-Society-for-Scientific-and-Technical-Information-Skills/resources/official-source-map.md",
    "venue": "情报学报 (Journal of the China Society for Scientific and Technical Information)",
    "verified": "2026-12-28"
   },
@@ -16474,7 +16474,7 @@
      "value": "EUR 100 (from 2026-02-01); submitter must be an EEA member; waived if all authors are based in World Bank low/middle-income countries; non-refundable"
     }
    },
-   "source_map": "Journal-of-the-European-Economic-Association-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Journal-of-the-European-Economic-Association-Skills/resources/official-source-map.md",
    "venue": "Journal of the European Economic Association",
    "verified": "2026-11-23"
   },
@@ -16551,7 +16551,7 @@
      "value": 20
     }
    },
-   "source_map": "Journal-on-Communications-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/Journal-on-Communications-Skills/resources/official-source-map.md",
    "venue": "Journal on Communications (通信学报)",
    "verified": "2026-12-27"
   },
@@ -16633,7 +16633,7 @@
      "value": "ACM acmart double-column, \\documentclass[sigconf,anonymous,review]{acmart} (Word Interim Template accepted)"
     }
    },
-   "source_map": "KDD-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/KDD-Skills/resources/official-source-map.md",
    "venue": "KDD 2027 (Research Track, Cycle 2)",
    "verified": "2026-12-28"
   },
@@ -16730,7 +16730,7 @@
      "value": "none (manuscript submission to all Lancet journals is free)"
     }
    },
-   "source_map": "Lancet-Skills/resources/official-source-map.md",
+   "source_map": "journals/medicine/Lancet-Skills/resources/official-source-map.md",
    "venue": "The Lancet",
    "verified": "2026-12-27"
   },
@@ -16830,7 +16830,7 @@
      "value": null
     }
    },
-   "source_map": "Language-Linguistic-Society-Skills/resources/official-source-map.md",
+   "source_map": "journals/humanities/Language-Linguistic-Society-Skills/resources/official-source-map.md",
    "venue": "Language",
    "verified": "2026-12-27"
   },
@@ -16899,7 +16899,7 @@
      "value": "MICRO 2026 LaTeX template (strongly encouraged); US Letter, 2-column, 9pt Times body, 8pt references; no template adjustment or vertical-space squeezing; page numbers and submission-number banner required"
     }
    },
-   "source_map": "MICRO-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/MICRO-Skills/resources/official-source-map.md",
    "venue": "MICRO 2026",
    "verified": "2026-12-27"
   },
@@ -16987,7 +16987,7 @@
      "value": "MISQ Word or LaTeX manuscript template; Times New Roman 12pt, double-spaced, left-justified, 1-inch margins, US letter"
     }
    },
-   "source_map": "MIS-Quarterly-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/MIS-Quarterly-Skills/resources/official-source-map.md",
    "venue": "MIS Quarterly",
    "verified": "2026-12-28"
   },
@@ -17062,7 +17062,7 @@
      "value": "mlsys2025style.zip, two-column LaTeX style, reused for 2027"
     }
    },
-   "source_map": "MLSys-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/MLSys-Skills/resources/official-source-map.md",
    "venue": "MLSys 2027",
    "verified": "2026-12-27"
   },
@@ -17096,7 +17096,7 @@
      "value": "USD 79 per original submission (from 2025-08-01); waived for INFORMS members, low-/lower-middle-income-country affiliations, and on honor-based request; none on invited revisions"
     }
    },
-   "source_map": "Management-Science-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Management-Science-Skills/resources/official-source-map.md",
    "venue": "Management Science",
    "verified": "2026-11-23"
   },
@@ -17182,7 +17182,7 @@
      "value": "M&SOM LaTeX or Word style files; one column, 11-point font, 1-inch margins, double spacing (at most 33 lines per page); no footnotes; single PDF"
     }
    },
-   "source_map": "Manufacturing-and-Service-Operations-Management-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Manufacturing-and-Service-Operations-Management-Skills/resources/official-source-map.md",
    "venue": "Manufacturing & Service Operations Management",
    "verified": "2026-12-28"
   },
@@ -17213,7 +17213,7 @@
      "value": "double-blind"
     }
    },
-   "source_map": "Marketing-Science-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Marketing-Science-Skills/resources/official-source-map.md",
    "venue": "Marketing Science",
    "verified": "2026-12-28"
   },
@@ -17276,7 +17276,7 @@
      "value": "single-blind"
     }
    },
-   "source_map": "Mathematical-Finance-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Mathematical-Finance-Skills/resources/official-source-map.md",
    "venue": "Mathematical Finance",
    "verified": "2026-12-28"
   },
@@ -17356,7 +17356,7 @@
      "value": null
     }
    },
-   "source_map": "Mind-Skills/resources/official-source-map.md",
+   "source_map": "journals/humanities/Mind-Skills/resources/official-source-map.md",
    "venue": "Mind",
    "verified": "2026-12-28"
   },
@@ -17426,7 +17426,7 @@
      "value": "ACM acmart \\documentclass[sigconf,10pt]{acmart}; two columns 3.33 x 9.25 in, 0.33 in gap, at most 55 lines per column, font at least 10 pt, US letter, numbered pages"
     }
    },
-   "source_map": "MobiCom-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/MobiCom-Skills/resources/official-source-map.md",
    "venue": "ACM MobiCom 2027",
    "verified": "2026-12-28"
   },
@@ -17504,7 +17504,7 @@
      "value": "ACM acmart \\documentclass[sigconf,10pt]{acmart}; two columns 9.25 x 3.33 in, 0.33 in gap, at most 55 lines per column, font at least 10 pt, US letter, numbered pages"
     }
    },
-   "source_map": "MobiSys-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/MobiSys-Skills/resources/official-source-map.md",
    "venue": "ACM MobiSys 2027",
    "verified": "2026-12-28"
   },
@@ -17624,7 +17624,7 @@
      "value": 145
     }
    },
-   "source_map": "Molecular-Cell-Skills/resources/official-source-map.md",
+   "source_map": "journals/life-sciences/Molecular-Cell-Skills/resources/official-source-map.md",
    "venue": "Molecular Cell",
    "verified": "2026-12-28"
   },
@@ -17700,7 +17700,7 @@
      "value": "official ACL style files (acl-org/acl-style-files), unmodified"
     }
    },
-   "source_map": "NAACL-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/NAACL-Skills/resources/official-source-map.md",
    "venue": "NAACL 2027",
    "verified": "2026-12-27"
   },
@@ -17773,7 +17773,7 @@
      "value": "NDSS templates: US letter, two columns (max 9.25 x 3.5 in.), Times 10-point or larger on 11-point or larger spacing"
     }
    },
-   "source_map": "NDSS-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/NDSS-Skills/resources/official-source-map.md",
    "venue": "NDSS 2027",
    "verified": "2026-12-28"
   },
@@ -17854,7 +17854,7 @@
      "value": "none"
     }
    },
-   "source_map": "NEJM-Skills/resources/official-source-map.md",
+   "source_map": "journals/medicine/NEJM-Skills/resources/official-source-map.md",
    "venue": "The New England Journal of Medicine",
    "verified": "2026-11-23"
   },
@@ -17922,7 +17922,7 @@
      "value": "USENIX two-column, 10-point Times-Roman or similar on 12-point leading, 7 x 9 inch text block, 8.5 x 11 inch paper, numbered pages; non-conforming papers rejected without review"
     }
    },
-   "source_map": "NSDI-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/NSDI-Skills/resources/official-source-map.md",
    "venue": "USENIX NSDI '27",
    "verified": "2026-12-28"
   },
@@ -18017,7 +18017,7 @@
      "value": 20
     }
    },
-   "source_map": "Nankai-Business-Review-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Nankai-Business-Review-Skills/resources/official-source-map.md",
    "venue": "南开管理评论 (Nankai Business Review)",
    "verified": "2026-12-28"
   },
@@ -18134,7 +18134,7 @@
      "value": 90
     }
    },
-   "source_map": "Nature-Geoscience-Skills/resources/official-source-map.md",
+   "source_map": "journals/agriculture-environment-earth/Nature-Geoscience-Skills/resources/official-source-map.md",
    "venue": "Nature Geoscience",
    "verified": "2026-12-27"
   },
@@ -18204,7 +18204,7 @@
      "value": "NeurIPS 2026 LaTeX style (Formatting_Instructions_For_NeurIPS_2026.zip); Word template discontinued"
     }
    },
-   "source_map": "NeurIPS-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/NeurIPS-Skills/resources/official-source-map.md",
    "venue": "NeurIPS 2026",
    "verified": "2026-12-28"
   },
@@ -18312,7 +18312,7 @@
      "value": 8000
     }
    },
-   "source_map": "New-Media-and-Society-Skills/resources/official-source-map.md",
+   "source_map": "journals/social-sciences/New-Media-and-Society-Skills/resources/official-source-map.md",
    "venue": "New Media & Society",
    "verified": "2026-12-28"
   },
@@ -18389,7 +18389,7 @@
      "value": "ACM acmart: \\documentclass[acmsmall,screen,review,anonymous]{acmart}"
     }
    },
-   "source_map": "OOPSLA-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/OOPSLA-Skills/resources/official-source-map.md",
    "venue": "OOPSLA 2027 (PACMPL)",
    "verified": "2026-12-28"
   },
@@ -18460,7 +18460,7 @@
      "value": "USENIX two-column, 10-point Times Roman on 12-point leading, 7 x 9 inch (178 x 229 mm) block, 0.33 inch column gap, 8.5 x 11 inch paper, numbered pages; non-conforming papers desk-rejected"
     }
    },
-   "source_map": "OSDI-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/OSDI-Skills/resources/official-source-map.md",
    "venue": "USENIX OSDI '27",
    "verified": "2026-12-28"
   },
@@ -18547,7 +18547,7 @@
      "value": "1.5-spaced, 11-point font, 1-inch margins; title on the first page; LaTeX style files available; no footnotes; equation-free introduction"
     }
    },
-   "source_map": "Operations-Research-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Operations-Research-Skills/resources/official-source-map.md",
    "venue": "Operations Research",
    "verified": "2026-12-28"
   },
@@ -18629,7 +18629,7 @@
      "value": null
     }
    },
-   "source_map": "Organization-Science-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Organization-Science-Skills/resources/official-source-map.md",
    "venue": "Organization Science",
    "verified": "2026-12-28"
   },
@@ -18699,7 +18699,7 @@
      "value": 13000
     }
    },
-   "source_map": "Organization-Studies-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Organization-Studies-Skills/resources/official-source-map.md",
    "venue": "Organization Studies",
    "verified": "2026-12-28"
   },
@@ -18798,7 +18798,7 @@
      "value": "\\documentclass[acmsmall,screen,review,anonymous,nonacm]{acmart}: single column, 10 pt font, 12 pt line spacing, 5.478 in x 7.884 in text block"
     }
    },
-   "source_map": "PLDI-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/PLDI-Skills/resources/official-source-map.md",
    "venue": "PLDI 2027",
    "verified": "2026-12-28"
   },
@@ -18876,7 +18876,7 @@
      "value": "none: no fees or charges are associated with publishing in PMLA; MLA membership is required of every author"
     }
    },
-   "source_map": "PMLA-Skills/resources/official-source-map.md",
+   "source_map": "journals/humanities/PMLA-Skills/resources/official-source-map.md",
    "venue": "PMLA",
    "verified": "2026-12-27"
   },
@@ -18950,7 +18950,7 @@
      "value": "Word templates (research article, SI Appendix); PNAS Nexus Overleaf template preferred for LaTeX"
     }
    },
-   "source_map": "PNAS-Nexus-Skills/resources/official-source-map.md",
+   "source_map": "journals/multidisciplinary/PNAS-Nexus-Skills/resources/official-source-map.md",
    "venue": "PNAS Nexus",
    "verified": "2026-12-27"
   },
@@ -19047,7 +19047,7 @@
      "value": "PNAS Template for Main Manuscript (.docx)"
     }
    },
-   "source_map": "PNAS-Skills/resources/official-source-map.md",
+   "source_map": "journals/multidisciplinary/PNAS-Skills/resources/official-source-map.md",
    "venue": "PNAS",
    "verified": "2026-12-28"
   },
@@ -19120,7 +19120,7 @@
      "value": "11-point or larger, single-column, single-spaced, 1-inch margins; or acmart.cls version 1.80+ with \\documentclass[acmsmall,nonacm]{acmart}"
     }
    },
-   "source_map": "PODC-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/PODC-Skills/resources/official-source-map.md",
    "venue": "ACM PODC 2027",
    "verified": "2026-12-27"
   },
@@ -19203,7 +19203,7 @@
      "value": "\\documentclass[acmsmall,review,anonymous]{acmart}"
     }
    },
-   "source_map": "PODS-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/PODS-Skills/resources/official-source-map.md",
    "venue": "PODS 2028",
    "verified": "2026-12-27"
   },
@@ -19299,7 +19299,7 @@
      "value": "\\documentclass[acmsmall,screen,review,anonymous,nonacm]{acmart}: single column, 10 pt font, 12 pt line spacing, 5.478 in x 7.884 in text block"
     }
    },
-   "source_map": "POPL-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/POPL-Skills/resources/official-source-map.md",
    "venue": "POPL 2027",
    "verified": "2026-12-28"
   },
@@ -19383,7 +19383,7 @@
      "value": "ACM acmart with the sigplan option, two columns, 10-point font; captions at least 9 pt, figure and table fonts at least 8 pt; no space squeezing"
     }
    },
-   "source_map": "PPoPP-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/PPoPP-Skills/resources/official-source-map.md",
    "venue": "PPoPP 2027",
    "verified": "2026-12-28"
   },
@@ -19478,7 +19478,7 @@
      "value": null
     }
    },
-   "source_map": "Pattern-Recognition-and-Artificial-Intelligence-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/Pattern-Recognition-and-Artificial-Intelligence-Skills/resources/official-source-map.md",
    "venue": "模式识别与人工智能 (Pattern Recognition and Artificial Intelligence, PR&AI)",
    "verified": "2026-12-27"
   },
@@ -19563,7 +19563,7 @@
      "value": "IEEE conference template (LaTeX or Word), 10pt, two-column"
     }
    },
-   "source_map": "PerCom-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/PerCom-Skills/resources/official-source-map.md",
    "venue": "IEEE PerCom 2027",
    "verified": "2026-12-27"
   },
@@ -19623,7 +19623,7 @@
      "value": null
     }
    },
-   "source_map": "Perspectives-on-Psychological-Science-Skills/resources/official-source-map.md",
+   "source_map": "journals/social-sciences/Perspectives-on-Psychological-Science-Skills/resources/official-source-map.md",
    "venue": "Perspectives on Psychological Science",
    "verified": "2026-12-28"
   },
@@ -19695,7 +19695,7 @@
      "value": "REVTeX 4.2 with the prl option (preferred) or the APS Word template; a PDF suffices for review"
     }
    },
-   "source_map": "Physical-Review-Letters-Skills/resources/official-source-map.md",
+   "source_map": "journals/math-physical-sciences/Physical-Review-Letters-Skills/resources/official-source-map.md",
    "venue": "Physical Review Letters",
    "verified": "2026-12-27"
   },
@@ -19787,7 +19787,7 @@
      "value": 70
     }
    },
-   "source_map": "Population-and-Development-Review-Skills/resources/official-source-map.md",
+   "source_map": "journals/social-sciences/Population-and-Development-Review-Skills/resources/official-source-map.md",
    "venue": "Population and Development Review",
    "verified": "2026-12-28"
   },
@@ -19884,7 +19884,7 @@
      "value": 25
     }
    },
-   "source_map": "Production-and-Operations-Management-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Production-and-Operations-Management-Skills/resources/official-source-map.md",
    "venue": "Production and Operations Management",
    "verified": "2026-12-28"
   },
@@ -19992,7 +19992,7 @@
      "value": "none; no fee to publish either"
     }
    },
-   "source_map": "Progress-in-Human-Geography-Skills/resources/official-source-map.md",
+   "source_map": "journals/social-sciences/Progress-in-Human-Geography-Skills/resources/official-source-map.md",
    "venue": "Progress in Human Geography",
    "verified": "2026-12-27"
   },
@@ -20065,7 +20065,7 @@
      "value": "none (submitting a manuscript for peer review is free of charge)"
     }
    },
-   "source_map": "Psychological-Bulletin-Skills/resources/official-source-map.md",
+   "source_map": "journals/social-sciences/Psychological-Bulletin-Skills/resources/official-source-map.md",
    "venue": "Psychological Bulletin",
    "verified": "2026-11-24"
   },
@@ -20149,7 +20149,7 @@
      "value": "none (submitting a manuscript for peer review is free of charge)"
     }
    },
-   "source_map": "Psychological-Review-Skills/resources/official-source-map.md",
+   "source_map": "journals/social-sciences/Psychological-Review-Skills/resources/official-source-map.md",
    "venue": "Psychological Review",
    "verified": "2026-12-28"
   },
@@ -20245,7 +20245,7 @@
      "value": null
     }
    },
-   "source_map": "Psychological-Science-Skills/resources/official-source-map.md",
+   "source_map": "journals/social-sciences/Psychological-Science-Skills/resources/official-source-map.md",
    "venue": "Psychological Science",
    "verified": "2026-11-24"
   },
@@ -20319,7 +20319,7 @@
      "value": 8000
     }
    },
-   "source_map": "Public-Administration-Review-Skills/resources/official-source-map.md",
+   "source_map": "journals/social-sciences/Public-Administration-Review-Skills/resources/official-source-map.md",
    "venue": "Public Administration Review",
    "verified": "2026-12-27"
   },
@@ -20411,7 +20411,7 @@
      "value": "label online supplementary material as such and upload it with the manuscript at first submission"
     }
    },
-   "source_map": "Public-Opinion-Quarterly-Skills/resources/official-source-map.md",
+   "source_map": "journals/social-sciences/Public-Opinion-Quarterly-Skills/resources/official-source-map.md",
    "venue": "Public Opinion Quarterly",
    "verified": "2026-12-27"
   },
@@ -20510,7 +20510,7 @@
      "value": "ES LaTeX template recommended, not required"
     }
    },
-   "source_map": "Quantitative-Economics-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Quantitative-Economics-Skills/resources/official-source-map.md",
    "venue": "Quantitative Economics",
    "verified": "2026-11-24"
   },
@@ -20591,7 +20591,7 @@
      "value": "from January 2027: USD 200 standard; USD 100 if all authors are at institutions in middle- or low-income countries; free if all are in low-income countries (World Bank); nonrefundable, also on desk rejection. Before January 2027: no fee stated"
     }
    },
-   "source_map": "Quarterly-Journal-of-Economics-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Quarterly-Journal-of-Economics-Skills/resources/official-source-map.md",
    "venue": "The Quarterly Journal of Economics",
    "verified": "2026-12-27"
   },
@@ -20678,7 +20678,7 @@
      "value": "supporting information discouraged as a general rule; posted online unedited and may be declined"
     }
    },
-   "source_map": "RAND-Journal-of-Economics-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/RAND-Journal-of-Economics-Skills/resources/official-source-map.md",
    "venue": "The RAND Journal of Economics",
    "verified": "2026-12-28"
   },
@@ -20739,7 +20739,7 @@
      "value": "RSS LaTeX or Word template, unmodified, no page numbers or draft markings"
     }
    },
-   "source_map": "RSS-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/RSS-Skills/resources/official-source-map.md",
    "venue": "RSS 2027",
    "verified": "2026-12-27"
   },
@@ -20822,7 +20822,7 @@
      "value": "ACM two-column sigconf: \\documentclass[sigconf,anonymous]{acmart}, or ACM's two-column interim Word template"
     }
    },
-   "source_map": "RecSys-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/RecSys-Skills/resources/official-source-map.md",
    "venue": "RecSys 2027 Main Track",
    "verified": "2026-12-28"
   },
@@ -20900,7 +20900,7 @@
      "value": 10000
     }
    },
-   "source_map": "Research-Policy-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Research-Policy-Skills/resources/official-source-map.md",
    "venue": "Research Policy",
    "verified": "2026-12-28"
   },
@@ -21000,7 +21000,7 @@
      "value": "US$500, paid within 7 days of submission or the paper is removed; refund minus US$75 if rejected without full review; none for resubmissions under review"
     }
    },
-   "source_map": "Review-of-Accounting-Studies-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Review-of-Accounting-Studies-Skills/resources/official-source-map.md",
    "venue": "Review of Accounting Studies",
    "verified": "2026-12-27"
   },
@@ -21099,7 +21099,7 @@
      "value": "USD 195 (USD 100 with a discount code if all coauthors are full-time students); non-refundable; first invited resubmission pays again, later ones are free"
     }
    },
-   "source_map": "Review-of-Economic-Dynamics-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Review-of-Economic-Dynamics-Skills/resources/official-source-map.md",
    "venue": "Review of Economic Dynamics",
    "verified": "2026-12-27"
   },
@@ -21190,7 +21190,7 @@
      "value": "Online Appendix should not exceed 30 pages"
     }
    },
-   "source_map": "Review-of-Economic-Studies-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Review-of-Economic-Studies-Skills/resources/official-source-map.md",
    "venue": "The Review of Economic Studies",
    "verified": "2026-12-28"
   },
@@ -21260,7 +21260,7 @@
      "value": "online appendices unrestricted for regular papers; at most 20 pages for Short Papers; paper must be self-contained"
     }
    },
-   "source_map": "Review-of-Economics-and-Statistics-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Review-of-Economics-and-Statistics-Skills/resources/official-source-map.md",
    "venue": "The Review of Economics and Statistics",
    "verified": "2026-12-28"
   },
@@ -21360,7 +21360,7 @@
      "value": 15000
     }
    },
-   "source_map": "Review-of-Educational-Research-Skills/resources/official-source-map.md",
+   "source_map": "journals/social-sciences/Review-of-Educational-Research-Skills/resources/official-source-map.md",
    "venue": "Review of Educational Research",
    "verified": "2026-12-27"
   },
@@ -21440,7 +21440,7 @@
      "value": "Internet Appendix allowed and not counted toward the 60 pages; paper must be self-contained"
     }
    },
-   "source_map": "Review-of-Finance-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Review-of-Finance-Skills/resources/official-source-map.md",
    "venue": "Review of Finance",
    "verified": "2026-12-28"
   },
@@ -21518,7 +21518,7 @@
      "value": "Internet Appendix inside the manuscript PDF, clearly marked, no author names; never uploaded separately"
     }
    },
-   "source_map": "Review-of-Financial-Studies-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Review-of-Financial-Studies-Skills/resources/official-source-map.md",
    "venue": "The Review of Financial Studies",
    "verified": "2026-12-27"
   },
@@ -21593,7 +21593,7 @@
      "value": "ACM acmart two-column, \\documentclass[sigplan,review]{acmart} recommended (official template linked from the instructions), Letter paper, 10-point or larger, at most 55 lines per column; author block 'Paper #N, X pages body, Y pages total'; numbered pages"
     }
    },
-   "source_map": "SIGCOMM-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/SIGCOMM-Skills/resources/official-source-map.md",
    "venue": "ACM SIGCOMM 2027",
    "verified": "2026-12-28"
   },
@@ -21674,7 +21674,7 @@
      "value": "ACM acmart class v2.21 or higher, acmtog double-column, unaltered: \\documentclass[acmtog,anonymous,review]{acmart} with \\acmSubmissionID; pages numbered with paper ID"
     }
    },
-   "source_map": "SIGGRAPH-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/SIGGRAPH-Skills/resources/official-source-map.md",
    "venue": "SIGGRAPH Technical Papers (SIGGRAPH 2027)",
    "verified": "2026-12-27"
   },
@@ -21758,7 +21758,7 @@
      "value": "ACM two-column sigconf: \\documentclass[sigconf,natbib=true,anonymous=true]{acmart}; Word Interim Template"
     }
    },
-   "source_map": "SIGIR-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/SIGIR-Skills/resources/official-source-map.md",
    "venue": "SIGIR 2027",
    "verified": "2026-12-28"
   },
@@ -21855,7 +21855,7 @@
      "value": "single-column acmsmall: \\documentclass[acmsmall, screen, review]{acmart}; no changes to margins, spacing or font sizes"
     }
    },
-   "source_map": "SIGMETRICS-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/SIGMETRICS-Skills/resources/official-source-map.md",
    "venue": "ACM SIGMETRICS 2027 (POMACS)",
    "verified": "2026-12-28"
   },
@@ -21932,7 +21932,7 @@
      "value": "ACM 2-column sigconf (LaTeX/Word/Overleaf), US Letter, fonts/margins/spacing unchanged; PACMMOD format only for final publication"
     }
    },
-   "source_map": "SIGMOD-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/SIGMOD-Skills/resources/official-source-map.md",
    "venue": "SIGMOD 2028 (PACMMOD research track)",
    "verified": "2026-12-28"
   },
@@ -22002,7 +22002,7 @@
      "value": "no class file: 11-point or larger, single-column, single-spaced, 1-inch margins, letter paper"
     }
    },
-   "source_map": "SODA-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/SODA-Skills/resources/official-source-map.md",
    "venue": "SODA 2027",
    "verified": "2026-12-28"
   },
@@ -22083,7 +22083,7 @@
      "value": "ACM SIGPLAN format, \\documentclass[sigplan,10pt]{acmart} recommended: two columns, 10-point on 12-point leading, 7 x 9 in text block, 0.33 in gutter, numbered pages"
     }
    },
-   "source_map": "SOSP-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/SOSP-Skills/resources/official-source-map.md",
    "venue": "SOSP 2026",
    "verified": "2026-12-28"
   },
@@ -22157,7 +22157,7 @@
      "value": "submission: no class file; 11-point or larger, single-column, single-spaced, 1-inch margins, letter paper. Camera-ready: acmart sigconf"
     }
    },
-   "source_map": "STOC-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/STOC-Skills/resources/official-source-map.md",
    "venue": "STOC 2027",
    "verified": "2026-12-28"
   },
@@ -22249,7 +22249,7 @@
      "value": 96
     }
    },
-   "source_map": "Science-Skills/resources/official-source-map.md",
+   "source_map": "journals/multidisciplinary/Science-Skills/resources/official-source-map.md",
    "venue": "Science",
    "verified": "2026-12-28"
   },
@@ -22374,7 +22374,7 @@
      "value": "官网 LaTeX 模板"
     }
    },
-   "source_map": "Scientia-Sinica-Informationis-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/Scientia-Sinica-Informationis-Skills/resources/official-source-map.md",
    "venue": "中国科学：信息科学 (Scientia Sinica Informationis, SSI)",
    "verified": "2026-12-27"
   },
@@ -22447,7 +22447,7 @@
      "value": "ACM acmart.cls, sigconf option preferred; two-column, single-spaced, 9-pt"
     }
    },
-   "source_map": "SenSys-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/SenSys-Skills/resources/official-source-map.md",
    "venue": "SenSys 2027",
    "verified": "2026-12-28"
   },
@@ -22523,7 +22523,7 @@
      "value": "ACM acmart, \\documentclass[sigconf, review, anonymous]{acmart} at 9pt (or the ACM Word template), 8.5 x 11 in; paper type as subtitle"
     }
    },
-   "source_map": "SoCC-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/SoCC-Skills/resources/official-source-map.md",
    "venue": "ACM SoCC 2026",
    "verified": "2026-12-27"
   },
@@ -22622,7 +22622,7 @@
      "value": 10000
     }
    },
-   "source_map": "Social-Forces-Skills/resources/official-source-map.md",
+   "source_map": "journals/social-sciences/Social-Forces-Skills/resources/official-source-map.md",
    "venue": "Social Forces",
    "verified": "2026-12-27"
   },
@@ -22713,7 +22713,7 @@
      "value": 10000
     }
    },
-   "source_map": "Social-Psychology-Quarterly-Skills/resources/official-source-map.md",
+   "source_map": "journals/social-sciences/Social-Psychology-Quarterly-Skills/resources/official-source-map.md",
    "venue": "Social Psychology Quarterly",
    "verified": "2026-12-27"
   },
@@ -22790,7 +22790,7 @@
      "value": "None — the publisher charges authors and their institutions no fees of any kind; authors are paid on publication"
     }
    },
-   "source_map": "Social-Sciences-in-China-Skills/resources/official-source-map.md",
+   "source_map": "journals/social-sciences/Social-Sciences-in-China-Skills/resources/official-source-map.md",
    "venue": "中国社会科学 (Social Sciences in China)",
    "verified": "2026-12-27"
   },
@@ -22895,7 +22895,7 @@
      "value": 20
     }
    },
-   "source_map": "Sociological-Methods-and-Research-Skills/resources/official-source-map.md",
+   "source_map": "journals/social-sciences/Sociological-Methods-and-Research-Skills/resources/official-source-map.md",
    "venue": "Sociological Methods & Research",
    "verified": "2026-12-27"
   },
@@ -22976,7 +22976,7 @@
      "value": "None — 本刊不以任何形式收取版面费; accepted authors receive an honorarium and two copies"
     }
    },
-   "source_map": "Sociological-Studies-Skills/resources/official-source-map.md",
+   "source_map": "journals/social-sciences/Sociological-Studies-Skills/resources/official-source-map.md",
    "venue": "社会学研究 (Sociological Studies)",
    "verified": "2026-12-27"
   },
@@ -23059,7 +23059,7 @@
      "value": 14500
     }
    },
-   "source_map": "Sociological-Theory-Skills/resources/official-source-map.md",
+   "source_map": "journals/social-sciences/Sociological-Theory-Skills/resources/official-source-map.md",
    "venue": "Sociological Theory",
    "verified": "2026-12-27"
   },
@@ -23147,7 +23147,7 @@
      "value": "Layout file (2022): the ENTIRE article, including both abstracts and references, must stay within 18000 字 (this tool counts the body only, so check the total by hand); total text overlap (总文字复制比) at most 5%, the authors' own published work included."
     }
    },
-   "source_map": "Statistical-Research-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Statistical-Research-Skills/resources/official-source-map.md",
    "venue": "统计研究 (Statistical Research)",
    "verified": "2026-12-14"
   },
@@ -23233,7 +23233,7 @@
      "value": "none"
     }
    },
-   "source_map": "Strategic-Management-Journal-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/Strategic-Management-Journal-Skills/resources/official-source-map.md",
    "venue": "Strategic Management Journal",
    "verified": "2026-12-28"
   },
@@ -23324,7 +23324,7 @@
      "value": "Springer LNCS, llncs.cls"
     }
    },
-   "source_map": "TACAS-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/TACAS-Skills/resources/official-source-map.md",
    "venue": "TACAS 2027",
    "verified": "2026-12-27"
   },
@@ -23411,7 +23411,7 @@
      "value": "USD 285 AAA member / 680 non-member, non-refundable; half refunded on desk rejection from June 1, 2026"
     }
    },
-   "source_map": "The-Accounting-Review-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/The-Accounting-Review-Skills/resources/official-source-map.md",
    "venue": "The Accounting Review",
    "verified": "2026-11-24"
   },
@@ -23490,7 +23490,7 @@
      "value": 16000
     }
    },
-   "source_map": "The-Art-Bulletin-Skills/resources/official-source-map.md",
+   "source_map": "journals/humanities/The-Art-Bulletin-Skills/resources/official-source-map.md",
    "venue": "The Art Bulletin",
    "verified": "2026-12-27"
   },
@@ -23585,7 +23585,7 @@
      "value": "EctJ LaTeX template (journal style) for the paper and a separate template for the online appendix; Word submissions only by exemption"
     }
    },
-   "source_map": "The-Econometrics-Journal-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/The-Econometrics-Journal-Skills/resources/official-source-map.md",
    "venue": "The Econometrics Journal",
    "verified": "2026-12-28"
   },
@@ -23662,7 +23662,7 @@
      "value": "GBP 248 non-member; GBP 50 student/Tier A/unemployed member; GBP 113 Tier B-D member/Fellow; plus 20% VAT; new submissions only, no desk-reject refund"
     }
    },
-   "source_map": "The-Economic-Journal-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/The-Economic-Journal-Skills/resources/official-source-map.md",
    "venue": "The Economic Journal",
    "verified": "2026-11-23"
   },
@@ -23748,7 +23748,7 @@
      "value": "acmart, \\documentclass[sigconf, anonymous, review]{acmart}; Word Interim Template accepted"
     }
    },
-   "source_map": "The-Web-Conference-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/The-Web-Conference-Skills/resources/official-source-map.md",
    "venue": "The Web Conference 2027",
    "verified": "2026-12-28"
   },
@@ -23829,7 +23829,7 @@
      "value": "UAI 2027 LaTeX template (uai2027.cls), unmodified"
     }
    },
-   "source_map": "UAI-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/UAI-Skills/resources/official-source-map.md",
    "venue": "UAI 2027",
    "verified": "2026-12-28"
   },
@@ -23903,7 +23903,7 @@
      "value": "ACM acmart two-column, \\documentclass[sigconf,review,anonymous]{acmart}, or the UIST two-column Word template"
     }
    },
-   "source_map": "UIST-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/UIST-Skills/resources/official-source-map.md",
    "venue": "UIST 2026",
    "verified": "2026-12-28"
   },
@@ -23982,7 +23982,7 @@
      "value": "USENIX Security LaTeX template (LaTeX only): US letter, two columns, 10-point Times on 12-point leading, 7 x 9 inch text block; no whitespace tampering"
     }
    },
-   "source_map": "USENIX-Security-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/USENIX-Security-Skills/resources/official-source-map.md",
    "venue": "USENIX Security '27",
    "verified": "2026-12-28"
   },
@@ -24064,7 +24064,7 @@
      "value": "TVCG Journal Track template (IEEE VGTC): LaTeX, Word or Typst"
     }
    },
-   "source_map": "VIS-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/VIS-Skills/resources/official-source-map.md",
    "venue": "IEEE VIS 2027",
    "verified": "2026-12-27"
   },
@@ -24133,7 +24133,7 @@
      "value": "PVLDB template (ACM-based; LaTeX on GitHub/Overleaf); omitting mandatory blocks (copyright, reference format, artifact) risks desk rejection"
     }
    },
-   "source_map": "VLDB-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/VLDB-Skills/resources/official-source-map.md",
    "venue": "PVLDB Volume 20 (VLDB 2027)",
    "verified": "2026-12-28"
   },
@@ -24216,7 +24216,7 @@
      "value": "WACV 2027 author kit, two-column letter paper, review option plus the track option (applications, algorithms or datasets)"
     }
    },
-   "source_map": "WACV-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/WACV-Skills/resources/official-source-map.md",
    "venue": "WACV 2027",
    "verified": "2026-12-28"
   },
@@ -24307,7 +24307,7 @@
      "value": "acmart, \\documentclass[sigconf,anonymous,review]{acmart}"
     }
    },
-   "source_map": "WSDM-Skills/resources/official-source-map.md",
+   "source_map": "journals/computer-science/WSDM-Skills/resources/official-source-map.md",
    "venue": "WSDM 2027",
    "verified": "2026-12-28"
   },
@@ -24403,7 +24403,7 @@
      "value": "supplementary online appendix encouraged, as a separate file; posted as submitted without copyediting"
     }
    },
-   "source_map": "World-Bank-Economic-Review-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/World-Bank-Economic-Review-Skills/resources/official-source-map.md",
    "venue": "The World Bank Economic Review",
    "verified": "2026-12-28"
   },
@@ -24495,7 +24495,7 @@
      "value": null
     }
    },
-   "source_map": "World-Development-Skills/resources/official-source-map.md",
+   "source_map": "journals/economics-business/World-Development-Skills/resources/official-source-map.md",
    "venue": "World Development",
    "verified": "2026-12-27"
   },
@@ -24576,7 +24576,7 @@
      "value": 12500
     }
    },
-   "source_map": "World-Politics-Skills/resources/official-source-map.md",
+   "source_map": "journals/social-sciences/World-Politics-Skills/resources/official-source-map.md",
    "venue": "World Politics",
    "verified": "2026-12-27"
   },
@@ -24650,7 +24650,7 @@
      "value": 25000
     }
    },
-   "source_map": "Yale-Law-Journal-Skills/resources/official-source-map.md",
+   "source_map": "journals/social-sciences/Yale-Law-Journal-Skills/resources/official-source-map.md",
    "venue": "The Yale Law Journal",
    "verified": "2026-12-27"
   }

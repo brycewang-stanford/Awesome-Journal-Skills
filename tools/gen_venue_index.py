@@ -50,6 +50,8 @@ from venue_lib import (
     h1_display_name,
     identity_keys,
     index_digest,
+    pack_dirs,
+    pack_path,
     is_depth_pack,
     normalize_identity,
     only_acronym_in_common,
@@ -128,8 +130,7 @@ def collect() -> list[dict]:
     by_owner: dict[str, dict] = {}
 
     # --- depth packs --------------------------------------------------------
-    for plugin in sorted(ROOT.glob("*/.claude-plugin/plugin.json")):
-        pack = plugin.parent.parent
+    for pack in pack_dirs():
         if not is_depth_pack(pack):
             continue
         name = pack.name
@@ -138,7 +139,8 @@ def collect() -> list[dict]:
         lane = THEORY.get(name) or (
             "interpretive/theory" if disc in NON_EMPIRICAL_DISCIPLINES else "empirical"
         )
-        source_map = f"{name}/resources/official-source-map.md"
+        folder = pack.relative_to(ROOT).as_posix()
+        source_map = f"{folder}/resources/official-source-map.md"
         scope = depth_scope_text(pack)
         vid = slugify(name.replace("-Skills", ""))
         snippet = depth_title_snippet(pack, display)
@@ -160,7 +162,7 @@ def collect() -> list[dict]:
             "tier": TIER.get(name, "field"),
             "ranking_labels": ";".join(ranking_labels(scope)),
             "scope_keywords": "",
-            "pack_dir": name,
+            "pack_dir": folder,
             "profile_path": "",
             "source_map": source_map if (ROOT / source_map).exists() else "",
             "_scope": scope,
@@ -170,7 +172,7 @@ def collect() -> list[dict]:
     # --- breadth-bundle venue profiles -------------------------------------
     dropped = 0
     for bundle_name, meta in sorted(BUNDLES.items()):
-        bundle = ROOT / bundle_name
+        bundle = pack_path(bundle_name)
         if not bundle.is_dir():
             continue
         for skill in sorted((bundle / "skills").glob("*/SKILL.md")):
@@ -227,8 +229,8 @@ def collect() -> list[dict]:
                 "tier": TIER.get(slug, "field"),
                 "ranking_labels": ";".join(ranking_labels(scope)),
                 "scope_keywords": "",
-                "pack_dir": bundle_name,
-                "profile_path": f"{bundle_name}/skills/{slug}/SKILL.md",
+                "pack_dir": bundle.relative_to(ROOT).as_posix(),
+                "profile_path": skill.relative_to(ROOT).as_posix(),
                 "source_map": "",
                 "_scope": scope,
             })

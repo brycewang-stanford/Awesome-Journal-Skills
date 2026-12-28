@@ -32,6 +32,8 @@ import subprocess
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+from venue_lib import pack_path  # noqa: E402
 COVERS = os.path.join(ROOT, "assets", "covers")
 
 # ---------------------------------------------------------------------------
@@ -584,7 +586,7 @@ def render_png(svg_path, png_path):
 
 
 def read_name(bundle_dir, slug):
-    p = os.path.join(ROOT, bundle_dir, "skills", slug, "SKILL.md")
+    p = os.path.join(pack_path(bundle_dir), "skills", slug, "SKILL.md")
     txt = open(p, encoding="utf-8").read()
     m = re.search(r"^#\s+(.+)$", txt, re.M)
     head = m.group(1).strip()

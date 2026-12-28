@@ -16,7 +16,7 @@ source-backed, and easy to review.
 
 - Root navigation and metadata: `README.md`, `README.en.md`,
   `.claude-plugin/*.json`, `.github/`, and `tools/`.
-- Journal content: `*-Skills/skills/**`, `resources/**`, templates, and pack
+- Journal content: `journals/<section>/<Pack>/skills/**`, `resources/**`, templates, and pack
   README files.
 - External third-party listings: README links to AER, Nature-family packs,
   `claude-scholar`, and `codex-claude-academic-skills`.
@@ -38,7 +38,6 @@ all first-party skills:
 ```bash
 python3 tools/clone_audit.py --bundle Chinese-SocialScience-Journal-Skills --group-all --threshold 0.70
 python3 tools/clone_audit.py --threshold 0.75 --fail-threshold 0.90
-python3 tools/root_entry_audit.py
 ```
 
 For edits touching Python tooling, also run:
@@ -84,14 +83,15 @@ before fetching or writing anything. A venue no source can be found for is marke
 - Keep skill folder names and frontmatter keys stable unless there is a
   migration plan.
 - When adding or removing a `SKILL.md`, update the pack marketplace manifest and
-  root README count methodology in the same change.
-- If adding a root-level journal entry folder, include the
-  `AJS-ROOT-JOURNAL-ENTRY` marker, canonical skill link, skill name, and bundle
-  link. The repository audit verifies that this navigation stub points to the
-  real installable `SKILL.md` inside its bundle.
-- For root-card enrichment batches, run `python3 tools/root_entry_audit.py`.
-  It reports enriched cards that need external URLs or visible check dates; the
-  hard invariant check remains in `tools/audit_repo.py`.
+  the `EXPECTED_*` counts in `tools/audit_repo.py` in the same change.
+- A pack goes in `journals/<section>/<Pack>/`. The section comes from
+  `tools/sections.py`; the audit fails when a pack sits in the wrong one. Do not add
+  folders to the repository root.
+- Never edit `CATALOG.md`, `journals/README.md` or `journals/<section>/README.md` by hand.
+  Run `python3 tools/gen_catalog.py`; it also fills the discipline table in both READMEs.
+- Publisher, ISSN, founding year and official site of a journal live in
+  `shared-resources/journal-selection/journal-facts.json`. Give each change a source you
+  read and update its `checked` date.
 - Chinese depth packs must keep `resources/official-source-map.md` so volatile
   submission facts are tied to official sources or explicit `待核实` notes. The
   audit expects each source map to include at least one URL and a visible access
@@ -140,8 +140,8 @@ same bar the repo's own maintenance waves are held to:
 5. **Empirical packs** — vendor the shared `code/` kit or explain in
    `resources/README.md` why no code applies, and link the shared
    `execution-with-mcp.md` playbook from the analysis-facing skills.
-6. **Counters** — bump `tools/audit_repo.py` tripwires and both README count
-   blocks in the same commit; `python3 tools/run_checks.py --skip-reports`
+6. **Counters** — bump `tools/audit_repo.py` tripwires and the counts in both
+   READMEs in the same commit; `python3 tools/run_checks.py --skip-reports`
    passes end-to-end.
 7. **Conformance** — the pack passes every structural requirement on
    `python3 tools/quality_scorecard.py --require-conformance`: both READMEs, a

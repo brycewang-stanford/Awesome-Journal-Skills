@@ -15,7 +15,7 @@
 
 ## 0. Calibration (from the pack, not memory)
 
-- **Bar.** JF accepts about 5% and desk-rejects about 33–45% (`Journal-of-Finance-Skills/resources/official-source-map.md`, AFA editor reports). Refereeing is single-blind. The handling editor screens on general interest and identification before assigning 2–3 referees (`jf-referee-strategy`).
+- **Bar.** JF accepts about 5% and desk-rejects about 33–45% (`journals/economics-business/Journal-of-Finance-Skills/resources/official-source-map.md`, AFA editor reports). Refereeing is single-blind. The handling editor screens on general interest and identification before assigning 2–3 referees (`jf-referee-strategy`).
 - **Identification bar** (`jf-identification`): for a corporate/empirical paper, identification is the binding constraint. Staggered DiD needs a modern estimator (Callaway–Sant'Anna or Sun–Abraham), a Bacon decomposition, pre-trends, anticipation, confounders and economic magnitude. The battery goes in the Internet Appendix.
 - **Robustness bar** (`jf-robustness`): 3–6 decisive checks in the body, at least one placebo, and few-cluster inference (wild bootstrap or RI).
 - **Form C** (`review-forms.md`): a report to the authors (summary → contribution vs closest 3–5 papers → numbered main concerns → minor concerns) plus a confidential letter. Lenses: identification · contribution/general interest · inference/robustness.

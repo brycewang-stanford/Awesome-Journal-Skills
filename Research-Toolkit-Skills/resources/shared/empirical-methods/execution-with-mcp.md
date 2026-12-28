@@ -81,7 +81,7 @@ For end-to-end convenience StatsPAI also exposes `pipeline_did`, `pipeline_iv`,
 Each shows the bias the naive approach hides, the corrected estimate, and the diagnostic
 that licenses it — every number an actual MCP return, nothing hand-typed:
 
-- **Staggered DiD** — [`Journal-of-Finance-Skills/.../02-execution-walkthrough.md`](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md)
+- **Staggered DiD** — [`Journal-of-Finance-Skills/.../02-execution-walkthrough.md`](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/journals/economics-business/Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md)
   (TWFE −0.0227 vs clean Callaway–Sant'Anna −0.0272; pre-trends p = 0.155; honest-DiD breakdown).
 - **IV / 2SLS** — [`worked-examples/iv-walkthrough.md`](worked-examples/iv-walkthrough.md)
   (OLS 0.196 → 2SLS 0.0997; Olea–Pflueger effective F = 272; Hausman p < 0.001).

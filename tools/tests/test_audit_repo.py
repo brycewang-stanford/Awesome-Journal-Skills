@@ -1,6 +1,6 @@
 """Unit tests for the two `audit_repo` checks that guard the front page.
 
-Both exist because the front page is maintained by hand and nothing was watching it.
+Both exist because nothing was watching the front page.
 
 **Hero assets.** The two READMEs open with a banner. In August 2026 `assets/banner-en.png` was
 overwritten by a screenshot of a bot-check interstitial — captured at exactly the
@@ -10,9 +10,8 @@ signal was the file size, because a mostly-white error page compresses to a tent
 what the artwork does.
 
 **README parity.** `README.en.md` exists so a reader without Chinese sees the same
-catalogue — the same 1,017 pack entries, the same cover wall. The two files are 2,250
-hand-maintained lines each, and a card added to one and not the other is invisible in
-review. They are in parity today; the check is what keeps them there.
+catalogue. The text of both files is written by hand, and a link added to one and not the
+other is invisible in review.
 
 These tests build PNGs and READMEs from scratch rather than reading the committed ones,
 so a test failure means the *rule* changed.

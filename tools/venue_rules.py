@@ -46,7 +46,7 @@ import re
 import sys
 from pathlib import Path
 
-from venue_lib import ROOT, read
+from venue_lib import ROOT, pack_dirs, pack_path, read
 
 OUT = ROOT / "shared-resources" / "submission-readiness" / "venue-rules.json"
 INDEX = ROOT / "shared-resources" / "journal-selection" / "venue-index.tsv"
@@ -211,7 +211,7 @@ def _aliases() -> dict[str, list[str]]:
     with INDEX.open(encoding="utf-8") as fh:
         for row in csv.DictReader(fh, delimiter="\t"):
             if row.get("coverage") == "depth" and row.get("pack_dir"):
-                out.setdefault(row["pack_dir"], []).extend(
+                out.setdefault(Path(row["pack_dir"]).name, []).extend(
                     [row["venue_id"], row["display_name"]])
     return out
 
@@ -220,8 +220,10 @@ def collect(today: dt.date) -> tuple[dict, list[str]]:
     compiled: dict[str, dict] = {}
     problems: list[str] = []
     aliases = _aliases()
-    for source_map in sorted(ROOT.glob("*/resources/official-source-map.md")):
-        pack = source_map.parent.parent
+    for pack in pack_dirs():
+        source_map = pack / "resources" / "official-source-map.md"
+        if not source_map.exists():
+            continue
         block, prose, err = find_block(read(source_map))
         if err:
             problems.append(f"{pack.name}: {err}")
@@ -243,7 +245,7 @@ def collect(today: dt.date) -> tuple[dict, list[str]]:
             "venue": block["venue"],
             "aliases": seen,
             "verified": block["verified"],
-            "source_map": f"{pack.name}/resources/official-source-map.md",
+            "source_map": source_map.relative_to(ROOT).as_posix(),
             "rules": block["rules"],
         }
     return compiled, problems
@@ -270,7 +272,7 @@ def main() -> int:
     today = dt.date.today()
 
     if args.pack:
-        path = ROOT / args.pack / "resources" / "official-source-map.md"
+        path = pack_path(Path(args.pack).name) / "resources" / "official-source-map.md"
         block, prose, err = find_block(read(path))
         if err or block is None:
             print(err or f"{args.pack}: no rules block found", file=sys.stderr)

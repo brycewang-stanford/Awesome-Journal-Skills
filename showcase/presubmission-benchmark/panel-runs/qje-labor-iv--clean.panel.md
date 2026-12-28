@@ -11,7 +11,7 @@ Preflight: `agent1-paperB.tex.preflight.json`, verdict **GO**, no findings. Anon
 ---
 
 ## 【Venue / family】
-The Quarterly Journal of Economics (top-5 general interest) / **form C** (economics: prose report to authors + confidential letter; reject · major revision · minor revision · accept). Calibrated 2026-11-23 from `Quarterly-Journal-of-Economics-Skills/resources/official-source-map.md` and the pack's skills:
+The Quarterly Journal of Economics (top-5 general interest) / **form C** (economics: prose report to authors + confidential letter; reject · major revision · minor revision · accept). Calibrated 2026-11-23 from `journals/economics-business/Quarterly-Journal-of-Economics-Skills/resources/official-source-map.md` and the pack's skills:
 - *Venue facts (source map):* Editor screening with possible rejection without review, otherwise usually two referees; ~2-week desk decisions; ~1–4% acceptance and ~60%+ desk rejection (secondary sources); manuscripts not anonymized (contributor names and word count on the first page); abstract ≤250 words with JEL codes; AER-style data policy with QJE Dataverse deposit and a cover letter flagging proprietary data.
 - *Bar for this design:* `qje-referee-strategy` (identification hawk / "so what?" skeptic / mechanism doubter), `qje-identification` Branch B (IV) and Branch D (lottery/RCT), `qje-robustness`, `qje-submission`, and the shared `reviewer-objection-checklist` §2 (IV).
 

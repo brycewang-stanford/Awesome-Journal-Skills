@@ -1,6 +1,6 @@
 # Stage 4 — Cover-letter decision and statements
 
-Method: `shared-resources/submission-readiness/cover-letter-and-disclosures.md`. Policy comes from the compiled rules (`00-preflight.json` → AER-Insights rules, verified 2026-11-23) and `AER-Insights-Skills/resources/official-source-map.md` + `skills/aeri-submission`.
+Method: `shared-resources/submission-readiness/cover-letter-and-disclosures.md`. Policy comes from the compiled rules (`00-preflight.json` → AER-Insights rules, verified 2026-11-23) and `journals/economics-business/AER-Insights-Skills/resources/official-source-map.md` + `skills/aeri-submission`.
 
 **Hard rule observed:** no grant number, conflict, IRB number, registry ID, or editor/reviewer name is invented. A few facts are prefilled from the authors' own public source, and each is marked with where it came from:
 - the grants in the title footnote (tex l. 80);

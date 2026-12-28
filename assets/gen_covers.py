@@ -23,6 +23,8 @@ import subprocess
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+from venue_lib import pack_path  # noqa: E402
 COVERS = os.path.join(ROOT, "assets", "covers")
 NAVY = "#1f3a5f"
 
@@ -171,7 +173,7 @@ def render_natural_science():
     for slug, banner, bigname, bigsize, subtitle, skills, packdir in JOURNALS:
         svg = NS_SVG.format(navy=NAVY, banner=esc(banner), bigsize=bigsize,
                             bigname=esc(bigname), subtitle=esc(subtitle), skills=skills)
-        pack_cover = os.path.join(ROOT, packdir, "assets", "cover.png")
+        pack_cover = os.path.join(pack_path(packdir), "assets", "cover.png")
         write_card(slug, svg, also_paths=[pack_cover])
         print(f"  {slug}: wall png + {packdir}/assets/cover.png")
 
@@ -186,9 +188,9 @@ def render_english_flagships():
 def render_hero():
     slug, ckey, banner, lines, bigsize, subtitle, pill = HERO
     svg = build_card_svg(PALETTE[ckey], banner, lines, bigsize, subtitle, pill)
-    bundle_cover = os.path.join(ROOT, "English-SocialScience-Journal-Skills", "assets", "cover.png")
+    bundle_cover = os.path.join(pack_path("English-SocialScience-Journal-Skills"), "assets", "cover.png")
     write_card(slug, svg, also_paths=[bundle_cover])
-    print(f"  hero {slug}: wall png + English-SocialScience-Journal-Skills/assets/cover.png")
+    print(f"  hero {slug}: wall png + journals/economics-business/English-SocialScience-Journal-Skills/assets/cover.png")
 
 
 if __name__ == "__main__":

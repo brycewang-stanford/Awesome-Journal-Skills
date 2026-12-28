@@ -18,7 +18,7 @@ The TEXT-BP Randomized Clinical Trial* (`agent6-paperB.md`).
 JAMA, Original Investigation / **form E** (clinical medicine), calibrated 2026-11-23.
 
 **Calibration sources (JAMA pack):**
-- `JAMA-Skills/resources/official-source-map.md`. JAMA is the AMA general medical journal with external
+- `journals/medicine/JAMA-Skills/resources/official-source-map.md`. JAMA is the AMA general medical journal with external
   peer review and editorial oversight. The editor-in-chief and the APC are flagged as volatile.
 - `jama-scope-fit`. The desk screens on general medical importance and rejects most submissions before
   review. Typical desk rejects:

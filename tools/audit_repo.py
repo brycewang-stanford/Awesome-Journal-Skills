@@ -7,6 +7,7 @@ fresh clone.
 
 from __future__ import annotations
 
+import csv
 import json
 import re
 import struct
@@ -14,18 +15,18 @@ import sys
 import urllib.parse
 from pathlib import Path
 
-from venue_lib import BUNDLES, CHINA
+from sections import BUNDLE_SECTION, SECTIONS, section_of
+from venue_lib import BUNDLES, CHINA, pack_dirs, pack_path
 
 
 ROOT = Path(__file__).resolve().parents[1]
 
 # Tripwire counts: these guard against accidental bulk deletion or stray
-# additions. When you intentionally add/remove packs, update these three values
+# additions. When you intentionally add/remove packs, update these values
 # (and the README badges) in the same commit. Run `python3 tools/audit_repo.py
 # --counts` to print the live numbers to copy in.
 EXPECTED_SKILL_COUNT = 4202
 EXPECTED_PACK_COUNT = 303
-EXPECTED_ROOT_JOURNAL_ENTRIES = 201
 EXPECTED_VENUE_COUNT = 740
 # Executed evidence cases under showcase/: five real MCP empirical runs plus, since
 # 2026-11-23, the pre-submission benchmark and a real-preprint pipeline run. Each is
@@ -64,7 +65,6 @@ CHINESE_DEPTH_PACKS_REQUIRING_SOURCE_MAPS = {
     "Social-Sciences-in-China-Skills",
     "Sociological-Studies-Skills",
 }
-ROOT_ENTRY_MARKER = "AJS-ROOT-JOURNAL-ENTRY"
 # Repositories under the maintainer's account that actually exist. Every pack
 # lives inside this monorepo; 173 packs once advertised standalone repositories
 # (`/plugin marketplace add .../ci-skills`) that were never created, so a user
@@ -94,9 +94,6 @@ INLINE_CODE_RE = re.compile(r"`[^`]*`")
 FRONTMATTER_KEY_RE = re.compile(r"^([A-Za-z0-9_-]+):", re.MULTILINE)
 FRONTMATTER_NAME_RE = re.compile(r"^name:\s*[\"']?([^\"'\n]+)", re.MULTILINE)
 FRONTMATTER_DESCRIPTION_RE = re.compile(r"^description:\s*\S+", re.MULTILINE)
-ROOT_CANONICAL_RE = re.compile(r"^- Canonical skill:\s*\[[^\]]+]\(([^)]+)\)", re.MULTILINE)
-ROOT_SKILL_NAME_RE = re.compile(r"^- Skill name:\s*`([^`]+)`", re.MULTILINE)
-ROOT_BUNDLE_RE = re.compile(r"^- Bundle:\s*\[[^\]]+]\(([^)]+)\)", re.MULTILINE)
 
 
 def rel(path: Path) -> str:
@@ -129,11 +126,7 @@ def top_level(path: Path) -> str:
 
 
 def first_party_plugin_roots() -> list[Path]:
-    return sorted(
-        path.parent.parent
-        for path in ROOT.glob("*/.claude-plugin/plugin.json")
-        if path.parent.parent.is_dir() and top_level(path) not in IMPORTED_ROOTS
-    )
+    return [pack for pack in pack_dirs(ROOT) if pack.name not in IMPORTED_ROOTS]
 
 
 def load_json(path: Path, errors: list[str]) -> dict | None:
@@ -154,22 +147,6 @@ def check_counts(errors: list[str]) -> None:
         names = ", ".join(sorted(rel(path) for path in pack_roots))
         errors.append(f"expected {EXPECTED_PACK_COUNT} curated pack roots, found {len(pack_roots)}: {names}")
 
-    root_entries = []
-    for path in ROOT.glob("*/README.md"):
-        try:
-            text = path.read_text(encoding="utf-8")
-        except UnicodeDecodeError:
-            continue
-        if ROOT_ENTRY_MARKER in text:
-            root_entries.append(path)
-            skills = list(path.parent.rglob("SKILL.md"))
-            if skills:
-                errors.append(f"{rel(path.parent)} is a root journal entry but contains SKILL.md")
-    if len(root_entries) != EXPECTED_ROOT_JOURNAL_ENTRIES:
-        errors.append(
-            f"expected {EXPECTED_ROOT_JOURNAL_ENTRIES} root journal entries, found {len(root_entries)}"
-        )
-
 
 def check_external_import_policy(errors: list[str]) -> None:
     gitmodules = ROOT / ".gitmodules"
@@ -188,79 +165,43 @@ def check_external_import_policy(errors: list[str]) -> None:
             errors.append(f"{name}/ must stay external-only, not vendored into this repository")
 
 
-def resolve_local_link(base: Path, target: str) -> Path:
-    target = target.split("#", 1)[0].split("?", 1)[0]
-    return (base / urllib.parse.unquote(target)).resolve()
+# Everything a visitor sees before the README. The list is closed on purpose: the root once
+# held 513 folders and the README started 24 screens down the page.
+ROOT_DIRS = {".claude-plugin", ".github", ".maintenance", "assets", "journals",
+             "Research-Toolkit-Skills", "shared-resources", "showcase", "tools"}
 
 
-def check_root_journal_entries(errors: list[str]) -> None:
-    for readme in sorted(ROOT.glob("*/README.md")):
-        text = readme.read_text(encoding="utf-8", errors="replace")
-        if ROOT_ENTRY_MARKER not in text:
-            continue
+def misplaced_packs(rows: list[dict]) -> list[str]:
+    """Depth packs whose ``journals/<section>/`` is not the one their venue maps to."""
+    return [f"{row['pack_dir']}: belongs in journals/{section_of(row)}/"
+            for row in rows
+            if row["coverage"] == "depth" and row["pack_dir"].split("/")[1:2] != [section_of(row)]]
 
-        entry_root = readme.parent
-        canonical_match = ROOT_CANONICAL_RE.search(text)
-        skill_name_match = ROOT_SKILL_NAME_RE.search(text)
-        bundle_match = ROOT_BUNDLE_RE.search(text)
 
-        if not canonical_match:
-            errors.append(f"{rel(readme)}: root journal entry missing canonical skill link")
-            continue
-        if not skill_name_match:
-            errors.append(f"{rel(readme)}: root journal entry missing skill name")
-            continue
-        if not bundle_match:
-            errors.append(f"{rel(readme)}: root journal entry missing bundle link")
-            continue
-
-        canonical = resolve_local_link(entry_root, canonical_match.group(1))
-        bundle = resolve_local_link(entry_root, bundle_match.group(1))
-        skill_name = skill_name_match.group(1).strip()
-
-        try:
-            canonical.relative_to(ROOT)
-            bundle.relative_to(ROOT)
-        except ValueError:
-            errors.append(f"{rel(readme)}: root journal entry links outside repository")
-            continue
-
-        skill_file = canonical / "SKILL.md"
-        if not skill_file.exists():
-            errors.append(f"{rel(readme)}: canonical skill target lacks SKILL.md")
-            continue
-        if canonical.name != skill_name:
-            errors.append(
-                f"{rel(readme)}: skill name {skill_name!r} != canonical folder {canonical.name!r}"
-            )
-        if not bundle.exists() or not bundle.is_dir():
-            errors.append(f"{rel(readme)}: bundle target does not exist")
-        else:
-            try:
-                canonical.relative_to(bundle / "skills")
-            except ValueError:
-                errors.append(
-                    f"{rel(readme)}: canonical skill is not under declared bundle's skills/"
-                )
-
-        frontmatter = skill_file.read_text(encoding="utf-8", errors="replace")
-        name_match = FRONTMATTER_NAME_RE.search(frontmatter)
-        if name_match and name_match.group(1).strip() != skill_name:
-            errors.append(
-                f"{rel(readme)}: skill name {skill_name!r} "
-                f"!= canonical frontmatter {name_match.group(1).strip()!r}"
-            )
+def check_layout(errors: list[str]) -> None:
+    tracked = {p.name for p in ROOT.iterdir()
+               if p.is_dir() and p.name not in {".git", ".claude", ".vscode", ".idea", "node_modules"}}
+    for name in sorted(tracked - ROOT_DIRS):
+        errors.append(f"{name}/: unexpected folder at the repository root; packs go in "
+                      "journals/<section>/, artwork in assets/")
+    folders = {p.name for p in (ROOT / "journals").iterdir() if p.is_dir()}
+    if folders != set(SECTIONS):
+        errors.append(f"journals/ folders differ from tools/sections.py: {sorted(folders ^ set(SECTIONS))}")
+    with VENUE_INDEX.open(encoding="utf-8") as handle:
+        rows = list(csv.DictReader(handle, delimiter="\t"))
+    errors.extend(misplaced_packs(rows))
+    for name, section in BUNDLE_SECTION.items():
+        if pack_path(name) != ROOT / "journals" / section / name:
+            errors.append(f"{name}: belongs in journals/{section}/")
 
 
 def check_readme_badges(errors: list[str]) -> None:
+    live = live_documented_counts(errors)
     for path in README_FILES:
         text = path.read_text(encoding="utf-8")
-        if str(EXPECTED_SKILL_COUNT) not in text:
-            errors.append(f"{rel(path)} does not mention expected skill count {EXPECTED_SKILL_COUNT}")
-        if str(EXPECTED_PACK_COUNT) not in text:
-            errors.append(f"{rel(path)} does not mention expected pack count {EXPECTED_PACK_COUNT}")
-        if str(EXPECTED_VENUE_COUNT) not in text:
-            errors.append(f"{rel(path)} does not mention expected venue count {EXPECTED_VENUE_COUNT}")
+        for key in ("venues", "depth_venues", "breadth_venues"):
+            if key in live and not re.search(rf"(?<!\d){live[key]}(?!\d)", text):
+                errors.append(f"{rel(path)} does not state the {key.replace('_', ' ')} count, {live[key]}")
 
     # The banner states counts, so they must come from catalog.json at render time.
     hero = ROOT / "assets/banner-src/hero.html"
@@ -282,10 +223,8 @@ README_ASSET_RE = re.compile(r'src="(assets/[^"]+)"')
 def check_readme_parity(errors: list[str]) -> None:
     """The English README must offer the same catalogue as the Chinese one.
 
-    `README.en.md` exists so that a reader without Chinese sees the same 1,017 pack
-    entries and the same cover wall, not a subset someone stopped updating. Nothing
-    made that true before this check: the two files are maintained by hand, 2,250
-    lines each, and a card added to one and not the other is invisible in review.
+    The discipline table is generated for both, but the text around it is written by
+    hand, and a link added to one file and not the other is invisible in review.
     """
     zh = (ROOT / "README.md").read_text(encoding="utf-8")
     en = (ROOT / "README.en.md").read_text(encoding="utf-8")
@@ -396,10 +335,8 @@ def check_root_marketplace(errors: list[str]) -> None:
 
 
 def check_plugin_metadata(errors: list[str]) -> None:
-    for plugin_path in sorted(ROOT.glob("*/.claude-plugin/plugin.json")):
-        pack_root = plugin_path.parent.parent
-        if top_level(plugin_path) in IMPORTED_ROOTS:
-            continue
+    for pack_root in first_party_plugin_roots():
+        plugin_path = pack_root / ".claude-plugin" / "plugin.json"
         plugin = load_json(plugin_path, errors)
         marketplace_path = plugin_path.parent / "marketplace.json"
         if not marketplace_path.exists():
@@ -465,10 +402,8 @@ def check_plugin_metadata(errors: list[str]) -> None:
 
 
 def check_pack_documentation(errors: list[str]) -> None:
-    for plugin_path in sorted(ROOT.glob("*/.claude-plugin/plugin.json")):
-        pack_root = plugin_path.parent.parent
-        if top_level(plugin_path) in IMPORTED_ROOTS:
-            continue
+    for pack_root in first_party_plugin_roots():
+        plugin_path = pack_root / ".claude-plugin" / "plugin.json"
 
         for name in ("README.md", "README.zh-CN.md", "LICENSE"):
             if not (pack_root / name).exists():
@@ -477,7 +412,7 @@ def check_pack_documentation(errors: list[str]) -> None:
 
 def check_source_maps(errors: list[str]) -> None:
     for pack_name in sorted(CHINESE_DEPTH_PACKS_REQUIRING_SOURCE_MAPS):
-        source_map = ROOT / pack_name / "resources" / "official-source-map.md"
+        source_map = pack_path(pack_name) / "resources" / "official-source-map.md"
         if not source_map.exists():
             errors.append(f"{rel(source_map)} is missing")
             continue
@@ -585,8 +520,10 @@ def check_china_packs(errors: list[str]) -> None:
     Thirteen journals were, among them 《计算机学报》 and 《中国管理科学》.
     """
     texts = {}
-    for source_map in sorted(ROOT.glob("*-Skills/resources/official-source-map.md")):
-        pack = source_map.parents[1]
+    for pack in pack_dirs():
+        source_map = pack / "resources" / "official-source-map.md"
+        if not source_map.exists():
+            continue
         readme = pack / "README.md"
         texts[pack.name] = source_map.read_text(encoding="utf-8", errors="replace") + (
             readme.read_text(encoding="utf-8", errors="replace") if readme.exists() else "")
@@ -599,10 +536,7 @@ def check_bundle_routers(errors: list[str]) -> None:
 
     Four bundles had grown past their routers: 256 profiles were installed but unreachable.
     """
-    for router in sorted(ROOT.glob("*/skills/*-workflow/SKILL.md")):
-        bundle = router.parents[2]
-        if bundle.name not in BUNDLES:
-            continue
+    for router in (r for name in sorted(BUNDLES) for r in pack_path(name).glob("skills/*-workflow/SKILL.md")):
         slugs = [d.name for d in sorted(router.parents[1].iterdir())
                  if (d / "SKILL.md").exists() and not d.name.endswith("-workflow")]
         missing = unrouted_profiles(router.read_text(encoding="utf-8"), slugs)
@@ -913,15 +847,9 @@ def check_documented_counts(errors: list[str]) -> None:
 def print_live_counts() -> int:
     skill_count = len(iter_skill_files())
     pack_roots = set(first_party_plugin_roots())
-    root_entries = sum(
-        1
-        for path in ROOT.glob("*/README.md")
-        if ROOT_ENTRY_MARKER in path.read_text(encoding="utf-8", errors="replace")
-    )
     print("Live repository inventory (copy into the EXPECTED_* tripwires + README badges):")
     print(f"  EXPECTED_SKILL_COUNT          = {skill_count}")
     print(f"  EXPECTED_PACK_COUNT           = {len(pack_roots)}")
-    print(f"  EXPECTED_ROOT_JOURNAL_ENTRIES = {root_entries}")
     return 0
 
 
@@ -932,7 +860,7 @@ def main() -> int:
     check_counts(errors)
     check_documented_counts(errors)
     check_external_import_policy(errors)
-    check_root_journal_entries(errors)
+    check_layout(errors)
     check_readme_badges(errors)
     check_readme_parity(errors)
     check_root_marketplace(errors)
@@ -957,7 +885,7 @@ def main() -> int:
         "Repository audit passed: "
         f"{EXPECTED_SKILL_COUNT} canonical skills, "
         f"{EXPECTED_PACK_COUNT} curated packs, "
-        f"{EXPECTED_ROOT_JOURNAL_ENTRIES} root journal entries, "
+        f"{EXPECTED_VENUE_COUNT} venues in {len(SECTIONS)} sections, "
         f"{EXPECTED_SHOWCASE_CASES} executed showcase cases."
     )
     return 0

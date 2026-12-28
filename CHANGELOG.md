@@ -9,6 +9,19 @@ project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Changed
+
+- **Packs moved to `journals/<discipline>/<Pack>/`.** The repository root had 513 folders, so the
+  README started 24 screens down the page; it now has 9. Install commands and plugin names are
+  unchanged. Links to a pack's old folder on GitHub no longer work: open the discipline page or
+  `CATALOG.md` instead.
+- **The 201 navigation folders at the root are gone.** Their publisher, ISSN, founding year and website
+  are now on the discipline pages, from `shared-resources/journal-selection/journal-facts.json`.
+  97 of the folders led to a one-page guide without mentioning that the journal has a full pack.
+- **README rewritten**, from 2,300 lines to about 140 in each language. The discipline table, the eleven
+  discipline pages and `CATALOG.md` are generated from the venue index, so they cannot disagree.
+- **Header rebranded to StatsPAI**, replacing CoPaper.AI.
+
 ## [1.3.0] — 2026-12-28
 
 ### Added

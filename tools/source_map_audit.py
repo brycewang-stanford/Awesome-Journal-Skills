@@ -15,6 +15,8 @@ import sys
 from dataclasses import asdict, dataclass
 from pathlib import Path
 
+from venue_lib import pack_dirs, pack_of
+
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -55,7 +57,7 @@ def rel(path: Path) -> str:
 
 
 def top_level(path: Path) -> str:
-    return path.relative_to(ROOT).parts[0]
+    return pack_of(path)
 
 
 def is_hidden_or_git(path: Path) -> bool:
@@ -86,7 +88,8 @@ def iter_source_maps(targets: list[str]) -> list[Path]:
         for target in targets:
             paths.extend(expand_target(target))
     else:
-        paths = sorted(ROOT.glob("*/resources/official-source-map.md"))
+        paths = [pack / "resources/official-source-map.md" for pack in pack_dirs()]
+        paths = [path for path in paths if path.exists()]
 
     return sorted(
         {

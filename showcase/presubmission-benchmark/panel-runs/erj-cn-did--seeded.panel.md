@@ -14,7 +14,7 @@
 《经济研究》 (Economic Research Journal) / **form G** (Chinese social-science journals), calibrated 2026-11-23.
 
 Calibration sources:
-- `Economic-Research-Journal-Skills/resources/official-source-map.md`. Review is anonymous (匿名审稿) and the
+- `journals/economics-business/Economic-Research-Journal-Skills/resources/official-source-map.md`. Review is anonymous (匿名审稿) and the
   manuscript must be fully anonymised; if it is not, 「编辑部可直接退稿」. The submission needs a ~300-character
   中文内容提要 plus a five-element English Summary of ~4,400 characters with a Chinese mirror. Citations are
   author–year. Data and code are due after acceptance (since 2025 issue 1), not at first submission.

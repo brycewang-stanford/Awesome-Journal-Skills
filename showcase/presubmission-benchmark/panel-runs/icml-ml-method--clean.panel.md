@@ -15,7 +15,7 @@ seeds, equal 24-config budget per method, worst-group validation selection.
 
 ## 【Venue / family】 ICML 2027 / form A (NeurIPS-style OpenReview form, ICML 2027 field names) — calibrated 2026-11-23
 
-Calibration sources: `ICML-Skills/resources/official-source-map.md` (ICML 2027 CFP, Reviewer
+Calibration sources: `journals/computer-science/ICML-Skills/resources/official-source-map.md` (ICML 2027 CFP, Reviewer
 Instructions read 2026-11-23); `icml-review-process`, `icml-experiments`, `icml-related-work`,
 `icml-reproducibility`, `icml-submission`; `shared-resources/submission-readiness/review-forms.md` §A.
 

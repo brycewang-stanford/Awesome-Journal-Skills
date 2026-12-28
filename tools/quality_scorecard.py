@@ -58,6 +58,7 @@ from freshness_audit import last_verified
 from venue_lib import (
     CONFERENCE_DEPTH_PACKS,
     discipline_of,
+    pack_dirs,
     uses_econometric_execution,
 )
 
@@ -141,8 +142,7 @@ def rel(path: Path) -> str:
 
 def first_party_packs() -> list[Path]:
     packs = []
-    for plugin in sorted(ROOT.glob("*/.claude-plugin/plugin.json")):
-        pack = plugin.parent.parent
+    for pack in pack_dirs():
         if pack.name in IMPORTED_ROOTS:
             continue
         if (pack / "skills").is_dir():
