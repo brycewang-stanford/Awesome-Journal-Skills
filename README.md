@@ -33,6 +33,8 @@
 
 **[搜索你的期刊 →](https://brycewang-stanford.github.io/Awesome-Journal-Skills/)** 输入刊名、缩写或中文名，直接拿到安装命令。也可以翻[完整目录](CATALOG.md)，或从下面的学科页进入。
 
+投稿前先对照：[投稿费与版面费](https://brycewang-stanford.github.io/Awesome-Journal-Skills/rules/fees/) · [篇幅、摘要与关键词](https://brycewang-stanford.github.io/Awesome-Journal-Skills/rules/length/) · [审稿方式、AI 使用与预印本](https://brycewang-stanford.github.io/Awesome-Journal-Skills/rules/review/)。293 本有完整流程包的刊与会议，点刊名可看每条规则的官网来源和核验日期。
+
 ## 找到你的期刊
 
 <!-- SECTIONS:START -->
