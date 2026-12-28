@@ -28,6 +28,7 @@ from pathlib import Path
 
 from gen_catalog import EXTERNAL_PACKS, REPO, SELECTION, label, load, order
 from sections import SECTIONS
+from site_rules import TEXT as RULE_TEXT, Rules, load_chinese, load_rules, prose
 from venue_lib import ROOT
 
 SITE = "https://brycewang-stanford.github.io/Awesome-Journal-Skills/"
@@ -41,6 +42,8 @@ RELATED = 8                   # neighbouring venues listed on a venue page
 HERO_COVERS = ["nature", "quarterly-journal-of-economics", "cell", "management-world", "science", "econometrica",
                "nejm", "economic-research", "journal-of-political-economy", "physical-review-letters", "lancet",
                "american-sociological-review", "journal-of-finance", "nature-physics", "pnas", "sociological-studies"]
+# Pages that set one kind of rule side by side, and the rows of site_rules each one shows.
+COMPARE = {"fees": ["fee", "apc"], "length": ["length", "abstract", "keywords"], "review": ["review", "llm", "preprint"]}
 # Sections of a guide that instruct the agent and tell a human reader nothing.
 AGENT_ONLY = {"When to trigger", "Output format", "触发时机", "输出格式"}
 
@@ -71,7 +74,16 @@ TEXT = {
         "sources": "官网来源记录", "github": "在 GitHub 查看", "related": "常一起考虑的刊",
         "desc_depth": "{v} 投稿 Skill：{n} 个 skill 覆盖选题、写作、投稿到回复审稿。附安装命令、期刊资料和官网来源。",
         "desc_breadth": "{v} 投稿指南：选题定位、证据门槛、写作体例和常见拒稿原因。附安装命令。",
-        "title": "{v} 投稿 Skill", "section_title": "{s}：{n} 本期刊与会议的投稿 Skill",
+        "title": "{v} 投稿 Skill", "title_rules": "{v} 投稿要求与投稿 Skill",
+        "desc_rules": "{v}投稿要求（核验于 {d}）。{s}。附官网来源和投稿 Skill 安装命令。",
+        "rules": "投稿要求", "rules_note": "据官网整理，核验于 {d}。投稿前请再看一眼官网。",
+        "rules_edition": "这里是 {e} 的规则，", "compare": "投稿要求对照", "compare_link": "和其他刊对照",
+        "compare_title": {"fees": "期刊投稿费与版面费一览", "length": "期刊与会议篇幅、摘要、关键词要求一览",
+                          "review": "期刊与会议审稿方式、AI 使用、预印本规定一览"},
+        "compare_short": {"fees": "投稿费、版面费与开放获取费", "length": "篇幅、摘要与关键词", "review": "审稿方式、AI 使用与预印本"},
+        "compare_desc": "{n} 本期刊与会议的{x}，按学科排列，据官网整理。点刊名看说明和官网来源。",
+        "compare_dash": "“–”表示没有查到这项规定。",
+        "venue": "期刊/会议", "section_title": "{s}：{n} 本期刊与会议的投稿 Skill",
         "home": "首页", "by": "由 {a} 团队（{b}）维护", "guide_note": "", "start": "三步上手",
         "steps": ["搜到你的目标期刊", "复制安装命令，在 Claude Code 里运行", "把稿子交给它，问下一步该做什么"],
         "missing_title": "没有这个页面", "missing": "页面可能已经移动。请从首页搜索刊名。",
@@ -102,7 +114,18 @@ TEXT = {
         "sources": "Official sources used", "github": "View on GitHub", "related": "Often considered together",
         "desc_depth": "Submission skill for {v}: {n} skills from topic choice and writing to submission and referee responses, with the install command and official sources.",
         "desc_breadth": "Submission guide for {v}: fit, evidence bar, house style and common reasons for desk rejection, with the install command.",
-        "title": "{v} submission skill", "section_title": "{s}: submission skills for {n} journals and conferences",
+        "title": "{v} submission skill", "title_rules": "{v}: submission requirements and skill",
+        "desc_rules": "{v} submission requirements, checked {d}. {s}. With official sources and an AI submission skill.",
+        "rules": "Submission requirements", "rules_note": "From the official pages, checked {d}. Look again before you submit.",
+        "rules_edition": "These are the rules of {e}. ", "compare": "Compare requirements", "compare_link": "Compare with other venues",
+        "compare_title": {"fees": "Journal submission fees and page charges compared",
+                          "length": "Word, page and abstract limits of journals and conferences",
+                          "review": "Peer review, AI and preprint policies of journals and conferences"},
+        "compare_short": {"fees": "Submission fees, page and open-access charges", "length": "Length, abstract and keywords",
+                          "review": "Peer review, use of AI and preprints"},
+        "compare_desc": "{x} for {n} journals and conferences, by discipline, from the official pages. Open a venue for details and sources.",
+        "compare_dash": " A dash means no rule was found.",
+        "venue": "Venue", "section_title": "{s}: submission skills for {n} journals and conferences",
         "home": "Home", "by": "Maintained by the {a} team at {b}", "start": "Three steps",
         "steps": ["Find your target journal", "Copy the install command and run it in Claude Code",
                   "Hand over your draft and ask what to do next"],
@@ -359,6 +382,7 @@ def home(rows: list[dict], lang: str) -> str:
     tries = " ".join(f'<button type="button" data-try="{esc(x)}">{esc(x)}</button>' for x in t["tries"])
     chips = "".join(f'<label><input type="radio" name="kind" value="{k}"{" checked" if not k else ""}>'
                     f'<span>{t[k or "all"]}</span></label>' for k in ("", "journal", "china", "conference"))
+    topics = "".join(f'<li><a href="{up}{t["root"]}rules/{x}/">{esc(t["compare_short"][x])}</a></li>' for x in COMPARE)
     strings = {k: t[k] for k in ("depth", "breadth", "found", "copy", "copied")}
     body = f"""<section class="hero">
 <h1><b>{len(rows)}</b> <span>{esc(t['h1'])}</span></h1>
@@ -376,6 +400,7 @@ def home(rows: list[dict], lang: str) -> str:
 <p><a href="{REPO}/tree/main/Research-Toolkit-Skills">{t['none_match']}</a> · <a href="{REPO}/issues/new/choose">{t['none_issue']}</a></p></div>
 </section>
 <section id="browse"><h2>{t['browse']}</h2><ul class="sections">{''.join(cards)}</ul>
+<h2>{t['compare']}</h2><ul class="compare">{topics}</ul>
 <h2>{t['start']}</h2><ol class="steps">{''.join(f'<li>{esc(s)}</li>' for s in t['steps'])}</ol></section>"""
     n = len(rows)
     return page(lang, "", t["home_title"].format(n=n), t["home_desc"].format(n=n), body, script=True)
@@ -396,7 +421,37 @@ def section_page(section: str, rows: list[dict], lang: str) -> str:
     return page(lang, path, f"{title} · {t['site']}", title, "\n".join(body), crumbs=[(t["home"], "")])
 
 
-def venue_page(row: dict, lang: str, by_id: dict[str, dict], related: list[str], content: str) -> str:
+def compare_page(topic: str, rows: list[dict], lang: str, rules: dict[str, Rules]) -> str:
+    """One kind of rule for every venue whose rules are recorded."""
+    t = TEXT[lang]
+    path = f"rules/{topic}/"
+    up = "../" * (t["root"] + path).count("/")
+    columns, listed, body, jump = COMPARE[topic], 0, [], []
+    heads = "".join(f"<th>{esc(x)}</th>" for x in [t["venue"], *(RULE_TEXT[lang]["row"][c] for c in columns)])
+    for section in sorted(SECTIONS, key=lambda s: -sum(r["section"] == s for r in rows)):
+        lines = []
+        for row in sorted((r for r in rows if r["section"] == section and r["venue_id"] in rules), key=order):
+            found = rules[row["venue_id"]]
+            if any(found.stated(c) for c in columns):
+                cells = "".join(f'<td data-name="{esc(RULE_TEXT[lang]["row"][c])}">'
+                                + (prose(found.row(c)[0]) if found.stated(c) else "–") + "</td>" for c in columns)
+                lines.append(f'<tr><th scope="row"><a href="{up}{t["root"]}j/{row["venue_id"]}/#rules">{esc(label(row))}</a></th>{cells}</tr>')
+        if lines:
+            listed += len(lines)
+            jump.append(f'<a href="#{section}">{esc(SECTIONS[section][lang == "en"])}</a>')
+            body.append(f'<section id="{section}"><h2>{esc(SECTIONS[section][lang == "en"])} <span class="count">{len(lines)}</span></h2>'
+                        f'<table class="wide"><thead><tr>{heads}</tr></thead><tbody>{"".join(lines)}</tbody></table></section>')
+    title, short_title = t["compare_title"][topic], t["compare_short"][topic]
+    lead = t["compare_desc"].format(n=listed, x=short_title)
+    others = " ".join(f'<a href="../{x}/">{esc(t["compare_short"][x])}</a>' for x in COMPARE if x != topic)
+    return page(lang, path, f"{title} · {t['site']}", lead,
+                f'<h1>{esc(title)}</h1><p class="lead">{esc(lead)}{esc(t["compare_dash"])}</p>'
+                f'<p class="links">{t["compare"]}{RULE_TEXT[lang]["colon"]}{others}</p>'
+                f'<nav class="links">{" ".join(jump)}</nav>' + "\n".join(body),
+                crumbs=[(t["home"], "")])
+
+
+def venue_page(row: dict, lang: str, by_id: dict[str, dict], related: list[str], content: str, rules: Rules | None) -> str:
     t, name, fact = TEXT[lang], label(row), row["facts"]
     path = f"j/{row['venue_id']}/"
     up = "../" * (t["root"] + path).count("/")
@@ -411,7 +466,7 @@ def venue_page(row: dict, lang: str, by_id: dict[str, dict], related: list[str],
             f'<p>{inline(fact["summary"])}</p>' if fact else "",
             f'<p class="links"><a href="{REPO}/tree/main/{where}">{t["github"]}</a>'
             + (f' <a href="{REPO}/blob/main/{row["source_map"]}">{t["sources"]}</a>' if row["source_map"] else "")
-            + "</p></div></div>",
+            + (f' <a href="#rules">{t["rules"]}</a>' if rules else "") + "</p></div></div>",
             f'<section class="install"><h2>{t["install"]}</h2><p>{t["add"]}</p>{copyable(ADD, t)}',
             f'<p>{t["install_note"]}',
             "" if full else " " + esc(t["bundle_note"]).format(p=f"<code>{row['plugin']}</code>"),
@@ -421,6 +476,13 @@ def venue_page(row: dict, lang: str, by_id: dict[str, dict], related: list[str],
         repo, url = EXTERNAL_PACKS[row["venue_id"]]
         body.append(f'<p>{t["external"]}: <a href="{url}">{repo}</a></p>')
     body.append("</section>")
+    if rules:
+        edition = t["rules_edition"].format(e=rules.venue) if re.search(r"\d", rules.venue) else ""
+        body.append(f'<section class="rules" id="rules"><h2>{t["rules"]}</h2>'
+                    f'<p class="count">{esc(edition + t["rules_note"].format(d=rules.checked))}</p>{rules.table()}'
+                    f'<p class="links">{t["compare_link"]}{RULE_TEXT[lang]["colon"]}'
+                    + " ".join(f'<a href="{up}{t["root"]}rules/{x}/">{esc(t["compare_short"][x])}</a>' for x in COMPARE)
+                    + "</p></section>")
     if fact:
         cells = "".join(f"<div><dt>{t['fact'][k]}</dt><dd>{inline(fact[k])}</dd></div>" for k in t["fact"] if fact.get(k))
         note = f"<p>{inline(fact['note'])}</p>" if fact.get("note") else ""
@@ -437,7 +499,12 @@ def venue_page(row: dict, lang: str, by_id: dict[str, dict], related: list[str],
         body.append(f'<section><h2>{t["related"]}</h2><ul class="grid">'
                     + "".join(venue_item(by_id[v], lang, up) for v in related) + "</ul></section>")
     description = t["desc_depth" if full else "desc_breadth"].format(v=name, n=len(skills))
-    return page(lang, path, f"{t['title'].format(v=name)} · AJS", description, "\n".join(body),
+    title = t["title"]
+    if rules and rules.summary(110):
+        title = t["title_rules"]
+        who = short(row) if lang == "en" or row["name_zh"] else short(row) + " "
+        description = t["desc_rules"].format(v=who, d=rules.checked, s=rules.summary(110 if lang == "zh" else 200))
+    return page(lang, path, f"{title.format(v=name)} · AJS", description, "\n".join(body),
                 crumbs=[(t["home"], ""), (section, f"s/{row['section']}/")])
 
 
@@ -471,10 +538,14 @@ def build(out: Path) -> int:
     by_id = {r["venue_id"]: r for r in rows}
     pages = {}
     contents = {r["venue_id"]: guide_body(r) for r in rows}
+    recorded, chinese = load_rules(), load_chinese()
     for lang, t in TEXT.items():
+        rules = {r["venue_id"]: Rules(recorded[Path(r["pack_dir"]).name], lang, chinese)
+                 for r in rows if r["coverage"] == "depth" and Path(r["pack_dir"]).name in recorded}
+        pages.update({f"{t['root']}rules/{x}/": compare_page(x, rows, lang, rules) for x in COMPARE})
         pages[t["root"]] = home(rows, lang)
         pages.update({f"{t['root']}s/{s}/": section_page(s, rows, lang) for s in SECTIONS})
-        pages.update({f"{t['root']}j/{v}/": venue_page(r, lang, by_id, near.get(v, []), contents[v])
+        pages.update({f"{t['root']}j/{v}/": venue_page(r, lang, by_id, near.get(v, []), contents[v], rules.get(v))
                       for v, r in by_id.items()})
     for path, text in pages.items():
         (out / path).mkdir(parents=True, exist_ok=True)

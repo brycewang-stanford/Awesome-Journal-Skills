@@ -33,6 +33,8 @@ Journals reject for different reasons: AER often over identification, 《管理�
 
 **[Search for your journal →](https://brycewang-stanford.github.io/Awesome-Journal-Skills/en/)** Type a name or acronym and get the install command. You can also browse the [full catalog](CATALOG.md) or the discipline pages below.
 
+Compare before you submit: [submission fees and page charges](https://brycewang-stanford.github.io/Awesome-Journal-Skills/en/rules/fees/) · [length, abstract and keywords](https://brycewang-stanford.github.io/Awesome-Journal-Skills/en/rules/length/) · [peer review, AI and preprints](https://brycewang-stanford.github.io/Awesome-Journal-Skills/en/rules/review/). They cover the 293 venues with a full pack; each venue page gives the official source and the date it was checked.
+
 ## Find your journal
 
 <!-- SECTIONS:START -->
