@@ -41,5 +41,5 @@ reproducibility / artifact-evaluation 技能为准。
 - **专刊材料要求**：若投 CCF ChinaSoft 联动专刊，材料与截稿口径以专刊征稿页与特约编辑要求
   为准（见 `../../skills/jos-artifact-evaluation/SKILL.md`）。
 
-这不是经济学/Stata 计量套件，《软件学报》的证据也不是机器学习排行榜分数：请勿把 DiD
+这不是经济学/Stata 计量套件，软件工程类稿件的证据也不是机器学习排行榜分数：请勿把 DiD
 笔记本或纯 benchmark 打分框架搬进来。

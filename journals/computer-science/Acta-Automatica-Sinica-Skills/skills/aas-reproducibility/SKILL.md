@@ -116,6 +116,6 @@ repro/
 
 ## 十三、与本刊定位
 
-《自动化学报》(Acta Automatica Sinica, AAS) 重视理论与实验双支撑，可复现性是让稳定性/性能结论
-可信的基础。把复现包与 `aas-experiments`、`aas-artifact-evaluation` 联动整理，能显著降低外审对
+《自动化学报》(Acta Automatica Sinica, AAS) 的稿件无论控制类还是识别类，可复现性都是让
+稳定性/性能结论可信的基础。把复现包与 `aas-experiments`、`aas-artifact-evaluation` 联动整理，能显著降低外审对
 "结果可靠性"的疑虑，也为见刊后同行复现打好基础。数据汇交要求见 `aas-camera-ready`。

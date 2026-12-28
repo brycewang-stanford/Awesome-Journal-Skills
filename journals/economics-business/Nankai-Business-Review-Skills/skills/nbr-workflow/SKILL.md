@@ -36,11 +36,11 @@ description: Use when deciding which nbr-* sub-skill to invoke next, or when seq
 
 ## 默认顺序
 
-1. `nbr-fit-positioning` — 先判断对口，别把数理/政策稿硬投本刊
+1. `nbr-fit-positioning` — 先判断对口，别把数理/宏观政策稿硬投本刊
 2. `nbr-theory-gap` — 立住理论缺口与贡献形态
 3. `nbr-hypothesis-development` — 每条假设配机理
 4. `nbr-measurement` — 信效度 + CMV（问卷类前置工程）
-5. `nbr-survey-sem` / `nbr-experiment` / `nbr-qualitative-case` — 按方法三选一
+5. `nbr-survey-sem` / `nbr-experiment` / `nbr-qualitative-case` — 按方法三选一（二手数据稿见文末路由说明）
 6. `nbr-china-context` — 让情境进入理论
 7. `nbr-discussion-contribution` — 讨论回扣并推进理论
 8. `nbr-submission` — 投稿前 preflight（体例、篇幅与关键词、在线系统）
@@ -54,7 +54,7 @@ description: Use when deciding which nbr-* sub-skill to invoke next, or when seq
 | 理论缺口 | "理论 T 欠什么"一句话 + 贡献形态 | 不进入假设写作 |
 | 假设推演 | 每条 H 的机理链 | 不进入数据分析 |
 | 测量 | α/CR/AVE 列表 + CMV 双重证据 | 不跑结构模型 |
-| 方法主线 | SEM 结果 / 实验质控 / 编码证据链（三选一） | 不写讨论 |
+| 方法主线 | SEM 结果 / 实验质控 / 编码证据链（三选一）；二手数据稿为回归结果与内生性处理 | 不写讨论 |
 | 情境化 | 情境进入模型的证明（调节或构念重构） | 讨论缺情境贡献 |
 | 投稿 | preflight 全勾 + 摘要四要素 | 不点提交 |
 
@@ -85,12 +85,12 @@ description: Use when deciding which nbr-* sub-skill to invoke next, or when seq
 
 - 数理模型 + 定理/算法/最优化 → **管理科学学报**（journal-of-management-sciences-in-china）
 - 宏观政策实证 + 政策评估/政策含义 → **管理世界** / 中国工业经济
-- 公司治理偏资本市场/财务实证 → **会计研究**（accounting-research）/ **金融研究**（journal-of-financial-research）
+- 资本市场/财务实证：审计、盈余、退市、信息披露类本刊也有刊发；缺管理理论时，再比较 **会计研究**（accounting-research）/ **金融研究**（journal-of-financial-research）
 - NBR 要的是**管理理论建构 + 测量规范 + 情境化**，方法服务理论
 
 ## 二手数据稿件的路由说明
 
-CSMAR/Wind 类企业实证（治理、创新、战略）同样可走本流程：缺口与贡献照走 `nbr-theory-gap` / `nbr-discussion-contribution`；"测量"站替换为变量构造与内生性处理（工具变量、PSM、DID 已成此类稿件的审稿标配），具体口径见 `nbr-fit-positioning` 的二手数据细则；情境化与投稿站不变。
+CSMAR/Wind 类企业实证（治理、创新、战略、审计与信息披露）同样可走本流程：缺口与贡献照走 `nbr-theory-gap` / `nbr-discussion-contribution`；"测量"站替换为变量构造与内生性处理（工具变量、PSM、DID 已成此类稿件的审稿标配），具体口径见 `nbr-fit-positioning` 的二手数据细则；情境化与投稿站不变。
 
 ## 反模式
 

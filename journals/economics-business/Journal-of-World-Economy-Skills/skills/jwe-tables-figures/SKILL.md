@@ -37,7 +37,7 @@ description: Use when finalizing the main tables and figures of a 《世界经�
 ## 执行桥（StatsPAI / Stata MCP）
 
 表格图形**从拟合结果生成**，不要手抄数字。完整映射见
-[`execution-with-mcp`](../../resources/shared/empirical-methods/execution-with-mcp.md)。《世界经济》是国际经济实证刊，跨国/企业面板；强调识别与聚类。
+[`execution-with-mcp`](../../resources/shared/empirical-methods/execution-with-mcp.md)。《世界经济》侧重世界经济，也刊大量国内题，实证稿常用跨国或企业面板；强调识别与聚类。
 
 - **表：**`etable`（多列）或 `did_summary_to_latex` 直接从 `result_id` 生成。
 - **图：**`plot_from_result` / `enhanced_event_study_plot` / `event_study_table`，坐标单位与
@@ -63,11 +63,11 @@ description: Use when finalizing the main tables and figures of a 《世界经�
 
 ## 《世界经济》制表审稿期待表
 
-下表列出图表的常见扣分点（经验归纳）。《世界经济》（IWEP + 中国世界经济学会主办的 CSSCI 来源期刊）的图表评审，本质是检验"开放经济口径"是否在版面上落到实处：海关微观、引力 PPML、KWW 增加值分解、shift-share 暴露度这些对象一旦展示不规范，开放属性就在最显眼处露怯。
+下表列出图表的常见扣分点（经验归纳）。《世界经济》（IWEP + 中国世界经济学会主办的 CSSCI 来源期刊）的图表评审，对开放经济题来说，要看"开放经济口径"是否在版面上落到实处：海关微观、引力 PPML、KWW 增加值分解、shift-share 暴露度这些对象一旦展示不规范，开放属性就在最显眼处露怯。
 
 | 审稿期待 | 达标 | 常见退稿/退修信号 |
 |----------|------|--------------------|
-| 主表聚焦开放经济主结果 | 基准+关键稳健 4–6 列，暴露度系数一眼可见 | 10+ 列堆国别×行业×边际全交互，主结论被淹没 |
+| 主表聚焦主结果 | 基准+关键稳健 4–6 列，核心系数（开放经济题：暴露度系数）一眼可见 | 10+ 列堆国别×行业×边际全交互，主结论被淹没 |
 | 标准误层次匹配暴露结构 | 注明按行业/地区/暴露单元聚类，shift-share 用 exposure-robust | 海关微观默认企业聚类，不提暴露相关性 |
 | 引力表自证 PPML 口径 | 表注写 PPML、多边阻力 FE、零贸易保留 | 只给 OLS-log，零贸易消失却不说明 |
 | GVC 分解可追溯 | 注明 KWW、MRIO（WIOD/ADB/OECD ICIO）与年份 | 只标"增加值贸易"，分解法与表来源缺失 |

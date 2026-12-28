@@ -1,6 +1,6 @@
 ---
 name: jqte-fit-positioning
-description: "Use when judging whether a manuscript fits 《数量经济技术经济研究》 (JQTE) and deciding how to frame its contribution — measurement, forecasting, or method-application versus clean causal inference — before investing in revision. The most common save: stopping a strong measurement paper from being dressed up as a weak causal study, and routing genuinely clean-causal work elsewhere."
+description: "Use when judging whether a manuscript fits 《数量经济技术经济研究》 (JQTE) and deciding how to frame its contribution — policy or technology effect evaluation, measurement, forecasting, or method-application — before investing in revision. The most common save: stopping a strong measurement paper from being dressed up as a weak causal study, while keeping well-identified effect evaluations in scope."
 ---
 
 # 匹配度与贡献定位（jqte-fit-positioning）
@@ -15,17 +15,18 @@ description: "Use when judging whether a manuscript fits 《数量经济技术�
 
 | 贡献类型 | 特征 | 本刊匹配度 |
 |----------|------|-----------|
+| 效应评估 | 数字化、统一大市场、就业消费、创新、财税绿色等政策与技术冲击的效应，识别站得住 | 高（2023—2026 年题名中最常见） |
 | 测度 | TFP/效率/指数/技术进步分解的"量得准" | 高 |
 | 预测 | 宏观计量、景气、混频、政策模拟的"测得好" | 高 |
 | 方法应用/改进 | 前沿计量用到中国数据并讲清适用条件 | 高 |
 | 结构分解 | IO/CGE/SDA 的"分解清、可复现" | 高 |
-| 干净因果 | 强识别 + 理论机制是核心卖点 | 中/低（多半改投） |
+| 理论机制 | 强识别只为检验理论，理论机制是核心卖点 | 中（与经济研究/季刊比较） |
 
-> 本刊隐性门槛：**测度透明、方法得当、可复现 > 因果叙事的干净度**。识别弱却硬包装因果，是高频拒因。
+> 本刊隐性门槛：**测度透明、方法得当、可复现**；做效应评估的，识别也要站得住。识别弱却硬包装因果，是高频拒因。
 
 ## 三道筛子（任一不过即高风险）
 
-1. **核心可量化吗**：本文的贡献能落到一个"量/预测/分解得更好"的具体对象吗？还是只有一个泛泛的实证回归？
+1. **核心可量化吗**：本文的贡献能落到一个"量/预测/分解得更好"或"评估清楚某项冲击"的具体对象吗？还是只有一个泛泛的实证回归？
 2. **方法节立得住吗**：构造/设定/参数是否透明、可复现，而非黑箱跑软件？
 3. **是不是硬凑因果**：去掉勉强的因果话术后，测度/方法本身还成立且有价值吗？（若是，就老实做测度）
 
@@ -33,20 +34,20 @@ description: "Use when judging whether a manuscript fits 《数量经济技术�
 
 | 评级 | 特征 | 处置 |
 |------|------|------|
-| 高 | 测度/预测/分解为核 + 方法透明可复现 | 进入 `jqte-topic-selection` 精修 |
+| 高 | 测度/预测/分解为核，或政策与技术冲击的效应评估且识别站得住 + 方法透明可复现 | 进入 `jqte-topic-selection` 精修 |
 | 中 | 方向对但方法节单薄 / 因果话术过重 | 先补 `jqte-measurement`/`jqte-io-cge`，并去掉硬凑因果 |
-| 低 | 干净因果是真卖点 / 纯算法贡献 / 题目琐碎 | 改投对口期刊（见下） |
+| 低 | 识别弱又无测度或方法贡献 / 纯算法贡献 / 题目琐碎 | 改投对口期刊（见下） |
 
 ## 改投路由（fit 低时）
 
-- 干净因果 + 理论：`economic-research` / `china-economic-quarterly`
-- 产业/政策实证 + 厚稳健性：`china-industrial-economics`
+- 理论机制是核心卖点的因果稿：`economic-research` / `china-economic-quarterly`
+- 产业组织实证 + 厚稳健性：`china-industrial-economics`（产业政策的效应评估本刊也有刊发，不必因此改投）
 - 数理模型/算法本身是贡献：`journal-of-management-sciences-in-china`
 
 ## 自检清单
 
-- [ ] 能一句话说清贡献类型（测度/预测/方法/分解/因果）
-- [ ] 贡献能落到"量/预测/分解得更好"的具体对象
+- [ ] 能一句话说清贡献类型（效应评估/测度/预测/方法/分解）
+- [ ] 贡献能落到"量/预测/分解得更好"或"评估清楚某项冲击"的具体对象
 - [ ] 方法节透明可复现，不是黑箱
 - [ ] 没有为了"上档次"硬凑站不住的因果故事
 
@@ -54,18 +55,19 @@ description: "Use when judging whether a manuscript fits 《数量经济技术�
 
 - 给测度论文硬套 DID/IV 叙事——审稿人会问"识别站得住吗"，不如老实做测度
 - 把"跑了个回归"当成够格——本刊看重方法与测度的扎实，不是回归本身
-- 识别其实很干净却投本刊——清晰因果应去经济研究/季刊
+- 把识别干净的政策效应评估一概当成不对口——按 2023—2026 年题名看，这类稿件在本刊最常见
 
 ## 本刊收稿门槛画像（匹配度决策表）
 
-《数量经济技术经济研究》以数量方法立刊，匹配度的隐性主轴是"方法/测度的分量"而非"因果故事的干净度"。
+《数量经济技术经济研究》以数量方法立刊，匹配度的隐性主轴是"方法/测度的分量"；效应评估稿还要看识别是否站得住。
 
 | 稿件形态（本刊语境） | 是否对口 | 典型处置 |
 |----------------------|----------|----------|
 | 数字经济规模/TFP/碳效率测度，构造透明 | 高度对口 | 精修测度节，进 `jqte-topic-selection` |
 | 宏观计量预测、混频 nowcasting、政策模拟 | 高度对口 | 补样本外评估，进 `jqte-forecasting` |
 | 前沿计量/机器学习用到中国数据并讲清边界 | 对口 | 强化方法新意与适用条件 |
-| 强识别 DID/IV、理论机制是核心卖点 | 偏弱 | 多半改投经济研究/季刊 |
+| 政策/技术冲击的效应评估（DID/IV/断点等），识别站得住 | 高度对口 | 写清识别假设与诊断，见 `jqte-econometric-methods` 执行桥 |
+| 理论机制是核心卖点的因果稿 | 居中 | 与经济研究/季刊比较后再定 |
 | 纯算法/纯数理模型，无经济测度落地 | 偏弱 | 改投管理科学类 |
 
 ## 微型走查：一篇"被误包装成因果"的稿件如何救回
@@ -80,25 +82,25 @@ description: "Use when judging whether a manuscript fits 《数量经济技术�
 【匹配度】高（去因果话术后，测度+指数构造本身立得住）
 【贡献类型】测度 + 方法应用（原误判为因果）
 【关键救稿动作】标题与论证从"影响"改为"测算与关联"（示意）
-【风险】若坚持强因果断言 → 改投经济研究/季刊
+【风险】若坚持强因果断言 → 先补可信识别，面板固定效应撑不住
 ```
 
 ## 审稿人追问模式 + 本刊语境修法
 
 - **"你说是因果，识别站得住吗？"** → 若真正贡献是测度/方法，不要硬补弱工具变量；坦诚重定位为测度贡献，用敏感性而非安慰剂保障稳健（参 `jqte-rebuttal`）。
-- **"这和某产业经济刊的实证有何区别？"** → 强调本文落点在"量得准/预测得好/分解得清"的数量方法贡献，而非产业政策评估，凸显方法节的分量。
+- **"这和某产业经济刊的实证有何区别？"** → 测度类稿强调"量得准/预测得好/分解得清"的数量方法贡献，凸显方法节的分量；政策评估稿说清数据、识别或测度上的增量。
 - **"换地区重跑算贡献吗？"** → 若仅是数据更新，需补方法或口径新意，否则匹配度判低、建议另投。
 
 ## 校准锚点（除注明官网要求外，为本包经验归纳，未附统计依据）
 
-- 本刊已刊论文里，"测度/预测/分解为核 + 方法透明"是主流形态；纯因果识别论文相对少见。
+- 按 2023—2026 年题名看，本刊论文多为政策与技术冲击的效应评估；测度、CGE、预测和方法指南所占较少（见 `jqte-topic-selection` 近年选题）。
 - 跨刊改投的边界会随各刊定位微调，**以各刊最新征稿与编辑部沟通为准**。
 
 ## 输出格式
 
 ```
 【匹配度】高 / 中 / 低（一句话理由）
-【贡献类型】测度 / 预测 / 方法应用 / IO-CGE分解 / 因果
+【贡献类型】效应评估 / 测度 / 预测 / 方法应用 / IO-CGE分解
 【方法节】透明可复现 / 单薄黑箱（需补）
 【因果话术】无 / 适度 / 硬凑（需去掉）
 【建议】精修本刊 / 先补方法 / 改投 <期刊>

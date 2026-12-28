@@ -11,9 +11,9 @@
 
 English | [简体中文](README.zh-CN.md)
 
-Agent skill stack for manuscripts targeted at **《世界经济》 (The Journal of World Economy)** — the flagship international / open-economy journal of the Chinese Academy of Social Sciences, jointly run by the Chinese Society of World Economy and the CASS Institute of World Economics and Politics (IWEP) (monthly; ISSN 1002-9621; CN 11-1138/F).
+Agent skill stack for manuscripts targeted at **《世界经济》 (The Journal of World Economy)** — the Chinese Academy of Social Sciences journal centred on the world economy, jointly run by the Chinese Society of World Economy and the CASS Institute of World Economics and Politics (IWEP) (monthly; ISSN 1002-9621; CN 11-1138/F).
 
-This repository is opinionated. It is **not** a generic empirical-economics writing toolbox. It is a **Journal-of-World-Economy-specific** stack built around the journal's defining bar: **the international / open-economy dimension and explicit transmission channels — not domestic policy evaluation dressed up with one "global" sentence.**
+This repository is opinionated. It is **not** a generic empirical-economics writing toolbox. It is a **Journal-of-World-Economy-specific** stack that focuses on **the international / open-economy dimension and explicit transmission channels — not domestic policy evaluation dressed up with one "global" sentence.** That focus is this pack's choice: about three quarters of the 385 titles printed in 2022–2026 carry no trade, cross-border, exchange-rate or foreign-investment term, so a domestic topic is not off-fit in itself; argue it as a domestic paper.
 
 Verified journal facts live in [`resources/journal-profile.md`](resources/journal-profile.md) with source links.
 
@@ -21,19 +21,19 @@ Verified journal facts live in [`resources/journal-profile.md`](resources/journa
 
 ## Why a Separate Stack?
 
-《世界经济》 imposes constraints that differ from the domestic empirical journals (经济研究 / 中国工业经济 / 金融研究 / 经济学季刊). Only the Notes and Abstract rows are official rules; the other rows are this pack's reading of the journal:
+《世界经济》 imposes constraints that differ from the domestic empirical journals (经济研究 / 中国工业经济 / 金融研究 / 经济学季刊). Only the Notes and Abstract rows are official rules; the other rows are this pack's reading, and the Question to Policy rows describe papers argued as open-economy work:
 
 | Constraint | Journal of World Economy | Implication |
 |------------|--------------------------|-------------|
-| Lens | International / open-economy is the identity | A closed-economy paper is off-fit, however clean |
-| Question | Causal questions in an open economy | "Domestic policy evaluation" reads off-target |
+| Lens | International / open-economy papers alongside many domestic ones | Decide which one yours is; do not bolt a "global" label onto a domestic paper |
+| Question | Causal questions in an open economy | A domestic policy evaluation framed as "globalization" reads off-target |
 | Mechanism | Trade / investment / financial / expectation channel | "It promoted exports" without a channel is thin |
 | Literature | Trade & international-finance classics + frontier | Citing only domestic empirics fails the dialogue |
-| Data | Customs micro / cross-country panel / GVC / I-O | Generic provincial panels rarely fit |
+| Data | Customs micro / cross-country panel / GVC / I-O | Generic provincial panels rarely carry an open-economy claim |
 | Identification | External shocks + shift-share / gravity | Modern shift-share inference critiques must be met |
-| Policy | Opening-up policy (trade, FX, capital account) | Domestic-operational suggestions miss the level |
+| Policy | Opening-up policy (trade, FX, capital account) | Operational to-do lists miss the level; domestic papers speak to the policy they study |
 | Notes | Footnotes (页下注), references at the end | Endnotes / in-text-only citations off-style |
-| Abstract | 内容提要 (no official length), 3–5 keywords, title ≤ 26 chars | Lead with the open-economy finding |
+| Abstract | 内容提要 (no official length), 3–5 keywords, title ≤ 26 chars | Lead with the main finding |
 
 ---
 
@@ -42,7 +42,7 @@ Verified journal facts live in [`resources/journal-profile.md`](resources/journa
 | Skill | Role |
 |-------|------|
 | `jwe-workflow` | Router — which skill next |
-| `jwe-fit-positioning` | Does the open-economy dimension hold up? Re-route if not |
+| `jwe-fit-positioning` | Open-economy or domestic paper? Does the open-economy dimension hold up? |
 | `jwe-topic-international` | Causal question seen through an international lens |
 | `jwe-literature-review` | Dialogue with trade / international-finance classics & frontier |
 | `jwe-data-sources` | Customs micro, cross-country panels, GVC / input-output (KWW, MRIO) |
@@ -50,7 +50,7 @@ Verified journal facts live in [`resources/journal-profile.md`](resources/journa
 | `jwe-transmission-channel` | Trade / investment / financial / expectation channels |
 | `jwe-heterogeneity` | Slice by exposure / firm / country / margin |
 | `jwe-tables-figures` | Main tables and figures, house style |
-| `jwe-policy-implication` | Opening-up policy level, not operational to-dos |
+| `jwe-policy-implication` | Opening-up policy level (domestic papers: the policy studied), not operational to-dos |
 | `jwe-submission` | Preflight: footnotes, www.jweonline.cn, anonymity |
 | `jwe-rebuttal` | R&R response letter |
 

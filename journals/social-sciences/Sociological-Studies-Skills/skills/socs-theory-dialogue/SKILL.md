@@ -67,7 +67,7 @@ description: Use to build genuine dialogue with classic and contemporary sociolo
 - [ ] 至少与一条社会学理论脉络实质对话
 - [ ] 说清继承/修正/整合/推进中的哪一种
 - [ ] 经典与当代文献都有，不只近五年实证
-- [ ] 中国经验进入理论（改写机制/边界），不是采样地
+- [ ] 中国经验进入理论（改写机制/边界），不是采样地（重读经典理论的稿件不作此要求）
 
 ## 反模式
 
@@ -83,6 +83,6 @@ description: Use to build genuine dialogue with classic and contemporary sociolo
 【既有判断与分歧】<…>
 【你的动作】继承 / 修正 / 整合 / 本土化推进
 【未决问题】本文要回答的 <…>
-【本土理论化】中国经验如何进入理论：<…>
-【下一步】socs-quantitative / socs-qualitative
+【本土理论化】中国经验如何进入理论：<…>（重读经典理论的稿件可不填）
+【下一步】socs-quantitative / socs-qualitative / socs-concept-building（理论稿）
 ```

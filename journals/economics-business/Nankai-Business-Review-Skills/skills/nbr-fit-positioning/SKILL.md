@@ -1,6 +1,6 @@
 ---
 name: nbr-fit-positioning
-description: Use to judge whether a manuscript fits 《南开管理评论》 (Nankai Business Review) before investing in revision, and to re-route off-fit papers — math models to 管理科学学报, macro policy-evaluation to 管理世界 / 中国工业经济, capital-market governance to 会计研究 / 金融研究. Use when the topic, method, or framing might be a mismatch for a theory-building management journal.
+description: Use to judge whether a manuscript fits 《南开管理评论》 (Nankai Business Review) before investing in revision, and to re-route off-fit papers — math models to 管理科学学报, macro policy-evaluation to 管理世界 / 中国工业经济; compare finance-only papers that lack management theory with 会计研究 / 金融研究 (audit, earnings and disclosure studies do appear here). Use when the topic, method, or framing might be a mismatch for a theory-building management journal.
 ---
 
 # 对口判断与改投（nbr-fit-positioning）
@@ -14,7 +14,7 @@ description: Use to judge whether a manuscript fits 《南开管理评论》 (Na
 ## 对口画像（命中越多越对口）
 
 - 研究对象是**组织/战略/营销/治理/创新创业**领域的**构念间关系**
-- 方法是**问卷-SEM、实验、多案例 / 扎根理论**
+- 方法是**问卷-SEM、实验、多案例 / 扎根理论**，或下文「二手数据稿件」一节的企业层面实证
 - 贡献落点是**推进某管理理论**（概念/命题/框架），不是政策建议
 - **中国情境**进入理论，而非仅作采样地
 
@@ -28,8 +28,8 @@ description: Use to judge whether a manuscript fits 《南开管理评论》 (Na
 
 ## 二手数据稿件的对口细则（画像之外的补充）
 
-本刊并非只收问卷/实验/案例：用 CSMAR、Wind 等数据库做企业层面治理、创新、战略实证同样对口，但有三个前提：
-1. 主线是**理论机理**（构念关系与机制），不是政策效应评估
+本刊并非只收问卷/实验/案例：用 CSMAR、Wind 等数据库做企业层面治理、创新、战略、审计与信息披露实证同样对口，但有三个前提：
+1. 主线是**理论机理**（构念关系与机制）；检验政策或制度冲击时也要落到企业行为与机制，不止于报告政策效应
 2. **内生性处理**（工具变量、PSM、DID）已是此类稿件的审稿标配，须主动报告
 3. 贡献落点写给管理理论，而非"为政策制定提供依据"——后者更像管理世界的叙事方式
 
@@ -38,8 +38,8 @@ description: Use to judge whether a manuscript fits 《南开管理评论》 (Na
 | 稿子特征 | 更对口的刊 | 为什么 |
 |----------|-----------|--------|
 | 数理模型、定理证明、算法/最优化、运筹 | 管理科学学报 | 本刊接受模型方法，但以行为/理论建构见长 |
-| 宏观/产业政策评估、政策含义为落点、准实验识别 | 管理世界 / 中国工业经济 | 本刊不以因果识别"干净"为评判 |
-| 公司治理偏资本市场反应、盈余、审计、财务后果 | 会计研究 / 金融研究 | 本刊也收财务与会计稿；缺管理理论的财务实证在对口刊更合适 |
+| 宏观/产业政策评估、以政策含义为落点 | 管理世界 / 中国工业经济 | 本刊不以因果识别"干净"为评判；企业层面的政策与制度冲击检验（注册制、退市制度、碳交易、产业链政策等）本刊近两年也有刊发 |
+| 资本市场反应、盈余、审计类财务实证，且缺管理理论 | 与会计研究 / 金融研究比较 | 这类稿件本刊也收、也有刊发；缺管理理论时在对口刊可能更合适 |
 | 单学科细分、就事论事、无理论命题 | 学科专门刊 / 重做选题 | 本刊要理论贡献 |
 | 纯综述/思辨无经验证据 | 先看本刊「评论」专栏，否则视主题另投 | 本刊论文以规范实证/案例为主 |
 
@@ -56,12 +56,12 @@ description: Use to judge whether a manuscript fits 《南开管理评论》 (Na
 
 ## 走查示例：一篇 CSMAR 治理稿
 
-设想稿件：用 CSMAR 数据检验"董事会非正式层级→企业创新投入"。判断：构念关系明确（非正式层级、创新投入）、对话高阶梯队理论、可用工具变量与 PSM 处理内生性——对口本刊，进 `nbr-theory-gap`。若同一数据改问"某治理新规实施后创新是否提升"，以 DID 政策评估为主线，则改投管理世界更合适——数据相同，叙事主线决定去向。
+设想稿件：用 CSMAR 数据检验"董事会非正式层级→企业创新投入"。判断：构念关系明确（非正式层级、创新投入）、对话高阶梯队理论、可用工具变量与 PSM 处理内生性——对口本刊，进 `nbr-theory-gap`。若同一数据改问"某治理新规实施后创新是否提升"，用 DID 检验，近两年本刊也有同类题名（如注册制改革与审计需求、退市制度与盈余管理），仍可投，但要讲清企业行为机制；只有落点是政策含义时，才与管理世界比较——数据相同，叙事主线决定去向。
 
 ## 自检清单
 
 - [ ] 有明确的构念与构念间关系（不是变量堆砌）
-- [ ] 方法属问卷-SEM / 实验 / 多案例之一（或可规范化为其一）
+- [ ] 方法属问卷-SEM / 实验 / 多案例之一（或可规范化为其一），或为满足上文三个前提的二手数据实证
 - [ ] 贡献落点是理论而非政策操作
 - [ ] 不是缺管理理论的纯数理推导 / 宏观政策评估 / 资本市场财务实证
 - [ ] 中国情境有进入理论的潜力

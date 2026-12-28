@@ -70,7 +70,7 @@ description: Use for the pre-submission preflight to 《南开管理评论》 (N
 
 - [ ] 理论缺口与贡献立得住（`nbr-theory-gap`）
 - [ ] 每条假设有机理（`nbr-hypothesis-development`）
-- [ ] 信效度 + CMV 齐全（`nbr-measurement`）
+- [ ] 信效度 + CMV 齐全（`nbr-measurement`）；二手数据稿改查变量构造与内生性处理（`nbr-fit-positioning`）
 - [ ] 分析规范：Bootstrap / 简单斜率 / HLM 或实验质控（`nbr-survey-sem` / `nbr-experiment` / `nbr-qualitative-case`）
 - [ ] 情境进入理论（`nbr-china-context`）
 - [ ] 讨论推进理论、非复述（`nbr-discussion-contribution`）

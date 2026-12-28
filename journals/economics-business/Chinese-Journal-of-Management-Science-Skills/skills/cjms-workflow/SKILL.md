@@ -19,7 +19,7 @@ description: Use when deciding which cjms-* sub-skill to invoke next, or when se
 - **数据驱动预测型**（预测与决策栏目）：预测对象 → 方法组合/改进 → 真实数据样本外检验 → 与基准比较 → 决策含义。
 - **金融工程实证型**（市场与投资分析栏目）：金融问题 → 度量/组合/风险模型 → 市场数据实证 → 稳健性 → 投资或监管启示。
 
-三条线共享同一底线：**方法要有增量，检验要见真章**——纯文字论述、纯回归找相关、无对比的"新方法"都过不了外审。
+三条线共享同一底线：**方法要有增量，检验要见真章**——空泛论述、只报相关的回归、无对比的"新方法"都难过外审。三条线之外，企业层面的计量实证本刊也有刊发，但占少数。
 
 ## 触发时机
 
@@ -62,7 +62,7 @@ description: Use when deciding which cjms-* sub-skill to invoke next, or when se
 
 ## 决策口诀
 
-- "只有回归系数没有模型/方法" → `cjms-topic-selection`（多半改投）
+- "只有回归系数没有模型/方法" → `cjms-topic-selection`（企业层面的计量实证本刊也有刊发，但占少数；先过三问，并比较《管理世界》等刊）
 - "新方法但没跟基准比" → `cjms-empirical-validation` 或 `cjms-solution-algorithm`
 - "算例参数说不出来源" → `cjms-numerical-experiments`
 - "启示是'加强、完善、推进'" → `cjms-managerial-insights`
@@ -71,8 +71,8 @@ description: Use when deciding which cjms-* sub-skill to invoke next, or when se
 
 - 定理与证明更厚、方法更数理 → **管理科学学报**（journal-of-management-sciences-in-china）
 - 系统工程方法论、大型工程应用 → **系统工程理论与实践**（Chinese-SocialScience 广度束内 profile）
-- 经验实证 / 案例 / 政策评估 → **管理世界**（journal-of-management-world）
-- 资产定价与宏观金融实证 → **金融研究**（journal-of-financial-research）
+- 经验实证 / 案例 / 政策评估 → 先比较 **管理世界**（journal-of-management-world）；企业层面的计量实证本刊也有刊发，但占少数
+- 资产定价与宏观金融实证、以经济含义为主 → **金融研究**（journal-of-financial-research）
 - 《中国管理科学》居中：**应用建模为体、算例实证为用**，比学报更重应用情境，比管理世界更重方法交付
 
 ## 本刊全流程卡点与路由目标
@@ -81,7 +81,7 @@ description: Use when deciding which cjms-* sub-skill to invoke next, or when se
 
 | 全流程卡点 | 症状 | 应调用 |
 |------------|------|--------|
-| 赛道错配 | 定理厚 / 回归+政策硬投应用建模刊 | `cjms-topic-selection` |
+| 赛道错配 | 定理厚 / 回归+政策叙事而无决策问题与方法增量 | `cjms-topic-selection` |
 | 情境-模型脱节 | 背景很中国、模型很教科书 | `cjms-model-formulation` |
 | 方法不可辩 | 算法无性质分析、无消融基线 | `cjms-solution-algorithm` |
 | 检验不硬 | 无样本外、基准全是弱者 | `cjms-empirical-validation` |

@@ -152,6 +152,11 @@ class SiteTest(unittest.TestCase):
         twice = re.compile(r"(《[^》]+》)</a>\s?[（(]\1[）)]")
         self.assertEqual([str(p) for p, text in self.pages.items() if twice.search(text)], [])
 
+    def test_a_chinese_journal_shows_what_it_has_lately_printed(self):
+        for venue_id in ("economic-research-journal", "soft-science"):    # a pack and a one-page guide
+            self.assertIn("<h2>近年选题（按标题统计）</h2>", self.venue(venue_id))
+        self.assertNotIn("近年选题", self.venue("economic-research-journal", "en/"))
+
     def test_an_acronym_comes_with_its_full_name(self):
         self.assertIn("<title>PMLA (Publications of the Modern Language Association)", self.venue("pmla", "en/"))
         self.assertIn("Conference on Neural Information Processing Systems", self.venue("neurips"))

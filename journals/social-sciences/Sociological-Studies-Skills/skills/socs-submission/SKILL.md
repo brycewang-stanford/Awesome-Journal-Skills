@@ -48,7 +48,7 @@ description: "Use for the pre-submission preflight to 《社会学研究》 (Soc
 
 - [ ] 社会学问题意识立得住（`socs-problematic`）
 - [ ] 与社会学理论实质对话（`socs-theory-dialogue`）
-- [ ] 系数/材料已翻译成社会过程（`socs-mechanism-social-process`）
+- [ ] 经验稿的系数/材料已翻译成社会过程（`socs-mechanism-social-process`）
 - [ ] 定性稿概念提炼到位（`socs-concept-building`）
 - [ ] 无政策腔/技术腔（`socs-style`）
 

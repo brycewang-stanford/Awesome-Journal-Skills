@@ -55,7 +55,7 @@ description: "Use when running the pre-submission preflight for 《数量经济�
 - [ ] 贡献类型清楚、未硬凑因果（`jqte-fit-positioning`）
 - [ ] 测度/模型/分解透明可复现（`jqte-measurement` / `jqte-io-cge`）
 - [ ] 预测做了样本外评估（`jqte-forecasting`）
-- [ ] 做了方法/参数敏感性（`jqte-sensitivity`）
+- [ ] 做了方法/参数敏感性（`jqte-sensitivity`）；效应评估稿做了识别检验（`jqte-econometric-methods` 执行桥）
 - [ ] 表格有量化解读（`jqte-tables-figures`）
 
 ## 反模式

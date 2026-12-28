@@ -1,6 +1,6 @@
 ---
 name: jwe-literature-review
-description: Use when a 《世界经济》 (The Journal of World Economy) literature review cites only domestic empirics and fails to enter the international trade / international finance lineage. Ensures dialogue with the field's classics and frontier (gravity, heterogeneous firms, GVC, open-economy macro, capital flows), not a citation pile.
+description: Use when a 《世界经济》 (The Journal of World Economy) literature review cites only domestic empirics and fails to enter the international trade / international finance lineage (or, for a domestic topic, its own field's lineage). Ensures dialogue with the field's classics and frontier (gravity, heterogeneous firms, GVC, open-economy macro, capital flows), not a citation pile.
 ---
 
 # 国际文献对话（jwe-literature-review）
@@ -8,14 +8,14 @@ description: Use when a 《世界经济》 (The Journal of World Economy) litera
 ## 触发时机
 
 - 综述只堆近年国内回归，缺国际经典与前沿
-- 说不清自己站在国际贸易 / 国际金融哪条脉络上
+- 说不清自己站在国际贸易 / 国际金融（国内题：所属领域）哪条脉络上
 - 审稿人很可能问"和 XX 的国际文献有何对话"
 
 ## 核心原则
 
-《世界经济》看重**与国际经济学脉络的对话**。作为中国世界经济学会与 IWEP 主办的国际经济学期刊（1978 年创刊），它要求稿件进入国际贸易/国际金融的文献对话——这正是它与纯国内导向期刊的分野：只引国内实证 ≈ 没进门。要按"源流 → 进展 → 本文位置"组织，而非罗列。
+以开放经济立论的稿件，要**与国际经济学脉络对话**，进入国际贸易/国际金融的文献。本刊近年也刊出大量国内题（劳动、财税、环境、数字化等），这类稿件与所属领域的经典和前沿对话，不必硬接国际贸易文献。两类稿件只堆国内实证都不算对话。要按"源流 → 进展 → 本文位置"组织，而非罗列。
 
-## 必备脉络锚点（按子领域，举例非穷尽）
+## 开放经济题的脉络锚点（按子领域，举例非穷尽）
 
 | 子领域 | 经典锚点 | 前沿方向 |
 |--------|----------|----------|
@@ -28,7 +28,7 @@ description: Use when a 《世界经济》 (The Journal of World Economy) litera
 
 > 锚点是脉络坐标，不是凑引用。务必落到"本文相对该脉络补了什么"。
 
-## 中外并重，但国际为主轴
+## 中外并重，但国际为主轴（开放经济题）
 
 - 国际经典 / 前沿是**主轴**，必须对话
 - 中国相关文献用来定位"中国情境的独特性 / 贡献"
@@ -36,21 +36,21 @@ description: Use when a 《世界经济》 (The Journal of World Economy) litera
 
 ## 自检清单
 
-- [ ] 至少进入一条清晰的国际理论脉络（贸易 / 金融 / GVC / 开放宏观）
+- [ ] 至少进入一条清晰的国际理论脉络（贸易 / 金融 / GVC / 开放宏观；国内题：所属领域的理论脉络）
 - [ ] 引了该脉络的**经典**与**近 3–5 年前沿**各若干
 - [ ] 综述按源流 / 进展 / 本文位置组织，非编号罗列
-- [ ] 明确写出"本文相对国际文献的边际贡献"
+- [ ] 明确写出"本文相对该脉络（开放经济题：国际文献）的边际贡献"
 - [ ] 涉及 GVC / 关税 / 汇率传递等，引到对应方法论原文（KWW、引力等）
 
 ## 反模式
 
-- 全是中文实证，无一篇国际前沿
+- 全是中文实证，无一篇国际前沿（国内题也应引所属领域的外文文献）
 - 引了 Melitz / 引力但全文方法与之无关（贴金）
 - "国内尚无研究"作为唯一贡献论证
 
 ## 《世界经济》文献综述审稿期待表
 
-本刊（中国社会科学院 IWEP 与中国世界经济学会主办的 CSSCI 来源期刊）的稿件，应进入国际贸易/国际金融的文献对话。下表把综述环节的退稿信号显性化。
+本刊（中国社会科学院 IWEP 与中国世界经济学会主办的 CSSCI 来源期刊）中以开放经济立论的稿件，应进入国际贸易/国际金融的文献对话；国内题把"国际脉络"读作所属领域的脉络。下表把综述环节的退稿信号显性化。
 
 | 审稿期待 | 达标 | 退稿/退修信号 |
 |----------|------|----------------|
@@ -79,16 +79,16 @@ description: Use when a 《世界经济》 (The Journal of World Economy) litera
 
 - 追问"你和 XX 的国际文献到底有何对话" → 把综述从"罗列"改为"源流→进展→缺口→本文"，在缺口处嵌入本文。
 - 追问"引了 Melitz/引力却没用上" → 删贴金引用，或让该理论真正进入设定与异质性预期。
-- 追问"中国文献和国际文献谁是主轴" → 国际经典/前沿为主轴对话，中文文献用于定位中国情境的独特贡献。
+- 追问"中国文献和国际文献谁是主轴" → 开放经济题以国际经典/前沿为主轴对话，中文文献用于定位中国情境的独特贡献。
 
 ## 校准锚点（除注明官网要求外，为本包经验归纳，未附统计依据）
 
-本刊论文综述通常以国际贸易/国际金融脉络为主轴展开对话，中文文献用于锚定中国对外开放议题的情境贡献，并在综述末尾给出相对国际前沿的边际贡献；引用密度与中外文献配比以编辑部最新稿约及栏目惯例为准。
+本刊开放经济类论文的综述通常以国际贸易/国际金融脉络为主轴展开对话，中文文献用于锚定中国对外开放议题的情境贡献，并在综述末尾给出相对国际前沿的边际贡献；引用密度与中外文献配比以编辑部最新稿约及栏目惯例为准。
 
 ## 输出格式
 
 ```
-【主脉络】贸易理论 / 贸易实证 / GVC / 国际金融 / 开放宏观 / FDI
+【主脉络】贸易理论 / 贸易实证 / GVC / 国际金融 / 开放宏观 / FDI | 国内题：<所属领域>
 【经典锚点】[...]
 【前沿对话】[...]
 【中国文献定位】<独特性/贡献>

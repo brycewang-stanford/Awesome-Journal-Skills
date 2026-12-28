@@ -1,19 +1,19 @@
 ---
 name: jqte-topic-selection
-description: Use when sharpening a topic for 《数量经济技术经济研究》 (JQTE) — turning a vague empirical idea into a measurement / forecasting / method-application question with a clear quantitative object, a method-side novelty, and value for China's planning or technology decisions. Use before drafting, when the contribution shape is still fuzzy.
+description: Use when sharpening a topic for 《数量经济技术经济研究》 (JQTE) — turning a vague empirical idea into an effect-evaluation / measurement / forecasting / method-application question with a clear quantitative object, a method-side novelty, and value for China's planning or technology decisions. Use before drafting, when the contribution shape is still fuzzy.
 ---
 
 # 选题（jqte-topic-selection）
 
 ## 触发时机
 
-- 有数据/方向但讲不清"到底量什么、预测什么、分解什么"
+- 有数据/方向但讲不清"到底量什么、预测什么、分解什么、评估哪项冲击"
 - 选题像泛泛的"X 对 Y 的影响"，方法没有亮点
 - 想确认题目落在本刊两条主线（数量经济 / 技术经济）内
 
 ## 好选题的三要素
 
-1. **可量化的核心对象**：明确"量/预测/分解"的目标量（如某行业绿色 TFP、某指数、某结构变化的贡献份额），而非一个模糊的因变量。
+1. **可量化的核心对象**：明确"量/预测/分解/评估"的目标量（如某行业能源效率、某指数、某项政策对就业的效应量级），而非一个模糊的因变量。
 2. **方法侧的新意**：方法选择、指标构造、口径或数据有别于现成做法，并能讲清适用条件。
 3. **对中国实践的价值**：结论能服务规划、预测、产业或技术决策，而非只停在显著性。
 
@@ -27,11 +27,10 @@ description: Use when sharpening a topic for 《数量经济技术经济研究�
 | 技术经济评价 | 技术/项目经济评价、创新与数字经济的量化测度 |
 | 计量方法应用与改进 | 把前沿方法用到中国数据并交代适用条件与局限 |
 | 政策与技术冲击的效应评估 | 数字化与人工智能、统一大市场、就业与消费、创新与专利、财税与绿色政策 |
-| 政策与技术冲击的效应评估 | 数字化与人工智能、统一大市场、就业与消费、创新与专利、财税与绿色政策 |
 
 ## 选题质检
 
-- [ ] 能用一句话说出"本文量/预测/分解的是什么，比现有做法好在哪"
+- [ ] 能用一句话说出"本文量/预测/分解/评估的是什么，比现有做法好在哪"
 - [ ] 方法侧有可辨识的新意，不是套用现成软件
 - [ ] 数据口径明确、可获得、可复现
 - [ ] 结论能落到具体的规划/预测/产业/技术决策
@@ -49,7 +48,7 @@ description: Use when sharpening a topic for 《数量经济技术经济研究�
 
 | 质检维度 | 达标线 | 退稿表现 |
 |----------|--------|----------|
-| 可量化对象 | 明确量/预测/分解的目标量 | 模糊的"X 对 Y 的影响" |
+| 可量化对象 | 明确量/预测/分解/评估的目标量 | 冲击、对象都说不清的"X 对 Y 的影响" |
 | 方法新意 | 方法/指标/口径有别于现成做法 | 换地区/换年份重跑 |
 | 数据可复现 | 口径明确、可获得、可复现 | 数据黑箱、口径不清 |
 | 实践价值 | 落到规划/预测/产业/技术决策 | 停在显著性、蹭概念 |
@@ -77,7 +76,7 @@ description: Use when sharpening a topic for 《数量经济技术经济研究�
 ## 审稿人/编辑追问模式 + 本刊语境修法
 
 - **"换个地区重跑算贡献吗?"** → 仅数据更新不够;补方法或口径新意,否则选题判低。
-- **"题目太大,落不到可测对象"** → 把"……发展研究"收敛到一个具体的量/预测/分解目标。
+- **"题目太大,落不到可测对象"** → 把"……发展研究"收敛到一个具体的量/预测/分解/评估目标。
 - **"只是蹭数字经济/双碳热点?"** → 必须有对应的测度/数据/方法支撑,概念蹭热点而无可量化对象会被退。
 
 ## 校准锚点（除注明官网要求外，为本包经验归纳，未附统计依据）
@@ -102,7 +101,7 @@ description: Use when sharpening a topic for 《数量经济技术经济研究�
 
 ```
 【主线】政策效应评估 / 生产率效率 / 宏观预测 / IO-CGE / 技术评价 / 方法应用
-【核心对象】本文量/预测/分解的是 <…>
+【核心对象】本文量/预测/分解/评估的是 <…>
 【方法新意】<相对现成做法的差异>
 【数据口径】<来源 + 可获得性 + 可复现>
 【实践价值】规划 / 预测 / 产业 / 技术决策

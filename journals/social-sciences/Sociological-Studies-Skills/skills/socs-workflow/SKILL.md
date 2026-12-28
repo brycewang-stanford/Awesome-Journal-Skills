@@ -9,7 +9,7 @@ description: Use when deciding which socs-* sub-skill to invoke next, or when se
 
 这是路由器，不替代任何专用 skill。它告诉你**当前阶段该用哪个 socs-* skill**。
 
-默认假设：目标是社会学专业期刊《社会学研究》（中国社会科学院社会学研究所主办，双月刊）。该刊**定量与定性双传统并重**，共同门槛是**社会学问题意识 + 与社会学理论的实质对话**，而非干净因果识别。基础事实见 `resources/journal-profile.md`。
+默认假设：目标是社会学专业期刊《社会学研究》（中国社会科学院社会学研究所主办，双月刊）。该刊**定量与定性双传统并重**，近年也刊发不少理论与思想史论文，共同门槛是**社会学问题意识 + 与社会学理论的实质对话**，而非干净因果识别。基础事实见 `resources/journal-profile.md`。
 
 ## 触发时机
 
@@ -40,7 +40,7 @@ description: Use when deciding which socs-* sub-skill to invoke next, or when se
 1. `socs-fit-positioning` — 先判断是不是社会学问题，别把政策评估硬投
 2. `socs-problematic` — 立住社会学问题意识
 3. `socs-theory-dialogue` — 进入经典与当代社会学理论脉络
-4. `socs-quantitative` **或** `socs-qualitative` — 按路径做规范（可混合）
+4. `socs-quantitative` **或** `socs-qualitative` — 按路径做规范（可混合；没有经验材料的理论/思想史稿跳过第 4、5 步，直接进 `socs-concept-building`）
 5. `socs-mechanism-social-process` — 把证据翻译成社会过程
 6. `socs-concept-building` — 定性稿尤其要从材料提炼概念
 7. `socs-style` — 学理文风，去政策腔与技术腔
@@ -88,7 +88,7 @@ description: Use when deciding which socs-* sub-skill to invoke next, or when se
 
 ## 与本仓库其它期刊包的差异（关键再路由）
 
-- **跨学科大命题**（制度/文明/治理层面的原创理论）→ 转 social-sciences-in-china（《中国社会科学》）
+- **跨学科大命题**（制度/文明/治理层面的原创理论，且不落在社会学理论、概念或思想传统上）→ 转 social-sciences-in-china（《中国社会科学》）
 - **经济因果 + 政策评估**（干净识别、政策含义为落点）→ 转 economic-research（《经济研究》）或 china-industrial-economics（《中国工业经济》）
 - 《社会学研究》要的是**社会学问题意识 + 理论对话**，定量/定性都是证据手段，方法不是贡献本身
 

@@ -1,15 +1,15 @@
 ---
 name: jwe-heterogeneity
-description: "Use when a 《世界经济》 (The Journal of World Economy) manuscript's heterogeneity is thin (e.g. only east/central/west) — slicing instead by internationally-meaningful margins: exposure intensity, firm trade type, destination / partner country, and trade margins. Use after the main effect and channel are established."
+description: "Use when a 《世界经济》 (The Journal of World Economy) manuscript's heterogeneity is thin (e.g. only east/central/west) — slicing open-economy papers instead by internationally-meaningful margins: exposure intensity, firm trade type, destination / partner country, and trade margins. Domestic topics slice by dimensions tied to their own mechanism. Use after the main effect and channel are established."
 ---
 
 # 异质性分析（jwe-heterogeneity）
 
-> 《世界经济》（IWEP + 中国世界经济学会主办，月刊）偏好**国际经济学意义上的切分**：暴露度（进口渗透/出口依赖/GVC 联系/汇率敞口）、贸易类型（一般 vs 加工贸易）、贸易边际（扩展 vs 集约）、目的国/伙伴。东中西、国企民企这类通用维度在本刊价值有限——它们换到任何国内刊都成立，立不住本刊的开放属性。基础事实见 `resources/journal-profile.md`。
+> 《世界经济》（IWEP + 中国世界经济学会主办，月刊）中以开放经济立论的稿件，优先用**国际经济学意义上的切分**：暴露度（进口渗透/出口依赖/GVC 联系/汇率敞口）、贸易类型（一般 vs 加工贸易）、贸易边际（扩展 vs 集约）、目的国/伙伴。东中西、国企民企这类通用维度说明不了开放机制。国内题（本刊近年也大量刊出）按本文机制选维度，通用维度须有理论预期才用。基础事实见 `resources/journal-profile.md`。
 
 ## 触发时机
 
-- 异质性只切了东中西 / 国企民企，缺国际经济学意义的维度
+- 异质性只切了东中西 / 国企民企，与本文机制无关（开放经济题：缺国际经济学意义的维度）
 - 主效应 + 渠道已立，需要刻画"对谁更强"
 - 审稿人会问"效应在不同暴露 / 贸易类型间是否一致"
 
@@ -33,7 +33,7 @@ description: "Use when a 《世界经济》 (The Journal of World Economy) manus
 
 ## 自检清单
 
-- [ ] 至少一个维度是国际经济学专属（暴露 / 贸易类型 / GVC / 目的国）
+- [ ] 至少一个维度直接对应本文机制（开放经济题：暴露 / 贸易类型 / GVC / 目的国）
 - [ ] 每个切分有事前理论预期
 - [ ] 报告系数差异的统计检验（交互项 / 组间检验）
 - [ ] 异质性方向与主渠道自洽
@@ -41,14 +41,14 @@ description: "Use when a 《世界经济》 (The Journal of World Economy) manus
 
 ## 反模式
 
-- 只切东中西 / 大小企业等通用维度
+- 只切东中西 / 大小企业等通用维度，说不出与机制的关系
 - 切了一堆维度但无理论解释
 - 分样本显著差异不做组间检验
 - 异质性方向与机制矛盾却不解释
 
 ## 《世界经济》异质性审稿期待表
 
-本刊（IWEP + 中国世界经济学会主办的 CSSCI 来源期刊）要的异质性，是"国际经济学意义上的切分"——换到任何国内刊都成立的东中西、国企民企维度，在本刊立不住开放属性。下表把退修信号显性化。
+本刊（IWEP + 中国世界经济学会主办的 CSSCI 来源期刊）中以开放经济立论的稿件，异质性要做"国际经济学意义上的切分"。下表列出退修信号（经验归纳）；第一行只针对开放经济题，其余各行国内题同样适用。
 
 | 审稿期待 | 达标 | 退修/退稿信号 |
 |----------|------|----------------|
@@ -82,12 +82,12 @@ description: "Use when a 《世界经济》 (The Journal of World Economy) manus
 
 ## 校准锚点（除注明官网要求外，为本包经验归纳，未附统计依据）
 
-本刊实证论文的异质性多沿贸易类型、暴露度、企业生产率（Melitz 含义）、目的国/伙伴等国际经济学维度展开，并配交互项或组间检验佐证；每一维通常对应一条事前理论预期。具体维度选择与呈现规范以编辑部最新稿约为准。
+本刊开放经济类实证论文的异质性多沿贸易类型、暴露度、企业生产率（Melitz 含义）、目的国/伙伴等国际经济学维度展开，并配交互项或组间检验佐证；每一维通常对应一条事前理论预期。具体维度选择与呈现规范以编辑部最新稿约为准。
 
 ## 输出格式
 
 ```
-【维度】暴露度 / 贸易类型 / 企业 / 目的国 / 贸易边际 / GVC位置
+【维度】暴露度 / 贸易类型 / 企业 / 目的国 / 贸易边际 / GVC位置 | 国内题：<与机制对应的维度>
 【理论预期】<每维度一句>
 【差异检验】交互项□ 组间检验□
 【与渠道一致性】是 / 否 <说明>

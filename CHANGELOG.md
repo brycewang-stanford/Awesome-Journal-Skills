@@ -11,6 +11,13 @@ project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Added
 
+- **The matcher knows what 125 Chinese journals publish.** Their subject vocabularies come from 47,455
+  article titles read from the journals' issue lists, or from a public literature platform where a site
+  could not be read (`tools/site_topics.py`). On 625 held-out Chinese titles the true journal is in the
+  top 10 for 55.5%; on the packs' prose alone it was 27.7%. English results did not move by more than
+  0.5 points.
+- **近年选题 in 125 Chinese journal guides**: four to six subjects each journal has printed lately, counted
+  from titles, with examples, the source page, the years covered and the years missing.
 - **Submission requirements on the website.** The page of each of the 293 venues with a full pack now
   shows its fees, length limits, review mode, AI and preprint policy, required statements, template and
   portal, with the official source and the date it was checked. Items the venue does not state are
@@ -31,6 +38,10 @@ project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Fixed
 
+- **103 statements about what Chinese journals print** that their own titles contradict, such as
+  a listed subject that no recent title touches. The evidence is in the titles counted above.
+- 236 venues of the bundles have the discipline they belong to: the *American Economic Review* was
+  `social-science`, *Nature Communications* `communication`.
 - Install commands that name a folder (`marketplace add ./…`, `--plugin-dir ./…`) and commands that run
   `check_repro_package.py` use the paths of the `journals/` layout and of an installed pack.
 - Links from one pack to another work after an install: they point to GitHub.

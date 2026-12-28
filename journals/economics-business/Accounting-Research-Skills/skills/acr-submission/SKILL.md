@@ -46,11 +46,11 @@ description: Use for the pre-submission preflight to 《会计研究》 (Account
 
 ## 提交前内容复核（调用其它 skill）
 
-- [ ] 落点是会计议题而非金融机理（`acr-fit-positioning`）
+- [ ] 落点是会计信息，或公司治理与财务行为，且贡献讲得清（`acr-fit-positioning`）
 - [ ] 会计度量构造透明可复现（`acr-measurement`）
 - [ ] 制度/准则背景准确、时点无误（`acr-institutional-standards`）
 - [ ] 识别策略立得住（`acr-identification`）
-- [ ] 机制落到信息渠道（`acr-mechanism`）
+- [ ] 机制与落点一致并直接检验（会计信息线：信息渠道）（`acr-mechanism`）
 - [ ] 贡献兼顾理论与准则/监管实务（`acr-implications`）
 
 ## 反模式

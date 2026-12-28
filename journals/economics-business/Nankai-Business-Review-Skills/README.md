@@ -13,7 +13,7 @@ English | [简体中文](README.zh-CN.md)
 
 Agent skill stack for manuscripts targeted at **《南开管理评论》 (Nankai Business Review, NBR)** — a Chinese business-school journal, sponsored by Nankai University (Business School) and supervised by the Ministry of Education (founded 1998; ISSN 1008-3448; CN 12-1288/F).
 
-This repository is opinionated. It is **not** a generic management-writing toolbox, and it is **not** an econometric-identification stack. It is an **NBR-specific** stack built around the journal's defining bar: **theory contribution + China context + measurement rigor**, delivered through survey-SEM, experiments, or multi-case / grounded-theory methods.
+This repository is opinionated. It is **not** a generic management-writing toolbox, and it is **not** an econometric-identification stack. It is an **NBR-specific** stack built around the journal's defining bar: **theory contribution + China context + measurement rigor**, delivered mainly through survey-SEM, experiments, or multi-case / grounded-theory methods.
 
 Verified journal facts live in [`resources/journal-profile.md`](resources/journal-profile.md) with source links.
 
@@ -25,11 +25,11 @@ NBR imposes constraints that differ from economics / macro-policy journals (经�
 
 | Constraint | Nankai Business Review | Implication |
 |------------|------------------------|-------------|
-| Discipline | Theory-building management (OB / strategy / HRM / marketing / governance) | Macro policy-evaluation framing is off-fit |
+| Discipline | Theory-building management (OB / strategy / HRM / marketing / governance); firm-level audit, earnings and disclosure studies also appear | Macro policy-evaluation framing is off-fit |
 | Contribution | Concept / proposition / framework that advances a management theory | "Regression is significant" is not a contribution |
 | Hypotheses | Each backed by a theoretical mechanism | "We expect a positive relationship" gets desk-rejected |
 | Measurement | Reliability (α, CR) + validity (convergent/discriminant, AVE) + CMV test | Borrowed scales with no psychometrics fail review |
-| Method | Survey-SEM / experiment / multi-case — serves the theory | Causal-identification cleanliness is not the bar |
+| Method | Survey-SEM / experiment / multi-case, or firm-level archival data — serves the theory | Causal-identification cleanliness is not the bar |
 | China context | Context must enter the theory | A China sample is not contextualization |
 | Abstract | Bilingual title/abstract; 3–6 keywords (abstract length not set by the official guide — ~300 chars is the usual practice) | Lead with the proposition, not background |
 

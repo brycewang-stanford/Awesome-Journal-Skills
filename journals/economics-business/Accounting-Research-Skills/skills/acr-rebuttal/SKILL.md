@@ -1,6 +1,6 @@
 ---
 name: acr-rebuttal
-description: Use when responding to 《会计研究》 (Accounting Research) reviewer reports / an R&R — drafting a point-by-point response letter and 修改说明 that addresses accounting-measure construction, institutional/standard accuracy, identification, and information-mechanism concerns, while keeping the revision anonymous. Use only after the manuscript itself has been revised.
+description: Use when responding to 《会计研究》 (Accounting Research) reviewer reports / an R&R — drafting a point-by-point response letter and 修改说明 that addresses accounting-measure construction, institutional/standard accuracy, identification, and mechanism concerns, while keeping the revision anonymous. Use only after the manuscript itself has been revised.
 ---
 
 # 外审回复 / R&R（acr-rebuttal）
@@ -20,10 +20,10 @@ description: Use when responding to 《会计研究》 (Accounting Research) rev
 | 意见类型 | 应对要点 |
 |----------|----------|
 | 度量不规范/不可复现 | 补充模型、估计粒度、样本与缩尾说明；加替代度量复现（`acr-measurement`） |
-| 落点像公司金融 | 强化信息机制主线、改/加会计信息因变量（`acr-fit-positioning` / `acr-mechanism`） |
+| 落点像公司金融 | 会计信息题：强化信息机制主线、改/加会计信息因变量；治理与财务行为题：讲清对会计、治理或财务研究的贡献，不必硬换因变量（`acr-fit-positioning` / `acr-mechanism`） |
 | 制度背景/准则有误 | 核实条款、文号、施行时点并更正，附官方出处（`acr-institutional-standards`） |
 | 内生性/识别不足 | 补准则外生变更 DID、PSM、安慰剂、平行趋势（`acr-identification`） |
-| 机制是定价而非信息 | 直接测信息中介变量，做理论一致的横截面切分（`acr-mechanism`） |
+| 机制没测、只报定价后果 | 直接测渠道中介变量（会计信息题：信息变量），做理论一致的横截面切分（`acr-mechanism`） |
 | 稳健性不够 | 替代度量、制度/治理控制、敏感性（`acr-robustness`） |
 | 贡献只有"丰富文献" | 重写理论贡献 + 具体准则/监管启示（`acr-implications`） |
 
@@ -72,7 +72,7 @@ description: Use when responding to 《会计研究》 (Accounting Research) rev
 
 ## 微型走查：回应"落点像公司金融"（数字示意）
 
-虚构稿《数字化转型与信息披露质量》收到外审三条意见，逐条走查（示意）：意见 A（落点像融资约束）——把因变量从"融资约束指数"改为"年报披露质量指数"，主系数 0.052（t≈2.6），强化信息机制主线（见修订稿第 8 页表 3）；意见 B（DA 不可复现）——补修正 Jones 分年×分行业、≥15 观测门槛、1% 缩尾说明，新增真实盈余管理替代度量（结论一致，第 11 页表 5）；意见 C（准则文号有误）——核实更正并附财政部官方文号与施行日（第 4 页脚注②）。匿名核查：自引改第三人称占位、文件属性已清。
+虚构稿《数字化转型与信息披露质量》收到外审三条意见，逐条走查（示意）：意见 A（题为信息披露质量，因变量却是融资约束，题文不符）——把因变量从"融资约束指数"改为"年报披露质量指数"，主系数 0.052（t≈2.6），强化信息机制主线（见修订稿第 8 页表 3）；意见 B（DA 不可复现）——补修正 Jones 分年×分行业、≥15 观测门槛、1% 缩尾说明，新增真实盈余管理替代度量（结论一致，第 11 页表 5）；意见 C（准则文号有误）——核实更正并附财政部官方文号与施行日（第 4 页脚注②）。匿名核查：自引改第三人称占位、文件属性已清。
 
 > 上述系数为演示回应方式的示意值，非真实结果。
 

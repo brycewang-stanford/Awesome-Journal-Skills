@@ -15,7 +15,7 @@ Agent skill stack for manuscripts targeted at **《社会学研究》 (Sociologi
 
 This repository is opinionated. It is **not** a generic empirical-methods toolbox. It is a **Sociological-Studies-specific** stack built around the journal's defining bar: **a sociological problematic in dialogue with sociological theory — over clean-causal-identification or policy evaluation.**
 
-The journal accepts **both** quantitative survey analysis (CGSS / CFPS / CLDS) **and** qualitative fieldwork (ethnography / interview / extended case / grounded theory). This stack supports both traditions and refuses to collapse sociology into econometrics.
+The journal accepts **both** quantitative survey analysis (CGSS / CFPS / CLDS) **and** qualitative fieldwork (ethnography / interview / extended case / grounded theory). It also prints a good number of papers on sociological theory and the history of social thought (by title keywords, 71 of 387 titles from 2020–2026 fall under theory, indigenous concepts and the history of thought, a few ethnographies among them); for those, use the fit, theory-dialogue, concept-building and style skills, since the pack has no separate skill for them. This stack supports both empirical traditions and refuses to collapse sociology into econometrics.
 
 Verified journal facts live in [`resources/journal-profile.md`](resources/journal-profile.md) with source links.
 
@@ -29,7 +29,7 @@ Verified journal facts live in [`resources/journal-profile.md`](resources/journa
 |------------|----------------------|-------------|
 | Problem | 社会学问题意识 (mechanism / structure) | "X causes Y" policy framing reads as off-discipline |
 | Theory | Dialogue with classic & contemporary sociology | Verifying imported theory ≠ contribution |
-| Method | Dual tradition: quantitative + qualitative | Both welcomed; each must be done to craft standard |
+| Method | Dual tradition: quantitative + qualitative; theory and history-of-thought papers also appear | Each must be done to craft standard |
 | Quant goal | Coefficient → social process | Identification arms race is not the point |
 | Qual goal | Material richness + concept building | Story retelling without concepts is rejected |
 | Abstract | ≤ 200 Chinese characters; 3–5 keywords | Lead with the problematic, not background |

@@ -74,7 +74,7 @@
     {
       "name": "accounting-research-skills",
       "source": "./journals/economics-business/Accounting-Research-Skills",
-      "description": "Thirteen-skill bundle covering the 《会计研究》 manuscript lifecycle: workflow router, accounting-vs-finance fit positioning, topic selection, literature review, institutional/standards background, accounting measurement, quasi-experimental identification, information mechanism, robustness, tables/figures, standard-setter/regulator implications, submission preflight, and rebuttal.",
+      "description": "Thirteen-skill bundle covering the 《会计研究》 manuscript lifecycle: workflow router, fit positioning, topic selection, literature review, institutional/standards background, accounting measurement, quasi-experimental identification, information mechanism, robustness, tables/figures, standard-setter/regulator implications, submission preflight, and rebuttal.",
       "version": "1.4.0",
       "category": "academic"
     },
@@ -1376,7 +1376,7 @@
     {
       "name": "journal-of-quantitative-and-technological-economics-skills",
       "source": "./journals/economics-business/Journal-of-Quantitative-and-Technological-Economics-Skills",
-      "description": "Thirteen-skill bundle covering the 《数量经济技术经济研究》 manuscript lifecycle: workflow router, fit positioning (measurement/forecasting vs causal), topic selection, literature review, productivity/efficiency measurement, time-series & macro-econometric methods, out-of-sample forecasting evaluation, input-output / CGE / structural decomposition, measurement & parameter sensitivity, quantitative tables/figures, planning/forecasting/industry implications, submission preflight, and rebuttal.",
+      "description": "Thirteen-skill bundle covering the 《数量经济技术经济研究》 manuscript lifecycle: workflow router, fit positioning, topic selection, literature review, productivity/efficiency measurement, time-series & macro-econometric methods, out-of-sample forecasting evaluation, input-output / CGE / structural decomposition, measurement & parameter sensitivity, quantitative tables/figures, planning/forecasting/industry implications, submission preflight, and rebuttal.",
       "version": "1.4.0",
       "category": "academic"
     },
@@ -1439,7 +1439,7 @@
     {
       "name": "journal-of-world-economy-skills",
       "source": "./journals/economics-business/Journal-of-World-Economy-Skills",
-      "description": "Twelve-skill bundle covering the 《世界经济》 manuscript lifecycle: workflow router, open-economy fit positioning, international causal topic, international-literature dialogue, customs / cross-country / GVC data sources, external-shock + shift-share / gravity identification, transmission channels, heterogeneity, tables and figures, opening-up policy implications, submission preflight, and rebuttal.",
+      "description": "Twelve-skill bundle covering the 《世界经济》 manuscript lifecycle: workflow router, open-economy and domestic fit positioning, causal topic, international-literature dialogue, customs / cross-country / GVC data sources, external-shock + shift-share / gravity identification, transmission channels, heterogeneity, tables and figures, opening-up policy implications, submission preflight, and rebuttal.",
       "version": "1.4.0",
       "category": "academic"
     },

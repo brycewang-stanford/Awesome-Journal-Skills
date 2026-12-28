@@ -1,6 +1,6 @@
 ---
 name: jqte-implications
-description: Use when writing the policy / practice implications of a 《数量经济技术经济研究》 (JQTE) manuscript — translating measurement, forecasting, or decomposition results into concrete guidance for planning, forecasting, industrial, or technology decisions. JQTE expects a substantive policy section (≥ 1200 characters in the style sheet, ≥ 1000 in the submission guide; pure-method papers exempt) grounded in the paper's own quantitative findings.
+description: Use when writing the policy / practice implications of a 《数量经济技术经济研究》 (JQTE) manuscript — translating effect-evaluation, measurement, forecasting, or decomposition results into concrete guidance for planning, forecasting, industrial, or technology decisions. JQTE expects a substantive policy section (≥ 1200 characters in the style sheet, ≥ 1000 in the submission guide; pure-method papers exempt) grounded in the paper's own quantitative findings.
 ---
 
 # 实践含义（jqte-implications）
@@ -8,7 +8,7 @@ description: Use when writing the policy / practice implications of a 《数量�
 ## 触发时机
 
 - 文末政策含义空泛、像口号，或不足篇幅要求
-- 含义与本文的测度/预测/分解结果脱节
+- 含义与本文的评估/测度/预测/分解结果脱节
 - 不确定纯方法类是否要写政策建议
 
 ## 本刊要求与定位
@@ -17,10 +17,11 @@ description: Use when writing the policy / practice implications of a 《数量�
 - 含义要落到本刊读者关心的决策面：**规划、预测、产业、技术**，而非泛泛"应予重视"。
 - 关键：**每条建议都由本文的量化结果支撑**，不是脱离结果的常识喊话。
 
-## 四类落点（按贡献类型取用）
+## 五类落点（按贡献类型取用）
 
 | 贡献类型 | 含义落点 |
 |----------|----------|
+| 政策/技术冲击的效应评估 | 效应量级多大、在哪些地区/企业/人群成立，据此说明推广或调整的条件 |
 | 生产率/效率测度 | 哪些行业/地区效率低、改进空间多大、技术 vs 配置效率谁是短板 |
 | 预测 | 对景气/指标走势的判断，对监测与逆周期/规划时点的提示 |
 | IO/CGE/SDA | 结构调整的杠杆部门、政策情景的量化得失、关键弹性下的稳健建议 |
@@ -92,7 +93,7 @@ description: Use when writing the policy / practice implications of a 《数量�
 ## 输出格式
 
 ```
-【贡献类型】测度 / 预测 / IO-CGE / 技术评价
+【贡献类型】效应评估 / 测度 / 预测 / IO-CGE / 技术评价
 【篇幅】<字数>（达标 □ / 纯方法类豁免 □）
 【结果支撑度】每条由结果支撑 □ / 有脱节 <处>
 【落点】规划 / 预测 / 产业 / 技术决策

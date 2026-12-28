@@ -13,7 +13,7 @@ English | [简体中文](README.zh-CN.md)
 
 Agent skill stack for manuscripts targeted at **《会计研究》 (Accounting Research)** — the flagship journal of the Accounting Society of China (中国会计学会), a CSSCI source journal, and an NSFC management-science Class-A journal (monthly; founded 1980; ISSN 1003-2886; CN 11-1078/F).
 
-This repository is opinionated. It is **not** a generic empirical-finance toolbox. It is an **Accounting-Research-specific** stack built around one kind of paper: **archival capital-market empirics with accurate institutional / standard-setting detail and an information mechanism — distinguished from generic corporate finance.** That focus is this pack's choice: the official guide accepts empirical and normative research alike and encourages normative papers.
+This repository is opinionated. It is **not** a generic empirical-finance toolbox. It is an **Accounting-Research-specific** stack built around one kind of paper: **archival capital-market empirics with accurate institutional / standard-setting detail and an information mechanism.** That focus is this pack's choice: the official guide accepts empirical and normative research alike and encourages normative papers, and the journal also prints many papers on corporate governance and financial behaviour (innovation, investment, financing), with more than half of the 383 titles of 2023–2026 containing none of the words accounting, audit, disclosure, earnings, information, analyst, finance (财务), annual report or ESG.
 
 Verified journal facts live in [`resources/journal-profile.md`](resources/journal-profile.md) with source links.
 
@@ -25,11 +25,11 @@ Verified journal facts live in [`resources/journal-profile.md`](resources/journa
 
 | Constraint | Accounting Research | Implication |
 |------------|---------------------|-------------|
-| Landing point | Accounting info / disclosure / audit / standards | A finance-mechanism story is off-fit — re-route |
+| Landing point | Accounting info / disclosure / audit / standards, or corporate governance and financial behaviour | A paper with no accounting, governance or financial-management contribution is off-fit |
 | Institutional detail | Standard clauses + effective dates must be exact | Vague "policy background" reads as careless |
 | Measurement | Accounting measures built transparently | Off-the-shelf proxy with no construction = reject risk |
 | Identification | Exogenous standard / regulatory change preferred | Plain OLS rarely survives review |
-| Mechanism | Information channel (asymmetry / disclosure / EM) | A pure pricing channel belongs in a finance journal |
+| Mechanism | Information channel (asymmetry / disclosure / EM); agency, incentive or financing channel for governance papers | Measure the channel directly; a price effect alone is not a mechanism |
 | Contribution | Theory **and** standard-setter / regulator practice | "Enriches the literature" is not enough |
 | Notes | Footnotes (当页下注), per-page numbering ①②… | Endnotes / in-text-only citations off-style |
 | References | 著者—出版年制; Chinese then foreign | Numbered [1][2] style off-style |
@@ -41,13 +41,13 @@ Verified journal facts live in [`resources/journal-profile.md`](resources/journa
 | Skill | Role |
 |-------|------|
 | `acr-workflow` | Router — which skill next |
-| `acr-fit-positioning` | Accounting issue or finance mechanism? Re-route if finance |
+| `acr-fit-positioning` | Accounting information, governance / financial behaviour, or pure finance? Re-route only the last |
 | `acr-topic-selection` | Frame an accounting contribution, not a generic effect |
 | `acr-literature-review` | Enter the accounting lineage (earnings quality / audit / disclosure) |
 | `acr-institutional-standards` | Accurate standards / regulation: clauses, effective dates |
 | `acr-measurement` | Discretionary accruals (modified Jones), conservatism (C-Score), disclosure indices |
 | `acr-identification` | Exogenous standard / regulatory change (event study / DID) / PSM / Heckman |
-| `acr-mechanism` | Information mechanism: cut asymmetry, raise disclosure, constrain EM |
+| `acr-mechanism` | Information mechanism: cut asymmetry, raise disclosure, constrain EM; agency / financing channels for governance papers |
 | `acr-robustness` | Replace measures, control governance / institutional vars, placebo |
 | `acr-tables-figures` | Economic-magnitude interpretation |
 | `acr-implications` | Implications for standards / regulators / practice |

@@ -5,7 +5,7 @@ description: Use when the identification strategy is the bottleneck for a 《世
 
 # 开放经济识别策略（jwe-identification）
 
-> 在《世界经济》（IWEP + 中国世界经济学会主办，月刊），识别策略的外生变动最好锚在**国际/制度性冲击**上（关税战、入世、汇改、外资负面清单、全球需求冲击），而非国内政策的副产品——这是本刊区别于综合性/金融类期刊的识别口味。shift-share 与引力-PPML 是本刊高频设计，其现代推断批评（GPSS/BHJ/AKM）也须在文中回应。基础事实见 `resources/journal-profile.md`。
+> 在《世界经济》（IWEP + 中国世界经济学会主办，月刊），以开放经济立论的稿件，外生变动最好锚在**国际/制度性冲击**上（关税战、入世、汇改、外资负面清单、全球需求冲击），而非国内政策的副产品；国内题近年也大量刊出，不少以国内改革或试点作准自然实验，同样要论证外生性（方法见分支 A）。shift-share 与引力-PPML 是开放经济题的常用设计，其现代推断批评（GPSS/BHJ/AKM）也须在文中回应。基础事实见 `resources/journal-profile.md`。
 
 ## 触发时机
 
@@ -25,7 +25,7 @@ description: Use when the identification strategy is the bottleneck for a 《世
 ## 分支路径
 
 ### 分支 A：外部冲击 DID / event-study
-- 冲击是否真外生于个体（关税由贸易伙伴决定 / 政策非内生于被处理者）？
+- 冲击是否真外生于个体（关税由贸易伙伴决定 / 国内政策非内生于被处理者）？
 - staggered 处理 → 用 Goodman-Bacon 分解 + Callaway-Sant'Anna / Sun-Abraham，别裸用 TWFE
 - 平行趋势：事件研究图必画；安慰剂（随机处理时点 / 对象）
 - 预期效应：被处理者是否提前响应（前置项）
@@ -51,7 +51,7 @@ description: Use when the identification strategy is the bottleneck for a 《世
 ## 执行桥（StatsPAI / Stata MCP）
 
 把设计**跑出来并审计**，而不是只做描述。完整映射见
-[`execution-with-mcp`](../../resources/shared/empirical-methods/execution-with-mcp.md)。《世界经济》是国际经济实证刊，跨国/企业面板；强调识别与聚类。
+[`execution-with-mcp`](../../resources/shared/empirical-methods/execution-with-mcp.md)。《世界经济》侧重世界经济，也刊大量国内题，实证稿常用跨国或企业面板；强调识别与聚类。
 
 - `detect_design` → `recommend` → 用 `as_handle=true` 拟合 → `audit_result` 列出尚欠的检查。
 - **观察性因果：**交错 DID（`callaway_santanna` / `sun_abraham` + `bacon_decomposition` +
@@ -80,11 +80,11 @@ description: Use when the identification strategy is the bottleneck for a 《世
 
 ## 《世界经济》识别审稿期待表
 
-本刊（IWEP + 中国世界经济学会主办的 CSSCI 来源期刊）的识别口味，是外生变动锚在国际/制度性冲击上、并通过现代推断检验。下表把退修信号显性化。
+本刊（IWEP + 中国世界经济学会主办的 CSSCI 来源期刊）的稿件，外生变动要说得清来源、并通过现代推断检验；开放经济题最好锚在国际/制度性冲击上。下表把退修信号显性化。
 
 | 审稿期待 | 达标 | 退修/退稿信号 |
 |----------|------|----------------|
-| 外生性锚国际冲击 | 关税战/入世/汇改/负面清单作准实验 | 外生性靠"我们认为"，OLS+控制 |
+| 外生性有明确来源 | 开放经济题用关税战/入世/汇改/负面清单，国内题用改革/试点作准实验 | 外生性靠"我们认为"，OLS+控制 |
 | staggered DID 现代化 | Goodman-Bacon 分解 + CS/Sun-Abraham | 裸用 TWFE 不谈异质性处理偏误 |
 | shift-share 现代推断 | 份额外生+Rotemberg 权重+exposure-robust SE | 当普通 IV 用，常规聚类 |
 | 引力用 PPML | PPML+多边阻力 FE+零贸易保留 | OLS-log 丢零贸易 |
@@ -113,12 +113,12 @@ description: Use when the identification strategy is the bottleneck for a 《世
 
 ## 校准锚点（除注明官网要求外，为本包经验归纳，未附统计依据）
 
-本刊识别类论文多以国际/制度性冲击为准实验，配事件研究图、安慰剂与现代 shift-share/引力推断；裸 TWFE 与 OLS-log 引力较难通过审稿。具体识别规范与推断要求以编辑部最新稿约及审稿惯例为准。
+本刊开放经济类论文多以国际/制度性冲击为准实验，国内题有不少以国内政策改革或试点为准实验（据标题）；两类都宜配事件研究图、安慰剂与现代 shift-share/引力推断；裸 TWFE 与 OLS-log 引力较难通过审稿。具体识别规范与推断要求以编辑部最新稿约及审稿惯例为准。
 
 ## 输出格式
 
 ```
-【识别策略】外部冲击DID / shift-share / 引力PPML / IV / 结构
+【识别策略】外部冲击DID / 国内政策DID / shift-share / 引力PPML / IV / 结构
 【外生性论证】制度□ 理论□ 安慰剂□
 【shift-share 推断】份额外生□ Rotemberg□ exposure-robust SE□
 【已完成检验】[平行趋势, 安慰剂, 弱工具, ...]

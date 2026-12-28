@@ -30,7 +30,7 @@ from gen_catalog import EXTERNAL_PACKS, REPO, SELECTION, label, load, order
 from sections import SECTIONS
 from site_rules import TEXT as RULE_TEXT, Rules, load_chinese, load_rules, prose
 from skill_labels import LABELS
-from venue_lib import ROOT, h1_display_name, name_key
+from venue_lib import RECENT_SUBJECTS_RE, ROOT, h1_display_name, name_key
 
 SITE = "https://brycewang-stanford.github.io/Awesome-Journal-Skills/"
 # Proves to Google Search Console that the site is ours; public by design. Removing it ends access.
@@ -384,10 +384,20 @@ def guide_body(row: dict, lang: str, venues: dict[str, dict[str, dict]]) -> str:
         kept = [(h, for_people(link_venues(x, known, row["venue_id"]))) for h, x in parts(body) if h not in AGENT_ONLY]
     else:
         source, heading, text = introduction(row, lang)
-        kept = [(heading, text)]
+        kept = [(heading, text), *recent_subjects(row, lang)]
     if lang == "en":
         kept = [(h, x if chinese(x) else x.replace("待核实", "待核实 (unverified)")) for h, x in kept]
     return "\n".join(f"<h2>{inline(h, source)}</h2>\n{markdown(x, source)}" for h, x in kept if x.strip())
+
+
+def recent_subjects(row: dict, lang: str) -> list[tuple[str, str]]:
+    """What the journal has lately printed, which a pack keeps in the skill that judges the topic."""
+    for path in sorted((ROOT / row["pack_dir"] / "skills").glob("*/SKILL.md")):
+        found = RECENT_SUBJECTS_RE.search(path.read_text(encoding="utf-8"))
+        if found and chinese(found[0]) == (lang == "zh"):
+            heading, _, text = found[0].partition("\n")
+            return [(heading.removeprefix("## "), text)]
+    return []
 
 
 def chinese(text: str) -> bool:

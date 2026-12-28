@@ -46,7 +46,7 @@ description: Use when constructing or auditing accounting measures for 《会计
 - [ ] 符号与方向解释明确（值大代表什么）
 - [ ] 主度量 + 至少一个替代度量（为稳健性铺路）
 - [ ] 自建指数有编码手册与编码一致性
-- [ ] 度量与会计议题、信息机制对得上
+- [ ] 度量与议题、机制对得上（治理与财务行为题的创新、投资、融资等指标同样写清构造）
 
 ## 反模式
 
@@ -88,6 +88,6 @@ description: Use when constructing or auditing accounting measures for 《会计
 【构造透明度】模型□ 粒度□ 样本□ 缩尾□ 方向□
 【替代度量】<≥1 个，用于稳健性>
 【自建指数】编码手册□ 一致性(Kappa)□（如适用）
-【与机制对齐】<度量↔信息机制>
+【与机制对齐】<度量↔机制>
 【下一步】acr-identification
 ```

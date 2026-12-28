@@ -43,10 +43,10 @@ description: Use for the pre-submission preflight to 《世界经济》 (The Jou
 
 ## 提交前内容复核（调用其它 skill）
 
-- [ ] 开放维度立得住（`jwe-fit-positioning`）
+- [ ] 立论方式已定：开放经济题的开放维度立得住，国内题没有硬贴国际标签（`jwe-fit-positioning`）
 - [ ] 识别（含 shift-share 推断）站得住（`jwe-identification`）
 - [ ] 传导渠道讲清（`jwe-transmission-channel`）
-- [ ] 政策落在开放政策层（`jwe-policy-implication`）
+- [ ] 政策落在具体政策上（开放经济题：开放政策层）（`jwe-policy-implication`）
 
 ## 反模式
 

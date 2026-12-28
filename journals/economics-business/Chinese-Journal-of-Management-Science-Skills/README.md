@@ -13,7 +13,7 @@ English | [简体中文](README.zh-CN.md)
 
 Agent skill stack for manuscripts targeted at **《中国管理科学》 (Chinese Journal of Management Science)** — the applied quantitative-management journal founded by mathematician **Hua Luogeng in December 1984** (originally 《优选与管理科学》, renamed in 1993, monthly since 2014), supervised by the **Chinese Academy of Sciences** and co-sponsored by the Society of Optimization, Overall Planning and Economic Mathematics together with the CAS Institutes of Science and Development (ISSN 1003-207X, CN 11-2835/G3).
 
-This repository is opinionated. It is **not** a generic "Chinese management journal" toolbox, and it is emphatically not a theorem-proving stack. CJMS descends from Hua Luogeng's mission of putting quantitative methods to work in the real economy: it publishes **applied modeling with computational and empirical validation** — a real management setting turned into a model, solved, computed, tested against benchmarks, and translated into managerial insight. The stack therefore routes by the journal's three live strands (optimization modeling / data-driven forecasting / financial-engineering empirics), enforces the 12-page limit and the equation-editor discipline the editorial office actually checks, and screens out the classic mismatch: theorem-heavy papers that belong at 《管理科学学报》 and regression-plus-policy narratives that belong at 《管理世界》.
+This repository is opinionated. It is **not** a generic "Chinese management journal" toolbox, and it is emphatically not a theorem-proving stack. CJMS descends from Hua Luogeng's mission of putting quantitative methods to work in the real economy: it publishes **applied modeling with computational and empirical validation** — a real management setting turned into a model, solved, computed, tested against benchmarks, and translated into managerial insight. The stack therefore routes by the journal's three live strands (optimization modeling / data-driven forecasting / financial-engineering empirics), enforces the 12-page limit and the equation-editor discipline the editorial office actually checks, and flags two classic mismatches: theorem-heavy papers that belong at 《管理科学学报》, and regression-plus-policy narratives with no decision problem, which should be compared with 《管理世界》 first (CJMS does print firm-level econometric papers, but they are a minority).
 
 > Durable norms only. Editors, fees, portal behavior and templates change — always verify on the official pages at **www.zgglkx.com** (submission rules in this pack checked 2026-12-27; see [`resources/official-source-map.md`](resources/official-source-map.md)).
 
@@ -26,7 +26,7 @@ CJMS's constraints differ in kind from both its mathematical sibling and the emp
 | Constraint | 《中国管理科学》 (CJMS) | Implication |
 |------------|--------------------------|-------------|
 | Mission | Applied modeling in real management settings (Hua Luogeng tradition) | "Textbook model + Chinese background" fails; the setting must shape the model |
-| Deliverable | Model + algorithm/method + calibrated computation or real-data test | Pure regressions and pure theorems are both off-strand |
+| Deliverable | Model + algorithm/method + calibrated computation or real-data test | Pure theorems are off-strand; firm-level regression papers are printed too, but as a minority |
 | Strands | Optimization / forecasting / financial engineering side by side | Advice must branch by strand; validation bars differ |
 | Length | Papers capped at 12 pages (official guide; what counts is not stated) | Exhibit density is a design constraint, not an afterthought |
 | Style | Prescribed section order, CLC number, equation-editor formulas; no official abstract length | Papers not revised to the official writing guidance may be published late |
@@ -134,9 +134,9 @@ cjms-rebuttal
 | Sponsor | CAS + SCOPE society | NSFC Management Science Dept. + Tianjin Univ. | Systems Engineering Society of China | Development Research Center of the State Council |
 | Deliverable | Applied model + computation/empirics | Model + proofs + algorithm | Systems methodology + engineering application | Empirics, cases, policy |
 | Yardstick | Does the method work on the real setting? | Mathematical rigor of the method | Systems-engineering contribution | Empirical/policy contribution |
-| Fatal misfit | Pure regression, pure theorem | Application without provable properties | Single-firm business problem | Model without economic narrative |
+| Fatal misfit | Pure theorem (firm-level econometric papers are printed, but as a minority) | Application without provable properties | Single-firm business problem | Model without economic narrative |
 
-If your paper's payoff is a theorem, go one door over to JMSC; if it is a regression coefficient with policy talk, go to 管理世界; if it is a working method that changes a real decision, CJMS is the target.
+If your paper's payoff is a theorem, go one door over to JMSC; if it is a regression coefficient with policy talk, compare 管理世界 first (CJMS prints a minority of such firm-level papers); if it is a working method that changes a real decision, CJMS is the target.
 
 ---
 

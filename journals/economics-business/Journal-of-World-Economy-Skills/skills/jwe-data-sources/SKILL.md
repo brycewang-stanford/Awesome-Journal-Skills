@@ -1,19 +1,19 @@
 ---
 name: jwe-data-sources
-description: Use when choosing or defending the data behind a 《世界经济》 (The Journal of World Economy) manuscript — customs micro data (firm-product-destination), cross-country panels, and GVC / input-output decomposition (KWW value-added, ADB / WIOD MRIO). Steers away from generic provincial panels toward internationally-credible sources.
+description: Use when choosing or defending the data behind a 《世界经济》 (The Journal of World Economy) manuscript — customs micro data (firm-product-destination), cross-country panels, and GVC / input-output decomposition (KWW value-added, ADB / WIOD MRIO). Steers open-economy papers away from generic provincial panels toward internationally-credible sources; domestic topics may use domestic data that match the question.
 ---
 
 # 国际经济数据来源（jwe-data-sources）
 
-> 《世界经济》（中国世界经济学会 + 中国社会科学院世界经济与政治研究所 IWEP 主办，1978 年创刊，月刊）是国际经济学/开放宏观专业期刊。**数据的"国际属性"**要先核对：换成《经济研究》/《金融研究》，一套省级或上市公司面板即可成稿；在本刊，数据本身必须带贸易/跨境/GVC 维度，否则"开放经济"立不住。基础事实见 `resources/journal-profile.md`，来源见 `resources/official-source-map.md`。
+> 《世界经济》（中国世界经济学会 + 中国社会科学院世界经济与政治研究所 IWEP 主办，1978 年创刊，月刊）侧重世界经济。以开放经济立论的稿件，**数据的"国际属性"**要先核对：数据本身须带贸易/跨境/GVC 维度，否则"开放经济"立不住。本刊近年也刊出大量国内题，这类稿件用与问题匹配的国内微观或宏观数据即可，下文的国际属性要求不适用。基础事实见 `resources/journal-profile.md`，来源见 `resources/official-source-map.md`。
 
 ## 触发时机
 
-- 数据只是一般省级 / 上市公司面板，不像国际经济研究
+- 以开放经济立论，数据却只是一般省级 / 上市公司面板
 - 想做贸易 / GVC / 汇率题但不确定用哪套数据
 - 审稿人可能质疑"数据是否匹配开放经济问题"
 
-## 三类主力数据（对口本刊）
+## 三类主力数据（开放经济题）
 
 ### 1. 海关 / 贸易微观（firm-product-destination）
 - 中国海关进出口数据库（企业-HS 产品-目的国-年/月），可分**扩展 vs 集约边际**、单价（质量代理）、加成率
@@ -43,7 +43,7 @@ description: Use when choosing or defending the data behind a 《世界经济》
 
 ## 自检清单
 
-- [ ] 数据带明确国际属性（贸易 / 跨境 / GVC）
+- [ ] 数据与问题匹配；开放经济题的数据带明确国际属性（贸易 / 跨境 / GVC）
 - [ ] 海关库匹配方法与样本清洗写清
 - [ ] GVC 用了具体分解法（KWW）+ 具体 MRIO（WIOD/ADB/OECD）
 - [ ] 跨国面板交代样本国、年份、缺失处理
@@ -59,7 +59,7 @@ description: Use when choosing or defending the data behind a 《世界经济》
 
 ## 《世界经济》数据审稿期待表
 
-本刊（IWEP + 中国世界经济学会主办的 CSSCI 来源期刊）的稿件，数据要有"国际属性"。下表把退修信号显性化。
+本刊（IWEP + 中国世界经济学会主办的 CSSCI 来源期刊）中以开放经济立论的稿件，数据要有"国际属性"。下表列出这类稿件的退修信号（经验归纳）。
 
 | 审稿期待 | 达标 | 退修/退稿信号 |
 |----------|------|----------------|
@@ -96,7 +96,7 @@ description: Use when choosing or defending the data behind a 《世界经济》
 ## 输出格式
 
 ```
-【数据类型】海关微观 / 跨国面板 / GVC-MRIO | 一般国内（需升级）
+【数据类型】海关微观 / 跨国面板 / GVC-MRIO | 一般国内（开放经济题需升级；国内题说明与问题匹配）
 【匹配/清洗】<方法> | 待补
 【GVC 分解】KWW + WIOD/ADB/OECD | 仅叙事
 【暴露度构造】<进口渗透/出口依赖/GVC联系>

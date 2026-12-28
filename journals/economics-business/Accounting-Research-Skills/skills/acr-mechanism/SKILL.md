@@ -1,6 +1,6 @@
 ---
 name: acr-mechanism
-description: Use when the mechanism analysis for a 《会计研究》 (Accounting Research) manuscript is missing or mis-specified — the channel must be an information mechanism (reduce information asymmetry, raise disclosure quality, constrain earnings management, improve audit assurance), not a generic pricing or financing channel. Use after the main result holds.
+description: Use when the mechanism analysis for a 《会计研究》 (Accounting Research) manuscript is missing or mis-specified — for accounting-information papers the channel is an information mechanism (reduce information asymmetry, raise disclosure quality, constrain earnings management, improve audit assurance); for governance and financial-behaviour papers it is an agency, incentive or financing-constraint channel. Either way it must be measured directly, not inferred from prices. Use after the main result holds.
 ---
 
 # 信息机制（acr-mechanism）
@@ -8,13 +8,16 @@ description: Use when the mechanism analysis for a 《会计研究》 (Accountin
 ## 触发时机
 
 - 有主结果但只说"我们认为可能是因为……"，无机制检验
-- 机制写成定价/融资渠道（应属金融刊），丢了会计信息机理
-- 做了中介/调节但没把信息渠道作为主线
-- 审稿人问"为什么会计信息层面会发生这个效应"
+- 以会计信息立论，机制却写成定价/融资渠道，丢了会计信息机理
+- 做了中介/调节但没有一条主线渠道（会计信息线：信息渠道）
+- 审稿人问"为什么会发生这个效应"
 
-## 本刊机制必须落在"信息"这一端
+## 机制要与落点一致
 
-《会计研究》要的是**会计信息的生产、披露与鉴证**层面的机制。即便最终影响到价格或资金，机制叙事的核心环节也必须是信息渠道，且**直接测信息变量**，而非只测下游定价结果。
+- **会计信息线**：机制落在**会计信息的生产、披露与鉴证**。即便最终影响到价格或资金，叙事的核心环节也是信息渠道，且**直接测信息变量**，而非只测下游定价结果。
+- **治理与财务行为线**（因变量是企业创新、投资、融资等，近年大量刊出）：机制可以是代理成本、监督与激励、融资约束或资源配置，同样要**直接测渠道变量**，不必硬套信息机制。
+
+以下四条渠道与决策表针对会计信息线；检验做法两条线通用。
 
 ## 信息机制的四条主渠道
 
@@ -29,33 +32,33 @@ description: Use when the mechanism analysis for a 《会计研究》 (Accountin
 
 1. **直接测信息变量随处理变化**：处理 → 信息中介（如披露指数）→ 结果，三段都显著且方向一致
 2. **横截面调节**：在信息环境更差/更好的子样本中效应更强，且与渠道理论一致
-3. **替代解释排除**：用安慰剂渠道说明不是治理/融资等替代机制驱动
+3. **替代解释排除**：用安慰剂渠道说明不是主渠道以外的机制（如会计信息题的治理/融资渠道）驱动
 4. 仅文字推断（弱）：单独不足以支撑机制结论
 
 > 注意：中介分析（Baron-Kenny / Sobel）在会计实证中常被质疑，优先用**外生冲击对中介变量的直接效应** + **理论一致的横截面切分**，而非单纯逐步回归。
 
 ## 自检清单
 
-- [ ] 机制核心环节是信息渠道，非定价/融资
-- [ ] 至少直接测了一个信息中介变量（不只测下游结果）
+- [ ] 机制与落点一致（会计信息线：核心环节是信息渠道；治理与财务行为线：代理/激励/融资约束等）
+- [ ] 至少直接测了一个渠道中介变量（不只测下游结果）
 - [ ] 横截面调节方向与渠道理论一致
-- [ ] 排除了治理/融资/规模等替代机制
+- [ ] 排除了主渠道以外的替代机制（会计信息线：治理/融资/规模等）
 - [ ] 机制与前文度量、识别一致贯通
 
 ## 反模式
 
-- 机制写成"提高了股价信息含量/降低了融资成本"却不测会计信息变量
+- 声称是会计信息机制，只写"提高了股价信息含量/降低了融资成本"却不测会计信息变量
 - 用逐步回归中介当唯一证据，不做外生冲击对中介的直接检验
 - 调节变量切分与机制理论无关（为切而切）
 - 机制与主度量脱节（主测盈余管理，机制却讲披露而不测披露）
 
 ## 本刊信息机制的审稿期待（决策表）
 
-《会计研究》由中国会计学会主办，是 CSSCI 来源期刊，要的是会计信息生产、披露与鉴证层面的机制——即便最终影响价格，叙事核心也须是信息渠道并直接测信息变量。下表对齐审稿期待与退稿模式：
+《会计研究》由中国会计学会主办，是 CSSCI 来源期刊。会计信息线的稿件，叙事核心须是信息渠道并直接测信息变量。下表对齐审稿期待与退稿模式：
 
 | 审稿期待 | 达标线 | 常见退稿模式 |
 |----------|--------|--------------|
-| 机制落在信息端 | 核心环节是不对称↓/披露↑/盈余↓/鉴证↑ | 机制写成定价/融资渠道 |
+| 机制落在信息端 | 核心环节是不对称↓/披露↑/盈余↓/鉴证↑ | 以会计信息立论，机制却写成定价/融资渠道 |
 | 直接测信息变量 | 至少测一个信息中介（披露指数、价差等） | 只测下游定价结果 |
 | 横截面方向一致 | 信息环境差子样本效应更强 | 切分与渠道理论无关 |
 | 排除替代机制 | 排除治理/融资/规模驱动 | 不排除替代解释 |
@@ -74,15 +77,15 @@ description: Use when the mechanism analysis for a 《会计研究》 (Accountin
 
 ## 校准锚点（除注明官网要求外，为本包经验归纳，未附统计依据）
 
-本刊已刊论文机制段多为"信息中介直接检验 + 一组理论一致的横截面切分 + 替代机制排除"。中介方法（逐步回归 vs 子样本）的取舍以编辑部最新稿约为准。
+本刊会计信息线论文的机制段多为"信息中介直接检验 + 一组理论一致的横截面切分 + 替代机制排除"。中介方法（逐步回归 vs 子样本）的取舍以编辑部最新稿约为准。
 
 ## 输出格式
 
 ```
-【主渠道】信息不对称↓ / 披露↑ / 盈余管理↓ / 鉴证↑
-【中介变量】<直接测的信息变量>
-【调节切分】<信息环境维度 + 方向是否一致>
-【替代机制排除】治理□ 融资□ 规模□
+【主渠道】信息不对称↓ / 披露↑ / 盈余管理↓ / 鉴证↑ | 治理与财务行为线：代理 / 激励 / 融资约束 / 资源配置
+【中介变量】<直接测的渠道变量>
+【调节切分】<与渠道对应的维度 + 方向是否一致>
+【替代机制排除】<主渠道以外的治理□ 融资□ 信息□ 规模□>
 【贯通性】度量↔识别↔机制 一致
 【下一步】acr-robustness
 ```
